@@ -33,7 +33,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.lagning",
@@ -68,7 +72,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.sömmerska",
@@ -103,7 +111,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.symaskin",
@@ -138,7 +150,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.förkorta",
@@ -208,8 +224,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.förkorta.3",
+     "ja": "（{語|ご}を）{略|りゃく}す",
+     "defSv": "Skriva bara en del av ett ord.",
+     "defJa": "{言葉|ことば}の{一部|いちぶ}だけを{書|か}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Man förkortar ofta kilogram till kg.",
+       "ja": "キログラムはよく kg と{略|りゃく}されます。"
+      }
+     ],
+     "labelSv": "ord",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.fålla",
@@ -236,7 +274,15 @@
       {
        "sv": "Hon fållade kjolen.",
        "ja": "{彼女|かのじょ}はスカートのすそを{縫|ぬ}いました。"
+      },
+      {
+       "sv": "Gardinerna är fållade för hand.",
+       "ja": "そのカーテンのすそは{手|て}で{縫|ぬ}われています。"
       }
+     ],
+     "collocations": [
+      "fålla byxor",
+      "fålla upp"
      ],
      "frame": {
       "subject": "Han",
@@ -253,7 +299,11 @@
       "ja": "「fålla」は、ズボンやスカート、カーテンのいちばん{下|した}のふちを{内側|うちがわ}に{折|お}って{縫|ぬ}いとめ、きれいでほつれないようにすることです。{丈|たけ}を{短|みじか}くしたあとによくします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.ta-in",
@@ -283,6 +333,7 @@
        "ja": "ズボンのウエストを{詰|つ}めてもらえますか。"
       }
      ],
+     "labelSv": "kläder",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -295,9 +346,52 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.ta-in.2",
+     "ja": "（{中|なか}に）{取|と}り{込|こ}む、{入|い}れる",
+     "defSv": "Bära in något i huset.",
+     "defJa": "{何|なに}かを{家|いえ}の{中|なか}に{運|はこ}ぶ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kan du ta in tvätten?",
+       "ja": "{洗濯物|せんたくもの}を{取|と}り{込|こ}んでくれる？"
+      }
+     ],
+     "labelSv": "bära in",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 1
+    },
+    {
+     "id": "s.ta-in.3",
+     "ja": "（{事実|じじつ}を）{受|う}け{止|と}める、{理解|りかい}する",
+     "defSv": "Förstå något helt, ofta något svårt.",
+     "defJa": "{何|なに}か、とくに{難|むずか}しいことを、すっかり{理解|りかい}する。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var svårt att ta in det hon sa.",
+       "ja": "{彼女|かのじょ}の{言|い}ったことを{受|う}け{止|と}めるのは{難|むずか}しかった。"
+      }
+     ],
+     "labelSv": "förstå",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.släppa-ut",
@@ -340,7 +434,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.släppa-ut.2",
@@ -366,9 +461,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.släppa-ut.3",
+     "ja": "（{人|ひと}・{動物|どうぶつ}を）{外|そと}に{出|だ}す",
+     "defSv": "Låta en person eller ett djur gå ut.",
+     "defJa": "{人|ひと}や{動物|どうぶつ}を{外|そと}へ{出|だ}してやる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon släpper ut hunden på morgonen.",
+       "ja": "{彼女|かのじょ}は{朝|あさ}、{犬|いぬ}を{外|そと}に{出|だ}します。"
+      }
+     ],
+     "labelSv": "låta gå ut",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.tråckla",
@@ -395,7 +514,15 @@
       {
        "sv": "Hon tråcklar fållen först.",
        "ja": "{彼女|かのじょ}はまずすそをしつけ{縫|ぬ}いします。"
+      },
+      {
+       "sv": "Tråckla fast fickan innan du syr.",
+       "ja": "{縫|ぬ}う{前|まえ}に、ポケットをしつけ{縫|ぬ}いで{留|と}めてください。"
       }
+     ],
+     "collocations": [
+      "tråckla fast",
+      "tråckla en söm"
      ],
      "frame": {
       "subject": "Han",
@@ -412,7 +539,11 @@
       "ja": "「tråckla」は、{布|ぬの}をずれないようにするために、{大|おお}きな{目|め}でざっと{縫|ぬ}うことです。そのあと{本|ほん}{縫|ぬ}いをして、しつけ{糸|いと}を{抜|ぬ}きます。まっすぐ{縫|ぬ}いやすくなります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.nål",
@@ -440,14 +571,37 @@
        "ja": "{針|はり}と{糸|いと}が{必要|ひつよう}です。"
       }
      ],
+     "labelSv": "sy",
      "tags": [
       "kläder"
      ],
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.nål.2",
+     "ja": "{注射針|ちゅうしゃばり}",
+     "defSv": "Den tunna vassa delen som läkaren sticker in i armen.",
+     "defJa": "{医者|いしゃ}が{腕|うで}に{刺|さ}す、{細|ほそ}くてとがった{部分|ぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det gjorde inte ont när nålen gick in.",
+       "ja": "{針|はり}が{入|はい}ったとき、{痛|いた}くありませんでした。"
+      }
+     ],
+     "labelSv": "hos läkaren",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.knappnål",
@@ -482,7 +636,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.säkerhetsnål",
@@ -517,7 +675,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.sprätta-upp",
@@ -545,7 +707,15 @@
       {
        "sv": "Hon sprättade upp sömmen.",
        "ja": "{彼女|かのじょ}は{縫|ぬ}い{目|め}をほどきました。"
+      },
+      {
+       "sv": "Jag måste sprätta upp och sy om.",
+       "ja": "{一度|いちど}ほどいて、{縫|ぬ}い{直|なお}さなければなりません。"
       }
+     ],
+     "collocations": [
+      "sprätta upp en söm",
+      "sprätta upp fållen"
      ],
      "grammarNotes": [
       "gn.particle-verb"
@@ -565,7 +735,11 @@
       "ja": "「sprätta upp」は、{縫|ぬ}い{目|め}の{糸|いと}を{取|と}って、{布|ぬの}をまた{離|はな}すことです。{縫|ぬ}い{間違|まちが}えたときや、{服|ふく}を{直|なお}したいときにします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.få-duga",
@@ -604,7 +778,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.reva",
@@ -630,7 +808,15 @@
       {
        "sv": "Det är en reva i jackan.",
        "ja": "ジャケットに{裂|さ}け{目|め}があります。"
+      },
+      {
+       "sv": "Han fick en reva i byxorna när han klättrade.",
+       "ja": "{彼|かれ}は{登|のぼ}っているときに、ズボンにかぎ{裂|ざ}きを{作|つく}ってしまいました。"
       }
+     ],
+     "collocations": [
+      "en reva i tyget",
+      "laga en reva"
      ],
      "tags": [
       "kläder"
@@ -643,7 +829,11 @@
       "ja": "「reva」は、{布|ぬの}が{裂|さ}けてできた{長|なが}い{穴|あな}です。よく{何|なに}かとがったものにひっかけてできます。{小|ちい}さなものは{直|なお}せますが、{大|おお}きいと{目立|めだ}ちます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.lappa",
