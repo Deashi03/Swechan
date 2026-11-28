@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 2200,
-  "B2+ med ett exempel": 8368,
-  "B2+ utan användningsuppgift": 7972,
-  "abstrakt B1 utan förklaring": 1666,
+  "B2+ förväxlingsord som inte nämns": 2174,
+  "B2+ med ett exempel": 8144,
+  "B2+ utan användningsuppgift": 7748,
+  "abstrakt B1 utan förklaring": 1596,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1428,
+  "beskrivning som bara räknar upp orden": 1387,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 3,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 489,
+  "ord med animation": 476,
   "ord utan bild": 0,
   "planerad animation saknas": 77,
-  "poster med flera betydelser": 925,
+  "poster med flera betydelser": 900,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 3565
+  "verb och processord utan animation": 3451
  },
  "exceptions": [
   {
@@ -152,6 +152,20 @@
    "reason": "B6 lyfter Mat & dryck (R01-A02) till standard 2; måttet räknas bara för äldre moduler",
    "from": 950,
    "to": 908
+  },
+  {
+   "date": "2026-11-28",
+   "metric": "ord med animation",
+   "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
+   "from": 489,
+   "to": 476
+  },
+  {
+   "date": "2026-11-28",
+   "metric": "poster med flera betydelser",
+   "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
+   "from": 925,
+   "to": 900
   }
  ]
 }
