@@ -410,6 +410,14 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - lästexten i *Färskhet och mognad* säger "släng den mögliga osten"; Livsmedelsverket säger att mögel på hårdost kan skäras bort med marginal
   - bilden `livs.avstå` har texten "Nej tack" i en pratbubbla
 
+- **B6 Kläder & personlig stil (R01-A03, 2026-11-28):**
+  - betydelseinventeringen är gjord mot SO ur minnet (svenska.se gick inte att läsa) och bör stickprovas
+  - definitioner förenklade för ordförrådsspärren: *skinn.2* (på mjölk, "hinna" vore exaktare), *nit.2* ("papper i ett spel om pengar"), *trikå.2* (exemplet i singular); *styv.2* (duktig) är lite ålderdomligt; *såpa.2* (tv-serie) och *trimma.2* (bil) är vardagliga
+  - *överdriva*: modulerna *vilseledande-statistik* och *kritiskt-lasa-en-nyhet* lär ut .1 men menar troligen nya .2 (överdriva i ord)
+  - fakta som bara är kontrollerade mot sökträffar eller andrahandskällor: att man tar av sig skorna inne (Örebro universitets råd till utländska studenter), skatten på plastbärkassar, NE-uppgifterna om bomull, silke, syntet och garvning, silkets historia i Kina och Japan, syntettyger och eld, vattenhårdhet (Nacka, Sjöbo), klädesmal (Rentokil, Sveriges Radio 2015)
+  - bilden `skön.solskyddsfaktor` har texten "SPF 50", och "SPF" står också i den japanska glosan (äldre bild utan blindtest)
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+
 - **0.65 (Spel & hobbyer), svenska:**
   - betydelseinventeringen är gjord ur grupperna egen kännedom om SO och SAOL (svenska.se gick inte att läsa); osäkra som uppslagsord: *scrapbooking*, *washitejp*, *mormorsruta*, *luftmaska*, *raksöm*, *streckordning*, *skärmatta*, *papperstrana*, *trådrulle*, *poängblock*, *boosterpaket*, *samlarobjekt*, *äkthetsintyg*, *prisförslag*, *bakluckeloppis*, *förstadagsbrev*, *samlarmässa*, *snitta*, *kalljäsa*
   - former att kontrollera: *gamer* (*gamern*, *gamrar*), *espresso* (plural), *en matcha*, *en kimchi*, *en kombucha*, *prispengar* (bara plural), *schackmatt* (oböjligt)

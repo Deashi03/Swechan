@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.mörk-tvätt",
@@ -63,9 +67,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Mörk tvätt är kläder i svart, mörkblått, brunt och andra mörka färger. Man tvättar dem tillsammans, så att ljusa kläder inte får fel färg.",
+      "ja": "「mörk tvätt」は、{黒|くろ}・{紺|こん}・{茶色|ちゃいろ}など{濃|こ}い{色|いろ}の{服|ふく}です。{淡|あわ}い{色|いろ}の{服|ふく}に{色|いろ}が{移|うつ}らないように、まとめて{洗|あら}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.ljus-tvätt",
@@ -94,9 +106,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ljus tvätt är kläder i ljusa färger, till exempel beige, ljusblått och ljusgrått. Man tvättar den för sig, inte med mörka kläder.",
+      "ja": "「ljus tvätt」は、ベージュ・{水色|みずいろ}・ライトグレーなど{淡|あわ}い{色|いろ}の{服|ふく}です。{濃|こ}い{色|いろ}の{服|ふく}とは{分|わ}けて{洗|あら}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.bomullstvätt",
@@ -122,7 +142,16 @@
       {
        "sv": "Handdukar tvättar man på bomullstvätt.",
        "ja": "タオルは{綿|めん}コースで{洗|あら}います。"
+      },
+      {
+       "sv": "Lakanen ska på bomullstvätt i 60 grader.",
+       "ja": "シーツは60{度|ど}の{綿|めん}コースで{洗|あら}います。"
       }
+     ],
+     "collocations": [
+      "tvätta på bomullstvätt",
+      "bomullstvätt i 60 grader",
+      "en maskin med bomullstvätt"
      ],
      "tags": [
       "kläder",
@@ -136,7 +165,11 @@
       "ja": "「bomullstvätt」には{二|ふた}つの{意味|いみ}があります。{洗|あら}う{綿|めん}の{服|ふく}と、{洗濯機|せんたくき}の{綿|めん}{用|よう}コースです。そのコースはたいてい{高|たか}い{温度|おんど}で{長|なが}く{洗|あら}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.syntettvätt",
@@ -162,7 +195,16 @@
       {
        "sv": "Träningskläder ska på syntettvätt.",
        "ja": "トレーニングウェアは{化繊|かせん}コースで{洗|あら}います。"
+      },
+      {
+       "sv": "Syntettvätt tvättar man oftast i 40 grader.",
+       "ja": "{化繊|かせん}の{洗濯物|せんたくもの}は、たいてい40{度|ど}で{洗|あら}います。"
       }
+     ],
+     "collocations": [
+      "tvätta på syntettvätt",
+      "syntettvätt i 40 grader",
+      "program för syntettvätt"
      ],
      "tags": [
       "kläder",
@@ -176,7 +218,11 @@
       "ja": "「syntettvätt」は、スポーツウェアなど{化学繊維|かがくせんい}の{服|ふく}、またはそのための{洗濯|せんたく}コースです。そのコースは{温度|おんど}が{低|ひく}く、{回転|かいてん}も{少|すく}ないので、しわになりにくいです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.färga-av-sig",
@@ -211,6 +257,7 @@
      "frame": {
       "subject": "Tröjan"
      },
+     "labelSv": "i tvätten",
      "tags": [
       "kläder",
       "hemmet"
@@ -218,8 +265,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.färga-av-sig.2",
+     "ja": "（{人|ひと}に）{影響|えいきょう}する",
+     "defSv": "Påverka andra så att de blir lite lika.",
+     "defJa": "{周|まわ}りの{人|ひと}に{影響|えいきょう}して、{少|すこ}し{似|に}させる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes glada humör färgar av sig på alla.",
+       "ja": "{彼女|かのじょ}の{明|あか}るい{気分|きぶん}はみんなに{伝|つた}わります。"
+      }
+     ],
+     "labelSv": "påverka",
+     "tags": [
+      "kläder",
+      "hemmet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.färgäkta",
@@ -245,7 +318,16 @@
       {
        "sv": "Jeansen är inte färgäkta.",
        "ja": "そのジーンズは{色落|いろお}ちします。"
+      },
+      {
+       "sv": "Den här tröjan är färgäkta, så du kan tvätta den med annat.",
+       "ja": "このセーターは{色落|いろお}ちしないので、{他|ほか}のものと{一緒|いっしょ}に{洗|あら}えます。"
       }
+     ],
+     "collocations": [
+      "färgäkta kläder",
+      "inte färgäkta",
+      "färgäkta tyg"
      ],
      "tags": [
       "kläder",
@@ -259,7 +341,11 @@
       "ja": "「färgäkta」な{服|ふく}は、{洗濯|せんたく}で{色|いろ}が{落|お}ちません。{新|あたら}しいジーンズや{赤|あか}いセーターはよく{色落|いろお}ちして、ほかの{服|ふく}に{色|いろ}が{移|うつ}ることがあります。だから{最初|さいしょ}は{別|べつ}に{洗|あら}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.färgfångare",
@@ -285,7 +371,16 @@
       {
        "sv": "Med en färgfångare kan man tvätta färger tillsammans.",
        "ja": "{色移|いろうつ}り{防止|ぼうし}シートを{使|つか}えば、{色物|いろもの}をいっしょに{洗|あら}えます。"
+      },
+      {
+       "sv": "Efter tvätten var färgfångaren alldeles röd.",
+       "ja": "{洗濯|せんたく}の{後|あと}、{色移|いろうつ}り{防止|ぼうし}シートは{真|ま}っ{赤|か}になっていました。"
       }
+     ],
+     "collocations": [
+      "lägga i en färgfångare",
+      "använda färgfångare",
+      "färgfångaren blev röd"
      ],
      "tags": [
       "kläder",
@@ -299,7 +394,11 @@
       "ja": "「färgfångare」は、{洗濯機|せんたくき}に{入|い}れる{薄|うす}いシートです。{服|ふく}から{落|お}ちた{色|いろ}を{吸|す}い{取|と}り、ほかの{服|ふく}につかないようにします。{洗濯|せんたく}のあとは{捨|す}てます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.nyköpt",
@@ -332,9 +431,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Nyköpt betyder att man har köpt något helt nyss. Nyköpta kläder kan släppa färg första gången man tvättar dem.",
+      "ja": "「nyköpt」は、{買|か}ったばかりという{意味|いみ}です。{買|か}ったばかりの{服|ふく}は、{最初|さいしょ}に{洗|あら}うときに{色|いろ}が{出|で}ることがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.separat",
@@ -363,9 +470,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Separat betyder för sig själv, inte tillsammans med annat. Om det står ”tvättas separat” ska plagget vara ensamt i maskinen.",
+      "ja": "「separat」は、{他|ほか}のものと{一緒|いっしょ}にせず{別|べつ}にという{意味|いみ}です。「{別洗|べつあら}い」と{書|か}いてあれば、その{服|ふく}だけで{洗濯機|せんたくき}に{入|い}れます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.vända-ut-och-in",
@@ -406,7 +521,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.misslyckad",
@@ -439,9 +558,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Misslyckad betyder att något inte blev som man ville. En misslyckad tvätt kan till exempel ge en rosa skjorta i stället för en vit.",
+      "ja": "「misslyckad」は、{思|おも}ったとおりにならなかったという{意味|いみ}です。{洗濯|せんたく}に{失敗|しっぱい}すると、{白|しろ}いシャツがピンクになったりします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.tvättpåse",
@@ -477,7 +604,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.tvättbar",
@@ -510,9 +641,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Tvättbar betyder att man kan tvätta något utan att det blir förstört. Lappen säger ofta i hur många grader.",
+      "ja": "「tvättbar」は、だめにならずに{洗|あら}えるという{意味|いみ}です。{何度|なんど}で{洗|あら}えるかは、たいていタグに{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   }
  ]
 }
