@@ -1,11 +1,11 @@
 {
  "id": "m.tvattmedel-och-skoljmedel",
- "contentVersion": 3,
- "updatedAt": "2026-11-19",
+ "contentVersion": 4,
+ "updatedAt": "2026-11-28",
  "titleSv": "Tvättmedel och sköljmedel",
  "titleJa": "{洗剤|せんざい}と{柔軟剤|じゅうなんざい}",
- "descriptionSv": "Tvättmedel: dosera, dosering, tvättkapsel, koncentrerad, parfymfri, kalk, hårt och mjukt vatten, lödder och blekmedel.",
- "descriptionJa": "{洗剤|せんざい}：{計量|けいりょう}、{使用量|しようりょう}、ジェルボール、{濃縮|のうしゅく}、{無香料|むこうりょう}、カルキ、{硬水|こうすい}と{軟水|なんすい}、{泡|あわ}、{漂白剤|ひょうはくざい}。",
+ "descriptionSv": "Lär dig välja tvättmedel och ta lagom mycket, efter hur smutsig tvätten är och hur hårt vattnet är.",
+ "descriptionJa": "{洗濯物|せんたくもの}の{汚|よご}れ{具合|ぐあい}や{水|みず}の{硬|かた}さに{合|あ}わせて、{洗剤|せんざい}を{選|えら}び、{適量|てきりょう}を{使|つか}う{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A03-T05",
  "tags": [
   "kläder",
@@ -155,7 +155,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Vattnet i Stockholmsområdet är mjukt (cirka 4–5 °dH), medan flera orter i Skåne har hårt vatten; vid hårt vatten anger förpackningen en högre dosering.",
+    "source": "Nacka vatten och avfall, Sammanställning dricksvattenkvalitet 2023 (Mälarvatten, 4,4 °dH); Sjöbo kommun, Vattenkvalitet i kranen; MittSverige Vatten och Avfall, Hårt eller mjukt vatten",
+    "checked": "2026-11-28",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tvättmedel och tvättkapslar ska förvaras så att barn inte når dem; innehållet i kapslarna är mer koncentrerat än vanligt flytande tvättmedel och kan skada mer.",
+    "source": "Kemikalieinspektionen, Tvättmedel och andra rengöringsmedel; Giftinformationscentralen, Aktuellt (tvättkapslar)",
+    "checked": "2026-11-28",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +177,6 @@
    "Vet du om vattnet där du bor är hårt eller mjukt?",
    "Är tvättmedel i Japan annorlunda än i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -101,7 +101,16 @@
       {
        "sv": "Läs skötselråden innan du tvättar.",
        "ja": "{洗|あら}う{前|まえ}にお{手入|てい}れ{方法|ほうほう}を{読|よ}んでください。"
+      },
+      {
+       "sv": "Om du följer skötselråden håller plagget länge.",
+       "ja": "お{手入|てい}れ{方法|ほうほう}を{守|まも}れば、{服|ふく}は{長|なが}もちします。"
       }
+     ],
+     "collocations": [
+      "läsa skötselråden",
+      "följa skötselråden",
+      "skötselråd på lappen"
      ],
      "tags": [
       "kläder",
@@ -115,7 +124,11 @@
       "ja": "「skötselråd」は、{服|ふく}の{洗|あら}い{方|かた}・{乾|かわ}かし{方|かた}・アイロンのかけ{方|かた}についての{情報|じょうほう}です。たいてい{服|ふく}の{内側|うちがわ}の{小|ちい}さなラベルに、マークと{文字|もじ}で{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.balja",
@@ -174,7 +187,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.kryss",
@@ -305,6 +322,7 @@
        "ja": "アイロンの{記号|きごう}の{中|なか}の{点|てん}2つは{中温|ちゅうおん}という{意味|いみ}です。"
       }
      ],
+     "labelSv": "prick",
      "tags": [
       "kläder",
       "hemmet"
@@ -312,8 +330,55 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.punkt.2",
+     "ja": "ピリオド、{句点|くてん}",
+     "defSv": "Ett litet tecken som man sätter sist i en mening.",
+     "defJa": "{文|ぶん}の{終|お}わりにつける{小|ちい}さな{記号|きごう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Glöm inte punkt sist i meningen.",
+       "ja": "{文|ぶん}の{最後|さいご}にピリオドを{忘|わす}れないでください。"
+      }
+     ],
+     "labelSv": "skiljetecken",
+     "tags": [
+      "kläder",
+      "hemmet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.punkt.3",
+     "ja": "（リストや{議題|ぎだい}の）{項目|こうもく}",
+     "defSv": "En sak i en lista eller en plan.",
+     "defJa": "リストや{計画|けいかく}の{中|なか}の{一|ひと}つのこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nu tar vi nästa punkt på listan.",
+       "ja": "では、リストの{次|つぎ}の{項目|こうもく}に{移|うつ}ります。"
+      }
+     ],
+     "labelSv": "del av en lista",
+     "tags": [
+      "kläder",
+      "hemmet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.cirkel",
@@ -341,6 +406,7 @@
        "ja": "{記号|きごう}のまわりに{丸|まる}を{描|か}いてください。"
       }
      ],
+     "labelSv": "form",
      "tags": [
       "kläder",
       "hemmet"
@@ -348,8 +414,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.cirkel.2",
+     "ja": "サークル、{勉強会|べんきょうかい}",
+     "defSv": "En grupp människor som träffas för att lära sig något tillsammans.",
+     "defJa": "{一緒|いっしょ}に{何|なに}かを{学|まな}ぶために{集|あつ}まる{人|ひと}たちのグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon läser engelska i en cirkel på kvällarna.",
+       "ja": "{彼女|かのじょ}は{夜|よる}、{勉強会|べんきょうかい}で{英語|えいご}を{学|まな}んでいます。"
+      }
+     ],
+     "labelSv": "grupp",
+     "tags": [
+      "kläder",
+      "hemmet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.maskintvätt",
@@ -385,7 +477,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.handtvätt",
@@ -413,6 +509,28 @@
        "ja": "シルクは{手洗|てあら}いが{一番|いちばん}です。"
       }
      ],
+     "labelSv": "tvätt för hand",
+     "tags": [
+      "kläder",
+      "hemmet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.handtvätt.2",
+     "ja": "{手|て}を{洗|あら}うこと",
+     "defSv": "När man tvättar händerna.",
+     "defJa": "{手|て}をきれいにすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "God handtvätt skyddar mot sjukdomar.",
+       "ja": "しっかり{手|て}を{洗|あら}うと{病気|びょうき}を{防|ふせ}げます。"
+      }
+     ],
+     "labelSv": "händer",
      "tags": [
       "kläder",
       "hemmet"
@@ -421,7 +539,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.fintvätt",
@@ -457,7 +579,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.tvättemperatur",
@@ -493,7 +619,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.kemtvätta",
@@ -534,7 +664,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.torktumla",
@@ -575,7 +709,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.torktumling",
@@ -601,7 +739,16 @@
       {
        "sv": "Torktumling gör handdukarna mjuka.",
        "ja": "{乾燥機|かんそうき}にかけるとタオルが{柔|やわ}らかくなります。"
+      },
+      {
+       "sv": "Ylle krymper vid torktumling.",
+       "ja": "ウールは{乾燥機|かんそうき}にかけると{縮|ちぢ}みます。"
       }
+     ],
+     "collocations": [
+      "tål torktumling",
+      "efter torktumling",
+      "undvika torktumling"
      ],
      "tags": [
       "kläder",
@@ -615,7 +762,11 @@
       "ja": "「torktumling」は、{温風|おんぷう}で{洗濯物|せんたくもの}を{回|まわ}す{乾燥機|かんそうき}で{乾|かわ}かすことです。{早|はや}く{乾|かわ}きますが、{縮|ちぢ}んだり{傷|いた}んだりする{服|ふく}もあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.plantorka",
@@ -642,12 +793,21 @@
       {
        "sv": "Man ska plantorka ylletröjor.",
        "ja": "ウールのセーターは{平干|ひらぼ}しします。"
+      },
+      {
+       "sv": "Hon plantorkade koftan på en handduk.",
+       "ja": "{彼女|かのじょ}はカーディガンをタオルの{上|うえ}で{平干|ひらぼ}ししました。"
       }
      ],
      "frame": {
       "subject": "Hon",
       "complement": "tröjan"
      },
+     "collocations": [
+      "plantorka en tröja",
+      "plantorka på en handduk",
+      "ska plantorkas"
+     ],
      "tags": [
       "kläder",
       "hemmet"
@@ -660,7 +820,11 @@
       "ja": "「plantorka」は、つるさずに、タオルや{台|だい}の{上|うえ}に{平|たい}らに{置|お}いて{乾|かわ}かすことです。そうしないと、{重|おも}いウールのセーターは{伸|の}びてしまうことがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.hängtorka",
@@ -687,12 +851,21 @@
       {
        "sv": "Hängtorka skjortorna, så blir de mindre skrynkliga.",
        "ja": "シャツはつるして{干|ほ}すとしわになりにくいです。"
+      },
+      {
+       "sv": "Jag hängtorkade blusen på en galge.",
+       "ja": "ブラウスをハンガーにかけて{干|ほ}しました。"
       }
      ],
      "frame": {
       "subject": "Han",
       "complement": "skjortan"
      },
+     "collocations": [
+      "hängtorka skjortor",
+      "hängtorka på en galge",
+      "ska hängtorkas"
+     ],
      "tags": [
       "kläder",
       "hemmet"
@@ -705,7 +878,11 @@
       "ja": "「hängtorka」は、{洗濯物|せんたくもの}をハンガーやひもにかけて{自然|しぜん}に{乾|かわ}かすことです。お{金|かね}がかからず、{自然|しぜん}にも{服|ふく}にもやさしい{方法|ほうほう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   },
   {
    "id": "e.program",
@@ -880,7 +1057,16 @@
       {
        "sv": "På lappen står det: ”Tål ej torktumling”.",
        "ja": "ラベルに「タンブル{乾燥不可|かんそうふか}」と{書|か}いてあります。"
+      },
+      {
+       "sv": "Den här jackan tål ej maskintvätt.",
+       "ja": "このジャケットは{洗濯機洗|せんたくきあら}い{不可|ふか}です。"
       }
+     ],
+     "collocations": [
+      "tål ej torktumling",
+      "tål ej strykning",
+      "tål ej kemtvätt"
      ],
      "tags": [
       "kläder",
@@ -894,7 +1080,11 @@
       "ja": "「tål ej」は「tål inte」（{耐|た}えられない）の{古|ふる}くて{短|みじか}い{書|か}き{方|かた}です。ラベルや{包装|ほうそう}に「Tål ej torktumling」（{乾燥機|かんそうき}{不可|ふか}）のように{書|か}かれ、そうしてはいけないという{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-11-28"
+   }
   }
  ]
 }
