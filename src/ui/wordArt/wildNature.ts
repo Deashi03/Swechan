@@ -87,6 +87,24 @@ const house = (x: number, base: number, w: number, h: number, col: string = W.re
 const boat = (x: number, y: number, s = 1, col: string = C.white) => at(x, y, s, path('M-22 -6 L22 -6 L16 4 L-16 4 Z', col, C.ink, 1.6), line('M-20 -3 L20 -3', C.brown, 1));
 const shipFerry = (x: number, y: number, s = 1) => at(x, y, s, path('M-30 -4 L32 -4 L26 8 L-26 8 Z', C.white, C.ink, 1.6), rect(-18, -14, 34, 10, C.white, 2, C.ink, 1.4), ...[-14, -7, 0, 7].map((i) => rect(i, -12, 4, 4, '#bfe3f5', 1, C.ink, 0.8)), rect(-4, -24, 7, 10, C.dark, 1, C.ink, 1.2), rect(-4, -24, 7, 3, C.red, 0, null), line('M-30 2 L32 2', C.navy, 1.6));
 
+// ── Hand-drawn pieces for the manual track (fjällstation, fridfull, naturupplevelse) ──
+/** A framed panel of a picture series. */
+const panel = (x: number, y: number, w: number, h: number, bg: string, edge: string = C.ink, ...k: Svg[]) => all(`<clipPath id="vnp${x}_${y}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4"/></clipPath>`, `<g clip-path="url(#vnp${x}_${y})">`, rect(x, y, w, h, bg, 4, null), ...k, '</g>', rect(x, y, w, h, 'none', 4, edge, 1.8));
+/** A simple seated/standing person drawn by hand: head (cx, cy), r = head radius; `mood` sets the face. */
+function person(cx: number, cy: number, r: number, body: string, mood: 'calm' | 'stress' | 'wow' | 'flat' | 'happy', hair: string = C.hair): Svg {
+  const eyes = mood === 'calm' ? line(`M${cx - r * 0.55} ${cy} q${r * 0.2} ${r * 0.2} ${r * 0.4} 0 M${cx + r * 0.15} ${cy} q${r * 0.2} ${r * 0.2} ${r * 0.4} 0`, C.ink, 1.1)
+    : mood === 'wow' ? all(circle(cx - r * 0.35, cy - r * 0.05, r * 0.2, C.white, C.ink, 0.9), circle(cx + r * 0.35, cy - r * 0.05, r * 0.2, C.white, C.ink, 0.9), circle(cx - r * 0.35, cy - r * 0.05, r * 0.08, C.ink, null), circle(cx + r * 0.35, cy - r * 0.05, r * 0.08, C.ink, null))
+    : all(circle(cx - r * 0.35, cy, r * 0.11, C.ink, null), circle(cx + r * 0.35, cy, r * 0.11, C.ink, null));
+  const mouth = mood === 'calm' || mood === 'happy' ? line(`M${cx - r * 0.3} ${cy + r * 0.4} Q${cx} ${cy + r * 0.62} ${cx + r * 0.3} ${cy + r * 0.4}`, C.ink, 1.1)
+    : mood === 'wow' ? ellipse(cx, cy + r * 0.48, r * 0.2, r * 0.26, C.ink, null)
+    : mood === 'stress' ? line(`M${cx - r * 0.3} ${cy + r * 0.5} l${r * 0.15} -${r * 0.1} l${r * 0.15} ${r * 0.1} l${r * 0.15} -${r * 0.1} l${r * 0.15} ${r * 0.1}`, C.ink, 1)
+    : line(`M${cx - r * 0.28} ${cy + r * 0.45} L${cx + r * 0.28} ${cy + r * 0.45}`, C.ink, 1.1);
+  const brows = mood === 'stress' ? line(`M${cx - r * 0.6} ${cy - r * 0.35} L${cx - r * 0.15} ${cy - r * 0.2} M${cx + r * 0.6} ${cy - r * 0.35} L${cx + r * 0.15} ${cy - r * 0.2}`, C.ink, 1) : '';
+  return all(path(`M${cx - r * 1.5} ${cy + r * 3.4} C${cx - r * 1.5} ${cy + r * 1.6} ${cx - r * 0.8} ${cy + r * 1.1} ${cx} ${cy + r * 1.1} C${cx + r * 0.8} ${cy + r * 1.1} ${cx + r * 1.5} ${cy + r * 1.6} ${cx + r * 1.5} ${cy + r * 3.4} Z`, body, C.ink, 1.4),
+    circle(cx, cy, r, C.skin, C.ink, 1.3), path(`M${cx - r} ${cy - r * 0.1} C${cx - r} ${cy - r * 1.4} ${cx + r} ${cy - r * 1.4} ${cx + r} ${cy - r * 0.1} C${cx + r * 0.5} ${cy - r * 0.7} ${cx - r * 0.5} ${cy - r * 0.7} ${cx - r} ${cy - r * 0.1} Z`, hair, C.ink, 1), eyes, brows, mouth);
+}
+const bench = (x: number, y: number, w: number) => all(rect(x, y, w, 4, C.brown, 1, C.ink, 1.2), rect(x, y - 10, w, 3.4, C.brown, 1, C.ink, 1.2), line(`M${x + 4} ${y + 4} L${x + 4} ${y + 12} M${x + w - 4} ${y + 4} L${x + w - 4} ${y + 12}`, C.dark, 1.8));
+
 // ── 4821 Skogspromenader ──
 const M1: Record<string, Svg> = {
   // skogspromenad: two friends stroll side by side at an easy pace along a forest path (they move), footprints behind them, a dog trots along
@@ -157,13 +175,17 @@ const M2: Record<string, Svg> = {
     rect(30, 84, 60, 24, C.white, 3, C.ink, 1.6), ...[38, 48, 58, 68, 78].map((x) => line(`M${x} 88 L${x} 104`, C.grey2, 2)),
     moving('vn-tork', '0%{transform:translate(0,4px);opacity:0}50%{opacity:1}100%{transform:translate(0,-8px);opacity:0}', { dur: 2 }, line('M44 78 C40 72 48 68 44 62 M60 78 C56 72 64 68 60 62 M76 78 C72 72 80 68 76 62', HL, 1.6)),
     path('M8 108 L8 94 L18 94 L20 108 Z', C.dark, C.ink, 1.2), path('M96 108 L96 94 L106 94 L108 108 Z', C.dark, C.ink, 1.2)),
-  // fjällstation: a large resort high in the mountains: a big main building, an annex and several small houses, a road where a bus drives up; the bare fell behind
-  'vildn.fjällstation': all(sky(), fell(50), snowCaps(50), rect(0, 54, 120, 58, '#b8b47e', 0, null),
-    rect(8, 60, 18, 14, '#9a3b2a', 1, C.ink, 1.2), path('M6 60 L17 52 L28 60 Z', '#5a5a52', C.ink, 1.2), rect(96, 58, 18, 14, '#9a3b2a', 1, C.ink, 1.2), path('M94 58 L105 50 L116 58 Z', '#5a5a52', C.ink, 1.2),
-    rect(30, 46, 52, 34, '#c9b48f', 2, HL, 2.4), path('M26 46 L56 30 L86 46 Z', '#5a5a52', C.ink, 1.6), ...[0, 1].flatMap((r) => [35, 45, 63, 73].map((x) => rect(x, 52 + r * 12, 6, 6, '#ffe9a8', 1, C.ink, 0.9))), rect(52, 66, 8, 14, C.brown, 1, C.ink, 1.2),
-    rect(84, 62, 10, 18, '#c9b48f', 1, C.ink, 1.2), rect(86, 66, 6, 5, '#ffe9a8', 1, C.ink, 0.8),
-    path('M50 80 L64 80 L80 112 L36 112 Z', '#9a9a9a', C.ink, 1.2), line('M57 84 L58 108', C.white, 1.4, '3 3'),
-    moving('vn-buss', '0%{transform:translate(10px,14px)}100%{transform:translate(0,0)}', { dur: 3 }, at(58, 96, 1, rect(-12, -10, 24, 14, C.yellow, 3, C.ink, 1.4), rect(-9, -8, 18, 5, '#bfe3f5', 1, C.ink, 0.8), circle(-7, 4, 2.4, C.dark, null), circle(7, 4, 2.4, C.dark, null)))),
+  // fjällstation: manual track: one big resort with many functions – a large building whose rooms are shown as icons (reception bell, beds, restaurant, shop) and a trail post with a hiker leaving from it; beside it, small and grey, an ordinary fell cabin for size
+  'vildn.fjällstation': all(sky(), fell(40), snowCaps(40), rect(0, 44, 120, 68, '#b8b47e', 0, null),
+    rect(6, 22, 80, 64, '#e9dcc0', 3, HL, 2.6), path('M2 22 L46 6 L90 22 Z', '#5a5a52', C.ink, 1.6),
+    ...[[8, 26], [46, 26], [8, 54], [46, 54]].map(([x, y]) => rect(x! + 2, y! + 2, 34, 24, C.white, 2, C.ink, 1.2)),
+    at(27, 44, 1, path('M-8 2 C-8 -8 8 -8 8 2 Z', C.gold, C.ink, 1.2), rect(-10, 2, 20, 3, C.dark, 1, null), circle(0, -8, 1.6, C.gold, C.ink, 0.8)),
+    at(65, 44, 1, rect(-12, -2, 24, 6, C.sky, 1, C.ink, 1), rect(-12, -7, 7, 5, C.white, 2, C.ink, 1), line('M-12 4 L-12 8 M12 4 L12 8', C.ink, 1.4)),
+    at(27, 72, 1, ellipse(0, 2, 9, 3, C.white, C.ink, 1.1), line('M-14 -6 L-14 6 M-16 -6 L-16 -1 M-12 -6 L-12 -1 M14 -6 L14 6', C.ink, 1.2), ellipse(14, -4, 1.6, 3, C.grey2, C.ink, 0.8)),
+    at(65, 72, 1, path('M-8 -4 L8 -4 L6 8 L-6 8 Z', HL, C.ink, 1.2), path('M-4 -4 C-4 -10 4 -10 4 -4', 'none', C.ink, 1.2)),
+    line('M96 104 L96 60', C.brown, 2.4), path('M96 62 L112 62 L116 66 L112 70 L96 70 Z', C.yellow, C.ink, 1.2),
+    moving('vn-stn', '0%{transform:translate(-8px,0)}100%{transform:translate(8px,0)}', { dur: 3 }, at(104, 104, 1, circle(0, -20, 3, C.skin, C.ink, 1), rect(-3, -16, 6, 10, C.green, 1, C.ink, 1), rect(-6, -16, 4, 8, C.navy, 1, C.ink, 0.8), line('M-2 -6 L-4 0 M2 -6 L4 0', C.ink, 1.6))),
+    faded(at(30, 108, 0.5, rect(-14, -18, 28, 18, '#9a3b2a', 1, C.ink, 1.6), path('M-18 -18 L0 -30 L18 -18 Z', '#5a5a52', C.ink, 1.6)))),
   // fjälltopp: the very top of the fell, with a cairn – a hiker cheers up there
   'vildn.fjälltopp': all(sky(), path('M0 112 L60 30 L120 112 Z', '#b8b47e', C.ink, 1.6), path('M48 46 L60 30 L72 46 L66 44 L60 50 L54 44 Z', W.snow, C.ink, 1.2), circle(60, 28, 14, 'none', HL, 3),
     path('M58 30 L62 30 L63 26 L57 26 Z', C.grey, C.ink, 1), fig(66, 30, 0.42, { top: C.green, hs: 'cap', hL: [-16, -64], hR: [16, -64], pack: C.navy }), cloudC(20, 30, 0.8), cloudC(100, 60, 0.7)),
@@ -357,11 +379,17 @@ const bird = (x: number, y: number, s = 1, col: string = '#8a6a4a', open = false
 const boot = (x: number, y: number, s = 1, col: string = C.dark) => at(x, y, s, path('M-6 -22 L6 -22 L6 -6 L18 -2 L18 4 L-6 4 Z', col, C.ink, 1.4), line('M-6 0 L18 0', C.ink, 1));
 const crunch = (x: number, y: number, s = 1, col: string = HL) => at(x, y, s, line('M-10 -2 L-16 -6 M-10 4 L-17 6 M10 -2 L16 -6 M10 4 L17 6 M0 -8 L0 -14', col, 1.8), path('M-6 0 L-3 -3 L0 0 L3 -3 L6 0', 'none', col, 1.4));
 const M7: Record<string, Svg> = {
-  // naturupplevelse: an overwhelming moment: huge northern lights fill the whole sky; the small figure on the rock holds her cheeks, mouth open, burst lines round her
-  'vildn.naturupplevelse': all(rect(0, 0, 120, 112, W.night, 0, null), ...[[8, 8], [30, 4], [62, 6], [96, 4], [112, 18], [18, 26]].map(([x, y]) => circle(x!, y!, 1.3, C.white, null)),
-    moving('vn-norr', '0%,100%{opacity:.75}50%{opacity:1}', { dur: 2.4 }, path('M0 30 C16 4 34 46 56 14 C76 -8 98 30 120 6 L120 34 C98 56 78 16 58 42 C38 70 18 32 0 60 Z', '#6fe0a0', null), path('M0 62 C20 44 40 70 60 50 C80 34 100 58 120 40 L120 50 C100 66 80 46 60 60 C40 78 20 56 0 72 Z', '#b07ad8', null), path('M20 0 C30 20 26 40 36 60 M90 0 C84 24 92 44 86 64', 'none', '#bff5d6', 2)),
-    path('M38 112 C42 100 50 96 60 96 C70 96 78 100 82 112 Z', '#5a5f6a', C.ink, 1.4), fig(60, 98, 0.46, { top: HL, hs: 'long', face: 'o', hL: [-6, -64], hR: [6, -64], eL: [-14, -54], eR: [14, -54] }),
-    line('M44 56 L38 50 M76 56 L82 50 M60 52 L60 44 M48 70 L40 70 M72 70 L80 70', C.yellow, 2)),
+  // naturupplevelse: manual track: a picture series. 1 (small, grey): an ordinary day at the computer. 2 (big, colour): out on a mountain top she meets a huge view at sunrise and is overwhelmed. 3: back home she still smiles at the memory (thought bubble with the mountain and a heart)
+  'vildn.naturupplevelse': all(rect(0, 0, 120, 112, C.white, 0, null),
+    panel(2, 2, 38, 50, '#dcdcdc', C.grey, faded(rect(8, 30, 26, 4, C.brown, 1, C.ink, 1), rect(14, 16, 16, 12, C.dark, 1, C.ink, 1), person(21, 36, 3.6, C.navy, 'flat'), circle(30, 10, 4, C.white, C.ink, 0.8))),
+    path('M42 26 L48 26 L48 22 L54 28 L48 34 L48 30 L42 30 Z', HL, null),
+    panel(44, 2, 74, 78, '#ffe2b8', HL, circle(81, 46, 14, '#f6a64a', null), ...[0, 1, 2, 3, 4, 5, 6].map((i) => { const a = Math.PI + (i / 6) * Math.PI; return line(`M${(81 + Math.cos(a) * 18).toFixed(1)} ${(46 + Math.sin(a) * 18).toFixed(1)} L${(81 + Math.cos(a) * 30).toFixed(1)} ${(46 + Math.sin(a) * 30).toFixed(1)}`, '#f6a64a', 2); }),
+      path('M44 64 L60 44 L70 54 L84 36 L100 56 L110 48 L118 58 L118 80 L44 80 Z', '#8a8f9a', C.ink, 1.2), path('M70 80 C74 70 82 66 90 66 C98 66 104 72 106 80 Z', '#5a5f6a', C.ink, 1.2),
+      person(88, 54, 3.8, HL, 'wow'), line('M83 60 L76 50 M93 60 L100 50', C.skin, 2.6), line('M80 44 l-4 -4 M96 44 l4 -4 M88 42 l0 -6', C.yellow, 1.8)),
+    path('M64 84 L60 92 L56 88 Z', HL, null), line('M70 82 C68 92 56 96 46 96', HL, 2.2),
+    panel(2, 58, 40, 52, '#fdf3e6', C.ink, person(20, 92, 4, C.green, 'happy'), rect(2, 102, 40, 8, C.tan, 0, null),
+      ellipse(26, 72, 12, 8, C.white, C.ink, 1), circle(16, 82, 1.6, C.white, C.ink, 0.8), path('M18 76 L24 68 L28 72 L32 66 L36 76 Z', '#8a8f9a', C.ink, 0.8),
+      moving('vn-minne', '0%,100%{transform:translate(0,0)}50%{transform:translate(0,-2px)}', { dur: 2.4 }, path('M30 66 C28 64 25 66 30 70 C35 66 32 64 30 66 Z', C.red, C.ink, 0.8)))),
   // fågelkvitter: on a branch many small birds sing at the same time, notes everywhere
   'vildn.fågelkvitter': all(sky('#eef7e8'), line('M0 70 C40 60 80 64 120 54', '#6d5a4a', 4), leaf(20, 66, 20, '#8fc96b'), leaf(70, 58, -20, '#8fc96b'), leaf(104, 52, 10, '#8fc96b'),
     bird(26, 60, 1.1, '#c9a26a', true), bird(52, 56, 1.1, '#6a8ab0', true), bird(80, 54, 1.1, '#b07a4a', true), bird(104, 48, 1, '#9a9a5a', true),
@@ -398,12 +426,14 @@ const M7: Record<string, Svg> = {
   'vildn.ljum': all(rect(0, 0, 120, 112, '#f7e3cf', 0, null), rect(10, 16, 100, 10, C.white, 5, C.ink, 1.4), rect(10, 16, 33, 10, '#bfdcf0', 5, null), rect(77, 16, 33, 10, '#f3b0a0', 5, null), rect(10, 16, 100, 10, 'none', 5, C.ink, 1.4),
     faded(at(8, 21, 1, line('M0 -6 L0 6 M-5 -3 L5 3 M-5 3 L5 -3', C.navy, 1.6)), sunC(114, 21, 3.4)), path('M60 30 L54 40 L66 40 Z', HL, C.ink, 1), rect(55, 12, 10, 18, 'none', 3, HL, 2.6),
     moonC(20, 52, 6), rect(0, 96, 120, 16, '#9bcf7f', 0, null), fig(60, 106, 0.66, { top: HL, bare: true, face: 'smile', hL: [-14, -26], hR: [14, -26] })),
-  // fridfull: peace dominates: on the right she sits cross-legged under a tree in the soft evening, eyes closed, a heart and birds; grey on the left, the stressful street with clock, cars and noise
-  'vildn.fridfull': all(rect(0, 0, 120, 112, '#fbe8d6', 0, null), rect(0, 92, 120, 20, '#a8d48a', 0, null),
-    faded(rect(0, 0, 36, 112, '#c9c9c9', 0, null), rect(2, 20, 14, 60, '#aaa', 0, C.ink, 1), rect(18, 34, 14, 46, '#aaa', 0, C.ink, 1), circle(18, 12, 7, C.white, C.ink, 1.2), line('M18 12 L18 7 M18 12 L22 13', C.ink, 1.2), rect(0, 86, 36, 26, '#999', 0, null), rect(4, 90, 16, 7, '#777', 2, C.ink, 1), rect(20, 98, 14, 7, '#777', 2, C.ink, 1), line('M22 86 l6 -4 M26 90 l7 -2 M8 84 l-4 -5', C.ink, 1.4)),
-    line('M36 0 L36 112', C.grey, 1.6, '3 3'), rect(98, 44, 6, 50, C.brown, 1, C.ink, 1.2), circle(100, 36, 18, '#8fc96b', C.ink, 1.4),
-    fig(70, 94, 0.62, { top: HL, hs: 'long', face: 'closed', fL: [16, 0], fR: [-16, 0], kL: [-12, -16], kR: [12, -16], hL: [-14, -30], hR: [14, -30] }),
-    moving('vn-frid', '0%,100%{transform:translate(0,0)}50%{transform:translate(0,-3px)}', { dur: 3.6 }, path('M70 22 C66 18 60 22 70 30 C80 22 74 18 70 22 Z', C.red, C.ink, 1)), at(52, 26, 1, line('M-5 0 Q-2.5 -3 0 0 Q2.5 -3 5 0', C.ink, 1.2)), at(88, 16, 1, line('M-4 0 Q-2 -2.6 0 0 Q2 -2.6 4 0', C.ink, 1.2))),
+  // fridfull: manual track: the same park bench twice. Top, grey: hunched, stressed, phone, clock, cars and noise. Below, in colour: the same person leans back with closed eyes and a smile, sun, birds and flowers – the feeling makes the difference, not water
+  'vildn.fridfull': all(
+    panel(4, 4, 112, 48, '#d6d6d6', C.grey, faded(rect(4, 40, 112, 12, '#999', 0, null), rect(10, 42, 18, 7, '#777', 2, C.ink, 1), rect(84, 44, 20, 7, '#777', 2, C.ink, 1), circle(98, 16, 7, C.white, C.ink, 1.2), line('M98 16 L98 11 M98 16 L102 18', C.ink, 1.2),
+      bench(40, 36, 40), person(56, 20, 5.4, C.navy, 'stress'), rect(62, 28, 5, 8, C.dark, 1, C.ink, 0.8), line('M38 12 l-6 -4 M36 20 l-8 0 M78 10 l6 -4 M28 34 l-6 4', C.ink, 1.4), cross(14, 14, 0.7, C.dark))),
+    panel(4, 58, 112, 50, '#fbe8d6', C.ink, rect(4, 96, 112, 12, '#a8d48a', 0, null), sunC(98, 70, 6), bench(40, 92, 40), person(58, 76, 5.4, HL, 'calm'),
+      line('M50 86 L44 80 M66 86 L72 80', C.skin, 3), ...[[16, 100, C.yellow], [26, 104, C.pink], [90, 102, C.white], [104, 104, C.yellow]].map(([x, y, c]) => circle(x as number, y as number, 2, c as string, C.ink, 0.8)),
+      at(28, 70, 1, line('M-4 0 Q-2 -2.6 0 0 Q2 -2.6 4 0', C.ink, 1.2)), at(80, 64, 1, line('M-4 0 Q-2 -2.6 0 0 Q2 -2.6 4 0', C.ink, 1.2)),
+      moving('vn-frid', '0%,100%{transform:translate(0,0)}50%{transform:translate(0,-3px)}', { dur: 3.6 }, path('M74 74 C71 71 66 74 74 80 C82 74 77 71 74 74 Z', C.red, C.ink, 1)))),
 };
 
 export const WILDNATURE_MOTIFS: Record<string, Svg> = { ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7 };
