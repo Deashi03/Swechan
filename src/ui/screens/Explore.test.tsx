@@ -3,6 +3,13 @@ import { DictionarySheetProvider } from '../dictionary/DictionarySheet';
 import { setupTestEnv } from '../../test/helpers';
 import { CatalogModuleView, Explore, SEARCH_PAGE_SIZE } from './Explore';
 
+// From 0.66 every catalog entry is published. The planned-entry tests remove the links of Naturupplevelser & reseliv
+// (R08-A06) from the published mapping, so that topic group is shown as planned in this test file only.
+vi.mock('../../content/data/catalog/publishedMapping.json', async (importOriginal) => {
+  const m = (await importOriginal()) as { default: { links: { catalogId: string }[] } };
+  return { default: { ...m.default, links: m.default.links.filter((l) => !l.catalogId.startsWith('SWC-KUL-06-')) } };
+});
+
 const wrap = (ui: React.ReactNode) => render(<DictionarySheetProvider>{ui}</DictionarySheetProvider>);
 const choices = async () => within(await screen.findByRole('list', { name: 'Val' })).getAllByRole('listitem');
 
@@ -37,7 +44,6 @@ describe('Kurser (catalog navigation)', () => {
   });
 
   it('a planned module has an information view without a start button', async () => {
-    // Spel & hobbyer is published from 0.65; Naturupplevelser & reseliv is still planned.
     wrap(<CatalogModuleView id="SWC-KUL-06-01-01" />);
     expect(await screen.findByText('Vandringsutrustning')).toBeInTheDocument();
     expect(screen.getByText(/inte färdig än/)).toBeInTheDocument();

@@ -210,18 +210,15 @@ try {
   await page.getByRole('link', { name: /Matlagningens verb/ }).first().click();
   assert(await visible(page.getByRole('link', { name: /Skära och hacka/ })), 'catalog menu shows the published module in its topic group');
   assert((await page.locator('main a.list-item').count()) <= 8, 'topic group menu has at most 8 choices');
-  // Vardag & hem, Människan & hälsa (0.29), all of Samhälle & institutioner (0.30–0.35), all of Historia & humaniora
-  // (0.36–0.41), all of Natur & geografi (0.42–0.47), Matematikens grunder (0.48), Avancerad matematik (0.49), Fysik
-  // (0.50), Kemi (0.51), Biologi (0.52), Astronomi & rymd (0.53) Datorer & internet (0.55), Programmering & AI (0.56), Elektronik & energi (0.57), Maskiner &
-  // tillverkning (0.58), Byggnad & infrastruktur (0.59), Transportteknik (0.60), Språk & litteratur (0.61), Musik & scenkonst (0.62), Bildkonst & design (0.63), Sport & träning (0.64) and Spel & hobbyer (0.65) are
-  // published, so the planned entry is Kultur & fritid → Naturupplevelser & reseliv → Friluftsliv → Vandringsutrustning.
+  // From 0.66 every catalog entry is published (Naturupplevelser & reseliv, R08-A06, was the last planned area). The
+  // planned-entry view is covered by Explore.test.tsx with a filtered mapping; here the former example is startable.
   await page.goto(`${BASE}#/explore`);
   await page.getByRole('link', { name: /Kultur & fritid/ }).first().click();
   await page.getByRole('link', { name: /Naturupplevelser & reseliv/ }).first().click();
   await page.getByRole('link', { name: /Friluftsliv/ }).first().click();
   await page.getByRole('link', { name: /^Vandringsutrustning/ }).first().click();
-  assert(await visible(page.getByText('Planerad').first()), 'planned catalog entry shows its status');
-  assert(!(await page.getByRole('button', { name: /Starta/ }).isVisible().catch(() => false)), 'planned catalog entry has no start button');
+  await page.getByRole('button', { name: /Starta: Lär dig orden/ }).waitFor({ timeout: 15000 });
+  assert(!(await page.getByText('Planerad').first().isVisible().catch(() => false)), 'the last catalog area is published, not planned');
   await page.goto(`${BASE}#/explore`);
   await page.getByRole('link', { name: /Vardag & hem/ }).first().click();
   await page.getByRole('link', { name: /Mat & måltider/ }).first().click();
