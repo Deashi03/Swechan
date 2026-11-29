@@ -10,8 +10,7 @@
  * with a map pin in a thought cloud (känna till) against a light bulb that travels from one person to another
  * (tipsa) and a map, a signpost and an arm that shows the way (fråga om vägen); a hidden bench by the lake with
  * wild strawberries (smultronställe) against a gaudy restaurant that empties the wallet (turistfälla); used
- * things on trestle tables (loppmarknad) against red stalls in the snow (julmarknad) and a glass-roofed hall
- * (saluhall); a tiny bottle with a huge price (ockerpris) against notes and coins (kontanter).
+ * things on trestle tables (loppmarknad) against red stalls in the snow (julmarknad); a tiny bottle with a huge price (ockerpris) against notes and coins (kontanter).
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, star, waBob, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
 import { HL } from './people';
@@ -171,11 +170,6 @@ const M3: Record<string, Svg> = {
     stall(34, 96, 44, C.red, ...[18, 28, 38, 48].map((x) => heartAt(x, 78, 0.55, '#b5651d'))), path('M10 54 L58 54', 'none', C.white, 3), stall(92, 96, 34, C.red, ...[82, 92, 102].map((x) => circle(x, 82, 3, C.yellow, C.ink, 1))), path('M74 54 L112 54', 'none', C.white, 3),
     path('M0 44 Q30 52 60 44 Q90 52 120 44', 'none', C.ink, 1), ...[8, 20, 32, 44, 56, 68, 80, 92, 104, 116].map((x, i) => circle(x, 47 + (i % 2), 1.8, i % 2 ? C.yellow : HL, null)),
     path('M64 96 L52 96 L58 86 L54 86 L60 76 L57 76 L64 62 L71 76 L68 76 L74 86 L70 86 L76 96 Z', C.green, C.ink, 1.2), star(64, 60, 3, C.yellow)),
-  // saluhall: a long hall with an arched glass roof; counters with fish, cheese and vegetables
-  'rkult.saluhall': all(rect(0, 0, 120, 112, '#efe7d7', 0, null), path('M6 50 C6 10 114 10 114 50 Z', '#cfe6f2', C.ink, 1.8), ...[30, 60, 90].map((x) => line(`M${x} ${x === 60 ? 14 : 20} L${x} 50`, C.ink, 1.2)), line('M6 50 L114 50', C.ink, 2),
-    rect(6, 50, 108, 62, '#f3ead8', 0, C.ink, 1.4), rect(8, 76, 34, 24, '#d9e4ea', 2, C.ink, 1.4), ...[0, 1].map((i) => path(`M${12 + i * 14} 72 l10 -3 l0 6 Z M${14 + i * 14} 72 c4 -5 10 -5 12 0 c-2 5 -8 5 -12 0`, '#8fb3cc', C.ink, 1)),
-    rect(44, 76, 32, 24, '#f6e3b0', 2, C.ink, 1.4), path('M48 74 L60 66 L72 74 Z', C.yellow, C.ink, 1.2), circle(56, 72, 1.4, '#d3a33a', null), circle(64, 71, 1.4, '#d3a33a', null),
-    rect(78, 76, 34, 24, '#dcefd2', 2, C.ink, 1.4), circle(86, 71, 4, C.red, C.ink, 1), circle(95, 71, 4, C.orange, C.ink, 1), path('M102 74 L106 64 L108 74 Z', C.green, C.ink, 1), person(60, 112, 0.36, { top: HL })),
   // ockerpris: a tiny water bottle with a huge price tag, the shocked buyer; the grey bottle beside it has a small one
   'rkult.ockerpris': all(rect(0, 0, 120, 112, '#fdf3e7', 0, null), at(54, 100, 1.4, rect(-7, -26, 14, 28, '#bfe3f5', 4, C.ink, 1.6), rect(-4, -32, 8, 7, C.sky, 2, C.ink, 1.3)), tag(62, 46, 54, 24, '999', 14, C.red),
     faded(at(20, 100, 1.4, rect(-7, -26, 14, 28, '#bfe3f5', 4, C.ink, 1.6), rect(-4, -32, 8, 7, C.sky, 2, C.ink, 1.3)), tag(8, 40, 26, 14, '10', 8, C.grey)), bust(96, 90, 0.7, { top: HL, face: 'o' }), num(80, 76, '!', 14, C.red), line('M4 112 L116 112', C.grey2, 2)),
@@ -257,12 +251,6 @@ const M6: Record<string, Svg> = {
   // fantastisk: a traveller with both arms up in front of a huge sunset over the sea; sparkles all around
   'rkult.fantastisk': all(rect(0, 0, 120, 112, '#ffd9a8', 0, null), circle(60, 70, 26, HL, null), rect(0, 70, 120, 42, '#3f7fb5', 0, null), line('M10 78 L40 78 M70 84 L110 84 M30 92 L80 92', '#9fc7e6', 1.6),
     rect(0, 96, 120, 16, '#c9a46a', 0, null), person(60, 110, 0.6, { top: C.purple, face: 'grin' }, [[-18, -60], [18, -60]]), star(22, 22, 6, C.white), star(98, 18, 5, C.white), star(84, 40, 3.4, C.white), star(34, 44, 3.4, C.white)),
-  // hisnande: from the edge of a high cliff the traveller looks straight down to the sea far below; dizzy spirals
-  'rkult.hisnande': all(rect(0, 0, 120, 112, SKY, 0, null), rect(0, 100, 120, 12, '#3f7fb5', 0, null), path('M0 28 L56 28 L50 50 L56 70 L46 112 L0 112 Z', '#a7a39a', C.ink, 1.8), path('M0 28 L56 28 L56 34 L0 34 Z', GRASS, C.ink, 1.2),
-    person(44, 28, 0.36, { top: HL, face: 'o' }), line('M54 30 L80 100', HL, 1.4, '3 3'), path('M84 100 l6 -3 l6 3', 'none', C.white, 1.4), ...[[30, 10], [62, 10]].map(([x, y]) => path(`M${x} ${y} a3 3 0 1 1 3 3 a5 5 0 1 1 -5 -5`, 'none', C.ink, 1.2)), plane(96, 30, 0.6, 0)),
-  // uppleva (vara med om): the traveller with a backpack, and around her one experience after another appears – mountain, temple, a bowl of food
-  'rkult.uppleva': all(rect(0, 0, 120, 112, SKY, 0, null), rect(0, 90, 120, 22, GRASS, 0, null), person(60, 108, 0.7, { top: HL, face: 'grin' }), rect(52, 66, 16, 18, C.green, 4, C.ink, 1.2),
-    appear('rk-upp1', 0, mountain(22, 46, 1.2)), appear('rk-upp2', 25, temple(100, 50, 1.1)), appear('rk-upp3', 50, circle(60, 22, 13, C.white, C.ink, 1.4), bowl(60, 24, 0.9)), ground),
   // minne (något man minns): an old man with a photo in his hands; in his cloud the same summer beach long ago
   'rkult.minne.3': all(rect(0, 0, 120, 112, WALL, 0, null), sitter(30, 92, 0.9, { top: C.purple, old: true, face: 'smile' }, [[16, -16], [20, -18]]), rect(40, 66, 16, 12, C.white, 1, C.ink, 1.2), rect(42, 68, 12, 8, '#9fc7e6', 0, null),
     think(80, 32, 34, 24, 44, 52, rect(50, 16, 60, 32, '#f3e2b5', 0, null), rect(50, 36, 60, 12, WATER, 0, null), sunAt(98, 22, 4), person(68, 40, 0.3, { top: HL }), person(80, 40, 0.22, { top: C.yellow })), line('M4 112 L116 112', C.grey2, 2)),
