@@ -379,13 +379,20 @@ const M7: Record<string, Svg> = {
   'advnt.nedkylning': all(rect(0, 0, 120, 112, '#dbe7f0', 0, null), line('M4 20 L24 20 M6 30 L22 30', C.grey, 1.6),
     waShake('ad-ned', person(50, 108, 0.9, { top: '#6f8fae', face: 'cold' }, [[8, -40], [-8, -40]])), line('M30 64 l-2 6 M70 60 l-2 6', '#2f7fb8', 1.6),
     at(96, 58, 1, rect(-6, -40, 12, 70, C.white, 6, C.ink, 1.6), circle(0, 30, 10, '#2f7fb8', C.ink, 1.6), g('translate(0 28)', moving('ad-term', '0%,10%{transform:scale(1,2.6)}70%,100%{transform:scale(1,1)}', { dur: 3.2 }, rect(-3, -22, 6, 22, '#2f7fb8', 2, null))), line('M6 -30 L10 -30 M6 -16 L10 -16 M6 -2 L10 -2', C.ink, 1.2)), ground),
-  // trygg (symbol): a small child sleeps calmly in an adult's arms; beside it a grey child alone in the same room, worried, with a tear
-  'advnt.trygg.1': all(rect(0, 0, 120, 112, '#f6efe4', 0, null),
-    path('M8 112 C8 80 20 70 44 70 C68 70 80 80 80 112 Z', C.purple, C.ink, 1.8), rect(40, 60, 8, 12, C.skin, 2, null), g('translate(44 46) scale(1.5)', headOf({ long: true, face: 'smile' })),
-    path('M16 92 C24 78 50 76 66 86 C70 96 56 102 40 102 C26 102 16 100 16 92 Z', HL, C.ink, 1.6),
-    circle(60, 82, 9, C.skin, C.ink, 1.4), path('M52 80 C52 72 68 72 68 80 C64 76 56 76 52 80 Z', C.hair, null), line('M55 83 L58 83 M62 83 L65 83', C.ink, 1.3), line('M58 87 Q60 88.5 62 87', C.ink, 1.1),
-    path('M22 96 C30 104 52 104 64 94', 'none', C.ink, 6), path('M22 96 C30 104 52 104 64 94', 'none', C.purple, 4), handAt(66, 93),
-    faded(person(100, 110, 0.75, { face: 'worry' }, [[-6, -46], [6, -46]], 3)), path('M96 64 C95 69 99 69 98 64 L97 60 Z', '#5aa7d6', C.ink, 0.8), path('M104 64 C103 69 107 69 106 64 L105 60 Z', '#5aa7d6', C.ink, 0.8)),
+  // trygg (manual track): two panels, the same paddler in the same kayak on the lake. Left, grey: alone, tense – stiff
+  // shoulders, worried mouth, sweat drops, a big heart that beats fast. Right, in colour: a friend paddles close beside her,
+  // she breathes slowly, eyes soft, smiling, the heart small and calm.
+  'advnt.trygg.1': all(rect(0, 0, 120, 112, '#f6f2ea', 0, null),
+    faded(rect(2, 6, 56, 100, '#cfd6dc', 4, C.ink, 1.6), rect(3, 70, 54, 35, '#9aa8b4', 0, null), line('M6 80 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', C.ink, 1.2),
+      at(30, 84, 1, path('M-26 -2 C-16 6 16 6 26 -2 C16 -6 -16 -6 -26 -2 Z', C.grey, C.ink, 1.6), path('M-12 -2 L-12 -26 L12 -26 L12 -2 Z', C.grey, C.ink, 1.6), line('M-12 -22 L-18 -8 M12 -22 L18 -8', C.ink, 4), g('translate(0 -38) scale(1.3)', headOf({ face: 'worry' })))),
+    faded(path('M14 34 C12 38 16 38 15 34 L14.5 31 Z M46 32 C44 36 48 36 47 32 L46.5 29 Z', '#5aa7d6', C.ink, 0.6), line('M8 44 l-3 -2 M8 50 l-4 0 M52 44 l3 -2 M52 50 l4 0', C.ink, 1.2)),
+    moving('ad-trygg', '0%,40%,100%{transform:scale(1)}20%,60%{transform:scale(1.25)}', { dur: 0.7, spin: true }, at(30, 18, 1, path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', '#8b9199', C.ink, 1.4))),
+    rect(62, 6, 56, 100, '#dff0fa', 4, C.ink, 1.6), rect(63, 70, 54, 35, WATER, 0, null), line('M66 80 q5 -4 10 0 t10 0 t10 0 t10 0 t10 0', '#5aa7d6', 1.2),
+    at(104, 78, 0.24, kayakSide(C.yellow), g('translate(0 -8)', sitter({ top: C.green, vest: true }, [-12, -14], [12, -16]))),
+    at(80, 92, 0.85, path('M-26 -2 C-16 6 16 6 26 -2 C16 -6 -16 -6 -26 -2 Z', C.yellow, C.ink, 1.6), path('M-12 -2 L-12 -26 L12 -26 L12 -2 Z', HL, C.ink, 1.6), line('M-12 -22 L-20 -10 M12 -22 L20 -10', C.ink, 4), line('M-12 -22 L-20 -10 M12 -22 L20 -10', HL, 2.4),
+      g('translate(0 -38) scale(1.3)', circle(0, 0, 8, C.skin, C.ink, 1.5), path('M-8 -1 C-9 -11 9 -11 8 -1 C5 -6 -5 -6 -8 -1 Z', C.hair, C.ink, 1.1), line('M-4.5 -0.5 Q-3 0.8 -1.5 -0.5 M1.5 -0.5 Q3 0.8 4.5 -0.5', C.ink, 1.2), line('M-3 3.5 Q0 6 3 3.5', C.ink, 1.3))),
+    line('M100 34 C104 32 106 34 110 32 M100 40 C104 38 106 40 110 38', '#5aa7d6', 1.4),
+    at(86, 18, 0.6, path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.6))),
 };
 
 export const ADVENTURE_MOTIFS: Record<string, Svg> = { ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7 };
