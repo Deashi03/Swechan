@@ -142,12 +142,14 @@ const M1: Record<string, Svg> = {
     rect(92, 84, 18, 24, C.red, 3, C.ink, 1.6), line('M96 84 L96 76 L106 76 L106 84', C.ink, 1.8), circle(96, 110, 2.4, C.dark, null), circle(106, 110, 2.4, C.dark, null), ground),
   // kyrka: a white country church with its tower and cross, a few gravestones beside it
   'sevrd.kyrka': all(sky(), church(26, 108, 1.15), path('M0 108 L120 108 L120 112 L0 112 Z', '#a7c98c', null), ...[8, 16].map((x) => path(`M${x - 3} 108 L${x - 3} 100 C${x - 3} 96 ${x + 3} 96 ${x + 3} 100 L${x + 3} 108 Z`, C.grey2, C.ink, 1)), leafy(110, 108, 0.8), ground),
-  // berömd: everyone thinks of the same tower – lots of heads, every thought bubble shows it, stars round it;
-  // the plain grey house on the left: nobody thinks of it
-  'sevrd.berömd': all(faded(cottage(4, 108, 0.7, C.grey, C.grey2)), path('M58 108 L64 48 L70 48 L76 108 Z', HL, C.ink, 1.8), path('M60 48 L67 30 L74 48 Z', HL, C.ink, 1.6), rect(62, 68, 10, 6, C.white, 1, C.ink, 1), line('M67 30 L67 22', C.ink, 1.6),
-    star(52, 34, 4, C.yellow), star(84, 30, 4, C.yellow), star(90, 52, 3, C.yellow), star(46, 56, 3, C.yellow),
-    ...([[38, 84], [96, 84], [108, 100], [30, 100]] as Pt[]).map(([x, y], i) => all(head(x, y, [C.green, C.sky, C.purple, C.red][i]!, C.hair, 0.9), thought(x + (x < 60 ? -6 : 6), y - 26, 9, [x + (x < 60 ? -2 : 2), y - 10],
-      path(`M${x + (x < 60 ? -6 : 6) - 3} ${y - 20} L${x + (x < 60 ? -6 : 6) - 1} ${y - 32} L${x + (x < 60 ? -6 : 6) + 1} ${y - 32} L${x + (x < 60 ? -6 : 6) + 3} ${y - 20} Z`, HL, C.ink, 0.8)))), ground),
+  // berömd: the same orange tower is recognised everywhere – on a postcard, on the TV, on a phone and in the thoughts of
+  // people all round the globe; the grey house below is unknown: its only viewer has a question mark
+  'sevrd.berömd': all(g('translate(6 14) scale(0.9)', circle(60, 60, 25, '#8cc7e8', C.ink, 1.8), path('M44 48 C50 40 58 44 56 52 C54 58 46 58 44 48 Z M62 62 C70 58 78 62 76 72 C72 80 64 76 62 62 Z M52 70 C56 68 58 74 54 76 Z', '#7fbf7f', C.ink, 1)),
+    ...([[6, 6, 'card'], [84, 6, 'tv']] as [number, number, string][]).map(([x, y, k]) => k === 'card' ? all(rect(x, y, 30, 22, C.white, 2, C.ink, 1.6), rect(x + 3, y + 3, 24, 16, '#dff0fa', 1, null), path(`M${x + 13} ${y + 19} L${x + 14.5} ${y + 7} L${x + 15.5} ${y + 7} L${x + 17} ${y + 19} Z`, HL, C.ink, 0.8), line(`M${x + 15} ${y + 7} L${x + 15} ${y + 4}`, C.ink, 0.8))
+      : all(rect(x, y, 30, 22, C.dark, 3, C.ink, 1.6), rect(x + 3, y + 3, 24, 16, '#bfe3f5', 1, null), path(`M${x + 13} ${y + 19} L${x + 14.5} ${y + 7} L${x + 15.5} ${y + 7} L${x + 17} ${y + 19} Z`, HL, C.ink, 0.8), line(`M${x + 10} ${y + 22} L${x + 8} ${y + 26} M${x + 20} ${y + 22} L${x + 22} ${y + 26}`, C.ink, 1.2))),
+    ...([[60, 40, 0, -12], [26, 76, -14, -10], [94, 76, 14, -10]] as [number, number, number, number][]).map(([x, y, dx, dy]) => all(head(x, y, C.green, C.hair, 0.7), thought(x + dx, y + dy - 12, 8, [x + dx * 0.3, y - 6], path(`M${x + dx - 2.5} ${y + dy - 6} L${x + dx - 0.6} ${y + dy - 18} L${x + dx + 0.6} ${y + dy - 18} L${x + dx + 2.5} ${y + dy - 6} Z`, HL, C.ink, 0.6)))),
+    rect(96, 88, 14, 22, C.dark, 3, C.ink, 1.4), rect(98, 91, 10, 16, '#bfe3f5', 1, null), path('M101.5 106 L102.6 94 L103.4 94 L104.5 106 Z', HL, C.ink, 0.6),
+    faded(cottage(8, 110, 0.55, C.grey, C.grey2), head(44, 100, C.grey, C.grey, 0.7), circle(44, 84, 6, C.white, C.ink, 1.2), num(44, 88, '?', 9, C.grey)), ground),
   // guidad tur: the guide walks first and holds up a little flag; the group follows her past the ruin
   'sevrd.guidad-tur': all(sky(), path('M70 112 L70 66 L74 70 L78 60 L82 68 L86 64 L86 84 L96 84 L96 62 L100 67 L104 56 L108 64 L112 60 L112 112 Z', '#c9c2b4', C.ink, 1.6), path('M88 112 L88 98 C88 92 94 92 94 98 L94 112 Z', C.dark, null),
     fig(58, 0.7, { top: HL, hs: 'bun', face: 'open', l: [-14, -27], r: [10, -76], rm: [16, -56] }), flag(65, 52, HL, 18), bubble(74, 20, 22, 14, [64, 52], line('M79 27 L91 27', C.grey, 1.4)),
@@ -218,9 +220,12 @@ const M4: Record<string, Svg> = {
   'sevrd.topp.2': all(sky(), mountain(60, 112, 116, 92, '#8a9bb0', false), path('M48 32 L60 20 L72 32 Z', '#a8b6c6', null), circle(60, 22, 9, 'none', HL, 2.6),
     path('M55 22 L65 22 L63 17 L57 17 Z', C.grey, C.ink, 1), flag(60, 17, HL, 12), fig(72, 0.22, { gy: 30, top: C.red, l: [-14, -76], r: [14, -76], face: 'grin' }),
     ellipse(20, 70, 14, 5, C.white, null), ellipse(100, 64, 16, 5, C.white, null), ground),
-  // hisnande: at the very edge of an enormous drop – a tiny person, mouth wide open, the canyon goes down and down
-  'sevrd.hisnande': all(sky(), path('M0 40 L44 40 L44 120 L0 120 Z', '#9b8a74', C.ink, 2), path('M120 30 L84 30 L84 120 L120 120 Z', '#9b8a74', C.ink, 2), rect(44, 100, 40, 20, '#5c86b3', 0, null),
-    line('M48 50 L48 92 M80 46 L80 92', '#7a6a56', 1.2, '4 4'), path('M60 66 L64 76 L68 66 M60 80 L64 90 L68 80', 'none', HL, 2.4), fig(36, 0.4, { gy: 40, top: HL, face: 'wow', l: [-14, -60], r: [14, -60] }), star(22, 12, 3, C.yellow), star(50, 10, 3, C.yellow), bird(70, 60, 0.8)),
+  // hisnande: the feeling – she catches her breath at an enormous view: wide eyes, open mouth, hand on the heart,
+  // sparkles round her head, while the mountains and the deep fjord stretch away to the horizon
+  'sevrd.hisnande': all(rect(0, 0, 120, 120, '#cfe8f7', 0, null), mountain(18, 70, 50, 56), mountain(56, 70, 60, 66), mountain(102, 70, 56, 52), path('M0 70 L120 70 L120 120 L0 120 Z', '#6aa0c8', null),
+    path('M0 70 C20 76 30 90 26 120 L0 120 Z M120 70 C100 78 92 92 96 120 L120 120 Z', '#7a6a56', C.ink, 1.4), sunDisk(98, 14, 5),
+    bust(60, 80, 1.2, { top: HL, hs: 'long', face: 'wow' }), arm([48, 112], [58, 100], HL, [42, 106]),
+    line('M40 70 L34 66 M42 62 L36 56 M78 70 L84 66 M76 62 L82 56', C.gold, 2), star(30, 80, 3.4, C.yellow), star(90, 80, 3.4, C.yellow), star(60, 60, 3.6, C.yellow)),
   // panorama: from the summit you see in every direction – lake, town, forest, mountains – along a wide arc
   'sevrd.panorama': all(sky(), mountain(16, 70, 40, 36), mountain(44, 70, 36, 28), mountain(104, 70, 40, 40), rect(0, 70, 120, 42, '#a7c98c', 0, null), ellipse(30, 86, 22, 7, '#8cc7e8', C.ink, 1.2),
     ...[74, 82, 90].map((x, i) => rect(x, 78 - i * 2, 6, 8 + i * 2, [C.red, C.white, C.yellow][i]!, 1, C.ink, 1)), pine(104, 92, 0.5), pine(112, 94, 0.5), pine(96, 94, 0.5),
@@ -278,13 +283,17 @@ const M6: Record<string, Svg> = {
   'sevrd.populär': all(sky(), faded(path('M4 112 L22 40 L30 40 L28 112 Z', '#d9cfb8', null), pine(12, 60, 0.6, C.grey)), path('M40 112 L70 30 L84 30 L116 112 Z', '#e6d3b3', null),
     ...([[74, 50, C.green, 0.16], [80, 62, C.yellow, 0.19], [70, 72, C.purple, 0.22], [88, 82, HL, 0.25], [64, 92, C.green, 0.28], [96, 100, C.sky, 0.31], [58, 112, C.red, 0.34], [86, 112, C.purple, 0.34]] as [number, number, string, number][]).map(([x, y, c, k]) => fig(x, k, { gy: y, top: c, pack: C.dark, face: 'grin' })),
     ...[[56, 30], [74, 18], [94, 30]].map(([x, y]) => path(`M${x} ${y! + 6} C${x! - 8} ${y} ${x! - 6} ${y! - 6} ${x} ${y! - 2} C${x! + 6} ${y! - 6} ${x! + 8} ${y} ${x} ${y! + 6} Z`, C.red, C.ink, 1)), ground),
-  // lättvandrad: a flat, smooth path by the lake – an adult and a child walk easily, a tick
-  'sevrd.lättvandrad': all(sky(), rect(0, 82, 120, 30, '#b9d99a', 0, null), path('M0 100 L120 100 L120 108 L0 108 Z', '#e6d3b3', C.ink, 1), ellipse(90, 88, 26, 5, '#8cc7e8', null),
-    fig(46, 0.66, { top: HL, walk: 4, face: 'grin', r: [14, -24] }), fig(64, 0.42, { top: C.yellow, hs: 'long', walk: 3, face: 'grin', l: [-12, -40] }), check(100, 30, 1.4), leafy(14, 100, 0.8)),
-  // krävande: up a steep, stony slope – the hiker bends forward under the rucksack and sweats
-  'sevrd.krävande': all(sky(), path('M0 112 L120 20 L120 112 Z', '#9b8a74', C.ink, 2), ...[[30, 98], [52, 84], [74, 66], [96, 50], [40, 104], [86, 66]].map(([x, y]) => ellipse(x!, y!, 5, 3, C.grey, C.ink, 1)),
-    fig(62, 0.66, { gy: 65, top: HL, pack: C.green, face: 'sad', sweat: true, bend: 28, walk: 5, l: [-10, -30], r: [20, -34] }), path('M22 24 C26 20 30 22 28 26', 'none', C.sky, 1.4),
-    ground),
+  // lättvandrad: the trail itself is easy – wide, flat and smooth, start and goal flags close together; a relaxed walker
+  // strolls with nothing heavy, a tick; small grey reference above: a steep, stony path
+  'sevrd.lättvandrad': all(sky(), rect(0, 76, 120, 36, '#b9d99a', 0, null), path('M0 92 L120 92 L120 108 L0 108 Z', '#efe2c4', C.ink, 1.6), ...[12, 30, 48, 66, 84, 102].map((x) => circle(x, 100, 0.9, '#c9b48f', null)),
+    flag(10, 92, C.green, 14), flag(108, 92, HL, 14), fig(56, 0.62, { gy: 102, top: HL, walk: 4, face: 'grin', l: [-10, -32], r: [10, -32] }), check(96, 50, 1.3),
+    faded(rect(4, 6, 40, 30, C.white, 3, C.ink, 1.4), path('M6 34 L42 10 L42 34 Z', '#9b8a74', C.ink, 1.2), ellipse(22, 26, 3, 2, C.grey, null), ellipse(32, 20, 3, 2, C.grey, null), cross(36, 30, 0.6))),
+  // krävande: the trail itself is hard – long, steep and stony, the summit flag still far away; the hiker bends under a
+  // heavy rucksack and sweats; small grey reference above: an easy, flat path
+  'sevrd.krävande': all(sky(), sunDisk(18, 14, 6), path('M0 112 L60 70 L84 54 L120 18 L120 112 Z', '#9b8a74', C.ink, 2), ...[[24, 100], [44, 90], [70, 72], [96, 50], [34, 108], [80, 70], [108, 36], [56, 86]].map(([x, y]) => ellipse(x!, y!, 5, 3, C.grey, C.ink, 1)),
+    flag(114, 24, C.green, 12), line('M20 106 L60 78 L84 62 L112 30', '#c9b48f', 1.6, '3 3'),
+    fig(52, 0.7, { gy: 76, top: HL, pack: C.dark, face: 'sad', sweat: true, bend: 30, walk: 5, l: [-6, -26], r: [22, -30] }), rect(30, 34, 14, 18, C.dark, 3, C.ink, 1.4),
+    faded(rect(48, 4, 34, 20, C.white, 3, C.ink, 1.2), line('M50 18 L80 18', C.tan, 3), check(74, 11, 0.5)), ground),
   // pilgrimsled: a long winding trail with way-markers leads to an old church on the hill; a walker with a staff
   'sevrd.pilgrimsled': all(sky(), path('M0 112 L0 70 C30 54 60 60 120 50 L120 112 Z', '#b9d99a', null), church(78, 54, 0.5),
     path('M10 112 C40 100 20 86 50 80 C74 76 60 66 88 58', 'none', '#e6d3b3', 7), ...[[34, 100], [44, 82], [68, 70]].map(([x, y]) => all(line(`M${x} ${y} L${x} ${y! - 10}`, C.brown, 2), circle(x!, y! - 11, 3, HL, C.ink, 1))),
