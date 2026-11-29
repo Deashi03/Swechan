@@ -243,16 +243,9 @@ const M3: Record<string, Svg> = {
   'vildn.roddbåt': all(sky('#e6f3fa'), faded(spruce(10, 60, 24), spruce(22, 60, 30), spruce(100, 60, 26), spruce(112, 60, 22)), rect(0, 58, 120, 54, W.water, 0, null), rowboat(60, 80, 1.5, HL), line('M10 100 l14 0 M90 104 l16 0', C.white, 1.4)),
   // åra: one long oar, flat at one end, in orange – the boat it belongs to is grey
   'vildn.åra': all(sky('#e6f3fa'), rect(0, 70, 120, 42, W.water, 0, null), faded(rowboat(78, 84, 1, C.grey, false)), turn(50, 56, -30, rect(-2.4, -44, 4.8, 64, HL, 2, C.ink, 1.4), path('M-7 20 L7 20 L6 42 C3 46 -3 46 -6 42 Z', HL, C.ink, 1.6), rect(-3.4, -44, 6.8, 8, '#a0673d', 2, C.ink, 1))),
-  // fiskekort: a permit card with a fish and a lake on it, held up next to a rod
-  'vildn.fiskekort': all(sky('#eef6e8'), rect(0, 80, 120, 32, W.water, 0, null), turn(60, 52, -6, rect(-34, -22, 68, 44, C.white, 4, HL, 3), rect(-30, -18, 60, 12, W.water, 2, null), fish(-6, -12, 0.7, '#5a8a6a'), num(14, 14, '7', 14, C.navy), line('M-26 4 L0 4 M-26 12 L-6 12', C.grey, 2), circle(22, -2, 6, 'none', C.red, 1.6)),
-    line('M98 112 L112 30', C.brown, 2.4), line('M112 30 L114 60', C.ink, 0.8)),
   // metspö: a simple rod with a line, a float and a hook, lying on the jetty next to a tin of worms
   'vildn.metspö': all(sky('#e6f3fa'), rect(0, 78, 120, 34, W.water, 0, null), jetty(0, 120, 76), line('M10 72 L108 22', HL, 3.2), line('M108 22 L110 50', C.ink, 0.9), float(110, 56, 1.2), line('M110 62 L110 70 C110 74 106 74 106 70', C.ink, 1),
     rect(14, 62, 14, 10, C.silver, 2, C.ink, 1.2), line('M18 62 C16 58 22 56 20 60 M24 62 C26 57 22 56 25 58', C.pink, 1.6)),
-  // myggmedel: she sprays her arm – the mosquitoes turn away
-  'vildn.myggmedel': all(sky('#eef6e8'), rect(0, 100, 120, 12, W.grass, 0, null), fig(40, 108, 0.86, { top: C.green, hs: 'long', bare: true, hL: [-24, -40], eL: [-18, -46], hR: [14, -46], eR: [14, -34] }),
-    at(54, 66, 1, rect(-4, -10, 8, 18, HL, 2, C.ink, 1.4), rect(-2.6, -15, 5.2, 5, C.white, 1, C.ink, 1)), waIn('vn-spray', 8, 4, line('M58 52 C66 48 74 50 80 46 M58 56 C66 56 74 58 82 58', '#9fd3e8', 2, '2 3')),
-    ...[[90, 40], [100, 58], [92, 74]].map(([x, y]) => all(at(x!, y!, 1, line('M-4 0 L4 0 M-2 0 L-4 4 M0 0 L0 4 M2 0 L4 4', C.ink, 1), ellipse(-3, -3, 3, 1.4, '#cfe3ef', C.ink, 0.6), ellipse(3, -3, 3, 1.4, '#cfe3ef', C.ink, 0.6), line('M-4 0 L-9 -1', C.ink, 0.8)), cross(x! + 10, y! - 6, 0.5)))),
 };
 
 // ── 4824 Skärgårdsutflykter ──
