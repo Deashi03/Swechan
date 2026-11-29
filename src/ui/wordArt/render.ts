@@ -292,6 +292,8 @@ const GROUPS: Record<string, () => Promise<Motifs>> = {
   'sevrd.': () => import('./sights').then((m) => m.SIGHTS_MOTIFS),
   'vildn.': () => import('./wildNature').then((m) => m.WILDNATURE_MOTIFS),
   'frilv.': () => import('./outdoorLife').then((m) => m.OUTDOOR_MOTIFS),
+  'rplan.': () => import('./tripPlanning').then((m) => m.TRIPPLAN_MOTIFS),
+  'advnt.': () => import('./adventures').then((m) => m.ADVENTURE_MOTIFS),
   'rkult.': () => import('./travelCulture').then((m) => m.TRAVELCULT_MOTIFS),
   'fix.': () => import('./blindFix').then((m) => m.BLIND_FIX_MOTIFS),
   'manm.': () => import('./manualMath').then((m) => m.MANUAL_MATH_MOTIFS),
