@@ -173,12 +173,6 @@ const M2: Record<string, Svg> = {
     g('translate(78 90)', sitter({ top: C.sky, vest: true }, [-26, -6], [-10, -6])),
     moving('ad-kamrat', '0%,10%{transform:translate(0,14px)}60%,100%{transform:translate(0,0)}', { dur: 3.2 }, g('translate(42 76)', path('M-8 0 L-8 -18 L8 -18 L8 0 Z', C.green, C.ink, 1.4), path('M-8 -18 L-3 -18 L-3 -4 L-8 -4 Z M3 -18 L8 -18 L8 -4 L3 -4 Z', HL, C.ink, 1), g('translate(0 -26)', headOf({ long: true, face: 'open' })))),
     arrowTo(26, 82, 26, 62, HL, 2.4)),
-  // lä: the wind arrows hit one side of the island and make waves; behind it the water is flat and a kayak rests
-  'advnt.lä': all(sky, rect(0, 60, 120, 52, WATER, 0, null), path('M44 64 C48 40 76 40 80 64 Z', '#9fbf88', C.ink, 1.6), pine(56, 54, 0.5), pine(68, 52, 0.45),
-    ...[[6, 40], [6, 56], [6, 72]].map(([x, y], i) => waIn(`ad-la${i}`, -12, 0, arrowTo(x!, y!, x! + 30, y!, C.grey, 2.4))),
-    line('M4 78 q5 -5 10 0 t10 0 t10 0 M4 92 q5 -5 10 0 t10 0 t10 0', '#2f7fb8', 1.6),
-    rect(80, 62, 40, 50, 'rgba(228,87,46,0.12)', 0, null), line('M84 84 L116 84 M86 96 L114 96', '#bfe3f5', 1.4),
-    at(100, 76, 0.42, kayakSide(C.yellow), g('translate(0 -8)', sitter({ top: C.sky, vest: true }, [-14, -10], [14, -10])))),
 };
 
 // ── 4853 Klättring ──

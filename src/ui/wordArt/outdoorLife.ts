@@ -114,11 +114,23 @@ const M1: Record<string, Svg> = {
     line('M34 20 L86 20 M34 32 L86 32 M34 44 L86 44', '#c9bfa8', 1.4, '3 3'), path('M36 62 L84 62 L86 112 L66 112 L60 76 L54 112 L34 112 Z', '#e9e3d6', C.ink, 1.8), line('M38 72 L82 72 M38 86 L56 86 M64 86 L82 86 M38 100 L55 100 M65 100 L83 100', '#c9bfa8', 1.4, '3 3'),
     rect(34, 106, 20, 6, '#d6cdb9', 1, C.ink, 1.2), rect(66, 106, 20, 6, '#d6cdb9', 1, C.ink, 1.2)),
   // lager på lager: three layers inside each other – the thin white base, the green fleece, the orange shell outside
-  'frilv.lager-på-lager': all(
-    path('M30 20 L50 12 C54 18 66 18 70 12 L90 20 L114 70 L100 76 L90 54 L90 110 L30 110 L30 54 L20 76 L6 70 Z', HL, C.ink, 2),
-    path('M44 22 L54 16 C56 22 64 22 66 16 L76 22 L76 110 L44 110 Z', C.green, C.ink, 1.8), path('M60 18 L44 22 L52 110 L44 110 Z', HL, C.ink, 1.4), path('M60 18 L76 22 L68 110 L76 110 Z', HL, C.ink, 1.4),
-    path('M54 24 L58 20 C59 23 61 23 62 20 L66 24 L64 110 L56 110 Z', '#f2efe8', C.ink, 1.4), path('M56 24 L52 110 L56 110 Z M64 24 L68 110 L64 110 Z', C.green, null),
-    line('M60 26 L60 104', C.grey2, 1, '2 2'), rect(86, 62, 8, 4, C.green, 1, C.ink, 1), rect(26, 62, 8, 4, C.green, 1, C.ink, 1)),
+  'frilv.lager-på-lager': ((): Svg => {
+    // one garment: body + sleeves, `w` = thickness (wider outline), optional hood and zip
+    const top = (x: number, y: number, s: number, col: string, w: number, hood = false, zip = false): Svg => at(x, y, s,
+      hood ? path('M-9 -24 C-12 -36 12 -36 9 -24 Z', col, C.ink, 1.4) : '',
+      path(`M${-10 - w} -24 L${10 + w} -24 L${22 + w} 2 L${14 + w} 6 L${8 + w} -8 L${8 + w} 22 L${-8 - w} 22 L${-8 - w} -8 L${-14 - w} 6 L${-22 - w} 2 Z`, col, C.ink, 1.6),
+      path('M-5 -24 C-3 -19 3 -19 5 -24', 'none', C.ink, 1.2), zip ? line('M0 -22 L0 22', C.ink, 1.4) : '', w > 2 ? line(`M${-6 - w} 0 L${6 + w} 0 M${-6 - w} 10 L${6 + w} 10`, 'rgba(0,0,0,0.15)', 1.4, '2 2') : '');
+    // the hiker in the middle wears all three: shell open over fleece, fleece open over the white base layer
+    const worn = at(60, 84, 1,
+      appear('fl-lag3', 60, path('M-20 -22 L20 -22 L34 6 L25 11 L17 -4 L17 26 L-17 26 L-17 -4 L-25 11 L-34 6 Z', HL, C.ink, 1.8), path('M-8 -32 C-12 -44 12 -44 8 -32', 'none', C.ink, 1.4)),
+      appear('fl-lag2', 35, path('M-15 -22 L15 -22 L27 4 L20 8 L13 -4 L13 26 L-13 26 L-13 -4 L-20 8 L-27 4 Z', C.green, C.ink, 1.6)),
+      path('M-10 -22 L10 -22 L20 2 L15 5 L9 -4 L9 26 L-9 26 L-9 -4 L-15 5 L-20 2 Z', '#f6f3ec', C.ink, 1.4),
+      appear('fl-lag2b', 35, path('M-15 -22 L-4 -22 L-4 26 L-13 26 Z M15 -22 L4 -22 L4 26 L13 26 Z', C.green, C.ink, 1.4)),
+      appear('fl-lag3b', 60, path('M-20 -22 L-9 -22 L-9 26 L-17 26 Z M20 -22 L9 -22 L9 26 L17 26 Z', HL, C.ink, 1.6)),
+      circle(0, -32, 9, C.skin, C.ink, 1.6), path('M-9 -33 C-10 -44 10 -44 9 -33 C5 -38 -5 -38 -9 -33 Z', C.hair, C.ink, 1.1), circle(-3, -32, 1.1, C.ink, null), circle(3, -32, 1.1, C.ink, null), line('M-3 -28 Q0 -26 3 -28', C.ink, 1.2));
+    return all(rect(4, 4, 112, 34, '#efe6d3', 4, null), top(20, 24, 0.5, '#f6f3ec', 0), num(40, 27, '+', 12), top(60, 24, 0.5, C.green, 4, false, true), num(80, 27, '+', 12), top(100, 24, 0.5, HL, 7, true, true),
+      line('M60 40 L60 48', C.ink, 2), path('M55 46 L60 52 L65 46 Z', C.ink, null), worn, line('M4 112 L116 112', C.grey2, 2));
+  })(),
   // vattenflaska: a full water bottle with a drop
   'frilv.vattenflaska': all(bottle(60, 104, 2.6, HL), path('M96 28 C96 36 104 36 104 28 C104 24 100 20 100 16 C100 20 96 24 96 28 Z', WATER, C.ink, 1.4), ground),
   // myggmedel: a spray on the forearm – the mosquitoes turn away, one crossed out
