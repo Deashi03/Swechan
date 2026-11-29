@@ -142,14 +142,16 @@ const M1: Record<string, Svg> = {
     rect(92, 84, 18, 24, C.red, 3, C.ink, 1.6), line('M96 84 L96 76 L106 76 L106 84', C.ink, 1.8), circle(96, 110, 2.4, C.dark, null), circle(106, 110, 2.4, C.dark, null), ground),
   // kyrka: a white country church with its tower and cross, a few gravestones beside it
   'sevrd.kyrka': all(sky(), church(26, 108, 1.15), path('M0 108 L120 108 L120 112 L0 112 Z', '#a7c98c', null), ...[8, 16].map((x) => path(`M${x - 3} 108 L${x - 3} 100 C${x - 3} 96 ${x + 3} 96 ${x + 3} 100 L${x + 3} 108 Z`, C.grey2, C.ink, 1)), leafy(110, 108, 0.8), ground),
-  // berömd: the same orange tower is recognised everywhere – on a postcard, on the TV, on a phone and in the thoughts of
-  // people all round the globe; the grey house below is unknown: its only viewer has a question mark
-  'sevrd.berömd': all(g('translate(6 14) scale(0.9)', circle(60, 60, 25, '#8cc7e8', C.ink, 1.8), path('M44 48 C50 40 58 44 56 52 C54 58 46 58 44 48 Z M62 62 C70 58 78 62 76 72 C72 80 64 76 62 62 Z M52 70 C56 68 58 74 54 76 Z', '#7fbf7f', C.ink, 1)),
-    ...([[6, 6, 'card'], [84, 6, 'tv']] as [number, number, string][]).map(([x, y, k]) => k === 'card' ? all(rect(x, y, 30, 22, C.white, 2, C.ink, 1.6), rect(x + 3, y + 3, 24, 16, '#dff0fa', 1, null), path(`M${x + 13} ${y + 19} L${x + 14.5} ${y + 7} L${x + 15.5} ${y + 7} L${x + 17} ${y + 19} Z`, HL, C.ink, 0.8), line(`M${x + 15} ${y + 7} L${x + 15} ${y + 4}`, C.ink, 0.8))
-      : all(rect(x, y, 30, 22, C.dark, 3, C.ink, 1.6), rect(x + 3, y + 3, 24, 16, '#bfe3f5', 1, null), path(`M${x + 13} ${y + 19} L${x + 14.5} ${y + 7} L${x + 15.5} ${y + 7} L${x + 17} ${y + 19} Z`, HL, C.ink, 0.8), line(`M${x + 10} ${y + 22} L${x + 8} ${y + 26} M${x + 20} ${y + 22} L${x + 22} ${y + 26}`, C.ink, 1.2))),
-    ...([[60, 40, 0, -12], [26, 76, -14, -10], [94, 76, 14, -10]] as [number, number, number, number][]).map(([x, y, dx, dy]) => all(head(x, y, C.green, C.hair, 0.7), thought(x + dx, y + dy - 12, 8, [x + dx * 0.3, y - 6], path(`M${x + dx - 2.5} ${y + dy - 6} L${x + dx - 0.6} ${y + dy - 18} L${x + dx + 0.6} ${y + dy - 18} L${x + dx + 2.5} ${y + dy - 6} Z`, HL, C.ink, 0.6)))),
-    rect(96, 88, 14, 22, C.dark, 3, C.ink, 1.4), rect(98, 91, 10, 16, '#bfe3f5', 1, null), path('M101.5 106 L102.6 94 L103.4 94 L104.5 106 Z', HL, C.ink, 0.6),
-    faded(cottage(8, 110, 0.55, C.grey, C.grey2), head(44, 100, C.grey, C.grey, 0.7), circle(44, 84, 6, C.white, C.ink, 1.2), num(44, 88, '?', 9, C.grey)), ground),
+  // berömd (manual track, drawn by hand): a person everybody knows – the singer with the purple bun is mobbed by fans
+  // with phones and an autograph book, her face is on the big poster and on the TV; below right, an ordinary grey
+  // person walks past and nobody looks at him
+  'sevrd.berömd': all(rect(2, 2, 116, 70, '#fdf1e4', 4, C.ink, 1.6),
+    bust(60, 22, 1, { top: HL, hair: C.purple, hs: 'bun', face: 'grin' }), arm([48, 46], [36, 30], HL, [40, 44]),
+    ...([[14, 62, C.green, -8], [30, 66, C.sky, 0], [90, 66, C.red, 0], [106, 62, C.yellow, 8]] as [number, number, string, number][]).map(([x, y, c, d]) => all(head(x, y - 6, c, C.hair, 0.8), turn(x + d * 0.5, y - 24, d, rect(-4, -6, 8, 12, C.dark, 1.5, C.ink, 1), rect(-3, -4.5, 6, 8, '#bfe3f5', 1, null)), line(`M${x + d * 0.5 - 4} ${y - 33} L${x + d * 0.5 - 6} ${y - 37} M${x + d * 0.5} ${y - 34} L${x + d * 0.5} ${y - 39} M${x + d * 0.5 + 4} ${y - 33} L${x + d * 0.5 + 6} ${y - 37}`, C.gold, 1.4))),
+    rect(70, 34, 14, 10, C.white, 1, C.ink, 1.2), line('M77 34 L77 44', C.grey, 0.8), line('M84 30 L76 40', C.navy, 1.6), arm([96, 58], [84, 42], C.purple, [94, 46]),
+    rect(2, 76, 54, 40, '#e9e1d2', 3, C.ink, 1.4), rect(8, 80, 30, 32, C.white, 1, C.ink, 1.4), bust(23, 92, 0.55, { top: HL, hair: C.purple, hs: 'bun', face: 'grin' }),
+    rect(40, 88, 14, 11, C.dark, 2, C.ink, 1.2), rect(41.5, 89.5, 11, 8, '#bfe3f5', 1, null), circle(47, 92.5, 1.8, C.purple, null), path('M44.5 97 C44.5 94 49.5 94 49.5 97 Z', HL, null), line('M44 99 L42 103 M50 99 L52 103', C.ink, 1),
+    rect(62, 76, 56, 40, '#eef0f2', 3, C.ink, 1.4), faded(fig(90, 0.4, { gy: 112, top: C.grey, bot: C.grey, face: 'flat', walk: 3 }))),
   // guidad tur: the guide walks first and holds up a little flag; the group follows her past the ruin
   'sevrd.guidad-tur': all(sky(), path('M70 112 L70 66 L74 70 L78 60 L82 68 L86 64 L86 84 L96 84 L96 62 L100 67 L104 56 L108 64 L112 60 L112 112 Z', '#c9c2b4', C.ink, 1.6), path('M88 112 L88 98 C88 92 94 92 94 98 L94 112 Z', C.dark, null),
     fig(58, 0.7, { top: HL, hs: 'bun', face: 'open', l: [-14, -27], r: [10, -76], rm: [16, -56] }), flag(65, 52, HL, 18), bubble(74, 20, 22, 14, [64, 52], line('M79 27 L91 27', C.grey, 1.4)),
