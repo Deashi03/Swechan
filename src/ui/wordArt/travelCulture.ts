@@ -121,15 +121,16 @@ const M1: Record<string, Svg> = {
   'rkult.be-om-lov': all(rect(0, 0, 120, 112, SKY, 0, null), rect(0, 80, 120, 32, GRASS, 0, null), person(30, 108, 0.8, { top: HL }, [[0, -28], [6, -26]]), camera(30, 85, 0.9),
     say(32, 22, 34, 24, 34, 40, camera(26, 22, 0.7, C.grey), num(41, 27, '?', 13, C.navy)), person(86, 108, 0.82, { top: C.green, long: true }), person(104, 108, 0.48, { top: C.yellow, hair: '#6b4a2b' }),
     appear('rk-lov', 45, check(98, 26, 1.1))),
-  // belevad: a man in jacket and bow tie sits upright at a formally laid table – napkin on the lap, knife and fork held correctly on each side of the plate, glass and candle in place; small gold stars
-  'rkult.belevad': all(rect(0, 0, 120, 112, '#f4ecdf', 0, null), rect(0, 0, 120, 30, '#e6d6bd', 0, null),
-    path('M36 92 C36 62 46 56 60 56 C74 56 84 62 84 92 Z', C.navy, C.ink, 1.8), path('M54 56 L60 70 L66 56 Z', C.white, C.ink, 1.2), path('M55 60 L60 63 L55 66 Z M65 60 L60 63 L65 66 Z', C.red, C.ink, 0.9),
-    rect(57, 48, 6, 9, C.skin, 2, null), g('translate(60 38) scale(1.25)', headOf({ face: 'smile' })),
-    line('M42 66 L30 80', C.ink, 7), line('M42 66 L30 80', C.navy, 5), line('M78 66 L90 80', C.ink, 7), line('M78 66 L90 80', C.navy, 5),
-    rect(0, 82, 120, 30, C.white, 0, C.ink, 1.6), ellipse(60, 94, 18, 6, C.white, C.ink, 1.6), ellipse(60, 94, 11, 3.6, '#f2e6d0', C.ink, 1),
-    line('M30 76 L30 100 M27 76 L27 82 M33 76 L33 82', C.grey, 1.6), line('M90 76 L90 100', C.grey, 2), circle(30, 80, 3.4, C.skin, C.ink, 1.2), circle(90, 80, 3.4, C.skin, C.ink, 1.2),
-    path('M100 66 L110 66 L107 76 L103 76 Z', '#dbeef8', C.ink, 1.2), line('M105 76 L105 86 M101 86 L109 86', C.ink, 1.2), rect(12, 64, 5, 20, C.white, 1, C.ink, 1), path('M14.5 56 C17 60 17 62 14.5 64 C12 62 12 60 14.5 56 Z', HL, null),
-    path('M44 104 L76 104 L72 112 L48 112 Z', '#e9f0f6', C.ink, 1.2), star(100, 16, 4.4, C.gold), star(110, 30, 3, C.gold), star(20, 20, 3, C.gold)),
+  // belevad (manual track): two panels of the same dinner. Left: when the hostess brings the dish, the guest stands up and bows a little – green tick. Right (grey): another guest stays seated with his elbows on the table and has already started eating – red cross
+  'rkult.belevad': all(rect(0, 0, 120, 112, C.white, 0, null),
+    rect(2, 6, 56, 100, '#fff3e0', 4, HL, 2.6), line('M40 8 L40 22', C.ink, 1.2), path('M33 30 L47 30 L43 22 L37 22 Z', C.yellow, C.ink, 1.2),
+    rect(26, 70, 30, 4, C.brown, 1, C.ink, 1.2), line('M29 74 L29 104 M53 74 L53 104', C.brown, 2), ellipse(46, 68, 7, 2.4, C.white, C.ink, 1),
+    person(14, 104, 0.72, { top: C.purple, long: true, skirt: true }, [[12, -34], [16, -34]]), ellipse(25, 80, 8, 2.6, C.white, C.ink, 1), path('M19 79 C21 74 29 74 31 79 Z', '#e0853a', C.ink, 0.8),
+    g('translate(42 104) rotate(-12)', person(0, 0, 0.74, { top: C.navy, face: 'smile' }, [[-6, -28], [6, -28]])), check(46, 46, 0.8),
+    faded(rect(62, 6, 56, 100, '#f2f2f2', 4, C.ink, 1.8), line('M100 8 L100 22', C.ink, 1.2), path('M93 30 L107 30 L103 22 L97 22 Z', C.yellow, C.ink, 1.2),
+      rect(96, 86, 18, 3, C.brown, 1, C.ink, 1), line('M98 89 L98 104 M112 89 L112 104', C.brown, 2), sitter(104, 86, 0.62, { face: 'open' }, [[-8, -16], [8, -16]]),
+      rect(84, 70, 32, 4, C.brown, 1, C.ink, 1.2), line('M87 74 L87 104 M113 74 L113 104', C.brown, 2), ellipse(104, 68, 7, 2.4, C.white, C.ink, 1),
+      person(72, 104, 0.72, { long: true, skirt: true }, [[12, -34], [16, -34]]), ellipse(83, 80, 8, 2.6, C.white, C.ink, 1)), cross(104, 46, 1.1)),
   // oskick: on the bus one passenger has his shoes up on the seat opposite – red cross; the grey neighbour frowns
   'rkult.oskick': all(rect(0, 0, 120, 112, '#e9eef2', 0, null), rect(8, 10, 104, 30, '#bfe3f5', 3, C.ink, 1.4), line('M60 10 L60 40', C.ink, 1.4),
     path('M10 60 L30 60 L30 100 L10 100 Z', C.navy, C.ink, 1.5), path('M86 60 L106 60 L106 100 L86 100 Z', C.navy, C.ink, 1.5), sitter(22, 98, 1, { top: HL, face: 'flat' }, [[8, -10], [12, -12]]),
@@ -138,11 +139,13 @@ const M1: Record<string, Svg> = {
 
 // ── 4862 Fråga lokalbefolkningen ──
 const M2: Record<string, Svg> = {
-  // ursäkta att jag stör: a woman sits deep in her book and phone call (busy); the traveller comes up carefully, bent forward, hand on his chest and an apologetic face, a small bubble with dots
-  'rkult.ursäkta-att-jag-stör': all(rect(0, 0, 120, 112, '#ece6db', 0, null), rect(0, 100, 120, 12, '#c9c2b4', 0, null), rect(56, 76, 58, 6, C.brown, 1, C.ink, 1.4), line('M62 82 L62 100 M108 82 L108 100', C.brown, 3),
-    sitter(82, 76, 0.95, { top: C.purple, long: true, face: 'flat' }, [[8, -20], [-8, -30]]), phone(74, 43, 0.4), rect(86, 46, 18, 13, C.white, 1, C.ink, 1.2), line('M95 46 L95 59', C.ink, 1),
-    line('M100 30 L106 26 M102 36 L109 35', C.grey, 1.4), g('translate(30 106) rotate(14)', person(0, 0, 0.82, { top: HL, face: 'worry' }, [[2, -40], [16, -32]])),
-    say(26, 18, 28, 18, 30, 34, num(26, 22, '…', 12, C.navy))),
+  // ursäkta att jag stör (manual track): three panels. 1: a woman deep in her book, concentration lines. 2: a man comes up carefully, bent forward, hand on his chest, apologetic face and a small bubble. 3: she looks up from the book
+  'rkult.ursäkta-att-jag-stör': all(rect(0, 0, 120, 112, C.white, 0, null), ...[1, 41, 81].map((x) => rect(x, 20, 38, 76, '#f3ead8', 3, C.ink, 1.6)),
+    num(8, 32, '1', 8, C.grey), num(48, 32, '2', 8, C.grey), num(88, 32, '3', 8, C.grey),
+    bust(20, 62, 0.7, { top: C.purple, long: true, face: 'flat' }), rect(12, 74, 16, 12, C.white, 1, C.ink, 1.2), line('M20 74 L20 86', C.ink, 1), line('M8 50 L4 46 M32 50 L36 46 M20 44 L20 39', C.grey, 1.4),
+    g('translate(46 96) rotate(16)', person(0, 0, 0.62, { top: HL, face: 'worry' }, [[2, -40], [14, -30]])),
+    say(66, 30, 18, 12, 60, 40, num(66, 33, '…', 9, C.navy)),
+    bust(106, 62, 0.7, { top: C.purple, long: true, face: 'o' }), rect(98, 80, 16, 10, C.white, 1, C.ink, 1.2), line('M106 80 L106 90', C.ink, 1), g('translate(88 96) rotate(10)', person(0, 0, 0.42, { top: HL, face: 'smile' }))),
   // fråga om vägen: the traveller with a map asks (signpost + question mark); the local shows the way with her whole arm and the arrows come in
   'rkult.fråga-om-vägen': all(rect(0, 0, 120, 112, '#ece6db', 0, null), rect(0, 96, 120, 16, '#c9c2b4', 0, null), person(30, 106, 0.8, { top: HL }, [[-4, -30], [10, -30]]), rect(18, 78, 24, 16, '#f7f1dc', 1, C.ink, 1.2), line('M24 84 L36 88', HL, 1.2, '2 2'),
     say(28, 20, 32, 24, 30, 40, line('M24 30 L24 12', C.brown, 2), path('M24 13 L36 13 L39 17 L36 21 L24 21 Z', C.green, C.ink, 1), num(38, 30, '?', 11, C.navy)), person(80, 106, 0.82, { top: C.green, long: true }, [[34, -50], [12, -26]]),
@@ -153,12 +156,10 @@ const M2: Record<string, Svg> = {
   // tipsa: the local leans to the traveller; a light bulb (a good tip) travels from her bubble to him
   'rkult.tipsa': all(rect(0, 0, 120, 112, SKY, 0, null), rect(0, 88, 120, 24, GRASS, 0, null), person(30, 108, 0.82, { top: C.green, long: true, face: 'grin' }, [[16, -40], [12, -26]]), person(90, 108, 0.82, { top: HL, face: 'o' }),
     say(32, 22, 26, 22, 30, 40, bulb(32, 24, 0.8)), moving('rk-tips', '0%,20%{transform:translate(-56px,0);opacity:.3}65%,100%{transform:translate(0,0);opacity:1}', { dur: 3 }, bulb(88, 26, 1)), ground),
-  // rekommendation: a tip you get as a thing – a card with a big star, a bowl and two lines is handed from one hand to another; more starred cards hang on the board behind
-  'rkult.rekommendation': all(rect(0, 0, 120, 112, WALL, 0, null), rect(8, 6, 104, 48, '#d8b98c', 3, C.ink, 1.6),
-    ...[[22, 16, -6], [56, 14, 4], [92, 18, -3]].map(([x, y, d]) => turn(x!, y! + 14, d!, rect(-12, -12, 24, 24, '#fff6c9', 1, C.ink, 1.1), circle(0, -12, 2, C.red, null), star(0, -2, 4, C.gold), line('M-7 6 L7 6', C.grey, 1.4))),
-    line('M0 96 L30 84', C.ink, 8), line('M0 96 L30 84', C.sky, 6), line('M120 96 L90 84', C.ink, 8), line('M120 96 L90 84', C.purple, 6),
-    turn(60, 78, -6, rect(-26, -20, 52, 40, C.white, 3, C.ink, 2), star(-12, -6, 9, HL), bowl(12, -4, 0.8), line('M-18 10 L18 10 M-18 15 L8 15', C.grey, 1.6)),
-    ellipse(34, 84, 6, 5, C.skin, C.ink, 1.3), ellipse(86, 84, 6, 5, C.skin, C.ink, 1.3)),
+  // rekommendation (manual track): a guidebook page / list of places – four rows with small pictures and grey lines; one row is marked orange with a big star and a thumbs-up badge: the recommended one
+  'rkult.rekommendation': all(rect(0, 0, 120, 112, '#e9e2d4', 0, null), rect(18, 4, 84, 106, C.white, 5, C.ink, 2), rect(18, 4, 84, 12, C.navy, 5, C.ink, 2),
+    ...[24, 46, 68, 90].map((y, i) => all(i === 1 ? rect(22, y - 2, 76, 20, '#ffe1d3', 3, HL, 2.2) : '', rect(26, y, 16, 16, ['#9fc7e6', '#f6e3b0', '#cfe6b8', '#e6c9e0'][i]!, 2, C.ink, 1.1), line(`M48 ${y + 5} L${i === 1 ? 76 : 90} ${y + 5} M48 ${y + 11} L${i === 1 ? 70 : 80} ${y + 11}`, C.grey, 2))),
+    bowl(34, 54, 0.6), star(88, 54, 10, HL), at(102, 34, 0.5, circle(0, 16, 22, C.white, C.ink, 2), g('translate(-6 0) scale(0.8)', path('M-14 6 L-4 6 L-4 34 L-14 34 Z', C.skin, C.ink, 2.4), path('M-4 8 C2 0 3 -10 6 -16 C10 -21 17 -17 14 -9 L12 2 L26 2 C32 2 33 9 29 12 C33 15 30 20 26 20 C30 23 27 28 23 28 C26 31 23 35 19 35 L-4 34 Z', C.skin, C.ink, 2.4)))),
   // smultronställe: a hidden bench by a little lake behind the trees, wild strawberries in front and a heart above
   'rkult.smultronställe': all(rect(0, 0, 120, 112, SKY, 0, null), rect(0, 60, 120, 52, GRASS, 0, null), ellipse(70, 70, 34, 9, WATER, C.ink, 1.4), pine(12, 92, 0.9), pine(30, 76, 0.7), pine(110, 90, 0.8), pine(96, 66, 0.5),
     rect(56, 80, 30, 4, C.brown, 1, C.ink, 1.3), line('M60 84 L60 92 M82 84 L82 92', C.brown, 2.4), heartAt(71, 36, 1.4, HL), ...[[44, 104], [54, 100], [64, 106], [76, 102], [88, 106]].map(([x, y]) => strawberry(x!, y!, 1.1))),
@@ -235,13 +236,12 @@ const M5: Record<string, Svg> = {
   // annorlunda: a row of grey circles that are all the same – and one orange triangle that is not
   'rkult.annorlunda': all(rect(0, 0, 120, 112, '#f6f2ea', 0, null), ...[[22, 30], [50, 30], [78, 30], [22, 60], [50, 60], [22, 90], [50, 90], [78, 90], [104, 30], [104, 90], [104, 60]].map(([x, y]) => circle(x!, y!, 10, C.grey2, C.grey, 1.6)),
     path('M78 48 L91 70 L65 70 Z', HL, C.ink, 2)),
-  // främmande: the traveller stands where everything is unknown – signs with strange symbols, odd food on a stall, question marks and an unsure face; her familiar home is only a small grey memory in a cloud
-  'rkult.främmande': all(rect(0, 0, 120, 112, '#efe4f4', 0, null), rect(0, 98, 120, 14, '#cbb9d6', 0, null),
-    rect(6, 30, 30, 16, '#3e8a7a', 2, C.ink, 1.3), line('M10 38 q3 -5 6 0 t6 0 t6 0', C.white, 1.6), rect(84, 30, 30, 16, '#c0502c', 2, C.ink, 1.3), path('M89 42 L93 34 L97 42 M100 34 L104 42 L108 34', 'none', C.white, 1.6),
-    rect(6, 70, 34, 6, C.tan, 1, C.ink, 1.2), path('M10 70 C10 62 18 62 18 70 Z', '#7bc043', C.ink, 1), path('M20 70 L24 60 L28 70 Z', '#b04aa0', C.ink, 1), circle(34, 66, 4, '#4a6fd6', C.ink, 1), line('M32 64 L36 68 M36 64 L32 68', C.yellow, 1),
-    line('M10 76 L10 98 M36 76 L36 98', C.brown, 2.4),
-    person(66, 106, 0.86, { top: HL, face: 'worry' }), suitcase(86, 106, 0.6, C.sky), num(48, 30, '?', 15, C.navy), num(84, 24, '?', 11, C.navy), num(60, 16, '?', 10, C.navy),
-    think(98, 66, 14, 10, 80, 54, faded(at(98, 72, 0.5, rect(-14, -14, 28, 14, '#9aa3ad', 1, C.ink, 1.2), path('M-17 -14 L0 -26 L17 -14 Z', '#6b7280', C.ink, 1.2))))),
+  // främmande (manual track): two panels of the same traveller. Left, in colour: she stares at a strange spiky fruit and an odd dish she has never seen, with big question marks. Right, in grey: she smiles at a bowl of rice she knows from home
+  'rkult.främmande': all(rect(0, 0, 120, 112, C.white, 0, null), rect(2, 6, 70, 100, '#efe4f4', 4, HL, 2.6),
+    bust(22, 52, 0.95, { top: HL, face: 'worry' }), num(12, 26, '?', 16, C.navy), num(34, 22, '?', 12, C.navy),
+    rect(8, 82, 60, 5, C.tan, 1, C.ink, 1.2), at(50, 70, 1, path('M0 -14 L4 -8 L10 -10 L8 -3 L14 0 L8 3 L10 10 L4 8 L0 14 L-4 8 L-10 10 L-8 3 L-14 0 L-8 -3 L-10 -10 L-4 -8 Z', '#b04aa0', C.ink, 1.3), circle(0, 0, 5, '#7bc043', C.ink, 1)),
+    path('M14 82 C14 74 28 74 28 82 Z', '#3e8a7a', C.ink, 1.1), circle(18, 77, 1.6, C.yellow, null), circle(24, 78, 1.6, C.red, null), num(60, 46, '?', 12, C.navy),
+    faded(rect(76, 6, 42, 100, '#f0f0f0', 4, C.ink, 1.6), bust(97, 52, 0.7, { face: 'smile' }), rect(80, 82, 34, 4, C.tan, 1, C.ink, 1), path('M88 80 C88 90 106 90 106 80 Z', C.white, C.ink, 1.2), path('M90 80 C92 74 102 74 104 80 Z', C.white, C.ink, 1)), check(110, 22, 0.7, C.grey)),
   // förvånad: a big face with raised eyebrows, round eyes and an open mouth, an exclamation mark beside it
   'rkult.förvånad': all(rect(0, 0, 120, 112, '#fdf3e7', 0, null), circle(56, 62, 38, C.skin, C.ink, 2.2), path('M20 52 C18 18 94 18 92 52 C82 32 30 32 20 52 Z', C.hair, C.ink, 2),
     circle(42, 58, 6, C.white, C.ink, 1.6), circle(70, 58, 6, C.white, C.ink, 1.6), circle(42, 58, 2.6, C.ink, null), circle(70, 58, 2.6, C.ink, null),
@@ -252,29 +252,35 @@ const M5: Record<string, Svg> = {
   // självklar: 1 + 1 = 2 on the board with a big tick; the person beside it opens her hands as if to say "of course"
   'rkult.självklar': all(rect(0, 0, 120, 112, WALL, 0, null), rect(6, 10, 76, 50, '#2f5a46', 3, C.ink, 1.8), num(44, 44, '1+1=2', 20, C.white), check(70, 58, 1.2),
     person(96, 108, 0.76, { top: HL, long: true, face: 'smile' }, [[-20, -36], [18, -36]]), path('M70 74 C72 70 76 70 78 74 M114 74 C116 70 120 70 122 74', 'none', C.ink, 0), ground),
-  // direkt (om sätt att tala): two people face to face, close; the speaker leans in and her short square bubble holds one thick straight arrow and an exclamation mark, aimed straight at the other's face
-  'rkult.direkt.2': all(rect(0, 0, 120, 112, '#fdf3e7', 0, null), g('translate(30 70) scale(1.5)', path('M-15 30 C-15 16 -9 12 0 12 C9 12 15 16 15 30 Z', HL, C.ink, 1.6), g('scale(1.2)', headOf({ face: 'open' }))),
-    g('translate(96 70) scale(1.5)', path('M-15 30 C-15 16 -9 12 0 12 C9 12 15 16 15 30 Z', C.purple, C.ink, 1.6), g('scale(1.2)', headOf({ face: 'o', long: true }))),
-    path('M44 66 L50 60 L50 70 Z', C.white, C.ink, 1.4), rect(48, 52, 28, 24, C.white, 2, C.ink, 2), rect(48.6, 61, 3, 8, C.white, 0, null), line('M53 64 L66 64', HL, 4), path('M64 58 L72 64 L64 70 Z', HL, null),
-    line('M76 64 L80 64', HL, 2.4), num(62, 48, '!', 13, C.red)),
+  // direkt (manual track): top, in colour – one person says it straight out: a short, thick straight arrow from her mouth to the other's face. Below, in grey – a pair where the arrow winds round and round before it arrives
+  'rkult.direkt.2': all(rect(0, 0, 120, 112, '#fdf3e7', 0, null), rect(2, 2, 116, 54, '#fff7ee', 4, HL, 2.4),
+    bust(22, 24, 0.85, { top: HL, face: 'open' }), bust(98, 24, 0.85, { top: C.purple, long: true, face: 'o' }), line('M36 28 L78 28', HL, 5), path('M76 20 L88 28 L76 36 Z', HL, C.ink, 1.2), num(60, 18, '!', 12, C.red),
+    faded(rect(2, 60, 116, 50, '#f0f0f0', 4, C.ink, 1.4), bust(22, 80, 0.75, { face: 'smile' }), bust(98, 80, 0.75, { long: true, face: 'flat' }),
+      path('M34 84 C40 64 52 64 50 80 C48 98 64 102 66 84 C68 66 80 70 78 84 C76 96 84 96 86 86', 'none', C.ink, 2), path('M83 82 L88 88 L82 90 Z', C.ink, null))),
 };
 
 // ── 4866 Att beskriva en reseupplevelse ──
 const M6: Record<string, Svg> = {
-  // reseberättelse: a woman stands and tells two friends about her trip with lively hands; her big bubble holds a plane, a mountain and a temple; the friends sit and listen with interest
-  'rkult.reseberättelse': all(rect(0, 0, 120, 112, WALL, 0, null), rect(0, 100, 120, 12, FLOOR, 0, null), person(24, 108, 0.74, { top: HL, long: true, face: 'open' }, [[-16, -50], [18, -46]]),
-    sitter(74, 96, 0.62, { top: C.green, face: 'o' }), sitter(98, 96, 0.62, { top: C.purple, long: true, face: 'smile' }), rect(66, 96, 44, 4, C.brown, 1, C.ink, 1.2),
-    say(70, 30, 92, 44, 36, 56, plane(42, 20, 0.7, -15), mountain(68, 44, 0.9), temple(98, 46, 0.8)), line('M74 60 L74 66 M98 60 L98 66', C.grey, 1.2)),
-  // resedagbok: an open notebook with a little drawing of a mountain, a glued ticket and a pen
-  'rkult.resedagbok': all(rect(0, 0, 120, 112, '#e7dcc8', 0, null), path('M8 30 L58 24 L58 100 L8 104 Z', '#fffaf0', C.ink, 1.6), path('M58 24 L110 30 L110 104 L58 100 Z', '#fffaf0', C.ink, 1.6), line('M58 24 L58 100', C.ink, 1.8),
-    mountain(32, 60, 0.9), sunAt(46, 40, 4), ...[70, 78, 86].map((y) => line(`M16 ${y} L50 ${y - 1}`, C.grey, 1.4)), turn(84, 50, 8, rect(-16, -9, 32, 18, HL, 2, C.ink, 1.3), line('M6 -9 L6 9', C.white, 1, '2 2'), plane(-4, 0, 0.5)),
-    ...[72, 80, 88].map((y) => line(`M66 ${y} L102 ${y + 1}`, C.grey, 1.4)), turn(96, 96, -35, rect(-3, -22, 6, 30, C.navy, 1, C.ink, 1.2), path('M-3 8 L0 14 L3 8 Z', C.tan, C.ink, 1))),
-  // fantastisk: a woman tastes a dish, gets star eyes and gives a big thumbs up, large gold stars burst round her; the grey man beside her only shrugs "okay"
-  'rkult.fantastisk': all(rect(0, 0, 120, 112, '#fff7e6', 0, null), rect(0, 88, 120, 24, C.tan, 0, C.ink, 1.4), ellipse(52, 92, 18, 5, C.white, C.ink, 1.4), path('M40 90 C44 84 60 84 64 90 Z', '#e0853a', C.ink, 1),
-    path('M30 88 C30 64 38 58 50 58 C62 58 70 64 70 88 Z', C.purple, C.ink, 1.8), g('translate(50 40) scale(1.3)', headOf({ face: 'grin', long: true }), g('translate(-3 -0.5)', path('M0 -3.4 L1 -1 L3.4 0 L1 1 L0 3.4 L-1 1 L-3.4 0 L-1 -1 Z', HL, '#9c2f12', 0.5)), g('translate(3 -0.5)', path('M0 -3.4 L1 -1 L3.4 0 L1 1 L0 3.4 L-1 1 L-3.4 0 L-1 -1 Z', HL, '#9c2f12', 0.5))),
-    line('M64 66 L78 52', C.ink, 7), line('M64 66 L78 52', C.purple, 5), at(80, 40, 0.42, path('M-14 6 L-4 6 L-4 34 L-14 34 Z', C.skin, C.ink, 2.4), path('M-4 8 C2 0 3 -10 6 -16 C10 -21 17 -17 14 -9 L12 2 L26 2 C32 2 33 9 29 12 C33 15 30 20 26 20 C30 23 27 28 23 28 C26 31 23 35 19 35 L-4 34 Z', C.skin, C.ink, 2.4)),
-    star(16, 18, 9, C.gold), star(96, 14, 8, C.gold), star(20, 56, 6, C.gold), star(106, 46, 5, C.gold), star(72, 10, 5, C.gold),
-    faded(bust(104, 78, 0.6, { face: 'flat' }), line('M90 92 L84 86 M118 92 L124 86', C.ink, 2))),
+  // reseberättelse (manual track): a woman stands in front of three friends on a sofa and tells about her trip with wide arms and an open mouth; her bubble shows a plane, a mountain and a temple; the friends listen with round eyes – no book anywhere
+  'rkult.reseberättelse': all(rect(0, 0, 120, 112, WALL, 0, null), rect(0, 100, 120, 12, FLOOR, 0, null), person(20, 108, 0.7, { top: HL, long: true, face: 'open' }, [[-14, -54], [18, -52]]), line('M30 60 L36 58 M30 64 L37 65', C.ink, 1.3),
+    rect(50, 82, 66, 16, C.green, 5, C.ink, 1.6), rect(50, 74, 66, 10, C.green, 4, C.ink, 1.4),
+    sitter(60, 86, 0.55, { top: C.yellow, face: 'o' }), sitter(80, 86, 0.55, { top: C.sky, long: true, face: 'o' }), sitter(100, 86, 0.55, { top: C.purple, face: 'smile' }),
+    say(66, 26, 100, 44, 30, 52, plane(30, 16, 0.75, -15), mountain(62, 42, 1), temple(96, 44, 0.85))),
+  // resedagbok (redrawn): an open notebook – two glued photos (a beach and a smiling face), a ticket stub with a barcode, many hand-written lines and a pen; nothing in the air above it
+  'rkult.resedagbok': all(rect(0, 0, 120, 112, '#e7dcc8', 0, null), path('M6 20 L58 14 L58 104 L6 108 Z', '#fffaf0', C.ink, 1.6), path('M58 14 L114 20 L114 108 L58 104 Z', '#fffaf0', C.ink, 1.6), line('M58 14 L58 104', C.ink, 1.8),
+    turn(28, 38, -6, rect(-16, -14, 32, 30, C.white, 1, C.ink, 1.2), rect(-13, -11, 26, 20, '#9fc7e6', 0, null), rect(-13, 1, 26, 8, '#f3e2b5', 0, null), circle(7, -6, 3, C.yellow, null), rect(-4, -18, 8, 6, 'rgba(240,220,160,0.8)', 0, null)),
+    ...[64, 72, 80, 88, 96].map((y) => line(`M12 ${y} L52 ${y - 1}`, C.grey, 1.4)),
+    turn(90, 38, 5, rect(-14, -14, 28, 28, C.white, 1, C.ink, 1.2), rect(-11, -11, 22, 18, '#f6d9c4', 0, null), circle(0, -3, 5, C.skin, C.ink, 0.9), path('M-3 -1 Q0 1.5 3 -1', 'none', C.ink, 0.8), rect(-4, -18, 8, 6, 'rgba(240,220,160,0.8)', 0, null)),
+    turn(82, 68, -4, rect(-18, -7, 36, 14, HL, 2, C.ink, 1.3), line('M8 -7 L8 7', C.white, 1, '2 2'), ...[-14, -12, -9, -7, -4, -2, 1, 3].map((x) => line(`M${x} -4 L${x} 4`, C.ink, 1))),
+    ...[84, 92, 100].map((y) => line(`M64 ${y} L108 ${y + 1}`, C.grey, 1.4)), turn(104, 96, -35, rect(-3, -22, 6, 30, C.navy, 1, C.ink, 1.2), path('M-3 8 L0 14 L3 8 Z', C.tan, C.ink, 1))),
+  // fantastisk (manual track): the same dish judged twice. Left, grey: a flat face, a hand that wobbles, only two of five stars filled. Right, in colour: star eyes, a big thumbs up and five large gold stars
+  'rkult.fantastisk': all(rect(0, 0, 120, 112, C.white, 0, null),
+    faded(rect(2, 6, 44, 100, '#f0f0f0', 4, C.ink, 1.6), bust(24, 40, 0.75, { face: 'flat' }), ellipse(24, 88, 14, 4, C.white, C.ink, 1.2), path('M14 87 C16 81 32 81 34 87 Z', '#e0853a', C.ink, 0.8),
+      ...[0, 1, 2, 3, 4].map((i) => star(8 + i * 8, 100, 3.4, i < 2 ? C.grey : C.white))),
+    rect(50, 6, 68, 100, '#fff3e0', 4, HL, 2.6), g('translate(76 36) scale(1.05)', path('M-15 30 C-15 16 -9 12 0 12 C9 12 15 16 15 30 Z', C.purple, C.ink, 1.6), g('scale(1.2)', headOf({ face: 'grin' }),
+      g('translate(-3 -0.5)', path('M0 -3.4 L1 -1 L3.4 0 L1 1 L0 3.4 L-1 1 L-3.4 0 L-1 -1 Z', HL, '#9c2f12', 0.5)), g('translate(3 -0.5)', path('M0 -3.4 L1 -1 L3.4 0 L1 1 L0 3.4 L-1 1 L-3.4 0 L-1 -1 Z', HL, '#9c2f12', 0.5)))),
+    at(104, 46, 0.42, path('M-14 6 L-4 6 L-4 34 L-14 34 Z', C.skin, C.ink, 2.4), path('M-4 8 C2 0 3 -10 6 -16 C10 -21 17 -17 14 -9 L12 2 L26 2 C32 2 33 9 29 12 C33 15 30 20 26 20 C30 23 27 28 23 28 C26 31 23 35 19 35 L-4 34 Z', C.skin, C.ink, 2.4)), ellipse(78, 82, 16, 4.4, C.white, C.ink, 1.3), path('M66 81 C68 74 88 74 90 81 Z', '#e0853a', C.ink, 0.9),
+    ...[0, 1, 2, 3, 4].map((i) => star(58 + i * 13, 98, 6, C.gold))),
   // minne (något man minns): an old man with a photo in his hands; in his cloud the same summer beach long ago
   'rkult.minne.3': all(rect(0, 0, 120, 112, WALL, 0, null), sitter(30, 92, 0.9, { top: C.purple, old: true, face: 'smile' }, [[16, -16], [20, -18]]), rect(40, 66, 16, 12, C.white, 1, C.ink, 1.2), rect(42, 68, 12, 8, '#9fc7e6', 0, null),
     think(80, 32, 34, 24, 44, 52, rect(50, 16, 60, 32, '#f3e2b5', 0, null), rect(50, 36, 60, 12, WATER, 0, null), sunAt(98, 22, 4), person(68, 40, 0.3, { top: HL }), person(80, 40, 0.22, { top: C.yellow })), line('M4 112 L116 112', C.grey2, 2)),
