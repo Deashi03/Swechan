@@ -21,7 +21,6 @@ const turn = (x: number, y: number, deg: number, ...k: Svg[]) => g(`translate(${
 const faded = (...k: Svg[]): Svg => `<g opacity="0.45" style="filter:grayscale(1)">${k.join('')}</g>`;
 const num = (x: number, y: number, s: string, size: number, fill: string = C.ink) => `<text x="${x}" y="${y}" font-family="system-ui,sans-serif" font-weight="900" font-size="${size}" text-anchor="middle" fill="${fill}">${s}</text>`;
 const check = (x: number, y: number, s = 1, col: string = C.green) => at(x, y, s, circle(0, 0, 9, col, C.ink, 1.4), line('M-4.5 0 L-1 4 L5 -4', C.white, 2.6));
-const cross = (x: number, y: number, s = 1, col: string = C.red) => at(x, y, s, line('M-6 -6 L6 6 M6 -6 L-6 6', col, 3.2));
 const ground = line('M4 112 L116 112', C.grey2, 2);
 const SKY = '#dff0fa', GRASS = '#cfe6b8', WATER = '#8cc7e8', SAND = '#e8d9b0', ROCK = '#a7a39a';
 const sky = rect(0, 0, 120, 112, SKY, 0, null);
@@ -342,10 +341,15 @@ const M6: Record<string, Svg> = {
     seal(76, 56, 0.9), seal(100, 54, 0.8), seal(88, 62, 0.7),
     g('translate(34 94)', path('M-30 -8 L30 -8 L24 8 L-26 8 Z', HL, C.ink, 1.8), g('translate(-12 -8)', sitter({ top: C.sky, vest: true }, [2, -26], [10, -26])), g('translate(12 -8)', sitter({ top: C.green, long: true, vest: true }, [16, -26], [22, -24])),
       rect(-2, -39, 12, 6, C.dark, 2, C.ink, 1), rect(22, -37, 10, 5, C.dark, 2, C.ink, 1))),
-  // nykter (symbol): the boat driver at the wheel with a glass of water and a clear look (green tick); a grey wine glass is crossed out
-  'advnt.nykter': all(rect(0, 0, 120, 112, '#eef5fb', 0, null), faded(path('M88 20 L104 20 C104 34 96 38 96 38 L96 52 L102 54 L90 54 L96 52 L96 38 C96 38 88 34 88 20 Z', C.red, C.ink, 1.4)), cross(96, 36, 1.4),
-    circle(50, 70, 14, 'none', C.dark, 3), line('M36 70 L64 70 M50 56 L50 84', C.dark, 2), person(36, 112, 0.7, { top: C.navy, vest: true }, [[10, -36], [24, -46]]),
-    at(54, 34, 1, path('M-6 -10 L6 -10 L5 10 L-5 10 Z', '#dff0fa', C.ink, 1.4), rect(-5, -2, 10, 11, '#9fd3f0', 1, null)), check(28, 18, 1.1)),
+  // nykter (symbol): left a clear, steady person standing straight with a glass of water, straight lines beside; right a grey person who sways, a bottle in the hand, spirals over the head
+  'advnt.nykter': all(rect(0, 0, 120, 112, '#eef5fb', 0, null),
+    line('M8 40 L8 104 M14 48 L14 104', HL, 2.4), person(36, 108, 0.9, { top: HL, face: 'smile' }, [[-13, -26], [16, -38]]),
+    at(52, 70, 1, path('M-5 -9 L5 -9 L4 9 L-4 9 Z', '#dff0fa', C.ink, 1.3), rect(-4, -1, 8, 9, '#9fd3f0', 1, null)),
+    faded(turn(80, 108, 12, person(0, 0, 0.85, { face: 'worry' }, [[-16, -20], [14, -28]], 7)),
+      turn(98, 82, 30, rect(-4, -14, 8, 18, C.green, 3, C.ink, 1.2), rect(-2, -20, 4, 7, C.green, 1, C.ink, 1)),
+      path('M88 18 C94 12 102 18 96 24 C90 28 86 20 92 18', 'none', C.ink, 1.6), path('M76 14 C80 10 86 14 82 18 C78 20 76 16 79 15', 'none', C.ink, 1.4),
+      line('M64 60 q4 -3 0 -6 q-4 -3 0 -6 M112 60 q-4 -3 0 -6 q4 -3 0 -6', C.ink, 1.4)),
+    line('M4 110 L116 110', C.grey2, 2)),
   // promillegräns: a tall gauge – the orange line at 0,2; the level stays under it (green); a boat wheel beside
   'advnt.promillegräns': all(rect(0, 0, 120, 112, '#f6f2ea', 0, null), rect(40, 10, 24, 92, C.white, 6, C.ink, 2), rect(44, 70, 16, 28, C.green, 3, null),
     line('M36 52 L68 52', HL, 3.4), num(86, 56, '0,2', 12, HL), num(86, 68, '‰', 9, HL), path('M20 30 C20 40 30 40 30 30 C30 24 25 18 25 14 C25 18 20 24 20 30 Z', C.red, C.ink, 1.4),
@@ -375,9 +379,13 @@ const M7: Record<string, Svg> = {
   'advnt.nedkylning': all(rect(0, 0, 120, 112, '#dbe7f0', 0, null), line('M4 20 L24 20 M6 30 L22 30', C.grey, 1.6),
     waShake('ad-ned', person(50, 108, 0.9, { top: '#6f8fae', face: 'cold' }, [[8, -40], [-8, -40]])), line('M30 64 l-2 6 M70 60 l-2 6', '#2f7fb8', 1.6),
     at(96, 58, 1, rect(-6, -40, 12, 70, C.white, 6, C.ink, 1.6), circle(0, 30, 10, '#2f7fb8', C.ink, 1.6), g('translate(0 28)', moving('ad-term', '0%,10%{transform:scale(1,2.6)}70%,100%{transform:scale(1,1)}', { dur: 3.2 }, rect(-3, -22, 6, 22, '#2f7fb8', 2, null))), line('M6 -30 L10 -30 M6 -16 L10 -16 M6 -2 L10 -2', C.ink, 1.2)), ground),
-  // trygg (symbol): she sits calm and smiling inside a warm circle with a heart; outside it the grey figure in the storm is worried
-  'advnt.trygg.1': all(rect(0, 0, 120, 112, '#eef0f2', 0, null), faded(person(102, 108, 0.5, { face: 'worry' }), line('M86 20 l-4 8 M96 16 l-4 8 M106 22 l-4 8 M116 18 l-4 8', C.grey, 1.6)),
-    circle(48, 64, 40, 'rgba(242,193,78,0.25)', HL, 2.4), person(48, 100, 0.8, { top: HL, long: true, face: 'smile' }, [[-12, -30], [12, -30]]), at(48, 22, 1, path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.4))),
+  // trygg (symbol): a small child sleeps calmly in an adult's arms; beside it a grey child alone in the same room, worried, with a tear
+  'advnt.trygg.1': all(rect(0, 0, 120, 112, '#f6efe4', 0, null),
+    path('M8 112 C8 80 20 70 44 70 C68 70 80 80 80 112 Z', C.purple, C.ink, 1.8), rect(40, 60, 8, 12, C.skin, 2, null), g('translate(44 46) scale(1.5)', headOf({ long: true, face: 'smile' })),
+    path('M16 92 C24 78 50 76 66 86 C70 96 56 102 40 102 C26 102 16 100 16 92 Z', HL, C.ink, 1.6),
+    circle(60, 82, 9, C.skin, C.ink, 1.4), path('M52 80 C52 72 68 72 68 80 C64 76 56 76 52 80 Z', C.hair, null), line('M55 83 L58 83 M62 83 L65 83', C.ink, 1.3), line('M58 87 Q60 88.5 62 87', C.ink, 1.1),
+    path('M22 96 C30 104 52 104 64 94', 'none', C.ink, 6), path('M22 96 C30 104 52 104 64 94', 'none', C.purple, 4), handAt(66, 93),
+    faded(person(100, 110, 0.75, { face: 'worry' }, [[-6, -46], [6, -46]], 3)), path('M96 64 C95 69 99 69 98 64 L97 60 Z', '#5aa7d6', C.ink, 0.8), path('M104 64 C103 69 107 69 106 64 L105 60 Z', '#5aa7d6', C.ink, 0.8)),
 };
 
 export const ADVENTURE_MOTIFS: Record<string, Svg> = { ...M1, ...M2, ...M3, ...M4, ...M5, ...M6, ...M7 };
