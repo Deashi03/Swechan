@@ -14,24 +14,28 @@ const repo = toolingRepository();
 const catalog = new CatalogIndex(catalogFile, mapping, repo.modules.map((m) => m.id));
 const core = CoreVocabularyFile.parse(coreJson);
 
-/** A real catalog entry that is still only planned (the last one in the catalog). */
-const PLANNED = [...catalog.modules].reverse().find((m) => !catalog.publishedModuleFor(m.catalogId))!;
+/**
+ * A planned catalog entry. From 0.66 every real entry is published, so these tests add one synthetic planned entry
+ * to a copy of the real catalog (isolated to this file; the real file is never changed).
+ */
+const PLANNED = { catalogId: 'SWC-TST-99-99-01', catalogCategoryId: 'R08-A06-T06', titleSv: 'Syntetisk testpost för utkast', titleJa: null, status: 'planned' as const, targetWordCount: 18 };
+const draftCatalog = new CatalogIndex({ ...catalogFile, modules: [...catalogFile.modules, PLANNED] }, mapping, repo.modules.map((m) => m.id));
 
 describe('module:new / drafts', () => {
   it('creates a draft from a real planned catalog entry (catalog title, 18 target words)', () => {
-    const d = createDraft(catalog, PLANNED.catalogId, repo);
+    const d = createDraft(draftCatalog, PLANNED.catalogId, repo);
     expect(d).toMatchObject({ draft: true, catalogId: PLANNED.catalogId, titleSv: PLANNED.titleSv, targetWordCount: 18, plannedWords: [] });
     expect(d.moduleId).toBe(`m.${slugify(PLANNED.titleSv)}`);
-    expect(() => createDraft(catalog, 'SWC-FINNS-INTE', repo)).toThrow();
-    expect(() => createDraft(catalog, 'SWC-VAR-02-03-01', repo)).toThrow(/redan publicerad/); // linked to m.skara-och-hacka
+    expect(() => createDraft(draftCatalog, 'SWC-FINNS-INTE', repo)).toThrow();
+    expect(() => createDraft(draftCatalog, 'SWC-VAR-02-03-01', repo)).toThrow(/redan publicerad/); // linked to m.skara-och-hacka
     expect(slugify('Kött, fisk & vegetariskt')).toBe('kott-fisk-vegetariskt');
   });
   it('reports what is missing and catches errors', () => {
-    const d = createDraft(catalog, PLANNED.catalogId, repo);
-    expect(validateDraft(d, catalog, repo)).toEqual([{ level: 'todo', message: '0 planerade målord – behöver 15–20' }]);
+    const d = createDraft(draftCatalog, PLANNED.catalogId, repo);
+    expect(validateDraft(d, draftCatalog, repo)).toEqual([{ level: 'todo', message: '0 planerade målord – behöver 15–20' }]);
     const words = Array.from({ length: 16 }, (_, i) => ({ lemma: `ord${i}` }));
-    expect(validateDraft({ ...d, plannedWords: words }, catalog, repo)).toEqual([]);
-    const bad = validateDraft({ ...d, titleSv: 'Påhittad titel', moduleId: 'm.hemmet-vardag', plannedWords: [{ lemma: 'kök' }, { lemma: 'kök' }] }, catalog, repo).map((i) => i.message);
+    expect(validateDraft({ ...d, plannedWords: words }, draftCatalog, repo)).toEqual([]);
+    const bad = validateDraft({ ...d, titleSv: 'Påhittad titel', moduleId: 'm.hemmet-vardag', plannedWords: [{ lemma: 'kök' }, { lemma: 'kök' }] }, draftCatalog, repo).map((i) => i.message);
     expect(bad.some((m) => m.includes('katalogens'))).toBe(true);
     expect(bad.some((m) => m.includes('finns redan'))).toBe(true);
     expect(bad.some((m) => m.includes('Dubblett'))).toBe(true);
@@ -44,7 +48,7 @@ describe('module:validate', () => {
     for (const r of checkModules(repo.modules.map((m) => m.id), repo, core, catalog)) expect(r.errors, r.moduleId).toEqual([]);
   }, 240_000); // grows with the content (~60 s at 1 517 modules on CI)
   it('rejects planned and unknown IDs', () => {
-    expect(checkModule(PLANNED.catalogId, repo, core, catalog).errors[0]).toMatch(/finns inte/);
+    expect(checkModule(PLANNED.catalogId, repo, core, draftCatalog).errors[0]).toMatch(/finns inte/);
   }, 240_000); // the check builds indexes over all content (~67 s at 1 685 modules on CI)
 });
 

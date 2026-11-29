@@ -9,6 +9,10 @@ import { validateCatalog } from './validateCatalog';
 
 const publishedIds = getContent().modules.map((m) => m.id);
 const index = new CatalogIndex(realCatalog, mapping, publishedIds);
+// From 0.66 every catalog entry is published. The planned-entry examples use the real catalog with the links of
+// Naturupplevelser & reseliv (R08-A06, the last area to be published) removed, so they test the planned state in isolation.
+const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.filter((l) => !l.catalogId.startsWith(prefix)) });
+const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
 describe('real planning catalog (planning/catalog/swechan-catalog.v1.json)', () => {
   it('has 344 categories (8 → 48 → 288) and 2 016 planned modules', () => {
@@ -97,7 +101,7 @@ describe('planned modules cannot be started as lessons', () => {
   it('no catalog entry is startable, published lessons are', () => {
     expect(index.modules.some((m) => index.isStartable(m.catalogId))).toBe(false);
     for (const id of publishedIds) expect(index.isStartable(id)).toBe(true);
-    expect(index.menuItems('R08-A06-T01').every((i) => i.kind === 'planned')).toBe(true);
+    expect(plannedIndex.menuItems('R08-A06-T01').every((i) => i.kind === 'planned')).toBe(true);
   });
   it('the lesson services reject a planned ID and never recommend one', async () => {
     await setupTestEnv();

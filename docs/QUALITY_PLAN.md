@@ -149,4 +149,4 @@ Varje kö genereras av `npm run audit:content -- --backlog` till `quality/backlo
 
 ## Ny produktion
 
-Startar igen efter A7 och B1–B4 med *Datorer & internet* (R07-A01), enligt den nya briefen och som `standard: 2`. Efter varje nytt överämne: en etapp ur B5–B7. Före verklig användning återstår som tidigare: stäng av `devConfig.resetProgressOnUpdate` och testa på fysisk iPhone.
+Startar igen efter A7 och B1–B4 med *Datorer & internet* (R07-A01), enligt den nya briefen och som `standard: 2`. Efter varje nytt överämne: en etapp ur B5–B7. **Klar 2026-11-29 (0.66):** hela katalogen (R07–R08 enligt standard 2) är publicerad; därefter är B6–B7 huvudspåret tills produktägaren beslutar om ny produktion. Före verklig användning återstår som tidigare: stäng av `devConfig.resetProgressOnUpdate` och testa på fysisk iPhone.

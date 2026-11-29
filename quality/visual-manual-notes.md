@@ -324,3 +324,10 @@ Alla 39 symbolbilder godkändes i första omgången. Granskaren nämnde närligg
 - **Undantag (`waived`):** *motdrag*, *gälla* (för alla; det gäller att), *avvakta*, *överlista*, *actionspel*, *huvuduppdrag*, *rankad*, *mjukt ljus*, *bakelse*, *beska* (rätt bild men medelhög eller låg säkerhet, eller ingen enhetlig konkurrent).
 - **Godkända men nära andra bilder (bevakas):** *sömnad* ↔ *sy*/*symaskin*, *valör* ↔ mynt, *samlarvärde* ↔ *stiga i värde*, *indiespel*, *spelgenre*, *ingå*, *gå till*.
 
+## 0.66 – Naturupplevelser & reseliv
+
+- **Godkända i omgång 2:** *lager på lager* (tre plagg i följd och sedan på figuren), *skogspromenad*, *simkunnig* (simmar långt ut mot grå person med armpuffar), *hisnande*, *krävande*/*lättvandrad* (kontrastpar), *boende* (olika boendeformer under en ram), *nykter*, *loppmarknad*.
+- **Godkända i manuella spåret:** *fjällstation* (anläggning med rutor för reception, sängar, restaurang och affär mot liten grå stuga), *naturupplevelse* (serie: vardag → bergstopp → minnet), *trygg* (samma paddlare orolig och lugn), *rekommendation* (markerad rad i en guidebok), *direkt* (rak pil mot slingrande), *reseberättelse* (berättare med publik), *ursäkta att jag stör* (serie i tre rutor).
+- **Undantag (`waived`, produktägarens beslut 2026-11-29):** *fridfull* (↔ *spegelblank*), *berömd* (↔ befintliga *världsarv* med stjärna), *extrakostnad* (rätt men låg säkerhet; ↔ *dricks*), *försäkrad* (↔ *reseskydd*), *belevad* (↔ *uppföra sig*), *främmande* (↔ *fördom*/*vänja sig vid*), *fantastisk* (↔ *hisnande*/*upplevelse*).
+- **Godkända men nära andra bilder (bevakas):** *jämn.4* (vattenpass, läses som "vågrät"), *traditionell*, *ljum* (läses som "lagom").
+

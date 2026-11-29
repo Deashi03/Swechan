@@ -216,6 +216,9 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v0.65 – Spel & hobbyer (klar)
 - 42 nya moduler i Kultur & fritid → Spel & hobbyer enligt standard 2, med 379 nya ordbilder varav 113 rörliga. 84 symbolbilder matchningstestade (sex synonympar och tio undantag efter produktägarens beslut). Releasen innehåller B6-etappen Mat & dryck och sju omritade scener.
 
+## v0.66 – Naturupplevelser & reseliv (klar)
+- 42 nya moduler i Kultur & fritid → Naturupplevelser & reseliv enligt standard 2, med 275 nya ordbilder varav 106 rörliga. Hela planeringskatalogen (R01–R08) är nu publicerad. 41 symbolbilder matchningstestade (sju godkända i manuella spåret och sju undantag efter produktägarens beslut).
+
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.
 - Ett befintligt överämne fylls på med visualiseringar (Vardag & hem först).
