@@ -50,6 +50,7 @@ const head = (x: number, y: number, col: string, hair: string = C.hair, s = 1): 
 // ── Things ──
 const coin = (x: number, y: number, r = 6): Svg => all(circle(x, y, r, C.gold, C.ink, 1.4), circle(x, y, r * 0.6, 'none', '#b88a1e', 1));
 const stack = (x: number, y: number, n: number, r = 6): Svg => all(...Array.from({ length: n }, (_, i) => all(ellipse(x, y - i * 3.4, r, r * 0.45, C.gold, C.ink, 1.2))));
+const bill = (x: number, y: number, deg = 0): Svg => turn(x, y, deg, rect(-12, -7, 24, 14, '#9fd3a8', 2, C.ink, 1.4), circle(0, 0, 3.6, 'none', C.green, 1.2));
 const tag = (x: number, y: number, s: number, col: string, inner: Svg = ''): Svg => at(x, y, s, path('M-14 -10 L10 -10 L18 0 L10 10 L-14 10 Z', col, C.ink, 1.8), circle(10, 0, 2.6, C.white, C.ink, 1.2), inner);
 const suitcase = (x: number, y: number, s: number, col: string = C.red): Svg => at(x, y, s, rect(-16, -14, 32, 28, col, 4, C.ink, 1.8), path('M-6 -14 L-6 -19 L6 -19 L6 -14', 'none', C.ink, 2), line('M-8 -14 L-8 14 M8 -14 L8 14', C.ink, 1), circle(-10, 16, 2.4, C.dark, null), circle(10, 16, 2.4, C.dark, null));
 const plane = (x: number, y: number, s = 1, rot = 0, col: string = C.white): Svg => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, path('M-16 0 C-16 -3 10 -4 16 0 C10 4 -16 3 -16 0 Z', col, C.ink, 1.4), path('M-2 -1 L-9 -12 L-4 -12 L6 -1 Z M-2 1 L-9 12 L-4 12 L6 1 Z', col, C.ink, 1.2), path('M-15 -1 L-18 -7 L-14 -7 L-11 -1 Z', col, C.ink, 1.1));
@@ -100,13 +101,12 @@ const M1: Record<string, Svg> = {
     bust(38, 58, 1.2, { top: C.green, hs: 'long', face: 'smile', look: 2 }),
     suitcase(84, 96, 0.9, C.sky), moving('rp-rakna', '0%,10%{transform:translate(-34px,-26px) rotate(-30deg)}55%,100%{transform:translate(0,0) rotate(0)}', { dur: 3 }, turn(84, 78, 0, umbrella(0, 0, 0.8, HL))),
     arm([50, 78], [70, 82], C.green, [60, 90])),
-  // extrakostnad: the booked trip is paid (grey sum, ticked) – then orange fees are added one after another: a bag, a seat, a cleaning fee
-  'rplan.extrakostnad': all(rect(10, 12, 50, 64, C.white, 3, C.ink, 1.8), plane(26, 28, 0.6), bed(26, 48, 0.42), line('M38 28 L54 28 M38 48 L54 48', C.grey, 1.6), line('M14 60 L56 60', C.ink, 1.6), stack(35, 72, 3, 7), check(52, 18, 0.6),
-    line('M66 18 L66 112', C.ink, 1.4, '4 4'),
-    appear('rp-extra1', 10, at(92, 26, 1, rect(-20, -9, 40, 18, HL, 4, C.ink, 1.6), line('M-15 0 L-7 0 M-11 -4 L-11 4', C.white, 2.6), suitcase(8, 0, 0.32, C.white))),
-    appear('rp-extra2', 35, at(92, 52, 1, rect(-20, -9, 40, 18, HL, 4, C.ink, 1.6), line('M-15 0 L-7 0 M-11 -4 L-11 4', C.white, 2.6), rect(2, -5, 10, 9, C.white, 2, C.ink, 1), line('M4 4 L4 7 M10 4 L10 7', C.white, 1.4))),
-    appear('rp-extra3', 60, at(92, 78, 1, rect(-20, -9, 40, 18, HL, 4, C.ink, 1.6), line('M-15 0 L-7 0 M-11 -4 L-11 4', C.white, 2.6), path('M2 3 L6 -5 L10 3 Z', C.white, C.ink, 1), line('M6 -5 L6 -1', C.ink, 1))),
-    stack(92, 106, 4, 7), coin(14, 102, 5), arrowDown(92, 92, HL)),
+  // extrakostnad (manual, picture series): 1 the planned money fills the wallet; 2 an unexpected bill turns up and the face is surprised; 3 the wallet is emptier than planned
+  'rplan.extrakostnad': all(...[4, 42, 80].map((x) => rect(x, 8, 36, 104, C.white, 5, C.ink, 1.6)), path('M39 60 L43 56 L39 52 Z', C.ink, null), path('M77 60 L81 56 L77 52 Z', C.ink, null),
+    bust(22, 30, 0.75, { top: C.green, face: 'smile' }), rect(10, 70, 24, 18, C.brown, 4, C.ink, 1.6), stack(22, 66, 5, 6), coin(14, 98, 4), coin(30, 98, 4),
+    bust(60, 30, 0.75, { top: C.green, face: 'open' }), line('M50 18 L47 14 M70 18 L73 14 M60 15 L60 11', C.ink, 1.4), rect(48, 70, 24, 18, C.brown, 4, C.ink, 1.6), stack(60, 66, 3, 6),
+    moving('rp-extra', '0%,15%{transform:translate(0,-26px);opacity:0}45%,100%{transform:translate(0,0);opacity:1}', { dur: 3 }, turn(60, 98, -8, rect(-11, -9, 22, 18, C.white, 2, C.ink, 1.4), rect(-11, -9, 22, 5, C.red, 2, C.ink, 1.2), line('M-7 0 L7 0 M-7 4 L3 4', C.grey, 1.2))),
+    bust(98, 30, 0.75, { top: C.green, face: 'sad' }), rect(86, 70, 24, 18, C.brown, 4, C.ink, 1.6), ellipse(98, 68, 6, 2.7, C.gold, C.ink, 1.2), turn(98, 98, 6, rect(-11, -9, 22, 18, C.white, 2, C.ink, 1.4), rect(-11, -9, 22, 5, C.red, 2, C.ink, 1.2), line('M-7 0 L7 0 M-7 4 L3 4', C.grey, 1.2))),
   // buffert: money for the trip is spent (coins going out of the wallet), but one jar stands apart behind a dashed line, ready for a storm
   'rplan.buffert': all(ground, rect(10, 70, 34, 24, C.brown, 4, C.ink, 1.8), line('M10 78 L44 78', C.ink, 1), coin(26, 62, 5), coin(36, 54, 5), faded(arrowUp(30, 40, C.grey)),
     line('M58 20 L58 110', C.ink, 1.6, '4 4'),
@@ -191,12 +191,12 @@ const M5: Record<string, Svg> = {
   // reseskydd: the home (grey) sends its orange shield along – it covers the traveller and the suitcase by the plane
   'rplan.reseskydd': all(ground, faded(house(20, 92, 1)), line('M30 70 C44 40 60 34 70 38', HL, 1.8, '3 3'),
     path('M50 104 C50 50 112 50 112 104', '#fde3d6', HL, 2.6), figure({ x: 74, h: 0.62, top: C.green }), suitcase(96, 102, 0.5, C.sky), plane(92, 22, 1.1, -12), shield(64, 44, 0.8)),
-  // försäkrad: the same accident for both – a broken suitcase; the one with the policy paper gets money, the grey one gets nothing
-  'rplan.försäkrad': all(ground, line('M60 16 L60 112', C.grey2, 1.4, '4 4'),
-    faded(figure({ x: 22, h: 0.7, face: 'neutral' })), faded(suitcase(44, 100, 0.6, C.grey), line('M36 92 L40 98 L44 94 L48 101 L52 96', C.ink, 2.2), path('M38 108 L46 104 L50 110 Z', C.white, C.ink, 1)), at(22, 30, 1, rect(-7, -7, 14, 14, C.white, 3, C.grey, 1.4), line('M-3 -3 L3 3 M3 -3 L-3 3', C.grey, 1.8)),
-    figure({ x: 80, h: 0.7, top: C.green }), suitcase(104, 100, 0.6, C.red), line('M96 92 L100 98 L104 94 L108 101 L112 96', C.ink, 2.2), path('M98 108 L106 104 L110 110 Z', C.white, C.ink, 1),
-    at(104, 60, 1, rect(-9, -12, 18, 24, C.white, 2, C.ink, 1.4), line('M-5 -6 L5 -6 M-5 -1 L5 -1 M-5 4 L2 4', C.grey, 1.2)), check(110, 50, 0.5),
-    coin(72, 26, 6), coin(86, 20, 6), coin(80, 32, 6)),
+  // försäkrad (manual, picture series): 1 the same accident for two people – both suitcases break; 2 at the insurance desk the insured one gets money back, the grey one stands empty-handed
+  'rplan.försäkrad': all(rect(4, 8, 34, 104, C.white, 5, C.ink, 1.6), rect(42, 8, 74, 104, C.white, 5, C.ink, 1.6), path('M38.5 60 L41.5 56 L38.5 52 Z', C.ink, null),
+    faded(bust(21, 26, 0.6, { face: 'sad' })), faded(suitcase(21, 56, 0.6, C.grey)), line('M12 50 L16 56 L21 51 L25 58 L30 53', C.ink, 2),
+    bust(21, 72, 0.6, { top: C.green, face: 'sad' }), suitcase(21, 100, 0.6, C.red), line('M12 94 L16 100 L21 95 L25 102 L30 97', C.ink, 2),
+    line('M80 38 L112 38', C.brown, 2.4), ...[0, 1, 2, 3, 4].map((i) => rect(82 + i * 6, 22, 5, 16, [C.red, C.sky, C.yellow, C.green, C.purple][i]!, 1, C.ink, 1)), bust(104, 56, 0.6, { top: C.navy, hs: 'bun', look: -2 }), rect(92, 74, 22, 7, C.tan, 2, C.ink, 1.6), rect(94, 81, 18, 28, C.beige, 2, C.ink, 1.4), stack(107, 72, 3, 4), arm([98, 68], [92, 78], C.navy),
+    faded(figure({ x: 54, h: 0.55, face: 'neutral' })), figure({ x: 74, h: 0.6, top: C.green }), arm([81, 70], [84, 80], C.green), bill(88, 80, -6)),
   // täcka (betala): the hospital bill gets covered – coins fly from the shield to the bill until it is ticked
   'rplan.täcka.2': all(shield(26, 40, 1.5), rect(62, 22, 48, 66, C.white, 3, C.ink, 1.8), greenCross(76, 36, 0.9), line('M70 54 L102 54 M70 62 L98 62 M70 70 L94 70', C.grey, 1.6),
     waIn('rp-tacka', -40, -10, coin(86, 84, 6), coin(98, 80, 6)), appear('rp-tacka2', 60, check(100, 30, 0.9)), line('M38 56 C50 72 64 86 76 86', C.ink, 1.2, '3 3')),
