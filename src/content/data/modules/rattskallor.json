@@ -1,11 +1,11 @@
 {
  "id": "m.rattskallor",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Rättskällor",
  "titleJa": "{法源|ほうげん}",
- "descriptionSv": "Rättskällor: rättskälla, lagtext, förarbete, proposition, rättsfall, rättspraxis, prejudikat, vägledande, lagkommentar, doktrin, sedvänja, sedvanerätt, rättsprincip, EU-rätt, gå före och rangordning.",
- "descriptionJa": "{法源|ほうげん}：{法源|ほうげん}、{条文|じょうぶん}、{立法資料|りっぽうしりょう}、{政府案|せいふあん}、{裁判事件|さいばんじけん}、{判例|はんれい}、{先例|せんれい}、{指針|ししん}となる、{逐条解説|ちくじょうかいせつ}、{学説|がくせつ}、{慣習|かんしゅう}、{慣習法|かんしゅうほう}、{法原則|ほうげんそく}、EU{法|ほう}、{優先|ゆうせん}する、{順位|じゅんい}。",
+ "descriptionSv": "Du lär dig var jurister letar när de vill veta vad som gäller: lagar, förarbeten, domstolarnas beslut och forskning, och vilken källa som väger tyngst när de säger olika saker.",
+ "descriptionJa": "{法律家|ほうりつか}が{何|なに}が{適用|てきよう}されるかを{知|し}りたいときに{何|なに}を{調|しら}べるか（{法律|ほうりつ}、{立法資料|りっぽうしりょう}、{裁判所|さいばんしょ}の{判断|はんだん}、{研究|けんきゅう}）、そして{内容|ないよう}が{食|く}い{違|ちが}うときにどれがいちばん{重|おも}いかを{学|まな}びます。",
  "categoryId": "R03-A02-T01",
  "tags": [
   "juridik",
@@ -158,11 +158,30 @@
    }
   ],
   "factSources": [
-   "Till de traditionella svenska rättskällorna räknas lagstiftning, förarbeten, rättspraxis och doktrin; i vissa frågor kan även sedvänja ha betydelse (Nationalencyklopedin, ne.se, uppslagsordet rättskällor; riksdagen.se).",
-   "Högsta domstolen och Högsta förvaltningsdomstolen har som huvuduppgift att skapa prejudikat; deras avgöranden är vägledande men formellt inte bindande för andra domstolar (domstol.se; rättegångsbalken 54 kap. 10 §).",
-   "Allemansrätten nämns i regeringsformen 2 kap. 15 § men är inte en egen lag; den bygger på gammal sedvana (Naturvårdsverket, naturvardsverket.se).",
-   "EU:s förordningar gäller direkt i medlemsländerna, medan direktiv ska genomföras i nationell rätt, och EU-rätten har företräde framför nationell rätt (regeringen.se; Fördraget om Europeiska unionens funktionssätt artikel 288).",
-   "Personerna i berättelsen är påhittade."
+   {
+    "text": "Till de traditionella svenska rättskällorna räknas lagstiftning, förarbeten, rättspraxis och doktrin; i vissa frågor kan även sedvänja ha betydelse.",
+    "source": "Nationalencyklopedin, uppslagsordet ”rättskällor”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Högsta domstolen och Högsta förvaltningsdomstolen har som huvuduppgift att skapa prejudikat. Deras avgöranden är vägledande men formellt inte bindande för andra domstolar.",
+    "source": "Sveriges Domstolar (domstol.se); rättegångsbalken 54 kap. 10 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Allemansrätten nämns i regeringsformen 2 kap. 15 § men är inte en egen lag; den bygger på gammal sedvana.",
+    "source": "Naturvårdsverket (naturvardsverket.se); regeringsformen 2 kap. 15 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "EU:s förordningar gäller direkt i medlemsländerna, medan direktiv ska genomföras i nationell rätt. EU-rätten har företräde framför nationell rätt.",
+    "source": "Fördraget om Europeiska unionens funktionssätt, artikel 288; EU-domstolens dom i målet Costa mot ENEL (1964); regeringen.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +192,6 @@
    "Är det bra att domstolar följer tidigare beslut? Varför?",
    "Vilka rättsprinciper tycker du är viktigast?"
   ]
- }
+ },
+ "standard": 2
 }
