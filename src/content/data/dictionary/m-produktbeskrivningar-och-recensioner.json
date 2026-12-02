@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utförlig",
@@ -59,6 +63,10 @@
       {
        "sv": "Beskrivningen är mycket utförlig.",
        "ja": "{説明|せつめい}はとても{詳|くわ}しいです。"
+      },
+      {
+       "sv": "Hon berättade utförligt om resan.",
+       "ja": "{彼女|かのじょ}は{旅行|りょこう}について{詳|くわ}しく{話|はな}しました。"
       }
      ],
      "tags": [
@@ -71,9 +79,22 @@
      "explanation": {
       "sv": "Utförlig betyder att något förklarar mycket och har många detaljer. En utförlig beskrivning svarar på de flesta frågor som man kan ha om en vara.",
       "ja": "「utförlig」は、たくさん{説明|せつめい}していて{細|こま}かいところまであるという{意味|いみ}です。{詳|くわ}しい{説明|せつめい}なら、{商品|しょうひん}についての{疑問|ぎもん}のほとんどに{答|こた}えてくれます。"
-     }
+     },
+     "usageNote": {
+      "sv": "En produktbeskrivning är själva texten om varan. Utförlig säger hur mycket texten berättar: en utförlig produktbeskrivning har många detaljer.",
+      "ja": "「produktbeskrivning」は{商品|しょうひん}についての{文章|ぶんしょう}そのものです。「utförlig」はその{文章|ぶんしょう}がどれだけ{詳|くわ}しいかを{表|あらわ}します。"
+     },
+     "collocations": [
+      "en utförlig beskrivning",
+      "ett utförligt svar",
+      "berätta utförligt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.specifikation",
@@ -99,8 +120,13 @@
       {
        "sv": "Specifikationen säger att den väger två kilo.",
        "ja": "{仕様|しよう}では2キロとなっています。"
+      },
+      {
+       "sv": "Enligt specifikationen räcker batteriet i tio timmar.",
+       "ja": "{仕様|しよう}によると、バッテリーは10{時間|じかん}{持|も}ちます。"
       }
      ],
+     "labelSv": "vara",
      "tags": [
       "handel",
       "internet"
@@ -111,9 +137,41 @@
      "explanation": {
       "sv": "En specifikation är en lista med fakta om en vara, till exempel mått, vikt, material och batteritid. Den hjälper en att jämföra olika varor noga.",
       "ja": "「specifikation」は、{寸法|すんぽう}・{重|おも}さ・{素材|そざい}・バッテリーの{持|も}ちなど、{商品|しょうひん}についての{事実|じじつ}をまとめたリストです。{違|ちが}う{商品|しょうひん}をよく{比|くら}べるのに{役立|やくだ}ちます。"
-     }
+     },
+     "order": 1,
+     "usageNote": {
+      "sv": "En produktbeskrivning berättar om varan med vanliga ord. En specifikation är en lista med siffror och fakta, till exempel vikt och mått.",
+      "ja": "「produktbeskrivning」は{普通|ふつう}の{言葉|ことば}で{商品|しょうひん}を{説明|せつめい}します。「specifikation」は{重|おも}さやサイズなど、{数字|すうじ}や{事実|じじつ}の{一覧|いちらん}です。"
+     },
+     "collocations": [
+      "teknisk specifikation",
+      "enligt specifikationen"
+     ]
+    },
+    {
+     "id": "s.specifikation.2",
+     "ja": "{明細|めいさい}",
+     "defSv": "En lista som visar vad en summa består av, till exempel på en räkning.",
+     "defJa": "{請求書|せいきゅうしょ}などで、{合計|ごうけい}が{何|なに}からできているかを{示|しめ}す{一覧|いちらん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "På fakturan finns en specifikation av alla kostnader.",
+       "ja": "{請求書|せいきゅうしょ}には、すべての{費用|ひよう}の{明細|めいさい}があります。"
+      }
+     ],
+     "labelSv": "kostnader",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stämma-med",
@@ -154,7 +212,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omdöme",
@@ -182,15 +244,40 @@
        "ja": "そのジャケットは{評価|ひょうか}がいいです。"
       }
      ],
+     "labelSv": "åsikt",
      "tags": [
       "handel",
       "internet"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.omdöme.2",
+     "ja": "{判断力|はんだんりょく}",
+     "defSv": "Förmågan att tänka klokt och välja rätt.",
+     "defJa": "よく{考|かんが}えて、{正|ただ}しく{選|えら}ぶ{力|ちから}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har gott omdöme och gör sällan dumma saker.",
+       "ja": "{彼女|かのじょ}は{判断力|はんだんりょく}があり、ばかなことはめったにしません。"
+      }
+     ],
+     "labelSv": "förmåga",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kundomdöme",
@@ -226,7 +313,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.recensera",
@@ -253,6 +344,10 @@
       {
        "sv": "Kunderna kan recensera varorna.",
        "ja": "{客|きゃく}は{商品|しょうひん}のレビューを{書|か}けます。"
+      },
+      {
+       "sv": "Hon recenserar filmer för en tidning.",
+       "ja": "{彼女|かのじょ}は{新聞|しんぶん}で{映画|えいが}のレビューを{書|か}いています。"
       }
      ],
      "frame": {
@@ -269,9 +364,21 @@
      "explanation": {
       "sv": "Att recensera betyder att man skriver vad man tycker om något, till exempel en bok, en film, en restaurang eller en vara, ofta med ett betyg. Kunder kan recensera varor på nätet.",
       "ja": "「recensera」は、{本|ほん}・{映画|えいが}・レストラン・{商品|しょうひん}などについて、よく{点数|てんすう}をつけて{感想|かんそう}を{書|か}くことです。お{客|きゃく}はネットで{商品|しょうひん}のレビューを{書|か}けます。"
-     }
+     },
+     "usageNote": {
+      "sv": "Den som recenserar skriver en text om vad den tycker. Att betygsätta är bara att ge stjärnor eller en siffra. Ett kundomdöme är texten som en kund har skrivit.",
+      "ja": "「recensera」は{感想|かんそう}を{文章|ぶんしょう}に{書|か}くことです。「betygsätta」は{星|ほし}や{数字|すうじ}をつけるだけです。「kundomdöme」は{客|きゃく}が{書|か}いた{文章|ぶんしょう}そのものです。"
+     },
+     "collocations": [
+      "recensera en bok",
+      "recensera en vara"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.betygsätta",
@@ -298,6 +405,10 @@
       {
        "sv": "Betygsätt din vara med en till fem stjärnor.",
        "ja": "{商品|しょうひん}を{星|ほし}1つから5つで{評価|ひょうか}してください。"
+      },
+      {
+       "sv": "Hon betygsatte hotellet med fyra stjärnor.",
+       "ja": "{彼女|かのじょ}はホテルに{星|ほし}4つの{評価|ひょうか}をつけました。"
       }
      ],
      "frame": {
@@ -313,9 +424,21 @@
      "explanation": {
       "sv": "Att betygsätta betyder att man ger något ett betyg, till exempel med stjärnor från ett till fem eller med siffror. Lärare betygsätter också elevernas arbete.",
       "ja": "「betygsätta」は、{星|ほし}1つから5つや{数字|すうじ}などで{何|なに}かに{評価|ひょうか}をつけることです。{先生|せんせい}が{生徒|せいと}の{課題|かだい}に{成績|せいせき}をつけるときにも{使|つか}います。"
-     }
+     },
+     "usageNote": {
+      "sv": "Att betygsätta går snabbt: man väljer stjärnor eller en siffra. Att recensera tar längre tid, eftersom man skriver vad man tycker.",
+      "ja": "「betygsätta」はすぐにできます。{星|ほし}や{数字|すうじ}を{選|えら}ぶだけです。「recensera」は{感想|かんそう}を{書|か}くので、もっと{時間|じかん}がかかります。"
+     },
+     "collocations": [
+      "betygsätta en vara",
+      "betygsätta med stjärnor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.verifierad",
@@ -340,6 +463,10 @@
       {
        "sv": "Det står ”verifierat köp” vid recensionen.",
        "ja": "レビューの{横|よこ}に「{購入|こうにゅう}{確認済|かくにんず}み」と{書|か}いてあります。"
+      },
+      {
+       "sv": "Bara verifierade köpare kan skriva en recension här.",
+       "ja": "ここでは、{購入|こうにゅう}が{確認|かくにん}された{人|ひと}だけがレビューを{書|か}けます。"
       }
      ],
      "tags": [
@@ -352,9 +479,21 @@
      "explanation": {
       "sv": "Verifierad betyder att någon har kontrollerat att något är sant eller äkta. ”Verifierat köp” vid en recension betyder att personen verkligen har köpt varan.",
       "ja": "「verifierad」は、{誰|だれ}かが{本当|ほんとう}か{本物|ほんもの}かを{確認|かくにん}したという{意味|いみ}です。レビューの「{購入|こうにゅう}{確認済|かくにんず}み」は、その{人|ひと}が{本当|ほんとう}に{商品|しょうひん}を{買|か}ったという{意味|いみ}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Ett kundomdöme med ”verifierat köp” är skrivet av någon som verkligen har köpt varan. Därför verkar det ofta mer trovärdigt, men verifierad betyder bara att köpet är kontrollerat, inte att texten är sann.",
+      "ja": "「verifierat köp」と{書|か}かれた「kundomdöme」は、{実際|じっさい}に{商品|しょうひん}を{買|か}った{人|ひと}が{書|か}いたものです。そのため「trovärdig」に{見|み}えることが{多|おお}いですが、「verifierad」は{購入|こうにゅう}が{確認|かくにん}されたという{意味|いみ}だけで、{内容|ないよう}が{正|ただ}しいとは{限|かぎ}りません。"
+     },
+     "collocations": [
+      "verifierat köp",
+      "verifierad köpare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trovärdig",
@@ -379,6 +518,10 @@
       {
        "sv": "Recensionen verkar trovärdig.",
        "ja": "そのレビューは{信用|しんよう}できそうです。"
+      },
+      {
+       "sv": "Hans förklaring var inte särskilt trovärdig.",
+       "ja": "{彼|かれ}の{説明|せつめい}はあまり{信用|しんよう}できませんでした。"
       }
      ],
      "tags": [
@@ -391,9 +534,27 @@
      "explanation": {
       "sv": "Trovärdig betyder att man kan tro på något eller någon, eftersom det verkar sant och ärligt. En trovärdig recension beskriver både bra och dåliga sidor av en vara.",
       "ja": "「trovärdig」は、{本当|ほんとう}で{正直|しょうじき}に{思|おも}えるので{信|しん}じられるという{意味|いみ}です。{信用|しんよう}できるレビューは、{商品|しょうひん}のよいところも{悪|わる}いところも{書|か}いています。"
-     }
+     },
+     "usageNote": {
+      "sv": "Trovärdig handlar om att man kan tro på det som sägs. En överdriven eller sponsrad recension är ofta mindre trovärdig, och en recension från en verifierad köpare är ofta mer trovärdig.",
+      "ja": "「trovärdig」は、{言|い}われていることを{信|しん}じられるかどうかです。「överdriven」や「sponsrad」のレビューはあまり{信用|しんよう}できないことが{多|おお}く、「verifierat köp」があると{信用|しんよう}しやすくなります。"
+     },
+     "collocations": [
+      "en trovärdig recension",
+      "verka trovärdig"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.seriös.1",
+       "relation": "near"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överdriven",
@@ -426,9 +587,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En överdriven text säger att något är bättre eller sämre än det verkligen är. ”Världens bästa väska!” är ett exempel.",
+      "ja": "「överdriven」な{文章|ぶんしょう}は、{実際|じっさい}よりよく、または{悪|わる}く{言|い}います。「{世界一|せかいいち}のかばん！」がその{例|れい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sponsrad",
@@ -453,6 +622,10 @@
       {
        "sv": "Den recensionen var sponsrad.",
        "ja": "そのレビューはスポンサーつきでした。"
+      },
+      {
+       "sv": "Resan var sponsrad av ett företag.",
+       "ja": "その{旅行|りょこう}は{会社|かいしゃ}がスポンサーでした。"
       }
      ],
      "tags": [
@@ -465,9 +638,21 @@
      "explanation": {
       "sv": "Sponsrad betyder att ett företag har betalat för något, till exempel en recension eller en text på nätet. Då är det egentligen reklam, och det ska stå tydligt att det är sponsrat.",
       "ja": "「sponsrad」は、レビューやネットの{文章|ぶんしょう}などに{会社|かいしゃ}がお{金|かね}を{払|はら}ったという{意味|いみ}です。それは{実際|じっさい}には{広告|こうこく}なので、スポンサーつきだとはっきり{書|か}く{必要|ひつよう}があります。"
-     }
+     },
+     "usageNote": {
+      "sv": "Ett företag har betalat för en sponsrad recension, och därför är den ofta mindre trovärdig. Det ska stå tydligt att den är sponsrad.",
+      "ja": "「sponsrad」なレビューは{会社|かいしゃ}がお{金|かね}を{払|はら}ったものなので、「trovärdig」とは{言|い}いにくいことが{多|おお}いです。スポンサーつきであることは、はっきり{書|か}かなければなりません。"
+     },
+     "collocations": [
+      "en sponsrad recension",
+      "ett sponsrat inlägg"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.leva-upp-till",
@@ -494,6 +679,10 @@
       {
        "sv": "Jackan levde inte upp till beskrivningen.",
        "ja": "ジャケットは{説明|せつめい}ほどよくありませんでした。"
+      },
+      {
+       "sv": "Hotellet levde verkligen upp till alla fina recensioner.",
+       "ja": "そのホテルは、{本当|ほんとう}にすべてのよいレビューのとおりでした。"
       }
      ],
      "frame": {
@@ -509,9 +698,21 @@
      "explanation": {
       "sv": "Att leva upp till något betyder att vara så bra som man hade trott eller som det har sagts, till exempel en beskrivning eller ett löfte. Ofta används det med inte: det levde inte upp till det.",
       "ja": "「leva upp till」は、{説明|せつめい}や{約束|やくそく}どおりによいという{意味|いみ}です。よく{否定|ひてい}の{形|かたち}で「{期待|きたい}ほどではなかった」のように{使|つか}います。"
-     }
+     },
+     "usageNote": {
+      "sv": "Stämma med betyder att något är likadant som det som står, till exempel färgen. Leva upp till handlar om att vara så bra som man har hoppats.",
+      "ja": "「stämma med」は、たとえば{色|いろ}など、{書|か}かれていることと{同|おな}じだという{意味|いみ}です。「leva upp till」は、{期待|きたい}していたほどよいかどうかについて{使|つか}います。"
+     },
+     "collocations": [
+      "leva upp till förväntningarna",
+      "leva upp till beskrivningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
