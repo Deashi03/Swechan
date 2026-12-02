@@ -1,11 +1,11 @@
 {
  "id": "m.vallokaler-och-rostning",
- "contentVersion": 1,
- "updatedAt": "2026-11-11",
+ "contentVersion": 2,
+ "updatedAt": "2026-12-02",
  "titleSv": "Vallokaler och röstning",
  "titleJa": "{投票所|とうひょうじょ}と{投票|とうひょう}",
- "descriptionSv": "Vallokaler och röstning: valdag, vallokal, röstkort, legitimation, valsedel, valskärm, valkuvert, valhemlighet, valurna, röstmottagare, rösta, kryssa, rösta blankt, förtidsrösta, budröst och röstlängd.",
- "descriptionJa": "{投票所|とうひょうじょ}と{投票|とうひょう}：{投票日|とうひょうび}、{投票所|とうひょうじょ}、{投票所入場券|とうひょうじょにゅうじょうけん}、{身分証明書|みぶんしょうめいしょ}、{投票用紙|とうひょうようし}、{投票|とうひょう}の{仕切|しき}り、{投票用|とうひょうよう}の{封筒|ふうとう}、{投票|とうひょう}の{秘密|ひみつ}、{投票箱|とうひょうばこ}、{投票所|とうひょうじょ}の{係員|かかりいん}、{投票|とうひょう}する、{候補者|こうほしゃ}に{印|しるし}をつける、{白票|はくひょう}を{投|とう}じる、{期日前投票|きじつぜんとうひょう}をする、{代理人|だいりにん}に{届|とど}けてもらう{票|ひょう}、{選挙人名簿|せんきょにんめいぼ}。",
+ "descriptionSv": "Du lär dig hur det går till att rösta i Sverige, från röstkortet som kommer hem med posten till valsedeln i valurnan, och vad du gör om du vill förtidsrösta, rösta med bud eller rösta blankt.",
+ "descriptionJa": "スウェーデンでの{投票|とうひょう}の{流|なが}れを{学|まな}びます。{郵便|ゆうびん}で{届|とど}く{投票所入場券|とうひょうじょにゅうじょうけん}から{投票箱|とうひょうばこ}に{入|い}れる{投票用紙|とうひょうようし}まで、そして{期日前投票|きじつぜんとうひょう}や{代理人|だいりにん}による{投票|とうひょう}、{白票|はくひょう}の{投|とう}じ{方|かた}も{分|わ}かるようになります。",
  "categoryId": "R03-A01-T03",
  "tags": [
   "politik",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Röstkort skickas hem före valet, man legitimerar sig hos röstmottagaren, som lägger kuverten i valurnan; man kan förtidsrösta, rösta med bud eller rösta blankt (val.se, Vallagen 2005:837).",
-   "Vallokalerna är öppna till kl. 20 på valdagen (val.se).",
-   "I Japan skriver väljaren själv kandidatens eller partiets namn på röstsedeln (総務省, 自書式投票)."
+   {
+    "text": "Röstkortet skickas hem före valet. I vallokalen visar man legitimation, och röstmottagaren lägger kuvertet i valurnan. Man kan också förtidsrösta, rösta med bud eller rösta blankt.",
+    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vallokalerna är öppna till kl. 20 på valdagen.",
+    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I Japan skriver väljaren själv kandidatens eller partiets namn på röstsedeln (自書式投票).",
+    "source": "公職選挙法（総務省）",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Varför är valhemligheten viktig?",
    "Skulle du hellre förtidsrösta eller rösta på valdagen?"
   ]
- }
+ },
+ "standard": 2
 }

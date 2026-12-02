@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-02",
  "titleSv": "Skattefinansierad service",
  "titleJa": "{税金|ぜいきん}で{賄|まかな}われるサービス",
- "descriptionSv": "Skattefinansierad service: skatt, kommunalskatt, skattesats, skattebetalare, skattefinansierad, finansiera, statsbidrag, offentlig sektor, välfärd, grundskola, äldreomsorg, hemtjänst, socialtjänst, räddningstjänst, bibliotek, snöröjning och avgift.",
- "descriptionJa": "{税金|ぜいきん}で{賄|まかな}われるサービス：{税金|ぜいきん}、{地方|ちほう}{所得税|しょとくぜい}、{税率|ぜいりつ}、{納税者|のうぜいしゃ}、{税金|ぜいきん}で{賄|まかな}われる、{資金|しきん}を{出|だ}す、{国庫|こっこ}{補助金|ほじょきん}、{公共|こうきょう}{部門|ぶもん}、{福祉|ふくし}、{基礎|きそ}{学校|がっこう}、{高齢者|こうれいしゃ}{介護|かいご}、{訪問介護|ほうもんかいご}、{社会福祉|しゃかいふくし}サービス、{消防|しょうぼう}・{救助|きゅうじょ}サービス、{図書館|としょかん}、{除雪|じょせつ}、{料金|りょうきん}。",
+ "descriptionSv": "Du lär dig hur kommuner och regioner får in pengar genom skatt och statsbidrag och vilken service som betalas med skattepengar, från skolan till socialtjänsten.",
+ "descriptionJa": "{市町村|しちょうそん}やレギオンが{税金|ぜいきん}や{国|くに}の{補助金|ほじょきん}でどのようにお{金|かね}を{得|え}ているか、そして{学校|がっこう}から{社会福祉|しゃかいふくし}サービスまで、どんなサービスが{税金|ぜいきん}で{賄|まかな}われているかを{学|まな}びます。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Kommunalskatten går till kommunen och regionen; den sammanlagda skattesatsen är olika i olika kommuner och har länge legat på drygt 30 procent (skatteverket.se, scb.se).",
-   "De flesta betalar bara kommunal inkomstskatt; statlig inkomstskatt betalas först över en viss inkomstnivå (skatteverket.se).",
-   "Skatten är kommunernas största inkomstkälla, och kommunerna får också statsbidrag (skr.se).",
-   "Kommunerna ansvarar bland annat för förskola, grundskola, äldreomsorg, socialtjänst, räddningstjänst, bibliotek och gator (skr.se).",
-   "Grundskolan är avgiftsfri, medan kommunerna får ta ut en avgift för förskolan (Skollagen 2010:800)."
+   {
+    "text": "Kommunalskatten går till kommunen och regionen. Den sammanlagda skattesatsen är olika i olika kommuner och har länge legat på drygt 30 procent.",
+    "source": "skatteverket.se; scb.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "De flesta betalar bara kommunal inkomstskatt. Statlig inkomstskatt betalas först över en viss inkomstnivå.",
+    "source": "skatteverket.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Skatten är kommunernas största inkomstkälla, och kommunerna får också statsbidrag.",
+    "source": "skr.se (Sveriges Kommuner och Regioner)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kommunerna ansvarar bland annat för förskola, grundskola, äldreomsorg, socialtjänst, räddningstjänst, bibliotek och gator.",
+    "source": "skr.se (Sveriges Kommuner och Regioner)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Grundskolan är avgiftsfri, medan kommunerna får ta ut en avgift för förskolan.",
+    "source": "Skollag (2010:800)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vad ska man betala med avgifter, och vad ska skatten betala?",
    "Hur fungerar skatten till kommunen i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
