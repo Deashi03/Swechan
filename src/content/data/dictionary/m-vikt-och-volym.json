@@ -179,8 +179,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.våg.3",
+     "ja": "（{出来事|できごと}の）{波|なみ}",
+     "defSv": "Många av samma sak som kommer på kort tid.",
+     "defJa": "{短|みじか}い{間|あいだ}に{同|おな}じことがたくさん{来|く}ること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter filmen kom en våg av frågor.",
+       "ja": "{映画|えいが}のあと、{質問|しつもん}が{波|なみ}のように{来|き}ました。"
+      }
+     ],
+     "labelSv": "många på en gång",
+     "collocations": [
+      "en våg av"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.våg.1"
+   }
   },
   {
    "id": "e.väga-upp",
@@ -208,6 +234,10 @@
       {
        "sv": "Väg upp 300 gram mjöl.",
        "ja": "{小麦粉|こむぎこ}を300グラム{量|はか}ってください。"
+      },
+      {
+       "sv": "Hon vägde upp 200 gram godis i affären.",
+       "ja": "{彼女|かのじょ}は{店|みせ}でお{菓子|かし}を200グラム{量|はか}りました。"
       }
      ],
      "grammarNotes": [
@@ -226,7 +256,15 @@
      "explanation": {
       "sv": "Att väga upp betyder att man väger fram precis så mycket som man behöver, till exempel 300 gram mjöl till en kaka. Man lägger på och tar bort tills vågen visar rätt.",
       "ja": "「väga upp」は、ケーキ{用|よう}の{小麦粉|こむぎこ}300グラムなど、{必要|ひつよう}な{量|りょう}をちょうど{量|はか}り{取|と}ることです。はかりが{正|ただ}しい{数字|すうじ}になるまで{足|た}したり{減|へ}らしたりします。"
-     }
+     },
+     "usageNote": {
+      "sv": "Väga upp gör man med en våg för att få rätt mängd. Kilovis säger bara att det är mycket, många kilo.",
+      "ja": "väga upp は、{必要|ひつよう}な{量|りょう}を{量|はか}りで{量|はか}ることです。kilovis は「{何|なん}キロも」と{多|おお}いことを{言|い}うだけです。"
+     },
+     "collocations": [
+      "väga upp mjöl",
+      "väga upp 300 gram"
+     ]
     },
     {
      "id": "s.väga-upp.2",
@@ -258,7 +296,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hekto",
@@ -293,7 +335,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ton",
@@ -448,6 +494,10 @@
       {
        "sv": "Nettovikten står på burken.",
        "ja": "{正味重量|しょうみじゅうりょう}は{缶|かん}に{書|か}いてあります。"
+      },
+      {
+       "sv": "Nettovikten är 500 gram, men med burken väger den mer.",
+       "ja": "{正味重量|しょうみじゅうりょう}は500グラムですが、{容器|ようき}ごとだともっと{重|おも}いです。"
       }
      ],
      "tags": [
@@ -459,9 +509,17 @@
      "explanation": {
       "sv": "Nettovikt är hur mycket själva varan väger, utan burken eller förpackningen. På en burk med tomater kan det stå både nettovikt och hur mycket tomaterna väger utan vätska.",
       "ja": "「nettovikt」は、{缶|かん}や{包装|ほうそう}を{除|のぞ}いた{商品|しょうひん}そのものの{重|おも}さです。トマト{缶|かん}には、{正味重量|しょうみじゅうりょう}と{汁|しる}を{除|のぞ}いたトマトの{重|おも}さの{両方|りょうほう}が{書|か}いてあることがあります。"
-     }
+     },
+     "collocations": [
+      "nettovikt 400 gram",
+      "nettovikten står på förpackningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.maxvikt",
@@ -487,6 +545,10 @@
       {
        "sv": "Hissens maxvikt är 400 kilo.",
        "ja": "エレベーターの{最大重量|さいだいじゅうりょう}は400キロです。"
+      },
+      {
+       "sv": "Väskan får inte vara över maxvikten på 20 kilo.",
+       "ja": "かばんは{最大重量|さいだいじゅうりょう}の20キロを{超|こ}えてはいけません。"
       }
      ],
      "tags": [
@@ -498,9 +560,17 @@
      "explanation": {
       "sv": "Maxvikt är hur tungt något högst får vara, till exempel en hiss, en väska på flyget eller ett paket. Om man går över maxvikten kan det bli farligt eller kosta extra.",
       "ja": "「maxvikt」は、エレベーター・{飛行機|ひこうき}の{荷物|にもつ}・{小包|こづつみ}など、{最大|さいだい}でどれだけ{重|おも}くてよいかです。{超|こ}えると{危険|きけん}だったり、{追加|ついか}{料金|りょうきん}がかかったりします。"
-     }
+     },
+     "collocations": [
+      "en maxvikt på 20 kilo",
+      "över maxvikten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.centiliter",
@@ -535,7 +605,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.milliliter",
@@ -570,7 +644,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halvliter",
@@ -605,7 +683,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.måttsats",
@@ -631,6 +713,10 @@
       {
        "sv": "Måttsatsen ligger i lådan.",
        "ja": "{計量|けいりょう}セットは{引|ひ}き{出|だ}しにあります。"
+      },
+      {
+       "sv": "Måttsatsen ligger i lådan bredvid spisen.",
+       "ja": "{計量|けいりょう}セットはコンロの{横|よこ}の{引|ひ}き{出|だ}しに{入|はい}っています。"
       }
      ],
      "tags": [
@@ -642,9 +728,17 @@
      "explanation": {
       "sv": "En måttsats är flera mått i olika storlekar som hör ihop, till exempel för deciliter, matsked och tesked. I svenska recept mäter man ofta med sådana mått i stället för att väga.",
       "ja": "「måttsats」は、デシリットル・{大|おお}さじ・{小|こ}さじなど、{大|おお}きさの{違|ちが}う{計量|けいりょう}カップやスプーンのセットです。スウェーデンのレシピでは、{量|はか}りの{代|か}わりによくこれで{量|はか}ります。"
-     }
+     },
+     "collocations": [
+      "en måttsats i plast",
+      "mäta med måttsatsen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.literpris",
@@ -670,6 +764,10 @@
       {
        "sv": "Jämför literpriset på mjölken.",
        "ja": "{牛乳|ぎゅうにゅう}のリットル{単価|たんか}を{比|くら}べなさい。"
+      },
+      {
+       "sv": "Den stora flaskan har lägre literpris.",
+       "ja": "{大|おお}きいボトルのほうがリットル{当|あ}たりの{値段|ねだん}が{安|やす}いです。"
       }
      ],
      "tags": [
@@ -681,9 +779,17 @@
      "explanation": {
       "sv": "Literpris är vad en liter av något kostar, till exempel mjölk, saft eller bensin. Det hjälper en att jämföra förpackningar av olika storlek.",
       "ja": "「literpris」は、{牛乳|ぎゅうにゅう}やジュース、ガソリンなどの1リットルあたりの{値段|ねだん}です。{大|おお}きさの{違|ちが}う{商品|しょうひん}を{比|くら}べるのに{役立|やくだ}ちます。"
-     }
+     },
+     "collocations": [
+      "jämföra literpriset",
+      "ett lågt literpris"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.litervis",
@@ -704,6 +810,10 @@
       {
        "sv": "Han dricker kaffe litervis.",
        "ja": "{彼|かれ}はコーヒーを{大量|たいりょう}に{飲|の}みます。"
+      },
+      {
+       "sv": "På sommaren dricker vi vatten litervis.",
+       "ja": "{夏|なつ}には{水|みず}を{何|なん}リットルも{飲|の}みます。"
       }
      ],
      "tags": [
@@ -715,9 +825,21 @@
      "explanation": {
       "sv": "Litervis betyder i stora mängder, många liter. Det används ofta på skämt, när det inte riktigt är så mycket, till exempel ”han dricker kaffe litervis”, alltså väldigt mycket.",
       "ja": "「litervis」は、{何|なん}リットルも、{大量|たいりょう}にという{意味|いみ}です。「{彼|かれ}はコーヒーをがぶがぶ{飲|の}む」のように、よく{少|すこ}し{大|おお}げさに、{冗談|じょうだん}で{使|つか}います。"
-     }
+     },
+     "usageNote": {
+      "sv": "Litervis säger att det är mycket av något flytande. Fylla på är något man gör: man häller i mer.",
+      "ja": "litervis は{液体|えきたい}がたくさんあることを{言|い}います。fylla på は{動作|どうさ}で、もっと{注|つ}ぎ{足|た}すことです。"
+     },
+     "collocations": [
+      "dricka litervis",
+      "litervis med vatten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kilovis",
@@ -738,6 +860,10 @@
       {
        "sv": "Mormor köper äpplen kilovis.",
        "ja": "おばあちゃんはりんごを{何|なん}キロも{買|か}います。"
+      },
+      {
+       "sv": "De plockade bär kilovis i skogen.",
+       "ja": "{彼|かれ}らは{森|もり}でベリーを{何|なん}キロも{摘|つ}みました。"
       }
      ],
      "tags": [
@@ -749,9 +875,21 @@
      "explanation": {
       "sv": "Kilovis betyder i stora mängder, många kilo. Man kan säga att mormor köper äpplen kilovis för att göra sylt, alltså väldigt mycket.",
       "ja": "「kilovis」は、{何|なん}キロも、{大量|たいりょう}にという{意味|いみ}です。「おばあちゃんはジャムを{作|つく}るためにりんごをどっさり{買|か}う」のように{使|つか}います。"
-     }
+     },
+     "usageNote": {
+      "sv": "Kilovis säger att det är mycket, många kilo. Väga upp är något man gör med en våg för att få rätt mängd.",
+      "ja": "kilovis は「{何|なん}キロも」と{多|おお}いことを{言|い}います。väga upp は、{量|はか}りで{必要|ひつよう}な{量|りょう}を{量|はか}る{動作|どうさ}です。"
+     },
+     "collocations": [
+      "köpa kilovis",
+      "kilovis med äpplen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fylla-på",
@@ -781,6 +919,7 @@
        "ja": "グラスに{注|つ}ぎ{足|た}しましょうか。"
       }
      ],
+     "labelSv": "hälla i",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -794,8 +933,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.fylla-på.2",
+     "ja": "（カードに）チャージする",
+     "defSv": "Sätta in mer pengar på ett kort, till exempel för bussen.",
+     "defJa": "バスなどのカードにお{金|かね}を{入|い}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag måste fylla på kortet innan jag tar bussen.",
+       "ja": "バスに{乗|の}る{前|まえ}にカードにチャージしないといけません。"
+      }
+     ],
+     "labelSv": "pengar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.arstider-och-datum",
- "contentVersion": 3,
- "updatedAt": "2026-11-22",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Årstider och datum",
  "titleJa": "{季節|きせつ}と{日付|ひづけ}",
- "descriptionSv": "Årstider och datum: årstid, dagens datum, födelsedatum, årtal, skottår, halvår, sommartid, ställa om, midnattssol och mörker.",
- "descriptionJa": "{季節|きせつ}と{日付|ひづけ}：{季節|きせつ}、{今日|きょう}の{日付|ひづけ}、{生年月日|せいねんがっぴ}、{年号|ねんごう}、うるう{年|どし}、{半年|はんとし}、{夏時間|なつじかん}、{時計|とけい}を{合|あ}わせる、{白夜|びゃくや}、{暗|くら}さ。",
+ "descriptionSv": "Lär dig prata om årstider och datum, om sommartid och vintertid och om hur ljus och mörker växlar under året i Sverige.",
+ "descriptionJa": "{季節|きせつ}や{日付|ひづけ}、{夏時間|なつじかん}と{冬時間|ふゆじかん}、そしてスウェーデンで1{年|ねん}の{間|あいだ}に{明|あか}るさと{暗|くら}さがどう{変|か}わるかについて{話|はな}せるようになります。",
  "categoryId": "R01-A04-T01",
  "tags": [
   "tid"
@@ -154,7 +154,36 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Sverige går över till sommartid sista söndagen i mars och tillbaka till normaltid sista söndagen i oktober.",
+    "source": "Förordning (2001:127) om sommartid",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Japan har ingen sommartid.",
+    "source": "NICT, Japan Standard Time (nict.go.jp/en/sts/jst.html); timeanddate.com, Time Changes in Tokyo",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vårdagjämningsdagen (shunbun no hi) och höstdagjämningsdagen (shūbun no hi) är nationella helgdagar i Japan.",
+    "source": "国民の祝日に関する法律 (lagen om nationella helgdagar, Japan), e-Gov",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I Kiruna är det midnattssol ungefär från slutet av maj till mitten av juli.",
+    "source": "SMHI, Kunskapsbanken: Midnattssol och polarnatt",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett skottår har en extra dag, den 29 februari.",
+    "source": "Nationalencyklopedin, skottår (den gregorianska kalendern)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +194,6 @@
    "Vad tycker du om sommartid och vintertid?",
    "Hur är det med ljus och mörker där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.veckodagar-och-manader",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Veckodagar och månader",
  "titleJa": "{曜日|ようび}と{月|つき}",
- "descriptionSv": "Veckor och dagar: veckodag, arbetsdag, helgdag, röd dag, klämdag, i måndags, på måndag, varannan, veckonummer och i fjol.",
- "descriptionJa": "{週|しゅう}と{日|ひ}：{曜日|ようび}、{勤務日|きんむび}、{祝日|しゅくじつ}、{赤|あか}い{日|ひ}、{飛|と}び{石|いし}の{平日|へいじつ}、この{前|まえ}の{月曜日|げつようび}、{今度|こんど}の{月曜日|げつようび}、{一|ひと}つおき、{週番号|しゅうばんごう}、{去年|きょねん}。",
+ "descriptionSv": "Lär dig prata om dagar, veckor och helger i Sverige, till exempel röda dagar och klämdagar, och säga om något hände förra veckan eller händer nästa vecka.",
+ "descriptionJa": "スウェーデンの{曜日|ようび}や{週|しゅう}、{祝日|しゅくじつ}や{飛|と}び{石|いし}の{平日|へいじつ}について{話|はな}し、{何|なに}かが{先週|せんしゅう}あったのか{来週|らいしゅう}あるのかを{言|い}えるようになります。",
  "categoryId": "R01-A04-T01",
  "tags": [
   "tid"
@@ -82,7 +82,7 @@
   "titleSv": "Aikos kalender",
   "paragraphs": [
    "Aiko tittar i sin kalender. I Sverige pratar man ofta om veckonummer. ”Vi ses vecka 18”, säger kollegorna, och Aiko måste titta efter vilken vecka det är.",
-   "Första maj är en röd dag, alltså en helgdag. I år kommer den på en torsdag. Fredagen blir en klämdag, och många tar ledigt.",
+   "Första maj är en röd dag, alltså en helgdag. Förra året kom den på en torsdag. Fredagen blev en klämdag, och många tog ledigt.",
    "”I fjol jobbade jag på klämdagen”, säger Erik. ”I år tar jag ledigt.”",
    "Familjen betalar räkningarna runt månadsskiftet. Aiko arbetar fem arbetsdagar i veckan, men varannan fredag jobbar hon hemifrån.",
    "Leo tränar fotboll dagligen på sommaren. På sommaren hyr farmor en stuga veckovis. Mia gick till tandläkaren i måndags och ska till frisören på måndag.",
@@ -108,7 +108,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är fredagen efter första maj i år?",
+    "promptSv": "Vad var fredagen efter första maj förra året?",
     "options": [
      "En klämdag",
      "En röd dag",
@@ -116,8 +116,8 @@
      "En helgdag"
     ],
     "correctIndex": 0,
-    "explanationSv": "Fredagen blir en klämdag.",
-    "explanationJa": "{飛|と}び{石|いし}の{平日|へいじつ}です。"
+    "explanationSv": "Fredagen blev en klämdag.",
+    "explanationJa": "{飛|と}び{石|いし}の{平日|へいじつ}でした。"
    },
    {
     "kind": "truefalse",
@@ -154,7 +154,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Första maj är allmän helgdag i Sverige.",
+    "source": "Lag (1989:253) om allmänna helgdagar",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Veckonummer räknas enligt ISO 8601: vecka 1 är den vecka som har årets första torsdag.",
+    "source": "ISO 8601 (SS-ISO 8601), datum och tid",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +176,6 @@
    "Använder man veckonummer i Japan?",
    "Vad gör du på storhelgerna?"
   ]
- }
+ },
+ "standard": 2
 }
