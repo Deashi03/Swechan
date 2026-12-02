@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.munk",
@@ -107,7 +111,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nunna",
@@ -144,7 +152,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.abbot",
@@ -170,7 +182,16 @@
       {
        "sv": "Abboten bestämde vem som fick bo i klostret.",
        "ja": "{修道院長|しゅうどういんちょう}が、{誰|だれ}が{修道院|しゅうどういん}に{住|す}めるかを{決|き}めました。"
+      },
+      {
+       "sv": "Munkarna valde en ny abbot när den gamla dog.",
+       "ja": "{前|まえ}の{修道院長|しゅうどういんちょう}が{亡|な}くなると、{修道士|しゅうどうし}たちは{新|あたら}しい{修道院長|しゅうどういんちょう}を{選|えら}びました。"
       }
+     ],
+     "collocations": [
+      "klostrets abbot",
+      "bli abbot",
+      "abboten i Alvastra"
      ],
      "explanation": {
       "sv": "Abboten styrde klostret och munkarna fick lyda honom. Ett stort kloster ägde ofta mycket jord, så en abbot kunde ha stor makt, nästan som en adelsman.",
@@ -185,7 +206,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.abbedissa",
@@ -211,7 +236,15 @@
       {
        "sv": "Abbedissan styrde klostret och dess gods.",
        "ja": "{女子修道院長|じょししゅうどういんちょう}は、{修道院|しゅうどういん}とその{荘園|しょうえん}を{治|おさ}めていました。"
+      },
+      {
+       "sv": "I Vadstena kloster var det abbedissan som bestämde.",
+       "ja": "ヴァドステーナ{修道院|しゅうどういん}では、{女子修道院長|じょししゅうどういんちょう}が{物事|ものごと}を{決|き}めていました。"
       }
+     ],
+     "collocations": [
+      "klostrets abbedissa",
+      "abbedissan i Vadstena"
      ],
      "explanation": {
       "sv": "En abbedissa var en av få kvinnor under medeltiden som kunde ha verklig makt. Hon styrde över nunnorna och ansvarade för klostrets jord och pengar.",
@@ -226,7 +259,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.biskop",
@@ -263,7 +300,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.helig",
@@ -290,6 +331,11 @@
        "ja": "{教会|きょうかい}は{村|むら}の{人々|ひとびと}にとって{神聖|しんせい}な{場所|ばしょ}でした。"
       }
      ],
+     "labelSv": "religion",
+     "explanation": {
+      "sv": "Något som är heligt hör till Gud eller till en religion, och man ska behandla det med stor respekt. En kyrka, en bok eller en plats kan vara helig.",
+      "ja": "「helig」なものは{神|かみ}や{宗教|しゅうきょう}に{属|ぞく}していて、{深|ふか}い{敬意|けいい}をもって{扱|あつか}うべきものです。{教会|きょうかい}、{本|ほん}、{場所|ばしょ}などが「helig」になりえます。"
+     },
      "tags": [
       "historia",
       "medeltiden",
@@ -298,8 +344,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.helig.2",
+     "ja": "（{人|ひと}にとって）{大切|たいせつ}で{犯|おか}せない",
+     "defSv": "Som är så viktigt för någon att man inte får ändra eller störa det.",
+     "defJa": "ある{人|ひと}にとってとても{大切|たいせつ}で、{変|か}えたり{邪魔|じゃま}したりしてはいけない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Pappas morgonkaffe är heligt, så stör honom inte då.",
+       "ja": "お{父|とう}さんの{朝|あさ}のコーヒーの{時間|じかん}は{大切|たいせつ}だから、そのときは{邪魔|じゃま}しないで。"
+      }
+     ],
+     "labelSv": "mycket viktigt",
+     "level": "B2",
+     "register": "informal",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.helgon",
@@ -325,11 +397,21 @@
       {
        "sv": "Människor bad till helgonen när de var sjuka.",
        "ja": "{人々|ひとびと}は{病気|びょうき}のとき、{聖人|せいじん}に{祈|いの}りました。"
+      },
+      {
+       "sv": "Kung Erik blev senare ett helgon.",
+       "ja": "エリック{王|おう}は、のちに{聖人|せいじん}になりました。"
       }
+     ],
+     "labelSv": "i kyrkan",
+     "collocations": [
+      "bli helgon",
+      "be till ett helgon",
+      "Sveriges helgon"
      ],
      "explanation": {
       "sv": "Ett helgon är en person som kyrkan har förklarat helig efter sin död. Under medeltiden trodde man att helgonen kunde hjälpa människor, till exempel att bli friska. Ett av Sveriges helgon är kung Erik, som dog år 1160.",
-      "ja": "「helgon」は、{亡|な}くなった{後|あと}に{教会|きょうかい}が{聖|せい}なる{人|ひと}と{認|みと}めた{人|ひと}です。{中世|ちゅうせい}には、{聖人|せいじん}が{病気|びょうき}を{治|なお}すなど、{人々|ひとびと}を{助|たす}けてくれると{信|しん}じられていました。スウェーデンの{聖人|せいじん}の{一人|ひとり}に、1160{年|ねん}に{亡|な}くなったエーリック{王|おう}がいます。"
+      "ja": "「helgon」は、{亡|な}くなった{後|あと}に{教会|きょうかい}が{聖|せい}なる{人|ひと}と{認|みと}めた{人|ひと}です。{中世|ちゅうせい}には、{聖人|せいじん}が{病気|びょうき}を{治|なお}すなど、{人々|ひとびと}を{助|たす}けてくれると{信|しん}じられていました。スウェーデンの{聖人|せいじん}の{一人|ひとり}に、1160{年|ねん}に{亡|な}くなったエリック{王|おう}がいます。"
      },
      "tags": [
       "historia",
@@ -339,8 +421,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.helgon.2",
+     "ja": "{聖人|せいじん}のような{人|ひと}、とても{優|やさ}しい{人|ひと}",
+     "defSv": "En person som är ovanligt snäll och tålmodig.",
+     "defJa": "めったにいないほど{優|やさ}しくて{我慢強|がまんづよ}い{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är ett helgon som orkar ta hand om alla.",
+       "ja": "{彼女|かのじょ}はみんなの{世話|せわ}をする{聖人|せいじん}のような{人|ひと}です。"
+      }
+     ],
+     "labelSv": "snäll person",
+     "level": "B2",
+     "register": "informal",
+     "tags": [
+      "personlighet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pilgrim",
@@ -366,7 +474,15 @@
       {
        "sv": "Pilgrimerna gick i flera veckor för att komma till kyrkan.",
        "ja": "{巡礼者|じゅんれいしゃ}たちはその{教会|きょうかい}にたどり{着|つ}くために、{何週間|なんしゅうかん}も{歩|ある}きました。"
+      },
+      {
+       "sv": "Varje sommar går pilgrimer längs gamla vägar till en kyrka i Norge.",
+       "ja": "{毎年|まいとし}{夏|なつ}になると、{巡礼者|じゅんれいしゃ}たちが{古|ふる}い{道|みち}を{通|とお}ってノルウェーの{教会|きょうかい}まで{歩|ある}きます。"
       }
+     ],
+     "collocations": [
+      "pilgrimer på väg till Rom",
+      "gå som pilgrim"
      ],
      "explanation": {
       "sv": "En pilgrim reser till en plats som är viktig i hans eller hennes religion. Under medeltiden gick pilgrimer ofta till fots i veckor eller månader. Pilgrimer finns i många religioner än i dag.",
@@ -381,7 +497,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vallfärd",
@@ -407,10 +527,16 @@
       {
        "sv": "Många gjorde en vallfärd till Rom.",
        "ja": "{多|おお}くの{人|ひと}がローマへ{巡礼|じゅんれい}をしました。"
+      },
+      {
+       "sv": "Hon gjorde en vallfärd till en känd kyrka i Spanien.",
+       "ja": "{彼女|かのじょ}はスペインの{有名|ゆうめい}な{教会|きょうかい}へ{巡礼|じゅんれい}をしました。"
       }
      ],
      "collocations": [
-      "göra en vallfärd"
+      "göra en vallfärd",
+      "en vallfärd till Rom",
+      "vallfärda till en helig plats"
      ],
      "explanation": {
       "sv": "En vallfärd är en lång resa till en plats som anses helig, till exempel en kyrka där ett helgon ligger i en grav. Under medeltiden gjorde många svenskar vallfärder, till exempel till Rom eller till en stor kyrka i Norge. Den som gör en vallfärd kallas pilgrim.",
@@ -425,7 +551,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tionde",
@@ -451,6 +581,10 @@
       {
        "sv": "Bönderna betalade tionde till kyrkan.",
        "ja": "{農民|のうみん}たちは{教会|きょうかい}に{十分|じゅうぶん}の{一税|いちぜい}を{納|おさ}めました。"
+      },
+      {
+       "sv": "Tiondet delades mellan prästen, kyrkan och biskopen.",
+       "ja": "{十分|じゅうぶん}の{一税|いちぜい}は、{司祭|しさい}と{教会|きょうかい}と{司教|しきょう}の{間|あいだ}で{分|わ}けられました。"
       }
      ],
      "register": "historical",
@@ -498,7 +632,16 @@
       {
        "sv": "Biblioteket har en handskrift från 1300-talet.",
        "ja": "その{図書館|としょかん}には1300{年代|ねんだい}の{写本|しゃほん}があります。"
+      },
+      {
+       "sv": "Munkarna arbetade i flera år med samma handskrift.",
+       "ja": "{修道士|しゅうどうし}たちは、{同|おな}じ{写本|しゃほん}に{何年|なんねん}もかけて{取|と}り{組|く}みました。"
       }
+     ],
+     "collocations": [
+      "en medeltida handskrift",
+      "skriva av en handskrift",
+      "handskriften finns kvar"
      ],
      "explanation": {
       "sv": "En handskrift är en gammal bok som någon har skrivit för hand, ofta på djurhud. Det tog lång tid att göra en, så handskrifter var mycket dyra. Ordet handskrift kan också betyda hur en person skriver för hand: Hon har en fin handskrift.",
@@ -533,7 +676,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skriva-av",
@@ -563,6 +710,7 @@
        "ja": "{修道士|しゅうどうし}たちは{本|ほん}を{手|て}で{書|か}き{写|うつ}しました。"
       }
      ],
+     "labelSv": "text",
      "frame": {
       "subject": "Munken",
       "complement": "en text"
@@ -575,8 +723,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.skriva-av.2",
+     "ja": "（{借金|しゃっきん}などを）{帳消|ちょうけ}しにする、{償却|しょうきゃく}する",
+     "defSv": "Bestämma att en skuld inte längre ska betalas, eller att en sak inte längre är värd något.",
+     "defJa": "{借金|しゃっきん}をもう{払|はら}わなくてよいと{決|き}めること。また、ある{物|もの}にもう{価値|かち}がないとすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Banken skrev av skulden efter många år.",
+       "ja": "{銀行|ぎんこう}は{何年|なんねん}もたってからその{借金|しゃっきん}を{帳消|ちょうけ}しにしました。"
+      }
+     ],
+     "labelSv": "skuld",
+     "level": "C1",
+     "tags": [
+      "ekonomi"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.örtagård",
@@ -602,7 +775,15 @@
       {
        "sv": "I klostrets örtagård växte växter mot feber och värk.",
        "ja": "{修道院|しゅうどういん}の{薬草園|やくそうえん}には、{熱|ねつ}や{痛|いた}みに{効|き}く{植物|しょくぶつ}が{育|そだ}っていました。"
+      },
+      {
+       "sv": "Nunnorna arbetade varje dag i klostrets örtagård.",
+       "ja": "{修道女|しゅうどうじょ}たちは{毎日|まいにち}{修道院|しゅうどういん}の{薬草園|やくそうえん}で{働|はたら}きました。"
       }
+     ],
+     "collocations": [
+      "klostrets örtagård",
+      "odla i örtagården"
      ],
      "explanation": {
       "sv": "En örtagård är en trädgård med örter, alltså växter som doftar och som man kan använda som medicin eller krydda. Munkar och nunnor odlade många sådana växter och lärde sig hur de kunde användas mot sjukdomar.",
@@ -617,7 +798,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
