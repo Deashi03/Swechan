@@ -1,199 +1,185 @@
 {
- "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
- "metrics": {
-  "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 2173,
-  "B2+ med ett exempel": 8043,
-  "B2+ utan användningsuppgift": 7650,
-  "abstrakt B1 utan förklaring": 1515,
-  "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1359,
-  "frågeförklaring citerar text som saknas": 0,
-  "glosa med två betydelser": 3,
-  "grundord med en betydelse, ej inventerat": 0,
-  "namn med fel katakana": 0,
-  "ord med animation": 474,
-  "ord utan bild": 0,
-  "planerad animation saknas": 74,
-  "poster med flera betydelser": 884,
-  "sv/ja ur fas": 0,
-  "verb och processord utan animation": 3416
- },
- "exceptions": [
-  {
-   "date": "2026-11-18",
-   "metric": "abstrakt B1 utan förklaring",
-   "reason": "A5 gav 592 bildlösa ord en riktig bildsort i stället för none; 45 abstrakta B1-ord bland dem syns nu i måttet",
-   "from": 1753,
-   "to": 1798
+  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
+  "metrics": {
+    "\"kan också betyda\" utan egen betydelse": 0,
+    "B2+ förväxlingsord som inte nämns": 2173,
+    "B2+ med ett exempel": 7992,
+    "B2+ utan användningsuppgift": 7599,
+    "abstrakt B1 utan förklaring": 1503,
+    "avvikande läsning": 1,
+    "beskrivning som bara räknar upp orden": 1345,
+    "frågeförklaring citerar text som saknas": 0,
+    "glosa med två betydelser": 3,
+    "grundord med en betydelse, ej inventerat": 0,
+    "namn med fel katakana": 0,
+    "ord med animation": 472,
+    "ord utan bild": 0,
+    "planerad animation saknas": 68,
+    "poster med flera betydelser": 879,
+    "sv/ja ur fas": 0,
+    "verb och processord utan animation": 3399
   },
-  {
-   "date": "2026-11-20",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "fem synonympar från matchningstestet i B5 (avsiktlig/med avsikt, finnas till/existera, på goda grunder/välgrundad, plikt/skyldighet, ändlighet/ändlig) är nu markerade som förväxlingsbara",
-   "from": 2128,
-   "to": 2131
-  },
-  {
-   "date": "2026-11-20",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att tio par från matchningstestet i B5 räknas som synonymer (confusableWith)",
-   "from": 2131,
-   "to": 2147
-  },
-  {
-   "date": "2026-11-20",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Juridik: tolv par, mest verb och substantiv som åtal/åtala)",
-   "from": 2147,
-   "to": 2158
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Ekologi: sex par, till exempel genetisk/gen och miljömärkning/miljömärkt)",
-   "from": 2158,
-   "to": 2165
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Matematikens grunder: fyra par, till exempel olikhet/olikhetstecken)",
-   "from": 2165,
-   "to": 2167
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Väder & klimat: elva par, till exempel dimmig/dimma och frostig/frost)",
-   "from": 2167,
-   "to": 2172
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Kemi: flyktig/avdunsta, lösning/löslig)",
-   "from": 2172,
-   "to": 2174
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Medier: fem par, till exempel förtala/smutskasta och pressfrihet/tryckfrihet)",
-   "from": 2174,
-   "to": 2183
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Ekonomi: åtta par, till exempel konkurrent/konkurrens och riskspridning/sprida riskerna)",
-   "from": 2183,
-   "to": 2191
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Utbildning: tio par, till exempel lärande/inlärning och ämnesplan/kursplan)",
-   "from": 2191,
-   "to": 2203
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Landskap: fyra par, till exempel sedimentär/avlagring och tektonisk/plattektonik)",
-   "from": 2203,
-   "to": 2208
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Historia: åtta par, till exempel välfärdssamhälle/välfärdsstat och shogunat/shogun)",
-   "from": 2208,
-   "to": 2217
-  },
-  {
-   "date": "2026-11-21",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "nya synonympar i B5 Politik & demokrati och Religion & idéhistoria (produktägarens beslut 2026-11-21)",
-   "from": 2217,
-   "to": 2226
-  },
-  {
-   "date": "2026-11-26",
-   "metric": "B2+ förväxlingsord som inte nämns",
-   "reason": "produktägaren godkände 2026-11-26 tio synonympar från matchningstesten i B5 och 0.62 (t.ex. knaprig/frasig, leverans/leverera, repetition/repetera)",
-   "from": 2226,
-   "to": 2233
-  },
-  {
-   "date": "2026-11-26",
-   "metric": "ord med animation",
-   "reason": "B6 lyfter R01-A01 (42 moduler) till standard 2; modulerna lämnar omfånget för befintliga moduler som måttet räknar, innehållet har inte blivit sämre",
-   "from": 544,
-   "to": 528
-  },
-  {
-   "date": "2026-11-26",
-   "metric": "poster med flera betydelser",
-   "reason": "B6 lyfter R01-A01 (42 moduler) till standard 2; modulerna lämnar omfånget för befintliga moduler som måttet räknar, innehållet har inte blivit sämre",
-   "from": 940,
-   "to": 908
-  },
-  {
-   "date": "2026-11-28",
-   "metric": "ord med animation",
-   "reason": "B6 lyfter Mat & dryck (R01-A02) till standard 2; måttet räknas bara för äldre moduler",
-   "from": 528,
-   "to": 489
-  },
-  {
-   "date": "2026-11-28",
-   "metric": "poster med flera betydelser",
-   "reason": "B6 lyfter Mat & dryck (R01-A02) till standard 2; måttet räknas bara för äldre moduler",
-   "from": 950,
-   "to": 908
-  },
-  {
-   "date": "2026-11-28",
-   "metric": "ord med animation",
-   "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
-   "from": 489,
-   "to": 476
-  },
-  {
-   "date": "2026-11-28",
-   "metric": "poster med flera betydelser",
-   "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
-   "from": 925,
-   "to": 900
-  },
-  {
-   "date": "2026-12-02",
-   "metric": "ord med animation",
-   "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
-   "from": 476,
-   "to": 474
-  },
-  {
-   "date": "2026-12-02",
-   "metric": "poster med flera betydelser",
-   "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
-   "from": 906,
-   "to": 897
-  },
-  {
-   "date": "2026-12-02",
-   "metric": "ord med animation",
-   "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
-   "from": 474,
-   "to": 474
-  },
-  {
-   "date": "2026-12-02",
-   "metric": "poster med flera betydelser",
-   "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
-   "from": 897,
-   "to": 884
-  }
- ]
+  "exceptions": [
+    {
+      "date": "2026-11-18",
+      "metric": "abstrakt B1 utan förklaring",
+      "reason": "A5 gav 592 bildlösa ord en riktig bildsort i stället för none; 45 abstrakta B1-ord bland dem syns nu i måttet",
+      "from": 1753,
+      "to": 1798
+    },
+    {
+      "date": "2026-11-20",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "fem synonympar från matchningstestet i B5 (avsiktlig/med avsikt, finnas till/existera, på goda grunder/välgrundad, plikt/skyldighet, ändlighet/ändlig) är nu markerade som förväxlingsbara",
+      "from": 2128,
+      "to": 2131
+    },
+    {
+      "date": "2026-11-20",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att tio par från matchningstestet i B5 räknas som synonymer (confusableWith)",
+      "from": 2131,
+      "to": 2147
+    },
+    {
+      "date": "2026-11-20",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Juridik: tolv par, mest verb och substantiv som åtal/åtala)",
+      "from": 2147,
+      "to": 2158
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Ekologi: sex par, till exempel genetisk/gen och miljömärkning/miljömärkt)",
+      "from": 2158,
+      "to": 2165
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Matematikens grunder: fyra par, till exempel olikhet/olikhetstecken)",
+      "from": 2165,
+      "to": 2167
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Väder & klimat: elva par, till exempel dimmig/dimma och frostig/frost)",
+      "from": 2167,
+      "to": 2172
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Kemi: flyktig/avdunsta, lösning/löslig)",
+      "from": 2172,
+      "to": 2174
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Medier: fem par, till exempel förtala/smutskasta och pressfrihet/tryckfrihet)",
+      "from": 2174,
+      "to": 2183
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Ekonomi: åtta par, till exempel konkurrent/konkurrens och riskspridning/sprida riskerna)",
+      "from": 2183,
+      "to": 2191
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Utbildning: tio par, till exempel lärande/inlärning och ämnesplan/kursplan)",
+      "from": 2191,
+      "to": 2203
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Landskap: fyra par, till exempel sedimentär/avlagring och tektonisk/plattektonik)",
+      "from": 2203,
+      "to": 2208
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-21 att ordpar från matchningstestet i B5 räknas som synonymer (Historia: åtta par, till exempel välfärdssamhälle/välfärdsstat och shogunat/shogun)",
+      "from": 2208,
+      "to": 2217
+    },
+    {
+      "date": "2026-11-21",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "nya synonympar i B5 Politik & demokrati och Religion & idéhistoria (produktägarens beslut 2026-11-21)",
+      "from": 2217,
+      "to": 2226
+    },
+    {
+      "date": "2026-11-26",
+      "metric": "B2+ förväxlingsord som inte nämns",
+      "reason": "produktägaren godkände 2026-11-26 tio synonympar från matchningstesten i B5 och 0.62 (t.ex. knaprig/frasig, leverans/leverera, repetition/repetera)",
+      "from": 2226,
+      "to": 2233
+    },
+    {
+      "date": "2026-11-26",
+      "metric": "ord med animation",
+      "reason": "B6 lyfter R01-A01 (42 moduler) till standard 2; modulerna lämnar omfånget för befintliga moduler som måttet räknar, innehållet har inte blivit sämre",
+      "from": 544,
+      "to": 528
+    },
+    {
+      "date": "2026-11-26",
+      "metric": "poster med flera betydelser",
+      "reason": "B6 lyfter R01-A01 (42 moduler) till standard 2; modulerna lämnar omfånget för befintliga moduler som måttet räknar, innehållet har inte blivit sämre",
+      "from": 940,
+      "to": 908
+    },
+    {
+      "date": "2026-11-28",
+      "metric": "ord med animation",
+      "reason": "B6 lyfter Mat & dryck (R01-A02) till standard 2; måttet räknas bara för äldre moduler",
+      "from": 528,
+      "to": 489
+    },
+    {
+      "date": "2026-11-28",
+      "metric": "poster med flera betydelser",
+      "reason": "B6 lyfter Mat & dryck (R01-A02) till standard 2; måttet räknas bara för äldre moduler",
+      "from": 950,
+      "to": 908
+    },
+    {
+      "date": "2026-11-28",
+      "metric": "ord med animation",
+      "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
+      "from": 489,
+      "to": 476
+    },
+    {
+      "date": "2026-11-28",
+      "metric": "poster med flera betydelser",
+      "reason": "42 moduler i Kläder & personlig stil lämnade omfånget för äldre moduler (B6)",
+      "from": 925,
+      "to": 900
+    },
+    {
+      "date": "2026-12-02",
+      "metric": "ord med animation",
+      "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
+      "from": 476,
+      "to": 472
+    },
+    {
+      "date": "2026-12-02",
+      "metric": "poster med flera betydelser",
+      "reason": "B6 R06-A01 Matematikens grunder lämnar äldre-omfånget",
+      "from": 906,
+      "to": 879
+    }
+  ]
 }

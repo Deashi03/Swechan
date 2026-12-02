@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.y-axel",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.origo",
@@ -96,7 +104,16 @@
       {
        "sv": "Linjen går genom origo.",
        "ja": "その{直線|ちょくせん}は{原点|げんてん}を{通|とお}ります。"
+      },
+      {
+       "sv": "Vi börjar i origo och går tre steg åt höger.",
+       "ja": "{原点|げんてん}から{始|はじ}めて、{右|みぎ}へ 3 つ{進|すす}みます。"
       }
+     ],
+     "collocations": [
+      "i origo",
+      "genom origo",
+      "från origo"
      ],
      "explanation": {
       "sv": "Origo är mitten av ett koordinatsystem, alltså punkten (0, 0) där de två axlarna korsar varandra. Ordet kommer från latin och betyder ursprung. Man använder det oftast utan artikel: i origo, genom origo.",
@@ -110,7 +127,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvadrant",
@@ -136,7 +157,16 @@
       {
        "sv": "Punkten ligger i första kvadranten, där båda talen är positiva.",
        "ja": "その{点|てん}は、{二|ふた}つの{数|かず}がどちらも{正|せい}である{第一象限|だいいちしょうげん}にあります。"
+      },
+      {
+       "sv": "Punkten (−2, −3) ligger i tredje kvadranten.",
+       "ja": "{点|てん} (−2, −3) は{第三象限|だいさんしょうげん}にあります。"
       }
+     ],
+     "collocations": [
+      "första kvadranten",
+      "i andra kvadranten",
+      "fyra kvadranter"
      ],
      "explanation": {
       "sv": "Axlarna delar koordinatsystemet i fyra kvadranter. Man räknar dem moturs: första kvadranten är uppe till höger, där både x och y är positiva. Andra kvadranten är uppe till vänster, tredje nere till vänster och fjärde nere till höger.",
@@ -150,7 +180,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vågrät",
@@ -276,7 +310,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gradera",
@@ -304,7 +342,17 @@
       {
        "sv": "Glöm inte att gradera axlarna.",
        "ja": "{軸|じく}に{目盛|めも}りをつけるのを{忘|わす}れないでください。"
+      },
+      {
+       "sv": "Hon graderade y-axeln från 0 till 100.",
+       "ja": "{彼女|かのじょ}は y{軸|じく}に 0 から 100 までの{目盛|めも}りをつけました。"
       }
+     ],
+     "labelSv": "axel och skala",
+     "collocations": [
+      "gradera axlarna",
+      "gradera en skala",
+      "ett graderat mätglas"
      ],
      "explanation": {
       "sv": "Att gradera en axel betyder att man sätter små streck med samma avstånd och skriver tal vid dem, till exempel 0, 1, 2, 3. Utan streck och tal kan man inte läsa var en punkt ligger. Ordet används också om termometrar och mätglas: ett graderat mätglas.",
@@ -320,9 +368,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gradera.2",
+     "ja": "{等級|とうきゅう}をつける、{段階|だんかい}に{分|わ}ける",
+     "defSv": "Dela in något i olika nivåer efter hur bra, stort eller svårt det är.",
+     "defJa": "よさ、{大|おお}きさ、{難|むずか}しさなどによって、{何|なに}かをいくつかの{段階|だんかい}に{分|わ}ける。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hotellen graderas med en till fem stjärnor.",
+       "ja": "ホテルは{星|ほし} 1 つから 5 つで{等級|とうきゅう}がつけられています。"
+      }
+     ],
+     "labelSv": "dela in i nivåer",
+     "tags": [
+      "samhälle",
+      "bedömning"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tvådimensionell",
@@ -347,11 +423,20 @@
       {
        "sv": "Ett koordinatsystem med två axlar är tvådimensionellt.",
        "ja": "{軸|じく}が{二|ふた}つある{座標系|ざひょうけい}は{二次元|にじげん}です。"
+      },
+      {
+       "sv": "En kvadrat är en tvådimensionell figur, men en kub är det inte.",
+       "ja": "{正方形|せいほうけい}は{二次元|にじげん}の{図形|ずけい}ですが、{立方体|りっぽうたい}はそうではありません。"
       }
+     ],
+     "collocations": [
+      "en tvådimensionell figur",
+      "en tvådimensionell bild",
+      "tvådimensionellt eller tredimensionellt"
      ],
      "explanation": {
       "sv": "Tvådimensionell betyder att något har två riktningar: åt sidan och uppåt. En tallinje har bara en riktning, men ett koordinatsystem med x-axel och y-axel är tvådimensionellt. En låda eller ett rum har också djup. I vardagen säger man ofta 2D och 3D.",
-      "ja": "「tvådimensionell」は、{横|よこ}と{縦|たて}の{二|ふた}つの{方向|ほうこう}を{持|も}つという{意味|いみ}です。{数直線|すうちょくせん}は{一|ひと}つの{方向|ほうこう}しかありませんが、x{軸|じく}と y{軸|じく}のある{座標系|ざひょうけい}は{二次元|にじげん}です。{立方体|りっぽうたい}や{部屋|へや}は「tredimensionell（{三次元|さんじげん}の）」です。ふだんは 2D、3D ともよく{言|い}います。"
+      "ja": "「tvådimensionell」は、{横|よこ}と{縦|たて}の{二|ふた}つの{方向|ほうこう}を{持|も}つという{意味|いみ}です。{数直線|すうちょくせん}は{一|ひと}つの{方向|ほうこう}しかありませんが、x{軸|じく}と y{軸|じく}のある{座標系|ざひょうけい}は{二次元|にじげん}です。{箱|はこ}や{部屋|へや}には{奥行|おくゆ}きもあります。ふだんは 2D、3D ともよく{言|い}います。"
      },
      "tags": [
       "matematik",
@@ -361,7 +446,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

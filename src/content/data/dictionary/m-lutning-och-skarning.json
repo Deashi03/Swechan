@@ -26,6 +26,10 @@
        "ja": "k の{値|あたい}が{正|せい}の{直線|ちょくせん}は{右上|みぎあ}がりです。"
       }
      ],
+     "explanation": {
+      "sv": "Stigande beskriver något som blir högre eller större, till exempel stigande priser eller en stigande linje. En stigande linje går uppåt när man läser grafen från vänster till höger. Den har ett positivt k-värde.",
+      "ja": "「stigande」は、{上|あ}がっていく{値段|ねだん}や{右上|みぎあ}がりの{線|せん}のように、{高|たか}く・{大|おお}きくなっていくものを{表|あらわ}します。{右上|みぎあ}がりの{線|せん}は、グラフを{左|ひだり}から{右|みぎ}へ{見|み}ると{上|うえ}へ{向|む}かっています。k の{値|あたい}は{正|せい}です。"
+     },
      "tags": [
       "matematik",
       "funktioner"
@@ -34,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fallande",
@@ -62,6 +70,10 @@
        "ja": "k の{値|あたい}が{負|ふ}の{直線|ちょくせん}は{右下|みぎさ}がりです。"
       }
      ],
+     "explanation": {
+      "sv": "Fallande beskriver något som blir lägre eller mindre, till exempel fallande temperatur. En fallande linje går nedåt när man läser grafen från vänster till höger. Den har ett negativt k-värde.",
+      "ja": "「fallande」は、{下|さ}がっていく{気温|きおん}のように、{低|ひく}く・{小|ちい}さくなっていくものを{表|あらわ}します。{右下|みぎさ}がりの{線|せん}は、グラフを{左|ひだり}から{右|みぎ}へ{見|み}ると{下|した}へ{向|む}かっています。k の{値|あたい}は{負|ふ}です。"
+     },
      "tags": [
       "matematik",
       "funktioner"
@@ -70,7 +82,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-x-led",
@@ -91,7 +107,16 @@
       {
        "sv": "Gå ett steg i x-led.",
        "ja": "x {方向|ほうこう}に 1 {進|すす}みなさい。"
+      },
+      {
+       "sv": "Punkterna (1, 3) och (4, 3) ligger tre steg från varandra i x-led.",
+       "ja": "{点|てん} (1, 3) と (4, 3) は、x {方向|ほうこう}に 3 {離|はな}れています。"
       }
+     ],
+     "collocations": [
+      "ett steg i x-led",
+      "ändringen i x-led",
+      "i sidled"
      ],
      "explanation": {
       "sv": "Led betyder riktning. I x-led betyder åt sidan, som x-axeln, och i y-led betyder uppåt eller nedåt, som y-axeln. När man räknar ut lutningen går man ett steg i x-led och ser hur många steg linjen går i y-led. I vardagen säger man också i sidled och i höjdled.",
@@ -105,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-y-led",
@@ -126,7 +155,16 @@
       {
        "sv": "Linjen går upp två steg i y-led.",
        "ja": "{直線|ちょくせん}は y {方向|ほうこう}に 2 {上|あ}がります。"
+      },
+      {
+       "sv": "Från (1, 2) till (1, 5) flyttar man tre steg i y-led.",
+       "ja": "(1, 2) から (1, 5) へは、y {方向|ほうこう}に 3 {移動|いどう}します。"
       }
+     ],
+     "collocations": [
+      "två steg i y-led",
+      "ändringen i y-led",
+      "i höjdled"
      ],
      "explanation": {
       "sv": "I y-led betyder uppåt eller nedåt, längs med y-axeln. Lutningen är hur mycket linjen ändras i y-led för varje steg åt höger. Om linjen går två steg upp i y-led för varje steg åt höger, är lutningen 2.",
@@ -140,7 +178,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skärningspunkt",
@@ -166,7 +208,17 @@
       {
        "sv": "Linjernas skärningspunkt är (3, 4).",
        "ja": "{二|ふた}つの{直線|ちょくせん}の{交点|こうてん}は (3, 4) です。"
+      },
+      {
+       "sv": "Linjen y = 2x + 3 har sin skärningspunkt med y-axeln i (0, 3).",
+       "ja": "{直線|ちょくせん} y = 2x + 3 と y{軸|じく}の{交点|こうてん}は (0, 3) です。"
       }
+     ],
+     "labelSv": "linjer",
+     "collocations": [
+      "linjernas skärningspunkt",
+      "skärningspunkten med y-axeln",
+      "hitta skärningspunkten"
      ],
      "explanation": {
       "sv": "En skärningspunkt är den punkt där två linjer möts. I skärningspunkten har båda linjerna samma x och samma y. Man talar också om en linjes skärningspunkt med y-axeln, och den visar m-värdet. Två linjer som aldrig möts har ingen skärningspunkt.",
@@ -178,9 +230,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.skärningspunkt.2",
+     "ja": "（{分野|ぶんや}などが）{交|まじ}わるところ、{接点|せってん}",
+     "defSv": "Ett ställe där två olika områden eller idéer möts.",
+     "defJa": "{二|ふた}つの{違|ちが}う{分野|ぶんや}や{考|かんが}えが{出会|であ}うところ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon arbetar i skärningspunkten mellan musik och teknik.",
+       "ja": "{彼女|かのじょ}は{音楽|おんがく}と{技術|ぎじゅつ}が{交|まじ}わるところで{働|はたら}いています。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [
+      "samhälle",
+      "abstrakt"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grafiskt",
@@ -201,7 +281,17 @@
       {
        "sv": "Vi löser uppgiften grafiskt med två linjer.",
        "ja": "{二|に}{本|ほん}の{直線|ちょくせん}を{使|つか}って、グラフで{問題|もんだい}を{解|と}きます。"
+      },
+      {
+       "sv": "Det är lättare att se svaret när man löser uppgiften grafiskt.",
+       "ja": "グラフで{解|と}くと、{答|こた}えが{見|み}つけやすくなります。"
       }
+     ],
+     "labelSv": "med en graf",
+     "collocations": [
+      "lösa grafiskt",
+      "visa grafiskt",
+      "en grafisk lösning"
      ],
      "explanation": {
       "sv": "Att lösa något grafiskt betyder att man ritar i stället för att bara räkna. Man ritar till exempel två linjer i samma koordinatsystem och letar upp skärningspunkten. Den punkten är svaret. Metoden är snabb och tydlig, men svaret blir inte alltid helt exakt.",
@@ -213,9 +303,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.grafiskt.2",
+     "ja": "デザインの{面|めん}で、{見|み}た{目|め}が",
+     "defSv": "När det gäller bilder, färger och former, till exempel på en affisch eller i en bok.",
+     "defJa": "ポスターや{本|ほん}などで、{絵|え}や{色|いろ}や{形|かたち}について{言|い}えば。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Affischen är grafiskt snygg men svår att läsa.",
+       "ja": "そのポスターはデザインはすてきですが、{読|よ}みにくいです。"
+      }
+     ],
+     "labelSv": "formgivning",
+     "tags": [
+      "design",
+      "bild"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skillnad",

@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.y-koordinat",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.talpar",
@@ -96,7 +104,16 @@
       {
        "sv": "Varje punkt i koordinatsystemet kan skrivas som ett talpar.",
        "ja": "{座標系|ざひょうけい}のすべての{点|てん}は、{数|かず}の{組|くみ}として{書|か}けます。"
+      },
+      {
+       "sv": "Talparen (1, 2) och (2, 1) visar två olika punkter.",
+       "ja": "{数|かず}の{組|くみ} (1, 2) と (2, 1) は、{別|べつ}の{二|ふた}つの{点|てん}を{表|あらわ}します。"
       }
+     ],
+     "collocations": [
+      "skriva ett talpar",
+      "ett ordnat talpar",
+      "talparet (3, 5)"
      ],
      "explanation": {
       "sv": "Ett talpar är två tal inom parentes, med ett kommatecken emellan. I ett koordinatsystem är det första talet x-koordinaten och det andra y-koordinaten. Ordningen är viktig: (3, 5) och (5, 3) är två olika punkter.",
@@ -110,7 +127,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pricka-in",
@@ -141,6 +162,7 @@
        "ja": "{座標系|ざひょうけい}に{点|てん} (2, 3) を{書|か}き{込|こ}みなさい。"
       }
      ],
+     "labelSv": "i ett diagram",
      "frame": {
       "subject": "Eleven",
       "complement": "punkten"
@@ -151,9 +173,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.pricka-in.2",
+     "ja": "（ちょうどよい{時|とき}に）うまく{合|あ}わせる",
+     "defSv": "Lyckas göra något precis vid rätt tidpunkt.",
+     "defJa": "ちょうどよい{時|とき}に、うまく{何|なに}かをする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi prickade in den enda soliga dagen den veckan.",
+       "ja": "{私|わたし}たちは、その{週|しゅう}でただ{一日|いちにち}の{晴|は}れの{日|ひ}にうまく{当|あ}たりました。"
+      }
+     ],
+     "labelSv": "träffa rätt",
+     "tags": [
+      "vardag",
+      "tid"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mittpunkt",
@@ -242,9 +292,18 @@
       {
        "sv": "Om man speglar punkten (3, 2) i y-axeln får man punkten (−3, 2).",
        "ja": "{点|てん} (3, 2) を y{軸|じく}に{関|かん}して{対称|たいしょう}に{移|うつ}すと、{点|てん} (−3, 2) になります。"
+      },
+      {
+       "sv": "Figuren speglades i x-axeln.",
+       "ja": "その{図形|ずけい}は x{軸|じく}に{関|かん}して{対称|たいしょう}に{移|うつ}されました。"
       }
      ],
      "labelSv": "matematik",
+     "collocations": [
+      "spegla i x-axeln",
+      "spegla i y-axeln",
+      "spegla en figur"
+     ],
      "explanation": {
       "sv": "Att spegla en punkt i en axel betyder att man flyttar den lika långt till andra sidan av axeln, som i en spegel. Speglar man i y-axeln byter x-koordinaten tecken. Speglar man i x-axeln byter y-koordinaten tecken. Ordet används också i vardagen: sjön speglar himlen.",
       "ja": "{点|てん}を{軸|じく}で「spegla」するとは、{鏡|かがみ}のように、{軸|じく}の{反対側|はんたいがわ}の{同|おな}じ{距離|きょり}のところへ{移|うつ}すことです。y{軸|じく}で{移|うつ}すと x{座標|ざひょう}の{符号|ふごう}が{変|か}わり、x{軸|じく}で{移|うつ}すと y{座標|ざひょう}の{符号|ふごう}が{変|か}わります。ふだんの{言葉|ことば}でも「sjön speglar himlen（{湖|みずうみ}に{空|そら}が{映|うつ}っている）」のように{使|つか}います。"
@@ -259,7 +318,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
     },
     {
      "id": "s.spegla.2",
