@@ -1,11 +1,11 @@
 {
  "id": "m.kontinuitet",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Kontinuitet",
  "titleJa": "{連続性|れんぞくせい}",
- "descriptionSv": "Kontinuitet: funktion, graf, kontinuerlig, lyfta pennan, tidpunkt, avbrott, språng, nämnare, division, odefinierad, definitionsmängd, tallinje, intervall, ändpunkt, slutet intervall och öppet intervall.",
- "descriptionJa": "{連続性|れんぞくせい}：{関数|かんすう}、グラフ、{連続|れんぞく}した、ペンを{紙|かみ}から{離|はな}す、{時点|じてん}、{中断|ちゅうだん}、{跳|と}び、{分母|ぶんぼ}、{割|わ}り{算|ざん}、{定義|ていぎ}されていない、{定義域|ていぎいき}、{数直線|すうちょくせん}、{区間|くかん}、{端点|たんてん}、{閉区間|へいくかん}、{開区間|かいくかん}。",
+ "descriptionSv": "Lär dig när en funktion är kontinuerlig och när grafen har ett språng eller ett avbrott, varför division med noll är odefinierad och hur man skriver slutna och öppna intervall.",
+ "descriptionJa": "{関数|かんすう}が{連続|れんぞく}であるのはどんなときか、グラフに{跳|と}びや{切|き}れ{目|め}があるのはどんなときかを{学|まな}びます。0で{割|わ}ることが{定義|ていぎ}されない{理由|りゆう}や、{閉区間|へいくかん}と{開区間|かいくかん}の{書|か}き{方|かた}も{学|まな}びます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittat parkeringspris (20 kronor per påbörjad timme) för exemplets skull.",
-   "Skrivsättet ]a, b[ för öppna intervall är vanligt i svensk skolmatematik; (a, b) används också, bland annat i Japan."
+   {
+    "text": "Division med noll är inte definierad, så 1/x saknar värde för x = 0.",
+    "source": "Nationalencyklopedin, uppslaget ”division”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett öppet intervall skrivs ]a, b[ eller (a, b); i Japan är (a, b) vanligast. Ett slutet intervall skrivs [a, b].",
+    "source": "Nationalencyklopedin, uppslaget ”intervall”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Vad händer på din miniräknare om du delar med noll?",
    "Hur skriver man ett öppet intervall i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

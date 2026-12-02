@@ -1,11 +1,11 @@
 {
  "id": "m.modellering-av-forandring",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-02",
  "titleSv": "Modellering av förändring",
  "titleJa": "{変化|へんか}のモデル{化|か}",
- "descriptionSv": "Modellering av förändring: verklighet, antagande, förutsäga, prognos, simulera, linjär, förändringsfaktor, ränta på ränta, population, befolkningstillväxt, smittspridning, halt, halveringstid, plana ut, modellera, exponentiell och fördubblingstid.",
- "descriptionJa": "{変化|へんか}のモデル{化|か}：{現実|げんじつ}、{仮定|かてい}、{予測|よそく}する、{見通|みとお}し、シミュレートする、{一次|いちじ}の、{変化|へんか}の{倍率|ばいりつ}、{複利|ふくり}、{個体群|こたいぐん}、{人口増加|じんこうぞうか}、{感染拡大|かんせんかくだい}、{含有量|がんゆうりょう}、{半減期|はんげんき}、{横|よこ}ばいになる、モデル{化|か}する、{指数関数的|しすうかんすうてき}な、{倍増時間|ばいぞうじかん}。",
+ "descriptionSv": "Lär dig modellera förändring med linjära och exponentiella modeller, räkna med fördubblingstid och halveringstid och förstå varför antaganden gör prognoser osäkra.",
+ "descriptionJa": "{一次|いちじ}のモデルと{指数関数的|しすうかんすうてき}なモデルで{変化|へんか}をモデル{化|か}し、{倍増時間|ばいぞうじかん}や{半減期|はんげんき}を{使|つか}って{計算|けいさん}し、{仮定|かてい}のせいで{予測|よそく}が{不確|ふたし}かになる{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
@@ -162,7 +162,12 @@
    }
   ],
   "factSources": [
-   "Tumregeln att fördubblingstiden ungefär är 70 delat med den procentuella tillväxten (2 procent ger cirka 35 år, 7 procent cirka 10 år) är en vanlig närmeregel; kommunen och siffrorna är påhittade."
+   {
+    "text": "Vid exponentiell tillväxt med p procent per år är fördubblingstiden ln 2 / ln(1 + p/100), ungefär 70/p år: 2 procent ger cirka 35 år och 7 procent cirka 10 år.",
+    "source": "Nationalencyklopedin, uppslaget ”exponentiell tillväxt”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +178,6 @@
    "Vilka antaganden är farliga att göra när man förutsäger framtiden?",
    "Skulle du lita mer på en prognos med en framtid eller med tre? Varför?"
   ]
- }
+ },
+ "standard": 2
 }

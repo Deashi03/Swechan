@@ -27,6 +27,7 @@
        "ja": "ボールがネットに{軽|かる}く{触|ふ}れました。"
       }
      ],
+     "labelSv": "röra vid",
      "collocations": [
       "nudda vid"
      ],
@@ -40,9 +41,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.nudda.2",
+     "ja": "（{話題|わだい}に）{軽|かる}く{触|ふ}れる",
+     "defSv": "Prata eller skriva om något bara lite och kort.",
+     "defJa": "あることについて、{少|すこ}しだけ{短|みじか}く{話|はな}したり{書|か}いたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I sitt tal nuddade hon bara vid frågan.",
+       "ja": "{彼女|かのじょ}はスピーチの{中|なか}で、その{問題|もんだい}に{軽|かる}く{触|ふ}れただけでした。"
+      }
+     ],
+     "labelSv": "om ett ämne",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tangeringspunkt",
@@ -68,11 +93,19 @@
       {
        "sv": "Tangeringspunkten är (2, 4).",
        "ja": "{接点|せってん}は (2, 4) です。"
+      },
+      {
+       "sv": "Hon räknade ut derivatan i tangeringspunkten.",
+       "ja": "{彼女|かのじょ}は{接点|せってん}での{微分係数|びぶんけいすう}を{計算|けいさん}しました。"
       }
      ],
+     "collocations": [
+      "i tangeringspunkten",
+      "tangeringspunktens koordinater"
+     ],
      "explanation": {
-      "sv": "Tangeringspunkten är den enda punkt där tangenten och kurvan möts. Där har tangenten och kurvan samma lutning, och derivatan i punkten är tangentens k-värde.",
-      "ja": "「tangeringspunkt」は、{接線|せっせん}と{曲線|きょくせん}が{出会|であ}う{一|ひと}つだけの{点|てん}、つまり{接点|せってん}です。そこでは{接線|せっせん}と{曲線|きょくせん}の{傾|かたむ}きが{同|おな}じで、その{点|てん}の{微分係数|びぶんけいすう}が{接線|せっせん}の k の{値|あたい}になります。"
+      "sv": "Tangeringspunkten är den punkt där tangenten nuddar kurvan. Där har tangenten och kurvan samma lutning, och derivatan i punkten är tangentens k-värde.",
+      "ja": "「tangeringspunkt」は、{接線|せっせん}が{曲線|きょくせん}に{接|せっ}する{点|てん}、つまり{接点|せってん}です。そこでは{接線|せっせん}と{曲線|きょくせん}の{傾|かたむ}きが{同|おな}じで、その{点|てん}の{微分係数|びぶんけいすう}が{接線|せっせん}の k の{値|あたい}になります。"
      },
      "tags": [
       "matematik",
@@ -82,7 +115,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.normal-noun",
@@ -108,7 +145,15 @@
       {
        "sv": "Normalen och tangenten bildar en rät vinkel.",
        "ja": "{法線|ほうせん}と{接線|せっせん}は{直角|ちょっかく}をつくります。"
+      },
+      {
+       "sv": "Normalen till kurvan i punkten (1, 1) har k-värdet −0,5.",
+       "ja": "{点|てん} (1, 1) での{曲線|きょくせん}の{法線|ほうせん}の k の{値|あたい}は −0.5 です。"
       }
+     ],
+     "collocations": [
+      "normalen till kurvan",
+      "normalens ekvation"
      ],
      "explanation": {
       "sv": "Normalen är en linje genom tangeringspunkten som är vinkelrät mot tangenten. Om tangenten har k-värdet k, så har normalen k-värdet −1/k. I fysik visar normalen ofta i vilken riktning marken trycker på ett föremål. Substantivet normal ska inte blandas ihop med adjektivet normal, som betyder vanlig.",

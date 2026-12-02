@@ -1,11 +1,11 @@
 {
  "id": "m.deriveringsregler",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Deriveringsregler",
  "titleJa": "{微分|びぶん}の{公式|こうしき}",
- "descriptionSv": "Deriveringsregler: derivata, derivera, potens, exponent, konstant, term, koefficient, exponentialfunktion, sinus, cosinus, utantill, produktregel, kvotregel, kedjeregel, formelsamling, tillämpa och förenkla.",
- "descriptionJa": "{微分|びぶん}の{公式|こうしき}：{微分係数|びぶんけいすう}・{導関数|どうかんすう}、{微分|びぶん}する、{累乗|るいじょう}、{指数|しすう}、{定数|ていすう}、{項|こう}、{係数|けいすう}、{指数関数|しすうかんすう}、サイン、コサイン、{暗記|あんき}して、{積|せき}の{微分法|びぶんほう}、{商|しょう}の{微分法|びぶんほう}、{合成関数|ごうせいかんすう}の{微分法|びぶんほう}、{公式集|こうしきしゅう}、{適用|てきよう}する、{簡単|かんたん}にする。",
+ "descriptionSv": "Lär dig derivera potenser, exponentialfunktioner, sinus och cosinus, och när man ska använda produktregeln, kvotregeln och kedjeregeln.",
+ "descriptionJa": "{累乗|るいじょう}、{指数関数|しすうかんすう}、サイン、コサインの{微分|びぶん}のしかたと、{積|せき}の{微分法|びぶんほう}、{商|しょう}の{微分法|びぶんほう}、{合成関数|ごうせいかんすう}の{微分法|びぶんほう}をいつ{使|つか}うかを{学|まな}びます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Deriveringsreglerna (potensregeln, D(eˣ) = eˣ, D(sin x) = cos x, D(cos x) = −sin x, produkt-, kvot- och kedjeregeln) är standardinnehåll i gymnasiets matematikkurser 3 och 4.",
-   "Om formelsamling får användas beror på provet; texten beskriver en påhittad situation."
+   {
+    "text": "Derivatan av xⁿ är nxⁿ⁻¹, derivatan av eˣ är eˣ, derivatan av sin x är cos x och derivatan av cos x är −sin x.",
+    "source": "Nationalencyklopedin, uppslaget ”derivata”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Produktregeln: (fg)′ = f′g + fg′. Kvotregeln: (f/g)′ = (f′g − fg′)/g². Kedjeregeln: derivatan av f(g(x)) är f′(g(x)) · g′(x).",
+    "source": "Nationalencyklopedin, uppslaget ”derivata”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Vad tycker du är svårast: att komma ihåg en regel eller att veta när man ska tillämpa den?",
    "Hur säger man sinus och cosinus på japanska?"
   ]
- }
+ },
+ "standard": 2
 }

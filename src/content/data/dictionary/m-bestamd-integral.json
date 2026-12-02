@@ -24,6 +24,10 @@
       {
        "sv": "Integralen av 2x från 1 till 3 är 8.",
        "ja": "1 から 3 までの 2x の{積分|せきぶん}は 8 です。"
+      },
+      {
+       "sv": "Vi beräknade integralen med hjälp av en primitiv funktion.",
+       "ja": "{原始関数|げんしかんすう}を{使|つか}って{積分|せきぶん}を{計算|けいさん}しました。"
       }
      ],
      "usageNote": {
@@ -31,8 +35,8 @@
       "ja": "「bestämd integral（{定積分|ていせきぶん}）」とも{言|い}います。{範囲|はんい}の{値|あたい}がないときは「primitiv funktion（{原始関数|げんしかんすう}）」と{言|い}います。"
      },
      "explanation": {
-      "sv": "En integral visar hur mycket något har vuxit eller samlats mellan två värden på x. Man räknar ut den med en primitiv funktion F: man tar F för det större värdet minus F för det mindre. Svaret är ett tal, inte en funktion, och därför behöver man ingen integrationskonstant.",
-      "ja": "「integral」は、x の2つの{値|あたい}の{間|あいだ}で、{何|なに}かがどれだけ{増|ふ}えたか、またはたまったかを{表|あらわ}します。{原始関数|げんしかんすう} F を{使|つか}い、{大|おお}きいほうの{値|あたい}での F から{小|ちい}さいほうの{値|あたい}での F を{引|ひ}いて{求|もと}めます。{答|こた}えは{関数|かんすう}ではなく{数|かず}なので、{積分定数|せきぶんていすう}は{要|い}りません。"
+      "sv": "En integral visar hur mycket något har vuxit eller samlats mellan två värden på x. Man räknar ut den med en primitiv funktion F: man tar F för det x där man slutar minus F för det x där man börjar. Svaret är ett tal, inte en funktion, och därför behöver man ingen integrationskonstant.",
+      "ja": "「integral」は、x の2つの{値|あたい}の{間|あいだ}で、{何|なに}かがどれだけ{増|ふ}えたか、またはたまったかを{表|あらわ}します。{原始関数|げんしかんすう} F を{使|つか}い、{上端|じょうたん}での F から{下端|かたん}での F を{引|ひ}いて{求|もと}めます。{答|こた}えは{関数|かんすう}ではなく{数|かず}なので、{積分定数|せきぶんていすう}は{要|い}りません。"
      },
      "tags": [
       "matematik",
@@ -42,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.undre-gräns",
@@ -68,11 +76,20 @@
       {
        "sv": "I integralen från 1 till 3 är 1 den undre gränsen.",
        "ja": "1 から 3 までの{積分|せきぶん}では、1 が{下端|かたん}です。"
+      },
+      {
+       "sv": "Om den undre gränsen är 0, börjar intervallet i 0.",
+       "ja": "{下端|かたん}が 0 なら、{区間|くかん}は 0 から{始|はじ}まります。"
       }
      ],
+     "labelSv": "integral",
+     "collocations": [
+      "den undre gränsen",
+      "undre och övre gräns"
+     ],
      "explanation": {
-      "sv": "Den undre gränsen är det x där man börjar räkna. Man skriver den nere vid integraltecknet. Man sätter in den undre gränsen i den primitiva funktionen och drar bort det svaret från det första.",
-      "ja": "「undre gräns」は、{計算|けいさん}を{始|はじ}める x の{値|あたい}です。{積分記号|せきぶんきごう}の{下|した}に{書|か}きます。{下端|かたん}を{原始関数|げんしかんすう}に{代入|だいにゅう}し、その{答|こた}えを{引|ひ}きます。"
+      "sv": "Den undre gränsen är det x där man börjar räkna. Man skriver den nere vid integraltecknet. Man sätter in den undre gränsen i den primitiva funktionen och drar bort det svaret från värdet för den andra gränsen.",
+      "ja": "「undre gräns」は、{計算|けいさん}を{始|はじ}める x の{値|あたい}です。{積分記号|せきぶんきごう}の{下|した}に{書|か}きます。{下端|かたん}を{原始関数|げんしかんすう}に{代入|だいにゅう}し、その{答|こた}えをもう{一方|いっぽう}の{端|はし}での{値|あたい}から{引|ひ}きます。"
      },
      "tags": [
       "matematik",
@@ -80,9 +97,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.undre-gräns.2",
+     "ja": "{下限|かげん}",
+     "defSv": "Det minsta som är tillåtet eller möjligt.",
+     "defJa": "{許|ゆる}される、または{可能|かのう}な、いちばん{小|ちい}さい{量|りょう}や{値|あたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns en undre gräns för hur billigt man kan sälja.",
+       "ja": "どれだけ{安|やす}く{売|う}れるかには{下限|かげん}があります。"
+      }
+     ],
+     "labelSv": "lägsta nivå",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.övre-gräns",
@@ -108,7 +149,16 @@
       {
        "sv": "I integralen från 1 till 3 är 3 den övre gränsen.",
        "ja": "1 から 3 までの{積分|せきぶん}では、3 が{上端|じょうたん}です。"
+      },
+      {
+       "sv": "När den övre gränsen blir större, växer integralen av en positiv funktion.",
+       "ja": "{上端|じょうたん}が{大|おお}きくなると、{正|せい}の{関数|かんすう}の{積分|せきぶん}は{大|おお}きくなります。"
       }
+     ],
+     "labelSv": "integral",
+     "collocations": [
+      "den övre gränsen",
+      "sätta in den övre gränsen"
      ],
      "explanation": {
       "sv": "Den övre gränsen är det x där man slutar räkna. Man skriver den uppe vid integraltecknet. Först sätter man in den övre gränsen i F(x), sedan drar man bort värdet för den undre gränsen.",
@@ -120,9 +170,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.övre-gräns.2",
+     "ja": "{上限|じょうげん}",
+     "defSv": "Det mesta som är tillåtet eller möjligt.",
+     "defJa": "{許|ゆる}される、または{可能|かのう}な、いちばん{大|おお}きい{量|りょう}や{値|あたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns en övre gräns för hur många som får vara i rummet.",
+       "ja": "その{部屋|へや}に{入|はい}れる{人数|にんずう}には{上限|じょうげん}があります。"
+      }
+     ],
+     "labelSv": "högsta nivå",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillryggalagd",
@@ -147,7 +221,15 @@
       {
        "sv": "Den tillryggalagda sträckan var 12 kilometer.",
        "ja": "{移動|いどう}した{距離|きょり}は 12 キロメートルでした。"
+      },
+      {
+       "sv": "Totalt blev den tillryggalagda sträckan 42 kilometer.",
+       "ja": "{全部|ぜんぶ}で、{進|すす}んだ{距離|きょり}は42キロメートルになりました。"
       }
+     ],
+     "collocations": [
+      "den tillryggalagda sträckan",
+      "tillryggalagda kilometer"
      ],
      "explanation": {
       "sv": "Tillryggalagd används nästan bara om sträckor: en tillryggalagd sträcka är hur långt man har kommit. Om man vet hastigheten vid varje tidpunkt, kan man räkna ut den tillryggalagda sträckan med en integral. Ordet är formellt och vanligt i fysik och matematik.",
@@ -161,7 +243,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grafräknare",
@@ -197,7 +283,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

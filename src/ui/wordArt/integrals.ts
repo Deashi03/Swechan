@@ -10,7 +10,7 @@
  * lösning/begynnelsevillkor (the whole family vs. one curve vs. the starting point).
  * Digits, maths signs and the variable names x, y, t and u only; no words, no brands.
  */
-import { C, all, arrow, circle, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, path, rect, waIn, waPulse, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 
@@ -56,7 +56,7 @@ const intPic = (hl: 'all' | 'lo' | 'hi') => {
 const sumPic = (k: 'under' | 'over') => {
   const cy = (x: number) => f1(92 - ((x - 14) / 96) ** 2 * 72);
   const rects = [14, 38, 62, 86].map((x) => { const top = cy(k === 'under' ? x : x + 24); return rect(x, top, 24, 106 - top, SOFT, 0, HL, 2); });
-  return all(...rects, axes(14, 106, 8, 116, 10, 110, C.ink, 1.8), path(plot(cy, 14, 110), 'none', C.ink, 3),
+  return all(waIn(`b6-intg-${k}skatta`, 0, 14, ...rects), axes(14, 106, 8, 116, 10, 110, C.ink, 1.8), path(plot(cy, 14, 110), 'none', C.ink, 3),
     rect(8, 10, 34, 28, C.white, 4, C.grey2, 1.2), T(25, 32, k === 'under' ? '<' : '>', 24, HL));
 };
 /** A family of cooling curves approaching y = 60. */
@@ -120,7 +120,7 @@ export const INTEGRAL_MOTIFS: Record<string, Svg> = {
   'intg.avgränsa.2': all(
     axes(14, 100, 8, 116, 8, 112, C.ink, 1.8),
     greyed(path('M14 84 C24 70 30 64 34 60', 'none', C.grey, 2.2), path('M90 34 C98 28 104 26 112 24', 'none', C.grey, 2.2)),
-    path('M34 100 L34 60 C50 46 70 42 90 34 L90 100 Z', C.paper, HL, 5),
+    waPulse('b6-intg-avgransa', path('M34 100 L34 60 C50 46 70 42 90 34 L90 100 Z', C.paper, HL, 5)),
     ...[[34, 100], [34, 80], [34, 60], [52, 50], [72, 42], [90, 34], [90, 56], [90, 78], [90, 100], [52, 100], [72, 100]].map(([x, y]) => rect(x! - 3, y! - 6, 6, 12, C.white, 1, C.ink, 1.4)),
     arrow(62, 82, 62, 104, HL, 2), arrow(62, 70, 62, 48, HL, 2), arrow(48, 76, 36, 76, HL, 2), arrow(76, 76, 88, 76, HL, 2)),
   'intg.underskatta': sumPic('under'),
