@@ -24,6 +24,10 @@
       {
        "sv": "Mängden {1, 2, 3} har tre element.",
        "ja": "{集合|しゅうごう}｛1, 2, 3｝には{要素|ようそ}が{三|みっ}つあります。"
+      },
+      {
+       "sv": "Mängderna A och B har inga gemensamma element.",
+       "ja": "{集合|しゅうごう}AとBには{共通|きょうつう}の{要素|ようそ}がありません。"
       }
      ],
      "labelSv": "matematik",
@@ -38,7 +42,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "mängden av alla …",
+      "en ändlig mängd",
+      "den tomma mängden"
+     ]
     },
     {
      "id": "s.mängd.2",
@@ -89,6 +98,10 @@
       {
        "sv": "{1, 2} är en delmängd av {1, 2, 3}.",
        "ja": "｛1, 2｝は｛1, 2, 3｝の{部分集合|ぶぶんしゅうごう}です。"
+      },
+      {
+       "sv": "Mängden av alla jämna tal är en delmängd av heltalen.",
+       "ja": "すべての{偶数|ぐうすう}の{集合|しゅうごう}は、{整数|せいすう}の{集合|しゅうごう}の{部分集合|ぶぶんしゅうごう}です。"
       }
      ],
      "explanation": {
@@ -101,9 +114,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en delmängd av",
+      "en äkta delmängd"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snitt",
@@ -129,6 +150,10 @@
       {
        "sv": "Snittet av {1, 2} och {2, 3} är {2}.",
        "ja": "｛1, 2｝と｛2, 3｝の{共通部分|きょうつうぶぶん}は｛2｝です。"
+      },
+      {
+       "sv": "Om två mängder inte har något gemensamt är snittet den tomma mängden.",
+       "ja": "{二|ふた}つの{集合|しゅうごう}に{共通|きょうつう}のものが{何|なに}もなければ、{共通部分|きょうつうぶぶん}は{空集合|くうしゅうごう}です。"
       }
      ],
      "labelSv": "mängder",
@@ -142,9 +167,75 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "snittet av A och B",
+      "snittet är tomt"
+     ],
+     "order": 4
+    },
+    {
+     "id": "s.snitt.2",
+     "ja": "{平均|へいきん}",
+     "defSv": "Det vanliga värdet när man räknar ihop allt och delar lika.",
+     "defJa": "{全部|ぜんぶ}を{足|た}して{同|おな}じように{分|わ}けたときの{値|あたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag sover i snitt sju timmar per natt.",
+       "ja": "{私|わたし}は{平均|へいきん}で{一晩|ひとばん}7{時間|じかん}{寝|ね}ます。"
+      }
+     ],
+     "labelSv": "genomsnitt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
+    },
+    {
+     "id": "s.snitt.3",
+     "ja": "{切|き}り{口|くち}、{切|き}り{込|こ}み",
+     "defSv": "En smal öppning som man gör med en kniv eller något annat vasst.",
+     "defJa": "ナイフなどの{鋭|するど}いもので{作|つく}った{細|ほそ}い{切|き}れ{目|め}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Läkaren gjorde ett litet snitt i huden.",
+       "ja": "{医者|いしゃ}は{皮膚|ひふ}に{小|ちい}さな{切|き}り{込|こ}みを{入|い}れました。"
+      }
+     ],
+     "labelSv": "skåra",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
+    },
+    {
+     "id": "s.snitt.4",
+     "ja": "（{服|ふく}の）{型|かた}、カット",
+     "defSv": "Den form som kläder är sydda i, till exempel en jacka eller en klänning.",
+     "defJa": "ジャケットやワンピースなど、{服|ふく}が{縫|ぬ}われている{形|かたち}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag gillar snittet på den här jackan.",
+       "ja": "このジャケットの{型|かた}が{気|き}に{入|い}っています。"
+      }
+     ],
+     "labelSv": "kläder",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.komplement",
@@ -170,6 +261,10 @@
       {
        "sv": "Om vi talar om talen 1 till 5, är komplementet till {1, 2} mängden {3, 4, 5}.",
        "ja": "1から5までの{数|かず}について{言|い}えば、｛1, 2｝の{補集合|ほしゅうごう}は｛3, 4, 5｝です。"
+      },
+      {
+       "sv": "Bland talen 1 till 6 är komplementet till de udda talen mängden {2, 4, 6}.",
+       "ja": "1から6までの{数|かず}の{中|なか}で、{奇数|きすう}の{補集合|ほしゅうごう}は｛2, 4, 6｝です。"
       }
      ],
      "labelSv": "mängdlära",
@@ -184,7 +279,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "komplementet till A",
+      "komplementet till en mängd"
+     ]
     },
     {
      "id": "s.komplement.2",
@@ -204,7 +303,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.relation",
@@ -230,6 +333,10 @@
       {
        "sv": "”Är äldre än” är en relation mellan människor.",
        "ja": "「〜より{年上|としうえ}である」は{人|ひと}と{人|ひと}の{間|あいだ}の{関係|かんけい}です。"
+      },
+      {
+       "sv": "Relationerna mellan de två länderna har blivit bättre.",
+       "ja": "{二|ふた}つの{国|くに}の{関係|かんけい}は{良|よ}くなりました。"
       }
      ],
      "explanation": {
@@ -242,7 +349,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en relation mellan",
+      "ha en god relation till någon",
+      "stå i relation till"
+     ]
     }
    ],
    "senseInventory": {
@@ -275,6 +387,10 @@
       {
        "sv": "Punkten (2, 5) är ett ordnat par.",
        "ja": "{点|てん}(2, 5)は{順序対|じゅんじょつい}です。"
+      },
+      {
+       "sv": "Ordnade par skrivs med vanliga parenteser, inte med klammerparenteser.",
+       "ja": "{順序対|じゅんじょつい}は{波|なみ}かっこではなく、{普通|ふつう}の{丸|まる}かっこで{書|か}きます。"
       }
      ],
      "explanation": {
@@ -287,9 +403,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett ordnat par (a, b)",
+      "en mängd av ordnade par"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klammerparentes",
@@ -315,6 +439,10 @@
       {
        "sv": "Skriv elementen inom klammerparenteser: {a, b, c}.",
        "ja": "{要素|ようそ}を{波|なみ}かっこの{中|なか}に{書|か}いてください：｛a, b, c｝。"
+      },
+      {
+       "sv": "Glöm inte att stänga klammerparentesen efter det sista elementet.",
+       "ja": "{最後|さいご}の{要素|ようそ}のあとで{波|なみ}かっこを{閉|と}じるのを{忘|わす}れないでください。"
       }
      ],
      "explanation": {
@@ -327,9 +455,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "inom klammerparenteser",
+      "sätta klammerparenteser runt något"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räkna-upp",
@@ -368,9 +504,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "nämna",
+     "order": 1
+    },
+    {
+     "id": "s.räkna-upp.2",
+     "ja": "（{金額|きんがく}を）{引|ひ}き{上|あ}げる",
+     "defSv": "Göra ett belopp större, till exempel en gång om året.",
+     "defJa": "{金額|きんがく}を、たとえば{一年|いちねん}に{一度|いちど}、{大|おお}きくする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Pensionerna räknas upp varje år.",
+       "ja": "{年金|ねんきん}は{毎年|まいとし}{引|ひ}き{上|あ}げられます。"
+      }
+     ],
+     "labelSv": "om belopp",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
