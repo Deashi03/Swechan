@@ -1,11 +1,11 @@
 {
  "id": "m.sannolikhetsfordelningar",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-02",
  "titleSv": "Sannolikhetsfördelningar",
  "titleJa": "{確率分布|かくりつぶんぷ}",
- "descriptionSv": "Sannolikhetsfördelningar: fördelning, sannolikhetsfördelning, stokastisk variabel, sannolikhet, tärning, summa, likformig fördelning, jämnt fördelad, normalfördelning, symmetrisk, kurva, medelvärde, diskret, kontinuerlig, stapeldiagram och histogram.",
- "descriptionJa": "{確率分布|かくりつぶんぷ}：{配分|はいぶん}、{確率分布|かくりつぶんぷ}、{確率変数|かくりつへんすう}、{確率|かくりつ}、サイコロ、{合計|ごうけい}、{一様分布|いちようぶんぷ}、{均等|きんとう}に{分|わ}かれた、{正規分布|せいきぶんぷ}、{左右対称|さゆうたいしょう}の、{曲線|きょくせん}、{平均値|へいきんち}、{離散的|りさんてき}な、{連続|れんぞく}した、{棒|ぼう}グラフ、ヒストグラム。",
+ "descriptionSv": "Lär dig vad en sannolikhetsfördelning och en stokastisk variabel är, skilja på diskreta och kontinuerliga storheter och känna igen likformig fördelning och normalfördelning i stapeldiagram och histogram.",
+ "descriptionJa": "{確率分布|かくりつぶんぷ}と{確率変数|かくりつへんすう}とは{何|なに}かを{学|まな}び、{離散的|りさんてき}な{量|りょう}と{連続|れんぞく}した{量|りょう}を{区別|くべつ}して、{棒|ぼう}グラフやヒストグラムで{一様分布|いちようぶんぷ}と{正規分布|せいきぶんぷ}を{見分|みわ}けられるようになります。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
@@ -89,7 +89,7 @@
    "Nora och hennes kompisar spelar ett brädspel där man kastar två tärningar och flyttar lika många steg som summan. Efter en timme säger Nora: – Det blir ju nästan alltid sju!",
    "Hennes kompis Kenji studerar matematik. Han förklarar att summan av två tärningar är en stokastisk variabel. Den kan vara 2, 3 och så vidare upp till 12. Sannolikhetsfördelningen visar hur stor chansen är för varje summa. Summan sju kan man få på sex sätt, men summan tolv bara på ett.",
    "Kenji ritar ett stapeldiagram. Staplarna är låga vid 2 och 12 och högst vid 7. – För en enda tärning ser det annorlunda ut, säger han. Där har vi en likformig fördelning, och alla staplar är lika höga. Sannolikheten är jämnt fördelad.",
-   "Antalet steg är diskret, eftersom man inte kan gå två och ett halvt steg. Längd är däremot kontinuerlig. Om man mäter längden på tusen vuxna och ritar ett histogram, får man en symmetrisk kurva som ser ut som en klocka. Det är en normalfördelning, och toppen ligger vid medelvärdet.",
+   "Antalet steg är diskret, eftersom man inte kan gå två och ett halvt steg. Längd är däremot kontinuerlig. Om man mäter längden på tusen vuxna kvinnor och ritar ett histogram, bildar staplarna ungefär en symmetrisk kurva som ser ut som en klocka. Det är en normalfördelning, och toppen ligger vid medelvärdet.",
    "– Så när jag får sju är det inte tur, utan matematik, säger Nora. – Precis, säger Kenji. Men nu fick du tolv, så du får flytta tolv steg."
   ],
   "questions": [
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen. Matematiken är kontrollerad: med två tärningar kan summan 7 fås på 6 av 36 sätt och summan 12 på 1 sätt; en tärning ger en likformig fördelning. Att kroppslängd hos vuxna är ungefär normalfördelad är en vanlig och väl belagd approximation."
+   {
+    "text": "Med två tärningar kan summan 7 fås på 6 av 36 sätt och summan 12 på 1 sätt; en tärning ger en likformig fördelning.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kroppslängden hos vuxna av samma kön är ungefär normalfördelad.",
+    "source": "Nationalencyklopedin, uppslaget ”normalfördelning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Vad i vardagen tror du är ungefär normalfördelat?",
    "Har du sett ett histogram i nyheterna? Vad visade det?"
   ]
- }
+ },
+ "standard": 2
 }

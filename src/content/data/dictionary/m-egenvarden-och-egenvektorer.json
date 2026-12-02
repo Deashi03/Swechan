@@ -24,7 +24,15 @@
       {
        "sv": "Vektorn (1, 1) är en egenvektor: matrisen gör den bara dubbelt så lång.",
        "ja": "ベクトル(1, 1)は{固有|こゆう}ベクトルです。{行列|ぎょうれつ}はその{長|なが}さを2{倍|ばい}にするだけです。"
+      },
+      {
+       "sv": "En rotation på 90 grader har inga egenvektorer i planet, eftersom alla pilar byter riktning.",
+       "ja": "90{度|ど}の{回転|かいてん}では、すべての{矢印|やじるし}の{向|む}きが{変|か}わるので、{平面|へいめん}に{固有|こゆう}ベクトルはありません。"
       }
+     ],
+     "collocations": [
+      "en egenvektor till matrisen",
+      "egenvektorer och egenvärden"
      ],
      "explanation": {
       "sv": "När en matris verkar på vektorer vrids de flesta av dem åt ett nytt håll. Men vissa vektorer behåller sin riktning; de blir bara längre eller kortare. De kallas egenvektorer. Ordet egen visar att de hör till just den matrisen.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.egenvärde",
@@ -64,7 +76,15 @@
       {
        "sv": "Egenvärdet är 2, eftersom vektorn blir dubbelt så lång.",
        "ja": "ベクトルの{長|なが}さが2{倍|ばい}になるので、{固有値|こゆうち}は2です。"
+      },
+      {
+       "sv": "Matrisen har egenvärdena 2 och 3.",
+       "ja": "その{行列|ぎょうれつ}の{固有値|こゆうち}は2と3です。"
       }
+     ],
+     "collocations": [
+      "matrisens egenvärden",
+      "ett negativt egenvärde"
      ],
      "explanation": {
       "sv": "Varje egenvektor har ett egenvärde. Om egenvärdet är 2 blir vektorn dubbelt så lång, om det är 0,5 blir den hälften så lång. Ett negativt egenvärde betyder att vektorn byter till motsatt riktning. Egenvärden visar till exempel om något växer eller krymper på lång sikt.",
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.karakteristisk-ekvation",
@@ -104,7 +128,15 @@
       {
        "sv": "Den karakteristiska ekvationen har lösningarna 2 och 3.",
        "ja": "{固有方程式|こゆうほうていしき}の{解|かい}は2と3です。"
+      },
+      {
+       "sv": "För en 2 × 2-matris har den karakteristiska ekvationen ofta två lösningar.",
+       "ja": "2×2{行列|ぎょうれつ}の{固有方程式|こゆうほうていしき}には、よく{解|かい}が2つあります。"
       }
+     ],
+     "collocations": [
+      "ställa upp den karakteristiska ekvationen",
+      "lösa den karakteristiska ekvationen"
      ],
      "explanation": {
       "sv": "För att hitta egenvärdena ställer man upp den karakteristiska ekvationen. Man drar ett okänt tal från varje element på huvuddiagonalen och sätter determinanten lika med noll. Lösningarna till ekvationen är matrisens egenvärden.",
@@ -118,7 +150,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.diagonalisera",
@@ -146,7 +182,15 @@
       {
        "sv": "Om man diagonaliserar matrisen blir det lätt att räkna ut den i tionde potens.",
        "ja": "{行列|ぎょうれつ}を{対角化|たいかくか}すると、10{乗|じょう}を{簡単|かんたん}に{計算|けいさん}できます。"
+      },
+      {
+       "sv": "Alla matriser går inte att diagonalisera.",
+       "ja": "すべての{行列|ぎょうれつ}が{対角化|たいかくか}できるわけではありません。"
       }
+     ],
+     "collocations": [
+      "diagonalisera en matris",
+      "matrisen går att diagonalisera"
      ],
      "explanation": {
       "sv": "När man diagonaliserar en matris använder man dess egenvektorer som nya axlar. Då blir matrisen en diagonalmatris, med egenvärdena på huvuddiagonalen och nollor överallt annars. Med en sådan matris är det mycket lättare att räkna, till exempel när man vill veta vad som händer efter många steg.",
@@ -164,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.egenfrekvens",
@@ -188,9 +236,17 @@
      "concept": false,
      "examples": [
       {
-       "sv": "En gunga har en egenfrekvens på ungefär ett fram och tillbaka var tredje sekund.",
-       "ja": "ぶらんこには、およそ3{秒|びょう}に{一往復|いちおうふく}の{固有振動数|こゆうしんどうすう}があります。"
+       "sv": "En gunga svänger fram och tillbaka ungefär var tredje sekund; det är dess egenfrekvens.",
+       "ja": "ぶらんこはおよそ3{秒|びょう}に1{回|かい}{往復|おうふく}し、それがぶらんこの{固有振動数|こゆうしんどうすう}です。"
+      },
+      {
+       "sv": "Varje bro har en egenfrekvens som ingenjörerna måste känna till.",
+       "ja": "どの{橋|はし}にも、{技術者|ぎじゅつしゃ}が{知|し}っておくべき{固有振動数|こゆうしんどうすう}があります。"
       }
+     ],
+     "collocations": [
+      "brons egenfrekvens",
+      "ha en egenfrekvens på"
      ],
      "explanation": {
       "sv": "Allt som kan svänga, till exempel en gunga, en bro eller ett högt hus, har en eller flera egenfrekvenser. Det är den takt som saken svänger i av sig själv. Ingenjörer räknar ut egenfrekvenser med egenvärden. Det är viktigt att en bro inte svänger mycket när människor eller vind påverkar den.",
@@ -204,7 +260,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.resonans",
@@ -230,11 +290,20 @@
       {
        "sv": "Om man knuffar gungan i rätt takt uppstår resonans.",
        "ja": "ちょうどよい{速|はや}さでぶらんこを{押|お}すと、{共振|きょうしん}が{起|お}こります。"
+      },
+      {
+       "sv": "Om vinden ger bron små knuffar i rätt takt kan det uppstå resonans.",
+       "ja": "{風|かぜ}が{橋|はし}にちょうどよい{速|はや}さで{小|ちい}さな{力|ちから}を{加|くわ}えると、{共振|きょうしん}が{起|お}こることがあります。"
       }
+     ],
+     "labelSv": "i fysik",
+     "collocations": [
+      "det uppstår resonans",
+      "komma i resonans"
      ],
      "explanation": {
       "sv": "Resonans uppstår när små knuffar kommer i precis samma takt som en saks egenfrekvens. Då blir rörelsen större och större. Det är därför ett barn på en gunga kommer högre om man knuffar i rätt ögonblick. Resonans kan vara bra, till exempel i musik, men farlig för broar och byggnader.",
-      "ja": "{共振|きょうしん}は、{小|ちい}さな{力|ちから}がものの{固有振動数|こゆうしんどうすう}とちょうど{同|おな}じ{速|はや}さで{加|くわ}わるときに{起|お}こり、{揺|ゆ}れがどんどん{大|おお}きくなります。ぶらんこの{子|こ}どもを{正|ただ}しいタイミングで{押|お}すと{高|たか}く{上|あ}がるのはそのためです。{音楽|おんがく}などではよいはたらきをしますが、{橋|はし}や{建物|たてもの}にとっては{危険|きけん}なことがあります。"
+      "ja": "{共振|きょうしん}は、{小|ちい}さな{力|ちから}がものの{固有振動数|こゆうしんどうすう}とちょうど{同|おな}じ{速|はや}さで{加|くわ}わるときに{起|お}こり、{揺|ゆ}れがどんどん{大|おお}きくなります。ぶらんこに{乗|の}った{子|こ}どもを{正|ただ}しいタイミングで{押|お}すと{高|たか}く{上|あ}がるのはそのためです。{音楽|おんがく}などではよいはたらきをしますが、{橋|はし}や{建物|たてもの}にとっては{危険|きけん}なことがあります。"
      },
      "tags": [
       "matematik",
@@ -242,9 +311,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.resonans.2",
+     "ja": "（{考|かんが}えなどへの）{反響|はんきょう}、{共感|きょうかん}",
+     "defSv": "Att många människor tycker om en idé eller ett förslag och vill stödja det.",
+     "defJa": "{考|かんが}えや{提案|ていあん}が{多|おお}くの{人|ひと}に{受|う}け{入|い}れられ、{支持|しじ}されること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förslaget fick stor resonans bland eleverna.",
+       "ja": "その{提案|ていあん}は{生徒|せいと}たちの{間|あいだ}で{大|おお}きな{反響|はんきょう}を{呼|よ}びました。"
+      }
+     ],
+     "labelSv": "gensvar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sökmotor",
@@ -280,7 +373,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.determinanter",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-02",
  "titleSv": "Determinanter",
  "titleJa": "{行列式|ぎょうれつしき}",
- "descriptionSv": "Determinanter: kvadratisk, huvuddiagonal, determinant, korsvis, formel, förtecken, byta tecken, absolutbelopp, parallellogram, skalfaktor, volym, inverterbar, platta till, rät linje, spegelvänd och kontrollera.",
- "descriptionJa": "{行列式|ぎょうれつしき}：{正方|せいほう}の、{主対角線|しゅたいかくせん}、{行列式|ぎょうれつしき}、たすき{掛|が}けに、{式|しき}、{符号|ふごう}、{符号|ふごう}が{変|か}わる、{絶対値|ぜったいち}、{平行四辺形|へいこうしへんけい}、{倍率|ばいりつ}、{体積|たいせき}、{逆行列|ぎゃくぎょうれつ}をもつ、{平|たい}らにつぶす、{直線|ちょくせん}、{左右|さゆう}が{反転|はんてん}した、{確認|かくにん}する。",
+ "descriptionSv": "Lär dig räkna ut determinanten av en 2 × 2-matris och förstå vad den visar: hur mycket en yta förstoras, när en bild blir spegelvänd och varför en matris med determinanten 0 saknar invers.",
+ "descriptionJa": "2×2{行列|ぎょうれつ}の{行列式|ぎょうれつしき}の{計算|けいさん}を{学|まな}び、それが{何|なに}を{表|あらわ}すかを{理解|りかい}します。{面積|めんせき}が{何倍|なんばい}になるか、{画像|がぞう}がいつ{左右反転|さゆうはんてん}するか、そして{行列式|ぎょうれつしき}が0の{行列|ぎょうれつ}に{逆行列|ぎゃくぎょうれつ}がない{理由|りゆう}です。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -86,11 +86,11 @@
  "reading": {
   "titleSv": "Ett tal som säger mycket",
   "paragraphs": [
-   "Leo gör en app som ändrar bilder. Varje ändring styrs av en kvadratisk 2 × 2-matris. Hans lärare säger att han ska räkna ut matrisens determinant innan han testar den på en bild.",
+   "Oskar gör en app som ändrar bilder. Varje ändring styrs av en kvadratisk 2 × 2-matris. Hans lärare säger att han ska räkna ut matrisens determinant innan han testar den på en bild.",
    "Formeln är enkel: man räknar elementen korsvis och tar skillnaden. För matrisen med raderna 3, 1 och 2, 4 räknar man talen 3 och 4 på huvuddiagonalen gånger varandra och drar bort 1 · 2. Determinanten blir 3 · 4 − 1 · 2 = 10. Determinanten byter tecken om man byter plats på de två raderna. Den blir då −10.",
    "Determinanten visar hur mycket bilden växer. En liten kvadrat på bilden blir en parallellogram, och dess area blir tio gånger större. Determinantens absolutbelopp, alltså 10, är skalfaktorn för ytan. I tre dimensioner visar determinanten i stället hur mycket en volym ändras.",
-   "Förtecknet säger också något viktigt. När Leo testar en matris med determinanten −1 blir bilden spegelvänd: höger och vänster byter plats. En matris med determinanten 0 plattar till hela bilden, och allt hamnar på en rät linje.",
-   "– Kan jag få tillbaka bilden? frågar Leo. – Nej, svarar läraren. En matris med determinanten 0 är inte inverterbar. Därför ska du alltid kontrollera determinanten först."
+   "Förtecknet säger också något viktigt. När Oskar testar en matris med determinanten −1 blir bilden spegelvänd: höger och vänster byter plats. En matris med determinanten 0 plattar till hela bilden, och allt hamnar på en rät linje.",
+   "– Kan jag få tillbaka bilden? frågar Oskar. – Nej, svarar läraren. En matris med determinanten 0 är inte inverterbar. Därför ska du alltid kontrollera determinanten först."
   ],
   "questions": [
    {
@@ -131,11 +131,11 @@
     "options": [
      "Determinanten är 10",
      "Matrisen är för stor",
-     "Leo har tagit fel bild",
+     "Oskar har tagit fel bild",
      "Determinanten är negativ"
     ],
     "correctIndex": 3,
-    "explanationSv": "När Leo testar en matris med determinanten −1 blir bilden spegelvänd …",
+    "explanationSv": "När Oskar testar en matris med determinanten −1 blir bilden spegelvänd …",
     "explanationJa": "{行列式|ぎょうれつしき}が{負|ふ}だからです。"
    },
    {
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen. Räkneexemplen är kontrollerade: det [[3, 1], [2, 4]] = 3 · 4 − 1 · 2 = 10; radbyte ger −10; |det| är areaskalan för en linjär avbildning i planet."
+   {
+    "text": "Determinanten av matrisen med raderna 3, 1 och 2, 4 är 3 · 4 − 1 · 2 = 10, och om man byter plats på raderna blir den −10.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Determinantens absolutbelopp är skalfaktorn för areor vid en linjär avbildning i planet; en negativ determinant betyder spegling, och en matris med determinanten 0 saknar invers.",
+    "source": "Nationalencyklopedin, uppslaget ”determinant”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Varför är det bra att kontrollera en uträkning innan man använder den?",
    "Kan du förklara med egna ord vad en determinant visar?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.linjara-ekvationssystem",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Linjära ekvationssystem",
  "titleJa": "{連立一次方程式|れんりついちじほうていしき}",
- "descriptionSv": "Linjära ekvationssystem: ekvation, obekant, ekvationssystem, lösning, samtidigt, uppfylla, sätta in, lösa ut, substitutionsmetod, eliminera, additionsmetod, grafiskt, skärningspunkt, sakna lösning, oändligt många lösningar och pröva.",
- "descriptionJa": "{連立一次方程式|れんりついちじほうていしき}：{方程式|ほうていしき}、{未知数|みちすう}、{連立方程式|れんりつほうていしき}、{解|かい}、{同時|どうじ}に、{満|み}たす、{代入|だいにゅう}する、（ある{文字|もじ}について）{解|と}く、{代入法|だいにゅうほう}、{消去|しょうきょ}する、{加減法|かげんほう}、グラフで、{交点|こうてん}、{解|かい}がない、{無数|むすう}の{解|かい}、{確|たし}かめる。",
+ "descriptionSv": "Lär dig ställa upp och lösa ekvationssystem med två obekanta med substitutionsmetoden, additionsmetoden och grafiskt, pröva lösningen och förstå när ett system saknar lösning eller har oändligt många.",
+ "descriptionJa": "{未知数|みちすう}が{二|ふた}つの{連立方程式|れんりつほうていしき}を{立|た}て、{代入法|だいにゅうほう}・{加減法|かげんほう}・グラフで{解|と}く{方法|ほうほう}を{学|まな}びます。{解|かい}を{確|たし}かめ、{解|かい}がない{場合|ばあい}や{無数|むすう}にある{場合|ばあい}も{理解|りかい}します。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen med påhittade priser. Räkneexemplen är kontrollerade: 2 · 30 + 25 = 85, 30 + 2 · 25 = 80; x + y = 10, x − y = 2 ger x = 6, y = 4."
+   {
+    "text": "Räkneexemplen stämmer: 2 · 30 + 25 = 85 och 30 + 2 · 25 = 80; x + y = 10 och x − y = 2 ger x = 6 och y = 4.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett linjärt ekvationssystem har antingen exakt en lösning, ingen lösning eller oändligt många lösningar.",
+    "source": "Nationalencyklopedin, uppslaget ”ekvationssystem”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Varför är det bra att pröva lösningen?",
    "Hur förklarar du för en vän att ett system kan sakna lösning?"
   ]
- }
+ },
+ "standard": 2
 }

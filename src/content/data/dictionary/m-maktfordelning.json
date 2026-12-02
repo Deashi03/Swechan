@@ -541,7 +541,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.oberoende.2",
@@ -553,9 +554,17 @@
       {
        "sv": "Två kast med samma tärning är oberoende av varandra.",
        "ja": "{同|おな}じサイコロを2{回|かい}{投|な}げるとき、その2{回|かい}は{互|たが}いに{独立|どくりつ}です。"
+      },
+      {
+       "sv": "Om man kastar två mynt är kasten oberoende av varandra.",
+       "ja": "コインを2{枚|まい}{投|な}げるとき、その2つの{結果|けっか}は{互|たが}いに{独立|どくりつ}です。"
       }
      ],
      "labelSv": "i sannolikhetslära",
+     "collocations": [
+      "oberoende av varandra",
+      "oberoende händelser"
+     ],
      "explanation": {
       "sv": "Två händelser är oberoende om det ena resultatet inte säger något om det andra. Tärningen har inget minne: även efter fem sexor i rad är chansen för en sexa en sjättedel. För oberoende händelser får man sannolikheten att båda inträffar om man tar sannolikheterna gånger varandra: en halv gånger en halv är en fjärdedel.",
       "ja": "2つの{事象|じしょう}は、{一方|いっぽう}の{結果|けっか}がもう{一方|いっぽう}について{何|なに}も{教|おし}えないとき「oberoende」です。サイコロには{記憶|きおく}がありません。6が5{回|かい}{続|つづ}いた{後|あと}でも、6が{出|で}る{確率|かくりつ}は6{分|ぶん}の1です。{独立|どくりつ}な{事象|じしょう}では、{両方|りょうほう}が{起|お}こる{確率|かくりつ}は{掛|か}け{算|ざん}で{求|もと}めます。2{分|ぶん}の1×2{分|ぶん}の1は4{分|ぶん}の1です。"
@@ -566,9 +575,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.maktmissbruk",
