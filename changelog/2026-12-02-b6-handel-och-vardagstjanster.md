@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-03: etapp B6, Handel & vardagstjänster (R01-A05) enligt standard 2
+## Osläppt – 2026-12-02: etapp B6, Handel & vardagstjänster (R01-A05) enligt standard 2
 
 Femte etappen i B6. Alla 42 befintliga moduler i *Handel & vardagstjänster* har nu `"standard": 2` och uppfyller kvalitetskontraktet. Det var 1 125 kontraktsfel, och alla är rättade.
 
