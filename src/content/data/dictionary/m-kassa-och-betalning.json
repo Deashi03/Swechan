@@ -26,6 +26,7 @@
        "ja": "レジは{長|なが}い{列|れつ}です。"
       }
      ],
+     "labelSv": "i butik",
      "tags": [
       "handel",
       "butik",
@@ -33,9 +34,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kassa.2",
+     "ja": "（{団体|だんたい}などの）{資金|しきん}、お{金|かね}",
+     "defSv": "De pengar som en förening, en klass eller ett företag har.",
+     "defJa": "{会|かい}やクラス、{会社|かいしゃ}などが{持|も}っているお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Klassen har 500 kronor i kassan.",
+       "ja": "クラスには500クローナのお{金|かね}があります。"
+      }
+     ],
+     "labelSv": "pengar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kassör",
@@ -75,7 +100,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.kassör.2",
@@ -96,9 +122,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snabbkassa",
@@ -135,7 +166,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.scanna",
@@ -164,6 +199,7 @@
        "ja": "{全部|ぜんぶ}の{商品|しょうひん}をスキャンしなければなりません。"
       }
      ],
+     "labelSv": "streckkod",
      "frame": {
       "subject": "Han",
       "complement": "mjölken"
@@ -175,9 +211,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.scanna.2",
+     "ja": "（{書類|しょるい}を）スキャンする",
+     "defSv": "Göra en bild av ett papper med en maskin, så att man kan se det i datorn.",
+     "defJa": "{紙|かみ}を{機械|きかい}で{読|よ}み{取|と}って、パソコンで{見|み}られるようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kan du scanna kvittot och skicka det till mig?",
+       "ja": "レシートをスキャンして{送|おく}ってくれる？"
+      }
+     ],
+     "labelSv": "papper",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.självscanning",
@@ -214,7 +274,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handskanner",
@@ -251,7 +315,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stickprov",
@@ -277,6 +345,10 @@
       {
        "sv": "Ibland blir det stickprov vid självscanning.",
        "ja": "セルフスキャンではときどき{抜|ぬ}き{取|と}り{検査|けんさ}があります。"
+      },
+      {
+       "sv": "Butiken gör stickprov på några kunder varje dag.",
+       "ja": "その{店|みせ}では{毎日|まいにち}、{何人|なんにん}かのお{客|きゃく}さんに{抜|ぬ}き{取|と}り{検査|けんさ}をします。"
       }
      ],
      "tags": [
@@ -290,9 +362,18 @@
      "explanation": {
       "sv": "Ett stickprov är när man kontrollerar bara några få av många, som man väljer utan att ha bestämt i förväg vilka. Vid självscanning kan det bli stickprov, då personalen scannar om dina varor.",
       "ja": "「stickprov」は、たくさんの{中|なか}から、{前|まえ}もって{決|き}めずに{選|えら}んだ{少|すこ}しだけを{調|しら}べることです。セルフスキャンでは、ときどき{店員|てんいん}が{商品|しょうひん}をスキャンし{直|なお}す{抜|ぬ}き{取|と}り{検査|けんさ}があります。"
-     }
+     },
+     "collocations": [
+      "göra ett stickprov",
+      "bli stickprov",
+      "ta stickprov"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kassaband",
@@ -329,7 +410,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varuavdelare",
@@ -355,6 +440,10 @@
       {
        "sv": "Kan du lägga en varuavdelare efter mina varor?",
        "ja": "{私|わたし}の{商品|しょうひん}のあとに{仕切|しき}り{棒|ぼう}を{置|お}いてくれますか？"
+      },
+      {
+       "sv": "Hon lade varuavdelaren efter sina varor.",
+       "ja": "{彼女|かのじょ}は{自分|じぶん}の{商品|しょうひん}の{後|うし}ろに{仕切|しき}り{棒|ぼう}を{置|お}きました。"
       }
      ],
      "tags": [
@@ -368,9 +457,17 @@
      "explanation": {
       "sv": "En varuavdelare är en lång och smal pinne av plast som man lägger på kassabandet efter sina varor. Då vet kassören var ens varor slutar och nästa kunds börjar.",
       "ja": "「varuavdelare」は、レジのベルトの{上|うえ}で{自分|じぶん}の{商品|しょうひん}の{後|うし}ろに{置|お}く、プラスチックの{細長|ほそなが}い{棒|ぼう}です。それでレジ{係|がかり}は、どこで{自分|じぶん}の{商品|しょうひん}が{終|お}わり、{次|つぎ}の{人|ひと}のものが{始|はじ}まるかわかります。"
-     }
+     },
+     "collocations": [
+      "lägga en varuavdelare",
+      "en varuavdelare efter varorna"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kortterminal",
@@ -407,7 +504,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blippa",
@@ -449,7 +550,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.godkänd",
@@ -483,9 +588,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man kan bli godkänd på ett prov, och ett kort kan bli godkänt i kassan. I båda fallen har någon eller något sagt ja.",
+      "ja": "テストに「godkänd（{合格|ごうかく}）」することもあれば、レジでカードが「godkänt（{承認|しょうにん}）」されることもあります。どちらも、{人|ひと}や{機械|きかい}が「はい」と{言|い}ったということです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.packa-ner",
@@ -531,7 +644,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bärkasse",
@@ -568,7 +685,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.papperspåse",
@@ -605,7 +726,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

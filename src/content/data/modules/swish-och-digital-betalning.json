@@ -1,11 +1,11 @@
 {
  "id": "m.swish-och-digital-betalning",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Swish och digital betalning",
  "titleJa": "スウィッシュとデジタル{決済|けっさい}",
- "descriptionSv": "Swish och digital betalning: Swish, mobilnummer, skicka pengar, swisha, överföring, BankID, legitimera sig, godkänna, betalapp, mobilbetalning, digital plånbok, QR-kod, avgiftsfri, lägga ut och betala tillbaka.",
- "descriptionJa": "スウィッシュとデジタル{決済|けっさい}：スウィッシュ、{携帯|けいたい}{番号|ばんごう}、{送金|そうきん}する、{送金|そうきん}、バンクID、{本人|ほんにん}{確認|かくにん}、{承認|しょうにん}する、{決済|けっさい}アプリ、モバイル{決済|けっさい}、デジタルウォレット、QRコード、{手数料|てすうりょう}{無料|むりょう}、{立|た}て{替|か}える、{返|かえ}す。",
+ "descriptionSv": "Lär dig betala och skicka pengar med mobilen i Sverige, till exempel med Swish och en digital plånbok, och hur du visar vem du är när du betalar.",
+ "descriptionJa": "スウィッシュやデジタルウォレットなど、スウェーデンでスマホを{使|つか}って{支払|しはら}いや{送金|そうきん}をする{方法|ほうほう}と、{支払|しはら}いのときに{本人確認|ほんにんかくにん}をする{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A05-T02",
  "tags": [
   "handel",
@@ -84,8 +84,8 @@
   "titleSv": "Swisha mig!",
   "paragraphs": [
    "Erik och tre kompisar ska köpa en present till en vän som fyller år. Erik köper presenten på nätet. Han lägger ut för alla fyra.",
-   "”Ni kan betala tillbaka med Swish”, skriver han. ”Mitt mobilnummer är 070-123 45 67.” Det är avgiftsfritt att swisha till vänner.",
-   "Hans kompis vill skicka pengar direkt. Han öppnar appen och skriver beloppet. Sedan måste han legitimera sig med BankID och godkänna betalningen. Överföringen går på en sekund.",
+   "”Ni kan betala tillbaka med Swish”, skriver han. ”Mitt mobilnummer är 070-174 06 12.” Hos hans bank är det avgiftsfritt att swisha till vänner.",
+   "Hans kompis vill skicka pengar direkt. Han öppnar appen och skriver beloppet. Sedan måste han legitimera sig med BankID och godkänna betalningen. Överföringen går direkt.",
    "Aiko köper en lampa på en loppis. Där finns en QR-kod på bordet. Hon scannar den och swishar 50 kronor.",
    "I mataffären betalar hon med mobilen. Hon har sitt bankkort i en digital plånbok. Mobilbetalning är vanligt i Sverige.",
    "Aikos mamma i Japan har också en betalapp. ”Men där kan jag inte swisha till dig”, skrattar hon."
@@ -156,7 +156,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Swish kostar inget för privatpersoner hos till exempel Swedbank (årsavgift 0 kronor), och pengarna kommer fram direkt.",
+    "source": "Swedbank, ”Swish” (prisinformation)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Mobilbetalning är vanligt: 91 procent hade använt Swish under de senaste 30 dagarna.",
+    "source": "Riksbanken, Betalningsrapport 2026",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Mobilnumret i texten är ett påhittat nummer ur den serie som PTS har reserverat för fiktion (070-174 06 05–070-174 06 99).",
+    "source": "Post- och telestyrelsen (PTS), nummerplan för mobiltelefoni",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +184,6 @@
    "Har du bankkortet i en digital plånbok?",
    "Brukar du lägga ut för vänner? Hur betalar de tillbaka?"
   ]
- }
+ },
+ "standard": 2
 }

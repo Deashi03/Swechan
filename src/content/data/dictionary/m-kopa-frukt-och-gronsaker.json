@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fruktpåse",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klase",
@@ -109,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.knippe",
@@ -146,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ask",
@@ -182,7 +198,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.ask.2",
@@ -204,9 +221,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.styckvis",
@@ -236,9 +258,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I butiken säljs en del frukt styckvis och annan efter vikt. Står det ”styckvis” betalar man för varje frukt, hur stor den än är.",
+      "ja": "{店|みせ}では、{果物|くだもの}によって{一個|いっこ}ずつ{売|う}るものと、{重|おも}さで{売|う}るものがあります。「styckvis」と{書|か}いてあれば、{大|おお}きさに{関係|かんけい}なく{一個|いっこ}ごとに{払|はら}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.känna-på",
@@ -267,6 +297,7 @@
        "ja": "{彼女|かのじょ}は{熟|じゅく}しているか{果物|くだもの}を{触|さわ}ってみます。"
       }
      ],
+     "labelSv": "med handen",
      "frame": {
       "subject": "Han",
       "complement": "frukten"
@@ -278,9 +309,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.känna-på.2",
+     "ja": "（{実際|じっさい}に）{体験|たいけん}してみる",
+     "defSv": "Göra något en gång för att få veta hur det känns.",
+     "defJa": "どんなものか{知|し}るために、{実際|じっさい}にやってみる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick känna på hur det är att jobba i en butik.",
+       "ja": "{彼女|かのじょ}は{店|みせ}で{働|はたら}くのがどんなものか{体験|たいけん}しました。"
+      }
+     ],
+     "labelSv": "pröva",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stött",
@@ -307,6 +362,7 @@
        "ja": "このりんごは{傷|いた}んでいます。"
       }
      ],
+     "labelSv": "om frukt",
      "tags": [
       "handel",
       "butik",
@@ -314,9 +370,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Ett stött äpple har fått ett slag, till exempel när det har ramlat. Det har en mjuk, brun fläck, men man kan ofta äta resten.",
+      "ja": "「stött」のりんごは、{落|お}ちたりして{打|う}たれたものです。{柔|やわ}らかくて{茶色|ちゃいろ}い{部分|ぶぶん}がありますが、ほかの{部分|ぶぶん}は{食|た}べられることが{多|おお}いです。"
      }
+    },
+    {
+     "id": "s.stött.2",
+     "ja": "{気|き}を{悪|わる}くした、むっとした",
+     "defSv": "Ledsen och lite arg, för att någon har sagt eller gjort något som inte var snällt.",
+     "defJa": "{誰|だれ}かに{嫌|いや}なことを{言|い}われたりされたりして、{悲|かな}しく、{少|すこ}し{怒|おこ}っている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han blev stött när ingen frågade honom.",
+       "ja": "{誰|だれ}にも{聞|き}かれなかったので、{彼|かれ}は{気|き}を{悪|わる}くしました。"
+      }
+     ],
+     "labelSv": "om känslor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mosig",
@@ -350,9 +434,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Mosig frukt har blivit för mjuk, till exempel en gammal banan. Man kan använda den i en kaka eller en smoothie.",
+      "ja": "「mosig」の{果物|くだもの}は、{古|ふる}いバナナのように{柔|やわ}らかくなりすぎたものです。ケーキやスムージーに{使|つか}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.närodlad",
@@ -386,9 +478,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Närodlad mat har inte rest långt, till exempel potatis från en gård i närheten. Många tycker att den är färskare och bättre för miljön.",
+      "ja": "「närodlad」の{食|た}べ{物|もの}は、{近|ちか}くの{農場|のうじょう}のじゃがいものように、{遠|とお}くから{運|はこ}ばれていません。より{新鮮|しんせん}で{環境|かんきょう}にいいと{考|かんが}える{人|ひと}が{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-säsong",
@@ -418,9 +518,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Varje frukt och grönsak har sin tid på året. När jordgubbarna är i säsong på sommaren är de billiga och goda.",
+      "ja": "{果物|くだもの}や{野菜|やさい}には、それぞれ{一年|いちねん}の{中|なか}で{合|あ}った{時期|じき}があります。{夏|なつ}、いちごが「i säsong」のときは{安|やす}くておいしいです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.torghandel",
@@ -446,6 +554,10 @@
       {
        "sv": "På lördagar finns det torghandel i stan.",
        "ja": "{土曜日|どようび}には{町|まち}に{青空市場|あおぞらいちば}が{出|で}ます。"
+      },
+      {
+       "sv": "Vi köpte jordgubbar på torghandeln.",
+       "ja": "{私|わたし}たちは{青空市場|あおぞらいちば}でいちごを{買|か}いました。"
       }
      ],
      "tags": [
@@ -459,9 +571,18 @@
      "explanation": {
       "sv": "Torghandel är när man säljer frukt, grönsaker, blommor och annat från små bord ute på en öppen plats i stan. I många svenska städer finns torghandel vissa dagar i veckan.",
       "ja": "「torghandel」は、{町|まち}の{広場|ひろば}の{屋台|やたい}で{果物|くだもの}・{野菜|やさい}・{花|はな}などを{売|う}ることです。スウェーデンの{多|おお}くの{町|まち}では、{週|しゅう}に{何日|なんにち}か{開|ひら}かれます。"
-     }
+     },
+     "collocations": [
+      "gå på torghandeln",
+      "torghandel på lördagar",
+      "köpa på torghandeln"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
