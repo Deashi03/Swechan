@@ -1,11 +1,11 @@
 {
  "id": "m.personuppgifter-och-integritet",
- "contentVersion": 3,
- "updatedAt": "2026-11-25",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Personuppgifter och integritet",
  "titleJa": "{個人情報|こじんじょうほう}とプライバシー",
- "descriptionSv": "Personuppgifter och integritet: personuppgift, personnummer, integritet, integritetskränkande, dataskyddsförordningen, behandla personuppgifter, personuppgiftsansvarig, samla in, ändamål, känsliga personuppgifter, register, registerutdrag, lagra, radera, rätten att bli bortglömd, kamerabevakning och Integritetsskyddsmyndigheten.",
- "descriptionJa": "{個人情報|こじんじょうほう}とプライバシー：{個人情報|こじんじょうほう}、{個人番号|こじんばんごう}、プライバシー、プライバシーを{侵害|しんがい}する、{一般|いっぱん}データ{保護規則|ほごきそく}、{個人情報|こじんじょうほう}を{取|と}り{扱|あつか}う、{管理責任|かんりせきにん}を{負|お}う、{集|あつ}める、{目的|もくてき}、{要配慮個人情報|ようはいりょこじんじょうほう}、{登録簿|とうろくぼ}、{登録情報|とうろくじょうほう}の{写|うつ}し、{保存|ほぞん}する、{削除|さくじょ}する、{忘|わす}れられる{権利|けんり}、{防犯|ぼうはん}カメラによる{監視|かんし}、プライバシー{保護庁|ほごちょう}。",
+ "descriptionSv": "Lär dig vilka regler som gäller när företag och myndigheter samlar in uppgifter om dig, och hur du kan se, ändra eller ta bort dem.",
+ "descriptionJa": "{会社|かいしゃ}や{役所|やくしょ}があなたの{情報|じょうほう}を{集|あつ}めるときのルールと、その{情報|じょうほう}を{見|み}たり、{変|か}えたり、{消|け}したりする{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R03-A02-T06",
  "tags": [
   "juridik",
@@ -162,13 +162,42 @@
    }
   ],
   "factSources": [
-   "Dataskyddsförordningen (EU) 2016/679 tillämpas sedan den 25 maj 2018; den definierar personuppgifter, behandling och personuppgiftsansvarig (artikel 4) och kräver bland annat att personuppgifter samlas in för särskilda, uttryckligt angivna och berättigade ändamål och inte lagras längre än nödvändigt (artikel 5).",
-   "Behandling av särskilda kategorier av personuppgifter, bland annat uppgifter om etniskt ursprung, politiska åsikter, religiös övertygelse, medlemskap i fackförening, hälsa och sexualliv eller sexuell läggning, är som huvudregel förbjuden (dataskyddsförordningen artikel 9).",
-   "Den registrerade har rätt att få bekräftelse på och en kostnadsfri kopia av de personuppgifter som behandlas (artikel 15), och den personuppgiftsansvarige ska som huvudregel svara inom en månad (artikel 12.3).",
-   "Den registrerade har rätt att få sina personuppgifter raderade utan onödigt dröjsmål i vissa fall, till exempel när de inte längre behövs (artikel 17, rätten till radering eller ”rätten att bli bortglömd”), men rätten gäller inte när behandlingen behövs för att uppfylla en rättslig förpliktelse (artikel 17.3).",
-   "Räkenskapsinformation, till exempel kvitton, ska bevaras i sju år enligt bokföringslagen (1999:1078, 7 kap. 2 §).",
-   "Integritetsskyddsmyndigheten (IMY), som hette Datainspektionen fram till 2021, är tillsynsmyndighet för dataskyddsförordningen och kamerabevakningslagen (2018:1200), och den som anser att hans eller hennes personuppgifter behandlas felaktigt kan klaga hos IMY (IMY, imy.se; dataskyddsförordningen artikel 77).",
-   "Personerna i berättelsen är påhittade."
+   {
+    "text": "Dataskyddsförordningen tillämpas sedan den 25 maj 2018. Den definierar personuppgifter, behandling och personuppgiftsansvarig (artikel 4) och kräver bland annat att personuppgifter samlas in för särskilda, uttryckligt angivna och berättigade ändamål och inte lagras längre än nödvändigt (artikel 5).",
+    "source": "Dataskyddsförordningen (EU) 2016/679",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Behandling av särskilda kategorier av personuppgifter, bland annat uppgifter om etniskt ursprung, politiska åsikter, religiös övertygelse, medlemskap i fackförening, hälsa och sexualliv eller sexuell läggning, är som huvudregel förbjuden (artikel 9).",
+    "source": "Dataskyddsförordningen (EU) 2016/679 artikel 9",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den registrerade har rätt till bekräftelse på och en kostnadsfri kopia av de personuppgifter som behandlas (artikel 15), och den personuppgiftsansvarige ska som huvudregel svara inom en månad (artikel 12.3).",
+    "source": "Dataskyddsförordningen (EU) 2016/679 artiklarna 12 och 15",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den registrerade har i vissa fall rätt att få sina personuppgifter raderade utan onödigt dröjsmål, till exempel när de inte längre behövs (artikel 17, ”rätten att bli bortglömd”), men inte när behandlingen behövs för att uppfylla en rättslig förpliktelse (artikel 17.3).",
+    "source": "Dataskyddsförordningen (EU) 2016/679 artikel 17",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Räkenskapsinformation, till exempel kvitton, ska bevaras i sju år (7 kap. 2 §).",
+    "source": "Bokföringslagen (1999:1078)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Integritetsskyddsmyndigheten (IMY), som hette Datainspektionen fram till 2021, är tillsynsmyndighet för dataskyddsförordningen och kamerabevakningslagen, och den som anser att hans eller hennes personuppgifter behandlas felaktigt kan klaga hos IMY.",
+    "source": "IMY, imy.se; kamerabevakningslagen (2018:1200); dataskyddsförordningen artikel 77",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +208,6 @@
    "Tycker du att kamerabevakning på allmänna platser är bra eller integritetskränkande?",
    "Hur skyddas personuppgifter i Japan jämfört med i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }
