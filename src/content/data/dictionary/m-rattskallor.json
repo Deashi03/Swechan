@@ -24,6 +24,10 @@
       {
        "sv": "Lagen är den viktigaste rättskällan i Sverige.",
        "ja": "スウェーデンでは{法律|ほうりつ}がもっとも{重要|じゅうよう}な{法源|ほうげん}です。"
+      },
+      {
+       "sv": "Domaren läste flera rättskällor innan hon bestämde sig.",
+       "ja": "{裁判官|さいばんかん}は、{判断|はんだん}する{前|まえ}にいくつもの{法源|ほうげん}を{読|よ}みました。"
       }
      ],
      "register": "technical",
@@ -39,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förarbete",
@@ -65,8 +73,13 @@
       {
        "sv": "I förarbetena står det varför lagen behövs.",
        "ja": "{立法資料|りっぽうしりょう}には、なぜその{法律|ほうりつ}が{必要|ひつよう}なのかが{書|か}かれています。"
+      },
+      {
+       "sv": "Domaren läste propositionen, som hör till lagens förarbeten.",
+       "ja": "{裁判官|さいばんかん}は、{法律|ほうりつ}の{立法資料|りっぽうしりょう}のひとつである{政府提出法案|せいふていしゅつほうあん}を{読|よ}みました。"
       }
      ],
+     "labelSv": "till en lag",
      "collocations": [
       "lagens förarbeten",
       "enligt förarbetena"
@@ -82,9 +95,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.förarbete.2",
+     "ja": "{下準備|したじゅんび}、{準備作業|じゅんびさぎょう}",
+     "defSv": "Det arbete som man gör innan man börjar med den riktiga uppgiften.",
+     "defJa": "{本当|ほんとう}の{仕事|しごと}を{始|はじ}める{前|まえ}にする{作業|さぎょう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förarbetet tog längre tid än själva målningen.",
+       "ja": "{下準備|したじゅんび}のほうが、ペンキを{塗|ぬ}ることよりも{時間|じかん}がかかりました。"
+      },
+      {
+       "sv": "Om du gör ett bra förarbete, går resten snabbt.",
+       "ja": "{下準備|したじゅんび}をきちんとすれば、あとは{早|はや}く{進|すす}みます。"
+      }
+     ],
+     "labelSv": "förberedelse",
+     "collocations": [
+      "ett noggrant förarbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättsfall",
@@ -110,7 +154,16 @@
       {
        "sv": "Läraren berättade om ett intressant rättsfall.",
        "ja": "{先生|せんせい}は{興味深|きょうみぶか}い{裁判事件|さいばんじけん}について{話|はな}しました。"
+      },
+      {
+       "sv": "I boken finns flera rättsfall från Högsta domstolen.",
+       "ja": "その{本|ほん}には{最高裁判所|さいこうさいばんしょ}の{判例|はんれい}がいくつか{載|の}っています。"
       }
+     ],
+     "collocations": [
+      "ett känt rättsfall",
+      "studera rättsfall",
+      "i ett rättsfall"
      ],
      "explanation": {
       "sv": "Ett rättsfall är en konkret fråga som en domstol har tagit ställning till: vad som hände, vad parterna ville och vad domstolen kom fram till. Den som studerar lagar läser många rättsfall för att se hur lagen används i verkligheten.",
@@ -124,7 +177,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättspraxis",
@@ -150,6 +207,10 @@
       {
        "sv": "Rättspraxis visar hur lagen används i verkligheten.",
        "ja": "{判例|はんれい}を{見|み}ると、{法律|ほうりつ}が{実際|じっさい}にどう{使|つか}われているかがわかります。"
+      },
+      {
+       "sv": "Enligt rättspraxis får den som har köpt en vara med fel oftast pengarna tillbaka.",
+       "ja": "{判例|はんれい}によると、{欠陥|けっかん}のある{商品|しょうひん}を{買|か}った{人|ひと}はたいていお{金|かね}を{取|と}り{戻|もど}せます。"
       }
      ],
      "register": "technical",
@@ -165,7 +226,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prejudikat",
@@ -191,6 +256,10 @@
       {
        "sv": "Beslutet blev ett prejudikat för liknande fall.",
        "ja": "その{判断|はんだん}は、{似|に}た{事件|じけん}の{先例|せんれい}になりました。"
+      },
+      {
+       "sv": "Högsta domstolen tog upp målet för att skapa ett prejudikat.",
+       "ja": "{最高裁判所|さいこうさいばんしょ}は{先例|せんれい}をつくるためにその{事件|じけん}を{取|と}り{上|あ}げました。"
       }
      ],
      "register": "technical",
@@ -206,7 +275,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vägledande",
@@ -232,6 +305,10 @@
       {
        "sv": "De högsta domstolarnas beslut är vägledande för andra domstolar.",
        "ja": "{最高|さいこう}の{裁判所|さいばんしょ}の{判断|はんだん}は、ほかの{裁判所|さいばんしょ}の{指針|ししん}になります。"
+      },
+      {
+       "sv": "Rapporten fick en vägledande roll för hela arbetet.",
+       "ja": "その{報告書|ほうこくしょ}は、{仕事|しごと}{全体|ぜんたい}の{指針|ししん}となる{役割|やくわり}を{果|は}たしました。"
       }
      ],
      "register": "formal",
@@ -247,7 +324,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lagkommentar",
@@ -273,6 +354,10 @@
       {
        "sv": "Hon läste i lagkommentaren för att förstå lagen bättre.",
        "ja": "{彼女|かのじょ}は{法律|ほうりつ}をよりよく{理解|りかい}するために、{逐条解説|ちくじょうかいせつ}を{読|よ}みました。"
+      },
+      {
+       "sv": "Det finns flera lagkommentarer till samma lag.",
+       "ja": "{同|おな}じ{法律|ほうりつ}に、いくつもの{逐条解説書|ちくじょうかいせつしょ}があります。"
       }
      ],
      "register": "technical",
@@ -288,7 +373,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.doktrin",
@@ -314,8 +403,13 @@
       {
        "sv": "I doktrinen finns olika åsikter om frågan.",
        "ja": "この{問題|もんだい}については、{学説|がくせつ}の{中|なか}にいろいろな{意見|いけん}があります。"
+      },
+      {
+       "sv": "När lagen var otydlig, läste domstolen vad forskarna skrev i doktrinen.",
+       "ja": "{法律|ほうりつ}がはっきりしなかったので、{裁判所|さいばんしょ}は{学説|がくせつ}で{研究者|けんきゅうしゃ}が{書|か}いたことを{読|よ}みました。"
       }
      ],
+     "labelSv": "i juridik",
      "register": "technical",
      "explanation": {
       "sv": "I juridiska sammanhang betyder doktrin böcker och artiklar av forskare som studerar lagar. Doktrinen är en rättskälla, men den väger lättare än lagar och prejudikat. I andra sammanhang kan doktrin också betyda en grundläggande idé eller plan, till exempel en militär doktrin.",
@@ -328,8 +422,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.doktrin.2",
+     "ja": "{主義|しゅぎ}、{教義|きょうぎ}、ドクトリン",
+     "defSv": "En lära eller en grundtanke som en grupp, till exempel ett land eller ett parti, följer.",
+     "defJa": "{国|くに}や{政党|せいとう}などのグループが{従|したが}う{考|かんが}え{方|かた}や{教|おし}え。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Landet har en militär doktrin som säger när armén får användas.",
+       "ja": "その{国|くに}には、いつ{軍|ぐん}を{使|つか}ってよいかを{定|さだ}めた{軍事|ぐんじ}ドクトリンがあります。"
+      }
+     ],
+     "labelSv": "lära",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sedvänja",
@@ -355,6 +471,10 @@
       {
        "sv": "Enligt gammal sedvänja får alla gå i skogen och plocka bär.",
        "ja": "{古|ふる}くからの{慣習|かんしゅう}により、だれでも{森|もり}に{入|はい}ってベリーを{摘|つ}むことができます。"
+      },
+      {
+       "sv": "Det är en gammal sedvänja att dansa runt midsommarstången.",
+       "ja": "{夏至柱|げしばしら}のまわりで{踊|おど}るのは{古|ふる}いならわしです。"
       }
      ],
      "register": "formal",
@@ -370,7 +490,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sedvanerätt",
@@ -396,6 +520,10 @@
       {
        "sv": "Rätten att gå i naturen bygger på sedvanerätt.",
        "ja": "{自然|しぜん}の{中|なか}を{歩|ある}く{権利|けんり}は、{慣習法|かんしゅうほう}に{基|もと}づいています。"
+      },
+      {
+       "sv": "Vissa regler om handel har vuxit fram som sedvanerätt.",
+       "ja": "{商売|しょうばい}についての{決|き}まりの{中|なか}には、{慣習法|かんしゅうほう}として{生|う}まれたものもあります。"
       }
      ],
      "register": "technical",
@@ -411,7 +539,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättsprincip",
@@ -437,6 +569,10 @@
       {
        "sv": "Att ingen ska straffas två gånger för samma sak är en viktig rättsprincip.",
        "ja": "{同|おな}じことで{二度|にど}{罰|ばっ}せられないというのは、{大切|たいせつ}な{法原則|ほうげんそく}です。"
+      },
+      {
+       "sv": "Domstolen byggde sitt beslut på en gammal rättsprincip.",
+       "ja": "{裁判所|さいばんしょ}は{古|ふる}くからの{法原則|ほうげんそく}にもとづいて{判断|はんだん}しました。"
       }
      ],
      "register": "formal",
@@ -452,7 +588,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.EU-rätt",
@@ -478,6 +618,10 @@
       {
        "sv": "EU-rätten gäller i alla medlemsländer.",
        "ja": "EU{法|ほう}はすべての{加盟国|かめいこく}で{適用|てきよう}されます。"
+      },
+      {
+       "sv": "Om svensk lag säger något annat än EU-rätten, går EU-rätten före.",
+       "ja": "スウェーデンの{法律|ほうりつ}とEU{法|ほう}の{内容|ないよう}が{違|ちが}う{場合|ばあい}は、EU{法|ほう}が{優先|ゆうせん}します。"
       }
      ],
      "register": "technical",
@@ -493,7 +637,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rangordning",
@@ -519,6 +667,10 @@
       {
        "sv": "Det finns en rangordning mellan rättskällorna.",
        "ja": "{法源|ほうげん}の{間|あいだ}には{順位|じゅんい}があります。"
+      },
+      {
+       "sv": "Vi gjorde en rangordning av vad som var viktigast att göra.",
+       "ja": "わたしたちは、するべきことを{大切|たいせつ}な{順|じゅん}に{並|なら}べました。"
       }
      ],
      "labelSv": "det viktigaste först",
@@ -561,7 +713,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

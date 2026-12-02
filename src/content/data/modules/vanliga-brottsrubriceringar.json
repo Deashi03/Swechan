@@ -1,11 +1,11 @@
 {
  "id": "m.vanliga-brottsrubriceringar",
- "contentVersion": 3,
- "updatedAt": "2026-11-22",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Vanliga brottsrubriceringar",
  "titleJa": "よくある{罪名|ざいめい}",
- "descriptionSv": "Vanliga brottsrubriceringar: brottsrubricering, stöld, stjäla, snatteri, inbrott, rån, bedrägeri, misshandel, grov, olaga hot, ofredande, skadegörelse, klotter, rattfylleri, mord och dråp.",
- "descriptionJa": "よくある{罪名|ざいめい}：{罪名|ざいめい}、{窃盗|せっとう}、{盗|ぬす}む、{万引|まんび}き、{侵入盗|しんにゅうとう}、{強盗|ごうとう}、{詐欺|さぎ}、{暴行|ぼうこう}、{重大|じゅうだい}な、{脅迫|きょうはく}、{迷惑行為|めいわくこうい}、{器物損壊|きぶつそんかい}、{落書|らくが}き、{飲酒運転|いんしゅうんてん}、{殺人|さつじん}、{故殺|こさつ}。",
+ "descriptionSv": "Du lär dig namnen på de vanligaste brotten i Sverige, så att du förstår nyheter och polisens rapporter, och hur lagen skiljer mellan till exempel stöld och rån eller mord och dråp.",
+ "descriptionJa": "スウェーデンでよくある{犯罪|はんざい}の{名前|なまえ}を{学|まな}び、ニュースや{警察|けいさつ}の{発表|はっぴょう}がわかるようになります。また、{窃盗|せっとう}と{強盗|ごうとう}、{殺人|さつじん}と{故殺|こさつ}など、{法律|ほうりつ}がどう{区別|くべつ}しているかも{学|まな}びます。",
  "categoryId": "R03-A02-T02",
  "tags": [
   "juridik",
@@ -158,12 +158,42 @@
    }
   ],
   "factSources": [
-   "Stöld, ringa stöld (före 2017 kallad snatteri), grov stöld, inbrottsstöld och rån regleras i brottsbalken 8 kap. 1, 2, 4, 4 a och 5 §§; stöld efter intrång i bostad är sedan 2021 ett eget brott, inbrottsstöld.",
-   "Bedrägeri regleras i brottsbalken 9 kap. 1 §, misshandel i 3 kap. 5–6 §§, olaga hot i 4 kap. 5 § och ofredande i 4 kap. 7 §.",
-   "Skadegörelse regleras i brottsbalken 12 kap. 1 §; ringa skadegörelse kallas åverkan (12 kap. 2 §). Klotter bedöms normalt som skadegörelse.",
-   "Rattfylleri föreligger vid minst 0,2 promille alkohol i blodet och grovt rattfylleri vid minst 1,0 promille (lagen 1951:649 om straff för vissa trafikbrott, 4 och 4 a §§).",
-   "Mord regleras i brottsbalken 3 kap. 1 § och dråp, när brottet är att anse som mindre grovt, i 3 kap. 2 §; vållande till annans död i 3 kap. 7 §.",
-   "Telefonbedrägerier där gärningspersonen utger sig för att ringa från banken är vanliga enligt polisen (polisen.se)."
+   {
+    "text": "Stöld, ringa stöld (före 2017 kallad snatteri), grov stöld, inbrottsstöld och rån regleras i brottsbalken 8 kap.; stöld efter intrång i bostad är sedan den 1 mars 2021 ett eget brott, inbrottsstöld.",
+    "source": "Brottsbalken 8 kap. 1, 2, 4, 4 a och 5 §§; SFS 2021:35",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Bedrägeri, misshandel, olaga hot och ofredande är egna brott i brottsbalken.",
+    "source": "Brottsbalken 9 kap. 1 §, 3 kap. 5–6 §§, 4 kap. 5 § och 4 kap. 7 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Skadegörelse och ringa skadegörelse (före 2017 kallad åverkan) är brott, och klotter bedöms normalt som skadegörelse.",
+    "source": "Brottsbalken 12 kap. 1–2 §§; prop. 2016/17:131",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rattfylleri gäller vid minst 0,2 promille alkohol i blodet och grovt rattfylleri vid minst 1,0 promille.",
+    "source": "Lagen (1951:649) om straff för vissa trafikbrott, 4 och 4 a §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Mord regleras i brottsbalken 3 kap. 1 § och dråp, när brottet är att anse som mindre grovt, i 3 kap. 2 §; vållande till annans död i 3 kap. 7 §.",
+    "source": "Brottsbalken 3 kap. 1, 2 och 7 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Telefonbedrägerier där gärningspersonen säger sig ringa från banken är vanliga enligt polisen.",
+    "source": "Polisen (polisen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +204,6 @@
    "Hur kan man skydda sig mot bedrägerier på telefon?",
    "Vad är skillnaden mellan stöld och rån?"
   ]
- }
+ },
+ "standard": 2
 }

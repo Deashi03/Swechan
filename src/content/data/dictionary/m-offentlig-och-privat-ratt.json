@@ -24,6 +24,10 @@
       {
        "sv": "Regler om skatt hör till den offentliga rätten.",
        "ja": "{税金|ぜいきん}についての{規則|きそく}は{公法|こうほう}に{属|ぞく}します。"
+      },
+      {
+       "sv": "Den offentliga rätten bestämmer vad en kommun får och inte får göra.",
+       "ja": "{公法|こうほう}は、{市町村|しちょうそん}が{何|なに}をしてよく、{何|なに}をしてはいけないかを{決|き}めています。"
       }
      ],
      "register": "technical",
@@ -39,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.privaträtt",
@@ -65,9 +73,17 @@
       {
        "sv": "Regler om köp och arv hör till privaträtten.",
        "ja": "{売買|ばいばい}や{相続|そうぞく}についての{規則|きそく}は{私法|しほう}に{属|ぞく}します。"
+      },
+      {
+       "sv": "Inom privaträtten är huvudregeln att man själv får bestämma vad man skriver i ett avtal.",
+       "ja": "{私法|しほう}では、{契約|けいやく}に{何|なに}を{書|か}くかは{自分|じぶん}で{決|き}めてよいのが{原則|げんそく}です。"
       }
      ],
      "register": "technical",
+     "usageNote": {
+      "sv": "Privaträtt och civilrätt betyder nästan samma sak. Civilrätt är vanligare i vardagligt tal, och privaträtt används mest när man jämför med offentlig rätt.",
+      "ja": "「privaträtt」と「civilrätt」はほとんど{同|おな}じ{意味|いみ}です。ふだんは「civilrätt」のほうがよく{使|つか}われ、「privaträtt」はおもに{公法|こうほう}と{比|くら}べるときに{使|つか}います。"
+     },
      "explanation": {
       "sv": "Privaträtt är den del av juridiken som gäller mellan privatpersoner och företag. Den handlar till exempel om avtal, köp, hyra, familj och arv. Man kan också säga privat rätt. Här bestämmer inte staten över parterna, utan de är lika mycket värda.",
       "ja": "「privaträtt（{私法|しほう}）」は、{個人|こじん}や{会社|かいしゃ}の{間|あいだ}で{適用|てきよう}される{法|ほう}の{分野|ぶんや}です。{契約|けいやく}、{売買|ばいばい}、{賃貸|ちんたい}、{家族|かぞく}、{相続|そうぞく}などを{扱|あつか}います。「privat rätt」とも{言|い}います。ここでは{国|くに}が{当事者|とうじしゃ}について{決|き}めるのではなく、{当事者|とうじしゃ}は{対等|たいとう}です。"
@@ -80,7 +96,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.civilrätt",
@@ -106,6 +126,10 @@
       {
        "sv": "Hon är expert på civilrätt.",
        "ja": "{彼女|かのじょ}は{民事法|みんじほう}の{専門家|せんもんか}です。"
+      },
+      {
+       "sv": "Tvister om hyra och arv hör till civilrätten.",
+       "ja": "{家賃|やちん}や{相続|そうぞく}をめぐる{争|あらそ}いは{民事法|みんじほう}の{分野|ぶんや}に{入|はい}ります。"
       }
      ],
      "register": "technical",
@@ -121,7 +145,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättsområde",
@@ -147,6 +175,10 @@
       {
        "sv": "Regler om familjen är ett eget rättsområde.",
        "ja": "{家族|かぞく}についての{規則|きそく}は、{独立|どくりつ}した{法分野|ほうぶんや}です。"
+      },
+      {
+       "sv": "Miljörätten är ett ganska nytt rättsområde.",
+       "ja": "{環境法|かんきょうほう}は、{比較的|ひかくてき}{新|あたら}しい{法分野|ほうぶんや}です。"
       }
      ],
      "register": "formal",
@@ -162,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.det-allmänna",
@@ -183,6 +219,10 @@
       {
        "sv": "Det allmänna ska behandla alla lika.",
        "ja": "{公|おおやけ}の{機関|きかん}は、すべての{人|ひと}を{平等|びょうどう}に{扱|あつか}わなければなりません。"
+      },
+      {
+       "sv": "Skolan och vården betalas till stor del av det allmänna.",
+       "ja": "{学校|がっこう}や{医療|いりょう}の{費用|ひよう}は、{多|おお}くを{国|くに}や{自治体|じちたい}が{払|はら}っています。"
       }
      ],
      "register": "formal",
@@ -198,7 +238,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enskild",
@@ -228,7 +272,17 @@
       {
        "sv": "Myndigheten ska hjälpa den enskilde.",
        "ja": "{役所|やくしょ}は{個人|こじん}を{助|たす}けなければなりません。"
+      },
+      {
+       "sv": "Läraren måste tänka på varje enskild elev.",
+       "ja": "{先生|せんせい}は、{生徒|せいと}{一人|ひとり}ひとりのことを{考|かんが}えなければなりません。"
       }
+     ],
+     "labelSv": "en enda, privat",
+     "collocations": [
+      "den enskilde",
+      "varje enskild elev",
+      "en enskild firma"
      ],
      "explanation": {
       "sv": "Enskild betyder ofta en enda, till exempel varje enskild elev. I lagar betyder den enskilde en människa eller ett företag, i motsats till det allmänna. Det finns också uttryck som en enskild väg, alltså en väg som inte ägs av staten eller kommunen.",
@@ -241,8 +295,38 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.enskild.2",
+     "ja": "{二人|ふたり}だけの、{内密|ないみつ}の",
+     "defSv": "Om ett samtal eller ett möte: med bara två personer, utan att andra hör.",
+     "defJa": "{話|はなし}や{会|あ}うことについて：ほかの{人|ひと}に{聞|き}かれず、{二人|ふたり}だけで。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kan jag få prata enskilt med dig en stund?",
+       "ja": "{少|すこ}し{二人|ふたり}だけで{話|はな}してもいいですか。"
+      },
+      {
+       "sv": "Chefen hade ett enskilt samtal med var och en på kontoret.",
+       "ja": "{上司|じょうし}は{事務所|じむしょ}の{一人|ひとり}ひとりと{個別|こべつ}に{話|はな}しました。"
+      }
+     ],
+     "labelSv": "utan andra",
+     "collocations": [
+      "prata enskilt",
+      "ett enskilt samtal"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.privatperson",
@@ -268,7 +352,15 @@
       {
        "sv": "Han köpte cykeln av en privatperson, inte i en butik.",
        "ja": "{彼|かれ}は{自転車|じてんしゃ}を{店|みせ}ではなく、{個人|こじん}から{買|か}いました。"
+      },
+      {
+       "sv": "Som privatperson behöver du inte betala moms när du säljer dina gamla möbler.",
+       "ja": "{個人|こじん}として{古|ふる}い{家具|かぐ}を{売|う}るときは、{消費税|しょうひぜい}を{払|はら}う{必要|ひつよう}はありません。"
       }
+     ],
+     "collocations": [
+      "som privatperson",
+      "sälja till en privatperson"
      ],
      "explanation": {
       "sv": "En privatperson är en vanlig människa som inte gör något för ett företag eller en myndighet. Skillnaden är viktig, eftersom lagen ibland ger olika regler. När man köper något av en privatperson gäller till exempel inte samma regler som när man köper i en butik.",
@@ -282,7 +374,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överordnad",
@@ -307,8 +403,13 @@
       {
        "sv": "Grundlagen är överordnad vanliga lagar.",
        "ja": "{憲法|けんぽう}はふつうの{法律|ほうりつ}より{上位|じょうい}にあります。"
+      },
+      {
+       "sv": "EU-rätten är i vissa frågor överordnad svensk lag.",
+       "ja": "EU{法|ほう}は、ある{問題|もんだい}ではスウェーデンの{法律|ほうりつ}より{上位|じょうい}にあります。"
       }
      ],
+     "labelSv": "högre",
      "register": "formal",
      "explanation": {
       "sv": "Den som är överordnad står högre i en ordning. På en arbetsplats är chefen överordnad dem som arbetar under hen. Inom juridiken säger man att grundlagen är överordnad vanliga lagar, och att staten är överordnad den enskilde i den offentliga rätten.",
@@ -321,8 +422,38 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.överordnad.2",
+     "ja": "{上司|じょうし}、{目上|めうえ}の{人|ひと}",
+     "defSv": "En person som har en högre plats på jobbet och kan bestämma över en.",
+     "defJa": "{職場|しょくば}で{自分|じぶん}より{上|うえ}の{立場|たちば}にあり、{自分|じぶん}のことを{決|き}められる{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Du måste fråga din överordnade om du får ledigt.",
+       "ja": "{休|やす}みが{取|と}れるかどうかは、{上司|じょうし}に{聞|き}かなければなりません。"
+      },
+      {
+       "sv": "Hon rapporterade felet till sin närmaste överordnade.",
+       "ja": "{彼女|かのじょ}はその{間違|まちが}いを{直属|ちょくぞく}の{上司|じょうし}に{報告|ほうこく}しました。"
+      }
+     ],
+     "labelSv": "chef",
+     "collocations": [
+      "min överordnade",
+      "närmaste överordnad"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jämbördig",
@@ -347,6 +478,10 @@
       {
        "sv": "I ett avtal är parterna oftast jämbördiga.",
        "ja": "{契約|けいやく}では、たいてい{当事者|とうじしゃ}どうしは{対等|たいとう}です。"
+      },
+      {
+       "sv": "Lagen ska skydda den svagare parten när parterna inte är jämbördiga.",
+       "ja": "{当事者|とうじしゃ}が{対等|たいとう}でないとき、{法律|ほうりつ}は{弱|よわ}い{立場|たちば}の{側|がわ}を{守|まも}るべきです。"
       }
      ],
      "register": "formal",
@@ -362,7 +497,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättsförhållande",
@@ -388,6 +527,10 @@
       {
        "sv": "Mellan en köpare och en säljare uppstår ett rättsförhållande.",
        "ja": "{買|か}い{手|て}と{売|う}り{手|て}の{間|あいだ}には{法律関係|ほうりつかんけい}が{生|しょう}じます。"
+      },
+      {
+       "sv": "Det finns ett rättsförhållande mellan den som hyr en lägenhet och den som hyr ut den.",
+       "ja": "{部屋|へや}を{借|か}りる{人|ひと}と{貸|か}す{人|ひと}の{間|あいだ}には{法律関係|ほうりつかんけい}があります。"
       }
      ],
      "register": "technical",
@@ -403,7 +546,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.statsrätt",
@@ -429,6 +576,10 @@
       {
        "sv": "Frågor om val och om riksdagen hör till statsrätten.",
        "ja": "{選挙|せんきょ}や{国会|こっかい}についての{問題|もんだい}は{国法|こくほう}に{属|ぞく}します。"
+      },
+      {
+       "sv": "Hon forskar i statsrätt och skriver ofta om grundlagarna.",
+       "ja": "{彼女|かのじょ}は{国法|こくほう}を{研究|けんきゅう}していて、よく{憲法|けんぽう}について{書|か}いています。"
       }
      ],
      "register": "technical",
@@ -444,7 +595,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.straffrätt",
@@ -470,6 +625,10 @@
       {
        "sv": "Frågor om brott hör till straffrätten.",
        "ja": "{犯罪|はんざい}についての{問題|もんだい}は{刑法|けいほう}の{分野|ぶんや}に{属|ぞく}します。"
+      },
+      {
+       "sv": "Inom straffrätten gäller att ingen ska straffas utan stöd i lag.",
+       "ja": "{刑法|けいほう}では、{法律|ほうりつ}の{根拠|こんきょ}なしにだれも{罰|ばっ}せられないことになっています。"
       }
      ],
      "register": "technical",
@@ -485,7 +644,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.processrätt",
@@ -511,6 +674,10 @@
       {
        "sv": "Processrätten säger i vilken ordning parterna får tala.",
        "ja": "{訴訟法|そしょうほう}は、{当事者|とうじしゃ}がどんな{順番|じゅんばん}で{話|はな}すかを{定|さだ}めています。"
+      },
+      {
+       "sv": "Enligt processrätten får båda parter säga vad de tycker i domstolen.",
+       "ja": "{訴訟法|そしょうほう}によれば、{双方|そうほう}の{当事者|とうじしゃ}は{裁判所|さいばんしょ}で{意見|いけん}を{言|い}うことができます。"
       }
      ],
      "register": "technical",
@@ -526,7 +693,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.folkrätt",
@@ -552,6 +723,10 @@
       {
        "sv": "Ett land som skriver under ett fördrag måste följa det enligt folkrätten.",
        "ja": "{条約|じょうやく}に{署名|しょめい}した{国|くに}は、{国際法|こくさいほう}によりそれを{守|まも}らなければなりません。"
+      },
+      {
+       "sv": "Angreppet var ett brott mot folkrätten.",
+       "ja": "その{攻撃|こうげき}は{国際法|こくさいほう}{違反|いはん}でした。"
       }
      ],
      "register": "technical",
@@ -567,7 +742,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
