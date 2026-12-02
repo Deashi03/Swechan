@@ -1,11 +1,11 @@
 {
  "id": "m.matrisoperationer",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-02",
  "titleSv": "Matrisoperationer",
  "titleJa": "{行列|ぎょうれつ}の{演算|えんざん}",
- "descriptionSv": "Matrisoperationer: räknesätt, räkna ut, miniräknare, subtrahera, elementvis, multiplikation, faktor, produkt, matrismultiplikation, skalärprodukt, i tur och ordning, byta plats, kommutativ, transponera, invers och i kvadrat.",
- "descriptionJa": "{行列|ぎょうれつ}の{演算|えんざん}：{計算|けいさん}の{種類|しゅるい}、{計算|けいさん}する、{電卓|でんたく}、{引|ひ}く、{成分|せいぶん}ごとに、{掛|か}け{算|ざん}、{因数|いんすう}、{積|せき}、{行列|ぎょうれつ}の{積|せき}、{内積|ないせき}、{順番|じゅんばん}に、{場所|ばしょ}を{入|い}れ{替|か}える、{可換|かかん}な、{転置|てんち}する、{逆行列|ぎゃくぎょうれつ}、2{乗|じょう}。",
+ "descriptionSv": "Lär dig räkna med matriser: addera och subtrahera elementvis, multiplicera rad gånger kolumn, transponera och förstå varför ordningen spelar roll vid matrismultiplikation.",
+ "descriptionJa": "{行列|ぎょうれつ}の{計算|けいさん}を{学|まな}びます。{成分|せいぶん}ごとの{足|た}し{算|ざん}と{引|ひ}き{算|ざん}、{行|ぎょう}と{列|れつ}を{掛|か}ける{行列|ぎょうれつ}の{積|せき}、{転置|てんち}を{練習|れんしゅう}し、{行列|ぎょうれつ}の{掛|か}け{算|ざん}で{順番|じゅんばん}が{大切|たいせつ}な{理由|りゆう}を{理解|りかい}します。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen med påhittade priser. Räkneexemplen är kontrollerade: 2 · 30 + 3 · 25 + 1 · 60 = 195 och (2, 3) · (4, 1) = 11."
+   {
+    "text": "Räkneexemplen stämmer: 2 · 30 + 3 · 25 + 1 · 60 = 195 och (2, 3) · (4, 1) = 11.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Matrismultiplikation är i allmänhet inte kommutativ: AB och BA är oftast olika.",
+    "source": "Nationalencyklopedin, uppslaget ”matris”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Räknar du hellre i huvudet, på papper eller med miniräknare?",
    "Varför tror du att datorer är bra på att räkna med matriser?"
   ]
- }
+ },
+ "standard": 2
 }

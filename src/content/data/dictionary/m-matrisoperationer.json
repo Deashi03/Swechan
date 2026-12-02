@@ -26,7 +26,15 @@
       {
        "sv": "Om man subtraherar 3 från 10 får man 7.",
        "ja": "10から3を{引|ひ}くと7になります。"
+      },
+      {
+       "sv": "Vi subtraherade utgifterna från inkomsterna.",
+       "ja": "{私|わたし}たちは{収入|しゅうにゅう}から{支出|ししゅつ}を{引|ひ}きました。"
       }
+     ],
+     "collocations": [
+      "subtrahera 3 från 10",
+      "subtrahera två matriser"
      ],
      "explanation": {
       "sv": "Subtrahera är ett formellt ord för att räkna minus eller dra ifrån. När man subtraherar två matriser av samma storlek drar man varje element i den andra matrisen från elementet på samma plats i den första. I vardagen säger man oftare dra ifrån eller ta bort.",
@@ -44,7 +52,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elementvis",
@@ -65,7 +77,15 @@
       {
        "sv": "Två matriser av samma storlek adderas elementvis.",
        "ja": "{同|おな}じ{大|おお}きさの{二|ふた}つの{行列|ぎょうれつ}は、{成分|せいぶん}ごとに{足|た}されます。"
+      },
+      {
+       "sv": "Om man subtraherar elementvis blir svaret en matris av samma storlek.",
+       "ja": "{成分|せいぶん}ごとに{引|ひ}くと、{答|こた}えは{同|おな}じ{大|おお}きさの{行列|ぎょうれつ}になります。"
       }
+     ],
+     "collocations": [
+      "räkna elementvis",
+      "addera elementvis"
      ],
      "explanation": {
       "sv": "Elementvis betyder att man räknar med ett element i taget: elementet på rad 1 och kolumn 1 i den ena matrisen med elementet på samma plats i den andra, och så vidare. Addition och subtraktion av matriser görs alltid elementvis. Därför måste matriserna vara lika stora.",
@@ -79,7 +99,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.matrismultiplikation",
@@ -105,7 +129,15 @@
       {
        "sv": "Vid matrismultiplikation räknar man varje rad i den första matrisen gånger varje kolumn i den andra.",
        "ja": "{行列|ぎょうれつ}の{掛|か}け{算|ざん}では、{一|ひと}つ{目|め}の{行列|ぎょうれつ}の{各行|かくぎょう}に、{二|ふた}つ{目|め}の{行列|ぎょうれつ}の{各列|かくれつ}を{掛|か}けます。"
+      },
+      {
+       "sv": "Datorer gör miljontals matrismultiplikationer varje sekund.",
+       "ja": "コンピューターは{毎秒|まいびょう}{何百万回|なんびゃくまんかい}も{行列|ぎょうれつ}の{掛|か}け{算|ざん}をします。"
       }
+     ],
+     "collocations": [
+      "rad gånger kolumn",
+      "matrismultiplikation är inte kommutativ"
      ],
      "explanation": {
       "sv": "Matrismultiplikation görs inte elementvis. I stället tar man en rad i den första matrisen och en kolumn i den andra, räknar talen gånger varandra parvis och adderar. Svaret blir ett enda element i den nya matrisen. Därför måste den första matrisen ha lika många kolumner som den andra har rader.",
@@ -119,7 +151,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skalärprodukt",
@@ -145,7 +181,15 @@
       {
        "sv": "Skalärprodukten av (2, 3) och (4, 1) är 2 · 4 + 3 · 1 = 11.",
        "ja": "(2, 3)と(4, 1)の{内積|ないせき}は、2·4 + 3·1 = 11です。"
+      },
+      {
+       "sv": "Om skalärprodukten är noll är vektorerna vinkelräta.",
+       "ja": "{内積|ないせき}が0なら、ベクトルは{垂直|すいちょく}です。"
       }
+     ],
+     "collocations": [
+      "skalärprodukten av två vektorer",
+      "räkna ut skalärprodukten"
      ],
      "explanation": {
       "sv": "Skalärprodukten av två vektorer är ett vanligt tal, alltså en skalär. Man räknar komponenterna gånger varandra parvis och adderar. Ett vardagligt exempel är ett kvitto: antalet varor gånger priset för varje vara, och sedan summan. Om skalärprodukten är noll är vektorerna vinkelräta mot varandra.",
@@ -159,7 +203,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byta-plats",
@@ -199,7 +247,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kommutativ",
@@ -224,7 +276,15 @@
       {
        "sv": "Vanlig multiplikation är kommutativ: 3 · 5 = 5 · 3.",
        "ja": "{普通|ふつう}の{掛|か}け{算|ざん}は{可換|かかん}です。3·5 = 5·3。"
+      },
+      {
+       "sv": "Subtraktion är inte kommutativ, eftersom 5 − 3 inte är lika med 3 − 5.",
+       "ja": "5 − 3と3 − 5は{等|ひと}しくないので、{引|ひ}き{算|ざん}は{可換|かかん}ではありません。"
       }
+     ],
+     "collocations": [
+      "ett kommutativt räknesätt",
+      "addition är kommutativ"
      ],
      "explanation": {
       "sv": "Ett räknesätt är kommutativt om ordningen inte spelar någon roll. Addition och multiplikation av vanliga tal är kommutativa: 2 + 7 = 7 + 2. Men matrismultiplikation är inte kommutativ. A gånger B och B gånger A blir oftast olika matriser, så man måste vara noga med ordningen.",
@@ -238,7 +298,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.transponera",
@@ -266,6 +330,10 @@
       {
        "sv": "Om man transponerar en 2 × 3-matris får man en 3 × 2-matris.",
        "ja": "2×3{行列|ぎょうれつ}を{転置|てんち}すると、3×2{行列|ぎょうれつ}になります。"
+      },
+      {
+       "sv": "Den transponerade matrisen skrivs Aᵀ.",
+       "ja": "{転置|てんち}した{行列|ぎょうれつ}はAᵀと{書|か}きます。"
       }
      ],
      "explanation": {
@@ -284,7 +352,11 @@
       "status": "ai-draft"
      },
      "order": 2,
-     "labelSv": "matematik"
+     "labelSv": "matematik",
+     "collocations": [
+      "transponera en matris",
+      "den transponerade matrisen"
+     ]
     },
     {
      "id": "s.transponera.2",
@@ -353,7 +425,15 @@
       {
        "sv": "Inversen till A skrivs A⁻¹.",
        "ja": "Aの{逆行列|ぎゃくぎょうれつ}はA⁻¹と{書|か}きます。"
+      },
+      {
+       "sv": "En matris som plattar till planet har ingen invers.",
+       "ja": "{平面|へいめん}をつぶしてしまう{行列|ぎょうれつ}には、{逆行列|ぎゃくぎょうれつ}がありません。"
       }
+     ],
+     "collocations": [
+      "inversen till A",
+      "ha en invers"
      ],
      "explanation": {
       "sv": "Inversen till en matris gör det motsatta som matrisen gör. Om A vrider en bild åt vänster, vrider inversen den tillbaka åt höger. A gånger inversen blir enhetsmatrisen, ungefär som 5 · 1/5 = 1. Bara kvadratiska matriser kan ha en invers, och inte ens alla av dem har det.",
@@ -367,7 +447,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

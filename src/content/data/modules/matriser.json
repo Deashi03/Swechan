@@ -1,11 +1,11 @@
 {
  "id": "m.matriser",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-02",
  "titleSv": "Matriser",
  "titleJa": "{行列|ぎょうれつ}",
- "descriptionSv": "Matriser: tabell, rad, kolumn, matris, element, hakparentes, index, kvadratisk, huvuddiagonal, enhetsmatris, nollmatris, rutnät, pixel, kalkylark, avståndstabell och lagra.",
- "descriptionJa": "{行列|ぎょうれつ}：{表|ひょう}、{行|ぎょう}、{列|れつ}、{行列|ぎょうれつ}、{成分|せいぶん}、{角括弧|かくかっこ}、{添|そ}え{字|じ}、{正方|せいほう}の、{主対角線|しゅたいかくせん}、{単位行列|たんいぎょうれつ}、{零行列|れいぎょうれつ}、{方眼|ほうがん}、ピクセル、{表計算|ひょうけいさん}シート、{距離表|きょりひょう}、{保存|ほぞん}する。",
+ "descriptionSv": "Lär dig vad en matris är, hur man läser rader, kolumner och element med index, och känna igen kvadratiska matriser, enhetsmatrisen och nollmatrisen i tabeller, bilder och kalkylark.",
+ "descriptionJa": "{行列|ぎょうれつ}とは{何|なに}か、{行|ぎょう}・{列|れつ}・{成分|せいぶん}を{添|そ}え{字|じ}でどう{読|よ}むかを{学|まな}び、{表|ひょう}や{画像|がぞう}、{表計算|ひょうけいさん}シートの{中|なか}で{正方行列|せいほうぎょうれつ}・{単位行列|たんいぎょうれつ}・{零行列|れいぎょうれつ}を{見分|みわ}けられるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Vägavstånden är avrundade: Stockholm–Göteborg cirka 470 km och Göteborg–Malmö cirka 270 km (Trafikverket/vägkartor; kan variera med vald väg)."
+   {
+    "text": "Vägavståndet Stockholm–Göteborg är cirka 470 km och Göteborg–Malmö cirka 270 km, avrundat och beroende på vald väg.",
+    "source": "Trafikverket, vägkartor och avståndsberäkning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En digital bild kan lagras som en matris där varje element anger en pixels färg eller ljusstyrka.",
+    "source": "Nationalencyklopedin, uppslagen ”matris” och ”pixel”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Varför är det praktiskt att ordna tal i en matris?",
    "Hur många pixlar har skärmen på din telefon, tror du?"
   ]
- }
+ },
+ "standard": 2
 }

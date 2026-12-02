@@ -120,7 +120,7 @@ export const MANUAL_MATH_MOTIFS: Record<string, Svg> = {
   'manm.i-genomsnitt': all(greyed(rect(8, 64, 14, 40, C.grey, 2, C.ink, 1), rect(24, 34, 14, 70, C.grey, 2, C.ink, 1), rect(40, 74, 14, 30, C.grey, 2, C.ink, 1)), arrow(58, 76, 68, 76, C.ink, 2.4), ...[0, 1, 2].map((i) => rect(72 + i * 15, 58, 13, 46, HL, 2, C.ink, 1)), line('M4 58 L116 58', HL, 2, '4 3'), line('M4 104 L116 104', C.ink, 1.6)),
   'manm.förlust': moneyPic(false),
   'manm.vinst': moneyPic(true),
-  'manm.varians': all(line('M8 92 L112 92', C.ink, 2), line('M60 30 L60 98', C.ink, 1.6, '3 3'), ...[[22, -38], [44, -16], [70, 10], [96, 36]].map(([x, d]) => all(rect(Math.min(x!, 60), 92 - Math.abs(d!), Math.abs(d!), Math.abs(d!), SOFT, 0, HL, 1.6), dot(x!, 92, C.ink, 3.4))), T(92, 28, 'σ²', 20, HL)),
+  'manm.varians': all(line('M8 92 L112 92', C.ink, 2), line('M60 30 L60 98', C.ink, 1.6, '3 3'), ...[[22, -38], [44, -16], [70, 10], [96, 36]].map(([x, d], i) => all(waGrow(`b6-manm-varians-${i}`, rect(Math.min(x!, 60), 92 - Math.abs(d!), Math.abs(d!), Math.abs(d!), SOFT, 0, HL, 1.6)), dot(x!, 92, C.ink, 3.4))), T(92, 28, 'σ²', 20, HL)),
   'manm.spridning': all(line('M8 70 L112 70', C.ink, 2), ...[16, 30, 41, 58, 66, 79, 95, 104].map((x) => dot(x, 70, C.ink, 3.6)), arrow(60, 46, 104, 46, HL, 3), arrow(60, 46, 16, 46, HL, 3), line('M16 40 L16 64 M104 40 L104 64', HL, 2)),
   'manm.implikation': all(box(24, 60, 'A'), T(60, 70, '⇒', 30, HL), box(96, 60, 'B')),
   'manm.omvändning': all(greyed(box(24, 32, 'A', C.grey), T(60, 40, '⇒', 22, C.grey), box(96, 32, 'B', C.grey)), box(24, 92, 'B', HL, SOFT), T(60, 100, '⇒', 26, HL), box(96, 92, 'A', HL, SOFT), path('M34 52 C50 66 70 66 86 72', 'none', HL, 2), path('M86 52 C70 66 50 66 34 72', 'none', HL, 2)),
