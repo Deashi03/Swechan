@@ -1,11 +1,11 @@
 {
  "id": "m.trad-och-sokning",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-02",
  "titleSv": "Träd och sökning",
  "titleJa": "{木|き}と{探索|たんさく}",
- "descriptionSv": "Träd och sökning: träd, rot, löv, släktträd, mapp, hierarki, sökning, linjär sökning, sorterad, ordbok, i alfabetisk ordning, mittemellan, binär sökning, halvera, i stigande ordning och sökmotor.",
- "descriptionJa": "{木|き}と{探索|たんさく}：{木|き}、{根|ね}、{葉|は}、{家系図|かけいず}、フォルダー、ヒエラルキー、{検索|けんさく}、{線形探索|せんけいたんさく}、そろった、{辞書|じしょ}、アルファベット{順|じゅん}に、ちょうど{真|ま}ん{中|なか}に、{二分探索|にぶんたんさく}、{半分|はんぶん}にする、{小|ちい}さい{順|じゅん}に、{検索|けんさく}エンジン。",
+ "descriptionSv": "Lär dig hur träd används för att ordna information, varför linjär sökning kan ta lång tid och hur binär sökning hittar rätt i en sorterad lista genom att halvera den gång på gång.",
+ "descriptionJa": "{情報|じょうほう}を{整理|せいり}するための{木|き}の{使|つか}い{方|かた}、{線形探索|せんけいたんさく}に{時間|じかん}がかかる{理由|りゆう}、そして{並|なら}べ{替|か}えたリストを{何度|なんど}も{半分|はんぶん}にして{目的|もくてき}のものを{見|み}つける{二分探索|にぶんたんさく}のしくみを{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Binär sökning i en sorterad lista halverar den del som är kvar i varje steg. Eftersom 2 upphöjt till 20 är ungefär en miljon, räcker det med ungefär tjugo steg bland en miljon tal.",
+    "source": "Nationalencyklopedin, uppslaget ”binär sökning”; Knuth, The Art of Computer Programming, vol. 3",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Hur letar du efter något när du har tappat bort det hemma?",
    "Hur många steg behöver du för att gissa ett tal mellan 1 och 100?"
   ]
- }
+ },
+ "standard": 2
 }

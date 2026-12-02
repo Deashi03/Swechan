@@ -1,11 +1,11 @@
 {
  "id": "m.bevismetoder",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-02",
  "titleSv": "Bevismetoder",
  "titleJa": "{証明|しょうめい}の{方法|ほうほう}",
- "descriptionSv": "Bevismetoder: bevisa, sats, axiom, antagande, slutsats, följa av, deduktion, direkt bevis, steg för steg, jämn, udda, vilket skulle bevisas, motsägelsebevis, motsägelse, induktionsbevis och motexempel.",
- "descriptionJa": "{証明|しょうめい}の{方法|ほうほう}：{証明|しょうめい}する、{定理|ていり}、{公理|こうり}、{仮定|かてい}、{結論|けつろん}、{導|みちび}かれる、{演繹|えんえき}、{直接証明|ちょくせつしょうめい}、{一歩|いっぽ}ずつ、{偶数|ぐうすう}の、{奇数|きすう}の、{以上|いじょう}で{証明|しょうめい}{終|お}わり、{背理法|はいりほう}、{矛盾|むじゅん}、{帰納法|きのうほう}による{証明|しょうめい}、{反例|はんれい}。",
+ "descriptionSv": "Lär dig hur matematiker visar att något alltid stämmer, med direkt bevis, motsägelsebevis och induktionsbevis, och varför ett enda motexempel räcker för att fälla ett påstående.",
+ "descriptionJa": "{数学者|すうがくしゃ}が、あることがいつも{正|ただ}しいと{示|しめ}す{方法|ほうほう}（{直接証明|ちょくせつしょうめい}、{背理法|はいりほう}、{帰納法|きのうほう}による{証明|しょうめい}）と、{反例|はんれい}が{一|ひと}つあれば{主張|しゅちょう}をくつがえせる{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -90,7 +90,7 @@
    "Ett direkt bevis går steg för steg från det man vet till det man vill visa. Ta satsen ”summan av två jämna tal är jämn”. Ett jämnt tal kan skrivas 2a och ett annat 2b. Summan blir 2a + 2b = 2(a + b), alltså också ett jämnt tal. Slutsatsen följer av de första stegen, och på sista raden kan man skriva ”vilket skulle bevisas”.",
    "I ett motsägelsebevis börjar man med motsatsen till det man vill visa. Vill man visa att det inte finns något största heltal, gör man antagandet att N är det största heltalet. Men N + 1 är ännu större. Det är en motsägelse, så antagandet måste vara fel.",
    "Ett induktionsbevis liknar en lång rad med brickor som står på kant. Först visar man att påståendet gäller för talet 1: den första brickan faller. Sedan visar man att om påståendet gäller för ett tal, så gäller det också för nästa: varje bricka fäller nästa. Då faller alla brickor, och påståendet gäller för alla positiva heltal.",
-   "Det räcker däremot med ett enda motexempel för att visa att ett påstående är fel. Påståendet ”summan av två udda tal är udda” faller redan med 1 + 3 = 4. Därför är matematiker försiktiga: tusen exempel bevisar ingenting, men ett motexempel motbevisar allt."
+   "Det räcker däremot med ett enda motexempel för att visa att ett påstående är fel. Påståendet ”summan av två udda tal är udda” faller redan med 1 + 3 = 4. Därför är matematiker försiktiga: tusen exempel bevisar ingenting, men ett enda motexempel räcker för att fälla ett påstående."
   ],
   "questions": [
    {
@@ -158,7 +158,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Det finns inget största heltal: för varje heltal N är N + 1 större.",
+    "source": "Nationalencyklopedin, uppslaget ”bevis”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Summan av två jämna tal är jämn, och summan av två udda tal är också jämn, till exempel 1 + 3 = 4.",
+    "source": "Nationalencyklopedin, uppslaget ”jämnt tal”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett induktionsbevis visar att ett påstående gäller för 1 och att det gäller för n + 1 om det gäller för n. Då gäller det för alla positiva heltal.",
+    "source": "Nationalencyklopedin, uppslaget ”matematisk induktion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +186,6 @@
    "Kan du komma på ett motexempel till ett påstående som många tror på?",
    "Räcker många exempel för att vara säker i vardagen, fast det inte räcker i matematik?"
   ]
- }
+ },
+ "standard": 2
 }

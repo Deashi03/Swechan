@@ -24,6 +24,10 @@
       {
        "sv": "I topologi är en kaffekopp och en munk samma sak.",
        "ja": "{位相幾何学|いそうきかがく}では、コーヒーカップとドーナツは{同|おな}じものです。"
+      },
+      {
+       "sv": "Inom topologin räknar man hål i stället för att mäta längder.",
+       "ja": "{位相幾何学|いそうきかがく}では、{長|なが}さを{測|はか}る{代|か}わりに{穴|あな}の{数|かず}を{数|かぞ}えます。"
       }
      ],
      "explanation": {
@@ -36,9 +40,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "inom topologin",
+      "topologi och geometri"
+     ],
+     "labelSv": "matematik",
+     "order": 1
+    },
+    {
+     "id": "s.topologi.2",
+     "ja": "（ネットワークの）トポロジー、{接続形態|せつぞくけいたい}",
+     "defSv": "Hur delarna i ett nätverk är kopplade till varandra.",
+     "defJa": "ネットワークの{各部分|かくぶぶん}がどのようにつながっているか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nätverkets topologi visar hur datorerna är kopplade till varandra.",
+       "ja": "ネットワークのトポロジーは、コンピューターどうしがどうつながっているかを{示|しめ}します。"
+      }
+     ],
+     "labelSv": "nätverk",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hål",
@@ -115,7 +148,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.deformera",
@@ -141,8 +178,12 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Barnen deformerar en boll av lera till en lång orm.",
-       "ja": "{子|こ}どもたちは{粘土|ねんど}の{玉|たま}を{細長|ほそなが}いへびの{形|かたち}に{変形|へんけい}させます。"
+       "sv": "Bilen deformerades i krocken.",
+       "ja": "その{車|くるま}は{衝突|しょうとつ}で{変形|へんけい}しました。"
+      },
+      {
+       "sv": "I topologi får man deformera en kopp till en munk, men man får inte klippa.",
+       "ja": "{位相幾何学|いそうきかがく}では、カップをドーナツに{変形|へんけい}させてもいいですが、{切|き}ってはいけません。"
       }
      ],
      "explanation": {
@@ -159,9 +200,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "deformera något till",
+      "deformeras i en krock"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klippa-verb",
@@ -267,6 +316,10 @@
       {
        "sv": "Barnen gjorde ett möbiusband av en pappersremsa.",
        "ja": "{子|こ}どもたちは{細長|ほそなが}い{紙|かみ}でメビウスの{帯|おび}を{作|つく}りました。"
+      },
+      {
+       "sv": "Klipper man ett möbiusband på mitten får man en enda lång ring.",
+       "ja": "メビウスの{帯|おび}を{真|ま}ん{中|なか}で{切|き}ると、{一|ひと}つの{長|なが}い{輪|わ}になります。"
       }
      ],
      "explanation": {
@@ -279,9 +332,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra ett möbiusband",
+      "klippa ett möbiusband"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sfär",
@@ -307,6 +368,10 @@
       {
        "sv": "En fotboll har nästan formen av en sfär.",
        "ja": "サッカーボールはほとんど{球|きゅう}の{形|かたち}をしています。"
+      },
+      {
+       "sv": "En sfär kan inte deformeras till en munk, eftersom den saknar hål.",
+       "ja": "{球面|きゅうめん}には{穴|あな}がないので、ドーナツに{変形|へんけい}させることはできません。"
       }
      ],
      "explanation": {
@@ -320,7 +385,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "geometri"
+     "labelSv": "geometri",
+     "collocations": [
+      "ytan av en sfär",
+      "en sfär med radien r"
+     ],
+     "order": 1
     },
     {
      "id": "s.sfär.2",
@@ -337,9 +407,14 @@
      "labelSv": "område",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
