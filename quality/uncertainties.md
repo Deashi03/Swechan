@@ -441,3 +441,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - bilden *rut.snooza* har sedan tidigare texten "+10"
 - **B6 R01-A04, japanska:** glosorna för *inställd på* (覚悟している), *gå hem* (受ける) och *lägga sig.1* (寝る、床につく)
 - **B6 R01-A04, fakta:** shinkansen upp till 320 km/h (JR East; inte uppslaget under arbetet), tatamins yta avrundad till 1,5–1,8 m² (JIS A 5902; standardmåtten cirka 1,45–1,82 m²)
+
+- **B6 Politik & demokrati (R03-A01), svenska:**
+  - betydelseinventeringen är gjord mot SO ur minnet; nya betydelser att granska: *diplomat* (om en person), *konvention* (sed, C1), *omval* (samma person väljs igen, visas först), *kryssa* (i en ruta, visas först), *förvaltning.2* (av pengar, C1)
+  - betydelser som medvetet inte lades in: *regim* (diet), *anhängare* (släpvagn), *sittande* (som sitter), *delta* (flodmynning, egen homonym), *fördrag* (tålamod), *sanktion* (godkännande), *delegation* (delegering), *kommissionär* (i handel), *uppfylla* (fylla helt)
+  - `synonyms` i stället för en mening om förväxlingsordet (ordförrådsspärren): *angripa*/*anfalla*, *angrepp*/*anfall*, *arbetarrörelse*/*facklig*, *självbestämmande*/*autonomi*, *överklaga*/*överklagande*, *riksdagsledamot*/*ledamot*, *regeringschef*/*premiärminister*
+  - *den tredje statsmakten* om medierna står i samma modul som ”tre statsmakter”
+- **B6 R03-A01, japanska:** 参審員 som glosa för *nämnd.2* (i domstol) är en approximation
+- **B6 R03-A01, fakta:** paragrafnumren TF 2 kap. 18 §, RF 4 kap. 8 § och RF 6 kap. 1, 6 och 7 §§; Stockholm ”nästan en miljon invånare”, minsta kommunen under 3 000 invånare, kommunalskatten ”drygt 30 procent” (inte kontrollerad mot 2026), Sverige–Japan ”förbindelser sedan 1868” (avbrutna 1945–1952)
