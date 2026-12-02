@@ -1,11 +1,11 @@
 {
  "id": "m.kvitton-och-fakturor",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
  "titleSv": "Kvitton och fakturor",
  "titleJa": "レシートと{請求書|せいきゅうしょ}",
- "descriptionSv": "Kvitton och fakturor: kvitto, kopia, specificerad, faktura, fakturera, e-faktura, pappersfaktura, belopp, förfallodag, betala in, bankgiro, OCR-nummer, autogiro, påminnelseavgift och inkasso.",
- "descriptionJa": "レシートと{請求書|せいきゅうしょ}：レシート、{控|ひか}え、{明細|めいさい}つき、{請求書|せいきゅうしょ}、{請求|せいきゅう}する、{電子|でんし}{請求書|せいきゅうしょ}、{紙|かみ}の{請求書|せいきゅうしょ}、{金額|きんがく}、{支払|しはら}い{期日|きじつ}、{振|ふ}り{込|こ}む、バンクジーロ、OCR{番号|ばんごう}、{自動|じどう}{引|ひ}き{落|お}とし、{督促|とくそく}{手数料|てすうりょう}、{債権|さいけん}{回収|かいしゅう}。",
+ "descriptionSv": "Lär dig läsa kvitton och fakturor, betala en räkning i rätt tid och förstå vad som händer om du glömmer att betala.",
+ "descriptionJa": "レシートや{請求書|せいきゅうしょ}を{読|よ}み、{期日|きじつ}までに{支払|しはら}いをして、{払|はら}い{忘|わす}れたらどうなるかがわかるようになります。",
  "categoryId": "R01-A05-T02",
  "tags": [
   "handel",
@@ -155,7 +155,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "En påminnelseavgift får vara högst 60 kronor, och företaget får bara ta ut den om det står i avtalet.",
+    "source": "Lag (1981:739) om ersättning för inkassokostnader m.m.; Konsumenternas Bank- och finansbyrå, ”Kostnader” (betalningskrav)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Om en skuld inte betalas efter påminnelse kan den skickas till inkasso; ett inkassokrav kostar 180 kronor.",
+    "source": "Lag (1981:739) om ersättning för inkassokostnader m.m.; Konsumenternas Bank- och finansbyrå, ”Kostnader” (betalningskrav)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +177,6 @@
    "Har du någon gång fått en påminnelseavgift?",
    "Hur betalar man räkningar i Japan, till exempel på ett konbini?"
   ]
- }
+ },
+ "standard": 2
 }

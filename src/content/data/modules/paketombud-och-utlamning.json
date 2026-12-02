@@ -1,11 +1,11 @@
 {
  "id": "m.paketombud-och-utlamning",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Paketombud och utlämning",
  "titleJa": "{荷物|にもつ}の{受|う}け{取|と}り",
- "descriptionSv": "Paketombud och utlämning: ombud, paketombud, kiosk, utlämningsställe, paketskåp, lucka, hämtningskod, hämta ut, utlämning, legitimation, id-kort, personligen, fullmakt, liggetid och kvittens.",
- "descriptionJa": "{荷物|にもつ}の{受|う}け{取|と}り：{取次店|とりつぎてん}、{受|う}け{取|と}り{窓口|まどぐち}、キオスク、{受取場所|うけとりばしょ}、{宅配|たくはい}ロッカー、{扉|とびら}、{受取|うけとり}コード、{受|う}け{取|と}る、{引|ひ}き{渡|わた}し、{身分|みぶん}{証明書|しょうめいしょ}、IDカード、{本人|ほんにん}が、{委任状|いにんじょう}、{保管|ほかん}{期間|きかん}、{受領|じゅりょう}{証明|しょうめい}。",
+ "descriptionSv": "Lär dig hämta ut ett paket hos ett ombud eller i ett paketskåp, visa vem du är och låta någon annan hämta åt dig.",
+ "descriptionJa": "{取次店|とりつぎてん}や{宅配|たくはい}ロッカーで{荷物|にもつ}を{受|う}け{取|と}る{方法|ほうほう}、{本人|ほんにん}{確認|かくにん}の{仕方|しかた}、ほかの{人|ひと}に{代|か}わりに{受|う}け{取|と}ってもらう{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A05-T05",
  "tags": [
   "post"
@@ -86,7 +86,7 @@
    "Aiko går för att hämta ut paketet. Utlämningen sker i kassan. ”Kan jag få se din legitimation?” frågar personalen. Aiko visar sitt id-kort.",
    "Nästa vecka kommer ett paket till, men Aiko är bortrest. Paketet måste hämtas av henne personligen, eller av någon med fullmakt.",
    "Erik får en fullmakt från Aiko och hämtar paketet åt henne. Han får en kvittens i mejlen.",
-   "Det var tur, för liggetiden är bara sju dagar. Sedan skickas paketet tillbaka till avsändaren."
+   "Det var tur, för liggetiden är kort. Om ingen hämtar paketet i tid skickas det tillbaka till avsändaren."
   ],
   "questions": [
    {
@@ -147,14 +147,19 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Paketet hade skickats tillbaka om ingen hade hämtat det inom sju dagar.",
+    "statementSv": "Paketet hade skickats tillbaka om ingen hade hämtat det i tid.",
     "correct": true,
-    "explanationSv": "Liggetiden är bara sju dagar. Sedan skickas paketet tillbaka.",
-    "explanationJa": "7{日|か}で{送|おく}り{返|かえ}されます。"
+    "explanationSv": "Om ingen hämtar paketet i tid skickas det tillbaka till avsändaren.",
+    "explanationJa": "{期限|きげん}までに{受|う}け{取|と}らないと、{差出人|さしだしにん}に{送|おく}り{返|かえ}されます。"
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Ett paket som ingen hämtar hos ombudet skickas tillbaka till avsändaren.",
+    "source": "PostNord, PostNord Service Point (postnord.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +170,6 @@
    "Vilken legitimation har du med dig?",
    "Hur hämtar man paket i Japan, till exempel på ett konbini?"
   ]
- }
+ },
+ "standard": 2
 }

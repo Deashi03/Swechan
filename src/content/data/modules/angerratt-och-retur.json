@@ -1,11 +1,11 @@
 {
  "id": "m.angerratt-och-retur",
- "contentVersion": 4,
- "updatedAt": "2026-11-27",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Ångerrätt och retur",
  "titleJa": "クーリングオフと{返品|へんぴん}",
- "descriptionSv": "Ångerrätt och retur: distansköp, ångerrätt, ångra sig, retur, returnera, skicka tillbaka, anmäla retur, returformulär, returskäl, returetikett, returfrakt, fri retur, originalförpackning, oanvänd och nyskick.",
- "descriptionJa": "クーリングオフと{返品|へんぴん}：{通信|つうしん}{販売|はんばい}、クーリングオフ、{気|き}が{変|か}わる、{返品|へんぴん}、{返品|へんぴん}する、{送|おく}り{返|かえ}す、{返品|へんぴん}を{申|もう}し{込|こ}む、{返品|へんぴん}{用紙|ようし}、{返品|へんぴん}{理由|りゆう}、{返送|へんそう}ラベル、{返送|へんそう}{料|りょう}、{返品|へんぴん}{無料|むりょう}、{元|もと}の{箱|はこ}、{未使用|みしよう}、{新品|しんぴん}{同様|どうよう}。",
+ "descriptionSv": "Lär dig hur ångerrätten fungerar när du handlar på nätet, och hur du skickar tillbaka en vara som du inte vill ha.",
+ "descriptionJa": "ネットで{買|か}い{物|もの}をしたときのクーリングオフのしくみと、いらない{商品|しょうひん}を{返品|へんぴん}する{方法|ほうほう}がわかるようになります。",
  "categoryId": "R01-A05-T04",
  "tags": [
   "handel",
@@ -86,7 +86,7 @@
    "”Om man ångrar sig kan man returnera skorna”, säger Aiko. ”Vi ska skicka tillbaka dem.”",
    "Först måste Mia anmäla retur på butikens hemsida. Hon fyller i ett returformulär och väljer returskäl: ”För liten”.",
    "Returetiketten ligger i paketet. Butiken har fri retur, så Mia behöver inte betala returfrakten. I en annan butik kostar det 59 kronor.",
-   "Skorna måste vara oanvända och i nyskick. Mia lägger dem i originalförpackningen och tejpar ihop kartongen.",
+   "Butiken vill att skorna ska vara oanvända och i nyskick. Mia lägger dem i originalförpackningen och tejpar ihop kartongen.",
    "En vecka senare får hon pengarna tillbaka. ”Nästa gång tittar jag i storleksguiden”, säger hon."
   ],
   "questions": [
@@ -133,7 +133,7 @@
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Hur måste skorna vara?",
+    "promptSv": "Hur vill butiken att skorna ska vara?",
     "options": [
      "Rena och torra",
      "I en ny kartong",
@@ -141,7 +141,7 @@
      "Med en rosett"
     ],
     "correctIndex": 2,
-    "explanationSv": "Skorna måste vara oanvända och i nyskick.",
+    "explanationSv": "Butiken vill att skorna ska vara oanvända och i nyskick.",
     "explanationJa": "{未使用|みしよう}で{新品|しんぴん}{同様|どうよう}です。"
    },
    {
@@ -155,7 +155,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Vid distansköp, till exempel på nätet, har konsumenten 14 dagars ångerrätt.",
+    "source": "Lag (2005:59) om distansavtal och avtal utanför affärslokaler, 2 kap. 10 §; Konsumentverket: ”Ångerrätt”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +171,6 @@
    "Vad gör du med originalförpackningen?",
    "Finns det ångerrätt vid nätköp i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
