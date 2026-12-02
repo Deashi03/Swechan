@@ -103,9 +103,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En rät linje är helt rak och har inget slut åt något håll. Man kan bara rita en del av den på ett papper. Genom två punkter går det precis en rät linje.",
+      "ja": "{直線|ちょくせん}はまっすぐで、どちらの{方向|ほうこう}にも{終|お}わりがありません。{紙|かみ}にはその{一部|いちぶ}しかかけません。{二|ふた}つの{点|てん}を{通|とお}る{直線|ちょくせん}はちょうど{一本|いっぽん}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stråle",
@@ -131,6 +139,10 @@
       {
        "sv": "En stråle har en startpunkt men ingen slutpunkt.",
        "ja": "{半直線|はんちょくせん}には{始|はじ}まりの{点|てん}がありますが、{終|お}わりの{点|てん}はありません。"
+      },
+      {
+       "sv": "Två strålar som börjar i samma punkt bildar en vinkel.",
+       "ja": "{同|おな}じ{点|てん}から{始|はじ}まる{二本|にほん}の{半直線|はんちょくせん}は、{角|かく}をつくります。"
       }
      ],
      "labelSv": "geometri",
@@ -144,9 +156,41 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dra en stråle",
+      "en stråle från punkten A"
+     ],
+     "order": 2
+    },
+    {
+     "id": "s.stråle.2",
+     "ja": "（{光|ひかり}や{水|みず}の）{筋|すじ}、ビーム",
+     "defSv": "Ljus eller vatten som går ut i en smal och rak rad.",
+     "defJa": "{細|ほそ}くまっすぐに{出|で}る{光|ひかり}や{水|みず}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En stråle av ljus kom in genom fönstret.",
+       "ja": "{窓|まど}から{一筋|ひとすじ}の{光|ひかり}が{入|はい}ってきました。"
+      }
+     ],
+     "labelSv": "ljus eller vatten",
+     "collocations": [
+      "en stråle av ljus",
+      "en tunn stråle vatten"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ändpunkt",
@@ -180,9 +224,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En ändpunkt är en av de två punkter där en sträcka börjar och slutar. Man brukar skriva dem med stora bokstäver, till exempel A och B. Då går sträckan från A till B.",
+      "ja": "「ändpunkt（{端点|たんてん}）」は、{線分|せんぶん}が{始|はじ}まる{点|てん}と{終|お}わる{点|てん}のことです。ふつうAやBのような{大文字|おおもじ}で{書|か}きます。そのとき{線分|せんぶん}はAからBまでです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parallell",
@@ -218,9 +270,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Parallella linjer går bredvid varandra och har alltid samma avstånd. De möts aldrig, hur långt man än förlänger dem. De vita linjerna på en rak väg är ett exempel.",
+      "ja": "{平行|へいこう}な{線|せん}は{並|なら}んで{走|はし}り、{間|あいだ}の{距離|きょり}はいつも{同|おな}じです。どこまで{延|の}ばしても{交|まじ}わりません。まっすぐな{道路|どうろ}の{白|しろ}い{線|せん}がその{例|れい}です。"
+     },
+     "order": 1,
+     "labelSv": "om linjer"
+    },
+    {
+     "id": "s.parallell.2",
+     "ja": "{同時|どうじ}に{進|すす}む、{並行|へいこう}した",
+     "defSv": "Som händer samtidigt med något annat, eller på ett liknande sätt.",
+     "defJa": "ほかのことと{同時|どうじ}に、または{似|に}たやり{方|かた}で{進|すす}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har två parallella jobb.",
+       "ja": "{彼女|かのじょ}は{二|ふた}つの{仕事|しごと}を{並行|へいこう}してしています。"
+      }
+     ],
+     "labelSv": "samtidigt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vinkelrät",
@@ -245,6 +326,10 @@
       {
        "sv": "Rita en linje som är vinkelrät mot den första linjen.",
        "ja": "{最初|さいしょ}の{線|せん}に{垂直|すいちょく}な{線|せん}をかきなさい。"
+      },
+      {
+       "sv": "Väggen står vinkelrätt mot golvet.",
+       "ja": "{壁|かべ}は{床|ゆか}に{対|たい}して{垂直|すいちょく}に{立|た}っています。"
       }
      ],
      "collocations": [
@@ -262,7 +347,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

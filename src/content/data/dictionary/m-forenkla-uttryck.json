@@ -33,9 +33,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Något som är krångligt har många delar och är svårt att förstå eller göra. Ett långt uttryck eller en lång blankett kan vara krånglig. Motsatsen är enkel.",
+      "ja": "「krånglig」なものは、{部分|ぶぶん}が{多|おお}くて、わかりにくかったり、しにくかったりします。{長|なが}い{式|しき}や{書類|しょるい}がそうです。{反対|はんたい}は「enkel（{簡単|かんたん}な）」です。"
+     },
+     "order": 1,
+     "labelSv": "svår att förstå"
+    },
+    {
+     "id": "s.krånglig.2",
+     "ja": "（{人|ひと}が）{面倒|めんどう}な、{扱|あつか}いにくい",
+     "defSv": "Om en person: som ofta gör saker svårare för andra.",
+     "defJa": "{人|ひと}について：よく{周|まわ}りの{人|ひと}を{困|こま}らせる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han kan vara lite krånglig när vi ska bestämma något.",
+       "ja": "{何|なに}かを{決|き}めるとき、{彼|かれ}は{少|すこ}し{面倒|めんどう}なことがあります。"
+      }
+     ],
+     "labelSv": "om person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skriva-om",
@@ -75,9 +104,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Att skriva om betyder att skriva något en gång till, på ett nytt sätt. I matematik skriver man om ett uttryck så att det blir enklare, men värdet är detsamma. Man kan också skriva om en text.",
+      "ja": "「skriva om」は、{何|なに}かを{新|あたら}しいやり{方|かた}でもう{一度|いちど}{書|か}くことです。{数学|すうがく}では、{値|あたい}を{変|か}えずに{式|しき}をもっと{簡単|かんたん}な{形|かたち}に{書|か}き{直|なお}します。{文章|ぶんしょう}を{書|か}き{直|なお}すときにも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-ihop",
@@ -117,9 +154,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Att slå ihop betyder att göra flera saker till en. I matematik slår man ihop termer av samma slag: 4x + 2x = 6x. Man kan också slå ihop två klasser.",
+      "ja": "「slå ihop」は、いくつかのものを{一|ひと}つにすることです。{数学|すうがく}では{同類項|どうるいこう}をまとめます：4x + 2x = 6x。{二|ふた}つのクラスを{一|ひと}つにするときにも{使|つか}います。"
+     },
+     "order": 1,
+     "labelSv": "göra till ett"
+    },
+    {
+     "id": "s.slå-ihop.2",
+     "ja": "（{本|ほん}や{傘|かさ}を）{閉|と}じる、たたむ",
+     "defSv": "Stänga eller vika ihop något, till exempel en bok eller ett paraply.",
+     "defJa": "{本|ほん}や{傘|かさ}などを{閉|と}じたり、たたんだりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon slog ihop boken och gick hem.",
+       "ja": "{彼女|かのじょ}は{本|ほん}を{閉|と}じて{家|いえ}に{帰|かえ}りました。"
+      }
+     ],
+     "labelSv": "stänga",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.multiplicera-in",
@@ -147,6 +213,10 @@
       {
        "sv": "Multiplicera in 3 i parentesen: 3(x + 2) = 3x + 6.",
        "ja": "かっこの{中|なか}に3をかけなさい：3(x + 2) = 3x + 6。"
+      },
+      {
+       "sv": "När man multiplicerar in −2 i (x − 5), får man −2x + 10.",
+       "ja": "−2を(x − 5)の{中|なか}にかけると、−2x + 10になります。"
       }
      ],
      "explanation": {
@@ -163,9 +233,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "multiplicera in talet",
+      "multiplicera in i parentesen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byta-tecken",
@@ -203,9 +281,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "När en term byter tecken, blir plus till minus eller minus till plus. Det händer till exempel när det står minus framför en parentes: −(x − 2) blir −x + 2.",
+      "ja": "{項|こう}の{符号|ふごう}が{変|か}わると、プラスはマイナスに、マイナスはプラスになります。たとえば、かっこの{前|まえ}にマイナスがあるときです：−(x − 2)は−x + 2になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-ut-varandra",
@@ -232,6 +318,10 @@
       {
        "sv": "I uttrycket 3x + 5 − 3x tar 3x och −3x ut varandra.",
        "ja": "3x + 5 − 3xという{式|しき}では、3xと−3xが{打|う}ち{消|け}し{合|あ}います。"
+      },
+      {
+       "sv": "Plus 4 och minus 4 tar ut varandra, så kvar blir bara 2y.",
+       "ja": "+4と−4が{打|う}ち{消|け}し{合|あ}うので、2yだけが{残|のこ}ります。"
       }
      ],
      "labelSv": "i matematik",
@@ -248,7 +338,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "termerna tar ut varandra",
+      "3x och −3x tar ut varandra"
+     ],
+     "order": 2
     },
     {
      "id": "s.ta-ut-varandra.2",
@@ -273,9 +368,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bryta-ut",
@@ -303,6 +403,10 @@
       {
        "sv": "Bryt ut 5 ur uttrycket 5x + 10.",
        "ja": "5x + 10から5をくくり{出|だ}しなさい。"
+      },
+      {
+       "sv": "Om vi bryter ut x ur x² + 3x, får vi x(x + 3).",
+       "ja": "x² + 3xからxをくくり{出|だ}すと、x(x + 3)になります。"
       }
      ],
      "explanation": {
@@ -319,9 +423,47 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bryta ut en gemensam faktor",
+      "bryta ut 2 ur uttrycket"
+     ],
+     "order": 2,
+     "labelSv": "i matematik"
+    },
+    {
+     "id": "s.bryta-ut.2",
+     "ja": "（{戦争|せんそう}や{火事|かじ}が）{起|お}こる、{勃発|ぼっぱつ}する",
+     "defSv": "Om krig, brand eller sjukdom: plötsligt börja.",
+     "defJa": "{戦争|せんそう}や{火事|かじ}、{病気|びょうき}が{急|きゅう}に{始|はじ}まる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En brand bröt ut mitt i natten.",
+       "ja": "{火事|かじ}は{真夜中|まよなか}に{起|お}こりました。"
+      },
+      {
+       "sv": "När kriget bröt ut, flydde många till grannlandet.",
+       "ja": "{戦争|せんそう}が{始|はじ}まると、{多|おお}くの{人|ひと}が{隣|となり}の{国|くに}に{逃|に}げました。"
+      }
+     ],
+     "labelSv": "börja plötsligt",
+     "collocations": [
+      "ett krig bryter ut",
+      "en brand bryter ut",
+      "panik bröt ut"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gemensam-faktor",
@@ -347,6 +489,10 @@
       {
        "sv": "Talet 4 är en gemensam faktor i 4x + 8.",
        "ja": "4は4x + 8の{共通因数|きょうつういんすう}です。"
+      },
+      {
+       "sv": "Den största gemensamma faktorn i 6x + 9 är 3.",
+       "ja": "6x + 9の{最大|さいだい}の{共通因数|きょうつういんすう}は3です。"
       }
      ],
      "explanation": {
@@ -359,9 +505,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hitta en gemensam faktor",
+      "den största gemensamma faktorn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

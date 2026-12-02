@@ -36,9 +36,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "En olikhet visar att två saker inte är lika stora. Man skriver den med < eller >, till exempel x > 3. Många tal kan vara lösningar till en olikhet.",
+      "ja": "{不等式|ふとうしき}は、{二|ふた}つのものが{等|ひと}しくないことを{示|しめ}します。x > 3のように、＜や＞を{使|つか}って{書|か}きます。{不等式|ふとうしき}には、たくさんの{数|かず}が{解|かい}になることがあります。"
+     },
+     "order": 2,
+     "labelSv": "i matematik"
+    },
+    {
+     "id": "s.olikhet.2",
+     "ja": "{違|ちが}い、{差|さ}",
+     "defSv": "Att två eller flera saker inte är lika.",
+     "defJa": "{二|ふた}つ{以上|いじょう}のものが{同|おな}じでないこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns stora olikheter mellan de två syskonen.",
+       "ja": "その{二人|ふたり}の{兄弟|きょうだい}には{大|おお}きな{違|ちが}いがあります。"
+      }
+     ],
+     "labelSv": "skillnad",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.olikhetstecken",
@@ -72,9 +101,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Olikhetstecknen är < och >. Den öppna sidan pekar mot det större talet, till exempel 7 > 4. Med ≤ och ≥ kan talen också vara lika.",
+      "ja": "{不等号|ふとうごう}は＜と＞です。7 > 4のように、{開|ひら}いている{側|がわ}が{大|おお}きいほうの{数|かず}に{向|む}きます。≤と≥では、{等|ひと}しい{場合|ばあい}も{含|ふく}みます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.större-än-eller-lika-med",
@@ -103,9 +140,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Större än eller lika med betyder att talet får vara lika stort eller större. x ≥ 18 betyder att x kan vara 18, 19, 20 och så vidare. Det är samma sak som minst 18.",
+      "ja": "「större än eller lika med（〜{以上|いじょう}）」は、{同|おな}じかそれより{大|おお}きくてもよいという{意味|いみ}です。x ≥ 18なら、xは18、19、20…になれます。「minst 18（{少|すく}なくとも18）」と{同|おな}じです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mindre-än-eller-lika-med",
@@ -134,9 +179,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Mindre än eller lika med betyder att talet får vara lika stort eller mindre. x ≤ 50 betyder att x kan vara 50 eller ett mindre tal. Det är samma sak som högst 50.",
+      "ja": "「mindre än eller lika med（〜{以下|いか}）」は、{同|おな}じかそれより{小|ちい}さくてもよいという{意味|いみ}です。x ≤ 50なら、xは50かそれより{小|ちい}さい{数|かず}です。「högst 50（{多|おお}くとも50）」と{同|おな}じです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.minst",
@@ -209,9 +262,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.högst.2",
+     "ja": "きわめて、{非常|ひじょう}に",
+     "defSv": "Mycket. Man använder det före ett adjektiv, oftast i formell text.",
+     "defJa": "とても。{形容詞|けいようし}の{前|まえ}に{置|お}き、おもにかたい{文章|ぶんしょう}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är högst ovanligt med snö i juli.",
+       "ja": "7{月|がつ}に{雪|ゆき}が{降|ふ}るのは、きわめてまれです。"
+      }
+     ],
+     "labelSv": "mycket",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "Superlativet av hög (det högsta huset) står i usageNote."
+   }
   }
  ]
 }

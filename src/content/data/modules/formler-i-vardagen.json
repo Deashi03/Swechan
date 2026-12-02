@@ -1,11 +1,11 @@
 {
  "id": "m.formler-i-vardagen",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-02",
  "titleSv": "Formler i vardagen",
  "titleJa": "{日常|にちじょう}の{公式|こうしき}",
- "descriptionSv": "Formler i vardagen: formel, sträcka, hastighet, medelhastighet, enhet, storhet, lösa ut, ange, uppskatta, jämförpris, kilopris, förbrukning, grad, omvandla, ränta och BMI.",
- "descriptionJa": "{日常|にちじょう}の{公式|こうしき}：{式|しき}・{公式|こうしき}、{距離|きょり}、{速度|そくど}、{平均速度|へいきんそくど}、{単位|たんい}、{量|りょう}、〜について{解|と}く、{示|しめ}す、{見積|みつ}もる、{単位価格|たんいかかく}、キロあたりの{値段|ねだん}、{消費量|しょうひりょう}、{度|ど}、{変換|へんかん}する、{利子|りし}、{体格指数|たいかくしすう}。",
+ "descriptionSv": "Lär dig hur formler hjälper dig i vardagen, till exempel när du vill veta hur lång tid en bilresa tar, vad en vara kostar per kilo eller hur varmt det är i en annan enhet.",
+ "descriptionJa": "{車|くるま}の{旅|たび}にかかる{時間|じかん}、{品物|しなもの}の1キロあたりの{値段|ねだん}、{別|べつ}の{単位|たんい}での{気温|きおん}など、{日常|にちじょう}で{公式|こうしき}がどのように{役|やく}に{立|た}つかを{学|まな}びます。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
@@ -90,7 +90,7 @@
    "Varje bokstav står för en storhet, och varje storhet har en enhet. Sträckan mäts i kilometer, tiden i timmar och hastigheten i kilometer i timmen. Det är viktigt att ange rätt enhet i svaret.",
    "Kenji vill veta tiden, så han löser ut t ur formeln: t = s / v. Om bilens medelhastighet blir 90 kilometer i timmen, blir tiden 470 / 90, alltså drygt fem timmar. Han uppskattar att de behöver ungefär sex timmar med pauser.",
    "Formler finns också i affären. Jämförpriset visar vad varan kostar per kilo eller liter. Om ett paket kaffe på 0,5 kilo kostar 60 kronor, blir kilopriset 60 / 0,5 = 120 kronor. Bilens förbrukning kan man också räkna ut: 30 liter bensin på 470 kilometer är ungefär 0,64 liter per mil.",
-   "I både Japan och Sverige mäter man temperatur i grader Celsius, men i USA mäter man på ett annat sätt. Man kan omvandla grader Celsius till amerikanska grader med formeln F = 1,8 · C + 32. Andra formler i vardagen räknar ut ränta på ett lån eller BMI."
+   "I både Japan och Sverige mäter man temperatur i grader Celsius, men i USA använder man oftast en annan skala. Man kan omvandla grader Celsius till den amerikanska skalan med formeln F = 1,8 · C + 32. Andra formler i vardagen räknar ut ränta på ett lån eller BMI."
   ],
   "questions": [
    {
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Bilvägen mellan Stockholm och Göteborg (E4/E20) är ungefär 470 kilometer.",
-   "Omvandling mellan grader Celsius och Fahrenheit: F = 1,8 · C + 32. Japan och Sverige använder Celsius; USA använder Fahrenheit i vardagen.",
-   "Räkneexemplen är kontrollerade: 470 / 90 ≈ 5,2; 60 / 0,5 = 120; 30 / 47 ≈ 0,64."
+   {
+    "text": "Bilvägen mellan Stockholm och Göteborg är ungefär 470 kilometer.",
+    "source": "Trafikverket och vanliga ruttplanerare (vägen via E4 och riksväg 40 eller via E20)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "F = 1,8 · C + 32. Sverige och Japan mäter temperatur i grader Celsius, USA använder grader Fahrenheit i vardagen.",
+    "source": "NIST (National Institute of Standards and Technology), SI Units – Temperature",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Räkneexemplen är kontrollerade: 470 / 90 ≈ 5,2; 60 / 0,5 = 120; 30 / 47 ≈ 0,64.",
+    "source": "Kontrollräkning",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Hur lång tid tar en resa som du ofta gör, och vilken medelhastighet blir det?",
    "Vilka enheter är olika i Japan och i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }
