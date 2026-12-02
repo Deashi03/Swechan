@@ -1,11 +1,11 @@
 {
  "id": "m.inlandsisar",
- "contentVersion": 2,
- "updatedAt": "2026-11-22",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Inlandsisar",
  "titleJa": "{氷床|ひょうしょう}",
- "descriptionSv": "Inlandsisar: inlandsis, istäcke, kontinent, kilometer, polarområde, havsnivå, istid, breda ut sig, trycka ner, nedisning, mellanistid, forskningsstation, borra, iskärna och luftbubbla.",
- "descriptionJa": "{氷床|ひょうしょう}：{氷床|ひょうしょう}、{氷|こおり}の{覆|おお}い、{大陸|たいりく}、キロメートル、{極地|きょくち}、{海面|かいめん}、{氷河期|ひょうがき}、{広|ひろ}がる、{押|お}し{下|さ}げる、{氷河|ひょうが}に{覆|おお}われること、{間氷期|かんぴょうき}、{研究基地|けんきゅうきち}、{穴|あな}をあける、{氷床|ひょうしょう}コア、{気泡|きほう}。",
+ "descriptionSv": "Du lär dig vad en inlandsis är, hur isen täckte Skandinavien under istiden och hur forskare kan läsa klimatet i gammal is.",
+ "descriptionJa": "{氷床|ひょうしょう}とは{何|なに}か、{氷河期|ひょうがき}に{氷|こおり}がスカンジナビアをどのように{覆|おお}っていたか、そして{研究者|けんきゅうしゃ}が{古|ふる}い{氷|こおり}から{昔|むかし}の{気候|きこう}をどのように{読|よ}み{取|と}るかを{学|まな}びます。",
  "categoryId": "R05-A01-T05",
  "tags": [
   "natur",
@@ -87,7 +87,7 @@
    "– I dag finns det bara två inlandsisar på jorden, fortsätter Lena. Den ena ligger i Antarktis och den andra på Grönland, och båda ligger i polarområdena. Om all is på Grönland smälte skulle havsnivån bli ungefär sju meter högre. I Antarktis finns det ännu mycket mer is.",
    "Under den senaste istiden hade en inlandsis brett ut sig över hela Skandinavien. Den var upp till tre kilometer tjock. Isen var så tung att den tryckte ner jordskorpan flera hundra meter.",
    "– Jorden har haft många istider, säger Lena. Mellan dem har det varit varmare perioder som kallas mellanistider. Den senaste nedisningen tog slut för ungefär 11 700 år sedan. Vi lever alltså just nu i en mellanistid.",
-   "Hur vet man allt det här? På forskningsstationer i Antarktis borrar forskare upp långa iskärnor. I isen finns det små luftbubblor med luft från den tid då snön föll. Den äldsta iskärnan visar hur klimatet var för 800 000 år sedan."
+   "Hur vet man allt det här? På forskningsstationer i Antarktis borrar forskare upp långa iskärnor. I isen finns det små luftbubblor med luft från den tid då snön föll. En lång iskärna från Antarktis visar hur klimatet har varit under de senaste 800 000 åren."
   ],
   "questions": [
    {
@@ -155,12 +155,36 @@
    }
   ],
   "factSources": [
-   "I dag finns två inlandsisar: Antarktis och Grönland. Den antarktiska isen är som tjockast nästan 4,8 km (Nationalencyklopedin, NSIDC).",
-   "Om hela Grönlandsisen smälte skulle havsnivån stiga med omkring 7 meter; den antarktiska isen motsvarar omkring 58 meter (IPCC, NSIDC).",
-   "Under den senaste istiden (Weichsel, ca 115 000–11 700 år sedan) täckte en inlandsis hela Skandinavien och var som tjockast omkring 3 km; dess tyngd tryckte ner jordskorpan flera hundra meter (SGU).",
-   "Vi lever i en mellanistid (holocen) som började för omkring 11 700 år sedan.",
-   "Iskärnor från Antarktis (EPICA Dome C) innehåller luftbubblor och visar klimatet under omkring 800 000 år.",
-   "Yuki och glaciologen Lena är påhittade personer."
+   {
+    "text": "I dag finns två inlandsisar: Antarktis och Grönland. Den antarktiska isen är som tjockast nästan 4,8 km.",
+    "source": "Nationalencyklopedin (inlandsis); NSIDC",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Om hela Grönlandsisen smälte skulle havsnivån stiga med omkring 7 meter; den antarktiska isen motsvarar omkring 58 meter.",
+    "source": "IPCC AR6 (2021); NSIDC",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Under den senaste istiden (Weichsel, ca 115 000–11 700 år sedan) täckte inlandsisen hela Skandinavien och var som tjockast omkring 3 km; tyngden tryckte ner jordskorpan flera hundra meter.",
+    "source": "SGU, Sveriges geologiska undersökning (istiden, landhöjning)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den nuvarande mellanistiden (holocen) började för omkring 11 700 år sedan.",
+    "source": "SGU, Sveriges geologiska undersökning; Nationalencyklopedin (holocen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Iskärnan från EPICA Dome C i Antarktis visar klimatet under omkring 800 000 år. Projektet Beyond EPICA nådde 2025 is som är över 1,2 miljoner år gammal; analyserna pågår.",
+    "source": "EPICA (Nature 2004); Beyond EPICA – Oldest Ice (januari 2025)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +195,6 @@
    "Vad händer med städerna vid kusten om havsnivån blir högre?",
    "Vad tycker du är mest spännande med iskärnor?"
   ]
- }
+ },
+ "standard": 2
 }

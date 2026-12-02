@@ -8,7 +8,7 @@
  * down, a slide moves along the slope. Abstract adjectives are small symbolic scenes: the coloured idea dominates
  * and a grey copy stands beside it as contrast. Digits only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -166,7 +166,7 @@ export const SOIL_MOTIFS: Record<string, Svg> = {
     greyed(path('M88 48 L96 48 L116 112 L80 112 Z', '#d0c8b8', C.ink, 1.2), dots(82, 50, 32, 62, 50, '#8a8070', 251, 1)), line('M4 48 L116 48', C.ink, 1)),
   /** avsätta (2): a river flows from the left into a calm lake; where the water slows down, fine grains sink (small arrows) and settle on the bottom in a growing layer, ringed in orange. */
   'jord.avsätta.2': all(bg(SKY), rect(4, 40, 112, 72, '#b8dcef', 0, null), path('M4 40 L40 40 L40 62 L4 62 Z', WATER2, null), arrow(8, 50, 34, 50, C.white, 2.4), dots(8, 44, 30, 14, 20, SAND2, 71, 1.1),
-    ...[[52, 54], [64, 60], [76, 64], [90, 68]].map(([x, y]) => all(circle(x!, y!, 1.4, SAND2, null), arrow(x!, y! + 3, x!, y! + 12, '#6f7680', 1.4))),
+    moving('jord-avsatta', '0%{transform:translate(0,-8px);opacity:.2}100%{transform:translate(0,0);opacity:1}', { dur: 2.4 }, ...[[52, 54], [64, 60], [76, 64], [90, 68]].map(([x, y]) => all(circle(x!, y!, 1.4, SAND2, null), arrow(x!, y! + 3, x!, y! + 12, '#6f7680', 1.4)))),
     path('M40 112 L40 96 C60 88 90 90 116 94 L116 112 Z', SAND, C.ink, 1.2), path('M40 96 C60 88 90 90 116 94 L116 100 C90 96 60 94 40 102 Z', SAND2, null), dots(40, 92, 76, 20, 60, '#a8844a', 73, 0.8), ring(80, 96, 30, 7),
     rect(4, 62, 36, 50, '#a89878', 0, C.ink, 1), rect(4, 36, 112, 4, GRASS, 0, C.ink, 0.9)),
   /** dränera: a field cut open with a perforated pipe lying in the soil; water drops seep into the pipe and run out of its end into a ditch, arrows showing the way. */
