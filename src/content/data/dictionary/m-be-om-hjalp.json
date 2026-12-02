@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjälpa-till",
@@ -84,7 +88,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjälpas-åt",
@@ -129,7 +137,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ställa-upp",
@@ -205,9 +217,9 @@
     },
     {
      "id": "s.ställa-upp.3",
-     "ja": "（{競技|きょうぎ}や{選挙|せんきょ}に）{出|で}る、{参加|さんか}する",
-     "defSv": "Vara med i en match, ett lopp eller ett val.",
-     "defJa": "{試合|しあい}やレース、{選挙|せんきょ}に{参加|さんか}する。",
+     "ja": "（{競技|きょうぎ}や{選挙|せんきょ}に）{出|で}る",
+     "defSv": "Vara med och springa eller spela mot andra, eller vara med i ett val.",
+     "defJa": "{競走|きょうそう}や{試合|しあい}、{選挙|せんきょ}に{参加|さんか}する。",
      "concept": false,
      "examples": [
       {
@@ -253,6 +265,10 @@
       {
        "sv": "Alla högg i och bar möbler.",
        "ja": "みんなで{手|て}を{貸|か}して{家具|かぐ}を{運|はこ}びました。"
+      },
+      {
+       "sv": "Om alla hugger i är vi klara på en timme.",
+       "ja": "みんなで{取|と}りかかれば、1{時間|じかん}で{終|お}わります。"
       }
      ],
      "grammarNotes": [
@@ -272,9 +288,22 @@
      "explanation": {
       "sv": "Att hugga i betyder att man börjar hjälpa till med ett arbete, ofta något tungt, med energi. ”Alla högg i” betyder att alla hjälpte till direkt. Det är vardagligt.",
       "ja": "「hugga i」は、よく{重|おも}い{仕事|しごと}を、{元気|げんき}よく{手伝|てつだ}い{始|はじ}めることです。「みんなが{手|て}を{貸|か}した」は、みんながすぐに{手伝|てつだ}ったという{意味|いみ}です。くだけた{言葉|ことば}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Hugga i är något man gör, ofta när arbetet är tungt. Hjälpsam är ett adjektiv om en person som gärna hjälper.",
+      "ja": "hugga i は、{特|とく}に{重|おも}い{仕事|しごと}のときに{手|て}を{貸|か}す{動作|どうさ}です。hjälpsam は、よく{手伝|てつだ}ってくれる{人|ひと}を{表|あらわ}す{形容詞|けいようし}です。"
+     },
+     "collocations": [
+      "alla hugger i",
+      "hugga i med flytten"
+     ],
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tjänst-favor",
@@ -336,8 +365,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tjänst-favor.3",
+     "ja": "{職|しょく}、ポスト",
+     "defSv": "Ett arbete som man har på en arbetsplats.",
+     "defJa": "{職場|しょくば}での{仕事|しごと}の{地位|ちい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick en tjänst som lärare.",
+       "ja": "{彼女|かのじょ}は{教師|きょうし}の{職|しょく}に{就|つ}きました。"
+      }
+     ],
+     "labelSv": "arbete",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.be-om-en-tjänst",
@@ -378,7 +429,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.erbjuda-sig",
@@ -419,7 +474,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjälpsam",
@@ -455,7 +514,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tacksam",
@@ -482,6 +545,7 @@
        "ja": "{手伝|てつだ}ってくれて{本当|ほんとう}に{感謝|かんしゃ}しています。"
       }
      ],
+     "labelSv": "vill tacka",
      "tags": [
       "vardag",
       "problem",
@@ -490,8 +554,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tacksam.2",
+     "ja": "やりがいのある、{楽|らく}によい{結果|けっか}が{出|で}る",
+     "defSv": "Som ger bra resultat utan mycket arbete.",
+     "defJa": "あまり{苦労|くろう}しなくても、よい{結果|けっか}が{出|で}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tomater är tacksamma att odla.",
+       "ja": "トマトは{育|そだ}てやすくて、よく{実|みの}ります。"
+      }
+     ],
+     "labelSv": "ger bra resultat",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klara-sig-själv",
@@ -532,7 +618,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.till-besvär",
@@ -562,9 +652,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Uttrycket används mest med vara: Jag vill inte vara till besvär. Man säger det för att vara artig när man ber om hjälp.",
+      "ja": "この{表現|ひょうげん}はたいてい vara といっしょに{使|つか}います：「ご{迷惑|めいわく}をかけたくありません」。{助|たす}けを{頼|たの}むとき、{礼儀正|れいぎただ}しくするために{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tacka-för-hjälpen",
@@ -605,7 +703,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.det-var-så-lite",
@@ -637,7 +739,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ingen-orsak",
@@ -669,7 +775,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -435,6 +435,12 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **0.66, fakta (kontrollerade bara mot sökträffar, andrahandskällor eller regeltext):** midnattssolen norr om polcirkeln (grundläggande geografi), "mörkt redan klockan tre" i Umeå i november (ungefärligt), kroppkakor och landskapen (NE), motorbåt väjer för segelbåt (COLREG regel 18, inte en sida hos Transportstyrelsen), dykcertifikat och hälsoformulär (dykutbildares kursinformation, UHMS/RSTC); öppettider och avgifter i texterna är påhittade och gäller påhittade platser
 - **0.66, bilder:** i `travelCulture.ts` får figurer med långt hår en mörk yta under hakan som kan se ut som skägg (filens gemensamma huvudfunktion; inte ändrad, eftersom flera bilder redan var godkända)
 
+- **B6 Tid & vardagsrutiner (R01-A04), svenska:**
+  - nya betydelser att granska: *strul*/*strula* (kort kärleksrelation, vardagligt; kan tas bort), *nolla* om en person (markerad som elak), *tacksam* ("Tomater är tacksamma att odla"), *skriva upp* (priser), *smita från disken* (B2), *följa med* (förstå; överlappar *hänga med*), *på sin plats* ("Ett tack är på sin plats"), *analog.2* och *därefter.2* (C1, formella), *pendling.2* (i temperaturen), *lämna in.2* (gå sönder, vardagligt)
+  - `synonyms: related` i stället för en mening om förväxlingsordet: *storhelg*–*avvikande*, *glömska*–*Alzheimers sjukdom*
+  - bilden *rut.snooza* har sedan tidigare texten "+10"
+- **B6 R01-A04, japanska:** glosorna för *inställd på* (覚悟している), *gå hem* (受ける) och *lägga sig.1* (寝る、床につく)
+- **B6 R01-A04, fakta:** shinkansen upp till 320 km/h (JR East; inte uppslaget under arbetet), tatamins yta avrundad till 1,5–1,8 m² (JIS A 5902; standardmåtten cirka 1,45–1,82 m²)
 - **B6 Matematikens grunder (R06-A01, 2026-12-02):**
   - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *gå jämnt upp* (om pengar), *avrundning* (avslutning), *stämma.3*/*.4* (domstol, stämma träff) som betydelser under verbet, *data* (vardagligt för dator), *förtecken.2* och *exponent.2* (formella), *högst.2* (= mycket, satt till B2)
   - *kvadrat* (s.kvadrat.2 "i kvadrat") och posten *i kvadrat* överlappar

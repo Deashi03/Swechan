@@ -33,7 +33,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.höjd",
@@ -91,7 +95,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tjocklek",
@@ -117,6 +125,10 @@
       {
        "sv": "Isens tjocklek är tio centimeter.",
        "ja": "{氷|こおり}の{厚|あつ}さは10センチです。"
+      },
+      {
+       "sv": "Tjockleken på väggen är 20 centimeter.",
+       "ja": "{壁|かべ}の{厚|あつ}さは20センチです。"
       }
      ],
      "tags": [
@@ -128,9 +140,17 @@
      "explanation": {
       "sv": "Tjocklek är hur tjockt något är, till exempel en bok, en vägg eller isen på en sjö. På vintern är det viktigt att veta isens tjocklek innan man går ut på den.",
       "ja": "「tjocklek」は、{本|ほん}や{壁|かべ}、{湖|みずうみ}の{氷|こおり}などがどれだけ{厚|あつ}いかです。{冬|ふゆ}は、{氷|こおり}の{上|うえ}に{出|で}る{前|まえ}にその{厚|あつ}さを{知|し}ることが{大切|たいせつ}です。"
-     }
+     },
+     "collocations": [
+      "isens tjocklek",
+      "mäta tjockleken"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.millimeter",
@@ -205,7 +225,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kilometer",
@@ -240,7 +264,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mil",
@@ -268,6 +296,7 @@
        "ja": "ウプサラまで50キロです。"
       }
      ],
+     "labelSv": "svensk mil",
      "usageNote": {
       "sv": "En svensk mil är tio kilometer. Det är inte samma sak som på engelska.",
       "ja": "スウェーデンのmilは10キロ。{英語|えいご}のマイルとは{違|ちが}う。"
@@ -278,8 +307,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.mil.2",
+     "ja": "マイル",
+     "defSv": "Engelsk mil: ett mått som är ungefär 1,6 kilometer.",
+     "defJa": "{英米|えいべい}の{距離|きょり}の{単位|たんい}で、{約|やく}1.6キロ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I USA mäter man vägar i engelska mil.",
+       "ja": "アメリカでは{道|みち}の{距離|きょり}をマイルで{測|はか}ります。"
+      }
+     ],
+     "labelSv": "engelsk mil",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avstånd",
@@ -307,14 +358,41 @@
        "ja": "{海辺|うみべ}までの{距離|きょり}は{短|みじか}いです。"
       }
      ],
+     "labelSv": "mellan platser",
      "tags": [
       "mått"
      ],
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.avstånd.2",
+     "ja": "〜から{距離|きょり}を{置|お}く",
+     "defSv": "Ta avstånd från: visa att man inte håller med om något och inte vill ha med det att göra.",
+     "defJa": "{賛成|さんせい}しないこと、{関|かか}わりたくないことをはっきり{示|しめ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon tog avstånd från det han sa.",
+       "ja": "{彼女|かのじょ}は{彼|かれ}の{言|い}ったことから{距離|きょり}を{置|お}きました。"
+      }
+     ],
+     "labelSv": "ta avstånd",
+     "usageNote": {
+      "sv": "Används i uttrycket ta avstånd från något.",
+      "ja": "ta avstånd från（〜から{距離|きょり}を{置|お}く）という{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sträcka",
@@ -407,6 +485,10 @@
       {
        "sv": "Affären ligger på gångavstånd.",
        "ja": "{店|みせ}は{歩|ある}いて{行|い}ける{距離|きょり}です。"
+      },
+      {
+       "sv": "Skolan ligger inom gångavstånd.",
+       "ja": "{学校|がっこう}は{歩|ある}いて{行|い}ける{距離|きょり}にあります。"
       }
      ],
      "tags": [
@@ -418,9 +500,17 @@
      "explanation": {
       "sv": "Gångavstånd betyder att något ligger så nära att man kan gå dit, ofta inom tio eller femton minuter. Det står ofta i bostadsannonser: ”Skolan ligger på gångavstånd.”",
       "ja": "「gångavstånd」は、よく10〜15{分|ふん}{以内|いない}で{歩|ある}いて{行|い}けるほど{近|ちか}いという{意味|いみ}です。{住宅|じゅうたく}{広告|こうこく}によく「{学校|がっこう}は{徒歩圏内|とほけんない}」と{書|か}いてあります。"
-     }
+     },
+     "collocations": [
+      "på gångavstånd",
+      "inom gångavstånd från stationen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ett-stenkast",
@@ -441,6 +531,10 @@
       {
        "sv": "Havet ligger ett stenkast härifrån.",
        "ja": "{海|うみ}はここからすぐ{近|ちか}くです。"
+      },
+      {
+       "sv": "Vi bor bara ett stenkast från havet.",
+       "ja": "{私|わたし}たちは{海|うみ}のすぐ{近|ちか}くに{住|す}んでいます。"
       }
      ],
      "tags": [
@@ -452,9 +546,17 @@
      "explanation": {
       "sv": "Ett stenkast betyder mycket nära, så nära att man nästan skulle kunna kasta en sten dit. Man säger till exempel att havet ligger ett stenkast från huset.",
       "ja": "「ett stenkast」は、{石|いし}を{投|な}げれば{届|とど}きそうなほどすぐ{近|ちか}いという{意味|いみ}です。「{海|うみ}は{家|いえ}から{目|め}と{鼻|はな}の{先|さき}だ」のように{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "ett stenkast från",
+      "bara ett stenkast bort"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-håll",
@@ -482,9 +584,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På håll säger varifrån man ser eller hör något: från ett ställe långt borta. Motsatsen är på nära håll.",
+      "ja": "på håll は、どこから{見|み}たり{聞|き}いたりするかを{表|あらわ}します：{遠|とお}くの{場所|ばしょ}から。{反対|はんたい}は på nära håll（{近|ちか}くから）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.längs-med",
@@ -512,9 +622,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Längs med används när man går eller när något ligger bredvid en lång sak, till exempel en väg, en strand eller en vägg. Man kan också säga bara längs.",
+      "ja": "längs med は、{道|みち}や{浜|はま}、{壁|かべ}など{長|なが}いものの{横|よこ}を{歩|ある}くときや、そこに{何|なに}かがあるときに{使|つか}います。längs だけでも{言|い}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.linjal",
@@ -549,7 +667,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mäta-upp",
@@ -593,7 +715,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -28,7 +28,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klockslag",
@@ -63,7 +67,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidpunkt",
@@ -98,7 +106,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvart-över",
@@ -128,7 +140,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvart-i",
@@ -158,7 +174,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fem-över",
@@ -188,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fem-i",
@@ -218,7 +242,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halv-tre",
@@ -252,7 +280,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.midnatt",
@@ -287,7 +319,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mitt-på-dagen",
@@ -317,7 +353,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.analog",
@@ -342,8 +382,13 @@
       {
        "sv": "Barnen lär sig läsa en analog klocka.",
        "ja": "{子|こ}どもたちはアナログ{時計|どけい}の{読|よ}み{方|かた}を{習|なら}います。"
+      },
+      {
+       "sv": "Min farfar har en analog klocka på väggen.",
+       "ja": "{祖父|そふ}は{壁|かべ}にアナログの{時計|とけい}をかけています。"
       }
      ],
+     "labelSv": "inte digital",
      "tags": [
       "tid"
      ],
@@ -353,9 +398,37 @@
      "explanation": {
       "sv": "En analog klocka har visare som går runt, i stället för att bara visa siffror. Ordet analog används också om saker som inte fungerar med dator, till exempel papperskalendrar och vanliga foton.",
       "ja": "「analog」な{時計|とけい}は、{数字|すうじ}だけを{表示|ひょうじ}するのではなく、{回|まわ}る{針|はり}があります。{紙|かみ}のカレンダーやふつうの{写真|しゃしん}など、デジタルでないものにも{使|つか}います。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "en analog klocka",
+      "analog teknik"
+     ]
+    },
+    {
+     "id": "s.analog.2",
+     "ja": "{類似|るいじ}の、{相当|そうとう}する",
+     "defSv": "Som liknar något annat och fungerar på samma sätt.",
+     "defJa": "{他|ほか}のものに{似|に}ていて、{同|おな}じように{働|はたら}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den nya regeln är analog med den gamla.",
+       "ja": "{新|あたら}しい{規則|きそく}は{古|ふる}い{規則|きそく}と{同|おな}じような{内容|ないよう}です。"
+      }
+     ],
+     "labelSv": "liknande",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.digital",
@@ -380,6 +453,10 @@
       {
        "sv": "På mobilen är klockan digital.",
        "ja": "{携帯|けいたい}の{時計|とけい}はデジタルです。"
+      },
+      {
+       "sv": "Ugnen har en digital klocka.",
+       "ja": "オーブンにはデジタルの{時計|とけい}がついています。"
       }
      ],
      "labelSv": "klocka",
@@ -392,7 +469,11 @@
      "explanation": {
       "sv": "Digital betyder att något visar information med siffror eller fungerar med en dator. En digital klocka visar till exempel 14:30. I dag är mycket digitalt, som böcker och kvitton.",
       "ja": "「digital」は、{数字|すうじ}で{情報|じょうほう}を{表示|ひょうじ}したり、コンピューターで{動|うご}いたりするという{意味|いみ}です。デジタル{時計|どけい}は「14:30」のように{表示|ひょうじ}します。{今|いま}は{本|ほん}やレシートなど{多|おお}くのものがデジタルです。"
-     }
+     },
+     "collocations": [
+      "en digital klocka",
+      "digitala siffror"
+     ]
     },
     {
      "id": "s.digital.2",
@@ -420,7 +501,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.urtavla",
@@ -446,6 +531,10 @@
       {
        "sv": "Urtavlan är vit med svarta siffror.",
        "ja": "{文字盤|もじばん}は{白|しろ}で{数字|すうじ}は{黒|くろ}です。"
+      },
+      {
+       "sv": "Klockan har en stor, rund urtavla.",
+       "ja": "その{時計|とけい}には{大|おお}きくて{丸|まる}い{文字盤|もじばん}があります。"
       }
      ],
      "tags": [
@@ -457,9 +546,17 @@
      "explanation": {
       "sv": "Urtavlan är framsidan på en klocka med visare, där siffrorna eller strecken för timmarna sitter. Visarna går runt över urtavlan.",
       "ja": "「urtavla」は、{針|はり}のある{時計|とけい}の{表|おもて}の{部分|ぶぶん}で、{時間|じかん}を{示|しめ}す{数字|すうじ}や{目盛|めも}りがあります。{針|はり}はその{上|うえ}を{回|まわ}ります。"
-     }
+     },
+     "collocations": [
+      "en rund urtavla",
+      "siffrorna på urtavlan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidszon",
@@ -485,6 +582,10 @@
       {
        "sv": "Sverige och Japan ligger i olika tidszoner.",
        "ja": "スウェーデンと{日本|にほん}は{違|ちが}うタイムゾーンにあります。"
+      },
+      {
+       "sv": "När man flyger till Japan byter man tidszon.",
+       "ja": "{日本|にほん}へ{飛行機|ひこうき}で{行|い}くと、{時間帯|じかんたい}が{変|か}わります。"
       }
      ],
      "tags": [
@@ -496,9 +597,17 @@
      "explanation": {
       "sv": "En tidszon är ett område på jorden där alla har samma tid på klockan. När man reser från Sverige till Japan byter man tidszon, och klockan i Japan är sju eller åtta timmar före.",
       "ja": "「tidszon」は、{地球上|ちきゅうじょう}でみんなの{時計|とけい}が{同|おな}じ{時刻|じこく}になる{地域|ちいき}です。スウェーデンから{日本|にほん}に{行|い}くと{時間帯|じかんたい}が{変|か}わり、{日本|にほん}は7〜8{時間|じかん}{進|すす}んでいます。"
-     }
+     },
+     "collocations": [
+      "byta tidszon",
+      "i en annan tidszon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-slaget",
@@ -526,9 +635,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man säger det efter ett klockslag, till exempel ”klockan sju på slaget”. Det visar att någon inte kommer en enda minut för sent.",
+      "ja": "「klockan sju på slaget」のように、{時刻|じこく}のあとに{言|い}います。1{分|ぷん}も{遅|おく}れないことを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

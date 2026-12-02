@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.göromål",
@@ -60,6 +64,10 @@
       {
        "sv": "Helgen är full av göromål.",
        "ja": "{週末|しゅうまつ}は{用事|ようじ}でいっぱいです。"
+      },
+      {
+       "sv": "Han har många göromål innan resan.",
+       "ja": "{彼|かれ}は{旅行|りょこう}の{前|まえ}にたくさん{用事|ようじ}があります。"
       }
      ],
      "tags": [
@@ -72,9 +80,18 @@
      "explanation": {
       "sv": "Göromål är saker som man måste göra, ofta små och vardagliga, som att handla, tvätta och betala räkningar. Ordet är lite gammaldags och formellt.",
       "ja": "「göromål」は、{買|か}い{物|もの}・{洗濯|せんたく}・{支払|しはら}いなど、しなければならない、よく{小|ちい}さな{日常|にちじょう}の{用事|ようじ}です。{少|すこ}し{古風|こふう}で{改|あらた}まった{言葉|ことば}です。"
-     }
+     },
+     "collocations": [
+      "vardagliga göromål",
+      "praktiska göromål",
+      "en massa göromål"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.punktlista",
@@ -100,6 +117,10 @@
       {
        "sv": "Hon skriver allt som en punktlista.",
        "ja": "{彼女|かのじょ}はすべてを{箇条書|かじょうが}きにします。"
+      },
+      {
+       "sv": "Gör en punktlista med tre saker.",
+       "ja": "{三|みっ}つのことを{箇条書|かじょうが}きにしてください。"
       }
      ],
      "tags": [
@@ -112,9 +133,17 @@
      "explanation": {
       "sv": "En punktlista är en lista där varje rad börjar med en liten punkt eller ett streck. Den gör en text lätt att läsa snabbt. Man använder den ofta i listor över saker som man ska göra.",
       "ja": "「punktlista」は、{各行|かくぎょう}が{小|ちい}さな{点|てん}や{線|せん}で{始|はじ}まるリストです。{文章|ぶんしょう}をさっと{読|よ}みやすくします。やることリストによく{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "göra en punktlista",
+      "en kort punktlista"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skriva-upp",
@@ -144,6 +173,7 @@
        "ja": "{書|か}き{留|と}めておきなさい、でないと{忘|わす}れますよ。"
       }
      ],
+     "labelSv": "anteckna",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -158,8 +188,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.skriva-upp.2",
+     "ja": "（{数字|すうじ}を）{上|あ}げる",
+     "defSv": "Göra en siffra högre, till exempel ett pris.",
+     "defJa": "{値段|ねだん}などの{数字|すうじ}を{高|たか}くする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "De har skrivit upp priserna i butiken.",
+       "ja": "その{店|みせ}は{値段|ねだん}を{上|あ}げました。"
+      }
+     ],
+     "labelSv": "höja",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.anteckna",
@@ -199,7 +251,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.anteckning",
@@ -235,7 +291,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glömma-bort",
@@ -281,7 +341,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bocka-av",
@@ -326,7 +390,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uträtta",
@@ -353,8 +421,13 @@
       {
        "sv": "Jag har några ärenden att uträtta på stan.",
        "ja": "{町|まち}で{済|す}ませる{用事|ようじ}がいくつかあります。"
+      },
+      {
+       "sv": "Hon uträttade allt hon skulle på en timme.",
+       "ja": "{彼女|かのじょ}は1{時間|じかん}でするべきことを{全部|ぜんぶ}{済|す}ませました。"
       }
      ],
+     "labelSv": "ärende",
      "frame": {
       "subject": "Hon",
       "complement": "ärendena"
@@ -369,9 +442,35 @@
      "explanation": {
       "sv": "Att uträtta betyder att man gör något som behöver göras, ofta ett ärende, till exempel på posten eller banken. Ordet är lite formellt; man säger ofta ”uträtta ärenden”.",
       "ja": "「uträtta」は、{郵便局|ゆうびんきょく}や{銀行|ぎんこう}での{用事|ようじ}など、しなければならないことを{済|す}ませることです。{少|すこ}し{改|あらた}まった{言葉|ことば}で、よく「uträtta ärenden」と{言|い}います。"
-     }
+     },
+     "collocations": [
+      "uträtta ärenden",
+      "uträtta något på stan"
+     ]
+    },
+    {
+     "id": "s.uträtta.2",
+     "ja": "{成|な}し{遂|と}げる",
+     "defSv": "Lyckas göra mycket eller något viktigt.",
+     "defJa": "たくさんのことや{大切|たいせつ}なことをやり{遂|と}げる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har uträttat mycket i sitt liv.",
+       "ja": "{彼女|かのじょ}は{人生|じんせい}でたくさんのことを{成|な}し{遂|と}げました。"
+      }
+     ],
+     "labelSv": "åstadkomma",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ärenderunda",
@@ -397,6 +496,10 @@
       {
        "sv": "På lördag gör vi en ärenderunda.",
        "ja": "{土曜日|どようび}に{用事|ようじ}を{済|す}ませに{回|まわ}ります。"
+      },
+      {
+       "sv": "Ärenderundan tog två timmar.",
+       "ja": "{用事|ようじ}を{済|す}ませて{回|まわ}るのに2{時間|じかん}かかりました。"
       }
      ],
      "tags": [
@@ -409,9 +512,17 @@
      "explanation": {
       "sv": "En ärenderunda är när man går eller åker runt och gör flera ärenden på en gång, till exempel hämtar ett paket, handlar och lämnar tillbaka en bok.",
       "ja": "「ärenderunda」は、{荷物|にもつ}を{受|う}け{取|と}って、{買|か}い{物|もの}をして、{本|ほん}を{返|かえ}すなど、{一度|いちど}にいくつもの{用事|ようじ}を{済|す}ませて{回|まわ}ることです。"
-     }
+     },
+     "collocations": [
+      "göra en ärenderunda",
+      "en snabb ärenderunda"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.veckohandla",
@@ -438,6 +549,10 @@
       {
        "sv": "Vi veckohandlar på fredagar.",
        "ja": "{金曜日|きんようび}に{一週間分|いっしゅうかんぶん}をまとめ{買|が}いします。"
+      },
+      {
+       "sv": "I går veckohandlade vi för tusen kronor.",
+       "ja": "{昨日|きのう}は1000クローナ{分|ぶん}、{一週間分|いっしゅうかんぶん}をまとめ{買|が}いしました。"
       }
      ],
      "frame": {
@@ -453,9 +568,17 @@
      "explanation": {
       "sv": "Att veckohandla betyder att man köper mat för en hel vecka på en gång, ofta efter en lista och en plan för veckans middagar. Många familjer veckohandlar på helgen.",
       "ja": "「veckohandla」は、よくリストや{一週間|いっしゅうかん}の{献立|こんだて}に{合|あ}わせて、{一週間分|いっしゅうかんぶん}の{食料|しょくりょう}をまとめて{買|か}うことです。{週末|しゅうまつ}にする{家族|かぞく}が{多|おお}いです。"
-     }
+     },
+     "collocations": [
+      "veckohandla på nätet",
+      "veckohandla efter en lista"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.steg-för-steg",
@@ -484,9 +607,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man gör en sak färdig innan man börjar med nästa. Det är ett bra sätt när något känns stort eller svårt.",
+      "ja": "{一|ひと}つのことを{終|お}えてから{次|つぎ}を{始|はじ}めます。{大|おお}きなことや{難|むずか}しいことをするときによい{方法|ほうほう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rimlig",
@@ -513,6 +644,10 @@
       {
        "sv": "Tio saker på en dag är inte rimligt.",
        "ja": "1{日|にち}に10{個|こ}は{無理|むり}です。"
+      },
+      {
+       "sv": "Det låter rimligt.",
+       "ja": "それは{妥当|だとう}だと{思|おも}います。"
       }
      ],
      "tags": [
@@ -525,9 +660,22 @@
      "explanation": {
       "sv": "Rimlig betyder att något är lagom och möjligt, varken för mycket eller för lite. Ett rimligt pris är inte för dyrt, och en rimlig plan går att göra i verkligheten.",
       "ja": "「rimlig」は、{多|おお}すぎも{少|すく}なすぎもせず、ほどよく、できて、{筋|すじ}が{通|とお}っているという{意味|いみ}です。{妥当|だとう}な{値段|ねだん}は{高|たか}すぎず、{無理|むり}のない{計画|けいかく}は{実行|じっこう}できます。"
+     },
+     "collocations": [
+      "ett rimligt pris",
+      "en rimlig plan",
+      "inom rimlig tid"
+     ],
+     "usageNote": {
+      "sv": "En rimlig att göra-lista har så få saker att man hinner bocka av alla.",
+      "ja": "{無理|むり}のない「att göra-lista」（やることリスト）は、{全部|ぜんぶ}にチェックを{入|い}れられる（bocka av）くらい{項目|こうもく}が{少|すく}ないものです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.struktur",
@@ -553,6 +701,10 @@
       {
        "sv": "En lista ger dagen struktur.",
        "ja": "リストがあると{一日|いちにち}にまとまりができます。"
+      },
+      {
+       "sv": "Texten saknar struktur.",
+       "ja": "その{文章|ぶんしょう}にはまとまりがありません。"
       }
      ],
      "tags": [
@@ -565,9 +717,18 @@
      "explanation": {
       "sv": "Struktur betyder ordning i hur något är byggt, gjort eller planerat. En text med bra struktur är lätt att följa, och en dag med struktur har en tydlig plan.",
       "ja": "「struktur」は、{何|なに}かの{組|く}み{立|た}てや{作|つく}り、{計画|けいかく}の{秩序|ちつじょ}です。{構成|こうせい}のよい{文章|ぶんしょう}はわかりやすく、まとまりのある{一日|いちにち}にははっきりした{予定|よてい}があります。"
-     }
+     },
+     "collocations": [
+      "ge struktur",
+      "en tydlig struktur",
+      "sakna struktur"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överblick",
@@ -593,6 +754,10 @@
       {
        "sv": "Med en lista får jag överblick.",
        "ja": "リストがあると{全体|ぜんたい}が{見|み}えます。"
+      },
+      {
+       "sv": "Från berget hade vi överblick över hela staden.",
+       "ja": "{山|やま}の{上|うえ}から{町全体|まちぜんたい}が{見渡|みわた}せました。"
       }
      ],
      "tags": [
@@ -605,9 +770,18 @@
      "explanation": {
       "sv": "Överblick betyder att man ser helheten och förstår hur allt hänger ihop, utan att titta på varje detalj. En kalender eller lista kan ge en bra överblick över veckan.",
       "ja": "「överblick」は、{細|こま}かいところを{一|ひと}つ{一|ひと}つ{見|み}なくても、{全体|ぜんたい}を{見|み}てすべてのつながりがわかることです。カレンダーやリストは{一週間|いっしゅうかん}の{全体像|ぜんたいぞう}をつかむのに{役立|やくだ}ちます。"
-     }
+     },
+     "collocations": [
+      "få överblick",
+      "ha överblick över",
+      "ge en bra överblick"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

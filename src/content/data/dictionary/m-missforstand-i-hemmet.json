@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.missförstå",
@@ -77,7 +81,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-fel",
@@ -122,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förväxla",
@@ -149,6 +161,10 @@
       {
        "sv": "Hon förväxlade min väska med sin.",
        "ja": "{彼女|かのじょ}は{私|わたし}のかばんを{自分|じぶん}のと{取|と}り{違|ちが}えました。"
+      },
+      {
+       "sv": "Det är lätt att förväxla de två orden.",
+       "ja": "その{二|ふた}つの{言葉|ことば}は{取|と}り{違|ちが}えやすいです。"
       }
      ],
      "frame": {
@@ -166,9 +182,17 @@
      "explanation": {
       "sv": "Att förväxla betyder att man tror att en sak är en annan, ofta för att de är lika. Man kan förväxla två väskor, två namn eller två personer som är lika.",
       "ja": "「förväxla」は、よく{似|に}ているために、あるものを{別|べつ}のものだと{思|おも}ってしまうことです。かばん・{名前|なまえ}・よく{似|に}た{人|ひと}などを{取|と}り{違|ちが}えます。"
-     }
+     },
+     "collocations": [
+      "förväxla två saker",
+      "förväxla något med något annat"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blanda-ihop",
@@ -198,6 +222,7 @@
        "ja": "{私|わたし}は{彼|かれ}らの{名前|なまえ}をよく{混同|こんどう}します。"
       }
      ],
+     "labelSv": "inte hålla isär",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -213,8 +238,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.blanda-ihop.2",
+     "ja": "{混|ま}ぜ{合|あ}わせる",
+     "defSv": "Röra ihop två eller flera saker så att det blir en blandning.",
+     "defJa": "{二|ふた}つ{以上|いじょう}のものを{混|ま}ぜて{一|ひと}つにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Blanda ihop mjöl och socker i en skål.",
+       "ja": "ボウルで{小麦粉|こむぎこ}と{砂糖|さとう}を{混|ま}ぜ{合|あ}わせてください。"
+      }
+     ],
+     "labelSv": "röra ihop",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.höra-fel",
@@ -255,7 +302,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prata-förbi-varandra",
@@ -282,6 +333,10 @@
       {
        "sv": "Vi pratade förbi varandra hela tiden.",
        "ja": "ずっと{話|はなし}がかみ{合|あ}っていませんでした。"
+      },
+      {
+       "sv": "Vi pratade förbi varandra i telefon i tio minuter.",
+       "ja": "{私|わたし}たちは{電話|でんわ}で10{分|ぷん}ほど{話|はなし}がかみ{合|あ}いませんでした。"
       }
      ],
      "frame": {
@@ -298,9 +353,20 @@
      "explanation": {
       "sv": "Om två personer pratar förbi varandra tror de att de pratar om samma sak, men egentligen menar de olika saker. Därför förstår de inte varandra, utan att märka det.",
       "ja": "「prata förbi varandra」は、{二人|ふたり}が{同|おな}じことを{話|はな}していると{思|おも}っていても、{実|じつ}は{違|ちが}うことを{言|い}っている{状態|じょうたい}です。そのため、{気|き}づかないうちにわかり{合|あ}えません。"
-     }
+     },
+     "usageNote": {
+      "sv": "Uttrycket handlar alltid om två eller flera personer: Vi pratade förbi varandra.",
+      "ja": "この{表現|ひょうげん}はいつも{二人|ふたり}{以上|いじょう}について{使|つか}います：「{私|わたし}たちは{話|はなし}がかみ{合|あ}わなかった」。"
+     },
+     "collocations": [
+      "prata förbi varandra en stund"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oklar",
@@ -334,9 +400,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Oklar kan handla om text och tal som är svåra att förstå, men också om saker som ingen vet ännu: Det är oklart när bussen kommer. Motsatsen är klar eller tydlig.",
+      "ja": "oklar は、{分|わ}かりにくい{文章|ぶんしょう}や{話|はなし}だけでなく、まだだれも{知|し}らないことにも{使|つか}います：「バスがいつ{来|く}るかはっきりしない」。{反対|はんたい}は klar や tydlig です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reda-ut",
@@ -366,6 +440,7 @@
        "ja": "これをはっきりさせなければなりません。"
       }
      ],
+     "labelSv": "problem",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -381,8 +456,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.reda-ut.2",
+     "ja": "（もつれた{糸|いと}や{髪|かみ}を）ほどく",
+     "defSv": "Få isär trådar eller hår som har fastnat i varandra.",
+     "defJa": "からまった{糸|いと}や{髪|かみ}をほどく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon redde ut tråden.",
+       "ja": "{彼女|かのじょ}は{糸|いと}のもつれをほどきました。"
+      }
+     ],
+     "labelSv": "trådar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.upprepa",
@@ -424,7 +521,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förtydliga",
@@ -451,6 +552,10 @@
       {
        "sv": "Får jag förtydliga vad jag menar?",
        "ja": "{私|わたし}の{言|い}いたいことをはっきりさせてもいいですか？"
+      },
+      {
+       "sv": "Läraren förtydligade uppgiften för klassen.",
+       "ja": "{先生|せんせい}はクラスに{課題|かだい}をもっとはっきり{説明|せつめい}しました。"
       }
      ],
      "frame": {
@@ -468,9 +573,17 @@
      "explanation": {
       "sv": "Att förtydliga betyder att man säger eller skriver något en gång till på ett tydligare sätt, så att alla förstår. Man kan säga ”får jag förtydliga” på ett möte.",
       "ja": "「förtydliga」は、みんながわかるように、もっとはっきりした{言|い}い{方|かた}でもう{一度|いちど}{言|い}ったり{書|か}いたりすることです。{会議|かいぎ}で「{補足|ほそく}してもいいですか」と{言|い}えます。"
-     }
+     },
+     "collocations": [
+      "förtydliga en fråga",
+      "får jag förtydliga"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppfatta",
@@ -512,7 +625,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.syfta-på",
@@ -539,6 +656,10 @@
       {
        "sv": "Jag vet inte vad du syftar på.",
        "ja": "{何|なん}のことを{言|い}っているのかわかりません。"
+      },
+      {
+       "sv": "Hon syftade på kakan, inte på mjölken.",
+       "ja": "{彼女|かのじょ}はミルクではなく、ケーキのことを{言|い}っていました。"
       }
      ],
      "frame": {
@@ -555,9 +676,17 @@
      "explanation": {
       "sv": "Att syfta på något betyder att man menar just det när man pratar, även om man inte säger det rakt ut. Man frågar ofta vad någon syftar på, när man inte förstår vad personen menar.",
       "ja": "「syfta på」は、はっきり{言|い}わなくても、{話|はな}すときにそのことを{指|さ}しているという{意味|いみ}です。{相手|あいて}の{言|い}いたいことがわからないとき、「{何|なん}のことを{言|い}っているの？」とよく{聞|き}きます。"
-     }
+     },
+     "collocations": [
+      "vad syftar du på?",
+      "syfta på någon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-skämt",
@@ -587,9 +716,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På skämt används när man säger eller gör något för att vara rolig. Motsatsen är på allvar.",
+      "ja": "på skämt は、おもしろくするために{何|なに}かを{言|い}ったりしたりするときに{使|つか}います。{反対|はんたい}は på allvar です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-allvar",
@@ -619,9 +756,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På allvar används när man menar det man säger. Frågan Menar du det på allvar? visar att man blir förvånad.",
+      "ja": "på allvar は、{言|い}ったことを{本当|ほんとう}にそう{思|おも}っているときに{使|つか}います。「{本気|ほんき}で{言|い}ってるの？」と{聞|き}くと、{驚|おどろ}いていることが{伝|つた}わります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

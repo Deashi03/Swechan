@@ -26,14 +26,58 @@
        "ja": "1から10までの{数|かず}を{一|ひと}つ{思|おも}い{浮|う}かべて。"
       }
      ],
+     "labelSv": "nummer",
      "tags": [
       "mått"
      ],
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tal.2",
+     "ja": "スピーチ、{演説|えんぜつ}",
+     "defSv": "Det som någon säger framför många människor, till exempel på en fest.",
+     "defJa": "{大勢|おおぜい}の{人|ひと}の{前|まえ}で{話|はな}すこと。たとえばパーティーでのスピーチ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Pappa höll ett tal på bröllopet.",
+       "ja": "{父|ちち}は{結婚式|けっこんしき}でスピーチをしました。"
+      }
+     ],
+     "labelSv": "på en fest",
+     "collocations": [
+      "hålla ett tal"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
+    },
+    {
+     "id": "s.tal.3",
+     "ja": "{話|はな}すこと、{話|はな}し{言葉|ことば}",
+     "defSv": "Att prata, eller språk som man säger och inte skriver.",
+     "defJa": "{話|はな}すこと。または{書|か}かずに{口|くち}で{言|い}う{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har lättare för tal än för att skriva.",
+       "ja": "{彼|かれ}は{書|か}くより{話|はな}すほうが{得意|とくい}です。"
+      }
+     ],
+     "labelSv": "att prata",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordningstal",
@@ -59,6 +103,10 @@
       {
        "sv": "”Femte” är ett ordningstal.",
        "ja": "「5{番目|ばんめ}」は{序数|じょすう}です。"
+      },
+      {
+       "sv": "I datum använder man ofta ordningstal: den tredje maj.",
+       "ja": "{日付|ひづけ}ではよく{序数|じょすう}を{使|つか}います：「5{月|がつ}3{日|みっか}」。"
       }
      ],
      "tags": [
@@ -70,9 +118,17 @@
      "explanation": {
       "sv": "Ett ordningstal visar plats i en ordning, till exempel första, andra, tredje och femte. Man använder det för datum, våningar och vem som vann: ”den femte maj”, ”andra våningen”.",
       "ja": "「ordningstal」は、1{番目|ばんめ}・2{番目|ばんめ}・3{番目|ばんめ}・5{番目|ばんめ}のように、{順番|じゅんばん}の{位置|いち}を{示|しめ}す{数|かず}です。{日付|ひづけ}・{階|かい}・{順位|じゅんい}などに{使|つか}い、「5{月|がつ}5{日|か}」「2{階|かい}」のように{言|い}います。"
-     }
+     },
+     "collocations": [
+      "ett ordningstal",
+      "skriva ordningstal med siffror"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nolla",
@@ -100,14 +156,42 @@
        "ja": "100{万|まん}にはゼロが6つあります。"
       }
      ],
+     "labelSv": "siffra",
      "tags": [
       "mått"
      ],
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.nolla.2",
+     "ja": "{役立|やくだ}たず",
+     "defSv": "En person som inte betyder något eller inte kan något.",
+     "defJa": "{何|なに}もできない、{大事|だいじ}ではないと{思|おも}われている{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han kände sig som en nolla i laget.",
+       "ja": "{彼|かれ}はチームの{中|なか}で{自分|じぶん}が{役立|やくだ}たずのように{感|かん}じました。"
+      }
+     ],
+     "labelSv": "person",
+     "register": "informal",
+     "usageNote": {
+      "sv": "Ordet är elakt. Säg det inte om andra.",
+      "ja": "{意地悪|いじわる}な{言葉|ことば}です。{人|ひと}に{向|む}かって{言|い}わないようにしましょう。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dussin",
@@ -142,7 +226,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tiotal",
@@ -168,6 +256,10 @@
       {
        "sv": "Ett tiotal personer kom.",
        "ja": "10{人|にん}ほどが{来|き}ました。"
+      },
+      {
+       "sv": "Vi var ett tiotal personer på festen.",
+       "ja": "パーティーには10{人|にん}ぐらいいました。"
       }
      ],
      "labelSv": "ungefär tio",
@@ -180,7 +272,11 @@
      "explanation": {
       "sv": "Ett tiotal betyder ungefär tio, när man inte vet exakt. ”Ett tiotal personer” kan vara åtta eller tolv. Man säger också ”flera tiotal”, alltså ungefär 20–90.",
       "ja": "「ett tiotal」は、{正確|せいかく}にはわからないけれど、だいたい10という{意味|いみ}です。「10{人|にん}ほど」は8{人|にん}でも12{人|にん}でもかまいません。「flera tiotal」は20〜90くらいです。"
-     }
+     },
+     "collocations": [
+      "ett tiotal personer",
+      "ett tiotal år"
+     ]
     },
     {
      "id": "s.tiotal.2",
@@ -214,6 +310,28 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tiotal.3",
+     "ja": "2010{年代|ねんだい}",
+     "defSv": "Tiotalet: åren 2010 till 2019.",
+     "defJa": "2010{年|ねん}から2019{年|ねん}までの10{年間|ねんかん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi flyttade till Stockholm i början av tiotalet.",
+       "ja": "{私|わたし}たちは2010{年代|ねんだい}の{初|はじ}めにストックホルムに{引|ひ}っ{越|こ}しました。"
+      }
+     ],
+     "labelSv": "årtionde",
+     "usageNote": {
+      "sv": "Betydelsen finns bara i bestämd form: tiotalet.",
+      "ja": "この{意味|いみ}では{既知形|きちけい} tiotalet だけを{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
    ],
    "senseInventory": {
@@ -247,9 +365,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Tusentals används när man inte vet det exakta antalet men vill säga att det är väldigt många. På samma sätt säger man hundratals och miljontals.",
+      "ja": "tusentals は、{正確|せいかく}な{数|かず}は{分|わ}からないけれど、とても{多|おお}いと{言|い}いたいときに{使|つか}います。{同|おな}じように hundratals（{何百|なんびゃく}もの）や miljontals（{何百万|なんびゃくまん}もの）とも{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.miljard",
@@ -284,7 +410,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.summa",
@@ -319,7 +449,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.totalt",
@@ -342,14 +476,41 @@
        "ja": "{全部|ぜんぶ}で20{人|にん}でした。"
       }
      ],
+     "labelSv": "allt tillsammans",
      "tags": [
       "mått"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Totalt står ofta när man har räknat ihop flera saker: Totalt blir det 200 kronor. Sammanlagt betyder nästan samma sak.",
+      "ja": "totalt は、いくつかのものを{足|た}したあとによく{使|つか}います：「{全部|ぜんぶ}で200クローナになります」。sammanlagt もほとんど{同|おな}じ{意味|いみ}です。"
      }
+    },
+    {
+     "id": "s.totalt.2",
+     "ja": "まったく、すっかり",
+     "defSv": "Helt, alldeles.",
+     "defJa": "まったく。すっかり。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag glömde totalt bort mötet.",
+       "ja": "{会議|かいぎ}のことをすっかり{忘|わす}れていました。"
+      }
+     ],
+     "labelSv": "helt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sammanlagt",
@@ -377,9 +538,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Sammanlagt används när man lägger ihop flera tal eller mängder. Det betyder nästan samma sak som totalt, men summa är ett substantiv: summan är 200.",
+      "ja": "sammanlagt は、いくつかの{数|かず}や{量|りょう}を{足|た}すときに{使|つか}います。totalt とほとんど{同|おな}じ{意味|いみ}ですが、summa は{名詞|めいし}です：「{合計|ごうけい}は200です」。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räkna-ut",
@@ -409,6 +578,7 @@
        "ja": "いくらになるか{計算|けいさん}してくれる？"
       }
      ],
+     "labelSv": "räkna",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -422,8 +592,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.räkna-ut.2",
+     "ja": "{見当|けんとう}をつける、{分|わ}かる",
+     "defSv": "Förstå något genom att tänka efter.",
+     "defJa": "よく{考|かんが}えて{分|わ}かる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag räknade ut att hon var arg på mig.",
+       "ja": "{彼女|かのじょ}が{私|わたし}に{怒|おこ}っているのだと{分|わ}かりました。"
+      }
+     ],
+     "labelSv": "förstå",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räkna-fel",
@@ -462,7 +654,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flertal",
@@ -488,6 +684,10 @@
       {
        "sv": "Ett flertal elever var sjuka.",
        "ja": "{何人|なんにん}もの{生徒|せいと}が{病気|びょうき}でした。"
+      },
+      {
+       "sv": "Flertalet av eleverna cyklar till skolan.",
+       "ja": "{生徒|せいと}の{大多数|だいたすう}は{自転車|じてんしゃ}で{学校|がっこう}に{行|い}きます。"
       }
      ],
      "tags": [
@@ -499,9 +699,21 @@
      "explanation": {
       "sv": "Ett flertal kan betyda ganska många, flera stycken. ”Ett flertal elever var sjuka” betyder att många, men inte alla, var sjuka. Ordet är lite formellt.",
       "ja": "「ett flertal」は、かなり{多|おお}くの、いくつもの、という{意味|いみ}です。「ett flertal elever var sjuka」は、{全員|ぜんいん}ではないけれど{多|おお}くの{生徒|せいと}が{病気|びょうき}だったという{意味|いみ}です。{少|すこ}し{改|あらた}まった{言葉|ことば}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Ett flertal betyder flera. Flertalet, i bestämd form, betyder de flesta.",
+      "ja": "ett flertal は「いくつかの」という{意味|いみ}です。{既知形|きちけい}の flertalet は「{大多数|だいたすう}」という{意味|いみ}です。"
+     },
+     "collocations": [
+      "ett flertal gånger",
+      "flertalet av eleverna"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tvåsiffrig",
@@ -526,6 +738,10 @@
       {
        "sv": "Leo kan räkna med tvåsiffriga tal.",
        "ja": "レオは2{桁|けた}の{数|かず}の{計算|けいさん}ができます。"
+      },
+      {
+       "sv": "Leo kan redan räkna med tvåsiffriga tal.",
+       "ja": "レオはもう2{桁|けた}の{数|かず}で{計算|けいさん}できます。"
       }
      ],
      "tags": [
@@ -537,9 +753,17 @@
      "explanation": {
       "sv": "Tvåsiffrig betyder att ett tal har två siffror, alltså från 10 till 99. Man kan också säga att priserna har ökat med tvåsiffriga procent, alltså med minst tio procent.",
       "ja": "「tvåsiffrig」は、{数|かず}が10から99までの2{桁|けた}であるという{意味|いみ}です。「{値段|ねだん}が2{桁|けた}のパーセント{上|あ}がった」は、10パーセント{以上|いじょう}{上|あ}がったという{意味|いみ}です。"
-     }
+     },
+     "collocations": [
+      "ett tvåsiffrigt tal",
+      "en tvåsiffrig summa"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-nummerordning",
@@ -567,9 +791,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Uttrycket används om saker som har nummer, till exempel kort, sidor eller platser: först 1, sedan 2 och 3. För bokstäver säger man i bokstavsordning.",
+      "ja": "カードやページ、{席|せき}など、{番号|ばんごう}のあるものに{使|つか}います：まず1、{次|つぎ}に2、3。{文字|もじ}の{場合|ばあい}は i bokstavsordning（アルファベット{順|じゅん}に）と{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
