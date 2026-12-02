@@ -1,11 +1,11 @@
 {
  "id": "m.procentuell-forandring",
- "contentVersion": 2,
- "updatedAt": "2026-11-28",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Procentuell förändring",
  "titleJa": "{変化率|へんかりつ}",
- "descriptionSv": "Procentuell förändring: förändring, procentuell, ökning, minskning, förändringsfaktor, procentenhet, relativ, jämfört med, ordinarie pris, prissänkning, prisökning, värdeökning, värdeminskning, ränta på ränta, fördubbla och halvera.",
- "descriptionJa": "{変化率|へんかりつ}：{変化|へんか}、パーセントで{表|あらわ}した、{増加|ぞうか}、{減少|げんしょう}、{変化|へんか}の{倍率|ばいりつ}、パーセントポイント、{相対的|そうたいてき}な、〜と{比|くら}べて、{通常|つうじょう}{価格|かかく}、{値下|ねさ}げ、{値上|ねあ}がり、{価値|かち}の{上昇|じょうしょう}、{価値|かち}の{下落|げらく}、{複利|ふくり}、2{倍|ばい}にする、{半分|はんぶん}にする。",
+ "descriptionSv": "Lär dig räkna ut hur mycket en hyra, ett pris eller en ränta har förändrats i procent. Du använder förändringsfaktorn och lär dig skilja på procent och procentenheter.",
+ "descriptionJa": "{家賃|やちん}や{値段|ねだん}、{金利|きんり}がパーセントでどれだけ{変|か}わったかを{計算|けいさん}できるようになります。{変化|へんか}の{倍率|ばいりつ}を{使|つか}い、パーセントとパーセントポイントの{違|ちが}いも{学|まな}びます。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Räkneexemplen är kontrollerade: 400/8 000 = 5 %, 200/800 = 25 %, 2 → 3 % = 1 procentenhet och 50 % relativ ökning, 1,06^12 ≈ 2,01."
+   {
+    "text": "Räkneexemplen stämmer: 400/8 000 = 5 %, 200/800 = 25 %, en ökning från 2 till 3 procent är 1 procentenhet och 50 % relativt, och 1,06^12 ≈ 2,01 (pengarna fördubblas på ungefär tolv år).",
+    "source": "Kontrollräkning (ren matematik); Nationalencyklopedin, uppslaget ”ränta på ränta”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Tycker du att det är lättare att tänka i kronor eller i procent?",
    "Vad skulle du göra om din lön fördubblades?"
   ]
- }
+ },
+ "standard": 2
 }
