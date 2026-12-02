@@ -24,12 +24,21 @@
       {
        "sv": "Opinionen har ändrats under året.",
        "ja": "この1{年|ねん}で{世論|よろん}は{変|か}わりました。"
+      },
+      {
+       "sv": "Opinionen svängde efter valet.",
+       "ja": "{選挙|せんきょ}のあと、{世論|よろん}が{変|か}わりました。"
       }
      ],
      "explanation": {
       "sv": "Opinionen är det som folket i stort tycker. Politiker lyssnar på opinionen, och tidningarna skriver om hur den förändras. Ordet används också om en grupp som tycker något, till exempel en stark opinion mot ett förslag.",
       "ja": "「opinion」または「den allmänna opinionen」は、{国民|こくみん}{全体|ぜんたい}がおおよそどう{考|かんが}えているかということです。{政治家|せいじか}は{世論|よろん}に{耳|みみ}を{傾|かたむ}け、{新聞|しんぶん}は{世論|よろん}の{変化|へんか}について{書|か}きます。「en stark opinion mot ett förslag（{提案|ていあん}への{強|つよ}い{反対|はんたい}の{声|こえ}）」のように、ある{意見|いけん}を{持|も}つ{人々|ひとびと}の{集|あつ}まりを{指|さ}すこともあります。"
      },
+     "collocations": [
+      "den allmänna opinionen",
+      "opinionen svänger",
+      "en stark opinion mot"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -38,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.opinionsundersökning",
@@ -64,12 +77,20 @@
       {
        "sv": "Enligt en ny opinionsundersökning är de flesta för förslaget.",
        "ja": "{新|あたら}しい{世論調査|よろんちょうさ}によると、ほとんどの{人|ひと}がその{提案|ていあん}に{賛成|さんせい}しています。"
+      },
+      {
+       "sv": "Partiet går framåt i opinionsundersökningarna.",
+       "ja": "その{党|とう}は{世論調査|よろんちょうさ}で{支持|しじ}を{伸|の}ばしています。"
       }
      ],
      "explanation": {
       "sv": "I en opinionsundersökning frågar man till exempel tusen personer vad de tycker eller vilket parti de vill rösta på. Resultatet visar ungefär vad hela folket tycker, men det är aldrig helt säkert.",
       "ja": "「opinionsundersökning」では、たとえば1000{人|にん}に、{意見|いけん}やどの{政党|せいとう}に{投票|とうひょう}したいかを{聞|き}きます。その{結果|けっか}から{国民|こくみん}{全体|ぜんたい}の{考|かんが}えがおおよそわかりますが、{完全|かんぜん}に{正確|せいかく}というわけではありません。「opinionsmätning」もよく{使|つか}われます。"
      },
+     "collocations": [
+      "göra en opinionsundersökning",
+      "enligt en opinionsundersökning"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -78,7 +99,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.representera",
@@ -107,6 +132,7 @@
        "ja": "{彼女|かのじょ}は{町|まち}の{会議|かいぎ}で{学校|がっこう}を{代表|だいひょう}しています。"
       }
      ],
+     "labelSv": "för en grupp",
      "frame": {
       "subject": "Hon",
       "complement": "väljarna"
@@ -117,9 +143,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.representera.2",
+     "ja": "（…を）{表|あらわ}す、{象徴|しょうちょう}する",
+     "defSv": "Vara ett tecken för något eller stå för något.",
+     "defJa": "{何|なに}かのしるしになること、{何|なに}かを{表|あらわ}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den röda färgen representerar kärlek.",
+       "ja": "{赤|あか}い{色|いろ}は{愛|あい}を{表|あらわ}しています。"
+      }
+     ],
+     "labelSv": "stå för",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.representant",
@@ -155,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.företräda",
@@ -182,6 +239,10 @@
       {
        "sv": "Föreningen företräder alla som bor i huset.",
        "ja": "その{組合|くみあい}は、{建物|たてもの}に{住|す}むすべての{人|ひと}を{代表|だいひょう}しています。"
+      },
+      {
+       "sv": "Hon företräder sitt parti i parlamentet.",
+       "ja": "{彼女|かのじょ}は{議会|ぎかい}で{自分|じぶん}の{党|とう}を{代表|だいひょう}しています。"
       }
      ],
      "labelSv": "en grupp",
@@ -193,6 +254,11 @@
       "subject": "Föreningen",
       "complement": "de boende"
      },
+     "collocations": [
+      "företräda en grupp",
+      "företräda väljarna",
+      "företräda någons intressen"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -230,7 +296,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.folkvald",
@@ -255,12 +325,21 @@
       {
        "sv": "De folkvalda ska lyssna på väljarna.",
        "ja": "{選挙|せんきょ}で{選|えら}ばれた{人|ひと}たちは、{有権者|ゆうけんしゃ}の{声|こえ}を{聞|き}くべきです。"
+      },
+      {
+       "sv": "Besluten fattas av folkvalda politiker.",
+       "ja": "{決定|けってい}は{国民|こくみん}に{選|えら}ばれた{政治家|せいじか}が{下|くだ}します。"
       }
      ],
      "explanation": {
       "sv": "Folkvald betyder att man har fått sin plats genom ett val. Ordet används ofta i plural med bestämd form, de folkvalda, om dem som folket har valt till parlamentet och andra viktiga uppdrag.",
       "ja": "「folkvald」は、{選挙|せんきょ}によってその{地位|ちい}を{得|え}たという{意味|いみ}です。{議会|ぎかい}やほかの{大切|たいせつ}な{役目|やくめ}に{国民|こくみん}が{選|えら}んだ{人|ひと}たちのことを、よく{複数|ふくすう}の{既知形|きちけい}で「de folkvalda（{選挙|せんきょ}で{選|えら}ばれた{人|ひと}たち）」と{言|い}います。"
      },
+     "collocations": [
+      "de folkvalda",
+      "folkvalda politiker",
+      "en folkvald församling"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -269,7 +348,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.namninsamling",
@@ -305,7 +388,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.debattartikel",
@@ -331,12 +418,20 @@
       {
        "sv": "Läkarna skrev en debattartikel om vården.",
        "ja": "{医師|いし}たちは{医療|いりょう}について{意見記事|いけんきじ}を{書|か}きました。"
+      },
+      {
+       "sv": "Hennes debattartikel väckte stor uppmärksamhet.",
+       "ja": "{彼女|かのじょ}の{意見記事|いけんきじ}は{大|おお}きな{注目|ちゅうもく}を{集|あつ}めました。"
       }
      ],
      "explanation": {
       "sv": "En debattartikel skrivs ofta av politiker, forskare eller föreningar som vill att något ska förändras. Den har en tydlig åsikt och argument för den. Många svenska tidningar har en egen sida för debattartiklar.",
       "ja": "「debattartikel」は、{何|なに}かを{変|か}えたいと{考|かんが}える{政治家|せいじか}、{研究者|けんきゅうしゃ}、{団体|だんたい}などがよく{書|か}く{記事|きじ}です。はっきりした{意見|いけん}と、その{根拠|こんきょ}が{書|か}かれています。スウェーデンの{多|おお}くの{新聞|しんぶん}には、{意見記事|いけんきじ}のための{専用|せんよう}ページがあります。"
      },
+     "collocations": [
+      "skriva en debattartikel",
+      "en debattartikel i tidningen"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -345,7 +440,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.insändare",
@@ -371,12 +470,20 @@
       {
        "sv": "Hon skrev en insändare om den nya busslinjen.",
        "ja": "{彼女|かのじょ}は{新|あたら}しいバス{路線|ろせん}について{投書|とうしょ}しました。"
+      },
+      {
+       "sv": "Tidningen hade flera insändare om skolan.",
+       "ja": "{新聞|しんぶん}には{学校|がっこう}についての{投書|とうしょ}がいくつか{載|の}っていました。"
       }
      ],
      "explanation": {
       "sv": "En insändare är kortare än en debattartikel och skrivs av vanliga läsare. Den handlar ofta om saker nära en själv, till exempel skolan, bussarna eller en park. Insändare finns särskilt i lokala tidningar.",
       "ja": "「insändare」は{意見記事|いけんきじ}より{短|みじか}く、{一般|いっぱん}の{読者|どくしゃ}が{書|か}くものです。{学校|がっこう}、バス、{公園|こうえん}など、{身近|みぢか}なことについて{書|か}かれることが{多|おお}く、{特|とく}に{地方紙|ちほうし}によく{載|の}っています。"
      },
+     "collocations": [
+      "skriva en insändare",
+      "en insändare i lokaltidningen"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -385,7 +492,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lobbyist",
@@ -411,12 +522,20 @@
       {
        "sv": "Lobbyisten träffade flera politiker.",
        "ja": "そのロビイストは{何人|なんにん}もの{政治家|せいじか}に{会|あ}いました。"
+      },
+      {
+       "sv": "Flera lobbyister försökte påverka beslutet.",
+       "ja": "{何人|なんにん}かのロビイストがその{決定|けってい}に{影響|えいきょう}を{与|あた}えようとしました。"
       }
      ],
      "explanation": {
       "sv": "En lobbyist försöker få politiker att fatta beslut som är bra för den grupp som hen arbetar för. Lobbyisten ger information, träffar politiker och framför argument. En del tycker att lobbyister har för stor makt, andra att de ger politikerna viktig kunskap.",
       "ja": "「lobbyist」は、{自分|じぶん}が{働|はたら}くグループに{有利|ゆうり}な{決定|けってい}を{政治家|せいじか}にしてもらおうとする{人|ひと}です。{情報|じょうほう}を{提供|ていきょう}し、{政治家|せいじか}に{会|あ}い、{主張|しゅちょう}を{述|の}べます。{動詞|どうし}は「lobba」です。ロビイストの{力|ちから}は{大|おお}きすぎると{考|かんが}える{人|ひと}もいれば、{政治家|せいじか}に{大切|たいせつ}な{知識|ちしき}を{与|あた}えると{考|かんが}える{人|ひと}もいます。"
      },
+     "collocations": [
+      "arbeta som lobbyist",
+      "lobbyister för företag"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -425,7 +544,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.intresseorganisation",
@@ -451,12 +574,20 @@
       {
        "sv": "Flera intresseorganisationer kritiserade förslaget.",
        "ja": "いくつもの{利益団体|りえきだんたい}がその{提案|ていあん}を{批判|ひはん}しました。"
+      },
+      {
+       "sv": "Pensionärernas intresseorganisation vill ha högre pensioner.",
+       "ja": "{年金生活者|ねんきんせいかつしゃ}の{利益団体|りえきだんたい}は、{年金|ねんきん}を{上|あ}げてほしいと{考|かんが}えています。"
       }
      ],
      "explanation": {
       "sv": "Föreningar för arbetare, för pensionärer och för miljön är exempel på intresseorganisationer. De försöker påverka beslut, till exempel genom att skriva debattartiklar, träffa politiker och ordna demonstrationer.",
       "ja": "{労働組合|ろうどうくみあい}、{年金生活者|ねんきんせいかつしゃ}の{団体|だんたい}、{環境団体|かんきょうだんたい}などが「intresseorganisation」の{例|れい}です。{意見記事|いけんきじ}を{書|か}いたり、{政治家|せいじか}に{会|あ}ったり、デモを{開|ひら}いたりして、{決定|けってい}に{影響|えいきょう}を{与|あた}えようとします。"
      },
+     "collocations": [
+      "en stark intresseorganisation",
+      "intresseorganisationer för"
+     ],
      "tags": [
       "politik",
       "demokrati"
@@ -465,7 +596,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
