@@ -447,3 +447,9 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - fakta kontrollerade bara ur minnet: att Skolverket och SS-ISO 80000-2 räknar 0 som naturligt tal, SS 637003 om husnummer, tabellerna upp till 10 × 10, dricks omkring tio procent, kommunalskatt omkring 32 procent, EU-direktiv 96/53/EG om busslängd, Skolverkets formelblad (y = kx + m), drunkningar flest på sommaren (Svenska Livräddningssällskapet), Huff (1954) som källa för den brutna axeln
   - "mäta upp en vinkel" står kvar (modulord); "ett hektar" behålls (SAOL tillåter båda)
   - japanska: 九九 och 因数 som glosor för *multiplikationstabell* och *faktor*; japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Avancerad matematik (R06-A02, 2026-12-02):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *studsa* (om mejl), *substitution* (allmänt byte), *matris.2* (bedömningsmatris), *addera.2* (lägga till salt), *validera* (känslor, C1, nyare bruk), *kapacitet* (om en person, något ålderdomligt), *snitt* (ordningen och om alla tre nya betydelser behövs), *rot* (ursprung slår ihop "rötter i Japan" och "roten till problemet")
+  - *nollställa* har ingen bildlig betydelse; *munk*: bakverket kunde stå först i `order`; `s.sorterad.1` (geologi) används om en sorterad lista i *Träd och sökning*; `s.pil.1` ("som man skjuter mot fienden") är för snäv
+  - fakta kontrollerade ur minnet: NE-uppslagen (geometrisk serie, normalkraft, exponentiell tillväxt, optimering), SMHI om temperatur och numeriska prognosmodeller, Britannica (Newton's law of cooling), Skatteverket SKV 704 (personnummer)
+  - japanska: *terrasspunkt* 停留点 är bredare än ordet; {既知形|きちけい} för bestämd form; japanskan i nya betydelser och förklaringar är AI-utkast
