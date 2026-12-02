@@ -1,11 +1,11 @@
 {
  "id": "m.adress-och-postnummer",
- "contentVersion": 2,
- "updatedAt": "2026-11-26",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Adress och postnummer",
  "titleJa": "{住所|じゅうしょ}と{郵便番号|ゆうびんばんごう}",
- "descriptionSv": "Adress och postnummer: gatuadress, husnummer, uppgång, lägenhetsnummer, portkod, postnummer, ort, postadress, besöksadress, hemadress, postbox, adressera, stora bokstäver, returadress och fel adress.",
- "descriptionJa": "{住所|じゅうしょ}と{郵便番号|ゆうびんばんごう}：{通|とお}りの{住所|じゅうしょ}、{番地|ばんち}、{建物|たてもの}の{入|い}り{口|ぐち}、{部屋|へや}{番号|ばんごう}、オートロックの{暗証番号|あんしょうばんごう}、{郵便番号|ゆうびんばんごう}、{市町村|しちょうそん}{名|めい}、{郵送|ゆうそう}{先|さき}、{訪問|ほうもん}{先|さき}、{自宅|じたく}の{住所|じゅうしょ}、{私書箱|ししょばこ}、{宛名|あてな}を{書|か}く、{大文字|おおもじ}、{返送|へんそう}{先|さき}、{間違|まちが}った{住所|じゅうしょ}。",
+ "descriptionSv": "Lär dig hur en svensk adress är uppbyggd och hur du skriver den så att brev och paket kommer fram till rätt person.",
+ "descriptionJa": "スウェーデンの{住所|じゅうしょ}がどのように{成|な}り{立|た}っているか、そして{手紙|てがみ}や{荷物|にもつ}が{正|ただ}しい{人|ひと}に{届|とど}くような{書|か}き{方|かた}を{学|まな}びます。",
  "categoryId": "R01-A05-T05",
  "tags": [
   "post"
@@ -83,7 +83,7 @@
   "paragraphs": [
    "Leo bor hos sin moster i Uppsala under sommaren. Hans kompis vill skicka ett paket. ”Vad är din adress?” frågar hon.",
    "Leo skriver: ”Leo Berg, Storgatan 12 B, lägenhet 1102, 753 20 Uppsala.” Gatuadressen är Storgatan, och husnumret är 12.",
-   "Huset har flera uppgångar, och Leo bor i uppgång B. Lägenhetsnumret 1102 betyder att han bor på första våningen. Portkoden behöver hans kompis inte veta.",
+   "Huset har flera uppgångar, och Leo bor i uppgång B. Lägenhetsnumret 1102 betyder att han bor en trappa upp. Portkoden behöver hans kompis inte veta.",
    "Postnumret har fem siffror, och sedan kommer orten. ”Skriv med stora bokstäver”, säger Leo. Kompisen skriver också sin egen returadress på baksidan.",
    "Mostern jobbar på ett kontor. Postadressen till kontoret är en postbox, men besöksadressen är på en annan gata. Leos hemadress är fortfarande hemma i Stockholm.",
    "Förra året kom ett paket till fel adress, eftersom det var adresserat till ett annat husnummer. Den här gången kommer paketet fram."
@@ -125,14 +125,14 @@
     "focus": "detail",
     "promptSv": "Vad visar lägenhetsnumret 1102?",
     "options": [
-     "Att han bor på första våningen",
+     "Att han bor en trappa upp",
      "Postnumret",
      "Portkoden",
      "Uppgången"
     ],
     "correctIndex": 0,
-    "explanationSv": "Lägenhetsnumret 1102 betyder att han bor på första våningen.",
-    "explanationJa": "1{階|かい}に{住|す}んでいることです。"
+    "explanationSv": "Lägenhetsnumret 1102 betyder att han bor en trappa upp.",
+    "explanationJa": "{入|い}り{口|ぐち}の{階|かい}の{一|ひと}つ{上|うえ}に{住|す}んでいることです。"
    },
    {
     "kind": "truefalse",
@@ -154,7 +154,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Ett svenskt postnummer har fem siffror och skrivs före orten.",
+    "source": "PostNord, Postnummersystemet i Sverige (faktablad)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett lägenhetsnummer har fyra siffror. De två första visar våningen: 10 är entréplanet och 11 våningen ovanför.",
+    "source": "Lantmäteriet, Instruktioner för lägenhetsnumrering",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +176,6 @@
    "Har du fått post till fel adress någon gång?",
    "Har ditt hus flera uppgångar?"
   ]
- }
+ },
+ "standard": 2
 }

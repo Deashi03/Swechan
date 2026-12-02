@@ -25,6 +25,10 @@
       {
        "sv": "Vi anlitar en elektriker.",
        "ja": "{電気|でんき}{工事士|こうじし}に{依頼|いらい}します。"
+      },
+      {
+       "sv": "Förra året anlitade vi en målare.",
+       "ja": "{去年|きょねん}、{私|わたし}たちはペンキ{屋|や}さんに{頼|たの}みました。"
       }
      ],
      "frame": {
@@ -41,9 +45,21 @@
      "explanation": {
       "sv": "Att anlita någon betyder att man betalar en person eller ett företag för att göra ett arbete åt en, till exempel en elektriker eller en flyttfirma. Ordet används ofta om tjänster som man köper.",
       "ja": "「anlita」は、{電気|でんき}{工事士|こうじし}や{引|ひ}っ{越|こ}し{業者|ぎょうしゃ}など、{人|ひと}や{会社|かいしゃ}にお{金|かね}を{払|はら}って{仕事|しごと}をしてもらうことです。{買|か}うサービスについてよく{使|つか}います。"
+     },
+     "collocations": [
+      "anlita en hantverkare",
+      "anlita en firma"
+     ],
+     "usageNote": {
+      "sv": "Uppdraget är själva arbetet. Anlita är det man gör när man ger någon arbetet och betalar för det.",
+      "ja": "uppdrag は{仕事|しごと}そのものです。anlita は、お{金|かね}を{払|はら}ってその{仕事|しごと}を{誰|だれ}かに{頼|たの}むことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elektriker",
@@ -67,8 +83,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Bara en elektriker får byta uttag.",
-       "ja": "コンセントの{交換|こうかん}は{電気|でんき}{工事士|こうじし}しかできません。"
+       "sv": "Elektrikern drar ny el i köket.",
+       "ja": "{電気|でんき}{工事士|こうじし}が{台所|だいどころ}に{新|あたら}しく{電気|でんき}を{引|ひ}きます。"
       }
      ],
      "tags": [
@@ -79,7 +95,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snickare",
@@ -115,7 +135,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.målare",
@@ -143,15 +167,40 @@
        "ja": "ペンキ{屋|や}さんは{月曜日|げつようび}に{来|き}ます。"
       }
      ],
+     "labelSv": "hantverkare",
      "tags": [
       "tjänster",
       "hem"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.målare.2",
+     "ja": "{画家|がか}",
+     "defSv": "En konstnär som målar tavlor.",
+     "defJa": "{絵|え}を{描|か}く{芸術家|げいじゅつか}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en känd målare.",
+       "ja": "{彼女|かのじょ}は{有名|ゆうめい}な{画家|がか}です。"
+      }
+     ],
+     "labelSv": "konstnär",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.behörig",
@@ -176,8 +225,13 @@
       {
        "sv": "Anlita alltid en behörig elektriker.",
        "ja": "いつも{資格|しかく}のある{電気|でんき}{工事士|こうじし}に{頼|たの}んでください。"
+      },
+      {
+       "sv": "Är han behörig att göra det här arbetet?",
+       "ja": "{彼|かれ}はこの{仕事|しごと}をする{資格|しかく}がありますか。"
       }
      ],
+     "labelSv": "arbete",
      "tags": [
       "tjänster",
       "hem"
@@ -188,9 +242,41 @@
      "explanation": {
       "sv": "Behörig betyder att man har lärt sig ett visst arbete och har lov att göra det. Till exempel får bara en behörig elektriker göra vissa arbeten med el hemma, eftersom det annars kan vara farligt.",
       "ja": "「behörig」は、ある{仕事|しごと}を{学|まな}んでいて、それをする{許可|きょか}があるという{意味|いみ}です。{例|たと}えば{家|いえ}の{電気工事|でんきこうじ}の{一部|いちぶ}は、{危険|きけん}なので{資格|しかく}のある{電気|でんき}{工事士|こうじし}しかできません。"
-     }
+     },
+     "collocations": [
+      "en behörig elektriker",
+      "behörig att …"
+     ],
+     "usageNote": {
+      "sv": "En elektriker är en person som arbetar med el. Behörig säger att personen har rätt utbildning och har lov att göra arbetet.",
+      "ja": "elektriker は{電気|でんき}の{仕事|しごと}をする{人|ひと}です。behörig は、その{人|ひと}が{必要|ひつよう}な{教育|きょういく}を{受|う}けていて、その{仕事|しごと}をしてよいことを{言|い}います。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.behörig.2",
+     "ja": "（{入学|にゅうがく}の）{資格|しかく}がある",
+     "defSv": "Som har de betyg som behövs för att söka en utbildning.",
+     "defJa": "ある{学校|がっこう}に{応募|おうぼ}するのに{必要|ひつよう}な{成績|せいせき}を{持|も}っている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är behörig att söka till universitetet.",
+       "ja": "{彼女|かのじょ}は{大学|だいがく}に{出願|しゅつがん}する{資格|しかく}があります。"
+      }
+     ],
+     "labelSv": "skola",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppdrag",
@@ -216,6 +302,10 @@
       {
        "sv": "Hon har fått ett nytt uppdrag av sin chef.",
        "ja": "{彼女|かのじょ}は{上司|じょうし}から{新|あたら}しい{仕事|しごと}を{頼|たの}まれました。"
+      },
+      {
+       "sv": "Snickaren tar inga nya uppdrag före jul.",
+       "ja": "その{大工|だいく}さんはクリスマスまで{新|あたら}しい{仕事|しごと}を{受|う}けません。"
       }
      ],
      "labelSv": "arbete",
@@ -229,6 +319,14 @@
      "explanation": {
       "sv": "Ett uppdrag är ett arbete som någon har bett en att göra, ofta mot betalning. En hantverkare kan ha många uppdrag samtidigt. Ett uppdrag kan också vara en viktig uppgift som man har fått, till exempel av sin chef.",
       "ja": "「uppdrag」は、{誰|だれ}かに{頼|たの}まれた、よく{報酬|ほうしゅう}のある{仕事|しごと}です。{職人|しょくにん}は{一度|いちど}にたくさんの{仕事|しごと}を{抱|かか}えていることがあります。{重要|じゅうよう}な{任務|にんむ}という{意味|いみ}もあります。"
+     },
+     "collocations": [
+      "få ett uppdrag",
+      "ett uppdrag åt …"
+     ],
+     "usageNote": {
+      "sv": "Den som köper arbetet anlitar någon. Den som gör arbetet får ett uppdrag.",
+      "ja": "{仕事|しごと}を{頼|たの}む{側|がわ}は anlita（{依頼|いらい}する）します。{仕事|しごと}をする{側|がわ}は uppdrag（{依頼|いらい}された{仕事|しごと}）をもらいます。"
      }
     },
     {
@@ -295,7 +393,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-plats",
@@ -318,15 +420,44 @@
        "ja": "{彼|かれ}は{現地|げんち}で{浴室|よくしつ}を{見|み}ます。"
       }
      ],
+     "labelSv": "på stället",
      "tags": [
       "tjänster",
       "hem"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "På plats betyder att man själv är där det händer. Man kan inte se allt på en bild, så man vill komma och titta själv.",
+      "ja": "på plats は、{自分|じぶん}がその{場所|ばしょ}にいるということです。{写真|しゃしん}ではすべてが{見|み}えないので、{実際|じっさい}に{来|き}て{自分|じぶん}で{見|み}たいのです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.på-plats.2",
+     "ja": "（あるべきところに）そろって",
+     "defSv": "Där det ska vara, så att allt är klart.",
+     "defJa": "あるべきところにあって、{準備|じゅんび}ができている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nu är alla stolar på plats.",
+       "ja": "これで{椅子|いす}は{全部|ぜんぶ}そろいました。"
+      }
+     ],
+     "labelSv": "klart",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kostnadsförslag",
@@ -352,6 +483,10 @@
       {
        "sv": "Vi fick tre olika kostnadsförslag.",
        "ja": "{三|みっ}つの{違|ちが}う{見積|みつ}もりをもらいました。"
+      },
+      {
+       "sv": "Be alltid om ett kostnadsförslag innan arbetet börjar.",
+       "ja": "{工事|こうじ}が{始|はじ}まる{前|まえ}に、いつも{見積|みつ}もりを{頼|たの}んでください。"
       }
      ],
      "tags": [
@@ -364,9 +499,21 @@
      "explanation": {
       "sv": "Ett kostnadsförslag är ett förslag på ungefär vad ett arbete kommer att kosta. Det är inte alltid ett fast pris, så det kan bli lite dyrare eller billigare till slut. Man kan be om flera och jämföra.",
       "ja": "「kostnadsförslag」は、{仕事|しごと}がだいたいいくらかかるかの{案|あん}です。{固定|こてい}{料金|りょうきん}とは{限|かぎ}らないので、{最後|さいご}に{少|すこ}し{高|たか}くも{安|やす}くもなることがあります。いくつか{頼|たの}んで{比|くら}べられます。"
+     },
+     "collocations": [
+      "be om ett kostnadsförslag",
+      "ett skriftligt kostnadsförslag"
+     ],
+     "usageNote": {
+      "sv": "Ett kostnadsförslag kan ändras lite. Ett fast pris ändras inte, hur lång tid arbetet än tar.",
+      "ja": "kostnadsförslag は{少|すこ}し{変|か}わることがあります。fast pris（{固定|こてい}{料金|りょうきん}）は、{仕事|しごと}にどれだけ{時間|じかん}がかかっても{変|か}わりません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.timpris",
@@ -402,7 +549,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.arbetskostnad",
@@ -428,6 +579,10 @@
       {
        "sv": "Arbetskostnaden blir 4 000 kronor.",
        "ja": "{工賃|こうちん}は4000クローナになります。"
+      },
+      {
+       "sv": "Hur stor blir arbetskostnaden för badrummet?",
+       "ja": "{浴室|よくしつ}の{工賃|こうちん}はいくらになりますか。"
       }
      ],
      "tags": [
@@ -440,9 +595,21 @@
      "explanation": {
       "sv": "Arbetskostnad är det man betalar för själva arbetet, alltså för den tid som hantverkaren arbetar, inte för material. Staten kan betala en del av arbetskostnaden när man lagar sitt hem.",
       "ja": "「arbetskostnad」は、{材料|ざいりょう}ではなく、{職人|しょくにん}が{働|はたら}く{時間|じかん}、つまり{作業|さぎょう}そのものに{払|はら}うお{金|かね}です。{家|いえ}を{修理|しゅうり}するとき、{国|くに}が{工賃|こうちん}の{一部|いちぶ}を{負担|ふたん}することがあります。"
+     },
+     "collocations": [
+      "arbetskostnaden blir …",
+      "arbetskostnad och materialkostnad"
+     ],
+     "usageNote": {
+      "sv": "Timpriset är vad en timme kostar. Arbetskostnaden är priset för hela arbetet, alltså timpriset gånger antalet timmar. Materialkostnaden är det man betalar för färg, trä och liknande.",
+      "ja": "timpris は1{時間|じかん}あたりの{料金|りょうきん}です。arbetskostnad は{仕事|しごと}{全体|ぜんたい}の{料金|りょうきん}で、1{時間|じかん}あたりの{料金|りょうきん}に{時間|じかん}{数|すう}をかけたものです。materialkostnad はペンキや{木材|もくざい}などに{払|はら}うお{金|かね}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.materialkostnad",
@@ -476,9 +643,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Materialkostnad är det man betalar för saker som färg och trä, inte för själva arbetet.",
+      "ja": "materialkostnad は、ペンキや{木材|もくざい}などの{物|もの}に{払|はら}うお{金|かね}で、{仕事|しごと}そのものの{料金|りょうきん}ではありません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fast-pris",
@@ -509,7 +684,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ROT-avdrag",
@@ -535,6 +714,10 @@
       {
        "sv": "Med ROT-avdrag blir det billigare.",
        "ja": "ROT{控除|こうじょ}を{使|つか}うと{安|やす}くなります。"
+      },
+      {
+       "sv": "Vi fick ROT-avdrag när vi bytte fönster.",
+       "ja": "{窓|まど}を{交換|こうかん}したとき、ROT{控除|こうじょ}を{受|う}けました。"
       }
      ],
      "usageNote": {
@@ -553,7 +736,11 @@
       "ja": "「ROT-avdrag」は、{家|いえ}の{修理|しゅうり}や{改築|かいちく}で{職人|しょくにん}に{頼|たの}むと{支払|しはら}いが{少|すく}なくなるスウェーデンの{制度|せいど}です。{国|くに}が{工賃|こうちん}の{一部|いちぶ}を{負担|ふたん}しますが、{材料|ざいりょう}{費|ひ}は{対象外|たいしょうがい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svartjobb",
@@ -579,6 +766,10 @@
       {
        "sv": "Svartjobb är förbjudet.",
        "ja": "{闇|やみ}{仕事|しごと}は{違法|いほう}です。"
+      },
+      {
+       "sv": "Han har gjort svartjobb i flera år.",
+       "ja": "{彼|かれ}は{何年|なんねん}も{闇|やみ}{仕事|しごと}をしてきました。"
       }
      ],
      "tags": [
@@ -591,9 +782,17 @@
      "explanation": {
       "sv": "Svartjobb är arbete där man betalar kontant utan kvitto, så att ingen betalar skatt. Det kan verka billigare, men det är förbjudet och man kan inte klaga om något går fel.",
       "ja": "「svartjobb」は、レシートなしで{現金|げんきん}を{払|はら}い、{誰|だれ}も{税金|ぜいきん}を{払|はら}わない{仕事|しごと}です。{安|やす}く{見|み}えますが、{禁止|きんし}されていて、{何|なに}か{問題|もんだい}が{起|お}きても{苦情|くじょう}を{言|い}えません。"
-     }
+     },
+     "collocations": [
+      "göra svartjobb",
+      "betala för svartjobb"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
