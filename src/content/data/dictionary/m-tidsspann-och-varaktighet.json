@@ -24,6 +24,10 @@
       {
        "sv": "Kursen har ett tidsspann på två år.",
        "ja": "その{講座|こうざ}の{期間|きかん}は2{年|ねん}です。"
+      },
+      {
+       "sv": "Under ett kort tidsspann hände mycket.",
+       "ja": "{短|みじか}い{期間|きかん}にたくさんのことが{起|お}こりました。"
       }
      ],
      "tags": [
@@ -35,9 +39,21 @@
      "explanation": {
       "sv": "Ett tidsspann är tiden mellan två tidpunkter, till exempel från 1900 till 1950, eller från klockan nio till tolv. Ordet är lite formellt.",
       "ja": "「tidsspann」は、1900{年|ねん}から1950{年|ねん}まで、9{時|じ}から12{時|じ}までのように、{二|ふた}つの{時点|じてん}の{間|あいだ}の{時間|じかん}です。{少|すこ}し{改|あらた}まった{言葉|ことば}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Ett tidsspann har en början och ett slut, till exempel från januari till mars. Varaktighet säger bara hur länge något håller på, till exempel tio veckor.",
+      "ja": "tidsspann には{始|はじ}まりと{終|お}わりがあります（たとえば1{月|がつ}から3{月|がつ}まで）。varaktighet は、{何|なに}かがどのくらい{続|つづ}くか（たとえば10{週間|しゅうかん}）だけを{言|い}います。"
+     },
+     "collocations": [
+      "ett tidsspann på två år",
+      "under ett kort tidsspann"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varaktighet",
@@ -63,6 +79,10 @@
       {
        "sv": "Kursens varaktighet är tio veckor.",
        "ja": "その{講座|こうざ}の{期間|きかん}は10{週間|しゅうかん}です。"
+      },
+      {
+       "sv": "Filmens varaktighet är två timmar.",
+       "ja": "その{映画|えいが}の{上映時間|じょうえいじかん}は2{時間|じかん}です。"
       }
      ],
      "tags": [
@@ -74,9 +94,21 @@
      "explanation": {
       "sv": "Varaktighet betyder hur länge något håller på, till exempel en kurs, en film eller en känsla. Ordet är formellt och står ofta i information och beskrivningar.",
       "ja": "「varaktighet」は、{講座|こうざ}や{映画|えいが}、{気持|きも}ちなどがどれくらい{続|つづ}くかという{意味|いみ}です。{改|あらた}まった{言葉|ことば}で、{案内|あんない}や{説明|せつめい}によく{書|か}かれます。"
-     }
+     },
+     "usageNote": {
+      "sv": "Varaktighet säger hur länge något håller på. Ett tidsspann har dessutom en början och ett slut, till exempel från januari till mars.",
+      "ja": "varaktighet は{何|なに}かがどのくらい{続|つづ}くかを{言|い}います。tidsspann には、さらに{始|はじ}まりと{終|お}わりがあります（たとえば1{月|がつ}から3{月|がつ}まで）。"
+     },
+     "collocations": [
+      "kursens varaktighet",
+      "en varaktighet på tio veckor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-på",
@@ -106,6 +138,7 @@
        "ja": "その{映画|えいが}は3{時間続|じかんつづ}きます。"
       }
      ],
+     "labelSv": "pågå",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -117,9 +150,56 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hålla-på.2",
+     "ja": "（{危|あや}うく）〜しそうになる",
+     "defSv": "Hålla på att: nästan göra något som man inte vill.",
+     "defJa": "したくないことを{危|あや}うくしそうになる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag höll på att ramla på isen.",
+       "ja": "{私|わたし}は{氷|こおり}の{上|うえ}で{転|ころ}びそうになりました。"
+      }
+     ],
+     "labelSv": "nästan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1",
+     "usageNote": {
+      "sv": "Formen är hålla på att och ett verb: Jag höll på att ramla.",
+      "ja": "「hålla på att + {動詞|どうし}」の{形|かたち}で{使|つか}います：Jag höll på att ramla.（{転|ころ}びそうになった）"
      }
+    },
+    {
+     "id": "s.hålla-på.3",
+     "ja": "（チームを）{応援|おうえん}する",
+     "defSv": "Tycka om ett lag och vilja att det vinner.",
+     "defJa": "あるチームが{好|す}きで、{勝|か}ってほしいと{思|おも}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vilket lag håller du på?",
+       "ja": "どのチームを{応援|おうえん}していますか。"
+      }
+     ],
+     "labelSv": "lag",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-tid",
@@ -148,6 +228,7 @@
        "ja": "{言語|げんご}を{学|まな}ぶには{時間|じかん}がかかります。"
       }
      ],
+     "labelSv": "behöva tid",
      "frame": {
       "subject": "Det"
      },
@@ -156,9 +237,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ta-tid.2",
+     "ja": "（{時計|とけい}で）{時間|じかん}を{計|はか}る",
+     "defSv": "Mäta med en klocka hur lång tid något tar.",
+     "defJa": "{何|なに}かにかかる{時間|じかん}を{時計|とけい}で{計|はか}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kan du ta tid när jag springer?",
+       "ja": "{私|わたし}が{走|はし}るとき、{時間|じかん}を{計|はか}ってくれる？"
+      }
+     ],
+     "labelSv": "mäta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dröja",
@@ -187,6 +292,7 @@
        "ja": "{荷物|にもつ}が{届|とど}くまで1{週間|しゅうかん}かかります。"
       }
      ],
+     "labelSv": "ta lång tid",
      "frame": {
       "subject": "Det"
      },
@@ -195,9 +301,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.dröja.2",
+     "ja": "（〜を）{先|さき}{延|の}ばしにする、ためらう",
+     "defSv": "Vänta med att göra något.",
+     "defJa": "{何|なに}かをするのを{先|さき}に{延|の}ばす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han dröjde länge med svaret.",
+       "ja": "{彼|かれ}はなかなか{返事|へんじ}をしませんでした。"
+      }
+     ],
+     "labelSv": "vänta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ett-tag",
@@ -227,7 +357,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halvtimme",
@@ -262,7 +396,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.evighet",
@@ -295,9 +433,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man säger ofta ”det tar en evighet” när något känns väldigt långt. Det kan vara bara tio minuter i en kö.",
+      "ja": "{何|なに}かがとても{長|なが}く{感|かん}じられるとき、よく「det tar en evighet」と{言|い}います。{実際|じっさい}には{列|れつ}で10{分|ぷん}{待|ま}つだけかもしれません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-åratal",
@@ -325,9 +471,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I åratal står ofta med verb i formen har gjort: Vi har känt varandra i åratal. Det låter som mer än ”i många år”.",
+      "ja": "i åratal は、よく「har + {過去分詞|かこぶんし}」の{形|かたち}の{動詞|どうし}といっしょに{使|つか}います：Vi har känt varandra i åratal.（{何年|なんねん}も{前|まえ}から{知|し}り{合|あ}いです）。「i många år」よりも{長|なが}く{聞|き}こえます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livstid",
@@ -353,6 +507,10 @@
       {
        "sv": "Det här händer bara en gång i livstiden.",
        "ja": "これは{一生|いっしょう}に{一度|いちど}しかないことです。"
+      },
+      {
+       "sv": "Hon fick ett kort som gäller på livstid.",
+       "ja": "{彼女|かのじょ}は{一生|いっしょう}{使|つか}えるカードをもらいました。"
       }
      ],
      "tags": [
@@ -364,9 +522,21 @@
      "explanation": {
       "sv": "Livstid är hela den tid som en människa lever. ”En gång i livstiden” betyder något som man bara får vara med om en enda gång. Ordet används också om hur länge en sak håller.",
       "ja": "「livstid」は、{人|ひと}が{生|い}きている{期間|きかん}{全体|ぜんたい}です。「en gång i livstiden」は「{一生|いっしょう}に{一度|いちど}」という{意味|いみ}です。{物|もの}がどれくらいもつかにも{使|つか}います。"
-     }
+     },
+     "usageNote": {
+      "sv": "Livstid är hela livet. I åratal betyder många år, men inte hela livet.",
+      "ja": "livstid は{一生|いっしょう}{全部|ぜんぶ}です。i åratal は「{何年|なんねん}も」という{意味|いみ}で、{一生|いっしょう}{全部|ぜんぶ}ではありません。"
+     },
+     "collocations": [
+      "på livstid",
+      "en gång i livstiden"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kortvarig",
@@ -391,6 +561,10 @@
       {
        "sv": "Regnet var kortvarigt.",
        "ja": "{雨|あめ}はすぐにやみました。"
+      },
+      {
+       "sv": "Glädjen blev kortvarig.",
+       "ja": "{喜|よろこ}びはつかの{間|ま}でした。"
       }
      ],
      "tags": [
@@ -402,9 +576,17 @@
      "explanation": {
       "sv": "Kortvarig betyder att något bara håller på en kort tid, till exempel ett kortvarigt regn eller en kortvarig glädje. Motsatsen är att något håller på länge.",
       "ja": "「kortvarig」は、{短|みじか}い{間|あいだ}しか{続|つづ}かないという{意味|いみ}で、{短|みじか}い{雨|あめ}やつかの{間|ま}の{喜|よろこ}びなどに{使|つか}います。{反対|はんたい}は{長|なが}く{続|つづ}くことです。"
-     }
+     },
+     "collocations": [
+      "ett kortvarigt regn",
+      "en kortvarig effekt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.långvarig",
@@ -429,6 +611,10 @@
       {
        "sv": "Regnet blev långvarigt.",
        "ja": "{雨|あめ}は{長|なが}く{続|つづ}きました。"
+      },
+      {
+       "sv": "De har en långvarig vänskap.",
+       "ja": "{彼|かれ}らには{長|なが}く{続|つづ}く{友情|ゆうじょう}があります。"
       }
      ],
      "synonyms": [
@@ -446,9 +632,17 @@
      "explanation": {
       "sv": "Långvarig betyder att något håller på länge, till exempel ett långvarigt regn, en långvarig sjukdom eller en lång tid som vänner. Motsatsen är kortvarig.",
       "ja": "「långvarig」は、{長|なが}く{続|つづ}くという{意味|いみ}で、{長雨|ながあめ}や{長|なが}い{病気|びょうき}、{長|なが}い{友人関係|ゆうじんかんけい}などに{使|つか}います。{反対|はんたい}は「kortvarig」です。"
-     }
+     },
+     "collocations": [
+      "en långvarig vänskap",
+      "långvarig sjukdom"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillfällig",
@@ -473,8 +667,13 @@
       {
        "sv": "Det är en tillfällig plats för bilen.",
        "ja": "それは{車|くるま}の{一時的|いちじてき}な{置|お}き{場所|ばしょ}です。"
+      },
+      {
+       "sv": "Han har ett tillfälligt jobb i sommar.",
+       "ja": "{彼|かれ}はこの{夏|なつ}、{一時的|いちじてき}な{仕事|しごと}をしています。"
       }
      ],
+     "labelSv": "kort tid",
      "tags": [
       "tid"
      ],
@@ -484,9 +683,37 @@
      "explanation": {
       "sv": "Tillfällig betyder att något bara gäller eller finns en kort tid, inte för alltid. En tillfällig plats att bo på hjälper nu, men man behöver en bättre senare.",
       "ja": "「tillfällig」は、ずっとではなく、{短|みじか}い{間|あいだ}だけ{有効|ゆうこう}・{存在|そんざい}するという{意味|いみ}です。{仮|かり}の{住|す}まいは{今|いま}は{助|たす}かりますが、あとでもっとよい{所|ところ}が{必要|ひつよう}です。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "ett tillfälligt jobb",
+      "en tillfällig lösning"
+     ]
+    },
+    {
+     "id": "s.tillfällig.2",
+     "ja": "{偶然|ぐうぜん}の",
+     "defSv": "Som händer utan att någon har planerat det.",
+     "defJa": "{計画|けいかく}なしに、{偶然|ぐうぜん}{起|お}こる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var ett tillfälligt möte på tåget.",
+       "ja": "それは{電車|でんしゃ}での{偶然|ぐうぜん}の{出会|であ}いでした。"
+      }
+     ],
+     "labelSv": "av en slump",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.permanent",
@@ -511,6 +738,10 @@
       {
        "sv": "Hon har fått ett permanent jobb.",
        "ja": "{彼女|かのじょ}は{正規|せいき}の{仕事|しごと}を{得|え}ました。"
+      },
+      {
+       "sv": "Skadan är inte permanent.",
+       "ja": "そのけがはずっと{残|のこ}るものではありません。"
       }
      ],
      "synonyms": [
@@ -528,9 +759,17 @@
      "explanation": {
       "sv": "Permanent betyder att något gäller eller finns för alltid, eller i alla fall utan slut. Om man får bo i ett land permanent, får man stanna där så länge man vill.",
       "ja": "「permanent」は、ずっと、または{少|すく}なくとも{終|お}わりなく{有効|ゆうこう}・{存在|そんざい}するという{意味|いみ}です。ある{国|くに}に{永住|えいじゅう}できるなら、{好|す}きなだけそこにいられます。"
-     }
+     },
+     "collocations": [
+      "ett permanent jobb",
+      "en permanent lösning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dygnet-runt",
@@ -558,9 +797,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett dygn är tjugofyra timmar, både dag och natt. Dygnet runt säger att något pågår hela tiden, till exempel en affär eller ett sjukhus.",
+      "ja": "dygn は{昼|ひる}と{夜|よる}を{合|あ}わせた24{時間|じかん}です。dygnet runt は、お{店|みせ}や{病院|びょういん}のように、{何|なに}かがずっと{続|つづ}いていることを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

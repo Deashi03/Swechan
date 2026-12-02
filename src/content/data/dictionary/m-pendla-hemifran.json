@@ -116,7 +116,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pendling",
@@ -142,8 +146,13 @@
       {
        "sv": "Pendlingen tar två timmar om dagen.",
        "ja": "{通勤|つうきん}に{一日|いちにち}2{時間|じかん}かかります。"
+      },
+      {
+       "sv": "Han är trött på den långa pendlingen.",
+       "ja": "{彼|かれ}は{長|なが}い{通勤|つうきん}に{疲|つか}れています。"
       }
      ],
+     "labelSv": "resa",
      "tags": [
       "vardag"
      ],
@@ -153,9 +162,37 @@
      "explanation": {
       "sv": "Pendling är när man reser mellan hemmet och jobbet eller skolan varje dag, ofta en lång väg till en annan stad. Många i Sverige pendlar med tåg eller bil.",
       "ja": "「pendling」は、{毎日|まいにち}{家|いえ}と{職場|しょくば}や{学校|がっこう}の{間|あいだ}を、よく{別|べつ}の{町|まち}まで{長|なが}い{距離|きょり}を{移動|いどう}することです。スウェーデンでは{電車|でんしゃ}や{車|くるま}で{通勤|つうきん}する{人|ひと}が{多|おお}いです。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "lång pendling",
+      "pendlingen till jobbet"
+     ]
+    },
+    {
+     "id": "s.pendling.2",
+     "ja": "{揺|ゆ}れ{動|うご}くこと、{変動|へんどう}",
+     "defSv": "När något går fram och tillbaka mellan två lägen.",
+     "defJa": "{何|なに}かが{二|ふた}つの{状態|じょうたい}の{間|あいだ}を{行|い}ったり{来|き}たりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var en stor pendling i temperaturen.",
+       "ja": "{気温|きおん}が{大|おお}きく{変動|へんどう}しました。"
+      }
+     ],
+     "labelSv": "fram och tillbaka",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.restid",
@@ -190,7 +227,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dörr-till-dörr",
@@ -211,6 +252,10 @@
       {
        "sv": "Det tar en timme dörr till dörr.",
        "ja": "ドア・ツー・ドアで1{時間|じかん}かかります。"
+      },
+      {
+       "sv": "Dörr till dörr tar resan tre timmar.",
+       "ja": "{家|いえ}から{目的地|もくてきち}まで、{旅|たび}は3{時間|じかん}かかります。"
       }
      ],
      "tags": [
@@ -222,9 +267,17 @@
      "explanation": {
       "sv": "Dörr till dörr betyder hela vägen, från dörren där man börjar till dörren där man ska vara. Om man säger att resan tar en timme dörr till dörr, räknar man med all väntan och promenader.",
       "ja": "「dörr till dörr」は、{出発|しゅっぱつ}するドアから{目的地|もくてきち}のドアまで、{全部|ぜんぶ}の{道|みち}のりという{意味|いみ}です。「ドア・ツー・ドアで1{時間|じかん}」と{言|い}うと、{待|ま}ち{時間|じかん}や{歩|ある}く{時間|じかん}も{全部|ぜんぶ}{含|ふく}みます。"
-     }
+     },
+     "collocations": [
+      "en timme dörr till dörr",
+      "restiden dörr till dörr"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rusningstid",
@@ -259,7 +312,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trängsel",
@@ -285,6 +342,10 @@
       {
        "sv": "Det är trängsel på bussen.",
        "ja": "バスが{混|こ}んでいます。"
+      },
+      {
+       "sv": "Det var stor trängsel i affären.",
+       "ja": "お{店|みせ}はとても{混|こ}んでいました。"
       }
      ],
      "tags": [
@@ -296,9 +357,21 @@
      "explanation": {
       "sv": "Trängsel betyder att det är för många människor eller bilar på samma ställe, så att det blir trångt och svårt att röra sig, till exempel på bussen vid rusningstid.",
       "ja": "「trängsel」は、{同|おな}じ{場所|ばしょ}に{人|ひと}や{車|くるま}が{多|おお}すぎて、{狭|せま}く{動|うご}きにくいことです。{例|たと}えばラッシュ{時|じ}のバスです。"
-     }
+     },
+     "usageNote": {
+      "sv": "Trängsel betyder att det är för många människor på samma ställe. Tidsödande säger att något tar mycket tid. Trängsel kan göra en resa tidsödande.",
+      "ja": "trängsel は、{同|おな}じ{場所|ばしょ}に{人|ひと}が{多|おお}すぎることです。tidsödande は、{何|なに}かに{時間|じかん}がたくさんかかることを{表|あらわ}します。{混雑|こんざつ}のせいで、{移動|いどう}に{時間|じかん}がかかることがあります。"
+     },
+     "collocations": [
+      "trängsel på bussen",
+      "stor trängsel"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidsödande",
@@ -324,6 +397,10 @@
       {
        "sv": "Bilköer är tidsödande.",
        "ja": "{車|くるま}の{渋滞|じゅうたい}は{時間|じかん}がかかります。"
+      },
+      {
+       "sv": "Det är tidsödande att fylla i alla papper.",
+       "ja": "{書類|しょるい}を{全部|ぜんぶ}{書|か}くのは{時間|じかん}がかかります。"
       }
      ],
      "tags": [
@@ -335,9 +412,21 @@
      "explanation": {
       "sv": "Tidsödande betyder att något tar mycket tid, ofta mer än det borde. Att vänta i kö med bilen eller fylla i långa papper är tidsödande. Ordet låter lite negativt.",
       "ja": "「tidsödande」は、{何|なに}かに、しばしば{必要|ひつよう}{以上|いじょう}に{時間|じかん}がかかるという{意味|いみ}です。{車|くるま}の{渋滞|じゅうたい}や{長|なが}い{書類|しょるい}の{記入|きにゅう}がそうです。{少|すこ}し{悪|わる}い{意味|いみ}に{聞|き}こえます。"
-     }
+     },
+     "usageNote": {
+      "sv": "Restid är den tid som en resa tar. Tidsödande säger att något tar för mycket tid, till exempel köer eller trängsel.",
+      "ja": "restid は{移動|いどう}にかかる{時間|じかん}です。tidsödande は、{行列|ぎょうれつ}や{混雑|こんざつ}のように、{何|なに}かに{時間|じかん}がかかりすぎることを{表|あらわ}します。"
+     },
+     "collocations": [
+      "ett tidsödande arbete",
+      "det är tidsödande att"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smidig",
@@ -366,14 +455,62 @@
        "ja": "{自転車|じてんしゃ}だと{移動|いどう}がスムーズです。"
       }
      ],
+     "labelSv": "utan problem",
      "tags": [
       "vardag"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Smidig används om resor och sätt att göra saker som går bra och utan problem. Man säger till exempel: Det gick smidigt!",
+      "ja": "smidig は、{問題|もんだい}なくうまく{進|すす}む{移動|いどう}ややり{方|かた}について{使|つか}います。たとえば「Det gick smidigt!」（スムーズにいった）と{言|い}います。"
      }
+    },
+    {
+     "id": "s.smidig.2",
+     "ja": "しなやかな、{身軽|みがる}な",
+     "defSv": "Som kan röra och böja kroppen lätt.",
+     "defJa": "{体|からだ}を{楽|らく}に{動|うご}かしたり{曲|ま}げたりできる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Katter är mycket smidiga.",
+       "ja": "{猫|ねこ}はとてもしなやかです。"
+      }
+     ],
+     "labelSv": "kropp",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
+    },
+    {
+     "id": "s.smidig.3",
+     "ja": "（{人|ひと}が）{柔軟|じゅうなん}な、{話|はなし}のわかる",
+     "defSv": "Om en person: som är lätt att komma överens med.",
+     "defJa": "{人|ひと}について：{話|はなし}がまとまりやすい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Chefen var smidig och gav oss en dag till.",
+       "ja": "{上司|じょうし}は{柔軟|じゅうなん}で、もう1{日|にち}くれました。"
+      }
+     ],
+     "labelSv": "person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.samåka",
@@ -400,6 +537,10 @@
       {
        "sv": "Erik och hans kollega samåker.",
        "ja": "エリックと{同僚|どうりょう}は{相乗|あいの}りしています。"
+      },
+      {
+       "sv": "Vi samåkte till festen.",
+       "ja": "{私|わたし}たちはパーティーへ{車|くるま}に{相乗|あいの}りして{行|い}きました。"
       }
      ],
      "frame": {
@@ -414,9 +555,17 @@
      "explanation": {
       "sv": "Att samåka betyder att flera personer åker i samma bil till samma ställe, till exempel till jobbet, i stället för att ta var sin bil. Det sparar pengar och är bättre för miljön.",
       "ja": "「samåka」は、{何人|なんにん}かがそれぞれの{車|くるま}ではなく、{同|おな}じ{車|くるま}で{職場|しょくば}などに{行|い}くことです。お{金|かね}の{節約|せつやく}になり、{環境|かんきょう}にもよいです。"
-     }
+     },
+     "collocations": [
+      "samåka till jobbet",
+      "samåka med en kollega"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.cykelpendla",
@@ -443,6 +592,10 @@
       {
        "sv": "Aiko cykelpendlar på sommaren.",
        "ja": "アイコは{夏|なつ}は{自転車通勤|じてんしゃつうきん}をします。"
+      },
+      {
+       "sv": "Hon vill börja cykelpendla i vår.",
+       "ja": "{彼女|かのじょ}はこの{春|はる}から{自転車|じてんしゃ}{通勤|つうきん}を{始|はじ}めたいと{思|おも}っています。"
       }
      ],
      "frame": {
@@ -457,9 +610,21 @@
      "explanation": {
       "sv": "Att cykelpendla betyder att man cyklar till och från jobbet eller skolan. I Sverige gör många det, även när det är kallt. Man rör på sig och det kostar nästan inget.",
       "ja": "「cykelpendla」は、{自転車|じてんしゃ}で{職場|しょくば}や{学校|がっこう}に{通|かよ}うことです。スウェーデンでは、{寒|さむ}くてもそうする{人|ひと}が{多|おお}いです。{運動|うんどう}になり、お{金|かね}もほとんどかかりません。"
-     }
+     },
+     "usageNote": {
+      "sv": "Cykelpendla säger hur man reser till jobbet: med cykel. Smidig beskriver hur resan är: lätt och utan problem. Många tycker att det är smidigt att cykelpendla.",
+      "ja": "cykelpendla は、{自転車|じてんしゃ}で{通勤|つうきん}するという{移動|いどう}の{方法|ほうほう}です。smidig は、{移動|いどう}がスムーズで{問題|もんだい}がないことを{表|あらわ}します。{自転車|じてんしゃ}{通勤|つうきん}は{便利|べんり}だと{思|おも}う{人|ひと}がたくさんいます。"
+     },
+     "collocations": [
+      "cykelpendla till jobbet",
+      "cykelpendla året runt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hemifrån",
@@ -487,9 +652,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Hemifrån visar att man rör sig bort från hemmet. Man säger gå hemifrån, åka hemifrån och jobba hemifrån.",
+      "ja": "hemifrån は{家|いえ}から{離|はな}れる{方向|ほうこう}を{表|あらわ}します。gå hemifrån（{家|いえ}を{出|で}る）、åka hemifrån（{家|いえ}から{出発|しゅっぱつ}する）、jobba hemifrån（{在宅|ざいたく}で{働|はたら}く）のように{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jobba-hemifrån",
@@ -528,7 +701,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hemmakontor",
@@ -554,6 +731,10 @@
       {
        "sv": "Hennes hemmakontor är i sovrummet.",
        "ja": "{彼女|かのじょ}のホームオフィスは{寝室|しんしつ}にあります。"
+      },
+      {
+       "sv": "Han har gjort ett hemmakontor i källaren.",
+       "ja": "{彼|かれ}は{地下室|ちかしつ}に{自宅|じたく}の{仕事場|しごとば}を{作|つく}りました。"
       }
      ],
      "tags": [
@@ -565,9 +746,17 @@
      "explanation": {
       "sv": "Ett hemmakontor är en plats i hemmet där man sitter och arbetar, till exempel ett litet rum eller ett skrivbord i vardagsrummet. Ordet används också om att arbeta hemifrån.",
       "ja": "「hemmakontor」は、{小|ちい}さな{部屋|へや}やリビングの{机|つくえ}など、{家|いえ}の{中|なか}で{仕事|しごと}をする{場所|ばしょ}です。{在宅勤務|ざいたくきんむ}をすること{自体|じたい}にも{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "jobba från hemmakontoret",
+      "ett litet hemmakontor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.podd",
@@ -602,7 +791,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
