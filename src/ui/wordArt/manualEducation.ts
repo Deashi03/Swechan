@@ -3,7 +3,7 @@
  * böcker, betygsblad, examensmössor och tavlor, och forskningsord med artiklar, källor och citattecken.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, betyg och tecken; inga ord.
  */
-import { C, all, arrow, circle, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, path, rect, star, waPulse, type Svg } from './kit';
 import { HL, T, bubble } from './people';
 import { figure } from './figures';
 import { SOFT, bust, check, cross } from './manualPhilosophy';
@@ -28,7 +28,7 @@ export const MANUAL_EDUCATION_MOTIFS: Record<string, Svg> = {
   'manu.pedagogik': all(rect(8, 14, 104, 54, '#2f5d4a', 3, '#8a5a3a', 3), path('M18 50 L34 30 L50 50', 'none', C.white, 2), circle(70, 40, 10, 'none', C.white, 2), path('M88 30 L100 50 L84 50 Z', 'none', C.white, 2), bust(30, 94, 0.7, C.purple, true), ...range(3).map((i) => bust(66 + i * 18, 100, 0.45, [C.green, C.sky, C.yellow][i]!)), path('M42 84 C52 76 62 80 66 86', 'none', HL, 2.4), path('M66 86 l-7 -2 l4 -5 Z', HL, null)),
   'manu.förmåga': all(bust(30, 60, 1.1, C.green), ...range(4).map((i) => all(rect(64, 22 + i * 20, 46, 12, C.white, 3, C.ink, 1.2), rect(64, 22 + i * 20, [40, 30, 44, 22][i]!, 12, SOFT, 3, HL, 1.6)))),
   'manu.respons': all(article(10, 14, 54, 74), bubble(88, 30, 40, all(T(80, 36, '+', 14, C.green), T(96, 36, '?', 14, HL)), true), arrow(80, 50, 66, 62, HL, 2.6), bust(92, 92, 0.6, C.navy)),
-  'manu.samarbete': all(...[[30, 30], [90, 30], [30, 90], [90, 90]].map(([x, y], i) => path(`M${x! - 22} ${y! - 22} L${x! + 22} ${y! - 22} L${x! + 22} ${y! + 22} L${x! - 22} ${y! + 22} Z`, [C.sky, C.yellow, C.mint, C.pink][i]!, C.ink, 1.4)), circle(52, 30, 6, C.sky, C.ink, 1.4), circle(30, 52, 6, C.sky, C.ink, 1.4), circle(90, 52, 6, C.yellow, C.ink, 1.4), circle(52, 90, 6, C.mint, C.ink, 1.4), ...[[30, 30], [90, 30], [30, 90], [90, 90]].map(([x, y], i) => bust(x!, y! + 2, 0.45, [C.green, C.sky, C.yellow, C.lilac][i]!)), rect(4, 4, 112, 112, 'none', 6, HL, 2.6)),
+  'manu.samarbete': all(...[[30, 30], [90, 30], [30, 90], [90, 90]].map(([x, y], i) => path(`M${x! - 22} ${y! - 22} L${x! + 22} ${y! - 22} L${x! + 22} ${y! + 22} L${x! - 22} ${y! + 22} Z`, [C.sky, C.yellow, C.mint, C.pink][i]!, C.ink, 1.4)), waPulse('manu-samarbete', circle(52, 30, 6, C.sky, C.ink, 1.4), circle(30, 52, 6, C.sky, C.ink, 1.4), circle(90, 52, 6, C.yellow, C.ink, 1.4), circle(52, 90, 6, C.mint, C.ink, 1.4)), ...[[30, 30], [90, 30], [30, 90], [90, 90]].map(([x, y], i) => bust(x!, y! + 2, 0.45, [C.green, C.sky, C.yellow, C.lilac][i]!)), rect(4, 4, 112, 112, 'none', 6, HL, 2.6)),
   'manu.förutsättning': all(...[[22, C.green, 0.9], [60, C.sky, 0.7], [98, C.yellow, 1]].map(([x, c, h]) => figure({ x: x as number, h: h as number, top: c as string })), rect(52, 92, 16, 20, C.tan, 1, C.ink, 1.2), ...range(3).map((i) => rect(12 + i * 38, 0, 20, 12, SOFT, 3, HL, 1.6)), ...range(3).map((i) => T(22 + i * 38, 10, ['A', 'B', 'C'][i]!, 9, HL))),
   'manu.vetenskaplig': all(article(30, 14, 60, 88), rect(36, 18, 48, 8, HL, 1, null), path('M38 70 L48 60 L58 64 L70 48 L80 52', 'none', HL, 2), T(60, 96, '[1] [2] [3]', 8, HL), circle(96, 24, 12, C.white, HL, 2.4), check(96, 24, HL, 0.8)),
   'manu.publikation': all(article(14, 14, 54, 76), article(28, 24, 54, 76), article(42, 34, 54, 76), rect(42, 34, 54, 76, 'none', 2, HL, 2.6), T(70, 26, '2026', 9, HL)),
