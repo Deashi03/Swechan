@@ -1,11 +1,11 @@
 {
  "id": "m.boka-hantverkare",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Boka hantverkare",
  "titleJa": "{職人|しょくにん}を{頼|たの}む",
- "descriptionSv": "Att boka hantverkare: anlita, elektriker, snickare, målare, behörig, uppdrag, hembesök, på plats, kostnadsförslag, timpris, arbetskostnad, materialkostnad, fast pris, ROT-avdrag och svartjobb.",
- "descriptionJa": "{職人|しょくにん}を{頼|たの}む：{依頼|いらい}する、{電気|でんき}{工事士|こうじし}、{大工|だいく}、ペンキ{屋|や}、{資格|しかく}のある、{仕事|しごと}、{訪問|ほうもん}、{現地|げんち}で、{見積|みつ}もり、1{時間|じかん}あたりの{料金|りょうきん}、{工賃|こうちん}、{材料|ざいりょう}{費|ひ}、{固定|こてい}{料金|りょうきん}、ROT{控除|こうじょ}、{闇|やみ}{仕事|しごと}。",
+ "descriptionSv": "Lär dig anlita en hantverkare, be om ett kostnadsförslag och förstå vad arbetet kommer att kosta.",
+ "descriptionJa": "{職人|しょくにん}に{仕事|しごと}を{頼|たの}み、{見積|みつ}もりを{依頼|いらい}して、{工事|こうじ}にいくらかかるかを{理解|りかい}する{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A05-T06",
  "tags": [
   "tjänster",
@@ -155,7 +155,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Elinstallationer ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket. Själv får man bara göra enkla saker, till exempel byta vägguttag och strömbrytare i sin bostad.",
+    "source": "Elsäkerhetslag (2016:732); Elsäkerhetsverket",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Med rotavdrag betalar man mindre för arbetskostnaden vid reparation och ombyggnad av bostaden, men avdraget gäller inte materialet.",
+    "source": "Skatteverket, Så fungerar rotavdraget",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Svartjobb, alltså arbete där ingen skatt betalas, är förbjudet.",
+    "source": "Skattebrottslag (1971:69); Skatteverket",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +183,6 @@
    "Varför ska man inte betala för svartjobb?",
    "Finns det något som liknar ROT-avdrag i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

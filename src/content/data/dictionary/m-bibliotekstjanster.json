@@ -112,7 +112,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bibliotekarie",
@@ -148,7 +152,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lånetid",
@@ -184,7 +192,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.låna-om",
@@ -229,7 +241,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reservera",
@@ -270,7 +286,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ljudbok",
@@ -306,7 +326,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.e-bok",
@@ -342,7 +366,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.låneautomat",
@@ -378,7 +406,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återlämningsautomat",
@@ -404,6 +436,10 @@
       {
        "sv": "Lägg boken i återlämningsautomaten.",
        "ja": "{本|ほん}を{自動|じどう}{返却機|へんきゃくき}に{入|い}れてください。"
+      },
+      {
+       "sv": "Återlämningsautomaten är öppen dygnet runt.",
+       "ja": "{自動|じどう}{返却機|へんきゃくき}は24{時間|じかん}{使|つか}えます。"
       }
      ],
      "tags": [
@@ -416,9 +452,21 @@
      "explanation": {
       "sv": "En återlämningsautomat är en maskin på biblioteket där man själv lämnar tillbaka sina böcker. Man lägger boken på ett band eller i en lucka, och maskinen visar att den är tillbaka.",
       "ja": "「återlämningsautomat」は、{図書館|としょかん}で{自分|じぶん}で{本|ほん}を{返|かえ}す{機械|きかい}です。{本|ほん}をベルトや{口|くち}に{入|い}れると、{機械|きかい}が{返却|へんきゃく}を{記録|きろく}します。"
+     },
+     "collocations": [
+      "lämna i återlämningsautomaten",
+      "återlämningsautomaten vid dörren"
+     ],
+     "usageNote": {
+      "sv": "I låneautomaten lånar man böcker. I återlämningsautomaten lämnar man tillbaka dem.",
+      "ja": "låneautomat は{本|ほん}を{借|か}りる{機械|きかい}です。återlämningsautomat は{本|ほん}を{返|かえ}す{機械|きかい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.läsesal",
@@ -454,7 +502,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.studieplats",
@@ -482,15 +534,40 @@
        "ja": "{図書館|としょかん}には{自習|じしゅう}{席|せき}がたくさんあります。"
       }
      ],
+     "labelSv": "på biblioteket",
      "tags": [
       "tjänster",
       "bibliotek"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.studieplats.2",
+     "ja": "（{大学|だいがく}などの）{入学|にゅうがく}{枠|わく}",
+     "defSv": "En plats på en utbildning, till exempel på universitetet.",
+     "defJa": "{大学|だいがく}などの{課程|かてい}で{勉強|べんきょう}できる{席|せき}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick en studieplats på universitetet.",
+       "ja": "{彼女|かのじょ}は{大学|だいがく}に{入学|にゅうがく}できることになりました。"
+      }
+     ],
+     "labelSv": "utbildning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fjärrlån",
@@ -516,6 +593,10 @@
       {
        "sv": "Boken finns inte här, men du kan beställa ett fjärrlån.",
        "ja": "その{本|ほん}はここにはありませんが、{取|と}り{寄|よ}せできます。"
+      },
+      {
+       "sv": "Fjärrlånet kom efter två veckor.",
+       "ja": "{取|と}り{寄|よ}せた{本|ほん}は2{週間|しゅうかん}{後|ご}に{届|とど}きました。"
       }
      ],
      "tags": [
@@ -528,9 +609,17 @@
      "explanation": {
       "sv": "Ett fjärrlån är när ens bibliotek lånar en bok från ett annat bibliotek, kanske i en annan stad, åt en. Det tar några dagar eller veckor, och ibland kostar det lite.",
       "ja": "「fjärrlån」は、{自分|じぶん}の{図書館|としょかん}が、{別|べつ}の{町|まち}などほかの{図書館|としょかん}から{本|ほん}を{借|か}りてくれることです。{数日|すうじつ}から{数週間|すうしゅうかん}かかり、{少|すこ}し{料金|りょうきん}がかかることもあります。"
-     }
+     },
+     "collocations": [
+      "beställa ett fjärrlån",
+      "få ett fjärrlån"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.språkcafé",
@@ -566,7 +655,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
