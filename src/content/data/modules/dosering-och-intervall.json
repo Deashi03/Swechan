@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.dosering-och-intervall",
- "contentVersion": 3,
- "updatedAt": "2026-11-27",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Dosering och intervall",
  "titleJa": "{用量|ようりょう}と{服用間隔|ふくようかんかく}",
- "descriptionSv": "Dosering och intervall: dos, intervall, en gång om dagen, var åttonde timme, dygnsdos, maxdos, överdos, dubbel dos, glömma en dos, milligram, mätsked, på fastande mage, i samband med måltid, kur och regelbundet.",
- "descriptionJa": "{用量|ようりょう}と{服用間隔|ふくようかんかく}：（1{回|かい}の）{服用量|ふくようりょう}、{間隔|かんかく}、1{日|にち}1{回|かい}、8{時間|じかん}ごとに、1{日量|にちりょう}、{最大量|さいだいりょう}、{過剰摂取|かじょうせっしゅ}、2{回分|かいぶん}の{量|りょう}、{飲|の}み{忘|わす}れる、ミリグラム、{計量|けいりょう}スプーン、{空腹時|くうふくじ}に、{食事|しょくじ}の{際|さい}に、{服薬期間|ふくやくきかん}、{規則正|きそくただ}しく。",
+ "descriptionSv": "Lär dig förstå hur mycket medicin du ska ta och hur ofta, och vad du gör om du har glömt en dos.",
+ "descriptionJa": "{薬|くすり}をどれだけ、どのくらいの{間隔|かんかく}で{飲|の}むかを{理解|りかい}し、{飲|の}み{忘|わす}れたときにどうすればいいかがわかるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
   "hälsa",
@@ -155,7 +156,24 @@
    }
   ],
   "factSources": [
-   "Antibiotika ska tas enligt ordinationen; vid en glömd dos ska man normalt inte ta dubbel dos, vilket framgår av bipacksedeln; maxdosen av receptfria värktabletter får inte överskridas, eftersom en överdos kan vara farlig (Läkemedelsverket; 1177 Vårdguiden: läkemedel vid smärta)."
+   {
+    "text": "Antibiotika ska tas så länge och så ofta som läkaren har ordinerat.",
+    "source": "1177: Antibiotika",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Om man har glömt en dos ska man i regel inte ta dubbel dos nästa gång; vad som gäller står i bipacksedeln.",
+    "source": "Läkemedelsverket; Fass.se",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Man ska inte ta mer än den högsta dygnsdosen av receptfria värktabletter, eftersom en överdos kan vara farlig.",
+    "source": "1177: Receptfria läkemedel mot smärta och feber",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

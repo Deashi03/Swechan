@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Vid en vaccination får man ett vaccin, oftast med en spruta i armen. Kroppen lär sig då att känna igen en sjukdom och kan skydda sig mot den.",
+      "ja": "vaccination では、たいてい{腕|うで}への{注射|ちゅうしゃ}でワクチンを{受|う}けます。すると{体|からだ}が{病気|びょうき}を{見分|みわ}けることを{覚|おぼ}え、{身|み}を{守|まも}れるようになります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.injektion",
@@ -70,9 +78,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En injektion är när medicin eller vaccin sprutas in i kroppen med en nål. Ordet är lite mer formellt än spruta.",
+      "ja": "injektion は、{針|はり}で{薬|くすり}やワクチンを{体|からだ}に{入|い}れることです。spruta（{注射|ちゅうしゃ}）より{少|すこ}し{硬|かた}い{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ge-en-spruta",
@@ -113,7 +129,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.injicera",
@@ -140,6 +160,10 @@
       {
        "sv": "Han injicerar insulin flera gånger om dagen.",
        "ja": "{彼|かれ}は1{日|にち}に{何度|なんど}もインスリンを{注射|ちゅうしゃ}します。"
+      },
+      {
+       "sv": "Medicinen injiceras under huden.",
+       "ja": "その{薬|くすり}は{皮下|ひか}に{注射|ちゅうしゃ}されます。"
       }
      ],
      "register": "formal",
@@ -158,9 +182,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "injicera insulin",
+      "injicera i muskeln"
+     ],
+     "usageNote": {
+      "sv": "Injicera och ge en spruta betyder nästan samma sak, men injicera är formellt. En injektion är själva sprutan, och vaccination är när man får ett vaccin. Vid massvaccination får många vaccin på kort tid.",
+      "ja": "injicera と ge en spruta はほぼ{同|おな}じ{意味|いみ}ですが、injicera は{硬|かた}い{言葉|ことば}です。injektion は{注射|ちゅうしゃ}そのもの、vaccination はワクチンを{受|う}けることです。massvaccination では、{多|おお}くの{人|ひと}が{短|みじか}い{期間|きかん}にワクチンを{受|う}けます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spruträdd",
@@ -194,9 +230,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är spruträdd blir rädd när den ska få en spruta. Det är vanligt, särskilt hos barn, och man kan be om en kräm som gör att det inte känns så mycket.",
+      "ja": "spruträdd な{人|ひと}は、{注射|ちゅうしゃ}を{受|う}けるときに{怖|こわ}くなります。{特|とく}に{子|こ}どもによくあることで、{痛|いた}みを{感|かん}じにくくするクリームを{頼|たの}むこともできます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dropp",
@@ -232,8 +276,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dropp.2",
+     "ja": "しずく（が{落|お}ちること）",
+     "defSv": "När vatten faller ner i små droppar, till exempel från en kran.",
+     "defJa": "{蛇口|じゃぐち}などから、{水|みず}が{小|ちい}さなしずくになって{落|お}ちること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag hörde ett dropp från kranen hela natten.",
+       "ja": "{一晩中|ひとばんじゅう}、{蛇口|じゃぐち}から{水|みず}が{垂|た}れる{音|おと}が{聞|き}こえました。"
+      }
+     ],
+     "labelSv": "droppar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vaccinationsprogram",
@@ -259,6 +326,10 @@
       {
        "sv": "Det svenska vaccinationsprogrammet är gratis.",
        "ja": "スウェーデンの{予防接種|よぼうせっしゅ}プログラムは{無料|むりょう}です。"
+      },
+      {
+       "sv": "Vaccin mot mässling ingår i vaccinationsprogrammet.",
+       "ja": "はしかのワクチンは{予防接種|よぼうせっしゅ}プログラムに{含|ふく}まれています。"
       }
      ],
      "explanation": {
@@ -272,9 +343,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "det allmänna vaccinationsprogrammet",
+      "ingå i vaccinationsprogrammet"
+     ],
+     "usageNote": {
+      "sv": "Vaccinationsprogrammet är planen för vilka vaccin barn ska få. Vaccinationskortet visar vilka vaccin en person har fått. Massvaccination är när många vaccineras på kort tid.",
+      "ja": "vaccinationsprogram は、{子|こ}どもがどのワクチンを{受|う}けるかの{計画|けいかく}です。vaccinationskort は、その{人|ひと}が{受|う}けたワクチンを{示|しめ}します。massvaccination は、{多|おお}くの{人|ひと}が{短|みじか}い{期間|きかん}にワクチンを{受|う}けることです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.påfyllnadsdos",
@@ -300,11 +383,15 @@
       {
        "sv": "Vuxna behöver en påfyllnadsdos mot stelkramp vart tjugonde år.",
        "ja": "{大人|おとな}は20{年|ねん}ごとに{破傷風|はしょうふう}の{追加接種|ついかせっしゅ}が{必要|ひつよう}です。"
+      },
+      {
+       "sv": "I åttan får eleverna en påfyllnadsdos.",
+       "ja": "8{年生|ねんせい}で{生徒|せいと}は{追加接種|ついかせっしゅ}を{受|う}けます。"
       }
      ],
      "explanation": {
-      "sv": "En påfyllnadsdos är en vaccindos man tar en tid efter de första doserna, för att fylla på skyddet. Skyddet från vissa vaccin blir svagare med åren. Det gäller till exempel stelkramp och kikhosta. På engelska har det ett eget namn, som man ibland hör även på svenska.",
-      "ja": "「påfyllnadsdos」は、{最初|さいしょ}の{接種|せっしゅ}からしばらくして、{効果|こうか}を「{補充|ほじゅう}」するために{受|う}けるワクチンです。ワクチンによっては、{年月|ねんげつ}とともに{効果|こうか}が{弱|よわ}くなります。{破傷風|はしょうふう}・{百日咳|ひゃくにちぜき}などがそうです。{英語|えいご}では「ブースター」と{言|い}い、スウェーデン{語|ご}でも{時々|ときどき}{聞|き}かれます。"
+      "sv": "En påfyllnadsdos är en vaccindos man tar en tid efter de första doserna, för att fylla på skyddet. Skyddet från vissa vaccin blir svagare med åren. Det gäller till exempel stelkramp och kikhosta.",
+      "ja": "「påfyllnadsdos」は、{最初|さいしょ}の{接種|せっしゅ}からしばらくして、{予防効果|よぼうこうか}を{補|おぎな}うために{受|う}けるワクチンです。ワクチンの{効果|こうか}は{年|とし}とともに{弱|よわ}くなるものがあります。たとえば{破傷風|はしょうふう}や{百日咳|ひゃくにちぜき}です。"
      },
      "tags": [
       "hälsa",
@@ -313,9 +400,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en påfyllnadsdos",
+      "påfyllnadsdos mot stelkramp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stelkramp",
@@ -341,6 +436,10 @@
       {
        "sv": "Har du skydd mot stelkramp?",
        "ja": "{破傷風|はしょうふう}の{予防接種|よぼうせっしゅ}は{受|う}けていますか。"
+      },
+      {
+       "sv": "Barn vaccineras mot stelkramp.",
+       "ja": "{子|こ}どもは{破傷風|はしょうふう}の{予防接種|よぼうせっしゅ}を{受|う}けます。"
       }
      ],
      "explanation": {
@@ -354,9 +453,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vaccin mot stelkramp",
+      "skydd mot stelkramp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.TBE",
@@ -377,6 +484,10 @@
       {
        "sv": "I Stockholms skärgård vaccinerar sig många mot TBE.",
        "ja": "ストックホルムの{群島|ぐんとう}では、{多|おお}くの{人|ひと}がダニ{媒介性脳炎|ばいかいせいのうえん}のワクチンを{受|う}けます。"
+      },
+      {
+       "sv": "TBE sprids av fästingar.",
+       "ja": "ダニ{媒介性脳炎|ばいかいせいのうえん}はマダニによって{広|ひろ}がります。"
       }
      ],
      "explanation": {
@@ -390,9 +501,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vaccinera sig mot TBE",
+      "få TBE"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.resevaccin",
@@ -429,7 +548,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vaccinationskort",
@@ -466,7 +589,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skyddseffekt",
@@ -492,6 +619,10 @@
       {
        "sv": "Vaccinet har en hög skyddseffekt.",
        "ja": "そのワクチンは{予防効果|よぼうこうか}が{高|たか}いです。"
+      },
+      {
+       "sv": "Skyddseffekten minskar efter några år.",
+       "ja": "{予防効果|よぼうこうか}は{数年|すうねん}たつと{弱|よわ}くなります。"
       }
      ],
      "explanation": {
@@ -505,9 +636,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hög skyddseffekt",
+      "skyddseffekten minskar"
+     ],
+     "usageNote": {
+      "sv": "Skyddseffekt är hur bra en vaccination skyddar den som får vaccinet. Flockimmunitet är när så många är skyddade att även andra skyddas.",
+      "ja": "skyddseffekt は、ワクチンを{受|う}けた{人|ひと}がどれだけ{守|まも}られるかです（vaccination）。flockimmunitet は、{多|おお}くの{人|ひと}が{守|まも}られていて、ほかの{人|ひと}まで{守|まも}られることです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flockimmunitet",
@@ -533,6 +676,10 @@
       {
        "sv": "Flockimmunitet skyddar också små bebisar.",
        "ja": "{集団免疫|しゅうだんめんえき}は{小|ちい}さな{赤|あか}ちゃんも{守|まも}ります。"
+      },
+      {
+       "sv": "Många hoppades att vaccinet skulle ge flockimmunitet.",
+       "ja": "{多|おお}くの{人|ひと}が、ワクチンで{集団免疫|しゅうだんめんえき}ができることを{期待|きたい}しました。"
       }
      ],
      "explanation": {
@@ -546,9 +693,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "uppnå flockimmunitet",
+      "skyddas av flockimmunitet"
+     ],
+     "usageNote": {
+      "sv": "Flockimmunitet handlar om hela gruppen. Skyddseffekt handlar om hur bra vaccinet skyddar en person. Massvaccination är ett sätt att snabbt nå flockimmunitet.",
+      "ja": "flockimmunitet は{集団|しゅうだん}{全体|ぜんたい}についての{言葉|ことば}です。skyddseffekt はワクチンが{一人|ひとり}をどれだけ{守|まも}るかです。massvaccination は{集団免疫|しゅうだんめんえき}に{早|はや}く{達|たっ}するための{方法|ほうほう}の{一|ひと}つです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.massvaccination",
@@ -574,6 +733,10 @@
       {
        "sv": "Under pandemin skedde massvaccination i idrottshallar.",
        "ja": "パンデミックの{間|あいだ}、{体育館|たいいくかん}で{集団予防接種|しゅうだんよぼうせっしゅ}が{行|おこな}われました。"
+      },
+      {
+       "sv": "Massvaccinationen pågick i flera månader.",
+       "ja": "{集団予防接種|しゅうだんよぼうせっしゅ}は{何|なん}か{月|げつ}も{続|つづ}きました。"
       }
      ],
      "explanation": {
@@ -587,9 +750,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en massvaccination",
+      "massvaccination i idrottshallar"
+     ],
+     "usageNote": {
+      "sv": "Massvaccination är många vaccinationer på kort tid. Själva sprutan kallas injektion, och att injicera eller ge en spruta är det sköterskan gör. Ett vaccinationsprogram är en plan för alla barn, inte för en kort tid.",
+      "ja": "massvaccination は、{短|みじか}い{期間|きかん}にたくさんの{予防接種|よぼうせっしゅ}をすることです。{注射|ちゅうしゃ}そのものは injektion、injicera や ge en spruta は{看護師|かんごし}がすることです。vaccinationsprogram は、{短|みじか}い{期間|きかん}ではなく、すべての{子|こ}どものための{計画|けいかく}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.infektionssjukdomar",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Infektionssjukdomar",
  "titleJa": "{感染症|かんせんしょう}",
- "descriptionSv": "Infektionssjukdomar: infektionssjukdom, bakterieinfektion, virusinfektion, smittväg, droppsmitta, kontaktsmitta, vattkoppor, mässling, kikhosta, fästing, borrelia, utbrott, epidemi, pandemi och karantän.",
- "descriptionJa": "{感染症|かんせんしょう}：{感染症|かんせんしょう}、{細菌感染|さいきんかんせん}、ウイルス{感染|かんせん}、{感染経路|かんせんけいろ}、{飛沫感染|ひまつかんせん}、{接触感染|せっしょくかんせん}、{水|みず}ぼうそう、はしか、{百日咳|ひゃくにちぜき}、ダニ、ボレリア{症|しょう}、（{病気|びょうき}の）{流行|りゅうこう}、{流行病|りゅうこうびょう}、パンデミック、{隔離|かくり}。",
+ "descriptionSv": "Lär dig förstå hur sjukdomar smittar och sprids, från vanliga barnsjukdomar till epidemier, och hur man skyddar sig mot smitta.",
+ "descriptionJa": "{子|こ}どもによくある{病気|びょうき}から{流行病|りゅうこうびょう}まで、{病気|びょうき}がどのようにうつり{広|ひろ}がるのか、そしてどう{身|み}を{守|まも}るかがわかるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
   "hälsa",
@@ -156,7 +157,30 @@
    }
   ],
   "factSources": [
-   "Antibiotika verkar bara mot bakterier; influensa sprids främst som droppsmitta och magsjuka ofta som kontaktsmitta; mässling och kikhosta ingår i det allmänna vaccinationsprogrammet för barn; borrelia sprids av fästingar och kan ge en ringformad hudrodnad (Folkhälsomyndigheten; 1177 Vårdguiden: borrelia, vattkoppor)."
+   {
+    "text": "Antibiotika verkar mot bakterier men inte mot virus.",
+    "source": "1177: Antibiotika",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Influensa sprids främst som droppsmitta, och magsjuka sprids ofta som kontaktsmitta via händer och föremål.",
+    "source": "1177: Influensa; 1177: Magsjuka och diarré",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vaccin mot mässling och kikhosta ingår i det allmänna vaccinationsprogrammet för barn i Sverige.",
+    "source": "Folkhälsomyndigheten: vaccinationsprogram för barn",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Borrelia sprids av fästingar, kan ge en röd ring på huden runt bettet och behandlas med antibiotika.",
+    "source": "1177: Borrelia",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

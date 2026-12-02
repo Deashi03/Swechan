@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.diabetes-och-amnesomsattning",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Diabetes och ämnesomsättning",
  "titleJa": "{糖尿病|とうにょうびょう}と{代謝|たいしゃ}",
- "descriptionSv": "Diabetes och ämnesomsättning: diabetes, diabetiker, sockersjuka, vuxendiabetes, mäta blodsockret, blodsockermätare, sensor, insulinpenna, högt blodsocker, lågt blodsocker, druvsocker, känning, glukos, underfunktion och överfunktion.",
- "descriptionJa": "{糖尿病|とうにょうびょう}と{代謝|たいしゃ}：{糖尿病|とうにょうびょう}、{糖尿病|とうにょうびょう}{患者|かんじゃ}、{糖尿病|とうにょうびょう}（{古|ふる}い{言|い}い{方|かた}）、{成人型糖尿病|せいじんがたとうにょうびょう}、{血糖値|けっとうち}を{測|はか}る、{血糖測定器|けっとうそくていき}、センサー、インスリンペン、{高血糖|こうけっとう}、{低血糖|ていけっとう}、ブドウ{糖|とう}、{低血糖|ていけっとう}{発作|ほっさ}、グルコース、{機能低下|きのうていか}、{機能亢進|きのうこうしん}。",
+ "descriptionSv": "Lär dig prata om diabetes och andra sjukdomar i ämnesomsättningen, förstå hur man mäter blodsockret och veta vad man gör när någon får för lågt blodsocker.",
+ "descriptionJa": "{糖尿病|とうにょうびょう}や{代謝|たいしゃ}の{病気|びょうき}について{話|はな}し、{血糖値|けっとうち}の{測|はか}り{方|かた}を{理解|りかい}し、{低血糖|ていけっとう}になった{人|ひと}にどうすればいいかがわかるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
   "hälsa",
@@ -156,7 +157,30 @@
    }
   ],
   "factSources": [
-   "Vid typ 1-diabetes behövs insulin; typ 2-diabetes behandlas ofta först med ändrade levnadsvanor och tabletter; lågt blodsocker (känning) kommer snabbt, ger bland annat darrighet och svettningar och hävs med druvsocker; underfunktion i sköldkörteln behandlas med tabletter (1177 Vårdguiden: diabetes typ 1, diabetes typ 2, lågt blodsocker, hypotyreos)."
+   {
+    "text": "Vid diabetes typ 1 behövs alltid insulin.",
+    "source": "1177: Diabetes typ 1",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Diabetes typ 2 behandlas ofta först med ändrade levnadsvanor, och ibland med tabletter eller insulin.",
+    "source": "1177: Diabetes typ 2",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Lågt blodsocker kan ge darrighet och svettningar och hävs med något sött, till exempel druvsocker.",
+    "source": "1177: Lågt blodsocker vid diabetes",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Underfunktion i sköldkörteln behandlas med tabletter med sköldkörtelhormon.",
+    "source": "1177: Underfunktion i sköldkörteln",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
