@@ -1,11 +1,11 @@
 {
  "id": "m.jamfora-storlekar",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Jämföra storlekar",
  "titleJa": "{大|おお}きさの{比較|ひかく}",
- "descriptionSv": "Att jämföra storlekar: jämförelse, lika stor, dubbelt så, hälften så, betydligt, motsvara, mellanstor, jättestor, pytteliten, enorm, gigantisk och miniatyr.",
- "descriptionJa": "{大|おお}きさの{比較|ひかく}：{比較|ひかく}、{同|おな}じ{大|おお}きさ、2{倍|ばい}、{半分|はんぶん}、ずっと、{相当|そうとう}する、{中|ちゅう}ぐらい、ものすごく{大|おお}きい、ちっちゃな、{巨大|きょだい}、ミニチュア。",
+ "descriptionSv": "Lär dig jämföra storlek och mängd, från pyttesmå saker till gigantiska, och säga hur stor skillnaden är.",
+ "descriptionJa": "ちっちゃなものから{巨大|きょだい}なものまで、{大|おお}きさや{量|りょう}を{比|くら}べ、{違|ちが}いがどのくらい{大|おお}きいかを{言|い}えるようになります。",
  "categoryId": "R01-A04-T05",
  "tags": [
   "mått"
@@ -81,7 +81,7 @@
  "reading": {
   "titleSv": "Stort och litet",
   "paragraphs": [
-   "Aiko visar bilder från Tokyo. ”I jämförelse med Tokyo är Stockholm pyttelitet”, säger hon. ”Tokyo har tre gånger fler människor än hela Sverige.”",
+   "Aiko visar bilder från Tokyo. ”I jämförelse med Tokyo är Stockholm pyttelitet”, säger hon. ”Tokyo med städerna runt omkring har mer än tre gånger så många människor som hela Sverige.”",
    "Mia är nästan lika stor som Aiko nu. ”Snart är du dubbelt så stor som Leo”, skrattar Erik.",
    "Farmor har en jättestor trädgård med gigantiska träd. Hennes hund är mellanstor, och katten är ungefär lika stor som hunden.",
    "Leo bygger ett hus i miniatyr. Fönstren är i storlek med ett riskorn.",
@@ -154,7 +154,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Tokyoområdet har omkring 37 miljoner invånare.",
+    "source": "FN (UN DESA), World Urbanization Prospects 2018",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Sverige har omkring 10,6 miljoner invånare.",
+    "source": "SCB, Sveriges befolkning (befolkningsstatistik 2025)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En tatami är ungefär 1,5–1,8 kvadratmeter, beroende på vilken standardstorlek den har.",
+    "source": "Japansk industristandard JIS A 5902 (tatami)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +182,6 @@
    "Hur mäter man rum i Japan?",
    "Har du något i miniatyr hemma?"
   ]
- }
+ },
+ "standard": 2
 }
