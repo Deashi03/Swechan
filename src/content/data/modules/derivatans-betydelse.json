@@ -1,11 +1,11 @@
 {
  "id": "m.derivatans-betydelse",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-02",
  "titleSv": "Derivatans betydelse",
  "titleJa": "{微分係数|びぶんけいすう}の{意味|いみ}",
- "descriptionSv": "Derivatans betydelse: förändring, hastighet, per, sträcka, medelhastighet, hastighetsmätare, ögonblick, accelerera, bromsa, förändringshastighet, kurva, lutning, sekant, tangent, derivata och tidpunkt.",
- "descriptionJa": "{微分係数|びぶんけいすう}の{意味|いみ}：{変化|へんか}、{速度|そくど}、〜あたり、{距離|きょり}、{平均速度|へいきんそくど}、スピードメーター、{瞬間|しゅんかん}、{加速|かそく}する、ブレーキをかける、{変化|へんか}の{速|はや}さ、{曲線|きょくせん}、{傾|かたむ}き、{割線|かっせん}、{接線|せっせん}、{微分係数|びぶんけいすう}、{時点|じてん}。",
+ "descriptionSv": "Lär dig vad derivatan betyder: skillnaden mellan medelhastighet och hastigheten i ett ögonblick, och hur en sekant blir en tangent vars lutning visar förändringshastigheten.",
+ "descriptionJa": "{微分係数|びぶんけいすう}の{意味|いみ}を{学|まな}びます。{平均速度|へいきんそくど}と{瞬間|しゅんかん}の{速度|そくど}の{違|ちが}い、そして{割線|かっせん}が{接線|せっせん}になり、その{傾|かたむ}きが{変化|へんか}の{速|はや}さを{表|あらわ}すしくみを{理解|りかい}します。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -88,7 +88,7 @@
   "paragraphs": [
    "Sara kör bil från Stockholm till Uppsala, en sträcka på ungefär 70 kilometer. Resan tar en timme. Hennes medelhastighet är alltså ungefär 70 kilometer per timme.",
    "Men hastighetsmätaren visar nästan aldrig 70. När Sara kör ut från staden accelererar hon, och vid ett rödljus bromsar hon och står stilla en stund. På motorvägen visar mätaren 110. Hastigheten är olika i varje ögonblick.",
-   "Hennes son Leo går på gymnasiet och läser om derivatan. Han ritar en kurva som visar hur långt Sara har kört vid varje tidpunkt. – Om man drar en sekant mellan två punkter på kurvan, så är lutningen medelhastigheten mellan dem, förklarar han.",
+   "Hennes son Nils går på gymnasiet och läser om derivatan. Han ritar en kurva som visar hur långt Sara har kört vid varje tidpunkt. – Om man drar en sekant mellan två punkter på kurvan, så är lutningen medelhastigheten mellan dem, förklarar han.",
    "– Men om man vill veta hastigheten precis klockan tio, måste punkterna komma närmare och närmare varandra. Till slut blir sekanten en tangent. Tangentens lutning är derivatan, och den är just det som hastighetsmätaren visar.",
    "Derivatan beskriver alltså en förändring: den är en förändringshastighet. Den kan visa hur fort en bil kör, men också hur snabbt ett pris eller en temperatur förändras. – Matematiken sitter i bilen, säger Sara och skrattar."
   ],
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Avståndet Stockholm–Uppsala med bil är ungefär 70 kilometer (avrundat; beror på vägen och var man startar).",
-   "Medelhastighet = sträcka delat med tid. Derivatan av sträckan som funktion av tiden är den momentana hastigheten."
+   {
+    "text": "Uppsala ligger ungefär 70 kilometer norr om Stockholm.",
+    "source": "Nationalencyklopedin, uppslaget ”Uppsala”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Medelhastighet är sträcka delat med tid. Derivatan av sträckan som funktion av tiden är hastigheten i varje ögonblick, och sekantens lutning närmar sig tangentens lutning när punkterna närmar sig varandra.",
+    "source": "Nationalencyklopedin, uppslaget ”derivata”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Kan du ge ett exempel på en förändringshastighet som inte handlar om bilar?",
    "Hur lärde du dig derivatan i skolan i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

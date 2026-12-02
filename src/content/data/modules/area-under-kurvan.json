@@ -1,11 +1,11 @@
 {
  "id": "m.area-under-kurvan",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-02",
  "titleSv": "Area under kurvan",
  "titleJa": "{曲線|きょくせん}の{下|した}の{面積|めんせき}",
- "descriptionSv": "Area under kurvan: area, areaenhet, kvadratmeter, tomt, rektangel, rutat papper, dela in, uppskatta, x-axel, kurva, skärningspunkt, oändlig, nollställe, avgränsa, underskatta och överskatta.",
- "descriptionJa": "{曲線|きょくせん}の{下|した}の{面積|めんせき}：{面積|めんせき}、{面積|めんせき}の{単位|たんい}、{平方|へいほう}メートル、{敷地|しきち}、{長方形|ちょうほうけい}、{方眼紙|ほうがんし}、{区切|くぎ}る、{見積|みつ}もる、x{軸|じく}、{曲線|きょくせん}、{交点|こうてん}、{無限|むげん}の、{零点|れいてん}、{囲|かこ}む、{少|すく}なく{見積|みつ}もる、{多|おお}く{見積|みつ}もる。",
+ "descriptionSv": "Lär dig räkna ut arean under en kurva med en integral, uppskatta den med rektanglar och förstå när en uppskattning underskattar eller överskattar arean.",
+ "descriptionJa": "{積分|せきぶん}を{使|つか}って{曲線|きょくせん}の{下|した}の{面積|めんせき}を{求|もと}め、{長方形|ちょうほうけい}で{見積|みつ}もる{方法|ほうほう}と、その{見積|みつ}もりが{少|すく}なすぎたり{多|おお}すぎたりするのはどんなときかを{学|まな}びます。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
@@ -90,7 +90,7 @@
    "Han ritar gräsmattan på rutat papper. Den raka sidan ligger längs x-axeln, och den böjda kanten blir en kurva, f(x) = 6x − x². En ruta är en kvadratmeter. Kurvan har två nollställen, x = 0 och x = 6. Där har kurvan två skärningspunkter med x-axeln. Kurvan och x-axeln avgränsar alltså ett område, och det är gräsmattan.",
    "Först vill Kenta uppskatta arean. Han delar in området i sex smala rektanglar. Om rektanglarna ligger helt under kurvan underskattar han arean, och om de går upp över kurvan överskattar han den. Det första svaret blir 26 och det andra 44 kvadratmeter. Det rätta svaret ligger någonstans mellan dem.",
    "– Med fler och smalare rektanglar kommer man närmare, säger pappa. Med oändligt många rektanglar får man det rätta svaret. Det är just det som en integral gör. Kenta beräknar integralen av f(x) från 0 till 6 och får 36. Arean är alltså 36 kvadratmeter.",
-   "– Glöm inte areaenheten, säger Kenta. Svaret är inte bara 36, utan 36 kvadratmeter. Pappa köper gräsmatta för 40 kvadratmeter, för det är bra att ha lite extra. På kvällen visar Kenta sin uträkning för läraren, som tycker att det är ett bra exempel på hur man använder matematik hemma."
+   "– Glöm inte areaenheten, säger Kenta. Svaret är inte bara 36, utan 36 kvadratmeter. Pappa köper gräsmatta för 40 kvadratmeter, för det är bra att ha lite extra. Nästa dag visar Kenta sin uträkning för sin lärare, som tycker att det är ett bra exempel på hur man använder matematik hemma."
   ],
   "questions": [
    {
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Att rektanglar under och över kurvan ger en undre och en övre uppskattning av arean, och att integralen av 6x − x² från 0 till 6 är 36, är standardinnehåll i gymnasiets Matematik 3; familjen och trädgården är påhittade."
+   {
+    "text": "Rektanglar under kurvan ger en undre och rektanglar över kurvan en övre uppskattning av arean; med fler och smalare rektanglar närmar sig båda integralen. Integralen av 6x − x² från 0 till 6 är 36.",
+    "source": "Nationalencyklopedin, uppslaget ”integral”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Hur skulle du uppskatta arean av en sjö på en karta?",
    "Är det bättre att köpa lite för mycket eller lite för lite? Varför?"
   ]
- }
+ },
+ "standard": 2
 }
