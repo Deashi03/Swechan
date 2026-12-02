@@ -1,11 +1,11 @@
 {
  "id": "m.bankkort-och-kontanter",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
  "titleSv": "Bankkort och kontanter",
  "titleJa": "カードと{現金|げんきん}",
- "descriptionSv": "Bankkort och kontanter: bankkort, betalkort, kreditkort, kortnummer, pinkod, knappa in, kontaktlös, neka, täckning, ta ut pengar, uttagsautomat, kontantfri, kontant, ta emot och ta betalt.",
- "descriptionJa": "カードと{現金|げんきん}：キャッシュカード、デビットカード、クレジットカード、カード{番号|ばんごう}、{暗証番号|あんしょうばんごう}、{入力|にゅうりょく}する、タッチ{決済|けっさい}、{拒否|きょひ}する、{残高|ざんだか}、{引|ひ}き{出|だ}す、ATM、キャッシュレス、{現金|げんきん}の、{受|う}け{付|つ}ける、{代金|だいきん}を{取|と}る。",
+ "descriptionSv": "Lär dig betala med kort och kontanter i Sverige, ta ut pengar och förstå vad som händer när kortet inte fungerar eller kontanter inte tas emot.",
+ "descriptionJa": "スウェーデンでカードや{現金|げんきん}で{払|はら}い、お{金|かね}を{引|ひ}き{出|だ}し、カードが{使|つか}えないときや{現金|げんきん}が{使|つか}えないときに{何|なに}が{起|お}きているかがわかるようになります。",
  "categoryId": "R01-A05-T02",
  "tags": [
   "handel",
@@ -82,9 +82,9 @@
  "reading": {
   "titleSv": "Mamma i Sverige",
   "paragraphs": [
-   "Aikos mamma hälsar på från Japan. Hon har med sig många kontanter, men i Sverige betalar nästan alla med bankkort eller mobilen.",
+   "Aikos mamma hälsar på från Japan. Hon har med sig många kontanter, men i Sverige betalar de flesta med bankkort eller mobilen.",
    "På ett kafé står det: ”Vi är kontantfria.” Man kan inte betala kontant, eftersom kaféet bara vill ta emot kort. ”Tar ni betalkort?” frågar mamma. Hon har ett japanskt kreditkort.",
-   "Hon håller kortet mot kortterminalen. Små köp kan man betala kontaktlöst. Men sedan nekar maskinen kortet. ”Knappa in din pinkod”, säger personalen.",
+   "Hon håller kortet mot kortterminalen. Hennes kort är kontaktlöst. Men sedan nekar maskinen kortet. ”Knappa in din pinkod”, säger personalen.",
    "Mamma har glömt sin pinkod. Aiko betalar i stället. ”Det kanske inte finns täckning på kortet”, säger Erik på skämt.",
    "Nästa dag vill mamma ta ut pengar. Det tar lång tid att hitta en uttagsautomat. ”Förr fanns det en på varje gata”, säger Erik. Banken vill också ta betalt för uttaget.",
    "”Och ge aldrig ditt kortnummer till någon i telefon”, säger Aiko. ”Inte här och inte i Japan.”"
@@ -155,7 +155,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "De flesta i Sverige betalar med kort eller mobil; bara 5 procent betalade kontant senast de handlade i en butik.",
+    "source": "Riksbanken, Betalningsrapport 2026",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En butik eller ett kafé får i de flesta fall själv bestämma om den tar emot kontanter (avtalsfrihet).",
+    "source": "Konsumenternas Bank- och finansbyrå, ”Rättigheter och skyldigheter om kontanter”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +177,6 @@
    "Var tar du ut pengar?",
    "Är Japan på väg att bli kontantfritt?"
   ]
- }
+ },
+ "standard": 2
 }
