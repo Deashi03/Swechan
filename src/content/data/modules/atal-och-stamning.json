@@ -1,11 +1,11 @@
 {
  "id": "m.atal-och-stamning",
- "contentVersion": 3,
- "updatedAt": "2026-11-26",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Åtal och stämning",
  "titleJa": "{起訴|きそ}と{召喚|しょうかん}",
- "descriptionSv": "Åtal och stämning: förundersökning, åtal, åtala, väcka åtal, åtalsplikt, tillräckliga skäl, lägga ner, åtalsunderlåtelse, gärningsbeskrivning, åtalspunkt, stämning, delge, kallelse, frist, bestrida, strafföreläggande och godkänna.",
- "descriptionJa": "{起訴|きそ}と{召喚|しょうかん}：{捜査|そうさ}、{起訴|きそ}、{起訴|きそ}する、{公訴|こうそ}を{提起|ていき}する、{起訴義務|きそぎむ}、{十分|じゅうぶん}な{理由|りゆう}、{打|う}ち{切|き}る、{起訴猶予|きそゆうよ}、{公訴事実|こうそじじつ}、{訴因|そいん}、{召喚状|しょうかんじょう}、{告知|こくち}する、{呼|よ}び{出|だ}し{状|じょう}、{期限|きげん}、{異議|いぎ}を{唱|とな}える、{略式命令|りゃくしきめいれい}、{承認|しょうにん}する。",
+ "descriptionSv": "Här lär du dig vad som händer när förundersökningen är klar och åklagaren ska bestämma om det blir rättegång. Du får veta vad åtalsplikt betyder, hur ett åtal är uppbyggt och hur man kan bli straffad utan rättegång.",
+ "descriptionJa": "ここでは、{予備捜査|よびそうさ}が{終|お}わり、{検察官|けんさつかん}が{裁判|さいばん}にするかどうかを{決|き}めるときに{何|なに}が{起|お}きるかを{学|まな}びます。{起訴義務|きそぎむ}の{意味|いみ}、{起訴|きそ}の{内容|ないよう}の{組|く}み{立|た}て、そして{裁判|さいばん}なしで{罰|ばっ}せられる{仕組|しく}みがわかります。",
  "categoryId": "R03-A02-T04",
  "tags": [
   "juridik",
@@ -162,12 +162,36 @@
    }
   ],
   "factSources": [
-   "Åklagaren är skyldig att väcka åtal för brott som hör under allmänt åtal om det finns tillräckliga skäl (åtalsplikt), med undantag för bland annat åtalsunderlåtelse (rättegångsbalken 20 kap. 6–7 §§).",
-   "Åtal väcks genom att åklagaren ger in en stämningsansökan till tingsrätten med bland annat gärningsbeskrivning och bevis; rätten utfärdar därefter stämning på den tilltalade, som delges, och kan förelägga en tid för att yttra sig (rättegångsbalken 45 kap. 1, 4 och 9 §§).",
-   "Rätten får inte döma över annan gärning än den som åtalet gäller (rättegångsbalken 30 kap. 3 §).",
-   "Åklagaren kan utfärda strafföreläggande för brott där påföljden kan bli böter eller villkorlig dom; ett godkänt strafföreläggande gäller som en dom som har vunnit laga kraft (rättegångsbalken 48 kap. 1–4 §§).",
-   "En åtalsunderlåtelse förs in i belastningsregistret (lag (1998:620) om belastningsregister 3 §).",
-   "Personerna i berättelsen är påhittade."
+   {
+    "text": "Åklagaren är skyldig att väcka åtal för brott som hör under allmänt åtal om det finns tillräckliga skäl (åtalsplikt), med undantag för bland annat åtalsunderlåtelse.",
+    "source": "Rättegångsbalken 20 kap. 6–7 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Åtal väcks genom att åklagaren ger in en stämningsansökan till tingsrätten med bland annat gärningsbeskrivning och bevis. Rätten utfärdar sedan stämning på den tilltalade, som delges och kan få en tid för att svara.",
+    "source": "Rättegångsbalken 45 kap. 1, 4 och 9 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rätten får inte döma över någon annan gärning än den som åtalet gäller.",
+    "source": "Rättegångsbalken 30 kap. 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Åklagaren kan utfärda strafföreläggande för brott där påföljden kan bli böter eller villkorlig dom. Ett godkänt strafföreläggande gäller som en dom som har vunnit laga kraft.",
+    "source": "Rättegångsbalken 48 kap. 1–4 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En åtalsunderlåtelse förs in i belastningsregistret.",
+    "source": "Lag (1998:620) om belastningsregister 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +202,6 @@
    "Vad är bra och dåligt med strafförelägganden utan rättegång?",
    "Hur skiljer sig detta från Japan, tror du?"
   ]
- }
+ },
+ "standard": 2
 }
