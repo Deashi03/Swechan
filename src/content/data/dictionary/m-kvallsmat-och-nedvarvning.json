@@ -96,6 +96,10 @@
       {
        "sv": "En kvällspromenad är bra för nedvarvningen.",
        "ja": "{夜|よる}の{散歩|さんぽ}はクールダウンにいいです。"
+      },
+      {
+       "sv": "Barn behöver en stunds nedvarvning innan de somnar.",
+       "ja": "{子|こ}どもは{寝|ね}る{前|まえ}に、しばらく{落|お}ち{着|つ}く{時間|じかん}が{必要|ひつよう}です。"
       }
      ],
      "labelSv": "före sömnen",
@@ -108,7 +112,15 @@
      "explanation": {
       "sv": "Nedvarvning är när man lugnar ner sig efter en stressig dag, så att man blir trött och kan sova, till exempel genom att läsa, ta en promenad eller dricka te.",
       "ja": "「nedvarvning」は、{忙|いそが}しかった{一日|いちにち}のあとに{気持|きも}ちを{落|お}ち{着|つ}かせて、{眠|ねむ}くなるようにすることです。{読書|どくしょ}や{散歩|さんぽ}、お{茶|ちゃ}などがその{方法|ほうほう}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Nedvarvning är när man blir lugn, steg för steg. Avkopplande beskriver något som hjälper en att bli lugn, till exempel ett varmt bad.",
+      "ja": "nedvarvning は、だんだん{落|お}ち{着|つ}いていくことです。avkopplande は、{温|あたた}かいお{風呂|ふろ}のように、{落|お}ち{着|つ}くのを{助|たす}けてくれるものを{表|あらわ}します。"
+     },
+     "collocations": [
+      "tid för nedvarvning",
+      "bra för nedvarvningen"
+     ]
     },
     {
      "id": "s.nedvarvning.2",
@@ -181,7 +193,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avkopplande",
@@ -207,6 +223,10 @@
       {
        "sv": "Ett varmt bad är avkopplande.",
        "ja": "{温|あたた}かいお{風呂|ふろ}はリラックスできます。"
+      },
+      {
+       "sv": "Vi hade en avkopplande helg på landet.",
+       "ja": "{私|わたし}たちは{田舎|いなか}でくつろいだ{週末|しゅうまつ}を{過|す}ごしました。"
       }
      ],
      "tags": [
@@ -218,9 +238,21 @@
      "explanation": {
       "sv": "Avkopplande betyder att något gör att man blir lugn och känner sig bra, till exempel ett varmt bad, musik eller en promenad i skogen.",
       "ja": "「avkopplande」は、{温|あたた}かいお{風呂|ふろ}や{音楽|おんがく}、{森|もり}の{散歩|さんぽ}など、{気持|きも}ちが{落|お}ち{着|つ}いてくつろげるという{意味|いみ}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Koppla av och varva ner är verb: det är det man gör. Avkopplande beskriver en sak som gör att man kopplar av, till exempel musik. Nedvarvning är när man varvar ner.",
+      "ja": "koppla av と varva ner は{動詞|どうし}で、{人|ひと}がすることを{表|あらわ}します。avkopplande は、{音楽|おんがく}のように、くつろがせてくれるものを{表|あらわ}します。nedvarvning は{落|お}ち{着|つ}いていくことです。"
+     },
+     "collocations": [
+      "en avkopplande kväll",
+      "avkopplande musik"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-sig-ner",
@@ -249,6 +281,7 @@
        "ja": "{食後|しょくご}、ソファに{腰|こし}を{下|お}ろします。"
       }
      ],
+     "labelSv": "sätta sig",
      "frame": {
       "subject": "Hon"
      },
@@ -257,9 +290,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.slå-sig-ner.2",
+     "ja": "（ある{場所|ばしょ}に）{住|す}みつく、{落|お}ち{着|つ}く",
+     "defSv": "Börja bo på en plats och stanna där.",
+     "defJa": "ある{場所|ばしょ}に{住|す}み{始|はじ}めて、そこにとどまる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter många år i Japan slog de sig ner i Umeå.",
+       "ja": "{日本|にほん}で{何年|なんねん}も{暮|く}らしたあと、{彼|かれ}らはウメオに{住|す}みつきました。"
+      }
+     ],
+     "labelSv": "bo",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mysa",
@@ -298,7 +355,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvällste",
@@ -324,6 +385,10 @@
       {
        "sv": "Ett kvällste hjälper mig att varva ner.",
        "ja": "{夜|よる}のお{茶|ちゃ}でリラックスできます。"
+      },
+      {
+       "sv": "Vi dricker kvällste framför tv:n.",
+       "ja": "{私|わたし}たちはテレビの{前|まえ}で{夜|よる}のお{茶|ちゃ}を{飲|の}みます。"
       }
      ],
      "tags": [
@@ -335,9 +400,17 @@
      "explanation": {
       "sv": "Kvällste är te som man dricker på kvällen, ofta ett te som inte gör en pigg. Många i Sverige har det som en vana innan de går och lägger sig.",
       "ja": "「kvällste」は{夜|よる}に{飲|の}むお{茶|ちゃ}で、よく{目|め}が{覚|さ}めないようなものです。スウェーデンでは{寝|ね}る{前|まえ}の{習慣|しゅうかん}にしている{人|ひと}が{多|おお}いです。"
-     }
+     },
+     "collocations": [
+      "dricka kvällste",
+      "ett kvällste med honung"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tända-ljus",
@@ -376,7 +449,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.titta-på-tv",
@@ -415,7 +492,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.serie",
@@ -569,7 +650,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.avsnitt.2",
@@ -592,8 +674,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.avsnitt.3",
+     "ja": "（{道|みち}などの）{区間|くかん}",
+     "defSv": "En del av en väg.",
+     "defJa": "{道|みち}の{一部分|いちぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det här avsnittet av vägen är stängt.",
+       "ja": "{道|みち}のこの{区間|くかん}は{通|とお}れません。"
+      }
+     ],
+     "labelSv": "del av väg",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skärmtid",
@@ -619,6 +724,10 @@
       {
        "sv": "Leo får en timme skärmtid per dag.",
        "ja": "レオは{一日|いちにち}1{時間|じかん}{画面|がめん}を{見|み}てもいいことになっています。"
+      },
+      {
+       "sv": "Många föräldrar vill minska barnens skärmtid.",
+       "ja": "{多|おお}くの{親|おや}が{子|こ}どものスクリーンタイムを{減|へ}らしたいと{思|おも}っています。"
       }
      ],
      "tags": [
@@ -630,9 +739,17 @@
      "explanation": {
       "sv": "Skärmtid är den tid som man tittar på en skärm, till exempel mobil, dator eller tv. Många föräldrar bestämmer hur mycket skärmtid barnen får, särskilt på kvällen.",
       "ja": "「skärmtid」は、{携帯|けいたい}・パソコン・テレビなどの{画面|がめん}を{見|み}ている{時間|じかん}です。{特|とく}に{夜|よる}、{子|こ}どもの{画面|がめん}{時間|じかん}を{決|き}める{親|おや}が{多|おお}いです。"
-     }
+     },
+     "collocations": [
+      "mindre skärmtid",
+      "mycket skärmtid"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lägga-ifrån-sig",
@@ -672,7 +789,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvällspromenad",
@@ -705,9 +826,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En kvällspromenad tar man ofta efter middagen för att röra på sig och bli lugn inför natten. Många gör det varje dag.",
+      "ja": "{夜|よる}の{散歩|さんぽ}は、{体|からだ}を{動|うご}かして{夜|よる}に{向|む}けて{落|お}ち{着|つ}くために、よく{夕食|ゆうしょく}のあとにします。{毎日|まいにち}する{人|ひと}もたくさんいます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.läsa-högt",
@@ -746,7 +875,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

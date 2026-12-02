@@ -1,11 +1,11 @@
 {
  "id": "m.klockslag-och-tidpunkter",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Klockslag och tidpunkter",
  "titleJa": "{時刻|じこく}とタイミング",
- "descriptionSv": "Klockan: klockan är, kvart över, kvart i, fem över, halv tre, midnatt, analog och digital klocka och tidszon.",
- "descriptionJa": "{時刻|じこく}の{言|い}い{方|かた}：〜{時|じ}です、15{分|ふん}、15{分前|ふんまえ}、5{分|ふん}、2{時半|じはん}、{真夜中|まよなか}、アナログとデジタル、タイムゾーン。",
+ "descriptionSv": "Lär dig säga vad klockan är på svenska, både på en analog och en digital klocka, och prata om tidszoner och om att komma i tid.",
+ "descriptionJa": "アナログとデジタルの{時計|とけい}で、スウェーデン{語|ご}の{時刻|じこく}の{言|い}い{方|かた}を{学|まな}びます。{時差|じさ}や、{時間|じかん}どおりに{来|く}ることについても{話|はな}せるようになります。",
  "categoryId": "R01-A04-T01",
  "tags": [
   "tid"
@@ -154,7 +154,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Sverige har normaltid UTC+1 och sommartid UTC+2. Japan har UTC+9 hela året. Skillnaden är alltså åtta timmar på vintern och sju på sommaren.",
+    "source": "Förordning (2001:127) om sommartid; NICT, Japan Standard Time (nict.go.jp/en/sts/jst.html); timeanddate.com, Time Changes in Tokyo",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +170,6 @@
    "Har du en analog eller digital klocka?",
    "Hur många timmars skillnad är det mellan Sverige och Japan?"
   ]
- }
+ },
+ "standard": 2
 }
