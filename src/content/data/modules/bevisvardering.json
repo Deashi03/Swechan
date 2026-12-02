@@ -1,11 +1,11 @@
 {
  "id": "m.bevisvardering",
- "contentVersion": 1,
- "updatedAt": "2026-11-12",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
  "titleSv": "Bevisvärdering",
  "titleJa": "{証拠評価|しょうこひょうか}",
- "descriptionSv": "Bevisvärdering: bevisa, bevisning, bevisvärdering, fri bevisprövning, bevisvärde, bevisbörda, tvivel, utom rimligt tvivel, trovärdig, tillförlitlig, motstridig, ord mot ord, stödbevisning, teknisk bevisning, sakkunnig, rättsintyg och samlad bedömning.",
- "descriptionJa": "{証拠評価|しょうこひょうか}：{証明|しょうめい}する、{証拠|しょうこ}、{証拠評価|しょうこひょうか}、{自由心証主義|じゆうしんしょうしゅぎ}、{証明力|しょうめいりょく}、{立証責任|りっしょうせきにん}、{疑|うたが}い、{合理的|ごうりてき}な{疑|うたが}いを{超|こ}えて、{信用|しんよう}できる、{信頼|しんらい}できる、{矛盾|むじゅん}した、{言|い}い{分|ぶん}の{食|く}い{違|ちが}い、{補強証拠|ほきょうしょうこ}、{科学的証拠|かがくてきしょうこ}、{専門家|せんもんか}、{法医学的診断書|ほういがくてきしんだんしょ}、{総合的|そうごうてき}な{判断|はんだん}。",
+ "descriptionSv": "Här lär du dig hur en domstol bedömer bevis i ett brottmål. Du får veta vem som måste bevisa något, hur säker domstolen måste vara för att döma och hur man väger vittnesmål mot teknisk bevisning.",
+ "descriptionJa": "ここでは、{刑事事件|けいじじけん}で{裁判所|さいばんしょ}が{証拠|しょうこ}をどのように{評価|ひょうか}するかを{学|まな}びます。{誰|だれ}が{証明|しょうめい}しなければならないのか、{有罪|ゆうざい}にするには{裁判所|さいばんしょ}がどれほど{確信|かくしん}していなければならないのか、そして{証言|しょうげん}と{科学的証拠|かがくてきしょうこ}をどう{比|くら}べるかがわかります。",
  "categoryId": "R03-A02-T04",
  "tags": [
   "juridik",
@@ -162,11 +162,30 @@
    }
   ],
   "factSources": [
-   "Rätten ska efter samvetsgrann prövning av allt som har förekommit avgöra vad som är bevisat (fri bevisprövning) (rättegångsbalken 35 kap. 1 §).",
-   "I brottmål har åklagaren bevisbördan, och för en fällande dom krävs enligt Högsta domstolens praxis att det är ställt utom rimligt tvivel att den tilltalade har begått gärningen (domstol.se; Europakonventionen artikel 6.2).",
-   "Domstolen kan anlita sakkunniga när det behövs särskild fackkunskap (rättegångsbalken 40 kap. 1 §).",
-   "Rättsintyg utfärdas av läkare på begäran av polis, åklagare eller domstol och beskriver skador hos en målsägande eller misstänkt (lag (2005:225) om rättsintyg i anledning av brott).",
-   "Personerna och fallet i berättelsen är påhittade."
+   {
+    "text": "Rätten ska efter samvetsgrann prövning av allt som har förekommit avgöra vad som är bevisat (fri bevisprövning).",
+    "source": "Rättegångsbalken 35 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I brottmål har åklagaren bevisbördan, och för en fällande dom krävs enligt Högsta domstolens praxis att det är ställt utom rimligt tvivel att den tilltalade har begått gärningen.",
+    "source": "domstol.se; Europakonventionen artikel 6.2",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Domstolen kan anlita sakkunniga när det behövs särskild fackkunskap.",
+    "source": "Rättegångsbalken 40 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rättsintyg utfärdas av läkare på begäran av undersökningsledare, åklagare eller domstol och beskriver skador hos en målsägande eller misstänkt.",
+    "source": "Lag (2005:225) om rättsintyg i anledning av brott",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +196,6 @@
    "Är kravet ”utom rimligt tvivel” för högt, för lågt eller lagom?",
    "Kan man vara trovärdig och ändå minnas fel? Ge ett exempel."
   ]
- }
+ },
+ "standard": 2
 }

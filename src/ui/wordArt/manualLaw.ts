@@ -4,7 +4,7 @@
  * lås. Verb visas som handling (stämpeln slår ner, papperet går uppför trappan), substantiv som sak.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, § och tecken; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waGrow, waIn, waPulse, waSway, type Svg } from './kit';
 import { HL, T, heart, bubble, thought } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -58,16 +58,16 @@ export const MANUAL_LAW_MOTIFS: Record<string, Svg> = {
   'manj.individualprevention': all(greyed(bars(6, 26, 40, 60, C.grey)), ground, figure({ x: 70, top: C.green }), arrow(48, 96, 60, 96, C.ink, 2), thought(96, 24, 34, all(path('M88 30 L104 18', C.grey, '3'), cross(96, 24, HL, 1))), rect(52, 6, 66, 108, 'none', 6, HL, 2)),
   'manj.skäligen-misstänkt': all(ground, figure({ x: 86, top: C.dark, face: 'neutral' }), rect(14, 14, 18, 92, C.white, 3, C.ink, 1.8), rect(14, 60, 18, 46, SOFT, 3, HL, 2.4), line('M10 60 L40 60', HL, 3), line('M10 30 L36 30', C.grey, 2, '3 3'), arrow(42, 60, 66, 60, HL, 2.6), T(56, 40, '?', 20, HL)),
   'manj.anhållande': all(doc(6, 20, 34, 44, '§', '#f4e7c8'), stamp(23, 30, 0.7), arrow(44, 46, 58, 46, C.ink, 2.4), rect(62, 14, 50, 96, C.grey2, 2, C.ink, 2), bars(70, 26, 34, 36, HL), lock(98, 86, 0.9), bust(87, 52, 0.55, C.grey)),
-  'manj.försvåra': all(path('M4 104 L116 104', C.ink, '2'), path('M4 96 C30 96 30 60 60 60 C90 60 90 30 116 30', 'none', C.beige, 8), ...[[36, 72], [64, 54], [92, 40]].map(([x, y]) => rect(x! - 8, y! - 14, 16, 14, HL, 2, C.ink, 1.4)), figure({ x: 18, h: 0.4, top: C.green })),
+  'manj.försvåra': all(path('M4 104 L116 104', C.ink, '2'), path('M4 96 C30 96 30 60 60 60 C90 60 90 30 116 30', 'none', C.beige, 8), waGrow('b6-mj-forsvara', ...[[36, 72], [64, 54], [92, 40]].map(([x, y]) => rect(x! - 8, y! - 14, 16, 14, HL, 2, C.ink, 1.4))), figure({ x: 18, h: 0.4, top: C.green })),
   // Domstol och rättegång
-  'manj.rättegång': all(bench(60, 40, 64), judge(60, 22, 0.8), gavel(84, 38, 0.6), bust(16, 86, 0.7, C.green), bust(104, 86, 0.7, C.navy), rect(4, 98, 24, 14, '#8a5a3a', 2, C.ink, 1.2), rect(92, 98, 24, 14, '#8a5a3a', 2, C.ink, 1.2), rect(2, 2, 116, 116, 'none', 6, HL, 2.4)),
+  'manj.rättegång': all(bench(60, 40, 64), judge(60, 22, 0.8), waSway('b6-mj-rattegang', 14, gavel(84, 38, 0.6)), bust(16, 86, 0.7, C.green), bust(104, 86, 0.7, C.navy), rect(4, 98, 24, 14, '#8a5a3a', 2, C.ink, 1.2), rect(92, 98, 24, 14, '#8a5a3a', 2, C.ink, 1.2), rect(2, 2, 116, 116, 'none', 6, HL, 2.4)),
   'manj.yrka': all(bench(88, 30, 52), judge(88, 14, 0.6), rect(18, 78, 30, 34, '#8a5a3a', 2, C.ink, 1.6), bust(33, 62, 0.9, C.navy), path('M44 58 L58 40', C.ink, '6'), path('M44 58 L58 40', C.skin, '4'), circle(59, 39, 4, C.skin, C.ink, 1.2), bubble(70, 82, 36, T(70, 88, '!', 18, HL)), waIn('b5-yrka-1', -8, 6, doc(56, 18, 20, 24, '!', SOFT, HL))),
   'manj.yrkande': all(doc(26, 16, 68, 88, '§', C.white), rect(34, 46, 52, 30, SOFT, 3, HL, 2.6), T(60, 66, '2 år', 14, HL), stamp(80, 98, 0.6, C.grey)),
   'manj.åtal': all(house(92, 30, 40), figure({ x: 34, top: C.navy }), doc(46, 46, 24, 30, '§', SOFT, HL), waIn('b5-atal-1', -14, 0, arrow(72, 62, 86, 62, HL, 3)), gavel(92, 22, 0.5)),
   'manj.åtalsplikt': all(rect(8, 50, 34, 60, 'none', 2, C.ink, 1.6), ...range(5).map((i) => doc(12 + (i % 2) * 4, 90 - i * 9, 24, 18, '', C.white)), line('M4 66 L46 66', HL, 2.4, '4 3'), figure({ x: 66, h: 0.8, top: C.navy }), waIn('b5-atalsplikt-1', -10, 0, arrow(80, 74, 94, 74, HL, 3)), house(106, 54, 20), rect(54, 4, 26, 22, SOFT, 3, HL, 2.4), T(67, 21, '§ !', 11, HL)),
   'manj.stämning': all(envelope(20, 40, 60, 40), circle(50, 70, 10, HL, C.ink, 1.4), gavel(50, 66, 0.35), house(96, 14, 28), arrow(96, 44, 82, 52, C.ink, 2), waPulse('b5-stamning-1', circle(50, 70, 13, 'none', HL, 2))),
-  'manj.yttra-sig': all(rect(6, 70, 108, 12, '#8a5a3a', 2, C.ink, 1.6), ...[22, 60, 98].map((x, i) => bust(x, 52, 0.7, [C.grey2, C.green, C.grey2][i]!)), rect(48, 82, 24, 8, C.white, 1, C.ink, 1), line('M60 70 L62 60', C.dark, 2), bubble(60, 18, 40, all(T(52, 24, '+', 14, HL), T(68, 24, '−', 14, HL)))),
-  'manj.fria': all(bench(30, 30, 52), judge(30, 14, 0.6), ground, figure({ x: 82, top: C.green }), path('M66 112 L66 60 L100 60 L100 112', 'none', C.grey2, 2), arrow(96, 96, 114, 96, HL, 3), check(108, 40, HL, 1.2)),
+  'manj.yttra-sig': all(rect(6, 70, 108, 12, '#8a5a3a', 2, C.ink, 1.6), ...[22, 60, 98].map((x, i) => bust(x, 52, 0.7, [C.grey2, C.green, C.grey2][i]!)), rect(48, 82, 24, 8, C.white, 1, C.ink, 1), line('M60 70 L62 60', C.dark, 2), waPulse('b6-mj-yttra', bubble(60, 18, 40, all(T(52, 24, '+', 14, HL), T(68, 24, '−', 14, HL))))),
+  'manj.fria': all(bench(30, 30, 52), judge(30, 14, 0.6), ground, figure({ x: 82, top: C.green }), path('M66 112 L66 60 L100 60 L100 112', 'none', C.grey2, 2), waIn('b6-mj-fria', -12, 0, arrow(96, 96, 114, 96, HL, 3)), check(108, 40, HL, 1.2)),
   'manj.frikänna': all(bench(60, 50, 72), judge(60, 32, 0.9), waBob('b5-frikanna-1', 6, gavel(96, 44, 0.8)), rect(84, 4, 32, 22, SOFT, 4, HL, 2.4), check(100, 15, HL, 1), greyed(bars(36, 84, 48, 28, C.grey)), cross(60, 98, HL, 1.4)),
   'manj.överklagande': all(path('M6 110 L38 110 L38 86 L70 86 L70 62 L114 62', 'none', C.ink, 2), house(24, 64, 24), house(92, 16, 36), doc(42, 54, 20, 26, '§', SOFT, HL), waIn('b5-overklagande-1', -16, 16, arrow(62, 60, 78, 46, HL, 3.4))),
   // Arbete och förvaltning
