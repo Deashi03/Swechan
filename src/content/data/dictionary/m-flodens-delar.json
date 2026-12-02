@@ -34,13 +34,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.flod.2",
      "ja": "{満潮|まんちょう}、{満|み}ち{潮|しお}",
      "defSv": "När havet stiger vid tidvatten och vattnet blir högt.",
-     "defJa": "{潮|しお}の{満|み}ち{引|ひ}きで{海|うみ}の{水|みず}が{上|あ}がり、{高|たか}くなること。{反対|はんたい}は「ebb（{干潮|かんちょう}）」。",
+     "defJa": "{潮|しお}の{満|み}ち{引|ひ}きで{海|うみ}の{水|みず}が{上|あ}がり、{高|たか}くなること。",
      "concept": false,
      "examples": [
       {
@@ -60,9 +61,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.flod.3",
+     "ja": "（〜の）{洪水|こうずい}、{大量|たいりょう}",
+     "defSv": "En mycket stor mängd av något som kommer på en gång.",
+     "defJa": "{一度|いちど}にやって{来|く}る、とても{多|おお}くのもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter programmet kom en flod av brev.",
+       "ja": "{番組|ばんぐみ}のあと、{手紙|てがみ}が{山|やま}のように{届|とど}きました。"
+      }
+     ],
+     "labelSv": "stor mängd",
+     "collocations": [
+      "en flod av ord",
+      "en flod av tårar"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.flod.1"
+   }
   },
   {
    "id": "e.biflod",
@@ -88,12 +118,20 @@
       {
        "sv": "Floden får mer vatten från många bifloder.",
        "ja": "{川|かわ}は{多|おお}くの{支流|しりゅう}から{水|みず}を{集|あつ}めます。"
+      },
+      {
+       "sv": "Floden och dess bifloder ger vatten till många städer.",
+       "ja": "その{川|かわ}と{支流|しりゅう}は、{多|おお}くの{町|まち}に{水|みず}を{与|あた}えています。"
       }
      ],
      "explanation": {
       "sv": "En biflod är en mindre flod som rinner ut i en större flod. Den stora floden kallas ibland huvudflod. Ju fler bifloder en flod har, desto mer vatten får den på vägen mot havet.",
       "ja": "「biflod」は、より{大|おお}きな{川|かわ}に{流|なが}れ{込|こ}む{小|ちい}さな{川|かわ}、つまり「{支流|しりゅう}」です。{大|おお}きいほうの{川|かわ}は「huvudflod（{本流|ほんりゅう}）」と{呼|よ}ばれることもあります。{支流|しりゅう}が{多|おお}いほど、{川|かわ}は{海|うみ}へ{向|む}かう{途中|とちゅう}でたくさんの{水|みず}を{集|あつ}めます。"
      },
+     "collocations": [
+      "en biflod till",
+      "flodens bifloder"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -103,7 +141,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ström",
@@ -139,7 +181,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.ström.2",
@@ -164,9 +207,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.ström.3",
+     "ja": "（{人|ひと}や{物|もの}の）{流|なが}れ",
+     "defSv": "Många människor eller saker som kommer efter varandra hela tiden.",
+     "defJa": "{多|おお}くの{人|ひと}や{物|もの}が、{次|つぎ}から{次|つぎ}へと{続|つづ}いてやって{来|く}ること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En ström av turister kom till staden.",
+       "ja": "{観光客|かんこうきゃく}が{次々|つぎつぎ}とその{町|まち}にやって{来|き}ました。"
+      }
+     ],
+     "labelSv": "många i rad",
+     "collocations": [
+      "en ström av människor",
+      "en jämn ström"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.ström.1"
+   }
   },
   {
    "id": "e.uppströms",
@@ -187,12 +259,21 @@
       {
        "sv": "Båten åkte långsamt uppströms.",
        "ja": "{船|ふね}はゆっくりと{川|かわ}をさかのぼりました。"
+      },
+      {
+       "sv": "Längre uppströms är floden smalare.",
+       "ja": "もっと{上流|じょうりゅう}では、{川|かわ}は{細|ほそ}くなります。"
       }
      ],
      "explanation": {
       "sv": "Uppströms betyder åt det håll som vattnet kommer ifrån, alltså mot källan. Att åka uppströms är svårt, eftersom man måste åka mot strömmen. Motsatsen är nedströms.",
       "ja": "「uppströms」は、{水|みず}が{流|なが}れてくる{方|ほう}、つまり{源流|げんりゅう}の{方|ほう}へという{意味|いみ}です。{流|なが}れに{逆|さか}らって{進|すす}むので、{上流|じょうりゅう}へ{行|い}くのは{大変|たいへん}です。{反対|はんたい}は「nedströms（{下流|かりゅう}へ）」です。"
      },
+     "collocations": [
+      "åka uppströms",
+      "simma uppströms",
+      "längre uppströms"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -202,7 +283,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nedströms",
@@ -223,12 +308,20 @@
       {
        "sv": "Staden ligger några kilometer nedströms.",
        "ja": "その{町|まち}は{数|すう}キロメートル{下流|かりゅう}にあります。"
+      },
+      {
+       "sv": "Båten åkte nedströms mot havet.",
+       "ja": "{船|ふね}は{海|うみ}に{向|む}かって{下流|かりゅう}へ{進|すす}みました。"
       }
      ],
      "explanation": {
       "sv": "Nedströms betyder åt det håll som vattnet rinner, alltså mot havet. Om man åker nedströms hjälper strömmen till, och det går lätt och snabbt. Motsatsen är uppströms.",
       "ja": "「nedströms」は、{水|みず}が{流|なが}れていく{方|ほう}、つまり{海|うみ}の{方|ほう}へという{意味|いみ}です。{下流|かりゅう}へ{行|い}くときは{流|なが}れが{助|たす}けてくれるので、{楽|らく}に{速|はや}く{進|すす}めます。{反対|はんたい}は「uppströms（{上流|じょうりゅう}へ）」です。"
      },
+     "collocations": [
+      "längre nedströms",
+      "flyta nedströms"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -238,7 +331,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flodbädd",
@@ -264,12 +361,20 @@
       {
        "sv": "På sommaren var floden nästan torr, och man kunde se stenarna i flodbädden.",
        "ja": "{夏|なつ}には{川|かわ}がほとんど{干上|ひあ}がり、{川底|かわぞこ}の{石|いし}が{見|み}えました。"
+      },
+      {
+       "sv": "Vattnet har grävt en djup flodbädd.",
+       "ja": "{水|みず}が{深|ふか}い{川底|かわぞこ}を{掘|ほ}りました。"
       }
      ],
      "explanation": {
       "sv": "Flodbädden är marken längst ner i en flod. Där ligger ofta sten, sand och slam. Om det inte regnar på länge kan floden bli torr, och då kan man se hela flodbädden.",
       "ja": "「flodbädd」は、{川|かわ}のいちばん{下|した}の{地面|じめん}、つまり「{川底|かわぞこ}」です。そこにはよく{石|いし}や{砂|すな}、{泥|どろ}があります。{長|なが}い{間|あいだ}{雨|あめ}が{降|ふ}らないと{川|かわ}が{干上|ひあ}がり、{川底|かわぞこ}が{全部|ぜんぶ}{見|み}えることもあります。"
      },
+     "collocations": [
+      "en torr flodbädd",
+      "i flodbädden"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -279,7 +384,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.korvsjö",
@@ -305,12 +414,20 @@
       {
        "sv": "Längs floden finns flera korvsjöar.",
        "ja": "{川|かわ}に{沿|そ}って、いくつかの{三日月湖|みかづきこ}があります。"
+      },
+      {
+       "sv": "Korvsjön var en gång en del av floden.",
+       "ja": "その{三日月湖|みかづきこ}は、かつて{川|かわ}の{一部|いちぶ}でした。"
       }
      ],
      "explanation": {
       "sv": "En korvsjö blir till när en flod som slingrar sig hittar en ny och kortare väg. Den gamla delen av floden blir då kvar som en egen liten sjö. Sjön har ofta formen av en böjd korv, och därför har den fått sitt namn.",
       "ja": "「korvsjö」は、{蛇行|だこう}している{川|かわ}が{新|あたら}しい{近道|ちかみち}を{作|つく}ったときにできます。{古|ふる}い{川|かわ}の{部分|ぶぶん}が{取|と}り{残|のこ}されて、{小|ちい}さな{湖|みずうみ}になるのです。{曲|ま}がったソーセージ（korv）のような{形|かたち}をしているので、この{名前|なまえ}がつきました。{日本語|にほんご}では「{三日月湖|みかづきこ}」と{言|い}います。"
      },
+     "collocations": [
+      "en gammal korvsjö",
+      "det bildas en korvsjö"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -320,7 +437,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vattendelare",
@@ -346,12 +467,20 @@
       {
        "sv": "Regn som faller på var sida om vattendelaren rinner till olika hav.",
        "ja": "{分水嶺|ぶんすいれい}の{両側|りょうがわ}に{降|ふ}った{雨|あめ}は、{別々|べつべつ}の{海|うみ}へ{流|なが}れます。"
+      },
+      {
+       "sv": "Vattendelaren går högt uppe i bergen.",
+       "ja": "{分水嶺|ぶんすいれい}は{山|やま}の{高|たか}いところを{通|とお}っています。"
       }
      ],
      "explanation": {
       "sv": "En vattendelare är en gräns i landskapet där vattnet delar sig. Regn som faller på ena sidan rinner till en flod, och regn som faller på andra sidan rinner till en annan. Ofta går vattendelaren högt uppe i bergen.",
       "ja": "「vattendelare」は、{水|みず}が{分|わ}かれる{土地|とち}の{境目|さかいめ}、つまり「{分水嶺|ぶんすいれい}」です。{片側|かたがわ}に{降|ふ}った{雨|あめ}はある{川|かわ}へ、{反対側|はんたいがわ}に{降|ふ}った{雨|あめ}は{別|べつ}の{川|かわ}へ{流|なが}れます。たいてい{山|やま}の{高|たか}い{所|ところ}にあります。"
      },
+     "collocations": [
+      "en vattendelare i bergen",
+      "längs vattendelaren"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -359,9 +488,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i naturen",
+     "order": 1
+    },
+    {
+     "id": "s.vattendelare.2",
+     "ja": "{分|わ}かれ{目|め}",
+     "defSv": "Något som gör att allt blir annorlunda efteråt.",
+     "defJa": "そのあと、すべてが{変|か}わってしまうような{出来事|できごと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Valet blev en vattendelare i landets historia.",
+       "ja": "その{選挙|せんきょ}は、{国|くに}の{歴史|れきし}の{分|わ}かれ{目|め}になりました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avrinningsområde",
@@ -387,12 +541,20 @@
       {
        "sv": "Amazonas har världens största avrinningsområde.",
        "ja": "アマゾン{川|がわ}の{流域|りゅういき}は{世界|せかい}で{一番|いちばん}{広|ひろ}いです。"
+      },
+      {
+       "sv": "Allt regn i avrinningsområdet hamnar till slut i floden.",
+       "ja": "{流域|りゅういき}に{降|ふ}った{雨|あめ}は、{最後|さいご}にはすべてその{川|かわ}に{集|あつ}まります。"
       }
      ],
      "explanation": {
       "sv": "Ett avrinningsområde är hela det område som skickar sitt vatten till samma flod. Allt regn som faller där rinner till slut ut i floden och dess bifloder. Två avrinningsområden skiljs åt av en vattendelare.",
       "ja": "「avrinningsområde」は、{降|ふ}った{雨|あめ}が{同|おな}じ{川|かわ}に{集|あつ}まってくる{土地|とち}{全体|ぜんたい}、つまり「{流域|りゅういき}」です。そこに{降|ふ}った{雨|あめ}は、{最後|さいご}にはその{川|かわ}と{支流|しりゅう}に{流|なが}れ{込|こ}みます。{二|ふた}つの{流域|りゅういき}は{分水嶺|ぶんすいれい}で{分|わ}けられています。"
      },
+     "collocations": [
+      "flodens avrinningsområde",
+      "ett stort avrinningsområde"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -402,7 +564,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rinna-ut",
@@ -444,9 +610,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.rinna-ut.2",
+     "ja": "（{時間|じかん}が）なくなる",
+     "defSv": "Om tid: ta slut.",
+     "defJa": "{時間|じかん}がなくなる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tiden rinner ut, vi måste göra klart nu.",
+       "ja": "{時間|じかん}がなくなってきたので、もう{終|お}わらせなければなりません。"
+      }
+     ],
+     "labelSv": "tid",
+     "collocations": [
+      "tiden rinner ut"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

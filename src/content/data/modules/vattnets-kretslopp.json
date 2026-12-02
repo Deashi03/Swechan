@@ -1,11 +1,11 @@
 {
  "id": "m.vattnets-kretslopp",
- "contentVersion": 6,
- "updatedAt": "2026-11-25",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Vattnets kretslopp",
  "titleJa": "{水|みず}の{循環|じゅんかん}",
- "descriptionSv": "Vattnets kretslopp: kretslopp, avdunsta, ånga, gas, svalna, kondensera, flytande, dimma, dagg, nederbörd, smälta, sippra, grundvatten, rena och brunn.",
- "descriptionJa": "{水|みず}の{循環|じゅんかん}：{循環|じゅんかん}、{蒸発|じょうはつ}する、{蒸気|じょうき}、{気体|きたい}、{冷|さ}める、{凝結|ぎょうけつ}する、{液体|えきたい}の、{霧|きり}、{露|つゆ}、{降水|こうすい}、{溶|と}ける、{染|し}み{込|こ}む、{地下水|ちかすい}、{浄化|じょうか}する、{井戸|いど}。",
+ "descriptionSv": "Lär dig beskriva hur vattnet går runt mellan hav, luft och mark: hur det avdunstar, blir moln och nederbörd och till slut blir grundvatten.",
+ "descriptionJa": "{水|みず}が{海|うみ}・{空気|くうき}・{地面|じめん}の{間|あいだ}をどう{巡|めぐ}るかを{説明|せつめい}できるようになります。{水|みず}が{蒸発|じょうはつ}し、{雲|くも}や{雨|あめ}・{雪|ゆき}になり、{最後|さいご}に{地下水|ちかすい}になるまでを{学|まな}びます。",
  "categoryId": "R05-A01-T04",
  "tags": [
   "natur",
@@ -156,10 +156,30 @@
    }
   ],
   "factSources": [
-   "Vattnets kretslopp: solen får vatten att avdunsta, främst från haven; vattenånga kondenserar till moln och faller som nederbörd; vattnet rinner till havet eller infiltrerar marken och blir grundvatten (USGS, ”The Water Cycle”; SMHI, ”Vattnets kretslopp”).",
-   "Dagg bildas när luften kyls nattetid och vattenånga kondenserar på kalla ytor som gräs (SMHI, ”Dagg”; Encyclopaedia Britannica, ”dew”).",
-   "Marken filtrerar och renar vattnet på vägen ner till grundvattnet; i Sverige kommer ungefär hälften av det kommunala dricksvattnet från grundvatten (SGU, ”Grundvatten”; Svenskt Vatten).",
-   "Vatten som har avdunstat stannar i genomsnitt omkring nio dagar i atmosfären och flera tusen år i haven (USGS, ”The Water Cycle – residence times”; NASA Earth Observatory, ”The Water Cycle”)."
+   {
+    "text": "Vattnets kretslopp: solen får vatten att avdunsta, främst från haven; vattenånga kondenserar till moln och faller som nederbörd; vattnet rinner till havet eller infiltrerar marken och blir grundvatten.",
+    "source": "USGS, ”The Water Cycle”; SMHI, ”Vattnets kretslopp”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dagg bildas när luften kyls nattetid och vattenånga kondenserar på kalla ytor som gräs.",
+    "source": "SMHI, ”Dagg”; Encyclopaedia Britannica, ”dew”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Marken filtrerar och renar vattnet på vägen ner till grundvattnet; i Sverige kommer ungefär hälften av det kommunala dricksvattnet från grundvatten.",
+    "source": "SGU, ”Grundvatten”; Svenskt Vatten",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vatten som har avdunstat stannar i genomsnitt omkring nio dagar i atmosfären och flera tusen år i haven.",
+    "source": "USGS, ”The Water Cycle – residence times”; NASA Earth Observatory, ”The Water Cycle”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +190,6 @@
    "Har du druckit vatten från en brunn eller en källa?",
    "Varför är det viktigt att vi håller vattnet rent?"
   ]
- }
+ },
+ "standard": 2
 }

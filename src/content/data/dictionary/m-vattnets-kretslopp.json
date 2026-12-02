@@ -25,12 +25,20 @@
       {
        "sv": "När det är varmt avdunstar vattnet snabbt.",
        "ja": "{暑|あつ}いと、{水|みず}はすぐに{蒸発|じょうはつ}します。"
+      },
+      {
+       "sv": "Allt vatten i skålen hade avdunstat efter en vecka.",
+       "ja": "{一週間後|いっしゅうかんご}、お{皿|さら}の{水|みず}はすべて{蒸発|じょうはつ}していました。"
       }
      ],
      "explanation": {
       "sv": "När vatten avdunstar blir det till ånga och försvinner upp i luften. Det händer hela tiden, även när vattnet inte kokar, men det går snabbare när det är varmt och blåser. Därför torkar tvätten fortare en varm och blåsig dag.",
       "ja": "{水|みず}が「avdunsta」するとは、{水|みず}が{水蒸気|すいじょうき}になって{空気|くうき}の{中|なか}へ{消|き}えていくこと、つまり「{蒸発|じょうはつ}する」ことです。{沸騰|ふっとう}していなくてもいつも{起|お}こっていますが、{暑|あつ}くて{風|かぜ}がある{日|ひ}ほど{速|はや}く{進|すす}みます。だから、{暖|あたた}かくて{風|かぜ}の{強|つよ}い{日|ひ}は{洗濯物|せんたくもの}が{早|はや}く{乾|かわ}きます。"
      },
+     "collocations": [
+      "vattnet avdunstar",
+      "avdunsta snabbt"
+     ],
      "frame": {
       "subject": "Vattnet"
      },
@@ -41,9 +49,19 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.flyktig.1",
+       "relation": "related"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kondensera",
@@ -70,12 +88,20 @@
       {
        "sv": "Ångan kondenserar på det kalla fönstret.",
        "ja": "{水蒸気|すいじょうき}が{冷|つめ}たい{窓|まど}に{結露|けつろ}します。"
+      },
+      {
+       "sv": "När ångan kondenserar blir det moln.",
+       "ja": "{水蒸気|すいじょうき}が{凝結|ぎょうけつ}すると、{雲|くも}ができます。"
       }
      ],
      "explanation": {
       "sv": "När ånga kondenserar svalnar den och blir till små droppar av vatten. Det är så moln bildas högt uppe i luften. Man kan också se det hemma: när man duschar blir spegeln våt, eftersom ångan kondenserar på den kalla spegeln.",
       "ja": "{水蒸気|すいじょうき}が「kondensera」するとは、{冷|ひ}えて{小|ちい}さな{水|みず}のつぶになること、つまり「{凝結|ぎょうけつ}する」ことです。{空|そら}の{高|たか}い{所|ところ}で{雲|くも}ができるのはこのためです。{家|いえ}でも{見|み}られます。シャワーを{浴|あ}びると{鏡|かがみ}がぬれるのは、{水蒸気|すいじょうき}が{冷|つめ}たい{鏡|かがみ}の{上|うえ}で{凝結|ぎょうけつ}するからです。"
      },
+     "collocations": [
+      "ånga kondenserar",
+      "kondensera till vatten"
+     ],
      "frame": {
       "subject": "Ångan"
      },
@@ -86,9 +112,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ånga",
+     "order": 1,
+     "synonyms": [
+      {
+       "senseId": "s.kondensation.1",
+       "relation": "related"
+      }
+     ]
+    },
+    {
+     "id": "s.kondensera.2",
+     "ja": "（{文章|ぶんしょう}などを）{凝縮|ぎょうしゅく}する",
+     "defSv": "Göra en text kortare, så att bara det viktigaste blir kvar.",
+     "defJa": "{文章|ぶんしょう}を{短|みじか}くして、いちばん{大切|たいせつ}なことだけを{残|のこ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kondenserade texten till en enda sida.",
+       "ja": "{彼女|かのじょ}はその{文章|ぶんしょう}を1ページにまとめました。"
+      }
+     ],
+     "labelSv": "göra kortare",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nederbörd",
@@ -114,12 +171,21 @@
       {
        "sv": "I år har det kommit mycket nederbörd.",
        "ja": "{今年|ことし}は{降水量|こうすいりょう}が{多|おお}いです。"
+      },
+      {
+       "sv": "Det kommer mer nederbörd på västkusten än på östkusten.",
+       "ja": "{西海岸|にしかいがん}は{東海岸|ひがしかいがん}より{降水量|こうすいりょう}が{多|おお}いです。"
       }
      ],
      "explanation": {
       "sv": "Nederbörd är ett ord för allt vatten som faller ner från himlen: regn och snö, men också till exempel is som faller. Ordet används ofta i väderprognoser och när man talar om klimat. Man mäter nederbörden i millimeter.",
       "ja": "「nederbörd」は、{雨|あめ}や{雪|ゆき}など、{空|そら}から{降|ふ}ってくる{水|みず}すべてを{表|あらわ}す{言葉|ことば}、つまり「{降水|こうすい}」です。{天気予報|てんきよほう}や{気候|きこう}の{話|はなし}でよく{使|つか}われます。{降水量|こうすいりょう}はミリメートルで{測|はか}ります。"
      },
+     "collocations": [
+      "mycket nederbörd",
+      "nederbörd i form av snö",
+      "årlig nederbörd"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -129,7 +195,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dagg",
@@ -155,12 +225,20 @@
       {
        "sv": "Gräset var vått av dagg.",
        "ja": "{草|くさ}は{露|つゆ}でぬれていました。"
+      },
+      {
+       "sv": "På morgonen låg det dagg på bilen.",
+       "ja": "{朝|あさ}、{車|くるま}に{露|つゆ}がついていました。"
       }
      ],
      "explanation": {
       "sv": "Dagg är små droppar av vatten som man ser på gräs och blad tidigt på morgonen. Daggen bildas när luften blir kall på natten och ångan i luften kondenserar. När solen kommer fram avdunstar daggen igen.",
       "ja": "「dagg」は、{朝早|あさはや}く{草|くさ}や{葉|は}に{見|み}られる{小|ちい}さな{水|みず}のつぶ、つまり「{露|つゆ}」です。{夜|よる}に{空気|くうき}が{冷|ひ}えて、{空気中|くうきちゅう}の{水蒸気|すいじょうき}が{凝結|ぎょうけつ}してできます。{太陽|たいよう}が{出|で}ると、また{蒸発|じょうはつ}します。"
      },
+     "collocations": [
+      "morgonens dagg",
+      "vått av dagg"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -170,7 +248,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sippra",
@@ -197,12 +279,20 @@
       {
        "sv": "Regnvattnet sipprar ner i marken.",
        "ja": "{雨水|あまみず}が{地面|じめん}に{染|し}み{込|こ}んでいきます。"
+      },
+      {
+       "sv": "Vatten sipprade in genom taket.",
+       "ja": "{屋根|やね}から{水|みず}がしみ{込|こ}んできました。"
       }
      ],
      "explanation": {
       "sv": "Sippra betyder att vatten rinner mycket långsamt, nästan droppe för droppe. Regnvatten sipprar ner i marken och blir grundvatten. Vatten kan också sippra ut ur en sten eller genom ett tak som inte är tätt.",
       "ja": "「sippra」は、{水|みず}がとてもゆっくり、ほとんど{一滴|いってき}ずつ{流|なが}れることです。{雨水|あまみず}は{地面|じめん}に{染|し}み{込|こ}んで{地下水|ちかすい}になります。{岩|いわ}から{水|みず}が{染|し}み{出|で}たり、すき{間|ま}のある{屋根|やね}から{水|みず}がもれたりするときにも{使|つか}います。"
      },
+     "collocations": [
+      "sippra ner i marken",
+      "sippra ut"
+     ],
      "frame": {
       "subject": "Vattnet"
      },
@@ -213,9 +303,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vatten",
+     "order": 1
+    },
+    {
+     "id": "s.sippra.2",
+     "ja": "（{情報|じょうほう}が）{漏|も}れる",
+     "defSv": "Om något hemligt: långsamt bli känt.",
+     "defJa": "{秘密|ひみつ}のことが、{少|すこ}しずつ{知|し}られていく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nyheten sipprade ut till tidningarna.",
+       "ja": "そのニュースは{新聞|しんぶん}に{漏|も}れました。"
+      }
+     ],
+     "labelSv": "om nyheter",
+     "collocations": [
+      "sippra ut"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
