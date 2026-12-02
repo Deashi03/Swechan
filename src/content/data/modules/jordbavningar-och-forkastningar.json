@@ -1,11 +1,11 @@
 {
  "id": "m.jordbavningar-och-forkastningar",
- "contentVersion": 3,
- "updatedAt": "2026-11-26",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Jordbävningar och förkastningar",
  "titleJa": "{地震|じしん}と{断層|だんそう}",
- "descriptionSv": "Jordbävningar och förkastningar: jordbävning, skalv, inträffa, förkastning, seismisk våg, hypocentrum, epicentrum, magnitud, seismograf, efterskalv, tsunami, larm, evakuera, ta skydd, rasa och jordbävningssäker.",
- "descriptionJa": "{地震|じしん}と{断層|だんそう}：{地震|じしん}、{揺|ゆ}れ、{起|お}こる、{断層|だんそう}、{地震波|じしんは}、{震源|しんげん}、{震央|しんおう}、マグニチュード、{地震計|じしんけい}、{余震|よしん}、{津波|つなみ}、{警報|けいほう}、{避難|ひなん}させる、{身|み}を{守|まも}る、{崩|くず}れる、{耐震|たいしん}の。",
+ "descriptionSv": "Lär dig förklara varför jordbävningar inträffar, hur man mäter dem och vad man gör i Japan för att skydda sig mot skalv och tsunamier.",
+ "descriptionJa": "なぜ{地震|じしん}が{起|お}こるのか、どうやって{測|はか}るのか、そして{日本|にほん}では{地震|じしん}や{津波|つなみ}から{身|み}を{守|まも}るために{何|なに}をしているのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A01-T03",
  "tags": [
   "natur",
@@ -88,7 +88,7 @@
   "titleSv": "När marken skakar",
   "paragraphs": [
    "En jordbävning inträffar när stenen i jordskorpan plötsligt flyttar sig. Plattorna rör sig hela tiden, men vid en förkastning kan de fastna. Då blir det mer och mer kraft i stenen. Till slut går det inte längre: stenen glider plötsligt, och marken skakar.",
-   "Stället djupt nere där skalvet börjar kallas hypocentrum. Rakt ovanför, på jordens yta, ligger epicentrum. Från hypocentrum går seismiska vågor åt alla håll. En seismograf kan mäta vågorna, och så räknar man ut skalvets magnitud. När magnituden ökar med ett steg, blir kraften ungefär 30 gånger större.",
+   "Stället djupt nere där skalvet börjar kallas hypocentrum. Rakt ovanför, på jordens yta, ligger epicentrum. Från hypocentrum går seismiska vågor åt alla håll. En seismograf kan mäta vågorna, och så räknar man ut skalvets magnitud. När magnituden ökar med ett steg, blir energin ungefär 30 gånger större.",
    "Den 11 mars 2011 inträffade ett skalv med magnitud 9,0 utanför Tohoku i Japan. Det var det största skalvet som någon har mätt i Japan. Efter skalvet kom en tsunami som på vissa ställen var över 30 meter hög. Omkring 18 000 människor dog eller försvann.",
    "I Japan finns det larm som varnar några sekunder innan det börjar skaka på riktigt. Barnen övar i skolan att ta skydd under bordet. Efter ett stort skalv kommer ofta efterskalv, och efter en tsunamivarning kan myndigheterna behöva evakuera människor som bor nära kusten.",
    "Många nya hus i Japan är jordbävningssäkra. De är byggda så att de kan röra sig lite utan att rasa. Också i Kalifornien inträffar det ofta jordbävningar. Där finns en mycket lång förkastning, San Andreas, som är över 1 000 kilometer lång."
@@ -128,9 +128,9 @@
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "När magnituden ökar med ett steg, blir kraften dubbelt så stor.",
+    "statementSv": "När magnituden ökar med ett steg, blir energin dubbelt så stor.",
     "correct": false,
-    "explanationSv": "När magnituden ökar med ett steg, blir kraften ungefär 30 gånger större.",
+    "explanationSv": "När magnituden ökar med ett steg, blir energin ungefär 30 gånger större.",
     "explanationJa": "マグニチュードが1{上|あ}がると、{約|やく}30{倍|ばい}になります。"
    },
    {
@@ -159,11 +159,36 @@
    }
   ],
   "factSources": [
-   "Jordbävningar uppstår oftast när spänning som har byggts upp vid en förkastning plötsligt släpper och stenen glider (USGS, ”The Science of Earthquakes”).",
-   "Hypocentrum är platsen under jordytan där skalvet börjar; epicentrum ligger rakt ovanför på ytan. Magnitudskalan är logaritmisk: ett steg motsvarar cirka 32 gånger mer frigjord energi (USGS, ”Earthquake Magnitude, Energy Release, and Shaking Intensity”).",
-   "Tohokuskalvet den 11 mars 2011 hade magnitud 9,0 (Mw 9,0–9,1) och är det största som har uppmätts i Japan; tsunamin nådde på sina håll över 40 m; omkring 15 900 människor dog och omkring 2 500 saknas (Japan Meteorological Agency; National Police Agency of Japan; USGS).",
-   "Japans system för jordbävningsvarning (緊急地震速報) kan ge några sekunders förvarning innan de kraftigaste skakningarna når fram; skolor övar regelbundet att skydda sig under bänken (Japan Meteorological Agency).",
-   "San Andreasförkastningen i Kalifornien är cirka 1 200 km lång (USGS)."
+   {
+    "text": "Jordbävningar uppstår oftast när spänning som har byggts upp vid en förkastning plötsligt släpper och stenen glider.",
+    "source": "USGS, ”The Science of Earthquakes”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hypocentrum är platsen under jordytan där skalvet börjar; epicentrum ligger rakt ovanför på ytan. Magnitudskalan är logaritmisk: ett steg motsvarar cirka 32 gånger mer frigjord energi.",
+    "source": "USGS, ”Earthquake Magnitude, Energy Release, and Shaking Intensity”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tohokuskalvet den 11 mars 2011 hade magnitud 9,0 (Mw 9,0–9,1) och är det största som har uppmätts i Japan; tsunamin nådde på sina håll över 40 m; omkring 15 900 människor dog och omkring 2 500 saknas.",
+    "source": "Japan Meteorological Agency; National Police Agency of Japan; USGS",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Japans system för jordbävningsvarning (緊急地震速報) kan ge några sekunders förvarning innan de kraftigaste skakningarna når fram; skolor övar regelbundet att skydda sig under bänken.",
+    "source": "Japan Meteorological Agency",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "San Andreasförkastningen i Kalifornien är cirka 1 200 km lång.",
+    "source": "USGS",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +199,6 @@
    "Vad tycker du att alla som flyttar till Japan borde veta om jordbävningar?",
    "Varför tror du att det är så svårt att veta i förväg när ett skalv kommer?"
   ]
- }
+ },
+ "standard": 2
 }
