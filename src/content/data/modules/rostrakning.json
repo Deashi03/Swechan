@@ -1,11 +1,11 @@
 {
  "id": "m.rostrakning",
- "contentVersion": 2,
- "updatedAt": "2026-11-28",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Rösträkning",
  "titleJa": "{開票|かいひょう}",
- "descriptionSv": "Rösträkning: rösträkning, valnatt, preliminär, slutlig, sammanräkning, valnämnd, giltig, ogiltig, blankröst, jämn, omräkning, valdeltagande, vallokalundersökning, prognos, överklaga och omval.",
- "descriptionJa": "{開票|かいひょう}：{開票|かいひょう}、{開票|かいひょう}の{夜|よる}、{暫定的|ざんていてき}な、{最終的|さいしゅうてき}な、{集計|しゅうけい}、{選挙管理委員会|せんきょかんりいいんかい}、{有効|ゆうこう}な、{無効|むこう}の、{白票|はくひょう}、{接戦|せっせん}の、{再集計|さいしゅうけい}、{投票率|とうひょうりつ}、{出口調査|でぐちちょうさ}、{予測|よそく}、{不服|ふふく}を{申|もう}し{立|た}てる、{再選挙|さいせんきょ}。",
+ "descriptionSv": "Du lär dig vad som händer efter att vallokalerna har stängt, hur rösterna räknas på valnatten och de följande dagarna, och vilka ord som används när ett resultat är preliminärt, jämnt eller överklagas.",
+ "descriptionJa": "{投票所|とうひょうじょ}が{閉|し}まった{後|あと}に{何|なに}が{起|お}こるか、{開票|かいひょう}の{夜|よる}とその{後|あと}の{数日間|すうじつかん}に{票|ひょう}がどう{数|かぞ}えられるかを{学|まな}びます。{結果|けっか}が{暫定的|ざんていてき}なとき、{接戦|せっせん}のとき、{不服|ふふく}が{申|もう}し{立|た}てられたときに{使|つか}う{言葉|ことば}も{身|み}につけます。",
  "categoryId": "R03-A01-T03",
  "tags": [
   "politik",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Rösterna räknas preliminärt i vallokalen när den stänger kl. 20; valnämnden räknar sent inkomna röster på onsdagen och länsstyrelsen gör den slutliga sammanräkningen (val.se, Vallagen 2005:837 kap. 11–13).",
-   "Ett val kan överklagas till Valprövningsnämnden, som kan besluta om omval (Vallagen kap. 15).",
-   "Valdeltagandet i riksdagsvalen har de senaste gångerna legat över 80 procent (val.se, SCB)."
+   {
+    "text": "Rösterna räknas preliminärt i vallokalen när den stänger kl. 20. Valnämnden räknar sent inkomna röster på onsdagen, och länsstyrelsen gör den slutliga sammanräkningen.",
+    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett val kan överklagas till Valprövningsnämnden, som kan besluta om omval.",
+    "source": "Vallag (2005:837) 15 kap.; val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Valdeltagandet i riksdagsvalen låg över 80 procent i alla val från 1960 till 2022.",
+    "source": "SCB; val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Varför är valdeltagandet högt eller lågt i ett land?",
    "Vad tycker du om vallokalundersökningar och prognoser?"
   ]
- }
+ },
+ "standard": 2
 }
