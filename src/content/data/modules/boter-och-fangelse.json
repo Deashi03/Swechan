@@ -1,11 +1,11 @@
 {
  "id": "m.boter-och-fangelse",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-02",
  "titleSv": "Böter och fängelse",
  "titleJa": "{罰金|ばっきん}と{拘禁刑|こうきんけい}",
- "descriptionSv": "Böter och fängelse: straff, straffa, böter, dagsböter, ordningsbot, bötfälla, fängelse, sitta i fängelse, livstids fängelse, avtjäna, fånge, anstalt, Kriminalvården, permission, villkorlig frigivning och frige.",
- "descriptionJa": "{罰金|ばっきん}と{拘禁刑|こうきんけい}：{罰|ばつ}、{罰|ばっ}する、{罰金|ばっきん}、{日数罰金|にっすうばっきん}、{反則金|はんそくきん}、{罰金|ばっきん}を{科|か}す、{刑務所|けいむしょ}、{刑務所|けいむしょ}に{入|はい}っている、{終身刑|しゅうしんけい}、{刑|けい}に{服|ふく}する、{受刑者|じゅけいしゃ}、{刑事施設|けいじしせつ}、{矯正局|きょうせいきょく}、{一時外出|いちじがいしゅつ}、{仮釈放|かりしゃくほう}、{釈放|しゃくほう}する。",
+ "descriptionSv": "Du lär dig hur straff fungerar i Sverige: hur böter räknas ut, vad som händer med den som döms till fängelse, och hur en fånge kan få permission och till sist bli frigiven.",
+ "descriptionJa": "スウェーデンの{刑罰|けいばつ}のしくみを{学|まな}びます。{罰金|ばっきん}がどのように{計算|けいさん}されるか、{拘禁刑|こうきんけい}を{受|う}けた{人|ひと}がどうなるか、そして{受刑者|じゅけいしゃ}がどのように{一時外出|いちじがいしゅつ}を{許|ゆる}され、{最後|さいご}に{釈放|しゃくほう}されるかです。",
  "categoryId": "R03-A02-T02",
  "tags": [
   "juridik",
@@ -158,13 +158,48 @@
    }
   ],
   "factSources": [
-   "Böter och fängelse är straff; villkorlig dom och skyddstillsyn är andra påföljder (brottsbalken 1 kap. 3 §).",
-   "Dagsböter bestäms till lägst 30 och högst 150, och varje dagsbot till ett belopp efter den tilltalades ekonomiska förhållanden (brottsbalken 25 kap. 2 §).",
-   "Ordningsbot kan föreläggas av polisen för vissa brott där böter ingår i straffskalan; godkänns föreläggandet gäller det som en lagakraftvunnen dom (rättegångsbalken 48 kap.).",
-   "Fängelse döms ut på viss tid, lägst fjorton dagar, eller på livstid (brottsbalken 26 kap. 1 §). Livstidsstraff kan omvandlas till fängelse på viss tid efter ansökan när minst tio år har avtjänats (lagen 2006:45 om omvandling av fängelse på livstid).",
-   "Villkorlig frigivning sker normalt när två tredjedelar av strafftiden har avtjänats; för fängelsestraff på sex år eller mer gäller från den 1 januari 2026 tre fjärdedelar (brottsbalken 26 kap. 6 §, prop. 2025/26:34).",
-   "Kriminalvården ansvarar för anstalter, häkten och frivård (kriminalvarden.se); en intagen kan beviljas permission (fängelselagen 2010:610, 10 kap.).",
-   "Dödsstraffet avskaffades i Sverige i fredstid 1921 och helt 1973 (Nationalencyklopedin, uppslagsordet dödsstraff)."
+   {
+    "text": "Böter och fängelse är straff; villkorlig dom och skyddstillsyn är andra påföljder.",
+    "source": "Brottsbalken 1 kap. 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dagsböter bestäms till lägst 30 och högst 150, och varje dagsbot till ett belopp efter den tilltalades ekonomiska förhållanden.",
+    "source": "Brottsbalken 25 kap. 2 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ordningsbot kan föreläggas av polisen för vissa brott där böter ingår i straffskalan; godkänns föreläggandet gäller det som en dom som har vunnit laga kraft.",
+    "source": "Rättegångsbalken 48 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fängelse döms ut på viss tid eller på livstid. Sedan den 1 januari 2026 är det kortaste fängelsestraffet en månad (tidigare fjorton dagar). Ett livstidsstraff kan efter ansökan omvandlas till fängelse på viss tid när minst tio år har avtjänats.",
+    "source": "Brottsbalken 26 kap. 1 §; prop. 2025/26:34, bet. 2025/26:JuU8; lagen (2006:45) om omvandling av fängelse på livstid",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Villkorlig frigivning sker normalt när två tredjedelar av strafftiden har avtjänats. Sedan den 1 januari 2026 gäller tre fjärdedelar för fängelsestraff på sex år eller mer; riksdagen har beslutat att andelen stegvis ska höjas för fler straff.",
+    "source": "Brottsbalken 26 kap. 6 §; prop. 2025/26:34, bet. 2025/26:JuU8 (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kriminalvården ansvarar för anstalter, häkten och frivård, och en intagen kan beviljas permission.",
+    "source": "Kriminalvården (kriminalvarden.se); fängelselagen (2010:610) 10 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dödsstraffet avskaffades i Sverige i fredstid 1921 och helt 1973.",
+    "source": "Nationalencyklopedin, uppslagsordet ”dödsstraff”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
