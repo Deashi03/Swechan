@@ -3,7 +3,7 @@
  * klossar, tallinjer, staplar och tabeller, och med räknetecknet som ledtråd (+, −, <, ≈, %, dm²).
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror och tecken; inga ord.
  */
-import { C, all, arrow, circle, line, path, rect, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, line, moving, path, rect, waIn, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 import { SOFT, check, cross } from './manualPhilosophy';
@@ -31,8 +31,8 @@ export const MANUAL_MATH_BASICS_MOTIFS: Record<string, Svg> = {
   'manb.procentuell': all(rect(10, 40, 40, 50, C.sky, 3, C.ink, 1.6), T(30, 104, '100', 11), arrow(54, 64, 66, 64, C.ink, 2), rect(70, 30, 40, 60, C.sky, 3, C.ink, 1.6), rect(70, 30, 40, 10, SOFT, 0, HL, 1.6), T(90, 104, '120', 11), T(90, 22, '+20 %', 14, HL)),
   'manb.ökning': all(bars([20, 34, 50, 70], 20, 100, 16, HL), waIn('b5-okning-1', -10, 10, arrow(18, 78, 92, 22, HL, 3)), T(100, 104, '+', 18, HL)),
   'manb.minskning': all(bars([70, 50, 34, 20], 20, 100, 16, C.sky), waIn('b5-minskning-1', -10, -10, arrow(18, 22, 92, 78, HL, 3)), T(100, 20, '−', 22, HL)),
-  'manb.variera': all(line('M8 100 L112 100', C.ink, 1.6), ...[[18, 60], [36, 30], [54, 76], [72, 44], [90, 66], [104, 24]].map(([x, y]) => dot(x!, y!, HL, 4)), line('M18 60 L36 30 L54 76 L72 44 L90 66 L104 24', HL, 1.6, '3 3')),
-  'manb.isolera': all(T(60, 30, '2x + 3 = 11', 15, GR), arrow(60, 40, 60, 50, C.ink, 2), T(60, 70, '2x = 8', 15, GR), arrow(60, 78, 60, 88, C.ink, 2), rect(26, 92, 26, 22, SOFT, 4, HL, 2.6), T(39, 109, 'x', 16, HL), T(76, 109, '= 4', 15)),
+  'manb.variera': all(line('M8 100 L112 100', C.ink, 1.6), ...[[18, 60], [36, 30], [54, 76], [72, 44], [90, 66], [104, 24]].map(([x, y], i) => moving(`b6-variera-${i}`, '0%,10%{opacity:.1}30%,100%{opacity:1}', { dur: 3.6, delay: i * 0.35 }, dot(x!, y!, HL, 4))), line('M18 60 L36 30 L54 76 L72 44 L90 66 L104 24', HL, 1.6, '3 3')),
+  'manb.isolera': all(T(60, 30, '2x + 3 = 11', 15, GR), waIn('b6-isolera-1', 0, -10, arrow(60, 40, 60, 50, C.ink, 2), T(60, 70, '2x = 8', 15, GR)), moving('b6-isolera-2', '0%,40%{transform:translate(0,-10px);opacity:0}75%,100%{transform:translate(0,0);opacity:1}', { dur: 3 }, arrow(60, 78, 60, 88, C.ink, 2), rect(26, 92, 26, 22, SOFT, 4, HL, 2.6), T(39, 109, 'x', 16, HL), T(76, 109, '= 4', 15))),
   'manb.olikhet': all(T(30, 70, '3', 30), T(62, 70, '&lt;', 34, HL), T(94, 70, '7', 30), greyed(T(60, 106, '=', 22, C.grey)), cross(60, 100, C.grey, 0.8)),
   'manb.storhet': all(rect(6, 30, 34, 10, '#f4e7c8', 1, C.ink, 1.2), ...range(7).map((i) => line(`M${9 + i * 5} 30 L${9 + i * 5} 34`, C.ink, 0.8)), T(23, 60, 'l', 22, HL), path('M46 40 L74 40 L70 30 L50 30 Z', C.grey2, C.ink, 1.2), line('M60 30 L60 22', C.ink, 1.6), circle(60, 20, 4, C.gold, C.ink, 1), T(60, 60, 'm', 22, HL), circle(98, 30, 12, C.white, C.ink, 1.6), line('M98 30 L98 22 M98 30 L104 32', C.ink, 1.6), T(98, 60, 't', 22, HL), greyed(T(23, 96, 'cm', 11, C.grey), T(60, 96, 'kg', 11, C.grey), T(98, 96, 's', 11, C.grey)), rect(4, 44, 112, 24, 'none', 4, HL, 2)),
   'manb.rektangulär': all(rect(16, 30, 88, 50, '#f4e7c8', 3, HL, 3), path('M16 30 L24 30 L24 38 L16 38', 'none', C.ink, 1.4), path('M104 80 L96 80 L96 72 L104 72', 'none', C.ink, 1.4), greyed(circle(100, 104, 8, C.grey2, C.grey, 1.2))),

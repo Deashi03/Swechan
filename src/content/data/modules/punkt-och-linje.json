@@ -1,11 +1,11 @@
 {
  "id": "m.punkt-och-linje",
- "contentVersion": 6,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Punkt och linje",
  "titleJa": "{点|てん}と{線|せん}",
- "descriptionSv": "Punkt och linje: punkt, linje, rät linje, sträcka, ändpunkt, mittpunkt, stråle, kurva, förlänga, skära, parallell, vinkelrät, lodrät, vågrät, linjal och streckad.",
- "descriptionJa": "{点|てん}と{線|せん}：{点|てん}、{線|せん}、{直線|ちょくせん}、{線分|せんぶん}、{端点|たんてん}、{中点|ちゅうてん}、{半直線|はんちょくせん}、{曲線|きょくせん}、{延長|えんちょう}する、{交|まじ}わる、{平行|へいこう}な、（{線|せん}に）{垂直|すいちょく}な、（{上下|じょうげ}に）{垂直|すいちょく}な、{水平|すいへい}な、{定規|じょうぎ}、{破線|はせん}の。",
+ "descriptionSv": "Lär dig de första orden i geometrin: hur punkter, sträckor, strålar och linjer skiljer sig åt, och hur linjer kan ligga i förhållande till varandra.",
+ "descriptionJa": "{幾何学|きかがく}の{最初|さいしょ}の{言葉|ことば}を{学|まな}びます。{点|てん}、{線分|せんぶん}、{半直線|はんちょくせん}、{直線|ちょくせん}の{違|ちが}いや、{線|せん}どうしの{位置|いち}の{関係|かんけい}です。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -86,11 +86,11 @@
  "reading": {
   "titleSv": "Läxhjälp vid köksbordet",
   "paragraphs": [
-   "Yuki sitter vid köksbordet med sin son Leo, som har läxa i matte. Han ska rita med linjal och förklara alla ord på svenska. – En punkt är bara en liten prick, säger Leo. Om man drar en linje mellan två punkter får man en sträcka.",
+   "Aiko sitter vid köksbordet med sin son Leo, som har läxa i matte. Han ska rita med linjal och förklara alla ord på svenska. – En punkt är bara en liten prick, säger Leo. Om man drar en rak linje mellan två punkter, får man en sträcka.",
    "En sträcka har två ändpunkter, och mitt på sträckan ligger mittpunkten. Om man förlänger sträckan åt båda hållen utan slut får man en rät linje. En stråle börjar i en punkt och fortsätter bara åt ett håll, ungefär som ljuset från en lampa.",
    "– Och en kurva är en linje som inte är rak, säger Leo och ritar en böjd linje. Sedan ritar han två räta linjer som skär varandra. Linjerna möts i en enda punkt.",
    "Två linjer som aldrig möts, hur långt man än förlänger dem, är parallella. Om två linjer möts så att det blir ett hörn som på ett papper, är de vinkelräta mot varandra.",
-   "– Titta här i köket, säger Yuki. Golvet är vågrätt och väggen är lodrät. Leo nickar och visar en sida i boken. Där finns en streckad linje. – Den visar en linje som man inte kan se på riktigt, förklarar han."
+   "– Titta här i köket, säger Aiko. Golvet är vågrätt och väggen är lodrät. Leo nickar och visar en sida i boken. Där finns en streckad linje. – Den visar en linje som man inte kan se på riktigt, förklarar han."
   ],
   "questions": [
    {
@@ -105,7 +105,7 @@
      "En sträcka"
     ],
     "correctIndex": 3,
-    "explanationSv": "Om man drar en linje mellan två punkter får man en sträcka.",
+    "explanationSv": "Om man drar en rak linje mellan två punkter, får man en sträcka.",
     "explanationJa": "{二|ふた}つの{点|てん}の{間|あいだ}に{線|せん}を{引|ひ}くと、{線分|せんぶん}になります。"
    },
    {
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Grundbegrepp i skolgeometri (Skolverket, kursplan i matematik): punkt, linje, sträcka och stråle."
+   {
+    "text": "En sträcka har två ändpunkter, en stråle börjar i en punkt och fortsätter åt ett håll, och parallella linjer möts aldrig.",
+    "source": "Euklidisk geometri, som i Skolverkets kursplan i matematik (geometriska objekt)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Ritar du hellre raka linjer eller kurvor?",
    "Vad är svårast med att lära sig matteord på ett nytt språk?"
   ]
- }
+ },
+ "standard": 2
 }

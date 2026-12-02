@@ -32,9 +32,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Medelhastigheten är hur fort man har åkt i genomsnitt på en hel sträcka. Man räknar sträckan delat med tiden. Ibland åker man fortare och ibland långsammare, men medelhastigheten är ett enda tal.",
+      "ja": "「medelhastighet（{平均速度|へいきんそくど}）」は、ある{区間|くかん}{全体|ぜんたい}の{平均|へいきん}の{速|はや}さです。{距離|きょり}を{時間|じかん}で{割|わ}って{計算|けいさん}します。{速|はや}いときも{遅|おそ}いときもありますが、{平均速度|へいきんそくど}は{一|ひと}つの{数|かず}で{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storhet",
@@ -60,6 +68,10 @@
       {
        "sv": "Hastighet är en storhet som mäts i kilometer i timmen.",
        "ja": "{速度|そくど}は{時速|じそく}で{測|はか}る{量|りょう}です。"
+      },
+      {
+       "sv": "Tid och sträcka är två olika storheter.",
+       "ja": "{時間|じかん}と{距離|きょり}は{別|べつ}の{量|りょう}です。"
       }
      ],
      "explanation": {
@@ -72,9 +84,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en fysikalisk storhet",
+      "storhet och enhet",
+      "mäta en storhet"
+     ],
+     "order": 1,
+     "labelSv": "i matematik och fysik"
+    },
+    {
+     "id": "s.storhet.2",
+     "ja": "{大物|おおもの}、{偉大|いだい}な{人|ひと}",
+     "defSv": "En person som är mycket känd och skicklig inom något.",
+     "defJa": "ある{分野|ぶんや}でとても{有名|ゆうめい}で、{優|すぐ}れた{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han räknas till den svenska filmens storheter.",
+       "ja": "{彼|かれ}はスウェーデン{映画|えいが}の{大物|おおもの}の{一人|ひとり}とされています。"
+      }
+     ],
+     "labelSv": "känd person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "Betydelsen storslagenhet (Sveriges storhetstid) hör till sammansättningar och är inte med."
+   }
   },
   {
    "id": "e.lösa-ut",
@@ -102,6 +145,10 @@
       {
        "sv": "Lös ut t ur formeln s = v · t.",
        "ja": "s = v · tをtについて{解|と}きなさい。"
+      },
+      {
+       "sv": "Om man löser ut v ur s = v · t, får man v = s / t.",
+       "ja": "s = v · tをvについて{解|と}くと、v = s / tになります。"
       }
      ],
      "labelSv": "ekvation",
@@ -120,7 +167,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 3
+     "order": 3,
+     "collocations": [
+      "lösa ut t ur formeln",
+      "lösa ut x"
+     ]
     },
     {
      "id": "s.lösa-ut.2",
