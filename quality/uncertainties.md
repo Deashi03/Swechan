@@ -434,3 +434,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **0.66, japanska:** 自然享受権 (*allemansrätten*), 私的な区域 (*hemfridszon*), 行動計画 (*färdplan*), ビレイ (*säkra*), 常歩/速歩/駆歩 (gångarter), 耳抜き (*tryckutjämna*), ヴィスビー/ヴィスビュー (båda stavningarna förekommer), スウェーデン教会 för Svenska kyrkan, upprepningen 登り、登り道 i glosan för *uppstigning*
 - **0.66, fakta (kontrollerade bara mot sökträffar, andrahandskällor eller regeltext):** midnattssolen norr om polcirkeln (grundläggande geografi), "mörkt redan klockan tre" i Umeå i november (ungefärligt), kroppkakor och landskapen (NE), motorbåt väjer för segelbåt (COLREG regel 18, inte en sida hos Transportstyrelsen), dykcertifikat och hälsoformulär (dykutbildares kursinformation, UHMS/RSTC); öppettider och avgifter i texterna är påhittade och gäller påhittade platser
 - **0.66, bilder:** i `travelCulture.ts` får figurer med långt hår en mörk yta under hakan som kan se ut som skägg (filens gemensamma huvudfunktion; inte ändrad, eftersom flera bilder redan var godkända)
+
+- **B6 Matematikens grunder (R06-A01, 2026-12-02):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *gå jämnt upp* (om pengar), *avrundning* (avslutning), *stämma.3*/*.4* (domstol, stämma träff) som betydelser under verbet, *data* (vardagligt för dator), *förtecken.2* och *exponent.2* (formella), *högst.2* (= mycket, satt till B2)
+  - *kvadrat* (s.kvadrat.2 "i kvadrat") och posten *i kvadrat* överlappar
+  - fakta kontrollerade bara ur minnet: att Skolverket och SS-ISO 80000-2 räknar 0 som naturligt tal, SS 637003 om husnummer, tabellerna upp till 10 × 10, dricks omkring tio procent, kommunalskatt omkring 32 procent, EU-direktiv 96/53/EG om busslängd, Skolverkets formelblad (y = kx + m), drunkningar flest på sommaren (Svenska Livräddningssällskapet), Huff (1954) som källa för den brutna axeln
+  - "mäta upp en vinkel" står kvar (modulord); "ett hektar" behålls (SAOL tillåter båda)
+  - japanska: 九九 och 因数 som glosor för *multiplikationstabell* och *faktor*; japanskan i nya betydelser och förklaringar är AI-utkast
