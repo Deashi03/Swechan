@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.lattnad-och-trygghet",
- "contentVersion": 2,
- "updatedAt": "2026-11-22",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Lättnad och trygghet",
  "titleJa": "{安堵|あんど}と{安心|あんしん}",
- "descriptionSv": "Lättnad och trygghet: lättnad, otrygg, otrygghet, falla på plats, ombonad, känna sig hemma, tillhörighet, trygghet, förtroende, omtanke, kram, tillit, skyddsnät, beskydda och i goda händer.",
- "descriptionJa": "{安堵|あんど}と{安心|あんしん}：{安堵|あんど}、{不安|ふあん}な、{安心|あんしん}できない{状態|じょうたい}、うまく{収|おさ}まる、{居心地|いごこち}のよい、くつろぐ、{帰属意識|きぞくいしき}、{安心|あんしん}、{信頼|しんらい}、{思|おも}いやり、ハグ、{信|しん}じる{気持|きも}ち、セーフティネット、{守|まも}る、{安心|あんしん}して{任|まか}せられる。",
+ "descriptionSv": "Lär dig berätta när du känner lättnad, vad som gör att du känner dig trygg och hemma, och vilka människor du kan lita på.",
+ "descriptionJa": "ほっとしたときのこと、{安心|あんしん}してくつろげる{理由|りゆう}、そして{信頼|しんらい}できる{人|ひと}について{話|はな}せるようになります。",
  "categoryId": "R02-A03-T02",
  "tags": [
   "känslor",
@@ -85,7 +86,7 @@
    "Aikos mamma i Japan har gjort en operation i dag. Aiko har väntat hela dagen. När pappa ringer och säger att allt gick bra, känner hon en stor lättnad.",
    "Efter samtalet tänker hon på sina första år i Sverige. Då kände hon sig ofta otrygg. Hon förstod inte språket eller hur saker fungerade, och otryggheten gjorde henne trött.",
    "Men med tiden har allt fallit på plats. Hon har fått vänner, ett jobb och en ombonad lägenhet. Nu kan hon känna sig hemma i Sverige. Hon har en känsla av tillhörighet.",
-   "Max är en stor del av hennes trygghet. Hon har stort förtroende för honom, och han visar omtanke varje dag. När hon är ledsen ger han henne en kram. Mellan dem finns en djup tillit.",
+   "Erik är en stor del av hennes trygghet. Hon har stort förtroende för honom, och han visar omtanke varje dag. När hon är ledsen ger han henne en kram. Mellan dem finns en djup tillit.",
    "Hennes svenska vänner är också ett skyddsnät. Hon vet att de skulle beskydda henne om något hände. – Här är jag i goda händer, tänker Aiko."
   ],
   "questions": [
@@ -96,7 +97,7 @@
     "promptSv": "Varför känner Aiko lättnad?",
     "options": [
      "Hon har fått ett nytt jobb",
-     "Max har kommit hem",
+     "Erik har kommit hem",
      "Hennes mammas operation gick bra",
      "Hon har klarat ett prov"
     ],
@@ -117,7 +118,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör Max när Aiko är ledsen?",
+    "promptSv": "Vad gör Erik när Aiko är ledsen?",
     "options": [
      "Han ger henne en kram",
      "Han lagar mat",
@@ -154,7 +155,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Sverige hör till de länder där störst andel av befolkningen svarar att man kan lita på de flesta människor, och förtroendet för myndigheter är jämförelsevis högt.",
+    "source": "World Values Survey; SOM-institutet vid Göteborgs universitet (mätningar av mellanmänsklig tillit och förtroende för samhällsinstitutioner)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

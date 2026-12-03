@@ -465,3 +465,59 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 
 - **B6 Djurvärlden (R05-A03), fakta:** björnstammen efter licensjakterna 2024–2026 är inte publicerad nationellt (texten säger "över 2 000"); fridlysningen beslutades på nytt i juli 2026 (raderna har `recheck: årligen`); Naturvårdsverket skriver 7 kräldjur, SLU 6 (texten säger sex); rödlistekategorier 2025 inte kontrollerade art för art (pigghaj, ål, flodpärlmussla, ekoxe); "drygt hundra" dagfjärilar, karettsköldpaddans äggantal och kläckningstid, lövgrodans utbredning, att laxen slutar äta under lekvandringen och att pilgiftsgrodor i fångenskap inte blir giftiga är inte kontrollerade mot källa
 - **B6 R05-A03, svenska:** havsörnen "störtdyker" i *Rovfåglar* är vardagligt men inte exakt; *migrera.3* (i datorer) har en förenklad definition; *hane* på skjutvapen är inte tillagd
+- **B6 Fysik (R06-A03, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *pendel* (pendeltåg, vanligt utanför Stockholm?), *induktion* (grundbetydelse slutledning), ordningen där vardagsbetydelsen står först (*kvantsprång*, *sönderfall*, *sammanflätning*, *kvantum*, *huvudsats*); bortvalda: *svävning* (det att sväva), *interferens* (språklig), *spinn* (bollrotation), *sublimera* (psykologisk), *blänk* (vatten på is, genus osäkert)
+  - *primärfärg* om målarfärger löst med en not om *grundfärg*; `s.mottagare.1` är snäv (brev eller paket); `s.isolering.1`/`.2` säger "en annan betydelse" fast det nu finns tre; `s.kolv.1` nämner majskolv; `s.impuls.1` saknar kollokationer
+  - fakta som är allmänt hållna eller ungefärliga: aktiv brusreducering (NE, Arbetsmiljöverket), Broughton-bron (texten säger bara att den rasade när soldater marscherade i takt), hjärtfrekvens 60–80 "ofta" (1177 anger ett bredare område), havstemperaturen vid Göteborg i juni, varmvattenberedarens storlek; "ESS byggs" och "slutförvaret byggs sedan 2025" ska kontrolleras om ett år
+  - namnen Emil, Ella och Linnea i lästexterna finns inte i `quality/characters.json`
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Kemi (R06-A04, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *reaktiv.2* (motsats till proaktiv), *polär.2* (eller eget uttryck *polära motsatser*), *blanda sig.2* (posten *blanda sig i* finns inte), *sur* (blöt), *låga* (känsla, C1), *kristallisera sig* (SO har snarare *utkristallisera sig*), *bottensats.2* (nedsättande), *spjälka* (kemibetydelsen står först); bortvalda: *läsa av* i sport och om streckkoder
+  - exempel som måste klara andra modulers ordförråd är vaga: *avge.2* och *instabil.2* (ordet *elektron* är okänt i de äldre modulerna)
+  - till andra moduler: fel furigana i `s.koncentration.1.defJa` (`{長|なが}い{間考|あいだかんが}え`), onödigt kommatecken i exemplet till `s.mättad.1`, `s.kylare` saknar kylskåpsbetydelsen; namnen Mats och Klara finns inte i `quality/characters.json`
+  - fakta kontrollerade ur minnet: CPK-färgerna och VSEPR, farosymbolernas exakta namn (Kemikalieinspektionen), päronestrar (propyl- och hexylacetat), papper antänds vid cirka 230 °C, läsk pH 2,5–3,5; "fluor finns i tandkräm" står kvar som vardaglig benämning (faktaraden säger fluorid)
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Kroppen & sinnena (R02-A01), svenska:**
+  - nya betydelser att granska: *rak i ryggen* (stolt; kanske bara *rakryggad* i SO), *vicka* (vikariera, vardagligt), *styrka* (grupp poliser; definitionen nämner inte militär), *döv* (utan känsel), *stickig* (irriterad), *halta* (om en jämförelse, C1), *snegla på* (ha som förebild), *uppblåst* (mallig, utan registermarkering), *hjärtslag* (plötslig död), *förmak* (förrum), *svalg* (klyfta), *galla* (bitter ilska), *iaktta* (följa regler)
+  - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
+  - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
+- **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
+
+- **B6 Livsfaser & personlig utveckling (R02-A06), svenska:**
+  - nya betydelser att granska: *myndig* (en myndig röst, C1), *fröken* (ogift kvinna, gammaldags; exemplet "fröken Berg"), *chilla* (vardagligt), *socialt nätverk* (på internet, B2), *gå framåt* (röra sig, visas först), *integritet.3*, *kränka.2*, *norm.2*, *avvika.2*, *moral.2* (C1, förenklade exempel), *gud.2* (utrop under substantivposten), *berika sig* och *behärska sig* (egna betydelser, konstruktionen i usageNote)
+  - inte tillagd: *kladda* (ta på någon påträngande)
+  - bilder med text sedan tidigare: "!" i *leka tittut*, "1 2 3" i *leka kurragömma*
+- **B6 R02-A06, japanska:** 地域の自治体 (regionen i färdtjänst), ショートステイ施設 (*korttidsboende*), *diskret.2* (誰 två gånger)
+- **B6 R02-A06, fakta:** Svenska kyrkans andel (uträknad 5,4 av 10,6 miljoner, inte en procentsiffra i källan)
+- **B6 Biologi (R06-A05, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
+  - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
+  - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
+  - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Astronomi & rymd (R06-A06, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *nedslag* 2/3, *nattsida* 2, *dagsljus* 2, *elliptisk* 2, *morgonstjärna* 2, *smälta samman* 2, *långtidsexponering* 2, *återinträde* 2 (arbetsmarknaden) och *plaska ner* 2 (visas före rymdbetydelsen)
+  - källorna NE "kikare" (7–10 gångers förstoring), "polarnatt", "scintillation", NAOJ och Nipponica är inte kontrollerade som exakta uppslag
+  - "studsa tillbaka ut i rymden" i förklaringen till *återinträde* är en förenkling
+  - namnen Haruto, Mika, Hiro och Birgitta i lästexterna finns inte i `quality/characters.json`
+  - `s.obemannad.2` ("utan personal") passar troligen bättre än `.1` i `m.automatiserade-fabriker`; den ägande gruppen får avgöra
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Hälsa & sjukvård (R02-A02), svenska:**
+  - nya betydelser att granska: *känning* (lätt smärta, ordnad först), *puff* (lätt knuff), *obotligt positiv*, *flimmer* (synflimmer före skärm och hjärta), *mottagning* (vården före mobilsignal och fest), *motionär.2* (förslag), *pressad.3* (pris)
+  - *Vårdguiden*: 1177 använder troligen inte längre namnet; användningsnoten säger att de flesta bara säger 1177
+  - termen *övre luftvägsinfektion*; *standardglas* ersatt av "glas" med förklaring (ordförrådsspärren); "ambulansen" ersatt av "hjälpen" i fem texter
+  - fasta figurer: Mei bor med "lillebror Max" i *Ont i magen*, Leo åker med Meis familj i *Huvudvärk och yrsel* (inte i strid med `quality/characters.json` men otydligt)
+- **B6 R02-A02, japanska:** 空咳 läses からぜき (som i resten av materialet); titeln på den japanska faktakällan (miljöministeriet) är utelämnad
+- **B6 R02-A02, fakta att kontrollera:** riskbruk "tio glas eller mer i veckan" (Socialstyrelsen), kylningstid för brännskador (1177), "halva tallriken" i tallriksmodellen, vårdgarantins 90 dagar och paragrafen (årligen), patientavgift för barn "i de flesta regioner", TBE-vaccin "betala själv i många regioner", att stolpiller ska förvaras svalt
+- **B6 R02-A02, till andra överämnen:** *m.datainsamling* och *m.supernovor* menar troligen *observera.2* (studera); *m.pension-och-pensionering* använder *trappa ner.1* (kontrollera mot nya .2); glosan för *effektiv.1* (効果的/効率的) bör delas
+
+- **B6 Känslor & psykologi (R02-A03), svenska:**
+  - nya betydelser och nivåer att granska: C1 på *anta.4*, *antagande.2*, *erinran.2*, *djärv.2*, *hederlig.2*; *stärka.2* (tyg, C1, något ålderdomligt); *tuff.3* (vardagligt); *disciplin.2* (definitionen "en del av en sport, eller ett område inom forskning" är vag eftersom *gren* och *tävling* inte klarade ordförrådsspärren); *sporra.2* utan ordet *sporre*; *ge efter.2* (etiketten "inte hålla")
+  - *tillhörighet.2* (*tillhörigheter*) är borttagen igen: ordförrådskontrollen räknar inte en betydelses egen böjning
+  - ord som skrivits om för ordförrådsspärren: *felbeslut* ("politiker eller domare" → "politiker eller chefer", fast domaren är vanligast), *prestation*/*framgång* ("tävling" → "idrott"), *svek* ("ljög" → "inte sa sanningen"), *lättnad.2* i singular (plural vanligare)
+  - förväxlingsord som bara fått synonymlänk med not (ordförrådsspärren): *självuppfattning*, *visdom*, *livsklok*, *föra vidare*, *skicklighet*, *skicklig*
+- **B6 R02-A03, japanska:** まずまずの (*hederlig.2*), {気分|きぶん} (*vid gott mod*)
+- **B6 R02-A03, fakta att kontrollera:** jantelagens nya definition (NE), svensk tillit (WVS/SOM, senaste mätningen), 1177 om KBT, när en internationell sökande får antagningsbesked (lästexten i *Hopp och förväntan*)
+- **B6 R02-A03, beslut behövs:** *m.omedvetna-vanor* (och *m.flygplansinstrument*) lär ut *s.autopilot.1* (flygplanet), men lästexten och bilden `tanke.autopilot` gäller den bildliga *s.autopilot.2*; ID:t är kvar för att bevara användardata. Max och Aiko framställs i äldre lästexter utanför R02-A03 som par eller nära vänner; Max finns inte i `quality/characters.json`.

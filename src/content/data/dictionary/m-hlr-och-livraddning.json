@@ -26,6 +26,7 @@
        "ja": "{心停止|しんていし}のときは、すぐに{助|たす}けが{必要|ひつよう}です。"
       }
      ],
+     "labelSv": "medicin",
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -33,9 +34,40 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hjärtstopp.2",
+     "ja": "（{驚|おどろ}いて）{心臓|しんぞう}が{止|と}まりそうになること",
+     "defSv": "En plötslig stor rädsla eller förvåning.",
+     "defJa": "{急|きゅう}にとても{怖|こわ}くなったり{驚|おどろ}いたりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag fick nästan hjärtstopp när telefonen ringde mitt i natten.",
+       "ja": "{真夜中|まよなか}に{電話|でんわ}が{鳴|な}って、{心臓|しんぞう}が{止|と}まるかと{思|おも}いました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [
+      "känslor"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1",
+     "usageNote": {
+      "sv": "Används bildligt i uttrycket få (nästan) hjärtstopp.",
+      "ja": "「få (nästan) hjärtstopp（{心臓|しんぞう}が{止|と}まりそうになる）」という{表現|ひょうげん}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjärt-lungräddning",
@@ -61,8 +93,21 @@
       {
        "sv": "Alla borde kunna hjärt-lungräddning.",
        "ja": "{誰|だれ}もが{心肺蘇生|しんぱいそせい}をできるべきです。"
+      },
+      {
+       "sv": "Han fick hjärt-lungräddning i tio minuter innan hjälpen kom.",
+       "ja": "{助|たす}けが{来|く}るまでの10{分間|ぷんかん}、{彼|かれ}は{心肺蘇生|しんぱいそせい}を{受|う}けました。"
       }
      ],
+     "collocations": [
+      "göra hjärt-lungräddning",
+      "kunna hjärt-lungräddning",
+      "en kurs i hjärt-lungräddning"
+     ],
+     "usageNote": {
+      "sv": "HLR är förkortningen och används oftast i vardagen. Hjärt-lungräddning består av bröstkompressioner och inblåsningar. Målet är att återuppliva personen, men först handlar det om att hålla syret i hjärnan tills hjälpen kommer.",
+      "ja": "「HLR」はこの{言葉|ことば}の{略語|りゃくご}で、ふだんはこちらがよく{使|つか}われます。{心肺蘇生|しんぱいそせい}は{胸骨圧迫|きょうこつあっぱく}（bröstkompression）と{人工呼吸|じんこうこきゅう}からなります。{目的|もくてき}は{蘇生|そせい}させる（återuppliva）ことですが、まずは{救急車|きゅうきゅうしゃ}が{来|く}るまで{脳|のう}に{酸素|さんそ}を{送|おく}り{続|つづ}けることが{大切|たいせつ}です。"
+     },
      "explanation": {
       "sv": "Hjärt-lungräddning är det man gör när någons hjärta har stannat och personen inte andas. Man trycker hårt och snabbt mitt på bröstet, så att blodet pumpas runt, och blåser in luft i munnen. Det håller syret i hjärnan tills hjälpen kommer. I Sverige går många en kurs i hjärt-lungräddning, och man kan också få hjälp i telefon när man ringer 112.",
       "ja": "「hjärt-lungräddning」は、{心臓|しんぞう}が{止|と}まって{呼吸|こきゅう}をしていない{人|ひと}に{行|おこな}う{手当|てあ}てです。{胸|むね}の{真|ま}ん{中|なか}を{強|つよ}く{速|はや}く{押|お}して{血液|けつえき}を{送|おく}り、{口|くち}から{空気|くうき}を{吹|ふ}き{込|こ}みます。{救急車|きゅうきゅうしゃ}が{来|く}るまで、{脳|のう}に{酸素|さんそ}を{送|おく}り{続|つづ}けます。スウェーデンでは{多|おお}くの{人|ひと}が{講習|こうしゅう}を{受|う}けていて、112に{電話|でんわ}すれば{電話|でんわ}で{指示|しじ}をもらうこともできます。"
@@ -76,7 +121,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.HLR",
@@ -108,7 +157,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bröstkompression",
@@ -134,8 +187,20 @@
       {
        "sv": "Gör 30 bröstkompressioner i rad.",
        "ja": "{胸骨圧迫|きょうこつあっぱく}を30{回|かい}{続|つづ}けて{行|おこな}います。"
+      },
+      {
+       "sv": "Hon gav bröstkompressioner tills hjälpen kom.",
+       "ja": "{彼女|かのじょ}は{助|たす}けが{来|く}るまで{胸骨圧迫|きょうこつあっぱく}を{続|つづ}けました。"
       }
      ],
+     "collocations": [
+      "ge bröstkompressioner",
+      "30 bröstkompressioner"
+     ],
+     "usageNote": {
+      "sv": "Bröstkompressioner är en del av hjärt-lungräddning, inte hela. De kan inte ensamma återuppliva någon, men de håller blodet i rörelse tills en hjärtstartare eller hjälp kommer.",
+      "ja": "{胸骨圧迫|きょうこつあっぱく}は{心肺蘇生|しんぱいそせい}（hjärt-lungräddning）の{一部|いちぶ}で、すべてではありません。それだけで{蘇生|そせい}させる（återuppliva）ことはできませんが、AEDや{救急車|きゅうきゅうしゃ}が{来|く}るまで{血液|けつえき}を{流|なが}し{続|つづ}けます。"
+     },
      "explanation": {
       "sv": "Bröstkompressioner är den viktigaste delen av HLR. Man lägger händerna mitt på bröstet, håller armarna raka och trycker ner ungefär fem centimeter, cirka två gånger per sekund. Det pumpar blodet runt i kroppen när hjärtat inte gör det. Om man inte vill eller kan blåsa in luft ska man ändå göra bröstkompressioner.",
       "ja": "「bröstkompression」は、{心肺蘇生|しんぱいそせい}でもっとも{大切|たいせつ}な{部分|ぶぶん}です。{手|て}を{胸|むね}の{真|ま}ん{中|なか}に{置|お}き、{腕|うで}をまっすぐにして、1{秒|びょう}に{約|やく}2{回|かい}、5センチほど{押|お}し{下|さ}げます。{心臓|しんぞう}が{動|うご}かないとき、これが{血液|けつえき}を{体|からだ}に{送|おく}ります。{人工呼吸|じんこうこきゅう}をしたくない、できない{場合|ばあい}でも、{胸骨圧迫|きょうこつあっぱく}は{続|つづ}けるべきです。"
@@ -149,7 +214,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inblåsning",
@@ -175,7 +244,15 @@
       {
        "sv": "Efter 30 tryck gör man två inblåsningar.",
        "ja": "30{回|かい}{押|お}したら、2{回|かい}{息|いき}を{吹|ふ}き{込|こ}みます。"
+      },
+      {
+       "sv": "Bröstet ska höja sig vid varje inblåsning.",
+       "ja": "{人工呼吸|じんこうこきゅう}のたびに、{胸|むね}が{上|あ}がるようにします。"
       }
+     ],
+     "collocations": [
+      "göra två inblåsningar",
+      "ge inblåsningar"
      ],
      "explanation": {
       "sv": "En inblåsning betyder att man blåser luft från sin egen mun in i munnen på en person som inte andas, medan man håller för personens näsa. Bröstet ska höja sig lite. Vid HLR växlar man mellan 30 bröstkompressioner och två inblåsningar. För barn och för den som har varit under vattnet är inblåsningar extra viktiga.",
@@ -190,7 +267,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjärtstartare",
@@ -216,11 +297,20 @@
       {
        "sv": "Det finns en hjärtstartare på väggen i idrottshallen.",
        "ja": "{体育館|たいいくかん}の{壁|かべ}にAEDがあります。"
+      },
+      {
+       "sv": "Någon sprang och hämtade hjärtstartaren.",
+       "ja": "{誰|だれ}かが{走|はし}ってAEDを{取|と}りに{行|い}きました。"
       }
      ],
+     "collocations": [
+      "använda en hjärtstartare",
+      "hämta hjärtstartaren",
+      "en hjärtstartare på väggen"
+     ],
      "explanation": {
-      "sv": "En hjärtstartare finns på många offentliga platser i Sverige, som skolor, köpcentrum och stationer, ofta i ett grönt skåp. Den talar om vad man ska göra, steg för steg, så vem som helst kan använda den. Man sätter två plattor på bröstet, och apparaten bestämmer själv om den ska ge en stöt. Den kan rädda liv vid hjärtstopp.",
-      "ja": "「hjärtstartare」は、スウェーデンでは{学校|がっこう}・ショッピングセンター・{駅|えき}など{多|おお}くの{公共|こうきょう}の{場所|ばしょ}に、たいてい{緑|みどり}の{箱|はこ}に{入|はい}って{置|お}いてあります。{何|なに}をすべきかを{一歩|いっぽ}ずつ{声|こえ}で{教|おし}えてくれるので、{誰|だれ}でも{使|つか}えます。{胸|むね}に2{枚|まい}のパッドを{貼|は}ると、ショックが{必要|ひつよう}かどうかは{装置|そうち}が{自分|じぶん}で{判断|はんだん}します。{心停止|しんていし}のとき{命|いのち}を{救|すく}えることがあります。"
+      "sv": "En hjärtstartare finns på många offentliga platser i Sverige, som skolor, köpcentrum och stationer, ofta i ett skåp med en grön skylt. Den talar om vad man ska göra, steg för steg, så vem som helst kan använda den. Man sätter två plattor på bröstet, och apparaten bestämmer själv om den ska ge en stöt. Den kan rädda liv vid hjärtstopp.",
+      "ja": "「hjärtstartare」は、スウェーデンでは{学校|がっこう}・ショッピングセンター・{駅|えき}など{多|おお}くの{公共|こうきょう}の{場所|ばしょ}に、たいてい{緑|みどり}の{表示|ひょうじ}がある{箱|はこ}に{入|はい}って{置|お}いてあります。{何|なに}をすべきかを{一歩|いっぽ}ずつ{声|こえ}で{教|おし}えてくれるので、{誰|だれ}でも{使|つか}えます。{胸|むね}に2{枚|まい}のパッドを{貼|は}ると、ショックが{必要|ひつよう}かどうかは{装置|そうち}が{自分|じぶん}で{判断|はんだん}します。{心停止|しんていし}のとき{命|いのち}を{救|すく}えることがあります。"
      },
      "tags": [
       "hälsa",
@@ -231,7 +321,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återuppliva",
@@ -258,8 +352,21 @@
       {
        "sv": "Personalen lyckades återuppliva honom.",
        "ja": "スタッフは{彼|かれ}を{蘇生|そせい}させることができました。"
+      },
+      {
+       "sv": "De försökte återuppliva honom i en halvtimme.",
+       "ja": "{彼|かれ}らは30{分間|ぷんかん}、{彼|かれ}を{蘇生|そせい}させようとしました。"
       }
      ],
+     "labelSv": "liv",
+     "collocations": [
+      "återuppliva någon",
+      "försöka återuppliva"
+     ],
+     "usageNote": {
+      "sv": "Man försöker återuppliva någon med hjärt-lungräddning, alltså bröstkompressioner och inblåsningar. Att rädda livet på någon är bredare: det kan man göra på många sätt, till exempel genom att dra upp någon ur vattnet.",
+      "ja": "{心肺蘇生|しんぱいそせい}（hjärt-lungräddning）、つまり{胸骨圧迫|きょうこつあっぱく}（bröstkompression）と{人工呼吸|じんこうこきゅう}で、{人|ひと}を{蘇生|そせい}させようとします。「rädda livet på（{命|いのち}を{救|すく}う）」はもっと{広|ひろ}い{意味|いみ}で、{水|みず}から{人|ひと}を{引|ひ}き{上|あ}げるなど、いろいろな{方法|ほうほう}があります。"
+     },
      "explanation": {
       "sv": "Att återuppliva betyder att få liv i någon igen, med hjälp av HLR, en hjärtstartare eller mediciner. Ju snabbare man börjar, desto större chans är det att personen överlever. Ordet kan också användas om saker, till exempel när man återupplivar en gammal tradition eller en gammal vänskap.",
       "ja": "「återuppliva」は、{心肺蘇生|しんぱいそせい}・AED・{薬|くすり}などで、{誰|だれ}かを{生|い}き{返|かえ}らせることです。{早|はや}く{始|はじ}めるほど、{助|たす}かる{可能性|かのうせい}が{高|たか}くなります。{古|ふる}い{伝統|でんとう}や{昔|むかし}の{友情|ゆうじょう}を{復活|ふっかつ}させるときなど、{物事|ものごと}についても{使|つか}います。"
@@ -275,9 +382,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.återuppliva.2",
+     "ja": "{復活|ふっかつ}させる",
+     "defSv": "Få något gammalt att börja användas eller finnas igen, till exempel en tradition.",
+     "defJa": "{伝統|でんとう}など、{古|ふる}いものをまた{使|つか}ったり{行|おこな}ったりするようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Byn har återupplivat en gammal dans.",
+       "ja": "その{村|むら}は{昔|むかし}の{踊|おど}りを{復活|ふっかつ}させました。"
+      }
+     ],
+     "labelSv": "tradition",
+     "tags": [
+      "kultur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rädda-livet-på",
@@ -318,7 +452,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livräddning",
@@ -355,7 +493,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livräddare",
@@ -383,6 +525,7 @@
        "ja": "ライフガードが{男|おとこ}の{子|こ}のところまで{泳|およ}いで{行|い}きました。"
       }
      ],
+     "labelSv": "strand",
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -390,9 +533,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.livräddare.2",
+     "ja": "{命|いのち}の{恩人|おんじん}、{救|すく}いの{神|かみ}",
+     "defSv": "En person eller sak som hjälper en ur en svår situation.",
+     "defJa": "{困|こま}った{状況|じょうきょう}から{助|たす}けてくれる{人|ひと}や{物|もの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tack för att du lånade ut laddaren – du är en livräddare!",
+       "ja": "{充電器|じゅうでんき}を{貸|か}してくれてありがとう。{命|いのち}の{恩人|おんじん}だよ！"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.drunkna",
@@ -421,6 +591,7 @@
        "ja": "{小|ちい}さな{子|こ}どもは、ほんの{少|すこ}しの{水|みず}でも{溺|おぼ}れることがあります。"
       }
      ],
+     "labelSv": "vatten",
      "frame": {
       "subject": "Hon"
      },
@@ -431,9 +602,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.drunkna.2",
+     "ja": "（{仕事|しごと}などに）{埋|う}もれる",
+     "defSv": "Ha så mycket av något att man inte hinner med det.",
+     "defJa": "{何|なに}かが{多|おお}すぎて、{手|て}が{回|まわ}らない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag drunknar i mejl efter semestern.",
+       "ja": "{休暇|きゅうか}のあと、メールに{埋|う}もれています。"
+      }
+     ],
+     "labelSv": "för mycket",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livboj",
@@ -470,7 +668,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sätta-i-halsen",
@@ -511,7 +713,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ryggslag",
@@ -537,11 +743,23 @@
       {
        "sv": "Ge fem ryggslag om personen inte kan hosta.",
        "ja": "その{人|ひと}が{咳|せき}をできなければ、{背中|せなか}を5{回|かい}たたいてください。"
+      },
+      {
+       "sv": "Efter tre ryggslag kom köttbiten ut.",
+       "ja": "{背中|せなか}を3{回|かい}たたくと、{肉|にく}のかけらが{出|で}てきました。"
       }
      ],
+     "collocations": [
+      "ge ryggslag",
+      "fem ryggslag"
+     ],
+     "usageNote": {
+      "sv": "Ryggslag gör man när någon har råkat sätta i halsen. Om fem ryggslag inte hjälper går man över till buktryck.",
+      "ja": "ryggslag は、{誰|だれ}かが{喉|のど}に{物|もの}を{詰|つ}まらせた（sätta i halsen）ときに{行|おこな}います。5{回|かい}たたいてもだめなら、{腹部突|ふくぶつ}き{上|あ}げ（buktryck）に{移|うつ}ります。"
+     },
      "explanation": {
-      "sv": "Ryggslag är det första man gör när någon har satt något i halsen och inte kan andas eller hosta. Personen lutar sig framåt, och man slår hårt med handflatan mellan skulderbladen upp till fem gånger. Om det inte hjälper gör man buktryck. Små barn håller man med huvudet nedåt över armen.",
-      "ja": "「ryggslag」は、{誰|だれ}かが{何|なに}かを{喉|のど}に{詰|つ}まらせて、{息|いき}も{咳|せき}もできないときに{最初|さいしょ}にすることです。その{人|ひと}を{前|まえ}かがみにさせ、{手|て}のひらで{肩甲骨|けんこうこつ}の{間|あいだ}を5{回|かい}まで{強|つよ}くたたきます。それでもだめなら{腹部突|ふくぶつ}き{上|あ}げをします。{小|ちい}さな{子|こ}どもは、{頭|あたま}を{下|した}にして{腕|うで}に{乗|の}せて{支|ささ}えます。"
+      "sv": "Ryggslag är det första man gör när någon har satt något i halsen och inte kan andas eller hosta. Personen lutar sig framåt, och man slår hårt med handflatan mellan skulderbladen upp till fem gånger. Om det inte hjälper gör man buktryck. Ett litet barn håller man med huvudet nedåt över armen.",
+      "ja": "「ryggslag」は、{誰|だれ}かが{何|なに}かを{喉|のど}に{詰|つ}まらせて、{息|いき}も{咳|せき}もできないときに{最初|さいしょ}にすることです。その{人|ひと}を{前|まえ}かがみにさせ、{手|て}のひらで{肩甲骨|けんこうこつ}の{間|あいだ}を5{回|かい}まで{強|つよ}くたたきます。それでもだめなら{腹部突|ふくぶつ}き{上|あ}げをします。{赤|あか}ちゃんは、{頭|あたま}を{下|した}にして{腕|うで}に{乗|の}せて{支|ささ}えます。"
      },
      "tags": [
       "hälsa",
@@ -552,7 +770,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.buktryck",
@@ -578,8 +800,20 @@
       {
        "sv": "Om ryggslag inte hjälper ska man göra buktryck.",
        "ja": "{背中|せなか}をたたいてもだめなら、{腹部突|ふくぶつ}き{上|あ}げをします。"
+      },
+      {
+       "sv": "Han gjorde buktryck, och godisbiten kom ut.",
+       "ja": "{彼|かれ}が{腹部突|ふくぶつ}き{上|あ}げをすると、{飴|あめ}が{出|で}てきました。"
       }
      ],
+     "collocations": [
+      "göra buktryck",
+      "fem buktryck"
+     ],
+     "usageNote": {
+      "sv": "Buktryck används när någon har råkat sätta i halsen och ryggslag inte har hjälpt. Man gör inte buktryck på ett litet barn under ett år.",
+      "ja": "buktryck は、{喉|のど}に{物|もの}を{詰|つ}まらせて（sätta i halsen）、{背部叩打|はいぶこうだ}が{効|き}かなかったときに{使|つか}います。{赤|あか}ちゃんには{行|おこな}いません。"
+     },
      "explanation": {
       "sv": "Buktryck, som också har ett eget namn efter en läkare, gör man när ryggslag inte har hjälpt. Man står bakom personen, lägger armarna runt magen, knyter ena handen strax ovanför naveln och drar snabbt in och uppåt. Trycket kan få ut det som sitter fast. Man växlar mellan fem ryggslag och fem buktryck tills det lossnar.",
       "ja": "「buktryck」は{医者|いしゃ}の{名前|なまえ}からハイムリック{法|ほう}とも{呼|よ}ばれ、{背中|せなか}をたたいても{効果|こうか}がないときに{行|おこな}います。{後|うし}ろに{立|た}ち、{腕|うで}をおなかに{回|まわ}して、{片手|かたて}をへその{少|すこ}し{上|うえ}で{握|にぎ}り、すばやく{内側|うちがわ}と{上|うえ}に{引|ひ}きます。その{圧力|あつりょく}で{詰|つ}まったものが{出|で}ることがあります。{取|と}れるまで、{背部叩打|はいぶこうだ}5{回|かい}と{腹部突|ふくぶつ}き{上|あ}げ5{回|かい}をくり{返|かえ}します。"
@@ -593,7 +827,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

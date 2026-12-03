@@ -25,6 +25,10 @@
        "ja": "{気|き}をつけて、お{茶|ちゃ}はやけどするほど{熱|あつ}いよ！"
       }
      ],
+     "explanation": {
+      "sv": "Skållhet används nästan bara om vätskor och ånga, till exempel te, kaffe och vatten som har kokat. Det betyder att man kan bränna sig om man får det på huden. Om en ugn eller en spis säger man i stället att den är het.",
+      "ja": "「skållhet」は、お{茶|ちゃ}・コーヒー・{沸|わ}かしたお{湯|ゆ}など、ほとんど{液体|えきたい}や{蒸気|じょうき}についてだけ{使|つか}います。{肌|はだ}にかかるとやけどするほど{熱|あつ}い、という{意味|いみ}です。オーブンやコンロについては「het（{熱|あつ}い）」と{言|い}います。"
+     },
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -34,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skålla-sig",
@@ -61,8 +69,20 @@
       {
        "sv": "Han skållade sig på kaffet.",
        "ja": "{彼|かれ}はコーヒーでやけどしました。"
+      },
+      {
+       "sv": "Barnet har skållat sig på armen.",
+       "ja": "その{子|こ}は{腕|うで}に{熱湯|ねっとう}でやけどをしました。"
       }
      ],
+     "collocations": [
+      "skålla sig på kaffet",
+      "skålla sig på hett vatten"
+     ],
+     "usageNote": {
+      "sv": "Man skållar sig på något som är skållhett, alltså en het vätska eller ånga. Bränner man sig på en spis eller en eld säger man bränna sig.",
+      "ja": "やけどするほど{熱|あつ}い（skållhet）{液体|えきたい}や{蒸気|じょうき}でやけどすることを「skålla sig」と{言|い}います。コンロや{火|ひ}でやけどするときは「bränna sig」です。"
+     },
      "explanation": {
       "sv": "Att skålla sig betyder att man bränner sig på en het vätska eller ånga, inte på eld eller något hett och torrt. Det är en vanlig olycka i köket, särskilt för små barn som drar ner en kastrull eller en kopp. Man ska direkt kyla huden med ljummet vatten i ungefär femton minuter.",
       "ja": "「skålla sig」は、{火|ひ}や{熱|あつ}く{乾|かわ}いたものではなく、{熱|あつ}い{液体|えきたい}や{蒸気|じょうき}でやけどすることです。{台所|だいどころ}でよくある{事故|じこ}で、{特|とく}に{小|ちい}さな{子|こ}どもが{鍋|なべ}やカップを{引|ひ}っ{張|ぱ}り{下|お}ろしたときに{起|お}こります。すぐにぬるま{湯|ゆ}で15{分|ふん}ほど{肌|はだ}を{冷|ひ}やすべきです。"
@@ -79,7 +99,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ljummet-vatten",
@@ -116,7 +140,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kranvatten",
@@ -153,7 +181,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brännblåsa",
@@ -190,7 +222,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.solbränna",
@@ -208,7 +244,7 @@
    "senses": [
     {
      "id": "s.solbränna.1",
-     "ja": "{日焼|ひや}け",
+     "ja": "（ひりひりする）{日焼|ひや}け",
      "defSv": "När huden blir röd och gör ont efter för mycket sol.",
      "defJa": "{日|ひ}に{当|あ}たりすぎて{肌|はだ}が{赤|あか}く{痛|いた}くなること。",
      "concept": false,
@@ -218,6 +254,7 @@
        "ja": "{彼女|かのじょ}は{浜辺|はまべ}でひどく{日焼|ひや}けしました。"
       }
      ],
+     "labelSv": "brännskada",
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -225,9 +262,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.solbränna.2",
+     "ja": "（{小麦色|こむぎいろ}の）{日焼|ひや}け",
+     "defSv": "Den bruna färg som huden får efter att ha varit i solen.",
+     "defJa": "{日|ひ}に{当|あ}たったあとで{肌|はだ}が{茶色|ちゃいろ}くなること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kom hem från semestern med en fin solbränna.",
+       "ja": "{彼女|かのじょ}は{休暇|きゅうか}からきれいに{日焼|ひや}けして{帰|かえ}ってきました。"
+      }
+     ],
+     "labelSv": "brun hy",
+     "tags": [
+      "hälsa",
+      "första hjälpen",
+      "brännskada"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ytlig",
@@ -252,7 +318,16 @@
       {
        "sv": "Brännskadan är ytlig.",
        "ja": "やけどは{浅|あさ}いです。"
+      },
+      {
+       "sv": "Såren var bara ytliga.",
+       "ja": "{傷|きず}は{浅|あさ}いものばかりでした。"
       }
+     ],
+     "collocations": [
+      "en ytlig skada",
+      "ett ytligt sår",
+      "en ytlig brännskada"
      ],
      "explanation": {
       "sv": "Ytlig betyder att något bara finns på ytan. En ytlig brännskada skadar bara det översta lagret av huden. Huden blir röd och gör ont, men det brukar läka på några dagar. Djupa brännskador är farligare och kan behöva vård på sjukhus. Om en person är ytlig betyder det att personen bara tänker på hur saker ser ut.",
@@ -265,7 +340,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.ytlig.2",
@@ -291,9 +367,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.plastfolie",
@@ -330,7 +411,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frätskada",
@@ -356,7 +441,15 @@
       {
        "sv": "Han fick en frätskada av ett starkt medel för avloppet.",
        "ja": "{彼|かれ}はパイプ{洗浄剤|せんじょうざい}で{化学|かがく}やけどをしました。"
+      },
+      {
+       "sv": "Starka rengöringsmedel kan ge frätskador på huden.",
+       "ja": "{強|つよ}い{洗剤|せんざい}は{肌|はだ}に{化学|かがく}やけどを{起|お}こすことがあります。"
       }
+     ],
+     "collocations": [
+      "få en frätskada",
+      "frätskador i ögonen"
      ],
      "explanation": {
       "sv": "En frätskada liknar en brännskada men kommer från kemikalier, till exempel starka rengöringsmedel, avloppsrens eller batterisyra. Man ska skölja med mycket vatten länge, minst en kvart, och ta av kläder som har fått kemikalier på sig. Om det har kommit i ögonen ska man skölja dem och ringa 112.",
@@ -371,7 +464,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elolycka",
@@ -397,7 +494,15 @@
       {
        "sv": "Vid en elolycka ska man först bryta strömmen.",
        "ja": "{感電事故|かんでんじこ}のときは、まず{電源|でんげん}を{切|き}ります。"
+      },
+      {
+       "sv": "Han råkade ut för en elolycka när han lagade en lampa.",
+       "ja": "{彼|かれ}は{電気|でんき}スタンドを{直|なお}していて{感電事故|かんでんじこ}にあいました。"
       }
+     ],
+     "collocations": [
+      "råka ut för en elolycka",
+      "en elolycka i hemmet"
      ],
      "explanation": {
       "sv": "En elolycka är när elektrisk ström går genom kroppen, till exempel från en trasig sladd eller ett eluttag. Strömmen kan ge brännskador både på ytan och inne i kroppen, och den kan störa hjärtats rytm. Rör aldrig vid någon som fortfarande har kontakt med strömmen. Bryt strömmen först och ring 112.",
@@ -412,7 +517,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rökförgiftning",
@@ -438,7 +547,16 @@
       {
        "sv": "Han fördes till sjukhuset med rökförgiftning.",
        "ja": "{彼|かれ}は{煙|けむり}による{中毒|ちゅうどく}で{病院|びょういん}に{運|はこ}ばれました。"
+      },
+      {
+       "sv": "Två personer fick lindrig rökförgiftning vid branden.",
+       "ja": "その{火事|かじ}で2{人|り}が{軽|かる}い{煙|けむり}の{中毒|ちゅうどく}になりました。"
       }
+     ],
+     "collocations": [
+      "få rökförgiftning",
+      "lindrig rökförgiftning",
+      "föras till sjukhus med rökförgiftning"
      ],
      "explanation": {
       "sv": "Vid en brand är röken ofta farligare än elden. Röken innehåller giftiga gaser, och om man andas in den kan man få rökförgiftning. Man kan bli förvirrad, få huvudvärk, hosta och till slut svimma. Därför ska man krypa lågt under röken om det brinner, eftersom luften är bättre nära golvet.",
@@ -453,7 +571,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brandrisk",
@@ -490,7 +612,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.eldfarlig",
@@ -517,6 +643,10 @@
        "ja": "ガソリンはとても{燃|も}えやすいです。"
       }
      ],
+     "explanation": {
+      "sv": "Eldfarliga saker börjar lätt brinna, till exempel bensin, tändvätska och gas. På förpackningen finns ofta en varningssymbol. Därför ska de förvaras långt från eld och värme.",
+      "ja": "{燃|も}えやすいものには、ガソリン・{着火剤|ちゃっかざい}・ガスなどがあります。{容器|ようき}にはよく{炎|ほのお}の{警告|けいこく}マークがついています。そのため、{火|ひ}や{熱|ねつ}から{離|はな}して{保管|ほかん}します。"
+     },
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -526,7 +656,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svedd",
@@ -551,7 +685,16 @@
       {
        "sv": "Hennes hår var svett efter elden.",
        "ja": "{火|ひ}のせいで{彼女|かのじょ}の{髪|かみ}は{焦|こ}げていました。"
+      },
+      {
+       "sv": "Tröjan blev svedd av strykjärnet.",
+       "ja": "セーターがアイロンで{焦|こ}げました。"
       }
+     ],
+     "collocations": [
+      "svett hår",
+      "svedda ögonbryn",
+      "bli svedd"
      ],
      "explanation": {
       "sv": "Svedd betyder att något har blivit lite bränt på ytan, men inte helt förstört. Man kan bli svedd i håret om man kommer för nära ett ljus eller en grill, och kläder kan bli svedda av ett strykjärn. Ordet kommer från ordet sveda, som betyder att bränna lätt. Det luktar ofta bränt när något har blivit svett.",
@@ -566,7 +709,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glöd",
@@ -592,7 +739,17 @@
       {
        "sv": "Glöden i grillen var fortfarande het.",
        "ja": "グリルの{残|のこ}り{火|び}はまだ{熱|あつ}かったです。"
+      },
+      {
+       "sv": "Vänta tills kolen har blivit glöd innan du börjar grilla.",
+       "ja": "{炭|すみ}が{燠火|おきび}になるまで{待|ま}ってから{焼|や}き{始|はじ}めてください。"
       }
+     ],
+     "labelSv": "eld",
+     "collocations": [
+      "het glöd",
+      "släcka glöden",
+      "grilla över glöden"
      ],
      "explanation": {
       "sv": "Glöd är de röda, heta resterna av en eld, när det inte längre finns några lågor. Glöd kan vara mycket het länge och kan lätt ge brännskador eller starta en ny brand. Därför ska man släcka glöden med vatten när man har grillat eller haft en eld ute. Ordet kan också användas om en stark känsla.",
@@ -605,9 +762,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.glöd.2",
+     "ja": "{情熱|じょうねつ}、{熱意|ねつい}",
+     "defSv": "En stark känsla och ett stort intresse för något.",
+     "defJa": "{何|なに}かに{対|たい}する{強|つよ}い{気持|きも}ちと{関心|かんしん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon talade med glöd om sitt arbete.",
+       "ja": "{彼女|かのじょ}は{情熱|じょうねつ}をこめて{自分|じぶん}の{仕事|しごと}について{話|はな}しました。"
+      }
+     ],
+     "labelSv": "känsla",
+     "tags": [
+      "känslor"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

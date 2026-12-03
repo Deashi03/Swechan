@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skärsår",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.näsblod",
@@ -110,7 +118,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blodig",
@@ -137,15 +149,43 @@
        "ja": "{事故|じこ}のあと、{彼|かれ}のシャツは{血|ち}だらけでした。"
       }
      ],
+     "labelSv": "blod",
      "tags": [
       "hälsa",
       "första hjälpen"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.blodig.2",
+     "ja": "{血|ち}なまぐさい、{多|おお}くの{死傷者|ししょうしゃ}が{出|で}る",
+     "defSv": "Om krig: när många människor skadas eller dör.",
+     "defJa": "{戦争|せんそう}について：{多|おお}くの{人|ひと}がけがをしたり{死|し}んだりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var ett långt och blodigt krig.",
+       "ja": "それは{長|なが}く{血|ち}なまぐさい{戦争|せんそう}でした。"
+      }
+     ],
+     "labelSv": "krig",
+     "tags": [
+      "samhälle"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stoppa-blödningen",
@@ -174,6 +214,7 @@
        "ja": "{止血|しけつ}するために{傷口|きずぐち}を{強|つよ}く{押|お}さえてください。"
       }
      ],
+     "labelSv": "sår",
      "frame": {
       "subject": "Hon"
      },
@@ -183,9 +224,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.stoppa-blödningen.2",
+     "ja": "（{損失|そんしつ}を）{食|く}い{止|と}める",
+     "defSv": "Få ett företag att sluta förlora pengar.",
+     "defJa": "{会社|かいしゃ}などがお{金|かね}を{失|うしな}い{続|つづ}けるのを{止|と}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den nya chefen ska stoppa blödningen i företaget.",
+       "ja": "{新|あたら}しい{責任者|せきにんしゃ}は、{会社|かいしゃ}の{損失|そんしつ}を{食|く}い{止|と}めなければなりません。"
+      }
+     ],
+     "labelSv": "ekonomi",
+     "tags": [
+      "ekonomi"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rengöra",
@@ -226,7 +294,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sårtvätt",
@@ -262,7 +334,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.desinficera",
@@ -289,8 +365,21 @@
       {
        "sv": "Desinficera såret innan du sätter på ett plåster.",
        "ja": "ばんそうこうを{貼|は}る{前|まえ}に、{傷|きず}を{消毒|しょうどく}してください。"
+      },
+      {
+       "sv": "Personalen desinficerar händerna mellan varje patient.",
+       "ja": "スタッフは{患者|かんじゃ}ごとに{手|て}を{消毒|しょうどく}します。"
       }
      ],
+     "collocations": [
+      "desinficera ett sår",
+      "desinficera händerna",
+      "desinficera ytor"
+     ],
+     "usageNote": {
+      "sv": "Att rengöra betyder att ta bort smuts, till exempel med vatten. Att desinficera går längre: man dödar bakterier, ofta med sårtvätt.",
+      "ja": "「rengöra」は{水|みず}などで{汚|よご}れを{取|と}ることです。「desinficera」はさらに{進|すす}んで、{傷|きず}の{消毒液|しょうどくえき}やアルコールなどで{細菌|さいきん}を{殺|ころ}すことです。"
+     },
      "explanation": {
       "sv": "Att desinficera betyder att ta bort eller döda bakterier och virus, så att det inte blir en infektion. Man kan desinficera sår med sårtvätt, händer med handsprit och ytor med särskilda medel. För vanliga små sår räcker det oftast att skölja ordentligt med rent vatten.",
       "ja": "「desinficera」は、{感染|かんせん}しないように{細菌|さいきん}やウイルスを{取|と}り{除|のぞ}く、または{殺|ころ}すことです。{傷|きず}は{消毒液|しょうどくえき}で、{手|て}はアルコール{消毒液|しょうどくえき}で、{物|もの}の{表面|ひょうめん}は{専用|せんよう}の{薬剤|やくざい}で{消毒|しょうどく}します。ふつうの{小|ちい}さな{傷|きず}なら、きれいな{水|みず}でよく{洗|あら}い{流|なが}せばたいてい{十分|じゅうぶん}です。"
@@ -307,7 +396,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kompress",
@@ -343,7 +436,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förband",
@@ -436,7 +533,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-26"
+    "date": "2026-12-02"
    }
   },
   {
@@ -463,8 +560,20 @@
       {
        "sv": "Han lade ett tryckförband på armen.",
        "ja": "{彼|かれ}は{腕|うで}に{圧迫包帯|あっぱくほうたい}を{巻|ま}きました。"
+      },
+      {
+       "sv": "Hon lindade tryckförbandet hårt runt benet.",
+       "ja": "{彼女|かのじょ}は{脚|あし}に{圧迫包帯|あっぱくほうたい}をきつく{巻|ま}きました。"
       }
      ],
+     "collocations": [
+      "lägga ett tryckförband",
+      "linda ett tryckförband"
+     ],
+     "usageNote": {
+      "sv": "Ett tryckförband är ett sätt att stoppa blödningen när det inte räcker att trycka med handen.",
+      "ja": "「tryckförband」は、{手|て}で{押|お}さえるだけでは{足|た}りないときに{止血|しけつ}する（stoppa blödningen）{方法|ほうほう}の1つです。"
+     },
      "explanation": {
       "sv": "Ett tryckförband används när ett sår blöder mycket. Man lägger en kompress eller något rent tyg på såret och lindar sedan hårt runt, så att det trycker. Trycket hjälper blodet att levra sig. Om det blöder igenom lägger man ett nytt förband ovanpå, utan att ta bort det första, och ringer 112.",
       "ja": "「tryckförband」は、{傷|きず}からたくさん{出血|しゅっけつ}しているときに{使|つか}います。{傷|きず}にガーゼかきれいな{布|ぬの}を{当|あ}て、その{上|うえ}からきつく{巻|ま}いて{圧迫|あっぱく}します。{圧迫|あっぱく}すると{血|ち}が{固|かた}まりやすくなります。{血|ち}がにじんできたら、{最初|さいしょ}の{包帯|ほうたい}は{外|はず}さずにその{上|うえ}から{新|あたら}しく{巻|ま}き、112に{電話|でんわ}します。"
@@ -477,7 +586,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sy-ihop",
@@ -497,7 +610,7 @@
    "senses": [
     {
      "id": "s.sy-ihop.1",
-     "ja": "{縫|ぬ}い{合|あ}わせる",
+     "ja": "（{傷|きず}を）{縫|ぬ}い{合|あ}わせる",
      "defSv": "Om ett sår: stänga det med nål och tråd, med stygn.",
      "defJa": "{傷|きず}について：{針|はり}と{糸|いと}で{縫|ぬ}って{閉|と}じる。",
      "concept": false,
@@ -507,6 +620,7 @@
        "ja": "{医者|いしゃ}は{傷|きず}を4{針|はり}{縫|ぬ}いました。"
       }
      ],
+     "labelSv": "sår",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -520,9 +634,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.sy-ihop.2",
+     "ja": "（{布|ぬの}を）{縫|ぬ}い{合|あ}わせる",
+     "defSv": "Sätta ihop två bitar tyg genom att sy.",
+     "defJa": "2{枚|まい}の{布|ぬの}を{縫|ぬ}ってつなげる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon sydde ihop två tygbitar till en kudde.",
+       "ja": "{彼女|かのじょ}は2{枚|まい}の{布|ぬの}を{縫|ぬ}い{合|あ}わせてクッションを{作|つく}りました。"
+      }
+     ],
+     "labelSv": "tyg",
+     "tags": [
+      "kläder"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A2"
+    },
+    {
+     "id": "s.sy-ihop.3",
+     "ja": "（{合意|ごうい}などを）まとめる",
+     "defSv": "Med mycket arbete få fram en överenskommelse mellan olika grupper.",
+     "defJa": "{苦労|くろう}して、いろいろなグループの{間|あいだ}で{合意|ごうい}をまとめる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Partierna lyckades sy ihop en budget.",
+       "ja": "{政党|せいとう}は{予算案|よさんあん}をなんとかまとめました。"
+      }
+     ],
+     "labelSv": "avtal",
+     "tags": [
+      "samhälle"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.infekterad",
@@ -549,15 +712,47 @@
        "ja": "{傷|きず}が{化膿|かのう}しました。"
       }
      ],
+     "labelSv": "sår",
+     "explanation": {
+      "sv": "Ett infekterat sår har fått in bakterier. Det blir ofta rött, varmt och ömt, och det kan komma var. Då kan man behöva kontakta vården.",
+      "ja": "{化膿|かのう}した{傷|きず}には{細菌|さいきん}が{入|はい}っています。{赤|あか}く{熱|ねつ}を{持|も}って{痛|いた}むことが{多|おお}く、{膿|うみ}が{出|で}ることもあります。そのときは{医療機関|いりょうきかん}に{連絡|れんらく}したほうがいいかもしれません。"
+     },
      "tags": [
       "hälsa",
       "första hjälpen"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.infekterad.2",
+     "ja": "（{争|あらそ}いが）こじれた、とげとげしい",
+     "defSv": "Om en fråga eller ett bråk: som har pågått länge och väcker starka och arga känslor.",
+     "defJa": "{問題|もんだい}やけんかについて：{長|なが}く{続|つづ}いていて、{強|つよ}い{怒|いか}りの{気持|きも}ちを{起|お}こす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Frågan har blivit mycket infekterad i kommunen.",
+       "ja": "その{問題|もんだい}は{市|し}の{中|なか}でとてもこじれてしまいました。"
+      }
+     ],
+     "labelSv": "konflikt",
+     "tags": [
+      "samhälle"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.var-sår",
@@ -583,12 +778,16 @@
       {
        "sv": "Det kommer var ur såret.",
        "ja": "{傷|きず}から{膿|うみ}が{出|で}ています。"
+      },
+      {
+       "sv": "Såret var rött och fullt av var.",
+       "ja": "{傷|きず}は{赤|あか}く、{膿|うみ}でいっぱいでした。"
       }
      ],
      "labelSv": "i sår",
      "usageNote": {
-      "sv": "Lägg märke till att var i ”Var bor du?” och var som form av vara är andra ord. Här är det det som kommer ur ett sår.",
-      "ja": "「var」は「どこ」や「vara（～である）」の{過去形|かこけい}にもなります。ここでは{名詞|めいし}です。"
+      "sv": "Var är ett substantiv här, inte ordet i ”Var bor du?” eller en form av vara. Var är ett tecken, medan adjektivet infekterad beskriver själva såret: Såret är infekterat.",
+      "ja": "ここでは{名詞|めいし}で、「Var bor du?（どこに{住|す}んでいますか）」の{疑問詞|ぎもんし}や vara の{過去形|かこけい}ではありません。var（{膿|うみ}）は{化膿|かのう}のしるしで、{形容詞|けいようし}の infekterad（{化膿|かのう}した）は{傷|きず}そのものを{表|あらわ}します：Såret är infekterat.（{傷|きず}が{化膿|かのう}している）"
      },
      "explanation": {
       "sv": "Var är en vätska som bildas när kroppen försöker ta bort bakterier i ett sår. Den består av döda vita blodkroppar och bakterier. Om ett sår har var, är rött, varmt och gör mer och mer ont, kan det vara infekterat, och då ska man kontakta vården. Ordet låter som var, alltså frågan om plats, men betyder något helt annat.",
@@ -643,7 +842,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

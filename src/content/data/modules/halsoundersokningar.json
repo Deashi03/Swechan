@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.halsoundersokningar",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Hälsoundersökningar",
  "titleJa": "{健康診断|けんこうしんだん}",
- "descriptionSv": "Hälsoundersökningar: hälsoundersökning, hälsokontroll, hälsosamtal, väga sig, BMI, kolesterol, blodvärde, mätvärde, blodtrycksmätning, screening, mammografi, cellprov, hörseltest, rutinkontroll och förebyggande.",
- "descriptionJa": "{健康診断|けんこうしんだん}：{健康診断|けんこうしんだん}、{健康|けんこう}チェック、{健康相談|けんこうそうだん}、{体重|たいじゅう}を{量|はか}る、BMI、コレステロール、{血液検査|けつえきけんさ}の{数値|すうち}、{測定値|そくていち}、{血圧測定|けつあつそくてい}、スクリーニング、マンモグラフィー、{子宮頸|しきゅうけい}がん{検診|けんしん}、{聴力検査|ちょうりょくけんさ}、{定期検診|ていきけんしん}、{予防|よぼう}のための。",
+ "descriptionSv": "Lär dig vad som händer när du går på en hälsokontroll eller screening: vilka prov som tas, vad mätvärdena betyder och varför det är bra att upptäcka sjukdomar tidigt.",
+ "descriptionJa": "{健康診断|けんこうしんだん}やスクリーニングを{受|う}けるときに{何|なに}をするか、どんな{検査|けんさ}があるか、{測定値|そくていち}が{何|なに}を{意味|いみ}するか、そして{病気|びょうき}を{早|はや}く{見|み}つけることがなぜ{大切|たいせつ}かがわかるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
   "hälsa",
@@ -155,8 +156,24 @@
    }
   ],
   "factSources": [
-   "Screening i Sverige: mammografi erbjuds kvinnor mellan 40 och 74 år, och prov för att upptäcka cellförändringar i livmoderhalsen erbjuds mellan 23 och 70 år (Socialstyrelsen; 1177.se).",
-   "Riktade hälsosamtal för vissa åldersgrupper, till exempel 40-, 50- och 60-åringar, erbjuds i flera regioner men inte i alla (1177.se)."
+   {
+    "text": "Mammografi erbjuds kvinnor mellan 40 och 74 år.",
+    "source": "Socialstyrelsen; 1177: Mammografi",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Cellprov för att upptäcka cellförändringar i livmoderhalsen erbjuds kvinnor mellan 23 och 70 år.",
+    "source": "Socialstyrelsen; 1177: Cellprovtagning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hälsosamtal för vissa åldrar, till exempel 40, 50 och 60 år, erbjuds i flera regioner men inte i alla.",
+    "source": "1177",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

@@ -23,6 +23,10 @@
       {
        "sv": "Astma är en kronisk sjukdom.",
        "ja": "{喘息|ぜんそく}は{慢性|まんせい}の{病気|びょうき}です。"
+      },
+      {
+       "sv": "Hon har haft kronisk smärta i ryggen i flera år.",
+       "ja": "{彼女|かのじょ}は{何年|なんねん}も{背中|せなか}の{慢性的|まんせいてき}な{痛|いた}みがあります。"
       }
      ],
      "explanation": {
@@ -35,9 +39,43 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "sjukdom",
+     "order": 1,
+     "collocations": [
+      "kronisk sjukdom",
+      "kronisk smärta",
+      "bli kronisk"
+     ],
+     "usageNote": {
+      "sv": "Kronisk betyder att sjukdomen håller på länge. Obotlig betyder att den inte kan botas, och livslång att den varar hela livet. Att leva med en sjukdom handlar om hur man har det i vardagen.",
+      "ja": "kronisk は{病気|びょうき}が{長|なが}く{続|つづ}くこと、obotlig は{治|なお}せないこと、livslång は{一生|いっしょう}{続|つづ}くことです。leva med は、その{病気|びょうき}とともに{毎日|まいにち}をどう{過|す}ごすかを{表|あらわ}します。"
      }
+    },
+    {
+     "id": "s.kronisk.2",
+     "ja": "{慢性的|まんせいてき}な",
+     "defSv": "Som alltid finns eller hela tiden kommer tillbaka.",
+     "defJa": "いつもある、または{何度|なんど}も{繰|く}り{返|かえ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skolan har kronisk brist på lärare.",
+       "ja": "その{学校|がっこう}は{慢性的|まんせいてき}に{先生|せんせい}が{足|た}りません。"
+      }
+     ],
+     "labelSv": "ständig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livslång",
@@ -70,9 +108,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Livslång betyder att något håller på från det börjar och resten av livet. Man säger till exempel livslång behandling eller en livslång vänskap.",
+      "ja": "livslång は、{始|はじ}まってから{一生|いっしょう}{続|つづ}くことを{表|あらわ}します。たとえば「{一生|いっしょう}{続|つづ}く{治療|ちりょう}」や「{生涯|しょうがい}の{友情|ゆうじょう}」のように{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bota",
@@ -113,7 +159,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.obotlig",
@@ -138,6 +188,10 @@
       {
        "sv": "Sjukdomen är obotlig, men det finns mediciner.",
        "ja": "その{病気|びょうき}は{治|なお}りませんが、{薬|くすり}はあります。"
+      },
+      {
+       "sv": "Han är obotligt sjuk men vill bo kvar hemma.",
+       "ja": "{彼|かれ}は{治|なお}らない{病気|びょうき}にかかっていますが、{家|いえ}で{暮|く}らし{続|つづ}けたいと{思|おも}っています。"
       }
      ],
      "explanation": {
@@ -150,9 +204,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "sjukdom",
+     "order": 1,
+     "collocations": [
+      "en obotlig sjukdom",
+      "obotligt sjuk"
+     ],
+     "usageNote": {
+      "sv": "Obotlig betyder att det inte finns något botemedel. Kronisk och livslång säger hur länge sjukdomen varar, inte om den går att bota.",
+      "ja": "obotlig は{治療法|ちりょうほう}（botemedel）がないことを{表|あらわ}します。kronisk と livslång は{病気|びょうき}がどのくらい{続|つづ}くかを{表|あらわ}し、{治|なお}せるかどうかは{表|あらわ}しません。"
      }
+    },
+    {
+     "id": "s.obotlig.2",
+     "ja": "{根|ね}っからの",
+     "defSv": "Om en person: som alltid är på ett visst sätt och inte kommer att ändra sig.",
+     "defJa": "（{人|ひと}について）いつもそうで、{変|か}わることがない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är obotligt positiv.",
+       "ja": "{彼|かれ}は{根|ね}っから{前向|まえむ}きです。"
+      }
+     ],
+     "labelSv": "om person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.botemedel",
@@ -178,6 +265,10 @@
       {
        "sv": "Det finns inget botemedel mot förkylning.",
        "ja": "{風邪|かぜ}の{特効薬|とっこうやく}はありません。"
+      },
+      {
+       "sv": "Forskarna hoppas hitta ett botemedel mot sjukdomen.",
+       "ja": "{研究者|けんきゅうしゃ}たちは、その{病気|びょうき}の{治療法|ちりょうほう}が{見|み}つかることを{願|ねが}っています。"
       }
      ],
      "explanation": {
@@ -190,9 +281,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett botemedel mot",
+      "hitta ett botemedel"
+     ],
+     "usageNote": {
+      "sv": "Ett botemedel botar sjukdomen helt. Något som lindrar gör bara besvären mindre. Om det inte finns något botemedel är sjukdomen obotlig.",
+      "ja": "botemedel は{病気|びょうき}を{完全|かんぜん}に{治|なお}すもの（bota）です。lindra は{症状|しょうじょう}を{軽|かる}くするだけです。botemedel がなければ、その{病気|びょうき}は obotlig（{不治|ふじ}）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lindra",
@@ -233,7 +336,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.leva-med",
@@ -271,9 +378,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "sjukdom",
+     "order": 1
+    },
+    {
+     "id": "s.leva-med.2",
+     "ja": "{受|う}け{入|い}れる、がまんする",
+     "defSv": "Acceptera något som inte är bra, eftersom man inte kan ändra det.",
+     "defJa": "{変|か}えられない、よくないことを{受|う}け{入|い}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är inte perfekt, men jag kan leva med det.",
+       "ja": "{完璧|かんぺき}ではないけれど、それでかまいません。"
+      }
+     ],
+     "labelSv": "acceptera",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skov",
@@ -299,11 +431,15 @@
       {
        "sv": "Hon har haft ett skov och mår sämre just nu.",
        "ja": "{彼女|かのじょ}は{症状|しょうじょう}が{再燃|さいねん}して、{今|いま}は{具合|ぐあい}が{悪|わる}いです。"
+      },
+      {
+       "sv": "Mellan skoven mår hon ganska bra.",
+       "ja": "{再燃|さいねん}と{再燃|さいねん}の{間|あいだ}は、{彼女|かのじょ}はわりと{元気|げんき}です。"
       }
      ],
      "explanation": {
-      "sv": "Ett skov är en period när en sjukdom som annars är lugn blir värre en tid, för att sedan bli bättre igen. Ordet används till exempel om reumatism, eksem och vissa sjukdomar i tarmen. Mellan skoven kan man må ganska bra. Ordet är vanligt i svenskan men saknas i många andra språk.",
-      "ja": "「skov」は、ふだんは{落|お}ち{着|つ}いている{病気|びょうき}がしばらく{悪|わる}くなり、またよくなる{時期|じき}のことです。リウマチ・{湿疹|しっしん}・ある{種|しゅ}の{腸|ちょう}の{病気|びょうき}などについて{使|つか}います。{再燃|さいねん}の{合間|あいま}は{比較的|ひかくてき}{元気|げんき}に{過|す}ごせることもあります。スウェーデン{語|ご}ではよく{使|つか}う{言葉|ことば}ですが、ほかの{多|おお}くの{言語|げんご}にはぴったりの{言葉|ことば}がありません。"
+      "sv": "Ett skov är en period när en sjukdom som annars är lugn blir värre en tid, för att sedan bli bättre igen. Ordet används till exempel om reumatism, eksem och vissa sjukdomar i tarmen. Mellan skoven kan man må ganska bra.",
+      "ja": "「skov」は、ふだんは{落|お}ち{着|つ}いている{病気|びょうき}がしばらく{悪|わる}くなり、またよくなる{時期|じき}のことです。リウマチ・{湿疹|しっしん}・ある{種|しゅ}の{腸|ちょう}の{病気|びょうき}などについて{使|つか}います。{再燃|さいねん}の{合間|あいま}は{比較的|ひかくてき}{元気|げんき}に{過|す}ごせることもあります。"
      },
      "tags": [
       "hälsa",
@@ -311,9 +447,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få ett skov",
+      "under ett skov",
+      "mellan skoven"
+     ],
+     "usageNote": {
+      "sv": "Ett skov kan vara i flera dagar eller veckor, till exempel vid MS. Ett epileptiskt anfall är mycket kortare, oftast bara några minuter.",
+      "ja": "skov は、たとえば MS（{多発性硬化症|たはつせいこうかしょう}）のとき、{数日|すうじつ}から{数週間|すうしゅうかん}{続|つづ}くことがあります。epileptiskt anfall（てんかん{発作|ほっさ}）はずっと{短|みじか}く、ふつうは{数分|すうふん}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.KOL",
@@ -334,6 +483,10 @@
       {
        "sv": "Farfar har KOL och blir lätt andfådd.",
        "ja": "{祖父|そふ}はCOPDで、すぐに{息|いき}が{切|き}れます。"
+      },
+      {
+       "sv": "Den som har KOL bör sluta röka.",
+       "ja": "COPD の{人|ひと}はたばこをやめるべきです。"
       }
      ],
      "explanation": {
@@ -346,9 +499,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ha KOL",
+      "få KOL av rökning"
+     ],
+     "usageNote": {
+      "sv": "En astmatiker har astma, som ofta börjar tidigt i livet och kan behandlas så att man mår bra. KOL kommer oftast efter många års rökning och blir långsamt värre.",
+      "ja": "astmatiker は{喘息|ぜんそく}のある{人|ひと}です。{喘息|ぜんそく}は{若|わか}いうちに{始|はじ}まることが{多|おお}く、{治療|ちりょう}すれば{元気|げんき}に{過|す}ごせます。KOL はたいてい{長年|ながねん}の{喫煙|きつえん}の{後|あと}に{起|お}こり、ゆっくり{悪|わる}くなります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.MS",
@@ -369,6 +534,10 @@
       {
        "sv": "Hon fick MS när hon var 30 år.",
        "ja": "{彼女|かのじょ}は30{歳|さい}のときに{多発性硬化症|たはつせいこうかしょう}になりました。"
+      },
+      {
+       "sv": "MS är vanligare hos kvinnor än hos män.",
+       "ja": "MSは{男性|だんせい}より{女性|じょせい}に{多|おお}い{病気|びょうき}です。"
       }
      ],
      "explanation": {
@@ -381,9 +550,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha MS",
+      "få diagnosen MS"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.epileptiskt-anfall",
@@ -409,6 +586,10 @@
       {
        "sv": "Under ett epileptiskt anfall ska man lägga något mjukt under huvudet.",
        "ja": "てんかん{発作|ほっさ}のときは、{頭|あたま}の{下|した}にやわらかいものを{置|お}きます。"
+      },
+      {
+       "sv": "Hon har inte haft något epileptiskt anfall på flera år.",
+       "ja": "{彼女|かのじょ}は{何年|なんねん}もてんかん{発作|ほっさ}を{起|お}こしていません。"
       }
      ],
      "explanation": {
@@ -421,9 +602,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få ett epileptiskt anfall",
+      "under ett epileptiskt anfall"
+     ],
+     "usageNote": {
+      "sv": "Ett epileptiskt anfall kommer plötsligt och är oftast över efter några minuter. Ett skov är en längre period när en sjukdom blir sämre.",
+      "ja": "epileptiskt anfall は{突然|とつぜん}{起|お}こり、たいてい{数分|すうふん}で{終|お}わります。skov は{病気|びょうき}が{悪|わる}くなる、もっと{長|なが}い{期間|きかん}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Alzheimers-sjukdom",
@@ -444,6 +637,10 @@
       {
        "sv": "Mormors syster har Alzheimers sjukdom.",
        "ja": "{祖母|そぼ}の{姉妹|しまい}はアルツハイマー{病|びょう}です。"
+      },
+      {
+       "sv": "Hennes pappa fick Alzheimers sjukdom när han var 70 år.",
+       "ja": "{彼女|かのじょ}のお{父|とう}さんは70{歳|さい}のときにアルツハイマー{病|びょう}になりました。"
       }
      ],
      "explanation": {
@@ -456,9 +653,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få Alzheimers sjukdom",
+      "drabbas av Alzheimers sjukdom"
+     ],
+     "usageNote": {
+      "sv": "Demens är ett samlat namn för sjukdomar som gör att man glömmer och får svårt att tänka, och Alzheimers sjukdom är den vanligaste. Glömska och att vara glömsk kan alla ha ibland, men vid Alzheimers sjukdom blir det hela tiden värre. Sjukdomen kan ge en funktionsnedsättning.",
+      "ja": "demens（{認知症|にんちしょう}）はもの{忘|わす}れがひどくなり、{考|かんが}えることが{難|むずか}しくなる{病気|びょうき}の{総称|そうしょう}で、アルツハイマー{病|びょう}はその{中|なか}でいちばん{多|おお}いものです。glömska（もの{忘|わす}れ）や glömsk（{忘|わす}れっぽい）はだれにでもありますが、アルツハイマー{病|びょう}ではどんどん{悪|わる}くなります。この{病気|びょうき}によって{障害|しょうがい}（funktionsnedsättning）が{生|しょう}じることがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.cancer",
@@ -494,7 +703,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tumör",
@@ -530,7 +743,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.funktionsnedsättning",
@@ -556,6 +773,10 @@
       {
        "sv": "Skolan ska hjälpa elever med funktionsnedsättning.",
        "ja": "{学校|がっこう}は{障害|しょうがい}のある{生徒|せいと}を{支援|しえん}しなければなりません。"
+      },
+      {
+       "sv": "Han har en funktionsnedsättning och använder rullstol.",
+       "ja": "{彼|かれ}には{障害|しょうがい}があり、{車|くるま}いすを{使|つか}っています。"
       }
      ],
      "explanation": {
@@ -568,9 +789,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ha en funktionsnedsättning",
+      "personer med funktionsnedsättning"
+     ],
+     "usageNote": {
+      "sv": "Funktionsnedsättning säger vad man har svårt med, till exempel att minnas eller gå. Alzheimers sjukdom är en sjukdom som kan ge en sådan funktionsnedsättning.",
+      "ja": "funktionsnedsättning は、{覚|おぼ}えることや{歩|ある}くことなど、{何|なに}が{難|むずか}しいかを{表|あらわ}します。Alzheimers sjukdom（アルツハイマー{病|びょう}）は、そのような{障害|しょうがい}を{起|お}こす{病気|びょうき}の{一|ひと}つです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
