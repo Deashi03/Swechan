@@ -3,7 +3,7 @@
  * skärmar, mikrofoner, pratbubblor och vågar, och kontrastpar för saklig mot vinklad framställning.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, tecken och symboler; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, waSway, type Svg } from './kit';
 import { HL, T, heart, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -24,8 +24,8 @@ export const MANUAL_MEDIA_MOTIFS: Record<string, Svg> = {
   'manm2.värdeladdad': all(bubble(60, 26, 70, all(T(42, 32, '”', 18, C.ink), heart(56, 26, 0.7, HL), T(70, 32, '!', 16, HL), T(82, 32, '”', 18, C.ink)), true), scale(60, 54, 14, check(0, -2, C.green, 0.8), cross(0, -2, C.red, 0.8), HL)),
   'manm2.faktagranskning': all(bubble(30, 22, 44, T(30, 28, '50 %', 13, C.ink), true), path('M14 50 L46 50 L46 96 L14 96 Z', C.beige, C.ink, 1.6), T(30, 70, '50 %', 11), ...range(3).map((i) => line(`M18 ${78 + i * 5} L42 ${78 + i * 5}`, C.grey2, 1.4)), circle(84, 60, 22, 'rgba(255,255,255,0.6)', C.ink, 3.4), line('M100 76 L112 92', C.ink, 5), T(84, 66, '=', 18, HL), arrow(52, 40, 64, 52, C.ink, 2), arrow(52, 74, 64, 66, C.ink, 2), check(92, 104, C.green, 1.2)),
   'manm2.myt': all(...range(4).map((i) => all(bust(16 + i * 28, 96, 0.5, [C.green, C.sky, C.yellow, C.lilac][i]!), circle(16 + i * 28, 70, 8, C.white, C.ink, 1.2), check(16 + i * 28, 70, C.green, 0.5))), path('M40 14 L80 14 L80 50 L40 50 Z', C.beige, C.ink, 1.6), line('M60 14 L60 50', C.ink, 1.2), cross(60, 32, HL, 1.6)),
-  'manm2.tendens': all(paper(6, 8, 36, 46), arrow(26, 58, 38, 70, C.ink, 2), scale(72, 38, 18, all(rect(-8, -10, 16, 10, HL, 2, C.ink, 1)), '', HL)),
-  'manm2.framställa': all(figure({ x: 22, h: 0.6, top: C.green }), arrow(38, 70, 50, 70, C.ink, 2), screen(54, 14, 60, 80), g('translate(84 14) scale(0.68)', figure({ x: 0, h: 1, top: C.green })), star(72, 30, 6, C.yellow), star(98, 26, 6, C.yellow), rect(52, 12, 64, 84, 'none', 4, HL, 2.6)),
+  'manm2.tendens': all(paper(6, 8, 36, 46), arrow(26, 58, 38, 70, C.ink, 2), waSway('manm2-tendens', 5, scale(72, 38, 18, all(rect(-8, -10, 16, 10, HL, 2, C.ink, 1)), '', HL))),
+  'manm2.framställa': all(figure({ x: 22, h: 0.6, top: C.green }), waIn('manm2-framstalla', -8, 0, arrow(38, 70, 50, 70, C.ink, 2)), screen(54, 14, 60, 80), g('translate(84 14) scale(0.68)', figure({ x: 0, h: 1, top: C.green })), waPulse('manm2-framstalla-s', star(72, 30, 6, C.yellow), star(98, 26, 6, C.yellow)), rect(52, 12, 64, 84, 'none', 4, HL, 2.6)),
   'manm2.vinkla': all(screen(10, 28, 40, 34), figure({ x: 30, h: 0.3, top: C.green }), arrow(52, 46, 64, 46, C.ink, 2), g('rotate(-14 90 46)', screen(68, 28, 44, 36)), g('rotate(-14 90 46)', all(rect(74, 32, 18, 28, 'rgba(228,87,46,0.4)', 1, null))), waIn('b5-vinkla-1', 0, 0, line('M66 96 L114 76', HL, 3)), path('M60 100 A40 40 0 0 1 70 80', 'none', HL, 2.4)),
   'manm2.ensidig': all(scale(60, 24, 18, all(...range(3).map((i) => circle(-8 + i * 8, -4, 4, HL, C.ink, 1)), circle(0, -10, 4, HL, C.ink, 1)), '', HL), greyed(bust(98, 100, 0.5, C.grey)), cross(98, 80, C.grey, 0.8), bust(22, 100, 0.5, HL)),
   'manm2.källkritisk': all(path('M8 30 L30 30 L30 54 L8 54 Z', C.beige, C.ink, 1.4), screen(6, 62, 26, 20), path('M8 92 L30 92 L30 112 L8 112 Z', C.white, C.ink, 1.4), arrow(34, 42, 58, 58, C.ink, 2), arrow(34, 72, 58, 66, C.ink, 2), arrow(34, 100, 58, 74, C.grey, 2), cross(44, 94, C.red, 0.8), bust(84, 64, 1, C.sky, true), circle(84, 24, 14, 'rgba(255,255,255,0.6)', HL, 3), line('M94 34 L102 42', HL, 4), T(84, 30, '?', 14, HL)),
