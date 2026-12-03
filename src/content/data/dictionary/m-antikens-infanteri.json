@@ -24,6 +24,10 @@
       {
        "sv": "Infanteriet var den största delen av armén.",
        "ja": "{歩兵|ほへい}は{軍隊|ぐんたい}のいちばん{大|おお}きな{部分|ぶぶん}でした。"
+      },
+      {
+       "sv": "Hans farfar var soldat i infanteriet.",
+       "ja": "{彼|かれ}の{祖父|そふ}は{歩兵部隊|ほへいぶたい}の{兵士|へいし}でした。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tungt infanteri",
+      "lätt infanteri"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fotsoldat",
@@ -64,8 +76,13 @@
       {
        "sv": "Fotsoldaterna fick gå långt varje dag.",
        "ja": "{歩兵|ほへい}たちは{毎日|まいにち}{長|なが}い{距離|きょり}を{歩|ある}かなければなりませんでした。"
+      },
+      {
+       "sv": "Fotsoldaterna bar sina egna vapen och sin mat.",
+       "ja": "{歩兵|ほへい}たちは、{自分|じぶん}の{武器|ぶき}と{食|た}べ{物|もの}を{自分|じぶん}で{運|はこ}びました。"
       }
      ],
+     "labelSv": "soldat",
      "explanation": {
       "sv": "En fotsoldat är en soldat i infanteriet. Ordet betonar att soldaten går och inte rider. I antiken bar fotsoldaterna ofta sina vapen, sin mat och sina andra saker själva när armén flyttade.",
       "ja": "「fotsoldat」は{歩兵部隊|ほへいぶたい}の{兵士|へいし}です。{馬|うま}に{乗|の}らず{歩|ある}くことを{強調|きょうちょう}する{言葉|ことば}です。{古代|こだい}には、{軍隊|ぐんたい}が{移動|いどう}するとき、{歩兵|ほへい}は{武器|ぶき}や{食|た}べ{物|もの}、そのほかの{荷物|にもつ}を{自分|じぶん}で{運|はこ}ぶことが{多|おお}くありました。"
@@ -76,9 +93,43 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en enkel fotsoldat"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.fotsoldat.2",
+     "ja": "（{組織|そしき}の）{下|した}っ{端|ぱ}、{末端|まったん}の{活動員|かつどういん}",
+     "defSv": "En vanlig medlem som gör det enkla arbetet i en grupp, utan att bestämma något.",
+     "defJa": "{何|なに}も{決|き}める{立場|たちば}になく、グループの{簡単|かんたん}な{仕事|しごと}をするふつうのメンバー。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Partiets fotsoldater knackade dörr i hela staden.",
+       "ja": "{党|とう}の{末端|まったん}の{活動員|かつどういん}たちは、{町中|まちじゅう}の{家|いえ}を{一軒|いっけん}ずつ{訪|たず}ねました。"
+      },
+      {
+       "sv": "Hon började som fotsoldat i föreningen.",
+       "ja": "{彼女|かのじょ}はその{会|かい}の{下|した}っ{端|ぱ}として{活動|かつどう}を{始|はじ}めました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "partiets fotsoldater"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.trupp",
@@ -106,9 +157,10 @@
        "ja": "{王|おう}は{戦争|せんそう}にさらに{軍隊|ぐんたい}を{送|おく}りました。"
       }
      ],
+     "labelSv": "soldater",
      "usageNote": {
-      "sv": "I plural (trupper) talar man om soldater i allmänhet: skicka trupper. Ordet används också om en grupp i idrott.",
-      "ja": "{複数形|ふくすうけい}の「trupper」は、「skicka trupper（{軍|ぐん}を{送|おく}る）」のように{兵士|へいし}{全体|ぜんたい}を{指|さ}します。スポーツのチームのメンバーについても{使|つか}います。"
+      "sv": "I plural (trupper) talar man om soldater i allmänhet: skicka trupper.",
+      "ja": "{複数形|ふくすうけい}の「trupper」は、「skicka trupper（{軍|ぐん}を{送|おく}る）」のように{兵士|へいし}{全体|ぜんたい}を{指|さ}します。"
      },
      "tags": [
       "historia",
@@ -116,9 +168,41 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.trupp.2",
+     "ja": "（{芸人|げいにん}や{選手|せんしゅ}の）{一座|いちざ}、チーム",
+     "defSv": "En grupp som spelar teater, musik eller idrott och som arbetar eller reser tillsammans.",
+     "defJa": "{演劇|えんげき}や{音楽|おんがく}、スポーツをして、{一緒|いっしょ}に{仕事|しごと}をしたり{旅|たび}をしたりするグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Truppen åkte runt och spelade teater i hela landet.",
+       "ja": "その{一座|いちざ}は{国中|くにじゅう}を{回|まわ}って{劇|げき}を{上演|じょうえん}しました。"
+      },
+      {
+       "sv": "Tränaren tog ut truppen till matchen.",
+       "ja": "コーチは{試合|しあい}のメンバーを{選|えら}びました。"
+      }
+     ],
+     "labelSv": "artister eller idrottare",
+     "collocations": [
+      "en teatertrupp",
+      "ta ut truppen"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.beväpnad",
@@ -143,6 +227,10 @@
       {
        "sv": "Soldaterna var beväpnade med spjut och svärd.",
        "ja": "{兵士|へいし}たちは{槍|やり}と{剣|けん}で{武装|ぶそう}していました。"
+      },
+      {
+       "sv": "Turisterna kom beväpnade med kameror.",
+       "ja": "{観光客|かんこうきゃく}たちはカメラで{武装|ぶそう}してやって{来|き}ました。"
       }
      ],
      "explanation": {
@@ -155,9 +243,22 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Man kan också säga beväpnad med om vanliga saker, för att vara rolig: beväpnad med ett paraply.",
+      "ja": "ふつうの{物|もの}について、おもしろく「beväpnad med ett paraply（{傘|かさ}で{武装|ぶそう}して）」のように{言|い}うこともあります。"
+     },
+     "collocations": [
+      "beväpnad med något",
+      "tungt beväpnad",
+      "lätt beväpnad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kastspjut",
@@ -183,6 +284,10 @@
       {
        "sv": "Soldaterna kastade sina kastspjut innan striden började.",
        "ja": "{兵士|へいし}たちは、{戦闘|せんとう}が{始|はじ}まる{前|まえ}に{投|な}げ{槍|やり}を{投|な}げました。"
+      },
+      {
+       "sv": "Han kastade sitt kastspjut mot fiendens sköld.",
+       "ja": "{彼|かれ}は{敵|てき}の{盾|たて}に{向|む}かって{投|な}げ{槍|やり}を{投|な}げました。"
       }
      ],
      "explanation": {
@@ -195,9 +300,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kasta ett kastspjut"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.slunga",
@@ -223,6 +335,10 @@
       {
        "sv": "Med en slunga kunde man kasta en sten mycket långt.",
        "ja": "{投石|とうせき}ひもを{使|つか}えば、{石|いし}をとても{遠|とお}くまで{投|な}げることができました。"
+      },
+      {
+       "sv": "Pojken svängde slungan runt huvudet.",
+       "ja": "{少年|しょうねん}は{投石|とうせき}ひもを{頭|あたま}の{上|うえ}でぐるぐる{回|まわ}しました。"
       }
      ],
      "explanation": {
@@ -235,9 +351,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skjuta med slunga",
+      "svänga slungan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bågskytt",
@@ -273,7 +397,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.legosoldat",
@@ -299,6 +427,10 @@
       {
        "sv": "Kungen betalade tusentals legosoldater.",
        "ja": "{王|おう}は{何千人|なんぜんにん}もの{傭兵|ようへい}にお{金|かね}を{払|はら}いました。"
+      },
+      {
+       "sv": "Legosoldaterna bytte sida när de fick mer betalt.",
+       "ja": "{傭兵|ようへい}たちは、もっと{多|おお}くお{金|かね}をもらうと{寝返|ねがえ}りました。"
       }
      ],
      "explanation": {
@@ -311,9 +443,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "värva legosoldater",
+      "en armé av legosoldater"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.slagfält",
@@ -349,7 +489,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.seger",
@@ -368,8 +512,8 @@
     {
      "id": "s.seger.1",
      "ja": "{勝利|しょうり}",
-     "defSv": "När man vinner en strid eller ett krig.",
-     "defJa": "{戦闘|せんとう}や{戦争|せんそう}に{勝|か}つこと。",
+     "defSv": "När man vinner en strid, ett krig eller en match.",
+     "defJa": "{戦闘|せんとう}や{戦争|せんそう}、{試合|しあい}に{勝|か}つこと。",
      "concept": false,
      "examples": [
       {
@@ -389,7 +533,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

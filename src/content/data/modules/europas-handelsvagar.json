@@ -1,11 +1,11 @@
 {
  "id": "m.europas-handelsvagar",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Europas handelsvägar",
  "titleJa": "ヨーロッパの{交易路|こうえきろ}",
- "descriptionSv": "Europas handelsvägar: handel, handelsväg, karavan, siden, krydda, peppar, mellanhand, efterfrågan, hamnstad, handelsfartyg, last, sjörövare, handelskompani, monopol, import, export, porslin och vinst.",
- "descriptionJa": "ヨーロッパの{交易路|こうえきろ}：{貿易|ぼうえき}、{交易路|こうえきろ}、{隊商|たいしょう}、{絹|きぬ}、{香辛料|こうしんりょう}、こしょう、{仲介者|ちゅうかいしゃ}、{需要|じゅよう}、{港町|みなとまち}、{商船|しょうせん}、{積|つ}み{荷|に}、{海賊|かいぞく}、{貿易会社|ぼうえきがいしゃ}、{独占|どくせん}、{輸入|ゆにゅう}、{輸出|ゆしゅつ}、{磁器|じき}、{利益|りえき}。",
+ "descriptionSv": "Lär dig hur varor som kryddor, siden och te kom från Asien till Europa, och varför handeln gjorde vissa städer och företag så rika.",
+ "descriptionJa": "{香辛料|こうしんりょう}、{絹|きぬ}、{茶|ちゃ}などの{品物|しなもの}がアジアからヨーロッパへどのように{運|はこ}ばれたか、そしてなぜ{貿易|ぼうえき}で{一部|いちぶ}の{町|まち}や{会社|かいしゃ}が{豊|ゆた}かになったかを{学|まな}びます。",
  "categoryId": "R04-A01-T04",
  "tags": [
   "historia",
@@ -99,7 +99,7 @@
    "Peppar och andra kryddor kom från Indien och andra länder i Asien. På vägen till Europa köptes och såldes de av många mellanhänder. Därför blev kryddorna mycket dyra. Efterfrågan var stor, och köpmän i hamnstäder som Venedig blev mycket rika.",
    "När det blev svårare att resa över land, började länderna i Europa skicka handelsfartyg runt Afrika till Asien. En resa kunde ta ett år eller mer. Lasten var mycket värdefull, men det fanns stora risker: hårt väder, sjukdomar och sjörövare.",
    "På 1600-talet startade man stora handelskompanier, till exempel i Nederländerna. Handelskompanierna fick ofta monopol på handeln med Asien. Import av te, kaffe och porslin och export av silver gjorde några personer mycket rika.",
-   "Även Sverige hade ett handelskompani i Göteborg. Det hämtade te, porslin och siden från Kina. Vinsten var ofta stor. År 1745 sjönk fartyget Götheborg alldeles utanför Göteborg, och en del av lasten finns fortfarande på botten."
+   "På 1700-talet fick även Sverige ett handelskompani i Göteborg. Det hämtade te, porslin och siden från Kina. Vinsten var ofta stor. År 1745 sjönk fartyget Götheborg alldeles utanför Göteborg, och delar av lasten har man senare hittat på botten."
   ],
   "questions": [
    {
@@ -147,7 +147,7 @@
     "focus": "usage",
     "promptSv": "Vad betyder det att handelskompanierna fick monopol?",
     "options": [
-     "Bara de fick handla med Asien",
+     "Bara de fick handla med Asien från sitt land",
      "De fick betala mindre skatt",
      "De fick bygga fler hamnar",
      "De fick sälja allt billigt"
@@ -167,11 +167,36 @@
    }
   ],
   "factSources": [
-   "Sidenvägen var ett nät av handelsvägar mellan Kina och Medelhavsområdet (Nationalencyklopedin, ”Sidenvägen”).",
-   "Kryddor från Asien gick genom många mellanhänder och var mycket dyra i Europa; Venedig blev rikt på handeln (Nationalencyklopedin, ”kryddhandel”).",
-   "Det nederländska Ostindiska kompaniet grundades 1602 och hade monopol på handeln med Asien (Nationalencyklopedin, ”Ostindiska kompaniet”).",
-   "Svenska Ostindiska kompaniet i Göteborg fanns 1731–1813 och importerade bland annat te, porslin och siden från Kina (Nationalencyklopedin, ”Ostindiska kompaniet, svenska”).",
-   "Ostindiefararen Götheborg sjönk vid inloppet till Göteborg år 1745 (Nationalencyklopedin, ”Götheborg”)."
+   {
+    "text": "Sidenvägen var ett nät av handelsvägar mellan Kina och Medelhavsområdet.",
+    "source": "Nationalencyklopedin, artikeln Sidenvägen",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kryddor från Asien gick genom många mellanhänder och var mycket dyra i Europa; Venedig blev rikt på handeln.",
+    "source": "Nationalencyklopedin, artikeln kryddhandel",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Det nederländska Ostindiska kompaniet grundades 1602 och hade monopol på Nederländernas handel med Asien.",
+    "source": "Nationalencyklopedin, artikeln Ostindiska kompaniet",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Svenska Ostindiska kompaniet i Göteborg fanns 1731–1813 och importerade bland annat te, porslin och siden från Kina.",
+    "source": "Nationalencyklopedin, artikeln Ostindiska kompaniet, svenska",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ostindiefararen Götheborg sjönk vid inloppet till Göteborg år 1745.",
+    "source": "Nationalencyklopedin, artikeln Götheborg",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -182,5 +207,6 @@
    "Är det bra eller dåligt med mellanhänder? Varför?",
    "Vilka hamnstäder har du besökt?"
   ]
- }
+ },
+ "standard": 2
 }

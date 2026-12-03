@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vall",
@@ -65,11 +69,16 @@
       {
        "sv": "Bakom vallen var soldaterna skyddade.",
        "ja": "{土手|どて}の{後|うし}ろで、{兵士|へいし}たちは{守|まも}られていました。"
+      },
+      {
+       "sv": "På vintern ligger höga vallar av snö längs vägen.",
+       "ja": "{冬|ふゆ}には{道|みち}に{沿|そ}って{雪|ゆき}が{高|たか}く{積|つ}み{上|あ}がっています。"
       }
      ],
+     "labelSv": "hög av jord eller sten",
      "explanation": {
-      "sv": "En vall är en hög rad av jord eller sten. Man byggde vallar för att skydda sig, hålla tillbaka vatten eller stänga av ett område. Runt en borg kunde man ha både en vallgrav och en vall av jord. Ordet används också i dag, till exempel om en hög med snö vid vägen.",
-      "ja": "「vall」は、{土|つち}や{石|いし}の{高|たか}い{盛|も}り{上|あ}がりです。{身|み}を{守|まも}ったり、{水|みず}をせき{止|と}めたり、ある{場所|ばしょ}を{仕切|しき}ったりするために{築|きず}きました。{城|しろ}のまわりには、{堀|ほり}と{土|つち}の{塁|るい}の{両方|りょうほう}があることもありました。{今|いま}でも、{道|みち}ばたの{雪|ゆき}の{山|やま}などについて{使|つか}います。"
+      "sv": "En vall är en hög rad av jord eller sten. Man byggde vallar för att skydda sig, hålla tillbaka vatten eller stänga av ett område. Runt en borg kunde man ha både en vallgrav och en vall av jord. Ordet används också i dag, till exempel om en hög med snö vid vägen. En jordvall är en vall som bara är gjord av jord.",
+      "ja": "「vall」は、{土|つち}や{石|いし}の{高|たか}い{盛|も}り{上|あ}がりです。{身|み}を{守|まも}ったり、{水|みず}をせき{止|と}めたり、ある{場所|ばしょ}を{仕切|しき}ったりするために{築|きず}きました。{城|しろ}のまわりには、{堀|ほり}と{土|つち}の{塁|るい}の{両方|りょうほう}があることもありました。{今|いま}でも、{道|みち}ばたの{雪|ゆき}の{山|やま}などについて{使|つか}います。「jordvall」は{土|つち}だけでできた{塁|るい}です。"
      },
      "tags": [
       "historia",
@@ -78,9 +87,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bygga en vall",
+      "en vall av jord",
+      "en snövall"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.vall.2",
+     "ja": "（{干|ほ}し{草|くさ}をとる）{牧草地|ぼくそうち}",
+     "defSv": "En åker där det växer gräs som man gör hö av till djuren.",
+     "defJa": "{家畜|かちく}のための{干|ほ}し{草|くさ}をとる{草|くさ}が{生|は}えている{畑|はたけ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bonden slog vallen i juni.",
+       "ja": "{農家|のうか}は6{月|がつ}に{牧草地|ぼくそうち}の{草|くさ}を{刈|か}りました。"
+      },
+      {
+       "sv": "På vallen växer gräs och blommor.",
+       "ja": "{牧草地|ぼくそうち}には{草|くさ}や{花|はな}が{生|は}えています。"
+      }
+     ],
+     "labelSv": "i jordbruk",
+     "collocations": [
+      "slå vallen"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.jordvall",
@@ -106,6 +151,10 @@
       {
        "sv": "En hög jordvall omger den gamla borgen.",
        "ja": "{高|たか}い{土塁|どるい}が{古|ふる}い{城|しろ}を{囲|かこ}んでいます。"
+      },
+      {
+       "sv": "Runt den gamla byn finns rester av en jordvall.",
+       "ja": "{古|ふる}い{村|むら}のまわりには{土塁|どるい}の{跡|あと}が{残|のこ}っています。"
       }
      ],
      "explanation": {
@@ -119,9 +168,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en hög jordvall",
+      "bygga en jordvall"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vattenfylld",
@@ -146,11 +203,15 @@
       {
        "sv": "Borgen hade en bred, vattenfylld vallgrav.",
        "ja": "その{城|しろ}には{幅広|はばひろ}い、{水|みず}を{張|は}った{堀|ほり}がありました。"
+      },
+      {
+       "sv": "Efter regnet var gropen vattenfylld.",
+       "ja": "{雨|あめ}のあと、その{穴|あな}は{水|みず}でいっぱいでした。"
       }
      ],
      "explanation": {
       "sv": "Vattenfylld betyder att något är fullt av vatten. Man talar om en vattenfylld vallgrav eller en vattenfylld grop. En vattenfylld vallgrav var ett bra skydd, eftersom fienden måste ta sig över vattnet för att nå muren.",
-      "ja": "「vattenfylld」は、{何|なに}かが{水|みず}でいっぱいだという{意味|いみ}です。「{水|みず}を{張|は}った{堀|ほり}」「{水|みず}のたまった{溝|みぞ}」「{水|みず}がたまった{穴|あな}」のように{言|い}います。{水|みず}を{張|は}った{堀|ほり}はよい{守|まも}りでした。{敵|てき}は{壁|かべ}にたどり{着|つ}くために{水|みず}を{越|こ}えなければならなかったからです。"
+      "ja": "「vattenfylld」は、{何|なに}かが{水|みず}でいっぱいだという{意味|いみ}です。「{水|みず}を{張|は}った{堀|ほり}」「{水|みず}がたまった{穴|あな}」のように{言|い}います。{水|みず}を{張|は}った{堀|ほり}はよい{守|まも}りでした。{敵|てき}は{壁|かべ}にたどり{着|つ}くために{水|みず}を{越|こ}えなければならなかったからです。"
      },
      "tags": [
       "historia",
@@ -159,9 +220,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en vattenfylld vallgrav",
+      "en vattenfylld grop"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.porttorn",
@@ -187,11 +256,15 @@
       {
        "sv": "Vägen in gick genom ett stort porttorn.",
        "ja": "{中|なか}へ{入|はい}る{道|みち}は{大|おお}きな{門塔|もんとう}を{通|とお}っていました。"
+      },
+      {
+       "sv": "Turisterna gick in i staden genom det gamla porttornet.",
+       "ja": "{観光客|かんこうきゃく}たちは{古|ふる}い{門塔|もんとう}を{通|とお}って{町|まち}に{入|はい}りました。"
       }
      ],
      "explanation": {
       "sv": "Porten var den svagaste delen av en mur, eftersom det måste finnas en öppning där man kunde komma in. Därför byggde man ofta ett porttorn eller två torn på var sin sida om porten. Uppe i porttornet kunde soldaterna se vem som kom och stänga porten.",
-      "ja": "{門|もん}は{壁|かべ}のいちばん{弱|よわ}い{部分|ぶぶん}でした。{人|ひと}が{入|はい}れるように{開口部|かいこうぶ}がなければならなかったからです。そのため、{門塔|もんとう}を{建|た}てたり、{門|もん}の{両側|りょうがわ}に{塔|とう}を{一|ひと}つずつ{建|た}てたりすることがよくありました。{門塔|もんとう}の{上|うえ}で、{番人|ばんにん}は{誰|だれ}が{来|く}るかを{見|み}て、{落|お}とし{格子|ごうし}やはね{橋|ばし}を{動|うご}かすことができました。"
+      "ja": "{門|もん}は{壁|かべ}のいちばん{弱|よわ}い{部分|ぶぶん}でした。{人|ひと}が{入|はい}れるように{開口部|かいこうぶ}がなければならなかったからです。そのため、{門塔|もんとう}を{建|た}てたり、{門|もん}の{両側|りょうがわ}に{塔|とう}を{一|ひと}つずつ{建|た}てたりすることがよくありました。{門塔|もんとう}の{上|うえ}で、{兵士|へいし}たちは{誰|だれ}が{来|く}るかを{見|み}て、{門|もん}を{閉|と}じることができました。"
      },
      "tags": [
       "historia",
@@ -200,9 +273,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå genom porttornet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fällgaller",
@@ -221,18 +301,22 @@
     {
      "id": "s.fällgaller.1",
      "ja": "{落|お}とし{格子|ごうし}（{門|もん}の{鉄格子|てつごうし}）",
-     "defSv": "En tung grind av järn som man snabbt kunde fälla ner för att stänga porten.",
-     "defJa": "{門|もん}を{閉|と}じるためにすばやく{下|お}ろすことができた、{重|おも}い{鉄|てつ}の{格子|ごうし}。",
+     "defSv": "En tung grind av trä eller järn som man snabbt kunde fälla ner för att stänga porten.",
+     "defJa": "{門|もん}を{閉|と}じるためにすばやく{下|お}ろすことができた、{木|き}や{鉄|てつ}の{重|おも}い{格子|ごうし}。",
      "concept": false,
      "examples": [
       {
        "sv": "När fienden kom fällde man ner fällgallret.",
        "ja": "{敵|てき}が{来|く}ると、{落|お}とし{格子|ごうし}を{下|お}ろしました。"
+      },
+      {
+       "sv": "Fällgallret föll ner med ett högt ljud.",
+       "ja": "{落|お}とし{格子|ごうし}は{大|おお}きな{音|おと}を{立|た}てて{落|お}ちました。"
       }
      ],
      "explanation": {
       "sv": "Ett fällgaller är en tung grind av trä eller järn som hänger vid porten. Om fienden kom nära kunde soldaterna snabbt släppa ner den, så att porten stängdes mycket snabbt. Man drog upp och fällde ner den med hjälp av ett hjul och en kedja.",
-      "ja": "「fällgaller」は、{門塔|もんとう}につり{下|さ}げられた{木|き}や{鉄|てつ}の{重|おも}い{格子|ごうし}です。{敵|てき}が{近|ちか}づくと、{番人|ばんにん}はそれをすばやく{落|お}とし、{門|もん}を{一瞬|いっしゅん}で{閉|と}じることができました。{下|した}の{端|はし}はとがっていることが{多|おお}く、{巻|ま}き{上|あ}げ{機|き}で{上|あ}げ{下|お}ろししました。"
+      "ja": "「fällgaller」は、{門|もん}のところにつり{下|さ}げられた{木|き}や{鉄|てつ}の{重|おも}い{格子|ごうし}です。{敵|てき}が{近|ちか}づくと、{兵士|へいし}はそれをすばやく{落|お}とし、{門|もん}をすぐに{閉|と}じることができました。{車輪|しゃりん}とくさりを{使|つか}って{上|あ}げ{下|お}ろししました。"
      },
      "tags": [
       "historia",
@@ -241,9 +325,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "fälla ner fällgallret",
+      "dra upp fällgallret"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vinsch",
@@ -269,11 +361,15 @@
       {
        "sv": "Med en vinsch drog de upp vindbryggan.",
        "ja": "ウインチを{使|つか}って、{彼|かれ}らははね{橋|ばし}を{引|ひ}き{上|あ}げました。"
+      },
+      {
+       "sv": "Båten drogs upp på land med en vinsch.",
+       "ja": "ボートはウインチで{陸|りく}に{引|ひ}き{上|あ}げられました。"
       }
      ],
      "explanation": {
       "sv": "En vinsch är ett hjul som man vrider runt, så att en kedja eller ett rep lindas upp. På så sätt kan man dra upp något mycket tungt utan att vara så stark. På en borg använde man en vinsch för att hissa upp vindbryggan. I dag finns vinschar på båtar och bilar.",
-      "ja": "「vinsch」は{回|まわ}す{車輪|しゃりん}で、くさりや{縄|なわ}を{巻|ま}き{取|と}ります。こうすると、それほど{力|ちから}がなくても、とても{重|おも}いものを{引|ひ}き{上|あ}げられます。{城|しろ}では、はね{橋|ばし}や{落|お}とし{格子|ごうし}を{上|あ}げるのにウインチを{使|つか}いました。{今|いま}では{船|ふね}や{車|くるま}にもついています。"
+      "ja": "「vinsch」は{回|まわ}す{車輪|しゃりん}で、くさりや{縄|なわ}を{巻|ま}き{取|と}ります。こうすると、それほど{力|ちから}がなくても、とても{重|おも}いものを{引|ひ}き{上|あ}げられます。{城|しろ}では、はね{橋|ばし}を{引|ひ}き{上|あ}げるのにウインチを{使|つか}いました。{今|いま}では{船|ふね}や{車|くるま}にもついています。"
      },
      "tags": [
       "historia",
@@ -282,9 +378,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dra upp med en vinsch",
+      "en elektrisk vinsch"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fälla-ner",
@@ -328,7 +432,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.barbakan",
@@ -354,6 +462,10 @@
       {
        "sv": "Framför porten fanns en stark barbakan.",
        "ja": "{門|もん}の{前|まえ}には{頑丈|がんじょう}な{馬出|うまだ}しがありました。"
+      },
+      {
+       "sv": "Barbakanen låg framför stadens största port.",
+       "ja": "{馬出|うまだ}しは{町|まち}でいちばん{大|おお}きな{門|もん}の{前|まえ}にありました。"
       }
      ],
      "register": "historical",
@@ -370,7 +482,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
