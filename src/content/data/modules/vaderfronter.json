@@ -1,11 +1,11 @@
 {
  "id": "m.vaderfronter",
- "contentVersion": 2,
+ "contentVersion": 3,
  "updatedAt": "2026-12-02",
  "titleSv": "Väderfronter",
  "titleJa": "{前線|ぜんせん}",
- "descriptionSv": "Väderfronter: temperatur, luftmassa, kalluft, varmluft, luftfuktighet, front, väderkarta, varmfront, byig, kallfront, tränga undan, temperaturfall, ocklusion, meteorolog och väderomslag.",
- "descriptionJa": "{前線|ぜんせん}：{温度|おんど}、{気団|きだん}、{寒気|かんき}、{暖気|だんき}、{湿度|しつど}、{前線|ぜんせん}、{天気図|てんきず}、{温暖前線|おんだんぜんせん}、{突風|とっぷう}の{吹|ふ}く、{寒冷前線|かんれいぜんせん}、{押|お}しのける、{気温|きおん}の{低下|ていか}、{閉塞前線|へいそくぜんせん}、{気象予報士|きしょうよほうし}、{天気|てんき}の{急変|きゅうへん}。",
+ "descriptionSv": "Lär dig läsa linjerna på en väderkarta och förklara vad som händer när en varmfront eller en kallfront passerar.",
+ "descriptionJa": "{天気図|てんきず}の{線|せん}を{読|よ}めるようになり、{温暖前線|おんだんぜんせん}や{寒冷前線|かんれいぜんせん}が{通|とお}るときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -161,8 +161,18 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Fronter: en front är gränsen mellan två luftmassor med olika temperatur och fuktighet; vid en varmfront glider varm luft långsamt upp över kall luft (molnföljd cirrus – cirrostratus – altostratus – nimbostratus, utbredd ihållande nederbörd); vid en kallfront tränger kall luft in under varm luft och lyfter den snabbt (bymoln, skurar, byig vind, temperaturfall, uppklarnande); en ocklusion bildas när kallfronten hinner ikapp varmfronten.",
-   "Vedertagna kartsymboler (WMO): varmfront röd linje med halvcirklar, kallfront blå linje med trekanter, ocklusion lila linje med både halvcirklar och trekanter."
+   {
+    "text": "En front är gränsen mellan två luftmassor med olika temperatur och fuktighet. Vid en varmfront glider varm luft långsamt upp över kall luft (fjädermoln, slöjmoln, skiktmoln och till sist regnmoln med utbredd, ihållande nederbörd); vid en kallfront tränger kall luft in under varm luft och lyfter den snabbt (bymoln, skurar, byig vind, temperaturfall och uppklarnande). En ocklusion bildas när kallfronten hinner ikapp varmfronten.",
+    "source": "SMHI Kunskapsbanken, ”Fronter”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kartsymboler: varmfront som röd linje med halvcirklar, kallfront som blå linje med trekanter och ocklusion som lila linje med både halvcirklar och trekanter.",
+    "source": "WMO; SMHI Kunskapsbanken, ”Väderkartans symboler”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +183,6 @@
    "Vilket väder tycker du bäst om: det före eller det efter en kallfront?",
    "Varför tror du att det är svårt att säga exakt hur vädret blir om en vecka?"
   ]
- }
+ },
+ "standard": 2
 }
