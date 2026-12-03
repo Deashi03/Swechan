@@ -449,3 +449,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - färgen på 1- och 2-kronan nämns inte i texten
 - **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
 - **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten
+
+- **B6 Resor & lokaltrafik (R01-A06), svenska:**
+  - nya betydelser att granska: *nära till* (skratt), *företräde* (förtur, skild från trafikbetydelsen), *slask* (diskho, vardagligt och regionalt), *bot* (bara i "råda bot på"), *grop* (i kinden), *bagageutrymme* (i bil, egen betydelse), *turbulens.2* och *svit.2–3* (C1)
+  - inte tillagda: *hela vägen* (bildligt), *skumpa* (champagne)
+  - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
+- **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
+- **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)
