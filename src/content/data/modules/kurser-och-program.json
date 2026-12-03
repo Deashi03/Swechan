@@ -1,11 +1,11 @@
 {
  "id": "m.kurser-och-program",
- "contentVersion": 2,
- "updatedAt": "2026-12-02",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Kurser och program",
  "titleJa": "{科目|かもく}と{課程|かてい}",
- "descriptionSv": "Kurser och program: termin, utbildningsprogram, fristående kurs, högskolepoäng, studietakt, på helfart, på halvfart, kurslitteratur, schema, upprop, registrera sig, obligatorisk, valfri, distanskurs, kursträff, sommarkurs och kursutvärdering.",
- "descriptionJa": "{科目|かもく}と{課程|かてい}：{学期|がっき}、{課程|かてい}、{単独|たんどく}の{科目|かもく}、{大学|だいがく}の{単位|たんい}、{履修|りしゅう}ペース、フルタイムで、ハーフタイムで、{指定図書|していとしょ}、スケジュール、{出欠確認|しゅっけつかくにん}、{登録|とうろく}する、{必須|ひっす}の、{自由|じゆう}に{選|えら}べる、{通信講座|つうしんこうざ}、スクーリング、{夏期講座|かきこうざ}、{授業評価|じゅぎょうひょうか}。",
+ "descriptionSv": "Du lär dig hur studier på ett svenskt universitet är upplagda: skillnaden mellan att gå ett program och att läsa fristående kurser, hur högskolepoäng och studietakt fungerar och vad man gör i början och slutet av en kurs.",
+ "descriptionJa": "スウェーデンの{大学|だいがく}での{学|まな}び{方|かた}のしくみを{学|まな}びます。{課程|かてい}に{入|はい}ることと{単科|たんか}コースを{取|と}ることの{違|ちが}い、{単位|たんい}と{学習|がくしゅう}のペースのしくみ、そして{科目|かもく}の{初|はじ}めと{終|お}わりに{何|なに}をするかがわかるようになります。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
@@ -162,7 +162,24 @@
    }
   ],
   "factSources": [
-   "Högskolepoäng: 60 hp motsvarar ett läsår på heltid, 1,5 hp per heltidsvecka (högskoleförordningen 6 kap. 2 §). Kursvärderingar: högskoleförordningen 1 kap. 14 §. Civilingenjörsexamen omfattar 300 hp, alltså fem år (högskoleförordningen bilaga 2)."
+   {
+    "text": "Ett läsår på heltid motsvarar 60 högskolepoäng, alltså 1,5 högskolepoäng per vecka.",
+    "source": "Högskoleförordningen (1993:100) 6 kap. 2 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Lärosätena ska ge studenterna möjlighet att lämna synpunkter på kurser genom kursvärderingar.",
+    "source": "Högskoleförordningen (1993:100) 1 kap. 14 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En civilingenjörsexamen omfattar 300 högskolepoäng, alltså fem år på heltid.",
+    "source": "Högskoleförordningen (1993:100) bilaga 2, examensordningen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +190,6 @@
    "Vad är bra och dåligt med en distanskurs?",
    "Vad skulle du skriva i en kursutvärdering?"
   ]
- }
+ },
+ "standard": 2
 }

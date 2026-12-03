@@ -3,7 +3,7 @@
  * böcker, betygsblad, examensmössor och tavlor, och forskningsord med artiklar, källor och citattecken.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, betyg och tecken; inga ord.
  */
-import { C, all, arrow, circle, g, line, path, rect, star, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
 import { HL, T, bubble } from './people';
 import { figure } from './figures';
 import { SOFT, bust, check, cross } from './manualPhilosophy';
@@ -16,8 +16,8 @@ const article = (x: number, y: number, w: number, h: number) => all(rect(x, y, w
 
 export const MANUAL_EDUCATION_MOTIFS: Record<string, Svg> = {
   'manu.friskola': all(school(34, 46, 1.1, C.red), school(90, 46, 1.1, C.green), rect(66, 4, 48, 82, 'none', 6, HL, 2.6), path('M90 26 L90 8 L104 13 L90 18', HL, C.ink, 1), ...[34, 90].map((x) => all(circle(x, 100, 7, C.gold, C.ink, 1.2), T(x, 103, 'kr', 6)))),
-  'manu.antagning': all(...range(4).map((i) => bust(16 + i * 18, 92, 0.45, [C.green, C.sky, C.yellow, C.lilac][i]!)), school(92, 52, 1.1), arrow(56, 72, 70, 62, C.ink, 2), ...range(2).map((i) => check(22 + i * 18, 64, C.green, 0.7)), ...range(2).map((i) => cross(58 + i * 18 - 0, 64, C.grey, 0.6)), rect(4, 52, 80, 58, 'none', 6, HL, 2.4)),
-  'manu.bedömning': all(article(10, 20, 50, 70), circle(80, 40, 18, C.white, HL, 3), T(80, 47, 'B', 20, HL), ...range(3).map((i) => star(68 + i * 12, 78, 5, i < 2 ? C.yellow : C.grey2)), bust(90, 104, 0.4, C.navy)),
+  'manu.antagning': all(...range(4).map((i) => bust(16 + i * 18, 92, 0.45, [C.green, C.sky, C.yellow, C.lilac][i]!)), school(92, 52, 1.1), waIn('manu-antagning', -8, 6, arrow(56, 72, 70, 62, C.ink, 2)), waGrow('manu-antagning-ok', ...range(2).map((i) => check(22 + i * 18, 64, C.green, 0.7))), ...range(2).map((i) => cross(58 + i * 18 - 0, 64, C.grey, 0.6)), rect(4, 52, 80, 58, 'none', 6, HL, 2.4)),
+  'manu.bedömning': all(article(10, 20, 50, 70), circle(80, 40, 18, C.white, HL, 3), T(80, 47, 'B', 20, HL), waGrow('manu-bedomning', ...range(3).map((i) => star(68 + i * 12, 78, 5, i < 2 ? C.yellow : C.grey2))), bust(90, 104, 0.4, C.navy)),
   'manu.specialpedagog': all(bust(36, 52, 1.1, C.purple, true), rect(14, 76, 44, 30, C.white, 3, C.ink, 1.4), ...range(4).map((i) => all(rect(18, 80 + i * 6, 4, 4, i < 2 ? HL : C.white, 1, C.ink, 0.6), line(`M26 ${82 + i * 6} L52 ${82 + i * 6}`, C.ink, 1))), bust(90, 70, 0.7, C.yellow), book(74, 92, 30, 14, C.sky), rect(62, 20, 50, 22, SOFT, 4, HL, 2.2), path('M70 30 L78 26 L86 34 L96 24 L104 30', 'none', HL, 2), line('M56 60 L76 68', HL, 1.6, '3 3')),
   'manu.särskilt-stöd': all(figure({ x: 70, h: 0.75, top: C.yellow }), path('M52 112 L52 70 C52 60 62 56 66 60', 'none', HL, 5), bust(28, 64, 0.9, C.purple, true), line('M38 70 L58 72', C.skin, 5), rect(84, 30, 30, 22, SOFT, 4, HL, 2), T(99, 46, '+', 18, HL)),
   'manu.ämnesplan': all(rect(18, 10, 64, 96, C.white, 3, C.ink, 1.8), circle(50, 26, 10, C.mint, C.ink, 1.2), path('M44 26 L56 26 M50 20 L50 32', C.ink, '1.2'), ...range(5).map((i) => all(T(26, 48 + i * 11, String(i + 1), 8, HL), line(`M32 ${45 + i * 11} L76 ${45 + i * 11}`, C.ink, 1.4))), school(98, 90, 0.6), rect(14, 6, 72, 104, 'none', 4, HL, 2.4)),
