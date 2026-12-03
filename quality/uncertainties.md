@@ -482,3 +482,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - till andra moduler: fel furigana i `s.koncentration.1.defJa` (`{長|なが}い{間考|あいだかんが}え`), onödigt kommatecken i exemplet till `s.mättad.1`, `s.kylare` saknar kylskåpsbetydelsen; namnen Mats och Klara finns inte i `quality/characters.json`
   - fakta kontrollerade ur minnet: CPK-färgerna och VSEPR, farosymbolernas exakta namn (Kemikalieinspektionen), päronestrar (propyl- och hexylacetat), papper antänds vid cirka 230 °C, läsk pH 2,5–3,5; "fluor finns i tandkräm" står kvar som vardaglig benämning (faktaraden säger fluorid)
   - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Biologi (R06-A05, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
+  - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
+  - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
+  - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
+  - japanskan i nya betydelser och förklaringar är AI-utkast
