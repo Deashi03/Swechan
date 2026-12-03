@@ -24,6 +24,10 @@
       {
        "sv": "Migration har alltid funnits i världen.",
        "ja": "{人|ひと}の{移住|いじゅう}は、{世界|せかい}にいつの{時代|じだい}にもありました。"
+      },
+      {
+       "sv": "Krig och fattigdom påverkar migrationen i världen.",
+       "ja": "{戦争|せんそう}や{貧困|ひんこん}は、{世界|せかい}の{人|ひと}の{移動|いどう}に{影響|えいきょう}を{与|あた}えます。"
       }
      ],
      "labelSv": "människor",
@@ -31,13 +35,18 @@
       "sv": "Migration är ett ord för när människor flyttar mellan länder och platser, både till och från ett land. Ordet används mycket i politik och nyheter. Man kan också tala om migration hos djur, till exempel fåglar som flyttar söderut på hösten.",
       "ja": "「migration」は、{国|くに}や{場所|ばしょ}の{間|あいだ}の{移住|いじゅう}すべてをまとめて{言|い}う{言葉|ことば}で、{入|はい}ってくる{場合|ばあい}も{出|で}ていく{場合|ばあい}も{含|ふく}みます。{政治|せいじ}やニュースでよく{使|つか}います。{秋|あき}に{南|みなみ}へ{渡|わた}る{鳥|とり}のように、{動物|どうぶつ}の{移動|いどう}にも{使|つか}います。"
      },
+     "collocations": [
+      "migration mellan länder",
+      "migration till Europa"
+     ],
      "tags": [
       "samhälle",
       "migration"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.migration.2",
@@ -63,9 +72,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.migration.3",
+     "ja": "（データの）{移行|いこう}、マイグレーション",
+     "defSv": "När man flyttar alla uppgifter från ett gammalt program till ett nytt, till exempel i ett företag.",
+     "defJa": "{会社|かいしゃ}などで、すべての{情報|じょうほう}を{古|ふる}いプログラムから{新|あたら}しいプログラムに{移|うつ}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Under migrationen till det nya programmet fungerade inte appen.",
+       "ja": "{新|あたら}しいプログラムへの{移行|いこう}{中|ちゅう}、アプリは{使|つか}えませんでした。"
+      }
+     ],
+     "labelSv": "data",
+     "tags": [
+      "IT"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.invandring",
@@ -93,6 +129,10 @@
        "ja": "{戦後|せんご}、スウェーデンへの{移民|いみん}が{増|ふ}えました。"
       }
      ],
+     "explanation": {
+      "sv": "Ordet ser flytten från det land som människor kommer till. Man säger till exempel invandring till Sverige.",
+      "ja": "{人|ひと}が{移|うつ}り{住|す}んでくる{国|くに}の{側|がわ}から{見|み}た{言葉|ことば}です。たとえば「スウェーデンへの{移民|いみん}」のように{使|つか}います。"
+     },
      "tags": [
       "samhälle",
       "migration"
@@ -101,7 +141,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utvandring",
@@ -129,6 +173,10 @@
        "ja": "1800{年代|ねんだい}には、スウェーデンから{外国|がいこく}へ{移住|いじゅう}する{人|ひと}が{多|おお}くいました。"
       }
      ],
+     "explanation": {
+      "sv": "Ordet ser flytten från det land som människor lämnar. Samma flytt är invandring för det nya landet.",
+      "ja": "{人|ひと}が{出|で}ていく{国|くに}の{側|がわ}から{見|み}た{言葉|ことば}です。{同|おな}じ{引|ひ}っ{越|こ}しは、{新|あたら}しい{国|くに}から{見|み}ると「invandring」です。"
+     },
      "tags": [
       "samhälle",
       "migration"
@@ -137,7 +185,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.invandrare",
@@ -173,7 +225,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utvandrare",
@@ -209,7 +265,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utrikes-född",
@@ -234,12 +294,20 @@
       {
        "sv": "Ungefär var femte person i Sverige är utrikes född.",
        "ja": "スウェーデンでは、およそ{五人|ごにん}に{一人|ひとり}が{外国生|がいこくう}まれです。"
+      },
+      {
+       "sv": "Bland de utrikes födda kommer många från Syrien, Irak och Finland.",
+       "ja": "{外国生|がいこくう}まれの{人|ひと}には、シリア、イラク、フィンランド{出身|しゅっしん}の{人|ひと}が{多|おお}くいます。"
       }
      ],
      "explanation": {
       "sv": "Utrikes född är ett ord från statistiken. Det betyder bara att man är född i ett annat land än Sverige, inte vilket medborgarskap man har. Motsatsen är inrikes född. Pluralformen är utrikes födda: De utrikes födda blir fler.",
       "ja": "「utrikes född」は{統計|とうけい}の{言葉|ことば}です。スウェーデン{以外|いがい}の{国|くに}で{生|う}まれたという{意味|いみ}だけで、どの{国籍|こくせき}を{持|も}っているかは{関係|かんけい}ありません。{反対|はんたい}は「inrikes född（{国内生|こくないう}まれの）」です。{複数形|ふくすうけい}は「utrikes födda」です。"
      },
+     "collocations": [
+      "utrikes födda",
+      "andelen utrikes födda"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -248,7 +316,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.arbetskraftsinvandring",
@@ -274,12 +346,20 @@
       {
        "sv": "Efter andra världskriget var arbetskraftsinvandringen stor.",
        "ja": "{第二次世界大戦|だいにじせかいたいせん}の{後|あと}、{労働移民|ろうどういみん}が{多|おお}くいました。"
+      },
+      {
+       "sv": "I dag behöver vården arbetskraftsinvandring, till exempel läkare från andra länder.",
+       "ja": "{今|いま}、{医療|いりょう}の{現場|げんば}には、{外国|がいこく}から{来|く}る{医者|いしゃ}などの{労働移民|ろうどういみん}が{必要|ひつよう}です。"
       }
      ],
      "explanation": {
       "sv": "Arbetskraft betyder människor som kan arbeta. Arbetskraftsinvandring betyder alltså att människor kommer till ett land för att det finns jobb där. Sverige hade stor arbetskraftsinvandring på 1950- och 1960-talen, när fabrikerna behövde fler arbetare.",
       "ja": "「arbetskraft」は「{働|はたら}く{人|ひと}、{労働力|ろうどうりょく}」という{意味|いみ}です。つまり「arbetskraftsinvandring」は、{仕事|しごと}があるのでその{国|くに}に{来|く}ることです。スウェーデンでは、{工場|こうじょう}がもっと{多|おお}くの{労働者|ろうどうしゃ}を{必要|ひつよう}とした1950〜60{年代|ねんだい}に、{労働移民|ろうどういみん}が{多|おお}くいました。"
      },
+     "collocations": [
+      "arbetskraftsinvandring från Finland",
+      "behov av arbetskraftsinvandring"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -288,7 +368,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.anhöriginvandring",
@@ -314,12 +398,20 @@
       {
        "sv": "Anhöriginvandringen ökade när familjerna kom efter.",
        "ja": "{家族|かぞく}が{後|あと}から{来|き}たので、{呼|よ}び{寄|よ}せによる{移民|いみん}が{増|ふ}えました。"
+      },
+      {
+       "sv": "Reglerna för anhöriginvandring har blivit strängare.",
+       "ja": "{家族|かぞく}の{呼|よ}び{寄|よ}せによる{移民|いみん}の{規則|きそく}は、{厳|きび}しくなりました。"
       }
      ],
      "explanation": {
       "sv": "Anhörig betyder nära släkting, till exempel make, maka, barn eller förälder. Vid anhöriginvandring kommer en person till Sverige för att en anhörig redan bor här. Ofta kommer en person först, och sedan kommer familjen efter.",
       "ja": "「anhörig」は、{夫|おっと}、{妻|つま}、{子|こ}ども、{親|おや}などの{近|ちか}い{家族|かぞく}のことです。「anhöriginvandring」では、{家族|かぞく}がすでにスウェーデンに{住|す}んでいるので、その{人|ひと}もスウェーデンに{来|き}ます。まず{一人|ひとり}が{来|き}て、あとから{家族|かぞく}が{来|く}ることがよくあります。"
      },
+     "collocations": [
+      "anhöriginvandring till Sverige",
+      "regler för anhöriginvandring"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -328,7 +420,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fly",
@@ -400,12 +496,21 @@
       {
        "sv": "Många har flytt från förföljelse i sitt hemland.",
        "ja": "{多|おお}くの{人|ひと}が{母国|ぼこく}での{迫害|はくがい}から{逃|に}げてきました。"
+      },
+      {
+       "sv": "Under förföljelsen fick många gömma sig i flera år.",
+       "ja": "{迫害|はくがい}の{間|あいだ}、{多|おお}くの{人|ひと}が{何年|なんねん}も{隠|かく}れなければなりませんでした。"
       }
      ],
      "explanation": {
       "sv": "Förföljelse betyder att en stat eller en grupp gör livet farligt för vissa människor, till exempel för att de har en viss religion, är politiskt aktiva eller tillhör en viss folkgrupp. Den som har flytt från förföljelse kan ha rätt till skydd i ett annat land.",
       "ja": "「förföljelse」は、{国|くに}やある{集団|しゅうだん}が、{特定|とくてい}の{人々|ひとびと}の{生活|せいかつ}を{危険|きけん}にすることです。{例|たと}えば、ある{宗教|しゅうきょう}を{信|しん}じている、{政治|せいじ}{活動|かつどう}をしている、ある{民族|みんぞく}に{属|ぞく}しているといった{理由|りゆう}です。{迫害|はくがい}から{逃|に}げてきた{人|ひと}は、ほかの{国|くに}で{保護|ほご}を{受|う}ける{権利|けんり}がある{場合|ばあい}があります。"
      },
+     "collocations": [
+      "fly från förföljelse",
+      "politisk förföljelse",
+      "utsättas för förföljelse"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -414,7 +519,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.asyl",
@@ -440,6 +549,10 @@
       {
        "sv": "Hon sökte asyl i Sverige.",
        "ja": "{彼女|かのじょ}はスウェーデンで{庇護|ひご}を{求|もと}めました。"
+      },
+      {
+       "sv": "Familjen fick asyl efter ett år av väntan.",
+       "ja": "{一年|いちねん}{待|ま}ったあと、その{家族|かぞく}は{庇護|ひご}を{認|みと}められました。"
       }
      ],
      "collocations": [
@@ -458,7 +571,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.asylsökande",
@@ -484,12 +601,20 @@
       {
        "sv": "De asylsökande bor på ett boende medan de väntar.",
        "ja": "{難民申請者|なんみんしんせいしゃ}たちは、{待|ま}っている{間|あいだ}、{施設|しせつ}に{住|す}んでいます。"
+      },
+      {
+       "sv": "Många asylsökande väntar länge på ett beslut.",
+       "ja": "{多|おお}くの{難民申請者|なんみんしんせいしゃ}が、{決定|けってい}を{長|なが}く{待|ま}っています。"
       }
      ],
      "explanation": {
       "sv": "En asylsökande har sökt asyl och väntar på beslut. Under tiden får personen stanna i landet. Om hen får asyl är hen inte längre asylsökande, utan har uppehållstillstånd. Ordet har samma form i singular och plural: en asylsökande, många asylsökande.",
       "ja": "「asylsökande」は、{庇護|ひご}を{申請|しんせい}して{決定|けってい}を{待|ま}っている{人|ひと}です。その{間|あいだ}は{国|くに}にいることができます。{庇護|ひご}が{認|みと}められると、もう「asylsökande」ではなく、{在留許可|ざいりゅうきょか}を{持|も}つ{人|ひと}になります。{単数|たんすう}も{複数|ふくすう}も{同|おな}じ{形|かたち}です：「en asylsökande」「många asylsökande」。"
      },
+     "collocations": [
+      "asylsökande barn",
+      "ensamkommande asylsökande"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -498,7 +623,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.återvandra",
@@ -525,6 +654,10 @@
       {
        "sv": "Efter tjugo år i Sverige återvandrade han till Chile.",
        "ja": "スウェーデンで{二十年|にじゅうねん}{暮|く}らしたあと、{彼|かれ}はチリに{帰国|きこく}しました。"
+      },
+      {
+       "sv": "En del av utvandrarna i Amerika återvandrade senare till Sverige.",
+       "ja": "アメリカに{渡|わた}った{移住者|いじゅうしゃ}の{一部|いちぶ}は、のちにスウェーデンに{戻|もど}りました。"
       }
      ],
      "explanation": {
@@ -535,6 +668,10 @@
       "subject": "Han",
       "complement": "till sitt hemland"
      },
+     "collocations": [
+      "återvandra till sitt hemland",
+      "återvandra frivilligt"
+     ],
      "tags": [
       "samhälle",
       "migration"
@@ -543,7 +680,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
