@@ -5,7 +5,7 @@
  * (verb och substantiv, rätt och fel). Orange visar det ordet betyder, grått det som ordet inte är.
  * Bara siffror, tecken och symboler; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart, cloud, globe, thought, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -42,7 +42,7 @@ export const MANUAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   'manf.utsaga': all(bust(30, 70, 1.2, C.green), bubble(80, 34, 64, all(T(72, 40, '”', 22, HL), T(82, 40, 'A = B', 13), T(110, 40, '”', 22, HL)), true)),
   'manf.motargument': all(bust(18, 78, 1, C.green), bust(102, 78, 1, C.sky, true), rect(30, 18, 34, 22, C.white, 4, C.ink, 1.4), T(47, 35, '+', 18, C.green), rect(58, 46, 34, 22, SOFT, 4, HL, 2.4), T(75, 63, '−', 20, HL),
     arrow(36, 44, 54, 54, C.green, 2.4), waIn('b5-motargument-1', 12, -6, arrow(66, 40, 52, 28, HL, 3))),
-  'manf.tänka-sig': all(bust(26, 82, 1.2, C.sky, true), thought(76, 36, 72, all(path('M60 38 C66 30 80 30 86 38 C80 46 66 46 60 38 Z', C.sky, C.ink, 1.4), path('M86 38 L94 32 L94 44 Z', C.sky, C.ink, 1.4), circle(66, 36, 1.4, C.ink, null), path('M70 34 C66 22 82 22 78 34 Z', C.white, C.ink, 1.2))), circle(76, 36, 0, 'none'), rect(40, 20, 0, 0, 'none'), ellipse(76, 36, 36, 12, 'none', HL, 2.4)),
+  'manf.tänka-sig': all(bust(26, 82, 1.2, C.sky, true), thought(76, 36, 72, waBob('manf-tanka-sig-bild', 3, all(path('M60 38 C66 30 80 30 86 38 C80 46 66 46 60 38 Z', C.sky, C.ink, 1.4), path('M86 38 L94 32 L94 44 Z', C.sky, C.ink, 1.4), circle(66, 36, 1.4, C.ink, null), path('M70 34 C66 22 82 22 78 34 Z', C.white, C.ink, 1.2)))), circle(76, 36, 0, 'none'), rect(40, 20, 0, 0, 'none'), waPulse('manf-tanka-sig-ring', ellipse(76, 36, 36, 12, 'none', HL, 2.4))),
   'manf.otänkbar': all(ellipse(68, 42, 46, 30, C.white, C.ink, 1.8), circle(40, 80, 4, C.white, C.ink, 1.2), circle(34, 88, 2.6, C.white, C.ink, 1), rect(34, 30, 22, 22, 'none', 2, C.ink, 2.6), T(68, 48, '=', 18), circle(92, 41, 11, 'none', C.ink, 2.6), cross(68, 42, HL, 3.4), bust(24, 96, 0.8, C.green)),
   'manf.filosofisk': all(rect(20, 86, 80, 12, C.navy, 2, C.ink, 1.4), rect(26, 74, 70, 12, C.red, 2, C.ink, 1.4), rect(22, 98, 76, 12, C.green, 2, C.ink, 1.4), path('M48 74 C40 50 44 30 60 30 C76 30 80 50 72 74 Z', C.tan, C.ink, 1.8), circle(53, 44, 6, C.white, C.ink, 1.4), circle(67, 44, 6, C.white, C.ink, 1.4), circle(53, 44, 2.4, C.ink, null), circle(67, 44, 2.4, C.ink, null), path('M58 50 L60 54 L62 50 Z', C.orange, null), path('M48 32 L46 24 L54 30 M72 32 L74 24 L66 30', C.tan, C.ink, 1.4), thought(96, 22, 30, T(96, 29, '?', 16, HL))),
   'manf.samtalsledare': all(ellipse(60, 84, 46, 14, C.tan, C.ink, 1.6), ...[[22, 60], [46, 54], [74, 54], [98, 60]].map(([x, y]) => bust(x!, y!, 0.6, C.grey2)), bust(60, 28, 0.9, HL, true), line('M74 30 L86 18', C.ink, 3), circle(87, 17, 3, C.dark, null), ...[[22, 60], [98, 60]].map(([x, y]) => line(`M60 44 L${x} ${y! - 12}`, HL, 1.6, '3 3'))),

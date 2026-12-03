@@ -24,6 +24,10 @@
       {
        "sv": "Den första premissen är att alla människor kommer att dö.",
        "ja": "{最初|さいしょ}の{前提|ぜんてい}は「すべての{人間|にんげん}は{死|し}ぬ」ということです。"
+      },
+      {
+       "sv": "Om en premiss är falsk, kan slutsatsen också bli fel.",
+       "ja": "{前提|ぜんてい}が{一|ひと}つでも{間違|まちが}っていれば、{結論|けつろん}も{間違|まちが}うことがあります。"
       }
      ],
      "explanation": {
@@ -37,9 +41,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en falsk premiss",
+      "utgå från en premiss"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.slutledning",
@@ -65,6 +77,10 @@
       {
        "sv": "Det var en logisk slutledning.",
        "ja": "それは{論理的|ろんりてき}な{推論|すいろん}でした。"
+      },
+      {
+       "sv": "Hans slutledning var felaktig, fast premisserna var sanna.",
+       "ja": "{前提|ぜんてい}は{正|ただ}しかったのに、{彼|かれ}の{推論|すいろん}は{誤|あやま}っていました。"
       }
      ],
      "explanation": {
@@ -78,9 +94,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en logisk slutledning",
+      "en felaktig slutledning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.deduktion",
@@ -99,18 +123,22 @@
     {
      "id": "s.deduktion.1",
      "ja": "{演繹|えんえき}",
-     "defSv": "En slutledning från något som gäller alla till ett enskilt fall, där slutsatsen måste vara sann om premisserna är sanna.",
-     "defJa": "{一般的|いっぱんてき}なことから{個々|ここ}の{場合|ばあい}を{導|みちび}く{推論|すいろん}で、{前提|ぜんてい}が{正|ただ}しければ{結論|けつろん}も{必|かなら}ず{正|ただ}しいもの。",
+     "defSv": "En slutledning där slutsatsen måste vara sann om premisserna är sanna, till exempel från något som gäller alla till ett enskilt fall.",
+     "defJa": "{前提|ぜんてい}が{正|ただ}しければ{結論|けつろん}も{必|かなら}ず{正|ただ}しくなる{推論|すいろん}。たとえば、{一般的|いっぱんてき}なことから{個々|ここ}の{場合|ばあい}を{導|みちび}くもの。",
      "concept": false,
      "examples": [
       {
        "sv": "Matematik bygger på deduktion.",
        "ja": "{数学|すうがく}は{演繹|えんえき}にもとづいています。"
+      },
+      {
+       "sv": "Genom deduktion kom polisen fram till vem som var skyldig.",
+       "ja": "{警察|けいさつ}は{演繹|えんえき}によって{犯人|はんにん}を{突|つ}き{止|と}めました。"
       }
      ],
      "explanation": {
-      "sv": "Vid deduktion går man från det allmänna till det särskilda: Alla fåglar har vingar. En höna är en fågel. Alltså har hönan vingar. Om premisserna är sanna kan slutsatsen inte vara falsk.",
-      "ja": "{演繹|えんえき}では、{一般的|いっぱんてき}なことから{個別|こべつ}のことへ{進|すす}みます：「すべての{鳥|とり}には{翼|つばさ}がある。ニワトリは{鳥|とり}である。したがってニワトリには{翼|つばさ}がある。」{前提|ぜんてい}が{正|ただ}しければ、{結論|けつろん}が{間違|まちが}っていることはありえません。"
+      "sv": "Vid deduktion går man ofta från det allmänna till det särskilda: Alla fåglar har vingar. En höna är en fågel. Alltså har hönan vingar. Om premisserna är sanna kan slutsatsen inte vara falsk.",
+      "ja": "{演繹|えんえき}では、よく{一般的|いっぱんてき}なことから{個別|こべつ}のことへ{進|すす}みます：「すべての{鳥|とり}には{翼|つばさ}がある。ニワトリは{鳥|とり}である。したがってニワトリには{翼|つばさ}がある。」{前提|ぜんてい}が{正|ただ}しければ、{結論|けつろん}が{間違|まちが}っていることはありえません。"
      },
      "tags": [
       "filosofi",
@@ -119,9 +147,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "genom deduktion",
+      "logisk deduktion"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.induktion",
@@ -147,6 +183,10 @@
       {
        "sv": "Forskare använder ofta induktion.",
        "ja": "{研究者|けんきゅうしゃ}はよく{帰納|きのう}を{使|つか}います。"
+      },
+      {
+       "sv": "Han hade bara sett vita katter och drog genom induktion slutsatsen att alla katter är vita.",
+       "ja": "{白|しろ}い{猫|ねこ}しか{見|み}たことがなかった{彼|かれ}は、{帰納|きのう}によって、すべての{猫|ねこ}は{白|しろ}いという{結論|けつろん}を{出|だ}しました。"
       }
      ],
      "labelSv": "slutledning",
@@ -161,7 +201,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "genom induktion",
+      "induktion och deduktion"
+     ]
     },
     {
      "id": "s.induktion.2",
@@ -189,7 +233,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.induktion.1"
+   }
   },
   {
    "id": "e.argumentationsfel",
@@ -215,6 +264,10 @@
       {
        "sv": "Att angripa personen i stället för argumentet är ett vanligt argumentationsfel.",
        "ja": "{論拠|ろんきょ}ではなく{人|ひと}を{攻撃|こうげき}するのは、よくある{論証|ろんしょう}の{誤|あやま}りです。"
+      },
+      {
+       "sv": "Läraren visade hur man känner igen vanliga argumentationsfel.",
+       "ja": "{先生|せんせい}は、よくある{論証|ろんしょう}の{誤|あやま}りの{見分|みわ}け{方|かた}を{教|おし}えました。"
       }
      ],
      "explanation": {
@@ -228,9 +281,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra ett argumentationsfel",
+      "ett vanligt argumentationsfel"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.halmgubbe",
@@ -256,6 +317,10 @@
       {
        "sv": "Du bygger en halmgubbe – det har jag aldrig sagt!",
        "ja": "それはわら{人形論法|にんぎょうろんぽう}だよ。そんなことは{一度|いちど}も{言|い}っていない！"
+      },
+      {
+       "sv": "Politikern angrep en halmgubbe i stället för motståndarens verkliga förslag.",
+       "ja": "その{政治家|せいじか}は、{相手|あいて}の{実際|じっさい}の{提案|ていあん}ではなく、わら{人形|にんぎょう}を{攻撃|こうげき}しました。"
       }
      ],
      "explanation": {
@@ -269,9 +334,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bygga en halmgubbe",
+      "angripa en halmgubbe"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.cirkelresonemang",
@@ -297,6 +370,10 @@
       {
        "sv": "”Boken är sann eftersom boken säger att den är sann” är ett cirkelresonemang.",
        "ja": "「この{本|ほん}は{正|ただ}しい。なぜなら、{本|ほん}が{自分|じぶん}は{正|ただ}しいと{言|い}っているからだ」は{循環論法|じゅんかんろんぽう}です。"
+      },
+      {
+       "sv": "Hans förklaring var ett cirkelresonemang och gav inga nya skäl.",
+       "ja": "{彼|かれ}の{説明|せつめい}は{循環論法|じゅんかんろんぽう}で、{新|あたら}しい{理由|りゆう}は{何|なに}もありませんでした。"
       }
      ],
      "explanation": {
@@ -310,9 +387,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett rent cirkelresonemang",
+      "hamna i ett cirkelresonemang"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
