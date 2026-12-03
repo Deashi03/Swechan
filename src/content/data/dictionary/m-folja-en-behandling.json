@@ -26,6 +26,10 @@
       {
        "sv": "Läkaren ordinerade vila och mycket vatten.",
        "ja": "{医者|いしゃ}は{安静|あんせい}とたくさんの{水分|すいぶん}を{指示|しじ}しました。"
+      },
+      {
+       "sv": "Hon blev ordinerad tre veckors vila.",
+       "ja": "{彼女|かのじょ}は3{週間|しゅうかん}の{休養|きゅうよう}を{指示|しじ}されました。"
       }
      ],
      "register": "formal",
@@ -44,9 +48,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ordinera medicin",
+      "ordinera vila"
+     ],
+     "usageNote": {
+      "sv": "Ordinera kan gälla all slags behandling, till exempel vila eller träning. Skriva ut och förskriva gäller bara läkemedel. Ordinationen är det som läkaren har bestämt.",
+      "ja": "ordinera は、{休養|きゅうよう}や{運動|うんどう}など、どんな{治療|ちりょう}にも{使|つか}えます。skriva ut と förskriva は{薬|くすり}だけに{使|つか}います。ordination は{医師|いし}が{決|き}めた{内容|ないよう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordination",
@@ -72,6 +88,10 @@
       {
        "sv": "Följ läkarens ordination.",
        "ja": "{医者|いしゃ}の{指示|しじ}に{従|したが}ってください。"
+      },
+      {
+       "sv": "Ta medicinen enligt ordination.",
+       "ja": "{指示|しじ}どおりに{薬|くすり}を{飲|の}んでください。"
       }
      ],
      "register": "formal",
@@ -86,9 +106,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "följa ordinationen",
+      "enligt ordination"
+     ],
+     "usageNote": {
+      "sv": "Ordinationen är beslutet. Att ordinera är att bestämma den, och att skriva ut eller förskriva är att ge ett recept på ett läkemedel.",
+      "ja": "ordination は{決|き}められた{内容|ないよう}です。ordinera はそれを{決|き}めること、skriva ut と förskriva は{薬|くすり}の{処方箋|しょほうせん}を{出|だ}すことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-sig-till",
@@ -127,9 +159,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "göra som man ska",
+     "order": 1
+    },
+    {
+     "id": "s.hålla-sig-till.2",
+     "ja": "（{話題|わだい}などから）{外|はず}れない",
+     "defSv": "Inte prata om något annat än det man ska, eller inte gå från en plats.",
+     "defJa": "{話|はな}すべきこと{以外|いがい}のことを{話|はな}さない、または{決|き}まった{場所|ばしょ}から{離|はな}れない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Håll dig till ämnet!",
+       "ja": "{本題|ほんだい}から{外|はず}れないで！"
+      }
+     ],
+     "labelSv": "ämne",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.behandlingstid",
@@ -166,7 +223,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.behandlingsmål",
@@ -192,6 +253,10 @@
       {
        "sv": "Behandlingsmålet är att blodtrycket ska sjunka.",
        "ja": "{治療目標|ちりょうもくひょう}は{血圧|けつあつ}を{下|さ}げることです。"
+      },
+      {
+       "sv": "Har vi nått behandlingsmålet?",
+       "ja": "{治療目標|ちりょうもくひょう}に{達|たっ}しましたか。"
       }
      ],
      "explanation": {
@@ -205,9 +270,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "nå behandlingsmålet",
+      "sätta upp ett behandlingsmål"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medicinera",
@@ -234,6 +307,10 @@
       {
        "sv": "Hon medicinerar mot högt blodtryck.",
        "ja": "{彼女|かのじょ}は{高血圧|こうけつあつ}の{薬|くすり}を{飲|の}んでいます。"
+      },
+      {
+       "sv": "Han har medicinerat mot astma sedan han var liten.",
+       "ja": "{彼|かれ}は{小|ちい}さいころから{喘息|ぜんそく}の{薬|くすり}を{飲|の}んでいます。"
       }
      ],
      "explanation": {
@@ -250,9 +327,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "medicinera mot högt blodtryck",
+      "medicinera en patient"
+     ],
+     "usageNote": {
+      "sv": "Medicinera är att ta eller ge medicin. Följsamhet handlar om hur väl man följer behandlingen, till exempel om man tar medicinen varje dag.",
+      "ja": "medicinera は{薬|くすり}を{飲|の}む、または{与|あた}えることです。följsamhet は、{毎日|まいにち}{薬|くすり}を{飲|の}むなど、どれだけきちんと{治療|ちりょう}を{守|まも}るかを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.börja-verka",
@@ -293,7 +382,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.effektiv",
@@ -327,9 +420,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Effektiv betyder att något fungerar bra och ger det resultat man vill ha. En effektiv medicin hjälper mot sjukdomen, och en effektiv person får mycket gjort på kort tid.",
+      "ja": "effektiv は、うまく{働|はたら}いて{望|のぞ}む{結果|けっか}が{出|で}ることです。effektiv な{薬|くすり}は{病気|びょうき}によく{効|き}き、effektiv な{人|ひと}は{短|みじか}い{時間|じかん}でたくさんのことをこなします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tålamod",
@@ -366,7 +467,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fullfölja",
@@ -393,6 +498,10 @@
       {
        "sv": "Det är viktigt att fullfölja behandlingen.",
        "ja": "{治療|ちりょう}を{最後|さいご}まで{続|つづ}けることが{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Han fullföljde inte kuren och blev sjuk igen.",
+       "ja": "{彼|かれ}は{薬|くすり}を{最後|さいご}まで{飲|の}まなかったので、また{病気|びょうき}になりました。"
       }
      ],
      "explanation": {
@@ -410,9 +519,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "fullfölja behandlingen",
+      "fullfölja kuren"
+     ],
+     "usageNote": {
+      "sv": "Att fullfölja är att göra klart hela behandlingen. Att hålla sig till är att göra precis som man ska, till exempel ta rätt dos. Följsamhet är ordet för hur väl man gör det.",
+      "ja": "fullfölja は{治療|ちりょう}を{最後|さいご}までやり{遂|と}げることです。hålla sig till は、{正|ただ}しい{量|りょう}を{飲|の}むなど、{決|き}められたとおりにすることです。följsamhet は、それをどれだけきちんとしているかを{表|あらわ}す{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.följsamhet",
@@ -438,6 +559,10 @@
       {
        "sv": "En dosett kan förbättra följsamheten.",
        "ja": "ピルケースを{使|つか}うと、{薬|くすり}をきちんと{飲|の}めるようになります。"
+      },
+      {
+       "sv": "Påminnelser i mobilen kan ge bättre följsamhet.",
+       "ja": "{携帯|けいたい}のリマインダーで、{治療|ちりょう}をきちんと{守|まも}りやすくなります。"
       }
      ],
      "explanation": {
@@ -451,9 +576,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "god följsamhet",
+      "förbättra följsamheten"
+     ],
+     "usageNote": {
+      "sv": "Följsamhet är ett mått på hur väl patienten följer behandlingen. Att fullfölja, att hålla sig till dosen och att medicinera varje dag är exempel på god följsamhet.",
+      "ja": "följsamhet は、{患者|かんじゃ}がどれだけきちんと{治療|ちりょう}を{守|まも}っているかを{表|あらわ}します。{最後|さいご}までやり{遂|と}げる（fullfölja）、{量|りょう}を{守|まも}る（hålla sig till）、{毎日|まいにち}{薬|くすり}を{飲|の}む（medicinera）のは、よい följsamhet の{例|れい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trappa-upp",
@@ -481,6 +618,10 @@
       {
        "sv": "Läkaren trappar upp dosen under två veckor.",
        "ja": "{医者|いしゃ}は2{週間|しゅうかん}かけて{量|りょう}を{少|すこ}しずつ{増|ふ}やします。"
+      },
+      {
+       "sv": "Dosen trappas upp under några veckor.",
+       "ja": "{量|りょう}は{数週間|すうしゅうかん}かけて{少|すこ}しずつ{増|ふ}やします。"
       }
      ],
      "labelSv": "mer och mer av något",
@@ -502,7 +643,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "trappa upp dosen",
+      "trappa upp långsamt"
+     ]
     },
     {
      "id": "s.trappa-upp.2",
@@ -571,6 +716,10 @@
       {
        "sv": "Du måste trappa ner medicinen långsamt.",
        "ja": "{薬|くすり}はゆっくり{減|へ}らしていかなければなりません。"
+      },
+      {
+       "sv": "Kortisonet trappades ner under två veckor.",
+       "ja": "ステロイドは2{週間|しゅうかん}かけて{少|すこ}しずつ{減|へ}らされました。"
       }
      ],
      "explanation": {
@@ -591,9 +740,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "minska dosen",
+     "order": 1,
+     "collocations": [
+      "trappa ner dosen",
+      "trappa ner långsamt"
+     ]
+    },
+    {
+     "id": "s.trappa-ner.2",
+     "ja": "（{対立|たいりつ}を）{沈静化|ちんせいか}させる",
+     "defSv": "Göra en konflikt mindre allvarlig, steg för steg.",
+     "defJa": "{対立|たいりつ}を{少|すこ}しずつ{落|お}ち{着|つ}かせる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Båda sidor försöker nu trappa ner konflikten.",
+       "ja": "{両者|りょうしゃ}は{今|いま}、{対立|たいりつ}を{和|やわ}らげようとしています。"
+      }
+     ],
+     "labelSv": "konflikt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återfall",
@@ -619,6 +797,10 @@
       {
        "sv": "Om man slutar för tidigt kan man få ett återfall.",
        "ja": "{早|はや}くやめすぎると、ぶり{返|かえ}すことがあります。"
+      },
+      {
+       "sv": "Risken för återfall är störst det första året.",
+       "ja": "{再発|さいはつ}のリスクは{最初|さいしょ}の1{年|ねん}がいちばん{高|たか}いです。"
       }
      ],
      "labelSv": "sjukdom",
@@ -633,7 +815,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få ett återfall",
+      "risk för återfall"
+     ]
     },
     {
      "id": "s.återfall.2",
@@ -698,6 +884,10 @@
       {
        "sv": "Mormor fick en läkemedelsgenomgång på vårdcentralen.",
        "ja": "{祖母|そぼ}は{診療所|しんりょうじょ}で{服薬|ふくやく}の{見直|みなお}しを{受|う}けました。"
+      },
+      {
+       "sv": "Efter läkemedelsgenomgången behövde han färre mediciner.",
+       "ja": "{服薬|ふくやく}の{見直|みなお}しの{後|あと}、{彼|かれ}が{飲|の}む{薬|くすり}は{少|すく}なくなりました。"
       }
      ],
      "explanation": {
@@ -711,9 +901,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra en läkemedelsgenomgång",
+      "få en läkemedelsgenomgång"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

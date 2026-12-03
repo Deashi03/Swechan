@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ställa-diagnos",
@@ -76,7 +80,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.diagnostisera",
@@ -104,6 +112,10 @@
       {
        "sv": "Han diagnostiserades med astma som barn.",
        "ja": "{彼|かれ}は{子|こ}どものころに{喘息|ぜんそく}と{診断|しんだん}されました。"
+      },
+      {
+       "sv": "Sjukdomen är svår att diagnostisera.",
+       "ja": "その{病気|びょうき}は{診断|しんだん}が{難|むずか}しいです。"
       }
      ],
      "register": "formal",
@@ -122,9 +134,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "usageNote": {
+      "sv": "Diagnostisera betyder samma sak som ställa diagnos, men är mer formellt. Att fastställa en diagnos betyder att man är säker på den. Ett tecken på en sjukdom är något som läkaren ser innan man diagnostiserar.",
+      "ja": "diagnostisera は ställa diagnos と{同|おな}じ{意味|いみ}ですが、より{硬|かた}い{言葉|ことば}です。fastställa は{診断|しんだん}を{確定|かくてい}すること、tecken på は{診断|しんだん}の{前|まえ}に{医師|いし}が{見|み}つけるしるしです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tecken-på",
@@ -154,9 +174,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett tecken på något visar att det finns eller håller på att hända, fast man inte ser själva saken. Feber kan till exempel vara ett tecken på en infektion.",
+      "ja": "tecken på は、{何|なに}かが{見|み}えなくても、それがあることや{起|お}こりつつあることを{示|しめ}すものです。たとえば{熱|ねつ}は{感染|かんせん}のしるしのことがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.misstänka",
@@ -195,9 +223,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "tro",
+     "order": 1
+    },
+    {
+     "id": "s.misstänka.2",
+     "ja": "（{犯罪|はんざい}の）{疑|うたが}いをかける",
+     "defSv": "Tro att en viss person har gjort något som är mot lagen.",
+     "defJa": "ある{人|ひと}が{法律|ほうりつ}に{反|はん}することをしたと{考|かんが}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Polisen misstänker att mannen tog pengarna.",
+       "ja": "{警察|けいさつ}は、その{男|おとこ}がお{金|かね}を{盗|ぬす}んだと{疑|うたが}っています。"
+      }
+     ],
+     "labelSv": "mot en person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.misstanke",
@@ -291,6 +344,10 @@
       {
        "sv": "Läkaren vill utesluta en allvarlig sjukdom.",
        "ja": "{医者|いしゃ}は{重|おも}い{病気|びょうき}の{可能性|かのうせい}を{除外|じょがい}したいと{考|かんが}えています。"
+      },
+      {
+       "sv": "Allvarliga sjukdomar har uteslutits.",
+       "ja": "{重|おも}い{病気|びょうき}は{除外|じょがい}されました。"
       }
      ],
      "labelSv": "orsak",
@@ -308,6 +365,15 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "utesluta en sjukdom",
+      "kan inte uteslutas",
+      "utesluta att"
+     ],
+     "usageNote": {
+      "sv": "Under en utredning försöker läkaren utesluta sjukdomar, en i taget. Att bedöma är att tänka igenom och bestämma hur något är, men att utesluta är att visa att något inte är orsaken.",
+      "ja": "utredning（{詳|くわ}しい{検査|けんさ}）の{間|あいだ}、{医師|いし}は{病気|びょうき}を{一|ひと}つずつ{除外|じょがい}していきます。bedöma は{考|かんが}えて{判断|はんだん}することで、utesluta は{何|なに}かが{原因|げんいん}ではないと{示|しめ}すことです。"
      }
     },
     {
@@ -335,7 +401,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bedöma",
@@ -376,7 +446,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fastställa",
@@ -403,6 +477,10 @@
       {
        "sv": "Provet fastställde diagnosen.",
        "ja": "{検査|けんさ}で{診断|しんだん}が{確定|かくてい}しました。"
+      },
+      {
+       "sv": "Diagnosen fastställdes efter flera prover.",
+       "ja": "いくつかの{検査|けんさ}の{後|あと}、{診断|しんだん}が{確定|かくてい}しました。"
       }
      ],
      "register": "formal",
@@ -421,9 +499,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "usageNote": {
+      "sv": "Att ställa diagnos eller diagnostisera är att bestämma vilken sjukdom det är. Fastställa används när man är säker, till exempel när provet visar att diagnosen stämmer.",
+      "ja": "ställa diagnos と diagnostisera は、どの{病気|びょうき}かを{決|き}めることです。fastställa は、{検査|けんさ}で{診断|しんだん}が{正|ただ}しいとわかったときなど、{確|たし}かなときに{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utredning",
@@ -449,6 +535,10 @@
       {
        "sv": "Hon är under utredning för sin yrsel.",
        "ja": "{彼女|かのじょ}はめまいについて{詳|くわ}しく{検査|けんさ}を{受|う}けているところです。"
+      },
+      {
+       "sv": "Läkaren skickade honom på en utredning.",
+       "ja": "{医師|いし}は{彼|かれ}を{詳|くわ}しい{検査|けんさ}に{回|まわ}しました。"
       }
      ],
      "labelSv": "vård",
@@ -463,6 +553,14 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "göra en utredning",
+      "vara under utredning"
+     ],
+     "usageNote": {
+      "sv": "En utredning består av flera undersökningar. Där ska läkaren bedöma symtomen, utesluta sjukdomar och leta efter den bakomliggande orsaken.",
+      "ja": "utredning はいくつかの{検査|けんさ}からなります。その{中|なか}で{医師|いし}は{症状|しょうじょう}を{判断|はんだん}し（bedöma）、{病気|びょうき}を{除外|じょがい}し（utesluta）、{根本的|こんぽんてき}な（bakomliggande）{原因|げんいん}を{探|さが}します。"
      }
     },
     {
@@ -563,6 +661,10 @@
       {
        "sv": "Läkaren letar efter den bakomliggande orsaken.",
        "ja": "{医者|いしゃ}は{根本的|こんぽんてき}な{原因|げんいん}を{探|さが}しています。"
+      },
+      {
+       "sv": "Huvudvärken hade en bakomliggande orsak.",
+       "ja": "その{頭痛|ずつう}には{根本的|こんぽんてき}な{原因|げんいん}がありました。"
       }
      ],
      "explanation": {
@@ -576,9 +678,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "den bakomliggande orsaken",
+      "ett bakomliggande problem"
+     ],
+     "usageNote": {
+      "sv": "Bakomliggande beskriver orsaken bakom något. En utredning är arbetet som görs för att hitta den.",
+      "ja": "bakomliggande は{何|なに}かの{背後|はいご}にある{原因|げんいん}を{表|あらわ}します。utredning は、それを{見|み}つけるための{検査|けんさ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.syndrom",
@@ -604,6 +718,10 @@
       {
        "sv": "Han har ett syndrom som påverkar hjärtat.",
        "ja": "{彼|かれ}は{心臓|しんぞう}に{影響|えいきょう}する{症候群|しょうこうぐん}があります。"
+      },
+      {
+       "sv": "Det finns många olika syndrom.",
+       "ja": "いろいろな{症候群|しょうこうぐん}があります。"
       }
      ],
      "explanation": {
@@ -617,9 +735,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett medfött syndrom",
+      "Downs syndrom"
+     ],
+     "usageNote": {
+      "sv": "Ett syndrom är en grupp symtom som hör ihop och har ett eget namn. Sjukdomsbild är hur en viss sjukdom brukar se ut hos patienter.",
+      "ja": "syndrom は、まとまって{現|あらわ}れる{症状|しょうじょう}のグループで、{名前|なまえ}がついています。sjukdomsbild は、ある{病気|びょうき}が{患者|かんじゃ}にどう{現|あらわ}れるかという{全体像|ぜんたいぞう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukdomsbild",
@@ -645,6 +775,10 @@
       {
        "sv": "Hennes sjukdomsbild passar med influensa.",
        "ja": "{彼女|かのじょ}の{症状|しょうじょう}の{全体像|ぜんたいぞう}はインフルエンザと{一致|いっち}します。"
+      },
+      {
+       "sv": "Barn har ofta en annan sjukdomsbild än vuxna.",
+       "ja": "{子|こ}どもは、{大人|おとな}とは{違|ちが}う{症状|しょうじょう}の{出|で}{方|かた}をすることがよくあります。"
       }
      ],
      "explanation": {
@@ -658,9 +792,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en typisk sjukdomsbild",
+      "sjukdomsbilden passar med"
+     ],
+     "usageNote": {
+      "sv": "Sjukdomsbild handlar om hur en sjukdom visar sig. Ett syndrom är en grupp symtom som har fått ett eget namn.",
+      "ja": "sjukdomsbild は{病気|びょうき}の{現|あらわ}れ{方|かた}を{表|あらわ}します。syndrom は、{名前|なまえ}のついた{症状|しょうじょう}のまとまりです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.symtomfri",
@@ -685,6 +831,10 @@
       {
        "sv": "Efter behandlingen har hon varit symtomfri i ett år.",
        "ja": "{治療|ちりょう}のあと、{彼女|かのじょ}は1{年間|ねんかん}{症状|しょうじょう}が{出|で}ていません。"
+      },
+      {
+       "sv": "Vissa kan smitta andra fast de är symtomfria.",
+       "ja": "{症状|しょうじょう}がなくても、{他|ほか}の{人|ひと}にうつす{人|ひと}もいます。"
       }
      ],
      "explanation": {
@@ -698,9 +848,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "vara symtomfri",
+      "symtomfri i ett år"
+     ],
+     "usageNote": {
+      "sv": "Symtomfri beskriver hur man är: utan symtom. Gå över av sig själv beskriver hur en sjukdom försvinner utan behandling.",
+      "ja": "symtomfri は{症状|しょうじょう}がない{状態|じょうたい}を{表|あらわ}します。gå över av sig själv は、{病気|びょうき}が{治療|ちりょう}なしで{治|なお}ることを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.feldiagnos",
@@ -726,6 +888,10 @@
       {
        "sv": "Han fick först en feldiagnos.",
        "ja": "{彼|かれ}は{最初|さいしょ}、{誤診|ごしん}されました。"
+      },
+      {
+       "sv": "Feldiagnosen gjorde att behandlingen blev försenad.",
+       "ja": "{誤診|ごしん}のせいで、{治療|ちりょう}が{遅|おく}れました。"
       }
      ],
      "explanation": {
@@ -739,9 +905,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få en feldiagnos",
+      "ställa en feldiagnos"
+     ],
+     "usageNote": {
+      "sv": "En diagnos kan vara rätt eller fel. En feldiagnos är en diagnos som visar sig vara fel.",
+      "ja": "diagnos（{診断|しんだん}）は{正|ただ}しいことも{間違|まちが}っていることもあります。feldiagnos は、{間違|まちが}いだとわかった{診断|しんだん}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

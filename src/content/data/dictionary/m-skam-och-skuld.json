@@ -33,11 +33,40 @@
       "känslor",
       "skam"
      ],
+     "labelSv": "utan skuld",
+     "explanation": {
+      "sv": "Oskyldig är den som inte har gjort något fel, till exempel en person som polisen trodde hade gjort det. Spela oskyldig betyder att man gör som om man inte har gjort något.",
+      "ja": "「oskyldig」は、{何|なに}も{悪|わる}いことをしていない{人|ひと}のことで、たとえば{警察|けいさつ}に{疑|うたが}われた{人|ひと}について{使|つか}います。「spela oskyldig」は、{何|なに}もしていないふりをすることです。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.oskyldig.2",
+     "ja": "{悪気|わるぎ}のない、{無邪気|むじゃき}な",
+     "defSv": "Som inte görs för att skada någon eller göra någon ledsen.",
+     "defJa": "{人|ひと}を{傷|きず}つけたり{悲|かな}しませたりするつもりのない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var bara en oskyldig fråga.",
+       "ja": "それはただの{悪気|わるぎ}のない{質問|しつもん}でした。"
+      }
+     ],
+     "labelSv": "utan ont",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.samvete",
@@ -63,6 +92,10 @@
       {
        "sv": "Jag har gott samvete, för jag har gjort allt jag kan.",
        "ja": "できることはすべてしたので、{良心|りょうしん}に{恥|は}じることはありません。"
+      },
+      {
+       "sv": "Hon gjorde det med gott samvete.",
+       "ja": "{彼女|かのじょ}はやましいところなくそれをしました。"
       }
      ],
      "explanation": {
@@ -73,11 +106,34 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Samvetet är rösten inom en. Skuldkänsla och dåligt samvete får man när samvetet säger att man har gjort fel, och ånger är när man önskar att man inte hade gjort det.",
+      "ja": "「samvete」は{心|こころ}の{中|なか}の{声|こえ}です。「skuldkänsla」や「dåligt samvete」は{良心|りょうしん}が{間違|まちが}ったことをしたと{告|つ}げるときに{感|かん}じるもので、「ånger」はしなければよかったと{思|おも}う{気持|きも}ちです。"
+     },
+     "collocations": [
+      "ha gott samvete",
+      "ha dåligt samvete",
+      "ha något på sitt samvete"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.moral.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.moralisk.1",
+       "relation": "related"
+      }
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dåligt-samvete",
@@ -113,11 +169,19 @@
       "känslor",
       "skam"
      ],
+     "explanation": {
+      "sv": "Dåligt samvete är känslan av att man har gjort något fel eller glömt något, och att man mår dåligt för det. Man kan ha dåligt samvete också för små saker, som att inte ha ringt någon.",
+      "ja": "「dåligt samvete」は、{間違|まちが}ったことをした、または{何|なに}かを{忘|わす}れたと{感|かん}じて、{気分|きぶん}が{悪|わる}くなる{気持|きも}ちです。{誰|だれ}かに{電話|でんわ}しなかったなどの{小|ちい}さなことでも{感|かん}じることがあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skuldkänsla",
@@ -143,6 +207,10 @@
       {
        "sv": "Hon fick skuldkänslor när hon inte hälsade på sin mamma.",
        "ja": "{母|はは}に{会|あ}いに{行|い}かなかったことに、{彼女|かのじょ}は{罪悪感|ざいあくかん}を{感|かん}じました。"
+      },
+      {
+       "sv": "Han har skuldkänslor för att han inte hjälpte till.",
+       "ja": "{手伝|てつだ}わなかったことに、{彼|かれ}は{罪悪感|ざいあくかん}を{感|かん}じています。"
       }
      ],
      "explanation": {
@@ -153,11 +221,23 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Skuldkänsla och dåligt samvete handlar om att det är ens eget fel. Ånger är när man önskar att man hade gjort annorlunda.",
+      "ja": "「skuldkänsla」や「dåligt samvete」は、{自分|じぶん}のせいだと{感|かん}じる{気持|きも}ちです。「ånger」は、{違|ちが}うようにすればよかったと{思|おも}う{気持|きも}ちです。"
+     },
+     "collocations": [
+      "få skuldkänslor",
+      "ha skuldkänslor för något"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skuld",
@@ -194,9 +274,14 @@
       "känslor",
       "skam"
      ],
+     "explanation": {
+      "sv": "Skuld betyder här att det är ens fel att något dåligt har hänt. Man kan ta på sig skulden eller lägga skulden på någon annan.",
+      "ja": "ここでの「skuld」は、{悪|わる}いことが{起|お}きたのは{自分|じぶん}のせいだという{意味|いみ}です。「ta på sig skulden」（{責任|せきにん}を{負|お}う）や「lägga skulden på någon annan」（{人|ひと}のせいにする）と{言|い}います。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.skuld.2",
@@ -221,7 +306,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
    ],
    "senseInventory": {
@@ -252,6 +338,10 @@
       {
        "sv": "Hunden såg skamsen ut efter att ha ätit upp maten.",
        "ja": "{犬|いぬ}は{食|た}べ{物|もの}を{食|た}べてしまって、{面目|めんぼく}なさそうな{顔|かお}をしていました。"
+      },
+      {
+       "sv": "Han log skamset och bad om ursäkt.",
+       "ja": "{彼|かれ}は{恥|は}ずかしそうに{笑|わら}って{謝|あやま}りました。"
       }
      ],
      "explanation": {
@@ -262,11 +352,24 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Skamsen beskriver hur skammen syns hos någon. Generad är en lättare känsla, pinsam beskriver situationen, och sjunka genom jorden och skämmas ögonen ur sig är vardagliga uttryck för mycket stark skam.",
+      "ja": "「skamsen」は{恥|は}ずかしさが{表|おもて}に{出|で}ている{様子|ようす}を{表|あらわ}します。「generad」はもっと{軽|かる}い{気持|きも}ち、「pinsam」は{状況|じょうきょう}を{表|あらわ}し、「sjunka genom jorden」と「skämmas ögonen ur sig」はとても{強|つよ}い{恥|は}ずかしさを{表|あらわ}すくだけた{言|い}い{方|かた}です。"
+     },
+     "collocations": [
+      "se skamsen ut",
+      "ett skamset leende",
+      "skamsen över något"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skam",
@@ -298,11 +401,40 @@
       "känslor",
       "skam"
      ],
+     "labelSv": "känsla",
+     "explanation": {
+      "sv": "Skam är en stark och jobbig känsla av att man har gjort något fel inför andra. Den som känner skam vill ofta gömma sig.",
+      "ja": "「skam」は、{人前|ひとまえ}で{間違|まちが}ったことをしたと{感|かん}じる、{強|つよ}くてつらい{気持|きも}ちです。「skam」を{感|かん}じる{人|ひと}は、よく{隠|かく}れたくなります。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.skam.2",
+     "ja": "{恥|は}ずべきこと、ひどいこと",
+     "defSv": "Något som är så fel att man borde skämmas över det.",
+     "defJa": "{恥|は}じるべきほど、ひどく{間違|まちが}っていること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är en skam att så många barn är fattiga.",
+       "ja": "こんなに{多|おお}くの{子|こ}どもが{貧|まず}しいのは{恥|は}ずべきことです。"
+      }
+     ],
+     "labelSv": "något orättvist",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.erkänna",
@@ -341,7 +473,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.erkänna.2",
@@ -367,7 +500,27 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.erkänna.3",
+     "ja": "（しぶしぶ）{認|みと}める",
+     "defSv": "Säga att något är sant, fast man inte gärna vill.",
+     "defJa": "あまり{言|い}いたくないけれど、{何|なに}かが{本当|ほんとう}だと{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag måste erkänna att du hade rätt.",
+       "ja": "あなたが{正|ただ}しかったと{認|みと}めないわけにはいきません。"
+      }
+     ],
+     "labelSv": "medge",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
    ],
    "senseInventory": {
@@ -404,11 +557,19 @@
       "känslor",
       "skam"
      ],
+     "explanation": {
+      "sv": "Pinsam beskriver en situation där man skäms eller inte vet var man ska titta. Det kan vara pinsamt att glömma någons namn eller att säga fel sak.",
+      "ja": "「pinsam」は、{恥|は}ずかしくて、どこを{見|み}ればいいかわからないような{状況|じょうきょう}を{表|あらわ}します。{人|ひと}の{名前|なまえ}を{忘|わす}れたり、{言|い}ってはいけないことを{言|い}ったりするのは「pinsamt」なことがあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sjunka-genom-jorden",
@@ -429,6 +590,10 @@
       {
        "sv": "Jag ville sjunka genom jorden.",
        "ja": "{穴|あな}があったら{入|はい}りたかったです。"
+      },
+      {
+       "sv": "När telefonen ringde mitt i talet ville han sjunka genom jorden.",
+       "ja": "スピーチの{最中|さいちゅう}に{電話|でんわ}が{鳴|な}って、{彼|かれ}は{穴|あな}があったら{入|はい}りたい{気持|きも}ちでした。"
       }
      ],
      "explanation": {
@@ -439,11 +604,23 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Sjunka genom jorden är ett vardagligt uttryck för att man skäms väldigt mycket. Skam är känslan, skamsen och generad beskriver hur någon ser ut, och skämmas ögonen ur sig betyder nästan samma sak.",
+      "ja": "「sjunka genom jorden」は、とても{恥|は}ずかしいことを{表|あらわ}すくだけた{言|い}い{方|かた}です。「skam」は{気持|きも}ち、「skamsen」と「generad」は{様子|ようす}を{表|あらわ}し、「skämmas ögonen ur sig」はほとんど{同|おな}じ{意味|いみ}です。"
+     },
+     "collocations": [
+      "vilja sjunka genom jorden",
+      "nästan sjunka genom jorden"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ånger",
@@ -469,6 +646,10 @@
       {
        "sv": "Han visade stor ånger.",
        "ja": "{彼|かれ}は{深|ふか}い{後悔|こうかい}の{気持|きも}ちを{見|み}せました。"
+      },
+      {
+       "sv": "Hon kände ånger efter att ha sagt så.",
+       "ja": "そう{言|い}ってしまったあと、{彼女|かのじょ}は{後悔|こうかい}しました。"
       }
      ],
      "explanation": {
@@ -479,11 +660,24 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Ånger är när man önskar att man inte hade gjort något. Skuldkänsla och dåligt samvete handlar om att det är ens fel, och samvete är rösten inom en som säger vad som är rätt.",
+      "ja": "「ånger」は、しなければよかったと{思|おも}う{気持|きも}ちです。「skuldkänsla」や「dåligt samvete」は{自分|じぶん}のせいだと{感|かん}じる{気持|きも}ちで、「samvete」は{何|なに}が{正|ただ}しいかを{告|つ}げる{心|こころ}の{中|なか}の{声|こえ}です。"
+     },
+     "collocations": [
+      "visa ånger",
+      "känna ånger",
+      "full av ånger"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.generad",
@@ -514,11 +708,19 @@
       "känslor",
       "skam"
      ],
+     "explanation": {
+      "sv": "Generad är man när man känner sig lite obekväm och kanske blir röd i ansiktet. Känslan är lättare än skam och går ofta över snabbt.",
+      "ja": "「generad」は、{少|すこ}し{居心地|いごこち}が{悪|わる}く、{顔|かお}が{赤|あか}くなるかもしれないときの{気持|きも}ちです。「skam」より{軽|かる}く、たいていすぐに{消|き}えます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skämmas-ögonen-ur-sig",
@@ -545,6 +747,10 @@
       {
        "sv": "Hon skämdes ögonen ur sig efter festen.",
        "ja": "{彼女|かのじょ}はパーティーのあと、ひどく{恥|は}ずかしく{思|おも}いました。"
+      },
+      {
+       "sv": "Jag skämdes ögonen ur mig när jag glömde hennes namn.",
+       "ja": "{彼女|かのじょ}の{名前|なまえ}を{忘|わす}れて、ひどく{恥|は}ずかしい{思|おも}いをしました。"
       }
      ],
      "register": "informal",
@@ -559,11 +765,19 @@
       "känslor",
       "skam"
      ],
+     "usageNote": {
+      "sv": "Skämmas ögonen ur sig och sjunka genom jorden är vardagliga uttryck för mycket stark skam. Skamsen och generad beskriver hur någon ser ut.",
+      "ja": "「skämmas ögonen ur sig」と「sjunka genom jorden」は、とても{強|つよ}い{恥|は}ずかしさを{表|あらわ}すくだけた{言|い}い{方|かた}です。「skamsen」と「generad」は{人|ひと}の{様子|ようす}を{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förlåtelse",
@@ -595,11 +809,19 @@
       "känslor",
       "skam"
      ],
+     "explanation": {
+      "sv": "Förlåtelse är när man förlåter någon och inte längre är arg. Man ber om förlåtelse när man har gjort något fel.",
+      "ja": "「förlåtelse」は、{人|ひと}を{許|ゆる}して、もう{怒|おこ}っていない{状態|じょうたい}です。{何|なに}か{悪|わる}いことをしたときに「be om förlåtelse」（{許|ゆる}しを{求|もと}める）と{言|い}います。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

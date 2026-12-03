@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.folja-en-behandling",
  "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Följa en behandling",
  "titleJa": "{治療|ちりょう}を{続|つづ}ける",
- "descriptionSv": "Följa en behandling: ordinera, ordination, hålla sig till, behandlingstid, behandlingsmål, medicinera, börja verka, effektiv, tålamod, fullfölja, följsamhet, trappa upp, trappa ner, återfall och läkemedelsgenomgång.",
- "descriptionJa": "{治療|ちりょう}を{続|つづ}ける：{指示|しじ}する、（{医師|いし}の）{指示|しじ}、{守|まも}る、{治療期間|ちりょうきかん}、{治療目標|ちりょうもくひょう}、{薬|くすり}を{服用|ふくよう}する、{効|き}き{始|はじ}める、{効果的|こうかてき}な、{忍耐|にんたい}、{最後|さいご}までやり{遂|と}げる、{遵守|じゅんしゅ}、{段階的|だんかいてき}に{増|ふ}やす、{段階的|だんかいてき}に{減|へ}らす、{再発|さいはつ}、{服薬|ふくやく}の{見直|みなお}し。",
+ "descriptionSv": "Lär dig förstå vad läkaren har ordinerat, varför man ska fullfölja en behandling och hur man pratar med vården när en medicin ska trappas upp eller ner.",
+ "descriptionJa": "{医師|いし}の{指示|しじ}を{理解|りかい}し、{治療|ちりょう}を{最後|さいご}まで{続|つづ}ける{理由|りゆう}を{知|し}り、{薬|くすり}の{量|りょう}を{増|ふ}やしたり{減|へ}らしたりするときに{医療者|いりょうしゃ}と{話|はな}せるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
   "hälsa",
@@ -156,7 +157,24 @@
    }
   ],
   "factSources": [
-   "En antibiotikakur ska tas så länge som läkaren har ordinerat; kortison i tablettform behöver ofta trappas ner; personer som är 75 år eller äldre och har minst fem läkemedel ska erbjudas läkemedelsgenomgång (1177 Vårdguiden; Socialstyrelsen, HSLF-FS 2017:37)."
+   {
+    "text": "En antibiotikakur ska tas så länge som läkaren har ordinerat.",
+    "source": "1177: Antibiotika",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kortison i tablettform som man har tagit länge behöver ofta trappas ner gradvis.",
+    "source": "1177: Kortison",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Personer som är 75 år eller äldre och har minst fem läkemedel ska erbjudas en läkemedelsgenomgång.",
+    "source": "Socialstyrelsens föreskrifter HSLF-FS 2017:37 om ordination och hantering av läkemedel",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

@@ -36,9 +36,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "medicin",
+     "order": 1
+    },
+    {
+     "id": "s.dos.2",
+     "ja": "（ある{程度|ていど}の）{量|りょう}",
+     "defSv": "En viss mängd av något, till exempel av en känsla eller av humor.",
+     "defJa": "{感情|かんじょう}やユーモアなどの、ある{程度|ていど}の{量|りょう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Filmen har en stor dos humor.",
+       "ja": "その{映画|えいが}にはユーモアがたっぷりあります。"
+      }
+     ],
+     "labelSv": "lite av något",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.intervall",
@@ -175,7 +200,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.var-åttonde-timme",
@@ -204,9 +233,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Var åttonde timme betyder att det går åtta timmar mellan varje gång, till exempel klockan sju, tre och elva. Det blir tre gånger per dygn.",
+      "ja": "var åttonde timme は、たとえば7{時|じ}、15{時|じ}、23{時|じ}のように、8{時間|じかん}ごとにという{意味|いみ}です。1{日|にち}3{回|かい}になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dygnsdos",
@@ -232,6 +269,10 @@
       {
        "sv": "Dygnsdosen är tre tabletter.",
        "ja": "1{日量|にちりょう}は3{錠|じょう}です。"
+      },
+      {
+       "sv": "Dela upp dygnsdosen på tre tillfällen.",
+       "ja": "1{日量|にちりょう}を3{回|かい}に{分|わ}けてください。"
       }
      ],
      "explanation": {
@@ -244,9 +285,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "högsta dygnsdos",
+      "dela upp dygnsdosen"
+     ],
+     "usageNote": {
+      "sv": "Dosen är det man tar en gång. Dygnsdosen är allt man tar under ett dygn. Om man tar medicinen en gång om dagen är dosen och dygnsdosen samma.",
+      "ja": "dos は1{回|かい}に{飲|の}む{量|りょう}です。dygnsdos は1{日|にち}に{飲|の}む{量|りょう}の{合計|ごうけい}です。en gång om dagen（1{日|にち}1{回|かい}）{飲|の}む{薬|くすり}なら、dos と dygnsdos は{同|おな}じです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.maxdos",
@@ -272,6 +325,10 @@
       {
        "sv": "Ta aldrig mer än maxdosen.",
        "ja": "{最大量|さいだいりょう}より{多|おお}く{飲|の}まないでください。"
+      },
+      {
+       "sv": "Maxdosen för vuxna står på förpackningen.",
+       "ja": "{大人|おとな}の{最大量|さいだいりょう}は{包装|ほうそう}に{書|か}いてあります。"
       }
      ],
      "explanation": {
@@ -284,9 +341,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "gå över maxdosen",
+      "högsta dos"
+     ],
+     "usageNote": {
+      "sv": "Maxdosen är gränsen för hur mycket man får ta. Den som tar mer än maxdosen kan få en överdos. Att ta dubbel dos är att ta två doser på en gång.",
+      "ja": "maxdos は{飲|の}んでよい{量|りょう}の{上限|じょうげん}です。それを{超|こ}えると överdos（{過剰摂取|かじょうせっしゅ}）になることがあります。dubbel dos は2{回分|かいぶん}を{一度|いちど}に{飲|の}むことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överdos",
@@ -322,7 +391,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dubbel-dos",
@@ -358,7 +431,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glömma-en-dos",
@@ -398,7 +475,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.milligram",
@@ -434,7 +515,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mätsked",
@@ -470,7 +555,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-fastande-mage",
@@ -491,6 +580,10 @@
       {
        "sv": "Ta tabletten på fastande mage.",
        "ja": "{錠剤|じょうざい}は{空腹時|くうふくじ}に{飲|の}んでください。"
+      },
+      {
+       "sv": "Du ska komma på fastande mage till blodprovet.",
+       "ja": "{血液検査|けつえきけんさ}には{空腹|くうふく}で{来|き}てください。"
       }
      ],
      "explanation": {
@@ -503,9 +596,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta på fastande mage",
+      "vara på fastande mage"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-samband-med-måltid",
@@ -526,6 +627,10 @@
       {
        "sv": "Medicinen ska tas i samband med måltid.",
        "ja": "この{薬|くすり}は{食事|しょくじ}の{際|さい}に{飲|の}んでください。"
+      },
+      {
+       "sv": "Tabletterna tas i samband med frukost och middag.",
+       "ja": "{錠剤|じょうざい}は{朝食|ちょうしょく}と{夕食|ゆうしょく}のときに{飲|の}みます。"
       }
      ],
      "explanation": {
@@ -538,9 +643,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tas i samband med måltid",
+      "i samband med frukost"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kur",
@@ -576,7 +689,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.regelbundet",
@@ -605,9 +722,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Regelbundet betyder att man gör något på samma sätt och med samma tid emellan, till exempel varje morgon. Många läkemedel fungerar bäst om man tar dem regelbundet.",
+      "ja": "regelbundet は、たとえば{毎朝|まいあさ}のように、{同|おな}じ{間隔|かんかく}で{同|おな}じようにすることです。{多|おお}くの{薬|くすり}は、{規則正|きそくただ}しく{飲|の}むといちばんよく{効|き}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

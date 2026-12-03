@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.hjart-karlsjukdomar",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Hjärt-kärlsjukdomar",
  "titleJa": "{心血管疾患|しんけっかんしっかん}",
- "descriptionSv": "Hjärt-kärlsjukdomar: hjärt-kärlsjukdom, bröstsmärta, kärlkramp, hjärtklappning, förmaksflimmer, hjärtsvikt, ballongvidgning, blodförtunnande, propplösande, hängande mungipa, domning, talsvårighet, förlamning, halvsidig och AKUT-testet.",
- "descriptionJa": "{心血管疾患|しんけっかんしっかん}：{心血管疾患|しんけっかんしっかん}、{胸|むね}の{痛|いた}み、{狭心症|きょうしんしょう}、{動悸|どうき}、{心房細動|しんぼうさいどう}、{心不全|しんふぜん}、バルーン{拡張術|かくちょうじゅつ}、{血液|けつえき}をさらさらにする、{血栓溶解|けっせんようかい}の、{垂|た}れ{下|さ}がった{口角|こうかく}、しびれ、{言語障害|げんごしょうがい}、まひ、{片側|かたがわ}の、AKUTテスト。",
+ "descriptionSv": "Lär dig känna igen tecken på hjärtsjukdom och stroke, förstå vad läkaren säger om behandlingen och veta när du ska ringa 112.",
+ "descriptionJa": "{心臓|しんぞう}の{病気|びょうき}や{脳卒中|のうそっちゅう}のサインに{気|き}づき、{治療|ちりょう}についての{医師|いし}の{説明|せつめい}を{理解|りかい}し、いつ112に{電話|でんわ}すべきかがわかるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
   "hälsa",
@@ -156,8 +157,30 @@
    }
   ],
   "factSources": [
-   "AKUT-testet (Ansikte, Kroppsdel, Uttal, Tid) används för att känna igen stroke; vid misstanke ska man ringa 112 direkt, eftersom propplösande behandling måste ges tidigt (Hjärnfonden; 1177 Vårdguiden: stroke).",
-   "Kärlkramp ger bröstsmärta vid ansträngning som går över i vila; hjärtinfarkt kan behandlas med ballongvidgning; vid förmaksflimmer ges ofta blodförtunnande läkemedel för att förebygga blodproppar (1177 Vårdguiden: kärlkramp, hjärtinfarkt, förmaksflimmer)."
+   {
+    "text": "AKUT-testet (Ansikte, Kroppsdel, Uttal, Tid) används för att känna igen stroke; vid misstanke ska man ringa 112 direkt.",
+    "source": "Hjärnfonden: AKUT-testet; 1177: Stroke",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Propplösande behandling vid stroke måste ges inom några timmar efter att symtomen började.",
+    "source": "1177: Stroke",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kärlkramp ger smärta i bröstet vid ansträngning, och smärtan brukar gå över vid vila.",
+    "source": "1177: Kärlkramp",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid förmaksflimmer får många blodförtunnande läkemedel för att förebygga blodproppar och stroke.",
+    "source": "1177: Förmaksflimmer",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.boka-lakartid",
- "contentVersion": 3,
- "updatedAt": "2026-11-19",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Boka läkartid",
  "titleJa": "{診察|しんさつ}の{予約|よやく}をとる",
- "descriptionSv": "Boka läkartid: läkartid, boka tid, akuttid, första lediga tid, telefonkö, bli uppringd, återuppringning, e-tjänst, videosamtal, vårdbesök, vårdkontakt, kallelse, bli kallad, sms-påminnelse och uteblivet besök.",
- "descriptionJa": "{診察|しんさつ}の{予約|よやく}をとる：{診察|しんさつ}の{予約|よやく}、{予約|よやく}をとる、{当日|とうじつ}の{急患枠|きゅうかんわく}、{最|もっと}も{早|はや}い{空|あ}き{時間|じかん}、{電話|でんわ}の{順番待|じゅんばんま}ち、{折|お}り{返|かえ}し{電話|でんわ}をもらう、{折|お}り{返|かえ}し{電話|でんわ}、オンラインサービス、ビデオ{通話|つうわ}、{受診|じゅしん}、{医療機関|いりょうきかん}との{接触|せっしょく}、{呼|よ}び{出|だ}し{状|じょう}、{呼|よ}び{出|だ}される、SMSでのリマインダー、{無断|むだん}キャンセル。",
+ "descriptionSv": "Lär dig boka, ändra och avboka en tid i vården, på telefon eller i en app, och förstå meddelanden om din tid.",
+ "descriptionJa": "{電話|でんわ}やアプリで{医療機関|いりょうきかん}の{予約|よやく}をとったり、{変|か}えたり、キャンセルしたりでき、{予約|よやく}についての{通知|つうち}がわかるようになります。",
  "categoryId": "R02-A02-T02",
  "tags": [
   "hälsa",
@@ -156,7 +157,12 @@
    }
   ],
   "factSources": [
-   "Vårdcentraler erbjuder ofta återuppringning och bokning genom 1177:s e-tjänster; besök som inte avbokas i tid debiteras i regel med en avgift (1177.se: boka tid, patientavgifter)."
+   {
+    "text": "Många vårdcentraler har återuppringning när man ringer, och man kan ofta boka och avboka tider med e-tjänster på 1177.se. Den som inte kommer till en bokad tid och inte har avbokat får ofta betala en avgift, även med frikort.",
+    "source": "1177.se: Boka tid i vården och Patientavgifter i vården",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

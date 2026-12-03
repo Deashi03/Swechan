@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sällsynt",
@@ -68,6 +72,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Sällsynt betyder att något händer mycket sällan, kanske bara för några få av tusen. I bipacksedeln står det vilka biverkningar som är vanliga och vilka som är sällsynta.",
+      "ja": "sällsynt は、{千人|せんにん}に{数人|すうにん}のように、めったに{起|お}こらないことです。{添付文書|てんぷぶんしょ}には、どの{副作用|ふくさよう}がよくあり、どれがまれかが{書|か}いてあります。"
      }
     },
     {
@@ -95,7 +103,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dåsighet",
@@ -121,6 +133,10 @@
       {
        "sv": "Medicinen kan ge dåsighet.",
        "ja": "この{薬|くすり}は{眠気|ねむけ}を{起|お}こすことがあります。"
+      },
+      {
+       "sv": "Om du känner dåsighet ska du inte köra bil.",
+       "ja": "{眠気|ねむけ}を{感|かん}じたら、{車|くるま}を{運転|うんてん}してはいけません。"
       }
      ],
      "explanation": {
@@ -133,9 +149,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ge dåsighet",
+      "känna dåsighet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varningstriangel",
@@ -171,7 +195,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trafikfarlig",
@@ -196,11 +224,15 @@
       {
        "sv": "Den här medicinen är trafikfarlig.",
        "ja": "この{薬|くすり}は{運転|うんてん}に{影響|えいきょう}します。"
+      },
+      {
+       "sv": "Många sömnmedel är trafikfarliga.",
+       "ja": "{多|おお}くの{睡眠薬|すいみんやく}は、{運転|うんてん}に{危険|きけん}です。"
       }
      ],
      "explanation": {
-      "sv": "Ett trafikfarligt läkemedel kan göra en dåsig, yr eller långsam, så att man inte kan köra bil, motorcykel eller cykla säkert. Förr hade sådana läkemedel en röd varningstriangel på förpackningen i Sverige, men sedan 2005 finns den inte kvar. Nu får man läsa i bipacksedeln. Det är förbjudet att köra om man är påverkad av medicin, och man kan få samma straff som för att köra full.",
-      "ja": "「trafikfarlig」な{薬|くすり}は、{眠気|ねむけ}・めまい・{反応|はんのう}の{遅|おく}れを{起|お}こし、{車|くるま}・バイク・{自転車|じてんしゃ}を{安全|あんぜん}に{運転|うんてん}できなくすることがあります。スウェーデンでは{以前|いぜん}、そうした{薬|くすり}の{箱|はこ}に{赤|あか}い{三角|さんかく}マークがついていましたが、2005{年|ねん}になくなりました。{今|いま}は{添付文書|てんぷぶんしょ}を{読|よ}んで{確|たし}かめます。{薬|くすり}の{影響|えいきょう}を{受|う}けた{状態|じょうたい}での{運転|うんてん}は{禁止|きんし}されていて、{飲酒運転|いんしゅうんてん}と{同|おな}じ{罰|ばつ}を{受|う}けることもあります。"
+      "sv": "Ett trafikfarligt läkemedel kan göra en dåsig, yr eller långsam, så att man inte kan köra bil, motorcykel eller cykla säkert. Förr hade sådana läkemedel en röd varningstriangel på förpackningen i Sverige, men den finns inte längre. Nu får man läsa i bipacksedeln. Det är förbjudet att köra om man är påverkad av medicin, och man kan få samma straff som för att köra full.",
+      "ja": "「trafikfarlig」な{薬|くすり}は、{眠気|ねむけ}・めまい・{反応|はんのう}の{遅|おく}れを{起|お}こし、{車|くるま}・バイク・{自転車|じてんしゃ}を{安全|あんぜん}に{運転|うんてん}できなくすることがあります。スウェーデンでは{以前|いぜん}、そうした{薬|くすり}の{箱|はこ}に{赤|あか}い{三角|さんかく}マークがついていましたが、{今|いま}はなくなりました。{現在|げんざい}は{添付文書|てんぷぶんしょ}を{読|よ}んで{確|たし}かめます。{薬|くすり}の{影響|えいきょう}を{受|う}けた{状態|じょうたい}での{運転|うんてん}は{禁止|きんし}されていて、{飲酒運転|いんしゅうんてん}と{同|おな}じ{罰|ばつ}を{受|う}けることもあります。"
      },
      "tags": [
       "hälsa",
@@ -208,9 +240,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "läkemedel",
+     "order": 1,
+     "collocations": [
+      "trafikfarligt läkemedel",
+      "vara trafikfarlig"
+     ]
+    },
+    {
+     "id": "s.trafikfarlig.2",
+     "ja": "（{場所|ばしょ}・{行動|こうどう}が）{交通|こうつう}に{危険|きけん}な",
+     "defSv": "Om en plats eller ett sätt att köra: som är farlig i trafiken.",
+     "defJa": "{場所|ばしょ}や{運転|うんてん}のしかたが、{交通|こうつう}の{中|なか}で{危険|きけん}な。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Korsningen vid skolan är trafikfarlig.",
+       "ja": "{学校|がっこう}のそばの{交差点|こうさてん}は{交通|こうつう}に{危険|きけん}です。"
+      }
+     ],
+     "labelSv": "plats",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.interaktion",
@@ -236,6 +297,10 @@
       {
        "sv": "Apotekaren kontrollerar att det inte finns några interaktioner.",
        "ja": "{薬剤師|やくざいし}が{飲|の}み{合|あ}わせに{問題|もんだい}がないか{確認|かくにん}します。"
+      },
+      {
+       "sv": "Det finns en interaktion mellan de två medicinerna.",
+       "ja": "その{二|ふた}つの{薬|くすり}には{飲|の}み{合|あ}わせの{問題|もんだい}があります。"
       }
      ],
      "explanation": {
@@ -248,9 +313,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "läkemedel",
+     "order": 1,
+     "collocations": [
+      "risk för interaktion",
+      "interaktion mellan läkemedel"
+     ]
+    },
+    {
+     "id": "s.interaktion.2",
+     "ja": "{交流|こうりゅう}、やりとり",
+     "defSv": "När människor påverkar varandra, till exempel när de pratar och gör saker tillsammans.",
+     "defJa": "{話|はな}したり{一緒|いっしょ}に{何|なに}かをしたりして、{人|ひと}どうしが{影響|えいきょう}し{合|あ}うこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barn lär sig mycket genom interaktion med andra.",
+       "ja": "{子|こ}どもはほかの{人|ひと}とのやりとりを{通|とお}してたくさんのことを{学|まな}びます。"
+      }
+     ],
+     "labelSv": "mellan människor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.beroende",
@@ -285,6 +379,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som har ett beroende vill hela tiden ha mer av något och mår dåligt utan det. Man kan bli beroende av vissa läkemedel, men också av alkohol, nikotin eller spel.",
+      "ja": "beroende のある{人|ひと}は、いつも{何|なに}かをもっと{欲|ほ}しくなり、それがないと{具合|ぐあい}が{悪|わる}くなります。{一部|いちぶ}の{薬|くすり}のほか、アルコール、ニコチン、ギャンブルにも{依存|いぞん}することがあります。"
      }
     },
     {
@@ -379,6 +477,10 @@
       {
        "sv": "Starka smärtstillande medel kan vara beroendeframkallande.",
        "ja": "{強|つよ}い{鎮痛剤|ちんつうざい}は{依存性|いぞんせい}があることがあります。"
+      },
+      {
+       "sv": "Nikotin är starkt beroendeframkallande.",
+       "ja": "ニコチンには{強|つよ}い{依存性|いぞんせい}があります。"
       }
      ],
      "explanation": {
@@ -391,9 +493,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "beroendeframkallande läkemedel",
+      "starkt beroendeframkallande"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.abstinens",
@@ -419,6 +529,10 @@
       {
        "sv": "När han slutade röka fick han abstinens.",
        "ja": "{彼|かれ}はたばこをやめたとき、{禁断症状|きんだんしょうじょう}が{出|で}ました。"
+      },
+      {
+       "sv": "Om man slutar för snabbt kan man få abstinens.",
+       "ja": "{急|きゅう}にやめると、{離脱症状|りだつしょうじょう}が{出|で}ることがあります。"
       }
      ],
      "explanation": {
@@ -431,9 +545,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få abstinens",
+      "svår abstinens"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.försiktighet",
@@ -467,9 +589,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Försiktighet betyder att man tänker sig för och är noga, så att inget dåligt händer. I bipacksedeln betyder med försiktighet att man ska prata med läkaren först.",
+      "ja": "försiktighet は、{悪|わる}いことが{起|お}こらないように、よく{考|かんが}えて{注意|ちゅうい}することです。{添付文書|てんぷぶんしょ}の「med försiktighet」は、まず{医師|いし}に{相談|そうだん}するという{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.amma",
@@ -509,7 +639,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.observera",
@@ -551,9 +685,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "lägga märke till",
+     "order": 1
+    },
+    {
+     "id": "s.observera.2",
+     "ja": "{観察|かんさつ}する",
+     "defSv": "Titta noga på något under en tid för att lära sig mer om det.",
+     "defJa": "{何|なに}かについてもっと{知|し}るために、しばらくの{間|あいだ}よく{見|み}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Forskarna observerade fåglarna i flera veckor.",
+       "ja": "{研究者|けんきゅうしゃ}たちは{何週間|なんしゅうかん}も{鳥|とり}を{観察|かんさつ}しました。"
+      }
+     ],
+     "labelSv": "studera",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riskera",
@@ -591,9 +750,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "kunna råka ut för",
+     "order": 1
+    },
+    {
+     "id": "s.riskera.2",
+     "ja": "{危険|きけん}にさらす、{賭|か}ける",
+     "defSv": "Göra något som kan göra att man förlorar något viktigt, till exempel sitt liv eller sina pengar.",
+     "defJa": "{命|いのち}やお{金|かね}など、{大切|たいせつ}なものを{失|うしな}うかもしれないことをする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han riskerade sitt liv för att rädda barnet.",
+       "ja": "{彼|かれ}は{命|いのち}がけでその{子|こ}を{助|たす}けました。"
+      }
+     ],
+     "labelSv": "sätta i fara",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rapportera",
@@ -736,6 +920,10 @@
       {
        "sv": "Läkemedelsverket godkänner nya läkemedel.",
        "ja": "スウェーデン{医薬品庁|いやくひんちょう}が{新|あたら}しい{薬|くすり}を{承認|しょうにん}します。"
+      },
+      {
+       "sv": "Läkemedlet är godkänt av Läkemedelsverket.",
+       "ja": "その{薬|くすり}はスウェーデン{医薬品庁|いやくひんちょう}に{承認|しょうにん}されています。"
       }
      ],
      "explanation": {
@@ -748,9 +936,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "rapportera till Läkemedelsverket",
+      "godkänd av Läkemedelsverket"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

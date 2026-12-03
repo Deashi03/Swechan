@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.kanslors-styrkegrader",
- "contentVersion": 5,
- "updatedAt": "2026-11-27",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Känslors styrkegrader",
  "titleJa": "{感情|かんじょう}の{強|つよ}さ",
- "descriptionSv": "Känslors styrkegrader: tämligen, aningen, otroligt, extremt, fruktansvärt, djupt, överväldigad, inte det minsta, oerhört, himla, hemskt, överreagera, ta i, någorlunda och milt sagt.",
- "descriptionJa": "{感情|かんじょう}の{強|つよ}さ：まあまあ、ほんの{少|すこ}し、ものすごく、{極端|きょくたん}に、ひどく、{深|ふか}く、{圧倒|あっとう}された、{少|すこ}しも～ない、{非常|ひじょう}に、すごく、ものすごく、{大|おお}げさに{反応|はんのう}する、{大|おお}げさに{言|い}う、そこそこ、{控|ひか}えめに{言|い}っても。",
+ "descriptionSv": "Lär dig göra känslor starkare eller svagare med små ord, och förstå när någon säger mindre än den menar.",
+ "descriptionJa": "{短|みじか}い{言葉|ことば}で{気持|きも}ちを{強|つよ}めたり{弱|よわ}めたりし、{人|ひと}が{控|ひか}えめに{言|い}っているときにそれがわかるようになります。",
  "categoryId": "R02-A03-T01",
  "tags": [
   "känslor",
@@ -83,10 +84,10 @@
   "titleSv": "Hur glad är du?",
   "paragraphs": [
    "Aiko tycker att svenskar ofta pratar om känslor på ett försiktigt sätt. När hennes kollega Sara är jätteglad säger hon bara: ”Det är tämligen bra.” När hon är lite ledsen säger hon att hon är aningen trött.",
-   "Max är annorlunda. Han säger att maten är otroligt god och att filmen var extremt spännande. När hans lag förlorar är han fruktansvärt arg.",
-   "En dag får Aiko ett brev från sin mormor i Japan. Hon blir djupt tacksam, och efter en stund är hon så överväldigad att hon börjar gråta. Max blir orolig. – Är du ledsen? – Inte det minsta, säger Aiko. Jag är oerhört glad.",
-   "– Du blir himla glad för ett brev, säger Max. – Och du blir hemskt arg för en match, säger Aiko och skrattar. Du kan också överreagera! – Nu ska du inte ta i, säger Max.",
-   "De förstår att alla visar känslor på olika sätt. När Sara säger att hon mår någorlunda bra, mår hon kanske riktigt bra. Och Max är, milt sagt, lite väl tydlig ibland."
+   "Erik är annorlunda. Han säger att maten är otroligt god och att filmen var extremt spännande. När hans lag förlorar är han fruktansvärt arg.",
+   "En dag får Aiko ett brev från sin mormor i Japan. Hon blir djupt tacksam, och efter en stund är hon så överväldigad att hon börjar gråta. Erik blir orolig. – Är du ledsen? – Inte det minsta, säger Aiko. Jag är oerhört glad.",
+   "– Du blir himla glad för ett brev, säger Erik. – Och du blir hemskt arg för en match, säger Aiko och skrattar. Du kan också överreagera! – Nu ska du inte ta i, säger Erik.",
+   "De förstår att alla visar känslor på olika sätt. När Sara säger att hon mår någorlunda bra, mår hon kanske riktigt bra. Och Erik är, milt sagt, lite väl tydlig ibland."
   ],
   "questions": [
    {
@@ -108,9 +109,9 @@
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Max pratar om känslor på ett försiktigt sätt.",
+    "statementSv": "Erik pratar om känslor på ett försiktigt sätt.",
     "correct": false,
-    "explanationSv": "Max är annorlunda. Han säger att maten är otroligt god …",
+    "explanationSv": "Erik är annorlunda. Han säger att maten är otroligt god …",
     "explanationJa": "マックスは{大|おお}げさに{表現|ひょうげん}します。"
    },
    {
@@ -121,7 +122,7 @@
     "options": [
      "Hon blir så glad av ett brev från mormor",
      "Hon har ont",
-     "Hon är arg på Max",
+     "Hon är arg på Erik",
      "Hon saknar sitt jobb"
     ],
     "correctIndex": 0,
@@ -132,7 +133,7 @@
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Hur blir Max när hans lag förlorar?",
+    "promptSv": "Hur blir Erik när hans lag förlorar?",
     "options": [
      "Glad",
      "Trött",
@@ -147,14 +148,11 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko och Max tycker att alla visar känslor på samma sätt.",
+    "statementSv": "Aiko och Erik tycker att alla visar känslor på samma sätt.",
     "correct": false,
     "explanationSv": "De förstår att alla visar känslor på olika sätt.",
     "explanationJa": "{人|ひと}によって{表現|ひょうげん}が{違|ちが}うと{気|き}づきます。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {

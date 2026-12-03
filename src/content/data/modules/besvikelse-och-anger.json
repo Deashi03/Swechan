@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.besvikelse-och-anger",
- "contentVersion": 2,
- "updatedAt": "2026-11-19",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Besvikelse och ånger",
  "titleJa": "{失望|しつぼう}と{後悔|こうかい}",
- "descriptionSv": "Besvikelse och ånger: förväntning, besvikelse, besviken, snopen, missa chansen, felbeslut, förebrå, ångerfull, dyster, gjort är gjort, gråta över spilld mjölk, missräkning, svika, svek och tappa sugen.",
- "descriptionJa": "{失望|しつぼう}と{後悔|こうかい}：{期待|きたい}、{失望|しつぼう}、がっかりした、あてが{外|はず}れた、チャンスを{逃|のが}す、{間違|まちが}った{判断|はんだん}、{責|せ}める、{後悔|こうかい}している、{陰気|いんき}な、すんだことはしかたない、{覆水盆|ふくすいぼん}に{返|かえ}らず、{期待外|きたいはず}れ、{裏切|うらぎ}る、{裏切|うらぎ}り、やる{気|き}をなくす。",
+ "descriptionSv": "Lär dig prata om besvikelser och misstag, trösta någon som ångrar sig och säga att det är dags att gå vidare.",
+ "descriptionJa": "がっかりしたことや{失敗|しっぱい}について{話|はな}し、{後悔|こうかい}している{人|ひと}を{慰|なぐさ}め、{前|まえ}に{進|すす}もうと{伝|つた}えられるようになります。",
  "categoryId": "R02-A03-T02",
  "tags": [
   "känslor",
@@ -82,18 +83,18 @@
  "reading": {
   "titleSv": "Lägenheten",
   "paragraphs": [
-   "Max och Aiko har letat efter en större lägenhet i ett år. Förra veckan hittade de en perfekt lägenhet nära parken. Deras förväntningar var höga.",
-   "Men de svarade inte på mejlet i tid, och en annan familj fick lägenheten. Det var en stor besvikelse. Max blev väldigt besviken och lite snopen.",
-   "– Vi missade chansen, säger Max. Det var ett felbeslut att vänta. Han börjar förebrå sig själv. Han är ångerfull och dyster hela helgen.",
+   "Erik och Aiko har letat efter en större lägenhet i ett år. Förra veckan hittade de en perfekt lägenhet nära parken. Deras förväntningar var höga.",
+   "Men de svarade inte på mejlet i tid, och en annan familj fick lägenheten. Det var en stor besvikelse. Erik blev väldigt besviken och lite snopen.",
+   "– Vi missade chansen, säger Erik. Det var ett felbeslut att vänta. Han börjar förebrå sig själv. Han är ångerfull och dyster hela helgen.",
    "Aiko är också ledsen, men hon säger: – Gjort är gjort. Det är ingen idé att gråta över spilld mjölk. Det var en missräkning, inte slutet på världen.",
-   "– Jag sa att vi skulle få en större lägenhet i år, säger Max. Jag vill inte svika dig. Det känns som ett svek. – Du har inte svikit mig, säger Aiko. Vi ska inte tappa sugen. Vi letar vidare."
+   "– Jag sa att vi skulle få en större lägenhet i år, säger Erik. Jag vill inte svika dig. Det känns som ett svek. – Du har inte svikit mig, säger Aiko. Vi ska inte tappa sugen. Vi letar vidare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad letar Max och Aiko efter?",
+    "promptSv": "Vad letar Erik och Aiko efter?",
     "options": [
      "En större lägenhet",
      "Ett nytt jobb",
@@ -101,7 +102,7 @@
      "En hund"
     ],
     "correctIndex": 0,
-    "explanationSv": "Max och Aiko har letat efter en större lägenhet i ett år.",
+    "explanationSv": "Erik och Aiko har letat efter en större lägenhet i ett år.",
     "explanationJa": "{広|ひろ}いアパートです。"
    },
    {
@@ -147,14 +148,11 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att Max har svikit henne.",
+    "statementSv": "Aiko tycker att Erik har svikit henne.",
     "correct": false,
     "explanationSv": "– Du har inte svikit mig, säger Aiko.",
     "explanationJa": "{裏切|うらぎ}られたとは{思|おも}っていません。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {
