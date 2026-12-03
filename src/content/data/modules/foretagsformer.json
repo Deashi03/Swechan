@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Företagsformer",
  "titleJa": "{企業形態|きぎょうけいたい}",
- "descriptionSv": "Företagsformer: företagsform, bolag, ägare, ansvar, enskild firma, aktiebolag, personligt ansvar, aktiekapital, delägare, kompanjon, handelsbolag, styrelse, ekonomisk förening, vd, organisationsnummer, grunda och avtal.",
- "descriptionJa": "{企業形態|きぎょうけいたい}：{企業形態|きぎょうけいたい}、{会社|かいしゃ}、{持|も}ち{主|ぬし}、{責任|せきにん}、{個人事業|こじんじぎょう}、{株式会社|かぶしきがいしゃ}、{個人|こじん}としての{責任|せきにん}、{資本金|しほんきん}、{共同所有者|きょうどうしょゆうしゃ}、パートナー、{合名会社|ごうめいがいしゃ}、{取締役会|とりしまりやくかい}、{経済組合|けいざいくみあい}、{社長|しゃちょう}、{法人番号|ほうじんばんごう}、{設立|せつりつ}する、{契約|けいやく}。",
+ "descriptionSv": "Lär dig skillnaden mellan de vanligaste företagsformerna i Sverige, vem som äger företaget och vem som har ansvar om det inte kan betala.",
+ "descriptionJa": "スウェーデンでよくある{企業形態|きぎょうけいたい}の{違|ちが}いと、だれが{会社|かいしゃ}を{所有|しょゆう}し、{会社|かいしゃ}が{支払|しはら}えないときにだれが{責任|せきにん}を{負|お}うのかを{学|まな}びます。",
  "categoryId": "R03-A03-T04",
  "tags": [
   "ekonomi",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Aktiebolagslagen (2005:551) 1 kap. 5 §: ett privat aktiebolag ska ha ett aktiekapital på minst 25 000 kronor (sedan 1 januari 2020); aktieägarna har som huvudregel inget personligt betalningsansvar för bolagets förpliktelser.",
-   "Lagen (1980:1102) om handelsbolag och enkla bolag: ett handelsbolag har minst två delägare, ska registreras i handelsregistret hos Bolagsverket, och bolagsmännen svarar solidariskt för bolagets förpliktelser.",
-   "Lagen (2018:672) om ekonomiska föreningar: en ekonomisk förening ska ha minst tre medlemmar; huvudregeln är en röst per medlem.",
-   "Skatteverket/Bolagsverket: en enskild näringsidkare använder sitt personnummer som identitetsbeteckning; juridiska personer får ett tiosiffrigt organisationsnummer."
+   {
+    "text": "Ett privat aktiebolag ska ha ett aktiekapital på minst 25 000 kronor, och aktieägarna har som huvudregel inget personligt ansvar för bolagets skulder.",
+    "source": "Aktiebolagslagen (2005:551) 1 kap. 3 och 5 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett handelsbolag har minst två delägare, ska registreras hos Bolagsverket, och delägarna svarar solidariskt för bolagets skulder.",
+    "source": "Lagen (1980:1102) om handelsbolag och enkla bolag",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En ekonomisk förening ska ha minst tre medlemmar, och huvudregeln är en röst per medlem.",
+    "source": "Lagen (2018:672) om ekonomiska föreningar",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En enskild näringsidkare använder sitt personnummer, medan juridiska personer får ett organisationsnummer med tio siffror.",
+    "source": "Skatteverket, skatteverket.se; Bolagsverket, bolagsverket.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Vad är bra och dåligt med personligt ansvar?",
    "Vilka företagsformer finns i Japan? Liknar de de svenska?"
   ]
- }
+ },
+ "standard": 2
 }

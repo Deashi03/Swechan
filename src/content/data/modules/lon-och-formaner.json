@@ -1,11 +1,11 @@
 {
  "id": "m.lon-och-formaner",
- "contentVersion": 2,
- "updatedAt": "2026-11-27",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Lön och förmåner",
  "titleJa": "{給料|きゅうりょう}と{福利厚生|ふくりこうせい}",
- "descriptionSv": "Lön och förmåner: månadslön, timlön, ingångslön, bruttolön, nettolön, betala ut, lönespecifikation, övertid, övertidsersättning, OB-tillägg, provision, lönesamtal, löneanspråk, löneförhöjning, förmån, friskvårdsbidrag och tjänstepension.",
- "descriptionJa": "{給料|きゅうりょう}と{福利厚生|ふくりこうせい}：{月給|げっきゅう}、{時給|じきゅう}、{初任給|しょにんきゅう}、{額面給与|がくめんきゅうよ}、{手取|てど}りの{給料|きゅうりょう}、{支払|しはら}う、{給与明細|きゅうよめいさい}、{残業|ざんぎょう}、{残業代|ざんぎょうだい}、{深夜|しんや}・{休日|きゅうじつ}{勤務手当|きんむてあて}、{歩合|ぶあい}、{給与面談|きゅうよめんだん}、{希望給与|きぼうきゅうよ}、{昇給|しょうきゅう}、{福利厚生|ふくりこうせい}、{健康増進手当|けんこうぞうしんてあて}、{企業年金|きぎょうねんきん}。",
+ "descriptionSv": "Lär dig läsa en lönespecifikation och tala om lön, tillägg och förmåner, till exempel när du ska ange ett löneanspråk eller har lönesamtal.",
+ "descriptionJa": "{給与明細|きゅうよめいさい}の{読|よ}み{方|かた}と、{給料|きゅうりょう}、{手当|てあて}、{福利厚生|ふくりこうせい}についての{話|はな}し{方|かた}を{学|まな}びます。たとえば{希望給与|きぼうきゅうよ}を{伝|つた}えるときや{給与面談|きゅうよめんだん}のときに{役立|やくだ}ちます。",
  "categoryId": "R03-A03-T03",
  "tags": [
   "arbete",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Sverige har ingen lagstadgad minimilön; lön, OB-tillägg och övertidsersättning regleras i kollektivavtal eller i det enskilda anställningsavtalet (Medlingsinstitutet, mi.se; arbetstidslagen 1982:673 om övertid).",
-   "Skatteverket: förmåner som till exempel förmånsbil är skattepliktiga, medan friskvårdsbidrag är skattefritt upp till ett visst belopp per år (beloppet ändras och nämns därför inte). Beloppen i texten är påhittade exempel."
+   {
+    "text": "Sverige har ingen lagstadgad minimilön. Lön, OB-tillägg och övertidsersättning bestäms i kollektivavtal eller i det egna anställningsavtalet.",
+    "source": "Medlingsinstitutet, mi.se; arbetstidslagen (1982:673) om övertid",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Förmåner, till exempel en bil som man får använda privat, är skattepliktiga. Friskvårdsbidrag är skattefritt upp till ett visst belopp per år.",
+    "source": "Skatteverket, skatteverket.se: Förmåner",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Är det vanligt att prata om sin lön i ditt land?",
    "Skulle du vilja ha provision i stället för fast lön? Varför, eller varför inte?"
   ]
- }
+ },
+ "standard": 2
 }

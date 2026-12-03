@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-02",
  "titleSv": "Omsättning och kostnader",
  "titleJa": "{売上|うりあげ}と{費用|ひよう}",
- "descriptionSv": "Omsättning och kostnader: försäljning, omsättning, intäkt, kostnad, fast kostnad, rörlig kostnad, hyra, inköp, arbetsgivaravgift, personalkostnad, faktura, fakturera, moms, kvitto, bokföring, bokföra, räkenskapsår och kalkyl.",
- "descriptionJa": "{売上|うりあげ}と{費用|ひよう}：{販売|はんばい}、{売上高|うりあげだか}、{収益|しゅうえき}、{費用|ひよう}、{固定費|こていひ}、{変動費|へんどうひ}、{家賃|やちん}、{仕入|しい}れ、{雇用主負担|こようぬしふたん}の{社会保険料|しゃかいほけんりょう}、{人件費|じんけんひ}、{請求書|せいきゅうしょ}、{請求|せいきゅう}する、{付加価値税|ふかかちぜい}、レシート、{簿記|ぼき}、{帳簿|ちょうぼ}に{記入|きにゅう}する、{会計年度|かいけいねんど}、{試算|しさん}。",
+ "descriptionSv": "Lär dig tala om ett företags ekonomi: hur mycket det säljer, vilka kostnader det har, och hur man bokför och räknar på pengarna.",
+ "descriptionJa": "{会社|かいしゃ}のお{金|かね}について{話|はな}す{方法|ほうほう}を{学|まな}びます。どれだけ{売|う}れているか、どんな{費用|ひよう}があるか、そして{帳簿|ちょうぼ}のつけ{方|かた}やお{金|かね}の{計算|けいさん}のしかたです。",
  "categoryId": "R03-A03-T04",
  "tags": [
   "ekonomi",
@@ -166,10 +166,24 @@
    }
   ],
   "factSources": [
-   "Bokföringslagen (1999:1078): alla företag är bokföringsskyldiga; räkenskapsinformation ska arkiveras i sju år (7 kap. 2 §). Fysiska personer (enskild näringsverksamhet) ska ha kalenderår som räkenskapsår (3 kap.).",
-   "Skatteverket: de fulla arbetsgivaravgifterna är 31,42 procent av lönen (gäller sedan flera år, men kan ändras); för personer som fyllt 67 betalas bara ålderspensionsavgift. Därför står ”ungefär 31 procent” i texten.",
-   "Mervärdesskattelagen (2023:200): snittblommor beskattas med 25 procent moms.",
-   "Butikens siffror är påhittade."
+   {
+    "text": "Alla företag är bokföringsskyldiga, och räkenskapsinformationen ska sparas i sju år. En enskild näringsidkare ska ha kalenderår som räkenskapsår.",
+    "source": "Bokföringslagen (1999:1078) 3 kap. och 7 kap. 2 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den fulla arbetsgivaravgiften är 31,42 procent av lönen. För vissa grupper, till exempel äldre, är den lägre.",
+    "source": "Skatteverket, skatteverket.se: Arbetsgivaravgifter",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Snittblommor har 25 procent moms.",
+    "source": "Mervärdesskattelagen (2023:200); Skatteverket, skatteverket.se: Momssatser",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +194,6 @@
    "Skulle du vilja göra bokföringen själv, eller betala någon annan för det?",
    "Vad skulle du räkna med i en kalkyl om du ville öppna en butik?"
   ]
- }
+ },
+ "standard": 2
 }

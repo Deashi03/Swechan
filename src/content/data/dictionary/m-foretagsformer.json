@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Företagsformen bestämmer vem som äger företaget, vem som har ansvar för skulderna och hur man betalar skatt. Det finns flera företagsformer, och de passar för olika sorters företag.",
+      "ja": "{企業形態|きぎょうけいたい}によって、だれが{会社|かいしゃ}を{所有|しょゆう}するか、だれが{借金|しゃっきん}に{責任|せきにん}を{持|も}つか、そして{税金|ぜいきん}をどう{払|はら}うかが{決|き}まります。{企業形態|きぎょうけいたい}にはいくつか{種類|しゅるい}があり、それぞれ{違|ちが}う{種類|しゅるい}の{会社|かいしゃ}に{向|む}いています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bolag",
@@ -74,9 +82,33 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "företag"
+    },
+    {
+     "id": "s.bolag.2",
+     "ja": "（{話|はな}し{言葉|ことば}で）{国営|こくえい}の{酒屋|さかや}",
+     "defSv": "Vardagligt ord för Systembolaget, den butik där man köper vin och annan alkohol i Sverige.",
+     "defJa": "スウェーデンでワインなどのお{酒|さけ}を{買|か}う{国|くに}の{店|みせ}、Systembolagetの{話|はな}し{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han gick till bolaget och köpte en flaska vin.",
+       "ja": "{彼|かれ}は{酒屋|さかや}に{行|い}って、ワインを1{本|ぽん}{買|か}いました。"
+      }
+     ],
+     "labelSv": "Systembolaget",
+     "register": "informal",
+     "level": "B1",
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enskild-firma",
@@ -105,8 +137,8 @@
       }
      ],
      "explanation": {
-      "sv": "En enskild firma är en av de vanligaste företagsformerna i Sverige, och den är lätt att starta. Man behöver inget startkapital, och man registrerar firman hos Skatteverket. Företaget och ägaren räknas som samma person enligt lagen. Det betyder att om firman inte kan betala, måste ägaren betala med sina egna pengar. Ägaren betalar skatt på vinsten som på en inkomst.",
-      "ja": "「enskild firma」は、スウェーデンで{最|もっと}もよく{使|つか}われる{企業形態|きぎょうけいたい}の{一|ひと}つで、{簡単|かんたん}に{始|はじ}められます。{開業資金|かいぎょうしきん}は{必要|ひつよう}なく、スウェーデン{税務庁|ぜいむちょう}に{登録|とうろく}します。{法律|ほうりつ}では、{会社|かいしゃ}と{持|も}ち{主|ぬし}は{同|おな}じ{人|ひと}とみなされます。そのため、{会社|かいしゃ}が{払|はら}えなくなると、{持|も}ち{主|ぬし}が{自分|じぶん}のお{金|かね}で{払|はら}わなければなりません。{持|も}ち{主|ぬし}は{利益|りえき}に{対|たい}して、{収入|しゅうにゅう}と{同|おな}じように{税金|ぜいきん}を{払|はら}います。"
+      "sv": "En enskild firma ägs av en enda person och är en av de vanligaste företagsformerna i Sverige. Man behöver inget startkapital, men ägaren och firman räknas som samma person enligt lagen. Om firman inte kan betala, måste ägaren därför betala med sina egna pengar.",
+      "ja": "{個人事業|こじんじぎょう}は{一人|ひとり}の{人|ひと}が{所有|しょゆう}する{事業|じぎょう}で、スウェーデンでもっとも{一般的|いっぱんてき}な{企業形態|きぎょうけいたい}の{一|ひと}つです。{開業資金|かいぎょうしきん}は{要|い}りませんが、{法律|ほうりつ}の{上|うえ}では{持|も}ち{主|ぬし}と{事業|じぎょう}は{同|おな}じ{人|ひと}とみなされます。そのため、{事業|じぎょう}がお{金|かね}を{払|はら}えないときは、{持|も}ち{主|ぬし}が{自分|じぶん}のお{金|かね}で{払|はら}わなければなりません。"
      },
      "tags": [
       "ekonomi",
@@ -117,7 +149,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktiebolag",
@@ -146,8 +182,8 @@
       }
      ],
      "explanation": {
-      "sv": "Ett aktiebolag räknas som en egen person enligt lagen. Ägarna har satt in pengar i bolaget, och om det går dåligt kan de förlora de pengarna, men inte mer. För ett privat aktiebolag måste ägarna sätta in minst 25 000 kronor. Aktiebolaget ska registreras hos en myndighet och varje år lämna en årsredovisning.",
-      "ja": "「aktiebolag」は、{法律|ほうりつ}では{独立|どくりつ}した{一人|ひとり}の「{人|ひと}」とみなされます。{持|も}ち{主|ぬし}は{会社|かいしゃ}にお{金|かね}を{出|だ}していて、うまくいかなかったときはそのお{金|かね}を{失|うしな}うことはありますが、それ{以上|いじょう}を{失|うしな}うことはありません。{非公開|ひこうかい}の{株式会社|かぶしきがいしゃ}では、{持|も}ち{主|ぬし}は{少|すく}なくとも25,000クローナを{出|だ}さなければなりません。{株式会社|かぶしきがいしゃ}は{役所|やくしょ}に{登録|とうろく}し、{毎年|まいとし}{年次報告書|ねんじほうこくしょ}を{提出|ていしゅつ}します。"
+      "sv": "Ett aktiebolag räknas som en egen person enligt lagen, och ägarna kan bara förlora de pengar som de har satt in. För ett privat aktiebolag måste ägarna sätta in minst 25 000 kronor. Bolaget ska registreras hos en myndighet och lämna en årsredovisning varje år.",
+      "ja": "{株式会社|かぶしきがいしゃ}は{法律|ほうりつ}の{上|うえ}で{独立|どくりつ}した{人|ひと}とみなされ、{持|も}ち{主|ぬし}が{失|うしな}うのは{出|だ}したお{金|かね}だけです。{非公開|ひこうかい}の{株式会社|かぶしきがいしゃ}では、{持|も}ち{主|ぬし}は{少|すく}なくとも25,000クローナを{出|だ}さなければなりません。{会社|かいしゃ}は{役所|やくしょ}に{登録|とうろく}し、{毎年|まいとし}{年次報告書|ねんじほうこくしょ}を{提出|ていしゅつ}します。"
      },
      "tags": [
       "ekonomi",
@@ -158,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.personligt-ansvar",
@@ -184,6 +224,10 @@
       {
        "sv": "I en enskild firma har ägaren personligt ansvar.",
        "ja": "{個人事業|こじんじぎょう}では、{持|も}ち{主|ぬし}が{個人|こじん}として{責任|せきにん}を{負|お}います。"
+      },
+      {
+       "sv": "Delägarna i ett handelsbolag har personligt ansvar för bolagets skulder.",
+       "ja": "{合名会社|ごうめいがいしゃ}の{共同所有者|きょうどうしょゆうしゃ}は、{会社|かいしゃ}の{借金|しゃっきん}に{個人|こじん}として{責任|せきにん}を{負|お}います。"
       }
      ],
      "explanation": {
@@ -197,9 +241,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha personligt ansvar",
+      "personligt betalningsansvar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktiekapital",
@@ -225,6 +277,10 @@
       {
        "sv": "Aktiekapitalet måste vara minst 25 000 kronor.",
        "ja": "{資本金|しほんきん}は{少|すく}なくとも25,000クローナ{必要|ひつよう}です。"
+      },
+      {
+       "sv": "De tre ägarna satte in var sin del av aktiekapitalet.",
+       "ja": "3{人|にん}の{持|も}ち{主|ぬし}は、それぞれ{資本金|しほんきん}の{一部|いちぶ}を{出|だ}しました。"
       }
      ],
      "explanation": {
@@ -238,9 +294,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sätta in aktiekapital",
+      "ett aktiekapital på 25 000 kronor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.delägare",
@@ -275,9 +339,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En delägare äger en del av ett företag tillsammans med andra. Om företaget går bra får delägarna dela på vinsten.",
+      "ja": "{共同所有者|きょうどうしょゆうしゃ}は、ほかの{人|ひと}たちと{一緒|いっしょ}に{会社|かいしゃ}の{一部|いちぶ}を{所有|しょゆう}しています。{会社|かいしゃ}がうまくいけば、{共同所有者|きょうどうしょゆうしゃ}たちで{利益|りえき}を{分|わ}け{合|あ}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kompanjon",
@@ -314,7 +386,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handelsbolag",
@@ -340,6 +416,10 @@
       {
        "sv": "Två vänner driver sin butik som ett handelsbolag.",
        "ja": "{二人|ふたり}の{友人|ゆうじん}は{店|みせ}を{合名会社|ごうめいがいしゃ}として{経営|けいえい}しています。"
+      },
+      {
+       "sv": "Om handelsbolaget inte kan betala, får delägarna betala med sina egna pengar.",
+       "ja": "{合名会社|ごうめいがいしゃ}が{支払|しはら}えないときは、{共同所有者|きょうどうしょゆうしゃ}が{自分|じぶん}のお{金|かね}で{払|はら}うことになります。"
       }
      ],
      "explanation": {
@@ -353,9 +433,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "driva ett handelsbolag",
+      "starta ett handelsbolag",
+      "delägare i ett handelsbolag"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.styrelse",
@@ -392,7 +481,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ekonomisk-förening",
@@ -418,6 +511,10 @@
       {
        "sv": "Bönderna i byn har bildat en ekonomisk förening.",
        "ja": "その{村|むら}の{農家|のうか}たちは{協同組合|きょうどうくみあい}を{作|つく}りました。"
+      },
+      {
+       "sv": "En ekonomisk förening måste ha minst tre medlemmar.",
+       "ja": "{協同組合|きょうどうくみあい}には、{少|すく}なくとも3{人|にん}の{組合員|くみあいいん}が{必要|ひつよう}です。"
       }
      ],
      "explanation": {
@@ -431,9 +528,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bilda en ekonomisk förening",
+      "medlem i en ekonomisk förening"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vd",
@@ -474,7 +579,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.organisationsnummer",
@@ -500,6 +609,10 @@
       {
        "sv": "Skriv företagets organisationsnummer på fakturan.",
        "ja": "{請求書|せいきゅうしょ}に{会社|かいしゃ}の{法人番号|ほうじんばんごう}を{書|か}いてください。"
+      },
+      {
+       "sv": "Skriv organisationsnumret när du beställer som företag.",
+       "ja": "{会社|かいしゃ}として{注文|ちゅうもん}するときは、{法人番号|ほうじんばんごう}を{入力|にゅうりょく}してください。"
       }
      ],
      "explanation": {
@@ -513,9 +626,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "företagets organisationsnummer",
+      "ange organisationsnummer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
