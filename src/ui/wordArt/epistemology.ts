@@ -6,7 +6,7 @@
  * reasons are stones and pillars, evidence is charts and documents. Digits, ? and ! only; no words, no letters
  * and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, cloud, crossedArms } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -182,7 +182,7 @@ export const EPISTEMOLOGY_MOTIFS: Record<string, Svg> = {
     reach(34, 0.92, -1, 18, 80), at(14, 84, 1, rect(-6, -6, 12, 12, '#8d8a86', 3, C.ink, 1.1)), ground),
   /** sinnesvilla: a straight stick looks broken in a glass of water. */
   'kun.sinnesvilla': all(bg(), path('M40 30 L44 104 C44 108 76 108 76 104 L80 30 Z', 'rgba(220,240,252,0.5)', C.ink, 1.8), path('M42 60 L78 60 L76 104 C76 108 44 108 44 104 Z', 'rgba(90,167,214,0.45)', null), line('M42 60 L78 60', SEA, 1.6),
-    line('M36 14 L58 60', WOOD, 5), line('M66 60 L76 98', WOOD, 5), eye(98, 30, 0.9), qm(98, 52, 14, HL), greyed(line('M100 70 L100 106', WOOD, 4)), ground),
+    line('M36 14 L58 60', WOOD, 5), waPulse('kun-sinnesvilla-pinne', line('M66 60 L76 98', WOOD, 5)), eye(98, 30, 0.9), waPulse('kun-sinnesvilla-fraga', qm(98, 52, 14, HL)), greyed(line('M100 70 L100 106', WOOD, 4)), ground),
   /** skepticism: the whole world seen through a lens with a question mark; a grey closed book of fixed truths as contrast. */
   'kun.skepticism': all(bg('#efe9f6'), circle(54, 54, 30, SEA, C.ink, 1.6), path('M38 40 C48 34 56 44 50 52 C44 58 36 52 38 40 Z M60 58 C70 52 78 62 72 72 C66 76 58 70 60 58 Z', GRASS, C.ink, 1),
     circle(54, 54, 36, 'rgba(255,255,255,0.35)', C.ink, 3), line('M80 80 L100 100', C.brown, 7), T(54, 66, '?', 34, HL),
