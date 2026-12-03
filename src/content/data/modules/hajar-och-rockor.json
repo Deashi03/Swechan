@@ -1,11 +1,11 @@
 {
  "id": "m.hajar-och-rockor",
- "contentVersion": 4,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Hajar och rockor",
  "titleJa": "サメとエイ",
- "descriptionSv": "Hajar och rockor: haj, rocka, broskfisk, byte, angripa, tandrad, vithaj, hammarhaj, plankton, valhaj, brugd, pigghaj, gadd, stingrocka, mantarocka, knaggrocka och utrotningshotad.",
- "descriptionJa": "サメとエイ：サメ、エイ、{軟骨魚|なんこつぎょ}、{獲物|えもの}、{攻撃|こうげき}する、{歯列|しれつ}、ホホジロザメ、シュモクザメ、プランクトン、ジンベエザメ、ウバザメ、アブラツノザメ、{毒|どく}のとげ、アカエイ、マンタ、ソーンバックレイ、{絶滅|ぜつめつ}の{危機|きき}にある。",
+ "descriptionSv": "Lär dig beskriva hajar och rockor, hur de jagar och äter, och diskutera om det är vi eller hajarna som är farliga.",
+ "descriptionJa": "サメやエイの{特徴|とくちょう}や、{狩|か}りや{食|た}べ{方|かた}を{説明|せつめい}できるようになり、{危険|きけん}なのは{人間|にんげん}なのかサメなのかを{話|はな}し{合|あ}います。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -163,18 +163,48 @@
    }
   ],
   "factSources": [
-   "Hajar och rockor är broskfiskar (Chondrichthyes) med ett skelett av brosk; det finns drygt 500 beskrivna hajarter och fler än 600 arter rockor (Encyclopaedia Britannica, ”chondrichthyan”; Nationalencyklopedin, ”hajar”).",
-   "Hajarnas tänder sitter i flera rader och ersätts löpande bakifrån när de slits eller lossnar (Encyclopaedia Britannica, ”shark”).",
-   "Vithajen kan bli omkring sex meter lång (Encyclopaedia Britannica, ”white shark”; Nationalencyklopedin, ”vithaj”).",
-   "Valhajen är världens största fisk; den kan bli mer än 12 meter lång och lever av plankton (Encyclopaedia Britannica, ”whale shark”; Nationalencyklopedin, ”valhaj”).",
-   "Brugden är planktonätare och ses ibland i Skagerrak och Kattegatt (SLU Artdatabanken, ”brugd”).",
-   "Pigghajen fiskades hårt i Nordostatlanten och är klassad som akut hotad (CR) i den svenska rödlistan (SLU Artdatabanken, ”Rödlistan 2020”; Havs- och vattenmyndigheten).",
-   "Stingrockor har en giftig tagg på stjärten som främst används i försvar (Encyclopaedia Britannica, ”stingray”).",
-   "Jättemantan (Mobula birostris) kan få ett vingspann på omkring sju meter (Encyclopaedia Britannica, ”manta ray”).",
-   "Knaggrockan har tydliga taggar på ryggen och lever på botten i Västerhavet (SLU Artdatabanken, ”knaggrocka”).",
-   "Oprovocerade hajattacker dödar i genomsnitt mellan fem och tio människor per år i världen (International Shark Attack File, Florida Museum of Natural History).",
-   "Människor beräknas döda omkring 100 miljoner hajar per år (Worm m.fl., Marine Policy 2013).",
-   "Omkring 37 procent av världens hajar och rockor bedöms vara hotade enligt IUCN:s kriterier (Dulvy m.fl., Current Biology 2021; IUCN)."
+   {
+    "text": "Hajar och rockor är broskfiskar (Chondrichthyes) med ett skelett av brosk; det finns drygt 500 beskrivna hajarter och fler än 600 arter rockor.",
+    "source": "Encyclopaedia Britannica, ”chondrichthyan”; Nationalencyklopedin, ”hajar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hajarnas tänder sitter i flera rader och ersätts löpande bakifrån. Vithajen kan bli omkring sex meter lång, och hammarhajarna har ögonen ytterst på det breda huvudet.",
+    "source": "Encyclopaedia Britannica, ”shark”, ”white shark”, ”hammerhead shark”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Valhajen är världens största fisk; den kan bli mer än 12 meter lång och lever av plankton. Brugden är också planktonätare och ses ibland i Skagerrak och Kattegatt.",
+    "source": "Encyclopaedia Britannica, ”whale shark”; SLU Artdatabanken, ”brugd”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Pigghajen fiskades hårt i Nordostatlanten och har blivit mycket sällsynt i svenska vatten; den bedömdes som akut hotad (CR) i Sveriges rödlista 2020.",
+    "source": "SLU Artdatabanken, ”Rödlistade arter i Sverige 2020”; Havs- och vattenmyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Stingrockor har en giftig tagg på stjärten som främst används i försvar. Jättemantan (Mobula birostris) kan få ett vingspann på omkring sju meter. Knaggrockan har taggar på ryggen och lever på botten i Västerhavet.",
+    "source": "Encyclopaedia Britannica, ”stingray”, ”manta ray”; SLU Artdatabanken, ”knaggrocka”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Oprovocerade hajattacker dödar i genomsnitt några få (omkring 5–10) människor per år i världen, medan människor beräknas döda omkring 100 miljoner hajar per år.",
+    "source": "International Shark Attack File, Florida Museum of Natural History; Worm m.fl., Marine Policy 2013",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Omkring 37 procent av världens hajar och rockor bedöms vara hotade enligt IUCN:s kriterier.",
+    "source": "Dulvy m.fl., Current Biology 2021; IUCN",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -185,5 +215,6 @@
    "Varför tror du att många människor är rädda för hajar?",
    "Vad kan man göra för att skydda hajar och rockor?"
   ]
- }
+ },
+ "standard": 2
 }

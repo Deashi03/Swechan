@@ -1,11 +1,11 @@
 {
  "id": "m.havsfiskar",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Havsfiskar",
  "titleJa": "{海水魚|かいすいぎょ}",
- "descriptionSv": "Havsfiskar: havsfisk, torsk, kolja, sill, strömming, makrill, tonfisk, stim, plattfisk, flundra, rödspätta, marulk, fiskare, fiskebåt, trål, fiskebestånd, överfiske och fiskekvot.",
- "descriptionJa": "{海水魚|かいすいぎょ}：{海水魚|かいすいぎょ}、タラ、ハドック、ニシン、バルト{海|かい}のニシン、サバ、マグロ、{魚|さかな}の{群|む}れ、カレイ・ヒラメの{仲間|なかま}、ヌマガレイ、プレイス、アンコウ、{漁師|りょうし}、{漁船|ぎょせん}、トロール{網|あみ}、{資源量|しげんりょう}、{乱獲|らんかく}、{漁獲枠|ぎょかくわく}。",
+ "descriptionSv": "Lär dig namnen på viktiga fiskar i Västerhavet och Östersjön och förstå varför överfiske och fiskekvoter diskuteras så mycket.",
+ "descriptionJa": "スウェーデンの{西海岸|にしかいがん}の{海|うみ}やバルト{海|かい}の{大切|たいせつ}な{魚|さかな}の{名前|なまえ}を{覚|おぼ}え、{乱獲|らんかく}や{漁獲枠|ぎょかくわく}がなぜよく{議論|ぎろん}されるのかを{理解|りかい}します。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -173,16 +173,48 @@
    }
   ],
   "factSources": [
-   "Salthalten är betydligt lägre i Östersjön (bräckvatten) än i Västerhavet, och därför finns färre marina fiskarter i Östersjön (Havs- och vattenmyndigheten; SMHI, ”Salthalt i havet”).",
-   "Koljan liknar torsken men har en mörk fläck bakom bröstfenan (SLU Artdatabanken; Nationalencyklopedin, ”kolja”).",
-   "Sill och strömming är samma art (Clupea harengus); sill som fångas i Östersjön kallas i regel strömming (Nationalencyklopedin, ”strömming”; SLU Aqua).",
-   "Blåfenad tonfisk har sedan omkring 2016 åter setts regelbundet i Skagerrak och Kattegatt under sensommaren och hösten (SLU Aqua, ”Tonfisken är tillbaka”; Havs- och vattenmyndigheten).",
-   "Plattfiskarnas larver ser ut som vanliga fiskar; under utvecklingen vandrar det ena ögat över till den andra sidan av huvudet (Nationalencyklopedin, ”plattfiskar”; Encyclopaedia Britannica, ”flatfish”).",
-   "Marulken lever på botten och lockar byten med ett ombildat fenstrålsspö på huvudet (SLU Artdatabanken; Nationalencyklopedin, ”marulk”).",
-   "Det riktade fisket efter torsk i östra Östersjön stoppades av EU 2019 på grund av beståndets dåliga tillstånd (Havs- och vattenmyndigheten; Europeiska kommissionen, 2019).",
-   "Enligt FAO var ungefär en tredjedel (cirka 35–38 procent) av de bedömda fiskbestånden i världen överfiskade under 2019–2021 (FAO, ”The State of World Fisheries and Aquaculture” 2022 och 2024).",
-   "Fiskekvoter för EU:s vatten fastställs årligen av EU:s ministerråd efter vetenskapliga råd, bland annat från ICES (Europeiska kommissionen; Havs- och vattenmyndigheten).",
-   "Bottentrålning kan skada bottenmiljöer och bottenlevande djur (Havs- och vattenmyndigheten, ”Bottentrålning”; SLU Aqua)."
+   {
+    "text": "Salthalten är betydligt lägre i Östersjön (bräckvatten) än i Västerhavet, och därför finns färre marina fiskarter i Östersjön.",
+    "source": "Havs- och vattenmyndigheten; SMHI Kunskapsbanken, ”Salthalt i havet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Koljan liknar torsken men har en mörk fläck bakom bröstfenan. Sill och strömming är samma art (Clupea harengus); sill som fångas i Östersjön kallas i regel strömming.",
+    "source": "SLU Artdatabanken; Nationalencyklopedin, ”kolja”, ”strömming”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Blåfenad tonfisk har sedan omkring 2016 åter setts regelbundet i Skagerrak och Kattegatt under sensommaren och hösten.",
+    "source": "SLU Aqua, ”Tonfisken är tillbaka”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Plattfiskarnas larver ser ut som vanliga fiskar; under utvecklingen vandrar det ena ögat över till den andra sidan av huvudet. Marulken lever på botten och lockar byten med ett ombildat fenstrålsspö på huvudet.",
+    "source": "Nationalencyklopedin, ”plattfiskar”, ”marulk”; Encyclopaedia Britannica, ”flatfish”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Det riktade fisket efter torsk i östra Östersjön stoppades av EU 2019 på grund av beståndets dåliga tillstånd.",
+    "source": "Havs- och vattenmyndigheten; Europeiska kommissionen (2019)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enligt FAO var omkring 35–38 procent av de bedömda fiskbestånden i världen överfiskade under 2019–2021.",
+    "source": "FAO, ”The State of World Fisheries and Aquaculture” 2022 och 2024",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fiskekvoter för EU:s vatten fastställs årligen av EU:s ministerråd efter vetenskapliga råd, bland annat från ICES. Bottentrålning kan skada bottenmiljöer och bottenlevande djur.",
+    "source": "Europeiska kommissionen; Havs- och vattenmyndigheten, ”Bottentrålning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -193,5 +225,6 @@
    "Vad kan man göra mot överfiske?",
    "Tycker du att man ska sluta äta vissa fiskar?"
   ]
- }
+ },
+ "standard": 2
 }
