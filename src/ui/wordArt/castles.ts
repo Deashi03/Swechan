@@ -7,7 +7,7 @@
  * warm orange fill or outlined with the accent colour while the rest stays stone-coloured or grey. Digits
  * only; no words in the pictures and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, cloud, shield } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -271,7 +271,7 @@ export const CASTLE_MOTIFS: Record<string, Svg> = {
     path('M108 34 C116 52 116 70 108 88', 'none', HL, 2.6), path('M102 84 L108 90 L112 82', 'none', HL, 2.6), path('M12 86 C4 68 4 50 12 32', 'none', HL, 2.6), path('M18 36 L12 30 L8 38', 'none', HL, 2.6)),
   'slott.utkik': all(rect(0, 0, 120, 120, '#eaf3f8', 18, null), at(26, 112, 1, rect(-14, -50, 28, 50, STONE, 0.4, C.ink, 1.6), courses(-14, -50, 28, 50, 9), merl(-14, 14, -50, STONE, 5, 6)),
     lift(-50, fig(28, '#5a6a80', 'calm', { h: 0.36 }), on(28, 0.36, helmetL()), reach(28, 0.36, 1, 33, 84), palm(35, 81, 0.45, 90)),
-    line('M40 32 L112 62', HL, 1.4, '3 3'), line('M40 34 L112 92', HL, 1.4, '3 3'), water(56, 92, 60, 20), at(92, 92, 0.42, path('M-34 -16 C-30 2 30 2 34 -16 Z', '#8a5a2e', C.ink, 1.6), line('M0 -16 L0 -62', '#5e3a1a', 2.6), path('M-16 -58 C-12 -46 -12 -32 -16 -22 L16 -22 C12 -32 12 -46 16 -58 Z', LIME, C.ink, 1.4)), ground),
+    waPulse('slott-utkik-blick', line('M40 32 L112 62', HL, 1.4, '3 3'), line('M40 34 L112 92', HL, 1.4, '3 3')), water(56, 92, 60, 20), waIn('slott-utkik-skepp', 14, 0, at(92, 92, 0.42, path('M-34 -16 C-30 2 30 2 34 -16 Z', '#8a5a2e', C.ink, 1.6), line('M0 -16 L0 -62', '#5e3a1a', 2.6), path('M-16 -58 C-12 -46 -12 -32 -16 -22 L16 -22 C12 -32 12 -46 16 -58 Z', LIME, C.ink, 1.4))), ground),
   'slott.armborst': all(g('rotate(-12 60 60)', lo('M16 60 L96 60', WOOD, 6), path('M80 30 C90 40 90 80 80 90', 'none', IRON, 4.4), line('M80 30 L66 60 L80 90', C.ink, 1.2), arrowShaft(66, 56, 104, 56), rect(30, 62, 6, 12, WOOD2, 1, C.ink, 1), path('M16 54 L22 54 L22 66 L16 66 Z', WOOD2, C.ink, 1)), ground),
   'slott.försvarsverk': all(rect(4, 10, 112, 102, GRASS, 14, null),
     ellipse(60, 62, 54, 46, WATER, C.ink, 1.6), ellipse(60, 62, 46, 38, EARTH, C.ink, 1.6), ellipse(60, 62, 38, 31, GRASS, C.ink, 1.2),

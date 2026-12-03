@@ -24,6 +24,10 @@
       {
        "sv": "Fästningen hade en garnison på hundra soldater.",
        "ja": "その{要塞|ようさい}には100{人|にん}の{兵士|へいし}からなる{守備隊|しゅびたい}がいました。"
+      },
+      {
+       "sv": "Garnisonen bestod mest av unga soldater.",
+       "ja": "その{守備隊|しゅびたい}は、おもに{若|わか}い{兵士|へいし}でできていました。"
       }
      ],
      "register": "formal",
@@ -39,7 +43,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "soldater"
+     "labelSv": "soldater",
+     "order": 1
     },
     {
      "id": "s.garnison.2",
@@ -56,9 +61,14 @@
      "labelSv": "plats",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vakt",
@@ -78,7 +88,7 @@
      "id": "s.vakt.1",
      "ja": "{番人|ばんにん}、{警備員|けいびいん}",
      "defSv": "En person vars jobb är att passa en plats och se till att inget farligt händer.",
-     "defJa": "ある{場所|ばしょ}を{守|まも}り、{危|あぶ}ないことが{起|お}こらないように{見張|みは}るのが{仕事|しごと}の{人|ひと}。また、その{見張|みは}りの{仕事|しごと}そのもの。",
+     "defJa": "ある{場所|ばしょ}を{守|まも}り、{危|あぶ}ないことが{起|お}こらないように{見張|みは}るのが{仕事|しごと}の{人|ひと}。",
      "concept": false,
      "examples": [
       {
@@ -98,7 +108,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "person"
+     "labelSv": "person",
+     "order": 1
     },
     {
      "id": "s.vakt.2",
@@ -115,9 +126,14 @@
      "labelSv": "uppgift",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vaktpost",
@@ -143,6 +159,10 @@
       {
        "sv": "En vaktpost stod vid varje port.",
        "ja": "どの{門|もん}にも{歩哨|ほしょう}が{立|た}っていました。"
+      },
+      {
+       "sv": "Vaktposterna byttes mitt i natten.",
+       "ja": "{歩哨|ほしょう}は{真夜中|まよなか}に{交代|こうたい}しました。"
       }
      ],
      "explanation": {
@@ -157,7 +177,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "soldat"
+     "labelSv": "soldat",
+     "collocations": [
+      "ställa ut vaktposter",
+      "en vaktpost vid porten"
+     ],
+     "order": 1
     },
     {
      "id": "s.vaktpost.2",
@@ -174,9 +199,14 @@
      "labelSv": "plats",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vakthållning",
@@ -202,6 +232,10 @@
       {
        "sv": "Vakthållningen var sträng under natten.",
        "ja": "{夜|よる}の{間|あいだ}、{警備|けいび}は{厳|きび}しいものでした。"
+      },
+      {
+       "sv": "Under belägringen blev vakthållningen ännu hårdare.",
+       "ja": "{包囲|ほうい}の{間|あいだ}、{警備|けいび}はいっそう{厳|きび}しくなりました。"
       }
      ],
      "register": "formal",
@@ -218,7 +252,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utkik",
@@ -237,15 +275,20 @@
     {
      "id": "s.utkik.1",
      "ja": "{見張|みは}り、{物見|ものみ}",
-     "defSv": "När man tittar ut för att upptäcka något i tid. Också en person eller en plats för detta.",
-     "defJa": "{何|なに}かを{早|はや}めに{見|み}つけるために{外|そと}を{見|み}ること。また、そのための{人|ひと}や{場所|ばしょ}。",
+     "defSv": "När man tittar ut för att upptäcka något i tid.",
+     "defJa": "{何|なに}かを{早|はや}めに{見|み}つけるために{外|そと}を{見|み}ること。",
      "concept": false,
      "examples": [
       {
        "sv": "Han stod på utkik uppe i tornet.",
        "ja": "{彼|かれ}は{塔|とう}の{上|うえ}で{見張|みは}りをしていました。"
+      },
+      {
+       "sv": "Vi höll utkik efter fåglar vid sjön.",
+       "ja": "{私|わたし}たちは{湖|みずうみ}のそばで{鳥|とり}がいないか{見張|みは}っていました。"
       }
      ],
+     "labelSv": "att titta",
      "explanation": {
       "sv": "Att hålla utkik betyder att man tittar noga efter något, till exempel fiender eller ett skepp. Utkik används också om personen som tittar eller om platsen där hen står. På en fästning hade man alltid en utkik högst upp i ett torn, så att man kunde se faran långt innan den kom.",
       "ja": "「hålla utkik」は、{敵|てき}や{船|ふね}など{何|なに}かを{注意深|ちゅういぶか}く{見|み}ることです。{見|み}る{人|ひと}や、その{人|ひと}が{立|た}つ{場所|ばしょ}を{指|さ}すこともあります。{要塞|ようさい}では、{危険|きけん}がずっと{前|まえ}に{見|み}えるように、いつも{塔|とう}のいちばん{上|うえ}に{見張|みは}りを{置|お}きました。"
@@ -257,9 +300,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hålla utkik",
+      "stå på utkik",
+      "hålla utkik efter något"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.utkik.2",
+     "ja": "{見張|みは}り{番|ばん}、{見張|みは}り{台|だい}",
+     "defSv": "En person som håller utkik, eller platsen där hon står.",
+     "defJa": "{見張|みは}りをする{人|ひと}、またはその{人|ひと}が{立|た}つ{場所|ばしょ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Utkiken ropade att han såg land.",
+       "ja": "{見張|みは}り{番|ばん}は、{陸|りく}が{見|み}えると{叫|さけ}びました。"
+      },
+      {
+       "sv": "Från utkiken högst upp i tornet såg man långt.",
+       "ja": "{塔|とう}のいちばん{上|うえ}の{見張|みは}り{台|だい}からは、{遠|とお}くまで{見|み}えました。"
+      }
+     ],
+     "labelSv": "person eller plats",
+     "collocations": [
+      "en utkik i tornet"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.armborst",
@@ -285,6 +364,10 @@
       {
        "sv": "Med ett armborst kunde man skjuta genom en rustning.",
        "ja": "{弩|いしゆみ}を{使|つか}えば、{鎧|よろい}を{貫|つらぬ}いて{射|い}ることができました。"
+      },
+      {
+       "sv": "Armborstet var tungt att spänna.",
+       "ja": "{弩|いしゆみ}は{引|ひ}き{絞|しぼ}るのが{重|おも}たいものでした。"
       }
      ],
      "register": "historical",
@@ -301,7 +384,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.försvarsverk",
@@ -327,6 +414,10 @@
       {
        "sv": "Stadens försvarsverk var mycket starka.",
        "ja": "{町|まち}の{防御施設|ぼうぎょしせつ}はとても{頑丈|がんじょう}でした。"
+      },
+      {
+       "sv": "Delar av stadens gamla försvarsverk finns kvar i dag.",
+       "ja": "{町|まち}の{古|ふる}い{防御施設|ぼうぎょしせつ}の{一部|いちぶ}は、{今|いま}も{残|のこ}っています。"
       }
      ],
      "register": "formal",
@@ -343,7 +434,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-stånd",
@@ -370,6 +465,10 @@
       {
        "sv": "Garnisonen höll stånd i tre månader.",
        "ja": "{守備隊|しゅびたい}は3か{月|げつ}{持|も}ちこたえました。"
+      },
+      {
+       "sv": "Hon höll stånd mot all kritik.",
+       "ja": "{彼女|かのじょ}はあらゆる{批判|ひはん}に{屈|くっ}しませんでした。"
       }
      ],
      "explanation": {
@@ -386,9 +485,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hålla stånd mot något",
+      "hålla stånd mot ett anfall"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.slå-tillbaka",
@@ -416,6 +523,10 @@
       {
        "sv": "Försvararna slog tillbaka varje anfall.",
        "ja": "{守|まも}る{側|がわ}は、すべての{攻撃|こうげき}を{撃退|げきたい}しました。"
+      },
+      {
+       "sv": "Anfallet slogs tillbaka efter en lång strid.",
+       "ja": "{長|なが}い{戦|たたか}いのあと、{攻撃|こうげき}は{撃退|げきたい}されました。"
       }
      ],
      "explanation": {
@@ -434,7 +545,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "i krig"
+     "labelSv": "i krig",
+     "collocations": [
+      "slå tillbaka ett anfall",
+      "slå tillbaka fienden"
+     ],
+     "order": 1
     },
     {
      "id": "s.slå-tillbaka.2",
@@ -451,9 +567,14 @@
      "labelSv": "slå igen",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

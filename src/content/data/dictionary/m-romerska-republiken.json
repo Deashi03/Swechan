@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.romersk",
@@ -67,9 +71,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Romersk betyder att något kommer från Rom eller har med Rom att göra. Ofta menar man det gamla Rom: romerska vägar, romerska siffror och romerska städer.",
+      "ja": "「romersk」は、ローマから{来|き}た、またはローマに{関係|かんけい}があるという{意味|いみ}です。「romerska vägar（ローマの{道|みち}）」「romerska siffror（ローマ{数字|すうじ}）」「romerska städer（ローマの{都市|とし}）」のように、{古代|こだい}ローマを{指|さ}すことが{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.republik",
@@ -107,9 +119,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En republik har ingen kung eller drottning. Ledaren väljs för en viss tid. Rom blev en republik när romarna hade jagat bort sin siste kung.",
+      "ja": "{共和国|きょうわこく}には{王|おう}も{女王|じょおう}もいません。{指導者|しどうしゃ}は{一定|いってい}の{期間|きかん}のために{選|えら}ばれます。ローマは、{最後|さいご}の{王|おう}を{追|お}い{出|だ}したあと{共和国|きょうわこく}になりました。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.senat",
@@ -127,16 +147,21 @@
    "senses": [
     {
      "id": "s.senat.1",
-     "ja": "（{古代|こだい}ローマの）{元老院|げんろういん}、{上院|じょういん}",
-     "defSv": "En grupp av viktiga och erfarna män som gav råd och bestämde mycket i det gamla Rom. I dag är det en del av parlamentet i vissa länder.",
-     "defJa": "{古代|こだい}ローマで{助言|じょげん}をし、{多|おお}くのことを{決|き}めていた、{重要|じゅうよう}で{経験|けいけん}{豊|ゆた}かな{男性|だんせい}たちの{集|あつ}まり。{今|いま}では{一部|いちぶ}の{国|くに}の{議会|ぎかい}の{一部|いちぶ}。",
+     "ja": "（{古代|こだい}ローマの）{元老院|げんろういん}",
+     "defSv": "En grupp av viktiga och erfarna män som gav råd och bestämde mycket i det gamla Rom.",
+     "defJa": "{古代|こだい}ローマで{助言|じょげん}をし、{多|おお}くのことを{決|き}めていた、{重要|じゅうよう}で{経験|けいけん}{豊|ゆた}かな{男性|だんせい}たちの{集|あつ}まり。",
      "concept": false,
      "examples": [
       {
        "sv": "Senaten möttes i ett stort hus vid torget.",
        "ja": "{元老院|げんろういん}は{広場|ひろば}のそばの{大|おお}きな{建物|たてもの}で{開|ひら}かれました。"
+      },
+      {
+       "sv": "Senaten möttes ofta för att tala om krig och pengar.",
+       "ja": "{元老院|げんろういん}は、{戦争|せんそう}やお{金|かね}について{話|はな}し{合|あ}うためによく{開|ひら}かれました。"
       }
      ],
+     "labelSv": "i Rom",
      "explanation": {
       "sv": "Ordet senat kommer från ett gammalt ord som betyder gammal man. I Rom var senaten ett råd där män från rika och viktiga familjer satt hela livet. I dag har till exempel USA och Italien en senat, som är en av två delar av parlamentet. Sverige har ingen senat.",
       "ja": "「senat」は、「{老人|ろうじん}」を{意味|いみ}する{古|ふる}い{言葉|ことば}から{来|き}ています。ローマの{元老院|げんろういん}は、{裕福|ゆうふく}で{重要|じゅうよう}な{家|いえ}の{男性|だんせい}たちが{一生|いっしょう}{議席|ぎせき}を{持|も}つ{会議|かいぎ}でした。{今|いま}ではアメリカやイタリアなどに、{二|ふた}つある{議院|ぎいん}の{一|ひと}つとして{上院|じょういん}（senat）があります。スウェーデンには{上院|じょういん}はありません。"
@@ -147,9 +172,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sitta i senaten",
+      "senaten bestämde"
+     ]
+    },
+    {
+     "id": "s.senat.2",
+     "ja": "{上院|じょういん}",
+     "defSv": "Den ena av två delar av parlamentet i vissa länder, till exempel USA.",
+     "defJa": "アメリカなど、{一部|いちぶ}の{国|くに}の{議会|ぎかい}を{構成|こうせい}する{二|ふた}つの{議院|ぎいん}の{一|ひと}つ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Lagen måste också godkännas av senaten.",
+       "ja": "その{法律|ほうりつ}は{上院|じょういん}でも{承認|しょうにん}されなければなりません。"
+      }
+     ],
+     "labelSv": "i dag",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.senator",
@@ -175,11 +226,15 @@
       {
        "sv": "Senatorerna bar vita kläder.",
        "ja": "{元老院議員|げんろういんぎいん}たちは{白|しろ}い{服|ふく}を{着|き}ていました。"
+      },
+      {
+       "sv": "Många senatorer var rädda för Caesar.",
+       "ja": "{多|おお}くの{元老院議員|げんろういんぎいん}がカエサルを{恐|おそ}れていました。"
       }
      ],
      "explanation": {
-      "sv": "I Rom var en senator en man från en rik och viktig familj, som ofta satt i senaten hela livet. Senatorerna bar vita kläder med ett rött band. I dag är en senator en politiker som folket har valt till senaten, till exempel i USA.",
-      "ja": "ローマの{元老院議員|げんろういんぎいん}は{裕福|ゆうふく}で{重要|じゅうよう}な{家|いえ}の{男性|だんせい}で、たいてい{一生|いっしょう}{元老院|げんろういん}に{議席|ぎせき}を{持|も}っていました。{議員|ぎいん}たちは{赤|あか}い{帯|おび}のついた{白|しろ}い{服|ふく}を{着|き}ていました。{今|いま}では「senator」は、アメリカなどで{上院|じょういん}に{選|えら}ばれた{政治家|せいじか}のことです。"
+      "sv": "I Rom var en senator en man från en rik och viktig familj, som ofta satt i senaten hela livet. Senatorerna bar vita kläder med en bred lila rand. I dag är en senator en politiker som folket har valt till senaten, till exempel i USA.",
+      "ja": "ローマの{元老院議員|げんろういんぎいん}は{裕福|ゆうふく}で{重要|じゅうよう}な{家|いえ}の{男性|だんせい}で、たいてい{一生|いっしょう}{元老院|げんろういん}に{議席|ぎせき}を{持|も}っていました。{議員|ぎいん}たちは、{紫|むらさき}の{太|ふと}い{線|せん}が{入|はい}った{白|しろ}い{服|ふく}を{着|き}ていました。{今|いま}では「senator」は、アメリカなどで{上院|じょういん}に{選|えら}ばれた{政治家|せいじか}のことです。"
      },
      "tags": [
       "historia",
@@ -187,9 +242,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en romersk senator",
+      "bli senator"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konsul",
@@ -215,8 +278,13 @@
       {
        "sv": "Varje år valde romarna två nya konsuler.",
        "ja": "ローマ{人|じん}は{毎年|まいとし}、{新|あたら}しい{執政官|しっせいかん}を{二人|ふたり}{選|えら}びました。"
+      },
+      {
+       "sv": "Konsulerna hade också makten över armén.",
+       "ja": "{執政官|しっせいかん}は{軍|ぐん}を{指揮|しき}する{権限|けんげん}も{持|も}っていました。"
       }
      ],
+     "labelSv": "i Rom",
      "explanation": {
       "sv": "I den romerska republiken fanns det alltid två konsuler samtidigt. De styrde staten och armén, men bara i ett år. Eftersom de var två kunde den ena stoppa den andra. I dag betyder konsul också en person som hjälper ett lands medborgare i ett annat land, ungefär som en ambassad.",
       "ja": "ローマの{共和政|きょうわせい}では、{執政官|しっせいかん}はいつも{二人|ふたり}いました。{国|くに}と{軍|ぐん}を{率|ひき}いましたが、{任期|にんき}は{一年|いちねん}だけでした。{二人|ふたり}いたので、{一方|いっぽう}がもう{一方|いっぽう}を{止|と}めることができました。{今|いま}では「konsul」は、{外国|がいこく}で{自国|じこく}の{国民|こくみん}を{助|たす}ける「{領事|りょうじ}」という{意味|いみ}でも{使|つか}います。"
@@ -227,9 +295,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli vald till konsul",
+      "de två konsulerna"
+     ]
+    },
+    {
+     "id": "s.konsul.2",
+     "ja": "{領事|りょうじ}",
+     "defSv": "En person som ett land har i en stad i ett annat land, för att hjälpa sitt eget lands medborgare där.",
+     "defJa": "{自国|じこく}の{国民|こくみん}を{助|たす}けるために、{外国|がいこく}の{都市|とし}に{置|お}かれている{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick hjälp av den svenska konsuln i staden.",
+       "ja": "{彼女|かのじょ}はその{町|まち}のスウェーデン{領事|りょうじ}に{助|たす}けてもらいました。"
+      }
+     ],
+     "labelSv": "i dag",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.patricier",
@@ -255,6 +349,10 @@
       {
        "sv": "I början kunde bara patricier bli konsuler.",
        "ja": "{初|はじ}めは、パトリキしか{執政官|しっせいかん}になれませんでした。"
+      },
+      {
+       "sv": "Patricierna ägde det mesta av jorden.",
+       "ja": "パトリキが{土地|とち}のほとんどを{持|も}っていました。"
       }
      ],
      "explanation": {
@@ -267,9 +365,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en rik patricier",
+      "patricier och plebejer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.plebej",
@@ -295,8 +401,13 @@
       {
        "sv": "Plebejerna ville ha mer makt.",
        "ja": "プレブスたちは、もっと{権力|けんりょく}を{欲|ほ}しがっていました。"
+      },
+      {
+       "sv": "Till slut fick också plebejer bli konsuler.",
+       "ja": "ついに、プレブスも{執政官|しっせいかん}になれるようになりました。"
       }
      ],
+     "labelSv": "i Rom",
      "explanation": {
       "sv": "Plebejerna var de flesta romare, till exempel bönder och hantverkare. Under lång tid försökte de få samma rättigheter som patricierna, och till slut fick de rätt att bli konsuler.",
       "ja": "プレブスは、{農民|のうみん}や{職人|しょくにん}など、ローマ{人|じん}の{大部分|だいぶぶん}でした。{長|なが}い{間|あいだ}パトリキと{同|おな}じ{権利|けんり}を{求|もと}め、ついには{執政官|しっせいかん}になる{権利|けんり}を{得|え}ました。"
@@ -307,9 +418,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "plebejer och patricier",
+      "plebejernas rättigheter"
+     ]
+    },
+    {
+     "id": "s.plebej.2",
+     "ja": "{教養|きょうよう}のない{人|ひと}、{下品|げひん}な{人|ひと}",
+     "defSv": "En person som man tycker är dum och inte vet mycket (nedsättande).",
+     "defJa": "{愚|おろ}かで{物|もの}を{知|し}らないと{思|おも}われている{人|ひと}（けなす{言葉|ことば}）。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han kallade sina grannar för plebejer.",
+       "ja": "{彼|かれ}は{近所|きんじょ}の{人|ひと}たちを{教養|きょうよう}のない{連中|れんちゅう}だと{言|い}いました。"
+      }
+     ],
+     "labelSv": "nedsättande",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.folktribun",
@@ -335,6 +472,10 @@
       {
        "sv": "Folktribunen stoppade den nya lagen.",
        "ja": "{護民官|ごみんかん}は{新|あたら}しい{法律|ほうりつ}を{止|と}めました。"
+      },
+      {
+       "sv": "Varje år valde plebejerna nya folktribuner.",
+       "ja": "プレブスは{毎年|まいとし}{新|あたら}しい{護民官|ごみんかん}を{選|えら}びました。"
       }
      ],
      "explanation": {
@@ -347,9 +488,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "välja en folktribun",
+      "folktribunens veto"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.provins",
@@ -367,14 +516,18 @@
    "senses": [
     {
      "id": "s.provins.1",
-     "ja": "{属州|ぞくしゅう}、{州|しゅう}、{地方|ちほう}",
-     "defSv": "Ett område utanför Italien som romarna hade tagit i krig och som styrdes från Rom. I dag också en del av vissa länder.",
-     "defJa": "ローマ{人|じん}が{征服|せいふく}し、ローマから{治|おさ}められていたイタリアの{外|そと}の{地域|ちいき}。{今|いま}では{一部|いちぶ}の{国|くに}の{行政区分|ぎょうせいくぶん}も{言|い}う。",
+     "ja": "{属州|ぞくしゅう}",
+     "defSv": "Ett område utanför Italien som romarna hade tagit i krig och som styrdes från Rom.",
+     "defJa": "ローマ{人|じん}が{征服|せいふく}し、ローマから{治|おさ}められていたイタリアの{外|そと}の{地域|ちいき}。",
      "concept": false,
      "examples": [
       {
        "sv": "Egypten blev en romersk provins.",
        "ja": "エジプトはローマの{属州|ぞくしゅう}になりました。"
+      },
+      {
+       "sv": "Varje provins måste betala skatt till Rom.",
+       "ja": "どの{属州|ぞくしゅう}もローマに{税|ぜい}を{納|おさ}めなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -388,7 +541,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "område"
+     "labelSv": "område",
+     "collocations": [
+      "en romersk provins",
+      "styra en provins"
+     ]
     },
     {
      "id": "s.provins.2",
@@ -406,8 +563,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.provins.3",
+     "ja": "（{国|くに}の）{州|しゅう}、{県|けん}",
+     "defSv": "En större del av ett land, till exempel i Spanien eller Kanada.",
+     "defJa": "スペインやカナダなどの{国|くに}の、{大|おお}きな{地域|ちいき}{区分|くぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kanada har tio provinser.",
+       "ja": "カナダには10の{州|しゅう}があります。"
+      }
+     ],
+     "labelSv": "del av land",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sammansvärjning",
@@ -433,6 +612,10 @@
       {
        "sv": "Polisen stoppade en sammansvärjning mot kungen.",
        "ja": "{警察|けいさつ}は{王|おう}に{対|たい}する{陰謀|いんぼう}を{阻止|そし}しました。"
+      },
+      {
+       "sv": "Sammansvärjningen mot Caesar hade flera ledare.",
+       "ja": "カエサルに{対|たい}する{陰謀|いんぼう}には、{何人|なんにん}かの{中心人物|ちゅうしんじんぶつ}がいました。"
       }
      ],
      "explanation": {
@@ -445,9 +628,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en sammansvärjning mot kungen",
+      "avslöja en sammansvärjning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mörda",
@@ -489,7 +680,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

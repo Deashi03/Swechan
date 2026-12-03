@@ -24,6 +24,10 @@
       {
        "sv": "Kungen hade befälet över hela armén.",
        "ja": "{王|おう}は{全軍|ぜんぐん}の{指揮|しき}を{執|と}っていました。"
+      },
+      {
+       "sv": "Efter slaget tog hon befälet över fartyget.",
+       "ja": "{戦|たたか}いのあと、{彼女|かのじょ}が{船|ふね}の{指揮|しき}を{執|と}りました。"
       }
      ],
      "explanation": {
@@ -37,7 +41,13 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "rätt att bestämma"
+     "labelSv": "rätt att bestämma",
+     "collocations": [
+      "ha befälet",
+      "ta befälet",
+      "befälet över armén"
+     ],
+     "order": 1
     },
     {
      "id": "s.befäl.2",
@@ -54,9 +64,14 @@
      "labelSv": "personer",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.befälhavare",
@@ -82,6 +97,10 @@
       {
        "sv": "Befälhavaren gav order om att anfalla.",
        "ja": "{指揮官|しきかん}は{攻撃|こうげき}の{命令|めいれい}を{出|だ}しました。"
+      },
+      {
+       "sv": "Fartygets befälhavare gav order om att vända.",
+       "ja": "{船|ふね}の{指揮官|しきかん}は{引|ひ}き{返|かえ}すよう{命令|めいれい}しました。"
       }
      ],
      "explanation": {
@@ -94,9 +113,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "befälhavare för armén",
+      "överbefälhavare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fältherre",
@@ -122,6 +149,10 @@
       {
        "sv": "Fältherren red längst fram i armén.",
        "ja": "{総大将|そうだいしょう}は{軍|ぐん}の{先頭|せんとう}を{馬|うま}で{進|すす}みました。"
+      },
+      {
+       "sv": "Han räknas som en av historiens största fältherrar.",
+       "ja": "{彼|かれ}は{歴史上|れきしじょう}もっとも{偉大|いだい}な{将軍|しょうぐん}の{一人|ひとり}とされています。"
       }
      ],
      "explanation": {
@@ -134,9 +165,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en stor fältherre",
+      "en skicklig fältherre"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.general",
@@ -173,7 +212,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.officer",
@@ -210,7 +253,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.order",
@@ -249,7 +296,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "befallning"
+     "labelSv": "befallning",
+     "order": 1
     },
     {
      "id": "s.order.2",
@@ -266,9 +314,14 @@
      "labelSv": "beställning",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.formation",
@@ -294,6 +347,10 @@
       {
        "sv": "Soldaterna ställde upp sig i en tät formation.",
        "ja": "{兵士|へいし}たちは{密集|みっしゅう}した{隊形|たいけい}に{並|なら}びました。"
+      },
+      {
+       "sv": "Flygplanen flög i formation över staden.",
+       "ja": "{飛行機|ひこうき}は{編隊|へんたい}を{組|く}んで{町|まち}の{上|うえ}を{飛|と}びました。"
       }
      ],
      "labelSv": "militär",
@@ -307,7 +364,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en tät formation",
+      "ställa upp i formation",
+      "flyga i formation"
+     ]
     },
     {
      "id": "s.formation.2",
@@ -349,7 +411,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-26"
+    "date": "2026-12-03"
    }
   },
   {
@@ -376,6 +438,10 @@
       {
        "sv": "Armén marscherade i en lång kolonn.",
        "ja": "{軍隊|ぐんたい}は{長|なが}い{縦隊|じゅうたい}で{行進|こうしん}しました。"
+      },
+      {
+       "sv": "En lång kolonn av bilar stod still på vägen.",
+       "ja": "{道路|どうろ}では{車|くるま}の{長|なが}い{列|れつ}が{止|と}まっていました。"
       }
      ],
      "labelSv": "rad av soldater",
@@ -389,7 +455,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "marschera i kolonn",
+      "en lång kolonn"
+     ],
+     "order": 1
     },
     {
      "id": "s.kolonn.2",
@@ -415,9 +486,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.reserv",
@@ -443,11 +519,16 @@
       {
        "sv": "Fältherren höll en del av armén i reserv.",
        "ja": "{総大将|そうだいしょう}は{軍|ぐん}の{一部|いちぶ}を{予備|よび}として{残|のこ}しておきました。"
+      },
+      {
+       "sv": "Till sist skickade generalen in reserven.",
+       "ja": "{最後|さいご}に{将軍|しょうぐん}は{予備部隊|よびぶたい}を{送|おく}り{込|こ}みました。"
       }
      ],
+     "labelSv": "soldater",
      "explanation": {
-      "sv": "En reserv är en del av armén som inte strider från början. Den väntar bakom de andra och skickas in där striden är svårast, eller när fienden börjar ge upp. En klok befälhavare sparade gärna en reserv så länge som möjligt. Ordet används också i vardagen om något man har extra, till exempel ett reservdäck, och om spelare som sitter på bänken.",
-      "ja": "「reserv」は、{最初|さいしょ}からは{戦|たたか}わない{軍|ぐん}の{一部|いちぶ}です。ほかの{部隊|ぶたい}の{後|うし}ろで{待|ま}ち、{戦闘|せんとう}がいちばん{苦|くる}しい{場所|ばしょ}や、{敵|てき}が{崩|くず}れ{始|はじ}めたときに{送|おく}り{込|こ}まれます。{賢|かしこ}い{指揮官|しきかん}は、{予備|よび}をできるだけ{長|なが}く{残|のこ}しておきました。{日常|にちじょう}でも、{予備|よび}のタイヤ（reservdäck）のような「{予備|よび}」や、ベンチにいる「{控|ひか}えの{選手|せんしゅ}」という{意味|いみ}で{使|つか}います。"
+      "sv": "En reserv är en del av armén som inte strider från början. Den väntar bakom de andra och skickas in där striden är svårast, eller när fienden börjar ge upp. En klok befälhavare sparade gärna en reserv så länge som möjligt.",
+      "ja": "「reserv」は、{最初|さいしょ}からは{戦|たたか}わない{軍|ぐん}の{一部|いちぶ}です。ほかの{部隊|ぶたい}の{後|うし}ろで{待|ま}ち、{戦闘|せんとう}がいちばん{苦|くる}しい{場所|ばしょ}や、{敵|てき}が{崩|くず}れ{始|はじ}めたときに{送|おく}り{込|こ}まれます。{賢|かしこ}い{指揮官|しきかん}は、{予備|よび}をできるだけ{長|なが}く{残|のこ}しておきました。"
      },
      "tags": [
       "historia",
@@ -455,9 +536,70 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hålla i reserv",
+      "skicka in reserven"
+     ],
+     "order": 2
+    },
+    {
+     "id": "s.reserv.2",
+     "ja": "{予備|よび}、{蓄|たくわ}え",
+     "defSv": "Något som man sparar och kan använda om det behövs.",
+     "defJa": "{取|と}っておいて、{必要|ひつよう}なときに{使|つか}えるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han hade lite pengar i reserv.",
+       "ja": "{彼|かれ}は{少|すこ}しお{金|かね}を{蓄|たくわ}えていました。"
+      },
+      {
+       "sv": "Vi har alltid lite mat i reserv.",
+       "ja": "{私|わたし}たちはいつも{少|すこ}し{食|た}べ{物|もの}を{予備|よび}に{取|と}ってあります。"
+      }
+     ],
+     "labelSv": "något extra",
+     "collocations": [
+      "ha något i reserv"
+     ],
+     "order": 1,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
+    },
+    {
+     "id": "s.reserv.3",
+     "ja": "{控|ひか}えの{選手|せんしゅ}",
+     "defSv": "En spelare som väntar på bänken och kan komma in i matchen.",
+     "defJa": "ベンチで{待|ま}っていて、{試合|しあい}に{出|で}ることができる{選手|せんしゅ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon var reserv i första matchen.",
+       "ja": "{彼女|かのじょ}は{最初|さいしょ}の{試合|しあい}で{控|ひか}えでした。"
+      },
+      {
+       "sv": "Tränaren satte in en reserv.",
+       "ja": "コーチは{控|ひか}えの{選手|せんしゅ}を{出|だ}しました。"
+      }
+     ],
+     "labelSv": "i sport",
+     "collocations": [
+      "sätta in en reserv"
+     ],
+     "order": 3,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.taktik",
@@ -483,11 +625,16 @@
       {
        "sv": "Med en klok taktik kunde en liten armé besegra en stor.",
        "ja": "{賢|かしこ}い{戦術|せんじゅつ}があれば、{小|ちい}さな{軍隊|ぐんたい}でも{大|おお}きな{軍隊|ぐんたい}を{打|う}ち{負|ま}かすことができました。"
+      },
+      {
+       "sv": "Generalens taktik var att anfalla från två håll.",
+       "ja": "{将軍|しょうぐん}の{戦術|せんじゅつ}は、{二方向|にほうこう}から{攻撃|こうげき}することでした。"
       }
      ],
+     "labelSv": "i strid",
      "explanation": {
-      "sv": "Taktik handlar om hur man gör i själva striden: var soldaterna ska stå, när kavalleriet ska anfalla och när man ska vänta. Den stora planen för hela kriget är en annan sak. Ordet taktik används också i vardagen, i sport och i spel: Laget bytte taktik i andra halvlek.",
-      "ja": "「taktik」は{戦闘|せんとう}そのもののやり{方|かた}、つまり{兵士|へいし}をどこに{置|お}くか、{騎兵|きへい}をいつ{突撃|とつげき}させるか、いつ{待|ま}つかということです。{戦争|せんそう}{全体|ぜんたい}のもっと{大|おお}きな{計画|けいかく}は「strategi（{戦略|せんりゃく}）」です。「taktik」は{日常|にちじょう}やスポーツ、ゲームでも{使|つか}います：「Laget bytte taktik i andra halvlek（チームは{後半|こうはん}に{戦術|せんじゅつ}を{変|か}えた）」。"
+      "sv": "Taktik handlar om hur man gör i själva striden: var soldaterna ska stå, när kavalleriet ska anfalla och när man ska vänta. Den stora planen för hela kriget är en annan sak.",
+      "ja": "「taktik」は{戦闘|せんとう}そのもののやり{方|かた}、つまり{兵士|へいし}をどこに{置|お}くか、{騎兵|きへい}をいつ{突撃|とつげき}させるか、いつ{待|ま}つかということです。{戦争|せんそう}{全体|ぜんたい}のもっと{大|おお}きな{計画|けいかく}は「strategi（{戦略|せんりゃく}）」です。"
      },
      "tags": [
       "historia",
@@ -495,9 +642,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en klok taktik",
+      "militär taktik"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.taktik.2",
+     "ja": "（{一般|いっぱん}の）{作戦|さくせん}、やり{方|かた}",
+     "defSv": "Ett klokt sätt att göra något för att nå ett mål, till exempel i sport eller spel.",
+     "defJa": "スポーツやゲームなどで、{目標|もくひょう}を{達成|たっせい}するための{賢|かしこ}いやり{方|かた}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget bytte taktik i andra halvlek.",
+       "ja": "チームは{後半|こうはん}に{作戦|さくせん}を{変|か}えました。"
+      },
+      {
+       "sv": "Vilken taktik har ni inför matchen?",
+       "ja": "{試合|しあい}に{向|む}けて、どんな{作戦|さくせん}がありますか。"
+      }
+     ],
+     "labelSv": "i vardag och sport",
+     "collocations": [
+      "byta taktik",
+      "en smart taktik"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.strategi",
@@ -516,18 +699,23 @@
     {
      "id": "s.strategi.1",
      "ja": "{戦略|せんりゃく}",
-     "defSv": "En stor plan för hur man ska vinna ett helt krig eller nå ett viktigt mål.",
-     "defJa": "{戦争|せんそう}{全体|ぜんたい}に{勝|か}つため、または{大切|たいせつ}な{目標|もくひょう}を{達成|たっせい}するための{大|おお}きな{計画|けいかく}。",
+     "defSv": "En stor plan för hur man ska vinna ett helt krig.",
+     "defJa": "{戦争|せんそう}{全体|ぜんたい}に{勝|か}つための{大|おお}きな{計画|けいかく}。",
      "concept": false,
      "examples": [
       {
        "sv": "Hans strategi var att vänta tills fienden inte hade någon mat kvar.",
        "ja": "{彼|かれ}の{戦略|せんりゃく}は、{敵|てき}の{食料|しょくりょう}が{尽|つ}きるまで{待|ま}つことでした。"
+      },
+      {
+       "sv": "Fältherrens strategi var att undvika stora slag.",
+       "ja": "{総大将|そうだいしょう}の{戦略|せんりゃく}は、{大|おお}きな{会戦|かいせん}を{避|さ}けることでした。"
       }
      ],
+     "labelSv": "i krig",
      "explanation": {
-      "sv": "En strategi är den stora planen: vilka mål man har, var man ska slåss och hur länge kriget får pågå. Taktik är hur man vinner varje enskild strid. Ibland gick det att vinna ett krig med en bra strategi utan att vinna ett enda stort slag. I dag används ordet mycket i arbetslivet och politiken, till exempel om ett företags strategi.",
-      "ja": "「strategi」は{大|おお}きな{計画|けいかく}、つまりどんな{目標|もくひょう}を{持|も}ち、どこで{戦|たたか}い、{戦争|せんそう}をどのくらい{続|つづ}けるかということです。{一|ひと}つ{一|ひと}つの{戦闘|せんとう}に{勝|か}つ{方法|ほうほう}は「taktik（{戦術|せんじゅつ}）」です。よい{戦略|せんりゃく}があれば、{大|おお}きな{会戦|かいせん}に{一度|いちど}も{勝|か}たずに{戦争|せんそう}に{勝|か}つこともありました。{現在|げんざい}は{仕事|しごと}や{政治|せいじ}でもよく{使|つか}われ、たとえば「{会社|かいしゃ}の{戦略|せんりゃく}」と{言|い}います。"
+      "sv": "En strategi är den stora planen: vilka mål man har, var man ska slåss och hur länge kriget får pågå. Taktik är hur man vinner varje enskild strid. Ibland gick det att vinna ett krig med en bra strategi utan att vinna ett enda stort slag.",
+      "ja": "「strategi」は{大|おお}きな{計画|けいかく}、つまりどんな{目標|もくひょう}を{持|も}ち、どこで{戦|たたか}い、{戦争|せんそう}をどのくらい{続|つづ}けるかということです。{一|ひと}つ{一|ひと}つの{戦闘|せんとう}に{勝|か}つ{方法|ほうほう}は「taktik（{戦術|せんじゅつ}）」です。よい{戦略|せんりゃく}があれば、{大|おお}きな{会戦|かいせん}に{一度|いちど}も{勝|か}たずに{戦争|せんそう}に{勝|か}つこともありました。"
      },
      "tags": [
       "historia",
@@ -535,9 +723,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "arméns strategi",
+      "en militär strategi"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.strategi.2",
+     "ja": "（{一般|いっぱん}の）{戦略|せんりゃく}、{長期|ちょうき}{計画|けいかく}",
+     "defSv": "En plan för hur man ska nå ett viktigt mål på lång sikt, till exempel i ett företag.",
+     "defJa": "{会社|かいしゃ}などで、{長|なが}い{目|め}で{見|み}て{大切|たいせつ}な{目標|もくひょう}を{達成|たっせい}するための{計画|けいかく}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Företaget har en ny strategi för att sälja mer.",
+       "ja": "その{会社|かいしゃ}は、もっと{売|う}るための{新|あたら}しい{戦略|せんりゃく}を{持|も}っています。"
+      },
+      {
+       "sv": "Vi behöver en strategi för att spara pengar.",
+       "ja": "{私|わたし}たちには、お{金|かね}を{貯|た}めるための{戦略|せんりゃく}が{必要|ひつよう}です。"
+      }
+     ],
+     "labelSv": "plan för ett mål",
+     "collocations": [
+      "en långsiktig strategi",
+      "företagets strategi"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bakhåll",
@@ -563,6 +787,10 @@
       {
        "sv": "Armén gick rakt in i ett bakhåll i skogen.",
        "ja": "{軍隊|ぐんたい}は{森|もり}の{中|なか}で、まっすぐ{待|ま}ち{伏|ぶ}せにはまってしまいました。"
+      },
+      {
+       "sv": "Fienden låg i bakhåll vid vägen.",
+       "ja": "{敵|てき}は{道|みち}のそばで{待|ま}ち{伏|ぶ}せしていました。"
       }
      ],
      "explanation": {
@@ -575,9 +803,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lägga ett bakhåll",
+      "ligga i bakhåll",
+      "hamna i ett bakhåll"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.retirera",
@@ -604,6 +841,10 @@
       {
        "sv": "Fienden var för stark, så armén retirerade.",
        "ja": "{敵|てき}が{強|つよ}すぎたので、{軍|ぐん}は{退却|たいきゃく}しました。"
+      },
+      {
+       "sv": "Efter tre timmar måste armén retirera.",
+       "ja": "3{時間|じかん}{後|ご}、{軍|ぐん}は{退却|たいきゃく}せざるをえませんでした。"
       }
      ],
      "explanation": {
@@ -619,9 +860,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "retirera i god ordning",
+      "tvingas retirera"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.anföra",
@@ -648,11 +897,16 @@
       {
        "sv": "Kungen anförde själv armén.",
        "ja": "{王|おう}は{自|みずか}ら{軍|ぐん}を{率|ひき}いました。"
+      },
+      {
+       "sv": "Armén anfördes av kungens bror.",
+       "ja": "{軍|ぐん}は{王|おう}の{弟|おとうと}が{率|ひき}いていました。"
       }
      ],
+     "labelSv": "leda",
      "explanation": {
-      "sv": "Att anföra en armé betyder att man leder den och har befälet. Ordet är formellt och används mest i historiska texter: Armén anfördes av kungen själv. Anföra har också en helt annan betydelse, nämligen att säga eller skriva något som ett skäl, till exempel att anföra ett argument.",
-      "ja": "「anföra」は、{軍隊|ぐんたい}を{導|みちび}き、{指揮|しき}を{執|と}ることです。かたい{言葉|ことば}で、おもに{歴史|れきし}の{文章|ぶんしょう}で{使|つか}われます：「Armén anfördes av kungen själv（{軍|ぐん}は{王|おう}{自|みずか}らが{率|ひき}いた）」。「anföra」には、{理由|りゆう}として{何|なに}かを{述|の}べる、たとえば「{論拠|ろんきょ}を{挙|あ}げる（anföra ett argument）」という、まったく{別|べつ}の{意味|いみ}もあります。"
+      "sv": "Att anföra en armé betyder att man leder den och har befälet. Ordet är formellt och används mest i historiska texter: Armén anfördes av kungen själv.",
+      "ja": "「anföra」は、{軍隊|ぐんたい}を{導|みちび}き、{指揮|しき}を{執|と}ることです。かたい{言葉|ことば}で、おもに{歴史|れきし}の{文章|ぶんしょう}で{使|つか}われます：「Armén anfördes av kungen själv（{軍|ぐん}は{王|おう}{自|みずか}らが{率|ひき}いた）」。"
      },
      "frame": {
       "subject": "Kungen",
@@ -664,9 +918,49 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "anföra en armé",
+      "anföras av kungen"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.anföra.2",
+     "ja": "（{理由|りゆう}などを）{挙|あ}げる、{述|の}べる",
+     "defSv": "Säga eller skriva något som skäl eller stöd för en åsikt.",
+     "defJa": "{意見|いけん}の{理由|りゆう}や{根拠|こんきょ}として{何|なに}かを{言|い}ったり{書|か}いたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon anförde flera skäl för sitt beslut.",
+       "ja": "{彼女|かのじょ}は{自分|じぶん}の{決定|けってい}についていくつかの{理由|りゆう}を{挙|あ}げました。"
+      },
+      {
+       "sv": "Vilka argument anförde han?",
+       "ja": "{彼|かれ}はどんな{論拠|ろんきょ}を{挙|あ}げましたか。"
+      }
+     ],
+     "labelSv": "säga som skäl",
+     "usageNote": {
+      "sv": "Ordet är formellt och används mest i skrift.",
+      "ja": "かたい{言葉|ことば}で、おもに{書|か}き{言葉|ことば}で{使|つか}います。"
+     },
+     "collocations": [
+      "anföra skäl",
+      "anföra ett argument"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

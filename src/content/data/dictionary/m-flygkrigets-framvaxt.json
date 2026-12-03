@@ -24,12 +24,20 @@
       {
        "sv": "Spaningsplanet tog bilder av fiendens skyttegravar.",
        "ja": "{偵察機|ていさつき}は{敵|てき}の{塹壕|ざんごう}の{写真|しゃしん}を{撮|と}りました。"
+      },
+      {
+       "sv": "Ett spaningsplan flög högt över fiendens hamn.",
+       "ja": "{偵察機|ていさつき}が{敵|てき}の{港|みなと}の{上空|じょうくう}を{高|たか}く{飛|と}びました。"
       }
      ],
      "explanation": {
       "sv": "Ett spaningsplan används för att spana, alltså för att ta reda på var fienden finns och vad den gör. I början av första världskriget var nästan alla flygplan spaningsplan. Piloten eller en passagerare ritade kartor eller tog foton av fronten.",
       "ja": "「spaningsplan」は、{偵察|ていさつ}する（spana）ため、つまり{敵|てき}がどこにいて{何|なに}をしているかを{調|しら}べるために{使|つか}います。{第一次世界大戦|だいいちじせかいたいせん}の{初|はじ}めには、ほとんどすべての{飛行機|ひこうき}が{偵察機|ていさつき}でした。パイロットや{同乗者|どうじょうしゃ}が{地図|ちず}を{描|か}いたり、{前線|ぜんせん}の{写真|しゃしん}を{撮|と}ったりしました。"
      },
+     "collocations": [
+      "skicka ut ett spaningsplan",
+      "bilder från spaningsplan"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skjuta-ner",
@@ -69,6 +81,7 @@
        "ja": "そのパイロットは{一日|いちにち}に{三機|さんき}を{撃墜|げきつい}しました。"
       }
      ],
+     "labelSv": "flygplan",
      "frame": {
       "subject": "Piloten",
       "complement": "ett flygplan"
@@ -81,8 +94,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.skjuta-ner.2",
+     "ja": "（{提案|ていあん}などを）{却下|きゃっか}する、つぶす",
+     "defSv": "Säga nej till ett förslag eller en idé så att den inte blir av.",
+     "defJa": "{提案|ていあん}や{考|かんが}えに{反対|はんたい}して、{実現|じつげん}させない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes förslag sköts ner direkt på mötet.",
+       "ja": "{彼女|かのじょ}の{提案|ていあん}は、{会議|かいぎ}ですぐに{却下|きゃっか}されました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "usageNote": {
+      "sv": "Den här betydelsen är vardaglig och används mest i passiv form: förslaget sköts ner.",
+      "ja": "この{意味|いみ}はくだけた{言|い}い{方|かた}で、ふつう「förslaget sköts ner（{提案|ていあん}が{却下|きゃっか}された）」のように{受|う}け{身|み}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jaktplan",
@@ -108,12 +147,21 @@
       {
        "sv": "Två jaktplan startade för att möta fienden.",
        "ja": "{二機|にき}の{戦闘機|せんとうき}が{敵|てき}を{迎|むか}え{撃|う}つために{飛|と}び{立|た}ちました。"
+      },
+      {
+       "sv": "Jaktplanen anföll fiendens plan innan de kom fram till staden.",
+       "ja": "{戦闘機|せんとうき}は、{敵|てき}の{飛行機|ひこうき}が{町|まち}に{着|つ}く{前|まえ}に{攻撃|こうげき}しました。"
       }
      ],
      "explanation": {
       "sv": "Ett jaktplan jagar andra flygplan, ungefär som en jägare jagar djur. Det är litet, snabbt och lätt att svänga med. Jaktplanen skyddar det egna landet mot fiendens flygplan. I dag säger man oftast stridsflygplan.",
       "ja": "「jaktplan」は、{狩人|かりゅうど}が{動物|どうぶつ}を{狩|か}るように、ほかの{飛行機|ひこうき}を{追|お}いかけます（jaga）。{小|ちい}さく{速|はや}く、{曲|ま}がりやすい{飛行機|ひこうき}です。{敵機|てっき}から{自国|じこく}を{守|まも}ります。{今|いま}では「stridsflygplan」と{言|い}うことが{多|おお}いです。"
      },
+     "collocations": [
+      "ett svenskt jaktplan",
+      "jaktplanen startade",
+      "flyga jaktplan"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -123,7 +171,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.luftstrid",
@@ -149,12 +201,20 @@
       {
        "sv": "Luftstriden pågick i bara fem minuter.",
        "ja": "その{空中戦|くうちゅうせん}はたった{五分|ごふん}しか{続|つづ}きませんでした。"
+      },
+      {
+       "sv": "Över kusten pågick hårda luftstrider hela sommaren.",
+       "ja": "{海岸|かいがん}の{上空|じょうくう}では、{夏|なつ}の{間|あいだ}ずっと{激|はげ}しい{空中戦|くうちゅうせん}が{続|つづ}きました。"
       }
      ],
      "explanation": {
       "sv": "I en luftstrid försöker piloterna komma bakom fiendens plan för att kunna skjuta ner det. Planen svänger, flyger uppåt och störtar nedåt i hög fart. Under första världskriget var luftstriderna korta och farliga, och de bästa piloterna blev kända i hela världen.",
       "ja": "{空中戦|くうちゅうせん}では、パイロットは{敵機|てっき}を{撃|う}ち{落|お}とすために、その{後|うし}ろに{回|まわ}り{込|こ}もうとします。{飛行機|ひこうき}はすばやく{旋回|せんかい}したり、{上昇|じょうしょう}したり、{急降下|きゅうこうか}したりします。{第一次世界大戦|だいいちじせかいたいせん}の{空中戦|くうちゅうせん}は{短|みじか}くて{危険|きけん}で、{優秀|ゆうしゅう}なパイロットは{世界中|せかいじゅう}で{有名|ゆうめい}になりました。"
      },
+     "collocations": [
+      "en hård luftstrid",
+      "vinna en luftstrid"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -164,7 +224,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fallskärm",
@@ -201,7 +265,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flygvapen",
@@ -242,7 +310,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bomb",
@@ -270,6 +342,7 @@
        "ja": "{爆弾|ばくだん}が{町|まち}の{真|ま}ん{中|なか}に{落|お}ちました。"
       }
      ],
+     "labelSv": "vapen",
      "tags": [
       "historia",
       "krig",
@@ -278,8 +351,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.bomb.2",
+     "ja": "（{爆弾|ばくだん}のように）{衝撃的|しょうげきてき}なこと",
+     "defSv": "Något som kommer helt oväntat och gör många mycket förvånade.",
+     "defJa": "まったく{予想外|よそうがい}で、{多|おお}くの{人|ひと}をとても{驚|おどろ}かせること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nyheten om valet kom som en bomb.",
+       "ja": "{選挙|せんきょ}のニュースは{爆弾|ばくだん}のような{衝撃|しょうげき}でした。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "slå ner som en bomb",
+      "komma som en bomb"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bomba",
@@ -321,7 +420,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bombplan",
@@ -347,12 +450,20 @@
       {
        "sv": "Bombplanen flög mot staden i mörkret.",
        "ja": "{爆撃機|ばくげきき}は{暗闇|くらやみ}の{中|なか}を{町|まち}へ{向|む}かって{飛|と}びました。"
+      },
+      {
+       "sv": "Hundratals bombplan flög in över landet varje natt.",
+       "ja": "{毎晩|まいばん}、{何百機|なんびゃっき}もの{爆撃機|ばくげきき}がその{国|くに}の{上空|じょうくう}に{飛|と}んできました。"
       }
      ],
      "explanation": {
       "sv": "Ett bombplan är större och långsammare än ett jaktplan, men det kan flyga långt och bära många bomber. Under andra världskriget flög hundratals bombplan tillsammans för att bomba fabriker, hamnar och städer. Jaktplan följde ofta med för att skydda dem.",
       "ja": "「bombplan」は{戦闘機|せんとうき}より{大|おお}きくて{遅|おそ}いですが、{遠|とお}くまで{飛|と}べて、{爆弾|ばくだん}をたくさん{積|つ}めます。{第二次世界大戦|だいにじせかいたいせん}では、{何百機|なんびゃっき}もの{爆撃機|ばくげきき}がいっしょに{飛|と}んで、{工場|こうじょう}や{港|みなと}、{町|まち}を{爆撃|ばくげき}しました。{守|まも}るために{戦闘機|せんとうき}がよくついて{行|い}きました。"
      },
+     "collocations": [
+      "ett tungt bombplan",
+      "bombplanen fällde sina bomber"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -362,7 +473,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.luftherravälde",
@@ -388,12 +503,21 @@
       {
        "sv": "Utan luftherravälde kunde armén inte rycka fram.",
        "ja": "{制空権|せいくうけん}がなければ、{軍|ぐん}は{前進|ぜんしん}できませんでした。"
+      },
+      {
+       "sv": "Den sida som hade luftherravälde kunde bomba utan att bli stoppad.",
+       "ja": "{制空権|せいくうけん}を{持|も}つ{側|がわ}は、{止|と}められずに{爆撃|ばくげき}することができました。"
       }
      ],
      "explanation": {
       "sv": "Den som har luftherravälde kan bomba och spana som den vill, medan fienden inte vågar flyga. Därför försöker båda sidor i ett krig ofta först vinna luftherraväldet, innan de anfaller på marken eller till sjöss. Ordet är sammansatt av luft och herravälde, alltså makt.",
       "ja": "{制空権|せいくうけん}を{持|も}つ{側|がわ}は{自由|じゆう}に{爆撃|ばくげき}や{偵察|ていさつ}ができ、{敵|てき}は{飛|と}ぶことができません。そのため、{戦争|せんそう}では{両側|りょうがわ}が、{地上|ちじょう}や{海|うみ}で{攻撃|こうげき}する{前|まえ}に、まず{制空権|せいくうけん}を{取|と}ろうとすることがよくあります。「luft（{空|そら}）」と「herravälde（{支配|しはい}）」の{複合語|ふくごうご}です。"
      },
+     "collocations": [
+      "vinna luftherravälde",
+      "ha luftherraväldet",
+      "kampen om luftherraväldet"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -403,7 +527,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.radar",
@@ -429,12 +557,24 @@
       {
        "sv": "Radarn visade att fiendens plan var på väg.",
        "ja": "レーダーで、{敵機|てっき}が{近|ちか}づいていることがわかりました。"
+      },
+      {
+       "sv": "Fartyget syntes på radarn trots dimman.",
+       "ja": "{霧|きり}にもかかわらず、{船|ふね}はレーダーに{映|うつ}りました。"
       }
      ],
      "explanation": {
       "sv": "En radar skickar ut radiovågor. När vågorna träffar ett flygplan eller ett fartyg kommer de tillbaka, och då kan man se på en skärm hur långt bort det är. Radarn blev mycket viktig under andra världskriget. I dag används radar också för flyg, väder och trafik.",
       "ja": "レーダーは{電波|でんぱ}を{出|だ}します。{電波|でんぱ}が{飛行機|ひこうき}や{船|ふね}に{当|あ}たって{戻|もど}ってくると、それがどれくらい{遠|とお}くにあるかを{画面|がめん}で{見|み}ることができます。レーダーは{第二次世界大戦|だいにじせかいたいせん}でとても{重要|じゅうよう}になりました。{今|いま}では{航空|こうくう}、{天気|てんき}、{交通|こうつう}にも{使|つか}われています。"
      },
+     "usageNote": {
+      "sv": "Uttrycket under radarn betyder att något händer utan att någon märker det.",
+      "ja": "「under radarn（レーダーの{下|した}で）」は、{誰|だれ}にも{気|き}づかれずに{何|なに}かが{起|お}こることを{表|あらわ}します。"
+     },
+     "collocations": [
+      "synas på radarn",
+      "en radarstation"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -444,7 +584,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flygbas",
@@ -470,12 +614,20 @@
       {
        "sv": "Jaktplanen startade från en flygbas nära kusten.",
        "ja": "{戦闘機|せんとうき}は{海岸|かいがん}{近|ちか}くの{空軍基地|くうぐんきち}から{飛|と}び{立|た}ちました。"
+      },
+      {
+       "sv": "Fienden försökte bomba flygbasen för att förstöra planen på marken.",
+       "ja": "{敵|てき}は、{地上|ちじょう}の{飛行機|ひこうき}を{破壊|はかい}するために{空軍基地|くうぐんきち}を{爆撃|ばくげき}しようとしました。"
       }
      ],
      "explanation": {
       "sv": "En flygbas är som en flygplats för flygvapnet. Där finns långa, raka vägar där planen startar och landar, stora hus där de står och lagas, och bränsle och vapen. Under andra världskriget försökte fienden ofta bomba flygbaserna, så att jaktplanen inte kunde starta.",
       "ja": "「flygbas」は、{空軍|くうぐん}のための{空港|くうこう}のようなものです。{飛行機|ひこうき}が{離着陸|りちゃくりく}する{滑走路|かっそうろ}、{飛行機|ひこうき}を{置|お}いて{修理|しゅうり}する{大|おお}きな{建物|たてもの}、{燃料|ねんりょう}や{武器|ぶき}があります。{第二次世界大戦|だいにじせかいたいせん}では、{戦闘機|せんとうき}が{飛|と}び{立|た}てないように、{敵|てき}がよく{空軍基地|くうぐんきち}を{爆撃|ばくげき}しました。"
      },
+     "collocations": [
+      "på flygbasen",
+      "en militär flygbas"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -485,7 +637,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.luftvärn",
@@ -511,12 +667,20 @@
       {
        "sv": "Luftvärnet sköt mot bombplanen.",
        "ja": "{対空部隊|たいくうぶたい}が{爆撃機|ばくげきき}に{向|む}かって{撃|う}ちました。"
+      },
+      {
+       "sv": "Staden skyddades av luftvärn på taken.",
+       "ja": "{町|まち}は{屋根|やね}の{上|うえ}の{対空砲|たいくうほう}で{守|まも}られていました。"
       }
      ],
      "explanation": {
       "sv": "Luftvärn är försvar mot flygplan, på samma sätt som pansarvärn är försvar mot stridsvagnar. Under andra världskriget stod luftvärnet runt städer, hamnar och fabriker. På natten letade man efter planen med stora lampor som lyste upp mot himlen.",
       "ja": "「luftvärn」は、「pansarvärn」が{戦車|せんしゃ}に{対|たい}する{防御|ぼうぎょ}であるのと{同|おな}じように、{飛行機|ひこうき}に{対|たい}する{防御|ぼうぎょ}です。{第二次世界大戦|だいにじせかいたいせん}では、{町|まち}や{港|みなと}、{工場|こうじょう}のまわりに{対空部隊|たいくうぶたい}が{置|お}かれました。{夜|よる}は{空|そら}を{照|て}らす{大|おお}きなライトで{飛行機|ひこうき}を{探|さが}しました。"
      },
+     "collocations": [
+      "luftvärnet sköt",
+      "skjutas ner av luftvärn"
+     ],
      "tags": [
       "historia",
       "krig",
@@ -526,7 +690,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

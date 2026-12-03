@@ -7,7 +7,7 @@
  * dots and the enemy is red. The thing the word names is coloured or ringed in orange; a grey copy stands
  * beside it where a contrast helps. Digits only; no words and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waBob, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -221,11 +221,11 @@ export const ANCIENT_WARFARE_MOTIFS: Record<string, Svg> = {
   'fkrig.stigbygel': all(at(56, 112, 1.25, horseL(), path('M-12 -39 C-8 -46 8 -46 12 -39 Z', '#7a4a2a', C.ink, 1.3), line('M0 -40 L0 -19', '#4a2e1a', 1.6), path('M-4.5 -19 L4.5 -19 L5.5 -12 L-5.5 -12 Z', 'none', HL, 2.4), line('M-6 -12 L6 -12', C.ink, 1.6)), ring(56, 93, 13), ground),
   'fkrig.tygel': all(rider(50, 112, 1.05, TUNIC, 'none', line('M20 -50 L31 -45', HL, 3), { ax: 20, ay: -50 }), ring(78, 62, 15), ground),
   'fkrig.lans': all(rider(48, 112, 1, TUNIC, 'roman', all(line('M-24 -48 L64 -60', WOOD, 2.6), path('M62 -63 L76 -62 L63 -57 Z', C.silver, C.ink, 0.9)), { ax: 16, ay: -50, gallop: true }), line('M24 64 L114 52', HL, 1.6, '4 3'), ground),
-  'fkrig.galoppera': all(at(62, 106, 1.1, horseL(HORSE, true)), speed(26, 52), dust(22, 100, 1.2), dust(40, 108, 0.9), ground),
+  'fkrig.galoppera': all(waBob('fkrig-galoppera-hast', 3, at(62, 106, 1.1, horseL(HORSE, true))), waPulse('fkrig-galoppera-fart', speed(26, 52), dust(22, 100, 1.2), dust(40, 108, 0.9)), ground),
   'fkrig.beriden': all(greyed(g('translate(0 -62)', ...[24, 60, 96].map((x) => soldier(x, 0.42, C.grey, helmG(C.grey), 'calm')), line('M8 112 L112 112', C.grey2, 1.6))), line('M8 58 L112 58', C.grey2, 1.2, '4 3'),
     ...[20, 56, 92].map((x) => rider(x, 110, 0.5, TUNIC, 'greek', spear(14, -36, 40, -66, BRONZE, 2.4))), dashBox(4, 62, 112, 50), ground),
-  'fkrig.spana': all(hillAt(34, 112, 76, 50), rider(34, 82, 0.62, TUNIC, 'greek', '', { ax: 6, ay: -72 }), line('M42 34 L100 70 M42 34 L106 86', C.grey, 1.2, '3 3'), tent(96, 90, 0.5, C.grey2), tent(108, 92, 0.4, C.grey2), tent(102, 100, 0.45, C.grey2), ground),
-  'fkrig.förfölja': all(fig(92, C.grey, 'shock', { h: 0.62, bottom: C.grey }), rider(42, 112, 0.7, TUNIC, 'greek', spear(16, -40, 42, -50, BRONZE, 2.2), { gallop: true }), arrow(70, 30, 94, 30, HL, 2.6), dust(14, 104, 1), path('M78 108 l3 0 m4 0 l3 0', 'none', C.grey, 1.4), ground),
+  'fkrig.spana': all(hillAt(34, 112, 76, 50), rider(34, 82, 0.62, TUNIC, 'greek', '', { ax: 6, ay: -72 }), waPulse('fkrig-spana-blick', line('M42 34 L100 70 M42 34 L106 86', C.grey, 1.2, '3 3')), tent(96, 90, 0.5, C.grey2), tent(108, 92, 0.4, C.grey2), tent(102, 100, 0.45, C.grey2), ground),
+  'fkrig.förfölja': all(fig(92, C.grey, 'shock', { h: 0.62, bottom: C.grey }), waIn('fkrig-forfolja-ryttare', -14, 0, rider(42, 112, 0.7, TUNIC, 'greek', spear(16, -40, 42, -50, BRONZE, 2.2), { gallop: true })), arrow(70, 30, 94, 30, HL, 2.6), dust(14, 104, 1), path('M78 108 l3 0 m4 0 l3 0', 'none', C.grey, 1.4), ground),
   'fkrig.krigselefant': all(at(54, 112, 1.25, elephantL(), rect(-14, -60, 24, 16, '#a8743f', 1, C.ink, 1.4), line('M-14 -52 L10 -52', '#5e3a1a', 1), sol(-6, -66, TUNIC, 0.62), sol(4, -66, TUNIC, 0.62, { spear: true }), circle(22, -48, 4, C.skin, C.ink, 1)), ground),
 
   // ── 2006 Fälttåg och försörjning ──
@@ -253,7 +253,7 @@ export const ANCIENT_WARFARE_MOTIFS: Record<string, Svg> = {
   'fkrig.befälhavare': all(rect(40, 86, 40, 26, '#d8cfbd', 2, C.ink, 1.4), g('translate(0 -26)', soldier(60, 0.6, TUNIC, helmG(C.gold), 'angry', capeL(RED)), on(60, 0.6, line('M14 -40 L30 -66', WOOD, 2.6))), ring(60, 36, 16),
     row(8, 96, 2, 16, BLUE, 0.9, { helm: C.silver, spear: true }), g('translate(120 0) scale(-1 1)', row(8, 96, 2, 16, BLUE, 0.9, { helm: C.silver, spear: true })), ground),
   'fkrig.fältherre': all(hillAt(30, 112, 70, 54), rider(28, 72, 0.55, RED, 'greek', '', {}), ...[[66, 92], [86, 92], [76, 102], [96, 102]].map(([x, y]) => block(x!, y!, 16, 8, BLUE)), cavBlock(100, 86, 12, 6), cavBlock(54, 86, 10, 6), ring(28, 40, 18), ground),
-  'fkrig.anföra': all(rect(4, 100, 112, 12, ROAD, 0, null), rider(92, 104, 0.6, RED, 'greek', banner(18, -46, RED, 0.8)), ...[0, 1, 2, 3].map((i) => soldier(16 + i * 15, 0.5, TUNIC, helmR(), 'calm')), arrow(74, 30, 112, 30, HL, 2.6), ring(92, 52, 22), ground),
+  'fkrig.anföra': all(rect(4, 100, 112, 12, ROAD, 0, null), waIn('fkrig-anfora-har', -10, 0, rider(92, 104, 0.6, RED, 'greek', banner(18, -46, RED, 0.8)), ...[0, 1, 2, 3].map((i) => soldier(16 + i * 15, 0.5, TUNIC, helmR(), 'calm'))), arrow(74, 30, 112, 30, HL, 2.6), ring(92, 52, 22), ground),
   'fkrig.order': all(soldier(26, 1, TUNIC, helmC(), 'angry'), say(60, 18, 34, 20, 38, 24, arrow(48, 18, 72, 18, HL, 3)), ...[0, 1, 2].map((i) => all(sol(66 + i * 16, 88, TUNIC, 1, { helm: C.silver, spear: true }))), arrow(64, 108, 112, 108, HL, 2.6)),
   'fkrig.taktik': all(soldier(22, 0.9, TUNIC, helmG(C.gold), 'calm', capeL(RED)), soldier(98, 0.9, TUNIC, helmR(), 'calm', capeL('#7a2a2a')), path('M16 60 L104 60 L114 92 L6 92 Z', '#f3e3b8', C.ink, 1.6), line('M14 92 L14 112 M106 92 L106 112', WOOD, 3),
     ...[[44, 66], [60, 64], [76, 66]].map(([x, y]) => pawn(x!, y!, FOE)), ...[[40, 86], [60, 86], [80, 86]].map(([x, y]) => pawn(x!, y!, BLUE)),
@@ -265,8 +265,8 @@ export const ANCIENT_WARFARE_MOTIFS: Record<string, Svg> = {
     greyed(...[[20, 86], [34, 92], [28, 102], [48, 96], [60, 88], [74, 100], [88, 90], [98, 102]].map(([x, y]) => sol(x!, y!, C.grey, 0.5)))),
   'fkrig.kolonn': all(field(), path('M14 108 C30 80 40 70 60 62 C80 54 96 40 104 14', 'none', ROAD, 14), ...Array.from({ length: 10 }, (_, i) => { const t = i / 9, x = 22 + t * 76, y = 98 - t * 74; return block(+f1(x - 4), +f1(y - 3), 8, 6, BLUE); }), arrow(98, 30, 106, 12, HL, 2.6), tree(30, 50, 0.6), tree(94, 92, 0.6)),
   'fkrig.reserv': all(field(), block(14, 44, 92, 12, BLUE), block(14, 26, 92, 10, FOE), crossed(36, 40, 0.8), crossed(84, 40, 0.8), block(42, 82, 36, 14, BLUE, { hl: true }), hourglass(96, 88, 1), line('M60 80 L60 62', BLUE, 1.6, '3 3')),
-  'fkrig.bakhåll': all(rect(4, 92, 112, 20, ROAD, 0, null), hillAt(34, 74, 70, 40), hillAt(96, 74, 54, 30), ...[[18, 52], [38, 46], [58, 52]].map(([x, y]) => sol(x!, y!, TUNIC, 0.7, { helm: BRONZE, crest: true })), bush(18, 64, 0.9), bush(38, 58, 0.9), bush(58, 64, 0.9), bush(94, 54, 0.8),
+  'fkrig.bakhåll': all(rect(4, 92, 112, 20, ROAD, 0, null), hillAt(34, 74, 70, 40), hillAt(96, 74, 54, 30), waBob('fkrig-bakhall-gomda', 3, ...[[18, 52], [38, 46], [58, 52]].map(([x, y]) => sol(x!, y!, TUNIC, 0.7, { helm: BRONZE, crest: true }))), bush(18, 64, 0.9), bush(38, 58, 0.9), bush(58, 64, 0.9), bush(94, 54, 0.8),
     greyed(row(44, 92, 5, 14, C.grey, 0.7, { helm: C.grey, spear: true })), ring(38, 54, 26), ground),
-  'fkrig.retirera': all(...[0, 1, 2].map((i) => sol(18 + i * 16, 74 + (i % 2) * 6, TUNIC, 1.1, { helm: C.silver, flip: true, shield: TUNIC })), arrow(66, 54, 14, 54, HL, 3.4), ...[0, 1].map((i) => sol(92 + i * 14, 76 + i * 4, FOE, 1.1, { helm: C.grey, spear: true, flip: true })),
+  'fkrig.retirera': all(waIn('fkrig-retirera-egna', 10, 0, ...[0, 1, 2].map((i) => sol(18 + i * 16, 74 + (i % 2) * 6, TUNIC, 1.1, { helm: C.silver, flip: true, shield: TUNIC }))), arrow(66, 54, 14, 54, HL, 3.4), ...[0, 1].map((i) => sol(92 + i * 14, 76 + i * 4, FOE, 1.1, { helm: C.grey, spear: true, flip: true })),
     path('M66 104 l-3 0 m-4 0 l-3 0', 'none', C.grey, 1.6), ground),
 };

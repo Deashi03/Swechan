@@ -56,7 +56,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.godsägare",
@@ -92,7 +96,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.arrende",
@@ -118,7 +126,16 @@
       {
        "sv": "Bonden betalade arrende till godsägaren.",
        "ja": "その{農民|のうみん}は{荘園主|しょうえんしゅ}に{小作料|こさくりょう}を{払|はら}いました。"
+      },
+      {
+       "sv": "De har arrenderat gården i tjugo år och betalar arrendet varje höst.",
+       "ja": "{彼|かれ}らは20{年|ねん}{間|かん}その{農場|のうじょう}を{借|か}りていて、{毎年|まいとし}{秋|あき}に{小作料|こさくりょう}を{払|はら}っています。"
       }
+     ],
+     "collocations": [
+      "betala arrende",
+      "ha en gård på arrende",
+      "arrendera en åker"
      ],
      "explanation": {
       "sv": "Arrende betyder att man hyr mark för att bruka den, till exempel en åker eller en hel gård. Förr betalade man ofta arrendet med mat eller arbete i stället för pengar. Arrende finns kvar i dag, till exempel när en bonde hyr åkrar av en granne.",
@@ -132,7 +149,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dagsverke",
@@ -158,11 +179,20 @@
       {
        "sv": "Varje vår gjorde bönderna dagsverken på godsets åkrar.",
        "ja": "{毎年|まいとし}{春|はる}になると、{農民|のうみん}たちは{荘園|しょうえん}の{畑|はたけ}で{賦役|ふえき}をしました。"
+      },
+      {
+       "sv": "Landbon fick göra tre dagsverken i veckan på godset.",
+       "ja": "その{小作農|こさくのう}は、{荘園|しょうえん}で{週|しゅう}に3{日|にち}{賦役|ふえき}をしなければなりませんでした。"
       }
      ],
+     "labelSv": "förr",
+     "collocations": [
+      "göra dagsverken",
+      "dagsverken på godset"
+     ],
      "explanation": {
-      "sv": "Ett dagsverke var arbete som en bonde betalade med i stället för pengar. Han kunde till exempel arbeta på åkrarna, skörda eller arbeta i skogen åt godsägaren. I dag kan ordet också betyda det arbete som en person gör på en dag: Det tar tio dagsverken att bygga om köket.",
-      "ja": "「dagsverke」は、{農民|のうみん}がお{金|かね}の{代|か}わりに{払|はら}った{労働|ろうどう}のことです。たとえば、{荘園主|しょうえんしゅ}のために{畑|はたけ}で{働|はたら}いたり、{収穫|しゅうかく}をしたり、{森|もり}で{働|はたら}いたりしました。{今|いま}では「{一人|ひとり}が{一日|いちにち}にする{仕事|しごと}の{量|りょう}」という{意味|いみ}でも{使|つか}います：「Det tar tio dagsverken att bygga om köket（{台所|だいどころ}の{改装|かいそう}には{十人日|じゅうにんにち}かかる）」。"
+      "sv": "Ett dagsverke var arbete som en bonde betalade med i stället för pengar. Han kunde till exempel arbeta på åkrarna, skörda eller arbeta i skogen åt godsägaren. Dagsverkena var en del av det som landbon betalade för att få bo på gården.",
+      "ja": "「dagsverke」は、{農民|のうみん}がお{金|かね}の{代|か}わりに{払|はら}った{労働|ろうどう}のことです。たとえば、{荘園主|しょうえんしゅ}のために{畑|はたけ}で{働|はたら}いたり、{収穫|しゅうかく}をしたり、{森|もり}で{働|はたら}いたりしました。{賦役|ふえき}は、{小作農|こさくのう}が{農場|のうじょう}に{住|す}むために{払|はら}うものの{一部|いちぶ}でした。"
      },
      "tags": [
       "historia",
@@ -171,8 +201,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dagsverke.2",
+     "ja": "{人日|にんにち}（{一人|ひとり}が{一日|いちにち}にする{仕事|しごと}の{量|りょう}）",
+     "defSv": "Det arbete som en person gör på en dag. Man använder det när man räknar hur mycket arbete något kräver.",
+     "defJa": "{一人|ひとり}が{一日|いちにち}にする{仕事|しごと}の{量|りょう}。ある{仕事|しごと}にどれだけの{労働|ろうどう}が{必要|ひつよう}かを{数|かぞ}えるときに{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det tar tio dagsverken att bygga om köket.",
+       "ja": "{台所|だいどころ}の{改装|かいそう}には10{人日|にんにち}かかります。"
+      }
+     ],
+     "labelSv": "mått",
+     "level": "C1",
+     "tags": [
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landbo",
@@ -198,6 +253,10 @@
       {
        "sv": "Landbon betalade varje år med smör och spannmål.",
        "ja": "{小作農|こさくのう}は{毎年|まいとし}、バターと{穀物|こくもつ}で{支払|しはら}いをしました。"
+      },
+      {
+       "sv": "Många landbor bodde på kyrkans jord.",
+       "ja": "{多|おお}くの{小作農|こさくのう}が{教会|きょうかい}の{土地|とち}に{住|す}んでいました。"
       }
      ],
      "register": "historical",
@@ -213,7 +272,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.livegen",
@@ -238,6 +301,10 @@
       {
        "sv": "I många länder i Europa var bönderna livegna.",
        "ja": "ヨーロッパの{多|おお}くの{国|くに}では、{農民|のうみん}は{農奴|のうど}でした。"
+      },
+      {
+       "sv": "En livegen bonde fick inte flytta från godset.",
+       "ja": "{農奴|のうど}は{荘園|しょうえん}から{引|ひ}っ{越|こ}すことができませんでした。"
       }
      ],
      "register": "historical",
@@ -253,7 +320,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skattebonde",
@@ -279,6 +350,10 @@
       {
        "sv": "Skattebönderna ägde sin egen jord.",
        "ja": "{自作農|じさくのう}は{自分|じぶん}の{土地|とち}を{持|も}っていました。"
+      },
+      {
+       "sv": "Han var skattebonde och betalade skatt till kungen med smör.",
+       "ja": "{彼|かれ}は{自作農|じさくのう}で、{王|おう}にバターで{税|ぜい}を{納|おさ}めていました。"
       }
      ],
      "register": "historical",
@@ -294,7 +369,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allmänning",
@@ -320,7 +399,16 @@
       {
        "sv": "Byns djur gick på allmänningen hela sommaren.",
        "ja": "{村|むら}の{家畜|かちく}は{夏|なつ}の{間|あいだ}ずっと{入会地|いりあいち}にいました。"
+      },
+      {
+       "sv": "Bönderna hämtade trä på allmänningen.",
+       "ja": "{農民|のうみん}たちは{入会地|いりあいち}で{木|き}を{集|あつ}めました。"
       }
+     ],
+     "collocations": [
+      "på allmänningen",
+      "byns allmänning",
+      "hämta ved på allmänningen"
      ],
      "explanation": {
       "sv": "En allmänning var mark som ingen enskild person ägde. Alla i byn fick till exempel hämta trä där eller låta sina djur gå där. Det finns fortfarande allmänningar i Sverige i dag.",
@@ -334,7 +422,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dräng",
@@ -371,7 +463,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.piga",
@@ -412,7 +508,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.husbonde",
@@ -438,6 +538,10 @@
       {
        "sv": "Drängen måste göra som husbonden sa.",
        "ja": "{作男|さくおとこ}は{主人|しゅじん}の{言|い}うとおりにしなければなりませんでした。"
+      },
+      {
+       "sv": "Pigan hade samma husbonde i fem år.",
+       "ja": "その{下女|げじょ}は5{年|ねん}{間|かん}{同|おな}じ{主人|しゅじん}に{仕|つか}えました。"
       }
      ],
      "register": "historical",
@@ -453,7 +557,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.missväxt",
@@ -479,7 +587,16 @@
       {
        "sv": "Efter ett år med missväxt fanns det inte mat till alla.",
        "ja": "{凶作|きょうさく}の{年|とし}の{後|あと}、{全員|ぜんいん}に{行|い}き{渡|わた}るだけの{食|た}べ{物|もの}がありませんでした。"
+      },
+      {
+       "sv": "Den kalla sommaren gav svår missväxt i hela landet.",
+       "ja": "{寒|さむ}い{夏|なつ}のせいで、{国中|くにじゅう}でひどい{凶作|きょうさく}になりました。"
       }
+     ],
+     "collocations": [
+      "ett år med missväxt",
+      "drabbas av missväxt",
+      "svår missväxt"
      ],
      "explanation": {
       "sv": "Missväxt betyder att skörden blir dålig. Förr var missväxt mycket farligt, eftersom människorna levde på det som växte där de bodde. Ett kallt och blött år kunde göra att det inte fanns tillräckligt med mat till våren.",
@@ -493,7 +610,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nödår",
@@ -519,11 +640,19 @@
       {
        "sv": "Under nödåren dog många av hunger.",
        "ja": "{飢饉|ききん}の{年|とし}には、{多|おお}くの{人|ひと}が{飢|う}えで{亡|な}くなりました。"
+      },
+      {
+       "sv": "Efter två år med missväxt kom ett svårt nödår.",
+       "ja": "2{年|ねん}{続|つづ}いた{凶作|きょうさく}の{後|あと}、ひどい{飢饉|ききん}の{年|とし}が{来|き}ました。"
       }
      ],
+     "collocations": [
+      "ett svårt nödår",
+      "nödåren på 1860-talet"
+     ],
      "explanation": {
-      "sv": "Ett nödår är ett år när många människor inte har tillräckligt att äta. Ordet används om historien, till exempel om åren när skörden slog fel flera gånger i rad. Det sista stora nödåret i Sverige var 1867–1868.",
-      "ja": "「nödår」は、{多|おお}くの{人|ひと}が{十分|じゅうぶん}に{食|た}べられない{年|とし}のことです。{何年|なんねん}も{続|つづ}けて{凶作|きょうさく}になった{年|とし}など、{歴史|れきし}の{話|はなし}で{使|つか}います。スウェーデンで{最後|さいご}の{大|おお}きな{飢饉|ききん}は1867{年|ねん}から1868{年|ねん}にかけてでした。"
+      "sv": "Ett nödår är ett år när många människor inte har tillräckligt att äta. Ordet används om historien, till exempel om åren när skörden slog fel flera gånger i rad. De sista stora nödåren i Sverige var i slutet av 1860-talet.",
+      "ja": "「nödår」は、{多|おお}くの{人|ひと}が{十分|じゅうぶん}に{食|た}べられない{年|とし}のことです。{何年|なんねん}も{続|つづ}けて{凶作|きょうさく}になった{年|とし}など、{歴史|れきし}の{話|はなし}で{使|つか}います。スウェーデンで{最後|さいご}の{大|おお}きな{飢饉|ききん}は、1860{年代|ねんだい}の{終|お}わりでした。"
      },
      "tags": [
       "historia",
@@ -533,7 +662,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

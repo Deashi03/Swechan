@@ -23,11 +23,15 @@
       {
        "sv": "Museet visar förhistoriska redskap.",
        "ja": "その{博物館|はくぶつかん}では{先史時代|せんしじだい}の{道具|どうぐ}を{展示|てんじ}しています。"
+      },
+      {
+       "sv": "Under förhistorisk tid fanns det inga skrivna texter.",
+       "ja": "{先史時代|せんしじだい}には、{書|か}かれた{文章|ぶんしょう}はありませんでした。"
       }
      ],
      "explanation": {
-      "sv": "Förhistorisk tid är den långa tiden innan det fanns skrivna texter. Det vi vet om den tiden kommer från fynd i marken. I Sverige räknar man ofta stenåldern, bronsåldern och järnåldern till förhistorisk tid. Förhistorisk kan också betyda mycket gammaldags, som ett skämt: Min mobil är helt förhistorisk.",
-      "ja": "「förhistorisk tid（{先史時代|せんしじだい}）」は、{書|か}かれた{文章|ぶんしょう}がなかった{長|なが}い{時代|じだい}です。その{時代|じだい}についてわかっていることは、{地面|じめん}から{出|で}てきたものに{基|もと}づいています。スウェーデンでは、{石器時代|せっきじだい}、{青銅器時代|せいどうきじだい}、{鉄器時代|てっきじだい}を{先史時代|せんしじだい}に{含|ふく}めることが{多|おお}いです。また、{冗談|じょうだん}で「とても{古|ふる}くさい」という{意味|いみ}にもなります：Min mobil är helt förhistorisk（{私|わたし}のスマホは{化石|かせき}みたいだ）。"
+      "sv": "Förhistorisk tid är den långa tiden innan det fanns skrivna texter. Det vi vet om den tiden kommer från fynd i marken. I Sverige räknar man ofta stenåldern, bronsåldern och järnåldern till förhistorisk tid.",
+      "ja": "「förhistorisk tid（{先史時代|せんしじだい}）」は、{書|か}かれた{文章|ぶんしょう}がなかった{長|なが}い{時代|じだい}です。その{時代|じだい}についてわかっていることは、{地面|じめん}から{出|で}てきたものに{基|もと}づいています。スウェーデンでは、{石器時代|せっきじだい}、{青銅器時代|せいどうきじだい}、{鉄器時代|てっきじだい}を{先史時代|せんしじだい}に{含|ふく}めることが{多|おお}いです。"
      },
      "tags": [
       "historia",
@@ -37,7 +41,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "före skriften"
+     "labelSv": "före skriften",
+     "collocations": [
+      "förhistorisk tid",
+      "förhistoriska fynd",
+      "förhistoriska djur"
+     ]
     },
     {
      "id": "s.förhistorisk.2",
@@ -56,7 +65,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.arkeolog",
@@ -93,7 +106,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gräva",
@@ -122,6 +139,7 @@
        "ja": "{子|こ}どもたちは{砂|すな}に{穴|あな}を{掘|ほ}りました。"
       }
      ],
+     "labelSv": "hål",
      "frame": {
       "subject": "Arkeologen",
       "complement": "ett hål"
@@ -134,8 +152,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.gräva.2",
+     "ja": "（かばんなどの{中|なか}を）さがす",
+     "defSv": "Leta efter något bland många saker, till exempel i en väska.",
+     "defJa": "かばんの{中|なか}など、たくさんの{物|もの}の{間|あいだ}で{何|なに}かをさがす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon grävde i väskan efter nycklarna.",
+       "ja": "{彼女|かのじょ}はかばんの{中|なか}をかき{回|まわ}して{鍵|かぎ}をさがしました。"
+      }
+     ],
+     "labelSv": "leta",
+     "collocations": [
+      "gräva i väskan",
+      "gräva i fickorna"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utgrävning",
@@ -161,6 +205,10 @@
       {
        "sv": "Utgrävningen pågick hela sommaren.",
        "ja": "{発掘|はっくつ}は{夏|なつ}の{間|あいだ}ずっと{続|つづ}きました。"
+      },
+      {
+       "sv": "Vid utgrävningarna hittades flera gravar.",
+       "ja": "その{発掘|はっくつ}では、いくつもの{墓|はか}が{見|み}つかりました。"
       }
      ],
      "explanation": {
@@ -174,9 +222,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en arkeologisk utgrävning",
+      "delta i en utgrävning",
+      "utgrävningen pågår"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fornlämning",
@@ -202,6 +259,10 @@
       {
        "sv": "Gravhögen är en fornlämning.",
        "ja": "その{墳丘|ふんきゅう}は{遺跡|いせき}です。"
+      },
+      {
+       "sv": "Det finns flera fornlämningar i skogen bakom byn.",
+       "ja": "{村|むら}の{裏|うら}の{森|もり}には、いくつもの{遺跡|いせき}があります。"
       }
      ],
      "explanation": {
@@ -215,9 +276,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en skyddad fornlämning",
+      "fornlämningar i landskapet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jordlager",
@@ -243,6 +312,10 @@
       {
        "sv": "Pilspetsen låg i ett djupt jordlager.",
        "ja": "その{矢尻|やじり}は{深|ふか}い{地層|ちそう}にありました。"
+      },
+      {
+       "sv": "I det djupaste jordlagret fanns spår av en gammal eld.",
+       "ja": "いちばん{深|ふか}い{地層|ちそう}には、{古|ふる}いたき{火|び}の{跡|あと}がありました。"
       }
      ],
      "explanation": {
@@ -256,9 +329,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett djupt jordlager",
+      "gräva genom flera jordlager"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bevarad",
@@ -283,6 +364,10 @@
       {
        "sv": "Graven var mycket väl bevarad.",
        "ja": "その{墓|はか}はとてもよく{保存|ほぞん}されていました。"
+      },
+      {
+       "sv": "Huset från 1600-talet är fortfarande bevarat.",
+       "ja": "1600{年代|ねんだい}のその{家|いえ}は、{今|いま}も{残|のこ}っています。"
       }
      ],
      "explanation": {
@@ -296,9 +381,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "väl bevarad",
+      "dåligt bevarad",
+      "bevarad i blöt mark"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.datera",
@@ -325,11 +419,16 @@
       {
        "sv": "Arkeologerna daterade skelettet till bronsåldern.",
        "ja": "{考古学者|こうこがくしゃ}たちは、その{骨格|こっかく}を{青銅器時代|せいどうきじだい}のものと{判定|はんてい}しました。"
+      },
+      {
+       "sv": "Med kol-14-metoden kan man datera ben och trä.",
+       "ja": "{放射性炭素年代測定法|ほうしゃせいたんそねんだいそくていほう}で、{骨|ほね}や{木|き}の{年代|ねんだい}を{測定|そくてい}できます。"
       }
      ],
+     "labelSv": "bestämma ålder",
      "explanation": {
-      "sv": "Att datera ett fynd betyder att bestämma när det gjordes eller hur gammalt det är. Man kan datera fynd genom jordlagren, genom att jämföra med andra fynd eller med naturvetenskapliga metoder, till exempel kol-14-metoden. Man kan också datera ett brev, alltså skriva datum på det.",
-      "ja": "{出土品|しゅつどひん}を「datera」するとは、それがいつ{作|つく}られたか、どのくらい{古|ふる}いかを{決|き}めることです。{地層|ちそう}を{使|つか}ったり、ほかの{出土品|しゅつどひん}と{比|くら}べたり、{放射性炭素年代測定法|ほうしゃせいたんそねんだいそくていほう}のような{自然科学|しぜんかがく}の{方法|ほうほう}を{使|つか}ったりします。{手紙|てがみ}に{日付|ひづけ}を{書|か}くことも「datera」と{言|い}います。"
+      "sv": "Att datera ett fynd betyder att bestämma när det gjordes eller hur gammalt det är. Man kan datera fynd genom jordlagren, genom att jämföra med andra fynd eller med naturvetenskapliga metoder, till exempel kol-14-metoden.",
+      "ja": "{出土品|しゅつどひん}を「datera」するとは、それがいつ{作|つく}られたか、どのくらい{古|ふる}いかを{決|き}めることです。{地層|ちそう}を{使|つか}ったり、ほかの{出土品|しゅつどひん}と{比|くら}べたり、{放射性炭素年代測定法|ほうしゃせいたんそねんだいそくていほう}のような{自然科学|しぜんかがく}の{方法|ほうほう}を{使|つか}ったりします。"
      },
      "frame": {
       "subject": "Forskarna",
@@ -342,9 +441,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "datera ett fynd",
+      "datera något till bronsåldern",
+      "datera med kol-14-metoden"
+     ]
+    },
+    {
+     "id": "s.datera.2",
+     "ja": "{日付|ひづけ}を{書|か}く",
+     "defSv": "Skriva datum på ett brev eller ett papper.",
+     "defJa": "{手紙|てがみ}や{書類|しょるい}に{日付|ひづけ}を{書|か}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Brevet är daterat den 3 maj.",
+       "ja": "その{手紙|てがみ}には5{月|がつ}3{日|か}の{日付|ひづけ}が{書|か}かれています。"
+      }
+     ],
+     "labelSv": "skriva datum",
+     "collocations": [
+      "daterat den …",
+      "datera ett brev"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.runsten",
@@ -385,7 +515,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rekonstruera",
@@ -412,6 +546,10 @@
       {
        "sv": "Museet har rekonstruerat ett långhus.",
        "ja": "その{博物館|はくぶつかん}はロングハウスを{復元|ふくげん}しました。"
+      },
+      {
+       "sv": "Forskarna rekonstruerade ansiktet på en kvinna från stenåldern.",
+       "ja": "{研究者|けんきゅうしゃ}たちは、{石器時代|せっきじだい}の{女性|じょせい}の{顔|かお}を{復元|ふくげん}しました。"
       }
      ],
      "explanation": {
@@ -429,9 +567,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "rekonstruera ett hus",
+      "rekonstruera ett ansikte",
+      "rekonstruera ett brott"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
