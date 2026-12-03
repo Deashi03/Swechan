@@ -480,3 +480,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
 - **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
 - **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)
+
+- **B6 Utbildning & lärande (R03-A04), svenska:**
+  - `coreSense` för *ämne* är `s.ämne.1` (substans) efter SO:s ordning; skolämne (`s.ämne.2`) är ett alternativ
+  - inte tillagda: *respondent* (vid disputation, fackspråk), *progression* (stegvis ökande skatt), *definition* (bildskärpa)
+  - `synonyms` i stället för en mening om förväxlingsordet: *försöksperson*–*deltagare*, *empirisk*–*empirism*
+  - *Studera utomlands*: ”uppehållstillstånd” för Japan kan läsas som ett svenskt tillstånd (det japanska heter status of residence)
+- **B6 R03-A04, fakta:** extra anpassningar tas bort och stödundervisning införs från 1 juli 2028 (prop. 2025/26:195); då ska lästexten i *Anpassad undervisning* och `s.extra-anpassning.1` ses över; tioårig grundskola från hösten 2028 (texterna beskriver årskurs 1–9 och dagens stadier); Lgr22 ersätts av nya läroplaner; gymnasieförordningen 4 kap. om APL efter Gy25; socialtjänstlagen (2025:400), paragrafen om anmälningsplikt; modersmålsundervisning och minst fem elever (SOU 2025:9); Eurydice om ett andra främmande språk; skoluniform på ”de flesta” japanska högstadieskolor; 1177:s och SMHI:s sidor (titlarna inte kontrollerade)
