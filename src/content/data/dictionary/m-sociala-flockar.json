@@ -26,6 +26,32 @@
        "ja": "オオカミは{群|む}れで{暮|く}らしています。"
       }
      ],
+     "labelSv": "om djur",
+     "order": 1,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.flock.2",
+     "ja": "（{人|ひと}の）{群|む}れ、{一団|いちだん}",
+     "defSv": "En grupp människor som går eller är tillsammans.",
+     "defJa": "{一緒|いっしょ}に{歩|ある}いたり、いたりする{人|ひと}たちのグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En flock skolbarn sprang förbi oss.",
+       "ja": "{学校|がっこう}の{子|こ}どもたちの{一団|いちだん}が、{私|わたし}たちのそばを{走|はし}っていきました。"
+      }
+     ],
+     "labelSv": "om människor",
+     "level": "B1",
+     "order": 2,
      "tags": [
       "natur",
       "djur",
@@ -35,7 +61,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flockdjur",
@@ -61,7 +91,16 @@
       {
        "sv": "Hästen är ett flockdjur och mår dåligt om den är ensam.",
        "ja": "ウマは{群|む}れで{暮|く}らす{動物|どうぶつ}なので、{一頭|いっとう}だけだと{元気|げんき}がなくなります。"
+      },
+      {
+       "sv": "Människan sägs ofta vara ett flockdjur.",
+       "ja": "{人間|にんげん}はよく、{群|む}れで{暮|く}らす{動物|どうぶつ}だと{言|い}われます。"
       }
+     ],
+     "collocations": [
+      "ett socialt flockdjur",
+      "vara ett flockdjur",
+      "flockdjur som får"
      ],
      "explanation": {
       "sv": "Ett flockdjur behöver andra av samma art omkring sig. Hästar, får, vargar och många fåglar är flockdjur. I flocken är det lättare att upptäcka fara, hitta mat och ta hand om ungarna. Man kan också säga skämtsamt att en människa är ett flockdjur.",
@@ -76,7 +115,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ensamlevande",
@@ -102,7 +145,18 @@
       {
        "sv": "Lodjuret är ett ensamlevande djur.",
        "ja": "オオヤマネコは{単独|たんどく}で{暮|く}らす{動物|どうぶつ}です。"
+      },
+      {
+       "sv": "Björnar är ensamlevande större delen av året.",
+       "ja": "クマは{一年|いちねん}の{大部分|だいぶぶん}を{単独|たんどく}で{過|す}ごします。"
       }
+     ],
+     "labelSv": "om djur",
+     "order": 2,
+     "collocations": [
+      "ett ensamlevande djur",
+      "ensamlevande rovdjur",
+      "vara ensamlevande"
      ],
      "explanation": {
       "sv": "Ett ensamlevande djur lever för sig själv under större delen av året. Lodjur, björn och järv är ensamlevande. Hanen och honan träffas bara när de ska para sig, och sedan tar honan hand om ungarna själv.",
@@ -116,8 +170,44 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ensamlevande.2",
+     "ja": "{一人暮|ひとりぐ}らしの",
+     "defSv": "Om en person: som bor ensam och inte har en partner.",
+     "defJa": "{人|ひと}について：パートナーがおらず、{一人|ひとり}で{暮|く}らしている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Många äldre i Sverige är ensamlevande.",
+       "ja": "スウェーデンでは、{多|おお}くの{高齢者|こうれいしゃ}が{一人暮|ひとりぐ}らしです。"
+      },
+      {
+       "sv": "Hon har varit ensamlevande sedan mannen dog.",
+       "ja": "{夫|おっと}が{亡|な}くなってから、{彼女|かのじょ}はずっと{一人暮|ひとりぐ}らしです。"
+      }
+     ],
+     "collocations": [
+      "ensamlevande personer",
+      "ensamlevande äldre"
+     ],
+     "labelSv": "om människor",
+     "level": "B2",
+     "order": 1,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjord",
@@ -154,7 +244,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dominant",
@@ -179,9 +273,19 @@
       {
        "sv": "Den dominanta hanen får äta först.",
        "ja": "{優位|ゆうい}なオスが{最初|さいしょ}に{食|た}べます。"
+      },
+      {
+       "sv": "Hon är ganska dominant och vill gärna bestämma.",
+       "ja": "{彼女|かのじょ}はかなり{支配的|しはいてき}で、{何|なん}でも{自分|じぶん}で{決|き}めたがります。"
       }
      ],
+     "collocations": [
+      "en dominant hane",
+      "dominant i gruppen",
+      "ett dominant beteende"
+     ],
      "labelSv": "i en grupp",
+     "order": 1,
      "explanation": {
       "sv": "Ett dominant djur står högst i rangordningen. Det får ofta äta först och välja den bästa platsen. De andra djuren visar att de är underordnade, till exempel genom att sänka huvudet. Ordet används också om människor som gärna bestämmer.",
       "ja": "「dominant」な{動物|どうぶつ}は{順位|じゅんい}がいちばん{上|うえ}です。{最初|さいしょ}に{食|た}べたり、いちばんよい{場所|ばしょ}を{選|えら}んだりすることがよくあります。ほかの{動物|どうぶつ}は、{頭|あたま}を{下|さ}げるなどして、{自分|じぶん}が{下|した}であることを{示|しめ}します。{何|なん}でも{自分|じぶん}で{決|き}めたがる{人|ひと}についても{使|つか}います。"
@@ -208,6 +312,7 @@
       }
      ],
      "labelSv": "genetik",
+     "order": 2,
      "explanation": {
       "sv": "En dominant allel bestämmer hur egenskapen blir, även om den andra allelen i paret är en annan. Om en ärtväxt har en allel för lila och en för vita blommor, blir blommorna lila. Dominant betyder inte att allelen är bättre eller vanligare, bara att den syns.",
       "ja": "{顕性|けんせい}（{優性|ゆうせい}）の{対立遺伝子|たいりついでんし}は、ペアのもう{片方|かたほう}が{違|ちが}っていても、{性質|せいしつ}の{現|あらわ}れ{方|かた}を{決|き}めます。エンドウが{紫|むらさき}の{花|はな}の{対立遺伝子|たいりついでんし}と{白|しろ}い{花|はな}の{対立遺伝子|たいりついでんし}を1つずつ{持|も}っていると、{花|はな}は{紫|むらさき}になります。「dominant」は、{優|すぐ}れているとか{多|おお}いという{意味|いみ}ではなく、{表|おもて}に{現|あらわ}れるという{意味|いみ}です。"
@@ -220,7 +325,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-vakt",
@@ -261,7 +370,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flockjakt",
@@ -287,7 +400,16 @@
       {
        "sv": "Med flockjakt kan vargar fånga en älg.",
        "ja": "{群|む}れで{狩|か}りをすることで、オオカミはヘラジカを{捕|つか}まえることができます。"
+      },
+      {
+       "sv": "Vargarna lyckas oftare med flockjakt än när de jagar ensamma.",
+       "ja": "オオカミは、{一頭|いっとう}で{狩|か}りをするより、{群|む}れで{狩|か}りをするほうがよく{成功|せいこう}します。"
       }
+     ],
+     "collocations": [
+      "vargarnas flockjakt",
+      "lyckas med flockjakt",
+      "flockjakt på älg"
      ],
      "explanation": {
       "sv": "Vid flockjakt hjälps djuren åt: några driver bytet framför sig, andra springer runt det. På så sätt kan de fånga djur som är mycket större än de själva. Vargar och späckhuggare är kända för flockjakt.",
@@ -302,7 +424,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
