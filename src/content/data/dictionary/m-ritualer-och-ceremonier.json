@@ -66,7 +66,15 @@
       {
        "sv": "En präst förrättade begravningen.",
        "ja": "{牧師|ぼくし}が{葬儀|そうぎ}を{執|と}り{行|おこな}いました。"
+      },
+      {
+       "sv": "Prästen förrättade dopet i kyrkan.",
+       "ja": "{牧師|ぼくし}は{教会|きょうかい}で{洗礼|せんれい}を{執|と}り{行|おこな}いました。"
       }
+     ],
+     "collocations": [
+      "förrätta en vigsel",
+      "förrätta dop"
      ],
      "explanation": {
       "sv": "Förrätta är ett formellt ord som nästan bara används om ceremonier: förrätta ett bröllop, ett dop eller en begravning. Den som förrättar är oftast en religiös ledare, till exempel en präst.",
@@ -84,7 +92,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rituell",
@@ -109,7 +121,15 @@
       {
        "sv": "I templet bär prästerna rituella kläder.",
        "ja": "{神殿|しんでん}では、{神官|しんかん}たちが{儀式用|ぎしきよう}の{衣装|いしょう}を{着|き}ています。"
+      },
+      {
+       "sv": "Före maten gör man en rituell tvätt.",
+       "ja": "{食事|しょくじ}の{前|まえ}に、{儀式|ぎしき}としての{洗|あら}い{清|きよ}めを{行|おこな}います。"
       }
+     ],
+     "collocations": [
+      "rituell tvätt",
+      "rituella föremål"
      ],
      "explanation": {
       "sv": "Rituell används om saker som hör till religiösa ritualer: rituella kläder, en rituell tvätt eller rituella rörelser. Det är ett ganska formellt ord som man mest ser i texter om religion och kultur.",
@@ -123,7 +143,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.symbolisk",
@@ -148,7 +172,16 @@
       {
        "sv": "Ljuset har en symbolisk betydelse i många religioner.",
        "ja": "{多|おお}くの{宗教|しゅうきょう}で、{光|ひかり}は{象徴的|しょうちょうてき}な{意味|いみ}を{持|も}っています。"
+      },
+      {
+       "sv": "Att tända ett ljus är en symbolisk handling.",
+       "ja": "ろうそくに{火|ひ}をともすことは{象徴的|しょうちょうてき}な{行為|こうい}です。"
       }
+     ],
+     "labelSv": "bild för något",
+     "collocations": [
+      "en symbolisk handling",
+      "symbolisk betydelse"
      ],
      "explanation": {
       "sv": "Något symboliskt står för något annat. Vatten kan vara symboliskt för att man blir ren, och ett ljus kan vara symboliskt för hopp. Man säger också att en summa pengar är symbolisk när den är mycket liten och bara visar att man vill något: en symbolisk summa.",
@@ -161,8 +194,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.symbolisk.2",
+     "ja": "（{金額|きんがく}などが）{形|かたち}だけの、ごくわずかな",
+     "defSv": "Mycket liten, bara för att visa något och inte för att det är mycket värt.",
+     "defJa": "とても{少|すく}なく、{価値|かち}のためではなく、{何|なに}かを{示|しめ}すためだけの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han sålde huset för en symbolisk summa.",
+       "ja": "{彼|かれ}は{家|いえ}を{形|かたち}だけの{金額|きんがく}で{売|う}りました。"
+      }
+     ],
+     "labelSv": "liten summa",
+     "level": "C1",
+     "tags": [
+      "ekonomi"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.altare",
@@ -198,7 +256,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.offer",
@@ -224,7 +286,15 @@
       {
        "sv": "Förr gav man offer till gudarna för att få en god skörd.",
        "ja": "{昔|むかし}は、よい{収穫|しゅうかく}を{願|ねが}って{神々|かみがみ}に{供物|くもつ}を{捧|ささ}げました。"
+      },
+      {
+       "sv": "Bönderna gav ett offer av säd till gudarna.",
+       "ja": "{農民|のうみん}たちは{神々|かみがみ}に{穀物|こくもつ}を{捧|ささ}げました。"
       }
+     ],
+     "collocations": [
+      "ge offer",
+      "ett offer till gudarna"
      ],
      "explanation": {
       "sv": "Offer har flera betydelser. Här betyder det en gåva till en gud. Ordet används också om en person som drabbas av ett brott eller en olycka: Han blev offer för ett brott. Verbet är offra.",
@@ -238,7 +308,15 @@
       "status": "ai-draft"
      },
      "labelSv": "till en gud",
-     "order": 2
+     "order": 2,
+     "synonyms": [
+      {
+       "senseId": "s.offergåva.1",
+       "relation": "near",
+       "noteSv": "Offergåva betyder nästan samma sak som offer, men låter mildare och används mest om små gåvor som frukt, blommor eller ett mynt.",
+       "noteJa": "「offergåva」は「offer」とほぼ{同|おな}じ{意味|いみ}ですが、より{穏|おだ}やかな{響|ひび}きで、{果物|くだもの}や{花|はな}、{硬貨|こうか}などの{小|ちい}さな{供|そな}え{物|もの}によく{使|つか}います。"
+      }
+     ]
     },
     {
      "id": "s.offer.2",
@@ -258,7 +336,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rökelse",
@@ -284,7 +366,15 @@
       {
        "sv": "Det luktade rökelse i templet.",
        "ja": "{寺|てら}の{中|なか}は、お{香|こう}の{香|かお}りがしました。"
+      },
+      {
+       "sv": "Hon tände rökelse framför graven.",
+       "ja": "{彼女|かのじょ}はお{墓|はか}の{前|まえ}でお{香|こう}をたきました。"
       }
+     ],
+     "collocations": [
+      "tända rökelse",
+      "doften av rökelse"
      ],
      "explanation": {
       "sv": "Rökelse används i många religioner, både i tempel och i kyrkor. Röken som stiger mot himlen kan vara en bild för att man vänder sig till Gud eller gudarna. I Japan tänder man rökelse vid gravar och vid ett litet altare i hemmet.",
@@ -298,7 +388,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rening",
@@ -324,7 +418,15 @@
       {
        "sv": "Vid ingången till templet gör besökarna en enkel rening med vatten.",
        "ja": "{寺社|じしゃ}の{入|い}り{口|ぐち}で、{参拝者|さんぱいしゃ}は{水|みず}で{簡単|かんたん}なお{清|きよ}めをします。"
+      },
+      {
+       "sv": "Rening med vatten är viktig i många religioner.",
+       "ja": "{水|みず}による{清|きよ}めは{多|おお}くの{宗教|しゅうきょう}で{大切|たいせつ}です。"
       }
+     ],
+     "collocations": [
+      "rituell rening",
+      "rening med vatten"
      ],
      "labelSv": "ritual",
      "explanation": {
@@ -391,7 +493,15 @@
       {
        "sv": "Prästen välsignade barnet.",
        "ja": "{司祭|しさい}はその{子|こ}どもを{祝福|しゅくふく}しました。"
+      },
+      {
+       "sv": "Prästen välsignade det nya huset.",
+       "ja": "{牧師|ぼくし}は{新|あたら}しい{家|いえ}を{祝福|しゅくふく}しました。"
       }
+     ],
+     "collocations": [
+      "välsigna barnet",
+      "välsigna maten"
      ],
      "explanation": {
       "sv": "När en religiös ledare välsignar någon säger hon eller han vissa ord och gör ofta en rörelse med handen. Man kan välsigna människor, men också till exempel ett nytt hus, en båt eller maten. Enligt tron ska Gud sedan skydda den personen eller saken.",
@@ -409,7 +519,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.välsignelse",
@@ -435,7 +549,16 @@
       {
        "sv": "Ceremonin slutade med en välsignelse.",
        "ja": "{式|しき}は{祝福|しゅくふく}の{言葉|ことば}で{終|お}わりました。"
+      },
+      {
+       "sv": "Prästen gav paret sin välsignelse.",
+       "ja": "{牧師|ぼくし}は{二人|ふたり}に{祝福|しゅくふく}を{与|あた}えました。"
       }
+     ],
+     "labelSv": "från Gud",
+     "collocations": [
+      "ge sin välsignelse",
+      "be om välsignelse"
      ],
      "explanation": {
       "sv": "En välsignelse kan vara några ord i slutet av en ceremoni. I vardagen kan man också säga att något mycket bra är en välsignelse: Regnet var en välsignelse efter den torra sommaren.",
@@ -448,8 +571,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.välsignelse.2",
+     "ja": "ありがたいこと、{恵|めぐ}み",
+     "defSv": "Något som är mycket bra och som man är tacksam för.",
+     "defJa": "とてもよいことで、{感謝|かんしゃ}したくなるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Regnet var en välsignelse efter den torra sommaren.",
+       "ja": "{乾燥|かんそう}した{夏|なつ}のあとの{雨|あめ}は{恵|めぐ}みでした。"
+      }
+     ],
+     "labelSv": "något bra",
+     "level": "B2",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.procession",
@@ -475,7 +623,15 @@
       {
        "sv": "Processionen gick genom hela byn.",
        "ja": "{行列|ぎょうれつ}は{村|むら}じゅうを{練|ね}り{歩|ある}きました。"
+      },
+      {
+       "sv": "Processionen gick långsamt mot templet.",
+       "ja": "{行列|ぎょうれつ}はゆっくりと{寺院|じいん}へ{向|む}かいました。"
       }
+     ],
+     "collocations": [
+      "gå i procession",
+      "en lång procession"
      ],
      "explanation": {
       "sv": "I en procession bär man ofta heliga föremål, bilder, ljus eller flaggor. Processioner finns i många religioner. I Japan bär man under många fester gudens lilla hus genom gatorna, och det är också en sorts procession.",
@@ -489,7 +645,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.övergångsrit",
@@ -515,7 +675,15 @@
       {
        "sv": "Bröllop och begravningar är övergångsriter.",
        "ja": "{結婚式|けっこんしき}や{葬式|そうしき}は{通過儀礼|つうかぎれい}です。"
+      },
+      {
+       "sv": "Att gifta sig är en viktig övergångsrit.",
+       "ja": "{結婚|けっこん}は{大切|たいせつ}な{通過儀礼|つうかぎれい}です。"
       }
+     ],
+     "collocations": [
+      "en viktig övergångsrit",
+      "övergångsriter i livet"
      ],
      "explanation": {
       "sv": "Övergångsriter finns i alla kulturer: när ett barn föds, när en ung människa blir vuxen, när man gifter sig och när man dör. Ofta är de religiösa, men de kan också vara helt utan religion. I Japan firar man till exempel att unga människor blir vuxna med en särskild ceremoni.",
@@ -529,7 +697,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
