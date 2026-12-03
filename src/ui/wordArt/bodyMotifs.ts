@@ -234,7 +234,7 @@ export const BODY_MOTIFS: Record<string, Svg> = {
   'kropp.slida': uterus(['slida'], [100, 112]),
   'kropp.penis': maleOrgans(['penis'], [104, 60]),
   'kropp.testikel': maleOrgans(['testikel'], [108, 108]),
-  'kropp.ägglossning': uterus(['äggstock'], undefined, { egg: true }),
+  'kropp.ägglossning': all(uterus(['äggstock']), waIn('agglossning', -10, 6, circle(98, 54, 3.4, C.white, C.ink, 1.2), path('M100 50 l6 -6', 'none', HL, 2))),
   'kropp.menscykel': cycle('cykel'),
   'kropp.mens': cycle('mens'),
   // ── Ögats delar ─────────────────────────────────────────────────
