@@ -24,12 +24,20 @@
       {
        "sv": "När kol brinner är kol och syre reaktanterna.",
        "ja": "{炭素|たんそ}が{燃|も}えるとき、{炭素|たんそ}と{酸素|さんそ}が{反応物|はんのうぶつ}です。"
+      },
+      {
+       "sv": "Reaktanterna förbrukas medan reaktionen pågår.",
+       "ja": "{反応|はんのう}が{進|すす}む{間|あいだ}に、{反応物|はんのうぶつ}は{使|つか}われていきます。"
       }
      ],
      "explanation": {
       "sv": "Reaktanterna är de ämnen som man har innan en kemisk reaktion börjar. De står till vänster om pilen i en reaktionsformel. Under reaktionen förbrukas reaktanterna, och nya ämnen, produkterna, bildas. Ordet används mest i skolan och i fackspråk.",
       "ja": "「reaktant」は、{化学反応|かがくはんのう}が{始|はじ}まる{前|まえ}にある{物質|ぶっしつ}です。{化学反応式|かがくはんのうしき}では{矢印|やじるし}の{左|ひだり}に{書|か}きます。{反応|はんのう}の{間|あいだ}に{反応物|はんのうぶつ}は{使|つか}われ、{新|あたら}しい{物質|ぶっしつ}（{生成物|せいせいぶつ}）ができます。おもに{学校|がっこう}や{専門的|せんもんてき}な{場面|ばめん}で{使|つか}う{言葉|ことば}です。"
      },
+     "collocations": [
+      "reaktanterna i en reaktion",
+      "reaktanter och produkter"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kemisk-förändring",
@@ -74,7 +86,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fysikalisk-förändring",
@@ -100,12 +116,20 @@
       {
        "sv": "När smöret smälter är det en fysikalisk förändring.",
        "ja": "バターが{溶|と}けるのは{物理変化|ぶつりへんか}です。"
+      },
+      {
+       "sv": "Att socker löser sig i te är också en fysikalisk förändring.",
+       "ja": "{砂糖|さとう}がお{茶|ちゃ}に{溶|と}けるのも{物理変化|ぶつりへんか}です。"
       }
      ],
      "explanation": {
       "sv": "Vid en fysikalisk förändring bildas inga nya ämnen. Vatten är fortfarande vatten när det fryser till is eller kokar till ånga, och socker är fortfarande socker när det löses i te. Ofta kan man gå tillbaka igen.",
       "ja": "「fysikalisk förändring」では、{新|あたら}しい{物質|ぶっしつ}はできません。{水|みず}は{凍|こお}って{氷|こおり}になっても、{沸|わ}いて{水蒸気|すいじょうき}になっても{水|みず}のままです。お{茶|ちゃ}に{溶|と}けた{砂糖|さとう}も{砂糖|さとう}のままです。{多|おお}くの{場合|ばあい}、もとに{戻|もど}すことができます。"
      },
+     "collocations": [
+      "en fysikalisk förändring",
+      "fysikaliska och kemiska förändringar"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -114,7 +138,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bildas",
@@ -151,11 +179,36 @@
       "kemi",
       "kemiska reaktioner"
      ],
+     "labelSv": "uppstå",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.bildas.2",
+     "ja": "（{団体|だんたい}などが）{設立|せつりつ}される",
+     "defSv": "Om en förening, ett parti eller ett företag: startas.",
+     "defJa": "{協会|きょうかい}、{政党|せいとう}、{会社|かいしゃ}などが{作|つく}られる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Föreningen bildades år 1920.",
+       "ja": "その{協会|きょうかい}は1920{年|ねん}に{設立|せつりつ}されました。"
+      }
+     ],
+     "labelSv": "grundas",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.exoterm",
@@ -180,12 +233,20 @@
       {
        "sv": "En förbränning är en exoterm reaktion.",
        "ja": "{燃焼|ねんしょう}は{発熱反応|はつねつはんのう}です。"
+      },
+      {
+       "sv": "Reaktionen i värmepåsen är exoterm, så påsen blir varm.",
+       "ja": "カイロの{中|なか}の{反応|はんのう}は{発熱反応|はつねつはんのう}なので、カイロは{温|あたた}かくなります。"
       }
      ],
      "explanation": {
       "sv": "En exoterm reaktion ger ifrån sig energi, oftast som värme och ibland som ljus. Allt som brinner är exotermt, och en värmepåse med järnpulver blir varm av en exoterm reaktion. Ordet hör till fackspråket i kemi och fysik.",
       "ja": "「exoterm」な{反応|はんのう}は、エネルギーを、たいてい{熱|ねつ}として、{時|とき}には{光|ひかり}として{出|だ}します。{燃|も}えるものはすべて{発熱|はつねつ}で、{鉄粉|てっぷん}の{入|はい}ったカイロも{発熱反応|はつねつはんのう}で{温|あたた}かくなります。{化学|かがく}や{物理|ぶつり}の{専門用語|せんもんようご}です。"
      },
+     "collocations": [
+      "en exoterm reaktion",
+      "exoterma processer"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -194,7 +255,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.endoterm",
@@ -219,12 +284,20 @@
       {
        "sv": "Kylpåsen blir kall eftersom processen inuti är endoterm.",
        "ja": "{中|なか}で{起|お}こる{変化|へんか}が{吸熱|きゅうねつ}なので、{冷却|れいきゃく}パックは{冷|つめ}たくなります。"
+      },
+      {
+       "sv": "Endoterma reaktioner måste få energi utifrån.",
+       "ja": "{吸熱反応|きゅうねつはんのう}は、{外|そと}からエネルギーをもらわなければなりません。"
       }
      ],
      "explanation": {
       "sv": "En endoterm reaktion eller process tar upp energi. Den måste få värme från omgivningen för att kunna gå, och därför blir det kallare runt omkring. Fotosyntesen är endoterm: den får sin energi från solljuset. Motsatsen är exoterm.",
       "ja": "「endoterm」な{反応|はんのう}や{変化|へんか}は、エネルギーを{吸収|きゅうしゅう}します。{進|すす}むためには{周|まわ}りから{熱|ねつ}をもらう{必要|ひつよう}があるので、{周|まわ}りが{冷|つめ}たくなります。{光合成|こうごうせい}は{吸熱反応|きゅうねつはんのう}で、{太陽|たいよう}の{光|ひかり}からエネルギーを{得|え}ています。{反対|はんたい}は「exoterm」です。"
      },
+     "collocations": [
+      "en endoterm reaktion",
+      "en endoterm process"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -233,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bakpulver",
@@ -270,7 +347,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

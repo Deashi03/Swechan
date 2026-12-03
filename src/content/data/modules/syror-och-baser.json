@@ -1,11 +1,11 @@
 {
  "id": "m.syror-och-baser",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Syror och baser",
  "titleJa": "{酸|さん}と{塩基|えんき}",
- "descriptionSv": "Syror och baser: syra, bas, vätejon, hydroxidjon, vinäger, citronsyra, kalk, avkalka, rengöringsmedel, såpa, tvättsoda, ammoniak, kaustiksoda, frätande, frätskada och skölja.",
- "descriptionJa": "{酸|さん}と{塩基|えんき}：{酸|さん}、{塩基|えんき}、{水素|すいそ}イオン、{水酸化物|すいさんかぶつ}イオン、{酢|す}、クエン{酸|さん}、{水|みず}あか、{水|みず}あかを{取|と}る、{洗剤|せんざい}、ソフトソープ、{洗濯|せんたく}ソーダ、アンモニア、{苛性|かせい}ソーダ、{腐食性|ふしょくせい}の、{化学熱傷|かがくねっしょう}、すすぐ。",
+ "descriptionSv": "Lär dig vad som skiljer en syra från en bas, vilka syror och baser som finns i hemmet och hur man använder frätande rengöringsmedel säkert.",
+ "descriptionJa": "{酸|さん}と{塩基|えんき}の{違|ちが}い、{家|いえ}にある{酸|さん}と{塩基|えんき}、そして{皮膚|ひふ}を{傷|いた}める{洗剤|せんざい}を{安全|あんぜん}に{使|つか}う{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A04-T04",
  "tags": [
   "kemi",
@@ -88,8 +88,8 @@
   "paragraphs": [
    "Anna städar köket en lördag. Hon tittar i städskåpet och ser att nästan allt där är antingen en syra eller en bas. En syra ger ifrån sig vätejoner i vatten. En bas tar upp vätejoner, och många baser ger hydroxidjoner.",
    "Först tar hon vattenkokaren. Den är full av vit kalk, eftersom vattnet i hennes stad är hårt. Hon löser två matskedar citronsyra i vatten och kokar upp det. Syran löser upp kalken. Det går också att avkalka med vinäger, men då luktar det mycket.",
-   "Sedan ska hon tvätta spisen. Fett tas bäst bort med en bas. Hon blandar tvättsoda i varmt vatten. Golvet tvättar hon med såpa. Fönstren putsar hon med ett rengöringsmedel med lite ammoniak. Baserna känns hala mellan fingrarna, som tvål.",
-   "Till sist är det stopp i avloppet i badrummet. Hennes granne Erik har kaustiksoda, en mycket stark bas. – Den är frätande, säger Erik. Ta på dig handskar och glasögon. En frätskada på ögat är farlig.",
+   "Sedan ska hon tvätta spisen. Fett tas bäst bort med en bas. Hon blandar tvättsoda i varmt vatten. Golvet tvättar hon med såpa. Fönstren putsar hon med ett rengöringsmedel med lite ammoniak. Lösningar med baser känns hala, som tvål.",
+   "Till sist är det stopp i avloppet i badrummet. Hennes granne Jonas har kaustiksoda, en mycket stark bas. – Den är frätande, säger Jonas. Ta på dig handskar och glasögon. En frätskada på ögat är farlig.",
    "Anna häller lite kaustiksoda i avloppet och spolar efter med vatten. Efter en stund är stoppet borta. Hon sköljer händerna noga med mycket vatten, fast hon har haft handskar. Syror och baser är bra hjälp i hemmet, tänker hon, men man måste vara försiktig."
   ],
   "questions": [
@@ -142,10 +142,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Erik säger att Anna ska ha handskar och glasögon.",
+    "statementSv": "Jonas säger att Anna ska ha handskar och glasögon.",
     "correct": true,
-    "explanationSv": "– Den är frätande, säger Erik. Ta på dig handskar och glasögon.",
-    "explanationJa": "エリックは{手袋|てぶくろ}とメガネをするように{言|い}いました。"
+    "explanationSv": "– Den är frätande, säger Jonas. Ta på dig handskar och glasögon.",
+    "explanationJa": "ヨナスは{手袋|てぶくろ}とメガネをするように{言|い}いました。"
    },
    {
     "kind": "truefalse",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "En syra ger ifrån sig vätejoner (H⁺) i vatten; en bas tar upp vätejoner, och många baser ger hydroxidjoner (OH⁻) (Brønsted–Lowrys definition, som används i svensk skolkemi).",
-   "Citronsyra och ättika löser upp kalk (kalciumkarbonat); kaustiksoda är natriumhydroxid (NaOH), en stark bas som används som propplösare och är starkt frätande.",
-   "Tvättsoda är natriumkarbonat, en bas som löser fett; såpa är basisk."
+   {
+    "text": "En syra ger ifrån sig vätejoner (H⁺) i vatten, och en bas tar upp vätejoner. Många baser ger hydroxidjoner (OH⁻) i vatten.",
+    "source": "Nationalencyklopedin, uppslaget ”syror och baser”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Citronsyra och ättika löser upp kalk (kalciumkarbonat). Kaustiksoda är natriumhydroxid (NaOH), en stark bas som används för att lösa upp stopp i avlopp och som är starkt frätande.",
+    "source": "Nationalencyklopedin, uppslaget ”kaustik soda”; Kemikalieinspektionen",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tvättsoda är natriumkarbonat, en bas som löser fett. Såpa är basisk.",
+    "source": "Nationalencyklopedin, uppslaget ”soda” och ”såpa”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Vilka rengöringsmedel använder man i Japan?",
    "Hur skyddar du dig när du använder något frätande?"
   ]
- }
+ },
+ "standard": 2
 }
