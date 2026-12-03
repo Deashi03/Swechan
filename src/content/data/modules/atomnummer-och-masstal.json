@@ -1,11 +1,11 @@
 {
  "id": "m.atomnummer-och-masstal",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Atomnummer och masstal",
  "titleJa": "{原子番号|げんしばんごう}と{質量数|しつりょうすう}",
- "descriptionSv": "Atomnummer och masstal: atomnummer, masstal, proton, neutron, elektron, kemiskt tecken, periodiska systemet, väte, kol, lika många, räkna ut, summa, skillnad, subtrahera, atommassa, medelvärde och avrunda.",
- "descriptionJa": "{原子番号|げんしばんごう}と{質量数|しつりょうすう}：{原子番号|げんしばんごう}、{質量数|しつりょうすう}、{陽子|ようし}、{中性子|ちゅうせいし}、{電子|でんし}、{元素記号|げんそきごう}、{周期表|しゅうきひょう}、{水素|すいそ}、{炭素|たんそ}、{同|おな}じ{数|かず}の、{計算|けいさん}する、{合計|ごうけい}、{差|さ}、{引|ひ}く、{原子量|げんしりょう}、{平均値|へいきんち}、{四捨五入|ししゃごにゅう}する。",
+ "descriptionSv": "Lär dig läsa en ruta i periodiska systemet och räkna ut hur många protoner, neutroner och elektroner en atom har med hjälp av atomnummer och masstal.",
+ "descriptionJa": "{周期表|しゅうきひょう}のマスの{読|よ}み{方|かた}を{学|まな}び、{原子番号|げんしばんごう}と{質量数|しつりょうすう}から、{原子|げんし}の{陽子|ようし}・{中性子|ちゅうせいし}・{電子|でんし}の{数|かず}を{計算|けいさん}できるようになります。",
  "categoryId": "R06-A04-T01",
  "tags": [
   "kemi",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Takeshi läser kemi på kvällarna. På kylskåpet sitter periodiska systemet, och varje ruta har ett kemiskt tecken. C står för kol, O för syre och N för kväve. – Varför heter kväve N? frågar hans dotter Emma. – Det kommer från latin, säger Takeshi.",
    "Ovanför varje kemiskt tecken står atomnumret. Det är antalet protoner i atomkärnan. Väte har atomnummer 1, kol har 6 och syre har 8. I en neutral atom finns det lika många elektroner som protoner, så en kolatom har också sex elektroner.",
-   "Sedan läser Takeshi om masstalet. Det är summan av protonerna och neutronerna i kärnan. Om man vill räkna ut hur många neutroner en atom har, subtraherar man atomnumret från masstalet. Kol har masstal 12, och skillnaden mellan 12 och 6 är 6. Alltså har kolatomen sex neutroner.",
+   "Sedan läser Takeshi om masstalet. Det är summan av protonerna och neutronerna i kärnan. Om man vill räkna ut hur många neutroner en atom har, subtraherar man atomnumret från masstalet. Den vanligaste sortens kolatom har masstal 12, och skillnaden mellan 12 och 6 är 6. Alltså har kolatomen sex neutroner.",
    "Men i rutan för kol står det också 12,01. – Vad är det för tal? frågar Emma. Det är atommassan, alltså hur mycket en kolatom väger i medeltal. Några kolatomer har fler neutroner och väger lite mer. Atommassan är ett medelvärde, och om man avrundar den får man 12.",
    "Emma vill testa sin pappa. – Järn har atomnummer 26 och masstal 56. Hur många neutroner har en järnatom? Takeshi räknar i huvudet: 56 minus 26 är 30. – Rätt! säger Emma. Nu får du laga middag."
   ],
@@ -162,11 +162,30 @@
    }
   ],
   "factSources": [
-   "Atomnumret är antalet protoner (väte 1, kol 6, syre 8, järn 26); masstalet är antalet protoner och neutroner tillsammans.",
-   "Den vanligaste järnisotopen har masstal 56 och alltså 30 neutroner.",
-   "Kolets atommassa är ungefär 12,01 u, ett vägt medelvärde av isotoperna kol-12 och kol-13.",
-   "Tecknet N för kväve kommer från det latinska namnet nitrogenium.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Atomnumret är antalet protoner i kärnan (väte 1, kol 6, syre 8, järn 26). Masstalet är antalet protoner och neutroner tillsammans.",
+    "source": "IUPAC; Nationalencyklopedin, uppslagen ”atomnummer” och ”masstal”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den vanligaste kolisotopen, kol-12, har 6 neutroner, och den vanligaste järnisotopen, järn-56, har 30 neutroner.",
+    "source": "Nationalencyklopedin, uppslaget ”isotop”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kolets atommassa är ungefär 12,01 u, ett vägt medelvärde av isotoperna kol-12 och kol-13.",
+    "source": "IUPAC, standardatomvikter",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tecknet N för kväve kommer från det latinska namnet nitrogenium.",
+    "source": "Nationalencyklopedin, uppslaget ”kväve”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +196,6 @@
    "Varför tror du att alla länder använder samma kemiska tecken?",
    "Hur skulle du förklara skillnaden mellan atomnummer och masstal?"
   ]
- }
+ },
+ "standard": 2
 }
