@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.järnvägsstation",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.centralstation",
@@ -110,7 +118,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.resecentrum",
@@ -136,6 +148,10 @@
       {
        "sv": "Bussen går från resecentrum.",
        "ja": "バスは{交通|こうつう}ターミナルから{出|で}ます。"
+      },
+      {
+       "sv": "Vi ses vid resecentrum klockan tre.",
+       "ja": "3{時|じ}に{交通|こうつう}ターミナルで{会|あ}いましょう。"
       }
      ],
      "explanation": {
@@ -148,9 +164,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "gå från resecentrum",
+      "vid resecentrum",
+      "byta till buss på resecentrum"
+     ],
+     "usageNote": {
+      "sv": "Ett resecentrum är en plats där tåg och bussar finns på samma ställe, så att man lätt kan byta. En centralstation är den största järnvägsstationen i en stad. Ibland är centralstationen också ett resecentrum.",
+      "ja": "「resecentrum」は{列車|れっしゃ}とバスが{同|おな}じ{場所|ばしょ}に{集|あつ}まっていて、{乗|の}り{換|か}えやすい{場所|ばしょ}です。「centralstation」はその{町|まち}でいちばん{大|おお}きな{鉄道|てつどう}の{駅|えき}です。{中央駅|ちゅうおうえき}が{交通|こうつう}ターミナルを{兼|か}ねていることもあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stationsbyggnad",
@@ -184,9 +213,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Stationsbyggnaden är själva huset på stationen, inte spåren. Där finns ofta ett rum där man kan vänta och ett ställe där man köper biljetter.",
+      "ja": "「stationsbyggnad」は{駅|えき}の{建物|たてもの}そのもので、{線路|せんろ}のことではありません。そこにはよく{待|ま}つための{部屋|へや}や{切符|きっぷ}を{買|か}う{場所|ばしょ}があります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.väntsal",
@@ -222,7 +259,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.perrong",
@@ -258,7 +299,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.plattform",
@@ -293,7 +338,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "perrong"
+     "labelSv": "perrong",
+     "order": 1
     },
     {
      "id": "s.plattform.2",
@@ -310,9 +356,33 @@
      "labelSv": "yta",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.plattform.3",
+     "ja": "（ネットの）プラットフォーム",
+     "defSv": "En tjänst på nätet där många människor eller företag kan dela, köpa eller sälja saker.",
+     "defJa": "たくさんの{人|ひと}や{会社|かいしゃ}が、ものを{共有|きょうゆう}したり{売|う}り{買|か}いしたりできるネットのサービス。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon säljer sina gamla kläder på en plattform på nätet.",
+       "ja": "{彼女|かのじょ}は{古|ふる}い{服|ふく}をネットのプラットフォームで{売|う}っています。"
+      }
+     ],
+     "labelSv": "på nätet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårändring",
@@ -338,6 +408,10 @@
       {
        "sv": "Spårändring! Tåget går från spår 6.",
        "ja": "{番線|ばんせん}{変更|へんこう}です。{列車|れっしゃ}は6{番線|ばんせん}から{出|で}ます。"
+      },
+      {
+       "sv": "Det blev spårändring i sista minuten, så vi fick springa.",
+       "ja": "{直前|ちょくぜん}に{番線|ばんせん}が{変更|へんこう}になったので、{私|わたし}たちは{走|はし}らなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -350,9 +424,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "det blir spårändring",
+      "spårändring för tåget till …",
+      "meddela spårändring"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårspring",
@@ -378,6 +461,10 @@
       {
        "sv": "Tågen står still på grund av spårspring.",
        "ja": "{線路|せんろ}への{立|た}ち{入|い}りのため{列車|れっしゃ}が{止|と}まっています。"
+      },
+      {
+       "sv": "Det var spårspring nära stationen, så alla tåg fick stanna.",
+       "ja": "{駅|えき}の{近|ちか}くで{線路|せんろ}に{人|ひと}が{立|た}ち{入|い}ったので、すべての{列車|れっしゃ}が{止|と}まらなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -390,9 +477,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "på grund av spårspring",
+      "det är spårspring vid …",
+      "stopp i trafiken på grund av spårspring"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ankommande",
@@ -426,9 +522,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ankommande betyder att något är på väg och snart kommer fram. På stationen visar en tavla ankommande tåg, och en annan visar tåg som snart går.",
+      "ja": "「ankommande」は、{何|なに}かが{向|む}かっていて、もうすぐ{着|つ}くという{意味|いみ}です。{駅|えき}では、ある{掲示板|けいじばん}が{到着|とうちゃく}する{列車|れっしゃ}を、{別|べつ}の{掲示板|けいじばん}が{出発|しゅっぱつ}する{列車|れっしゃ}を{表示|ひょうじ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avgående",
@@ -456,15 +560,44 @@
        "ja": "{出発|しゅっぱつ}する{列車|れっしゃ}は{黄色|きいろ}い{掲示板|けいじばん}に{出|で}ています。"
       }
      ],
+     "labelSv": "tåg",
      "tags": [
       "resor",
       "tåg"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Avgående betyder att något snart ska åka iväg. Ordet står ofta på tavlor på stationer och flygplatser, till exempel ”Avgående tåg”.",
+      "ja": "「avgående」は、もうすぐ{出発|しゅっぱつ}するという{意味|いみ}です。{駅|えき}や{空港|くうこう}の{掲示板|けいじばん}に、「Avgående tåg（{出発|しゅっぱつ}する{列車|れっしゃ}）」のようによく{書|か}かれています。"
      }
+    },
+    {
+     "id": "s.avgående.2",
+     "ja": "{退任|たいにん}する（{予定|よてい}の）",
+     "defSv": "Som snart ska sluta på sitt jobb, till exempel som chef.",
+     "defJa": "{社長|しゃちょう}などの{仕事|しごと}を、もうすぐやめる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den avgående chefen höll ett tal.",
+       "ja": "{退任|たいにん}する{上司|じょうし}がスピーチをしました。"
+      }
+     ],
+     "labelSv": "jobb",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.säkerhetslinje",
@@ -500,7 +633,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tågtrafik",
@@ -536,7 +673,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

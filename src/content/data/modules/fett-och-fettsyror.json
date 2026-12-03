@@ -1,11 +1,11 @@
 {
  "id": "m.fett-och-fettsyror",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Fett och fettsyror",
  "titleJa": "{脂肪|しぼう}と{脂肪酸|しぼうさん}",
- "descriptionSv": "Fett och fettsyror: olja, margarin, fetthalt, kolesterol, glycerol, mättat fett, omättat fett, fettsyra, triglycerid, fet fisk, stelna, härsken, fettlöslig, emulsion, tvål och förtvålning.",
- "descriptionJa": "{脂肪|しぼう}と{脂肪酸|しぼうさん}：{油|あぶら}、マーガリン、{脂肪分|しぼうぶん}、コレステロール、グリセロール、{飽和脂肪|ほうわしぼう}、{不飽和脂肪|ふほうわしぼう}、{脂肪酸|しぼうさん}、トリグリセリド、{脂|あぶら}の{多|おお}い{魚|さかな}、{固|かた}まる、{酸化|さんか}したにおいの、{脂溶性|しようせい}の、{乳濁液|にゅうだくえき}、{石|せっ}けん、けん{化|か}。",
+ "descriptionSv": "Lär dig varför smör är fast och olja flytande, vad skillnaden mellan mättat och omättat fett betyder för hälsan och hur fett blir till majonnäs och tvål.",
+ "descriptionJa": "バターが{固体|こたい}で{油|あぶら}が{液体|えきたい}である{理由|りゆう}、{飽和脂肪|ほうわしぼう}と{不飽和脂肪|ふほうわしぼう}のちがいが{健康|けんこう}にとって{何|なに}を{意味|いみ}するのか、そして{脂肪|しぼう}からマヨネーズや{石|せっ}けんができるしくみを{学|まな}びます。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
@@ -89,8 +89,8 @@
    "Omar och hans dotter Nora står i affären och tittar på smör, margarin och olja. – Varför är smöret fast och oljan flytande? frågar Nora. Det är ju fett i båda.",
    "Omar läser kemi och förklarar. Fett består av triglycerider: en molekyl glycerol med tre fettsyror. I mättat fett har fettsyrorna bara enkelbindningar. Kedjorna är raka och ligger tätt, så fettet är fast. I omättat fett har kedjorna dubbelbindningar och böjer sig, så fettet är flytande.",
    "Det är bra att äta mer omättat fett och mindre mättat fett, säger Omar. För mycket mättat fett kan ge högt kolesterol i blodet. Fet fisk, som lax och sill, innehåller omättat fett som kroppen behöver. På förpackningen kan man läsa fetthalten.",
-   "Hemma ställer Nora olivolja i kylskåpet, och efter en stund stelnar den. Gammal olja kan bli härsken, eftersom dubbelbindningarna reagerar med syret i luften. Därför ska man ha olja mörkt och svalt.",
-   "Sedan gör de majonnäs, som är en emulsion av olja och äggula. Till sist tvättar Nora händerna med tvål. Fett är fettlösligt och går inte bort med bara vatten, men tvål hjälper. – Tvål gör man av fett, säger Omar. Det heter förtvålning."
+   "Hemma ställer Nora olivolja i kylskåpet, och efter några timmar stelnar den. Gammal olja kan bli härsken, eftersom dubbelbindningarna reagerar med syret i luften. Därför ska man ha olja mörkt och svalt.",
+   "Sedan gör de majonnäs, som är en emulsion av olja och äggula. Till sist tvättar Nora händerna med tvål. Mycket smuts är fettlösligt och går inte bort med bara vatten, men tvål hjälper. – Tvål gör man av fett, säger Omar. Det heter förtvålning."
   ],
   "questions": [
    {
@@ -158,11 +158,30 @@
    }
   ],
   "factSources": [
-   "Fett består främst av triglycerider (estrar av glycerol och tre fettsyror). Mättade fettsyror saknar dubbelbindningar; omättade har en eller flera, vilket ger böjda kedjor och lägre smältpunkt.",
-   "Livsmedelsverket rekommenderar att man byter mättat fett mot omättat och äter fisk två till tre gånger i veckan; fet fisk innehåller omega-3-fettsyror.",
-   "Omättat fett härsknar lättare eftersom dubbelbindningarna oxideras av luftens syre. Olivolja kan stelna i kylskåp.",
-   "Majonnäs är en emulsion där lecitin i äggulan stabiliserar oljedropparna. Tvål framställs genom förtvålning av fett med stark bas (lut), varvid glycerol bildas.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Fett består främst av triglycerider (estrar av glycerol och tre fettsyror). Mättade fettsyror saknar dubbelbindningar; omättade har en eller flera, vilket ger böjda kedjor och lägre smältpunkt.",
+    "source": "Nationalencyklopedin, uppslagen ”fett” och ”fettsyror”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Livsmedelsverket rekommenderar att man byter mättat fett mot omättat och äter fisk två till tre gånger i veckan; fet fisk innehåller omega-3-fettsyror.",
+    "source": "Livsmedelsverket, kostråd om fett och fisk",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Omättat fett härsknar lättare eftersom dubbelbindningarna oxideras av luftens syre. Olivolja kan stelna i kylskåp.",
+    "source": "Nationalencyklopedin, uppslaget ”härskning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Majonnäs är en emulsion där lecitin i äggulan stabiliserar oljedropparna. Tvål framställs genom förtvålning av fett med stark bas (lut), och då bildas också glycerol. Personerna i texten är påhittade.",
+    "source": "Nationalencyklopedin, uppslagen ”emulsion” och ”tvål”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +192,6 @@
    "Läser du hur mycket fett det finns i maten när du handlar?",
    "Har du gjort majonnäs eller tvål själv?"
   ]
- }
+ },
+ "standard": 2
 }

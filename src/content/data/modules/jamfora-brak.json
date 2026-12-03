@@ -1,11 +1,11 @@
 {
  "id": "m.jamfora-brak",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Jämföra bråk",
  "titleJa": "{分数|ぶんすう}の{比較|ひかく}",
- "descriptionSv": "Jämföra bråk: jämföra, jämförelse, gemensam nämnare, förlänga, förkorta, i enklaste form, likvärdig, motsvara, lika stor, tårtbit, drygt, knappt, betydligt, dubbelt så och hälften så.",
- "descriptionJa": "{分数|ぶんすう}の{比較|ひかく}：{比|くら}べる、{比較|ひかく}、{公分母|こうぶんぼ}、{倍分|ばいぶん}する、{約分|やくぶん}する、{既約分数|きやくぶんすう}で、{同等|どうとう}の、{相当|そうとう}する、{同|おな}じ{大|おお}きさの、ケーキの{一切|ひとき}れ、〜{強|きょう}、〜{弱|じゃく}、かなり、2{倍|ばい}、{半分|はんぶん}の。",
+ "descriptionSv": "Lär dig jämföra bråk med olika nämnare genom att förlänga dem till en gemensam nämnare, förkorta bråk till enklaste form och beskriva skillnader med ord som drygt, knappt och dubbelt så.",
+ "descriptionJa": "{分母|ぶんぼ}の{違|ちが}う{分数|ぶんすう}を{倍分|ばいぶん}して{公分母|こうぶんぼ}にそろえて{比|くら}べること、{分数|ぶんすう}を{約分|やくぶん}していちばん{簡単|かんたん}な{形|かたち}にすること、そして drygt（〜{強|きょう}）、knappt（〜{弱|じゃく}）、dubbelt så（2{倍|ばい}）のような{言葉|ことば}で{違|ちが}いを{表|あらわ}すことを{学|まな}びます。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -82,11 +82,11 @@
  "reading": {
   "titleSv": "Vilken tårta har mest kvar?",
   "paragraphs": [
-   "Sara och Johan har köpt två lika stora tårtor till ett kalas på jobbet. Kalaset varar i drygt en timme. Efteråt finns det tårtbitar kvar. Den första tårtan var delad i sex bitar, och två finns kvar. Den andra var delad i tio bitar, och fyra finns kvar. – Vilken tårta har mest kvar? frågar Johan.",
+   "Sara och Johan har köpt två lika stora tårtor till ett kalas på jobbet. Kalaset varar i drygt en timme, men efter knappt en halvtimme har gästerna ätit det mesta. Ändå finns det tårtbitar kvar efteråt. Den första tårtan var delad i sex bitar, och två finns kvar. Den andra var delad i tio bitar, och fyra finns kvar. – Vilken tårta har mest kvar? frågar Johan.",
    "– Vi måste jämföra 2/6 och 4/10, säger Sara. Det är svårt när nämnarna är olika, så vi behöver en gemensam nämnare. Hon förlänger båda bråken: 2/6 blir 10/30 och 4/10 blir 12/30.",
-   "– Nu är jämförelsen lätt, säger hon. 12/30 är mer än 10/30. Den andra tårtan har knappt hälften kvar, och den första har en tredjedel kvar.",
+   "– Nu är jämförelsen lätt, säger hon. 12/30 är mer än 10/30. Den andra tårtan har fyra tiondelar kvar, och den första har bara en tredjedel kvar.",
    "Johan förkortar 4/10 med två och får 2/5. – Nu är bråket i enklaste form, säger han. 4/10 och 2/5 är likvärdiga bråk. De motsvarar lika stor del av tårtan.",
-   "Men bitarna är olika stora. En bit av den första tårtan är en sjättedel, och en bit av den andra är en tiondel. Den första biten är betydligt större, nästan dubbelt så stor. – Och en tiondel är hälften så stor som en femtedel, säger Johan och tar två bitar."
+   "Men bitarna är olika stora. En bit av den första tårtan är en sjättedel, och en bit av den andra är en tiondel. Den första biten är betydligt större, men inte dubbelt så stor. – Och en tiondel är hälften så stor som en femtedel, säger Johan och tar två bitar."
   ],
   "questions": [
    {
@@ -140,7 +140,7 @@
     "focus": "detail",
     "statementSv": "Den första tårtan har mest kvar.",
     "correct": false,
-    "explanationSv": "12/30 är mer än 10/30. Den andra tårtan har knappt hälften kvar, och den första har en tredjedel kvar.",
+    "explanationSv": "12/30 är mer än 10/30. Den andra tårtan har fyra tiondelar kvar, och den första har bara en tredjedel kvar.",
     "explanationJa": "2つ{目|め}のケーキのほうが{多|おお}く{残|のこ}っています。"
    },
    {
@@ -149,12 +149,9 @@
     "focus": "inference",
     "statementSv": "En bit av den första tårtan är större än en bit av den andra.",
     "correct": true,
-    "explanationSv": "Den första biten är betydligt större, nästan dubbelt så stor.",
+    "explanationSv": "Den första biten är betydligt större, men inte dubbelt så stor.",
     "explanationJa": "6{分|ぶん}の1は10{分|ぶん}の1より{大|おお}きいです。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden; räkningarna (2/6 = 10/30, 4/10 = 12/30 = 2/5) är kontrollerade."
   ]
  },
  "conversation": {
@@ -165,5 +162,6 @@
    "Är det lättare att jämföra bråk eller procent?",
    "När räcker det att säga drygt eller knappt i stället för ett exakt tal?"
   ]
- }
+ },
+ "standard": 2
 }

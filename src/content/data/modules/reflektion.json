@@ -1,11 +1,11 @@
 {
  "id": "m.reflektion",
- "contentVersion": 8,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Reflektion",
  "titleJa": "{反射|はんしゃ}",
- "descriptionSv": "Reflektion: ljuskälla, ljusstråle, ficklampa, reflektion, reflektera, spegel, spegelbild, infallsvinkel, reflektionsvinkel, glänsa, matt, diffus, strålkastare, blända, reflex, genomskinlig, ogenomskinlig och skugga.",
- "descriptionJa": "{反射|はんしゃ}：{光源|こうげん}、{光線|こうせん}、{懐中電灯|かいちゅうでんとう}、{反射|はんしゃ}、{反射|はんしゃ}する、{鏡|かがみ}、{鏡|かがみ}に{映|うつ}った{姿|すがた}、{入射角|にゅうしゃかく}、{反射角|はんしゃかく}、{光|ひか}る、つや{消|け}しの、{拡散|かくさん}した、ヘッドライト、{目|め}をくらませる、{反射材|はんしゃざい}、{透明|とうめい}な、{不透明|ふとうめい}な、{影|かげ}。",
+ "descriptionSv": "Lär dig hur ljus reflekteras mot blanka och matta ytor, vad reflektionslagen säger om infallsvinkel och reflektionsvinkel, och varför en reflex syns i mörker medan en tjock gardin ger skugga.",
+ "descriptionJa": "{光|ひかり}がつやのある{面|めん}とつやのない{面|めん}でどう{反射|はんしゃ}するか、{反射|はんしゃ}の{法則|ほうそく}が{入射角|にゅうしゃかく}と{反射角|はんしゃかく}について{何|なに}を{言|い}っているか、そして{暗|くら}やみで{反射材|はんしゃざい}が{見|み}えるのに{厚|あつ}いカーテンが{影|かげ}を{作|つく}るのはなぜかを{学|まな}びます。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
@@ -96,7 +96,7 @@
   "paragraphs": [
    "Det är en mörk morgon i november. Sara tänder lampan i badrummet. Lampan är en ljuskälla, och ljuset går ut åt alla håll. När ljuset träffar spegeln blir det en reflektion, och Sara ser sin spegelbild.",
    "Spegeln är slät och blank, så den reflekterar ljuset på ett ordnat sätt. Läraren i fysik har sagt att infallsvinkeln alltid är lika stor som reflektionsvinkeln. Väggen i badrummet är matt. Den ger en diffus reflektion, och ljuset går åt många håll.",
-   "Sedan cyklar Sara till skolan. Hon har en ficklampa på cykeln, och en ljusstråle lyser upp vägen framför henne. På jackan har hon en reflex. Den glänser när ljuset från strålkastarna på en bil träffar den, och då ser den som kör bilen henne.",
+   "Sedan cyklar Sara till skolan. Hon har satt fast en ficklampa på styret, och en ljusstråle lyser upp vägen framför henne. På jackan har hon en reflex. Den glänser när ljuset från strålkastarna på en bil träffar den, och då ser den som kör bilen henne.",
    "En bil kommer emot henne med mycket starkt ljus. Strålkastarna bländar Sara, och hon måste titta ner på vägen en stund. Hon cyklar långsamt tills bilen har kört förbi.",
    "I skolan sitter Sara vid fönstret. Fönstret är genomskinligt, och solen lyser in på hennes bord. Hon drar för den ogenomskinliga gardinen. Bordet hamnar i skugga, och nu kan hon läsa sin bok igen."
   ],
@@ -120,7 +120,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad har läraren sagt om spegeln?",
+    "promptSv": "Vad har läraren i fysik sagt?",
     "options": [
      "Ljuset går åt många håll",
      "Reflektionsvinkeln är alltid större",
@@ -166,9 +166,18 @@
    }
   ],
   "factSources": [
-   "Reflektionslagen: infallsvinkeln är lika stor som reflektionsvinkeln; båda mäts mot normalen, som står vinkelrätt mot ytan.",
-   "En matt yta ger diffus reflektion; en blank yta som en spegel ger en ordnad reflektion (spegelbild).",
-   "Vardagsscen; personen är påhittad."
+   {
+    "text": "Reflektionslagen: infallsvinkeln är lika stor som reflektionsvinkeln. Båda mäts mot normalen, som står vinkelrätt mot ytan.",
+    "source": "Nationalencyklopedin, uppslaget ”reflexion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En matt yta ger diffus reflektion åt många håll; en blank yta som en spegel ger en ordnad reflektion och en spegelbild.",
+    "source": "Nationalencyklopedin, uppslaget ”reflexion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +188,6 @@
    "Vad brukar blända dig, och vad gör du då?",
    "Vilka saker hemma är blanka, och vilka är matta?"
   ]
- }
+ },
+ "standard": 2
 }

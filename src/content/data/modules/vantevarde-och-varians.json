@@ -1,11 +1,11 @@
 {
  "id": "m.vantevarde-och-varians",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Väntevärde och varians",
  "titleJa": "{期待値|きたいち}と{分散|ぶんさん}",
- "descriptionSv": "Väntevärde och varians: väntevärde, medelvärde, i genomsnitt, i längden, skraplott, insats, vinst, förlust, lönsam, rättvis, försäkring, premie, risk, varians, standardavvikelse, spridning och avvikelse.",
- "descriptionJa": "{期待値|きたいち}と{分散|ぶんさん}：{期待値|きたいち}、{平均値|へいきんち}、{平均|へいきん}して、{長|なが}い{目|め}で{見|み}れば、スクラッチくじ、{賭|か}け{金|きん}、{賞金|しょうきん}、{損失|そんしつ}、もうかる、{公平|こうへい}な、{保険|ほけん}、{保険料|ほけんりょう}、リスク、{分散|ぶんさん}、{標準偏差|ひょうじゅんへんさ}、ばらつき、ずれ。",
+ "descriptionSv": "Lär dig räkna ut väntevärdet för ett spel eller en försäkring, förstå varför ett negativt väntevärde betyder förlust i längden och hur varians och standardavvikelse mäter spridning.",
+ "descriptionJa": "ゲームや{保険|ほけん}の{期待値|きたいち}の{計算|けいさん}を{学|まな}び、{期待値|きたいち}がマイナスだと{長|なが}い{目|め}で{見|み}て{損|そん}をする{理由|りゆう}と、{分散|ぶんさん}と{標準偏差|ひょうじゅんへんさ}でばらつきをどう{測|はか}るかを{理解|りかい}します。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
@@ -162,7 +162,24 @@
    }
   ],
   "factSources": [
-   "Påhittad lott med påhittade vinster (inte en verklig produkt). Räkningen är kontrollerad: 0,1 · 100 + 0,001 · 10 000 = 20 kr i väntevärde mot 30 kr i insats ger −10 kr per lott. Väntevärdet för ett tärningskast är 3,5. I en normalfördelning ligger cirka 68 % av värdena inom en standardavvikelse från medelvärdet."
+   {
+    "text": "Räkningen stämmer: 0,1 · 100 + 0,001 · 10 000 = 20 kr i väntevärde mot 30 kr i insats ger −10 kr per lott; lotten och vinsterna är påhittade.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Väntevärdet för ett kast med en vanlig tärning är 3,5.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I en normalfördelning ligger cirka 68 % av värdena inom en standardavvikelse från medelvärdet.",
+    "source": "Nationalencyklopedin, uppslaget ”normalfördelning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +190,6 @@
    "Vilka försäkringar har du, och varför?",
    "Vill du hellre ha en säker liten vinst eller en liten chans till en stor vinst?"
   ]
- }
+ },
+ "standard": 2
 }

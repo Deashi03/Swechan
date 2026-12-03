@@ -1,11 +1,11 @@
 {
  "id": "m.logiska-operatorer",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Logiska operatorer",
  "titleJa": "{論理演算子|ろんりえんざんし}",
- "descriptionSv": "Logiska operatorer: påstående, sanningsvärde, logisk, konjunktion, strömbrytare, sanningstabell, disjunktion, antingen eller, både och, negation, villkor, implikation, tillräckligt villkor, nödvändigt villkor, omvändning och ekvivalens.",
- "descriptionJa": "{論理演算子|ろんりえんざんし}：{主張|しゅちょう}、{真理値|しんりち}、{論理的|ろんりてき}な、{連言|れんげん}、スイッチ、{真理値表|しんりちひょう}、{選言|せんげん}、どちらか{一方|いっぽう}だけ、{両方|りょうほう}、{否定|ひてい}、{条件|じょうけん}、{含意|がんい}、{十分条件|じゅうぶんじょうけん}、{必要条件|ひつようじょうけん}、（{命題|めいだい}の）{逆|ぎゃく}、{同値|どうち}。",
+ "descriptionSv": "Lär dig hur och, eller, inte och om … så fungerar i logik, hur man gör en sanningstabell och vad skillnaden är mellan ett tillräckligt och ett nödvändigt villkor.",
+ "descriptionJa": "{論理|ろんり}での「かつ」「または」「でない」「ならば」のはたらき、{真理値表|しんりちひょう}の{作|つく}り{方|かた}、そして{十分条件|じゅうぶんじょうけん}と{必要条件|ひつようじょうけん}の{違|ちが}いを{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -90,7 +90,7 @@
    "Den första regeln är en konjunktion: lampan tänds om det är mörkt och någon går i hallen. Båda delarna måste vara sanna. Aiko gör en liten sanningstabell med alla fyra fallen, och lampan lyser bara i ett av dem. Det fungerar som två strömbrytare efter varandra: båda måste vara på.",
    "Den andra regeln är en disjunktion: musiken startar om Aiko kommer hem eller om klockan är sju. Det räcker att en av delarna är sann, men det går också bra om båda är det. I vardagen betyder eller ofta antingen eller, alltså bara det ena av två. I logik betyder eller däremot också både och.",
    "Med en negation vänder man på sanningsvärdet. ”Lampan lyser inte” är sant precis när ”lampan lyser” är falskt. En implikation har formen ”om A, så B”: om det regnar, så blir gatan blöt. Regn är alltså ett tillräckligt villkor för en blöt gata, och en blöt gata är ett nödvändigt villkor för regn.",
-   "Men omvändningen gäller inte: gatan kan vara blöt för att någon har spolat den. Om både en implikation och dess omvändning är sanna har man en ekvivalens. Då gäller A om och endast om B gäller. – Nu förstår jag varför min första regel inte fungerade på dagen, skrattar Aiko."
+   "Men omvändningen gäller inte: gatan kan vara blöt för att någon har spolat den. Om både en implikation och dess omvändning är sanna har man en ekvivalens. Då gäller A om och endast om B gäller. – Nu förstår jag varför lampan aldrig tänds på dagen, skrattar Aiko."
   ],
   "questions": [
    {
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "En konjunktion (A och B) är sann bara om båda delarna är sanna, och en disjunktion (A eller B) är sann om minst en del är sann. En implikation (om A, så B) är falsk bara när A är sant och B är falskt.",
+    "source": "Nationalencyklopedin, uppslaget ”satslogik”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Har du någon gång trott att omvändningen av något var sann, fast den inte var det?",
    "Hur säger man ”och”, ”eller” och ”inte” på japanska i logik?"
   ]
- }
+ },
+ "standard": 2
 }

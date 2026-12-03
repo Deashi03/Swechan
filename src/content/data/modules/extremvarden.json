@@ -1,11 +1,11 @@
 {
  "id": "m.extremvarden",
- "contentVersion": 5,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Extremvärden",
  "titleJa": "{極値|きょくち}",
- "descriptionSv": "Extremvärden: extremvärde, högsta värde, lägsta värde, maximipunkt, minimipunkt, vågrät, derivata, ekvation, lösa, nollställe, undersöka, teckentabell, andraderivata, terrasspunkt, intervall och ändpunkt.",
- "descriptionJa": "{極値|きょくち}：{極値|きょくち}、{最大値|さいだいち}、{最小値|さいしょうち}、{極大点|きょくだいてん}、{極小点|きょくしょうてん}、{水平|すいへい}な、{微分係数|びぶんけいすう}、{方程式|ほうていしき}、{解|と}く、{零点|れいてん}、{調|しら}べる、{増減表|ぞうげんひょう}、{第二次導関数|だいにじどうかんすう}、{接線|せっせん}が{水平|すいへい}な{変曲点|へんきょくてん}、{区間|くかん}、{端点|たんてん}。",
+ "descriptionSv": "Lär dig hitta en funktions högsta och lägsta värden med derivatan, skilja på maximipunkt, minimipunkt och terrasspunkt med en teckentabell och komma ihåg intervallets ändpunkter.",
+ "descriptionJa": "{微分|びぶん}を{使|つか}って{関数|かんすう}の{最大値|さいだいち}と{最小値|さいしょうち}を{求|もと}め、{増減表|ぞうげんひょう}で{極大点|きょくだいてん}・{極小点|きょくしょうてん}・{接線|せっせん}が{水平|すいへい}な{変曲点|へんきょくてん}を{見分|みわ}けること、そして{区間|くかん}の{端点|たんてん}も{調|しら}べることを{学|まな}びます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -88,7 +88,7 @@
   "paragraphs": [
    "Ida läser om klimat och har en funktion som beskriver temperaturen under ett dygn i juli. Kurvan går ner under natten och når ett lägsta värde tidigt på morgonen. Sedan stiger den till ett högsta värde på eftermiddagen. Ida vill räkna ut exakt när det händer.",
    "I en maximipunkt eller en minimipunkt är tangenten vågrät, och derivatan är noll. Ida deriverar funktionen och löser ekvationen f′(t) = 0. Derivatans nollställen blir t = 5 och t = 15, alltså klockan fem på morgonen och klockan tre på eftermiddagen.",
-   "För att undersöka vilken punkt som är vilken gör hon en teckentabell. Före klockan fem är derivatan negativ, och efter är den positiv: där finns en minimipunkt. Klockan tre går derivatan från plus till minus, så där finns en maximipunkt. Hon kan också använda andraderivatan. Om den är negativ, är punkten en maximipunkt.",
+   "För att undersöka vilken punkt som är vilken gör hon en teckentabell. Före klockan fem är derivatan negativ, och efter är den positiv: där finns en minimipunkt. Klockan tre går derivatan från plus till minus, så där finns en maximipunkt. Hon kan också använda andraderivatan. Om den är negativ i en punkt där derivatan är noll, är punkten en maximipunkt.",
    "Ibland är derivatan noll, men funktionen fortsätter åt samma håll efteråt. Då är punkten en terrasspunkt. Kurvan blir vågrät en kort stund och fortsätter sedan uppåt eller nedåt.",
    "Funktionens extremvärden kan också finnas i ändpunkterna av ett intervall. Om man bara tittar på intervallet mellan klockan 18 och 24, är temperaturen högst klockan 18, fast derivatan inte är noll där. – Man måste alltid titta på ändpunkterna också, säger Ida."
   ],
@@ -142,10 +142,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Om andraderivatan är negativ, är punkten en maximipunkt.",
+    "statementSv": "Om andraderivatan är negativ där derivatan är noll, är punkten en maximipunkt.",
     "correct": true,
-    "explanationSv": "Om den är negativ, är punkten en maximipunkt.",
-    "explanationJa": "{第二次導関数|だいにじどうかんすう}が{負|ふ}なら{極大点|きょくだいてん}です。"
+    "explanationSv": "Om den är negativ i en punkt där derivatan är noll, är punkten en maximipunkt.",
+    "explanationJa": "{微分係数|びぶんけいすう}が 0 の{点|てん}で{第二次導関数|だいにじどうかんすう}が{負|ふ}なら、{極大点|きょくだいてん}です。"
    },
    {
     "kind": "truefalse",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Idas temperaturfunktion är ett påhittat exempel. Att dygnets lägsta temperatur ofta inträffar kring soluppgången och den högsta på eftermiddagen stämmer i stora drag, men varierar med väder och plats.",
-   "Maximipunkt, minimipunkt och terrasspunkt är termer från svenska gymnasieläroböcker (kurs 3c); maxpunkt och minpunkt är vanliga vardagliga former. Japanska motsvarigheter: 極大点, 極小点, 増減表, 第二次導関数."
+   {
+    "text": "Dygnets lägsta temperatur inträffar oftast kring soluppgången och den högsta på eftermiddagen, men det varierar med väder och plats.",
+    "source": "SMHI, kunskapsbanken om temperatur",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I en maximi- eller minimipunkt är derivatan noll och byter tecken; i en terrasspunkt är derivatan noll utan att byta tecken. Största och minsta värde i ett slutet intervall kan också finnas i ändpunkterna.",
+    "source": "Nationalencyklopedin, uppslagen ”extremvärde” och ”derivata”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Vad är skillnaden mellan en maximipunkt och en terrasspunkt?",
    "Använde ni teckentabeller i skolan i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

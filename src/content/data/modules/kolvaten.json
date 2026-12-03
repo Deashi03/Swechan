@@ -1,11 +1,11 @@
 {
  "id": "m.kolvaten",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-03",
  "titleSv": "Kolväten",
  "titleJa": "{炭化水素|たんかすいそ}",
- "descriptionSv": "Kolväten: kol, väte, kolväte, metan, gasol, butan, naturgas, olja, oljeraffinaderi, bensin, fotogen, asfalt, kolkedja, enkelbindning, dubbelbindning, fossilt bränsle och brandfarlig.",
- "descriptionJa": "{炭化水素|たんかすいそ}：{炭素|たんそ}、{水素|すいそ}、{炭化水素|たんかすいそ}、メタン、プロパンガス、ブタン、{天然|てんねん}ガス、{石油|せきゆ}、{石油精製所|せきゆせいせいじょ}、ガソリン、{灯油|とうゆ}、アスファルト、{炭素鎖|たんそさ}、{単結合|たんけつごう}、{二重結合|にじゅうけつごう}、{化石燃料|かせきねんりょう}、{燃|も}えやすい。",
+ "descriptionSv": "Lär dig vad kolväten är, hur olja delas upp i gasol, bensin och asfalt efter kolkedjornas längd och varför fossila bränslen påverkar klimatet.",
+ "descriptionJa": "{炭化水素|たんかすいそ}とは{何|なに}か、{石油|せきゆ}が{炭素鎖|たんそさ}の{長|なが}さによってプロパンガス、ガソリン、アスファルトなどに{分|わ}けられるしくみ、そして{化石燃料|かせきねんりょう}が{気候|きこう}に{影響|えいきょう}する{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
@@ -162,10 +162,24 @@
    }
   ],
   "factSources": [
-   "Kolväten består bara av kol och väte; metan är huvudbeståndsdelen i naturgas, och gasol är i huvudsak propan och butan. Butan är gas vid rumstemperatur men flytande under tryck i tändare.",
-   "I ett oljeraffinaderi delas råolja upp genom destillation efter kokpunkt: gasol och bensin (korta kolkedjor), fotogen och diesel (längre), och tunga rester som bitumen till asfalt. Sverige har stora raffinaderier i Göteborg och Lysekil.",
-   "Förbränning av fossila bränslen bildar koldioxid, som är en växthusgas.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Kolväten består bara av kol och väte. Metan är huvudbeståndsdelen i naturgas, och gasol är i huvudsak propan och butan. Butan är gas vid rumstemperatur men flytande under tryck i tändare.",
+    "source": "Nationalencyklopedin, uppslagen ”kolväten”, ”naturgas” och ”gasol”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I ett oljeraffinaderi delas råolja upp genom destillation efter kokpunkt: gasol och bensin har korta kolkedjor, fotogen och diesel längre, och den tunga resten ger bitumen till asfalt. Sverige har stora oljeraffinaderier i Göteborg och Lysekil.",
+    "source": "Nationalencyklopedin, uppslagen ”raffinaderi” och ”bitumen”; Energimyndigheten, om oljeraffinaderier i Sverige",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Förbränning av fossila bränslen bildar koldioxid, som är en växthusgas. Personerna i texten är påhittade.",
+    "source": "Naturvårdsverket, om växthusgaser och fossila bränslen",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +190,6 @@
    "Hur skulle vardagen se ut utan olja?",
    "Vad tycker du att vi ska använda i stället för fossila bränslen?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.elektriska-kretsar",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Elektriska kretsar",
  "titleJa": "{電気回路|でんきかいろ}",
- "descriptionSv": "Elektriska kretsar: apparat, komponent, strömkrets, strömbrytare, lysdiod, seriekoppling, parallellkoppling, kopplingsschema, löda, kortslutning, säkring, elcentral, grenuttag, överbelastning, brandrisk och elektriker.",
- "descriptionJa": "{電気回路|でんきかいろ}：{電気|でんき}{機器|きき}、{電子|でんし}{部品|ぶひん}、{電気回路|でんきかいろ}、スイッチ、{発光|はっこう}ダイオード、{直列接続|ちょくれつせつぞく}、{並列接続|へいれつせつぞく}、{回路図|かいろず}、はんだ{付|づ}けする、ショート、ヒューズ、{分電盤|ぶんでんばん}、{電源|でんげん}タップ、{過負荷|かふか}、{火災|かさい}の{危険|きけん}、{電気工事士|でんきこうじし}。",
+ "descriptionSv": "Lär dig bygga en enkel strömkrets, skillnaden mellan seriekoppling och parallellkoppling, och hur säkringar skyddar mot kortslutning och överbelastning i hemmet.",
+ "descriptionJa": "{簡単|かんたん}な{電気回路|でんきかいろ}の{作|つく}り{方|かた}、{直列接続|ちょくれつせつぞく}と{並列接続|へいれつせつぞく}の{違|ちが}い、そして{家庭|かてい}でヒューズやブレーカーがどのようにショートや{過負荷|かふか}から{守|まも}ってくれるのかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "I en seriekoppling går samma ström genom alla delar; i en parallellkoppling får alla delar samma spänning.",
-   "I Sverige får elinstallationer i fasta ledningar bara göras av ett registrerat elinstallationsföretag; enklare arbete som att byta säkring eller sladd får man göra själv (Elsäkerhetsverket, regler kan ändras)."
+   {
+    "text": "I en seriekoppling går samma ström genom alla delar; i en parallellkoppling får alla delar samma spänning.",
+    "source": "Nationalencyklopedin, uppslagen ”seriekoppling” och ”parallellkoppling”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige får elinstallationer i fasta ledningar bara göras av ett registrerat elinstallationsföretag. Enklare arbete, som att byta säkring eller sladd, får man göra själv.",
+    "source": "Elsäkerhetsverket; elsäkerhetslagen (2016:732)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Hur många apparater har du i samma grenuttag?",
    "Vad får man göra själv med el hemma, och vad ska en elektriker göra?"
   ]
- }
+ },
+ "standard": 2
 }

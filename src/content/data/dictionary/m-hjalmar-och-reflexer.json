@@ -76,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sitta-bra",
@@ -105,6 +109,7 @@
        "ja": "ヘルメットは{頭|あたま}にぴったり{合|あ}っていなければなりません。"
       }
      ],
+     "labelSv": "om kläder",
      "frame": {
       "subject": "Jackan"
      },
@@ -115,9 +120,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.sitta-bra.2",
+     "ja": "{座|すわ}り{心地|ごこち}がいい",
+     "defSv": "Ha en skön plats att sitta på.",
+     "defJa": "{座|すわ}っている{場所|ばしょ}が{快適|かいてき}である。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sitter du bra där?",
+       "ja": "そこは{座|すわ}り{心地|ごこち}がいいですか。"
+      }
+     ],
+     "labelSv": "skönt att sitta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hjälmtvång",
@@ -143,6 +172,10 @@
       {
        "sv": "I Sverige är det hjälmtvång för barn under 15 år.",
        "ja": "スウェーデンでは15{歳|さい}{未満|みまん}の{子|こ}どもにヘルメット{着用|ちゃくよう}{義務|ぎむ}があります。"
+      },
+      {
+       "sv": "Mei behöver inte följa hjälmtvånget, för hon är 16 år.",
+       "ja": "メイは16{歳|さい}なので、ヘルメットの{着用|ちゃくよう}{義務|ぎむ}はありません。"
       }
      ],
      "explanation": {
@@ -156,9 +189,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hjälmtvång för barn",
+      "det är hjälmtvång"
+     ],
+     "usageNote": {
+      "sv": "Hjälmtvång är regeln. Cykelhjälm är själva hjälmen som man har på huvudet.",
+      "ja": "「hjälmtvång」は{規則|きそく}のことです。「cykelhjälm」は{頭|あたま}にかぶるヘルメットそのものです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.airbaghjälm",
@@ -184,6 +229,10 @@
       {
        "sv": "Hon har en airbaghjälm i stället för en vanlig hjälm.",
        "ja": "{彼女|かのじょ}はふつうのヘルメットの{代|か}わりにエアバッグ{式|しき}ヘルメットを{使|つか}っています。"
+      },
+      {
+       "sv": "Airbaghjälmen fylldes med luft när hon ramlade.",
+       "ja": "{彼女|かのじょ}が{転|ころ}んだとき、エアバッグ{式|しき}ヘルメットに{空気|くうき}が{入|はい}りました。"
       }
      ],
      "explanation": {
@@ -197,9 +246,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "cykla med airbaghjälm",
+      "en airbaghjälm runt halsen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.huvudskada",
@@ -236,7 +293,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.synas",
@@ -265,6 +326,7 @@
        "ja": "{暗|くら}い{中|なか}で{目|め}につくことは{大切|たいせつ}です。"
       }
      ],
+     "labelSv": "se",
      "frame": {
       "subject": "Hon"
      },
@@ -275,9 +337,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.synas.2",
+     "ja": "（{別|わか}れるときに）また{会|あ}う",
+     "defSv": "Träffas. Vi syns betyder att man ses snart igen.",
+     "defJa": "{会|あ}う。{別|わか}れるときに「また{会|あ}おう」という{意味|いみ}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hej då, vi syns i morgon!",
+       "ja": "じゃあね、また{明日|あした}！"
+      }
+     ],
+     "labelSv": "träffas",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2,
+     "register": "informal",
+     "usageNote": {
+      "sv": "Används mest som hälsning när man skiljs: Vi syns!",
+      "ja": "{別|わか}れるときのあいさつとして「Vi syns!」（またね）の{形|かたち}でよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reflexband",
@@ -314,7 +405,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reflexbricka",
@@ -340,6 +435,10 @@
       {
        "sv": "Barnen har reflexbrickor på jackorna.",
        "ja": "{子|こ}どもたちはジャケットに{反射板|はんしゃばん}をつけています。"
+      },
+      {
+       "sv": "Hon har en reflexbricka som ser ut som en katt.",
+       "ja": "{彼女|かのじょ}は{猫|ねこ}の{形|かたち}の{反射板|はんしゃばん}を{持|も}っています。"
       }
      ],
      "explanation": {
@@ -353,9 +452,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hänga en reflexbricka på jackan",
+      "ha reflexbricka"
+     ],
+     "usageNote": {
+      "sv": "En reflexbricka hänger och rör sig. Ett reflexband sätter man runt armen eller benet. Båda syns i ljuset från bilar.",
+      "ja": "「reflexbricka」はぶら{下|さ}がって{揺|ゆ}れます。「reflexband」は{腕|うで}や{脚|あし}に{巻|ま}きます。どちらも{車|くるま}のライトが{当|あ}たると{見|み}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.självlysande",
@@ -390,9 +501,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Självlysande färger, som gult eller orange, syns mycket bra, även när det börjar bli mörkt. Därför har många som arbetar vid vägen självlysande västar.",
+      "ja": "{黄色|きいろ}やオレンジなどの{蛍光|けいこう}{色|しょく}は、{暗|くら}くなり{始|はじ}めてもとてもよく{見|み}えます。そのため、{道路|どうろ}で{働|はたら}く{人|ひと}の{多|おお}くは{蛍光|けいこう}{色|しょく}のベストを{着|き}ています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mörka-kläder",
@@ -424,7 +543,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ficklampa",
@@ -461,7 +584,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pannlampa",
@@ -498,7 +625,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blinkande",
@@ -533,9 +664,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett blinkande ljus går på och av hela tiden. Det syns ofta bättre än ett ljus som lyser hela tiden.",
+      "ja": "{点滅|てんめつ}する{光|ひかり}は、ついたり{消|き}えたりをくり{返|かえ}します。ずっとついている{光|ひかり}より{目立|めだ}つことが{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.baklykta",
@@ -572,7 +711,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

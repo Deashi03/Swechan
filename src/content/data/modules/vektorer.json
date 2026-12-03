@@ -1,11 +1,11 @@
 {
  "id": "m.vektorer",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Vektorer",
  "titleJa": "ベクトル",
- "descriptionSv": "Vektorer: vektor, skalär, pil, riktning, belopp, hastighet, komponent, startpunkt, spets, nollvektor, enhetsvektor, motsatt, parallell, koordinat, förskjutning, vindriktning och addera.",
- "descriptionJa": "ベクトル：ベクトル、スカラー、{矢印|やじるし}、{方向|ほうこう}、{大|おお}きさ、{速度|そくど}、{成分|せいぶん}、{始点|してん}、{先端|せんたん}、ゼロベクトル、{単位|たんい}ベクトル、{反対|はんたい}の、{平行|へいこう}な、{座標|ざひょう}、{平行移動|へいこういどう}、{風向|かざむ}き、{足|た}す。",
+ "descriptionSv": "Lär dig vad en vektor är, hur man beskriver den med riktning, belopp och komponenter, och hur man adderar vektorer, till exempel när vind påverkar hur något rör sig.",
+ "descriptionJa": "ベクトルとは{何|なに}か、{向|む}き・{大|おお}きさ・{成分|せいぶん}でどう{表|あらわ}すか、そして{風|かぜ}がものの{動|うご}きに{影響|えいきょう}するときのように、ベクトルをどう{足|た}すかを{学|まな}びます。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -162,7 +162,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen. Räkneexemplen är kontrollerade: |(3, 4)| = 5 och (3, 4) + (−1, 0) = (2, 4)."
+   {
+    "text": "Vektorn (3, 4) har längden 5 (3² + 4² = 5²), och (3, 4) + (−1, 0) = (2, 4).",
+    "source": "Kontrollräkning (ren matematik, Pythagoras sats)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En vektor har både storlek och riktning, medan en skalär bara har storlek.",
+    "source": "Nationalencyklopedin, uppslagen ”vektor” och ”skalär”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +184,6 @@
    "Hur ser man vindriktningen på en väderkarta?",
    "Hur skulle du förklara vad en vektor är för ett barn?"
   ]
- }
+ },
+ "standard": 2
 }

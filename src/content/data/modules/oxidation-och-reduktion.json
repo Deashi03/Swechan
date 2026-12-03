@@ -1,11 +1,11 @@
 {
  "id": "m.oxidation-och-reduktion",
- "contentVersion": 9,
- "updatedAt": "2026-11-28",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-03",
  "titleSv": "Oxidation och reduktion",
  "titleJa": "{酸化|さんか}と{還元|かんげん}",
- "descriptionSv": "Oxidation och reduktion: rostig, rosta, fukt, oxidation, rost, järn, koppar, ärg, elektron, reduktion, batteri, svartna, rostfri, härsken, lufttät, antioxidant och blekmedel.",
- "descriptionJa": "{酸化|さんか}と{還元|かんげん}：さびた、さびる、{湿気|しっけ}、{酸化|さんか}、さび、{鉄|てつ}、{銅|どう}、{緑青|ろくしょう}、{電子|でんし}、{還元|かんげん}、{電池|でんち}、{黒|くろ}ずむ、ステンレスの、（{油|あぶら}が）{酸化|さんか}した、{密閉|みっぺい}された、{酸化防止剤|さんかぼうしざい}、{漂白剤|ひょうはくざい}。",
+ "descriptionSv": "Lär dig vad oxidation och reduktion är, varför järn rostar och silver svartnar, och hur man skyddar metall och mat mot oxidation i vardagen.",
+ "descriptionJa": "{酸化|さんか}と{還元|かんげん}とは{何|なに}か、{鉄|てつ}がさびたり{銀|ぎん}が{黒|くろ}ずんだりするのはなぜか、そして{日常|にちじょう}で{金属|きんぞく}や{食|た}べ{物|もの}を{酸化|さんか}から{守|まも}る{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A04-T03",
  "tags": [
   "kemi",
@@ -90,7 +90,7 @@
  "reading": {
   "titleSv": "Rost på cykeln",
   "paragraphs": [
-   "Aiko har bott i Sverige i två år. En morgon i november ser hon att kedjan på cykeln har blivit rostig. – Järn rostar när det får fukt och syre, säger grannen Per. Det är en oxidation: järnet reagerar med syret och bildar rost.",
+   "En morgon i november ser Aiko att kedjan på hennes cykel har blivit rostig. – Järn rostar när det får fukt och syre, säger grannen Per. Det är en oxidation: järnet reagerar med syret och bildar rost.",
    "Per visar sitt gamla koppartak. Det har blivit grönt av ärg. – Koppar reagerar också med luften, men mycket långsammare än järn, säger han. Ärgen skyddar faktiskt metallen under.",
    "Vid en oxidation lämnar ett ämne ifrån sig elektroner, och vid en reduktion tar ett annat ämne emot dem. Det sker alltid samtidigt. I ett batteri går elektronerna från det ena ämnet till det andra genom en sladd, och då får vi el. När man gör järn av järnmalm sker också en reduktion: syret tas bort från malmen.",
    "Hemma har Aiko silverskedar från sin mormor i Japan. De har svartnat. – Silver reagerar med ett annat ämne i luften, inte med syre, säger Per. Men det är också en oxidation. Kniven och gaffeln i rostfritt stål ser däremot ut som nya.",
@@ -146,7 +146,7 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Kniven i rostfritt stål har inte förändrats.",
+    "statementSv": "Kniven i rostfritt stål ser ut som ny.",
     "correct": true,
     "explanationSv": "Kniven och gaffeln i rostfritt stål ser däremot ut som nya.",
     "explanationJa": "ステンレスのナイフは{新品|しんぴん}のようです。"
@@ -162,12 +162,36 @@
    }
   ],
   "factSources": [
-   "Järn rostar (oxideras till järnoxider) i närvaro av vatten och syre. Koppar oxiderar långsamt och får ett grönt skikt, ärg, som skyddar metallen under.",
-   "Oxidation innebär att ett ämne avger elektroner och reduktion att ett ämne tar upp elektroner; de sker alltid samtidigt (redoxreaktion). I ett batteri sker en redoxreaktion där elektronerna går genom den yttre kretsen.",
-   "I en masugn reduceras järnmalm (järnoxid) till järn, främst med kolmonoxid från koks.",
-   "Silver svartnar främst genom att reagera med svavelföreningar i luften och bilda silversulfid, vilket också är en oxidation av silvret.",
-   "Askorbinsyra (C-vitamin, E 300) används som antioxidant i livsmedel; citronsaft bromsar att skuret äpple blir brunt. Klorbaserade blekmedel verkar oxiderande.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Järn rostar, det vill säga oxideras till järnoxider, när både vatten och syre finns. Koppar oxiderar långsamt och får ett grönt skikt, ärg, som skyddar metallen under.",
+    "source": "Nationalencyklopedin, uppslaget ”rost” och ”ärg”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid oxidation avger ett ämne elektroner och vid reduktion tar ett ämne upp elektroner. De sker alltid samtidigt (redoxreaktion). I ett batteri går elektronerna genom den yttre kretsen.",
+    "source": "Nationalencyklopedin, uppslaget ”redoxreaktion”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I en masugn reduceras järnmalm (järnoxid) till järn, främst med kolmonoxid från koks.",
+    "source": "Nationalencyklopedin, uppslaget ”masugn”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Silver svartnar främst genom att reagera med svavelföreningar i luften och bilda silversulfid, vilket också är en oxidation av silvret.",
+    "source": "Nationalencyklopedin, uppslaget ”silver”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Askorbinsyra (C-vitamin, E 300) används som antioxidant i livsmedel, och citronsaft bromsar att skuret äpple blir brunt. Klorbaserade blekmedel verkar oxiderande.",
+    "source": "Livsmedelsverket, E-nummernyckeln; Nationalencyklopedin, uppslaget ”blekmedel”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +202,6 @@
    "Hur förvarar du olja, nötter och kaffe hemma?",
    "Vilken mat tror du innehåller mycket antioxidanter?"
   ]
- }
+ },
+ "standard": 2
 }

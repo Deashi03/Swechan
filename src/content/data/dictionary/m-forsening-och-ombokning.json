@@ -30,7 +30,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fordonsfel",
@@ -56,6 +60,10 @@
       {
        "sv": "Tåget är inställt på grund av fordonsfel.",
        "ja": "{車両|しゃりょう}{故障|こしょう}のため{列車|れっしゃ}は{運休|うんきゅう}です。"
+      },
+      {
+       "sv": "Bussen fick fordonsfel, och vi fick vänta på en ny.",
+       "ja": "バスが{故障|こしょう}して、{私|わたし}たちは{新|あたら}しいバスを{待|ま}たなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -69,9 +77,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "på grund av fordonsfel",
+      "tåget har fått fordonsfel"
+     ],
+     "usageNote": {
+      "sv": "Tekniskt fel är bredare: det kan vara fel på tåget, på spåret, på signalerna eller i en dator. Fordonsfel betyder bara att det är fel på själva tåget eller bussen.",
+      "ja": "「tekniskt fel」はもっと{広|ひろ}い{意味|いみ}で、{列車|れっしゃ}・{線路|せんろ}・{信号|しんごう}・コンピューターなどの{故障|こしょう}を{指|さ}します。「fordonsfel」は、{列車|れっしゃ}やバスそのものの{故障|こしょう}だけを{指|さ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lokförare",
@@ -108,7 +128,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sitta-fast",
@@ -137,6 +161,7 @@
        "ja": "{私|わたし}たちは2{時間|じかん}{列車|れっしゃ}に{閉|と}じ{込|こ}められました。"
       }
      ],
+     "labelSv": "inte komma vidare",
      "frame": {
       "subject": "Hon"
      },
@@ -147,9 +172,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.sitta-fast.2",
+     "ja": "（{物|もの}が）{動|うご}かない、{外|はず}れない",
+     "defSv": "Om en sak: vara så hårt fast att man inte kan flytta den eller ta bort den.",
+     "defJa": "{物|もの}がしっかりくっついていて、{動|うご}かしたり{外|はず}したりできない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Locket sitter fast, jag kan inte öppna burken.",
+       "ja": "ふたが{固|かた}くて、びんが{開|あ}けられません。"
+      }
+     ],
+     "labelSv": "sak",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kraftigt-försenad",
@@ -170,6 +219,10 @@
       {
        "sv": "Avgången från Malmö är kraftigt försenad.",
        "ja": "マルメからの{便|びん}は{大幅|おおはば}に{遅|おく}れています。"
+      },
+      {
+       "sv": "Flyget var kraftigt försenat på grund av snön.",
+       "ja": "{雪|ゆき}のため、{飛行機|ひこうき}は{大幅|おおはば}に{遅|おく}れました。"
       }
      ],
      "explanation": {
@@ -183,9 +236,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett kraftigt försenat tåg",
+      "vara kraftigt försenad"
+     ],
+     "usageNote": {
+      "sv": "Kraftigt försenad säger hur sent tåget är. Beräknad ankomst är den nya tiden då man tror att tåget kommer fram. I väntan på säger vad tåget väntar på medan det står still.",
+      "ja": "「kraftigt försenad」は、{列車|れっしゃ}がどれだけ{遅|おく}れているかを{表|あらわ}します。「beräknad ankomst」は、{列車|れっしゃ}が{着|つ}くと{思|おも}われる{新|あたら}しい{時刻|じこく}です。「i väntan på」は、{列車|れっしゃ}が{止|と}まっている{間|あいだ}に{何|なに}を{待|ま}っているかを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.beräknad-ankomst",
@@ -217,7 +282,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ny-avgångstid",
@@ -249,7 +318,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-väntan-på",
@@ -270,6 +343,10 @@
       {
        "sv": "Tåget står still i väntan på ny lokförare.",
        "ja": "{列車|れっしゃ}は{新|あたら}しい{運転士|うんてんし}を{待|ま}って{止|と}まっています。"
+      },
+      {
+       "sv": "I väntan på bussen köpte jag en kaffe.",
+       "ja": "バスを{待|ま}つ{間|あいだ}に、コーヒーを{買|か}いました。"
       }
      ],
      "explanation": {
@@ -283,9 +360,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "i väntan på besked",
+      "i väntan på hjälp",
+      "i väntan på bussen"
+     ],
+     "usageNote": {
+      "sv": "I väntan på säger vad man väntar på under tiden: vi står still i väntan på hjälp. Invänta är ett verb med nästan samma betydelse: vi inväntar hjälp. Sitta fast betyder att man inte kan komma vidare alls, och kraftigt försenad säger bara att tåget är mycket sent.",
+      "ja": "「i väntan på」は、その{間|あいだ}に{何|なに}を{待|ま}っているかを{表|あらわ}します：vi står still i väntan på hjälp（{助|たす}けを{待|ま}って{止|と}まっている）。「invänta」はほぼ{同|おな}じ{意味|いみ}の{動詞|どうし}です：vi inväntar hjälp。「sitta fast」はまったく{先|さき}へ{進|すす}めないこと、「kraftigt försenad」は{列車|れっしゃ}がとても{遅|おく}れていることだけを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prognos",
@@ -311,6 +401,10 @@
       {
        "sv": "Prognosen är att tåget kommer om en timme.",
        "ja": "{見通|みとお}しでは、{列車|れっしゃ}は1{時間|じかん}{後|ご}に{来|き}ます。"
+      },
+      {
+       "sv": "Enligt prognosen blir det regn i morgon.",
+       "ja": "{予報|よほう}によると、{明日|あした}は{雨|あめ}になります。"
       }
      ],
      "explanation": {
@@ -324,9 +418,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en ny prognos",
+      "enligt prognosen",
+      "göra en prognos"
+     ],
+     "usageNote": {
+      "sv": "Beräknad ankomst är en tid på tavlan. En prognos kan gälla vad som helst i framtiden, till exempel vädret eller när ett tåg går.",
+      "ja": "「beräknad ankomst」は{掲示板|けいじばん}に{出|で}る{時刻|じこく}です。「prognos」は、{天気|てんき}や{列車|れっしゃ}の{発車|はっしゃ}など、{将来|しょうらい}のどんなことについても{使|つか}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ändrad",
@@ -360,9 +467,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ändrad används om något som inte längre är som det först var, till exempel en tid, en plats eller en plan. På tavlan kan det stå ”ändrad avgångstid” eller ”ändrat spår”.",
+      "ja": "「ändrad」は、{時間|じかん}・{場所|ばしょ}・{予定|よてい}などが{最初|さいしょ}とは{違|ちが}うものになったときに{使|つか}います。{掲示板|けいじばん}には「ändrad avgångstid（{発車|はっしゃ}{時刻|じこく}{変更|へんこう}）」や「ändrat spår（{番線|ばんせん}{変更|へんこう}）」と{出|で}ることがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omboka",
@@ -404,7 +519,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ombokningsbar",
@@ -429,6 +548,10 @@
       {
        "sv": "Biljetten är ombokningsbar fram till avgång.",
        "ja": "この{切符|きっぷ}は{発車|はっしゃ}まで{変更|へんこう}できます。"
+      },
+      {
+       "sv": "Billiga biljetter är ofta inte ombokningsbara.",
+       "ja": "{安|やす}い{切符|きっぷ}は、たいてい{変更|へんこう}できません。"
       }
      ],
      "explanation": {
@@ -442,9 +565,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en ombokningsbar biljett",
+      "fullt ombokningsbar"
+     ],
+     "usageNote": {
+      "sv": "Omboka är det man gör: man ändrar sin bokning. Ombokningsbar säger att biljetten tillåter det. Valfri avgång är något annat: då behöver man inte omboka alls, utan kan ta vilket tåg som helst.",
+      "ja": "「omboka」は{予約|よやく}を{変更|へんこう}するという{行動|こうどう}です。「ombokningsbar」は、{切符|きっぷ}がそれを{認|みと}めているという{意味|いみ}です。「valfri avgång」は{別|べつ}のことで、{予約|よやく}を{変更|へんこう}しなくても、どの{列車|れっしゃ}にでも{乗|の}れます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valfri-avgång",
@@ -465,6 +600,10 @@
       {
        "sv": "På grund av förseningen gäller biljetten valfri avgång i dag.",
        "ja": "{遅延|ちえん}のため、{今日|きょう}はどの{便|びん}にもその{切符|きっぷ}で{乗|の}れます。"
+      },
+      {
+       "sv": "Med valfri avgång kunde vi ta tåget en timme senare.",
+       "ja": "{任意|にんい}の{便|びん}に{乗|の}れたので、{私|わたし}たちは1{時間|じかん}{後|あと}の{列車|れっしゃ}に{乗|の}ることができました。"
       }
      ],
      "explanation": {
@@ -478,9 +617,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "biljetten gäller valfri avgång",
+      "resa med valfri avgång"
+     ],
+     "usageNote": {
+      "sv": "En ombokningsbar biljett måste man själv boka om till en ny tid. Vid valfri avgång behöver man inte göra något: man går bara på ett annat tåg.",
+      "ja": "「ombokningsbar」な{切符|きっぷ}は、{自分|じぶん}で{新|あたら}しい{時間|じかん}に{予約|よやく}を{変更|へんこう}しなければなりません。「valfri avgång」のときは{何|なに}もしなくてよく、ただ{別|べつ}の{列車|れっしゃ}に{乗|の}ればいいのです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ersättningstrafik",
@@ -506,6 +657,10 @@
       {
        "sv": "Det är ersättningstrafik mellan Uppsala och Gävle.",
        "ja": "ウプサラとイェヴレの{間|あいだ}は{代行|だいこう}{輸送|ゆそう}です。"
+      },
+      {
+       "sv": "Under helgen körs ersättningstrafik med buss.",
+       "ja": "{週末|しゅうまつ}は、バスによる{代行|だいこう}{輸送|ゆそう}が{運行|うんこう}されます。"
       }
      ],
      "explanation": {
@@ -519,9 +674,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "sätta in ersättningstrafik",
+      "ersättningstrafik med buss"
+     ],
+     "usageNote": {
+      "sv": "Tekniskt fel är orsaken till att tåget inte kan gå. Ersättningstrafik är lösningen: bussar som kör i stället.",
+      "ja": "「tekniskt fel」は{列車|れっしゃ}が{走|はし}れない{原因|げんいん}です。「ersättningstrafik」はその{解決策|かいけつさく}で、{代|か}わりに{走|はし}るバスのことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.matkupong",
@@ -547,6 +714,10 @@
       {
        "sv": "Alla resenärer fick en matkupong.",
        "ja": "{乗客|じょうきゃく}{全員|ぜんいん}が{食事|しょくじ}{券|けん}をもらいました。"
+      },
+      {
+       "sv": "Personalen delade ut matkuponger till alla på tåget.",
+       "ja": "スタッフが{列車|れっしゃ}の{全員|ぜんいん}に{食事|しょくじ}{券|けん}を{配|くば}りました。"
       }
      ],
      "explanation": {
@@ -560,9 +731,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dela ut matkuponger",
+      "få en matkupong"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

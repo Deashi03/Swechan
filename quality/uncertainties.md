@@ -450,6 +450,51 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
 - **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten
 
+- **B6 Resor & lokaltrafik (R01-A06), svenska:**
+  - nya betydelser att granska: *nära till* (skratt), *företräde* (förtur, skild från trafikbetydelsen), *slask* (diskho, vardagligt och regionalt), *bot* (bara i "råda bot på"), *grop* (i kinden), *bagageutrymme* (i bil, egen betydelse), *turbulens.2* och *svit.2–3* (C1)
+  - inte tillagda: *hela vägen* (bildligt), *skumpa* (champagne)
+  - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
+- **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
+- **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)
+- **B6 Matematikens grunder (R06-A01, 2026-12-02):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *gå jämnt upp* (om pengar), *avrundning* (avslutning), *stämma.3*/*.4* (domstol, stämma träff) som betydelser under verbet, *data* (vardagligt för dator), *förtecken.2* och *exponent.2* (formella), *högst.2* (= mycket, satt till B2)
+  - *kvadrat* (s.kvadrat.2 "i kvadrat") och posten *i kvadrat* överlappar
+  - fakta kontrollerade bara ur minnet: att Skolverket och SS-ISO 80000-2 räknar 0 som naturligt tal, SS 637003 om husnummer, tabellerna upp till 10 × 10, dricks omkring tio procent, kommunalskatt omkring 32 procent, EU-direktiv 96/53/EG om busslängd, Skolverkets formelblad (y = kx + m), drunkningar flest på sommaren (Svenska Livräddningssällskapet), Huff (1954) som källa för den brutna axeln
+  - "mäta upp en vinkel" står kvar (modulord); "ett hektar" behålls (SAOL tillåter båda)
+  - japanska: 九九 och 因数 som glosor för *multiplikationstabell* och *faktor*; japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Avancerad matematik (R06-A02, 2026-12-02):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *studsa* (om mejl), *substitution* (allmänt byte), *matris.2* (bedömningsmatris), *addera.2* (lägga till salt), *validera* (känslor, C1, nyare bruk), *kapacitet* (om en person, något ålderdomligt), *snitt* (ordningen och om alla tre nya betydelser behövs), *rot* (ursprung slår ihop "rötter i Japan" och "roten till problemet")
+  - *nollställa* har ingen bildlig betydelse; *munk*: bakverket kunde stå först i `order`; `s.sorterad.1` (geologi) används om en sorterad lista i *Träd och sökning*; `s.pil.1` ("som man skjuter mot fienden") är för snäv
+  - fakta kontrollerade ur minnet: NE-uppslagen (geometrisk serie, normalkraft, exponentiell tillväxt, optimering), SMHI om temperatur och numeriska prognosmodeller, Britannica (Newton's law of cooling), Skatteverket SKV 704 (personnummer)
+  - japanska: *terrasspunkt* 停留点 är bredare än ordet; {既知形|きちけい} för bestämd form; japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Fysik (R06-A03, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *pendel* (pendeltåg, vanligt utanför Stockholm?), *induktion* (grundbetydelse slutledning), ordningen där vardagsbetydelsen står först (*kvantsprång*, *sönderfall*, *sammanflätning*, *kvantum*, *huvudsats*); bortvalda: *svävning* (det att sväva), *interferens* (språklig), *spinn* (bollrotation), *sublimera* (psykologisk), *blänk* (vatten på is, genus osäkert)
+  - *primärfärg* om målarfärger löst med en not om *grundfärg*; `s.mottagare.1` är snäv (brev eller paket); `s.isolering.1`/`.2` säger "en annan betydelse" fast det nu finns tre; `s.kolv.1` nämner majskolv; `s.impuls.1` saknar kollokationer
+  - fakta som är allmänt hållna eller ungefärliga: aktiv brusreducering (NE, Arbetsmiljöverket), Broughton-bron (texten säger bara att den rasade när soldater marscherade i takt), hjärtfrekvens 60–80 "ofta" (1177 anger ett bredare område), havstemperaturen vid Göteborg i juni, varmvattenberedarens storlek; "ESS byggs" och "slutförvaret byggs sedan 2025" ska kontrolleras om ett år
+  - namnen Emil, Ella och Linnea i lästexterna finns inte i `quality/characters.json`
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Kemi (R06-A04, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *reaktiv.2* (motsats till proaktiv), *polär.2* (eller eget uttryck *polära motsatser*), *blanda sig.2* (posten *blanda sig i* finns inte), *sur* (blöt), *låga* (känsla, C1), *kristallisera sig* (SO har snarare *utkristallisera sig*), *bottensats.2* (nedsättande), *spjälka* (kemibetydelsen står först); bortvalda: *läsa av* i sport och om streckkoder
+  - exempel som måste klara andra modulers ordförråd är vaga: *avge.2* och *instabil.2* (ordet *elektron* är okänt i de äldre modulerna)
+  - till andra moduler: fel furigana i `s.koncentration.1.defJa` (`{長|なが}い{間考|あいだかんが}え`), onödigt kommatecken i exemplet till `s.mättad.1`, `s.kylare` saknar kylskåpsbetydelsen; namnen Mats och Klara finns inte i `quality/characters.json`
+  - fakta kontrollerade ur minnet: CPK-färgerna och VSEPR, farosymbolernas exakta namn (Kemikalieinspektionen), päronestrar (propyl- och hexylacetat), papper antänds vid cirka 230 °C, läsk pH 2,5–3,5; "fluor finns i tandkräm" står kvar som vardaglig benämning (faktaraden säger fluorid)
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Kroppen & sinnena (R02-A01), svenska:**
+  - nya betydelser att granska: *rak i ryggen* (stolt; kanske bara *rakryggad* i SO), *vicka* (vikariera, vardagligt), *styrka* (grupp poliser; definitionen nämner inte militär), *döv* (utan känsel), *stickig* (irriterad), *halta* (om en jämförelse, C1), *snegla på* (ha som förebild), *uppblåst* (mallig, utan registermarkering), *hjärtslag* (plötslig död), *förmak* (förrum), *svalg* (klyfta), *galla* (bitter ilska), *iaktta* (följa regler)
+  - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
+  - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
+- **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
+
+- **B6 Livsfaser & personlig utveckling (R02-A06), svenska:**
+  - nya betydelser att granska: *myndig* (en myndig röst, C1), *fröken* (ogift kvinna, gammaldags; exemplet "fröken Berg"), *chilla* (vardagligt), *socialt nätverk* (på internet, B2), *gå framåt* (röra sig, visas först), *integritet.3*, *kränka.2*, *norm.2*, *avvika.2*, *moral.2* (C1, förenklade exempel), *gud.2* (utrop under substantivposten), *berika sig* och *behärska sig* (egna betydelser, konstruktionen i usageNote)
+  - inte tillagd: *kladda* (ta på någon påträngande)
+  - bilder med text sedan tidigare: "!" i *leka tittut*, "1 2 3" i *leka kurragömma*
+- **B6 R02-A06, japanska:** 地域の自治体 (regionen i färdtjänst), ショートステイ施設 (*korttidsboende*), *diskret.2* (誰 två gånger)
+- **B6 R02-A06, fakta:** Svenska kyrkans andel (uträknad 5,4 av 10,6 miljoner, inte en procentsiffra i källan)
 - **B6 Hälsa & sjukvård (R02-A02), svenska:**
   - nya betydelser att granska: *känning* (lätt smärta, ordnad först), *puff* (lätt knuff), *obotligt positiv*, *flimmer* (synflimmer före skärm och hjärta), *mottagning* (vården före mobilsignal och fest), *motionär.2* (förslag), *pressad.3* (pris)
   - *Vårdguiden*: 1177 använder troligen inte längre namnet; användningsnoten säger att de flesta bara säger 1177

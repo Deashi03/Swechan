@@ -27,9 +27,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Vitt ljus är en blandning av alla färger. När det går genom ett prisma eller regndroppar delas det upp, och man ser färgerna var för sig.",
+      "ja": "{白色光|はくしょくこう}は、すべての{色|いろ}がまざった{光|ひかり}です。プリズムや{雨粒|あまつぶ}を{通|とお}ると{分|わ}かれて、{色|いろ}が{一|ひと}つずつ{見|み}えるようになります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spektrum",
@@ -55,6 +63,10 @@
       {
        "sv": "Prismat visar hela spektrumet på väggen.",
        "ja": "プリズムが{壁|かべ}にスペクトル{全体|ぜんたい}を{映|うつ}し{出|だ}します。"
+      },
+      {
+       "sv": "I regnbågen ser man hela spektrumet.",
+       "ja": "{虹|にじ}では、スペクトル{全体|ぜんたい}を{見|み}ることができます。"
       }
      ],
      "explanation": {
@@ -67,9 +79,47 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ljus",
+     "collocations": [
+      "det synliga spektrumet",
+      "hela spektrumet",
+      "ljusets spektrum"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.spektrum.2",
+     "ja": "{幅|はば}、{範囲|はんい}",
+     "defSv": "Många olika saker eller åsikter, från den ena sidan till den andra.",
+     "defJa": "{一方|いっぽう}の{側|がわ}からもう{一方|いっぽう}の{側|がわ}まで、たくさんの{違|ちが}うものや{意見|いけん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Partiet har stöd från ett brett spektrum av väljare.",
+       "ja": "その{党|とう}は、{幅広|はばひろ}い{有権者|ゆうけんしゃ}から{支持|しじ}を{得|え}ています。"
+      },
+      {
+       "sv": "Kursen täcker hela spektrumet från grunderna till svåra frågor.",
+       "ja": "その{講座|こうざ}は、{基礎|きそ}から{難|むずか}しい{問題|もんだい}まで、すべての{範囲|はんい}をカバーしています。"
+      }
+     ],
+     "labelSv": "bredd",
+     "collocations": [
+      "ett brett spektrum av",
+      "hela spektrumet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.färgfilter",
@@ -105,7 +155,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.primärfärg",
@@ -131,6 +185,10 @@
       {
        "sv": "En skärm visar alla färger med bara tre primärfärger.",
        "ja": "{画面|がめん}は{三|みっ}つの{原色|げんしょく}だけで、すべての{色|いろ}を{表示|ひょうじ}します。"
+      },
+      {
+       "sv": "Om man blandar alla tre primärfärgerna i ljus får man vitt.",
+       "ja": "{光|ひかり}の{三原色|さんげんしょく}をすべて{混|ま}ぜると、{白|しろ}になります。"
       }
      ],
      "explanation": {
@@ -143,9 +201,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ljusets primärfärger",
+      "de tre primärfärgerna"
+     ],
+     "usageNote": {
+      "sv": "När man målar talar man oftare om grundfärger. Där är det gult, rött och blått, och blandar man alla blir det nästan svart, inte vitt.",
+      "ja": "{絵|え}の{具|ぐ}で{描|か}くときは「grundfärg」と{言|い}うことが{多|おお}いです。その{場合|ばあい}は{黄|き}・{赤|あか}・{青|あお}で、{全部|ぜんぶ}{混|ま}ぜると{白|しろ}ではなく、ほとんど{黒|くろ}になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.komplementfärg",
@@ -171,6 +241,10 @@
       {
        "sv": "Gult är komplementfärg till blått.",
        "ja": "{黄色|きいろ}は{青|あお}の{補色|ほしょく}です。"
+      },
+      {
+       "sv": "Konstnären målade en orange båt på blått vatten, eftersom komplementfärger lyser upp varandra.",
+       "ja": "{補色|ほしょく}どうしは{互|たが}いを{引|ひ}き{立|た}てるので、その{画家|がか}は{青|あお}い{水|みず}の{上|うえ}にオレンジ{色|いろ}の{船|ふね}を{描|か}きました。"
       }
      ],
      "explanation": {
@@ -183,9 +257,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "komplementfärg till",
+      "två komplementfärger"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skimra",
@@ -212,12 +294,20 @@
       {
        "sv": "Bubblan skimrade i alla regnbågens färger.",
        "ja": "シャボン{玉|だま}が{虹|にじ}のすべての{色|いろ}にきらめきました。"
+      },
+      {
+       "sv": "Oljan på vattnet skimrade i regnbågens färger.",
+       "ja": "{水|みず}の{上|うえ}の{油|あぶら}が、{虹色|にじいろ}にきらめいていました。"
       }
      ],
      "explanation": {
       "sv": "Något som skimrar glänser svagt, ofta i flera färger som ändras när man ser på det från olika håll. Det gäller till exempel såpbubblor, en tunn hinna av olja på vatten eller vingarna på vissa insekter. Ordet är lite poetiskt och används också om vatten och ljus: sjön skimrade i kvällssolen.",
       "ja": "「skimra」は、{見|み}る{方向|ほうこう}によって{変|か}わるいくつかの{色|いろ}で、かすかに{光|ひか}ることです。シャボン{玉|だま}、{水|みず}に{浮|う}いた{薄|うす}い{油|あぶら}の{膜|まく}、ある{種|しゅ}の{虫|むし}の{羽|はね}などに{使|つか}います。{少|すこ}し{詩的|してき}な{言葉|ことば}で、{水|みず}や{光|ひかり}にも{使|つか}います：「sjön skimrade i kvällssolen（{湖|みずうみ}が{夕日|ゆうひ}にきらめいていた）」。"
      },
+     "collocations": [
+      "skimra i solen",
+      "skimra i olika färger"
+     ],
      "tags": [
       "fysik",
       "optik"
@@ -226,7 +316,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.hastighet-och-acceleration",
- "contentVersion": 2,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Hastighet och acceleration",
  "titleJa": "{速度|そくど}と{加速度|かそくど}",
- "descriptionSv": "Hastighet och acceleration: hastighet, medelhastighet, momentanhastighet, hastighetsmätare, kilometer i timmen, meter per sekund, konstant hastighet, acceleration, retardation, bromsa, bromssträcka, sakta ner, hastighetsgräns, fartkamera, fritt fall och stoppur.",
- "descriptionJa": "{速度|そくど}と{加速度|かそくど}：{速度|そくど}、{平均速度|へいきんそくど}、{瞬間速度|しゅんかんそくど}、スピードメーター、{時速|じそく}〜キロ、{秒速|びょうそく}〜メートル、{等速|とうそく}、{加速度|かそくど}、{減速|げんそく}、ブレーキをかける、{制動距離|せいどうきょり}、スピードを{落|お}とす、{制限速度|せいげんそくど}、{速度|そくど}{違反|いはん}{取締|とりしま}りカメラ、{自由落下|じゆうらっか}、ストップウォッチ。",
+ "descriptionSv": "Lär dig beskriva hur fort något rör sig och hur hastigheten ändras när man ökar farten eller bromsar. Du räknar ut medelhastigheten för en resa och förstår varför bromssträckan blir längre när det är halt.",
+ "descriptionJa": "{物|もの}がどのくらいの{速|はや}さで{動|うご}くか、スピードを{上|あ}げたりブレーキをかけたりすると{速度|そくど}がどう{変|か}わるかを{説明|せつめい}できるようになります。{移動|いどう}の{平均速度|へいきんそくど}を{計算|けいさん}し、{滑|すべ}りやすいときに{制動距離|せいどうきょり}が{長|なが}くなる{理由|りゆう}もわかります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Fritt fall nära jordytan: hastigheten ökar med ungefär 9,8 m/s varje sekund (tyngdaccelerationen är cirka 9,82 m/s² i Sverige).",
-   "1 m/s = 3,6 km/h; 20 km/h ≈ 5,6 m/s; 5 km på 20 minuter = 15 km/h.",
-   "Hastighetsgränsen vid skolor är ofta 30 km/h i svenska tätorter men bestäms lokalt; scenen är påhittad."
+   {
+    "text": "I fritt fall nära jordytan ökar hastigheten med ungefär 9,8 meter per sekund varje sekund. Tyngdaccelerationen är omkring 9,82 m/s² i Sverige.",
+    "source": "Nationalencyklopedin, uppslaget ”tyngdacceleration”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "1 m/s är 3,6 km/h, så 20 km/h är ungefär 5,6 m/s. Fem kilometer på 20 minuter ger medelhastigheten 15 km/h.",
+    "source": "SI-enheter (Bureau International des Poids et Mesures); egen räkning",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hastighetsgränsen vid skolor i svenska tätorter är ofta 30 km/h, men den bestäms av kommunen. Scenen i texten är påhittad.",
+    "source": "Transportstyrelsen, hastighetsgränser i tätort",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Varför blir bromssträckan längre när det är halt?",
    "Har du åkt något med stor acceleration, till exempel ett flygplan som lyfter?"
   ]
- }
+ },
+ "standard": 2
 }

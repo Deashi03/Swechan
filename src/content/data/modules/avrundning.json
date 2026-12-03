@@ -1,11 +1,11 @@
 {
  "id": "m.avrundning",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Avrundning",
  "titleJa": "{四捨五入|ししゃごにゅう}",
- "descriptionSv": "Avrundning: avrundning, avrunda, avrunda uppåt, avrunda nedåt, halvvägs, decimal, hundradel, närmevärde, ungefär lika med, ungefärlig, i runda tal, uppskatta, kontant, öresavrundning, jämna pengar och värdesiffra.",
- "descriptionJa": "{四捨五入|ししゃごにゅう}：{四捨五入|ししゃごにゅう}、{四捨五入|ししゃごにゅう}する、{切|き}り{上|あ}げる、{切|き}り{捨|す}てる、{半分|はんぶん}のところで、{小数点以下|しょうすうてんいか}の{位|くらい}、100{分|ぶん}の1、{近似値|きんじち}、ほぼ{等|ひと}しい、おおよその、{概数|がいすう}で、{見積|みつ}もる、{現金|げんきん}の、エーレの{端数処理|はすうしょり}、ちょうどの{金額|きんがく}、{有効数字|ゆうこうすうじ}。",
+ "descriptionSv": "Lär dig avrunda tal uppåt och nedåt, skriva ungefär lika med när svaret inte är exakt och förstå hur öresavrundning fungerar när man betalar kontant i Sverige.",
+ "descriptionJa": "{数|かず}の{切|き}り{上|あ}げと{切|き}り{捨|す}て、{答|こた}えが{正確|せいかく}でないときの「ほぼ{等|ひと}しい（≈）」の{使|つか}い{方|かた}を{学|まな}び、スウェーデンで{現金|げんきん}で{払|はら}うときのエーレの{端数処理|はすうしょり}のしくみを{理解|りかい}します。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Öresavrundning vid kontant betalning sedan 30 september 2010: under 50 öre avrundas nedåt, från 50 öre uppåt (Riksbanken).",
-   "Avrundningsregeln (fem eller mer avrundas uppåt) är den vanliga skolregeln i Sverige."
+   {
+    "text": "Vid kontant betalning avrundas priset till hela kronor sedan den 30 september 2010: under 50 öre avrundas nedåt, från 50 öre uppåt.",
+    "source": "Sveriges riksbank",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Om nästa siffra är 5 eller mer avrundar man uppåt, annars nedåt. Det är den vanliga skolregeln i Sverige.",
+    "source": "Nationalencyklopedin, uppslaget ”avrundning”; Skolverket, kursplan i matematik",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Hur avrundar man i Japan, och skriver man ≈ eller ≒?",
    "När är det viktigt att räkna exakt?"
   ]
- }
+ },
+ "standard": 2
 }

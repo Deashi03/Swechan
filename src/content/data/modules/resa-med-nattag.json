@@ -1,11 +1,11 @@
 {
  "id": "m.resa-med-nattag",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Resa med nattåg",
  "titleJa": "{夜行|やこう}{列車|れっしゃ}の{旅|たび}",
- "descriptionSv": "Resa med nattåg: nattåg, kupé, sovvagn, sovkupé, liggvagn, bädd, överbädd, underbädd, stege, dela kupé, konduktör, tågvärd, restaurangvagn, väckning och skumpa.",
- "descriptionJa": "{夜行|やこう}{列車|れっしゃ}の{旅|たび}：{夜行|やこう}{列車|れっしゃ}、{個室|こしつ}、{寝台車|しんだいしゃ}、{寝台|しんだい}{個室|こしつ}、{簡易|かんい}{寝台車|しんだいしゃ}、ベッド、{上段|じょうだん}ベッド、{下段|げだん}ベッド、はしご、{個室|こしつ}を{共有|きょうゆう}する、{車掌|しゃしょう}、{客室|きゃくしつ}{乗務員|じょうむいん}、{食堂車|しょくどうしゃ}、モーニングコール、がたがた{揺|ゆ}れる。",
+ "descriptionSv": "Lär dig välja plats på ett nattåg, prata om hur man sover och äter ombord och förstå personalen på tåget.",
+ "descriptionJa": "{夜行|やこう}{列車|れっしゃ}で{席|せき}や{寝台|しんだい}を{選|えら}び、{車内|しゃない}で{寝|ね}ることや{食|た}べることについて{話|はな}し、{乗務員|じょうむいん}の{言|い}うことが{分|わ}かるようになります。",
  "categoryId": "R01-A06-T05",
  "tags": [
   "resor",
@@ -82,7 +82,7 @@
  "reading": {
   "titleSv": "Nattåget norrut",
   "paragraphs": [
-   "Yui och Jonas tar nattåget från Stockholm till Kiruna. Resan tar sexton timmar.",
+   "Yui och Jonas tar nattåget från Stockholm till Kiruna. Resan tar hela natten och en del av morgonen.",
    "Jonas ville åka liggvagn, för det är billigare. Men Yui ville ha en egen sovkupé i sovvagnen. Hon vill inte dela kupé med människor hon inte känner.",
    "En tågvärd visar dem till kupén. Där finns två bäddar, ett litet bord och lakan. Yui tar underbädden, och Jonas klättrar upp i överbädden på en liten stege.",
    "Konduktören kommer och kontrollerar biljetterna. Sedan går de till restaurangvagnen och äter middag.",
@@ -96,14 +96,14 @@
     "focus": "detail",
     "promptSv": "Hur lång tid tar resan?",
     "options": [
-     "Sex timmar",
-     "En natt och en dag",
-     "Sexton timmar",
-     "Tio timmar"
+     "Bara en timme",
+     "Hela natten och en del av morgonen",
+     "En hel vecka",
+     "Tio minuter"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Resan tar sexton timmar.",
-    "explanationJa": "16{時間|じかん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Resan tar hela natten och en del av morgonen.",
+    "explanationJa": "{一晩中|ひとばんじゅう}と、{朝|あさ}の{一部|いちぶ}です。"
    },
    {
     "kind": "choice",
@@ -153,9 +153,6 @@
     "explanationSv": "Yui sover gott. Jonas vaknar flera gånger.",
     "explanationJa": "ユイのほうがよく{眠|ねむ}れました。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {
@@ -166,5 +163,6 @@
    "Sover du bäst i överbädden eller underbädden?",
    "Vart skulle du vilja åka med nattåg?"
   ]
- }
+ },
+ "standard": 2
 }

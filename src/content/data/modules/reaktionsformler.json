@@ -1,11 +1,11 @@
 {
  "id": "m.reaktionsformler",
- "contentVersion": 6,
- "updatedAt": "2026-11-27",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-03",
  "titleSv": "Reaktionsformler",
  "titleJa": "{化学反応式|かがくはんのうしき}",
- "descriptionSv": "Reaktionsformler: reaktionsformel, pil, grundämne, kol, väte, syre, metan, koldioxid, atom, bindning, molekyl, index, koefficient, aggregationstillstånd, fast, flytande, gas och fotosyntes.",
- "descriptionJa": "{化学反応式|かがくはんのうしき}：{化学反応式|かがくはんのうしき}、{矢印|やじるし}、{元素|げんそ}、{炭素|たんそ}、{水素|すいそ}、{酸素|さんそ}、メタン、{二酸化炭素|にさんかたんそ}、{原子|げんし}、（{化学|かがく}）{結合|けつごう}、{分子|ぶんし}、{添|そ}え{字|じ}、{係数|けいすう}、{物質|ぶっしつ}の{状態|じょうたい}、{固体|こたい}の、{液体|えきたい}の、{気体|きたい}、{光合成|こうごうせい}。",
+ "descriptionSv": "Lär dig läsa en reaktionsformel: vad bokstäverna, de små och de stora siffrorna och pilen betyder, och hur man visar om ett ämne är fast, flytande eller en gas.",
+ "descriptionJa": "{化学反応式|かがくはんのうしき}の{読|よ}み{方|かた}を{学|まな}びます。{元素記号|げんそきごう}、{小|ちい}さな{数字|すうじ}と{大|おお}きな{数字|すうじ}、{矢印|やじるし}の{意味|いみ}、そして{物質|ぶっしつ}が{固体|こたい}か{液体|えきたい}か{気体|きたい}かの{示|しめ}し{方|かた}がわかるようになります。",
  "categoryId": "R06-A04-T03",
  "tags": [
   "kemi",
@@ -95,7 +95,7 @@
   "titleSv": "Formler på tavlan",
   "paragraphs": [
    "Hiroshi läser kemi på komvux. I dag skriver läraren Anders en reaktionsformel på tavlan: CH₄ + 2O₂ → CO₂ + 2H₂O. – Så här skriver man vad som händer när metan brinner, säger Anders. Metan är den gas som det finns mest av i naturgas.",
-   "– Varje stor bokstav är ett grundämne, fortsätter Anders. C är kol, H är väte och O är syre. Ämnena till vänster om pilen reagerar, och till höger står det som bildas: koldioxid och vatten. Pilen kan man läsa som ”blir till”.",
+   "– Här står varje stor bokstav för ett grundämne, fortsätter Anders. C är kol, H är väte och O är syre. Ämnena till vänster om pilen reagerar, och till höger står det som bildas: koldioxid och vatten. Pilen kan man läsa som ”blir till”.",
    "– Vad betyder de små siffrorna? frågar Hiroshi. – Det är index, svarar Anders. I CO₂ visar indexet 2 att molekylen har två syreatomer och en kolatom, som sitter ihop med bindningar. De stora siffrorna framför kallas koefficienter. 2H₂O betyder två vattenmolekyler, alltså fyra väteatomer och två syreatomer.",
    "Ibland skriver man också aggregationstillstånd inom parentes efter formeln: (s) för fast, (l) för flytande och (g) för gas. Bokstäverna kommer från engelskan. Vatten kan till exempel skrivas H₂O(l) när det är flytande och H₂O(g) när det är ånga.",
    "Till sist skriver Anders formeln för fotosyntes: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. – Med hjälp av solljus gör växterna socker och syre av koldioxid och vatten, säger han. Hiroshi räknar atomerna och ser att det finns lika många på båda sidor om pilen."
@@ -166,10 +166,24 @@
    }
   ],
   "factSources": [
-   "Metan förbränns enligt CH₄ + 2O₂ → CO₂ + 2H₂O. Naturgas består till största delen av metan.",
-   "I reaktionsformler anges aggregationstillstånd med (s) fast, (l) flytande, (g) gas och (aq) löst i vatten, efter engelskans solid, liquid, gas och aqueous.",
-   "Fotosyntesens summaformel: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, med energi från ljus.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Metan förbränns enligt CH₄ + 2O₂ → CO₂ + 2H₂O. Naturgas består till största delen av metan.",
+    "source": "Nationalencyklopedin, uppslaget ”metan” och ”naturgas”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I reaktionsformler anges aggregationstillstånd med (s) fast, (l) flytande, (g) gas och (aq) löst i vatten, efter engelskans solid, liquid, gas och aqueous.",
+    "source": "IUPAC, Quantities, Units and Symbols in Physical Chemistry (Green Book)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Fotosyntesens summaformel är 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, med energi från ljus.",
+    "source": "Nationalencyklopedin, uppslaget ”fotosyntes”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +194,6 @@
    "Varför tror du att kemister skriver formler i stället för ord?",
    "Vad är svårast med formler: bokstäverna eller siffrorna?"
   ]
- }
+ },
+ "standard": 2
 }

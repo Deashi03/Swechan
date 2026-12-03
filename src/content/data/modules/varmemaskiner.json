@@ -1,11 +1,11 @@
 {
  "id": "m.varmemaskiner",
- "contentVersion": 2,
- "updatedAt": "2026-11-19",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Värmemaskiner",
  "titleJa": "{熱機関|ねつきかん}",
- "descriptionSv": "Värmemaskiner: värmemaskin, ångmaskin, bränsle, förbränning, förbränningsmotor, kolv, motor, avgas, turbin, kraftverk, spillvärme, fjärrvärme, kylskåp, kompressor, värmepump, bergvärme och verkningsgrad.",
- "descriptionJa": "{熱機関|ねつきかん}：{熱機関|ねつきかん}、{蒸気機関|じょうききかん}、{燃料|ねんりょう}、{燃焼|ねんしょう}、{内燃機関|ないねんきかん}、ピストン、エンジン、{排気|はいき}ガス、タービン、{発電所|はつでんしょ}、{廃熱|はいねつ}、{地域暖房|ちいきだんぼう}、{冷蔵庫|れいぞうこ}、コンプレッサー、ヒートポンプ、{地中熱|ちちゅうねつ}{暖房|だんぼう}、{効率|こうりつ}。",
+ "descriptionSv": "Lär dig hur ångmaskiner, bilmotorer, kylskåp och värmepumpar använder värme, och varför en del av energin alltid blir spillvärme.",
+ "descriptionJa": "{蒸気機関|じょうききかん}、{車|くるま}のエンジン、{冷蔵庫|れいぞうこ}、ヒートポンプが{熱|ねつ}をどう{使|つか}うか、そしてなぜエネルギーの{一部|いちぶ}がいつも{廃熱|はいねつ}になるのかを{学|まな}びます。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
@@ -93,7 +93,7 @@
    "Yuki och hennes mormor besöker ett museum för teknik i Stockholm. Där står en gammal ångmaskin. – Det här är en värmemaskin, läser Yuki på skylten. Den gör om värme till rörelse.",
    "En guide förklarar. I ångmaskinen brann bränsle, ofta kol eller ved. Förbränningen värmde vatten tills det blev ånga, och ångan tryckte en kolv fram och tillbaka. I en bil finns i stället en förbränningsmotor, där bensinen brinner inne i motorn. Avgaserna kommer ut bakom bilen.",
    "I dag används ånga mest i kraftverk. Ångan får en turbin att snurra, och turbinen gör el. Men ingen värmemaskin har en verkningsgrad på 100 procent. En stor del av energin blir spillvärme. I många svenska städer tar man vara på den och skickar den ut som fjärrvärme.",
-   "– Finns det värmemaskiner hemma hos oss? frågar mormor. – Ja, kylskåpet! svarar guiden. Det fungerar baklänges. En kompressor flyttar värme från insidan till baksidan av kylskåpet. Känn efter nästa gång, det är varmt där bak.",
+   "– Finns det värmemaskiner hemma hos oss? frågar mormor. – Ja, kylskåpet! svarar guiden. Det är en värmemaskin som går baklänges. En kompressor flyttar värme från insidan till baksidan av kylskåpet. Känn efter nästa gång, det är varmt där bak.",
    "På vägen hem pratar de om mormors hus. Hon har bergvärme, och i källaren står en värmepump. Den flyttar värme från berget under huset in i huset. – Så min värmepump är som ett kylskåp för hela berget, skrattar mormor."
   ],
   "questions": [
@@ -162,10 +162,30 @@
    }
   ],
   "factSources": [
-   "En bensinmotor omvandlar ungefär 25–35 % av bränslets energi till rörelse (ungefärligt värde).",
-   "En värmepump kan ge cirka 3–4 gånger mer värme än den el den använder (värmefaktor, varierar).",
-   "Spillvärme från industrier och datorhallar används i flera svenska fjärrvärmenät.",
-   "Ingen värmemaskin kan ha 100 % verkningsgrad (termodynamikens andra huvudsats)."
+   {
+    "text": "En bensinmotor i en bil gör om ungefär 25–35 % av bränslets energi till rörelse (ungefärligt värde).",
+    "source": "Nationalencyklopedin, uppslaget ”förbränningsmotor”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En värmepump kan ge ungefär 3–4 gånger så mycket värme som den el den använder. Värmefaktorn varierar med utetemperaturen.",
+    "source": "Energimyndigheten, ”Värmepumpar”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Spillvärme från industrier och datorhallar används i flera svenska fjärrvärmenät.",
+    "source": "Energiföretagen Sverige, ”Fjärrvärme”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ingen värmemaskin kan göra om all värme till arbete (termodynamikens andra huvudsats).",
+    "source": "Nationalencyklopedin, uppslaget ”värmemaskin”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +196,6 @@
    "Vad tycker du om bilar med förbränningsmotor jämfört med elbilar?",
    "Vilka maskiner hemma blir varma när de används?"
   ]
- }
+ },
+ "standard": 2
 }

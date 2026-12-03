@@ -1,11 +1,11 @@
 {
  "id": "m.pension-och-pensionering",
- "contentVersion": 2,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Pension och pensionering",
  "titleJa": "{年金|ねんきん}と{定年退職|ていねんたいしょく}",
- "descriptionSv": "Pension och pensionering: pension, gå i pension, pensionär, inkomst, pensionsålder, pensionering, allmän pension, garantipension, tjänstepension, pensionsbesked, ta ut pension, jobba kvar, trappa ner, efterlängtad, avtackning, nybliven, omställning och fri som en fågel.",
- "descriptionJa": "{年金|ねんきん}と{定年退職|ていねんたいしょく}：{年金|ねんきん}、{定年退職|ていねんたいしょく}する、{年金生活者|ねんきんせいかつしゃ}、{収入|しゅうにゅう}、{定年|ていねん}の{年齢|ねんれい}、{退職|たいしょく}、{公的年金|こうてきねんきん}、{最低保証年金|さいていほしょうねんきん}、{企業年金|きぎょうねんきん}、{年金|ねんきん}{見込額|みこみがく}のお{知|し}らせ、{年金|ねんきん}を{受|う}け{取|と}り{始|はじ}める、{辞|や}めずに{働|はたら}き{続|つづ}ける、{段階的|だんかいてき}に{減|へ}らす、{待|ま}ちに{待|ま}った、{感謝|かんしゃ}の{会|かい}、〜になったばかりの、{生活|せいかつ}の{切|き}り{替|か}え、{鳥|とり}のように{自由|じゆう}な。",
+ "descriptionSv": "Lär dig förstå hur pensionen fungerar i Sverige och prata om hur det känns att sluta jobba och börja ett nytt liv som pensionär.",
+ "descriptionJa": "スウェーデンの{年金|ねんきん}のしくみを{理解|りかい}し、{仕事|しごと}をやめて{年金|ねんきん}{生活|せいかつ}を{始|はじ}めるときの{気持|きも}ちについて{話|はな}せるようになります。",
  "categoryId": "R02-A06-T03",
  "tags": [
   "pension",
@@ -97,7 +97,7 @@
   "paragraphs": [
    "Karin är dotter till Ingrid och Olle. Hon är 65 år och ska snart gå i pension. Hon har jobbat som sjuksköterska i över fyrtio år. Hennes föräldrar har varit pensionärer länge, och nu är det Karin som ska få pension.",
    "Karin har tänkt mycket på hur hennes inkomst blir sedan. I Sverige finns ingen fast pensionsålder, så hon har fått välja själv när pensioneringen ska börja. Varje år har hon fått ett pensionsbesked i ett orange kuvert.",
-   "I brevet kan hon se hur mycket allmän pension hon kommer att få. Hon får också tjänstepension från sitt jobb. Hennes mamma Ingrid får garantipension, eftersom hon var hemma med barnen i många år.",
+   "I brevet kan hon se hur mycket allmän pension hon har samlat ihop. Hon får också tjänstepension från sitt jobb. Hennes mamma Ingrid får garantipension, eftersom hon var hemma med barnen i många år.",
    "Först ville Karin jobba kvar ett år till. Men hon bestämde sig för att trappa ner i stället. Hon jobbade halvtid i ett år, och sedan började hon ta ut pension. Det var en efterlängtad dag.",
    "På avtackningen fick Karin blommor och ett fint tal av chefen. Som nybliven pensionär tycker hon att det är en stor omställning att inte gå till jobbet varje morgon. Men hon trivs. – Nu är jag fri som en fågel, säger hon."
   ],
@@ -123,7 +123,7 @@
     "focus": "detail",
     "statementSv": "Karin får både allmän pension och tjänstepension.",
     "correct": true,
-    "explanationSv": "I brevet kan hon se hur mycket allmän pension hon kommer att få. Hon får också tjänstepension …",
+    "explanationSv": "I brevet kan hon se hur mycket allmän pension hon har samlat ihop. Hon får också tjänstepension …",
     "explanationJa": "{公的年金|こうてきねんきん}と{企業年金|きぎょうねんきん}の{両方|りょうほう}をもらいます。"
    },
    {
@@ -167,7 +167,30 @@
    }
   ],
   "factSources": [
-   "Sverige har en rörlig pensionsålder; varje år skickas pensionsbeskedet i ett orange kuvert, och garantipension ges till den som har låg eller ingen inkomstgrundad pension (Pensionsmyndigheten)."
+   {
+    "text": "Det finns ingen bestämd pensionsålder i det allmänna pensionssystemet; man väljer själv när man börjar ta ut pension, tidigast från en viss ålder (64 år 2026).",
+    "source": "Pensionsmyndigheten, faktablad Att ta ut pension (2026)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Man kan ta ut hela eller en del av pensionen och samtidigt arbeta.",
+    "source": "Pensionsmyndigheten, faktablad Att ta ut pension (2026)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Pensionsmyndigheten skickar varje år ett orange kuvert som visar hur mycket allmän pension man har samlat ihop.",
+    "source": "Pensionsmyndigheten, Orange kuvertet – årsbesked för allmän pension",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Garantipension är en del av den allmänna pensionen för den som har haft låg eller ingen inkomst.",
+    "source": "Pensionsmyndigheten",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +201,6 @@
    "Vad skulle du vilja göra som pensionär?",
    "Varför kan pensioneringen vara en stor omställning?"
   ]
- }
+ },
+ "standard": 2
 }

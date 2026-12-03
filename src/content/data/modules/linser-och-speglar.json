@@ -1,11 +1,11 @@
 {
  "id": "m.linser-och-speglar",
- "contentVersion": 2,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Linser och speglar",
  "titleJa": "レンズと{鏡|かがみ}",
- "descriptionSv": "Linser och speglar: lins, konvex, konkav, samlingslins, spridningslins, brännpunkt, förstora, förminska, spegelvänd, backspegel, trafikspegel, suddig, närsynt, långsynt, optiker, glasögon och kontaktlins.",
- "descriptionJa": "レンズと{鏡|かがみ}：レンズ、{凸|とつ}の、{凹|おう}の、{凸|とつ}レンズ、{凹|おう}レンズ、{焦点|しょうてん}、{拡大|かくだい}する、{縮小|しゅくしょう}する、{左右|さゆう}が{反転|はんてん}した、バックミラー、カーブミラー、ぼやけた、{近視|きんし}の、{遠視|えんし}の、{眼鏡店|めがねてん}、{眼鏡|めがね}、コンタクトレンズ。",
+ "descriptionSv": "Lär dig skillnaden mellan samlingslinser och spridningslinser och mellan konvexa och konkava speglar, och förstå varför närsynta och långsynta behöver olika glasögon.",
+ "descriptionJa": "{凸|とつ}レンズと{凹|おう}レンズ、{凸面鏡|とつめんきょう}と{凹面鏡|おうめんきょう}の{違|ちが}いを{学|まな}び、{近視|きんし}の{人|ひと}と{遠視|えんし}の{人|ひと}がなぜ{違|ちが}う{眼鏡|めがね}を{必要|ひつよう}とするのかを{理解|りかい}します。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
@@ -90,10 +90,10 @@
  "reading": {
   "titleSv": "Hos optikern",
   "paragraphs": [
-   "Aiko har svårt att läsa skyltarna på bussen. Allt som är långt bort ser suddigt ut. Hon går till en optiker. Optikern testar hennes ögon och säger: – Du är närsynt. Linsen i ditt öga samlar ljuset lite för tidigt.",
+   "Aiko har svårt att läsa skyltarna på bussen. Allt som är långt bort ser suddigt ut. Hon går till en optiker. Optikern testar hennes ögon och säger: – Du är närsynt. Ditt öga samlar ljuset lite för tidigt, framför den plats där bilden ska bli skarp.",
    "Optikern visar två sorters linser. En samlingslins är konvex. Den är tjockast i mitten och samlar ljuset i en brännpunkt. En spridningslins är konkav. Den är tunnast i mitten och sprider ut ljuset. – Den som är närsynt behöver spridningslinser, säger optikern. Om man är långsynt behöver man i stället samlingslinser.",
    "Aiko får välja mellan glasögon och kontaktlinser. Hon väljer glasögon. Sedan får hon prova en samlingslins som förstorar texten i en bok. När hon håller linsen långt från boken blir bilden plötsligt liten och upp och ner. Linsen kan alltså både förstora och förminska.",
-   "På väg hem tänker Aiko på speglar. En vanlig spegel gör bilden spegelvänd. I bilen tittar hennes man i backspegeln. Vid ett hörn sitter en stor trafikspegel. Den är konvex, så man ser mycket av gatan, men bilarna ser mindre ut.",
+   "På väg hem tänker Aiko på speglar. En vanlig spegel gör bilden spegelvänd. I bilen tittar Erik, hennes man, i backspegeln. Vid ett hörn sitter en stor trafikspegel. Den är konvex, så man ser mycket av gatan, men bilarna ser mindre ut.",
    "Hemma har Aiko en liten konkav spegel i badrummet. När hon står nära spegeln ser hon sitt ansikte större. Nästa vecka får hon sina nya glasögon, och då blir skyltarna på bussen skarpa igen."
   ],
   "questions": [
@@ -162,11 +162,30 @@
    }
   ],
   "factSources": [
-   "En samlingslins (konvex) samlar parallellt ljus i brännpunkten; en spridningslins (konkav) sprider ut ljuset.",
-   "Närsynthet rättas med spridningslinser och långsynthet med samlingslinser.",
-   "En samlingslins förstorar när föremålet är nära (innanför brännpunkten) och ger en liten, omvänd bild när föremålet är långt bort.",
-   "En konvex spegel visar ett stort område men gör bilden mindre; en konkav spegel förstorar när man står nära.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "En samlingslins (konvex) samlar parallellt ljus i brännpunkten; en spridningslins (konkav) sprider ut ljuset.",
+    "source": "Nationalencyklopedin, uppslaget ”lins”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Närsynthet rättas med spridningslinser och långsynthet med samlingslinser.",
+    "source": "Nationalencyklopedin, uppslagen ”närsynthet” och ”översynthet”; 1177 Vårdguiden",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En samlingslins förstorar när föremålet är nära (innanför brännpunkten) och ger en liten, omvänd bild när föremålet är långt bort.",
+    "source": "Nationalencyklopedin, uppslaget ”lins”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En konvex spegel visar ett stort område men gör bilden mindre; en konkav spegel förstorar när man står nära.",
+    "source": "Nationalencyklopedin, uppslaget ”spegel”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +196,6 @@
    "Var har du sett en trafikspegel eller en konkav spegel?",
    "Varför tror du att trafikspeglar är konvexa?"
   ]
- }
+ },
+ "standard": 2
 }

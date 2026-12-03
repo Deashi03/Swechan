@@ -30,11 +30,37 @@
       "kemi",
       "kemiska reaktioner"
      ],
+     "labelSv": "eld",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.låga.2",
+     "ja": "（{感情|かんじょう}の）{炎|ほのお}",
+     "defSv": "En stark känsla, till exempel kärlek eller hopp.",
+     "defJa": "{愛|あい}や{希望|きぼう}などの{強|つよ}い{気持|きも}ち。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En låga av hopp tändes i henne.",
+       "ja": "{彼女|かのじょ}の{心|こころ}に{希望|きぼう}の{炎|ほのお}がともりました。"
+      }
+     ],
+     "register": "literary",
+     "labelSv": "känsla",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fullständig-förbränning",
@@ -60,12 +86,20 @@
       {
        "sv": "Gasspisens blå låga visar att det är en fullständig förbränning.",
        "ja": "ガスコンロの{青|あお}い{炎|ほのお}は、{完全燃焼|かんぜんねんしょう}していることを{示|しめ}しています。"
+      },
+      {
+       "sv": "Vid fullständig förbränning bildas bara koldioxid och vatten.",
+       "ja": "{完全燃焼|かんぜんねんしょう}では、{二酸化炭素|にさんかたんそ}と{水|みず}だけができます。"
       }
      ],
      "explanation": {
       "sv": "Vid en fullständig förbränning får bränslet så mycket syre som det behöver. Allt kol i bränslet blir koldioxid och allt väte blir vatten. Det bildas nästan inget sot och ingen giftig kolmonoxid. En gasspis med blå låga är ett bra exempel.",
       "ja": "{完全燃焼|かんぜんねんしょう}では、{燃料|ねんりょう}が{必要|ひつよう}なだけの{酸素|さんそ}を{得|え}られます。{燃料|ねんりょう}の{炭素|たんそ}はすべて{二酸化炭素|にさんかたんそ}に、{水素|すいそ}はすべて{水|みず}になります。すすや{有毒|ゆうどく}な{一酸化炭素|いっさんかたんそ}はほとんどできません。{青|あお}い{炎|ほのお}のガスコンロがよい{例|れい}です。"
      },
+     "collocations": [
+      "vid fullständig förbränning",
+      "en mer fullständig förbränning"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -74,7 +108,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ofullständig-förbränning",
@@ -100,12 +138,20 @@
       {
        "sv": "En gul låga med mycket sot är ett tecken på ofullständig förbränning.",
        "ja": "{黄色|きいろ}くてすすの{出|で}る{炎|ほのお}は、{不完全燃焼|ふかんぜんねんしょう}のしるしです。"
+      },
+      {
+       "sv": "För lite luft i kaminen ger ofullständig förbränning.",
+       "ja": "ストーブの{空気|くうき}が{少|すく}なすぎると、{不完全燃焼|ふかんぜんねんしょう}が{起|お}こります。"
       }
      ],
      "explanation": {
       "sv": "Vid en ofullständig förbränning räcker inte syret till. En del av kolet blir sot, och det bildas också kolmonoxid, som är mycket giftig. Det kan hända när man eldar i ett rum med för lite luft, i en bilmotor eller i ett tält med ett gaskök. Därför är det viktigt att släppa in luft när något brinner inomhus.",
       "ja": "{不完全燃焼|ふかんぜんねんしょう}では{酸素|さんそ}が{足|た}りません。{炭素|たんそ}の{一部|いちぶ}はすすになり、とても{有毒|ゆうどく}な{一酸化炭素|いっさんかたんそ}もできます。{空気|くうき}の{少|すく}ない{部屋|へや}で{火|ひ}を{燃|も}やすとき、{車|くるま}のエンジン、ガスこんろを{使|つか}うテントの{中|なか}などで{起|お}こることがあります。そのため、{室内|しつない}で{火|ひ}を{使|つか}うときは{空気|くうき}を{入|い}れることが{大切|たいせつ}です。"
      },
+     "collocations": [
+      "vid ofullständig förbränning",
+      "orsaka ofullständig förbränning"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -114,7 +160,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kolmonoxid",
@@ -140,12 +190,20 @@
       {
        "sv": "Låt aldrig bilen gå i ett stängt garage – avgaserna innehåller kolmonoxid.",
        "ja": "{閉|し}め{切|き}ったガレージで{車|くるま}のエンジンをかけたままにしてはいけません。{排気|はいき}ガスには{一酸化炭素|いっさんかたんそ}が{含|ふく}まれています。"
+      },
+      {
+       "sv": "Kolmonoxid bildas när det finns för lite syre.",
+       "ja": "{酸素|さんそ}が{足|た}りないと、{一酸化炭素|いっさんかたんそ}ができます。"
       }
      ],
      "explanation": {
       "sv": "Kolmonoxid är farlig eftersom man varken kan se den eller känna lukten av den. Med kolmonoxid i kroppen kan blodet inte ta upp syre, och man kan bli trött, få ont i huvudet och till och med dö. Kolmonoxid bildas när något brinner med för lite luft, till exempel i en grill eller en bilmotor. Det finns särskilda larm som piper när det finns kolmonoxid i luften.",
       "ja": "{一酸化炭素|いっさんかたんそ}は、{見|み}ることもにおいを{感|かん}じることもできないので{危険|きけん}です。{血液|けつえき}が{酸素|さんそ}を{取|と}り{込|こ}むのをじゃまするため、だるくなったり{頭|あたま}が{痛|いた}くなったりし、{死|し}ぬこともあります。グリルや{車|くるま}のエンジンなどで、{空気|くうき}が{足|た}りない{状態|じょうたい}で{物|もの}が{燃|も}えるとできます。{空気中|くうきちゅう}に{一酸化炭素|いっさんかたんそ}があると{音|おと}で{知|し}らせる{警報器|けいほうき}もあります。"
      },
+     "collocations": [
+      "giftig kolmonoxid",
+      "ett larm för kolmonoxid"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -154,7 +212,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.brandtriangel",
@@ -180,12 +242,20 @@
       {
        "sv": "Brandtriangeln visar varför en eld slocknar utan syre.",
        "ja": "{燃焼|ねんしょう}の{三要素|さんようそ}の{図|ず}を{見|み}ると、{酸素|さんそ}がないと{火|ひ}が{消|き}える{理由|りゆう}がわかります。"
+      },
+      {
+       "sv": "Enligt brandtriangeln behöver en eld bränsle, syre och värme.",
+       "ja": "{燃焼|ねんしょう}の{三要素|さんようそ}によると、{火|ひ}には{燃料|ねんりょう}、{酸素|さんそ}、{熱|ねつ}が{必要|ひつよう}です。"
       }
      ],
      "explanation": {
       "sv": "Brandtriangeln är ett enkelt sätt att förstå eld. Varje hörn i triangeln är en av de tre saker som behövs: något som kan brinna, syre och tillräckligt hög temperatur. Tar man bort ett av hörnen slocknar elden. Vatten tar bort värme, en filt eller ett lock tar bort syre, och om bränslet tar slut slocknar elden av sig själv. Ordet används mest i bestämd form: brandtriangeln.",
       "ja": "「brandtriangeln」は{火|ひ}を{理解|りかい}するためのわかりやすい{方法|ほうほう}です。{三角形|さんかくけい}のそれぞれの{角|かど}が、{燃|も}えるもの、{酸素|さんそ}、{十分|じゅうぶん}に{高|たか}い{温度|おんど}という{三|みっ}つの{条件|じょうけん}を{表|あらわ}します。どれか{一|ひと}つを{取|と}り{除|のぞ}くと{火|ひ}は{消|き}えます。{水|みず}は{熱|ねつ}を{奪|うば}い、{布|ぬの}やふたは{酸素|さんそ}を{断|た}ち、{燃料|ねんりょう}がなくなれば{火|ひ}は{自然|しぜん}に{消|き}えます。ふつうは{定形|ていけい}の「brandtriangeln」の{形|かたち}で{使|つか}います。"
      },
+     "collocations": [
+      "brandtriangelns tre delar",
+      "enligt brandtriangeln"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -194,7 +264,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.antändningstemperatur",
@@ -220,12 +294,20 @@
       {
        "sv": "Papper har en antändningstemperatur på ungefär 230 grader.",
        "ja": "{紙|かみ}の{発火点|はっかてん}はおよそ 230 {度|ど}です。"
+      },
+      {
+       "sv": "När veden når sin antändningstemperatur börjar den brinna.",
+       "ja": "{薪|まき}が{発火点|はっかてん}に{達|たっ}すると、{燃|も}え{始|はじ}めます。"
       }
      ],
      "explanation": {
       "sv": "Antändningstemperaturen är olika för olika ämnen. Ett ämne börjar inte brinna förrän det har blivit så varmt. Därför kan man inte tända en stor bit ved direkt med en tändsticka, men tunna pinnar och papper blir snabbt varma nog. I brandtriangeln är det värmen som ska nå upp till antändningstemperaturen.",
       "ja": "{発火点|はっかてん}は{物質|ぶっしつ}によって{違|ちが}います。その{温度|おんど}になるまで、{物質|ぶっしつ}は{燃|も}え{始|はじ}めません。だから{大|おお}きな{薪|まき}はマッチですぐには{火|ひ}がつきませんが、{細|ほそ}い{枝|えだ}や{紙|かみ}はすぐに{十分|じゅうぶん}{熱|あつ}くなります。{燃焼|ねんしょう}の{三要素|さんようそ}では、{熱|ねつ}が{発火点|はっかてん}まで{上|あ}がることが{必要|ひつよう}です。"
      },
+     "collocations": [
+      "nå antändningstemperaturen",
+      "en låg antändningstemperatur"
+     ],
      "tags": [
       "kemi",
       "kemiska reaktioner"
@@ -234,7 +316,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kväva",
@@ -262,7 +348,15 @@
       {
        "sv": "Han kvävde elden i stekpannan med ett lock.",
        "ja": "{彼|かれ}はフライパンの{火|ひ}を、ふたをかぶせて{消|け}しました。"
+      },
+      {
+       "sv": "Kväv elden med ett lock och häll aldrig vatten på brinnande olja.",
+       "ja": "ふたをかぶせて{火|ひ}を{消|け}してください。{燃|も}えている{油|あぶら}には{決|けっ}して{水|みず}をかけないでください。"
       }
+     ],
+     "collocations": [
+      "kväva elden",
+      "kväva en brand med en brandfilt"
      ],
      "labelSv": "eld",
      "explanation": {
@@ -299,8 +393,31 @@
       "status": "ai-draft"
      },
      "order": 1
+    },
+    {
+     "id": "s.kväva.3",
+     "ja": "（{笑|わら}いなどを）こらえる",
+     "defSv": "Hålla tillbaka något, till exempel ett skratt eller en känsla.",
+     "defJa": "{笑|わら}いや{気持|きも}ちなどを{抑|おさ}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kvävde ett skratt.",
+       "ja": "{彼女|かのじょ}は{笑|わら}いをこらえました。"
+      }
+     ],
+     "labelSv": "hålla tillbaka",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

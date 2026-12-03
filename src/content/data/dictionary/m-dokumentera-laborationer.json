@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utförande",
@@ -60,7 +64,15 @@
       {
        "sv": "Under utförande skriver du vad du gjorde i rätt ordning.",
        "ja": "「{手順|てじゅん}」には、{何|なに}をしたかを{順番|じゅんばん}どおりに{書|か}きます。"
+      },
+      {
+       "sv": "I utförandet ska man skriva i den ordning man gjorde saker.",
+       "ja": "「{手順|てじゅん}」には、したことを{順番|じゅんばん}どおりに{書|か}きます。"
       }
+     ],
+     "collocations": [
+      "skriva utförandet",
+      "under rubriken utförande"
      ],
      "explanation": {
       "sv": "Utförandet ska vara så tydligt att någon annan kan göra exakt samma försök. Man skriver i den ordning man gjorde saker, ofta med nummer: först, sedan, till sist. Man skriver om det som redan har hänt, till exempel ”Vi vägde upp 5 gram salt”. Ordet betyder också hur något är gjort, till exempel en möbel i ett enkelt utförande.",
@@ -73,7 +85,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "labbrapport"
+     "labelSv": "labbrapport",
+     "order": 3
     },
     {
      "id": "s.utförande.2",
@@ -90,9 +103,33 @@
      "labelSv": "hur något är gjort",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.utförande.3",
+     "ja": "{実行|じっこう}、やり{方|かた}",
+     "defSv": "Det att man gör något som man har planerat, och hur bra man gör det.",
+     "defJa": "{計画|けいかく}したことを{実際|じっさい}に{行|おこな}うこと、またそのやり{方|かた}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Idén var bra, men utförandet var dåligt.",
+       "ja": "アイデアはよかったのですが、{実行|じっこう}がよくありませんでした。"
+      }
+     ],
+     "labelSv": "genomförande",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.felkälla",
@@ -118,7 +155,15 @@
       {
        "sv": "En felkälla var att fönstret stod öppet när vi vägde.",
        "ja": "{誤差|ごさ}の{原因|げんいん}の{一|ひと}つは、{量|はか}っているときに{窓|まど}が{開|あ}いていたことです。"
+      },
+      {
+       "sv": "Vi hittade två möjliga felkällor i försöket.",
+       "ja": "その{実験|じっけん}で、{誤差|ごさ}の{原因|げんいん}になりうるものが{二|ふた}つ{見|み}つかりました。"
       }
+     ],
+     "collocations": [
+      "möjliga felkällor",
+      "diskutera felkällor"
      ],
      "explanation": {
       "sv": "I diskussionen i en labbrapport skriver man vilka felkällor som kan ha påverkat resultatet. Det kan vara att man läste av fel, att vågen inte visade noll från början, att det blåste in i rummet eller att glaset inte var rent. Man försöker också säga hur man kan undvika felkällorna nästa gång.",
@@ -132,7 +177,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

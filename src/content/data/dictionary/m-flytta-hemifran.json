@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Många unga i Sverige flyttar hemifrån runt 20 års ålder. Den som bor kvar längre är hemmaboende.",
+      "ja": "スウェーデンの{多|おお}くの{若者|わかもの}は、20{歳|さい}ごろに{実家|じっか}を{出|で}ます。それより{長|なが}く{実家|じっか}に{住|す}み{続|つづ}ける{人|ひと}が hemmaboende です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bo-på-hotell-mamma",
@@ -62,6 +70,10 @@
       {
        "sv": "Nils bor på hotell mamma och har aldrig tvättat själv.",
        "ja": "ニルスは{実家|じっか}で{親|おや}に{何|なん}でもしてもらっていて、{自分|じぶん}で{洗濯|せんたく}をしたことがありません。"
+      },
+      {
+       "sv": "Hon bodde på hotell mamma tills hon var 25.",
+       "ja": "{彼女|かのじょ}は25{歳|さい}まで{実家|じっか}で{親|おや}に{世話|せわ}をしてもらって{暮|く}らしていました。"
       }
      ],
      "register": "informal",
@@ -79,9 +91,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Hemmaboende säger bara var man bor. Bo på hotell mamma säger också att föräldrarna gör allt arbete, och det låter skämtsamt.",
+      "ja": "hemmaboende はどこに{住|す}んでいるかだけを{言|い}います。bo på hotell mamma は、{親|おや}が{家事|かじ}を{全部|ぜんぶ}してくれることも{表|あらわ}し、{冗談|じょうだん}っぽく{聞|き}こえます。"
+     },
+     "collocations": [
+      "bo på hotell mamma",
+      "tröttna på hotell mamma"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.flyga-ur-boet",
@@ -108,6 +132,10 @@
       {
        "sv": "När barnen hade flugit ur boet blev det tyst i huset.",
        "ja": "{子|こ}どもたちが{巣立|すだ}つと、{家|いえ}の{中|なか}は{静|しず}かになりました。"
+      },
+      {
+       "sv": "Vår yngsta dotter flyger ur boet i höst.",
+       "ja": "うちの{末|すえ}の{娘|むすめ}は、この{秋|あき}に{巣立|すだ}ちます。"
       }
      ],
      "explanation": {
@@ -124,9 +152,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Flyga ur boet säger man om barnen som flyttar. Det tomma boet är hemmet som föräldrarna har kvar efteråt.",
+      "ja": "flyga ur boet は{家|いえ}を{出|で}ていく{子|こ}どもについて{言|い}います。det tomma boet は、そのあと{親|おや}に{残|のこ}された{家|いえ}のことです。"
+     },
+     "collocations": [
+      "barnen har flugit ur boet",
+      "snart flyga ur boet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ensamboende",
@@ -161,9 +201,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I Sverige är det mycket vanligt att vara ensamboende, både bland unga och äldre. Ordet kan också användas som substantiv: en ensamboende.",
+      "ja": "スウェーデンでは、{若者|わかもの}にも{高齢者|こうれいしゃ}にも{一人|ひとり}{暮|ぐ}らしがとても{多|おお}いです。この{言葉|ことば}は「en ensamboende」（{一人|ひとり}{暮|ぐ}らしの{人|ひと}）のように{名詞|めいし}としても{使|つか}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kötid",
@@ -189,6 +237,10 @@
       {
        "sv": "Med bara två års kötid är det svårt att få en lägenhet i stan.",
        "ja": "{待|ま}ち{期間|きかん}が2{年|ねん}しかないと、{町|まち}でアパートを{借|か}りるのは{難|むずか}しいです。"
+      },
+      {
+       "sv": "Hans kötid räckte till en tvåa i centrum.",
+       "ja": "{彼|かれ}の{待|ま}ち{期間|きかん}は、{中心部|ちゅうしんぶ}の2{部屋|へや}のアパートに{十分|じゅうぶん}でした。"
       }
      ],
      "explanation": {
@@ -202,9 +254,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "lång kötid",
+      "samla kötid"
+     ],
+     "labelSv": "bostad",
+     "order": 1
+    },
+    {
+     "id": "s.kötid.2",
+     "ja": "{待|ま}ち{時間|じかん}",
+     "defSv": "Den tid som man måste vänta i en kö, till exempel i telefon eller i vården.",
+     "defJa": "{電話|でんわ}や{医療|いりょう}などで、{順番|じゅんばん}を{待|ま}たなければならない{時間|じかん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kötiden i telefon är just nu tjugo minuter.",
+       "ja": "{電話|でんわ}の{待|ま}ち{時間|じかん}は、{今|いま}20{分|ぷん}です。"
+      }
+     ],
+     "labelSv": "att vänta",
+     "level": "B1",
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.andrahandskontrakt",
@@ -230,6 +311,10 @@
       {
        "sv": "Maja fick ett andrahandskontrakt på ett år.",
        "ja": "マヤは1{年間|ねんかん}の{又貸|またが}し{契約|けいやく}を{結|むす}びました。"
+      },
+      {
+       "sv": "Andrahandskontraktet gick ut i juni, och hon fick flytta igen.",
+       "ja": "{又貸|またが}しの{契約|けいやく}は6{月|がつ}に{切|き}れて、{彼女|かのじょ}はまた{引|ひ}っ{越|こ}さなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -243,9 +328,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hyra med andrahandskontrakt",
+      "ett andrahandskontrakt på ett år"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dela-lägenhet",
@@ -286,7 +379,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bostadsbidrag",
@@ -312,6 +409,10 @@
       {
        "sv": "Hon söker bostadsbidrag från Försäkringskassan.",
        "ja": "{彼女|かのじょ}は{社会保険庁|しゃかいほけんちょう}に{住宅手当|じゅうたくてあて}を{申請|しんせい}します。"
+      },
+      {
+       "sv": "Efter att han fick jobbet fick han inget bostadsbidrag längre.",
+       "ja": "{仕事|しごと}が{決|き}まってから、{彼|かれ}はもう{住宅|じゅうたく}{手当|てあて}をもらえなくなりました。"
       }
      ],
      "explanation": {
@@ -325,9 +426,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "söka bostadsbidrag",
+      "få bostadsbidrag"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.begagnad",
@@ -367,9 +476,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Begagnade saker är billigare än nya och bra för miljön. Man köper dem till exempel på loppis eller på nätet.",
+      "ja": "{中古|ちゅうこ}の{物|もの}は{新品|しんぴん}より{安|やす}くて、{環境|かんきょう}にもいいです。たとえばフリーマーケットやネットで{買|か}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vuxenpoäng",
@@ -395,6 +512,10 @@
       {
        "sv": "Hon fick vuxenpoäng när hon betalade hyran i tid.",
        "ja": "{家賃|やちん}を{期限|きげん}どおりに{払|はら}って、{彼女|かのじょ}は{大人|おとな}ポイントをもらいました。"
+      },
+      {
+       "sv": "Fem vuxenpoäng till mig, jag har bokat tid hos tandläkaren!",
+       "ja": "{歯医者|はいしゃ}の{予約|よやく}をしたから、{私|わたし}に{大人|おとな}ポイント5{点|てん}！"
       }
      ],
      "register": "informal",
@@ -409,9 +530,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "samla vuxenpoäng",
+      "få vuxenpoäng"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

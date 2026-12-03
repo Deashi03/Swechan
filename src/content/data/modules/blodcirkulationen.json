@@ -1,11 +1,11 @@
 {
  "id": "m.blodcirkulationen",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Blodcirkulationen",
  "titleJa": "{血液循環|けつえきじゅんかん}",
- "descriptionSv": "Blodcirkulationen: blodomlopp, cirkulera, blodtryck, högt blodtryck, vilopuls, röd blodkropp, vit blodkropp, blodplätt, levra sig, blodgrupp, ge blod, blodgivare, blodbrist, svimma och kall om händerna.",
- "descriptionJa": "{血液循環|けつえきじゅんかん}：{血液循環|けつえきじゅんかん}、{循環|じゅんかん}する、{血圧|けつあつ}、{高血圧|こうけつあつ}、{安静時|あんせいじ}{心拍数|しんぱくすう}、{赤血球|せっけっきゅう}、{白血球|はっけっきゅう}、{血小板|けっしょうばん}、{血|ち}が{固|かた}まる、{血液型|けつえきがた}、{献血|けんけつ}する、{献血者|けんけつしゃ}、{貧血|ひんけつ}、{気絶|きぜつ}する、{手|て}が{冷|つめ}たい。",
+ "descriptionSv": "Lär dig hur blodet går runt i kroppen och vad de olika delarna av blodet gör. Du lär dig också prata om blodtryck och puls och om att ge blod.",
+ "descriptionJa": "{血液|けつえき}が{体|からだ}の{中|なか}をどのように{巡|めぐ}るか、{血液|けつえき}のそれぞれの{成分|せいぶん}が{何|なに}をするかを{学|まな}びます。{血圧|けつあつ}や{脈|みゃく}、{献血|けんけつ}についても{話|はな}せるようになります。",
  "categoryId": "R02-A01-T05",
  "tags": [
   "kropp",
@@ -83,9 +83,9 @@
  "reading": {
   "titleSv": "På blodcentralen",
   "paragraphs": [
-   "Erik har bestämt sig för att ge blod för första gången. På blodcentralen får han veta sin blodgrupp: 0.",
+   "Erik ska ge blod för första gången. Han har redan lämnat prover på blodcentralen och fått veta sin blodgrupp: 0.",
    "– Bra, det är vanligt och behövs mycket, säger sköterskan. Hon mäter hans blodtryck och hans vilopuls. Han har inte högt blodtryck.",
-   "Medan blodet tas förklarar hon: – Blodet cirkulerar runt i kroppen. Ett varv i blodomloppet tar ungefär en minut. Röda blodkroppar för syre, vita blodkroppar skyddar mot sjukdomar, och blodplättar gör att blodet levrar sig när man får ett sår.",
+   "Medan blodet tas förklarar hon: – Blodet cirkulerar runt i kroppen hela tiden. Den vägen kallas blodomloppet. Röda blodkroppar för syre, vita blodkroppar skyddar mot sjukdomar, och blodplättar gör att blodet levrar sig när man får ett sår.",
    "Erik blir lite blek. – Om du känner att du ska svimma, säg till, säger sköterskan. Hon ger honom saft och en bulle.",
    "Hans syster kan inte ge blod, för hon har blodbrist. Hon är också ofta kall om händerna.",
    "Efter en vecka får Erik ett sms: hans blod har hjälpt en patient. Nu är han stolt blodgivare."
@@ -156,8 +156,18 @@
    }
   ],
   "factSources": [
-   "Röda blodkroppar transporterar syre, vita blodkroppar försvarar kroppen och blodplättar får blodet att levra sig; i vila tar ett varv i blodomloppet ungefär en minut (1177 Vårdguiden: blodet, hjärtat och blodomloppet).",
-   "Blodgrupp 0 är en av de två vanligaste blodgrupperna i Sverige (GeBlod.nu)."
+   {
+    "text": "Röda blodkroppar för syre från lungorna, vita blodkroppar försvarar kroppen mot infektioner och blodplättar får blodet att levra sig.",
+    "source": "1177: Blodet (Så fungerar kroppen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Blodgrupp 0 är vanlig i Sverige: den är näst vanligast, efter blodgrupp A.",
+    "source": "1177: Blodgrupper (Så fungerar kroppen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -168,5 +178,6 @@
    "Pratar man om blodgrupp och personlighet i Sverige?",
    "Är du ofta kall om händerna?"
   ]
- }
+ },
+ "standard": 2
 }

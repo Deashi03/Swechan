@@ -1,11 +1,11 @@
 {
  "id": "m.resonans",
- "contentVersion": 3,
- "updatedAt": "2026-11-26",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Resonans",
  "titleJa": "{共振|きょうしん}と{共鳴|きょうめい}",
- "descriptionSv": "Resonans: egenfrekvens, resonans, i takt, förstärka, stämgaffel, resonanslåda, sträng, stämma, stående våg, nod, buk, vinglas, spricka, tvättmaskin, hängbro och rasa.",
- "descriptionJa": "{共振|きょうしん}と{共鳴|きょうめい}：{固有振動数|こゆうしんどうすう}、{共振|きょうしん}、リズムに{合|あ}わせて、{強|つよ}める、{音叉|おんさ}、{共鳴箱|きょうめいばこ}、{弦|げん}、{調律|ちょうりつ}する、{定常波|ていじょうは}、{節|ふし}、{腹|はら}、ワイングラス、ひびが{入|はい}る、{洗濯機|せんたくき}、{吊|つ}り{橋|ばし}、{崩|くず}れ{落|お}ちる。",
+ "descriptionSv": "Lär dig vad resonans är och varför små knuffar i rätt takt kan ge stora svängningar. Du ser hur det fungerar i en gunga, ett piano och en tvättmaskin, och varför man måste tänka på resonans när man bygger broar.",
+ "descriptionJa": "{共振|きょうしん}とは{何|なに}か、ちょうどよいリズムの{小|ちい}さな{力|ちから}が{大|おお}きな{揺|ゆ}れを{生|う}む{理由|りゆう}を{学|まな}びます。ブランコ、ピアノ、{洗濯機|せんたくき}でのしくみと、{橋|はし}を{造|つく}るときに{共振|きょうしん}を{考|かんが}えなければならない{理由|りゆう}がわかります。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -87,10 +87,10 @@
  "reading": {
   "titleSv": "När små knuffar blir stora",
   "paragraphs": [
-   "Det är lördag, och Kenta vill gunga. Hans pappa Hiro knuffar bara lite, men han gör det i takt med gungan, precis när den vänder. Snart åker Kenta riktigt högt. – Det här kallas resonans, säger Hiro. Gungan har en egenfrekvens, och små knuffar i samma takt förstärker svängningen.",
-   "På eftermiddagen kommer en man för att stämma deras gamla piano. Han slår på en stämgaffel och ställer den på en resonanslåda. Ljudet blir mycket starkare. Sedan drar han åt varje sträng tills den låter exakt rätt.",
+   "Det är lördag, och Takeshi vill gunga. Hans pappa Hiroshi knuffar bara lite, men han gör det i takt med gungan, precis när den vänder. Snart åker Takeshi riktigt högt. – Det här kallas resonans, säger Hiroshi. Gungan har en egenfrekvens, och små knuffar i samma takt förstärker svängningen.",
+   "På eftermiddagen kommer en man för att stämma deras gamla piano. Han slår på en stämgaffel och ställer den på en resonanslåda. Ljudet blir mycket starkare. Sedan spänner han varje sträng lite mer eller lite mindre, tills den låter exakt rätt.",
    "– Om man knäpper på en sträng bildas en stående våg, förklarar han. Vid noderna står strängen helt still, och vid bukarna svänger den mest. Han berättar också att en skicklig sångare kan få ett vinglas att spricka, om hon sjunger precis på glasets egenfrekvens.",
-   "På kvällen centrifugerar tvättmaskinen. Vid ett visst varvtal börjar den skaka kraftigt och flytta sig på golvet, men sedan blir den lugn igen. – Resonans igen, skrattar Hiro.",
+   "På kvällen centrifugerar tvättmaskinen. Vid ett visst varvtal börjar den skaka kraftigt och flytta sig på golvet, men sedan blir den lugn igen. – Resonans igen, skrattar Hiroshi.",
    "Resonans kan också vara farligt. Därför brukar soldater inte gå i takt över en hängbro. År 1831 rasade en hängbro i England när soldater marscherade i takt över den. I dag bygger man broar så att de inte svänger med för mycket."
   ],
   "questions": [
@@ -98,7 +98,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "cause",
-    "promptSv": "Varför åker Kenta högt fast pappa bara knuffar lite?",
+    "promptSv": "Varför åker Takeshi högt fast pappa bara knuffar lite?",
     "options": [
      "Han knuffar mycket hårt",
      "Det blåser mycket",
@@ -106,7 +106,7 @@
      "Han knuffar i takt med gungan"
     ],
     "correctIndex": 3,
-    "explanationSv": "Hans pappa Hiro knuffar bara lite, men han gör det i takt med gungan, precis när den vänder.",
+    "explanationSv": "Hans pappa Hiroshi knuffar bara lite, men han gör det i takt med gungan, precis när den vänder.",
     "explanationJa": "ブランコのリズムに{合|あ}わせて{押|お}しているからです。"
    },
    {
@@ -159,9 +159,24 @@
    }
   ],
   "factSources": [
-   "Broughton Suspension Bridge i Salford, England, rasade 1831 när soldater marscherade i takt över den; sedan dess bryter soldater takten på broar (Encyclopaedia Britannica; Nationalencyklopedin, resonans).",
-   "Ett vinglas kan spricka av en ton på glasets egenfrekvens om ljudet är tillräckligt starkt (Nationalencyklopedin, resonans).",
-   "Stämgafflar med 440 Hz används som referenston (Nationalencyklopedin, stämgaffel)."
+   {
+    "text": "Broughton Suspension Bridge i Salford i England rasade år 1831 när soldater marscherade i takt över den. Sedan dess bryter soldater takten på broar.",
+    "source": "Encyclopædia Britannica, ”Broughton Suspension Bridge”; Nationalencyklopedin, uppslaget ”resonans”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett vinglas kan spricka av en ton på glasets egenfrekvens, om ljudet är tillräckligt starkt.",
+    "source": "Nationalencyklopedin, uppslaget ”resonans”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tonen A med frekvensen 440 Hz är standardton för stämning, och stämgafflar med 440 Hz är vanliga.",
+    "source": "ISO 16 (standardton för stämning); Nationalencyklopedin, uppslaget ”stämgaffel”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +187,6 @@
    "Tror du att man verkligen kan sjunga sönder ett glas?",
    "Varför är det viktigt att tänka på resonans när man bygger broar?"
   ]
- }
+ },
+ "standard": 2
 }

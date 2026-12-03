@@ -24,6 +24,10 @@
       {
        "sv": "Elektronskalet längst in har plats för två elektroner.",
        "ja": "いちばん{内側|うちがわ}の{電子殻|でんしかく}には、{電子|でんし}が{二|ふた}つ{入|はい}ります。"
+      },
+      {
+       "sv": "När elektronskalet längst ut är fullt, reagerar atomen nästan aldrig med andra atomer.",
+       "ja": "いちばん{外側|そとがわ}の{電子殻|でんしかく}がいっぱいだと、その{原子|げんし}はほかの{原子|げんし}とほとんど{反応|はんのう}しません。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "elektronskalet längst ut",
+      "fylla ett elektronskal"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.valenselektron",
@@ -64,6 +76,10 @@
       {
        "sv": "Väte har bara en valenselektron.",
        "ja": "{水素|すいそ}には{価電子|かでんし}が{一|ひと}つしかありません。"
+      },
+      {
+       "sv": "Atomer med lika många valenselektroner reagerar på liknande sätt.",
+       "ja": "{価電子|かでんし}の{数|かず}が{同|おな}じ{原子|げんし}は、{似|に}たような{反応|はんのう}をします。"
       }
      ],
      "explanation": {
@@ -76,9 +92,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "antalet valenselektroner",
+      "dela valenselektroner"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvanttal",
@@ -97,13 +121,17 @@
     {
      "id": "s.kvanttal.1",
      "ja": "{量子数|りょうしすう}",
-     "defSv": "Ett heltal som beskriver en elektron i en atom, till exempel vilket elektronskal den är i.",
-     "defJa": "{原子|げんし}の{中|なか}の{電子|でんし}を{表|あらわ}す{整数|せいすう}。たとえば、どの{電子殻|でんしかく}にいるかを{示|しめ}す。",
+     "defSv": "Ett tal som beskriver en elektron i en atom, till exempel vilket elektronskal den är i.",
+     "defJa": "{原子|げんし}の{中|なか}の{電子|でんし}を{表|あらわ}す{数|かず}。たとえば、どの{電子殻|でんしかく}にいるかを{示|しめ}す。",
      "concept": false,
      "examples": [
       {
        "sv": "Elektroner i skalet längst in har kvanttalet 1.",
        "ja": "いちばん{内側|うちがわ}の{殻|かく}にある{電子|でんし}の{量子数|りょうしすう}は1です。"
+      },
+      {
+       "sv": "Ju högre kvanttalet är, desto längre från kärnan finns elektronen.",
+       "ja": "{量子数|りょうしすう}が{大|おお}きいほど、{電子|でんし}は{原子核|げんしかく}から{遠|とお}くにあります。"
       }
      ],
      "explanation": {
@@ -116,9 +144,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kvanttalet 1",
+      "elektronens kvanttal"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.grundtillstånd",
@@ -144,6 +180,10 @@
       {
        "sv": "Efter en kort stund faller atomen tillbaka till grundtillståndet.",
        "ja": "しばらくすると、{原子|げんし}は{基底状態|きていじょうたい}に{戻|もど}ります。"
+      },
+      {
+       "sv": "En atom i grundtillståndet sänder inte ut något ljus.",
+       "ja": "{基底状態|きていじょうたい}にある{原子|げんし}は、{光|ひかり}を{出|だ}しません。"
       }
      ],
      "explanation": {
@@ -156,9 +196,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i grundtillståndet",
+      "tillbaka till grundtillståndet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvantsprång",
@@ -184,6 +232,10 @@
       {
        "sv": "Vid varje kvantsprång nedåt sänder elektronen ut ljus.",
        "ja": "{電子|でんし}は{下|した}への{量子飛躍|りょうしひやく}のたびに{光|ひかり}を{出|だ}します。"
+      },
+      {
+       "sv": "När elektronen gör ett kvantsprång uppåt tar den upp energi.",
+       "ja": "{電子|でんし}が{上|うえ}へ{量子飛躍|りょうしひやく}するとき、エネルギーを{吸収|きゅうしゅう}します。"
       }
      ],
      "explanation": {
@@ -196,9 +248,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i fysik",
+     "order": 2,
+     "collocations": [
+      "ett kvantsprång uppåt",
+      "ett kvantsprång nedåt"
+     ]
+    },
+    {
+     "id": "s.kvantsprång.2",
+     "ja": "{飛躍的|ひやくてき}な{進歩|しんぽ}",
+     "defSv": "En mycket stor och plötslig förbättring.",
+     "defJa": "とても{大|おお}きく、{急|きゅう}な{進歩|しんぽ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den nya medicinen var ett kvantsprång för patienterna.",
+       "ja": "その{新|あたら}しい{薬|くすり}は、{患者|かんじゃ}にとって{飛躍的|ひやくてき}な{進歩|しんぽ}でした。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sända-ut",
@@ -225,6 +307,10 @@
       {
        "sv": "Lampan sänder ut ett starkt ljus.",
        "ja": "ランプは{強|つよ}い{光|ひかり}を{出|だ}しています。"
+      },
+      {
+       "sv": "Solen har sänt ut ljus och värme i miljarder år.",
+       "ja": "{太陽|たいよう}は{何十億年|なんじゅうおくねん}も{光|ひかり}と{熱|ねつ}を{出|だ}し{続|つづ}けてきました。"
       }
      ],
      "explanation": {
@@ -241,9 +327,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sända ut ljus",
+      "sända ut strålning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.spinn",
@@ -269,6 +363,10 @@
       {
        "sv": "En elektron kan ha spinn upp eller spinn ner.",
        "ja": "{電子|でんし}のスピンには「{上向|うわむ}き」と「{下向|したむ}き」があります。"
+      },
+      {
+       "sv": "Två elektroner på samma plats i atomen måste ha olika spinn.",
+       "ja": "{原子|げんし}の{中|なか}の{同|おな}じ{場所|ばしょ}にある{二|ふた}つの{電子|でんし}は、スピンが{違|ちが}っていなければなりません。"
       }
      ],
      "explanation": {
@@ -281,9 +379,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "spinn upp",
+      "elektronens spinn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.jon",
@@ -309,6 +415,10 @@
       {
        "sv": "I havet finns det många joner.",
        "ja": "{海|うみ}にはたくさんのイオンがあります。"
+      },
+      {
+       "sv": "När en atom lämnar ifrån sig en elektron blir den en positiv jon.",
+       "ja": "{原子|げんし}が{電子|でんし}を{一|ひと}つ{手放|てばな}すと、プラスのイオンになります。"
       }
      ],
      "explanation": {
@@ -321,9 +431,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en positiv jon",
+      "en negativ jon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fyrverkeri",
@@ -357,9 +475,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "raketer",
+     "order": 1
+    },
+    {
+     "id": "s.fyrverkeri.2",
+     "ja": "（{花火|はなび}のように）{華|はな}やかなもの",
+     "defSv": "Något som är mycket färgglatt eller spännande, med mycket på en gång.",
+     "defJa": "{色|いろ}とりどりで{楽|たの}しく、たくさんのことが{一度|いちど}に{起|お}こるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Matchen blev ett fyrverkeri av mål.",
+       "ja": "その{試合|しあい}は、ゴールが{次々|つぎつぎ}に{生|う}まれる{花火|はなび}のような{試合|しあい}になりました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

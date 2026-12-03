@@ -1,11 +1,11 @@
 {
  "id": "m.elektrisk-laddning",
- "contentVersion": 7,
- "updatedAt": "2026-11-28",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-03",
  "titleSv": "Elektrisk laddning",
  "titleJa": "{電荷|でんか}",
- "descriptionSv": "Elektrisk laddning: laddning, atom, atomkärna, proton, elektron, neutral, statisk elektricitet, gnugga, ballong, ylletröja, attrahera, repellera, gnista, få en stöt, jorda, elektroskop och Coulombs lag.",
- "descriptionJa": "{電荷|でんか}：{電荷|でんか}、{原子|げんし}、{原子核|げんしかく}、{陽子|ようし}、{電子|でんし}、{中性|ちゅうせい}の、{静電気|せいでんき}、こする、{風船|ふうせん}、ウールのセーター、{引|ひ}きつける、{反発|はんぱつ}する、{火花|ひばな}、{感電|かんでん}する、アースする、{検電器|けんでんき}、クーロンの{法則|ほうそく}。",
+ "descriptionSv": "Lär dig hur atomer kan få positiv eller negativ laddning, varför olika laddningar attraherar och lika laddningar repellerar varandra, och varför man får en stöt av statisk elektricitet en torr vinterdag.",
+ "descriptionJa": "{原子|げんし}がどのようにプラスやマイナスの{電荷|でんか}をもつのか、なぜ{異|こと}なる{電荷|でんか}は{引|ひ}きつけ{合|あ}い、{同|おな}じ{電荷|でんか}は{反発|はんぱつ}し{合|あ}うのか、そして{乾燥|かんそう}した{冬|ふゆ}の{日|ひ}になぜ{静電気|せいでんき}でビリッとくるのかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -93,7 +93,7 @@
    "Det är januari, och luften inomhus är mycket torr. När Sara drar av sig sin ylletröja står håret rakt ut åt alla håll. – Statisk elektricitet, säger hennes mamma och skrattar.",
    "Allt omkring oss består av atomer. I mitten av en atom finns atomkärnan med protoner, som har positiv laddning. Runt kärnan finns elektroner, som har negativ laddning. Oftast finns det lika många av båda. Då är föremålet neutralt.",
    "När man gnuggar två material mot varandra kan elektroner gå över från det ena till det andra. Sara gnuggar en ballong mot tröjan. Ballongen får fler elektroner och får negativ laddning. Nu fastnar den på väggen. Olika laddningar attraherar varandra.",
-   "Hennes lillebror Leo gnuggar två ballonger och håller dem nära varandra. De vill inte vara nära varandra – de repellerar varandra, eftersom båda har negativ laddning. Sedan går Leo över mattan och tar i dörrhandtaget. Han ser en liten gnista och får en stöt.",
+   "Hennes lillebror Olle gnuggar två ballonger och håller dem nära varandra. Ballongerna trycks isär – de repellerar varandra, eftersom båda har negativ laddning. Sedan går Olle över mattan och tar i dörrhandtaget. Han ser en liten gnista och får en stöt.",
    "I skolan nästa dag visar läraren ett elektroskop. Hon berättar att Coulombs lag beskriver hur stark kraften är mellan två laddningar. Hon förklarar också att tvättmaskiner och spisar är jordade, så att laddningen kan gå ner i marken i stället för genom en människa. En kam av plast kan hålla kvar sin laddning länge."
   ],
   "questions": [
@@ -131,7 +131,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "cause",
-    "promptSv": "Varför repellerar Leos två ballonger varandra?",
+    "promptSv": "Varför repellerar Olles två ballonger varandra?",
     "options": [
      "Båda är neutrala",
      "Den ena är av plast",
@@ -146,7 +146,7 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Leo fick en stöt när han tog i dörrhandtaget.",
+    "statementSv": "Olle fick en stöt när han tog i dörrhandtaget.",
     "correct": true,
     "explanationSv": "Han ser en liten gnista och får en stöt.",
     "explanationJa": "{小|ちい}さな{火花|ひばな}が{見|み}えて、ビリッときました。"
@@ -162,9 +162,30 @@
    }
   ],
   "factSources": [
-   "Protoner har positiv laddning och elektroner negativ laddning; lika laddningar repellerar och olika laddningar attraherar varandra.",
-   "Coulombs lag: kraften är proportionell mot laddningarna och omvänt proportionell mot kvadraten på avståndet.",
-   "Statisk elektricitet är vanligare när luften är torr, till exempel inomhus på vintern."
+   {
+    "text": "Protoner har positiv laddning och elektroner negativ laddning; lika laddningar repellerar och olika laddningar attraherar varandra.",
+    "source": "Nationalencyklopedin, uppslaget ”elektrisk laddning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Coulombs lag: kraften är proportionell mot laddningarna och omvänt proportionell mot kvadraten på avståndet.",
+    "source": "Nationalencyklopedin, uppslaget ”Coulombs lag”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Statisk elektricitet är vanligare när luften är torr, till exempel inomhus på vintern.",
+    "source": "Nationalencyklopedin, uppslaget ”statisk elektricitet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En ballong som gnuggas mot ull tar upp elektroner och blir negativt laddad.",
+    "source": "Nationalencyklopedin, uppslaget ”triboelektricitet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +196,6 @@
    "Varför tror du att det är vanligare på vintern?",
    "Vilka apparater hemma hos dig är jordade?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -26,6 +26,10 @@
        "ja": "7は{整数|せいすう}ですが、3と2{分|ぶん}の1は{整数|せいすう}ではありません。"
       }
      ],
+     "explanation": {
+      "sv": "Tal som 5 och 100 är heltal, och tal under noll som −3 är det också. Noll är också ett heltal. Men 2,5 och en halv är inte heltal.",
+      "ja": "5や100のような{数|かず}は{整数|せいすう}で、−3のような0より{小|ちい}さい{数|かず}も{整数|せいすう}です。0も{整数|せいすう}です。でも、2,5 や2{分|ぶん}の1は{整数|せいすう}ではありません。"
+     },
      "tags": [
       "matematik",
       "tal"
@@ -34,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.naturligt-tal",
@@ -62,6 +70,10 @@
        "ja": "{自然数|しぜんすう}はどこまでも{続|つづ}きます。"
       }
      ],
+     "explanation": {
+      "sv": "De naturliga talen är 0, 1, 2, 3 och så vidare. Man använder dem när man räknar saker, och de tar aldrig slut. Tal under noll och tal med komma är inte naturliga tal.",
+      "ja": "{自然数|しぜんすう}は0、1、2、3…と{続|つづ}く{数|かず}です。ものを{数|かぞ}えるときに{使|つか}い、{終|お}わりがありません。0より{小|ちい}さい{数|かず}や{小数|しょうすう}は{自然数|しぜんすう}ではありません。"
+     },
      "usageNote": {
       "sv": "I svensk skola räknas 0 som ett naturligt tal.",
       "ja": "スウェーデンの{学校|がっこう}では0も{自然数|しぜんすう}に{含|ふく}めます。{日本|にほん}の{学校|がっこう}ではふつう1から{始|はじ}めるので、{注意|ちゅうい}しましょう。"
@@ -74,7 +86,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grundtal",
@@ -102,6 +118,10 @@
        "ja": "「3」は{基数|きすう}ですが、「3{番目|ばんめ}」は{序数|じょすう}です。"
       }
      ],
+     "explanation": {
+      "sv": "Grundtal svarar på frågan hur många: en, två, tre. Ordningstal svarar på frågan vilken i ordningen: första, andra, tredje. I vardagen säger man oftast bara tal.",
+      "ja": "{基数|きすう}は「いくつ」に{答|こた}える{数|かず}です（1、2、3）。{序数|じょすう}は「{何番目|なんばんめ}」に{答|こた}えます（1{番目|ばんめ}、2{番目|ばんめ}、3{番目|ばんめ}）。ふだんはたいてい{単|たん}に「tal（{数|かず}）」と{言|い}います。"
+     },
      "tags": [
       "matematik",
       "tal"
@@ -110,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ental",
@@ -138,15 +162,44 @@
        "ja": "36の{一|いち}の{位|くらい}は6です。"
       }
      ],
+     "explanation": {
+      "sv": "Ental är den minsta platsen i ett heltal. Siffran längst till höger visar hur många ental det finns: i 47 finns det sju ental. Tio ental blir ett tiotal.",
+      "ja": "{一|いち}の{位|くらい}は{整数|せいすう}のいちばん{小|ちい}さい{位|くらい}です。いちばん{右|みぎ}の{数字|すうじ}が{一|いち}がいくつあるかを{表|あらわ}し、47では{一|いち}が7つです。{一|いち}が10{個|こ}で{十|じゅう}が1つになります。"
+     },
+     "labelSv": "i ett tal",
      "tags": [
       "matematik",
       "tal"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ental.2",
+     "ja": "（{文法|ぶんぽう}の）{単数|たんすう}",
+     "defSv": "Den form av ett ord som visar att det bara är en, till exempel bok och inte böcker.",
+     "defJa": "ものが1つだけであることを{表|あらわ}す{語|ご}の{形|かたち}。たとえば böcker ではなく bok。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skriv ordet i ental: en bok, inte böcker.",
+       "ja": "{単数|たんすう}で{書|か}きなさい：böcker ではなく en bok。"
+      }
+     ],
+     "labelSv": "grammatik",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hundratal",
@@ -195,6 +248,10 @@
        "ja": "608は{百|ひゃく}の{位|くらい}が6、{十|じゅう}の{位|くらい}が0、{一|いち}の{位|くらい}が8です。"
       }
      ],
+     "explanation": {
+      "sv": "Ett hundratal i matematik är en grupp på hundra, alltså tio tiotal. Den tredje siffran från höger visar hur många hundratal det finns. I 352 finns det tre hundratal.",
+      "ja": "{算数|さんすう}の「hundratal」は100のまとまりで、{十|じゅう}が10{個|こ}{分|ぶん}です。{右|みぎ}から3{番目|ばんめ}の{数字|すうじ}が{百|ひゃく}の{数|かず}を{表|あらわ}します。352には{百|ひゃく}が3つあります。"
+     },
      "labelSv": "i ett tal",
      "tags": [
       "matematik",
@@ -204,7 +261,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tusental",
@@ -253,6 +314,10 @@
        "ja": "2026は{千|せん}の{位|くらい}が2です。"
       }
      ],
+     "explanation": {
+      "sv": "Ett tusental är en grupp på tusen, alltså tio hundratal. Den fjärde siffran från höger visar hur många tusental det finns. I 4 352 finns det fyra tusental.",
+      "ja": "「tusental」は1000のまとまりで、{百|ひゃく}が10{個|こ}{分|ぶん}です。{右|みぎ}から4{番目|ばんめ}の{数字|すうじ}が{千|せん}の{数|かず}を{表|あらわ}します。4352には{千|せん}が4つあります。"
+     },
      "labelSv": "i ett tal",
      "tags": [
       "matematik",
@@ -262,7 +327,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.positionssystem",
@@ -288,7 +357,15 @@
       {
        "sv": "I vårt positionssystem betyder 5 i talet 50 fem tiotal.",
        "ja": "{私|わたし}たちの{位取|くらいど}り{記数法|きすうほう}では、50の5は{十|じゅう}が5つという{意味|いみ}です。"
+      },
+      {
+       "sv": "Datorer räknar i ett positionssystem med bara två siffror, 0 och 1.",
+       "ja": "コンピューターは、0と1の2つの{数字|すうじ}だけを{使|つか}う{位取|くらいど}り{記数法|きすうほう}で{計算|けいさん}します。"
       }
+     ],
+     "collocations": [
+      "vårt positionssystem",
+      "ett positionssystem med tio siffror"
      ],
      "explanation": {
       "sv": "I ett positionssystem är det platsen som bestämmer vad en siffra är värd. I talet 555 betyder den första femman fem hundratal, den andra fem tiotal och den sista fem ental. Vi använder ett positionssystem med tio siffror, från 0 till 9. Nollan behövs för att visa en tom plats, som i 205.",
@@ -302,7 +379,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ensiffrig",
@@ -329,6 +410,10 @@
        "ja": "その{子|こ}はもう1{桁|けた}の{数|かず}を2つ{足|た}すことができます。"
       }
      ],
+     "explanation": {
+      "sv": "Ett ensiffrigt tal har bara en siffra. Talen 0 till 9 är ensiffriga, men 10 har två siffror. Ordet kommer från en och siffra.",
+      "ja": "1{桁|けた}の{数|かず}は{数字|すうじ}が1つだけです。0から9までは1{桁|けた}ですが、10は{数字|すうじ}が2つあります。「en（1）」と「siffra（{数字|すうじ}）」からできた{言葉|ことば}です。"
+     },
      "tags": [
       "matematik",
       "tal"
@@ -337,7 +422,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.talföljd",
@@ -365,6 +454,10 @@
        "ja": "5、10、15、20という{数列|すうれつ}の{次|つぎ}の{数|かず}は{何|なん}ですか。"
       }
      ],
+     "explanation": {
+      "sv": "I en talföljd kommer talen i en bestämd ordning, ofta efter en regel. I talföljden 3, 6, 9, 12 blir varje tal tre större. Man kan fråga vilket tal som kommer sedan.",
+      "ja": "{数列|すうれつ}では、{数|かず}が{決|き}まった{順番|じゅんばん}で、たいていある{決|き}まりに{従|したが}って{並|なら}びます。3、6、9、12という{数列|すうれつ}では、{数|かず}が3ずつ{大|おお}きくなります。{次|つぎ}にどの{数|かず}が{来|く}るかを{考|かんが}えることができます。"
+     },
      "tags": [
       "matematik",
       "tal"
@@ -373,7 +466,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.romersk-siffra",
@@ -409,7 +506,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räkna-baklänges",
@@ -449,7 +550,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

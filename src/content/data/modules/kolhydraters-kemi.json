@@ -1,11 +1,11 @@
 {
  "id": "m.kolhydraters-kemi",
- "contentVersion": 6,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Kolhydraters kemi",
  "titleJa": "{炭水化物|たんすいかぶつ}の{化学|かがく}",
- "descriptionSv": "Kolhydraters kemi: fotosyntes, kolhydrat, druvsocker, fruktsocker, sockerbeta, sackaros, laktos, stärkelse, potatismjöl, cellulosa, fiber, jodlösning, saliv, enzym, spjälka, blodsocker och karamellisera.",
- "descriptionJa": "{炭水化物|たんすいかぶつ}の{化学|かがく}：{光合成|こうごうせい}、{炭水化物|たんすいかぶつ}、ブドウ{糖|とう}、{果糖|かとう}、テンサイ、ショ{糖|とう}、{乳糖|にゅうとう}、でんぷん、ジャガイモでんぷん、セルロース、{食物繊維|しょくもつせんい}、ヨウ{素|そ}{液|えき}、{唾液|だえき}、{酵素|こうそ}、{分解|ぶんかい}する、{血糖|けっとう}、カラメル{化|か}する。",
+ "descriptionSv": "Lär dig hur växterna bildar druvsocker, hur socker, stärkelse och cellulosa hänger ihop och hur man med jodlösning och saliv visar vad som händer med kolhydraterna.",
+ "descriptionJa": "{植物|しょくぶつ}がブドウ{糖|とう}をどのようにつくるのか、{砂糖|さとう}、でんぷん、セルロースがどうつながっているのか、そしてヨウ{素|そ}{液|えき}や{唾液|だえき}で{炭水化物|たんすいかぶつ}に{何|なに}が{起|お}こるかを{確|たし}かめる{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
@@ -162,11 +162,30 @@
    }
   ],
   "factSources": [
-   "Växter bildar glukos (druvsocker) vid fotosyntes. Sackaros är en disackarid av glukos och fruktos; svenskt socker framställs av sockerbetor, främst i Skåne.",
-   "Stärkelse och cellulosa är polysackarider av glukos med olika bindningar; människan saknar enzym för att bryta ner cellulosa. Potatismjöl är potatisstärkelse.",
-   "Jodlösning färgas blåsvart av stärkelse. Amylas i saliven spjälkar stärkelse till mindre sockerarter.",
-   "Vid karamellisering bryts socker ner av värme och bildar nya bruna ämnen.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Växter bildar glukos (druvsocker) vid fotosyntes. Sackaros är en disackarid av glukos och fruktos. Svenskt socker framställs av sockerbetor, som främst odlas i Skåne.",
+    "source": "Nationalencyklopedin, uppslagen ”fotosyntes” och ”sackaros”; Jordbruksverket, om sockerbetsodling",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Stärkelse och cellulosa är polysackarider av glukos med olika bindningar; människan saknar enzym för att bryta ner cellulosa. Potatismjöl är potatisstärkelse.",
+    "source": "Nationalencyklopedin, uppslagen ”stärkelse” och ”cellulosa”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jodlösning färgas blåsvart av stärkelse. Amylas i saliven spjälkar stärkelse till mindre sockerarter.",
+    "source": "Nationalencyklopedin, uppslagen ”jodstärkelsereaktion” och ”amylas”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid karamellisering bryts socker ner av värme och bildar nya bruna ämnen. Personerna i texten är påhittade.",
+    "source": "Nationalencyklopedin, uppslaget ”karamellisering”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +196,6 @@
    "Äter du mycket socker? I vilken mat finns det socker som man inte tänker på?",
    "Har du karamelliserat socker eller lök någon gång?"
   ]
- }
+ },
+ "standard": 2
 }
