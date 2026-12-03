@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rymdkapsel",
@@ -60,7 +64,15 @@
       {
        "sv": "Tre astronauter satt tätt ihop i rymdkapseln.",
        "ja": "3{人|にん}の{宇宙飛行士|うちゅうひこうし}が、{宇宙|うちゅう}カプセルの{中|なか}にぎゅうぎゅうに{座|すわ}っていました。"
+      },
+      {
+       "sv": "Rymdkapslarna landade i havet med hjälp av fallskärmar.",
+       "ja": "{宇宙|うちゅう}カプセルはパラシュートを{使|つか}って{海|うみ}に{着水|ちゃくすい}しました。"
       }
+     ],
+     "collocations": [
+      "sitta i rymdkapseln",
+      "rymdkapseln landar"
      ],
      "explanation": {
       "sv": "En rymdkapsel är mycket mindre än en rymdstation. Den används bara för resan upp och ner. På undersidan har den en värmesköld, och den har också fallskärmar, så att den kan komma tillbaka genom atmosfären och landa.",
@@ -74,7 +86,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.docka",
@@ -101,11 +117,20 @@
       {
        "sv": "Kapseln dockade med rymdstationen efter två dygn.",
        "ja": "カプセルは2{日後|ふつかご}に{宇宙|うちゅう}ステーションとドッキングしました。"
+      },
+      {
+       "sv": "Om en timme ska kapseln docka med stationen.",
+       "ja": "1{時間後|じかんご}に、カプセルはステーションとドッキングする{予定|よてい}です。"
       }
      ],
+     "labelSv": "rymden",
+     "collocations": [
+      "docka med rymdstationen",
+      "docka vid rymdstationen"
+     ],
      "explanation": {
-      "sv": "Att docka är svårt, eftersom både kapseln och stationen åker nästan 28 000 kilometer i timmen. I dag gör datorer det mesta, men astronauterna kan styra själva om något går fel. Ordet används också om fartyg i en hamn.",
-      "ja": "ドッキングは{難|むずか}しい{作業|さぎょう}です。カプセルもステーションも{時速|じそく}{約|やく}2{万|まん}8000キロメートルで{動|うご}いているからです。{今|いま}はほとんどをコンピューターが{行|おこな}いますが、{何|なに}か{問題|もんだい}があれば{宇宙飛行士|うちゅうひこうし}が{自分|じぶん}で{操縦|そうじゅう}できます。この{言葉|ことば}は、{港|みなと}の{船|ふね}についても{使|つか}います。"
+      "sv": "Att docka är svårt, eftersom både kapseln och stationen åker nästan 28 000 kilometer i timmen. I dag gör datorer det mesta, men astronauterna kan styra själva om något går fel. Verbet används också om fartyg som körs in i en docka på ett varv.",
+      "ja": "ドッキングは{難|むずか}しい{作業|さぎょう}です。カプセルもステーションも{時速|じそく}{約|やく}2{万|まん}8000キロメートルで{動|うご}いているからです。{今|いま}はほとんどをコンピューターが{行|おこな}いますが、{何|なに}か{問題|もんだい}があれば{宇宙飛行士|うちゅうひこうし}が{自分|じぶん}で{操縦|そうじゅう}できます。この{動詞|どうし}は、{造船所|ぞうせんじょ}のドックに{入|い}れられる{船|ふね}についても{使|つか}います。"
      },
      "frame": {
       "subject": "Kapseln",
@@ -118,8 +143,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.docka.2",
+     "ja": "（{船|ふね}を）ドックに{入|い}れる",
+     "defSv": "Om ett fartyg: köra in i ett stort bassäng på ett varv, där man kan laga fartyget.",
+     "defJa": "{船|ふね}を{修理|しゅうり}するために、{造船所|ぞうせんじょ}のドック（{大|おお}きな{水槽|すいそう}のような{場所|ばしょ}）に{入|い}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Färjan dockades i två veckor för att lagas.",
+       "ja": "フェリーは{修理|しゅうり}のため、2{週間|しゅうかん}ドックに{入|い}れられました。"
+      }
+     ],
+     "labelSv": "fartyg",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rymddräkt",
@@ -143,8 +190,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Det tar flera timmar att ta på sig en rymddräkt.",
-       "ja": "{宇宙服|うちゅうふく}を{着|き}るには{何時間|なんじかん}もかかります。"
+       "sv": "Det tar lång tid att ta på sig en rymddräkt.",
+       "ja": "{宇宙服|うちゅうふく}を{着|き}るには{長|なが}い{時間|じかん}がかかります。"
       }
      ],
      "tags": [
@@ -155,7 +202,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rymdpromenad",
@@ -181,7 +232,15 @@
       {
        "sv": "Under rymdpromenaden bytte astronauterna ett trasigt batteri.",
        "ja": "{船外活動|せんがいかつどう}で、{宇宙飛行士|うちゅうひこうし}たちは{壊|こわ}れたバッテリーを{交換|こうかん}しました。"
+      },
+      {
+       "sv": "Hon har gjort tre rymdpromenader och arbetat utanför stationen i över tjugo timmar.",
+       "ja": "{彼女|かのじょ}は3{回|かい}{船外活動|せんがいかつどう}を{行|おこな}い、ステーションの{外|そと}で20{時間|じかん}{以上|いじょう}{作業|さぎょう}しました。"
       }
+     ],
+     "collocations": [
+      "göra en rymdpromenad",
+      "under en rymdpromenad"
      ],
      "explanation": {
       "sv": "Trots namnet går man inte på en rymdpromenad. Astronauten drar sig fram med händerna och sitter fast i stationen med ett rep, så att hon eller han inte flyger iväg. En rymdpromenad kan hålla på i sex till åtta timmar.",
@@ -195,7 +254,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.luftsluss",
@@ -221,7 +284,15 @@
       {
        "sv": "Astronauten väntade i luftslussen medan luften pumpades ut.",
        "ja": "{空気|くうき}が{抜|ぬ}かれる{間|あいだ}、{宇宙飛行士|うちゅうひこうし}はエアロックの{中|なか}で{待|ま}っていました。"
+      },
+      {
+       "sv": "Efter rymdpromenaden kom astronauterna in genom luftslussen igen.",
+       "ja": "{船外活動|せんがいかつどう}の{後|あと}、{宇宙飛行士|うちゅうひこうし}たちはエアロックを{通|とお}ってまた{中|なか}に{入|はい}りました。"
       }
+     ],
+     "collocations": [
+      "gå ut genom luftslussen",
+      "vänta i luftslussen"
      ],
      "explanation": {
       "sv": "I en luftsluss är bara en dörr öppen åt gången. När astronauten ska ut, stängs den inre dörren och luften pumpas ut. Sedan kan den yttre dörren öppnas mot rymden. På vägen in gör man tvärtom.",
@@ -235,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

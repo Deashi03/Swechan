@@ -24,7 +24,15 @@
       {
        "sv": "Raketmotorerna startar några sekunder före uppskjutningen.",
        "ja": "ロケットエンジンは{打|う}ち{上|あ}げの{数秒前|すうびょうまえ}に{点火|てんか}されます。"
+      },
+      {
+       "sv": "Rymdstationen lyfts ibland högre med hjälp av små raketmotorer.",
+       "ja": "{宇宙|うちゅう}ステーションは、ときどき{小|ちい}さなロケットエンジンを{使|つか}って{高|たか}いところへ{上|あ}げられます。"
       }
+     ],
+     "collocations": [
+      "starta raketmotorn",
+      "en raketmotor med flytande bränsle"
      ],
      "explanation": {
       "sv": "I en raketmotor brinner bränsle tillsammans med syre. Heta gaser blåser ut med stor kraft genom ett hål längst bak, och då åker raketen åt andra hållet. En raketmotor behöver ingen luft utifrån, eftersom raketen har med sig sitt eget syre. Därför fungerar den också i rymden.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dragkraft",
@@ -64,7 +76,17 @@
       {
        "sv": "Raketen lyfter när dragkraften blir större än tyngden.",
        "ja": "ロケットは、{推力|すいりょく}が{重|おも}さより{大|おお}きくなると{上|あ}がっていきます。"
+      },
+      {
+       "sv": "Motorerna gav så stor dragkraft att marken skakade.",
+       "ja": "エンジンの{推力|すいりょく}がとても{大|おお}きかったので、{地面|じめん}が{揺|ゆ}れました。"
       }
+     ],
+     "labelSv": "teknik",
+     "collocations": [
+      "ge dragkraft",
+      "dragkraften ökar",
+      "dragkraften är större än tyngden"
      ],
      "explanation": {
       "sv": "Dragkraft är ett ord från tekniken. Ju mer gas motorn blåser ut, och ju snabbare gasen går, desto större blir dragkraften. Vid en uppskjutning måste dragkraften vara större än raketens tyngd, annars kommer raketen inte upp från marken. I vardagen kan dragkraft också betyda att något lockar många människor.",
@@ -77,8 +99,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dragkraft.2",
+     "ja": "{人|ひと}を{引|ひ}きつける{力|ちから}、{魅力|みりょく}",
+     "defSv": "Det som gör att många människor vill komma till en plats eller vara med på något.",
+     "defJa": "{多|おお}くの{人|ひと}に「そこへ{行|い}きたい」「{参加|さんか}したい」と{思|おも}わせる{力|ちから}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Stockholm har stor dragkraft på unga människor.",
+       "ja": "ストックホルムは{若|わか}い{人|ひと}たちを{強|つよ}く{引|ひ}きつけています。"
+      }
+     ],
+     "labelSv": "locka",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nedräkning",
@@ -114,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.raketsteg",
@@ -140,7 +188,16 @@
       {
        "sv": "Det första raketsteget föll ner i havet efter två minuter.",
        "ja": "{第一段|だいいちだん}は2{分後|ふんご}に{海|うみ}に{落|お}ちました。"
+      },
+      {
+       "sv": "Efter några minuter släppte det andra raketsteget, och satelliten fortsatte ensam.",
+       "ja": "{数分後|すうふんご}に{第二段|だいにだん}が{切|き}り{離|はな}され、{人工衛星|じんこうえいせい}は{単独|たんどく}で{進|すす}み{続|つづ}けました。"
       }
+     ],
+     "collocations": [
+      "det första raketsteget",
+      "släppa ett raketsteg",
+      "en raket med tre raketsteg"
      ],
      "explanation": {
       "sv": "De flesta stora raketer har två eller tre raketsteg som sitter ovanpå varandra. När det nedersta steget har bränt upp sitt bränsle, släpper det, så att raketen blir lättare. Sedan startar nästa steg. Man säger det första, det andra och det tredje steget.",
@@ -154,7 +211,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bränsletank",
@@ -190,7 +251,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nyttolast",
@@ -216,7 +281,16 @@
       {
        "sv": "Raketens nyttolast var en ny satellit.",
        "ja": "ロケットの{搭載物|とうさいぶつ}は{新|あたら}しい{人工衛星|じんこうえいせい}でした。"
+      },
+      {
+       "sv": "Raketen kan bära en nyttolast på tjugo ton till en låg omloppsbana.",
+       "ja": "このロケットは、20トンの{搭載物|とうさいぶつ}を{低|ひく}い{軌道|きどう}まで{運|はこ}ぶことができます。"
       }
+     ],
+     "collocations": [
+      "bära en nyttolast",
+      "nyttolasten väger",
+      "skjuta upp en nyttolast"
      ],
      "explanation": {
       "sv": "Nyttolast betyder den last som är nyttig, alltså det som man vill få upp i rymden. Resten av raketen, med motorer och bränsle, finns bara till för att bära nyttolasten. Ofta är nyttolasten bara några procent av raketens hela vikt. Ordet används också om lastbilar och flygplan.",
@@ -230,7 +304,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

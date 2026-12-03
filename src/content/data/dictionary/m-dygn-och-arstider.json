@@ -22,9 +22,17 @@
      "concept": false,
      "examples": [
       {
-       "sv": "När det är natt i Sverige ligger Japan på jordens dagsida.",
-       "ja": "スウェーデンが{夜|よる}のとき、{日本|にっぽん}は{地球|ちきゅう}の{昼|ひる}の{側|がわ}にあります。"
+       "sv": "Mitt i natten i Sverige ligger Japan på jordens dagsida.",
+       "ja": "スウェーデンが{真夜中|まよなか}のとき、{日本|にっぽん}は{地球|ちきゅう}の{昼|ひる}の{側|がわ}にあります。"
+      },
+      {
+       "sv": "Satelliten tar bilder när den är över dagsidan.",
+       "ja": "その{人工衛星|じんこうえいせい}は、{昼|ひる}の{側|がわ}の{上空|じょうくう}にいるときに{写真|しゃしん}を{撮|と}ります。"
       }
+     ],
+     "collocations": [
+      "jordens dagsida",
+      "på dagsidan"
      ],
      "explanation": {
       "sv": "Dagsidan är den sida av jorden som solen lyser på just nu. Eftersom jorden snurrar flyttar sig dagsidan hela tiden västerut över jordytan. Ordet används också om månen och andra planeter. Motsatsen är nattsidan.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nattsida",
@@ -64,7 +76,15 @@
       {
        "sv": "Från rymden ser man ljuset från stora städer på jordens nattsida.",
        "ja": "{宇宙|うちゅう}からは、{地球|ちきゅう}の{夜|よる}の{側|がわ}に{大|おお}きな{都市|とし}の{明|あ}かりが{見|み}えます。"
+      },
+      {
+       "sv": "Just nu ligger Sverige på jordens nattsida.",
+       "ja": "{今|いま}、スウェーデンは{地球|ちきゅう}の{夜|よる}の{側|がわ}にあります。"
       }
+     ],
+     "collocations": [
+      "jordens nattsida",
+      "på nattsidan"
      ],
      "explanation": {
       "sv": "Nattsidan är den sida av jorden som inte får något solljus just nu. Där är det natt. Bilder av jordens nattsida tagna från rymden visar ofta ljuset från stora städer. Motsatsen är dagsidan.",
@@ -76,9 +96,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "av jorden",
+     "order": 1
+    },
+    {
+     "id": "s.nattsida.2",
+     "ja": "（{物事|ものごと}の）{暗|くら}い{面|めん}、{裏|うら}の{面|めん}",
+     "defSv": "Det mörka och dåliga i något, som man helst inte talar om.",
+     "defJa": "{何|なに}かの{中|なか}にある、{暗|くら}くて{悪|わる}い{部分|ぶぶん}。あまり{話|はな}したくないこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Boken handlar om storstadens nattsida.",
+       "ja": "その{本|ほん}は、{大都市|だいとし}の{裏|うら}の{面|めん}を{描|えが}いています。"
+      }
+     ],
+     "register": "literary",
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gryning",
@@ -112,9 +158,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "tid på dygnet",
+     "order": 1
+    },
+    {
+     "id": "s.gryning.2",
+     "ja": "（{新|あたら}しい{時代|じだい}の）{幕開|まくあ}け、{黎明|れいめい}",
+     "defSv": "Början på en ny tid eller en ny utveckling.",
+     "defJa": "{新|あたら}しい{時代|じだい}や{発展|はってん}の{始|はじ}まり。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi lever i gryningen av en ny tid, säger forskaren.",
+       "ja": "{私|わたし}たちは{新|あたら}しい{時代|じだい}の{幕開|まくあ}けに{生|い}きている、と{研究者|けんきゅうしゃ}は{言|い}います。"
+      }
+     ],
+     "register": "literary",
+     "labelSv": "början",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dagsljus",
@@ -148,9 +220,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ljus",
+     "order": 1
+    },
+    {
+     "id": "s.dagsljus.2",
+     "ja": "（{世間|せけん}の）{目|め}、{公|おおやけ}",
+     "defSv": "Det att något blir känt för alla.",
+     "defJa": "{何|なに}かがみんなに{知|し}られること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Affären tålde inte dagsljus.",
+       "ja": "その{取引|とりひき}は、{人|ひと}に{知|し}られては{困|こま}るものでした。"
+      }
+     ],
+     "collocations": [
+      "tåla dagsljus",
+      "inte tåla dagsljus"
+     ],
+     "usageNote": {
+      "sv": "Används mest i uttrycket tåla dagsljus. Om något inte tål dagsljus vill man inte att andra ska få veta det.",
+      "ja": "おもに「tåla dagsljus」という{表現|ひょうげん}で{使|つか}います。「inte tåla dagsljus」は、ほかの{人|ひと}に{知|し}られては{困|こま}る、という{意味|いみ}です。"
+     },
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sommarhalvår",
@@ -178,6 +283,10 @@
        "ja": "{夏|なつ}の{半年|はんとし}は、{夜|よる}{遅|おそ}くまで{外|そと}が{明|あか}るいです。"
       }
      ],
+     "explanation": {
+      "sv": "Sommarhalvåret är den del av året när dagarna är långa och det är varmt, ungefär från april till september. Ordet används ofta om öppettider och tidtabeller: Museet har längre öppettider under sommarhalvåret.",
+      "ja": "「sommarhalvår」は、{昼|ひる}が{長|なが}くて{暖|あたた}かい{時期|じき}で、およそ4{月|がつ}から9{月|がつ}までです。{営業時間|えいぎょうじかん}や{時刻表|じこくひょう}についてよく{使|つか}います：「Museet har längre öppettider under sommarhalvåret（{博物館|はくぶつかん}は{夏|なつ}の{半年|はんとし}は{長|なが}く{開|あ}いています）」。"
+     },
      "tags": [
       "astronomi",
       "himlens rörelser"
@@ -186,7 +295,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vinterhalvår",
@@ -214,6 +327,10 @@
        "ja": "{冬|ふゆ}の{半年|はんとし}は、{多|おお}くの{人|ひと}が{暗|くら}いうちに{仕事|しごと}に{行|い}きます。"
       }
      ],
+     "explanation": {
+      "sv": "Vinterhalvåret är den mörka och kalla delen av året, ungefär från oktober till mars. Då är nätterna längre än dagarna. Många tycker att vinterhalvåret är jobbigt, eftersom det är så lite ljus.",
+      "ja": "「vinterhalvår」は、{一年|いちねん}のうち{暗|くら}くて{寒|さむ}い{時期|じき}で、およそ10{月|がつ}から3{月|がつ}までです。この{時期|じき}は{夜|よる}が{昼|ひる}より{長|なが}くなります。{光|ひかり}がとても{少|すく}ないので、つらいと{感|かん}じる{人|ひと}も{多|おお}いです。"
+     },
      "tags": [
       "astronomi",
       "himlens rörelser"
@@ -222,7 +339,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
