@@ -1,11 +1,11 @@
 {
  "id": "m.uppsagning-och-byte-av-jobb",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-03",
  "titleSv": "Uppsägning och byte av jobb",
  "titleJa": "{退職|たいしょく}と{転職|てんしょく}",
- "descriptionSv": "Uppsägning och byte av jobb: uppsägning, säga upp sig, säga upp, uppsägningstid, arbetsbrist, varsel, varsla, turordning, avskeda, få sparken, sista arbetsdag, tjänstgöringsintyg, avgångsvederlag, omställningsstöd, företrädesrätt, byta jobb och karriärbyte.",
- "descriptionJa": "{退職|たいしょく}と{転職|てんしょく}：{解雇|かいこ}・{退職|たいしょく}の{申|もう}し{出|で}、{退職|たいしょく}する、{解雇|かいこ}する、{解約予告期間|かいやくよこくきかん}、{仕事|しごと}の{不足|ふそく}、{人員削減|じんいんさくげん}の{予告|よこく}、{予告|よこく}する、{解雇|かいこ}の{順位|じゅんい}、{懲戒解雇|ちょうかいかいこ}する、クビになる、{最終出勤日|さいしゅうしゅっきんび}、{在職証明書|ざいしょくしょうめいしょ}、{退職金|たいしょくきん}、{再就職支援|さいしゅうしょくしえん}、{再雇用|さいこよう}の{優先権|ゆうせんけん}、{転職|てんしょく}する、キャリアチェンジ。",
+ "descriptionSv": "Lär dig vad som gäller när man slutar på ett jobb, både när man säger upp sig själv och när arbetsgivaren säger upp en, och hur man talar om att byta jobb eller yrke.",
+ "descriptionJa": "{自分|じぶん}から{辞|や}めるときも、{雇用主|こようぬし}から{解雇|かいこ}されるときも、{仕事|しごと}を{辞|や}めるときのきまりと、{転職|てんしょく}や{職種|しょくしゅ}を{変|か}えることについての{話|はな}し{方|かた}を{学|まな}びます。",
  "categoryId": "R03-A03-T03",
  "tags": [
   "arbete",
@@ -162,8 +162,30 @@
    }
   ],
   "factSources": [
-   "Lagen (1982:80) om anställningsskydd: uppsägning från arbetsgivaren ska vara sakligt grundad (7 §) och skriftlig (8 §); uppsägningstiden är minst en månad för båda parter och för arbetsgivaren upp till sex månader beroende på anställningstiden (11 §); avskedande innebär att anställningen upphör utan uppsägningstid (18 §); turordning (22 §) och företrädesrätt (25 §) gäller vid arbetsbrist.",
-   "Lagen (1974:13) om vissa anställningsfrämjande åtgärder: varsel till Arbetsförmedlingen när minst fem arbetstagare berörs av uppsägning på grund av arbetsbrist. Omställningsstöd ges av omställningsorganisationer enligt kollektivavtal och sedan 2022 även genom ett offentligt grundläggande omställnings- och kompetensstöd. Avgångsvederlag är inte lagstadgat."
+   {
+    "text": "En uppsägning från arbetsgivaren ska ha sakliga skäl och vara skriftlig. Uppsägningstiden är minst en månad för båda parter och för arbetsgivaren upp till sex månader, beroende på hur länge man har varit anställd. Vid avsked slutar anställningen utan uppsägningstid.",
+    "source": "Lagen (1982:80) om anställningsskydd 7, 8, 11 och 18 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid arbetsbrist gäller turordning och företrädesrätt till ny anställning.",
+    "source": "Lagen (1982:80) om anställningsskydd 22 och 25 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En arbetsgivare som ska säga upp minst fem personer på grund av arbetsbrist måste varsla Arbetsförmedlingen.",
+    "source": "Lagen (1974:13) om vissa anställningsfrämjande åtgärder 2 a §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Omställningsstöd ges av omställningsorganisationer enligt kollektivavtal, och sedan 2022 finns också ett offentligt grundläggande omställnings- och kompetensstöd. Avgångsvederlag finns inte i lagen.",
+    "source": "Kammarkollegiet, kammarkollegiet.se; Trygghetsrådet TRR, trr.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +196,6 @@
    "Skulle du kunna tänka dig att göra ett karriärbyte? Till vilket yrke?",
    "Vad är viktigt att göra på sin sista arbetsdag?"
   ]
- }
+ },
+ "standard": 2
 }
