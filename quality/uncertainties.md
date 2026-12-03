@@ -503,3 +503,12 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R02-A02, japanska:** 空咳 läses からぜき (som i resten av materialet); titeln på den japanska faktakällan (miljöministeriet) är utelämnad
 - **B6 R02-A02, fakta att kontrollera:** riskbruk "tio glas eller mer i veckan" (Socialstyrelsen), kylningstid för brännskador (1177), "halva tallriken" i tallriksmodellen, vårdgarantins 90 dagar och paragrafen (årligen), patientavgift för barn "i de flesta regioner", TBE-vaccin "betala själv i många regioner", att stolpiller ska förvaras svalt
 - **B6 R02-A02, till andra överämnen:** *m.datainsamling* och *m.supernovor* menar troligen *observera.2* (studera); *m.pension-och-pensionering* använder *trappa ner.1* (kontrollera mot nya .2); glosan för *effektiv.1* (効果的/効率的) bör delas
+
+- **B6 Känslor & psykologi (R02-A03), svenska:**
+  - nya betydelser och nivåer att granska: C1 på *anta.4*, *antagande.2*, *erinran.2*, *djärv.2*, *hederlig.2*; *stärka.2* (tyg, C1, något ålderdomligt); *tuff.3* (vardagligt); *disciplin.2* (definitionen "en del av en sport, eller ett område inom forskning" är vag eftersom *gren* och *tävling* inte klarade ordförrådsspärren); *sporra.2* utan ordet *sporre*; *ge efter.2* (etiketten "inte hålla")
+  - *tillhörighet.2* (*tillhörigheter*) är borttagen igen: ordförrådskontrollen räknar inte en betydelses egen böjning
+  - ord som skrivits om för ordförrådsspärren: *felbeslut* ("politiker eller domare" → "politiker eller chefer", fast domaren är vanligast), *prestation*/*framgång* ("tävling" → "idrott"), *svek* ("ljög" → "inte sa sanningen"), *lättnad.2* i singular (plural vanligare)
+  - förväxlingsord som bara fått synonymlänk med not (ordförrådsspärren): *självuppfattning*, *visdom*, *livsklok*, *föra vidare*, *skicklighet*, *skicklig*
+- **B6 R02-A03, japanska:** まずまずの (*hederlig.2*), {気分|きぶん} (*vid gott mod*)
+- **B6 R02-A03, fakta att kontrollera:** jantelagens nya definition (NE), svensk tillit (WVS/SOM, senaste mätningen), 1177 om KBT, när en internationell sökande får antagningsbesked (lästexten i *Hopp och förväntan*)
+- **B6 R02-A03, beslut behövs:** *m.omedvetna-vanor* (och *m.flygplansinstrument*) lär ut *s.autopilot.1* (flygplanet), men lästexten och bilden `tanke.autopilot` gäller den bildliga *s.autopilot.2*; ID:t är kvar för att bevara användardata. Max och Aiko framställs i äldre lästexter utanför R02-A03 som par eller nära vänner; Max finns inte i `quality/characters.json`.
