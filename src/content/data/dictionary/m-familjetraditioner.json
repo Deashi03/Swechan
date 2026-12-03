@@ -23,6 +23,10 @@
       {
        "sv": "Vi äter traditionsenlig julmat hos mormor.",
        "ja": "{私|わたし}たちは{祖母|そぼ}の{家|いえ}で{恒例|こうれい}のクリスマス{料理|りょうり}を{食|た}べます。"
+      },
+      {
+       "sv": "Vi firade jul på ett traditionsenligt sätt.",
+       "ja": "{私|わたし}たちは{伝統的|でんとうてき}なやり{方|かた}でクリスマスを{祝|いわ}いました。"
       }
      ],
      "explanation": {
@@ -36,9 +40,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "traditionsenlig julmat",
+      "en traditionsenlig midsommar",
+      "på traditionsenligt sätt"
+     ],
+     "usageNote": {
+      "sv": "Traditionsenlig beskriver hur något görs. Gå i arv och föra vidare handlar om hur en tradition kommer till nästa generation, och hålla liv i betyder att se till att den inte försvinner. Varje år säger bara hur ofta något händer, och en familjemiddag kan vara traditionsenlig eller inte.",
+      "ja": "「traditionsenlig」は、{何|なに}かがどのように{行|おこな}われるかを{表|あらわ}します。「gå i arv」と「föra vidare」は{伝統|でんとう}が{次|つぎ}の{世代|せだい}にどう{伝|つた}わるか、「hålla liv i」は{伝統|でんとう}がなくならないようにすることです。「varje år」はどのくらいの{頻度|ひんど}かを{表|あらわ}すだけで、「familjemiddag（{家族|かぞく}の{夕食|ゆうしょく}）」は{伝統的|でんとうてき}な{場合|ばあい}もそうでない{場合|ばあい}もあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.familjemiddag",
@@ -75,7 +92,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.söndagsmiddag",
@@ -112,7 +133,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.samlas",
@@ -151,9 +176,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om människor"
+    },
+    {
+     "id": "s.samlas.2",
+     "ja": "（{物|もの}が）たまる",
+     "defSv": "Bli mer och mer på ett ställe, om saker.",
+     "defJa": "{物|もの}が{一|ひと}つの{場所|ばしょ}にだんだん{多|おお}くなる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det samlas mycket vatten på gatan när det regnar.",
+       "ja": "{雨|あめ}が{降|ふ}ると、{道|みち}に{水|みず}がたくさんたまります。"
+      }
+     ],
+     "labelSv": "om saker",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sed",
@@ -179,6 +227,10 @@
       {
        "sv": "Det är en gammal sed att dansa runt midsommarstången.",
        "ja": "{夏至|げし}の{柱|はしら}のまわりで{踊|おど}るのは{古|ふる}い{風習|ふうしゅう}です。"
+      },
+      {
+       "sv": "Varje land har sina egna seder.",
+       "ja": "どの{国|くに}にも{独自|どくじ}の{風習|ふうしゅう}があります。"
       }
      ],
      "explanation": {
@@ -192,9 +244,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en gammal sed",
+      "seder och bruk",
+      "enligt gammal sed"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.föra-vidare",
@@ -221,6 +282,10 @@
       {
        "sv": "Jag vill föra vidare mormors recept till mina barn.",
        "ja": "{祖母|そぼ}のレシピを{子|こ}どもたちに{伝|つた}えていきたいです。"
+      },
+      {
+       "sv": "Hon förde vidare sin mammas sånger till barnbarnen.",
+       "ja": "{彼女|かのじょ}は{母|はは}の{歌|うた}を{孫|まご}たちに{伝|つた}えました。"
       }
      ],
      "explanation": {
@@ -237,9 +302,49 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "till nästa generation",
+     "collocations": [
+      "föra vidare en tradition",
+      "föra vidare till nästa generation",
+      "föra vidare ett språk"
+     ],
+     "usageNote": {
+      "sv": "Den som för vidare något gör det själv och med vilja. Gå i arv betyder att något går vidare i familjen av sig självt. Traditionsenlig beskriver något som görs enligt tradition. Det man för vidare kan vara en tradition eller en lärdom från en livsklok person.",
+      "ja": "「föra vidare」は{自分|じぶん}から{意識|いしき}して{伝|つた}えることで、「gå i arv」は{家族|かぞく}の{中|なか}で{自然|しぜん}に{受|う}け{継|つ}がれることです。「traditionsenlig」は{伝統|でんとう}どおりに{行|おこな}われることを{表|あらわ}します。{伝|つた}えるものは、{伝統|でんとう}や、{人生|じんせい}{経験|けいけん}の{豊|ゆた}かな{人|ひと}（livsklok）から{学|まな}んだ{教訓|きょうくん}（lärdom）などです。"
+     },
+     "synonyms": [
+      {
+       "senseId": "s.visdom.1",
+       "relation": "related",
+       "noteSv": "Visdom är kunskap om livet, och det är något som man kan föra vidare till yngre.",
+       "noteJa": "「visdom（{知恵|ちえ}）」は{人生|じんせい}についての{知識|ちしき}で、{若|わか}い{人|ひと}に{伝|つた}えることができるものです。"
+      }
+     ]
+    },
+    {
+     "id": "s.föra-vidare.2",
+     "ja": "（{話|はなし}などを）{伝|つた}える",
+     "defSv": "Berätta för andra det som man själv har fått höra.",
+     "defJa": "{自分|じぶん}が{聞|き}いたことを、ほかの{人|ひと}に{伝|つた}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag ska föra vidare det du sa till chefen.",
+       "ja": "あなたが{言|い}ったことを{上司|じょうし}に{伝|つた}えておきます。"
+      }
+     ],
+     "labelSv": "berätta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-i-arv",
@@ -266,6 +371,10 @@
       {
        "sv": "Ringen har gått i arv i fyra generationer.",
        "ja": "その{指輪|ゆびわ}は4{世代|せだい}にわたって{受|う}け{継|つ}がれてきました。"
+      },
+      {
+       "sv": "Intresset för musik går i arv i vår släkt.",
+       "ja": "{私|わたし}たちの{一族|いちぞく}では、{音楽|おんがく}への{関心|かんしん}が{代々|だいだい}{受|う}け{継|つ}がれています。"
       }
      ],
      "explanation": {
@@ -282,9 +391,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "gå i arv i familjen",
+      "gå i arv från far till son"
+     ],
+     "usageNote": {
+      "sv": "Något som går i arv går vidare i familjen av sig självt. Föra vidare betyder att man själv och med vilja ger något vidare. Traditionsenlig beskriver hur något görs, inte hur det går vidare.",
+      "ja": "「gå i arv」は、{家族|かぞく}の{中|なか}で{自然|しぜん}に{受|う}け{継|つ}がれることです。「föra vidare」は、{自分|じぶん}から{意識|いしき}して{伝|つた}えることです。「traditionsenlig」は、どのように{行|おこな}われるかを{表|あらわ}し、どう{受|う}け{継|つ}がれるかは{表|あらわ}しません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.släktklenod",
@@ -310,6 +431,10 @@
       {
        "sv": "Klockan på väggen är en släktklenod.",
        "ja": "{壁|かべ}の{時計|とけい}は{家宝|かほう}です。"
+      },
+      {
+       "sv": "Den gamla bibeln är en släktklenod som ingen vill sälja.",
+       "ja": "その{古|ふる}い{聖書|せいしょ}は{家宝|かほう}なので、{誰|だれ}も{売|う}りたがりません。"
       }
      ],
      "explanation": {
@@ -323,9 +448,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en gammal släktklenod",
+      "en släktklenod som har gått i arv"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.varje-år",
@@ -357,7 +490,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bryta-en-tradition",
@@ -378,6 +515,10 @@
       {
        "sv": "I år bröt vi en tradition och firade jul på en resa.",
        "ja": "{今年|ことし}は{伝統|でんとう}を{破|やぶ}って、{旅先|たびさき}でクリスマスを{過|す}ごしました。"
+      },
+      {
+       "sv": "Ingen ville bryta traditionen, så vi firade som vanligt.",
+       "ja": "{誰|だれ}も{伝統|でんとう}を{破|やぶ}りたくなかったので、いつもどおりに{祝|いわ}いました。"
       }
      ],
      "explanation": {
@@ -391,9 +532,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bryta en gammal tradition",
+      "bryta med traditionen",
+      "starta en ny tradition"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dopp-i-grytan",
@@ -414,11 +564,15 @@
       {
        "sv": "Hos oss börjar julafton med dopp i grytan.",
        "ja": "うちのクリスマスイブは「ドップ・イ・グリータン」から{始|はじ}まります。"
+      },
+      {
+       "sv": "Vi äter dopp i grytan vid lunch på julafton.",
+       "ja": "{私|わたし}たちは、クリスマスイブのお{昼|ひる}にドップ・イ・グリータンを{食|た}べます。"
       }
      ],
      "explanation": {
-      "sv": "Dopp i grytan är en gammal svensk tradition på julafton. Man kokar julskinkan dagen innan, och på julafton doppar man bröd i den varma buljongen och äter det. Förr var det ett sätt att inte slänga något. I dag är det för många mest en mysig tradition, och många familjer har slutat med den.",
-      "ja": "「dopp i grytan」は、スウェーデンのクリスマスイブの{古|ふる}い{伝統|でんとう}です。{前|まえ}の{日|ひ}にクリスマスハムをゆで、イブにそのあたたかいスープにパンを{浸|ひた}して{食|た}べます。{昔|むかし}は{何|なに}も{無駄|むだ}にしないための{工夫|くふう}でした。{今|いま}では{多|おお}くの{人|ひと}にとって、おもに{楽|たの}しい{伝統|でんとう}で、やめてしまった{家族|かぞく}も{多|おお}くあります。"
+      "sv": "Dopp i grytan är en gammal svensk tradition på julafton. Man kokar julskinkan dagen innan, och på julafton doppar man bröd i den varma buljongen och äter det. Förr var det ett sätt att inte slänga något. I dag är det för många mest en mysig tradition.",
+      "ja": "「dopp i grytan」は、クリスマスイブの{古|ふる}いスウェーデンの{伝統|でんとう}です。{前|まえ}の{日|ひ}にクリスマスハムをゆで、イブにその{温|あたた}かいゆで{汁|じる}にパンを{浸|ひた}して{食|た}べます。{昔|むかし}は、{何|なに}も{捨|す}てないための{工夫|くふう}でした。{今|いま}では、{多|おお}くの{人|ひと}にとって{主|おも}に{楽|たの}しい{伝統|でんとう}です。"
      },
      "tags": [
       "familj",
@@ -427,9 +581,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "äta dopp i grytan",
+      "dopp i grytan på julafton"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.adventsljusstake",
@@ -466,7 +628,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tomte",
@@ -503,7 +669,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "note": "Jultomten och gårdstomten i folktron ingår i samma betydelse."
+   }
   },
   {
    "id": "e.julklapp",
@@ -540,7 +711,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hembakad",
@@ -576,7 +751,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gemenskap",
@@ -611,9 +790,36 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "känsla",
+     "explanation": {
+      "sv": "Gemenskap är känslan av att man hör ihop med andra, till exempel i en familj, bland vänner eller i ett lag. Man kan känna gemenskap när man äter, sjunger eller firar tillsammans.",
+      "ja": "「gemenskap」は、{家族|かぞく}や{友達|ともだち}、チームなどの{中|なか}で、ほかの{人|ひと}とつながっているという{感覚|かんかく}です。いっしょに{食|た}べたり、{歌|うた}ったり、お{祝|いわ}いしたりするときに{感|かん}じることがあります。"
      }
+    },
+    {
+     "id": "s.gemenskap.2",
+     "ja": "{仲間|なかま}の{集|あつ}まり、{共同体|きょうどうたい}",
+     "defSv": "En grupp människor som hör ihop och gör saker tillsammans.",
+     "defJa": "つながりを{持|も}ち、いっしょに{活動|かつどう}する{人|ひと}たちのグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kände sig välkommen i den nya gemenskapen.",
+       "ja": "{彼女|かのじょ}は{新|あたら}しい{仲間|なかま}の{中|なか}で{歓迎|かんげい}されていると{感|かん}じました。"
+      }
+     ],
+     "labelSv": "grupp",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-liv-i",
@@ -634,6 +840,10 @@
       {
        "sv": "Mamma håller liv i gamla traditioner från Japan.",
        "ja": "{母|はは}は{日本|にほん}の{古|ふる}い{伝統|でんとう}を{絶|た}やさないようにしています。"
+      },
+      {
+       "sv": "Vi försöker hålla liv i det japanska språket hemma.",
+       "ja": "{私|わたし}たちは、{家|いえ}で{日本語|にほんご}を{絶|た}やさないようにしています。"
       }
      ],
      "explanation": {
@@ -647,9 +857,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hålla liv i en tradition",
+      "hålla liv i ett språk",
+      "hålla liv i samtalet"
+     ],
+     "usageNote": {
+      "sv": "Den som håller liv i en tradition gör något för att den inte ska försvinna. Traditionsenlig beskriver bara att något görs som man brukar göra.",
+      "ja": "「hålla liv i」は、{伝統|でんとう}がなくならないように{努力|どりょく}することです。「traditionsenlig」は、いつもどおりに{行|おこな}われることを{表|あらわ}すだけです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
