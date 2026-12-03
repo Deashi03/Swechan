@@ -26,9 +26,14 @@
        "ja": "{先生|せんせい}は「あなたならどうしますか」という{自由回答|じゆうかいとう}の{質問|しつもん}をします。"
       }
      ],
+     "labelSv": "många svar",
      "usageNote": {
       "sv": "Motsatsen är sluten fråga.",
       "ja": "{反対|はんたい}は「sluten fråga」です。"
+     },
+     "explanation": {
+      "sv": "En öppen fråga ger plats för långa svar och egna tankar. Frågor som börjar med varför eller hur är ofta öppna.",
+      "ja": "オープンクエスチョンには、{長|なが}い{答|こた}えや{自分|じぶん}の{考|かんが}えを{言|い}う{余地|よち}があります。「varför」（なぜ）や「hur」（どのように）で{始|はじ}まる{質問|しつもん}は、たいていオープンクエスチョンです。"
      },
      "tags": [
       "utbildning",
@@ -37,9 +42,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.öppen-fråga.2",
+     "ja": "{未解決|みかいけつ}の{問題|もんだい}",
+     "defSv": "En fråga som ingen har ett svar på ännu, eller som ingen har bestämt.",
+     "defJa": "まだ{誰|だれ}も{答|こた}えを{持|も}っていない、または{決|き}まっていない{問題|もんだい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Var festen ska vara är fortfarande en öppen fråga.",
+       "ja": "パーティーをどこでするかは、まだ{決|き}まっていません。"
+      }
+     ],
+     "labelSv": "inte bestämd",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sluten-fråga",
@@ -65,7 +94,15 @@
       {
        "sv": "Är du klar? är en sluten fråga.",
        "ja": "「{終|お}わりましたか」は{閉|と}じた{質問|しつもん}です。"
+      },
+      {
+       "sv": "Läkaren ställde mest slutna frågor, så jag kunde bara svara ja eller nej.",
+       "ja": "{医者|いしゃ}は{閉|と}じた{質問|しつもん}ばかりしたので、{私|わたし}は「はい」か「いいえ」としか{答|こた}えられませんでした。"
       }
+     ],
+     "collocations": [
+      "ställa en sluten fråga",
+      "svara på en sluten fråga"
      ],
      "explanation": {
       "sv": "En sluten fråga har ett kort svar som är rätt eller fel, eller ja eller nej: Vad är huvudstaden i Norge? Har du läst boken? Slutna frågor är bra när man vill kontrollera fakta. Öppna frågor är bättre när man vill att någon ska tänka och prata mer.",
@@ -80,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontrollfråga",
@@ -106,7 +147,15 @@
       {
        "sv": "Efter genomgången ställer läraren några kontrollfrågor.",
        "ja": "{説明|せつめい}の{後|あと}、{先生|せんせい}はいくつか{確認|かくにん}の{質問|しつもん}をします。"
+      },
+      {
+       "sv": "Innan vi går vidare har jag en kontrollfråga: vad betyder ordet?",
+       "ja": "{先|さき}に{進|すす}む{前|まえ}に、{確認|かくにん}の{質問|しつもん}をします。この{言葉|ことば}はどういう{意味|いみ}ですか。"
       }
+     ],
+     "collocations": [
+      "ställa kontrollfrågor",
+      "en snabb kontrollfråga"
      ],
      "explanation": {
       "sv": "En kontrollfråga hjälper läraren att se om eleverna har förstått innan klassen går vidare. Det kan vara en kort fråga till alla, där eleverna svarar på en lapp eller håller upp fingrar. Man kan också ställa kontrollfrågor i andra situationer, till exempel när man vill se att någon har förstått vad hen ska göra.",
@@ -121,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.missuppfattning",
@@ -147,7 +200,16 @@
       {
        "sv": "Det är en vanlig missuppfattning att solen går runt jorden.",
        "ja": "{太陽|たいよう}が{地球|ちきゅう}の{周|まわ}りを{回|まわ}っているというのは、よくある{誤解|ごかい}です。"
+      },
+      {
+       "sv": "Läraren rättade elevernas missuppfattningar om hur växter får mat.",
+       "ja": "{先生|せんせい}は、{植物|しょくぶつ}がどうやって{栄養|えいよう}をとるかについての{生徒|せいと}の{誤解|ごかい}を{正|ただ}しました。"
       }
+     ],
+     "collocations": [
+      "en vanlig missuppfattning",
+      "rätta en missuppfattning",
+      "bygga på en missuppfattning"
      ],
      "explanation": {
       "sv": "En missuppfattning är en felaktig idé om hur något är. Den som har en missuppfattning vet ofta inte själv om det. Därför ställer lärare frågor: när en elev förklarar hur hen tänker, kan läraren upptäcka missuppfattningar och rätta dem. Ett missförstånd är oftare ett fel mellan två personer i ett samtal.",
@@ -162,7 +224,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.respons",
@@ -188,6 +254,10 @@
       {
        "sv": "Jag fick bra respons på min text.",
        "ja": "{私|わたし}は{自分|じぶん}の{文章|ぶんしょう}によいコメントをもらいました。"
+      },
+      {
+       "sv": "Idén fick bra respons från kunderna.",
+       "ja": "そのアイデアはお{客|きゃく}さんから{良|よ}い{反応|はんのう}をもらいました。"
       }
      ],
      "collocations": [
@@ -207,7 +277,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kamratrespons",
@@ -233,7 +307,16 @@
       {
        "sv": "Vi har kamratrespons på våra texter i dag.",
        "ja": "{今日|きょう}は、お{互|たが}いの{文章|ぶんしょう}にコメントし{合|あ}います。"
+      },
+      {
+       "sv": "Efter kamratresponsen skrev hon om början av texten.",
+       "ja": "ピアフィードバックのあと、{彼女|かのじょ}は{文章|ぶんしょう}の{書|か}き{出|だ}しを{書|か}き{直|なお}しました。"
       }
+     ],
+     "collocations": [
+      "ge kamratrespons",
+      "ha kamratrespons",
+      "kamratrespons på texter"
      ],
      "explanation": {
       "sv": "Kamratrespons är vanligt i svensk skola, särskilt när eleverna skriver texter. Två elever byter text, läser och skriver vad som är bra och vad som kan bli bättre. Man lär sig både av att få respons och av att läsa någon annans text. Läraren ger dem ofta en lista med frågor som stöd.",
@@ -248,7 +331,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

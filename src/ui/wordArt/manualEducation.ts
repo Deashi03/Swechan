@@ -3,7 +3,7 @@
  * böcker, betygsblad, examensmössor och tavlor, och forskningsord med artiklar, källor och citattecken.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, betyg och tecken; inga ord.
  */
-import { C, all, arrow, circle, g, line, path, rect, star, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, path, rect, star, waGrow, waPulse, type Svg } from './kit';
 import { HL, T, bubble } from './people';
 import { figure } from './figures';
 import { SOFT, bust, check, cross } from './manualPhilosophy';
@@ -22,7 +22,7 @@ export const MANUAL_EDUCATION_MOTIFS: Record<string, Svg> = {
   'manu.särskilt-stöd': all(figure({ x: 70, h: 0.75, top: C.yellow }), path('M52 112 L52 70 C52 60 62 56 66 60', 'none', HL, 5), bust(28, 64, 0.9, C.purple, true), line('M38 70 L58 72', C.skin, 5), rect(84, 30, 30, 22, SOFT, 4, HL, 2), T(99, 46, '+', 18, HL)),
   'manu.ämnesplan': all(rect(18, 10, 64, 96, C.white, 3, C.ink, 1.8), circle(50, 26, 10, C.mint, C.ink, 1.2), path('M44 26 L56 26 M50 20 L50 32', C.ink, '1.2'), ...range(5).map((i) => all(T(26, 48 + i * 11, String(i + 1), 8, HL), line(`M32 ${45 + i * 11} L76 ${45 + i * 11}`, C.ink, 1.4))), school(98, 90, 0.6), rect(14, 6, 72, 104, 'none', 4, HL, 2.4)),
   'manu.utexaminerad': all(figure({ x: 60, h: 0.95, top: C.navy }), cap(60, 14, 1), rect(70, 56, 30, 22, '#f4e7c8', 2, C.ink, 1.4), path('M70 67 L100 67', C.red, '2'), check(26, 30, HL, 1.4)),
-  'manu.visualisera': all(bust(28, 74, 1.1, C.green), path('M50 52 C56 28 104 22 110 50 C116 76 70 82 56 70 Z', C.white, C.ink, 1.4), path('M60 68 L72 48 L82 60 L90 50 L102 68 Z', C.mint, C.ink, 1), circle(92, 40, 5, C.yellow, null), rect(48, 26, 66, 54, 'none', 16, HL, 2.4)),
+  'manu.visualisera': all(bust(28, 74, 1.1, C.green), waGrow('manu-visualisera', path('M50 52 C56 28 104 22 110 50 C116 76 70 82 56 70 Z', C.white, C.ink, 1.4), path('M60 68 L72 48 L82 60 L90 50 L102 68 Z', C.mint, C.ink, 1), circle(92, 40, 5, C.yellow, null)), rect(48, 26, 66, 54, 'none', 16, HL, 2.4)),
   'manu.studiesvårighet': all(bust(34, 72, 1.1, C.sky, true), book(62, 66, 40, 30, C.white), ...range(3).map((i) => line(`M70 ${74 + i * 6} L98 ${74 + i * 6}`, C.grey2, 1.4)), T(60, 36, '?', 22, HL), T(84, 30, '?', 16, HL), path('M50 60 C52 56 56 56 58 60', 'none', '#3b7dd6', 1.6)),
   'manu.lärande': all(...[0, 1, 2].map((i) => all(rect(4 + i * 38, 20, 36, 76, C.white, 4, C.grey2, 1.2), bust(22 + i * 38, 70, 0.6, C.green), path(`M${12 + i * 38} 50 L${32 + i * 38} 50 L${32 + i * 38} ${50 - (i + 1) * 8} L${12 + i * 38} ${50 - (i + 1) * 8} Z`, SOFT, HL, 1.6))), arrow(10, 106, 112, 106, HL, 2.4)),
   'manu.pedagogik': all(rect(8, 14, 104, 54, '#2f5d4a', 3, '#8a5a3a', 3), path('M18 50 L34 30 L50 50', 'none', C.white, 2), circle(70, 40, 10, 'none', C.white, 2), path('M88 30 L100 50 L84 50 Z', 'none', C.white, 2), bust(30, 94, 0.7, C.purple, true), ...range(3).map((i) => bust(66 + i * 18, 100, 0.45, [C.green, C.sky, C.yellow][i]!)), path('M42 84 C52 76 62 80 66 86', 'none', HL, 2.4), path('M66 86 l-7 -2 l4 -5 Z', HL, null)),
