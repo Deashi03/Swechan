@@ -18,7 +18,7 @@
      "id": "s.jägare.1",
      "ja": "{狩|か}りをする{人|ひと}、{狩猟民|しゅりょうみん}",
      "defSv": "En person som dödar vilda djur för att få mat eller skinn.",
-     "defJa": "{食|た}べ{物|もの}や{毛皮|けがわ}を{得|え}るために、{野生|やせい}の{動物|どうぶつ}をとらえる{人|ひと}。",
+     "defJa": "{食|た}べ{物|もの}や{毛皮|けがわ}を{得|え}るために、{野生|やせい}の{動物|どうぶつ}をしとめる{人|ひと}。",
      "concept": false,
      "examples": [
       {
@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jaga",
@@ -63,10 +67,6 @@
        "ja": "{狩|か}りをする{人|ひと}たちは、{大|おお}きなグループで{一緒|いっしょ}に{狩|か}りをしました。"
       }
      ],
-     "usageNote": {
-      "sv": "Jaga kan också betyda att man springer efter någon för att fånga den: Hunden jagar katten.",
-      "ja": "「jaga」は、つかまえようとして{誰|だれ}かを{追|お}いかけるという{意味|いみ}でも{使|つか}います：Hunden jagar katten（{犬|いぬ}が{猫|ねこ}を{追|お}いかける）。"
-     },
      "frame": {
       "subject": "Jägarna"
      },
@@ -77,7 +77,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "djur"
+     "labelSv": "djur",
+     "collocations": [
+      "jaga älg",
+      "gå ut och jaga",
+      "jaga med spjut"
+     ]
     },
     {
      "id": "s.jaga.2",
@@ -96,7 +101,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jakt",
@@ -124,6 +133,7 @@
        "ja": "{長|なが}い{狩|か}りのあと、{狩|か}りをする{人|ひと}たちは{肉|にく}を{持|も}って{帰|かえ}ってきました。"
       }
      ],
+     "labelSv": "djur",
      "tags": [
       "historia",
       "förhistoria"
@@ -131,8 +141,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.jakt.2",
+     "ja": "（{何|なに}かを）{探|さが}し{求|もと}めること、{追跡|ついせき}",
+     "defSv": "När man letar efter något eller försöker få tag på någon.",
+     "defJa": "{何|なに}かを{探|さが}したり、{誰|だれ}かをつかまえようとしたりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi är på jakt efter en ny lägenhet.",
+       "ja": "{私|わたし}たちは{新|あたら}しいアパートを{探|さが}しています。"
+      }
+     ],
+     "labelSv": "leta efter",
+     "collocations": [
+      "på jakt efter",
+      "jakten på"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bytesdjur",
@@ -158,6 +194,10 @@
       {
        "sv": "Stora djur var viktiga bytesdjur för jägarna.",
        "ja": "{大|おお}きな{動物|どうぶつ}は、{狩|か}りをする{人|ひと}たちにとって{大切|たいせつ}な{獲物|えもの}でした。"
+      },
+      {
+       "sv": "Musen är ett bytesdjur för katten.",
+       "ja": "ネズミは{猫|ねこ}の{獲物|えもの}です。"
       }
      ],
      "explanation": {
@@ -170,9 +210,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett vanligt bytesdjur",
+      "vara bytesdjur för",
+      "stora bytesdjur"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spjut",
@@ -208,7 +257,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grotta",
@@ -244,7 +297,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nomad",
@@ -270,6 +327,10 @@
       {
        "sv": "Jägarna var nomader och flyttade efter djuren.",
        "ja": "{狩|か}りをする{人|ひと}たちは{移動|いどう}しながら{暮|く}らし、{動物|どうぶつ}を{追|お}って{移|うつ}り{住|す}みました。"
+      },
+      {
+       "sv": "Än i dag lever vissa folk som nomader med sina djur.",
+       "ja": "{今|いま}でも、{家畜|かちく}と{一緒|いっしょ}に{移動|いどう}しながら{暮|く}らす{民族|みんぞく}がいます。"
       }
      ],
      "explanation": {
@@ -282,9 +343,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "leva som nomad",
+      "ett folk av nomader"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.samlare",
@@ -323,7 +392,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.samlare.2",
@@ -345,9 +415,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ätlig",
@@ -372,6 +447,10 @@
       {
        "sv": "Alla bär i skogen är inte ätliga.",
        "ja": "{森|もり}のベリーがすべて{食|た}べられるわけではありません。"
+      },
+      {
+       "sv": "Är den här svampen ätlig eller giftig?",
+       "ja": "このきのこは{食|た}べられますか、それとも{毒|どく}がありますか。"
       }
      ],
      "explanation": {
@@ -384,9 +463,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ätlig svamp",
+      "ätliga bär",
+      "ätliga växter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.istid",
@@ -422,7 +510,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mammut",
@@ -458,7 +550,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överleva",
@@ -487,15 +583,46 @@
        "ja": "{火|ひ}がなかったら、{人々|ひとびと}は{氷河期|ひょうがき}を{生|い}き{延|の}びられなかったでしょう。"
       }
      ],
+     "labelSv": "fortsätta leva",
      "tags": [
       "historia",
       "förhistoria"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som överlever lever kvar trots att något farligt har hänt, till exempel en olycka, en sjukdom eller en kall vinter. Man kan också säga att ett företag eller en tradition överlever.",
+      "ja": "「överleva」は、{事故|じこ}や{病気|びょうき}、{寒|さむ}い{冬|ふゆ}など{危険|きけん}なことがあっても{生|い}き{続|つづ}けることです。{会社|かいしゃ}や{伝統|でんとう}が{生|い}き{残|のこ}る、と{言|い}うときにも{使|つか}います。"
      }
+    },
+    {
+     "id": "s.överleva.2",
+     "ja": "（{人|ひと}より）{長|なが}く{生|い}きる",
+     "defSv": "Leva längre än en annan person.",
+     "defJa": "ほかの{人|ひと}よりも{長|なが}く{生|い}きる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon överlevde sin man med tjugo år.",
+       "ja": "{彼女|かのじょ}は{夫|おっと}より20{年|ねん}{長|なが}く{生|い}きました。"
+      }
+     ],
+     "labelSv": "leva längre än",
+     "collocations": [
+      "överleva sin man",
+      "överleva sina barn"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

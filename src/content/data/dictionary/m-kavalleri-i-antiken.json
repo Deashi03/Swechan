@@ -24,6 +24,10 @@
       {
        "sv": "Kavalleriet anföll från sidan.",
        "ja": "{騎兵|きへい}は{横|よこ}から{攻|せ}めました。"
+      },
+      {
+       "sv": "Kavalleriet red runt fiendens armé.",
+       "ja": "{騎兵|きへい}は{敵|てき}の{軍|ぐん}の{周|まわ}りを{馬|うま}で{回|まわ}り{込|こ}みました。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lätt kavalleri",
+      "tungt kavalleri"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ryttare",
@@ -77,7 +89,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-29"
+    "date": "2026-12-03"
    }
   },
   {
@@ -104,8 +116,13 @@
       {
        "sv": "Med stigbyglar kunde ryttaren sitta mycket stadigare.",
        "ja": "あぶみがあると、{乗|の}り{手|て}はずっと{安定|あんてい}して{座|すわ}れました。"
+      },
+      {
+       "sv": "Hon satte foten i stigbygeln och klev upp på hästen.",
+       "ja": "{彼女|かのじょ}はあぶみに{足|あし}をかけて、{馬|うま}に{乗|の}りました。"
       }
      ],
+     "labelSv": "på sadeln",
      "explanation": {
       "sv": "En stigbygel är den sak där ryttaren sätter foten. Det finns en på var sida om hästen. Stigbyglar gör att ryttaren sitter mycket stadigare och inte så lätt faller av. De kom till ganska sent i historien, och innan dess var det svårare att slåss till häst.",
       "ja": "「stigbygel」は、{乗|の}り{手|て}が{足|あし}を{置|お}くものです。{馬|うま}の{左右|さゆう}に{一|ひと}つずつあります。あぶみがあると、{乗|の}り{手|て}はずっと{安定|あんてい}して{座|すわ}り、{簡単|かんたん}には{落|お}ちなくなります。{歴史|れきし}の{中|なか}ではかなり{遅|おそ}く{登場|とうじょう}し、それまでは{馬|うま}の{上|うえ}で{戦|たたか}うのはもっと{難|むずか}しいことでした。"
@@ -116,9 +133,43 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sätta foten i stigbygeln"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.stigbygel.2",
+     "ja": "（{耳|みみ}の）アブミ{骨|こつ}",
+     "defSv": "Ett mycket litet ben inne i örat.",
+     "defJa": "{耳|みみ}の{中|なか}にある、とても{小|ちい}さな{骨|ほね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Stigbygeln är kroppens minsta ben.",
+       "ja": "アブミ{骨|こつ}は{体|からだ}でいちばん{小|ちい}さい{骨|ほね}です。"
+      },
+      {
+       "sv": "Ljudet går vidare genom stigbygeln.",
+       "ja": "{音|おと}はアブミ{骨|こつ}を{通|とお}って{先|さき}へ{伝|つた}わります。"
+      }
+     ],
+     "labelSv": "i örat",
+     "collocations": [
+      "stigbygeln i örat"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tygel",
@@ -144,6 +195,10 @@
       {
        "sv": "Ryttaren höll tyglarna i vänster hand.",
        "ja": "{乗|の}り{手|て}は{左手|ひだりて}で{手綱|たづな}を{持|も}っていました。"
+      },
+      {
+       "sv": "Han drog i tyglarna, och hästen stannade.",
+       "ja": "{彼|かれ}が{手綱|たづな}を{引|ひ}くと、{馬|うま}は{止|と}まりました。"
       }
      ],
      "explanation": {
@@ -156,12 +211,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hålla i tyglarna",
+      "dra i tyglarna",
+      "släppa tyglarna"
+     ]
     }
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-29"
+    "date": "2026-12-03"
    }
   },
   {
@@ -188,6 +248,10 @@
       {
        "sv": "Ryttaren sänkte sin lans och red fram.",
        "ja": "{乗|の}り{手|て}は{槍|やり}を{下|さ}げて{馬|うま}で{進|すす}み{出|で}ました。"
+      },
+      {
+       "sv": "Riddarna red mot varandra med lansar.",
+       "ja": "{騎士|きし}たちは{槍|やり}を{持|も}って{互|たが}いに{向|む}かって{馬|うま}を{走|はし}らせました。"
       }
      ],
      "explanation": {
@@ -200,9 +264,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Uttrycket bryta en lans för någon eller något betyder att man talar för och försvarar någon eller något.",
+      "ja": "「bryta en lans för …」は、{誰|だれ}かや{何|なに}かを{支持|しじ}して{弁護|べんご}するという{意味|いみ}の{表現|ひょうげん}です。"
+     },
+     "collocations": [
+      "sänka lansen",
+      "bryta en lans för något"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.galoppera",
@@ -229,8 +305,13 @@
       {
        "sv": "Hästarna galopperade över slätten.",
        "ja": "{馬|うま}たちは{平原|へいげん}を{全速力|ぜんそくりょく}で{駆|か}けました。"
+      },
+      {
+       "sv": "Hästen galopperade iväg längs stranden.",
+       "ja": "{馬|うま}は{浜辺|はまべ}に{沿|そ}って{全速力|ぜんそくりょく}で{駆|か}けていきました。"
       }
      ],
+     "labelSv": "om häst",
      "explanation": {
       "sv": "Att galoppera är hästens snabbaste sätt att springa. När en häst galopperar lyfter den en stund alla fyra benen från marken. Ett kavalleri som galopperade rakt mot fiendens led var mycket skrämmande.",
       "ja": "「galoppera」は、{馬|うま}のいちばん{速|はや}い{走|はし}り{方|かた}です。{馬|うま}がギャロップするとき、{一瞬|いっしゅん}、{四|よっ}つの{足|あし}すべてが{地面|じめん}から{離|はな}れます。{敵|てき}の{列|れつ}に{向|む}かってまっすぐ{駆|か}けてくる{騎兵|きへい}は、とても{恐|おそ}ろしいものでした。"
@@ -244,9 +325,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "galoppera iväg",
+      "galoppera fram"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.galoppera.2",
+     "ja": "（{物価|ぶっか}などが）{急上昇|きゅうじょうしょう}する、どんどん{進|すす}む",
+     "defSv": "Öka eller gå mycket snabbt, så att det är svårt att stoppa.",
+     "defJa": "{止|と}めるのが{難|むずか}しいほど、とても{速|はや}く{増|ふ}えたり{進|すす}んだりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Priserna galopperade under kriget.",
+       "ja": "{戦争中|せんそうちゅう}、{物価|ぶっか}は{急上昇|きゅうじょうしょう}しました。"
+      },
+      {
+       "sv": "Tiden galopperar iväg.",
+       "ja": "{時間|じかん}はどんどん{過|す}ぎていきます。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "priserna galopperar",
+      "galopperande priser"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.beriden",
@@ -271,6 +388,10 @@
       {
        "sv": "De beridna soldaterna kom fort fram.",
        "ja": "{騎乗|きじょう}の{兵士|へいし}たちは{速|はや}くやってきました。"
+      },
+      {
+       "sv": "Beriden polis höll ordning vid matchen.",
+       "ja": "{騎馬警察|きばけいさつ}が{試合|しあい}で{秩序|ちつじょ}を{保|たも}ちました。"
       }
      ],
      "explanation": {
@@ -283,9 +404,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "beriden polis",
+      "beridna soldater"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.spana",
@@ -312,6 +441,10 @@
       {
        "sv": "Ryttarna red i förväg för att spana.",
        "ja": "{乗|の}り{手|て}たちは{偵察|ていさつ}するために{先|さき}に{馬|うま}で{進|すす}みました。"
+      },
+      {
+       "sv": "Hon spanade efter båten från stranden.",
+       "ja": "{彼女|かのじょ}は{浜辺|はまべ}からボートを{探|さが}して{見張|みは}っていました。"
       }
      ],
      "explanation": {
@@ -327,9 +460,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "spana efter något",
+      "spana in någon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förfölja",
@@ -356,11 +497,16 @@
       {
        "sv": "Kavalleriet förföljde fienden som flydde.",
        "ja": "{騎兵|きへい}は{逃|に}げる{敵|てき}を{追跡|ついせき}しました。"
+      },
+      {
+       "sv": "Polisen förföljde bilen genom staden.",
+       "ja": "{警察|けいさつ}はその{車|くるま}を{町中|まちじゅう}{追跡|ついせき}しました。"
       }
      ],
+     "labelSv": "följa efter",
      "explanation": {
-      "sv": "Att förfölja någon betyder att följa efter honom för att fånga eller besegra honom. I ett slag var det ofta kavalleriet som förföljde en fiende som hade börjat fly. Ordet används också i vardagen: en tanke kan förfölja en, alltså komma tillbaka hela tiden.",
-      "ja": "「förfölja」は、{誰|だれ}かをつかまえたり{打|う}ち{負|ま}かしたりするために{追|お}いかけるという{意味|いみ}です。{戦|たたか}いでは、{逃|に}げ{始|はじ}めた{敵|てき}を{追跡|ついせき}するのはたいてい{騎兵|きへい}でした。{日常|にちじょう}でも{使|つか}います：ある{考|かんが}えが「förfölja」する、つまり{何度|なんど}も{頭|あたま}に{戻|もど}ってくる、という{使|つか}い{方|かた}もあります。"
+      "sv": "Att förfölja någon betyder att följa efter honom för att fånga eller besegra honom. I ett slag var det ofta kavalleriet som förföljde en fiende som hade börjat fly.",
+      "ja": "「förfölja」は、{誰|だれ}かをつかまえたり{打|う}ち{負|ま}かしたりするために{追|お}いかけるという{意味|いみ}です。{戦|たたか}いでは、{逃|に}げ{始|はじ}めた{敵|てき}を{追跡|ついせき}するのはたいてい{騎兵|きへい}でした。"
      },
      "frame": {
       "subject": "Soldaterna",
@@ -372,9 +518,70 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förfölja fienden"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.förfölja.2",
+     "ja": "{迫害|はくがい}する",
+     "defSv": "Behandla en grupp människor mycket illa under lång tid, till exempel på grund av deras tro.",
+     "defJa": "{信仰|しんこう}などを{理由|りゆう}に、ある{集団|しゅうだん}の{人|ひと}びとを{長|なが}い{間|あいだ}ひどく{扱|あつか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Under långa perioder förföljdes människor för sin tro.",
+       "ja": "{長|なが}い{期間|きかん}、{人|ひと}びとは{信仰|しんこう}のために{迫害|はくがい}されました。"
+      },
+      {
+       "sv": "Han förföljdes för sina åsikter.",
+       "ja": "{彼|かれ}は{自分|じぶん}の{意見|いけん}のために{迫害|はくがい}されました。"
+      }
+     ],
+     "labelSv": "behandla illa",
+     "collocations": [
+      "förfölja en grupp",
+      "förföljas för sin tro"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
+    },
+    {
+     "id": "s.förfölja.3",
+     "ja": "（{考|かんが}えや{記憶|きおく}が）つきまとう",
+     "defSv": "Om tankar, minnen eller otur: komma tillbaka hela tiden, fast man inte vill.",
+     "defJa": "{考|かんが}えや{記憶|きおく}、{不運|ふうん}などが、いやなのに{何度|なんど}も{戻|もど}ってくる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Minnet av olyckan förföljde honom i många år.",
+       "ja": "その{事故|じこ}の{記憶|きおく}は{何年|なんねん}も{彼|かれ}につきまといました。"
+      },
+      {
+       "sv": "Otur har förföljt laget hela året.",
+       "ja": "そのチームは{一年中|いちねんじゅう}{不運|ふうん}につきまとわれています。"
+      }
+     ],
+     "labelSv": "om tankar",
+     "collocations": [
+      "förföljas av otur"
+     ],
+     "order": 3,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.krigselefant",
@@ -400,6 +607,10 @@
       {
        "sv": "Fienden blev rädd när krigselefanterna kom.",
        "ja": "{戦象|せんぞう}がやってくると、{敵|てき}はおびえました。"
+      },
+      {
+       "sv": "Krigselefanterna gick först, före soldaterna.",
+       "ja": "{戦象|せんぞう}は{兵士|へいし}たちより{先|さき}に{進|すす}みました。"
       }
      ],
      "explanation": {
@@ -412,9 +623,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en armé med krigselefanter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

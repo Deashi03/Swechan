@@ -38,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.härda",
@@ -66,6 +70,10 @@
       {
        "sv": "Det kalla vattnet skulle härda pojkarna.",
        "ja": "{冷|つめ}たい{水|みず}で{少年|しょうねん}たちを{鍛|きた}えるつもりでした。"
+      },
+      {
+       "sv": "Hon härdade sig genom att bada i kallt vatten varje morgon.",
+       "ja": "{彼女|かのじょ}は{毎朝|まいあさ}{冷|つめ}たい{水|みず}に{入|はい}って{体|からだ}を{鍛|きた}えました。"
       }
      ],
      "labelSv": "göra tålig",
@@ -83,7 +91,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "härda sig",
+      "härda kroppen",
+      "härdad av livet"
+     ]
     },
     {
      "id": "s.härda.2",
@@ -126,7 +139,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-22"
+    "date": "2026-12-02"
    }
   },
   {
@@ -152,6 +165,10 @@
       {
        "sv": "Rummet var spartanskt: en säng och en stol.",
        "ja": "{部屋|へや}はとても{質素|しっそ}で、ベッドといすが{一|ひと}つずつあるだけでした。"
+      },
+      {
+       "sv": "Stugan var spartansk, utan el och vatten.",
+       "ja": "その{小屋|こや}は{電気|でんき}も{水道|すいどう}もない{質素|しっそ}なものでした。"
       }
      ],
      "explanation": {
@@ -165,7 +182,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "enkel"
+     "labelSv": "enkel",
+     "collocations": [
+      "spartanskt inredd",
+      "ett spartanskt liv"
+     ]
     },
     {
      "id": "s.spartansk.2",
@@ -184,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tapper",
@@ -211,6 +236,10 @@
       {
        "sv": "Den tappra soldaten stannade kvar.",
        "ja": "その{勇敢|ゆうかん}な{兵士|へいし}はその{場|ば}に{残|のこ}りました。"
+      },
+      {
+       "sv": "Laget spelade tappert men förlorade.",
+       "ja": "チームは{勇敢|ゆうかん}に{戦|たたか}いましたが、{負|ま}けました。"
       }
      ],
      "explanation": {
@@ -223,9 +252,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en tapper soldat",
+      "kämpa tappert"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ära",
@@ -251,8 +288,13 @@
       {
        "sv": "Soldaten vann stor ära i kriget.",
        "ja": "その{兵士|へいし}は{戦争|せんそう}で{大|おお}きな{名誉|めいよ}を{得|え}ました。"
+      },
+      {
+       "sv": "Det är en stor ära att få vara här i dag.",
+       "ja": "{今日|きょう}ここにいられることは、たいへん{光栄|こうえい}です。"
       }
      ],
+     "labelSv": "respekt",
      "explanation": {
       "sv": "Ära är det fina rykte som man får när man har gjort något stort eller modigt. Förr var äran mycket viktig för krigare och adelsmän, och den som förlorade sin ära skämdes. Man säger också till exempel det är en ära att få träffa dig, när man vill vara artig.",
       "ja": "「ära」は、{大|おお}きなことや{勇敢|ゆうかん}なことをしたときに{得|え}られるよい{評判|ひょうばん}です。{昔|むかし}は{戦士|せんし}や{貴族|きぞく}にとって{名誉|めいよ}はとても{大切|たいせつ}で、{名誉|めいよ}を{失|うしな}った{人|ひと}は{恥|は}じました。「det är en ära att få träffa dig（お{会|あ}いできて{光栄|こうえい}です）」のように、ていねいな{表現|ひょうげん}にも{使|つか}います。"
@@ -263,9 +305,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vinna ära",
+      "kämpa för äran",
+      "det är en ära"
+     ]
+    },
+    {
+     "id": "s.ära.2",
+     "ja": "（{成果|せいか}の）{功績|こうせき}、{手柄|てがら}",
+     "defSv": "Beröm för något bra som man har gjort.",
+     "defJa": "よいことをしたことに{対|たい}するほめ{言葉|ことば}や{評価|ひょうか}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hela laget ska ha äran för segern.",
+       "ja": "{勝利|しょうり}の{手柄|てがら}はチーム{全員|ぜんいん}のものです。"
+      }
+     ],
+     "labelSv": "beröm",
+     "collocations": [
+      "få äran för något",
+      "ta åt sig äran"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ofri",
@@ -290,6 +363,10 @@
       {
        "sv": "De ofria bönderna fick inte lämna jorden.",
        "ja": "{自由|じゆう}のない{農民|のうみん}たちは、{土地|とち}を{離|はな}れることが{許|ゆる}されませんでした。"
+      },
+      {
+       "sv": "Hon kände sig ofri i den lilla byn.",
+       "ja": "{彼女|かのじょ}はその{小|ちい}さな{村|むら}で{束縛|そくばく}されているように{感|かん}じました。"
       }
      ],
      "explanation": {
@@ -302,9 +379,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ofria människor",
+      "känna sig ofri"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppror",
@@ -330,8 +415,13 @@
       {
        "sv": "Bönderna gjorde uppror mot kungen.",
        "ja": "{農民|のうみん}たちは{王|おう}に{対|たい}して{反乱|はんらん}を{起|お}こしました。"
+      },
+      {
+       "sv": "Upproret slogs ner av armén.",
+       "ja": "その{反乱|はんらん}は{軍|ぐん}によって{鎮圧|ちんあつ}されました。"
       }
      ],
+     "labelSv": "strid mot makten",
      "explanation": {
       "sv": "Ett uppror betyder att en grupp inte längre vill lyda sina ledare och försöker ta makten eller ändra sin situation, ofta med våld. Man säger göra uppror. Ordet kan också användas om mindre saker, till exempel när en tonåring gör uppror mot sina föräldrar.",
       "ja": "「uppror」は、あるグループがもう{指導者|しどうしゃ}に{従|したが}いたくないと{考|かんが}え、たいてい{暴力|ぼうりょく}を{使|つか}って、{権力|けんりょく}を{奪|うば}ったり{自分|じぶん}たちの{状況|じょうきょう}を{変|か}えたりしようとすることです。「göra uppror（{反乱|はんらん}を{起|お}こす）」と{言|い}います。{十代|じゅうだい}の{子|こ}が{親|おや}に{反抗|はんこう}するような、もっと{小|ちい}さなことにも{使|つか}えます。"
@@ -342,9 +432,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra uppror",
+      "slå ner ett uppror"
+     ]
+    },
+    {
+     "id": "s.uppror.2",
+     "ja": "{大騒|おおさわ}ぎ、{動揺|どうよう}",
+     "defSv": "Ett läge där många människor är arga.",
+     "defJa": "{多|おお}くの{人|ひと}が{怒|おこ}っている{状態|じょうたい}。",
+     "usageNote": {
+      "sv": "Används i uttrycket i uppror.",
+      "ja": "「i uppror」の{形|かたち}で{使|つか}う。"
+     },
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hela byn var i uppror efter beslutet.",
+       "ja": "その{決定|けってい}のあと、{村|むら}{中|じゅう}が{大騒|おおさわ}ぎになりました。"
+      }
+     ],
+     "labelSv": "upprörd stämning",
+     "collocations": [
+      "vara i uppror"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lakonisk",
@@ -369,6 +492,10 @@
       {
        "sv": "Hans svar var lakoniskt: Nej.",
        "ja": "{彼|かれ}の{答|こた}えはそっけなく、「いいえ」の{一言|ひとこと}だけでした。"
+      },
+      {
+       "sv": "”Kanske”, svarade hon lakoniskt.",
+       "ja": "「たぶんね」と{彼女|かのじょ}はそっけなく{答|こた}えました。"
       }
      ],
      "explanation": {
@@ -381,9 +508,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett lakoniskt svar",
+      "svara lakoniskt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
