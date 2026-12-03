@@ -24,8 +24,13 @@
       {
        "sv": "Fälttåget varade i flera månader.",
        "ja": "その{遠征|えんせい}は{数|すう}か{月|げつ}{続|つづ}きました。"
+      },
+      {
+       "sv": "Kungen var själv med på många fälttåg.",
+       "ja": "{王|おう}は{自|みずか}ら{多|おお}くの{遠征|えんせい}に{加|くわ}わりました。"
       }
      ],
+     "labelSv": "krig",
      "explanation": {
       "sv": "Ett fälttåg är allt det som en armé gör när den drar ut i krig under en säsong eller en längre tid: långa resor till fots, läger, belägringar och slag. Ett fälttåg kräver mycket planering, för soldaterna måste ha mat och vatten hela tiden. Många fälttåg misslyckades inte i strid, utan för att armén fick slut på mat.",
       "ja": "「fälttåg」は、{軍隊|ぐんたい}が{一|ひと}つの{季節|きせつ}や{長期間|ちょうきかん}にわたって{戦争|せんそう}に{出|で}るときに{行|おこな}うすべてのこと、つまり{行軍|こうぐん}、{野営|やえい}、{包囲|ほうい}、{会戦|かいせん}などを{指|さ}します。{兵士|へいし}はつねに{食料|しょくりょう}と{水|みず}を{必要|ひつよう}とするので、{遠征|えんせい}には{多|おお}くの{計画|けいかく}が{必要|ひつよう}です。{多|おお}くの{遠征|えんせい}は{戦闘|せんとう}ではなく、{食料|しょくりょう}が{尽|つ}きたために{失敗|しっぱい}しました。"
@@ -36,9 +41,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ge sig ut på fälttåg",
+      "ett långt fälttåg"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.fälttåg.2",
+     "ja": "（{社会|しゃかい}{運動|うんどう}の）キャンペーン",
+     "defSv": "En lång och planerad kamp för att ändra något i samhället.",
+     "defJa": "{社会|しゃかい}の{何|なに}かを{変|か}えるための、{長|なが}く{計画的|けいかくてき}な{取|と}り{組|く}み。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon startade ett fälttåg mot rökning.",
+       "ja": "{彼女|かのじょ}は{喫煙|きつえん}に{反対|はんたい}するキャンペーンを{始|はじ}めました。"
+      },
+      {
+       "sv": "Tidningen startade ett fälttåg för bättre skolor.",
+       "ja": "その{新聞|しんぶん}は、よりよい{学校|がっこう}を{求|もと}めるキャンペーンを{始|はじ}めました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "ett fälttåg mot något",
+      "ett fälttåg för något"
+     ],
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.försörjning",
@@ -64,11 +105,16 @@
       {
        "sv": "Arméns försörjning var ett stort problem.",
        "ja": "{軍隊|ぐんたい}の{補給|ほきゅう}は{大|おお}きな{問題|もんだい}でした。"
+      },
+      {
+       "sv": "Fienden skar av stadens försörjning.",
+       "ja": "{敵|てき}は{町|まち}への{補給|ほきゅう}を{断|た}ちました。"
       }
      ],
+     "labelSv": "mat och annat",
      "explanation": {
-      "sv": "Försörjning handlar om att hela tiden få fram mat, vatten och annat som man behöver. För en armé var försörjningen ofta det svåraste av allt. Tusentals soldater och djur åt mycket varje dag, och allt måste komma fram i tid. Ordet används också om att försörja en familj, alltså att få pengar till mat och husrum.",
-      "ja": "「försörjning」は、{食料|しょくりょう}や{水|みず}など{必要|ひつよう}なものを、つねに{届|とど}けることです。{軍隊|ぐんたい}にとって、{補給|ほきゅう}はしばしば{何|なに}よりも{難|むずか}しいことでした。{何千|なんぜん}もの{兵士|へいし}と{動物|どうぶつ}が{毎日|まいにち}たくさん{食|た}べ、そのすべてを{時間|じかん}どおりに{届|とど}けなければなりませんでした。{家族|かぞく}を{養|やしな}う、つまり{食事|しょくじ}や{住|す}まいのためにお{金|かね}を{稼|かせ}ぐという{意味|いみ}でも{使|つか}います。"
+      "sv": "Försörjning handlar om att hela tiden få fram mat, vatten och annat som man behöver. För en armé var försörjningen ofta det svåraste av allt. Tusentals soldater och djur åt mycket varje dag, och allt måste komma fram i tid.",
+      "ja": "「försörjning」は、{食料|しょくりょう}や{水|みず}など{必要|ひつよう}なものを、つねに{届|とど}けることです。{軍隊|ぐんたい}にとって、{補給|ほきゅう}はしばしば{何|なに}よりも{難|むずか}しいことでした。{何千|なんぜん}もの{兵士|へいし}と{動物|どうぶつ}が{毎日|まいにち}たくさん{食|た}べ、そのすべてを{時間|じかん}どおりに{届|とど}けなければなりませんでした。"
      },
      "tags": [
       "historia",
@@ -76,9 +122,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "arméns försörjning",
+      "skära av försörjningen"
+     ],
+     "order": 2
+    },
+    {
+     "id": "s.försörjning.2",
+     "ja": "{生計|せいけい}、{暮|く}らしを{立|た}てること",
+     "defSv": "Det att man får pengar till det man behöver för att leva.",
+     "defJa": "{生活|せいかつ}に{必要|ひつよう}なもののためにお{金|かね}を{稼|かせ}ぐこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fiskade för sin försörjning.",
+       "ja": "{彼女|かのじょ}は{生計|せいけい}を{立|た}てるために{漁|りょう}をしていました。"
+      },
+      {
+       "sv": "Jobbet är hans enda försörjning.",
+       "ja": "その{仕事|しごと}が{彼|かれ}の{唯一|ゆいいつ}の{収入源|しゅうにゅうげん}です。"
+      }
+     ],
+     "labelSv": "pengar att leva på",
+     "collocations": [
+      "sköta sin egen försörjning",
+      "sin försörjning"
+     ],
+     "order": 1,
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.proviant",
@@ -104,6 +186,10 @@
       {
        "sv": "Soldaterna bar proviant för tre dagar.",
        "ja": "{兵士|へいし}たちは{三日分|みっかぶん}の{食料|しょくりょう}を{持|も}っていました。"
+      },
+      {
+       "sv": "Vi tog med proviant för hela dagen.",
+       "ja": "{私|わたし}たちは{一日分|いちにちぶん}の{食料|しょくりょう}を{持|も}っていきました。"
       }
      ],
      "explanation": {
@@ -116,9 +202,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta med proviant",
+      "proviant för tre dagar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tross",
@@ -144,6 +238,10 @@
       {
        "sv": "Trossen rörde sig långsamt bakom armén.",
        "ja": "{輜重|しちょう}は{軍|ぐん}の{後|うし}ろをゆっくり{動|うご}いていました。"
+      },
+      {
+       "sv": "Fienden anföll trossen och tog all mat.",
+       "ja": "{敵|てき}は{輜重|しちょう}を{襲|おそ}って、{食料|しょくりょう}をすべて{奪|うば}いました。"
       }
      ],
      "labelSv": "militär",
@@ -158,7 +256,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "arméns tross",
+      "ta fiendens tross"
+     ]
     },
     {
      "id": "s.tross.2",
@@ -200,7 +302,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-23"
+    "date": "2026-12-03"
    }
   },
   {
@@ -227,6 +329,10 @@
       {
        "sv": "Packdjuren bar maten och tälten.",
        "ja": "{荷物|にもつ}を{運|はこ}ぶ{動物|どうぶつ}が、{食料|しょくりょう}とテントを{運|はこ}びました。"
+      },
+      {
+       "sv": "I bergen används hästar fortfarande som packdjur.",
+       "ja": "{山|やま}では、{今|いま}でも{馬|うま}が{荷物|にもつ}を{運|はこ}ぶ{動物|どうぶつ}として{使|つか}われています。"
       }
      ],
      "explanation": {
@@ -239,9 +345,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "använda packdjur",
+      "lasta packdjuren"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mula",
@@ -267,6 +381,10 @@
       {
        "sv": "Mulorna orkade bära tunga packningar.",
        "ja": "ラバたちは{重|おも}い{荷物|にもつ}を{運|はこ}ぶことができました。"
+      },
+      {
+       "sv": "Mulan bar säckarna upp för berget.",
+       "ja": "ラバは{袋|ふくろ}を{山|やま}の{上|うえ}まで{運|はこ}びました。"
       }
      ],
      "explanation": {
@@ -279,9 +397,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Man säger envis som en mula om en person som inte vill ändra sig.",
+      "ja": "{考|かんが}えを{変|か}えようとしない{人|ひと}のことを「envis som en mula（ラバのように{頑固|がんこ}）」と{言|い}います。"
+     },
+     "collocations": [
+      "lasta en mula",
+      "envis som en mula"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.marsch",
@@ -353,18 +483,18 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-26"
+    "date": "2026-12-03"
    }
   },
   {
    "id": "e.förnödenheter",
-   "lemma": "förnödenheter",
+   "lemma": "förnödenhet",
    "pos": "noun",
    "level": "C1",
    "inflection": {
     "kind": "noun",
     "gender": "en",
-    "indefSg": "förnödenheter",
+    "indefSg": "förnödenhet",
     "defSg": "förnödenheten",
     "indefPl": "förnödenheter",
     "defPl": "förnödenheterna"
@@ -380,6 +510,10 @@
       {
        "sv": "Staden saknade förnödenheter efter belägringen.",
        "ja": "{包囲|ほうい}のあと、{町|まち}には{物資|ぶっし}が{不足|ふそく}していました。"
+      },
+      {
+       "sv": "Båten kom med förnödenheter till ön.",
+       "ja": "{船|ふね}が{島|しま}に{物資|ぶっし}を{運|はこ}んできました。"
       }
      ],
      "explanation": {
@@ -392,9 +526,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skicka förnödenheter",
+      "brist på förnödenheter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vinterkvarter",
@@ -420,6 +562,10 @@
       {
        "sv": "Armén gick i vinterkvarter i november.",
        "ja": "{軍隊|ぐんたい}は11{月|がつ}に{冬営地|とうえいち}に{入|はい}りました。"
+      },
+      {
+       "sv": "Soldaterna låg i vinterkvarter i en liten stad.",
+       "ja": "{兵士|へいし}たちは{小|ちい}さな{町|まち}で{冬営|とうえい}していました。"
       }
      ],
      "labelSv": "armé",
@@ -433,7 +579,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå i vinterkvarter",
+      "ligga i vinterkvarter"
+     ],
+     "order": 1
     },
     {
      "id": "s.vinterkvarter.2",
@@ -459,9 +610,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
