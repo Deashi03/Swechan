@@ -501,3 +501,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
   - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
   - japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Astronomi & rymd (R06-A06, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *nedslag* 2/3, *nattsida* 2, *dagsljus* 2, *elliptisk* 2, *morgonstjärna* 2, *smälta samman* 2, *långtidsexponering* 2, *återinträde* 2 (arbetsmarknaden) och *plaska ner* 2 (visas före rymdbetydelsen)
+  - källorna NE "kikare" (7–10 gångers förstoring), "polarnatt", "scintillation", NAOJ och Nipponica är inte kontrollerade som exakta uppslag
+  - "studsa tillbaka ut i rymden" i förklaringen till *återinträde* är en förenkling
+  - namnen Haruto, Mika, Hiro och Birgitta i lästexterna finns inte i `quality/characters.json`
+  - `s.obemannad.2` ("utan personal") passar troligen bättre än `.1` i `m.automatiserade-fabriker`; den ägande gruppen får avgöra
+  - japanskan i nya betydelser och förklaringar är AI-utkast
