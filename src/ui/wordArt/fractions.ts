@@ -7,7 +7,7 @@
  * increase/decrease) share one layout where only the marked part differs. A grey reference shows what the
  * word is not. Digits and maths signs only (+ − × ÷ = ≈ < > % π); no words, no letters, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { HL, T, mini } from './people';
 import { greyed } from './blindFix';
 import { clock } from './time';
@@ -103,11 +103,11 @@ export const FRACTION_MOTIFS: Record<string, Svg> = {
   'brak.öre': all(tagShape(56, 58, 92, 44), T(46, 68, '14,', 26), T(78, 68, '90', 26, HL), box(63, 44, 32, 32), greyed(coin(24, 98, 8)), cross(24, 98, 7)),
   // ── 3115 Avrundning ─────────────────────────────────────────────
   'brak.avrundning': all(line('M10 70 L110 70', C.ink, 2), line(range(11).map((i) => `M${10 + i * 10} ${i % 5 ? 66 : 62} L${10 + i * 10} ${i % 5 ? 74 : 78}`).join(' '), C.ink, 1.4), T(10, 94, '4', 14), T(110, 94, '5', 14), circle(90, 70, 4, C.ink, null), T(84, 56, '4,8', 13), path('M92 60 C98 36 108 40 110 62', 'none', HL, 2.6), arrow(108, 54, 110, 63, HL, 2.6), circle(110, 70, 5, 'none', HL, 2.6)),
-  'brak.avrunda-uppåt': all(vscale(40, 102, 22, '3', '4'), circle(40, 46, 5, C.ink, null), T(18, 51, '3,7', 12), path('M70 104 L70 52 L58 52 L82 18 L106 52 L94 52 L94 104 Z', HL, C.ink, 1.6), circle(40, 22, 7, 'none', HL, 2.8), line('M47 22 L60 22', HL, 2, '3 2')),
-  'brak.avrunda-nedåt': all(vscale(64, 102, 22, '3', '4'), circle(64, 86, 5, C.ink, null), T(94, 91, '3,2', 16), arrow(78, 90, 78, 104, HL, 3.4), circle(64, 102, 7, 'none', HL, 2.8)),
+  'brak.avrunda-uppåt': all(vscale(40, 102, 22, '3', '4'), circle(40, 46, 5, C.ink, null), T(18, 51, '3,7', 12), waIn('b6-brak-avrunda-upp', 0, 16, path('M70 104 L70 52 L58 52 L82 18 L106 52 L94 52 L94 104 Z', HL, C.ink, 1.6)), circle(40, 22, 7, 'none', HL, 2.8), line('M47 22 L60 22', HL, 2, '3 2')),
+  'brak.avrunda-nedåt': all(vscale(64, 102, 22, '3', '4'), circle(64, 86, 5, C.ink, null), T(94, 91, '3,2', 16), waIn('b6-brak-avrunda-ned', 0, -10, arrow(78, 90, 78, 104, HL, 3.4)), circle(64, 102, 7, 'none', HL, 2.8)),
   'brak.närmevärde': all(greyed(T(60, 34, 'π = 3,14159…', 15)), arrow(60, 44, 60, 60, HL, 3), rect(30, 64, 60, 34, 'rgba(228,87,46,0.12)', 4, HL, 2.8), T(60, 90, '3,14', 26, HL)),
   'brak.ungefär-lika-med': all(T(24, 60, '9,8', 20), path('M48 46 c4 -4 8 -4 12 0 s8 4 12 0 M48 58 c4 -4 8 -4 12 0 s8 4 12 0', 'none', HL, 4.4), T(96, 60, '10', 22), greyed(T(60, 100, '=', 22)), cross(60, 93, 7)),
-  'brak.öresavrundning': all(rect(12, 18, 44, 60, C.white, 2, C.ink, 1.6), line('M18 30 L48 30 M18 38 L42 38 M18 46 L46 46', C.grey2, 2), line('M16 56 L52 56', C.ink, 1), T(34, 70, '47,60', 12), arrow(60, 48, 74, 48, HL, 3), rect(78, 30, 34, 36, 'rgba(228,87,46,0.12)', 4, HL, 2.4), T(95, 54, '48', 18, HL), coin(28, 98, 8), coin(46, 98, 8), coin(64, 98, 8), coin(82, 98, 8)),
+  'brak.öresavrundning': all(rect(12, 18, 44, 60, C.white, 2, C.ink, 1.6), line('M18 30 L48 30 M18 38 L42 38 M18 46 L46 46', C.grey2, 2), line('M16 56 L52 56', C.ink, 1), T(34, 70, '47,60', 12), waIn('b6-brak-oresavr', -14, 0, arrow(60, 48, 74, 48, HL, 3), rect(78, 30, 34, 36, 'rgba(228,87,46,0.12)', 4, HL, 2.4), T(95, 54, '48', 18, HL)), coin(28, 98, 8), coin(46, 98, 8), coin(64, 98, 8), coin(82, 98, 8)),
   'brak.värdesiffra': all(T(25, 70, '0,0', 28, C.grey), rect(48, 44, 66, 36, 'rgba(228,87,46,0.12)', 4, HL, 2.4), T(81, 70, '350', 28, HL), ...[59, 81, 103].map((x) => circle(x, 92, 3, HL, null))),
   // ── 3116 Procent i vardagen ──────────────────────────────────────
   'brak.procent': all(circle(60, 60, 46, '#fbe1d6', HL, 3), circle(42, 40, 11, 'none', HL, 7), circle(78, 80, 11, 'none', HL, 7), line('M82 30 L38 90', HL, 8)),

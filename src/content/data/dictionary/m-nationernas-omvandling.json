@@ -329,7 +329,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.isolering.2",
@@ -341,6 +342,10 @@
       {
        "sv": "Huset har tjock isolering i taket.",
        "ja": "その{家|いえ}は{屋根|やね}に{厚|あつ}い{断熱材|だんねつざい}が{入|はい}っています。"
+      },
+      {
+       "sv": "Med bättre isolering behöver huset mindre energi.",
+       "ja": "{断熱|だんねつ}をよくすれば、{家|いえ}に{必要|ひつよう}なエネルギーは{少|すく}なくなります。"
       }
      ],
      "labelSv": "mot värme och kyla",
@@ -354,9 +359,40 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2,
+     "collocations": [
+      "tjock isolering",
+      "isolering i väggarna"
+     ]
+    },
+    {
+     "id": "s.isolering.3",
+     "ja": "（{電線|でんせん}の）{絶縁|ぜつえん}、{被覆|ひふく}",
+     "defSv": "Plast eller gummi runt en sladd, så att strömmen inte kan gå ut.",
+     "defJa": "{電流|でんりゅう}が{外|そと}に{流|なが}れないように、コードのまわりを{覆|おお}うプラスチックやゴム。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Isoleringen på sladden har gått sönder, så du får inte använda den.",
+       "ja": "コードの{被覆|ひふく}が{破|やぶ}れているので、{使|つか}ってはいけません。"
+      }
+     ],
+     "labelSv": "på en sladd",
+     "tags": [
+      "el"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.västerländsk",

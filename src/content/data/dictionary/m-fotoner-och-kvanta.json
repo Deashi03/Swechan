@@ -24,6 +24,10 @@
       {
        "sv": "En lampa sänder ut miljarder fotoner varje sekund.",
        "ja": "ランプは{毎秒|まいびょう}{何十億|なんじゅうおく}もの{光子|こうし}を{出|だ}しています。"
+      },
+      {
+       "sv": "Fotonerna i UV-strålning har så mycket energi att de kan skada huden.",
+       "ja": "{紫外線|しがいせん}の{光子|こうし}はエネルギーが{大|おお}きいので、{肌|はだ}を{傷|いた}めることがあります。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en foton av blått ljus",
+      "fotonens energi"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvantum",
@@ -64,6 +76,10 @@
       {
        "sv": "Ljus sänds ut i små kvanta, som kallas fotoner.",
        "ja": "{光|ひかり}は{光子|こうし}と{呼|よ}ばれる{小|ちい}さな{量子|りょうし}として{放出|ほうしゅつ}されます。"
+      },
+      {
+       "sv": "Atomen kan bara ta upp energi i bestämda kvanta.",
+       "ja": "{原子|げんし}は、{決|き}まった{量子|りょうし}の{単位|たんい}でしかエネルギーを{吸収|きゅうしゅう}できません。"
       }
      ],
      "explanation": {
@@ -76,9 +92,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i fysik",
+     "order": 2,
+     "collocations": [
+      "i kvanta",
+      "ett kvantum energi"
+     ]
+    },
+    {
+     "id": "s.kvantum.2",
+     "ja": "{量|りょう}、{分量|ぶんりょう}",
+     "defSv": "En viss mängd av något.",
+     "defJa": "ある{決|き}まった{量|りょう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han dricker ett visst kvantum kaffe varje dag.",
+       "ja": "{彼|かれ}は{毎日|まいにち}、{決|き}まった{量|りょう}のコーヒーを{飲|の}みます。"
+      }
+     ],
+     "labelSv": "mängd",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fotoelektrisk-effekt",
@@ -102,8 +148,12 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Solceller fungerar tack vare den fotoelektriska effekten.",
-       "ja": "{太陽電池|たいようでんち}は{光電効果|こうでんこうか}のおかげではたらきます。"
+       "sv": "Solceller bygger på en form av den fotoelektriska effekten.",
+       "ja": "{太陽電池|たいようでんち}は、{光電効果|こうでんこうか}の{一種|いっしゅ}を{利用|りよう}しています。"
+      },
+      {
+       "sv": "Einstein fick Nobelpriset för att han förklarade den fotoelektriska effekten.",
+       "ja": "アインシュタインは、{光電効果|こうでんこうか}を{説明|せつめい}したことでノーベル{賞|しょう}を{受|う}けました。"
       }
      ],
      "explanation": {
@@ -116,9 +166,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "den fotoelektriska effekten",
+      "förklara den fotoelektriska effekten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fotocell",
@@ -144,6 +202,10 @@
       {
        "sv": "Dörren öppnas när man går förbi fotocellen.",
        "ja": "{光電|こうでん}センサーの{前|まえ}を{通|とお}ると、ドアが{開|ひら}きます。"
+      },
+      {
+       "sv": "Gatlampan har en fotocell som tänder den när det blir mörkt.",
+       "ja": "{街灯|がいとう}には、{暗|くら}くなると{明|あか}かりをつける{光電|こうでん}センサーがついています。"
       }
      ],
      "explanation": {
@@ -156,9 +218,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dörr med fotocell",
+      "fotocellen känner av"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.glöda",
@@ -196,9 +266,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "av värme",
+     "order": 1
+    },
+    {
+     "id": "s.glöda.2",
+     "ja": "（{喜|よろこ}びなどで）{輝|かがや}く",
+     "defSv": "Vara fylld av en stark känsla, till exempel glädje eller kärlek.",
+     "defJa": "{喜|よろこ}びや{愛|あい}などの{強|つよ}い{気持|きも}ちでいっぱいになる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes ansikte glödde av glädje.",
+       "ja": "{彼女|かのじょ}の{顔|かお}は{喜|よろこ}びで{輝|かがや}いていました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.spektrallinje",
@@ -224,6 +320,10 @@
       {
        "sv": "Väte har fyra spektrallinjer som man kan se med ögat.",
        "ja": "{水素|すいそ}には、{目|め}で{見|み}えるスペクトル{線|せん}が{四|よっ}つあります。"
+      },
+      {
+       "sv": "Genom att studera spektrallinjerna kan man se att solen innehåller väte.",
+       "ja": "スペクトル{線|せん}を{調|しら}べると、{太陽|たいよう}に{水素|すいそ}が{含|ふく}まれていることがわかります。"
       }
      ],
      "explanation": {
@@ -236,9 +336,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "spektrallinjer från väte",
+      "en ljus spektrallinje"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

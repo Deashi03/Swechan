@@ -24,7 +24,17 @@
       {
        "sv": "Vinden är en vektor: den blåser 8 meter per sekund mot norr.",
        "ja": "{風|かぜ}はベクトルです。{北|きた}に{向|む}かって{秒速|びょうそく}8メートルで{吹|ふ}いています。"
+      },
+      {
+       "sv": "Vektorerna (1, 0) och (0, 1) pekar åt olika håll.",
+       "ja": "ベクトル(1, 0)と(0, 1)は、{違|ちが}う{方向|ほうこう}を{向|む}いています。"
       }
+     ],
+     "labelSv": "i matematik",
+     "collocations": [
+      "en vektor i planet",
+      "addera vektorer",
+      "vektorn pekar åt höger"
      ],
      "explanation": {
       "sv": "En vektor har både storlek och riktning. Därför räcker det inte att säga hur stor den är, man måste också säga åt vilket håll den går. Hastighet, kraft och vind beskrivs ofta med vektorer. I ett koordinatsystem skriver man en vektor med två tal, till exempel (3, 4).",
@@ -36,9 +46,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vektor.2",
+     "ja": "（{病気|びょうき}を{運|はこ}ぶ）{媒介生物|ばいかいせいぶつ}",
+     "defSv": "Ett djur, till exempel en mygga, som för en sjukdom från en människa eller ett djur till en annan.",
+     "defJa": "カのように、{病気|びょうき}を{人|ひと}や{動物|どうぶつ}から{別|べつ}の{人|ひと}や{動物|どうぶつ}へ{運|はこ}ぶ{生|い}き{物|もの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Myggan är en vektor för flera sjukdomar.",
+       "ja": "カは、いくつかの{病気|びょうき}を{運|はこ}ぶ{生|い}き{物|もの}です。"
+      }
+     ],
+     "labelSv": "i medicin",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skalär",
@@ -64,7 +98,15 @@
       {
        "sv": "Temperaturen är en skalär, men vinden är en vektor.",
        "ja": "{気温|きおん}はスカラーですが、{風|かぜ}はベクトルです。"
+      },
+      {
+       "sv": "Om man räknar vektorn (1, 2) gånger skalären 3 får man (3, 6).",
+       "ja": "ベクトル(1, 2)にスカラー3を{掛|か}けると、(3, 6)になります。"
       }
+     ],
+     "collocations": [
+      "en skalär och en vektor",
+      "gånger en skalär"
      ],
      "explanation": {
       "sv": "En skalär är ett vanligt tal, till exempel en temperatur, en vikt eller ett pris. Den har ingen riktning. Ordet används mest när man vill visa skillnaden mot en vektor: 20 grader är en skalär, men 20 meter per sekund mot öster är en vektor.",
@@ -78,7 +120,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.komponent",
@@ -104,9 +150,17 @@
       {
        "sv": "Vektorn (3, 4) har komponenterna 3 och 4.",
        "ja": "ベクトル(3, 4)の{成分|せいぶん}は3と4です。"
+      },
+      {
+       "sv": "Vindens komponent mot norr är 3 meter per sekund.",
+       "ja": "{風|かぜ}の{北向|きたむ}きの{成分|せいぶん}は{秒速|びょうそく}3メートルです。"
       }
      ],
      "labelSv": "i en vektor",
+     "collocations": [
+      "dela upp en vektor i komponenter",
+      "den första komponenten"
+     ],
      "explanation": {
       "sv": "En vektor i planet har två komponenter: den första säger hur långt pilen går åt sidan och den andra hur långt den går uppåt. I rummet finns en tredje komponent. Ordet komponent betyder i vardagen också en del i en maskin eller en dator.",
       "ja": "{平面|へいめん}のベクトルには{成分|せいぶん}が{二|ふた}つあります。{一|ひと}つ{目|め}（x{成分|せいぶん}）は{矢印|やじるし}が{横|よこ}にどれだけ{進|すす}むか、{二|ふた}つ{目|め}（y{成分|せいぶん}）は{上|うえ}にどれだけ{進|すす}むかを{表|あらわ}します。{空間|くうかん}では{三|みっ}つ{目|め}の{成分|せいぶん}があります。ふだんの{言葉|ことば}では、{機械|きかい}やコンピューターの{部品|ぶひん}という{意味|いみ}もあります。"
@@ -117,7 +171,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
     },
     {
      "id": "s.komponent.2",
@@ -129,6 +184,10 @@
       {
        "sv": "Hon köpte komponenter till sin första radio.",
        "ja": "{彼女|かのじょ}は、{初|はじ}めて{作|つく}るラジオのために{部品|ぶひん}を{買|か}いました。"
+      },
+      {
+       "sv": "I en mobil finns tusentals små komponenter.",
+       "ja": "スマートフォンには、{何千|なんぜん}もの{小|ちい}さな{部品|ぶひん}が{入|はい}っています。"
       }
      ],
      "labelSv": "i en apparat",
@@ -142,9 +201,44 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2,
+     "collocations": [
+      "elektroniska komponenter",
+      "löda fast en komponent"
+     ]
+    },
+    {
+     "id": "s.komponent.3",
+     "ja": "{構成要素|こうせいようそ}",
+     "defSv": "En av de delar som något består av.",
+     "defJa": "あるものをつくっている{部分|ぶぶん}の{一|ひと}つ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sömn är en viktig komponent i ett friskt liv.",
+       "ja": "{睡眠|すいみん}は{健康|けんこう}な{生活|せいかつ}の{大切|たいせつ}な{要素|ようそ}です。"
+      },
+      {
+       "sv": "Samarbete är en central komponent i arbetet.",
+       "ja": "{協力|きょうりょく}は、その{仕事|しごと}の{中心的|ちゅうしんてき}な{要素|ようそ}です。"
+      }
+     ],
+     "labelSv": "del",
+     "collocations": [
+      "en viktig komponent i"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.startpunkt",
@@ -172,6 +266,10 @@
        "ja": "そのベクトルの{始点|してん}は{原点|げんてん}にあります。"
       }
      ],
+     "explanation": {
+      "sv": "Startpunkten är den punkt där något börjar, till exempel en resa, ett lopp eller en pil. En vektor går från sin startpunkt till sin spets. Man kan också säga att en idé är startpunkten för ett arbete.",
+      "ja": "「startpunkt」は、{旅行|りょこう}、レース、{矢印|やじるし}などが{始|はじ}まる{点|てん}です。ベクトルは{始点|してん}から{先端|せんたん}へ{向|む}かいます。アイデアが{仕事|しごと}の{出発点|しゅっぱつてん}になる、のようにも{使|つか}います。"
+     },
      "tags": [
       "matematik",
       "linjär algebra"
@@ -180,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nollvektor",
@@ -206,7 +308,15 @@
       {
        "sv": "Om man går tre steg fram och tre steg tillbaka blir resultatet nollvektorn.",
        "ja": "３{歩|ほ}{前|まえ}に{進|すす}んで３{歩|ほ}{戻|もど}ると、{結果|けっか}はゼロベクトルになります。"
+      },
+      {
+       "sv": "En vektor plus samma vektor åt andra hållet blir alltid nollvektorn.",
+       "ja": "あるベクトルと、それと{逆向|ぎゃくむ}きの{同|おな}じベクトルを{足|た}すと、いつもゼロベクトルになります。"
       }
+     ],
+     "collocations": [
+      "nollvektorn (0, 0)",
+      "bli nollvektorn"
      ],
      "explanation": {
       "sv": "Nollvektorn skrivs (0, 0) i planet. Den har längden noll, så man kan inte rita den som en pil; den är bara en punkt. Om man adderar en vektor och samma vektor med motsatt riktning får man nollvektorn.",
@@ -220,7 +330,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enhetsvektor",
@@ -246,7 +360,15 @@
       {
        "sv": "Vektorn (0, 1) är en enhetsvektor som pekar rakt uppåt.",
        "ja": "ベクトル(0, 1)は、まっすぐ{上|うえ}を{向|む}く{単位|たんい}ベクトルです。"
+      },
+      {
+       "sv": "Enhetsvektorerna (1, 0) och (0, 1) pekar längs axlarna.",
+       "ja": "{単位|たんい}ベクトル(1, 0)と(0, 1)は、{軸|じく}に{沿|そ}って{向|む}いています。"
       }
+     ],
+     "collocations": [
+      "enhetsvektorn (1, 0)",
+      "en enhetsvektor i samma riktning"
      ],
      "explanation": {
       "sv": "En enhetsvektor har alltid längden 1, men den kan peka åt vilket håll som helst. Man använder den när bara riktningen är viktig. I ett koordinatsystem är (1, 0) och (0, 1) de vanligaste enhetsvektorerna.",
@@ -260,7 +382,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.motsatt",
@@ -287,6 +413,10 @@
        "ja": "{二台|にだい}の{車|くるま}は{反対|はんたい}{方向|ほうこう}に{走|はし}っています。"
       }
      ],
+     "explanation": {
+      "sv": "Motsatt betyder att något är helt tvärtom, till exempel motsatt riktning eller motsatt åsikt. Två bilar som kör i motsatt riktning åker mot varandra eller ifrån varandra. En vektor och dess motsatta vektor är lika långa men pekar åt rakt motsatt håll.",
+      "ja": "「motsatt」は、{反対|はんたい}の{方向|ほうこう}や{反対|はんたい}の{意見|いけん}のように、まったく{逆|ぎゃく}であるという{意味|いみ}です。{反対|はんたい}{方向|ほうこう}に{走|はし}る{二台|にだい}の{車|くるま}は、{互|たが}いに{近|ちか}づくか、{離|はな}れていきます。あるベクトルとその{逆|ぎゃく}ベクトルは、{長|なが}さが{同|おな}じで、{向|む}きが{正反対|せいはんたい}です。"
+     },
      "tags": [
       "matematik",
       "linjär algebra"
@@ -295,7 +425,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förskjutning",
@@ -321,11 +455,20 @@
       {
        "sv": "Förskjutningen flyttar figuren fyra rutor åt höger.",
        "ja": "その{平行移動|へいこういどう}で、{図形|ずけい}は{右|みぎ}へ4マス{動|うご}きます。"
+      },
+      {
+       "sv": "Efter förskjutningen ligger triangeln två rutor högre upp.",
+       "ja": "{平行移動|へいこういどう}の{後|あと}、{三角形|さんかくけい}は2マス{上|うえ}にあります。"
       }
      ],
+     "labelSv": "flyttning",
+     "collocations": [
+      "en förskjutning åt höger",
+      "en förskjutning med vektorn (4, 0)"
+     ],
      "explanation": {
-      "sv": "En förskjutning flyttar en punkt eller en figur ett visst stycke åt ett visst håll. Figuren vrids inte och blir inte större eller mindre. Man kan beskriva en förskjutning med en vektor: (4, 0) betyder fyra steg åt höger. Ordet används också om att något flyttas lite, till exempel en förskjutning av ett möte.",
-      "ja": "「förskjutning」は、{点|てん}や{図形|ずけい}をある{方向|ほうこう}へ{一定|いってい}の{距離|きょり}だけ{動|うご}かすことです。{図形|ずけい}は{回|まわ}らず、{大|おお}きさも{変|か}わりません。ベクトルで{表|あらわ}すことができ、(4, 0)は{右|みぎ}へ4{歩|ほ}という{意味|いみ}です。{会議|かいぎ}の{日程|にってい}が{少|すこ}しずれることなど、{何|なに}かが{少|すこ}し{動|うご}くことにも{使|つか}います。"
+      "sv": "En förskjutning flyttar en punkt eller en figur ett visst stycke åt ett visst håll. Figuren vrids inte och blir inte större eller mindre. Man kan beskriva en förskjutning med en vektor: (4, 0) betyder fyra steg åt höger. Ordet betyder också en långsam förändring, till exempel i vad människor tycker.",
+      "ja": "「förskjutning」は、{点|てん}や{図形|ずけい}をある{方向|ほうこう}へ{一定|いってい}の{距離|きょり}だけ{動|うご}かすことです。{図形|ずけい}は{回|まわ}らず、{大|おお}きさも{変|か}わりません。ベクトルで{表|あらわ}すことができ、(4, 0)は{右|みぎ}へ4{歩|ほ}という{意味|いみ}です。{人々|ひとびと}の{考|かんが}え{方|かた}などがゆっくり{変|か}わることにも{使|つか}います。"
      },
      "tags": [
       "matematik",
@@ -333,9 +476,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.förskjutning.2",
+     "ja": "（{考|かんが}え{方|かた}などの）{変化|へんか}",
+     "defSv": "En långsam förändring, till exempel i vad människor tycker.",
+     "defJa": "{人々|ひとびと}の{考|かんが}え{方|かた}などが、ゆっくり{変|か}わること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns en förskjutning i vad unga människor tycker är viktigt.",
+       "ja": "{若|わか}い{人|ひと}たちが{大切|たいせつ}だと{思|おも}うことに、{変化|へんか}があります。"
+      }
+     ],
+     "labelSv": "förändring",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vindriktning",
@@ -371,7 +538,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.addera",
@@ -399,7 +570,16 @@
       {
        "sv": "Om man adderar vektorerna (2, 1) och (1, 3) får man (3, 4).",
        "ja": "ベクトル(2, 1)と(1, 3)を{足|た}すと(3, 4)になります。"
+      },
+      {
+       "sv": "Vektorer adderas komponent för komponent.",
+       "ja": "ベクトルは{成分|せいぶん}ごとに{足|た}されます。"
       }
+     ],
+     "labelSv": "räkna",
+     "collocations": [
+      "addera två tal",
+      "addera vektorer"
      ],
      "explanation": {
       "sv": "Addera är ett mer formellt ord för att lägga ihop eller räkna plus. När man adderar två vektorer adderar man de första komponenterna för sig och de andra komponenterna för sig. I en bild sätter man den andra pilen där den första slutar.",
@@ -415,9 +595,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.addera.2",
+     "ja": "{加|くわ}える、{付|つ}け{足|た}す",
+     "defSv": "Lägga till något till det som redan finns.",
+     "defJa": "すでにあるものに、{何|なに}かを{付|つ}け{足|た}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Addera lite salt och smaka av.",
+       "ja": "{塩|しお}を{少|すこ}し{加|くわ}えて、{味見|あじみ}をしてください。"
+      }
+     ],
+     "labelSv": "lägga till",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -284,7 +284,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.rotation.2",
@@ -296,9 +297,17 @@
       {
        "sv": "Efter en rotation på 90 grader pekar pilen rakt uppåt.",
        "ja": "90{度|ど}の{回転|かいてん}の{後|あと}、{矢印|やじるし}はまっすぐ{上|うえ}を{向|む}いています。"
+      },
+      {
+       "sv": "Efter två rotationer på 180 grader är figuren tillbaka där den började.",
+       "ja": "180{度|ど}の{回転|かいてん}を2{回|かい}すると、{図形|ずけい}はもとの{位置|いち}に{戻|もど}ります。"
       }
      ],
      "labelSv": "i geometri",
+     "collocations": [
+      "en rotation på 90 grader",
+      "en rotation moturs"
+     ],
      "explanation": {
       "sv": "En rotation vrider en figur runt en fast punkt, ofta origo. Man säger hur många grader och åt vilket håll: 90 grader moturs, till exempel. Figuren behåller sin form och storlek; den bara vrids. En rotation kan skrivas som en 2 × 2-matris.",
       "ja": "「rotation」は、{図形|ずけい}を{決|き}まった{点|てん}（よく{原点|げんてん}）を{中心|ちゅうしん}に{回|まわ}すことです。「{反時計回|はんとけいまわ}りに90{度|ど}」のように、{角度|かくど}と{向|む}きを{言|い}います。{図形|ずけい}の{形|かたち}と{大|おお}きさは{変|か}わらず、{回|まわ}るだけです。{回転|かいてん}は2×2{行列|ぎょうれつ}で{表|あらわ}せます。"
@@ -309,9 +318,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.rotation.3",
+     "ja": "ローテーション、{交代|こうたい}",
+     "defSv": "Att personer byter uppgift eller plats med varandra i en bestämd ordning.",
+     "defJa": "{人|ひと}が{決|き}まった{順番|じゅんばん}で、{仕事|しごと}や{場所|ばしょ}を{交代|こうたい}すること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I laget spelar alla i rotation, så att alla får spela lika mycket.",
+       "ja": "そのチームでは、みんなが{同|おな}じくらい{出|で}られるように、ローテーションで{試合|しあい}に{出|で}ます。"
+      }
+     ],
+     "labelSv": "turordning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.corioliseffekt",

@@ -1,11 +1,11 @@
 {
  "id": "m.vinklar-och-vinkeltyper",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Vinklar och vinkeltyper",
  "titleJa": "{角|かく}と{角|かく}の{種類|しゅるい}",
- "descriptionSv": "Vinklar och vinkeltyper: vinkel, grad, gradskiva, vinkelspets, vinkelben, mäta upp, rät vinkel, spetsig vinkel, trubbig vinkel, rak vinkel, varv, full vinkel, kvartsvarv, sidovinkel, vertikalvinkel, uppskatta och vinkelhake.",
- "descriptionJa": "{角|かく}と{角|かく}の{種類|しゅるい}：{角度|かくど}、{度|ど}、{分度器|ぶんどき}、{角|かく}の{頂点|ちょうてん}、{角|かく}の{辺|へん}、{測|はか}り{取|と}る、{直角|ちょっかく}、{鋭角|えいかく}、{鈍角|どんかく}、{平角|へいかく}、{一周|いっしゅう}、{周角|しゅうかく}、4{分|ぶん}の1{回転|かいてん}、{隣|とな}り{合|あ}う{角|かく}、{対頂角|たいちょうかく}、{見積|みつ}もる、{三角定規|さんかくじょうぎ}。",
+ "descriptionSv": "Lär dig att mäta vinklar med gradskiva, att känna igen räta, spetsiga, trubbiga och raka vinklar och att förstå hur vinklar hänger ihop när två linjer skär varandra.",
+ "descriptionJa": "{分度器|ぶんどき}で{角|かく}を{測|はか}る{方法|ほうほう}、{直角|ちょっかく}・{鋭角|えいかく}・{鈍角|どんかく}・{平角|へいかく}の{見分|みわ}け{方|かた}、そして{二本|にほん}の{線|せん}が{交|まじ}わるときの{角|かく}の{関係|かんけい}を{学|まな}びます。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -91,7 +91,7 @@
   "titleSv": "Vinklar på kvällskursen",
   "paragraphs": [
    "Kenji läser matte på kvällarna. I dag handlar lektionen om vinklar. Läraren Sara ritar två linjer som börjar i samma punkt. – Punkten kallas vinkelspets, och de två linjerna är vinkelben, säger hon.",
-   "En vinkel mäts i grader. Sara visar hur man mäter upp en vinkel med en gradskiva. Man lägger gradskivans mitt på vinkelspetsen och ser vilken siffra det andra vinkelbenet går igenom.",
+   "En vinkel mäts i grader. Sara visar hur man mäter upp en vinkel med en gradskiva. Man lägger gradskivans mitt på vinkelspetsen och det ena vinkelbenet vid noll. Sedan ser man vilken siffra det andra vinkelbenet går igenom.",
    "Sedan ritar hon en klocka. När klockan är tre bildar visarna en rät vinkel, alltså 90 grader. En vinkel som är mindre än 90 grader är en spetsig vinkel, och en vinkel som är större är en trubbig vinkel. Klockan sex pekar visarna åt helt olika håll. Då är det en rak vinkel på 180 grader.",
    "Ett helt varv är 360 grader och kallas full vinkel. Ett kvartsvarv är alltså 90 grader, lika mycket som en rät vinkel.",
    "Till sist ritar Sara två räta linjer som skär varandra. – Vinklarna mitt emot varandra är vertikalvinklar, och de är alltid lika stora. Två vinklar bredvid varandra är sidovinklar och är tillsammans 180 grader. Kenji uppskattar först hur stora vinklarna är och mäter dem sedan med gradskivan. Den räta vinkeln kontrollerar han med en vinkelhake."
@@ -158,11 +158,16 @@
     "statementSv": "Kenji mäter vinklarna innan han uppskattar dem.",
     "correct": false,
     "explanationSv": "Kenji uppskattar först hur stora vinklarna är och mäter dem sedan med gradskivan.",
-    "explanationJa": "ケンは{先|さき}に{角度|かくど}を{見積|みつ}もり、そのあとで{測|はか}ります。"
+    "explanationJa": "ケンジは{先|さき}に{角度|かくど}を{見積|みつ}もり、そのあとで{測|はか}ります。"
    }
   ],
   "factSources": [
-   "Vinkelbegrepp i svensk skolmatematik: rät vinkel 90°, rak vinkel 180°, full vinkel 360°; sidovinklar är tillsammans 180° och vertikalvinklar är lika stora."
+   {
+    "text": "En rät vinkel är 90°, en rak vinkel 180° och en full vinkel 360°. Sidovinklar är tillsammans 180°, och vertikalvinklar är lika stora.",
+    "source": "Euklidisk geometri, som i svenska läroböcker för grundskolan",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +178,6 @@
    "Använde du gradskiva eller vinkelhake i skolan? Till vad?",
    "Hur säger man spetsig och trubbig vinkel på japanska?"
   ]
- }
+ },
+ "standard": 2
 }

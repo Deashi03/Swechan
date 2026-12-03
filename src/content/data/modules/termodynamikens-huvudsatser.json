@@ -1,11 +1,11 @@
 {
  "id": "m.termodynamikens-huvudsatser",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Termodynamikens huvudsatser",
  "titleJa": "{熱力学|ねつりきがく}の{法則|ほうそく}",
- "descriptionSv": "Termodynamikens huvudsatser: termodynamik, huvudsats, naturlag, energiprincipen, omvandla, inre energi, värme, arbete, tillföra, slutet system, termisk jämvikt, temperaturskillnad, svalna, friktion, verkningsgrad, evighetsmaskin och absoluta nollpunkten.",
- "descriptionJa": "{熱力学|ねつりきがく}の{法則|ほうそく}：{熱力学|ねつりきがく}、（{熱力学|ねつりきがく}の）{法則|ほうそく}、{自然法則|しぜんほうそく}、エネルギー{保存|ほぞん}の{法則|ほうそく}、{変換|へんかん}する、{内部|ないぶ}エネルギー、（{物理|ぶつり}の）{熱|ねつ}、（{物理|ぶつり}の）{仕事|しごと}、（エネルギーを）{加|くわ}える、{閉|と}じた{系|けい}、{熱平衡|ねつへいこう}、{温度差|おんどさ}、{冷|さ}める、{摩擦|まさつ}、{効率|こうりつ}、{永久機関|えいきゅうきかん}、{絶対零度|ぜったいれいど}。",
+ "descriptionSv": "Lär dig vad termodynamikens fyra huvudsatser säger om energi och värme, och varför en evighetsmaskin inte kan fungera.",
+ "descriptionJa": "{熱力学|ねつりきがく}の{四|よっ}つの{法則|ほうそく}がエネルギーと{熱|ねつ}について{何|なに}を{言|い}っているか、そしてなぜ{永久機関|えいきゅうきかん}が{動|うご}かないのかを{学|まな}びます。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Kenji läser fysik på komvux i Malmö. I dag handlar lektionen om termodynamik, alltså läran om värme, energi och arbete. Läraren skriver fyra rader på tavlan: termodynamikens huvudsatser. – Det här är naturlagar, säger hon. Ingen maskin kan bryta mot dem.",
    "Den nollte huvudsatsen handlar om termisk jämvikt. Om man lägger en kall sked i varmt te får de till slut samma temperatur. Den första huvudsatsen kallas också energiprincipen: energi kan inte skapas eller försvinna, men man kan omvandla den till andra former. Om man tillför värme till ett slutet system, till exempel en burk med lock, ökar den inre energin, eller så gör systemet ett arbete.",
-   "Den andra huvudsatsen säger att värme av sig själv alltid går från varmt till kallt. Det behövs en temperaturskillnad för att värme ska gå över. Därför svalnar kaffet i rummet, men rummet blir aldrig kallare för att kaffet blir varmare. Det betyder också att ingen motor kan ha en verkningsgrad på 100 procent.",
+   "Den andra huvudsatsen säger att värme av sig själv alltid går från varmt till kallt. Det behövs en temperaturskillnad för att värme ska gå över. Därför svalnar kaffet i rummet. Det händer aldrig att kaffet blir varmare av sig själv medan rummet blir kallare. Det betyder också att en motor som går på bränsle aldrig kan ha en verkningsgrad på 100 procent.",
    "Den tredje huvudsatsen handlar om absoluta nollpunkten. Man kan komma mycket nära, men aldrig ända ner till 0 kelvin.",
    "Efter lektionen visar en klasskamrat en film om en evighetsmaskin. Ett hjul snurrar och snurrar. – Det är omöjligt, säger Kenji. Friktionen gör att energi blir till värme, så hjulet stannar till slut om det inte får ny energi. Filmen är nog falsk."
   ],
@@ -131,7 +131,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "cause",
-    "promptSv": "Varför kan ingen motor ha en verkningsgrad på 100 procent?",
+    "promptSv": "Varför kan en motor som går på bränsle aldrig ha en verkningsgrad på 100 procent?",
     "options": [
      "För att motorer är gamla",
      "För att det finns för lite bränsle",
@@ -139,7 +139,7 @@
      "På grund av den andra huvudsatsen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Det betyder också att ingen motor kan ha en verkningsgrad på 100 procent.",
+    "explanationSv": "Det betyder också att en motor som går på bränsle aldrig kan ha en verkningsgrad på 100 procent.",
     "explanationJa": "{第二法則|だいにほうそく}のためです。"
    },
    {
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Termodynamikens nollte huvudsats handlar om termisk jämvikt, den första om energins bevarande (energiprincipen), den andra om att värme spontant går från varmt till kallt och att ingen värmemaskin har 100 % verkningsgrad, den tredje om att absoluta nollpunkten inte kan nås.",
-   "Termodynamiken utvecklades under 1800-talet i samband med ångmaskinen."
+   {
+    "text": "Termodynamikens nollte huvudsats handlar om termisk jämvikt, den första om energins bevarande (energiprincipen), den andra om att värme av sig själv går från varmt till kallt, så att ingen värmemaskin har 100 % verkningsgrad, och den tredje om att absoluta nollpunkten inte kan nås.",
+    "source": "Nationalencyklopedin, uppslaget ”termodynamik”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Termodynamiken växte fram under 1800-talet, när man ville förstå och förbättra ångmaskinen.",
+    "source": "Nationalencyklopedin, uppslaget ”termodynamik”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Varför tror du att människor har försökt bygga evighetsmaskiner?",
    "Vilken av huvudsatserna tycker du är lättast att förstå?"
   ]
- }
+ },
+ "standard": 2
 }

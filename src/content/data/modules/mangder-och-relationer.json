@@ -1,11 +1,11 @@
 {
  "id": "m.mangder-och-relationer",
- "contentVersion": 8,
- "updatedAt": "2026-12-02",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-03",
  "titleSv": "Mängder och relationer",
  "titleJa": "{集合|しゅうごう}と{関係|かんけい}",
- "descriptionSv": "Mängder och relationer: mängd, element, räkna upp, klammerparentes, ändlig, oändlig, delmängd, överlappa, gemensam, snitt, union, komplement, sortera, kategori, relation och ordnat par.",
- "descriptionJa": "{集合|しゅうごう}と{関係|かんけい}：{集合|しゅうごう}、{要素|ようそ}、{列挙|れっきょ}する、{波|なみ}かっこ、{有限|ゆうげん}の、{無限|むげん}の、{部分集合|ぶぶんしゅうごう}、{重|かさ}なり{合|あ}う、{共通|きょうつう}の、{共通部分|きょうつうぶぶん}、{和集合|わしゅうごう}、{補集合|ほしゅうごう}、{分|わ}ける、カテゴリー、{関係|かんけい}、{順序対|じゅんじょつい}。",
+ "descriptionSv": "Lär dig hur man skriver mängder med klammerparenteser, hur man hittar snittet, unionen och komplementet av två mängder och vad relationer och ordnade par är.",
+ "descriptionJa": "{集合|しゅうごう}を{波|なみ}かっこで{書|か}く{方法|ほうほう}、{二|ふた}つの{集合|しゅうごう}の{共通部分|きょうつうぶぶん}・{和集合|わしゅうごう}・{補集合|ほしゅうごう}の{求|もと}め{方|かた}、そして{関係|かんけい}と{順序対|じゅんじょつい}とは{何|なに}かを{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -88,7 +88,7 @@
   "paragraphs": [
    "På en kurs i diskret matematik börjar läraren Lena med en enkel fråga: vem i gruppen tycker om kaffe, och vem tycker om te? Hon skriver namnen på tavlan och sätter klammerparenteser runt dem: K = {Aiko, Erik, Sara} och T = {Erik, Jonas}. – Varje namn är ett element i en mängd, säger hon. Vi kan räkna upp elementen, eller beskriva dem med en regel.",
    "Sedan ritar Lena två cirklar som överlappar varandra. Erik hamnar i mitten, eftersom han hör till båda mängderna. – Det som är gemensamt för K och T kallas snittet, förklarar hon. Snittet är {Erik}. Unionen är alla som tycker om kaffe eller te, alltså {Aiko, Erik, Sara, Jonas}.",
-   "– Om vi tittar på hela gruppen, vad är då komplementet till K? frågar Lena. Aiko svarar att det är de som inte tycker om kaffe, alltså Jonas. En mängd som ligger helt inuti en annan mängd är en delmängd. {Erik} är till exempel en delmängd av K.",
+   "– Om hela gruppen är de här fyra personerna, vad är då komplementet till K? frågar Lena. Aiko svarar att det är de som inte tycker om kaffe, alltså Jonas. En mängd som ligger helt inuti en annan mängd är en delmängd. {Erik} är till exempel en delmängd av K.",
    "Mängderna på tavlan är ändliga, eftersom de har ett bestämt antal element. Mängden av alla heltal är däremot oändlig. – Matematiker sorterar saker i mängder, ungefär som en butik sorterar varor i olika kategorier, säger Lena.",
    "Till sist pratar de om relationer. En relation kopplar ihop element två och två, till exempel ”är äldre än”. Ett ordnat par skrivs med vanliga parenteser, och där spelar ordningen roll: (Aiko, Erik) betyder inte samma sak som (Erik, Aiko)."
   ],
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "En mängd skrivs med klammerparenteser, och ordningen mellan elementen spelar ingen roll. I ett ordnat par (a, b) spelar ordningen roll.",
+    "source": "Nationalencyklopedin, uppslagen ”mängd” och ”ordnat par”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Mängden av alla heltal är oändlig.",
+    "source": "Nationalencyklopedin, uppslaget ”mängd”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Hur sorterar du saker hemma, till exempel kläder eller böcker?",
    "Kan du komma på en relation mellan människor där ordningen spelar roll?"
   ]
- }
+ },
+ "standard": 2
 }

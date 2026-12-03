@@ -24,7 +24,17 @@
       {
        "sv": "En matris med två rader och tre kolumner kallas en 2 × 3-matris.",
        "ja": "2{行|ぎょう}3{列|れつ}の{行列|ぎょうれつ}は、2×3{行列|ぎょうれつ}と{呼|よ}ばれます。"
+      },
+      {
+       "sv": "Hon ställde upp talen i en matris med tre rader.",
+       "ja": "{彼女|かのじょ}は{数|かず}を3{行|ぎょう}の{行列|ぎょうれつ}に{並|なら}べました。"
       }
+     ],
+     "labelSv": "i matematik",
+     "collocations": [
+      "en 2 × 3-matris",
+      "ställa upp en matris",
+      "matrisens element"
      ],
      "explanation": {
       "sv": "En matris är ett sätt att ordna många tal på en gång. Talen står i rader, som går åt sidan, och kolumner, som går uppifrån och ner. Man säger alltid antalet rader först: en 2 × 3-matris har två rader och tre kolumner. Matriser används i datorer, i ekonomi och i fysik.",
@@ -36,9 +46,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.matris.2",
+     "ja": "（{成績|せいせき}などの）{評価表|ひょうかひょう}",
+     "defSv": "En tabell som visar vad som krävs för olika nivåer, till exempel för olika betyg.",
+     "defJa": "{成績|せいせき}など、それぞれの{段階|だんかい}に{何|なに}が{必要|ひつよう}かを{示|しめ}す{表|ひょう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Läraren delade ut en matris som visar vad som krävs för varje betyg.",
+       "ja": "{先生|せんせい}は、それぞれの{成績|せいせき}に{何|なに}が{必要|ひつよう}かを{示|しめ}す{評価表|ひょうかひょう}を{配|くば}りました。"
+      }
+     ],
+     "labelSv": "tabell för bedömning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hakparentes",
@@ -64,7 +98,15 @@
       {
        "sv": "Matrisen står inom två stora hakparenteser.",
        "ja": "{行列|ぎょうれつ}は{二|ふた}つの{大|おお}きな{角括弧|かくかっこ}の{中|なか}に{書|か}かれています。"
+      },
+      {
+       "sv": "I citatet har journalisten lagt till ett ord inom hakparentes.",
+       "ja": "その{引用|いんよう}では、{記者|きしゃ}が{角括弧|かくかっこ}の{中|なか}に{言葉|ことば}を{一|ひと}つ{足|た}しています。"
       }
+     ],
+     "collocations": [
+      "inom hakparentes",
+      "sätta något inom hakparentes"
      ],
      "explanation": {
       "sv": "En hakparentes ser ut som en vanlig parentes, men den har raka hörn: [ ]. I matematik skriver man ofta en matris inom två stora hakparenteser. I vanlig text använder man hakparentes när man lägger till egna ord i ett citat.",
@@ -78,7 +120,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvadratisk",
@@ -103,9 +149,17 @@
       {
        "sv": "En 3 × 3-matris är kvadratisk, men en 2 × 3-matris är det inte.",
        "ja": "3×3{行列|ぎょうれつ}は{正方行列|せいほうぎょうれつ}ですが、2×3{行列|ぎょうれつ}はそうではありません。"
+      },
+      {
+       "sv": "Matrisen med två rader och två kolumner är kvadratisk.",
+       "ja": "2{行|ぎょう}2{列|れつ}の{行列|ぎょうれつ}は{正方行列|せいほうぎょうれつ}です。"
       }
      ],
      "labelSv": "om en matris",
+     "collocations": [
+      "en kvadratisk matris",
+      "kvadratiska matriser"
+     ],
      "explanation": {
       "sv": "En kvadratisk matris har lika många rader som kolumner, till exempel 2 × 2 eller 3 × 3. Den ser ut som en kvadrat. Flera viktiga saker som man kan räkna ut finns bara för kvadratiska matriser. I vardagen betyder kvadratisk att något har formen av en kvadrat.",
       "ja": "{正方行列|せいほうぎょうれつ}は、2×2や3×3のように{行|ぎょう}と{列|れつ}の{数|かず}が{同|おな}じ{行列|ぎょうれつ}で、{正方形|せいほうけい}のように{見|み}えます。{行列式|ぎょうれつしき}や{逆行列|ぎゃくぎょうれつ}など、{多|おお}くの{大切|たいせつ}な{概念|がいねん}は{正方行列|せいほうぎょうれつ}にしかありません。ふだんの{言葉|ことば}では「{正方形|せいほうけい}の」という{意味|いみ}です。"
@@ -213,7 +267,15 @@
       {
        "sv": "På huvuddiagonalen står talen 2, 5 och 9.",
        "ja": "{主対角線|しゅたいかくせん}には2、5、9が{並|なら}んでいます。"
+      },
+      {
+       "sv": "I en enhetsmatris står det ettor på huvuddiagonalen.",
+       "ja": "{単位行列|たんいぎょうれつ}では、{主対角線|しゅたいかくせん}に1が{並|なら}んでいます。"
       }
+     ],
+     "collocations": [
+      "på huvuddiagonalen",
+      "elementen på huvuddiagonalen"
      ],
      "explanation": {
       "sv": "Huvuddiagonalen är den sneda linjen av element från hörnet uppe till vänster ner till hörnet nere till höger. Elementen där har samma index två gånger: a₁₁, a₂₂, a₃₃. Många matriser beskrivs med vad som står på huvuddiagonalen.",
@@ -227,7 +289,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enhetsmatris",
@@ -253,7 +319,15 @@
       {
        "sv": "Om man räknar en matris gånger enhetsmatrisen ändras ingenting.",
        "ja": "{行列|ぎょうれつ}に{単位行列|たんいぎょうれつ}を{掛|か}けても、{何|なに}も{変|か}わりません。"
+      },
+      {
+       "sv": "Enhetsmatrisen fungerar som talet 1 för matriser.",
+       "ja": "{単位行列|たんいぎょうれつ}は、{行列|ぎょうれつ}にとって{数|かず}の1のようなはたらきをします。"
       }
+     ],
+     "collocations": [
+      "enhetsmatrisen I",
+      "en 3 × 3-enhetsmatris"
      ],
      "explanation": {
       "sv": "Enhetsmatrisen har ettor på huvuddiagonalen och nollor överallt annars. Den fungerar som talet 1 bland vanliga tal: om man räknar en matris gånger enhetsmatrisen blir svaret samma matris. Den skrivs ofta med bokstaven I eller E.",
@@ -267,7 +341,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nollmatris",
@@ -293,7 +371,15 @@
       {
        "sv": "Om man adderar nollmatrisen till en matris ändras ingenting.",
        "ja": "{行列|ぎょうれつ}に{零行列|れいぎょうれつ}を{足|た}しても、{何|なに}も{変|か}わりません。"
+      },
+      {
+       "sv": "En matris minus samma matris blir en nollmatris.",
+       "ja": "{行列|ぎょうれつ}から{同|おな}じ{行列|ぎょうれつ}を{引|ひ}くと、{零行列|れいぎょうれつ}になります。"
       }
+     ],
+     "collocations": [
+      "nollmatrisen",
+      "en 2 × 2-nollmatris"
      ],
      "explanation": {
       "sv": "I en nollmatris är varje element noll. Den fungerar som talet 0 bland vanliga tal: om man adderar den till en annan matris av samma storlek blir svaret samma matris. En nollmatris behöver inte vara kvadratisk.",
@@ -307,7 +393,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pixel",
@@ -333,7 +423,15 @@
       {
        "sv": "Bilden är 1 000 pixlar bred.",
        "ja": "その{画像|がぞう}は{幅|はば}が1,000ピクセルです。"
+      },
+      {
+       "sv": "När man förstorar bilden för mycket ser man varje pixel.",
+       "ja": "{画像|がぞう}を{拡大|かくだい}しすぎると、ピクセルが{一|ひと}つ{一|ひと}つ{見|み}えます。"
       }
+     ],
+     "collocations": [
+      "miljoner pixlar",
+      "pixel för pixel"
      ],
      "explanation": {
       "sv": "En digital bild består av tusentals små rutor som kallas pixlar. Varje pixel har en enda färg. Datorn sparar bilden som en matris: varje element är ett tal som säger vilken färg pixeln har. Ju fler pixlar, desto skarpare bild.",
@@ -347,7 +445,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kalkylark",
@@ -373,7 +475,15 @@
       {
        "sv": "Hon för in alla utgifter i ett kalkylark.",
        "ja": "{彼女|かのじょ}はすべての{支出|ししゅつ}を{表計算|ひょうけいさん}シートに{入力|にゅうりょく}します。"
+      },
+      {
+       "sv": "Kalkylarket räknar själv ut summan när man ändrar ett tal.",
+       "ja": "{数|かず}を{変|か}えると、{表計算|ひょうけいさん}シートが{自動|じどう}で{合計|ごうけい}を{計算|けいさん}します。"
       }
+     ],
+     "collocations": [
+      "i ett kalkylark",
+      "föra in i ett kalkylark"
      ],
      "explanation": {
       "sv": "Ett kalkylark är ett dataprogram eller en fil med rutor i rader och kolumner. Man skriver tal i rutorna och låter datorn räkna. Många använder kalkylark för budget, scheman och listor. Ett kalkylark påminner om en stor matris.",
@@ -387,7 +497,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avståndstabell",
@@ -423,7 +537,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

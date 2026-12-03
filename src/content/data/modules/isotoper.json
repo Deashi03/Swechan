@@ -1,11 +1,11 @@
 {
  "id": "m.isotoper",
- "contentVersion": 3,
- "updatedAt": "2026-11-21",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Isotoper",
  "titleJa": "{同位体|どういたい}",
- "descriptionSv": "Isotoper: isotop, grundämne, neutron, masstal, väte, deuterium, tungt vatten, stabil, instabil, radioaktivitet, sönderfall, halveringstid, radiokolmetoden, uran, kärnkraft, spårämne och stråldos.",
- "descriptionJa": "{同位体|どういたい}：{同位体|どういたい}、{元素|げんそ}、{中性子|ちゅうせいし}、{質量数|しつりょうすう}、{水素|すいそ}、{重水素|じゅうすいそ}、{重水|じゅうすい}、（{原子核|げんしかく}が）{安定|あんてい}した、（{原子核|げんしかく}が）{不安定|ふあんてい}な、{放射能|ほうしゃのう}、（{放射性|ほうしゃせい}）{崩壊|ほうかい}、{半減期|はんげんき}、{放射性炭素|ほうしゃせいたんそ}{年代|ねんだい}{測定|そくてい}{法|ほう}、ウラン、{原子力|げんしりょく}、トレーサー、{被曝線量|ひばくせんりょう}。",
+ "descriptionSv": "Lär dig vad isotoper är, varför vissa atomkärnor är radioaktiva och hur isotoper används i sjukvården, i kärnkraften och för att bestämma åldern på gamla föremål.",
+ "descriptionJa": "{同位体|どういたい}とは{何|なに}か、なぜ{一部|いちぶ}の{原子核|げんしかく}は{放射性|ほうしゃせい}なのか、そして{同位体|どういたい}が{医療|いりょう}、{原子力|げんしりょく}、{古|ふる}いものの{年代|ねんだい}{測定|そくてい}にどう{使|つか}われるかを{学|まな}びます。",
  "categoryId": "R06-A04-T01",
  "tags": [
   "kemi",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Elin är sjuksköterska. I dag ska en patient undersökas med en särskild kamera. Först får patienten ett spårämne i blodet. Det är en radioaktiv isotop, och kameran ser var i kroppen den samlas. Isotopen har en halveringstid på under två timmar, så stråldosen blir låg.",
    "På kvällen frågar Elins son Oskar vad en isotop är. – Atomer av samma grundämne har alltid lika många protoner, säger Elin. Men antalet neutroner kan vara olika. Då får de olika masstal, och de väger lite olika mycket. Varje sådan variant är en isotop.",
-   "Väte har tre isotoper. Den vanligaste har bara en proton. Deuterium har en proton och en neutron. Vatten med deuterium kallas tungt vatten. – En isbit av tungt vatten sjunker i vanligt vatten, säger Elin. Oskar tror inte på det först.",
+   "Väte har tre isotoper i naturen. Den vanligaste har bara en proton. Deuterium har en proton och en neutron. Vatten med deuterium kallas tungt vatten. – En isbit av tungt vatten sjunker i vanligt vatten, säger Elin. Oskar tror inte på det först.",
    "De flesta isotoper är stabila, men en del har en instabil kärna. Den går sönder efter en tid och sänder ut strålning. Det kallas sönderfall, och man säger att ämnet har radioaktivitet. På museet har Oskar lärt sig att man kan bestämma åldern på gamla ben med radiokolmetoden. Kol-14 är instabilt, och efter ungefär 5 700 år har hälften av det sönderfallit.",
    "Till sist berättar Elin om uran. I kärnkraften använder man isotopen uran-235, eftersom dess kärnor lätt går att klyva. – Så isotoper finns både på sjukhuset, på museet och i kärnkraftverket, säger Oskar. – Precis, säger Elin. Och i varje glas vatten du dricker."
   ],
@@ -110,7 +110,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Isotopen har en halveringstid på under två timmar, så stråldosen blir låg.",
-    "explanationJa": "{半減期|はんげんき}が2{時間|じかん}{以下|いか}なので、{被曝線量|ひばくせんりょう}が{少|すく}なくなります。"
+    "explanationJa": "{半減期|はんげんき}が2{時間|じかん}{未満|みまん}なので、{被曝線量|ひばくせんりょう}が{少|すく}なくなります。"
    },
    {
     "kind": "choice",
@@ -162,12 +162,36 @@
    }
   ],
   "factSources": [
-   "Isotoper av samma grundämne har lika många protoner men olika antal neutroner; väte har isotoperna protium, deuterium (1 neutron) och tritium (2 neutroner).",
-   "Tungt vatten (D₂O) har densiteten ungefär 1,11 g/cm³, så is av tungt vatten sjunker i vanligt vatten.",
-   "Vid PET-undersökningar används ofta fluor-18, som har en halveringstid på ungefär 110 minuter.",
-   "Kol-14 har en halveringstid på ungefär 5 730 år och används vid radiokoldatering.",
-   "Kärnkraftverk använder uran-235 som klyvbart bränsle.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Isotoper av samma grundämne har lika många protoner men olika antal neutroner. Väte har tre naturliga isotoper: vanligt väte (protium), deuterium med en neutron och tritium med två neutroner.",
+    "source": "Nationalencyklopedin, uppslaget ”isotop”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tungt vatten (D₂O) har densiteten ungefär 1,11 g/cm³, så is av tungt vatten sjunker i vanligt vatten.",
+    "source": "Nationalencyklopedin, uppslaget ”tungt vatten”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid PET-undersökningar används ofta fluor-18, som har en halveringstid på ungefär 110 minuter.",
+    "source": "Strålsäkerhetsmyndigheten; Nationalencyklopedin, uppslaget ”positronemissionstomografi”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kol-14 har en halveringstid på ungefär 5 730 år och används vid radiokoldatering.",
+    "source": "Nationalencyklopedin, uppslaget ”kol-14-metoden”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Alla isotoper av uran är radioaktiva, och kärnkraftverk använder uran-235 som klyvbart bränsle.",
+    "source": "Strålsäkerhetsmyndigheten; Nationalencyklopedin, uppslaget ”uran”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +202,6 @@
    "Vad tycker du om kärnkraft?",
    "Vilket gammalt föremål skulle du vilja veta åldern på?"
   ]
- }
+ },
+ "standard": 2
 }

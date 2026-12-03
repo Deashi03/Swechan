@@ -1,11 +1,11 @@
 {
  "id": "m.procent-i-vardagen",
- "contentVersion": 9,
- "updatedAt": "2026-12-02",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-03",
  "titleSv": "Procent i vardagen",
  "titleJa": "{日常|にちじょう}のパーセント",
- "descriptionSv": "Procent i vardagen: procent, procentform, andel, hundra procent, rabatt, halva priset, fetthalt, moms, dricks, varannan, var tredje, majoritet, minoritet, ränta, skattesats och sannolikhet.",
- "descriptionJa": "{日常|にちじょう}のパーセント：パーセント、{百分率|ひゃくぶんりつ}の{形|かたち}、{割合|わりあい}、100パーセント、{割引|わりびき}、{半額|はんがく}、{脂肪分|しぼうぶん}、{付加価値税|ふかかちぜい}、チップ、{一|ひと}つおきの、3{人|にん}に1{人|にん}、{過半数|かはんすう}、{少数派|しょうすうは}、{利子|りし}、{税率|ぜいりつ}、{確率|かくりつ}。",
+ "descriptionSv": "Lär dig räkna med procent när du handlar, betalar skatt och sparar pengar, och lär dig säga hur stor del av en grupp något gäller, till exempel var tredje eller en majoritet.",
+ "descriptionJa": "{買|か}い{物|もの}、{税金|ぜいきん}、{貯金|ちょきん}などでパーセントを{使|つか}って{計算|けいさん}できるようになります。また、「3{人|にん}に1{人|にん}」や「{過半数|かはんすう}」のように、グループのどのくらいの{割合|わりあい}にあてはまるかを{言|い}えるようになります。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -87,7 +87,7 @@
   "titleSv": "Procent överallt",
   "paragraphs": [
    "Hiro har bott i Sverige i ett halvår. Överallt ser han procent. På en skylt i en affär står det 30 % rabatt. En procent är en hundradel, så 30 procent är 30 av 100. På en annan skylt står det halva priset, alltså 50 procent. I skolan lärde han sig att skriva 1/4 i procentform: 25 %.",
-   "Hiro köper mjölk. Vanlig mjölk har en fetthalt på 3 procent och lättmjölk på 0,5 procent. På kvittot ser han också momsen. På de flesta varor är momsen 25 procent.",
+   "Hiro köper mjölk. Vanlig mjölk har en fetthalt på 3 procent och lättmjölk på 0,5 procent. På kvittot ser han också momsen. På de flesta varor är momsen 25 procent, men på mat är den lägre.",
    "Varannan fredag äter Hiro på restaurang med sina kollegor. – Hur mycket dricks ger man här? frågar han. – Det är frivilligt, men många ger ungefär tio procent, säger Lina.",
    "På deras jobb tränar var tredje person på lunchen. – Då är andelen ungefär 33 procent, säger Hiro. – Ja, det är en minoritet, inte en majoritet, svarar Lina.",
    "På kvällen tittar Hiro på sin bank. Räntan på sparkontot är 2 procent. Skattesatsen i hans kommun är ungefär 32 procent. Till sist kollar han vädret: sannolikheten för regn i morgon är 90 procent. – Då är jag hundra procent säker på att jag behöver ett paraply, skrattar han."
@@ -158,10 +158,30 @@
    }
   ],
   "factSources": [
-   "Momsen är 25 procent på de flesta varor och tjänster i Sverige (Skatteverket).",
-   "Vanlig mjölk (standardmjölk) har 3 procent fett och lättmjölk 0,5 procent (vanliga svenska mjölksorter).",
-   "Dricks är frivilligt i Sverige; ungefär tio procent på restaurang är en vanlig tumregel, inte en regel.",
-   "Den genomsnittliga kommunala skattesatsen i Sverige ligger runt 32 procent (SCB); siffran i texten gäller Hiros kommun och kan ändras."
+   {
+    "text": "Momsen är 25 procent på de flesta varor och tjänster i Sverige; på livsmedel är den lägre.",
+    "source": "Skatteverket",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Standardmjölk har 3 procent fett och lättmjölk 0,5 procent.",
+    "source": "Arla Foods och andra svenska mejerier, produktinformation",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dricks är frivilligt i Sverige; omkring tio procent på restaurang är en vanlig tumregel.",
+    "source": "Visit Sweden (visitsweden.com), information om dricks",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den genomsnittliga kommunala skattesatsen (kommun och region) i Sverige är omkring 32 procent.",
+    "source": "Statistiska centralbyrån (SCB), kommunalskatter 2026",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +192,6 @@
    "När skulle du köpa något på rea: vid 20 procent eller 50 procent rabatt?",
    "Är du hundra procent säker på något i dag?"
   ]
- }
+ },
+ "standard": 2
 }

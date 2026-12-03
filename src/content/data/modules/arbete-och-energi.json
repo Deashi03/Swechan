@@ -1,11 +1,11 @@
 {
  "id": "m.arbete-och-energi",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-02",
  "titleSv": "Arbete och energi",
  "titleJa": "{仕事|しごと}とエネルギー",
- "descriptionSv": "Arbete och energi: arbete, lägesenergi, rörelseenergi, energiomvandling, omvandla, effekt, verkningsgrad, höjd, friktion, dynamo, berg-och-dal-bana, batteri, kalori, förbruka, lagra och vattenkraft.",
- "descriptionJa": "{仕事|しごと}とエネルギー：（{物理|ぶつり}の）{仕事|しごと}、{位置|いち}エネルギー、{運動|うんどう}エネルギー、エネルギー{変換|へんかん}、{変換|へんかん}する、{仕事率|しごとりつ}、{効率|こうりつ}、{高|たか}さ、{摩擦|まさつ}、ダイナモ、ジェットコースター、{電池|でんち}、カロリー、{消費|しょうひ}する、{蓄|たくわ}える、{水力|すいりょく}。",
+ "descriptionSv": "Lär dig vad arbete, energi och effekt betyder i fysiken, hur lägesenergi blir rörelseenergi och varför ingen maskin har en verkningsgrad på 100 procent.",
+ "descriptionJa": "{物理|ぶつり}での{仕事|しごと}、エネルギー、{仕事率|しごとりつ}の{意味|いみ}を{学|まな}びます。{位置|いち}エネルギーが{運動|うんどう}エネルギーに{変|か}わるしくみと、{効率|こうりつ}が100パーセントの{機械|きかい}がない{理由|りゆう}もわかります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -86,11 +86,11 @@
  "reading": {
   "titleSv": "Energi hela dagen",
   "paragraphs": [
-   "Ali äter frukost innan han cyklar till jobbet. Maten innehåller energi, som man ofta mäter i kalorier. Kroppen lagrar energin och förbrukar den när Ali rör sig.",
+   "Ali äter frukost innan han cyklar till jobbet. Maten innehåller energi, som ofta anges i kalorier. Kroppen lagrar energin och förbrukar den när Ali rör sig.",
    "När Ali cyklar sker en energiomvandling: energin från maten blir rörelseenergi. Det är mörkt, så han har lampan på. Den får el från en dynamo som snurrar mot hjulet. På vägen upp för backen gör Ali ett stort arbete, eftersom han måste lyfta både sig själv och cykeln till en högre höjd.",
    "Uppe på backen har Ali och cykeln mycket lägesenergi. När han rullar nedför backen omvandlar han lägesenergin till rörelseenergi, och farten ökar. När han bromsar blir rörelseenergin till värme på grund av friktionen.",
    "På kvällen åker Ali berg-och-dal-bana med sina barn. Vagnen dras upp till toppen och åker sedan snabbt ned. Det är samma fysik som i backen med cykeln.",
-   "Hemma laddar han mobilens batteri. Elen kommer från vattenkraft i norra Sverige. – Vilken effekt har laddaren? frågar dottern. – Inte så hög, men den har hög verkningsgrad, svarar Ali. Det mesta av elen hamnar alltså i batteriet."
+   "Hemma laddar han mobilens batteri. Mycket av elen kommer från vattenkraft i norra Sverige. – Vilken effekt har laddaren? frågar dottern. – Inte så hög, men den har hög verkningsgrad, svarar Ali. Det mesta av elen hamnar alltså i batteriet."
   ],
   "questions": [
    {
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Arbete = kraft · sträcka; lägesenergi = m · g · h; rörelseenergi = m · v²/2.",
-   "En glödlampa omvandlar bara cirka 5 procent av elen till ljus (ungefärligt värde); elmotorer kan ha över 90 procents verkningsgrad.",
-   "En stor del av Sveriges el kommer från vattenkraft, främst i norra Sverige."
+   {
+    "text": "Arbete = kraft · sträcka, lägesenergi = m · g · h och rörelseenergi = m · v²/2. Om hastigheten fördubblas blir rörelseenergin fyra gånger så stor.",
+    "source": "Nationalencyklopedin, uppslagen ”arbete” och ”kinetisk energi”; Skolverket, kursplan i fysik",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En glödlampa omvandlar bara omkring 5 procent av elen till ljus; resten blir värme. Elmotorer kan ha en verkningsgrad på över 90 procent.",
+    "source": "Energimyndigheten, om belysning och elmotorer",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vattenkraft står för ungefär 40 procent av Sveriges elproduktion ett normalt år, och de flesta stora kraftverken ligger i norra Sverige.",
+    "source": "Energimyndigheten, ”Energiläget”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Har du åkt berg-och-dal-bana? Hur kändes det?",
    "Hur kan man spara energi hemma?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.ljudets-utbredning",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Ljudets utbredning",
  "titleJa": "{音|おと}の{伝|つた}わり{方|かた}",
- "descriptionSv": "Ljudets utbredning: högtalare, ljudkälla, ljudvåg, förtätning, förtunning, ljudhastighet, vakuum, åska, eko, akustik, trumhinna, tonhöjd, ljudnivå, decibel, ultraljud, infraljud och ljudisolering.",
- "descriptionJa": "{音|おと}の{伝|つた}わり{方|かた}：スピーカー、{音源|おんげん}、{音波|おんぱ}、{密|みつ}な{部分|ぶぶん}、{疎|そ}な{部分|ぶぶん}、{音速|おんそく}、{真空|しんくう}、{雷|かみなり}、こだま、{音響|おんきょう}、{鼓膜|こまく}、{音|おと}の{高|たか}さ、{音量|おんりょう}、デシベル、{超音波|ちょうおんぱ}、{超低周波音|ちょうていしゅうはおん}、{防音|ぼうおん}。",
+ "descriptionSv": "Lär dig hur ljud uppstår och sprider sig genom luften, varför man ser blixten innan man hör åskan och vad som gör att ett ljud låter högt eller lågt, starkt eller svagt.",
+ "descriptionJa": "{音|おと}がどのように{生|う}まれ、{空気|くうき}の{中|なか}を{伝|つた}わるか、{雷|かみなり}の{音|おと}より{先|さき}に{稲妻|いなずま}が{見|み}える{理由|りゆう}、そして{音|おと}が{高|たか}い・{低|ひく}い、{大|おお}きい・{小|ちい}さいと{感|かん}じられるしくみを{学|まな}びます。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -92,7 +92,7 @@
   "titleSv": "Från scenen till örat",
   "paragraphs": [
    "Yuki ska på konsert i det nya konserthuset. På vägen dit blir det åska. Hon ser en blixt och räknar sekunderna tills hon hör åskan. Det tar sex sekunder. Ljudhastigheten i luft är ungefär 340 meter per sekund, så åskan är ungefär två kilometer bort.",
-   "I konserthuset sitter hon bredvid sin kollega Erik, som är fysiklärare. – Allt som spelar på scenen är en ljudkälla, säger han. Pianot och trummorna svänger och knuffar på luften. Då bildas ljudvågor med förtätningar och förtunningar som sprider sig genom salen. I vakuum skulle vi inte höra någonting, eftersom det inte finns någon luft där.",
+   "I konserthuset sitter hon bredvid sin kollega Erik, som är fysiklärare. – Allt som spelar på scenen är en ljudkälla, säger han. Pianot och trummorna har delar som svänger och knuffar på luften. Då bildas ljudvågor med förtätningar och förtunningar som sprider sig genom salen. I vakuum skulle vi inte höra någonting, eftersom det inte finns någon luft där.",
    "Salen har en fin akustik. Väggarna är byggda så att ljudet når alla platser, men utan att det blir ett störande eko. När ljudvågorna når Yukis öra, börjar trumhinnan svänga i samma takt.",
    "Först spelar pianot med hög tonhöjd, sedan en stor trumma med låg. Mot slutet är musiken så stark att ljudnivån når 100 decibel. – Det finns också ljud som vi inte hör, säger Erik. Fladdermöss använder ultraljud, och vissa valar använder infraljud.",
    "När Yuki kommer hem är allt tyst. Hennes nya lägenhet har bra ljudisolering, så hon hör inte grannarna. Men i högtalaren på köksbänken spelar hon samma musik en gång till."
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "Ljudhastighet ungefär 340 m/s i luft (343 m/s vid 20 °C), ungefär 1 500 m/s i vatten och över 5 000 m/s i stål (Nationalencyklopedin, ljudhastighet).",
-   "Tumregel för åska: ungefär tre sekunder per kilometer (SMHI, åska).",
-   "Infraljud: under ungefär 20 Hz; stora valar använder infraljud (Nationalencyklopedin, infraljud)."
+   {
+    "text": "Ljudhastigheten är ungefär 340 m/s i luft (343 m/s vid 20 °C), ungefär 1 500 m/s i vatten och över 5 000 m/s i stål.",
+    "source": "Nationalencyklopedin, uppslaget ”ljudhastighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ljudet från åskan går ungefär en kilometer på tre sekunder. Antalet sekunder mellan blixt och knall delat med tre ger ungefär avståndet i kilometer.",
+    "source": "SMHI, ”Åska”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Infraljud har en frekvens under ungefär 20 Hz och kan inte höras av människor. Stora valar använder infraljud.",
+    "source": "Nationalencyklopedin, uppslaget ”infraljud”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Har din bostad bra ljudisolering?",
    "Varför tror du att valar och fladdermöss använder ljud som vi inte hör?"
   ]
- }
+ },
+ "standard": 2
 }

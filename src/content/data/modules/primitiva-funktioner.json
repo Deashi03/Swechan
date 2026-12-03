@@ -1,11 +1,11 @@
 {
  "id": "m.primitiva-funktioner",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Primitiva funktioner",
  "titleJa": "{原始関数|げんしかんすう}",
- "descriptionSv": "Primitiva funktioner: funktion, graf, lutning, konstant, term, exponent, i kvadrat, sätta in, uträkning, kontrollera, parallell, ursprunglig, polynom, primitiv funktion, integrera, integrationskonstant och integraltecken.",
- "descriptionJa": "{原始関数|げんしかんすう}：{関数|かんすう}、グラフ、{傾|かたむ}き、{定数|ていすう}、{項|こう}、{指数|しすう}、2{乗|じょう}、{代入|だいにゅう}する、{途中式|とちゅうしき}、{確認|かくにん}する、{平行|へいこう}な、もとの、{多項式|たこうしき}、{原始関数|げんしかんすう}、{積分|せきぶん}する、{積分定数|せきぶんていすう}、{積分記号|せきぶんきごう}。",
+ "descriptionSv": "Lär dig hitta en primitiv funktion genom att gå baklänges från derivatan, varför man lägger till en integrationskonstant och hur man integrerar ett polynom och kontrollerar svaret.",
+ "descriptionJa": "{微分|びぶん}を{逆|ぎゃく}にたどって{原始関数|げんしかんすう}を{求|もと}める{方法|ほうほう}、{積分定数|せきぶんていすう}をつける{理由|りゆう}、{多項式|たこうしき}の{積分|せきぶん}のしかたと{答|こた}えの{確|たし}かめ{方|かた}を{学|まな}びます。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Yuki läser matematik på gymnasiet i Uppsala. I dag ska klassen lära sig om primitiva funktioner. Läraren Anders skriver en funktion på tavlan: f(x) = 2x.",
    "– Förra veckan räknade vi ut lutningen för grafen till en funktion, säger Anders. Nu gör vi tvärtom. Vi letar efter en funktion F(x) som har lutningen 2x för varje x. Den kallas en primitiv funktion.",
-   "Yuki tänker en stund. Om F(x) är x i kvadrat, så har grafen lutningen 2x. Men hennes kompis Leo säger att x² + 5 också fungerar. Båda har rätt. En konstant ändrar inte lutningen, så graferna blir parallella kurvor. Därför skriver man F(x) = x² + C, där C är integrationskonstanten.",
+   "Yuki tänker en stund. Om F(x) är x i kvadrat, så har grafen lutningen 2x. Men hennes kompis Nils säger att x² + 5 också fungerar. Båda har rätt. En konstant ändrar inte lutningen, så graferna blir parallella kurvor. Därför skriver man F(x) = x² + C, där C är integrationskonstanten.",
    "Sedan får de integrera ett polynom: f(x) = 3x² + 4x + 1. Framför uppgiften står integraltecknet ∫. Anders visar en regel: man ökar exponenten med ett och delar med den nya exponenten. Det ger termerna x³, 2x² och x. Den primitiva funktionen blir F(x) = x³ + 2x² + x + C.",
    "– Kontrollera alltid er uträkning, säger Anders. Derivera F(x) och se om ni får den ursprungliga funktionen f(x). Yuki gör det och ser att det stämmer. Hon sätter in x = 1 också och får F(1) = 4 + C. Att integrera känns som att gå baklänges, tänker hon."
   ],
@@ -146,10 +146,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Leo tycker att x² + 5 också är en primitiv funktion till 2x.",
+    "statementSv": "Nils tycker att x² + 5 också är en primitiv funktion till 2x.",
     "correct": true,
-    "explanationSv": "Men hennes kompis Leo säger att x² + 5 också fungerar.",
-    "explanationJa": "レオは x² + 5 でもよいと{言|い}っています。"
+    "explanationSv": "Men hennes kompis Nils säger att x² + 5 också fungerar.",
+    "explanationJa": "ニルスは x² + 5 でもよいと{言|い}っています。"
    },
    {
     "kind": "truefalse",
@@ -162,7 +162,12 @@
    }
   ],
   "factSources": [
-   "Räkneregeln för primitiva funktioner till potenser (exponenten ökas med ett och man delar med den nya exponenten) och integrationskonstanten C är standardinnehåll i gymnasiets Matematik 3; personerna är påhittade."
+   {
+    "text": "En primitiv funktion till xⁿ är xⁿ⁺¹/(n + 1) + C (n ≠ −1): exponenten ökas med ett och man delar med den nya exponenten. Alla primitiva funktioner till samma funktion skiljer sig bara med en konstant.",
+    "source": "Nationalencyklopedin, uppslaget ”primitiv funktion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +178,6 @@
    "Hur kontrollerar du dina uträkningar?",
    "Vilka matematiska ord är svårast på svenska, och vilka är lätta?"
   ]
- }
+ },
+ "standard": 2
 }

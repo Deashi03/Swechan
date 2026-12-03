@@ -26,6 +26,7 @@
        "ja": "クラスは、{生徒|せいと}たちがどうやって{学校|がっこう}に{来|く}るかについてのデータを{集|あつ}めました。"
       }
      ],
+     "labelSv": "uppgifter",
      "usageNote": {
       "sv": "Data kan användas både i singular (datan) och i plural (dessa data). I vardagen säger de flesta datan.",
       "ja": "「data」は{単数|たんすう}（datan）としても{複数|ふくすう}（dessa data）としても{使|つか}います。{日常|にちじょう}では「datan」と{言|い}う{人|ひと}がほとんどです。"
@@ -36,9 +37,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.data.2",
+     "ja": "（くだけて）パソコン、コンピューター",
+     "defSv": "Vardagligt ord för dator.",
+     "defJa": "「dator（コンピューター）」のくだけた{言|い}い{方|かた}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han sitter vid datan hela kvällen.",
+       "ja": "{彼|かれ}は{一晩中|ひとばんじゅう}パソコンの{前|まえ}に{座|すわ}っています。"
+      }
+     ],
+     "labelSv": "dator",
+     "register": "informal",
+     "tags": [
+      "vardag",
+      "datorer"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.datamängd",
@@ -74,7 +104,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tabell",
@@ -234,6 +268,7 @@
        "ja": "{彼女|かのじょ}はすべての{回答|かいとう}を{表|ひょう}に{書|か}き{入|い}れます。"
       }
      ],
+     "labelSv": "i en tabell",
      "frame": {
       "subject": "Hon",
       "complement": "svaren"
@@ -244,9 +279,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.föra-in.2",
+     "ja": "（{国|くに}に）{持|も}ち{込|こ}む",
+     "defSv": "Ta med sig något in i ett land.",
+     "defJa": "{何|なに}かを{持|も}って、ある{国|くに}に{入|はい}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Man får inte föra in vapen i landet.",
+       "ja": "その{国|くに}に{武器|ぶき}を{持|も}ち{込|こ}んではいけません。"
+      }
+     ],
+     "labelSv": "till ett land",
+     "tags": [
+      "resor",
+      "lag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-tabellform",
@@ -269,6 +332,10 @@
        "ja": "{結果|けっか}は{表|ひょう}の{形|かたち}で{示|しめ}されています。"
       }
      ],
+     "explanation": {
+      "sv": "I tabellform betyder att något är uppställt som en tabell, med rader och kolumner. Man kan skriva samma resultat som en lång text eller i tabellform. I en tabell är det lätt att hitta ett visst värde.",
+      "ja": "「i tabellform」は、{行|ぎょう}と{列|れつ}のある{表|ひょう}の{形|かたち}にまとめてあるという{意味|いみ}です。{同|おな}じ{結果|けっか}を{長|なが}い{文章|ぶんしょう}で{書|か}くことも、{表|ひょう}の{形|かたち}で{示|しめ}すこともできます。{表|ひょう}にすると、ほしい{値|あたい}がすぐに{見|み}つかります。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -277,7 +344,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

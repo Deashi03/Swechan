@@ -23,7 +23,16 @@
       {
        "sv": "Funktionen är kontinuerlig för alla x.",
        "ja": "この{関数|かんすう}はすべての x で{連続|れんぞく}です。"
+      },
+      {
+       "sv": "Vi har kontinuerlig kontakt med skolan.",
+       "ja": "{私|わたし}たちは{学校|がっこう}と{継続的|けいぞくてき}に{連絡|れんらく}を{取|と}っています。"
       }
+     ],
+     "collocations": [
+      "en kontinuerlig funktion",
+      "kontinuerlig kontakt",
+      "kontinuerligt arbete"
      ],
      "explanation": {
       "sv": "Kontinuerlig betyder att något fortsätter utan avbrott. En funktion är kontinuerlig om grafen inte har några hål eller hopp, så att man kan rita den utan att lyfta pennan. Utanför matematiken talar man om till exempel kontinuerlig kontakt eller kontinuerlig utveckling, alltså något som pågår hela tiden.",
@@ -37,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lyfta-pennan",
@@ -77,7 +90,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.språng",
@@ -103,7 +120,15 @@
       {
        "sv": "Grafen har ett språng vid x = 2.",
        "ja": "グラフは x = 2 で{跳|と}んでいます。"
+      },
+      {
+       "sv": "Där priset ändras gör grafen ett språng uppåt.",
+       "ja": "{料金|りょうきん}が{変|か}わるところで、グラフは{上|うえ}へ{跳|と}びます。"
       }
+     ],
+     "collocations": [
+      "ha ett språng vid",
+      "ett språng i grafen"
      ],
      "explanation": {
       "sv": "Ett språng är ett stort hopp. I matematik har en graf ett språng där värdet plötsligt hoppar, så att man måste lyfta pennan för att fortsätta rita. En funktion med ett språng är inte kontinuerlig där. Ordet används också om stora framsteg: ett stort språng framåt.",
@@ -183,7 +208,15 @@
       {
        "sv": "I det slutna intervallet [1, 3] är talet 3 med.",
        "ja": "{閉区間|へいくかん} [1, 3] には 3 が{含|ふく}まれます。"
+      },
+      {
+       "sv": "Funktionen är kontinuerlig i det slutna intervallet 0 ≤ x ≤ 5.",
+       "ja": "この{関数|かんすう}は{閉区間|へいくかん} 0 ≤ x ≤ 5 で{連続|れんぞく}です。"
       }
+     ],
+     "collocations": [
+      "i det slutna intervallet",
+      "ett slutet intervall [a, b]"
      ],
      "explanation": {
       "sv": "I ett slutet intervall är ändpunkterna med. Man skriver det med hakparenteser, [1, 3], eller med ≤. På en tallinje ritar man ändpunkterna som fyllda prickar. Motsatsen är ett öppet intervall.",
@@ -197,7 +230,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öppet-intervall",
@@ -223,7 +260,15 @@
       {
        "sv": "Talet 3 finns inte i det öppna intervallet.",
        "ja": "3 は{開区間|かいくかん}には{含|ふく}まれません。"
+      },
+      {
+       "sv": "I det öppna intervallet 0 < x < 1 finns varken 0 eller 1.",
+       "ja": "{開区間|かいくかん} 0 < x < 1 には、0 も 1 も{含|ふく}まれません。"
       }
+     ],
+     "collocations": [
+      "i det öppna intervallet",
+      "ett öppet intervall ]a, b["
      ],
      "explanation": {
       "sv": "I ett öppet intervall är ändpunkterna inte med. Man skriver det med <, eller i Sverige ofta med hakparenteser som pekar utåt: ]1, 3[. På en tallinje ritar man ändpunkterna som tomma ringar. I Japan skriver man oftare (1, 3).",
@@ -237,7 +282,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.odefinierad",
@@ -262,7 +311,16 @@
       {
        "sv": "Division med noll är odefinierad.",
        "ja": "0 で{割|わ}ることは{定義|ていぎ}されていません。"
+      },
+      {
+       "sv": "Funktionen 1/x är odefinierad för x = 0.",
+       "ja": "{関数|かんすう} 1/x は x = 0 で{定義|ていぎ}されていません。"
       }
+     ],
+     "labelSv": "matematik",
+     "collocations": [
+      "odefinierad för x = 0",
+      "division med noll är odefinierad"
      ],
      "explanation": {
       "sv": "Något som är odefinierat har inget bestämt värde. Ett vanligt exempel är division med noll: 5/0 är odefinierat, och en miniräknare visar då ett fel. En funktion som 1/x är därför odefinierad för x = 0, och x = 0 är inte med i definitionsmängden.",
@@ -274,9 +332,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.odefinierad.2",
+     "ja": "はっきりしない、あいまいな",
+     "defSv": "Som inte är tydligt bestämd eller förklarad.",
+     "defJa": "はっきりと{決|き}められていない、または{説明|せつめい}されていない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes roll i gruppen var odefinierad.",
+       "ja": "グループでの{彼女|かのじょ}の{役割|やくわり}は、はっきりしていませんでした。"
+      }
+     ],
+     "labelSv": "oklar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

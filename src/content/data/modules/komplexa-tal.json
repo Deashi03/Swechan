@@ -1,11 +1,11 @@
 {
  "id": "m.komplexa-tal",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Komplexa tal",
  "titleJa": "{複素数|ふくそすう}",
- "descriptionSv": "Komplexa tal: negativt tal, kvadratrot, tallinje, reellt tal, imaginär enhet, komplext tal, andragradsekvation, realdel, imaginärdel, talplan, koordinat, absolutbelopp, vinkel, rotation, spegla, konjugat och växelström.",
- "descriptionJa": "{複素数|ふくそすう}：{負|ふ}の{数|かず}、{平方根|へいほうこん}、{数直線|すうちょくせん}、{実数|じっすう}、{虚数単位|きょすうたんい}、{複素数|ふくそすう}、{二次方程式|にじほうていしき}、{実部|じつぶ}、{虚部|きょぶ}、{複素数平面|ふくそすうへいめん}、{座標|ざひょう}、{絶対値|ぜったいち}、{角度|かくど}、{回転|かいてん}、{対称|たいしょう}に{移|うつ}す、{共役複素数|きょうやくふくそすう}、{交流|こうりゅう}。",
+ "descriptionSv": "Lär dig varför matematiker behövde den imaginära enheten i, hur man ritar komplexa tal i talplanet och hur ingenjörer använder dem för att räkna på växelström.",
+ "descriptionJa": "{数学者|すうがくしゃ}が{虚数単位|きょすうたんい}iを{必要|ひつよう}とした{理由|りゆう}、{複素数|ふくそすう}を{複素数平面|ふくそすうへいめん}に{表|あらわ}す{方法|ほうほう}、そしてエンジニアが{交流|こうりゅう}の{計算|けいさん}に{複素数|ふくそすう}を{使|つか}うしくみを{学|まな}びます。",
  "categoryId": "R06-A02-T06",
  "tags": [
   "matematik",
@@ -93,8 +93,8 @@
    "Naoko läser till ingenjör. I matematiken ska de nu lära sig komplexa tal. Läraren börjar med en andragradsekvation på tavlan: x² = −1. – Vilket tal gånger sig självt blir −1? frågar han. Ingen svarar. Ett negativt tal gånger sig självt blir positivt, och ett positivt tal blir också positivt.",
    "Bland de reella talen på tallinjen finns alltså ingen kvadratrot ur −1. Därför började matematiker för flera hundra år sedan använda ett nytt tal, den imaginära enheten i, där i · i = −1. Ett komplext tal, till exempel 3 + 2i, har en realdel, 3, och en imaginärdel, 2.",
    "Läraren ritar ett talplan för komplexa tal. Tallinjen går åt sidan och en ny axel går uppåt. Talet 3 + 2i blir en punkt med koordinaterna (3, 2). Avståndet från 0 till punkten är talets absolutbelopp, och pilen från 0 till punkten bildar en vinkel med tallinjen.",
-   "Sedan visar han något som överraskar Naoko. När man tar ett tal gånger i, blir det en rotation på 90 grader runt 0. Om man i stället byter tecken på imaginärdelen, får man konjugatet, 3 − 2i. Det är som att spegla punkten i tallinjen.",
-   "– Men varför behöver en ingenjör det här? frågar Naoko. Läraren förklarar att växelströmmen i vägguttaget byter riktning 50 gånger i sekunden. Med komplexa tal kan man beskriva det som en pil som snurrar runt och runt. Då blir räkningarna mycket enklare. Naoko berättar att strömmen i Japan byter riktning 50 gånger i sekunden i öst, men 60 gånger i väst."
+   "Sedan visar han något som överraskar Naoko. När man tar ett tal gånger i, blir det en rotation på 90 grader moturs runt 0. Om man i stället byter tecken på imaginärdelen, får man konjugatet, 3 − 2i. Det är som att spegla punkten i tallinjen.",
+   "– Men varför behöver en ingenjör det här? frågar Naoko. Läraren förklarar att växelströmmen i vägguttaget svänger fram och tillbaka 50 gånger i sekunden. Med komplexa tal kan man beskriva det som en pil som snurrar runt och runt. Då blir räkningarna mycket enklare. Naoko berättar att strömmen i Japan svänger fram och tillbaka 50 gånger i sekunden i öst, men 60 gånger i väst."
   ],
   "questions": [
    {
@@ -134,13 +134,13 @@
     "promptSv": "Vad händer när man tar ett tal gånger i?",
     "options": [
      "Punkten speglas i tallinjen",
-     "Punkten roterar 90 grader runt 0",
+     "Punkten roterar 90 grader moturs runt 0",
      "Talet blir negativt",
      "Talet blir ett reellt tal"
     ],
     "correctIndex": 1,
-    "explanationSv": "När man tar ett tal gånger i, blir det en rotation på 90 grader runt 0.",
-    "explanationJa": "iを{掛|か}けると、0を{中心|ちゅうしん}に90{度|ど}{回転|かいてん}します。"
+    "explanationSv": "När man tar ett tal gånger i, blir det en rotation på 90 grader moturs runt 0.",
+    "explanationJa": "iを{掛|か}けると、0を{中心|ちゅうしん}に{反時計回|はんとけいまわ}りに90{度|ど}{回転|かいてん}します。"
    },
    {
     "kind": "truefalse",
@@ -155,15 +155,25 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I hela Japan byter strömmen riktning lika många gånger i sekunden.",
+    "statementSv": "I hela Japan svänger strömmen fram och tillbaka lika många gånger i sekunden.",
     "correct": false,
-    "explanationSv": "Naoko berättar att strömmen i Japan byter riktning 50 gånger i sekunden i öst, men 60 gånger i väst.",
+    "explanationSv": "Naoko berättar att strömmen i Japan svänger fram och tillbaka 50 gånger i sekunden i öst, men 60 gånger i väst.",
     "explanationJa": "{日本|にほん}では{東|ひがし}が50{回|かい}、{西|にし}が60{回|かい}です。"
    }
   ],
   "factSources": [
-   "Påhittad scen. Räkningarna är kontrollerade: i · i = −1, (3 + 2i)(3 − 2i) = 13, och multiplikation med i är en rotation med 90° moturs.",
-   "Elnätet i Sverige har 230 V och 50 Hz. I Japan har östra delen (bl.a. Tokyo) 50 Hz och västra delen (bl.a. Osaka) 60 Hz."
+   {
+    "text": "i · i = −1 och (3 + 2i)(3 − 2i) = 13. Att multiplicera med i är en rotation med 90° moturs i talplanet.",
+    "source": "Nationalencyklopedin, uppslaget ”komplexa tal”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Elnätet i Sverige har 230 V och 50 Hz. I Japan har östra delen (bland annat Tokyo) 50 Hz och västra delen (bland annat Osaka) 60 Hz.",
+    "source": "Elsäkerhetsverket; Encyclopaedia Britannica, ”Japan: Energy”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Har du haft problem med el när du har rest till ett annat land?",
    "Vad i matematiken har överraskat dig mest?"
   ]
- }
+ },
+ "standard": 2
 }
