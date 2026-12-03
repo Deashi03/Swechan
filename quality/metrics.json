@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 1932,
-  "B2+ med ett exempel": 7704,
-  "B2+ utan användningsuppgift": 7321,
-  "abstrakt B1 utan förklaring": 1387,
+  "B2+ förväxlingsord som inte nämns": 1861,
+  "B2+ med ett exempel": 7448,
+  "B2+ utan användningsuppgift": 7073,
+  "abstrakt B1 utan förklaring": 1341,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1261,
+  "beskrivning som bara räknar upp orden": 1219,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 473,
+  "ord med animation": 235,
   "ord utan bild": 0,
   "planerad animation saknas": 77,
-  "poster med flera betydelser": 845,
+  "poster med flera betydelser": 822,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2864
+  "verb och processord utan animation": 2828
  },
  "exceptions": [
   {
@@ -208,6 +208,20 @@
    "reason": "B6 Resor & lokaltrafik (R01-A06) lämnar äldre-omfånget",
    "from": 866,
    "to": 845
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 Kroppen & sinnena (R02-A01) lämnar äldre-omfånget (238 animerade ord)",
+   "from": 473,
+   "to": 235
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 Kroppen & sinnena (R02-A01) lämnar äldre-omfånget",
+   "from": 845,
+   "to": 822
   }
  ]
 }

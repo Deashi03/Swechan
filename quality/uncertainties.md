@@ -456,3 +456,9 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
 - **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
 - **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)
+
+- **B6 Kroppen & sinnena (R02-A01), svenska:**
+  - nya betydelser att granska: *rak i ryggen* (stolt; kanske bara *rakryggad* i SO), *vicka* (vikariera, vardagligt), *styrka* (grupp poliser; definitionen nämner inte militär), *döv* (utan känsel), *stickig* (irriterad), *halta* (om en jämförelse, C1), *snegla på* (ha som förebild), *uppblåst* (mallig, utan registermarkering), *hjärtslag* (plötslig död), *förmak* (förrum), *svalg* (klyfta), *galla* (bitter ilska), *iaktta* (följa regler)
+  - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
+  - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
+- **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
