@@ -1,11 +1,11 @@
 {
  "id": "m.giftsvampar",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Giftsvampar",
  "titleJa": "{毒|どく}きのこ",
- "descriptionSv": "Giftsvampar: giftsvamp, giftig, gift, dödlig, flugsvamp, lömsk flugsvamp, toppig giftspindling, stenmurkla, svampförgiftning, symtom, illamående, kräkas, fördröjd, njure, livsfarlig, förväxlingsrisk och förväxla.",
- "descriptionJa": "{毒|どく}きのこ：{毒|どく}きのこ、{有毒|ゆうどく}な、{毒|どく}、{命|いのち}にかかわる、テングタケ、タマゴテングタケ、{猛毒|もうどく}のフウセンタケ、シャグマアミガサタケ、きのこ{中毒|ちゅうどく}、{症状|しょうじょう}、{吐|は}き{気|け}、{吐|は}く、{遅|おく}れて{起|お}こる、{腎臓|じんぞう}、{非常|ひじょう}に{危険|きけん}な、{取|と}り{違|ちが}える{危険|きけん}、{取|と}り{違|ちが}える。",
+ "descriptionSv": "Lär dig känna igen de farligaste giftsvamparna i Sverige, förstå varför symtomen kan komma sent och vad man ska göra vid en misstänkt svampförgiftning.",
+ "descriptionJa": "スウェーデンでもっとも{危険|きけん}な{毒|どく}きのこの{見分|みわ}け{方|かた}、{症状|しょうじょう}が{遅|おく}れて{出|で}ることがある{理由|りゆう}、そしてきのこ{中毒|ちゅうどく}が{疑|うたが}われるときにどうすればよいかを{学|まな}びます。",
  "categoryId": "R05-A04-T04",
  "tags": [
   "natur",
@@ -162,11 +162,36 @@
    }
   ],
   "factSources": [
-   "Röd flugsvamp (Amanita muscaria) är giftig men orsakar sällan dödsfall.",
-   "Lömsk flugsvamp (Amanita phalloides) innehåller amatoxiner som skadar levern; symtomen kommer ofta först 6–24 timmar efter måltiden.",
-   "Toppig giftspindling (Cortinarius rubellus) innehåller orellanin som skadar njurarna; symtomen kan komma efter 2–20 dagar. Den kan förväxlas med trattkantarell.",
-   "Stenmurkla (Gyromitra esculenta) innehåller gyromitrin; Livsmedelsverket avråder från att äta stenmurkla.",
-   "Vid misstänkt förgiftning: ring 112 vid akuta symtom, annars Giftinformationscentralen."
+   {
+    "text": "Röd flugsvamp (Amanita muscaria) är giftig och påverkar nervsystemet, men orsakar sällan dödsfall.",
+    "source": "Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr); Nationalencyklopedin, ”röd flugsvamp”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Lömsk flugsvamp (Amanita phalloides) innehåller amatoxiner som skadar levern; symtomen kommer först många timmar efter måltiden.",
+    "source": "Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Toppig giftspindling (Cortinarius rubellus) innehåller orellanin som skadar njurarna; tecken på förgiftning kommer först efter flera dagar. Den kan förväxlas med trattkantarell, som växer i samma slags skog.",
+    "source": "Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr); SVT Nyheter Sörmland, ”Så undviker du att förväxla svampar i skogen”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stenmurkla (Gyromitra esculenta) innehåller gyromitrin, som skadar nervsystemet och levern; Livsmedelsverket avråder från att äta stenmurkla.",
+    "source": "Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr); Livsmedelsverket, ”Svamp”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid misstänkt svampförgiftning: ring 112 och begär Giftinformation, dygnet runt. Vid mindre brådskande frågor kan man ringa Giftinformationscentralen direkt.",
+    "source": "Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +202,6 @@
    "Vad gör man om någon kanske har ätit en giftsvamp?",
    "Varför tror du att människor ändå tar risker med svamp?"
   ]
- }
+ },
+ "standard": 2
 }

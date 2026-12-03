@@ -8,7 +8,7 @@
  * a beard hanging from a branch). Abstract adjectives are small symbolic scenes where the coloured idea dominates and
  * a grey copy stands beside it as contrast. Digits only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -216,8 +216,8 @@ export const GRASSES_MOSSES_MOTIFS: Record<string, Svg> = {
     path('M12 52 C30 48 70 46 98 44 L100 92 C70 96 30 98 12 98 Z', '#b8b050', C.ink, 1.3), ...Array.from({ length: 16 }, (_, i) => line(`M${16 + i * 5.4} ${52 - i * 0.4} L${15 + i * 5.4} ${96 - i * 0.2}`, '#8a8a30', 0.9))),
   /** växa igen: three panels in a row joined by orange arrows: an open flowery meadow, the same place full of bushes and young trees, and finally a dense forest. */
   'grms.växa-igen': all(bg(), rect(6, 40, 32, 50, SKY, 2, C.ink, 1.2), rect(6, 72, 32, 18, GRASS, 0, null), ...[12, 20, 28, 34].map((x, i) => bloom(x, 76 + (i % 2) * 4, 2.6, 5, i % 2 ? YEL : WHITE)), rect(6, 40, 32, 50, 'none', 2, C.ink, 1.2),
-    rect(44, 40, 32, 50, SKY, 2, C.ink, 1.2), rect(44, 72, 32, 18, GRASS, 0, null), bushG(52, 88, 0.5), bushG(68, 86, 0.6), tree(60, 86, 0.7, '#8cc04a'), rect(44, 40, 32, 50, 'none', 2, C.ink, 1.2),
-    rect(82, 40, 32, 50, SKY, 2, C.ink, 1.2), rect(82, 72, 32, 18, '#5a8a3a', 0, null), conifer(88, 88, 0.9), tree(98, 84, 1, '#3f7a36'), conifer(108, 88, 0.85), tree(92, 76, 0.7, '#4f8a3a'), rect(82, 40, 32, 50, 'none', 2, C.ink, 1.2),
+    moving('grms-vaxaigen-1', '0%,30%{opacity:.12}46%,100%{opacity:1}', { dur: 4.4 }, rect(44, 40, 32, 50, SKY, 2, C.ink, 1.2), rect(44, 72, 32, 18, GRASS, 0, null), bushG(52, 88, 0.5), bushG(68, 86, 0.6), tree(60, 86, 0.7, '#8cc04a'), rect(44, 40, 32, 50, 'none', 2, C.ink, 1.2)),
+    moving('grms-vaxaigen-2', '0%,60%{opacity:.12}76%,100%{opacity:1}', { dur: 4.4 }, rect(82, 40, 32, 50, SKY, 2, C.ink, 1.2), rect(82, 72, 32, 18, '#5a8a3a', 0, null), conifer(88, 88, 0.9), tree(98, 84, 1, '#3f7a36'), conifer(108, 88, 0.85), tree(92, 76, 0.7, '#4f8a3a'), rect(82, 40, 32, 50, 'none', 2, C.ink, 1.2)),
     arrow(36, 100, 46, 100, HL, 2.4), arrow(74, 100, 84, 100, HL, 2.4)),
   /** rödklöver: a large red-pink round clover flower head with three-part leaves on its stem, and a bumblebee landing on it. */
   'grms.rödklöver': all(bg(SKY), field(100), lawn(112, GRASS2, 4, 6), stalk(56, 112, 60, 0, GRASS2, 2), cloverHead(56, 46, 16, '#d0507a'), trefoil(42, 80, 1.6), trefoil(70, 90, 1.5), bee(84, 30, 1.4)),
@@ -257,7 +257,7 @@ export const GRASSES_MOSSES_MOTIFS: Record<string, Svg> = {
   'grms.skördetröska': all(bg(SKY), rect(4, 70, 112, 42, '#e2c25a', 0, null), cerealRow(70, 116, 104, 0.6, STRAW, 3), rect(4, 96, 60, 16, '#d8c070', 0, null), ...[8, 14, 20, 26, 32, 38, 44, 50, 56].map((x) => line(`M${x} 104 L${x} 98`, STRAW2, 1.2)), at(58, 100, 1.3, combine(0, 0, 1)), ...[[8, 60], [14, 66], [6, 70], [18, 58]].map(([a, b]) => ellipse(a!, b!, 2, 1, '#e8d8a0', null))),
   /** tröska: in an old barn, a man beats sheaves of grain on the floor with a flail; grains jump out and lie on the floor, separated from the straw. */
   'grms.tröska': all(bg('#e8dcc8'), rect(4, 96, 112, 16, '#b08860', 0, C.ink, 1), line('M4 30 L60 8 L116 30', WOOD, 3), fig(34, '#f3efe6', 'calm', { h: 0.82, bottom: '#4a5a3a' }, 96), reach(34, 0.82, 1, 50, 40, 96), flail(50, 40, 1, 40),
-    ...[0, 10, 20].map((d) => all(line(`M${64 + d} 96 L${90 + d} 90`, STRAW2, 1.6), line(`M${66 + d} 94 L${92 + d} 92`, STRAW2, 1.6))), ...[[72, 80], [80, 74], [90, 78], [100, 72], [84, 84]].map(([a, b]) => grain(a!, b!, 0.8, 40)), line('M76 74 l-2 -3 M94 72 l2 -3 M104 70 l2 -2', C.ink, 0.8), ...[[64, 102], [76, 104], [88, 102], [100, 104], [108, 101]].map(([a, b]) => grain(a!, b!, 0.7, 80))),
+    ...[0, 10, 20].map((d) => all(line(`M${64 + d} 96 L${90 + d} 90`, STRAW2, 1.6), line(`M${66 + d} 94 L${92 + d} 92`, STRAW2, 1.6))), waIn('grms-troska-korn', -4, 14, ...[[72, 80], [80, 74], [90, 78], [100, 72], [84, 84]].map(([a, b]) => grain(a!, b!, 0.8, 40)), line('M76 74 l-2 -3 M94 72 l2 -3 M104 70 l2 -2', C.ink, 0.8)), ...[[64, 102], [76, 104], [88, 102], [100, 104], [108, 101]].map(([a, b]) => grain(a!, b!, 0.7, 80))),
   /** agn: winnowing – a person throws threshed grain up from a flat basket; the wind blows the light, thin husks away to the side while the heavy grains fall straight down into a pile. */
   'grms.agn': all(bg(SKY), wind(4, 16, 20), rect(4, 100, 112, 12, '#c8a878', 0, C.ink, 1), fig(28, '#f3efe6', 'calm', { h: 0.8, bottom: '#4a5a3a' }, 100), path('M34 50 C40 56 56 56 62 50 Z', '#c8a060', C.ink, 1.2), reach(28, 0.8, 1, 36, 52, 100),
     ...[[50, 40], [52, 30], [48, 22], [54, 60], [50, 72], [52, 84], [48, 92]].map(([a, b]) => grain(a!, b!, 0.8, 10, STRAW)), path('M40 100 C42 92 58 92 60 100 Z', STRAW, C.ink, 1), ...[[66, 30], [76, 26], [88, 34], [98, 24], [106, 38], [82, 44], [96, 48]].map(([a, b], i) => rot(a!, b!, i * 40, 1, path('M-3 0 C-1 -2 1 -2 3 0 C1 1 -1 1 -3 0 Z', '#f3e8c0', C.ink, 0.6))), arrow(64, 56, 100, 56, HL, 2.4)),
@@ -362,7 +362,7 @@ export const GRASSES_MOSSES_MOTIFS: Record<string, Svg> = {
     at(44, 60, 1.6, path('M0 6 C-12 4 -16 -6 -12 -10 C-6 -6 -2 -2 0 6 Z', '#6ab04a', C.ink, 1), path('M0 6 C12 4 16 -6 12 -10 C6 -6 2 -2 0 6 Z', '#6ab04a', C.ink, 1), path('M0 6 C-8 2 -10 -4 -12 -10 M0 6 C8 2 10 -4 12 -10', 'none', RED, 1.4), line('M-12 -10 l-2 -3 M-9 -8 l-2 -3 M12 -10 l2 -3 M9 -8 l2 -3', C.ink, 0.8)), fly(44, 52, 1.2), arrow(20, 40, 30, 46, HL, 2), arrow(68, 40, 58, 46, HL, 2),
     at(80, 52, 1.6, path('M0 6 C-14 0 -16 -10 -10 -14 C-6 -6 -2 0 0 6 Z', '#6ab04a', C.ink, 1), path('M0 6 C14 0 16 -10 10 -14 C6 -6 2 0 0 6 Z', '#6ab04a', C.ink, 1), line('M-10 -14 l-2 -3 M-13 -10 l-3 -2 M10 -14 l2 -3 M13 -10 l3 -2', C.ink, 0.8)), fly(102, 24, 1.2)),
   /** dika: a long straight ditch has been dug through a bog; water runs out of the bog into the ditch (orange arrows), and on the dry side small trees have started to grow; a spade stands in the earth. */
-  'grms.dika': all(bg(SKY), rect(4, 56, 112, 56, '#b8b06a', 0, null), line('M4 56 L116 56', C.ink, 1), rect(4, 56, 50, 56, '#a8986a', 0, null), path('M52 112 L58 56 L66 56 L62 112 Z', WATER2, C.ink, 1.1), path('M58 112 L61 56', 'none', WATER, 1.4), arrow(96, 84, 70, 84, HL, 2.4), arrow(96, 100, 70, 100, HL, 2.4), pool(96, 70, 18, 5),
+  'grms.dika': all(bg(SKY), rect(4, 56, 112, 56, '#b8b06a', 0, null), line('M4 56 L116 56', C.ink, 1), rect(4, 56, 50, 56, '#a8986a', 0, null), path('M52 112 L58 56 L66 56 L62 112 Z', WATER2, C.ink, 1.1), path('M58 112 L61 56', 'none', WATER, 1.4), waIn('grms-dika-p', 14, 0, arrow(96, 84, 70, 84, HL, 2.4), arrow(96, 100, 70, 100, HL, 2.4)), pool(96, 70, 18, 5),
     tree(18, 80, 0.7, '#8cc04a'), tree(34, 96, 0.8, '#8cc04a'), conifer(24, 108, 0.7), rot(44, 70, 10, 1, line('M0 0 L0 -26', WOOD, 2.4), path('M-4 0 L4 0 L3 8 L-3 8 Z', '#c0c6cc', C.ink, 1))),
 
   // ── 2827 Växter i fjällmiljö ──
