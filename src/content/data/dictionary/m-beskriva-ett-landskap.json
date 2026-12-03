@@ -37,7 +37,26 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "det man ser"
+    },
+    {
+     "id": "s.utsikt.2",
+     "ja": "{見通|みとお}し、{見込|みこ}み",
+     "defSv": "Det man kan vänta sig i framtiden, till exempel hur stor chansen är att något ska hända.",
+     "defJa": "{将来|しょうらい}についての{見通|みとお}し。{何|なに}かが{起|お}こる{見込|みこ}みがどれくらいあるかなど。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Utsikterna att hitta ett jobb är goda.",
+       "ja": "{仕事|しごと}が{見|み}つかる{見込|みこ}みは{十分|じゅうぶん}あります。"
+      }
+     ],
+     "labelSv": "framtid",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
    ],
    "senseInventory": {
@@ -69,6 +88,10 @@
       {
        "sv": "Det är jobbigt att cykla i kuperad terräng.",
        "ja": "{起伏|きふく}の{多|おお}い{土地|とち}を{自転車|じてんしゃ}で{走|はし}るのは{大変|たいへん}です。"
+      },
+      {
+       "sv": "Banan är kuperad, så loppet blir tungt.",
+       "ja": "コースは{起伏|きふく}が{多|おお}いので、レースはきつくなります。"
       }
      ],
      "explanation": {
@@ -82,9 +105,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kuperad terräng",
+      "ett kuperat landskap"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frodig",
@@ -111,6 +142,10 @@
       {
        "sv": "Dalen är frodig och grön på sommaren.",
        "ja": "{夏|なつ}になると、{谷|たに}は{青々|あおあお}と{緑|みどり}に{茂|しげ}ります。"
+      },
+      {
+       "sv": "Efter allt regn var gräset högt och frodigt.",
+       "ja": "たくさん{雨|あめ}が{降|ふ}ったあと、{草|くさ}は{高|たか}く{青々|あおあお}と{茂|しげ}っていました。"
       }
      ],
      "explanation": {
@@ -124,9 +159,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en frodig trädgård",
+      "frodig grönska"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.naturskön",
@@ -151,6 +194,10 @@
       {
        "sv": "Stugan ligger naturskönt vid en sjö.",
        "ja": "その{小屋|こや}は{湖|みずうみ}のほとりの{景色|けしき}の{美|うつく}しい{場所|ばしょ}にあります。"
+      },
+      {
+       "sv": "Vi cyklade längs en naturskön väg vid havet.",
+       "ja": "{私|わたし}たちは{海沿|うみぞ}いの{景色|けしき}の{美|うつく}しい{道|みち}を{自転車|じてんしゃ}で{走|はし}りました。"
       }
      ],
      "explanation": {
@@ -164,9 +211,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett naturskönt läge",
+      "en naturskön väg"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vildmark",
@@ -203,7 +258,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ödslig",
@@ -228,6 +287,10 @@
       {
        "sv": "Vägen gick genom ett ödsligt landskap utan hus.",
        "ja": "{道|みち}は{家|いえ}が{一軒|いっけん}もない、{荒涼|こうりょう}とした{風景|ふうけい}の{中|なか}を{通|とお}っていました。"
+      },
+      {
+       "sv": "På vintern är stranden helt ödslig.",
+       "ja": "{冬|ふゆ}になると、{浜|はま}にはだれもいなくなります。"
       }
      ],
      "explanation": {
@@ -241,9 +304,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en ödslig väg",
+      "ödsligt och tyst"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-förgrunden",
@@ -273,9 +344,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i en bild"
+    },
+    {
+     "id": "s.i-förgrunden.2",
+     "ja": "（{関心|かんしん}の）{中心|ちゅうしん}に、{前面|ぜんめん}に",
+     "defSv": "Om något som är viktigast just nu och som alla tänker på.",
+     "defJa": "{今|いま}いちばん{大切|たいせつ}で、みんなが{考|かんが}えていることについて。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I diskussionen står miljön i förgrunden.",
+       "ja": "その{議論|ぎろん}では{環境|かんきょう}が{中心|ちゅうしん}になっています。"
+      }
+     ],
+     "labelSv": "viktigast",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-bakgrunden",
@@ -305,9 +399,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i en bild"
+    },
+    {
+     "id": "s.i-bakgrunden.2",
+     "ja": "{目立|めだ}たないところで、{陰|かげ}で",
+     "defSv": "Om en person eller sak som inte syns så mycket eller inte är viktigast.",
+     "defJa": "あまり{目立|めだ}たない、またはいちばん{大切|たいせつ}ではない{人|ひと}やものについて。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon håller sig gärna i bakgrunden på fester.",
+       "ja": "{彼女|かのじょ}はパーティーではあまり{目立|めだ}たないようにしています。"
+      }
+     ],
+     "labelSv": "inte synlig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-avstånd",
@@ -339,7 +456,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.höja-sig",
@@ -366,6 +487,10 @@
       {
        "sv": "Berget höjer sig över slätten.",
        "ja": "{山|やま}が{平野|へいや}の{上|うえ}にそびえています。"
+      },
+      {
+       "sv": "Kyrktornet höjde sig över de låga husen.",
+       "ja": "{教会|きょうかい}の{塔|とう}が{低|ひく}い{家々|いえいえ}の{上|うえ}にそびえていました。"
       }
      ],
      "explanation": {
@@ -383,9 +508,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om berg",
+     "collocations": [
+      "höja sig över slätten",
+      "höja sig mot himlen"
+     ]
+    },
+    {
+     "id": "s.höja-sig.2",
+     "ja": "（{調子|ちょうし}を）{上|あ}げる",
+     "defSv": "Spela eller arbeta bättre än förut.",
+     "defJa": "{前|まえ}よりよいプレーや{仕事|しごと}をする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget höjde sig i andra halvlek.",
+       "ja": "チームは{後半|こうはん}に{調子|ちょうし}を{上|あ}げました。"
+      }
+     ],
+     "labelSv": "bli bättre",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.siluett",
@@ -411,6 +563,10 @@
       {
        "sv": "Bergens siluetter syntes mot den röda himlen.",
        "ja": "{山々|やまやま}のシルエットが{赤|あか}い{空|そら}に{浮|う}かんでいました。"
+      },
+      {
+       "sv": "När båten kom närmare såg vi stadens siluett.",
+       "ja": "{船|ふね}が{近|ちか}づくと、{町|まち}のシルエットが{見|み}えました。"
       }
      ],
      "explanation": {
@@ -424,9 +580,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "mörk form",
+     "collocations": [
+      "en mörk siluett",
+      "stadens siluett"
+     ]
+    },
+    {
+     "id": "s.siluett.2",
+     "ja": "（{服|ふく}の）シルエット、{形|かたち}",
+     "defSv": "Den form som kläder ger kroppen.",
+     "defJa": "{服|ふく}を{着|き}たときの{体|からだ}の{形|かたち}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Klänningen har en smal siluett.",
+       "ja": "そのドレスは{細身|ほそみ}のシルエットです。"
+      }
+     ],
+     "labelSv": "kläder",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omväxlande",
@@ -461,9 +644,36 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "olika",
+     "explanation": {
+      "sv": "Omväxlande betyder att det inte är likadant hela tiden. En omväxlande dag har många olika saker och blir inte tråkig.",
+      "ja": "「omväxlande」は、いつも{同|おな}じではないことです。{変化|へんか}に{富|と}んだ{一日|いちにち}にはいろいろなことがあって、{退屈|たいくつ}になりません。"
      }
+    },
+    {
+     "id": "s.omväxlande.2",
+     "ja": "{交互|こうご}に",
+     "defSv": "Först det ena och sedan det andra, flera gånger.",
+     "defJa": "{一|ひと}つのことと{別|べつ}のことが、{何度|なんど}も{交互|こうご}に。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var omväxlande sol och regn hela dagen.",
+       "ja": "{一日中|いちにちじゅう}、{晴|は}れたり{雨|あめ}が{降|ふ}ったりしていました。"
+      }
+     ],
+     "labelSv": "turvis",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

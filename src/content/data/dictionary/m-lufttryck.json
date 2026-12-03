@@ -24,6 +24,10 @@
       {
        "sv": "Luftpelaren ovanför en kvadratmeter väger ungefär tio ton.",
        "ja": "1{平方|へいほう}メートルの{上|うえ}にある{空気|くうき}の{柱|はしら}は、{約|やく}10トンの{重|おも}さがあります。"
+      },
+      {
+       "sv": "På toppen av ett berg är luftpelaren kortare än vid havet.",
+       "ja": "{山|やま}の{頂上|ちょうじょう}では、{空気|くうき}の{柱|はしら}は{海辺|うみべ}より{短|みじか}くなります。"
       }
      ],
      "explanation": {
@@ -37,9 +41,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "luftpelaren ovanför oss",
+      "en kortare luftpelare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.barometer",
@@ -65,6 +77,10 @@
       {
        "sv": "Barometern visar att lufttrycket sjunker.",
        "ja": "{気圧計|きあつけい}は{気圧|きあつ}が{下|さ}がっていることを{示|しめ}しています。"
+      },
+      {
+       "sv": "Barometern har stigit hela dagen, så i morgon blir det nog fint väder.",
+       "ja": "{一日中|いちにちじゅう}{気圧計|きあつけい}が{上|あ}がっていたので、{明日|あした}はたぶん{晴|は}れるでしょう。"
       }
      ],
      "explanation": {
@@ -78,9 +94,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "mätare",
+     "order": 1,
+     "collocations": [
+      "barometern stiger",
+      "barometern sjunker",
+      "titta på barometern"
+     ]
+    },
+    {
+     "id": "s.barometer.2",
+     "ja": "（{状況|じょうきょう}を{示|しめ}す）バロメーター",
+     "defSv": "Något som visar hur läget är, till exempel hur det går för landets ekonomi.",
+     "defJa": "{国|くに}の{経済|けいざい}の{調子|ちょうし}など、{状況|じょうきょう}がどうなっているかを{示|しめ}すもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hur många nya bilar folk köper är en barometer för ekonomin.",
+       "ja": "{人々|ひとびと}が{新車|しんしゃ}をどれだけ{買|か}うかは、{経済|けいざい}のバロメーターです。"
+      }
+     ],
+     "labelSv": "mått på läget",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvicksilver",
@@ -106,6 +152,10 @@
       {
        "sv": "Förr fanns det kvicksilver i termometrar.",
        "ja": "{昔|むかし}は{温度計|おんどけい}に{水銀|すいぎん}が{入|はい}っていました。"
+      },
+      {
+       "sv": "Termometern gick sönder, och kvicksilvret rann ut på golvet.",
+       "ja": "{温度計|おんどけい}が{割|わ}れて、{水銀|すいぎん}が{床|ゆか}に{流|なが}れ{出|で}ました。"
       }
      ],
      "explanation": {
@@ -119,9 +169,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "flytande kvicksilver",
+      "giftigt kvicksilver"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vakuum",
@@ -147,6 +205,10 @@
       {
        "sv": "Ovanför kvicksilvret i röret bildas ett vakuum.",
        "ja": "{管|くだ}の{中|なか}の{水銀|すいぎん}の{上|うえ}に{真空|しんくう}ができます。"
+      },
+      {
+       "sv": "Kaffet säljs i vakuum, så det håller länge.",
+       "ja": "そのコーヒーは{真空|しんくう}パックで{売|う}られているので、{長持|ながも}ちします。"
       }
      ],
      "explanation": {
@@ -160,9 +222,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "utan luft",
+     "order": 1,
+     "collocations": [
+      "skapa ett vakuum",
+      "förpackad i vakuum"
+     ]
+    },
+    {
+     "id": "s.vakuum.2",
+     "ja": "（{人|ひと}や{物|もの}がいなくなった）{空白|くうはく}",
+     "defSv": "Ett läge där något viktigt saknas, till exempel när en ledare har slutat.",
+     "defJa": "たとえばリーダーがやめた{後|あと}のように、{大切|たいせつ}なものが{欠|か}けている{状態|じょうたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "När ledaren slutade blev det ett vakuum i gruppen.",
+       "ja": "リーダーがやめると、グループに{空白|くうはく}が{生|う}まれました。"
+      }
+     ],
+     "labelSv": "tomrum",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hektopascal",
@@ -188,6 +279,10 @@
       {
        "sv": "Lufttrycket är i dag 1020 hektopascal.",
        "ja": "{今日|きょう}の{気圧|きあつ}は1020ヘクトパスカルです。"
+      },
+      {
+       "sv": "Under stormen sjönk trycket till 960 hektopascal.",
+       "ja": "{嵐|あらし}の{間|あいだ}、{気圧|きあつ}は960ヘクトパスカルまで{下|さ}がりました。"
       }
      ],
      "explanation": {
@@ -201,9 +296,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett tryck på 1013 hektopascal",
+      "mätt i hektopascal"
+     ],
+     "usageNote": {
+      "sv": "Man hör ordet ofta när någon berättar om vädret. Det skrivs ofta kort med tre bokstäver.",
+      "ja": "{天気|てんき}の{話|はなし}でよく{聞|き}く{言葉|ことば}です。よく{略|りゃく}して「hPa」の3{文字|もじ}で{書|か}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.högtryck",
@@ -229,6 +336,10 @@
       {
        "sv": "Ett högtryck ger sol och värme hela veckan.",
        "ja": "{高気圧|こうきあつ}のおかげで、{一週間|いっしゅうかん}ずっと{晴|は}れて{暖|あたた}かいです。"
+      },
+      {
+       "sv": "Så länge högtrycket ligger kvar blir det soligt och torrt.",
+       "ja": "{高気圧|こうきあつ}がとどまっている{間|あいだ}は、{晴|は}れて{乾燥|かんそう}した{天気|てんき}が{続|つづ}きます。"
       }
      ],
      "explanation": {
@@ -242,9 +353,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "om väder",
+     "order": 1,
+     "collocations": [
+      "ett högtryck ligger över landet",
+      "ett stabilt högtryck"
+     ]
+    },
+    {
+     "id": "s.högtryck.2",
+     "ja": "{全力|ぜんりょく}で、フル{回転|かいてん}で",
+     "defSv": "I uttrycket för högtryck: med mycket kraft och arbete, så fort det går.",
+     "defJa": "{全力|ぜんりょく}で、できるだけ{急|いそ}いで。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Före jul arbetar alla i affären för högtryck.",
+       "ja": "クリスマス{前|まえ}は、{店|みせ}のみんながフル{回転|かいてん}で{働|はたら}きます。"
+      }
+     ],
+     "labelSv": "mycket arbete",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2,
+     "usageNote": {
+      "sv": "I den här betydelsen säger man nästan bara för högtryck: arbeta för högtryck.",
+      "ja": "この{意味|いみ}では、ほとんど「för högtryck」の{形|かたち}で{使|つか}います：arbeta för högtryck（フル{回転|かいてん}で{働|はたら}く）。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lågtryck",
@@ -270,6 +414,10 @@
       {
        "sv": "Ett lågtryck från Atlanten ger regn i morgon.",
        "ja": "{大西洋|たいせいよう}からの{低気圧|ていきあつ}で、{明日|あした}は{雨|あめ}になります。"
+      },
+      {
+       "sv": "Lågtrycken kommer ofta in över Sverige från väster.",
+       "ja": "{低気圧|ていきあつ}は、よく{西|にし}からスウェーデンにやって{来|き}ます。"
       }
      ],
      "explanation": {
@@ -283,9 +431,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett djupt lågtryck",
+      "lågtrycket drar in över landet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.isobar",
@@ -311,6 +467,10 @@
       {
        "sv": "Isobarerna ligger tätt runt lågtrycket.",
        "ja": "{低気圧|ていきあつ}のまわりでは{等圧線|とうあつせん}がこんでいます。"
+      },
+      {
+       "sv": "På kartan ligger isobarerna glest, så det blåser lite.",
+       "ja": "{地図|ちず}では{等圧線|とうあつせん}の{間隔|かんかく}が{広|ひろ}いので、{風|かぜ}は{弱|よわ}いです。"
       }
      ],
      "explanation": {
@@ -324,9 +484,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tätt liggande isobarer",
+      "rita isobarer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

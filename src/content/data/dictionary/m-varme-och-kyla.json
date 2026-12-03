@@ -64,24 +64,40 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 4
     },
     {
      "id": "s.värme.3",
-     "ja": "（{人|ひと}の）{温|あたた}かさ、{思|おも}いやり",
-     "defSv": "En vänlig och snäll känsla som man visar mot andra.",
-     "defJa": "ほかの{人|ひと}に{見|み}せる、やさしくて{親切|しんせつ}な{気持|きも}ち。",
+     "ja": "{暖房|だんぼう}",
+     "defSv": "Det som gör ett hus eller en lägenhet varmt, till exempel element.",
+     "defJa": "{家|いえ}やアパートを{暖|あたた}かくするもの。ラジエーターなど。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Värmen i huset gick sönder i januari.",
+       "ja": "1{月|がつ}に{家|いえ}の{暖房|だんぼう}が{壊|こわ}れました。"
+      }
+     ],
+     "labelSv": "i ett hus",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
+    },
+    {
+     "id": "s.värme.4",
+     "ja": "{温|あたた}かさ、{思|おも}いやり",
+     "defSv": "Ett vänligt och snällt sätt mot andra.",
+     "defJa": "ほかの{人|ひと}に{対|たい}する、やさしく{親切|しんせつ}な{態度|たいど}。",
      "concept": false,
      "examples": [
       {
        "sv": "Hon tog emot oss med stor värme.",
-       "ja": "{彼女|かのじょ}は{私|わたし}たちを{温|あたた}かく{迎|むか}えてくれました。"
+       "ja": "{彼女|かのじょ}はとても{温|あたた}かく{私|わたし}たちを{迎|むか}えてくれました。"
       }
      ],
      "labelSv": "vänlighet",
-     "tags": [
-      "känslor"
-     ],
      "quality": {
       "status": "ai-draft"
      },
@@ -91,7 +107,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-12-03",
+    "date": "2026-12-02",
     "coreSense": "s.värme.1"
    }
   },
@@ -136,7 +152,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.kyla.1"
    }
   },
@@ -260,7 +276,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.frysa.1"
    }
   },
@@ -296,9 +312,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Stekhet är ett vardagligt ord för väldigt varmt, som i en stekpanna. Man säger till exempel: Det är stekhett på stranden. Ordet passar när man pratar, men inte i en väderprognos.",
+      "ja": "「stekhet」は、フライパン（stekpanna）の{中|なか}のようにとても{暑|あつ}いことを{表|あらわ}すくだけた{言葉|ことば}です。たとえば「Det är stekhett på stranden（{浜辺|はまべ}は{焼|や}けつくように{暑|あつ}い）」と{言|い}います。{会話|かいわ}に{向|む}いていますが、{天気予報|てんきよほう}では{使|つか}いません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvav",
@@ -323,6 +347,10 @@
       {
        "sv": "Det var kvavt i luften, och alla väntade på regn.",
        "ja": "{空気|くうき}が{蒸|む}し{暑|あつ}く、みんな{雨|あめ}を{待|ま}っていました。"
+      },
+      {
+       "sv": "Öppna fönstret, luften här inne är så kvav!",
+       "ja": "{窓|まど}を{開|あ}けて。ここの{空気|くうき}はすごくむっとするよ！"
       }
      ],
      "explanation": {
@@ -335,9 +363,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om luft",
+     "order": 1,
+     "collocations": [
+      "kvav luft",
+      "det är kvavt",
+      "en kvav sommarkväll"
+     ]
+    },
+    {
+     "id": "s.kvav.2",
+     "ja": "（{雰囲気|ふんいき}が）{重苦|おもくる}しい",
+     "defSv": "Om stämningen mellan människor: tung och inte trevlig.",
+     "defJa": "{人|ひと}たちの{間|あいだ}の{雰囲気|ふんいき}が{重|おも}くて、{気持|きも}ちのよくない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter bråket var stämningen kvav.",
+       "ja": "けんかの{後|あと}、{雰囲気|ふんいき}は{重苦|おもくる}しかったです。"
+      }
+     ],
+     "labelSv": "om stämning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.råkall",
@@ -370,9 +428,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Råkallt är det ofta på hösten och tidigt på våren, när luften är fuktig och det blåser. Termometern kan visa plusgrader, men det känns ändå kallt in i kroppen.",
+      "ja": "{秋|あき}や{春先|はるさき}、{空気|くうき}が{湿|しめ}っていて{風|かぜ}があるときは、よく「råkallt」になります。{温度計|おんどけい}はプラスを{示|しめ}していても、{体|からだ}の{芯|しん}まで{冷|ひ}えるように{感|かん}じます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hundkall",
@@ -410,9 +476,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Hundkallt säger man när det är riktigt kallt ute, till exempel tjugo minusgrader. Det är ett vardagligt ord som passar när man pratar med vänner.",
+      "ja": "{外|そと}が{本当|ほんとう}に{寒|さむ}いとき、たとえばマイナス20{度|ど}のときに「hundkallt」と{言|い}います。{友達|ともだち}との{会話|かいわ}に{向|む}いたくだけた{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.isande",
@@ -438,6 +512,10 @@
       {
        "sv": "En isande vind blåste från havet.",
        "ja": "{海|うみ}から{身|み}を{切|き}るような{冷|つめ}たい{風|かぜ}が{吹|ふ}いていました。"
+      },
+      {
+       "sv": "Vinden var isande kall när vi gick över sjön på isen.",
+       "ja": "{凍|こお}った{湖|みずうみ}の{上|うえ}を{歩|ある}いて{渡|わた}ったとき、{風|かぜ}は{身|み}を{切|き}るように{冷|つめ}たかったです。"
       }
      ],
      "collocations": [
@@ -454,9 +532,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om kyla",
+     "order": 1
+    },
+    {
+     "id": "s.isande.2",
+     "ja": "（{視線|しせん}などが）{冷|ひ}ややかな",
+     "defSv": "Om en blick eller en röst: mycket kall och inte vänlig.",
+     "defJa": "{視線|しせん}や{声|こえ}が、とても{冷|つめ}たくて{不親切|ふしんせつ}な。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon gav honom en isande blick.",
+       "ja": "{彼女|かのじょ}は{冷|ひ}ややかな{目|め}で{彼|かれ}を{見|み}ました。"
+      }
+     ],
+     "labelSv": "ovänlig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.köldknäpp",
@@ -482,6 +585,10 @@
       {
        "sv": "Efter en köldknäpp med tjugo minusgrader blev det mildare igen.",
        "ja": "マイナス20{度|ど}の{冷|ひ}え{込|こ}みの{後|あと}、また{暖|あたた}かくなりました。"
+      },
+      {
+       "sv": "Köldknäppen i maj förstörde många blommor i trädgården.",
+       "ja": "5{月|がつ}の{冷|ひ}え{込|こ}みで、{庭|にわ}の{花|はな}がたくさんだめになりました。"
       }
      ],
      "explanation": {
@@ -494,9 +601,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en sen köldknäpp",
+      "en köldknäpp i maj"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svalka",
@@ -535,7 +650,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

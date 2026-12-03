@@ -1,11 +1,11 @@
 {
  "id": "m.lufttryck",
- "contentVersion": 8,
- "updatedAt": "2026-12-02",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-03",
  "titleSv": "Lufttryck",
  "titleJa": "{気圧|きあつ}",
- "descriptionSv": "Lufttryck: lufttryck, tryck, väga, luftpelare, densitet, havsnivå, höjd, barometer, kvicksilver, vakuum, hektopascal, stiga, sjunka, högtryck, lågtryck och isobar.",
- "descriptionJa": "{気圧|きあつ}：{気圧|きあつ}、{圧力|あつりょく}、{重|おも}さがある、{気柱|きちゅう}、{密度|みつど}、{海面|かいめん}の{高|たか}さ、{高|たか}さ、{気圧計|きあつけい}、{水銀|すいぎん}、{真空|しんくう}、ヘクトパスカル、{上|あ}がる、{下|さ}がる、{高気圧|こうきあつ}、{低気圧|ていきあつ}、{等圧線|とうあつせん}。",
+ "descriptionSv": "Lär dig varför luften har en vikt, hur man mäter lufttrycket och hur högtryck och lågtryck påverkar vädret.",
+ "descriptionJa": "{空気|くうき}になぜ{重|おも}さがあるのか、{気圧|きあつ}をどうやってはかるのか、そして{高気圧|こうきあつ}と{低気圧|ていきあつ}が{天気|てんき}にどう{影響|えいきょう}するのかを{学|まな}びます。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
@@ -159,11 +159,36 @@
    }
   ],
   "factSources": [
-   "Normalt lufttryck vid havsytan är 1013,25 hPa; lufttrycket halveras ungefär vid 5,5 km höjd (SMHI Kunskapsbanken, ”Lufttryck”; NOAA National Weather Service, ”Air pressure”).",
-   "Luft vid havsytan väger cirka 1,2 kg per kubikmeter, och luftpelaren över en kvadratmeter väger cirka 10 ton (101 325 N/m² ÷ 9,81 m/s² ≈ 10 300 kg) (Britannica, ”atmospheric pressure”).",
-   "Evangelista Torricelli konstruerade 1643 den första kvicksilverbarometern; kvicksilverpelaren står cirka 760 mm (76 cm) hög vid normalt lufttryck, med ett vakuum ovanför (Britannica, ”Evangelista Torricelli”, ”barometer”).",
-   "Högtryck är förknippade med sjunkande luft och oftast uppehållsväder, lågtryck med stigande luft, moln och nederbörd; isobarer förbinder platser med samma lufttryck (SMHI Kunskapsbanken, ”Högtryck och lågtryck”).",
-   "Kvicksilvertermometrar är förbjudna att sälja i Sverige sedan 1990-talet (Kemikalieinspektionen, ”Kvicksilver”)."
+   {
+    "text": "Normalt lufttryck vid havsytan är 1013,25 hPa. På ungefär 5,5 km höjd är lufttrycket hälften så högt.",
+    "source": "SMHI Kunskapsbanken, ”Lufttryck”; NOAA National Weather Service, ”Air Pressure”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Luftpelaren över en kvadratmeter väger omkring 10 ton (101 325 N/m² ÷ 9,81 m/s² ≈ 10 300 kg).",
+    "source": "Encyclopaedia Britannica, ”atmospheric pressure”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Evangelista Torricelli gjorde 1643 den första kvicksilverbarometern. Vid normalt lufttryck står kvicksilverpelaren omkring 760 mm (76 cm) hög, med ett vakuum ovanför.",
+    "source": "Encyclopaedia Britannica, ”Evangelista Torricelli”, ”barometer”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I högtryck sjunker luften och det blir oftast uppehållsväder; i lågtryck stiger luften och det bildas moln och nederbörd. Isobarer förbinder platser med samma lufttryck.",
+    "source": "SMHI Kunskapsbanken, ”Högtryck och lågtryck”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige blev det förbjudet att sälja kvicksilvertermometrar 1993, och sedan 2009 är kvicksilver i stort sett förbjudet att använda i varor.",
+    "source": "Förordning (1991:1290) om kvicksilverhaltiga produkter; Kemikalieinspektionen, ”Kvicksilver”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +199,6 @@
    "Tycker du om högtryck på vintern, när det är kallt och klart?",
    "Tror du att människor kan känna i kroppen när lufttrycket ändras?"
   ]
- }
+ },
+ "standard": 2
 }

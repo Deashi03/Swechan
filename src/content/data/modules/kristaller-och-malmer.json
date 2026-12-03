@@ -1,11 +1,11 @@
 {
  "id": "m.kristaller-och-malmer",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Kristaller och malmer",
  "titleJa": "{結晶|けっしょう}と{鉱石|こうせき}",
- "descriptionSv": "Kristaller och malmer: kristall, sexkantig, bergkristall, ametist, sällsynt, ädelsten, ädelmetall, pyrit, malm, järnmalm, fyndighet, magnetit, halt, utvinna, råvara och masugn.",
- "descriptionJa": "{結晶|けっしょう}と{鉱石|こうせき}：{結晶|けっしょう}、{六角形|ろっかくけい}の、{水晶|すいしょう}、アメジスト、まれな、{宝石|ほうせき}、{貴金属|ききんぞく}、{黄鉄鉱|おうてっこう}、{鉱石|こうせき}、{鉄鉱石|てっこうせき}、{鉱床|こうしょう}、{磁鉄鉱|じてっこう}、{含有量|がんゆうりょう}、{取|と}り{出|だ}す、{原料|げんりょう}、{溶鉱炉|ようこうろ}。",
+ "descriptionSv": "Lär dig hur kristaller växer, vad som skiljer ädelstenar från vanlig malm och varför järnmalmen från Kiruna är viktig för Sverige.",
+ "descriptionJa": "{結晶|けっしょう}がどのように{育|そだ}つか、{宝石|ほうせき}とふつうの{鉱石|こうせき}の{違|ちが}い、キルナの{鉄鉱石|てっこうせき}がスウェーデンにとってなぜ{大切|たいせつ}かを{学|まな}びます。",
  "categoryId": "R05-A01-T02",
  "tags": [
   "natur",
@@ -91,7 +91,7 @@
    "– Kristaller växer långsamt, ofta i sprickor i berget där det finns varmt vatten, fortsätter Sara. Ametist är också en sorts kvarts, men den är lila. Ädelstenar är sällsynta och vackra kristaller, som man slipar så att de glittrar.",
    "Elin tar fram en gul och blank sten med små fyrkantiga kristaller. – Är det guld? frågar hon. – Nej, det är pyrit, svarar Sara och skrattar. Den lurar många. Men i Sverige finns det malm av många slag, och i vissa malmer finns det ädelmetaller som guld och silver.",
    "Sara arbetar i Kiruna. Där finns en av världens största fyndigheter av järnmalm. Malmen består mest av magnetit, och halten järn är hög, ofta över sextio procent. Sverige utvinner mer järnmalm än något annat land i EU.",
-   "– Malmen är en viktig råvara, säger Sara. Förr smälte man den i en masugn, nära gruvan. I dag gör man små kulor av malmen och skickar dem med tåg till hamnarna i Narvik och Luleå. Sedan åker de med båt ut i världen."
+   "– Malmen är en viktig råvara, säger Sara. I många gamla gruvor smälte man förr malmen i en masugn nära gruvan. Malmen från Kiruna gör man i stället till små kulor, som man skickar med tåg till hamnarna i Narvik och Luleå. Sedan åker de med båt ut i världen."
   ],
   "questions": [
    {
@@ -152,18 +152,37 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "I dag smälter man malmen i en masugn i Kiruna.",
+    "statementSv": "Malmen från Kiruna smälts i en masugn vid gruvan.",
     "correct": false,
-    "explanationSv": "Förr smälte man den i en masugn … I dag gör man små kulor av malmen …",
-    "explanationJa": "{今|いま}は{小|ちい}さな{球|たま}にして、{列車|れっしゃ}で{港|みなと}へ{送|おく}ります。"
+    "explanationSv": "Malmen från Kiruna gör man i stället till små kulor, som man skickar med tåg till hamnarna i Narvik och Luleå.",
+    "explanationJa": "キルナの{鉱石|こうせき}は{小|ちい}さな{球|たま}にして、{列車|れっしゃ}で{港|みなと}へ{送|おく}ります。"
    }
   ],
   "factSources": [
-   "Bergkristall är klar kvarts med sexkantiga kristaller; ametist är lila kvarts (färgad av järn); pyrit (svavelkis) bildar ofta kubiska kristaller (allmän mineralogi, Nationalencyklopedin).",
-   "Kiirunavaara i Kiruna är en av världens största järnmalmsfyndigheter; malmen är till största delen magnetit med en järnhalt på ungefär 60–68 procent (LKAB, SGU).",
-   "Sverige står för den största delen (omkring 80–90 procent) av järnmalmsbrytningen i EU (SGU, Bergverksstatistik).",
-   "Järnmalmen förädlas till pellets och fraktas med Malmbanan till hamnarna i Narvik och Luleå.",
-   "Elin och moster Sara är påhittade personer."
+   {
+    "text": "Bergkristall är klar kvarts med sexkantiga kristaller; ametist är lila kvarts; pyrit (svavelkis) bildar ofta kubiska kristaller.",
+    "source": "Nationalencyklopedin, ”bergkristall”, ”ametist”, ”svavelkis”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kiirunavaara i Kiruna är en av världens största järnmalmsfyndigheter; malmen är till största delen magnetit, med en järnhalt på ungefär 60–68 procent.",
+    "source": "LKAB; SGU",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sverige står för den största delen, omkring 80–90 procent, av järnmalmsbrytningen i EU.",
+    "source": "SGU, Bergverksstatistik",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Förr smältes malmen ofta i masugnar nära gruvorna, till exempel i Bergslagen. Järnmalmen från Kiruna förädlas till pellets och fraktas med Malmbanan till hamnarna i Narvik och Luleå.",
+    "source": "Nationalencyklopedin, ”masugn”; LKAB",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +193,6 @@
    "Vad tror du att järnet från Kiruna blir till?",
    "Vilka råvaror är viktiga i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.vindens-uppkomst",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Vindens uppkomst",
  "titleJa": "{風|かぜ}が{吹|ふ}くしくみ",
- "descriptionSv": "Vindens uppkomst: tryckskillnad, luftström, strömma, jämna ut, kust, sjöbris, landbris, monsun, ekvator, halvklot, passadvind, rotation, corioliseffekt, virvel och cirkulera.",
- "descriptionJa": "{風|かぜ}が{吹|ふ}くしくみ：{気圧差|きあつさ}、{気流|きりゅう}、{流|なが}れる、{均|なら}す、{海岸|かいがん}、{海風|うみかぜ}、{陸風|りくかぜ}、モンスーン、{赤道|せきどう}、{半球|はんきゅう}、{貿易風|ぼうえきふう}、{自転|じてん}、コリオリの{力|ちから}、{渦|うず}、{循環|じゅんかん}する。",
+ "descriptionSv": "Lär dig varför det blåser: hur skillnader i lufttryck uppstår, hur sjöbris och passadvindar fungerar och varför jordens rotation får vinden att böja av.",
+ "descriptionJa": "なぜ{風|かぜ}が{吹|ふ}くのか、つまり{気圧|きあつ}の{差|さ}がどうして{生|う}まれるのか、{海風|うみかぜ}や{貿易風|ぼうえきふう}のしくみ、そして{地球|ちきゅう}の{自転|じてん}がなぜ{風|かぜ}の{向|む}きを{曲|ま}げるのかを{学|まな}びます。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
@@ -155,11 +155,36 @@
    }
   ],
   "factSources": [
-   "Vind uppstår genom tryckskillnader som beror på ojämn uppvärmning; luften strömmar från högt mot lågt tryck, och ju tätare isobarerna ligger desto starkare vind (SMHI Kunskapsbanken, ”Vind”; NOAA National Weather Service JetStream, ”Wind”).",
-   "Sjöbris uppstår soliga dagar då land värms snabbare än vatten; på natten kan landbris blåsa ut mot havet (SMHI Kunskapsbanken, ”Sjöbris”).",
-   "Passadvindarna blåser mot ekvatorn, från nordost på norra halvklotet och från sydost på södra (Britannica, ”trade wind”).",
-   "Corioliseffekten, uppkallad efter fransmannen Gaspard-Gustave de Coriolis, böjer av rörelser åt höger på norra och åt vänster på södra halvklotet; därför blåser vinden moturs runt lågtryck på norra halvklotet (Britannica, ”Coriolis force”; NOAA, ”Coriolis effect”).",
-   "Den sydasiatiska monsunen ger sommarvindar från havet med kraftigt regn (Britannica, ”monsoon”)."
+   {
+    "text": "Vind uppstår genom tryckskillnader som beror på att solen värmer jorden ojämnt. Luften strömmar från högt mot lågt tryck, och ju större skillnaden är, desto hårdare blåser det.",
+    "source": "SMHI Kunskapsbanken, ”Vind”; NOAA National Weather Service, ”JetStream: Wind”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sjöbris uppstår soliga dagar när land värms snabbare än vatten; på natten kan det blåsa landbris ut mot havet.",
+    "source": "SMHI Kunskapsbanken, ”Sjöbris”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Passadvindarna blåser mot ekvatorn, från nordost på norra halvklotet och från sydost på södra.",
+    "source": "Encyclopaedia Britannica, ”trade wind”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Corioliseffekten har fått sitt namn efter fransmannen Gaspard-Gustave de Coriolis. Den böjer av rörelser åt höger på norra och åt vänster på södra halvklotet, och därför blåser vinden moturs runt ett lågtryck på norra halvklotet.",
+    "source": "Encyclopaedia Britannica, ”Coriolis force”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den sydasiatiska monsunen ger på sommaren vindar från havet och kraftigt regn.",
+    "source": "Encyclopaedia Britannica, ”monsoon”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +195,6 @@
    "Tycker du om när det blåser, eller föredrar du stilla väder?",
    "Varför tror du att det ofta blåser mer vid havet än inne i landet?"
   ]
- }
+ },
+ "standard": 2
 }

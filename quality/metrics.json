@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 1636,
-  "B2+ med ett exempel": 6215,
-  "B2+ utan användningsuppgift": 5862,
-  "abstrakt B1 utan förklaring": 1016,
+  "B2+ förväxlingsord som inte nämns": 1624,
+  "B2+ med ett exempel": 5759,
+  "B2+ utan användningsuppgift": 5413,
+  "abstrakt B1 utan förklaring": 968,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 967,
+  "beskrivning som bara räknar upp orden": 883,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 118,
+  "ord med animation": 107,
   "ord utan bild": 0,
-  "planerad animation saknas": 59,
-  "poster med flera betydelser": 692,
+  "planerad animation saknas": 50,
+  "poster med flera betydelser": 652,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2493
+  "verb och processord utan animation": 2350
  },
  "exceptions": [
   {
@@ -278,6 +278,20 @@
    "reason": "B6 R06-A05 Biologi lämnar äldre-omfånget",
    "from": 702,
    "to": 692
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "from": 118,
+   "to": 107
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "from": 692,
+   "to": 652
   }
  ]
 }

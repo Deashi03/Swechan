@@ -1,11 +1,11 @@
 {
  "id": "m.frost-och-rimfrost",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Frost och rimfrost",
  "titleJa": "{霜|しも}と{霧氷|むひょう}",
- "descriptionSv": "Frost och rimfrost: frost, fryspunkt, nattfrost, frostvarning, frostkänslig, markfrost, dagg, rimfrost, glittra, frostig, isskrapa, skrapa, isblomma, underkyld och frysa till.",
- "descriptionJa": "{霜|しも}と{霧氷|むひょう}：{冷|ひ}え{込|こ}み、{氷点|ひょうてん}、{夜|よる}の{霜|しも}、{霜注意報|しもちゅういほう}、{霜|しも}に{弱|よわ}い、{地面|じめん}の{霜|しも}、{露|つゆ}、{霜|しも}・{霧氷|むひょう}、きらきら{光|ひか}る、{霜|しも}の{降|お}りた、{氷|こおり}かき、こすり{取|と}る、{窓|まど}の{氷|こおり}の{花|はな}、{過冷却|かれいきゃく}の、{凍|こお}りつく。",
+ "descriptionSv": "Lär dig tala om de första kalla nätterna på hösten: när och varför det blir frost, hur rimfrost bildas och hur man skyddar växter och bilen.",
+ "descriptionJa": "{秋|あき}の{最初|さいしょ}の{寒|さむ}い{夜|よる}について{話|はな}せるようになります。いつ、なぜ{霜|しも}が{降|お}りるのか、{霜|しも}がどうやってできるのか、{植物|しょくぶつ}や{車|くるま}をどう{守|まも}るのかを{学|まな}びます。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -83,7 +83,7 @@
  "reading": {
   "titleSv": "Den första frosten",
   "paragraphs": [
-   "I slutet av september är Yuki hos Eriks föräldrar i Uppsala. På kvällen kommer det en frostvarning från SMHI. – I natt kan det bli frost, och temperaturen kan sjunka under fryspunkten, säger Eriks mamma Karin. Hon går ut i trädgården och lägger en tunn duk över de frostkänsliga blommorna.",
+   "I slutet av september är Yuki hos Eriks föräldrar i Uppsala. På kvällen kommer det en frostvarning på radion. – I natt kan det bli frost, och temperaturen kan sjunka under fryspunkten, säger Eriks mamma Karin. Hon går ut i trädgården och lägger en tunn duk över de frostkänsliga blommorna.",
    "– Nattfrost kommer oftast när natten är klar och det inte blåser, förklarar Karin. Då försvinner värmen från marken upp mot himlen. Ibland blir det markfrost, fast termometern på väggen visar några grader över noll. Luften närmast marken är nämligen kallare än luften högre upp.",
    "Nästa morgon är hela gräsmattan vit. – Daggen har frusit! säger Yuki. – Inte riktigt, säger Erik. Det är rimfrost. Rimfrost bildas när vattenånga i luften blir till is direkt, utan att först bli vatten. Små iskristaller växer ut som vita nålar på gräs, blad och spindelnät. När solen kommer upp glittrar hela trädgården.",
    "Bilen är också frostig. Erik tar fram en isskrapa och skrapar rutorna. – När jag var liten fick vi isblommor på insidan av fönstren, berättar Karin. Nu har husen bättre fönster, så det ser man nästan aldrig längre. Om några veckor kommer sjön bakom huset att frysa till.",
@@ -155,9 +155,24 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Frost och markfrost: frost när temperaturen går under 0 °C; markfrost när det är minusgrader vid marken men plusgrader på 2 meters höjd, vanligast klara och vindstilla nätter.",
-   "SMHI Kunskapsbanken, Rimfrost: iskristaller som bildas när vattenånga övergår direkt till is (deposition) på ytor kallare än 0 °C.",
-   "SMHI Kunskapsbanken, Underkylt regn: droppar under 0 °C som fortfarande är flytande och fryser vid kontakt med marken (isbark, halka)."
+   {
+    "text": "Markfrost betyder minusgrader vid marken fast det är plusgrader på två meters höjd, där temperaturen vanligen mäts. Det är vanligast under klara och vindstilla nätter, när marken strålar ut värme.",
+    "source": "SMHI Kunskapsbanken, ”Frost”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rimfrost bildas när vattenånga övergår direkt till is (utan att först bli vatten) på ytor som är kallare än 0 °C.",
+    "source": "SMHI Kunskapsbanken, ”Rimfrost”; Nationalencyklopedin, ”rimfrost”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Underkylt regn består av droppar som är kallare än 0 °C men fortfarande flytande; de fryser till is när de träffar marken och kan ge svår halka.",
+    "source": "SMHI Kunskapsbanken, ”Underkylt regn”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -168,5 +183,6 @@
    "Har du sett rimfrost eller isblommor? Hur såg det ut?",
    "Hur skyddar man växter mot nattfrost?"
   ]
- }
+ },
+ "standard": 2
 }
