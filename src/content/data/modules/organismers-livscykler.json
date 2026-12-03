@@ -1,11 +1,11 @@
 {
  "id": "m.organismers-livscykler",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-03",
  "titleSv": "Organismers livscykler",
  "titleJa": "{生物|せいぶつ}の{生活環|せいかつかん}",
- "descriptionSv": "Organismers livscykler: livscykel, stadium, grodrom, grodyngel, metamorfos, könsmogen, äggläggning, larv, ömsa, puppa, kläcka, ettårig, flerårig, ormbunke, spor, livslängd och lekvandring.",
- "descriptionJa": "{生物|せいぶつ}の{生活環|せいかつかん}：{生活環|せいかつかん}、{段階|だんかい}、カエルの{卵|たまご}、オタマジャクシ、{変態|へんたい}、{性成熟|せいせいじゅく}した、{産卵|さんらん}、{幼虫|ようちゅう}、{脱皮|だっぴ}する、さなぎ、ふ{化|か}させる、{一年生|いちねんせい}の、{多年生|たねんせい}の、シダ、{胞子|ほうし}、（{生物|せいぶつ}の）{寿命|じゅみょう}、{産卵回遊|さんらんかいゆう}。",
+ "descriptionSv": "Lär dig hur djur och växter föds, växer, förökar sig och dör. Du får följa grodor, fjärilar och laxar genom deras liv och se skillnaden mellan ettåriga och fleråriga växter.",
+ "descriptionJa": "{動物|どうぶつ}や{植物|しょくぶつ}がどのように{生|う}まれ、{育|そだ}ち、{増|ふ}え、{死|し}んでいくかを{学|まな}びます。カエル、チョウ、サケの{一生|いっしょう}をたどり、{一年生|いちねんせい}と{多年生|たねんせい}の{植物|しょくぶつ}のちがいがわかるようになります。",
  "categoryId": "R06-A05-T06",
  "tags": [
   "biologi",
@@ -90,18 +90,18 @@
  "reading": {
   "titleSv": "Från ägg till vuxen",
   "paragraphs": [
-   "Leo och hans morfar Nils har en liten damm i trädgården. På våren ser de grodrom i vattnet. Efter några veckor simmar små grodyngel omkring. – Allt levande har en livscykel, säger morfar.",
+   "Leo och hans farfar Nils har en liten damm i trädgården. På våren ser de grodrom i vattnet. Efter några veckor simmar små grodyngel omkring. – Allt levande har en livscykel, säger farfar.",
    "Grodynglet går igenom flera stadier. Först har det svans och lever bara i vattnet, sedan får det ben, och till sist blir det en liten groda. En sådan förvandling kallas metamorfos. Grodan blir könsmogen efter några år och kan då själv få ungar.",
    "På kålplantorna hittar Leo gröna larver. Fjärilarnas äggläggning skedde i juni. Larverna äter, växer och ömsar skinn flera gånger. Sedan blir de puppor, och ur pupporna kommer nya fjärilar. I fågelholken har blåmesen redan kläckt sina ägg.",
-   "Morfar visar sina växter. Solrosorna är ettåriga: de gror, blommar och dör samma år. Rabarbern är flerårig och kommer tillbaka varje vår. Under granarna växer ormbunkar. De har inga blommor och inga frön, utan sprider sig med sporer.",
-   "– Vilken livslängd har en lax? frågar Leo. – Oftast bara några år, svarar morfar. Laxen föds i en älv och simmar sedan ut i havet. När den är vuxen gör den en lekvandring tillbaka till samma älv för att lägga ägg."
+   "Farfar visar sina växter. Solrosorna är ettåriga: de gror, blommar och dör samma år. Rabarbern är flerårig och kommer tillbaka varje vår. Under granarna växer ormbunkar. De har inga blommor och inga frön, utan sprider sig med sporer.",
+   "– Vilken livslängd har en lax? frågar Leo. – Oftast bara några år, svarar farfar. Laxen föds i en älv och simmar sedan ut i havet. När den är vuxen gör den en lekvandring tillbaka till samma älv för att lägga ägg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad såg Leo och morfar i dammen på våren?",
+    "promptSv": "Vad såg Leo och farfar i dammen på våren?",
     "options": [
      "Grodrom",
      "Larver",
@@ -162,10 +162,24 @@
    }
   ],
   "factSources": [
-   "Grodor genomgår metamorfos från grodyngel till vuxen groda, och fjärilar har fullständig förvandling med ägg, larv, puppa och fullbildad insekt (Nationalencyklopedin, ”metamorfos”).",
-   "Ormbunkar saknar blommor och frön och sprider sig med sporer (Nationalencyklopedin, ”ormbunkar”).",
-   "Laxen föds i rinnande vatten, växer upp i havet och vandrar oftast tillbaka till sin hemälv för att leka; de flesta laxar lever några få år (SLU Aqua; Havs- och vattenmyndigheten, ”Lax”).",
-   "Leo och morfar Nils är påhittade."
+   {
+    "text": "Grodor genomgår metamorfos från grodyngel till vuxen groda. Fjärilar har fullständig förvandling med ägg, larv, puppa och vuxen insekt.",
+    "source": "Nationalencyklopedin, uppslaget ”metamorfos”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ormbunkar saknar blommor och frön och sprider sig med sporer.",
+    "source": "Nationalencyklopedin, uppslaget ”ormbunkar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Laxen föds i rinnande vatten, växer upp i havet och vandrar oftast tillbaka till sin hemälv för att leka. De flesta laxar lever bara några få år.",
+    "source": "SLU Aqua; Havs- och vattenmyndigheten, ”Lax”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +190,6 @@
    "Vilket djur har en livscykel som du tycker är speciell?",
    "Vad vet du om laxens eller ålens livscykel?"
   ]
- }
+ },
+ "standard": 2
 }

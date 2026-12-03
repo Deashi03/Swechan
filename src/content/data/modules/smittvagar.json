@@ -1,11 +1,11 @@
 {
  "id": "m.smittvagar",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Smittvägar",
  "titleJa": "{感染経路|かんせんけいろ}",
- "descriptionSv": "Smittvägar: smittväg, smitta, smittsam, droppsmitta, nysa, armveck, munskydd, kontaktsmitta, dörrhandtag, tvätta händerna, handsprit, salmonella, matförgiftning, mygga, fästing, blodsmitta och smittbärare.",
- "descriptionJa": "{感染経路|かんせんけいろ}：{感染経路|かんせんけいろ}、うつす、うつる、{飛沫感染|ひまつかんせん}、くしゃみをする、{肘|ひじ}の{内側|うちがわ}、マスク、{接触感染|せっしょくかんせん}、ドアの{取|と}っ{手|て}、{手|て}を{洗|あら}う、{手指消毒液|しゅししょうどくえき}、サルモネラ{菌|きん}、{食中毒|しょくちゅうどく}、{蚊|か}、マダニ、{血液感染|けつえきかんせん}、{保菌者|ほきんしゃ}。",
+ "descriptionSv": "Lär dig hur sjukdomar sprids genom droppar, kontakt, mat, blod och insekter, och vad du själv kan göra för att skydda dig och andra mot smitta.",
+ "descriptionJa": "{病気|びょうき}が{飛沫|ひまつ}、{接触|せっしょく}、{食|た}べ{物|もの}、{血液|けつえき}、{虫|むし}を{通|とお}してどう{広|ひろ}がるか、そして{自分|じぶん}と{周|まわ}りの{人|ひと}を{感染|かんせん}から{守|まも}るために{何|なに}ができるかを{学|まな}びます。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
@@ -162,10 +162,30 @@
    }
   ],
   "factSources": [
-   "Vanliga smittvägar är droppsmitta, kontaktsmitta, smitta via livsmedel och vatten, blodsmitta och smitta via insekter och fästingar (Folkhälsomyndigheten; 1177 Vårdguiden).",
-   "Folkhälsomyndigheten och 1177 råder att hosta och nysa i armvecket och att tvätta händerna med tvål och vatten; handsprit kan användas när tvål och vatten saknas.",
-   "Salmonella kan finnas i rå kyckling och ägg och ger matförgiftning (Livsmedelsverket).",
-   "Många infektioner smittar redan innan symtomen börjar, och vissa personer är smittbärare utan symtom."
+   {
+    "text": "Vanliga smittvägar är droppsmitta, kontaktsmitta, smitta via livsmedel och vatten, blodsmitta och smitta via insekter och fästingar.",
+    "source": "Folkhälsomyndigheten; 1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Man bör hosta och nysa i armvecket och tvätta händerna med tvål och vatten; handsprit kan användas när tvål och vatten saknas.",
+    "source": "Folkhälsomyndigheten; 1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Salmonella kan finnas i rå kyckling och ägg och ger matförgiftning.",
+    "source": "Livsmedelsverket",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Många infektioner smittar redan innan symtomen börjar, och vissa personer är smittbärare utan att ha symtom.",
+    "source": "1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +196,6 @@
    "Har du haft munskydd? När?",
    "Stannar du hemma från jobbet eller skolan när du är förkyld?"
   ]
- }
+ },
+ "standard": 2
 }

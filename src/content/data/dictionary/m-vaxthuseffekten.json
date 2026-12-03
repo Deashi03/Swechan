@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.solstrålning",
@@ -61,7 +65,16 @@
       {
        "sv": "Solstrålningen är starkast mitt på dagen.",
        "ja": "{日射|にっしゃ}は{昼|ひる}ごろにいちばん{強|つよ}くなります。"
+      },
+      {
+       "sv": "En del av solstrålningen reflekteras av moln och snö.",
+       "ja": "{日射|にっしゃ}の{一部|いちぶ}は、{雲|くも}や{雪|ゆき}に{反射|はんしゃ}されます。"
       }
+     ],
+     "collocations": [
+      "stark solstrålning",
+      "solstrålningen når jorden",
+      "skydda sig mot solstrålning"
      ],
      "explanation": {
       "sv": "Solstrålning är den energi som kommer från solen till jorden, mest som ljus. När solstrålningen når marken blir den till värme. På sommaren i Sverige är solstrålningen starkare, eftersom solen står högre på himlen.",
@@ -76,7 +89,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värmestrålning",
@@ -102,7 +119,16 @@
       {
        "sv": "På kvällen känner man värmestrålningen från en varm sten.",
        "ja": "{夕方|ゆうがた}、{温|あたた}まった{石|いし}から{熱放射|ねつほうしゃ}を{感|かん}じます。"
+      },
+      {
+       "sv": "Jordytan skickar ut värmestrålning mot rymden.",
+       "ja": "{地表|ちひょう}は{宇宙|うちゅう}に{向|む}かって{熱|ねつ}を{放射|ほうしゃ}しています。"
       }
+     ],
+     "collocations": [
+      "skicka ut värmestrålning",
+      "värmestrålning från jordytan",
+      "känna värmestrålningen"
      ],
      "explanation": {
       "sv": "Värmestrålning är strålning som vi inte kan se men som vi kan känna som värme, till exempel från en eld eller ett element. Alla saker som är varma skickar ut värmestrålning. Jordytan skickar ut värmestrålning mot rymden, särskilt på natten.",
@@ -117,7 +143,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.infraröd",
@@ -142,7 +172,16 @@
       {
        "sv": "Med en infraröd kamera kan man se var ett hus läcker värme.",
        "ja": "{赤外線|せきがいせん}カメラを{使|つか}うと、{家|いえ}のどこから{熱|ねつ}が{逃|に}げているかがわかります。"
+      },
+      {
+       "sv": "Människans ögon kan inte se infrarött ljus.",
+       "ja": "{人間|にんげん}の{目|め}には{赤外線|せきがいせん}は{見|み}えません。"
       }
+     ],
+     "collocations": [
+      "infraröd strålning",
+      "infrarött ljus",
+      "en infraröd kamera"
      ],
      "explanation": {
       "sv": "Infraröd strålning är en sorts ljus som våra ögon inte kan se. Värmestrålning från jordytan är infraröd. Med en infraröd kamera ser varma saker ljusa ut och kalla saker mörka ut.",
@@ -157,7 +196,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.släppa-igenom",
@@ -187,6 +230,12 @@
        "ja": "ガラスは{日光|にっこう}を{通|とお}します。"
       }
      ],
+     "labelSv": "om ljus och vatten",
+     "order": 1,
+     "explanation": {
+      "sv": "Släppa igenom betyder att något låter ljus, vatten eller luft gå rakt genom sig. Glas släpper igenom ljus, men en vägg gör det inte.",
+      "ja": "「släppa igenom」は、{光|ひかり}や{水|みず}、{空気|くうき}などをそのまま{通|とお}すことです。ガラスは{光|ひかり}を{通|とお}しますが、{壁|かべ}は{通|とお}しません。"
+     },
      "frame": {
       "subject": "Glaset",
       "complement": "ljus"
@@ -199,8 +248,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.släppa-igenom.2",
+     "ja": "（{人|ひと}を）{通|とお}す",
+     "defSv": "Låta någon gå förbi en kontroll.",
+     "defJa": "{人|ひと}が{検査|けんさ}や{入口|いりぐち}を{通|とお}ることを{許|ゆる}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vakten släppte igenom oss utan att titta på biljetterna.",
+       "ja": "{警備員|けいびいん}はチケットを{見|み}ずに{私|わたし}たちを{通|とお}してくれました。"
+      }
+     ],
+     "labelSv": "om personer",
+     "level": "B1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "klimat",
+      "växthuseffekten"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jordyta",
@@ -226,7 +303,16 @@
       {
        "sv": "Ungefär sju tiondelar av jordytan är täckt av hav.",
        "ja": "{地表|ちひょう}のおよそ10{分|ぶん}の7は{海|うみ}に{覆|おお}われています。"
+      },
+      {
+       "sv": "Satelliter mäter temperaturen på jordytan.",
+       "ja": "{人工衛星|じんこうえいせい}が{地表|ちひょう}の{温度|おんど}を{測|はか}っています。"
       }
+     ],
+     "collocations": [
+      "på jordytan",
+      "nära jordytan",
+      "jordytans temperatur"
      ],
      "explanation": {
       "sv": "Jordytan är ytan på hela jorden, både mark och hav. När man talar om klimat menar man ofta temperaturen nära jordytan, alltså där vi bor. Ordet används mest i vetenskapliga texter.",
@@ -241,7 +327,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.växthuseffekt",
@@ -267,7 +357,16 @@
       {
        "sv": "Utan växthuseffekten skulle det vara mycket kallt på jorden.",
        "ja": "{温室効果|おんしつこうか}がなければ、{地球|ちきゅう}はとても{寒|さむ}くなるでしょう。"
+      },
+      {
+       "sv": "Människans utsläpp har förstärkt växthuseffekten.",
+       "ja": "{人間|にんげん}の{排出|はいしゅつ}が{温室効果|おんしつこうか}を{強|つよ}めてきました。"
       }
+     ],
+     "collocations": [
+      "den naturliga växthuseffekten",
+      "förstärka växthuseffekten",
+      "en starkare växthuseffekt"
      ],
      "explanation": {
       "sv": "Växthuseffekten är naturlig och gör att det kan finnas liv på jorden. Gaser i atmosfären fungerar ungefär som glaset i ett växthus och håller kvar värme. När människor släpper ut mer av gaserna blir växthuseffekten starkare och jorden blir varmare.",
@@ -282,7 +381,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förstärka",
@@ -310,7 +413,18 @@
       {
        "sv": "Mer koldioxid i luften förstärker växthuseffekten.",
        "ja": "{空気中|くうきちゅう}の{二酸化炭素|にさんかたんそ}が{増|ふ}えると、{温室効果|おんしつこうか}が{強|つよ}まります。"
+      },
+      {
+       "sv": "Vi måste förstärka taket före vintern.",
+       "ja": "{冬|ふゆ}の{前|まえ}に{屋根|やね}を{補強|ほきょう}しなければなりません。"
       }
+     ],
+     "labelSv": "göra starkare",
+     "order": 1,
+     "collocations": [
+      "förstärka en effekt",
+      "förstärka en vägg",
+      "förstärka ljudet"
      ],
      "explanation": {
       "sv": "Att förstärka betyder att göra något starkare. Man kan förstärka en vägg, en känsla eller en effekt. Om klimatet säger man att utsläppen förstärker växthuseffekten. Substantivet är förstärkning.",
@@ -328,8 +442,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.förstärka.2",
+     "ja": "（{人|ひと}を{加|くわ}えて）{強化|きょうか}する、{増強|ぞうきょう}する",
+     "defSv": "Göra en grupp större och starkare med fler personer.",
+     "defJa": "{人|ひと}を{加|くわ}えて、グループを{大|おお}きく{強|つよ}くする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget förstärktes med två nya spelare.",
+       "ja": "チームに{新|あたら}しい{選手|せんしゅ}が2{人|ふたり}{加|くわ}わり、{強化|きょうか}されました。"
+      }
+     ],
+     "labelSv": "med fler personer",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "klimat",
+      "växthuseffekten"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

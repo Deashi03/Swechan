@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landtunga",
@@ -61,6 +65,10 @@
       {
        "sv": "Staden ligger på en landtunga mellan två sjöar.",
        "ja": "その{町|まち}は{二|ふた}つの{湖|みずうみ}の{間|あいだ}の{細長|ほそなが}い{陸地|りくち}にあります。"
+      },
+      {
+       "sv": "En lång landtunga av sand sticker ut i havet.",
+       "ja": "{砂|すな}でできた{長|なが}い{陸地|りくち}が{海|うみ}に{突|つ}き{出|で}ています。"
       }
      ],
      "explanation": {
@@ -74,9 +82,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en smal landtunga",
+      "ut på landtungan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.näs",
@@ -102,6 +118,10 @@
       {
        "sv": "Panamanäset förbinder Nordamerika och Sydamerika.",
        "ja": "パナマ{地峡|ちきょう}は{北|きた}アメリカと{南|みなみ}アメリカをつないでいます。"
+      },
+      {
+       "sv": "Man grävde en kanal genom näset.",
+       "ja": "{地峡|ちきょう}を{横切|よこぎ}って{運河|うんが}が{掘|ほ}られました。"
       }
      ],
      "explanation": {
@@ -115,9 +135,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett smalt näs",
+      "över näset",
+      "genom näset"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skjuta-ut",
@@ -145,6 +174,10 @@
       {
        "sv": "Udden skjuter ut i havet.",
        "ja": "{岬|みさき}が{海|うみ}に{突|つ}き{出|で}ています。"
+      },
+      {
+       "sv": "Taket sköt ut en bit över trappan.",
+       "ja": "{屋根|やね}が{階段|かいだん}の{上|うえ}に{少|すこ}し{張|は}り{出|だ}していました。"
       }
      ],
      "explanation": {
@@ -162,9 +195,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "gå ut längre",
+     "collocations": [
+      "skjuta ut i havet",
+      "skjuta ut över vattnet"
+     ]
+    },
+    {
+     "id": "s.skjuta-ut.2",
+     "ja": "{押|お}し{出|だ}す",
+     "defSv": "Trycka något framför sig så att det kommer ut, till exempel en båt i vattnet.",
+     "defJa": "ボートを{水|みず}に{出|だ}すときのように、{何|なに}かを{前|まえ}へ{押|お}して{外|そと}に{出|だ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "De sköt ut båten från stranden.",
+       "ja": "{彼|かれ}らは{浜|はま}からボートを{押|お}し{出|だ}しました。"
+      }
+     ],
+     "labelSv": "knuffa ut",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smalna-av",
@@ -192,6 +252,10 @@
       {
        "sv": "Halvön smalnar av mot söder.",
        "ja": "{半島|はんとう}は{南|みなみ}に{向|む}かって{細|ほそ}くなっています。"
+      },
+      {
+       "sv": "Vägen smalnade av efter bron och blev en liten stig.",
+       "ja": "{道|みち}は{橋|はし}を{過|す}ぎると{細|ほそ}くなり、{小道|こみち}になりました。"
       }
      ],
      "explanation": {
@@ -208,9 +272,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "smalna av mot toppen",
+      "vägen smalnar av"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.remsa",
@@ -245,9 +317,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "smal bit"
+    },
+    {
+     "id": "s.remsa.2",
+     "ja": "（{新聞|しんぶん}の）コマ{漫画|まんが}",
+     "defSv": "En kort serie med några små bilder i en rad, till exempel i en tidning.",
+     "defJa": "{新聞|しんぶん}などにのっている、{数|すう}コマが{一列|いちれつ}に{並|なら}んだ{短|みじか}い{漫画|まんが}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Varje morgon läser han dagens remsa i tidningen.",
+       "ja": "{彼|かれ}は{毎朝|まいあさ}、{新聞|しんぶん}のその{日|ひ}の{漫画|まんが}を{読|よ}みます。"
+      }
+     ],
+     "labelSv": "serie",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avskild",
@@ -272,6 +367,10 @@
       {
        "sv": "Stugan ligger avskild längst ut på udden.",
        "ja": "その{小屋|こや}は{岬|みさき}の{先|さき}にぽつんと{離|はな}れて{建|た}っています。"
+      },
+      {
+       "sv": "Huset har ett avskilt läge i skogen.",
+       "ja": "その{家|いえ}は{森|もり}の{中|なか}の{人里離|ひとざとはな}れた{場所|ばしょ}にあります。"
       }
      ],
      "explanation": {
@@ -285,9 +384,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ligga avskilt",
+      "ett avskilt läge"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inland",
@@ -324,7 +431,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förbinda",
@@ -365,9 +476,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "koppla ihop"
+    },
+    {
+     "id": "s.förbinda.2",
+     "ja": "（{傷|きず}に）{包帯|ほうたい}をする",
+     "defSv": "Lägga ett tyg runt ett sår så att det skyddas.",
+     "defJa": "{傷|きず}に{包帯|ほうたい}を{巻|ま}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sjuksköterskan förbinder såret på hans arm.",
+       "ja": "{看護師|かんごし}が{彼|かれ}の{腕|うで}の{傷|きず}に{包帯|ほうたい}を{巻|ま}きます。"
+      }
+     ],
+     "labelSv": "sår",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

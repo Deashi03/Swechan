@@ -1,11 +1,11 @@
 {
  "id": "m.mineralens-egenskaper",
- "contentVersion": 6,
- "updatedAt": "2026-11-28",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-02",
  "titleSv": "Mineralens egenskaper",
  "titleJa": "{鉱物|こうぶつ}の{性質|せいしつ}",
- "descriptionSv": "Mineralens egenskaper: mineral, egenskap, sammansättning, hårdhet, hårdhetsskala, talk, repa, kalkspat, genomskinlig, glans, matt, streckfärg, magnetisk och densitet.",
- "descriptionJa": "{鉱物|こうぶつ}の{性質|せいしつ}：{鉱物|こうぶつ}、{性質|せいしつ}、{組成|そせい}、{硬度|こうど}、{硬度|こうど}の{尺度|しゃくど}、{滑石|かっせき}、ひっかく、ひっかき{傷|きず}、{方解石|ほうかいせき}、{透明|とうめい}な、{光沢|こうたく}、つや{消|け}しの、{条痕色|じょうこんしょく}、{磁性|じせい}のある、{密度|みつど}。",
+ "descriptionSv": "Lär dig hur man undersöker ett mineral med enkla tester och hur testerna kan visa att en gul och blank sten inte är guld.",
+ "descriptionJa": "{簡単|かんたん}なテストで{鉱物|こうぶつ}を{調|しら}べる{方法|ほうほう}と、そのテストで{黄色|きいろ}く{光|ひか}る{石|いし}が{金|きん}ではないとわかるしくみを{学|まな}びます。",
  "categoryId": "R05-A01-T02",
  "tags": [
   "natur",
@@ -155,11 +155,30 @@
    }
   ],
   "factSources": [
-   "Mohs hårdhetsskala (Friedrich Mohs, 1812): 1 talk, 2 gips, 3 kalkspat, 4 flusspat, 5 apatit, 6 fältspat, 7 kvarts, 8 topas, 9 korund, 10 diamant; en nagel ≈ 2,5 (Nationalencyklopedin).",
-   "Genomskinlig kalkspat ger dubbelbrytning, så att en text syns dubbel; streckfärg testas på oglaserat porslin; svavelkis (pyrit) är gul men har svartgrön streckfärg, guld har gul (allmän mineralogi).",
-   "Guld har densiteten ca 19,3 g/cm³; magnetit är ett starkt magnetiskt järnmineral.",
-   "Grundämnena yttrium, ytterbium, terbium och erbium har fått namn efter Ytterby gruva på Resarö utanför Stockholm.",
-   "Kenji och läraren Lars är påhittade personer."
+   {
+    "text": "Mohs hårdhetsskala (1812) har tio steg: 1 talk, 2 gips, 3 kalkspat, 4 flusspat, 5 apatit, 6 fältspat, 7 kvarts, 8 topas, 9 korund, 10 diamant. En nagel har ungefär hårdheten 2,5 och en kniv ungefär 5,5.",
+    "source": "Nationalencyklopedin, ”Mohs hårdhetsskala”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Genomskinlig kalkspat ger dubbelbrytning, så att en text syns dubbel. Streckfärgen testas på oglaserat porslin; svavelkis (pyrit) är gul men har svartgrön streckfärg, guld har gul.",
+    "source": "Nationalencyklopedin, ”kalkspat”, ”streckfärg”, ”svavelkis”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Guld har densiteten ungefär 19,3 g/cm³; magnetit är ett starkt magnetiskt järnmineral.",
+    "source": "Nationalencyklopedin, ”guld”, ”magnetit”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Grundämnena yttrium, ytterbium, terbium och erbium har fått namn efter Ytterby gruva på Resarö utanför Stockholm.",
+    "source": "Nationalencyklopedin, ”Ytterby”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +189,6 @@
    "Tycker du att det är svårt att se skillnad på olika stenar?",
    "Varför tror du att guld och vissa andra mineral är så dyra?"
   ]
- }
+ },
+ "standard": 2
 }

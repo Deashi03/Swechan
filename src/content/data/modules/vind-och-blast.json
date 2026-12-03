@@ -1,11 +1,11 @@
 {
  "id": "m.vind-och-blast",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
  "titleSv": "Vind och blåst",
  "titleJa": "{風|かぜ}と{強風|きょうふう}",
- "descriptionSv": "Vind och blåst: vind, blåsa, blåst, blåsig, bris, vindby, vindstyrka, mojna, friska i, vindstilla, motvind, medvind, i lä, vindjacka, fladdra, drake och vindflöjel.",
- "descriptionJa": "{風|かぜ}と{強風|きょうふう}：{風|かぜ}、{風|かぜ}が{吹|ふ}く、{強|つよ}い{風|かぜ}、{風|かぜ}の{強|つよ}い、そよ{風|かぜ}、{突風|とっぷう}、{風速|ふうそく}、{風|かぜ}が{弱|よわ}まる、{風|かぜ}が{強|つよ}まる、{無風|むふう}の、{向|む}かい{風|かぜ}、{追|お}い{風|かぜ}、{風|かぜ}よけに、ウインドブレーカー、はためく、{凧|たこ}、{風見|かざみ}。",
+ "descriptionSv": "Lär dig att beskriva hur det blåser, från en lätt bris till hårda vindbyar, och hur vinden påverkar den som cyklar eller är ute.",
+ "descriptionJa": "そよ{風|かぜ}から{強|つよ}い{突風|とっぷう}まで、{風|かぜ}の{吹|ふ}き{方|かた}を{表|あらわ}す{言葉|ことば}と、{風|かぜ}が{自転車|じてんしゃ}に{乗|の}る{人|ひと}や{外|そと}にいる{人|ひと}にどう{影響|えいきょう}するかを{学|まな}びます。",
  "categoryId": "R05-A02-T01",
  "tags": [
   "natur",
@@ -90,7 +90,7 @@
  "reading": {
   "titleSv": "Cykla i blåsten",
   "paragraphs": [
-   "Sara cyklar till jobbet varje dag, både i sol och i regn. Men det svåraste vädret för henne är blåst. Hon bor i Malmö, och där blåser det ofta.",
+   "Sara cyklar till jobbet varje dag, både i sol och i regn. Men det svåraste vädret för henne är blåst. Hon bor i Malmö, nära havet, och där blåser det ofta.",
    "I morse var det blåsigt. Vindstyrkan var tolv meter per sekund, och Sara hade motvind hela vägen. Flaggorna vid hamnen fladdrade, och en vindby tog nästan hennes mössa. Hon kom fram trött och kall, trots vindjackan.",
    "På lunchen sa hennes kollega Jonas: – Vinden friskar i ännu mer i eftermiddag. Ta bussen hem i stället! Men Sara tittade på vindflöjeln på taket mittemot. Den visade att vinden hade vänt.",
    "Och mycket riktigt: på vägen hem hade hon medvind. Det gick fort och var nästan roligt. Vid parken flög några barn drake, och deras drakar dansade högt på himlen.",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "I Sverige anges vindstyrka i meter per sekund (SMHI). Malmö och Skånes kust har ofta blåsigt väder.",
-   "Sara och Jonas är påhittade."
+   {
+    "text": "SMHI anger vindens hastighet i meter per sekund (m/s). 8–13,8 m/s kallas frisk vind och 13,9–24,4 m/s hård vind; från 24,5 m/s är det storm.",
+    "source": "SMHI, ”Skalor för vindhastighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Skog, berg och hus bromsar vinden, så det blåser i regel mer vid kusten och till havs än i inlandet.",
+    "source": "SMHI, ”Vindhastighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Har du flugit drake någon gång?",
    "Blåser det mycket där du bor?"
   ]
- }
+ },
+ "standard": 2
 }

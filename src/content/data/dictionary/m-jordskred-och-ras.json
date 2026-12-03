@@ -24,7 +24,18 @@
       {
        "sv": "Jordskredet tog med sig flera hus.",
        "ja": "{地|じ}すべりで{何軒|なんけん}もの{家|いえ}が{押|お}し{流|なが}されました。"
+      },
+      {
+       "sv": "Efter det långa regnet kom ett jordskred i dalen.",
+       "ja": "{長雨|ながあめ}のあと、{谷|たに}で{地|じ}すべりが{起|お}こりました。"
       }
+     ],
+     "labelSv": "om mark",
+     "order": 1,
+     "collocations": [
+      "ett stort jordskred",
+      "risk för jordskred",
+      "jordskredet tog med sig"
      ],
      "explanation": {
       "sv": "Vid ett jordskred börjar ett helt stycke mark glida, ofta med hus, träd och vägar ovanpå. Jordskred händer oftast i lera och silt, särskilt när marken är blöt. Ett jordskred är inte samma sak som ett ras: vid ett ras faller sten eller jord rakt ner, men vid ett jordskred glider marken iväg som en enda stor bit.",
@@ -38,8 +49,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.jordskred.2",
+     "ja": "（{選挙|せんきょ}などでの）{地滑|じすべ}り{的|てき}な{変化|へんか}",
+     "defSv": "En mycket stor förändring, till exempel i ett val.",
+     "defJa": "{選挙|せんきょ}などで{起|お}こる、とても{大|おお}きな{変化|へんか}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Valet blev ett jordskred för det nya partiet.",
+       "ja": "その{選挙|せんきょ}は{新|あたら}しい{政党|せいとう}の{地滑|じすべ}り{的|てき}{勝利|しょうり}になりました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "level": "C1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "geologi",
+      "jordarter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ras",
@@ -65,9 +104,19 @@
       {
        "sv": "Vägen är stängd efter ett ras.",
        "ja": "{崩落|ほうらく}のため、{道路|どうろ}は{通行止|つうこうど}めになっています。"
+      },
+      {
+       "sv": "Efter raset låg stora stenar på järnvägen.",
+       "ja": "{崩落|ほうらく}のあと、{線路|せんろ}に{大|おお}きな{石|いし}が{転|ころ}がっていました。"
       }
      ],
+     "collocations": [
+      "ett ras på vägen",
+      "risk för ras",
+      "ras från berget"
+     ],
      "labelSv": "sten som faller",
+     "order": 1,
      "explanation": {
       "sv": "Ett ras är när sten, jord eller snö plötsligt faller ner från något högt, till exempel en brant bergvägg eller kanten av en grop. Ras händer ofta på våren, när isen i sprickorna smälter. Verbet är rasa. Vid ett ras faller materialet, ofta i stora och små bitar.",
       "ja": "「ras（{崩落|ほうらく}）」は、{険|けわ}しい{岩壁|がんぺき}や{穴|あな}のふちなど{高|たか}い{所|ところ}から、{石|いし}・{土|つち}・{雪|ゆき}が{突然|とつぜん}{落|お}ちてくることです。{割|わ}れ{目|め}の{氷|こおり}が{解|と}ける{春|はる}によく{起|お}こります。{動詞|どうし}は「rasa」です。{崩落|ほうらく}では、{大小|だいしょう}さまざまなかけらが{落|お}ちてきます。"
@@ -80,8 +129,68 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ras.2",
+     "ja": "{暴落|ぼうらく}、{急落|きゅうらく}",
+     "defSv": "En snabb och stor nedgång, till exempel av priser.",
+     "defJa": "{値段|ねだん}などが{急|きゅう}に{大|おお}きく{下|さ}がること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det blev ett stort ras på börsen.",
+       "ja": "{株式市場|かぶしきしじょう}で{大|おお}きな{暴落|ぼうらく}がありました。"
+      }
+     ],
+     "labelSv": "nedgång",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "geologi",
+      "jordarter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.ras.3",
+     "ja": "（{動物|どうぶつ}の）{品種|ひんしゅ}",
+     "defSv": "En grupp djur, till exempel hundar, som ser ut och är på samma sätt.",
+     "defJa": "{犬|いぬ}などの{動物|どうぶつ}で、{見|み}た{目|め}や{性質|せいしつ}が{同|おな}じグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vilken ras är din hund?",
+       "ja": "あなたの{犬|いぬ}は{何|なん}という{品種|ひんしゅ}ですか。"
+      }
+     ],
+     "inflection": {
+      "kind": "noun",
+      "gender": "en",
+      "indefSg": "ras",
+      "defSg": "rasen",
+      "indefPl": "raser",
+      "defPl": "raserna"
+     },
+     "labelSv": "djur",
+     "level": "B1",
+     "order": 3,
+     "tags": [
+      "natur",
+      "geologi",
+      "jordarter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvicklera",
@@ -107,7 +216,16 @@
       {
        "sv": "Norr om Göteborg finns det mycket kvicklera.",
        "ja": "イェーテボリの{北|きた}には、クイッククレイがたくさんあります。"
+      },
+      {
+       "sv": "Experterna har hittat kvicklera under den nya vägen.",
+       "ja": "{専門家|せんもんか}は{新|あたら}しい{道路|どうろ}の{下|した}にクイッククレイを{見|み}つけました。"
       }
+     ],
+     "collocations": [
+      "områden med kvicklera",
+      "kvickleran blev flytande",
+      "skred i kvicklera"
      ],
      "explanation": {
       "sv": "Kvicklera är lera som bildades i havet efter istiden. Då höll saltet i havsvattnet ihop kornen. När landet höjde sig, sköljde grundvatten bort saltet, och leran blev instabil. Den kan se fast ut, men om den störs kan den plötsligt bli flytande som välling. Kvicklera finns bland annat norr om Göteborg och kan orsaka stora jordskred.",
@@ -122,7 +240,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vattenmättad",
@@ -147,7 +269,16 @@
       {
        "sv": "Efter veckor av regn var marken vattenmättad.",
        "ja": "{何週間|なんしゅうかん}も{雨|あめ}が{続|つづ}き、{地面|じめん}は{水|みず}を{含|ふく}みきっていました。"
+      },
+      {
+       "sv": "Den vattenmättade leran började glida.",
+       "ja": "{水|みず}を{含|ふく}みきった{粘土|ねんど}がすべりはじめました。"
       }
+     ],
+     "collocations": [
+      "vattenmättad mark",
+      "vattenmättad lera",
+      "helt vattenmättad"
      ],
      "explanation": {
       "sv": "Vattenmättad betyder att alla små hål i jorden är fulla av vatten. Då kan marken inte ta emot mer regn, och vattnet blir stående eller rinner av på ytan. Vattenmättad lera och silt blir också svagare, och därför ökar risken för jordskred efter långa perioder med regn.",
@@ -162,7 +293,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omkomma",
@@ -189,7 +324,16 @@
       {
        "sv": "Ingen omkom i olyckan.",
        "ja": "その{事故|じこ}で{亡|な}くなった{人|ひと}はいませんでした。"
+      },
+      {
+       "sv": "Två personer omkom när huset brann.",
+       "ja": "{家|いえ}が{燃|も}えて、2{人|にん}が{亡|な}くなりました。"
       }
+     ],
+     "collocations": [
+      "omkomma i en olycka",
+      "omkomma i branden",
+      "ingen omkom"
      ],
      "explanation": {
       "sv": "Omkomma betyder att dö i en olycka, en brand eller en naturkatastrof, inte av sjukdom eller ålder. Ordet är vanligt i nyheter: tre personer omkom i branden. Det är lite mer formellt än att säga att någon dog.",
@@ -207,7 +351,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

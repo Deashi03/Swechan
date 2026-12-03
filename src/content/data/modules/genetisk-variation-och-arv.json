@@ -1,11 +1,11 @@
 {
  "id": "m.genetisk-variation-och-arv",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Genetisk variation och arv",
  "titleJa": "{遺伝的変異|いでんてきへんい}と{遺伝|いでん}",
- "descriptionSv": "Genetisk variation och arv: genetisk variation, ärftlighet, arv och miljö, enäggstvilling, tvåäggstvilling, släktdrag, brås på, unik, fingeravtryck, avel, hundras, blandras, inavel, stamtavla, valp och växtförädling.",
- "descriptionJa": "{遺伝的変異|いでんてきへんい}と{遺伝|いでん}：{遺伝的変異|いでんてきへんい}、{遺伝|いでん}、{遺伝|いでん}と{環境|かんきょう}、{一卵性双生児|いちらんせいそうせいじ}、{二卵性双生児|にらんせいそうせいじ}、{家系|かけい}の{特徴|とくちょう}、{似|に}る、{唯一|ゆいいつ}の、{指紋|しもん}、{繁殖|はんしょく}、{犬種|けんしゅ}、{雑種|ざっしゅ}、{近親交配|きんしんこうはい}、{血統書|けっとうしょ}、{子犬|こいぬ}、{品種改良|ひんしゅかいりょう}。",
+ "descriptionSv": "Lär dig varför syskon och tvillingar liknar eller skiljer sig från varandra, hur arv och miljö samverkar och hur människor har förändrat hundar och växter genom avel.",
+ "descriptionJa": "きょうだいや{双子|ふたご}がなぜ{似|に}ていたり{違|ちが}ったりするのか、{遺伝|いでん}と{環境|かんきょう}がどう{関|かか}わり{合|あ}うのか、{人間|にんげん}が{繁殖|はんしょく}や{品種改良|ひんしゅかいりょう}で{犬|いぬ}や{植物|しょくぶつ}をどう{変|か}えてきたかを{学|まな}びます。",
  "categoryId": "R06-A05-T02",
  "tags": [
   "biologi",
@@ -86,10 +86,10 @@
  "reading": {
   "titleSv": "Tvillingar, hundar och tomater",
   "paragraphs": [
-   "Lina och Lova är enäggstvillingar och fyller trettio i år. Nästan ingen kan se skillnad på dem. De har exakt samma gener, men ändå olika fingeravtryck. – Vi är lika, men varje människa är unik, säger Lova.",
+   "Lina och Lisa är enäggstvillingar och fyller trettio i år. Nästan ingen kan se skillnad på dem. De har exakt samma gener, men ändå olika fingeravtryck. – Vi är lika, men varje människa är unik, säger Lisa.",
    "Deras kusiner Oskar och Maja är tvåäggstvillingar. De är inte mer lika än andra syskon. Maja brås på sin pappa och Oskar på sin mamma. Men alla i släkten har samma lockiga hår. Det är ett släktdrag som de har fått från sin mormor.",
    "Forskare studerar ofta tvillingar för att förstå arv och miljö. Om enäggstvillingar är mer lika varandra än tvåäggstvillingar i en egenskap, betyder det att egenskapen har hög ärftlighet. Längd har till exempel hög ärftlighet, men även maten under barndomen spelar roll.",
-   "Lova har en hund som är en blandras. Lina har en hund med stamtavla. Alla hundraser kommer från vargen, men människor har styrt aveln i många hundra år. Hos vissa hundraser har man använt för få hundar i aveln. Inavel gör att den genetiska variationen blir liten, och då blir ärftliga sjukdomar vanligare. Därför vill Lina att hennes hund ska få valpar med en hund som inte är släkt med henne.",
+   "Lisa har en hund som är en blandras. Lina har en hund med stamtavla. Alla hundraser kommer från vargen, men människor har styrt aveln i många hundra år. Hos vissa hundraser har man använt för få hundar i aveln. Inavel gör att den genetiska variationen blir liten, och då blir ärftliga sjukdomar vanligare. Därför vill Lina att hennes hund ska få valpar med en hund som inte är släkt med henne.",
    "Tvillingarnas mamma odlar tomater på sin kolonilott. Hon berättar att vilda tomater bara är lika stora som ärtor. Genom växtförädling har människor fått fram stora, röda och söta tomater av tusentals olika sorter."
   ],
   "questions": [
@@ -97,7 +97,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är olika hos Lina och Lova?",
+    "promptSv": "Vad är olika hos Lina och Lisa?",
     "options": [
      "Generna",
      "Hårfärgen",
@@ -158,10 +158,30 @@
    }
   ],
   "factSources": [
-   "Enäggstvillingar har (nästan) identiskt DNA men olika fingeravtryck; tvåäggstvillingar delar i genomsnitt hälften av sina gener, som andra syskon.",
-   "Tvillingstudier visar att längd har hög ärftlighet (cirka 80 procent i välnärda befolkningar), men näring under uppväxten påverkar också.",
-   "Alla hundraser tillhör samma art och härstammar från vargen; många raser har bildats under de senaste 200 åren, och inavel i små avelspopulationer ökar risken för ärftliga sjukdomar.",
-   "Vilda tomater (till exempel Solanum pimpinellifolium i Sydamerika) har bär som är omkring en centimeter stora."
+   {
+    "text": "Enäggstvillingar har nästan identiskt DNA men olika fingeravtryck. Tvåäggstvillingar delar i genomsnitt hälften av sina gener, precis som andra syskon.",
+    "source": "Nationalencyklopedin, uppslaget ”tvillingar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tvillingstudier visar att längd har hög ärftlighet (omkring 80 procent i välnärda befolkningar), men näringen under uppväxten påverkar också.",
+    "source": "Silventoinen m.fl., Twin Research 2003; Nationalencyklopedin, uppslaget ”ärftlighet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Alla hundraser tillhör samma art och härstammar från vargen. Många raser har bildats under de senaste 200 åren, och inavel i små avelsgrupper ökar risken för ärftliga sjukdomar.",
+    "source": "Svenska Kennelklubben; Nationalencyklopedin, uppslaget ”hund”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vilda tomater, till exempel Solanum pimpinellifolium i Sydamerika, har bär som är omkring en centimeter stora.",
+    "source": "Nationalencyklopedin, uppslaget ”tomat”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +192,6 @@
    "Vad tycker du om hundar med stamtavla och blandraser?",
    "Vilken frukt eller grönsak tycker du är bäst, och hur tror du att den såg ut från början?"
   ]
- }
+ },
+ "standard": 2
 }

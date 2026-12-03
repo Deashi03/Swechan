@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 566,
-  "B2+ med ett exempel": 5826,
-  "B2+ utan användningsuppgift": 5509,
-  "abstrakt B1 utan förklaring": 710,
+  "B2+ förväxlingsord som inte nämns": 554,
+  "B2+ med ett exempel": 5173,
+  "B2+ utan användningsuppgift": 4863,
+  "abstrakt B1 utan förklaring": 659,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 925,
+  "beskrivning som bara räknar upp orden": 799,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 123,
+  "ord med animation": 105,
   "ord utan bild": 0,
-  "planerad animation saknas": 59,
-  "poster med flera betydelser": 664,
+  "planerad animation saknas": 50,
+  "poster med flera betydelser": 611,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2106
+  "verb och processord utan animation": 1928
  },
  "exceptions": [
   {
@@ -268,6 +268,34 @@
   {
    "date": "2026-12-03",
    "metric": "ord med animation",
+   "reason": "B6 R06-A05 Biologi lämnar äldre-omfånget",
+   "from": 125,
+   "to": 118
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R06-A05 Biologi lämnar äldre-omfånget",
+   "from": 702,
+   "to": 692
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "from": 118,
+   "to": 107
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "from": 692,
+   "to": 652
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
    "reason": "B6 R02-A02 lämnar äldre-omfånget",
    "from": 474,
    "to": 473
@@ -292,6 +320,20 @@
    "reason": "B6 R02-A03 lämnar äldre-omfånget",
    "from": 702,
    "to": 664
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R02-A02 och R02-A03 lämnar äldre-omfånget (efter synk med main)",
+   "from": 107,
+   "to": 105
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A02 och R02-A03 lämnar äldre-omfånget (efter synk med main)",
+   "from": 652,
+   "to": 611
   }
  ]
 }

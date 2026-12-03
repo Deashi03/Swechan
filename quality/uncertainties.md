@@ -450,19 +450,18 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
 - **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten
 
-- **B6 Resor & lokaltrafik (R01-A06), svenska:**
-  - nya betydelser att granska: *nära till* (skratt), *företräde* (förtur, skild från trafikbetydelsen), *slask* (diskho, vardagligt och regionalt), *bot* (bara i "råda bot på"), *grop* (i kinden), *bagageutrymme* (i bil, egen betydelse), *turbulens.2* och *svit.2–3* (C1)
-  - inte tillagda: *hela vägen* (bildligt), *skumpa* (champagne)
-  - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
-- **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
-- **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)
-- **B6 Matematikens grunder (R06-A01, 2026-12-02):**
-  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *gå jämnt upp* (om pengar), *avrundning* (avslutning), *stämma.3*/*.4* (domstol, stämma träff) som betydelser under verbet, *data* (vardagligt för dator), *förtecken.2* och *exponent.2* (formella), *högst.2* (= mycket, satt till B2)
-  - *kvadrat* (s.kvadrat.2 "i kvadrat") och posten *i kvadrat* överlappar
-  - fakta kontrollerade bara ur minnet: att Skolverket och SS-ISO 80000-2 räknar 0 som naturligt tal, SS 637003 om husnummer, tabellerna upp till 10 × 10, dricks omkring tio procent, kommunalskatt omkring 32 procent, EU-direktiv 96/53/EG om busslängd, Skolverkets formelblad (y = kx + m), drunkningar flest på sommaren (Svenska Livräddningssällskapet), Huff (1954) som källa för den brutna axeln
-  - "mäta upp en vinkel" står kvar (modulord); "ett hektar" behålls (SAOL tillåter båda)
-  - japanska: 九九 och 因数 som glosor för *multiplikationstabell* och *faktor*; japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Landskap & geologi (R05-A01), svenska:**
+  - nya betydelser att granska: *kontinental.2* ("kontinental frukost", definierad som typisk för länder längre söderut i Europa), *karg* (kargt svar), *grovkornig* (om humor), *flack* (om en film, C1), *en ras* (djur, som betydelse 3 i posten *ett ras* med egen böjning; SO har två uppslagsord)
+  - `synonyms: related` i stället för en mening om förväxlingsordet: *avdunsta*–*flyktig*, *kondensera*–*kondensation* (orden lärs ut senare)
+  - "påhittad"-meningarna är strukna ur lästexterna i hela R05 (avviker från praxis i 0.42)
+- **B6 R05-A01, japanska:** *korvsjö* har en extra rad om 三日月湖 som upplysning för japanska elever
+- **B6 R05-A01, fakta:** i huvudsak kontrollerade mot kunskap om källorna, inte hämtade en och en; Tuveskredet "omkring 65" hus (källor anger 65 eller 67); Pangea "för omkring 300 miljoner år sedan" och fjällen "kanske lika höga som Himalaya" är försiktiga förenklingar; hängbron i Skuleskogen (*Dalar och raviner*) är en del av berättelsen
+- **B6 R05-A01, bilder:** rörelsen i *skjuta ut* och *smalna av* är inte blindtestad (stillbilden är det)
+- **Till R01 (`food.json`):** `s.klyfta.1` defJa nämner också tomatklyftor (トマトやじゃがいもを縦に切った切れも言う), vilket saknas i svenskan och redan är `s.klyfta.3`; meningen bör strykas
 
+- **B6 Väder & klimat (R05-A02), fakta:** "jorden har blivit ungefär 1,2 grader varmare" (medel 2015–2024; kan bli 1,3); "flera år på 2020-talet har varit rekordvarma" (bara 2023 och 2024 har slagit rekord); polarnatten i Kiruna "omkring tre veckor"; Altiplano 3 700–4 000 m och La Paz omkring 3 600 m; de starkaste tornadorna "mer än 90 m/s" (EF5-gränsen är 89,4 m/s); Japans värmerekord 41,1 °C (Kumagaya 2018) står som "då nytt rekord"; förbudet mot kvicksilver i varor 2009 och Montrealprotokollet 1987 inte kontrollerade mot källa; "det blåser mer vid kusten än i inlandet" bygger på SMHI:s text om vad som bromsar vinden
+- **B6 R05-A02, svenska:** *tempererad.2* (om vatten och dryck) och *beräkna.2* (i förväg) är inte slagna upp ordagrant i SO; synonymlänkar i stället för en mening om förväxlingsordet: *tromb*–*tornado*, *meteor*–*stjärnfall*
+- **B6 R05-A02, figurer:** Lina, Hiro och Mona finns inte i `quality/characters.json`
 - **B6 Avancerad matematik (R06-A02, 2026-12-02):**
   - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *studsa* (om mejl), *substitution* (allmänt byte), *matris.2* (bedömningsmatris), *addera.2* (lägga till salt), *validera* (känslor, C1, nyare bruk), *kapacitet* (om en person, något ålderdomligt), *snitt* (ordningen och om alla tre nya betydelser behövs), *rot* (ursprung slår ihop "rötter i Japan" och "roten till problemet")
   - *nollställa* har ingen bildlig betydelse; *munk*: bakverket kunde stå först i `order`; `s.sorterad.1` (geologi) används om en sorterad lista i *Träd och sökning*; `s.pil.1` ("som man skjuter mot fienden") är för snäv
