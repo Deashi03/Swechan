@@ -541,3 +541,9 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
   - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
   - japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Medier & samhällsdebatt (R03-A06), svenska:**
+  - nya betydelser att granska: *komma ut*.4 (om sexualitet, förenklad formulering), *korrekt*.2 (artig; kollokationen ”korrekt men kylig”), *drev*.2 (jakt, C1, förenklad definition), *viral*.2 (exemplet ”Förkylningen är viral.” är kort), *försvarlig* (ganska stor), *polariserad* (om ljus)
+  - inte tillagda: *redaktion* (formulering), *propaganda* (”göra propaganda för”), *värdeord* (företagets), *utspel* (kortspel), *verk* (fabrik; handling), *offentlighet* (allmän insyn), *gå till angrepp* (militärt)
+  - *felmarginal* används också i *toleranser*, *datering av föremål*, *geografiska koordinatsystem* och *urval och population*, där .2 (utrymme för misstag) eller mätfel kanske passar bättre än opinionsbetydelsen
+- **B6 R03-A06, japanska:** 美辞麗句 (*retorik*.2), 売れ線の (*kommersiell*.2)
+- **B6 R03-A06, fakta (ur minnet, inte webbkontrollerat):** NE:s uppslagsord ”omvänd pyramid” och ”löpsedel”; Snopes för hajbilderna; TF 3 kap. och YGL 2 kap. som rätt till anonymitet; MPF sedan 2022; radio- och tv-lagens krav på att ange produktplacering (paragraf inte angiven, källa Mediemyndigheten); NIX-Adresserat och ”Ingen reklam, tack”; att ”i samarbete med” inte räcker som reklammärkning; Black Week; censurförbudet anges bara med kapitel (TF 1 kap., YGL 1 kap.); att SVT:s och SR:s sändningstillstånd från 2026 kräver opartiskhet och saklighet

@@ -3,11 +3,7 @@
  * skärmar, mikrofoner, pratbubblor och vågar, och kontrastpar för saklig mot vinklad framställning.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, tecken och symboler; inga ord.
  */
-<<<<<<< HEAD
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, waSway, type Svg } from './kit';
-=======
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
->>>>>>> b6/a06-c
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, waSway, type Svg } from './kit';
 import { HL, T, heart, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
