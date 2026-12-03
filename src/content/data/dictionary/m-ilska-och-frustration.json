@@ -24,6 +24,10 @@
       {
        "sv": "Jag förstår din frustration.",
        "ja": "あなたのいら{立|だ}ちはわかります。"
+      },
+      {
+       "sv": "Av ren frustration slog han i bordet.",
+       "ja": "いら{立|だ}ちのあまり、{彼|かれ}は{机|つくえ}をたたきました。"
       }
      ],
      "explanation": {
@@ -34,11 +38,24 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Frustration är känslan, och frustrerad beskriver den som har känslan. Irritera betyder att något gör en lite arg, och reta sig på säger man om små saker som stör en.",
+      "ja": "「frustration」は{気持|きも}ちそのもので、「frustrerad」はその{気持|きも}ちを{持|も}っている{人|ひと}を{表|あらわ}します。「irritera」は{何|なに}かが{人|ひと}を{少|すこ}し{怒|おこ}らせること、「reta sig på」は{気|き}に{障|さわ}る{小|ちい}さなことについて{言|い}います。"
+     },
+     "collocations": [
+      "känna frustration",
+      "frustration över något",
+      "av ren frustration"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.frustrerad",
@@ -69,11 +86,19 @@
       "känslor",
       "ilska"
      ],
+     "explanation": {
+      "sv": "Frustrerad är man när något inte går som man vill och man inte kan göra något åt det. Det är en blandning av ilska och trötthet.",
+      "ja": "「frustrerad」は、{思|おも}いどおりにいかず、どうすることもできないときの{気持|きも}ちです。{怒|いか}りと{疲|つか}れがまざったような{感|かん}じです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förbannad",
@@ -109,11 +134,41 @@
       "känslor",
       "ilska"
      ],
+     "labelSv": "arg",
+     "explanation": {
+      "sv": "Förbannad betyder mycket arg. Ordet är vardagligt och lite grovt, så det passar bättre med vänner än på jobbet.",
+      "ja": "「förbannad」はひどく{怒|おこ}っているという{意味|いみ}です。くだけた、{少|すこ}し{乱暴|らんぼう}な{言葉|ことば}なので、{職場|しょくば}より{友|とも}だちとの{会話|かいわ}に{向|む}いています。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.förbannad.2",
+     "ja": "いまいましい、くそ～",
+     "defSv": "Används som ett fult ord om något man är arg på.",
+     "defJa": "{腹|はら}が{立|た}つものについて{使|つか}う、{汚|きたな}い{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den förbannade bilen startar inte!",
+       "ja": "このいまいましい{車|くるま}、エンジンがかからない！"
+      }
+     ],
+     "labelSv": "fult ord",
+     "register": "informal",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.irritera",
@@ -149,11 +204,36 @@
       "känslor",
       "ilska"
      ],
+     "labelSv": "göra arg",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.irritera.2",
+     "ja": "（{肌|はだ}や{目|め}などを）{刺激|しげき}する",
+     "defSv": "Göra att huden, ögonen eller halsen blir röd eller känns konstig.",
+     "defJa": "{肌|はだ}や{目|め}、のどを{赤|あか}くしたり、{変|へん}な{感|かん}じにさせたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Röken irriterade mina ögon.",
+       "ja": "{煙|けむり}で{目|め}がちくちくしました。"
+      }
+     ],
+     "labelSv": "kroppen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.reta-sig-på",
@@ -180,6 +260,10 @@
       {
        "sv": "Många retar sig på folk som pratar högt i telefon på bussen.",
        "ja": "バスの{中|なか}で{大声|おおごえ}で{電話|でんわ}する{人|ひと}にいらいらする{人|ひと}は{多|おお}いです。"
+      },
+      {
+       "sv": "Hon retade sig på att han alltid kom för sent.",
+       "ja": "{彼|かれ}がいつも{遅刻|ちこく}することに、{彼女|かのじょ}はいらいらしていました。"
       }
      ],
      "explanation": {
@@ -193,11 +277,23 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Reta sig på säger man om små saker som stör en. Frustration och frustrerad handlar mer om att något inte går som man vill, och med irritera är det saken som gör något: ljudet irriterar mig.",
+      "ja": "「reta sig på」は{気|き}に{障|さわ}る{小|ちい}さなことについて{言|い}います。「frustration」や「frustrerad」は{思|おも}いどおりにいかないことについての{言葉|ことば}です。「irritera」では{物事|ものごと}が{人|ひと}をいらいらさせます：ljudet irriterar mig（その{音|おと}にいらいらする）。"
+     },
+     "collocations": [
+      "reta sig på något",
+      "reta sig på småsaker"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tappa-humöret",
@@ -224,6 +320,10 @@
       {
        "sv": "Han tappade humöret och skrek.",
        "ja": "{彼|かれ}はかっとなって{叫|さけ}びました。"
+      },
+      {
+       "sv": "Läraren tappar aldrig humöret.",
+       "ja": "その{先生|せんせい}は{決|けっ}してかっとなりません。"
       }
      ],
      "explanation": {
@@ -237,11 +337,23 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Tappa humöret handlar om ögonblicket när man inte längre kan vara lugn. Ilska är känslan, förbannad beskriver hur arg man är, och gå i taket är ännu starkare och kommer mer plötsligt.",
+      "ja": "「tappa humöret」は、もう{落|お}ち{着|つ}いていられなくなる{瞬間|しゅんかん}のことです。「ilska」は{気持|きも}ち、「förbannad」はどれくらい{怒|おこ}っているか、「gå i taket」はさらに{強|つよ}く、もっと{急|きゅう}に{怒|おこ}ることを{表|あらわ}します。"
+     },
+     "collocations": [
+      "tappa humöret helt",
+      "tappa humöret med någon"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.höja-rösten",
@@ -277,11 +389,19 @@
       "känslor",
       "ilska"
      ],
+     "explanation": {
+      "sv": "Att höja rösten betyder att prata högre än vanligt, ofta för att man är arg eller vill att alla ska höra. Motsatsen är att sänka rösten.",
+      "ja": "「höja rösten」は、{怒|おこ}っているときやみんなに{聞|き}こえるようにしたいときなどに、いつもより{大|おお}きな{声|こえ}で{話|はな}すことです。{反対|はんたい}は「sänka rösten」（{声|こえ}を{低|ひく}くする）です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-i-taket",
@@ -308,6 +428,10 @@
       {
        "sv": "Pappa gick i taket när han såg räkningen.",
        "ja": "{父|ちち}は{請求書|せいきゅうしょ}を{見|み}てカンカンに{怒|おこ}りました。"
+      },
+      {
+       "sv": "Hon kommer att gå i taket när hon hör det här.",
+       "ja": "これを{聞|き}いたら、{彼女|かのじょ}はカンカンに{怒|おこ}るでしょう。"
       }
      ],
      "register": "informal",
@@ -322,11 +446,19 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Gå i taket är starkare än tappa humöret och kommer mycket plötsligt. Ilska är känslan, och förbannad beskriver den som är mycket arg.",
+      "ja": "「gå i taket」は「tappa humöret」より{強|つよ}く、とても{急|きゅう}に{起|お}こります。「ilska」は{気持|きも}ちで、「förbannad」はひどく{怒|おこ}っている{人|ひと}を{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gräla",
@@ -362,11 +494,40 @@
       "känslor",
       "ilska"
      ],
+     "labelSv": "med varandra",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gräla.2",
+     "ja": "（{人|ひと}を）しかる",
+     "defSv": "Säga argt till någon att den har gjort fel, i uttrycket gräla på någon.",
+     "defJa": "{人|ひと}に、{悪|わる}いことをしたと{怒|おこ}って{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Mamma grälade på mig för att jag kom hem sent.",
+       "ja": "{帰|かえ}りが{遅|おそ}かったので、{母|はは}にしかられました。"
+      }
+     ],
+     "labelSv": "på någon",
+     "usageNote": {
+      "sv": "Man säger gräla på någon.",
+      "ja": "「gräla på ～」の{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kränkt",
@@ -391,6 +552,10 @@
       {
        "sv": "Hon kände sig kränkt av det han sa.",
        "ja": "{彼女|かのじょ}は{彼|かれ}の{言葉|ことば}に{傷|きず}つきました。"
+      },
+      {
+       "sv": "Ingen ska behöva bli kränkt på jobbet.",
+       "ja": "{職場|しょくば}で{傷|きず}つけられる{人|ひと}がいてはいけません。"
       }
      ],
      "explanation": {
@@ -401,11 +566,23 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Kränkt är man när någon har behandlat en utan respekt. Tjura är något man gör: man är tyst och sur för att visa att man är arg.",
+      "ja": "「kränkt」は、{誰|だれ}かに{敬意|けいい}のない{扱|あつか}いを{受|う}けたときの{気持|きも}ちです。「tjura」は{行動|こうどう}で、{怒|おこ}っていることを{示|しめ}すために{黙|だま}ってむっとしていることです。"
+     },
+     "collocations": [
+      "känna sig kränkt",
+      "bli kränkt av något"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smälla-i-dörren",
@@ -441,11 +618,19 @@
       "känslor",
       "ilska"
      ],
+     "explanation": {
+      "sv": "Smälla i dörren betyder att stänga dörren så hårt att det hörs, ofta för att visa att man är arg. Det är ett sätt att visa ilska utan ord.",
+      "ja": "「smälla i dörren」は、{音|おと}がするほど{強|つよ}くドアを{閉|し}めることで、{怒|おこ}っていることを{示|しめ}すためによく{使|つか}います。{言葉|ことば}を{使|つか}わずに{怒|いか}りを{表|あらわ}す{方法|ほうほう}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ilska",
@@ -477,11 +662,19 @@
       "känslor",
       "ilska"
      ],
+     "explanation": {
+      "sv": "Ilska är känslan av att vara arg. Den kan vara liten eller mycket stark, och man kan visa den eller hålla den inne.",
+      "ja": "「ilska」は{怒|おこ}っている{気持|きも}ちです。{小|ちい}さいことも、とても{強|つよ}いこともあり、{表|おもて}に{出|だ}すことも、{内|うち}に{抑|おさ}えることもあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tjura",
@@ -508,6 +701,10 @@
       {
        "sv": "Han tjurade hela kvällen efter middagen.",
        "ja": "{彼|かれ}は{夕食|ゆうしょく}のあと、{一晩中|ひとばんじゅう}すねていました。"
+      },
+      {
+       "sv": "Sluta tjura och kom och ät!",
+       "ja": "すねてないで、{食|た}べに{来|き}なさい！"
       }
      ],
      "register": "informal",
@@ -522,11 +719,19 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Tjura är något man gör under en längre tid. Kränkt beskriver känslan när någon har behandlat en illa, och den kan vara en orsak till att man tjurar.",
+      "ja": "「tjura」はしばらく{続|つづ}く{行動|こうどう}です。「kränkt」はひどい{扱|あつか}いを{受|う}けたときの{気持|きも}ちで、すねる{理由|りゆう}になることがあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.behärska-sig",
@@ -553,6 +758,10 @@
       {
        "sv": "Hon försökte behärska sig, fast hon var arg.",
        "ja": "{彼女|かのじょ}は{怒|おこ}っていましたが、{自分|じぶん}を{抑|おさ}えようとしました。"
+      },
+      {
+       "sv": "Han kunde inte behärska sig och började skratta.",
+       "ja": "{彼|かれ}はこらえきれずに{笑|わら}い{出|だ}しました。"
       }
      ],
      "explanation": {
@@ -566,11 +775,23 @@
       "känslor",
       "ilska"
      ],
+     "usageNote": {
+      "sv": "Behärska sig betyder att man håller tillbaka känslorna. Räkna till tio är ett vardagligt råd för hur man gör det.",
+      "ja": "「behärska sig」は{感情|かんじょう}を{抑|おさ}えることです。「räkna till tio」は、そのためのくだけたアドバイスです。"
+     },
+     "collocations": [
+      "behärska sig för att inte skratta",
+      "försöka behärska sig"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.räkna-till-tio",
@@ -606,11 +827,19 @@
       "känslor",
       "ilska"
      ],
+     "explanation": {
+      "sv": "Räkna till tio är ett råd: vänta en stund innan du säger något när du är arg. Då hinner man bli lite lugnare.",
+      "ja": "「räkna till tio」はアドバイスで、{怒|おこ}っているときは{何|なに}か{言|い}う{前|まえ}に{少|すこ}し{待|ま}つ、という{意味|いみ}です。そうすれば{少|すこ}し{落|お}ち{着|つ}くことができます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

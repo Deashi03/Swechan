@@ -38,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kapsel",
@@ -72,9 +76,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "medicin",
+     "order": 1
+    },
+    {
+     "id": "s.kapsel.2",
+     "ja": "カプセル（{容器|ようき}）",
+     "defSv": "En liten behållare av plast eller metall, till exempel med kaffe till en maskin.",
+     "defJa": "プラスチックや{金属|きんぞく}でできた{小|ちい}さな{入|い}れ{物|もの}。たとえばコーヒーマシン{用|よう}のコーヒーが{入|はい}ったもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi har slut på kapslar till kaffemaskinen.",
+       "ja": "コーヒーマシンのカプセルがなくなりました。"
+      }
+     ],
+     "labelSv": "behållare",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brustablett",
@@ -110,7 +139,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sugtablett",
@@ -146,7 +179,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tuggtablett",
@@ -182,7 +219,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svälja-hel",
@@ -223,7 +264,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värktablett",
@@ -259,7 +304,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smärtstillande",
@@ -285,6 +334,10 @@
       {
        "sv": "Efter operationen fick hon smärtstillande medicin.",
        "ja": "{手術|しゅじゅつ}のあと、{彼女|かのじょ}は{痛|いた}み{止|ど}めをもらいました。"
+      },
+      {
+       "sv": "Ta något smärtstillande om det gör ont.",
+       "ja": "{痛|いた}むときは{痛|いた}み{止|ど}めを{飲|の}んでください。"
       }
      ],
      "explanation": {
@@ -297,9 +350,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "smärtstillande medicin",
+      "smärtstillande tabletter",
+      "ta något smärtstillande"
+     ],
+     "usageNote": {
+      "sv": "Smärtstillande beskriver vad medicinen gör. En värktablett är en sorts smärtstillande medicin, och en kapsel är bara formen som medicinen har.",
+      "ja": "smärtstillande は{薬|くすり}の{働|はたら}きを{表|あらわ}します。värktablett は{鎮痛薬|ちんつうやく}の{一種|いっしゅ}で、kapsel は{薬|くすり}の{形|かたち}にすぎません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mixtur",
@@ -325,6 +391,10 @@
       {
        "sv": "Barnet får hostmedicin som mixtur.",
        "ja": "{子|こ}どもは{咳止|せきど}めをシロップで{飲|の}みます。"
+      },
+      {
+       "sv": "Skaka flaskan innan du häller upp mixturen.",
+       "ja": "{水薬|みずぐすり}を{注|そそ}ぐ{前|まえ}に、{瓶|びん}を{振|ふ}ってください。"
       }
      ],
      "explanation": {
@@ -337,9 +407,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "medicin",
+     "order": 1,
+     "collocations": [
+      "hostmedicin som mixtur",
+      "skaka mixturen"
+     ],
+     "usageNote": {
+      "sv": "Mixturen är själva medicinen. Mätskeden är den lilla skeden som man mäter upp mixturen med.",
+      "ja": "mixtur は{薬|くすり}そのものです。mätsked は、mixtur を{量|はか}るための{小|ちい}さなスプーンです。"
      }
+    },
+    {
+     "id": "s.mixtur.2",
+     "ja": "{混|ま}ざり{合|あ}い、ミックス",
+     "defSv": "En blandning av olika saker.",
+     "defJa": "いろいろなものが{混|ま}ざったもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Staden är en mixtur av gammalt och nytt.",
+       "ja": "その{町|まち}は{古|ふる}いものと{新|あたら}しいものが{混|ま}ざり{合|あ}っています。"
+      }
+     ],
+     "labelSv": "blandning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.delbar",
@@ -364,6 +467,10 @@
       {
        "sv": "Tabletten är delbar.",
        "ja": "この{錠剤|じょうざい}は{割|わ}ることができます。"
+      },
+      {
+       "sv": "Den här tabletten är inte delbar, så den ska sväljas hel.",
+       "ja": "この{錠剤|じょうざい}は{割|わ}れないので、そのまま{飲|の}み{込|こ}みます。"
       }
      ],
      "labelSv": "kan delas i bitar",
@@ -377,7 +484,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en delbar tablett",
+      "tabletten är inte delbar"
+     ]
     },
     {
      "id": "s.delbar.2",
@@ -446,6 +557,10 @@
       {
        "sv": "Tabletten har en skåra så att man kan dela den.",
        "ja": "{錠剤|じょうざい}には{割線|かっせん}があるので{割|わ}ることができます。"
+      },
+      {
+       "sv": "Bryt tabletten längs skåran.",
+       "ja": "{錠剤|じょうざい}を{割線|かっせん}に{沿|そ}って{割|わ}ってください。"
       }
      ],
      "explanation": {
@@ -458,9 +573,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en skåra i tabletten",
+      "bryta längs skåran"
+     ],
+     "usageNote": {
+      "sv": "Skåran är linjen på tabletten. Delbar betyder att man får dela tabletten, och det gäller inte alltid tabletter med skåra.",
+      "ja": "skåra は{錠剤|じょうざい}の{上|うえ}の{線|せん}です。delbar は{錠剤|じょうざい}を{割|わ}ってもよいという{意味|いみ}で、{線|せん}がある{錠剤|じょうざい}がいつも{割|わ}れるとは{限|かぎ}りません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dosett",
@@ -486,6 +613,10 @@
       {
        "sv": "Mormor lägger sina tabletter i en dosett varje söndag.",
        "ja": "{祖母|そぼ}は{毎週日曜日|まいしゅうにちようび}に{錠剤|じょうざい}をピルケースに{入|い}れます。"
+      },
+      {
+       "sv": "Har du fyllt på din dosett?",
+       "ja": "ピルケースに{薬|くすり}を{入|い}れましたか。"
       }
      ],
      "explanation": {
@@ -498,9 +629,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "fylla dosetten",
+      "lägga tabletterna i dosetten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bipacksedel",
@@ -526,6 +665,10 @@
       {
        "sv": "Läs bipacksedeln innan du tar medicinen.",
        "ja": "{薬|くすり}を{飲|の}む{前|まえ}に{添付文書|てんぷぶんしょ}を{読|よ}んでください。"
+      },
+      {
+       "sv": "Det står i bipacksedeln hur många tabletter man får ta.",
+       "ja": "{何錠|なんじょう}まで{飲|の}んでよいかは{添付文書|てんぷぶんしょ}に{書|か}いてあります。"
       }
      ],
      "explanation": {
@@ -538,9 +681,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "läsa bipacksedeln",
+      "det står i bipacksedeln"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utgångsdatum",
@@ -576,7 +727,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oåtkomlig",
@@ -601,6 +756,10 @@
       {
        "sv": "Förvara medicinen oåtkomligt för barn.",
        "ja": "{薬|くすり}は{子|こ}どもの{手|て}の{届|とど}かない{所|ところ}に{保管|ほかん}してください。"
+      },
+      {
+       "sv": "Lådan med medicin är oåtkomlig för de små barnen.",
+       "ja": "{薬|くすり}の{引|ひ}き{出|だ}しは、{小|ちい}さな{子|こ}どもの{手|て}が{届|とど}かないところにあります。"
       }
      ],
      "explanation": {
@@ -613,9 +772,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förvara oåtkomligt för barn",
+      "oåtkomlig för andra"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.larma-112",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Larma 112",
  "titleJa": "112に{通報|つうほう}する",
- "descriptionSv": "Larma 112: nödsamtal, SOS Alarm, larmoperatör, lägga på, hålla linjen, ambulans, ambulanspersonal, ambulanshelikopter, räddningstjänst, brandkår, utryckning, blåljus, siren, olycksplats och nödläge.",
- "descriptionJa": "112に{通報|つうほう}する：{緊急通報|きんきゅうつうほう}、SOSアラーム、{通信指令員|つうしんしれいいん}、{電話|でんわ}を{切|き}る、{切|き}らずに{待|ま}つ、{救急車|きゅうきゅうしゃ}、{救急隊員|きゅうきゅうたいいん}、{救急|きゅうきゅう}ヘリ、{消防|しょうぼう}・{救助|きゅうじょ}サービス、{消防隊|しょうぼうたい}、{出動|しゅつどう}、{青色|あおいろ}{回転灯|かいてんとう}、サイレン、{事故現場|じこげんば}、{緊急事態|きんきゅうじたい}。",
+ "descriptionSv": "Lär dig ringa 112 vid en olycka: vad som händer under ett nödsamtal, vem som svarar och vilken hjälp som kommer.",
+ "descriptionJa": "{事故|じこ}のときに112に{電話|でんわ}する{方法|ほうほう}を{学|まな}びます。{緊急通報|きんきゅうつうほう}の{流|なが}れ、{誰|だれ}が{応答|おうとう}するか、どんな{助|たす}けが{来|く}るかがわかるようになります。",
  "categoryId": "R02-A02-T05",
  "tags": [
   "hälsa",
@@ -156,7 +157,30 @@
    }
   ],
   "factSources": [
-   "112 är nödnumret i Sverige och besvaras av SOS Alarm, som larmar ambulans, räddningstjänst och polis; 1177 ger sjukvårdsrådgivning när det inte är akut (SOS Alarm; 1177.se)."
+   {
+    "text": "112 är nödnumret i Sverige. Samtalen tas emot av SOS Alarm, som skickar ambulans, räddningstjänst eller polis.",
+    "source": "SOS Alarm",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "1177 ger råd om vård när det inte är akut.",
+    "source": "1177",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kommunerna ansvarar för räddningstjänsten.",
+    "source": "Lag (2003:778) om skydd mot olyckor",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "SOS Alarm ägs av staten och Sveriges Kommuner och Regioner tillsammans.",
+    "source": "SOS Alarm",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.recept-och-apotek",
- "contentVersion": 4,
- "updatedAt": "2026-11-19",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Recept och apotek",
  "titleJa": "{処方箋|しょほうせん}と{薬局|やっきょく}",
- "descriptionSv": "Recept och apotek: skriva ut, förskriva, receptbelagd, e-recept, förnya ett recept, apotekare, farmaceut, expediera, läkemedelslista, Fass, verksam substans, likvärdig, generika, högkostnadsskydd och läkemedelsförmån.",
- "descriptionJa": "{処方箋|しょほうせん}と{薬局|やっきょく}：{処方|しょほう}する、{処方|しょほう}する（かたい{言|い}い{方|かた}）、{処方箋|しょほうせん}が{必要|ひつよう}な、{電子処方箋|でんししょほうせん}、{処方箋|しょほうせん}を{更新|こうしん}する、{薬剤師|やくざいし}、{薬剤師|やくざいし}（{総称|そうしょう}）、{調剤|ちょうざい}して{渡|わた}す、{服薬|ふくやく}リスト、Fass、{有効成分|ゆうこうせいぶん}、{同等|どうとう}の、ジェネリック{医薬品|いやくひん}、{高額療養費|こうがくりょうようひ}{制度|せいど}、{薬剤給付|やくざいきゅうふ}。",
+ "descriptionSv": "Lär dig hämta ut medicin på apoteket, förstå vad farmaceuten säger om recept och billigare läkemedel och veta hur högkostnadsskyddet fungerar.",
+ "descriptionJa": "{薬局|やっきょく}で{薬|くすり}を{受|う}け{取|と}り、{処方箋|しょほうせん}や{安|やす}い{薬|くすり}についての{薬剤師|やくざいし}の{説明|せつめい}を{理解|りかい}し、{高額療養費|こうがくりょうようひ}{制度|せいど}のしくみがわかるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
   "hälsa",
@@ -156,7 +157,24 @@
    }
   ],
   "factSources": [
-   "Apotek ska erbjuda byte till det billigaste likvärdiga läkemedlet med samma verksamma substans (Tandvårds- och läkemedelsförmånsverket, TLV); högkostnadsskyddet för läkemedel sätter ett tak för vad man betalar under en tolvmånadersperiod (1177.se: högkostnadsskydd för läkemedel); Fass.se innehåller läkemedelsinformation för allmänheten."
+   {
+    "text": "Apoteket ska erbjuda byte till det billigaste likvärdiga läkemedlet med samma verksamma substans; den som vill ha ett annat läkemedel får betala mellanskillnaden.",
+    "source": "Tandvårds- och läkemedelsförmånsverket (TLV): utbyte av läkemedel på apotek",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Högkostnadsskyddet sätter ett tak för hur mycket man betalar för läkemedel i förmånen under en tolvmånadersperiod.",
+    "source": "1177: Högkostnadsskydd och frikort; TLV",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fass.se har information om läkemedel för allmänheten.",
+    "source": "Fass.se (Läkemedelsindustriföreningen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
