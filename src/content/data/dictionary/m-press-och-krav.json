@@ -23,6 +23,10 @@
       {
        "sv": "Det är ett kravfyllt jobb.",
        "ja": "それは{要求|ようきゅう}の{多|おお}い{仕事|しごと}です。"
+      },
+      {
+       "sv": "Hon har haft två kravfyllda år på universitetet.",
+       "ja": "{彼女|かのじょ}は{大学|だいがく}で{厳|きび}しい2{年間|ねんかん}を{過|す}ごしました。"
       }
      ],
      "explanation": {
@@ -34,9 +38,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett kravfyllt jobb",
+      "en kravfylld utbildning",
+      "en kravfylld situation"
+     ],
+     "usageNote": {
+      "sv": "Kravfylld beskriver ett jobb, en utbildning eller en situation. Att ställa krav är något en person gör, till exempel en chef. Press är känslan man får av kraven, och prestationskrav är krav på att man ska nå bra resultat.",
+      "ja": "kravfylld は{仕事|しごと}や{教育|きょういく}、{状況|じょうきょう}を{説明|せつめい}する{言葉|ことば}です。ställa krav は、{上司|じょうし}など{人|ひと}がすることです。press は{要求|ようきゅう}から{受|う}ける{気持|きも}ち、prestationskrav は{良|よ}い{結果|けっか}を{出|だ}すことへの{要求|ようきゅう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ställa-krav",
@@ -73,9 +90,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man ställer krav när man säger vad någon måste klara, till exempel som chef, lärare eller förälder. Kraven kan vara höga eller låga. Man säger ställa krav på någon.",
+      "ja": "{上司|じょうし}や{先生|せんせい}、{親|おや}などが、{人|ひと}に{何|なに}ができなければならないかを{言|い}うときに{使|つか}います。{要求|ようきゅう}は{高|たか}いことも{低|ひく}いこともあります。「ställa krav på＋{人|ひと}」の{形|かたち}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.press",
@@ -113,7 +138,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "stress"
+     "labelSv": "stress",
+     "explanation": {
+      "sv": "Press kan komma från andra, till exempel en chef, eller från en själv. Man säger att man känner press eller arbetar under press. Lite press kan hjälpa, men för mycket gör en stressad.",
+      "ja": "プレッシャーは、{上司|じょうし}などほかの{人|ひと}から{来|く}ることも、{自分|じぶん}から{来|く}ることもあります。「känna press」（プレッシャーを{感|かん}じる）や「arbeta under press」（プレッシャーの{中|なか}で{働|はたら}く）と{言|い}います。{少|すこ}しのプレッシャーは{役|やく}に{立|た}ちますが、{多|おお}すぎるとストレスになります。"
+     },
+     "order": 1
     },
     {
      "id": "s.press.2",
@@ -130,7 +160,8 @@
      "labelSv": "tidningar",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.press.3",
@@ -198,20 +229,37 @@
       {
        "sv": "Prestationskraven i skolan är höga.",
        "ja": "{学校|がっこう}での{成績|せいせき}へのプレッシャーは{大|おお}きいです。"
+      },
+      {
+       "sv": "Hon kände stora prestationskrav från sina föräldrar.",
+       "ja": "{彼女|かのじょ}は、{良|よ}い{成績|せいせき}を{取|と}るよう{両親|りょうしん}から{強|つよ}く{求|もと}められていると{感|かん}じていました。"
       }
      ],
      "explanation": {
-      "sv": "Prestationskrav är kraven på att man ska göra bra ifrån sig och visa resultat, till exempel få höga betyg, vinna eller nå mål på jobbet. Kraven kan komma från andra, som föräldrar och chefer, men också från en själv. Många unga i Sverige säger att prestationskraven har blivit för höga.",
-      "ja": "「prestationskrav」は、よい{成績|せいせき}をとる、{勝|か}つ、{仕事|しごと}で{目標|もくひょう}を{達成|たっせい}するなど、よい{成果|せいか}を{出|だ}して{結果|けっか}を{見|み}せるよう{求|もと}められることです。{親|おや}や{上司|じょうし}など{他人|たにん}からのこともあれば、{自分自身|じぶんじしん}からのこともあります。スウェーデンでは、{成果|せいか}へのプレッシャーが{大|おお}きくなりすぎたと{言|い}う{若者|わかもの}が{多|おお}いです。"
+      "sv": "Prestationskrav är kraven på att man ska göra bra ifrån sig och visa resultat, till exempel få höga betyg, vinna eller nå mål på jobbet. Kraven kan komma från andra, som föräldrar och chefer, men också från en själv. Många unga känner att prestationskraven är höga.",
+      "ja": "「prestationskrav」は、よい{成績|せいせき}をとる、{勝|か}つ、{仕事|しごと}で{目標|もくひょう}を{達成|たっせい}するなど、よい{成果|せいか}を{出|だ}して{結果|けっか}を{見|み}せるよう{求|もと}められることです。{親|おや}や{上司|じょうし}など{他人|たにん}からのこともあれば、{自分自身|じぶんじしん}からのこともあります。{成果|せいか}へのプレッシャーが{大|おお}きいと{感|かん}じている{若者|わかもの}は{多|おお}いです。"
      },
      "tags": [
       "stress"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "höga prestationskrav",
+      "prestationskrav i skolan",
+      "känna prestationskrav"
+     ],
+     "usageNote": {
+      "sv": "Prestationskrav handlar om resultat, till exempel betyg och mål. Ordet kravfylld kan beskriva ett jobb med många sorters krav. Att ställa krav är något någon gör, och press är känslan man får. Den som brukar sätta ribban högt ger sig själv höga prestationskrav, och ibland blir kraven orimliga.",
+      "ja": "prestationskrav は、{成績|せいせき}や{目標|もくひょう}など{結果|けっか}に{関|かん}する{要求|ようきゅう}です。kravfylld は、いろいろな{要求|ようきゅう}がある{仕事|しごと}などを{表|あらわ}します。ställa krav は{人|ひと}がすること、press は{感|かん}じる{気持|きも}ちです。いつも sätta ribban högt する{人|ひと}は{自分|じぶん}に{高|たか}い prestationskrav を{課|か}し、ときにはその{要求|ようきゅう}が orimlig（{無理|むり}）になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sätta-ribban-högt",
@@ -238,6 +286,10 @@
       {
        "sv": "Hon sätter alltid ribban högt.",
        "ja": "{彼女|かのじょ}はいつも{目標|もくひょう}を{高|たか}く{設定|せってい}します。"
+      },
+      {
+       "sv": "Du har satt ribban för högt, ingen hinner allt det där.",
+       "ja": "{目標|もくひょう}を{高|たか}くしすぎだよ。そんなに{全部|ぜんぶ}できる{人|ひと}はいないよ。"
       }
      ],
      "explanation": {
@@ -252,9 +304,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "sätta ribban högt för sig själv",
+      "sänka ribban",
+      "höja ribban"
+     ],
+     "usageNote": {
+      "sv": "Uttrycket beskriver vad man själv gör, medan prestationskrav ofta kommer från andra. Motsatsen är sänka ribban. Man kan också höja ribban, alltså öka sina krav.",
+      "ja": "この{表現|ひょうげん}は{自分|じぶん}がすることを{表|あらわ}し、prestationskrav は{他人|たにん}から{来|く}ることが{多|おお}いです。{反対|はんたい}は sänka ribban（{目標|もくひょう}を{下|さ}げる）です。höja ribban（{目標|もくひょう}を{上|あ}げる）とも{言|い}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.prestera",
@@ -281,6 +346,10 @@
       {
        "sv": "Han presterar bäst när han är lugn.",
        "ja": "{彼|かれ}は{落|お}ち{着|つ}いているときにいちばん{力|ちから}を{発揮|はっき}します。"
+      },
+      {
+       "sv": "Laget presterade sämre än vanligt i går.",
+       "ja": "チームは{昨日|きのう}、いつもより{成績|せいせき}が{悪|わる}かったです。"
       }
      ],
      "explanation": {
@@ -295,9 +364,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "prestera bra",
+      "prestera under press",
+      "prestera på topp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.prestationsångest",
@@ -323,6 +401,10 @@
       {
        "sv": "Många studenter har prestationsångest före provet.",
        "ja": "{多|おお}くの{学生|がくせい}は{試験前|しけんまえ}に{結果|けっか}への{不安|ふあん}を{感|かん}じます。"
+      },
+      {
+       "sv": "Han fick prestationsångest före konserten.",
+       "ja": "{彼|かれ}はコンサートの{前|まえ}に、うまくできるか{不安|ふあん}になりました。"
       }
      ],
      "explanation": {
@@ -334,9 +416,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ha prestationsångest",
+      "få prestationsångest",
+      "prestationsångest före ett prov"
+     ],
+     "usageNote": {
+      "sv": "Prestationsångest är starkare och mer personlig än press. Press kan komma utifrån, men prestationsångest är en rädsla inne i en själv för att inte klara det man ska göra.",
+      "ja": "prestationsångest は press より{強|つよ}く、より{個人的|こじんてき}なものです。press は{外|そと}から{来|く}ることもありますが、prestationsångest は、うまくできないのではないかという{自分|じぶん}の{中|なか}の{恐|おそ}れです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pressa-sig-själv",
@@ -363,6 +458,10 @@
       {
        "sv": "Du pressar dig själv för hårt.",
        "ja": "あなたは{自分|じぶん}を{追|お}い{込|こ}みすぎです。"
+      },
+      {
+       "sv": "Hon pressade sig själv så hårt att hon blev sjuk.",
+       "ja": "{彼女|かのじょ}は{自分|じぶん}を{追|お}い{込|こ}みすぎて{病気|びょうき}になりました。"
       }
      ],
      "explanation": {
@@ -377,9 +476,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "pressa sig själv för hårt",
+      "pressa sig själv till max"
+     ],
+     "usageNote": {
+      "sv": "Pressa sig själv beskriver vad man gör, medan duktighet är ett sätt att vara. Sig själv ändras efter personen: jag pressar mig själv, du pressar dig själv.",
+      "ja": "pressa sig själv は{自分|じぶん}がする{行動|こうどう}で、duktighet は{生|い}き{方|かた}や{性格|せいかく}です。sig själv は{人|ひと}に{合|あ}わせて{変|か}わります：jag pressar mig själv, du pressar dig själv."
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.otillräcklig",
@@ -404,6 +515,10 @@
       {
        "sv": "Hon kände sig otillräcklig som mamma.",
        "ja": "{彼女|かのじょ}は{母親|ははおや}として{力不足|ちからぶそく}だと{感|かん}じていました。"
+      },
+      {
+       "sv": "Otillräcklig sömn gör att man blir trött och lättirriterad.",
+       "ja": "{睡眠|すいみん}が{足|た}りないと、{疲|つか}れていらいらしやすくなります。"
       }
      ],
      "explanation": {
@@ -415,9 +530,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "känna sig otillräcklig",
+      "otillräcklig sömn",
+      "otillräckliga resurser"
+     ],
+     "usageNote": {
+      "sv": "Otillräcklig betyder att något är för lite eller inte är bra nog. Orimlig betyder att något är för mycket eller inte rättvist, till exempel orimliga krav. Orimliga krav kan få en att känna sig otillräcklig.",
+      "ja": "otillräcklig は、{何|なに}かが{少|すく}なすぎる、または{十分|じゅうぶん}でないことです。orimlig は、{無理|むり}な{要求|ようきゅう}のように、{多|おお}すぎる、または{不当|ふとう}なことです。{無理|むり}な{要求|ようきゅう}があると、{自分|じぶん}は{力不足|ちからぶそく}だと{感|かん}じることがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.grupptryck",
@@ -443,6 +571,10 @@
       {
        "sv": "Många unga röker på grund av grupptryck.",
        "ja": "{同調圧力|どうちょうあつりょく}でたばこを{吸|す}う{若者|わかもの}は{多|おお}いです。"
+      },
+      {
+       "sv": "Det är svårt att stå emot grupptrycket i skolan.",
+       "ja": "{学校|がっこう}で{同調圧力|どうちょうあつりょく}に{逆|さか}らうのは{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -454,9 +586,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ge efter för grupptryck",
+      "känna grupptryck",
+      "stå emot grupptryck"
+     ],
+     "usageNote": {
+      "sv": "Grupptryck kommer från en grupp som man själv hör till, till exempel kompisar eller kollegor. Omvärld är bredare: alla människor och hela samhället runt en.",
+      "ja": "grupptryck は、{友達|ともだち}や{同僚|どうりょう}など{自分|じぶん}が{属|ぞく}するグループから{来|き}ます。omvärld はもっと{広|ひろ}く、{周|まわ}りのすべての{人|ひと}や{社会|しゃかい}{全体|ぜんたい}を{指|さ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mäta-sig-med",
@@ -483,6 +628,10 @@
       {
        "sv": "Ingen kan mäta sig med henne i matte.",
        "ja": "{数学|すうがく}では{誰|だれ}も{彼女|かのじょ}にかないません。"
+      },
+      {
+       "sv": "Han vill mäta sig med de bästa i klassen.",
+       "ja": "{彼|かれ}はクラスで{一番|いちばん}できる{人|ひと}たちと{張|は}り{合|あ}いたいと{思|おも}っています。"
       }
      ],
      "explanation": {
@@ -497,9 +646,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kunna mäta sig med någon",
+      "mäta sig med de bästa"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.orimlig",
@@ -531,9 +688,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Orimlig används om krav, priser eller tider som är mycket mer än vad som är rättvist eller möjligt. Motsatsen är rimlig.",
+      "ja": "{要求|ようきゅう}や{値段|ねだん}、{時間|じかん}などが、{公平|こうへい}な{範囲|はんい}や{可能|かのう}な{範囲|はんい}をはるかに{超|こ}えているときに{使|つか}います。{反対|はんたい}は rimlig（{妥当|だとう}な）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.duktighet",
@@ -559,6 +724,10 @@
       {
        "sv": "Hennes duktighet gjorde henne till slut sjuk.",
        "ja": "{頑張|がんば}りすぎが{原因|げんいん}で、{彼女|かのじょ}はついに{病気|びょうき}になりました。"
+      },
+      {
+       "sv": "Hon har slutat med sin duktighet och säger nej oftare.",
+       "ja": "{彼女|かのじょ}は{頑張|がんば}りすぎるのをやめて、よく「いいえ」と{言|い}うようになりました。"
       }
      ],
      "explanation": {
@@ -570,9 +739,20 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "krav på duktighet"
+     ],
+     "usageNote": {
+      "sv": "Duktighet är ett sätt att vara, och ordet används ofta negativt. Att pressa sig själv är en handling som kan komma av duktighet. Ordet kommer från duktig, men duktig är oftast positivt.",
+      "ja": "duktighet は{生|い}き{方|かた}や{性格|せいかく}を{表|あらわ}し、よく{否定的|ひていてき}な{意味|いみ}で{使|つか}われます。pressa sig själv は{行動|こうどう}で、duktighet から{生|う}まれることがあります。duktig（よくできる）から{来|き}た{言葉|ことば}ですが、duktig はたいてい{良|よ}い{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.omvärld",
@@ -598,6 +778,10 @@
       {
        "sv": "Han bryr sig mycket om vad omvärlden tycker.",
        "ja": "{彼|かれ}は{世間|せけん}の{目|め}をとても{気|き}にします。"
+      },
+      {
+       "sv": "Barn lär sig mycket av omvärlden.",
+       "ja": "{子|こ}どもは{周|まわ}りの{世界|せかい}から{多|おお}くを{学|まな}びます。"
       }
      ],
      "explanation": {
@@ -609,9 +793,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "omvärldens förväntningar",
+      "anpassa sig till omvärlden"
+     ],
+     "usageNote": {
+      "sv": "Omvärld används nästan alltid i bestämd form: omvärlden. Grupptryck kommer från en mindre grupp som man hör till, men omvärlden är alla runt omkring.",
+      "ja": "omvärld はほとんどいつも{限定形|げんていけい}の omvärlden で{使|つか}います。grupptryck は{自分|じぶん}が{属|ぞく}する{小|ちい}さなグループから{来|き}ますが、omvärlden は{周|まわ}りのすべての{人|ひと}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kravlös",
@@ -636,6 +832,10 @@
       {
        "sv": "Jag behöver lite kravlös tid.",
        "ja": "{何|なに}も{求|もと}められない{時間|じかん}が{少|すこ}し{必要|ひつよう}です。"
+      },
+      {
+       "sv": "Vi hade en helt kravlös helg i stugan.",
+       "ja": "{私|わたし}たちは{小屋|こや}で、{何|なに}もしなくていい{週末|しゅうまつ}を{過|す}ごしました。"
       }
      ],
      "explanation": {
@@ -647,9 +847,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kravlös tid",
+      "ett kravlöst umgänge"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
