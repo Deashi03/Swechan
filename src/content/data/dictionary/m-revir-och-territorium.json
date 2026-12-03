@@ -26,6 +26,40 @@
        "ja": "クロウタドリは、この{庭|にわ}が{自分|じぶん}の{縄張|なわば}りだと{示|しめ}すために{鳴|な}きます。"
       }
      ],
+     "labelSv": "om djur",
+     "order": 1,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.revir.2",
+     "ja": "（{人|ひと}の）{縄張|なわば}り、{領分|りょうぶん}",
+     "defSv": "Ett område eller ett ämne som en person eller en grupp ser som sitt eget.",
+     "defJa": "ある{人|ひと}やグループが、{自分|じぶん}のものだと{考|かんが}えている{場所|ばしょ}や{分野|ぶんや}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Köket är pappas revir, där bestämmer han.",
+       "ja": "{台所|だいどころ}は{父|ちち}の{縄張|なわば}りで、そこでは{父|ちち}が{決|き}めます。"
+      },
+      {
+       "sv": "Hon tyckte att den nya kollegan gick in på hennes revir.",
+       "ja": "{彼女|かのじょ}は、{新|あたら}しい{同僚|どうりょう}が{自分|じぶん}の{領分|りょうぶん}に{入|はい}ってきたと{感|かん}じました。"
+      }
+     ],
+     "collocations": [
+      "någons revir",
+      "gå in på någons revir"
+     ],
+     "labelSv": "om människor",
+     "level": "B2",
+     "order": 2,
      "tags": [
       "natur",
       "djur",
@@ -35,7 +69,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hemområde",
@@ -61,7 +99,18 @@
       {
        "sv": "Lodjurets hemområde kan vara mycket stort.",
        "ja": "オオヤマネコの{行動圏|こうどうけん}はとても{広|ひろ}いことがあります。"
+      },
+      {
+       "sv": "Björnarnas hemområden går ofta in i varandra.",
+       "ja": "クマの{行動圏|こうどうけん}は、よく{重|かさ}なり{合|あ}っています。"
       }
+     ],
+     "labelSv": "om djur",
+     "order": 1,
+     "collocations": [
+      "ett stort hemområde",
+      "djurets hemområde",
+      "hemområde och revir"
      ],
      "explanation": {
       "sv": "Hemområdet är hela det område där ett djur lever och rör sig. Det är inte alltid samma sak som reviret: ett djur försvarar ofta bara en del av sitt hemområde, och hemområden för flera djur kan gå in i varandra.",
@@ -75,8 +124,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.hemområde.2",
+     "ja": "（{人|ひと}が{住|す}んでいる）{地域|ちいき}",
+     "defSv": "Det område där en person bor, till exempel en stadsdel.",
+     "defJa": "{人|ひと}が{住|す}んでいる{地域|ちいき}。たとえば{町|まち}の{一部|いちぶ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon handlar mat i sitt hemområde.",
+       "ja": "{彼女|かのじょ}は、{住|す}んでいる{地域|ちいき}で{食料品|しょくりょうひん}を{買|か}います。"
+      }
+     ],
+     "labelSv": "om människor",
+     "level": "B1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.markera-revir",
@@ -103,7 +180,18 @@
       {
        "sv": "Hackspetten markerar revir genom att slå på en torr gren.",
        "ja": "キツツキは{枯|か}れ{枝|えだ}をたたいて{縄張|なわば}りを{主張|しゅちょう}します。"
+      },
+      {
+       "sv": "Hanen markerade sitt revir med urin längs stigen.",
+       "ja": "オスは{小道|こみち}に{沿|そ}って、{尿|にょう}で{縄張|なわば}りを{示|しめ}しました。"
       }
+     ],
+     "labelSv": "om djur",
+     "order": 1,
+     "collocations": [
+      "markera revir med lukt",
+      "markera revir med sång",
+      "markera sitt revir"
      ],
      "explanation": {
       "sv": "Djur markerar revir på många sätt. Fåglar sjunger eller trummar, och däggdjur lämnar ofta lukt efter sig, med urin eller lukt från kroppen. Meddelandet är ungefär: ”Här bor jag – håll dig borta!”",
@@ -120,8 +208,43 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.markera-revir.2",
+     "ja": "（{人|ひと}が）{自分|じぶん}の{立場|たちば}をはっきり{示|しめ}す",
+     "defSv": "Om människor: tydligt visa att något är ens eget eller att man bestämmer.",
+     "defJa": "{人|ひと}について：{何|なに}かが{自分|じぶん}のものであることや、{自分|じぶん}が{決|き}める{立場|たちば}であることを、はっきり{示|しめ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "På första mötet markerade den nya chefen revir.",
+       "ja": "{最初|さいしょ}の{会議|かいぎ}で、{新|あたら}しい{上司|じょうし}は{自分|じぶん}が{決|き}める{立場|たちば}だとはっきり{示|しめ}しました。"
+      },
+      {
+       "sv": "Han markerar revir genom att alltid sitta på samma plats.",
+       "ja": "{彼|かれ}はいつも{同|おな}じ{席|せき}に{座|すわ}ることで、そこが{自分|じぶん}の{場所|ばしょ}だと{示|しめ}しています。"
+      }
+     ],
+     "collocations": [
+      "markera revir mot någon"
+     ],
+     "labelSv": "bildligt",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.doftmärka",
@@ -148,7 +271,16 @@
       {
        "sv": "Vargen doftmärker en stor sten vid stigen.",
        "ja": "オオカミは{小道|こみち}のそばの{大|おお}きな{石|いし}ににおいをつけます。"
+      },
+      {
+       "sv": "Lodjuret hade doftmärkt flera träd längs stigen.",
+       "ja": "オオヤマネコは、{小道|こみち}{沿|ぞ}いの{何本|なんぼん}もの{木|き}ににおいをつけていました。"
       }
+     ],
+     "collocations": [
+      "doftmärka sitt revir",
+      "doftmärka med urin",
+      "doftmärka en sten"
      ],
      "explanation": {
       "sv": "När ett djur doftmärker lämnar det ett meddelande som andra djur kan läsa med näsan. Lukten kan visa vem som har varit där, om djuret är en hane eller en hona och hur länge sedan det var. Hundar som lyfter benet vid varje lyktstolpe doftmärker också.",
@@ -166,7 +298,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klösa",
@@ -207,7 +343,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trumning",
@@ -233,7 +373,18 @@
       {
        "sv": "På våren hör man hackspettens trumning i skogen.",
        "ja": "{春|はる}には{森|もり}でキツツキのドラミングが{聞|き}こえます。"
+      },
+      {
+       "sv": "Trumningen hördes långt genom den tysta skogen.",
+       "ja": "ドラミングの{音|おと}は、{静|しず}かな{森|もり}の{遠|とお}くまで{聞|き}こえました。"
       }
+     ],
+     "labelSv": "hackspett",
+     "order": 1,
+     "collocations": [
+      "hackspettens trumning",
+      "höra trumning",
+      "snabb trumning"
      ],
      "explanation": {
       "sv": "Trumning är inte samma sak som när hackspetten hackar efter mat. När den trummar slår den snabba slag på en torr gren, så att ljudet hörs långt. Trumningen är hackspettens sätt att markera revir och hitta en partner.",
@@ -247,8 +398,44 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.trumning.2",
+     "ja": "（{太鼓|たいこ}や{指|ゆび}で）たたく{音|おと}",
+     "defSv": "När någon slår på en trumma eller med fingrarna på något, så att det hörs.",
+     "defJa": "{太鼓|たいこ}をたたいたり、{指|ゆび}で{何|なに}かをたたいたりして、{音|おと}を{出|だ}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Grannens trumning hördes genom väggen.",
+       "ja": "{隣|となり}の{人|ひと}が{太鼓|たいこ}をたたく{音|おと}が、{壁|かべ}ごしに{聞|き}こえました。"
+      },
+      {
+       "sv": "Hennes trumning med fingrarna på bordet störde mig.",
+       "ja": "{彼女|かのじょ}が{指|ゆび}で{机|つくえ}をとんとんたたく{音|おと}が{気|き}になりました。"
+      }
+     ],
+     "collocations": [
+      "trumning med fingrarna",
+      "höra trumning"
+     ],
+     "labelSv": "om ljud",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.revirsång",
@@ -274,7 +461,16 @@
       {
        "sv": "Bofinkens revirsång hörs från varje träd i maj.",
        "ja": "5{月|がつ}には、どの{木|き}からもズアオアトリの{縄張|なわば}りのさえずりが{聞|き}こえます。"
+      },
+      {
+       "sv": "Koltrastens revirsång hörs redan i mars.",
+       "ja": "クロウタドリの{縄張|なわば}りのさえずりは、3{月|がつ}にはもう{聞|き}こえます。"
       }
+     ],
+     "collocations": [
+      "fåglarnas revirsång",
+      "höra revirsång",
+      "sjunga revirsång"
      ],
      "explanation": {
       "sv": "Det mesta av fåglarnas sång på våren är revirsång. Hanen sjunger från en hög plats för att visa andra hanar att reviret är upptaget och för att locka till sig en hona.",
@@ -289,7 +485,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.revirhävdande",
@@ -315,7 +515,16 @@
       {
        "sv": "Rödhaken är en mycket revirhävdande fågel.",
        "ja": "コマドリはとても{縄張|なわば}り{意識|いしき}の{強|つよ}い{鳥|とり}です。"
+      },
+      {
+       "sv": "På våren är hanarna som mest revirhävdande.",
+       "ja": "{春|はる}になると、オスの{縄張|なわば}り{意識|いしき}はいちばん{強|つよ}くなります。"
       }
+     ],
+     "collocations": [
+      "en revirhävdande fågel",
+      "vara revirhävdande",
+      "starkt revirhävdande"
      ],
      "explanation": {
       "sv": "Ett revirhävdande djur försvarar sitt revir aktivt: det sjunger, hotar eller jagar bort andra. Ordet kommer av att hävda, alltså visa att något är ens eget. Man kan också säga det om människor, till exempel en kollega som inte vill att någon annan sitter vid hans bord.",
@@ -330,7 +539,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inkräktare",
@@ -356,7 +569,16 @@
       {
        "sv": "Vargarna jagar bort en inkräktare från reviret.",
        "ja": "オオカミたちは{縄張|なわば}りから{侵入者|しんにゅうしゃ}を{追|お}い{払|はら}います。"
+      },
+      {
+       "sv": "Hunden skällde på inkräktarna vid grinden.",
+       "ja": "{犬|いぬ}は{門|もん}のところの{侵入者|しんにゅうしゃ}たちにほえました。"
       }
+     ],
+     "collocations": [
+      "jaga bort en inkräktare",
+      "en inkräktare i reviret",
+      "inkräktare i huset"
      ],
      "explanation": {
       "sv": "En inkräktare är någon som tar sig in där den inte är välkommen. I naturen är det ofta ett djur av samma art som kommer in i ett revir. Ordet används också om människor och länder, till exempel om en inkräktare i ett hus.",
@@ -371,7 +593,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hotfull",
@@ -396,7 +622,16 @@
       {
        "sv": "Svanen ser hotfull ut när den lyfter vingarna.",
        "ja": "ハクチョウは{翼|つばさ}を{持|も}ち{上|あ}げると{威嚇|いかく}しているように{見|み}えます。"
+      },
+      {
+       "sv": "Mörka, hotfulla moln drog in över sjön.",
+       "ja": "{暗|くら}く{不気味|ぶきみ}な{雲|くも}が{湖|みずうみ}の{上|うえ}に{広|ひろ}がってきました。"
       }
+     ],
+     "collocations": [
+      "se hotfull ut",
+      "en hotfull röst",
+      "hotfulla moln"
      ],
      "explanation": {
       "sv": "Den som är hotfull visar att den kan bli farlig. Ett djur kan se hotfullt ut när det gör sig stort, visar tänderna eller sänker hornen. Man kan också tala om en hotfull röst eller ett hotfullt mörkt moln.",
@@ -411,7 +646,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jaga-bort",
@@ -454,7 +693,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
