@@ -1,11 +1,11 @@
 {
  "id": "m.fastningens-forsvar",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-03",
  "titleSv": "Fästningens försvar",
  "titleJa": "{要塞|ようさい}の{守|まも}り",
- "descriptionSv": "Fästningens försvar: fästning, försvara, försvarare, garnison, vakt, vaktpost, vakthållning, utkik, bågskytt, armborst, båge, skottglugg, proviant, försvarsverk, hålla stånd, slå tillbaka och motstånd.",
- "descriptionJa": "{要塞|ようさい}の{守|まも}り：{要塞|ようさい}、{守|まも}る、{守|まも}る{側|がわ}の{人|ひと}、{守備隊|しゅびたい}、{番人|ばんにん}、{歩哨|ほしょう}、{警備|けいび}、{見張|みは}り、{弓兵|きゅうへい}、{弩|いしゆみ}、{弓|ゆみ}、{矢狭間|やざま}、{糧食|りょうしょく}、{防御施設|ぼうぎょしせつ}、{持|も}ちこたえる、{撃退|げきたい}する、{抵抗|ていこう}。",
+ "descriptionSv": "Lär dig hur en garnison försvarade en fästning: hur vakthållningen fungerade, vilka vapen man använde från murarna och varför mat och vatten avgjorde hur länge man kunde hålla stånd.",
+ "descriptionJa": "{守備隊|しゅびたい}がどのように{要塞|ようさい}を{守|まも}ったか、つまり{見張|みは}りがどのように{行|おこな}われたか、{城壁|じょうへき}からどんな{武器|ぶき}を{使|つか}ったか、そしてなぜ{食料|しょくりょう}と{水|みず}がどれだけ{持|も}ちこたえられるかを{決|き}めたのかを{学|まな}びます。",
  "categoryId": "R04-A02-T02",
  "tags": [
   "historia",
@@ -97,7 +97,7 @@
    "Soldaterna delade upp dygnet mellan sig och gick vakt i tur och ordning. En vaktpost stod vid varje port, och högst upp i tornet höll en soldat utkik. Vakthållningen var som hårdast på natten, eftersom en fiende gärna anföll i mörkret.",
    "Uppe på muren stod bågskyttarna. Genom skottgluggarna sköt de sina pilar mot fienden, men själva var de väl skyddade bakom stenen. Några soldater hade armborst, som var starkare än en vanlig båge och kunde skjuta genom en rustning.",
    "Inför en belägring var det viktigt att samla proviant. Garnisonen fyllde förråden med mat och dryck, för ingenting kunde komma in när fienden väl hade omringat fästningen. Den som hade mest mat och vatten kunde göra motstånd längst.",
-   "Försvararna slog tillbaka fiendens anfall gång på gång. Så länge murarna höll och maten räckte kunde garnisonen fortsätta att hålla stånd. Till slut fick fienden ofta ge upp och dra sig tillbaka."
+   "Försvararna slog tillbaka fiendens anfall gång på gång. Så länge murarna höll och maten räckte kunde garnisonen fortsätta att hålla stånd. Ibland fick fienden till slut ge upp och dra sig tillbaka."
   ],
   "questions": [
    {
@@ -165,9 +165,24 @@
    }
   ],
   "factSources": [
-   "Garnison, vakthållning, utkik och vaktpost som delar av fästningsförsvar; proviant (förråd av mat och dryck) avgörande under belägring.",
-   "Bågskyttar och armborst som försvarsvapen från muren; armborst kraftigare men långsammare att ladda än pilbåge, kunde gå genom rustning.",
-   "En försvarare innanför starka försvarsverk hade stor fördel mot en större anfallande styrka; begreppen hålla stånd och slå tillbaka."
+   {
+    "text": "En fästning försvarades av en garnison som höll vakt dygnet runt. Förråd av mat och dryck var avgörande under en belägring.",
+    "source": "Nationalencyklopedin, ”fästning” och ”belägring”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Armborst var kraftigare men långsammare att ladda än en vanlig pilbåge och kunde tränga igenom rustningar.",
+    "source": "Nationalencyklopedin, ”armborst”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En försvarare bakom starka försvarsverk hade stor fördel mot en större anfallande styrka.",
+    "source": "Nationalencyklopedin, ”fästning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +193,6 @@
    "Hur skyddar man viktiga byggnader i dag, utan murar och torn?",
    "Vad betyder det att hålla stånd? Kan du ge ett exempel från i dag?"
   ]
- }
+ },
+ "standard": 2
 }
