@@ -44,9 +44,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Somna in betyder att någon dör lugnt och stilla, som om hen bara somnar. Man säger det ofta om gamla människor.",
+      "ja": "「somna in」は、まるで{眠|ねむ}るように{静|しず}かに{亡|な}くなることです。お{年寄|としよ}りについてよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.efterlevande",
@@ -72,6 +80,10 @@
       {
        "sv": "De efterlevande fick hjälp av en präst.",
        "ja": "{遺族|いぞく}は{牧師|ぼくし}の{支|ささ}えを{受|う}けました。"
+      },
+      {
+       "sv": "Banken skickade ett brev till de närmast efterlevande.",
+       "ja": "{銀行|ぎんこう}は{最|もっと}も{近|ちか}い{遺族|いぞく}に{手紙|てがみ}を{送|おく}りました。"
       }
      ],
      "explanation": {
@@ -85,9 +97,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "de efterlevande",
+      "närmast efterlevande",
+      "efterlevande make"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dödsannons",
@@ -128,7 +149,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.begravningsbyrå",
@@ -165,7 +190,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kista",
@@ -201,9 +230,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kista.2",
+     "ja": "（ふた{付|つ}きの）{大|おお}きな{木箱|きばこ}",
+     "defSv": "En stor låda av trä med lock, där man förr hade kläder och andra saker.",
+     "defJa": "{昔|むかし}、{服|ふく}などを{入|い}れておいた、ふたのついた{大|おお}きな{木|き}の{箱|はこ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det står en gammal kista hemma hos mormor.",
+       "ja": "{祖母|そぼ}の{家|いえ}に{古|ふる}い{木箱|きばこ}があります。"
+      }
+     ],
+     "labelSv": "låda",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.aska",
@@ -231,10 +284,6 @@
        "ja": "{火|ひ}が{消|き}えると、{灰|はい}しか{残|のこ}っていませんでした。"
       }
      ],
-     "usageNote": {
-      "sv": "Det som blir kvar när man har kremerat någon kallas också aska.",
-      "ja": "{火葬|かそう}の{後|あと}に{残|のこ}る{遺灰|いはい}も「aska」と{言|い}います。"
-     },
      "tags": [
       "familj",
       "sorg",
@@ -242,9 +291,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "pulver",
+     "order": 1
+    },
+    {
+     "id": "s.aska.2",
+     "ja": "{遺灰|いはい}",
+     "defSv": "Det som blir kvar av en död människa när kroppen har bränts.",
+     "defJa": "{亡|な}くなった{人|ひと}の{体|からだ}を{焼|や}いた{後|あと}に{残|のこ}るもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Familjen tog hand om askan efter morfar.",
+       "ja": "{家族|かぞく}は{祖父|そふ}の{遺灰|いはい}を{引|ひ}き{取|と}りました。"
+      }
+     ],
+     "labelSv": "efter döden",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kremera",
@@ -272,6 +346,10 @@
       {
        "sv": "Hon ville bli kremerad efter sin död.",
        "ja": "{彼女|かのじょ}は{死後|しご}、{火葬|かそう}されることを{望|のぞ}んでいました。"
+      },
+      {
+       "sv": "Morfar kremerades en vecka efter begravningen.",
+       "ja": "{祖父|そふ}は{葬式|そうしき}の1{週間後|しゅうかんご}に{火葬|かそう}されました。"
       }
      ],
      "explanation": {
@@ -289,9 +367,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "När man har kremerat någon lägger man askan i en urna.",
+      "ja": "{火葬|かそう}の{後|あと}、{遺灰|いはい}を urna（{骨壺|こつつぼ}）に{入|い}れます。"
+     },
+     "collocations": [
+      "bli kremerad",
+      "vilja bli kremerad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.urna",
@@ -327,7 +417,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.urna.2",
@@ -352,9 +443,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.urna.3",
+     "ja": "{投票箱|とうひょうばこ}",
+     "defSv": "En låda där man lägger sin röst när man röstar i ett val.",
+     "defJa": "{選挙|せんきょ}で{投票|とうひょう}するとき、{票|ひょう}を{入|い}れる{箱|はこ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon lade sin röst i urnan.",
+       "ja": "{彼女|かのじょ}は{投票箱|とうひょうばこ}に{票|ひょう}を{入|い}れました。"
+      }
+     ],
+     "labelSv": "val",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.grav",
@@ -391,7 +506,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kyrkogård",
@@ -428,7 +547,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gravsten",
@@ -465,7 +588,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minneslund",
@@ -491,6 +618,10 @@
       {
        "sv": "Hennes aska finns i minneslunden.",
        "ja": "{彼女|かのじょ}の{遺灰|いはい}は{共同|きょうどう}の{散骨場|さんこつじょう}にあります。"
+      },
+      {
+       "sv": "Vi tände ett ljus i minneslunden.",
+       "ja": "{私|わたし}たちは{共同|きょうどう}の{散骨場|さんこつじょう}でろうそくをともしました。"
       }
      ],
      "explanation": {
@@ -504,9 +635,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i minneslunden",
+      "minneslunden på kyrkogården",
+      "välja minneslund"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.krans",
@@ -543,7 +683,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minnesstund",
@@ -569,6 +713,10 @@
       {
        "sv": "Efter begravningen blev det minnesstund hemma hos mormor.",
        "ja": "{葬式|そうしき}の{後|あと}、{祖母|そぼ}の{家|いえ}で{故人|こじん}を{偲|しの}ぶ{会|かい}がありました。"
+      },
+      {
+       "sv": "Hela skolan samlades till en minnesstund.",
+       "ja": "{学校|がっこう}{全体|ぜんたい}が{追悼|ついとう}の{集|つど}いに{集|あつ}まりました。"
       }
      ],
      "explanation": {
@@ -582,9 +730,22 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Under minnesstunden kan någon läsa minnesord, alltså en kort text om den som har dött.",
+      "ja": "{偲|しの}ぶ{会|かい}では、{誰|だれ}かが minnesord（{追悼|ついとう}の{言葉|ことば}）、つまり{故人|こじん}についての{短|みじか}い{文章|ぶんしょう}を{読|よ}むことがあります。"
+     },
+     "collocations": [
+      "ha minnesstund",
+      "bjuda på minnesstund",
+      "minnesstund efter begravningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minnesord",
@@ -610,6 +771,10 @@
       {
        "sv": "Pappa läste minnesord som han hade skrivit själv.",
        "ja": "{父|ちち}は{自分|じぶん}で{書|か}いた{追悼|ついとう}の{言葉|ことば}を{読|よ}みました。"
+      },
+      {
+       "sv": "I tidningen stod det fina minnesord om henne.",
+       "ja": "{新聞|しんぶん}に{彼女|かのじょ}への{心|こころ}のこもった{追悼文|ついとうぶん}が{載|の}っていました。"
       }
      ],
      "explanation": {
@@ -623,9 +788,22 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Minnesord läser man ofta vid begravningen eller under minnesstunden efteråt.",
+      "ja": "{追悼|ついとう}の{言葉|ことば}は、{葬式|そうしき}やその{後|あと}の minnesstund（{故人|こじん}を{偲|しの}ぶ{会|かい}）でよく{読|よ}まれます。"
+     },
+     "collocations": [
+      "skriva minnesord",
+      "läsa minnesord",
+      "minnesord i tidningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

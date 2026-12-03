@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.möhippa",
@@ -82,7 +86,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.svensexa",
@@ -125,7 +133,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tärna",
@@ -161,7 +173,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.tärna.2",
@@ -183,9 +196,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.marskalk",
@@ -211,6 +229,10 @@
       {
        "sv": "Marskalken hade ringarna i fickan.",
        "ja": "ベストマンが{指輪|ゆびわ}をポケットに{入|い}れていました。"
+      },
+      {
+       "sv": "Oskar bad sin bror att vara marskalk.",
+       "ja": "オスカルは{弟|おとうと}にベストマンを{頼|たの}みました。"
       }
      ],
      "labelSv": "bröllop",
@@ -225,9 +247,60 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara marskalk",
+      "brudgummens marskalk",
+      "marskalken och tärnan"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.marskalk.2",
+     "ja": "（{式典|しきてん}などの）{案内係|あんないがかり}、{進行係|しんこうがかり}",
+     "defSv": "En person som visar vägen och ser till att allt går bra vid en stor fest eller ceremoni.",
+     "defJa": "{大|おお}きなパーティーや{式|しき}で、{道|みち}を{案内|あんない}し、すべてがうまく{進|すす}むようにする{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Två marskalkar gick först och visade gästerna var de skulle sitta.",
+       "ja": "{二人|ふたり}の{案内係|あんないがかり}が{先|さき}に{立|た}って、お{客|きゃく}さんに{席|せき}を{案内|あんない}しました。"
+      }
+     ],
+     "labelSv": "ceremoni",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
+    },
+    {
+     "id": "s.marskalk.3",
+     "ja": "{元帥|げんすい}",
+     "defSv": "I vissa länder: en av de högsta cheferna i ett krig.",
+     "defJa": "いくつかの{国|くに}で、{戦争|せんそう}のときのいちばん{上|うえ}の{指揮官|しきかん}の{一人|ひとり}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han var marskalk i kriget.",
+       "ja": "{彼|かれ}は{戦争|せんそう}で{元帥|げんすい}を{務|つと}めました。"
+      }
+     ],
+     "labelSv": "militär",
+     "tags": [
+      "historia"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.borgerlig-vigsel",
@@ -253,6 +326,10 @@
       {
        "sv": "De valde en borgerlig vigsel i en park.",
        "ja": "{二人|ふたり}は{公園|こうえん}での{民事婚|みんじこん}を{選|えら}びました。"
+      },
+      {
+       "sv": "Efter den borgerliga vigseln åt alla middag tillsammans.",
+       "ja": "{民事婚|みんじこん}の{後|あと}、みんなで{一緒|いっしょ}に{夕食|ゆうしょく}を{食|た}べました。"
       }
      ],
      "explanation": {
@@ -266,9 +343,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en borgerlig vigsel i stadshuset",
+      "gifta sig borgerligt",
+      "välja borgerlig vigsel"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vigselförrättare",
@@ -294,6 +380,10 @@
       {
        "sv": "Vigselförrättaren frågade om de ville gifta sig med varandra.",
        "ja": "{司式者|ししきしゃ}は、お{互|たが}いと{結婚|けっこん}したいかどうかを{二人|ふたり}に{尋|たず}ねました。"
+      },
+      {
+       "sv": "Deras vigselförrättare var en vän till familjen.",
+       "ja": "{二人|ふたり}の{司式者|ししきしゃ}は{家族|かぞく}の{友人|ゆうじん}でした。"
       }
      ],
      "explanation": {
@@ -307,9 +397,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara vigselförrättare",
+      "en borgerlig vigselförrättare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.brudbukett",
@@ -350,7 +448,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.växla-ringar",
@@ -391,7 +493,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bröllopsmiddag",
@@ -428,7 +534,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-tal",
@@ -469,7 +579,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.toastmaster",
@@ -495,6 +609,10 @@
       {
        "sv": "Toastmastern var både snabb och rolig.",
        "ja": "{司会者|しかいしゃ}はてきぱきしていて、おもしろい{人|ひと}でした。"
+      },
+      {
+       "sv": "Min bror var toastmaster på bröllopet.",
+       "ja": "{兄|あに}が{結婚式|けっこんしき}の{司会|しかい}をしました。"
       }
      ],
      "explanation": {
@@ -508,9 +626,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara toastmaster",
+      "säga till toastmastern",
+      "toastmaster på bröllopet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bröllopstårta",
@@ -547,7 +674,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.brudvals",
@@ -584,7 +715,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

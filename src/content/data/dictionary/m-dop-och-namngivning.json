@@ -28,10 +28,6 @@
        "ja": "{牧師|ぼくし}は{先週|せんしゅう}の{日曜日|にちようび}にエルサに{洗礼|せんれい}を{授|さず}けました。"
       }
      ],
-     "usageNote": {
-      "sv": "Man kan också döpa något till ett namn, till exempel: Vi döpte hunden till Max.",
-      "ja": "「döpa ... till」で「〜を…と{名|な}づける」という{意味|いみ}にもなります。{例|れい}：Vi döpte hunden till Max.（{犬|いぬ}をマックスと{名|な}づけた）"
-     },
      "frame": {
       "subject": "Prästen",
       "complement": "barnet"
@@ -43,9 +39,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "dop",
+     "order": 1
+    },
+    {
+     "id": "s.döpa.2",
+     "ja": "（〜と）{名|な}づける",
+     "defSv": "Ge ett namn till ett djur eller en sak.",
+     "defJa": "{動物|どうぶつ}や{物|もの}に{名前|なまえ}をつける。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi döpte hunden till Max.",
+       "ja": "{私|わたし}たちは{犬|いぬ}をマックスと{名|な}づけました。"
+      }
+     ],
+     "labelSv": "ge namn",
+     "usageNote": {
+      "sv": "Man säger döpa något till ett namn.",
+      "ja": "「döpa ... till ～」（…を～と{名|な}づける）の{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dop",
@@ -82,7 +107,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dopfunt",
@@ -108,6 +137,10 @@
       {
        "sv": "Föräldrarna stod med barnet vid dopfunten.",
        "ja": "{両親|りょうしん}は{子|こ}どもを{抱|だ}いて{洗礼盤|せんれいばん}のそばに{立|た}っていました。"
+      },
+      {
+       "sv": "Dopfunten i kyrkan är mycket gammal.",
+       "ja": "その{教会|きょうかい}の{洗礼盤|せんれいばん}はとても{古|ふる}いです。"
       }
      ],
      "explanation": {
@@ -121,9 +154,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vid dopfunten",
+      "en dopfunt av sten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dopklänning",
@@ -164,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dopfest",
@@ -201,7 +246,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gudförälder",
@@ -242,7 +291,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gudbarn",
@@ -279,7 +332,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dopgåva",
@@ -316,7 +373,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.namnge",
@@ -359,7 +420,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.namngivning",
@@ -385,6 +450,10 @@
       {
        "sv": "Namngivningen är viktig i alla kulturer.",
        "ja": "{命名|めいめい}はどの{文化|ぶんか}でも{大切|たいせつ}なことです。"
+      },
+      {
+       "sv": "Namngivningen av barnet tog lång tid.",
+       "ja": "{子|こ}どもの{命名|めいめい}には{長|なが}い{時間|じかん}がかかりました。"
       }
      ],
      "explanation": {
@@ -398,9 +467,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Namngivning är substantivet till verbet namnge. Man säger att man namnger ett barn, men att namngivningen tog lång tid.",
+      "ja": "「namngivning」は{動詞|どうし}「namnge（{名前|なまえ}をつける）」の{名詞|めいし}です。「{子|こ}どもに{名前|なまえ}をつける」は namnge ett barn、「{命名|めいめい}に{時間|じかん}がかかった」は namngivningen tog lång tid と{言|い}います。"
+     },
+     "collocations": [
+      "barnets namngivning",
+      "namngivning av gator"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.namnceremoni",
@@ -426,6 +507,10 @@
       {
        "sv": "I stället för ett dop hade de en namnceremoni i trädgården.",
        "ja": "{二人|ふたり}は{洗礼|せんれい}の{代|か}わりに、{庭|にわ}で{命名式|めいめいしき}をしました。"
+      },
+      {
+       "sv": "Vi är bjudna på en namnceremoni på lördag.",
+       "ja": "{土曜日|どようび}に{命名式|めいめいしき}に{招|まね}かれています。"
       }
      ],
      "explanation": {
@@ -439,9 +524,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha en namnceremoni",
+      "namnceremoni i stället för dop"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.namnförslag",
@@ -476,9 +569,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett namnförslag är ett namn som man kan välja, men som ingen har bestämt än. Föräldrar som väntar barn skriver ofta en lista med namnförslag.",
+      "ja": "「namnförslag」は、{選|えら}ぶことができるけれど、まだ{誰|だれ}も{決|き}めていない{名前|なまえ}です。{子|こ}どもが{生|う}まれる{前|まえ}の{親|おや}は、よく{名前|なまえ}の{候補|こうほ}のリストを{作|つく}ります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tilltalsnamn",
@@ -504,6 +605,10 @@
       {
        "sv": "Hon heter Anna Maria, men hennes tilltalsnamn är Maria.",
        "ja": "{彼女|かのじょ}の{名前|なまえ}はアンナ・マリアですが、ふだんはマリアと{呼|よ}ばれています。"
+      },
+      {
+       "sv": "Vilket av dina förnamn är ditt tilltalsnamn?",
+       "ja": "あなたの{名前|なまえ}のうち、ふだん{使|つか}う{名前|なまえ}はどれですか。"
       }
      ],
      "explanation": {
@@ -517,9 +622,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "mitt tilltalsnamn",
+      "skriva sitt tilltalsnamn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dubbelnamn",
@@ -554,9 +667,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett dubbelnamn består av två namn, oftast två efternamn efter varandra. Det är vanligt när föräldrarna har olika efternamn och barnet ska få båda.",
+      "ja": "「dubbelnamn」は{二|ふた}つの{名前|なまえ}でできた{名前|なまえ}で、たいていは{名字|みょうじ}を{二|ふた}つ{並|なら}べたものです。{両親|りょうしん}の{名字|みょうじ}が{違|ちが}っていて、{子|こ}どもに{両方|りょうほう}をつけたいときによく{使|つか}われます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.uppkalla",
@@ -584,6 +705,10 @@
       {
        "sv": "De uppkallade sin dotter efter mormor.",
        "ja": "{二人|ふたり}は{娘|むすめ}を{祖母|そぼ}にちなんで{名|な}づけました。"
+      },
+      {
+       "sv": "Elsa är uppkallad efter sin mormor.",
+       "ja": "エルサは{祖母|そぼ}にちなんで{名|な}づけられました。"
       }
      ],
      "explanation": {
@@ -607,9 +732,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Uppkalla efter säger man om föräldrarna som väljer namnet. Om barnet säger man att det heter efter någon: Elsa heter efter sin mormor.",
+      "ja": "「uppkalla efter」は{名前|なまえ}を{選|えら}ぶ{親|おや}について{言|い}います。{子|こ}どもについては「heta efter（〜にちなんだ{名前|なまえ}である）」と{言|い}います：Elsa heter efter sin mormor.（エルサは{祖母|そぼ}にちなんだ{名前|なまえ}だ）"
+     },
+     "collocations": [
+      "uppkalla efter någon",
+      "vara uppkallad efter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
