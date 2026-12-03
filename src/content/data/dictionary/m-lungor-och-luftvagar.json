@@ -26,6 +26,7 @@
        "ja": "{喫煙|きつえん}は{肺|はい}を{傷|いた}めます。"
       }
      ],
+     "labelSv": "organ",
      "tags": [
       "kropp",
       "organ"
@@ -33,8 +34,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.lunga.2",
+     "ja": "（{町|まち}の）{緑地|りょくち}、{緑|みどり}の{肺|はい}",
+     "defSv": "En stor park eller ett grönt område i en stad, där man kan andas frisk luft.",
+     "defJa": "{町|まち}の{中|なか}の{大|おお}きな{公園|こうえん}や{緑|みどり}の{多|おお}い{場所|ばしょ}。きれいな{空気|くうき}が{吸|す}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Parken är stadens gröna lunga.",
+       "ja": "その{公園|こうえん}は{町|まち}の{緑|みどり}の{肺|はい}です。"
+      }
+     ],
+     "labelSv": "park",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.luftväg",
@@ -70,7 +93,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.svalg",
@@ -96,8 +123,13 @@
       {
        "sv": "Läkaren tittar i svalget.",
        "ja": "{医者|いしゃ}がのどの{奥|おく}を{見|み}ます。"
+      },
+      {
+       "sv": "Hon har ett rött och svullet svalg.",
+       "ja": "{彼女|かのじょ}は{咽頭|いんとう}が{赤|あか}く{腫|は}れています。"
       }
      ],
+     "labelSv": "hals",
      "explanation": {
       "sv": "Svalget är det rum längst bak i munnen och näsan, där vägen för luft och vägen för mat möts. Därifrån går luften vidare ner i luftstrupen och maten ner mot magen. När läkaren säger att man ska säga a och tittar in i munnen, tittar hon på svalget. I vardagen säger man oftast halsen.",
       "ja": "「svalg」は{口|くち}と{鼻|はな}のいちばん{奥|おく}にある{空間|くうかん}で、{空気|くうき}の{通|とお}り{道|みち}と{食|た}べ{物|もの}の{通|とお}り{道|みち}が{出会|であ}うところです。そこから{空気|くうき}は{気管|きかん}へ、{食|た}べ{物|もの}は{胃|い}のほうへ{進|すす}みます。{医者|いしゃ}が「あー」と{言|い}わせて{口|くち}の{中|なか}を{見|み}るとき、ここを{見|み}ています。ふだんはたいてい「halsen（のど）」と{言|い}います。"
@@ -108,9 +140,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "rött svalg",
+      "ont i svalget",
+      "titta i svalget"
+     ]
+    },
+    {
+     "id": "s.svalg.2",
+     "ja": "{深|ふか}い{割|わ}れ{目|め}、{深|ふか}い{溝|みぞ}",
+     "defSv": "En mycket djup och smal öppning i marken. Man säger det också om en stor skillnad mellan människor.",
+     "defJa": "{地面|じめん}にある、とても{深|ふか}くて{細|ほそ}い{割|わ}れ{目|め}。{人|ひと}と{人|ひと}の{間|あいだ}の{大|おお}きな{違|ちが}いにも{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Mellan de två grupperna fanns ett djupt svalg.",
+       "ja": "{二|ふた}つのグループの{間|あいだ}には{深|ふか}い{溝|みぞ}がありました。"
+      }
+     ],
+     "labelSv": "djup öppning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.struphuvud",
@@ -136,6 +195,10 @@
       {
        "sv": "Struphuvudet syns framtill på mäns hals.",
        "ja": "{喉頭|こうとう}は{男性|だんせい}ののどの{前|まえ}に{見|み}えます。"
+      },
+      {
+       "sv": "Stämbanden sitter inne i struphuvudet.",
+       "ja": "{声帯|せいたい}は{喉頭|こうとう}の{中|なか}にあります。"
       }
      ],
      "explanation": {
@@ -148,9 +211,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "struphuvudet sitter i halsen",
+      "stämbanden i struphuvudet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stämband",
@@ -186,7 +257,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.luftstrupe",
@@ -212,6 +287,10 @@
       {
        "sv": "Maten hamnade i luftstrupen.",
        "ja": "{食|た}べ{物|もの}が{気管|きかん}に{入|はい}りました。"
+      },
+      {
+       "sv": "Han fick en bit äpple i luftstrupen och kunde inte andas.",
+       "ja": "{彼|かれ}はリンゴのかけらが{気管|きかん}に{入|はい}って、{息|いき}ができなくなりました。"
       }
      ],
      "explanation": {
@@ -224,9 +303,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få något i luftstrupen",
+      "maten hamnade i luftstrupen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.luftrör",
@@ -262,7 +349,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lungblåsa",
@@ -288,6 +379,10 @@
       {
        "sv": "Lungorna har flera hundra miljoner lungblåsor.",
        "ja": "{肺|はい}には{何億|なんおく}もの{肺胞|はいほう}があります。"
+      },
+      {
+       "sv": "I lungblåsorna går syret över till blodet.",
+       "ja": "{肺胞|はいほう}で{酸素|さんそ}が{血液|けつえき}に{移|うつ}ります。"
       }
      ],
      "explanation": {
@@ -300,9 +395,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lungblåsorna i lungorna",
+      "syret går över i lungblåsorna"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mellangärde",
@@ -328,6 +431,10 @@
       {
        "sv": "Sångare andas med mellangärdet.",
        "ja": "{歌手|かしゅ}は{横隔膜|おうかくまく}で{呼吸|こきゅう}します。"
+      },
+      {
+       "sv": "När man andas in drar mellangärdet ihop sig och går nedåt.",
+       "ja": "{息|いき}を{吸|す}うとき、{横隔膜|おうかくまく}が{縮|ちぢ}んで{下|さ}がります。"
       }
      ],
      "explanation": {
@@ -340,9 +447,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "andas med mellangärdet",
+      "mellangärdet drar ihop sig"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bihåla",
@@ -368,6 +483,10 @@
       {
        "sv": "Hon har ont i bihålorna när hon är sjuk.",
        "ja": "{彼女|かのじょ}は{病気|びょうき}のとき{副鼻腔|ふくびくう}が{痛|いた}みます。"
+      },
+      {
+       "sv": "Han har ont i bihålorna och i pannan.",
+       "ja": "{彼|かれ}は{副鼻腔|ふくびくう}とおでこが{痛|いた}いです。"
       }
      ],
      "explanation": {
@@ -380,9 +499,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ont i bihålorna",
+      "bihåleinflammation",
+      "täppta bihålor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.astma",
@@ -418,7 +546,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.inhalator",
@@ -444,6 +576,10 @@
       {
        "sv": "Hon har alltid sin inhalator med sig.",
        "ja": "{彼女|かのじょ}はいつも{吸入器|きゅうにゅうき}を{持|も}ち{歩|ある}いています。"
+      },
+      {
+       "sv": "Efter medicinen från inhalatorn kunde hon andas lättare.",
+       "ja": "{吸入器|きゅうにゅうき}の{薬|くすり}を{使|つか}った{後|あと}、{彼女|かのじょ}は{楽|らく}に{息|いき}ができるようになりました。"
       }
      ],
      "explanation": {
@@ -456,9 +592,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta sin inhalator",
+      "använda inhalator",
+      "inhalator mot astma"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lunginflammation",
@@ -484,6 +629,10 @@
       {
        "sv": "Morfar fick lunginflammation och var på sjukhus i en vecka.",
        "ja": "おじいさんは{肺炎|はいえん}になって、1{週間|しゅうかん}{入院|にゅういん}しました。"
+      },
+      {
+       "sv": "Hon låg hemma med lunginflammation i två veckor.",
+       "ja": "{彼女|かのじょ}は{肺炎|はいえん}で{二週間|にしゅうかん}{家|いえ}で{寝|ね}ていました。"
       }
      ],
      "explanation": {
@@ -496,9 +645,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få lunginflammation",
+      "ligga med lunginflammation",
+      "behandla lunginflammation"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lungkapacitet",
@@ -524,6 +682,10 @@
       {
        "sv": "Simmare har stor lungkapacitet.",
        "ja": "{水泳|すいえい}{選手|せんしゅ}は{肺活量|はいかつりょう}が{大|おお}きいです。"
+      },
+      {
+       "sv": "Att simma ökar lungkapaciteten.",
+       "ja": "{泳|およ}ぐと{肺活量|はいかつりょう}が{増|ふ}えます。"
       }
      ],
      "explanation": {
@@ -536,9 +698,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "stor lungkapacitet",
+      "öka sin lungkapacitet",
+      "mäta lungkapaciteten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rökare",
@@ -574,7 +745,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -483,6 +483,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - fakta kontrollerade ur minnet: CPK-färgerna och VSEPR, farosymbolernas exakta namn (Kemikalieinspektionen), päronestrar (propyl- och hexylacetat), papper antänds vid cirka 230 °C, läsk pH 2,5–3,5; "fluor finns i tandkräm" står kvar som vardaglig benämning (faktaraden säger fluorid)
   - japanskan i nya betydelser och förklaringar är AI-utkast
 
+- **B6 Kroppen & sinnena (R02-A01), svenska:**
+  - nya betydelser att granska: *rak i ryggen* (stolt; kanske bara *rakryggad* i SO), *vicka* (vikariera, vardagligt), *styrka* (grupp poliser; definitionen nämner inte militär), *döv* (utan känsel), *stickig* (irriterad), *halta* (om en jämförelse, C1), *snegla på* (ha som förebild), *uppblåst* (mallig, utan registermarkering), *hjärtslag* (plötslig död), *förmak* (förrum), *svalg* (klyfta), *galla* (bitter ilska), *iaktta* (följa regler)
+  - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
+  - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
+- **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
 - **B6 Biologi (R06-A05, 2026-12-03):**
   - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
   - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
