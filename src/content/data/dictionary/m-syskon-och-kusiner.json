@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lillasyster",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.halvsyskon",
@@ -109,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.helsyskon",
@@ -135,6 +147,10 @@
       {
        "sv": "Vi är helsyskon, men vi är inte alls lika.",
        "ja": "{私|わたし}たちは{両親|りょうしん}が{同|おな}じきょうだいですが、まったく{似|に}ていません。"
+      },
+      {
+       "sv": "Jag har två helsyskon och en halvbror.",
+       "ja": "{私|わたし}には{両親|りょうしん}が{同|おな}じきょうだいが{二人|ふたり}と、{片方|かたほう}の{親|おや}だけが{同|おな}じ{兄弟|きょうだい}が{一人|ひとり}います。"
       }
      ],
      "explanation": {
@@ -148,9 +164,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara helsyskon",
+      "helsyskon och halvsyskon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syskonskara",
@@ -176,6 +200,10 @@
       {
        "sv": "Hon kommer från en stor syskonskara med sex barn.",
        "ja": "{彼女|かのじょ}は6{人|にん}きょうだいの{大家族|だいかぞく}の{出身|しゅっしん}です。"
+      },
+      {
+       "sv": "I syskonskaran var hon den enda flickan.",
+       "ja": "きょうだいの{中|なか}で、{女|おんな}の{子|こ}は{彼女|かのじょ}だけでした。"
       }
      ],
      "explanation": {
@@ -189,9 +217,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en stor syskonskara",
+      "en syskonskara på fem"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syskonkärlek",
@@ -226,9 +262,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Syskonkärlek är den kärlek som finns mellan bröder och systrar. Syskon kan ibland vara arga på varandra men ändå tycka om och hjälpa varandra.",
+      "ja": "「syskonkärlek」は、{兄弟|きょうだい}や{姉妹|しまい}の{間|あいだ}にある{愛情|あいじょう}です。きょうだいはときどきお{互|たが}いに{怒|おこ}ることがありますが、それでも{相手|あいて}を{大切|たいせつ}に{思|おも}い、{助|たす}け{合|あ}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syskonbråk",
@@ -265,7 +309,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bråka",
@@ -304,9 +352,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "gräla"
+    },
+    {
+     "id": "s.bråka.2",
+     "ja": "（{機械|きかい}などの）{調子|ちょうし}が{悪|わる}い",
+     "defSv": "Inte fungera som det ska, om till exempel en dator eller en bil.",
+     "defJa": "コンピューターや{車|くるま}などが、ちゃんと{動|うご}かない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Datorn har bråkat hela dagen.",
+       "ja": "コンピューターが{一日中|いちにちじゅう}{調子|ちょうし}が{悪|わる}いです。"
+      }
+     ],
+     "labelSv": "krångla",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.reta",
@@ -345,9 +416,50 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "på skoj"
+    },
+    {
+     "id": "s.reta.2",
+     "ja": "いらいらさせる",
+     "defSv": "Göra så att någon blir arg eller irriterad.",
+     "defJa": "{人|ひと}を{怒|おこ}らせたり、いらいらさせたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det retar mig att bussen alltid är sen.",
+       "ja": "バスがいつも{遅|おく}れるので、いらいらします。"
+      }
+     ],
+     "labelSv": "irritera",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
+    },
+    {
+     "id": "s.reta.3",
+     "ja": "（{目|め}・{肌|はだ}などを）{刺激|しげき}する",
+     "defSv": "Göra så att ögonen, näsan eller huden blir röd eller gör ont.",
+     "defJa": "{目|め}や{鼻|はな}、{肌|はだ}を{赤|あか}くしたり{痛|いた}くしたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Röken retar ögonen.",
+       "ja": "{煙|けむり}が{目|め}にしみます。"
+      }
+     ],
+     "labelSv": "kroppen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skvallra",
@@ -366,9 +478,9 @@
    "senses": [
     {
      "id": "s.skvallra.1",
-     "ja": "{告|つ}げ{口|ぐち}する、うわさ{話|ばなし}をする",
-     "defSv": "Berätta för en vuxen vad någon annan har gjort, eller prata om andra bakom deras rygg.",
-     "defJa": "{誰|だれ}かがしたことを{大人|おとな}に{言|い}いつけたり、{陰|かげ}で{人|ひと}のうわさをしたりする。",
+     "ja": "{告|つ}げ{口|ぐち}する",
+     "defSv": "Berätta för en vuxen eller en lärare vad någon annan har gjort.",
+     "defJa": "ほかの{人|ひと}がしたことを、{大人|おとな}や{先生|せんせい}に{言|い}いつける。",
      "concept": false,
      "examples": [
       {
@@ -386,9 +498,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "berätta"
+    },
+    {
+     "id": "s.skvallra.2",
+     "ja": "うわさ{話|ばなし}をする",
+     "defSv": "Prata om andra människor och deras liv när de inte är där.",
+     "defJa": "その{場|ば}にいない{人|ひと}や、その{人|ひと}の{生活|せいかつ}について{話|はな}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Grannarna skvallrar om alla som bor i huset.",
+       "ja": "{近所|きんじょ}の{人|ひと}たちは、その{建物|たてもの}に{住|す}んでいる{人|ひと}みんなのうわさ{話|ばなし}をします。"
+      }
+     ],
+     "labelSv": "prata om andra",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-parti-för",
@@ -415,6 +550,10 @@
       {
        "sv": "Mamma tog alltid parti för min lillasyster.",
        "ja": "{母|はは}はいつも{妹|いもうと}の{味方|みかた}をしました。"
+      },
+      {
+       "sv": "Jag vill inte ta parti för någon av dem.",
+       "ja": "{私|わたし}はどちらの{味方|みかた}もしたくありません。"
       }
      ],
      "explanation": {
@@ -431,9 +570,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta parti för någon",
+      "inte ta parti",
+      "ta parti i en fråga"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dela-rum",
@@ -474,7 +622,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ärva",
@@ -503,7 +655,7 @@
        "ja": "{私|わたし}は{兄|あに}の{服|ふく}を{全部|ぜんぶ}お{下|さ}がりでもらいました。"
       }
      ],
-     "labelSv": "få efter någon",
+     "labelSv": "kläder och saker",
      "frame": {
       "subject": "Hon"
      },
@@ -514,7 +666,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.ärva.2",
@@ -536,9 +689,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.ärva.3",
+     "ja": "{相続|そうぞく}する",
+     "defSv": "Få pengar eller saker efter någon som har dött.",
+     "defJa": "{亡|な}くなった{人|ひと}のお{金|かね}や{物|もの}をもらう。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon ärvde ett hus efter sin moster.",
+       "ja": "{彼女|かのじょ}はおばから{家|いえ}を{相続|そうぞく}しました。"
+      }
+     ],
+     "labelSv": "efter ett dödsfall",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.se-upp-till",
@@ -579,7 +756,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-ihop",
@@ -619,9 +800,54 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "stötta varandra",
+     "explanation": {
+      "sv": "Att hålla ihop betyder att en grupp stöttar varandra och inte går åt olika håll, särskilt när något är svårt. Man säger det ofta om syskon, familjer och lag.",
+      "ja": "「hålla ihop」は、グループのみんなが{支|ささ}え{合|あ}い、ばらばらにならないことです。{特|とく}に{何|なに}か{大変|たいへん}なことがあったときに{使|つか}います。きょうだいや{家族|かぞく}、チームについてよく{言|い}います。"
      }
+    },
+    {
+     "id": "s.hålla-ihop.2",
+     "ja": "（カップルが）{別|わか}れずにいる",
+     "defSv": "Fortsätta att vara ett par.",
+     "defJa": "{別|わか}れずに、カップルのままでいる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Mina föräldrar har hållit ihop i fyrtio år.",
+       "ja": "{私|わたし}の{両親|りょうしん}は40{年間|ねんかん}{連|つ}れ{添|そ}っています。"
+      }
+     ],
+     "labelSv": "som par",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
+    },
+    {
+     "id": "s.hålla-ihop.3",
+     "ja": "（{物|もの}を）まとめておく",
+     "defSv": "Göra så att flera saker sitter ihop.",
+     "defJa": "いくつかの{物|もの}がばらばらにならないようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ett snöre håller ihop papperen.",
+       "ja": "{紙|かみ}はひもでまとめてあります。"
+      }
+     ],
+     "labelSv": "sitta ihop",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syskonbarn",
@@ -647,11 +873,15 @@
       {
        "sv": "Jag har fem syskonbarn som jag älskar.",
        "ja": "{大好|だいす}きなおいとめいが5{人|にん}います。"
+      },
+      {
+       "sv": "Mitt äldsta syskonbarn har just börjat skolan.",
+       "ja": "{一番|いちばん}{上|うえ}のおい（めい）は、ちょうど{学校|がっこう}に{入|はい}ったところです。"
       }
      ],
      "explanation": {
-      "sv": "Syskonbarn är ett ord för både brorson, brorsdotter, systerson och systerdotter. Det är praktiskt när man vill prata om alla barn till sina syskon på en gång. Svenskan har alltså inga egna ord som motsvarar orden för en pojke och en flicka i den här relationen, utan bygger orden av bror, syster, son och dotter.",
-      "ja": "「syskonbarn」は、「brorson（{兄弟|きょうだい}の{息子|むすこ}）」「brorsdotter（{兄弟|きょうだい}の{娘|むすめ}）」「systerson（{姉妹|しまい}の{息子|むすこ}）」「systerdotter（{姉妹|しまい}の{娘|むすめ}）」をまとめて{言|い}う{言葉|ことば}です。きょうだいの{子|こ}ども{全員|ぜんいん}について{一度|いちど}に{話|はな}したいときに{便利|べんり}です。スウェーデン{語|ご}には「おい」「めい」にあたる{独立|どくりつ}した{語|ご}がなく、bror・syster・son・dotterを{組|く}み{合|あ}わせて{作|つく}ります。"
+      "sv": "Syskonbarn är ett ord för både brorson, brorsdotter, systerson och systerdotter. Det är praktiskt när man vill prata om alla barn till sina syskon på en gång. Ordet säger inte om barnet är en pojke eller en flicka.",
+      "ja": "「syskonbarn」は、brorson（{兄弟|きょうだい}の{息子|むすこ}）、brorsdotter（{兄弟|きょうだい}の{娘|むすめ}）、systerson（{姉妹|しまい}の{息子|むすこ}）、systerdotter（{姉妹|しまい}の{娘|むすめ}）をまとめて{言|い}う{言葉|ことば}です。きょうだいの{子|こ}どもみんなについて、まとめて{話|はな}したいときに{便利|べんり}です。この{言葉|ことば}は、{男|おとこ}の{子|こ}か{女|おんな}の{子|こ}かを{区別|くべつ}しません。"
      },
      "tags": [
       "familj",
@@ -660,9 +890,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "mina syskonbarn",
+      "få ett syskonbarn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syssling",
@@ -688,6 +926,10 @@
       {
        "sv": "Jag träffade min syssling för första gången på festen.",
        "ja": "パーティーで{初|はじ}めてまたいとこに{会|あ}いました。"
+      },
+      {
+       "sv": "Mina barn och min kusins barn är sysslingar.",
+       "ja": "{私|わたし}の{子|こ}どもと、いとこの{子|こ}どもは、またいとこ{同士|どうし}です。"
       }
      ],
      "explanation": {
@@ -701,9 +943,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "min syssling",
+      "kusiner och sysslingar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kusinträff",
@@ -740,7 +990,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
