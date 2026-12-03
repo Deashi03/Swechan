@@ -1,11 +1,11 @@
 {
  "id": "m.kroppens-immunforsvar",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Kroppens immunförsvar",
  "titleJa": "{体|からだ}の{免疫|めんえき}",
- "descriptionSv": "Kroppens immunförsvar: immunförsvar, antikropp, lymfkörtel, smitta, smittsam, dra på sig, inkubationstid, vaccin, vaccinera, immun, motståndskraft, antibiotika, bli frisk, tvätta händerna och försvagad.",
- "descriptionJa": "{体|からだ}の{免疫|めんえき}：{免疫|めんえき}、{抗体|こうたい}、リンパ{節|せつ}、うつす、うつる、かかる、{潜伏期間|せんぷくきかん}、ワクチン、ワクチンを{接種|せっしゅ}する、{免疫|めんえき}のある、{抵抗力|ていこうりょく}、{抗生物質|こうせいぶっしつ}、{治|なお}る、{手|て}を{洗|あら}う、{弱|よわ}った。",
+ "descriptionSv": "Lär dig förklara hur kroppen skyddar sig mot sjukdomar och hur smitta sprids. Du lär dig också prata om vaccin, medicin och hur man undviker att bli sjuk.",
+ "descriptionJa": "{体|からだ}がどのように{病気|びょうき}から{身|み}を{守|まも}るか、{感染|かんせん}がどう{広|ひろ}がるかを{説明|せつめい}できるようになります。ワクチンや{薬|くすり}、{病気|びょうき}にならないための{工夫|くふう}についても{話|はな}せるようになります。",
  "categoryId": "R02-A01-T05",
  "tags": [
   "kropp",
@@ -84,7 +84,7 @@
   "titleSv": "Förkylningarnas tid",
   "paragraphs": [
    "Det är november, och många i Leos klass har dragit på sig en förkylning. Läraren påminner alla om att tvätta händerna ofta.",
-   "– Förkylningar är smittsamma, säger hon. Den som är sjuk ska stanna hemma och inte smitta andra. Inkubationstiden är ett par dagar, så man kan smitta innan man känner sig sjuk.",
+   "– Förkylningar är smittsamma, säger hon. Den som är sjuk ska stanna hemma och inte smitta andra. Inkubationstiden är kort, ofta bara ungefär ett dygn, och man smittar mest när man precis har börjat känna sig sjuk.",
    "– Vårt immunförsvar skyddar oss. Det gör antikroppar och har lymfkörtlar, till exempel på halsen.",
    "Leo frågar om man kan få antibiotika mot förkylning. – Nej, det hjälper bara mot bakterier, inte virus, säger läraren.",
    "– Ett vaccin gör att kroppen bildar antikroppar. Många vaccinerar sig mot influensa varje höst. Efter vissa sjukdomar blir man immun.",
@@ -114,12 +114,12 @@
     "options": [
      "En vecka",
      "En månad",
-     "Ett par dagar",
-     "En timme"
+     "Ungefär ett dygn",
+     "Flera veckor"
     ],
     "correctIndex": 2,
-    "explanationSv": "Inkubationstiden är ett par dagar.",
-    "explanationJa": "{数日|すうじつ}です。"
+    "explanationSv": "Inkubationstiden är kort, ofta bara ungefär ett dygn.",
+    "explanationJa": "{潜伏期間|せんぷくきかん}は{短|みじか}く、たいてい{約|やく}1{日|にち}です。"
    },
    {
     "kind": "truefalse",
@@ -156,7 +156,24 @@
    }
   ],
   "factSources": [
-   "Antibiotika verkar mot bakterier men inte mot virus; vaccin får immunförsvaret att bilda antikroppar; en förkylning kan smitta innan symtomen märks, och handtvätt minskar smittspridningen (1177 Vårdguiden: immunförsvaret, förkylning; Folkhälsomyndigheten)."
+   {
+    "text": "Förkylning beror oftast på virus, och då hjälper inte antibiotika; det tar ofta bara ungefär ett dygn innan man märker symtomen, och förkylning smittar mest när symtomen börjar; handtvätt minskar smittan.",
+    "source": "1177: Förkylning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett vaccin får immunförsvaret att bilda antikroppar.",
+    "source": "1177: Så fungerar vaccin",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den som rekommenderas vaccin mot influensa bör vaccinera sig varje år.",
+    "source": "1177: Vaccination mot influensa",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +184,6 @@
    "Vad gör du för att få bättre motståndskraft?",
    "Stannar man hemma från jobbet när man är förkyld i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
