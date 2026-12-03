@@ -8,7 +8,7 @@
  * down, a slide moves along the slope. Abstract adjectives are small symbolic scenes: the coloured idea dominates
  * and a grey copy stands beside it as contrast. Digits only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -171,7 +171,7 @@ export const SOIL_MOTIFS: Record<string, Svg> = {
     rect(4, 62, 36, 50, '#a89878', 0, C.ink, 1), rect(4, 36, 112, 4, GRASS, 0, C.ink, 0.9)),
   /** dränera: a field cut open with a perforated pipe lying in the soil; water drops seep into the pipe and run out of its end into a ditch, arrows showing the way. */
   'jord.dränera': all(bg(SKY), cut(4, 44, 84, [L(16, SOIL, 75), [52, (x, y, w, h) => clayTex(x, y, w, h)]]), path('M88 41 L96 70 L108 70 L116 41 L116 112 L88 112 Z', '#7a5a3e', C.ink, 1.2), rect(96, 64, 12, 6, WATER, 0, null),
-    rect(10, 74, 82, 9, '#f0ece2', 4, C.ink, 1.3), ...[18, 30, 42, 54, 66, 78].map((x) => circle(x, 78.5, 1.4, C.ink, null)), ...[24, 48, 72].map((x) => all(drop(x, 62, 0.8), arrow(x, 66, x, 72, WATER2, 1.4))), arrow(84, 78, 100, 68, WATER2, 2.4),
+    rect(10, 74, 82, 9, '#f0ece2', 4, C.ink, 1.3), ...[18, 30, 42, 54, 66, 78].map((x) => circle(x, 78.5, 1.4, C.ink, null)), ...[24, 48, 72].map((x) => all(drop(x, 62, 0.8), arrow(x, 66, x, 72, WATER2, 1.4))), waIn('jord-dranera', -8, 6, arrow(84, 78, 100, 68, WATER2, 2.4)),
     ...[16, 40, 64].map((x) => line(`M${x} 40 l0 -6 M${x - 3} 38 l3 -4 l3 4`, GRASS2, 1.2))),
 
   // ── 2553 Matjord och humus ──
@@ -237,14 +237,14 @@ export const SOIL_MOTIFS: Record<string, Svg> = {
   // ── 2555 Erosion och vittring ──
   /** urholka (2): a sea cliff whose foot has been hollowed into a deep cave by waves; curved arrows show the water scooping the hole, ringed in orange. */
   'jord.urholka.2': all(bg(SKY), path('M40 112 L40 20 L116 20 L116 112 Z', '#b0a594', C.ink, 1.6), line('M60 30 L70 46 M90 26 L84 40 M100 50 L108 60', '#8a8070', 1.2), path('M40 112 L40 70 C48 62 66 62 74 76 C80 88 70 100 60 104 L40 112 Z', '#4a4650', C.ink, 1.4),
-    rect(4, 86, 70, 26, WATER, 0, null), line('M8 92 q4 -2 8 0 M22 96 q4 -2 8 0', C.white, 1.2), arrow(14, 80, 46, 80, WATER2, 2.6), path('M48 92 C56 84 64 80 66 88', 'none', WATER2, 2.2), arrow(64, 84, 60, 94, WATER2, 2.2), ring(58, 86, 20, 18)),
+    rect(4, 86, 70, 26, WATER, 0, null), line('M8 92 q4 -2 8 0 M22 96 q4 -2 8 0', C.white, 1.2), waIn('jord-urholka', -10, 0, arrow(14, 80, 46, 80, WATER2, 2.6)), path('M48 92 C56 84 64 80 66 88', 'none', WATER2, 2.2), arrow(64, 84, 60, 94, WATER2, 2.2), ring(58, 86, 20, 18)),
   /** vittring: a big boulder lying in the same place, split by cracks into blocks, with flakes and grit lying right around its foot; sun, rain and frost act on it, but nothing carries the pieces away. */
   'jord.vittring': all(bg(SKY), ground, sunG(18, 20, 6), cloud(64, 18, 0.8), rain(56, 26, 16, 4), flake(102, 20, 6), path('M24 112 C20 80 40 54 62 54 C86 54 102 80 98 112 Z', '#b0a594', C.ink, 1.6), line('M60 54 L56 76 L64 92 L60 112 M56 76 L36 84 M64 92 L90 88 M74 58 L70 74', C.ink, 1.6),
-    shard(16, 108, 4, '#b0a594', 201), shard(106, 108, 3.6, '#b0a594', 203), shard(30, 104, 2.6, '#b0a594', 205), dots(14, 106, 98, 6, 30, '#8a8070', 207, 0.8)),
+    moving('jord-vittring', '0%{transform:translate(0,-8px);opacity:.2}100%{transform:translate(0,0);opacity:1}', { dur: 2.8 }, shard(16, 108, 4, '#b0a594', 201), shard(106, 108, 3.6, '#b0a594', 203), shard(30, 104, 2.6, '#b0a594', 205)), dots(14, 106, 98, 6, 30, '#8a8070', 207, 0.8)),
   /** frostsprängning: a rock with a crack; water in the crack → the same crack filled with an ice crystal, the two halves pushed apart by orange arrows. */
   'jord.frostsprängning': all(bg(), ground, path('M8 112 L10 70 L24 62 L28 112 Z', '#b0a594', C.ink, 1.4), path('M30 112 L28 64 L46 66 L50 112 Z', '#b0a594', C.ink, 1.4), path('M27 66 L29 112', WATER, null), path('M26 66 L28 70 L27 76 L29 84 L28 94 L29 104', 'none', WATER2, 1.8), drop(28, 58, 0.9),
     arrow(54, 86, 64, 86, C.grey, 2.4), path('M68 112 L66 68 L82 60 L84 112 Z', '#b0a594', C.ink, 1.4), path('M94 112 L92 62 L110 66 L112 112 Z', '#b0a594', C.ink, 1.4), path('M84 62 L92 62 L94 112 L84 112 Z', '#d6ecf7', C.ink, 1), flake(89, 74, 4), flake(89, 92, 4),
-    arrow(80, 50, 70, 50, HL, 2.6), arrow(96, 50, 106, 50, HL, 2.6)),
+    waIn('jord-frost-l', 6, 0, arrow(80, 50, 70, 50, HL, 2.6)), waIn('jord-frost-r', -6, 0, arrow(96, 50, 106, 50, HL, 2.6))),
   /** surt regn: factory chimneys send dark smoke into a grey cloud that rains on a stone statue whose face is worn and pitted, and on a lake with a dead fish. */
   'jord.surt-regn': all(bg('#e4e6e8'), factory(22, 64, 1), smoke(30, 22), smoke(40, 16), cloud(74, 20, 1.2, '#9aa0a8'), line('M60 32 l-3 8 M70 34 l-3 8 M80 32 l-3 8 M90 34 l-3 8 M66 46 l-3 8 M84 46 l-3 8', '#7a9a3a', 1.8), ground,
     rect(68, 92, 24, 20, '#c8c2b6', 1, C.ink, 1.2), path('M72 92 L72 70 C72 60 88 60 88 70 L88 92 Z', '#d8d2c6', C.ink, 1.3), circle(80, 66, 6, '#d8d2c6', C.ink, 1.2), circle(77, 66, 1, '#8a847c', null), circle(82, 68, 1.4, '#8a847c', null), circle(76, 80, 1.4, '#8a847c', null), circle(84, 86, 1.2, '#8a847c', null),
@@ -260,11 +260,11 @@ export const SOIL_MOTIFS: Record<string, Svg> = {
   // ── 2556 Jordskred och ras ──
   /** ras: a steep cliff with rocks breaking off its top and falling straight down onto a road, arrows pointing down; a warning sign stands by the road. */
   'jord.ras': all(bg(SKY), path('M4 112 L4 14 L44 14 L48 40 L44 70 L50 112 Z', '#b0a594', C.ink, 1.6), line('M20 30 L30 40 M24 60 L36 66 M14 80 L28 88', '#8a8070', 1.2), rect(4, 104, 112, 8, ASPH, 0, C.ink, 1), line('M50 108 L60 108 M72 108 L82 108 M94 108 L104 108', C.white, 1.2),
-    shard(58, 30, 6, '#b0a594', 221), shard(66, 52, 5, '#b0a594', 223), shard(56, 70, 7, '#b0a594', 225), shard(62, 98, 6, '#9a8f7e', 227), shard(74, 100, 4, '#9a8f7e', 229), arrow(80, 30, 80, 58, HL, 2.6), arrow(80, 64, 80, 92, HL, 2.6),
+    moving('jord-ras', '0%{transform:translate(-4px,-20px)}100%{transform:translate(0,0)}', { dur: 1.6 }, shard(58, 30, 6, '#b0a594', 221), shard(66, 52, 5, '#b0a594', 223), shard(56, 70, 7, '#b0a594', 225)), shard(62, 98, 6, '#9a8f7e', 227), shard(74, 100, 4, '#9a8f7e', 229), arrow(80, 30, 80, 58, HL, 2.6), arrow(80, 64, 80, 92, HL, 2.6),
     rect(102, 82, 2, 22, C.grey, 0.5, C.ink, 0.8), path('M103 66 L113 82 L93 82 Z', C.white, C.red, 2.4), shard(103, 77, 2.4, C.ink, 231, 0)),
   /** jordskred: a gentle slope where a whole slab of ground, with a house and a tree still on it, has torn loose along a curved crack and slides down along the slope; an orange arrow follows the slope. */
   'jord.jordskred': all(bg(SKY), path('M4 112 L4 40 C30 40 50 48 70 64 C90 80 104 92 116 96 L116 112 Z', '#a89878', C.ink, 1.4), rect(4, 37, 30, 3, GRASS, 0, null), path('M30 42 C40 60 40 80 34 96', 'none', C.ink, 1.6, ),
-    g('translate(16 10) rotate(10 60 80)', path('M34 50 C50 54 66 66 80 80 L74 96 C60 92 46 88 34 86 C38 74 38 60 34 50 Z', '#b8a07a', C.ink, 1.6), path('M34 50 C50 54 66 66 80 80', 'none', GRASS, 3), house(52, 60, 0.7), tree(68, 70, 0.8)),
+    moving('jord-skred', '0%{transform:translate(-16px,-10px)}80%,100%{transform:translate(0,0)}', { dur: 3 }, g('translate(16 10) rotate(10 60 80)', path('M34 50 C50 54 66 66 80 80 L74 96 C60 92 46 88 34 86 C38 74 38 60 34 50 Z', '#b8a07a', C.ink, 1.6), path('M34 50 C50 54 66 66 80 80', 'none', GRASS, 3), house(52, 60, 0.7), tree(68, 70, 0.8))),
     arrow(36, 30, 88, 74, HL, 3), line('M54 96 C70 100 90 104 110 104', '#8a7458', 1.2)),
   /** vattenmättad: a coloured column of soil filled with water to the very top – blue between all the grains and a pool on the surface where new drops just bounce off; beside it a grey dry column as contrast. */
   'jord.vattenmättad': all(bg(), ground, column(12, 52, 44, 56, all(rect(12, 52, 44, 56, '#8fb8d6', 0, null), pebbles(12, 52, 44, 56, 26, 2.4, 4, 241, ['#a8987a', '#b8a888', '#9a8a6e'], 0.7)), 'jVm'), ellipse(34, 50, 22, 3.6, WATER, C.ink, 1.1),
@@ -297,7 +297,7 @@ export const SOIL_MOTIFS: Record<string, Svg> = {
   'jord.kalhygge': all(bg(SKY), ...[8, 20, 32, 44, 56, 68, 80, 92, 104, 114].map((x, i) => conifer(x, 58 + (i % 2) * 2, 1.2)), path('M4 112 L4 60 L116 60 L116 112 Z', '#b8a07a', C.ink, 1), ...(() => { const r = rng(261); return Array.from({ length: 13 }, (_, i) => stump(f1(12 + (i % 5) * 22 + r() * 8), f1(72 + Math.floor(i / 5) * 14 + r() * 4), 1)); })(),
     ...(() => { const r = rng(263); return Array.from({ length: 10 }, () => twig(f1(10 + r() * 100), f1(68 + r() * 40), f1(r() * 180))); })()),
   /** asfaltera: a road roller presses fresh, steaming black asphalt onto a gravel road; a worker with a rake spreads it, the black part behind the roller and grey gravel in front. */
-  'jord.asfaltera': all(bg(SKY), rect(4, 96, 112, 16, GRAVEL, 0, null), pebbles(60, 98, 56, 12, 16, 1.2, 2, 271), rect(4, 96, 64, 16, ASPH, 0, null), line('M4 96 L116 96', C.ink, 1.2), line('M14 92 q-2 -4 0 -8 q2 -4 0 -8 M30 92 q-2 -4 0 -8 q2 -4 0 -8', '#b8b8b8', 1.2), roller(54, 104, 1),
+  'jord.asfaltera': all(bg(SKY), rect(4, 96, 112, 16, GRAVEL, 0, null), pebbles(60, 98, 56, 12, 16, 1.2, 2, 271), rect(4, 96, 64, 16, ASPH, 0, null), line('M4 96 L116 96', C.ink, 1.2), line('M14 92 q-2 -4 0 -8 q2 -4 0 -8 M30 92 q-2 -4 0 -8 q2 -4 0 -8', '#b8b8b8', 1.2), moving('jord-asfalt', '0%{transform:translate(-14px,0)}100%{transform:translate(0,0)}', { dur: 2.6 }, roller(54, 104, 1)),
     fig(98, C.orange, 'calm', { h: 0.8, bottom: '#3d4a66' }), rot(84, 80, 30, 1, rect(-1, 0, 2.4, 30, WOOD, 1, C.ink, 0.8), rect(-6, 28, 12, 3, STEEL, 0.5, C.ink, 0.8)), reach(98, 0.8, -1, 86, 76)),
   /** markägare: a person stands proudly inside their own fenced plot of land – a house, a field and a piece of forest – holding a map of the plot; the boundary is outlined in orange. */
   'jord.markägare': all(bg(SKY), path('M4 112 L4 70 L116 70 L116 112 Z', GRASS, null), path('M10 74 L110 74 L110 110 L10 110 Z', 'none', HL, 2.4, ), house(88, 92, 1), conifer(104, 92, 0.9), conifer(96, 98, 0.8), path('M16 96 L50 96 L50 108 L16 108 Z', '#f2d06a', C.ink, 0.8),
