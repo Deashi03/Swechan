@@ -4,7 +4,7 @@
  * simple textbook diagrams. As in body.ts the named part is accent-coloured, the rest
  * stays muted, and an arrow points it out.
  */
-import { C, all, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, circle, ellipse, g, line, path, rect, waGrow, waIn, type Svg } from './kit';
 import { pointAt } from './limbs';
 
 const HL = C.accent;
@@ -122,7 +122,7 @@ export function headInside(hl: ThroatPart[] = [], arrowFrom?: Pt, o: { bleed?: b
   out.push(path('M38 48 C42 44 52 46 52 52 C50 58 40 58 38 52 Z', has('lillhjärna') || has('hjärna') ? HL : '#e79bb0', C.ink, 1.6));
   out.push(path('M54 46 L60 46 L58 62 L52 62 Z', has('hjärnstam') || has('hjärna') ? HL : '#e79bb0', C.ink, 1.4));
   out.push(path('M52 62 L58 62 L56 120 L50 120 Z', has('ryggmärg') ? HL : MUTE.nerve, C.ink, 1.4));
-  if (o.bleed) out.push(path('M70 28 C78 26 82 34 76 38 C70 40 64 34 70 28 Z', '#8c1c13', C.ink, 1.2));
+  if (o.bleed) out.push(waGrow('hjarnblodning', path('M70 28 C78 26 82 34 76 38 C70 40 64 34 70 28 Z', '#8c1c13', C.ink, 1.2)));
   if (o.stroke) out.push(path('M62 22 L74 32 L66 34 L78 46', 'none', C.ink, 6), path('M62 22 L74 32 L66 34 L78 46', 'none', C.yellow, 3.6));
   if (o.hit) out.push(line('M100 6 l-8 8 M110 16 l-10 4 M96 0 l-2 10', HL, 3), ...[[78, 30], [70, 24]].map(([x, y]) => path(`M${x} ${y} l2 -4 l2 4 l4 1 l-3 3 l1 4 l-4 -2 l-4 2 l1 -4 l-3 -3 Z`, C.yellow, C.ink, 0.8)));
   // sinus, nose cavity, airway
@@ -219,7 +219,7 @@ export function cells(kind: 'ägg' | 'spermie' | 'befruktning'): Svg {
   const sperm = (x: number, y: number, rot: number, on: boolean) => g(`translate(${x} ${y}) rotate(${rot})`, ellipse(0, 0, 5, 3.6, on ? HL : C.white, C.ink, 1.4), line('M-5 0 C-12 -4 -16 4 -24 0 C-30 -3 -34 2 -38 0', C.ink, 1.4));
   if (kind === 'ägg') return egg(true);
   if (kind === 'spermie') return all(sperm(80, 50, 0, true), sperm(70, 80, 10, false), sperm(96, 96, -20, false));
-  return all(egg(false), sperm(34, 50, 30, true), sperm(14, 90, -10, false), sperm(104, 100, 200, false), path('M26 40 l6 2 l-2 5 M94 36 l-6 2 l2 5', 'none', C.gold, 2));
+  return all(egg(false), waIn('befruktning', -16, -10, sperm(34, 50, 30, true)), sperm(14, 90, -10, false), sperm(104, 100, 200, false), path('M26 40 l6 2 l-2 5 M94 36 l-6 2 l2 5', 'none', C.gold, 2));
 }
 
 /** menscykel / ägglossning: a 28-day ring. */
