@@ -1,11 +1,11 @@
 {
  "id": "m.besoka-en-offentlig-byggnad",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Besöka en offentlig byggnad",
  "titleJa": "{公共|こうきょう}の{建物|たてもの}を{訪|おとず}れる",
- "descriptionSv": "Besöka en offentlig byggnad: offentlig byggnad, öppet hus, öppettid, lunchstängt, huvudentré, ramp, rullstolsanpassad, ingång, entréplan, informationsdisk, hitta hit, besökare, väktare, förvaringsskåp, hiss, utgång och nödutgång.",
- "descriptionJa": "{公共|こうきょう}の{建物|たてもの}を{訪|おとず}れる：{公共|こうきょう}の{建物|たてもの}、{一般公開|いっぱんこうかい}、{開館時間|かいかんじかん}、{昼休|ひるやす}みで{閉館|へいかん}、{正面玄関|しょうめんげんかん}、スロープ、{車|くるま}いす{対応|たいおう}の、{入|い}り{口|ぐち}、エントランスフロア、{案内所|あんないじょ}、ここまで{来|こ}られる、{来館者|らいかんしゃ}、{警備員|けいびいん}、ロッカー、エレベーター、{出口|でぐち}、{非常口|ひじょうぐち}。",
+ "descriptionSv": "Du lär dig ta reda på öppettider, hitta in och runt i en stor offentlig byggnad och fråga om hjälp, till exempel om du använder rullstol.",
+ "descriptionJa": "{開館時間|かいかんじかん}を{調|しら}べ、{大|おお}きな{公共|こうきょう}の{建物|たてもの}の{中|なか}で{道|みち}を{見|み}つけ、{車|くるま}いすを{使|つか}う{場合|ばあい}などに{手伝|てつだ}いを{頼|たの}めるようになります。",
  "categoryId": "R03-A05-T02",
  "tags": [
   "samhälle",
@@ -163,7 +163,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Lokaler dit allmänheten har tillträde ska vara tillgängliga och användbara för personer med nedsatt rörelse- eller orienteringsförmåga.",
+    "source": "Plan- och bygglagen (2010:900) 8 kap.; Boverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det är förbjudet att röka i lokaler som allmänheten har tillträde till.",
+    "source": "Lagen (2018:2088) om tobak och liknande produkter, 6 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Nödutgångar märks med en grön skylt med en springande person.",
+    "source": "ISO 7010; Arbetsmiljöverkets föreskrifter om skyltar och signaler",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +191,6 @@
    "Är offentliga byggnader rullstolsanpassade där du kommer ifrån?",
    "Har du varit på öppet hus någon gång? Var?"
   ]
- }
+ },
+ "standard": 2
 }

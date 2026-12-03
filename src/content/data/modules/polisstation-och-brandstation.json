@@ -1,11 +1,11 @@
 {
  "id": "m.polisstation-och-brandstation",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Polisstation och brandstation",
  "titleJa": "{警察署|けいさつしょ}と{消防署|しょうぼうしょ}",
- "descriptionSv": "Polisstation och brandstation: polisstation, polisbil, uniform, hittegods, polisanmälan, pass, passexpedition, passfoto, brandkår, brandman, brandbil, brandstation, brandslang, stege, blåljus, utryckning och dygnet runt.",
- "descriptionJa": "{警察署|けいさつしょ}と{消防署|しょうぼうしょ}：{警察署|けいさつしょ}、パトカー、{制服|せいふく}、{遺失物|いしつぶつ}、{被害届|ひがいとどけ}、パスポート、パスポート{申請|しんせい}{窓口|まどぐち}、パスポート{写真|しゃしん}、{消防隊|しょうぼうたい}、{消防士|しょうぼうし}、{消防車|しょうぼうしゃ}、{消防署|しょうぼうしょ}、{消防|しょうぼう}ホース、はしご、{青色回転灯|あおいろかいてんとう}、{出動|しゅつどう}、24{時間|じかん}。",
+ "descriptionSv": "Du lär dig vad man gör på en polisstation, till exempel att anmäla något eller ansöka om pass, och vad brandkåren gör på brandstationen och vid ett larm.",
+ "descriptionJa": "{警察署|けいさつしょ}ですること（{届|とど}け{出|で}やパスポートの{申請|しんせい}など）と、{消防署|しょうぼうしょ}や{出動|しゅつどう}のときに{消防隊|しょうぼうたい}がすることを{学|まな}びます。",
  "categoryId": "R03-A05-T02",
  "tags": [
   "samhälle",
@@ -94,7 +94,7 @@
   "paragraphs": [
    "Tomas har tappat sin plånbok på bussen. Han går till polisstationen i centrum. Utanför står två polisbilar, och i dörren möter han en polis i uniform.",
    "Inne på stationen frågar Tomas om någon har lämnat in plånboken som hittegods. Ingen har gjort det, så han gör en polisanmälan. Hans pass låg också i plånboken.",
-   "Polisen visar honom vägen till passexpeditionen. Där tar de ett passfoto, och Tomas ansöker om ett nytt pass. Det tar ungefär två veckor innan passet är klart.",
+   "Polisen visar honom vägen till passexpeditionen. Där tar de ett passfoto, och Tomas ansöker om ett nytt pass. Det tar några veckor innan passet är klart.",
    "På väg hem går Tomas förbi brandstationen. Porten står öppen, och han ser tre röda brandbilar. En brandman tvättar en lång brandslang, och en annan klättrar upp på en stege för att öva.",
    "Plötsligt kommer ett larm. Brandmännen springer till bilarna, och efter en minut är brandkåren på väg med blåljus och siren. – De har utryckningar dygnet runt, säger en kvinna som står bredvid Tomas."
   ],
@@ -164,7 +164,18 @@
    }
   ],
   "factSources": [
-   "Ansökan om pass och nationellt id-kort görs hos Polismyndigheten, på en passexpedition, där sökanden också fotograferas (polisen.se)."
+   {
+    "text": "Ansökan om pass och nationellt id-kort görs hos Polismyndigheten, på en passexpedition, där sökanden också fotograferas.",
+    "source": "Polismyndigheten, polisen.se",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Räddningstjänsten har beredskap dygnet runt och larmas via 112.",
+    "source": "Lagen (2003:778) om skydd mot olyckor; SOS Alarm",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +186,6 @@
    "Ville du bli brandman eller polis när du var liten?",
    "Hur ser polisbilar och brandbilar ut där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

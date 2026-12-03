@@ -1,11 +1,11 @@
 {
  "id": "m.stadskarna-och-forort",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Stadskärna och förort",
  "titleJa": "{町|まち}の{中心部|ちゅうしんぶ}と{郊外|こうがい}",
- "descriptionSv": "Stadskärna och förort: centrum, stadskärna, innerstad, stadsdel, förort, utkant, stadsdelscentrum, köpcentrum, storstad, småstad, tätort, tätbebyggd, invånare, pendla, pendlare, pendeltåg, sovstad och miljonprogrammet.",
- "descriptionJa": "{町|まち}の{中心部|ちゅうしんぶ}と{郊外|こうがい}：{中心街|ちゅうしんがい}、{町|まち}の{中心部|ちゅうしんぶ}、{都心|としん}、{地区|ちく}、{郊外|こうがい}、{町|まち}のはずれ、{地区|ちく}センター、ショッピングセンター、{大都市|だいとし}、{小|ちい}さな{町|まち}、{市街地|しがいち}、{建物|たてもの}が{密集|みっしゅう}した、{住民|じゅうみん}、{通勤|つうきん}する、{通勤者|つうきんしゃ}、{通勤|つうきん}{電車|でんしゃ}、ベッドタウン、{百万戸住宅計画|ひゃくまんこじゅうたくけいかく}。",
+ "descriptionSv": "Du lär dig jämföra livet i stadens mitt med livet i en förort, berätta var du bor och prata om pendling, bostäder och service i olika delar av staden.",
+ "descriptionJa": "{町|まち}の{中心|ちゅうしん}と{郊外|こうがい}の{暮|く}らしを{比|くら}べ、{自分|じぶん}がどこに{住|す}んでいるかを{説明|せつめい}し、{町|まち}のいろいろな{地区|ちく}の{通勤|つうきん}、{住宅|じゅうたく}、サービスについて{話|はな}せるようになります。",
  "categoryId": "R03-A05-T01",
  "tags": [
   "stad",
@@ -166,7 +166,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "En tätort är ett område med sammanhängande bebyggelse där det bor minst 200 personer och där husen normalt inte ligger mer än 150 meter från varandra.",
+    "source": "SCB, Tätorter i Sverige",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Nästan nio av tio som bor i Sverige bor i en tätort.",
+    "source": "SCB, Tätorter i Sverige",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Under miljonprogrammet 1965–1974 byggdes ungefär en miljon nya bostäder i Sverige.",
+    "source": "Boverket; Nationalencyklopedin, uppslagsordet miljonprogrammet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +194,6 @@
    "Pendlar du till jobbet eller skolan? Hur lång tid tar det?",
    "Vad är bäst med innerstaden, och vad är bäst med förorten?"
   ]
- }
+ },
+ "standard": 2
 }
