@@ -1,11 +1,11 @@
 {
  "id": "m.losningar-och-koncentration",
- "contentVersion": 9,
- "updatedAt": "2026-12-02",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-03",
  "titleSv": "Lösningar och koncentration",
  "titleJa": "{溶液|ようえき}と{濃度|のうど}",
- "descriptionSv": "Lösningar och koncentration: lösning, lösa sig, löslig, röra, mättad, koncentration, koncentrerad, utspädd, saft, blandningsförhållande, deciliter, dosering, promille, mol, grumlig och saltvatten.",
- "descriptionJa": "{溶液|ようえき}と{濃度|のうど}：{溶液|ようえき}、{溶|と}ける、{溶|と}けやすい、かき{混|ま}ぜる、{飽和|ほうわ}した、{濃度|のうど}、{濃縮|のうしゅく}された、{薄|うす}めた、シロップ、{混合比|こんごうひ}、デシリットル、{使用量|しようりょう}、パーミル、モル、{濁|にご}った、{塩水|しおみず}。",
+ "descriptionSv": "Lär dig vad en lösning är, när den är mättad, hur man späder ut enligt ett blandningsförhållande och hur man anger koncentration i vardagen och i kemin.",
+ "descriptionJa": "{溶液|ようえき}とは{何|なに}か、{飽和|ほうわ}とはどういう{状態|じょうたい}か、{混合比|こんごうひ}に{従|したが}って{薄|うす}める{方法|ほうほう}、そして{日常|にちじょう}と{化学|かがく}での{濃度|のうど}の{表|あらわ}し{方|かた}を{学|まな}びます。",
  "categoryId": "R06-A04-T04",
  "tags": [
   "kemi",
@@ -86,11 +86,11 @@
  "reading": {
   "titleSv": "Saft och socker",
   "paragraphs": [
-   "Anna gör saft av svarta vinbär. Hon häller socker i den varma saften och rör om. Sockret löser sig, och snart syns det inte längre. – Nu har vi en lösning, säger hennes son Erik, som läser kemi. Socker är lösligt i vatten.",
-   "Erik vill se hur mycket socker som kan lösa sig. Han tar ett glas kallt vatten och häller i en sked socker i taget. Till slut löser sig inte sockret längre, utan blir kvar på botten. – Nu är lösningen mättad, säger han. I varmt vatten löser sig mer socker.",
+   "Anna gör saft av svarta vinbär. Hon häller socker i den varma saften och rör om. Sockret löser sig, och snart syns det inte längre. – Nu har vi en lösning, säger hennes son Simon, som läser kemi. Socker är lösligt i vatten.",
+   "Simon vill se hur mycket socker som kan lösa sig. Han tar ett glas kallt vatten och häller i en sked socker i taget. Till slut löser sig inte sockret längre, utan blir kvar på botten. – Nu är lösningen mättad, säger han. I varmt vatten löser sig mer socker.",
    "Saften som Anna har gjort är koncentrerad. Koncentrationen av socker är mycket hög. Man dricker den utspädd med vatten. På flaskan skriver Anna blandningsförhållandet: 1 del saft och 4 delar vatten. Med 1 deciliter saft blir det alltså 5 deciliter dryck.",
-   "Koncentration finns överallt i vardagen. På tvättmedlet står doseringen, så att man inte tar för mycket. När man talar om alkohol i blodet använder man promille. I kemi på gymnasiet räknar Erik koncentration i mol per liter.",
-   "Till sist blandar Erik jord i vatten. Vattnet blir grumligt, och efter en stund sjunker jorden till botten. – Det här är ingen lösning, säger han. Jorden har inte löst sig. Men saltvatten är en lösning, för saltet syns inte."
+   "Koncentration finns överallt i vardagen. På tvättmedlet står doseringen, så att man inte tar för mycket. När man talar om alkohol i blodet använder man promille. I kemi på gymnasiet räknar Simon koncentration i mol per liter.",
+   "Till sist blandar Simon jord i vatten. Vattnet blir grumligt, och efter en stund sjunker jorden till botten. – Det här är ingen lösning, säger han. Jorden har inte löst sig. Men saltvatten är en lösning, för saltet har löst sig och syns inte."
   ],
   "questions": [
    {
@@ -112,7 +112,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "När säger Erik att lösningen är mättad?",
+    "promptSv": "När säger Simon att lösningen är mättad?",
     "options": [
      "När vattnet blir varmt",
      "När sockret inte löser sig längre",
@@ -158,10 +158,24 @@
    }
   ],
   "factSources": [
-   "En mättad lösning kan inte lösa mer av ämnet vid given temperatur; socker och de flesta salter löser sig bättre i varmt än i kallt vatten.",
-   "Blandningsförhållandet 1:4 betyder 1 del koncentrat och 4 delar vatten.",
-   "I Sverige är gränsen för rattfylleri 0,2 promille alkohol i blodet (trafikbrottslagen); havsvatten har i genomsnitt cirka 35 promille salthalt.",
-   "En mol är 6,022 · 10²³ partiklar (Avogadros tal); i gymnasiekemi anges koncentration ofta i mol/dm³."
+   {
+    "text": "En mättad lösning kan inte lösa mer av ämnet vid en viss temperatur. Socker och de flesta salter löser sig bättre i varmt än i kallt vatten.",
+    "source": "Nationalencyklopedin, uppslaget ”löslighet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige är gränsen för rattfylleri 0,2 promille alkohol i blodet. Havsvatten har i genomsnitt en salthalt på cirka 35 promille.",
+    "source": "Lag (1951:649) om straff för vissa trafikbrott, 4 §; Nationalencyklopedin, uppslaget ”havsvatten”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En mol är 6,022 140 76 · 10²³ partiklar (Avogadros konstant, exakt sedan 2019). I gymnasiekemin anges koncentration ofta i mol/dm³, alltså mol per liter.",
+    "source": "BIPM, SI-broschyren (9:e upplagan, 2019)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +186,6 @@
    "Läser du doseringen på tvättmedlet?",
    "Hur mycket alkohol får man ha i blodet när man kör bil i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
