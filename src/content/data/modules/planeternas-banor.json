@@ -1,11 +1,11 @@
 {
  "id": "m.planeternas-banor",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Planeternas banor",
  "titleJa": "{惑星|わくせい}の{軌道|きどう}",
- "descriptionSv": "Planeternas banor: omloppsbana, tyngdkraft, motsols, medsols, elliptisk, perihelium, aphelium, banhastighet, omloppstid, inre planet, yttre planet, morgonstjärna, aftonstjärna, retrograd rörelse, geocentrisk och heliocentrisk.",
- "descriptionJa": "{惑星|わくせい}の{軌道|きどう}：{軌道|きどう}、{重力|じゅうりょく}、{反時計回|はんとけいまわ}りに、{時計回|とけいまわ}りに、{楕円|だえん}の、{近日点|きんじつてん}、{遠日点|えんじつてん}、{軌道速度|きどうそくど}、{公転周期|こうてんしゅうき}、{内惑星|ないわくせい}、{外惑星|がいわくせい}、{明|あ}けの{明星|みょうじょう}、{宵|よい}の{明星|みょうじょう}、{逆行|ぎゃっこう}、{天動説|てんどうせつ}の、{地動説|ちどうせつ}の。",
+ "descriptionSv": "Lär dig beskriva hur planeterna rör sig runt solen, varför avståndet och farten ändras och varför Mars ibland ser ut att gå baklänges.",
+ "descriptionJa": "{惑星|わくせい}が{太陽|たいよう}のまわりをどのように{動|うご}くか、{距離|きょり}や{速|はや}さがなぜ{変|か}わるか、そして{火星|かせい}がときどき{後|うし}ろに{戻|もど}るように{見|み}える{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
@@ -89,7 +89,7 @@
    "Alla planeter går runt solen i varsin omloppsbana. Det är solens tyngdkraft som håller kvar dem. Sett från ovanför jordens nordpol rör sig alla planeterna motsols. De går alltså inte medsols, som klockans visare.",
    "Omloppsbanorna är inte helt runda utan lite elliptiska. Därför är avståndet till solen inte alltid detsamma. Jorden är närmast solen, i perihelium, i början av januari och längst bort, i aphelium, i början av juli. Kepler upptäckte på 1600-talet att en planet har högre banhastighet när den är nära solen.",
    "Ju längre från solen en planet är, desto längre är dess omloppstid. Jorden behöver ett år för ett varv, Mars nästan två år och Jupiter nästan tolv år. Merkurius, Venus, jorden och Mars är inre planeter. Jupiter, Saturnus, Uranus och Neptunus är yttre planeter, och de har mycket lång omloppstid.",
-   "Venus omloppsbana ligger innanför jordens, och därför syns Venus aldrig mitt i natten. Antingen syns den som morgonstjärna på östra himlen före soluppgången, eller som aftonstjärna på västra himlen efter solnedgången. Venus är egentligen ingen stjärna, men den är ljusstarkare än alla stjärnor.",
+   "Venus omloppsbana ligger innanför jordens, och därför syns Venus aldrig mitt i natten. Antingen syns den som morgonstjärna på östra himlen före soluppgången, eller som aftonstjärna på västra himlen efter solnedgången. Venus är egentligen ingen stjärna, men den är ljusstarkare än alla stjärnor på natthimlen.",
    "Ibland ser Mars ut att stanna och gå baklänges bland stjärnorna i några veckor. Det kallas retrograd rörelse. Det händer när jorden, som går snabbare, kör om Mars på insidan. Förr var det svårt att förklara med en geocentrisk modell, där allt gick runt jorden. Med en heliocentrisk modell, där planeterna går runt solen, blev det enkelt."
   ],
   "questions": [
@@ -158,11 +158,36 @@
    }
   ],
   "factSources": [
-   "Sett från norr (ovanför jordens nordpol) går alla planeter motsols runt solen.",
-   "Jorden passerar perihelium (cirka 147 miljoner km från solen) omkring den 3 januari och aphelium (cirka 152 miljoner km) omkring den 4 juli. Jordens medelbanhastighet är cirka 30 km/s.",
-   "Keplers andra lag (1609): en planet rör sig snabbare nära solen än långt från den. Omloppstider: jorden cirka 365,25 dygn, Mars cirka 687 dygn (1,88 år), Jupiter cirka 11,9 år.",
-   "Merkurius och Venus har banor innanför jordens; inre planeter avser här de fyra stenplaneterna (Merkurius, Venus, jorden, Mars). Venus syns högst cirka 47° från solen och därför bara på morgon- eller kvällshimlen; den är det ljusstarkaste objektet på natthimlen efter månen.",
-   "En yttre planets skenbara retrograda rörelse uppstår när jorden passerar den på insidan, kring opposition."
+   {
+    "text": "Sett från norr (ovanför jordens nordpol) går alla planeter motsols runt solen.",
+    "source": "Nationalencyklopedin, uppslaget ”planet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jorden passerar perihelium (ungefär 147 miljoner km från solen) omkring den 3 januari och aphelium (ungefär 152 miljoner km) omkring den 4 juli. Jordens medelbanhastighet är ungefär 30 km/s.",
+    "source": "NASA, ”Earth: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enligt Keplers andra lag (1609) rör sig en planet snabbare nära solen än långt från den. Omloppstider: jorden ungefär 365,25 dygn, Mars ungefär 687 dygn (1,88 år), Jupiter ungefär 11,9 år.",
+    "source": "Nationalencyklopedin, uppslaget ”Keplers lagar”; NASA, ”Planetary Fact Sheet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Merkurius och Venus har banor innanför jordens. Venus syns högst ungefär 47 grader från solen och därför bara på morgon- eller kvällshimlen. Den är det ljusstarkaste på natthimlen efter månen.",
+    "source": "NASA, ”Venus: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En yttre planets skenbara retrograda rörelse uppstår när jorden passerar den på insidan.",
+    "source": "Nationalencyklopedin, uppslaget ”retrograd rörelse”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +198,6 @@
    "Varför tror du att människor länge trodde att allt gick runt jorden?",
    "Hur många år skulle du vara om du räknade med Mars omloppstid?"
   ]
- }
+ },
+ "standard": 2
 }
