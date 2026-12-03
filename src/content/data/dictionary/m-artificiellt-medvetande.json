@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.programmera",
@@ -76,7 +80,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.beräkning",
@@ -102,7 +110,16 @@
       {
        "sv": "Datorn gör många miljoner beräkningar varje sekund.",
        "ja": "コンピューターは{毎秒|まいびょう}{何百万回|なんびゃくまんかい}もの{計算|けいさん}をします。"
+      },
+      {
+       "sv": "Enligt beräkningarna räcker pengarna till maj.",
+       "ja": "{計算|けいさん}によると、お{金|かね}は5{月|がつ}まで{足|た}ります。"
       }
+     ],
+     "labelSv": "räkna ut",
+     "collocations": [
+      "göra en beräkning",
+      "enligt beräkningar"
      ],
      "explanation": {
       "sv": "En beräkning är när man räknar ut något, till exempel en kostnad eller en sträcka. Ordet är lite formellt; i vardagen säger man ofta att man räknar ut något. Enligt en beräkning betyder att någon har räknat fram en siffra, som inte alltid är helt säker.",
@@ -116,8 +133,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.beräkning.2",
+     "ja": "{打算|ださん}",
+     "defSv": "När någon gör något för att själv vinna på det, inte av känsla.",
+     "defJa": "{気持|きも}ちからではなく、{自分|じぶん}の{得|とく}になるように{考|かんが}えて{行動|こうどう}すること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han var vänlig av ren beräkning.",
+       "ja": "{彼|かれ}が{親切|しんせつ}だったのは、ただの{打算|ださん}からでした。"
+      }
+     ],
+     "labelSv": "egen vinning",
+     "level": "C1",
+     "tags": [
+      "abstrakt"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.beräkning.1"
+   }
   },
   {
    "id": "e.artificiell",
@@ -142,7 +185,15 @@
       {
        "sv": "Sjön är artificiell och grävdes på 1900-talet.",
        "ja": "その{湖|みずうみ}は{人工|じんこう}のもので、1900{年代|ねんだい}に{掘|ほ}られました。"
+      },
+      {
+       "sv": "Rummet har bara artificiellt ljus.",
+       "ja": "その{部屋|へや}には{人工|じんこう}の{光|ひかり}しかありません。"
       }
+     ],
+     "collocations": [
+      "artificiellt ljus",
+      "artificiell intelligens"
      ],
      "explanation": {
       "sv": "Artificiell betyder att något är gjort av människor och inte har vuxit fram i naturen, till exempel en artificiell sjö eller artificiellt ljus. Ett vanligare svenskt ord är konstgjord. Ordet är vanligt när man talar om datorer som kan lära sig.",
@@ -157,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.intelligent",
@@ -184,6 +239,10 @@
        "ja": "{犬|いぬ}は{賢|かしこ}い{動物|どうぶつ}です。"
       }
      ],
+     "explanation": {
+      "sv": "Den som är intelligent förstår snabbt och kan lösa svåra problem. Man kan säga det om både människor och djur. I dag säger man också att datorer och maskiner kan vara intelligenta.",
+      "ja": "「intelligent」な{人|ひと}は、{理解|りかい}が{早|はや}く、{難|むずか}しい{問題|もんだい}を{解|と}くことができます。{人|ひと}にも{動物|どうぶつ}にも{使|つか}います。{今|いま}では、コンピューターや{機械|きかい}についても「intelligent」と{言|い}います。"
+     },
      "tags": [
       "filosofi",
       "teknik",
@@ -193,7 +252,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.artificiell-intelligens",
@@ -239,7 +302,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.maskininlärning",
@@ -265,7 +332,15 @@
       {
        "sv": "Med maskininlärning kan datorn känna igen ansikten.",
        "ja": "{機械学習|きかいがくしゅう}によって、コンピューターは{顔|かお}を{見分|みわ}けられるようになります。"
+      },
+      {
+       "sv": "Maskininlärning används i många appar.",
+       "ja": "{機械学習|きかいがくしゅう}は{多|おお}くのアプリで{使|つか}われています。"
       }
+     ],
+     "collocations": [
+      "använda maskininlärning",
+      "träna med maskininlärning"
      ],
      "explanation": {
       "sv": "Maskininlärning är en del av artificiell intelligens. Programmet får se många exempel, till exempel tusentals bilder av katter, och hittar själv mönster i dem. Sedan kan det känna igen en katt på en ny bild, fast ingen har skrivit en regel för hur en katt ser ut.",
@@ -280,7 +355,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.språkmodell",
@@ -306,7 +385,15 @@
       {
        "sv": "Chattboten bygger på en stor språkmodell.",
        "ja": "そのチャットボットは{大規模|だいきぼ}な{言語|げんご}モデルをもとにしています。"
+      },
+      {
+       "sv": "En språkmodell kan skriva texter på många språk.",
+       "ja": "{言語|げんご}モデルは、{多|おお}くの{言語|げんご}で{文章|ぶんしょう}を{書|か}くことができます。"
       }
+     ],
+     "collocations": [
+      "en stor språkmodell",
+      "träna en språkmodell"
      ],
      "explanation": {
       "sv": "En språkmodell har tränats med maskininlärning på enorma mängder text från böcker och internet. Den räknar ut vilka ord som troligen kommer sedan och kan därför skriva svar som låter mänskliga. Många chattbotar bygger på stora språkmodeller.",
@@ -321,7 +408,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.simulera",
@@ -348,7 +439,15 @@
       {
        "sv": "Programmet simulerar hur vädret ändras.",
        "ja": "そのプログラムは、{天気|てんき}がどう{変|か}わるかをシミュレートします。"
+      },
+      {
+       "sv": "Piloterna övar i en dator som simulerar ett flygplan.",
+       "ja": "パイロットたちは、{飛行機|ひこうき}をシミュレートするコンピューターで{練習|れんしゅう}します。"
       }
+     ],
+     "collocations": [
+      "simulera en flygning",
+      "simulera vädret"
      ],
      "explanation": {
       "sv": "Att simulera betyder att man gör en modell av något verkligt för att se vad som händer, till exempel en resa med flyg, en kraftig vind eller en trafikolycka. Piloter övar i datorer som simulerar flygplan. Simulera kan också betyda att man låtsas, till exempel att man simulerar en skada i fotboll.",
@@ -385,7 +484,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.efterlikna",
@@ -412,7 +515,15 @@
       {
        "sv": "Roboten efterliknar mänskliga ansiktsuttryck.",
        "ja": "そのロボットは{人間|にんげん}の{表情|ひょうじょう}をまねます。"
+      },
+      {
+       "sv": "Konstnären försökte efterlikna naturen.",
+       "ja": "その{芸術家|げいじゅつか}は{自然|しぜん}をまねようとしました。"
       }
+     ],
+     "collocations": [
+      "efterlikna naturen",
+      "efterlikna en människa"
      ],
      "explanation": {
       "sv": "Att efterlikna något betyder att man försöker göra något som liknar ett original. Man kan efterlikna en röst, en stil eller naturen. Ordet är mer formellt än härma, som man ofta använder om barn och djur: Barnet härmar sin pappa.",
@@ -431,7 +542,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.turingtest",
@@ -457,7 +572,15 @@
       {
        "sv": "Länge klarade ingen dator turingtestet.",
        "ja": "{長|なが}い{間|あいだ}、チューリングテストに{合格|ごうかく}するコンピューターはありませんでした。"
+      },
+      {
+       "sv": "Kan en chattbot klara turingtestet?",
+       "ja": "チャットボットはチューリングテストに{合格|ごうかく}できるでしょうか。"
       }
+     ],
+     "collocations": [
+      "klara turingtestet",
+      "göra ett turingtest"
      ],
      "explanation": {
       "sv": "Turingtestet har fått sitt namn efter en engelsk matematiker som beskrev det 1950. Om människan inte kan säga säkert vem som är maskinen, sägs maskinen klara testet. Många filosofer menar dock att testet bara visar att en maskin kan efterlikna en människa, inte att den tänker.",
@@ -472,7 +595,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.autonom",
@@ -497,7 +624,15 @@
       {
        "sv": "Autonoma bilar kör utan förare.",
        "ja": "{自動運転車|じどううんてんしゃ}は{運転手|うんてんしゅ}なしで{走|はし}ります。"
+      },
+      {
+       "sv": "Den autonoma roboten städar hela huset själv.",
+       "ja": "その{自律型|じりつがた}ロボットは、{家|いえ}{全体|ぜんたい}を{自分|じぶん}で{掃除|そうじ}します。"
       }
+     ],
+     "collocations": [
+      "en autonom robot",
+      "autonoma bilar"
      ],
      "explanation": {
       "sv": "Autonom betyder självständig. Om teknik säger man att en bil, en drönare eller en robot är autonom när den kan fatta egna beslut utan en människa. Ordet används också i politiken: en autonom region har rätt att bestämma mycket själv.",
@@ -512,7 +647,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kännande",
@@ -538,7 +677,15 @@
       {
        "sv": "Många menar att alla kännande djur har rätt till skydd.",
        "ja": "{感覚|かんかく}を{持|も}つすべての{動物|どうぶつ}は{守|まも}られるべきだ、と{考|かんが}える{人|ひと}は{多|おお}いです。"
+      },
+      {
+       "sv": "Kan en maskin bli kännande?",
+       "ja": "{機械|きかい}が{感覚|かんかく}を{持|も}つようになることはあるのでしょうか。"
       }
+     ],
+     "collocations": [
+      "kännande varelser",
+      "ett kännande djur"
      ],
      "explanation": {
       "sv": "Kännande betyder att man kan känna något inifrån, till exempel smärta, rädsla eller glädje. I etik och filosofi talar man om kännande djur och människor, och många menar att vi har ansvar mot alla som kan lida. En stor fråga är om en maskin någon gång kan bli kännande.",
@@ -553,7 +700,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
