@@ -1,11 +1,11 @@
 {
  "id": "m.klimatanpassning",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Klimatanpassning",
  "titleJa": "{気候変動|きこうへんどう}への{適応|てきおう}",
- "descriptionSv": "Klimatanpassning: klimatanpassning, anpassa sig, skyfall, riskområde, jordskred, dagvatten, genomsläpplig, grönt tak, dike, vall, förebygga, bevattning, torktålig, sårbar, skugga och krisberedskap.",
- "descriptionJa": "{気候変動|きこうへんどう}への{適応|てきおう}：{気候変動|きこうへんどう}への{適応|てきおう}、{適応|てきおう}する、{集中豪雨|しゅうちゅうごうう}、{危険区域|きけんくいき}、{地|じ}すべり、{雨水|あまみず}、{透水性|とうすいせい}のある、{屋上緑化|おくじょうりょっか}、{溝|みぞ}、{土手|どて}、{予防|よぼう}する、{灌漑|かんがい}、{乾燥|かんそう}に{強|つよ}い、{弱|よわ}い{立場|たちば}の、{日陰|ひかげ}、{危機|きき}への{備|そな}え。",
+ "descriptionSv": "Du lär dig hur ett samhälle kan förbereda sig för skyfall, högt vatten, torka och värme när klimatet förändras.",
+ "descriptionJa": "{気候|きこう}が{変|か}わっていく{中|なか}で、{社会|しゃかい}が{集中豪雨|しゅうちゅうごうう}、{高潮|たかしお}、{干|かん}ばつ、{暑|あつ}さにどう{備|そな}えられるかを{学|まな}びます。",
  "categoryId": "R05-A02-T06",
  "tags": [
   "natur",
@@ -159,11 +159,30 @@
    }
   ],
   "factSources": [
-   "SMHI klimatscenarier: kraftig nederbörd (skyfall) väntas bli vanligare och intensivare i Sverige i ett varmare klimat, och somrarna kan bli torrare i södra Sverige.",
-   "Kunskapscentrum för klimatanpassning (SMHI) och Boverket: exempel på åtgärder är genomsläppliga ytor, gröna tak, öppna dagvattenlösningar och diken, skyddsvallar mot höga vattennivåer och krav på lägsta nivå för nya byggnader; kommuner kartlägger riskområden för översvämning, ras och skred.",
-   "Folkhälsomyndigheten: äldre och personer med vissa sjukdomar är särskilt sårbara vid höga temperaturer; träd som ger skugga minskar värmen i staden.",
-   "IPCC AR6: klimatförändringen fortsätter i årtionden även om utsläppen minskar, eftersom klimatsystemet reagerar långsamt; därför behövs både utsläppsminskningar och anpassning.",
-   "Personerna och kommunens möte är påhittade."
+   {
+    "text": "Kraftig nederbörd (skyfall) väntas bli vanligare och intensivare i Sverige i ett varmare klimat, och somrarna kan bli torrare i södra Sverige.",
+    "source": "SMHI (klimatscenarier)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Exempel på klimatanpassning är genomsläppliga ytor, gröna tak, öppna dagvattenlösningar och diken, skyddsvallar mot höga vattennivåer och krav på lägsta nivå för nya byggnader; kommuner kartlägger riskområden för översvämning, ras och skred.",
+    "source": "Kunskapscentrum för klimatanpassning (SMHI); Boverket",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Äldre och personer med vissa sjukdomar är särskilt sårbara vid höga temperaturer; träd som ger skugga minskar värmen i staden.",
+    "source": "Folkhälsomyndigheten (värmebölja)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Klimatförändringen fortsätter i årtionden även om utsläppen minskar, eftersom klimatsystemet reagerar långsamt; därför behövs både utsläppsminskningar och anpassning.",
+    "source": "IPCC AR6 WG1 (2021)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +193,6 @@
    "Vad kan man göra i sitt eget hem för att klara värme eller kraftigt regn?",
    "Vem ska ansvara för klimatanpassning, tycker du: kommunen, staten eller var och en?"
   ]
- }
+ },
+ "standard": 2
 }
