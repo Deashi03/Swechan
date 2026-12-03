@@ -1,11 +1,11 @@
 {
  "id": "m.torka",
- "contentVersion": 8,
- "updatedAt": "2026-11-26",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-03",
  "titleSv": "Torka",
  "titleJa": "{干|かん}ばつ",
- "descriptionSv": "Torka: torka, torrperiod, uttorkad, sprucken, grundvatten, vattenbrist, vattna, bevattningsförbud, missväxt, foderbrist, brandrisk, skogsbrand, sprida sig, släcka, brandgata, eldningsförbud och grillförbud.",
- "descriptionJa": "{干|かん}ばつ：{干|かん}ばつ、{乾燥期|かんそうき}、{干|ひ}からびた、ひびの{入|はい}った、{地下水|ちかすい}、{水不足|みずぶそく}、{水|みず}をやる、{散水禁止|さんすいきんし}、{凶作|きょうさく}、{飼料不足|しりょうぶそく}、{火災|かさい}の{危険|きけん}、{森林火災|しんりんかさい}、{広|ひろ}がる、{消|け}す、{防火帯|ぼうかたい}、{火気|かき}の{使用禁止|しようきんし}、バーベキュー{禁止|きんし}。",
+ "descriptionSv": "Lär dig berätta om torkan 2018 och förklara vad lång torka gör med grundvattnet, jordbruket och risken för skogsbränder.",
+ "descriptionJa": "2018{年|ねん}の{干|かん}ばつについて{話|はな}せるようになり、{長|なが}い{干|かん}ばつが{地下水|ちかすい}や{農業|のうぎょう}、{森林火災|しんりんかさい}の{危険|きけん}にどんな{影響|えいきょう}を{与|あた}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T04",
  "tags": [
   "natur",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Våren och sommaren 2018 var mycket nederbördsfattiga i stora delar av Sverige, med låga grundvattennivåer och bevattningsförbud i många kommuner (SMHI, ”Sommaren 2018”; SGU, ”Grundvattennivåer 2018”).",
-   "Torkan 2018 gav kraftigt minskad skörd och foderbrist; många lantbrukare tvingades sälja eller slakta djur i förtid (Jordbruksverket, ”Torkan 2018”; SCB, ”Skörd av spannmål 2018”).",
-   "Skogsbränderna 2018 var de största i Sverige i modern tid; cirka 25 000 hektar brann, den största branden var vid Ljusdal, och brandflyg från flera EU-länder deltog (MSB, ”Skogsbränderna sommaren 2018” (utvärdering)); 25 000 ha = 250 km², mer än Stockholms kommuns yta på cirka 215 km² (Stockholms stad, ”Fakta om Stockholm”).",
-   "Under sommaren 2018 rådde eldningsförbud i nästan hela Sverige, utfärdat av länsstyrelser och kommuner (MSB, ”Skogsbränderna sommaren 2018”)."
+   {
+    "text": "Våren och sommaren 2018 var mycket nederbördsfattiga i stora delar av Sverige, med låga grundvattennivåer och bevattningsförbud i många kommuner.",
+    "source": "SMHI, ”Sommaren 2018 – extremt varm och solig”; SGU, ”Grundvattennivåer sommaren 2018”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Torkan 2018 gav kraftigt minskad skörd och foderbrist; många lantbrukare sålde eller slaktade djur tidigare än planerat.",
+    "source": "Jordbruksverket, ”Torkan 2018”; SCB, ”Skörd av spannmål 2018”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Skogsbränderna 2018 var de största i Sverige i modern tid: cirka 25 000 hektar (250 km²) brann, mer än Stockholms kommuns yta på cirka 215 km². Den största branden var vid Ljusdal, och brandflyg från flera EU-länder hjälpte till.",
+    "source": "MSB, ”Skogsbränderna sommaren 2018”; Stockholms stad, ”Fakta om Stockholm”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Under sommaren 2018 rådde eldningsförbud i nästan hela Sverige, beslutat av länsstyrelser och kommuner.",
+    "source": "MSB, ”Skogsbränderna sommaren 2018”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Vad tycker du om grillförbud och eldningsförbud på sommaren?",
    "Hur tror du att torkan påverkar priset på mat?"
   ]
- }
+ },
+ "standard": 2
 }

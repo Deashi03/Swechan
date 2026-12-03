@@ -1,11 +1,11 @@
 {
  "id": "m.nederbordsmatning",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-02",
  "titleSv": "Nederbördsmätning",
  "titleJa": "{降水量|こうすいりょう}の{観測|かんそく}",
- "descriptionSv": "Nederbördsmätning: nederbörd, mätning, väderstation, regnmätare, millimeter, nederbördsmängd, observation, dygn, snödjup, väderradar, uppmäta, årsnederbörd, nederbördsrik, medelvärde och torrperiod.",
- "descriptionJa": "{降水量|こうすいりょう}の{観測|かんそく}：{降水|こうすい}、{測定|そくてい}、{気象観測所|きしょうかんそくじょ}、{雨量計|うりょうけい}、ミリメートル、{降水量|こうすいりょう}、{観測|かんそく}、{一昼夜|いっちゅうや}、{積雪|せきせつ}の{深|ふか}さ、{気象|きしょう}レーダー、{観測|かんそく}する、{年間降水量|ねんかんこうすいりょう}、{降水量|こうすいりょう}の{多|おお}い、{平均値|へいきんち}、{乾燥期|かんそうき}。",
+ "descriptionSv": "Lär dig förklara hur man mäter regn och snö, vad millimeter nederbörd betyder och hur man jämför ett års väder med det normala.",
+ "descriptionJa": "{雨|あめ}や{雪|ゆき}をどうやって{測|はか}るか、{降水量|こうすいりょう}の「ミリ」が{何|なに}を{意味|いみ}するか、そしてある{年|とし}の{天気|てんき}をふだんの{年|とし}とどう{比|くら}べるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -161,10 +161,36 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Nederbördsmätning: nederbörd mäts i millimeter (1 mm = 1 liter per kvadratmeter) med en nederbördsmätare; snö smälts före mätningen; manuella stationer läses av kl. 07 svensk tid och avser det senaste dygnet; frivilliga observatörer bidrar med mätningar.",
-   "SMHI: tumregel att 1 cm nysnö motsvarar ungefär 1 mm nederbörd; snödjup mäts i centimeter.",
-   "SMHI normalvärden 1991–2020: årsnederbörd i stora delar av Sverige ca 500–800 mm, mest i fjällen och i västra Sverige; Stockholm ca 550 mm per år; normalperioder på 30 år.",
-   "SMHI väderradar: flera radarstationer visar var det regnar; mängder mäts säkrast på marken."
+   {
+    "text": "Nederbörd mäts i millimeter, och 1 mm motsvarar 1 liter vatten per kvadratmeter. Snö smälts före mätningen. Manuella stationer läses av på morgonen och anger nederbörden för det senaste dygnet; många mätningar görs av frivilliga observatörer.",
+    "source": "SMHI Kunskapsbanken, ”Hur mäts nederbörd?”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tumregel: 1 cm nysnö motsvarar ungefär 1 mm nederbörd. Snödjup mäts i centimeter.",
+    "source": "SMHI Kunskapsbanken, ”Snödjup”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Normalvärden 1991–2020: årsnederbörden är i stora delar av Sverige cirka 500–800 mm, mest i fjällen och i västra Sverige och minst på Öland och Gotland.",
+    "source": "SMHI, ”Normal uppmätt årsnederbörd 1991–2020”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "SMHI har ett nät av väderradarstationer som visar var det regnar; mängden nederbörd mäts säkrast på marken.",
+    "source": "SMHI Kunskapsbanken, ”Väderradar”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sveriges högsta uppmätta temperatur är 38,0 °C (Målilla 1947 och Ultuna 1933).",
+    "source": "SMHI, ”Temperaturrekord”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +201,6 @@
    "Tittar du på väderradarn i en app? När?",
    "Vad händer i naturen och i samhället under en lång torrperiod?"
   ]
- }
+ },
+ "standard": 2
 }

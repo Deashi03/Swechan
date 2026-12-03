@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-02",
  "titleSv": "Åska och blixtar",
  "titleJa": "{雷|かみなり}と{稲妻|いなずま}",
- "descriptionSv": "Åska och blixtar: åska, åskväder, kvav, laddning, urladdning, blixt, blixtra, knall, åskmuller, mullra, avstånd, blixtnedslag, strömavbrott, åskledare och söka skydd.",
- "descriptionJa": "{雷|かみなり}と{稲妻|いなずま}：{雷|かみなり}、{雷雨|らいう}、むっとする、{電荷|でんか}、{放電|ほうでん}、{稲妻|いなずま}、{稲妻|いなずま}が{光|ひか}る、バーンという{音|おと}、{遠雷|えんらい}、ゴロゴロ{鳴|な}る、{距離|きょり}、{落雷|らくらい}、{停電|ていでん}、{避雷針|ひらいしん}、{避難|ひなん}する。",
+ "descriptionSv": "Lär dig förklara hur åska och blixtar uppstår, räkna ut hur långt bort ett åskväder är och veta hur man skyddar sig när det åskar.",
+ "descriptionJa": "{雷|かみなり}と{稲妻|いなずま}がどうやって{起|お}こるかを{説明|せつめい}し、{雷雨|らいう}がどのくらい{遠|とお}くにあるかを{計算|けいさん}し、{雷|かみなり}のときにどう{身|み}を{守|まも}るかがわかるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -155,9 +155,24 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Åska: laddningar separeras i bymoln när iskorn och vattendroppar kolliderar (oftast positivt upptill, negativt nertill); blixten är en elektrisk urladdning; blixtkanalen värms till omkring 30 000 °C och luften expanderar explosivt, vilket hörs som åska.",
-   "Ljudets hastighet i luft ca 340 m/s, dvs. ungefär 1 km på 3 sekunder: avståndet i km ≈ antalet sekunder mellan blixt och åska delat med 3.",
-   "MSB/SMHI råd vid åska: sök skydd i hus eller bil, undvik ensamma träd, öppna fält och bad."
+   {
+    "text": "I bymoln skiljs laddningar åt när iskorn och vattendroppar kolliderar, oftast med positiv laddning upptill och negativ nertill; blixten är en elektrisk urladdning. Blixtkanalen värms till omkring 30 000 °C, luften utvidgas explosionsartat och det hörs som åska.",
+    "source": "SMHI Kunskapsbanken, ”Åska”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ljudets hastighet i luft är cirka 340 m/s, alltså ungefär 1 km på 3 sekunder: avståndet i kilometer ≈ antalet sekunder mellan blixt och åska delat med 3.",
+    "source": "SMHI Kunskapsbanken, ”Åska”; Nationalencyklopedin, ”ljudhastighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Råd vid åska: sök skydd i ett hus eller en bil, undvik ensamma träd, öppna fält och bad.",
+    "source": "SMHI, ”Råd vid åska”; Krisinformation.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -168,5 +183,6 @@
    "Är åska vanlig där du kommer ifrån? När på året?",
    "Har du någon gång varit med om ett strömavbrott? Vad hände?"
   ]
- }
+ },
+ "standard": 2
 }

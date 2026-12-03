@@ -4,7 +4,7 @@
  * med jordklot, termometer, kurvor och mätare. Orange visar det ordet betyder, grått det som ordet inte är.
  * Bara siffror, enheter och tecken; inga ord.
  */
-import { C, all, arrow, circle, g, line, path, rect, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, moving, path, rect, waIn, waPulse, waShake, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -40,7 +40,7 @@ export const MANUAL_WEATHER_MOTIFS: Record<string, Svg> = {
   'manv.avdunstning': all(sky('#bfe3f5'), sun(98, 22, 10), path('M10 98 C30 92 60 92 80 98 L80 108 L10 108 Z', '#8fc7e8', C.ink, 1.4), ...range(4).map((i) => waIn(`b5-avdunstning-${i}`, 0, 20, path(`M${22 + i * 14} ${78 - i * 6} c-3 -5 3 -9 0 -14 c-3 -5 3 -9 0 -14`, 'none', HL, 2.4)))),
   'manv.kondensation': all(path('M30 30 L30 102 L70 102 L70 30 Z', '#e6f3fb', C.ink, 2), rect(34, 60, 32, 40, '#8fc7e8', 2, null), ...range(3).map((i) => circle(42 + i * 9, 54, 2.4, C.white, '#9bc8e4', 1)), ...range(10).map((i) => circle(30 + (i % 2 ? 42 : -2), 38 + i * 6, 2.2, HL, C.ink, 0.6)), ...range(3).map((i) => path(`M${90 + i * 8} 30 c-3 5 3 9 0 14`, 'none', C.grey, 2)), arrow(88, 54, 76, 60, HL, 2.4)),
   'manv.relativ-luftfuktighet': all(rect(16, 20, 50, 80, C.white, 6, C.ink, 2), rect(16, 52, 50, 48, '#8fc7e8', 6, null), line('M16 52 L66 52', HL, 2.6), line('M12 20 L70 20', C.ink, 2, '4 3'), T(92, 26, '100 %', 12), T(92, 60, '60 %', 16, HL), line('M68 52 L76 56', HL, 1.6)),
-  'manv.uppklarnande': all(...[0, 1, 2].map((i) => all(rect(4 + i * 38, 20, 36, 70, ['#c9d3dc', '#d6e2ec', '#bfe3f5'][i]!, 4, C.grey2, 1.2), ...(i < 2 ? [cloud(22 + i * 38, 46 + i * 6, 0.75 - i * 0.2, C.grey2)] : []), ...(i > 0 ? [sun(28 + i * 38 - (i === 2 ? 6 : 0), 40, 4 + i * 3)] : []), ...(i === 0 ? [drops(10, 56, 4, 24)] : []))), arrow(10, 104, 112, 104, HL, 2.4)),
+  'manv.uppklarnande': all(...[0, 1, 2].map((i) => moving(`manv-uppklarnande-${i}`, i ? `0%,${i * 25}%{opacity:.1}${i * 25 + 20}%,100%{opacity:1}` : '0%,100%{opacity:1}', { dur: 3.6 }, rect(4 + i * 38, 20, 36, 70, ['#c9d3dc', '#d6e2ec', '#bfe3f5'][i]!, 4, C.grey2, 1.2), ...(i < 2 ? [cloud(22 + i * 38, 46 + i * 6, 0.75 - i * 0.2, C.grey2)] : []), ...(i > 0 ? [sun(28 + i * 38 - (i === 2 ? 6 : 0), 40, 4 + i * 3)] : []), ...(i === 0 ? [drops(10, 56, 4, 24)] : []))), waIn('manv-uppklarnande-pil', -30, 0, arrow(10, 104, 112, 104, HL, 2.4))),
   'manv.urladdning': all(sky('#4a5468'), cloud(50, 24, 1.6, C.grey), waPulse('b5-urladdning-1', path('M48 38 L38 66 L50 66 L40 98 L68 58 L54 58 L64 38 Z', C.yellow, HL, 2)), ground('#5c6d55', 100), ...range(4).map((i) => T(30 + i * 14, 18, i % 2 ? '−' : '+', 10, C.white))),
   'manv.frostig': all(sky('#e6f1f8'), ground('#e8f2f6'), ...range(6).map((i) => path(`M${14 + i * 18} 98 L${14 + i * 18} 78`, '#9bc8e4', '3')), ...range(14).map((i) => circle(10 + (i * 31) % 104, 74 + (i * 17) % 24, 2, C.white, '#9bc8e4', 1)), path('M86 54 L86 98', C.brown, '3'), path('M86 64 L76 54 M86 72 L96 62', C.brown, '2'), ...range(6).map((i) => circle(74 + i * 5, 50 + (i % 2) * 8, 2.6, C.white, '#9bc8e4', 1)), T(40, 34, '−2 °C', 13, HL)),
   // Fronter och snöoväder

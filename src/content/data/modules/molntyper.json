@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Molntyper",
  "titleJa": "{雲|くも}の{種類|しゅるい}",
- "descriptionSv": "Molntyper: molntyp, höjd, iskristall, fjädermoln, skiktmoln, skikt, dimmoln, dimma, regnmoln, molntäcke, stackmoln, vattenånga, kondensera, torna upp sig och bymoln.",
- "descriptionJa": "{雲|くも}の{種類|しゅるい}：{雲|くも}の{種類|しゅるい}、{高|たか}さ、{氷|こおり}の{結晶|けっしょう}、{巻雲|けんうん}、{高層雲|こうそううん}、{層|そう}、{層雲|そううん}、{霧|きり}、{雨雲|あまぐも}、{空|そら}を{覆|おお}う{雲|くも}、{積雲|せきうん}、{水蒸気|すいじょうき}、{凝結|ぎょうけつ}する、{高|たか}くそびえる、{積乱雲|せきらんうん}。",
+ "descriptionSv": "Lär dig känna igen och beskriva de vanligaste molnen, förstå varför de ligger på olika höjd och vad de säger om vädret som kommer.",
+ "descriptionJa": "よく{見|み}る{雲|くも}を{見分|みわ}けて{説明|せつめい}できるようになります。{雲|くも}によって{高|たか}さがちがう{理由|りゆう}や、{雲|くも}を{見|み}てこれからの{天気|てんき}がどうわかるかを{学|まな}びます。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -155,9 +155,24 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Molnklassificering: cumulus – stackmoln, cirrus – fjädermoln, altostratus – skiktmoln, stratus – dimmoln (bas ofta under 500 m), nimbostratus – regnmoln, cumulonimbus – bymoln.",
-   "SMHI Kunskapsbanken, Moln på olika höjder: höga moln oftast över 5 km och av iskristaller; medelhöga ungefär 2–7 km; bymoln med stor vertikal utsträckning.",
-   "WMO International Cloud Atlas: tio molnsläkten (huvudtyper) indelade efter höjd."
+   {
+    "text": "WMO:s internationella molnatlas delar in molnen i tio huvudtyper (släkten) efter höjd och form: höga, medelhöga och låga moln samt moln med stor vertikal utsträckning.",
+    "source": "WMO, International Cloud Atlas",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Svenska namn: cirrus = fjädermoln, altostratus = skiktmoln, stratus = dimmoln, nimbostratus = regnmoln, cumulus = stackmoln, cumulonimbus = bymoln. Höga moln ligger på mellersta breddgrader oftast över cirka 5 km och består av iskristaller; medelhöga moln ligger på ungefär 2–7 km; dimmolnens bas ligger ofta under 500 m.",
+    "source": "SMHI Kunskapsbanken, ”Moln”; WMO, International Cloud Atlas",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bymoln (cumulonimbus) kan nå 10–15 km höjd och ger kraftiga skurar, byar, hagel och åska.",
+    "source": "SMHI Kunskapsbanken, ”Moln”; WMO, International Cloud Atlas",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -168,5 +183,6 @@
    "Kan man förutsäga vädret genom att titta på molnen? Hur?",
    "Vad är det vackraste molnet eller den vackraste himlen du har sett?"
   ]
- }
+ },
+ "standard": 2
 }
