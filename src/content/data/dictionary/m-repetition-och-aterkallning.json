@@ -27,6 +27,11 @@
        "ja": "{私|わたし}は{英語|えいご}をおさらいする{必要|ひつよう}があります。"
       }
      ],
+     "labelSv": "kunskaper",
+     "explanation": {
+      "sv": "Man fräschar upp något som man har kunnat men nästan har glömt. Det går mycket snabbare än att lära sig allt från början.",
+      "ja": "{前|まえ}はできたのに、ほとんど{忘|わす}れてしまったことをおさらいすることです。{最初|さいしょ}から{全部|ぜんぶ}{学|まな}び{直|なお}すより、ずっと{早|はや}くできます。"
+     },
      "frame": {
       "subject": "Hon",
       "complement": "sina kunskaper"
@@ -38,9 +43,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.fräscha-upp.2",
+     "ja": "（{部屋|へや}などを）きれいにし{直|なお}す、{新|あたら}しくする",
+     "defSv": "Göra något fint och fräscht igen, till exempel ett rum.",
+     "defJa": "{部屋|へや}などを、また{新|あたら}しくきれいにすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi ska fräscha upp köket i sommar.",
+       "ja": "この{夏|なつ}、{台所|だいどころ}をきれいに{直|なお}すつもりです。"
+      }
+     ],
+     "labelSv": "göra fräsch",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.om-och-om-igen",
@@ -63,6 +92,10 @@
        "ja": "{彼女|かのじょ}は{単語|たんご}を{何度|なんど}も{何度|なんど}も{読|よ}みます。"
       }
      ],
+     "explanation": {
+      "sv": "Om och om igen säger att något händer många gånger, ofta fler gånger än man vill. Man säger det till exempel när någon frågar samma sak hela tiden.",
+      "ja": "「om och om igen」は、{何|なに}かが{何度|なんど}も、{時|とき}にはうんざりするほど{起|お}きることを{表|あらわ}します。たとえば、{誰|だれ}かがずっと{同|おな}じことを{聞|き}くときに{使|つか}います。"
+     },
      "tags": [
       "utbildning",
       "studieteknik",
@@ -72,7 +105,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glömskekurva",
@@ -98,7 +135,16 @@
       {
        "sv": "Glömskekurvan faller snabbt de första dagarna.",
        "ja": "{忘却曲線|ぼうきゃくきょくせん}は、{最初|さいしょ}の{数日|すうじつ}で{急|きゅう}に{下|さ}がります。"
+      },
+      {
+       "sv": "Om man repeterar efter en dag faller glömskekurvan långsammare.",
+       "ja": "{一日後|いちにちご}に{復習|ふくしゅう}すると、{忘却曲線|ぼうきゃくきょくせん}はもっとゆっくり{下|さ}がります。"
       }
+     ],
+     "collocations": [
+      "glömskekurvan faller",
+      "en brant glömskekurva",
+      "Ebbinghaus glömskekurva"
      ],
      "explanation": {
       "sv": "Glömskekurvan visar att man glömmer mycket av det nya redan efter några timmar och dagar, om man inte repeterar. Varje gång man repeterar går det långsammare att glömma. Därför är det bättre att repetera lite med jämna mellanrum än mycket på en gång.",
@@ -113,7 +159,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.testa-sig-själv",
@@ -154,7 +204,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.instuderingsfråga",
@@ -180,7 +234,16 @@
       {
        "sv": "Efter varje kapitel finns tio instuderingsfrågor.",
        "ja": "{各章|かくしょう}の{後|あと}に、{確認問題|かくにんもんだい}が{十問|じゅうもん}あります。"
+      },
+      {
+       "sv": "Läraren delade ut instuderingsfrågor inför provet.",
+       "ja": "{先生|せんせい}は{試験|しけん}に{向|む}けて{確認問題|かくにんもんだい}を{配|くば}りました。"
       }
+     ],
+     "collocations": [
+      "svara på instuderingsfrågor",
+      "instuderingsfrågor till ett kapitel",
+      "skriva instuderingsfrågor"
      ],
      "explanation": {
       "sv": "Instuderingsfrågor är frågor som läraren eller boken ger för att man ska kunna plugga på det viktigaste. Man svarar på dem själv, ofta skriftligt. Att studera in något är ett gammalt sätt att säga att man lär sig något noga. Instuderingsfrågor är vanliga inför prov.",
@@ -195,7 +258,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
