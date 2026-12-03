@@ -26,6 +26,10 @@
        "ja": "4 × 3 = 12は{掛|か}け{算|ざん}です。"
       }
      ],
+     "explanation": {
+      "sv": "Multiplikation är räknesättet gånger. 4 × 3 betyder att man tar 4 tre gånger: 4 + 4 + 4 = 12. Ordningen spelar ingen roll: 3 × 4 blir också 12.",
+      "ja": "{掛|か}け{算|ざん}は「{掛|か}ける」の{計算|けいさん}です。4 × 3は、4を3{回|かい}{足|た}すこと（4 + 4 + 4 = 12）と{同|おな}じです。{順番|じゅんばん}を{変|か}えても{答|こた}えは{同|おな}じで、3 × 4も12です。"
+     },
      "usageNote": {
       "sv": "Man läser 4 × 3 som ”fyra gånger tre”.",
       "ja": "4 × 3は「fyra gånger tre」と{読|よ}みます。{動詞|どうし}は「multiplicera（{掛|か}ける）」です。"
@@ -38,7 +42,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.faktor",
@@ -66,15 +74,44 @@
        "ja": "{掛|か}ける{数|かず}の1つが0なら、{答|こた}えはいつも0です。"
       }
      ],
+     "explanation": {
+      "sv": "Faktorerna är talen som man tar gånger varandra. I 6 × 7 = 42 är 6 och 7 faktorer. Om man byter plats på faktorerna blir svaret detsamma.",
+      "ja": "faktor（{因数|いんすう}）は、{掛|か}け{合|あ}わせるそれぞれの{数|かず}です。6 × 7 = 42では、6と7がfaktorです。faktorの{順番|じゅんばん}を{入|い}れ{替|か}えても、{答|こた}えは{同|おな}じです。"
+     },
+     "labelSv": "i matematik",
      "tags": [
       "matematik",
       "tal"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.faktor.2",
+     "ja": "{要因|よういん}、{要素|ようそ}",
+     "defSv": "Något som påverkar hur det blir.",
+     "defJa": "{結果|けっか}に{影響|えいきょう}を{与|あた}えるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vädret är en viktig faktor när man planerar en resa.",
+       "ja": "{旅行|りょこう}を{計画|けいかく}するとき、{天気|てんき}は{大切|たいせつ}な{要因|よういん}です。"
+      }
+     ],
+     "labelSv": "något som påverkar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.produkt",
@@ -122,6 +159,10 @@
        "ja": "6と7の{積|せき}はいくつですか。"
       }
      ],
+     "explanation": {
+      "sv": "Produkten är svaret i en multiplikation. Produkten av 6 och 7 är 42, eftersom 6 × 7 = 42. I vardagen är en produkt oftast en vara som man kan köpa.",
+      "ja": "{積|せき}（produkt）は{掛|か}け{算|ざん}の{答|こた}えです。6 × 7 = 42なので、6と7の{積|せき}は42です。ふだんの{会話|かいわ}では、produktはたいてい{買|か}うことのできる{製品|せいひん}のことです。"
+     },
      "labelSv": "i matematik",
      "tags": [
       "matematik",
@@ -145,8 +186,8 @@
      ],
      "labelSv": "i kemi",
      "explanation": {
-      "sv": "I kemin är produkterna de nya ämnen som finns efter en reaktion. De står till höger om pilen i en reaktionsformel. Produkterna har andra egenskaper än ämnena man började med. Ordet betyder också en vara man köper och svaret i en multiplikation.",
-      "ja": "{化学|かがく}での「produkt」は、{反応|はんのう}の{後|あと}にできる{新|あたら}しい{物質|ぶっしつ}です。{化学反応式|かがくはんのうしき}では{矢印|やじるし}の{右|みぎ}に{書|か}きます。{生成物|せいせいぶつ}は、{最初|さいしょ}の{物質|ぶっしつ}とは{違|ちが}う{性質|せいしつ}を{持|も}っています。この{言葉|ことば}には「{製品|せいひん}」や「（{掛|か}け{算|ざん}の）{積|せき}」という{意味|いみ}もあります。"
+      "sv": "I kemin är produkterna de nya ämnen som finns efter en reaktion. De står till höger om pilen i en reaktionsformel och har andra egenskaper än ämnena man började med. Ordet betyder också en vara och svaret i en multiplikation.",
+      "ja": "{化学|かがく}での「produkt」は、{反応|はんのう}の{後|あと}にできる{新|あたら}しい{物質|ぶっしつ}です。{化学反応式|かがくはんのうしき}では{矢印|やじるし}の{右|みぎ}に{書|か}き、{最初|さいしょ}の{物質|ぶっしつ}とは{違|ちが}う{性質|せいしつ}を{持|も}っています。この{言葉|ことば}には「{製品|せいひん}」や「（{掛|か}け{算|ざん}の）{積|せき}」という{意味|いみ}もあります。"
      },
      "tags": [
       "kemi",
@@ -156,7 +197,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.produkt.1"
+   }
   },
   {
    "id": "e.multiplikationstabell",
@@ -196,7 +242,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvadrattal",
@@ -224,6 +274,10 @@
        "ja": "5 × 5 = 25なので、25は{平方数|へいほうすう}です。"
       }
      ],
+     "explanation": {
+      "sv": "Ett kvadrattal får man när man tar ett heltal gånger sig självt, till exempel 3 × 3 = 9. De första kvadrattalen är 1, 4, 9, 16 och 25. Nio prickar kan man lägga i tre rader med tre prickar i varje.",
+      "ja": "{平方数|へいほうすう}は、ある{整数|せいすう}をそれ{自身|じしん}と{掛|か}けてできる{数|かず}です（3 × 3 = 9）。{最初|さいしょ}のいくつかは1、4、9、16、25です。9{個|こ}の{点|てん}は、3{個|こ}ずつ3{列|れつ}に{並|なら}べることができます。"
+     },
      "tags": [
       "matematik",
       "tal"
@@ -232,7 +286,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fördubbla",
@@ -262,6 +320,10 @@
        "ja": "25を2{倍|ばい}にすると50になります。"
       }
      ],
+     "explanation": {
+      "sv": "Fördubbla betyder att något blir dubbelt så stort eller dubbelt så många, alltså gånger två. Om man fördubblar 25 får man 50. Motsatsen är att ta hälften.",
+      "ja": "「fördubbla」は、{何|なに}かを2{倍|ばい}の{大|おお}きさや{数|かず}にすること、つまり×2です。25を2{倍|ばい}にすると50です。{反対|はんたい}は{半分|はんぶん}にすることです。"
+     },
      "frame": {
       "subject": "Vi",
       "complement": "antalet"
@@ -274,7 +336,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.liggande-stolen",
@@ -300,7 +366,15 @@
       {
        "sv": "I skolan lärde vi oss att räkna med liggande stolen.",
        "ja": "{学校|がっこう}で「{倒|たお}れた{椅子|いす}」の{書|か}き{方|かた}で{割|わ}り{算|ざん}を{習|なら}いました。"
+      },
+      {
+       "sv": "Maja visade sin pappa hur liggande stolen fungerar.",
+       "ja": "マヤはお{父|とう}さんに、「{倒|たお}れた{椅子|いす}」の{書|か}き{方|かた}を{見|み}せました。"
       }
+     ],
+     "collocations": [
+      "räkna med liggande stolen",
+      "ställa upp med liggande stolen"
      ],
      "explanation": {
       "sv": "Liggande stolen är ett vanligt sätt att räkna division på papper i svensk skola. Talet som ska delas står under ett vågrätt streck, och talet som man delar med står till höger, efter ett lodrätt streck. Svaret skriver man ovanför strecket. Strecken liknar en stol som ligger ner, och därför kallas metoden så. Andra länder, till exempel Japan, ställer upp divisionen på andra sätt.",
@@ -314,7 +388,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvot",
@@ -340,8 +418,17 @@
       {
        "sv": "Kvoten blir 4 om man delar 20 med 5.",
        "ja": "20を5で{割|わ}ると、{商|しょう}は4です。"
+      },
+      {
+       "sv": "Vilken kvot får du om du delar 36 med 9?",
+       "ja": "36を9で{割|わ}ると、{商|しょう}はいくつですか。"
       }
      ],
+     "collocations": [
+      "kvoten blir",
+      "kvoten av två tal"
+     ],
+     "labelSv": "i matematik",
      "explanation": {
       "sv": "Kvot är ordet i matematik för svaret i en division. Om man delar 15 med 3 blir kvoten 5. Ibland går divisionen inte jämnt upp, och då får man både en kvot och en rest: 17 delat med 5 ger kvoten 3 och resten 2.",
       "ja": "「kvot」は{割|わ}り{算|ざん}の{答|こた}えを{表|あらわ}す{数学|すうがく}の{言葉|ことば}です。15を3で{割|わ}ると{商|しょう}は5です。{割|わ}り{切|き}れないときは、{商|しょう}と{余|あま}りが{出|で}ます。17を5で{割|わ}ると、{商|しょう}は3、{余|あま}りは2です。"
@@ -353,8 +440,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.kvot.2",
+     "ja": "{割当|わりあて}、{割当量|わりあてりょう}",
+     "defSv": "En bestämd del eller ett bestämt antal som någon får, till exempel hur mycket fisk man får fånga.",
+     "defJa": "{誰|だれ}かに{割|わ}り{当|あ}てられた{決|き}まった{量|りょう}や{数|かず}。たとえば、とってよい{魚|さかな}の{量|りょう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Varje land får en kvot: så mycket fisk får det fånga.",
+       "ja": "{国|くに}ごとに{割当|わりあて}があり、とってよい{魚|さかな}の{量|りょう}が{決|き}まっています。"
+      }
+     ],
+     "labelSv": "bestämd del",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

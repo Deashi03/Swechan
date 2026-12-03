@@ -1,11 +1,11 @@
 {
  "id": "m.frekvens-och-period",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-03",
  "titleSv": "Frekvens och period",
  "titleJa": "{振動数|しんどうすう}と{周期|しゅうき}",
- "descriptionSv": "Frekvens och period: frekvens, periodtid, hertz, omvänt proportionell, stoppur, regelbunden, periodisk, upprepa, hjärtslag, metronom, slag per minut, vingslag, varv, varvtal, rotera och växelström.",
- "descriptionJa": "{振動数|しんどうすう}と{周期|しゅうき}：{振動数|しんどうすう}、{周期|しゅうき}、ヘルツ、{反比例|はんぴれい}する、ストップウォッチ、{規則正|きそくただ}しい、{周期的|しゅうきてき}な、くり{返|かえ}す、{心拍|しんぱく}、メトロノーム、{毎分|まいふん}の{拍数|はくすう}、{羽|は}ばたき、{一周|いっしゅう}、{回転数|かいてんすう}、{回|まわ}す、{交流|こうりゅう}。",
+ "descriptionSv": "Lär dig mäta hur lång tid en svängning tar och räkna ut hur många svängningar det blir på en sekund. Du får se samma idé i hjärtslag, i en metronom, i en myggas vingar och i elen i vägguttaget.",
+ "descriptionJa": "{一回|いっかい}の{振動|しんどう}にかかる{時間|じかん}を{測|はか}り、1{秒|びょう}に{何回|なんかい}{振動|しんどう}するかを{計算|けいさん}できるようになります。{同|おな}じ{考|かんが}え{方|かた}が、{心臓|しんぞう}の{鼓動|こどう}、メトロノーム、{蚊|か}の{羽|はね}、コンセントの{電気|でんき}にも{見|み}られることを{学|まな}びます。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -159,9 +159,24 @@
    }
   ],
   "factSources": [
-   "Elnätets frekvens: 50 Hz i Sverige; i Japan 50 Hz i östra och 60 Hz i västra delen (Svenska kraftnät; 資源エネルギー庁).",
-   "Vilopuls hos vuxna ungefär 60–80 slag per minut (1177 Vårdguiden).",
-   "Myggor slår med vingarna flera hundra gånger per sekund (Nationalencyklopedin, mygg)."
+   {
+    "text": "Elnätet har frekvensen 50 Hz i Sverige. I Japan är det 50 Hz i östra delen och 60 Hz i västra delen.",
+    "source": "Svenska kraftnät; 資源エネルギー庁 (Japans energimyndighet)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En vuxen människas puls i vila ligger ofta omkring 60–80 slag per minut.",
+    "source": "1177 Vårdguiden, om puls",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Myggor slår med vingarna flera hundra gånger per sekund, och det ger det ljusa surrandet.",
+    "source": "Nationalencyklopedin, uppslaget ”myggor”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +187,6 @@
    "Vet du hur många slag per minut ditt hjärta slår?",
    "Har du märkt att elen har olika frekvens i olika länder?"
   ]
- }
+ },
+ "standard": 2
 }

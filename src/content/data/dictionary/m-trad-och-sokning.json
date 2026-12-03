@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.linjär-sökning",
@@ -60,6 +64,10 @@
       {
        "sv": "Med linjär sökning kan det ta lång tid att hitta ett namn i en lång lista.",
        "ja": "{線形探索|せんけいたんさく}では、{長|なが}いリストから{名前|なまえ}を{見|み}つけるのに{時間|じかん}がかかることがあります。"
+      },
+      {
+       "sv": "En linjär sökning fungerar också när listan inte är sorterad.",
+       "ja": "{線形探索|せんけいたんさく}は、リストが{並|なら}べ{替|か}えられていなくても{使|つか}えます。"
       }
      ],
      "explanation": {
@@ -72,9 +80,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "använda linjär sökning",
+      "en linjär sökning genom listan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.binär-sökning",
@@ -100,6 +116,10 @@
       {
        "sv": "Med binär sökning hittar man ett tal bland tusen på högst tio steg.",
        "ja": "{二分探索|にぶんたんさく}なら、{千|せん}の{数|かず}の{中|なか}から{一|ひと}つを{最大|さいだい}10{回|かい}で{見|み}つけられます。"
+      },
+      {
+       "sv": "Datorn hittade namnet snabbt, eftersom den använde binär sökning.",
+       "ja": "{二分探索|にぶんたんさく}を{使|つか}ったので、コンピューターはすぐに{名前|なまえ}を{見|み}つけました。"
       }
      ],
      "explanation": {
@@ -112,9 +132,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "använda binär sökning",
+      "binär sökning i en sorterad lista"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mapp",
@@ -148,9 +176,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i datorn",
+     "order": 1
+    },
+    {
+     "id": "s.mapp.2",
+     "ja": "（{紙|かみ}を{入|い}れる）フォルダー、ファイル",
+     "defSv": "En sak av papp eller plast som man har papper i.",
+     "defJa": "{紙|かみ}を{入|い}れておく、{厚紙|あつがみ}やプラスチックのカバー。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Lägg kvittona i den blå mappen.",
+       "ja": "レシートは{青|あお}いファイルに{入|い}れてください。"
+      }
+     ],
+     "labelSv": "för papper",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordbok",
@@ -186,7 +239,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-alfabetisk-ordning",
@@ -219,9 +276,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I alfabetisk ordning betyder att man ordnar ord efter den första bokstaven, från A till Ö. Om två ord börjar på samma bokstav tittar man på nästa bokstav. Så står orden i en ordbok och namnen på en klasslista.",
+      "ja": "「i alfabetisk ordning」は、{言葉|ことば}を{最初|さいしょ}の{文字|もじ}によってAからÖまで{並|なら}べることです。{二|ふた}つの{言葉|ことば}が{同|おな}じ{文字|もじ}で{始|はじ}まるときは、{次|つぎ}の{文字|もじ}を{見|み}ます。{辞書|じしょ}の{言葉|ことば}やクラスの{名簿|めいぼ}の{名前|なまえ}は、このように{並|なら}んでいます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

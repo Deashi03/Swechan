@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.accelerera",
@@ -62,11 +66,20 @@
       {
        "sv": "Bilen accelererar när ljuset blir grönt.",
        "ja": "{信号|しんごう}が{青|あお}になると、{車|くるま}は{加速|かそく}します。"
+      },
+      {
+       "sv": "Tåget accelererade långsamt när det lämnade stationen.",
+       "ja": "{列車|れっしゃ}は{駅|えき}を{出|で}るとき、ゆっくり{加速|かそく}しました。"
       }
      ],
+     "labelSv": "fart",
+     "collocations": [
+      "accelerera snabbt",
+      "accelerera från 0 till 100"
+     ],
      "explanation": {
-      "sv": "Att accelerera betyder att öka hastigheten. En bil accelererar när föraren trycker på gaspedalen, och den bromsar när hastigheten minskar. Man kan också säga att en utveckling accelererar, till exempel att priserna stiger allt snabbare.",
-      "ja": "「accelerera」は{速度|そくど}を{上|あ}げることです。{運転手|うんてんしゅ}がアクセルを{踏|ふ}むと{車|くるま}は{加速|かそく}し、{速度|そくど}が{下|さ}がるときはブレーキをかけます（bromsa）。「{物価|ぶっか}の{上昇|じょうしょう}が{加速|かそく}する」のように、{変化|へんか}がどんどん{速|はや}くなることにも{使|つか}います。"
+      "sv": "Att accelerera betyder att öka hastigheten. En bil accelererar när föraren trycker på gaspedalen, och den bromsar när hastigheten minskar. Man kan också säga att en utveckling accelererar, alltså går allt snabbare.",
+      "ja": "「accelerera」は{速度|そくど}を{上|あ}げることです。{運転手|うんてんしゅ}がアクセルを{踏|ふ}むと{車|くるま}は{加速|かそく}し、{速度|そくど}を{下|さ}げるときはブレーキをかけます（bromsa）。{変化|へんか}がどんどん{速|はや}くなるときにも「accelerera」と{言|い}います。"
      },
      "frame": {
       "subject": "Bilen"
@@ -77,9 +90,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.accelerera.2",
+     "ja": "（{変化|へんか}が）{加速|かそく}する、{速|はや}まる",
+     "defSv": "Om en förändring: gå snabbare och snabbare.",
+     "defJa": "{変化|へんか}が、どんどん{速|はや}くなる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Utvecklingen har accelererat de senaste åren.",
+       "ja": "ここ{数年|すうねん}で、{発展|はってん}のスピードが{上|あ}がっています。"
+      }
+     ],
+     "labelSv": "förändring",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förändringshastighet",
@@ -105,7 +142,15 @@
       {
        "sv": "Förändringshastigheten är 3 grader per timme.",
        "ja": "{変化|へんか}の{速|はや}さは{一時間|いちじかん}あたり 3 {度|ど}です。"
+      },
+      {
+       "sv": "Derivatan visar förändringshastigheten i ett visst ögonblick.",
+       "ja": "{微分係数|びぶんけいすう}は、ある{瞬間|しゅんかん}の{変化|へんか}の{速|はや}さを{示|しめ}します。"
       }
+     ],
+     "collocations": [
+      "förändringshastigheten för",
+      "en hög förändringshastighet"
      ],
      "explanation": {
       "sv": "Förändringshastighet betyder hur snabbt något ändras, räknat per sekund, per timme, per år och så vidare. Hastighet är förändringshastigheten för en sträcka: hur många kilometer per timme. Men man kan också tala om förändringshastigheten för en temperatur, ett pris eller antalet människor i ett land. Derivatan är förändringshastigheten i ett visst ögonblick.",
@@ -119,7 +164,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sekant",
@@ -145,7 +194,15 @@
       {
        "sv": "Sekantens lutning är medelhastigheten.",
        "ja": "{割線|かっせん}の{傾|かたむ}きが{平均|へいきん}の{速|はや}さです。"
+      },
+      {
+       "sv": "Han drog en sekant genom punkterna (1, 2) och (3, 8).",
+       "ja": "{彼|かれ}は{点|てん} (1, 2) と (3, 8) を{通|とお}る{割線|かっせん}を{引|ひ}きました。"
       }
+     ],
+     "collocations": [
+      "dra en sekant",
+      "sekantens lutning"
      ],
      "explanation": {
       "sv": "En sekant är en rät linje som skär en kurva i två punkter. Sekantens lutning visar hur mycket kurvan ändras i genomsnitt mellan punkterna, till exempel medelhastigheten. Om man flyttar punkterna närmare och närmare varandra, närmar sig sekanten tangenten, och lutningen närmar sig derivatan.",
@@ -159,7 +216,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.derivata",
@@ -185,7 +246,16 @@
       {
        "sv": "Derivatan är 2 när x = 1.",
        "ja": "x = 1 のとき、{微分係数|びぶんけいすう}は 2 です。"
+      },
+      {
+       "sv": "Om man vet derivatan kan man se om kurvan stiger eller faller.",
+       "ja": "{導関数|どうかんすう}がわかれば、{曲線|きょくせん}が{上|あ}がっているか{下|さ}がっているかがわかります。"
       }
+     ],
+     "collocations": [
+      "derivatan av",
+      "derivatan i en punkt",
+      "beräkna derivatan"
      ],
      "explanation": {
       "sv": "Derivatan visar hur snabbt en funktion ändras i ett visst ögonblick eller i en viss punkt. I grafen är derivatan lutningen på tangenten. Om en funktion visar hur långt en bil har kört, så är derivatan bilens hastighet, alltså det som hastighetsmätaren visar. Man skriver ofta f′(x). På svenska används derivata både för talet i en punkt och för hela funktionen f′(x).",
@@ -199,7 +269,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

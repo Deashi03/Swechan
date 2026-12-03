@@ -32,9 +32,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Pluspolen är den positiva änden på ett batteri, märkt med +. Strömmen räknas av tradition gå ut från pluspolen, genom lampan och tillbaka in i batteriet.",
+      "ja": "プラス{極|きょく}は{電池|でんち}のプラス{側|がわ}の{端|はし}で、＋の{印|しるし}がついています。{電流|でんりゅう}は、{昔|むかし}からの{決|き}まりで、プラス{極|きょく}から{出|で}てランプを{通|とお}り、{電池|でんち}に{戻|もど}ると{考|かんが}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.minuspol",
@@ -68,9 +76,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Minuspolen är den negativa änden på ett batteri, märkt med −. Därifrån går elektronerna ut genom sladden och vidare mot pluspolen.",
+      "ja": "マイナス{極|きょく}は{電池|でんち}のマイナス{側|がわ}の{端|はし}で、－の{印|しるし}がついています。{電子|でんし}はそこからコードを{通|とお}って、プラス{極|きょく}へ{向|む}かいます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spänning",
@@ -96,6 +112,10 @@
       {
        "sv": "Spänningen i ett vägguttag är mycket högre än i ett batteri.",
        "ja": "コンセントの{電圧|でんあつ}は、{電池|でんち}よりずっと{高|たか}いです。"
+      },
+      {
+       "sv": "Hög spänning kan vara livsfarlig.",
+       "ja": "{高|たか}い{電圧|でんあつ}は{命|いのち}にかかわることがあります。"
       }
      ],
      "labelSv": "elektrisk",
@@ -110,7 +130,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "hög spänning",
+      "spänningen i uttaget",
+      "mäta spänningen"
+     ]
     },
     {
      "id": "s.spänning.2",
@@ -199,6 +224,10 @@
       {
        "sv": "En mobil laddas med likström.",
        "ja": "スマートフォンは{直流|ちょくりゅう}で{充電|じゅうでん}されます。"
+      },
+      {
+       "sv": "Solcellerna på taket ger likström.",
+       "ja": "{屋根|やね}の{太陽電池|たいようでんち}は{直流|ちょくりゅう}を{生|う}み{出|だ}します。"
       }
      ],
      "explanation": {
@@ -211,9 +240,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "likström från ett batteri",
+      "göra om växelström till likström"
+     ],
+     "usageNote": {
+      "sv": "Motsatsen är växelström, som byter riktning många gånger i sekunden.",
+      "ja": "{反対|はんたい}は「växelström（{交流|こうりゅう}）」で、{一秒|いちびょう}に{何回|なんかい}も{向|む}きが{変|か}わります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elnät",
@@ -239,6 +280,10 @@
       {
        "sv": "Stormen skadade elnätet i hela byn.",
        "ja": "{嵐|あらし}で、{村|むら}じゅうの{送電網|そうでんもう}が{被害|ひがい}を{受|う}けました。"
+      },
+      {
+       "sv": "Stugan i skogen har ingen el från elnätet.",
+       "ja": "{森|もり}の{中|なか}の{小屋|こや}には、{送電網|そうでんもう}からの{電気|でんき}が{来|き}ていません。"
       }
      ],
      "explanation": {
@@ -251,9 +296,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ansluten till elnätet",
+      "det svenska elnätet",
+      "bygga ut elnätet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,12 +24,20 @@
       {
        "sv": "Hastighetsmätaren visar bilens momentanhastighet.",
        "ja": "スピードメーターは{車|くるま}の{瞬間速度|しゅんかんそくど}を{示|しめ}します。"
+      },
+      {
+       "sv": "När bussen står vid hållplatsen är momentanhastigheten noll.",
+       "ja": "バスが{停留所|ていりゅうじょ}に{止|と}まっているとき、{瞬間速度|しゅんかんそくど}はゼロです。"
       }
      ],
      "explanation": {
       "sv": "Momentanhastigheten är hastigheten i ett visst ögonblick, till exempel när du tittar på hastighetsmätaren. Medelhastigheten är i stället hela sträckan delat med hela tiden. En buss kan ha medelhastigheten 30 kilometer i timmen fast momentanhastigheten ibland är 60 och ibland noll.",
       "ja": "「momentanhastighet」は、ある{瞬間|しゅんかん}の{速|はや}さです。スピードメーターを{見|み}たときの{数字|すうじ}がそれにあたります。{一方|いっぽう}、{平均速度|へいきんそくど}は{全体|ぜんたい}の{道|みち}のりを{全体|ぜんたい}の{時間|じかん}で{割|わ}ったものです。バスの{平均速度|へいきんそくど}が{時速|じそく}30キロでも、{瞬間速度|しゅんかんそくど}は60のときもあれば、ゼロのときもあります。"
      },
+     "collocations": [
+      "momentanhastigheten just nu",
+      "medelhastighet och momentanhastighet"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.meter-per-sekund",
@@ -57,13 +69,17 @@
      "concept": false,
      "examples": [
       {
-       "sv": "En snabb människa springer ungefär tio meter per sekund.",
-       "ja": "{足|あし}の{速|はや}い{人|ひと}は{秒速|びょうそく}およそ10メートルで{走|はし}ります。"
+       "sv": "De snabbaste människorna springer ungefär tio meter per sekund.",
+       "ja": "いちばん{足|あし}の{速|はや}い{人|ひと}たちは、{秒速|びょうそく}およそ10メートルで{走|はし}ります。"
       }
      ],
      "usageNote": {
       "sv": "Förkortas m/s. En meter per sekund är 3,6 kilometer i timmen.",
       "ja": "「m/s」と{略|りゃく}します。{秒速|びょうそく}1メートルは{時速|じそく}3.6キロです。"
+     },
+     "explanation": {
+      "sv": "Meter per sekund säger hur många meter något rör sig på en sekund. Man använder det mest i fysik och om vind. Om man tar talet gånger 3,6 får man kilometer i timmen.",
+      "ja": "「meter per sekund」は、1{秒|びょう}に{何|なん}メートル{進|すす}むかを{表|あらわ}します。おもに{物理|ぶつり}や{風|かぜ}の{強|つよ}さについて{使|つか}います。3.6をかけると、{時速|じそく}{何|なん}キロかがわかります。"
      },
      "tags": [
       "fysik",
@@ -73,7 +89,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konstant-hastighet",
@@ -101,6 +121,10 @@
        "ja": "{高速道路|こうそくどうろ}で{車|くるま}は{一定|いってい}の{速度|そくど}を{保|たも}っています。"
       }
      ],
+     "explanation": {
+      "sv": "Konstant betyder att något inte ändras. Vid konstant hastighet går man lika fort hela tiden och åt samma håll. Då ändras hastigheten inte alls.",
+      "ja": "「konstant」は{変|か}わらないという{意味|いみ}です。{一定|いってい}の{速度|そくど}のときは、ずっと{同|おな}じ{速|はや}さで{同|おな}じ{向|む}きに{進|すす}みます。つまり、{速度|そくど}はまったく{変|か}わりません。"
+     },
      "tags": [
       "fysik",
       "mekanik"
@@ -109,7 +133,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.acceleration",
@@ -135,21 +163,55 @@
       {
        "sv": "Den elektriska bilen har en hög acceleration.",
        "ja": "その{電気自動車|でんきじどうしゃ}は{加速度|かそくど}が{大|おお}きいです。"
+      },
+      {
+       "sv": "Vid starten är tågets acceleration ungefär en meter per sekund i kvadrat.",
+       "ja": "{発車|はっしゃ}のとき、{列車|れっしゃ}の{加速度|かそくど}はおよそ{毎秒毎秒|まいびょうまいびょう}1メートルです。"
       }
      ],
      "explanation": {
       "sv": "Acceleration betyder att hastigheten ändras. En bil som går från 0 till 100 kilometer i timmen på fem sekunder har stor acceleration. I fysiken räknar man accelerationen i meter per sekund i kvadrat (m/s²). Även när något saktar ner har det en acceleration, men då pekar den bakåt.",
       "ja": "「acceleration」は{速度|そくど}が{変|か}わることです。5{秒|びょう}で{時速|じそく}0キロから100キロになる{車|くるま}は、{加速度|かそくど}が{大|おお}きいと{言|い}えます。{物理|ぶつり}では{加速度|かそくど}をm/s²（メートル{毎秒毎秒|まいびょうまいびょう}）で{表|あらわ}します。スピードが{落|お}ちるときにも{加速度|かそくど}はありますが、そのときは{進|すす}む{向|む}きと{反対|はんたい}{向|む}きです。"
      },
+     "collocations": [
+      "hög acceleration",
+      "en acceleration på 2 m/s²",
+      "acceleration och retardation"
+     ],
      "tags": [
       "fysik",
       "mekanik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "fart",
+     "order": 1
+    },
+    {
+     "id": "s.acceleration.2",
+     "ja": "（{物事|ものごと}の）{加速|かそく}",
+     "defSv": "När något händer snabbare och snabbare.",
+     "defJa": "{物事|ものごと}がどんどん{速|はや}く{進|すす}むこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Under våren kom en acceleration av priserna: de steg snabbare och snabbare.",
+       "ja": "{春|はる}に{物価|ぶっか}の{上昇|じょうしょう}が{加速|かそく}し、{値段|ねだん}はどんどん{速|はや}く{上|あ}がりました。"
+      }
+     ],
+     "labelSv": "ökad takt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.retardation",
@@ -175,12 +237,20 @@
       {
        "sv": "Bussens retardation var så stor att väskan föll ner på golvet.",
        "ja": "バスの{減速|げんそく}が{急|きゅう}だったので、かばんが{床|ゆか}に{落|お}ちました。"
+      },
+      {
+       "sv": "När bussen bromsar hårt är retardationen mycket stor.",
+       "ja": "バスが{強|つよ}くブレーキをかけると、{減速|げんそく}がとても{大|おお}きくなります。"
       }
      ],
      "explanation": {
       "sv": "Retardation är motsatsen till acceleration: hastigheten minskar. Ordet används mest i fysik och i trafiken. I vardagen säger man att bilen bromsar eller saktar ner. Många fysiker säger också att retardation är en negativ acceleration.",
       "ja": "「retardation」は「acceleration」の{反対|はんたい}で、{速度|そくど}が{小|ちい}さくなることです。おもに{物理|ぶつり}や{交通|こうつう}の{分野|ぶんや}で{使|つか}います。ふだんは「bromsar（ブレーキをかける）」や「saktar ner（スピードを{落|お}とす）」と{言|い}います。{物理|ぶつり}では、マイナスの{加速度|かそくど}とも{言|い}います。"
      },
+     "collocations": [
+      "kraftig retardation",
+      "retardationen när man bromsar"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -189,7 +259,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "Den medicinska betydelsen (försenad utveckling) är föråldrad och tas inte med."
+   }
   },
   {
    "id": "e.bromssträcka",
@@ -225,7 +300,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fartkamera",
@@ -261,7 +340,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fritt-fall",
@@ -287,21 +370,54 @@
       {
        "sv": "Stenen är i fritt fall tills den slår i vattnet.",
        "ja": "{石|いし}は{水|みず}に{当|あ}たるまで{自由落下|じゆうらっか}します。"
+      },
+      {
+       "sv": "Hopparen är i fritt fall i några sekunder innan fallskärmen öppnas.",
+       "ja": "パラシュートが{開|ひら}く{前|まえ}の{数秒間|すうびょうかん}、ジャンパーは{自由落下|じゆうらっか}しています。"
       }
      ],
      "explanation": {
       "sv": "Fritt fall betyder att något faller och att tyngdkraften är den enda kraft som verkar. Då ökar hastigheten med ungefär 9,8 meter per sekund varje sekund. I verkligheten bromsar luften lite, men för en sten som faller en kort bit kan man räkna med fritt fall.",
       "ja": "「fritt fall」は、{重力|じゅうりょく}だけがはたらいて{物|もの}が{落|お}ちることです。そのとき{速度|そくど}は1{秒|びょう}ごとにおよそ{秒速|びょうそく}9.8メートルずつ{増|ふ}えます。{実際|じっさい}には{空気|くうき}が{少|すこ}しブレーキになりますが、{石|いし}が{短|みじか}い{距離|きょり}を{落|お}ちる{場合|ばあい}は{自由落下|じゆうらっか}と{考|かんが}えてかまいません。"
      },
+     "collocations": [
+      "vara i fritt fall",
+      "falla fritt"
+     ],
      "tags": [
       "fysik",
       "mekanik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "fysik",
+     "order": 1
+    },
+    {
+     "id": "s.fritt-fall.2",
+     "ja": "（{値段|ねだん}などの）{急落|きゅうらく}",
+     "defSv": "När något snabbt blir mycket lägre eller sämre, till exempel priser.",
+     "defJa": "{値段|ねだん}などが、{急|きゅう}にとても{低|ひく}く、または{悪|わる}くなること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Priserna på huset var i fritt fall hela våren.",
+       "ja": "その{家|いえ}の{値段|ねだん}は、{春|はる}の{間|あいだ}ずっと{急落|きゅうらく}していました。"
+      }
+     ],
+     "labelSv": "snabb nedgång",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

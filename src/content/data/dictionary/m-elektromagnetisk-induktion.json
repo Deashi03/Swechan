@@ -24,6 +24,10 @@
       {
        "sv": "När magneten rör sig inne i spolen börjar det gå en ström.",
        "ja": "{磁石|じしゃく}がコイルの{中|なか}で{動|うご}くと、{電流|でんりゅう}が{流|なが}れ{始|はじ}めます。"
+      },
+      {
+       "sv": "Ju fler varv spolen har, desto större blir strömmen.",
+       "ja": "コイルの{巻|ま}き{数|すう}が{多|おお}いほど、{電流|でんりゅう}は{大|おお}きくなります。"
       }
      ],
      "labelSv": "elektrisk",
@@ -38,7 +42,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en spole av koppartråd",
+      "spolens varv"
+     ],
+     "order": 2
     },
     {
      "id": "s.spole.2",
@@ -55,9 +64,14 @@
      "labelSv": "rulle",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.generator",
@@ -83,6 +97,10 @@
       {
        "sv": "Vattnet får generatorn att snurra.",
        "ja": "{水|みず}の{力|ちから}で{発電機|はつでんき}が{回|まわ}ります。"
+      },
+      {
+       "sv": "Under strömavbrottet startade sjukhuset sina generatorer.",
+       "ja": "{停電|ていでん}の{間|あいだ}、{病院|びょういん}は{発電機|はつでんき}を{動|うご}かしました。"
       }
      ],
      "explanation": {
@@ -96,9 +114,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "generatorn i kraftverket",
+      "en generator med motor"
+     ],
+     "usageNote": {
+      "sv": "En generator gör el av rörelse. En elmotor gör tvärtom: den gör rörelse av el.",
+      "ja": "{発電機|はつでんき}は{動|うご}きから{電気|でんき}を{作|つく}ります。{電動|でんどう}モーターはその{逆|ぎゃく}で、{電気|でんき}から{動|うご}きを{作|つく}ります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.turbin",
@@ -124,6 +154,10 @@
       {
        "sv": "Vattnet rinner genom turbinen och får den att snurra.",
        "ja": "{水|みず}がタービンを{通|とお}って{流|なが}れ、タービンを{回|まわ}します。"
+      },
+      {
+       "sv": "I ett kärnkraftverk driver ångan stora turbiner.",
+       "ja": "{原子力発電所|げんしりょくはつでんしょ}では、{蒸気|じょうき}が{大|おお}きなタービンを{回|まわ}します。"
       }
      ],
      "explanation": {
@@ -137,9 +171,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "driva en turbin",
+      "turbinen snurrar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.transformator",
@@ -165,6 +207,10 @@
       {
        "sv": "En transformator sänker spänningen innan elen kommer in i huset.",
        "ja": "{電気|でんき}が{家|いえ}に{入|はい}る{前|まえ}に、{変圧器|へんあつき}が{電圧|でんあつ}を{下|さ}げます。"
+      },
+      {
+       "sv": "Transformatorerna vid kraftverket höjer spänningen, så att mindre energi går förlorad på vägen.",
+       "ja": "{発電所|はつでんしょ}の{変圧器|へんあつき}は{電圧|でんあつ}を{上|あ}げて、{途中|とちゅう}で{失|うしな}われるエネルギーを{少|すく}なくします。"
       }
      ],
      "explanation": {
@@ -178,9 +224,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "transformatorn sänker spänningen",
+      "en transformatorstation"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elmotor",
@@ -221,7 +275,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.induktionshäll",
@@ -262,7 +320,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trådlös-laddning",
@@ -303,7 +365,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

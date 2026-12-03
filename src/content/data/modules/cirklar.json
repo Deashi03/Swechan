@@ -1,11 +1,11 @@
 {
  "id": "m.cirklar",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
  "titleSv": "Cirklar",
  "titleJa": "{円|えん}",
- "descriptionSv": "Cirklar: cirkel, medelpunkt, radie, diameter, passare, slå en cirkel, rund, halvcirkel, kvartscirkel, cirkelbåge, cirkelsektor, korda, tangent, koncentrisk, ellips och pi.",
- "descriptionJa": "{円|えん}：{円|えん}、{中心|ちゅうしん}、{半径|はんけい}、{直径|ちょっけい}、コンパス、{円|えん}をかく、{丸|まる}い、{半円|はんえん}、4{分|ぶん}の1{円|えん}、{弧|こ}、{扇形|おうぎがた}、{弦|げん}、{接線|せっせん}、{同心|どうしん}の、{楕円|だえん}、{円周率|えんしゅうりつ}。",
+ "descriptionSv": "Lär dig att rita en cirkel med passare, att skilja på radie och diameter och att namnge delar av en cirkel, som cirkelbåge, cirkelsektor, korda och tangent. Du får också veta vad talet pi är.",
+ "descriptionJa": "コンパスで{円|えん}をかく{方法|ほうほう}、{半径|はんけい}と{直径|ちょっけい}の{違|ちが}い、{弧|こ}、{扇形|おうぎがた}、{弦|げん}、{接線|せっせん}など{円|えん}の{部分|ぶぶん}の{名前|なまえ}を{学|まな}びます。{円周率|えんしゅうりつ}についても{知|し}ることができます。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -88,9 +88,9 @@
   "paragraphs": [
    "Saki ska rita en klocka till skolan. Hon tar fram sin passare och sätter spetsen mitt på papperet. Den punkten blir cirkelns medelpunkt. Nu ska hon slå en cirkel.",
    "Avståndet från medelpunkten ut till cirkeln kallas radie. Sakis radie är sex centimeter, så diametern blir tolv centimeter. Diametern är alltid dubbelt så lång som radien.",
-   "Nu delar hon cirkeln. Ett streck genom medelpunkten delar den i två halvcirklar, och två streck som är vinkelräta delar den i fyra kvartscirklar. En bit av den runda linjen kallas cirkelbåge, och en bit som ser ut som en tårtbit kallas cirkelsektor.",
-   "Hennes pappa Kenji ritar ett streck över cirkeln som inte går genom medelpunkten. – Det är en korda, säger han. En linje som bara rör vid cirkeln i en enda punkt kallas tangent.",
-   "Till sist ritar Saki flera cirklar med samma medelpunkt, inuti varandra. De är koncentriska, som ringar på vatten. – Varför är ett ägg inte runt? frågar hon. – Det ser mer ut som en ellips, säger Kenji. Han berättar också om talet pi, som är ungefär 3,14. Om man tar diametern gånger pi får man reda på hur långt det är runt cirkeln."
+   "Nu delar hon cirkeln. Ett streck genom medelpunkten delar den i två halvcirklar, och två streck genom medelpunkten som är vinkelräta mot varandra delar den i fyra kvartscirklar. En bit av den runda linjen kallas cirkelbåge, och en bit som ser ut som en tårtbit kallas cirkelsektor.",
+   "Hennes pappa Kenji ritar ett streck över cirkeln som inte går genom medelpunkten. – Det är en korda, säger han. En rät linje som bara rör vid cirkeln i en enda punkt kallas tangent.",
+   "Till sist ritar Saki flera cirklar med samma medelpunkt, inuti varandra. De är koncentriska, som ringar på vatten. – Ett ägg är inte helt runt, säger hon. – Nej, det ser mer ut som en ellips, säger Kenji. Han berättar också om talet pi, som är ungefär 3,14. Om man tar diametern gånger pi får man reda på hur långt det är runt cirkeln."
   ],
   "questions": [
    {
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "π ≈ 3,14159 är ett irrationellt tal; cirkelns omkrets = π · diametern.",
-   "Jordens bana runt solen är en ellips (Keplers första lag), men nästan cirkelformad."
+   {
+    "text": "π ≈ 3,14159 är ett irrationellt tal, och cirkelns omkrets är π gånger diametern.",
+    "source": "Nationalencyklopedin, uppslagsordet pi; J. H. Lambert (1761) visade att π är irrationellt",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jordens bana runt solen är en ellips (Keplers första lag), men nästan cirkelformad.",
+    "source": "NASA, Orbits and Kepler’s Laws (science.nasa.gov)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Använde du passare i skolan? Var det svårt?",
    "Hur säger man radie och diameter på japanska?"
   ]
- }
+ },
+ "standard": 2
 }

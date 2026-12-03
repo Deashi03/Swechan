@@ -1,11 +1,11 @@
 {
  "id": "m.rekursion",
- "contentVersion": 6,
+ "contentVersion": 8,
  "updatedAt": "2026-12-02",
  "titleSv": "Rekursion",
  "titleJa": "{再帰|さいき}",
- "descriptionSv": "Rekursion: rekursion, matrjosjka, basfall, upprepning, talföljd, föregående, formel, ränta på ränta, dela upp, delproblem, steg för steg, räkna baklänges, upprepa, oändlighet, fraktal och spegel.",
- "descriptionJa": "{再帰|さいき}：{再帰|さいき}、マトリョーシカ、{基底|きてい}ケース、くり{返|かえ}し、{数列|すうれつ}、{前|まえ}の、{式|しき}、{複利|ふくり}、{分|わ}ける、{部分問題|ぶぶんもんだい}、{一歩|いっぽ}ずつ、{逆|ぎゃく}に{数|かぞ}える、くり{返|かえ}す、{無限|むげん}、フラクタル、{鏡|かがみ}。",
+ "descriptionSv": "Lär dig vad rekursion är, varför varje rekursion behöver ett basfall och hur talföljder, ränta på ränta och fraktaler kan beskrivas med hjälp av sig själva.",
+ "descriptionJa": "{再帰|さいき}とは{何|なに}か、なぜ{再帰|さいき}にはいつも{基底|きてい}ケースが{必要|ひつよう}なのか、そして{数列|すうれつ}・{複利|ふくり}・フラクタルを、それ{自身|じしん}を{使|つか}って{表|あらわ}す{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Fibonaccis talföljd 1, 1, 2, 3, 5, 8, 13 …: varje tal är summan av de två föregående (standarddefinition).",
-   "Ränteexemplet är uträknat: 1 000 · 1,05 = 1 050; 1 050 · 1,05 = 1 102,50."
+   {
+    "text": "I Fibonaccis talföljd 1, 1, 2, 3, 5, 8, 13 … är varje tal summan av de två föregående talen.",
+    "source": "Nationalencyklopedin, uppslaget ”Fibonaccital”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "1 000 kronor med 5 procent ränta per år blir 1 050 kronor efter ett år och 1 102,50 kronor efter två år (1 000 · 1,05 · 1,05).",
+    "source": "Uträkning; Nationalencyklopedin, uppslaget ”ränta på ränta”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Hur brukar du dela upp en stor uppgift i mindre delar?",
    "Vad händer om man ställer två speglar mot varandra?"
   ]
- }
+ },
+ "standard": 2
 }

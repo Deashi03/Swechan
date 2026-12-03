@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Magnetfält",
  "titleJa": "{磁場|じば}",
- "descriptionSv": "Magnetfält: järn, magnetisk, gem, nordpol, sydpol, stavmagnet, hästskomagnet, magnetfält, järnfilspån, kompass, kompassnål, spik, magnetisera, elektromagnet, magnetkamera, solvind och norrsken.",
- "descriptionJa": "{磁場|じば}：{鉄|てつ}、{磁性|じせい}のある、クリップ、N{極|きょく}、S{極|きょく}、{棒磁石|ぼうじしゃく}、U{字形|じがた}{磁石|じしゃく}、{磁場|じば}、{鉄粉|てっぷん}、{方位磁石|ほういじしゃく}、{方位磁針|ほういじしん}の{針|はり}、{釘|くぎ}、{磁化|じか}する、{電磁石|でんじしゃく}、MRI、{太陽風|たいようふう}、オーロラ。",
+ "descriptionSv": "Lär dig hur magneter med nordpol och sydpol drar till sig och trycker bort varandra, hur man kan se ett magnetfält med järnfilspån, och hur jordens magnetfält styr kompassen och ger norrsken.",
+ "descriptionJa": "N{極|きょく}とS{極|きょく}をもつ{磁石|じしゃく}がどのように{引|ひ}き{合|あ}い、{反発|はんぱつ}し{合|あ}うのか、{鉄粉|てっぷん}で{磁場|じば}をどう{見|み}ることができるのか、そして{地球|ちきゅう}の{磁場|じば}がどのように{方位磁針|ほういじしん}を{動|うご}かし、オーロラを{生|う}むのかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -90,11 +90,11 @@
  "reading": {
   "titleSv": "Magneter på köksbordet",
   "paragraphs": [
-   "Hiro har köpt en låda med magneter till sin dotter Mia. I lådan finns en stavmagnet och en hästskomagnet. Mia håller magneten mot ett gem, och gemet fastnar direkt. – Gemet är gjort av järn, och järn är magnetiskt, förklarar Hiro.",
-   "Varje magnet har en nordpol och en sydpol. Mia håller två stavmagneter mot varandra. När nordpolen möter sydpolen drar de ihop sig. När två nordpoler möts trycker de bort varandra.",
-   "Runt en magnet finns ett magnetfält. Hiro lägger ett papper över magneten och strör järnfilspån på papperet. De små bitarna lägger sig i fina linjer från den ena änden till den andra.",
-   "Jorden är också som en stor magnet. Därför pekar kompassnålen i en kompass mot norr. Mia magnetiserar en spik genom att dra magneten längs den många gånger. Sedan kan spiken lyfta ett gem.",
-   "Hiro berättar att en elektromagnet bara fungerar när det går ström genom den. Stora elektromagneter finns till exempel i en magnetkamera på sjukhuset. Jordens magnetfält skyddar oss också mot solvinden. Nära nordpolen och sydpolen kommer en del partiklar in, och då kan man se norrsken."
+   "Hiroshi har köpt en låda med magneter till sin dotter Saki. I lådan finns en stavmagnet och en hästskomagnet. Saki håller magneten mot ett gem, och gemet fastnar direkt. – Gemet är gjort av järn, och järn är magnetiskt, förklarar Hiroshi.",
+   "Varje magnet har en nordpol och en sydpol. Saki håller två stavmagneter mot varandra. När en nordpol möter en sydpol dras de mot varandra. När två nordpoler möts trycker de bort varandra.",
+   "Runt en magnet finns ett magnetfält. Hiroshi lägger ett papper över magneten och strör järnfilspån på papperet. De små bitarna lägger sig i fina linjer från den ena änden till den andra.",
+   "Jorden är också som en stor magnet. Därför pekar kompassnålen i en kompass mot norr. Saki magnetiserar en spik genom att dra magneten längs den många gånger. Sedan kan spiken lyfta ett gem.",
+   "Hiroshi berättar att en elektromagnet bara fungerar när det går ström genom den. Stora elektromagneter finns till exempel i en magnetkamera på sjukhuset. Jordens magnetfält skyddar oss också mot solvinden. Nära nordpolen och sydpolen kommer en del partiklar in, och då kan man se norrsken."
   ],
   "questions": [
    {
@@ -119,7 +119,7 @@
     "promptSv": "Vad händer när två nordpoler möts?",
     "options": [
      "De trycker bort varandra",
-     "De drar ihop sig",
+     "De dras mot varandra",
      "Ingenting händer",
      "De blir varma"
     ],
@@ -131,7 +131,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad strör Hiro på papperet?",
+    "promptSv": "Vad strör Hiroshi på papperet?",
     "options": [
      "Järnfilspån",
      "Socker",
@@ -139,7 +139,7 @@
      "Gem"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hiro lägger ett papper över magneten och strör järnfilspån på papperet.",
+    "explanationSv": "Hiroshi lägger ett papper över magneten och strör järnfilspån på papperet.",
     "explanationJa": "{鉄粉|てっぷん}をまきます。"
    },
    {
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Kompassnålens nordpol pekar mot norr eftersom jordens magnetiska sydpol ligger nära den geografiska nordpolen.",
-   "Norrsken uppstår när laddade partiklar från solvinden kommer in i atmosfären nära polerna.",
-   "En magnetkamera (MR) använder en mycket stark elektromagnet."
+   {
+    "text": "Kompassnålens nordpol pekar mot norr eftersom jordens magnetiska sydpol ligger nära den geografiska nordpolen.",
+    "source": "Nationalencyklopedin, uppslaget ”jordmagnetism”; SGU",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Norrsken uppstår när laddade partiklar från solvinden kommer in i atmosfären nära polerna.",
+    "source": "Nationalencyklopedin, uppslaget ”norrsken”; SMHI, ”Norrsken”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En magnetkamera (MR) använder en mycket stark elektromagnet.",
+    "source": "Nationalencyklopedin, uppslaget ”magnetisk resonanstomografi”; 1177 Vårdguiden",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Har du sett norrsken? Var var du då?",
    "Vad skulle du vilja lyfta med en stor elektromagnet?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Temperatur och värme",
  "titleJa": "{温度|おんど}と{熱|ねつ}",
- "descriptionSv": "Temperatur och värme: temperatur, värme, termometer, grad, celsiusskala, kelvin, absoluta nollpunkten, minusgrader, rumstemperatur, kroppstemperatur, febertermometer, partikel, värmerörelse, termisk jämvikt, temperaturskillnad, termostat och ljummen.",
- "descriptionJa": "{温度|おんど}と{熱|ねつ}：{温度|おんど}、（{物理|ぶつり}の）{熱|ねつ}、{温度計|おんどけい}、{度|ど}、{摂氏|せっし}{温度|おんど}の{目盛|めも}り、ケルビン、{絶対零度|ぜったいれいど}、{氷点下|ひょうてんか}、{室温|しつおん}、{体温|たいおん}、{体温計|たいおんけい}、{粒子|りゅうし}、{熱運動|ねつうんどう}、{熱平衡|ねつへいこう}、{温度差|おんどさ}、サーモスタット、ぬるい。",
+ "descriptionSv": "Lär dig skillnaden mellan temperatur och värme, hur man mäter temperatur i grader Celsius och i kelvin och varför varma och kalla saker till slut får samma temperatur.",
+ "descriptionJa": "{温度|おんど}と{熱|ねつ}の{違|ちが}い、{摂氏|せっし}とケルビンでの{温度|おんど}の{測|はか}り{方|かた}、そして{温|あたた}かいものと{冷|つめ}たいものがやがて{同|おな}じ{温度|おんど}になる{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Absoluta nollpunkten är 0 K = −273,15 °C; 0 °C ≈ 273 K och −15 °C ≈ 258 K.",
-   "Celsiusskalan är uppkallad efter Anders Celsius (1701–1744).",
-   "Normal kroppstemperatur är ungefär 37 °C; över cirka 38 °C räknas som feber."
+   {
+    "text": "Absoluta nollpunkten är 0 K, det vill säga −273,15 °C. 0 °C motsvarar alltså 273,15 K, och −15 °C är ungefär 258 K.",
+    "source": "Internationella byrån för mått och vikt (BIPM), SI-broschyren; Nationalencyklopedin, uppslaget ”kelvin”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Celsiusskalan är uppkallad efter den svenske astronomen Anders Celsius (1701–1744).",
+    "source": "Nationalencyklopedin, uppslaget ”Anders Celsius”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Normal kroppstemperatur är ungefär 37 °C. Från 38 °C räknas det som feber.",
+    "source": "1177 Vårdguiden, ”Feber hos vuxna”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Vad gör du när du har feber?",
    "Använder du grader Celsius eller någon annan skala?"
   ]
- }
+ },
+ "standard": 2
 }

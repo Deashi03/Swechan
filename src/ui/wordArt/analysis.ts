@@ -9,7 +9,7 @@
  * where only the marked part differs. Digits, maths signs and the variable names x, y, f and g only; no
  * words, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, hand, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, hand, line, moving, path, rect, star, waIn, type Svg } from './kit';
 import { HL, T, mini } from './people';
 import { greyed } from './blindFix';
 import { clock } from './time';
@@ -83,7 +83,7 @@ const seqPic = (conv: boolean) => {
   const pts = conv ? [[22, 26], [32, 80], [42, 40], [52, 68], [62, 49], [72, 61], [82, 54], [92, 57.5], [102, 55.8]] : [[22, 52], [32, 60], [42, 46], [52, 68], [62, 36], [72, 82], [82, 22], [92, 98], [102, 10]];
   return all(grid(14, 8, 110, 104, 12), arrow(14, 104, 114, 104, C.ink, 2), arrow(16, 108, 16, 6, C.ink, 2), line('M16 56 L110 56', C.grey, 2, '5 4'),
     line(smooth(pts as [number, number][]), conv ? HL : HL, 1.4, '2 3'), ...pts.map(([x, y]) => dot(x!, y!, HL, 3.2)),
-    conv ? all(ring(104, 56, 8), arrow(80, 72, 98, 60, HL, 2.2)) : all(arrow(92, 92, 104, 108, HL, 2.2), arrow(92, 22, 104, 6, HL, 2.2)));
+    conv ? waIn('b6-ana-konvergera', -14, 10, ring(104, 56, 8), arrow(80, 72, 98, 60, HL, 2.2)) : waIn('b6-ana-divergera', -10, 0, arrow(92, 92, 104, 108, HL, 2.2), arrow(92, 22, 104, 6, HL, 2.2)));
 };
 /** y = 1/x-type curve in the first quadrant approaching the level y = L (screen 44). */
 const hyper = plot((x) => 1 / x, 0.22, 5.6, (x) => 20 + x * 16, (y) => 44 + y * 12);
@@ -132,8 +132,8 @@ export const ANALYSIS_MOTIFS: Record<string, Svg> = {
   'ana.gränsvärde.2': all(q1(false), line('M20 52 L110 52', C.grey, 1.4, '5 4'), path(smooth(plot((x) => 2 + 1.6 / x, 0.9, 7.8, (x) => 20 + x * 11.5, (y) => 100 - y * 24)), 'none', C.grey, 1.8),
     arrow(70, 70, 100, 58, C.grey, 1.6), dot(20, 52, HL, 4), ring(20, 52, 8), arrow(38, 62, 26, 55, HL, 2.6), rect(30, 62, 32, 36, 'rgba(228,87,46,0.14)', 6, HL, 3), T(46, 91, '2', 30, HL)),
   'ana.närma-sig': all(line('M4 112 L116 112', C.grey2, 2), path('M86 112 L86 78 L101 64 L116 78 L116 112 Z', C.beige, C.ink, 1.6), path('M82 80 L101 60 L120 80', 'none', RED, 3), rect(96, 92, 10, 20, C.brown, 1, C.ink, 1.2),
-    greyed(g('translate(14 100) scale(1.1)', mini(0, 0, C.grey)), g('translate(40 100) scale(1.1)', mini(0, 0, C.grey))), g('translate(62 100) scale(1.1)', mini(0, 0, C.orange)),
-    arrow(18, 70, 36, 70, C.grey, 2.2), arrow(42, 70, 56, 70, C.grey, 2.2), arrow(68, 80, 80, 80, HL, 3), line('M20 64 L20 76 M86 64 L86 76', C.grey, 1)),
+    greyed(g('translate(14 100) scale(1.1)', mini(0, 0, C.grey)), g('translate(40 100) scale(1.1)', mini(0, 0, C.grey))), waIn('b6-ana-narma-sig', -22, 0, g('translate(62 100) scale(1.1)', mini(0, 0, C.orange)), arrow(68, 80, 80, 80, HL, 3)),
+    arrow(18, 70, 36, 70, C.grey, 2.2), arrow(42, 70, 56, 70, C.grey, 2.2), line('M20 64 L20 76 M86 64 L86 76', C.grey, 1)),
   'ana.asymptot': all(q1(false), path(smooth(hyper), 'none', C.ink, 2.6), line('M20 44 L110 44', HL, 3.4, '6 4'), line('M20 104 L20 8', HL, 3.4, '6 4'),
     arrow(96, 34, 96, 41, C.ink, 1.4), arrow(96, 54, 96, 47, C.ink, 1.4), T(103, 38, '∞', 11, C.grey)),
   'ana.konvergera': seqPic(true),
@@ -142,7 +142,7 @@ export const ANALYSIS_MOTIFS: Record<string, Svg> = {
     line('M60 84 L60 106 M44 108 L76 108', C.ink, 2.4), line('M18 86 L102 86', C.ink, 2.4), path('M10 90 L32 90 L28 98 L14 98 Z', C.grey2, C.ink, 1.2), path('M88 90 L110 90 L106 98 L92 98 Z', C.grey2, C.ink, 1.2),
     rect(13, 76, 20, 14, BLUE, 1, C.ink, 1.2), rect(89, 76, 20, 14, BLUE, 1, C.ink, 1.2), circle(110, 72, 1.6, HL, null), ring(110, 72, 4.5)),
   'ana.studsa': all(line('M4 108 L116 108', C.grey2, 2), line('M12 20 L22 108 C30 46 46 46 54 108 C60 74 72 74 78 108 C82 90 90 90 94 108 C96 100 102 100 104 108', C.grey, 1.6, '3 3'),
-    circle(66, 74, 8, RED, C.ink, 1.6), path('M60 70 C64 66 70 66 73 70', 'none', C.white, 1.6), line('M50 106 l-4 -3 M58 106 l4 -3 M18 106 l-4 -3 M26 106 l4 -3', HL, 1.6)),
+    moving('b6-ana-studsa', '0%,100%{transform:translate(0,0)}45%,55%{transform:translate(0,26px)}', { dur: 1.4 }, circle(66, 74, 8, RED, C.ink, 1.6), path('M60 70 C64 66 70 66 73 70', 'none', C.white, 1.6)), line('M50 106 l-4 -3 M58 106 l4 -3 M18 106 l-4 -3 M26 106 l4 -3', HL, 1.6)),
   // ── 3212 Kontinuitet ─────────────────────────────────────────────
   'ana.kontinuerlig': all(q1(false), path('M20 90 C36 30 54 30 66 62 S92 92 104 40', 'none', HL, 4), pen(104, 40, 25), ok(36, 24, 8),
     greyed(g('translate(66 4) scale(0.36)', line('M10 100 L50 60', C.grey, 6), line('M50 30 L100 10', C.grey, 6)), cross(108, 14, 5))),

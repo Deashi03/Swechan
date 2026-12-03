@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Egenvärden och egenvektorer",
  "titleJa": "{固有値|こゆうち}と{固有|こゆう}ベクトル",
- "descriptionSv": "Egenvärden och egenvektorer: riktning, egenvektor, egenvärde, faktor, förstärka, krympa, dämpa, stabil, på lång sikt, karakteristisk ekvation, diagonalisera, vibrera, egenfrekvens, resonans, sökmotor och rangordna.",
- "descriptionJa": "{固有値|こゆうち}と{固有|こゆう}ベクトル：{方向|ほうこう}、{固有|こゆう}ベクトル、{固有値|こゆうち}、{因数|いんすう}、{強|つよ}める、{縮|ちぢ}む、{弱|よわ}める、{安定|あんてい}した、{長期的|ちょうきてき}に、{固有方程式|こゆうほうていしき}、{対角化|たいかくか}する、{振動|しんどう}する、{固有振動数|こゆうしんどうすう}、{共振|きょうしん}、{検索|けんさく}エンジン、{順位|じゅんい}をつける。",
+ "descriptionSv": "Lär dig vad egenvektorer och egenvärden är, hur de visar om något växer, krymper eller är stabilt på lång sikt, och hur de används för broar som vibrerar och för sökmotorer.",
+ "descriptionJa": "{固有|こゆう}ベクトルと{固有値|こゆうち}とは{何|なに}か、それが{長期的|ちょうきてき}に{何|なに}かが{増|ふ}えるか、{減|へ}るか、{安定|あんてい}するかをどう{示|しめ}すかを{学|まな}びます。{振動|しんどう}する{橋|はし}や{検索|けんさく}エンジンでの{使|つか}われ{方|かた}も{知|し}ります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -86,11 +86,11 @@
  "reading": {
   "titleSv": "Pilar som inte svänger av",
   "paragraphs": [
-   "Anna läser linjär algebra och ska förklara egenvektorer för sin lillebror Leo. Hon ritar ett rutnät på en ballong och många små pilar på ballongen. När hon drar i ballongen åt sidan ändrar de flesta pilarna riktning.",
+   "Anna läser linjär algebra och ska förklara egenvektorer för sin lillebror Olle. Hon ritar ett rutnät och många små pilar på en ballong. När hon drar i ballongen åt sidan ändrar de flesta pilarna riktning.",
    "Men en pil som pekar rakt åt sidan behåller sin riktning; den blir bara längre. – Den pilen är en egenvektor, säger Anna. Den blev dubbelt så lång, så egenvärdet är 2. Egenvärdet är alltså den faktor som vektorn blir längre eller kortare med.",
-   "Egenvärden används för att se vad som händer på lång sikt. Tänk dig en stad där antalet invånare varje år blir gånger 1,1. Faktorn 1,1 förstärker ökningen år efter år. Med faktorn 0,9 krymper staden i stället, och faktorn dämpar förändringen. Ett egenvärde på precis 1 betyder att läget är stabilt. Man hittar egenvärdena genom att lösa den karakteristiska ekvationen, och sedan kan man diagonalisera matrisen.",
+   "Egenvärden används för att se vad som händer på lång sikt. Tänk dig en stad där antalet invånare varje år blir 1,1 gånger så stort. Faktorn 1,1 förstärker ökningen år efter år. Med faktorn 0,9 krymper staden i stället, och faktorn dämpar förändringen. Ett egenvärde på precis 1 betyder att läget är stabilt. Man hittar egenvärdena genom att lösa den karakteristiska ekvationen, och sedan kan man diagonalisera matrisen.",
    "Anna berättar också om broar. En bro kan vibrera, och varje bro har en egenfrekvens. Om många människor går i samma takt som brons egenfrekvens kan det uppstå resonans, och bron börjar svänga kraftigt. Därför räknar ingenjörer noga på egenvärden.",
-   "– Används det här någon annanstans? frågar Leo. – Ja, svarar Anna. En känd sökmotor rangordnade från början webbsidor med hjälp av en egenvektor. Sidor som många viktiga sidor länkade till hamnade högst upp."
+   "– Används det här någon annanstans? frågar Olle. – Ja, svarar Anna. En känd sökmotor rangordnade från början webbsidor med hjälp av en egenvektor. Sidor som många viktiga sidor länkade till hamnade högst upp."
   ],
   "questions": [
    {
@@ -158,7 +158,24 @@
    }
   ],
   "factSources": [
-   "Sökmotorn: Googles ursprungliga PageRank-algoritm (Brin & Page 1998) rangordnar sidor med en egenvektor till länkmatrisen. Broar: att gående i takt kan sätta broar i svängning är väldokumenterat (t.ex. Millennium Bridge i London 2000), men texten nämner ingen bro vid namn. Övriga exempel är påhittade."
+   {
+    "text": "Googles ursprungliga PageRank rangordnade webbsidor med en egenvektor till en matris som beskriver länkarna mellan sidorna.",
+    "source": "Brin, S. & Page, L., ”The Anatomy of a Large-Scale Hypertextual Web Search Engine”, 1998",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Gående i takt kan sätta en bro i svängning; Millennium Bridge i London stängdes 2000, två dagar efter invigningen, när den svängde i sidled.",
+    "source": "Nationalencyklopedin, uppslaget ”resonans”; Arup, rapport om Millennium Bridge",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Med faktorn 1,1 per år växer antalet, med 0,9 minskar det, och med egenvärdet 1 är läget stabilt.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +186,6 @@
    "Hur tror du att en sökmotor bestämmer vilka sidor som hamnar högst upp?",
    "Vad är stabilt i ditt liv på lång sikt?"
   ]
- }
+ },
+ "standard": 2
 }

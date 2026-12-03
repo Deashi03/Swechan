@@ -1,11 +1,11 @@
 {
  "id": "m.urval-och-population",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Urval och population",
  "titleJa": "{標本|ひょうほん}と{母集団|ぼしゅうだん}",
- "descriptionSv": "Urval och population: undersökning, population, totalundersökning, urval, stickprov, välja ut, slumpmässig, lotta, representativ, skev, tillfråga, respondent, bortfall, uppskatta, felmarginal, generalisera och dra slutsatser.",
- "descriptionJa": "{標本|ひょうほん}と{母集団|ぼしゅうだん}：{調査|ちょうさ}、{母集団|ぼしゅうだん}、{全数調査|ぜんすうちょうさ}、{標本|ひょうほん}、{抜|ぬ}き{取|と}り{検査|けんさ}、{選|えら}び{出|だ}す、{無作為|むさくい}の、くじで{決|き}める、{代表的|だいひょうてき}な、{偏|かたよ}った、{尋|たず}ねる、{回答者|かいとうしゃ}、{無回答|むかいとう}、{見積|みつ}もる、{誤差|ごさ}、{一般化|いっぱんか}する、{結論|けつろん}を{出|だ}す。",
+ "descriptionSv": "Lär dig skillnaden mellan population och urval, varför ett urval ska vara slumpmässigt och hur bortfall och felmarginal påverkar vilka slutsatser man kan dra.",
+ "descriptionJa": "{母集団|ぼしゅうだん}と{標本|ひょうほん}の{違|ちが}い、{標本|ひょうほん}を{無作為|むさくい}に{選|えら}ぶ{理由|りゆう}、{無回答|むかいとう}や{誤差|ごさ}が{結論|けつろん}にどう{影響|えいきょう}するかを{学|まな}びます。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
@@ -92,8 +92,8 @@
   "paragraphs": [
    "En kommun med 80 000 invånare vill göra en undersökning. Man vill veta vad invånarna tycker om stadens bussar. Alla vuxna som bor i kommunen är populationen.",
    "Att fråga alla, alltså att göra en totalundersökning, skulle ta lång tid och kosta mycket pengar. Därför vill kommunen välja ut ett urval på 1 000 personer. Det blir ett stickprov ur populationen.",
-   "Urvalet ska vara slumpmässigt. En dator lottar vilka som ska vara med, så att alla har samma chans att komma med. Då blir urvalet representativt, alltså likt hela befolkningen.",
-   "Om man bara tillfrågar dem som står och väntar på bussen blir urvalet skevt. Där finns ju nästan bara de som redan åker buss. Ett annat problem är bortfall: av de 1 000 personerna svarar bara 640. Om många respondenter i en viss grupp inte svarar kan resultatet bli fel.",
+   "Urvalet ska vara slumpmässigt. En dator lottar vilka som ska vara med, så att alla har samma chans att komma med. Då blir urvalet representativt, alltså likt hela populationen.",
+   "Om man bara tillfrågar dem som står och väntar på bussen blir urvalet skevt. Där finns ju nästan bara de som redan åker buss. Ett annat problem är bortfall: av de 1 000 personerna svarar bara 640. Om många i en viss grupp inte svarar, blir det för få respondenter från den gruppen, och resultatet kan bli fel.",
    "Med hjälp av svaren kan kommunen uppskatta vad alla invånare tycker. Resultatet har en felmarginal på några procentenheter. Man ska vara försiktig med att generalisera och dra slutsatser om grupper där nästan ingen svarade."
   ],
   "questions": [
@@ -162,7 +162,18 @@
    }
   ],
   "factSources": [
-   "Kommunen och siffrorna är påhittade. Att ett slumpmässigt urval behövs för att kunna dra slutsatser om hela populationen, och att felmarginalen beror på hur stort urvalet är, är allmän statistisk kunskap (se t.ex. SCB:s beskrivningar av urvalsundersökningar). Med 640 svar är felmarginalen ungefär ±4 procentenheter."
+   {
+    "text": "Ett slumpmässigt urval behövs för att kunna dra slutsatser om hela populationen, och felmarginalen blir mindre ju större urvalet är. Kommunen och siffrorna i texten är påhittade.",
+    "source": "Statistiska centralbyrån (SCB), om urvalsundersökningar",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Med 640 svar är felmarginalen för en andel högst ungefär ±4 procentenheter (95 procents konfidensgrad).",
+    "source": "Formeln för felmarginal 1,96 · √(p(1 − p)/n) med p = 0,5 och n = 640",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +184,6 @@
    "Varför svarar en del människor inte på enkäter?",
    "När kan det vara farligt att generalisera?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Betingad sannolikhet",
  "titleJa": "{条件付|じょうけんつ}き{確率|かくりつ}",
- "descriptionSv": "Betingad sannolikhet: betingad sannolikhet, sannolikhet, villkor, träddiagram, i så fall, snabbtest, provsvar, falskt positiv, blodprov, screening, fyrfältstabell, sällsynt, samband, osäkerhet, urval och risk.",
- "descriptionJa": "{条件付|じょうけんつ}き{確率|かくりつ}：{条件付|じょうけんつ}き{確率|かくりつ}、{確率|かくりつ}、{条件|じょうけん}、{樹形図|じゅけいず}、その{場合|ばあい}は、{迅速検査|じんそくけんさ}、{検査結果|けんさけっか}、{偽陽性|ぎようせい}の、{血液検査|けつえきけんさ}、スクリーニング、{四分割表|よんぶんかつひょう}、まれな、{関係|かんけい}、{不確実性|ふかくじつせい}、{標本|ひょうほん}、リスク。",
+ "descriptionSv": "Lär dig vad betingad sannolikhet är och hur man räknar ut den med träddiagram och fyrfältstabell, till exempel för att förstå varför ett positivt test för en sällsynt sjukdom ofta är falskt positivt.",
+ "descriptionJa": "{条件付|じょうけんつ}き{確率|かくりつ}とは{何|なに}か、{樹形図|じゅけいず}や{四分割表|よんぶんかつひょう}でどう{計算|けいさん}するかを{学|まな}びます。たとえば、まれな{病気|びょうき}の{検査|けんさ}で{陽性|ようせい}が{出|で}ても、よく{偽陽性|ぎようせい}である{理由|りゆう}を{理解|りかい}します。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
@@ -89,7 +89,7 @@
    "Mika arbetar på en vårdcentral. En dag kommer en patient som har gjort ett snabbtest hemma. Testet är positivt, och patienten är orolig. – Betyder det att jag är sjuk? frågar hon.",
    "Mika förklarar att svaret beror på en betingad sannolikhet: hur stor chans är det att man är sjuk, om man vet att testet är positivt? Villkoret är alltså ett positivt test. Det är inte samma sak som hur ofta testet visar rätt. Sjukdomen är sällsynt. Bara en av hundra har den.",
    "Mika ritar ett träddiagram, och sedan en fyrfältstabell för tusen personer. Ungefär tio av dem är sjuka, och testet hittar nio av dem. Det finns ett samband mellan testet och sjukdomen, men det är inte perfekt. Testet ger också falskt positiva svar för fem procent av de friska, alltså för ungefär femtio personer.",
-   "Av de ungefär sextio som får ett positivt svar är alltså bara nio sjuka. Sannolikheten att vara sjuk när testet är positivt är ungefär femton procent. Samma sak gäller vid en screening av ett stort urval friska personer.",
+   "Av de ungefär sextio som får ett positivt svar är alltså bara nio sjuka. Sannolikheten att vara sjuk när testet är positivt är ungefär femton procent. Samma problem finns vid en screening, när man testar ett stort urval av människor som inte har några besvär.",
    "– I så fall är risken inte så stor, säger patienten. – Nej, men vi tar ett blodprov för att vara säkra, säger Mika. Det finns alltid en viss osäkerhet. Två dagar senare kommer provsvaret: negativt."
   ],
   "questions": [
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittade siffror för en tänkt sjukdom och ett tänkt test (förekomst 1 %, testet hittar 90 % av de sjuka, 5 % falskt positiva bland friska). Räkningen är kontrollerad: av 1 000 personer är cirka 10 sjuka (9 positiva) och 990 friska (cirka 50 falskt positiva), så P(sjuk | positiv) ≈ 9/59 ≈ 15 %."
+   {
+    "text": "Med förekomsten 1 %, ett test som hittar 90 % av de sjuka och 5 % falskt positiva bland de friska blir det av 1 000 personer cirka 9 sanna och 50 falskt positiva svar, så P(sjuk | positiv) ≈ 9/59 ≈ 15 %.",
+    "source": "Kontrollräkning (ren matematik, Bayes sats); siffrorna gäller en tänkt sjukdom",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "När en sjukdom är sällsynt är en stor del av de positiva svaren vid screening falskt positiva, och därför följs ett positivt svar upp med fler prov.",
+    "source": "Socialstyrelsen, Screening – modell för bedömning och införande av nationella screeningprogram",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Om det är molnigt på morgonen, hur ändras då sannolikheten för regn?",
    "Ge ett exempel från vardagen där ny information ändrar din bedömning."
   ]
- }
+ },
+ "standard": 2
 }

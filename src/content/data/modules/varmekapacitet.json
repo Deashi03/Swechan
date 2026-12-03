@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Värmekapacitet",
  "titleJa": "{熱容量|ねつようりょう}",
- "descriptionSv": "Värmekapacitet: värmekapacitet, joule, kalori, tillföra, temperaturhöjning, massa, vattenkokare, varmvattenberedare, gjutjärnsgryta, lagra, svalna, sandstrand, kustklimat, inlandsklimat, bastu, uppvärmning och energiåtgång.",
- "descriptionJa": "{熱容量|ねつようりょう}：{熱容量|ねつようりょう}、ジュール、カロリー、（エネルギーを）{加|くわ}える、{温度上昇|おんどじょうしょう}、{質量|しつりょう}、{電気|でんき}ケトル、{給湯器|きゅうとうき}、{鋳鉄|ちゅうてつ}の{鍋|なべ}、{蓄|たくわ}える、{冷|さ}める、{砂浜|すなはま}、{海洋性気候|かいようせいきこう}、{内陸性気候|ないりくせいきこう}、サウナ、{暖房|だんぼう}、エネルギー{消費量|しょうひりょう}。",
+ "descriptionSv": "Lär dig varför vatten blir varmt långsamt och håller värmen länge, hur man räknar energi i joule och hur det påverkar klimatet vid kusten och energin i hemmet.",
+ "descriptionJa": "{水|みず}がなかなか{温|あたた}まらず、{熱|ねつ}を{長|なが}く{保|たも}つ{理由|りゆう}、エネルギーをジュールで{計算|けいさん}する{方法|ほうほう}、そしてそれが{海|うみ}の{近|ちか}くの{気候|きこう}や{家庭|かてい}のエネルギーにどう{関係|かんけい}するかを{学|まな}びます。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
@@ -90,11 +90,11 @@
  "reading": {
   "titleSv": "Varför är havet kallt i juni?",
   "paragraphs": [
-   "Det är en varm dag i juni. Sofia och hennes son Leo är på en sandstrand utanför Göteborg. Sanden är så varm att det gör ont i fötterna, men vattnet är bara 16 grader. – Varför är havet så kallt när solen har varit framme hela dagen? frågar Leo.",
+   "Det är en varm dag i juni. Sofia och hennes son Oskar är på en sandstrand utanför Göteborg. Sanden är så varm att det gör ont i fötterna, men vattnet är bara 16 grader. – Varför är havet så kallt när solen har varit framme hela dagen? frågar Oskar.",
    "– Det beror på värmekapacitet, säger Sofia, som är lärare i fysik. Vatten behöver mycket energi för att bli varmare. Det behövs ungefär 4 200 joule för att ge en liter vatten en temperaturhöjning på en grad. Sand behöver mycket mindre energi, så den blir varm snabbt. Men den svalnar också snabbt på kvällen.",
    "Havet lagrar värmen från sommaren och ger tillbaka den på hösten. Därför har Göteborg ett kustklimat med ganska mild vinter. Långt från havet är det inlandsklimat, med kallare vinter.",
    "Hemma kokar Sofia vatten i vattenkokaren. Ju större massa vatten man har, desto mer energi måste man tillföra. Det märks på elräkningen: varmvattenberedaren och uppvärmningen av huset står för en stor del av familjens energiåtgång. Energin i maten mäter man ofta i kalorier, men i fysiken använder man joule.",
-   "På kvällen lagar Sofia soppa i en gjutjärnsgryta. Grytan blir varm långsamt, men den håller värmen länge. – Det är som stenarna i bastun, säger Leo. De är varma länge efter att man har stängt av den."
+   "På kvällen lagar Sofia soppa i en gjutjärnsgryta. Grytan blir varm långsamt, men den håller värmen länge. – Det är som stenarna i bastun, säger Oskar. De är varma länge efter att man har stängt av den."
   ],
   "questions": [
    {
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Vattnets specifika värmekapacitet är ungefär 4,18 kJ/(kg·K), så det behövs cirka 4 200 J för att värma 1 liter vatten 1 grad.",
-   "1 kalori ≈ 4,2 joule; att lyfta 100 g en meter kräver cirka 1 joule.",
-   "Havsvattnets temperatur vid Göteborg i juni (cirka 16 °C) och storleken på villors varmvattenberedare (100–300 liter) är ungefärliga värden."
+   {
+    "text": "Vattnets specifika värmekapacitet är ungefär 4,18 kJ/(kg·K). Det behövs alltså cirka 4 200 J för att värma 1 liter vatten 1 grad.",
+    "source": "Nationalencyklopedin, uppslaget ”värmekapacitet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "1 kalori är ungefär 4,18 joule. Att lyfta 100 gram en meter kräver ungefär 1 joule.",
+    "source": "Nationalencyklopedin, uppslagen ”kalori” och ”joule”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Havsvattnet vid Göteborg håller ofta omkring 15–17 °C i juni, och en varmvattenberedare i en villa rymmer oftast 100–300 liter (ungefärliga värden).",
+    "source": "SMHI, havsvattentemperatur; Energimyndigheten, råd om varmvatten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Går du i bastu? Hur varmt tycker du att det ska vara?",
    "Har du ett kök med en tung gryta som håller värmen länge?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -6,7 +6,7 @@
  * close words (ental/tiotal/hundratal/tusental, faktor/produkt, udda/jämn, överstiga/understiga …)
  * share one layout where only the highlighted part differs.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waIn, type Svg } from './kit';
 import { HL, T, arm, bubble, thought } from './people';
 import { P, greyed } from './blindFix';
 
@@ -213,11 +213,11 @@ export const NUMBER_MOTIFS: Record<string, Svg> = {
   /** räknesätt: the four signs + − × ÷ in four coloured tiles. */
   'tal.räknesätt': all(bg(), ...[['+', C.orange, 34, 34], ['−', C.sky, 86, 34], ['×', C.green, 34, 84], ['÷', C.purple, 86, 84]].map(([t, c, x, y]) => all(rect((x as number) - 22, (y as number) - 22, 44, 44, c as string, 8, C.ink, 1.6), num(x as number, (y as number) + 12, t as string, 34, C.white)))),
   /** lägga ihop: two hands push a pile of three apples and a pile of four apples together on a table. */
-  'tal.lägga-ihop': all(bg('#f6efe4'), rect(6, 84, 108, 6, C.tan, 2, C.ink, 1.4), apple(30, 74, 1.1), apple(42, 74, 1.1), apple(36, 64, 1.1), apple(72, 74, 1.1), apple(84, 74, 1.1), apple(78, 64, 1.1), apple(90, 64, 1.1), arrow(8, 60, 22, 66, HL, 2.6), arrow(112, 60, 100, 66, HL, 2.6), hnd(14, 72, 5), hnd(106, 72, 5), num(60, 30, '3 + 4', 16, HL), line('M58 50 L60 58 L62 50', HL, 1.6)),
+  'tal.lägga-ihop': all(bg('#f6efe4'), rect(6, 84, 108, 6, C.tan, 2, C.ink, 1.4), apple(30, 74, 1.1), apple(42, 74, 1.1), apple(36, 64, 1.1), apple(72, 74, 1.1), apple(84, 74, 1.1), apple(78, 64, 1.1), apple(90, 64, 1.1), waIn('b6-tal-laggaihop-l', -10, -4, arrow(8, 60, 22, 66, HL, 2.6)), waIn('b6-tal-laggaihop-r', 10, -4, arrow(112, 60, 100, 66, HL, 2.6)), hnd(14, 72, 5), hnd(106, 72, 5), num(60, 30, '3 + 4', 16, HL), line('M58 50 L60 58 L62 50', HL, 1.6)),
   /** addition: the written sum 23 + 45 = 68 on a board, with the plus sign highlighted; no objects. */
   'tal.addition': all(bg(), rect(8, 26, 104, 60, '#2f5d50', 4, C.ink, 1.6), rect(8, 86, 104, 5, C.brown, 1, C.ink, 1), mark(42, 58, 20, 20), num(22, 64, '23', 15, C.white), rect(40, 51, 4, 14, HL, 1, null), rect(35, 56, 14, 4, HL, 1, null), num(62, 64, '45', 15, C.white), num(81, 64, '=', 15, C.white), num(99, 64, '68', 15, C.white)),
   /** dra ifrån: ten apples on a table; a hand lifts four of them away (arrow out). */
-  'tal.dra-ifrån': all(bg('#f6efe4'), rect(6, 84, 108, 6, C.tan, 2, C.ink, 1.4), ...range(6).map((i) => apple(14 + i * 12, 74, 1)), greyed(...range(4).map((i) => apple(60 + i * 12, 40, 1))), arrow(70, 66, 82, 50, HL, 2.6), hnd(104, 34, 5), rect(52, 28, 56, 22, 'none', 4, HL, 1.6), num(30, 30, '10 − 4', 14, HL)),
+  'tal.dra-ifrån': all(bg('#f6efe4'), rect(6, 84, 108, 6, C.tan, 2, C.ink, 1.4), ...range(6).map((i) => apple(14 + i * 12, 74, 1)), waIn('b6-tal-draifran', -8, 22, greyed(...range(4).map((i) => apple(60 + i * 12, 40, 1))), arrow(70, 66, 82, 50, HL, 2.6), hnd(104, 34, 5)), rect(52, 28, 56, 22, 'none', 4, HL, 1.6), num(30, 30, '10 − 4', 14, HL)),
   /** subtraktion: the written difference 68 − 25 = 43 on a board, with the minus sign highlighted; no objects. */
   'tal.subtraktion': all(bg(), rect(8, 26, 104, 60, '#2f5d50', 4, C.ink, 1.6), rect(8, 86, 104, 5, C.brown, 1, C.ink, 1), mark(42, 58, 20, 20), num(22, 64, '68', 15, C.white), rect(35, 56, 14, 4, HL, 1, null), num(62, 64, '25', 15, C.white), num(81, 64, '=', 15, C.white), num(99, 64, '43', 15, C.white)),
   /** differens: two bars of 10 and 4 side by side; the part where the tall bar is taller is bracketed and labelled 6. */
@@ -226,7 +226,7 @@ export const NUMBER_MOTIFS: Record<string, Svg> = {
   'tal.kolumn': all(bg(), rect(14, 14, 92, 92, C.white, 3, C.ink, 1.4), ...range(3).map((i) => line(`M${37 + i * 23} 14 L${37 + i * 23} 106`, C.grey2, 1)), ...range(3).map((i) => line(`M14 ${37 + i * 23} L106 ${37 + i * 23}`, C.grey2, 1)),
     rect(60, 14, 23, 92, MARK, 0, HL, 2.4), ...range(4).flatMap((r) => range(4).map((c) => num(25 + c * 23, 30 + r * 23, `${(r * 3 + c * 2 + 1) % 10}`, 11, c === 2 ? HL : C.grey))), arrow(71, 4, 71, 12, HL, 2)),
   /** ställa upp: a sheet where 38 and 45 are written under each other, digits aligned in dashed columns; a pencil draws the line. */
-  'tal.ställa-upp.2': all(bg('#eef2f6'), sheet(18, 10, 84, 98), line('M58 14 L58 102 M76 14 L76 102', HL, 1.2, '3 3'), num(58, 42, '3', 18), num(76, 42, '8', 18), num(40, 66, '+', 18), num(58, 66, '4', 18), num(76, 66, '5', 18), line('M34 74 L88 74', C.ink, 2.4), pencil(96, 82, -30)),
+  'tal.ställa-upp.2': all(bg('#eef2f6'), sheet(18, 10, 84, 98), line('M58 14 L58 102 M76 14 L76 102', HL, 1.2, '3 3'), num(58, 42, '3', 18), num(76, 42, '8', 18), waIn('b6-tal-stallaupp', 0, -20, num(40, 66, '+', 18), num(58, 66, '4', 18), num(76, 66, '5', 18)), line('M34 74 L88 74', C.ink, 2.4), pencil(96, 82, -30)),
   /** minnessiffra: the same vertical addition 38 + 45 = 83 seen close; a small 1 above the tens is ringed. */
   'tal.minnessiffra': all(bg('#eef2f6'), sheet(18, 10, 84, 98), num(58, 28, '1', 10, HL), ring(58, 25, 8), num(58, 48, '3', 18, C.grey), num(76, 48, '8', 18, C.grey), num(40, 70, '+', 18, C.grey), num(58, 70, '4', 18, C.grey), num(76, 70, '5', 18, C.grey), line('M34 78 L88 78', C.grey, 2.4), num(58, 98, '8', 18, C.grey), num(76, 98, '3', 18, C.grey), arrow(80, 82, 64, 30, HL, 1.6)),
   /** växla: "52 − 7" above; one ten-rod breaks apart into ten unit cubes (arrow). */
