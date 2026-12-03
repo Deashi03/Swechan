@@ -1,11 +1,11 @@
 {
  "id": "m.dygn-och-arstider",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Dygn och årstider",
  "titleJa": "{一日|いちにち}と{季節|きせつ}",
- "descriptionSv": "Dygn och årstider: dygn, rotation, jordaxel, dagsida, nattsida, gryning, soluppgång, solnedgång, skymning, dagsljus, dagslängd, årstid, halvklot, solhöjd, sommarhalvår, vinterhalvår, midnattssol och polarnatt.",
- "descriptionJa": "{一日|いちにち}と{季節|きせつ}：{一昼夜|いっちゅうや}、{自転|じてん}、{地軸|ちじく}、{昼|ひる}の{側|がわ}、{夜|よる}の{側|がわ}、{夜明|よあ}け、{日|ひ}の{出|で}、{日没|にちぼつ}、{夕暮|ゆうぐ}れ、{昼|ひる}の{明|あ}かり、{昼|ひる}の{長|なが}さ、{季節|きせつ}、{半球|はんきゅう}、{太陽高度|たいようこうど}、{夏|なつ}の{半年|はんとし}、{冬|ふゆ}の{半年|はんとし}、{白夜|びゃくや}、{極夜|きょくや}。",
+ "descriptionSv": "Lär dig förklara varför vi har dag och natt och olika årstider, och prata om midnattssol, polarnatt och hur ljuset förändras under året.",
+ "descriptionJa": "{昼|ひる}と{夜|よる}や{季節|きせつ}がある{理由|りゆう}を{説明|せつめい}できるようになります。{白夜|びゃくや}や{極夜|きょくや}、{一年|いちねん}の{間|あいだ}に{日|ひ}の{光|ひかり}がどう{変|か}わるかについても{話|はな}せます。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
@@ -98,7 +98,7 @@
    "Yuki kommer från Tokyo, men sedan ett år bor hon i Kiruna. Hemma i Japan tänkte hon sällan på soluppgång och solnedgång. I Tokyo är dagslängden inte så olika på sommaren och på vintern. I norra Sverige är skillnaden mycket stor.",
    "Jordaxeln lutar, och därför har vi årstider. När norra halvklotet lutar mot solen står solen högt på himlen. Solhöjden är stor, ljuset är starkt och det blir varmt. Under sommarhalvåret är dagarna långa och nätterna korta.",
    "Från slutet av maj till mitten av juli går solen inte ner alls i Kiruna. Midnattssolen lyser hela natten, och det finns ingen skymning och ingen gryning. Under vinterhalvåret blir dagarna kortare och kortare. Några veckor runt jul kommer solen inte upp över horisonten. Det är polarnatt, men det är inte helt mörkt: mitt på dagen finns ett svagt blått dagsljus i några timmar.",
-   "Yuki saknar ibland de jämna dagarna i Tokyo. – Men jag har lärt mig att älska ljuset här, säger hon. På vintern går jag ut varje dag när det är ljust, och på sommaren har jag mörka gardiner i sovrummet."
+   "Yuki saknar ibland de jämna dagarna i Tokyo. – Men jag har lärt mig att älska ljuset här, säger hon. – På vintern går jag ut varje dag när det är ljust, och på sommaren har jag mörka gardiner i sovrummet."
   ],
   "questions": [
    {
@@ -166,11 +166,30 @@
    }
   ],
   "factSources": [
-   "Ett soldygn är i genomsnitt 24 timmar; jordens rotation i förhållande till stjärnorna (stjärndygnet) tar cirka 23 timmar och 56 minuter.",
-   "Jordaxeln lutar cirka 23,4° mot normalen till jordbanans plan; lutningen orsakar årstiderna.",
-   "Kiruna (cirka 67,9° N): midnattssol ungefär från slutet av maj till mitten av juli, polarnatt (solen över horisonten inte alls) ungefär från mitten av december till slutet av december/början av januari; uppgifterna gäller i stort och varierar något med plats och terräng.",
-   "Tokyo (cirka 35,7° N): dagslängd omkring 9 timmar 45 minuter vid vintersolståndet och omkring 14 timmar 35 minuter vid sommarsolståndet.",
-   "Personen Yuki är påhittad."
+   {
+    "text": "Ett soldygn är i genomsnitt 24 timmar. Jordens rotation i förhållande till stjärnorna (stjärndygnet) tar ungefär 23 timmar och 56 minuter.",
+    "source": "Nationalencyklopedin, uppslaget ”dygn”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jordaxeln lutar ungefär 23,4 grader mot jordbanans plan, och lutningen orsakar årstiderna.",
+    "source": "Nationalencyklopedin, uppslaget ”årstid”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Kiruna (cirka 67,9° N) går solen inte ner ungefär från slutet av maj till mitten av juli, och några veckor i december kommer den inte upp över horisonten. Tiderna varierar något med plats och terräng.",
+    "source": "Nationalencyklopedin, uppslagen ”midnattssol” och ”polarnatt”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tokyo (cirka 35,7° N) har omkring 9 timmar och 45 minuter mellan soluppgång och solnedgång vid vintersolståndet och omkring 14 timmar och 35 minuter vid sommarsolståndet.",
+    "source": "Japans nationella astronomiska observatorium (NAOJ), tabeller över soluppgång och solnedgång",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +200,6 @@
    "Vad gör du för att må bra under vinterhalvåret?",
    "Brukar du vara vaken i gryningen eller i skymningen? Vad gör du då?"
   ]
- }
+ },
+ "standard": 2
 }

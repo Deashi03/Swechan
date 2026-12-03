@@ -1,11 +1,11 @@
 {
  "id": "m.tidmatning-med-himlakroppar",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Tidmätning med himlakroppar",
  "titleJa": "{天体|てんたい}による{時間|じかん}の{測定|そくてい}",
- "descriptionSv": "Tidmätning med himlakroppar: solur, soltid, tidszon, nollmeridian, sommartid, månkalender, solår, skottår, gregoriansk kalender, tideräkning, latitud, sextant, navigera, GPS, atomur och skottsekund.",
- "descriptionJa": "{天体|てんたい}による{時間|じかん}の{測定|そくてい}：{日時計|ひどけい}、{太陽時|たいようじ}、{時間帯|じかんたい}、{本初子午線|ほんしょしごせん}、{夏時間|なつじかん}、{太陰暦|たいいんれき}、{太陽年|たいようねん}、うるう{年|どし}、グレゴリオ{暦|れき}、{紀年法|きねんほう}、{緯度|いど}、{六分儀|ろくぶんぎ}、{航行|こうこう}する、GPS、{原子時計|げんしどけい}、うるう{秒|びょう}。",
+ "descriptionSv": "Lär dig förklara hur människor har mätt tiden med solen, månen och stjärnorna, från solur och kalendrar till tidszoner, och hur man har hittat rätt på havet förr och i dag.",
+ "descriptionJa": "{人々|ひとびと}が{太陽|たいよう}や{月|つき}、{星|ほし}を{使|つか}ってどのように{時間|じかん}を{測|はか}ってきたかを、{日時計|ひどけい}や{暦|こよみ}からタイムゾーンまで{説明|せつめい}できるようになります。{昔|むかし}と{今|いま}の{海|うみ}の{上|うえ}での{位置|いち}の{知|し}り{方|かた}についても{話|はな}せます。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
@@ -90,7 +90,7 @@
    "Med ett solur kan man se vad klockan är med hjälp av en skugga. Soluret visar soltid: när solen står som högst är klockan tolv. Men soltiden är olika på olika platser. I Göteborg står solen som högst ungefär 24 minuter senare än i Stockholm. Därför delade man in jorden i tidszoner, räknade från nollmeridianen i London. I Sverige har vi samma tid i hela landet, och på sommaren har vi sommartid.",
    "En kalender kan följa månen eller solen. En månkalender, som den som används inom islam, har tolv månader men bara ungefär 354 dagar. Därför flyttar sig högtiderna genom årstiderna. Den gregorianska kalendern följer solåret och har ett skottår vart fjärde år, med några undantag. Sverige började använda den 1753 och Japan 1873. Före 1873 följde den japanska kalendern både månen och solen. I dag använder nästan hela världen samma tideräkning.",
    "Takeshi lär sig segla på västkusten. Läraren visar en gammal sextant. – Med den mätte sjömännen vinkeln mellan solen och horisonten mitt på dagen, förklarar hon. Då kunde de räkna ut sin latitud och navigera långt ute på havet.",
-   "I dag använder Takeshi GPS i mobilen. Men också GPS bygger på tid: i satelliterna finns atomur, och mobilen räknar ut var den är med hjälp av hur lång tid signalerna tar. Atomuren går så jämnt att man ibland har lagt till en skottsekund, så att klockorna följer jordens rotation. Skottsekunderna ska tas bort senast 2035."
+   "I dag använder Takeshi GPS i mobilen. Men också GPS bygger på tid: i satelliterna finns atomur, och mobilen räknar ut var den är med hjälp av hur lång tid signalerna tar. Atomuren går jämnare än jorden snurrar, och därför har man ibland lagt till en skottsekund, så att klockorna följer jordens rotation. Skottsekunderna ska tas bort senast 2035."
   ],
   "questions": [
    {
@@ -158,11 +158,36 @@
    }
   ],
   "factSources": [
-   "Ett tropiskt år (solår) är cirka 365 dygn 5 timmar 49 minuter; ett islamiskt månår har 354 eller 355 dagar.",
-   "Soltiden ändras med 4 minuter per längdgrad. Göteborg (cirka 12,0° O) och Stockholm (cirka 18,1° O) skiljer sig cirka 6 längdgrader, alltså omkring 24 minuter i soltid.",
-   "Den gregorianska kalendern infördes 1582 (påven Gregorius XIII). Sverige gick över 1753 (17 februari följdes av 1 mars); Japan gick över den 1 januari 1873 (Meiji 6) från en lunisolär kalender.",
-   "Skottsekunder har lagts in sedan 1972 (27 stycken); den senaste vid årsskiftet 2016/2017 (UTC). Generalkonferensen för mått och vikt beslutade 2022 att skottsekunderna ska avskaffas senast 2035.",
-   "GPS-satelliterna har atomur ombord och mottagaren beräknar sin position ur signalernas gångtid. Personen Takeshi är påhittad."
+   {
+    "text": "Ett tropiskt år (solår) är ungefär 365 dygn, 5 timmar och 49 minuter. Ett islamiskt månår har 354 eller 355 dagar.",
+    "source": "Nationalencyklopedin, uppslagen ”år” och ”islamiska kalendern”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Soltiden ändras med 4 minuter per längdgrad. Göteborg (cirka 12,0° O) och Stockholm (cirka 18,1° O) skiljer sig ungefär 6 längdgrader, alltså omkring 24 minuter i soltid.",
+    "source": "Nationalencyklopedin, uppslaget ”soltid”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den gregorianska kalendern infördes 1582 av påven Gregorius XIII. Sverige gick över 1753 (den 17 februari följdes av den 1 mars), och Japan gick över den 1 januari 1873 (Meiji 6) från en kalender som följde både månen och solen.",
+    "source": "Nationalencyklopedin, uppslaget ”gregorianska kalendern”; Japans nationella astronomiska observatorium (NAOJ)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sedan 1972 har 27 skottsekunder lagts in, den senaste vid årsskiftet 2016/2017. Generalkonferensen för mått och vikt beslutade 2022 att skottsekunderna ska avskaffas senast 2035.",
+    "source": "BIPM, CGPM 2022, resolution 4; IERS",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "GPS-satelliterna har atomur ombord, och mottagaren räknar ut sin position ur hur lång tid signalerna tar.",
+    "source": "GPS.gov, ”GPS: The Global Positioning System”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +198,6 @@
    "Har du någon gång sett ett solur? Fungerade det?",
    "Skulle du klara dig utan GPS i en främmande stad?"
   ]
- }
+ },
+ "standard": 2
 }
