@@ -457,3 +457,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - färgen på 1- och 2-kronan nämns inte i texten
 - **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
 - **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten
+
+- **B6 Juridik & rättsväsende (R03-A02), svenska:**
+  - nya ordningar att granska: *förarbete* (förberedelse först), *tvingande* (tvingande skäl först), *maska* (arbeta långsamt först), *betungande* och *avvisa* (vardagsbetydelsen först), *stämning* (känsla först, `coreSense`)
+  - nivå och vanlighet är en bedömning: *tips.3* (gissning), *klient.2* (dator), *stämning.3* (instrument)
+  - *gripande* som adjektiv (rörande) saknas, eftersom `e.gripande` är ett substantiv; en homografpost behöver beslut
+  - `synonyms` i stället för en mening om förväxlingsordet: *bevisning*–*evidens*, *åtal*–*åtala*
+- **B6 R03-A02, japanska:** glosorna 保護者気取り (*förmyndare.2*) och 法律費用補償 (*rättsskydd.2*)
+- **B6 R03-A02, fakta:** paragrafnumren RB 24:6 (åklagaren beslutar om anhållande), RB 27:6/8/13, RB 28:11–13, TF 2 kap. 15–16 och 18 §§, trafikförordningen 13 kap. 3 §; LOB 7 § (åtta timmar som yttersta gräns); Polismyndighetens roll enligt lag 2023:421; vilka brott straffmyndighetsåldern 14 år gäller; lag 1994:451 och kungörandelagen 1976:633 efter de senaste ändringarna; Brå-raden om upptäcktsrisk (ingen rapport angiven); prisbasbeloppet 2026 (59 200 kr, småmålsgränsen 29 600 kr), rättshjälpsgränsen 260 000 kr och socialtjänstlagens nummer 2025:400
