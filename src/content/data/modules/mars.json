@@ -1,11 +1,11 @@
 {
  "id": "m.mars",
- "contentVersion": 6,
- "updatedAt": "2026-12-02",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-03",
  "titleSv": "Mars",
  "titleJa": "{火星|かせい}",
- "descriptionSv": "Mars: den röda planeten, rost, öken, dammstorm, vulkan, kanjon, iskalott, frusen, minusgrader, flodbädd, fossil, mikroorganism, robot, terräng, jordprov, livlös och bosättning.",
- "descriptionJa": "{火星|かせい}：{赤|あか}い{惑星|わくせい}、さび、{砂漠|さばく}、{砂嵐|すなあらし}、{火山|かざん}、{大峡谷|だいきょうこく}、{氷冠|ひょうかん}、{凍|こお}った、{氷点下|ひょうてんか}、{川底|かわぞこ}、{化石|かせき}、{微生物|びせいぶつ}、ロボット、{地形|ちけい}、{土壌|どじょう}サンプル、{生命|せいめい}のない、{居住地|きょじゅうち}。",
+ "descriptionSv": "Lär dig beskriva hur det ser ut på Mars, vad robotarna letar efter där och varför det är svårt för människor att bo på planeten.",
+ "descriptionJa": "{火星|かせい}がどんな{様子|ようす}か、ロボットがそこで{何|なに}を{探|さが}しているか、そして{人間|にんげん}が{火星|かせい}に{住|す}むのがなぜ{難|むずか}しいかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T01",
  "tags": [
   "astronomi",
@@ -90,7 +90,7 @@
  "reading": {
   "titleSv": "Nyheter från Mars",
   "paragraphs": [
-   "Aiko och hennes son Leo tittar på nyheterna. En robot på Mars har skickat hem nya bilder. – Mars kallas den röda planeten, säger Aiko. Vet du varför? Leo vet inte. Färgen kommer från rost i dammet på marken.",
+   "Aiko och hennes son Leo tittar på nyheterna. En robot på Mars har skickat hem nya bilder. – Mars kallas den röda planeten, säger Aiko. Vet du varför? Leo vet inte. – Färgen kommer från rost i dammet på marken, förklarar Aiko.",
    "På bilderna ser Mars ut som en kall öken. Atmosfären är mycket tunn, och det är nästan alltid många minusgrader, i genomsnitt ungefär minus 60. Ibland blåser det upp dammstormar som kan täcka hela planeten i flera veckor.",
    "Mars har också den högsta vulkanen i hela solsystemet. Den heter Olympus Mons och är ungefär 22 kilometer hög. Där finns också en kanjon som är ungefär 4 000 kilometer lång. Längst i norr och längst i söder ligger iskalotter av vanlig is och frusen koldioxid.",
    "Robotarna har hittat gamla, torra flodbäddar. Det betyder att det för länge sedan fanns vatten som rann på Mars. Därför letar forskarna efter spår av liv, till exempel fossil av mikroorganismer. Roboten kör försiktigt i den steniga terrängen och tar jordprov.",
@@ -162,13 +162,42 @@
    }
   ],
   "factSources": [
-   "Mars röda färg kommer från järnoxid (rost) i dammet; atmosfären är tunn och består mest av koldioxid, och medeltemperaturen är ungefär −60 °C (NASA, ”Mars: Facts”).",
-   "Dammstormar på Mars kan ibland täcka hela planeten i flera veckor (NASA, ”Dust Storms on Mars”).",
-   "Olympus Mons är solsystemets högsta kända vulkan, ungefär 22 km hög; kanjonsystemet Valles Marineris är ungefär 4 000 km långt (NASA, ”Olympus Mons”; NASA, ”Valles Marineris”).",
-   "Iskalotterna vid Mars poler består av vattenis och frusen koldioxid (NASA, ”Mars Polar Caps”).",
-   "Uttorkade flodbäddar visar att det en gång har runnit vatten på Mars; robotar som Curiosity och Perseverance tar jordprov och letar efter spår av forntida mikroskopiskt liv (NASA, ”Mars Exploration”). Inget liv har hittats hittills (2026).",
-   "En resa till Mars tar ungefär sju månader med dagens teknik (NASA, ”Mars Exploration”).",
-   "Aiko och Leo är påhittade."
+   {
+    "text": "Mars röda färg kommer från järnoxid (rost) i dammet. Atmosfären är tunn och består mest av koldioxid, och medeltemperaturen är ungefär −60 °C.",
+    "source": "NASA, ”Mars: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dammstormar på Mars kan ibland täcka hela planeten i flera veckor.",
+    "source": "NASA, ”Dust Storms on Mars”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Olympus Mons är solsystemets högsta kända vulkan, ungefär 22 km hög. Kanjonsystemet Valles Marineris är ungefär 4 000 km långt.",
+    "source": "NASA, ”Olympus Mons” och ”Valles Marineris”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Iskalotterna vid Mars poler består av vattenis och frusen koldioxid.",
+    "source": "NASA, ”Mars Polar Caps”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Uttorkade flodbäddar visar att det en gång har runnit vatten på Mars. Robotar som Curiosity och Perseverance tar jordprov och letar efter spår av forntida mikroskopiskt liv. Inget liv har hittats hittills.",
+    "source": "NASA, ”Mars Exploration”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En resa till Mars tar ungefär sju månader med dagens teknik.",
+    "source": "NASA, ”Mars Exploration”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +208,6 @@
    "Skulle du vilja bo i en bosättning på Mars? Varför eller varför inte?",
    "Har du varit med om en sandstorm eller en dammstorm?"
   ]
- }
+ },
+ "standard": 2
 }
