@@ -1,11 +1,11 @@
 {
  "id": "m.stracka-och-forflyttning",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Sträcka och förflyttning",
  "titleJa": "{道|みち}のりと{変位|へんい}",
- "descriptionSv": "Sträcka och förflyttning: rörelse, sträcka, förflyttning, startpunkt, slutpunkt, riktning, avstånd, fågelvägen, omväg, tur och retur, skalär, referenspunkt, tillryggalägga, rätlinjig, stegräknare, tidpunkt och koordinatsystem.",
- "descriptionJa": "{道|みち}のりと{変位|へんい}：{運動|うんどう}、{道|みち}のり、{変位|へんい}、{始点|してん}、{終点|しゅうてん}、{方向|ほうこう}、{距離|きょり}、{直線|ちょくせん}{距離|きょり}で、{遠回|とおまわ}り、{往復|おうふく}、スカラー、{基準点|きじゅんてん}、（{距離|きょり}を）{進|すす}む、{直線|ちょくせん}の、{歩数計|ほすうけい}、{時点|じてん}、{座標系|ざひょうけい}。",
+ "descriptionSv": "Lär dig skilja mellan sträckan, alltså hela vägen som man har gått, och förflyttningen, den raka pilen från start till mål. Du beskriver också var något är med hjälp av en referenspunkt och ett koordinatsystem.",
+ "descriptionJa": "{歩|ある}いた{道|みち}のり{全体|ぜんたい}と、スタートからゴールまでのまっすぐな{矢印|やじるし}である{変位|へんい}の{違|ちが}いを{学|まな}びます。また、{基準点|きじゅんてん}と{座標系|ざひょうけい}を{使|つか}って、{物|もの}がどこにあるかを{説明|せつめい}します。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Lina bor i Uppsala och har en stegräknare i mobilen. En lördag går hon från sin port till en affär. Porten är startpunkten och affären är slutpunkten för promenaden.",
    "Vägen är inte rätlinjig. Hon går runt en park och tar en liten omväg förbi ett torg. Stegräknaren visar att hon har tillryggalagt 1 200 meter. Det är sträckan som hon har gått.",
-   "Men fågelvägen är avståndet mellan porten och affären bara 600 meter. I fysiken kallar man den raka pilen från startpunkten till slutpunkten för förflyttning. Förflyttningen har både en storlek och en riktning: 600 meter åt nordost.",
+   "Men avståndet mellan porten och affären är bara 600 meter fågelvägen. I fysiken kallar man den raka pilen från startpunkten till slutpunkten för förflyttning. Förflyttningen har både en storlek och en riktning: 600 meter åt nordost.",
    "Sträckan är en skalär, alltså ett tal utan riktning. För att beskriva var Lina är behöver man en referenspunkt, till exempel porten, och gärna ett koordinatsystem. Man skriver också upp tidpunkten när rörelsen börjar och när den slutar.",
    "Lina köper bröd och går samma väg hem. Promenaden tur och retur blir 2 400 meter. Men eftersom hon är tillbaka vid porten är förflyttningen noll!"
   ],
@@ -148,7 +148,7 @@
     "focus": "inference",
     "statementSv": "Förflyttningen till affären är längre än sträckan.",
     "correct": false,
-    "explanationSv": "Men fågelvägen är avståndet mellan porten och affären bara 600 meter.",
+    "explanationSv": "Men avståndet mellan porten och affären är bara 600 meter fågelvägen.",
     "explanationJa": "{変位|へんい}は600メートルで、{道|みち}のり（1200メートル）より{短|みじか}いです。"
    },
    {
@@ -162,7 +162,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden. Sträcka = hela vägen som man har gått (skalär); förflyttning = rak pil från startpunkt till slutpunkt (vektor)."
+   {
+    "text": "Sträckan är hela vägen som något har rört sig och är en skalär. Förflyttningen är en vektor från startpunkten till slutpunkten. När man kommer tillbaka till startpunkten är förflyttningen noll.",
+    "source": "Nationalencyklopedin, uppslagen ”vektor” och ”skalär”; Skolverket, kursplan i fysik",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +178,6 @@
    "Hur långt är det fågelvägen från ditt hem till jobbet eller skolan?",
    "Använder du en stegräknare?"
   ]
- }
+ },
+ "standard": 2
 }

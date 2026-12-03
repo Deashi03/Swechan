@@ -1,11 +1,11 @@
 {
  "id": "m.vaglangd-och-amplitud",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-02",
  "titleSv": "Våglängd och amplitud",
  "titleJa": "{波長|はちょう}と{振幅|しんぷく}",
- "descriptionSv": "Våglängd och amplitud: våg, vågtopp, vågdal, våglängd, amplitud, transversell våg, longitudinell våg, krusning, skvalpa, guppa, svallvåg, vågbrytare, dyning, bränning, surfa och tsunami.",
- "descriptionJa": "{波長|はちょう}と{振幅|しんぷく}：{波|なみ}、{波|なみ}の{山|やま}、{波|なみ}の{谷|たに}、{波長|はちょう}、{振幅|しんぷく}、{横波|よこなみ}、{縦波|たてなみ}、さざ{波|なみ}、ちゃぷちゃぷ{揺|ゆ}れる、ぷかぷか{上下|じょうげ}する、{引|ひ}き{波|なみ}、{防波堤|ぼうはてい}、うねり、{砕|くだ}け{波|なみ}、サーフィンをする、{津波|つなみ}。",
+ "descriptionSv": "Lär dig beskriva vågor med fysikens ord: våglängd, amplitud, vågtopp och vågdal. Du får också veta skillnaden mellan transversella och longitudinella vågor och hur man pratar om vågor på sjön och vid havet.",
+ "descriptionJa": "{波長|はちょう}、{振幅|しんぷく}、{波|なみ}の{山|やま}、{波|なみ}の{谷|たに}といった{物理|ぶつり}の{言葉|ことば}で{波|なみ}を{説明|せつめい}できるようになります。{横波|よこなみ}と{縦波|たてなみ}の{違|ちが}いや、{湖|みずうみ}や{海|うみ}の{波|なみ}についての{話|はな}し{方|かた}も{学|まな}びます。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -86,18 +86,18 @@
  "reading": {
   "titleSv": "Vågor i skärgården",
   "paragraphs": [
-   "Kenta och hans dotter Mei tar färjan ut i skärgården. Vid bryggan är vattnet nästan stilla. Det blåser bara lite, och på vattenytan syns små krusningar. Vattnet skvalpar mot båtarna i hamnen.",
-   "Mei kastar en boll i vattnet. Bollen guppar upp och ner på vågorna men flyttar sig nästan inte. – Vågen går framåt, men vattnet går mest upp och ner, säger Kenta. I fysiken kallar man det för en transversell våg. Ljud är i stället en longitudinell våg.",
+   "Kenji och hans dotter Saki tar färjan ut i skärgården. Vid bryggan är vattnet nästan stilla. Det blåser bara lite, och på vattenytan syns små krusningar. Vattnet skvalpar mot båtarna i hamnen.",
+   "Saki kastar en boll i vattnet. Bollen guppar upp och ner på vågorna men flyttar sig nästan inte. – Vågen går framåt, men vattnet går mest upp och ner, säger Kenji. En våg där delarna rör sig upp och ner medan vågen går framåt kallas i fysiken för en transversell våg, och vattenvågor liknar den. Ljud är i stället en longitudinell våg.",
    "När färjan kommer ut från hamnen och förbi vågbrytaren blir vågorna högre. Färjan lyfter på varje vågtopp och sjunker ner i varje vågdal. Avståndet från en vågtopp till nästa är våglängden, och hur högt vågen går från mittläget är amplituden.",
    "Ute vid havet kommer långa, jämna vågor, en dyning från en storm långt borta. Vid klipporna blir det vita bränningar, och några ungdomar surfar på vågorna. En snabb motorbåt kör förbi, och svallvågorna slår mot färjan.",
-   "– Kan vågorna bli ännu större? frågar Mei. – Ja, efter en jordbävning kan det komma en tsunami, säger Kenta. Den har en mycket lång våglängd och kan bli farlig när den når land. Men här i skärgården behöver vi inte vara rädda för det."
+   "– Kan vågorna bli ännu större? frågar Saki. – Ja, efter en jordbävning kan det komma en tsunami, säger Kenji. Den har en mycket lång våglängd och kan bli farlig när den når land. Men här i skärgården behöver vi inte vara rädda för det."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med bollen som Mei kastar i vattnet?",
+    "promptSv": "Vad händer med bollen som Saki kastar i vattnet?",
     "options": [
      "Den flyttar sig snabbt mot land",
      "Den sjunker till botten",
@@ -129,7 +129,7 @@
     "focus": "cause",
     "promptSv": "Varför blir vågorna högre?",
     "options": [
-     "Mei kastar en boll",
+     "Saki kastar en boll",
      "Det börjar regna",
      "Färjan stannar vid bryggan",
      "Färjan kommer ut förbi vågbrytaren"
@@ -151,15 +151,25 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenta tycker att de ska vara rädda för en tsunami i skärgården.",
+    "statementSv": "Kenji tycker att de ska vara rädda för en tsunami i skärgården.",
     "correct": false,
     "explanationSv": "Men här i skärgården behöver vi inte vara rädda för det.",
     "explanationJa": "{群島|ぐんとう}では{心配|しんぱい}しなくていいと{言|い}っています。"
    }
   ],
   "factSources": [
-   "Vågfysik (vågtopp, våglängd, amplitud, transversella och longitudinella vågor): Nationalencyklopedin, våg (fysik).",
-   "Tsunamier har mycket lång våglängd, ofta över 100 km (SMHI, tsunami)."
+   {
+    "text": "Våglängden är avståndet mellan två vågtoppar, och amplituden är största utslaget från jämviktsläget. I en transversell våg rör sig delarna vinkelrätt mot vågens riktning, i en longitudinell våg längs med den.",
+    "source": "Nationalencyklopedin, uppslaget ”våg (fysik)”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En tsunami har mycket lång våglängd, ofta över 100 kilometer, och kan bli hög och farlig när den når grunt vatten.",
+    "source": "SMHI, ”Tsunami”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Varför flyttar sig en boll nästan inte fast vågorna går framåt?",
    "Vad gör man i Japan för att skydda sig mot stora vågor?"
   ]
- }
+ },
+ "standard": 2
 }

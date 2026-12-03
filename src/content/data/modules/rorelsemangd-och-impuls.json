@@ -1,11 +1,11 @@
 {
  "id": "m.rorelsemangd-och-impuls",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Rörelsemängd och impuls",
  "titleJa": "{運動量|うんどうりょう}と{力積|りきせき}",
- "descriptionSv": "Rörelsemängd och impuls: rörelsemängd, impuls, massa, hastighet, krock, kollidera, biljard, studsa, elastisk stöt, oelastisk stöt, krocktest, krockkudde, hjälm, stötdämpare, dämpa och rekyl.",
- "descriptionJa": "{運動量|うんどうりょう}と{力積|りきせき}：{運動量|うんどうりょう}、{力積|りきせき}、{質量|しつりょう}、{速度|そくど}、{衝突|しょうとつ}、{衝突|しょうとつ}する、ビリヤード、{跳|は}ねる、{弾性衝突|だんせいしょうとつ}、{非弾性衝突|ひだんせいしょうとつ}、{衝突試験|しょうとつしけん}、エアバッグ、ヘルメット、ショックアブソーバー、やわらげる、{反動|はんどう}。",
+ "descriptionSv": "Lär dig räkna ut hur stor rörelsemängd ett föremål har när det rör sig. Du får också veta vad som händer med energin vid en krock och varför en krockkudde gör att kraften på föraren blir mindre.",
+ "descriptionJa": "{動|うご}いている{物|もの}の{運動量|うんどうりょう}を{計算|けいさん}できるようになります。また、{衝突|しょうとつ}のときにエネルギーがどうなるか、エアバッグがあると{運転手|うんてんしゅ}にかかる{力|ちから}が{小|ちい}さくなる{理由|りゆう}もわかります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -87,7 +87,7 @@
   "titleSv": "Krockar och stötar",
   "paragraphs": [
    "Emma läser fysik på gymnasiet. I dag handlar lektionen om rörelsemängd. Läraren skriver p = m · v på tavlan: rörelsemängden är massan gånger hastigheten. En lastbil som kör långsamt kan alltså ha större rörelsemängd än en snabb cykel.",
-   "Efter skolan spelar Emma biljard med sina vänner. När den vita bollen krockar rakt med en röd boll stannar den vita, och den röda rullar vidare. Bollarna studsar isär, och nästan ingen energi går förlorad. Det är nästan en elastisk stöt.",
+   "Efter skolan spelar Emma biljard med sina vänner. När den vita bollen krockar rakt med en röd boll stannar den vita, och den röda rullar vidare. Bollarna studsar mot varandra, och den röda får nästan all fart som den vita hade. Nästan ingen rörelseenergi går förlorad, så det är nästan en elastisk stöt.",
    "Läraren visar också en film från ett krocktest. Två bilar kolliderar och fastnar i varandra. Det är en oelastisk stöt: en del av rörelseenergin blir till värme, ljud och skador på bilarna. Men summan av bilarnas rörelsemängder är lika stor före och efter krocken.",
    "Varför skyddar en krockkudde? Under krocken får föraren en impuls som ändrar hans rörelsemängd. Krockkudden gör att stöten varar längre, och då blir kraften mindre. En hjälm och en stötdämpare fungerar på liknande sätt: de dämpar stöten.",
    "Till sist pratar de om rekyl. När man skjuter med ett vapen åker vapnet bakåt, eftersom rörelsemängden bevaras. – Samma sak händer när man hoppar från en liten båt till bryggan, säger Emma. Båten åker bakåt!"
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Rörelsemängd p = m · v; impuls = kraft · tid = ändringen av rörelsemängden.",
-   "Vid en rak elastisk stöt mellan två lika tunga bollar stannar den första och den andra får hela farten (idealiserat; biljardbollar är nästan elastiska)."
+   {
+    "text": "Rörelsemängd p = m · v. Impuls = kraft · tid, och impulsen är lika stor som ändringen av rörelsemängden. Vid en krock bevaras den totala rörelsemängden.",
+    "source": "Nationalencyklopedin, uppslagen ”rörelsemängd” och ”impuls”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid en rak elastisk stöt mellan två lika tunga bollar stannar den första, och den andra får hela farten. Biljardbollar kommer nära en elastisk stöt.",
+    "source": "Nationalencyklopedin, uppslaget ”stöt”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Har du spelat biljard? Är du bra på det?",
    "Vilka andra saker i vardagen dämpar stötar?"
   ]
- }
+ },
+ "standard": 2
 }
