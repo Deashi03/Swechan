@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.riskfaktorer-och-halsoval",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Riskfaktorer och hälsoval",
  "titleJa": "リスク{要因|よういん}と{健康|けんこう}のための{選択|せんたく}",
- "descriptionSv": "Riskfaktorer och hälsoval: riskfaktor, stillasittande, fetma, ärftlighet, riskgrupp, levnadsvana, förebygga, livsstilssjukdom, sluta röka, snus, passiv rökning, riskbruk, måttlig, livsstil och hälsoval.",
- "descriptionJa": "リスク{要因|よういん}と{健康|けんこう}のための{選択|せんたく}：{危険因子|きけんいんし}、{座|すわ}りがちな、{肥満|ひまん}、{遺伝|いでん}、リスクグループ、{生活習慣|せいかつしゅうかん}、{予防|よぼう}する、{生活習慣病|せいかつしゅうかんびょう}、たばこをやめる、スヌース、{受動喫煙|じゅどうきつえん}、{危険|きけん}な{飲酒|いんしゅ}、{適度|てきど}な、ライフスタイル、{健康|けんこう}のための{選択|せんたく}。",
+ "descriptionSv": "Lär dig prata om vad som ökar risken för sjukdom och om vanor du själv kan ändra, som rökning, alkohol, mat och rörelse.",
+ "descriptionJa": "{病気|びょうき}のリスクを{高|たか}めるものや、たばこ・アルコール・{食事|しょくじ}・{運動|うんどう}など{自分|じぶん}で{変|か}えられる{習慣|しゅうかん}について{話|はな}せるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
   "hälsa",
@@ -155,8 +156,30 @@
    }
   ],
   "factSources": [
-   "Rökning, högt blodtryck, höga blodfetter, fetma, stillasittande och ärftlighet ökar risken för hjärt-kärlsjukdom; riskbruk av alkohol definieras som 10 standardglas eller mer per vecka eller 4 standardglas eller mer vid ett tillfälle minst en gång i månaden (Socialstyrelsen: nationella riktlinjer för vård vid ohälsosamma levnadsvanor; 1177 Vårdguiden).",
-   "Snus får inte säljas i andra EU-länder än Sverige (tobaksproduktdirektivet 2014/40/EU, artikel 17)."
+   {
+    "text": "Rökning, högt blodtryck, höga blodfetter, fetma, stillasittande och ärftlighet ökar risken för hjärt-kärlsjukdom.",
+    "source": "1177: Hjärt-kärlsjukdom",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Riskbruk av alkohol räknas som 10 standardglas eller mer i veckan, eller 4 standardglas eller mer vid samma tillfälle en gång i månaden eller oftare.",
+    "source": "Socialstyrelsen: Nationella riktlinjer för prevention och behandling vid ohälsosamma levnadsvanor",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Snus får inte säljas i andra EU-länder än Sverige.",
+    "source": "Tobaksproduktdirektivet 2014/40/EU, artikel 17",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det är förbjudet att röka bland annat på uteserveringar, lekplatser och busshållplatser.",
+    "source": "Lag (2018:2088) om tobak och liknande produkter",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

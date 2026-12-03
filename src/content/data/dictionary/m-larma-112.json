@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brandkår",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.siren",
@@ -100,6 +108,7 @@
        "ja": "{通|とお}りでサイレンが{聞|き}こえました。"
       }
      ],
+     "labelSv": "ljud",
      "tags": [
       "hälsa",
       "första hjälpen",
@@ -107,9 +116,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.siren.2",
+     "ja": "セイレーン（ギリシャ{神話|しんわ}）",
+     "defSv": "I gamla grekiska sagor: en kvinna som sjunger så vackert att män på båtar inte kan låta bli att lyssna.",
+     "defJa": "{古代|こだい}ギリシャの{物語|ものがたり}で、{船|ふね}に{乗|の}った{男|おとこ}たちが{聞|き}かずにいられないほど{美|うつく}しく{歌|うた}う{女|おんな}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I sagan sjunger sirenerna för sjömännen.",
+       "ja": "{物語|ものがたり}の{中|なか}で、セイレーンたちは{船乗|ふなの}りたちに{向|む}かって{歌|うた}います。"
+      }
+     ],
+     "labelSv": "saga",
+     "tags": [
+      "kultur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blåljus",
@@ -150,7 +186,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.olycksplats",
@@ -187,7 +227,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nödsamtal",
@@ -224,7 +268,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ambulanspersonal",
@@ -261,7 +309,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räddningstjänst",
@@ -287,8 +339,21 @@
       {
        "sv": "Räddningstjänsten kom efter fem minuter.",
        "ja": "{消防|しょうぼう}・{救助隊|きゅうじょたい}は5{分後|ふんご}に{来|き}ました。"
+      },
+      {
+       "sv": "Räddningstjänsten fick hjälpa föraren ut ur bilen.",
+       "ja": "{消防|しょうぼう}・{救助隊|きゅうじょたい}が{運転手|うんてんしゅ}を{車|くるま}から{助|たす}け{出|だ}しました。"
       }
      ],
+     "collocations": [
+      "ringa räddningstjänsten",
+      "räddningstjänsten ryckte ut",
+      "kommunens räddningstjänst"
+     ],
+     "usageNote": {
+      "sv": "Räddningstjänsten är de som arbetar med det. En utryckning är en gång när den åker ut till en olycka eller brand.",
+      "ja": "「räddningstjänst」は{組織|そしき}の{名前|なまえ}です。「utryckning（{出動|しゅつどう}）」は、{事故|じこ}や{火事|かじ}に{向|む}かって{出|で}ていく1{回|かい}1{回|かい}のことです。"
+     },
      "explanation": {
       "sv": "Räddningstjänsten är det namn som myndigheterna använder för det som många kallar brandkår. Den släcker bränder men hjälper också till vid olyckor på vägen, när någon sitter fast och när någon har ramlat i vattnet. Varje kommun ansvarar för sin räddningstjänst.",
       "ja": "「räddningstjänst」は、{多|おお}くの{人|ひと}が「brandkår（{消防隊|しょうぼうたい}）」と{呼|よ}ぶものの{正式|せいしき}な{名前|なまえ}です。{火事|かじ}を{消|け}すだけでなく、{交通事故|こうつうじこ}、{人|ひと}が{挟|はさ}まれて{動|うご}けないとき、{誰|だれ}かが{水|みず}に{落|お}ちたときなどにも{助|たす}けに{来|き}ます。それぞれの{自治体|じちたい}が{責任|せきにん}を{持|も}っています。"
@@ -302,7 +367,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utryckning",
@@ -328,7 +397,16 @@
       {
        "sv": "Brandkåren hade fem utryckningar i natt.",
        "ja": "{消防隊|しょうぼうたい}は{昨夜|さくや}5{回|かい}{出動|しゅつどう}しました。"
+      },
+      {
+       "sv": "Polisen gjorde en utryckning till skolan.",
+       "ja": "{警察|けいさつ}が{学校|がっこう}に{出動|しゅつどう}しました。"
       }
+     ],
+     "collocations": [
+      "en utryckning med blåljus",
+      "rycka ut",
+      "många utryckningar"
      ],
      "explanation": {
       "sv": "En utryckning är när räddningstjänsten, ambulansen eller polisen åker ut till en olycka eller en brand. Bilarna kör då med blåljus och siren, och andra bilar ska släppa fram dem. Ordet används ofta i nyheter, till exempel när man berättar hur många gånger brandkåren har ryckt ut under ett år.",
@@ -343,7 +421,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nödläge",
@@ -369,8 +451,20 @@
       {
        "sv": "Ring 112 bara i ett nödläge.",
        "ja": "112は{緊急事態|きんきゅうじたい}のときだけかけてください。"
+      },
+      {
+       "sv": "Båten hamnade i nödläge när motorn stannade.",
+       "ja": "エンジンが{止|と}まって、ボートは{緊急事態|きんきゅうじたい}に{陥|おちい}りました。"
       }
      ],
+     "collocations": [
+      "i ett nödläge",
+      "hamna i nödläge"
+     ],
+     "usageNote": {
+      "sv": "I ett nödläge ringer man ett nödsamtal till 112 och berättar vad som har hänt.",
+      "ja": "{緊急事態|きんきゅうじたい}（nödläge）では、112に{緊急通報|きんきゅうつうほう}（nödsamtal）をし、けが{人|にん}がいればけがの{状況|じょうきょう}（skadebeskrivning）を{伝|つた}えます。"
+     },
      "explanation": {
       "sv": "Ett nödläge är när det finns fara för liv, hälsa eller miljö, och man behöver hjälp direkt. Då ska man ringa 112. Om det inte är bråttom ska man i stället ringa 1177 för råd om vård eller polisens vanliga nummer. Det är viktigt att 112 inte blir upptaget av samtal som inte är akuta.",
       "ja": "「nödläge」は、{命|いのち}・{健康|けんこう}・{環境|かんきょう}に{危険|きけん}があり、すぐに{助|たす}けが{必要|ひつよう}な{状況|じょうきょう}です。そのときは112に{電話|でんわ}します。{急|いそ}がない{場合|ばあい}は、{医療相談|いりょうそうだん}なら1177、{警察|けいさつ}ならふつうの{番号|ばんごう}にかけます。{緊急|きんきゅう}でない{電話|でんわ}で112がふさがらないようにすることが{大切|たいせつ}です。"
@@ -384,7 +478,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.larmoperatör",
@@ -410,8 +508,20 @@
       {
        "sv": "Larmoperatören frågar var du är.",
        "ja": "{通信指令員|つうしんしれいいん}があなたの{居場所|いばしょ}を{聞|き}きます。"
+      },
+      {
+       "sv": "Larmoperatören bad henne att stanna kvar hos mannen.",
+       "ja": "{通信指令員|つうしんしれいいん}は{彼女|かのじょ}に、その{男性|だんせい}のそばにいるように{言|い}いました。"
       }
      ],
+     "collocations": [
+      "prata med en larmoperatör",
+      "larmoperatören frågar"
+     ],
+     "usageNote": {
+      "sv": "SOS Alarm är företaget, och larmoperatören är en person som arbetar där.",
+      "ja": "「SOS Alarm」は{会社|かいしゃ}で、「larmoperatör」はそこで{働|はたら}く{人|ひと}です。"
+     },
      "explanation": {
       "sv": "En larmoperatör är den person som svarar i telefonen när man ringer 112. Hon eller han ställer frågor om vad som har hänt, var det har hänt och hur många som är skadade. Sedan skickar larmoperatören ambulans, brandkår eller polis. Larmoperatören kan också berätta hur man gör HLR medan man väntar.",
       "ja": "「larmoperatör」は、112に{電話|でんわ}したときに{応答|おうとう}する{人|ひと}です。{何|なに}が{起|お}きたか、どこで{起|お}きたか、{何人|なんにん}けがをしているかを{質問|しつもん}し、そのあと{救急車|きゅうきゅうしゃ}・{消防|しょうぼう}・{警察|けいさつ}を{送|おく}ります。{待|ま}っている{間|あいだ}に、{心肺蘇生|しんぱいそせい}のやり{方|かた}を{教|おし}えてくれることもあります。"
@@ -425,7 +535,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.SOS-Alarm",
@@ -446,11 +560,19 @@
       {
        "sv": "SOS Alarm svarar på alla samtal till 112.",
        "ja": "SOSアラームが112へのすべての{電話|でんわ}に{応答|おうとう}します。"
+      },
+      {
+       "sv": "Hon arbetar som larmoperatör på SOS Alarm.",
+       "ja": "{彼女|かのじょ}はSOSアラームで{通信指令員|つうしんしれいいん}として{働|はたら}いています。"
       }
      ],
+     "collocations": [
+      "ringa SOS Alarm",
+      "SOS Alarm svarar"
+     ],
      "explanation": {
-      "sv": "SOS Alarm är det företag som tar emot alla samtal till numret 112 i Sverige. Där arbetar larmoperatörer som bestämmer vilken hjälp som behövs: ambulans, räddningstjänst eller polis. De skickar hjälpen och kan ge råd i telefonen tills den kommer. Företaget ägs av staten och kommunerna.",
-      "ja": "「SOS Alarm」は、スウェーデンで{緊急番号|きんきゅうばんごう}112へのすべての{電話|でんわ}を{受|う}ける{会社|かいしゃ}です。{通信指令員|つうしんしれいいん}が、{救急車|きゅうきゅうしゃ}・{消防|しょうぼう}・{警察|けいさつ}のどれが{必要|ひつよう}かを{判断|はんだん}します。{助|たす}けを{送|おく}り、{到着|とうちゃく}するまで{電話|でんわ}で{助言|じょげん}することもあります。{国|くに}と{自治体|じちたい}が{所有|しょゆう}しています。"
+      "sv": "SOS Alarm är det företag som tar emot alla samtal till numret 112 i Sverige. Där arbetar larmoperatörer som bestämmer vilken hjälp som behövs: ambulans, räddningstjänst eller polis. De skickar hjälpen och kan ge råd i telefonen tills den kommer. Företaget ägs av staten och Sveriges Kommuner och Regioner (SKR) tillsammans.",
+      "ja": "「SOS Alarm」は、スウェーデンで{緊急番号|きんきゅうばんごう}112へのすべての{電話|でんわ}を{受|う}ける{会社|かいしゃ}です。{通信指令員|つうしんしれいいん}が、{救急車|きゅうきゅうしゃ}・{消防|しょうぼう}・{警察|けいさつ}のどれが{必要|ひつよう}かを{判断|はんだん}します。{助|たす}けを{送|おく}り、{到着|とうちゃく}するまで{電話|でんわ}で{助言|じょげん}することもあります。{国|くに}とスウェーデン{自治体|じちたい}・{地域|ちいき}{連合|れんごう}（SKR）が{共同|きょうどう}で{所有|しょゆう}しています。"
      },
      "tags": [
       "hälsa",
@@ -461,7 +583,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lägga-på",
@@ -505,9 +631,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.lägga-på.2",
+     "ja": "（{上|うえ}に）のせる、{重|かさ}ねる",
+     "defSv": "Lägga något ovanpå något annat.",
+     "defJa": "{何|なに}かを{別|べつ}のものの{上|うえ}に{置|お}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Lägg på ett lock så att maten håller sig varm.",
+       "ja": "{料理|りょうり}が{冷|さ}めないように、ふたをのせてください。"
+      }
+     ],
+     "labelSv": "ovanpå",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
+    },
+    {
+     "id": "s.lägga-på.3",
+     "ja": "（{値段|ねだん}などを）{上乗|うわの}せする",
+     "defSv": "Göra ett pris eller en kostnad högre.",
+     "defJa": "{値段|ねだん}や{費用|ひよう}を{高|たか}くする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Butiken lägger på tjugo procent på priset.",
+       "ja": "その{店|みせ}は{値段|ねだん}に20パーセント{上乗|うわの}せしています。"
+      }
+     ],
+     "labelSv": "pris",
+     "tags": [
+      "ekonomi"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-linjen",
@@ -534,7 +709,15 @@
       {
        "sv": "Håll linjen, någon kommer snart att svara.",
        "ja": "{切|き}らずにお{待|ま}ちください。まもなく{担当者|たんとうしゃ}が{出|で}ます。"
+      },
+      {
+       "sv": "Hon fick hålla linjen i tjugo minuter.",
+       "ja": "{彼女|かのじょ}は20{分間|ぷんかん}、{電話|でんわ}を{切|き}らずに{待|ま}たされました。"
       }
+     ],
+     "collocations": [
+      "håll linjen",
+      "be någon hålla linjen"
      ],
      "explanation": {
       "sv": "Att hålla linjen betyder att man stannar kvar i telefonen och väntar, utan att lägga på. Man hör det när man ringer en myndighet eller ett företag och måste vänta på sin tur, men också ibland när man ringer 112. Det är viktigt att inte lägga på, så att man inte måste börja om.",
@@ -552,7 +735,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ambulanshelikopter",
@@ -589,7 +776,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
