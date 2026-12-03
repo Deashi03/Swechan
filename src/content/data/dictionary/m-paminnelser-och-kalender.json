@@ -26,15 +26,42 @@
        "ja": "3{時|じ}にリマインダーをセットしています。"
       }
      ],
+     "labelSv": "komma ihåg",
      "tags": [
       "vardag",
       "planering"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den kommer när det är dags, till exempel som ett ljud eller en text i mobilen. Då behöver man inte hålla allt i huvudet.",
+      "ja": "{時間|じかん}になると、{例|たと}えば{携帯|けいたい}の{音|おと}や{文字|もじ}で{知|し}らせてくれます。そうすれば、{全部|ぜんぶ}を{頭|あたま}で{覚|おぼ}えておかなくてもいいです。"
      }
+    },
+    {
+     "id": "s.påminnelse.2",
+     "ja": "（{支払|しはら}いの）{督促状|とくそくじょう}",
+     "defSv": "Ett brev om att man inte har betalat en räkning i tid.",
+     "defJa": "{請求書|せいきゅうしょ}を{期限|きげん}までに{払|はら}っていないことを{知|し}らせる{手紙|てがみ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag glömde att betala och fick en påminnelse.",
+       "ja": "{払|はら}うのを{忘|わす}れて、{督促状|とくそくじょう}が{来|き}ました。"
+      }
+     ],
+     "labelSv": "räkning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.notis",
@@ -92,7 +119,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.almanacka",
@@ -118,6 +149,10 @@
       {
        "sv": "Mormor skriver allt i sin almanacka.",
        "ja": "おばあちゃんは{何|なん}でも{手帳|てちょう}に{書|か}きます。"
+      },
+      {
+       "sv": "Jag tittar i almanackan och ringer dig sedan.",
+       "ja": "{手帳|てちょう}を{見|み}てから{電話|でんわ}します。"
       }
      ],
      "tags": [
@@ -130,9 +165,17 @@
      "explanation": {
       "sv": "En almanacka är en liten bok med en kalender, där man skriver upp tider, möten och födelsedagar för hand. I dag använder många mobilen i stället, men vissa föredrar papper.",
       "ja": "「almanacka」は、{予定|よてい}や{会議|かいぎ}、{誕生日|たんじょうび}を{手|て}で{書|か}きこむカレンダーつきの{小|ちい}さな{手帳|てちょう}です。{今|いま}は{携帯|けいたい}を{使|つか}う{人|ひと}が{多|おお}いですが、{紙|かみ}のほうが{好|す}きな{人|ひと}もいます。"
-     }
+     },
+     "collocations": [
+      "skriva upp i almanackan",
+      "titta i almanackan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.familjekalender",
@@ -158,6 +201,10 @@
       {
        "sv": "Familjekalendern hänger i köket.",
        "ja": "{家族|かぞく}のカレンダーは{台所|だいどころ}にかかっています。"
+      },
+      {
+       "sv": "Alla skriver sina tider i familjekalendern.",
+       "ja": "みんなが{家族|かぞく}のカレンダーに{自分|じぶん}の{予定|よてい}を{書|か}きます。"
       }
      ],
      "tags": [
@@ -170,9 +217,17 @@
      "explanation": {
       "sv": "En familjekalender är en stor kalender, ofta i köket, där alla i familjen skriver upp sina tider: jobb, skola, träning och kalas. Då vet alla vem som ska vara var.",
       "ja": "「familjekalender」は、よく{台所|だいどころ}にある{大|おお}きなカレンダーで、{家族|かぞく}みんなが{仕事|しごと}・{学校|がっこう}・{練習|れんしゅう}・パーティーなどの{予定|よてい}を{書|か}きこみます。{誰|だれ}がどこにいるかみんながわかります。"
-     }
+     },
+     "collocations": [
+      "skriva i familjekalendern",
+      "en digital familjekalender"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.planering",
@@ -208,7 +263,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lägga-in",
@@ -339,8 +398,13 @@
       {
        "sv": "Vi synkar våra kalendrar.",
        "ja": "{私|わたし}たちはカレンダーを{同期|どうき}しています。"
+      },
+      {
+       "sv": "Mobilen synkade bilderna till datorn.",
+       "ja": "{携帯|けいたい}が{写真|しゃしん}をパソコンに{同期|どうき}しました。"
       }
      ],
+     "labelSv": "information",
      "frame": {
       "subject": "Han",
       "complement": "kalendern"
@@ -355,9 +419,35 @@
      "explanation": {
       "sv": "Att synka betyder att man gör så att samma information finns på flera ställen samtidigt, till exempel att kalendern i mobilen och datorn visar samma sak. Ordet är vardagligt.",
       "ja": "「synka」は、{携帯|けいたい}とパソコンのカレンダーが{同|おな}じ{内容|ないよう}を{示|しめ}すように、{同|おな}じ{情報|じょうほう}を{複数|ふくすう}の{場所|ばしょ}で{同時|どうじ}にそろえることです。くだけた{言葉|ことば}です。"
-     }
+     },
+     "collocations": [
+      "synka kalendern",
+      "synka mobilen med datorn"
+     ]
+    },
+    {
+     "id": "s.synka.2",
+     "ja": "（{予定|よてい}を）{合|あ}わせる",
+     "defSv": "Prata med någon så att era planer passar ihop.",
+     "defJa": "{予定|よてい}が{合|あ}うように{誰|だれ}かと{話|はな}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi måste synka våra planer för helgen.",
+       "ja": "{週末|しゅうまつ}の{予定|よてい}を{合|あ}わせないといけません。"
+      }
+     ],
+     "labelSv": "planer",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.markera",
@@ -517,7 +607,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återkommande",
@@ -543,6 +637,10 @@
       {
        "sv": "Leo har en återkommande tid hos tandläkaren.",
        "ja": "レオは{定期的|ていきてき}に{歯医者|はいしゃ}の{予約|よやく}があります。"
+      },
+      {
+       "sv": "Det är ett återkommande problem i vårt hus.",
+       "ja": "それは{私|わたし}たちの{建物|たてもの}で{何度|なんど}も{起|お}こる{問題|もんだい}です。"
       }
      ],
      "tags": [
@@ -555,9 +653,18 @@
      "explanation": {
       "sv": "Återkommande betyder att något händer igen och igen, ofta med jämna mellanrum, till exempel ett möte varje måndag. I en kalender kan man göra en tid återkommande, så att den syns varje vecka.",
       "ja": "「återkommande」は、{毎週|まいしゅう}{月曜日|げつようび}の{会議|かいぎ}のように、よく{一定|いってい}の{間隔|かんかく}で{何度|なんど}も{起|お}こるという{意味|いみ}です。カレンダーで{予定|よてい}を{繰|く}り{返|かえ}しにすると、{毎週|まいしゅう}{表示|ひょうじ}されます。"
-     }
+     },
+     "collocations": [
+      "ett återkommande möte",
+      "återkommande problem",
+      "en återkommande händelse"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.heldag",
@@ -583,6 +690,10 @@
       {
        "sv": "Kursen är en heldag.",
        "ja": "その{講座|こうざ}は{終日|しゅうじつ}です。"
+      },
+      {
+       "sv": "I morgon är det heldag på jobbet.",
+       "ja": "{明日|あした}は{一日中|いちにちじゅう}{仕事|しごと}です。"
       }
      ],
      "tags": [
@@ -595,9 +706,18 @@
      "explanation": {
       "sv": "En heldag är en hel dag, från morgon till kväll, när man gör en enda sak, till exempel en kurs, en utflykt eller ett möte. Motsatsen är en halvdag.",
       "ja": "「heldag」は、{講座|こうざ}や{遠足|えんそく}、{会議|かいぎ}など、{一|ひと}つのことを{朝|あさ}から{夜|よる}まで{丸|まる}{一日|いちにち}かけてする{日|ひ}です。{反対|はんたい}は{半日|はんにち}です。"
-     }
+     },
+     "collocations": [
+      "en heldag",
+      "heldag i skolan",
+      "en heldag på jobbet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dubbelbokad",
@@ -622,6 +742,10 @@
       {
        "sv": "Oj, jag är dubbelbokad på fredag.",
        "ja": "おっと、{金曜日|きんようび}はダブルブッキングしています。"
+      },
+      {
+       "sv": "Läkaren var dubbelbokad, så vi fick vänta.",
+       "ja": "{医者|いしゃ}がダブルブッキングしていたので、{待|ま}たされました。"
       }
      ],
      "tags": [
@@ -634,9 +758,21 @@
      "explanation": {
       "sv": "Dubbelbokad betyder att man av misstag har bokat två saker på samma tid, till exempel ett möte och en tid hos tandläkaren. Då måste man ändra en av dem.",
       "ja": "「dubbelbokad」は、{会議|かいぎ}と{歯医者|はいしゃ}など、うっかり{同|おな}じ{時間|じかん}に{二|ふた}つの{予定|よてい}を{入|い}れてしまったという{意味|いみ}です。どちらかを{変|か}えなければなりません。"
+     },
+     "collocations": [
+      "vara dubbelbokad",
+      "råka bli dubbelbokad"
+     ],
+     "usageNote": {
+      "sv": "Om två tider krockar, är man dubbelbokad. Krocka säger man om tiderna, men dubbelbokad om personen.",
+      "ja": "{二|ふた}つの{予定|よてい}が{重|かさ}なる（krocka）と、ダブルブッキング（dubbelbokad）になります。「krocka」は{予定|よてい}について、「dubbelbokad」は{人|ひと}について{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krocka",
@@ -696,7 +832,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tacka-ja",
@@ -736,7 +876,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tacka-nej",
@@ -782,7 +926,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.prislappar-och-jamforpriser",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Prislappar och jämförpriser",
  "titleJa": "{値札|ねふだ}と{単位|たんい}{価格|かかく}",
- "descriptionSv": "Prislappar och jämförpriser: prisskylt, hyllkant, jämförpris, kilopris, per styck, styckpris, ordinarie pris, prisvärd, moms, inklusive, exklusive, streckkod, avrunda och prisfel.",
- "descriptionJa": "{値札|ねふだ}と{単位|たんい}{価格|かかく}：{価格|かかく}{表示|ひょうじ}、{棚|たな}の{縁|ふち}、{単位|たんい}{価格|かかく}、キロあたりの{値段|ねだん}、{一個|いっこ}あたり、{通常|つうじょう}{価格|かかく}、お{買|か}い{得|どく}、{消費税|しょうひぜい}、{税込|ぜいこ}み、{税抜|ぜいぬ}き、バーコード、{四捨五入|ししゃごにゅう}する、{価格|かかく}の{間違|まちが}い。",
+ "descriptionSv": "Lär dig läsa prisskyltar i butiken: jämföra varor med kilopris och styckpris, förstå vad moms betyder för priset och säga till när priset i kassan är fel.",
+ "descriptionJa": "{店|みせ}の{値段|ねだん}の{表示|ひょうじ}が{読|よ}めるようになります。キロあたりや{一個|いっこ}あたりの{値段|ねだん}で{商品|しょうひん}を{比|くら}べ、{付加価値税|ふかかちぜい}が{値段|ねだん}にどう{関係|かんけい}するかを{理解|りかい}し、レジの{値段|ねだん}が{違|ちが}うときに{伝|つた}えられるようになります。",
  "categoryId": "R01-A05-T01",
  "tags": [
   "handel",
@@ -156,7 +156,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Butiker som säljer till konsumenter ska ange priset inklusive moms och andra skatter, och för varor ska de också ange jämförpris, till exempel kilopris.",
+    "source": "Prisinformationslag (2004:347), 2 § och 7 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Priser till företag får stå exklusive moms; prisinformationslagen gäller bara när man säljer till konsumenter.",
+    "source": "Prisinformationslag (2004:347), 1 § och 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Öre finns inte längre som mynt, och en summa med öre avrundas till närmaste hela krona (01–49 öre nedåt, 50–99 öre uppåt).",
+    "source": "Lag (1970:1029) om avrundning av vissa öresbelopp, 2 § i lydelse SFS 2009:283 (från 1 oktober 2010); Riksbanken, ”Öre avskaffas som myntenhet”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +184,6 @@
    "Står priserna i japanska butiker med eller utan moms?",
    "Vilken vara tycker du är mest prisvärd?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -17,7 +17,7 @@
    "senses": [
     {
      "id": "s.lägga-sig.1",
-     "ja": "{寝|ね}る、{横|よこ}になる",
+     "ja": "{寝|ね}る、{床|とこ}につく",
      "defSv": "Gå till sängen för att sova.",
      "defJa": "{眠|ねむ}るためにベッドに{入|はい}る。",
      "concept": false,
@@ -27,6 +27,7 @@
        "ja": "{私|わたし}は10{時|じ}に{寝|ね}ます。"
       }
      ],
+     "labelSv": "gå till sängs",
      "usageNote": {
       "sv": "”Lägga sig” = gå till sängen; ”somna” = börja sova.",
       "ja": "「lägga sig」はベッドに{入|はい}ること、「somna」は{眠|ねむ}りに{落|お}ちること。"
@@ -39,9 +40,52 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.lägga-sig.2",
+     "ja": "{横|よこ}になる",
+     "defSv": "Lägga kroppen ner så att man ligger.",
+     "defJa": "{体|からだ}を{倒|たお}して{横|よこ}になる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hunden lade sig på mattan.",
+       "ja": "{犬|いぬ}がじゅうたんの{上|うえ}に{横|よこ}になりました。"
+      }
+     ],
+     "labelSv": "ligga ner",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
+    },
+    {
+     "id": "s.lägga-sig.3",
+     "ja": "（{風|かぜ}などが）おさまる",
+     "defSv": "Om vind eller oro: bli mindre och sluta.",
+     "defJa": "{風|かぜ}や{不安|ふあん}について：{弱|よわ}くなって、やむ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Till kvällen hade vinden lagt sig.",
+       "ja": "{夕方|ゆうがた}には{風|かぜ}がおさまっていました。"
+      }
+     ],
+     "labelSv": "bli lugnare",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.läggdags",
@@ -69,9 +113,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Föräldrar använder ordet ofta när barnen ska sluta leka och gå till sängen. Man kan också fråga: När är det läggdags hos er?",
+      "ja": "{親|おや}は、{子|こ}どもが{遊|あそ}びをやめてベッドに{行|い}くときによくこの{言葉|ことば}を{使|つか}います。「När är det läggdags hos er?」（お{宅|たく}では{何時|なんじ}に{寝|ね}ますか）と{聞|き}くこともできます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.natta",
@@ -98,6 +150,10 @@
       {
        "sv": "Erik nattar Leo varje kväll.",
        "ja": "エリックは{毎晩|まいばん}レオを{寝|ね}かしつけます。"
+      },
+      {
+       "sv": "Vem ska natta barnen i kväll?",
+       "ja": "{今夜|こんや}は{誰|だれ}が{子|こ}どもたちを{寝|ね}かしつけるの？"
       }
      ],
      "frame": {
@@ -113,9 +169,22 @@
      "explanation": {
       "sv": "Att natta betyder att man hjälper ett litet barn att somna, till exempel genom att läsa en bok, sjunga och sitta bredvid en stund. Det är ett vardagligt ord.",
       "ja": "「natta」は、{本|ほん}を{読|よ}んだり、{歌|うた}を{歌|うた}ったり、しばらくそばに{座|すわ}ったりして、{小|ちい}さな{子|こ}どもを{寝|ね}かしつけることです。くだけた{言葉|ことば}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Natta är det man gör: hjälper ett barn att somna. God natt är det man säger när någon ska sova.",
+      "ja": "natta は{子|こ}どもを{寝|ね}かしつけるという{行動|こうどう}です。god natt は、{誰|だれ}かが{寝|ね}るときに{言|い}うあいさつです。"
+     },
+     "collocations": [
+      "natta barnen",
+      "natta lillebror"
+     ],
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stoppa-om",
@@ -143,6 +212,10 @@
       {
        "sv": "Mamma stoppar om Ella.",
        "ja": "お{母|かあ}さんがエラに{布団|ふとん}をかけてあげます。"
+      },
+      {
+       "sv": "Pappa stoppade om mig och släckte lampan.",
+       "ja": "{父|ちち}は{布団|ふとん}をかけてくれて、{電気|でんき}を{消|け}しました。"
       }
      ],
      "grammarNotes": [
@@ -161,9 +234,17 @@
      "explanation": {
       "sv": "Att stoppa om någon betyder att man lägger täcket fint och tätt runt den som ligger i sängen, så att den blir varm och trygg. Man gör det ofta med små barn.",
       "ja": "「stoppa om」は、ベッドに{寝|ね}ている{人|ひと}の{周|まわ}りに{布団|ふとん}をきちんとかけて、{暖|あたた}かく{安心|あんしん}できるようにすることです。よく{小|ちい}さな{子|こ}どもにします。"
-     }
+     },
+     "collocations": [
+      "stoppa om barnet",
+      "stoppa om någon i sängen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.godnattsaga",
@@ -198,7 +279,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nattlampa",
@@ -233,7 +318,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gosedjur",
@@ -268,7 +357,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.god-natt",
@@ -298,7 +391,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sov-gott",
@@ -328,7 +425,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vaken",
@@ -355,14 +456,39 @@
        "ja": "{起|お}きてる？"
       }
      ],
+     "labelSv": "inte sova",
      "tags": [
       "vardag"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vaken.2",
+     "ja": "よく{気|き}がつく、{頭|あたま}の{働|はたら}きがいい",
+     "defSv": "Som märker saker snabbt och tänker fort.",
+     "defJa": "すぐに{物事|ものごと}に{気|き}づき、{考|かんが}えるのが{速|はや}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en vaken elev som ställer bra frågor.",
+       "ja": "{彼女|かのじょ}はよく{気|き}がつく{生徒|せいと}で、いい{質問|しつもん}をします。"
+      }
+     ],
+     "labelSv": "uppmärksam",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ligga-vaken",
@@ -401,7 +527,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.somna-om",
@@ -444,7 +574,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.drömma",
@@ -473,6 +607,7 @@
        "ja": "{空|そら}を{飛|と}べる{夢|ゆめ}を{見|み}ました。"
       }
      ],
+     "labelSv": "i sömnen",
      "frame": {
       "subject": "Hon"
      },
@@ -481,9 +616,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.drömma.2",
+     "ja": "（〜を）{夢見|ゆめみ}る、あこがれる",
+     "defSv": "Önska något mycket och tänka på det.",
+     "defJa": "{何|なに}かを{強|つよ}く{望|のぞ}んで、それについて{考|かんが}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon drömmer om att bli läkare.",
+       "ja": "{彼女|かのじょ}は{医者|いしゃ}になることを{夢見|ゆめみ}ています。"
+      }
+     ],
+     "labelSv": "önska",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snarka",
@@ -522,7 +681,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sova-över",
@@ -565,7 +728,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

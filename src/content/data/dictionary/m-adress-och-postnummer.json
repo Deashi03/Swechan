@@ -33,7 +33,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.husnummer",
@@ -68,7 +72,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppgång",
@@ -125,7 +133,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lägenhetsnummer",
@@ -164,7 +176,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.postnummer",
@@ -199,7 +215,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ort",
@@ -234,7 +254,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.postadress",
@@ -269,7 +293,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.besöksadress",
@@ -304,7 +332,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hemadress",
@@ -339,7 +371,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.postbox",
@@ -365,6 +401,10 @@
       {
        "sv": "Företaget har en postbox.",
        "ja": "その{会社|かいしゃ}は{私書箱|ししょばこ}を{持|も}っています。"
+      },
+      {
+       "sv": "Skicka fakturan till vår postbox.",
+       "ja": "{請求書|せいきゅうしょ}は{当社|とうしゃ}の{私書箱|ししょばこ}に{送|おく}ってください。"
       }
      ],
      "tags": [
@@ -376,9 +416,21 @@
      "explanation": {
       "sv": "En postbox är en låda med ett nummer hos posten, dit ett företag eller en person kan få sina brev i stället för till en gatuadress. Man går dit och hämtar posten själv.",
       "ja": "「postbox」は、{郵便局|ゆうびんきょく}にある{番号|ばんごう}つきの{箱|はこ}で、{会社|かいしゃ}や{個人|こじん}が{住所|じゅうしょ}の{代|か}わりにそこで{手紙|てがみ}を{受|う}け{取|と}れます。{自分|じぶん}で{取|と}りに{行|い}きます。"
+     },
+     "collocations": [
+      "en postbox hos posten",
+      "hämta posten i postboxen"
+     ],
+     "usageNote": {
+      "sv": "En postbox kan vara ett företags postadress. Postadressen är adressen man skriver, och postboxen är själva lådan.",
+      "ja": "postbox は{会社|かいしゃ}の{郵送|ゆうそう}{先|さき}{住所|じゅうしょ}（postadress）になることがあります。postadress は{書|か}く{住所|じゅうしょ}で、postbox は{実際|じっさい}の{箱|はこ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.adressera",
@@ -405,8 +457,13 @@
       {
        "sv": "Brevet är adresserat till dig.",
        "ja": "この{手紙|てがみ}はあなた{宛|あ}てです。"
+      },
+      {
+       "sv": "Paketet var fel adresserat.",
+       "ja": "その{荷物|にもつ}は{宛名|あてな}が{間違|まちが}っていました。"
       }
      ],
+     "labelSv": "post",
      "frame": {
       "subject": "Hon",
       "complement": "brevet"
@@ -420,9 +477,41 @@
      "explanation": {
       "sv": "Att adressera betyder att man skriver namn och adress på ett brev eller paket, så att det kommer till rätt person. Om ett brev är adresserat till dig, är det till dig.",
       "ja": "「adressera」は、{正|ただ}しい{人|ひと}に{届|とど}くように、{手紙|てがみ}や{荷物|にもつ}に{名前|なまえ}と{住所|じゅうしょ}を{書|か}くことです。「あなた{宛|あ}ての{手紙|てがみ}」なら、あなたに{来|き}た{手紙|てがみ}です。"
-     }
+     },
+     "collocations": [
+      "adressera ett brev",
+      "adresserat till …"
+     ],
+     "usageNote": {
+      "sv": "En adress kan vara handskriven eller stå på en etikett. Adressera säger bara att man skriver vem brevet ska till.",
+      "ja": "{宛名|あてな}は{手書|てが}き（handskriven）のこともラベルのこともあります。adressera は、{手紙|てがみ}を{誰|だれ}に{送|おく}るかを{書|か}くことだけを{言|い}います。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.adressera.2",
+     "ja": "（{質問|しつもん}などを）{向|む}ける",
+     "defSv": "Skicka eller säga en fråga till en viss person eller grupp.",
+     "defJa": "{質問|しつもん}や{言葉|ことば}を、ある{人|ひと}やグループに{向|む}ける。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon adresserade frågan till rektorn.",
+       "ja": "{彼女|かのじょ}はその{質問|しつもん}を{校長|こうちょう}に{向|む}けました。"
+      }
+     ],
+     "labelSv": "rikta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stora-bokstäver",
@@ -452,7 +541,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.returadress",
@@ -487,7 +580,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fel-adress",
@@ -510,14 +607,39 @@
        "ja": "{荷物|にもつ}が{間違|まちが}った{住所|じゅうしょ}に{届|とど}きました。"
       }
      ],
+     "labelSv": "post",
      "tags": [
       "post"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fel-adress.2",
+     "ja": "{相手|あいて}{違|ちが}い、お{門違|かどちが}い",
+     "defSv": "Används när man frågar eller klagar hos fel person.",
+     "defJa": "{間違|まちが}った{相手|あいて}に{質問|しつもん}したり{文句|もんく}を{言|い}ったりしたときに{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Om du vill klaga har du kommit till fel adress.",
+       "ja": "{文句|もんく}を{言|い}いたいなら、お{門違|かどちが}いですよ。"
+      }
+     ],
+     "labelSv": "fel person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -33,7 +33,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.julkort",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handskriven",
@@ -104,9 +112,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett handskrivet brev känns mer personligt än ett mejl. Man ser att någon har tagit sig tid.",
+      "ja": "{手書|てが}きの{手紙|てがみ}は、メールより{心|こころ}がこもっているように{感|かん}じられます。{誰|だれ}かが{時間|じかん}をかけて{書|か}いたことがわかるからです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kära",
@@ -136,7 +152,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hälsning",
@@ -164,14 +184,39 @@
        "ja": "アイコより、{心|こころ}をこめて。"
       }
      ],
+     "labelSv": "i brev",
      "tags": [
       "post"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hälsning.2",
+     "ja": "{挨拶|あいさつ}（{会|あ}ったときの）",
+     "defSv": "Det man gör eller säger när man träffar någon, till exempel att säga hej eller ta i hand.",
+     "defJa": "{人|ひと}に{会|あ}ったときにすること、たとえば「こんにちは」と{言|い}ったり{握手|あくしゅ}したりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han hörde inte min hälsning.",
+       "ja": "{彼|かれ}には{私|わたし}の{挨拶|あいさつ}が{聞|き}こえませんでした。"
+      }
+     ],
+     "labelSv": "när man möts",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allt-gott",
@@ -199,9 +244,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man skriver Allt gott i slutet av ett brev eller kort, före sitt namn. Man kan också säga det när någon ska börja något nytt.",
+      "ja": "「Allt gott」は{手紙|てがみ}やカードの{最後|さいご}、{名前|なまえ}の{前|まえ}に{書|か}きます。{誰|だれ}かが{何|なに}か{新|あたら}しいことを{始|はじ}めるときにも{言|い}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tack-för-senast",
@@ -235,7 +288,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avsändare",
@@ -296,7 +353,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mottagare",
@@ -353,7 +414,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.posta",
@@ -382,6 +447,7 @@
        "ja": "{手紙|てがみ}を{出|だ}してくれる？"
       }
      ],
+     "labelSv": "brev",
      "frame": {
       "subject": "Hon",
       "complement": "brevet"
@@ -391,9 +457,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.posta.2",
+     "ja": "（SNSに）{投稿|とうこう}する",
+     "defSv": "Lägga ut en bild eller en text på nätet så att andra kan se den.",
+     "defJa": "{他|ほか}の{人|ひと}が{見|み}られるように、{写真|しゃしん}や{文章|ぶんしょう}をネットに{載|の}せる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon postade en bild från semestern.",
+       "ja": "{彼女|かのじょ}は{休暇|きゅうか}の{写真|しゃしん}を{投稿|とうこう}しました。"
+      }
+     ],
+     "labelSv": "på nätet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.postlåda",
@@ -421,14 +511,39 @@
        "ja": "スウェーデンのポストは{黄色|きいろ}です。"
       }
      ],
+     "labelSv": "på gatan",
      "tags": [
       "post"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.postlåda.2",
+     "ja": "（{家|いえ}の）{郵便受|ゆうびんう}け",
+     "defSv": "En låda vid huset eller vägen där man får sin post.",
+     "defJa": "{家|いえ}や{道|みち}のそばにある、{郵便|ゆうびん}が{届|とど}く{箱|はこ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det låg ett brev i postlådan.",
+       "ja": "{郵便受|ゆうびんう}けに{手紙|てがみ}が{入|はい}っていました。"
+      }
+     ],
+     "labelSv": "vid huset",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brevinkast",
@@ -463,7 +578,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brevbärare",
@@ -498,7 +617,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.postkontor",
@@ -522,8 +645,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Det finns nästan inga postkontor kvar i Sverige.",
-       "ja": "スウェーデンには{郵便局|ゆうびんきょく}がほとんど{残|のこ}っていません。"
+       "sv": "Förr gick man till postkontoret för att skicka paket.",
+       "ja": "{昔|むかし}は{荷物|にもつ}を{送|おく}るために{郵便局|ゆうびんきょく}に{行|い}きました。"
       }
      ],
      "tags": [
@@ -533,7 +656,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.penvän",
@@ -568,7 +695,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

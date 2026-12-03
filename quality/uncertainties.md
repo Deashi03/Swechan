@@ -434,3 +434,18 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **0.66, japanska:** 自然享受権 (*allemansrätten*), 私的な区域 (*hemfridszon*), 行動計画 (*färdplan*), ビレイ (*säkra*), 常歩/速歩/駆歩 (gångarter), 耳抜き (*tryckutjämna*), ヴィスビー/ヴィスビュー (båda stavningarna förekommer), スウェーデン教会 för Svenska kyrkan, upprepningen 登り、登り道 i glosan för *uppstigning*
 - **0.66, fakta (kontrollerade bara mot sökträffar, andrahandskällor eller regeltext):** midnattssolen norr om polcirkeln (grundläggande geografi), "mörkt redan klockan tre" i Umeå i november (ungefärligt), kroppkakor och landskapen (NE), motorbåt väjer för segelbåt (COLREG regel 18, inte en sida hos Transportstyrelsen), dykcertifikat och hälsoformulär (dykutbildares kursinformation, UHMS/RSTC); öppettider och avgifter i texterna är påhittade och gäller påhittade platser
 - **0.66, bilder:** i `travelCulture.ts` får figurer med långt hår en mörk yta under hakan som kan se ut som skägg (filens gemensamma huvudfunktion; inte ändrad, eftersom flera bilder redan var godkända)
+
+- **B6 Tid & vardagsrutiner (R01-A04), svenska:**
+  - nya betydelser att granska: *strul*/*strula* (kort kärleksrelation, vardagligt; kan tas bort), *nolla* om en person (markerad som elak), *tacksam* ("Tomater är tacksamma att odla"), *skriva upp* (priser), *smita från disken* (B2), *följa med* (förstå; överlappar *hänga med*), *på sin plats* ("Ett tack är på sin plats"), *analog.2* och *därefter.2* (C1, formella), *pendling.2* (i temperaturen), *lämna in.2* (gå sönder, vardagligt)
+  - `synonyms: related` i stället för en mening om förväxlingsordet: *storhelg*–*avvikande*, *glömska*–*Alzheimers sjukdom*
+  - bilden *rut.snooza* har sedan tidigare texten "+10"
+- **B6 R01-A04, japanska:** glosorna för *inställd på* (覚悟している), *gå hem* (受ける) och *lägga sig.1* (寝る、床につく)
+- **B6 R01-A04, fakta:** shinkansen upp till 320 km/h (JR East; inte uppslaget under arbetet), tatamins yta avrundad till 1,5–1,8 m² (JIS A 5902; standardmåtten cirka 1,45–1,82 m²)
+
+- **B6 Handel & vardagstjänster (R01-A05), svenska:**
+  - nya betydelser att granska: *varukorg* (korg i butiken; vardagligt oftast *korg*), *ge bort* och *hålla undan* (sport, B2), *avisera* (kanske C1), *fylla ut* (en blankett; vanligare *fylla i*), *support* (stöd, vardagligt), *adressera* (rikta en fråga, C1), *utlämning* (förenklad definition), *matkasse* (kassen visas nu före prenumerationen)
+  - inte tillagda: *mosig*, *surna (till)*, *kupong* (tipskupong), *kära nån*
+  - `synonyms` i stället för en mening om förväxlingsordet: *trovärdig*–*seriös*, *frakt*–*standardleverans*, *lämna återbud*–*ha förhinder*
+  - färgen på 1- och 2-kronan nämns inte i texten
+- **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
+- **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten

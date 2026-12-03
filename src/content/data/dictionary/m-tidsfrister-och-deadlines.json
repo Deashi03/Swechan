@@ -24,6 +24,10 @@
       {
        "sv": "Tidsfristen är två veckor.",
        "ja": "{期限|きげん}は2{週間|しゅうかん}です。"
+      },
+      {
+       "sv": "Vi fick en tidsfrist på trettio dagar.",
+       "ja": "{私|わたし}たちは30{日|にち}の{期限|きげん}をもらいました。"
       }
      ],
      "tags": [
@@ -35,9 +39,21 @@
      "explanation": {
       "sv": "En tidsfrist är den tid som man har på sig att göra något, och den slutar på ett bestämt datum. Om man inte hinner kan man få betala en avgift eller förlora en möjlighet.",
       "ja": "「tidsfrist」は、{何|なに}かをするために{与|あた}えられた{時間|じかん}で、{決|き}まった{日|ひ}に{終|お}わります。{期限|きげん}に{遅|おく}れると、{料金|りょうきん}を{払|はら}ったり、チャンスを{失|うしな}ったりすることがあります。"
-     }
+     },
+     "usageNote": {
+      "sv": "Tidsfrist är hur lång tid man har på sig, till exempel två veckor. Senast säger vilken dag eller tid som är den sista: senast fredag.",
+      "ja": "tidsfrist は、{使|つか}える{時間|じかん}の{長|なが}さ（たとえば2{週間|しゅうかん}）です。senast は{最後|さいご}の{日|ひ}や{時間|じかん}を{言|い}います：senast fredag（{遅|おそ}くとも{金曜日|きんようび}までに）。"
+     },
+     "collocations": [
+      "tidsfristen går ut",
+      "en tidsfrist på två veckor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.deadline",
@@ -72,7 +88,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.senast",
@@ -95,14 +115,39 @@
        "ja": "{遅|おそ}くとも{月曜日|げつようび}までに{課題|かだい}を{提出|ていしゅつ}してください。"
       }
      ],
+     "labelSv": "inte senare än",
      "tags": [
       "tid"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.senast.2",
+     "ja": "この{前|まえ}、{最後|さいご}に",
+     "defSv": "Förra gången, den sista gången fram till nu.",
+     "defJa": "この{前|まえ}、{今|いま}までで{最後|さいご}に。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "När träffades vi senast?",
+       "ja": "{私|わたし}たちが{最後|さいご}に{会|あ}ったのはいつですか。"
+      }
+     ],
+     "labelSv": "förra gången",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sista-dag",
@@ -132,7 +177,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-tid",
@@ -162,7 +211,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämna-in",
@@ -192,6 +245,7 @@
        "ja": "{昨日課題|きのうかだい}を{提出|ていしゅつ}しました。"
       }
      ],
+     "labelSv": "ge till någon",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -204,9 +258,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.lämna-in.2",
+     "ja": "（{機械|きかい}が）{壊|こわ}れる、{動|うご}かなくなる",
+     "defSv": "Gå sönder, om en maskin eller en bil.",
+     "defJa": "{機械|きかい}や{車|くるま}が{壊|こわ}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Min gamla dator har lämnat in.",
+       "ja": "{私|わたし}の{古|ふる}いパソコンが{動|うご}かなくなりました。"
+      }
+     ],
+     "labelSv": "gå sönder",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "register": "informal",
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skicka-in",
@@ -250,7 +329,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inlämning",
@@ -276,6 +359,10 @@
       {
        "sv": "Inlämning sker på internet.",
        "ja": "{提出|ていしゅつ}はオンラインで{行|おこな}われます。"
+      },
+      {
+       "sv": "Sista dag för inlämning är den 15 maj.",
+       "ja": "{提出|ていしゅつ}の{締|し}め{切|き}りは5{月|がつ}15{日|にち}です。"
       }
      ],
      "tags": [
@@ -287,9 +374,17 @@
      "explanation": {
       "sv": "Inlämning är när man lämnar in något, till exempel en uppgift i skolan eller ett paket. Man pratar ofta om sista dag för inlämning.",
       "ja": "「inlämning」は、{学校|がっこう}の{課題|かだい}や{荷物|にもつ}などを{提出|ていしゅつ}することです。「{提出|ていしゅつ}の{締|し}め{切|き}り」としてよく{話題|わだい}になります。"
-     }
+     },
+     "collocations": [
+      "sista dag för inlämning",
+      "inlämning av uppgifter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-ut",
@@ -319,6 +414,7 @@
        "ja": "{期限|きげん}は{金曜日|きんようび}に{切|き}れます。"
       }
      ],
+     "labelSv": "om tid",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -330,9 +426,71 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.gå-ut.2",
+     "ja": "{外|そと}に{出|で}る、{出|で}かける",
+     "defSv": "Lämna ett hus eller ett rum.",
+     "defJa": "{家|いえ}や{部屋|へや}から{出|で}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen går ut och leker.",
+       "ja": "{子|こ}どもたちは{外|そと}に{出|で}て{遊|あそ}びます。"
+      }
+     ],
+     "labelSv": "lämna huset",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A1"
+    },
+    {
+     "id": "s.gå-ut.3",
+     "ja": "（{夜|よる}に）{遊|あそ}びに{出|で}かける、{外食|がいしょく}する",
+     "defSv": "Gå till en restaurang eller en bar på kvällen för att ha roligt.",
+     "defJa": "{楽|たの}しむために、{夜|よる}にレストランやバーへ{行|い}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ska vi gå ut och äta i kväll?",
+       "ja": "{今夜|こんや}、{外|そと}で{食事|しょくじ}しませんか。"
+      }
+     ],
+     "labelSv": "på kvällen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
+    },
+    {
+     "id": "s.gå-ut.4",
+     "ja": "（{学校|がっこう}を）{卒業|そつぎょう}する",
+     "defSv": "Bli klar med en skola och sluta där.",
+     "defJa": "{学校|がっこう}を{終|お}えて、そこをやめる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han gick ut skolan för två år sedan.",
+       "ja": "{彼|かれ}は2{年前|ねんまえ}に{学校|がっこう}を{卒業|そつぎょう}しました。"
+      }
+     ],
+     "labelSv": "skolan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 4,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.giltig",
@@ -364,9 +522,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Giltig används ofta om kort, pass och papper som man måste visa. När tiden är slut är de inte giltiga längre.",
+      "ja": "giltig は、よくカードやパスポート、{見|み}せる{必要|ひつよう}のある{書類|しょるい}について{使|つか}います。{期間|きかん}が{終|お}わると、もう{有効|ゆうこう}ではありません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förseningsavgift",
@@ -392,6 +558,10 @@
       {
        "sv": "Om du betalar för sent kommer en förseningsavgift.",
        "ja": "{支払|しはら}いが{遅|おく}れると{延滞料|えんたいりょう}がかかります。"
+      },
+      {
+       "sv": "Hon fick betala en förseningsavgift på sextio kronor.",
+       "ja": "{彼女|かのじょ}は60クローナの{延滞料|えんたいりょう}を{払|はら}わなければなりませんでした。"
       }
      ],
      "tags": [
@@ -403,9 +573,17 @@
      "explanation": {
       "sv": "En förseningsavgift är pengar som man måste betala extra om man gör något för sent, till exempel betalar en räkning eller lämnar tillbaka en bok. Den ska få folk att göra saker i tid.",
       "ja": "「förseningsavgift」は、{請求書|せいきゅうしょ}の{支払|しはら}いや{本|ほん}の{返却|へんきゃく}などが{遅|おく}れたときに、{追加|ついか}で{払|はら}わなければならないお{金|かね}です。{期限|きげん}を{守|まも}ってもらうためのものです。"
-     }
+     },
+     "collocations": [
+      "betala en förseningsavgift",
+      "få en förseningsavgift"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.anstånd",
@@ -431,6 +609,10 @@
       {
        "sv": "Hon bad om anstånd med uppgiften.",
        "ja": "{彼女|かのじょ}は{課題|かだい}の{期限延長|きげんえんちょう}を{頼|たの}みました。"
+      },
+      {
+       "sv": "Han fick anstånd med betalningen i en månad.",
+       "ja": "{彼|かれ}は{支払|しはら}いを1か{月|げつ}{待|ま}ってもらいました。"
       }
      ],
      "tags": [
@@ -442,9 +624,18 @@
      "explanation": {
       "sv": "Anstånd betyder att man får mer tid på sig, till exempel att betala en skatt eller lämna in något. Man måste oftast be om anstånd, och det är inte säkert att man får det.",
       "ja": "「anstånd」は、{税金|ぜいきん}の{支払|しはら}いや{提出|ていしゅつ}などのために、もっと{時間|じかん}をもらうことです。たいてい{自分|じぶん}から{頼|たの}む{必要|ひつよう}があり、もらえるとは{限|かぎ}りません。"
-     }
+     },
+     "collocations": [
+      "få anstånd",
+      "be om anstånd",
+      "anstånd med betalningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brådskande",
@@ -470,6 +661,10 @@
       {
        "sv": "Det här är brådskande!",
        "ja": "これは{急|いそ}ぎです！"
+      },
+      {
+       "sv": "Ring bara om det är något brådskande.",
+       "ja": "{急|いそ}ぎの{用事|ようじ}のときだけ{電話|でんわ}してください。"
       }
      ],
      "tags": [
@@ -481,9 +676,17 @@
      "explanation": {
       "sv": "Brådskande betyder att något måste göras mycket snart och inte kan vänta. Det står ofta på viktiga mejl och brev, ibland med stora bokstäver.",
       "ja": "「brådskande」は、すぐにしなければならず、{待|ま}てないという{意味|いみ}です。{大切|たいせつ}なメールや{手紙|てがみ}に、ときには{大文字|おおもじ}で{書|か}いてあります。"
-     }
+     },
+     "collocations": [
+      "ett brådskande ärende",
+      "något brådskande"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-sista-stund",
@@ -511,9 +714,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man använder i sista stund ofta om någon som väntar för länge med att göra saker. Samma sak kan man säga med ”i sista minuten”.",
+      "ja": "i sista stund は、ものごとをするのを{先|さき}{延|の}ばしにしすぎる{人|ひと}についてよく{使|つか}います。「i sista minuten」とも{言|い}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.påbörja",
@@ -540,6 +751,10 @@
       {
        "sv": "Du borde påbörja arbetet nu.",
        "ja": "もう{作業|さぎょう}に{取|と}りかかったほうがいいですよ。"
+      },
+      {
+       "sv": "Hon har påbörjat en ny utbildning.",
+       "ja": "{彼女|かのじょ}は{新|あたら}しい{勉強|べんきょう}を{始|はじ}めました。"
       }
      ],
      "frame": {
@@ -555,9 +770,21 @@
      "explanation": {
       "sv": "Påbörja betyder börja med något, ofta en uppgift eller ett arbete som tar tid. Ordet är lite mer formellt än ”börja”. Motsatsen kan vara avsluta.",
       "ja": "「påbörja」は、よく{時間|じかん}のかかる{課題|かだい}や{仕事|しごと}を{始|はじ}めるという{意味|いみ}です。「börja」より{少|すこ}し{改|あらた}まった{言葉|ことば}です。{反対|はんたい}は「avsluta」（{終|お}える）です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Påbörja är lite formellt. I vardagen säger man oftare ”börja med”.",
+      "ja": "påbörja は{少|すこ}しかたい{言葉|ことば}です。{日常|にちじょう}{会話|かいわ}では「börja med」のほうがよく{使|つか}われます。"
+     },
+     "collocations": [
+      "påbörja ett arbete",
+      "påbörja en utbildning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
