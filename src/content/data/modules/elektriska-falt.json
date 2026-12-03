@@ -1,11 +1,11 @@
 {
  "id": "m.elektriska-falt",
- "contentVersion": 4,
+ "contentVersion": 6,
  "updatedAt": "2026-12-02",
  "titleSv": "Elektriska fält",
  "titleJa": "{電場|でんば}",
- "descriptionSv": "Elektriska fält: kraft, riktning, avstånd, partikel, elektriskt fält, fältlinje, kondensator, pekskärm, hårstrå, van de Graaff-generator, åskväder, åskmoln, blixt, blixtnedslag, åskledare och Faradays bur.",
- "descriptionJa": "{電場|でんば}：{力|ちから}、{方向|ほうこう}、{距離|きょり}、{粒子|りゅうし}、{電場|でんば}、{力線|りきせん}、コンデンサー、タッチパネル、{髪|かみ}の{毛|け}、ヴァンデグラフ{起電機|きでんき}、{雷雨|らいう}、{雷雲|らいうん}、{稲妻|いなずま}、{落雷|らくらい}、{避雷針|ひらいしん}、ファラデーケージ。",
+ "descriptionSv": "Lär dig vad ett elektriskt fält är och hur man ritar det med fältlinjer, hur blixtar uppstår i ett åskmoln, och varför man är skyddad i en bil som fungerar som en Faradays bur.",
+ "descriptionJa": "{電場|でんば}とは{何|なに}か、{力線|りきせん}でどう{描|か}くのか、{雷雲|らいうん}の{中|なか}で{稲妻|いなずま}がどうやって{生|う}まれるのか、そしてファラデーケージの{役割|やくわり}をする{車|くるま}の{中|なか}ではなぜ{安全|あんぜん}なのかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "I ett åskmoln får toppen oftast positiv laddning och botten negativ laddning när partiklar av is gnuggas mot varandra.",
-   "En bil av metall skyddar mot blixten eftersom laddningen går på utsidan (Faradays bur).",
-   "Vanliga pekskärmar i mobiler är kapacitiva: de känner av hur fingret ändrar ett elektriskt fält."
+   {
+    "text": "I ett åskmoln får toppen oftast positiv laddning och botten negativ laddning när partiklar av is gnuggas mot varandra.",
+    "source": "SMHI, ”Åska”; Nationalencyklopedin, uppslaget ”åska”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En bil av metall skyddar mot blixten eftersom laddningen går på utsidan (Faradays bur).",
+    "source": "MSB, ”Åska”; Nationalencyklopedin, uppslaget ”Faradays bur”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vanliga pekskärmar i mobiler är kapacitiva: de känner av hur fingret ändrar ett elektriskt fält.",
+    "source": "Nationalencyklopedin, uppslaget ”pekskärm”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Varför tror du att man är säker i en bil när det åskar?",
    "Hur tror du att en pekskärm vet var fingret är?"
   ]
- }
+ },
+ "standard": 2
 }
