@@ -1,11 +1,11 @@
 {
  "id": "m.matning-av-avstand",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Mätning av avstånd",
  "titleJa": "{距離|きょり}の{測定|そくてい}",
- "descriptionSv": "Mätning av avstånd: avstånd, kilometer, mätning, uppskatta, eko, radar, laser, reflektera, ljushastighet, astronomisk enhet, tumme, blunda, vinkel, triangel, parallax, ljusår och ljusstyrka.",
- "descriptionJa": "{距離|きょり}の{測定|そくてい}：{距離|きょり}、キロメートル、{測定|そくてい}、{見積|みつ}もる、こだま、レーダー、レーザー、{反射|はんしゃ}する、{光速|こうそく}、{天文単位|てんもんたんい}、{親指|おやゆび}、{目|め}を{閉|と}じる、{角度|かくど}、{三角形|さんかくけい}、{視差|しさ}、{光年|こうねん}、{明|あか}るさ。",
+ "descriptionSv": "Lär dig hur astronomer mäter avstånd i rymden: med laser och radar i solsystemet, med parallax till de närmaste stjärnorna och med ljusstyrkan längre bort. Du prövar också parallax själv med din egen tumme.",
+ "descriptionJa": "{天文学者|てんもんがくしゃ}が{宇宙|うちゅう}での{距離|きょり}をどのように{測|はか}るのかを{学|まな}びます。{太陽系|たいようけい}の{中|なか}ではレーザーやレーダー、{近|ちか}くの{恒星|こうせい}までは{視差|しさ}、もっと{遠|とお}くは{星|ほし}の{明|あか}るさを{使|つか}います。{自分|じぶん}の{親指|おやゆび}で{視差|しさ}を{確|たし}かめることもします。",
  "categoryId": "R06-A06-T06",
  "tags": [
   "astronomi",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Apollo 11 lämnade 1969 reflektorer (speglar) på månen; laserljus tar ungefär 2,5 sekunder fram och tillbaka, och medelavståndet till månen är cirka 384 400 km (NASA).",
-   "En astronomisk enhet är 149 597 870,7 km, och ljuset från solen når jorden på ungefär 8 minuter och 20 sekunder (IAU 2012; NASA).",
-   "Den första parallaxmätningen till en stjärna (61 Cygni) gjordes av Friedrich Bessel 1838 (Nationalencyklopedin, ”parallax”).",
-   "Den närmaste stjärnan efter solen, Proxima Centauri, ligger cirka 4,2 ljusår bort (NASA)."
+   {
+    "text": "Apollo 11 lämnade 1969 reflektorer (speglar) på månen. Laserljus tar ungefär 2,5 sekunder fram och tillbaka, och medelavståndet till månen är cirka 384 400 km.",
+    "source": "NASA, ”Lunar Laser Ranging” och ”Moon Fact Sheet”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En astronomisk enhet är exakt 149 597 870,7 km, och ljuset från solen når jorden på ungefär 8 minuter och 20 sekunder.",
+    "source": "Internationella astronomiska unionen (IAU), resolution B2 2012",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den första parallaxmätningen till en stjärna (61 Cygni) gjordes av Friedrich Bessel 1838.",
+    "source": "Nationalencyklopedin, uppslaget ”parallax”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den närmaste stjärnan efter solen, Proxima Centauri, ligger cirka 4,2 ljusår bort.",
+    "source": "NASA, ”Proxima Centauri”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Vilket avstånd i rymden tycker du är svårast att föreställa sig?",
    "Skulle du vilja resa till månen om det bara tog några dagar?"
   ]
- }
+ },
+ "standard": 2
 }

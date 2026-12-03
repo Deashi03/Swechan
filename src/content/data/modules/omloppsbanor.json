@@ -1,11 +1,11 @@
 {
  "id": "m.omloppsbanor",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Omloppsbanor",
  "titleJa": "{軌道|きどう}",
- "descriptionSv": "Omloppsbanor: omloppsbana, kretsa, höjd, varv, passera, synlig, med blotta ögat, tyngdkraft, jordklot, fritt fall, centripetalkraft, luftmotstånd, atmosfär, geostationär, ekvator, rymdskrot och kollidera.",
- "descriptionJa": "{軌道|きどう}：{軌道|きどう}、（〜の{周|まわ}りを）{回|まわ}る、{高|たか}さ、{一周|いっしゅう}、{通|とお}り{過|す}ぎる、{見|み}える、{肉眼|にくがん}で、{重力|じゅうりょく}、{地球|ちきゅう}、{自由落下|じゆうらっか}、{向心力|こうしんりょく}、{空気抵抗|くうきていこう}、{大気|たいき}、{静止軌道|せいしきどう}の、{赤道|せきどう}、スペースデブリ、{衝突|しょうとつ}する。",
+ "descriptionSv": "Lär dig varför en satellit eller en rymdstation inte faller ner: den faller hela tiden runt jorden. Du får också veta när ISS syns på himlen, vad en geostationär satellit är och varför rymdskrot är ett problem.",
+ "descriptionJa": "{人工衛星|じんこうえいせい}や{宇宙|うちゅう}ステーションがなぜ{落|お}ちてこないのかを{学|まな}びます。じつは{地球|ちきゅう}の{周|まわ}りを{落|お}ち{続|つづ}けているのです。ISSがいつ{空|そら}に{見|み}えるのか、{静止衛星|せいしえいせい}とは{何|なに}か、スペースデブリがなぜ{問題|もんだい}なのかもわかります。",
  "categoryId": "R06-A06-T05",
  "tags": [
   "astronomi",
@@ -91,7 +91,7 @@
   "titleSv": "En ljuspunkt på himlen",
   "paragraphs": [
    "En klar kväll i september står Kenji och hans dotter Emma på balkongen. Plötsligt ser de en ljus punkt som rör sig snabbt över himlen. Den blinkar inte. – Det är rymdstationen ISS, säger Kenji. Den är synlig med blotta ögat när solen lyser på den.",
-   "ISS kretsar runt jorden på en höjd av ungefär 400 kilometer. Den gör ett varv på ungefär en och en halv timme. Den passerar alltså över Sverige flera gånger om dagen, men man kan bara se den ibland.",
+   "ISS kretsar runt jorden på en höjd av ungefär 400 kilometer. Den gör ett varv på ungefär en och en halv timme. Den kommer alltså tillbaka flera gånger om dagen, men från Sverige kan man bara se den ibland.",
    "– Varför faller den inte ner? frågar Emma. – Den faller faktiskt hela tiden, svarar Kenji. Tyngdkraften drar stationen mot jordklotet, men den åker så fort framåt att den faller runt jorden i stället för ner. Det kallas fritt fall. Tyngdkraften fungerar som en centripetalkraft som håller stationen kvar i sin omloppsbana.",
    "Lite luft finns kvar även på den höjden. Luftmotståndet bromsar stationen långsamt, och den skulle sjunka ner i atmosfären om man inte ibland lyfte den högre med raketmotorer. – Andra satelliter är geostationära, berättar Kenji. De ligger mycket längre bort, över ekvatorn, och är alltid över samma plats.",
    "Emma har läst om rymdskrot. Runt jorden finns gamla satelliter och delar av raketer. – Om två saker kolliderar, blir det ännu fler bitar, säger hon allvarligt. Ljuspunkten försvinner bakom ett hus, och Emma vill genast veta när stationen passerar nästa gång."
@@ -162,11 +162,30 @@
    }
   ],
   "factSources": [
-   "ISS går runt jorden på ungefär 400 kilometers höjd och gör ett varv på ungefär 90 minuter; den syns som en ljus punkt som inte blinkar (NASA, ”International Space Station Facts and Figures”).",
-   "Luftmotståndet gör att ISS sjunker långsamt, och stationen lyfts därför regelbundet med raketmotorer (ESA, ”ISS reboost”).",
-   "Geostationära satelliter ligger ungefär 35 800 kilometer över ekvatorn och går ett varv på samma tid som jorden roterar (Nationalencyklopedin, ”geostationär bana”).",
-   "Kollisioner mellan föremål i omloppsbana skapar ännu mer rymdskrot (ESA, ”Space debris”).",
-   "Kenji och Emma är påhittade."
+   {
+    "text": "ISS går runt jorden på ungefär 400 kilometers höjd och gör ett varv på ungefär 90 minuter. Banan lutar 51,6 grader mot ekvatorn, så stationen går aldrig rakt över Sverige, men den kan synas från stora delar av landet som en ljus punkt som inte blinkar.",
+    "source": "NASA, ”International Space Station Facts and Figures” och ”Spot the Station”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Luftmotståndet gör att ISS sjunker långsamt, och stationen lyfts därför regelbundet högre med raketmotorer.",
+    "source": "NASA, ”International Space Station”; ESA, ”ISS reboost”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Geostationära satelliter ligger ungefär 35 800 kilometer över ekvatorn och går ett varv på samma tid som jorden roterar ett varv.",
+    "source": "Nationalencyklopedin, uppslaget ”geostationär bana”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kollisioner mellan föremål i omloppsbana skapar ännu mer rymdskrot. Personerna i texten är påhittade.",
+    "source": "ESA, ”Space debris” (ESA Space Environment Report)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +196,6 @@
    "Vad tycker du att man ska göra med rymdskrot?",
    "Vilka satelliter använder du i vardagen, tror du?"
   ]
- }
+ },
+ "standard": 2
 }
