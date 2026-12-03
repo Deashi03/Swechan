@@ -1,11 +1,11 @@
 {
  "id": "m.folkbokforing",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Folkbokföring",
  "titleJa": "{住民登録|じゅうみんとうろく}",
- "descriptionSv": "Folkbokföring: registrera, folkbokföring, folkbokförd, bosatt, vara skriven, personnummer, samordningsnummer, flyttanmälan, lägenhetsnummer, civilstånd, ogift, skild, födelseort, namnbyte, personbevis, utdrag och id-kort.",
- "descriptionJa": "{住民登録|じゅうみんとうろく}：{登録|とうろく}する、{住民登録|じゅうみんとうろく}、{住民登録|じゅうみんとうろく}されている、{居住|きょじゅう}している、（ある{住所|じゅうしょ}に）{住民登録|じゅうみんとうろく}している、{個人番号|こじんばんごう}、{調整番号|ちょうせいばんごう}、{転居届|てんきょとどけ}、{部屋番号|へやばんごう}、{婚姻状況|こんいんじょうきょう}、{未婚|みこん}の、{離婚|りこん}した、{出生地|しゅっせいち}、{改名|かいめい}、{住民登録証明書|じゅうみんとうろくしょうめいしょ}、{写|うつ}し、IDカード。",
+ "descriptionSv": "Här lär du dig hur folkbokföringen i Sverige fungerar: vad som händer när man blir folkbokförd, vilka uppgifter om en person som finns hos Skatteverket och hur man anmäler en flytt eller beställer ett personbevis.",
+ "descriptionJa": "スウェーデンの{住民登録|じゅうみんとうろく}の{仕組|しく}みを{学|まな}びます。{登録|とうろく}すると{何|なに}が{起|お}こるか、{税務庁|ぜいむちょう}にどんな{個人|こじん}の{情報|じょうほう}があるか、{引|ひ}っ{越|こ}しの{届|とど}け{出|で}や{証明書|しょうめいしょ}の{注文|ちゅうもん}のしかたがわかります。",
  "categoryId": "R03-A05-T05",
  "tags": [
   "samhälle",
@@ -162,7 +162,36 @@
    }
   ],
   "factSources": [
-   "Skatteverket: folkbokföring, flyttanmälan (inom en vecka), samordningsnummer, personbevis och namnbyte (allmänna fakta)."
+   {
+    "text": "Den som ska bo i Sverige i minst ett år ska folkbokföras; folkbokförda får ett personnummer.",
+    "source": "Skatteverket, folkbokföringslagen (1991:481)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En flytt ska anmälas till Skatteverket inom en vecka.",
+    "source": "Skatteverket, folkbokföringslagen 25 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Samordningsnummer ges till personer som inte är eller har varit folkbokförda; födelsedagen räknas upp med 60.",
+    "source": "Skatteverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Personbevis är ett utdrag ur folkbokföringen och beställs från Skatteverket.",
+    "source": "Skatteverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ansökan om namnbyte görs hos Skatteverket.",
+    "source": "Skatteverket, lagen (2016:1013) om personnamn",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +202,6 @@
    "Finns det något som liknar folkbokföring i Japan?",
    "Skulle du vilja göra ett namnbyte? Varför eller varför inte?"
   ]
- }
+ },
+ "standard": 2
 }
