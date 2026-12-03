@@ -520,3 +520,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
   - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
 - **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
+
+- **B6 Städer & offentlig service (R03-A05), svenska:**
+  - nya betydelser och ordningar att granska: *lummig.2* (lätt berusad, vardagligt; finns i SAOL, kontrollera SO), *folkmängd.2* (folkmassa, ålderdomlig, C1), *avlösning* (byte av vakt först, omsorgsbetydelsen order 2), *anknytning* (samband först, telefon tvåa), *förening* (`coreSense` grupp, klubb; kemibetydelsen är nu order 2), *dra in* (dra in magen först)
+  - *stämning.2* (känsla) har nivån C1 från posten men borde rimligen vara B1
+  - inte tillagda: *förening* (”i förening med”), *ideell.2*, *obunden.2*, *naturalisering.2* (om växter)
+  - `synonyms` i stället för en mening om förväxlingsordet: *krisberedskap*–*hemberedskap*, *biologisk mångfald*–*biodiversitet*, *domkyrka*–*katedral*
+  - *vinst* fick betydelsen ”fördel” (`s.vinst.3`) i R03-A03 samtidigt som R06 lade till ”seger”; ”seger” ligger nu som `s.vinst.4`
+- **B6 R03-A05, fakta:** biljettintäkterna täcker ”ungefär hälften” av kollektivtrafikens kostnad (Trafikanalys, 45–50 procent); takras (allmän källa); nedskräpning och ordningsbot (miljöbalken 15 och 29 kap.); avlösning ”gratis i många kommuner”; KL 5 kap. 38 §, bibliotekslagen 9 §, ”88 procent i tätort”; medborgarskap: kunskapskravet i svenska och samhällskunskap (struket, startdatum okontrollerat); permanent uppehållstillstånd och etableringsprogrammet (”oftast högst två år”) kan ändras; antalet utlandssvenskar (600 000–660 000)
