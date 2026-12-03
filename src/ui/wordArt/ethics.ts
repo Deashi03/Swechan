@@ -6,7 +6,7 @@
  * portraits. Good is warm (gold, heart, sun), bad is dark (storm, bolt); a green tick and a red cross
  * only support the scene. No words, no letters, no pointing fingers, no religious or national symbols.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waIn, waPulse, waShake, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, bolt, bubble, cloud, heart, sun, thought } from './people';
 import { P as F, type Mood, coin, greyed, drop } from './blindFix';
@@ -191,16 +191,16 @@ export const ETHICS_MOTIFS: Record<string, Svg> = {
   // ── 2225 Moralisk konflikt ──
   'etik.värdekonflikt': all(sky('#f6f2ea', 112), at(30, 40, 1.4, glow(0, 0, 14, 'rgba(90,167,214,0.25)'), path('M-10 0 C-6 -8 -2 -8 0 -2 C2 -8 6 -8 10 0 C6 -4 2 -2 0 2 C-2 -2 -6 -4 -10 0 Z', C.sky, C.ink, 1.2)),
     at(90, 44, 1.3, rect(-12, -6, 24, 18, '#f2ece0', 1, C.ink, 1.2), path('M-15 -6 L0 -18 L15 -6 Z', '#9a4a3a', C.ink, 1.2), path('M-4 4 L-4 0 C-4 -5 4 -5 4 0 L4 4', 'none', C.ink, 1.4), rect(-6, 3, 12, 8, GOLD, 1, C.ink, 1)),
-    arrow(44, 42, 54, 42, C.red, 2.4), arrow(76, 42, 66, 42, C.red, 2.4), at(60, 42, 1, path('M0 -10 L3 -3 L10 -3 L4 2 L7 10 L0 5 L-7 10 L-4 2 L-10 -3 L-3 -3 Z', C.yellow, C.red, 1.4)),
+    waIn('etik-vardekonf-pil1', -8, 0, arrow(44, 42, 54, 42, C.red, 2.4)), waIn('etik-vardekonf-pil2', 8, 0, arrow(76, 42, 66, 42, C.red, 2.4)), waPulse('etik-vardekonf-krock', at(60, 42, 1, path('M0 -10 L3 -3 L10 -3 L4 2 L7 10 L0 5 L-7 10 L-4 2 L-10 -3 L-3 -3 Z', C.yellow, C.red, 1.4))),
     fig(60, '#d4c06a', 'frown', { h: 0.5 }), qm(76, 74, 14, HL), ground),
-  'etik.lojalitetskonflikt': all(sky('#eef4fa', 112), fig(60, '#d4c06a', 'frown', { h: 0.8 }), fig(22, C.red, 'angry', { h: 0.92 }), fig(98, C.denim, 'angry', { h: 0.92, hairStyle: 'long' }),
-    reach(22, 0.92, 1, 46, 70), reach(98, 0.92, -1, 74, 70), heart(40, 30, 0.5, C.red), heart(80, 30, 0.5, C.red), bolt(60, 18, 0.7), ground),
+  'etik.lojalitetskonflikt': all(sky('#eef4fa', 112), waShake('etik-lojkonf-mitt', fig(60, '#d4c06a', 'frown', { h: 0.8 })), fig(22, C.red, 'angry', { h: 0.92 }), fig(98, C.denim, 'angry', { h: 0.92, hairStyle: 'long' }),
+    reach(22, 0.92, 1, 46, 70), reach(98, 0.92, -1, 74, 70), heart(40, 30, 0.5, C.red), heart(80, 30, 0.5, C.red), waPulse('etik-lojkonf-blixt', bolt(60, 18, 0.7)), ground),
   'etik.samvetskval': all(sky(NIGHT, 112), ...[[14, 14], [30, 22], [100, 12], [110, 30]].map(([x, y]) => sparkle(x!, y!, 2, '#f6e8a8')), path('M96 40 A10 10 0 1 0 96 60 A7 10 0 1 1 96 40 Z', '#f6e08a', C.ink, 0.8),
     bed(56, 96, 80, ''), path('M24 90 C40 82 80 82 94 90 L94 94 L24 94 Z', C.lilac, C.ink, 1.2), circle(28, 84, 7, C.skin, C.ink, 1.2), circle(26, 84, 1.6, C.white, C.ink, 0.6), circle(31, 84, 1.6, C.white, C.ink, 0.6), line('M25 88 Q28 86.6 31 88', C.ink, 0.9),
     thought(46, 44, 46, all(path('M36 50 L40 38 L46 38 L50 50 Z', '#7ab0d0', C.ink, 1), line('M41 42 L44 46 L42 48', C.ink, 1), storm(56, 36, 0.4)), false), shake(28, 72)),
   'etik.ge-vika': all(sky(DAY, 112), line('M60 8 L60 108', C.grey2, 1.6, '3 3'),
-    fig(32, C.denim, 'angry', { h: 0.72 }), reach(32, 0.72, 1, 44, 66), palmOut(46, 62), arrow(58, 64, 48, 64, C.red, 3.4), num(30, 26, '1', 12, GREY),
-    fig(84, C.denim, 'frown', { h: 0.72 }), reach(84, 0.72, -1, 72, 80), reach(84, 0.72, 1, 98, 80), arrow(64, 46, 112, 46, C.red, 3.4), g('translate(2 0)', line('M76 30 L74 26 M92 30 L94 26', C.ink, 1)), num(104, 26, '2', 12, GREY), ground),
+    fig(32, C.denim, 'angry', { h: 0.72 }), reach(32, 0.72, 1, 44, 66), palmOut(46, 62), waIn('etik-gevika-tryck', 8, 0, arrow(58, 64, 48, 64, C.red, 3.4)), num(30, 26, '1', 12, GREY),
+    fig(84, C.denim, 'frown', { h: 0.72 }), reach(84, 0.72, -1, 72, 80), reach(84, 0.72, 1, 98, 80), waIn('etik-gevika-backa', -16, 0, arrow(64, 46, 112, 46, C.red, 3.4)), g('translate(2 0)', line('M76 30 L74 26 M92 30 L94 26', C.ink, 1)), num(104, 26, '2', 12, GREY), ground),
   'etik.dubbelmoral': all(sky(DAY, 112), rect(96, 84, 14, 28, '#5a8a5a', 2, C.ink, 1.2), fig(54, C.navy, 'angry'), reach(54, 1, -1, 32, 56), palmOut(30, 52),
     kid(18, C.yellow, 'frown'), can(28, 110), cross(14, 30, 0.9), reach(54, 1, 1, 74, 84), can(80, 92), arrow(78, 98, 82, 106, C.red, 1.6), can(84, 110), qm(96, 30, 22, C.red), ground),
   'etik.hyckleri': all(sky('#f6f2ea', 112), fig(56, '#4a3b63', 'angry', { h: 1 }), reach(56, 1, 1, 64, 54), mask(58, 46, 1.25),
