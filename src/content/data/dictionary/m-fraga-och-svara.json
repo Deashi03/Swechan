@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett frågeord står först i frågan och visar vad man vill veta: vem frågar efter en person, var efter en plats och när efter en tid. Därför kan man inte svara bara ja eller nej på en sådan fråga.",
+      "ja": "{疑問詞|ぎもんし}は{質問|しつもん}の{最初|さいしょ}に{来|き}て、{何|なに}を{知|し}りたいかを{表|あらわ}します。vemは{人|ひと}、varは{場所|ばしょ}、närは{時間|じかん}をたずねます。そのため、このような{質問|しつもん}には「はい」か「いいえ」だけでは{答|こた}えられません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.besvara",
@@ -80,9 +88,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "svara",
+     "order": 1
+    },
+    {
+     "id": "s.besvara.2",
+     "ja": "（{気持|きも}ちやあいさつに）{応|こた}える、{返|かえ}す",
+     "defSv": "Göra samma sak tillbaka, till exempel le när någon ler mot en.",
+     "defJa": "{相手|あいて}がしたことに{同|おな}じことで{返|かえ}す。たとえば、ほほえまれてほほえみ{返|かえ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon log mot honom, och han besvarade leendet.",
+       "ja": "{彼女|かのじょ}がほほえむと、{彼|かれ}もほほえみ{返|かえ}しました。"
+      }
+     ],
+     "labelSv": "ge tillbaka",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.följdfråga",
@@ -117,9 +150,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En följdfråga bygger på svaret som man just har fått. Den visar att man har lyssnat och vill veta mer, till exempel: Varför valde du det?",
+      "ja": "{関連|かんれん}した{質問|しつもん}は、{今|いま}もらった{答|こた}えをもとにした{質問|しつもん}です。{話|はなし}をよく{聞|き}いていて、もっと{知|し}りたいことを{示|しめ}します。たとえば「どうしてそれを{選|えら}んだの？」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.motfråga",
@@ -145,11 +186,15 @@
       {
        "sv": "– Vad ska vi äta? – Vad vill du ha? svarade han med en motfråga.",
        "ja": "「{何|なに}を{食|た}べる？」「{何|なに}が{食|た}べたい？」と{彼|かれ}は{質問|しつもん}で{返|かえ}しました。"
+      },
+      {
+       "sv": "Hon ställde en motfråga i stället för att svara.",
+       "ja": "{彼女|かのじょ}は{答|こた}える{代|か}わりに、{質問|しつもん}で{返|かえ}しました。"
       }
      ],
      "explanation": {
-      "sv": "En motfråga är när man svarar på en fråga med en ny fråga. Det kan vara bra när man behöver veta mer innan man svarar, men det kan också vara ett sätt att inte svara alls. Man säger att någon svarar med en motfråga.",
-      "ja": "「motfråga」は、{質問|しつもん}に{新|あたら}しい{質問|しつもん}で{答|こた}えることです。{答|こた}える{前|まえ}にもっと{情報|じょうほう}が{必要|ひつよう}なときには{役|やく}に{立|た}ちますが、{答|こた}えを{避|さ}ける{方法|ほうほう}になることもあります。「svara med en motfråga（{質問|しつもん}で{返|かえ}す）」という{言|い}い{方|かた}をします。"
+      "sv": "Om någon frågar Vad ska vi äta? och man svarar Vad vill du ha?, har man svarat med en motfråga. Det kan vara bra när man behöver veta mer innan man svarar, men det kan också vara ett sätt att slippa svara. Hur så och själv då är vanliga korta motfrågor: med hur så vill man veta varför den andra frågar, och med själv då ställer man samma fråga tillbaka.",
+      "ja": "「{何|なに}を{食|た}べる？」と{聞|き}かれて「{何|なに}が{食|た}べたい？」と{答|こた}えたら、{質問|しつもん}で{返|かえ}したことになります。{答|こた}える{前|まえ}にもっと{知|し}りたいときには{役|やく}に{立|た}ちますが、{答|こた}えないための{方法|ほうほう}にもなります。「hur så」と「själv då」はよくある{短|みじか}い{逆質問|ぎゃくしつもん}です。「hur så」は{相手|あいて}がなぜ{聞|き}くのかを{知|し}りたいとき、「själv då」は{同|おな}じ{質問|しつもん}を{返|かえ}すときに{使|つか}います。"
      },
      "tags": [
       "samtal",
@@ -158,9 +203,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "svara med en motfråga",
+      "ställa en motfråga"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.jo",
@@ -195,7 +248,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.jo.2",
@@ -217,9 +271,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nja",
@@ -250,9 +309,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Nja är ett mjukt nej. Man säger det när man inte vill säga nej rakt ut, och ofta kommer en förklaring efter: Nja, den var lite lång.",
+      "ja": "「nja」はやわらかい「いいえ」です。はっきり「いいえ」と{言|い}いたくないときに{使|つか}い、そのあとに{理由|りゆう}を{言|い}うことがよくあります。「うーん、ちょっと{長|なが}かったかな」のように。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ingen-aning",
@@ -284,7 +351,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hur-så",
@@ -316,7 +387,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.det-beror-på",
@@ -346,9 +421,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man säger det beror på när svaret kan bli olika, till exempel ja en dag och nej en annan. Ofta säger man också vad det beror på: Det beror på vädret.",
+      "ja": "{答|こた}えが{変|か}わるとき、たとえばある{日|ひ}は「はい」で{別|べつ}の{日|ひ}は「いいえ」のときに「det beror på」と{言|い}います。{何|なに}によるのかも{一緒|いっしょ}に{言|い}うことがよくあります。「{天気|てんき}によるね」のように。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bra-fråga",
@@ -380,7 +463,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rakt-svar",
@@ -410,9 +497,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett rakt svar säger tydligt ja eller nej. Man ber om ett rakt svar när den andra pratar om annat i stället för att svara.",
+      "ja": "はっきりした{答|こた}えとは、「はい」か「いいえ」をはっきり{言|い}う{答|こた}えです。{相手|あいて}が{答|こた}えずに{別|べつ}の{話|はなし}をするとき、はっきりした{答|こた}えを{求|もと}めます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.slingra-sig",
@@ -439,12 +534,16 @@
       {
        "sv": "Han slingrade sig när jag frågade var han hade varit.",
        "ja": "どこにいたのかと{聞|き}くと、{彼|かれ}ははぐらかしました。"
+      },
+      {
+       "sv": "Försök inte slingra dig, svara på frågan!",
+       "ja": "はぐらかさないで、{質問|しつもん}に{答|こた}えて！"
       }
      ],
      "labelSv": "undvika att svara",
      "explanation": {
-      "sv": "Att slingra sig betyder att man inte vill svara på en fråga. Man pratar om något annat, ger ett otydligt svar eller svarar med en motfråga. Ordet kommer från hur en orm rör sig, och det låter negativt: den som slingrar sig vill inte säga sanningen.",
-      "ja": "「slingra sig」は、{質問|しつもん}に{答|こた}えたくないときの{態度|たいど}です。ほかの{話|はなし}をしたり、あいまいに{答|こた}えたり、{質問|しつもん}で{返|かえ}したりします。ヘビがくねくねと{動|うご}く{様子|ようす}から{来|き}た{言葉|ことば}で、{本当|ほんとう}のことを{言|い}いたくない{人|ひと}について{使|つか}う{否定的|ひていてき}な{表現|ひょうげん}です。"
+      "sv": "Den som slingrar sig ger otydliga svar, pratar om något annat eller svarar med en motfråga. Ordet kommer från hur en orm rör sig, och det låter negativt: den som slingrar sig vill inte säga sanningen.",
+      "ja": "はぐらかす{人|ひと}は、あいまいな{答|こた}えをしたり、{別|べつ}の{話|はなし}をしたり、{質問|しつもん}で{返|かえ}したりします。この{言葉|ことば}はヘビの{動|うご}き{方|かた}から{来|き}ていて、{悪|わる}い{意味|いみ}で{使|つか}います。はぐらかす{人|ひと}は{本当|ほんとう}のことを{言|い}いたくないのです。"
      },
      "frame": {
       "subject": "Han"
@@ -457,7 +556,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "försöka slingra sig",
+      "slingra sig undan frågan"
+     ]
     },
     {
      "id": "s.slingra-sig.2",
@@ -527,11 +630,15 @@
       {
        "sv": "Frågan gjorde henne helt svarslös.",
        "ja": "その{質問|しつもん}に{彼女|かのじょ}はすっかり{言葉|ことば}に{詰|つ}まりました。"
+      },
+      {
+       "sv": "Jag stod svarslös när hon frågade varför.",
+       "ja": "{彼女|かのじょ}になぜかと{聞|き}かれて、{私|わたし}は{答|こた}えに{詰|つ}まりました。"
       }
      ],
      "explanation": {
-      "sv": "Den som blir svarslös hittar inga ord, till exempel när någon ställer en mycket svår eller konstig fråga. Man säger ofta bli svarslös eller stå svarslös. Det är inte samma sak som att slingra sig: man vill svara, men man kan inte.",
-      "ja": "「svarslös」は、とても{難|むずか}しい{質問|しつもん}や{変|へん}な{質問|しつもん}をされて、{言葉|ことば}が{見|み}つからない{状態|じょうたい}です。「bli svarslös」「stå svarslös」とよく{言|い}います。「slingra sig（はぐらかす）」とは{違|ちが}い、{答|こた}えたいのに{答|こた}えられないのです。"
+      "sv": "Den som blir svarslös hittar inga ord, till exempel när någon ställer en mycket svår eller konstig fråga. Ingen aning säger man när man inte vet svaret, men den som är svarslös vet kanske svaret och hittar ändå inte orden. Det är inte heller samma sak som att slingra sig: man vill svara, men man kan inte.",
+      "ja": "{答|こた}えに{詰|つ}まった{人|ひと}は、たとえばとても{難|むずか}しい{質問|しつもん}や{変|へん}な{質問|しつもん}をされたときに、{言葉|ことば}が{見|み}つかりません。「ingen aning」は{答|こた}えを{知|し}らないときに{言|い}いますが、{答|こた}えに{詰|つ}まった{人|ひと}は{答|こた}えを{知|し}っていても{言葉|ことば}が{出|で}てこないことがあります。はぐらかすのとも{違|ちが}います。{答|こた}えたいのに、{答|こた}えられないのです。"
      },
      "tags": [
       "samtal",
@@ -540,9 +647,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli svarslös",
+      "stå svarslös"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fråga-ut",
@@ -586,7 +701,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.frågvis",
@@ -613,11 +732,15 @@
       {
        "sv": "Små barn är ofta väldigt frågvisa.",
        "ja": "{小|ちい}さい{子|こ}どもはたいてい{質問|しつもん}ばかりします。"
+      },
+      {
+       "sv": "Förlåt att jag är så frågvis, men var har du köpt jackan?",
+       "ja": "{質問|しつもん}ばかりでごめんね。そのジャケット、どこで{買|か}ったの？"
       }
      ],
      "explanation": {
-      "sv": "Den som är frågvis frågar hela tiden: varför, hur, vad är det där? Ordet används mest om barn och är oftast positivt eller lite roligt. Om en vuxen är frågvis kan det ibland kännas som att man blir utfrågad.",
-      "ja": "「frågvis」な{人|ひと}は、「なぜ？」「どうやって？」「あれは{何|なに}？」といつも{質問|しつもん}しています。{主|おも}に{子|こ}どもについて{使|つか}い、たいていは{好意的|こういてき}、または{少|すこ}しほほえましい{意味|いみ}です。{大人|おとな}が「frågvis」だと、{根掘|ねほ}り{葉掘|はほ}り{聞|き}かれているように{感|かん}じることもあります。"
+      "sv": "Den som är frågvis frågar hela tiden: varför, hur, vad är det där? Ordet används mest om barn och är oftast positivt eller lite roligt. Att ställa frågor är neutralt. Att fråga ut någon är mer negativt: man ställer många frågor till någon som inte vill svara.",
+      "ja": "{質問|しつもん}ばかりする{人|ひと}は、いつも「どうして？」「どうやって？」「あれは{何|なに}？」と{聞|き}きます。おもに{子|こ}どもについて{使|つか}い、たいていはよい{意味|いみ}か、ちょっとほほえましい{意味|いみ}です。「ställa frågor（{質問|しつもん}する）」は{中立的|ちゅうりつてき}な{言|い}い{方|かた}です。「fråga ut（{根掘|ねほ}り{葉掘|はほ}り{聞|き}く）」はもっと{悪|わる}い{意味|いみ}で、{答|こた}えたくない{人|ひと}にたくさん{質問|しつもん}することです。"
      },
      "tags": [
       "samtal",
@@ -626,9 +749,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett frågvist barn",
+      "vara frågvis av sig"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
