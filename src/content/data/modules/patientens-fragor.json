@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.patientens-fragor",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Patientens frågor",
  "titleJa": "{患者|かんじゃ}の{質問|しつもん}",
- "descriptionSv": "Patientens frågor: frågelista, fackord, tolk, tolka, närstående, anhörig, tystnadsplikt, samtycke, samtycka, delaktig, förnyad bedömning, patientlag, synpunkt, Patientnämnden och bemötande.",
- "descriptionJa": "{患者|かんじゃ}の{質問|しつもん}：{質問|しつもん}リスト、{専門用語|せんもんようご}、{通訳|つうやく}（{者|しゃ}）、{通訳|つうやく}する、{身近|みぢか}な{人|ひと}、{家族|かぞく}・{親族|しんぞく}、{守秘義務|しゅひぎむ}、{同意|どうい}、{同意|どうい}する、かかわっている、セカンドオピニオン、{患者法|かんじゃほう}、{意見|いけん}、{患者委員会|かんじゃいいんかい}、{接|せっ}し{方|かた}。",
+ "descriptionSv": "Lär dig ställa frågor till vården, förstå dina rättigheter som patient och säga vad du tycker om vården du har fått.",
+ "descriptionJa": "{医療機関|いりょうきかん}に{質問|しつもん}し、{患者|かんじゃ}としての{権利|けんり}を{理解|りかい}し、{受|う}けた{医療|いりょう}について{意見|いけん}を{言|い}えるようになります。",
  "categoryId": "R02-A02-T02",
  "tags": [
   "hälsa",
@@ -156,7 +157,24 @@
    }
   ],
   "factSources": [
-   "Patientlagen (2014:821): vård får inte ges utan patientens samtycke (4 kap. 2 §), patienten ska göras delaktig och få information som hen förstår, vid behov med tolk, och har vid livshotande eller särskilt allvarlig sjukdom rätt till en ny medicinsk bedömning (8 kap. 1 §); vårdpersonal har tystnadsplikt, och patientnämnden tar emot synpunkter och klagomål (1177.se: patientlagen, lämna synpunkter eller klaga på vården)."
+   {
+    "text": "Vård får inte ges utan patientens samtycke, och patienten ska få information som hen förstår och vara delaktig i sin vård.",
+    "source": "Patientlagen (2014:821), 3, 4 och 5 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som har en livshotande eller särskilt allvarlig sjukdom har rätt att få en förnyad medicinsk bedömning.",
+    "source": "Patientlagen (2014:821), 8 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Personal i vården har tystnadsplikt, och i varje region finns en patientnämnd som tar emot klagomål och synpunkter på vården.",
+    "source": "Offentlighets- och sekretesslagen (2009:400); Patientsäkerhetslagen (2010:659); Lagen (2017:372) om stöd vid klagomål mot hälso- och sjukvården; 1177.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

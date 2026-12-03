@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.besked-och-uppfoljning",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Besked och uppföljning",
  "titleJa": "{結果|けっか}の{知|し}らせと{経過観察|けいかかんさつ}",
- "descriptionSv": "Besked och uppföljning: provsvar, normalvärde, förhöjd, avvikelse, allt ser bra ut, lugnande, oroande, förbättring, uppföljning, återbesök, vårdplan, sjukskriva, sjukskrivning, läkarintyg och sjukintyg.",
- "descriptionJa": "{結果|けっか}の{知|し}らせと{経過観察|けいかかんさつ}：{検査結果|けんさけっか}、{基準値|きじゅんち}、{高|たか}めの、{異常|いじょう}、すべて{問題|もんだい}ありません、{安心|あんしん}させる、{心配|しんぱい}な、{改善|かいぜん}、{経過観察|けいかかんさつ}、{再診|さいしん}、{治療計画|ちりょうけいかく}、{病気休暇|びょうききゅうか}の{診断|しんだん}をする、{病気休暇|びょうききゅうか}、{診断書|しんだんしょ}、{病気|びょうき}の{証明書|しょうめいしょ}。",
+ "descriptionSv": "Lär dig förstå provsvar och besked från läkaren, och vad som händer efteråt med uppföljning, sjukskrivning och intyg.",
+ "descriptionJa": "{検査結果|けんさけっか}や{医者|いしゃ}からの{知|し}らせを{理解|りかい}し、そのあとの{経過観察|けいかかんさつ}、{病気休暇|びょうききゅうか}、{診断書|しんだんしょ}について{話|はな}せるようになります。",
  "categoryId": "R02-A02-T02",
  "tags": [
   "hälsa",
@@ -156,7 +157,12 @@
    }
   ],
   "factSources": [
-   "Läkarintyg krävs normalt från och med den åttonde dagen i en sjukperiod; för kortare sjukfrånvaro räcker en sjukanmälan (Försäkringskassan; lagen om sjuklön)."
+   {
+    "text": "En arbetsgivare kan kräva läkarintyg från den åttonde dagen i en sjukperiod. Under den första veckan räcker det med att sjukanmäla sig.",
+    "source": "Lagen (1991:1047) om sjuklön, 8 §; Försäkringskassan",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

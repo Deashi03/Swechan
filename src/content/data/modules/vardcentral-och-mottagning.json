@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.vardcentral-och-mottagning",
- "contentVersion": 3,
- "updatedAt": "2026-11-19",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-02",
  "titleSv": "Vårdcentral och mottagning",
  "titleJa": "{診療所|しんりょうじょ}と{外来|がいらい}",
- "descriptionSv": "Vårdcentral och mottagning: vårdcentral, mottagning, öppettider, läkarbesök, väntrum, personnummer, patientavgift, frikort, sjuksköterska, allmänläkare, listad, barnavårdscentral, akutmottagning, akuten och jourcentral.",
- "descriptionJa": "{診療所|しんりょうじょ}と{外来|がいらい}：{診療所|しんりょうじょ}、{外来|がいらい}、{受付時間|うけつけじかん}、{受診|じゅしん}、{待合室|まちあいしつ}、{個人番号|こじんばんごう}、{診察料|しんさつりょう}、{医療費|いりょうひ}{免除|めんじょ}カード、{看護師|かんごし}、{一般医|いっぱんい}、{登録|とうろく}された、{乳幼児健診|にゅうようじけんしん}センター、{救急外来|きゅうきゅうがいらい}、{救急|きゅうきゅう}、{夜間|やかん}・{休日診療所|きゅうじつしんりょうじょ}。",
+ "descriptionSv": "Lär dig hitta rätt i den svenska vården: vart du går när du är sjuk, vad du säger i receptionen och vad ett besök kostar.",
+ "descriptionJa": "スウェーデンの{医療|いりょう}の{仕組|しく}みがわかるようになります。{病気|びょうき}のときにどこへ{行|い}くか、{受付|うけつけ}で{何|なに}を{言|い}うか、{受診|じゅしん}にいくらかかるかを{学|まな}びます。",
  "categoryId": "R02-A02-T02",
  "tags": [
   "hälsa",
@@ -156,8 +157,24 @@
    }
   ],
   "factSources": [
-   "Barn och unga betalar i de flesta regioner ingen patientavgift i öppen vård; högkostnadsskyddet ger frikort när man har betalat 1 450 kronor (2026) under en tolvmånadersperiod (1177.se: patientavgifter, högkostnadsskydd för öppenvård).",
-   "Barnavårdscentralen (BVC) följer barns hälsa och utveckling upp till skolåldern; jourmottagningar tar emot på kvällar och helger, och akutmottagningen är till för akuta och allvarliga besvär (1177.se)."
+   {
+    "text": "Barn och unga under 18 år betalar i de flesta regioner ingen patientavgift för besök i öppen vård.",
+    "source": "1177.se: Patientavgifter i vården",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Högkostnadsskyddet för öppen vård gör att man får frikort när man har betalat en viss summa i patientavgifter. Frikortet gäller tills det har gått tolv månader sedan det första besöket.",
+    "source": "1177.se: Högkostnadsskydd och frikort",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Barnavårdscentralen (BVC) följer barns hälsa och utveckling från födseln tills de börjar skolan. Akutmottagningen är till för akuta och allvarliga besvär.",
+    "source": "1177.se: Barnavårdscentralen och Akutmottagning",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

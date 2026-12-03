@@ -26,6 +26,8 @@
        "ja": "どんな{症状|しょうじょう}がありますか。"
       }
      ],
+     "labelSv": "sjukdom",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -34,8 +36,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.symtom.2",
+     "ja": "（{問題|もんだい}の）{兆候|ちょうこう}、あらわれ",
+     "defSv": "Ett tecken på att något annat är fel, till exempel i en grupp eller i samhället.",
+     "defJa": "グループや{社会|しゃかい}などで、{何|なに}かほかのことがおかしいというしるし。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bråken i klassen är ett symtom på att många elever mår dåligt.",
+       "ja": "クラスのけんかは、{多|おお}くの{生徒|せいと}の{調子|ちょうし}が{悪|わる}いというあらわれです。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.besvär",
@@ -96,7 +121,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppstå",
@@ -128,6 +157,8 @@
      "frame": {
       "subject": "Smärtan"
      },
+     "labelSv": "börja",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -136,8 +167,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.uppstå.2",
+     "ja": "（{死者|ししゃ}が）よみがえる、{復活|ふっかつ}する",
+     "defSv": "Bli levande igen efter att ha varit död.",
+     "defJa": "{死|し}んだあとに、また{生|い}き{返|かえ}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Enligt Bibeln uppstod Jesus på den tredje dagen.",
+       "ja": "{聖書|せいしょ}によると、イエスは{三日目|みっかめ}に{復活|ふっかつ}しました。"
+      }
+     ],
+     "labelSv": "religion",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gradvis",
@@ -160,6 +214,10 @@
        "ja": "{痛|いた}みはだんだんひどくなりました。"
       }
      ],
+     "explanation": {
+      "sv": "Gradvis betyder att något ändras steg för steg, så att man inte märker varje liten ändring. Motsatsen är plötsligt.",
+      "ja": "「gradvis」は、{少|すこ}しずつ{変|か}わっていくので、{一|ひと}つ{一|ひと}つの{小|ちい}さな{変化|へんか}に{気|き}づかないことです。{反対|はんたい}は「plötsligt（{突然|とつぜん}）」です。"
+     },
      "tags": [
       "hälsa",
       "symtom",
@@ -169,7 +227,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smyga-sig-på",
@@ -196,6 +258,10 @@
       {
        "sv": "Förkylningen smög sig på under veckan.",
        "ja": "{風邪|かぜ}がその{週|しゅう}にじわじわやってきました。"
+      },
+      {
+       "sv": "Huvudvärken smyger sig på under eftermiddagen.",
+       "ja": "{頭痛|ずつう}は{午後|ごご}の{間|あいだ}にじわじわと{始|はじ}まります。"
       }
      ],
      "explanation": {
@@ -205,6 +271,16 @@
      "frame": {
       "subject": "Förkylningen"
      },
+     "collocations": [
+      "förkylningen smög sig på",
+      "trötthet som smyger sig på"
+     ],
+     "usageNote": {
+      "sv": "Gradvis säger att något ändras lite i taget, och uppstå bara att det börjar. Smyga sig på säger båda sakerna: det började, men så långsamt att man inte märkte det.",
+      "ja": "「gradvis」は{少|すこ}しずつ{変|か}わること、「uppstå」は{始|はじ}まることだけを{言|い}います。「smyga sig på」はその{両方|りょうほう}で、{始|はじ}まったけれど、ゆっくりすぎて{気|き}づかなかったということです。"
+     },
+     "labelSv": "sjukdom",
+     "order": 2,
      "tags": [
       "hälsa",
       "symtom",
@@ -213,8 +289,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.smyga-sig-på.2",
+     "ja": "（{人|ひと}や{動物|どうぶつ}に）こっそり{近|ちか}づく",
+     "defSv": "Gå tyst och försiktigt fram till någon, så att den inte märker det.",
+     "defJa": "{気|き}づかれないように、{静|しず}かにそっと{近|ちか}づく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Katten smög sig på fågeln i gräset.",
+       "ja": "{猫|ねこ}は{草|くさ}の{中|なか}の{鳥|とり}にこっそり{近|ちか}づきました。"
+      }
+     ],
+     "labelSv": "smyga",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ihållande",
@@ -240,11 +339,24 @@
       {
        "sv": "Vid ihållande feber ska man kontakta vården.",
        "ja": "{熱|ねつ}が{続|つづ}くときは{医療機関|いりょうきかん}に{連絡|れんらく}してください。"
+      },
+      {
+       "sv": "Om hostan är ihållande i flera veckor ska du kontakta vården.",
+       "ja": "{咳|せき}が{何週間|なんしゅうかん}も{続|つづ}くなら、{医療機関|いりょうきかん}に{連絡|れんらく}してください。"
       }
      ],
      "explanation": {
       "sv": "Ihållande betyder att något pågår länge och inte går över. Man säger till exempel ihållande hosta, ihållande smärta eller ihållande regn. I råd från vården står det ofta att man ska söka hjälp om ett symtom är ihållande, alltså inte blir bättre efter några dagar.",
       "ja": "「ihållande」は、{何|なに}かが{長|なが}く{続|つづ}いておさまらないことです。「{続|つづ}く{咳|せき}」「{続|つづ}く{痛|いた}み」「{降|ふ}り{続|つづ}く{雨|あめ}」のように{使|つか}います。{医療|いりょう}のアドバイスには、{症状|しょうじょう}が「ihållande」、つまり{数日|すうじつ}たってもよくならないときは{受診|じゅしん}するように、とよく{書|か}かれています。"
+     },
+     "collocations": [
+      "ihållande hosta",
+      "ihållande smärta",
+      "ihållande regn"
+     ],
+     "usageNote": {
+      "sv": "Ihållande smärta finns där hela tiden. Smärta som kan komma och gå försvinner en stund och kommer sedan tillbaka.",
+      "ja": "「ihållande」な{痛|いた}みはずっと{続|つづ}きますが、「komma och gå」する{痛|いた}みは、しばらく{消|き}えてまた{戻|もど}ってきます。"
      },
      "tags": [
       "hälsa",
@@ -255,7 +367,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.komma-och-gå",
@@ -287,6 +403,8 @@
      "frame": {
       "subject": "Smärtan"
      },
+     "labelSv": "symtom",
+     "order": 2,
      "tags": [
       "hälsa",
       "symtom",
@@ -295,8 +413,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.komma-och-gå.2",
+     "ja": "（{自由|じゆう}に）{出入|でい}りする",
+     "defSv": "Komma till ett ställe och gå därifrån när man vill, utan fasta tider.",
+     "defJa": "{決|き}まった{時間|じかん}なしに、{好|す}きなときに{来|き}て{帰|かえ}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "På öppet hus kan man komma och gå som man vill.",
+       "ja": "オープンハウスでは、{自由|じゆう}に{出入|でい}りできます。"
+      }
+     ],
+     "labelSv": "människor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förvärras",
@@ -323,6 +464,10 @@
       {
        "sv": "Om symtomen förvärras ska du ringa igen.",
        "ja": "{症状|しょうじょう}が{悪化|あっか}したら、もう{一度|いちど}{電話|でんわ}してください。"
+      },
+      {
+       "sv": "Hans astma förvärrades när det blev kallt.",
+       "ja": "{寒|さむ}くなると、{彼|かれ}のぜんそくは{悪化|あっか}しました。"
       }
      ],
      "register": "formal",
@@ -333,6 +478,10 @@
      "frame": {
       "subject": "Symtomen"
      },
+     "usageNote": {
+      "sv": "Förvärras kan gå snabbt eller gradvis. Motsatsen är att något avtar.",
+      "ja": "「förvärras」は{急|きゅう}に{起|お}こることも、{少|すこ}しずつ（gradvis）{起|お}こることもあります。{反対|はんたい}は「avta」です。"
+     },
      "tags": [
       "hälsa",
       "symtom",
@@ -342,7 +491,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avta",
@@ -369,6 +522,10 @@
       {
        "sv": "Smärtan avtog efter en timme.",
        "ja": "1{時間|じかん}{後|ご}に{痛|いた}みがおさまりました。"
+      },
+      {
+       "sv": "Febern har avtagit sedan i går.",
+       "ja": "{熱|ねつ}は{昨日|きのう}から{下|さ}がってきました。"
       }
      ],
      "explanation": {
@@ -377,6 +534,15 @@
      },
      "frame": {
       "subject": "Smärtan"
+     },
+     "collocations": [
+      "smärtan avtar",
+      "vinden avtar",
+      "avta efter några dagar"
+     ],
+     "usageNote": {
+      "sv": "Avta och förvärras är motsatser: avta betyder att bli svagare, förvärras att bli värre.",
+      "ja": "「avta」と「förvärras」は{反対|はんたい}の{意味|いみ}です。「avta」は{弱|よわ}くなること、「förvärras」は{悪|わる}くなることです。"
      },
      "tags": [
       "hälsa",
@@ -387,7 +553,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utstrålande",
@@ -413,11 +583,24 @@
       {
        "sv": "Han har utstrålande smärta från ryggen ner i benet.",
        "ja": "{彼|かれ}は{背中|せなか}から{脚|あし}へ{広|ひろ}がる{痛|いた}みがあります。"
+      },
+      {
+       "sv": "Smärtan strålar ut från ryggen ner i benet.",
+       "ja": "{痛|いた}みは{背中|せなか}から{脚|あし}へと{広|ひろ}がっています。"
       }
      ],
      "explanation": {
       "sv": "Utstrålande smärta börjar på ett ställe men sprider sig, som ljuset från en lampa. Ont i ryggen kan till exempel kännas ända ner i benet. Läkare frågar ofta om smärtan sprider sig, för det hjälper dem att förstå var den kommer ifrån. Smärta som sprider sig till vänster arm kan vara ett tecken på problem med hjärtat.",
       "ja": "「utstrålande」な{痛|いた}みは、ある{場所|ばしょ}から{始|はじ}まり、ランプの{光|ひかり}のように{広|ひろ}がります。たとえば{背中|せなか}の{痛|いた}みが{脚|あし}へ{広|ひろ}がることがあります。{痛|いた}みがどこから{来|き}ているのかを{知|し}る{手|て}がかりになるので、{医者|いしゃ}はよく{痛|いた}みが{広|ひろ}がるかどうかを{聞|き}きます。{左腕|ひだりうで}に{広|ひろ}がる{痛|いた}みは、{心臓|しんぞう}の{問題|もんだい}のサインのこともあります。"
+     },
+     "collocations": [
+      "utstrålande smärta",
+      "stråla ut i armen",
+      "stråla ut i benet"
+     ],
+     "usageNote": {
+      "sv": "Utstrålande säger var smärtan finns, men intensitet säger hur stark den är.",
+      "ja": "「utstrålande」は{痛|いた}みがどこにあるかを、「intensitet」はどのくらい{強|つよ}いかを{表|あらわ}します。"
      },
      "tags": [
       "hälsa",
@@ -428,7 +611,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.intensitet",
@@ -454,11 +641,24 @@
       {
        "sv": "Smärtans intensitet ändras under dagen.",
        "ja": "{痛|いた}みの{強|つよ}さは{一日|いちにち}の{中|なか}で{変|か}わります。"
+      },
+      {
+       "sv": "Intensiteten i smärtan ökade under natten.",
+       "ja": "{夜|よる}の{間|あいだ}に{痛|いた}みの{強|つよ}さが{増|ま}しました。"
       }
      ],
      "explanation": {
       "sv": "Intensitet betyder hur stark något är, till exempel smärta, ljus, ljud eller träning. När man beskriver smärta för vården kan man säga att intensiteten är låg, hög eller att den ökar. Ordet är lite formellt. I vardagen frågar man hellre hur ont det gör.",
       "ja": "「intensitet」は、{痛|いた}み・{光|ひかり}・{音|おと}・{運動|うんどう}などがどのくらい{強|つよ}いかという{意味|いみ}です。{医療|いりょう}に{痛|いた}みを{説明|せつめい}するとき、{強|つよ}さが{低|ひく}い・{高|たか}い・{増|ふ}えている、と{言|い}えます。{少|すこ}しかたい{言葉|ことば}で、{日常|にちじょう}では「hur ont det gör（どのくらい{痛|いた}いか）」と{聞|き}くほうが{普通|ふつう}です。"
+     },
+     "collocations": [
+      "smärtans intensitet",
+      "hög intensitet",
+      "träna med hög intensitet"
+     ],
+     "usageNote": {
+      "sv": "En smärtskala är ett sätt att mäta intensiteten, från 0 till 10. Utstrålande handlar om var smärtan känns, inte om hur stark den är.",
+      "ja": "「smärtskala（{痛|いた}みのスケール）」は、0から10で{強|つよ}さを{測|はか}る{方法|ほうほう}です。「utstrålande」は{痛|いた}みをどこに{感|かん}じるかで、{強|つよ}さのことではありません。"
      },
      "tags": [
       "hälsa",
@@ -469,7 +669,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smärtskala",
@@ -506,7 +710,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.egenvård",
@@ -532,11 +740,23 @@
       {
        "sv": "Vid förkylning räcker oftast egenvård.",
        "ja": "{風邪|かぜ}ならたいていセルフケアで{十分|じゅうぶん}です。"
+      },
+      {
+       "sv": "Med egenvård blir de flesta förkylningar bättre efter en vecka.",
+       "ja": "セルフケアをすれば、たいていの{風邪|かぜ}は1{週間|しゅうかん}ほどでよくなります。"
       }
      ],
      "explanation": {
-      "sv": "Egenvård betyder att man tar hand om sig själv när man är lite sjuk, till exempel vilar, dricker mycket och köper medicin på apoteket utan recept. Den svenska vården uppmanar ofta till egenvård vid lättare besvär, så att läkarna hinner med dem som är mer sjuka. På Vårdguiden finns många råd om egenvård.",
-      "ja": "「egenvård」は、{少|すこ}し{具合|ぐあい}が{悪|わる}いときに、{休|やす}む・{水分|すいぶん}をたくさんとる・{処方箋|しょほうせん}なしで{薬局|やっきょく}の{薬|くすり}を{買|か}うなど、{自分|じぶん}で{自分|じぶん}の{世話|せわ}をすることです。スウェーデンの{医療|いりょう}は、{軽|かる}い{症状|しょうじょう}のときはセルフケアをするようによく{呼|よ}びかけます。そうすれば、{医者|いしゃ}がもっと{具合|ぐあい}の{悪|わる}い{人|ひと}をみる{時間|じかん}ができるからです。Vårdguidenにはセルフケアのアドバイスがたくさんあります。"
+      "sv": "Egenvård betyder att man tar hand om sig själv när man är lite sjuk, till exempel vilar, dricker mycket och köper medicin på apoteket utan recept. Vården ger ofta råd om egenvård vid lättare besvär. På Vårdguiden finns många sådana råd.",
+      "ja": "「egenvård」は、{少|すこ}し{具合|ぐあい}が{悪|わる}いときに、{休|やす}む・{水分|すいぶん}をたくさんとる・{処方箋|しょほうせん}なしで{薬局|やっきょく}の{薬|くすり}を{買|か}うなど、{自分|じぶん}で{自分|じぶん}の{世話|せわ}をすることです。{軽|かる}い{症状|しょうじょう}のときは、{医療機関|いりょうきかん}がよくセルフケアの{助言|じょげん}をします。Vårdguidenにはそういうアドバイスがたくさんあります。"
+     },
+     "collocations": [
+      "råd om egenvård",
+      "prova egenvård först"
+     ],
+     "usageNote": {
+      "sv": "Att vila upp sig är en del av egenvården, men egenvård kan också vara att dricka mycket eller köpa medicin.",
+      "ja": "「vila upp sig（{休|やす}んで{回復|かいふく}する）」はセルフケアの{一|ひと}つですが、セルフケアには{水分|すいぶん}をたくさんとることや{薬|くすり}を{買|か}うことも{含|ふく}まれます。"
      },
      "tags": [
       "hälsa",
@@ -547,7 +767,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukvårdsrådgivning",
@@ -573,11 +797,23 @@
       {
        "sv": "Sjukvårdsrådgivningen är öppen dygnet runt.",
        "ja": "{医療相談|いりょうそうだん}は24{時間|じかん}{受|う}け{付|つ}けています。"
+      },
+      {
+       "sv": "Jag ringde sjukvårdsrådgivningen mitt i natten.",
+       "ja": "{夜中|よなか}に{医療相談|いりょうそうだん}に{電話|でんわ}しました。"
       }
      ],
      "explanation": {
-      "sv": "Sjukvårdsrådgivning betyder att man får råd om sin hälsa, oftast per telefon. I Sverige ringer man 1177 och pratar med en sjuksköterska, som frågar om symtomen och säger om man kan stanna hemma, ska gå till en läkare eller måste åka till sjukhuset direkt. Det är gratis och öppet hela dygnet.",
-      "ja": "「sjukvårdsrådgivning」は、たいてい{電話|でんわ}で{健康|けんこう}についての{助言|じょげん}を{受|う}けることです。スウェーデンでは1177に{電話|でんわ}すると{看護師|かんごし}が{症状|しょうじょう}を{聞|き}き、{家|いえ}で{様子|ようす}を{見|み}てよいか、{医者|いしゃ}に{行|い}くべきか、{救急|きゅうきゅう}に{行|い}く{必要|ひつよう}があるかを{教|おし}えてくれます。{無料|むりょう}で、24{時間|じかん}{受|う}け{付|つ}けています。"
+      "sv": "Sjukvårdsrådgivning betyder att man får råd om sin hälsa, oftast per telefon. I Sverige ringer man 1177 och pratar med en sjuksköterska, som frågar om symtomen och säger om man kan stanna hemma, ska gå till en läkare eller måste åka till sjukhuset direkt. Man kan ringa när som helst på dygnet.",
+      "ja": "「sjukvårdsrådgivning」は、たいてい{電話|でんわ}で{健康|けんこう}についての{助言|じょげん}を{受|う}けることです。スウェーデンでは1177に{電話|でんわ}すると{看護師|かんごし}が{症状|しょうじょう}を{聞|き}き、{家|いえ}で{様子|ようす}を{見|み}てよいか、{医者|いしゃ}に{行|い}くべきか、すぐに{病院|びょういん}に{行|い}く{必要|ひつよう}があるかを{教|おし}えてくれます。24{時間|じかん}いつでも{電話|でんわ}できます。"
+     },
+     "collocations": [
+      "ringa sjukvårdsrådgivningen",
+      "sjukvårdsrådgivning på telefon"
+     ],
+     "usageNote": {
+      "sv": "Sjukvårdsrådgivning är själva tjänsten, och Vårdguiden är ett namn som man ser på webbplatsen 1177.se och hör när man ringer.",
+      "ja": "「sjukvårdsrådgivning」はサービスそのものの{名前|なまえ}で、「Vårdguiden」はウェブサイト1177.seや{電話|でんわ}で{使|つか}われている{名前|なまえ}です。"
      },
      "tags": [
       "hälsa",
@@ -588,7 +824,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Vårdguiden",
@@ -609,11 +849,23 @@
       {
        "sv": "Jag ringde Vårdguiden på 1177.",
        "ja": "1177のVårdguidenに{電話|でんわ}しました。"
+      },
+      {
+       "sv": "På Vårdguiden kan du läsa om vad du kan göra själv när du är förkyld.",
+       "ja": "Vårdguidenでは、{風邪|かぜ}のときに{自分|じぶん}でできることを{読|よ}めます。"
       }
      ],
      "explanation": {
       "sv": "Vårdguiden är den svenska vårdens gemensamma tjänst för råd och information. Man når den genom att ringa telefonnumret 1177 eller på webbplatsen 1177.se. Där kan man läsa om sjukdomar och hitta råd om vård. Många svenskar säger bara att de ringer 1177.",
       "ja": "「Vårdguiden」は、スウェーデンの{医療|いりょう}が{共同|きょうどう}で{運営|うんえい}する{相談|そうだん}・{情報|じょうほう}サービスです。{電話番号|でんわばんごう}1177に{電話|でんわ}するか、ウェブサイト1177.seで{利用|りよう}できます。{病気|びょうき}について{読|よ}んだり、{医療|いりょう}についてのアドバイスを{見|み}たりできます。{多|おお}くのスウェーデン{人|じん}は、ただ「1177に{電話|でんわ}する」と{言|い}います。"
+     },
+     "collocations": [
+      "1177 Vårdguiden",
+      "läsa på Vårdguiden"
+     ],
+     "usageNote": {
+      "sv": "Vårdguiden är namnet på tjänsten, och sjukvårdsrådgivning är det man får när man ringer dit. I dag säger de flesta bara 1177.",
+      "ja": "「Vårdguiden」はサービスの{名前|なまえ}で、「sjukvårdsrådgivning」はそこに{電話|でんわ}して{受|う}ける{相談|そうだん}のことです。{今|いま}はほとんどの{人|ひと}がただ「1177」と{言|い}います。"
      },
      "tags": [
       "hälsa",
@@ -624,7 +876,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
