@@ -1,11 +1,11 @@
 {
  "id": "m.parenteser-och-prioriteringsregler",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Parenteser och prioriteringsregler",
  "titleJa": "かっこと{計算|けいさん}の{順序|じゅんじょ}",
- "descriptionSv": "Parenteser och prioriteringsregler: räkna fel, räknesätt, parentes, ordningsföljd, prioriteringsregel, gå före, prioritera, från vänster till höger, potens, exponent, i kvadrat, uträkning, beräkning, huvudräkning, miniräknare och steg för steg.",
- "descriptionJa": "かっこと{計算|けいさん}の{順序|じゅんじょ}：{計算|けいさん}を{間違|まちが}える、{四則|しそく}、かっこ、{順序|じゅんじょ}、{計算|けいさん}の{決|き}まり、{優先|ゆうせん}する、{優先順位|ゆうせんじゅんい}をつける、{左|ひだり}から{右|みぎ}へ、{累乗|るいじょう}、{指数|しすう}、{二乗|にじょう}、{途中式|とちゅうしき}、{計算|けいさん}、{暗算|あんざん}、{電卓|でんたく}、{一歩|いっぽ}ずつ。",
+ "descriptionSv": "Lär dig i vilken ordning man räknar när ett uttryck har flera räknesätt: parenteser först, sedan potenser, gånger och delat med, och sist plus och minus.",
+ "descriptionJa": "いくつかの{計算|けいさん}がある{式|しき}をどの{順序|じゅんじょ}で{計算|けいさん}するかを{学|まな}びます。まずかっこ、{次|つぎ}に{累乗|るいじょう}、かけ{算|ざん}とわり{算|ざん}、{最後|さいご}にたし{算|ざん}とひき{算|ざん}です。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
@@ -90,7 +90,7 @@
    "Erik har rätt. När ett uttryck har flera räknesätt, måste man följa prioriteringsreglerna. Gånger och delat med går före plus och minus. Därför räknar man först 2 · 3 = 6 och sedan 4 + 6 = 10.",
    "Ordningsföljden är: först det som står inom parentes, sedan potenser, sedan gånger och delat med, och sist plus och minus. Om man vill att 4 + 2 ska räknas först, måste man skriva en parentes: (4 + 2) · 3 = 18.",
    "Nästa uppgift har en potens: 2 + 3². Exponenten 2 betyder att 3 ska räknas i kvadrat, alltså 3 · 3 = 9. Svaret blir 11. Yuki gör en noggrann uträkning steg för steg och skriver varje beräkning på en ny rad.",
-   "Erik är bra på huvudräkning, men Yuki tittar också på sin miniräknare. Den följer prioriteringsreglerna. – Man måste prioritera rätt, både i matematik och i livet, skrattar Erik."
+   "Erik är bra på huvudräkning, men Yuki kontrollerar också svaren med sin miniräknare. Den följer prioriteringsreglerna. – Man måste prioritera rätt, både i matematik och i livet, skrattar Erik."
   ],
   "questions": [
    {
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen. Prioriteringsreglerna följer svensk skolmatematik: parentes, potens, multiplikation och division, addition och subtraktion."
+   {
+    "text": "Räkneordningen är: först parenteser, sedan potenser, sedan multiplikation och division och sist addition och subtraktion. Därför är 4 + 2 · 3 = 10 och (4 + 2) · 3 = 18.",
+    "source": "Allmän matematisk konvention för räkneordning, som den lärs ut i svenska läroböcker för grundskolan (Skolverkets kursplan i matematik: prioriteringsregler och parenteser)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Har du någon gång räknat fel för att du räknade i fel ordning?",
    "Vad är viktigast att prioritera i ditt liv just nu?"
   ]
- }
+ },
+ "standard": 2
 }

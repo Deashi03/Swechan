@@ -32,9 +32,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "En parentes visar att något hör ihop. I matematik räknar man först ut det som står inom parentes. I en text skriver man extra information inom parentes.",
+      "ja": "かっこは、{中|なか}のものがひとまとまりであることを{示|しめ}します。{数学|すうがく}では、かっこの{中|なか}を{先|さき}に{計算|けいさん}します。{文章|ぶんしょう}では、{補足|ほそく}の{情報|じょうほう}をかっこの{中|なか}に{書|か}きます。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.parentes.2",
+     "ja": "（{歴史|れきし}などの）{短|みじか}いエピソード",
+     "defSv": "En kort tid som inte blev så viktig.",
+     "defJa": "あまり{重要|じゅうよう}にならなかった、{短|みじか}い{期間|きかん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hans tid som chef blev bara en kort parentes.",
+       "ja": "{彼|かれ}が{上司|じょうし}だった{時期|じき}は、{短|みじか}いエピソードにすぎませんでした。"
+      }
+     ],
+     "labelSv": "kort händelse",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordningsföljd",
@@ -60,6 +88,10 @@
       {
        "sv": "Ordningsföljden är viktig när man räknar.",
        "ja": "{計算|けいさん}するときは{順序|じゅんじょ}が{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Skriv talen i ordningsföljd, från det minsta till det största.",
+       "ja": "{数|かず}を{小|ちい}さい{順|じゅん}に{並|なら}べて{書|か}きなさい。"
       }
      ],
      "explanation": {
@@ -72,9 +104,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i rätt ordningsföljd",
+      "i omvänd ordningsföljd"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prioriteringsregel",
@@ -100,6 +140,10 @@
       {
        "sv": "Enligt prioriteringsreglerna räknar man gånger före plus.",
        "ja": "{計算|けいさん}の{決|き}まりでは、かけ{算|ざん}をたし{算|ざん}より{先|さき}にします。"
+      },
+      {
+       "sv": "Om man glömmer prioriteringsreglerna, kan man få fel svar.",
+       "ja": "{計算|けいさん}の{順序|じゅんじょ}の{決|き}まりを{忘|わす}れると、{答|こた}えを{間違|まちが}えることがあります。"
       }
      ],
      "explanation": {
@@ -112,9 +156,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "följa prioriteringsreglerna",
+      "enligt prioriteringsreglerna"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.från-vänster-till-höger",
@@ -145,7 +197,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.potens",
@@ -171,6 +227,10 @@
       {
        "sv": "Potensen 2³ är lika med 2 · 2 · 2 = 8.",
        "ja": "2³という{累乗|るいじょう}は2 × 2 × 2 = 8です。"
+      },
+      {
+       "sv": "Räkna ut potensen 5² först, sedan resten.",
+       "ja": "まず5²という{累乗|るいじょう}を{計算|けいさん}し、それから{残|のこ}りを{計算|けいさん}しなさい。"
       }
      ],
      "explanation": {
@@ -183,9 +243,19 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "räkna ut en potens",
+      "tre upphöjt till två",
+      "potenser med samma bas"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "SO:s betydelse om sexuell förmåga är inte med, eftersom den inte hör till modulernas ämnen."
+   }
   },
   {
    "id": "e.exponent",
@@ -204,18 +274,22 @@
     {
      "id": "s.exponent.1",
      "ja": "{指数|しすう}",
-     "defSv": "Det lilla talet uppe till höger i en potens. Det visar hur många gånger talet ska räknas gånger sig självt.",
-     "defJa": "{累乗|るいじょう}の{右上|みぎうえ}にある{小|ちい}さな{数|かず}。{同|おな}じ{数|かず}を{何回|なんかい}かけるかを{示|しめ}す。",
+     "defSv": "Det lilla talet uppe till höger i en potens. Det visar hur många av talet man ska räkna gånger varandra.",
+     "defJa": "{累乗|るいじょう}の{右上|みぎうえ}にある{小|ちい}さな{数|かず}。{同|おな}じ{数|かず}をいくつかけ{合|あ}わせるかを{示|しめ}す。",
      "concept": false,
      "examples": [
       {
        "sv": "I potensen 4² är exponenten 2.",
        "ja": "4²という{累乗|るいじょう}の{指数|しすう}は2です。"
+      },
+      {
+       "sv": "Om exponenten är 3, finns talet med tre gånger: 5³ = 5 · 5 · 5.",
+       "ja": "{指数|しすう}が3なら、その{数|かず}を3つかけ{合|あ}わせます：5³ = 5 × 5 × 5。"
       }
      ],
      "explanation": {
-      "sv": "Exponenten är det lilla talet som står uppe till höger i en potens, till exempel 3 i 2³. Den visar hur många gånger man ska räkna talet gånger sig självt: 2³ = 2 · 2 · 2. Är exponenten 2, säger man ofta i kvadrat: 4² läses fyra i kvadrat.",
-      "ja": "「exponent（{指数|しすう}）」は、2³の3のように{累乗|るいじょう}の{右上|みぎうえ}にある{小|ちい}さな{数|かず}です。その{数|かず}を{何回|なんかい}かけるかを{示|しめ}します：2³ = 2 × 2 × 2。{指数|しすう}が2のときは、よく「i kvadrat（{二乗|にじょう}）」と{言|い}い、4²は「fyra i kvadrat」と{読|よ}みます。"
+      "sv": "Exponenten är det lilla talet som står uppe till höger i en potens, till exempel 3 i 2³. Den visar hur många gånger talet finns med när man räknar gånger: 2³ = 2 · 2 · 2. Är exponenten 2, säger man ofta i kvadrat: 4² läses fyra i kvadrat.",
+      "ja": "「exponent（{指数|しすう}）」は、2³の3のように{累乗|るいじょう}の{右上|みぎうえ}にある{小|ちい}さな{数|かず}です。その{数|かず}をいくつかけ{合|あ}わせるかを{示|しめ}します：2³ = 2 × 2 × 2。{指数|しすう}が2のときは、よく「i kvadrat（{二乗|にじょう}）」と{言|い}い、4²は「fyra i kvadrat」と{読|よ}みます。"
      },
      "tags": [
       "matematik",
@@ -223,9 +297,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "exponenten 2",
+      "en negativ exponent",
+      "upphöjt till"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.exponent.2",
+     "ja": "（{考|かんが}え{方|かた}や{流派|りゅうは}の）{代表者|だいひょうしゃ}",
+     "defSv": "En person som är ett tydligt exempel på en idé eller en stil.",
+     "defJa": "ある{考|かんが}え{方|かた}やスタイルを、はっきりと{代表|だいひょう}している{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon var en tidig exponent för den nya stilen.",
+       "ja": "{彼女|かのじょ}はその{新|あたら}しいスタイルの{初期|しょき}の{代表者|だいひょうしゃ}でした。"
+      }
+     ],
+     "labelSv": "person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-kvadrat",
@@ -258,9 +361,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I kvadrat betyder att man räknar ett tal gånger sig självt. Fem i kvadrat är 5 · 5 = 25. Man skriver det som 5², med en liten tvåa.",
+      "ja": "「i kvadrat（{二乗|にじょう}）」は、ある{数|かず}にその{数|かず}{自身|じしん}をかけることです。5の2{乗|じょう}は5 × 5 = 25です。{小|ちい}さな2をつけて5²と{書|か}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uträkning",
@@ -296,7 +407,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

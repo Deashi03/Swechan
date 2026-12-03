@@ -1,11 +1,11 @@
 {
  "id": "m.gransvarden",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Gränsvärden",
  "titleJa": "{極限|きょくげん}",
- "descriptionSv": "Gränsvärden: gränsvärde, närma sig, oändligheten, talföljd, studsa, halvera, hälften, miniräknare, decimal, försumbar, konvergera, divergera, summa, närmevärde, svalna, rumstemperatur och asymptot.",
- "descriptionJa": "{極限|きょくげん}：{極限|きょくげん}、{近|ちか}づく、{無限|むげん}、{数列|すうれつ}、{跳|は}ねる、{半分|はんぶん}にする、{半分|はんぶん}、{電卓|でんたく}、{小数|しょうすう}、{無視|むし}できる、{収束|しゅうそく}する、{発散|はっさん}する、{和|わ}、{近似値|きんじち}、{冷|さ}める、{室温|しつおん}、{漸近線|ぜんきんせん}。",
+ "descriptionSv": "Lär dig vad ett gränsvärde är, hur en talföljd kan konvergera eller divergera och hur en graf närmar sig en asymptot, med exempel från en studsande boll och en kopp te som svalnar.",
+ "descriptionJa": "{極限|きょくげん}とは{何|なに}か、{数列|すうれつ}が{収束|しゅうそく}したり{発散|はっさん}したりするとはどういうことか、グラフが{漸近線|ぜんきんせん}に{近|ちか}づくようすを、{跳|は}ねるボールや{冷|さ}めていくお{茶|ちゃ}の{例|れい}で{学|まな}びます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Emma läser matematik på universitetet. En kväll släpper hon en boll från två meters höjd. Varje gång bollen studsar kommer den bara upp till hälften så högt som förra gången: 1 meter, 0,5 meter, 0,25 meter och så vidare.",
    "Höjderna bildar en talföljd. Emma tar fram sin miniräknare och halverar talet igen och igen. Efter tjugo gånger är svaret ett tal med många decimaler, ungefär 0,000002 meter. – Den höjden är försumbar, säger hon.",
-   "Talföljden närmar sig noll, men den blir aldrig exakt noll. Man säger att den konvergerar och att gränsvärdet är noll. Om bollen i stället kom dubbelt så högt varje gång den studsade, skulle talföljden divergera.",
+   "Talföljden närmar sig noll, men den blir aldrig exakt noll. Man säger att den konvergerar och att gränsvärdet är noll. Om bollen i stället kom upp dubbelt så högt varje gång den studsade, skulle talföljden divergera.",
    "Sedan lägger Emma ihop alla höjderna: 1 + 0,5 + 0,25 + … Summan blir aldrig större än 2, även om bollen studsar i all oändlighet. Talet 1,999 är ett bra närmevärde, men gränsvärdet är exakt 2.",
    "Under tiden har hennes te svalnat. Temperaturen närmar sig rumstemperatur, 21 grader. I en graf över temperaturen blir linjen y = 21 en asymptot. – Matematik finns överallt, tänker Emma, även i en kopp te."
   ],
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Förenklat räkneexempel: en verklig boll förlorar inte exakt hälften av höjden vid varje studs.",
-   "Summan 1 + 1/2 + 1/4 + … har gränsvärdet 2 (geometrisk summa). Ett te som svalnar närmar sig rumstemperaturen men når den i teorin aldrig (Newtons avsvalningslag, förenklat)."
+   {
+    "text": "Summan 1 + 1/2 + 1/4 + … har gränsvärdet 2 (en geometrisk summa), och talföljden 1, 1/2, 1/4 … konvergerar mot 0.",
+    "source": "Nationalencyklopedin, uppslagen ”gränsvärde” och ”geometrisk serie”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett föremål som svalnar närmar sig omgivningens temperatur men når den i modellen aldrig helt (Newtons avsvalningslag). En verklig boll tappar inte exakt hälften av höjden vid varje studs; exemplet är förenklat.",
+    "source": "Encyclopaedia Britannica, uppslaget ”Newton’s law of cooling”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "När är en skillnad så liten att den är försumbar för dig?",
    "Vad tänker du på när du hör ordet oändligheten?"
   ]
- }
+ },
+ "standard": 2
 }

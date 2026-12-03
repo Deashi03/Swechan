@@ -79,7 +79,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stapel",
@@ -107,6 +111,10 @@
        "ja": "いちばん{高|たか}い{棒|ぼう}は7{月|がつ}を{表|あらわ}しています。"
       }
      ],
+     "explanation": {
+      "sv": "En stapel är en av de tjocka linjerna i ett stapeldiagram. Ju högre stapeln är, desto större är värdet. Staplarna kan också ligga ner, från vänster till höger.",
+      "ja": "「stapel」は、{棒|ぼう}グラフの{中|なか}のそれぞれの{太|ふと}い{線|せん}のことです。{棒|ぼう}が{高|たか}いほど、{値|あたい}は{大|おお}きくなります。{棒|ぼう}が{左|ひだり}から{右|みぎ}へ{横|よこ}に{伸|の}びていることもあります。"
+     },
      "labelSv": "i ett diagram",
      "tags": [
       "matematik",
@@ -114,9 +122,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.stapel.2",
+     "ja": "（{積|つ}み{重|かさ}ねた）{山|やま}",
+     "defSv": "Flera saker som ligger ovanpå varandra i en hög.",
+     "defJa": "いくつかの{物|もの}が{上|うえ}に{重|かさ}なって、{山|やま}になっているもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "På bordet ligger en stapel med tidningar.",
+       "ja": "{机|つくえ}の{上|うえ}に{新聞|しんぶん}が{積|つ}み{重|かさ}なっています。"
+      }
+     ],
+     "labelSv": "hög",
+     "tags": [
+      "vardag",
+      "hem"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.cirkeldiagram",
@@ -152,7 +188,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.linjediagram",
@@ -188,7 +228,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stolpdiagram",
@@ -214,7 +258,16 @@
       {
        "sv": "Stolpdiagrammet visar hur många syskon eleverna har.",
        "ja": "この{棒|ぼう}グラフは、{生徒|せいと}たちのきょうだいの{数|かず}を{示|しめ}しています。"
+      },
+      {
+       "sv": "I stolpdiagrammet är stolpen för två syskon högst.",
+       "ja": "その{棒|ぼう}グラフでは、きょうだい 2 {人|にん}の{線|せん}がいちばん{高|たか}いです。"
       }
+     ],
+     "collocations": [
+      "rita ett stolpdiagram",
+      "ett stolpdiagram över",
+      "stolparna i diagrammet"
      ],
      "explanation": {
       "sv": "I ett stolpdiagram är staplarna smala linjer, så kallade stolpar. Man använder det ofta för tal som man räknar, till exempel antal syskon eller antal mål i en match. På japanska skiljer man inte alltid mellan stapeldiagram och stolpdiagram; båda kan kallas 棒グラフ.",
@@ -228,7 +281,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.histogram",
@@ -254,7 +311,16 @@
       {
        "sv": "Histogrammet visar elevernas längd i intervall om tio centimeter.",
        "ja": "このヒストグラムは、{生徒|せいと}の{身長|しんちょう}を10センチごとの{区間|くかん}で{示|しめ}しています。"
+      },
+      {
+       "sv": "Histogrammet visar att de flesta sover mellan sju och nio timmar.",
+       "ja": "このヒストグラムから、ほとんどの{人|ひと}が 7〜9 {時間|じかん}{寝|ね}ていることがわかります。"
       }
+     ],
+     "collocations": [
+      "rita ett histogram",
+      "ett histogram över",
+      "staplarna i histogrammet"
      ],
      "explanation": {
       "sv": "Ett histogram ser ut som ett stapeldiagram, men staplarna står utan mellanrum. Det beror på att varje stapel visar ett intervall av tal, till exempel 150–159 centimeter, och intervallen fortsätter direkt efter varandra.",
@@ -268,7 +334,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spridningsdiagram",
@@ -294,7 +364,16 @@
       {
        "sv": "Spridningsdiagrammet visar att långa personer ofta har stora fötter.",
        "ja": "この{散布図|さんぷず}から、{背|せ}の{高|たか}い{人|ひと}は{足|あし}が{大|おお}きいことが{多|おお}いとわかります。"
+      },
+      {
+       "sv": "I spridningsdiagrammet ligger punkterna utspridda utan något mönster.",
+       "ja": "その{散布図|さんぷず}では、{点|てん}がまとまった{形|かたち}にならずに{散|ち}らばっています。"
       }
+     ],
+     "collocations": [
+      "rita ett spridningsdiagram",
+      "punkterna i spridningsdiagrammet",
+      "ett spridningsdiagram över"
      ],
      "explanation": {
       "sv": "I ett spridningsdiagram står varje punkt för en person eller en sak. Punktens plats visar två värden samtidigt: ett på axeln som går åt sidan och ett på axeln som går uppåt. Om punkterna bildar ett mönster, till exempel går uppåt åt höger, kan det finnas ett samband mellan värdena.",
@@ -308,7 +387,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämpa-sig",
@@ -335,7 +418,16 @@
       {
        "sv": "Ett linjediagram lämpar sig bra för att visa förändringar.",
        "ja": "{折|お}れ{線|せん}グラフは、{変化|へんか}を{示|しめ}すのに{向|む}いています。"
+      },
+      {
+       "sv": "Ett cirkeldiagram lämpar sig inte för att visa förändringar över tid.",
+       "ja": "{円|えん}グラフは、{時間|じかん}による{変化|へんか}を{示|しめ}すのには{向|む}いていません。"
       }
+     ],
+     "collocations": [
+      "lämpa sig för",
+      "lämpa sig bra för att",
+      "lämpa sig illa för"
      ],
      "explanation": {
       "sv": "Lämpa sig betyder att något passar bra för ett visst syfte. Man säger ofta att något lämpar sig för något eller lämpar sig bra för att göra något. Uttrycket är lite formellt. I vardagen säger man oftare passa.",
@@ -352,7 +444,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

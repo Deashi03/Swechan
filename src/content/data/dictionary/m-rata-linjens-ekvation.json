@@ -80,7 +80,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.graf",
@@ -115,7 +119,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.graf.2",
@@ -140,9 +145,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räta-linjens-ekvation",
@@ -163,8 +173,21 @@
       {
        "sv": "Räta linjens ekvation skrivs ofta y = k · x + m.",
        "ja": "{直線|ちょくせん}の{式|しき}は、よく y = k · x + m と{書|か}かれます。"
+      },
+      {
+       "sv": "Ta fram räta linjens ekvation för linjen genom (0, 1) och (2, 5).",
+       "ja": "(0, 1) と (2, 5) を{通|とお}る{直線|ちょくせん}の{式|しき}を{求|もと}めなさい。"
       }
      ],
+     "collocations": [
+      "ta fram räta linjens ekvation",
+      "skriva räta linjens ekvation",
+      "räta linjens ekvation på formen y = kx + m"
+     ],
+     "usageNote": {
+      "sv": "Räta betyder här raka. Ordformen räta finns nästan bara kvar i matematiken.",
+      "ja": "ここでの「räta」は「raka（まっすぐな）」という{意味|いみ}です。この{形|かたち}は、ほとんど{数学|すうがく}にしか{残|のこ}っていません。"
+     },
      "explanation": {
       "sv": "Räta linjens ekvation är y = k · x + m. Med den kan man räkna ut y för varje x, och alla punkter som man får ligger på samma raka linje. Talet k visar hur mycket linjen lutar, och talet m visar var linjen går genom y-axeln. I Japan skriver man ofta samma sak som y = ax + b.",
       "ja": "{直線|ちょくせん}の{式|しき}は y = k · x + m です。これを{使|つか}うと、どの x についても y を{計算|けいさん}でき、{得|え}られた{点|てん}はすべて{同|おな}じ{直線|ちょくせん}の{上|うえ}にあります。k は{直線|ちょくせん}の{傾|かたむ}きを、m は{直線|ちょくせん}が y{軸|じく}と{交|まじ}わる{位置|いち}を{表|あらわ}します。{日本|にほん}では{同|おな}じ{式|しき}を y = ax + b と{書|か}くことが{多|おお}いです。"
@@ -177,7 +200,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.k-värde",
@@ -203,7 +230,16 @@
       {
        "sv": "Linjen y = 3x + 1 har k-värdet 3.",
        "ja": "{直線|ちょくせん} y = 3x + 1 の k の{値|あたい}は 3 です。"
+      },
+      {
+       "sv": "Om k-värdet är negativt går linjen nedåt åt höger.",
+       "ja": "k の{値|あたい}が{負|ふ}なら、{直線|ちょくせん}は{右下|みぎさ}がりになります。"
       }
+     ],
+     "collocations": [
+      "ett positivt k-värde",
+      "ett negativt k-värde",
+      "räkna ut k-värdet"
      ],
      "explanation": {
       "sv": "I räta linjens ekvation y = k · x + m kallas talet framför x för k-värdet. Om k-värdet är stort lutar linjen mycket. Om det är positivt går linjen uppåt åt höger, och om det är negativt går den nedåt. I Japan motsvarar det talet a i y = ax + b.",
@@ -217,7 +253,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.m-värde",
@@ -243,7 +283,16 @@
       {
        "sv": "Linjen y = 3x + 1 har m-värdet 1.",
        "ja": "{直線|ちょくせん} y = 3x + 1 の m の{値|あたい}は 1 です。"
+      },
+      {
+       "sv": "Du ser m-värdet där linjen går genom y-axeln.",
+       "ja": "{直線|ちょくせん}が y{軸|じく}を{通|とお}るところで、m の{値|あたい}がわかります。"
       }
+     ],
+     "collocations": [
+      "m-värdet är noll",
+      "ett negativt m-värde",
+      "se m-värdet i grafen"
      ],
      "explanation": {
       "sv": "I räta linjens ekvation y = k · x + m är m-värdet det tal som står ensamt. Det visar var linjen går genom y-axeln, alltså vad y är när x är noll. Om m-värdet är noll går linjen genom origo. I Japan motsvarar det talet b i y = ax + b.",
@@ -257,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värdetabell",
@@ -283,7 +336,16 @@
       {
        "sv": "Gör en värdetabell innan du ritar grafen.",
        "ja": "グラフをかく{前|まえ}に、{対応表|たいおうひょう}を{作|つく}りなさい。"
+      },
+      {
+       "sv": "I värdetabellen ser man att y ökar med 50 för varje vecka.",
+       "ja": "{対応表|たいおうひょう}を{見|み}ると、{一週間|いっしゅうかん}ごとに y が 50 ずつ{増|ふ}えることがわかります。"
       }
+     ],
+     "collocations": [
+      "göra en värdetabell",
+      "fylla i en värdetabell",
+      "en värdetabell med tre värden"
      ],
      "explanation": {
       "sv": "En värdetabell har två rader: en för x och en för y. Man väljer några x, till exempel 0, 1 och 2, sätter in dem och räknar ut y. Sedan kan man pricka in talparen i ett koordinatsystem och rita grafen.",
@@ -297,7 +359,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stämma",
@@ -326,6 +392,10 @@
        "ja": "{答|こた}えは{解答|かいとう}と{合|あ}っています。"
       }
      ],
+     "explanation": {
+      "sv": "Man säger att ett svar, en uppgift eller en räkning stämmer när den är rätt, och ”Det stämmer” betyder ungefär att något är sant. Man säger också att något stämmer med något annat, till exempel med facit.",
+      "ja": "{答|こた}えや{情報|じょうほう}、{計算|けいさん}が{正|ただ}しいとき「stämmer」と{言|い}い、「Det stämmer」は「そのとおり」という{意味|いみ}です。「{答|こた}えが{解答|かいとう}と{合|あ}う」のように、「stämma med（〜と{合|あ}う）」の{形|かたち}でも{使|つか}います。"
+     },
      "labelSv": "vara rätt",
      "frame": {
       "subject": "Svaret"
@@ -336,7 +406,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.stämma.2",
@@ -362,9 +433,65 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.stämma.3",
+     "ja": "（{裁判所|さいばんしょ}に）{訴|うった}える",
+     "defSv": "Gå till domstol mot någon för att få pengar eller få rätt.",
+     "defJa": "お{金|かね}を{得|え}たり{正|ただ}しさを{認|みと}めてもらったりするために、{誰|だれ}かを{裁判所|さいばんしょ}に{訴|うった}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon stämde företaget och fick 50 000 kronor.",
+       "ja": "{彼女|かのじょ}はその{会社|かいしゃ}を{訴|うった}えて、5{万|まん}クローナを{受|う}け{取|と}りました。"
+      }
+     ],
+     "labelSv": "domstol",
+     "tags": [
+      "juridik",
+      "domstol"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
+    },
+    {
+     "id": "s.stämma.4",
+     "ja": "（{会|あ}う{約束|やくそく}を）する",
+     "defSv": "Bestämma en tid och en plats där man ska träffas.",
+     "defJa": "{会|あ}う{時間|じかん}と{場所|ばしょ}を{決|き}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi stämde träff vid stationen klockan sju.",
+       "ja": "{私|わたし}たちは 7 {時|じ}に{駅|えき}で{会|あ}う{約束|やくそく}をしました。"
+      }
+     ],
+     "labelSv": "träff",
+     "usageNote": {
+      "sv": "Används nästan bara i uttrycken stämma träff och stämma möte.",
+      "ja": "ほとんど「stämma träff」「stämma möte（{会|あ}う{約束|やくそく}をする）」の{形|かたち}でしか{使|つか}いません。"
+     },
+     "tags": [
+      "vardag",
+      "träffas"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 4
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.stämma.1"
+   }
   }
  ]
 }

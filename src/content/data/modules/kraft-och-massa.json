@@ -1,11 +1,11 @@
 {
  "id": "m.kraft-och-massa",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Kraft och massa",
  "titleJa": "{力|ちから}と{質量|しつりょう}",
- "descriptionSv": "Kraft och massa: kraft, newton, massa, tyngd, vikt, tyngdkraft, normalkraft, friktion, luftmotstånd, resulterande kraft, fjäder, dynamometer, våg, väga, halka, fallskärm och tyngdlöshet.",
- "descriptionJa": "{力|ちから}と{質量|しつりょう}：{力|ちから}、ニュートン、{質量|しつりょう}、{重|おも}さ、{重量|じゅうりょう}、{重力|じゅうりょく}、{垂直抗力|すいちょくこうりょく}、{摩擦|まさつ}、{空気抵抗|くうきていこう}、{合力|ごうりょく}、ばね、ばねばかり、はかり、{重|おも}さを{量|はか}る、すべる、パラシュート、{無重力|むじゅうりょく}{状態|じょうたい}。",
+ "descriptionSv": "Lär dig skilja mellan massa, tyngd och vikt, mäta krafter i newton med en dynamometer och förklara hur friktion, luftmotstånd och normalkraft påverkar det som ligger still eller rör sig.",
+ "descriptionJa": "{質量|しつりょう}、{重|おも}さ（{重力|じゅうりょく}）、{日常語|にちじょうご}の「{重|おも}さ」の{違|ちが}いを{学|まな}び、ばねばかりで{力|ちから}をニュートン{単位|たんい}で{測|はか}ります。また、{摩擦|まさつ}、{空気抵抗|くうきていこう}、{垂直抗力|すいちょくこうりょく}が、{止|と}まっている{物|もの}や{動|うご}いている{物|もの}にどうはたらくかを{説明|せつめい}します。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -91,7 +91,7 @@
   "titleSv": "Majas fysikläxa",
   "paragraphs": [
    "Maja går i åttan och har läxa i fysik. Hon ska förklara skillnaden mellan massa och tyngd. Hennes pappa ställer en påse mjöl på vågen. – Den väger två kilo, säger han. – Ja, men i fysiken säger man att massan är två kilogram, svarar Maja.",
-   "Maja har lånat en dynamometer från skolan. Den har en fjäder inuti. Hon hänger påsen på kroken, och fjädern blir längre. Dynamometern visar ungefär 20 newton. – Det är påsens tyngd, alltså den kraft som tyngdkraften drar med, förklarar hon. I vardagen säger man ofta vikt om både massa och tyngd.",
+   "Maja har lånat en dynamometer från skolan. Den har en fjäder inuti. Hon hänger påsen på kroken, och fjädern blir längre. Dynamometern visar ungefär 20 newton. – Det är påsens tyngd, alltså hur hårt tyngdkraften drar i påsen, förklarar hon. I vardagen säger man ofta vikt om både massa och tyngd.",
    "Sedan ställer hon påsen på bordet. Tyngdkraften drar påsen nedåt, och bordet trycker uppåt med en normalkraft. Krafterna är lika stora, så den resulterande kraften blir noll och påsen ligger still.",
    "Maja skjuter en låda över golvet. Det går tungt, för friktionen bromsar. På isen utanför huset halkar man lätt, eftersom friktionen är liten där.",
    "Till sist tittar de på en film. En fallskärm gör att en människa faller långsamt, tack vare stort luftmotstånd. I en rymdstation svävar människorna i tyngdlöshet. – Men deras massa är densamma som på jorden, säger Maja."
@@ -162,9 +162,18 @@
    }
   ],
   "factSources": [
-   "Tyngden av 1 kg nära jordytan är ungefär 9,8 N; 2 kg mjöl ≈ 20 N.",
-   "Astronauter i en rymdstation svävar eftersom stationen faller fritt runt jorden; massan är oförändrad.",
-   "Ett föremål med massan 100 g har tyngden cirka 1 N."
+   {
+    "text": "Tyngdkraften på 1 kg nära jordytan är ungefär 9,8 N. Därför har 2 kg mjöl tyngden ungefär 20 N, och 100 g har tyngden ungefär 1 N.",
+    "source": "Nationalencyklopedin, uppslagen ”newton” och ”tyngdacceleration”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Astronauter i en rymdstation svävar eftersom stationen och allt i den faller fritt runt jorden. Deras massa är densamma som på jorden.",
+    "source": "NASA, ”What Is Microgravity?”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +184,6 @@
    "Skulle du vilja uppleva tyngdlöshet?",
    "Säger man vikt, massa eller tyngd på ditt språk?"
   ]
- }
+ },
+ "standard": 2
 }

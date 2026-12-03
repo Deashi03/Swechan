@@ -1,11 +1,11 @@
 {
  "id": "m.punkter-och-axlar",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Punkter och axlar",
  "titleJa": "{点|てん}と{軸|じく}",
- "descriptionSv": "Punkter och axlar: punkt, koordinat, åt höger, åt vänster, ruta, x-koordinat, y-koordinat, talpar, pricka in, markera, kryss, avstånd, mittpunkt, spegelbild, spegla och symmetrisk.",
- "descriptionJa": "{点|てん}と{軸|じく}：{点|てん}、{座標|ざひょう}、{右|みぎ}へ、{左|ひだり}へ、マス、x{座標|ざひょう}、y{座標|ざひょう}、{数|かず}の{組|くみ}、{点|てん}を{書|か}き{込|こ}む、{印|しるし}をつける、バツ{印|じるし}、{距離|きょり}、{中点|ちゅうてん}、{鏡像|きょうぞう}、{対称|たいしょう}に{移|うつ}す、{左右対称|さゆうたいしょう}の。",
+ "descriptionSv": "Lär dig ange var en punkt ligger med två koordinater, pricka in punkter i ett koordinatsystem och spegla dem i en axel.",
+ "descriptionJa": "{二|ふた}つの{座標|ざひょう}で{点|てん}の{位置|いち}を{表|あらわ}し、{座標系|ざひょうけい}に{点|てん}を{書|か}き{込|こ}んだり、{軸|じく}に{関|かん}して{対称|たいしょう}に{移|うつ}したりできるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
@@ -86,10 +86,10 @@
  "reading": {
   "titleSv": "Skatten på det rutade pappret",
   "paragraphs": [
-   "Kenta och hans dotter Aiko leker ett spel på rutat papper. Aiko har ritat ett koordinatsystem och gömt en skatt i en punkt. Kenta ska gissa var skatten ligger.",
-   "– Varje punkt har två koordinater, säger Aiko. Först kommer x-koordinaten och sedan y-koordinaten. Du ska säga ett talpar, till exempel (2, 5).",
-   "Kenta gissar (3, 4). Aiko prickar in punkten och markerar den med ett kryss. – Fel! Gå två rutor åt höger, inte åt vänster, och en ruta upp, säger hon. Avståndet till skatten är inte så stort.",
-   "Kenta gissar igen. Nu säger han (5, 5), och det stämmer. Aiko ritar en liten skattkista i punkten. Sedan vill hon visa en sak till. Hon ritar en punkt i (−5, 5), på andra sidan y-axeln.",
+   "Kenta och hans dotter Yuki leker ett spel på rutat papper. Yuki har ritat ett koordinatsystem och gömt en skatt i en punkt. Kenta ska gissa var skatten ligger.",
+   "– Varje punkt har två koordinater, säger Yuki. Först kommer x-koordinaten och sedan y-koordinaten. Du ska säga ett talpar, till exempel (2, 5).",
+   "Kenta gissar (3, 4). Yuki prickar in punkten och markerar den med ett kryss. – Fel! Gå två rutor åt höger, inte åt vänster, och en ruta upp, säger hon. Avståndet till skatten är inte så stort.",
+   "Kenta gissar igen. Nu säger han (5, 5), och det stämmer. Yuki ritar en liten skattkista i punkten. Sedan vill hon visa en sak till. Hon ritar en punkt i (−5, 5), på andra sidan y-axeln.",
    "– Jag har speglat skatten i y-axeln, säger hon. Den nya punkten är en spegelbild av den gamla, och bilden blir symmetrisk. Mittpunkten mellan de två punkterna är (0, 5), och den ligger precis på y-axeln. Kenta skrattar: – Nu har vi två skatter!"
   ],
   "questions": [
@@ -97,7 +97,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ritar Aiko?",
+    "promptSv": "Vad ritar Yuki?",
     "options": [
      "En karta över staden",
      "Ett hus",
@@ -105,8 +105,8 @@
      "En klocka"
     ],
     "correctIndex": 2,
-    "explanationSv": "Aiko har ritat ett koordinatsystem och gömt en skatt i en punkt.",
-    "explanationJa": "アイコは{座標系|ざひょうけい}をかきました。"
+    "explanationSv": "Yuki har ritat ett koordinatsystem och gömt en skatt i en punkt.",
+    "explanationJa": "ユキは{座標系|ざひょうけい}をかきました。"
    },
    {
     "kind": "choice",
@@ -127,7 +127,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Aiko när Kenta har gissat (3, 4)?",
+    "promptSv": "Vad gör Yuki när Kenta har gissat (3, 4)?",
     "options": [
      "Hon tar bort koordinatsystemet",
      "Hon ger honom skatten",
@@ -135,7 +135,7 @@
      "Hon byter till ett nytt papper"
     ],
     "correctIndex": 2,
-    "explanationSv": "Aiko prickar in punkten och markerar den med ett kryss.",
+    "explanationSv": "Yuki prickar in punkten och markerar den med ett kryss.",
     "explanationJa": "{点|てん}を{書|か}き{込|こ}んで、バツ{印|じるし}をつけます。"
    },
    {
@@ -156,9 +156,6 @@
     "explanationSv": "Hon ritar en punkt i (−5, 5), på andra sidan y-axeln.",
     "explanationJa": "y{軸|じく}の{反対側|はんたいがわ}にあります。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {
@@ -167,7 +164,8 @@
    "Har du spelat något spel där man gissar koordinater?",
    "Hur förklarar du vägen till ditt hem: åt höger, åt vänster, hur många kvarter?",
    "Vad är symmetriskt i ditt hem eller i din stad?",
-   "Var i vardagen behöver man koordinater, till exempel i en karta i mobilen?"
+   "Var i vardagen behöver man koordinater, till exempel på en karta i mobilen?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.dopplereffekten",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Dopplereffekten",
  "titleJa": "ドップラー{効果|こうか}",
- "descriptionSv": "Dopplereffekten: ambulans, siren, utryckningsfordon, närma sig, avlägsna sig, passera, susa, tonhöjd, dopplereffekt, perrong, hastighet, radar, fartkontroll, väderradar, ultraljud, rödförskjutning, ljudvall och överljudsknall.",
- "descriptionJa": "ドップラー{効果|こうか}：{救急車|きゅうきゅうしゃ}、サイレン、{緊急車両|きんきゅうしゃりょう}、{近|ちか}づく、{遠|とお}ざかる、{通|とお}り{過|す}ぎる、ビューと{音|おと}を{立|た}てる、{音|おと}の{高|たか}さ、ドップラー{効果|こうか}、ホーム、{速度|そくど}、レーダー、スピード{違反|いはん}の{取|と}り{締|し}まり、{気象|きしょう}レーダー、{超音波|ちょうおんぱ}{検査|けんさ}、{赤方偏移|せきほうへんい}、{音|おと}の{壁|かべ}、ソニックブーム。",
+ "descriptionSv": "Lär dig varför en siren låter ljusare när ambulansen kommer och mörkare när den åker iväg, och hur samma effekt används i radar, i sjukvården och av astronomer.",
+ "descriptionJa": "{救急車|きゅうきゅうしゃ}が{近|ちか}づくときはサイレンが{高|たか}く、{遠|とお}ざかるときは{低|ひく}く{聞|き}こえる{理由|りゆう}を{学|まな}びます。{同|おな}じ{効果|こうか}がレーダー、{医療|いりょう}、{天文学|てんもんがく}でどのように{使|つか}われているかもわかります。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -97,9 +97,9 @@
   "paragraphs": [
    "Yuki står på perrongen och väntar på pendeltåget. Plötsligt hör hon en siren. En ambulans närmar sig på gatan bakom stationen, och sedan kommer en brandbil. Bilarna kör åt sidan för utryckningsfordonen.",
    "När ambulansen passerar och sedan avlägsnar sig, hör Yuki att sirenen byter ton. Först låter den ljusare, sedan plötsligt mörkare. Strax efter susar ett godståg förbi utan att stanna, och samma sak händer med ljudet från tåget.",
-   "Det här kallas dopplereffekten. När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden stiger. När den åker bort blir våglängden längre, och tonhöjden sjunker. Ju högre hastighet, desto större blir skillnaden.",
+   "Det här kallas dopplereffekten. När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden blir högre. När den åker bort blir våglängden längre, och tonhöjden blir lägre. Ju högre hastighet, desto större blir skillnaden.",
    "Dopplereffekten används i många apparater. Polisen använder radar vid fartkontroller, och väderradarn visar hur regnet rör sig. På sjukhuset använder man ultraljud för att se hur fort blodet strömmar. Astronomer ser rödförskjutning i ljuset från stjärnor som rör sig bort från oss.",
-   "Om ett flygplan flyger lika fort som ljudet, hinner ljudvågorna inte komma bort från planet. Planet måste bryta ljudvallen, och på marken hör man en överljudsknall. Därför får plan inte flyga fortare än ljudet över städer."
+   "Om ett flygplan flyger lika fort som ljudet, hinner ljudvågorna inte komma bort från planet. När planet flyger ännu fortare har det brutit ljudvallen, och på marken hör man en överljudsknall när planet passerar. Därför får vanliga plan inte flyga fortare än ljudet över land."
   ],
   "questions": [
    {
@@ -136,7 +136,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "cause",
-    "promptSv": "Varför stiger tonhöjden när ljudkällan kommer närmare?",
+    "promptSv": "Varför blir tonhöjden högre när ljudkällan kommer närmare?",
     "options": [
      "Ljudet blir starkare",
      "Ljudkällan blir större",
@@ -144,7 +144,7 @@
      "Ljudvågorna trycks ihop"
     ],
     "correctIndex": 3,
-    "explanationSv": "När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden stiger.",
+    "explanationSv": "När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden blir högre.",
     "explanationJa": "{音波|おんぱ}が{押|お}し{縮|ちぢ}められるからです。"
    },
    {
@@ -160,18 +160,43 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Flygplan får flyga fortare än ljudet över städer.",
+    "statementSv": "Vanliga plan får flyga fortare än ljudet över land.",
     "correct": false,
-    "explanationSv": "Därför får plan inte flyga fortare än ljudet över städer.",
-    "explanationJa": "{都市|とし}の{上空|じょうくう}では{禁止|きんし}されています。"
+    "explanationSv": "Därför får vanliga plan inte flyga fortare än ljudet över land.",
+    "explanationJa": "{陸|りく}の{上空|じょうくう}では{禁止|きんし}されています。"
    }
   ],
   "factSources": [
-   "Dopplereffekten är uppkallad efter den österrikiske fysikern Christian Doppler, som beskrev den 1842 (Nationalencyklopedin, dopplereffekt).",
-   "Ljudvallen bröts första gången 1947 av Bell X-1 (Nationalencyklopedin, ljudvallen).",
-   "Civil överljudsflygning över land är förbjuden i bl.a. USA och EU på grund av överljudsknallar (Transportstyrelsen; FAA).",
-   "Rödförskjutning hos galaxer visar att universum expanderar (Nationalencyklopedin, rödförskjutning).",
-   "Svenska utryckningsfordon har blå ljus; i Japan är de röda (Transportstyrelsen; 道路運送車両法)."
+   {
+    "text": "Dopplereffekten är uppkallad efter den österrikiske fysikern Christian Doppler, som beskrev den år 1842.",
+    "source": "Nationalencyklopedin, uppslaget ”dopplereffekt”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ett flygplan bröt ljudvallen för första gången år 1947. Det var det amerikanska försöksplanet Bell X-1.",
+    "source": "Nationalencyklopedin, uppslaget ”ljudvallen”; NASA, ”Bell X-1”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Civila plan får inte flyga fortare än ljudet över land i bland annat USA och EU, på grund av överljudsknallarna.",
+    "source": "Federal Aviation Administration (14 CFR 91.817); Transportstyrelsen",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Nästan alla avlägsna galaxer har rödförskjutning, och det visar att universum utvidgar sig.",
+    "source": "Nationalencyklopedin, uppslaget ”rödförskjutning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Utryckningsfordon i Sverige har blåa varningsljus; i Japan är de röda.",
+    "source": "Transportstyrelsen, om utryckningsfordon; 道路運送車両の保安基準 (Japan)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,7 +205,8 @@
    "Har du märkt att en siren byter ton när den åker förbi?",
    "Hur låter ett tåg som susar förbi en perrong?",
    "Var i vardagen används radar och ultraljud?",
-   "Vad tycker du om att plan inte får flyga fortare än ljudet över städer?"
+   "Vad tycker du om att vanliga plan inte får flyga fortare än ljudet över land?"
   ]
- }
+ },
+ "standard": 2
 }

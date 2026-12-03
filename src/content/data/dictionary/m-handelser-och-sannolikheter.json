@@ -125,7 +125,15 @@
       {
        "sv": "Komplementhändelsen till ”sexa” är ”inte sexa”.",
        "ja": "「6が{出|で}る」の{余事象|よじしょう}は「6が{出|で}ない」です。"
+      },
+      {
+       "sv": "Om sannolikheten för regn är 0,7 har komplementhändelsen sannolikheten 0,3.",
+       "ja": "{雨|あめ}の{確率|かくりつ}が0.7なら、{余事象|よじしょう}の{確率|かくりつ}は0.3です。"
       }
+     ],
+     "collocations": [
+      "komplementhändelsen till A",
+      "sannolikheten för komplementhändelsen"
      ],
      "explanation": {
       "sv": "Komplementhändelsen är motsatsen till en händelse: allt som kan hända utom just den händelsen. En händelse och dess komplementhändelse har tillsammans sannolikheten 1. Därför är det ofta lättare att räkna ut 1 minus sannolikheten för komplementhändelsen, till exempel för ”minst en sexa på tre kast”.",
@@ -139,7 +147,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.osannolik",
@@ -164,7 +176,16 @@
       {
        "sv": "Det är osannolikt att det snöar i juli.",
        "ja": "7{月|がつ}に{雪|ゆき}が{降|ふ}ることは、まずありません。"
+      },
+      {
+       "sv": "En så osannolik händelse inträffar kanske en gång på tusen år.",
+       "ja": "そんなにありそうもない{出来事|できごと}は、{千年|せんねん}に{一度|いちど}{起|お}こるかどうかです。"
       }
+     ],
+     "labelSv": "inte trolig",
+     "collocations": [
+      "det är osannolikt att",
+      "högst osannolikt"
      ],
      "explanation": {
       "sv": "Osannolik betyder att chansen är liten, men inte noll. Något som är osannolikt kan alltså ändå hända. Man säger ofta det är osannolikt att … eller högst osannolikt. Motsatsen är sannolik.",
@@ -176,9 +197,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.osannolik.2",
+     "ja": "{信|しん}じられないほどの",
+     "defSv": "Så stor eller konstig att det är svårt att tro.",
+     "defJa": "{信|しん}じるのが{難|むずか}しいほど、{大|おお}きい、または{不思議|ふしぎ}な。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han hade en osannolik tur och vann två gånger samma dag.",
+       "ja": "{彼|かれ}は{信|しん}じられないほど{運|うん}がよく、{同|おな}じ{日|ひ}に2{回|かい}{勝|か}ちました。"
+      }
+     ],
+     "labelSv": "otrolig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trolig",
@@ -207,6 +252,10 @@
        "ja": "{午後|ごご}は{雨|あめ}になりそうです。"
       }
      ],
+     "explanation": {
+      "sv": "Trolig betyder att något nog kommer att hända eller nog är sant. Det är starkare än möjlig men svagare än säker. Man säger ofta: Det är troligt att det regnar i morgon.",
+      "ja": "「trolig」は、たぶん{起|お}こる、またはたぶん{本当|ほんとう}だという{意味|いみ}です。「möjlig（ありうる）」より{強|つよ}く、「säker（{確実|かくじつ}な）」より{弱|よわ}い{言葉|ことば}です。「Det är troligt att det regnar i morgon（{明日|あした}はたぶん{雨|あめ}だ）」のようによく{言|い}います。"
+     },
      "tags": [
       "matematik",
       "sannolikhet"
@@ -215,7 +264,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.femtio-femtio",
@@ -238,6 +291,10 @@
        "ja": "{私|わたし}たちが{勝|か}つ{可能性|かのうせい}は、まあ{五分五分|ごぶごぶ}でしょう。"
       }
      ],
+     "explanation": {
+      "sv": "Femtio-femtio betyder att båda möjligheterna är lika troliga, som när man singlar slant. Man kan också dela något femtio-femtio, alltså hälften var. Uttrycket är vardagligt.",
+      "ja": "「femtio-femtio」は、コインを{投|な}げるときのように、どちらの{可能性|かのうせい}も{同|おな}じだという{意味|いみ}です。{何|なに}かを{半分|はんぶん}ずつ{分|わ}けることも「dela femtio-femtio」と{言|い}います。くだけた{言|い}い{方|かた}です。"
+     },
      "register": "informal",
      "tags": [
       "matematik",
@@ -247,7 +304,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.de-stora-talens-lag",
@@ -268,7 +329,15 @@
       {
        "sv": "Enligt de stora talens lag blir andelen krona nära hälften efter tusen kast.",
        "ja": "{大数|たいすう}の{法則|ほうそく}によれば、1000{回|かい}{投|な}げると{表|おもて}の{割合|わりあい}は{半分|はんぶん}に{近|ちか}くなります。"
+      },
+      {
+       "sv": "De stora talens lag förklarar varför spelbolagen i längden får in mer pengar än de betalar ut.",
+       "ja": "{大数|たいすう}の{法則|ほうそく}は、ギャンブルの{会社|かいしゃ}が{長|なが}い{目|め}で{見|み}ると、{払|はら}うより{多|おお}くのお{金|かね}を{得|え}る{理由|りゆう}を{説明|せつめい}します。"
       }
+     ],
+     "collocations": [
+      "enligt de stora talens lag",
+      "de stora talens lag säger att"
      ],
      "explanation": {
       "sv": "De stora talens lag säger att slumpen jämnar ut sig när man gör många försök. Om man singlar slant tio gånger kan man få krona sju gånger. Men efter tiotusen kast ligger andelen krona mycket nära 50 procent. Lagen säger inget om nästa enskilda kast.",
@@ -282,7 +351,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

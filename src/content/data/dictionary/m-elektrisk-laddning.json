@@ -24,6 +24,10 @@
       {
        "sv": "På vintern får man ofta statisk elektricitet i håret.",
        "ja": "{冬|ふゆ}は、{髪|かみ}によく{静電気|せいでんき}が{起|お}きます。"
+      },
+      {
+       "sv": "Statisk elektricitet kan skada små delar inne i en dator.",
+       "ja": "{静電気|せいでんき}は、コンピューターの{中|なか}の{小|ちい}さな{部品|ぶひん}を{傷|いた}めることがあります。"
       }
      ],
      "explanation": {
@@ -36,9 +40,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få statisk elektricitet",
+      "statisk elektricitet i håret",
+      "ladda upp med statisk elektricitet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ballong",
@@ -106,6 +119,10 @@
       {
        "sv": "En positiv laddning attraherar en negativ laddning.",
        "ja": "プラスの{電荷|でんか}は、マイナスの{電荷|でんか}を{引|ひ}きつけます。"
+      },
+      {
+       "sv": "Järnbitarna attraherades av magneten och fastnade på den.",
+       "ja": "{鉄|てつ}のかけらは{磁石|じしゃく}に{引|ひ}きつけられて、くっつきました。"
       }
      ],
      "explanation": {
@@ -123,7 +140,16 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "fysik"
+     "labelSv": "fysik",
+     "collocations": [
+      "attrahera varandra",
+      "attraheras av en magnet"
+     ],
+     "usageNote": {
+      "sv": "Motsatsen är repellera, att trycka bort. Olika laddningar attraherar varandra, lika laddningar repellerar varandra.",
+      "ja": "{反対|はんたい}は「repellera（{反発|はんぱつ}する）」です。{異|こと}なる{電荷|でんか}は{引|ひ}きつけ{合|あ}い、{同|おな}じ{電荷|でんか}は{反発|はんぱつ}し{合|あ}います。"
+     },
+     "order": 1
     },
     {
      "id": "s.attrahera.2",
@@ -140,9 +166,14 @@
      "labelSv": "locka",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.repellera",
@@ -169,6 +200,10 @@
       {
        "sv": "Två negativa laddningar repellerar varandra.",
        "ja": "{二|ふた}つのマイナスの{電荷|でんか}は、{互|たが}いに{反発|はんぱつ}し{合|あ}います。"
+      },
+      {
+       "sv": "Två nordpoler repellerade varandra så starkt att magneterna hoppade isär.",
+       "ja": "{二|ふた}つのN{極|きょく}が{強|つよ}く{反発|はんぱつ}し{合|あ}って、{磁石|じしゃく}がぱっと{離|はな}れました。"
       }
      ],
      "explanation": {
@@ -185,9 +220,50 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "fysik",
+     "collocations": [
+      "repellera varandra",
+      "lika laddningar repellerar"
+     ],
+     "usageNote": {
+      "sv": "Motsatsen är attrahera, att dra till sig.",
+      "ja": "{反対|はんたい}は「attrahera（{引|ひ}きつける）」です。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.repellera.2",
+     "ja": "（{水|みず}や{虫|むし}を）はじく、{寄|よ}せつけない",
+     "defSv": "Hålla något borta, till exempel vatten eller insekter.",
+     "defJa": "{水|みず}や{虫|むし}などを{寄|よ}せつけない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jackans tyg repellerar vatten.",
+       "ja": "そのジャケットの{生地|きじ}は{水|みず}をはじきます。"
+      },
+      {
+       "sv": "Medlet repellerar mygg i flera timmar.",
+       "ja": "その{薬|くすり}は{何時間|なんじかん}も{蚊|か}を{寄|よ}せつけません。"
+      }
+     ],
+     "labelSv": "hålla borta",
+     "collocations": [
+      "repellera vatten",
+      "repellera mygg"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.få-en-stöt",
@@ -231,7 +307,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jorda",
@@ -259,6 +339,10 @@
       {
        "sv": "Tvättmaskinen måste vara jordad.",
        "ja": "{洗濯機|せんたくき}はアースしておかなければなりません。"
+      },
+      {
+       "sv": "Elektrikern jordade det nya elementet i badrummet.",
+       "ja": "{電気工事士|でんきこうじし}は、{浴室|よくしつ}の{新|あたら}しいヒーターをアースしました。"
       }
      ],
      "explanation": {
@@ -271,9 +355,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "jordat uttag",
+      "vara jordad",
+      "jorda en apparat"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elektroskop",
@@ -299,6 +392,10 @@
       {
        "sv": "Bladen i elektroskopet gick isär när läraren höll fram ballongen.",
        "ja": "{先生|せんせい}が{風船|ふうせん}を{近|ちか}づけると、{検電器|けんでんき}の{箔|はく}が{開|ひら}きました。"
+      },
+      {
+       "sv": "Med ett elektroskop kan man se om kammen har laddning.",
+       "ja": "{検電器|けんでんき}を{使|つか}えば、くしに{電荷|でんか}があるかどうかがわかります。"
       }
      ],
      "explanation": {
@@ -311,9 +408,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bladen i elektroskopet",
+      "ladda ett elektroskop"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Coulombs-lag",
@@ -334,6 +439,10 @@
       {
        "sv": "Enligt Coulombs lag blir kraften mindre när avståndet blir större.",
        "ja": "クーロンの{法則|ほうそく}によると、{距離|きょり}が{大|おお}きくなるほど{力|ちから}は{小|ちい}さくなります。"
+      },
+      {
+       "sv": "Med Coulombs lag räknade vi ut kraften mellan två laddade kulor.",
+       "ja": "クーロンの{法則|ほうそく}を{使|つか}って、{帯電|たいでん}した{二|ふた}つの{球|たま}の{間|あいだ}の{力|ちから}を{計算|けいさん}しました。"
       }
      ],
      "explanation": {
@@ -346,9 +455,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "enligt Coulombs lag",
+      "räkna med Coulombs lag"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

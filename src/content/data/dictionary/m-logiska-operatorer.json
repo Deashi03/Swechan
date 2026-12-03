@@ -24,6 +24,10 @@
       {
        "sv": "”Det är mörkt och det regnar” är en konjunktion.",
        "ja": "「{暗|くら}くて、かつ{雨|あめ}が{降|ふ}っている」は{連言|れんげん}です。"
+      },
+      {
+       "sv": "Konjunktionen A ∧ B är falsk så snart en av delarna är falsk.",
+       "ja": "A ∧ Bという{連言|れんげん}は、どちらか{一方|いっぽう}が{偽|ぎ}なら{偽|ぎ}になります。"
       }
      ],
      "labelSv": "i logik",
@@ -38,7 +42,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "konjunktionen av A och B",
+      "konjunktionen är sann"
+     ]
     },
     {
      "id": "s.konjunktion.2",
@@ -97,6 +105,10 @@
       {
        "sv": "”Jag tar bussen eller cykeln” är en disjunktion.",
        "ja": "「バスか{自転車|じてんしゃ}で{行|い}く」は{選言|せんげん}です。"
+      },
+      {
+       "sv": "Disjunktionen A ∨ B är falsk bara när båda delarna är falska.",
+       "ja": "A ∨ Bという{選言|せんげん}は、{両方|りょうほう}が{偽|ぎ}のときだけ{偽|ぎ}になります。"
       }
      ],
      "explanation": {
@@ -109,9 +121,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "disjunktionen av A och B",
+      "disjunktionen är sann"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.negation",
@@ -137,6 +157,10 @@
       {
        "sv": "Negationen av ”lampan lyser” är ”lampan lyser inte”.",
        "ja": "「{電灯|でんとう}がついている」の{否定|ひてい}は「{電灯|でんとう}がついていない」です。"
+      },
+      {
+       "sv": "Om ett påstående är sant, är dess negation falsk.",
+       "ja": "ある{命題|めいだい}が{真|しん}なら、その{否定|ひてい}は{偽|ぎ}です。"
       }
      ],
      "explanation": {
@@ -149,9 +173,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "negationen av ett påstående",
+      "ta negationen av"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.implikation",
@@ -177,6 +209,10 @@
       {
        "sv": "”Om det regnar, så blir gatan blöt” är en implikation.",
        "ja": "「{雨|あめ}が{降|ふ}れば{道|みち}がぬれる」は{含意|がんい}です。"
+      },
+      {
+       "sv": "Implikationen är falsk bara när A är sant och B är falskt.",
+       "ja": "{含意|がんい}が{偽|ぎ}になるのは、Aが{真|しん}でBが{偽|ぎ}のときだけです。"
       }
      ],
      "labelSv": "i logik",
@@ -190,9 +226,44 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "implikationen A ⇒ B",
+      "implikationen gäller"
+     ],
+     "order": 2
+    },
+    {
+     "id": "s.implikation.2",
+     "ja": "（{予想|よそう}される）{影響|えいきょう}、{結果|けっか}",
+     "defSv": "Det som något leder till eller kan leda till, ofta i plural.",
+     "defJa": "{何|なに}かが{引|ひ}き{起|お}こす、または{引|ひ}き{起|お}こすかもしれないこと。ふつう{複数形|ふくすうけい}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Beslutet kan få stora implikationer för skolan.",
+       "ja": "その{決定|けってい}は{学校|がっこう}に{大|おお}きな{影響|えいきょう}を{与|あた}えるかもしれません。"
+      },
+      {
+       "sv": "Forskarna diskuterade vilka implikationer resultatet har.",
+       "ja": "{研究者|けんきゅうしゃ}たちは、その{結果|けっか}がどんな{影響|えいきょう}を{持|も}つかを{話|はな}し{合|あ}いました。"
+      }
+     ],
+     "labelSv": "följd",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 1,
+     "collocations": [
+      "få implikationer för"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ekvivalens",
@@ -218,6 +289,10 @@
       {
        "sv": "”Ett tal är jämnt om och endast om det är delbart med 2” är en ekvivalens.",
        "ja": "「{数|かず}が{偶数|ぐうすう}であるのは、2で{割|わ}り{切|き}れるときかつそのときにかぎる」は{同値|どうち}です。"
+      },
+      {
+       "sv": "För att visa en ekvivalens måste man visa implikationen åt båda hållen.",
+       "ja": "{同値|どうち}を{示|しめ}すには、{含意|がんい}を{両方向|りょうほうこう}について{示|しめ}さなければなりません。"
       }
      ],
      "explanation": {
@@ -230,9 +305,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en ekvivalens mellan A och B",
+      "visa en ekvivalens"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omvändning",
@@ -258,6 +341,10 @@
       {
        "sv": "Omvändningen av ”om det regnar, så är gatan blöt” är inte alltid sann.",
        "ja": "「{雨|あめ}が{降|ふ}れば{道|みち}がぬれる」の{逆|ぎゃく}は、いつも{正|ただ}しいとはかぎりません。"
+      },
+      {
+       "sv": "Omvändningen av ”om ett tal är delbart med 4, så är det jämnt” gäller inte: 6 är jämnt men inte delbart med 4.",
+       "ja": "「{数|かず}が4で{割|わ}り{切|き}れるなら、{偶数|ぐうすう}である」の{逆|ぎゃく}は{成|な}り{立|た}ちません。6は{偶数|ぐうすう}ですが、4では{割|わ}り{切|き}れません。"
       }
      ],
      "labelSv": "i logik",
@@ -271,9 +358,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "omvändningen av en implikation",
+      "omvändningen gäller inte"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sanningstabell",
@@ -299,6 +394,10 @@
       {
        "sv": "Sanningstabellen för ”A och B” har fyra rader.",
        "ja": "「AかつB」の{真理値表|しんりちひょう}は{四行|よんぎょう}あります。"
+      },
+      {
+       "sv": "Med tre påståenden får sanningstabellen åtta rader.",
+       "ja": "{命題|めいだい}が{三|みっ}つあると、{真理値表|しんりちひょう}は{八行|はちぎょう}になります。"
       }
      ],
      "explanation": {
@@ -311,9 +410,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra en sanningstabell",
+      "sanningstabellen för"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.antingen-eller",
@@ -346,9 +453,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Antingen eller betyder att bara ett av två alternativ gäller. Vanligt eller kan betyda att båda gäller, men antingen eller utesluter det. I logik skiljer man noga på de två.",
+      "ja": "「antingen eller」は、{二|ふた}つのうち{一|ひと}つだけが{当|あ}てはまるという{意味|いみ}です。{普通|ふつう}の「eller」は{両方|りょうほう}の{場合|ばあい}も{含|ふく}むことがありますが、「antingen eller」はそれを{除|のぞ}きます。{論理|ろんり}では、この{二|ふた}つをはっきり{区別|くべつ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

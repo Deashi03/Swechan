@@ -19,7 +19,15 @@
       {
        "sv": "Vi drar två kort utan återläggning.",
        "ja": "カードを{戻|もど}さずに2{枚|まい}{引|ひ}きます。"
+      },
+      {
+       "sv": "Om man drar utan återläggning blir det färre kort kvar efter varje gång.",
+       "ja": "{戻|もど}さずに{引|ひ}くと、{毎回|まいかい}{残|のこ}りのカードが{少|すく}なくなります。"
       }
+     ],
+     "collocations": [
+      "dra utan återläggning",
+      "med eller utan återläggning"
      ],
      "explanation": {
       "sv": "Utan återläggning betyder att det man har dragit inte läggs tillbaka. Då blir det färre saker kvar, och sannolikheten nästa gång ändras. Försöken är alltså inte oberoende. Om man i stället lägger tillbaka det man har dragit, är försöken oberoende.",
@@ -33,7 +41,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-rad",
@@ -56,15 +68,44 @@
        "ja": "そのチームは5{試合|しあい}{連続|れんぞく}で{勝|か}っています。"
       }
      ],
+     "labelSv": "efter varandra",
+     "explanation": {
+      "sv": "I rad betyder att samma sak händer flera gånger direkt efter varandra. Man säger till exempel tre gånger i rad eller fem dagar i rad. Om man står i rad står man i stället bredvid varandra på en linje.",
+      "ja": "「i rad」は、{同|おな}じことが{間|あいだ}をおかずに{何回|なんかい}も{続|つづ}くという{意味|いみ}です。「tre gånger i rad（3{回|かい}{続|つづ}けて）」「fem dagar i rad（5{日間|にちかん}{続|つづ}けて）」のように{言|い}います。「stå i rad」は、{一列|いちれつ}に{並|なら}んで{立|た}つという{意味|いみ}です。"
+     },
      "tags": [
       "matematik",
       "sannolikhet"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.i-rad.2",
+     "ja": "{一列|いちれつ}に（{並|なら}んで）",
+     "defSv": "Bredvid varandra på en linje.",
+     "defJa": "{横|よこ}に{一列|いちれつ}に{並|なら}んで。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen stod i rad och väntade på bussen.",
+       "ja": "{子|こ}どもたちは{一列|いちれつ}に{並|なら}んで、バスを{待|ま}っていました。"
+      }
+     ],
+     "labelSv": "på en linje",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rulett",
@@ -90,7 +131,15 @@
       {
        "sv": "Hon satsade på rött i ruletten.",
        "ja": "{彼女|かのじょ}はルーレットで{赤|あか}に{賭|か}けました。"
+      },
+      {
+       "sv": "Ruletten i Europa har 37 fack: talen 1 till 36 och nollan.",
+       "ja": "ヨーロッパのルーレットには、1から36までとゼロの、37のポケットがあります。"
       }
+     ],
+     "collocations": [
+      "spela rulett",
+      "satsa på rött i ruletten"
      ],
      "explanation": {
       "sv": "I rulett snurrar ett hjul med nummer, och en liten kula stannar till slut i ett av facken. Man kan satsa på ett nummer eller på rött eller svart. Hjulet har inget minne, så varje snurr är oberoende av det förra. Eftersom det också finns ett grönt fack, nollan, vinner den som äger spelet i längden.",
@@ -104,7 +153,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

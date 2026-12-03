@@ -26,15 +26,40 @@
        "ja": "{四捨五入|ししゃごにゅう}すると 4,8 は 5 になります。"
       }
      ],
+     "labelSv": "i matematik",
      "tags": [
       "matematik",
       "decimaltal"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.avrundning.2",
+     "ja": "（{会|かい}などの）{締|し}めくくり",
+     "defSv": "Det som man gör sist för att avsluta något på ett bra sätt.",
+     "defJa": "{何|なに}かをうまく{終|お}えるために、{最後|さいご}にすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Som avrundning på kvällen åt vi glass.",
+       "ja": "その{晩|ばん}の{締|し}めくくりに、アイスクリームを{食|た}べました。"
+      }
+     ],
+     "labelSv": "avslutning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avrunda-uppåt",
@@ -54,7 +79,7 @@
     {
      "id": "s.avrunda-uppåt.1",
      "ja": "{切|き}り{上|あ}げる",
-     "defSv": "Ändra ett tal till närmaste större jämna tal.",
+     "defSv": "Ändra ett tal till närmaste större runda tal.",
      "defJa": "{数|かず}を、すぐ{上|うえ}の{切|き}りのいい{数|かず}に{変|か}える。",
      "concept": false,
      "examples": [
@@ -63,6 +88,10 @@
        "ja": "3,7 は 4 に{切|き}り{上|あ}げます。"
       }
      ],
+     "explanation": {
+      "sv": "Man avrundar uppåt när nästa siffra är 5 eller mer: 3,7 blir 4 och 26 blir 30. Talet blir då lite större än förut. När man räknar på vad något kostar avrundar man gärna uppåt, så att pengarna säkert räcker.",
+      "ja": "{次|つぎ}の{数字|すうじ}が5{以上|いじょう}のときは{切|き}り{上|あ}げます。3,7は4に、26は30になります。そのとき、{数|かず}は{前|まえ}より{少|すこ}し{大|おお}きくなります。{費用|ひよう}を{計算|けいさん}するときは、お{金|かね}が{確実|かくじつ}に{足|た}りるように、よく{切|き}り{上|あ}げます。"
+     },
      "frame": {
       "subject": "Man",
       "complement": "ett tal"
@@ -75,7 +104,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avrunda-nedåt",
@@ -95,7 +128,7 @@
     {
      "id": "s.avrunda-nedåt.1",
      "ja": "{切|き}り{捨|す}てる",
-     "defSv": "Ändra ett tal till närmaste mindre jämna tal.",
+     "defSv": "Ändra ett tal till närmaste mindre runda tal.",
      "defJa": "{数|かず}を、すぐ{下|した}の{切|き}りのいい{数|かず}に{変|か}える。",
      "concept": false,
      "examples": [
@@ -104,6 +137,10 @@
        "ja": "3,2 は 3 に{切|き}り{捨|す}てます。"
       }
      ],
+     "explanation": {
+      "sv": "Man avrundar nedåt när nästa siffra är 4 eller mindre: 3,2 blir 3 och 43 blir 40. Talet blir då lite mindre än förut. Siffran som man avrundar till ändras inte.",
+      "ja": "{次|つぎ}の{数字|すうじ}が4{以下|いか}のときは{切|き}り{捨|す}てます。3,2は3に、43は40になります。そのとき、{数|かず}は{前|まえ}より{少|すこ}し{小|ちい}さくなります。{残|のこ}す{位|くらい}の{数字|すうじ}は{変|か}わりません。"
+     },
      "frame": {
       "subject": "Man",
       "complement": "ett tal"
@@ -116,7 +153,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.närmevärde",
@@ -142,7 +183,15 @@
       {
        "sv": "3,14 är ett närmevärde till π.",
        "ja": "3,14 は π の{近似値|きんじち}です。"
+      },
+      {
+       "sv": "Miniräknaren visar bara ett närmevärde till 1/3.",
+       "ja": "{電卓|でんたく}は1/3の{近似値|きんじち}しか{表示|ひょうじ}しません。"
       }
+     ],
+     "collocations": [
+      "ett närmevärde till",
+      "ett bra närmevärde"
      ],
      "explanation": {
       "sv": "Ett närmevärde är ett avrundat tal som används i stället för det exakta värdet. Det exakta svaret på 10/3 har oändligt många decimaler, så man använder närmevärdet 3,33. Ordet är vanligt i skolan och i texter om teknik.",
@@ -156,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ungefär-lika-med",
@@ -179,6 +232,10 @@
        "ja": "10{割|わ}る3はほぼ 3,33 です。"
       }
      ],
+     "explanation": {
+      "sv": "Ungefär lika med använder man när svaret inte är exakt, till exempel efter en avrundning. Man skriver ≈: 10/3 ≈ 3,33. Med = menar man att det är exakt lika med.",
+      "ja": "「ungefär lika med（ほぼ{等|ひと}しい）」は、{四捨五入|ししゃごにゅう}した{後|あと}など、{答|こた}えが{正確|せいかく}でないときに{使|つか}います。≈という{記号|きごう}で{書|か}きます：10/3 ≈ 3,33。=は、ぴったり{等|ひと}しいという{意味|いみ}です。"
+     },
      "usageNote": {
       "sv": "I Japan skriver man ofta ≒, men i Sverige skriver man ≈.",
       "ja": "{日本|にほん}ではよく ≒ と{書|か}きますが、スウェーデンでは ≈ と{書|か}きます。"
@@ -191,7 +248,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öresavrundning",
@@ -217,7 +278,15 @@
       {
        "sv": "Med öresavrundning blir 47,60 kronor 48 kronor.",
        "ja": "エーレの{端数処理|はすうしょり}で、47,60クローナは48クローナになります。"
+      },
+      {
+       "sv": "På grund av öresavrundningen betalade han 52 kronor i stället för 51,50.",
+       "ja": "エーレの{端数処理|はすうしょり}のため、{彼|かれ}は51,50クローナではなく52クローナ{払|はら}いました。"
       }
+     ],
+     "collocations": [
+      "öresavrundning vid kontant betalning",
+      "på grund av öresavrundningen"
      ],
      "explanation": {
       "sv": "I Sverige finns inga mynt för öre längre. Därför avrundar man till hela kronor när man betalar kontant: under 50 öre avrundar man nedåt, och från 50 öre avrundar man uppåt. Betalar man med kort eller Swish betalar man det exakta priset.",
@@ -231,7 +300,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värdesiffra",
@@ -257,7 +330,15 @@
       {
        "sv": "Svara med två värdesiffror.",
        "ja": "{有効数字|ゆうこうすうじ}2{桁|けた}で{答|こた}えてください。"
+      },
+      {
+       "sv": "Avrundat till två värdesiffror blir 3,14159 bara 3,1.",
+       "ja": "{有効数字|ゆうこうすうじ}2{桁|けた}にすると、3,14159は3,1になります。"
       }
+     ],
+     "collocations": [
+      "med tre värdesiffror",
+      "antalet värdesiffror"
      ],
      "explanation": {
       "sv": "Värdesiffror används i naturvetenskap och teknik. Nollorna i början av 0,0350 räknas inte, men nollan i slutet räknas, eftersom den visar att man har mätt så noga. Talet har alltså tre värdesiffror: 3, 5 och 0.",
@@ -271,7 +352,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

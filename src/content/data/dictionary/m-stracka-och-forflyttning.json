@@ -83,21 +83,55 @@
       {
        "sv": "Förflyttningen är 300 meter rakt österut.",
        "ja": "{変位|へんい}は{真東|まひがし}に300メートルです。"
+      },
+      {
+       "sv": "När man har sprungit ett helt varv runt banan är förflyttningen noll.",
+       "ja": "トラックを{一周|いっしゅう}{走|はし}ると、{変位|へんい}はゼロです。"
       }
      ],
      "explanation": {
       "sv": "I vardagen betyder förflyttning att man flyttar sig eller något. I fysiken är förflyttningen en vektor: den visar hur långt och åt vilket håll man har kommit från startpunkten, oavsett vilken väg man har tagit. Om du går till affären och hem igen är sträckan kanske två kilometer, men förflyttningen är noll.",
       "ja": "{日常|にちじょう}では「förflyttning」は{移動|いどう}することを{意味|いみ}します。{物理|ぶつり}では{変位|へんい}というベクトルで、どの{道|みち}を{通|とお}ったかに{関係|かんけい}なく、スタート{地点|ちてん}からどれだけ、どちらの{向|む}きに{移|うつ}ったかを{表|あらわ}します。お{店|みせ}まで{行|い}って{家|いえ}に{帰|かえ}ると、{道|みち}のりは2キロでも、{変位|へんい}はゼロです。"
      },
+     "collocations": [
+      "förflyttningen är noll",
+      "en förflyttning på 300 meter",
+      "storlek och riktning"
+     ],
      "tags": [
       "fysik",
       "mekanik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2,
+     "labelSv": "i fysik"
+    },
+    {
+     "id": "s.förflyttning.2",
+     "ja": "（{人|ひと}や{物|もの}の）{移動|いどう}、{転勤|てんきん}",
+     "defSv": "När någon eller något flyttas till en annan plats.",
+     "defJa": "{人|ひと}や{物|もの}が{別|べつ}の{場所|ばしょ}に{移|うつ}されること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick en förflyttning till ett kontor i Malmö.",
+       "ja": "{彼女|かのじょ}はマルメの{事務所|じむしょ}に{転勤|てんきん}になりました。"
+      }
+     ],
+     "labelSv": "flytta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slutpunkt",
@@ -133,7 +167,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.referenspunkt",
@@ -159,12 +197,21 @@
       {
        "sv": "Vi använder busshållplatsen som referenspunkt.",
        "ja": "バス{停|てい}を{基準点|きじゅんてん}にします。"
+      },
+      {
+       "sv": "Om man väljer en annan referenspunkt får man andra tal.",
+       "ja": "{別|べつ}の{基準点|きじゅんてん}を{選|えら}ぶと、{違|ちが}う{数字|すうじ}になります。"
       }
      ],
      "explanation": {
       "sv": "En referenspunkt är det ställe som man räknar från när man beskriver var något är eller hur långt det har rört sig. Det kan vara en korsning, ett hus eller origo i ett koordinatsystem. Om man byter referenspunkt får man andra tal, men rörelsen är densamma.",
       "ja": "「referenspunkt」は、{物|もの}がどこにあるか、どれだけ{動|うご}いたかを{説明|せつめい}するときに、{数|かぞ}え{始|はじ}める{場所|ばしょ}です。{交差点|こうさてん}や{建物|たてもの}、{座標系|ざひょうけい}の{原点|げんてん}などがそうです。{基準点|きじゅんてん}を{変|か}えると{数字|すうじ}は{変|か}わりますが、{動|うご}きそのものは{同|おな}じです。"
      },
+     "collocations": [
+      "använda något som referenspunkt",
+      "en fast referenspunkt",
+      "räkna från en referenspunkt"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -173,7 +220,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillryggalägga",
@@ -200,13 +251,21 @@
      "examples": [
       {
        "sv": "Hon tillryggalade tio kilometer på en timme.",
-       "ja": "{彼女|かのじょ}は1{時間|じかん}で10キロを{走|はし}りました。"
+       "ja": "{彼女|かのじょ}は1{時間|じかん}で10キロを{進|すす}みました。"
+      },
+      {
+       "sv": "Bilen har tillryggalagt 200 meter när den stannar.",
+       "ja": "{車|くるま}は{止|と}まるまでに200メートル{進|すす}んでいます。"
       }
      ],
      "explanation": {
       "sv": "Tillryggalägga är ett formellt ord som betyder att man rör sig en viss sträcka. Det är vanligt i fysikböcker och i nyheter: Bilen tillryggalade 200 meter innan den stannade. I vardagen säger man oftare att man går, cyklar eller åker en sträcka.",
       "ja": "「tillryggalägga」は、ある{距離|きょり}を{進|すす}むという{意味|いみ}のかたい{言葉|ことば}です。{物理|ぶつり}の{教科書|きょうかしょ}やニュースでよく{使|つか}われます：「Bilen tillryggalade 200 meter innan den stannade（{車|くるま}は{止|と}まるまでに200メートル{進|すす}んだ）」。ふだんは「gå」「cykla」「åka」などを{使|つか}うことが{多|おお}いです。"
      },
+     "collocations": [
+      "tillryggalägga en sträcka",
+      "tillryggalägga tio kilometer"
+     ],
      "frame": {
       "subject": "Hon",
       "complement": "fem kilometer"
@@ -219,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rätlinjig",
@@ -244,12 +307,20 @@
       {
        "sv": "Tåget gör en rätlinjig rörelse på den raka sträckan.",
        "ja": "{列車|れっしゃ}はまっすぐな{区間|くかん}で{直線運動|ちょくせんうんどう}をします。"
+      },
+      {
+       "sv": "Vägen genom skogen är nästan rätlinjig.",
+       "ja": "{森|もり}を{通|とお}る{道|みち}は、ほとんどまっすぐです。"
       }
      ],
      "explanation": {
       "sv": "Rätlinjig betyder att något följer en rak linje. I fysiken talar man om rätlinjig rörelse, alltså en rörelse rakt fram utan att svänga. Motsatsen är en rörelse i en kurva eller i en cirkel. Bara vid rätlinjig rörelse åt ett håll är sträckan och förflyttningen lika stora.",
       "ja": "「rätlinjig」は、まっすぐな{線|せん}に{沿|そ}っているという{意味|いみ}です。{物理|ぶつり}では「rätlinjig rörelse（{直線運動|ちょくせんうんどう}）」という{言|い}い{方|かた}をします。{反対|はんたい}は{曲線|きょくせん}や{円|えん}を{描|えが}く{動|うご}きです。{一方向|いちほうこう}にまっすぐ{進|すす}むときだけ、{道|みち}のりと{変位|へんい}の{大|おお}きさが{同|おな}じになります。"
      },
+     "collocations": [
+      "rätlinjig rörelse",
+      "en rätlinjig väg"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -258,7 +329,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

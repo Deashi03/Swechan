@@ -112,12 +112,21 @@
       {
        "sv": "Kraften är 20 newton.",
        "ja": "{力|ちから}は20ニュートンです。"
+      },
+      {
+       "sv": "Ett halvt kilo socker dras mot jorden med ungefär fem newton.",
+       "ja": "{砂糖|さとう}500グラムは、およそ5ニュートンの{力|ちから}で{地球|ちきゅう}に{引|ひ}っ{張|ぱ}られます。"
       }
      ],
      "explanation": {
       "sv": "Newton är enheten för kraft och förkortas N. Den har fått sitt namn efter den engelske fysikern Isaac Newton. Ett föremål med massan 100 gram dras mot jorden med ungefär en newton, alltså ungefär lika mycket som ett litet äpple.",
       "ja": "「newton」は{力|ちから}の{単位|たんい}で、Nと{略|りゃく}します。イギリスの{物理学者|ぶつりがくしゃ}アイザック・ニュートンにちなんだ{名前|なまえ}です。100グラムの{物|もの}が{地球|ちきゅう}に{引|ひ}っ{張|ぱ}られる{力|ちから}がおよそ1ニュートンで、{小|ちい}さなりんご1{個|こ}くらいの{重|おも}さです。"
      },
+     "collocations": [
+      "20 newton",
+      "mäta kraft i newton",
+      "förkortas N"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -126,7 +135,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.normalkraft",
@@ -152,12 +165,20 @@
       {
        "sv": "Normalkraften från bordet bär upp koppen.",
        "ja": "テーブルからの{垂直抗力|すいちょくこうりょく}がカップを{支|ささ}えています。"
+      },
+      {
+       "sv": "När du står på golvet trycker golvet upp på dig med en normalkraft.",
+       "ja": "{床|ゆか}の{上|うえ}に{立|た}っていると、{床|ゆか}は{垂直抗力|すいちょくこうりょく}であなたを{上|うえ}に{押|お}します。"
       }
      ],
      "explanation": {
       "sv": "Normalkraften verkar alltid vinkelrätt ut från ytan. Ordet normal betyder här vinkelrät. När en kopp står på ett bord drar tyngdkraften koppen nedåt, och normalkraften från bordet trycker uppåt lika mycket. Därför står koppen still.",
       "ja": "「normalkraft」は、いつも{面|めん}に{対|たい}して{垂直|すいちょく}にはたらく{力|ちから}です。ここでの「normal」は「{垂直|すいちょく}な」という{意味|いみ}です。カップがテーブルに{置|お}いてあるとき、{重力|じゅうりょく}はカップを{下|した}に{引|ひ}き、テーブルからの{垂直抗力|すいちょくこうりょく}が{同|おな}じ{大|おお}きさで{上|うえ}に{押|お}します。だからカップは{動|うご}きません。"
      },
+     "collocations": [
+      "normalkraften från bordet",
+      "tyngdkraft och normalkraft"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -166,7 +187,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.friktion",
@@ -192,21 +217,55 @@
       {
        "sv": "Det är friktionen som gör att skorna inte halkar.",
        "ja": "くつが{滑|すべ}らないのは{摩擦|まさつ}のおかげです。"
+      },
+      {
+       "sv": "På isen är friktionen så liten att bilen halkar.",
+       "ja": "{氷|こおり}の{上|うえ}では{摩擦|まさつ}がとても{小|ちい}さいので、{車|くるま}が{滑|すべ}ります。"
       }
      ],
      "explanation": {
       "sv": "Friktion uppstår mellan två ytor som rör sig mot varandra. På en grov yta som en gata är friktionen stor, på is är den liten. Friktionen är både bra och dålig: den gör att vi kan gå och att bilen kan bromsa, men den gör också att maskiner blir varma och går sönder.",
       "ja": "「friktion」は、ふたつの{面|めん}がこすれ{合|あ}うところで{生|しょう}じます。アスファルトのようなざらざらした{面|めん}では{摩擦|まさつ}が{大|おお}きく、{氷|こおり}の{上|うえ}では{小|ちい}さくなります。{摩擦|まさつ}があるから{歩|ある}いたり{車|くるま}がブレーキをかけたりできますが、{機械|きかい}が{熱|あつ}くなったりすり{減|へ}ったりする{原因|げんいん}にもなります。"
      },
+     "collocations": [
+      "stor friktion",
+      "liten friktion",
+      "friktionen mot vägen"
+     ],
      "tags": [
       "fysik",
       "mekanik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "fysik",
+     "order": 1
+    },
+    {
+     "id": "s.friktion.2",
+     "ja": "（{人|ひと}の{間|あいだ}の）{摩擦|まさつ}、あつれき",
+     "defSv": "När människor inte kommer överens och det blir små bråk.",
+     "defJa": "{人|ひと}どうしの{意見|いけん}が{合|あ}わず、{小|ちい}さな{争|あらそ}いが{起|お}こること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det blev friktion i gruppen när de skulle välja en ledare.",
+       "ja": "リーダーを{選|えら}ぶとき、グループの{中|なか}で{摩擦|まさつ}が{起|お}きました。"
+      }
+     ],
+     "labelSv": "mellan människor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.luftmotstånd",
@@ -232,12 +291,20 @@
       {
        "sv": "Cyklisten böjer sig framåt för att minska luftmotståndet.",
        "ja": "{自転車|じてんしゃ}に{乗|の}る{人|ひと}は、{空気抵抗|くうきていこう}を{減|へ}らすために{前|まえ}かがみになります。"
+      },
+      {
+       "sv": "En fallskärm har stort luftmotstånd, så man faller långsamt.",
+       "ja": "パラシュートは{空気抵抗|くうきていこう}が{大|おお}きいので、ゆっくり{落|お}ちます。"
       }
      ],
      "explanation": {
       "sv": "Luftmotståndet blir större ju snabbare man rör sig och ju större yta man har mot luften. Därför har snabba bilar och tåg en spetsig form. En fallskärm fungerar tack vare stort luftmotstånd.",
       "ja": "{空気抵抗|くうきていこう}は、{速|はや}く{動|うご}くほど、また{空気|くうき}に{当|あ}たる{面|めん}が{大|おお}きいほど{大|おお}きくなります。そのため、{速|はや}い{車|くるま}や{列車|れっしゃ}はとがった{形|かたち}をしています。パラシュートは{大|おお}きな{空気抵抗|くうきていこう}を{利用|りよう}しています。"
      },
+     "collocations": [
+      "minska luftmotståndet",
+      "stort luftmotstånd"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -246,7 +313,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.resulterande-kraft",
@@ -272,12 +343,20 @@
       {
        "sv": "Om två lika stora krafter drar åt var sitt håll är den resulterande kraften noll.",
        "ja": "{同|おな}じ{大|おお}きさの{力|ちから}が{反対|はんたい}{向|む}きに{引|ひ}っ{張|ぱ}ると、{合力|ごうりょく}はゼロです。"
+      },
+      {
+       "sv": "Om du drar med 30 newton och din vän drar åt andra hållet med 20 newton, blir den resulterande kraften 10 newton.",
+       "ja": "あなたが30ニュートンで{引|ひ}き、{友|とも}だちが{反対|はんたい}{向|む}きに20ニュートンで{引|ひ}くと、{合力|ごうりょく}は10ニュートンになります。"
       }
      ],
      "explanation": {
       "sv": "Den resulterande kraften är summan av alla krafter, där man räknar med både storlek och riktning. Krafter åt samma håll läggs ihop, och krafter åt motsatt håll tar ut varandra. Det är den resulterande kraften som bestämmer hur föremålet accelererar.",
       "ja": "「resulterande kraft（{合力|ごうりょく}）」は、{大|おお}きさと{向|む}きの{両方|りょうほう}を{考|かんが}えて、すべての{力|ちから}を{足|た}し{合|あ}わせたものです。{同|おな}じ{向|む}きの{力|ちから}は{足|た}され、{反対|はんたい}{向|む}きの{力|ちから}は{打|う}ち{消|け}し{合|あ}います。{物|もの}がどのように{加速|かそく}するかを{決|き}めるのは、この{合力|ごうりょく}です。"
      },
+     "collocations": [
+      "den resulterande kraften är noll",
+      "räkna ut den resulterande kraften"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -286,7 +365,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dynamometer",
@@ -312,12 +395,20 @@
       {
        "sv": "Läraren hänger en påse på dynamometern.",
        "ja": "{先生|せんせい}はばねばかりに{袋|ふくろ}を{下|さ}げます。"
+      },
+      {
+       "sv": "Med en dynamometer kan man mäta hur stor kraft som behövs för att dra lådan.",
+       "ja": "ばねばかりを{使|つか}うと、{箱|はこ}を{引|ひ}くのにどれだけの{力|ちから}が{必要|ひつよう}かを{測|はか}ることができます。"
       }
      ],
      "explanation": {
       "sv": "En dynamometer kallas också kraftmätare. Den består av en fjäder i ett rör med en skala. Ju större kraft som drar i kroken, desto längre blir fjädern, och man kan läsa av kraften i newton. Dynamometrar är vanliga i fysikundervisningen.",
       "ja": "「dynamometer」は「kraftmätare」とも{呼|よ}ばれます。{目盛|めも}りのついた{筒|つつ}の{中|なか}にばねが{入|はい}っています。フックを{引|ひ}く{力|ちから}が{大|おお}きいほどばねが{長|なが}く{伸|の}び、{力|ちから}をニュートンで{読|よ}み{取|と}れます。{学校|がっこう}の{物理|ぶつり}の{授業|じゅぎょう}でよく{使|つか}われます。"
      },
+     "collocations": [
+      "hänga något på dynamometern",
+      "läsa av dynamometern"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -326,7 +417,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tyngdlöshet",
@@ -352,12 +447,20 @@
       {
        "sv": "I rymdstationen lever man i tyngdlöshet i flera månader.",
        "ja": "{宇宙|うちゅう}ステーションでは、{何|なん}か{月|げつ}も{無重力|むじゅうりょく}{状態|じょうたい}で{暮|く}らします。"
+      },
+      {
+       "sv": "I tyngdlöshet flyter vattendroppar runt i luften.",
+       "ja": "{無重力|むじゅうりょく}{状態|じょうたい}では、{水|みず}の{粒|つぶ}が{空中|くうちゅう}をふわふわ{漂|ただよ}います。"
       }
      ],
      "explanation": {
       "sv": "Tyngdlöshet betyder att man inte känner någon tyngd. I en rymdstation finns det fortfarande tyngdkraft, men stationen och allt i den faller hela tiden runt jorden. Därför svävar människorna där. Man kan känna något liknande en kort stund när man hoppar från en hög sten ner i vattnet.",
       "ja": "「tyngdlöshet」は{重|おも}さを{感|かん}じない{状態|じょうたい}です。{宇宙|うちゅう}ステーションにも{重力|じゅうりょく}はありますが、ステーションも{中|なか}のものも{地球|ちきゅう}のまわりを{落|お}ち{続|つづ}けているので、{中|なか}の{人|ひと}は{浮|う}いています。{高|たか}い{岩|いわ}から{水|みず}に{飛|と}び{込|こ}むときにも、{一瞬|いっしゅん}{似|に}たような{感覚|かんかく}を{味|あじ}わえます。"
      },
+     "collocations": [
+      "leva i tyngdlöshet",
+      "sväva i tyngdlöshet"
+     ],
      "tags": [
       "fysik",
       "mekanik"
@@ -366,7 +469,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

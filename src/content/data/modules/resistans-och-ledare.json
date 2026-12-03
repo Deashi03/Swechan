@@ -1,11 +1,11 @@
 {
  "id": "m.resistans-och-ledare",
- "contentVersion": 10,
- "updatedAt": "2026-11-28",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-03",
  "titleSv": "Resistans och ledare",
  "titleJa": "{抵抗|ていこう}と{導体|どうたい}",
- "descriptionSv": "Resistans och ledare: metall, koppar, sladd, ledare, isolator, halvledare, resistans, motstånd, Ohms lag, tvärsnittsarea, överhettad, glödlampa, glödtråd, brödrost, vattenkokare och element.",
- "descriptionJa": "{抵抗|ていこう}と{導体|どうたい}：{金属|きんぞく}、{銅|どう}、コード、{導体|どうたい}、{絶縁体|ぜつえんたい}、{半導体|はんどうたい}、{電気抵抗|でんきていこう}、{抵抗器|ていこうき}、オームの{法則|ほうそく}、{断面積|だんめんせき}、{熱|あつ}くなりすぎた、{電球|でんきゅう}、フィラメント、トースター、{電気|でんき}ケトル、ラジエーター。",
+ "descriptionSv": "Lär dig varför metaller leder el men plast inte gör det, vad resistans och Ohms lag säger, och varför trådarna i en brödrost blir varma medan sladden förblir kall.",
+ "descriptionJa": "{金属|きんぞく}は{電気|でんき}を{通|とお}すのにプラスチックは{通|とお}さない{理由|りゆう}、{電気抵抗|でんきていこう}とオームの{法則|ほうそく}の{意味|いみ}、そしてトースターの{線|せん}は{熱|あつ}くなるのにコードは{冷|つめ}たいままなのはなぜかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -87,10 +87,10 @@
   "titleSv": "Varför blir brödrosten varm?",
   "paragraphs": [
    "En morgon tittar Emil på brödrosten. Trådarna inne i den blir röda och varma, men sladden är kall. – Varför då? frågar han sin mamma, som är lärare i fysik.",
-   "Mamman förklarar att alla material inte leder el lika bra. Metaller, till exempel koppar, är bra ledare. Plast och gummi är isolatorer – där kan strömmen nästan inte gå. Därför har sladden koppar inuti och plast runt om.",
+   "Mamman förklarar att inte alla material leder el lika bra. Metaller, till exempel koppar, är bra ledare. Plast och gummi är isolatorer – där kan strömmen nästan inte gå. Därför har sladden koppar inuti och plast runt om.",
    "Trådarna i brödrosten har mycket högre resistans än kopparn i sladden. När strömmen går igenom dem blir de varma. Samma sak händer i en vattenkokare och i ett element. – Det är också därför glödtråden i en gammal glödlampa lyser, säger mamman.",
    "Hon ritar på ett papper. – Med Ohms lag kan man räkna ut hur stor strömmen blir. En tjock kabel har stor tvärsnittsarea och låg resistans. En för tunn sladd kan bli överhettad om man kopplar in en stor apparat.",
-   "Till sist tar hon fram en gammal del från en dator. Där sitter små motstånd med färgade ringar och svarta små delar av halvledare. – Utan halvledare skulle det inte finnas några mobiler, säger hon."
+   "Till sist tar hon fram en gammal del från en dator. Där sitter små motstånd med färgade ringar och små svarta delar med halvledare inuti. – Utan halvledare skulle det inte finnas några mobiler, säger hon."
   ],
   "questions": [
    {
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Ohms lag: U = R · I.",
-   "Resistansen i en tråd ökar med längden och minskar när tvärsnittsarean blir större.",
-   "Glödtråden i en glödlampa blir omkring 2 500 °C; det mesta av energin blir värme."
+   {
+    "text": "Ohms lag: U = R · I.",
+    "source": "Nationalencyklopedin, uppslaget ”Ohms lag”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Resistansen i en tråd ökar med längden och minskar när tvärsnittsarean blir större.",
+    "source": "Nationalencyklopedin, uppslaget ”resistans”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Glödtråden i en glödlampa (av volfram) blir omkring 2 500 °C; det mesta av energin blir värme.",
+    "source": "Nationalencyklopedin, uppslaget ”glödlampa”; Energimyndigheten",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Vad gör du med gamla sladdar och laddare?",
    "Vilka saker hemma innehåller halvledare, tror du?"
   ]
- }
+ },
+ "standard": 2
 }

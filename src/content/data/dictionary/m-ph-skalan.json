@@ -18,8 +18,8 @@
     {
      "id": "s.pH-värde.1",
      "ja": "pH{値|ち}",
-     "defSv": "Ett tal från 0 till 14 som visar hur surt något är. Under 7 är surt och 7 är neutralt.",
-     "defJa": "{物|もの}がどのくらい{酸性|さんせい}か{塩基性|えんきせい}かを{示|しめ}す０から１４までの{数|かず}。７より{小|ちい}さいと{酸性|さんせい}、７は{中性|ちゅうせい}、７より{大|おお}きいと{塩基性|えんきせい}。",
+     "defSv": "Ett tal, oftast från 0 till 14, som visar hur surt något är. Under 7 är surt, 7 är neutralt och över 7 är motsatsen till surt.",
+     "defJa": "{物|もの}がどのくらい{酸性|さんせい}か{塩基性|えんきせい}かを{示|しめ}す、ふつう０から１４までの{数|かず}。７より{小|ちい}さいと{酸性|さんせい}、７は{中性|ちゅうせい}、７より{大|おお}きいと{塩基性|えんきせい}。",
      "concept": false,
      "examples": [
       {
@@ -40,7 +40,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sur",
@@ -75,7 +79,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.sur.2",
@@ -100,9 +105,57 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.sur.3",
+     "ja": "{不機嫌|ふきげん}な",
+     "defSv": "På dåligt humör, arg eller missnöjd.",
+     "defJa": "{機嫌|きげん}が{悪|わる}い、{怒|おこ}っている、または{不満|ふまん}な。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Varför är du så sur i dag?",
+       "ja": "{今日|きょう}はどうしてそんなに{不機嫌|ふきげん}なの？"
+      }
+     ],
+     "usageNote": {
+      "sv": "Man kan vara sur på någon: Hon är sur på mig.",
+      "ja": "「vara sur på 〜」で「〜に{腹|はら}を{立|た}てている」という{意味|いみ}になります：Hon är sur på mig.（{彼女|かのじょ}は{私|わたし}に{腹|はら}を{立|た}てている）"
+     },
+     "labelSv": "humör",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
+    },
+    {
+     "id": "s.sur.4",
+     "ja": "じめじめした、{湿|しめ}った",
+     "defSv": "Om väder, ved eller mark: blöt och kall.",
+     "defJa": "{天気|てんき}、{薪|まき}、{土|つち}などについて：{湿|しめ}っていて{冷|つめ}たい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den sura veden ville inte brinna.",
+       "ja": "{湿|しめ}った{薪|まき}はなかなか{燃|も}えませんでした。"
+      }
+     ],
+     "labelSv": "blöt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 4
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.sur.1"
+   }
   },
   {
    "id": "e.basisk",
@@ -132,6 +185,10 @@
      "collocations": [
       "en basisk lösning"
      ],
+     "explanation": {
+      "sv": "En basisk lösning har ett pH-värde över 7. Tvål, såpa och tvättsoda är basiska och känns hala. Motsatsen är sur.",
+      "ja": "「basisk（{塩基性|えんきせい}の）」な{溶液|ようえき}は、pH{値|ち}が７より{大|おお}きいです。せっけん、ソフトソープ、{洗濯|せんたく}ソーダは{塩基性|えんきせい}で、ぬるぬるします。{反対|はんたい}は「sur（{酸性|さんせい}の）」です。"
+     },
      "tags": [
       "kemi",
       "syror och baser"
@@ -140,7 +197,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lackmuspapper",
@@ -176,7 +237,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rödkål",
@@ -212,7 +277,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pH-mätare",
@@ -248,7 +317,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.destillerat-vatten",
@@ -284,7 +357,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.läskedryck",
@@ -320,7 +397,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.försurning",
@@ -346,12 +427,20 @@
       {
        "sv": "Försurning gör att fiskar dör i sjöarna.",
        "ja": "{酸性化|さんせいか}のせいで、{湖|みずうみ}の{魚|さかな}が{死|し}んでしまいます。"
+      },
+      {
+       "sv": "Man kalkar sjöarna för att motverka försurningen.",
+       "ja": "{酸性化|さんせいか}を{防|ふせ}ぐために、{湖|みずうみ}に{石灰|せっかい}をまきます。"
       }
      ],
      "explanation": {
       "sv": "Försurning betyder att pH-värdet sjunker i naturen. I Sverige blev många sjöar sura på 1900-talet av surt regn från fabriker och bilar. Fiskar och andra djur tål inte vatten som är för surt. Verbet är försura.",
       "ja": "「försurning」は、{自然|しぜん}の{中|なか}でpH{値|ち}が{下|さ}がることです。スウェーデンでは２０{世紀|せいき}に、{工場|こうじょう}や{車|くるま}が{原因|げんいん}の{酸性雨|さんせいう}で、{多|おお}くの{湖|みずうみ}が{酸性|さんせい}になりました。{魚|さかな}などの{生|い}き{物|もの}は、{酸性|さんせい}が{強|つよ}すぎる{水|みず}では{生|い}きられません。{動詞|どうし}は「försura」です。"
      },
+     "collocations": [
+      "försurning av sjöar",
+      "motverka försurning"
+     ],
      "tags": [
       "kemi",
       "syror och baser"
@@ -360,7 +449,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tandemalj",
@@ -396,7 +489,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

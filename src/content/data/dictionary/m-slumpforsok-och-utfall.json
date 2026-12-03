@@ -24,7 +24,15 @@
       {
        "sv": "Att singla slant är ett enkelt slumpförsök.",
        "ja": "コインを{投|な}げるのは、{簡単|かんたん}な{確率|かくりつ}の{試行|しこう}です。"
+      },
+      {
+       "sv": "I slumpförsöket drar man en kula ur en påse utan att titta.",
+       "ja": "その{試行|しこう}では、{見|み}ないで{袋|ふくろ}から{玉|たま}を1つ{取|と}り{出|だ}します。"
       }
+     ],
+     "collocations": [
+      "göra ett slumpförsök",
+      "upprepa ett slumpförsök"
      ],
      "explanation": {
       "sv": "Ett slumpförsök är ett försök som man kan upprepa många gånger, men där man inte kan veta resultatet i förväg. Att kasta en tärning, singla slant eller dra ett kort ur en kortlek är vanliga exempel. Varje möjligt resultat kallas ett utfall.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utfallsrum",
@@ -64,10 +76,18 @@
       {
        "sv": "Utfallsrummet för en tärning är talen 1 till 6.",
        "ja": "サイコロの{標本空間|ひょうほんくうかん}は、1から6までの{数|かず}です。"
+      },
+      {
+       "sv": "När man singlar slant två gånger har utfallsrummet fyra utfall.",
+       "ja": "コインを2{回|かい}{投|な}げるとき、{標本空間|ひょうほんくうかん}には4つの{結果|けっか}があります。"
       }
      ],
+     "collocations": [
+      "utfallsrummet för en tärning",
+      "alla utfall i utfallsrummet"
+     ],
      "explanation": {
-      "sv": "Utfallsrummet är listan över allt som kan hända i ett slumpförsök. För en tärning är det de sex talen 1, 2, 3, 4, 5 och 6. För ett mynt är det bara två utfall, en för varje sida. Man skriver ofta utfallsrummet så här: {1, 2, 3, 4, 5, 6}.",
+      "sv": "Utfallsrummet är listan över allt som kan hända i ett slumpförsök. För en tärning är det de sex talen 1, 2, 3, 4, 5 och 6. För ett mynt är det bara två utfall, ett för varje sida. Man skriver ofta utfallsrummet så här: {1, 2, 3, 4, 5, 6}.",
       "ja": "「utfallsrum」は、ある{試行|しこう}で{起|お}こりうることを{全部|ぜんぶ}{並|なら}べたものです。サイコロなら1、2、3、4、5、6の6つの{数|かず}です。コインなら{表|おもて}と{裏|うら}の2つだけです。{標本空間|ひょうほんくうかん}は、よく{波|なみ}かっこを{使|つか}って{書|か}きます。"
      },
      "tags": [
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tärningskast",
@@ -114,7 +138,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krona-eller-klave",
@@ -137,6 +165,10 @@
        "ja": "{表|おもて}か{裏|うら}か？{勝|か}った{人|ひと}が{先|さき}に{選|えら}べます。"
       }
      ],
+     "explanation": {
+      "sv": "Krona eller klave är de två sidorna på ett mynt. Innan man singlar slant väljer var och en sin sida. Den som har valt sidan som hamnar uppåt vinner.",
+      "ja": "「krona eller klave」は、コインの2つの{面|めん}のことです。コインを{投|な}げる{前|まえ}に、それぞれが{片方|かたほう}の{面|めん}を{選|えら}びます。{上|うえ}に{出|で}た{面|めん}を{選|えら}んだ{人|ひと}の{勝|か}ちです。"
+     },
      "usageNote": {
       "sv": "Man frågar ofta bara ”Krona eller klave?” innan man singlar slant.",
       "ja": "コインを{投|な}げる{前|まえ}に、よく「Krona eller klave?」とだけ{聞|き}きます。"
@@ -149,7 +181,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kortlek",
@@ -185,7 +221,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lyckohjul",
@@ -221,7 +261,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slumpgenerator",
@@ -247,7 +291,15 @@
       {
        "sv": "Läraren använde en slumpgenerator för att välja vem som skulle svara.",
        "ja": "{先生|せんせい}は、{誰|だれ}が{答|こた}えるかを{決|き}めるのに{乱数|らんすう}アプリを{使|つか}いました。"
+      },
+      {
+       "sv": "Vinnaren valdes ut med en slumpgenerator på datorn.",
+       "ja": "{当選者|とうせんしゃ}は、パソコンの{乱数|らんすう}アプリで{選|えら}ばれました。"
       }
+     ],
+     "collocations": [
+      "en slumpgenerator i mobilen",
+      "låta en slumpgenerator välja"
      ],
      "explanation": {
       "sv": "En slumpgenerator är ett datorprogram som tar fram tal som man inte kan förutsäga. Man använder den i spel och när man vill välja något rättvist, till exempel en vinnare. Datorer använder också slumptal för att skydda lösenord och data.",
@@ -261,7 +313,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lika-sannolik",
@@ -286,7 +342,15 @@
       {
        "sv": "Båda sidorna på ett mynt är lika sannolika när man singlar slant.",
        "ja": "コインを{投|な}げるとき、{表|おもて}と{裏|うら}が{出|で}る{確率|かくりつ}は{同|おな}じです。"
+      },
+      {
+       "sv": "Det är lika sannolikt att få en etta som att få en sexa.",
+       "ja": "1が{出|で}るのも6が{出|で}るのも、{同|おな}じくらいの{確率|かくりつ}です。"
       }
+     ],
+     "collocations": [
+      "lika sannolika utfall",
+      "det är lika sannolikt att"
      ],
      "explanation": {
       "sv": "Två utfall är lika sannolika om inget av dem händer oftare än det andra. På en vanlig tärning är alla sex sidor lika sannolika, så varje sida har sannolikheten en sjättedel. Om tärningen är falsk, med en tyngre sida, är utfallen inte längre lika sannolika.",
@@ -300,7 +364,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

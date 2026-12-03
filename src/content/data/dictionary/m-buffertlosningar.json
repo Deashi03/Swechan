@@ -24,12 +24,16 @@
       {
        "sv": "Blodet är en buffertlösning.",
        "ja": "{血液|けつえき}は{緩衝液|かんしょうえき}です。"
+      },
+      {
+       "sv": "Buffertlösningen höll pH-värdet nästan stabilt.",
+       "ja": "{緩衝液|かんしょうえき}は、pH{値|ち}をほとんど{一定|いってい}に{保|たも}ちました。"
       }
      ],
      "register": "technical",
      "explanation": {
-      "sv": "En buffertlösning innehåller både en svag syra och en svag bas. Om det kommer in lite syra, tar basen hand om den. Om det kommer in lite bas, tar syran hand om den. Därför ändras pH-värdet nästan inte. Blodet och havet fungerar som buffertlösningar.",
-      "ja": "{緩衝液|かんしょうえき}には、{弱|よわ}い{酸|さん}と{弱|よわ}い{塩基|えんき}の{両方|りょうほう}が{含|ふく}まれています。{酸|さん}が{少|すこ}し{入|はい}ってくると{塩基|えんき}がそれを{処理|しょり}し、{塩基|えんき}が{少|すこ}し{入|はい}ってくると{酸|さん}がそれを{処理|しょり}します。そのため、pH{値|ち}はほとんど{変|か}わりません。{血液|けつえき}や{海|うみ}も{緩衝液|かんしょうえき}として{働|はたら}きます。"
+      "sv": "En buffertlösning innehåller en svag syra och en bas som hör ihop med syran. Om det kommer in lite syra tar basen hand om den, och om det kommer in lite bas tar syran hand om den. Därför ändras pH-värdet nästan inte. Blodet och havet fungerar som buffertlösningar.",
+      "ja": "{緩衝液|かんしょうえき}には、{弱|よわ}い{酸|さん}と、その{酸|さん}と{対|つい}になる{塩基|えんき}が{含|ふく}まれています。{酸|さん}が{少|すこ}し{入|はい}ってくると{塩基|えんき}がそれを{処理|しょり}し、{塩基|えんき}が{少|すこ}し{入|はい}ってくると{酸|さん}がそれを{処理|しょり}します。そのため、pH{値|ち}はほとんど{変|か}わりません。{血液|けつえき}や{海|うみ}も{緩衝液|かんしょうえき}として{働|はたら}きます。"
      },
      "tags": [
       "kemi",
@@ -39,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.syra-basbalans",
@@ -65,6 +73,10 @@
       {
        "sv": "Njurarna och lungorna styr kroppens syra-basbalans.",
        "ja": "{腎臓|じんぞう}と{肺|はい}が、{体|からだ}の{酸塩基平衡|さんえんきへいこう}を{調節|ちょうせつ}しています。"
+      },
+      {
+       "sv": "Om syra-basbalansen rubbas kan man bli sjuk.",
+       "ja": "{酸塩基平衡|さんえんきへいこう}が{乱|みだ}れると、{病気|びょうき}になることがあります。"
       }
      ],
      "register": "technical",
@@ -80,7 +92,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vätekarbonat",
@@ -106,6 +122,10 @@
       {
        "sv": "Vätekarbonat i blodet tar upp vätejoner.",
        "ja": "{血液|けつえき}の{中|なか}の{炭酸水素|たんさんすいそ}イオンは、{水素|すいそ}イオンを{受|う}け{取|と}ります。"
+      },
+      {
+       "sv": "Bikarbonat är natriumvätekarbonat.",
+       "ja": "{重曹|じゅうそう}は{炭酸水素|たんさんすいそ}ナトリウムです。"
       }
      ],
      "register": "technical",
@@ -121,7 +141,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hyperventilera",
@@ -148,12 +172,20 @@
       {
        "sv": "Han blev yr när han hyperventilerade.",
        "ja": "{彼|かれ}は{過呼吸|かこきゅう}になって、めまいがしました。"
+      },
+      {
+       "sv": "Hon började hyperventilera av rädsla.",
+       "ja": "{彼女|かのじょ}は{恐怖|きょうふ}で{過呼吸|かこきゅう}になり{始|はじ}めました。"
       }
      ],
      "explanation": {
       "sv": "När man hyperventilerar andas man ut för mycket koldioxid. Då blir blodet lite mer basiskt än vanligt, och man kan bli yr och känna att det sticker i händerna. Det går oftast över om man lugnar sig och andas långsamt.",
       "ja": "{過呼吸|かこきゅう}になると、{二酸化炭素|にさんかたんそ}を{吐|は}き{出|だ}しすぎます。すると{血液|けつえき}がいつもより{少|すこ}し{塩基性|えんきせい}に{傾|かたむ}き、めまいがしたり、{手|て}がしびれたりすることがあります。たいていは、{落|お}ち{着|つ}いてゆっくり{息|いき}をすれば{治|おさ}まります。"
      },
+     "collocations": [
+      "börja hyperventilera",
+      "hyperventilera av panik"
+     ],
      "frame": {
       "subject": "Hon"
      },
@@ -165,7 +197,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kalkrik",
@@ -192,6 +228,10 @@
        "ja": "ゴットランド{島|とう}の{土|つち}は{石灰分|せっかいぶん}が{多|おお}いです。"
       }
      ],
+     "explanation": {
+      "sv": "Kalkrik mark eller kalkrikt vatten innehåller mycket kalk. På Gotland och Öland är berggrunden kalkrik, och där klarar sjöarna surt regn bättre.",
+      "ja": "{石灰分|せっかいぶん}の{多|おお}い{土|つち}や{水|みず}には、{石灰|せっかい}がたくさん{含|ふく}まれています。ゴットランド{島|とう}やエーランド{島|とう}は{岩盤|がんばん}に{石灰分|せっかいぶん}が{多|おお}く、そこの{湖|みずうみ}は{酸性雨|さんせいう}に{強|つよ}いです。"
+     },
      "tags": [
       "kemi",
       "lösningar"
@@ -200,7 +240,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kalkfattig",
@@ -227,6 +271,10 @@
        "ja": "{石灰分|せっかいぶん}の{少|すく}ない{地域|ちいき}の{湖|みずうみ}は、{酸性|さんせい}になりやすいです。"
       }
      ],
+     "explanation": {
+      "sv": "Kalkfattig mark eller kalkfattigt vatten innehåller lite kalk. Stora delar av Sverige har kalkfattig berggrund, och där blir sjöarna lätt sura.",
+      "ja": "{石灰分|せっかいぶん}の{少|すく}ない{土|つち}や{水|みず}には、{石灰|せっかい}があまり{含|ふく}まれていません。スウェーデンの{多|おお}くの{地域|ちいき}は{岩盤|がんばん}の{石灰分|せっかいぶん}が{少|すく}なく、そこの{湖|みずうみ}は{酸性|さんせい}になりやすいです。"
+     },
      "tags": [
       "kemi",
       "lösningar"
@@ -235,7 +283,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

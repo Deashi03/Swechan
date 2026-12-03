@@ -24,7 +24,17 @@
       {
        "sv": "Medianen av 3, 5 och 9 är 5.",
        "ja": "3、5、9の{中央値|ちゅうおうち}は5です。"
+      },
+      {
+       "sv": "Medianen av 2, 4, 6 och 10 är 5, alltså talet mittemellan 4 och 6.",
+       "ja": "2、4、6、10 の{中央値|ちゅうおうち}は、4 と 6 のちょうど{真|ま}ん{中|なか}の 5 です。"
       }
+     ],
+     "labelSv": "statistik",
+     "collocations": [
+      "räkna ut medianen",
+      "medianen ligger på",
+      "medianlön"
      ],
      "explanation": {
       "sv": "För att hitta medianen ställer man alla värden i storleksordning och tar värdet i mitten. Om antalet värden är jämnt finns det två värden i mitten, och då tar man talet mittemellan dem. Medianen påverkas mycket mindre än medelvärdet av ett enda mycket stort eller litet värde.",
@@ -36,9 +46,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.median.2",
+     "ja": "（{三角形|さんかくけい}の）{中線|ちゅうせん}",
+     "defSv": "En linje i en triangel från ett hörn till mitten av sidan mitt emot.",
+     "defJa": "{三角形|さんかくけい}の{頂点|ちょうてん}から、{向|む}かい{合|あ}う{辺|へん}の{真|ま}ん{中|なか}まで{引|ひ}いた{線|せん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En triangel har tre medianer.",
+       "ja": "{三角形|さんかくけい}には{中線|ちゅうせん}が 3 {本|ぼん}あります。"
+      }
+     ],
+     "labelSv": "triangel",
+     "tags": [
+      "matematik",
+      "geometri"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-genomsnitt",
@@ -61,6 +99,10 @@
        "ja": "{生徒|せいと}たちは{平均|へいきん}して{一晩|ひとばん}に8{時間|じかん}{寝|ね}ています。"
       }
      ],
+     "explanation": {
+      "sv": "I genomsnitt betyder att man har räknat ut medelvärdet. Om tre personer sover 6, 8 och 10 timmar, sover de i genomsnitt 8 timmar. Uttrycket är vanligt i nyheter och statistik.",
+      "ja": "「i genomsnitt」は、{平均値|へいきんち}を{計算|けいさん}するとという{意味|いみ}です。3 {人|にん}が 6 {時間|じかん}、8 {時間|じかん}、10 {時間|じかん}{寝|ね}るなら、{平均|へいきん}して 8 {時間|じかん}{寝|ね}ていることになります。ニュースや{統計|とうけい}でよく{使|つか}われます。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -69,7 +111,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lägesmått",
@@ -95,7 +141,16 @@
       {
        "sv": "Medelvärde och median är två vanliga lägesmått.",
        "ja": "{平均値|へいきんち}と{中央値|ちゅうおうち}は、よく{使|つか}われる{二|ふた}つの{代表値|だいひょうち}です。"
+      },
+      {
+       "sv": "Vilket lägesmått passar bäst när en lön är mycket högre än de andra?",
+       "ja": "{一人|ひとり}の{給料|きゅうりょう}だけがほかよりずっと{高|たか}いとき、どの{代表値|だいひょうち}がいちばん{合|あ}っていますか。"
       }
+     ],
+     "collocations": [
+      "ett vanligt lägesmått",
+      "lägesmått och spridningsmått",
+      "jämföra lägesmått"
      ],
      "explanation": {
       "sv": "Ett lägesmått säger var ungefär i mitten en datamängd ligger. De tre vanligaste lägesmåtten i skolan är medelvärde, median och typvärde. Ordet är ett fackord som man främst möter i matematik och statistik.",
@@ -109,7 +164,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mittersta",
@@ -137,6 +196,10 @@
        "ja": "{彼|かれ}は{真|ま}ん{中|なか}の{椅子|いす}に{座|すわ}っています。"
       }
      ],
+     "explanation": {
+      "sv": "Det mittersta är det som står i mitten, med lika många på varje sida. Om fem personer står i en rad är den tredje personen den mittersta. I statistik är det mittersta värdet medianen.",
+      "ja": "「mittersta」は、{両側|りょうがわ}に{同|おな}じ{数|かず}ずつあって{真|ま}ん{中|なか}にあるものです。5 {人|にん}が{一列|いちれつ}に{並|なら}んでいれば、3 {番目|ばんめ}の{人|ひと}が{真|ま}ん{中|なか}です。{統計|とうけい}では、{真|ま}ん{中|なか}の{値|あたい}が{中央値|ちゅうおうち}です。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -145,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.extremvärde",
@@ -171,9 +238,18 @@
       {
        "sv": "Ett enda extremvärde kan ändra medelvärdet mycket.",
        "ja": "{外|はず}れ{値|ち}が{一|ひと}つあるだけで、{平均値|へいきんち}が{大|おお}きく{変|か}わることがあります。"
+      },
+      {
+       "sv": "Om vi tar bort extremvärdet blir medelvärdet 32 500 kronor.",
+       "ja": "{外|はず}れ{値|ち}を{除|のぞ}くと、{平均値|へいきんち}は 3{万|まん}2500 クローナになります。"
       }
      ],
      "labelSv": "statistik",
+     "collocations": [
+      "ett enda extremvärde",
+      "ta bort extremvärden",
+      "påverkas av extremvärden"
+     ],
      "explanation": {
       "sv": "Ett extremvärde skiljer sig mycket från de andra värdena, till exempel en lön på 120 000 kronor när alla andra har en lön runt 30 000. Extremvärden kan dra medelvärdet uppåt eller nedåt. Ibland beror de på ett fel när man har samlat in data.",
       "ja": "「extremvärde」は、ほかの{値|あたい}と{大|おお}きく{違|ちが}う{値|あたい}です。たとえば、ほかの{人|ひと}がみな3{万|まん}クローナ{前後|ぜんご}なのに、{一人|ひとり}だけ12{万|まん}クローナの{給料|きゅうりょう}がある{場合|ばあい}です。{外|はず}れ{値|ち}は{平均値|へいきんち}を{上|あ}げたり{下|さ}げたりします。データを{集|あつ}めるときのミスが{原因|げんいん}のこともあります。"
@@ -184,7 +260,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.extremvärde.2",
@@ -196,7 +273,15 @@
       {
        "sv": "Funktionen har två extremvärden i intervallet.",
        "ja": "この{関数|かんすう}は、この{区間|くかん}に{二|ふた}つの{極値|きょくち}をもちます。"
+      },
+      {
+       "sv": "Funktionens största värde är ett extremvärde.",
+       "ja": "{関数|かんすう}の{最大値|さいだいち}は{極値|きょくち}の{一|ひと}つです。"
       }
+     ],
+     "collocations": [
+      "funktionens extremvärden",
+      "bestämma extremvärden"
      ],
      "labelSv": "funktion",
      "explanation": {
@@ -209,9 +294,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.över-genomsnittet",
@@ -234,6 +324,10 @@
        "ja": "{彼女|かのじょ}のテストの{結果|けっか}は{平均|へいきん}より{上|うえ}です。"
       }
      ],
+     "explanation": {
+      "sv": "Över genomsnittet betyder högre eller mer än medelvärdet. Man säger till exempel att en lön, en temperatur eller ett resultat ligger över genomsnittet. Motsatsen är under genomsnittet.",
+      "ja": "「över genomsnittet」は、{平均値|へいきんち}より{高|たか}い、または{多|おお}いという{意味|いみ}です。{給料|きゅうりょう}、{気温|きおん}、{結果|けっか}などが「över genomsnittet（{平均|へいきん}より{上|うえ}）」にある、のように{言|い}います。{反対|はんたい}は「under genomsnittet」です。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -242,7 +336,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.under-genomsnittet",
@@ -265,6 +363,10 @@
        "ja": "7{月|がつ}の{雨|あめ}は{平均|へいきん}より{少|すく}なかったです。"
       }
      ],
+     "explanation": {
+      "sv": "Under genomsnittet betyder lägre eller mindre än medelvärdet. Om det brukar vara 17 grader i juli men bara blir 15, har juli varit under genomsnittet. Man kan också säga att något ligger under genomsnittet.",
+      "ja": "「under genomsnittet」は、{平均値|へいきんち}より{低|ひく}い、または{少|すく}ないという{意味|いみ}です。7{月|がつ}はふつう 17 {度|ど}なのに 15 {度|ど}にしかならなければ、7{月|がつ}は{平均|へいきん}より{下|した}だったことになります。「ligger under genomsnittet（{平均|へいきん}より{下|した}にある）」とも{言|い}います。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -273,7 +375,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medellön",
@@ -301,6 +407,10 @@
        "ja": "その{会社|かいしゃ}の{平均給与|へいきんきゅうよ}は{月|つき}3{万|まん}8000クローナです。"
       }
      ],
+     "explanation": {
+      "sv": "Medellönen är summan av alla löner delad med antalet personer. Några få mycket höga löner kan göra medellönen högre än det de flesta får i lön. Därför säger medellönen inte alltid vad en vanlig person får i lön.",
+      "ja": "「medellön」は、すべての{給料|きゅうりょう}の{合計|ごうけい}を{人数|にんずう}で{割|わ}ったものです。とても{高|たか}い{給料|きゅうりょう}が{少|すこ}しあるだけで、{平均給与|へいきんきゅうよ}はほとんどの{人|ひと}がもらう{額|がく}より{高|たか}くなることがあります。そのため、{平均給与|へいきんきゅうよ}がふつうの{人|ひと}の{給料|きゅうりょう}を{表|あらわ}すとは{限|かぎ}りません。"
+     },
      "tags": [
       "matematik",
       "statistik"
@@ -309,7 +419,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

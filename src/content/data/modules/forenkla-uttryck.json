@@ -1,11 +1,11 @@
 {
  "id": "m.forenkla-uttryck",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-02",
  "titleSv": "Förenkla uttryck",
  "titleJa": "{式|しき}の{簡略化|かんりゃくか}",
- "descriptionSv": "Förenkla uttryck: förenkla, krånglig, skriva om, slå ihop, ta bort, multiplicera in, byta tecken, ta ut varandra, bryta ut, gemensam faktor, i enklaste form, likvärdig, överskådlig, utföra, kontrollera och jämföra.",
- "descriptionJa": "{式|しき}の{簡略化|かんりゃくか}：{簡単|かんたん}にする、ややこしい、{書|か}き{直|なお}す、まとめる、{取|と}り{除|のぞ}く、かっこを{外|はず}す、{符号|ふごう}が{変|か}わる、{打|う}ち{消|け}し{合|あ}う、くくり{出|だ}す、{共通因数|きょうつういんすう}、もっとも{簡単|かんたん}な{形|かたち}で、{同等|どうとう}の、{見|み}やすい、{行|おこな}う、{確認|かくにん}する、{比|くら}べる。",
+ "descriptionSv": "Lär dig att göra ett krångligt uttryck enklare: ta bort parenteser, slå ihop termer av samma slag, bryta ut en gemensam faktor och kontrollera svaret.",
+ "descriptionJa": "かっこを{外|はず}す、{同類項|どうるいこう}をまとめる、{共通因数|きょうつういんすう}をくくり{出|だ}す、{答|こた}えを{確|たし}かめるなど、ややこしい{式|しき}を{簡単|かんたん}にする{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
@@ -158,7 +158,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen. Räkneexemplet är kontrollerat: 3(x + 4) − (x − 2) + 2x = 4x + 14 = 2(2x + 7)."
+   {
+    "text": "3(x + 4) − (x − 2) + 2x = 4x + 14 = 2(2x + 7). När x = 1 blir både det första och det sista uttrycket 18.",
+    "source": "Kontrollräkning med algebrans räkneregler",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +174,6 @@
    "Tycker du om att kontrollera dina svar, eller litar du på dig själv?",
    "Var det lätt eller svårt att förenkla uttryck i skolan?"
   ]
- }
+ },
+ "standard": 2
 }
