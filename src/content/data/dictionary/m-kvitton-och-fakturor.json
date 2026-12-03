@@ -64,6 +64,10 @@
       {
        "sv": "Kan jag få ett specificerat kvitto?",
        "ja": "{明細|めいさい}つきのレシートをもらえますか？"
+      },
+      {
+       "sv": "Kvittot är specificerat, så vi ser vad allt kostar.",
+       "ja": "レシートは{明細|めいさい}つきなので、{全部|ぜんぶ}の{値段|ねだん}がわかります。"
       }
      ],
      "tags": [
@@ -76,9 +80,17 @@
      "explanation": {
       "sv": "Ett specificerat kvitto visar varje vara eller tjänst på en egen rad med sitt eget pris, i stället för bara summan av allt. Man behöver det till exempel när jobbet ska betala tillbaka en middag, eller när man vill kontrollera vad man har betalat för.",
       "ja": "「specificerad」なレシートは、{合計|ごうけい}{金額|きんがく}だけでなく、{一|ひと}つ{一|ひと}つの{商品|しょうひん}やサービスが{別々|べつべつ}の{行|ぎょう}にそれぞれの{値段|ねだん}と{一緒|いっしょ}に{書|か}いてあります。{例|たと}えば{会社|かいしゃ}に{食事代|しょくじだい}を{払|はら}ってもらうときや、{何|なに}に{払|はら}ったか{確|たし}かめたいときに{必要|ひつよう}です。"
-     }
+     },
+     "collocations": [
+      "ett specificerat kvitto",
+      "en specificerad faktura"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.faktura",
@@ -104,6 +116,10 @@
       {
        "sv": "Fakturan kom i går.",
        "ja": "{請求書|せいきゅうしょ}が{昨日|きのう}{届|とど}きました。"
+      },
+      {
+       "sv": "Jag betalar alla fakturor den 25:e.",
+       "ja": "{私|わたし}は{請求書|せいきゅうしょ}を{全部|ぜんぶ}25{日|にち}に{払|はら}います。"
       }
      ],
      "tags": [
@@ -116,9 +132,18 @@
      "explanation": {
       "sv": "En faktura är ett papper eller mejl från ett företag där det står vad man ska betala, hur mycket och senast vilken dag. Man betalar den efteråt, ofta i appen på banken.",
       "ja": "「faktura」は、{何|なに}にいくらをいつまでに{払|はら}うかが{書|か}いてある、{会社|かいしゃ}からの{紙|かみ}やメールです。あとで、よく{銀行|ぎんこう}のアプリで{払|はら}います。"
-     }
+     },
+     "collocations": [
+      "betala en faktura",
+      "få en faktura",
+      "betala mot faktura"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fakturera",
@@ -145,6 +170,10 @@
       {
        "sv": "Företaget fakturerar oss varje månad.",
        "ja": "その{会社|かいしゃ}は{毎月|まいつき}{請求書|せいきゅうしょ}を{送|おく}ってきます。"
+      },
+      {
+       "sv": "Vi fakturerar dig när varan har kommit.",
+       "ja": "{商品|しょうひん}が{届|とど}いたら、{請求書|せいきゅうしょ}をお{送|おく}りします。"
       }
      ],
      "frame": {
@@ -161,9 +190,17 @@
      "explanation": {
       "sv": "Att fakturera betyder att ett företag skickar en faktura, alltså ett papper eller mejl där det står vad kunden ska betala och när. Man betalar alltså efteråt, inte direkt.",
       "ja": "「fakturera」は、{会社|かいしゃ}が{請求書|せいきゅうしょ}、つまりお{客|きゃく}がいつまでにいくら{払|はら}うかを{書|か}いた{紙|かみ}やメールを{送|おく}ることです。つまり、その{場|ば}ではなくあとで{払|はら}います。"
-     }
+     },
+     "collocations": [
+      "fakturera kunden",
+      "fakturera i efterhand"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.e-faktura",
@@ -199,7 +236,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pappersfaktura",
@@ -235,7 +276,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.belopp",
@@ -261,6 +306,10 @@
       {
        "sv": "Beloppet är 450 kronor.",
        "ja": "{金額|きんがく}は450クローナです。"
+      },
+      {
+       "sv": "Skriv in beloppet och tryck på Betala.",
+       "ja": "{金額|きんがく}を{入力|にゅうりょく}して、「{支払|しはら}う」を{押|お}してください。"
       }
      ],
      "labelSv": "pengar",
@@ -274,7 +323,14 @@
      "explanation": {
       "sv": "Ett belopp är en summa pengar, ofta ett bestämt tal på en faktura eller ett kvitto. Ordet är lite formellt och används mycket i banker och på räkningar.",
       "ja": "「belopp」は、{請求書|せいきゅうしょ}やレシートにある{決|き}まった{数字|すうじ}など、お{金|かね}の{額|がく}です。{少|すこ}し{改|あらた}まった{言葉|ことば}で、{銀行|ぎんこう}や{請求書|せいきゅうしょ}でよく{使|つか}います。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "hela beloppet",
+      "betala in beloppet",
+      "ett stort belopp"
+     ],
+     "register": "formal"
     },
     {
      "id": "s.belopp.2",
@@ -299,9 +355,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förfallodag",
@@ -327,6 +388,10 @@
       {
        "sv": "Förfallodagen är den 30 november.",
        "ja": "{支払|しはら}い{期日|きじつ}は11{月|がつ}30{日|にち}です。"
+      },
+      {
+       "sv": "Betala senast på förfallodagen.",
+       "ja": "{支払|しはら}い{期日|きじつ}までに{払|はら}ってください。"
       }
      ],
      "tags": [
@@ -339,9 +404,18 @@
      "explanation": {
       "sv": "Förfallodagen är den sista dagen som man kan betala en faktura utan att få en avgift. Om man betalar efter förfallodagen kommer det ofta en påminnelse som kostar extra.",
       "ja": "「förfallodag」は、{手数料|てすうりょう}なしで{請求書|せいきゅうしょ}を{払|はら}える{最後|さいご}の{日|ひ}です。それを{過|す}ぎると、よく{追加|ついか}{料金|りょうきん}のかかる{督促|とくそく}が{来|き}ます。"
-     }
+     },
+     "collocations": [
+      "senast på förfallodagen",
+      "betala före förfallodagen"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.betala-in",
@@ -386,7 +460,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bankgiro",
@@ -412,6 +490,10 @@
       {
        "sv": "Betala till bankgiro 123-4567.",
        "ja": "バンクジーロ123-4567に{払|はら}ってください。"
+      },
+      {
+       "sv": "Bankgironumret står längst ner på fakturan.",
+       "ja": "バンクジーロ{番号|ばんごう}は{請求書|せいきゅうしょ}のいちばん{下|した}に{書|か}いてあります。"
       }
      ],
      "tags": [
@@ -424,9 +506,17 @@
      "explanation": {
       "sv": "Ett bankgiro är ett nummer som ett företag har för att ta emot betalningar. När man betalar en faktura i appen skriver man in det numret och ett annat nummer från fakturan.",
       "ja": "「bankgiro」は、{会社|かいしゃ}が{支払|しはら}いを{受|う}け{取|と}るための{番号|ばんごう}です。アプリで{請求書|せいきゅうしょ}を{払|はら}うときは、その{番号|ばんごう}と{請求書|せいきゅうしょ}にある{別|べつ}の{番号|ばんごう}を{入力|にゅうりょく}します。"
-     }
+     },
+     "collocations": [
+      "betala till bankgiro",
+      "bankgironummer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.OCR-nummer",
@@ -452,6 +542,10 @@
       {
        "sv": "Glöm inte att skriva OCR-numret.",
        "ja": "OCR{番号|ばんごう}を{書|か}くのを{忘|わす}れないで。"
+      },
+      {
+       "sv": "Jag skrev in fel OCR-nummer.",
+       "ja": "{間違|まちが}ったOCR{番号|ばんごう}を{入力|にゅうりょく}してしまいました。"
       }
      ],
      "tags": [
@@ -464,9 +558,17 @@
      "explanation": {
       "sv": "Ett OCR-nummer är en lång rad siffror på en faktura. Med den vet företaget vem som har betalat och för vad. Om man skriver fel kan betalningen hamna fel, så man ska kontrollera det noga.",
       "ja": "「OCR-nummer」は{請求書|せいきゅうしょ}にある{長|なが}い{数字|すうじ}の{列|れつ}です。これで{会社|かいしゃ}は{誰|だれ}が{何|なに}のために{払|はら}ったかがわかります。{間違|まちが}えると{支払|しはら}いが{正|ただ}しく{届|とど}かないので、よく{確認|かくにん}しましょう。"
-     }
+     },
+     "collocations": [
+      "skriva in OCR-numret",
+      "fel OCR-nummer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.autogiro",
@@ -492,6 +594,10 @@
       {
        "sv": "Jag betalar hyran med autogiro.",
        "ja": "{家賃|やちん}は{自動|じどう}{引|ひ}き{落|お}としで{払|はら}っています。"
+      },
+      {
+       "sv": "Kan jag betala elen med autogiro?",
+       "ja": "{電気代|でんきだい}を{自動引|じどうひ}き{落|お}としで{払|はら}えますか。"
       }
      ],
      "tags": [
@@ -504,9 +610,17 @@
      "explanation": {
       "sv": "Autogiro betyder att pengarna dras från ens konto automatiskt varje månad, till exempel för hyra eller el. Man behöver alltså inte komma ihåg att betala själv.",
       "ja": "「autogiro」は、{家賃|やちん}や{電気代|でんきだい}などのお{金|かね}が{毎月|まいつき}{自動的|じどうてき}に{口座|こうざ}から{引|ひ}き{落|お}とされることです。{自分|じぶん}で{払|はら}うのを{覚|おぼ}えておく{必要|ひつよう}がありません。"
-     }
+     },
+     "collocations": [
+      "betala med autogiro",
+      "ansluta till autogiro"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.påminnelseavgift",
@@ -532,6 +646,10 @@
       {
        "sv": "Påminnelseavgiften är 60 kronor.",
        "ja": "{督促|とくそく}{手数料|てすうりょう}は60クローナです。"
+      },
+      {
+       "sv": "Han fick betala en påminnelseavgift.",
+       "ja": "{彼|かれ}は{督促手数料|とくそくてすうりょう}を{払|はら}わなければなりませんでした。"
       }
      ],
      "tags": [
@@ -544,9 +662,17 @@
      "explanation": {
       "sv": "En påminnelseavgift är pengar som man måste betala extra om man har glömt att betala en faktura i tid och får ett brev om det. I Sverige får den vara högst 60 kronor.",
       "ja": "「påminnelseavgift」は、{請求書|せいきゅうしょ}の{支払|しはら}いを{忘|わす}れて{督促状|とくそくじょう}が{来|き}たときに、{追加|ついか}で{払|はら}うお{金|かね}です。スウェーデンでは60クローナまでと{決|き}まっています。"
-     }
+     },
+     "collocations": [
+      "få en påminnelseavgift",
+      "ta ut en påminnelseavgift"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inkasso",
@@ -572,6 +698,10 @@
       {
        "sv": "Om du inte betalar går fakturan till inkasso.",
        "ja": "{払|はら}わないと{請求書|せいきゅうしょ}は{債権|さいけん}{回収|かいしゅう}に{回|まわ}されます。"
+      },
+      {
+       "sv": "Hon fick ett brev från ett inkassoföretag.",
+       "ja": "{彼女|かのじょ}は{債権回収会社|さいけんかいしゅうがいしゃ}から{手紙|てがみ}を{受|う}け{取|と}りました。"
       }
      ],
      "tags": [
@@ -584,9 +714,19 @@
      "explanation": {
       "sv": "Inkasso betyder att ett särskilt företag tar över en räkning som ingen har betalat och försöker få in pengarna. Det kostar extra och kan bli ett problem för ens ekonomi, så man ska betala i tid.",
       "ja": "「inkasso」は、{払|はら}われていない{請求|せいきゅう}を{専門|せんもん}の{会社|かいしゃ}が{引|ひ}き{継|つ}いで、お{金|かね}を{回収|かいしゅう}しようとすることです。{追加|ついか}{料金|りょうきん}がかかり、お{金|かね}の{問題|もんだい}になることがあるので、{期限|きげん}どおりに{払|はら}いましょう。"
-     }
+     },
+     "collocations": [
+      "gå till inkasso",
+      "ett inkassokrav",
+      "skicka till inkasso"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

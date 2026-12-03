@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-02",
  "titleSv": "Sedlar och mynt",
  "titleJa": "{紙幣|しへい}と{硬貨|こうか}",
- "descriptionSv": "Sedlar och mynt: sedel, mynt, enkrona, femkrona, tiokrona, tjugolapp, hundralapp, femhundralapp, portmonnä, myntfack, småpengar, slant, spargris, ogiltig och Riksbanken.",
- "descriptionJa": "{紙幣|しへい}と{硬貨|こうか}：お{札|さつ}、コイン、1・5・10クローナ{硬貨|こうか}、20・100・500クローナ{札|さつ}、{小銭入|こぜにい}れ、{小銭|こぜに}、{貯金箱|ちょきんばこ}、{無効|むこう}の、スウェーデン{国立|こくりつ}{銀行|ぎんこう}。",
+ "descriptionSv": "Lär dig känna igen svenska sedlar och mynt, räkna kontanter och prata om att spara pengar och om gamla sedlar som inte gäller längre.",
+ "descriptionJa": "スウェーデンのお{札|さつ}と{硬貨|こうか}を{見分|みわ}け、{現金|げんきん}を{数|かぞ}え、お{金|かね}をためることや、もう{使|つか}えない{古|ふる}いお{札|さつ}について{話|はな}せるようになります。",
  "categoryId": "R01-A05-T02",
  "tags": [
   "handel",
@@ -83,7 +83,7 @@
   "titleSv": "Leos spargris",
   "paragraphs": [
    "Leo har sparat pengar i sin spargris i tre år. I dag ska han räkna dem. Han tar ut alla mynt och sedlar och lägger dem på bordet.",
-   "Det är mest småpengar: många enkronor och femkronor, och några tiokronor. Tiokronan är guldfärgad och lite tyngre.",
+   "Det är mest småpengar: många enkronor och femkronor, och några tiokronor. Femkronan och tiokronan är guldfärgade, och tiokronan är lite tyngre.",
    "Det finns också några sedlar. Farmor har gett honom en tjugolapp varje födelsedag, och en gång fick han en hundralapp. På sedlarna finns bilder av kända svenskar.",
    "Längst ner ligger en gammal femhundralapp. ”Den är tyvärr ogiltig”, säger Erik. ”Riksbanken har bytt ut sedlarna. Men man kan kanske lösa in den hos Riksbanken.”",
    "Leo räknar till 843 kronor. Han vill köpa en ny cykel, men han har inte en slant mer.",
@@ -109,16 +109,16 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket mynt är guldfärgat?",
+    "promptSv": "Vilka mynt är guldfärgade?",
     "options": [
-     "Tiokronan",
-     "Enkronan",
-     "Femkronan",
-     "Inget"
+     "Femkronan och tiokronan",
+     "Bara enkronan",
+     "Enkronan och femkronan",
+     "Inga"
     ],
     "correctIndex": 0,
-    "explanationSv": "Tiokronan är guldfärgad och lite tyngre.",
-    "explanationJa": "10クローナ{硬貨|こうか}です。"
+    "explanationSv": "Femkronan och tiokronan är guldfärgade, och tiokronan är lite tyngre.",
+    "explanationJa": "5クローナ{硬貨|こうか}と10クローナ{硬貨|こうか}です。"
    },
    {
     "kind": "choice",
@@ -155,7 +155,24 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Femkronan och tiokronan är gjorda av nordiskt guld (en guldfärgad legering); femkronan väger 6,10 g och tiokronan 6,60 g.",
+    "source": "Riksbankens föreskrifter (2014:84) om nya mynt av valörerna en krona, två kronor och fem kronor; Wikipedia, ”Swedish krona” (10-kronan: nordiskt guld, 6,60 g)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "På de svenska sedlarna finns porträtt av kända svenskar, till exempel Astrid Lindgren på 20-kronorssedeln och Greta Garbo på 100-kronorssedeln.",
+    "source": "Riksbanken, ”Sedlar” (sedelserien från 2015–2016)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Riksbanken löser in ogiltiga svenska sedlar mot en avgift. Från 1 juli 2027 löser Riksbanken inte in sedlar som har varit ogiltiga i mer än tio år.",
+    "source": "Riksbanken, ”Att lösa in ogiltiga sedlar” och pressmeddelandet ”Möjligheten att lösa in ogiltiga sedlar upphör 1 juli 2027” (2026)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +183,6 @@
    "Har du småpengar i plånboken just nu?",
    "Vilka bilder finns på japanska sedlar?"
   ]
- }
+ },
+ "standard": 2
 }

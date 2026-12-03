@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mynt",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enkrona",
@@ -106,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.femkrona",
@@ -142,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tiokrona",
@@ -178,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tjugolapp",
@@ -218,7 +238,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hundralapp",
@@ -254,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.femhundralapp",
@@ -290,7 +318,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.portmonnä",
@@ -326,7 +358,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.myntfack",
@@ -362,7 +398,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.småpengar",
@@ -385,15 +425,40 @@
        "ja": "{小銭|こぜに}ある？"
       }
      ],
+     "labelSv": "mynt",
      "tags": [
       "handel",
       "pengar"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.småpengar.2",
+     "ja": "はした{金|がね}、わずかなお{金|かね}",
+     "defSv": "En liten summa pengar som inte betyder mycket för någon.",
+     "defJa": "{誰|だれ}かにとって、たいしたことのない{少|すこ}しのお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hundra kronor är småpengar för honom.",
+       "ja": "{彼|かれ}にとって100クローナははした{金|がね}です。"
+      }
+     ],
+     "labelSv": "liten summa",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slant",
@@ -419,8 +484,13 @@
       {
        "sv": "Hon har inte en slant kvar.",
        "ja": "{彼女|かのじょ}は{一銭|いっせん}も{残|のこ}っていません。"
+      },
+      {
+       "sv": "Har du en slant till kaffet?",
+       "ja": "コーヒー{代|だい}の{小銭|こぜに}ある？"
       }
      ],
+     "labelSv": "mynt",
      "register": "informal",
      "tags": [
       "handel",
@@ -432,9 +502,46 @@
      "explanation": {
       "sv": "En slant är ett vardagligt ord för ett mynt eller lite pengar. ”Inte en slant” betyder inga pengar alls. Man kan också säga att något kostar en slant, alltså ganska mycket.",
       "ja": "「slant」は{硬貨|こうか}や{少|すこ}しのお{金|かね}のくだけた{言|い}い{方|かた}です。「inte en slant」は「{一銭|いっせん}もない」という{意味|いみ}です。「kosta en slant」は「けっこうお{金|かね}がかかる」という{意味|いみ}になります。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "inte en slant",
+      "en slant till kaffet"
+     ]
+    },
+    {
+     "id": "s.slant.2",
+     "ja": "かなりのお{金|かね}",
+     "defSv": "En ganska stor summa pengar.",
+     "defJa": "かなり{多|おお}くのお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den nya soffan kostade en slant.",
+       "ja": "{新|あたら}しいソファーはかなり{高|たか}かったです。"
+      },
+      {
+       "sv": "Hon fick en hel slant för sin gamla bil.",
+       "ja": "{彼女|かのじょ}は{古|ふる}い{車|くるま}を{売|う}って、かなりのお{金|かね}を{手|て}に{入|い}れました。"
+      }
+     ],
+     "labelSv": "summa",
+     "collocations": [
+      "kosta en slant",
+      "tjäna en hel slant"
+     ],
+     "register": "informal",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spargris",
@@ -470,7 +577,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ogiltig",
@@ -504,6 +615,11 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Ett ogiltigt kort eller en gammal sedel kan man inte använda längre. Motsatsen är giltig.",
+      "ja": "「ogiltig」なカードや{古|ふる}いお{札|さつ}は、もう{使|つか}えません。{反対|はんたい}は「giltig（{有効|ゆうこう}な）」です。"
      }
     },
     {
@@ -529,7 +645,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.ogiltig.3",
@@ -554,7 +671,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
     }
    ],
    "senseInventory": {
@@ -591,7 +709,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

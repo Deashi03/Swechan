@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smaka-konstigt",
@@ -80,7 +84,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.surna",
@@ -121,7 +129,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.felaktig",
@@ -155,9 +167,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En felaktig vara har ett fel, till exempel en trasig förpackning. Ett felaktigt svar är ett svar som inte är rätt.",
+      "ja": "「felaktig」な{商品|しょうひん}には、パッケージが{破|やぶ}れているなどの{欠陥|けっかん}があります。「felaktigt svar」は、{正|ただ}しくない{答|こた}えのことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glasbit",
@@ -194,7 +214,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.främmande-föremål",
@@ -215,6 +239,10 @@
       {
        "sv": "Hon hittade ett främmande föremål i brödet.",
        "ja": "{彼女|かのじょ}はパンの{中|なか}に{異物|いぶつ}を{見|み}つけました。"
+      },
+      {
+       "sv": "Det fanns främmande föremål i flera paket.",
+       "ja": "いくつかのパックに{異物|いぶつ}が{入|はい}っていました。"
       }
      ],
      "tags": [
@@ -228,9 +256,18 @@
      "explanation": {
       "sv": "Ett främmande föremål är något som inte hör hemma där det finns, till exempel en bit plast i maten eller något litet som har fastnat i ögat. Ordet är formellt.",
       "ja": "「främmande föremål」は、{食|た}べ{物|もの}の{中|なか}のプラスチックのかけらや、{目|め}に{入|はい}った{小|ちい}さな{物|もの}など、そこにあるべきではない{物|もの}です。{改|あらた}まった{言葉|ことば}です。"
-     }
+     },
+     "collocations": [
+      "hitta ett främmande föremål",
+      "främmande föremål i maten"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.obruten",
@@ -255,8 +292,13 @@
       {
        "sv": "Förpackningen var obruten.",
        "ja": "{包装|ほうそう}は{未開封|みかいふう}でした。"
+      },
+      {
+       "sv": "Lämna tillbaka varan i obruten förpackning.",
+       "ja": "{商品|しょうひん}は{未開封|みかいふう}のまま{返品|へんぴん}してください。"
       }
      ],
+     "labelSv": "om förpackning",
      "tags": [
       "handel",
       "butik",
@@ -268,9 +310,46 @@
      "explanation": {
       "sv": "Obruten betyder att ingen har öppnat förpackningen, så att den ser ut som när den lämnade fabriken. Om förpackningen är obruten kan man vara säker på att ingen har ändrat innehållet.",
       "ja": "「obruten」は、{誰|だれ}も{包装|ほうそう}を{開|あ}けておらず、{工場|こうじょう}を{出|で}たときのままだという{意味|いみ}です。{未開封|みかいふう}なら、{中身|なかみ}が{変|か}えられていないと{安心|あんしん}できます。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "obruten förpackning",
+      "en obruten flaska"
+     ]
+    },
+    {
+     "id": "s.obruten.2",
+     "ja": "{途切|とぎ}れない、{連続|れんぞく}した",
+     "defSv": "Som fortsätter hela tiden, utan paus.",
+     "defJa": "{休|やす}みなく、ずっと{続|つづ}いている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det kom en obruten rad av bilar.",
+       "ja": "{車|くるま}が{途切|とぎ}れなく{続|つづ}いていました。"
+      },
+      {
+       "sv": "Hon sov åtta timmar obrutet.",
+       "ja": "{彼女|かのじょ}は8{時間|じかん}、{一度|いちど}も{起|お}きずに{眠|ねむ}りました。"
+      }
+     ],
+     "labelSv": "utan paus",
+     "collocations": [
+      "en obruten rad",
+      "obruten sömn",
+      "sova obrutet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.visa-upp",
@@ -316,7 +395,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reklamation",
@@ -342,6 +425,10 @@
       {
        "sv": "Butiken tar emot reklamationer i kassan.",
        "ja": "{店|みせ}はレジでクレームを{受|う}け{付|つ}けています。"
+      },
+      {
+       "sv": "Hon gjorde en reklamation på den trasiga lampan.",
+       "ja": "{彼女|かのじょ}は{壊|こわ}れたランプについてクレームを{申|もう}し{出|で}ました。"
       }
      ],
      "tags": [
@@ -355,9 +442,21 @@
      "explanation": {
       "sv": "En reklamation är när man säger till butiken att en vara är trasig eller felaktig och ber om en ny, pengarna tillbaka eller att den lagas. I Sverige har man rätt att reklamera i tre år.",
       "ja": "「reklamation」は、{商品|しょうひん}が{壊|こわ}れていたり{欠陥|けっかん}があったりすると{店|みせ}に{伝|つた}えて、{交換|こうかん}・{返金|へんきん}・{修理|しゅうり}を{求|もと}めることです。スウェーデンでは3{年間|ねんかん}その{権利|けんり}があります。"
+     },
+     "collocations": [
+      "göra en reklamation",
+      "ta emot en reklamation"
+     ],
+     "usageNote": {
+      "sv": "Verbet är reklamera och substantivet är reklamation: Jag vill reklamera mjölken. Jag har gjort en reklamation.",
+      "ja": "{動詞|どうし}は「reklamera」、{名詞|めいし}は「reklamation」です：Jag vill reklamera mjölken.（この{牛乳|ぎゅうにゅう}についてクレームを{言|い}いたいです）Jag har gjort en reklamation.（クレームを{申|もう}し{出|で}ました）"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-tillbaka",
@@ -401,7 +500,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.ta-tillbaka.2",
@@ -425,9 +525,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pengarna-tillbaka",
@@ -459,7 +564,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.butikschef",
@@ -496,7 +605,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontakta",
@@ -538,7 +651,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
