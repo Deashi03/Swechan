@@ -34,7 +34,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.tips.2",
@@ -55,9 +56,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.tips.3",
+     "ja": "サッカーくじ",
+     "defSv": "Ett spel där man gissar hur det går i fotboll och kan vinna pengar.",
+     "defJa": "サッカーの{試合|しあい}の{結果|けっか}を{予想|よそう}して、お{金|かね}が{当|あ}たることもあるゲーム。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Morfar spelar på tips varje lördag.",
+       "ja": "{祖父|そふ}は{毎週土曜日|まいしゅうどようび}にサッカーくじを{買|か}います。"
+      }
+     ],
+     "labelSv": "spel",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rådfråga",
@@ -99,7 +124,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.om-jag-var-du",
@@ -135,7 +164,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rådvill",
@@ -160,6 +193,10 @@
       {
        "sv": "Hon stod rådvill och visste inte vem hon skulle ringa.",
        "ja": "{彼女|かのじょ}は{途方|とほう}に{暮|く}れて、{誰|だれ}に{電話|でんわ}すればいいかわかりませんでした。"
+      },
+      {
+       "sv": "Han blev rådvill när bilen inte startade.",
+       "ja": "{車|くるま}のエンジンがかからず、{彼|かれ}は{途方|とほう}に{暮|く}れました。"
       }
      ],
      "explanation": {
@@ -173,9 +210,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "stå rådvill",
+      "bli rådvill"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.välmenande",
@@ -201,6 +246,10 @@
       {
        "sv": "Släkten gav många välmenande råd om barnet.",
        "ja": "{親戚|しんせき}は{赤|あか}ちゃんについて、よかれと{思|おも}ってたくさんのアドバイスをくれました。"
+      },
+      {
+       "sv": "Hon är välmenande, men hon lägger sig i för mycket.",
+       "ja": "{彼女|かのじょ}は{善意|ぜんい}からしているのですが、{口|くち}を{出|だ}しすぎます。"
       }
      ],
      "explanation": {
@@ -214,9 +263,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "välmenande råd",
+      "en välmenande vän",
+      "välmenande men"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pekpinne",
@@ -242,6 +300,10 @@
       {
        "sv": "Hon gav råd utan pekpinnar.",
        "ja": "{彼女|かのじょ}はお{説教|せっきょう}をせずにアドバイスをしました。"
+      },
+      {
+       "sv": "Föräldrarna pratade med barnen utan pekpinnar.",
+       "ja": "{両親|りょうしん}はお{説教|せっきょう}じみた{言|い}い{方|かた}をせずに{子|こ}どもたちと{話|はな}しました。"
       }
      ],
      "collocations": [
@@ -259,9 +321,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "bildligt",
+     "order": 1
+    },
+    {
+     "id": "s.pekpinne.2",
+     "ja": "{指|さ}し{棒|ぼう}",
+     "defSv": "En lång pinne som man pekar med, till exempel på en karta.",
+     "defJa": "{地図|ちず}などを{指|さ}すための{長|なが}い{棒|ぼう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Läraren pekade på kartan med en pekpinne.",
+       "ja": "{先生|せんせい}は{指|さ}し{棒|ぼう}で{地図|ちず}を{指|さ}しました。"
+      }
+     ],
+     "labelSv": "pinne",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ett-lyssnande-öra",
@@ -291,9 +378,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett lyssnande öra är en person som lyssnar på en utan att ge råd. Man säger att någon behöver ett lyssnande öra.",
+      "ja": "「ett lyssnande öra」は、{助言|じょげん}をせずに{話|はなし}を{聞|き}いてくれる{人|ひと}のことです。「{誰|だれ}かが ett lyssnande öra を{必要|ひつよう}としている」のように{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förstående",
@@ -328,9 +423,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är förstående försöker förstå hur någon annan har det och blir inte arg. En förstående chef låter en till exempel vara hemma när barnet är sjukt.",
+      "ja": "「förstående」な{人|ひと}は、ほかの{人|ひと}の{状況|じょうきょう}を{理解|りかい}しようとし、{怒|おこ}りません。たとえば、{理解|りかい}のある{上司|じょうし}は、{子|こ}どもが{病気|びょうき}のときに{家|いえ}にいさせてくれます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känna-med",
@@ -372,9 +475,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Att känna med någon är att förstå hur svårt hen har det och nästan känna samma sak själv. Man säger ofta: jag känner med dig.",
+      "ja": "「känna med」は、{相手|あいて}がどんなにつらいかを{理解|りかい}し、{自分|じぶん}も{同|おな}じように{感|かん}じるほど{思|おも}いやることです。「jag känner med dig（お{気持|きも}ちお{察|さっ}しします）」とよく{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-igenom",
@@ -416,7 +527,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Gå igenom betyder här att man har det svårt under en tid, till exempel när man har förlorat jobbet. Man säger gå igenom en svår tid.",
+      "ja": "ここでの「gå igenom」は、たとえば{仕事|しごと}を{失|うしな}ったときなどに、しばらくつらい{時期|じき}を{過|す}ごすことです。「gå igenom en svår tid（つらい{時期|じき}を{過|す}ごす）」と{言|い}います。"
+     },
+     "order": 1
     },
     {
      "id": "s.gå-igenom.2",
@@ -442,9 +558,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.gå-igenom.3",
+     "ja": "（{提案|ていあん}などが）{通|とお}る",
+     "defSv": "Bli godkänd, till exempel om en plan eller ett förslag.",
+     "defJa": "{計画|けいかく}や{提案|ていあん}などが{認|みと}められる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förslaget gick igenom på mötet.",
+       "ja": "その{提案|ていあん}は{会議|かいぎ}で{通|とお}りました。"
+      }
+     ],
+     "labelSv": "bli godkänd",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjälp-till-självhjälp",
@@ -465,6 +605,10 @@
       {
        "sv": "Hon ger hjälp till självhjälp och skriver inte hans brev åt honom.",
        "ja": "{彼女|かのじょ}は{自立|じりつ}のための{手助|てだす}けをしていて、{彼|かれ}の{代|か}わりに{手紙|てがみ}を{書|か}いたりはしません。"
+      },
+      {
+       "sv": "Kursen är tänkt som hjälp till självhjälp.",
+       "ja": "その{講座|こうざ}は、{自分|じぶん}で{解決|かいけつ}できるようになるための{手助|てだす}けとして{作|つく}られています。"
       }
      ],
      "explanation": {
@@ -478,9 +622,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ge hjälp till självhjälp",
+      "hjälp till självhjälp i stället för"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

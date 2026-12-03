@@ -38,9 +38,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Att övertala någon är att få personen att ändra sig genom att prata och ge bra skäl. Man säger övertala någon att göra något.",
+      "ja": "「övertala」は、{話|はな}をしてよい{理由|りゆう}を{示|しめ}し、{相手|あいて}の{考|かんが}えを{変|か}えさせることです。「övertala någon att ...（{人|ひと}を〜するよう{説得|せっとく}する）」と{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lirka",
@@ -83,9 +91,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Att lirka är att försöka få någon att göra som man vill på ett mjukt och vänligt sätt, lite i taget. Ordet är vardagligt.",
+      "ja": "「lirka」は、やさしく、{少|すこ}しずつ、{相手|あいて}に{自分|じぶん}の{望|のぞ}むことをさせようとすることです。くだけた{言葉|ことば}です。"
+     },
+     "labelSv": "övertala",
+     "order": 1
+    },
+    {
+     "id": "s.lirka.2",
+     "ja": "（{少|すこ}しずつ{動|うご}かして）はめる",
+     "defSv": "Försiktigt flytta något lite i taget med händerna, så att det kommer på plats.",
+     "defJa": "{手|て}で{慎重|しんちょう}に{少|すこ}しずつ{動|うご}かして、{何|なに}かをうまくはめる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han lirkade in nyckeln i låset.",
+       "ja": "{彼|かれ}は{鍵|かぎ}を{少|すこ}しずつ{動|うご}かして{鍵穴|かぎあな}に{差|さ}し{込|こ}みました。"
+      }
+     ],
+     "labelSv": "med händerna",
+     "register": "informal",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pruta",
@@ -129,7 +167,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tumma-på",
@@ -156,6 +198,10 @@
       {
        "sv": "På helgen kan vi tumma på reglerna.",
        "ja": "{週末|しゅうまつ}はルールを{少|すこ}し{緩|ゆる}めてもいいよ。"
+      },
+      {
+       "sv": "Vi tummar inte på säkerheten.",
+       "ja": "{私|わたし}たちは{安全|あんぜん}については{妥協|だきょう}しません。"
       }
      ],
      "explanation": {
@@ -173,9 +219,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tumma på reglerna",
+      "inte tumma på säkerheten",
+      "tumma på kraven"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-ett-villkor",
@@ -205,9 +260,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På ett villkor säger man när man går med på något, men bara om den andra också gör något. Först säger man ja, och sedan vad den andra måste göra.",
+      "ja": "「på ett villkor」は、{相手|あいて}も{何|なに}かをするなら{賛成|さんせい}する、というときに{言|い}います。まず「はい」と{言|い}って、それから{相手|あいて}がしなければならないことを{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.i-gengäld",
@@ -228,6 +291,10 @@
       {
        "sv": "Han hjälper mig med flytten, och i gengäld lagar jag hans cykel.",
        "ja": "{彼|かれ}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれて、その{代|か}わりに{私|わたし}が{彼|かれ}の{自転車|じてんしゃ}を{直|なお}します。"
+      },
+      {
+       "sv": "Vad får jag i gengäld?",
+       "ja": "その{代|か}わりに{私|わたし}は{何|なに}をもらえるの？"
       }
      ],
      "explanation": {
@@ -241,9 +308,22 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Tjänst mot tjänst är när två personer hjälper varandra. Ge och ta är när båda sidor ger efter lite. I gengäld säger man om det man ger tillbaka.",
+      "ja": "tjänst mot tjänst は、{二人|ふたり}がお{互|たが}いに{助|たす}け{合|あ}うことです。ge och ta は、{両方|りょうほう}が{少|すこ}しずつ{譲|ゆず}ることです。i gengäld は、お{返|かえ}しに{何|なに}かをするときに{使|つか}います。"
+     },
+     "collocations": [
+      "i gengäld",
+      "få något i gengäld",
+      "kräva något i gengäld"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tjänst-mot-tjänst",
@@ -264,6 +344,10 @@
       {
        "sv": "Grannarna hjälper varandra, tjänst mot tjänst.",
        "ja": "{近所|きんじょ}の{人|ひと}たちは、{持|も}ちつ{持|も}たれつで{助|たす}け{合|あ}っています。"
+      },
+      {
+       "sv": "Jag passar dina barn, och du hjälper mig med bilen. Tjänst mot tjänst!",
+       "ja": "{私|わたし}があなたの{子|こ}どもを{見|み}て、あなたが{私|わたし}の{車|くるま}を{手伝|てつだ}う。{持|も}ちつ{持|も}たれつだね！"
       }
      ],
      "explanation": {
@@ -277,9 +361,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Tjänst mot tjänst betyder att man hjälper varandra och får något i gengäld. Ge och ta handlar mer om att båda ger efter lite.",
+      "ja": "tjänst mot tjänst は、お{互|たが}いに{助|たす}け{合|あ}い、i gengäld（お{返|かえ}しに）{何|なに}かをもらうことです。ge och ta は、{両方|りょうほう}が{少|すこ}しずつ{譲|ゆず}ることに{近|ちか}い{意味|いみ}です。"
+     },
+     "collocations": [
+      "tjänst mot tjänst",
+      "byta tjänst mot tjänst"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kohandel",
@@ -305,6 +401,10 @@
       {
        "sv": "Det blev en kohandel: jag diskar, och du dammsuger.",
        "ja": "{取|と}り{引|ひ}きになりました。{私|わたし}が{皿|さら}を{洗|あら}って、あなたが{掃除機|そうじき}をかけるのです。"
+      },
+      {
+       "sv": "Efter lite kohandel fick båda som de ville.",
+       "ja": "{少|すこ}し{駆|か}け{引|ひ}きをした{後|あと}、{二人|ふたり}とも{望|のぞ}みどおりになりました。"
       }
      ],
      "register": "informal",
@@ -319,9 +419,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "usageNote": {
+      "sv": "En deal är ett vardagligt ord för en överenskommelse. Kohandel låter mer negativt, som om båda bara tänker på sig själva.",
+      "ja": "deal は{取|と}り{決|き}めを{表|あらわ}すくだけた{言葉|ことば}です。kohandel はもっと{否定的|ひていてき}に{聞|き}こえ、どちらも{自分|じぶん}のことだけを{考|かんが}えているような{感|かん}じがします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kompromisslös",
@@ -346,6 +454,10 @@
       {
        "sv": "Mamma var kompromisslös: inga mobiler vid bordet.",
        "ja": "お{母|かあ}さんは{一歩|いっぽ}も{譲|ゆず}りませんでした。{食卓|しょくたく}では{携帯電話|けいたいでんわ}は{禁止|きんし}です。"
+      },
+      {
+       "sv": "Hon är kompromisslös när det gäller ärlighet.",
+       "ja": "{彼女|かのじょ}は{正直|しょうじき}さについては{一歩|いっぽ}も{譲|ゆず}りません。"
       }
      ],
      "explanation": {
@@ -359,9 +471,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara kompromisslös",
+      "kompromisslös när det gäller något"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.deal",
@@ -401,9 +521,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En deal är ett vardagligt ord för en överenskommelse där båda får något. Man kan säga: Vi gör en deal.",
+      "ja": "「deal」は、{両方|りょうほう}が{何|なに}かを{得|え}る{取|と}り{決|き}めを{表|あらわ}すくだけた{言葉|ことば}です。「Vi gör en deal.（{取|と}り{引|ひ}きしよう）」のように{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
