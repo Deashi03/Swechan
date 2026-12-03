@@ -1,11 +1,11 @@
 {
  "id": "m.incheckning-och-sakerhetskontroll",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Incheckning och säkerhetskontroll",
  "titleJa": "チェックインと{保安|ほあん}{検査|けんさ}",
- "descriptionSv": "Incheckning och säkerhetskontroll: passagerare, incheckning, checka in, självincheckning, incheckningsdisk, bagageinlämning, boardingkort, boarding, säkerhetskontroll, säkerhetspersonal, tömma fickorna, skanna, larma, kroppsvisitera, förbjudna föremål och sista utrop.",
- "descriptionJa": "チェックインと{保安|ほあん}{検査|けんさ}：{乗客|じょうきゃく}、チェックイン、チェックインする、{自動|じどう}チェックイン{機|き}、チェックインカウンター、{手荷物|てにもつ}{預|あず}け{入|い}れ、{搭乗券|とうじょうけん}、{搭乗|とうじょう}、{保安|ほあん}{検査|けんさ}、{保安|ほあん}{検査|けんさ}{員|いん}、ポケットを{空|から}にする、スキャンする、{警報|けいほう}が{鳴|な}る、ボディチェックする、{持|も}ち{込|こ}み{禁止|きんし}{品|ひん}、{最終|さいしゅう}{案内|あんない}。",
+ "descriptionSv": "Lär dig checka in, lämna ditt bagage och gå igenom säkerhetskontrollen, och förstå vad personalen säger till dig.",
+ "descriptionJa": "チェックインをして{荷物|にもつ}を{預|あず}け、{保安|ほあん}{検査|けんさ}を{通|とお}れるようになります。{係員|かかりいん}の{言|い}うことも{分|わ}かるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
   "resor",
@@ -89,7 +89,7 @@
    "Jonas ska flyga till London. Han checkar in i appen kvällen före. Incheckningen går snabbt, men han har en stor väska.",
    "På flygplatsen går han först till självincheckningen och skriver ut en lapp till väskan. Sedan lämnar han väskan vid bagageinlämningen. Vid incheckningsdisken frågar han om en fönsterplats.",
    "Sedan går han till säkerhetskontrollen. Det är lång kö. Säkerhetspersonalen säger: – Du måste tömma fickorna och ta av bältet.",
-   "När Jonas går igenom larmar det. Han har glömt nycklarna i jackan. En man kroppsvisiterar honom. Sedan skannar de hans väska igen. Där ligger en liten kniv, och förbjudna föremål måste man slänga.",
+   "När Jonas går igenom larmar det. Han har glömt nycklarna i jackan. En man kroppsvisiterar honom. Sedan skannar de hans väska igen. Där ligger en kniv med långt blad. Sådana knivar räknas som förbjudna föremål i handbagaget, så han måste slänga den.",
    "Plötsligt hör Jonas: – Sista utrop för passagerare till London! Han springer till gaten.",
    "Där har boardingen redan börjat. Han visar sitt boardingkort och kommer med i sista stund."
   ],
@@ -130,7 +130,7 @@
     "focus": "detail",
     "statementSv": "Jonas får behålla kniven.",
     "correct": false,
-    "explanationSv": "… förbjudna föremål måste man slänga.",
+    "explanationSv": "… så han måste slänga den.",
     "explanationJa": "{捨|す}てなければなりません。"
    },
    {
@@ -159,7 +159,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Knivar med blad över 6 cm får inte tas med i handbagaget.",
+    "source": "Transportstyrelsen, ”Vassa och trubbiga föremål (knivar m.m.)”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +175,6 @@
    "Vad tycker du är jobbigast på flygplatsen?",
    "Har du nästan missat ett flyg någon gång?"
   ]
- }
+ },
+ "standard": 2
 }
