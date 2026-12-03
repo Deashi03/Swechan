@@ -7,7 +7,7 @@
  * line with an arrow; danger is a red-bordered triangle with "!"; abstract words are small symbolic scenes where the
  * coloured idea dominates and a grey copy stands beside it as contrast. No words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, waIn, type Svg } from './kit';
 import { HL, arm } from './people';
 import { P, greyed } from './blindFix';
 
@@ -220,7 +220,7 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
     vitsippa(40, 108, 0.75), blasippa(62, 108, 0.8), tussilago(84, 110, 0.8), vitsippa(28, 110, 0.6, -6), tussilago(100, 110, 0.6)),
   /** slå ut: three stages of the same flower in a row – a closed green bud, a half-open bud, a fully open flower – with an orange arrow along them; the open flower is ringed. */
   'blom.slå-ut': all(bg(), ground, stem('M22 112 L22 64'), cup(22, 64, 5, 10, '#7ab050', 1), stem('M58 112 L58 62'), path('M58 62 C52 60 52 48 55 44 C57 50 59 50 61 44 C64 48 64 60 58 62 Z', '#f6b0c8', C.ink, 0.9), path('M53 62 C52 58 54 56 56 58 M63 62 C64 58 62 56 60 58', 'none', '#7ab050', 1.4),
-    stem('M96 112 L96 62'), bloom(96, 54, 7, 16, 4.4, PINK, YEL, 4), arrow(30, 40, 84, 40, HL, 3), ring(96, 54, 18)),
+    stem('M96 112 L96 62'), waGrow('blom-sla-ut', bloom(96, 54, 7, 16, 4.4, PINK, YEL, 4)), arrow(30, 40, 84, 40, HL, 3), ring(96, 54, 18)),
   /** vitsippa: a white wood anemone with six petals and a yellow centre above a whorl of three toothed leaves; more of them carpet the ground under a bare tree. */
   'blom.vitsippa': all(bg(SKY), rect(4, 100, 112, 12, '#b89a72', 0, null), bareTree(100, 100, 0.8), vitsippa(50, 108, 2.2), vitsippa(16, 108, 0.6), vitsippa(26, 110, 0.5, 8), vitsippa(84, 110, 0.6, -6), vitsippa(96, 110, 0.5)),
   /** vitsippsbacke: a gentle slope under bare deciduous trees that is completely white with wood anemones; a person walks on the path at the foot of the slope. */
@@ -272,7 +272,7 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
   'blom.näckros': all(bg(WATER), line('M10 30 q8 -2 16 0 M80 24 q8 -2 16 0 M20 96 q8 -2 16 0', WATER2, 0.9), nackrosLeaf(26, 76, 18), nackrosLeaf(92, 88, 16), nackrosLeaf(88, 40, 12), at(58, 64, 2.4, nackros(0, 0, 1))),
   /** vissna: a flower drooping in a vase, its petals brown and falling onto the table; beside it, grey, a fresh upright flower in a vase as contrast. */
   'blom.vissna': all(bg(), table(96), path('M30 96 L28 72 L44 72 L42 96 Z', GLASS, C.ink, 1.2), stem('M36 72 Q36 50 50 46 Q58 46 60 54', 1.8, '#8a8a4a'), at(60, 58, 1, ellipse(0, 0, 3, 5, '#b8865a', C.ink, 0.8), ellipse(-4, 2, 2.4, 4, '#a07040', C.ink, 0.8), ellipse(4, 3, 2.4, 4, '#c09060', C.ink, 0.8)),
-    leaf(36, 64, 10, 2.4, 160, '#a8a050'), ellipse(66, 94, 3, 1.4, '#b8865a', C.ink, 0.6), ellipse(54, 95, 3, 1.2, '#a07040', C.ink, 0.6),
+    leaf(36, 64, 10, 2.4, 160, '#a8a050'), waIn('blom-vissna', 0, -30, ellipse(66, 94, 3, 1.4, '#b8865a', C.ink, 0.6), ellipse(54, 95, 3, 1.2, '#a07040', C.ink, 0.6)),
     greyed(path('M82 96 L80 72 L96 72 L94 96 Z', GLASS, C.ink, 1.2), stem('M88 72 L88 40', 1.8), leaf(88, 60, 10, 2.4, -30), bloom(88, 34, 6, 12, 3.4, PINK, YEL, 3))),
   /** vas: a glass vase with water and a bunch of summer flowers on a table. */
   'blom.vas': all(bg(), table(96), path('M48 96 C40 88 42 70 50 62 L50 56 L70 56 L70 62 C78 70 80 88 72 96 Z', GLASS, C.ink, 1.6), path('M44 80 C46 90 50 94 54 95 L66 95 C72 92 76 86 76 80 Z', '#b8e0f0', null),
@@ -322,7 +322,7 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
   // ── 2814 Pollinering ──
   /** pollinering: a bee flies from one flower, where yellow pollen sticks to it, to the sticky centre of another flower; a dotted path with an arrow and yellow dots shows the pollen being carried. */
   'blom.pollinering': all(bg(SKY), lawn(104), stem('M26 104 L26 64'), bloom(26, 56, 6, 16, 4.4, PINK, YEL, 4), pollen(26, 56, 10, 8, 91, 1.2), stem('M94 104 L94 64'), bloom(94, 56, 6, 16, 4.4, PINK, YEL, 4), pollen(94, 56, 4, 6, 93, 1.2),
-    dotted('M32 48 Q60 14 88 48', HL), arrow(84, 42, 90, 50, HL, 2.4), bee(60, 26, 1.1), pollen(64, 34, 6, 6, 95, 1.1)),
+    dotted('M32 48 Q60 14 88 48', HL), arrow(84, 42, 90, 50, HL, 2.4), waIn('blom-poll-bi', -28, 18, bee(60, 26, 1.1), pollen(64, 34, 6, 6, 95, 1.1))),
   /** blomfluga: a yellow-and-black striped hoverfly with big red eyes and one pair of wings, hanging still in the air in front of a flower (short motion lines around the wings). */
   'blom.blomfluga': all(bg(SKY), stem('M84 112 L84 70'), leaf(84, 96, 12, 3, -20), bloom(84, 62, 14, 12, 1.6, WHITE, YEL, 4), at(44, 50, 2.6, hoverfly(0, 0, 1))),
   /** kolibri: a tiny green hummingbird with a long thin beak hovering in front of a red trumpet-shaped flower and drinking from it. */
@@ -381,7 +381,7 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
   'blom.förgiftning': all(bg(), ground, P({ x: 46, top: '#e8a040', mood: 'sick', skin: '#cfe0b0' }), arm(36, 50, 46, 74), arm(56, 50, 46, 76), stem('M92 112 L92 70', 2), leaf(92, 96, 12, 3, -160), ...[[88, 72], [96, 74], [92, 66]].map(([bx, by]) => circle(bx!, by!, 3.4, RED, C.ink, 0.8)), path('M84 104 a4 4 0 1 1 6 0 l-2 -2 Z', RED, C.ink, 0.8), warn(100, 36, 1.2), line('M22 30 q4 -3 0 -6 M70 28 q4 -3 0 -6', '#8ab060', 1.4)),
   /** förtära: a close-up face putting a red berry into the open mouth; an arrow shows the berry going into the mouth. */
   'blom.förtära': all(bg(), circle(56, 60, 36, C.skin, C.ink, 2.2), path('M20 52 C18 18 94 18 92 52 C82 32 30 32 20 52 Z', C.hair, C.ink, 2), circle(42, 54, 3, C.ink, null), circle(70, 54, 3, C.ink, null), ellipse(56, 78, 9, 7, '#a83a3a', C.ink, 1.8),
-    circle(98, 70, 5, RED, C.ink, 1), line('M98 65 L99 61', STEM, 1.2), arrow(92, 72, 68, 78, HL, 2.6)),
+    waIn('blom-fortara', 14, -8, circle(98, 70, 5, RED, C.ink, 1), line('M98 65 L99 61', STEM, 1.2)), arrow(92, 72, 68, 78, HL, 2.6)),
   /** fingerborgsblomma: a tall foxglove with a long row of pink tube-shaped flowers hanging on one side of the stem, spotted inside, above big leaves. */
   'blom.fingerborgsblomma': all(bg(SKY), lawn(104), fingerborg(52, 108, 1.9)),
   /** stormhatt: a tall monkshood with a spike of deep blue flowers shaped like little hoods or helmets and deeply divided leaves. */
@@ -400,9 +400,9 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
 
   // ── 2817 Växtbestämning ──
   /** växtbestämning: a person crouching in the grass looks closely at a flower with an open plant book in one hand; a question mark changes into a tick over the flower. */
-  'blom.växtbestämning': all(bg(SKY), lawn(104), fig(34, '#3a8a6a', 'calm'), book(54, 70, 0.9, all(at(-8, -10, 0.3, bloom(0, 0, 5, 20, 6, YEL, GOLD, 5)), textLines(4, -14, 10, 4))), stem('M84 104 L84 76'), bloom(84, 70, 5, 12, 3.4, YEL, GOLD, 3), qmark(78, 34, 1.1), arrow(88, 34, 96, 34, HL, 2), check(104, 34, 1.1)),
+  'blom.växtbestämning': all(bg(SKY), lawn(104), fig(34, '#3a8a6a', 'calm'), book(54, 70, 0.9, all(at(-8, -10, 0.3, bloom(0, 0, 5, 20, 6, YEL, GOLD, 5)), textLines(4, -14, 10, 4))), stem('M84 104 L84 76'), bloom(84, 70, 5, 12, 3.4, YEL, GOLD, 3), qmark(78, 34, 1.1), moving('blom-vaxtbest', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, arrow(88, 34, 96, 34, HL, 2), check(104, 34, 1.1))),
   /** artbestämma: three similar blue flowers; a magnifying glass picks out the one that matches the picture in an open book, and a tick links the book picture with that flower. */
-  'blom.artbestämma': all(bg(), ground, ...[20, 44, 68].map((px, i) => all(stem(`M${px} 112 L${px} 86`), bloom(px, 80, [6, 5, 8][i]!, 12, 3, BLUE, [WHITE, YEL, WHITE][i]!, 2.6, i * 10))), lupp(44, 80, 12), ring(44, 80, 18), book(94, 66, 1.2, all(at(-8, -10, 0.4, bloom(0, 0, 5, 20, 6, BLUE, YEL, 5)), textLines(4, -15, 9, 4))), check(94, 86, 1.1), dotted('M84 82 L62 82', HL)),
+  'blom.artbestämma': all(bg(), ground, ...[20, 44, 68].map((px, i) => all(stem(`M${px} 112 L${px} 86`), bloom(px, 80, [6, 5, 8][i]!, 12, 3, BLUE, [WHITE, YEL, WHITE][i]!, 2.6, i * 10))), waIn('blom-artb-lupp', -24, 0, lupp(44, 80, 12)), moving('blom-artb-ring', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, ring(44, 80, 18)), book(94, 66, 1.2, all(at(-8, -10, 0.4, bloom(0, 0, 5, 20, 6, BLUE, YEL, 5)), textLines(4, -15, 9, 4))), moving('blom-artb-check', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, check(94, 86, 1.1), dotted('M84 82 L62 82', HL))),
   /** släkte: three stacked levels: a wide grey box at the top (the family), three boxes in the middle row (genera) and plants at the bottom (species); only the middle genus box is coloured and ringed together with its three close relatives – three bell flowers of the same shape in different colours – while the other genera and their different flowers are grey. */
   'blom.släkte': all(bg(), greyed(rect(10, 6, 100, 12, '#f6d8a0', 3, C.ink, 1.4), line('M60 18 L60 24 M20 24 L100 24 M20 24 L20 30 M60 24 L60 30 M100 24 L100 30', C.ink, 1.4),
     rect(8, 30, 24, 10, '#f6e8b0', 3, C.ink, 1.2), rect(88, 30, 24, 10, '#f6e8b0', 3, C.ink, 1.2), line('M20 40 L20 66 M100 40 L100 66', C.ink, 1.2), stem('M20 108 L20 82'), umbel(20, 82, 9, WHITE, 7), stem('M100 108 L100 80'), bloom(100, 76, 14, 10, 1.4, WHITE, YEL, 3)),
@@ -435,13 +435,13 @@ export const FLOWERS_HERBS_MOTIFS: Record<string, Svg> = {
   /** förväxlingsart: two plants that look almost the same (both with white umbrella-shaped flowers) side by side with an "≈" between them; the left one has a green tick, the right one a red warning triangle. */
   'blom.förväxlingsart': all(bg(SKY), lawn(104), dill(30, 108, 1.6), odort(90, 108, 1.4), line('M54 60 q3 -3 6 0 q3 3 6 0 M54 68 q3 -3 6 0 q3 3 6 0', C.ink, 1.8), check(30, 20, 1.2), warn(90, 20, 1.2)),
   /** pressa (2): flowers lying flat between the pages of an open book and a heavy stack of books pressing down on another book with a flower sticking out; an arrow pushes down. */
-  'blom.pressa.2': all(bg(), table(96), rect(14, 84, 44, 12, '#d8c8a0', 2, C.ink, 1.2), line('M14 90 L58 90', C.ink, 0.6), at(40, 86, 0.6, leaf(0, 0, 12, 3, -10, '#7aa860')), rect(16, 72, 40, 12, '#c84a3a', 2, C.ink, 1.2), rect(18, 60, 36, 12, '#3a6aa8', 2, C.ink, 1.2), rect(20, 50, 32, 10, '#4a8a5a', 2, C.ink, 1.2), arrow(36, 20, 36, 44, HL, 3),
+  'blom.pressa.2': all(bg(), table(96), rect(14, 84, 44, 12, '#d8c8a0', 2, C.ink, 1.2), line('M14 90 L58 90', C.ink, 0.6), at(40, 86, 0.6, leaf(0, 0, 12, 3, -10, '#7aa860')), moving('blom-pressa', '0%{transform:translate(0,-10px)}50%,100%{transform:translate(0,0)}', { dur: 2.6 }, rect(16, 72, 40, 12, '#c84a3a', 2, C.ink, 1.2), rect(18, 60, 36, 12, '#3a6aa8', 2, C.ink, 1.2), rect(20, 50, 32, 10, '#4a8a5a', 2, C.ink, 1.2), arrow(36, 20, 36, 44, HL, 3)),
     at(88, 92, 1, path('M-26 0 L0 -4 L26 0 L26 -4 L0 -8 L-26 -4 Z', WHITE, C.ink, 1.2)), at(76, 88, 0.9, bloom(0, 0, 6, 12, 3, VIOLET, YEL, 2.4)), at(96, 88, 0.9, bloom(0, 0, 14, 10, 1.4, WHITE, YEL, 2.4)), line('M76 88 L72 96 M96 88 L100 96', STEM, 1)),
   /** herbarium: a large sheet of paper with a pressed, flat plant fastened with small strips of tape and a label in the corner, on top of a stack of more such sheets. */
   'blom.herbarium': all(bg(), rect(26, 18, 74, 92, '#e8e0cc', 2, C.ink, 1), rect(22, 14, 74, 92, WHITE, 2, C.ink, 1.4), at(52, 92, 1.6, stem('M0 0 Q2 -20 0 -40', 1.4, '#6a8a4a'), leaf(0, -10, 12, 3, -160, '#7a9a5a'), leaf(0, -18, 12, 3, -20, '#7a9a5a'), bloom(0, -44, 5, 10, 3, '#b090d0', '#e0d070', 2.4)),
     ...[[40, 88, -20], [62, 64, 20], [50, 30, -10]].map(([tx, ty, a]) => rot(tx!, ty!, a!, 1, rect(-5, -2, 10, 4, 'rgba(240,230,190,0.9)', 0.5, '#b8a880', 0.6))), rect(70, 88, 22, 14, '#f6f0dc', 1, C.ink, 1), textLines(73, 92, 16, 3)),
   /** inventera: a person with a clipboard stands by a square frame laid on the meadow and counts the plants inside it, making tally marks. */
-  'blom.inventera': all(bg(SKY), lawn(96, MEADOW), fig(26, '#d06a3a', 'calm'), rect(36, 60, 18, 24, '#d8b88a', 2, C.ink, 1.4), rect(39, 64, 12, 18, WHITE, 0, null), line('M41 68 L41 74 M43 68 L43 74 M45 68 L45 74 M47 68 L47 74 M40 73 L48 69 M41 77 L41 81 M43 77 L43 81', C.ink, 0.9), path('M60 112 L76 98 L116 98 L100 112 Z', 'none', HL, 2.4),
+  'blom.inventera': all(bg(SKY), lawn(96, MEADOW), fig(26, '#d06a3a', 'calm'), rect(36, 60, 18, 24, '#d8b88a', 2, C.ink, 1.4), rect(39, 64, 12, 18, WHITE, 0, null), moving('blom-inventera', '0%,25%{opacity:0}45%,100%{opacity:1}', { dur: 3.2 }, line('M41 68 L41 74 M43 68 L43 74 M45 68 L45 74 M47 68 L47 74 M40 73 L48 69 M41 77 L41 81 M43 77 L43 81', C.ink, 0.9)), path('M60 112 L76 98 L116 98 L100 112 Z', 'none', HL, 2.4),
     bloom(76, 104, 6, 6, 1.8, WHITE, YEL, 1.4), bloom(94, 102, 5, 6, 2, YEL, GOLD, 1.2), bloom(86, 108, 5, 6, 2, BLUE, WHITE, 1.2), tuft(100, 108, 6), tuft(80, 110, 5)),
   /** exkursion: a small group of people with backpacks walks behind a guide through a meadow; the guide holds up a flower to show it to them. */
   'blom.exkursion': all(bg(SKY), lawn(100, MEADOW), fig(26, '#3a8a6a', 'smile', { h: 0.9 }), arm(36, 46, 42, 30), stem('M42 30 L42 20', 1.4), bloom(42, 18, 5, 8, 2.4, YEL, GOLD, 2), fig(62, '#d06a3a', 'smile', { h: 0.82, hairStyle: 'long' }), rect(72, 50, 6, 14, '#5a7ad0', 2, C.ink, 1), fig(86, '#8a6ab8', 'smile', { h: 0.8 }), fig(106, '#e0b030', 'smile', { h: 0.78, hairStyle: 'long' }), prastkrage(10, 112, 0.5), blaklocka(48, 112, 0.5)),
