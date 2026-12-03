@@ -449,3 +449,12 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - färgen på 1- och 2-kronan nämns inte i texten
 - **B6 R01-A05, japanska:** *visa vägen.2* (手本となって道を示す), *på väg.2* (〜しようとしているところ), *nedsatt* (耳が遠く/聴力が落ちる), *småpengar* (はした金), *ta emot* (迎える), *måttsydd.2* (うってつけ), *fel adress.2* (お門違い)
 - **B6 R01-A05, fakta:** e-handelns andel 2024 (Svensk Handel, via en notis om rapporten), paragrafen 2 kap. 10 § i lag (2005:59) inte kontrollerad i lagtexten
+
+- **B6 Hälsa & sjukvård (R02-A02), svenska:**
+  - nya betydelser att granska: *känning* (lätt smärta, ordnad först), *puff* (lätt knuff), *obotligt positiv*, *flimmer* (synflimmer före skärm och hjärta), *mottagning* (vården före mobilsignal och fest), *motionär.2* (förslag), *pressad.3* (pris)
+  - *Vårdguiden*: 1177 använder troligen inte längre namnet; användningsnoten säger att de flesta bara säger 1177
+  - termen *övre luftvägsinfektion*; *standardglas* ersatt av "glas" med förklaring (ordförrådsspärren); "ambulansen" ersatt av "hjälpen" i fem texter
+  - fasta figurer: Mei bor med "lillebror Max" i *Ont i magen*, Leo åker med Meis familj i *Huvudvärk och yrsel* (inte i strid med `quality/characters.json` men otydligt)
+- **B6 R02-A02, japanska:** 空咳 läses からぜき (som i resten av materialet); titeln på den japanska faktakällan (miljöministeriet) är utelämnad
+- **B6 R02-A02, fakta att kontrollera:** riskbruk "tio glas eller mer i veckan" (Socialstyrelsen), kylningstid för brännskador (1177), "halva tallriken" i tallriksmodellen, vårdgarantins 90 dagar och paragrafen (årligen), patientavgift för barn "i de flesta regioner", TBE-vaccin "betala själv i många regioner", att stolpiller ska förvaras svalt
+- **B6 R02-A02, till andra överämnen:** *m.datainsamling* och *m.supernovor* menar troligen *observera.2* (studera); *m.pension-och-pensionering* använder *trappa ner.1* (kontrollera mot nya .2); glosan för *effektiv.1* (効果的/効率的) bör delas
