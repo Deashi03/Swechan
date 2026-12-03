@@ -1,11 +1,11 @@
 {
  "id": "m.galaxers-former",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Galaxers former",
  "titleJa": "{銀河|ぎんが}の{形|かたち}",
- "descriptionSv": "Galaxers former: kategori, klassificera, spiralgalax, rotera, virvel, stavspiralgalax, ellips, elliptisk galax, linsformad galax, irreguljär galax, dvärggalax, halvklot, galaxhop, kollidera, kollision och smälta samman.",
- "descriptionJa": "{銀河|ぎんが}の{形|かたち}：カテゴリー、{分類|ぶんるい}する、{渦巻銀河|うずまきぎんが}、{回|まわ}す、{渦|うず}、{棒渦巻銀河|ぼううずまきぎんが}、{楕円|だえん}、{楕円銀河|だえんぎんが}、レンズ{状銀河|じょうぎんが}、{不規則銀河|ふきそくぎんが}、{矮小銀河|わいしょうぎんが}、{半球|はんきゅう}、{銀河団|ぎんがだん}、{衝突|しょうとつ}する、{衝突|しょうとつ}、{合体|がったい}する。",
+ "descriptionSv": "Lär dig beskriva galaxer efter deras form, från platta spiralgalaxer till runda elliptiska galaxer, och berätta vad som händer när två galaxer kolliderar.",
+ "descriptionJa": "{平|たい}らな{渦巻銀河|うずまきぎんが}から{丸|まる}い{楕円銀河|だえんぎんが}まで、{銀河|ぎんが}を{形|かたち}によって{説明|せつめい}し、{二|ふた}つの{銀河|ぎんが}が{衝突|しょうとつ}すると{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
  "categoryId": "R06-A06-T04",
  "tags": [
   "astronomi",
@@ -88,9 +88,9 @@
   "titleSv": "Galaxer i olika former",
   "paragraphs": [
    "Anders är lärare och har en lektion om galaxer. Han visar bilder på skärmen. – Forskarna klassificerar galaxer efter deras form, säger han. Det finns tre stora kategorier.",
-   "Den första kategorin är spiralgalaxer. De är platta och roterar långsamt, ungefär som en virvel i vatten. Vintergatan är en spiralgalax. Många spiralgalaxer, kanske också vår egen, är stavspiralgalaxer: armarna börjar vid ändarna av en rak rad av stjärnor genom centrum.",
+   "Den första kategorin är spiralgalaxer. De är platta och roterar långsamt, ungefär som en virvel i vatten. Vintergatan är en spiralgalax. Många spiralgalaxer, också vår egen, är stavspiralgalaxer: armarna börjar vid ändarna av en rak rad av stjärnor genom centrum.",
    "Den andra kategorin är elliptiska galaxer. De ser ut som en ellips eller en boll och har mest gamla, röda stjärnor. Mellan de två finns linsformade galaxer, som är platta men saknar spiralarmar.",
-   "Den tredje kategorin är irreguljära galaxer, som inte har någon tydlig form. Två kända exempel är de Magellanska molnen, som man kan se utan kikare från södra halvklotet. De är dvärggalaxer som kretsar runt Vintergatan. Ännu större än en galax är en galaxhop, där tusentals galaxer hör ihop.",
+   "Den tredje kategorin är irreguljära galaxer, som inte har någon tydlig form. Två kända exempel är de Magellanska molnen, som man kan se utan kikare från södra halvklotet. De är dvärggalaxer som kretsar runt Vintergatan. Ännu större än en galax är en galaxhop, där hundratals eller tusentals galaxer hör ihop.",
    "Galaxer kan också kollidera. Andromedagalaxen kommer närmare oss, och om några miljarder år kan den och Vintergatan smälta samman till en enda stor galax. – Men en sådan kollision är inte farlig för stjärnorna, säger Anders. Det är så långt mellan dem att de nästan aldrig träffar varandra."
   ],
   "questions": [
@@ -159,10 +159,36 @@
    }
   ],
   "factSources": [
-   "Galaxer delas efter form in i spiralgalaxer (med och utan stav), elliptiska, linsformade och irreguljära galaxer (Hubbles klassificering; Nationalencyklopedin, galax).",
-   "Vintergatan räknas i dag som en stavspiralgalax (Nationalencyklopedin, Vintergatan).",
-   "De Magellanska molnen är irreguljära dvärggalaxer som kretsar runt Vintergatan och syns från södra halvklotet (Nationalencyklopedin, Magellanska molnen).",
-   "Andromedagalaxen närmar sig Vintergatan; enligt nyare beräkningar (Sawala m.fl., Nature Astronomy 2025) är en sammanslagning inom omkring 10 miljarder år möjlig men inte säker, därför står det ”kan” i texten."
+   {
+    "text": "Galaxer delas efter form in i spiralgalaxer (med eller utan stav), elliptiska, linsformade och irreguljära galaxer.",
+    "source": "Hubbles klassificering; Nationalencyklopedin, uppslaget ”galax”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vintergatan räknas i dag som en stavspiralgalax. Ungefär två av tre spiralgalaxer har en stav.",
+    "source": "Nationalencyklopedin, uppslaget ”Vintergatan”; NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "De Magellanska molnen är dvärggalaxer som kretsar runt Vintergatan och syns utan kikare från södra halvklotet.",
+    "source": "Nationalencyklopedin, uppslaget ”Magellanska molnen”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Andromedagalaxen närmar sig Vintergatan. Enligt nyare beräkningar är en sammanslagning inom omkring 10 miljarder år möjlig men inte säker, därför står det ”kan” i texten.",
+    "source": "Sawala m.fl., Nature Astronomy 2025",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "När galaxer kolliderar krockar nästan inga stjärnor, eftersom avstånden mellan dem är så stora.",
+    "source": "NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +199,6 @@
    "Hur skulle du förklara vad en galax är för ett barn?",
    "Vad tänker du när du hör att två galaxer kan smälta samman?"
   ]
- }
+ },
+ "standard": 2
 }
