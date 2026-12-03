@@ -24,6 +24,10 @@
       {
        "sv": "Avdunstningen är stor från havet när solen värmer.",
        "ja": "{太陽|たいよう}が{温|あたた}めると、{海|うみ}からの{蒸発|じょうはつ}が{多|おお}くなります。"
+      },
+      {
+       "sv": "När det är varmt och blåsigt går avdunstningen snabbt.",
+       "ja": "{暑|あつ}くて{風|かぜ}が{強|つよ}いと、{蒸発|じょうはつ}は{速|はや}く{進|すす}みます。"
       }
      ],
      "explanation": {
@@ -37,9 +41,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "avdunstning från havet",
+      "stor avdunstning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kondensation",
@@ -65,6 +77,10 @@
       {
        "sv": "Kondensationen gör att det blir vatten på insidan av fönstret.",
        "ja": "{結露|けつろ}のせいで、{窓|まど}の{内側|うちがわ}に{水|みず}がつきます。"
+      },
+      {
+       "sv": "I badrummet syns kondensationen som imma på spegeln.",
+       "ja": "{浴室|よくしつ}では、{鏡|かがみ}のくもりとして{結露|けつろ}が{見|み}えます。"
       }
      ],
      "explanation": {
@@ -78,9 +94,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kondensation på fönstret",
+      "kondensation av vattenånga"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mättad",
@@ -105,6 +129,10 @@
       {
        "sv": "När luften är mättad, börjar vattenångan kondensera.",
        "ja": "{空気|くうき}が{飽和|ほうわ}すると、{水蒸気|すいじょうき}が{凝結|ぎょうけつ}しはじめます。"
+      },
+      {
+       "sv": "Luften i molnet är mättad med vattenånga.",
+       "ja": "{雲|くも}の{中|なか}の{空気|くうき}は{水蒸気|すいじょうき}で{飽和|ほうわ}しています。"
       }
      ],
      "labelSv": "om luft",
@@ -119,7 +147,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "mättad luft",
+      "luften blir mättad"
+     ]
     },
     {
      "id": "s.mättad.2",
@@ -144,7 +177,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.mättad.3",
@@ -182,11 +216,30 @@
      },
      "order": 3,
      "level": "B2"
+    },
+    {
+     "id": "s.mättad.4",
+     "ja": "（{脂肪|しぼう}が）{飽和|ほうわ}した",
+     "defSv": "Om fett: en sort som det finns mycket av i smör, ost och kött.",
+     "defJa": "{脂肪|しぼう}について：バターやチーズ、{肉|にく}に{多|おお}くふくまれる{種類|しゅるい}の。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Smör innehåller mycket mättat fett.",
+       "ja": "バターには{飽和脂肪|ほうわしぼう}が{多|おお}くふくまれています。"
+      }
+     ],
+     "labelSv": "om fett",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 4
     }
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-27"
+    "date": "2026-12-02"
    }
   },
   {
@@ -213,6 +266,10 @@
       {
        "sv": "I dag är den relativa luftfuktigheten 90 procent.",
        "ja": "{今日|きょう}の{相対湿度|そうたいしつど}は90パーセントです。"
+      },
+      {
+       "sv": "När den relativa luftfuktigheten är hög torkar tvätten långsamt.",
+       "ja": "{相対湿度|そうたいしつど}が{高|たか}いと、{洗濯物|せんたくもの}はなかなか{乾|かわ}きません。"
       }
      ],
      "explanation": {
@@ -226,9 +283,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hög relativ luftfuktighet",
+      "låg relativ luftfuktighet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.daggpunkt",
@@ -254,6 +319,10 @@
       {
        "sv": "I kväll sjunker temperaturen under daggpunkten.",
        "ja": "{今夜|こんや}は{気温|きおん}が{露点|ろてん}より{下|さ}がります。"
+      },
+      {
+       "sv": "När luften svalnar till daggpunkten bildas det dagg på gräset.",
+       "ja": "{空気|くうき}が{露点|ろてん}まで{冷|ひ}えると、{草|くさ}に{露|つゆ}ができます。"
       }
      ],
      "explanation": {
@@ -267,9 +336,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "under daggpunkten",
+      "en hög daggpunkt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hygrometer",
@@ -295,6 +372,10 @@
       {
        "sv": "Hygrometern i badrummet visar 70 procent.",
        "ja": "{浴室|よくしつ}の{湿度計|しつどけい}は70パーセントを{示|しめ}しています。"
+      },
+      {
+       "sv": "Vi köpte en hygrometer för att se om luften i sovrummet var för torr.",
+       "ja": "{寝室|しんしつ}の{空気|くうき}が{乾|かわ}きすぎていないか{見|み}るために、{湿度計|しつどけい}を{買|か}いました。"
       }
      ],
      "explanation": {
@@ -308,9 +389,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hygrometern visar",
+      "en digital hygrometer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avfuktare",
@@ -347,7 +436,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

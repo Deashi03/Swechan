@@ -1,11 +1,11 @@
 {
  "id": "m.molnbildning",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Molnbildning",
  "titleJa": "{雲|くも}のでき{方|かた}",
- "descriptionSv": "Molnbildning: molnbildning, vattenånga, svalna, kondensera, partikel, kondensationskärna, sväva, molndroppe, iskristall, uppvind, termik, segelflygplan, sluttning, molnbas och dimma.",
- "descriptionJa": "{雲|くも}のでき{方|かた}：{雲|くも}の{発生|はっせい}、{水蒸気|すいじょうき}、{冷|さ}める、{凝結|ぎょうけつ}する、{粒子|りゅうし}、{凝結核|ぎょうけつかく}、{浮|う}かぶ、{雲粒|くもつぶ}、{氷晶|ひょうしょう}、{上昇気流|じょうしょうきりゅう}、サーマル、グライダー、{斜面|しゃめん}、{雲底|うんてい}、{霧|きり}。",
+ "descriptionSv": "Lär dig hur ett moln blir till: vad som får luften att stiga, varför den svalnar och hur vattenångan blir till droppar och iskristaller.",
+ "descriptionJa": "{雲|くも}がどのようにできるか、つまり{何|なに}が{空気|くうき}を{上|あ}げるのか、{空気|くうき}がなぜ{冷|ひ}えるのか、そして{水蒸気|すいじょうき}がどのように{水滴|すいてき}や{氷|こおり}の{結晶|けっしょう}になるのかを{学|まな}びます。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
@@ -155,10 +155,30 @@
    }
   ],
   "factSources": [
-   "Stigande luft utvidgar sig och kyls av, omkring 1 °C per 100 m så länge den är omättad; när daggpunkten nås kondenserar vattenångan på kondensationskärnor som salt, damm och sot (SMHI Kunskapsbanken, ”Hur bildas moln?”; NOAA National Weather Service JetStream, ”Clouds”).",
-   "En molndroppe är omkring 0,01–0,02 mm i diameter, cirka hundra gånger mindre än en vanlig regndroppe (1–2 mm) (Britannica, ”cloud”; NASA, ”Cloud droplets”).",
-   "Moln på hög höjd, där temperaturen är långt under noll, består av iskristaller (SMHI Kunskapsbanken, ”Moln”).",
-   "Luft lyfts bl.a. genom termik (uppvärmning av marken) och när vind tvingar luften upp längs berg (orografisk lyftning); dimma är moln som bildas vid marken (SMHI Kunskapsbanken, ”Dimma”; Britannica, ”fog”)."
+   {
+    "text": "Stigande luft utvidgar sig och kyls av, omkring 1 °C per 100 m så länge den inte är mättad. När daggpunkten nås kondenserar vattenångan på kondensationskärnor som salt, damm och sot.",
+    "source": "SMHI Kunskapsbanken, ”Moln”; NOAA National Weather Service, ”JetStream: Clouds”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En molndroppe är omkring 0,01–0,02 mm i diameter, ungefär hundra gånger mindre än en vanlig regndroppe (1–2 mm).",
+    "source": "Encyclopaedia Britannica, ”cloud”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Moln på hög höjd, där temperaturen är långt under noll, består av iskristaller.",
+    "source": "SMHI Kunskapsbanken, ”Moln”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Luft lyfts bland annat genom termik, när solen värmer marken, och när vinden tvingar luften upp längs ett berg. Dimma är moln som bildas vid marken.",
+    "source": "SMHI Kunskapsbanken, ”Olika sorters dimma”; Encyclopaedia Britannica, ”fog”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +189,6 @@
    "Skulle du vilja flyga ett segelflygplan?",
    "Har du gått i dimma? Hur kändes det?"
   ]
- }
+ },
+ "standard": 2
 }
