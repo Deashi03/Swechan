@@ -36,7 +36,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hona",
@@ -73,7 +77,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.unge",
@@ -103,8 +111,8 @@
      ],
      "labelSv": "ungt djur",
      "usageNote": {
-      "sv": "I vardagligt tal kan unge också betyda barn, till exempel ”Ungarna leker ute”. Det är informellt.",
-      "ja": "くだけた{話|はな}し{言葉|ことば}では、unge は「{子|こ}ども」の{意味|いみ}でも{使|つか}います（{例|れい}：Ungarna leker ute.「{子|こ}どもたちが{外|そと}で{遊|あそ}んでいる」）。"
+      "sv": "Om djurungar sätter man ofta djurets namn först: björnunge, rävunge, fågelunge.",
+      "ja": "{動物|どうぶつ}の{子|こ}は、{前|まえ}に{動物|どうぶつ}の{名前|なまえ}をつけて{言|い}うことがよくあります：björnunge（{子|こ}グマ）、rävunge（{子|こ}ギツネ）、fågelunge（ひな）。"
      },
      "tags": [
       "natur",
@@ -113,9 +121,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.unge.2",
+     "ja": "（くだけて）{子|こ}ども",
+     "defSv": "Vardagligt om ett barn.",
+     "defJa": "（くだけた{言|い}い{方|かた}で）{子|こ}ども。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ungarna leker ute på gården.",
+       "ja": "{子|こ}どもたちが{庭|にわ}で{遊|あそ}んでいます。"
+      }
+     ],
+     "labelSv": "barn",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2,
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.föröka-sig",
@@ -142,6 +175,10 @@
       {
        "sv": "Möss förökar sig mycket snabbt.",
        "ja": "ネズミはとても{速|はや}く{繁殖|はんしょく}します。"
+      },
+      {
+       "sv": "Kaninerna hade förökat sig och fanns överallt i parken.",
+       "ja": "ウサギが{繁殖|はんしょく}して、{公園|こうえん}じゅうにいました。"
       }
      ],
      "explanation": {
@@ -158,9 +195,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "föröka sig snabbt",
+      "föröka sig på våren"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.para-sig",
@@ -187,6 +232,10 @@
       {
        "sv": "Vargarna parar sig i slutet av vintern.",
        "ja": "オオカミは{冬|ふゆ}の{終|お}わりに{交尾|こうび}します。"
+      },
+      {
+       "sv": "Hanen försöker para sig med flera honor.",
+       "ja": "オスは{何頭|なんとう}ものメスと{交尾|こうび}しようとします。"
       }
      ],
      "explanation": {
@@ -203,9 +252,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "para sig på hösten",
+      "para sig med en hona"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parningstid",
@@ -231,6 +288,10 @@
       {
        "sv": "Under parningstiden hörs rävarna på natten.",
        "ja": "{交尾期|こうびき}には、{夜|よる}にキツネの{声|こえ}が{聞|き}こえます。"
+      },
+      {
+       "sv": "När parningstiden börjar sjunger fåglarna mer.",
+       "ja": "{交尾期|こうびき}が{始|はじ}まると、{鳥|とり}たちはよくさえずるようになります。"
       }
      ],
      "explanation": {
@@ -244,9 +305,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "under parningstiden",
+      "parningstiden börjar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brunst",
@@ -272,6 +341,10 @@
       {
        "sv": "Älgarnas brunst är i september och oktober.",
        "ja": "ヘラジカの{発情期|はつじょうき}は9{月|がつ}と10{月|がつ}です。"
+      },
+      {
+       "sv": "Under brunsten slåss hanarna om honorna.",
+       "ja": "{発情期|はつじょうき}には、オスどうしがメスをめぐって{争|あらそ}います。"
       }
      ],
      "explanation": {
@@ -285,9 +358,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "älgens brunst",
+      "under brunsten",
+      "vara i brunst"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dräktig",
@@ -312,6 +394,10 @@
       {
        "sv": "Älgkon är dräktig i ungefär åtta månader.",
        "ja": "{母親|ははおや}のヘラジカは{約|やく}8か{月|げつ}{妊娠|にんしん}しています。"
+      },
+      {
+       "sv": "Kon var dräktig med sin första kalv.",
+       "ja": "その{牛|うし}は、はじめての{子|こ}をおなかに{宿|やど}していました。"
       }
      ],
      "explanation": {
@@ -325,9 +411,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara dräktig",
+      "en dräktig hona"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kull",
@@ -353,6 +447,10 @@
       {
        "sv": "Katten fick en kull med fem ungar.",
        "ja": "ネコは{一度|いちど}に5{匹|ひき}の{子|こ}を{産|う}みました。"
+      },
+      {
+       "sv": "Haren kan få tre eller fyra kullar på ett år.",
+       "ja": "ノウサギは{一年|いちねん}に3、4{回|かい}{子|こ}を{産|う}むことがあります。"
       }
      ],
      "explanation": {
@@ -366,9 +464,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ungar",
+     "order": 1,
+     "collocations": [
+      "få en kull",
+      "en kull valpar",
+      "årets kull"
+     ]
+    },
+    {
+     "id": "s.kull.2",
+     "ja": "{鬼|おに}ごっこ",
+     "defSv": "En lek där en person springer efter de andra och försöker ta på dem.",
+     "defJa": "{一人|ひとり}がほかの{人|ひと}を{追|お}いかけて、タッチしようとする{遊|あそ}び。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen leker kull på skolgården.",
+       "ja": "{子|こ}どもたちが{校庭|こうてい}で{鬼|おに}ごっこをしています。"
+      }
+     ],
+     "labelSv": "lek",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.kull.3",
+     "ja": "{同期|どうき}の{人|ひと}たち",
+     "defSv": "En grupp personer som börjar eller slutar en utbildning samma år.",
+     "defJa": "{同|おな}じ{年|とし}に{学校|がっこう}などに{入|はい}った、または{卒業|そつぎょう}した{人|ひと}たちのグループ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Årets kull av studenter är den största hittills.",
+       "ja": "{今年|ことし}の{学生|がくせい}は、これまででいちばん{人数|にんずう}が{多|おお}い{学年|がくねん}です。"
+      }
+     ],
+     "labelSv": "årgång",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valp",
@@ -405,7 +552,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kid",
@@ -442,7 +593,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dia",
@@ -469,6 +624,10 @@
       {
        "sv": "Kalven diar flera gånger om dagen.",
        "ja": "{子|こ}どもは{一日|いちにち}に{何度|なんど}もお{乳|ちち}を{飲|の}みます。"
+      },
+      {
+       "sv": "Lammet diade och viftade på svansen.",
+       "ja": "{子|こ}ヒツジはしっぽをふりながらお{乳|ちち}を{飲|の}みました。"
       }
      ],
      "explanation": {
@@ -485,9 +644,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dia sin mamma",
+      "låta ungen dia"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spene",
@@ -513,6 +680,10 @@
       {
        "sv": "Grisen har många spenar.",
        "ja": "ブタにはたくさんの{乳首|ちくび}があります。"
+      },
+      {
+       "sv": "Kattungarna letade efter mammans spenar.",
+       "ja": "{子|こ}ネコたちは{母|はは}ネコの{乳首|ちくび}を{探|さが}しました。"
       }
      ],
      "explanation": {
@@ -526,9 +697,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dia vid spenen",
+      "kons spenar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lya",
@@ -554,6 +733,10 @@
       {
        "sv": "Rävungarna lekte utanför lyan.",
        "ja": "キツネの{子|こ}どもたちが{巣穴|すあな}の{外|そと}で{遊|あそ}んでいました。"
+      },
+      {
+       "sv": "Rävarna har grävt sin lya under en stor sten.",
+       "ja": "キツネたちは{大|おお}きな{石|いし}の{下|した}に{巣穴|すあな}を{掘|ほ}りました。"
       }
      ],
      "explanation": {
@@ -567,9 +750,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "djurbo",
+     "order": 1,
+     "collocations": [
+      "en rävlya",
+      "gräva en lya"
+     ]
+    },
+    {
+     "id": "s.lya.2",
+     "ja": "（くだけて）{住|す}まい",
+     "defSv": "Vardagligt om en liten bostad, till exempel en lägenhet.",
+     "defJa": "（くだけた{言|い}い{方|かた}で）アパートなどの{小|ちい}さな{住|す}まい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Välkommen till min lilla lya!",
+       "ja": "わたしの{小|ちい}さな{住|す}まいへようこそ！"
+      }
+     ],
+     "labelSv": "bostad",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.könsmogen",
@@ -594,6 +807,10 @@
       {
        "sv": "En mus är könsmogen redan när den är sex veckor gammal.",
        "ja": "ネズミは{生後|せいご}6{週間|しゅうかん}でもう{性成熟|せいせいじゅく}します。"
+      },
+      {
+       "sv": "Älgen blir könsmogen när den är ett eller två år gammal.",
+       "ja": "ヘラジカは1{歳|さい}か2{歳|さい}で{性成熟|せいせいじゅく}します。"
       }
      ],
      "explanation": {
@@ -607,9 +824,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli könsmogen",
+      "könsmogen vid två års ålder"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

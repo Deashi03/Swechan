@@ -1,11 +1,11 @@
 {
  "id": "m.havslevande-daggdjur",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Havslevande däggdjur",
  "titleJa": "{海|うみ}にすむ{哺乳類|ほにゅうるい}",
- "descriptionSv": "Havslevande däggdjur: havslevande, säl, dyka, simfot, kut, gråsäl, knubbsäl, vikare, valross, val, blåshål, blåval, tumlare, delfin, späckhuggare, späck, isbjörn och bifångst.",
- "descriptionJa": "{海|うみ}にすむ{哺乳類|ほにゅうるい}：{海|うみ}にすむ、アザラシ、{潜|もぐ}る、ひれ{足|あし}、アザラシの{赤|あか}ちゃん、ハイイロアザラシ、ゼニガタアザラシ、ワモンアザラシ、セイウチ、クジラ、{噴気孔|ふんきこう}、シロナガスクジラ、ネズミイルカ、イルカ、シャチ、{皮下脂肪|ひかしぼう}、ホッキョクグマ、{混獲|こんかく}。",
+ "descriptionSv": "Lär dig om sälarna och valarna i svenska hav, hur de är anpassade till livet i vatten och vad som hotar dem i dag.",
+ "descriptionJa": "スウェーデンの{海|うみ}にいるアザラシとクジラについて、{水中|すいちゅう}の{生活|せいかつ}にどう{適応|てきおう}しているか、そして{今|いま}どんなことにおびやかされているかを{学|まな}びます。",
  "categoryId": "R05-A03-T01",
  "tags": [
   "natur",
@@ -100,7 +100,7 @@
    "En av sälarna glider ner i vattnet och dyker. Den använder sina simfötter för att simma. – Sälar kan vara under vattnet i många minuter, berättar Per. Ett tjockt lager späck håller dem varma i det kalla havet.",
    "I Sverige finns tre arter av sälar. Gråsälen är störst och lever främst i Östersjön. Vikaren är minst och lever på isen i Bottenviken, där den föder sin kut i snön. – För femtio år sedan fanns det mycket få sälar i Östersjön, säger Per. Men i dag har gråsälarna blivit många igen.",
    "Sara frågar om det finns valar i Sverige. – Ja, tumlaren, säger Per. Den är en liten val och den enda som lever i svenska hav hela året. I Östersjön finns bara några hundra tumlare kvar. Många dör som bifångst i fiskarnas nät.",
-   "På vägen hem pratar de om andra havslevande däggdjur: delfinen, späckhuggaren och blåvalen, världens största djur. Alla valar andas luft genom ett blåshål på huvudet. – Och isbjörnen och valrossen då? frågar Kenji. – De lever i Arktis, långt härifrån, svarar Per."
+   "På vägen hem pratar de om andra havslevande däggdjur: delfinen, späckhuggaren och blåvalen, världens största djur. Alla valar andas luft genom ett eller två blåshål ovanpå huvudet. – Och isbjörnen och valrossen då? frågar Kenji. – De lever i Arktis, långt härifrån, svarar Per."
   ],
   "questions": [
    {
@@ -168,11 +168,36 @@
    }
   ],
   "factSources": [
-   "I Sverige förekommer tre sälarter: gråsäl (störst, främst i Östersjön), knubbsäl (främst på Västkusten och i södra Kalmarsund) och vikare (minst, i Östersjön främst i Bottenviken; föder ungar i snölyor på isen).",
-   "Sälbestånden i Östersjön var mycket låga på 1970-talet på grund av jakt och miljögifter (PCB, DDT); gråsälen har därefter ökat kraftigt.",
-   "Tumlaren är den enda valart som förekommer regelbundet året runt i svenska vatten; Östersjöpopulationen bedöms bestå av några hundra djur och är klassad som akut hotad. Bifångst i fiskenät är det största hotet.",
-   "Blåvalen är det största kända djuret; den kan bli omkring 30 meter lång. Valar andas genom ett blåshål (tandvalar ett, bardvalar två); späckhuggaren är den största arten i delfinfamiljen.",
-   "Sälar kan dyka i många minuter; ett tjockt späcklager isolerar valar och sälar mot kyla."
+   {
+    "text": "I Sverige finns tre sälarter: gråsäl (störst, främst i Östersjön), knubbsäl (främst på Västkusten och i södra Kalmarsund) och vikare (minst, i Sverige främst i Bottenviken). Vikaren föder sin unge i en lya i snön på isen.",
+    "source": "Naturvårdsverket, ”Sälar”; SLU Artdatabanken, ”Vikare”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "På 1970-talet fanns mycket få sälar i Östersjön på grund av jakt och miljögifter som PCB och DDT. Sedan dess har gråsälen ökat kraftigt.",
+    "source": "Naturvårdsverket, ”Sälar”; Naturhistoriska riksmuseet, ”Sälar”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tumlaren är den enda valart som lever i svenska vatten hela året. Tumlarna i egentliga Östersjön är några hundra och klassas som akut hotade. Bifångst i fiskenät är det största hotet.",
+    "source": "SLU Artdatabanken, ”Tumlare”; Havs- och vattenmyndigheten, ”Tumlare”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Blåvalen är det största kända djuret och kan bli omkring 30 meter lång. Tandvalar har ett blåshål och bardvalar två. Späckhuggaren är den största arten i delfinfamiljen.",
+    "source": "Nationalencyklopedin, ”blåval”, ”valar”, ”späckhuggare”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sälar kan dyka i många minuter, och ett tjockt späcklager isolerar valar och sälar mot kylan.",
+    "source": "Nationalencyklopedin, ”sälar”, ”späck”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -183,5 +208,6 @@
    "Vad kan man göra för att minska bifångst?",
    "Tycker du att man ska få jaga sälar och valar?"
   ]
- }
+ },
+ "standard": 2
 }
