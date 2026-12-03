@@ -7,7 +7,7 @@
  * coloured idea dominates and a grey copy stands beside it as contrast. Digits only; no words, no letters
  * and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bubble, heart, bolt, cloud, thought } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -254,13 +254,13 @@ export const HISTORY_OF_IDEAS_MOTIFS: Record<string, Svg> = {
     heart(52, 90, 0.6, C.red), ground),
 
   // ── 2155 Sekularisering ──
-  'idé.sekularisering': all(sky(DAY, 112), line('M8 104 L112 104', GREY, 2), path('M112 100 L118 104 L112 108 Z', GREY, null),
-    church(22, 100, 1.1), church(62, 100, 0.72), church(98, 100, 0.42), house(48, 100, 0.6), house(80, 100, 0.8), house(110, 100, 0.95), at(86, 100, 1, rect(-6, -40, 12, 40, '#9fb3c8', 1, C.ink, 1), ...[-32, -24, -16, -8].map((y) => line(`M-3 ${y} L3 ${y}`, '#e6eef6', 1.4))),
+  'idé.sekularisering': all(sky(DAY, 112), waPulse('ide-sekularisering-tid', line('M8 104 L112 104', GREY, 2), path('M112 100 L118 104 L112 108 Z', GREY, null)),
+    church(22, 100, 1.1), church(62, 100, 0.72), church(98, 100, 0.42), house(48, 100, 0.6), house(80, 100, 0.8), house(110, 100, 0.95), waIn('ide-sekularisering-hus', 0, 12, at(86, 100, 1, rect(-6, -40, 12, 40, '#9fb3c8', 1, C.ink, 1), ...[-32, -24, -16, -8].map((y) => line(`M-3 ${y} L3 ${y}`, '#e6eef6', 1.4)))),
     T(22, 116, '1800', 7, GREY), T(98, 116, '2000', 7, GREY)),
   'idé.modernisering': all(greyed(at(28, 100, 1, house(0, 0, 0.9), line('M10 0 L40 0', '#a08a5a', 2), at(26, -2, 0.5, ellipse(0, -8, 12, 7, '#9a7a5a', C.ink, 1), line('M-6 -2 L-6 4 M6 -2 L6 4', C.ink, 1.6))), line('M4 100 L56 100', '#a08a5a', 2)),
-    arrow(52, 60, 66, 60, HL, 2.6),
-    at(92, 100, 1, rect(-22, -40, 14, 40, '#9fb3c8', 1, C.ink, 1.2), rect(-6, -54, 12, 54, '#c9d4e0', 1, C.ink, 1.2), rect(8, -30, 16, 30, '#d4a373', 1, C.ink, 1.2), rect(12, -46, 4, 16, '#8a8f98', 0.5, C.ink, 0.8), cloud(16, -52, 0.5, C.grey2),
-      ...[-34, -26, -18, -10].map((y) => line(`M-19 ${y} L-11 ${y} M-3 ${y - 12} L3 ${y - 12}`, '#e6eef6', 1.4))), at(92, 108, 1, rect(-24, -6, 30, 8, C.red, 2, C.ink, 1), circle(-18, 2, 2, C.ink, null), circle(0, 2, 2, C.ink, null)), ground),
+    waPulse('ide-modernisering-pil', arrow(52, 60, 66, 60, HL, 2.6)),
+    waIn('ide-modernisering-stad', -10, 0, at(92, 100, 1, rect(-22, -40, 14, 40, '#9fb3c8', 1, C.ink, 1.2), rect(-6, -54, 12, 54, '#c9d4e0', 1, C.ink, 1.2), rect(8, -30, 16, 30, '#d4a373', 1, C.ink, 1.2), rect(12, -46, 4, 16, '#8a8f98', 0.5, C.ink, 0.8), cloud(16, -52, 0.5, C.grey2),
+      ...[-34, -26, -18, -10].map((y) => line(`M-19 ${y} L-11 ${y} M-3 ${y - 12} L3 ${y - 12}`, '#e6eef6', 1.4)))), at(92, 108, 1, rect(-24, -6, 30, 8, C.red, 2, C.ink, 1), circle(-18, 2, 2, C.ink, null), circle(0, 2, 2, C.ink, null)), ground),
   'idé.trossamfund': all(sky('#f6f2ea', 112), circle(60, 70, 44, 'rgba(242,193,78,0.18)', HL, 1.6, ), church(58, 76, 0.9),
     ...[[22, 92, '#c96b3c'], [36, 100, C.denim], [52, 104, '#7a5aa8'], [68, 104, GREEN], [84, 100, '#d64545'], [98, 92, '#b07a2a']].map(([x, y, c]) => bust(+x!, +y!, c as string, 1.1))),
   'idé.konfessionslös': all(sky('#f6f2ea', 112),
