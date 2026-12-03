@@ -1,11 +1,11 @@
 {
  "id": "m.arkeer",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Arkéer",
  "titleJa": "{古細菌|こさいきん}",
- "descriptionSv": "Arkéer: arké, prokaryot, mikroorganism, varm källa, gejser, kokhet, värmeälskande, överleva, saltsjö, salthalt, sur, djuphav, myr, syrefri, metan, idisslare, våm och biogas.",
- "descriptionJa": "{古細菌|こさいきん}：{古細菌|こさいきん}、{原核生物|げんかくせいぶつ}、{微生物|びせいぶつ}、{温泉|おんせん}、{間欠泉|かんけつせん}、{煮|に}えたぎるほど{熱|あつ}い、{好熱性|こうねつせい}の、{生|い}き{延|の}びる、{塩湖|えんこ}、{塩分濃度|えんぶんのうど}、{酸性|さんせい}の、{深海|しんかい}、{湿原|しつげん}、{酸素|さんそ}のない、メタン、{反芻動物|はんすうどうぶつ}、{第一胃|だいいちい}、バイオガス。",
+ "descriptionSv": "Lär dig vad arkéer är och var de lever, från heta källor och saltsjöar till myrar och kons mage, och hur de gör metan som man kan använda som biogas.",
+ "descriptionJa": "{古細菌|こさいきん}とは{何|なに}か、そして{温泉|おんせん}や{塩湖|えんこ}から{湿原|しつげん}、{牛|うし}の{胃|い}まで、どこにすんでいるのかを{学|まな}び、{古細菌|こさいきん}がバイオガスとして{使|つか}えるメタンを{作|つく}るしくみを{理解|りかい}します。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
@@ -94,18 +94,18 @@
  "reading": {
   "titleSv": "Liv i det heta vattnet",
   "paragraphs": [
-   "Aiko är på semester på Island med sin man Lars. De badar i en varm källa och tittar på en gejser som sprutar hett vatten högt upp i luften. Bredvid gejsern finns en kokhet källa med gult och orange vatten.",
-   "En skylt förklarar att färgerna kommer från mikroorganismer. Många av dem är arkéer. Arkéer är encelliga prokaryoter, precis som bakterier, men de är en helt egen grupp av liv. – Hur kan något leva i så hett vatten? undrar Aiko. – De är värmeälskande, läser Lars. De växer bäst när det är nästan 100 grader.",
+   "Aiko är på semester på Island med sin man Erik. De badar i en varm källa och tittar på en gejser som sprutar hett vatten högt upp i luften. Bredvid gejsern finns en kokhet källa med gult och orange vatten.",
+   "En skylt förklarar att färgerna kommer från mikroorganismer. Många av dem är arkéer. Arkéer är encelliga prokaryoter, precis som bakterier, men de är en helt egen grupp av liv. – Hur kan något leva i så hett vatten? undrar Aiko. – De är värmeälskande, läser Erik. Många av dem växer bäst vid 80 grader eller mer.",
    "Arkéer kan också överleva på andra ställen där nästan inget annat kan leva: i saltsjöar med mycket hög salthalt, i sura källor och på botten av djuphavet.",
    "Men man behöver inte resa långt för att hitta arkéer. I den syrefria leran i en myr gör de metan. De lever också i kons våm, och därför rapar idisslare ut mycket metan.",
-   "Hemma i Sverige gör man biogas av matavfall. Även där är det arkéer som gör metan. – Så arkéerna hjälper bussen att köra! skrattar Lars."
+   "Hemma i Sverige gör man biogas av matavfall. Även där är det arkéer som gör metan. – Så arkéerna hjälper bussen att köra! skrattar Erik."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var badade Aiko och Lars?",
+    "promptSv": "Var badade Aiko och Erik?",
     "options": [
      "I en varm källa",
      "I en saltsjö",
@@ -143,7 +143,7 @@
      "Den lever bara i kylskåp"
     ],
     "correctIndex": 2,
-    "explanationSv": "– De är värmeälskande, läser Lars. De växer bäst när det är nästan 100 grader.",
+    "explanationSv": "– De är värmeälskande, läser Erik. Många av dem växer bäst vid 80 grader eller mer.",
     "explanationJa": "とても{熱|あつ}いところでいちばんよく{育|そだ}つという{意味|いみ}です。"
    },
    {
@@ -166,10 +166,36 @@
    }
   ],
   "factSources": [
-   "Arkéer är encelliga prokaryoter som utgör en egen domän vid sidan av bakterier och eukaryoter (Nationalencyklopedin, uppslagsordet arkéer).",
-   "Många arkéer är extremofiler: värmeälskande arter i varma källor (en del växer bäst kring 80–105 °C), saltälskande arter i saltsjöar och syratåliga arter i sura källor; arkéer finns också vid djuphavets heta källor.",
-   "Metanbildande arkéer lever i syrefria miljöer som myrar, idisslares våm och biogasanläggningar. Kor rapar ut största delen av den metan som bildas i våmmen.",
-   "Färgerna i isländska varma källor kommer delvis från mikroorganismer (bakterier och arkéer). I Sverige drivs många bussar med biogas från matavfall."
+   {
+    "text": "Arkéer är encelliga prokaryoter som utgör en egen domän vid sidan av bakterier och eukaryoter.",
+    "source": "Nationalencyklopedin, uppslagsordet ”arkéer”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Många arkéer är extremofiler: värmeälskande arter i varma källor (en del växer bäst vid 80–105 °C), saltälskande arter i saltsjöar och syratåliga arter i sura källor. Arkéer finns också vid heta källor på djuphavets botten.",
+    "source": "Nationalencyklopedin, uppslagsorden ”arkéer” och ”extremofiler”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Metanbildande arkéer lever i syrefria miljöer som myrar, idisslares våm och biogasanläggningar. Kor rapar ut största delen av den metan som bildas i våmmen.",
+    "source": "Nationalencyklopedin, uppslagsorden ”arkéer” och ”idisslare”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Färgerna i varma källor på Island kommer delvis från mikroorganismer, bland annat bakterier och arkéer.",
+    "source": "Nationalencyklopedin, uppslagsordet ”varma källor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige drivs många bussar med biogas, bland annat från matavfall.",
+    "source": "Energimyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +206,6 @@
    "Vad gör man med matavfall där du bor?",
    "Vilket ställe i texten skulle du vilja besöka?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.mage-och-tarmar",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Mage och tarmar",
  "titleJa": "{胃|い}と{腸|ちょう}",
- "descriptionSv": "Mage och tarmar: matstrupe, magsäck, magsyra, halsbränna, magsår, tarm, tunntarm, tjocktarm, ändtarm, tarmflora, blindtarm, blindtarmsinflammation, magknip, förstoppning och diarré.",
- "descriptionJa": "{胃|い}と{腸|ちょう}：{食道|しょくどう}、{胃|い}、{胃酸|いさん}、{胸焼|むねや}け、{胃潰瘍|いかいよう}、{腸|ちょう}、{小腸|しょうちょう}、{大腸|だいちょう}、{直腸|ちょくちょう}、{腸内|ちょうない}フローラ、{盲腸|もうちょう}、{虫垂炎|ちゅうすいえん}、{腹痛|ふくつう}、{便秘|べんぴ}、{下痢|げり}。",
+ "descriptionSv": "Lär dig hur maten färdas genom magen och tarmarna, och hur du beskriver vanliga magproblem för en läkare.",
+ "descriptionJa": "{食|た}べ{物|もの}が{胃|い}と{腸|ちょう}をどう{通|とお}るかを{知|し}り、よくあるおなかの{不調|ふちょう}を{医師|いし}に{説明|せつめい}できるようになります。",
  "categoryId": "R02-A01-T03",
  "tags": [
   "kropp",
@@ -155,7 +155,18 @@
    }
   ],
   "factSources": [
-   "Maten passerar matstrupen, magsäcken, tunntarmen, tjocktarmen och ändtarmen; blindtarmsinflammation ger ofta smärta långt ner till höger i magen och behandlas oftast med operation (1177 Vårdguiden: matsmältningsorganen, blindtarmsinflammation)."
+   {
+    "text": "Maten går genom matstrupen till magsäcken och sedan genom tunntarmen, tjocktarmen och ändtarmen.",
+    "source": "1177: Matsmältningsorganen (Så fungerar kroppen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid blindtarmsinflammation börjar smärtan ofta runt naveln och flyttar sig till magens nedre högra del; den behandlas oftast med operation, men antibiotika är ett vanligt alternativ.",
+    "source": "1177: Blindtarmsinflammation",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +177,6 @@
    "Vet du någon som har opererat bort blindtarmen?",
    "Vad gör du när du har ont i magen?"
   ]
- }
+ },
+ "standard": 2
 }

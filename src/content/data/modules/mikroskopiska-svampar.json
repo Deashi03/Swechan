@@ -1,11 +1,11 @@
 {
  "id": "m.mikroskopiska-svampar",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Mikroskopiska svampar",
  "titleJa": "{微小|びしょう}な{菌類|きんるい}",
- "descriptionSv": "Mikroskopiska svampar: svamp, mikroskopisk, jäst, jästsvamp, jäsa, jäsning, koldioxid, surdeg, mögel, mögla, möglig, svamptråd, spor, blåmögelost, fotsvamp, klia, nagelsvamp och mjöldagg.",
- "descriptionJa": "{微小|びしょう}な{菌類|きんるい}：{菌類|きんるい}、{顕微鏡|けんびきょう}でしか{見|み}えない、イースト、{酵母菌|こうぼきん}、{発酵|はっこう}する、{発酵|はっこう}、{二酸化炭素|にさんかたんそ}、サワー{種|だね}、カビ、カビが{生|は}える、カビの{生|は}えた、{菌糸|きんし}、{胞子|ほうし}、ブルーチーズ、{水虫|みずむし}、かゆい、{爪水虫|つめみずむし}、うどんこ{病|びょう}。",
+ "descriptionSv": "Lär dig om svampar som bara syns i mikroskop, till exempel jästsvampar som får degen att jäsa, mögel på mat och i ost, och svampar som ger fotsvamp och nagelsvamp.",
+ "descriptionJa": "{顕微鏡|けんびきょう}でしか{見|み}えない{菌類|きんるい}について{学|まな}びます。たとえば、パンの{生地|きじ}を{発酵|はっこう}させる{酵母菌|こうぼきん}、{食|た}べ{物|もの}やチーズのカビ、そして{水虫|みずむし}や{爪水虫|つめみずむし}を{起|お}こす{菌|きん}です。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
@@ -96,8 +96,8 @@
   "paragraphs": [
    "Sofia bakar bröd med sin surdeg. Hennes japanska kollega Kenji är på besök. – Vad är det som gör att degen jäser? frågar Kenji. – Det är svampar, svarar Sofia. Kenji skrattar: – Svampar? Som i skogen?",
    "Sofia förklarar att svamparna är en egen grupp av liv. De är varken växter eller djur, och många av dem är mikroskopiska. Jästen man bakar med består av jästsvampar. De är encelliga och äter socker. Vid jäsningen gör de koldioxid, som får degen att bli stor.",
-   "Sedan tar Sofia fram ett gammalt bröd ur skåpet. Det har möglat. – Mögel är också svampar, säger hon. Möglet växer med långa svamptrådar inne i brödet. De gröna prickarna är miljontals sporer. Man ska inte äta mat som är möglig.",
-   "Men vissa mögel kan man äta. Till kaffet bjuder Sofia på blåmögelost. Kenji tycker att den luktar konstigt men smakar gott.",
+   "Sedan tar Sofia fram ett gammalt bröd ur skåpet. Det har möglat. – Mögel är också svampar, säger hon. Möglet växer med långa svamptrådar inne i brödet. De gröna prickarna består av miljontals sporer. Man ska inte äta mat som är möglig.",
+   "Men vissa mögel kan man äta. Till det nybakade brödet bjuder Sofia på blåmögelost. Kenji tycker att den luktar konstigt men smakar gott.",
    "Svampar kan också växa på kroppen. Kenji berättar att han fick fotsvamp efter ett besök på simhallen förra året. Det kliade mellan tårna. Hans pappa har nagelsvamp. – Och i trädgården har mina rosor mjöldagg, säger Sofia. Svampar finns överallt!"
   ],
   "questions": [
@@ -128,8 +128,8 @@
      "Bakteriekolonier"
     ],
     "correctIndex": 0,
-    "explanationSv": "De gröna prickarna är miljontals sporer.",
-    "explanationJa": "{緑色|みどりいろ}の{点|てん}は{何百万|なんびゃくまん}もの{胞子|ほうし}です。"
+    "explanationSv": "De gröna prickarna består av miljontals sporer.",
+    "explanationJa": "{緑色|みどりいろ}の{点|てん}は、{何百万|なんびゃくまん}もの{胞子|ほうし}でできています。"
    },
    {
     "kind": "choice",
@@ -162,14 +162,46 @@
     "statementSv": "Kenji har själv haft en svamp på kroppen.",
     "correct": true,
     "explanationSv": "Kenji berättar att han fick fotsvamp efter ett besök på simhallen förra året.",
-    "explanationJa": "レンは{去年|きょねん}{水虫|みずむし}になりました。"
+    "explanationJa": "ケンジは{去年|きょねん}{水虫|みずむし}になりました。"
    }
   ],
   "factSources": [
-   "Svampar är ett eget organismrike vid sidan av växter och djur; hit hör både storsvampar, mögelsvampar och jästsvampar (Nationalencyklopedin, uppslagsordet svampar).",
-   "Bagerijäst (Saccharomyces cerevisiae) är en encellig jästsvamp som förökar sig genom knoppning och vid jäsning bildar koldioxid och etanol. Surdeg innehåller vilda jästsvampar och mjölksyrabakterier.",
-   "Mögel växer med svamptrådar (hyfer) och sprider sig med sporer; Livsmedelsverket avråder från att äta möglig mat. Blåmögelost görs med ätligt mögel (Penicillium roqueforti).",
-   "Fotsvamp och nagelsvamp orsakas av hudsvampar och smittar till exempel i duschar och omklädningsrum (1177 Vårdguiden). Mjöldagg är en svampsjukdom på växter, vanlig på rosor."
+   {
+    "text": "Svampar är ett eget organismrike vid sidan av växter och djur; hit hör både storsvampar, mögelsvampar och jästsvampar.",
+    "source": "Nationalencyklopedin, uppslagsordet ”svampar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bagerijäst (Saccharomyces cerevisiae) är en encellig jästsvamp som förökar sig genom knoppning och vid jäsning bildar koldioxid och etanol. Surdeg innehåller vilda jästsvampar och mjölksyrabakterier.",
+    "source": "Nationalencyklopedin, uppslagsorden ”jäst” och ”surdeg”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Mögel växer med svamptrådar (hyfer) och sprider sig med sporer. Blåmögelost görs med ätligt mögel (Penicillium roqueforti).",
+    "source": "Nationalencyklopedin, uppslagsorden ”mögelsvampar” och ”ädelost”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Livsmedelsverket avråder från att äta mat som har möglat.",
+    "source": "Livsmedelsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fotsvamp och nagelsvamp orsakas av hudsvampar och smittar till exempel i duschar och omklädningsrum.",
+    "source": "1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Mjöldagg är en svampsjukdom på växter som är vanlig på rosor.",
+    "source": "Nationalencyklopedin, uppslagsordet ”mjöldagg”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +212,6 @@
    "Tycker du om blåmögelost?",
    "Var i ett hem tror du att det lättast blir mögel?"
   ]
- }
+ },
+ "standard": 2
 }

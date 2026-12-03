@@ -28,8 +28,13 @@
        "ja": "{誰|だれ}でもどこかに{属|ぞく}していたいものです。"
       }
      ],
+     "labelSv": "vara en del av",
      "frame": {
       "subject": "Hon"
+     },
+     "explanation": {
+      "sv": "Att höra till betyder att man är en del av en grupp och känner att man har en plats där. Man kan höra till en familj, en klass eller en stad.",
+      "ja": "「höra till」は、あるグループの{一員|いちいん}で、そこに{自分|じぶん}の{居場所|いばしょ}があると{感|かん}じることです。{家族|かぞく}やクラス、{町|まち}などに{属|ぞく}することができます。"
      },
      "tags": [
       "identitet",
@@ -37,9 +42,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.höra-till.2",
+     "ja": "（〜するのが）しきたりである、つきものである",
+     "defSv": "Vara något som man brukar göra eller som brukar finnas med.",
+     "defJa": "ふつうするものである、またはふつう{一緒|いっしょ}にあるものである。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det hör till att man tar av sig skorna.",
+       "ja": "{靴|くつ}を{脱|ぬ}ぐのがしきたりです。"
+      }
+     ],
+     "labelSv": "vara vanligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.passa-in",
@@ -69,8 +98,13 @@
        "ja": "{彼|かれ}はクラスにうまくなじんでいます。"
       }
      ],
+     "labelSv": "i en grupp",
      "frame": {
       "subject": "Hon"
+     },
+     "explanation": {
+      "sv": "Den som passar in är så lik de andra i gruppen att man inte känner sig annorlunda. Det kan kännas skönt, men ibland vill man inte passa in.",
+      "ja": "{集団|しゅうだん}になじんでいる{人|ひと}は、ほかの{人|ひと}たちとよく{似|に}ていて、{自分|じぶん}が{違|ちが}うとは{感|かん}じません。それは{心地|ここち}よいこともありますが、なじみたくないと{思|おも}うときもあります。"
      },
      "tags": [
       "identitet",
@@ -78,9 +112,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.passa-in.2",
+     "ja": "（{形|かたち}や{大|おお}きさが）ぴったり{合|あ}う",
+     "defSv": "Ha rätt form eller storlek för att få plats.",
+     "defJa": "{形|かたち}や{大|おお}きさが{合|あ}っていて、うまく{収|おさ}まる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den här biten passar inte in.",
+       "ja": "このピースはうまくはまりません。"
+      }
+     ],
+     "labelSv": "form",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känna-sig-utanför",
@@ -145,12 +203,24 @@
       {
        "sv": "Han var utstött i klassen i flera år.",
        "ja": "{彼|かれ}は{何年|なんねん}もクラスで{仲間|なかま}はずれにされていました。"
+      },
+      {
+       "sv": "Ingen ska behöva känna sig utstött i skolan.",
+       "ja": "{学校|がっこう}で{仲間|なかま}はずれにされていると{感|かん}じる{人|ひと}が、{一人|ひとり}もいてはいけません。"
       }
      ],
      "explanation": {
       "sv": "Utstött är ett starkt ord. Det betyder att en grupp håller en person borta och gör det med vilje, till exempel genom att aldrig prata med hen. Att vara utstött är mycket värre än att bara känna sig utanför för en kväll, och det kan göra stor skada.",
       "ja": "「utstött」は{強|つよ}い{言葉|ことば}です。たとえば{一度|いちど}も{話|はな}しかけないなど、グループがわざとある{人|ひと}を{遠|とお}ざけることを{表|あらわ}します。{一晩|ひとばん}だけ{疎外感|そがいかん}を{覚|おぼ}えるのとは{比|くら}べものにならないほどつらく、{深|ふか}い{傷|きず}を{残|のこ}すことがあります。"
      },
+     "usageNote": {
+      "sv": "Den som är utstött hålls borta av gruppen med vilje. Utanförskap är ett större ord och handlar ofta om hela grupper i samhället. En utomstående står bara utanför, och det behöver inte vara negativt.",
+      "ja": "「utstött」な{人|ひと}は、グループからわざと{遠|とお}ざけられています。「utanförskap」はもっと{大|おお}きな{言葉|ことば}で、{社会|しゃかい}の{中|なか}のグループ{全体|ぜんたい}についてよく{使|つか}います。「utomstående」はただ{外|そと}にいる{人|ひと}のことで、{悪|わる}い{意味|いみ}とは{限|かぎ}りません。"
+     },
+     "collocations": [
+      "vara utstött",
+      "känna sig utstött"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -159,7 +229,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utanförskap",
@@ -185,12 +259,25 @@
       {
        "sv": "Många som flyttar hit lever i utanförskap de första åren.",
        "ja": "ここに{移|うつ}り{住|す}む{人|ひと}の{多|おお}くは、{最初|さいしょ}の{数年間|すうねんかん}{社会|しゃかい}から{孤立|こりつ}して{暮|く}らしています。"
+      },
+      {
+       "sv": "Ett jobb kan vara ett sätt att komma ur utanförskapet.",
+       "ja": "{仕事|しごと}は、{社会的|しゃかいてき}な{孤立|こりつ}から{抜|ぬ}け{出|だ}す{一|ひと}つの{方法|ほうほう}になりえます。"
       }
      ],
      "explanation": {
       "sv": "Utanförskap är ett vanligt ord när svenskar diskuterar samhället. Det betyder att människor inte är en del av samhället, till exempel för att de inte har jobb, inte kan språket eller sällan träffar andra. Ordet kan också handla om en enda person, till exempel ett barn som inte har några vänner i skolan.",
       "ja": "「utanförskap」は、スウェーデン{人|じん}が{社会|しゃかい}について{話|はな}し{合|あ}うときによく{使|つか}われる{言葉|ことば}です。{仕事|しごと}がない、{言葉|ことば}がわからない、ほかの{人|ひと}とめったに{会|あ}わないなどの{理由|りゆう}で、{人|ひと}が{社会|しゃかい}の{一部|いちぶ}になれていない{状態|じょうたい}を{表|あらわ}します。{学校|がっこう}に{友達|ともだち}が{一人|ひとり}もいない{子|こ}どもなど、{一人|ひとり}の{人|ひと}について{使|つか}うこともあります。"
      },
+     "usageNote": {
+      "sv": "Känna sig utanför är en känsla som kan komma för en kväll. Utanförskap är när någon står utanför under lång tid, till exempel utan jobb eller vänner. Utstött betyder att andra har stött bort en, och en utomstående är bara någon som inte är med i en grupp.",
+      "ja": "「känna sig utanför」は、ある{晩|ばん}だけ{感|かん}じることもある{気持|きも}ちです。「utanförskap」は、たとえば{仕事|しごと}や{友達|ともだち}がなく、{長|なが}い{間|あいだ}{外|そと}にいる{状態|じょうたい}です。「utstött」はほかの{人|ひと}に{押|お}しのけられたこと、「utomstående」はただグループに{入|はい}っていない{人|ひと}のことです。"
+     },
+     "collocations": [
+      "leva i utanförskap",
+      "bryta utanförskapet",
+      "socialt utanförskap"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -199,7 +286,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utomstående",
@@ -225,12 +316,24 @@
       {
        "sv": "För en utomstående är det svårt att förstå deras skämt.",
        "ja": "{部外者|ぶがいしゃ}には{彼|かれ}らの{冗談|じょうだん}はわかりにくいです。"
+      },
+      {
+       "sv": "Som utomstående är det lätt att säga vad de borde göra.",
+       "ja": "{部外者|ぶがいしゃ}としては、{彼|かれ}らがどうすべきか{言|い}うのは{簡単|かんたん}です。"
       }
      ],
      "explanation": {
       "sv": "En utomstående är någon som står utanför en grupp, en familj eller ett problem. Ibland är det bra att fråga en utomstående, eftersom hen kan se saken utan att välja sida. Men att alltid vara den utomstående kan kännas ensamt.",
       "ja": "「utomstående」は、グループ・{家族|かぞく}・{問題|もんだい}の{外|そと}にいる{人|ひと}です。どちらの{側|がわ}にもつかずに{物事|ものごと}を{見|み}られるので、{第三者|だいさんしゃ}に{聞|き}くのがいいこともあります。でも、いつも{部外者|ぶがいしゃ}でいるのは{寂|さび}しく{感|かん}じられるものです。"
      },
+     "usageNote": {
+      "sv": "En utomstående är bara någon som inte hör till gruppen. Den som är utstött hålls borta av de andra, och att känna sig utanför är att vara med men ändå känna sig ensam. Utanförskap betyder att stå utanför samhället under lång tid.",
+      "ja": "「utomstående」は、ただグループに{属|ぞく}していない{人|ひと}です。「utstött」な{人|ひと}はほかの{人|ひと}に{遠|とお}ざけられ、「känna sig utanför」はその{場|ば}にいても{孤独|こどく}を{感|かん}じることです。「utanförskap」は、{長|なが}い{間|あいだ}{社会|しゃかい}の{外|そと}にいることです。"
+     },
+     "collocations": [
+      "för en utomstående",
+      "som utomstående"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -239,7 +342,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.en-i-gänget",
@@ -263,6 +370,10 @@
       }
      ],
      "register": "informal",
+     "explanation": {
+      "sv": "Man är en i gänget när de andra i gruppen räknar med en som en vän. Uttrycket är vardagligt och används mest om vänner och kollegor.",
+      "ja": "グループのほかの{人|ひと}たちが{自分|じぶん}を{友達|ともだち}として{受|う}け{入|い}れてくれているとき、「en i gänget」だと{言|い}います。くだけた{表現|ひょうげん}で、{主|おも}に{友達|ともだち}や{同僚|どうりょう}について{使|つか}います。"
+     },
      "tags": [
       "identitet",
       "gemenskap"
@@ -271,7 +382,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.inkludera",
@@ -300,9 +415,14 @@
        "ja": "すべての{子|こ}どもを{遊|あそ}びに{入|い}れてあげなければなりません。"
       }
      ],
+     "labelSv": "låta vara med",
      "frame": {
       "subject": "Hon",
       "complement": "den nya eleven"
+     },
+     "explanation": {
+      "sv": "Att inkludera någon betyder att man ser till att hen får vara med, till exempel i en lek, ett samtal eller ett beslut. Motsatsen är att stänga ute någon.",
+      "ja": "「inkludera」は、{遊|あそ}びや{会話|かいわ}、{話|はな}し{合|あ}いなどに、その{人|ひと}が{加|くわ}われるようにすることです。{反対|はんたい}は、{誰|だれ}かを{締|し}め{出|だ}すことです。"
      },
      "tags": [
       "identitet",
@@ -310,9 +430,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.inkludera.2",
+     "ja": "{含|ふく}む",
+     "defSv": "Ha med som en del.",
+     "defJa": "{一部|いちぶ}として{含|ふく}んでいる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Priset inkluderar frukost.",
+       "ja": "{料金|りょうきん}には{朝食|ちょうしょく}が{含|ふく}まれています。"
+      }
+     ],
+     "labelSv": "ha med",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.välkomnande",
@@ -340,6 +484,10 @@
        "ja": "{近所|きんじょ}の{人|ひと}たちはとても{温|あたた}かく{迎|むか}えてくれました。"
       }
      ],
+     "explanation": {
+      "sv": "En välkomnande person eller plats får nya människor att känna sig glada att vara där. Man kan till exempel le, hälsa och visa runt.",
+      "ja": "{温|あたた}かく{迎|むか}えてくれる{人|ひと}や{場所|ばしょ}では、{新|あたら}しく{来|き}た{人|ひと}がそこにいてうれしいと{感|かん}じます。たとえば、ほほえんだり、あいさつしたり、{案内|あんない}したりします。"
+     },
      "tags": [
       "identitet",
       "gemenskap"
@@ -348,7 +496,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vi-känsla",
@@ -376,6 +528,10 @@
        "ja": "そのチームには{強|つよ}い{一体感|いったいかん}があります。"
       }
      ],
+     "explanation": {
+      "sv": "Vi-känsla är när en grupp känner att den hör ihop och säger vi i stället för jag. Den är viktig i lag, klasser och på arbetsplatser.",
+      "ja": "「vi-känsla」は、グループが{一|ひと}つにまとまっていると{感|かん}じ、「{私|わたし}」ではなく「{私|わたし}たち」と{言|い}う{気持|きも}ちです。チームやクラス、{職場|しょくば}で{大切|たいせつ}です。"
+     },
      "tags": [
       "identitet",
       "gemenskap"
@@ -384,7 +540,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.samhörighet",
@@ -410,12 +570,24 @@
       {
        "sv": "Musiken ger en känsla av samhörighet.",
        "ja": "{音楽|おんがく}は{連帯感|れんたいかん}を{与|あた}えてくれます。"
+      },
+      {
+       "sv": "Hon känner stor samhörighet med andra som har flyttat hit.",
+       "ja": "{彼女|かのじょ}は、ここに{移|うつ}り{住|す}んできたほかの{人|ひと}たちに{強|つよ}い{連帯感|れんたいかん}を{感|かん}じています。"
       }
      ],
      "explanation": {
       "sv": "Samhörighet är när människor känner att de hör ihop, till exempel för att de har samma språk, samma bakgrund eller har varit med om samma sak. Ordet är lite mer formellt än gemenskap. Man talar om samhörighet mellan generationer, mellan länder eller i en familj.",
       "ja": "「samhörighet」は、{同|おな}じ{言葉|ことば}・{同|おな}じ{背景|はいけい}・{同|おな}じ{経験|けいけん}などがあるために、{人|ひと}びとがつながっていると{感|かん}じることです。「gemenskap」より{少|すこ}しかたい{言葉|ことば}です。{世代間|せだいかん}・{国|くに}と{国|くに}の{間|あいだ}・{家族|かぞく}の{中|なか}の{結|むす}びつきなどについて{使|つか}います。"
      },
+     "usageNote": {
+      "sv": "Vi-känsla är vardagligare och handlar oftast om en grupp som gör något tillsammans, som ett lag. Sammanhållning betyder att gruppen håller ihop och hjälper varandra. Tillhörighet är känslan av att själv ha en plats i gruppen, och en i gänget säger man om en person. Att känna sig hemma betyder att man trivs på en plats. Samhörighet är den känsla som många delar.",
+      "ja": "「vi-känsla」はもっとくだけた{言葉|ことば}で、チームのように{一緒|いっしょ}に{何|なに}かをするグループについてよく{使|つか}います。「sammanhållning」はグループがまとまって{助|たす}け{合|あ}うこと、「tillhörighet」は{自分|じぶん}にグループの{中|なか}の{居場所|いばしょ}があるという{気持|きも}ちです。「en i gänget」は{一人|ひとり}の{人|ひと}について{言|い}います。「känna sig hemma」は、ある{場所|ばしょ}でくつろげることです。「samhörighet」は、{多|おお}くの{人|ひと}が{分|わ}かち{合|あ}う{結|むす}びつきの{気持|きも}ちです。"
+     },
+     "collocations": [
+      "känna samhörighet med",
+      "en känsla av samhörighet"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -424,7 +596,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hemland",
@@ -452,6 +628,10 @@
        "ja": "{彼|かれ}は{毎年|まいとし}{夏|なつ}に{母国|ぼこく}へ{帰|かえ}ります。"
       }
      ],
+     "explanation": {
+      "sv": "Hemlandet är det land där man är född eller där ens familj kommer ifrån. Ordet används mest när man bor i ett annat land.",
+      "ja": "{母国|ぼこく}とは、{生|う}まれた{国|くに}や{家族|かぞく}の{出身|しゅっしん}の{国|くに}です。{主|おも}に、{別|べつ}の{国|くに}に{住|す}んでいるときに{使|つか}います。"
+     },
      "tags": [
       "identitet",
       "gemenskap"
@@ -460,7 +640,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.landsman",
@@ -486,12 +670,24 @@
       {
        "sv": "I Stockholm träffade hon flera landsmän.",
        "ja": "ストックホルムで{彼女|かのじょ}は{何人|なんにん}もの{同国人|どうこくじん}に{出会|であ}いました。"
+      },
+      {
+       "sv": "Hon hjälper gärna landsmän som är nya i Sverige.",
+       "ja": "{彼女|かのじょ}は、スウェーデンに{来|き}たばかりの{同国人|どうこくじん}を{喜|よろこ}んで{手助|てだす}けします。"
       }
      ],
      "explanation": {
       "sv": "En landsman är någon från ens eget land. Ordet används mest när man är utomlands: det kan vara skönt att träffa landsmän och prata sitt modersmål. Pluralformen är landsmän, och ordet används om både kvinnor och män.",
       "ja": "「landsman」は{自分|じぶん}と{同|おな}じ{国|くに}の{人|ひと}です。{主|おも}に{外国|がいこく}にいるときに{使|つか}われ、{同国人|どうこくじん}に{会|あ}って{母語|ぼご}で{話|はな}せるとほっとすることがあります。{複数形|ふくすうけい}は「landsmän」で、{女性|じょせい}にも{男性|だんせい}にも{使|つか}います。"
      },
+     "usageNote": {
+      "sv": "Hemland är landet och ursprung är var man kommer ifrån. En landsman är en människa från samma land som man själv.",
+      "ja": "「hemland」は{国|くに}そのもの、「ursprung」はどこから{来|き}たかということです。「landsman」は、{自分|じぶん}と{同|おな}じ{国|くに}から{来|き}た{人|ひと}です。"
+     },
+     "collocations": [
+      "träffa landsmän",
+      "en landsman till mig"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -500,7 +696,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rotlös",
@@ -525,12 +725,24 @@
       {
        "sv": "Efter många flyttar kände han sig rotlös.",
        "ja": "{何度|なんど}も{引|ひ}っ{越|こ}した{後|あと}、{彼|かれ}は{根|ね}なし{草|ぐさ}のように{感|かん}じました。"
+      },
+      {
+       "sv": "Efter alla år utomlands levde han ett ganska rotlöst liv.",
+       "ja": "{何年|なんねん}も{海外|かいがい}で{暮|く}らした{後|あと}、{彼|かれ}はかなり{根|ね}なし{草|ぐさ}のような{生活|せいかつ}を{送|おく}っていました。"
       }
      ],
      "explanation": {
       "sv": "Den som är rotlös har inga starka band till någon plats eller grupp. Det händer ofta människor som har flyttat många gånger eller bor långt från sitt hemland. Bilden kommer från en växt utan rötter, och känslan kan vara tung och ensam.",
       "ja": "「rotlös」な{人|ひと}は、どの{場所|ばしょ}やグループとも{強|つよ}いつながりがありません。{何度|なんど}も{引|ひ}っ{越|こ}した{人|ひと}や、{母国|ぼこく}から{遠|とお}く{離|はな}れて{暮|く}らす{人|ひと}によくあることです。{根|ね}のない{植物|しょくぶつ}のイメージから{来|き}た{言葉|ことば}で、{重|おも}く{寂|さび}しい{気持|きも}ちを{表|あらわ}すことがあります。"
      },
+     "usageNote": {
+      "sv": "Hemlängtan är när man saknar en plats som man kommer ifrån. Den som är rotlös har ingen sådan plats som känns som hemma.",
+      "ja": "「hemlängtan」は、{自分|じぶん}がいた{場所|ばしょ}を{恋|こい}しく{思|おも}うことです。「rotlös」な{人|ひと}には、{家|いえ}のように{感|かん}じられるそんな{場所|ばしょ}がありません。"
+     },
+     "collocations": [
+      "känna sig rotlös",
+      "ett rotlöst liv"
+     ],
      "tags": [
       "identitet",
       "gemenskap"
@@ -539,7 +751,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

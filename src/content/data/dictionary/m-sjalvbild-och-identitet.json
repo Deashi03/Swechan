@@ -25,6 +25,10 @@
        "ja": "{人|ひと}は{一人|ひとり}ひとりがかけがえのない{存在|そんざい}です。"
       }
      ],
+     "explanation": {
+      "sv": "Det som är unikt finns det bara ett av i hela världen. Man säger ofta att varje människa är unik. Ordet är positivt och betyder mer än bara annorlunda.",
+      "ja": "「unik」なものは、{世界|せかい}に{一|ひと}つしかありません。「{人|ひと}は{一人|ひとり}ひとりunikだ」とよく{言|い}います。プラスの{意味|いみ}の{言葉|ことば}で、ただ「{違|ちが}う」というより{強|つよ}い{意味|いみ}です。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -33,7 +37,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vara-sig-själv",
@@ -62,8 +70,13 @@
        "ja": "おばあさんの{家|いえ}では、リサは{自分|じぶん}らしくいられます。"
       }
      ],
+     "labelSv": "inte låtsas",
      "frame": {
       "subject": "Hon"
+     },
+     "explanation": {
+      "sv": "Den som är sig själv låtsas inte vara någon annan för att andra ska tycka om en. Många kan vara sig själva med goda vänner eller hemma.",
+      "ja": "「vara sig själv」は、{人|ひと}に{好|す}かれるために{別|べつ}の{人|ひと}のふりをしないことです。{多|おお}くの{人|ひと}は、{仲|なか}のいい{友達|ともだち}といるときや{家|いえ}で{自分|じぶん}らしくいられます。"
      },
      "tags": [
       "identitet",
@@ -71,9 +84,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vara-sig-själv.2",
+     "ja": "いつもの{自分|じぶん}らしい{様子|ようす}である",
+     "defSv": "Må och vara som vanligt. Används mest med inte.",
+     "defJa": "いつもと{同|おな}じように{元気|げんき}でいる。たいてい{否定|ひてい}の{形|かたち}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är inte riktigt sig själv i dag.",
+       "ja": "{今日|きょう}の{彼|かれ}は、いつもの{彼|かれ}らしくありません。"
+      }
+     ],
+     "labelSv": "som vanligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hitta-sig-själv",
@@ -105,6 +142,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Att hitta sig själv tar ofta lång tid, och många gör det när de är unga, till exempel genom att resa eller prova olika jobb. Först hittar man sig själv, sedan kan man vara sig själv.",
+      "ja": "{自分|じぶん}を{見|み}つけるには{長|なが}い{時間|じかん}がかかることが{多|おお}く、{多|おお}くの{人|ひと}は{若|わか}いころに、たとえば{旅|たび}をしたりいろいろな{仕事|しごと}を{試|ため}したりして{自分|じぶん}を{探|さが}します。まず{自分|じぶん}を{見|み}つけて、それから{自分|じぶん}らしくいられるようになります。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -113,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känna-igen-sig-i",
@@ -145,6 +190,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Man känner igen sig i en bok, en film eller en annan människas berättelse när den liknar ens eget liv. Det ger ofta en känsla av att man inte är ensam.",
+      "ja": "{本|ほん}や{映画|えいが}、ほかの{人|ひと}の{話|はなし}が{自分|じぶん}の{人生|じんせい}に{似|に}ているとき、そこに{自分|じぶん}の{姿|すがた}を{見|み}ます。{自分|じぶん}は{一人|ひとり}ではないと{感|かん}じられることがよくあります。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -153,7 +202,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.identifiera-sig-med",
@@ -180,6 +233,10 @@
       {
        "sv": "Hon identifierar sig med Osaka, inte med Tokyo.",
        "ja": "{彼女|かのじょ}は{東京|とうきょう}ではなく{大阪|おおさか}に{一体感|いったいかん}を{持|も}っています。"
+      },
+      {
+       "sv": "Hon har alltid identifierat sig med Göteborg.",
+       "ja": "{彼女|かのじょ}はずっとヨーテボリに{一体感|いったいかん}を{持|も}ってきました。"
       }
      ],
      "explanation": {
@@ -189,6 +246,14 @@
      "frame": {
       "subject": "Hon"
      },
+     "usageNote": {
+      "sv": "Känna igen sig i betyder att något liknar en själv, ofta bara för en stund. Identifiera sig med är starkare: gruppen eller platsen blir en del av den man är.",
+      "ja": "「känna igen sig i」は、{何|なに}かが{自分|じぶん}に{似|に}ていると{感|かん}じることで、たいていはその{時|とき}だけのことです。「identifiera sig med」はもっと{強|つよ}く、そのグループや{場所|ばしょ}が{自分|じぶん}という{人間|にんげん}の{一部|いちぶ}になることです。"
+     },
+     "collocations": [
+      "identifiera sig med en grupp",
+      "identifiera sig med ett land"
+     ],
      "tags": [
       "identitet",
       "värderingar"
@@ -197,7 +262,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.uppvuxen",
@@ -227,6 +296,10 @@
      "collocations": [
       "född och uppvuxen"
      ],
+     "explanation": {
+      "sv": "Uppvuxen används nästan alltid i uttrycket född och uppvuxen, när man berättar var man har levt som barn. Man kan också säga uppvuxen på landet eller uppvuxen i en stor familj.",
+      "ja": "「uppvuxen」は、{子|こ}どものころどこで{暮|く}らしたかを{話|はな}すときに、ほとんどいつも「född och uppvuxen（{生|う}まれ{育|そだ}った）」という{形|かたち}で{使|つか}います。「{田舎|いなか}で{育|そだ}った」「{大家族|だいかぞく}で{育|そだ}った」とも{言|い}えます。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -235,7 +308,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.modersmål",
@@ -267,6 +344,10 @@
       "sv": "I svenska skolor kan barn med ett annat modersmål än svenska ofta få lektioner i sitt eget språk.",
       "ja": "スウェーデンの{学校|がっこう}では、スウェーデン{語|ご}{以外|いがい}の{母語|ぼご}を{持|も}つ{子|こ}どもが、{自分|じぶん}の{母語|ぼご}の{授業|じゅぎょう}を{受|う}けられることがよくあります。"
      },
+     "explanation": {
+      "sv": "Modersmålet är det språk som man har talat sedan man var liten, ofta med sin familj. Man kan ha två modersmål, till exempel japanska och svenska.",
+      "ja": "{母語|ぼご}とは、{小|ちい}さいころから{話|はな}してきた{言葉|ことば}で、たいてい{家族|かぞく}と{話|はな}す{言葉|ことば}です。たとえば{日本語|にほんご}とスウェーデン{語|ご}のように、{母語|ぼご}が{二|ふた}つある{人|ひと}もいます。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -275,7 +356,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kulturell",
@@ -302,6 +387,10 @@
        "ja": "{私|わたし}たちは{文化的|ぶんかてき}な{背景|はいけい}がそれぞれ{違|ちが}います。"
       }
      ],
+     "explanation": {
+      "sv": "Kulturell används om sådant som en grupp människor har gemensamt, till exempel språk, mat, högtider och vanor. Man talar ofta om kulturell bakgrund eller kulturella skillnader.",
+      "ja": "「kulturell」は、{言葉|ことば}・{食べ物|たべもの}・{祝日|しゅくじつ}・{習慣|しゅうかん}など、ある{人々|ひとびと}の{集|あつ}まりが{共通|きょうつう}に{持|も}っているものについて{使|つか}います。「{文化的|ぶんかてき}な{背景|はいけい}」や「{文化的|ぶんかてき}な{違|ちが}い」とよく{言|い}います。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -310,7 +399,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.prägla",
@@ -338,6 +431,10 @@
       {
        "sv": "Åren i Japan har präglat honom.",
        "ja": "{日本|にほん}で{過|す}ごした{年月|としつき}が{彼|かれ}という{人|ひと}を{形|かたち}づくりました。"
+      },
+      {
+       "sv": "Hela hennes barndom präglades av musik.",
+       "ja": "{彼女|かのじょ}の{子|こ}ども{時代|じだい}はすべて、{音楽|おんがく}によって{形|かたち}づくられました。"
       }
      ],
      "labelSv": "påverka",
@@ -349,6 +446,15 @@
       "subject": "Uppväxten",
       "complement": "henne"
      },
+     "usageNote": {
+      "sv": "Uppvuxen säger bara var man har levt som barn. Prägla säger att platsen eller tiden har gjort en till den man är.",
+      "ja": "「uppvuxen」は、{子|こ}どものころどこで{暮|く}らしたかを{言|い}うだけです。「prägla」は、その{場所|ばしょ}や{時代|じだい}が{今|いま}の{自分|じぶん}をつくったということを{表|あらわ}します。"
+     },
+     "collocations": [
+      "prägla någon",
+      "präglas av något",
+      "ha präglat ens uppväxt"
+     ],
      "tags": [
       "identitet",
       "värderingar"
@@ -383,7 +489,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.livshistoria",
@@ -411,6 +521,10 @@
        "ja": "{祖母|そぼ}は{私|わたし}に{自分|じぶん}の{人生|じんせい}の{話|はなし}をしてくれました。"
       }
      ],
+     "explanation": {
+      "sv": "En livshistoria är hela berättelsen om ens liv, från barndomen till i dag. Gamla människor berättar ofta sin livshistoria för barn och barnbarn.",
+      "ja": "「livshistoria」は、{子|こ}どものころから{今|いま}までの{人生|じんせい}の{物語|ものがたり}{全体|ぜんたい}です。お{年寄|としよ}りは、よく{子|こ}どもや{孫|まご}に{自分|じぶん}の{人生|じんせい}の{話|はなし}をします。"
+     },
      "tags": [
       "identitet",
       "värderingar"
@@ -419,7 +533,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.yrkesroll",
@@ -445,12 +563,20 @@
       {
        "sv": "I sin yrkesroll är hon lugn och säker.",
        "ja": "{仕事|しごと}の{場|ば}では、{彼女|かのじょ}は{落|お}ち{着|つ}いていて{自信|じしん}があります。"
+      },
+      {
+       "sv": "Det tog tid för honom att hitta sin yrkesroll som chef.",
+       "ja": "{彼|かれ}が{上司|じょうし}としての{役割|やくわり}を{見|み}つけるまでには{時間|じかん}がかかりました。"
       }
      ],
      "explanation": {
       "sv": "Yrkesrollen är hur man är och vad man gör när man är på jobbet, till exempel som lärare eller läkare. Många är lite annorlunda i sin yrkesroll än hemma. Om jobbet är hela ens identitet kan det bli svårt den dag man går i pension eller byter jobb.",
       "ja": "「yrkesroll」は、たとえば{教師|きょうし}や{医師|いし}として、{職場|しょくば}でどうふるまい、{何|なに}をするかということです。{多|おお}くの{人|ひと}は、{仕事|しごと}の{役割|やくわり}の{中|なか}では{家|いえ}にいるときと{少|すこ}し{違|ちが}います。{仕事|しごと}が{自分|じぶん}のアイデンティティのすべてだと、{定年退職|ていねんたいしょく}や{転職|てんしょく}のときにつらくなることがあります。"
      },
+     "collocations": [
+      "i sin yrkesroll",
+      "en ny yrkesroll"
+     ],
      "tags": [
       "identitet",
       "värderingar"
@@ -459,7 +585,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.identitetskris",
@@ -485,12 +615,20 @@
       {
        "sv": "Efter flytten fick hon en identitetskris.",
        "ja": "{引|ひ}っ{越|こ}しの{後|あと}、{彼女|かのじょ}はアイデンティティの{危機|きき}に{陥|おちい}りました。"
+      },
+      {
+       "sv": "Många unga går igenom en identitetskris.",
+       "ja": "{多|おお}くの{若者|わかもの}が、アイデンティティの{危機|きき}を{経験|けいけん}します。"
       }
      ],
      "explanation": {
       "sv": "En identitetskris är en period när man tvivlar på vem man är och vad man vill med sitt liv. Den kan komma i tonåren, efter en flytt till ett nytt land eller när livet förändras mycket. Ordet kommer från psykologin, men i vardagen används det ofta lite på skämt också, till exempel om någon plötsligt byter stil.",
       "ja": "「identitetskris」は、{自分|じぶん}が{何者|なにもの}で、{人生|じんせい}で{何|なに}をしたいのかに{自信|じしん}が{持|も}てなくなる{時期|じき}です。{思春期|ししゅんき}や、{新|あたら}しい{国|くに}への{引|ひ}っ{越|こ}しの{後|あと}、{生活|せいかつ}が{大|おお}きく{変|か}わったときなどに{起|お}こります。{心理学|しんりがく}から{来|き}た{言葉|ことば}ですが、{日常|にちじょう}では、{急|きゅう}にスタイルを{変|か}えた{人|ひと}などについて、{少|すこ}し{冗談|じょうだん}めかして{使|つか}うこともよくあります。"
      },
+     "collocations": [
+      "få en identitetskris",
+      "gå igenom en identitetskris"
+     ],
      "tags": [
       "identitet",
       "värderingar"
@@ -499,7 +637,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
