@@ -5,7 +5,7 @@
  * (verb och substantiv, rätt och fel). Orange visar det ordet betyder, grått det som ordet inte är.
  * Bara siffror, tecken och symboler; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart, cloud, globe, thought, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -71,7 +71,7 @@ export const MANUAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   'manf.nytta': all(...range(3).map((i) => rect(18 + i * 30, 98 - (i + 1) * 22, 22, (i + 1) * 22, SOFT, 3, HL, 2.4)), face(29, 64, 'glad'), face(59, 42, 'glad'), face(59, 64, 'glad'), face(89, 20, 'glad'), face(89, 42, 'glad'), face(89, 64, 'glad'), T(104, 100, '+', 20, HL), line('M8 100 L112 100', C.ink, 2)),
   'manf.rättvisa': all(scale(60, 34, 0, all(circle(-6, -2, 4, C.gold, C.ink, 1), circle(4, -2, 4, C.gold, C.ink, 1)), all(circle(-6, -2, 4, C.gold, C.ink, 1), circle(4, -2, 4, C.gold, C.ink, 1)), HL), path('M52 22 C52 12 68 12 68 22 Z', C.grey2, C.ink, 1.2), rect(50, 20, 20, 5, C.dark, 1, null)),
   'manf.lika-möjligheter': all(ground, line('M8 104 L112 104', HL, 3), ...[[22, C.green, false, 0.8], [48, C.sky, true, 0.95], [74, C.yellow, false, 0.75], [100, C.lilac, true, 0.9]].map(([x, c, l, h]) => figure({ x: x as number, h: h as number, top: c as string, hairStyle: l ? 'long' : 'short' })), rect(42, 4, 36, 26, C.white, 4, HL, 2.4), T(60, 25, '=', 22, HL)),
-  'manf.tvång': all(ground, rect(20, 6, 80, 10, C.brown, 2, C.ink, 1.4), figure({ x: 60, top: C.sky, face: 'neutral' }), line('M40 16 L43 70 M80 16 L77 70 M60 16 L60 36', HL, 1.6), path('M52 30 Q56 34 60 30', 'none', C.ink, 0), T(100, 60, '!', 20, HL)),
+  'manf.tvång': all(ground, rect(20, 6, 80, 10, C.brown, 2, C.ink, 1.4), waBob('b5-tvang-docka', 3, figure({ x: 60, top: C.sky, face: 'neutral' })), line('M40 16 L43 70 M80 16 L77 70 M60 16 L60 36', HL, 1.6), path('M52 30 Q56 34 60 30', 'none', C.ink, 0), T(100, 60, '!', 20, HL)),
   'manf.ofri': all(ground, figure({ x: 60, top: C.grey2, face: 'neutral' }), chain(36, 102, 3, HL), chain(62, 102, 3, HL), rect(28, 98, 8, 10, C.dark, 1, C.ink, 1), rect(86, 98, 8, 10, C.dark, 1, C.ink, 1), chain(44, 66, 4, HL)),
   // Stat och makt
   'manf.stat': all(path('M14 40 C24 22 58 24 74 30 C94 24 108 40 104 58 C110 78 90 96 70 92 C52 104 26 96 22 78 C8 70 8 52 14 40 Z', C.mint, HL, 3), path('M38 74 L60 62 L82 74 Z', C.white, C.ink, 1.4), rect(42, 74, 36, 14, C.white, 1, C.ink, 1.4), ...range(4).map((i) => line(`M${47 + i * 9} 76 L${47 + i * 9} 88`, C.ink, 1.4)),
