@@ -26,6 +26,7 @@
        "ja": "{歯医者|はいしゃ}が{神経|しんけい}に{触|ふ}れました。"
       }
      ],
+     "labelSv": "i kroppen",
      "usageNote": {
       "sv": "Man säger också att något går på nerverna, alltså gör en arg.",
       "ja": "「går på nerverna（{神経|しんけい}にさわる）」という{言|い}い{方|かた}もあります。"
@@ -38,8 +39,48 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.nerv.2",
+     "ja": "（{複数形|ふくすうけい}で）{神経|しんけい}、{気持|きも}ちの{強|つよ}さ",
+     "defSv": "Hur lugn eller nervös man är när något är svårt. Används i plural.",
+     "defJa": "{難|むずか}しいときに、どれだけ{落|お}ち{着|つ}いていられるか。{複数形|ふくすうけい}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har starka nerver och blir sällan rädd.",
+       "ja": "{彼女|かのじょ}は{神経|しんけい}が{太|ふと}くて、めったに{怖|こわ}がりません。"
+      }
+     ],
+     "labelSv": "känslor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
+    },
+    {
+     "id": "s.nerv.3",
+     "ja": "{緊張感|きんちょうかん}、{迫力|はくりょく}",
+     "defSv": "Liv och kraft i något, till exempel i en film eller en match.",
+     "defJa": "{映画|えいが}や{試合|しあい}などにある{勢|いきお}いや{迫力|はくりょく}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Matchen saknade nerv.",
+       "ja": "その{試合|しあい}には{緊張感|きんちょうかん}がありませんでした。"
+      }
+     ],
+     "labelSv": "spänning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nervsystem",
@@ -76,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nervcell",
@@ -102,6 +147,10 @@
       {
        "sv": "Hjärnan har miljarder nervceller.",
        "ja": "{脳|のう}には{何十億|なんじゅうおく}もの{神経細胞|しんけいさいぼう}があります。"
+      },
+      {
+       "sv": "Nervcellerna skickar signaler till varandra.",
+       "ja": "{神経細胞|しんけいさいぼう}はお{互|たが}いに{信号|しんごう}を{送|おく}ります。"
       }
      ],
      "explanation": {
@@ -115,9 +164,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "nervcellerna i hjärnan",
+      "nervceller dör"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ryggmärg",
@@ -143,6 +200,10 @@
       {
        "sv": "Skador på ryggmärgen kan göra att man inte kan gå.",
        "ja": "{脊髄|せきずい}を{損傷|そんしょう}すると、{歩|ある}けなくなることがあります。"
+      },
+      {
+       "sv": "Efter olyckan fick han en skada på ryggmärgen.",
+       "ja": "{事故|じこ}の{後|あと}、{彼|かれ}は{脊髄|せきずい}を{損傷|そんしょう}しました。"
       }
      ],
      "explanation": {
@@ -156,9 +217,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skada ryggmärgen",
+      "en ryggmärgsskada"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärnhalva",
@@ -184,6 +253,10 @@
       {
        "sv": "Vänster hjärnhalva styr höger sida av kroppen.",
        "ja": "{左|ひだり}の{大脳半球|だいのうはんきゅう}は{体|からだ}の{右側|みぎがわ}をコントロールします。"
+      },
+      {
+       "sv": "Olyckan skadade hennes högra hjärnhalva.",
+       "ja": "{事故|じこ}で{彼女|かのじょ}の{右|みぎ}の{大脳半球|だいのうはんきゅう}が{傷|きず}つきました。"
       }
      ],
      "explanation": {
@@ -197,9 +270,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "vänster hjärnhalva",
+      "höger hjärnhalva"
+     ],
+     "usageNote": {
+      "sv": "En hjärnhalva är en av de två halvorna av storhjärnan. Storhjärnan är båda halvorna tillsammans.",
+      "ja": "「hjärnhalva」は{大脳|だいのう}の{二|ふた}つの{半分|はんぶん}のうちの{一|ひと}つです。「storhjärna」は{両方|りょうほう}を{合|あ}わせたものです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.storhjärna",
@@ -225,6 +310,10 @@
       {
        "sv": "Storhjärnan är den största delen av hjärnan.",
        "ja": "{大脳|だいのう}は{脳|のう}のいちばん{大|おお}きな{部分|ぶぶん}です。"
+      },
+      {
+       "sv": "I storhjärnan finns språk, minne och tänkande.",
+       "ja": "{大脳|だいのう}は{言葉|ことば}、{記憶|きおく}、{考|かんが}えることを{担|にな}っています。"
       }
      ],
      "explanation": {
@@ -238,9 +327,20 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "storhjärnans två halvor"
+     ],
+     "usageNote": {
+      "sv": "Storhjärnan är hela den stora delen av hjärnan. En hjärnhalva är bara den vänstra eller den högra halvan av den.",
+      "ja": "「storhjärna」は{脳|のう}の{大|おお}きな{部分|ぶぶん}{全体|ぜんたい}です。「hjärnhalva」はその{左|ひだり}{半分|はんぶん}か{右|みぎ}{半分|はんぶん}だけを{指|さ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lillhjärna",
@@ -266,6 +366,10 @@
       {
        "sv": "Lillhjärnan hjälper oss att hålla balansen.",
        "ja": "{小脳|しょうのう}はバランスを{保|たも}つのを{助|たす}けます。"
+      },
+      {
+       "sv": "En skada på lillhjärnan kan göra att man går ostadigt.",
+       "ja": "{小脳|しょうのう}が{傷|きず}つくと、ふらふら{歩|ある}くようになることがあります。"
       }
      ],
      "explanation": {
@@ -279,9 +383,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lillhjärnan styr balansen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärnstam",
@@ -307,6 +418,10 @@
       {
        "sv": "Hjärnstammen styr andningen.",
        "ja": "{脳幹|のうかん}は{呼吸|こきゅう}をコントロールしています。"
+      },
+      {
+       "sv": "Hjärnstammen sitter längst ner i hjärnan.",
+       "ja": "{脳幹|のうかん}は{脳|のう}のいちばん{下|した}にあります。"
       }
      ],
      "explanation": {
@@ -320,9 +435,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en skada på hjärnstammen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärnskakning",
@@ -348,6 +470,10 @@
       {
        "sv": "Hon fick hjärnskakning när hon ramlade av hästen.",
        "ja": "{彼女|かのじょ}は{落馬|らくば}して{脳震盪|のうしんとう}を{起|お}こしました。"
+      },
+      {
+       "sv": "Efter en lätt hjärnskakning ska man vila några dagar.",
+       "ja": "{軽|かる}い{脳震盪|のうしんとう}の{後|あと}は、{数日|すうじつ}{休|やす}むべきです。"
       }
      ],
      "explanation": {
@@ -361,9 +487,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få hjärnskakning",
+      "en lätt hjärnskakning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stroke",
@@ -389,6 +523,10 @@
       {
        "sv": "Morfar fick en stroke och kan inte prata bra.",
        "ja": "おじいさんは{脳卒中|のうそっちゅう}になって、うまく{話|はな}せません。"
+      },
+      {
+       "sv": "Hon fick en stroke och fick svårt att prata.",
+       "ja": "{彼女|かのじょ}は{脳卒中|のうそっちゅう}を{起|お}こし、{話|はな}すのが{難|むずか}しくなりました。"
       }
      ],
      "explanation": {
@@ -402,9 +540,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en stroke",
+      "drabbas av stroke",
+      "tecken på stroke"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärnblödning",
@@ -430,6 +577,10 @@
       {
        "sv": "En hjärnblödning är mycket allvarlig.",
        "ja": "{脳出血|のうしゅっけつ}はとても{深刻|しんこく}です。"
+      },
+      {
+       "sv": "Han fick en hjärnblödning och fördes till sjukhuset.",
+       "ja": "{彼|かれ}は{脳出血|のうしゅっけつ}を{起|お}こし、{病院|びょういん}に{運|はこ}ばれました。"
       }
      ],
      "explanation": {
@@ -443,9 +594,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en hjärnblödning",
+      "drabbas av hjärnblödning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.epilepsi",
@@ -471,6 +630,10 @@
       {
        "sv": "Hon har epilepsi och tar medicin varje dag.",
        "ja": "{彼女|かのじょ}はてんかんがあり、{毎日|まいにち}{薬|くすり}を{飲|の}んでいます。"
+      },
+      {
+       "sv": "Tack vare medicinen har hennes epilepsi inte gett problem på flera år.",
+       "ja": "{薬|くすり}のおかげで、{彼女|かのじょ}のてんかんは{何年|なんねん}も{問題|もんだい}を{起|お}こしていません。"
       }
      ],
      "explanation": {
@@ -484,9 +647,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha epilepsi",
+      "ett epileptiskt anfall",
+      "medicin mot epilepsi"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förlamad",
@@ -511,8 +683,13 @@
       {
        "sv": "Efter olyckan är han förlamad i benen.",
        "ja": "{事故|じこ}のあと、{彼|かれ}は{脚|あし}がまひしています。"
+      },
+      {
+       "sv": "Efter stroken var hon förlamad i höger arm.",
+       "ja": "{脳卒中|のうそっちゅう}の{後|あと}、{彼女|かのじょ}は{右腕|みぎうで}がまひしていました。"
       }
      ],
+     "labelSv": "kroppen",
      "explanation": {
       "sv": "Förlamad betyder att man inte kan röra en del av kroppen, till exempel benen eller ena sidan. Det beror på att nerverna eller ryggmärgen är skadade, så att signalerna från hjärnan inte kommer fram. Den som är förlamad i benen använder ofta rullstol. Man kan också säga att man är förlamad av rädsla, alltså inte kan röra sig.",
       "ja": "「förlamad」は、{脚|あし}や{体|からだ}の{片側|かたがわ}など、{体|からだ}の{一部|いちぶ}を{動|うご}かせないことです。{神経|しんけい}や{脊髄|せきずい}が{傷|きず}ついて、{脳|のう}からの{信号|しんごう}が{届|とど}かないことが{原因|げんいん}です。{脚|あし}がまひしている{人|ひと}は{車|くるま}いすをよく{使|つか}います。「{恐怖|きょうふ}で{身|み}がすくむ」という{意味|いみ}でも{使|つか}います。"
@@ -524,9 +701,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förlamad i benen",
+      "förlamad i ena sidan"
+     ]
+    },
+    {
+     "id": "s.förlamad.2",
+     "ja": "（{動|うご}きが）まひした",
+     "defSv": "Som inte kan fungera eller röra sig, till exempel av rädsla eller av mycket snö.",
+     "defJa": "{恐|おそ}れや{大雪|おおゆき}などのせいで、{動|うご}けない、うまく{動|うご}かない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Staden var förlamad av snön.",
+       "ja": "{町|まち}は{雪|ゆき}でまひしていました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.domna-bort",
@@ -571,7 +774,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.demens",
@@ -597,6 +804,10 @@
       {
        "sv": "Mormor har demens och känner inte alltid igen mig.",
        "ja": "おばあちゃんは{認知症|にんちしょう}で、いつも{私|わたし}のことがわかるわけではありません。"
+      },
+      {
+       "sv": "Många som får demens bor till slut på ett särskilt boende.",
+       "ja": "{認知症|にんちしょう}になった{人|ひと}の{多|おお}くは、{最後|さいご}には{特別|とくべつ}な{施設|しせつ}で{暮|く}らします。"
       }
      ],
      "explanation": {
@@ -610,9 +821,30 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få demens",
+      "drabbas av demens",
+      "leva med demens"
+     ],
+     "usageNote": {
+      "sv": "Demens är ett namn för flera olika sjukdomar i hjärnan, inte en enda sjukdom.",
+      "ja": "「demens」は{一|ひと}つの{病気|びょうき}ではなく、{脳|のう}のいくつかの{病気|びょうき}をまとめて{呼|よ}ぶ{名前|なまえ}です。"
+     },
+     "synonyms": [
+      {
+       "senseId": "s.Alzheimers-sjukdom.1",
+       "relation": "related",
+       "noteSv": "Alzheimers sjukdom är den vanligaste formen av demens.",
+       "noteJa": "アルツハイマー{病|びょう}は{認知症|にんちしょう}のいちばん{多|おお}い{種類|しゅるい}です。"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

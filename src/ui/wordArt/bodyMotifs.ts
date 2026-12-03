@@ -2,7 +2,7 @@
  * Word illustrations for Kroppen & sinnena (0.13 pilot), built with body.ts.
  * Keys are motif ids as used in src/content/data/images/wordVisuals.json.
  */
-import { C, all, g, line, path, rect, type Svg } from './kit';
+import { C, all, circle, g, line, path, rect, waIn, type Svg } from './kit';
 import { faceFeatures, headFront, headProfile, skull } from './body';
 import { boneSection, jointType, kneeJoint, muscles, skeleton, tendon } from './anatomy';
 import { HAIR, armSkin, axelbred, chestHair, compare, faceSkin, figure, hairHead, skinTones } from './figures';
@@ -234,7 +234,7 @@ export const BODY_MOTIFS: Record<string, Svg> = {
   'kropp.slida': uterus(['slida'], [100, 112]),
   'kropp.penis': maleOrgans(['penis'], [104, 60]),
   'kropp.testikel': maleOrgans(['testikel'], [108, 108]),
-  'kropp.ägglossning': uterus(['äggstock'], undefined, { egg: true }),
+  'kropp.ägglossning': all(uterus(['äggstock']), waIn('agglossning', -10, 6, circle(98, 54, 3.4, C.white, C.ink, 1.2), path('M100 50 l6 -6', 'none', HL, 2))),
   'kropp.menscykel': cycle('cykel'),
   'kropp.mens': cycle('mens'),
   // ── Ögats delar ─────────────────────────────────────────────────

@@ -1,11 +1,11 @@
 {
  "id": "m.hjarta-och-blodkarl",
- "contentVersion": 3,
- "updatedAt": "2026-11-19",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Hjärta och blodkärl",
  "titleJa": "{心臓|しんぞう}と{血管|けっかん}",
- "descriptionSv": "Hjärta och blodkärl: blodkärl, åder, pulsåder, ven, aorta, hjärtslag, förmak, kammare, hjärtklaff, kranskärl, hjärtattack, hjärtinfarkt, blodpropp, åderförkalkning och pacemaker.",
- "descriptionJa": "{心臓|しんぞう}と{血管|けっかん}：{血管|けっかん}、{静脈|じょうみゃく}、{動脈|どうみゃく}、{静脈|じょうみゃく}、{大動脈|だいどうみゃく}、{心拍|しんぱく}、{心房|しんぼう}、{心室|しんしつ}、{心臓弁|しんぞうべん}、{冠動脈|かんどうみゃく}、{心臓発作|しんぞうほっさ}、{心筋梗塞|しんきんこうそく}、{血栓|けっせん}、{動脈硬化|どうみゃくこうか}、ペースメーカー。",
+ "descriptionSv": "Lär dig hur hjärtat och blodkärlen fungerar och hur man pratar om vanliga hjärtsjukdomar och behandlingar.",
+ "descriptionJa": "{心臓|しんぞう}と{血管|けっかん}のしくみ、そしてよくある{心臓|しんぞう}の{病気|びょうき}や{治療|ちりょう}について{話|はな}せるようになります。",
  "categoryId": "R02-A01-T03",
  "tags": [
   "kropp",
@@ -155,8 +155,24 @@
    }
   ],
   "factSources": [
-   "Hjärtat har två förmak och två kammare, klaffarna styr blodets riktning, aortan är kroppens största artär och kranskärlen försörjer hjärtmuskeln; en blodpropp i ett kranskärl ger hjärtinfarkt, och åderförkalkning ökar risken (1177 Vårdguiden: hjärtat och blodomloppet, hjärtinfarkt).",
-   "Ett hjärta som slår omkring 70 slag i minuten slår ungefär 100 000 gånger per dygn (Hjärt-Lungfonden)."
+   {
+    "text": "Hjärtat har två förmak och två kammare, klaffarna gör att blodet går åt rätt håll, aortan är kroppens största pulsåder, venerna för blodet tillbaka till hjärtat och kranskärlen ger hjärtmuskeln näring och syre.",
+    "source": "1177: Hjärta och blodomlopp (Så fungerar kroppen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den vanligaste orsaken till hjärtinfarkt är att ett kranskärl blivit trångt av åderförfettning (åderförkalkning), där en blodpropp sedan bildas.",
+    "source": "1177: Hjärtinfarkt",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I vila slår hjärtat 60–80 slag i minuten; omkring 70 slag i minuten blir ungefär 100 000 slag per dygn (70 × 60 × 24 ≈ 100 800).",
+    "source": "1177: Hjärta och blodomlopp (Så fungerar kroppen), omräknat per dygn",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +183,6 @@
    "Känner du någon som har en pacemaker?",
    "Vad ska man göra om någon får ont i bröstet?"
   ]
- }
+ },
+ "standard": 2
 }
