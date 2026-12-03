@@ -1,11 +1,11 @@
 {
  "id": "m.kretslopp-av-naringsamnen",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Kretslopp av näringsämnen",
  "titleJa": "{栄養素|えいようそ}の{循環|じゅんかん}",
- "descriptionSv": "Kretslopp av näringsämnen: kretslopp, kompost, daggmask, bryta ner, förmultna, humus, näringsämne, kväve, baljväxt, rotknöl, kvävefixerande, växtnäring, kolets kretslopp, stallgödsel, konstgödsel, urlakning och övergödning.",
- "descriptionJa": "{栄養素|えいようそ}の{循環|じゅんかん}：{循環|じゅんかん}、{堆肥|たいひ}、ミミズ、{分解|ぶんかい}する、{朽|く}ちる、{腐植|ふしょく}、（{植物|しょくぶつ}の）{栄養素|えいようそ}、{窒素|ちっそ}、{豆類|まめるい}、{根粒|こんりゅう}、{窒素|ちっそ}を{固定|こてい}する、{植物|しょくぶつ}の{養分|ようぶん}、{炭素循環|たんそじゅんかん}、{厩肥|きゅうひ}、{化学肥料|かがくひりょう}、{養分|ようぶん}の{流出|りゅうしゅつ}、{富栄養化|ふえいようか}。",
+ "descriptionSv": "Lär dig hur näring och kol går runt i naturen. Du får veta hur komposten blir till ny jord, hur baljväxter hjälper till med kvävet och varför för mycket gödsel kan skada sjöar och hav.",
+ "descriptionJa": "{栄養|えいよう}や{炭素|たんそ}が{自然|しぜん}の{中|なか}をどのようにめぐるかを{学|まな}びます。{堆肥|たいひ}がどのように{新|あたら}しい{土|つち}になるか、{豆類|まめるい}が{窒素|ちっそ}についてどう{役|やく}に{立|た}つか、そしてなぜ{肥料|ひりょう}が{多|おお}すぎると{湖|みずうみ}や{海|うみ}に{害|がい}があるのかがわかるようになります。",
  "categoryId": "R06-A05-T06",
  "tags": [
   "biologi",
@@ -93,7 +93,7 @@
    "Yuki har en kolonilott. I ett hörn står en kompost, där hon lägger ogräs, löv och skal. Daggmaskar och andra små djur bryter ner resterna, och efter ett år har allt förmultnat till mörk humus. – Det är ett kretslopp, säger hon. Näringsämnena går tillbaka till jorden.",
    "Växterna behöver många näringsämnen, framför allt kväve. Luften består mest av kväve, men växterna kan inte använda det direkt. Därför odlar Yuki baljväxter som ärtor och bönor. På deras rötter finns rotknölar med kvävefixerande bakterier, som gör om kvävet i luften till växtnäring.",
    "Kol går också runt i naturen. I kolets kretslopp tar växterna upp koldioxid vid fotosyntesen, och djuren äter växterna. När djur och växter andas eller bryts ner kommer koldioxiden tillbaka till luften.",
-   "Yukis granne Erik är bonde. Han sprider stallgödsel från sina kor på åkern och köper också konstgödsel. – Man måste vara försiktig, säger han. Om man gödslar för mycket och det regnar mycket blir det urlakning: näringen sköljs ur jorden och rinner ut i bäckar och sjöar.",
+   "Yukis granne Anders är bonde. Han sprider stallgödsel från sina kor på åkern och köper också konstgödsel. – Man måste vara försiktig, säger han. Om man gödslar för mycket och det regnar mycket blir det urlakning: näringen sköljs ur jorden och rinner ut i bäckar och sjöar.",
    "I sjön blir det då övergödning. Algerna växer för mycket, och vattnet blir grönt och grumligt. Yuki tycker att det är bättre att näringen stannar i kretsloppet, i jorden och i komposten, än att den hamnar i sjön."
   ],
   "questions": [
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Luften består till cirka 78 procent av kväve, som växter inte kan ta upp direkt; kvävefixerande bakterier i baljväxternas rotknölar gör om det till föreningar som växterna kan använda (Nationalencyklopedin, ”kvävefixering”).",
-   "Kväve och fosfor som lakas ut från åkermark bidrar till övergödning av sjöar och hav (Jordbruksverket och Havs- och vattenmyndigheten, ”Övergödning”).",
-   "Yuki, hennes kolonilott och grannen Erik är påhittade."
+   {
+    "text": "Luften består till omkring 78 procent av kväve, som växter inte kan ta upp direkt. Kvävefixerande bakterier i baljväxternas rotknölar gör om det till ämnen som växterna kan använda.",
+    "source": "Nationalencyklopedin, uppslaget ”kvävefixering”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I kolets kretslopp tar växterna upp koldioxid vid fotosyntesen, och koldioxiden kommer tillbaka till luften när växter och djur andas och bryts ner.",
+    "source": "Nationalencyklopedin, uppslaget ”kolets kretslopp”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kväve och fosfor som lakas ut från åkermark bidrar till övergödning av sjöar och hav.",
+    "source": "Jordbruksverket; Havs- och vattenmyndigheten, ”Övergödning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Varför är det ett problem när näring hamnar i sjöar och hav?",
    "Hur sorterar man matavfall i Japan och i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

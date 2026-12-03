@@ -1,11 +1,11 @@
 {
  "id": "m.matsmaltningssystemet",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Matsmältningssystemet",
  "titleJa": "{消化器系|しょうかきけい}",
- "descriptionSv": "Matsmältningssystemet: matsmältningskanal, spottkörtel, saliv, enzym, matstrupe, magsäck, magsaft, lever, galla, bukspottkörtel, tolvfingertarm, tunntarm, tarmludd, näringsämne, ta upp, tjocktarm, tarmflora och fiber.",
- "descriptionJa": "{消化器系|しょうかきけい}：{消化管|しょうかかん}、{唾液腺|だえきせん}、{唾液|だえき}、{酵素|こうそ}、{食道|しょくどう}、{胃|い}、{胃液|いえき}、{肝臓|かんぞう}、{胆汁|たんじゅう}、{膵臓|すいぞう}、{十二指腸|じゅうにしちょう}、{小腸|しょうちょう}、{腸絨毛|ちょうじゅうもう}、{栄養素|えいようそ}、{吸収|きゅうしゅう}する、{大腸|だいちょう}、{腸内細菌|ちょうないさいきん}、{食物繊維|しょくもつせんい}。",
+ "descriptionSv": "Följ en smörgås genom kroppen och lär dig vad som händer med maten i munnen, magsäcken och tarmarna. Du får veta hur näringen tas upp i blodet och vad tarmfloran gör.",
+ "descriptionJa": "サンドイッチが{体|からだ}の{中|なか}を{通|とお}る{道|みち}をたどって、{口|くち}、{胃|い}、{腸|ちょう}で{食|た}べ{物|もの}がどうなるかを{学|まな}びます。{栄養|えいよう}がどのように{血液|けつえき}に{吸収|きゅうしゅう}されるか、{腸内細菌|ちょうないさいきん}が{何|なに}をしているかがわかるようになります。",
  "categoryId": "R06-A05-T05",
  "tags": [
   "biologi",
@@ -96,7 +96,7 @@
   "paragraphs": [
    "Mika äter en ostsmörgås till lunch. Redan när han känner lukten börjar spottkörtlarna arbeta. Han tuggar, och saliven gör maten mjuk. Ett enzym i saliven börjar bryta ner stärkelsen i brödet.",
    "Sedan sväljer han. Maten går genom matstrupen ner till magsäcken. Där blandas den med magsaft, som är mycket sur och dödar många bakterier. Magsäcken knådar maten i några timmar.",
-   "Efter magsäcken kommer tolvfingertarmen, den första delen av tunntarmen. Hit kommer galla från levern och enzymer från bukspottkörteln. Gallan hjälper till att bryta ner fettet i osten.",
+   "Efter magsäcken kommer tolvfingertarmen, den första delen av tunntarmen. Hit kommer galla från levern och enzymer från bukspottkörteln. Gallan delar fettet i osten i små droppar, så att enzymerna kan bryta ner det.",
    "Tunntarmen är flera meter lång. På insidan finns tarmludd, miljontals små utskott. Tarmluddet tar upp näringsämnena, som går vidare med blodet till alla celler.",
    "Det som inte har tagits upp går vidare till tjocktarmen. Där tas vatten upp. I tjocktarmen lever också tarmfloran, miljarder bakterier som äter fiber från brödet. Hela matsmältningskanalen är ungefär åtta meter lång, och det kan ta ett till tre dygn innan resten kommer ut."
   ],
@@ -161,18 +161,47 @@
     "focus": "inference",
     "statementSv": "Tarmfloran är farlig för kroppen och borde tas bort.",
     "correct": false,
-    "explanationSv": "I tjocktarmen lever också tarmfloran, miljarder bakterier som äter fiber från brödet.",
-    "explanationJa": "{腸内細菌|ちょうないさいきん}は{食物繊維|しょくもつせんい}を{食|た}べる{役|やく}に{立|た}つ{細菌|さいきん}です。"
+    "explanationSv": "I tjocktarmen lever också tarmfloran, miljarder bakterier som äter fiber från brödet. Tarmfloran är en normal och nyttig del av kroppen.",
+    "explanationJa": "{腸内細菌|ちょうないさいきん}は{食物繊維|しょくもつせんい}を{食|た}べる{細菌|さいきん}で、{体|からだ}にとって{普通|ふつう}の、{役|やく}に{立|た}つものです。"
    }
   ],
   "factSources": [
-   "Saliven innehåller amylas som börjar bryta ner stärkelse; vuxna producerar ungefär 0,5–1,5 liter saliv per dygn från tre par stora spottkörtlar.",
-   "Magsaften innehåller saltsyra och är mycket sur.",
-   "Galla från levern och bukspott från bukspottkörteln töms i tolvfingertarmen; gallan hjälper till att bryta ner (emulgera) fett.",
-   "Tarmluddet i tunntarmen ökar ytan; näringsämnena tas upp till blodet (fett delvis till lymfan).",
-   "I tjocktarmen tas vatten upp och tarmfloran bryter ner fiber.",
-   "Matsmältningskanalen hos vuxna anges ofta till 8–9 meter; passagetiden är ungefär 1–3 dygn och varierar mycket.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Saliven innehåller enzymet amylas, som börjar bryta ner stärkelse. En vuxen gör ungefär 0,5–1,5 liter saliv per dygn, mest i tre par stora spottkörtlar.",
+    "source": "Nationalencyklopedin, uppslagen ”saliv” och ”spottkörtlar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Magsaften innehåller saltsyra och är mycket sur.",
+    "source": "Nationalencyklopedin, uppslaget ”magsaft”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Galla från levern och bukspott från bukspottkörteln töms i tolvfingertarmen. Gallan delar fettet i små droppar (emulgerar det), så att enzymerna kan bryta ner det.",
+    "source": "Nationalencyklopedin, uppslaget ”galla”; 1177 Vårdguiden, ”Så fungerar magen och tarmarna”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tarmluddet gör tunntarmens yta mycket stor. Näringsämnena tas upp i blodet, fett till stor del i lymfan.",
+    "source": "Nationalencyklopedin, uppslaget ”tunntarm”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I tjocktarmen tas vatten upp, och tarmfloran bryter ner fiber.",
+    "source": "1177 Vårdguiden, ”Så fungerar magen och tarmarna”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Matsmältningskanalen hos en vuxen anges ofta till 8–9 meter. Det tar oftast ett till tre dygn för maten att passera, men tiden varierar mycket.",
+    "source": "1177 Vårdguiden; Nationalencyklopedin, uppslaget ”matsmältning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -183,5 +212,6 @@
    "Vad äter du för att få i dig fiber?",
    "Varför tror du att tunntarmen är så lång?"
   ]
- }
+ },
+ "standard": 2
 }
