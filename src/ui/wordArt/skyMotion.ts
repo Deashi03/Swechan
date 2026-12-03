@@ -11,7 +11,7 @@
  * himmelsekvator/ekliptika/vårpunkt (the same sphere with two circles).
  * Digits and maths signs only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, waPulse, type Svg } from './kit';
 import { HL } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -47,6 +47,8 @@ const pol = (x: number, y: number, r: number, a: number) => [f1(x + Math.cos(a) 
 // ── Sky objects ──────────────────────────────────────────────────────
 const dot = (x: number, y: number, r = 1.1, col: string = WHITE) => circle(x, y, r, col, null);
 /** Small four-pointed star. */
+/** B6: the later panels of a step series fade in one after the other (the poster shows all of them). */
+const darkenStep = (i: number, part: Svg) => (i === 0 ? part : moving(`b6-himrel-morkna-${i}`, i === 1 ? '0%,15%{opacity:0}40%,100%{opacity:1}' : '0%,45%{opacity:0}70%,100%{opacity:1}', { dur: 4 }, part));
 const twinkle = (x: number, y: number, r = 3, col: string = WHITE) => path(`M${x} ${y - r} Q${x} ${y} ${x + r} ${y} Q${x} ${y} ${x} ${y + r} Q${x} ${y} ${x - r} ${y} Q${x} ${y} ${x} ${y - r} Z`, col, null);
 const STARS: Array<[number, number]> = [[12, 12], [26, 22], [40, 10], [58, 18], [74, 8], [90, 20], [106, 12], [18, 36], [50, 32], [84, 38], [104, 32], [32, 46], [66, 44], [12, 56], [96, 54]];
 const stars = (n = STARS.length, dy = 0) => all(...STARS.slice(0, n).map(([x, y], i) => dot(x, y + dy, i % 3 === 0 ? 1.4 : 0.9)));
@@ -174,8 +176,8 @@ export const SKYMOT_MOTIFS: Record<string, Svg> = {
   'himrel.månuppgång': all(bg('#3a4a7a'), rect(4, 56, 112, 30, '#55669a', 0, null), dot(18, 14, 1.2), dot(50, 22, 0.9), dot(96, 16, 1.1),
     moon(60, 80, 20, 0.5, MOON_D, '#f5dfae'), hills(80, '#1f2a4a'), arrow(60, 52, 60, 34, HL, 2.6), sea(96)),
   // ── Sol- och månförmörkelse ────────────────────────────────────────
-  'himrel.solförmörkelse': all(night(), sun(14, 30, 9, false), line('M24 30 L50 30', C.grey, 1, '2 2'), circle(56, 30, 4, MOON_D, '#8a93b5', 1), path('M58 27 L94 29 L94 31 L58 33 Z', 'rgba(0,0,0,0.55)', null),
-    earth(100, 30, 10), circle(91.5, 30, 3, '#0d1020', null), ring(91.5, 30, 6), panel(24, 54, 72, 52, '#7d93b8'), eclipseView(60, 80, 16, 'partiell'), ring(60, 80, 22)),
+  'himrel.solförmörkelse': all(night(), sun(14, 30, 9, false), line('M24 30 L50 30', C.grey, 1, '2 2'), waIn('b6-himrel-solformorkelse-mane', 0, -16, circle(56, 30, 4, MOON_D, '#8a93b5', 1), path('M58 27 L94 29 L94 31 L58 33 Z', 'rgba(0,0,0,0.55)', null)),
+    earth(100, 30, 10), waIn('b6-himrel-solformorkelse-skugga', 0, -16, circle(91.5, 30, 3, '#0d1020', null)), ring(91.5, 30, 6), panel(24, 54, 72, 52, '#7d93b8'), eclipseView(60, 80, 16, 'partiell'), ring(60, 80, 22)),
   'himrel.månförmörkelse': all(night(), stars(8), sun(14, 60, 11, false), line('M27 60 L44 60', C.grey, 1, '2 2'), earth(56, 60, 12),
     path('M64 51 L112 56 L112 64 L64 69 Z', 'rgba(0,0,0,0.6)', null), circle(98, 60, 7, '#5a5d6a', '#8a93b5', 1.2), ring(98, 60, 11),
     greyed(circle(98, 96, 7, MOON, C.ink, 1), circle(98, 24, 7, MOON, C.ink, 1)), line('M98 32 L98 50 M98 70 L98 88', '#8a93b5', 1, '2 2')),
@@ -194,8 +196,8 @@ export const SKYMOT_MOTIFS: Record<string, Svg> = {
   'himrel.förmörkelseglasögon': all(bg('#8aa3c8'), eclipseView(92, 22, 10, 'partiell'), circle(50, 66, 28, C.skin, C.ink, 1.8), path('M22 60 C20 30 80 30 78 60 C70 46 30 46 22 60 Z', C.hair, C.ink, 1.6),
     rect(22, 58, 56, 16, WHITE, 3, C.ink, 1.4), rect(27, 60, 19, 12, '#141418', 3, null), rect(54, 60, 19, 12, '#141418', 3, null), line('M36 86 Q50 90 64 86', C.ink, 1.4),
     line('M50 34 L84 24', '#fff3b0', 1, '3 3'), ring(50, 66, 34, 14)),
-  'himrel.mörkna': all(bg(), ...[DAY, '#7d93b8', '#2b3a66'].map((col, i) => all(rect(8 + i * 36, 24, 32, 60, col, 3, C.ink, 1.2), rect(8 + i * 36, 72, 32, 12, i === 2 ? '#30402e' : GRASS, 0, null),
-    circle(24 + i * 36, 64, 7, i === 2 ? '#2a3a2a' : '#4f9d4a', null), line(`M${24 + i * 36} 70 L${24 + i * 36} 78`, '#5a3a22', 2))), arrow(12, 96, 108, 96, HL, 2.6)),
+  'himrel.mörkna': all(bg(), ...[DAY, '#7d93b8', '#2b3a66'].map((col, i) => darkenStep(i, all(rect(8 + i * 36, 24, 32, 60, col, 3, C.ink, 1.2), rect(8 + i * 36, 72, 32, 12, i === 2 ? '#30402e' : GRASS, 0, null),
+    circle(24 + i * 36, 64, 7, i === 2 ? '#2a3a2a' : '#4f9d4a', null), line(`M${24 + i * 36} 70 L${24 + i * 36} 78`, '#5a3a22', 2)))), arrow(12, 96, 108, 96, HL, 2.6)),
   // ── Stjärnbilder ───────────────────────────────────────────────────
   'himrel.stjärnbild': all(night(), stars(15),
     line('M30 40 L48 30 L66 38 L84 28 M48 30 L52 58 L44 86 M52 58 L70 84 M52 58 L72 60', '#9fb4e6', 1.4),
@@ -207,12 +209,12 @@ export const SKYMOT_MOTIFS: Record<string, Svg> = {
   'himrel.Karlavagnen': all(night(), stars(10), line('M14 46 L32 50 L48 56 L62 66 L66 88 L94 92 L98 70 L62 66', '#9fb4e6', 1.4), ...[[14, 46], [32, 50], [48, 56], [62, 66], [66, 88], [94, 92], [98, 70]].map(([x, y]) => twinkle(x!, y!, 4.2)), hills(104)),
   'himrel.stjärnklar': all(bg(), rect(8, 14, 50, 82, NIGHT, 3, C.ink, 1.2), ...STARS.slice(0, 12).map(([x, y]) => dot(8 + x * 0.42, 16 + y * 1.1, 1)), twinkle(24, 30, 3), twinkle(44, 22, 3), house(33, 96, 1), frame(5, 11, 56, 88),
     greyed(rect(62, 14, 50, 82, '#3d4560', 3, C.ink, 1.2), ellipse(80, 34, 16, 8, '#7a8090', null), ellipse(96, 44, 16, 9, '#7a8090', null), ellipse(82, 54, 18, 8, '#7a8090', null), house(87, 96, 1))),
-  'himrel.tindra': all(night(), ...[9, 3.5, 9].map((r, i) => all(rect(8 + i * 36, 34, 32, 52, '#26335a', 3, '#5d6f9e', 1), twinkle(24 + i * 36, 60, r * 1.4, '#fffbe6'), circle(24 + i * 36, 60, r * 0.45, '#fffbe6', null))),
+  'himrel.tindra': all(night(), ...[9, 3.5, 9].map((r, i) => all(rect(8 + i * 36, 34, 32, 52, '#26335a', 3, '#5d6f9e', 1), moving(`b6-himrel-tindra-${i}`, '0%,100%{opacity:1}50%{opacity:.3}', { dur: 1.4, delay: i * 0.45 }, twinkle(24 + i * 36, 60, r * 1.4, '#fffbe6'), circle(24 + i * 36, 60, r * 0.45, '#fffbe6', null)))),
     arrow(14, 98, 106, 98, HL, 2.4), frame(5, 30, 110, 60)),
   'himrel.ljusförorening': all(night(), ...STARS.slice(0, 15).filter(([x]) => x > 60).map(([x, y]) => dot(x, y, 1.2)), path('M4 112 L4 50 C20 30 50 30 66 50 L66 112 Z', 'rgba(240,160,70,0.45)', null),
     ...[[6, 76, 10, 36], [18, 66, 12, 46], [32, 80, 10, 32], [44, 70, 14, 42]].map(([x, y, w, h]) => all(rect(x!, y!, w!, h!, '#3a3f55', 0, C.ink, 1), ...range(3).map((j) => rect(x! + 3, y! + 5 + j * 9, 3, 3, '#f6d36b', 0, null)))),
     hills(104, '#1a2340'), path('M2 112 L2 46 C20 22 52 22 68 46', 'none', HL, 2.6)),
-  'himrel.stjärnskådning': all(night(), stars(15), rect(4, 90, 112, 22, '#2f4a33', 0, null), path('M18 96 L100 96 L106 108 L12 108 Z', '#b04a4a', C.ink, 1.2),
+  'himrel.stjärnskådning': all(night(), waPulse('b6-himrel-stjarnskadning', stars(15)), rect(4, 90, 112, 22, '#2f4a33', 0, null), path('M18 96 L100 96 L106 108 L12 108 Z', '#b04a4a', C.ink, 1.2),
     at(46, 98, 1.5, ellipse(0, 0, 18, 5, '#5a6a9a', C.ink, 1.2), circle(-20, -2, 6, C.skin, C.ink, 1.2), path('M-26 -4 C-26 -10 -16 -10 -15 -4 Z', C.hair, null), rect(-24, -13, 4, 6, C.dark, 1, C.ink, 0.8), rect(-19, -13, 4, 6, C.dark, 1, C.ink, 0.8), line('M-12 -2 L-18 -8', '#5a6a9a', 3)),
     at(82, 102, 1.3, ellipse(0, 0, 16, 5, '#c07a4a', C.ink, 1.2), circle(18, -2, 6, C.skin, C.ink, 1.2), path('M24 -4 C24 -10 14 -10 13 -4 Z', '#6a4a2c', null)),
     line('M17 80 L26 50 M106 94 L96 56', '#d6dcf2', 0.8, '2 3')),
