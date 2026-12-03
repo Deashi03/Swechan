@@ -1,11 +1,11 @@
 {
  "id": "m.radioteleskop",
- "contentVersion": 10,
+ "contentVersion": 13,
  "updatedAt": "2026-12-03",
  "titleSv": "Radioteleskop",
  "titleJa": "{電波望遠鏡|でんぱぼうえんきょう}",
- "descriptionSv": "Radioteleskop: osynlig, radiovåg, våglängd, frekvens, radioteleskop, antenn, parabolantenn, mottagare, förstärka, brus, mikrovågsugn, dygnet runt, koppla ihop, nätverk, svart hål, pulsar och utomjordisk.",
- "descriptionJa": "{電波望遠鏡|でんぱぼうえんきょう}：{目|め}に{見|み}えない、{電波|でんぱ}、{波長|はちょう}、{周波数|しゅうはすう}、{電波望遠鏡|でんぱぼうえんきょう}、アンテナ、パラボラアンテナ、{受信機|じゅしんき}、{強|つよ}める、{雑音|ざつおん}、{電子|でんし}レンジ、24{時間|じかん}、つなげる、ネットワーク、ブラックホール、パルサー、{地球外|ちきゅうがい}の。",
+ "descriptionSv": "Lär dig hur radioteleskop tar emot osynliga radiovågor från rymden, varför de kan arbeta dygnet runt och hur många teleskop tillsammans tog den första bilden av ett svart hål. Du får också veta hur den första pulsaren hittades.",
+ "descriptionJa": "{電波望遠鏡|でんぱぼうえんきょう}が{宇宙|うちゅう}からの{目|め}に{見|み}えない{電波|でんぱ}をどのように{受|う}け{取|と}るのか、なぜ24{時間|じかん}{観測|かんそく}できるのか、たくさんの{望遠鏡|ぼうえんきょう}がどうやって{初|はじ}めてブラックホールの{画像|がぞう}を{撮|と}ったのかを{学|まな}びます。{最初|さいしょ}のパルサーがどのように{見|み}つかったのかもわかります。",
  "categoryId": "R06-A06-T06",
  "tags": [
   "astronomi",
@@ -92,10 +92,10 @@
   "titleSv": "Att lyssna på rymden",
   "paragraphs": [
    "Stjärnor och gasmoln sänder inte bara ut ljus. De sänder också ut radiovågor, som är osynliga för ögat. Radiovågor har mycket längre våglängd än ljus, och de har en lägre frekvens.",
-   "Ett radioteleskop ser ut som en jättestor parabolantenn, ungefär som de små antennerna för tv på husväggarna. Den runda skålen samlar radiovågorna till en mottagare. Signalerna är mycket svaga, så man måste förstärka dem många gånger. Utan dem hör man bara brus.",
+   "Ett radioteleskop ser ut som en jättestor parabolantenn, ungefär som de små antennerna för tv på husväggarna. Den runda skålen samlar radiovågorna till en mottagare. Signalerna är mycket svaga, så man måste förstärka dem många gånger. Utan förstärkning skulle de försvinna i bruset.",
    "Ett radioteleskop kan arbeta dygnet runt, eftersom radiovågor går genom moln och inte störs av solljuset. Men mobiler, radio och tv stör det. I Australien trodde forskare en gång att de hade hittat konstiga signaler från rymden. Det visade sig att signalerna kom från personalens mikrovågsugn, när någon öppnade den för tidigt.",
    "Man kan också koppla ihop många radioteleskop i ett nätverk över hela jorden. Då fungerar de nästan som ett enda teleskop som är lika stort som jorden. På det sättet visade forskarna år 2019 den första bilden av ett svart hål. Forskare från Onsala rymdobservatorium i Halland var med.",
-   "År 1967 hittade den unga forskaren Jocelyn Bell en signal som kom tillbaka med exakt samma mellanrum, lite mindre än en gång i sekunden. Någon skämtade om att det kanske var utomjordiska människor som skickade signaler. Men det var en pulsar, en liten stjärna som snurrar mycket snabbt."
+   "År 1967 hittade den unga forskaren Jocelyn Bell en signal som kom tillbaka med exakt samma mellanrum, lite mindre än en gång i sekunden. Forskarna skämtade om att signalen kanske kom från utomjordiskt liv. Men det var en pulsar, en liten stjärna som snurrar mycket snabbt."
   ],
   "questions": [
    {
@@ -156,17 +156,37 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Signalen som Jocelyn Bell hittade kom från utomjordiska människor.",
+    "statementSv": "Signalen som Jocelyn Bell hittade kom från utomjordiskt liv.",
     "correct": false,
     "explanationSv": "Men det var en pulsar, en liten stjärna som snurrar mycket snabbt.",
-    "explanationJa": "{宇宙人|うちゅうじん}ではなく、パルサーからの{信号|しんごう}でした。"
+    "explanationJa": "{地球外|ちきゅうがい}の{生命|せいめい}ではなく、パルサーからの{信号|しんごう}でした。"
    }
   ],
   "factSources": [
-   "Radiovågor går genom moln, och radioteleskop kan observera både dag och natt; mobiltelefoner och andra sändare stör mätningarna (allmän kunskap; Onsala rymdobservatorium).",
-   "2015 visade det sig att de mystiska signalerna ”perytoner” vid Parkesteleskopet i Australien kom från en mikrovågsugn som öppnades innan den var klar (Petroff m.fl. 2015, Monthly Notices of the Royal Astronomical Society).",
-   "Event Horizon Telescope, ett nätverk av radioteleskop över hela jorden, visade 2019 den första bilden av ett svart hål (i galaxen M87); forskare från Onsala rymdobservatorium (Chalmers) deltog (EHT; Chalmers).",
-   "Jocelyn Bell upptäckte 1967 den första pulsaren, vars pulser kommer ungefär var 1,34 sekund; den fick skämtsamt namnet LGM-1, ”små gröna män” (Nationalencyklopedin, ”pulsar”)."
+   {
+    "text": "Radiovågor går genom moln, och radioteleskop kan observera både dag och natt. Mobiltelefoner och andra sändare stör mätningarna.",
+    "source": "Onsala rymdobservatorium, Chalmers tekniska högskola",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "2015 visade det sig att de mystiska signalerna ”perytoner” vid Parkesteleskopet i Australien kom från en mikrovågsugn som öppnades innan den var klar.",
+    "source": "Petroff m.fl. (2015), Monthly Notices of the Royal Astronomical Society",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Event Horizon Telescope, ett nätverk av radioteleskop över hela jorden, visade 2019 den första bilden av ett svart hål (i galaxen M87). Forskare från Onsala rymdobservatorium deltog.",
+    "source": "Event Horizon Telescope; Chalmers tekniska högskola",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jocelyn Bell upptäckte 1967 den första pulsaren, vars pulser kommer ungefär var 1,34 sekund. Den fick skämtsamt namnet LGM-1, ”små gröna män”.",
+    "source": "Nationalencyklopedin, uppslaget ”pulsar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Tror du att det finns utomjordiskt liv? Varför eller varför inte?",
    "Vad skulle du göra om du hittade en konstig signal från rymden?"
   ]
- }
+ },
+ "standard": 2
 }

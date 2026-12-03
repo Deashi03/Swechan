@@ -1,11 +1,11 @@
 {
  "id": "m.rymdstationer",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Rymdstationer",
  "titleJa": "{宇宙|うちゅう}ステーション",
- "descriptionSv": "Rymdstationer: rymdstation, internationell, astronaut, besättning, rymdkapsel, docka, tyngdlöshet, sväva, soluppgång, dygn, experiment, rymdpromenad, rymddräkt, luftsluss, förnödenheter och återvinna.",
- "descriptionJa": "{宇宙|うちゅう}ステーション：{宇宙|うちゅう}ステーション、{国際的|こくさいてき}な、{宇宙飛行士|うちゅうひこうし}、{乗組員|のりくみいん}、{宇宙|うちゅう}カプセル、ドッキングする、{無重力状態|むじゅうりょくじょうたい}、{浮|う}かぶ、{日|ひ}の{出|で}、{一昼夜|いっちゅうや}、{実験|じっけん}、{船外活動|せんがいかつどう}、{宇宙服|うちゅうふく}、エアロック、{物資|ぶっし}、リサイクルする。",
+ "descriptionSv": "Lär dig hur astronauterna lever och arbetar på rymdstationen ISS: hur de kommer dit, hur det är att sväva i tyngdlöshet och hur en rymdpromenad går till. Du får också veta hur de får mat och vatten i rymden.",
+ "descriptionJa": "{宇宙飛行士|うちゅうひこうし}が{宇宙|うちゅう}ステーションISSでどのように{暮|く}らし、{働|はたら}いているかを{学|まな}びます。どうやってそこへ{行|い}くのか、{無重力|むじゅうりょく}の{中|なか}で{浮|う}かぶのはどんな{感|かん}じか、{船外活動|せんがいかつどう}はどのように{行|おこな}うのかがわかります。{宇宙|うちゅう}で{食|た}べ{物|もの}や{水|みず}をどう{手|て}に{入|い}れるのかも{学|まな}びます。",
  "categoryId": "R06-A06-T05",
  "tags": [
   "astronomi",
@@ -158,12 +158,36 @@
    }
   ],
   "factSources": [
-   "Skolor kan prata med astronauter på ISS via amatörradio (ARISS, ”Amateur Radio on the International Space Station”).",
-   "ISS går ett varv runt jorden på ungefär 90 minuter, och besättningen ser därför ungefär sexton soluppgångar per dygn (NASA, ”International Space Station Facts and Figures”).",
-   "Astronauterna på ISS tränar ungefär två timmar om dagen, och stationen återvinner det mesta av vattnet, även svett och urin (NASA, ”Exercising in Space”; ESA, ”Water recycling on the ISS”).",
-   "Rymdpromenader på ISS brukar ta sex till åtta timmar (NASA, ”Spacewalks”).",
-   "Christer Fuglesang besökte ISS 2006 och 2009, och Marcus Wandt 2024 (Rymdstyrelsen, ”Svenska astronauter”).",
-   "Anna och eleverna är påhittade."
+   {
+    "text": "Skolor kan prata med astronauter på ISS via amatörradio.",
+    "source": "ARISS, ”Amateur Radio on the International Space Station”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "ISS går ett varv runt jorden på ungefär 90 minuter, och besättningen ser därför ungefär sexton soluppgångar per dygn.",
+    "source": "NASA, ”International Space Station Facts and Figures”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Astronauterna på ISS tränar ungefär två timmar om dagen, och stationen återvinner nästan allt vatten, även svett och urin.",
+    "source": "NASA, ”Exercising in Space” och ”NASA Achieves Water Recovery Milestone on International Space Station” (2023)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rymdpromenader på ISS brukar ta sex till åtta timmar.",
+    "source": "NASA, ”Spacewalks”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Christer Fuglesang besökte ISS 2006 och 2009, och Marcus Wandt 2024. Personerna i texten är påhittade.",
+    "source": "Rymdstyrelsen, ”Svenska astronauter”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +198,6 @@
    "Vilken fråga skulle du vilja ställa till en astronaut?",
    "Varför tror du att många länder arbetar tillsammans på rymdstationen?"
   ]
- }
+ },
+ "standard": 2
 }

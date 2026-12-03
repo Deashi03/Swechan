@@ -1,11 +1,11 @@
 {
  "id": "m.raketer-och-raketmotorer",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Raketer och raketmotorer",
  "titleJa": "ロケットとロケットエンジン",
- "descriptionSv": "Raketer och raketmotorer: raket, raketmotor, bränsle, bränsletank, flytande, syre, förbränning, avgas, dragkraft, ton, raketsteg, hastighet, nyttolast, nedräkning, uppskjutning och explosion.",
- "descriptionJa": "ロケットとロケットエンジン：ロケット、ロケットエンジン、{燃料|ねんりょう}、{燃料|ねんりょう}タンク、{液体|えきたい}の、{酸素|さんそ}、{燃焼|ねんしょう}、{排気|はいき}ガス、{推力|すいりょく}、トン、ロケットの{段|だん}、{速度|そくど}、ペイロード、カウントダウン、{打|う}ち{上|あ}げ、{爆発|ばくはつ}。",
+ "descriptionSv": "Lär dig hur en raket fungerar: varför den har med sig både bränsle och syre, hur dragkraften lyfter den och varför stora raketer släpper sina steg på vägen upp. Du följer också en uppskjutning vid Esrange utanför Kiruna.",
+ "descriptionJa": "ロケットのしくみを{学|まな}びます。なぜ{燃料|ねんりょう}と{酸素|さんそ}の{両方|りょうほう}を{積|つ}んでいるのか、{推力|すいりょく}がどのようにロケットを{持|も}ち{上|あ}げるのか、なぜ{大|おお}きなロケットは{上|あ}がっていく{途中|とちゅう}で{段|だん}を{切|き}り{離|はな}すのかがわかります。キルナの{近|ちか}くにあるエスレンジでの{打|う}ち{上|あ}げの{様子|ようす}も{見|み}ます。",
  "categoryId": "R06-A06-T05",
  "tags": [
   "astronomi",
@@ -88,7 +88,7 @@
   "paragraphs": [
    "Yuki bor i Kiruna och arbetar som lärare. En morgon i mars åker hon med sin klass till Esrange utanför staden. Där skjuter forskare upp raketer som gör experiment högt över jorden.",
    "En ingenjör visar en raket som ligger på marken. – Den är tolv meter lång, men det mesta är bränsletankar, säger hon. Bränslet kan vara fast eller flytande. Vissa raketer har också flytande syre med sig, eftersom det inte finns någon luft i rymden.",
-   "I raketmotorn sker en förbränning, och heta avgaser sprutar ut bakåt. Det ger en dragkraft framåt. – Raketen lyfter när dragkraften är större än tyngden, förklarar ingenjören. De största raketerna kan väga flera hundra ton.",
+   "I raketmotorn sker en förbränning, och heta avgaser sprutar ut bakåt. Det ger en dragkraft framåt. – Raketen lyfter när dragkraften är större än tyngden, förklarar ingenjören. De största raketerna kan väga flera tusen ton.",
    "Stora raketer har flera raketsteg. När bränslet i det första steget är slut, släpper det och faller ner. Då blir raketen lättare, och hastigheten ökar. Längst upp sitter nyttolasten, till exempel en satellit eller några mätinstrument.",
    "Klockan elva börjar nedräkningen. Eleverna räknar högt: – Tre, två, ett! Raketen lyfter med ett starkt ljud. – Alla uppskjutningar går inte bra, säger ingenjören. Ibland blir det en explosion. Men i dag går allt som det ska. Yuki berättar att Japan har en liknande plats på ön Tanegashima."
   ],
@@ -158,11 +158,30 @@
    }
   ],
   "factSources": [
-   "Esrange utanför Kiruna är en plats där man skjuter upp forskningsraketer och ballonger (SSC, ”Esrange Space Center”).",
-   "En raket har med sig både bränsle och syre (eller ett annat ämne som gör att bränslet kan brinna) och fungerar därför utan luft (Nationalencyklopedin, ”raket”).",
-   "Stora rymdraketer väger flera hundra ton eller mer vid uppskjutningen och har oftast två eller tre steg (Nationalencyklopedin, ”raket”).",
-   "Tanegashima är Japans största plats för uppskjutningar (JAXA, ”Tanegashima Space Center”).",
-   "Yuki och ingenjören är påhittade."
+   {
+    "text": "Esrange Space Center utanför Kiruna är en bas där man skjuter upp forskningsraketer och stratosfärsballonger.",
+    "source": "Swedish Space Corporation (SSC), ”Esrange Space Center”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En raket har med sig både bränsle och ett ämne som gör att bränslet kan brinna, till exempel flytande syre. Därför fungerar raketmotorn utan luft och kan användas i rymden.",
+    "source": "Nationalencyklopedin, uppslaget ”raket”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stora rymdraketer väger från några hundra till flera tusen ton vid uppskjutningen (Saturn V vägde nästan 3 000 ton), och de flesta har två eller tre steg.",
+    "source": "Nationalencyklopedin, uppslaget ”raket”; NASA, ”Saturn V”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tanegashima Space Center är Japans största plats för uppskjutningar. Personerna i texten är påhittade.",
+    "source": "JAXA, ”Tanegashima Space Center”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +192,6 @@
    "Skulle du vilja besöka Esrange eller Tanegashima? Varför?",
    "Vad tycker du om att raketer använder så mycket bränsle?"
   ]
- }
+ },
+ "standard": 2
 }
