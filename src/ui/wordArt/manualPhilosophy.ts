@@ -5,7 +5,7 @@
  * (verb och substantiv, rätt och fel). Orange visar det ordet betyder, grått det som ordet inte är.
  * Bara siffror, tecken och symboler; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart, cloud, globe, thought, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -90,7 +90,7 @@ export const MANUAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   'manf.uppsåt': all(bust(28, 58, 1.1, C.dark), thought(70, 24, 50, all(path('M60 30 L64 16 L70 16 L74 30 Z', C.sky, C.ink, 1.2), path('M76 24 l4 4 m-4 0 l4 -4', C.ink, '1.2'))), path('M70 82 L76 64 L86 64 L92 82 Z', C.sky, C.ink, 1.6), line('M80 64 L84 82 M74 74 L90 70', C.ink, 1.4), arrow(44, 74, 66, 76, HL, 3), T(104, 106, '§', 22, HL)),
   // Existens och verklighet
   'manf.existens': all(greyed(rect(8, 30, 40, 52, 'none', 6, C.grey, 2, )), arrow(52, 56, 66, 56, C.ink, 2.4), rect(70, 30, 42, 52, SOFT, 6, HL, 2.6), waPulse('b5-existens-1', star(91, 56, 14, C.yellow)), T(28, 104, '∅', 16, GR), T(91, 104, '∃', 18, HL)),
-  'manf.finnas-till': all(globe(60, 120, 46), path('M60 76 L60 54', C.green, '3'), path('M60 64 C50 58 48 50 52 48 C58 50 60 58 60 64 Z', C.mint, C.ink, 1.2), ...range(6).map((i) => { const a = (i / 6) * 2 * Math.PI; return ellipse(f1(60 + 7 * Math.cos(a)), f1(44 + 7 * Math.sin(a)), 5, 3, C.pink, C.ink, 0.8); }), circle(60, 44, 4, C.yellow, C.ink, 1), circle(98, 20, 9, C.yellow, null)),
+  'manf.finnas-till': all(globe(60, 120, 46), path('M60 76 L60 54', C.green, '3'), waGrow('manf-finnas-till', path('M60 64 C50 58 48 50 52 48 C58 50 60 58 60 64 Z', C.mint, C.ink, 1.2)), ...range(6).map((i) => { const a = (i / 6) * 2 * Math.PI; return ellipse(f1(60 + 7 * Math.cos(a)), f1(44 + 7 * Math.sin(a)), 5, 3, C.pink, C.ink, 0.8); }), circle(60, 44, 4, C.yellow, C.ink, 1), circle(98, 20, 9, C.yellow, null)),
   'manf.varande': all(circle(60, 60, 54, 'none', HL, 2.4, ), path('M16 92 L30 70 L40 92 Z', C.green, C.ink, 1.2), ellipse(60, 92, 14, 8, C.grey, C.ink, 1.2), figure({ x: 90, h: 0.45, top: C.orange }), star(40, 34, 8, C.yellow), circle(78, 30, 8, C.sky, C.ink, 1.2), path('M4 60 L14 60 M106 60 L116 60', HL, '2')),
   'manf.väsen': all(circle(60, 62, 44, '#efe3c8', C.ink, 2), circle(60, 62, 32, '#f3ead6', C.ink, 1.4), circle(60, 62, 20, '#f7f0e2', C.ink, 1.2), path('M60 18 L60 106', C.ink, '0'), circle(60, 62, 9, HL, C.ink, 1.6), ring(60, 62, 14)),
   'manf.nödvändigtvis': all(T(60, 60, '1 + 1 = 2', 22), rect(10, 32, 100, 40, 'none', 6, HL, 2.6), g('translate(60 94)', path('M-8 -4 L-8 -12 C-8 -22 8 -22 8 -12 L8 -4', 'none', C.ink, 3), rect(-12, -4, 24, 18, C.gold, 3, C.ink, 2)), T(98, 104, '!', 20, HL)),
@@ -101,7 +101,7 @@ export const MANUAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   'manf.meningen-med-livet': all(path('M6 112 C30 90 60 96 70 70 C78 50 96 46 112 40', 'none', C.beige, 10), figure({ x: 30, h: 0.6, top: C.green }), thought(80, 26, 56, all(heart(72, 26, 0.8), star(90, 24, 6, C.yellow), T(80, 36, '?', 10, HL))), rect(54, 10, 52, 32, 'none', 16, HL, 2.4)),
   'manf.meningslöshet': all(rect(4, 4, 112, 112, '#e7e8ea', 8, null), ground, figure({ x: 60, h: 0.7, top: C.grey, face: 'neutral' }), thought(80, 30, 46, T(80, 36, '∅', 16, HL)), line('M20 70 C30 66 34 74 44 70', C.grey, 1.6)),
   'manf.livsuppgift': all(ground, ...range(6).map((i) => rect(66 + (i % 2) * 6, 100 - i * 14, 36, 12, C.beige, 1, C.ink, 1.2)), path('M66 22 L72 22 L72 30 L66 30 Z', 'none', C.grey, 1.4, ), line('M66 30 L66 18 M108 30 L108 18', C.grey, 1.4, '3 3'), figure({ x: 34, h: 0.8, top: C.green }), rect(48, 70, 12, 9, C.beige, 1, C.ink, 1.2), arrow(8, 6, 112, 6, HL, 2.4), T(12, 22, '20', 10, HL), T(104, 22, '80', 10, HL)),
-  'manf.ha-något-att-leva-för': all(ground, figure({ x: 38, top: C.green }), figure({ x: 84, h: 0.5, top: C.yellow, hairStyle: 'long' }), path('M52 50 C62 34 74 34 82 56', 'none', HL, 2.4, ), heart(66, 32, 1.4, HL), circle(102, 18, 8, C.yellow, null)),
+  'manf.ha-något-att-leva-för': all(ground, figure({ x: 38, top: C.green }), figure({ x: 84, h: 0.5, top: C.yellow, hairStyle: 'long' }), path('M52 50 C62 34 74 34 82 56', 'none', HL, 2.4, ), waPulse('manf-ha-att-leva-för', heart(66, 32, 1.4, HL)), circle(102, 18, 8, C.yellow, null)),
   'manf.hängivenhet': all(ground, figure({ x: 34, top: C.green }), rect(66, 54, 44, 34, C.white, 2, C.ink, 1.6), line('M88 88 L80 112 M88 88 L96 112', C.brown, 2), path('M72 80 C80 66 92 76 104 60', 'none', C.sky, 3), ...[[60, 30], [80, 22], [100, 34]].map(([x, y]) => heart(x!, y!, 0.8, HL)), line('M52 78 L70 70', C.ink, 2)),
   'manf.ändlighet': all(path('M40 14 L80 14 L80 20 C80 40 64 50 64 60 C64 70 80 80 80 100 L80 106 L40 106 L40 100 C40 80 56 70 56 60 C56 50 40 40 40 20 Z', 'rgba(200,230,245,0.5)', C.ink, 2.2), rect(34, 8, 52, 8, C.brown, 2, C.ink, 1.4), rect(34, 104, 52, 8, C.brown, 2, C.ink, 1.4),
     path('M48 30 L72 30 C70 40 62 46 60 52 C58 46 50 40 48 30 Z', C.gold, null), line('M60 52 L60 92', C.gold, 1.4), path('M44 104 C48 90 72 90 76 104 Z', C.gold, null), waPulse('b5-andlighet-1', circle(60, 60, 0, 'none'), line('M60 54 L60 94', HL, 1.8, '2 3'))),
