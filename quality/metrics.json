@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 1920,
-  "B2+ med ett exempel": 7248,
-  "B2+ utan användningsuppgift": 6872,
-  "abstrakt B1 utan förklaring": 1339,
+  "B2+ förväxlingsord som inte nämns": 1918,
+  "B2+ med ett exempel": 6449,
+  "B2+ utan användningsuppgift": 6085,
+  "abstrakt B1 utan förklaring": 1216,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1177,
+  "beskrivning som bara räknar upp orden": 1009,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 462,
+  "ord med animation": 353,
   "ord utan bild": 0,
-  "planerad animation saknas": 68,
-  "poster med flera betydelser": 814,
+  "planerad animation saknas": 50,
+  "poster med flera betydelser": 712,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2721
+  "verb och processord utan animation": 2630
  },
  "exceptions": [
   {
@@ -212,16 +212,44 @@
   {
    "date": "2026-12-03",
    "metric": "ord med animation",
-   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "reason": "B6 R06-A01–A03 (Matematikens grunder, Avancerad matematik, Fysik) lämnar äldre-omfånget",
    "from": 473,
-   "to": 462
+   "to": 398
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R06-A01–A03 (Matematikens grunder, Avancerad matematik, Fysik) lämnar äldre-omfånget",
+   "from": 845,
+   "to": 770
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R06-A04 Kemi lämnar äldre-omfånget",
+   "from": 398,
+   "to": 364
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R06-A04 Kemi lämnar äldre-omfånget",
+   "from": 770,
+   "to": 750
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
+   "from": 364,
+   "to": 353
   },
   {
    "date": "2026-12-03",
    "metric": "poster med flera betydelser",
    "reason": "B6 R05-A01 och R05-A02 lämnar äldre-omfånget",
-   "from": 845,
-   "to": 814
+   "from": 750,
+   "to": 712
   }
  ]
 }
