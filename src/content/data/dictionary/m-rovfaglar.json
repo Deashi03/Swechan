@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.havsörn",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kungsörn",
@@ -109,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pilgrimsfalk",
@@ -133,8 +145,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Pilgrimsfalken kan flyga fortare än alla andra fåglar.",
-       "ja": "ハヤブサはほかのどの{鳥|とり}よりも{速|はや}く{飛|と}ぶことができます。"
+       "sv": "Pilgrimsfalken kan flyga fortare än alla andra fåglar när den dyker mot ett byte.",
+       "ja": "ハヤブサは{獲物|えもの}に{向|む}かって{急降下|きゅうこうか}するとき、ほかのどの{鳥|とり}よりも{速|はや}く{飛|と}ぶことができます。"
       }
      ],
      "tags": [
@@ -146,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hök",
@@ -181,9 +197,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "fågel",
+     "order": 1
+    },
+    {
+     "id": "s.hök.2",
+     "ja": "タカ{派|は}",
+     "defSv": "En person som vill använda hårda metoder, till exempel militärt våld, i politiken.",
+     "defJa": "{政治|せいじ}で、{軍事力|ぐんじりょく}など{強|つよ}い{手段|しゅだん}を{使|つか}おうとする{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I regeringen finns både hökar och duvor.",
+       "ja": "{政府|せいふ}にはタカ{派|は}もハト{派|は}もいます。"
+      }
+     ],
+     "labelSv": "i politik",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ormvråk",
@@ -220,7 +261,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glada",
@@ -261,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uggla",
@@ -296,9 +345,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "fågel",
+     "order": 1
+    },
+    {
+     "id": "s.uggla.2",
+     "ja": "あやしいこと",
+     "defSv": "I uttrycket det är ugglor i mossen: något verkar fel eller misstänkt.",
+     "defJa": "{何|なに}かがおかしい、あやしい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han svarar inte i telefon, det är nog ugglor i mossen.",
+       "ja": "{彼|かれ}が{電話|でんわ}に{出|で}ない。{何|なに}かあやしいね。"
+      }
+     ],
+     "labelSv": "ugglor i mossen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2,
+     "usageNote": {
+      "sv": "Används i uttrycket det är ugglor i mossen.",
+      "ja": "「det är ugglor i mossen」の{形|かたち}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.berguv",
@@ -335,7 +413,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.störtdyka",
@@ -367,6 +449,10 @@
       {
        "sv": "Falken störtdök mot duvan.",
        "ja": "ハヤブサはハトに{向|む}かって{急降下|きゅうこうか}しました。"
+      },
+      {
+       "sv": "Tärnorna störtdyker ner i vattnet efter småfisk.",
+       "ja": "アジサシは{小魚|こざかな}をねらって{水|みず}の{中|なか}へ{急降下|きゅうこうか}します。"
       }
      ],
      "explanation": {
@@ -383,9 +469,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "flyga",
+     "order": 1,
+     "collocations": [
+      "störtdyka mot bytet",
+      "störtdyka ner i vattnet"
+     ]
+    },
+    {
+     "id": "s.störtdyka.2",
+     "ja": "{急落|きゅうらく}する",
+     "defSv": "Om priser, värden eller siffror: sjunka mycket snabbt.",
+     "defJa": "（{値段|ねだん}や{数字|すうじ}などが）とても{急|きゅう}に{下|さ}がる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Priset på aktien störtdök på en dag.",
+       "ja": "その{株|かぶ}の{値段|ねだん}は{一日|いちにち}で{急落|きゅうらく}しました。"
+      }
+     ],
+     "labelSv": "sjunka snabbt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vingbredd",
@@ -422,7 +537,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fridlyst",
@@ -447,6 +566,10 @@
       {
        "sv": "Alla rovfåglar är fridlysta i Sverige.",
        "ja": "スウェーデンでは、すべての{猛禽類|もうきんるい}が{法律|ほうりつ}で{保護|ほご}されています。"
+      },
+      {
+       "sv": "Alla vilda orkidéer är fridlysta i Sverige.",
+       "ja": "スウェーデンでは、{野生|やせい}のランはすべて{保護|ほご}されています。"
       }
      ],
      "explanation": {
@@ -460,9 +583,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en fridlyst art",
+      "vara fridlyst",
+      "fridlysta växter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.miljögift",
@@ -488,6 +620,10 @@
       {
        "sv": "Miljögifter i havet gjorde havsörnarna sjuka.",
        "ja": "{海|うみ}の{有害化学物質|ゆうがいかがくぶっしつ}のせいで、オジロワシが{病気|びょうき}になりました。"
+      },
+      {
+       "sv": "Forskarna mäter hur mycket miljögifter det finns i fisken.",
+       "ja": "{研究者|けんきゅうしゃ}たちは、{魚|さかな}の{中|なか}にどのくらい{有害化学物質|ゆうがいかがくぶっしつ}があるかを{測|はか}っています。"
       }
      ],
      "explanation": {
@@ -501,9 +637,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "farliga miljögifter",
+      "släppa ut miljögifter",
+      "miljögifter i havet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

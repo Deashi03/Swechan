@@ -1,11 +1,11 @@
 {
  "id": "m.smafaglar-i-sverige",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Småfåglar i Sverige",
  "titleJa": "スウェーデンの{小鳥|ことり}",
- "descriptionSv": "Småfåglar i Sverige: fågel, näbb, fjäder, småfågel, talgoxe, blåmes, domherre, rödhake, bofink, gråsparv, koltrast, skata, kråka, stare, hackspett, sädesärla, fågelbord, fågelholk och talgboll.",
- "descriptionJa": "スウェーデンの{小鳥|ことり}：{鳥|とり}、くちばし、{羽|はね}、{小鳥|ことり}、シジュウカラ、アオガラ、ウソ、ヨーロッパコマドリ、ズアオアトリ、イエスズメ、クロウタドリ、カササギ、カラス、ホシムクドリ、キツツキ、ハクセキレイ、{餌台|えさだい}、{巣箱|すばこ}、{脂肪|しぼう}の{玉|たま}。",
+ "descriptionSv": "Lär dig känna igen de vanligaste småfåglarna i svenska trädgårdar, hur de ser ut och vad man kan göra för att hjälpa dem på vintern.",
+ "descriptionJa": "スウェーデンの{庭|にわ}でよく{見|み}かける{小鳥|ことり}の{見分|みわ}け{方|かた}、その{姿|すがた}、そして{冬|ふゆ}に{鳥|とり}たちを{助|たす}けるためにできることを{学|まな}びます。",
  "categoryId": "R05-A03-T02",
  "tags": [
   "natur",
@@ -100,8 +100,8 @@
   "titleSv": "Fåglarna vid fågelbordet",
   "paragraphs": [
    "I slutet av januari räknar många svenskar småfåglarna vid sitt fågelbord. Lena bor i ett hus utanför Uppsala, och i år är hon med för första gången. Hon sätter sig vid köksfönstret med en kopp kaffe och ett papper.",
-   "Först kommer talgoxarna. De är gula och svarta och äter gärna av talgbollen som hänger i trädet. Sedan kommer två blåmesar. De är mindre än talgoxarna och har blå hjässa. En grupp gråsparvar sitter på staketet och pratar högt, och en bofink letar frön på marken.",
-   "Plötsligt ser Lena något rött i snön: tre domherrar! Hanarna är röda på bröstet och magen. Under fågelbordet ligger några små fjädrar. Där letar en koltrast med gul näbb efter frön, och en rödhake hoppar runt på marken. Lena blir glad, för de flesta rödhakar flyger söderut på hösten.",
+   "Först kommer talgoxarna. De är gula och svarta och äter gärna av talgbollen som hänger i trädet. Sedan kommer två blåmesar. De är mindre än talgoxarna och har blå hjässa. En grupp gråsparvar sitter på staketet och låter högt, och en bofink letar frön på marken.",
+   "Plötsligt ser Lena något rött i snön: tre domherrar! Hanarna är röda på bröstet och magen. Under fågelbordet ligger några små fjädrar. Där letar en koltrast med gul näbb efter mat, och en rödhake hoppar runt på marken. Lena blir glad, för de flesta rödhakar flyger söderut på hösten.",
    "På taket sitter en kråka och en skata. De är större än småfåglarna och väntar på att fågelbordet ska bli tomt. I skogen bakom huset hör Lena en hackspett.",
    "Efter en timme har Lena sett tio olika fåglar. Hon vet redan vad hon ska göra till våren: sätta upp en fågelholk i björken. – Kanske flyttar en talgoxe in, säger hon till sin granne. Grannen tror att det kommer starar också. – Och sädesärlorna kommer tillbaka i april, säger han."
   ],
@@ -142,7 +142,7 @@
     "focus": "inference",
     "promptSv": "Varför blir Lena glad när hon ser rödhaken?",
     "options": [
-     "Den flyger oftast söderut på vintern",
+     "Den flyger oftast söderut på hösten",
      "Den är den största fågeln",
      "Den äter ur hennes hand",
      "Den sjunger på taket"
@@ -171,10 +171,30 @@
    }
   ],
   "factSources": [
-   "Naturskyddsföreningens räkning ”Vinterfåglar inpå knuten” görs i slutet av januari; talgoxe och sparvar brukar höra till de vanligaste fåglarna vid fågelborden.",
-   "De flesta svenska rödhakar flyttar söderut på hösten, men några stannar över vintern (Sveriges ornitologiska förening/BirdLife Sverige).",
-   "Domherrehanen är röd på bröstet; den vanliga kråkan i Sverige är gråkråkan.",
-   "Lena är påhittad."
+   {
+    "text": "Naturskyddsföreningens och BirdLife Sveriges räkning Vinterfåglar inpå knuten görs i slutet av januari. Talgoxe, blåmes och sparvar hör till de vanligaste fåglarna vid fågelborden.",
+    "source": "Naturskyddsföreningen och BirdLife Sverige, ”Vinterfåglar inpå knuten”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "De flesta svenska rödhakar flyttar söderut på hösten, men några stannar över vintern.",
+    "source": "BirdLife Sverige, ”Rödhake”; SLU Artdatabanken, ”Rödhake”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Domherrehanen är röd på bröstet och magen. Den vanliga kråkan i Sverige är gråkråkan.",
+    "source": "Nationalencyklopedin, ”domherre”, ”kråka”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sädesärlan är en flyttfågel som kommer tillbaka till Sverige i april.",
+    "source": "BirdLife Sverige, ”Sädesärla”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -185,5 +205,6 @@
    "Vilken svensk småfågel tycker du är vackrast?",
    "Vilka fåglar är vanliga i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }
