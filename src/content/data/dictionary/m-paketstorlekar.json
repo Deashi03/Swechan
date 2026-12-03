@@ -33,7 +33,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.maxmått",
@@ -68,7 +72,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omkrets",
@@ -94,8 +102,13 @@
       {
        "sv": "Längd plus omkrets får vara högst 300 centimeter.",
        "ja": "{長|なが}さと{周囲|しゅうい}の{合計|ごうけい}は300センチまでです。"
+      },
+      {
+       "sv": "Hon mäter omkretsen på kartongen.",
+       "ja": "{彼女|かのじょ}は{箱|はこ}のまわりの{長|なが}さを{測|はか}ります。"
       }
      ],
+     "labelSv": "mått",
      "tags": [
       "post"
      ],
@@ -105,9 +118,41 @@
      "explanation": {
       "sv": "Omkrets är hur långt det är runt något, om man mäter hela vägen runt. Posten använder omkrets för att räkna ut hur stort ett paket får vara.",
       "ja": "「omkrets」は、ぐるりと{一周|いっしゅう}{測|はか}ったときの{長|なが}さです。{郵便局|ゆうびんきょく}は{荷物|にもつ}の{大|おお}きさの{上限|じょうげん}を{計算|けいさん}するのにこれを{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "mäta omkretsen",
+      "längd plus omkrets"
+     ],
+     "usageNote": {
+      "sv": "Maxmått är hur stort något högst får vara. Omkrets är ett mått: hur långt det är runt något.",
+      "ja": "maxmått は{最大|さいだい}でどのくらいの{大|おお}きさまでよいかということです。omkrets は{一|ひと}つの{測|はか}り{方|かた}で、まわりを{一周|いっしゅう}した{長|なが}さです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.omkrets.2",
+     "ja": "{周辺|しゅうへん}、{周囲|しゅうい}",
+     "defSv": "Området runt en plats.",
+     "defJa": "ある{場所|ばしょ}のまわりの{地域|ちいき}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns ingen affär i omkretsen.",
+       "ja": "この{周辺|しゅうへん}には{店|みせ}が{一軒|いっけん}もありません。"
+      }
+     ],
+     "labelSv": "område",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skrymmande",
@@ -133,6 +178,10 @@
       {
        "sv": "Kudden är lätt men skrymmande.",
        "ja": "クッションは{軽|かる}いけれどかさばります。"
+      },
+      {
+       "sv": "Skrymmande saker är svåra att få in i bilen.",
+       "ja": "かさばる{物|もの}は{車|くるま}に{入|い}れにくいです。"
       }
      ],
      "tags": [
@@ -144,9 +193,21 @@
      "explanation": {
       "sv": "Skrymmande betyder att något tar mycket plats men inte väger så mycket, till exempel en kudde eller en stor låda. Skrymmande paket kan kosta mer att skicka.",
       "ja": "「skrymmande」は、クッションや{大|おお}きな{箱|はこ}のように、{重|おも}くはないけれど{場所|ばしょ}をとるという{意味|いみ}です。かさばる{荷物|にもつ}は{送料|そうりょう}が{高|たか}くなることがあります。"
+     },
+     "collocations": [
+      "ett skrymmande paket",
+      "skrymmande saker"
+     ],
+     "usageNote": {
+      "sv": "Paketstorlek är hur stort ett paket är. Skrymmande säger att något är stort men lätt, och därför tar mycket plats.",
+      "ja": "paketstorlek は{荷物|にもつ}の{大|おお}きさです。skrymmande は、{大|おお}きいけれど{軽|かる}くて、{場所|ばしょ}をとることを{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storbrev",
@@ -181,7 +242,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varubrev",
@@ -207,6 +272,10 @@
       {
        "sv": "Hon skickar boken som varubrev.",
        "ja": "{彼女|かのじょ}は{本|ほん}を{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}で{送|おく}ります。"
+      },
+      {
+       "sv": "Varubrevet kom fram efter tre dagar.",
+       "ja": "{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}は3{日|か}{後|ご}に{届|とど}きました。"
       }
      ],
      "tags": [
@@ -218,9 +287,21 @@
      "explanation": {
       "sv": "Varubrev är ett billigt sätt hos posten att skicka små och lätta saker, till exempel en bok, i ett kuvert eller en liten kartong. Det går lite långsammare än ett paket.",
       "ja": "「varubrev」は、{本|ほん}など{小|ちい}さくて{軽|かる}いものを{封筒|ふうとう}や{小|ちい}さな{箱|はこ}で{安|やす}く{送|おく}る{郵便|ゆうびん}の{方法|ほうほう}です。{小包|こづつみ}より{少|すこ}し{時間|じかん}がかかります。"
+     },
+     "collocations": [
+      "skicka som varubrev",
+      "ett varubrev till …"
+     ],
+     "usageNote": {
+      "sv": "Ett storbrev är ett stort brev med papper. Ett varubrev är för saker, till exempel en bok eller en tröja.",
+      "ja": "storbrev は{書類|しょるい}などが{入|はい}った{大|おお}きな{手紙|てがみ}です。varubrev は{本|ほん}やセーターなどの{物|もの}を{送|おく}るためのものです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.packa-in",
@@ -264,7 +345,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fylla-ut",
@@ -294,6 +379,7 @@
        "ja": "{紙|かみ}ですき{間|ま}を{埋|う}めて。"
       }
      ],
+     "labelSv": "tomrum",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -306,9 +392,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fylla-ut.2",
+     "ja": "（{用紙|ようし}に）{記入|きにゅう}する",
+     "defSv": "Skriva det som behövs på en blankett.",
+     "defJa": "{用紙|ようし}に{必要|ひつよう}なことを{書|か}き{込|こ}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Fyll ut blanketten och skicka den till oss.",
+       "ja": "{用紙|ようし}に{記入|きにゅう}して、{私|わたし}たちに{送|おく}ってください。"
+      }
+     ],
+     "labelSv": "blankett",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tomrum",
@@ -334,8 +444,13 @@
       {
        "sv": "Det får inte finnas något tomrum i kartongen.",
        "ja": "{箱|はこ}の{中|なか}にすき{間|ま}があってはいけません。"
+      },
+      {
+       "sv": "Fyll tomrummen med papper, så att inget går sönder.",
+       "ja": "{何|なに}も{壊|こわ}れないように、すき{間|ま}を{紙|かみ}で{埋|う}めてください。"
       }
      ],
+     "labelSv": "plats",
      "tags": [
       "post"
      ],
@@ -345,9 +460,41 @@
      "explanation": {
       "sv": "Tomrum är en plats där det inte finns något, till exempel luft i en kartong runt det man skickar. Man fyller tomrum med papper så att sakerna inte rör sig och går sönder.",
       "ja": "「tomrum」は、{送|おく}るものの{周|まわ}りの{箱|はこ}の{中|なか}の{空気|くうき}など、{何|なに}もない{場所|ばしょ}です。{物|もの}が{動|うご}いて{壊|こわ}れないよう、{紙|かみ}ですき{間|ま}を{埋|う}めます。"
-     }
+     },
+     "collocations": [
+      "fylla tomrummet",
+      "ett tomrum i kartongen"
+     ],
+     "usageNote": {
+      "sv": "Tomrum är platsen som är tom. Fylla ut är det man gör med tomrummet, till exempel med papper.",
+      "ja": "tomrum は{空|あ}いている{場所|ばしょ}です。fylla ut は、そのすき{間|ま}を{紙|かみ}などで{埋|う}めることです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.tomrum.2",
+     "ja": "（{心|こころ}の）{空白|くうはく}、{寂|さび}しさ",
+     "defSv": "En känsla av att något eller någon saknas.",
+     "defJa": "{何|なに}かや{誰|だれ}かがいなくなったと{感|かん}じる{寂|さび}しさ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "När mormor dog kände vi ett stort tomrum.",
+       "ja": "おばあちゃんが{亡|な}くなったとき、{私|わたし}たちは{大|おお}きな{心|こころ}の{空白|くうはく}を{感|かん}じました。"
+      }
+     ],
+     "labelSv": "känsla",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.packtejp",
@@ -382,7 +529,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tejpa-igen",
@@ -426,7 +577,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varsamt",
@@ -447,6 +602,10 @@
       {
        "sv": "”Hanteras varsamt” står det på paketet.",
        "ja": "{荷物|にもつ}に「{取扱注意|とりあつかいちゅうい}」と{書|か}いてあります。"
+      },
+      {
+       "sv": "Han lyfte varsamt upp den gamla koppen.",
+       "ja": "{彼|かれ}は{古|ふる}いカップをそっと{持|も}ち{上|あ}げました。"
       }
      ],
      "tags": [
@@ -458,9 +617,21 @@
      "explanation": {
       "sv": "Varsamt betyder försiktigt och med omsorg, så att inget går sönder. På paket står ofta ”Hanteras varsamt”, och man kan också hålla ett litet barn varsamt.",
       "ja": "「varsamt」は、{何|なに}も{壊|こわ}れないように、{気|き}をつけて{丁寧|ていねい}にという{意味|いみ}です。{荷物|にもつ}にはよく「{取扱注意|とりあつかいちゅうい}」と{書|か}いてあります。{小|ちい}さな{子|こ}どもをそっと{抱|だ}くときにも{使|つか}えます。"
+     },
+     "collocations": [
+      "hanteras varsamt",
+      "hålla något varsamt"
+     ],
+     "usageNote": {
+      "sv": "Packa in är det man gör innan man skickar något. Varsamt säger hur man ska ta i paketet: försiktigt.",
+      "ja": "packa in は{送|おく}る{前|まえ}に{包|つつ}むことです。varsamt は{荷物|にもつ}の{扱|あつか}い{方|かた}、つまり{注意|ちゅうい}して{扱|あつか}うことを{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

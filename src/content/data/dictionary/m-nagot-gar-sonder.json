@@ -28,6 +28,7 @@
        "ja": "{引|ひ}き{出|だ}しを{開|あ}けたら{取|と}っ{手|て}が{取|と}れました。"
       }
      ],
+     "labelSv": "gå sönder",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -40,9 +41,52 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.gå-av.2",
+     "ja": "（{乗|の}り{物|もの}から）{降|お}りる",
+     "defSv": "Lämna en buss, ett tåg eller en båt.",
+     "defJa": "バスや{電車|でんしゃ}、{船|ふね}から{降|お}りる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi går av vid nästa hållplats.",
+       "ja": "{次|つぎ}のバス{停|てい}で{降|お}ります。"
+      }
+     ],
+     "labelSv": "buss och tåg",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 1
+    },
+    {
+     "id": "s.gå-av.3",
+     "ja": "（{警報|けいほう}などが）{鳴|な}り{出|だ}す",
+     "defSv": "Om ett larm eller en klocka: börja låta.",
+     "defJa": "{警報|けいほう}や{目覚|めざ}まし{時計|どけい}が{鳴|な}り{始|はじ}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Larmet gick av mitt i natten.",
+       "ja": "{夜中|よなか}に{警報|けいほう}が{鳴|な}りました。"
+      }
+     ],
+     "labelSv": "larm",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-i-bitar",
@@ -82,7 +126,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-sönder",
@@ -127,7 +175,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krångla",
@@ -156,6 +208,7 @@
        "ja": "パソコンがまた{調子|ちょうし}が{悪|わる}いです。"
       }
      ],
+     "labelSv": "om maskiner",
      "frame": {
       "subject": "Skrivaren"
      },
@@ -166,8 +219,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.krångla.2",
+     "ja": "（{人|ひと}が）{面倒|めんどう}をかける、ごねる",
+     "defSv": "Om personer: göra saker svåra för andra.",
+     "defJa": "{人|ひと}がほかの{人|ひと}に{面倒|めんどう}をかける。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Krångla inte nu, vi måste gå!",
+       "ja": "ごねないで、もう{行|い}かなきゃ！"
+      }
+     ],
+     "labelSv": "om personer",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.strejka",
@@ -194,6 +269,10 @@
       {
        "sv": "Tvättmaskinen strejkade mitt i tvätten.",
        "ja": "{洗濯機|せんたくき}が{洗濯|せんたく}の{途中|とちゅう}で{止|と}まってしまいました。"
+      },
+      {
+       "sv": "Bilen strejkade mitt på vägen.",
+       "ja": "{車|くるま}が{道|みち}の{途中|とちゅう}で{急|きゅう}に{動|うご}かなくなりました。"
       }
      ],
      "usageNote": {
@@ -235,7 +314,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ur-funktion",
@@ -256,6 +339,10 @@
       {
        "sv": "Hissen är ur funktion.",
        "ja": "エレベーターは{故障中|こしょうちゅう}です。"
+      },
+      {
+       "sv": "Hissen är ur funktion i dag.",
+       "ja": "{今日|きょう}はエレベーターが{故障中|こしょうちゅう}です。"
       }
      ],
      "tags": [
@@ -268,9 +355,17 @@
      "explanation": {
       "sv": "Ur funktion betyder att något inte fungerar just nu och inte kan användas, till exempel en hiss eller en maskin. Det står ofta på lappar: ”Ur funktion”.",
       "ja": "「ur funktion」は、エレベーターや{機械|きかい}などが{今|いま}{動|うご}かず、{使|つか}えないという{意味|いみ}です。よく「{故障中|こしょうちゅう}」という{貼|は}り{紙|がみ}に{書|か}いてあります。"
-     }
+     },
+     "collocations": [
+      "hissen är ur funktion",
+      "tillfälligt ur funktion"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.olyckligtvis",
@@ -299,9 +394,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Olyckligtvis står ofta först i meningen när man berättar om något dåligt som hände. Tyvärr betyder nästan samma sak och är vanligare när man pratar.",
+      "ja": "olyckligtvis は、{起|お}きた{悪|わる}いことを{話|はな}すときによく{文|ぶん}の{最初|さいしょ}に{置|お}きます。tyvärr もほとんど{同|おな}じ{意味|いみ}で、{話|はな}すときにはこちらのほうがよく{使|つか}われます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skärva",
@@ -337,7 +440,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sopa-upp",
@@ -381,7 +488,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utsliten",
@@ -408,15 +519,42 @@
        "ja": "{靴|くつ}はすっかりすり{切|き}れています。"
       }
      ],
+     "labelSv": "om saker",
      "tags": [
       "vardag",
       "problem"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Utsliten används om saker som skor, kläder och möbler som har använts länge. Man kan också säga sliten, som är lite mindre starkt.",
+      "ja": "utsliten は、{靴|くつ}や{服|ふく}、{家具|かぐ}など{長|なが}く{使|つか}った{物|もの}に{使|つか}います。sliten とも{言|い}えますが、こちらは{少|すこ}し{弱|よわ}い{言|い}い{方|かた}です。"
      }
+    },
+    {
+     "id": "s.utsliten.2",
+     "ja": "くたくたに{疲|つか}れた",
+     "defSv": "Mycket trött efter mycket arbete.",
+     "defJa": "たくさん{働|はたら}いて、とても{疲|つか}れている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter den långa dagen var jag helt utsliten.",
+       "ja": "{長|なが}い{一日|いちにち}のあと、{私|わたし}はくたくたでした。"
+      }
+     ],
+     "labelSv": "trött",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tejpa-ihop",
@@ -461,7 +599,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.limma-ihop",
@@ -506,7 +648,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reservdel",
@@ -542,7 +688,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämna-in-på-lagning",
@@ -583,7 +733,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reparation",
@@ -617,9 +771,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Reparation är substantivet till reparera. I vardagen säger man ofta att man lagar något.",
+      "ja": "reparation は{動詞|どうし} reparera（{修理|しゅうり}する）の{名詞|めいし}です。ふだんは laga（{直|なお}す）という{言葉|ことば}をよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

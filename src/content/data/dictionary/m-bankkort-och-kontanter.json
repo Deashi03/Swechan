@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.betalkort",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kreditkort",
@@ -106,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kortnummer",
@@ -142,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pinkod",
@@ -178,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.knappa-in",
@@ -223,7 +243,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontaktlös",
@@ -256,9 +280,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med ett kontaktlöst kort håller man bara kortet mot maskinen. För små köp behöver man ofta ingen kod.",
+      "ja": "{非接触|ひせっしょく}のカードは、{機械|きかい}にかざすだけで{払|はら}えます。{少|すこ}しの{買|か}い{物|もの}なら、{暗証番号|あんしょうばんごう}がいらないことが{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.neka",
@@ -298,7 +330,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.neka.2",
@@ -327,9 +360,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.täckning",
@@ -355,6 +393,10 @@
       {
        "sv": "Det finns ingen täckning på kortet.",
        "ja": "カードの{残高|ざんだか}が{足|た}りません。"
+      },
+      {
+       "sv": "Betalningen gick inte igenom, för det saknades täckning.",
+       "ja": "{残高|ざんだか}が{足|た}りなかったので、{支払|しはら}いができませんでした。"
       }
      ],
      "tags": [
@@ -369,7 +411,12 @@
       "ja": "「täckning」は、{支払|しはら}いに{十分|じゅうぶん}なお{金|かね}が{口座|こうざ}にあることです。「{残高不足|ざんだかぶそく}」と{出|で}たら、カードで{払|はら}えません。{携帯|けいたい}の{電波|でんぱ}が{届|とど}くという{意味|いみ}もあります。"
      },
      "labelSv": "pengar",
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "täckning på kontot",
+      "ingen täckning",
+      "saknas täckning"
+     ]
     },
     {
      "id": "s.täckning.2",
@@ -491,7 +538,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uttagsautomat",
@@ -527,7 +578,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontantfri",
@@ -560,9 +615,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett kontantfritt kafé tar bara emot kort eller mobil. Det står ofta på en skylt vid dörren.",
+      "ja": "「kontantfri」のカフェでは、カードかスマホでしか{払|はら}えません。ドアの{近|ちか}くの{看板|かんばん}によく{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-emot",
@@ -592,6 +655,7 @@
        "ja": "その{店|みせ}は{現金|げんきん}を{受|う}け{付|つ}けません。"
       }
      ],
+     "labelSv": "få",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -605,9 +669,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ta-emot.2",
+     "ja": "（{客|きゃく}を）{迎|むか}える",
+     "defSv": "Säga hej till gäster när de kommer hem till en.",
+     "defJa": "{家|いえ}に{来|き}た{客|きゃく}を{迎|むか}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Mormor tar emot oss vid dörren.",
+       "ja": "{祖母|そぼ}がドアのところで{私|わたし}たちを{迎|むか}えてくれます。"
+      }
+     ],
+     "labelSv": "gäster",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-betalt",
@@ -647,7 +735,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
