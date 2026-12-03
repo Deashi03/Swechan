@@ -1,11 +1,11 @@
 {
  "id": "m.permafrost",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-02",
  "titleSv": "Permafrost",
  "titleJa": "{永久凍土|えいきゅうとうど}",
- "descriptionSv": "Permafrost: pals, frusen, året runt, permafrost, tundra, lav, tjäle, tjällossning, tina, klimatförändring, ruttna, släppa ut, växthusgas, koldioxid, metan och mammut.",
- "descriptionJa": "{永久凍土|えいきゅうとうど}：パルサ、{凍|こお}った、{一年中|いちねんじゅう}、{永久凍土|えいきゅうとうど}、ツンドラ、{地衣類|ちいるい}、{冬|ふゆ}の{凍土|とうど}、{凍土|とうど}の{融解|ゆうかい}、{解|と}ける、{気候変動|きこうへんどう}、{腐|くさ}る、{排出|はいしゅつ}する、{温室効果|おんしつこうか}ガス、{二酸化炭素|にさんかたんそ}、メタン、マンモス。",
+ "descriptionSv": "Du lär dig skillnaden mellan tjäle och permafrost, och varför det påverkar klimatet när den frusna marken i norr tinar.",
+ "descriptionJa": "「tjäle（{冬|ふゆ}の{凍土|とうど}）」と{永久凍土|えいきゅうとうど}の{違|ちが}い、そして{北|きた}の{凍|こお}った{地面|じめん}が{解|と}けると、なぜ{気候|きこう}に{影響|えいきょう}するのかを{学|まな}びます。",
  "categoryId": "R05-A01-T05",
  "tags": [
   "natur",
@@ -136,7 +136,7 @@
      "Det kommer mer snö"
     ],
     "correctIndex": 1,
-    "explanationSv": "… då släpper marken ut växthusgaser som koldioxid och metan. Det gör klimatet ännu varmare.",
+    "explanationSv": "När marken tinar börjar de ruttna, och då börjar marken släppa ut växthusgaser som koldioxid och metan. Det gör klimatet ännu varmare.",
     "explanationJa": "{地面|じめん}から{温室効果|おんしつこうか}ガスが{出|で}るからです。"
    },
    {
@@ -159,13 +159,42 @@
    }
   ],
   "factSources": [
-   "Permafrost är mark som har en temperatur på högst 0 °C under minst två år i följd; stora områden finns i Sibirien, Kanada och Alaska (IPCC, Nationalencyklopedin).",
-   "I Sverige finns permafrost i högfjällen och i palsmyrar i norra Lappland; palsarna runt Abisko har minskat kraftigt under de senaste årtiondena (SMHI, Abisko naturvetenskapliga station).",
-   "Tjäle är säsongsvis frusen mark; under tjällossningen på våren blir vägar mjuka och Trafikverket inför ofta begränsningar för tunga fordon.",
-   "Arktis värms upp betydligt snabbare än jorden i genomsnitt (IPCC, AMAP).",
-   "När permafrost tinar bryts gammalt organiskt material ner och marken släpper ut koldioxid och metan, som är växthusgaser (IPCC).",
-   "Frusna mammutar har hittats i permafrosten i Sibirien.",
-   "Yuki och glaciologen Per är påhittade personer."
+   {
+    "text": "Permafrost är mark som har en temperatur på högst 0 °C under minst två år i följd; stora områden finns i Sibirien, Kanada och Alaska.",
+    "source": "IPCC (AR6, Cryosphere); Nationalencyklopedin (permafrost)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige finns permafrost i högfjällen och i palsmyrar i norra Lappland; palsarna runt Abisko har minskat kraftigt under de senaste årtiondena.",
+    "source": "SMHI; Polarforskningssekretariatet, Abisko naturvetenskapliga station",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tjäle är mark som fryser på vintern och tinar på våren; under tjällossningen blir vägar mjuka, och Trafikverket och kommunerna inför ofta begränsningar för tunga fordon på mindre vägar.",
+    "source": "Trafikverket (tjällossning och bärighet)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Arktis värms upp ungefär tre gånger så snabbt som jorden i genomsnitt.",
+    "source": "AMAP (2021); IPCC AR6",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "När permafrost tinar bryts gammalt organiskt material ner, och marken släpper ut koldioxid och metan, som är växthusgaser.",
+    "source": "IPCC (AR6)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Frusna mammutar har hittats i permafrosten i Sibirien.",
+    "source": "Nationalencyklopedin (mammut)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +205,6 @@
    "Varför är det viktigt att forska om palsar och permafrost?",
    "Vad kan man göra för att släppa ut mindre växthusgaser?"
   ]
- }
+ },
+ "standard": 2
 }
