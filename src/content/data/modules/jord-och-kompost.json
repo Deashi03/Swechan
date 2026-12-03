@@ -1,11 +1,11 @@
 {
  "id": "m.jord-och-kompost",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Jord och kompost",
  "titleJa": "{土|つち}と{堆肥|たいひ}",
- "descriptionSv": "Jord och kompost: matjord, humus, lerjord, sandjord, torv, näringsfattig, kalka, jordförbättring, luckra upp, daggmask, kompost, kompostera, komposthög, trädgårdsavfall, ogräs, gräsklipp, förmultna och täckodling.",
- "descriptionJa": "{土|つち}と{堆肥|たいひ}：{表土|ひょうど}、{腐植|ふしょく}、{粘土質|ねんどしつ}の{土|つち}、{砂質|さしつ}の{土|つち}、{泥炭|でいたん}、{栄養|えいよう}の{乏|とぼ}しい、{石灰|せっかい}をまく、{土壌改良|どじょうかいりょう}、（{土|つち}を）ほぐす、ミミズ、{堆肥|たいひ}、{堆肥|たいひ}にする、{堆肥|たいひ}の{山|やま}、{庭|にわ}ごみ、{雑草|ざっそう}、{刈|か}り{取|と}った{芝|しば}、{朽|く}ちる、マルチング。",
+ "descriptionSv": "Du lär dig beskriva olika sorters jord, hur man gör jorden bättre för växterna och hur man gör kompost av avfall från trädgården och köket.",
+ "descriptionJa": "いろいろな{種類|しゅるい}の{土|つち}と、{植物|しょくぶつ}のために{土|つち}をよくする{方法|ほうほう}、そして{庭|にわ}や{台所|だいどころ}のごみから{堆肥|たいひ}を{作|つく}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T06",
  "tags": [
   "växter",
@@ -95,10 +95,10 @@
  "reading": {
   "titleSv": "Bra jord tar tid",
   "paragraphs": [
-   "Ali har fått en kolonilott utanför staden. Det första han gör är att titta på jorden. Den är tung och klibbig – en lerjord. Hos hans syster Amina, som bor vid kusten, är det tvärtom: där är det sandjord, och den blir torr på några timmar.",
-   "En gammal man som odlar bredvid ger Ali råd. – Det översta lagret, matjorden, är det viktigaste, säger han. Där finns humus och allt liv. Din jord är lite sur och näringsfattig, så du kan kalka den och blanda i jordförbättring, till exempel kompost eller lite torv.",
+   "Ali har fått en kolonilott utanför staden. Det första han gör är att titta på jorden. Den är tung och klibbig – en lerjord. Hos hans syster Amina, som bor vid kusten, är det tvärtom: där är det sandjord, och den torkar snabbt efter regn.",
+   "En gammal man som odlar bredvid ger Ali råd. – Det översta lagret, matjorden, är det viktigaste, säger han. Där finns humus och allt liv. Din jord är lite sur och näringsfattig, så du kan kalka den och blanda i jordförbättring, till exempel kompost. Men använd inte torv, för den gör jorden ännu surare.",
    "Ali börjar luckra upp jorden. Överallt hittar han daggmaskar. – Det är ett gott tecken, säger grannen. Maskarna gör jobbet åt dig.",
-   "Sedan bygger Ali en komposthög i ett hörn. Där lägger han trädgårdsavfall, löv och gräsklipp. Han tar också med matavfall hemifrån för att kompostera det. Efter ett år har allt förmultnat och blivit mörk, fin kompost.",
+   "Sedan bygger Ali en komposthög i ett hörn. Där lägger han trädgårdsavfall, löv och gräsklipp. Matavfall hemifrån komposterar han i en sluten låda, så att inga råttor kommer dit. Efter ett år har allt förmultnat och blivit mörk, fin kompost.",
    "På sommaren provar Ali täckodling. Han täcker jorden runt plantorna med gräsklipp. Då behöver han vattna mindre, och det växer nästan inget ogräs."
   ],
   "questions": [
@@ -151,10 +151,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ali lägger matavfall hemifrån på komposthögen.",
+    "statementSv": "Ali komposterar matavfall hemifrån.",
     "correct": true,
-    "explanationSv": "Han tar också med matavfall hemifrån för att kompostera det.",
-    "explanationJa": "{家|いえ}の{生|なま}ごみも{堆肥|たいひ}にしています。"
+    "explanationSv": "Matavfall hemifrån komposterar han i en sluten låda, så att inga råttor kommer dit.",
+    "explanationJa": "{家|いえ}の{生|なま}ごみも、ネズミが{来|こ}ないようにふたのある{箱|はこ}で{堆肥|たいひ}にしています。"
    },
    {
     "kind": "truefalse",
@@ -167,8 +167,36 @@
    }
   ],
   "factSources": [
-   "Många svenska jordar är naturligt något sura, och kalkning höjer pH-värdet; sandjord släpper snabbt igenom vatten medan lerjord håller kvar det; täckodling (marktäckning) minskar avdunstning och ogräs; en trädgårdskompost tar ofta ungefär ett till två år att bli färdig (Riksförbundet Svensk Trädgård; SLU, ”Jordens egenskaper”; Avfall Sverige om kompostering).",
-   "Ali, Amina och kolonilotten är påhittade."
+   {
+    "text": "Många svenska jordar är naturligt något sura, och kalkning höjer pH-värdet. Torv är sur och gör jorden ännu surare.",
+    "source": "Riksförbundet Svensk Trädgård (jord och kalkning)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sandjord släpper snabbt igenom vatten, medan lerjord håller kvar det länge.",
+    "source": "SGU (jordarter)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Daggmaskar luckrar upp jorden och blandar ner växtrester i den.",
+    "source": "Nationalencyklopedin (daggmaskar)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Matavfall ska komposteras i en sluten behållare som råttor inte kommer in i, och i många kommuner måste man anmäla en sådan kompost. En trädgårdskompost tar ofta ett till två år att bli färdig.",
+    "source": "Avfall Sverige (kompostering); Riksförbundet Svensk Trädgård",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Täckodling minskar avdunstningen från jorden och hindrar ogräs från att växa.",
+    "source": "Riksförbundet Svensk Trädgård (täckodling)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +207,6 @@
    "Har du sett daggmaskar? Vad tycker du om dem?",
    "Hur tar man hand om trädgårdsavfall där du bor?"
   ]
- }
+ },
+ "standard": 2
 }
