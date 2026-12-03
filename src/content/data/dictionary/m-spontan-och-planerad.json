@@ -28,11 +28,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "En planerad resa eller fest är ordnad i förväg, med tider och bokningar. Motsatsen är att göra något spontant.",
+      "ja": "planerad な{旅行|りょこう}やパーティーは、{時間|じかん}や{予約|よやく}が{前|まえ}もって{決|き}められています。{反対|はんたい}は、{思|おも}いつきで（spontant）{何|なに}かをすることです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.schema",
@@ -63,11 +71,40 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "tider",
+     "order": 1,
+     "explanation": {
+      "sv": "Man kan ha ett schema i skolan, på jobbet eller för en hel resa. Att följa ett schema betyder att man gör saker på de tider som står där.",
+      "ja": "{学校|がっこう}、{仕事|しごと}、{旅行|りょこう}{全体|ぜんたい}などのスケジュールがあります。スケジュールに{従|したが}う（följa ett schema）とは、そこに{書|か}かれた{時間|じかん}どおりに{行動|こうどう}することです。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.schema.2",
+     "ja": "{図|ず}、{図式|ずしき}",
+     "defSv": "En enkel bild som visar hur något är byggt eller hänger ihop.",
+     "defJa": "{何|なに}かがどう{作|つく}られているか、どうつながっているかを{示|しめ}す{簡単|かんたん}な{図|ず}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Följ schemat när du sätter ihop sladdarna.",
+       "ja": "コードをつなぐときは{図|ず}のとおりにしてください。"
+      }
+     ],
+     "labelSv": "bild",
+     "order": 2,
+     "level": "B2",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rutinmänniska",
@@ -93,6 +130,10 @@
       {
        "sv": "Hon är en rutinmänniska och äter alltid lunch klockan tolv.",
        "ja": "{彼女|かのじょ}は{決|き}まった{習慣|しゅうかん}を{好|この}み、いつも12{時|じ}に{昼食|ちゅうしょく}をとります。"
+      },
+      {
+       "sv": "Som rutinmänniska går han och lägger sig klockan tio varje kväll.",
+       "ja": "{習慣|しゅうかん}を{大切|たいせつ}にする{彼|かれ}は、{毎晩|まいばん}10{時|じ}に{寝|ね}ます。"
       }
      ],
      "explanation": {
@@ -102,11 +143,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "en riktig rutinmänniska",
+      "vara rutinmänniska"
+     ],
+     "usageNote": {
+      "sv": "Rutinmänniska är inget negativt ord. Den som är oflexibel kan inte ändra sig när det behövs, och den som är förutsägbar gör det man väntar sig.",
+      "ja": "rutinmänniska は{悪|わる}い{意味|いみ}の{言葉|ことば}ではありません。oflexibel な{人|ひと}は{必要|ひつよう}なときに{変|か}えることができず、förutsägbar な{人|ひと}は{予想|よそう}どおりのことをします。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spontanitet",
@@ -132,6 +185,10 @@
       {
        "sv": "Lite spontanitet gör livet roligare.",
        "ja": "{少|すこ}しの{思|おも}いつきが{人生|じんせい}をもっと{楽|たの}しくします。"
+      },
+      {
+       "sv": "Hennes spontanitet gör henne rolig att resa med.",
+       "ja": "{彼女|かのじょ}は{思|おも}いつきで{行動|こうどう}するので、{一緒|いっしょ}に{旅行|りょこう}すると{楽|たの}しいです。"
       }
      ],
      "explanation": {
@@ -141,11 +198,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ha spontanitet",
+      "brist på spontanitet",
+      "lite spontanitet"
+     ],
+     "usageNote": {
+      "sv": "Spontanitet är substantivet till spontan och är oftast positivt. Impulsiv kan vara negativt, när man gör något dumt utan att tänka. Ta dagen som den kommer och följa strömmen beskriver ett lugnt sätt att leva, och improvisera är att hitta en lösning när något händer.",
+      "ja": "spontanitet は spontan の{名詞|めいし}で、たいていいい{意味|いみ}です。impulsiv は、{考|かんが}えずにばかなことをするときなど、{悪|わる}い{意味|いみ}にもなります。ta dagen som den kommer と följa strömmen はのんびりした{生|い}き{方|かた}を{表|あらわ}し、improvisera は{何|なに}かが{起|お}きたときにその{場|ば}で{解決|かいけつ}することです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-dagen-som-den-kommer",
@@ -172,6 +242,10 @@
       {
        "sv": "På semestern tar vi dagen som den kommer.",
        "ja": "{休暇中|きゅうかちゅう}は、その{日|ひ}その{日|ひ}を{気|き}ままに{過|す}ごします。"
+      },
+      {
+       "sv": "På semestern tar jag dagen som den kommer.",
+       "ja": "{休暇中|きゅうかちゅう}は、その{日|ひ}その{日|ひ}を{気|き}ままに{過|す}ごします。"
       }
      ],
      "explanation": {
@@ -184,11 +258,22 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ta dagen som den kommer"
+     ],
+     "usageNote": {
+      "sv": "Ta dagen som den kommer är ett lugnt sätt att leva utan plan. Följa strömmen betyder ofta att man gör som andra. Spontanitet och impulsiv handlar om att göra saker direkt när man får lust.",
+      "ja": "ta dagen som den kommer は、{計画|けいかく}を{立|た}てずにのんびり{生|い}きることです。följa strömmen は、ほかの{人|ひと}と{同|おな}じようにすることを{意味|いみ}することが{多|おお}いです。spontanitet と impulsiv は、したくなったらすぐにすることについての{言葉|ことば}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.följa-strömmen",
@@ -215,6 +300,10 @@
       {
        "sv": "Jag har inga planer, jag följer strömmen.",
        "ja": "{予定|よてい}はないので、{流|なが}れに{任|まか}せます。"
+      },
+      {
+       "sv": "Han hade ingen egen åsikt utan följde bara strömmen.",
+       "ja": "{彼|かれ}には{自分|じぶん}の{意見|いけん}がなく、ただ{周|まわ}りに{合|あ}わせていました。"
       }
      ],
      "explanation": {
@@ -227,11 +316,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "följa strömmen",
+      "bara följa strömmen"
+     ],
+     "usageNote": {
+      "sv": "Följa strömmen kan betyda att man gör som alla andra, ibland lite negativt. Ta dagen som den kommer handlar mer om att inte planera. Spontanitet och impulsiv handlar om att göra saker direkt.",
+      "ja": "följa strömmen は、みんなと{同|おな}じようにすることを{意味|いみ}し、{少|すこ}し{悪|わる}い{意味|いみ}になることもあります。ta dagen som den kommer は、{計画|けいかく}しないことのほうを{表|あらわ}します。spontanitet と impulsiv は、すぐに{行動|こうどう}することについての{言葉|ことば}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.impulsiv",
@@ -256,6 +357,10 @@
       {
        "sv": "Han är impulsiv och köper saker han inte behöver.",
        "ja": "{彼|かれ}は{衝動的|しょうどうてき}で、{必要|ひつよう}のないものを{買|か}ってしまいます。"
+      },
+      {
+       "sv": "Det var ett impulsivt köp, och jag ångrar det nu.",
+       "ja": "{衝動買|しょうどうが}いだったので、{今|いま}は{後悔|こうかい}しています。"
       }
      ],
      "explanation": {
@@ -265,11 +370,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ett impulsivt köp",
+      "vara impulsiv",
+      "handla impulsivt"
+     ],
+     "usageNote": {
+      "sv": "Impulsiv betyder att man gör något direkt utan att tänka, och det kan bli fel. Spontanitet är oftare positivt. Ta dagen som den kommer och följa strömmen beskriver ett lugnt sätt att leva.",
+      "ja": "impulsiv は{考|かんが}えずにすぐ{行動|こうどう}することで、{失敗|しっぱい}することもあります。spontanitet はいい{意味|いみ}のことが{多|おお}いです。ta dagen som den kommer と följa strömmen は、のんびりした{生|い}き{方|かた}を{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-en-höft",
@@ -290,6 +408,10 @@
       {
        "sv": "Han köpte biljetterna på en höft.",
        "ja": "{彼|かれ}はよく{考|かんが}えずにチケットを{買|か}いました。"
+      },
+      {
+       "sv": "Han lagade maten på en höft, utan recept.",
+       "ja": "{彼|かれ}はレシピを{見|み}ずに、{適当|てきとう}に{料理|りょうり}をしました。"
       }
      ],
      "explanation": {
@@ -299,11 +421,21 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "göra något på en höft",
+      "planera på en höft",
+      "räkna på en höft"
+     ],
+     "register": "informal",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ombytlig",
@@ -328,6 +460,10 @@
       {
        "sv": "Vädret är ombytligt i april.",
        "ja": "4{月|がつ}は{天気|てんき}が{変|か}わりやすいです。"
+      },
+      {
+       "sv": "Vädret i april är ofta ombytligt.",
+       "ja": "4{月|がつ}の{天気|てんき}は{変|か}わりやすいことが{多|おお}いです。"
       }
      ],
      "explanation": {
@@ -337,11 +473,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ombytligt väder",
+      "en ombytlig person",
+      "ombytlig i humöret"
+     ],
+     "usageNote": {
+      "sv": "Ombytlig betyder att något ofta ändras, till exempel vädret eller en persons humör. Oförutsägbar betyder att man inte kan veta i förväg hur det blir.",
+      "ja": "ombytlig は、たとえば{天気|てんき}や{人|ひと}の{機嫌|きげん}のように、よく{変|か}わることです。oförutsägbar は、どうなるか{前|まえ}もってわからないことです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oflexibel",
@@ -371,11 +520,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "En oflexibel person vill göra allt på samma sätt, också när det inte fungerar. Även regler och scheman kan vara oflexibla.",
+      "ja": "oflexibel な{人|ひと}は、うまくいかないときでも、いつも{同|おな}じやり{方|かた}でしたがります。{規則|きそく}やスケジュールが oflexibel なこともあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flexibel",
@@ -405,11 +562,40 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "kan ändra sig",
+     "order": 1,
+     "explanation": {
+      "sv": "En flexibel person kan ändra planer utan att bli irriterad. På ett flexibelt jobb kan man själv välja när man börjar och slutar.",
+      "ja": "flexibel な{人|ひと}は、いらいらせずに{予定|よてい}を{変|か}えられます。flexibel な{仕事|しごと}では、{始|はじ}める{時間|じかん}と{終|お}わる{時間|じかん}を{自分|じぶん}で{選|えら}べます。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.flexibel.2",
+     "ja": "{曲|ま}げやすい、しなやかな",
+     "defSv": "Som lätt kan böjas utan att gå sönder.",
+     "defJa": "{壊|こわ}れずに{簡単|かんたん}に{曲|ま}げられる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Slangen är mjuk och flexibel.",
+       "ja": "そのホースはやわらかくて{曲|ま}げやすいです。"
+      }
+     ],
+     "labelSv": "böjlig",
+     "order": 2,
+     "level": "B2",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förutsägbar",
@@ -434,6 +620,10 @@
       {
        "sv": "Filmen var tråkig och förutsägbar.",
        "ja": "その{映画|えいが}はつまらなくて{予想|よそう}どおりでした。"
+      },
+      {
+       "sv": "Filmen var så förutsägbar att jag somnade.",
+       "ja": "その{映画|えいが}はあまりにも{先|さき}が{読|よ}めて、{私|わたし}は{寝|ね}てしまいました。"
       }
      ],
      "explanation": {
@@ -443,6 +633,15 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ett förutsägbart slut",
+      "vara förutsägbar",
+      "helt förutsägbar"
+     ],
+     "usageNote": {
+      "sv": "Förutsägbar säger att man vet vad som kommer att hända. En rutinmänniska är ofta förutsägbar, men inte alltid oflexibel.",
+      "ja": "förutsägbar は、{何|なに}が{起|お}こるかわかるという{意味|いみ}です。rutinmänniska はよく förutsägbar ですが、いつも oflexibel とは{限|かぎ}りません。"
+     },
      "quality": {
       "status": "ai-draft"
      }
@@ -450,7 +649,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-26"
+    "date": "2026-12-02"
    }
   },
   {
@@ -476,6 +675,10 @@
       {
        "sv": "Vädret uppe på berget är oförutsägbart.",
        "ja": "{山|やま}の{上|うえ}の{天気|てんき}は{予測|よそく}できません。"
+      },
+      {
+       "sv": "Matchen var spännande och helt oförutsägbar.",
+       "ja": "その{試合|しあい}はわくわくして、まったく{予想|よそう}がつきませんでした。"
       }
      ],
      "explanation": {
@@ -485,11 +688,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ett oförutsägbart resultat",
+      "oförutsägbart väder",
+      "helt oförutsägbar"
+     ],
+     "usageNote": {
+      "sv": "Oförutsägbar betyder att man inte kan veta hur det blir. Ombytlig betyder att något ofta ändras.",
+      "ja": "oförutsägbar は、どうなるかわからないことです。ombytlig は、よく{変|か}わることです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.improvisera",
@@ -516,6 +732,10 @@
       {
        "sv": "Vi hade inget recept, så vi fick improvisera.",
        "ja": "レシピがなかったので、その{場|ば}でなんとかしました。"
+      },
+      {
+       "sv": "Vi glömde maten och fick improvisera en middag.",
+       "ja": "{食|た}べ{物|もの}を{忘|わす}れたので、その{場|ば}で{夕食|ゆうしょく}を{何|なん}とかしなければなりませんでした。"
       }
      ],
      "explanation": {
@@ -528,11 +748,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "improvisera fram något",
+      "få improvisera",
+      "improvisera på scenen"
+     ],
+     "usageNote": {
+      "sv": "Improvisera är något man gör i stunden, till exempel när en plan inte fungerar. Det kräver att man är flexibel, och man visar spontanitet.",
+      "ja": "improvisera は、たとえば{計画|けいかく}がうまくいかないときなどに、その{場|ば}ですることです。そのためには flexibel であることが{必要|ひつよう}で、spontanitet を{示|しめ}すことになります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.framförhållning",
@@ -558,6 +791,10 @@
       {
        "sv": "Med lite framförhållning blir det billigare.",
        "ja": "{少|すこ}し{前|まえ}もって{準備|じゅんび}すれば{安|やす}くなります。"
+      },
+      {
+       "sv": "Resan kräver lite framförhållning, eftersom hotellen fylls snabbt.",
+       "ja": "ホテルはすぐに{満室|まんしつ}になるので、その{旅行|りょこう}には{少|すこ}し{早|はや}めの{準備|じゅんび}が{必要|ひつよう}です。"
       }
      ],
      "explanation": {
@@ -567,11 +804,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ha god framförhållning",
+      "kräva framförhållning",
+      "med framförhållning"
+     ],
+     "usageNote": {
+      "sv": "Framförhållning är förmågan att planera i tid. Med god framförhållning blir saker planerade, och man har ofta ett schema.",
+      "ja": "framförhållning は、{早|はや}めに{計画|けいかく}する{力|ちから}です。framförhållning があれば{物事|ものごと}は planerad（{計画|けいかく}されたもの）になり、よく schema（スケジュール）があります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
