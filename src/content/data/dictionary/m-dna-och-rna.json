@@ -26,6 +26,7 @@
        "ja": "すべての{植物|しょくぶつ}、{動物|どうぶつ}、{人間|にんげん}は、{細胞|さいぼう}の{中|なか}にDNAを{持|も}っています。"
       }
      ],
+     "labelSv": "biologi",
      "usageNote": {
       "sv": "Bestämd form skrivs DNA:t.",
       "ja": "{既知形|きちけい}は「DNA:t」と{書|か}きます。"
@@ -36,9 +37,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.DNA.2",
+     "ja": "（{比喩的|ひゆてき}に）{本質|ほんしつ}、{持|も}ち{味|あじ}",
+     "defSv": "Det som är typiskt för en person, en grupp eller ett företag och som alltid finns där.",
+     "defJa": "{人|ひと}やグループ、{会社|かいしゃ}などにとって{特徴的|とくちょうてき}で、いつも{変|か}わらずにあるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Att laga all mat från början finns i restaurangens DNA.",
+       "ja": "すべての{料理|りょうり}を{一|いち}から{作|つく}ることは、このレストランの{持|も}ち{味|あじ}です。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "i vårt DNA",
+      "finnas i företagets DNA"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.RNA",
@@ -64,7 +93,15 @@
       {
        "sv": "Vissa virus har RNA i stället för DNA.",
        "ja": "ウイルスの{中|なか}には、DNAではなくRNAを{持|も}つものがあります。"
+      },
+      {
+       "sv": "Cellen gör en kopia av genen i form av RNA.",
+       "ja": "{細胞|さいぼう}は{遺伝子|いでんし}のコピーをRNAとしてつくります。"
       }
+     ],
+     "collocations": [
+      "RNA:t i cellen",
+      "en kopia i form av RNA"
      ],
      "explanation": {
       "sv": "RNA liknar DNA, men det är oftast bara en enkel kedja och har basen U i stället för T. Cellen gör kopior av gener i form av RNA och använder dem när den bygger proteiner. Bestämd form skrivs RNA:t.",
@@ -78,7 +115,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dubbelspiral",
@@ -104,7 +145,15 @@
       {
        "sv": "DNA har formen av en dubbelspiral.",
        "ja": "DNA{分子|ぶんし}は{二重|にじゅう}らせんの{形|かたち}をしています。"
+      },
+      {
+       "sv": "När cellen ska dela sig öppnas dubbelspiralen som en dragkedja.",
+       "ja": "{細胞|さいぼう}が{分裂|ぶんれつ}するとき、{二重|にじゅう}らせんはファスナーのように{開|ひら}きます。"
       }
+     ],
+     "collocations": [
+      "DNA:ts dubbelspiral",
+      "en vriden dubbelspiral"
      ],
      "explanation": {
       "sv": "En dubbelspiral är två kedjor som går runt varandra. DNA ser ut så: två kedjor som hålls ihop av baspar, som pinnarna i en stege, och sedan är hela stegen vriden. Formen upptäcktes på 1950-talet.",
@@ -118,7 +167,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nukleotid",
@@ -137,14 +190,22 @@
     {
      "id": "s.nukleotid.1",
      "ja": "ヌクレオチド",
-     "defSv": "En av de små byggstenar som DNA och RNA består av. Den har en del av socker och en kvävebas.",
-     "defJa": "DNAやRNAを{作|つく}っている{小|ちい}さな{部品|ぶひん}のひとつ。{糖|とう}、リン{酸|さん}、{塩基|えんき}からできている。",
+     "defSv": "En av de små byggstenar som DNA och RNA består av. Den består bland annat av ett socker och en kvävebas.",
+     "defJa": "DNAやRNAを{作|つく}っている{小|ちい}さな{部品|ぶひん}のひとつ。{糖|とう}や{塩基|えんき}などからできている。",
      "concept": false,
      "examples": [
       {
        "sv": "En kedja av DNA består av miljontals nukleotider.",
        "ja": "1{本|ぽん}のDNAの{鎖|くさり}は、{何百万|なんびゃくまん}ものヌクレオチドでできています。"
+      },
+      {
+       "sv": "Nukleotiderna sitter efter varandra som pärlor på ett band.",
+       "ja": "ヌクレオチドは、ひもに{通|とお}したビーズのように{並|なら}んでいます。"
       }
+     ],
+     "collocations": [
+      "en kedja av nukleotider",
+      "fyra olika nukleotider"
      ],
      "explanation": {
       "sv": "En nukleotid är en byggsten. Många nukleotider sitter efter varandra i en lång kedja, som pärlor på ett halsband. Det som skiljer nukleotiderna åt är kvävebasen: i DNA finns fyra olika. Ordet används mest i biologi och kemi.",
@@ -158,7 +219,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvävebas",
@@ -184,7 +249,15 @@
       {
        "sv": "Ordningen mellan kvävebaserna är som bokstäverna i en text.",
        "ja": "{塩基|えんき}の{並|なら}び{方|かた}は、{文章|ぶんしょう}の{文字|もじ}のようなものです。"
+      },
+      {
+       "sv": "I RNA finns kvävebasen U i stället för T.",
+       "ja": "RNAには、Tのかわりに{塩基|えんき}Uがあります。"
       }
+     ],
+     "collocations": [
+      "de fyra kvävebaserna",
+      "kvävebasernas ordning"
      ],
      "explanation": {
       "sv": "Kvävebaserna kallas ofta bara baser. De fyra baserna i DNA har långa namn, men man skriver dem nästan alltid med bokstäverna A, T, C och G. I RNA finns U i stället för T. Ordningen mellan baserna är det som bestämmer vad en gen gör.",
@@ -198,7 +271,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.baspar",
@@ -224,7 +301,15 @@
       {
        "sv": "Människans arvsmassa består av ungefär tre miljarder baspar.",
        "ja": "ヒトの{遺伝情報|いでんじょうほう}は、{約|やく}30{億|おく}の{塩基対|えんきつい}からできています。"
+      },
+      {
+       "sv": "Varje baspar hålls ihop av vätebindningar.",
+       "ja": "それぞれの{塩基対|えんきつい}は{水素結合|すいそけつごう}でつながっています。"
       }
+     ],
+     "collocations": [
+      "miljarder baspar",
+      "ett baspar A–T"
      ],
      "explanation": {
       "sv": "Ett baspar är som ett trappsteg i den stege som DNA bildar. Basen A passar bara ihop med T, och C passar bara ihop med G. Därför räcker det att känna till den ena kedjan för att veta hur den andra ser ut. Man mäter ofta hur lång en arvsmassa är i antal baspar.",
@@ -238,7 +323,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kopiera",
@@ -272,6 +361,7 @@
        "ja": "その{紙|かみ}をコピーしてくれる？"
       }
      ],
+     "labelSv": "göra en kopia",
      "frame": {
       "subject": "Cellen",
       "complement": "sitt DNA"
@@ -282,9 +372,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kopiera.2",
+     "ja": "まねる、{模倣|もほう}する",
+     "defSv": "Göra precis som någon annan, till exempel klä sig eller prata på samma sätt.",
+     "defJa": "ほかの{人|ひと}とまったく{同|おな}じようにする。たとえば{同|おな}じような{服|ふく}を{着|き}たり、{同|おな}じように{話|はな}したりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Lillebror kopierar allt som hans storasyster gör.",
+       "ja": "{弟|おとうと}は、お{姉|ねえ}さんのすることを{何|なん}でもまねします。"
+      }
+     ],
+     "labelSv": "härma",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

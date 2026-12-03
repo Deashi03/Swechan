@@ -1,11 +1,11 @@
 {
  "id": "m.populationsdynamik",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Populationsdynamik",
  "titleJa": "{個体群|こたいぐん}の{変動|へんどう}",
- "descriptionSv": "Populationsdynamik: population, populationstäthet, skogshare, föröka sig, kull, exponentiell, bärförmåga, resurs, konkurrera, begränsande faktor, överleva, lodjur, bestånd, lämmelår, sork, massförökning och granbarkborre.",
- "descriptionJa": "{個体群|こたいぐん}の{変動|へんどう}：{個体群|こたいぐん}、{個体群密度|こたいぐんみつど}、ユキウサギ、{繁殖|はんしょく}する、ひと{腹|はら}の{子|こ}、{指数関数的|しすうかんすうてき}な、{環境収容力|かんきょうしゅうようりょく}、{資源|しげん}、{競合|きょうごう}する、{制限要因|せいげんよういん}、{生|い}き{延|の}びる、オオヤマネコ、{生息数|せいそくすう}、レミングの{大発生|だいはっせい}の{年|とし}、ハタネズミ、{大発生|だいはっせい}、ヤツバキクイムシ。",
+ "descriptionSv": "Lär dig varför antalet djur i naturen ökar och minskar. Du får veta hur mat, plats och rovdjur sätter gränser för en population och varför vissa år blir lämmelår.",
+ "descriptionJa": "{自然|しぜん}の{中|なか}の{動物|どうぶつ}の{数|かず}が、なぜ{増|ふ}えたり{減|へ}ったりするのかを{学|まな}びます。{食|た}べ{物|もの}やすみか、{捕食者|ほしょくしゃ}が{個体群|こたいぐん}の{大|おお}きさをどう{制限|せいげん}するか、そしてなぜレミングが{大発生|だいはっせい}する{年|とし}があるのかがわかるようになります。",
  "categoryId": "R06-A05-T06",
  "tags": [
   "biologi",
@@ -93,7 +93,7 @@
    "Lars arbetar med naturvård i norra Sverige. Varje vinter räknar han spår i snön för att följa populationen av skogshare. Ett år såg han spår överallt, ett annat år nästan inga.",
    "Skogsharar förökar sig snabbt. En hona kan få flera kullar varje sommar. Om det finns gott om mat och få fiender kan populationen växa nästan exponentiellt. Men ingen population kan växa hur länge som helst.",
    "Varje område har en bärförmåga: det finns bara mat och plats för ett visst antal djur. När populationstätheten blir hög måste hararna konkurrera om resurserna. Maten blir en begränsande faktor, och färre ungar överlever vintern.",
-   "Lodjuret jagar skogshare. När det finns många harar får lodjuren mycket mat, och några år senare ökar också lodjurens bestånd. Sedan minskar hararna, och då blir det svårare för lodjuren.",
+   "Lodjuret jagar bland annat skogshare. I Kanada har forskare sett att när det finns många harar får lodjuren mycket mat, och några år senare ökar också lodjurens bestånd. Sedan minskar hararna, och då blir det svårare för lodjuren.",
    "Också små djur ökar och minskar. Under ett lämmelår finns det lämlar överallt i fjällen, och sorkarna kan bli väldigt många. I skogen kan torka och storm leda till massförökning av granbarkborre, som dödar granar. – Naturen står aldrig stilla, säger Lars."
   ],
   "questions": [
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Antalet harar och lodjur kan svänga i cykler, där lodjuren följer hararna med några års fördröjning; det klassiska exemplet är snöskohare och kanadensiskt lodjur i Kanada (Nationalencyklopedin, ”populationsdynamik”).",
-   "Granbarkborren kan massföröka sig efter stormar och varma, torra somrar och då döda friska granar (Skogsstyrelsen, ”Granbarkborre”).",
-   "Lars och hans spårräkning är påhittade."
+   {
+    "text": "Antalet harar och lodjur kan svänga i cykler, där lodjuren följer hararna med några års fördröjning. Det klassiska exemplet är snöskohare och kanadensiskt lodjur i Kanada.",
+    "source": "Nationalencyklopedin, uppslaget ”populationsdynamik”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Skogsharen kan få flera kullar per år.",
+    "source": "Svenska Jägareförbundet, ”Skogshare”; Nationalencyklopedin, uppslaget ”skogshare”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Granbarkborren kan massföröka sig efter stormar och varma, torra somrar och då döda friska granar.",
+    "source": "Skogsstyrelsen, ”Granbarkborre”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Borde människor jaga för att hålla nere vissa populationer? Varför eller varför inte?",
    "Har du sett skador efter en massförökning av insekter?"
   ]
- }
+ },
+ "standard": 2
 }
