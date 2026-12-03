@@ -24,11 +24,23 @@
       {
        "sv": "Läkaren frågar om din sjukdomshistoria.",
        "ja": "{医者|いしゃ}があなたの{病歴|びょうれき}を{聞|き}きます。"
+      },
+      {
+       "sv": "Läkaren läste hela hennes sjukdomshistoria före besöket.",
+       "ja": "{医者|いしゃ}は{受診|じゅしん}の{前|まえ}に、{彼女|かのじょ}の{病歴|びょうれき}を{全部|ぜんぶ}{読|よ}みました。"
       }
      ],
      "explanation": {
       "sv": "Sjukdomshistoria är en beskrivning av vilka sjukdomar man har haft tidigare, vilka operationer man har gjort och vilka mediciner man tar. Läkaren frågar om den vid första besöket, för den hjälper till att förstå nya besvär. Det är bra att skriva ner sin sjukdomshistoria innan man går till en ny läkare, särskilt om man har flyttat från ett annat land.",
       "ja": "「sjukdomshistoria」は、これまでにかかった{病気|びょうき}、{受|う}けた{手術|しゅじゅつ}、{飲|の}んでいる{薬|くすり}などの{記録|きろく}です。{医者|いしゃ}は{初診|しょしん}のときにこれを{聞|き}きます。{新|あたら}しい{症状|しょうじょう}を{理解|りかい}する{助|たす}けになるからです。{新|あたら}しい{医者|いしゃ}にかかる{前|まえ}、{特|とく}にほかの{国|くに}から{引|ひ}っ{越|こ}してきた{場合|ばあい}は、{自分|じぶん}の{病歴|びょうれき}を{書|か}き{出|だ}しておくとよいでしょう。"
+     },
+     "collocations": [
+      "berätta om sin sjukdomshistoria",
+      "en lång sjukdomshistoria"
+     ],
+     "usageNote": {
+      "sv": "Sjukdomshistoria är det man berättar om sig själv, och journal är det som vården skriver ner. Läkaren skriver ofta in ens sjukdomshistoria i journalen.",
+      "ja": "「sjukdomshistoria」は{自分|じぶん}について{話|はな}すことで、「journal」は{医療機関|いりょうきかん}が{書|か}きとめるものです。{医者|いしゃ}はよく{病歴|びょうれき}をカルテに{書|か}きます。"
      },
      "tags": [
       "hälsa",
@@ -39,7 +51,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.journal",
@@ -72,6 +88,7 @@
       "sv": "I Sverige kan man själv läsa sin journal på 1177.",
       "ja": "スウェーデンでは、1177で{自分|じぶん}のカルテを{読|よ}むことができます。"
      },
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -80,8 +97,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.journal.2",
+     "ja": "{日誌|にっし}、{記録|きろく}",
+     "defSv": "En bok där man skriver ner vad som händer, varje dag, till exempel på ett fartyg.",
+     "defJa": "{船|ふね}の{上|うえ}などで、{毎日|まいにち}{起|お}きたことを{書|か}く{帳面|ちょうめん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kaptenen skrev i journalen varje kväll.",
+       "ja": "{船長|せんちょう}は{毎晩|まいばん}{日誌|にっし}をつけました。"
+      }
+     ],
+     "labelSv": "anteckningar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ärftlig",
@@ -106,12 +146,24 @@
       {
        "sv": "Den här sjukdomen är ärftlig.",
        "ja": "この{病気|びょうき}は{遺伝性|いでんせい}です。"
+      },
+      {
+       "sv": "Risken är högre om sjukdomen är ärftlig i familjen.",
+       "ja": "その{病気|びょうき}が{家族|かぞく}に{遺伝|いでん}するものなら、リスクは{高|たか}くなります。"
       }
      ],
      "labelSv": "sjukdom",
      "explanation": {
       "sv": "Ärftlig betyder att något går från föräldrar till barn genom generna. Det kan vara sjukdomar, men också sådant som hårfärg eller längd. Läkaren frågar därför ofta om sjukdomar i familjen. Att en sjukdom är ärftlig betyder inte alltid att man får den, men risken kan vara högre.",
       "ja": "「ärftlig」は、{何|なに}かが{遺伝子|いでんし}を{通|とお}して{親|おや}から{子|こ}へ{受|う}け{継|つ}がれるという{意味|いみ}です。{病気|びょうき}だけでなく、{髪|かみ}の{色|いろ}や{身長|しんちょう}などもそうです。そのため、{医者|いしゃ}はよく{家族|かぞく}の{病気|びょうき}について{聞|き}きます。{病気|びょうき}が{遺伝性|いでんせい}でも、{必|かなら}ずかかるわけではありませんが、リスクが{高|たか}くなることがあります。"
+     },
+     "collocations": [
+      "en ärftlig sjukdom",
+      "ärftlig risk"
+     ],
+     "usageNote": {
+      "sv": "Ärftlig är ett lite formellt ord om gener. Ligga i släkten är vardagligt och betyder att många i familjen har något, utan att man säger varför.",
+      "ja": "「ärftlig」は{遺伝子|いでんし}についての{少|すこ}しかたい{言葉|ことば}です。「ligga i släkten」は{日常的|にちじょうてき}な{言|い}い{方|かた}で、{理由|りゆう}は{言|い}わずに、{家族|かぞく}の{多|おお}くが{何|なに}かをもっていることを{表|あらわ}します。"
      },
      "tags": [
       "hälsa",
@@ -187,6 +239,10 @@
       {
        "sv": "Högt blodtryck ligger i släkten.",
        "ja": "{高血圧|こうけつあつ}は{家系|かけい}に{多|おお}いです。"
+      },
+      {
+       "sv": "Hjärtproblem ligger i släkten på pappas sida.",
+       "ja": "{父|ちち}の{家系|かけい}には{心臓|しんぞう}の{病気|びょうき}が{多|おお}いです。"
       }
      ],
      "explanation": {
@@ -195,6 +251,14 @@
      },
      "frame": {
       "subject": "Det"
+     },
+     "collocations": [
+      "det ligger i släkten",
+      "ligga i släkten på mammas sida"
+     ],
+     "usageNote": {
+      "sv": "Ligga i släkten är vardagligt, medan ärftlig är ordet läkare använder om sådant som går i generna.",
+      "ja": "「ligga i släkten」は{日常的|にちじょうてき}な{言|い}い{方|かた}で、「ärftlig」は{遺伝子|いでんし}で{伝|つた}わるものについて{医者|いしゃ}が{使|つか}う{言葉|ことば}です。"
      },
      "tags": [
       "hälsa",
@@ -205,7 +269,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.barnsjukdom",
@@ -234,6 +302,11 @@
       }
      ],
      "labelSv": "sjukdom",
+     "explanation": {
+      "sv": "Barnsjukdomar är sjukdomar som de flesta förr fick när de var små, och som många bara får en gång. I dag skyddar vaccin mot många av dem.",
+      "ja": "「barnsjukdom」は、{昔|むかし}はほとんどの{人|ひと}が{小|ちい}さいころにかかり、{多|おお}くの{人|ひと}が{一度|いちど}しかかからない{病気|びょうき}です。{今|いま}はその{多|おお}くをワクチンで{防|ふせ}げます。"
+     },
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -281,7 +354,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-22"
+    "date": "2026-12-02"
    }
   },
   {
@@ -323,7 +396,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukhusvistelse",
@@ -349,11 +426,23 @@
       {
        "sv": "Efter en lång sjukhusvistelse fick han åka hem.",
        "ja": "{長|なが}い{入院|にゅういん}のあと、{彼|かれ}は{家|いえ}に{帰|かえ}れました。"
+      },
+      {
+       "sv": "Under sjukhusvistelsen fick hon besök av hela familjen.",
+       "ja": "{入院中|にゅういんちゅう}、{彼女|かのじょ}のところには{家族|かぞく}{全員|ぜんいん}がお{見舞|みま}いに{来|き}ました。"
       }
      ],
      "explanation": {
       "sv": "En sjukhusvistelse är den tid man bor på sjukhuset för att få vård, från dagen man kommer in tills man får åka hem. Ordet är lite formellt och används i vården och i försäkringar. I vardagen säger man oftare att man låg på sjukhus eller var inlagd.",
       "ja": "「sjukhusvistelse」は、{治療|ちりょう}のために{病院|びょういん}にいる{期間|きかん}、つまり{入院|にゅういん}した{日|ひ}から{退院|たいいん}する{日|ひ}までのことです。{少|すこ}しかたい{言葉|ことば}で、{医療|いりょう}や{保険|ほけん}の{分野|ぶんや}で{使|つか}います。{日常|にちじょう}では「låg på sjukhus（{病院|びょういん}にいた）」や「var inlagd（{入院|にゅういん}していた）」と{言|い}うことが{多|おお}いです。"
+     },
+     "collocations": [
+      "en lång sjukhusvistelse",
+      "efter sjukhusvistelsen"
+     ],
+     "usageNote": {
+      "sv": "Vara inlagd är verbet man använder i vardagen: Jag var inlagd i tre dagar. Sjukhusvistelse är substantivet för samma tid.",
+      "ja": "「vara inlagd」は{日常|にちじょう}で{使|つか}う{動詞|どうし}です：Jag var inlagd i tre dagar.（3{日間|みっかかん}{入院|にゅういん}していました）「sjukhusvistelse」は、{同|おな}じ{期間|きかん}を{表|あらわ}す{名詞|めいし}です。"
      },
      "tags": [
       "hälsa",
@@ -364,7 +453,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.genomgå",
@@ -391,6 +484,10 @@
       {
        "sv": "Han har genomgått två operationer.",
        "ja": "{彼|かれ}は2{回|かい}{手術|しゅじゅつ}を{受|う}けました。"
+      },
+      {
+       "sv": "Han måste genomgå en operation i knät.",
+       "ja": "{彼|かれ}は{膝|ひざ}の{手術|しゅじゅつ}を{受|う}けなければなりません。"
       }
      ],
      "register": "formal",
@@ -401,6 +498,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "usageNote": {
+      "sv": "Att bli opererad är vardagligt och handlar bara om operationer. Genomgå är formellt och kan gälla många saker, till exempel en behandling eller en utbildning.",
+      "ja": "「bli opererad」は{日常的|にちじょうてき}な{言葉|ことば}で、{手術|しゅじゅつ}だけについて{言|い}います。「genomgå」はかたい{言葉|ことば}で、{治療|ちりょう}や{研修|けんしゅう}など、いろいろなことに{使|つか}えます。"
+     },
      "tags": [
       "hälsa",
       "vård",
@@ -410,7 +511,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bli-opererad",
@@ -451,7 +556,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vaccinerad",
@@ -478,6 +587,10 @@
        "ja": "インフルエンザのワクチンは{接種|せっしゅ}していますか。"
       }
      ],
+     "explanation": {
+      "sv": "Den som är vaccinerad har fått en spruta eller droppar som skyddar mot en sjukdom. Man säger att man är vaccinerad mot en sjukdom.",
+      "ja": "「vaccinerad」は、{病気|びょうき}を{防|ふせ}ぐ{注射|ちゅうしゃ}や{薬|くすり}をもう{受|う}けていることです。「vaccinerad mot（～の{予防接種|よぼうせっしゅ}を{受|う}けた）」のように{言|い}います。"
+     },
      "tags": [
       "hälsa",
       "vård",
@@ -487,7 +600,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stående-medicin",
@@ -513,11 +630,23 @@
       {
        "sv": "Har du någon stående medicin?",
        "ja": "いつも{飲|の}んでいる{薬|くすり}はありますか。"
+      },
+      {
+       "sv": "Mormor har tre stående mediciner som hon tar varje morgon.",
+       "ja": "{祖母|そぼ}には{毎朝|まいあさ}{飲|の}む{常用薬|じょうようやく}が3つあります。"
       }
      ],
      "explanation": {
       "sv": "Stående medicin är medicin som man tar regelbundet under lång tid, till exempel mot högt blodtryck eller astma. Läkare och sjuksköterskor frågar nästan alltid om man har någon stående medicin, för nya mediciner kan påverka den. Det är bra att ha en lista över sina mediciner med sig.",
       "ja": "「stående medicin」は、{高血圧|こうけつあつ}や{喘息|ぜんそく}などのために、{長|なが}い{間|あいだ}{決|き}まって{飲|の}んでいる{薬|くすり}です。{新|あたら}しい{薬|くすり}が{影響|えいきょう}することがあるので、{医者|いしゃ}や{看護師|かんごし}はほとんど{必|かなら}ず{常用薬|じょうようやく}があるかどうかを{聞|き}きます。{自分|じぶん}の{薬|くすり}のリストを{持|も}っていくとよいでしょう。"
+     },
+     "collocations": [
+      "ha stående medicin",
+      "en lista över sin stående medicin"
+     ],
+     "usageNote": {
+      "sv": "Läkaren ber en ofta uppge sin stående medicin, så att en ny medicin inte blir farlig tillsammans med den.",
+      "ja": "{医者|いしゃ}は、{新|あたら}しい{薬|くすり}が{危|あぶ}なくならないように、よく{常用薬|じょうようやく}を{申告|しんこく}（uppge）するように{言|い}います。"
      },
      "tags": [
       "hälsa",
@@ -528,7 +657,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överkänslighet",
@@ -554,11 +687,23 @@
       {
        "sv": "Har du någon överkänslighet mot mediciner?",
        "ja": "{薬|くすり}の{過敏症|かびんしょう}はありますか。"
+      },
+      {
+       "sv": "Hon har en överkänslighet mot vissa mediciner.",
+       "ja": "{彼女|かのじょ}はある{種|しゅ}の{薬|くすり}に{過敏症|かびんしょう}があります。"
       }
      ],
      "explanation": {
       "sv": "Överkänslighet betyder att kroppen reagerar mer än vanligt på något. Det kan vara mat, damm, solljus eller vissa sorters medicin. Allergi är en sorts överkänslighet. I vården frågar man alltid om överkänslighet innan man ger medicin, för en stark reaktion kan vara farlig.",
       "ja": "「överkänslighet」は、{体|からだ}が{何|なに}かにふつう{以上|いじょう}に{反応|はんのう}することです。{食|た}べ{物|もの}・ほこり・{日光|にっこう}、あるいはある{種|しゅ}の{薬|くすり}が{原因|げんいん}になります。アレルギーも{過敏症|かびんしょう}の{一種|いっしゅ}です。{強|つよ}い{反応|はんのう}は{危険|きけん}なことがあるので、{医療機関|いりょうきかん}では{薬|くすり}を{出|だ}す{前|まえ}に{必|かなら}ず{過敏症|かびんしょう}について{聞|き}きます。"
+     },
+     "collocations": [
+      "överkänslighet mot penicillin",
+      "ha en överkänslighet"
+     ],
+     "usageNote": {
+      "sv": "En överkänslighet kan man ha hela livet, men en barnsjukdom får man oftast en gång när man är liten.",
+      "ja": "「överkänslighet」は{一生|いっしょう}{続|つづ}くこともありますが、「barnsjukdom（{子|こ}どもの{病気|びょうき}）」はたいてい{小|ちい}さいころに{一度|いちど}かかるものです。"
      },
      "tags": [
       "hälsa",
@@ -569,7 +714,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppge",
@@ -596,6 +745,10 @@
       {
        "sv": "Uppge alla mediciner som du tar.",
        "ja": "{飲|の}んでいる{薬|くすり}をすべて{書|か}いてください。"
+      },
+      {
+       "sv": "Han uppgav att han inte hade någon stående medicin.",
+       "ja": "{彼|かれ}は、{常用薬|じょうようやく}はないと{申告|しんこく}しました。"
       }
      ],
      "register": "formal",
@@ -606,6 +759,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "usageNote": {
+      "sv": "Man uppger till exempel sin stående medicin i en hälsodeklaration. Uppge är det man gör, och hälsodeklarationen är blanketten.",
+      "ja": "たとえば、{健康状態申告書|けんこうじょうたいしんこくしょ}（hälsodeklaration）に{常用薬|じょうようやく}（stående medicin）を{書|か}きます。「uppge」はすること、「hälsodeklaration」は{書類|しょるい}のことです。"
+     },
      "tags": [
       "hälsa",
       "vård",
@@ -615,7 +772,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frisk-och-kry",
@@ -638,6 +799,10 @@
        "ja": "{祖母|そぼ}は85{歳|さい}で、とても{元気|げんき}です。"
       }
      ],
+     "explanation": {
+      "sv": "Frisk och kry säger man om någon som mår mycket bra, ofta en gammal person eller någon som har varit sjuk. Det låter glatt och vänligt.",
+      "ja": "「frisk och kry」は、とても{元気|げんき}な{人|ひと}について{言|い}います。よくお{年寄|としよ}りや、{病気|びょうき}をしていた{人|ひと}に{使|つか}います。{明|あか}るく、やさしい{感|かん}じがします。"
+     },
      "tags": [
       "hälsa",
       "vård",
@@ -647,7 +812,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hälsodeklaration",
@@ -673,11 +842,23 @@
       {
        "sv": "Fyll i hälsodeklarationen i väntrummet.",
        "ja": "{待合室|まちあいしつ}で{問診票|もんしんひょう}に{記入|きにゅう}してください。"
+      },
+      {
+       "sv": "Innan man ger blod måste man fylla i en hälsodeklaration.",
+       "ja": "{献血|けんけつ}の{前|まえ}には、{健康状態申告書|けんこうじょうたいしんこくしょ}に{記入|きにゅう}しなければなりません。"
       }
      ],
      "explanation": {
       "sv": "En hälsodeklaration är en blankett med frågor om hur man mår, vilka sjukdomar man har haft, vilka mediciner man tar och om man är överkänslig mot något. Man fyller i den till exempel före en operation, när man ska ge blod eller när man tecknar en försäkring. Det är viktigt att svara ärligt.",
       "ja": "「hälsodeklaration」は、{体調|たいちょう}、かかったことのある{病気|びょうき}、{飲|の}んでいる{薬|くすり}、{何|なに}かへの{過敏症|かびんしょう}などについての{質問|しつもん}が{書|か}かれた{用紙|ようし}です。{手術|しゅじゅつ}の{前|まえ}、{献血|けんけつ}するとき、{保険|ほけん}に{入|はい}るときなどに{記入|きにゅう}します。{正直|しょうじき}に{答|こた}えることが{大切|たいせつ}です。"
+     },
+     "collocations": [
+      "fylla i en hälsodeklaration",
+      "svara ärligt på hälsodeklarationen"
+     ],
+     "usageNote": {
+      "sv": "I en hälsodeklaration ska man uppge hur man mår. Den fyller patienten i själv, medan journalen skrivs av personalen.",
+      "ja": "「hälsodeklaration」には、{自分|じぶん}の{健康状態|けんこうじょうたい}を{申告|しんこく}（uppge）します。これは{患者|かんじゃ}が{自分|じぶん}で{書|か}きますが、「journal（カルテ）」は{医療|いりょう}スタッフが{書|か}きます。"
      },
      "tags": [
       "hälsa",
@@ -688,7 +869,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

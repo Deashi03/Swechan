@@ -23,6 +23,10 @@
       {
        "sv": "Hon är glad och utåtriktad.",
        "ja": "{彼女|かのじょ}は{明|あか}るく{社交的|しゃこうてき}です。"
+      },
+      {
+       "sv": "Hon är utåtriktad och har lätt att få nya vänner.",
+       "ja": "{彼女|かのじょ}は{外向的|がいこうてき}で、すぐに{新|あたら}しい{友達|ともだち}ができます。"
       }
      ],
      "explanation": {
@@ -32,11 +36,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "vara utåtriktad",
+      "en utåtriktad person",
+      "utåtriktad och glad"
+     ],
+     "usageNote": {
+      "sv": "Utåtriktad och extrovert betyder nästan samma sak, men extrovert låter mer som ett ord från psykologin. Social och sällskaplig handlar om att man tycker om att vara med andra. Att ta plats betyder att synas och höras mycket, och det gör inte alla som är utåtriktade.",
+      "ja": "utåtriktad と extrovert はほぼ{同|おな}じ{意味|いみ}ですが、extrovert は{心理学|しんりがく}の{言葉|ことば}のように{聞|き}こえます。social と sällskaplig は、{人|ひと}といるのが{好|す}きなことを{表|あらわ}します。ta plats する{人|ひと}は{目立|めだ}ち、よく{声|こえ}が{聞|き}こえますが、utåtriktad な{人|ひと}がみんなそうだとは{限|かぎ}りません。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.social",
@@ -66,6 +83,11 @@
      "tags": [
       "personlighet"
      ],
+     "order": 1,
+     "explanation": {
+      "sv": "Om en person säger man att den är social när den gärna träffar andra, pratar och går på fester. Motsatsen kan vara att man helst är ensam.",
+      "ja": "{人|ひと}について social と{言|い}うのは、{人|ひと}に{会|あ}ったり、{話|はな}したり、パーティーに{行|い}ったりするのが{好|す}きなときです。{反対|はんたい}は、ひとりでいるほうが{好|す}きなことです。"
+     },
      "quality": {
       "status": "ai-draft"
      },
@@ -84,11 +106,16 @@
       }
      ],
      "labelSv": "samhälle",
+     "order": 2,
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.småprata",
@@ -127,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reserverad",
@@ -152,6 +183,10 @@
       {
        "sv": "Han verkar reserverad men är mycket snäll.",
        "ja": "{彼|かれ}は{控|ひか}えめに{見|み}えますが、とても{親切|しんせつ}です。"
+      },
+      {
+       "sv": "Han verkade reserverad, men han var bara trött.",
+       "ja": "{彼|かれ}はよそよそしく{見|み}えましたが、ただ{疲|つか}れていただけでした。"
       }
      ],
      "explanation": {
@@ -161,11 +196,45 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "om person",
+     "order": 1,
+     "collocations": [
+      "vara reserverad",
+      "lite reserverad",
+      "reserverad mot nya människor"
+     ],
+     "usageNote": {
+      "sv": "Den som är reserverad visar inte så mycket av sina känslor i början. Att hålla sig i bakgrunden är att inte vilja synas i en grupp, och den som är tillbakadragen undviker andra mer.",
+      "ja": "reserverad な{人|ひと}は、{最初|さいしょ}はあまり{気持|きも}ちを{見|み}せません。hålla sig i bakgrunden は{集団|しゅうだん}の{中|なか}で{目立|めだ}ちたくないことで、tillbakadragen な{人|ひと}はもっと{人|ひと}を{避|さ}けます。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.reserverad.2",
+     "ja": "{予約|よやく}された、{確保|かくほ}された",
+     "defSv": "Som någon har bokat eller fått, så att andra inte kan ta det.",
+     "defJa": "{誰|だれ}かが{予約|よやく}した、または{取|と}っておいてもらったので、ほかの{人|ひと}が{使|つか}えない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bordet vid fönstret är reserverat.",
+       "ja": "{窓際|まどぎわ}のテーブルは{予約席|よやくせき}です。"
+      }
+     ],
+     "labelSv": "bokad",
+     "order": 2,
+     "level": "B1",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blyg",
@@ -199,7 +268,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.introvert",
@@ -224,6 +297,10 @@
       {
        "sv": "Jag är introvert och behöver vara ensam ibland.",
        "ja": "{私|わたし}は{内向的|ないこうてき}なので、ときどきひとりになる{必要|ひつよう}があります。"
+      },
+      {
+       "sv": "Många introverta personer behöver vara ensamma efter en fest.",
+       "ja": "{内向的|ないこうてき}な{人|ひと}の{多|おお}くは、パーティーのあとでひとりになる{必要|ひつよう}があります。"
       }
      ],
      "explanation": {
@@ -233,11 +310,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "vara introvert",
+      "en introvert person",
+      "introvert och lugn"
+     ],
+     "usageNote": {
+      "sv": "Introvert handlar om var man får energi. En introvert person kan vara glad och prata mycket med vänner, men är inte alltid tystlåten. En ensamvarg vill helst vara ensam nästan hela tiden.",
+      "ja": "introvert は、どこからエネルギーを{得|え}るかについての{言葉|ことば}です。introvert な{人|ひと}も{友達|ともだち}とは{楽|たの}しくたくさん{話|はな}すことがあり、いつも tystlåten（{無口|むくち}）とは{限|かぎ}りません。ensamvarg はほとんどいつもひとりでいたい{人|ひと}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.extrovert",
@@ -262,6 +352,10 @@
       {
        "sv": "Extroverta personer tycker ofta om fester.",
        "ja": "{外向的|がいこうてき}な{人|ひと}はたいていパーティーが{好|す}きです。"
+      },
+      {
+       "sv": "Hon är mer extrovert än sin syster.",
+       "ja": "{彼女|かのじょ}はお{姉|ねえ}さんより{外向的|がいこうてき}です。"
       }
      ],
      "explanation": {
@@ -271,11 +365,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "vara extrovert",
+      "en extrovert person",
+      "extrovert och social"
+     ],
+     "usageNote": {
+      "sv": "Extrovert och utåtriktad betyder nästan samma sak, men extrovert kommer från psykologin. Social och sällskaplig är vardagligare ord om att tycka om andra människor. Att ta plats är något man gör, inte något man är.",
+      "ja": "extrovert と utåtriktad はほぼ{同|おな}じ{意味|いみ}ですが、extrovert は{心理学|しんりがく}から{来|き}た{言葉|ことば}です。social と sällskaplig は、{人|ひと}が{好|す}きなことを{表|あらわ}す、もっと{日常的|にちじょうてき}な{言葉|ことば}です。ta plats は{性格|せいかく}ではなく、することを{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-plats",
@@ -302,6 +409,10 @@
       {
        "sv": "Hon vågar ta plats på möten.",
        "ja": "{彼女|かのじょ}は{会議|かいぎ}で{堂々|どうどう}と{発言|はつげん}します。"
+      },
+      {
+       "sv": "Hon vågade äntligen ta plats på mötet.",
+       "ja": "{彼女|かのじょ}はやっと{会議|かいぎ}で{思|おも}い{切|き}って{発言|はつげん}しました。"
       }
      ],
      "explanation": {
@@ -314,11 +425,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ta plats i en grupp",
+      "ta mycket plats",
+      "våga ta plats"
+     ],
+     "usageNote": {
+      "sv": "Ta plats är något man gör i en viss grupp. Utåtriktad och extrovert beskriver hur en person är, och den som är utåtriktad tar inte alltid plats.",
+      "ja": "ta plats は、ある{集団|しゅうだん}の{中|なか}ですることです。utåtriktad と extrovert は{人|ひと}の{性格|せいかく}を{表|あらわ}し、utåtriktad な{人|ひと}がいつも ta plats するわけではありません。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pratsam",
@@ -348,11 +472,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "Pratsam är oftast ett vänligt ord: en pratsam person har lätt att prata med andra. Om någon pratar för mycket kan man säga att den är lite för pratsam.",
+      "ja": "pratsam はたいてい{好意的|こういてき}な{言葉|ことば}で、pratsam な{人|ひと}はほかの{人|ひと}と{気軽|きがる}に{話|はな}せます。{話|はな}しすぎる{人|ひと}には「ちょっとおしゃべりすぎる」と{言|い}えます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sällskaplig",
@@ -382,11 +514,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "En sällskaplig person är trevlig att ha med sig, till exempel på en resa eller en fest. Ordet är lite mer formellt än social.",
+      "ja": "sällskaplig な{人|ひと}は、たとえば{旅行|りょこう}やパーティーで、{一緒|いっしょ}にいて{楽|たの}しい{人|ひと}です。social より{少|すこ}し{改|あらた}まった{言葉|ことば}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-sig-i-bakgrunden",
@@ -413,6 +553,10 @@
       {
        "sv": "Han håller sig gärna i bakgrunden på fester.",
        "ja": "{彼|かれ}はパーティーでは{目立|めだ}たないようにしています。"
+      },
+      {
+       "sv": "På festen höll han sig i bakgrunden hela kvällen.",
+       "ja": "パーティーで、{彼|かれ}は{一晩中|ひとばんじゅう}{目立|めだ}たないようにしていました。"
       }
      ],
      "explanation": {
@@ -425,11 +569,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "hålla sig i bakgrunden",
+      "gärna hålla sig i bakgrunden"
+     ],
+     "usageNote": {
+      "sv": "Hålla sig i bakgrunden är något man gör i en viss situation. Reserverad och tillbakadragen beskriver hur en person brukar vara.",
+      "ja": "hålla sig i bakgrunden は、ある{場面|ばめん}ですることです。reserverad と tillbakadragen は、その{人|ひと}がふだんどうであるかを{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tystlåten",
@@ -459,11 +615,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "Den som är tystlåten säger inte så mycket, men behöver inte vara blyg eller rädd. Många tystlåtna personer lyssnar mycket.",
+      "ja": "tystlåten な{人|ひと}はあまり{話|はな}しませんが、{恥|は}ずかしがりや{怖|こわ}がりとは{限|かぎ}りません。tystlåten な{人|ひと}の{多|おお}くは、よく{人|ひと}の{話|はなし}を{聞|き}きます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillbakadragen",
@@ -488,6 +652,10 @@
       {
        "sv": "Efter flytten blev hon mer tillbakadragen.",
        "ja": "{引|ひ}っ{越|こ}したあと、{彼女|かのじょ}はより{人付|ひとづ}き{合|あ}いを{避|さ}けるようになりました。"
+      },
+      {
+       "sv": "Efter flytten blev han mer tillbakadragen.",
+       "ja": "{引|ひ}っ{越|こ}しのあと、{彼|かれ}はもっと{人付|ひとづ}き{合|あ}いを{避|さ}けるようになりました。"
       }
      ],
      "explanation": {
@@ -497,11 +665,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "leva tillbakadraget",
+      "tillbakadragen och tyst",
+      "bli tillbakadragen"
+     ],
+     "usageNote": {
+      "sv": "Tillbakadragen är starkare än reserverad: man undviker andra människor. Att hålla sig i bakgrunden gör man i en viss grupp.",
+      "ja": "tillbakadragen は reserverad より{強|つよ}く、{人|ひと}を{避|さ}けることです。hålla sig i bakgrunden は、ある{集団|しゅうだん}の{中|なか}ですることです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ensamvarg",
@@ -527,6 +708,10 @@
       {
        "sv": "Han har alltid varit en ensamvarg.",
        "ja": "{彼|かれ}はずっと{一匹狼|いっぴきおおかみ}でした。"
+      },
+      {
+       "sv": "Han har alltid varit en ensamvarg och trivs bäst i skogen.",
+       "ja": "{彼|かれ}はずっと{一匹狼|いっぴきおおかみ}で、{森|もり}にいるのがいちばん{好|す}きです。"
       }
      ],
      "explanation": {
@@ -536,11 +721,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "en riktig ensamvarg",
+      "vara en ensamvarg"
+     ],
+     "usageNote": {
+      "sv": "En ensamvarg vill helst vara ensam. En introvert person behöver vara ensam ibland, men tycker ofta om att träffa vänner.",
+      "ja": "ensamvarg はひとりでいるのが{好|す}きな{人|ひと}です。introvert な{人|ひと}も、ときどきひとりになる{必要|ひつよう}がありますが、{友達|ともだち}に{会|あ}うのが{好|す}きなことも{多|おお}いです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.umgås",
@@ -579,7 +776,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

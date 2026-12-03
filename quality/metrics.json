@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 1613,
-  "B2+ med ett exempel": 4737,
-  "B2+ utan användningsuppgift": 4440,
-  "abstrakt B1 utan förklaring": 912,
+  "B2+ förväxlingsord som inte nämns": 543,
+  "B2+ med ett exempel": 4151,
+  "B2+ utan användningsuppgift": 3890,
+  "abstrakt B1 utan förklaring": 603,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 716,
+  "beskrivning som bara räknar upp orden": 632,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 81,
+  "ord med animation": 79,
   "ord utan bild": 0,
   "planerad animation saknas": 46,
-  "poster med flera betydelser": 549,
+  "poster med flera betydelser": 502,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2030
+  "verb och processord utan animation": 1608
  },
  "exceptions": [
   {
@@ -324,16 +324,72 @@
   {
    "date": "2026-12-03",
    "metric": "ord med animation",
-   "reason": "B6 R04-A01 och R04-A02 lämnar äldre-omfånget",
+   "reason": "B6 R02-A02 lämnar äldre-omfånget",
+   "from": 474,
+   "to": 473
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A02 lämnar äldre-omfånget",
+   "from": 866,
+   "to": 858
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R02-A03 lämnar äldre-omfånget",
+   "from": 125,
+   "to": 123
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A03 lämnar äldre-omfånget",
+   "from": 702,
+   "to": 664
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R02-A02 och R02-A03 lämnar äldre-omfånget (efter synk med main)",
+   "from": 107,
+   "to": 105
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A02 och R02-A03 lämnar äldre-omfånget (efter synk med main)",
+   "from": 652,
+   "to": 611
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R02-A02 och R02-A03 (synk 18:25)",
    "from": 90,
-   "to": 81
+   "to": 88
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A02 och R02-A03 (synk 18:25)",
+   "from": 621,
+   "to": 578
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R04-A01 och R04-A02 lämnar äldre-omfånget",
+   "from": 88,
+   "to": 79
   },
   {
    "date": "2026-12-03",
    "metric": "poster med flera betydelser",
    "reason": "B6 R04-A01 och R04-A02 lämnar äldre-omfånget",
-   "from": 621,
-   "to": 549
+   "from": 578,
+   "to": 502
   }
  ]
 }

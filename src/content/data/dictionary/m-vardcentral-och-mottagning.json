@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mottagning",
@@ -63,6 +67,8 @@
        "ja": "{外来|がいらい}は2{階|かい}にあります。"
       }
      ],
+     "labelSv": "vård",
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -71,8 +77,50 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.mottagning.2",
+     "ja": "（{電波|でんぱ}の）{受信|じゅしん}",
+     "defSv": "Hur bra en mobil eller en radio tar emot signaler.",
+     "defJa": "{携帯電話|けいたいでんわ}やラジオが、どのくらいよく{電波|でんぱ}を{受|う}けるか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag har dålig mottagning här ute i skogen.",
+       "ja": "この{森|もり}の{中|なか}は{電波|でんぱ}が{悪|わる}いです。"
+      }
+     ],
+     "labelSv": "mobil",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.mottagning.3",
+     "ja": "{歓迎会|かんげいかい}、レセプション",
+     "defSv": "En fest där man tar emot gäster, ofta stående med något att dricka.",
+     "defJa": "{客|きゃく}を{迎|むか}えるパーティー。たいてい{立|た}ったまま{飲|の}み{物|もの}を{飲|の}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter bröllopet var det mottagning med mat och dryck.",
+       "ja": "{結婚式|けっこんしき}のあと、{食|た}べ{物|もの}と{飲|の}み{物|もの}が{出|で}るレセプションがありました。"
+      }
+     ],
+     "labelSv": "fest",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öppettider",
@@ -109,7 +157,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.väntrum",
@@ -172,7 +224,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19"
+    "date": "2026-12-02"
    }
   },
   {
@@ -214,7 +266,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.patientavgift",
@@ -240,11 +296,24 @@
       {
        "sv": "Patientavgiften är 200 kronor.",
        "ja": "{診察料|しんさつりょう}は200クローナです。"
+      },
+      {
+       "sv": "Barn under 18 år betalar ingen patientavgift.",
+       "ja": "18{歳|さい}{未満|みまん}の{子|こ}どもは{患者負担金|かんじゃふたんきん}を{払|はら}いません。"
       }
      ],
      "explanation": {
       "sv": "Patientavgift är den summa som patienten själv betalar för ett besök i vården. Resten betalas med skatt. Hur mycket det kostar beror på var i Sverige man bor och vilken sorts besök det är. Barn och unga under 18 år betalar oftast ingenting, och för gamla finns det ibland lägre avgifter.",
       "ja": "「patientavgift」は、{医療|いりょう}を{受|う}けたときに{患者|かんじゃ}が{自分|じぶん}で{払|はら}う{金額|きんがく}です。{残|のこ}りは{税金|ぜいきん}でまかなわれます。{金額|きんがく}は{住|す}んでいる{地域|ちいき}や{受診|じゅしん}の{種類|しゅるい}によって{違|ちが}います。18{歳|さい}{未満|みまん}の{子|こ}どもや{若者|わかもの}はたいてい{無料|むりょう}で、{高齢者|こうれいしゃ}は{安|やす}くなる{場合|ばあい}もあります。"
+     },
+     "collocations": [
+      "betala patientavgift",
+      "patientavgiften är …",
+      "ingen patientavgift för barn"
+     ],
+     "usageNote": {
+      "sv": "Patientavgift är det man betalar för varje besök. Frikort får man när man har betalat tillräckligt många patientavgifter, och då blir resten av besöken gratis.",
+      "ja": "「patientavgift」は{受診|じゅしん}のたびに{払|はら}うお{金|かね}です。「frikort」は{患者負担金|かんじゃふたんきん}を{十分|じゅうぶん}に{払|はら}ったともらえるもので、そのあとの{受診|じゅしん}は{無料|むりょう}になります。"
      },
      "tags": [
       "hälsa",
@@ -255,7 +324,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frikort",
@@ -281,11 +354,24 @@
       {
        "sv": "Med frikort behöver hon inte betala.",
        "ja": "{免除|めんじょ}カードがあるので、{彼女|かのじょ}は{払|はら}う{必要|ひつよう}がありません。"
+      },
+      {
+       "sv": "När hon fick frikort i maj blev resten av årets besök gratis.",
+       "ja": "5{月|がつ}に{免除|めんじょ}カードをもらったので、その{年|とし}の{残|のこ}りの{受診|じゅしん}は{無料|むりょう}になりました。"
       }
      ],
      "explanation": {
       "sv": "I Sverige finns ett tak för hur mycket man betalar för vården på ett år. När man har betalat upp till taket, lite mer än tusen kronor, får man ett frikort. Då är resten av besöken gratis i tolv månader från det första besöket. Det gör att den som är sjuk ofta inte behöver betala hur mycket som helst.",
       "ja": "スウェーデンでは、1{年間|ねんかん}に{払|はら}う{医療費|いりょうひ}に{上限|じょうげん}があります。{上限|じょうげん}（{千|せん}クローナあまり）まで{払|はら}うと「frikort」がもらえ、{最初|さいしょ}の{受診|じゅしん}から12か{月|げつ}の{間|あいだ}、それ{以降|いこう}の{受診|じゅしん}は{無料|むりょう}になります。そのため、{病気|びょうき}がちな{人|ひと}でも{際限|さいげん}なく{払|はら}う{必要|ひつよう}はありません。"
+     },
+     "collocations": [
+      "få frikort",
+      "ha frikort",
+      "frikortet gäller i ett år"
+     ],
+     "usageNote": {
+      "sv": "Frikort är inte en avgift, utan ett bevis på att man har betalat. Patientavgift är det man betalar innan man har fått frikort.",
+      "ja": "「frikort」は{料金|りょうきん}ではなく、もう{払|はら}ったという{証明|しょうめい}です。「patientavgift」は、{免除|めんじょ}カードをもらうまでに{払|はら}うお{金|かね}です。"
      },
      "tags": [
       "hälsa",
@@ -296,7 +382,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjuksköterska",
@@ -333,7 +423,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allmänläkare",
@@ -359,11 +453,23 @@
       {
        "sv": "Allmänläkaren skickar dig vidare om det behövs.",
        "ja": "{必要|ひつよう}なら{一般医|いっぱんい}がほかの{医者|いしゃ}を{紹介|しょうかい}します。"
+      },
+      {
+       "sv": "På vårdcentralen arbetar fyra allmänläkare.",
+       "ja": "その{診療所|しんりょうじょ}では4{人|にん}の{一般医|いっぱんい}が{働|はたら}いています。"
       }
      ],
      "explanation": {
       "sv": "En allmänläkare är bra på att träffa patienter med alla möjliga besvär. Han eller hon arbetar oftast på en vårdcentral och är den man träffar först. Allmänläkaren kan behandla det mesta själv och skickar annars patienten vidare till en läkare som kan mer om just det problemet.",
       "ja": "「allmänläkare」は、あらゆる{種類|しゅるい}の{症状|しょうじょう}を{持|も}つ{患者|かんじゃ}を{診|み}る{専門家|せんもんか}です。たいてい{診療所|しんりょうじょ}で{働|はたら}き、{最初|さいしょ}に{会|あ}う{医者|いしゃ}です。ほとんどのことは{自分|じぶん}で{治療|ちりょう}し、そうでなければその{問題|もんだい}にもっと{詳|くわ}しい{医者|いしゃ}に{患者|かんじゃ}を{紹介|しょうかい}します。"
+     },
+     "collocations": [
+      "träffa en allmänläkare",
+      "specialist i allmänmedicin"
+     ],
+     "usageNote": {
+      "sv": "En allmänläkare är en person, medan ett läkarbesök är det man gör när man går till läkaren. Vid ett läkarbesök på vårdcentralen träffar man oftast en allmänläkare.",
+      "ja": "「allmänläkare」は{人|ひと}のことで、「läkarbesök」は{医者|いしゃ}に{行|い}くことです。{診療所|しんりょうじょ}で{受診|じゅしん}すると、たいてい{一般医|いっぱんい}に{会|あ}います。"
      },
      "tags": [
       "hälsa",
@@ -374,7 +480,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.listad",
@@ -399,12 +509,23 @@
       {
        "sv": "Jag är listad på vårdcentralen i Norrby.",
        "ja": "{私|わたし}はノルビーの{診療所|しんりょうじょ}に{登録|とうろく}しています。"
+      },
+      {
+       "sv": "Hon listade sig på en ny vårdcentral när hon flyttade.",
+       "ja": "{彼女|かのじょ}は{引|ひ}っ{越|こ}したとき、{新|あたら}しい{診療所|しんりょうじょ}に{登録|とうろく}しました。"
       }
      ],
      "explanation": {
       "sv": "I Sverige är man listad på en vårdcentral. Det betyder att just den vårdcentralen har ansvar för en och att man i första hand går dit. Man kan själv välja vårdcentral och byta om man vill, ofta på webben. Om man inte väljer, blir man listad på en vårdcentral nära där man bor.",
       "ja": "スウェーデンでは、{誰|だれ}もがどこかの{診療所|しんりょうじょ}に{登録|とうろく}（listad）されています。その{診療所|しんりょうじょ}が{自分|じぶん}に{責任|せきにん}を{持|も}ち、まずそこに{行|い}くという{意味|いみ}です。{診療所|しんりょうじょ}は{自分|じぶん}で{選|えら}べて、ウェブなどで{変更|へんこう}もできます。{選|えら}ばなければ、{住|す}んでいる{所|ところ}の{近|ちか}くの{診療所|しんりょうじょ}に{登録|とうろく}されます。"
      },
+     "collocations": [
+      "vara listad på en vårdcentral",
+      "lista sig på en vårdcentral",
+      "byta vårdcentral"
+     ],
+     "labelSv": "vården",
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -413,8 +534,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.listad.2",
+     "ja": "（{株式|かぶしき}が）{上場|じょうじょう}している",
+     "defSv": "Om ett företag: som har aktier som köps och säljs på börsen.",
+     "defJa": "（{会社|かいしゃ}が）{株|かぶ}を{証券取引所|しょうけんとりひきじょ}で{売|う}り{買|か}いされている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Företaget är listat på börsen i Stockholm.",
+       "ja": "その{会社|かいしゃ}はストックホルムの{証券取引所|しょうけんとりひきじょ}に{上場|じょうじょう}しています。"
+      }
+     ],
+     "labelSv": "börsen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.barnavårdscentral",
@@ -440,12 +584,21 @@
       {
        "sv": "Vi går till barnavårdscentralen när bebisen är en månad.",
        "ja": "{赤|あか}ちゃんが1か{月|げつ}になったら{乳幼児健診|にゅうようじけんしん}センターに{行|い}きます。"
+      },
+      {
+       "sv": "På BVC vägde de bebisen och gav henne vaccin.",
+       "ja": "BVCで{赤|あか}ちゃんの{体重|たいじゅう}を{量|はか}り、ワクチンを{打|う}ちました。"
       }
      ],
      "explanation": {
       "sv": "Barnavårdscentralen, som nästan alla kallar BVC, är gratis för alla barn i Sverige från födseln tills de börjar skolan. Där väger och mäter man barnet, ger vaccin och pratar med föräldrarna om mat, sömn och utveckling. Det finns ofta också grupper där nya föräldrar kan träffa varandra.",
       "ja": "「barnavårdscentral」は、ほとんどの{人|ひと}が「BVC」と{呼|よ}ぶ{施設|しせつ}で、スウェーデンの{子|こ}どもは{生|う}まれてから{学校|がっこう}に{入|はい}るまで{無料|むりょう}で{利用|りよう}できます。{子|こ}どもの{体重|たいじゅう}や{身長|しんちょう}を{測|はか}り、ワクチンを{打|う}ち、{食事|しょくじ}・{睡眠|すいみん}・{発達|はったつ}について{親|おや}と{話|はな}します。{新|あたら}しい{親|おや}どうしが{会|あ}えるグループもよくあります。"
      },
+     "collocations": [
+      "gå till barnavårdscentralen",
+      "BVC",
+      "sjuksköterskan på BVC"
+     ],
      "tags": [
       "hälsa",
       "vård",
@@ -455,7 +608,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jourcentral",
@@ -481,11 +638,23 @@
       {
        "sv": "På lördagen fick vi åka till jourcentralen.",
        "ja": "{土曜日|どようび}だったので、{夜間|やかん}・{休日診療所|きゅうじつしんりょうじょ}に{行|い}かなければなりませんでした。"
+      },
+      {
+       "sv": "Jourcentralen har öppet till klockan nio på kvällen.",
+       "ja": "{夜間|やかん}・{休日|きゅうじつ}{診療所|しんりょうじょ}は{夜|よる}9{時|じ}まで{開|あ}いています。"
       }
      ],
      "explanation": {
       "sv": "En jourcentral tar emot patienter när den vanliga vårdcentralen är stängd, till exempel på kvällen, på helger och på röda dagar. Dit går man med besvär som inte kan vänta till nästa vardag men som inte är så allvarliga att man behöver akuten. Det är bra att ringa 1177 först.",
       "ja": "「jourcentral」は、ふつうの{診療所|しんりょうじょ}が{閉|し}まっている{夜|よる}・{週末|しゅうまつ}・{祝日|しゅくじつ}に{患者|かんじゃ}を{受|う}け{入|い}れる{所|ところ}です。{次|つぎ}の{平日|へいじつ}まで{待|ま}てないけれど、{救急|きゅうきゅう}に{行|い}くほど{深刻|しんこく}ではない{症状|しょうじょう}のときに{行|い}きます。まず1177に{電話|でんわ}するとよいでしょう。"
+     },
+     "collocations": [
+      "åka till jourcentralen",
+      "jourcentralen har öppet på helgen"
+     ],
+     "usageNote": {
+      "sv": "Jourcentralen är till för besvär som inte kan vänta, men akuten är till för den som är svårt sjuk eller skadad. Man ringer gärna 1177 först.",
+      "ja": "「jourcentral」は{待|ま}てない{症状|しょうじょう}のための{所|ところ}ですが、「akuten（{救急|きゅうきゅう}）」は{重|おも}い{病気|びょうき}やけがの{人|ひと}のための{所|ところ}です。まず1177に{電話|でんわ}するとよいでしょう。"
      },
      "tags": [
       "hälsa",
@@ -496,7 +665,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.akutmottagning",
@@ -533,7 +706,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.akuten",
@@ -575,7 +752,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.läkarbesök",
@@ -612,7 +793,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

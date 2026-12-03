@@ -33,6 +33,10 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "Karaktär handlar om hur en person är inuti, inte hur den ser ut. Man säger att någon har stark karaktär när den står för sina åsikter.",
+      "ja": "karaktär は、{見|み}た{目|め}ではなく、{人|ひと}の{内面|ないめん}についての{言葉|ことば}です。{自分|じぶん}の{意見|いけん}をしっかり{持|も}っている{人|ひと}を「{芯|しん}が{強|つよ}い」（har stark karaktär）と{言|い}います。"
+     },
      "quality": {
       "status": "ai-draft"
      },
@@ -91,7 +95,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-25"
+    "date": "2026-12-02"
    }
   },
   {
@@ -123,11 +127,39 @@
      "tags": [
       "personlighet"
      ],
+     "order": 1,
+     "explanation": {
+      "sv": "Personlighet är allt som gör en person speciell, till exempel om den är lugn, rolig eller blyg. Man kan ha en stark eller en glad personlighet.",
+      "ja": "personlighet は、たとえば{落|お}ち{着|つ}いている、おもしろい、{恥|は}ずかしがりなど、その{人|ひと}を{特別|とくべつ}にするすべてのものです。{強|つよ}い{個性|こせい}や{明|あか}るい{個性|こせい}を{持|も}つことができます。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.personlighet.2",
+     "ja": "{有名人|ゆうめいじん}、{名士|めいし}",
+     "defSv": "En känd person som många vet vem det är.",
+     "defJa": "{多|おお}くの{人|ひと}が{知|し}っている{有名|ゆうめい}な{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en känd personlighet i stan.",
+       "ja": "{彼女|かのじょ}は{町|まち}の{有名人|ゆうめいじん}です。"
+      }
+     ],
+     "labelSv": "känd person",
+     "order": 2,
+     "level": "B2",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.personlighetsdrag",
@@ -153,6 +185,10 @@
       {
        "sv": "Envishet är ett av hans tydligaste personlighetsdrag.",
        "ja": "{頑固|がんこ}さは{彼|かれ}のいちばん{目立|めだ}つ{性格|せいかく}の{特徴|とくちょう}です。"
+      },
+      {
+       "sv": "Att hon är så glad är hennes bästa personlighetsdrag.",
+       "ja": "いつも{明|あか}るいことが、{彼女|かのじょ}のいちばんいい{性格|せいかく}の{特徴|とくちょう}です。"
       }
      ],
      "explanation": {
@@ -162,11 +198,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ett typiskt personlighetsdrag",
+      "positiva personlighetsdrag",
+      "ha ett personlighetsdrag"
+     ],
+     "usageNote": {
+      "sv": "Ett personlighetsdrag är en enda del, till exempel att man är envis. Karaktär och personlighet är helheten.",
+      "ja": "personlighetsdrag は、たとえば{頑固|がんこ}であることのような、{一|ひと}つの{部分|ぶぶん}です。karaktär と personlighet は{全体|ぜんたい}を{表|あらわ}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flitig",
@@ -196,11 +245,40 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "arbetar mycket",
+     "order": 1,
+     "explanation": {
+      "sv": "En flitig elev gör alltid läxorna, och en flitig kollega arbetar hårt. Ordet är positivt och vanligt i omdömen.",
+      "ja": "flitig な{生徒|せいと}はいつも{宿題|しゅくだい}をし、flitig な{同僚|どうりょう}は{一生懸命|いっしょうけんめい}{働|はたら}きます。いい{意味|いみ}の{言葉|ことば}で、{評価|ひょうか}によく{使|つか}われます。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.flitig.2",
+     "ja": "しばしば{利用|りよう}する、よく{行|い}く",
+     "defSv": "Som gör något ofta, till exempel besöker ett ställe.",
+     "defJa": "たとえばある{場所|ばしょ}をよく{訪|おとず}れるなど、{何|なに}かをしばしばする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är en flitig gäst på biblioteket.",
+       "ja": "{彼|かれ}は{図書館|としょかん}によく{来|く}る{人|ひと}です。"
+      }
+     ],
+     "labelSv": "ofta",
+     "order": 2,
+     "level": "B2",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hederlig",
@@ -225,6 +303,10 @@
       {
        "sv": "Han är en hederlig man.",
        "ja": "{彼|かれ}は{誠実|せいじつ}な{男性|だんせい}です。"
+      },
+      {
+       "sv": "Han har levt ett hederligt liv.",
+       "ja": "{彼|かれ}は{誠実|せいじつ}な{人生|じんせい}を{送|おく}ってきました。"
       }
      ],
      "explanation": {
@@ -234,11 +316,45 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "ärlig",
+     "order": 1,
+     "collocations": [
+      "en hederlig människa",
+      "hederligt arbete",
+      "tjäna pengar på ett hederligt sätt"
+     ],
+     "usageNote": {
+      "sv": "Hederlig är motsatsen till oärlig, men låter lite högtidligare än ärlig. Man säger ofta hederligt arbete.",
+      "ja": "hederlig は oärlig の{反対|はんたい}ですが、ärlig（{正直|しょうじき}な）より{少|すこ}し{改|あらた}まって{聞|き}こえます。「まじめな{仕事|しごと}」（hederligt arbete）とよく{言|い}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.hederlig.2",
+     "ja": "まずまずの、まともな",
+     "defSv": "Som är bra nog, utan att vara fantastisk.",
+     "defJa": "すばらしくはないが、{十分|じゅうぶん}よい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget spelade en hederlig match.",
+       "ja": "チームはまずまずの{試合|しあい}をしました。"
+      }
+     ],
+     "labelSv": "bra nog",
+     "order": 2,
+     "level": "C1",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lat",
@@ -272,7 +388,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oärlig",
@@ -302,11 +422,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "En oärlig person säger inte sanningen eller följer inte reglerna, till exempel på ett prov eller med pengar. Motsatsen är ärlig eller hederlig.",
+      "ja": "oärlig な{人|ひと}は、たとえば{試験|しけん}やお{金|かね}のことで、{本当|ほんとう}のことを{言|い}わなかったり、ルールを{守|まも}らなかったりします。{反対|はんたい}は ärlig または hederlig です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stark-sida",
@@ -337,11 +465,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "När man söker jobb får man ofta frågan: Vilka är dina starka sidor? Man svarar med det man är bra på, till exempel att man är noggrann.",
+      "ja": "{仕事|しごと}に{応募|おうぼ}するとき、よく「あなたの{長所|ちょうしょ}は{何|なん}ですか」と{聞|き}かれます。たとえば{几帳面|きちょうめん}であるなど、{自分|じぶん}が{得意|とくい}なことを{答|こた}えます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jordnära",
@@ -367,6 +503,10 @@
       {
        "sv": "Trots att han är känd är han väldigt jordnära.",
        "ja": "{有名|ゆうめい}なのに、{彼|かれ}はとても{気取|きど}らない{人|ひと}です。"
+      },
+      {
+       "sv": "Trots att hon är känd är hon mycket jordnära.",
+       "ja": "{有名|ゆうめい}なのに、{彼女|かのじょ}はとても{気取|きど}らない{人|ひと}です。"
       }
      ],
      "labelSv": "om person",
@@ -377,6 +517,16 @@
      "tags": [
       "personlighet"
      ],
+     "order": 1,
+     "collocations": [
+      "jordnära och enkel",
+      "en jordnära person",
+      "vara jordnära"
+     ],
+     "usageNote": {
+      "sv": "Jordnära handlar om att vara enkel och praktisk. Godhjärtad handlar om att vara snäll mot andra.",
+      "ja": "jordnära は{素朴|そぼく}で{実際的|じっさいてき}であることです。godhjärtad はほかの{人|ひと}にやさしいことです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
@@ -410,6 +560,7 @@
       "astronomi",
       "solsystemet"
      ],
+     "order": 2,
      "quality": {
       "status": "ai-draft"
      }
@@ -417,7 +568,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-12-03"
+    "date": "2026-12-02"
    }
   },
   {
@@ -443,6 +594,10 @@
       {
        "sv": "Mormor var godhjärtad och hjälpte alla.",
        "ja": "{祖母|そぼ}は{心|こころ}の{優|やさ}しい{人|ひと}で、みんなを{助|たす}けました。"
+      },
+      {
+       "sv": "Den godhjärtade mannen gav bort sin jacka.",
+       "ja": "その{心|こころ}のやさしい{男性|だんせい}は{自分|じぶん}の{上着|うわぎ}をあげてしまいました。"
       }
      ],
      "explanation": {
@@ -452,11 +607,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "en godhjärtad människa",
+      "godhjärtad och snäll"
+     ],
+     "usageNote": {
+      "sv": "Godhjärtad handlar om att vilja andra väl. Jordnära handlar om att vara enkel och inte tro att man är bättre än andra.",
+      "ja": "godhjärtad は、ほかの{人|ひと}の{幸|しあわ}せを{願|ねが}うことです。jordnära は{素朴|そぼく}で、ほかの{人|ひと}より{偉|えら}いと{思|おも}わないことです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sinne-för-humor",
@@ -482,11 +649,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "Man säger att någon har bra eller torr sinne för humor. Många tycker att det är en av de viktigaste egenskaperna hos en vän.",
+      "ja": "{誰|だれ}かについて「ユーモアのセンスがある」と{言|い}います。{友達|ともだち}にとっていちばん{大切|たいせつ}な{性質|せいしつ}の{一|ひと}つだと{思|おも}う{人|ひと}は{多|おお}いです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lättsam",
@@ -511,6 +686,10 @@
       {
        "sv": "Han är lättsam och glad.",
        "ja": "{彼|かれ}は{気楽|きらく}で{明|あか}るい{人|ひと}です。"
+      },
+      {
+       "sv": "Stämningen på kontoret var lättsam och trevlig.",
+       "ja": "{事務所|じむしょ}の{雰囲気|ふんいき}は{気楽|きらく}で{楽|たの}しかったです。"
       }
      ],
      "explanation": {
@@ -520,11 +699,45 @@
      "tags": [
       "personlighet"
      ],
+     "labelSv": "om person",
+     "order": 1,
+     "collocations": [
+      "lättsam att arbeta med",
+      "en lättsam stämning",
+      "ta något lättsamt"
+     ],
+     "usageNote": {
+      "sv": "Lättsam är positivt: man är lätt att vara med. Lat betyder att man inte vill arbeta, och det är negativt.",
+      "ja": "lättsam はいい{意味|いみ}で、{一緒|いっしょ}にいて{気楽|きらく}なことです。lat は{働|はたら}きたくないという{意味|いみ}で、{悪|わる}い{意味|いみ}です。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.lättsam.2",
+     "ja": "（{本|ほん}・{映画|えいが}などが）{軽|かる}い、{気軽|きがる}に{楽|たの}しめる",
+     "defSv": "Om en bok, film eller musik: som är lätt att ta till sig och inte så allvarlig.",
+     "defJa": "{本|ほん}、{映画|えいが}、{音楽|おんがく}について、わかりやすくて、あまり{深刻|しんこく}ではない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi såg en lättsam film i kväll.",
+       "ja": "{今夜|こんや}は{気軽|きがる}に{楽|たの}しめる{映画|えいが}を{見|み}ました。"
+      }
+     ],
+     "labelSv": "om film och böcker",
+     "order": 2,
+     "level": "B2",
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svag-sida",
@@ -555,11 +768,19 @@
      "tags": [
       "personlighet"
      ],
+     "explanation": {
+      "sv": "Alla har svaga sidor, till exempel att man är otålig eller glömmer saker. Choklad kan också vara ens svaga sida, alltså något man har svårt att säga nej till.",
+      "ja": "たとえばせっかちだったり、よく{忘|わす}れたりするなど、{誰|だれ}にでも{短所|たんしょ}があります。チョコレートが{弱|よわ}み、つまり{断|ことわ}りにくいものだということもあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.temperament",
@@ -585,6 +806,10 @@
       {
        "sv": "Han har ett starkt temperament.",
        "ja": "{彼|かれ}は{気性|きしょう}が{激|はげ}しいです。"
+      },
+      {
+       "sv": "Hennes temperament är lugnt och stabilt.",
+       "ja": "{彼女|かのじょ}の{気性|きしょう}は{穏|おだ}やかで{安定|あんてい}しています。"
       }
      ],
      "explanation": {
@@ -594,11 +819,24 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "ha temperament",
+      "ett hett temperament",
+      "ett lugnt temperament"
+     ],
+     "usageNote": {
+      "sv": "Temperament är ett substantiv om hur man reagerar. Den som har ett hett temperament är hetlevrad.",
+      "ja": "temperament は、どう{反応|はんのう}するかを{表|あらわ}す{名詞|めいし}です。{気性|きしょう}が{激|はげ}しい（ett hett temperament）{人|ひと}は hetlevrad です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hetlevrad",
@@ -623,6 +861,10 @@
       {
        "sv": "Hans hetlevrade pappa skrek ofta.",
        "ja": "{彼|かれ}の{短気|たんき}な{父|ちち}はよく{怒鳴|どな}っていました。"
+      },
+      {
+       "sv": "Han blir lätt arg, för han är ganska hetlevrad.",
+       "ja": "{彼|かれ}はかなり{短気|たんき}なので、すぐに{怒|おこ}ります。"
       }
      ],
      "explanation": {
@@ -632,11 +874,23 @@
      "tags": [
       "personlighet"
      ],
+     "collocations": [
+      "vara hetlevrad",
+      "en hetlevrad person"
+     ],
+     "usageNote": {
+      "sv": "Hetlevrad är ett adjektiv om en person. Temperament är substantivet: hon har temperament.",
+      "ja": "hetlevrad は{人|ひと}を{表|あらわ}す{形容詞|けいようし}です。temperament は{名詞|めいし}です（{彼女|かのじょ}は{気性|きしょう}が{激|はげ}しい）。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

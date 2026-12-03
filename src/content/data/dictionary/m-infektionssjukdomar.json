@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Infektionssjukdomar kommer av bakterier eller virus som har kommit in i kroppen. Många av dem smittar mellan människor, till exempel influensa och covid.",
+      "ja": "{感染症|かんせんしょう}は、{体|からだ}に{入|はい}った{細菌|さいきん}やウイルスによって{起|お}こります。インフルエンザやコロナのように、{人|ひと}から{人|ひと}へうつるものがたくさんあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bakterieinfektion",
@@ -70,9 +78,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En bakterieinfektion kommer av bakterier, till exempel en infektion i ett sår. Den kan ofta behandlas med antibiotika.",
+      "ja": "{細菌感染|さいきんかんせん}は、たとえば{傷|きず}の{感染|かんせん}のように、{細菌|さいきん}によって{起|お}こります。{多|おお}くの{場合|ばあい}、{抗生物質|こうせいぶっしつ}で{治療|ちりょう}できます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.virusinfektion",
@@ -107,9 +123,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En virusinfektion kommer av virus, till exempel en förkylning, influensa eller covid. Antibiotika hjälper inte mot virus.",
+      "ja": "ウイルス{感染|かんせん}はウイルスによって{起|お}こります。たとえば{風邪|かぜ}、インフルエンザ、コロナです。{抗生物質|こうせいぶっしつ}はウイルスには{効|き}きません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smittväg",
@@ -135,6 +159,10 @@
       {
        "sv": "Man vet inte smittvägen ännu.",
        "ja": "{感染経路|かんせんけいろ}はまだわかっていません。"
+      },
+      {
+       "sv": "Magsjuka har flera smittvägar, till exempel händer och mat.",
+       "ja": "{胃腸炎|いちょうえん}には、{手|て}や{食|た}べ{物|もの}など、いくつかの{感染経路|かんせんけいろ}があります。"
       }
      ],
      "explanation": {
@@ -148,9 +176,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en känd smittväg",
+      "spåra smittvägen",
+      "den vanligaste smittvägen"
+     ],
+     "usageNote": {
+      "sv": "Smittväg är vägen som smittan tar från en person till en annan. Droppsmitta och kontaktsmitta är två olika smittvägar. Smittspridning betyder att smittan når många, inte hur den går.",
+      "ja": "smittväg は、{感染|かんせん}が{人|ひと}から{人|ひと}へうつる{道筋|みちすじ}です。droppsmitta（{飛沫感染|ひまつかんせん}）と kontaktsmitta（{接触感染|せっしょくかんせん}）は、{異|こと}なる{感染経路|かんせんけいろ}です。smittspridning は{感染|かんせん}が{多|おお}くの{人|ひと}に{広|ひろ}がることで、うつり{方|かた}のことではありません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.droppsmitta",
@@ -176,6 +217,10 @@
       {
        "sv": "Influensa sprids genom droppsmitta.",
        "ja": "インフルエンザは{飛沫感染|ひまつかんせん}で{広|ひろ}がります。"
+      },
+      {
+       "sv": "Covid sprids bland annat genom droppsmitta.",
+       "ja": "コロナは、{飛沫感染|ひまつかんせん}などによって{広|ひろ}がります。"
       }
      ],
      "explanation": {
@@ -189,9 +234,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "sprids genom droppsmitta",
+      "skydda sig mot droppsmitta"
+     ],
+     "usageNote": {
+      "sv": "Droppsmitta är en smittväg genom luften. Vid kontaktsmitta går smittan i stället via händer och saker. Att hosta i armvecket minskar smittspridningen vid droppsmitta.",
+      "ja": "droppsmitta は{空気|くうき}を{通|とお}る{感染経路|かんせんけいろ}（smittväg）です。kontaktsmitta では、{手|て}や{物|もの}を{通|とお}してうつります。ひじの{内側|うちがわ}で{咳|せき}をする（hosta i armvecket）と、{飛沫感染|ひまつかんせん}による{感染拡大|かんせんかくだい}（smittspridning）を{減|へ}らせます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontaktsmitta",
@@ -217,6 +274,10 @@
       {
        "sv": "Magsjuka sprids ofta genom kontaktsmitta.",
        "ja": "{胃腸炎|いちょうえん}はよく{接触感染|せっしょくかんせん}で{広|ひろ}がります。"
+      },
+      {
+       "sv": "Tvätta händerna ofta, så minskar risken för kontaktsmitta.",
+       "ja": "{手|て}をよく{洗|あら}えば、{接触感染|せっしょくかんせん}のリスクが{減|へ}ります。"
       }
      ],
      "explanation": {
@@ -230,9 +291,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "sprids genom kontaktsmitta",
+      "minska risken för kontaktsmitta"
+     ],
+     "usageNote": {
+      "sv": "Kontaktsmitta är en smittväg via händer och saker, medan droppsmitta går genom luften. Att tvätta händerna minskar smittspridningen vid kontaktsmitta.",
+      "ja": "kontaktsmitta は{手|て}や{物|もの}を{通|とお}る{感染経路|かんせんけいろ}（smittväg）で、droppsmitta は{空気|くうき}を{通|とお}ります。{手|て}を{洗|あら}うと、{接触感染|せっしょくかんせん}による{感染拡大|かんせんかくだい}（smittspridning）を{減|へ}らせます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vattkoppor",
@@ -264,7 +337,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mässling",
@@ -301,7 +378,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kikhosta",
@@ -327,6 +408,10 @@
       {
        "sv": "Kikhosta kan vara farlig för bebisar.",
        "ja": "{百日咳|ひゃくにちぜき}は{赤|あか}ちゃんにとって{危険|きけん}なことがあります。"
+      },
+      {
+       "sv": "Barn i Sverige vaccineras mot kikhosta redan som bebisar.",
+       "ja": "スウェーデンの{子|こ}どもは、{赤|あか}ちゃんのうちに{百日咳|ひゃくにちぜき}の{予防接種|よぼうせっしゅ}を{受|う}けます。"
       }
      ],
      "explanation": {
@@ -340,9 +425,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få kikhosta",
+      "vaccinera mot kikhosta"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fästing",
@@ -379,7 +472,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.borrelia",
@@ -405,6 +502,10 @@
       {
        "sv": "Han fick borrelia efter ett fästingbett.",
        "ja": "{彼|かれ}はダニに{刺|さ}されてボレリア{症|しょう}になりました。"
+      },
+      {
+       "sv": "Borrelia behandlas med antibiotika.",
+       "ja": "ボレリア{症|しょう}は{抗生物質|こうせいぶっしつ}で{治療|ちりょう}します。"
       }
      ],
      "explanation": {
@@ -418,9 +519,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få borrelia",
+      "behandla borrelia med antibiotika"
+     ],
+     "usageNote": {
+      "sv": "Fästingen är djuret som biter. Borrelia är sjukdomen som man kan få av bettet.",
+      "ja": "fästing は{人|ひと}を{刺|さ}すマダニで、borrelia は{刺|さ}されたあとにかかることがある{病気|びょうき}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utbrott",
@@ -455,9 +568,53 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "sjukdom",
+     "order": 1
+    },
+    {
+     "id": "s.utbrott.2",
+     "ja": "（{火山|かざん}の）{噴火|ふんか}",
+     "defSv": "När ett berg plötsligt sprutar ut eld, het sten och rök.",
+     "defJa": "{山|やま}が{急|きゅう}に{火|ひ}や{熱|あつ}い{石|いし}、{煙|けむり}を{噴|ふ}き{出|だ}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Berget fick ett stort utbrott.",
+       "ja": "その{山|やま}は{大|おお}きな{噴火|ふんか}を{起|お}こしました。"
+      }
+     ],
+     "labelSv": "vulkan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.utbrott.3",
+     "ja": "（{感情|かんじょう}の）{爆発|ばくはつ}",
+     "defSv": "När någon plötsligt visar en stark känsla, till exempel blir mycket arg.",
+     "defJa": "{急|きゅう}に{強|つよ}い{感情|かんじょう}を{表|あらわ}すこと。たとえば、ひどく{怒|おこ}ること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon fick ett utbrott och skrek åt alla.",
+       "ja": "{彼女|かのじょ}は{急|きゅう}にかっとなって、みんなに{怒鳴|どな}りました。"
+      }
+     ],
+     "labelSv": "känslor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.epidemi",
@@ -494,7 +651,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pandemi",
@@ -531,7 +692,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.karantän",
@@ -568,7 +733,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

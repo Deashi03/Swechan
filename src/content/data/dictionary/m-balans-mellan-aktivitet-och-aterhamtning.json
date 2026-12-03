@@ -33,7 +33,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Ofta får man extra betalt eller ledig tid tillbaka när man har arbetat övertid. Hur mycket övertid man får arbeta finns det regler om.",
+      "ja": "{残業|ざんぎょう}をすると、{追加|ついか}の{給料|きゅうりょう}や{代休|だいきゅう}をもらえることが{多|おお}いです。どのくらい{残業|ざんぎょう}してよいかには{規則|きそく}があります。"
+     },
+     "order": 1
     },
     {
      "id": "s.övertid.2",
@@ -112,9 +117,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Uttrycket är vardagligt; formellare säger man arbeta över. Den tid man jobbar över kallas övertid.",
+      "ja": "{日常的|にちじょうてき}な{表現|ひょうげん}で、{改|あらた}まった{言|い}い{方|かた}は arbeta över です。jobba över した{時間|じかん}は övertid（{残業|ざんぎょう}）と{呼|よ}びます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fritid",
@@ -150,7 +163,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.energinivå",
@@ -185,6 +202,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Energinivån kan vara hög eller låg och ändras under dagen. Sömn, mat och rörelse påverkar den mycket.",
+      "ja": "エネルギーの{度合|どあ}いは{高|たか}いことも{低|ひく}いこともあり、1{日|にち}の{中|なか}で{変|か}わります。{睡眠|すいみん}、{食事|しょくじ}、{運動|うんどう}が{大|おお}きく{影響|えいきょう}します。"
      },
      "order": 1
     },
@@ -243,6 +264,10 @@
       {
        "sv": "Situationen på jobbet är ohållbar.",
        "ja": "{職場|しょくば}の{状況|じょうきょう}は{限界|げんかい}です。"
+      },
+      {
+       "sv": "Det är ohållbart att jobba så här mycket.",
+       "ja": "こんなにたくさん{働|はたら}き{続|つづ}けることはできません。"
       }
      ],
      "explanation": {
@@ -255,9 +280,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en ohållbar situation",
+      "en ohållbar arbetsbelastning",
+      "en ohållbar livsstil"
+     ],
+     "usageNote": {
+      "sv": "Ohållbar är ett adjektiv om något som inte kan fortsätta. Obalans är ett substantiv om att det är för mycket av något och för lite av något annat. En obalans som pågår länge blir till slut ohållbar.",
+      "ja": "ohållbar は、{続|つづ}けられないことを{表|あらわ}す{形容詞|けいようし}です。obalans は、{何|なに}かが{多|おお}すぎて{何|なに}かが{少|すく}なすぎることを{表|あらわ}す{名詞|めいし}です。obalans が{長|なが}く{続|つづ}くと、やがて ohållbar になります。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ohållbar.2",
+     "ja": "（{意見|いけん}などが）{成|な}り{立|た}たない",
+     "defSv": "Om en idé eller ett skäl: som inte stämmer när man tänker efter.",
+     "defJa": "{考|かんが}えや{理由|りゆう}が、よく{考|かんが}えると{正|ただ}しくない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hans förklaring var ohållbar.",
+       "ja": "{彼|かれ}の{説明|せつめい}は{成|な}り{立|た}ちませんでした。"
+      }
+     ],
+     "labelSv": "om en idé",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.obalans",
@@ -283,6 +341,10 @@
       {
        "sv": "Det finns en obalans mellan jobb och vila.",
        "ja": "{仕事|しごと}と{休息|きゅうそく}のバランスが{崩|くず}れています。"
+      },
+      {
+       "sv": "Stress kan skapa obalans i kroppen.",
+       "ja": "ストレスは{体|からだ}のバランスを{崩|くず}すことがあります。"
       }
      ],
      "explanation": {
@@ -295,9 +357,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "obalans mellan jobb och vila",
+      "en obalans i kroppen",
+      "skapa obalans"
+     ],
+     "usageNote": {
+      "sv": "Obalans är ett substantiv, och man säger obalans mellan två saker. Ohållbar är adjektivet för en situation som inte kan fortsätta, ofta på grund av en obalans.",
+      "ja": "obalans は{名詞|めいし}で、「obalans mellan A och B」（AとBの{不均衡|ふきんこう}）と{言|い}います。ohållbar は、{続|つづ}けられない{状況|じょうきょう}を{表|あらわ}す{形容詞|けいようし}で、その{原因|げんいん}が obalans であることがよくあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.balans-mellan-arbete-och-fritid",
@@ -318,6 +393,10 @@
       {
        "sv": "Många söker bättre balans mellan arbete och fritid.",
        "ja": "{多|おお}くの{人|ひと}がよりよいワークライフバランスを{求|もと}めています。"
+      },
+      {
+       "sv": "Hennes nya jobb ger henne bättre balans mellan arbete och fritid.",
+       "ja": "{新|あたら}しい{仕事|しごと}のおかげで、{彼女|かのじょ}のワークライフバランスはよくなりました。"
       }
      ],
      "explanation": {
@@ -330,9 +409,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hitta balans mellan arbete och fritid",
+      "bättre balans mellan arbete och fritid"
+     ],
+     "usageNote": {
+      "sv": "Uttrycket handlar bara om jobb och fritid. Livsbalans är bredare och handlar om hela livet. Att varva är ett sätt att få balans: man gör olika saker i tur och ordning.",
+      "ja": "この{表現|ひょうげん}は{仕事|しごと}と{余暇|よか}だけについてです。livsbalans はもっと{広|ひろ}く、{人生|じんせい}{全体|ぜんたい}についてです。varva はバランスをとるための{方法|ほうほう}の{一|ひと}つで、{違|ちが}うことを{交互|こうご}に{行|おこな}うことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.energitjuv",
@@ -358,6 +449,10 @@
       {
        "sv": "Långa möten är en stor energitjuv.",
        "ja": "{長|なが}い{会議|かいぎ}はエネルギーをひどく{奪|うば}います。"
+      },
+      {
+       "sv": "Dålig sömn är min värsta energitjuv.",
+       "ja": "{睡眠不足|すいみんぶそく}が、{私|わたし}にとっていちばんエネルギーを{奪|うば}うものです。"
       }
      ],
      "labelSv": "trötthet",
@@ -371,7 +466,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hitta sina energitjuvar",
+      "en stor energitjuv"
+     ],
+     "usageNote": {
+      "sv": "En energitjuv sänker ens energinivå, och en energikälla höjer den. Ordet används om saker, vanor och människor.",
+      "ja": "energitjuv はエネルギーの{度合|どあ}い（energinivå）を{下|さ}げ、energikälla はそれを{上|あ}げます。もの、{習慣|しゅうかん}、{人|ひと}のどれにも{使|つか}います。"
+     },
+     "order": 1
     },
     {
      "id": "s.energitjuv.2",
@@ -434,6 +538,10 @@
       {
        "sv": "Musik är min största energikälla.",
        "ja": "{音楽|おんがく}は{私|わたし}のいちばんの{元気|げんき}の{源|みなもと}です。"
+      },
+      {
+       "sv": "Vänner och natur är mina viktigaste energikällor.",
+       "ja": "{友達|ともだち}と{自然|しぜん}が、{私|わたし}にとっていちばん{大切|たいせつ}な{元気|げんき}の{源|みなもと}です。"
       }
      ],
      "labelSv": "för en människa",
@@ -448,7 +556,15 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "hitta sina energikällor",
+      "en viktig energikälla"
+     ],
+     "usageNote": {
+      "sv": "En energikälla höjer ens energinivå, medan en energitjuv sänker den. När man pratar om el och värme betyder energikälla till exempel sol, vind och olja.",
+      "ja": "energikälla はエネルギーの{度合|どあ}い（energinivå）を{上|あ}げ、energitjuv はそれを{下|さ}げます。{電気|でんき}や{暖房|だんぼう}の{話|はなし}では、energikälla は{太陽|たいよう}、{風|かぜ}、{石油|せきゆ}などを{指|さ}します。"
+     }
     },
     {
      "id": "s.energikälla.2",
@@ -527,7 +643,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sätta-gränser",
@@ -554,6 +674,10 @@
       {
        "sv": "Det är viktigt att sätta gränser på jobbet.",
        "ja": "{職場|しょくば}で{線引|せんび}きをすることは{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Hon har lärt sig att sätta gränser mot sina kollegor.",
+       "ja": "{彼女|かのじょ}は{同僚|どうりょう}に{対|たい}して{線引|せんび}きをすることを{覚|おぼ}えました。"
       }
      ],
      "explanation": {
@@ -569,9 +693,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "sätta gränser för sig själv",
+      "sätta gränser på jobbet",
+      "sätta tydliga gränser"
+     ],
+     "usageNote": {
+      "sv": "Sätta gränser handlar om att säga nej och bestämma vad man accepterar. En mikropaus är något annat: en mycket kort vila under dagen. Båda kan hjälpa en att inte bli för stressad.",
+      "ja": "sätta gränser は、「いいえ」と{言|い}い、{何|なに}を{受|う}け{入|い}れるかを{決|き}めることです。mikropaus は{別|べつ}のもので、1{日|にち}の{中|なか}のとても{短|みじか}い{休憩|きゅうけい}です。どちらもストレスをためすぎないために{役|やく}に{立|た}ちます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mikropaus",
@@ -597,11 +734,15 @@
       {
        "sv": "Ta en mikropaus och titta ut genom fönstret.",
        "ja": "ひと{息|いき}ついて{窓|まど}の{外|そと}を{見|み}ましょう。"
+      },
+      {
+       "sv": "Jag tar en mikropaus varje timme och sträcker på mig.",
+       "ja": "{私|わたし}は1{時間|じかん}ごとに{短|みじか}い{休憩|きゅうけい}をとって、{体|からだ}を{伸|の}ばします。"
       }
      ],
      "explanation": {
-      "sv": "En mikropaus är en mycket kort paus, till exempel att man sträcker på sig, tittar ut genom fönstret eller andas djupt i några sekunder. Forskning visar att många mikropauser under dagen kan minska stress och göra det lättare att koncentrera sig. Ordet är nytt och vanligt i texter om hur man har det på jobbet.",
-      "ja": "「mikropaus」は、{背伸|せの}びをする、{窓|まど}の{外|そと}を{見|み}る、{数秒深呼吸|すうびょうしんこきゅう}するなど、とても{短|みじか}い{休憩|きゅうけい}です。1{日|にち}の{中|なか}で{短|みじか}い{休憩|きゅうけい}をたくさんとると、ストレスが{減|へ}り、{集中|しゅうちゅう}しやすくなることが{研究|けんきゅう}でわかっています。{新|あたら}しい{言葉|ことば}で、{職場環境|しょくばかんきょう}についての{文章|ぶんしょう}でよく{使|つか}われます。"
+      "sv": "En mikropaus är en mycket kort paus, till exempel att man sträcker på sig, tittar ut genom fönstret eller andas djupt i några sekunder. Många tycker att det blir lättare att koncentrera sig om man tar mikropauser under dagen. Ordet är nytt och vanligt i texter om hur man har det på jobbet.",
+      "ja": "「mikropaus」は、{背伸|せの}びをする、{窓|まど}の{外|そと}を{見|み}る、{数秒|すうびょう}{深呼吸|しんこきゅう}するなど、とても{短|みじか}い{休憩|きゅうけい}です。1{日|にち}の{中|なか}で{短|みじか}い{休憩|きゅうけい}をとると{集中|しゅうちゅう}しやすくなる、と{感|かん}じる{人|ひと}は{多|おお}いです。{新|あたら}しい{言葉|ことば}で、{職場環境|しょくばかんきょう}についての{文章|ぶんしょう}でよく{使|つか}われます。"
      },
      "tags": [
       "stress",
@@ -609,9 +750,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ta en mikropaus",
+      "mikropauser under dagen"
+     ],
+     "usageNote": {
+      "sv": "En mikropaus är en kort paus på några sekunder eller minuter. Att sätta gränser är något annat: att bestämma vad man säger nej till.",
+      "ja": "mikropaus は{数秒|すうびょう}から{数分|すうふん}の{短|みじか}い{休憩|きゅうけい}です。sätta gränser は{別|べつ}のことで、{何|なに}を{断|ことわ}るかを{決|き}めることです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.varva",
@@ -638,6 +791,10 @@
       {
        "sv": "Försök att varva stillasittande arbete med rörelse.",
        "ja": "{座|すわ}り{仕事|しごと}と{体|からだ}を{動|うご}かすことを{交互|こうご}にするようにしましょう。"
+      },
+      {
+       "sv": "Försök att varva svåra uppgifter med lätta.",
+       "ja": "{難|むずか}しい{課題|かだい}と{簡単|かんたん}な{課題|かだい}を{交互|こうご}にやってみましょう。"
       }
      ],
      "explanation": {
@@ -653,9 +810,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "varva något med något",
+      "varva jobb och vila",
+      "varva teori och praktik"
+     ],
+     "usageNote": {
+      "sv": "Varva är ett verb och beskriver hur man gör: man varvar en sak med en annan. Balans mellan arbete och fritid och livsbalans är målet, och att varva är ett sätt att nå det.",
+      "ja": "varva は{動詞|どうし}で、やり{方|かた}を{表|あらわ}します：「varva A med B」（AとBを{交互|こうご}に{行|おこな}う）。balans mellan arbete och fritid と livsbalans は{目標|もくひょう}で、varva はそれを{実現|じつげん}する{方法|ほうほう}の{一|ひと}つです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.varva.2",
+     "ja": "（{競技|きょうぎ}で）{周回遅|しゅうかいおく}れにする",
+     "defSv": "När man springer eller kör runt och runt: komma ett helt varv före någon annan.",
+     "defJa": "ぐるぐる{回|まわ}って{走|はし}るときに、ほかの{人|ひと}より1{周|しゅう}{先|さき}に{進|すす}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon varvade alla de andra.",
+       "ja": "{彼女|かのじょ}はほかの{全員|ぜんいん}を{周回遅|しゅうかいおく}れにしました。"
+      }
+     ],
+     "labelSv": "sport",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fritidsintresse",
@@ -689,9 +879,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett fritidsintresse kan vara sport, musik, att läsa eller att laga mat. Ordet är lite mer formellt än hobby och används ofta när man skriver om sig själv, till exempel när man söker jobb.",
+      "ja": "fritidsintresse には、スポーツ、{音楽|おんがく}、{読書|どくしょ}、{料理|りょうり}などがあります。hobby より{少|すこ}し{改|あらた}まった{言葉|ことば}で、{自己紹介|じこしょうかい}を{書|か}くとき、たとえば{仕事|しごと}に{応募|おうぼ}するときなどによく{使|つか}われます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.livsbalans",
@@ -717,6 +915,10 @@
       {
        "sv": "Promenader hjälper henne att hitta livsbalans.",
        "ja": "{散歩|さんぽ}は{彼女|かのじょ}が{生活|せいかつ}のバランスを{見|み}つけるのに{役立|やくだ}っています。"
+      },
+      {
+       "sv": "Efter flytten till landet har han fått bättre livsbalans.",
+       "ja": "{田舎|いなか}に{引|ひ}っ{越|こ}してから、{彼|かれ}の{生活|せいかつ}のバランスはよくなりました。"
       }
      ],
      "explanation": {
@@ -729,9 +931,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "hitta livsbalans",
+      "en bra livsbalans",
+      "få bättre livsbalans"
+     ],
+     "usageNote": {
+      "sv": "Livsbalans handlar om hela livet: jobb, familj, vila, hälsa och intressen. Balans mellan arbete och fritid handlar bara om jobbet och fritiden. Att varva olika saker är ett sätt att få bättre livsbalans.",
+      "ja": "livsbalans は、{仕事|しごと}、{家族|かぞく}、{休息|きゅうそく}、{健康|けんこう}、{趣味|しゅみ}など、{人生|じんせい}{全体|ぜんたい}についての{言葉|ことば}です。balans mellan arbete och fritid は{仕事|しごと}と{余暇|よか}だけについてです。いろいろなことを varva する（{交互|こうご}に{行|おこな}う）のは、livsbalans をよくする{方法|ほうほう}の{一|ひと}つです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ha-feber",
@@ -54,8 +58,8 @@
     {
      "id": "s.ha-feber.1",
      "ja": "{熱|ねつ}がある",
-     "defSv": "Ha en kroppstemperatur som är högre än vanligt, oftast över 38 grader.",
-     "defJa": "{体温|たいおん}がふだんより{高|たか}い。たいてい38{度|ど}{以上|いじょう}。",
+     "defSv": "Ha högre kroppstemperatur än vanligt, 38 grader eller mer.",
+     "defJa": "{体温|たいおん}がふだんより{高|たか}く、38{度|ど}{以上|いじょう}ある。",
      "concept": false,
      "examples": [
       {
@@ -74,7 +78,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.febrig",
@@ -101,6 +109,12 @@
        "ja": "{子|こ}どもは{熱|ねつ}っぽくて{食|た}べたがりません。"
       }
      ],
+     "explanation": {
+      "sv": "Febrig säger man när kroppen känns varm och man kanske har lite feber, men inte har mätt den. Ordet används mycket om barn: Hon är lite febrig i dag.",
+      "ja": "「febrig」は、{体|からだ}が{熱|あつ}っぽく、{少|すこ}し{熱|ねつ}があるかもしれないけれど、まだ{測|はか}っていないときに{使|つか}います。よく{子|こ}どもについて{言|い}います：Hon är lite febrig i dag.（{今日|きょう}は{少|すこ}し{熱|ねつ}っぽい）"
+     },
+     "labelSv": "feber",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom"
@@ -108,8 +122,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.febrig.2",
+     "ja": "（{雰囲気|ふんいき}などが）{熱|ねつ}を{帯|お}びた、せわしない",
+     "defSv": "Snabb, orolig och fylld av stress, som när många gör mycket på en gång.",
+     "defJa": "{大勢|おおぜい}が{一度|いちど}にたくさんのことをするときのように、{速|はや}くて{落|お}ち{着|つ}かず、ストレスが{多|おお}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var en febrig stämning i skolan före provet.",
+       "ja": "テストの{前|まえ}、{学校|がっこう}はせわしない{雰囲気|ふんいき}でした。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.temp",
@@ -146,7 +183,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-tempen",
@@ -187,7 +228,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frossa",
@@ -213,11 +258,24 @@
       {
        "sv": "Han fick frossa på natten.",
        "ja": "{彼|かれ}は{夜|よる}に{寒気|さむけ}がしました。"
+      },
+      {
+       "sv": "Frossan gick över när febern inte blev högre.",
+       "ja": "{熱|ねつ}がそれ{以上|いじょう}{上|あ}がらなくなると、{悪寒|おかん}はおさまりました。"
       }
      ],
      "explanation": {
       "sv": "Frossa är när man skakar och fryser i hela kroppen, ofta när febern går upp. Det känns som att det är kallt, fast kroppen egentligen är varm. Man vill gärna ligga under många täcken. När febern har slutat gå upp brukar frossan gå över, och då kan man i stället bli varm och svettig.",
       "ja": "「frossa」は、{熱|ねつ}が{上|あ}がるときによく{起|お}こる、{全身|ぜんしん}が{震|ふる}えて{寒|さむ}く{感|かん}じる{状態|じょうたい}です。{体|からだ}は{本当|ほんとう}は{熱|あつ}いのに、{寒|さむ}く{感|かん}じます。{布団|ふとん}をたくさんかけて{寝|ね}たくなります。{熱|ねつ}が{上|あ}がりきると{寒気|さむけ}はおさまり、{今度|こんど}は{暑|あつ}くて{汗|あせ}をかくことがあります。"
+     },
+     "collocations": [
+      "få frossa",
+      "ha frossa",
+      "skaka av frossa"
+     ],
+     "usageNote": {
+      "sv": "Frossa är att frysa och skaka, medan kallsvett är svett som känns kall. Båda kan komma vid feber, men frossan kommer oftast när febern går upp.",
+      "ja": "「frossa」は{寒|さむ}くてふるえること、「kallsvett」は{冷|つめ}たく{感|かん}じる{汗|あせ}です。どちらも{熱|ねつ}のときに{出|で}ますが、{悪寒|おかん}はたいてい{熱|ねつ}が{上|あ}がるときに{来|き}ます。"
      },
      "tags": [
       "hälsa",
@@ -227,7 +285,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kallsvett",
@@ -253,11 +315,24 @@
       {
        "sv": "Han vaknade med kallsvett på pannan.",
        "ja": "{彼|かれ}は{額|ひたい}に{冷|ひ}や{汗|あせ}をかいて{目|め}を{覚|さ}ましました。"
+      },
+      {
+       "sv": "Hon fick kallsvett när hon såg blodet.",
+       "ja": "{彼女|かのじょ}は{血|ち}を{見|み}て{冷|ひ}や{汗|あせ}をかきました。"
       }
      ],
      "explanation": {
       "sv": "Kallsvett är svett som känns kall och kladdig på huden. Den kommer inte för att det är varmt, utan för att kroppen är stressad, till exempel vid feber, stark smärta eller rädsla. Man kan säga att man vaknar i kallsvett efter en mardröm. Ordet kallsvettas betyder att man har kallsvett.",
       "ja": "「kallsvett」は、{肌|はだ}に{冷|つめ}たくべたっと{感|かん}じる{汗|あせ}です。{暑|あつ}いからではなく、{熱|ねつ}・{吐|は}き{気|け}・{強|つよ}い{痛|いた}み・{恐怖|きょうふ}など、{体|からだ}にストレスがかかったときに{出|で}ます。{悪夢|あくむ}のあとに「{冷|ひ}や{汗|あせ}をかいて{目|め}が{覚|さ}める」と{言|い}えます。{動詞|どうし}の「kallsvettas」も{同|おな}じ{意味|いみ}です。"
+     },
+     "collocations": [
+      "vakna i kallsvett",
+      "kallsvett i pannan",
+      "kallsvettas"
+     ],
+     "usageNote": {
+      "sv": "Att ha feber eller vara febrig betyder att man är varm, ibland glödhet, men kallsvett är kall och kladdig. Frossa är att frysa och skaka, inte att svettas. Kallsvett kan man få både när man måste ligga till sängs och när man är rädd.",
+      "ja": "{熱|ねつ}がある（ha feber、feber）{人|ひと}や{熱|ねつ}っぽい（febrig）{人|ひと}は{体|からだ}が{熱|あつ}く（glödhet）なりますが、{冷|ひ}や{汗|あせ}は{冷|つめ}たくてべたべたしています。「frossa」は{寒|さむ}くてふるえることで、{汗|あせ}をかくことではありません。{冷|ひ}や{汗|あせ}は、{寝込|ねこ}んでいるとき（ligga till sängs）にも、{怖|こわ}いときにも{出|で}ます。"
      },
      "tags": [
       "hälsa",
@@ -267,7 +342,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.glödhet",
@@ -294,6 +373,12 @@
        "ja": "{彼|かれ}の{額|ひたい}は{燃|も}えるように{熱|あつ}いです。"
       }
      ],
+     "explanation": {
+      "sv": "Glödhet är starkare än varm och het: det är så varmt som metall som lyser i elden. Om en panna eller en kind betyder det att man har hög feber.",
+      "ja": "「glödhet」は「varm（{暖|あたた}かい）」や「het（{熱|あつ}い）」より{強|つよ}く、{火|ひ}の{中|なか}で{光|ひか}る{金属|きんぞく}のように{熱|あつ}いことです。おでこやほおについて{言|い}うと、{高|たか}い{熱|ねつ}があるという{意味|いみ}になります。"
+     },
+     "labelSv": "mycket varm",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom"
@@ -301,8 +386,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.glödhet.2",
+     "ja": "（{話題|わだい}が）とても{熱|あつ}い、{注目|ちゅうもく}の",
+     "defSv": "Om en fråga: som många pratar om just nu och har starka åsikter om.",
+     "defJa": "（{問題|もんだい}について）{今|いま}みんなが{話|はな}していて、{強|つよ}い{意見|いけん}をもっている。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skolmaten är en glödhet fråga i vår stad.",
+       "ja": "{給食|きゅうしょく}は{私|わたし}たちの{町|まち}でとても{熱|あつ}い{話題|わだい}です。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.febernedsättande",
@@ -328,12 +436,21 @@
       {
        "sv": "Hon tog en febernedsättande tablett.",
        "ja": "{彼女|かのじょ}は{解熱剤|げねつざい}を{飲|の}みました。"
+      },
+      {
+       "sv": "Den här medicinen är febernedsättande och hjälper också mot värk.",
+       "ja": "この{薬|くすり}は{熱|ねつ}を{下|さ}げ、{痛|いた}みにも{効|き}きます。"
       }
      ],
      "explanation": {
       "sv": "Febernedsättande betyder att något sänker febern. Det används mest om medicin, till exempel febernedsättande tabletter som man kan köpa på apoteket utan recept. Sådana mediciner tar ofta också bort smärta. Man ska följa vad det står på förpackningen och inte ta mer än man får.",
       "ja": "「febernedsättande」は、{熱|ねつ}を{下|さ}げるという{意味|いみ}です。おもに{薬|くすり}について{使|つか}い、たとえば{処方箋|しょほうせん}なしで{薬局|やっきょく}で{買|か}える{解熱剤|げねつざい}があります。こうした{薬|くすり}は{痛|いた}み{止|ど}めにもなることが{多|おお}いです。{箱|はこ}に{書|か}いてあることを{守|まも}り、{決|き}められた{量|りょう}より{多|おお}く{飲|の}んではいけません。"
      },
+     "collocations": [
+      "febernedsättande medicin",
+      "febernedsättande tabletter",
+      "verka febernedsättande"
+     ],
      "tags": [
       "hälsa",
       "symtom"
@@ -342,7 +459,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukdomskänsla",
@@ -368,11 +489,24 @@
       {
        "sv": "Feber ger ofta en stark sjukdomskänsla.",
        "ja": "{熱|ねつ}があると、{強|つよ}い{倦怠感|けんたいかん}を{感|かん}じることがよくあります。"
+      },
+      {
+       "sv": "Har du någon sjukdomskänsla, eller är det bara hostan?",
+       "ja": "{体|からだ}がだるい{感|かん}じはありますか、それとも{咳|せき}だけですか。"
       }
      ],
      "explanation": {
       "sv": "Sjukdomskänsla är när man känner sig sjuk och dålig i hela kroppen, utan att det gör ont på ett särskilt ställe. Man kan vara trött, frusen, ha ont i musklerna och inte vilja göra något. Läkare frågar ofta om man har sjukdomskänsla, för det säger något om hur sjuk man är.",
       "ja": "「sjukdomskänsla」は、どこか{特定|とくてい}の{場所|ばしょ}が{痛|いた}いのではなく、{体|からだ}{全体|ぜんたい}で{具合|ぐあい}が{悪|わる}いと{感|かん}じることです。{疲|つか}れ・{寒気|さむけ}・{筋肉|きんにく}の{痛|いた}みがあって、{何|なに}もしたくなくなります。どのくらい{具合|ぐあい}が{悪|わる}いかがわかるので、{医者|いしゃ}はよく「sjukdomskänsla」があるかどうかを{聞|き}きます。"
+     },
+     "collocations": [
+      "en stark sjukdomskänsla",
+      "allmän sjukdomskänsla",
+      "känna sjukdomskänsla"
+     ],
+     "usageNote": {
+      "sv": "Sjukdomskänsla är en känsla, medan att ligga till sängs är det man gör när man är sjuk. Med stark sjukdomskänsla vill man ofta ligga till sängs.",
+      "ja": "「sjukdomskänsla」は{感|かん}じのことで、「ligga till sängs（{寝込|ねこ}む）」は{病気|びょうき}のときにすることです。{体調|たいちょう}がとても{悪|わる}いと、よく{寝込|ねこ}みたくなります。"
      },
      "tags": [
       "hälsa",
@@ -382,7 +516,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ligga-till-sängs",
@@ -422,7 +560,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vila-upp-sig",
@@ -462,7 +604,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krya-på-sig",
@@ -506,7 +652,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stanna-hemma",
@@ -546,7 +696,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukanmäla",
@@ -573,6 +727,10 @@
       {
        "sv": "Mamma sjukanmälde mig i skolappen.",
        "ja": "{母|はは}が{学校|がっこう}のアプリで{私|わたし}の{病欠|びょうけつ}を{連絡|れんらく}しました。"
+      },
+      {
+       "sv": "Jag har sjukanmält mig, så jag kommer inte till jobbet i dag.",
+       "ja": "{病欠|びょうけつ}の{連絡|れんらく}をしたので、{今日|きょう}は{仕事|しごと}に{行|い}きません。"
       }
      ],
      "explanation": {
@@ -582,6 +740,15 @@
      "frame": {
       "subject": "Hon"
      },
+     "collocations": [
+      "sjukanmäla sig",
+      "sjukanmäla barnet",
+      "sjukanmäla sig till chefen"
+     ],
+     "usageNote": {
+      "sv": "Att stanna hemma är det man gör, men att sjukanmäla är att säga till skolan eller jobbet. Man stannar hemma och sjukanmäler sig samma morgon.",
+      "ja": "「stanna hemma」は{家|いえ}にいることですが、「sjukanmäla」は{学校|がっこう}や{職場|しょくば}に{連絡|れんらく}することです。{同|おな}じ{朝|あさ}に{家|いえ}で{休|やす}むことにして、{病欠|びょうけつ}の{連絡|れんらく}をします。"
+     },
      "tags": [
       "hälsa",
       "symtom"
@@ -590,7 +757,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
