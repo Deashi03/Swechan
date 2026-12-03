@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fors",
@@ -61,12 +65,20 @@
       {
        "sv": "Båten kunde inte åka genom forsen.",
        "ja": "{船|ふね}は{急流|きゅうりゅう}を{通|とお}ることができませんでした。"
+      },
+      {
+       "sv": "Vi hörde forsen långt innan vi såg den.",
+       "ja": "{急流|きゅうりゅう}は、{見|み}えるずっと{前|まえ}から{音|おと}が{聞|き}こえていました。"
       }
      ],
      "explanation": {
       "sv": "En fors är en del av en älv där landet går nedåt, så att vattnet rinner mycket snabbt. Vattnet blir vitt när det slår mot stenarna. Skillnaden mot ett vattenfall är att vattnet i en fors inte faller rakt ner. Det finns många forsar i de stora älvarna i norra Sverige.",
       "ja": "「fors」は、{土地|とち}が{下|くだ}っているために{水|みず}がとても{速|はや}く{流|なが}れる{川|かわ}の{部分|ぶぶん}、つまり「{急流|きゅうりゅう}」「{早瀬|はやせ}」です。{水|みず}は{石|いし}にぶつかって{白|しろ}くなります。{滝|たき}との{違|ちが}いは、{水|みず}がまっすぐ{下|した}に{落|お}ちないことです。スウェーデン{北部|ほくぶ}の{大|おお}きな{川|かわ}にはたくさんあります。"
      },
+     "collocations": [
+      "en vild fors",
+      "åka nedför forsen"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -76,7 +88,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.forsa",
@@ -103,12 +119,20 @@
       {
        "sv": "Vattnet forsade över stenarna.",
        "ja": "{水|みず}は{石|いし}の{上|うえ}を{勢|いきお}いよく{流|なが}れていきました。"
+      },
+      {
+       "sv": "Regnet forsade ner från taket.",
+       "ja": "{雨|あめ}が{屋根|やね}から{勢|いきお}いよく{流|なが}れ{落|お}ちました。"
       }
      ],
      "explanation": {
       "sv": "När vatten forsar rinner det mycket snabbt och med stor kraft, så att det blir vitt och låter mycket. Man säger att vattnet forsar i en fors, men också till exempel att regnet forsar ner från taket eller att vatten forsar ut ur ett rör.",
       "ja": "{水|みず}が「forsa」するとは、とても{速|はや}く{強|つよ}く{流|なが}れて、{白|しろ}く{泡立|あわだ}ち、{大|おお}きな{音|おと}がすることです。{急流|きゅうりゅう}について{使|つか}いますが、「{雨|あめ}が{屋根|やね}から{勢|いきお}いよく{流|なが}れ{落|お}ちる」「{管|くだ}から{水|みず}がほとばしる」などにも{使|つか}います。"
      },
+     "collocations": [
+      "vattnet forsar",
+      "regnet forsade ner"
+     ],
      "frame": {
       "subject": "Vattnet"
      },
@@ -121,7 +145,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fallhöjd",
@@ -147,12 +175,20 @@
       {
        "sv": "Vattenfallet har en fallhöjd på 30 meter.",
        "ja": "その{滝|たき}の{落差|らくさ}は30メートルです。"
+      },
+      {
+       "sv": "Ju större fallhöjd, desto mer el kan man göra.",
+       "ja": "{落差|らくさ}が{大|おお}きいほど、たくさんの{電気|でんき}を{作|つく}れます。"
       }
      ],
      "explanation": {
       "sv": "Fallhöjd är skillnaden i höjd mellan det ställe där vattnet börjar falla och det ställe där det landar. Ju högre fallhöjd, desto mer kraft har vattnet. Därför är fallhöjden viktig när man bygger kraftverk.",
       "ja": "「fallhöjd」は、{水|みず}が{落|お}ち{始|はじ}める{所|ところ}と{落|お}ちた{所|ところ}の{高|たか}さの{差|さ}、つまり「{落差|らくさ}」です。{落差|らくさ}が{大|おお}きいほど、{水|みず}の{力|ちから}は{強|つよ}くなります。そのため、{発電所|はつでんしょ}を{作|つく}るときに{大切|たいせつ}です。"
      },
+     "collocations": [
+      "en fallhöjd på",
+      "hög fallhöjd"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -160,9 +196,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vatten",
+     "order": 1
+    },
+    {
+     "id": "s.fallhöjd.2",
+     "ja": "（{失敗|しっぱい}したときに）{失|うしな}うものの{大|おお}きさ",
+     "defSv": "Hur mycket man kan förlora om något går dåligt.",
+     "defJa": "うまくいかなかったとき、どれだけ{失|うしな}うものがあるか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "För laget som leder är fallhöjden stor.",
+       "ja": "リードしているチームにとっては、{負|ま}けたときに{失|うしな}うものが{大|おお}きいです。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dåna",
@@ -189,12 +250,20 @@
       {
        "sv": "Vattenfallet dånade så att vi inte hörde varandra.",
        "ja": "{滝|たき}がごうごうと{鳴|な}っていて、お{互|たが}いの{声|こえ}が{聞|き}こえませんでした。"
+      },
+      {
+       "sv": "Tåget dånade förbi.",
+       "ja": "{列車|れっしゃ}がごうごうと{通|とお}り{過|す}ぎました。"
       }
      ],
      "explanation": {
       "sv": "Dåna betyder att något låter mycket högt och djupt, så att man nästan känner ljudet i kroppen. Man säger att ett vattenfall, en fors, ett tåg eller havet dånar. Substantivet är dån: forsens dån.",
       "ja": "「dåna」は、{体|からだ}で{感|かん}じるほど{大|おお}きく{低|ひく}い{音|おと}がすること、つまり「{轟|とどろ}く」です。{滝|たき}、{急流|きゅうりゅう}、{列車|れっしゃ}、{海|うみ}などについて{使|つか}います。{名詞|めいし}は「dån（{轟音|ごうおん}）」です：forsens dån（{急流|きゅうりゅう}の{轟音|ごうおん}）。"
      },
+     "collocations": [
+      "forsen dånar",
+      "ett dånande vattenfall"
+     ],
      "frame": {
       "subject": "Vattenfallet"
      },
@@ -207,7 +276,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.virvel",
@@ -233,7 +306,15 @@
       {
        "sv": "Löven snurrade runt i en virvel i vattnet.",
        "ja": "{葉|は}っぱが{水|みず}の{渦|うず}の{中|なか}でぐるぐる{回|まわ}っていました。"
+      },
+      {
+       "sv": "Vinden lyfte löven i en virvel.",
+       "ja": "{風|かぜ}が{木|き}の{葉|は}を{渦|うず}のように{巻|ま}き{上|あ}げました。"
       }
+     ],
+     "collocations": [
+      "en virvel i vattnet",
+      "dras ner i en virvel"
      ],
      "labelSv": "i vatten och luft",
      "explanation": {
@@ -315,12 +396,20 @@
       {
        "sv": "Vi provade forsränning i en älv i norra Sverige.",
        "ja": "{私|わたし}たちはスウェーデン{北部|ほくぶ}の{川|かわ}でラフティングを{体験|たいけん}しました。"
+      },
+      {
+       "sv": "Forsränning är populärt bland turister.",
+       "ja": "ラフティングは{観光客|かんこうきゃく}に{人気|にんき}があります。"
       }
      ],
      "explanation": {
       "sv": "Forsränning är en sport där man åker i en gummibåt nedför en fors. Man har hjälm och flytväst, och ofta är en guide med i båten. Forsränning är populärt bland turister i de stora älvarna i norra Sverige.",
       "ja": "「forsränning」は、ゴムボートで{急流|きゅうりゅう}を{下|くだ}るスポーツ、つまり「ラフティング」です。ヘルメットとライフジャケットを{着|つ}け、たいていガイドも{一緒|いっしょ}に{乗|の}ります。スウェーデン{北部|ほくぶ}の{大|おお}きな{川|かわ}では、{観光客|かんこうきゃく}に{人気|にんき}があります。"
      },
+     "collocations": [
+      "åka forsränning",
+      "prova forsränning"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -330,7 +419,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vattenkraft",
@@ -356,12 +449,20 @@
       {
        "sv": "En stor del av elen i Sverige kommer från vattenkraft.",
        "ja": "スウェーデンの{電気|でんき}の{大部分|だいぶぶん}は{水力発電|すいりょくはつでん}によるものです。"
+      },
+      {
+       "sv": "Norge får det mesta av sin el från vattenkraft.",
+       "ja": "ノルウェーは{電気|でんき}の{大部分|だいぶぶん}を{水力発電|すいりょくはつでん}から{得|え}ています。"
       }
      ],
      "explanation": {
       "sv": "Vattenkraft är kraften i vatten som faller eller rinner. I ett vattenkraftverk får vattnet falla genom stora rör och snurra ett slags hjul, och då blir det el. Vattenkraft släpper inte ut mycket koldioxid, men dammarna förändrar naturen i älvarna.",
       "ja": "「vattenkraft」は、{落|お}ちたり{流|なが}れたりする{水|みず}の{力|ちから}、つまり「{水力|すいりょく}」です。{水力発電所|すいりょくはつでんしょ}では、{水|みず}が{大|おお}きな{管|くだ}を{通|とお}って{落|お}ち、{羽根車|はねぐるま}を{回|まわ}して{電気|でんき}を{作|つく}ります。{二酸化炭素|にさんかたんそ}をあまり{出|だ}しませんが、ダムは{川|かわ}の{自然|しぜん}を{変|か}えてしまいます。"
      },
+     "collocations": [
+      "el från vattenkraft",
+      "bygga ut vattenkraften"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -371,7 +472,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.laxtrappa",
@@ -397,12 +502,20 @@
       {
        "sv": "Laxen hoppar uppför laxtrappan.",
        "ja": "サケが{魚道|ぎょどう}を{跳|と}び{上|あ}がっていきます。"
+      },
+      {
+       "sv": "Vid kraftverket har man byggt en laxtrappa.",
+       "ja": "{発電所|はつでんしょ}のそばには{魚道|ぎょどう}が{作|つく}られています。"
       }
      ],
      "explanation": {
       "sv": "En laxtrappa är en rad med små bassänger som ligger som trappsteg bredvid en damm eller ett vattenfall. Laxen kan hoppa från steg till steg och ta sig uppströms för att lägga sina ägg. Utan laxtrappor kan laxen inte komma förbi dammarna.",
       "ja": "「laxtrappa」は、ダムや{滝|たき}のそばに{階段|かいだん}のように{並|なら}べた{小|ちい}さな{水|みず}たまりの{列|れつ}、つまり「{魚道|ぎょどう}」です。サケは{段|だん}から{段|だん}へと{跳|と}んで{上流|じょうりゅう}へ{進|すす}み、{卵|たまご}を{産|う}みに{行|い}きます。{魚道|ぎょどう}がないと、サケはダムを{越|こ}えられません。"
      },
+     "collocations": [
+      "bygga en laxtrappa",
+      "laxen i laxtrappan"
+     ],
      "tags": [
       "natur",
       "geografi",
@@ -412,7 +525,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

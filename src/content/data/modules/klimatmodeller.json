@@ -1,11 +1,11 @@
 {
  "id": "m.klimatmodeller",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Klimatmodeller",
  "titleJa": "{気候|きこう}モデル",
- "descriptionSv": "Klimatmodeller: klimatmodell, rutnät, beräkna, beräkning, superdator, simulera, simulering, medelvärde, tillförlitlig, förutsäga, scenario, prognos, uppskatta, osäkerhet, återkoppling, självförstärkande och sannolikhet.",
- "descriptionJa": "{気候|きこう}モデル：{気候|きこう}モデル、グリッド、{計算|けいさん}する、{計算|けいさん}、スーパーコンピューター、シミュレートする、シミュレーション、{平均値|へいきんち}、{信頼|しんらい}できる、{予測|よそく}する、シナリオ、{予測|よそく}、{見積|みつ}もる、{不確実性|ふかくじつせい}、フィードバック、{自己強化的|じここうかてき}な、{確率|かくりつ}。",
+ "descriptionSv": "Du lär dig hur en klimatmodell räknar ut framtidens klimat, hur forskarna testar modellerna och varför svaren ges som scenarier och sannolikheter.",
+ "descriptionJa": "{気候|きこう}モデルが{将来|しょうらい}の{気候|きこう}をどう{計算|けいさん}するか、{研究者|けんきゅうしゃ}がモデルをどう{確|たし}かめるか、そして{答|こた}えがシナリオや{確率|かくりつ}で{示|しめ}される{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R05-A02-T06",
  "tags": [
   "natur",
@@ -163,11 +163,30 @@
    }
   ],
   "factSources": [
-   "SMHI Rossbycentret utvecklar regionala klimatmodeller; globala klimatmodeller delar in atmosfär, hav och land i ett tredimensionellt rutnät och löser fysikaliska ekvationer i varje ruta (ofta rutor på omkring 100 km). SMHI:s beräkningar körs på superdatorer vid Nationellt superdatorcentrum (NSC) i Linköping.",
-   "IPCC AR6 WG1: modellerna utvärderas bland annat genom att simulera det historiska klimatet och jämföras med observationer; framtidsberäkningar görs för olika utsläppsscenarier (SSP), och man använder ofta medelvärdet av många modeller.",
-   "IPCC AR6 WG1: moln är den största osäkerhetskällan i klimatkänsligheten; is–albedo-återkopplingen (mindre is → mörkare yta → mer absorberad solstrålning) är en förstärkande återkoppling.",
-   "IPCC använder kalibrerat språk för sannolikhet, t.ex. ”mycket sannolikt” = 90–100 %.",
-   "Personerna är påhittade."
+   {
+    "text": "Globala klimatmodeller delar in atmosfär, hav och land i ett tredimensionellt rutnät och löser fysikens ekvationer i varje ruta (ofta rutor på omkring 100 km). SMHI:s Rossbycentrum utvecklar klimatmodeller, och beräkningarna körs på superdatorer vid Nationellt superdatorcentrum (NSC) i Linköping.",
+    "source": "SMHI Rossbycentrum; Nationellt superdatorcentrum (NSC)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Modellerna utvärderas bland annat genom att simulera det historiska klimatet och jämföras med observationer; framtidsberäkningar görs för olika utsläppsscenarier, och man använder ofta medelvärdet av många modeller.",
+    "source": "IPCC AR6 WG1 (2021)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Moln är den största osäkerhetskällan i klimatkänsligheten; is–albedo-återkopplingen (mindre is → mörkare yta → mer absorberad solstrålning) är en förstärkande återkoppling.",
+    "source": "IPCC AR6 WG1 (2021)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "IPCC använder bestämda ord för sannolikhet, till exempel ”mycket sannolikt” = 90–100 %.",
+    "source": "IPCC AR6 WG1 (2021) (kalibrerat språk)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +197,6 @@
    "Varför räknar forskarna på flera olika scenarier?",
    "Kan du ge ett exempel på något självförstärkande i vardagen?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -7,7 +7,7 @@
  * Digits only; no words, no brands, no pointing fingers. Abstract words are small symbolic scenes with a grey
  * reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waGrow, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, cup } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -176,14 +176,14 @@ export const EARTH_INTERIOR_MOTIFS: Record<string, Svg> = {
     path('M4 88 L30 84 L40 72 L46 78 L52 58 L58 66 L62 66 L68 58 L74 78 L80 72 L90 84 L116 88 L116 98 L4 98 Z', OCRUST, C.ink, 1.3), line('M60 98 L60 66', MAGMA, 2.4), mantleBase(98), path('M54 112 C56 104 58 100 60 98 C62 100 64 104 66 112 Z', MAGMA, null),
     arrow(46, 92, 20, 94, C.white, 2.2), arrow(74, 92, 100, 94, C.white, 2.2), fish(24, 50, 1.1), fish(96, 40, 0.9, C.orange), oval(60, 72, 34, 18)),
   'jinre.kollidera': all(bg(), rect(4, 4, 112, 44, SKY, 0, null), mantleBase(80), block(4, 50, 52, 28, CONT), block(70, 116, 52, 28, CONT),
-    path('M50 49 L50 80 L70 80 L70 49 L64 36 L60 28 L56 36 Z', CRUST, C.ink, 1.3), path('M56 36 L60 28 L64 36', SNOW, C.ink, 1), star8(60, 62, 9, C.yellow), arrow(14, 64, 40, 64, HL, 3.4), arrow(106, 64, 80, 64, HL, 3.4)),
+    path('M50 49 L50 80 L70 80 L70 49 L64 36 L60 28 L56 36 Z', CRUST, C.ink, 1.3), path('M56 36 L60 28 L64 36', SNOW, C.ink, 1), waGrow('jinre-kollidera-s', star8(60, 62, 9, C.yellow)), waIn('jinre-kollidera-l', -12, 0, arrow(14, 64, 40, 64, HL, 3.4)), waIn('jinre-kollidera-r', 12, 0, arrow(106, 64, 80, 64, HL, 3.4))),
   'jinre.subduktion': all(bg(), rect(4, 4, 112, 36, SKY, 0, null), rect(4, 30, 60, 12, SEA, 0, null), waves(8, 60, 34), mantleBase(66),
     path('M4 42 L60 42 L66 46 C80 56 92 76 100 104 L86 108 C78 82 68 64 56 56 L4 56 Z', OCRUST, C.ink, 1.3), path('M60 30 L116 30 L116 66 L100 66 C90 56 76 48 64 44 Z', CONT, C.ink, 1.3), rect(60, 27, 56, 3, LAND, 0, C.ink, 1),
-    arrow(20, 49, 50, 49, C.white, 2.4), path('M74 64 C82 72 88 82 92 96', 'none', HL, 3.2), path('M86 92 L92 100 L96 90 Z', HL, null), house(92, 27, 0.5), oval(80, 72, 22, 34)),
+    waIn('jinre-subduktion-a', -14, 0, arrow(20, 49, 50, 49, C.white, 2.4)), waIn('jinre-subduktion-b', -8, -12, path('M74 64 C82 72 88 82 92 96', 'none', HL, 3.2), path('M86 92 L92 100 L96 90 Z', HL, null)), house(92, 27, 0.5), oval(80, 72, 22, 34)),
   'jinre.djuphavsgrav': all(bg(), rect(4, 4, 112, 16, SKY, 0, null), rect(4, 20, 112, 92, SEA2, 0, null), waves(8, 108, 20, C.white), at(22, 20, 0.7, path('M-14 -2 L14 -2 L10 4 L-10 4 Z', C.white, C.ink, 1.1), rect(-4, -8, 8, 6, C.red, 0, C.ink, 0.8)),
     path('M4 52 L50 54 L58 104 L64 104 L70 50 L116 44 L116 112 L4 112 Z', OCRUST, C.ink, 1.3), path('M70 50 L116 44 L116 30 L84 34 Z', CONT, C.ink, 1.2), fish(30, 40, 1), oval(61, 80, 10, 28)),
   'jinre.glida-förbi': all(bg('#cfe0bf'), rect(4, 4, 56, 108, '#c7d9ad', 0, null), line('M60 4 L60 112', C.red, 3), line('M20 4 L20 52', '#8a8a8a', 6), line('M100 64 L100 112', '#8a8a8a', 6), line('M20 52 L58 52 M62 64 L100 64', '#8a8a8a', 6),
-    line('M20 4 L20 52 M20 52 L58 52 M62 64 L100 64 M100 64 L100 112', C.white, 1, '4 4'), arrow(40, 90, 40, 70, HL, 3.4), arrow(80, 26, 80, 46, HL, 3.4), tree(34, 34, 0.6), tree(88, 94, 0.6), oval(60, 58, 10, 22)),
+    line('M20 4 L20 52 M20 52 L58 52 M62 64 L100 64 M100 64 L100 112', C.white, 1, '4 4'), waIn('jinre-glida-forbi-a', 0, 12, arrow(40, 90, 40, 70, HL, 3.4)), waIn('jinre-glida-forbi-b', 0, -12, arrow(80, 26, 80, 46, HL, 3.4)), tree(34, 34, 0.6), tree(88, 94, 0.6), oval(60, 58, 10, 22)),
   // 2524 Kontinentaldrift
   'jinre.driva.2': all(bg(), rect(4, 52, 112, 60, SEA, 0, null), waves(8, 108, 66), waves(14, 104, 88), waves(8, 108, 104),
     at(70, 60, 2, path('M-16 -4 C-10 4 10 4 16 -4 L12 -1 C6 2 -6 2 -12 -1 Z', WOOD, C.ink, 1.3), line('M-6 -4 L-12 -14 M6 -4 L12 -14', WOOD2, 1.4)),
@@ -253,16 +253,16 @@ export const EARTH_INTERIOR_MOTIFS: Record<string, Svg> = {
     ellipse(60, 101, 14, 3, '#9fd8d8', C.ink, 1), tiny(18, 108, 1, C.red), tiny(28, 108, 0.9, C.green), tiny(100, 108, 1, C.denim), oval(60, 58, 16, 46)),
   // 2527 Bergskedjebildning
   'jinre.bergskedjebildning': all(bg(), ...[0, 1, 2].map((i) => all(rect(6 + i * 37, 22, 34, 56, SKY, 3, C.ink, 1.2), rect(6 + i * 37, 66, 34, 12, CONT, 0, C.ink, 1))),
-    rect(6, 63, 34, 3, LAND, 0, C.ink, 0.8), arrow(10, 54, 18, 54, HL, 2.2), arrow(36, 54, 28, 54, HL, 2.2),
-    path('M45 66 L52 58 L57 62 L62 54 L67 62 L71 58 L75 66 Z', ROCK, C.ink, 1.1), arrow(46, 46, 52, 46, HL, 2), arrow(74, 46, 68, 46, HL, 2),
-    path('M81 66 L88 46 L93 54 L98 30 L103 54 L108 44 L113 66 Z', ROCK, C.ink, 1.2), path('M95 38 L98 30 L101 38 Z', SNOW, C.ink, 0.8),
+    rect(6, 63, 34, 3, LAND, 0, C.ink, 0.8), waIn('jinre-bergskedje-a', -5, 0, arrow(10, 54, 18, 54, HL, 2.2)), waIn('jinre-bergskedje-b', 5, 0, arrow(36, 54, 28, 54, HL, 2.2)),
+    path('M45 66 L52 58 L57 62 L62 54 L67 62 L71 58 L75 66 Z', ROCK, C.ink, 1.1), waIn('jinre-bergskedje-c', -5, 0, arrow(46, 46, 52, 46, HL, 2)), waIn('jinre-bergskedje-d', 5, 0, arrow(74, 46, 68, 46, HL, 2)),
+    moving('jinre-bergskedje-e', '0%,20%{transform:translate(0,9px) scale(1,.5)}70%,100%{transform:translate(0,0) scale(1,1)}', { dur: 3, spin: true }, path('M81 66 L88 46 L93 54 L98 30 L103 54 L108 44 L113 66 Z', ROCK, C.ink, 1.2), path('M95 38 L98 30 L101 38 Z', SNOW, C.ink, 0.8)),
     arrow(8, 92, 112, 92, C.ink, 2), line('M20 88 L20 96 M58 88 L58 96 M96 88 L96 96', C.ink, 1.4), ...[[20, 106], [58, 106], [96, 106]].map(([x, y], i) => at(x!, y!, 1, circle(0, 0, 5, C.white, C.ink, 1.2), line(`M0 0 L0 -3.5 M0 0 L${[2, 3, 0][i]} ${[2, 0, 3][i]}`, C.ink, 1)))),
-  'jinre.kollision': all(bg('#eef0f2'), line('M4 92 L116 92', C.grey, 2), at(38, 80, 1, rect(-18, -12, 30, 18, C.red, 3, C.ink, 1.4), circle(-10, 8, 4, C.dark, C.ink, 1), circle(6, 8, 4, C.dark, C.ink, 1)),
-    at(82, 80, 1, rect(-12, -12, 30, 18, '#3f7ab8', 3, C.ink, 1.4), circle(-4, 8, 4, C.dark, C.ink, 1), circle(12, 8, 4, C.dark, C.ink, 1)), star8(60, 70, 10, C.yellow), line('M8 66 L16 66 M6 74 L14 74 M104 66 L112 66 M106 74 L114 74', C.grey, 1.6), ring(60, 72, 18)),
+  'jinre.kollision': all(bg('#eef0f2'), line('M4 92 L116 92', C.grey, 2), waIn('jinre-kollision-l', -14, 0, at(38, 80, 1, rect(-18, -12, 30, 18, C.red, 3, C.ink, 1.4), circle(-10, 8, 4, C.dark, C.ink, 1), circle(6, 8, 4, C.dark, C.ink, 1))),
+    waIn('jinre-kollision-r', 14, 0, at(82, 80, 1, rect(-12, -12, 30, 18, '#3f7ab8', 3, C.ink, 1.4), circle(-4, 8, 4, C.dark, C.ink, 1), circle(12, 8, 4, C.dark, C.ink, 1))), waGrow('jinre-kollision-s', star8(60, 70, 10, C.yellow)), line('M8 66 L16 66 M6 74 L14 74 M104 66 L112 66 M106 74 L114 74', C.grey, 1.6), ring(60, 72, 18)),
   'jinre.trycka-ihop': all(bg('#f3ede2'), field(108, '#d9cdb3'), stand(60, 112, 1, fig(60, C.green, 'calm', { hairStyle: 'long' }), path('M46 52 L74 52 L71 59 L74 66 L71 73 L74 80 L46 80 L49 73 L46 66 L49 59 Z', C.tan, C.ink, 1.4), reach(60, 1, -1, 44, 66), reach(60, 1, 1, 76, 66)),
-    arrow(14, 66, 34, 66, HL, 2.8), arrow(106, 66, 86, 66, HL, 2.8), greyed(at(102, 100, 0.5, rect(-14, -14, 28, 28, C.tan, 1, C.ink, 1.4)))),
-  'jinre.veckning': all(bg(), ...['#8a5a32', SAND, ROCK, '#c9a27a', '#6f6458'].map((c, i) => path(`M4 ${40 + i * 12} C24 ${20 + i * 12} 40 ${20 + i * 12} 60 ${40 + i * 12} C80 ${60 + i * 12} 96 ${60 + i * 12} 116 ${40 + i * 12} L116 ${52 + i * 12} C96 ${72 + i * 12} 80 ${72 + i * 12} 60 ${52 + i * 12} C40 ${32 + i * 12} 24 ${32 + i * 12} 4 ${52 + i * 12} Z`, c, C.ink, 0.9)),
-    rect(4, 100, 112, 12, '#6f6458', 0, null), arrow(6, 20, 22, 20, HL, 3), arrow(114, 20, 98, 20, HL, 3), oval(60, 58, 50, 32)),
+    waIn('jinre-trycka-ihop-l', -10, 0, arrow(14, 66, 34, 66, HL, 2.8)), waIn('jinre-trycka-ihop-r', 10, 0, arrow(106, 66, 86, 66, HL, 2.8)), greyed(at(102, 100, 0.5, rect(-14, -14, 28, 28, C.tan, 1, C.ink, 1.4)))),
+  'jinre.veckning': all(bg(), moving('jinre-veckning', '0%,15%{transform:scale(1,.35)}65%,100%{transform:scale(1,1)}', { dur: 3, spin: true }, ...['#8a5a32', SAND, ROCK, '#c9a27a', '#6f6458'].map((c, i) => path(`M4 ${40 + i * 12} C24 ${20 + i * 12} 40 ${20 + i * 12} 60 ${40 + i * 12} C80 ${60 + i * 12} 96 ${60 + i * 12} 116 ${40 + i * 12} L116 ${52 + i * 12} C96 ${72 + i * 12} 80 ${72 + i * 12} 60 ${52 + i * 12} C40 ${32 + i * 12} 24 ${32 + i * 12} 4 ${52 + i * 12} Z`, c, C.ink, 0.9))),
+    rect(4, 100, 112, 12, '#6f6458', 0, null), waIn('jinre-veckning-l', -10, 0, arrow(6, 20, 22, 20, HL, 3)), waIn('jinre-veckning-r', 10, 0, arrow(114, 20, 98, 20, HL, 3)), oval(60, 58, 50, 32)),
   'jinre.veckberg': all(bg(), path('M4 112 L4 70 L26 34 L44 60 L64 22 L86 58 L104 36 L116 52 L116 112 Z', ROCK, C.ink, 1.4), path('M60 30 L64 22 L68 30 Z M23 40 L26 34 L29 40 Z M101 42 L104 36 L107 42 Z', SNOW, C.ink, 0.8),
     ...[0, 1, 2, 3].map((i) => path(`M8 ${80 + i * 8} C28 ${60 + i * 8} 44 ${60 + i * 8} 62 ${80 + i * 8} C80 ${100 + i * 8} 96 ${96 + i * 8} 112 ${76 + i * 8}`, 'none', ['#8a5a32', SAND, '#c9a27a', '#6f6458'][i]!, 3)), oval(60, 82, 52, 26)),
   'jinre.bergstopp': all(bg(), path('M4 112 L60 20 L116 112 Z', ROCK, C.ink, 1.4), path('M48 40 L60 20 L72 40 L66 36 L60 42 L54 36 Z', SNOW, C.ink, 1), line('M60 20 L60 6', C.dark, 1.4), path('M60 6 L72 9 L60 12 Z', C.red, C.ink, 0.8), cloud(24, 56, 0.7), cloud(98, 62, 0.6), ring(60, 22, 14)),

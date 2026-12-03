@@ -1,11 +1,11 @@
 {
  "id": "m.snofall-och-hagel",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Snöfall och hagel",
  "titleJa": "{降雪|こうせつ}とひょう",
- "descriptionSv": "Snöfall och hagel: snöfall, snöflinga, minusgrader, singla, nysnö, snötäcke, pudersnö, blötsnö, snöyra, snödriva, snöblandat regn, tina, hagel, hagla och hagelkorn.",
- "descriptionJa": "{降雪|こうせつ}とひょう：{降雪|こうせつ}、{雪|ゆき}のひとひら、{氷点下|ひょうてんか}、ひらひら{舞|ま}い{落|お}ちる、{新雪|しんせつ}、{積雪|せきせつ}、{粉雪|こなゆき}、{湿|しめ}った{雪|ゆき}、{吹雪|ふぶき}、{雪|ゆき}の{吹|ふ}きだまり、みぞれ、{溶|と}ける、ひょう、ひょうが{降|ふ}る、ひょうの{粒|つぶ}。",
+ "descriptionSv": "Lär dig beskriva olika sorters snö och snöväder och förklara hur hagel bildas i stora åskmoln.",
+ "descriptionJa": "いろいろな{種類|しゅるい}の{雪|ゆき}や{雪|ゆき}の{天気|てんき}を{説明|せつめい}できるようになり、{大|おお}きな{雷雲|らいうん}の{中|なか}でひょうがどうやってできるかを{学|まな}びます。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -83,7 +83,7 @@
  "reading": {
   "titleSv": "Snö i Östersund",
   "paragraphs": [
-   "I januari åker Yuki till Östersund för att hälsa på Eriks familj. När hon går av tåget pågår ett stort snöfall. Det är tolv minusgrader, och stora snöflingor singlar ner från himlen. – Varje snöflinga har sex armar, säger Eriks pappa Anders. Men man hittar nästan aldrig två snöflingor som är exakt lika.",
+   "I januari åker Yuki till Östersund för att hälsa på Eriks familj. När hon går av tåget pågår ett stort snöfall. Det är tolv minusgrader, och stora snöflingor singlar ner från himlen. – Iskristallerna i en snöflinga har nästan alltid sex armar, säger Eriks pappa Anders. Men man hittar nästan aldrig två snöflingor som är exakt lika.",
    "På morgonen ligger det trettio centimeter nysnö, och hela staden är täckt av ett vitt snötäcke. Det är kallt och torrt, så snön är lätt pudersnö. – Pudersnö är lätt och fin, säger Anders. När det är nära noll grader blir snön i stället tung och blöt. Den kallas blötsnö, och den är bra om man vill bygga en snögubbe.",
    "På eftermiddagen börjar det blåsa, och det blir snöyra. Vinden lyfter snön och samlar den i höga snödrivor längs vägen. Några dagar senare blir det varmare. Då kommer snöblandat regn, och snön börjar tina.",
    "Yuki frågar om det någon gång haglar i Sverige. – Ja, men oftast på sommaren, svarar Anders. Hagel bildas i stora bymoln. Starka vindar i molnet bär små bitar av is upp och ner, och varje gång fryser ett nytt skikt av is fast på dem. Till slut blir de så tunga att de faller ner.",
@@ -94,7 +94,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många armar har en snöflinga?",
+    "promptSv": "Hur många armar har iskristallerna i en snöflinga?",
     "options": [
      "Sex",
      "Fyra",
@@ -102,8 +102,8 @@
      "Tolv"
     ],
     "correctIndex": 0,
-    "explanationSv": "Varje snöflinga har sex armar …",
-    "explanationJa": "{雪|ゆき}のひとひらには{六|ろっ}{本|ぽん}の{腕|うで}があります。"
+    "explanationSv": "Iskristallerna i en snöflinga har nästan alltid sex armar …",
+    "explanationJa": "{雪|ゆき}のひとひらをつくる{氷|こおり}の{結晶|けっしょう}には、ほとんどいつも{六|ろっ}{本|ぽん}の{腕|うで}があります。"
    },
    {
     "kind": "choice",
@@ -161,8 +161,24 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken, Snö: snökristaller är sexkantiga; torr, lätt snö vid låga temperaturer, blöt snö när det är nära 0 °C.",
-   "SMHI Kunskapsbanken, Hagel: hagel bildas i bymoln (cumulonimbus) med kraftiga uppvindar där iskornen växer i skikt; i Sverige vanligast under sommarhalvåret i samband med åska, oftast mindre än 1 cm men ibland flera centimeter."
+   {
+    "text": "Snökristaller är sexkantiga och har ofta sex armar; en snöflinga består ofta av flera kristaller som har fastnat i varandra. Vid låga temperaturer blir snön torr och lätt, nära 0 °C blir den blöt och tung.",
+    "source": "SMHI Kunskapsbanken, ”Snö”; Nationalencyklopedin, ”snö”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hagel bildas i bymoln med kraftiga uppvindar, där iskornen växer i skikt när de förs upp och ned i molnet. I Sverige är hagel vanligast under sommarhalvåret i samband med åska; de flesta hagelkorn är mindre än 1 cm, men korn på flera centimeter förekommer.",
+    "source": "SMHI Kunskapsbanken, ”Hagel”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Japanska meteorologer skiljer på 雹 (hyō, iskorn som är 5 mm eller större) och 霰 (arare, mindre än 5 mm).",
+    "source": "Japan Meteorological Agency, 予報用語",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +189,6 @@
    "Har du varit med om hagel? Hur var det?",
    "Vad kan man göra när det har kommit mycket nysnö?"
   ]
- }
+ },
+ "standard": 2
 }
