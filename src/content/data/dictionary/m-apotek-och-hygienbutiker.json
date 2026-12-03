@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.receptfri",
@@ -60,6 +64,10 @@
       {
        "sv": "Receptfri medicin finns också i mataffären.",
        "ja": "{市販薬|しはんやく}はスーパーにもあります。"
+      },
+      {
+       "sv": "Den här medicinen är inte receptfri, så du måste gå till en läkare först.",
+       "ja": "この{薬|くすり}は{処方箋|しょほうせん}が{必要|ひつよう}なので、まず{医者|いしゃ}に{行|い}かなければなりません。"
       }
      ],
      "tags": [
@@ -73,9 +81,17 @@
      "explanation": {
       "sv": "Receptfri medicin kan man köpa själv på apoteket eller i affären, utan att en läkare först har skrivit ett recept. Det gäller till exempel vissa tabletter mot ont i huvudet.",
       "ja": "「receptfri」な{薬|くすり}は、{先|さき}に{医者|いしゃ}に{処方箋|しょほうせん}を{書|か}いてもらわなくても、{薬局|やっきょく}や{店|みせ}で{自分|じぶん}で{買|か}えます。{一部|いちぶ}の{頭痛薬|ずつうやく}などがそうです。"
-     }
+     },
+     "collocations": [
+      "receptfri medicin",
+      "receptfria tabletter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halstablett",
@@ -112,7 +128,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kosttillskott",
@@ -138,6 +158,10 @@
       {
        "sv": "Många tar vitaminer som kosttillskott på vintern.",
        "ja": "{冬|ふゆ}にはビタミンをサプリとして{飲|の}む{人|ひと}が{多|おお}いです。"
+      },
+      {
+       "sv": "Läkaren sa att jag inte behöver några kosttillskott.",
+       "ja": "{医者|いしゃ}は、サプリメントは{必要|ひつよう}ないと{言|い}いました。"
       }
      ],
      "tags": [
@@ -151,9 +175,17 @@
      "explanation": {
       "sv": "Kosttillskott är tabletter, pulver eller drycker med till exempel vitaminer eller mineraler, som man tar extra, förutom maten. Den som äter många olika sorters mat behöver oftast inte så mycket.",
       "ja": "「kosttillskott」は、ビタミンやミネラルなどが{入|はい}った{錠剤|じょうざい}・{粉|こな}・{飲|の}み{物|もの}で、{食事|しょくじ}の{補|おぎな}いとして{取|と}ります。いろいろなものを{食|た}べている{人|ひと}は、たいていそれほど{必要|ひつよう}ありません。"
-     }
+     },
+     "collocations": [
+      "ta kosttillskott",
+      "kosttillskott med vitaminer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.plåster",
@@ -181,6 +213,7 @@
        "ja": "ばんそうこうある？"
       }
      ],
+     "labelSv": "sår",
      "tags": [
       "handel",
       "butik",
@@ -188,9 +221,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.plåster.2",
+     "ja": "（{比喩的|ひゆてき}に）せめてもの{慰|なぐさ}め",
+     "defSv": "Något som gör det lite lättare när något har gått dåligt.",
+     "defJa": "うまくいかなかったときに、{少|すこ}し{気持|きも}ちを{楽|らく}にしてくれるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget förlorade, men det fina målet var ett plåster på såren.",
+       "ja": "チームは{負|ま}けましたが、すばらしいゴールがせめてもの{慰|なぐさ}めでした。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "usageNote": {
+      "sv": "Används ofta i uttrycket plåster på såren.",
+      "ja": "よく「plåster på såren」という{形|かたち}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handsprit",
@@ -227,7 +288,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hygienbutik",
@@ -264,7 +329,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hygienartikel",
@@ -301,7 +370,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oparfymerad",
@@ -335,9 +408,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Oparfymerade varor har ingen extra doft. De är bra för den som har känslig hud eller mår dåligt av starka dofter.",
+      "ja": "{無香料|むこうりょう}の{商品|しょうひん}には{香|かお}りがついていません。{肌|はだ}が{弱|よわ}い{人|ひと}や、{強|つよ}い{香|かお}りで{気分|きぶん}が{悪|わる}くなる{人|ひと}に{向|む}いています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.solkräm",
@@ -374,7 +455,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.våtservett",
@@ -411,7 +496,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bomullspinne",
@@ -448,7 +537,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blöja",
@@ -485,7 +578,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mensskydd",
@@ -522,7 +619,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tampong",
@@ -559,7 +660,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

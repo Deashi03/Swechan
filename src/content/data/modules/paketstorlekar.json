@@ -1,11 +1,11 @@
 {
  "id": "m.paketstorlekar",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-02",
  "titleSv": "Paketstorlekar",
  "titleJa": "{荷物|にもつ}のサイズ",
- "descriptionSv": "Paketstorlekar och packning: paketstorlek, maxmått, maxvikt, omkrets, skrymmande, storbrev, varubrev, packa in, bubbelplast, kartong, fylla ut, tomrum, packtejp, tejpa igen och varsamt.",
- "descriptionJa": "{荷物|にもつ}のサイズと{梱包|こんぽう}：サイズ、{最大|さいだい}サイズ、{最大|さいだい}{重量|じゅうりょう}、{周囲|しゅうい}の{長|なが}さ、かさばる、{定形外|ていけいがい}{郵便|ゆうびん}、{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}、{梱包|こんぽう}する、プチプチ、{段|だん}ボール{箱|ばこ}、すき{間|ま}を{埋|う}める、すき{間|ま}、{梱包|こんぽう}テープ、テープで{閉|と}じる、{丁寧|ていねい}に。",
+ "descriptionSv": "Lär dig vad som bestämmer priset på ett paket och hur du packar så att sakerna inte går sönder på vägen.",
+ "descriptionJa": "{荷物|にもつ}の{料金|りょうきん}が{何|なに}で{決|き}まるか、そして{中身|なかみ}が{途中|とちゅう}で{壊|こわ}れないような{梱包|こんぽう}の{仕方|しかた}を{学|まな}びます。",
  "categoryId": "R01-A05-T05",
  "tags": [
   "post"
@@ -85,7 +85,7 @@
    "Hon har en kudde och tre koppar. Kudden är lätt men skrymmande. Ett mellanstort paket räcker. Längd plus omkrets får inte vara för mycket.",
    "Hon packar in kopparna i bubbelplast. Sedan måste hon fylla ut med tidningspapper, så att det inte finns något tomrum i kartongen.",
    "Hon tejpar igen kartongen med packtejp. På paketet skriver hon: ”Hanteras varsamt”.",
-   "Dokumenten till banken skickar hon som storbrev. En liten bok till Yui skickar Mia som varubrev, eftersom det är billigare.",
+   "Dokumenten till banken skickar hon som storbrev. En liten bok till en kompis i Sverige skickar Mia som varubrev.",
    "Paketet väger fyra kilo. ”Det kostar mer än sakerna”, skrattar Aiko."
   ],
   "questions": [
@@ -140,7 +140,7 @@
     "focus": "detail",
     "statementSv": "Mia skickar boken som storbrev.",
     "correct": false,
-    "explanationSv": "En liten bok till Yui skickar Mia som varubrev.",
+    "explanationSv": "En liten bok till en kompis i Sverige skickar Mia som varubrev.",
     "explanationJa": "{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}で{送|おく}ります。"
    },
    {
@@ -154,7 +154,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Hos PostNord får ett paket som skickas till ett ombud väga högst 20 kilo, vara högst 1,5 meter långt, och längd plus omkrets får vara högst 3 meter.",
+    "source": "PostNord, PostNord Service Point (postnord.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Varubrev skickas bara till adresser i Sverige och får väga högst 2 kilo.",
+    "source": "PostNord, Varubrev (postnord.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -165,5 +176,6 @@
    "Sparar du kartonger och bubbelplast?",
    "Vilka paketstorlekar finns hos posten i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.erbjudande",
@@ -71,7 +75,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.erbjudande.2",
@@ -93,9 +98,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kampanj",
@@ -123,6 +133,7 @@
        "ja": "キャンペーンは{日曜日|にちようび}までです。"
       }
      ],
+     "labelSv": "i butik",
      "tags": [
       "handel",
       "butik",
@@ -130,9 +141,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kampanj.2",
+     "ja": "（{社会的|しゃかいてき}な）キャンペーン、{運動|うんどう}",
+     "defSv": "Arbete under en viss tid för att få många människor att tycka eller göra något.",
+     "defJa": "ある{期間|きかん}、{多|おお}くの{人|ひと}にある{考|かんが}えを{持|も}ってもらったり、{何|なに}かをしてもらったりするための{活動|かつどう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skolan har en kampanj för att fler ska cykla.",
+       "ja": "{学校|がっこう}では、もっと{多|おお}くの{人|ひと}が{自転車|じてんしゃ}に{乗|の}るようにキャンペーンをしています。"
+      }
+     ],
+     "labelSv": "för en idé",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.extrapris",
@@ -169,7 +204,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rabatt",
@@ -205,7 +244,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.rabatt.2",
@@ -226,9 +266,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nedsatt",
@@ -255,6 +300,7 @@
        "ja": "{昨日|きのう}のパンは{値下|ねさ}げされています。"
       }
      ],
+     "labelSv": "om pris",
      "tags": [
       "handel",
       "butik",
@@ -262,9 +308,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Nedsatta varor har ofta en röd eller gul lapp. Man säger att priset är nedsatt eller att varan är nedsatt.",
+      "ja": "{値下|ねさ}げされた{商品|しょうひん}には、よく{赤|あか}や{黄色|きいろ}のシールが{貼|は}ってあります。「priset är nedsatt（{値段|ねだん}が{下|さ}がっている）」とも、「varan är nedsatt（{商品|しょうひん}が{値下|ねさ}げされている）」とも{言|い}います。"
      }
+    },
+    {
+     "id": "s.nedsatt.2",
+     "ja": "（{聴力|ちょうりょく}・{視力|しりょく}などが）{低下|ていか}した",
+     "defSv": "Som inte fungerar lika bra som förut, till exempel om hörseln eller synen.",
+     "defJa": "{耳|みみ}や{目|め}などが、{前|まえ}ほどよく{働|はたら}かない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Med åren blir hörseln ofta nedsatt.",
+       "ja": "{年|とし}をとると、{聴力|ちょうりょく}が{落|お}ちることがよくあります。"
+      }
+     ],
+     "labelSv": "om kroppen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halva-priset",
@@ -296,7 +370,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tre-för-två",
@@ -326,9 +404,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med tre för två får man en vara gratis om man köper tre. Det lönar sig bara om man verkligen behöver alla tre.",
+      "ja": "「tre för två」では、{三|みっ}つ{買|か}うと{一|ひと}つが{無料|むりょう}になります。{三|みっ}つとも{本当|ほんとう}に{必要|ひつよう}なときだけ{得|とく}になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rea",
@@ -365,7 +451,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medlemspris",
@@ -402,7 +492,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bonus",
@@ -430,6 +524,7 @@
        "ja": "{買|か}い{物|もの}のたびにポイントがつきます。"
       }
      ],
+     "labelSv": "i butik",
      "tags": [
       "handel",
       "butik",
@@ -437,9 +532,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.bonus.2",
+     "ja": "（{仕事|しごと}の）ボーナス、{特別手当|とくべつてあて}",
+     "defSv": "Extra pengar som man får från jobbet, till exempel när man har gjort ett bra arbete.",
+     "defJa": "いい{仕事|しごと}をしたときなどに、{会社|かいしゃ}からもらう{特別|とくべつ}なお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Alla på kontoret fick en bonus i december.",
+       "ja": "オフィスのみんなが12{月|がつ}にボーナスをもらいました。"
+      }
+     ],
+     "labelSv": "på jobbet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kupong",
@@ -476,7 +595,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.per-hushåll",
@@ -506,9 +629,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Står det ”högst tre per hushåll” får varje familj bara köpa tre. Butiken vill att fler kunder ska kunna köpa den billiga varan.",
+      "ja": "「högst tre per hushåll」と{書|か}いてあれば、{一世帯|いっせたい}{三|みっ}つまでしか{買|か}えません。{安|やす}い{商品|しょうひん}をより{多|おお}くのお{客|きゃく}さんが{買|か}えるようにするためです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-till",
@@ -664,7 +795,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

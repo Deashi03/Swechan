@@ -26,15 +26,40 @@
        "ja": "ジャケットをカートに{入|い}れます。"
       }
      ],
+     "labelSv": "på nätet",
      "tags": [
       "handel",
       "internet"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.varukorg.2",
+     "ja": "（{店|みせ}で{持|も}つ）{手|て}さげかご",
+     "defSv": "En korg som man bär varorna i när man handlar i en butik.",
+     "defJa": "{店|みせ}で{買|か}い{物|もの}をするとき、{商品|しょうひん}を{入|い}れて{持|も}つかご。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon tog en varukorg vid dörren.",
+       "ja": "{彼女|かのじょ}は{入|い}り{口|ぐち}でかごを{取|と}りました。"
+      }
+     ],
+     "labelSv": "i butik",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rabattkod",
@@ -70,7 +95,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frakt",
@@ -96,8 +125,13 @@
       {
        "sv": "Frakten kostar 49 kronor.",
        "ja": "{送料|そうりょう}は49クローナです。"
+      },
+      {
+       "sv": "Frakten blev dyrare än själva varan.",
+       "ja": "{送料|そうりょう}が{商品|しょうひん}そのものより{高|たか}くなりました。"
       }
      ],
+     "labelSv": "kostnad",
      "tags": [
       "handel",
       "internet"
@@ -108,9 +142,48 @@
      "explanation": {
       "sv": "Frakt är det man betalar för att få en vara skickad hem eller till en butik nära hemmet. Många nätbutiker har fri frakt om man handlar för en viss summa.",
       "ja": "「frakt」は、{商品|しょうひん}を{家|いえ}や{近|ちか}くの{店|みせ}に{送|おく}ってもらうために{払|はら}うお{金|かね}です。{多|おお}くのオンラインショップは、{一定|いってい}の{金額|きんがく}{以上|いじょう}{買|か}うと{送料|そうりょう}{無料|むりょう}になります。"
-     }
+     },
+     "order": 1,
+     "usageNote": {
+      "sv": "Frakt är det man betalar för att få varan skickad. Fraktfri betyder att man inte behöver betala någon frakt.",
+      "ja": "「frakt」は{商品|しょうひん}を{送|おく}ってもらうために{払|はら}うお{金|かね}です。「fraktfri」は{送料|そうりょう}を{払|はら}わなくてよいという{意味|いみ}です。"
+     },
+     "collocations": [
+      "fri frakt",
+      "betala frakt",
+      "frakten kostar"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.standardleverans.1",
+       "relation": "related"
+      }
+     ]
+    },
+    {
+     "id": "s.frakt.2",
+     "ja": "{貨物|かもつ}、{積|つ}み{荷|に}",
+     "defSv": "Varor som skickas med båt, tåg, flyg eller lastbil.",
+     "defJa": "{船|ふね}や{列車|れっしゃ}、{飛行機|ひこうき}、トラックで{送|おく}られる{品物|しなもの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Båten går med frakt till Finland.",
+       "ja": "その{船|ふね}は{貨物|かもつ}を{積|つ}んでフィンランドへ{行|い}きます。"
+      }
+     ],
+     "labelSv": "last",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fraktfri",
@@ -143,9 +216,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Fraktfri betyder att man inte betalar något för att få varan skickad. Många nätbutiker är fraktfria om man handlar för en viss summa.",
+      "ja": "「fraktfri」は、{商品|しょうひん}を{送|おく}ってもらうのにお{金|かね}を{払|はら}わないことです。ある{金額|きんがく}{以上|いじょう}{買|か}えば{送料|そうりょう}{無料|むりょう}になるネットショップがたくさんあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.totalsumma",
@@ -181,7 +262,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-till-kassan",
@@ -221,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skapa-ett-konto",
@@ -261,7 +350,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handla-som-gäst",
@@ -301,7 +394,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fylla-i",
@@ -331,6 +428,7 @@
        "ja": "{住所|じゅうしょ}を{記入|きにゅう}してください。"
       }
      ],
+     "labelSv": "formulär",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -344,9 +442,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fylla-i.2",
+     "ja": "（{話|はなし}に）{付|つ}け{足|た}す",
+     "defSv": "Säga det som någon annan har glömt eller inte har sagt.",
+     "defJa": "ほかの{人|ひと}が{忘|わす}れたことや{言|い}わなかったことを{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag berättar, och du får fylla i om jag glömmer något.",
+       "ja": "{私|わたし}が{話|はな}すので、{何|なに}か{忘|わす}れたら{付|つ}け{足|た}してください。"
+      }
+     ],
+     "labelSv": "lägga till",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kryssa-i",
@@ -391,7 +513,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.betalsätt",
@@ -427,7 +553,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.delbetalning",
@@ -453,6 +583,10 @@
       {
        "sv": "Man kan välja delbetalning.",
        "ja": "{分割|ぶんかつ}{払|ばら}いを{選|えら}べます。"
+      },
+      {
+       "sv": "Hon köpte datorn på delbetalning och betalar 300 kronor i månaden.",
+       "ja": "{彼女|かのじょ}はパソコンを{分割|ぶんかつ}{払|ばら}いで{買|か}い、{毎月|まいつき}300クローナ{払|はら}っています。"
       }
      ],
      "tags": [
@@ -465,9 +599,17 @@
      "explanation": {
       "sv": "Delbetalning betyder att man betalar en dyr vara lite i taget, till exempel en del varje månad, i stället för allt på en gång. Det kostar ofta extra, eftersom det kommer avgifter.",
       "ja": "「delbetalning」は、{高|たか}い{商品|しょうひん}を{一度|いちど}にではなく、{毎月|まいつき}{少|すこ}しずつなど、{分|わ}けて{払|はら}うことです。{手数料|てすうりょう}がかかるので、よく{余分|よぶん}にお{金|かね}がかかります。"
-     }
+     },
+     "collocations": [
+      "betala med delbetalning",
+      "välja delbetalning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.orderbekräftelse",
@@ -501,9 +643,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En orderbekräftelse kommer oftast med mejl direkt efter köpet. Där står vad man har köpt, vad det kostar och ett nummer för beställningen.",
+      "ja": "{注文|ちゅうもん}{確認|かくにん}は、たいてい{買|か}ったすぐあとにメールで{届|とど}きます。{買|か}ったもの、{値段|ねだん}、{注文|ちゅうもん}の{番号|ばんごう}が{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordernummer",
@@ -539,7 +689,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
