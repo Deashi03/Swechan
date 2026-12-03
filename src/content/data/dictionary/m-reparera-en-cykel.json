@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pumpa-verb",
@@ -64,6 +68,7 @@
        "ja": "{自転車|じてんしゃ}に{空気|くうき}を{入|い}れないと。"
       }
      ],
+     "labelSv": "luft",
      "frame": {
       "subject": "Hon",
       "complement": "däcken"
@@ -75,9 +80,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.pumpa-verb.2",
+     "ja": "（{人|ひと}から）{聞|き}き{出|だ}す",
+     "defSv": "Fråga någon mycket för att få veta något.",
+     "defJa": "{何|なに}かを{知|し}るために、{人|ひと}にたくさん{質問|しつもん}する。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon pumpade honom på information.",
+       "ja": "{彼女|かのじょ}は{彼|かれ}からしつこく{情報|じょうほう}を{聞|き}き{出|だ}しました。"
+      }
+     ],
+     "labelSv": "fråga ut",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.laga-punktering",
@@ -118,7 +148,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lagningssats",
@@ -144,6 +178,10 @@
       {
        "sv": "Lagningssatsen ligger i väskan.",
        "ja": "パンク{修理|しゅうり}キットはかばんに{入|はい}っています。"
+      },
+      {
+       "sv": "Jag köpte en ny lagningssats i cykelaffären.",
+       "ja": "{自転車|じてんしゃ}{店|てん}で{新|あたら}しいパンク{修理|しゅうり}キットを{買|か}いました。"
       }
      ],
      "explanation": {
@@ -157,9 +195,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en lagningssats för cykel",
+      "ha med sig en lagningssats"
+     ],
+     "usageNote": {
+      "sv": "Lagningssatsen är sakerna man använder. Att laga punktering är det man gör med dem.",
+      "ja": "「lagningssats」は{使|つか}う{道具|どうぐ}のことです。「laga punktering」（パンクを{直|なお}す）は、それを{使|つか}ってすることです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.däckjärn",
@@ -185,6 +235,10 @@
       {
        "sv": "Använd två däckjärn för att få av däcket.",
        "ja": "タイヤを{外|はず}すにはタイヤレバーを{二本|にほん}{使|つか}って。"
+      },
+      {
+       "sv": "Utan däckjärn är det svårt att få av däcket.",
+       "ja": "タイヤレバーがないと、タイヤを{外|はず}すのは{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -198,9 +252,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få av däcket med däckjärn",
+      "två däckjärn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byta-slang",
@@ -241,7 +303,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skiftnyckel",
@@ -308,6 +374,10 @@
       {
        "sv": "Sadeln sitter fast med en insexnyckel.",
        "ja": "サドルは{六角|ろっかく}レンチで{留|と}めてあります。"
+      },
+      {
+       "sv": "Jag behöver en mindre insexnyckel.",
+       "ja": "もっと{小|ちい}さい{六角|ろっかく}レンチが{必要|ひつよう}です。"
       }
      ],
      "explanation": {
@@ -321,6 +391,14 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "dra åt med en insexnyckel",
+      "en liten insexnyckel"
+     ],
+     "usageNote": {
+      "sv": "En insexnyckel passar bara i skruvar med ett hål med sex kanter. En skiftnyckel kan man ställa in för olika storlekar, och den tar tag om muttern utifrån.",
+      "ja": "「insexnyckel」は、{六角形|ろっかくけい}の{穴|あな}のあるねじにしか{合|あ}いません。「skiftnyckel」はいろいろな{大|おお}きさに{調整|ちょうせい}でき、ナットを{外側|そとがわ}からつかみます。"
      }
     }
    ],
@@ -364,7 +442,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dra-åt",
@@ -410,7 +492,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lossa",
@@ -451,7 +537,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.lossa.2",
@@ -537,7 +624,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
     },
     {
      "id": "s.hoppa-av.2",
@@ -563,7 +651,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.hoppa-av.3",
@@ -580,7 +669,8 @@
      "labelSv": "hoppa ner",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.hoppa-av.4",
@@ -603,7 +693,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "level": "B2"
+     "level": "B2",
+     "order": 4
     }
    ],
    "senseInventory": {
@@ -635,6 +726,10 @@
       {
        "sv": "Bromsklossarna är slitna.",
        "ja": "ブレーキシューがすり{減|へ}っています。"
+      },
+      {
+       "sv": "Han bytte bromsklossar på cykeln.",
+       "ja": "{彼|かれ}は{自転車|じてんしゃ}のブレーキシューを{交換|こうかん}しました。"
       }
      ],
      "explanation": {
@@ -648,9 +743,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "byta bromsklossar",
+      "slitna bromsklossar"
+     ],
+     "usageNote": {
+      "sv": "När bromsklossarna är slitna kan bromsarna gnissla. Då är det dags att byta dem.",
+      "ja": "ブレーキシューがすり{減|へ}ると、ブレーキが「gnissla」（キーキー{鳴|な}る）ことがあります。そうなったら{交換|こうかん}するときです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gnissla",
@@ -679,6 +786,7 @@
        "ja": "ブレーキがキーキー{鳴|な}ります。"
       }
      ],
+     "labelSv": "ljud",
      "frame": {
       "subject": "Dörren"
      },
@@ -689,9 +797,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gnissla.2",
+     "ja": "（{関係|かんけい}が）ぎくしゃくする",
+     "defSv": "Om ett arbete eller en grupp: inte fungera bra, för att folk inte är överens.",
+     "defJa": "{仕事|しごと}やグループについて：{意見|いけん}が{合|あ}わず、うまくいかない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det har gnisslat i laget den senaste tiden.",
+       "ja": "{最近|さいきん}、チームの{中|なか}がぎくしゃくしています。"
+      }
+     ],
+     "labelSv": "inte fungera bra",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rostig",
@@ -718,6 +850,7 @@
        "ja": "チェーンがさびています。"
       }
      ],
+     "labelSv": "metall",
      "tags": [
       "resor",
       "cykel",
@@ -725,9 +858,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Metall blir rostig när den är blöt länge, till exempel när cykeln står ute i regnet. En rostig kedja kan låta och gå sönder.",
+      "ja": "{金属|きんぞく}は{長|なが}い{間|あいだ}{濡|ぬ}れているとさびます。{例|たと}えば{自転車|じてんしゃ}を{雨|あめ}の{中|なか}に{置|お}いておいたときです。さびたチェーンは{音|おと}がしたり、{壊|こわ}れたりすることがあります。"
      }
+    },
+    {
+     "id": "s.rostig.2",
+     "ja": "（{腕|うで}が）さびついた",
+     "defSv": "Som har blivit sämre på något för att man inte har gjort det på länge.",
+     "defJa": "{長|なが}い{間|あいだ}やっていなかったので、{何|なに}かが{下手|へた}になった。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Min franska är lite rostig.",
+       "ja": "{私|わたし}のフランス{語|ご}は{少|すこ}しさびついています。"
+      }
+     ],
+     "labelSv": "inte övad",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

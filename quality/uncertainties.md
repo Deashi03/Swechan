@@ -473,3 +473,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - `synonyms` i stället för en mening om förväxlingsordet: *styrränta*–*penningpolitik*
   - *personalavdelning*: den svenska anteckningen nämner inte ”HR”, som den japanska gör
 - **B6 R03-A03, fakta:** arbetsgivaravgiften 31,42 procent 2026 (sänkningen för unga 2026 nämns inte); betalkontorätten i lagen (2010:751) om betaltjänster; AFS 2023:1 och 2023:2; arbetsplatsträffar i lokala samverkansavtal (Suntarbetsliv); omställningsstöd via Kammarkollegiet; arkivering i sju år efter bokföringslagens ändring 2024; ”ungefär sju av tio sysselsatta” i privat sektor; exporten ”ungefär hälften av BNP”; ISK-sparandets skattefria del; posten delas inte ut varje dag; ”många nya apotek” efter avregleringen 2009; brytpunkten för statlig inkomstskatt 2026 (texten säger ”över 50 000 kr i månaden”)
+
+- **B6 Resor & lokaltrafik (R01-A06), svenska:**
+  - nya betydelser att granska: *nära till* (skratt), *företräde* (förtur, skild från trafikbetydelsen), *slask* (diskho, vardagligt och regionalt), *bot* (bara i "råda bot på"), *grop* (i kinden), *bagageutrymme* (i bil, egen betydelse), *turbulens.2* och *svit.2–3* (C1)
+  - inte tillagda: *hela vägen* (bildligt), *skumpa* (champagne)
+  - *infart förbjuden* "står ofta där en enkelriktad gata slutar" (inte kontrollerat)
+- **B6 R01-A06, japanska:** *åka förbi* (modulbetydelsen kortad till 乗り過ごす), *avgång.2* ("chefen" översatt med 社長), *reservera ett belopp* (与信枠を確保)
+- **B6 R01-A06, fakta:** elbilens räckvidd i kyla (SVT Nyheter, `recheck: "aldrig"`), japanska pass i Stockholm (ambassadens konsulära sidor, inte lästa i detalj), cykling på trottoaren för barn till och med åtta år (trafikförordningen 3 kap., rättat av integratören)

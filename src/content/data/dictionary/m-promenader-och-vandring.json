@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-ut-med-hunden",
@@ -80,7 +84,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.strosa",
@@ -121,7 +129,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stegräknare",
@@ -158,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.motionsspår",
@@ -184,6 +200,10 @@
       {
        "sv": "Vi springer i motionsspåret.",
        "ja": "{森|もり}のジョギングコースを{走|はし}ります。"
+      },
+      {
+       "sv": "Det finns lampor längs motionsspåret.",
+       "ja": "ジョギングコースに{沿|そ}って{照明|しょうめい}があります。"
       }
      ],
      "explanation": {
@@ -197,9 +217,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "springa i motionsspåret",
+      "ett motionsspår med lampor"
+     ],
+     "usageNote": {
+      "sv": "Ett motionsspår är ganska kort och går runt, nära staden. En vandringsled är längre och går ofta genom naturen från en plats till en annan. Båda är ofta markerade med skyltar eller färg.",
+      "ja": "「motionsspår」は{比較的|ひかくてき}{短|みじか}く、{街|まち}の{近|ちか}くを{一周|いっしゅう}します。「vandringsled」はもっと{長|なが}く、よく{自然|しぜん}の{中|なか}をある{場所|ばしょ}から{別|べつ}の{場所|ばしょ}へ{続|つづ}きます。どちらもよく{標識|ひょうしき}や{色|いろ}で「markerad」（{表示|ひょうじ}されている）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stavgång",
@@ -225,6 +257,10 @@
       {
        "sv": "Mormor håller på med stavgång.",
        "ja": "おばあちゃんはノルディックウォーキングをしています。"
+      },
+      {
+       "sv": "Varje morgon går hon stavgång i parken.",
+       "ja": "{彼女|かのじょ}は{毎朝|まいあさ}、{公園|こうえん}でノルディックウォーキングをします。"
       }
      ],
      "explanation": {
@@ -238,9 +274,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "gå stavgång",
+      "hålla på med stavgång"
+     ],
+     "usageNote": {
+      "sv": "Man säger gå stavgång. Stavgång är snabbare och mer som träning än att ta en promenad.",
+      "ja": "「gå stavgång」と{言|い}います。「stavgång」は「ta en promenad」（{散歩|さんぽ}する）より{速|はや}く、もっと{運動|うんどう}に{近|ちか}いものです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vandring",
@@ -277,7 +325,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vandra",
@@ -317,7 +369,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.vandra.2",
@@ -339,9 +392,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vandringsled",
@@ -378,7 +436,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.markerad",
@@ -405,6 +467,7 @@
        "ja": "{道|みち}はオレンジ{色|いろ}で{表示|ひょうじ}されています。"
       }
      ],
+     "labelSv": "med tecken",
      "tags": [
       "resor",
       "promenad",
@@ -412,9 +475,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "En markerad stig har färg på träd eller stenar, så att man inte går fel. Ofta har varje stig sin egen färg.",
+      "ja": "{表示|ひょうじ}された{道|みち}には{木|き}や{石|いし}に{色|いろ}がついていて、{道|みち}を{間違|まちが}えないようになっています。{道|みち}ごとに{色|いろ}が{違|ちが}うことがよくあります。"
      }
+    },
+    {
+     "id": "s.markerad.2",
+     "ja": "はっきりした、{目立|めだ}つ",
+     "defSv": "Som är tydlig och lätt att se eller märka.",
+     "defJa": "はっきりしていて、{見|み}たり{気|き}づいたりしやすい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns en markerad skillnad mellan de två bilarna.",
+       "ja": "その{二台|にだい}の{車|くるま}にははっきりした{違|ちが}いがあります。"
+      }
+     ],
+     "labelSv": "tydlig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.etapp",
@@ -511,6 +602,10 @@
       {
        "sv": "Det är svår terräng med många stenar.",
        "ja": "{石|いし}の{多|おお}い{歩|ある}きにくい{地形|ちけい}です。"
+      },
+      {
+       "sv": "Vi gick i svår terräng hela dagen.",
+       "ja": "{一日中|いちにちじゅう}、{歩|ある}きにくい{地形|ちけい}を{歩|ある}きました。"
       }
      ],
      "explanation": {
@@ -524,9 +619,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "svår terräng",
+      "lätt terräng",
+      "gå i terrängen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rast",
@@ -562,7 +666,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.rast.2",
@@ -584,7 +689,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
    ],
    "senseInventory": {
@@ -618,6 +724,7 @@
        "ja": "{上|のぼ}り{坂|ざか}を{自転車|じてんしゃ}で{走|はし}るのは{大変|たいへん}です。"
       }
      ],
+     "labelSv": "backe",
      "tags": [
       "resor",
       "promenad",
@@ -625,9 +732,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.uppförsbacke.2",
+     "ja": "{苦|くる}しい{状況|じょうきょう}",
+     "defSv": "Något som är svårt och tungt att klara. Man säger ofta i uppförsbacke.",
+     "defJa": "{乗|の}り{越|こ}えるのが{難|むずか}しく、つらいこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget har spelat i uppförsbacke hela året.",
+       "ja": "そのチームは{一年中|いちねんじゅう}{苦|くる}しい{状況|じょうきょう}で{戦|たたか}ってきました。"
+      }
+     ],
+     "labelSv": "svårighet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "usageNote": {
+      "sv": "Man säger ofta i uppförsbacke: Laget spelar i uppförsbacke.",
+      "ja": "よく「i uppförsbacke」（{苦|くる}しい{状況|じょうきょう}で）の{形|かたち}で{使|つか}います：Laget spelar i uppförsbacke.（チームは{苦戦|くせん}している）"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nedförsbacke",
@@ -664,7 +799,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

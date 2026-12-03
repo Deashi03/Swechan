@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ankomstdag",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avresedag",
@@ -106,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.per-natt",
@@ -137,7 +149,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ingår-i-priset",
@@ -166,9 +182,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Det som ingår i priset behöver man inte betala extra för. På hotell är det ofta frukosten, men inte minibaren.",
+      "ja": "「ingår i priset」のものは、{追加|ついか}でお{金|かね}を{払|はら}う{必要|ひつよう}がありません。ホテルでは{朝食|ちょうしょく}がよく{含|ふく}まれていますが、ミニバーは{含|ふく}まれていません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frukostbuffé",
@@ -204,7 +228,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidig-incheckning",
@@ -235,7 +263,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.checka-ut",
@@ -279,7 +311,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utcheckning",
@@ -315,7 +351,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sen-utcheckning",
@@ -346,7 +386,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämna-rummet",
@@ -377,7 +421,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämna-nyckeln",
@@ -408,7 +456,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hotellnota",
@@ -444,7 +496,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.betala-i-förväg",
@@ -473,9 +529,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Att betala i förväg betyder att man betalar innan man får det man har köpt, till exempel när man bokar. Motsatsen är att betala på plats eller efteråt.",
+      "ja": "「betala i förväg」は、{予約|よやく}するときなど、{買|か}ったものを{受|う}け{取|と}る{前|まえ}に{払|はら}うことです。{反対|はんたい}は、その{場|ば}で、または{後|あと}で{払|はら}うことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reservera-ett-belopp",
@@ -496,6 +560,10 @@
       {
        "sv": "Hotellet reserverar ett belopp på 1 000 kronor på kortet.",
        "ja": "ホテルはカードに1000クローナの{与信|よしん}{枠|わく}を{確保|かくほ}します。"
+      },
+      {
+       "sv": "Beloppet reserveras tills du checkar ut.",
+       "ja": "その{金額|きんがく}は、チェックアウトするまで{確保|かくほ}されます。"
       }
      ],
      "explanation": {
@@ -508,9 +576,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "reservera ett belopp på kortet",
+      "beloppet reserveras"
+     ],
+     "usageNote": {
+      "sv": "Att betala i förväg betyder att pengarna verkligen dras från kontot. När hotellet reserverar ett belopp dras pengarna inte, men man kan inte använda dem en tid.",
+      "ja": "「betala i förväg」は、お{金|かね}が{本当|ほんとう}に{口座|こうざ}から{引|ひ}き{落|お}とされることです。ホテルが「reservera ett belopp」するときは{引|ひ}き{落|お}とされず、しばらく{使|つか}えなくなるだけです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

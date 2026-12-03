@@ -27,6 +27,7 @@
        "ja": "ストール{通|どお}り12{番地|ばんち}に{住|す}んでいます。"
       }
      ],
+     "labelSv": "gata",
      "usageNote": {
       "sv": "Man bor på en gata men i en stad: Jag bor på Storgatan i Umeå.",
       "ja": "{通|とお}りには「på」、{町|まち}には「i」を{使|つか}います：Jag bor på Storgatan i Umeå."
@@ -41,9 +42,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.bo-på.2",
+     "ja": "（ホテルなどに）{泊|と}まる",
+     "defSv": "Sova och bo en kort tid, till exempel på hotell.",
+     "defJa": "ホテルなどに{短|みじか}い{間|あいだ}{泊|と}まる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi bor på hotell i tre nätter.",
+       "ja": "{私|わたし}たちはホテルに3{泊|ぱく}します。"
+      }
+     ],
+     "labelSv": "hotell",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvarter",
@@ -80,7 +105,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gatuskylt",
@@ -117,7 +146,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hörnhus",
@@ -154,7 +187,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.udda-nummer",
@@ -186,7 +223,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jämna-nummer",
@@ -222,7 +263,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-baksidan",
@@ -245,6 +290,7 @@
        "ja": "{入|い}り{口|ぐち}は{裏側|うらがわ}にあります。"
       }
      ],
+     "labelSv": "hus",
      "tags": [
       "resor",
       "vägbeskrivning",
@@ -252,9 +298,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.på-baksidan.2",
+     "ja": "{裏面|りめん}に",
+     "defSv": "På den andra sidan av ett papper, ett kort eller liknande.",
+     "defJa": "{紙|かみ}やカードなどの{反対側|はんたいがわ}に。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skriv ditt namn på baksidan.",
+       "ja": "{裏面|りめん}に{名前|なまえ}を{書|か}いてください。"
+      }
+     ],
+     "labelSv": "papper",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gårdshus",
@@ -280,6 +350,10 @@
       {
        "sv": "Vi bor i gårdshuset.",
        "ja": "{私|わたし}たちは{中庭|なかにわ}の{奥|おく}の{建物|たてもの}に{住|す}んでいます。"
+      },
+      {
+       "sv": "Gårdshusen i kvarteret byggdes för länge sedan.",
+       "ja": "その{街区|がいく}の{中庭|なかにわ}の{奥|おく}の{建物|たてもの}は、ずっと{昔|むかし}に{建|た}てられました。"
       }
      ],
      "explanation": {
@@ -291,11 +365,23 @@
       "vägbeskrivning",
       "adress"
      ],
+     "collocations": [
+      "bo i gårdshuset",
+      "gårdshuset på andra sidan gården"
+     ],
+     "usageNote": {
+      "sv": "Ett gårdshus står på baksidan av huset vid gatan. Men på baksidan kan också bara betyda den sida av ett hus som inte är mot gatan.",
+      "ja": "{中庭|なかにわ}の{奥|おく}の{建物|たてもの}は、{通|とお}りに{面|めん}した{建物|たてもの}の{裏|うら}（på baksidan）にあります。でも「på baksidan」は、{単|たん}に{建物|たてもの}の{通|とお}りに{面|めん}していない{側|がわ}という{意味|いみ}でも{使|つか}います。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-gården",
@@ -327,7 +413,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.porttelefon",
@@ -364,7 +454,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-koden",
@@ -392,11 +486,19 @@
       "vägbeskrivning",
       "adress"
      ],
+     "explanation": {
+      "sv": "Många portar i svenska städer går bara att öppna med en kod. Man slår koden på små knappar vid porten.",
+      "ja": "スウェーデンの{町|まち}では、コードがないと{開|あ}かない{入|い}り{口|ぐち}が{多|おお}いです。{入|い}り{口|ぐち}のそばの{小|ちい}さなボタンでコードを{押|お}します。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ringa-på",
@@ -441,7 +543,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.en-trappa-upp",
@@ -462,6 +568,10 @@
       {
        "sv": "Vi bor en trappa upp.",
        "ja": "{私|わたし}たちは2{階|かい}に{住|す}んでいます。"
+      },
+      {
+       "sv": "Kontoret ligger två trappor upp.",
+       "ja": "{事務所|じむしょ}は（{日本式|にほんしき}で）3{階|がい}にあります。"
       }
      ],
      "explanation": {
@@ -473,11 +583,23 @@
       "vägbeskrivning",
       "adress"
      ],
+     "collocations": [
+      "bo en trappa upp",
+      "två trappor upp"
+     ],
+     "usageNote": {
+      "sv": "I hissar står det ofta våningsplan med siffror, och då är en trappa upp våningsplan 1.",
+      "ja": "エレベーターには{数字|すうじ}で{階|かい}（våningsplan）が{書|か}いてあることが{多|おお}く、「en trappa upp」は1{階|かい}と{表示|ひょうじ}されます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.våningsplan",
@@ -514,7 +636,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hitta-fram",
@@ -559,7 +685,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

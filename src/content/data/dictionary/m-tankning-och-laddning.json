@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bensin",
@@ -78,7 +82,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.diesel",
@@ -117,7 +125,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bränsle",
@@ -153,7 +165,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bensinstation",
@@ -189,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mack",
@@ -226,7 +246,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pump",
@@ -261,7 +285,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.pump.2",
@@ -332,7 +357,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tanka-fullt",
@@ -372,7 +401,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spolarvätska",
@@ -411,7 +444,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.elbil",
@@ -447,7 +484,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.laddstolpe",
@@ -483,7 +524,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.laddkabel",
@@ -519,7 +564,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snabbladdare",
@@ -555,7 +604,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räckvidd",
@@ -581,6 +634,10 @@
       {
        "sv": "Bilen har en räckvidd på 400 kilometer.",
        "ja": "その{車|くるま}の{航続距離|こうぞくきょり}は400キロです。"
+      },
+      {
+       "sv": "Räckvidden blir kortare när det är kallt.",
+       "ja": "{寒|さむ}いと{航続距離|こうぞくきょり}が{短|みじか}くなります。"
       }
      ],
      "labelSv": "elbil",
@@ -594,7 +651,13 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "lång räckvidd",
+      "kort räckvidd",
+      "en räckvidd på 400 kilometer"
+     ]
     },
     {
      "id": "s.räckvidd.2",
@@ -620,7 +683,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.räckvidd.3",
@@ -656,7 +720,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
     },
     {
      "id": "s.räckvidd.4",
@@ -676,7 +741,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 4
     }
    ],
    "senseInventory": {
@@ -708,6 +774,10 @@
       {
        "sv": "Vi har en laddhybrid.",
        "ja": "うちはプラグインハイブリッド{車|しゃ}です。"
+      },
+      {
+       "sv": "Laddhybriden går på el till jobbet och på bensin på långa resor.",
+       "ja": "そのプラグインハイブリッド{車|しゃ}は、{仕事|しごと}に{行|い}くときは{電気|でんき}で、{長|なが}い{旅行|りょこう}ではガソリンで{走|はし}ります。"
       }
      ],
      "explanation": {
@@ -720,9 +790,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "köra en laddhybrid",
+      "ladda laddhybriden"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
