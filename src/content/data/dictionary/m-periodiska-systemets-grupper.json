@@ -33,7 +33,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.grupp.2",
@@ -58,9 +59,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.grupp.3",
+     "ja": "（{音楽|おんがく}の）グループ、バンド",
+     "defSv": "Några personer som spelar musik tillsammans.",
+     "defJa": "{一緒|いっしょ}に{音楽|おんがく}を{演奏|えんそう}する{何人|なんにん}かの{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Gruppen spelade sina gamla låtar på festen.",
+       "ja": "そのグループはパーティーで{昔|むかし}の{曲|きょく}を{演奏|えんそう}しました。"
+      }
+     ],
+     "labelSv": "musik",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.grupp.1"
+   }
   },
   {
    "id": "e.period",
@@ -111,8 +137,8 @@
      ],
      "labelSv": "i periodiska systemet",
      "explanation": {
-      "sv": "Raderna i periodiska systemet kallas perioder. Det finns sju perioder. I varje ny period har atomerna ett elektronskal till. När man går från vänster till höger i en period får atomerna en proton och en elektron till för varje ruta. Ordet kommer av att egenskaperna kommer tillbaka på samma sätt i varje ny rad.",
-      "ja": "{周期表|しゅうきひょう}の{横|よこ}の{行|ぎょう}を「period（{周期|しゅうき}）」と{呼|よ}びます。{周期|しゅうき}は{七|なな}つあります。{新|あたら}しい{周期|しゅうき}になるたびに、{原子|げんし}の{電子殻|でんしかく}が{一|ひと}つ{増|ふ}えます。{一|ひと}つの{周期|しゅうき}を{左|ひだり}から{右|みぎ}へ{進|すす}むと、マスごとに{陽子|ようし}と{電子|でんし}が{一|ひと}つずつ{増|ふ}えます。{行|ぎょう}が{変|か}わるたびに{同|おな}じような{性質|せいしつ}がくり{返|かえ}し{現|あらわ}れることから、この{名前|なまえ}がついています。"
+      "sv": "Raderna i periodiska systemet kallas perioder, och det finns sju. I varje ny period har atomerna ett elektronskal till. Namnet kommer av att liknande egenskaper kommer tillbaka i varje ny rad.",
+      "ja": "{周期表|しゅうきひょう}の{横|よこ}の{行|ぎょう}を「period（{周期|しゅうき}）」と{呼|よ}び、{七|なな}つあります。{新|あたら}しい{周期|しゅうき}になるたびに、{原子|げんし}の{電子殻|でんしかく}が{一|ひと}つ{増|ふ}えます。{行|ぎょう}が{変|か}わるたびに{似|に}た{性質|せいしつ}がくり{返|かえ}し{現|あらわ}れることから、この{名前|なまえ}がついています。"
      },
      "tags": [
       "kemi",
@@ -211,7 +237,16 @@
       {
        "sv": "Kalium är så reaktivt att man förvarar det i olja.",
        "ja": "カリウムはとても{反応|はんのう}しやすいので、{油|あぶら}の{中|なか}で{保管|ほかん}します。"
+      },
+      {
+       "sv": "Guld är inte särskilt reaktivt och reagerar nästan inte med luft eller vatten.",
+       "ja": "{金|きん}はあまり{反応|はんのう}しやすくなく、{空気|くうき}や{水|みず}とほとんど{反応|はんのう}しません。"
       }
+     ],
+     "collocations": [
+      "mycket reaktiv",
+      "reaktiva metaller",
+      "mindre reaktiv än"
      ],
      "explanation": {
       "sv": "Ett reaktivt ämne reagerar lätt med andra ämnen, till exempel med syret i luften eller med vatten. Motsatsen är ett ämne som nästan aldrig reagerar, som guld eller ädelgaserna. Ju mer reaktivt ett ämne är, desto försiktigare måste man vara med det.",
@@ -223,9 +258,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i kemi",
+     "order": 1
+    },
+    {
+     "id": "s.reaktiv.2",
+     "ja": "（{自分|じぶん}から{動|うご}かず）{後手|ごて}に{回|まわ}る",
+     "defSv": "Som gör något först när ett problem redan finns, i stället för att planera i förväg.",
+     "defJa": "{前|まえ}もって{計画|けいかく}せず、{問題|もんだい}が{起|お}きてから{初|はじ}めて{行動|こうどう}する。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi har varit för reaktiva och måste börja planera bättre.",
+       "ja": "わたしたちは{後手|ごて}に{回|まわ}りすぎていたので、もっとよく{計画|けいかく}しなければなりません。"
+      }
+     ],
+     "labelSv": "motsats till proaktiv",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.alkalimetall",
@@ -251,7 +311,15 @@
       {
        "sv": "Alkalimetallerna reagerar kraftigt med vatten.",
        "ja": "アルカリ{金属|きんぞく}は{水|みず}と{激|はげ}しく{反応|はんのう}します。"
+      },
+      {
+       "sv": "Alla alkalimetaller är så mjuka att man kan skära dem med en kniv.",
+       "ja": "アルカリ{金属|きんぞく}はどれも、ナイフで{切|き}れるほどやわらかいです。"
       }
+     ],
+     "collocations": [
+      "alkalimetallerna i grupp 1",
+      "en reaktiv alkalimetall"
      ],
      "explanation": {
       "sv": "Alkalimetallerna står längst till vänster i periodiska systemet, i grupp 1. Hit hör bland annat litium och kalium. De är så mjuka att man kan skära dem med en kniv, och de reagerar kraftigt med vatten. Därför hittar man dem aldrig som rena metaller i naturen, utan bara i föreningar, till exempel i salt.",
@@ -265,7 +333,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.natrium",
@@ -291,11 +363,19 @@
       {
        "sv": "Läraren lade en liten bit natrium i vattnet.",
        "ja": "{先生|せんせい}は{小|ちい}さなナトリウムのかけらを{水|みず}に{入|い}れました。"
+      },
+      {
+       "sv": "Rent natrium förvarar man i olja, eftersom det reagerar med luft och vatten.",
+       "ja": "{純粋|じゅんすい}なナトリウムは{空気|くうき}や{水|みず}と{反応|はんのう}するので、{油|あぶら}の{中|なか}で{保管|ほかん}します。"
       }
      ],
+     "collocations": [
+      "natrium och klor",
+      "rent natrium"
+     ],
      "explanation": {
-      "sv": "Natrium är en alkalimetall som är så mjuk att man kan skära den med en kniv. Rent natrium reagerar kraftigt med vatten och kan börja brinna. I naturen finns natrium bara i föreningar. Den vanligaste är vanligt salt, som består av natrium och klor. På förpackningar står det ofta hur mycket natrium maten innehåller.",
-      "ja": "「natrium（ナトリウム）」は、ナイフで{切|き}れるほどやわらかいアルカリ{金属|きんぞく}です。{純粋|じゅんすい}なナトリウムは{水|みず}と{激|はげ}しく{反応|はんのう}し、{燃|も}え{出|だ}すこともあります。{自然界|しぜんかい}では{化合物|かごうぶつ}としてだけ{存在|そんざい}します。いちばん{身近|みぢか}なのはふつうの{塩|しお}で、ナトリウムと{塩素|えんそ}からできています。{食品|しょくひん}のパッケージには、ナトリウムの{量|りょう}がよく{書|か}かれています。"
+      "sv": "Natrium är en alkalimetall som är så mjuk att man kan skära den med en kniv. Rent natrium reagerar kraftigt med vatten och kan börja brinna. I naturen finns natrium bara i föreningar. Den vanligaste är vanligt salt, som består av natrium och klor.",
+      "ja": "「natrium（ナトリウム）」は、ナイフで{切|き}れるほどやわらかいアルカリ{金属|きんぞく}です。{純粋|じゅんすい}なナトリウムは{水|みず}と{激|はげ}しく{反応|はんのう}し、{燃|も}え{出|だ}すこともあります。{自然界|しぜんかい}では{化合物|かごうぶつ}としてだけ{存在|そんざい}します。いちばん{身近|みぢか}なのはふつうの{塩|しお}で、ナトリウムと{塩素|えんそ}からできています。"
      },
      "tags": [
       "kemi",
@@ -305,7 +385,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.halogen",
@@ -331,7 +415,15 @@
       {
        "sv": "Klor och jod är två halogener.",
        "ja": "{塩素|えんそ}とヨウ{素|そ}は{二|ふた}つのハロゲンです。"
+      },
+      {
+       "sv": "Halogenerna bildar salter tillsammans med metaller.",
+       "ja": "ハロゲンは{金属|きんぞく}と{結|むす}びついて{塩|えん}をつくります。"
       }
+     ],
+     "collocations": [
+      "halogenerna i grupp 17",
+      "en halogen och en metall"
      ],
      "explanation": {
       "sv": "Halogenerna står i grupp 17, näst längst till höger i periodiska systemet. Hit hör fluor, klor och jod. De är mycket reaktiva och bildar gärna salter tillsammans med metaller. Namnet betyder ungefär ”den som gör salt” på grekiska. Ordet finns också i halogenlampa, en lampa som har lite halogen i sig.",
@@ -345,7 +437,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.övergångsmetall",
@@ -371,11 +467,19 @@
       {
        "sv": "Järn och koppar är två vanliga övergångsmetaller.",
        "ja": "{鉄|てつ}と{銅|どう}は{二|ふた}つの{身近|みぢか}な{遷移金属|せんいきんぞく}です。"
+      },
+      {
+       "sv": "Guld är en övergångsmetall som nästan inte reagerar alls.",
+       "ja": "{金|きん}は、ほとんど{反応|はんのう}しない{遷移金属|せんいきんぞく}です。"
       }
      ],
+     "collocations": [
+      "övergångsmetallerna i mitten",
+      "en vanlig övergångsmetall"
+     ],
      "explanation": {
-      "sv": "Övergångsmetallerna fyller det breda, låga blocket i mitten av periodiska systemet, grupp 3 till 12. Hit hör många av de metaller som vi använder mest i vardagen: järn, koppar, silver och guld. De är oftast hårda, leder el bra och reagerar mindre kraftigt än alkalimetallerna.",
-      "ja": "「övergångsmetall（{遷移金属|せんいきんぞく}）」は、{周期表|しゅうきひょう}の{真|ま}ん{中|なか}にある{横|よこ}に{広|ひろ}く{低|ひく}いブロック、{第|だい}3{族|ぞく}から{第|だい}12{族|ぞく}の{金属|きんぞく}です。{鉄|てつ}、{銅|どう}、{銀|ぎん}、{金|きん}など、{日常|にちじょう}でよく{使|つか}う{金属|きんぞく}の{多|おお}くがここに{入|はい}ります。たいてい{硬|かた}く、{電気|でんき}をよく{通|とお}し、アルカリ{金属|きんぞく}ほど{激|はげ}しくは{反応|はんのう}しません。"
+      "sv": "Övergångsmetallerna fyller det breda, låga blocket i mitten av periodiska systemet, grupp 3 till 12. Hit hör många av de metaller som vi använder mest i vardagen: järn, koppar, silver och guld. De är oftast hårdare än alkalimetallerna, leder el bra och reagerar mindre kraftigt.",
+      "ja": "「övergångsmetall（{遷移金属|せんいきんぞく}）」は、{周期表|しゅうきひょう}の{真|ま}ん{中|なか}にある{横|よこ}に{広|ひろ}く{低|ひく}いブロック、{第|だい}3{族|ぞく}から{第|だい}12{族|ぞく}の{金属|きんぞく}です。{鉄|てつ}、{銅|どう}、{銀|ぎん}、{金|きん}など、{日常|にちじょう}でよく{使|つか}う{金属|きんぞく}の{多|おお}くがここに{入|はい}ります。たいていアルカリ{金属|きんぞく}より{硬|かた}く、{電気|でんき}をよく{通|とお}し、それほど{激|はげ}しくは{反応|はんのう}しません。"
      },
      "tags": [
       "kemi",
@@ -385,7 +489,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
