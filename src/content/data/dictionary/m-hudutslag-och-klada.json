@@ -62,7 +62,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klåda",
@@ -99,7 +103,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kliande",
@@ -127,6 +135,10 @@
        "ja": "{彼|かれ}の{腕|うで}にかゆい{発疹|ほっしん}があります。"
       }
      ],
+     "explanation": {
+      "sv": "Kliande beskriver huden när man hela tiden vill riva sig, till exempel på ett myggbett. Man kan också säga att det kliar.",
+      "ja": "「kliande」は、たとえば{蚊|か}に{刺|さ}された{所|ところ}のように、ずっとかきたくなる{皮膚|ひふ}の{様子|ようす}を{表|あらわ}します。「det kliar（かゆい）」とも{言|い}えます。"
+     },
      "tags": [
       "hälsa",
       "symtom",
@@ -136,7 +148,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riva-sig",
@@ -168,6 +184,8 @@
      "frame": {
       "subject": "Hon"
      },
+     "labelSv": "klia",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -176,8 +194,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.riva-sig.2",
+     "ja": "（とがったもので）ひっかき{傷|きず}をつくる",
+     "defSv": "Få ett litet sår när man kommer åt något vasst.",
+     "defJa": "とがったものに{当|あ}たって、{小|ちい}さな{傷|きず}ができる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon rev sig på armen när hon plockade bär i skogen.",
+       "ja": "{彼女|かのじょ}は{森|もり}でベリーを{摘|つ}んでいるときに、{腕|うで}にひっかき{傷|きず}をつくりました。"
+      }
+     ],
+     "labelSv": "sår",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rodnad",
@@ -205,6 +246,12 @@
        "ja": "{傷|きず}のまわりが{赤|あか}くなりました。"
       }
      ],
+     "explanation": {
+      "sv": "En rodnad är ett rött område på huden, till exempel runt ett bett eller ett sår. Läkaren tittar ofta på om rodnaden blir större.",
+      "ja": "「rodnad」は、{虫|むし}に{刺|さ}された{所|ところ}や{傷|きず}の{周|まわ}りなどの、{皮膚|ひふ}の{赤|あか}くなった{部分|ぶぶん}です。{医者|いしゃ}は、{赤|あか}みが{広|ひろ}がっていないかをよく{見|み}ます。"
+     },
+     "labelSv": "på huden",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -213,8 +260,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.rodnad.2",
+     "ja": "（{顔|かお}が）{赤|あか}くなること",
+     "defSv": "När ansiktet blir rött för att man skäms.",
+     "defJa": "{恥|は}ずかしくて{顔|かお}が{赤|あか}くなること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En rodnad spred sig över hans kinder.",
+       "ja": "{彼|かれ}のほおが{赤|あか}く{染|そ}まりました。"
+      }
+     ],
+     "labelSv": "i ansiktet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svullnad",
@@ -242,6 +312,10 @@
        "ja": "{腫|は}れは1{日|にち}で{引|ひ}きました。"
       }
      ],
+     "explanation": {
+      "sv": "En svullnad är ett ställe som har blivit större och tjockare än vanligt, till exempel efter ett slag eller ett bett. Ofta känns det ömt och varmt.",
+      "ja": "「svullnad」は、ぶつけたあとや{虫|むし}に{刺|さ}されたあとなどに、いつもより{大|おお}きく{厚|あつ}くなった{部分|ぶぶん}です。さわると{痛|いた}く、{熱|あつ}く{感|かん}じることが{多|おお}いです。"
+     },
      "tags": [
       "hälsa",
       "symtom",
@@ -251,7 +325,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sveda",
@@ -277,11 +355,24 @@
       {
        "sv": "Hon kände en sveda när hon tvättade såret.",
        "ja": "{傷|きず}を{洗|あら}うとき、{彼女|かのじょ}はひりひりする{痛|いた}みを{感|かん}じました。"
+      },
+      {
+       "sv": "Svedan i benen gick över efter en timme.",
+       "ja": "{脚|あし}のひりひりした{痛|いた}みは1{時間|じかん}でおさまりました。"
       }
      ],
      "explanation": {
       "sv": "Sveda är den smärta man känner när något svider, till exempel när tvål kommer i ett sår, när huden är solbränd eller efter att ha rört vid en brännässla. Den är skarp och brännande men oftast inte farlig. Orden svida och sveda hör ihop: det svider, och man känner en sveda.",
       "ja": "「sveda」は、{傷|きず}に{石|せっ}けんがしみたとき、{日焼|ひや}けしたとき、イラクサに{触|さわ}ったときなど、ひりひりする{痛|いた}みです。{鋭|するど}く{焼|や}けるようですが、たいてい{危険|きけん}ではありません。{動詞|どうし}の「svida」と{名詞|めいし}の「sveda」はセットで、「det svider（ひりひりする）」「en sveda（ひりひりする{痛|いた}み）」と{言|い}います。"
+     },
+     "collocations": [
+      "en brännande sveda",
+      "sveda i ett sår",
+      "sveda och värk"
+     ],
+     "usageNote": {
+      "sv": "En brännässla ger sveda om man rör vid den. En blåsa är något man ser på huden, men sveda är något man känner.",
+      "ja": "イラクサ（brännässla）にさわると、ひりひりした{痛|いた}みが{出|で}ます。「blåsa（{水|みず}ぶくれ）」は{皮膚|ひふ}に{見|み}えるものですが、「sveda」は{感|かん}じるものです。"
      },
      "tags": [
       "hälsa",
@@ -292,7 +383,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blåsa-hud",
@@ -325,6 +420,7 @@
       "sv": "Verbet blåsa är ett annat ord: man blåser luft. Här är det en sak på huden.",
       "ja": "「blåsa」には「{息|いき}を{吹|ふ}く」という{動詞|どうし}もあります。ここでは{名詞|めいし}です。"
      },
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -333,11 +429,49 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.blåsa-hud.2",
+     "ja": "{膀胱|ぼうこう}",
+     "defSv": "Den del inne i kroppen där urinen samlas innan man går på toaletten.",
+     "defJa": "トイレに{行|い}く{前|まえ}に、{尿|にょう}がたまる{体|からだ}の{中|なか}の{部分|ぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har ont i blåsan och måste gå på toaletten hela tiden.",
+       "ja": "{彼女|かのじょ}は{膀胱|ぼうこう}が{痛|いた}くて、しょっちゅうトイレに{行|い}かなければなりません。"
+      }
+     ],
+     "labelSv": "i kroppen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
+    },
+    {
+     "id": "s.blåsa-hud.3",
+     "ja": "{気泡|きほう}、{泡|あわ}",
+     "defSv": "En liten bubbla med luft, till exempel i färg eller i glas.",
+     "defJa": "ペンキやガラスなどの{中|なか}にある、{空気|くうき}の{小|ちい}さな{泡|あわ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det blev blåsor i färgen när vi målade i solen.",
+       "ja": "{日|ひ}なたでペンキを{塗|ぬ}ったら、{泡|あわ}ができてしまいました。"
+      }
+     ],
+     "labelSv": "bubbla",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.blåsa-hud.1"
    }
   },
@@ -376,7 +510,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brännässla",
@@ -413,7 +551,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nässelutslag",
@@ -439,11 +581,24 @@
       {
        "sv": "Hon fick nässelutslag av jordgubbarna.",
        "ja": "{彼女|かのじょ}はイチゴでじんましんが{出|で}ました。"
+      },
+      {
+       "sv": "Hon fick nässelutslag på armarna efter att ha ätit räkor.",
+       "ja": "{彼女|かのじょ}はエビを{食|た}べたあと、{腕|うで}にじんましんが{出|で}ました。"
       }
      ],
      "explanation": {
       "sv": "Nässelutslag är röda eller vita fläckar som sticker upp lite från huden och kliar mycket. De ser ut som efter en brännässla, och därför heter de så. Man kan få dem av en allergi, av vissa mediciner, av kyla eller utan att man vet varför. Oftast går de över på några timmar eller dagar.",
       "ja": "「nässelutslag」は、{肌|はだ}から{少|すこ}し{盛|も}り{上|あ}がった{赤|あか}や{白|しろ}のしみで、とてもかゆいです。イラクサ（brännässla）に{触|さわ}ったあとのように{見|み}えるので、この{名前|なまえ}がついています。アレルギー・ある{種|しゅ}の{薬|くすり}・{寒|さむ}さが{原因|げんいん}のこともあれば、{原因|げんいん}がわからないこともあります。たいてい{数時間|すうじかん}から{数日|すうじつ}で{治|おさ}まります。"
+     },
+     "collocations": [
+      "få nässelutslag",
+      "nässelutslag av allergi",
+      "klia av nässelutslag"
+     ],
+     "usageNote": {
+      "sv": "Utslag är det vanliga ordet för röda prickar och fläckar på huden. Nässelutslag är en sort som sticker upp och kliar mycket.",
+      "ja": "「utslag」は、{皮膚|ひふ}の{赤|あか}いぶつぶつや{斑点|はんてん}を{言|い}う{一般的|いっぱんてき}な{言葉|ことば}です。「nässelutslag」はその{一種|いっしゅ}で、{少|すこ}し{盛|も}り{上|あ}がって、とてもかゆくなります。"
      },
      "tags": [
       "hälsa",
@@ -454,7 +609,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.torr-hud",
@@ -491,7 +650,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fjälla",
@@ -518,6 +681,10 @@
       {
        "sv": "Huden på näsan fjällar efter solbrännan.",
        "ja": "{日焼|ひや}けのあと、{鼻|はな}の{皮|かわ}がむけています。"
+      },
+      {
+       "sv": "Näsan fjällade efter en vecka i solen.",
+       "ja": "{一週間|いっしゅうかん}{日|ひ}に{当|あ}たったあと、{鼻|はな}の{皮|かわ}がむけました。"
       }
      ],
      "explanation": {
@@ -527,6 +694,16 @@
      "frame": {
       "subject": "Huden"
      },
+     "collocations": [
+      "huden fjällar",
+      "fjälla efter solen"
+     ],
+     "usageNote": {
+      "sv": "Torr hud är ett tillstånd som känns strävt, men att fjälla är det som händer när den torra huden lossnar i små bitar.",
+      "ja": "「torr hud（{乾燥肌|かんそうはだ}）」はかさかさした{状態|じょうたい}のことですが、「fjälla」は{乾|かわ}いた{皮膚|ひふ}が{小|ちい}さくはがれることです。"
+     },
+     "labelSv": "huden",
+     "order": 1,
      "tags": [
       "hälsa",
       "symtom",
@@ -535,8 +712,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.fjälla.2",
+     "ja": "（{魚|さかな}の）うろこを{取|と}る",
+     "defSv": "Ta bort de små hårda plattorna på skinnet på en fisk innan man lagar den.",
+     "defJa": "{料理|りょうり}する{前|まえ}に、{魚|さかな}の{皮|かわ}についている{小|ちい}さくて{硬|かた}いものを{取|と}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Morfar fjällar fisken vid sjön.",
+       "ja": "{祖父|そふ}は{湖|みずうみ}のそばで{魚|さかな}のうろこを{取|と}ります。"
+      }
+     ],
+     "labelSv": "fisk",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.eksem",
@@ -573,7 +773,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.akne",
@@ -610,7 +814,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -61,7 +61,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.specialistläkare",
@@ -98,7 +102,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.remiss",
@@ -124,6 +132,10 @@
       {
        "sv": "Läkaren skriver en remiss till sjukhuset.",
        "ja": "{医者|いしゃ}が{病院|びょういん}への{紹介状|しょうかいじょう}を{書|か}きます。"
+      },
+      {
+       "sv": "Utan remiss kan man behöva vänta längre.",
+       "ja": "{紹介状|しょうかいじょう}がないと、もっと{長|なが}く{待|ま}たなければならないことがあります。"
       }
      ],
      "labelSv": "vård",
@@ -131,6 +143,16 @@
       "sv": "En remiss är ett slags beställning från en läkare. Läkaren på vårdcentralen skriver vad patienten har för besvär och skickar det till en specialist eller till exempel till röntgen. Sedan får patienten en kallelse därifrån. För vissa specialister behöver man inte remiss, men då får man ibland vänta längre eller betala mer.",
       "ja": "「remiss」は、{医者|いしゃ}からの{依頼書|いらいしょ}のようなものです。{診療所|しんりょうじょ}の{医者|いしゃ}が{患者|かんじゃ}の{症状|しょうじょう}を{書|か}いて、{専門医|せんもんい}やレントゲンなどに{送|おく}ります。そのあと、{患者|かんじゃ}にはそこから{呼|よ}び{出|だ}し{状|じょう}が{届|とど}きます。{紹介状|しょうかいじょう}なしで{行|い}ける{専門医|せんもんい}もありますが、その{場合|ばあい}{待|ま}ち{時間|じかん}が{長|なが}くなったり、{費用|ひよう}が{高|たか}くなったりすることがあります。"
      },
+     "collocations": [
+      "skriva en remiss",
+      "få en remiss till …",
+      "söka utan remiss"
+     ],
+     "usageNote": {
+      "sv": "En remiss är papperet eller meddelandet, och remittera är det läkaren gör när hon skickar det.",
+      "ja": "「remiss」は{書類|しょるい}やメッセージのことで、「remittera」は{医者|いしゃ}がそれを{送|おく}ることです。"
+     },
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -166,7 +188,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.remittera",
@@ -194,6 +220,10 @@
       {
        "sv": "Hon blev remitterad till en öronläkare.",
        "ja": "{彼女|かのじょ}は{耳鼻科医|じびかい}に{紹介|しょうかい}されました。"
+      },
+      {
+       "sv": "Hon remitterades till en hudläkare.",
+       "ja": "{彼女|かのじょ}は{皮膚科医|ひふかい}に{紹介|しょうかい}されました。"
       }
      ],
      "register": "formal",
@@ -205,6 +235,8 @@
       "subject": "Hon",
       "complement": "patienten"
      },
+     "labelSv": "patient",
+     "order": 1,
      "tags": [
       "hälsa",
       "vård",
@@ -213,8 +245,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.remittera.2",
+     "ja": "（{法案|ほうあん}などを）{意見照会|いけんしょうかい}にかける",
+     "defSv": "Skicka ett förslag till myndigheter och andra, så att de kan säga vad de tycker innan man bestämmer.",
+     "defJa": "{決|き}める{前|まえ}に{意見|いけん}を{言|い}ってもらうため、{提案|ていあん}を{役所|やくしょ}などに{送|おく}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förslaget remitterades till flera myndigheter.",
+       "ja": "その{提案|ていあん}はいくつかの{役所|やくしょ}に{意見照会|いけんしょうかい}されました。"
+      }
+     ],
+     "labelSv": "förslag",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hudläkare",
@@ -251,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öronläkare",
@@ -288,7 +347,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.barnläkare",
@@ -325,7 +388,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gynekolog",
@@ -351,11 +418,23 @@
       {
        "sv": "Hon har en tid hos gynekologen.",
        "ja": "{彼女|かのじょ}は{婦人科|ふじんか}の{予約|よやく}があります。"
+      },
+      {
+       "sv": "Hon har bokat tid hos en gynekolog nästa vecka.",
+       "ja": "{彼女|かのじょ}は{来週|らいしゅう}、{婦人科医|ふじんかい}の{予約|よやく}をとりました。"
       }
      ],
      "explanation": {
       "sv": "En gynekolog är en läkare som arbetar med kvinnors underliv, med att vara gravid och med sjukdomar som bara kvinnor kan få. I Sverige kan man ofta gå till en gynekolog utan remiss. Många kvinnor får också regelbundet en kallelse till en kontroll, där en barnmorska tar ett litet prov.",
       "ja": "「gynekolog」は、{女性|じょせい}の{生殖器|せいしょくき}・{妊娠|にんしん}・{女性|じょせい}だけがかかる{病気|びょうき}を{扱|あつか}う{医者|いしゃ}です。スウェーデンでは、{紹介状|しょうかいじょう}なしで{婦人科|ふじんか}に{行|い}けることが{多|おお}いです。また、{多|おお}くの{女性|じょせい}には{定期的|ていきてき}に{検診|けんしん}の{呼|よ}び{出|だ}し{状|じょう}が{届|とど}き、{助産師|じょさんし}が{小|ちい}さな{検体|けんたい}を{採|と}ります。"
+     },
+     "collocations": [
+      "gå till gynekologen",
+      "boka tid hos en gynekolog"
+     ],
+     "usageNote": {
+      "sv": "En gynekolog är läkare, medan en barnmorska inte är läkare men hjälper kvinnor när de är gravida och när barnet föds.",
+      "ja": "「gynekolog」は{医者|いしゃ}ですが、「barnmorska（{助産師|じょさんし}）」は{医者|いしゃ}ではなく、{妊娠中|にんしんちゅう}や{出産|しゅっさん}のときに{女性|じょせい}を{助|たす}ける{人|ひと}です。"
      },
      "tags": [
       "hälsa",
@@ -366,7 +445,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.barnmorska",
@@ -407,7 +490,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fysioterapeut",
@@ -433,11 +520,23 @@
       {
        "sv": "Fysioterapeuten gav honom övningar för knät.",
        "ja": "{理学療法士|りがくりょうほうし}が{彼|かれ}に{膝|ひざ}のための{運動|うんどう}を{教|おし}えました。"
+      },
+      {
+       "sv": "Fysioterapeuten gav mig övningar för ryggen.",
+       "ja": "{理学療法士|りがくりょうほうし}は{背中|せなか}のための{運動|うんどう}を{教|おし}えてくれました。"
       }
      ],
      "explanation": {
       "sv": "Fysioterapeut är det nya ordet för sjukgymnast. En fysioterapeut hjälper människor som har ont i leder och muskler eller har svårt att röra sig, till exempel efter en operation. Man får övningar att göra hemma. I Sverige kan man ofta gå till en fysioterapeut utan remiss.",
       "ja": "「fysioterapeut」は「sjukgymnast（{理学療法士|りがくりょうほうし}）」の{新|あたら}しい{呼|よ}び{方|かた}です。{関節|かんせつ}や{筋肉|きんにく}が{痛|いた}む{人|ひと}や、{手術|しゅじゅつ}のあとなどで{動|うご}きにくい{人|ひと}を{助|たす}けます。{家|いえ}でする{運動|うんどう}を{教|おし}えてもらえます。スウェーデンでは、{紹介状|しょうかいじょう}なしで{理学療法士|りがくりょうほうし}にかかれることが{多|おお}いです。"
+     },
+     "collocations": [
+      "gå till en fysioterapeut",
+      "få övningar av en fysioterapeut"
+     ],
+     "usageNote": {
+      "sv": "En specialist är ofta en läkare, men en fysioterapeut är inte läkare. Fysioterapeuten hjälper en med träning och rörelse.",
+      "ja": "「specialist（{専門医|せんもんい}）」はたいてい{医者|いしゃ}ですが、{理学療法士|りがくりょうほうし}は{医者|いしゃ}ではありません。{運動|うんどう}や{体|からだ}の{動|うご}きを{助|たす}けてくれます。"
      },
      "tags": [
       "hälsa",
@@ -448,7 +547,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.psykolog",
@@ -485,7 +588,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kurator",
@@ -511,12 +618,24 @@
       {
        "sv": "Han går till skolans kurator när han mår dåligt.",
        "ja": "{彼|かれ}は{気分|きぶん}がすぐれないとき、{学校|がっこう}の{相談員|そうだんいん}のところへ{行|い}きます。"
+      },
+      {
+       "sv": "Kuratorn hjälpte henne när hon hade det svårt hemma.",
+       "ja": "{家|いえ}で{大変|たいへん}だったとき、{相談員|そうだんいん}が{彼女|かのじょ}を{助|たす}けてくれました。"
       }
      ],
      "labelSv": "skola, sjukhus",
      "explanation": {
-      "sv": "En kurator är en person som hjälper till med problem i livet, till exempel oro, bråk hemma, ensamhet eller stress. Alla svenska skolor har en kurator som eleverna kan prata med, och det kostar ingenting. Det man säger stannar hos kuratorn. Det finns också kuratorer på sjukhus och vårdcentraler.",
-      "ja": "「kurator」は、{不安|ふあん}・{家庭|かてい}での{争|あらそ}い・{孤独|こどく}・ストレスなど、{生活|せいかつ}の{問題|もんだい}を{手助|てだす}けする{人|ひと}です。スウェーデンのすべての{学校|がっこう}に{生徒|せいと}が{話|はな}せる{相談員|そうだんいん}がいて、{無料|むりょう}です。{話|はな}したことは{相談員|そうだんいん}のところにとどまります。{病院|びょういん}や{診療所|しんりょうじょ}にもいます。"
+      "sv": "En kurator är en person som hjälper till med problem i livet, till exempel oro, bråk hemma, ensamhet eller stress. Alla elever i svenska skolor ska kunna prata med en kurator, och det kostar ingenting. Kuratorn får inte berätta för andra vad man har sagt, utom i vissa fall. Det finns också kuratorer på sjukhus och vårdcentraler.",
+      "ja": "「kurator」は、{不安|ふあん}・{家庭|かてい}での{争|あらそ}い・{孤独|こどく}・ストレスなど、{生活|せいかつ}の{問題|もんだい}を{手助|てだす}けする{人|ひと}です。スウェーデンの{学校|がっこう}では、すべての{生徒|せいと}が{相談員|そうだんいん}と{話|はな}せることになっていて、{無料|むりょう}です。{相談員|そうだんいん}は、{特別|とくべつ}な{場合|ばあい}を{除|のぞ}いて、{話|はな}した{内容|ないよう}をほかの{人|ひと}に{言|い}ってはいけません。{病院|びょういん}や{診療所|しんりょうじょ}にもいます。"
+     },
+     "collocations": [
+      "prata med skolans kurator",
+      "kuratorn på sjukhuset"
+     ],
+     "usageNote": {
+      "sv": "En kurator hjälper med problem i livet genom samtal, en psykolog arbetar mer med tankar och känslor, och en logoped hjälper med tal och språk.",
+      "ja": "「kurator」は{話|はな}し{合|あ}いで{生活|せいかつ}の{問題|もんだい}を{手助|てだす}けし、「psykolog（{心理士|しんりし}）」はもっと{考|かんが}えや{気持|きも}ちについて{働|はたら}き、「logoped（{言語聴覚士|げんごちょうかくし}）」は{話|はな}すことや{言葉|ことば}を{助|たす}けます。"
      },
      "tags": [
       "hälsa",
@@ -553,7 +672,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.logoped",
@@ -579,11 +702,23 @@
       {
        "sv": "Hennes son går till logoped för att han har svårt med vissa ljud.",
        "ja": "{息子|むすこ}さんはある{音|おと}が{苦手|にがて}なので{言語聴覚士|げんごちょうかくし}のところに{通|かよ}っています。"
+      },
+      {
+       "sv": "Hon övar på svåra ljud tillsammans med en logoped.",
+       "ja": "{彼女|かのじょ}は{言語聴覚士|げんごちょうかくし}と{一緒|いっしょ}に{難|むずか}しい{音|おと}を{練習|れんしゅう}しています。"
       }
      ],
      "explanation": {
       "sv": "En logoped arbetar med tal, språk, röst och att svälja. Många små barn som har svårt med vissa ljud, som r eller s, träffar en logoped. Vuxna kan behöva en logoped efter en sjukdom i hjärnan eller om rösten blir hes länge. Man övar på ljud och ord tillsammans.",
       "ja": "「logoped」は、{話|はな}すこと・{言葉|ことば}・{声|こえ}・{飲|の}み{込|こ}みを{扱|あつか}う{専門家|せんもんか}です。rやsなど、ある{音|おと}が{苦手|にがて}な{小|ちい}さな{子|こ}どもの{多|おお}くが{通|かよ}います。{大人|おとな}も、{脳|のう}の{病気|びょうき}のあとや、{声|こえ}のかすれが{長|なが}く{続|つづ}くときに{必要|ひつよう}になることがあります。{一緒|いっしょ}に{音|おと}や{言葉|ことば}の{練習|れんしゅう}をします。"
+     },
+     "collocations": [
+      "träffa en logoped",
+      "öva med en logoped"
+     ],
+     "usageNote": {
+      "sv": "En logoped hjälper med tal, språk och att svälja, men en kurator hjälper med problem i livet.",
+      "ja": "「logoped」は{話|はな}すこと、{言葉|ことば}、{飲|の}み{込|こ}むことを{助|たす}けますが、「kurator」は{生活|せいかつ}の{問題|もんだい}を{助|たす}けます。"
      },
      "tags": [
       "hälsa",
@@ -594,7 +729,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vårdkö",
@@ -631,7 +770,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vårdgaranti",
@@ -657,11 +800,23 @@
       {
        "sv": "Enligt vårdgarantin ska du få träffa en specialist inom 90 dagar.",
        "ja": "{医療保証|いりょうほしょう}によれば、90{日|にち}{以内|いない}に{専門医|せんもんい}に{会|あ}えるはずです。"
+      },
+      {
+       "sv": "Enligt vårdgarantin ska jag få en tid inom tre månader.",
+       "ja": "{医療保証|いりょうほしょう}によると、3か{月|げつ}{以内|いない}に{予約|よやく}がとれるはずです。"
       }
      ],
      "explanation": {
-      "sv": "Vårdgarantin är en lag i Sverige som säger hur snabbt man ska få vård. Man ska få kontakt med vårdcentralen samma dag, träffa någon inom några dagar och få komma till en specialist inom 90 dagar efter en remiss. Om vården inte klarar det kan man få hjälp att hitta vård någon annanstans.",
-      "ja": "「vårdgaranti」は、どのくらい{早|はや}く{医療|いりょう}を{受|う}けられるべきかを{定|さだ}めたスウェーデンの{法律|ほうりつ}です。{診療所|しんりょうじょ}には{当日|とうじつ}に{連絡|れんらく}がつき、{数日|すうじつ}{以内|いない}に{誰|だれ}かに{会|あ}え、{紹介状|しょうかいじょう}のあと90{日|にち}{以内|いない}に{専門医|せんもんい}にかかれることになっています。それが{守|まも}られないときは、ほかの{場所|ばしょ}で{医療|いりょう}を{受|う}けられるよう{手助|てだす}けしてもらえます。"
+      "sv": "Vårdgarantin är en regel i svensk lag som säger hur snabbt man ska få vård. Man ska få kontakt med vårdcentralen samma dag, träffa någon inom några dagar och få komma till en specialist inom 90 dagar efter en remiss. Om vården inte klarar det kan man få hjälp att hitta vård någon annanstans.",
+      "ja": "「vårdgaranti」は、どのくらい{早|はや}く{医療|いりょう}を{受|う}けられるべきかを{定|さだ}めたスウェーデンの{法律|ほうりつ}の{決|き}まりです。{診療所|しんりょうじょ}には{当日|とうじつ}に{連絡|れんらく}がつき、{数日|すうじつ}{以内|いない}に{誰|だれ}かに{会|あ}え、{紹介状|しょうかいじょう}のあと90{日|にち}{以内|いない}に{専門医|せんもんい}にかかれることになっています。それが{守|まも}られないときは、ほかの{場所|ばしょ}で{医療|いりょう}を{受|う}けられるよう{手助|てだす}けしてもらえます。"
+     },
+     "collocations": [
+      "enligt vårdgarantin",
+      "vårdgarantin gäller"
+     ],
+     "usageNote": {
+      "sv": "En vårdkö är när många väntar, och vårdgarantin säger hur lång väntan längst får vara.",
+      "ja": "「vårdkö」は{多|おお}くの{人|ひと}が{待|ま}っていることで、「vårdgaranti」は{待|ま}つ{時間|じかん}の{上限|じょうげん}を{定|さだ}めたものです。"
      },
      "tags": [
       "hälsa",
@@ -672,7 +827,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
