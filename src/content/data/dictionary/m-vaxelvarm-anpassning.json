@@ -27,6 +27,8 @@
        "ja": "トカゲが{石|いし}の{上|うえ}で{日光浴|にっこうよく}をしています。"
       }
      ],
+     "labelSv": "i solen",
+     "order": 1,
      "frame": {
       "subject": "Ödlan"
      },
@@ -39,8 +41,49 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.sola-sig.2",
+     "ja": "（{他人|たにん}の{成功|せいこう}を）{自分|じぶん}のことのように{誇|ほこ}る",
+     "defSv": "sola sig i glansen av något: vara stolt och glad över något som någon annan har gjort.",
+     "defJa": "ほかの{人|ひと}がしたことを、{自分|じぶん}のことのように{誇|ほこ}りに{思|おも}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Föräldrarna solade sig i glansen av sonens seger.",
+       "ja": "{両親|りょうしん}は{息子|むすこ}の{勝利|しょうり}を{自分|じぶん}のことのように{誇|ほこ}りました。"
+      },
+      {
+       "sv": "Hela staden solar sig i glansen av det nya laget.",
+       "ja": "{町中|まちじゅう}が、{新|あたら}しいチームの{活躍|かつやく}を{誇|ほこ}りに{思|おも}っています。"
+      }
+     ],
+     "collocations": [
+      "sola sig i glansen av någon",
+      "sola sig i någons glans"
+     ],
+     "usageNote": {
+      "sv": "Används i uttrycket sola sig i glansen av någon eller något.",
+      "ja": "「sola sig i glansen av ...」の{形|かたち}で{使|つか}います。"
+     },
+     "labelSv": "bildligt",
+     "level": "C1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur",
+      "groddjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.solvarm",
@@ -67,6 +110,10 @@
        "ja": "ヘビは{日|ひ}に{温|あたた}められた{石|いし}の{上|うえ}にいます。"
       }
      ],
+     "explanation": {
+      "sv": "Solvarm säger man om något som har blivit varmt av solen, till exempel en solvarm sten eller solvarma jordgubbar. Värmen kommer alltså från solen och inte från luften.",
+      "ja": "「solvarm」は、「solvarm sten（{日|ひ}に{温|あたた}められた{石|いし}）」「solvarma jordgubbar（{日|ひ}に{温|あたた}まったイチゴ）」のように、{太陽|たいよう}の{光|ひかり}で{温|あたた}かくなったものに{使|つか}います。{温|あたた}かさは{空気|くうき}からではなく、{太陽|たいよう}から{来|き}ています。"
+     },
      "tags": [
       "natur",
       "djur",
@@ -77,7 +124,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.söka-skugga",
@@ -119,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trög",
@@ -148,6 +203,67 @@
        "ja": "{寒|さむ}いと、ヘビの{動|うご}きは{鈍|にぶ}くなります。"
       }
      ],
+     "labelSv": "om rörelse",
+     "order": 1,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur",
+      "groddjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.trög.2",
+     "ja": "（{戸|と}などが）{固|かた}くて{動|うご}きにくい",
+     "defSv": "Om en sak: svår att vrida, öppna eller flytta.",
+     "defJa": "{物|もの}について：{回|まわ}したり{開|あ}けたり{動|うご}かしたりしにくい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Dörren är trög, så du måste dra hårt.",
+       "ja": "このドアは{固|かた}いので、{強|つよ}く{引|ひ}かないといけません。"
+      }
+     ],
+     "labelSv": "om saker",
+     "level": "B1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur",
+      "groddjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.trög.3",
+     "ja": "{頭|あたま}の{回転|かいてん}が{遅|おそ}い",
+     "defSv": "Om en person: som har svårt att förstå snabbt.",
+     "defJa": "{人|ひと}について：すぐには{理解|りかい}できない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förlåt, jag är lite trög i dag. Kan du säga det igen?",
+       "ja": "ごめんなさい、{今日|きょう}は{頭|あたま}がよく{回|まわ}らないんです。もう{一度|いちど}{言|い}ってもらえますか。"
+      },
+      {
+       "sv": "Han var trögare än vanligt efter den långa resan.",
+       "ja": "{長旅|ながたび}のあと、{彼|かれ}はいつもより{頭|あたま}の{回転|かいてん}が{遅|おそ}かったです。"
+      }
+     ],
+     "collocations": [
+      "vara trög i huvudet",
+      "känna sig trög"
+     ],
+     "register": "informal",
+     "labelSv": "om att tänka",
+     "level": "B2",
+     "order": 3,
      "tags": [
       "natur",
       "djur",
@@ -158,7 +274,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-i-dvala",
@@ -185,7 +305,18 @@
       {
        "sv": "Huggormar går i dvala under marken på vintern.",
        "ja": "ヨーロッパクサリヘビは{冬|ふゆ}の{間|あいだ}、{地面|じめん}の{下|した}で{冬眠|とうみん}します。"
+      },
+      {
+       "sv": "Ormarna har gått i dvala och syns inte förrän i april.",
+       "ja": "ヘビは{冬眠|とうみん}に{入|はい}っていて、4{月|がつ}まで{姿|すがた}を{見|み}せません。"
       }
+     ],
+     "labelSv": "om djur",
+     "order": 1,
+     "collocations": [
+      "gå i dvala på hösten",
+      "ligga i dvala",
+      "vakna ur dvalan"
      ],
      "explanation": {
       "sv": "Att gå i dvala betyder att ett djur blir nästan helt stilla under en lång tid. Kroppen blir kall, hjärtat slår långsamt och djuret äter ingenting. Växelvarma djur som ormar, ödlor och grodor går i dvala när det blir kallt på hösten och vaknar när det blir varmt på våren. Om björnar säger man oftare att de går i ide.",
@@ -203,8 +334,46 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.gå-i-dvala.2",
+     "ja": "（{町|まち}などが）{眠|ねむ}ったように{静|しず}かになる",
+     "defSv": "Om en plats eller en verksamhet: bli tyst och stilla en tid.",
+     "defJa": "{場所|ばしょ}や{活動|かつどう}が、しばらく{静|しず}かで{動|うご}きのない{状態|じょうたい}になる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den lilla orten vid havet går i dvala när sommargästerna har åkt hem.",
+       "ja": "{夏|なつ}の{客|きゃく}が{帰|かえ}ると、{海辺|うみべ}の{小|ちい}さな{町|まち}は{眠|ねむ}ったように{静|しず}かになります。"
+      },
+      {
+       "sv": "Hela byn går i dvala på vintern.",
+       "ja": "{冬|ふゆ}になると、{村|むら}{全体|ぜんたい}が{眠|ねむ}ったように{静|しず}かになります。"
+      }
+     ],
+     "collocations": [
+      "gå i dvala på vintern",
+      "ligga i dvala",
+      "väcka något ur dvalan"
+     ],
+     "labelSv": "bildligt",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur",
+      "groddjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frostfri",
@@ -229,7 +398,16 @@
       {
        "sv": "Grodorna övervintrar på en frostfri plats.",
        "ja": "カエルは{凍|こお}らない{場所|ばしょ}で{冬|ふゆ}を{越|こ}します。"
+      },
+      {
+       "sv": "Potatisen ska förvaras frostfritt och mörkt.",
+       "ja": "じゃがいもは、{凍|こお}らない{暗|くら}い{場所|ばしょ}で{保存|ほぞん}します。"
       }
+     ],
+     "collocations": [
+      "en frostfri plats",
+      "en frostfri källare",
+      "hålla något frostfritt"
      ],
      "explanation": {
       "sv": "Frostfri betyder att temperaturen inte går under noll grader, så att vatten och jord inte fryser. Djur som går i dvala behöver en frostfri plats, till exempel djupt under marken eller på botten av en sjö. Man talar också om en frostfri källare, där man kan ha potatis på vintern.",
@@ -245,7 +423,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.övervintringsplats",
@@ -271,7 +453,16 @@
       {
        "sv": "Ormarna kryper ner i sin övervintringsplats i oktober.",
        "ja": "ヘビは10{月|がつ}に{越冬場所|えっとうばしょ}にもぐり{込|こ}みます。"
+      },
+      {
+       "sv": "Huggormarna kom fram från sin övervintringsplats en solig dag i april.",
+       "ja": "ある{晴|は}れた4{月|がつ}の{日|ひ}に、ヨーロッパクサリヘビは{越冬場所|えっとうばしょ}から{出|で}てきました。"
       }
+     ],
+     "collocations": [
+      "en frostfri övervintringsplats",
+      "hitta en övervintringsplats",
+      "samma övervintringsplats varje år"
      ],
      "explanation": {
       "sv": "En övervintringsplats är ett ställe där djur kan vara under hela vintern utan att frysa och dö. För ormar kan det vara ett hål under stenar eller rötter, där flera ormar ibland ligger tillsammans. Grodor kan övervintra på botten av en sjö, och salamandrar under stubbar. Samma övervintringsplats används ofta år efter år.",
@@ -287,7 +478,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gyttja",
@@ -313,7 +508,16 @@
       {
        "sv": "Grodan ligger i gyttjan på botten hela vintern.",
        "ja": "カエルは{冬|ふゆ}の{間|あいだ}ずっと{底|そこ}の{泥|どろ}の{中|なか}にいます。"
+      },
+      {
+       "sv": "Fötterna sjönk ner i den mjuka gyttjan när vi badade.",
+       "ja": "{泳|およ}いでいると、{足|あし}がやわらかい{泥|どろ}の{中|なか}に{沈|しず}みました。"
       }
+     ],
+     "collocations": [
+      "mjuk gyttja",
+      "sjunka ner i gyttjan",
+      "gyttjan på botten"
      ],
      "explanation": {
       "sv": "Gyttja bildas av döda växter och djur som sjunker till botten i sjöar och dammar. Den är mjuk, mörk och luktar ibland lite illa. Om man går ut i en sjö kan fötterna sjunka ner i gyttjan. Vissa grodor övervintrar i eller på gyttjan, där vattnet inte fryser.",
@@ -329,7 +533,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

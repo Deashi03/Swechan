@@ -25,7 +25,16 @@
       {
        "sv": "Grävlingen födosöker i gräset på natten.",
        "ja": "アナグマは{夜|よる}、{草|くさ}の{中|なか}で{餌|えさ}を{探|さが}します。"
+      },
+      {
+       "sv": "På vintern har fåglarna svårt att födosöka i snön.",
+       "ja": "{冬|ふゆ}は{雪|ゆき}のせいで、{鳥|とり}たちが{餌|えさ}を{探|さが}すのが{難|むずか}しくなります。"
       }
+     ],
+     "collocations": [
+      "födosöka på marken",
+      "födosöka i flock",
+      "födosöka på natten"
      ],
      "explanation": {
       "sv": "Födosöka betyder att ett djur letar efter mat, till exempel när en fågel går runt på marken och letar efter insekter. Ordet är vanligt i böcker och filmer om djur. Substantivet är födosök. I vardagen säger man oftare att djuret letar efter mat.",
@@ -40,7 +49,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kasta-sig-över",
@@ -69,6 +82,8 @@
        "ja": "キツネは{雪|ゆき}の{中|なか}のハタネズミに{飛|と}びかかります。"
       }
      ],
+     "labelSv": "anfalla",
+     "order": 1,
      "frame": {
       "subject": "Räven",
       "complement": "sorken"
@@ -81,8 +96,44 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.kasta-sig-över.2",
+     "ja": "（{食|た}べ{物|もの}や{仕事|しごと}に）{飛|と}びつく",
+     "defSv": "Snabbt och ivrigt börja med något, till exempel mat eller en uppgift.",
+     "defJa": "{食|た}べ{物|もの}や{仕事|しごと}などに、すぐに{勢|いきお}いよく{取|と}りかかる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen kastade sig över maten när de kom hem.",
+       "ja": "{子|こ}どもたちは{帰|かえ}ってくると、{食|た}べ{物|もの}に{飛|と}びつきました。"
+      },
+      {
+       "sv": "Hon kastar sig över varje ny bok som kommer ut.",
+       "ja": "{彼女|かのじょ}は、{新|あたら}しい{本|ほん}が{出|で}るたびに{飛|と}びつきます。"
+      }
+     ],
+     "collocations": [
+      "kasta sig över maten",
+      "kasta sig över en uppgift"
+     ],
+     "labelSv": "bildligt",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sluka",
@@ -111,6 +162,8 @@
        "ja": "カワカマスは{魚|さかな}を{丸飲|まるの}みにします。"
       }
      ],
+     "labelSv": "äta",
+     "order": 1,
      "frame": {
       "subject": "Gäddan",
       "complement": "fisken"
@@ -123,8 +176,77 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.sluka.2",
+     "ja": "（{本|ほん}を）{夢中|むちゅう}で{読|よ}む",
+     "defSv": "Läsa något snabbt och med stort intresse.",
+     "defJa": "{何|なに}かを、とても{興味|きょうみ}をもって{一気|いっき}に{読|よ}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon slukade boken på en enda kväll.",
+       "ja": "{彼女|かのじょ}はその{本|ほん}を、{一晩|ひとばん}で{夢中|むちゅう}になって{読|よ}みました。"
+      },
+      {
+       "sv": "Som barn slukade han alla böcker om djur.",
+       "ja": "{子|こ}どものころ、{彼|かれ}は{動物|どうぶつ}の{本|ほん}を{片|かた}っ{端|ぱし}から{夢中|むちゅう}で{読|よ}みました。"
+      }
+     ],
+     "collocations": [
+      "sluka en bok",
+      "sluka allt man hittar"
+     ],
+     "labelSv": "läsa",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.sluka.3",
+     "ja": "（お{金|かね}や{時間|じかん}を）{大量|たいりょう}に{使|つか}う",
+     "defSv": "Använda mycket av något, till exempel pengar, tid eller bensin.",
+     "defJa": "お{金|かね}、{時間|じかん}、ガソリンなどを、たくさん{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den gamla bilen slukar bensin.",
+       "ja": "その{古|ふる}い{車|くるま}は、ガソリンをたくさん{食|く}います。"
+      },
+      {
+       "sv": "Bygget slukade mycket mer pengar än man trodde.",
+       "ja": "その{工事|こうじ}には、{思|おも}っていたよりずっと{多|おお}くのお{金|かね}がかかりました。"
+      }
+     ],
+     "collocations": [
+      "sluka pengar",
+      "sluka tid",
+      "sluka energi"
+     ],
+     "labelSv": "använda mycket",
+     "level": "B2",
+     "order": 3,
+     "tags": [
+      "natur",
+      "djur",
+      "beteende"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.asätare",
@@ -150,7 +272,16 @@
       {
        "sv": "Kråkan är en asätare som gärna äter döda djur vid vägen.",
        "ja": "カラスは、{道|みち}ばたの{死|し}んだ{動物|どうぶつ}をよく{食|た}べる{腐肉食|ふにくしょく}の{鳥|とり}です。"
+      },
+      {
+       "sv": "Örnar och rävar blir ofta asätare på vintern.",
+       "ja": "ワシやキツネは、{冬|ふゆ}にはよく{死|し}んだ{動物|どうぶつ}を{食|た}べます。"
       }
+     ],
+     "collocations": [
+      "en vanlig asätare",
+      "asätare som kråkor",
+      "asätare och rovdjur"
      ],
      "explanation": {
       "sv": "En asätare äter kroppar av djur som redan är döda. Kråkor, örnar och rävar äter ofta döda djur, särskilt på vintern. Asätare gör nytta i naturen, eftersom de tar bort döda djur.",
@@ -165,7 +296,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rota",
@@ -192,9 +327,19 @@
       {
        "sv": "Vildsvinen rotar i jorden efter rötter och svamp.",
        "ja": "イノシシは{根|ね}やキノコを{探|さが}して、{鼻|はな}で{土|つち}を{掘|ほ}り{返|かえ}します。"
+      },
+      {
+       "sv": "Vildsvinen hade rotat upp hela gräsmattan under natten.",
+       "ja": "イノシシが{夜|よる}の{間|あいだ}に{芝生|しばふ}をすっかり{掘|ほ}り{返|かえ}していました。"
       }
      ],
+     "collocations": [
+      "rota i jorden",
+      "rota efter mat",
+      "rota upp gräsmattan"
+     ],
      "labelSv": "om djur",
+     "order": 2,
      "explanation": {
       "sv": "Vildsvin rotar med trynet och vänder upp jorden när de letar efter mat. Därför kan det finnas stora hål i en gräsmatta eller en åker efter ett besök av vildsvin. Man kan också säga att en människa rotar i en låda eller en väska, och då betyder det att man letar bland saker.",
       "ja": "イノシシは{食|た}べ{物|もの}を{探|さが}すとき、{鼻|はな}で{土|つち}をひっくり{返|かえ}します。そのため、イノシシが{来|き}たあとの{芝生|しばふ}や{畑|はたけ}は{穴|あな}だらけになることがあります。{人|ひと}が「rotar i en låda（{引|ひ}き{出|だ}しの{中|なか}をかき{回|まわ}す）」と{言|い}うこともあり、その{場合|ばあい}は{物|もの}の{中|なか}を{探|さが}し{回|まわ}るという{意味|いみ}です。"

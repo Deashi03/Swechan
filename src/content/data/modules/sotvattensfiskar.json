@@ -1,11 +1,11 @@
 {
  "id": "m.sotvattensfiskar",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Sötvattensfiskar",
  "titleJa": "{淡水魚|たんすいぎょ}",
- "descriptionSv": "Sötvattensfiskar: sötvattensfisk, abborre, gädda, rovfisk, gös, mört, braxen, öring, röding, lax, ål, vandra, rom, yngel, fiska, spö, bete, meta och flöte.",
- "descriptionJa": "{淡水魚|たんすいぎょ}：{淡水魚|たんすいぎょ}、パーチ、カワカマス、{肉食魚|にくしょくぎょ}、ザンダー、ローチ、ブリーム、ブラウントラウト、ホッキョクイワナ、サケ、ウナギ、{回遊|かいゆう}する、{魚卵|ぎょらん}、{稚魚|ちぎょ}、{釣|つ}りをする、{釣|つ}り{竿|ざお}、{餌|えさ}、（{浮|う}き{釣|づ}りで）{釣|つ}る、{浮|う}き。",
+ "descriptionSv": "Lär dig känna igen de vanligaste fiskarna i svenska sjöar och älvar, förstå hur lax och ål vandrar och prata om att meta och fiska.",
+ "descriptionJa": "スウェーデンの{湖|みずうみ}や{川|かわ}によくいる{魚|さかな}を{見分|みわ}けられるようになり、サケやウナギがどのように{回遊|かいゆう}するかを{理解|りかい}し、{釣|つ}りについて{話|はな}せるようになります。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -171,15 +171,48 @@
    }
   ],
   "factSources": [
-   "Sverige har omkring 100 000 sjöar som är större än en hektar (SMHI, ”Sjöar och vattendrag”; Nationalencyklopedin, ”Sverige – sjöar”).",
-   "Abborren är en av de vanligaste fiskarna i svenska sjöar och känns igen på mörka tvärband och röda buk- och analfenor (SLU Artdatabanken; Nationalencyklopedin, ”abborre”).",
-   "Gäddan är en rovfisk som jagar från bakhåll bland vattenväxter och kan bli över en meter lång (SLU Artdatabanken; Nationalencyklopedin, ”gädda”).",
-   "Gösen trivs i näringsrika, grumliga sjöar som Mälaren och Hjälmaren (Havs- och vattenmyndigheten; Nationalencyklopedin, ”gös”).",
-   "Rödingen lever i kalla, djupa och klara sjöar, bland annat Vättern och fjällsjöar; öringen kräver rent, syrerikt och kallt vatten (SLU Artdatabanken; Havs- och vattenmyndigheten).",
-   "Laxen leker i rinnande vatten, vandrar ut i havet och återvänder i regel till sin hemälv för att leka (Havs- och vattenmyndigheten, ”Lax”).",
-   "Den europeiska ålen leker i Sargassohavet; larverna förs med Golfströmmen till Europa, där ålen växer upp i flera år innan den vandrar tillbaka (Havs- och vattenmyndigheten, ”Ål”; SLU Aqua).",
-   "Ålen är klassad som akut hotad (CR) i den svenska rödlistan och på IUCN:s röda lista; sedan 2007 är ålfiske i princip förbjudet i Sverige, med få undantag (SLU Artdatabanken, ”Rödlistan”; Havs- och vattenmyndigheten, ”Ålfiske”).",
-   "Fritt handredskapsfiske (med spö) gäller längs kusterna och i de fem största sjöarna Vänern, Vättern, Mälaren, Hjälmaren och Storsjön; i andra vatten krävs oftast fiskekort (Havs- och vattenmyndigheten, ”Fritt fiske”)."
+   {
+    "text": "Sverige har nära 100 000 sjöar som är större än en hektar.",
+    "source": "SMHI Kunskapsbanken, ”Sveriges sjöar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Abborren är en av de vanligaste fiskarna i svenska sjöar och känns igen på mörka tvärband. Gäddan jagar från bakhåll bland vattenväxter och kan bli över en meter lång. Gösen trivs i näringsrika, grumliga sjöar som Mälaren och Hjälmaren.",
+    "source": "SLU Artdatabanken; Nationalencyklopedin, ”abborre”, ”gädda”, ”gös”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rödingen lever i kalla, djupa och klara sjöar, bland annat Vättern och fjällsjöar; öringen kräver rent, syrerikt och kallt vatten.",
+    "source": "SLU Artdatabanken; Havs- och vattenmyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Laxen leker i rinnande vatten, vandrar ut i havet och återvänder i regel till sin hemälv för att leka.",
+    "source": "Havs- och vattenmyndigheten, ”Lax”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den europeiska ålen leker i Sargassohavet; larverna förs med Golfströmmen till Europa, där ålen växer upp i flera år innan den vandrar tillbaka.",
+    "source": "Havs- och vattenmyndigheten, ”Ål”; SLU Aqua",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ålen är akut hotad (CR) i den svenska rödlistan; sedan 2007 är ålfiske i princip förbjudet i Sverige, med få undantag.",
+    "source": "SLU Artdatabanken, ”Sveriges rödlista”; Havs- och vattenmyndigheten, ”Ålfiske”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fritt handredskapsfiske (till exempel med spö) gäller längs kusterna och i Vänern, Vättern, Mälaren, Hjälmaren och Storsjön; i andra vatten krävs oftast fiskekort.",
+    "source": "Havs- och vattenmyndigheten, ”Fritt fiske”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -190,5 +223,6 @@
    "Vad tycker du om att ålen är hotad och att man inte får fiska den?",
    "Skulle du vilja fiska i en sjö i fjällen?"
   ]
- }
+ },
+ "standard": 2
 }

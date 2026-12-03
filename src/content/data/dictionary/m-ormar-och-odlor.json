@@ -24,7 +24,16 @@
       {
        "sv": "Ormar och ödlor är kräldjur.",
        "ja": "ヘビとトカゲは{爬虫類|はちゅうるい}です。"
+      },
+      {
+       "sv": "I Sverige finns bara sex arter av kräldjur.",
+       "ja": "スウェーデンには{爬虫類|はちゅうるい}が6{種|しゅ}しかいません。"
       }
+     ],
+     "collocations": [
+      "svenska kräldjur",
+      "kräldjur och groddjur",
+      "växelvarma kräldjur"
      ],
      "explanation": {
       "sv": "Kräldjur är en stor grupp djur som har torr hud med fjäll. Ormar och ödlor är kräldjur, och det finns många fler arter i varma länder. De flesta kräldjur lägger ägg på land. I Sverige finns bara sex arter av kräldjur.",
@@ -39,7 +48,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.orm",
@@ -118,7 +131,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.huggorm",
@@ -155,7 +172,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.giftorm",
@@ -192,7 +213,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sicksackmönster",
@@ -229,7 +254,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ormbett",
@@ -266,7 +295,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snok",
@@ -303,7 +336,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hasselsnok",
@@ -340,7 +377,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sandödla",
@@ -377,7 +418,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skogsödla",
@@ -414,7 +459,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kopparödla",
@@ -451,7 +500,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.benlös",
@@ -478,6 +531,10 @@
        "ja": "ヒメアシナシトカゲは{脚|あし}のないトカゲです。"
       }
      ],
+     "explanation": {
+      "sv": "Benlös betyder att ett djur saknar ben att gå på. Ormar och kopparödlan är benlösa. Om fisk utan ben i köttet säger man i stället benfri.",
+      "ja": "「benlös」は、{動物|どうぶつ}に{歩|ある}くための{脚|あし}がないという{意味|いみ}です。ヘビやヒメアシナシトカゲには{脚|あし}がありません。{骨|ほね}のない{魚|さかな}の{身|み}については「benfri」と{言|い}います。"
+     },
      "tags": [
       "natur",
       "djur",
@@ -487,7 +544,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ringla-sig",
@@ -516,6 +577,8 @@
        "ja": "ヘビは{暖|あたた}かい{石|いし}の{上|うえ}でとぐろを{巻|ま}きました。"
       }
      ],
+     "labelSv": "om ormar",
+     "order": 1,
      "frame": {
       "subject": "Ormen"
      },
@@ -527,8 +590,45 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ringla-sig.2",
+     "ja": "（{列|れつ}や{道|みち}が）くねくねと{続|つづ}く",
+     "defSv": "Om en kö, en väg eller en flod: gå fram i många bågar.",
+     "defJa": "{列|れつ}や{道|みち}、{川|かわ}が、{何度|なんど}も{曲|ま}がりながら{続|つづ}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kön till konserten ringlade sig runt hela huset.",
+       "ja": "コンサートの{列|れつ}は、{建物|たてもの}のまわりをぐるりと{囲|かこ}むように{続|つづ}いていました。"
+      },
+      {
+       "sv": "Vägen ringlar sig upp mot toppen av berget.",
+       "ja": "{道|みち}は{山|やま}の{頂上|ちょうじょう}に{向|む}かって、くねくねと{続|つづ}いています。"
+      }
+     ],
+     "collocations": [
+      "kön ringlar sig",
+      "vägen ringlar sig fram",
+      "ringla sig genom dalen"
+     ],
+     "labelSv": "om köer och vägar",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.väsa",
@@ -557,6 +657,8 @@
        "ja": "{犬|いぬ}が{近|ちか}づきすぎると、ヘビはシューッと{音|おと}を{立|た}てました。"
       }
      ],
+     "labelSv": "om djur",
+     "order": 1,
      "frame": {
       "subject": "Ormen"
      },
@@ -568,8 +670,45 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.väsa.2",
+     "ja": "{声|こえ}をひそめて{怒|おこ}って{言|い}う",
+     "defSv": "Säga något tyst och argt, nästan utan röst.",
+     "defJa": "{怒|おこ}って、{小|ちい}さな{声|こえ}で{何|なに}かを{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "– Var tyst! väste hon till sin bror på bion.",
+       "ja": "「{静|しず}かにして！」と{彼女|かのじょ}は{映画館|えいがかん}で{弟|おとうと}に{小声|こごえ}できつく{言|い}いました。"
+      },
+      {
+       "sv": "Han väser fram ett svar mellan tänderna.",
+       "ja": "{彼|かれ}は{歯|は}を{食|く}いしばって、{小声|こごえ}で{答|こた}えます。"
+      }
+     ],
+     "collocations": [
+      "väsa fram något",
+      "väsa mellan tänderna",
+      "väsa till någon"
+     ],
+     "labelSv": "om människor",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tappa-svansen",
@@ -610,7 +749,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

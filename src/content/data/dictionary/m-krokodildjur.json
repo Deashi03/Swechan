@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.alligator",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kajman",
@@ -98,7 +106,16 @@
       {
        "sv": "I floden såg vi en kajman med bara ögonen över vattnet.",
        "ja": "{川|かわ}で、{目|め}だけを{水|みず}の{上|うえ}に{出|だ}したカイマンを{見|み}ました。"
+      },
+      {
+       "sv": "Kajmanerna låg tätt ihop på sanden vid floden.",
+       "ja": "カイマンたちは{川|かわ}べりの{砂|すな}の{上|うえ}に、ぎっしり{並|なら}んで{寝|ね}そべっていました。"
       }
+     ],
+     "collocations": [
+      "en svart kajman",
+      "kajmaner i Sydamerika",
+      "en liten kajman"
      ],
      "explanation": {
       "sv": "Kajmaner är släkt med alligatorerna. De flesta kajmaner är mindre än krokodiler och alligatorer. De lever i floder och sjöar i Sydamerika och äter fisk, fåglar och mindre djur. Den största kajmanen kan bli flera meter lång.",
@@ -113,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gavial",
@@ -139,7 +160,16 @@
       {
        "sv": "Gavialen fångar fisk med sin smala nos.",
        "ja": "ガビアルは{細|ほそ}い{鼻先|はなさき}で{魚|さかな}を{捕|と}らえます。"
+      },
+      {
+       "sv": "Det finns bara några hundra vuxna gavialer kvar i naturen.",
+       "ja": "{野生|やせい}のおとなのガビアルは、{数百匹|すうひゃくぴき}しか{残|のこ}っていません。"
       }
+     ],
+     "collocations": [
+      "gavialens smala nos",
+      "en hotad gavial",
+      "gavialer i Indien"
      ],
      "explanation": {
       "sv": "Gavialen har en nos som är lång och smal som en pinne, med många små vassa tänder. Med den kan den snabbt fånga fisk i vattnet. Gavialen lever i några floder i Indien och Nepal och i dag finns det bara få gavialer kvar.",
@@ -154,7 +184,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krokodildjur",
@@ -178,9 +212,18 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Det finns ungefär tjugofem arter av krokodildjur.",
-       "ja": "ワニ{類|るい}にはおよそ25{種|しゅ}がいます。"
+       "sv": "Det finns knappt trettio arter av krokodildjur.",
+       "ja": "ワニ{類|るい}は30{種|しゅ}{近|ちか}くいます。"
+      },
+      {
+       "sv": "Krokodildjur lever i och vid vatten i varma länder.",
+       "ja": "ワニ{類|るい}は{暖|あたた}かい{国|くに}の{水|みず}の{中|なか}や{水辺|みずべ}にすんでいます。"
       }
+     ],
+     "collocations": [
+      "stora krokodildjur",
+      "arter av krokodildjur",
+      "krokodildjurens släktingar"
      ],
      "explanation": {
       "sv": "Krokodildjur är ett gemensamt namn för krokodiler, alligatorer, kajmaner och gavialer. Alla är stora kräldjur som lever i och vid vatten i varma länder. De har lång nos, starka käkar, ett hårt pansar på ryggen och en kraftig svans som de simmar med.",
@@ -195,7 +238,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nos",
@@ -324,7 +371,18 @@
       {
        "sv": "Krokodilen ligger på lur i vattnet.",
        "ja": "ワニは{水|みず}の{中|なか}で{待|ま}ち{伏|ぶ}せしています。"
+      },
+      {
+       "sv": "Katten låg på lur i gräset i en halvtimme.",
+       "ja": "{猫|ねこ}は{草|くさ}むらで30{分|ぷん}も{待|ま}ち{伏|ぶ}せしていました。"
       }
+     ],
+     "labelSv": "om djur",
+     "order": 1,
+     "collocations": [
+      "ligga på lur i vattnet",
+      "ligga på lur efter ett byte",
+      "en katt som ligger på lur"
      ],
      "explanation": {
       "sv": "Att ligga på lur betyder att man väntar gömd och stilla tills det kommer ett bra tillfälle. Man säger det om rovdjur som väntar på ett byte, till exempel en krokodil i vattnet eller en katt i gräset.",
@@ -341,8 +399,45 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ligga-på-lur.2",
+     "ja": "（{危険|きけん}などが）{待|ま}ち{構|かま}えている",
+     "defSv": "Om något dåligt: kunna komma eller hända när som helst.",
+     "defJa": "{悪|わる}いことが、いつ{起|お}こってもおかしくない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Faran ligger på lur när isen på sjön är tunn.",
+       "ja": "{湖|みずうみ}の{氷|こおり}が{薄|うす}いときは、{危険|きけん}が{待|ま}ち{構|かま}えています。"
+      },
+      {
+       "sv": "En förkylning låg på lur hela veckan.",
+       "ja": "{一週間|いっしゅうかん}ずっと、{風邪|かぜ}をひきそうな{状態|じょうたい}でした。"
+      }
+     ],
+     "collocations": [
+      "faran ligger på lur",
+      "problem som ligger på lur",
+      "en förkylning som ligger på lur"
+     ],
+     "labelSv": "om faror",
+     "level": "B2",
+     "order": 2,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.träsk",
@@ -379,7 +474,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vakta",
@@ -421,7 +520,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dinosaurie",
@@ -449,6 +552,41 @@
        "ja": "{子|こ}どもたちは{博物館|はくぶつかん}で{恐竜|きょうりゅう}を{見|み}ました。"
       }
      ],
+     "labelSv": "djuret",
+     "order": 1,
+     "tags": [
+      "natur",
+      "djur",
+      "kräldjur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.dinosaurie.2",
+     "ja": "{時代遅|じだいおく}れのもの・{人|ひと}",
+     "defSv": "Något eller någon som är gammaldags och inte passar i dag.",
+     "defJa": "{古|ふる}くて、{今|いま}の{時代|じだい}に{合|あ}わないものや{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Min gamla telefon är en riktig dinosaurie.",
+       "ja": "{私|わたし}の{古|ふる}い{電話|でんわ}は、すっかり{時代遅|じだいおく}れです。"
+      },
+      {
+       "sv": "Han kallar sig själv en dinosaurie, eftersom han inte har någon dator.",
+       "ja": "{彼|かれ}はパソコンを{持|も}っていないので、{自分|じぶん}のことを{時代遅|じだいおく}れだと{言|い}っています。"
+      }
+     ],
+     "collocations": [
+      "en riktig dinosaurie",
+      "kallas en dinosaurie"
+     ],
+     "register": "informal",
+     "labelSv": "bildligt",
+     "level": "B2",
+     "order": 2,
      "tags": [
       "natur",
       "djur",
@@ -458,7 +596,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

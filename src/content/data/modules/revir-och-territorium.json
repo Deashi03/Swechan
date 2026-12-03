@@ -1,11 +1,11 @@
 {
  "id": "m.revir-och-territorium",
- "contentVersion": 6,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Revir och territorium",
  "titleJa": "{縄張|なわば}り",
- "descriptionSv": "Revir och territorium: revir, hemområde, försvara, gräns, markera revir, revirsång, hackspett, trumning, doftmärka, urin, spillning, klösa, revirhävdande, inkräktare, hotfull och jaga bort.",
- "descriptionJa": "{縄張|なわば}り：{縄張|なわば}り、{行動圏|こうどうけん}、{守|まも}る、{境界|きょうかい}、{縄張|なわば}りを{主張|しゅちょう}する、{縄張|なわば}り{宣言|せんげん}のさえずり、キツツキ、ドラミング、においでマーキングする、{尿|にょう}、ふん、ひっかく、{縄張|なわば}り{意識|いしき}の{強|つよ}い、{侵入者|しんにゅうしゃ}、{威嚇|いかく}するような、{追|お}い{払|はら}う。",
+ "descriptionSv": "Du lär dig vad ett revir är och hur fåglar och däggdjur visar och försvarar sina gränser med sång, trumning, lukt och hot.",
+ "descriptionJa": "{縄張|なわば}りとは{何|なに}か、そして{鳥|とり}や{哺乳類|ほにゅうるい}がさえずり、ドラミング、におい、{威嚇|いかく}によって{境界|きょうかい}を{示|しめ}し、{守|まも}る{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R05-A03-T06",
  "tags": [
   "natur",
@@ -142,7 +142,7 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Märkena på tallen kommer från en hackspett.",
+    "statementSv": "Märkena på trädet kommer från en hackspett.",
     "correct": false,
     "explanationSv": "– Här har en björn klöst, säger Johan.",
     "explanationJa": "{木|き}の{跡|あと}はクマがひっかいたものです。"
@@ -158,12 +158,36 @@
    }
   ],
   "factSources": [
-   "Hos många tättingar sjunger hanen på våren för att hävda revir och locka till sig en hona.",
-   "Större hackspetten trummar med snabba slag på torra, klingande grenar för att markera revir och för att kommunicera med en partner.",
-   "Uttrar och rävar lämnar spillning och urin på framträdande platser, vilket tolkas som doftmarkering; vargar och lodjur doftmarkerar längs sina revir.",
-   "Björnar klöser, biter och gnider sig mot träd; forskare tolkar det som ett sätt att lämna doftsignaler till andra björnar. Björnens hemområde är stort och överlappar med andras.",
-   "Rödhaken försvarar sitt revir kraftigt mot andra rödhakar.",
-   "Johan och Maja är påhittade."
+   {
+    "text": "Hos många tättingar sjunger hanen på våren för att hävda revir och locka till sig en hona.",
+    "source": "Naturhistoriska riksmuseet (fågelsång)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Större hackspetten trummar med snabba slag på torra grenar för att markera revir och för att kommunicera med en partner.",
+    "source": "Artdatabanken, SLU (större hackspett)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Uttrar och rävar lämnar spillning och urin på framträdande platser, vilket tolkas som doftmarkering. Vargar och lodjur doftmarkerar längs sina revir.",
+    "source": "Svenska Jägareförbundet (viltfakta); Skandinaviska vargforskningsprojektet (SKANDULV)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Björnar klöser, biter och gnider sig mot träd, vilket forskare tolkar som ett sätt att lämna doftsignaler till andra björnar. Björnars hemområden är stora och går in i varandra.",
+    "source": "Skandinaviska björnprojektet; Svenska Jägareförbundet (viltfakta) (björn)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rödhaken försvarar sitt revir kraftigt mot andra rödhakar.",
+    "source": "Artdatabanken, SLU (rödhake)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +198,6 @@
    "Kan människor också vara revirhävdande? Ge ett exempel.",
    "Har du något eget ”revir” hemma eller på jobbet?"
   ]
- }
+ },
+ "standard": 2
 }
