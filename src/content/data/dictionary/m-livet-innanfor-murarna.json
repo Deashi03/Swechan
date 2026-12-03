@@ -24,6 +24,10 @@
       {
        "sv": "Borgherren satt vid bordets ena ände.",
        "ja": "{城主|じょうしゅ}はテーブルの{端|はし}に{座|すわ}っていました。"
+      },
+      {
+       "sv": "Borgherren red ut på jakt varje höst.",
+       "ja": "{城主|じょうしゅ}は{毎年|まいとし}{秋|あき}に{狩|か}りに{出|で}かけました。"
       }
      ],
      "register": "historical",
@@ -40,7 +44,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.väpnare",
@@ -66,6 +74,10 @@
       {
        "sv": "Väpnaren hjälpte riddaren med rustningen.",
        "ja": "{従者|じゅうしゃ}は{騎士|きし}が{鎧|よろい}を{着|き}るのを{手伝|てつだ}いました。"
+      },
+      {
+       "sv": "Som väpnare fick han följa med riddaren i krig.",
+       "ja": "{従者|じゅうしゃ}として、{彼|かれ}は{騎士|きし}について{戦争|せんそう}に{行|い}きました。"
       }
      ],
      "register": "historical",
@@ -82,7 +94,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tjänare",
@@ -119,7 +135,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fackla",
@@ -145,6 +165,10 @@
       {
        "sv": "Vakten gick runt med en fackla.",
        "ja": "{見張|みは}りはたいまつを{持|も}って{見回|みまわ}りました。"
+      },
+      {
+       "sv": "Barnen gick runt sjön med facklor i mörkret.",
+       "ja": "{子|こ}どもたちは{暗|くら}がりの{中|なか}、たいまつを{持|も}って{湖|みずうみ}のまわりを{歩|ある}きました。"
       }
      ],
      "explanation": {
@@ -158,9 +182,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bära en fackla",
+      "tända en fackla",
+      "den olympiska facklan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bonad",
@@ -186,6 +219,10 @@
       {
        "sv": "En vacker bonad hängde i salen.",
        "ja": "{広間|ひろま}には{美|うつく}しいタペストリーが{掛|か}かっていました。"
+      },
+      {
+       "sv": "Mormor vävde en bonad till jul.",
+       "ja": "{祖母|そぼ}はクリスマスのために{壁掛|かべか}けを{織|お}りました。"
       }
      ],
      "explanation": {
@@ -199,9 +236,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en vävd bonad",
+      "en julbonad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gästabud",
@@ -227,6 +272,10 @@
       {
        "sv": "Kungen bjöd till gästabud i borgen.",
        "ja": "{王|おう}は{城|しろ}で{宴|うたげ}を{開|ひら}きました。"
+      },
+      {
+       "sv": "Gästabudet varade i tre dagar.",
+       "ja": "その{宴|うたげ}は{三日間|みっかかん}{続|つづ}きました。"
       }
      ],
      "register": "historical",
@@ -243,7 +292,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.falk",
@@ -262,13 +315,17 @@
     {
      "id": "s.falk.1",
      "ja": "ハヤブサ",
-     "defSv": "En snabb fågel som fångar andra fåglar och små djur. Förr tränade man falkar för att jaga.",
-     "defJa": "ほかの{鳥|とり}や{小|ちい}さな{動物|どうぶつ}を{捕|と}らえる{速|はや}い{鳥|とり}。{昔|むかし}は{狩|か}りのために{訓練|くんれん}された。",
+     "defSv": "En snabb fågel som fångar andra fåglar och små djur.",
+     "defJa": "ほかの{鳥|とり}や{小|ちい}さな{動物|どうぶつ}を{捕|と}らえる{速|はや}い{鳥|とり}。",
      "concept": false,
      "examples": [
       {
        "sv": "Borgherren jagade med sin falk.",
        "ja": "{城主|じょうしゅ}は{自分|じぶん}のハヤブサで{狩|か}りをしました。"
+      },
+      {
+       "sv": "Falken flög snabbt ner mot en duva.",
+       "ja": "ハヤブサはハトに{向|む}かってすばやく{急降下|きゅうこうか}しました。"
       }
      ],
      "explanation": {
@@ -282,9 +339,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "jaga med falk",
+      "en tam falk"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tornerspel",
@@ -304,12 +369,16 @@
      "id": "s.tornerspel.1",
      "ja": "{馬上槍試合|ばじょうやりじあい}",
      "defSv": "En fest förr i tiden där riddare red mot varandra med långa spjut av trä för att visa vem som var bäst.",
-     "defJa": "{昔|むかし}、{騎士|きし}たちが{長|なが}い{槍|やり}を{持|も}ち、{馬|うま}に{乗|の}って{向|む}かい{合|あ}って{走|はし}る{競技|きょうぎ}。",
+     "defJa": "{昔|むかし}、{騎士|きし}たちが{長|なが}い{木|き}の{槍|やり}を{持|も}ち、{馬|うま}に{乗|の}って{向|む}かい{合|あ}って{走|はし}り、{誰|だれ}がいちばん{強|つよ}いかを{見|み}せた{催|もよお}し。",
      "concept": false,
      "examples": [
       {
        "sv": "Hela borgen såg på tornerspelet.",
        "ja": "{城|しろ}の{皆|みな}が{馬上槍試合|ばじょうやりじあい}を{見|み}ました。"
+      },
+      {
+       "sv": "I dag visar man tornerspel för turister på sommaren.",
+       "ja": "{今|いま}では、{夏|なつ}に{観光客|かんこうきゃく}のために{馬上槍試合|ばじょうやりじあい}が{披露|ひろう}されます。"
       }
      ],
      "register": "historical",
@@ -326,7 +395,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
