@@ -465,3 +465,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - `synonyms` i stället för en mening om förväxlingsordet: *bevisning*–*evidens*, *åtal*–*åtala*
 - **B6 R03-A02, japanska:** glosorna 保護者気取り (*förmyndare.2*) och 法律費用補償 (*rättsskydd.2*)
 - **B6 R03-A02, fakta:** paragrafnumren RB 24:6 (åklagaren beslutar om anhållande), RB 27:6/8/13, RB 28:11–13, TF 2 kap. 15–16 och 18 §§, trafikförordningen 13 kap. 3 §; LOB 7 § (åtta timmar som yttersta gräns); Polismyndighetens roll enligt lag 2023:421; vilka brott straffmyndighetsåldern 14 år gäller; lag 1994:451 och kungörandelagen 1976:633 efter de senaste ändringarna; Brå-raden om upptäcktsrisk (ingen rapport angiven); prisbasbeloppet 2026 (59 200 kr, småmålsgränsen 29 600 kr), rättshjälpsgränsen 260 000 kr och socialtjänstlagens nummer 2025:400
+
+- **B6 Ekonomi & arbetsliv (R03-A03), svenska:**
+  - nya betydelser och ordningar att granska: *aktör.2* (teater) och *börs.2* (plånbok) är C1 och ålderdomliga och kan strykas; *bolag.2* (Systembolaget, vardagligt); *inflation.2* (om ord och betyg, C1); *tjänst.3* (anställning) har ingen `order`; *sysselsättning* visar den ekonomiska betydelsen först
+  - inte tillagda: *volatil* (kemi), *kartell* (narkotika), *obligation* (plikt)
+  - kollokationen ”entreprenör ut i fingerspetsarna”
+  - `synonyms` i stället för en mening om förväxlingsordet: *styrränta*–*penningpolitik*
+  - *personalavdelning*: den svenska anteckningen nämner inte ”HR”, som den japanska gör
+- **B6 R03-A03, fakta:** arbetsgivaravgiften 31,42 procent 2026 (sänkningen för unga 2026 nämns inte); betalkontorätten i lagen (2010:751) om betaltjänster; AFS 2023:1 och 2023:2; arbetsplatsträffar i lokala samverkansavtal (Suntarbetsliv); omställningsstöd via Kammarkollegiet; arkivering i sju år efter bokföringslagens ändring 2024; ”ungefär sju av tio sysselsatta” i privat sektor; exporten ”ungefär hälften av BNP”; ISK-sparandets skattefria del; posten delas inte ut varje dag; ”många nya apotek” efter avregleringen 2009; brytpunkten för statlig inkomstskatt 2026 (texten säger ”över 50 000 kr i månaden”)

@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 1990,
-  "B2+ med ett exempel": 6990,
-  "B2+ utan användningsuppgift": 6788,
-  "abstrakt B1 utan förklaring": 1372,
+  "B2+ förväxlingsord som inte nämns": 1979,
+  "B2+ med ett exempel": 6711,
+  "B2+ utan användningsuppgift": 6512,
+  "abstrakt B1 utan förklaring": 1284,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1219,
+  "beskrivning som bara räknar upp orden": 1177,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 3,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 460,
+  "ord med animation": 454,
   "ord utan bild": 0,
-  "planerad animation saknas": 68,
-  "poster med flera betydelser": 829,
+  "planerad animation saknas": 62,
+  "poster med flera betydelser": 810,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2690
+  "verb och processord utan animation": 2548
  },
  "exceptions": [
   {
@@ -208,6 +208,20 @@
    "reason": "B6 R03-A01 och R03-A02 lämnar äldre-omfånget",
    "from": 866,
    "to": 829
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R03-A03 lämnar äldre-omfånget",
+   "from": 460,
+   "to": 454
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R03-A03 lämnar äldre-omfånget",
+   "from": 829,
+   "to": 810
   }
  ]
 }
