@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kompass",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.norra",
@@ -109,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.södra",
@@ -146,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.östra",
@@ -183,7 +199,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.västra",
@@ -220,7 +240,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.norr-om",
@@ -252,7 +276,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.söder-om",
@@ -284,7 +312,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.du-är-här",
@@ -316,7 +348,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.orientera-sig",
@@ -345,6 +381,7 @@
        "ja": "{知|し}らない{街|まち}では{方角|ほうがく}がつかみにくいです。"
       }
      ],
+     "labelSv": "plats",
      "frame": {
       "subject": "Hon"
      },
@@ -355,9 +392,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.orientera-sig.2",
+     "ja": "（{情報|じょうほう}を）{把握|はあく}する",
+     "defSv": "Ta reda på hur något fungerar eller vad som gäller.",
+     "defJa": "{物事|ものごと}の{仕組|しく}みや{決|き}まりを{調|しら}べて{把握|はあく}する。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det tar tid att orientera sig i de nya reglerna.",
+       "ja": "{新|あたら}しい{規則|きそく}を{把握|はあく}するには{時間|じかん}がかかります。"
+      }
+     ],
+     "labelSv": "ta reda på",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vägbeskrivning",
@@ -394,7 +455,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landmärke",
@@ -420,6 +485,10 @@
       {
        "sv": "Kyrkan är ett bra landmärke.",
        "ja": "{教会|きょうかい}はいい{目印|めじるし}です。"
+      },
+      {
+       "sv": "Bron är stadens mest kända landmärke.",
+       "ja": "その{橋|はし}は{町|まち}でいちばん{有名|ゆうめい}なランドマークです。"
       }
      ],
      "explanation": {
@@ -431,11 +500,23 @@
       "vägbeskrivning",
       "karta"
      ],
+     "collocations": [
+      "ett känt landmärke",
+      "använda landmärken"
+     ],
+     "usageNote": {
+      "sv": "När ett landmärke är stort säger man ofta Du kan inte missa det, alltså att det är omöjligt att inte se det.",
+      "ja": "{目印|めじるし}が{大|おお}きいときは、「Du kan inte missa det（{見落|みお}とすはずがありません）」とよく{言|い}います。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.teckenförklaring",
@@ -461,6 +542,10 @@
       {
        "sv": "Titta i teckenförklaringen.",
        "ja": "{凡例|はんれい}を{見|み}てください。"
+      },
+      {
+       "sv": "Enligt teckenförklaringen är den röda symbolen ett sjukhus.",
+       "ja": "{凡例|はんれい}によると、{赤|あか}い{記号|きごう}は{病院|びょういん}です。"
       }
      ],
      "explanation": {
@@ -472,6 +557,14 @@
       "vägbeskrivning",
       "karta"
      ],
+     "collocations": [
+      "titta i teckenförklaringen",
+      "enligt teckenförklaringen"
+     ],
+     "usageNote": {
+      "sv": "En vägbeskrivning säger hur man ska gå, men teckenförklaringen säger bara vad symbolerna på kartan betyder.",
+      "ja": "{道順|みちじゅん}の{説明|せつめい}（vägbeskrivning）はどう{行|い}けばいいかを{教|おし}えますが、{凡例|はんれい}は{地図|ちず}の{記号|きごう}の{意味|いみ}を{教|おし}えるだけです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
@@ -517,7 +610,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.zooma-in",
@@ -562,7 +659,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

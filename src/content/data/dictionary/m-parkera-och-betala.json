@@ -27,6 +27,7 @@
        "ja": "どこに{駐車|ちゅうしゃ}できますか。"
       }
      ],
+     "labelSv": "bil",
      "frame": {
       "subject": "Hon",
       "complement": "bilen"
@@ -38,9 +39,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.parkera.2",
+     "ja": "ひとまず{置|お}いておく、{保留|ほりゅう}にする",
+     "defSv": "Lägga något åt sidan en tid och ta upp det senare.",
+     "defJa": "{何|なに}かをしばらく{脇|わき}に{置|お}いて、あとで{取|と}り{上|あ}げる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi parkerar den frågan till nästa möte.",
+       "ja": "その{問題|もんだい}は{次|つぎ}の{会議|かいぎ}まで{保留|ほりゅう}にしましょう。"
+      }
+     ],
+     "labelSv": "lägga åt sidan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "register": "informal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkering",
@@ -77,7 +103,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkeringshus",
@@ -114,7 +144,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkeringsautomat",
@@ -151,7 +185,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkeringsavgift",
@@ -188,7 +226,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.per-timme",
@@ -220,7 +262,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkeringsapp",
@@ -257,7 +303,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ankomsttid",
@@ -294,7 +344,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.p-skiva",
@@ -320,6 +374,10 @@
       {
        "sv": "Glöm inte p-skivan!",
        "ja": "パーキングディスクを{忘|わす}れないで！"
+      },
+      {
+       "sv": "Hon ställer p-skivan på klockan tio.",
+       "ja": "{彼女|かのじょ}はパーキングディスクを10{時|じ}に{合|あ}わせます。"
       }
      ],
      "explanation": {
@@ -333,9 +391,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ställa in p-skivan",
+      "parkera med p-skiva",
+      "lägga p-skivan i rutan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.felparkera",
@@ -376,7 +443,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkeringsbot",
@@ -402,6 +473,10 @@
       {
        "sv": "Jag fick en parkeringsbot i går.",
        "ja": "{昨日|きのう}、{駐車違反|ちゅうしゃいはん}の{罰金|ばっきん}を{取|と}られました。"
+      },
+      {
+       "sv": "Parkeringsboten satt under vindrutetorkaren.",
+       "ja": "{駐車違反|ちゅうしゃいはん}の{紙|かみ}がワイパーの{下|した}にはさまっていました。"
       }
      ],
      "explanation": {
@@ -415,9 +490,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "få en parkeringsbot",
+      "betala en parkeringsbot"
+     ],
+     "usageNote": {
+      "sv": "Parkeringsbot är ett vardagligt ord. På själva lappen står det formella ordet: kontrollavgift på en privat parkering och felparkeringsavgift på kommunens gator. Man får en parkeringsbot när man har felparkerat, alltså parkerat där eller så länge som man inte får.",
+      "ja": "「parkeringsbot」はくだけた{言葉|ことば}です。{紙|かみ}には{改|あらた}まった{言葉|ことば}が{書|か}かれていて、{私有|しゆう}の{駐車場|ちゅうしゃじょう}なら「kontrollavgift」、{市|し}の{道路|どうろ}なら「felparkeringsavgift」です。「felparkera」したとき、つまり{止|と}めてはいけない{場所|ばしょ}や{時間|じかん}に{駐車|ちゅうしゃ}したときに parkeringsbot をもらいます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontrollavgift",
@@ -443,8 +530,13 @@
       {
        "sv": "På lappen står det kontrollavgift 500 kronor.",
        "ja": "{紙|かみ}には「{違反金|いはんきん}500クローナ」と{書|か}いてあります。"
+      },
+      {
+       "sv": "Om du inte betalar kontrollavgiften i tid blir det dyrare.",
+       "ja": "{違反金|いはんきん}を{期限|きげん}までに{払|はら}わないと、もっと{高|たか}くなります。"
       }
      ],
+     "labelSv": "parkering",
      "register": "formal",
      "explanation": {
       "sv": "Kontrollavgift är det ord som står på lappen när man har parkerat fel, framför allt på privata parkeringar vid affärer och hus. Det fungerar ungefär som en parkeringsbot. Om man tycker att det är fel kan man skriva till företaget och förklara varför.",
@@ -457,9 +549,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kontrollavgift.2",
+     "ja": "（{公共交通|こうきょうこうつう}の）{不正乗車|ふせいじょうしゃ}の{追加料金|ついかりょうきん}",
+     "defSv": "Pengar man måste betala om man åker buss eller tåg utan biljett.",
+     "defJa": "バスや{電車|でんしゃ}に{切符|きっぷ}なしで{乗|の}ったときに{払|はら}わなければならないお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han fick en kontrollavgift på bussen.",
+       "ja": "{彼|かれ}はバスで{不正乗車|ふせいじょうしゃ}の{追加料金|ついかりょうきん}を{取|と}られました。"
+      }
+     ],
+     "labelSv": "utan biljett",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.boendeparkering",
@@ -485,6 +601,10 @@
       {
        "sv": "Vi har boendeparkering på vår gata.",
        "ja": "{私|わたし}たちの{通|とお}りには{住民|じゅうみん}{駐車|ちゅうしゃ}があります。"
+      },
+      {
+       "sv": "Vi har ansökt om boendeparkering hos kommunen.",
+       "ja": "{市|し}に{住民|じゅうみん}{駐車|ちゅうしゃ}を{申|もう}し{込|こ}みました。"
       }
      ],
      "explanation": {
@@ -498,9 +618,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ansöka om boendeparkering",
+      "ha boendeparkering",
+      "boendeparkering gäller"
+     ],
+     "usageNote": {
+      "sv": "Boendeparkering är ett tillstånd för dem som bor i området. Datumparkering är något annat: en regel för alla om vilken sida av gatan man får parkera på vissa nätter.",
+      "ja": "「boendeparkering」はその{地域|ちいき}に{住|す}む{人|ひと}のための{許可|きょか}です。「datumparkering」は{別|べつ}のもので、ある{夜|よる}に{道|みち}のどちら{側|がわ}に{駐車|ちゅうしゃ}できるかを{決|き}める、すべての{人|ひと}のための{規則|きそく}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.datumparkering",
@@ -526,6 +659,10 @@
       {
        "sv": "Kom ihåg datumparkeringen i kväll!",
        "ja": "{今夜|こんや}の{日付|ひづけ}{制|せい}{駐車|ちゅうしゃ}を{忘|わす}れないで！"
+      },
+      {
+       "sv": "Han glömde datumparkeringen och fick en parkeringsbot.",
+       "ja": "{彼|かれ}は{日付|ひづけ}{制|せい}{駐車|ちゅうしゃ}を{忘|わす}れて、{駐車違反|ちゅうしゃいはん}の{罰金|ばっきん}を{取|と}られました。"
       }
      ],
      "explanation": {
@@ -539,9 +676,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "det är datumparkering",
+      "glömma datumparkeringen",
+      "flytta bilen för datumparkeringen"
+     ],
+     "usageNote": {
+      "sv": "Datumparkering och boendeparkering är olika saker. Datumparkering är en regel om vilken sida av gatan man får parkera på vissa nätter. Boendeparkering är ett billigare tillstånd för dem som bor i området.",
+      "ja": "「datumparkering」と「boendeparkering」は{別|べつ}のものです。「datumparkering」は、ある{夜|よる}に{道|みち}のどちら{側|がわ}に{駐車|ちゅうしゃ}できるかの{規則|きそく}です。「boendeparkering」は、その{地域|ちいき}に{住|す}む{人|ひと}のための{安|やす}い{許可|きょか}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fickparkera",
@@ -568,6 +718,10 @@
       {
        "sv": "Det är svårt att fickparkera.",
        "ja": "{縦列駐車|じゅうれつちゅうしゃ}は{難|むずか}しいです。"
+      },
+      {
+       "sv": "Hon fickparkerade snabbt och snyggt.",
+       "ja": "{彼女|かのじょ}はすばやく、きれいに{縦列駐車|じゅうれつちゅうしゃ}しました。"
       }
      ],
      "explanation": {
@@ -584,9 +738,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "fickparkera mellan två bilar",
+      "fickparkera på gatan",
+      "backa in och fickparkera"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

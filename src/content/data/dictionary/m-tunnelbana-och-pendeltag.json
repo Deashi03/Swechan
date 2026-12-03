@@ -38,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pendeltåg",
@@ -74,7 +78,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.station",
@@ -102,15 +110,40 @@
        "ja": "{次|つぎ}の{駅|えき}で{降|お}ります。"
       }
      ],
+     "labelSv": "tåg",
      "tags": [
       "resor",
       "kollektivtrafik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.station.2",
+     "ja": "（ある{仕事|しごと}をする）{所|ところ}",
+     "defSv": "En plats eller byggnad där man gör ett visst arbete, till exempel en väderstation.",
+     "defJa": "{気象観測所|きしょうかんそくじょ}のように、ある{仕事|しごと}をする{場所|ばしょ}や{建物|たてもの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han jobbar på en väderstation.",
+       "ja": "{彼|かれ}は{気象観測所|きしょうかんそくじょ}で{働|はたら}いています。"
+      }
+     ],
+     "labelSv": "arbetsplats",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tunnel",
@@ -146,7 +179,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.innerstad",
@@ -182,7 +219,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nedgång",
@@ -217,7 +258,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.nedgång.2",
@@ -238,9 +280,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rulltrappa",
@@ -276,7 +323,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stå-till-höger",
@@ -295,19 +346,27 @@
      "concept": false,
      "examples": [
       {
-       "sv": "I Stockholm ska man stå till höger i rulltrappan.",
-       "ja": "ストックホルムではエスカレーターの{右側|みぎがわ}に{立|た}ちます。"
+       "sv": "I rulltrappan står Erik till höger.",
+       "ja": "エスカレーターでは、エリックは{右側|みぎがわ}に{立|た}ちます。"
       }
      ],
      "tags": [
       "resor",
       "kollektivtrafik"
      ],
+     "explanation": {
+      "sv": "I rulltrappor i Stockholm står de flesta till höger och går till vänster. Står man till vänster kan någon säga ”Ursäkta” bakom en.",
+      "ja": "ストックホルムのエスカレーターでは、ほとんどの{人|ひと}が{右側|みぎがわ}に{立|た}ち、{左側|ひだりがわ}を{歩|ある}きます。{左|ひだり}に{立|た}っていると、{後|うし}ろから「Ursäkta（すみません）」と{言|い}われることがあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spärr",
@@ -462,15 +521,40 @@
        "ja": "{先頭|せんとう}の{車両|しゃりょう}はよく{空|す}いています。"
       }
      ],
+     "labelSv": "tåg",
      "tags": [
       "resor",
       "kollektivtrafik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vagn.2",
+     "ja": "（{車輪|しゃりん}のついた）{車|くるま}、{馬車|ばしゃ}",
+     "defSv": "Något på hjul som man drar eller skjuter, till exempel med en häst framför.",
+     "defJa": "{馬|うま}が{引|ひ}いたり、{人|ひと}が{押|お}したりする、{車輪|しゃりん}のついたもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hästen drar en vagn.",
+       "ja": "{馬|うま}が{馬車|ばしゃ}を{引|ひ}いています。"
+      }
+     ],
+     "labelSv": "på hjul",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trängas",
@@ -510,7 +594,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-tunnelbanan",
@@ -550,7 +638,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.åka-förbi",
@@ -570,7 +662,7 @@
    "senses": [
     {
      "id": "s.åka-förbi.1",
-     "ja": "（{降|お}りる{駅|えき}を）{乗|の}り{過|す}ごす、{通|とお}り{過|す}ぎる",
+     "ja": "（{降|お}りる{駅|えき}を）{乗|の}り{過|す}ごす",
      "defSv": "Inte stiga av där man skulle, så att man kommer för långt.",
      "defJa": "{降|お}りるはずの{所|ところ}で{降|お}りずに{先|さき}まで{行|い}ってしまう。",
      "concept": false,
@@ -580,6 +672,7 @@
        "ja": "{彼|かれ}は{寝|ね}てしまって{駅|えき}を{乗|の}り{過|す}ごしました。"
       }
      ],
+     "labelSv": "station",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -592,9 +685,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.åka-förbi.2",
+     "ja": "（{乗|の}り{物|もの}で）{通|とお}り{過|す}ぎる",
+     "defSv": "Åka bil, buss eller tåg längs något utan att stanna.",
+     "defJa": "{車|くるま}やバス、{電車|でんしゃ}で、{止|と}まらずに{何|なに}かのそばを{通|とお}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi åkte förbi kyrkan.",
+       "ja": "{私|わたし}たちは{教会|きょうかい}のそばを{通|とお}り{過|す}ぎました。"
+      }
+     ],
+     "labelSv": "passera",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tunnelbanekarta",
@@ -630,7 +747,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dörrarna-stängs",
@@ -657,11 +778,19 @@
       "resor",
       "kollektivtrafik"
      ],
+     "explanation": {
+      "sv": "Så säger rösten i högtalaren på tåget eller tunnelbanan strax innan det åker. Då ska man inte försöka gå på längre.",
+      "ja": "{電車|でんしゃ}や{地下鉄|ちかてつ}が{出発|しゅっぱつ}する{直前|ちょくぜん}に、スピーカーからこう{聞|き}こえます。そのあとは、もう{乗|の}ろうとしてはいけません。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -34,7 +34,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.riktning.2",
@@ -56,9 +57,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.åt-vilket-håll",
@@ -90,7 +96,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.åt-andra-hållet",
@@ -122,7 +132,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mittemot",
@@ -154,7 +168,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-andra-sidan",
@@ -186,7 +204,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varifrån",
@@ -218,7 +240,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.linjenummer",
@@ -255,7 +281,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.via",
@@ -278,16 +308,45 @@
        "ja": "バスは{中心街|ちゅうしんがい}{経由|けいゆ}で{空港|くうこう}へ{行|い}きます。"
       }
      ],
+     "labelSv": "plats",
      "tags": [
       "resor",
       "kollektivtrafik",
       "fråga"
      ],
+     "explanation": {
+      "sv": "Via säger vilken plats man åker genom på vägen. På bussen kan det till exempel stå Flygplatsen via Centrum.",
+      "ja": "「via」は、{途中|とちゅう}でどこを{通|とお}るかを{表|あらわ}します。バスに「Flygplatsen via Centrum（{中心街|ちゅうしんがい}{経由|けいゆ}{空港|くうこう}{行|ゆ}き）」などと{表示|ひょうじ}されていることがあります。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.via.2",
+     "ja": "〜を{通|つう}じて、〜で",
+     "defSv": "Med hjälp av något, till exempel en person eller en app.",
+     "defJa": "{人|ひと}やアプリなどを{通|つう}じて。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag fick biljetten via mejl.",
+       "ja": "チケットはメールで{受|う}け{取|と}りました。"
+      }
+     ],
+     "labelSv": "med hjälp av",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ändstation",
@@ -320,11 +379,19 @@
       "kollektivtrafik",
       "fråga"
      ],
+     "explanation": {
+      "sv": "På tunnelbanan säger man ofta åt vilket håll tåget går med namnet på ändstationen. Där måste alla gå av.",
+      "ja": "{地下鉄|ちかてつ}では、{終点|しゅうてん}の{駅名|えきめい}で{電車|でんしゃ}の{方向|ほうこう}を{言|い}うことがよくあります。そこでは{全員|ぜんいん}が{降|お}りなければなりません。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hållplatsläge",
@@ -350,6 +417,10 @@
       {
        "sv": "Buss 4 går från hållplatsläge C.",
        "ja": "4{番|ばん}のバスはC{乗|の}り{場|ば}から{出|で}ます。"
+      },
+      {
+       "sv": "Bussarna mot flygplatsen går från läge A.",
+       "ja": "{空港|くうこう}{行|ゆ}きのバスはA{乗|の}り{場|ば}から{出|で}ます。"
       }
      ],
      "explanation": {
@@ -361,11 +432,19 @@
       "kollektivtrafik",
       "fråga"
      ],
+     "collocations": [
+      "hållplatsläge B",
+      "från läge C"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kliva-på",
@@ -411,7 +490,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kliva-av",
@@ -457,7 +540,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.åka-fel",
@@ -498,7 +585,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vilse",
@@ -534,7 +625,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-sig-till",
@@ -563,6 +658,7 @@
        "ja": "{博物館|はくぶつかん}へはどうやって{行|い}けばいいですか。"
       }
      ],
+     "labelSv": "plats",
      "frame": {
       "subject": "Hon"
      },
@@ -573,9 +669,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ta-sig-till.2",
+     "ja": "（{何|なに}かを）する",
+     "defSv": "Göra, i frågor om vad man ska göra.",
+     "defJa": "（{質問|しつもん}で）{何|なに}かをする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vad ska jag ta mig till nu?",
+       "ja": "{今|いま}どうしたらいいんだろう。"
+      }
+     ],
+     "labelSv": "göra",
+     "usageNote": {
+      "sv": "Används i frågor som Vad ska vi ta oss till?",
+      "ja": "「Vad ska vi ta oss till?（どうしよう？）」のような{質問|しつもん}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stationsvärd",
@@ -612,7 +736,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
