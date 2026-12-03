@@ -1,11 +1,11 @@
 {
  "id": "m.karnfusion-i-stjarnor",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Kärnfusion i stjärnor",
  "titleJa": "{恒星|こうせい}の{核融合|かくゆうごう}",
- "descriptionSv": "Kärnfusion i stjärnor: väte, helium, atomkärna, proton, kärna, temperatur, tryck, kärnfusion, massa, omvandla, frigöra, strålning, gammastrålning, bränsle, förbruka, jämvikt, neutrino och fusionsreaktor.",
- "descriptionJa": "{恒星|こうせい}の{核融合|かくゆうごう}：{水素|すいそ}、ヘリウム、{原子核|げんしかく}、{陽子|ようし}、{中心核|ちゅうしんかく}、{温度|おんど}、{圧力|あつりょく}、{核融合|かくゆうごう}、{質量|しつりょう}、{変換|へんかん}する、{放出|ほうしゅつ}する、{放射|ほうしゃ}、ガンマ{線|せん}、{燃料|ねんりょう}、{消費|しょうひ}する、つり{合|あ}い、ニュートリノ、{核融合炉|かくゆうごうろ}。",
+ "descriptionSv": "Lär dig förklara varför solen lyser: hur väte blir helium i solens kärna, hur massa omvandlas till energi och varför solen varken växer eller krymper.",
+ "descriptionJa": "{太陽|たいよう}が{光|ひか}る{理由|りゆう}を{説明|せつめい}できるようになります。{中心核|ちゅうしんかく}で{水素|すいそ}がヘリウムになるしくみ、{質量|しつりょう}がエネルギーに{変|か}わること、{太陽|たいよう}が{大|おお}きくも{小|ちい}さくもならない{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A06-T03",
  "tags": [
   "astronomi",
@@ -98,7 +98,7 @@
    "Kenji kommer från Osaka och går på gymnasiet i Uppsala. I dag pratar klassen om varför solen lyser. – Solen är en stjärna, och i dess kärna sker kärnfusion, förklarar läraren.",
    "I kärnan är trycket och temperaturen mycket höga. Där rör sig atomkärnor av väte så snabbt att de krockar och slås ihop. Fyra kärnor av väte, alltså fyra protoner, blir till slut en kärna av helium.",
    "Den nya kärnan har lite mindre massa än de fyra kärnorna av väte tillsammans. Kärnfusionen omvandlar den massa som saknas till energi. Den frigör energin som strålning, till exempel gammastrålning, som till slut kommer ut från solen som ljus och värme.",
-   "Väte är alltså stjärnans bränsle. Solen förbrukar ungefär 600 miljoner ton väte varje sekund. Strålningen trycker utåt och tyngdkraften drar inåt. De två håller solen i jämvikt, så att den varken blir större eller mindre.",
+   "Väte är alltså stjärnans bränsle. Solen förbrukar ungefär 600 miljoner ton väte varje sekund. Den heta gasen trycker utåt, och tyngdkraften drar inåt. De två håller solen i jämvikt, så att den varken blir större eller mindre.",
    "Kenji berättar att han har varit i en gruva i Japan där forskare fångar neutriner från solen. Läraren säger att man också försöker bygga en fusionsreaktor på jorden. – Tänk om vi kunde få energi på samma sätt som solen, säger Kenji."
   ],
   "questions": [
@@ -167,11 +167,42 @@
    }
   ],
   "factSources": [
-   "Temperaturen i solens kärna är ungefär 15 miljoner grader (NASA, ”Sun: Facts”).",
-   "I solens kärna slås fyra vätekärnor (protoner) ihop till en heliumkärna, och massskillnaden blir energi (E = mc²) (allmän lärobokskunskap).",
-   "Solen omvandlar ungefär 600 miljoner ton väte per sekund (vanlig uppgift, t.ex. NASA; avrundat).",
-   "Super-Kamiokande i en gruva i Kamioka, Gifu, Japan, fångar neutriner från solen (University of Tokyo, Kamioka Observatory).",
-   "Ingen fusionsreaktor ger ännu mer energi än den använder; den internationella försöksreaktorn ITER byggs i södra Frankrike och Japan deltar (ITER Organization; läget kan ändras)."
+   {
+    "text": "Temperaturen i solens kärna är ungefär 15 miljoner grader.",
+    "source": "NASA, ”Sun: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I solens kärna slås fyra vätekärnor (protoner) till slut ihop till en heliumkärna, och massan som saknas blir energi (E = mc²).",
+    "source": "Nationalencyklopedin, uppslaget ”solen”; NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Solen omvandlar ungefär 600 miljoner ton väte till helium varje sekund.",
+    "source": "NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Trycket från den heta gasen och tyngdkraften håller solen i jämvikt.",
+    "source": "Nationalencyklopedin, uppslaget ”stjärna”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Super-Kamiokande ligger i en gruva i Kamioka i Gifu och fångar neutriner från solen.",
+    "source": "Tokyos universitet, Kamioka Observatory",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ingen fusionsreaktor ger ännu mer energi än hela anläggningen använder. Försöksreaktorn ITER byggs i södra Frankrike, och Japan är med i projektet.",
+    "source": "ITER Organization",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -182,5 +213,6 @@
    "Vad skulle hända om solen slutade lysa?",
    "Vad vet du om forskning om energi i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }
