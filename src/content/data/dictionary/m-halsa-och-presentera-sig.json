@@ -31,7 +31,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tjena",
@@ -68,7 +72,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.god-morgon",
@@ -100,7 +108,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hälsningsfras",
@@ -135,9 +147,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En hälsningsfras är det första man säger när man träffar någon. Man väljer olika ord för olika människor: hej passar nästan alltid, men tjena säger man mest till vänner.",
+      "ja": "{挨拶|あいさつ}の{言葉|ことば}は、{人|ひと}に{会|あ}ったときに{最初|さいしょ}に{言|い}う{言葉|ことば}です。{相手|あいて}によって{言葉|ことば}を{選|えら}びます。「hej」はほとんどいつでも{使|つか}えますが、「tjena」はおもに{友達|ともだち}に{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hur-mår-du",
@@ -169,7 +189,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bara-bra",
@@ -201,7 +225,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.själv-då",
@@ -233,7 +261,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hur-är-läget",
@@ -266,7 +298,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.komma-från",
@@ -306,9 +342,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1,
+     "labelSv": "född"
+    },
+    {
+     "id": "s.komma-från.2",
+     "ja": "（ある{場所|ばしょ}から）{来|く}る、{帰|かえ}ってくる",
+     "defSv": "Ha varit på en plats och vara på väg därifrån.",
+     "defJa": "ある{場所|ばしょ}にいて、そこから{来|く}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kommer direkt från jobbet.",
+       "ja": "{彼女|かのじょ}は{仕事|しごと}から{直接|ちょくせつ}{来|き}ます。"
+      }
+     ],
+     "labelSv": "plats",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.trevligt-att-träffas",
@@ -340,7 +401,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.detsamma",
@@ -374,9 +439,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "svar",
+     "order": 1
+    },
+    {
+     "id": "s.detsamma.2",
+     "ja": "{同|おな}じこと",
+     "defSv": "Samma sak som det man just har sagt eller gjort.",
+     "defJa": "{今|いま}{言|い}ったことや、したことと{同|おな}じこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag skulle ha gjort detsamma.",
+       "ja": "{私|わたし}も{同|おな}じことをしたでしょう。"
+      }
+     ],
+     "labelSv": "samma sak",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2,
+     "usageNote": {
+      "sv": "Det gör detsamma betyder att det inte spelar någon roll.",
+      "ja": "「Det gör detsamma」は「どちらでもかまわない」という{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.uttala",
@@ -417,9 +511,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ljud",
+     "order": 1
+    },
+    {
+     "id": "s.uttala.2",
+     "ja": "（{考|かんが}えや{気持|きも}ちを）{表明|ひょうめい}する",
+     "defSv": "Säga vad man tycker eller känner, på ett formellt sätt.",
+     "defJa": "{自分|じぶん}の{考|かんが}えや{気持|きも}ちを、{改|あらた}まった{形|かたち}で{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon uttalade sitt tack till alla som hade hjälpt till.",
+       "ja": "{彼女|かのじょ}は{手伝|てつだ}ってくれたみんなに{感謝|かんしゃ}の{言葉|ことば}を{述|の}べました。"
+      }
+     ],
+     "labelSv": "formellt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

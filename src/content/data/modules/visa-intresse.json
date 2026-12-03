@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.visa-intresse",
  "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Visa intresse",
  "titleJa": "{興味|きょうみ}を{示|しめ}す",
- "descriptionSv": "Visa intresse: intresserad, nyfiken, visa intresse, intressera sig för, engagerad, uppriktig, jaså, nämen, på riktigt, vad spännande, hur gick det, vad roligt att höra, vad tråkigt att höra, fascinerande, spetsa öronen, ointresserad och låtsas.",
- "descriptionJa": "{興味|きょうみ}を{示|しめ}す：{興味|きょうみ}のある、{好奇心|こうきしん}の{強|つよ}い、{興味|きょうみ}を{示|しめ}す、〜に{関心|かんしん}がある、{熱心|ねっしん}な、{心|こころ}からの、へえ、あら、{本当|ほんとう}に？、わくわくするね、どうだった？、それはよかったね、それは{大変|たいへん}だね、{魅力的|みりょくてき}な、{耳|みみ}をそばだてる、{興味|きょうみ}のない、ふりをする。",
+ "descriptionSv": "Lär dig visa att du är intresserad när någon berättar något, och reagera på goda och dåliga nyheter.",
+ "descriptionJa": "{誰|だれ}かが{話|はな}しているときに{興味|きょうみ}を{示|しめ}したり、よい{知|し}らせや{悪|わる}い{知|し}らせに{反応|はんのう}したりできるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
@@ -91,11 +92,11 @@
  "reading": {
   "titleSv": "En natt på ett hotell av is",
   "paragraphs": [
-   "Aiko har varit i Kiruna i en vecka. På måndagen berättar hon om resan för Sara och Erik. Sara är alltid nyfiken och intresserad av andra. Hon vill visa intresse och ställer många frågor.",
+   "Aiko har varit i Kiruna i en vecka. På måndagen berättar hon om resan för Sara och Johan. Sara är alltid nyfiken och intresserad av andra. Hon vill visa intresse och ställer många frågor.",
    "– Jaså? Du skulle ju sova på ett hotell av is. Hur gick det? frågar Sara. – Det var ungefär minus fem grader i rummet, säger Aiko. – På riktigt? Nämen, vad spännande!",
    "Aiko berättar att hon sov ganska bra. – Vad roligt att höra! säger Sara. Hon är engagerad och uppriktig: hon vill verkligen veta. Hon intresserar sig för allt som Aiko gör.",
-   "Aiko berättar också att hennes telefon gick sönder i kylan. – Vad tråkigt att höra, säger Sara. Erik spetsar öronen när Aiko berättar om en natt då hela himlen var grön. Det låter fascinerande.",
-   "Förut såg Erik ointresserad ut. Han tittade på sin telefon och sa bara mm. Han brukar låtsas lyssna. Men nu vill han också åka till Kiruna."
+   "Aiko berättar också att hennes telefon gick sönder i kylan. – Vad tråkigt att höra, säger Sara. Johan spetsar öronen när Aiko berättar om en natt då hela himlen var grön. Det låter fascinerande.",
+   "Förut såg Johan ointresserad ut. Han tittade på sin telefon och sa bara mm. Han brukar låtsas lyssna. Men nu vill han också åka till Kiruna."
   ],
   "questions": [
    {
@@ -120,7 +121,7 @@
     "promptSv": "Varför säger Sara ”Vad tråkigt att höra”?",
     "options": [
      "Aiko sov dåligt",
-     "Erik var ointresserad",
+     "Johan var ointresserad",
      "Resan var för kort",
      "Aikos telefon gick sönder"
     ],
@@ -134,14 +135,14 @@
     "focus": "detail",
     "statementSv": "Sara låtsas lyssna på Aiko.",
     "correct": false,
-    "explanationSv": "Sara är uppriktig: hon vill verkligen veta. Det är Erik som brukar låtsas lyssna.",
-    "explanationJa": "サラは{本当|ほんとう}に{知|し}りたいと{思|おも}っています。ふりをするのはエリックです。"
+    "explanationSv": "Sara är uppriktig: hon vill verkligen veta. Det är Johan som brukar låtsas lyssna.",
+    "explanationJa": "サラは{本当|ほんとう}に{知|し}りたいと{思|おも}っています。ふりをするのはヨハンです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "cause",
-    "promptSv": "Varför spetsar Erik öronen?",
+    "promptSv": "Varför spetsar Johan öronen?",
     "options": [
      "Någon säger hans namn",
      "Hans telefon ringer",
@@ -149,21 +150,26 @@
      "Aiko berättar om en natt då himlen var grön"
     ],
     "correctIndex": 3,
-    "explanationSv": "Erik spetsar öronen när Aiko berättar om en natt då hela himlen var grön.",
+    "explanationSv": "Johan spetsar öronen när Aiko berättar om en natt då hela himlen var grön.",
     "explanationJa": "{空|そら}が{緑色|みどりいろ}になった{夜|よる}の{話|はなし}を{聞|き}いたからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Till slut blir Erik intresserad av Kiruna.",
+    "statementSv": "Till slut blir Johan intresserad av Kiruna.",
     "correct": true,
     "explanationSv": "Men nu vill han också åka till Kiruna.",
     "explanationJa": "{最後|さいご}には{自分|じぶん}もキルナに{行|い}きたくなっています。"
    }
   ],
   "factSources": [
-   "Ishotellet i Jukkasjärvi nära Kiruna byggs av is och snö; rummen håller ungefär minus fem grader (Icehotel, icehotel.com)."
+   {
+    "text": "Ishotellet i Jukkasjärvi nära Kiruna byggs av is och snö, och i de kalla rummen är det ungefär minus fem grader.",
+    "source": "Icehotel, Jukkasjärvi (icehotel.com)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {

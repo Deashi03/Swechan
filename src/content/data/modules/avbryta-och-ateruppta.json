@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.avbryta-och-ateruppta",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Avbryta och återuppta",
  "titleJa": "{会話|かいわ}の{中断|ちゅうだん}と{再開|さいかい}",
- "descriptionSv": "Avbryta och återuppta: avbryta, förlåt att jag avbryter, avbrott, prata i munnen på varandra, få en syl i vädret, prata till punkt, flika in, komma till tals, ta ordet, byta ämne, förresten, apropå, sidospår, tappa tråden, var var vi, som jag sa, ta upp tråden och återkomma till.",
- "descriptionJa": "{会話|かいわ}の{中断|ちゅうだん}と{再開|さいかい}：さえぎる、お{話|はなし}{中|ちゅう}すみません、{中断|ちゅうだん}、{互|たが}いの{話|はなし}にかぶせて{話|はな}す、{口|くち}をはさむ{隙|すき}もない、{最後|さいご}まで{話|はな}す、{口|くち}をはさむ、{発言|はつげん}できる、{発言|はつげん}する、{話題|わだい}を{変|か}える、ところで、〜といえば、{脱線|だっせん}、{話|はなし}の{筋|すじ}を{見失|みうしな}う、どこまで{話|はな}したっけ、{言|い}ったように、{話|はなし}をまた{始|はじ}める、あとでまた{戻|もど}る。",
+ "descriptionSv": "Lär dig avbryta artigt, komma till tals i en livlig grupp och hitta tillbaka till ämnet efter ett avbrott.",
+ "descriptionJa": "{礼儀正|れいぎただ}しく{話|はなし}をさえぎる{方法|ほうほう}、にぎやかなグループで{発言|はつげん}する{方法|ほうほう}、{中断|ちゅうだん}のあとで{話題|わだい}に{戻|もど}る{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
@@ -95,10 +96,10 @@
  "reading": {
   "titleSv": "En middag med mycket prat",
   "paragraphs": [
-   "På söndagen äter Aiko middag hos Saras familj. Alla pratar i munnen på varandra, och Saras bror Erik pratar mest. Det är svårt att få en syl i vädret.",
-   "Saras mamma försöker berätta om sin resa, men Erik avbryter henne hela tiden. – Låt mig prata till punkt! säger hon. Ibland brukar Saras pappa flika in en kort fråga.",
+   "På söndagen äter Aiko middag hos Saras familj. Alla pratar i munnen på varandra, och Saras bror Jonas pratar mest. Det är svårt att få en syl i vädret.",
+   "Saras mamma försöker berätta om sin resa, men Jonas avbryter henne hela tiden. – Låt mig prata till punkt! säger hon. Ibland brukar Saras pappa flika in en kort fråga.",
    "Aiko vill också komma till tals. Hon väntar på en paus och säger: – Förlåt att jag avbryter … Sedan får hon ta ordet och berätta om Japan. Alla lyssnar.",
-   "Plötsligt ringer det på dörren, och det blir ett avbrott. Efteråt vill Erik byta ämne: – Förresten, vem vann matchen i går? Saras mamma säger: – Apropå matcher, Erik måste träna mer! Nu är de inne på ett sidospår.",
+   "Plötsligt ringer det på dörren, och det blir ett avbrott. Efteråt vill Jonas byta ämne: – Förresten, vem vann matchen i går? Saras mamma säger: – Apropå matcher, Jonas måste träna mer! Nu är de inne på ett sidospår.",
    "Aiko har tappat tråden. – Var var vi? frågar hon. – Du berättade om Japan, säger Sara. – Just det. Som jag sa … säger Aiko och tar upp tråden igen. Saras pappa säger att de kan återkomma till matchen efter maten."
   ],
   "questions": [
@@ -108,14 +109,14 @@
     "focus": "detail",
     "promptSv": "Vem pratar mest vid middagen?",
     "options": [
-     "Erik",
+     "Jonas",
      "Saras mamma",
      "Aiko",
      "Saras pappa"
     ],
     "correctIndex": 0,
-    "explanationSv": "Saras bror Erik pratar mest.",
-    "explanationJa": "サラの{兄|あに}（{弟|おとうと}）のエリックです。"
+    "explanationSv": "Saras bror Jonas pratar mest.",
+    "explanationJa": "サラの{兄|あに}（{弟|おとうと}）のヨナスです。"
    },
    {
     "kind": "choice",
@@ -126,11 +127,11 @@
      "Hon vill börja äta",
      "Aiko pratar för mycket",
      "Hon har glömt vad hon skulle säga",
-     "Erik avbryter henne hela tiden"
+     "Jonas avbryter henne hela tiden"
     ],
     "correctIndex": 3,
-    "explanationSv": "… men Erik avbryter henne hela tiden.",
-    "explanationJa": "エリックが{何度|なんど}も{話|はなし}をさえぎるからです。"
+    "explanationSv": "… men Jonas avbryter henne hela tiden.",
+    "explanationJa": "ヨナスが{何度|なんど}も{話|はなし}をさえぎるからです。"
    },
    {
     "kind": "choice",
@@ -165,9 +166,6 @@
     "explanationSv": "Alla pratar i munnen på varandra, och Aiko måste vänta på en paus.",
     "explanationJa": "みんなが{同時|どうじ}に{話|はな}すので、アイコは{間|ま}を{待|ま}たなければなりません。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {
