@@ -1,11 +1,11 @@
 {
  "id": "m.beskriva-dagens-vader",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-02",
  "titleSv": "Beskriva dagens väder",
  "titleJa": "{今日|きょう}の{天気|てんき}を{話|はな}す",
- "descriptionSv": "Beskriva dagens väder: väder, vad är det för väder, väderprognos, väderapp, meteorolog, grad, nederbörd, se ut att, risk för, växlande molnighet, uppehållsväder, klarna upp, slå om, ombytlig, ruskväder och sommarväder.",
- "descriptionJa": "{今日|きょう}の{天気|てんき}を{話|はな}す：{天気|てんき}、どんな{天気|てんき}？、{天気予報|てんきよほう}、{天気|てんき}アプリ、{気象学者|きしょうがくしゃ}、{度|ど}、{降水|こうすい}、〜になりそうだ、〜のおそれ、{晴|は}れたり{曇|くも}ったり、{雨|あめ}の{降|ふ}らない{天気|てんき}、{晴|は}れ{上|あ}がる、{天気|てんき}が{急変|きゅうへん}する、{変|か}わりやすい、ひどい{天気|てんき}、{夏|なつ}らしい{天気|てんき}。",
+ "descriptionSv": "Lär dig att fråga och berätta om dagens väder, förstå en väderprognos och använda uttryck för hur vädret ser ut att bli.",
+ "descriptionJa": "{今日|きょう}の{天気|てんき}について{聞|き}いたり{話|はな}したりする{言|い}い{方|かた}、{天気予報|てんきよほう}の{読|よ}み{方|かた}、これからの{天気|てんき}の{見通|みとお}しを{表|あらわ}す{表現|ひょうげん}を{学|まな}びます。",
  "categoryId": "R05-A02-T01",
  "tags": [
   "natur",
@@ -86,9 +86,9 @@
  "reading": {
   "titleSv": "Vad är det för väder i dag?",
   "paragraphs": [
-   "Varje morgon klockan sju ringer Hiro till sin mormor Eva i Norrköping. Han bor i Göteborg, men de börjar alltid med samma fråga: – Vad är det för väder hos dig i dag?",
+   "Varje morgon klockan sju ringer Hiro till sin mormor Eva i Norrköping. Han bor i Göteborg. De börjar alltid med samma fråga: – Vad är det för väder hos dig i dag?",
    "I dag har Hiro redan tittat i väderappen. Den visar elva grader och växlande molnighet. – Det ser ut att bli en fin dag här, säger han. Men det finns risk för regn i kväll.",
-   "Mormor Eva läser väderprognosen från SMHI varje dag. SMHI är den myndighet i Sverige som gör väderprognoser. Där arbetar meteorologer som räknar på vind, temperatur och nederbörd. – Här i Norrköping ska det bli uppehållsväder hela dagen, säger hon. Och i eftermiddag ska det klarna upp.",
+   "Mormor Eva läser väderprognosen från SMHI varje dag. SMHI är en myndighet som gör väderprognoser för hela Sverige. Där arbetar meteorologer som räknar på vind, temperatur och nederbörd. – Här i Norrköping ska det bli uppehållsväder hela dagen, säger hon. Och i eftermiddag ska det klarna upp.",
    "– Vädret är så ombytligt i Göteborg, säger Hiro. I går var det sol på morgonen, men vid lunch hände något: vädret slog om. Det blev ruskväder med regn och blåst.",
    "– Så är det i Sverige, skrattar mormor. Man får alltid prata om vädret! Men nästa vecka ska det bli riktigt sommarväder. Kom och hälsa på, så sitter vi i trädgården."
   ],
@@ -144,7 +144,7 @@
     "focus": "detail",
     "statementSv": "På SMHI arbetar meteorologer som gör väderprognoser.",
     "correct": true,
-    "explanationSv": "SMHI är den myndighet i Sverige som gör väderprognoser. Där arbetar meteorologer …",
+    "explanationSv": "SMHI är en myndighet som gör väderprognoser för hela Sverige. Där arbetar meteorologer …",
     "explanationJa": "SMHIでは{気象予報士|きしょうよほうし}が{天気予報|てんきよほう}を{作|つく}っています。"
    },
    {
@@ -158,8 +158,12 @@
    }
   ],
   "factSources": [
-   "SMHI (Sveriges meteorologiska och hydrologiska institut) är den statliga myndighet som gör Sveriges officiella väderprognoser och varningar; huvudkontoret ligger i Norrköping (smhi.se).",
-   "Hiro och mormor Eva är påhittade; vädret i texten är ett exempel."
+   {
+    "text": "SMHI, Sveriges meteorologiska och hydrologiska institut, är den statliga myndighet som gör Sveriges officiella väderprognoser och vädervarningar. Huvudkontoret ligger i Norrköping.",
+    "source": "SMHI, ”Om SMHI”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +174,6 @@
    "Hur ser vädret ut att bli i morgon?",
    "Varför pratar svenskar så mycket om vädret, tror du?"
   ]
- }
+ },
+ "standard": 2
 }
