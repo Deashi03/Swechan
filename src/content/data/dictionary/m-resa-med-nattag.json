@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kupé",
@@ -62,15 +66,40 @@
        "ja": "{私|わたし}たちだけの{個室|こしつ}があります。"
       }
      ],
+     "labelSv": "tåg",
      "tags": [
       "resor",
       "tåg"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kupé.2",
+     "ja": "クーペ（2ドアの{車|くるま}）",
+     "defSv": "En bil med två dörrar och ett tak som ofta är lågt.",
+     "defJa": "ドアが2つで、{屋根|やね}がよく{低|ひく}い{車|くるま}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han köpte en röd kupé.",
+       "ja": "{彼|かれ}は{赤|あか}いクーペを{買|か}いました。"
+      }
+     ],
+     "labelSv": "bil",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sovvagn",
@@ -106,7 +135,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sovkupé",
@@ -142,7 +175,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.liggvagn",
@@ -168,11 +205,15 @@
       {
        "sv": "Liggvagn är billigare än sovvagn.",
        "ja": "{簡易|かんい}{寝台|しんだい}は{寝台車|しんだいしゃ}より{安|やす}いです。"
+      },
+      {
+       "sv": "Vi åkte liggvagn till Narvik för att spara pengar.",
+       "ja": "お{金|かね}を{節約|せつやく}するため、{私|わたし}たちは{簡易|かんい}{寝台|しんだい}でナルヴィクまで{行|い}きました。"
       }
      ],
      "explanation": {
-      "sv": "På svenska nattåg finns sovvagn och liggvagn. I liggvagnen finns sex enkla bäddar i varje kupé, och man delar ofta kupé med människor man inte känner. Man har sina egna kläder på sig, och det är inte lika bekvämt som i sovvagnen. Men det är mycket billigare, och därför populärt hos unga.",
-      "ja": "スウェーデンの{夜行|やこう}{列車|れっしゃ}には「sovvagn」と「liggvagn」があります。「liggvagn」では{各|かく}{個室|こしつ}に{簡単|かんたん}なベッドが6つあり、よく{知|し}らない{人|ひと}と{同|おな}じ{部屋|へや}になります。{自分|じぶん}の{服|ふく}のまま{寝|ね}て、{寝台車|しんだいしゃ}ほど{快適|かいてき}ではありません。でもずっと{安|やす}いので、{若|わか}い{人|ひと}に{人気|にんき}があります。"
+      "sv": "På svenska nattåg finns sovvagn och liggvagn. I liggvagnen finns flera enkla bäddar i varje kupé, och man delar ofta kupé med människor man inte känner. Man har sina egna kläder på sig, och det är inte lika bekvämt som i sovvagnen. Men det är mycket billigare, och därför populärt hos unga.",
+      "ja": "スウェーデンの{夜行|やこう}{列車|れっしゃ}には「sovvagn」と「liggvagn」があります。「liggvagn」では{各|かく}{個室|こしつ}に{簡単|かんたん}なベッドがいくつかあり、よく{知|し}らない{人|ひと}と{同|おな}じ{部屋|へや}になります。{自分|じぶん}の{服|ふく}のまま{寝|ね}て、{寝台車|しんだいしゃ}ほど{快適|かいてき}ではありません。でもずっと{安|やす}いので、{若|わか}い{人|ひと}に{人気|にんき}があります。"
      },
      "tags": [
       "resor",
@@ -180,9 +221,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "åka liggvagn",
+      "en plats i liggvagnen"
+     ],
+     "usageNote": {
+      "sv": "I en sovkupé i sovvagnen har man riktiga sängar, och man kan ha kupén för sig själv. I liggvagnen är det enklare och billigare, och man delar ofta kupé med människor man inte känner.",
+      "ja": "{寝台車|しんだいしゃ}の「sovkupé」にはちゃんとしたベッドがあり、{個室|こしつ}を{自分|じぶん}だけで{使|つか}うこともできます。「liggvagn」はもっと{簡単|かんたん}で{安|やす}く、よく{知|し}らない{人|ひと}と{個室|こしつ}を{共有|きょうゆう}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bädd",
@@ -210,15 +263,40 @@
        "ja": "{私|わたし}はいちばん{上|うえ}のベッドにします。"
       }
      ],
+     "labelSv": "sova",
      "tags": [
       "resor",
       "tåg"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.bädd.2",
+     "ja": "（{料理|りょうり}で）{下|した}に{敷|し}いたもの",
+     "defSv": "Ett lager av något som annan mat ligger på.",
+     "defJa": "{料理|りょうり}で、ほかの{食|た}べ{物|もの}をのせるために{下|した}に{敷|し}いたもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laxen ligger på en bädd av ris.",
+       "ja": "サーモンはご{飯|はん}の{上|うえ}にのっています。"
+      }
+     ],
+     "labelSv": "mat",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överbädd",
@@ -254,7 +332,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.underbädd",
@@ -290,7 +372,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stege",
@@ -326,7 +412,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dela-kupé",
@@ -355,9 +445,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Att dela kupé betyder att man är i samma lilla rum på tåget som andra resenärer, ofta människor man inte känner. I liggvagnen gör många det, för att det är billigare.",
+      "ja": "「dela kupé」は、{列車|れっしゃ}の{同|おな}じ{小|ちい}さな{部屋|へや}に、ほかの{乗客|じょうきゃく}、よく{知|し}らない{人|ひと}と{一緒|いっしょ}にいることです。{安|やす}いので、{簡易|かんい}{寝台車|しんだいしゃ}では{多|おお}くの{人|ひと}がそうします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konduktör",
@@ -393,7 +491,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tågvärd",
@@ -429,7 +531,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.restaurangvagn",
@@ -465,7 +571,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.väckning",
@@ -501,7 +611,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skumpa",
@@ -542,7 +656,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

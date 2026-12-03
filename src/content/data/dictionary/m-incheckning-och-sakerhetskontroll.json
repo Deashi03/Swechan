@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.incheckning",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.checka-in",
@@ -114,7 +122,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.självincheckning",
@@ -150,7 +162,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.incheckningsdisk",
@@ -186,7 +202,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bagageinlämning",
@@ -222,7 +242,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.boardingkort",
@@ -258,7 +282,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.boarding",
@@ -294,7 +322,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.säkerhetskontroll",
@@ -330,7 +362,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.säkerhetspersonal",
@@ -366,7 +402,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tömma-fickorna",
@@ -395,9 +435,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I säkerhetskontrollen måste man tömma fickorna, så att maskinen inte ger ett ljud. Man lägger nycklar, mobil och pengar i en låda som går genom en maskin.",
+      "ja": "{保安|ほあん}{検査|けんさ}では、{機械|きかい}が{鳴|な}らないように、ポケットを{空|から}にしなければなりません。{鍵|かぎ}・{携帯電話|けいたいでんわ}・お{金|かね}は、{機械|きかい}を{通|とお}る{箱|はこ}に{入|い}れます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skanna",
@@ -465,7 +513,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.larma",
@@ -485,8 +537,8 @@
     {
      "id": "s.larma.1",
      "ja": "（{警報|けいほう}が）{鳴|な}る、{警報|けいほう}を{出|だ}す",
-     "defSv": "Om en maskin: ge ett ljud för att något är fel. Också: ringa och säga att något farligt har hänt.",
-     "defJa": "{機械|きかい}が{異常|いじょう}を{知|し}らせる{音|おと}を{出|だ}す。また、{危険|きけん}なことが{起|お}きたと{通報|つうほう}する。",
+     "defSv": "Om en maskin: ge ett ljud för att något är fel eller farligt.",
+     "defJa": "{機械|きかい}が、{異常|いじょう}や{危険|きけん}を{知|し}らせる{音|おと}を{出|だ}す。",
      "concept": false,
      "examples": [
       {
@@ -494,6 +546,7 @@
        "ja": "{通|とお}ったときに{警報|けいほう}が{鳴|な}りました。"
       }
      ],
+     "labelSv": "maskin",
      "frame": {
       "subject": "Det"
      },
@@ -503,9 +556,52 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.larma.2",
+     "ja": "（{警察|けいさつ}などに）{通報|つうほう}する",
+     "defSv": "Ringa till polisen och säga att något farligt har hänt.",
+     "defJa": "{警察|けいさつ}などに{電話|でんわ}して、{危険|きけん}なことが{起|お}きたことを{伝|つた}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En granne larmade polisen.",
+       "ja": "{近所|きんじょ}の{人|ひと}が{警察|けいさつ}に{通報|つうほう}しました。"
+      }
+     ],
+     "labelSv": "ringa",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.larma.3",
+     "ja": "{警報|けいほう}{装置|そうち}をセットする",
+     "defSv": "Sätta på larmet i ett hus eller en bil, så att det låter om någon försöker komma in.",
+     "defJa": "{家|いえ}や{車|くるま}の{警報|けいほう}{装置|そうち}をオンにして、{誰|だれ}かが{入|はい}ろうとしたら{鳴|な}るようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Glöm inte att larma när du går.",
+       "ja": "{出|で}かけるときは、{警報|けいほう}{装置|そうち}をセットするのを{忘|わす}れないで。"
+      }
+     ],
+     "labelSv": "slå på larmet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kroppsvisitera",
@@ -532,6 +628,10 @@
       {
        "sv": "De kroppsvisiterade honom efter att det larmade.",
        "ja": "{警報|けいほう}が{鳴|な}ったあと、{彼|かれ}はボディチェックを{受|う}けました。"
+      },
+      {
+       "sv": "Personalen kan kroppsvisitera den som larmar.",
+       "ja": "{警報|けいほう}が{鳴|な}った{人|ひと}を、{係員|かかりいん}がボディチェックすることがあります。"
       }
      ],
      "explanation": {
@@ -548,9 +648,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli kroppsvisiterad",
+      "kroppsvisitera någon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förbjudna-föremål",
@@ -569,13 +677,17 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Knivar är förbjudna föremål i handbagaget.",
-       "ja": "ナイフは{機内|きない}{持|も}ち{込|こ}み{禁止|きんし}{品|ひん}です。"
+       "sv": "Stora knivar är förbjudna föremål i handbagaget.",
+       "ja": "{大|おお}きなナイフは{機内|きない}{持|も}ち{込|こ}み{禁止|きんし}{品|ひん}です。"
+      },
+      {
+       "sv": "Den stora saxen var ett förbjudet föremål, så han fick slänga den.",
+       "ja": "その{大|おお}きなはさみは{持|も}ち{込|こ}み{禁止|きんし}{品|ひん}だったので、{彼|かれ}は{捨|す}てなければなりませんでした。"
       }
      ],
      "explanation": {
-      "sv": "Förbjudna föremål är saker som man inte får ha med sig genom säkerhetskontrollen, till exempel knivar, saxar med långa blad och mycket vätska. Det finns listor på flygplatsens sida på nätet. Om man har ett förbjudet föremål måste man oftast slänga det, så det är bra att kolla innan man packar.",
-      "ja": "「förbjudna föremål」は、ナイフ、{刃|は}の{長|なが}いはさみ、{大量|たいりょう}の{液体|えきたい}など、{保安|ほあん}{検査|けんさ}を{通|とお}して{持|も}っていけないものです。{空港|くうこう}のサイトに{一覧|いちらん}があります。{禁止|きんし}{品|ひん}を{持|も}っていると、たいてい{捨|す}てなければならないので、{荷造|にづく}りの{前|まえ}に{確認|かくにん}するとよいです。"
+      "sv": "Förbjudna föremål är saker som man inte får ha med sig genom säkerhetskontrollen, till exempel knivar och saxar med blad som är längre än 6 centimeter, och mycket vätska. Det finns listor på flygplatsens sida på nätet. Om man har ett förbjudet föremål måste man oftast slänga det, så det är bra att kolla innan man packar.",
+      "ja": "「förbjudna föremål」は、{刃|は}が6センチより{長|なが}いナイフやはさみ、{大量|たいりょう}の{液体|えきたい}など、{保安|ほあん}{検査|けんさ}を{通|とお}して{持|も}っていけないものです。{空港|くうこう}のサイトに{一覧|いちらん}があります。{禁止|きんし}{品|ひん}を{持|も}っていると、たいてい{捨|す}てなければならないので、{荷造|にづく}りの{前|まえ}に{確認|かくにん}するとよいです。"
      },
      "tags": [
       "resor",
@@ -583,9 +695,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ha med sig förbjudna föremål",
+      "en lista över förbjudna föremål"
+     ],
+     "usageNote": {
+      "sv": "Att tömma fickorna gör alla i säkerhetskontrollen. Förbjudna föremål är de saker som man inte får ta med sig alls.",
+      "ja": "「tömma fickorna」は{保安|ほあん}{検査|けんさ}で{全員|ぜんいん}がすることです。「förbjudna föremål」は、そもそも{持|も}っていってはいけない{物|もの}のことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sista-utrop",
@@ -616,7 +740,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

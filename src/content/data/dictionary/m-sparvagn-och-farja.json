@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.färja",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bilfärja",
@@ -106,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pendelbåt",
@@ -142,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skärgård",
@@ -178,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kaj",
@@ -214,7 +234,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brygga",
@@ -369,6 +393,7 @@
        "ja": "{船|ふね}が{桟橋|さんばし}に{着|つ}きます。"
       }
      ],
+     "labelSv": "båt",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -381,7 +406,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.lägga-till.2",
@@ -409,9 +435,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-ombord",
@@ -451,7 +482,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-i-land",
@@ -491,7 +526,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.överfart",
@@ -515,8 +554,12 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Överfarten till Gotland tar tre timmar.",
-       "ja": "ゴットランド{島|とう}への{渡航|とこう}は3{時間|じかん}かかります。"
+       "sv": "Överfarten till Gotland tar ungefär tre timmar.",
+       "ja": "ゴットランドまでの{船旅|ふなたび}は{約|やく}3{時間|じかん}です。"
+      },
+      {
+       "sv": "Under överfarten åt vi middag på båten.",
+       "ja": "{船|ふね}で{渡|わた}る{間|あいだ}に、{船|ふね}の{中|なか}で{夕食|ゆうしょく}を{食|た}べました。"
       }
      ],
      "explanation": {
@@ -527,11 +570,20 @@
       "resor",
       "kollektivtrafik"
      ],
+     "collocations": [
+      "en lugn överfart",
+      "under överfarten",
+      "överfarten till Gotland"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hytt",
@@ -559,15 +611,40 @@
        "ja": "{夜|よる}のフェリーで{客室|きゃくしつ}を{予約|よやく}しました。"
       }
      ],
+     "labelSv": "båt",
      "tags": [
       "resor",
       "kollektivtrafik"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hytt.2",
+     "ja": "（{運転手|うんてんしゅ}などの）{小|ちい}さな{部屋|へや}",
+     "defSv": "Ett litet rum eller utrymme med väggar, till exempel där en förare sitter.",
+     "defJa": "{運転手|うんてんしゅ}が{座|すわ}る{所|ところ}など、{壁|かべ}に{囲|かこ}まれた{小|ちい}さな{場所|ばしょ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han sitter i en liten hytt längst fram på tåget.",
+       "ja": "{彼|かれ}は{電車|でんしゃ}の{一番前|いちばんまえ}の{小|ちい}さな{部屋|へや}に{座|すわ}っています。"
+      }
+     ],
+     "labelSv": "för en förare",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjögång",
@@ -593,6 +670,10 @@
       {
        "sv": "Det var hård sjögång i natt.",
        "ja": "{昨夜|さくや}は{海|うみ}がひどく{荒|あ}れていました。"
+      },
+      {
+       "sv": "Färjan blev sen på grund av sjögången.",
+       "ja": "{海|うみ}が{荒|あ}れていたので、フェリーが{遅|おく}れました。"
       }
      ],
      "explanation": {
@@ -603,11 +684,20 @@
       "resor",
       "kollektivtrafik"
      ],
+     "collocations": [
+      "hård sjögång",
+      "det är sjögång",
+      "vid sjögång"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjösjuk",
@@ -638,6 +728,10 @@
       "resor",
       "kollektivtrafik"
      ],
+     "explanation": {
+      "sv": "Man blir lätt sjösjuk när båten gungar mycket, till exempel vid sjögång. Det hjälper ofta att titta på land långt bort eller att ligga ner.",
+      "ja": "{海|うみ}が{荒|あ}れているときなど、{船|ふね}が{大|おお}きく{揺|ゆ}れると{船酔|ふなよ}いしやすくなります。{遠|とお}くの{陸|りく}を{見|み}たり、{横|よこ}になったりすると{楽|らく}になることが{多|おお}いです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
@@ -686,7 +780,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

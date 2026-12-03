@@ -1,11 +1,11 @@
 {
  "id": "m.ombord-pa-flyget",
- "contentVersion": 3,
- "updatedAt": "2026-11-27",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Ombord på flyget",
  "titleJa": "{機内|きない}で",
- "descriptionSv": "Ombord på flyget: kabinpersonal, pilot, kapten, mittgång, nödutgång, flytväst, syrgasmask, turbulens, fällbord, fälla tillbaka, nackkudde, flygläge, landning, tidsskillnad och jetlag.",
- "descriptionJa": "{機内|きない}で：{客室|きゃくしつ}{乗務員|じょうむいん}、パイロット、{機長|きちょう}、{中央|ちゅうおう}{通路|つうろ}、{非常口|ひじょうぐち}、{救命胴衣|きゅうめいどうい}、{酸素|さんそ}マスク、{乱気流|らんきりゅう}、テーブル、{座席|ざせき}を{倒|たお}す、ネックピロー、{機内|きない}モード、{着陸|ちゃくりく}、{時差|じさ}、{時差|じさ}ぼけ。",
+ "descriptionSv": "Lär dig förstå personalen och säkerhetsinformationen ombord, göra det bekvämt på din plats och prata om tidsskillnad och jetlag.",
+ "descriptionJa": "{機内|きない}で{乗務員|じょうむいん}の{言|い}うことや{安全|あんぜん}の{案内|あんない}が{分|わ}かり、{自分|じぶん}の{席|せき}で{快適|かいてき}に{過|す}ごせるようになります。{時差|じさ}や{時差|じさ}ぼけについても{話|はな}せるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
   "resor",
@@ -87,7 +87,7 @@
    "Kaptenen säger hej i högtalaren. Han och den andra piloten ska flyga i tretton timmar.",
    "Efter en timme blir det turbulens, och planet skakar. Yui håller hårt i stolen. Sedan blir det lugnt. Hon tar ner fällbordet och äter middag. Sedan tar hon fram sin nackkudde och sover en stund.",
    "Mannen frågar om han får fälla tillbaka stolen. – Visst, säger Yui.",
-   "Före landningen räknar Yui på tidsskillnaden. Det är sju timmar mer i Japan. – I morgon kommer jag att ha jetlag, tänker hon."
+   "Före landningen räknar Yui på tidsskillnaden. Det är sommar, så klockan är sju timmar mer i Japan. – I morgon kommer jag att ha jetlag, tänker hon."
   ],
   "questions": [
    {
@@ -155,7 +155,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Tidsskillnaden mellan Sverige och Japan är sju timmar på sommaren och åtta på vintern (Japan har ingen sommartid).",
+    "source": "Förordning (2001:127) om sommartid; NICT, japansk normaltid (JST, UTC+9)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +171,6 @@
    "Fäller du tillbaka stolen?",
    "Hur blir du av med jetlag?"
   ]
- }
+ },
+ "standard": 2
 }

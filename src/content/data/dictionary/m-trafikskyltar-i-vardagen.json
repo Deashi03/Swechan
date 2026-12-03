@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stoppskylt",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varningsskylt",
@@ -109,7 +117,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förbudsskylt",
@@ -135,6 +147,10 @@
       {
        "sv": "Förbudsskylten betyder att man inte får svänga vänster.",
        "ja": "その{禁止|きんし}{標識|ひょうしき}は{左折|させつ}してはいけないという{意味|いみ}です。"
+      },
+      {
+       "sv": "Det finns många förbudsskyltar i centrum.",
+       "ja": "{中心部|ちゅうしんぶ}にはたくさんの{禁止|きんし}{標識|ひょうしき}があります。"
       }
      ],
      "explanation": {
@@ -148,9 +164,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en förbudsskylt för parkering",
+      "följa förbudsskylten"
+     ],
+     "usageNote": {
+      "sv": "Trafikskylt är ordet för alla skyltar i trafiken. En förbudsskylt är en sorts trafikskylt, och infart förbjuden är ett exempel på en förbudsskylt.",
+      "ja": "「trafikskylt」は{交通|こうつう}{標識|ひょうしき}すべてを{表|あらわ}す{言葉|ことば}です。「förbudsskylt」はその{一種|いっしゅ}で、「infart förbjuden」（{進入禁止|しんにゅうきんし}）は「förbudsskylt」の{一例|いちれい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.påbudsskylt",
@@ -176,6 +204,10 @@
       {
        "sv": "Påbudsskylten visar att man måste köra till höger.",
        "ja": "その{指示|しじ}{標識|ひょうしき}は{右|みぎ}へ{進|すす}まなければならないことを{示|しめ}しています。"
+      },
+      {
+       "sv": "Påbudsskyltar är oftast blå och runda.",
+       "ja": "{指示|しじ}{標識|ひょうしき}はたいてい{青|あお}くて{丸|まる}いです。"
       }
      ],
      "explanation": {
@@ -189,9 +221,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en blå påbudsskylt",
+      "följa påbudsskylten"
+     ],
+     "usageNote": {
+      "sv": "Att en gata är enkelriktad visas med en annan skylt, en blå fyrkant med en vit pil. En påbudsskylt är rund och säger vad du måste göra, till exempel köra åt höger.",
+      "ja": "{道|みち}が「enkelriktad」（{一方通行|いっぽうつうこう}）であることは、{白|しろ}い{矢印|やじるし}のある{青|あお}い{四角|しかく}の{別|べつ}の{標識|ひょうしき}で{示|しめ}されます。「påbudsskylt」は{丸|まる}い{形|かたち}で、{右|みぎ}へ{進|すす}むなど、しなければならないことを{示|しめ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enkelriktad",
@@ -218,6 +262,7 @@
        "ja": "その{通|とお}りは{一方通行|いっぽうつうこう}です。"
       }
      ],
+     "labelSv": "om gata",
      "tags": [
       "resor",
       "bil",
@@ -225,9 +270,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "På en enkelriktad gata kör alla åt samma håll. Man ser det på en blå skylt med en vit pil.",
+      "ja": "{一方通行|いっぽうつうこう}の{道|みち}では、みんなが{同|おな}じ{方向|ほうこう}に{進|すす}みます。{白|しろ}い{矢印|やじるし}のある{青|あお}い{標識|ひょうしき}でわかります。"
      }
+    },
+    {
+     "id": "s.enkelriktad.2",
+     "ja": "{一方的|いっぽうてき}な",
+     "defSv": "Där bara en sida säger något eller ger något.",
+     "defJa": "{片方|かたほう}だけが{話|はな}したり、{何|なに}かを{与|あた}えたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det blev ett enkelriktat samtal, för bara chefen pratade.",
+       "ja": "{上司|じょうし}だけが{話|はな}したので、{一方的|いっぽうてき}な{会話|かいわ}になりました。"
+      }
+     ],
+     "labelSv": "ensidig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återvändsgata",
@@ -264,7 +337,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.infart-förbjuden",
@@ -294,9 +371,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Skylten är röd och rund med ett vitt streck. Den står ofta där en enkelriktad gata slutar, så att ingen kör in åt fel håll.",
+      "ja": "{白|しろ}い{横線|よこせん}のある、{赤|あか}くて{丸|まる}い{標識|ひょうしき}です。よく{一方通行|いっぽうつうこう}の{道|みち}の{終|お}わりにあって、{誰|だれ}も{逆|ぎゃく}{方向|ほうこう}から{入|はい}らないようにしています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.parkering-förbjuden",
@@ -328,7 +413,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stannande-förbjudet",
@@ -349,6 +438,10 @@
       {
        "sv": "Det är stannande förbjudet vid skolan.",
        "ja": "{学校|がっこう}の{前|まえ}は{駐停車禁止|ちゅうていしゃきんし}です。"
+      },
+      {
+       "sv": "Han stannade där det var stannande förbjudet och fick betala.",
+       "ja": "{彼|かれ}は{駐停車禁止|ちゅうていしゃきんし}の{場所|ばしょ}で{止|と}まって、お{金|かね}を{払|はら}うことになりました。"
       }
      ],
      "explanation": {
@@ -362,9 +455,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skylten stannande förbjudet",
+      "det är stannande förbjudet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.huvudled",
@@ -390,6 +491,10 @@
       {
        "sv": "Vi kör på en huvudled.",
        "ja": "{優先道路|ゆうせんどうろ}を{走|はし}っています。"
+      },
+      {
+       "sv": "Vi har företräde, för vi är på huvudleden.",
+       "ja": "{優先道路|ゆうせんどうろ}にいるので、{私|わたし}たちに{優先権|ゆうせんけん}があります。"
       }
      ],
      "explanation": {
@@ -403,9 +508,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "köra på huvudled",
+      "huvudleden upphör"
+     ],
+     "usageNote": {
+      "sv": "Huvudled är både en väg och namnet på en trafikskylt. Skylten med den gula fyrkanten visar att huvudleden börjar, och samma skylt med streck över visar att den slutar.",
+      "ja": "「huvudled」は{道路|どうろ}のことでもあり、{交通|こうつう}{標識|ひょうしき}の{名前|なまえ}でもあります。{黄色|きいろ}い{四角|しかく}の{標識|ひょうしき}は{優先道路|ゆうせんどうろ}の{始|はじ}まりを、{同|おな}じ{標識|ひょうしき}に{線|せん}が{引|ひ}かれたものはその{終|お}わりを{示|しめ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vägarbete",
@@ -442,7 +559,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gångfartsområde",
@@ -468,6 +589,10 @@
       {
        "sv": "Hela kvarteret är gångfartsområde.",
        "ja": "その{一帯|いったい}は{歩行者|ほこうしゃ}{優先|ゆうせん}{区域|くいき}です。"
+      },
+      {
+       "sv": "Barnen leker på gatan i gångfartsområdet.",
+       "ja": "{子|こ}どもたちは{歩行者|ほこうしゃ}{優先|ゆうせん}{区域|くいき}の{道|みち}で{遊|あそ}んでいます。"
       }
      ],
      "explanation": {
@@ -481,9 +606,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "köra i gångfart",
+      "i ett gångfartsområde"
+     ],
+     "usageNote": {
+      "sv": "Ordet används både om själva området och om den trafikskylt som visar var området börjar.",
+      "ja": "この{言葉|ことば}は、{区域|くいき}そのものにも、{区域|くいき}の{始|はじ}まりを{示|しめ}す{交通|こうつう}{標識|ひょうしき}にも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vägvisare",
@@ -520,7 +657,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.motortrafikled",
@@ -546,6 +687,10 @@
       {
        "sv": "Cyklar får inte köra på motortrafikleden.",
        "ja": "{自転車|じてんしゃ}は{自動車|じどうしゃ}{専用|せんよう}{道路|どうろ}を{走|はし}れません。"
+      },
+      {
+       "sv": "Motortrafikleden går mellan de två städerna.",
+       "ja": "その{自動車|じどうしゃ}{専用|せんよう}{道路|どうろ}は{二|ふた}つの{町|まち}を{結|むす}んでいます。"
       }
      ],
      "explanation": {
@@ -559,9 +704,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "köra på en motortrafikled",
+      "motortrafikleden börjar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
