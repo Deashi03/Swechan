@@ -528,3 +528,16 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - `synonyms` i stället för en mening om förväxlingsordet: *krisberedskap*–*hemberedskap*, *biologisk mångfald*–*biodiversitet*, *domkyrka*–*katedral*
   - *vinst* fick betydelsen ”fördel” (`s.vinst.3`) i R03-A03 samtidigt som R06 lade till ”seger”; ”seger” ligger nu som `s.vinst.4`
 - **B6 R03-A05, fakta:** biljettintäkterna täcker ”ungefär hälften” av kollektivtrafikens kostnad (Trafikanalys, 45–50 procent); takras (allmän källa); nedskräpning och ordningsbot (miljöbalken 15 och 29 kap.); avlösning ”gratis i många kommuner”; KL 5 kap. 38 §, bibliotekslagen 9 §, ”88 procent i tätort”; medborgarskap: kunskapskravet i svenska och samhällskunskap (struket, startdatum okontrollerat); permanent uppehållstillstånd och etableringsprogrammet (”oftast högst två år”) kan ändras; antalet utlandssvenskar (600 000–660 000)
+
+- **B6 Livsfaser & personlig utveckling (R02-A06), svenska:**
+  - nya betydelser att granska: *myndig* (en myndig röst, C1), *fröken* (ogift kvinna, gammaldags; exemplet "fröken Berg"), *chilla* (vardagligt), *socialt nätverk* (på internet, B2), *gå framåt* (röra sig, visas först), *integritet.3*, *kränka.2*, *norm.2*, *avvika.2*, *moral.2* (C1, förenklade exempel), *gud.2* (utrop under substantivposten), *berika sig* och *behärska sig* (egna betydelser, konstruktionen i usageNote)
+  - inte tillagd: *kladda* (ta på någon påträngande)
+  - bilder med text sedan tidigare: "!" i *leka tittut*, "1 2 3" i *leka kurragömma*
+- **B6 R02-A06, japanska:** 地域の自治体 (regionen i färdtjänst), ショートステイ施設 (*korttidsboende*), *diskret.2* (誰 två gånger)
+- **B6 R02-A06, fakta:** Svenska kyrkans andel (uträknad 5,4 av 10,6 miljoner, inte en procentsiffra i källan)
+- **B6 Biologi (R06-A05, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
+  - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
+  - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
+  - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
+  - japanskan i nya betydelser och förklaringar är AI-utkast

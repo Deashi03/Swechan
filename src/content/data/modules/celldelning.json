@@ -1,11 +1,11 @@
 {
  "id": "m.celldelning",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Celldelning",
  "titleJa": "{細胞分裂|さいぼうぶんれつ}",
- "descriptionSv": "Celldelning: celldelning, dottercell, cellcykel, mitos, könscell, meios, föröka sig, embryo, foster, tvilling, stamcell, tillväxt, sårläkning, ärr, cancer och tumör.",
- "descriptionJa": "{細胞分裂|さいぼうぶんれつ}：{細胞分裂|さいぼうぶんれつ}、{娘細胞|じょうさいぼう}、{細胞周期|さいぼうしゅうき}、{体細胞分裂|たいさいぼうぶんれつ}、{生殖細胞|せいしょくさいぼう}、{減数分裂|げんすうぶんれつ}、{繁殖|はんしょく}する、{胚|はい}、{胎児|たいじ}、{双子|ふたご}、{幹細胞|かんさいぼう}、{成長|せいちょう}、{傷|きず}の{治|なお}り、{傷跡|きずあと}、がん、{腫瘍|しゅよう}。",
+ "descriptionSv": "Lär dig hur celler delar sig när vi växer och när sår läker, vad som skiljer mitos från meios och hur en bebis utvecklas från en enda cell.",
+ "descriptionJa": "{成長|せいちょう}するときや{傷|きず}が{治|なお}るときに{細胞|さいぼう}がどう{分裂|ぶんれつ}するか、{体細胞分裂|たいさいぼうぶんれつ}と{減数分裂|げんすうぶんれつ}の{違|ちが}い、{赤|あか}ちゃんが{一|ひと}つの{細胞|さいぼう}からどう{育|そだ}つかを{学|まな}びます。",
  "categoryId": "R06-A05-T01",
  "tags": [
   "biologi",
@@ -87,9 +87,9 @@
   "titleSv": "Ett skrubbsår och en liten bebis",
   "paragraphs": [
    "Sofia är gravid i vecka sju. En dag ramlar hennes son Nils med cykeln och får ett stort skrubbsår på knät. Sofia tvättar såret och sätter på ett plåster. – När blir det bra? frågar Nils.",
-   "– Om ungefär en vecka, säger Sofia. Sårläkningen sker genom celldelning. Cellerna i kanten av såret delar sig och blir två dotterceller, och de delar sig igen. Det kallas mitos. Det finns också stamceller i huden som gör nya hudceller hela tiden. Om såret är djupt kan det bli ett ärr. Bakterier förökar sig också genom celldelning, men de blir fler i stället för större.",
-   "Nils undrar hur bebisen i magen växer. Sofia berättar att allt började med två könsceller, en äggcell och en spermie, som bildas genom en annan sorts celldelning, meios. Efter befruktningen delade sig cellen om och om igen. Nu är bebisen ett embryo, ungefär lika stor som ett blåbär. Efter åttonde veckan kallas den foster.",
-   "– Ibland delar sig ett embryo i två, och då blir det tvillingar som är helt lika, säger Sofia. Nils skrattar. – Då kanske jag får två syskon!",
+   "– Om ungefär en vecka, säger Sofia. Sårläkningen sker genom celldelning. Cellerna i kanten av såret delar sig och blir två dotterceller, och de delar sig igen. Det kallas mitos. Det finns också stamceller i huden som gör nya hudceller hela tiden. Om såret är djupt kan det bli ett ärr. Bakterier förökar sig också genom celldelning: av en bakterie blir det två.",
+   "Nils undrar hur bebisen i magen växer. Sofia berättar att allt började med två könsceller, en äggcell och en spermie, som bildas genom en annan sorts celldelning, meios. Efter befruktningen delade sig cellen om och om igen. Nu är bebisen ett embryo, ungefär lika stor som ett blåbär. När det har gått åtta veckor sedan befruktningen kallas den foster.",
+   "– Ibland delar sig ett embryo i två, och då blir det tvillingar som är nästan helt lika, säger Sofia. Nils skrattar. – Då kanske jag får två syskon!",
    "Sofia förklarar att varje cell följer en cellcykel och att den har kontroller som stoppar delningen när något är fel. Om de inte fungerar kan celler dela sig utan att stanna och bilda en tumör. Så kan cancer börja. Men för det mesta är celldelning något bra, som ger tillväxt och läker sår."
   ],
   "questions": [
@@ -132,11 +132,11 @@
      "Direkt efter befruktningen",
      "När den är född",
      "När den är en boll av celler",
-     "Efter den åttonde veckan"
+     "Åtta veckor efter befruktningen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Efter åttonde veckan kallas den foster.",
-    "explanationJa": "8{週目|しゅうめ}を{過|す}ぎると「foster（{胎児|たいじ}）」と{呼|よ}びます。"
+    "explanationSv": "När det har gått åtta veckor sedan befruktningen kallas den foster.",
+    "explanationJa": "{受精|じゅせい}から8{週間|しゅうかん}たつと「foster（{胎児|たいじ}）」と{呼|よ}びます。"
    },
    {
     "kind": "truefalse",
@@ -144,7 +144,7 @@
     "focus": "inference",
     "statementSv": "Ett djupt sår kan lämna ett ärr.",
     "correct": true,
-    "explanationSv": "Om såret är djupt kan det bli ett ärr. Bakterier förökar sig också genom celldelning, men de blir fler i stället för större.",
+    "explanationSv": "Om såret är djupt kan det bli ett ärr.",
     "explanationJa": "{深|ふか}い{傷|きず}は{傷跡|きずあと}が{残|のこ}ることがあります。"
    },
    {
@@ -158,11 +158,30 @@
    }
   ],
   "factSources": [
-   "Vid mitos bildas två genetiskt identiska dotterceller; vid meios bildas fyra könsceller med en enkel kromosomuppsättning, och arvsanlagen blandas (överkorsning, oberoende fördelning).",
-   "Hos människa kallas det befruktade ägget embryo till och med vecka 8 och därefter foster (1177 Vårdguiden). Vid vecka 7 är embryot omkring 1 cm.",
-   "Enäggstvillingar uppstår när ett tidigt embryo delar sig i två.",
-   "Huden har stamceller som ständigt bildar nya hudceller; sårläkning sker genom att celler i sårkanten delar sig. Cellcykeln har kontrollpunkter; när de sviktar kan okontrollerad celldelning leda till tumörer och cancer.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Vid mitos bildas två dotterceller med samma arvsmassa. Vid meios bildas fyra könsceller med en enkel kromosomuppsättning, och arvsanlagen blandas.",
+    "source": "Nationalencyklopedin, uppslagen ”mitos” och ”meios”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hos människan kallas det befruktade ägget embryo under de första åtta veckorna efter befruktningen och därefter foster. I graviditetsvecka 7 är embryot omkring en centimeter långt.",
+    "source": "Nationalencyklopedin, uppslaget ”embryo”; 1177, sidorna om graviditetens veckor",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enäggstvillingar uppstår när ett tidigt embryo delar sig i två.",
+    "source": "Nationalencyklopedin, uppslaget ”tvillingar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Huden har stamceller som hela tiden bildar nya hudceller, och sår läker genom att celler i sårkanten delar sig. Cellcykeln har kontrollpunkter; när de inte fungerar kan celler dela sig okontrollerat och bilda tumörer.",
+    "source": "Nationalencyklopedin, uppslagen ”stamcell”, ”cellcykel” och ”cancer”; Cancerfonden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +192,6 @@
    "Varför tror du att forskare är intresserade av stamceller?",
    "Hur skulle du förklara för ett barn hur en bebis växer i magen?"
   ]
- }
+ },
+ "standard": 2
 }

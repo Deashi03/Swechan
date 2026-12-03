@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vuxenutbildning",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.komvux",
@@ -93,6 +101,10 @@
       {
        "sv": "Karin läser matte på komvux.",
        "ja": "カリンはコムヴクスで{数学|すうがく}を{勉強|べんきょう}しています。"
+      },
+      {
+       "sv": "Efter komvux kunde han söka in till högskolan.",
+       "ja": "コムヴクスのあと、{彼|かれ}は{大学|だいがく}に{出願|しゅつがん}できました。"
       }
      ],
      "explanation": {
@@ -106,9 +118,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Komvux är skolan. En vuxenstuderande är en person som studerar som vuxen, på komvux eller någon annanstans.",
+      "ja": "komvux は{学校|がっこう}のことです。vuxenstuderande は、komvux やほかの{場所|ばしょ}で{勉強|べんきょう}している{大人|おとな}のことです。"
+     },
+     "collocations": [
+      "läsa på komvux",
+      "börja på komvux"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sfi",
@@ -129,6 +153,10 @@
       {
        "sv": "Aiko började på sfi en månad efter att hon kom till Sverige.",
        "ja": "アイコはスウェーデンに{来|き}て1か{月後|げつご}にSFIに{通|かよ}い{始|はじ}めました。"
+      },
+      {
+       "sv": "På sfi träffade hon människor från hela världen.",
+       "ja": "スウェーデン{語|ご}{教室|きょうしつ}で、{彼女|かのじょ}は{世界中|せかいじゅう}の{人|ひと}たちと{知|し}り{合|あ}いました。"
       }
      ],
      "usageNote": {
@@ -146,9 +174,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "läsa sfi",
+      "gå på sfi"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.folkhögskola",
@@ -174,6 +210,10 @@
       {
        "sv": "Efter några år på jobbet läste han ett år på folkhögskola.",
        "ja": "{数年|すうねん}{働|はたら}いたあと、{彼|かれ}はフォルクハイスコーラで1{年間|ねんかん}{学|まな}びました。"
+      },
+      {
+       "sv": "Hon har sökt till en folkhögskola som har en kurs i foto.",
+       "ja": "{彼女|かのじょ}は{写真|しゃしん}のコースがあるフォルクハイスコーラに{出願|しゅつがん}しました。"
       }
      ],
      "explanation": {
@@ -187,9 +227,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå på folkhögskola",
+      "läsa på folkhögskola"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.söka-in",
@@ -231,7 +279,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.behörighet",
@@ -257,6 +309,10 @@
       {
        "sv": "Hon saknar behörighet i matte.",
        "ja": "{彼女|かのじょ}は{数学|すうがく}の{入学資格|にゅうがくしかく}が{足|た}りません。"
+      },
+      {
+       "sv": "Efter ett år på komvux fick han behörighet till utbildningen.",
+       "ja": "コムヴクスで1{年|ねん}{勉強|べんきょう}して、{彼|かれ}はその{課程|かてい}の{入学|にゅうがく}{資格|しかく}を{得|え}ました。"
       }
      ],
      "labelSv": "utbildning",
@@ -271,7 +327,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sakna behörighet",
+      "grundläggande behörighet",
+      "få behörighet"
+     ]
     },
     {
      "id": "s.behörighet.2",
@@ -370,9 +431,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man kompletterar till exempel betyg eller en ansökan. Det betyder att man lägger till det som fattas.",
+      "ja": "たとえば{成績|せいせき}や{申込書|もうしこみしょ}を komplettera します。{足|た}りないものを{加|くわ}えるという{意味|いみ}です。"
+     },
+     "labelSv": "lägga till",
+     "order": 1
+    },
+    {
+     "id": "s.komplettera.2",
+     "ja": "（{試験|しけん}のあとで）{追加|ついか}の{課題|かだい}を{出|だ}す",
+     "defSv": "Göra en extra uppgift efter ett prov, för att få godkänt.",
+     "defJa": "{試験|しけん}に{合格|ごうかく}するために、あとで{追加|ついか}の{課題|かだい}をする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag måste komplettera provet för att bli godkänd.",
+       "ja": "{合格|ごうかく}するために、{試験|しけん}の{追加|ついか}{課題|かだい}を{出|だ}さなければなりません。"
+      }
+     ],
+     "labelSv": "efter ett prov",
+     "level": "B2",
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.omskola-sig",
@@ -399,6 +489,10 @@
       {
        "sv": "Hon omskolade sig till lärare efter tio år i butik.",
        "ja": "{店|みせ}で10{年|ねん}{働|はたら}いたあと、{彼女|かのじょ}は{教師|きょうし}になるために{学|まな}び{直|なお}しました。"
+      },
+      {
+       "sv": "Många som förlorade jobbet har omskolat sig.",
+       "ja": "{仕事|しごと}を{失|うしな}った{人|ひと}の{多|おお}くが、{学|まな}び{直|なお}しをしました。"
       }
      ],
      "explanation": {
@@ -415,9 +509,27 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Omskola sig betyder att man går en utbildning för att få ett nytt yrke. Man säger omskola sig till något, till exempel till lärare.",
+      "ja": "omskola sig は、{新|あたら}しい{職業|しょくぎょう}のために{教育|きょういく}を{受|う}けることです。「omskola sig till 〜」（〜になるために{学|まな}び{直|なお}す）、たとえば「till lärare」（{教師|きょうし}になるために）と{言|い}います。"
+     },
+     "collocations": [
+      "omskola sig till lärare",
+      "vilja omskola sig"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.sadla-om.1",
+       "relation": "near"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvällskurs",
@@ -454,7 +566,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-deltid",
@@ -484,9 +600,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man kan jobba eller studera på deltid, till exempel 50 eller 75 procent. Motsatsen är på heltid.",
+      "ja": "{仕事|しごと}も{勉強|べんきょう}も、たとえば50％や75％のパートタイムでできます。{反対|はんたい}は på heltid（フルタイムで）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-heltid",
@@ -516,9 +640,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På heltid betyder 100 procent av den vanliga tiden. Den som studerar på heltid har ofta inte tid att jobba.",
+      "ja": "på heltid は、{普通|ふつう}の{時間|じかん}の100％という{意味|いみ}です。フルタイムで{勉強|べんきょう}している{人|ひと}は、{働|はたら}く{時間|じかん}がないことが{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.studieledig",
@@ -543,6 +675,10 @@
       {
        "sv": "Karin är studieledig i ett år.",
        "ja": "カリンは{勉強|べんきょう}のために1{年間|ねんかん}{休職|きゅうしょく}しています。"
+      },
+      {
+       "sv": "Han tog studieledigt för att läsa en kurs i ekonomi.",
+       "ja": "{彼|かれ}は{経済|けいざい}のコースを{受|う}けるために、{勉強|べんきょう}のための{休暇|きゅうか}を{取|と}りました。"
       }
      ],
      "explanation": {
@@ -556,9 +692,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara studieledig",
+      "ta studieledigt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.studiemedel",
@@ -584,11 +728,15 @@
       {
        "sv": "Hon lever på studiemedel medan hon pluggar.",
        "ja": "{彼女|かのじょ}は{勉強|べんきょう}している{間|あいだ}、{学資援助|がくしえんじょ}で{生活|せいかつ}しています。"
+      },
+      {
+       "sv": "Hon fick studiemedel i tre år.",
+       "ja": "{彼女|かのじょ}は3{年間|ねんかん}{学資|がくし}{援助|えんじょ}を{受|う}けました。"
       }
      ],
      "usageNote": {
-      "sv": "Ordet används oftast i plural: studiemedel, studiemedlen.",
-      "ja": "ふつうは{複数形|ふくすうけい}（studiemedel, studiemedlen）で{使|つか}います。"
+      "sv": "Ordet används oftast i plural: studiemedel, studiemedlen. Studiemedel är allt tillsammans: ett studiebidrag som man får behålla och ett studielån som man betalar tillbaka. Man söker studiemedel hos CSN.",
+      "ja": "この{言葉|ことば}はたいてい{複数形|ふくすうけい}で{使|つか}います：studiemedel、studiemedlen。studiemedel は、{返|かえ}さなくていい studiebidrag（{給付金|きゅうふきん}）と、{返|かえ}す studielån（ローン）を{合|あ}わせたものです。CSN に{申請|しんせい}します。"
      },
      "explanation": {
       "sv": "Studiemedel är pengar som hjälper en att leva medan man studerar. Den mindre delen får man behålla, och den större delen betalar man tillbaka under många år. Man kan få studiemedel när man läser på komvux, folkhögskola eller högskola, även som vuxen upp till ungefär 60 år.",
@@ -601,9 +749,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "söka studiemedel",
+      "leva på studiemedel"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.studiebidrag",
@@ -629,6 +785,10 @@
       {
        "sv": "Studiebidraget räcker inte till hyran.",
        "ja": "{給付金|きゅうふきん}だけでは{家賃|やちん}に{足|た}りません。"
+      },
+      {
+       "sv": "Han fick mer i studiebidrag när han hade barn.",
+       "ja": "{子|こ}どもがいたとき、{彼|かれ}はより{多|おお}くの{学資|がくし}{給付金|きゅうふきん}をもらいました。"
       }
      ],
      "explanation": {
@@ -642,9 +802,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Studiebidrag är den del av studiemedel som man får behålla. Studielån måste man betala tillbaka. Båda kommer från CSN.",
+      "ja": "studiebidrag は studiemedel のうち、もらったままでいい{部分|ぶぶん}です。studielån は{返|かえ}さなければなりません。どちらも CSN から{支払|しはら}われます。"
+     },
+     "collocations": [
+      "få studiebidrag",
+      "studiebidrag och studielån"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.studielån",
@@ -670,6 +842,10 @@
       {
        "sv": "Han betalar fortfarande tillbaka sitt studielån.",
        "ja": "{彼|かれ}はまだ{学資|がくし}ローンを{返|かえ}しています。"
+      },
+      {
+       "sv": "Hon tog inget studielån det sista året.",
+       "ja": "{彼女|かのじょ}は{最後|さいご}の{年|とし}、{学資|がくし}ローンを{借|か}りませんでした。"
       }
      ],
      "explanation": {
@@ -683,9 +859,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Studielån är den del av studiemedel som man lånar. Studiebidrag behöver man inte betala tillbaka. CSN skickar besked om hur mycket man ska betala.",
+      "ja": "studielån は studiemedel のうち{借|か}りる{部分|ぶぶん}です。studiebidrag は{返|かえ}す{必要|ひつよう}がありません。いくら{返|かえ}すかは CSN が{知|し}らせてくれます。"
+     },
+     "collocations": [
+      "betala tillbaka studielånet",
+      "ta studielån"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.CSN",
@@ -706,6 +894,10 @@
       {
        "sv": "Hon har fått ett brev från CSN.",
        "ja": "{彼女|かのじょ}はCSNから{手紙|てがみ}を{受|う}け{取|と}りました。"
+      },
+      {
+       "sv": "Han ringde CSN för att fråga om sitt lån.",
+       "ja": "{彼|かれ}は{自分|じぶん}のローンについて{聞|き}くために CSN に{電話|でんわ}しました。"
       }
      ],
      "explanation": {
@@ -719,9 +911,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "CSN är myndigheten. Det man får från CSN heter studiemedel, och det består av studiebidrag och studielån.",
+      "ja": "CSN は{役所|やくしょ}の{名前|なまえ}です。CSN からもらうお{金|かね}は studiemedel と{言|い}い、studiebidrag と studielån でできています。"
+     },
+     "collocations": [
+      "söka hos CSN",
+      "ett brev från CSN"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

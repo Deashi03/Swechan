@@ -11,7 +11,7 @@
  * itself, or the two new cells ringed), signalmolekyl/receptor/målcell/cellsignalering.
  * Digits, maths signs and chemical symbols only; no words, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -176,7 +176,7 @@ function transport(active: boolean): Svg {
   if (!active) return all(dots, mem, rect(50, 52, 8, 26, '#7bc4a4', 3, C.ink, 1.4), rect(62, 52, 8, 26, '#7bc4a4', 3, C.ink, 1.4), arrow(30, 65, 92, 65, HL, 3.6), circle(60, 65, 3.2, '#5aa0c8', C.ink, 0.8), ring(60, 65, 18),
     greyed(bolt(60, 98, 0.9)), cross(60, 98, 9),
     path('M76 22 L112 22 L76 6 Z', 'none', C.grey, 1.6), circle(84, 12, 3, C.grey2, C.ink, 1), arrow(90, 12, 102, 18, C.grey, 1.6));
-  return all(dots, mem, rect(52, 54, 16, 22, '#7bc4a4', 5, C.ink, 1.4), arrow(92, 64, 30, 64, HL, 3.6), bolt(60, 92, 0.9),
+  return all(dots, mem, rect(52, 54, 16, 22, '#7bc4a4', 5, C.ink, 1.4), waIn('b6-cell-aktiv', 18, 0, arrow(92, 64, 30, 64, HL, 3.6)), bolt(60, 92, 0.9),
     path('M4 22 L40 22 L40 6 Z', 'none', C.grey, 1.6), circle(30, 13, 3, C.grey2, C.ink, 1), arrow(26, 20, 34, 10, C.grey, 1.6));
 }
 /** mitos / meios: one cell with four rods → two cells with four rods, or four cells with two rods. */
@@ -258,7 +258,7 @@ export const CELL_MOTIFS: Record<string, Svg> = {
   'cell.osmos': all(path('M20 20 L20 92 C20 112 100 112 100 92 L100 20', 'none', C.ink, 2), path('M36 20 L36 90 C36 96 84 96 84 90 L84 20', 'none', C.ink, 2),
     path('M21 64 L35 64 L35 90 C35 96 60 98 60 98 L60 108 C40 108 21 104 21 92 Z', WATER, null), path('M85 34 L99 34 L99 92 C99 104 80 108 60 108 L60 98 C70 98 85 96 85 90 Z', WATER, null),
     line('M60 94 L60 110', HL, 2.6, '2 2'), ...[[90, 44], [94, 56], [88, 66], [94, 76], [89, 88], [93, 98]].map(([x, y]) => circle(x!, y!, 1.6, C.white, C.ink, 0.7)),
-    line('M14 50 L42 50 M78 50 L106 50', C.grey, 1.2, '2 2'), arrow(40, 104, 80, 104, HL, 2.4), arrow(110, 50, 110, 34, HL, 2)),
+    line('M14 50 L42 50 M78 50 L106 50', C.grey, 1.2, '2 2'), waIn('b6-cell-osmos', -16, 0, arrow(40, 104, 80, 104, HL, 2.4)), waIn('b6-cell-osmos-stiger', 0, 10, arrow(110, 50, 110, 34, HL, 2))),
   /** transportprotein: a membrane with a barrel-shaped protein; a sugar ring passes through it, ringed. */
   'cell.transportprotein': all(rect(4, 4, 112, 36, WATER, 4, null), rect(4, 80, 112, 32, CYTO, 4, null), bilayer(6, 40, 60, 7, 0.8), bilayer(80, 116, 60, 7, 0.8),
     rect(46, 40, 10, 40, '#7bc4a4', 4, C.ink, 1.4), rect(64, 40, 10, 40, '#7bc4a4', 4, C.ink, 1.4),

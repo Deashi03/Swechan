@@ -26,6 +26,10 @@
        "ja": "{彼女|かのじょ}は{職場|しょくば}で{私生活|しせいかつ}の{話|はなし}を{決|けっ}してしません。"
       }
      ],
+     "explanation": {
+      "sv": "Privatlivet är den del av livet som man inte delar med alla, till exempel familj, kärlek och hälsa. Många vill hålla privatlivet borta från jobbet.",
+      "ja": "{私生活|しせいかつ}とは、{家族|かぞく}や{恋愛|れんあい}、{健康|けんこう}など、{誰|だれ}とでも{分|わ}かち{合|あ}うわけではない{生活|せいかつ}の{部分|ぶぶん}です。{私生活|しせいかつ}を{仕事|しごと}から{離|はな}しておきたいと{思|おも}う{人|ひと}はたくさんいます。"
+     },
      "tags": [
       "identitet",
       "privatliv"
@@ -34,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.privatsak",
@@ -62,6 +70,10 @@
        "ja": "{誰|だれ}に{投票|とうひょう}するかは{個人|こじん}の{自由|じゆう}です。"
       }
      ],
+     "explanation": {
+      "sv": "En privatsak bestämmer man själv över, och andra ska inte fråga om den. Man säger det ofta om tro, pengar och kärlek.",
+      "ja": "「privatsak」は{自分|じぶん}で{決|き}めることで、ほかの{人|ひと}が{聞|き}くべきではありません。{信仰|しんこう}やお{金|かね}、{恋愛|れんあい}についてよく{言|い}います。"
+     },
      "tags": [
       "identitet",
       "privatliv"
@@ -70,7 +82,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.integritet",
@@ -96,6 +112,10 @@
       {
        "sv": "Det är viktigt att respektera barns integritet.",
        "ja": "{子|こ}どもの{尊厳|そんげん}とプライバシーを{尊重|そんちょう}することは{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Läkaren ska alltid skydda patientens integritet.",
+       "ja": "{医師|いし}はいつも{患者|かんじゃ}のプライバシーを{守|まも}らなければなりません。"
       }
      ],
      "labelSv": "privat sfär",
@@ -103,13 +123,23 @@
       "sv": "Personlig integritet betyder att varje människa har ett eget område som andra inte får gå in i utan lov: kroppen, tankarna, dagboken, telefonen. Ordet är vanligt i Sverige, till exempel när man pratar om hur vuxna ska behandla barn och unga. Om någon går över den gränsen kan man känna sig mycket illa behandlad.",
       "ja": "「personlig integritet（{個人|こじん}の{尊厳|そんげん}）」とは、{体|からだ}・{考|かんが}え・{日記|にっき}・{電話|でんわ}など、{誰|だれ}にでも{許可|きょか}なしにほかの{人|ひと}が{入|はい}ってはいけない{自分|じぶん}だけの{領域|りょういき}がある、ということです。スウェーデンでは、{大人|おとな}が{子|こ}どもや{若者|わかもの}をどう{扱|あつか}うべきかを{話|はな}すときなどによく{使|つか}われる{言葉|ことば}です。その{境界|きょうかい}を{越|こ}えられると、ひどい{扱|あつか}いを{受|う}けたと{感|かん}じることがあります。"
      },
+     "usageNote": {
+      "sv": "Privatliv är den del av livet som man har för sig själv, och en privatsak är en sak som bara rör en själv. Personlig gräns är var gränsen går för en människa. Integritet är rätten att få ha allt detta ifred.",
+      "ja": "「privatliv」は{自分|じぶん}だけの{生活|せいかつ}の{部分|ぶぶん}、「privatsak」は{自分|じぶん}だけに{関|かか}わる{事柄|ことがら}です。「personlig gräns」は、その{人|ひと}にとっての{境界線|きょうかいせん}がどこにあるかということです。「integritet」は、これらすべてを{邪魔|じゃま}されずに{持|も}つ{権利|けんり}です。"
+     },
+     "collocations": [
+      "personlig integritet",
+      "kränka någons integritet",
+      "respektera någons integritet"
+     ],
      "tags": [
       "identitet",
       "privatliv"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.integritet.2",
@@ -121,6 +151,10 @@
       {
        "sv": "Han är en lärare med stor integritet.",
        "ja": "{彼|かれ}は{信念|しんねん}を{曲|ま}げない{誠実|せいじつ}な{先生|せんせい}です。"
+      },
+      {
+       "sv": "Polisen behöll sin integritet och tog inte emot pengar.",
+       "ja": "その{警察官|けいさつかん}は{誠実|せいじつ}さを{守|まも}り、お{金|かね}を{受|う}け{取|と}りませんでした。"
       }
      ],
      "labelSv": "ärlighet",
@@ -128,15 +162,47 @@
       "sv": "Integritet kan också betyda att en människa är ärlig och följer sina egna tankar om vad som är rätt, även när det är svårt eller när någon erbjuder pengar. En person med integritet säger samma sak till alla och låter sig inte köpas. Man talar till exempel om en journalist eller en polis med hög integritet.",
       "ja": "「integritet」には、{難|むずか}しいときやお{金|かね}を{差|さ}し{出|だ}されたときでも、{正直|しょうじき}で、{何|なに}が{正|ただ}しいかについての{自分|じぶん}の{考|かんが}えに{従|したが}う、という{意味|いみ}もあります。そういう{人|ひと}は{誰|だれ}に{対|たい}しても{同|おな}じことを{言|い}い、お{金|かね}で{動|うご}かされません。たとえば「{誠実|せいじつ}さの{高|たか}い{記者|きしゃ}・{警察官|けいさつかん}」のように{言|い}います。"
      },
+     "usageNote": {
+      "sv": "Principfast och rakryggad är adjektiv om samma sak, och hålla fast vid är verbet. Integritet är substantivet.",
+      "ja": "「principfast」と「rakryggad」は{同|おな}じことを{表|あらわ}す{形容詞|けいようし}で、「hålla fast vid」は{動詞|どうし}です。「integritet」は{名詞|めいし}です。"
+     },
+     "collocations": [
+      "en person med integritet",
+      "behålla sin integritet"
+     ],
      "tags": [
       "identitet",
       "värderingar"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.integritet.3",
+     "ja": "（{国家|こっか}の）{領土|りょうど}{保全|ほぜん}",
+     "defSv": "Ett lands rätt att själv bestämma över sitt land, utan att andra länder tar en del av det.",
+     "defJa": "ほかの{国|くに}に{一部|いちぶ}を{奪|うば}われることなく、{自分|じぶん}の{国|くに}のことを{自分|じぶん}で{決|き}める{国|くに}の{権利|けんり}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Andra länder måste respektera landets integritet.",
+       "ja": "ほかの{国|くに}は、その{国|くに}の{領土|りょうど}{保全|ほぜん}を{尊重|そんちょう}しなければなりません。"
+      }
+     ],
+     "labelSv": "land",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.personlig-gräns",
@@ -200,6 +266,10 @@
       "lämna någon ifred",
       "få vara ifred"
      ],
+     "explanation": {
+      "sv": "Den som vill vara ifred vill inte att någon pratar med en eller stör en. Man kan säga: Lämna mig ifred!",
+      "ja": "「ifred」でいたい{人|ひと}は、{誰|だれ}にも{話|はな}しかけられたり{邪魔|じゃま}されたりしたくありません。「Lämna mig ifred!（そっとしておいて！）」と{言|い}うことができます。"
+     },
      "tags": [
       "identitet",
       "privatliv"
@@ -208,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.knacka-på",
@@ -249,7 +323,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.snoka",
@@ -293,7 +371,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tjuvläsa",
@@ -333,7 +415,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lägga-sig-i",
@@ -370,6 +456,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Den som lägger sig i säger något om eller försöker bestämma över saker som inte är ens egna. Det låter negativt, och den andra blir ofta arg.",
+      "ja": "「lägga sig i」は、{自分|じぶん}のことではない{事柄|ことがら}に{口|くち}を{出|だ}したり、{決|き}めようとしたりすることです。{悪|わる}い{意味|いみ}で、{相手|あいて}はよく{怒|おこ}ります。"
+     },
      "tags": [
       "identitet",
       "privatliv"
@@ -378,7 +468,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kränka",
@@ -406,8 +500,13 @@
       {
        "sv": "Han kände sig kränkt när de skrattade åt honom.",
        "ja": "みんなに{笑|わら}われて、{彼|かれ}は{尊厳|そんげん}を{傷|きず}つけられたと{感|かん}じました。"
+      },
+      {
+       "sv": "Ingen har rätt att kränka en annan människa.",
+       "ja": "{誰|だれ}にも、ほかの{人|ひと}の{尊厳|そんげん}を{傷|きず}つける{権利|けんり}はありません。"
       }
      ],
+     "labelSv": "person",
      "collocations": [
       "känna sig kränkt",
       "kränka någons integritet"
@@ -426,9 +525,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kränka.2",
+     "ja": "（{権利|けんり}や{領域|りょういき}を）{侵|おか}す",
+     "defSv": "Inte respektera en gräns eller en rätt, till exempel när ett flygplan flyger in i ett annat land utan lov.",
+     "defJa": "たとえば{飛行機|ひこうき}が{許可|きょか}なくほかの{国|くに}に{入|はい}るときのように、{境界|きょうかい}や{権利|けんり}を{尊重|そんちょう}しない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Flygplanet kränkte landets gräns.",
+       "ja": "その{飛行機|ひこうき}は{国境|こっきょう}を{侵犯|しんぱん}しました。"
+      }
+     ],
+     "labelSv": "gräns",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-isär",
@@ -458,8 +581,13 @@
        "ja": "{彼女|かのじょ}は{仕事|しごと}と{私生活|しせいかつ}を{分|わ}けるようにしています。"
       }
      ],
+     "labelSv": "inte blanda ihop",
      "frame": {
       "subject": "Hon"
+     },
+     "explanation": {
+      "sv": "Att hålla isär två saker betyder att man inte blandar ihop dem, till exempel jobb och fritid eller två ord som liknar varandra.",
+      "ja": "「hålla isär」は、たとえば{仕事|しごと}と{自由|じゆう}{時間|じかん}や、{似|に}ている{二|ふた}つの{言葉|ことば}のように、{二|ふた}つのものを{混|ま}ぜないことです。"
      },
      "tags": [
       "identitet",
@@ -467,9 +595,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hålla-isär.2",
+     "ja": "（{二人|ふたり}などを）{引|ひ}き{離|はな}しておく",
+     "defSv": "Se till att två personer eller djur inte kommer nära varandra, till exempel när de bråkar.",
+     "defJa": "たとえばけんかをしているときに、{二人|ふたり}の{人|ひと}や{二匹|にひき}の{動物|どうぶつ}が{近|ちか}づかないようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Läraren fick hålla isär pojkarna.",
+       "ja": "{先生|せんせい}は{男|おとこ}の{子|こ}たちを{引|ひ}き{離|はな}さなければなりませんでした。"
+      }
+     ],
+     "labelSv": "inte låta mötas",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hemlighålla",
@@ -497,6 +649,10 @@
       {
        "sv": "De hemlighöll förlovningen i ett halvår.",
        "ja": "{二人|ふたり}は{半年間|はんとしかん}{婚約|こんやく}を{秘密|ひみつ}にしていました。"
+      },
+      {
+       "sv": "Varför har du hemlighållit det här för mig?",
+       "ja": "どうしてこのことを{私|わたし}に{隠|かく}していたの？"
       }
      ],
      "explanation": {
@@ -507,6 +663,19 @@
       "subject": "Hon",
       "complement": "det"
      },
+     "usageNote": {
+      "sv": "En hemlighet är det man inte berättar. Den som är diskret berättar inte andras hemligheter.",
+      "ja": "「hemlighet」は{話|はな}さないでおくことそのものです。「diskret」な{人|ひと}は、ほかの{人|ひと}の{秘密|ひみつ}を{話|はな}しません。"
+     },
+     "collocations": [
+      "hemlighålla något för någon"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.sekretess.1",
+       "relation": "related"
+      }
+     ],
      "tags": [
       "identitet",
       "privatliv"
@@ -515,7 +684,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.öppenhjärtig",
@@ -540,12 +713,24 @@
       {
        "sv": "I tidningen var han mycket öppenhjärtig om sin sjukdom.",
        "ja": "{新聞|しんぶん}の{記事|きじ}で、{彼|かれ}は{自分|じぶん}の{病気|びょうき}について{包|つつ}み{隠|かく}さず{話|はな}しました。"
+      },
+      {
+       "sv": "I boken berättar hon öppenhjärtigt om sin barndom.",
+       "ja": "その{本|ほん}の{中|なか}で、{彼女|かのじょ}は{子|こ}ども{時代|じだい}について{包|つつ}み{隠|かく}さず{語|かた}っています。"
       }
      ],
      "explanation": {
       "sv": "Den som är öppenhjärtig berättar ärligt om saker som många annars håller för sig själva, till exempel känslor, problem eller kärlek. Det är oftast något positivt: man visar att man litar på den man pratar med. Kända personer kan vara öppenhjärtiga i tidningen eller i en bok om sitt liv.",
       "ja": "「öppenhjärtig」な{人|ひと}は、{気持|きも}ち・{悩|なや}み・{恋愛|れんあい}など、{多|おお}くの{人|ひと}がふつうは{自分|じぶん}の{中|なか}にしまっておくことを{正直|しょうじき}に{話|はな}します。たいていはよい{意味|いみ}で、{話|はな}し{相手|あいて}を{信頼|しんらい}していることを{示|しめ}します。{有名人|ゆうめいじん}が{新聞|しんぶん}や{自伝|じでん}で{率直|そっちょく}に{語|かた}ることもあります。"
      },
+     "usageNote": {
+      "sv": "Ett förtroligt samtal sker bara mellan några som litar på varandra. Den som är öppenhjärtig berättar om sig själv, ibland för många.",
+      "ja": "「förtrolig」な{会話|かいわ}は、{信頼|しんらい}し{合|あ}う{人|ひと}たちの{間|あいだ}だけで{交|か}わされます。「öppenhjärtig」な{人|ひと}は、ときには{大勢|おおぜい}に{向|む}かって{自分|じぶん}のことを{話|はな}します。"
+     },
+     "collocations": [
+      "vara öppenhjärtig om något",
+      "en öppenhjärtig intervju"
+     ],
      "tags": [
       "identitet",
       "privatliv"
@@ -554,7 +739,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förtrolig",
@@ -579,12 +768,24 @@
       {
        "sv": "De hade ett förtroligt samtal i köket.",
        "ja": "{二人|ふたり}は{台所|だいどころ}で{打|う}ち{解|と}けた{話|はなし}をしました。"
+      },
+      {
+       "sv": "De är förtroliga med varandra och delar allt.",
+       "ja": "{二人|ふたり}は{打|う}ち{解|と}けた{仲|なか}で、{何|なん}でも{分|わ}かち{合|あ}っています。"
       }
      ],
      "explanation": {
       "sv": "Ett förtroligt samtal är ett samtal där man berättar personliga saker för någon man litar på, ofta med låg röst och utan att andra hör. Det man säger i förtroende ska inte berättas vidare. Ordet kommer från förtroende, och det kan också beskriva en nära relation: de har en förtrolig ton med varandra.",
       "ja": "「förtrolig」な{会話|かいわ}とは、{信頼|しんらい}している{人|ひと}に{個人的|こじんてき}なことを、よく{小|ちい}さな{声|こえ}で、ほかの{人|ひと}に{聞|き}かれないように{話|はな}す{会話|かいわ}です。{打|う}ち{明|あ}けられたことは、ほかの{人|ひと}に{話|はな}してはいけません。「förtroende（{信頼|しんらい}）」から{来|き}た{言葉|ことば}で、「{二人|ふたり}は{打|う}ち{解|と}けた{口調|くちょう}で{話|はな}す」のように、{親|した}しい{関係|かんけい}を{表|あらわ}すこともあります。"
      },
+     "usageNote": {
+      "sv": "Öppenhjärtig handlar om hur mycket man berättar, ibland för alla. Förtrolig handlar om att det man säger stannar mellan några som litar på varandra.",
+      "ja": "「öppenhjärtig」は、ときには{誰|だれ}にでも、どれだけ{話|はな}すかということです。「förtrolig」は、{話|はな}したことが{信頼|しんらい}し{合|あ}う{人|ひと}たちの{間|あいだ}にとどまることです。"
+     },
+     "collocations": [
+      "ett förtroligt samtal",
+      "i förtroende"
+     ],
      "tags": [
       "identitet",
       "privatliv"
@@ -593,7 +794,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.hjartats-funktion",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Hjärtats funktion",
  "titleJa": "{心臓|しんぞう}の{働|はたら}き",
- "descriptionSv": "Hjärtats funktion: hjärta, hjärtmuskel, förmak, kammare, hjärtklaff, aorta, pulsåder, ven, kapillär, syrerik, syrefattig, stora kretsloppet, lilla kretsloppet, puls, hjärtslag, kranskärl och stetoskop.",
- "descriptionJa": "{心臓|しんぞう}の{働|はたら}き：{心臓|しんぞう}、{心筋|しんきん}、{心房|しんぼう}、{心室|しんしつ}、{心臓弁|しんぞうべん}、{大動脈|だいどうみゃく}、{動脈|どうみゃく}、{静脈|じょうみゃく}、{毛細血管|もうさいけっかん}、{酸素|さんそ}を{多|おお}く{含|ふく}む、{酸素|さんそ}の{少|すく}ない、{体循環|たいじゅんかん}、{肺循環|はいじゅんかん}、{脈|みゃく}、{心拍|しんぱく}、{冠動脈|かんどうみゃく}、{聴診器|ちょうしんき}。",
+ "descriptionSv": "Lär dig hur hjärtat pumpar runt blodet i kroppen. Du får veta vad hjärtats fyra rum och klaffar gör, hur blodet går i stora och lilla kretsloppet och hur man mäter sin puls.",
+ "descriptionJa": "{心臓|しんぞう}がどのように{血液|けつえき}を{全身|ぜんしん}に{送|おく}り{出|だ}すかを{学|まな}びます。{心臓|しんぞう}の{四|よっ}つの{部屋|へや}と{弁|べん}の{働|はたら}き、{体循環|たいじゅんかん}と{肺循環|はいじゅんかん}での{血液|けつえき}の{流|なが}れ、そして{脈|みゃく}の{測|はか}り{方|かた}がわかるようになります。",
  "categoryId": "R06-A05-T05",
  "tags": [
   "biologi",
@@ -139,7 +139,7 @@
      "I hjärtklaffarna"
     ],
     "correctIndex": 2,
-    "explanationSv": "Blodet går ... till sist in i kapillärer, mycket tunna blodkärl. Där lämnar blodet syre till cellerna.",
+    "explanationSv": "Blodet går ut i hela kroppen och till sist in i kapillärer, mycket tunna blodkärl. Där lämnar blodet syre till cellerna.",
     "explanationJa": "{毛細血管|もうさいけっかん}で{酸素|さんそ}を{渡|わた}します。"
    },
    {
@@ -162,12 +162,36 @@
    }
   ],
   "factSources": [
-   "Hjärtat har två förmak och två kammare; klaffarna gör att blodet bara flyter åt ett håll.",
-   "Stora kretsloppet börjar i vänster kammare (aorta → kroppen → vener), lilla kretsloppet i höger kammare (lungorna).",
-   "Kapillärerna är tunnare än ett hårstrå; där sker utbytet av syre, näring och koldioxid med cellerna.",
-   "Hjärtmuskeln försörjs med blod genom kranskärlen på hjärtats utsida.",
-   "En vilopuls på ungefär 60–80 slag i minuten räknas som normal hos vuxna.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Hjärtat har två förmak och två kammare. Hjärtklaffarna gör att blodet bara flyter åt ett håll.",
+    "source": "1177 Vårdguiden, ”Hjärtat och blodomloppet”; Nationalencyklopedin, uppslaget ”hjärta”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stora kretsloppet börjar i vänster kammare och går via aortan ut i kroppen; lilla kretsloppet börjar i höger kammare och går till lungorna.",
+    "source": "Nationalencyklopedin, uppslaget ”blodomlopp”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kapillärerna är tunnare än ett hårstrå. Där byts syre, näring och koldioxid mellan blodet och cellerna.",
+    "source": "Nationalencyklopedin, uppslaget ”kapillär”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hjärtmuskeln får sitt blod genom kranskärlen, som ligger på hjärtats yta.",
+    "source": "1177 Vårdguiden, ”Kärlkramp”; Hjärt-Lungfonden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hos vuxna ligger vilopulsen oftast mellan 60 och 100 slag i minuten. Vältränade personer kan ha lägre puls.",
+    "source": "1177 Vårdguiden; Hjärt-Lungfonden",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +202,6 @@
    "Varför tror du att hjärtat behöver fyra rum?",
    "Vad gör du för att hålla ditt hjärta friskt?"
   ]
- }
+ },
+ "standard": 2
 }

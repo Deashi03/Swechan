@@ -1,11 +1,11 @@
 {
  "id": "m.artbildning",
- "contentVersion": 3,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Artbildning",
  "titleJa": "{種分化|しゅぶんか}",
- "descriptionSv": "Artbildning: artbildning, art, population, barriär, avskild, ögrupp, kontinent, landbrygga, kolonisera, fink, näbb, generation, para sig, åsna, korsning, ofruktsam och sköldpadda.",
- "descriptionJa": "{種分化|しゅぶんか}：{種分化|しゅぶんか}、{種|しゅ}、{個体群|こたいぐん}、{障壁|しょうへき}、{隔|へだ}てられた、{諸島|しょとう}、{大陸|たいりく}、{陸橋|りっきょう}、{進出|しんしゅつ}して{定着|ていちゃく}する、フィンチ、くちばし、{世代|せだい}、{交尾|こうび}する、ロバ、{雑種|ざっしゅ}、{子|こ}を{残|のこ}せない、カメ。",
+ "descriptionSv": "Lär dig hur nya arter uppstår när grupper skiljs åt av hav eller berg, med Darwins finkar på Galapagos som exempel, och varför häst och åsna räknas som olika arter.",
+ "descriptionJa": "{海|うみ}や{山|やま}でグループが{隔|へだ}てられると{新|あたら}しい{種|しゅ}ができるしくみを、ガラパゴス{諸島|しょとう}のダーウィンフィンチを{例|れい}に{学|まな}びます。また、なぜ{馬|うま}とロバが{別|べつ}の{種|しゅ}とされるのかを{理解|りかい}します。",
  "categoryId": "R06-A05-T03",
  "tags": [
   "biologi",
@@ -93,7 +93,7 @@
   "paragraphs": [
    "Galapagos är en ögrupp i Stilla havet, långt från den stora kontinenten Sydamerika. Öarna har aldrig haft någon landbrygga till fastlandet. Djur och växter som koloniserade öarna kom flygande, simmande eller flytande på trädstammar.",
    "För länge sedan kom en liten population finkar till öarna. Havet mellan öarna blev en barriär, och grupperna på de olika öarna blev avskilda från varandra. På varje ö fanns det olika mat.",
-   "Generation efter generation förändrades näbbarna. På en ö fick finkarna kraftiga näbbar som kunde knäcka hårda frön, på en annan smala näbbar för insekter. Till slut parade sig fåglarna från olika öar inte längre med varandra. Det kallas artbildning.",
+   "Generation efter generation förändrades näbbarna. På en ö fick finkarna kraftiga näbbar som kunde knäcka hårda frön, på en annan smala näbbar för insekter. Till slut var skillnaderna så stora att fåglarna från olika öar inte längre parade sig med varandra när de möttes. Det kallas artbildning.",
    "En art är en grupp som kan para sig och få ungar som också kan få ungar. Häst och åsna kan få en korsning, mulan, men den är nästan alltid ofruktsam. Därför är häst och åsna två olika arter.",
    "Även de stora sköldpaddorna på Galapagos ser olika ut på olika öar. Darwin besökte öarna år 1835, och det han såg där hjälpte honom att förstå hur nya arter uppstår."
   ],
@@ -158,14 +158,29 @@
     "focus": "inference",
     "statementSv": "Finkarna på olika öar räknas i dag som samma art.",
     "correct": false,
-    "explanationSv": "Till slut parade sig fåglarna från olika öar inte längre med varandra. Det kallas artbildning.",
-    "explanationJa": "{島|しま}ごとに{別|べつ}の{種|しゅ}になりました。"
+    "explanationSv": "Till slut var skillnaderna så stora att fåglarna från olika öar inte längre parade sig med varandra när de möttes. Det kallas artbildning.",
+    "explanationJa": "{違|ちが}いが{大|おお}きくなり、{別|べつ}の{種|しゅ}に{分|わ}かれました。"
    }
   ],
   "factSources": [
-   "Galápagosöarna är vulkaniska och har aldrig varit förbundna med fastlandet; Darwin besökte dem 1835: Nationalencyklopedin, uppslagsord Galápagosöarna.",
-   "Darwinfinkarnas näbbar och födoval: Grant & Grant, How and Why Species Multiply (2008).",
-   "Mulor är nästan alltid sterila: Nationalencyklopedin, uppslagsord mula."
+   {
+    "text": "Galápagosöarna är vulkaniska, ligger omkring 1 000 km väster om Ecuador och har aldrig varit förbundna med fastlandet. Darwin besökte dem år 1835.",
+    "source": "Nationalencyklopedin, uppslagsordet ”Galápagosöarna”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Darwinfinkarnas näbbar är anpassade efter olika föda på olika öar.",
+    "source": "Peter R. Grant och B. Rosemary Grant, How and Why Species Multiply (Princeton University Press, 2008)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Mulan är en korsning mellan häststo och åsnehingst och är nästan alltid steril.",
+    "source": "Nationalencyklopedin, uppslagsordet ”mula”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Tror du att det uppstår nya arter i dag?",
    "Vet du någon korsning mellan två djur eller växter?"
   ]
- }
+ },
+ "standard": 2
 }

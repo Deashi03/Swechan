@@ -27,8 +27,13 @@
        "ja": "{母方|ははかた}の{祖父|そふ}はよく{同|おな}じことをくり{返|かえ}し、また{同|おな}じ{話|はなし}をします。"
       }
      ],
+     "labelSv": "säga igen",
      "frame": {
       "subject": "Han"
+     },
+     "explanation": {
+      "sv": "Den som upprepar sig säger samma sak flera gånger, ofta för att hen har glömt att hen redan har sagt det. Det kan hända alla som är trötta.",
+      "ja": "「upprepa sig」する{人|ひと}は、{同|おな}じことを{何度|なんど}も{言|い}います。もう{言|い}ったことを{忘|わす}れているからであることが{多|おお}いです。{疲|つか}れていればだれにでも{起|お}こります。"
      },
      "tags": [
       "minne",
@@ -37,9 +42,33 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.upprepa-sig.2",
+     "ja": "（{出来事|できごと}が）くり{返|かえ}される",
+     "defSv": "Om något som händer: hända igen på samma sätt.",
+     "defJa": "{出来事|できごと}について：{同|おな}じように{再|ふたた}び{起|お}こる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Historien upprepar sig.",
+       "ja": "{歴史|れきし}はくり{返|かえ}します。"
+      }
+     ],
+     "level": "B2",
+     "labelSv": "hända igen",
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minneslucka",
@@ -65,12 +94,24 @@
       {
        "sv": "Efter olyckan har hon en minneslucka på flera timmar.",
        "ja": "{事故|じこ}のあと、{彼女|かのじょ}には{数時間|すうじかん}{分|ぶん}の{記憶|きおく}の{空白|くうはく}があります。"
+      },
+      {
+       "sv": "Jag har en minneslucka från festen.",
+       "ja": "パーティーのことで{記憶|きおく}が{抜|ぬ}けているところがあります。"
       }
      ],
      "explanation": {
       "sv": "En minneslucka är som ett hål i minnet: man minns det som hände före och efter, men inte det som hände mitt emellan. Man kan få minnesluckor efter en olycka eller när man har druckit för mycket alkohol. Med åldern kan man också få små minnesluckor, och de är inte alltid farliga.",
       "ja": "「minneslucka」は{記憶|きおく}にあいた{穴|あな}のようなもので、{前後|ぜんご}のことは{覚|おぼ}えているのに、その{間|あいだ}に{起|お}きたことが{思|おも}い{出|だ}せない{状態|じょうたい}です。{事故|じこ}のあとや、お{酒|さけ}を{飲|の}みすぎたときに{起|お}こることがあります。{年|とし}をとると{小|ちい}さな{記憶|きおく}の{空白|くうはく}ができることもありますが、いつも{危険|きけん}なわけではありません。"
      },
+     "usageNote": {
+      "sv": "En minneslucka är en bestämd tid som man inte minns. Minnesförlust är när man har förlorat mycket av minnet. Närminne är minnet av det som hände nyss.",
+      "ja": "「minneslucka」は{思|おも}い{出|だ}せない{特定|とくてい}の{時間|じかん}のことです。「minnesförlust」は{記憶|きおく}の{多|おお}くを{失|うしな}うことです。「närminne」はついさっき{起|お}きたことの{記憶|きおく}です。"
+     },
+     "collocations": [
+      "få en minneslucka",
+      "ha minnesluckor"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -80,7 +121,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.närminne",
@@ -106,6 +151,10 @@
       {
        "sv": "Mormors närminne har blivit sämre, men hon minns sin barndom.",
        "ja": "{母方|ははかた}の{祖母|そぼ}は{最近|さいきん}のことを{覚|おぼ}えにくくなりましたが、{子|こ}どものころのことは{覚|おぼ}えています。"
+      },
+      {
+       "sv": "Med åren fick morfar allt sämre närminne.",
+       "ja": "{年|とし}とともに、{祖父|そふ}は{最近|さいきん}のことをだんだん{覚|おぼ}えられなくなりました。"
       }
      ],
      "explanation": {
@@ -118,6 +167,14 @@
        "relation": "near"
       }
      ],
+     "usageNote": {
+      "sv": "Närminne är en sorts minne. En minneslucka är ett hål i minnet. Svikta är ett verb: när närminnet sviktar fungerar det sämre än förut.",
+      "ja": "「närminne」は{記憶|きおく}の{一種|いっしゅ}です。「minneslucka」は{記憶|きおく}の{穴|あな}です。「svikta」は{動詞|どうし}で、「närminnet sviktar」は{近時記憶|きんじきおく}が{前|まえ}より{弱|よわ}くなることです。"
+     },
+     "collocations": [
+      "dåligt närminne",
+      "närminnet sviktar"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -127,7 +184,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.svikta",
@@ -154,6 +215,10 @@
       {
        "sv": "Hans minne har börjat svikta.",
        "ja": "{彼|かれ}の{記憶力|きおくりょく}は{衰|おとろ}え{始|はじ}めています。"
+      },
+      {
+       "sv": "När hälsan sviktade flyttade hon till sin dotter.",
+       "ja": "{健康|けんこう}が{衰|おとろ}えたとき、{彼女|かのじょ}は{娘|むすめ}のところへ{引|ひ}っ{越|こ}しました。"
       }
      ],
      "labelSv": "bli svagare",
@@ -164,6 +229,15 @@
      "frame": {
       "subject": "Minnet"
      },
+     "usageNote": {
+      "sv": "Svikta säger vad som händer, till exempel med närminnet. Man säger: hans närminne har börjat svikta.",
+      "ja": "「svikta」は、たとえば{近時記憶|きんじきおく}に{起|お}こることを{表|あらわ}します。「hans närminne har börjat svikta（{彼|かれ}の{近時記憶|きんじきおく}が{衰|おとろ}え{始|はじ}めた）」と{言|い}います。"
+     },
+     "collocations": [
+      "minnet sviktar",
+      "krafterna sviktar",
+      "hälsan sviktar"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -244,6 +318,10 @@
        "ja": "{新|あたら}しいお{店|みせ}で、{父方|ちちかた}の{祖父|そふ}は{迷子|まいご}になったように{感|かん}じました。"
       }
      ],
+     "explanation": {
+      "sv": "Vilsen kan betyda att man inte hittar, men också att man känner sig osäker i en ny situation. Man kan känna sig vilsen i livet.",
+      "ja": "「vilsen」は{道|みち}がわからないことだけでなく、{新|あたら}しい{状況|じょうきょう}で{心細|こころぼそ}く{感|かん}じることも{表|あらわ}します。{人生|じんせい}に{迷|まよ}っていると{感|かん}じることもあります。"
+     },
      "tags": [
       "minne",
       "äldre",
@@ -253,7 +331,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minnesutredning",
@@ -279,12 +361,20 @@
       {
        "sv": "Läkaren skickade mormor på en minnesutredning.",
        "ja": "{医師|いし}は{母方|ははかた}の{祖母|そぼ}に{記憶|きおく}の{精密検査|せいみつけんさ}を{受|う}けさせました。"
+      },
+      {
+       "sv": "Minnesutredningen visade att hon inte har demens.",
+       "ja": "{記憶|きおく}の{精密検査|せいみつけんさ}で、{彼女|かのじょ}は{認知症|にんちしょう}ではないことがわかりました。"
       }
      ],
      "explanation": {
       "sv": "En minnesutredning börjar ofta på vårdcentralen. Man får svara på frågor, göra enkla test och lämna blodprov, och ibland undersöks hjärnan med en kamera. Det är viktigt att göra en utredning tidigt, eftersom problem med minnet kan ha många orsaker och en del går att behandla.",
       "ja": "{記憶|きおく}の{精密検査|せいみつけんさ}は、たいてい{診療所|しんりょうじょ}（vårdcentral）から{始|はじ}まります。{質問|しつもん}に{答|こた}えたり、{簡単|かんたん}なテストをしたり、{血液検査|けつえきけんさ}を{受|う}けたりし、{画像|がぞう}で{脳|のう}を{調|しら}べることもあります。{記憶|きおく}の{問題|もんだい}にはいろいろな{原因|げんいん}があり、{治療|ちりょう}できるものもあるので、{早|はや}めに{検査|けんさ}を{受|う}けることが{大切|たいせつ}です。"
      },
+     "collocations": [
+      "göra en minnesutredning",
+      "skickas på minnesutredning"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -294,7 +384,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.demenssjuk",
@@ -319,12 +413,21 @@
       {
        "sv": "Hon arbetar på ett boende för demenssjuka.",
        "ja": "{彼女|かのじょ}は{認知症|にんちしょう}の{人|ひと}のための{施設|しせつ}で{働|はたら}いています。"
+      },
+      {
+       "sv": "Hennes pappa är demenssjuk och bor på ett boende.",
+       "ja": "{彼女|かのじょ}の{父|ちち}は{認知症|にんちしょう}で、{施設|しせつ}に{住|す}んでいます。"
       }
      ],
      "explanation": {
       "sv": "Demenssjuk betyder att man har en sjukdom som ger demens, till exempel Alzheimers sjukdom. Ordet används ofta som substantiv: en demenssjuk, de demenssjuka. Många tycker att det är bättre att säga en person med demens, eftersom en människa är mycket mer än sin sjukdom.",
       "ja": "「demenssjuk」は、アルツハイマー{病|びょう}など{認知症|にんちしょう}を{起|お}こす{病気|びょうき}を{持|も}っていることを{表|あらわ}します。「en demenssjuk（{認知症|にんちしょう}の{人|ひと}）」「de demenssjuka（{認知症|にんちしょう}の{人|ひと}たち）」のように{名詞|めいし}としてもよく{使|つか}われます。{人|ひと}は{病気|びょうき}よりもずっと{大|おお}きな{存在|そんざい}なので、「en person med demens（{認知症|にんちしょう}のある{人|ひと}）」と{言|い}うほうがよいと{考|かんが}える{人|ひと}も{多|おお}くいます。"
      },
+     "collocations": [
+      "en demenssjuk person",
+      "vård av demenssjuka",
+      "boende för demenssjuka"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -334,7 +437,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bromsmedicin",
@@ -360,12 +467,21 @@
       {
        "sv": "Morfar tar en bromsmedicin mot Alzheimers sjukdom.",
        "ja": "{母方|ははかた}の{祖父|そふ}はアルツハイマー{病|びょう}の{進行|しんこう}を{遅|おく}らせる{薬|くすり}を{飲|の}んでいます。"
+      },
+      {
+       "sv": "Bromsmedicinen hjälpte honom i några år.",
+       "ja": "{進行|しんこう}を{遅|おく}らせる{薬|くすり}は、{何年|なんねん}か{彼|かれ}の{助|たす}けになりました。"
       }
      ],
      "explanation": {
       "sv": "Bromsmedicin är ett vardagligt ord för mediciner som kan bromsa en sjukdom, oftast demens. De kan göra att minnet och förmågan att klara vardagen håller längre, men de hjälper inte alla. Ordet kommer från att bromsa, som när man kör långsammare med en bil.",
       "ja": "「bromsmedicin」は、{病気|びょうき}、たいていは{認知症|にんちしょう}の{進行|しんこう}にブレーキをかける{薬|くすり}を{指|さ}す、ふだんの{言葉|ことば}です。{記憶力|きおくりょく}や{日常生活|にちじょうせいかつ}を{送|おく}る{力|ちから}を{長|なが}く{保|たも}てることがありますが、{誰|だれ}にでも{効|き}くわけではありません。{車|くるま}のスピードを{落|お}とすときの「bromsa（ブレーキをかける）」から{来|き}ています。"
      },
+     "collocations": [
+      "ta bromsmedicin",
+      "få bromsmedicin"
+     ],
+     "register": "informal",
      "tags": [
       "minne",
       "äldre",
@@ -375,7 +491,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minnesstöd",
@@ -401,12 +521,24 @@
       {
        "sv": "En stor kalender på väggen är ett bra minnesstöd.",
        "ja": "{壁|かべ}の{大|おお}きなカレンダーは、{記憶|きおく}のよい{助|たす}けになります。"
+      },
+      {
+       "sv": "Mobilen kan också fungera som minnesstöd.",
+       "ja": "{携帯電話|けいたいでんわ}も{記憶|きおく}を{助|たす}けるものとして{使|つか}えます。"
       }
      ],
      "explanation": {
       "sv": "Minnesstöd kan vara enkla saker som lappar på dörren eller en påminnelse i mobilen. Det finns också klockor som visar om det är morgon eller kväll, och vilken dag det är. Med bra minnesstöd kan en person som har svårt att minnas klara mer själv.",
       "ja": "「minnesstöd」は、ドアに{貼|は}ったメモやスマートフォンのリマインダーのような{簡単|かんたん}なものでもかまいません。{朝|あさ}か{夜|よる}か、{何曜日|なんようび}かを{表示|ひょうじ}する{時計|とけい}もあります。よい{記憶|きおく}の{助|たす}けがあれば、{覚|おぼ}えるのが{難|むずか}しい{人|ひと}も、{自分|じぶん}でできることが{増|ふ}えます。"
      },
+     "usageNote": {
+      "sv": "Minnesstöd är saker som hjälper en att komma ihåg, till exempel en kalender. Minnesträning är övningar som gör minnet starkare, till exempel korsord.",
+      "ja": "「minnesstöd」は{思|おも}い{出|だ}すのを{助|たす}けるもの、たとえばカレンダーです。「minnesträning」は{記憶力|きおくりょく}を{強|つよ}くする{練習|れんしゅう}、たとえばクロスワードです。"
+     },
+     "collocations": [
+      "använda minnesstöd",
+      "ett bra minnesstöd"
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -416,7 +548,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.minnesträning",
@@ -453,7 +589,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bemöta",
@@ -481,6 +621,10 @@
       {
        "sv": "Personalen bemöter alla med respekt.",
        "ja": "{職員|しょくいん}は{誰|だれ}にでも{敬意|けいい}を{持|も}って{接|せっ}します。"
+      },
+      {
+       "sv": "Personalen på vårdcentralen bemötte oss vänligt.",
+       "ja": "{診療所|しんりょうじょ}の{職員|しょくいん}は{私|わたし}たちに{親切|しんせつ}に{接|せっ}してくれました。"
       }
      ],
      "labelSv": "behandla en person",
@@ -492,6 +636,21 @@
       "subject": "Hon",
       "complement": "honom"
      },
+     "usageNote": {
+      "sv": "Bemöta handlar om vad man gör, alltså hur man är mot någon, till exempel lugnt och med respekt.",
+      "ja": "「bemöta」は{行動|こうどう}、つまり{落|お}ち{着|つ}いて{敬意|けいい}をもってなど、{人|ひと}にどう{接|せっ}するかを{表|あらわ}します。"
+     },
+     "collocations": [
+      "bemöta någon med respekt",
+      "bli bra bemött",
+      "bemöta patienter"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.värdighet.1",
+       "relation": "related"
+      }
+     ],
      "tags": [
       "minne",
       "äldre",
@@ -499,7 +658,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.bemöta.2",
@@ -538,7 +698,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
    ],
    "senseInventory": {
