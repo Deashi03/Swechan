@@ -1,11 +1,11 @@
 {
  "id": "m.satelliter",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Satelliter",
  "titleJa": "{人工衛星|じんこうえいせい}",
- "descriptionSv": "Satelliter: satellit, GPS, radiovåg, navigera, uppkoppling, vädersatellit, väderprognos, orkan, solpanel, antenn, sändare, markstation, kamera, övervaka, satellitbild och livslängd.",
- "descriptionJa": "{人工衛星|じんこうえいせい}：{人工衛星|じんこうえいせい}、GPS、{電波|でんぱ}、{針路|しんろ}を{決|き}める、（ネットの）{接続|せつぞく}、{気象衛星|きしょうえいせい}、{天気予報|てんきよほう}、ハリケーン、ソーラーパネル、アンテナ、{送信機|そうしんき}、{地上局|ちじょうきょく}、カメラ、{監視|かんし}する、{衛星画像|えいせいがぞう}、{寿命|じゅみょう}。",
+ "descriptionSv": "Lär dig hur satelliter används i vardagen: för GPS, väderprognoser, internet och bilder av jorden. Du får också veta hur en satellit får el, hur den skickar data till marken och hur länge den håller.",
+ "descriptionJa": "GPS、{天気予報|てんきよほう}、インターネット、{地球|ちきゅう}の{写真|しゃしん}など、{人工衛星|じんこうえいせい}がふだんの{生活|せいかつ}でどう{使|つか}われているかを{学|まな}びます。{衛星|えいせい}がどうやって{電気|でんき}を{得|え}るのか、どのようにデータを{地上|ちじょう}に{送|おく}るのか、どのくらい{長|なが}く{使|つか}えるのかもわかります。",
  "categoryId": "R06-A06-T05",
  "tags": [
   "astronomi",
@@ -88,7 +88,7 @@
   "paragraphs": [
    "Aiko arbetar på en tidning och ska skriva om satelliter. Hon träffar forskaren Lars. – Vi använder satelliter hela tiden utan att tänka på det, säger han. Det finns tusentals satelliter runt jorden.",
    "– När du använder GPS i mobilen, tar den emot radiovågor från flera satelliter samtidigt. Mobilen räknar ut var du är, och du kan navigera i en okänd stad. Satelliter används också för tv, telefon och uppkoppling till internet på platser långt från städerna.",
-   "Vädersatelliter tar bilder av molnen. Utan dem skulle väderprognosen vara mycket sämre. – För några år sedan såg en vädersatellit en orkan långt ute över havet flera dagar innan den kom in över land, berättar Lars. Då hann människor flytta i säkerhet.",
+   "Vädersatelliter tar bilder av molnen. Utan dem skulle väderprognosen vara mycket sämre. – För några år sedan såg en vädersatellit en orkan långt ute över havet flera dagar innan den kom in över land, berättar Lars. Då hann människor ta sig i säkerhet.",
    "En satellit får el från sina solpaneler. Med en antenn tar den emot meddelanden från jorden, och en sändare skickar ner data. På marken finns markstationer med stora antenner, till exempel nära Kiruna. Satelliter med bra kameror kan också övervaka skogsbränder och översvämningar.",
    "Aiko tittar på en satellitbild av Stockholm. Hon kan se hamnen och sitt eget kvarter. – Hur länge håller en satellit? frågar hon. – Livslängden är ofta mellan fem och femton år, svarar Lars. Sedan tar bränslet slut, eller så går något sönder."
   ],
@@ -158,11 +158,36 @@
    }
   ],
   "factSources": [
-   "En GPS-mottagare räknar ut sin position med signaler från minst fyra satelliter (GPS.gov, ”GPS: The Global Positioning System”).",
-   "Vädersatelliter kan vara geostationära eller gå i lägre banor över polerna (SMHI, ”Vädersatelliter”).",
-   "Vid Esrange utanför Kiruna finns en markstation som tar emot data från satelliter i polära banor (SSC, ”Satellite ground stations”).",
-   "Satelliters livslängd är olika, men ofta mellan fem och femton år (ESA, ”Satellite lifetime”).",
-   "Aiko och Lars är påhittade."
+   {
+    "text": "Det finns i dag mer än tiotusen aktiva satelliter i omloppsbana runt jorden.",
+    "source": "ESA, ”ESA Space Environment Report 2025”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En GPS-mottagare räknar ut sin position med signaler från minst fyra satelliter.",
+    "source": "GPS.gov, ”GPS: The Global Positioning System”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vädersatelliter kan vara geostationära eller gå i lägre banor över polerna.",
+    "source": "SMHI, ”Vädersatelliter”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid Esrange utanför Kiruna finns en markstation som tar emot data från satelliter i banor över polerna.",
+    "source": "Swedish Space Corporation (SSC), ”Satellite ground stations”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Satelliters livslängd är olika, men ofta mellan fem och femton år. Personerna i texten är påhittade.",
+    "source": "ESA, ”Satellites: how long do they last?”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +198,6 @@
    "Vad tycker du om att satelliter kan övervaka hela jorden?",
    "Vilken sorts satellit tycker du är viktigast?"
   ]
- }
+ },
+ "standard": 2
 }

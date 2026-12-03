@@ -12,7 +12,7 @@
  * raketsteg/bränsletank (the lower stage falling away, or the tanks seen inside the rocket).
  * Digits and maths signs only; no words, no flags, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { HL } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -189,10 +189,10 @@ export const SPACEFL_MOTIFS: Record<string, Svg> = {
   'rymdf.fotavtryck': all(bg(MOON), circle(20, 24, 4, MOON2, null), circle(96, 90, 6, MOON2, null), circle(100, 22, 3, MOON2, null),
     at(52, 64, 1, path('M-14 -30 C-14 -40 14 -40 14 -30 L12 28 C12 36 -12 36 -12 28 Z', '#a2a29c', C.ink, 1.4), ...range(8).map((i) => line(`M-11 ${-28 + i * 7} L11 ${-28 + i * 7}`, '#878780', 2.2))), ring(52, 64, 22, 38), greyed(boot(96, 60, 1))),
   'rymdf.värmesköld': all(bg(SKY), capsule(56, 70, 2), path('M18 70 Q56 86 94 70', 'none', HOT, 3), line('M30 96 L34 86 M56 100 L56 90 M82 96 L78 86', HOT, 2), ring(56, 74, 42, 12)),
-  'rymdf.återinträde': all(space(), earthArc(102, true), line('M18 14 L54 52', C.grey2, 1.2, '3 3'), path('M50 46 C40 30 30 26 22 22 C34 38 40 48 56 60 Z', 'rgba(255,138,42,0.55)', null),
-    rot(64, 66, -45, 0.8, capsule(0, 0, 1, { shield: HOT })), arrow(80, 74, 96, 92, HL, 3)),
-  'rymdf.plaska-ner': all(bg(SKY), sea(92), parachute(40, 22, 1.2), parachute(60, 16, 1.2), parachute(80, 22, 1.2), line('M30 22 L56 76 M50 16 L58 76 M70 16 L62 76 M90 22 L64 76', C.ink, 0.8),
-    capsule(60, 92, 1), path('M38 92 C36 82 42 80 44 88 M82 92 C84 82 78 80 76 88 M46 90 C44 80 50 78 50 86', 'none', WHITE, 2.2), ring(60, 84, 30, 16)),
+  'rymdf.återinträde': all(space(), earthArc(102, true), line('M18 14 L54 52', C.grey2, 1.2, '3 3'), waIn('b6-rymdf-aterintrade', -16, -16, path('M50 46 C40 30 30 26 22 22 C34 38 40 48 56 60 Z', 'rgba(255,138,42,0.55)', null),
+    rot(64, 66, -45, 0.8, capsule(0, 0, 1, { shield: HOT }))), arrow(80, 74, 96, 92, HL, 3)),
+  'rymdf.plaska-ner': all(bg(SKY), sea(92), waIn('b6-rymdf-plaska-ner', 0, -18, parachute(40, 22, 1.2), parachute(60, 16, 1.2), parachute(80, 22, 1.2), line('M30 22 L56 76 M50 16 L58 76 M70 16 L62 76 M90 22 L64 76', C.ink, 0.8),
+    capsule(60, 92, 1)), path('M38 92 C36 82 42 80 44 88 M82 92 C84 82 78 80 76 88 M46 90 C44 80 50 78 50 86', 'none', WHITE, 2.2), ring(60, 84, 30, 16)),
 
   // ── Framtida rymdmissioner ─────────────────────────────────────────
   'rymdf.bemannad': podScene('crew'),

@@ -494,6 +494,19 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - bilder med text sedan tidigare: "!" i *leka tittut*, "1 2 3" i *leka kurragömma*
 - **B6 R02-A06, japanska:** 地域の自治体 (regionen i färdtjänst), ショートステイ施設 (*korttidsboende*), *diskret.2* (誰 två gånger)
 - **B6 R02-A06, fakta:** Svenska kyrkans andel (uträknad 5,4 av 10,6 miljoner, inte en procentsiffra i källan)
+- **B6 Biologi (R06-A05, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
+  - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
+  - fakta kontrollerade ur minnet: misteln runt Mälaren (Artdatabanken), matsmältningskanalen 8–9 m (läroboksmått), FCI omkring 350 raser, våmmens volym; två faktarader har källan "vanlig skollaboration"; *nukleotid* nämner inte fosfatgruppen (ordet finns inte i ordförrådet)
+  - namnen Kenta, Mika, Hiro, Lina och Yui i lästexterna finns inte i `quality/characters.json`; läsningen メーラレン{湖|こ}
+  - japanskan i nya betydelser och förklaringar är AI-utkast
+- **B6 Astronomi & rymd (R06-A06, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *nedslag* 2/3, *nattsida* 2, *dagsljus* 2, *elliptisk* 2, *morgonstjärna* 2, *smälta samman* 2, *långtidsexponering* 2, *återinträde* 2 (arbetsmarknaden) och *plaska ner* 2 (visas före rymdbetydelsen)
+  - källorna NE "kikare" (7–10 gångers förstoring), "polarnatt", "scintillation", NAOJ och Nipponica är inte kontrollerade som exakta uppslag
+  - "studsa tillbaka ut i rymden" i förklaringen till *återinträde* är en förenkling
+  - namnen Haruto, Mika, Hiro och Birgitta i lästexterna finns inte i `quality/characters.json`
+  - `s.obemannad.2` ("utan personal") passar troligen bättre än `.1` i `m.automatiserade-fabriker`; den ägande gruppen får avgöra
+  - japanskan i nya betydelser och förklaringar är AI-utkast
 - **B6 Hälsa & sjukvård (R02-A02), svenska:**
   - nya betydelser att granska: *känning* (lätt smärta, ordnad först), *puff* (lätt knuff), *obotligt positiv*, *flimmer* (synflimmer före skärm och hjärta), *mottagning* (vården före mobilsignal och fest), *motionär.2* (förslag), *pressad.3* (pris)
   - *Vårdguiden*: 1177 använder troligen inte längre namnet; användningsnoten säger att de flesta bara säger 1177

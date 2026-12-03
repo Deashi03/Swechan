@@ -1,11 +1,11 @@
 {
  "id": "m.rodforskjutning",
- "contentVersion": 6,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Rödförskjutning",
  "titleJa": "{赤方偏移|せきほうへんい}",
- "descriptionSv": "Rödförskjutning: ljuskälla, ljusvåg, våglängd, frekvens, prisma, regnbåge, spektrum, utryckningsfordon, siren, tonhöjd, dopplereffekt, hastighet, ljushastighet, närma sig, rödförskjutning, blåförskjutning och avlägsen.",
- "descriptionJa": "{赤方偏移|せきほうへんい}：{光源|こうげん}、{光|ひかり}の{波|なみ}、{波長|はちょう}、{振動数|しんどうすう}、プリズム、{虹|にじ}、スペクトル、{緊急車両|きんきゅうしゃりょう}、サイレン、{音|おと}の{高|たか}さ、ドップラー{効果|こうか}、{速度|そくど}、{光速|こうそく}、{近|ちか}づく、{赤方偏移|せきほうへんい}、{青方偏移|せいほうへんい}、{遠|とお}く{離|はな}れた。",
+ "descriptionSv": "Lär dig förklara dopplereffekten med en siren och med ljus, och hur rödförskjutning visar att galaxerna avlägsnar sig från oss.",
+ "descriptionJa": "サイレンと{光|ひかり}を{例|れい}にドップラー{効果|こうか}を{説明|せつめい}し、{赤方偏移|せきほうへんい}から{銀河|ぎんが}が{遠|とお}ざかっていることがわかるしくみを{学|まな}びます。",
  "categoryId": "R06-A06-T04",
  "tags": [
   "astronomi",
@@ -91,26 +91,26 @@
  "reading": {
   "titleSv": "Ljus som ändrar färg",
   "paragraphs": [
-   "Ett utryckningsfordon kör förbi med sirenen på. När bilen närmar sig får ljudet högre tonhöjd, och när den kör bort blir ljudet lägre. Det här kallas dopplereffekten. Samma sak händer med ljus.",
+   "Ett utryckningsfordon kör förbi med sirenen på. När bilen närmar sig får ljudet högre tonhöjd, och när den kör bort blir tonen lägre. Det här kallas dopplereffekten. Samma sak händer med ljus.",
    "Ljus rör sig som vågor. Om man skickar vitt ljus genom ett prisma delas det upp i ett spektrum, som i en regnbåge. Rött ljus har längre våglängd och lägre frekvens än blått ljus.",
    "När en ljuskälla avlägsnar sig från oss blir ljusvågorna längre. Då blir ljuset lite rödare. Det kallas rödförskjutning. När en ljuskälla närmar sig blir ljusvågorna i stället kortare och ljuset lite blåare. Det kallas blåförskjutning.",
-   "Forskare mäter hur mycket färgen på ljuset från galaxer har ändrats. Nästan alla galaxer har rödförskjutning, och ju mer avlägsen en galax är, desto större är den. Det visar att universum expanderar.",
-   "Andromedagalaxen är inte som de andra. Den har blåförskjutning, eftersom den närmar sig oss med drygt 100 kilometer i sekunden. Det låter snabbt, men det är ingenting jämfört med ljushastigheten, som är nästan 300 000 kilometer i sekunden. Av färgen kan forskarna räkna ut galaxens hastighet."
+   "Forskare mäter hur mycket färgen på ljuset från galaxer har ändrats. Nästan alla galaxer har rödförskjutning, och ju mer avlägsen en galax är, desto större är rödförskjutningen. Det visar att universum expanderar.",
+   "Andromedagalaxen är inte som de andra. Den har blåförskjutning, eftersom den och Vintergatan närmar sig varandra med drygt 100 kilometer i sekunden. Det låter snabbt, men det är ingenting jämfört med ljushastigheten, som är nästan 300 000 kilometer i sekunden. Av färgen kan forskarna räkna ut galaxens hastighet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med ljudet när utryckningsfordonet kör bort?",
+    "promptSv": "Vad händer med tonhöjden när utryckningsfordonet kör bort?",
     "options": [
-     "Det blir högre",
-     "Det blir likadant",
-     "Det blir lägre",
+     "Den blir högre",
+     "Den blir likadan",
+     "Den blir lägre",
      "Sirenen slutar"
     ],
     "correctIndex": 2,
-    "explanationSv": "… och när den kör bort blir ljudet lägre.",
+    "explanationSv": "… och när den kör bort blir tonen lägre.",
     "explanationJa": "{遠|とお}ざかると{音|おと}が{低|ひく}くなります。"
    },
    {
@@ -149,7 +149,7 @@
     "focus": "detail",
     "statementSv": "Andromedagalaxen har rödförskjutning.",
     "correct": false,
-    "explanationSv": "Den har blåförskjutning, eftersom den närmar sig oss …",
+    "explanationSv": "Den har blåförskjutning, eftersom den och Vintergatan närmar sig varandra …",
     "explanationJa": "アンドロメダ{銀河|ぎんが}は{近|ちか}づいているので、{青方偏移|せいほうへんい}があります。"
    },
    {
@@ -158,14 +158,35 @@
     "focus": "inference",
     "statementSv": "En mycket avlägsen galax har oftast större rödförskjutning än en galax som ligger närmare.",
     "correct": true,
-    "explanationSv": "… ju mer avlägsen en galax är, desto större är den.",
+    "explanationSv": "… ju mer avlägsen en galax är, desto större är rödförskjutningen.",
     "explanationJa": "{遠|とお}い{銀河|ぎんが}ほど{赤方偏移|せきほうへんい}が{大|おお}きくなります。"
    }
   ],
   "factSources": [
-   "Rödförskjutning hos galaxer visar att universum expanderar (Nationalencyklopedin, rödförskjutning).",
-   "Andromedagalaxen närmar sig Vintergatan med omkring 110 km/s och visar blåförskjutning (NASA 2012; van der Marel m.fl. 2012).",
-   "Ljusets hastighet i vakuum är 299 792 km/s (Nationalencyklopedin, ljushastighet)."
+   {
+    "text": "Rött ljus har längre våglängd och lägre frekvens än blått ljus.",
+    "source": "Nationalencyklopedin, uppslaget ”ljus”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rödförskjutningen hos galaxer visar att universum expanderar: ju längre bort en galax är, desto större är rödförskjutningen.",
+    "source": "Nationalencyklopedin, uppslaget ”rödförskjutning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Andromedagalaxen och Vintergatan närmar sig varandra med omkring 110 km/s, och Andromedagalaxen visar blåförskjutning.",
+    "source": "NASA 2012; van der Marel m.fl., Astrophysical Journal 2012",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ljusets hastighet i vakuum är 299 792 km/s.",
+    "source": "Nationalencyklopedin, uppslaget ”ljushastighet”; BIPM (SI-byrån)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +197,6 @@
    "Har du sett ett spektrum, till exempel i en regnbåge eller genom ett prisma?",
    "Vad tycker du är mest förvånande med ljus?"
   ]
- }
+ },
+ "standard": 2
 }

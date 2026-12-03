@@ -1,11 +1,11 @@
 {
  "id": "m.stjarnors-spektralklasser",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Stjärnors spektralklasser",
  "titleJa": "{恒星|こうせい}のスペクトル{型|がた}",
- "descriptionSv": "Stjärnors spektralklasser: ljusstyrka, kikare, tindra, synligt ljus, våglängd, prisma, spektrum, yttemperatur, kelvin, blåvit, klassificera, spektralklass, diameter, gul dvärg, röd dvärg och Polstjärnan.",
- "descriptionJa": "{恒星|こうせい}のスペクトル{型|がた}：{明|あか}るさ、{双眼鏡|そうがんきょう}、またたく、{可視光|かしこう}、{波長|はちょう}、プリズム、スペクトル、{表面温度|ひょうめんおんど}、ケルビン、{青白|あおじろ}い、{分類|ぶんるい}する、スペクトル{型|がた}、{直径|ちょっけい}、{黄色矮星|おうしょくわいせい}、{赤色矮星|せきしょくわいせい}、{北極星|ほっきょくせい}。",
+ "descriptionSv": "Lär dig beskriva stjärnornas färger och ljusstyrka, och förstå hur forskarna delar in stjärnor i spektralklasser efter yttemperaturen.",
+ "descriptionJa": "{星|ほし}の{色|いろ}や{明|あか}るさを{言葉|ことば}で{表|あらわ}し、{研究者|けんきゅうしゃ}が{表面温度|ひょうめんおんど}によって{星|ほし}をスペクトル{型|がた}に{分|わ}けるしくみを{理解|りかい}します。",
  "categoryId": "R06-A06-T03",
  "tags": [
   "astronomi",
@@ -88,7 +88,7 @@
   "titleSv": "Stjärnornas färger",
   "paragraphs": [
    "En klar kväll i februari står Yuki och hennes svenska vän Lina på en åker utanför Kiruna. De har en kikare med sig. Stjärnorna tindrar på den mörka himlen. – Titta, de har olika färger! säger Yuki. – Ja, och olika ljusstyrka, säger Lina.",
-   "Lina berättar att ljuset från en stjärna är synligt ljus med många olika våglängder. Om man låter ljuset gå genom ett prisma, ser man stjärnans spektrum. Färgen visar hur hög stjärnans yttemperatur är.",
+   "Lina berättar att ljuset från en stjärna innehåller synligt ljus med många olika våglängder. Om man låter ljuset gå genom ett prisma, ser man stjärnans spektrum. Färgen visar hur hög stjärnans yttemperatur är.",
    "De hetaste stjärnorna är blåvita. Rigel i Orion har en yttemperatur på ungefär 12 000 kelvin. Svalare stjärnor är gula, orange eller röda. Betelgeuse, som också finns i Orion, är röd och har bara ungefär 3 500 kelvin.",
    "Forskarna klassificerar stjärnor efter deras spektrum. Det finns sju stora spektralklasser: O, B, A, F, G, K och M. Klass O är hetast och klass M är svalast. Solen hör till klass G. Den är en gul dvärg, fast den har en diameter på 1,4 miljoner kilometer.",
    "De flesta stjärnor är röda dvärgar. De är små och lyser svagt, så man kan inte se dem utan teleskop. – Och där är Polstjärnan, säger Lina. Den visar var norr är."
@@ -159,12 +159,54 @@
    }
   ],
   "factSources": [
-   "Spektralklasserna O, B, A, F, G, K, M ordnas efter yttemperatur; solen är av typ G2 med en yttemperatur på ungefär 5 500 °C (cirka 5 800 K) (NASA; allmän lärobokskunskap).",
-   "Rigel har en yttemperatur på ungefär 12 000 K och Betelgeuse ungefär 3 500 K (avrundade värden; uppgifterna varierar mellan källor).",
-   "Solens diameter är ungefär 1,4 miljoner km (NASA, ”Sun: Facts”).",
-   "Röda dvärgar är den vanligaste typen av stjärna, ungefär tre av fyra stjärnor; Proxima Centauri är en röd dvärg (NASA; andelen är en uppskattning).",
-   "Stjärnor tindrar på grund av rörelser i jordens atmosfär (allmän lärobokskunskap).",
-   "Polstjärnan står nästan rakt över jordens nordpol och visar riktningen norr (allmän kunskap)."
+   {
+    "text": "Spektralklasserna O, B, A, F, G, K och M ordnas efter yttemperatur, från hetast till svalast. Solen är av typ G2.",
+    "source": "Nationalencyklopedin, uppslaget ”spektralklass”; NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Solens yttemperatur är ungefär 5 800 K, alltså omkring 5 500 °C.",
+    "source": "NASA, ”Sun: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rigel har en yttemperatur på ungefär 12 000 K och Betelgeuse ungefär 3 500 K (avrundade värden).",
+    "source": "ESA; ESO",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Solens diameter är ungefär 1,4 miljoner km.",
+    "source": "NASA, ”Sun: Facts”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En stjärna som solen lyser i omkring tio miljarder år.",
+    "source": "NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Röda dvärgar är den vanligaste typen av stjärna, ungefär tre av fyra stjärnor. De lyser för svagt för att synas utan teleskop.",
+    "source": "NASA",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stjärnor tindrar på grund av rörelser i jordens atmosfär.",
+    "source": "Nationalencyklopedin, uppslaget ”scintillation”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Polstjärnan står nästan rakt över jordens nordpol och visar riktningen norr.",
+    "source": "Nationalencyklopedin, uppslaget ”Polstjärnan”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +217,6 @@
    "Vilken stjärna eller stjärnbild känner du till?",
    "Vad tycker du om att solen kallas en dvärg?"
   ]
- }
+ },
+ "standard": 2
 }
