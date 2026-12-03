@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.resistent",
@@ -59,6 +63,10 @@
       {
        "sv": "Vissa bakterier har blivit resistenta mot penicillin.",
        "ja": "{一部|いちぶ}の{細菌|さいきん}はペニシリンに{耐性|たいせい}をもつようになりました。"
+      },
+      {
+       "sv": "Resistenta bakterier är svåra att behandla.",
+       "ja": "{耐性|たいせい}のある{細菌|さいきん}は、{治療|ちりょう}が{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -71,9 +79,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om bakterier",
+     "order": 1,
+     "collocations": [
+      "resistent mot antibiotika",
+      "resistenta bakterier",
+      "bli resistent"
+     ]
+    },
+    {
+     "id": "s.resistent.2",
+     "ja": "（{病気|びょうき}などに）{強|つよ}い、{抵抗力|ていこうりょく}のある",
+     "defSv": "Som tål något bra och inte skadas av det, till exempel om växter som inte blir sjuka.",
+     "defJa": "{何|なに}かによく{耐|た}えて、{害|がい}を{受|う}けない。たとえば{病気|びょうき}にならない{植物|しょくぶつ}について{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den här potatissorten är resistent mot många sjukdomar.",
+       "ja": "このジャガイモの{品種|ひんしゅ}は、{多|おお}くの{病気|びょうき}に{強|つよ}いです。"
+      }
+     ],
+     "labelSv": "tålig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.överanvändning",
@@ -99,6 +137,10 @@
       {
        "sv": "Överanvändning av antibiotika gör att fler bakterier blir resistenta.",
        "ja": "{抗生物質|こうせいぶっしつ}の{使|つか}いすぎで、{耐性|たいせい}をもつ{細菌|さいきん}が{増|ふ}えます。"
+      },
+      {
+       "sv": "Läkarna försöker minska överanvändningen av antibiotika.",
+       "ja": "{医者|いしゃ}たちは、{抗生物質|こうせいぶっしつ}の{使|つか}いすぎを{減|へ}らそうとしています。"
       }
      ],
      "explanation": {
@@ -111,9 +153,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "överanvändning av antibiotika",
+      "minska överanvändningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
