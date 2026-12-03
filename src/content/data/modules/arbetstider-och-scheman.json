@@ -1,11 +1,11 @@
 {
  "id": "m.arbetstider-och-scheman",
- "contentVersion": 2,
- "updatedAt": "2026-11-27",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Arbetstider och scheman",
  "titleJa": "{勤務時間|きんむじかん}とシフト",
- "descriptionSv": "Arbetstider och scheman: arbetsdag, arbetstid, heltid, deltid, schema, schemalägga, skiftarbete, arbetspass, nattpass, obekväm arbetstid, byta pass, flextid, stämpla in, rast, övertid, dygnsvila och jobba hemifrån.",
- "descriptionJa": "{勤務時間|きんむじかん}とシフト：{勤務日|きんむび}、{勤務時間|きんむじかん}、フルタイム、パートタイム、{予定表|よていひょう}、{予定|よてい}に{組|く}み{込|こ}む、{交代勤務|こうたいきんむ}、{勤務|きんむ}、{夜勤|やきん}、{時間外|じかんがい}の{勤務時間|きんむじかん}、シフトを{交換|こうかん}する、フレックスタイム、{出勤|しゅっきん}を{記録|きろく}する、{休憩|きゅうけい}、{残業|ざんぎょう}、{休息時間|きゅうそくじかん}、{在宅勤務|ざいたくきんむ}をする。",
+ "descriptionSv": "Här lär du dig att prata om när du arbetar. Du kan berätta om heltid och deltid, om skift och nattpass och om flextid, och du förstår vilka regler som finns för vila och raster.",
+ "descriptionJa": "いつ{働|はたら}いているかについて{話|はな}せるようになります。フルタイムとパートタイム、シフトや{夜勤|やきん}、フレックスタイムについて{話|はな}し、{休息|きゅうそく}や{休憩|きゅうけい}のルールがわかるようになります。",
  "categoryId": "R03-A03-T02",
  "tags": [
   "arbete",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Arbetstidslagen (1982:673): ordinarie arbetstid får vara högst 40 timmar i veckan (5 §); arbetstagare ska ha minst elva timmars sammanhängande ledighet under varje period om 24 timmar, dygnsvila (13 §); ingen får arbeta mer än fem timmar i följd utan rast (15 §). Många regler kan ersättas av kollektivavtal (3 §).",
-   "Ersättning för obekväm arbetstid (ob-tillägg) regleras i kollektivavtal, inte i lag."
+   {
+    "text": "Den ordinarie arbetstiden får vara högst 40 timmar i veckan, och man ska ha minst elva timmars sammanhängande ledighet under varje period om 24 timmar (dygnsvila). Ingen får arbeta mer än fem timmar i följd utan rast. Kollektivavtal kan ersätta många av reglerna.",
+    "source": "Arbetstidslagen (1982:673), 3, 5, 13 och 15 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ersättning för obekväm arbetstid (ob-tillägg) regleras i kollektivavtal, inte i lag.",
+    "source": "Arbetstidslagen (1982:673); Arbetsmiljöverket: Arbetstider",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Har du arbetat på obekväm arbetstid eller nattpass? Hur var det?",
    "Vad är bra och dåligt med att jobba hemifrån?"
   ]
- }
+ },
+ "standard": 2
 }
