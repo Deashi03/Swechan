@@ -1,11 +1,11 @@
 {
  "id": "m.vadervarningar",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Vädervarningar",
  "titleJa": "{気象警報|きしょうけいほう}",
- "descriptionSv": "Vädervarningar: vädervarning, varningsnivå, konsekvens, förvarning, myndighet, uppmana, hålla sig uppdaterad, VMA, räddningstjänst, sårbar, krisberedskap, hemberedskap, vattendunk, konserv, ficklampa och vevradio.",
- "descriptionJa": "{気象警報|きしょうけいほう}：{気象警報|きしょうけいほう}、{警報|けいほう}レベル、{結果|けっか}、{事前|じぜん}の{警告|けいこく}、{行政機関|ぎょうせいきかん}、{呼|よ}びかける、{最新|さいしん}の{情報|じょうほう}を{確認|かくにん}し{続|つづ}ける、{国民|こくみん}への{緊急警報|きんきゅうけいほう}、{消防|しょうぼう}・{救助|きゅうじょ}サービス、{弱|よわ}い{立場|たちば}の、{危機|きき}への{備|そな}え、{家庭|かてい}での{防災|ぼうさい}の{備|そな}え、ポリタンク、{缶詰|かんづめ}、{懐中電灯|かいちゅうでんとう}、{手回|てまわ}し{充電|じゅうでん}ラジオ。",
+ "descriptionSv": "Lär dig förstå SMHI:s gula, orange och röda varningar, veta hur man håller sig informerad vid farligt väder och hur man förbereder sitt hem för en kris.",
+ "descriptionJa": "SMHIの{黄|き}・オレンジ・{赤|あか}の{警報|けいほう}を{理解|りかい}し、{危険|きけん}な{天気|てんき}のときにどうやって{情報|じょうほう}を{得|え}るか、{危機|きき}に{備|そな}えて{家|いえ}をどう{準備|じゅんび}するかがわかるようになります。",
  "categoryId": "R05-A02-T04",
  "tags": [
   "natur",
@@ -90,8 +90,8 @@
    "När farligt väder är på väg går SMHI ut med en vädervarning. Sedan 2021 finns det tre varningsnivåer: gul, orange och röd. Varningarna bygger på vilka konsekvenser vädret kan få. En gul varning betyder att vädret kan ge vissa problem, orange stora problem och röd mycket stora problem.",
    "Samma mängd regn kan alltså ge olika varningar på olika platser. I en stad med många hus och vägar kan ett skyfall ge större konsekvenser än i skogen. SMHI bestämmer varningarna tillsammans med andra myndigheter, till exempel länsstyrelserna. Tack vare prognoserna får man oftast förvarning flera dagar innan.",
    "Vid en varning är det viktigt att hålla sig uppdaterad. Myndigheterna uppmanar alla att följa nyheterna, till exempel på radio, på tv och hos Krisinformation. Vid stora faror kan räddningstjänsten skicka ut ett VMA, ett viktigt meddelande till allmänheten. Det hörs på radio och tv, och ibland också som en hög signal ute i städerna.",
-   "Den som är sårbar, till exempel en äldre person som bor ensam, kan behöva extra hjälp. Därför är krisberedskap något som alla behöver tänka på. MSB råder alla att ha en bra hemberedskap och kunna klara sig själva i minst en vecka.",
-   "Det är bra att ha vattendunkar, konserver och annan mat som håller länge, ficklampor och en vevradio hemma. I Japan har många hem en liknande låda för jordbävningar och tyfoner. Där varnar den japanska vädermyndigheten också i olika nivåer."
+   "Den som är sårbar, till exempel en äldre person som bor ensam, kan behöva extra hjälp. Därför är krisberedskap något som alla behöver tänka på. Myndigheterna råder alla att ha en bra hemberedskap och kunna klara sig själva i minst en vecka.",
+   "Det är bra att ha vattendunkar, konserver och annan mat som håller länge, ficklampor och en vevradio hemma. I Japan har många hem en låda med liknande saker för jordbävningar och tyfoner. Där varnar den japanska vädermyndigheten också i olika nivåer."
   ],
   "questions": [
    {
@@ -143,9 +143,9 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "MSB råder alla att kunna klara sig själva i minst en vecka.",
+    "statementSv": "Myndigheterna råder alla att kunna klara sig själva i minst en vecka.",
     "correct": true,
-    "explanationSv": "MSB råder alla att ha en bra hemberedskap och kunna klara sig själva i minst en vecka.",
+    "explanationSv": "Myndigheterna råder alla att ha en bra hemberedskap och kunna klara sig själva i minst en vecka.",
     "explanationJa": "{少|すく}なくとも1{週間|しゅうかん}、{自分|じぶん}たちで{過|す}ごせるようにすることを{勧|すす}めています。"
    },
    {
@@ -159,10 +159,30 @@
    }
   ],
   "factSources": [
-   "Sedan oktober 2021 utfärdar SMHI konsekvensbaserade vädervarningar i tre nivåer – gul, orange och röd – i samverkan med bl.a. länsstyrelser och kommuner (SMHI, ”Nytt varningssystem för väder”, ”Så fungerar SMHI:s varningar”).",
-   "VMA (Viktigt meddelande till allmänheten) sänds i radio och tv och kan kombineras med utomhussignalen ”Hesa Fredrik” (MSB, ”Viktigt meddelande till allmänheten, VMA”).",
-   "MSB rekommenderar att hushåll ska kunna klara sig själva i minst en vecka och lyfter fram vatten, mat som håller länge, värme och batteri-, vev- eller solcellsradio (MSB, broschyren ”Om krisen eller kriget kommer”; MSB, ”Hemberedskap”).",
-   "Japan Meteorological Agency utfärdar varningar i flera nivåer (注意報, 警報 och 特別警報) (気象庁, ”特別警報について”)."
+   {
+    "text": "Sedan oktober 2021 utfärdar SMHI konsekvensbaserade vädervarningar i tre nivåer – gul, orange och röd – i samverkan med bland andra länsstyrelser och kommuner.",
+    "source": "SMHI, ”Så fungerar SMHI:s varningar”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "VMA (Viktigt meddelande till allmänheten) sänds i radio och tv och kan kombineras med utomhussignalen ”Hesa Fredrik”.",
+    "source": "Krisinformation.se, ”Viktigt meddelande till allmänheten (VMA)”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hushåll rekommenderas att kunna klara sig själva i minst en vecka, med vatten, mat som håller länge, värme och en radio som går på batteri, vev eller solceller.",
+    "source": "MSB (sedan 2026 Myndigheten för civilt försvar), broschyren ”Om krisen eller kriget kommer” (2024)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Japan Meteorological Agency utfärdar varningar i flera nivåer (注意報, 警報 och 特別警報).",
+    "source": "Japan Meteorological Agency, ”特別警報について”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +193,6 @@
    "Vem i din närhet är sårbar och kan behöva hjälp vid en kris?",
    "Hur varnar man för farligt väder i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }

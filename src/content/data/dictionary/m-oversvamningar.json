@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.högvatten",
@@ -61,12 +65,21 @@
       {
        "sv": "Det är högvatten i ån, så stigen längs vattnet är stängd.",
        "ja": "{小川|おがわ}が{増水|ぞうすい}しているので、{川沿|かわぞ}いの{小道|こみち}は{通行止|つうこうど}めです。"
+      },
+      {
+       "sv": "Vid högvatten kan bryggan hamna under vatten.",
+       "ja": "{水位|すいい}が{高|たか}いときは、{桟橋|さんばし}が{水|みず}につかることがあります。"
       }
      ],
      "explanation": {
       "sv": "Högvatten betyder att vattennivån är högre än normalt. Det kan bero på mycket regn, på att snön smälter eller på en storm vid kusten. Vid högvatten finns det risk för översvämning. Motsatsen är lågvatten.",
       "ja": "「högvatten」は、{水位|すいい}がふだんより{高|たか}いことです。{大雨|おおあめ}、{雪解|ゆきど}け、{海岸|かいがん}の{嵐|あらし}などが{原因|げんいん}になります。「högvatten」のときは{洪水|こうずい}の{危険|きけん}があります。{反対|はんたい}の{言葉|ことば}は「lågvatten（{低水位|ていすいい}）」です。"
      },
+     "collocations": [
+      "det är högvatten",
+      "högvatten i älven",
+      "risk för högvatten"
+     ],
      "tags": [
       "natur",
       "väder",
@@ -74,9 +87,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i älvar och sjöar",
+     "order": 1
+    },
+    {
+     "id": "s.högvatten.2",
+     "ja": "{満潮|まんちょう}",
+     "defSv": "Den tid när havet står som högst, vid tidvatten.",
+     "defJa": "{潮|しお}の{満|み}ち{引|ひ}きで、{海|うみ}の{水|みず}がいちばん{高|たか}くなるとき。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vid högvatten kommer båtarna in i hamnen.",
+       "ja": "{満潮|まんちょう}のときに、{船|ふね}は{港|みなと}に{入|はい}ってきます。"
+      }
+     ],
+     "labelSv": "tidvatten",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svämma-över",
@@ -103,12 +141,20 @@
       {
        "sv": "Ån svämmade över efter tre dagars regn.",
        "ja": "{三日間|みっかかん}{雨|あめ}が{降|ふ}り{続|つづ}いた{後|あと}、{小川|おがわ}があふれました。"
+      },
+      {
+       "sv": "Jag glömde att stänga kranen, och badkaret svämmade över.",
+       "ja": "{蛇口|じゃぐち}を{閉|し}め{忘|わす}れて、{浴槽|よくそう}からお{湯|ゆ}があふれました。"
       }
      ],
      "explanation": {
-      "sv": "Svämma över betyder att vattnet blir för mycket och rinner ut över kanten. Man säger att en älv, en å eller ett badkar svämmar över. Ordet används också bildligt: hjärtat svämmar över av glädje.",
-      "ja": "「svämma över」は、{水|みず}が{多|おお}くなりすぎて{縁|ふち}からあふれ{出|で}ることです。{川|かわ}や{小川|おがわ}、{浴槽|よくそう}について{使|つか}います。「hjärtat svämmar över av glädje（{喜|よろこ}びで{胸|むね}がいっぱいになる）」のように、たとえとしても{使|つか}います。"
+      "sv": "Svämma över betyder att vattnet blir för mycket och rinner ut över kanten. Man säger att en älv, en å eller ett badkar svämmar över. Om känslor har uttrycket en egen betydelse.",
+      "ja": "「svämma över」は、{水|みず}が{多|おお}くなりすぎて{縁|ふち}からあふれ{出|で}ることです。{川|かわ}や{小川|おがわ}、{浴槽|よくそう}について{使|つか}います。{気持|きも}ちについて{使|つか}うときは、{別|べつ}の{意味|いみ}になります。"
      },
+     "collocations": [
+      "älven svämmar över",
+      "badkaret svämmade över"
+     ],
      "frame": {
       "subject": "Ån"
      },
@@ -119,9 +165,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vatten",
+     "order": 1
+    },
+    {
+     "id": "s.svämma-över.2",
+     "ja": "（{気持|きも}ちで{胸|むね}が）いっぱいになる",
+     "defSv": "Om känslor: bli så starka att man inte kan hålla dem inne.",
+     "defJa": "{気持|きも}ちがとても{強|つよ}くなって、{抑|おさ}えきれなくなる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes hjärta svämmade över av glädje.",
+       "ja": "{彼女|かのじょ}の{胸|むね}は{喜|よろこ}びでいっぱいになりました。"
+      }
+     ],
+     "labelSv": "känslor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.översvämma",
@@ -149,12 +220,21 @@
       {
        "sv": "Älven översvämmade flera gårdar.",
        "ja": "{川|かわ}があふれて、いくつかの{農家|のうか}が{浸水|しんすい}しました。"
+      },
+      {
+       "sv": "Efter regnet var flera vägar översvämmade.",
+       "ja": "{雨|あめ}のあと、いくつもの{道路|どうろ}が{冠水|かんすい}していました。"
       }
      ],
      "explanation": {
       "sv": "Översvämma betyder att vatten täcker mark, vägar eller hus där det inte brukar finnas vatten. Man säger ofta att en väg är översvämmad, eller talar om översvämmade källare. Substantivet är översvämning.",
       "ja": "「översvämma」は、ふだん{水|みず}のない{土地|とち}や{道路|どうろ}、{家|いえ}を{水|みず}が{覆|おお}うことです。「vägen är översvämmad（{道路|どうろ}が{冠水|かんすい}している）」「översvämmade källare（{浸水|しんすい}した{地下室|ちかしつ}）」のように{過去分詞|かこぶんし}でよく{使|つか}います。{名詞|めいし}は「översvämning」です。"
      },
+     "collocations": [
+      "en översvämmad väg",
+      "översvämmade källare",
+      "översvämma åkrarna"
+     ],
      "frame": {
       "subject": "Vattnet",
       "complement": "vägen"
@@ -166,9 +246,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vatten",
+     "order": 1
+    },
+    {
+     "id": "s.översvämma.2",
+     "ja": "（{市場|しじょう}などに）あふれさせる",
+     "defSv": "Fylla något med väldigt många saker, mycket mer än det behövs.",
+     "defJa": "{必要|ひつよう}よりずっと{多|おお}くのもので、ある{場所|ばしょ}をいっぱいにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Billiga varor översvämmar marknaden.",
+       "ja": "{安|やす}い{商品|しょうひん}が{市場|しじょう}にあふれています。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vårflod",
@@ -194,12 +299,21 @@
       {
        "sv": "Vårfloden var stor i år, eftersom det kom mycket snö under vintern.",
        "ja": "{冬|ふゆ}にたくさん{雪|ゆき}が{降|ふ}ったので、{今年|ことし}の{春|はる}の{雪解|ゆきど}け{増水|ぞうすい}は{大|おお}きかったです。"
+      },
+      {
+       "sv": "Under vårfloden är forsen mycket kraftig.",
+       "ja": "{春|はる}の{雪解|ゆきど}け{増水|ぞうすい}のときは、{急流|きゅうりゅう}がとても{激|はげ}しくなります。"
       }
      ],
      "explanation": {
       "sv": "Vårfloden kommer varje vår, när snön i fjällen och skogarna smälter. Då stiger vattnet i älvarna, särskilt i norra Sverige. Om det har kommit mycket snö, eller om det regnar samtidigt, kan vårfloden ge översvämningar.",
       "ja": "「vårflod」は、{毎年|まいとし}{春|はる}に{山|やま}や{森|もり}の{雪|ゆき}が{解|と}けるときに{起|お}こります。{特|とく}にスウェーデン{北部|ほくぶ}で、{川|かわ}の{水位|すいい}が{上|あ}がります。{雪|ゆき}が{多|おお}かった{年|とし}や、{同時|どうじ}に{雨|あめ}が{降|ふ}った{年|とし}には、{洪水|こうずい}になることがあります。"
      },
+     "collocations": [
+      "vårfloden kommer",
+      "en stor vårflod",
+      "under vårfloden"
+     ],
      "tags": [
       "natur",
       "väder",
@@ -209,7 +323,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stå-under-vatten",
@@ -250,7 +368,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.länsa",
@@ -277,12 +399,21 @@
       {
        "sv": "Brandmännen länsade källaren med en stor pump.",
        "ja": "{消防士|しょうぼうし}たちは{大|おお}きなポンプで{地下室|ちかしつ}の{水|みず}をくみ{出|だ}しました。"
+      },
+      {
+       "sv": "Efter regnet fick vi länsa båten med en hink.",
+       "ja": "{雨|あめ}のあと、{私|わたし}たちはバケツでボートの{水|みず}をくみ{出|だ}さなければなりませんでした。"
       }
      ],
      "explanation": {
       "sv": "Länsa betyder att man tar bort vatten som inte ska vara där. Ordet kommer från båtar: man länsar en båt när det har kommit in vatten. Efter en översvämning länsar räddningstjänsten källare och tunnlar.",
       "ja": "「länsa」は、あってはいけない{水|みず}を{取|と}り{除|のぞ}くことです。もとは{船|ふね}の{言葉|ことば}で、{船|ふね}に{入|はい}った{水|みず}をくみ{出|だ}すときに{使|つか}います。{洪水|こうずい}の{後|あと}には、{消防|しょうぼう}が{地下室|ちかしつ}やトンネルの{水|みず}をくみ{出|だ}します。"
      },
+     "collocations": [
+      "länsa båten",
+      "länsa källaren",
+      "länsa med en pump"
+     ],
      "frame": {
       "subject": "Vi",
       "complement": "källaren"
@@ -294,9 +425,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vatten",
+     "order": 1
+    },
+    {
+     "id": "s.länsa.2",
+     "ja": "（{中身|なかみ}を）すっかり{空|から}にする",
+     "defSv": "Ta allt som finns, så att det blir tomt.",
+     "defJa": "そこにあるものを{全部|ぜんぶ}{取|と}って、{空|から}にしてしまう。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen länsade kylskåpet efter skolan.",
+       "ja": "{子|こ}どもたちは{学校|がっこう}のあと、{冷蔵庫|れいぞうこ}の{中|なか}のものを{全部|ぜんぶ}{食|た}べてしまいました。"
+      }
+     ],
+     "labelSv": "tömma",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
