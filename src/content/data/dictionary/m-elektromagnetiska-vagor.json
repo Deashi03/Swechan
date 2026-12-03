@@ -24,6 +24,10 @@
       {
        "sv": "Ljus är en sorts elektromagnetisk våg.",
        "ja": "{光|ひかり}は{電磁波|でんじは}の{一種|いっしゅ}です。"
+      },
+      {
+       "sv": "Alla elektromagnetiska vågor går lika snabbt i vakuum.",
+       "ja": "すべての{電磁波|でんじは}は、{真空|しんくう}の{中|なか}では{同|おな}じ{速|はや}さで{進|すす}みます。"
       }
      ],
      "explanation": {
@@ -36,9 +40,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "elektromagnetiska vågor",
+      "sända ut elektromagnetiska vågor"
+     ],
+     "usageNote": {
+      "sv": "Ljudvågor behöver luft eller vatten för att komma fram, men elektromagnetiska vågor kan gå genom tomma rymden.",
+      "ja": "{音|おと}の{波|なみ}が{伝|つた}わるには{空気|くうき}や{水|みず}が{必要|ひつよう}ですが、{電磁波|でんじは}は{何|なに}もない{宇宙|うちゅう}も{進|すす}めます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.synligt-ljus",
@@ -59,6 +75,10 @@
       {
        "sv": "Synligt ljus är bara en liten del av all strålning.",
        "ja": "{可視光|かしこう}は{放射|ほうしゃ}{全体|ぜんたい}のほんの{一部|いちぶ}にすぎません。"
+      },
+      {
+       "sv": "Ögat är känsligast för det synliga ljus som är grönt och gult.",
+       "ja": "{目|め}は、{可視光|かしこう}のうち{緑|みどり}と{黄色|きいろ}の{光|ひかり}にいちばん{敏感|びんかん}です。"
       }
      ],
      "explanation": {
@@ -71,9 +91,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "det synliga ljuset",
+      "synligt ljus och UV-strålning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värmekamera",
@@ -109,7 +137,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.radiovåg",
@@ -135,6 +167,10 @@
       {
        "sv": "Mobilen skickar och tar emot radiovågor.",
        "ja": "{携帯電話|けいたいでんわ}は{電波|でんぱ}を{送|おく}ったり{受|う}け{取|と}ったりします。"
+      },
+      {
+       "sv": "Radiovågorna från sändaren når långt, även bakom kullar.",
+       "ja": "{送信所|そうしんじょ}からの{電波|でんぱ}は、{丘|おか}の{向|む}こうまで{遠|とお}く{届|とど}きます。"
       }
      ],
      "explanation": {
@@ -147,9 +183,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sända radiovågor",
+      "ta emot radiovågor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sändare",
@@ -175,6 +219,10 @@
       {
        "sv": "Sändaren står på ett högt berg, så att radion hörs långt bort.",
        "ja": "{送信所|そうしんじょ}は{高|たか}い{山|やま}の{上|うえ}にあるので、ラジオが{遠|とお}くまで{聞|き}こえます。"
+      },
+      {
+       "sv": "Under stormen gick sändaren sönder, och radion blev tyst.",
+       "ja": "{嵐|あらし}で{送信所|そうしんじょ}が{壊|こわ}れ、ラジオが{聞|き}こえなくなりました。"
       }
      ],
      "explanation": {
@@ -187,9 +235,45 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "radio",
+     "collocations": [
+      "en sändare för radio och tv",
+      "stänga av sändaren"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.sändare.2",
+     "ja": "{送|おく}り{手|て}、{発信者|はっしんしゃ}",
+     "defSv": "Den som skickar ett meddelande till någon annan.",
+     "defJa": "ほかの{人|ひと}にメッセージを{送|おく}る{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I ett samtal byter sändare och mottagare plats hela tiden.",
+       "ja": "{会話|かいわ}では、{送|おく}り{手|て}と{受|う}け{手|て}がいつも{入|い}れ{替|か}わります。"
+      },
+      {
+       "sv": "Det är viktigt att sändaren skriver tydligt.",
+       "ja": "{送|おく}り{手|て}がはっきり{書|か}くことが{大切|たいせつ}です。"
+      }
+     ],
+     "labelSv": "person",
+     "collocations": [
+      "sändare och mottagare"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.antenn",
@@ -223,9 +307,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "radio",
+     "order": 1
+    },
+    {
+     "id": "s.antenn.2",
+     "ja": "{触角|しょっかく}",
+     "defSv": "En av två långa, tunna delar på huvudet hos en insekt, som den känner med.",
+     "defJa": "{虫|むし}の{頭|あたま}にある{二本|にほん}の{長|なが}くて{細|ほそ}いもので、それで{物|もの}を{感|かん}じる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Fjärilen rörde på sina antenner.",
+       "ja": "チョウが{触角|しょっかく}を{動|うご}かしました。"
+      },
+      {
+       "sv": "Myror känner varandra med antennerna.",
+       "ja": "アリは{触角|しょっかく}でおたがいを{確|たし}かめます。"
+      }
+     ],
+     "labelSv": "djur",
+     "collocations": [
+      "insektens antenner",
+      "långa antenner"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mikrovåg",
@@ -251,11 +368,15 @@
       {
        "sv": "Mikrovågor får vattnet i maten att bli varmt.",
        "ja": "マイクロ{波|は}は{食|た}べ{物|もの}の{中|なか}の{水|みず}を{温|あたた}めます。"
+      },
+      {
+       "sv": "Radarn skickar ut mikrovågor som studsar mot flygplanet.",
+       "ja": "レーダーはマイクロ{波|は}を{出|だ}し、それが{飛行機|ひこうき}に{当|あ}たってはね{返|かえ}ります。"
       }
      ],
      "explanation": {
-      "sv": "Mikrovågor är elektromagnetiska vågor som är ungefär en centimeter till några decimeter långa. I en mikrovågsugn får mikrovågorna vattnet i maten att röra sig, och då blir maten varm. Mikrovågor används också för radar och för att skicka information mellan satelliter och jorden.",
-      "ja": "「mikrovåg（マイクロ{波|は}）」は、{長|なが}さが{約|やく}1センチメートルから{数十|すうじゅう}センチメートルの{電磁波|でんじは}です。{電子|でんし}レンジの{中|なか}では、マイクロ{波|は}が{食|た}べ{物|もの}の{中|なか}の{水|みず}を{動|うご}かし、そのために{食|た}べ{物|もの}が{温|あたた}まります。レーダーや、{人工衛星|じんこうえいせい}と{地上|ちじょう}の{通信|つうしん}にも{使|つか}われます。"
+      "sv": "Mikrovågor är elektromagnetiska vågor som är ungefär en millimeter till några decimeter långa. I en mikrovågsugn får mikrovågorna vattnet i maten att röra sig, och då blir maten varm. Mikrovågor används också för radar och för att skicka information mellan satelliter och jorden.",
+      "ja": "「mikrovåg（マイクロ{波|は}）」は、{長|なが}さが{約|やく}1ミリメートルから{数十|すうじゅう}センチメートルの{電磁波|でんじは}です。{電子|でんし}レンジの{中|なか}では、マイクロ{波|は}が{食|た}べ{物|もの}の{中|なか}の{水|みず}を{動|うご}かし、そのために{食|た}べ{物|もの}が{温|あたた}まります。レーダーや、{人工衛星|じんこうえいせい}と{地上|ちじょう}の{通信|つうしん}にも{使|つか}われます。"
      },
      "tags": [
       "fysik",
@@ -263,9 +384,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "värma med mikrovågor",
+      "mikrovågor och radiovågor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.röntgenstrålning",
@@ -291,6 +420,10 @@
       {
        "sv": "Röntgenstrålning går lättare genom huden än genom skelettet.",
        "ja": "X{線|せん}は{骨|ほね}より{皮膚|ひふ}のほうを{通|とお}りぬけやすいです。"
+      },
+      {
+       "sv": "På flygplatsen används röntgenstrålning för att se vad som finns i väskorna.",
+       "ja": "{空港|くうこう}では、かばんの{中身|なかみ}を{見|み}るためにX{線|せん}が{使|つか}われています。"
       }
      ],
      "explanation": {
@@ -303,9 +436,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli utsatt för röntgenstrålning",
+      "skydda sig mot röntgenstrålning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

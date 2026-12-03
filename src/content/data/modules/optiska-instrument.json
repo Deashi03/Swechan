@@ -1,11 +1,11 @@
 {
  "id": "m.optiska-instrument",
- "contentVersion": 3,
- "updatedAt": "2026-11-19",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-02",
  "titleSv": "Optiska instrument",
  "titleJa": "{光学機器|こうがくきき}",
- "descriptionSv": "Optiska instrument: optik, lupp, mikroskop, objektiv, okular, förstoring, kikare, teleskop, observatorium, periskop, kamera, fotografera, stativ, zooma in, fokusera, bländare, projektor och laser.",
- "descriptionJa": "{光学機器|こうがくきき}：{光学|こうがく}、ルーペ、{顕微鏡|けんびきょう}、{対物|たいぶつ}レンズ、{接眼|せつがん}レンズ、{倍率|ばいりつ}、{双眼鏡|そうがんきょう}、{望遠鏡|ぼうえんきょう}、{天文台|てんもんだい}、{潜望鏡|せんぼうきょう}、カメラ、{写真|しゃしん}を{撮|と}る、{三脚|さんきゃく}、ズームインする、ピントを{合|あ}わせる、{絞|しぼ}り、プロジェクター、レーザー。",
+ "descriptionSv": "Lär dig hur lupp, mikroskop, kikare, teleskop och kamera använder linser, vad objektiv, okular och bländare gör, och varför man aldrig ska titta in i en laser.",
+ "descriptionJa": "ルーペ、{顕微鏡|けんびきょう}、{双眼鏡|そうがんきょう}、{望遠鏡|ぼうえんきょう}、カメラがどのようにレンズを{使|つか}うのか、{対物|たいぶつ}レンズ、{接眼|せつがん}レンズ、{絞|しぼ}りの{働|はたら}き、そしてレーザーを{決|けっ}してのぞきこんではいけない{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
@@ -96,7 +96,7 @@
   "paragraphs": [
    "Elins klass besöker ett museum om optik. Först får de titta i en lupp och sedan i ett mikroskop. Mikroskopet har två sorters linser: objektivet nere vid det man tittar på och okularet uppe vid ögat. Med 400 gångers förstoring ser Elin små djur i en droppe vatten.",
    "Sedan tittar de på apparater som gör saker långt bort större. En kikare har två rör, ett för varje öga. Ett teleskop är ofta mycket större och står i ett observatorium. Med det kan man se stjärnor och planeter. I ett rum finns också ett periskop. Med det kan man se över en hög vägg.",
-   "Elin tycker om att fotografera. Guiden visar en stor kamera på ett stativ. – Om man zoomar in kommer saker långt bort närmare, säger guiden. Men då måste man fokusera noga, annars blir bilden suddig.",
+   "Elin tycker om att fotografera. Guiden visar en stor kamera på ett stativ. – Om man zoomar in ser saker långt bort ut att komma närmare, säger guiden. Men då måste man fokusera noga, annars blir bilden suddig.",
    "Kameran har också en bländare. När det är mörkt blir hålet större, så att mer ljus kommer in. När solen lyser blir hålet mindre. Det fungerar ungefär som det svarta hålet mitt i ögat.",
    "Till sist visar guiden en film med en projektor. Efter filmen får Elin prova en laser. Den ger en smal, röd ljusstråle. – Titta aldrig in i en laser, säger guiden. Den kan skada ögat."
   ],
@@ -166,10 +166,24 @@
    }
   ],
   "factSources": [
-   "Ett ljusmikroskop har objektiv (nära föremålet) och okular (vid ögat); den totala förstoringen är produkten av objektivets och okularets förstoring (t.ex. 40 × 10 = 400 gånger).",
-   "Kamerans bländare öppnas mer i svagt ljus och fungerar ungefär som ögats pupill.",
-   "Laserljus kan skada ögat även från små lasrar.",
-   "Vardagsscen; personen och museet är påhittade."
+   {
+    "text": "Ett ljusmikroskop har objektiv (nära föremålet) och okular (vid ögat); den totala förstoringen är produkten av objektivets och okularets förstoring (t.ex. 40 × 10 = 400 gånger).",
+    "source": "Nationalencyklopedin, uppslaget ”mikroskop”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kamerans bländare öppnas mer i svagt ljus och fungerar ungefär som ögats pupill.",
+    "source": "Nationalencyklopedin, uppslaget ”bländare”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Laserljus kan skada ögat även från små lasrar.",
+    "source": "Strålsäkerhetsmyndigheten, ”Laserpekare”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +194,6 @@
    "När skulle du vilja ha en kikare?",
    "Var har du sett en projektor eller en laser?"
   ]
- }
+ },
+ "standard": 2
 }
