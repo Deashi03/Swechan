@@ -4,7 +4,7 @@
  * med byggnader, ljus, böcker och händer, aldrig med bilder av profeter eller gudar. Orange visar det ordet
  * betyder, grått det som ordet inte är. Bara siffror och tecken; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -46,8 +46,8 @@ export const MANUAL_POLITICS_RELIGION_MOTIFS: Record<string, Svg> = {
   'manr.sunna': all(book(10, 14, 36, 26, '#e3f1e6'), path('M96 14 A12 12 0 1 0 104 34 A9 9 0 1 1 96 14 Z', C.gold, C.ink, 1), ...range(6).map((i) => g(`translate(${24 + i * 14} ${58 + (i % 2) * 8})`, ellipse(0, 0, 3.5, 6, i < 3 ? '#a0673d' : HL, null))), figure({ x: 96, h: 0.5, top: C.green }), arrow(28, 44, 28, 54, C.ink, 1.4)),
   'manr.nirvana': all(rect(0, 0, 120, 120, '#f8f2e4', 0, null), ...range(4).map((i) => circle(60, 60, 14 + i * 12, 'none', i === 0 ? HL : '#e9d9a8', 2)), circle(60, 60, 8, C.white, HL, 2.4), path('M30 100 C40 92 50 92 60 100 C70 92 80 92 90 100', 'none', C.pink, 2)),
   'manr.theravadabuddhism': all(path('M30 108 L44 30 L60 18 L76 30 L90 108 Z', C.gold, C.ink, 1.6), line('M60 18 L60 6', C.ink, 2), ...range(3).map((i) => figure({ x: 30 + i * 30, h: 0.38, top: C.orange })), rect(4, 4, 112, 112, 'none', 6, HL, 2)),
-  'manr.renhet': all(path('M60 14 C46 36 40 50 40 64 C40 80 50 90 60 90 C70 90 80 80 80 64 C80 50 74 36 60 14 Z', '#d6ecf7', '#3b7dd6', 2.4), path('M52 64 C52 72 56 78 62 80', 'none', C.white, 3), ...range(4).map((i) => star(20 + i * 26, 104, 4, C.yellow)), greyed(...range(3).map((i) => circle(96 + i * 6, 30 + i * 8, 2, C.grey, null))), cross(104, 40, HL, 0.6)),
-  'manr.medmänsklighet': all(figure({ x: 34, top: C.green }), figure({ x: 86, h: 0.75, top: C.sky, face: 'neutral' }), path('M48 60 C60 52 70 52 76 60', 'none', C.skin, 6), heart(60, 30, 1.2, HL)),
+  'manr.renhet': all(path('M60 14 C46 36 40 50 40 64 C40 80 50 90 60 90 C70 90 80 80 80 64 C80 50 74 36 60 14 Z', '#d6ecf7', '#3b7dd6', 2.4), path('M52 64 C52 72 56 78 62 80', 'none', C.white, 3), waPulse('manr-renhet-glans', ...range(4).map((i) => star(20 + i * 26, 104, 4, C.yellow))), greyed(...range(3).map((i) => circle(96 + i * 6, 30 + i * 8, 2, C.grey, null))), cross(104, 40, HL, 0.6)),
+  'manr.medmänsklighet': all(figure({ x: 34, top: C.green }), figure({ x: 86, h: 0.75, top: C.sky, face: 'neutral' }), path('M48 60 C60 52 70 52 76 60', 'none', C.skin, 6), waGrow('manr-medmansk-hjarta', heart(60, 30, 1.2, HL))),
   'manr.ödmjuk': all(figure({ x: 34, h: 0.85, top: C.green }), path('M28 50 L40 54', 'none', C.skin, 5), check(34, 14, HL, 0.9), greyed(figure({ x: 86, top: C.grey2 }), path('M78 14 L82 6 L86 12 L90 6 L94 14 Z', C.grey2, C.grey, 1)), cross(106, 20, HL, 0.7)),
   'manr.jiddisch': all(rect(10, 30, 100, 60, '#f4e7c8', 3, C.ink, 1.6), T(60, 64, 'ייִדיש', 22, C.ink), bubble(30, 14, 30, ''), line('M16 76 L104 76', C.brown, 1), rect(6, 26, 108, 68, 'none', 4, HL, 2.4)),
   'manr.bud': all(path('M20 20 C20 10 56 10 56 20 L56 100 L20 100 Z', C.grey2, C.ink, 1.8), path('M64 20 C64 10 100 10 100 20 L100 100 L64 100 Z', C.grey2, C.ink, 1.8), ...range(5).map((i) => all(T(28, 34 + i * 14, String(i + 1), 8, HL), line(`M34 ${31 + i * 14} L50 ${31 + i * 14}`, C.ink, 1.4), T(72, 34 + i * 14, String(i + 6), 8, HL), line(`M80 ${31 + i * 14} L94 ${31 + i * 14}`, C.ink, 1.4))), rect(16, 6, 88, 98, 'none', 6, HL, 2.4)),
