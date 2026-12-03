@@ -521,3 +521,11 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R02-A03, japanska:** まずまずの (*hederlig.2*), {気分|きぶん} (*vid gott mod*)
 - **B6 R02-A03, fakta att kontrollera:** jantelagens nya definition (NE), svensk tillit (WVS/SOM, senaste mätningen), 1177 om KBT, när en internationell sökande får antagningsbesked (lästexten i *Hopp och förväntan*)
 - **B6 R02-A03, beslut behövs:** *m.omedvetna-vanor* (och *m.flygplansinstrument*) lär ut *s.autopilot.1* (flygplanet), men lästexten och bilden `tanke.autopilot` gäller den bildliga *s.autopilot.2*; ID:t är kvar för att bevara användardata. Max och Aiko framställs i äldre lästexter utanför R02-A03 som par eller nära vänner; Max finns inte i `quality/characters.json`.
+
+- **B6 Relationer & familj (R02-A04), svenska:**
+  - nya betydelser och nivåer att granska: *mellannamn* (äldre juridisk betydelse, efternamn före efternamn; i vardagen ett andra förnamn), *adoptera* ett djur som egen betydelse, *pension* (litet hotell, C1, ålderdomligt), *kolik* hos vuxna (B2), *marskalk.3* (C1, förenklad definition)
+  - inte tillagda: *tomte* (dum person), *vagga* som substantiv, *jämställd* (likställd med), *värdesätta* (värdera), *examen* (prov), *sabbatsår* (bibliskt)
+  - förväxlingsord som bara fått synonymlänk med not (ordförrådsspärren): *hektisk*, *veckopeng*, *pensionering*, *visdom*; noten om verbet *viga* struken
+  - namn som inte finns i `quality/characters.json`: Lina, Mika, Max
+- **B6 R02-A04, fakta att kontrollera:** gemensam vårdnad för "de flesta föräldrar" (SCB), kejsarsnittsandelen (omkring 18 procent), kostnadsfri mödrahälsovård i alla regioner, SKKF "omkring åtta av tio kremeras", hemmafruar på 1950-talet (SCB, NE), Japans agaförbud, källrubrikerna "Nordiska museet: Julens traditioner" och "Riksarkivet: Emigration", Isof om "Ja, må du leva"
+- **B6 R02-A04, till andra överämnen:** *Inflyttning och utflyttning* bör använda nya *attraktiv.2* (om plats); *Svängningar* använder *vagga.1* ("vaggar vagnen") där definitionen bara nämner armarna
