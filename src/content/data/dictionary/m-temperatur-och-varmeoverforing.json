@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värmeöverföring",
@@ -61,6 +65,10 @@
       {
        "sv": "Det finns tre sorters värmeöverföring.",
        "ja": "{熱|ねつ}の{伝|つた}わり{方|かた}には{三|みっ}つの{種類|しゅるい}があります。"
+      },
+      {
+       "sv": "Ett tjockt fönster minskar värmeöverföringen från rummet till kylan ute.",
+       "ja": "{厚|あつ}い{窓|まど}は、{部屋|へや}から{寒|さむ}い{外|そと}への{熱|ねつ}の{移動|いどう}を{減|へ}らします。"
       }
      ],
      "explanation": {
@@ -74,9 +82,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "värmeöverföring genom strålning",
+      "minska värmeöverföringen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.strålning",
@@ -102,6 +118,10 @@
       {
        "sv": "Vi känner strålningen från elden fast vi sitter en bit bort.",
        "ja": "{少|すこ}し{離|はな}れて{座|すわ}っていても、{火|ひ}からの{放射|ほうしゃ}を{感|かん}じます。"
+      },
+      {
+       "sv": "Elden värmer oss med sin strålning, fast luften i rummet är kall.",
+       "ja": "{部屋|へや}の{空気|くうき}は{冷|つめ}たくても、{火|ひ}が{放射|ほうしゃ}で{私|わたし}たちを{温|あたた}めてくれます。"
       }
      ],
      "labelSv": "värme och ljus",
@@ -116,7 +136,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "strålning från solen",
+      "värme genom strålning"
+     ]
     },
     {
      "id": "s.strålning.2",
@@ -158,7 +182,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-21"
+    "date": "2026-12-02"
    }
   },
   {
@@ -185,6 +209,10 @@
       {
        "sv": "Genom ledning blir hela skeden varm.",
        "ja": "{伝導|でんどう}によって、スプーン{全体|ぜんたい}が{熱|あつ}くなります。"
+      },
+      {
+       "sv": "Stekpannan blir varm genom ledning från plattan.",
+       "ja": "フライパンは、コンロからの{伝導|でんどう}で{熱|あつ}くなります。"
       }
      ],
      "labelSv": "av värme",
@@ -200,7 +228,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 3
+     "order": 3,
+     "collocations": [
+      "värme genom ledning",
+      "leda värme bra"
+     ]
     },
     {
      "id": "s.ledning.2",
@@ -237,8 +269,31 @@
       "status": "ai-draft"
      },
      "order": 2
+    },
+    {
+     "id": "s.ledning.4",
+     "ja": "リード",
+     "defSv": "Det att vara före de andra i en match.",
+     "defJa": "{試合|しあい}で、{相手|あいて}より{前|まえ}にいること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sverige tog ledningen efter tio minuter.",
+       "ja": "スウェーデンは10{分|ぷん}{後|ご}にリードを{奪|うば}いました。"
+      }
+     ],
+     "labelSv": "i tävling",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 4
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konvektion",
@@ -264,6 +319,10 @@
       {
        "sv": "Konvektion gör att det blir varmast uppe vid taket.",
        "ja": "{対流|たいりゅう}のため、{天井|てんじょう}の{近|ちか}くがいちばん{暖|あたた}かくなります。"
+      },
+      {
+       "sv": "I en kastrull med vatten på spisen sker konvektion: det varma vattnet stiger och det kalla sjunker.",
+       "ja": "コンロにかけた{鍋|なべ}の{水|みず}では{対流|たいりゅう}が{起|お}こり、{温|あたた}かい{水|みず}が{上|あ}がって{冷|つめ}たい{水|みず}が{下|さ}がります。"
       }
      ],
      "explanation": {
@@ -277,9 +336,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "konvektion i luften",
+      "värme genom konvektion"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.absorbera",
@@ -306,6 +373,10 @@
       {
        "sv": "Den svarta tröjan absorberar mer värme än den vita.",
        "ja": "{黒|くろ}いセーターは{白|しろ}いセーターより{多|おお}くの{熱|ねつ}を{吸収|きゅうしゅう}します。"
+      },
+      {
+       "sv": "Havet har absorberat mycket värme under sommaren.",
+       "ja": "{海|うみ}は{夏|なつ}の{間|あいだ}にたくさんの{熱|ねつ}を{吸収|きゅうしゅう}しました。"
       }
      ],
      "explanation": {
@@ -323,9 +394,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ta upp",
+     "order": 1,
+     "collocations": [
+      "absorbera ljus",
+      "absorbera värme",
+      "absorbera vatten"
+     ]
+    },
+    {
+     "id": "s.absorbera.2",
+     "ja": "（{人|ひと}を）{夢中|むちゅう}にさせる",
+     "defSv": "Ta all ens tid och tankar, så att man inte tänker på något annat.",
+     "defJa": "その{人|ひと}の{時間|じかん}と{考|かんが}えをすべて{奪|うば}い、ほかのことを{考|かんが}えられなくする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Arbetet absorberade henne helt.",
+       "ja": "{彼女|かのじょ}は{仕事|しごと}にすっかり{夢中|むちゅう}になっていました。"
+      }
+     ],
+     "labelSv": "ta uppmärksamhet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utvidga-sig",
@@ -352,6 +453,10 @@
       {
        "sv": "Luft utvidgar sig när den blir varm.",
        "ja": "{空気|くうき}は{温|あたた}まると{膨張|ぼうちょう}します。"
+      },
+      {
+       "sv": "Vattnet i flaskan har utvidgat sig i värmen.",
+       "ja": "{暑|あつ}さで、びんの{中|なか}の{水|みず}が{膨張|ぼうちょう}しました。"
       }
      ],
      "explanation": {
@@ -368,9 +473,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "utvidga sig i värmen",
+      "utvidga sig när den värms"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dra-ihop-sig",
@@ -397,6 +510,10 @@
       {
        "sv": "Luften i ballongen drar ihop sig i kylan.",
        "ja": "{寒|さむ}さで{風船|ふうせん}の{中|なか}の{空気|くうき}が{収縮|しゅうしゅく}します。"
+      },
+      {
+       "sv": "När det blev kallt drog sig metallen ihop.",
+       "ja": "{寒|さむ}くなると、{金属|きんぞく}は{収縮|しゅうしゅく}しました。"
       }
      ],
      "explanation": {
@@ -413,9 +530,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "bli mindre",
+     "order": 1,
+     "collocations": [
+      "dra ihop sig i kylan",
+      "muskeln drar ihop sig"
+     ]
+    },
+    {
+     "id": "s.dra-ihop-sig.2",
+     "ja": "（{悪天候|あくてんこう}などが）{近|ちか}づいてくる",
+     "defSv": "Om regn eller åska: börja komma närmare.",
+     "defJa": "{悪|わる}い{天気|てんき}が{近|ちか}づいてくる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det drar ihop sig till åska, vi går hem.",
+       "ja": "{雷|かみなり}が{来|き}そうだから、{家|いえ}に{帰|かえ}ろう。"
+      }
+     ],
+     "labelSv": "närma sig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "usageNote": {
+      "sv": "Man säger det drar ihop sig till regn, åska eller oväder.",
+      "ja": "「det drar ihop sig till regn（{雨|あめ}になりそうだ）」のように、{雨|あめ}や{雷|かみなり}、{嵐|あらし}について{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avkylning",
@@ -441,6 +591,10 @@
       {
        "sv": "På natten sker en snabb avkylning av marken.",
        "ja": "{夜|よる}には{地面|じめん}が{急|きゅう}に{冷|ひ}えます。"
+      },
+      {
+       "sv": "Molnen stoppar avkylningen, så det blir inte så kallt i natt.",
+       "ja": "{雲|くも}が{冷|ひ}え{込|こ}みを{防|ふせ}ぐので、{今夜|こんや}はそれほど{寒|さむ}くなりません。"
       }
      ],
      "explanation": {
@@ -454,9 +608,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "snabb avkylning",
+      "avkylning av marken"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

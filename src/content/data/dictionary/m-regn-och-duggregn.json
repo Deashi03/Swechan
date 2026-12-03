@@ -41,7 +41,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.regn.1"
    }
   },
@@ -90,7 +90,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.regna.1"
    }
   },
@@ -128,7 +128,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.regnig",
@@ -167,7 +171,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.regnväder",
@@ -203,7 +211,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.duggregn",
@@ -239,7 +251,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dugga",
@@ -279,7 +295,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ösregna",
@@ -320,7 +340,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppehåll",
@@ -358,9 +382,56 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Många passar på att gå ut under ett uppehåll, eftersom regnet snart kan börja igen. Ordet hör man också i väderprognoser: Under kvällen blir det uppehåll.",
+      "ja": "やみ{間|ま}はすぐに{終|お}わって、また{雨|あめ}が{降|ふ}り{出|だ}すことが{多|おお}いので、その{間|あいだ}に{外|そと}へ{出|で}る{人|ひと}がよくいます。{天気予報|てんきよほう}でも「Under kvällen blir det uppehåll（{夜|よる}は{雨|あめ}がやむでしょう）」のように{使|つか}います。"
      }
+    },
+    {
+     "id": "s.uppehåll.2",
+     "ja": "{休止|きゅうし}、{中断|ちゅうだん}",
+     "defSv": "En paus i något som man gör, till exempel i arbetet eller i skolan.",
+     "defJa": "{仕事|しごと}や{学校|がっこう}など、している{事|こと}をしばらく{休|やす}むこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon gör ett uppehåll i jobbet och reser i ett år.",
+       "ja": "{彼女|かのじょ}は{仕事|しごと}を{休|やす}んで、1{年間|ねんかん}{旅行|りょこう}します。"
+      }
+     ],
+     "labelSv": "paus",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.uppehåll.3",
+     "ja": "{滞在|たいざい}",
+     "defSv": "En tid när man stannar på en plats, till exempel på en resa.",
+     "defJa": "{旅行|りょこう}などで、ある{場所|ばしょ}にしばらくいること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Under vårt uppehåll i Rom bodde vi på ett litet hotell.",
+       "ja": "ローマに{滞在|たいざい}している{間|あいだ}、{私|わたし}たちは{小|ちい}さなホテルに{泊|と}まりました。"
+      }
+     ],
+     "labelSv": "vistelse",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.genomblöt",
@@ -395,7 +466,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.regnbåge",
@@ -429,9 +504,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "på himlen",
+     "order": 1
+    },
+    {
+     "id": "s.regnbåge.2",
+     "ja": "ニジマス",
+     "defSv": "En sorts fisk med en rosa rand längs sidan.",
+     "defJa": "{体|からだ}の{横|よこ}にピンク{色|いろ}の{筋|すじ}がある{魚|さかな}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han fick en stor regnbåge i sjön.",
+       "ja": "{彼|かれ}は{湖|みずうみ}で{大|おお}きなニジマスを{釣|つ}りました。"
+      }
+     ],
+     "labelSv": "fisk",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smattra",
@@ -458,6 +558,10 @@
       {
        "sv": "Regnet smattrade mot fönstret hela natten.",
        "ja": "{一晩中|ひとばんじゅう}、{雨|あめ}が{窓|まど}にぱらぱらと{当|あ}たっていました。"
+      },
+      {
+       "sv": "Vi låg i tältet och lyssnade på regnet som smattrar mot duken.",
+       "ja": "{私|わたし}たちはテントの{中|なか}で{横|よこ}になって、{布|ぬの}にぱらぱらと{当|あ}たる{雨|あめ}の{音|おと}を{聞|き}いていました。"
       }
      ],
      "explanation": {
@@ -473,9 +577,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "regnet smattrar mot taket",
+      "smattra mot fönstret"
+     ],
+     "usageNote": {
+      "sv": "Ordet används också om andra snabba ljud, till exempel från en gammal skrivmaskin.",
+      "ja": "ほかの{速|はや}く{続|つづ}く{音|おと}、たとえば{古|ふる}いタイプライターの{音|おと}にも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

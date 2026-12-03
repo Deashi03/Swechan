@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Luftfuktighet",
  "titleJa": "{湿度|しつど}",
- "descriptionSv": "Luftfuktighet: luftfuktighet, fukt, avdunsta, avdunstning, kondensera, kondensation, mättad, relativ luftfuktighet, daggpunkt, dagg, imma, svalna, hygrometer, svettas och avfuktare.",
- "descriptionJa": "{湿度|しつど}：{湿度|しつど}、{湿気|しっけ}、{蒸発|じょうはつ}する、{蒸発|じょうはつ}、{凝結|ぎょうけつ}する、{凝結|ぎょうけつ}、{飽和|ほうわ}した、{相対湿度|そうたいしつど}、{露点|ろてん}、{露|つゆ}、くもり、{冷|さ}める、{湿度計|しつどけい}、{汗|あせ}をかく、{除湿機|じょしつき}。",
+ "descriptionSv": "Lär dig hur temperaturen avgör hur mycket vatten luften kan hålla, hur man mäter och beskriver fukten i luften och varför glasögon och fönster ibland blir vita.",
+ "descriptionJa": "{気温|きおん}によって{空気|くうき}がふくめる{水|みず}の{量|りょう}がどう{変|か}わるか、{空気|くうき}の{湿|しめ}り{気|け}をどうはかって{表|あらわ}すか、そしてめがねや{窓|まど}がなぜときどき{白|しろ}くくもるのかを{学|まな}びます。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
@@ -155,9 +155,24 @@
    }
   ],
   "factSources": [
-   "Mättnadsånghalten är cirka 9,4 g/m³ vid 10 °C, 17,3 g/m³ vid 20 °C och 30,4 g/m³ vid 30 °C (SMHI Kunskapsbanken, ”Luftfuktighet”; Britannica, ”humidity”).",
-   "Relativ luftfuktighet anger ånghalten i procent av mättnadsånghalten; vid 100 % är luften mättad och kondensation sker när temperaturen sjunker under daggpunkten (SMHI Kunskapsbanken, ”Daggpunkt”; NOAA National Weather Service, ”Dew point”).",
-   "Inomhusluften i nordiska bostäder har vintertid ofta låg relativ luftfuktighet, omkring 20–30 % (Folkhälsomyndigheten, ”Allmänna råd om temperatur inomhus” och ”Fukt och mikroorganismer”)."
+   {
+    "text": "En kubikmeter luft kan som mest hålla ungefär 9,4 g vattenånga vid 10 °C, 17,3 g vid 20 °C och 30,4 g vid 30 °C.",
+    "source": "Encyclopaedia Britannica, ”humidity”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Relativ luftfuktighet anger hur mycket vattenånga luften har i procent av det den som mest kan hålla. Vid 100 % är luften mättad, och om den kyls under daggpunkten kondenserar vattenångan.",
+    "source": "SMHI Kunskapsbanken, ”Olika mått på luftfuktighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "När kall uteluft värms upp inomhus sjunker den relativa luftfuktigheten. Därför är inomhusluften ofta torr på vintern.",
+    "source": "SMHI Kunskapsbanken, ”Olika mått på luftfuktighet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -168,5 +183,6 @@
    "Hur är luftfuktigheten där du kommer ifrån, jämfört med Sverige?",
    "Vad gör du när luften inomhus är för torr?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -41,7 +41,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.blåsa.2",
@@ -58,12 +59,33 @@
      "labelSv": "med munnen",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.blåsa.3",
+     "ja": "（{人|ひと}を）だます",
+     "defSv": "Lura någon, ofta på pengar.",
+     "defJa": "{人|ひと}をだます。お{金|かね}についてよく{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han blev blåst på tusen kronor.",
+       "ja": "{彼|かれ}は1000クローナをだまし{取|と}られました。"
+      }
+     ],
+     "labelSv": "lura",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3,
+     "register": "informal"
     }
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.blåsa.1"
    }
   },
@@ -105,7 +127,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blåsig",
@@ -144,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bris",
@@ -184,7 +214,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vindby",
@@ -220,7 +254,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vindstyrka",
@@ -256,7 +294,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mojna",
@@ -283,6 +325,10 @@
       {
        "sv": "Vinden mojnade framåt kvällen.",
        "ja": "{夕方|ゆうがた}になって{風|かぜ}が{収|おさ}まりました。"
+      },
+      {
+       "sv": "Det har mojnat nu, så vi kan gå ut med båten.",
+       "ja": "{風|かぜ}が{収|おさ}まったので、ボートで{出|で}かけられます。"
       }
      ],
      "explanation": {
@@ -298,9 +344,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vinden mojnar",
+      "mojna framåt kvällen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.friska-i",
@@ -327,6 +381,10 @@
       {
        "sv": "På eftermiddagen friskar vinden i.",
        "ja": "{午後|ごご}には{風|かぜ}が{強|つよ}まります。"
+      },
+      {
+       "sv": "Under natten friskade det i från väster.",
+       "ja": "{夜|よる}の{間|あいだ}に、{西|にし}からの{風|かぜ}が{強|つよ}まりました。"
       }
      ],
      "explanation": {
@@ -342,9 +400,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vinden friskar i",
+      "friskande vindar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vindstilla",
@@ -378,9 +444,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "När det är vindstilla rör sig inga löv, och en sjö kan bli blank som en spegel. Man säger det är vindstilla. Motsatsen är blåsigt.",
+      "ja": "{風|かぜ}がないと{葉|は}は{少|すこ}しも{動|うご}かず、{湖|みずうみ}は{鏡|かがみ}のように{平|たい}らになります。「det är vindstilla（{風|かぜ}がない）」と{言|い}います。{反対|はんたい}は「blåsigt（{風|かぜ}が{強|つよ}い）」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.motvind",
@@ -417,9 +491,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vind",
+     "order": 1
+    },
+    {
+     "id": "s.motvind.2",
+     "ja": "{逆風|ぎゃくふう}、{不利|ふり}な{状況|じょうきょう}",
+     "defSv": "När det går dåligt och mycket är emot en.",
+     "defJa": "うまくいかず、いろいろなことが{自分|じぶん}に{不利|ふり}になっている{状態|じょうたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget har haft motvind hela året.",
+       "ja": "そのチームは{一年中|いちねんじゅう}{逆風|ぎゃくふう}の{中|なか}にいます。"
+      }
+     ],
+     "labelSv": "svårigheter",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medvind",
@@ -456,9 +555,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vind",
+     "order": 1
+    },
+    {
+     "id": "s.medvind.2",
+     "ja": "{追|お}い{風|かぜ}、{順調|じゅんちょう}な{状況|じょうきょう}",
+     "defSv": "När det går bra och mycket hjälper en framåt.",
+     "defJa": "うまくいっていて、いろいろなことが{前|まえ}に{進|すす}む{助|たす}けになっている{状態|じょうたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Företaget har medvind just nu.",
+       "ja": "その{会社|かいしゃ}は{今|いま}、{追|お}い{風|かぜ}に{乗|の}っています。"
+      }
+     ],
+     "labelSv": "framgång",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fladdra",
@@ -497,7 +621,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.fladdra.2",
@@ -519,9 +644,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.fladdra.3",
+     "ja": "（{炎|ほのお}が）{揺|ゆ}らめく",
+     "defSv": "Om elden i ett ljus: röra sig snabbt hit och dit.",
+     "defJa": "ろうそくなどの{火|ひ}が、{速|はや}くあちこちに{揺|ゆ}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ljuset fladdrade när någon öppnade dörren.",
+       "ja": "{誰|だれ}かがドアを{開|あ}けると、ろうそくの{火|ひ}が{揺|ゆ}らめきました。"
+      }
+     ],
+     "labelSv": "om eld",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.drake",
@@ -583,7 +732,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.drake.2"
    }
   },
@@ -619,9 +768,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "på taket",
+     "order": 1
+    },
+    {
+     "id": "s.vindflöjel.2",
+     "ja": "{風見鶏|かざみどり}のような{人|ひと}",
+     "defSv": "En person som ofta ändrar vad han eller hon tycker, efter vad andra tycker.",
+     "defJa": "ほかの{人|ひと}の{考|かんが}えに{合|あ}わせて、{自分|じぶん}の{意見|いけん}をよく{変|か}える{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ingen litar på honom, han är en vindflöjel.",
+       "ja": "{誰|だれ}も{彼|かれ}を{信用|しんよう}していません。{彼|かれ}は{風見鶏|かざみどり}のような{人|ひと}です。"
+      }
+     ],
+     "labelSv": "person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
