@@ -11,7 +11,7 @@
  * that lacks the property. Predators and prey are shown with restraint: no blood, no wounds. Digits only; no
  * words, no letters, no brands, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waIn, waPulse, waSway, type Svg } from './kit';
 import { HL } from './people';
 
 // ── Palette ──────────────────────────────────────────────────────────
@@ -806,10 +806,10 @@ export const MAMMAL_MOTIFS: Record<string, Svg> = {
   'dagg.kronhjort': all(meadow(), pine(106, 90, 1.2), at(50, 106, 0.88, redDeer())),
   'dagg.dovhjort': all(meadow(), birch(104, 90, 1.1), at(54, 106, 1.05, fallowDeer())),
   'dagg.ren-djur': all(winter(), path('M4 72 L36 46 L60 66 L92 40 L116 60 L116 90 L4 90 Z', '#c6ced8', C.ink, 1), at(54, 106, 0.95, reindeer())),
-  'dagg.fälla.2': all(winter(), at(42, 104, 0.85, moose({ antlers: false })), at(104, 104, 0.9, path('M0 0 C-8 -2 -14 -8 -14 -16 L-10 -12 L-9 -19 L-6 -13 L-4 -20 L-2 -13 L1 -18 L2 -10 C4 -6 4 -2 2 0 Z', '#e6d8b8', C.ink, 1.3)), arrow(78, 42, 96, 84, HL, 2.6)),
-  'dagg.idissla': all(meadow(), at(54, 106, 0.95, cow()), path('M50 84 C44 72 48 62 56 60 C62 58 70 62 74 68', 'none', HL, 2.4), path('M76 71 L68 67 L74 63 Z', HL, HL, 1),
+  'dagg.fälla.2': all(winter(), at(42, 104, 0.85, moose({ antlers: false })), waIn('dagg-falla', -26, -56, at(104, 104, 0.9, path('M0 0 C-8 -2 -14 -8 -14 -16 L-10 -12 L-9 -19 L-6 -13 L-4 -20 L-2 -13 L1 -18 L2 -10 C4 -6 4 -2 2 0 Z', '#e6d8b8', C.ink, 1.3))), waIn('dagg-falla-pil', -8, -18, arrow(78, 42, 96, 84, HL, 2.6))),
+  'dagg.idissla': all(meadow(), at(54, 106, 0.95, cow()), waIn('dagg-idissla', -6, 14, path('M50 84 C44 72 48 62 56 60 C62 58 70 62 74 68', 'none', HL, 2.4), path('M76 71 L68 67 L74 63 Z', HL, HL, 1)),
     at(96, 34, 1, ellipse(0, 0, 9, 6, '#e9b8a8', C.ink, 1), ellipse(11, 2, 5, 5, '#e9b8a8', C.ink, 1), ellipse(-2, 10, 6, 4, '#e9b8a8', C.ink, 1), ellipse(10, 11, 5, 4, '#e9b8a8', C.ink, 1)), num(96, 58, '4', 10)),
-  'dagg.beta': all(meadow(), at(36, 106, 0.6, g('rotate(8)', cow())), at(88, 104, 1.1, g('rotate(12)', sheep())), grassTufts(108, [16, 50, 62, 104], FOREST)),
+  'dagg.beta': all(meadow(), at(36, 106, 0.6, waSway('dagg-beta-ko', 2.5, g('rotate(8)', cow()))), at(88, 104, 1.1, waSway('dagg-beta-far', 3, g('rotate(12)', sheep()))), grassTufts(108, [16, 50, 62, 104], FOREST)),
   'dagg.tjur': all(meadow(), line('M4 84 L116 84', C.brown, 2), at(58, 106, 1.0, bull())),
   'dagg.vildsvin': all(forest(), at(58, 104, 1.4, boar())),
   'dagg.tryne': all(bg('#efe6d8'), field(92, '#b59a6a'), at(52, 106, 1.5, boar()), ring(110, 82, 8)),
@@ -863,12 +863,12 @@ export const MAMMAL_MOTIFS: Record<string, Svg> = {
   'dagg.unge': all(meadow(), at(46, 102, 0.8, fox({ grey: true })), at(94, 106, 0.45, fox()), ring(98, 96, 14)),
   'dagg.föröka-sig': all(bg('#f2ede2'), line('M38 14 L38 78 M78 14 L78 78', C.grey2, 1, '3 3'),
     at(22, 40, 0.42, mouse()), atf(22, 56, 0.42, mouse()),
-    ...[[58, 26], [58, 40], [58, 54], [58, 68]].map(([x, y], k) => (k % 2 ? atf(x!, y!, 0.36, mouse()) : at(x!, y!, 0.36, mouse()))),
-    ...range(12).map((k) => (k % 2 ? atf(88 + (k % 2) * 16, 20 + Math.floor(k / 2) * 10, 0.3, mouse()) : at(88 + (k % 2) * 16, 20 + Math.floor(k / 2) * 10, 0.3, mouse()))),
+    moving('dagg-foroka-2', '0%,25%{opacity:0}45%,100%{opacity:1}', { dur: 3.6 }, ...[[58, 26], [58, 40], [58, 54], [58, 68]].map(([x, y], k) => (k % 2 ? atf(x!, y!, 0.36, mouse()) : at(x!, y!, 0.36, mouse())))),
+    moving('dagg-foroka-3', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, ...range(12).map((k) => (k % 2 ? atf(88 + (k % 2) * 16, 20 + Math.floor(k / 2) * 10, 0.3, mouse()) : at(88 + (k % 2) * 16, 20 + Math.floor(k / 2) * 10, 0.3, mouse())))),
     arrow(30, 82, 46, 82, HL, 2.4), arrow(70, 82, 86, 82, HL, 2.4),
     line('M8 108 L112 108', C.ink, 1.4), rect(14, 100, 16, 8, HL, 1, C.ink, 1), rect(50, 92, 16, 16, HL, 1, C.ink, 1), rect(90, 86, 16, 22, HL, 1, C.ink, 1),
     num(22, 98, '2', 8), num(58, 90, '4', 8), num(98, 84, '12', 8)),
-  'dagg.para-sig': all(forest(), at(38, 106, 0.55, redDeer()), atf(86, 106, 0.55, redDeer({ antlers: false, col: '#a8673e' })), heartS(62, 40, 1.4)),
+  'dagg.para-sig': all(forest(), moving('dagg-para-v', '0%{transform:translate(-8px,0)}55%,100%{transform:translate(0,0)}', { dur: 2.8 }, at(38, 106, 0.55, redDeer())), moving('dagg-para-h', '0%{transform:translate(8px,0)}55%,100%{transform:translate(0,0)}', { dur: 2.8 }, atf(86, 106, 0.55, redDeer({ antlers: false, col: '#a8673e' }))), waPulse('dagg-para-hjarta', heartS(62, 40, 1.4))),
   'dagg.parningstid': all(bg('#f2ede2'),
     ...range(12).map((i) => all(rect(6 + i * 9, 10, 8, 14, i === 8 || i === 9 ? '#f6c98a' : '#e4e6e9', 1.5, i === 8 || i === 9 ? C.ink : GREY2, 0.9), num(10 + i * 9, 20.5, String(i + 1), i < 9 ? 6 : 5, i === 8 || i === 9 ? C.ink : GREY2))),
     rect(77, 8, 20, 18, 'none', 2, HL, 2.4), path('M80 26 L40 40 M94 26 L110 40', 'none', HL, 1.6),
@@ -882,7 +882,7 @@ export const MAMMAL_MOTIFS: Record<string, Svg> = {
   'dagg.kid': all(meadow(), at(58, 104, 1.1, path('M-24 -2 C-26 -14 -10 -18 2 -16 C12 -15 16 -10 16 -6 L14 0 L-22 0 Z', '#c07a45', C.ink, 1.6), path('M10 -14 C12 -24 22 -28 28 -24 L34 -18 C35 -16 33 -14 30 -15 L22 -14 Z', '#c07a45', C.ink, 1.6), path('M16 -24 C12 -32 14 -34 18 -28 Z M22 -26 C24 -34 28 -34 26 -26 Z', '#c07a45', C.ink, 1.2),
     ...[[-16, -10], [-10, -12], [-4, -11], [2, -12], [-13, -6], [-6, -6], [1, -6], [8, -9]].map(([x, y]) => circle(x!, y!, 1.3, '#f6efe0', null)), eye(24, -22, 1.3), circle(34, -17, 1.2, C.ink, null)), grassTufts(104, [12, 26, 92, 104], FOREST)),
   'dagg.kalv.3': all(forest(), at(42, 106, 0.6, moose({ antlers: false })), at(94, 106, 0.38, moose({ antlers: false, col: '#8a6040' })), ring(96, 88, 18)),
-  'dagg.dia': all(meadow(), at(46, 104, 1.05, goat()), atf(66, 104, 0.6, goat({ col: '#d9cdb8' })), oval(54, 82, 14, 10)),
+  'dagg.dia': all(meadow(), at(46, 104, 1.05, goat()), waBob('dagg-dia', 1.5, atf(66, 104, 0.6, goat({ col: '#d9cdb8' }))), oval(54, 82, 14, 10)),
   'dagg.spene': all(meadow(), at(56, 104, 1.4, pig()), ...[-12, -6, 0, 6].map((x) => circle(56 + x * 1.4, 90, 1.6, '#d77a7a', C.ink, 0.8)), oval(54, 90, 15, 5)),
   'dagg.lya': all(bg(), field(56, GRASS), path('M4 56 C30 40 80 36 116 50 L116 112 L4 112 Z', '#9a7a52', C.ink, 1.2), ellipse(64, 86, 20, 14, '#2e2219', C.ink, 1.2),
     at(46, 104, 0.55, fox({ col: '#d07a40' })), atf(82, 102, 0.5, fox({ col: '#d07a40' })), pine(20, 48, 1), oval(64, 86, 24, 17)),

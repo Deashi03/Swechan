@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ordet betyder ungefär ”djur som dricker mjölk”: ungarna dricker mjölk från sin mamma. Människan, hunden och katten är däggdjur, men fåglar och fiskar är det inte.",
+      "ja": "「däggdjur」は、だいたい「お{乳|ちち}を{飲|の}む{動物|どうぶつ}」という{意味|いみ}です。{子|こ}どもは{母親|ははおや}のお{乳|ちち}を{飲|の}んで{育|そだ}ちます。{人間|にんげん}、イヌ、ネコは{哺乳類|ほにゅうるい}ですが、{鳥|とり}や{魚|さかな}はちがいます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.art",
@@ -70,9 +78,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "djur och växter",
+     "order": 1,
+     "explanation": {
+      "sv": "Djur av samma art kan få ungar tillsammans, och de ungarna kan sedan också få ungar. En hund och en katt kan inte få ungar tillsammans, eftersom de är olika arter.",
+      "ja": "{同|おな}じ{種|しゅ}の{動物|どうぶつ}どうしは{子|こ}どもをつくることができ、その{子|こ}どももまた{子|こ}どもをつくれます。イヌとネコは{別|べつ}の{種|しゅ}なので、いっしょに{子|こ}どもをつくることはできません。"
      }
+    },
+    {
+     "id": "s.art.2",
+     "ja": "（{物事|ものごと}の）{種類|しゅるい}",
+     "defSv": "Vilken sort något är. Ordet används mest i formell text.",
+     "defJa": "ものごとがどんな{種類|しゅるい}か。おもにかたい{文章|ぶんしょう}で{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Problemen var av samma art som förra året.",
+       "ja": "{問題|もんだい}は{去年|きょねん}と{同|おな}じ{種類|しゅるい}のものでした。"
+      }
+     ],
+     "labelSv": "sort",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.älg",
@@ -109,7 +146,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rådjur",
@@ -146,7 +187,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räv",
@@ -181,9 +226,38 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "djur",
+     "order": 1
+    },
+    {
+     "id": "s.räv.2",
+     "ja": "ずる{賢|がしこ}い{人|ひと}",
+     "defSv": "En person som tänker snabbt och är bra på att lura andra. Man säger ofta en gammal räv.",
+     "defJa": "{頭|あたま}の{回転|かいてん}が{速|はや}く、{人|ひと}をうまくだますのが{上手|じょうず}な{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är en riktig räv när han gör affärer.",
+       "ja": "{彼|かれ}は{商売|しょうばい}となると{本当|ほんとう}にずる{賢|がしこ}いです。"
+      }
+     ],
+     "labelSv": "smart person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "usageNote": {
+      "sv": "Man säger ofta en gammal räv.",
+      "ja": "「en gammal räv（{古|ふる}ギツネ）」とよく{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ekorre",
@@ -220,7 +294,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hare",
@@ -255,9 +333,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "djur",
+     "order": 1
+    },
+    {
+     "id": "s.hare.2",
+     "ja": "ペースメーカー",
+     "defSv": "En person som springer först i början av ett lopp och håller uppe farten åt de andra.",
+     "defJa": "レースの{初|はじ}めに{先頭|せんとう}を{走|はし}って、ほかの{選手|せんしゅ}のためにペースを{作|つく}るランナー。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Haren sprang först de första fem kilometerna.",
+       "ja": "ペースメーカーは{最初|さいしょ}の5キロを{先頭|せんとう}で{走|はし}りました。"
+      }
+     ],
+     "labelSv": "i löpning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.igelkott",
@@ -294,7 +397,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grävling",
@@ -331,7 +438,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.björn",
@@ -368,7 +479,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bäver",
@@ -405,7 +520,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utter",
@@ -442,7 +561,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mård",
@@ -479,7 +602,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vilt",
@@ -505,6 +632,10 @@
       {
        "sv": "Var försiktig, det finns mycket vilt i området.",
        "ja": "{気|き}をつけてください。この{辺|あた}りには{野生動物|やせいどうぶつ}がたくさんいます。"
+      },
+      {
+       "sv": "På hösten är viltet extra aktivt i skymningen.",
+       "ja": "{秋|あき}には、{夕暮|ゆうぐ}れどきに{野生動物|やせいどうぶつ}がとくに{活発|かっぱつ}に{動|うご}きます。"
       }
      ],
      "explanation": {
@@ -518,9 +649,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "djur",
+     "order": 1,
+     "collocations": [
+      "mycket vilt",
+      "varning för vilt",
+      "jaga vilt"
+     ]
+    },
+    {
+     "id": "s.vilt.2",
+     "ja": "（{野生動物|やせいどうぶつ}の）{肉|にく}",
+     "defSv": "Kött från vilda djur, till exempel älg, rådjur och vildsvin.",
+     "defJa": "ヘラジカ、ノロジカ、イノシシなど、{野生|やせい}の{動物|どうぶつ}の{肉|にく}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Till middag åt vi vilt med potatis och lingon.",
+       "ja": "{夕食|ゆうしょく}には、ジャガイモとコケモモを{添|そ}えた{野生動物|やせいどうぶつ}の{肉|にく}を{食|た}べました。"
+      }
+     ],
+     "labelSv": "kött",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.viltolycka",
@@ -546,6 +707,10 @@
       {
        "sv": "Om du råkar ut för en viltolycka måste du ringa polisen.",
        "ja": "{野生動物|やせいどうぶつ}との{事故|じこ}にあったら、{警察|けいさつ}に{電話|でんわ}しなければなりません。"
+      },
+      {
+       "sv": "Antalet viltolyckor ökar på hösten.",
+       "ja": "{秋|あき}になると、{野生動物|やせいどうぶつ}との{事故|じこ}が{増|ふ}えます。"
       }
      ],
      "explanation": {
@@ -559,9 +724,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "råka ut för en viltolycka",
+      "anmäla en viltolycka",
+      "märka ut platsen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.viltstängsel",
@@ -587,6 +761,10 @@
       {
        "sv": "Längs motorvägen finns ett viltstängsel.",
        "ja": "{高速道路|こうそくどうろ}に{沿|そ}って{野生動物|やせいどうぶつ}よけの{柵|さく}があります。"
+      },
+      {
+       "sv": "Älgen hade tagit sig in genom ett hål i viltstängslet.",
+       "ja": "ヘラジカは{柵|さく}の{穴|あな}から{中|なか}に{入|はい}ってしまっていました。"
       }
      ],
      "explanation": {
@@ -600,9 +778,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sätta upp ett viltstängsel",
+      "längs viltstängslet",
+      "hål i viltstängslet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
