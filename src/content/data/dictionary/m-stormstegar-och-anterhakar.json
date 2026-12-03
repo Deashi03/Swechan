@@ -24,7 +24,15 @@
       {
        "sv": "Soldaterna reste stormstegar mot muren.",
        "ja": "{兵士|へいし}たちは{城壁|じょうへき}に{攻城|こうじょう}ばしごを{立|た}てかけました。"
+      },
+      {
+       "sv": "Försvararna stötte bort stormstegarna från muren.",
+       "ja": "{守|まも}る{側|がわ}は{攻城|こうじょう}ばしごを{壁|かべ}から{押|お}しのけました。"
       }
+     ],
+     "collocations": [
+      "resa stormstegar",
+      "klättra uppför stormstegen"
      ],
      "explanation": {
       "sv": "En stormstege är en mycket lång stege som angriparna bär fram och ställer mot muren vid en belägring. Sedan klättrar soldaterna upp för att komma över muren. Ordet är satt ihop av storma (anfalla) och stege. När man anfaller en mur på det här sättet säger man att man stormar den.",
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hake",
@@ -67,6 +79,7 @@
        "ja": "{彼|かれ}はかぎをドアのそばの{鉤|かぎ}にかけました。"
       }
      ],
+     "labelSv": "av metall",
      "tags": [
       "historia",
       "krig",
@@ -75,8 +88,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.hake.2",
+     "ja": "（{隠|かく}れた）{問題点|もんだいてん}、{落|お}とし{穴|あな}",
+     "defSv": "Ett problem eller en nackdel som man inte ser direkt.",
+     "defJa": "すぐには{見|み}えない{問題|もんだい}や{欠点|けってん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Priset är lågt, men det finns en hake.",
+       "ja": "{値段|ねだん}は{安|やす}いですが、{落|お}とし{穴|あな}があります。"
+      }
+     ],
+     "labelSv": "problem",
+     "level": "B2",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.änterhake",
@@ -102,7 +140,15 @@
       {
        "sv": "Med änterhakar klättrade de upp för den höga muren.",
        "ja": "かぎ{縄|なわ}を{使|つか}って、{彼|かれ}らは{高|たか}い{壁|かべ}を{登|のぼ}りました。"
+      },
+      {
+       "sv": "Sjörövarna kastade änterhakar mot fartyget.",
+       "ja": "{海賊|かいぞく}たちは{船|ふね}にかぎ{縄|なわ}を{投|な}げました。"
       }
+     ],
+     "collocations": [
+      "kasta en änterhake",
+      "en änterhake på ett rep"
      ],
      "explanation": {
       "sv": "En änterhake är en hake av järn med flera spetsar som sitter på ett rep. Man kastar upp den så att den fastnar i muren eller i kanten, och sedan kan man klättra upp för repet. Haken använde man både när man stormade murar och när man ville ta sig upp på en stor båt.",
@@ -117,7 +163,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lina",
@@ -145,6 +195,7 @@
        "ja": "{彼|かれ}らは{壁|かべ}から{垂|た}れ{下|さ}がった{綱|つな}を{登|のぼ}りました。"
       }
      ],
+     "labelSv": "rep",
      "tags": [
       "historia",
       "krig",
@@ -153,8 +204,37 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.lina.2",
+     "ja": "（{政治|せいじ}などの）{方針|ほうしん}、{路線|ろせん}",
+     "defSv": "Ett sätt att tänka eller göra i en viss fråga, till exempel hos en regering eller ett parti.",
+     "defJa": "ある{問題|もんだい}についての{考|かんが}え{方|かた}や{行動|こうどう}の{仕方|しかた}。{政府|せいふ}や{政党|せいとう}について{言|い}うことが{多|おお}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Regeringen håller en hård lina i frågan.",
+       "ja": "{政府|せいふ}はその{問題|もんだい}で{強硬|きょうこう}な{路線|ろせん}をとっています。"
+      }
+     ],
+     "labelSv": "sätt att tänka",
+     "level": "C1",
+     "collocations": [
+      "hålla en hård lina",
+      "följa partiets lina"
+     ],
+     "tags": [
+      "politik"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.haka-fast",
@@ -182,7 +262,15 @@
       {
        "sv": "Han hakade fast repet i muren.",
        "ja": "{彼|かれ}は{縄|なわ}を{壁|かべ}に{引|ひ}っかけました。"
+      },
+      {
+       "sv": "Hennes tröja hakade fast i en spik.",
+       "ja": "{彼女|かのじょ}のセーターが{釘|くぎ}に{引|ひ}っかかりました。"
       }
+     ],
+     "collocations": [
+      "haka fast repet",
+      "haka fast i kanten"
      ],
      "explanation": {
       "sv": "Att haka fast något betyder att man fäster det med en hake eller en krok, så att det hänger kvar. Man kan haka fast en lina, en stege eller en dörr.",
@@ -201,7 +289,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klänga",
@@ -228,7 +320,15 @@
       {
        "sv": "Soldaterna klängde uppför stegen.",
        "ja": "{兵士|へいし}たちははしごをよじ{登|のぼ}りました。"
+      },
+      {
+       "sv": "Barnet klängde på sin pappa hela kvällen.",
+       "ja": "その{子|こ}は{一晩中|ひとばんじゅう}お{父|とう}さんにしがみついていました。"
       }
+     ],
+     "collocations": [
+      "klänga uppför muren",
+      "klänga på någon"
      ],
      "explanation": {
       "sv": "Att klänga betyder att klättra uppåt medan man håller fast hårt, lite som ett barn som klänger på en förälder. Man klänger uppför en mur, en stege eller ett träd. Ordet låter mer tungt och jobbigt än att bara klättra.",
@@ -246,7 +346,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bestiga",
@@ -273,7 +377,15 @@
       {
        "sv": "Den förste som besteg muren fick en belöning.",
        "ja": "{最初|さいしょ}に{城壁|じょうへき}を{登|のぼ}りきった{者|もの}は{褒美|ほうび}をもらいました。"
+      },
+      {
+       "sv": "De besteg berget på tre dagar.",
+       "ja": "{彼|かれ}らは{三日|みっか}でその{山|やま}に{登|のぼ}りました。"
       }
+     ],
+     "collocations": [
+      "bestiga ett berg",
+      "bestiga tronen"
      ],
      "explanation": {
       "sv": "Att bestiga något betyder att klättra upp till toppen, ofta av något stort som ett berg eller en mur. Man bestiger ett berg, en topp eller en vägg. Ordet är lite formellt. Det används också bildligt: att bestiga tronen betyder att bli kung.",
@@ -292,7 +404,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fotfäste",
@@ -318,7 +434,15 @@
       {
        "sv": "Det var svårt att få fotfäste på den våta muren.",
        "ja": "ぬれた{壁|かべ}では{足場|あしば}を{得|え}るのが{難|むずか}しかったです。"
+      },
+      {
+       "sv": "Företaget har fått fotfäste i Japan.",
+       "ja": "その{会社|かいしゃ}は{日本|にほん}で{足場|あしば}を{築|きず}きました。"
       }
+     ],
+     "collocations": [
+      "få fotfäste",
+      "tappa fotfästet"
      ],
      "explanation": {
       "sv": "Fotfäste är ett ställe där foten får bra grepp, så att man inte halkar eller faller. Man säger att man får, tappar eller håller fotfäste. Ordet används också bildligt: ett företag kan få fotfäste på en ny marknad, alltså komma in och bli starkt där.",
@@ -333,7 +457,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hiva",
@@ -360,7 +488,15 @@
       {
        "sv": "De hivade upp stegen mot muren.",
        "ja": "{彼|かれ}らははしごを{壁|かべ}に{向|む}けてぐいと{持|も}ち{上|あ}げました。"
+      },
+      {
+       "sv": "Han hivade upp väskan på tåget.",
+       "ja": "{彼|かれ}はかばんを{電車|でんしゃ}にぐいと{持|も}ち{上|あ}げました。"
       }
+     ],
+     "collocations": [
+      "hiva upp",
+      "hiva över bord"
      ],
      "explanation": {
       "sv": "Att hiva betyder att lyfta eller dra upp något tungt med en snabb och hård rörelse. Man hivar upp en säck, en stege eller ett rep. Man säger ofta hiva upp, hiva in eller hiva över.",
@@ -379,7 +515,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.störta",
@@ -406,7 +546,15 @@
       {
        "sv": "En soldat tappade taget och störtade ner från stegen.",
        "ja": "{一人|ひとり}の{兵士|へいし}が{手|て}をすべらせ、はしごから{転|ころ}げ{落|お}ちました。"
+      },
+      {
+       "sv": "Flygplanet störtade i havet.",
+       "ja": "{飛行機|ひこうき}は{海|うみ}に{墜落|ついらく}しました。"
       }
+     ],
+     "collocations": [
+      "störta ner",
+      "störta till marken"
      ],
      "labelSv": "falla ner",
      "explanation": {
@@ -455,7 +603,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.forcera",
@@ -482,7 +634,16 @@
       {
        "sv": "Angriparna lyckades forcera porten.",
        "ja": "{攻|せ}める{側|がわ}は{門|もん}を{突破|とっぱ}することに{成功|せいこう}しました。"
+      },
+      {
+       "sv": "Bilen forcerade vägspärren.",
+       "ja": "その{車|くるま}は{検問|けんもん}を{強行突破|きょうこうとっぱ}しました。"
       }
+     ],
+     "labelSv": "ta sig förbi",
+     "collocations": [
+      "forcera porten",
+      "forcera ett hinder"
      ],
      "explanation": {
       "sv": "Att forcera betyder att ta sig förbi något med kraft, trots att det stoppar en. Man forcerar en port, en mur eller en flod. Ordet används också om att göra något för fort: att forcera ett arbete kan göra att det blir sämre.",
@@ -500,8 +661,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.forcera.2",
+     "ja": "（{無理|むり}に）{急|いそ}がせる",
+     "defSv": "Få något att gå fortare än det borde, så att det kanske blir sämre.",
+     "defJa": "{本来|ほんらい}より{速|はや}く{進|すす}めて、{質|しつ}が{悪|わる}くなるかもしれないようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi ska inte forcera arbetet.",
+       "ja": "{作業|さぎょう}を{無理|むり}に{急|いそ}がせるべきではありません。"
+      }
+     ],
+     "labelSv": "göra för fort",
+     "level": "C1",
+     "tags": [
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avvärja",
@@ -528,7 +714,15 @@
       {
        "sv": "Försvararna avvärjde det första anfallet.",
        "ja": "{守|まも}る{側|がわ}は{最初|さいしょ}の{攻撃|こうげき}を{撃退|げきたい}しました。"
+      },
+      {
+       "sv": "Polisen avvärjde ett rån i sista stund.",
+       "ja": "{警察|けいさつ}はぎりぎりのところで{強盗|ごうとう}を{防|ふせ}ぎました。"
       }
+     ],
+     "collocations": [
+      "avvärja ett anfall",
+      "avvärja en fara"
      ],
      "explanation": {
       "sv": "Att avvärja betyder att stoppa något farligt eller ett anfall innan det lyckas. Man avvärjer ett anfall, ett hot eller en fara. Ordet är formellt. I nyheter kan man läsa att polisen avvärjde ett brott, alltså stoppade det i tid.",
@@ -547,7 +741,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
