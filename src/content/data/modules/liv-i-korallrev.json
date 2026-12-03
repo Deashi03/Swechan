@@ -1,11 +1,11 @@
 {
  "id": "m.liv-i-korallrev",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Liv i korallrev",
  "titleJa": "サンゴ{礁|しょう}の{生|い}き{物|もの}",
- "descriptionSv": "Liv i korallrev: korallrev, korall, polyp, alg, tropisk, havsanemon, clownfisk, symbios, papegojfisk, sjöstjärna, sjöborre, manet, mångfald, korallblekning, havsförsurning, dyka och snorkla.",
- "descriptionJa": "サンゴ{礁|しょう}の{生|い}き{物|もの}：サンゴ{礁|しょう}、サンゴ、ポリプ、{藻|も}、{熱帯|ねったい}の、イソギンチャク、クマノミ、{共生|きょうせい}、ブダイ、ヒトデ、ウニ、クラゲ、{多様性|たようせい}、サンゴの{白化|はっか}、{海洋酸性化|かいようさんせいか}、{潜|もぐ}る、シュノーケリングをする。",
+ "descriptionSv": "Lär dig hur ett korallrev byggs upp och vilka djur som lever där, och förstå varför korallreven hotas av varmare och surare hav.",
+ "descriptionJa": "サンゴ{礁|しょう}がどのようにできるのか、そこにどんな{生|い}き{物|もの}がすんでいるのかを{学|まな}び、{海|うみ}が{温|あたた}かく、{酸性|さんせい}に{近|ちか}づくとなぜサンゴ{礁|しょう}が{危|あぶ}ないのかを{理解|りかい}します。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -163,13 +163,42 @@
    }
   ],
   "factSources": [
-   "Revbyggande koraller består av många små polyper som lever i symbios med encelliga alger (zooxantheller), som ger korallerna en stor del av deras näring och färg (NOAA Ocean Service, ”Corals”; Encyclopaedia Britannica, ”coral reef”).",
-   "Korallrev täcker mindre än en procent av havsbotten men hyser omkring en fjärdedel av alla marina arter, och kallas ibland havets regnskogar (NOAA Ocean Service; WWF).",
-   "Clownfiskar lever bland havsanemonernas brännande tentakler, skyddade av ett slemlager (Encyclopaedia Britannica, ”clownfish”).",
-   "Papegojfiskar betar alger från koraller, och det malda kalkmaterialet som passerar tarmen bidrar till bildandet av vit sand på tropiska stränder (Smithsonian Ocean; NOAA).",
-   "Stora barriärrevet utanför Queensland i Australien är världens största korallrevssystem, med en längd på över 2 000 kilometer (Great Barrier Reef Marine Park Authority; Encyclopaedia Britannica, ”Great Barrier Reef”).",
-   "Korallblekning uppstår när korallerna stöter ut sina alger vid för höga vattentemperaturer; Stora barriärrevet har drabbats av massblekning bland annat 2016, 2017, 2020, 2022 och 2024 (Great Barrier Reef Marine Park Authority; Australian Institute of Marine Science).",
-   "Havet tar upp en betydande del av människans koldioxidutsläpp, vilket sänker pH-värdet (havsförsurning) och försvårar för koraller och skaldjur att bygga kalkskelett och skal (IPCC AR6 WG1; NOAA, ”Ocean acidification”)."
+   {
+    "text": "Revbyggande koraller består av många små polyper som lever i symbios med encelliga alger, som ger korallerna en stor del av deras näring och färg.",
+    "source": "NOAA Ocean Service, ”Corals”; Encyclopaedia Britannica, ”coral reef”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Korallrev täcker mindre än en procent av havsbotten men hyser omkring en fjärdedel av alla marina arter.",
+    "source": "NOAA Ocean Service; WWF",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Clownfiskar lever bland havsanemonernas brännande tentakler, skyddade av ett slemlager. Papegojfiskar betar alger från koraller, och det malda kalkmaterialet bidrar till vit sand på tropiska stränder.",
+    "source": "Encyclopaedia Britannica, ”clownfish”; Smithsonian Ocean, ”Parrotfish”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stora barriärrevet utanför Queensland i Australien är världens största korallrevssystem och över 2 000 kilometer långt.",
+    "source": "Great Barrier Reef Marine Park Authority; Encyclopaedia Britannica, ”Great Barrier Reef”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Korallblekning uppstår när korallerna stöter ut sina alger vid för höga vattentemperaturer; Stora barriärrevet har drabbats av massblekning bland annat 2016, 2017, 2020, 2022 och 2024.",
+    "source": "Great Barrier Reef Marine Park Authority; Australian Institute of Marine Science",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Havet tar upp en betydande del av människans koldioxidutsläpp, vilket sänker pH-värdet (havsförsurning) och försvårar för koraller och skaldjur att bygga kalkskelett och skal.",
+    "source": "IPCC AR6 WG1; NOAA, ”Ocean acidification”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +209,6 @@
    "Har du sett maneter i havet? Var du rädd?",
    "Vad kan vi göra för att skydda korallreven?"
   ]
- }
+ },
+ "standard": 2
 }
