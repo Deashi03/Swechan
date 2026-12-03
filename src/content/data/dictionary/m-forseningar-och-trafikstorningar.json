@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.trafikinformation",
@@ -68,11 +72,19 @@
       "kollektivtrafik",
       "problem"
      ],
+     "explanation": {
+      "sv": "Trafikinformation finns i appar, på skärmar och i högtalare på stationen. Där står det till exempel om ett tåg är sent eller inställt.",
+      "ja": "{運行情報|うんこうじょうほう}は、アプリや{駅|えき}の{画面|がめん}、スピーカーで{知|し}ることができます。{例|たと}えば、{電車|でんしゃ}が{遅|おく}れているか、{運休|うんきゅう}かがわかります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stopp-i-trafiken",
@@ -100,11 +112,19 @@
       "kollektivtrafik",
       "problem"
      ],
+     "explanation": {
+      "sv": "Man säger så när alla tåg eller bussar på en linje står still, till exempel efter ett signalfel. Ofta får man veta hur länge stoppet väntas vara.",
+      "ja": "{信号故障|しんごうこしょう}のあとなどに、ある{路線|ろせん}の{電車|でんしゃ}やバスが{全部|ぜんぶ}{止|と}まっているときにこう{言|い}います。どのくらい{止|と}まりそうかも{知|し}らされることが{多|おお}いです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.signalfel",
@@ -130,22 +150,38 @@
       {
        "sv": "Tåget står still på grund av signalfel.",
        "ja": "{信号|しんごう}{故障|こしょう}のため{電車|でんしゃ}が{止|と}まっています。"
+      },
+      {
+       "sv": "Signalfelet är lagat, och tågen går igen.",
+       "ja": "{信号故障|しんごうこしょう}は{直|なお}り、{電車|でんしゃ}はまた{動|うご}いています。"
       }
      ],
      "explanation": {
-      "sv": "Tåg får bara köra när ett ljus eller system längs spåret säger att det är fritt. Om det blir fel på det systemet kallas det signalfel. Då måste tågen stanna eller köra mycket långsamt, så att ingen ska skadas. Det är en av de vanligaste orsakerna till förseningar i Sverige.",
-      "ja": "{電車|でんしゃ}は、{線路|せんろ}{沿|ぞ}いの{信号|しんごう}やシステムが「{進|すす}んでよい」と{示|しめ}したときだけ{走|はし}れます。そのシステムが{故障|こしょう}すると「signalfel」と{言|い}います。{安全|あんぜん}のために{電車|でんしゃ}は{止|と}まるか、とてもゆっくり{走|はし}ります。スウェーデンで{遅|おく}れのもっとも{多|おお}い{原因|げんいん}の{一|ひと}つです。"
+      "sv": "Tåg får bara köra när ett ljus eller system längs spåret säger att det är fritt. Om det blir fel på det systemet kallas det signalfel. Då måste tågen stanna eller köra mycket långsamt, så att ingen ska skadas.",
+      "ja": "{電車|でんしゃ}は、{線路|せんろ}{沿|ぞ}いの{信号|しんごう}やシステムが「{進|すす}んでいい」と{示|しめ}したときだけ{走|はし}れます。そのシステムが{故障|こしょう}することを{信号故障|しんごうこしょう}と{言|い}います。そのときは、{誰|だれ}もけがをしないように、{電車|でんしゃ}は{止|と}まるか、とてもゆっくり{走|はし}らなければなりません。"
      },
      "tags": [
       "resor",
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "på grund av signalfel",
+      "ett signalfel vid stationen"
+     ],
+     "usageNote": {
+      "sv": "Ett växelfel är ett fel på själva spåret där tåget byter spår, men ett signalfel är ett fel på systemet som säger om tåget får köra.",
+      "ja": "ポイント{故障|こしょう}（växelfel）は{電車|でんしゃ}が{線路|せんろ}を{切|き}り{替|か}える{部分|ぶぶん}の{故障|こしょう}ですが、{信号故障|しんごうこしょう}は{電車|でんしゃ}が{走|はし}っていいかを{示|しめ}すシステムの{故障|こしょう}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.växelfel",
@@ -171,6 +207,10 @@
       {
        "sv": "Ett växelfel stoppar alla tåg.",
        "ja": "ポイント{故障|こしょう}ですべての{電車|でんしゃ}が{止|と}まっています。"
+      },
+      {
+       "sv": "Snö och is gav flera växelfel i natt.",
+       "ja": "{昨夜|さくや}は{雪|ゆき}と{氷|こおり}のせいで、ポイント{故障|こしょう}がいくつも{起|お}きました。"
       }
      ],
      "explanation": {
@@ -182,11 +222,23 @@
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "på grund av växelfel",
+      "ett växelfel vid stationen"
+     ],
+     "usageNote": {
+      "sv": "Ett signalfel är ett fel på systemet som säger om tåget får köra, men ett växelfel är ett fel på själva spåret där tåget byter spår.",
+      "ja": "{信号故障|しんごうこしょう}（signalfel）は{電車|でんしゃ}が{走|はし}っていいかを{示|しめ}すシステムの{故障|こしょう}ですが、ポイント{故障|こしょう}は{電車|でんしゃ}が{線路|せんろ}を{切|き}り{替|か}える{部分|ぶぶん}の{故障|こしょう}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårarbete",
@@ -223,7 +275,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.som-vanligt",
@@ -255,7 +311,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ersättningsbuss",
@@ -281,6 +341,10 @@
       {
        "sv": "Ersättningsbussar går från stationen.",
        "ja": "{駅|えき}から{代行|だいこう}バスが{出|で}ています。"
+      },
+      {
+       "sv": "I helgen sätts ersättningsbussar in mellan stationerna.",
+       "ja": "{週末|しゅうまつ}は{駅|えき}と{駅|えき}の{間|あいだ}に{代行|だいこう}バスが{運行|うんこう}されます。"
       }
      ],
      "explanation": {
@@ -292,11 +356,19 @@
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "ta ersättningsbussen",
+      "sätta in ersättningsbussar"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omledning",
@@ -322,6 +394,10 @@
       {
        "sv": "På grund av omledning stannar bussen inte här.",
        "ja": "{迂回|うかい}のため、バスはここに{止|と}まりません。"
+      },
+      {
+       "sv": "Bussen kör en omledning runt torget i dag.",
+       "ja": "バスは{今日|きょう}、{広場|ひろば}を{回|まわ}る{迂回|うかい}ルートを{走|はし}ります。"
       }
      ],
      "explanation": {
@@ -333,11 +409,19 @@
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "på grund av omledning",
+      "bussen kör omledning"
+     ],
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avstängd",
@@ -364,16 +448,45 @@
        "ja": "{今日|きょう}はその{道|みち}は{通行止|つうこうど}めです。"
       }
      ],
+     "labelSv": "stängd",
      "tags": [
       "resor",
       "kollektivtrafik",
       "problem"
      ],
+     "explanation": {
+      "sv": "En gata kan vara avstängd för att man arbetar där, och en mobil kan vara avstängd när den inte är på. I båda fallen kan man inte använda den just nu.",
+      "ja": "{工事|こうじ}のために{道|みち}が{通行止|つうこうど}めになることもあれば、{携帯|けいたい}の{電源|でんげん}が{切|き}れていることもあります。どちらも、{今|いま}は{使|つか}えないという{意味|いみ}です。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.avstängd.2",
+     "ja": "（{罰|ばつ}として）{出場|しゅつじょう}{停止|ていし}の",
+     "defSv": "Som inte får vara med en tid, till exempel i skolan eller i en match, som straff.",
+     "defJa": "{罰|ばつ}として、しばらく{学校|がっこう}や{試合|しあい}などに{参加|さんか}できない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Spelaren är avstängd i två matcher.",
+       "ja": "その{選手|せんしゅ}は2{試合|しあい}の{出場|しゅつじょう}{停止|ていし}です。"
+      }
+     ],
+     "labelSv": "straff",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utrop",
@@ -467,6 +580,10 @@
       {
        "sv": "Jag har ansökt om förseningsersättning.",
        "ja": "{遅延|ちえん}{補償|ほしょう}を{申|もう}し{込|こ}みました。"
+      },
+      {
+       "sv": "Efter förseningen fick hon 50 kronor i förseningsersättning.",
+       "ja": "{遅延|ちえん}のあと、{彼女|かのじょ}は50クローナの{遅延補償|ちえんほしょう}を{受|う}け{取|と}りました。"
       }
      ],
      "explanation": {
@@ -478,11 +595,23 @@
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "ansöka om förseningsersättning",
+      "få förseningsersättning"
+     ],
+     "usageNote": {
+      "sv": "Resegaranti är löftet om vad man får när resan blir sen, och förseningsersättning är pengarna som man sedan får tillbaka.",
+      "ja": "{交通保証|こうつうほしょう}（resegaranti）は{遅|おく}れたときに{何|なに}がもらえるかという{約束|やくそく}で、{遅延補償|ちえんほしょう}はそのあとで{実際|じっさい}に{返|かえ}ってくるお{金|かね}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.resegaranti",
@@ -508,6 +637,10 @@
       {
        "sv": "Enligt resegarantin kan jag ta taxi.",
        "ja": "{交通|こうつう}{保証|ほしょう}によると、タクシーに{乗|の}れます。"
+      },
+      {
+       "sv": "Resegarantin gäller inte om man själv kommer för sent.",
+       "ja": "{自分|じぶん}が{遅|おく}れた{場合|ばあい}は、{交通保証|こうつうほしょう}は{使|つか}えません。"
       }
      ],
      "explanation": {
@@ -519,11 +652,23 @@
       "kollektivtrafik",
       "problem"
      ],
+     "collocations": [
+      "enligt resegarantin",
+      "resegarantin gäller"
+     ],
+     "usageNote": {
+      "sv": "Förseningsersättning är pengarna man får tillbaka, och resegarantin är löftet som säger när och hur man får dem.",
+      "ja": "{遅延補償|ちえんほしょう}（förseningsersättning）は{返|かえ}ってくるお{金|かね}で、{交通保証|こうつうほしょう}はそれをいつ、どのようにもらえるかを{決|き}めた{約束|やくそく}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.taxi",
@@ -560,7 +705,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

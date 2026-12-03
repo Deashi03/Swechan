@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pilot",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kapten",
@@ -196,7 +204,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nödutgång",
@@ -232,7 +244,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flytväst",
@@ -268,7 +284,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.syrgasmask",
@@ -294,6 +314,10 @@
       {
        "sv": "Ta på din egen syrgasmask först.",
        "ja": "まず{自分|じぶん}の{酸素|さんそ}マスクをつけてください。"
+      },
+      {
+       "sv": "Syrgasmaskerna föll ner från taket.",
+       "ja": "{酸素|さんそ}マスクが{天井|てんじょう}から{落|お}ちてきました。"
       }
      ],
      "explanation": {
@@ -306,9 +330,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ta på sig syrgasmasken",
+      "syrgasmaskerna faller ner"
+     ],
+     "usageNote": {
+      "sv": "Syrgasmasken använder man om det blir för lite luft i kabinen. Flytvästen ligger under stolen och används bara om planet måste landa på vatten.",
+      "ja": "「syrgasmask」は、{機内|きない}の{空気|くうき}が{足|た}りなくなったときに{使|つか}います。「flytväst（{救命胴衣|きゅうめいどうい}）」は{座席|ざせき}の{下|した}にあり、{飛行機|ひこうき}が{水|みず}の{上|うえ}に{降|お}りなければならないときだけ{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.turbulens",
@@ -334,8 +370,13 @@
       {
        "sv": "Sätt på er säkerhetsbältena, vi har turbulens.",
        "ja": "{乱気流|らんきりゅう}のため、シートベルトをお{締|し}めください。"
+      },
+      {
+       "sv": "Vi flög genom kraftig turbulens över bergen.",
+       "ja": "{私|わたし}たちは{山|やま}の{上|うえ}で{激|はげ}しい{乱気流|らんきりゅう}の{中|なか}を{飛|と}びました。"
       }
      ],
+     "labelSv": "flyg",
      "explanation": {
       "sv": "Turbulens betyder att luften rör sig på ett oroligt sätt, till exempel nära moln eller berg. Då skakar flygplanet, ibland mycket. Många blir rädda, men det är nästan aldrig farligt. När det är turbulens lyser skylten för säkerhetsbälte, och man ska sitta ner.",
       "ja": "「turbulens」は、{雲|くも}や{山|やま}の{近|ちか}くなどで{空気|くうき}が{乱|みだ}れて{動|うご}くことです。そのとき{飛行機|ひこうき}は、ときにはかなり{揺|ゆ}れます。{怖|こわ}く{感|かん}じることもありますが、{危険|きけん}なことはほとんどありません。{乱気流|らんきりゅう}のときはシートベルトのサインがつき、{座|すわ}っていなければなりません。"
@@ -346,9 +387,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "collocations": [
+      "kraftig turbulens",
+      "det blir turbulens",
+      "flyga genom turbulens"
+     ],
+     "usageNote": {
+      "sv": "Turbulens kan komma när som helst medan planet flyger. Landningen är slutet av resan, när planet kommer ner på marken.",
+      "ja": "「turbulens」は{飛行中|ひこうちゅう}いつでも{起|お}こりえます。「landning（{着陸|ちゃくりく}）」は{旅|たび}の{最後|さいご}に{飛行機|ひこうき}が{地上|ちじょう}に{降|お}りることです。"
      }
+    },
+    {
+     "id": "s.turbulens.2",
+     "ja": "{混乱|こんらん}、{激動|げきどう}",
+     "defSv": "När det är oro och snabba förändringar, till exempel i ett land eller i ett företag.",
+     "defJa": "{国|くに}や{会社|かいしゃ}などが{落|お}ち{着|つ}かず、{急|きゅう}に{変化|へんか}する{状態|じょうたい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var mycket turbulens i partiet efter valet.",
+       "ja": "{選挙|せんきょ}の{後|あと}、その{党|とう}は{大|おお}きく{混乱|こんらん}しました。"
+      }
+     ],
+     "labelSv": "oro",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fällbord",
@@ -384,7 +458,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fälla-tillbaka",
@@ -429,7 +507,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nackkudde",
@@ -465,7 +547,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flygläge",
@@ -501,7 +587,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landning",
@@ -537,7 +627,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidsskillnad",
@@ -571,9 +665,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Tidsskillnaden är hur mycket klockan skiljer mellan två ställen. När man reser långt mot öster eller väster får man ställa om klockan, och kroppen kan bli trött och sova dåligt.",
+      "ja": "「tidsskillnad」は、2つの{場所|ばしょ}で{時計|とけい}がどれだけ{違|ちが}うかです。{東|ひがし}や{西|にし}へ{遠|とお}くまで{旅|たび}をすると{時計|とけい}を{合|あ}わせ{直|なお}す{必要|ひつよう}があり、{体|からだ}が{疲|つか}れて、よく{眠|ねむ}れなくなることがあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jetlag",
@@ -609,7 +711,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

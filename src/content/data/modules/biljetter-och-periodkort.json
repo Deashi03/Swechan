@@ -1,11 +1,11 @@
 {
  "id": "m.biljetter-och-periodkort",
- "contentVersion": 2,
- "updatedAt": "2026-11-16",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Biljetter och periodkort",
  "titleJa": "{切符|きっぷ}と{定期券|ていきけん}",
- "descriptionSv": "Biljetter och periodkort: biljett, enkelbiljett, reseapp, resekort, periodkort, reskassa, zon, giltighetstid, pensionär, reducerat pris, studentrabatt, biljettkontroll, kontrollant, planka och tilläggsavgift.",
- "descriptionJa": "{切符|きっぷ}と{定期券|ていきけん}：{切符|きっぷ}、1{回|かい}{券|けん}、アプリ、{交通|こうつう}カード、{定期券|ていきけん}、チャージ{残高|ざんだか}、ゾーン、{有効期間|ゆうこうきかん}、{年金生活者|ねんきんせいかつしゃ}、{割引|わりびき}{料金|りょうきん}、{学割|がくわり}、{検札|けんさつ}、{検札係|けんさつがかり}、ただ{乗|の}り、{追徴金|ついちょうきん}。",
+ "descriptionSv": "Lär dig vilka biljetter som finns i kollektivtrafiken, hur du väljer mellan enkelbiljett och periodkort och vad som händer vid en biljettkontroll.",
+ "descriptionJa": "{公共交通機関|こうきょうこうつうきかん}にどんな{切符|きっぷ}があるか、{片道切符|かたみちきっぷ}と{定期券|ていきけん}のどちらを{選|えら}ぶか、{検札|けんさつ}のときに{何|なに}が{起|お}こるかを{学|まな}びます。",
  "categoryId": "R01-A06-T01",
  "tags": [
   "resor",
@@ -85,10 +85,10 @@
   "paragraphs": [
    "Aikos mamma ska åka buss i Stockholm. ”Hur köper man biljett?” frågar hon. Man kan köpa en enkelbiljett i reseappen. Den har en giltighetstid på 75 minuter.",
    "Aiko och Erik har resekort. Erik har ett periodkort, eftersom han reser varje dag. Aiko har reskassa på sitt kort, eftersom hon ofta cyklar.",
-   "I vissa städer finns det zoner, och biljetten kostar mer om man åker långt. Men i Stockholm kostar det lika mycket överallt.",
+   "I vissa städer finns det zoner, och biljetten kostar mer om man åker långt. Mamma ska bara åka några hållplatser.",
    "Farmor är pensionär och reser till reducerat pris. Eriks kusin är student och har studentrabatt.",
    "En dag är det biljettkontroll på tunnelbanan. En kontrollant vill se Leos biljett. Leo har glömt att ladda kortet.",
-   "Han får betala en tilläggsavgift på 1 500 kronor. ”Jag tänkte inte planka!” säger han. Men det hjälper inte."
+   "Han får betala en tilläggsavgift, som är mycket dyrare än en biljett. ”Jag tänkte inte planka!” säger han. Men det hjälper inte."
   ],
   "questions": [
    {
@@ -125,10 +125,10 @@
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "I Stockholm kostar resan mer om man åker långt.",
+    "statementSv": "Mamma ska åka långt.",
     "correct": false,
-    "explanationSv": "I Stockholm kostar det lika mycket överallt.",
-    "explanationJa": "ストックホルムではどこでも{同|おな}じ{料金|りょうきん}です。"
+    "explanationSv": "Mamma ska bara åka några hållplatser.",
+    "explanationJa": "お{母|かあ}さんは{停留所|ていりゅうじょ}をいくつか{乗|の}るだけです。"
    },
    {
     "kind": "choice",
@@ -156,7 +156,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "En enkelbiljett i SL-trafiken i Stockholm gäller i 75 minuter.",
+    "source": "SL, ”Enkelbiljett 75 minuter” (sl.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Pensionärer reser till rabatterat pris i SL-trafiken från den dag de fyller 65 år.",
+    "source": "SL, ”Tickets for senior citizens” (sl.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +178,6 @@
    "Vilka grupper reser till reducerat pris i Japan?",
    "Vad händer om man plankar i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

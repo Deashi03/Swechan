@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storstad",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.småstad",
@@ -106,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kuststad",
@@ -142,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.universitetsstad",
@@ -178,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landskap",
@@ -204,6 +224,10 @@
       {
        "sv": "Vilket landskap kommer du från?",
        "ja": "どの{地方|ちほう}の{出身|しゅっしん}ですか。"
+      },
+      {
+       "sv": "Dalarna är ett landskap med många sjöar och skogar.",
+       "ja": "ダーラナは{湖|みずうみ}と{森|もり}がたくさんある{地方|ちほう}です。"
       }
      ],
      "explanation": {
@@ -217,7 +241,15 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "del av Sverige"
+     "labelSv": "del av Sverige",
+     "collocations": [
+      "komma från ett landskap",
+      "landskapet Dalarna"
+     ],
+     "usageNote": {
+      "sv": "Norrland är inget landskap utan en större landsdel med flera landskap, till exempel Lappland och Jämtland.",
+      "ja": "「Norrland」は「landskap」ではなく、ラップランドやイェムトランドなど、いくつかの「landskap」を{含|ふく}むもっと{大|おお}きな{地方|ちほう}です。"
+     }
     },
     {
      "id": "s.landskap.2",
@@ -297,12 +329,16 @@
       {
        "sv": "Uppsala län ligger norr om Stockholm.",
        "ja": "ウプサラ{県|けん}はストックホルムの{北|きた}にあります。"
+      },
+      {
+       "sv": "Hon bor i Västra Götalands län.",
+       "ja": "{彼女|かのじょ}はヴェストラ・ヨータランド{県|けん}に{住|す}んでいます。"
       }
      ],
      "labelSv": "i dag",
      "explanation": {
-      "sv": "Ett län är en av de delar som Sverige är delat i. Det finns 21 län, och de är inte samma sak som landskapen. Varje län har ansvar för till exempel sjukhus och kollektivtrafik. Bilarnas gamla registreringsskyltar visade förr vilket län bilen kom från.",
-      "ja": "「län」は、スウェーデンを{分|わ}けている{区画|くかく}の{一|ひと}つです。21あり、「landskap」とは{別|べつ}のものです。{各県|かくけん}は、{病院|びょういん}や{公共交通|こうきょうこうつう}などを{担当|たんとう}しています。{昔|むかし}の{車|くるま}のナンバープレートは、どの{県|けん}の{車|くるま}かを{示|しめ}していました。"
+      "sv": "Ett län är en av de delar som Sverige är delat i. Det finns 21 län, och de är inte samma sak som landskapen. I varje län finns också en region, som har ansvar för till exempel sjukhus och kollektivtrafik. Bilarnas gamla registreringsskyltar visade förr vilket län bilen kom från.",
+      "ja": "「län」は、スウェーデンを{分|わ}けている{区画|くかく}の{一|ひと}つです。21あり、「landskap」とは{別|べつ}のものです。{各県|かくけん}には「region」もあり、{病院|びょういん}や{公共交通|こうきょうこうつう}などを{担当|たんとう}しています。{昔|むかし}の{車|くるま}のナンバープレートは、どの{県|けん}の{車|くるま}かを{示|しめ}していました。"
      },
      "tags": [
       "resor",
@@ -310,7 +346,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "Stockholms län",
+      "i Skåne län",
+      "flytta till ett annat län"
+     ]
     },
     {
      "id": "s.län.2",
@@ -371,6 +412,10 @@
       {
        "sv": "Han flyttade till Norrland för att han älskar naturen.",
        "ja": "{彼|かれ}は{自然|しぜん}が{大好|だいす}きなのでノールランドへ{引|ひ}っ{越|こ}しました。"
+      },
+      {
+       "sv": "Vi åker upp till Norrland varje sommar.",
+       "ja": "{私|わたし}たちは{毎年|まいとし}{夏|なつ}にノールランドへ{行|い}きます。"
       }
      ],
      "explanation": {
@@ -383,9 +428,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "uppe i Norrland",
+      "flytta till Norrland",
+      "norra Norrland"
+     ],
+     "usageNote": {
+      "sv": "Norrland är en landsdel, inte ett landskap. Det består av nio landskap, till exempel Lappland, Jämtland och Norrbotten.",
+      "ja": "「Norrland」は{地方|ちほう}で、「landskap」ではありません。ラップランド、イェムトランド、ノールボッテンなど、9つの「landskap」からできています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-tåget",
@@ -425,7 +483,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ta-bilen",
@@ -465,7 +527,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.långfärdsbuss",
@@ -501,7 +567,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inrikesflyg",
@@ -537,7 +607,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flygskam",
@@ -563,6 +637,10 @@
       {
        "sv": "På grund av flygskam tar många tåget i stället.",
        "ja": "{飛|と}び{恥|はじ}のため、{代|か}わりに{列車|れっしゃ}に{乗|の}る{人|ひと}が{多|おお}いです。"
+      },
+      {
+       "sv": "Han känner flygskam varje gång han flyger.",
+       "ja": "{彼|かれ}は{飛行機|ひこうき}に{乗|の}るたびに{飛|と}び{恥|はじ}を{感|かん}じます。"
       }
      ],
      "explanation": {
@@ -575,9 +653,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "känna flygskam",
+      "på grund av flygskam"
+     ],
+     "usageNote": {
+      "sv": "Flygskam handlar ofta om inrikesflyg, eftersom man i Sverige ofta kan ta tåget i stället för att flyga inom landet.",
+      "ja": "「flygskam」はよく「inrikesflyg（{国内線|こくないせん}）」について{言|い}われます。スウェーデンでは、{国内|こくない}を{移動|いどう}するとき、{飛行機|ひこうき}の{代|か}わりに{列車|れっしゃ}に{乗|の}れることが{多|おお}いからです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.helgresa",
@@ -613,7 +703,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.övernatta",
@@ -653,7 +747,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

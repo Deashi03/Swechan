@@ -30,7 +30,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.långt-bort",
@@ -62,7 +66,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.en-bit",
@@ -85,6 +93,7 @@
        "ja": "もう{少|すこ}し{歩|ある}くと{店|みせ}が{見|み}えます。"
       }
      ],
+     "labelSv": "sträcka",
      "tags": [
       "resor",
       "vägbeskrivning",
@@ -92,9 +101,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.en-bit.2",
+     "ja": "{一切|ひとき}れ、{一部|いちぶ}",
+     "defSv": "En del av något, till exempel av en kaka eller ett bröd.",
+     "defJa": "ケーキやパンなどの{一部分|いちぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vill du ha en bit kaka?",
+       "ja": "ケーキを{一切|ひとき}れいかがですか。"
+      }
+     ],
+     "labelSv": "del",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-närheten",
@@ -126,7 +159,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.runt-hörnet",
@@ -149,16 +186,45 @@
        "ja": "カフェは{角|かど}を{曲|ま}がったすぐそこです。"
       }
      ],
+     "labelSv": "nära",
      "tags": [
       "resor",
       "vägbeskrivning",
       "avstånd"
      ],
+     "explanation": {
+      "sv": "Man säger runt hörnet om något som är mycket nära, även om det inte ligger precis efter ett hörn. Det betyder att man inte behöver gå långt.",
+      "ja": "{本当|ほんとう}に{角|かど}を{曲|ま}がったところでなくても、とても{近|ちか}いものについて「runt hörnet」と{言|い}います。あまり{歩|ある}かなくていい、という{意味|いみ}です。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.runt-hörnet.2",
+     "ja": "もうすぐ",
+     "defSv": "Om tid: snart.",
+     "defJa": "{時間|じかん}について：もうすぐ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sommaren står runt hörnet.",
+       "ja": "{夏|なつ}はもうすぐそこです。"
+      }
+     ],
+     "labelSv": "snart",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nära-till",
@@ -181,6 +247,7 @@
        "ja": "{学校|がっこう}まで{近|ちか}いです。"
       }
      ],
+     "labelSv": "avstånd",
      "tags": [
       "resor",
       "vägbeskrivning",
@@ -188,9 +255,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.nära-till.2",
+     "ja": "すぐ（{笑|わら}う・{泣|な}く）",
+     "defSv": "Skratta lätt och ofta.",
+     "defJa": "すぐに、よく{笑|わら}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har nära till skratt.",
+       "ja": "{彼|かれ}はすぐに{笑|わら}います。"
+      }
+     ],
+     "labelSv": "lätt att",
+     "usageNote": {
+      "sv": "Används nästan bara i uttrycket ha nära till skratt.",
+      "ja": "ほとんど「ha nära till skratt」という{形|かたち}でだけ{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.promenera",
@@ -231,7 +326,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.halvvägs",
@@ -254,16 +353,45 @@
        "ja": "{途中|とちゅう}で{会|あ}いましょう。"
       }
      ],
+     "labelSv": "väg",
      "tags": [
       "resor",
       "vägbeskrivning",
       "avstånd"
      ],
+     "explanation": {
+      "sv": "Halvvägs är platsen i mitten mellan två andra platser. Två vänner kan till exempel mötas halvvägs, så att båda åker lika långt.",
+      "ja": "{二|ふた}つの{場所|ばしょ}のちょうど{真|ま}ん{中|なか}のことです。{例|たと}えば{友達|ともだち}{二人|ふたり}が{途中|とちゅう}で{会|あ}えば、{二人|ふたり}とも{同|おな}じ{距離|きょり}を{移動|いどう}することになります。"
+     },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.halvvägs.2",
+     "ja": "{半分|はんぶん}まで",
+     "defSv": "Till hälften, inte helt klar.",
+     "defJa": "{半分|はんぶん}まで{進|すす}んで、まだ{終|お}わっていない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag har läst halvvägs i boken.",
+       "ja": "{本|ほん}を{半分|はんぶん}まで{読|よ}みました。"
+      }
+     ],
+     "labelSv": "till hälften",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fram-och-tillbaka",
@@ -286,6 +414,7 @@
        "ja": "{往復|おうふく}で5キロです。"
       }
      ],
+     "labelSv": "resa",
      "tags": [
       "resor",
       "vägbeskrivning",
@@ -293,9 +422,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fram-och-tillbaka.2",
+     "ja": "あれこれ（{考|かんが}える・{話|はな}す）",
+     "defSv": "Om att tänka eller prata länge om något utan att bestämma sig.",
+     "defJa": "{決|き}められずに、{長|なが}い{間|あいだ}あれこれ{考|かんが}えたり{話|はな}したりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi pratade fram och tillbaka om resan.",
+       "ja": "{私|わたし}たちは{旅行|りょこう}についてあれこれ{話|はな}し{合|あ}いました。"
+      }
+     ],
+     "labelSv": "tänka och prata",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fågelvägen",
@@ -316,6 +469,10 @@
       {
        "sv": "Det är två kilometer fågelvägen, men fyra på vägen.",
        "ja": "{直線|ちょくせん}{距離|きょり}では2キロですが、{道|みち}では4キロです。"
+      },
+      {
+       "sv": "Fågelvägen är det nära, men vägen går runt sjön.",
+       "ja": "{直線距離|ちょくせんきょり}では{近|ちか}いですが、{道|みち}は{湖|みずうみ}を{回|まわ}っています。"
       }
      ],
      "explanation": {
@@ -327,11 +484,23 @@
       "vägbeskrivning",
       "avstånd"
      ],
+     "collocations": [
+      "två kilometer fågelvägen",
+      "fågelvägen från stan"
+     ],
+     "usageNote": {
+      "sv": "En genväg är en kortare väg som man verkligen kan gå, men fågelvägen räknar bara den raka linjen.",
+      "ja": "{近道|ちかみち}（genväg）は{実際|じっさい}に{通|とお}れる{短|みじか}い{道|みち}ですが、「fågelvägen」はまっすぐな{線|せん}で{測|はか}った{距離|きょり}です。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avlägsen",
@@ -358,8 +527,13 @@
       {
        "sv": "De bor på en avlägsen ö.",
        "ja": "{彼|かれ}らは{遠|とお}く{離|はな}れた{島|しま}に{住|す}んでいます。"
+      },
+      {
+       "sv": "Byn ligger avlägset, långt från närmaste stad.",
+       "ja": "その{村|むら}は、{一番近|いちばんちか}い{町|まち}から{遠|とお}く{離|はな}れたところにあります。"
       }
      ],
+     "labelSv": "plats",
      "explanation": {
       "sv": "Avlägsen betyder att något ligger mycket långt bort, ofta långt från städer och människor. Det låter lite finare än långt bort och används mest i böcker och tidningar. En avlägsen by är en liten by långt ut på landet, där det kan vara svårt att ta sig med buss.",
       "ja": "「avlägsen」は、{街|まち}や{人|ひと}から{遠|とお}く{離|はな}れていることが{多|おお}い、とても{遠|とお}い{場所|ばしょ}を{表|あらわ}します。「långt bort」より{少|すこ}し{改|あらた}まった{感|かん}じで、おもに{本|ほん}や{新聞|しんぶん}で{使|つか}います。「en avlägsen by」は{田舎|いなか}の{奥|おく}にある{小|ちい}さな{村|むら}で、バスで{行|い}くのが{難|むずか}しいこともあります。"
@@ -369,11 +543,39 @@
       "vägbeskrivning",
       "avstånd"
      ],
+     "collocations": [
+      "en avlägsen by",
+      "avlägsna platser"
+     ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.avlägsen.2",
+     "ja": "（{親戚|しんせき}が）{遠|とお}い",
+     "defSv": "Om familj: inte nära.",
+     "defJa": "{家族|かぞく}や{親戚|しんせき}について：{近|ちか}くない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en avlägsen kusin till mig.",
+       "ja": "{彼女|かのじょ}は{私|わたし}の{遠|とお}いいとこです。"
+      }
+     ],
+     "labelSv": "familj",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nordost",
@@ -405,7 +607,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nordväst",
@@ -437,7 +643,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sydost",
@@ -469,7 +679,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sydväst",
@@ -492,6 +706,7 @@
        "ja": "{小屋|こや}は{街|まち}の{南西|なんせい}にあります。"
       }
      ],
+     "labelSv": "väderstreck",
      "tags": [
       "resor",
       "vägbeskrivning",
@@ -499,9 +714,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.sydväst.2",
+     "ja": "{防水帽|ぼうすいぼう}",
+     "defSv": "En hatt mot regn, som är lång bak så att halsen inte blir blöt.",
+     "defJa": "{雨|あめ}を{防|ふせ}ぐ{帽子|ぼうし}で、{後|うし}ろが{長|なが}く、{首|くび}がぬれない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnet har sydväst och regnkläder.",
+       "ja": "その{子|こ}は{防水帽|ぼうすいぼう}をかぶって、{雨具|あまぐ}を{着|き}ています。"
+      }
+     ],
+     "labelSv": "hatt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

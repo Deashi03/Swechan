@@ -1,11 +1,11 @@
 {
  "id": "m.forseningar-och-trafikstorningar",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Förseningar och trafikstörningar",
  "titleJa": "{遅延|ちえん}と{運行|うんこう}{障害|しょうがい}",
- "descriptionSv": "Förseningar och trafikstörningar: trafikstörning, trafikinformation, stopp i trafiken, signalfel, växelfel, spårarbete, som vanligt, ersättningsbuss, omledning, avstängd, utrop, inställd, förseningsersättning, resegaranti och taxi.",
- "descriptionJa": "{遅延|ちえん}と{運行|うんこう}{障害|しょうがい}：{運行|うんこう}{障害|しょうがい}、{運行|うんこう}{情報|じょうほう}、{運転|うんてん}{見合|みあ}わせ、{信号|しんごう}{故障|こしょう}、ポイント{故障|こしょう}、{線路|せんろ}{工事|こうじ}、いつもどおり、{代行|だいこう}バス、{迂回|うかい}、{通行止|つうこうど}め、アナウンス、{運休|うんきゅう}、{遅延|ちえん}{補償|ほしょう}、{交通|こうつう}{保証|ほしょう}、タクシー。",
+ "descriptionSv": "Lär dig förstå trafikinformation när tåg och bussar är försenade, hitta andra sätt att resa och få pengar tillbaka efter en lång försening.",
+ "descriptionJa": "{電車|でんしゃ}やバスが{遅|おく}れたときに{運行情報|うんこうじょうほう}を{理解|りかい}し、ほかの{移動手段|いどうしゅだん}を{見|み}つけ、{長|なが}い{遅延|ちえん}のあとでお{金|かね}を{返|かえ}してもらう{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A06-T01",
  "tags": [
   "resor",
@@ -87,7 +87,7 @@
    "Igår var det ett växelfel, och i helgen blir det spårarbete. Då går inga tåg, bara ersättningsbussar.",
    "På stationen hör Erik ett utrop: ”Tåget mot stan är inställt.” Han går till bussen i stället.",
    "Men en gata är avstängd, så bussen kör en omledning. Den stannar inte vid Eriks vanliga hållplats.",
-   "Erik kommer fram en timme för sent. Enligt resegarantin kunde han ha tagit taxi och fått pengarna tillbaka. Nu ansöker han om förseningsersättning i stället.",
+   "Erik kommer fram en timme för sent. Om resan blir mer än 20 minuter försenad, kan man ta taxi och få tillbaka pengarna för den. Det står i resegarantin. Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
    "Nästa dag går allt som vanligt igen."
   ],
   "questions": [
@@ -151,12 +151,17 @@
     "focus": "inference",
     "statementSv": "Erik tog inte taxi.",
     "correct": true,
-    "explanationSv": "Han kunde ha tagit taxi … Nu ansöker han om förseningsersättning i stället.",
-    "explanationJa": "タクシーには{乗|の}りませんでした。"
+    "explanationSv": "Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
+    "explanationJa": "エリックはバスに{乗|の}ったので、タクシーには{乗|の}りませんでした。"
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Om en resa i kollektivtrafiken väntas bli mer än 20 minuter försenad har resenären rätt till ersättning för skäliga kostnader för annan transport, till exempel taxi, och till prisavdrag.",
+    "source": "Lag (2015:953) om kollektivtrafikresenärers rättigheter, 14–15 §§ (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +172,6 @@
    "Finns det ersättningsbussar i Japan?",
    "Kan man få förseningsersättning i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
