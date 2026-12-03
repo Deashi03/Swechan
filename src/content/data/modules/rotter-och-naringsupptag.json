@@ -1,11 +1,11 @@
 {
  "id": "m.rotter-och-naringsupptag",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Rötter och näringsupptag",
  "titleJa": "{根|ね}と{養分|ようぶん}の{吸収|きゅうしゅう}",
- "descriptionSv": "Rötter och näringsupptag: rot, rotsystem, förankra, pålrot, sidorot, trådrot, rotspets, rothår, suga upp, näringsupptag, växtnäring, kväve, fosfor, kalium, näringsbrist, näringsfattig och rotknöl.",
- "descriptionJa": "{根|ね}と{養分|ようぶん}の{吸収|きゅうしゅう}：{根|ね}、{根系|こんけい}、しっかり{固定|こてい}する、{主根|しゅこん}、{側根|そっこん}、ひげ{根|ね}、{根|ね}の{先|さき}、{根毛|こんもう}、{吸|す}い{取|と}る、{養分|ようぶん}の{吸収|きゅうしゅう}、{植物|しょくぶつ}の{養分|ようぶん}、{窒素|ちっそ}、リン、カリウム、{養分|ようぶん}{不足|ぶそく}、{栄養|えいよう}の{乏|とぼ}しい、{塊根|かいこん}。",
+ "descriptionSv": "Du lär dig hur rötterna håller fast växten och tar upp vatten och näring, och hur man kan se att en växt får för lite näring.",
+ "descriptionJa": "{根|ね}がどのように{植物|しょくぶつ}を{支|ささ}え、{水|みず}と{養分|ようぶん}を{吸|す}い{上|あ}げるか、そして{植物|しょくぶつ}の{養分|ようぶん}が{足|た}りないことをどうやって{見分|みわ}けるかを{学|まな}びます。",
  "categoryId": "R05-A04-T05",
  "tags": [
   "natur",
@@ -95,7 +95,7 @@
    "När de lyfter upp plantan ur krukan ser de hela rotsystemet. Rötterna förankrar växten i jorden, men de gör mycket mer än så. Vissa växter har en tjock pålrot med sidorötter, andra har många tunna trådrötter. Längst ut på varje rot sitter en rotspets, och bakom den finns tusentals små rothår.",
    "– Det är genom rothåren som plantan suger upp vatten, förklarar Anna. Näringsupptaget sker samtidigt, för växtnäringen är löst i vattnet. De viktigaste ämnena är kväve, fosfor och kalium.",
    "Kentas jord är gammal och näringsfattig. – De gula bladen är ett tecken på näringsbrist, säger Anna. Plantan har nog för lite kväve. Kenta byter till ny jord och ger plantan lite växtnäring i vattnet varannan vecka.",
-   "Anna visar också sina blommor i trädgården. De har rotknölar, där växten sparar näring till nästa år. På hösten gräver hon upp dem och låter dem vila i källaren. Efter tre veckor har Kentas tomatplanta gröna blad igen."
+   "Anna visar också sina blommor i trädgården. De har rotknölar, där växten sparar näring till nästa år. På hösten gräver hon upp dem och låter dem vila i källaren. Efter tre veckor har Kentas tomatplanta fått nya gröna blad."
   ],
   "questions": [
    {
@@ -158,14 +158,35 @@
     "focus": "inference",
     "statementSv": "Den nya jorden och växtnäringen hjälpte plantan.",
     "correct": true,
-    "explanationSv": "Efter tre veckor har Kentas tomatplanta gröna blad igen.",
-    "explanationJa": "{三週間|さんしゅうかん}{後|ご}には、また{緑|みどり}の{葉|は}になりました。"
+    "explanationSv": "Efter tre veckor har Kentas tomatplanta fått nya gröna blad.",
+    "explanationJa": "{三週間|さんしゅうかん}{後|ご}には、{新|あたら}しい{緑|みどり}の{葉|は}が{出|で}ていました。"
    }
   ],
   "factSources": [
-   "Växter tar upp vatten och lösta näringsämnen främst genom rothåren nära rotspetsen (Nationalencyklopedin, uppslagsorden rot och rothår).",
-   "Kväve, fosfor och kalium är de viktigaste makronäringsämnena för växter; kvävebrist ger ofta gula blad (Jordbruksverket, växtnäring; allmän odlingskunskap).",
-   "Dahlior har rotknölar som i Sverige brukar grävas upp på hösten och förvaras frostfritt; potatisen är en stamknöl (Nationalencyklopedin, uppslagsorden dahlia och potatis)."
+   {
+    "text": "Rötterna förankrar växten i jorden. Vissa växter har en pålrot med sidorötter, andra har trådrötter.",
+    "source": "Nationalencyklopedin (rot)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Växter tar upp vatten och lösta näringsämnen främst genom rothåren, som sitter strax bakom rotspetsen.",
+    "source": "Nationalencyklopedin (rot, rothår)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kväve, fosfor och kalium är de näringsämnen som växter behöver mest av. Brist på kväve gör ofta att de äldre bladen blir ljusa eller gula.",
+    "source": "Nationalencyklopedin (växtnäringsämnen); Jordbruksverket (växtnäring)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dahlior har rotknölar som inte tål frost. I Sverige gräver man upp dem på hösten och förvarar dem frostfritt över vintern. Potatisen är däremot en stamknöl.",
+    "source": "Nationalencyklopedin (dahlia, potatis)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +197,6 @@
    "Hur kan man se att en växt har näringsbrist?",
    "Vilka rötter eller rotknölar äter man i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
