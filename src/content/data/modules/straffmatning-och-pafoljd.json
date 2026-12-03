@@ -1,11 +1,11 @@
 {
  "id": "m.straffmatning-och-pafoljd",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Straffmätning och påföljd",
  "titleJa": "{量刑|りょうけい}と{刑事制裁|けいじせいさい}",
- "descriptionSv": "Straffmätning och påföljd: döma, påföljd, straffskala, straffvärde, straffmätning, försvårande omständighet, förmildrande omständighet, sträng, återfall, villkorlig dom, skyddstillsyn, prövotid, samhällstjänst, ungdomstjänst, fotboja och rättspsykiatrisk vård.",
- "descriptionJa": "{量刑|りょうけい}と{刑事制裁|けいじせいさい}：{判決|はんけつ}を{下|くだ}す、{刑事制裁|けいじせいさい}、{法定刑|ほうていけい}、{刑|けい}の{重|おも}さの{評価|ひょうか}、{量刑|りょうけい}、{加重事由|かじゅうじゆう}、{酌量|しゃくりょう}すべき{事情|じじょう}、{厳|きび}しい、{再犯|さいはん}、{条件|じょうけん}つき{判決|はんけつ}、{保護観察|ほごかんさつ}、{試験期間|しけんきかん}、{社会奉仕|しゃかいほうし}、{少年|しょうねん}の{社会奉仕|しゃかいほうし}、{電子足輪|でんしあしわ}、{司法精神医療|しほうせいしんいりょう}。",
+ "descriptionSv": "Du lär dig hur en domstol bestämmer straffet efter ett brott: hur allvarligt brottet är, vad som gör straffet hårdare eller mildare, och vilka påföljder det finns förutom fängelse.",
+ "descriptionJa": "{犯罪|はんざい}のあとで{裁判所|さいばんしょ}がどのように{刑|けい}を{決|き}めるかを{学|まな}びます。{犯罪|はんざい}がどれほど{重大|じゅうだい}か、{何|なに}が{刑|けい}を{重|おも}くしたり{軽|かる}くしたりするか、そして{拘禁刑|こうきんけい}のほかにどんな{刑事制裁|けいじせいさい}があるかです。",
  "categoryId": "R03-A02-T02",
  "tags": [
   "juridik",
@@ -157,12 +157,42 @@
    }
   ],
   "factSources": [
-   "Påföljderna är böter, fängelse, villkorlig dom, skyddstillsyn och överlämnande till särskild vård (brottsbalken 1 kap. 3 §).",
-   "Straff ska bestämmas inom straffskalan efter brottets eller brottslighetens straffvärde; försvårande och förmildrande omständigheter anges i brottsbalken 29 kap. 1–3 §§, och återfall kan beaktas enligt 29 kap. 4 §.",
-   "Prövotiden vid villkorlig dom är två år och vid skyddstillsyn tre år (brottsbalken 27 och 28 kap.). Villkorlig dom och skyddstillsyn kan förenas med samhällstjänst (brottsbalken 27 kap. 2 a §, 28 kap. 2 a §).",
-   "Ungdomstjänst kan dömas ut för den som inte fyllt 21 år när brottet begicks (brottsbalken 32 kap. 2 §).",
-   "Den som dömts till fängelse i högst sex månader kan få avtjäna straffet genom intensivövervakning med elektronisk kontroll (lagen 1994:451; kriminalvarden.se).",
-   "Den som begått brott under påverkan av en allvarlig psykisk störning kan överlämnas till rättspsykiatrisk vård (brottsbalken 31 kap. 3 §)."
+   {
+    "text": "Påföljderna är böter, fängelse, villkorlig dom, skyddstillsyn och överlämnande till särskild vård.",
+    "source": "Brottsbalken 1 kap. 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Straff ska bestämmas inom straffskalan efter brottets eller brottslighetens straffvärde. Försvårande och förmildrande omständigheter anges i lagen, och återfall i brott kan beaktas.",
+    "source": "Brottsbalken 29 kap. 1–4 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Prövotiden vid villkorlig dom är två år och vid skyddstillsyn tre år. Villkorlig dom och skyddstillsyn kan förenas med samhällstjänst.",
+    "source": "Brottsbalken 27 och 28 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ungdomstjänst kan dömas ut för den som inte fyllt 21 år när brottet begicks.",
+    "source": "Brottsbalken 32 kap. 2 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som dömts till fängelse i högst sex månader kan få avtjäna straffet genom intensivövervakning med elektronisk kontroll.",
+    "source": "Lagen (1994:451) om intensivövervakning med elektronisk kontroll; Kriminalvården (kriminalvarden.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som begått brott under påverkan av en allvarlig psykisk störning kan överlämnas till rättspsykiatrisk vård.",
+    "source": "Brottsbalken 31 kap. 3 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +203,6 @@
    "Vad tycker du om att man kan avtjäna ett straff hemma med fotboja?",
    "Ska unga få mildare straff än vuxna?"
   ]
- }
+ },
+ "standard": 2
 }

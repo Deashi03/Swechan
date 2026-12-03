@@ -26,6 +26,10 @@
        "ja": "{彼女|かのじょ}は5,000クローナ{分|ぶん}の{株|かぶ}を{買|か}いました。"
       }
      ],
+     "explanation": {
+      "sv": "En aktie betyder att man äger en liten del av ett företag. Om det går bra för företaget kan aktien bli mer värd, och om det går dåligt kan den bli mindre värd. Aktier köps och säljs ofta via en bank eller en app.",
+      "ja": "{株|かぶ}を{持|も}つということは、{会社|かいしゃ}の{小|ちい}さな{一部|いちぶ}を{持|も}つということです。{会社|かいしゃ}がうまくいけば{株|かぶ}の{価値|かち}は{上|あ}がり、うまくいかなければ{下|さ}がることがあります。{株|かぶ}はよく{銀行|ぎんこう}やアプリを{通|とお}して{売|う}り{買|か}いされます。"
+     },
      "tags": [
       "ekonomi",
       "sparande",
@@ -35,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktieägare",
@@ -61,12 +69,20 @@
       {
        "sv": "Hon är aktieägare i tre svenska företag.",
        "ja": "{彼女|かのじょ}はスウェーデンの3{社|しゃ}の{株主|かぶぬし}です。"
+      },
+      {
+       "sv": "Alla aktieägare fick ett brev från företaget.",
+       "ja": "すべての{株主|かぶぬし}が{会社|かいしゃ}から{手紙|てがみ}を{受|う}け{取|と}りました。"
       }
      ],
      "explanation": {
       "sv": "En aktieägare äger en del av ett företag. Ju fler aktier man har, desto större del äger man. Aktieägarna får vara med och bestämma om företaget, och de kan få en del av företagets överskott. Om det går dåligt kan aktierna förlora i värde.",
       "ja": "「aktieägare」は、{会社|かいしゃ}の{一部|いちぶ}を{持|も}っている{人|ひと}です。{株|かぶ}が{多|おお}いほど、{持|も}っている{部分|ぶぶん}も{大|おお}きくなります。{株主|かぶぬし}は{株主総会|かぶぬしそうかい}で{会社|かいしゃ}のことを{一緒|いっしょ}に{決|き}めることができ、{利益|りえき}の{一部|いちぶ}を{受|う}け{取|と}ることもあります。{業績|ぎょうせき}が{悪|わる}いと、{株|かぶ}の{価値|かち}が{下|さ}がることもあります。"
      },
+     "collocations": [
+      "stora aktieägare",
+      "aktieägarna i företaget"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -76,7 +92,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utdelning",
@@ -102,12 +122,21 @@
       {
        "sv": "I år fick hon 300 kronor i utdelning.",
        "ja": "{今年|ことし}、{彼女|かのじょ}は300クローナの{配当|はいとう}を{受|う}け{取|と}りました。"
+      },
+      {
+       "sv": "Företaget höjde utdelningen eftersom det hade gått bra.",
+       "ja": "{業績|ぎょうせき}がよかったので、その{会社|かいしゃ}は{配当|はいとう}を{増|ふ}やしました。"
       }
      ],
+     "labelSv": "från aktier",
      "explanation": {
       "sv": "Utdelning är en del av företagets överskott som betalas ut till aktieägarna. Hur mycket man får beror på hur många aktier man har. Det är aktieägarna som tillsammans bestämmer om det blir någon utdelning. Ett företag som går dåligt kan låta bli att dela ut pengar.",
       "ja": "「utdelning」は、{会社|かいしゃ}の{利益|りえき}の{一部|いちぶ}を{株主|かぶぬし}に{払|はら}うものです。いくらもらえるかは、{持|も}っている{株|かぶ}の{数|かず}によって{決|き}まります。{配当|はいとう}を{出|だ}すかどうかは{株主|かぶぬし}が{一緒|いっしょ}に{決|き}めます。{業績|ぎょうせき}が{悪|わる}い{会社|かいしゃ}は、{配当|はいとう}を{出|だ}さないこともあります。"
      },
+     "collocations": [
+      "få utdelning",
+      "höja utdelningen"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -115,9 +144,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.utdelning.2",
+     "ja": "{配|くば}ること、{配達|はいたつ}",
+     "defSv": "När man ger något till många människor, till exempel post eller mat.",
+     "defJa": "{郵便|ゆうびん}や{食|た}べ{物|もの}などを{多|おお}くの{人|ひと}に{配|くば}ること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Utdelningen av post sker inte varje dag längre.",
+       "ja": "{郵便|ゆうびん}の{配達|はいたつ}は、もう{毎日|まいにち}ではありません。"
+      }
+     ],
+     "labelSv": "dela ut",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.värdepapper",
@@ -143,12 +199,20 @@
       {
        "sv": "Banken förvarar hennes värdepapper.",
        "ja": "{銀行|ぎんこう}が{彼女|かのじょ}の{有価証券|ゆうかしょうけん}を{管理|かんり}しています。"
+      },
+      {
+       "sv": "Banken hjälper kunderna att köpa och sälja värdepapper.",
+       "ja": "{銀行|ぎんこう}は{客|きゃく}が{有価証券|ゆうかしょうけん}を{売|う}り{買|か}いするのを{手伝|てつだ}います。"
       }
      ],
      "explanation": {
       "sv": "Värdepapper är ett ord för aktier, obligationer och andra saker som har ett värde och som man kan köpa och sälja. Förr var de riktiga papper, men i dag finns de bara digitalt. Ordet används mest av banker och myndigheter.",
       "ja": "「värdepapper」は、{価値|かち}があって{売|う}り{買|か}いできる{株|かぶ}や{債券|さいけん}などをまとめて{呼|よ}ぶ{言葉|ことば}です。{昔|むかし}は{本当|ほんとう}の{紙|かみ}でしたが、{今|いま}はデジタルだけで{存在|そんざい}します。{主|おも}に{銀行|ぎんこう}や{役所|やくしょ}が{使|つか}う{言葉|ことば}です。"
      },
+     "collocations": [
+      "handla med värdepapper",
+      "köpa värdepapper"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -158,7 +222,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktiekurs",
@@ -184,12 +252,20 @@
       {
        "sv": "Aktiekursen steg med fem procent i dag.",
        "ja": "{今日|きょう}、{株価|かぶか}は5パーセント{上|あ}がりました。"
+      },
+      {
+       "sv": "Efter de dåliga nyheterna föll aktiekursen kraftigt.",
+       "ja": "{悪|わる}いニュースの{後|あと}、{株価|かぶか}は{大|おお}きく{下|さ}がりました。"
       }
      ],
      "explanation": {
       "sv": "Aktiekursen är priset på en aktie. Den ändras hela tiden under dagen, beroende på hur många som vill köpa och sälja. Om många tror att det ska gå bra för företaget går kursen upp. I vardagen säger man ofta bara kursen.",
       "ja": "「aktiekurs」は{株|かぶ}の{値段|ねだん}です。{買|か}いたい{人|ひと}と{売|う}りたい{人|ひと}の{数|かず}によって、{一日中|いちにちじゅう}{変|か}わります。{会社|かいしゃ}がうまくいくと{思|おも}う{人|ひと}が{多|おお}いと、{株価|かぶか}は{上|あ}がります。ふだんは{短|みじか}く「kursen」と{言|い}うこともよくあります。"
      },
+     "collocations": [
+      "aktiekursen stiger",
+      "aktiekursen faller"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -199,7 +275,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fond",
@@ -225,12 +305,21 @@
       {
        "sv": "Hon sparar 500 kronor i månaden i en fond.",
        "ja": "{彼女|かのじょ}は{毎月|まいつき}500クローナを{投資信託|とうししんたく}で{積|つ}み{立|た}てています。"
+      },
+      {
+       "sv": "Hon jämförde avgifterna innan hon valde fond.",
+       "ja": "{彼女|かのじょ}はファンドを{選|えら}ぶ{前|まえ}に{手数料|てすうりょう}を{比|くら}べました。"
       }
      ],
+     "labelSv": "sparande",
      "explanation": {
       "sv": "En fond är ett sätt att spara tillsammans med många andra. Alla spararnas pengar läggs ihop, och fonden köper aktier eller obligationer för dem. Varje sparare äger en liten del av fonden. Eftersom fonden äger många olika värdepapper är risken mindre än om man köper en enda aktie.",
       "ja": "「fond」は、たくさんの{人|ひと}と{一緒|いっしょ}に{貯蓄|ちょちく}する{方法|ほうほう}です。{全員|ぜんいん}のお{金|かね}をまとめ、ファンドが{株|かぶ}や{債券|さいけん}を{買|か}います。{一人一人|ひとりひとり}がファンドの{小|ちい}さな{一部|いちぶ}を{持|も}ちます。たくさんの{種類|しゅるい}の{有価証券|ゆうかしょうけん}を{持|も}つので、{一|ひと}つの{株|かぶ}だけを{買|か}うよりもリスクが{小|ちい}さくなります。"
      },
+     "collocations": [
+      "spara i fonder",
+      "välja fond"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -238,9 +327,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fond.2",
+     "ja": "（{料理|りょうり}の）フォン、だし",
+     "defSv": "En stark buljong av ben eller grönsaker som man använder i såser och soppor.",
+     "defJa": "{骨|ほね}や{野菜|やさい}を{煮|に}て{作|つく}る{濃|こ}いだしで、ソースやスープに{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Såsen blir godare med lite fond.",
+       "ja": "{少|すこ}しフォンを{入|い}れると、ソースがおいしくなります。"
+      }
+     ],
+     "labelSv": "i matlagning",
+     "tags": [
+      "mat"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
+    },
+    {
+     "id": "s.fond.3",
+     "ja": "{基金|ききん}",
+     "defSv": "Pengar som har samlats för att användas till något särskilt.",
+     "defJa": "ある{目的|もくてき}のために{集|あつ}められたお{金|かね}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skolan har en fond för elevernas resor.",
+       "ja": "その{学校|がっこう}には、{生徒|せいと}の{旅行|りょこう}のための{基金|ききん}があります。"
+      }
+     ],
+     "labelSv": "för ett syfte",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fondandel",
@@ -266,12 +404,20 @@
       {
        "sv": "Han köpte fondandelar för 1 000 kronor.",
        "ja": "{彼|かれ}は1,000クローナ{分|ぶん}のファンドの{持|も}ち{分|ぶん}を{買|か}いました。"
+      },
+      {
+       "sv": "Värdet på hennes fondandelar har ökat i år.",
+       "ja": "{今年|ことし}、{彼女|かのじょ}のファンドの{持|も}ち{分|ぶん}の{価値|かち}は{上|あ}がりました。"
       }
      ],
      "explanation": {
       "sv": "När man sparar i en fond köper man fondandelar. Värdet på en fondandel räknas ut varje dag och beror på värdet av allt som fonden äger. Om aktierna i fonden går upp blir varje fondandel mer värd.",
       "ja": "ファンドで{貯蓄|ちょちく}するときは、「fondandel（{持|も}ち{分|ぶん}）」を{買|か}います。{持|も}ち{分|ぶん}の{価値|かち}は{毎日|まいにち}{計算|けいさん}され、ファンドが{持|も}っているもの{全体|ぜんたい}の{価値|かち}によって{決|き}まります。ファンドの{中|なか}の{株|かぶ}が{上|あ}がると、{持|も}ち{分|ぶん}の{価値|かち}も{上|あ}がります。"
      },
+     "collocations": [
+      "köpa fondandelar",
+      "sälja fondandelar"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -281,7 +427,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktiefond",
@@ -307,12 +457,20 @@
       {
        "sv": "En aktiefond passar den som sparar länge.",
        "ja": "{株式投資信託|かぶしきとうししんたく}は、{長|なが}く{貯蓄|ちょちく}する{人|ひと}に{向|む}いています。"
+      },
+      {
+       "sv": "Hans aktiefond gick ner tjugo procent på ett år.",
+       "ja": "{彼|かれ}の{株式投資信託|かぶしきとうししんたく}は1{年|ねん}で20パーセント{下|さ}がりました。"
       }
      ],
      "explanation": {
       "sv": "En aktiefond köper aktier i många olika företag. Den kan gå upp mycket under bra år och ner mycket under dåliga år. Därför passar den bäst för den som sparar i många år och kan vänta när kurserna går ner.",
       "ja": "「aktiefond」は、たくさんの{会社|かいしゃ}の{株|かぶ}を{買|か}うファンドです。よい{年|とし}には{大|おお}きく{上|あ}がり、{悪|わる}い{年|とし}には{大|おお}きく{下|さ}がることがあります。そのため、{何年|なんねん}も{貯蓄|ちょちく}を{続|つづ}け、{株価|かぶか}が{下|さ}がっても{待|ま}てる{人|ひと}に{一番|いちばん}{向|む}いています。"
      },
+     "collocations": [
+      "spara i en aktiefond",
+      "en global aktiefond"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -322,7 +480,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räntefond",
@@ -348,12 +510,20 @@
       {
        "sv": "En räntefond har lägre risk än en aktiefond.",
        "ja": "{債券投資信託|さいけんとうししんたく}は{株式投資信託|かぶしきとうししんたく}よりリスクが{低|ひく}いです。"
+      },
+      {
+       "sv": "Hon flyttade pengarna till en räntefond innan hon köpte lägenheten.",
+       "ja": "{彼女|かのじょ}はマンションを{買|か}う{前|まえ}に、お{金|かね}を{債券投資信託|さいけんとうししんたく}に{移|うつ}しました。"
       }
      ],
      "explanation": {
       "sv": "En räntefond köper obligationer och andra räntepapper. Värdet går inte upp och ner lika mycket som i en aktiefond, men pengarna brukar också växa långsammare. Många använder räntefonder för pengar som de behöver om några år.",
       "ja": "「räntefond」は、{債券|さいけん}などの{金利商品|きんりしょうひん}を{買|か}うファンドです。{株式投資信託|かぶしきとうししんたく}ほど{値段|ねだん}が{上下|じょうげ}しませんが、ふつう{増|ふ}え{方|かた}も{小|ちい}さくなります。{数年後|すうねんご}に{必要|ひつよう}なお{金|かね}のために{使|つか}う{人|ひと}が{多|おお}いです。"
      },
+     "collocations": [
+      "spara i en räntefond",
+      "en räntefond med låg risk"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -363,7 +533,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.blandfond",
@@ -389,12 +563,20 @@
       {
        "sv": "Pappa sparar i en blandfond.",
        "ja": "{父|ちち}はバランス{型|がた}ファンドで{貯蓄|ちょちく}しています。"
+      },
+      {
+       "sv": "En blandfond kan vara ett bra första val för den som är ny.",
+       "ja": "バランス{型|がた}ファンドは、{初|はじ}めての{人|ひと}にとってよい{最初|さいしょ}の{選択|せんたく}になることがあります。"
       }
      ],
      "explanation": {
       "sv": "En blandfond är en blandning av en aktiefond och en räntefond. Den äger både aktier och räntepapper, till exempel hälften av varje. Den passar den som vill ha lite av båda och inte vill välja själv.",
       "ja": "「blandfond」は、{株式投資信託|かぶしきとうししんたく}と{債券投資信託|さいけんとうししんたく}を{混|ま}ぜたようなファンドです。たとえば{半分|はんぶん}ずつ、{株|かぶ}と{債券|さいけん}の{両方|りょうほう}を{持|も}ちます。{両方|りょうほう}を{少|すこ}しずつ{持|も}ちたいけれど、{自分|じぶん}で{選|えら}びたくない{人|ひと}に{向|む}いています。"
      },
+     "collocations": [
+      "spara i en blandfond",
+      "en blandfond med låg risk"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -404,7 +586,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.index",
@@ -430,6 +616,10 @@
       {
        "sv": "Indexet steg med två procent förra veckan.",
        "ja": "{先週|せんしゅう}、{指数|しすう}は2パーセント{上|あ}がりました。"
+      },
+      {
+       "sv": "Matpriserna mäts med ett särskilt index.",
+       "ja": "{食料品|しょくりょうひん}の{値段|ねだん}は、{特別|とくべつ}な{指数|しすう}で{測|はか}られます。"
       }
      ],
      "labelSv": "priser",
@@ -437,6 +627,11 @@
       "sv": "Ett index visar hur det går för en hel grupp, till exempel de största företagen på en börs. Om de flesta aktierna i gruppen går upp, går också index upp. Det finns också index för priser, till exempel ett index som visar hur matpriserna ändras.",
       "ja": "「index」は、{取引所|とりひきじょ}の{大企業|だいきぎょう}など、あるグループ{全体|ぜんたい}の{動|うご}きを{示|しめ}すものです。グループの{株|かぶ}の{多|おお}くが{上|あ}がると、{指数|しすう}も{上|あ}がります。{食料品|しょくりょうひん}の{値段|ねだん}の{変化|へんか}を{示|しめ}す{物価指数|ぶっかしすう}のような、{価格|かかく}の{指数|しすう}もあります。"
      },
+     "collocations": [
+      "index stiger",
+      "index sjunker",
+      "följa ett index"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -551,7 +746,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-21"
+    "date": "2026-12-02"
    }
   },
   {
@@ -578,12 +773,20 @@
       {
        "sv": "Många väljer en indexfond för att den är billig.",
        "ja": "{安|やす}いので、インデックスファンドを{選|えら}ぶ{人|ひと}が{多|おお}いです。"
+      },
+      {
+       "sv": "En global indexfond äger aktier i tusentals företag.",
+       "ja": "{世界|せかい}の{株|かぶ}に{投資|とうし}するインデックスファンドは、{何千|なんぜん}もの{会社|かいしゃ}の{株|かぶ}を{持|も}っています。"
       }
      ],
      "explanation": {
       "sv": "En indexfond köper helt enkelt alla aktier som finns i ett index. Ingen behöver välja aktier, och därför är förvaltningsavgiften låg. Fonden går upp och ner ungefär lika mycket som indexet.",
       "ja": "インデックスファンドは、ある{指数|しすう}に{含|ふく}まれる{株|かぶ}を{全部|ぜんぶ}{買|か}います。{株|かぶ}を{選|えら}ぶ{人|ひと}が{必要|ひつよう}ないので、{信託報酬|しんたくほうしゅう}が{安|やす}くなります。ファンドは{指数|しすう}とほぼ{同|おな}じだけ{上|あ}がったり{下|さ}がったりします。"
      },
+     "collocations": [
+      "spara i en indexfond",
+      "en global indexfond"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -593,7 +796,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förvaltningsavgift",
@@ -619,12 +826,20 @@
       {
        "sv": "Fonden har en förvaltningsavgift på 0,2 procent.",
        "ja": "そのファンドの{信託報酬|しんたくほうしゅう}は0.2パーセントです。"
+      },
+      {
+       "sv": "Indexfonder har ofta en låg förvaltningsavgift.",
+       "ja": "インデックスファンドは、{信託報酬|しんたくほうしゅう}が{低|ひく}いことが{多|おお}いです。"
       }
      ],
      "explanation": {
       "sv": "Förvaltningsavgiften är det som det kostar varje år att ha pengar i en fond. Den räknas i procent av pengarna i fonden och dras automatiskt, så man märker den inte. En skillnad på en procent per år kan bli mycket pengar efter tjugo eller trettio år. Därför är det bra att jämföra avgifterna.",
       "ja": "「förvaltningsavgift」は、ファンドにお{金|かね}を{入|い}れておくために{毎年|まいとし}かかる{料金|りょうきん}です。ファンドの{金額|きんがく}の{何|なん}パーセントという{形|かたち}で{自動的|じどうてき}に{引|ひ}かれるので、{気|き}づきにくいです。{年|ねん}1パーセントの{違|ちが}いでも、20{年|ねん}、30{年|ねん}たつと{大|おお}きな{金額|きんがく}になります。だから{手数料|てすうりょう}を{比|くら}べることが{大切|たいせつ}です。"
      },
+     "collocations": [
+      "låg förvaltningsavgift",
+      "förvaltningsavgiften dras"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -634,7 +849,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fondspara",
@@ -661,6 +880,10 @@
       {
        "sv": "Allt fler unga fondsparar.",
        "ja": "ファンドで{貯蓄|ちょちく}する{若者|わかもの}が{増|ふ}えています。"
+      },
+      {
+       "sv": "Många föräldrar fondsparar till sina barn.",
+       "ja": "{多|おお}くの{親|おや}が{子|こ}どものためにファンドで{貯蓄|ちょちく}しています。"
       }
      ],
      "explanation": {
@@ -670,6 +893,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "collocations": [
+      "fondspara varje månad",
+      "fondspara till barnen"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -679,7 +906,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.månadsspara",
@@ -706,6 +937,10 @@
       {
        "sv": "Hon månadssparar 300 kronor i en indexfond.",
        "ja": "{彼女|かのじょ}はインデックスファンドに{毎月|まいつき}300クローナを{積|つ}み{立|た}てています。"
+      },
+      {
+       "sv": "Han har månadssparat i tio år.",
+       "ja": "{彼|かれ}は10{年間|ねんかん}、{毎月|まいつき}{積|つ}み{立|た}ててきました。"
       }
      ],
      "explanation": {
@@ -716,6 +951,10 @@
       "subject": "Hon",
       "complement": "i en fond"
      },
+     "collocations": [
+      "månadsspara i fonder",
+      "månadsspara 500 kronor"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -725,7 +964,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.investeringssparkonto",
@@ -751,12 +994,20 @@
       {
        "sv": "Hon har sina fonder på ett investeringssparkonto.",
        "ja": "{彼女|かのじょ}は{投資信託|とうししんたく}を{投資貯蓄口座|とうしちょちくこうざ}で{持|も}っています。"
+      },
+      {
+       "sv": "Han öppnade ett investeringssparkonto i appen.",
+       "ja": "{彼|かれ}はアプリで{投資貯蓄口座|とうしちょちくこうざ}を{開|ひら}きました。"
       }
      ],
      "explanation": {
       "sv": "Ett investeringssparkonto är ett konto för aktier och fonder. Man betalar inte skatt när man säljer något som har gått upp i värde. I stället betalar man varje år en skatt som räknas på hur mycket pengar som finns på kontot. En del av sparandet är fritt från skatt. Man behöver inte deklarera själv, eftersom banken rapporterar till Skatteverket.",
       "ja": "「investeringssparkonto」は、よく「ISK」と{呼|よ}ばれる、{株|かぶ}や{投資信託|とうししんたく}のための{口座|こうざ}です。{利益|りえき}が{出|で}て{売|う}っても、そのときは{税金|ぜいきん}がかかりません。その{代|か}わりに、{口座|こうざ}にあるお{金|かね}の{額|がく}をもとに{計算|けいさん}した{税金|ぜいきん}を{毎年|まいとし}{払|はら}います。{一定額|いっていがく}までは{非課税|ひかぜい}です。{銀行|ぎんこう}が{税務署|ぜいむしょ}（Skatteverket）に{報告|ほうこく}するので、{自分|じぶん}で{申告|しんこく}する{必要|ひつよう}はありません。"
      },
+     "collocations": [
+      "öppna ett investeringssparkonto",
+      "spara på ett investeringssparkonto"
+     ],
      "tags": [
       "ekonomi",
       "sparande",
@@ -766,7 +1017,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

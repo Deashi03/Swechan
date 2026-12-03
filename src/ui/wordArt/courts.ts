@@ -9,7 +9,7 @@
  * The three court levels are drawn as courthouses growing larger on three steps. No words in the
  * pictures; numerals and § only where they count or number things.
  */
-import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -162,7 +162,7 @@ export const COURT_MOTIFS: Record<string, Svg> = {
   'domst.klient': all(mini(30, 66, ADV, 'flat', 1.15), mini(90, 66, C.orange, 'frown', 1.15), desk(60, 78, 104), pad(42, 72, 0.55), say(60, 34, 22, 16, 82, 54, q(60, 34, 11)), ring(90, 66, 20, HL)),
   'domst.offentlig-försvarare': all(court(26, 44, 0.55), arrow(46, 50, 60, 60, HL, 2.2), fig(74, ADV, 'smile', { h: 0.84 }), fig(102, DEFN, 'calm', { h: 0.7 }), flagSE(6, 84, 0.8), coins(30, 104, 3, 6), arrow(40, 98, 56, 94, C.gold, 2), ground),
   'domst.förordna': all(bench(8, 70, 34, 14), mini(39, 24, JUDGE, 'flat'), doc(54, 62, 0.55, seal(0, 6, 5, C.gold, star(0, 6, 3, C.white)), 2), curveArrow('M50 50 C56 58 70 64 80 66', 80, 66, 20, HL, 2.2), greyed(fig(16, ADV, 'calm', { h: 0.62 })), greyed(fig(40, ADV, 'calm', { h: 0.62 })), fig(94, ADV, 'smile', { h: 0.72 }), star(100, 66, 4, C.gold), ring(94, 72, 22, HL), ground),
-  'domst.företräda.2': all(bench(78, 114, 60, 52), mini(96, 50, JUDGE, 'flat'), fig(54, ADV, 'calm', { h: 0.9 }), sb(54, 0.9, 1, 18, 14, (cx, cy) => lines(cx, cy - 3, 10, 2, C.navy)), fig(18, C.orange, 'calm', { h: 0.74 }), line('M28 70 L40 70', HL, 2, '3 2'), arrow(36, 70, 42, 70, HL, 2)),
+  'domst.företräda.2': all(bench(78, 114, 60, 52), mini(96, 50, JUDGE, 'flat'), fig(54, ADV, 'calm', { h: 0.9 }), sb(54, 0.9, 1, 18, 14, (cx, cy) => lines(cx, cy - 3, 10, 2, C.navy)), fig(18, C.orange, 'calm', { h: 0.74 }), waIn('b6-ct-foretrada', -8, 0, line('M28 70 L40 70', HL, 2, '3 2'), arrow(36, 70, 42, 70, HL, 2))),
   'domst.yrka': all(bench(72, 114, 60, 52), mini(93, 50, JUDGE, 'flat'), fig(52, PROS, 'calm', { h: 0.86 }), reach(52, 0.86, 1, 70, 46), palm(70, 42, 1.1), sb(52, 0.86, -1, 26, 22, (cx, cy) => all(cuffs(cx - 3, cy, 0.45), ex(cx + 9, cy, 13))), greyed(fig(14, C.grey, 'calm', { h: 0.52 })), greyed(say(18, 44, 20, 10, 14, 58, lines(18, 42, 11, 2, C.grey))), ground),
   'domst.yrkande.2': all(bench(56, 114, 66, 46), mini(86, 56, JUDGE, 'flat'), doc(32, 58, 1.7, all(cuffs(0, -2, 0.55), ex(0, 12, 12)), 0), ring(32, 58, 30, HL), arrow(58, 46, 70, 46, HL, 2.4), greyed(say(90, 22, 30, 14, 80, 36, lines(90, 20, 18, 2, C.grey)))),
 
@@ -173,14 +173,14 @@ export const COURT_MOTIFS: Record<string, Svg> = {
   'domst.målsägandebiträde': all(rect(4, 6, 112, 106, WALL, 2, null), panel(28, [0, 1, 2, 3]), mini(30, 80, ADV, 'flat'), briefcase(14, 104, 0.6), mini(58, 80, VICT, 'frown'), plasterM(61, 74), desk(44, 89, 54), say(30, 56, 16, 12, 30, 70, lines(30, 54, 8, 2, C.navy)), ring(30, 78, 15, HL), greyed(seat(98, 80, DEFN, 'flat', 24))),
   'domst.vittnesstöd': all(door2(96, 44, 26, 68), rect(86, 28, 20, 10, C.white, 1, C.ink, 1), scales(96, 33, 0.2), fig(30, C.pink, 'smile', { h: 0.84 }), badge(30, 66, 1.3), reach(30, 0.84, 1, 50, 60), fig(62, WIT, 'frown', { h: 0.78 }), drops(72, 30), arrow(70, 100, 82, 100, HL, 2), ground),
   'domst.förneka': all(fig(36, DEFN, 'angry', { h: 0.9 }), sb(36, 0.9, 1, 34, 26, (cx, cy) => all(fist(cx - 6, cy, 1.1), mini(cx + 8, cy - 2, C.grey, 'frown', 0.5), cross(cx, cy, 1.3))), greyed(doc(96, 84, 0.8, para(0, 4, 12), 3)), ground),
-  'domst.inställa-sig': all(court(74, 74, 0.95), door2(74, 82, 12, 18, true), fig(46, C.green, 'calm', { h: 0.72 }), reach(46, 0.72, -1, 28, 70), envelope(22, 72, 0.6, true), clock(22, 48, 7, 10), clock(92, 22, 8, 10), check(106, 38, 0.9), ground),
-  'domst.utebli': all(rect(4, 6, 112, 106, WALL, 2, null), stand(60, 86), path('M48 62 C48 44 72 44 72 62 L72 80 L48 80 Z', 'none', C.grey, 1.6), circle(60, 44, 9, 'none', C.grey, 1.6), clock(20, 30, 9, 3), noB(96, 30, 10), greyed(bench(8, 112, 98, 14))),
+  'domst.inställa-sig': all(court(74, 74, 0.95), door2(74, 82, 12, 18, true), waIn('b6-ct-instal', -14, 0, fig(46, C.green, 'calm', { h: 0.72 }), reach(46, 0.72, -1, 28, 70), envelope(22, 72, 0.6, true)), clock(22, 48, 7, 10), clock(92, 22, 8, 10), check(106, 38, 0.9), ground),
+  'domst.utebli': all(rect(4, 6, 112, 106, WALL, 2, null), stand(60, 86), path('M48 62 C48 44 72 44 72 62 L72 80 L48 80 Z', 'none', C.grey, 1.6), circle(60, 44, 9, 'none', C.grey, 1.6), clock(20, 30, 9, 3), waPulse('b6-ct-utebli', noB(96, 30, 10)), greyed(bench(8, 112, 98, 14))),
   'domst.videolänk': all(rect(4, 6, 112, 106, WALL, 2, null), screen(60, 42, 64, 44, mini(60, 46, WIT, 'smile', 1.2)), line('M60 64 L60 84 M50 84 L70 84', C.ink, 2), rect(86, 70, 10, 7, C.dark, 1.5, C.ink, 1), circle(84, 73.5, 2.4, C.grey, C.ink, 0.8), panel(92, [], ['flat', 'flat', 'flat', 'flat'])),
 
   // ── 1434 Åtal och stämning ──
   'domst.åtal': all(fig(22, PROS, 'calm', { h: 0.86 }), reach(22, 0.86, 1, 44, 66), folder(54, 66, 1.1, '#e8c46a', all(mini(-4, 2, DEFN, 'frown', 0.45), para(8, 4, 9))), arrow(68, 66, 78, 66, HL, 2.6), court(96, 80, 0.5), greyed(envelope(100, 26, 0.6)), cross(100, 26, 1), ground),
-  'domst.åtala': all(fig(22, PROS, 'calm', { h: 0.88 }), reach(22, 0.88, 1, 42, 60), doc(48, 58, 0.55, para(0, 4, 12), 3), arrow(58, 58, 74, 64, HL, 2.6), court(94, 38, 0.46), fig(94, DEFN, 'frown', { h: 0.62 }), ground),
-  'domst.väcka-åtal': all(fig(20, PROS, 'calm', { h: 0.84 }), reach(20, 0.84, 1, 40, 64), envelope(48, 64, 0.65), arrow(58, 64, 72, 64, HL, 2.4), court(92, 70, 0.62), rect(86, 82, 12, 4, C.dark, 1, null), ground),
+  'domst.åtala': all(fig(22, PROS, 'calm', { h: 0.88 }), reach(22, 0.88, 1, 42, 60), doc(48, 58, 0.55, para(0, 4, 12), 3), waIn('b6-ct-atala', -12, -4, arrow(58, 58, 74, 64, HL, 2.6)), court(94, 38, 0.46), fig(94, DEFN, 'frown', { h: 0.62 }), ground),
+  'domst.väcka-åtal': all(fig(20, PROS, 'calm', { h: 0.84 }), reach(20, 0.84, 1, 40, 64), envelope(48, 64, 0.65), waIn('b6-ct-vacka', -12, 0, arrow(58, 64, 72, 64, HL, 2.4)), court(92, 70, 0.62), rect(86, 82, 12, 4, C.dark, 1, null), ground),
   'domst.åtalsplikt': all(fig(24, PROS, 'calm', { h: 0.8 }), ex(24, 18, 16), reach(24, 0.8, 1, 42, 66), doc(46, 66, 0.4), fprint(46, 54, 0.5), arrow(54, 56, 76, 40, C.green, 3), court(94, 46, 0.5), line('M54 76 L76 94', C.grey, 2.4), greyed(bin(90, 98, 1)), cross(66, 86, 1.3), ground),
   'domst.tillräckliga-skäl': all(gauge(22, 22, 24, 84, 0.84, HL, 0.66), doc(74, 76, 0.7), photo(86, 52, 0.7), fprint(70, 40, 0.7), okB(98, 26, 10), ground),
   'domst.åtalsunderlåtelse': all(fig(28, PROS, 'calm', { h: 0.9 }), reach(28, 0.9, 1, 50, 62), doc(54, 60, 0.5, circle(0, 4, 3, C.grey, C.ink, 0.8), 3), line('M64 60 L86 60', C.grey, 2.4), cross(76, 60, 1.2), greyed(court(98, 72, 0.42)), ground),
@@ -195,7 +195,7 @@ export const COURT_MOTIFS: Record<string, Svg> = {
   'domst.huvudförhandling': all(rect(4, 6, 112, 106, WALL, 2, null), cal(20, 22, 0.75, [4], HL), clock(100, 22, 8, 9), panel(42), mini(14, 86, PROS), mini(34, 86, VICT), desk(24, 95, 38), mini(86, 86, ADV), mini(106, 86, DEFN, 'frown'), desk(96, 95, 36), mini(60, 88, WIT, 'flat', 0.8), rect(52, 100, 16, 12, C.brown, 1, C.ink, 1.1)),
   'domst.inför-stängda-dörrar': all(rect(40, 10, 76, 102, WALL, 2, null), door2(78, 38, 34, 74), rect(66, 22, 24, 12, C.white, 1, C.ink, 1), scales(78, 28, 0.24), line('M58 64 L98 64', RED, 3), ...[16, 34].map((x) => greyed(fig(x, C.grey, 'frown', { h: 0.62 }))), ground),
   'domst.sakframställning': all(bench(70, 114, 52, 60), mini(92, 42, JUDGE, 'flat'), fig(30, PROS, 'calm', { h: 0.84 }), sb(30, 0.84, 1, 40, 22, (cx, cy) => all(num(cx - 13, cy, '1', 9), arrow(cx - 8, cy, cx - 3, cy, HL, 1.6), num(cx, cy, '2', 9), arrow(cx + 5, cy, cx + 10, cy, HL, 1.6), num(cx + 14, cy, '3', 9))), doc(58, 98, 0.55), ground),
-  'domst.avlägga-ed': all(rect(4, 6, 112, 106, WALL, 2, null), greyed(bench(10, 110, 28, 14)), greyed(mini(49, 18, JUDGE, 'flat', 0.8)), fig(60, WIT, 'calm', { h: 0.86 }), reach(60, 0.86, 1, 82, 40), palm(82, 36, 1.2), stand(60, 94)),
+  'domst.avlägga-ed': all(rect(4, 6, 112, 106, WALL, 2, null), greyed(bench(10, 110, 28, 14)), greyed(mini(49, 18, JUDGE, 'flat', 0.8)), fig(60, WIT, 'calm', { h: 0.86 }), waIn('b6-ct-ed', 0, 10, reach(60, 0.86, 1, 82, 40), palm(82, 36, 1.2)), stand(60, 94)),
   'domst.vittnesmål': all(say(64, 40, 88, 52, 22, 80, all(eye(40, 40, 1.2), arrow(52, 40, 60, 40, C.grey, 1.6), fist(74, 36, 1.3), mini(90, 42, C.grey, 'frown', 0.7))), greyed(stand(18, 96)), greyed(mini(18, 86, WIT, 'flat', 0.8)), lines(64, 76, 40, 2, C.navy)),
   'domst.huvudförhör': all(stand(60, 92), mini(60, 82, WIT, 'flat'), mini(18, 82, ADV), desk(18, 91, 26), say(30, 50, 18, 16, 22, 70, q(30, 50, 12)), num(18, 104, '1', 10), line('M30 84 L48 84', ADV, 1.8, '3 2'), greyed(seat(102, 82, PROS, 'flat', 26)), ground),
   'domst.motförhör': all(stand(60, 92), mini(60, 82, WIT, 'frown'), drops(70, 68), greyed(seat(18, 82, ADV, 'flat', 26)), mini(102, 82, PROS), desk(102, 91, 26), say(90, 50, 18, 16, 98, 70, q(90, 50, 12)), num(102, 104, '2', 10), arrow(88, 82, 74, 82, HL, 1.8), ground),
@@ -208,7 +208,7 @@ export const COURT_MOTIFS: Record<string, Svg> = {
   'domst.skiljaktig': all(panel(56, [], ['smile', 'smile', 'smile', 'frown']), ...[27, 49, 71].map((x) => check(x, 30, 0.8)), cross(93, 30, 1.2), ring(93, 54, 16, HL), ground),
   'domst.domslut': all(doc(56, 58, 2.3, all(rect(-12, -16, 24, 11, 'rgba(228,87,46,0.22)', 1, null), scales(-6, -11, 0.18), check(6, -11, 0.45)), 0), ring(56, 30, 18, HL)),
   'domst.domskäl': all(doc(52, 58, 2.3, all(rect(-12, -16, 24, 8, C.grey2, 1, null), rect(-12, -2, 24, 18, 'rgba(228,87,46,0.18)', 1, null)), 0), mag(92, 76, 1.4)),
-  'domst.fälla': all(bench(10, 110, 40, 16), mini(49, 30, JUDGE), arrow(60, 60, 60, 74, RED, 3.4), fig(60, DEFN, 'frown', { h: 0.42 }), cuffs(88, 100, 1), ground),
+  'domst.fälla': all(bench(10, 110, 40, 16), mini(49, 30, JUDGE), waIn('b6-ct-falla', 0, -10, arrow(60, 60, 60, 74, RED, 3.4)), fig(60, DEFN, 'frown', { h: 0.42 }), cuffs(88, 100, 1), ground),
   'domst.fria.2': all(court(28, 72, 0.9), door2(28, 74, 14, 18, true), fig(74, DEFN, 'laugh', { h: 0.82 }), cuffsOpen(76, 104, 0.8), arrow(92, 80, 110, 80, C.green, 2.8), okB(100, 26, 10), greyed(cuffs(24, 22, 0.8)), cross(24, 22, 1.2), ground),
   'domst.frikänna': all(bench(10, 110, 34, 16), mini(49, 24, JUDGE, 'smile'), doc(86, 22, 0.5, check(0, 4, 0.5)), fig(56, DEFN, 'laugh', { h: 0.56 }), cuffsOpen(86, 98, 0.9), okB(86, 76, 9), greyed(cuffs(18, 96, 0.7)), cross(18, 96, 1.1), ground),
   'domst.fällande-dom': all(doc(54, 58, 2.2, all(scales(0, -9, 0.26), seal(0, 9, 6, RED)), 0), cuffs(100, 96, 1)),

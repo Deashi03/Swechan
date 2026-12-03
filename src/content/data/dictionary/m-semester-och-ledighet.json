@@ -71,6 +71,10 @@
        "ja": "{今年|ことし}はまだ{有給休暇|ゆうきゅうきゅうか}が5{日|にち}{残|のこ}っています。"
       }
      ],
+     "explanation": {
+      "sv": "En semesterdag är en ledig dag med lön. Enligt lagen har man rätt till 25 semesterdagar om året, och vissa avtal ger fler.",
+      "ja": "「semesterdag」は{給料|きゅうりょう}が{出|で}る{休|やす}みの{日|ひ}です。{法律|ほうりつ}では{年|ねん}25{日|にち}の{権利|けんり}があり、{協約|きょうやく}によってはもっと{多|おお}くなります。"
+     },
      "tags": [
       "arbete",
       "ledighet"
@@ -79,7 +83,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.semesterlagen",
@@ -100,12 +108,20 @@
       {
        "sv": "Enligt semesterlagen har alla rätt till 25 semesterdagar.",
        "ja": "{休暇法|きゅうかほう}によると、{誰|だれ}でも25{日|にち}の{休暇|きゅうか}を{取|と}る{権利|けんり}があります。"
+      },
+      {
+       "sv": "Semesterlagen säger att man ska få fyra veckor ledigt i följd på sommaren.",
+       "ja": "{休暇法|きゅうかほう}では、{夏|なつ}に4{週間|しゅうかん}{続|つづ}けて{休|やす}めることになっています。"
       }
      ],
      "explanation": {
       "sv": "Semesterlagen gäller alla i Sverige som har ett jobb hos en arbetsgivare. Den säger bland annat att man har rätt till 25 semesterdagar om året och till fyra veckor i följd under juni, juli eller augusti, om man inte har kommit överens om något annat. Den som har fler än 20 semesterdagar kan spara de dagar som är över till ett senare år.",
       "ja": "「semesterlagen」は、スウェーデンで{雇|やと}われているすべての{人|ひと}に{適用|てきよう}される{法律|ほうりつ}です。{年|ねん}に25{日|にち}の{休暇|きゅうか}の{権利|けんり}や、{別|べつ}の{取|と}り{決|き}めがなければ6{月|がつ}から8{月|がつ}の{間|あいだ}に4{週間|しゅうかん}{続|つづ}けて{休|やす}む{権利|けんり}などを{定|さだ}めています。20{日|にち}より{多|おお}い{休暇|きゅうか}がある{人|ひと}は、{超|こ}えた{分|ぶん}を{後|あと}の{年|とし}に{持|も}ち{越|こ}すことができます。"
      },
+     "collocations": [
+      "enligt semesterlagen",
+      "semesterlagen säger att …"
+     ],
      "tags": [
       "arbete",
       "ledighet"
@@ -114,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sammanhängande",
@@ -140,21 +160,61 @@
       {
        "sv": "Hon vill ha fyra veckors sammanhängande semester i sommar.",
        "ja": "{彼女|かのじょ}はこの{夏|なつ}、4{週間|しゅうかん}{続|つづ}けて{休暇|きゅうか}を{取|と}りたいと{思|おも}っています。"
+      },
+      {
+       "sv": "Det regnade fem sammanhängande dagar.",
+       "ja": "5{日間|かかん}{続|つづ}けて{雨|あめ}が{降|ふ}りました。"
       }
      ],
+     "labelSv": "utan avbrott",
      "explanation": {
       "sv": "Sammanhängande betyder att något inte är uppdelat i flera delar. Om man har tre veckors sammanhängande semester är man ledig tre veckor i följd, utan att arbeta emellan. Ordet används också om text: en sammanhängande text är en text där meningarna hör ihop.",
       "ja": "「sammanhängande」は、いくつかの{部分|ぶぶん}に{分|わ}かれていないことを{表|あらわ}します。「tre veckors sammanhängande semester」なら、{間|あいだ}に{仕事|しごと}をはさまず3{週間|しゅうかん}{続|つづ}けて{休|やす}むことです。{文章|ぶんしょう}についても{使|つか}い、「en sammanhängande text」は{文|ぶん}がつながっている{文章|ぶんしょう}のことです。"
      },
+     "collocations": [
+      "sammanhängande semester",
+      "tre sammanhängande dagar"
+     ],
      "tags": [
       "arbete",
       "ledighet"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.sammanhängande.2",
+     "ja": "{筋|すじ}の{通|とお}った、まとまりのある",
+     "defSv": "Som hänger ihop så att man förstår, till exempel en text.",
+     "defJa": "{内容|ないよう}がつながっていて{理解|りかい}しやすい（{文章|ぶんしょう}など）。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skriv en sammanhängande text om din sommar.",
+       "ja": "{夏|なつ}のことについて、まとまりのある{文章|ぶんしょう}を{書|か}いてください。"
+      }
+     ],
+     "labelSv": "om text",
+     "collocations": [
+      "en sammanhängande text",
+      "berätta sammanhängande"
+     ],
+     "tags": [
+      "språk"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tjänstledighet",
@@ -180,12 +240,21 @@
       {
        "sv": "Han ansökte om tjänstledighet för att studera ett år.",
        "ja": "{彼|かれ}は{一年間|いちねんかん}{勉強|べんきょう}するために{休職|きゅうしょく}を{申請|しんせい}しました。"
+      },
+      {
+       "sv": "Hon är tjänstledig i ett år för att prova ett annat jobb.",
+       "ja": "{彼女|かのじょ}はほかの{仕事|しごと}を{試|ため}すために、{一年間|いちねんかん}{休職|きゅうしょく}しています。"
       }
      ],
      "explanation": {
       "sv": "Tjänstledighet betyder att man är ledig från jobbet en längre tid, till exempel för att studera, prova ett annat jobb eller starta ett företag. Man får ingen lön, men man har kvar sin anställning och kan komma tillbaka. Ibland har man rätt till tjänstledighet enligt lag, till exempel om man ska studera. Annars är det arbetsgivaren som bestämmer. Man säger att man är tjänstledig.",
       "ja": "「tjänstledighet」は、たとえば{勉強|べんきょう}する、{別|べつ}の{仕事|しごと}を{試|ため}す、{会社|かいしゃ}を{始|はじ}めるなどのために、{長|なが}い{間|あいだ}{仕事|しごと}を{休|やす}むことです。{給料|きゅうりょう}は{出|で}ませんが、{雇用|こよう}は{続|つづ}いていて、{職場|しょくば}に{戻|もど}ることができます。{勉強|べんきょう}のためなど、{法律|ほうりつ}で{権利|けんり}が{認|みと}められている{場合|ばあい}もありますが、それ{以外|いがい}は{雇用主|こようぬし}が{決|き}めます。「tjänstledig（{休職中|きゅうしょくちゅう}の）」という{形容詞|けいようし}もあります。"
      },
+     "collocations": [
+      "ansöka om tjänstledighet",
+      "få tjänstledighet",
+      "vara tjänstledig"
+     ],
      "tags": [
       "arbete",
       "ledighet"
@@ -194,7 +263,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sjukskriven",
@@ -229,7 +302,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kompledig",
@@ -261,6 +338,10 @@
       "sv": "Ordet är vardagligt och mycket vanligt på svenska arbetsplatser.",
       "ja": "{正式|せいしき}には「kompensationsledig」と{言|い}います。スウェーデンの{職場|しょくば}でとてもよく{使|つか}われる、くだけた{言葉|ことば}です。"
      },
+     "explanation": {
+      "sv": "Man är kompledig när man är ledig i stället för att få betalt för övertid. Man får alltså tid i stället för pengar.",
+      "ja": "{残業代|ざんぎょうだい}の{代|か}わりに{休|やす}みを{取|と}るとき、「kompledig」と{言|い}います。つまり、お{金|かね}の{代|か}わりに{時間|じかん}をもらうのです。"
+     },
      "tags": [
       "arbete",
       "ledighet"
@@ -269,7 +350,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.få-ledigt",
@@ -298,6 +383,10 @@
        "ja": "{姉|あね}の{結婚式|けっこんしき}に{行|い}くために{休|やす}みをもらいました。"
       }
      ],
+     "explanation": {
+      "sv": "Man får ledigt när arbetsgivaren säger ja till att man inte arbetar en viss tid. Man frågar sin chef om man kan få ledigt.",
+      "ja": "「få ledigt」は、ある{期間|きかん}{働|はたら}かないことを{雇用主|こようぬし}が{認|みと}めてくれることです。{休|やす}めるかどうかは{上司|じょうし}に{聞|き}きます。"
+     },
      "frame": {
       "subject": "Jag"
      },
@@ -309,7 +398,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

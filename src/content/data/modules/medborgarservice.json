@@ -1,11 +1,11 @@
 {
  "id": "m.medborgarservice",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Medborgarservice",
  "titleJa": "{住民|じゅうみん}サービス",
- "descriptionSv": "Medborgarservice: invånare, medborgarservice, kontaktcenter, medborgarkontor, kommunvägledare, ärende, telefontid, kölapp, e-legitimation, digital brevlåda, felanmäla, synpunkt, klagomål, servicegaranti, samhällsinformation och lättläst.",
- "descriptionJa": "{住民|じゅうみん}サービス：{住民|じゅうみん}、{住民|じゅうみん}サービス、コンタクトセンター、{住民|じゅうみん}サービス{窓口|まどぐち}、{案内|あんない}・{相談員|そうだんいん}、{用件|ようけん}、{電話受付時間|でんわうけつけじかん}、{整理券|せいりけん}、{電子身分証明書|でんしみぶんしょうめいしょ}、デジタル{郵便受|ゆうびんう}け、{故障|こしょう}を{届|とど}け{出|で}る、{意見|いけん}、{苦情|くじょう}、サービス{保証|ほしょう}、{社会生活|しゃかいせいかつ}の{情報|じょうほう}、{読|よ}みやすい。",
+ "descriptionSv": "Lär dig var du vänder dig med frågor till kommunen, hur du får hjälp på telefon, på nätet och på ett medborgarkontor, och hur du lämnar synpunkter och klagomål.",
+ "descriptionJa": "{市|し}への{質問|しつもん}をどこに{問|と}い{合|あ}わせればいいか、{電話|でんわ}やインターネット、{住民|じゅうみん}サービス{窓口|まどぐち}でどうやって{手助|てだす}けを{受|う}けるか、そして{意見|いけん}や{苦情|くじょう}をどう{伝|つた}えるかを{学|まな}びます。",
  "categoryId": "R03-A05-T03",
  "tags": [
   "samhällsservice",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "De flesta vuxna i Sverige har en e-legitimation, oftast BankID, som används hos banker, myndigheter och vården.",
+    "source": "Myndigheten för digital förvaltning (Digg); BankID",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Post från myndigheter kan tas emot digitalt i en digital brevlåda som är ansluten till Mina meddelanden.",
+    "source": "Myndigheten för digital förvaltning (Digg)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Vad är bra och dåligt med en digital brevlåda?",
    "Hur ger kommunerna i Japan service till invånarna?"
   ]
- }
+ },
+ "standard": 2
 }

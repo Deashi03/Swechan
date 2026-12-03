@@ -31,6 +31,10 @@
       "restaurangbranschen",
       "inom branschen"
      ],
+     "explanation": {
+      "sv": "En bransch är en grupp företag som gör samma sorts arbete, till exempel bygg eller restaurang. Ordet sätts ofta ihop med andra ord: byggbranschen, restaurangbranschen. Den som byter jobb inom samma bransch gör ofta liknande arbete.",
+      "ja": "「bransch」は、{建設|けんせつ}や{飲食|いんしょく}など、{同|おな}じ{種類|しゅるい}の{仕事|しごと}をする{会社|かいしゃ}のグループです。「byggbranschen（{建設業界|けんせつぎょうかい}）」「restaurangbranschen（{飲食業界|いんしょくぎょうかい}）」のように、ほかの{言葉|ことば}とよく{組|く}み{合|あ}わせます。{同|おな}じ{業界|ぎょうかい}の{中|なか}で{仕事|しごと}を{変|か}える{人|ひと}は、{似|に}た{仕事|しごと}をすることが{多|おお}いです。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -39,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sektor",
@@ -65,21 +73,58 @@
       {
        "sv": "Många arbetar inom den offentliga sektorn.",
        "ja": "{多|おお}くの{人|ひと}が{公共部門|こうきょうぶもん}で{働|はたら}いています。"
+      },
+      {
+       "sv": "Allt fler jobbar i den privata sektorn.",
+       "ja": "{民間部門|みんかんぶもん}で{働|はたら}く{人|ひと}が{増|ふ}えています。"
       }
      ],
+     "labelSv": "i samhället",
      "explanation": {
       "sv": "En sektor är en stor del av ekonomin. Man brukar dela upp den i privat sektor (företag) och offentlig sektor (stat, regioner och kommuner). En sektor är större än en bransch.",
       "ja": "「sektor」は{経済|けいざい}の{大|おお}きな{部分|ぶぶん}のことです。ふつう、{民間部門|みんかんぶもん}（{会社|かいしゃ}）と{公共部門|こうきょうぶもん}（{国|くに}、{県|けん}、{市町村|しちょうそん}）に{分|わ}けます。「sektor」は「bransch（{業界|ぎょうかい}）」より{大|おお}きなまとまりです。"
      },
+     "collocations": [
+      "den offentliga sektorn",
+      "den privata sektorn",
+      "inom sektorn"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.sektor.2",
+     "ja": "（{円|えん}の）{扇形|おうぎがた}",
+     "defSv": "En del av en cirkel som ser ut som en bit av en tårta.",
+     "defJa": "ケーキを{切|き}ったような{形|かたち}の、{円|えん}の{一部分|いちぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Cirkeln i bilden är delad i fyra sektorer.",
+       "ja": "{絵|え}の{中|なか}の{円|えん}は、4つの{扇形|おうぎがた}に{分|わ}けられています。"
+      }
+     ],
+     "labelSv": "i en cirkel",
+     "tags": [
+      "matematik"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.näringsliv",
@@ -105,12 +150,20 @@
       {
        "sv": "Kommunen vill ha ett starkt näringsliv med många jobb.",
        "ja": "{市|し}は{仕事|しごと}の{多|おお}い、{強|つよ}い{産業界|さんぎょうかい}を{望|のぞ}んでいます。"
+      },
+      {
+       "sv": "Universitetet samarbetar med näringslivet i staden.",
+       "ja": "その{大学|だいがく}は{町|まち}の{産業界|さんぎょうかい}と{協力|きょうりょく}しています。"
       }
      ],
      "explanation": {
       "sv": "Näringsliv betyder alla företag och allt arbete som de gör. Ordet används ofta i politik och nyheter: Regeringen träffade representanter för näringslivet. Det finns ingen plural. Ett ord med liknande betydelse är företagen.",
       "ja": "「näringsliv」は、すべての{会社|かいしゃ}とその{経済活動|けいざいかつどう}を{意味|いみ}します。{政治|せいじ}やニュースでよく{使|つか}われます：「Regeringen träffade representanter för näringslivet（{政府|せいふ}は{経済界|けいざいかい}の{代表|だいひょう}と{会|あ}った）」。{複数形|ふくすうけい}はありません。{似|に}た{意味|いみ}の{言葉|ことば}に「företagen」があります。"
      },
+     "collocations": [
+      "det svenska näringslivet",
+      "näringslivet i regionen"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -119,7 +172,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.industri",
@@ -155,7 +212,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillverkningsindustri",
@@ -191,7 +252,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jordbruk",
@@ -219,15 +284,43 @@
        "ja": "スコーネの{農業|のうぎょう}は{穀物|こくもつ}をたくさん{生産|せいさん}しています。"
       }
      ],
+     "labelSv": "odla och ha djur",
      "tags": [
       "ekonomi",
       "näringsliv"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.jordbruk.2",
+     "ja": "{農場|のうじょう}",
+     "defSv": "En gård där man odlar och har djur.",
+     "defJa": "{作物|さくもつ}を{育|そだ}てたり{動物|どうぶつ}を{飼|か}ったりする{所|ところ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "De har ett litet jordbruk utanför Umeå.",
+       "ja": "{彼|かれ}らはウーメオの{郊外|こうがい}に{小|ちい}さな{農場|のうじょう}を{持|も}っています。"
+      }
+     ],
+     "labelSv": "en gård",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skogsindustri",
@@ -263,7 +356,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gruvindustri",
@@ -299,7 +396,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tjänstesektor",
@@ -327,6 +428,10 @@
        "ja": "ほとんどのスウェーデン{人|じん}はサービス{部門|ぶもん}で{働|はたら}いています。"
       }
      ],
+     "explanation": {
+      "sv": "Tjänstesektorn säljer tjänster i stället för saker, till exempel vård, transporter och restauranger. I Sverige arbetar de flesta i tjänstesektorn. Den har vuxit, medan antalet jobb i industrin har minskat.",
+      "ja": "サービス{部門|ぶもん}は、{物|もの}ではなく、{医療|いりょう}、{輸送|ゆそう}、レストランなどのサービスを{売|う}ります。スウェーデンでは、ほとんどの{人|ひと}がサービス{部門|ぶもん}で{働|はたら}いています。サービス{部門|ぶもん}は{大|おお}きくなり、{工業|こうぎょう}の{仕事|しごと}の{数|かず}は{減|へ}ってきました。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -335,7 +440,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.privat-sektor",
@@ -363,6 +472,10 @@
        "ja": "{彼|かれ}は{市役所|しやくしょ}から{民間部門|みんかんぶもん}の{仕事|しごと}に{移|うつ}りました。"
       }
      ],
+     "explanation": {
+      "sv": "Privat sektor är alla företag och organisationer som inte ägs av det offentliga. Motsatsen är offentlig sektor, alltså stat, regioner och kommuner. Ungefär sju av tio som arbetar i Sverige jobbar i privat sektor.",
+      "ja": "{民間部門|みんかんぶもん}は、{国|くに}や{自治体|じちたい}が{持|も}っていないすべての{会社|かいしゃ}や{団体|だんたい}のことです。{反対|はんたい}は{公共部門|こうきょうぶもん}、つまり{国|くに}、{県|けん}、{市町村|しちょうそん}です。スウェーデンで{働|はたら}く{人|ひと}のおよそ10{人|にん}に7{人|にん}が{民間部門|みんかんぶもん}で{働|はたら}いています。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -371,7 +484,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.detaljhandel",
@@ -397,12 +514,20 @@
       {
        "sv": "Detaljhandeln säljer mest i december.",
        "ja": "{小売業|こうりぎょう}は12{月|がつ}にいちばん{多|おお}く{売|う}ります。"
+      },
+      {
+       "sv": "Hon har jobbat inom detaljhandeln sedan hon var 17 år.",
+       "ja": "{彼女|かのじょ}は17{歳|さい}のときから{小売業|こうりぎょう}で{働|はたら}いています。"
       }
      ],
      "explanation": {
       "sv": "Detaljhandel är handel där varorna säljs till vanliga människor, i butik eller på nätet. Motsatsen är partihandel, där företag säljer stora mängder till andra företag. En stor del av alla jobb för unga finns i detaljhandeln.",
       "ja": "「detaljhandel（{小売業|こうりぎょう}）」は、{店|みせ}やネットで、ふつうの{人|ひと}に{商品|しょうひん}を{売|う}る{商売|しょうばい}です。{反対|はんたい}は「partihandel（{卸売業|おろしうりぎょう}）」で、{会社|かいしゃ}が{他|ほか}の{会社|かいしゃ}に{大量|たいりょう}に{売|う}ります。{若|わか}い{人|ひと}の{仕事|しごと}の{多|おお}くは{小売業|こうりぎょう}にあります。"
      },
+     "collocations": [
+      "inom detaljhandeln",
+      "detaljhandelns försäljning"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -411,7 +536,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.partihandel",
@@ -437,12 +566,20 @@
       {
        "sv": "Restaurangen köper sina grönsaker från partihandeln.",
        "ja": "そのレストランは{野菜|やさい}を{卸売業者|おろしうりぎょうしゃ}から{買|か}っています。"
+      },
+      {
+       "sv": "Det är billigare att köpa i partihandeln, men man måste köpa mycket.",
+       "ja": "{卸売|おろしうり}で{買|か}うほうが{安|やす}いですが、たくさん{買|か}わなければなりません。"
       }
      ],
      "explanation": {
       "sv": "Partihandel betyder att man säljer varor i stora mängder till andra företag, inte till konsumenter. Partihandeln ligger mellan producenten och butiken.",
       "ja": "「partihandel（{卸売業|おろしうりぎょう}）」は、{消費者|しょうひしゃ}ではなく{他|ほか}の{会社|かいしゃ}に{商品|しょうひん}を{大量|たいりょう}に{売|う}ることです。{生産者|せいさんしゃ}と{店|みせ}の{間|あいだ}に{入|はい}ります。"
      },
+     "collocations": [
+      "köpa i partihandeln",
+      "inom partihandeln"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -451,7 +588,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.besöksnäring",
@@ -477,12 +618,20 @@
       {
        "sv": "Besöksnäringen behöver mycket personal på sommaren.",
        "ja": "{観光産業|かんこうさんぎょう}は{夏|なつ}にたくさんの{人手|ひとで}を{必要|ひつよう}とします。"
+      },
+      {
+       "sv": "Pandemin var svår för besöksnäringen.",
+       "ja": "パンデミックは{観光産業|かんこうさんぎょう}にとって{厳|きび}しいものでした。"
       }
      ],
      "explanation": {
       "sv": "Besöksnäringen är alla företag som lever på turister: hotell, restauranger, museer och transporter. Ordet är vanligt i Sverige i stället för turistbranschen. Besöksnäringen ger många jobb på sommaren, och i norra Sverige även på vintern.",
       "ja": "「besöksnäring（{観光産業|かんこうさんぎょう}）」は、ホテル、レストラン、{博物館|はくぶつかん}、{交通|こうつう}など、{観光客|かんこうきゃく}によって{成|な}り{立|た}つすべての{会社|かいしゃ}です。スウェーデンでは「turistbranschen」のかわりによく{使|つか}われます。{夏|なつ}に、そしてスウェーデン{北部|ほくぶ}では{冬|ふゆ}にも、たくさんの{仕事|しごと}があります。"
      },
+     "collocations": [
+      "inom besöksnäringen",
+      "besöksnäringen i fjällen"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -491,7 +640,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storföretag",
@@ -519,6 +672,10 @@
        "ja": "{彼|かれ}は10か{国|こく}に{事務所|じむしょ}がある{大企業|だいきぎょう}で{働|はたら}いています。"
       }
      ],
+     "explanation": {
+      "sv": "Ett storföretag har många anställda och säljer ofta i flera länder. I statistiken räknas ett företag som stort när det har 250 anställda eller fler. Motsatsen är småföretag.",
+      "ja": "{大企業|だいきぎょう}には{従業員|じゅうぎょういん}が{多|おお}く、いくつもの{国|くに}で{商品|しょうひん}を{売|う}っていることがよくあります。{統計|とうけい}では、{従業員|じゅうぎょういん}が250{人|にん}{以上|いじょう}いる{会社|かいしゃ}を{大企業|だいきぎょう}とします。{反対|はんたい}は「småföretag（{小|ちい}さな{会社|かいしゃ}）」です。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -527,7 +684,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.småföretag",
@@ -555,6 +716,10 @@
        "ja": "スウェーデンの{会社|かいしゃ}のほとんどは{小|ちい}さな{会社|かいしゃ}です。"
       }
      ],
+     "explanation": {
+      "sv": "Ett småföretag har få anställda, i statistiken färre än femtio. De flesta företag i Sverige är småföretag. Många av dem har bara en eller två personer.",
+      "ja": "{小|ちい}さな{会社|かいしゃ}は{従業員|じゅうぎょういん}が{少|すく}なく、{統計|とうけい}では50{人|にん}{未満|みまん}です。スウェーデンの{会社|かいしゃ}のほとんどは{小|ちい}さな{会社|かいしゃ}です。その{多|おお}くは1{人|ひとり}か2{人|ふたり}だけの{会社|かいしゃ}です。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -563,7 +728,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.aktör",
@@ -589,21 +758,58 @@
       {
        "sv": "Det finns tre stora aktörer på marknaden.",
        "ja": "その{市場|しじょう}には{三|みっ}つの{大|おお}きなプレーヤーがいます。"
+      },
+      {
+       "sv": "Flera nya aktörer har kommit in på marknaden.",
+       "ja": "いくつかの{新|あたら}しいプレーヤーが{市場|しじょう}に{参入|さんにゅう}しました。"
       }
      ],
+     "labelSv": "på en marknad",
      "explanation": {
       "sv": "En aktör är någon som är aktiv och har en roll på ett område, till exempel på en marknad eller i politiken. Ordet används mycket i nyheter och i formella texter: stora och små aktörer, privata aktörer.",
       "ja": "「aktör」は、{市場|しじょう}や{政治|せいじ}など、ある{分野|ぶんや}で{活動|かつどう}し、{役割|やくわり}を{持|も}っている{人|ひと}や{組織|そしき}のことです。「stora och små aktörer（{大小|だいしょう}のプレーヤー）」「privata aktörer（{民間|みんかん}の{事業者|じぎょうしゃ}）」のように、ニュースやかたい{文章|ぶんしょう}でよく{使|つか}われます。"
      },
+     "collocations": [
+      "en stor aktör",
+      "aktörer på marknaden",
+      "privata aktörer"
+     ],
      "tags": [
       "ekonomi",
       "näringsliv"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.aktör.2",
+     "ja": "{俳優|はいゆう}、{役者|やくしゃ}",
+     "defSv": "En person som spelar en roll på en teater eller i en film.",
+     "defJa": "{劇|げき}や{映画|えいが}で{役|やく}を{演|えん}じる{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Teatern har tolv aktörer.",
+       "ja": "その{劇場|げきじょう}には12{人|にん}の{俳優|はいゆう}がいます。"
+      }
+     ],
+     "labelSv": "teater",
+     "tags": [
+      "kultur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.marknadsandel",
@@ -631,6 +837,10 @@
        "ja": "その{会社|かいしゃ}の{市場|しじょう}シェアは30パーセントです。"
       }
      ],
+     "explanation": {
+      "sv": "Marknadsandelen visar hur stor del av försäljningen på en marknad som ett företag har. Om ett företag säljer hälften av alla varor är marknadsandelen femtio procent. Företag försöker ofta öka sin marknadsandel.",
+      "ja": "{市場|しじょう}シェアは、{市場|しじょう}{全体|ぜんたい}の{売|う}り{上|あ}げのうち、ある{会社|かいしゃ}がどれだけを{占|し}めているかを{示|しめ}します。ある{会社|かいしゃ}が{全部|ぜんぶ}の{商品|しょうひん}の{半分|はんぶん}を{売|う}っていれば、{市場|しじょう}シェアは50パーセントです。{会社|かいしゃ}はよく{市場|しじょう}シェアを{増|ふ}やそうとします。"
+     },
      "tags": [
       "ekonomi",
       "näringsliv"
@@ -639,7 +849,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

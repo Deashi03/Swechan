@@ -1,11 +1,11 @@
 {
  "id": "m.familjerattsliga-fragor",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Familjerättsliga frågor",
  "titleJa": "{家族法|かぞくほう}の{問題|もんだい}",
- "descriptionSv": "Familjerättsliga frågor: familjerätt, äktenskapsbalken, skilja sig, betänketid, bodelning, giftorätt, äktenskapsförord, enskild egendom, sambolagen, vårdnad, gemensam vårdnad, umgänge, underhållsbidrag, faderskap, arvinge, testamente, laglott och bouppteckning.",
- "descriptionJa": "{家族法|かぞくほう}の{問題|もんだい}：{家族法|かぞくほう}、{婚姻法|こんいんほう}、{離婚|りこん}する、{熟慮期間|じゅくりょきかん}、{財産分与|ざいさんぶんよ}、{財産|ざいさん}{分与|ぶんよ}{請求権|せいきゅうけん}、{夫婦|ふうふ}{財産|ざいさん}{契約|けいやく}、{特有財産|とくゆうざいさん}、{同棲法|どうせいほう}、{親権|しんけん}、{共同親権|きょうどうしんけん}、{面会交流|めんかいこうりゅう}、{養育費|よういくひ}、{父子関係|ふしかんけい}、{相続人|そうぞくにん}、{遺言|ゆいごん}、{遺留分|いりゅうぶん}、{遺産目録|いさんもくろく}。",
+ "descriptionSv": "Lär dig vad lagen säger när ett par skiljer sig, hur föräldrar delar ansvaret för barnen och vad som händer med arvet när någon dör.",
+ "descriptionJa": "{夫婦|ふうふ}が{離婚|りこん}するとき、{親|おや}が{子|こ}どもへの{責任|せきにん}をどう{分|わ}けるか、{人|ひと}が{亡|な}くなったときに{遺産|いさん}がどうなるかについて、{法律|ほうりつ}の{決|き}まりを{学|まな}びます。",
  "categoryId": "R03-A02-T05",
  "tags": [
   "juridik",
@@ -166,11 +166,42 @@
    }
   ],
   "factSources": [
-   "Äktenskapsbalken (1987:230) 5 kap. 1–4 §§: makar har rätt till äktenskapsskillnad; betänketid på minst sex månader krävs om bara en make vill skiljas eller om någon av dem stadigvarande bor tillsammans med eget barn under 16 år som han eller hon har vårdnaden om.",
-   "Vid bodelning delas makarnas giftorättsgods lika efter avdrag för skulder (äktenskapsbalken 11 kap. 3 §). Enskild egendom är bland annat egendom som genom äktenskapsförord eller genom villkor i gåva eller testamente har gjorts enskild (7 kap. 2 §). Äktenskapsförord ska upprättas skriftligen, undertecknas av makarna och registreras hos Skatteverket (7 kap. 3 §).",
-   "Sambolagen (2003:376): vid bodelning mellan sambor ingår endast gemensam bostad och bohag som har förvärvats för gemensam användning (3 §). Sambor har ingen legal arvsrätt efter varandra (ärvdabalken 1958:637).",
-   "Föräldrabalken (1949:381): är föräldrarna gifta vid barnets födelse har de gemensam vårdnad (6 kap. 3 §); barnet har rätt till umgänge med en förälder som det inte bor tillsammans med (6 kap. 15 §). Är modern gift vid födelsen anses hennes make vara far; annars fastställs faderskapet genom bekräftelse eller dom (1 kap. 1–5 §§). Föräldrar ska svara för barnets underhåll; en förälder som inte bor med barnet ska betala underhållsbidrag (7 kap. 1–2 §§). Underhållsstöd kan lämnas av Försäkringskassan (socialförsäkringsbalken 17–19 kap.).",
-   "Ärvdabalken: efterlevande make ärver före gemensamma barn, som får efterarv (3 kap. 1–2 §§). Laglotten är hälften av arvslotten för bröstarvingar och ska påkallas inom sex månader från delgivning av testamentet (7 kap. 1 och 3 §§). Testamente ska upprättas skriftligen med två samtidigt närvarande vittnen (10 kap. 1 §). Bouppteckning ska förrättas inom tre månader efter dödsfallet och ges in till Skatteverket inom en månad därefter (20 kap. 1 och 8 §§)."
+   {
+    "text": "Makar har rätt till äktenskapsskillnad. Betänketid på minst sex månader krävs om bara en make vill skiljas eller om någon av dem stadigvarande bor tillsammans med eget barn under 16 år som han eller hon har vårdnaden om (5 kap. 1–4 §§).",
+    "source": "Äktenskapsbalken (1987:230) 5 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid bodelning delas makarnas giftorättsgods lika efter avdrag för skulder (11 kap. 3 §). Enskild egendom är bland annat egendom som genom äktenskapsförord eller genom villkor i gåva eller testamente har gjorts enskild (7 kap. 2 §). Äktenskapsförord ska upprättas skriftligen, undertecknas av makarna och registreras hos Skatteverket (7 kap. 3 §).",
+    "source": "Äktenskapsbalken (1987:230)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid bodelning mellan sambor ingår endast gemensam bostad och bohag som har förvärvats för gemensam användning (3 §). Sambor har ingen legal arvsrätt efter varandra.",
+    "source": "Sambolagen (2003:376); ärvdabalken (1958:637)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Är föräldrarna gifta vid barnets födelse har de gemensam vårdnad (6 kap. 3 §), och barnet har rätt till umgänge med en förälder som det inte bor tillsammans med (6 kap. 15 §). Är modern gift vid födelsen anses hennes make vara far; annars fastställs faderskapet genom bekräftelse eller dom (1 kap. 1–5 §§). En förälder som inte bor med barnet ska betala underhållsbidrag (7 kap. 1–2 §§).",
+    "source": "Föräldrabalken (1949:381)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Underhållsstöd kan lämnas av Försäkringskassan när en förälder inte betalar underhållsbidrag.",
+    "source": "Socialförsäkringsbalken (2010:110) 17–19 kap.; Försäkringskassan, forsakringskassan.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Efterlevande make ärver före gemensamma barn, som får efterarv (3 kap. 1–2 §§). Laglotten är hälften av arvslotten för bröstarvingar och ska påkallas inom sex månader från delgivning av testamentet (7 kap. 1 och 3 §§). Testamente ska upprättas skriftligen med två samtidigt närvarande vittnen (10 kap. 1 §). Bouppteckning ska förrättas inom tre månader efter dödsfallet och ges in till Skatteverket inom en månad därefter (20 kap. 1 och 8 §§).",
+    "source": "Ärvdabalken (1958:637)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +212,6 @@
    "Är det vanligt med äktenskapsförord i ditt land?",
    "Ska barn alltid ha rätt till en laglott?"
   ]
- }
+ },
+ "standard": 2
 }

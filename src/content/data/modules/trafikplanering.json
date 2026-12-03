@@ -1,11 +1,11 @@
 {
  "id": "m.trafikplanering",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Trafikplanering",
  "titleJa": "{交通計画|こうつうけいかく}",
- "descriptionSv": "Trafikplanering: trafikplanering, trafikflöde, rusningstrafik, genomfartstrafik, förbifart, framkomlighet, busskörfält, cykelbana, cykelparkering, infartsparkering, övergångsställe, trafiksäkerhet, farthinder, hastighetsgräns, gångfartsområde, rondell och trängselskatt.",
- "descriptionJa": "{交通計画|こうつうけいかく}：{交通計画|こうつうけいかく}、{交通|こうつう}の{流|なが}れ、ラッシュアワー、{通過交通|つうかこうつう}、バイパス、{通行|つうこう}のしやすさ、バス{専用|せんよう}レーン、{自転車道|じてんしゃどう}、{駐輪場|ちゅうりんじょう}、パークアンドライド{用|よう}の{駐車場|ちゅうしゃじょう}、{横断歩道|おうだんほどう}、{交通安全|こうつうあんぜん}、{減速帯|げんそくたい}、{制限速度|せいげんそくど}、{歩行者優先区域|ほこうしゃゆうせんくいき}、ロータリー、{混雑税|こんざつぜい}。",
+ "descriptionSv": "Lär dig hur en kommun planerar trafiken så att människor kan ta sig fram säkert och smidigt, med bil, buss, cykel och till fots.",
+ "descriptionJa": "{車|くるま}、バス、{自転車|じてんしゃ}、{徒歩|とほ}で{人|ひと}が{安全|あんぜん}にスムーズに{移動|いどう}できるように、{市|し}がどのように{交通|こうつう}を{計画|けいかく}しているのかを{学|まな}びます。",
  "categoryId": "R03-A05-T04",
  "tags": [
   "samhälle",
@@ -164,7 +164,18 @@
    }
   ],
   "factSources": [
-   "Transportstyrelsen: trängselskatt i Stockholm sedan 2007 och i Göteborg sedan 2013."
+   {
+    "text": "Trängselskatt tas ut i Stockholm sedan 2007 och i Göteborg sedan 2013.",
+    "source": "Transportstyrelsen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Målet att ingen ska dödas eller skadas allvarligt i trafiken (nollvisionen) beslutades av riksdagen 1997.",
+    "source": "Trafikverket",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +186,6 @@
    "Vad kan en kommun göra för att fler ska cykla?",
    "Hur är trafiksäkerheten där du bor?"
   ]
- }
+ },
+ "standard": 2
 }

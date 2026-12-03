@@ -1,11 +1,11 @@
 {
  "id": "m.konjunktur-och-arbetsloshet",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Konjunktur och arbetslöshet",
  "titleJa": "{景気|けいき}と{失業|しつぎょう}",
- "descriptionSv": "Konjunktur och arbetslöshet: konjunktur, högkonjunktur, lågkonjunktur, uppgång, nedgång, finanskris, arbetsmarknad, arbetslöshet, arbetslös, långtidsarbetslös, ungdomsarbetslöshet, sysselsättning, varsel, permittera, a-kassa, Arbetsförmedlingen, hålla i pengarna och framtidstro.",
- "descriptionJa": "{景気|けいき}と{失業|しつぎょう}：{景気|けいき}、{好景気|こうけいき}、{不景気|ふけいき}、{上昇|じょうしょう}、{低下|ていか}、{金融危機|きんゆうきき}、{労働市場|ろうどうしじょう}、{失業|しつぎょう}、{失業|しつぎょう}している、{長期失業|ちょうきしつぎょう}している、{若年失業|じゃくねんしつぎょう}、{雇用|こよう}、{人員削減|じんいんさくげん}の{予告|よこく}、{一時帰休|いちじききゅう}させる、{失業保険|しつぎょうほけん}、{職業安定所|しょくぎょうあんていじょ}、{財布|さいふ}のひもを{締|し}める、{将来|しょうらい}への{希望|きぼう}。",
+ "descriptionSv": "Lär dig hur ekonomin går upp och ner i perioder, vad det betyder för jobben och vilket stöd som finns för den som blir arbetslös.",
+ "descriptionJa": "{経済|けいざい}がどのように{良|よ}い{時期|じき}と{悪|わる}い{時期|じき}をくり{返|かえ}すのか、それが{仕事|しごと}にとって{何|なに}を{意味|いみ}するのか、そして{失業|しつぎょう}した{人|ひと}にはどんな{支援|しえん}があるのかを{学|まな}びます。",
  "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
@@ -166,10 +166,30 @@
    }
   ],
   "factSources": [
-   "Konjunkturinstitutet: konjunkturcykeln och konjunkturprognoser.",
-   "Arbetsförmedlingen och IAF: inskrivning som arbetssökande och villkor för ersättning från a-kassa.",
-   "SCB (AKU): definition av arbetslöshet och ungdomsarbetslöshet (15–24 år).",
-   "Riksbanken: den svenska finanskrisen i början av 1990-talet."
+   {
+    "text": "Konjunkturinstitutet följer konjunkturen och gör prognoser för den svenska ekonomin flera gånger om året.",
+    "source": "Konjunkturinstitutet (konj.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "För att få ersättning från a-kassan måste man vara inskriven som arbetssökande hos Arbetsförmedlingen och uppfylla kraven på medlemskap och arbete.",
+    "source": "Lagen (1997:238) om arbetslöshetsförsäkring; IAF (iaf.se); Arbetsförmedlingen (arbetsformedlingen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I SCB:s arbetskraftsundersökningar (AKU) räknas den som arbetslös som saknar arbete, kan börja arbeta och har sökt arbete. Ungdomsarbetslösheten gäller personer mellan 15 och 24 år.",
+    "source": "SCB, Arbetskraftsundersökningarna (scb.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Sverige hade en svår finanskris i början av 1990-talet, och staten fick gå in och stödja bankerna.",
+    "source": "Riksbanken (riksbank.se); Riksgälden (riksgalden.se)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +200,6 @@
    "Vad kan samhället göra för att minska ungdomsarbetslösheten?",
    "Vad är svårast med att vara arbetslös, tror du?"
   ]
- }
+ },
+ "standard": 2
 }

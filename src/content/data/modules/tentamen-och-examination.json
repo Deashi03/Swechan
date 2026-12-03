@@ -1,11 +1,11 @@
 {
  "id": "m.tentamen-och-examination",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Tentamen och examination",
  "titleJa": "（{大学|だいがく}の）{試験|しけん}と{評価|ひょうか}",
- "descriptionSv": "Tentamen och examination: tentamen, tenta, tentera, tentaperiod, examination, examinera, examinator, salstenta, hemtenta, tentavakt, anonymkod, inlämningsuppgift, muntlig, godkänd, underkänd, väl godkänd, omtenta och komplettera.",
- "descriptionJa": "（{大学|だいがく}の）{試験|しけん}と{評価|ひょうか}：{試験|しけん}、テスト、{試験|しけん}を{受|う}ける、{試験期間|しけんきかん}、{評価|ひょうか}の{方法|ほうほう}、{評価|ひょうか}する、{評価責任者|ひょうかせきにんしゃ}、{教室|きょうしつ}での{筆記試験|ひっきしけん}、{持|も}ち{帰|かえ}り{試験|しけん}、{試験監督|しけんかんとく}、{匿名|とくめい}コード、{提出課題|ていしゅつかだい}、{口頭|こうとう}の、{合格|ごうかく}の、{不合格|ふごうかく}の、{優|ゆう}、{再試験|さいしけん}、{補|おぎな}う。",
+ "descriptionSv": "Du lär dig hur man blir bedömd på en kurs vid ett svenskt universitet: olika sorters tentor och vad som gäller under en salstenta, vilka betyg man kan få och vad man gör om man inte blir godkänd.",
+ "descriptionJa": "スウェーデンの{大学|だいがく}の{科目|かもく}でどのように{評価|ひょうか}されるかを{学|まな}びます。いろいろな{種類|しゅるい}の{試験|しけん}と{教室|きょうしつ}での{筆記試験|ひっきしけん}のルール、どんな{成績|せいせき}があるか、そして{合格|ごうかく}できなかったときにどうするかがわかるようになります。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
@@ -167,7 +167,24 @@
    }
   ],
   "factSources": [
-   "Betygsskalor bestäms av lärosätet; vanliga är U/G/VG och A–F (högskoleförordningen 6 kap. 18 §). Rätt att begära ny examinator efter två underkända prov (högskoleförordningen 6 kap. 22 §). Anonyma tentamenskoder används vid många lärosäten, t.ex. Uppsala och Lunds universitet."
+   {
+    "text": "Lärosätet bestämmer själv vilken betygsskala som ska användas; vanliga är underkänd, godkänd och väl godkänd (U/G/VG) och A–F.",
+    "source": "Högskoleförordningen (1993:100) 6 kap. 18 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En student som har underkänts två gånger på samma prov har rätt att begära att en annan examinator bestämmer betyget.",
+    "source": "Högskoleförordningen (1993:100) 6 kap. 22 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Många lärosäten, till exempel Uppsala universitet och Lunds universitet, låter studenterna skriva salstentor med en anonymkod i stället för namn.",
+    "source": "Uppsala universitet (uu.se); Lunds universitet (lu.se)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +195,6 @@
    "Hur känner du dig före en viktig tenta?",
    "Vad gör du om du blir underkänd på en tenta?"
   ]
- }
+ },
+ "standard": 2
 }

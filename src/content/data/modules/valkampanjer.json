@@ -1,11 +1,11 @@
 {
  "id": "m.valkampanjer",
- "contentVersion": 2,
+ "contentVersion": 3,
  "updatedAt": "2026-12-03",
  "titleSv": "Valkampanjer",
  "titleJa": "{選挙運動|せんきょうんどう}",
- "descriptionSv": "Valkampanjer: kandidat, kandidera, väljare, förstagångsväljare, valrörelse, valkampanj, kampanja, budskap, vallöfte, valfråga, övertyga, valaffisch, flygblad, valstuga, dörrknackning och valdebatt.",
- "descriptionJa": "{選挙運動|せんきょうんどう}：{候補者|こうほしゃ}、{立候補|りっこうほ}する、{有権者|ゆうけんしゃ}、{初|はじ}めて{投票|とうひょう}する{人|ひと}、{選挙戦|せんきょせん}、{選挙運動|せんきょうんどう}、{選挙運動|せんきょうんどう}をする、メッセージ、{選挙公約|せんきょこうやく}、{選挙|せんきょ}の{争点|そうてん}、{説得|せっとく}する、{選挙|せんきょ}ポスター、ビラ、{選挙小屋|せんきょごや}、{戸別訪問|こべつほうもん}、{選挙|せんきょ}の{討論会|とうろんかい}。",
+ "descriptionSv": "Du lär dig orden för hur partier och kandidater försöker vinna röster före ett val i Sverige, från valstugor och flygblad till dörrknackning och valdebatter på tv, och hur du pratar om vallöften och valfrågor.",
+ "descriptionJa": "スウェーデンの{選挙|せんきょ}の{前|まえ}に、{政党|せいとう}や{候補者|こうほしゃ}がどのように{票|ひょう}を{集|あつ}めようとするかを{表|あらわ}す{言葉|ことば}を{学|まな}びます。{選挙小屋|せんきょごや}やビラから{戸別訪問|こべつほうもん}、テレビの{討論会|とうろんかい}まで{取|と}り{上|あ}げ、{選挙公約|せんきょこうやく}や{争点|そうてん}についての{話|はな}し{方|かた}も{身|み}につけます。",
  "categoryId": "R03-A01-T03",
  "tags": [
   "politik",
@@ -158,8 +158,24 @@
    }
   ],
   "factSources": [
-   "I Sverige är det allmänna val vart fjärde år i september, och man får rösta från 18 års ålder (val.se, Regeringsformen 3 kap.).",
-   "Valstugor på torg och dörrknackning är vanliga sätt att kampanja i Sverige; i Japan förbjuder 公職選挙法 (138 §) dörrknackning i valkampanjer."
+   {
+    "text": "I Sverige är det allmänna val vart fjärde år i september, och man får rösta om man har fyllt 18 år senast på valdagen.",
+    "source": "Regeringsformen 3 kap. 3–4 §§; val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Valstugor på torg och dörrknackning är vanliga sätt att kampanja i Sverige.",
+    "source": "val.se (Valmyndigheten); partiernas valrörelser",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Japan är dörrknackning (戸別訪問) förbjuden i valkampanjer.",
+    "source": "公職選挙法 138条（総務省）",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +186,6 @@
    "Vilka valfrågor är viktigast för dig?",
    "Skulle du vilja kandidera i ett val? Varför eller varför inte?"
   ]
- }
+ },
+ "standard": 2
 }

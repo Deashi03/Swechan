@@ -1,11 +1,11 @@
 {
  "id": "m.sparrar-och-valsystem",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Spärrar och valsystem",
  "titleJa": "{阻止条項|そしじょうこう}と{選挙制度|せんきょせいど}",
- "descriptionSv": "Spärrar och valsystem: valsystem, proportionell, majoritetsval, enmansvalkrets, spärr, fyraprocentsspärr, klara spärren, procentenhet, småparti, taktikrösta, stödröst, personval, personröst, gynna, utjämna och rättvis.",
- "descriptionJa": "{阻止条項|そしじょうこう}と{選挙制度|せんきょせいど}：{選挙制度|せんきょせいど}、{比例代表制|ひれいだいひょうせい}の、{多数代表制|たすうだいひょうせい}、{小選挙区|しょうせんきょく}、{阻止条項|そしじょうこう}、4パーセント{条項|じょうこう}、{阻止条項|そしじょうこう}を{超|こ}える、ポイント、{小政党|しょうせいとう}、{戦略的|せんりゃくてき}に{投票|とうひょう}する、{支援票|しえんひょう}、{候補者|こうほしゃ}{個人|こじん}を{選|えら}ぶ{制度|せいど}、{個人票|こじんひょう}、{有利|ゆうり}にする、{差|さ}を{小|ちい}さくする、{公平|こうへい}な。",
+ "descriptionSv": "Du lär dig att jämföra valsystem och förklara varför Sverige har en spärr för små partier, hur personröster fungerar och vad det betyder att taktikrösta.",
+ "descriptionJa": "{選挙制度|せんきょせいど}を{比|くら}べ、スウェーデンになぜ{小|ちい}さな{政党|せいとう}に{対|たい}する{阻止条項|そしじょうこう}があるのか、{個人票|こじんひょう}がどう{働|はたら}くのか、{戦略的|せんりゃくてき}に{投票|とうひょう}するとはどういうことかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T03",
  "tags": [
   "politik",
@@ -158,9 +158,24 @@
    }
   ],
   "factSources": [
-   "Sverige har ett proportionellt valsystem; i riksdagsvalet gäller en spärr på 4 procent i hela landet eller 12 procent i en valkrets (Regeringsformen 3 kap. 7 §, val.se).",
-   "En kandidat som får personröster motsvarande minst 5 procent av partiets röster i valkretsen går före på listan (Vallagen 2005:837 14 kap., val.se).",
-   "Frankrike väljer nationalförsamlingen i enmansvalkretsar; Japans underhus väljs med ett blandat system av enmansvalkretsar och proportionella val (総務省)."
+   {
+    "text": "Sverige har ett proportionellt valsystem. I riksdagsvalet gäller en spärr på 4 procent i hela landet eller 12 procent i en valkrets.",
+    "source": "Regeringsformen 3 kap. 7 §; val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En kandidat som får personröster motsvarande minst 5 procent av partiets röster i valkretsen går före på listan i riksdagsvalet.",
+    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Frankrike väljer nationalförsamlingen i enmansvalkretsar. Japans underhus väljs med ett blandat system av enmansvalkretsar och proportionella val.",
+    "source": "総務省（衆議院議員選挙の仕組み）; Assemblée nationale",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +186,6 @@
    "Skulle du kunna tänka dig att taktikrösta?",
    "Är det viktigare att rösta på ett parti eller på en person?"
   ]
- }
+ },
+ "standard": 2
 }

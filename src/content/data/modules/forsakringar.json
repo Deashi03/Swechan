@@ -1,11 +1,11 @@
 {
  "id": "m.forsakringar",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Försäkringar",
  "titleJa": "{保険|ほけん}",
- "descriptionSv": "Försäkringar: försäkring, försäkra, försäkringsbolag, premie, försäkringsvillkor, försäkringsskydd, hemförsäkring, drulleförsäkring, skadeanmälan, självrisk, ersättning, bilförsäkring, trafikförsäkring, halvförsäkring, helförsäkring, barnförsäkring, livförsäkring och olycksfallsförsäkring.",
- "descriptionJa": "{保険|ほけん}：{保険|ほけん}、{保険|ほけん}をかける、{保険会社|ほけんがいしゃ}、{保険料|ほけんりょう}、{保険約款|ほけんやっかん}、{保険|ほけん}による{補償|ほしょう}、{家財保険|かざいほけん}、{破損補償|はそんほしょう}、{損害届|そんがいとどけ}、{自己負担額|じこふたんがく}、{補償|ほしょう}、{自動車保険|じどうしゃほけん}、{自賠責保険|じばいせきほけん}、{盗難|とうなん}・{火災|かさい}などの{補償|ほしょう}がつく{保険|ほけん}、{車両保険|しゃりょうほけん}{付|つ}きの{保険|ほけん}、{子|こ}どもの{保険|ほけん}、{生命保険|せいめいほけん}、{傷害保険|しょうがいほけん}。",
+ "descriptionSv": "Här lär du dig hur försäkringar fungerar i Sverige. Du lär dig välja en hemförsäkring och en bilförsäkring, förstå vad premie och villkor betyder och berätta vad du gör när något går sönder.",
+ "descriptionJa": "スウェーデンの{保険|ほけん}のしくみを{学|まな}びます。{家財保険|かざいほけん}や{自動車保険|じどうしゃほけん}の{選|えら}び{方|かた}、{保険料|ほけんりょう}や{約款|やっかん}の{意味|いみ}がわかり、{何|なに}かが{壊|こわ}れたときにどうするかを{話|はな}せるようになります。",
  "categoryId": "R03-A03-T01",
  "tags": [
   "ekonomi",
@@ -167,8 +167,18 @@
    }
   ],
   "factSources": [
-   "Konsumenternas: hemförsäkring, bilförsäkring (trafik-, halv- och helförsäkring) och barnförsäkring",
-   "Trafikskadelagen (1975:1410): trafikförsäkring är obligatorisk för fordon i trafik"
+   {
+    "text": "Hemförsäkringen gäller vanligen vid till exempel inbrott, brand och vattenskador, och en bilförsäkring finns som trafik-, halv- och helförsäkring.",
+    "source": "Konsumenternas Försäkringsbyrå: Hemförsäkring och Bilförsäkring (konsumenternas.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett fordon som används i trafik måste ha trafikförsäkring.",
+    "source": "Trafikskadelagen (1975:1410)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +189,6 @@
    "Är det vanligt med hemförsäkring i ditt land?",
    "Skulle du välja halvförsäkring eller helförsäkring för din bil?"
   ]
- }
+ },
+ "standard": 2
 }

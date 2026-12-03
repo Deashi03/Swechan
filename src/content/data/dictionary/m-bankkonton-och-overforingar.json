@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öppna-ett-konto",
@@ -74,7 +78,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lönekonto",
@@ -102,6 +110,10 @@
        "ja": "{雇用主|こようぬし}はあなたの{給与振込口座|きゅうよふりこみこうざ}の{番号|ばんごう}が{必要|ひつよう}です。"
       }
      ],
+     "explanation": {
+      "sv": "Lönekontot är det konto dit arbetsgivaren betalar in lönen varje månad. Många betalar sina räkningar från lönekontot. Man kan själv välja vilket konto som ska vara lönekonto.",
+      "ja": "{給与振込口座|きゅうよふりこみこうざ}は、{雇用主|こようぬし}が{毎月|まいつき}{給料|きゅうりょう}を{振|ふ}り{込|こ}む{口座|こうざ}です。{多|おお}くの{人|ひと}は、この{口座|こうざ}から{請求書|せいきゅうしょ}を{払|はら}います。どの{口座|こうざ}を{給与振込口座|きゅうよふりこみこうざ}にするかは、{自分|じぶん}で{選|えら}べます。"
+     },
      "tags": [
       "ekonomi",
       "bank"
@@ -110,7 +122,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sparkonto",
@@ -138,6 +154,10 @@
        "ja": "{毎月|まいつき}、1,000クローナを{貯蓄口座|ちょちくこうざ}に{移|うつ}しています。"
       }
      ],
+     "explanation": {
+      "sv": "På ett sparkonto har man pengar som man inte ska använda direkt. Banken ger ofta lite ränta på pengarna. Ibland får man bara ta ut pengar några gånger per år utan avgift.",
+      "ja": "{貯蓄口座|ちょちくこうざ}には、すぐには{使|つか}わないお{金|かね}を{入|い}れておきます。{銀行|ぎんこう}はふつう、そのお{金|かね}に{少|すこ}し{利息|りそく}をつけます。{手数料|てすうりょう}なしでお{金|かね}を{引|ひ}き{出|だ}せるのが{年|ねん}に{数回|すうかい}だけ、という{口座|こうざ}もあります。"
+     },
      "tags": [
       "ekonomi",
       "bank"
@@ -146,7 +166,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontonummer",
@@ -174,6 +198,10 @@
        "ja": "{用紙|ようし}にあなたの{口座番号|こうざばんごう}を{書|か}いてください。"
       }
      ],
+     "explanation": {
+      "sv": "Kontonumret visar vilket konto pengarna ska till. Man behöver det när någon ska betala in pengar till en. Det är viktigt att skriva rätt nummer, annars kan pengarna hamna hos fel person.",
+      "ja": "{口座番号|こうざばんごう}は、お{金|かね}をどの{口座|こうざ}に{入|い}れるかを{示|しめ}します。{誰|だれ}かにお{金|かね}を{振|ふ}り{込|こ}んでもらうときに{必要|ひつよう}です。{番号|ばんごう}を{正|ただ}しく{書|か}くことが{大切|たいせつ}で、まちがえるとお{金|かね}が{別|べつ}の{人|ひと}に{届|とど}いてしまうことがあります。"
+     },
      "tags": [
       "ekonomi",
       "bank"
@@ -182,7 +210,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.clearingnummer",
@@ -208,12 +240,20 @@
       {
        "sv": "Glöm inte clearingnumret när du skickar pengar.",
        "ja": "お{金|かね}を{送|おく}るとき、クリアリング{番号|ばんごう}を{忘|わす}れないでください。"
+      },
+      {
+       "sv": "Clearingnumret står i internetbanken.",
+       "ja": "クリアリング{番号|ばんごう}はインターネットバンキングに{載|の}っています。"
       }
      ],
      "explanation": {
       "sv": "I Sverige består ett kontonummer av två delar. Först kommer clearingnumret, som har fyra eller fem siffror och visar vilken bank kontot tillhör. Sedan kommer själva kontonumret. När man gör en överföring till ett konto i en annan bank måste man skriva båda delarna.",
       "ja": "スウェーデンの{口座番号|こうざばんごう}は{二|ふた}つの{部分|ぶぶん}からできています。まず4{桁|けた}か5{桁|けた}のクリアリング{番号|ばんごう}があり、どの{銀行|ぎんこう}の{口座|こうざ}かを{示|しめ}します。その{後|あと}に{口座番号|こうざばんごう}そのものが{続|つづ}きます。ほかの{銀行|ぎんこう}の{口座|こうざ}に{送金|そうきん}するときは、{両方|りょうほう}を{入力|にゅうりょく}しなければなりません。"
      },
+     "collocations": [
+      "clearingnummer och kontonummer",
+      "bankens clearingnummer"
+     ],
      "tags": [
       "ekonomi",
       "bank"
@@ -222,7 +262,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.internetbank",
@@ -258,7 +302,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.saldo",
@@ -286,6 +334,10 @@
        "ja": "{買|か}い{物|もの}の{前|まえ}に、いつも{残高|ざんだか}を{確|たし}かめます。"
       }
      ],
+     "explanation": {
+      "sv": "Saldot är summan som finns på kontot just nu. Det ändras när pengar kommer in eller går ut. Man kan se saldot i appen eller i internetbanken.",
+      "ja": "{残高|ざんだか}は、{今|いま}{口座|こうざ}にあるお{金|かね}の{合計|ごうけい}です。お{金|かね}が{入|はい}ったり{出|で}たりすると{変|か}わります。{残高|ざんだか}はアプリやインターネットバンキングで{見|み}られます。"
+     },
      "tags": [
       "ekonomi",
       "bank"
@@ -294,7 +346,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sätta-in",
@@ -337,7 +393,7 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 1
+     "order": 2
     },
     {
      "id": "s.sätta-in.2",
@@ -367,41 +423,47 @@
     },
     {
      "id": "s.sätta-in.3",
-     "ja": "（{中|なか}に）{入|い}れる、{取|と}り{付|つ}ける",
-     "defSv": "Sätta en sak på sin plats inne i något annat.",
-     "defJa": "あるものを、{別|べつ}のものの{中|なか}の{決|き}まった{場所|ばしょ}に{入|い}れる。",
+     "ja": "（{中|なか}に）{入|い}れる",
+     "defSv": "Lägga eller ställa något inuti något.",
+     "defJa": "{何|なに}かの{中|なか}に{物|もの}を{置|お}く。",
      "concept": false,
      "examples": [
       {
-       "sv": "Han satte in ett nytt batteri i klockan.",
-       "ja": "{彼|かれ}は{時計|とけい}に{新|あたら}しい{電池|でんち}を{入|い}れました。"
+       "sv": "Hon satte in mjölken i kylskåpet.",
+       "ja": "{彼女|かのじょ}は{牛乳|ぎゅうにゅう}を{冷蔵庫|れいぞうこ}に{入|い}れました。"
       }
      ],
-     "labelSv": "på sin plats",
+     "labelSv": "i något",
+     "tags": [
+      "vardag"
+     ],
      "quality": {
       "status": "ai-draft"
      },
-     "level": "A2",
-     "order": 2
+     "order": 1,
+     "level": "A2"
     },
     {
      "id": "s.sätta-in.4",
-     "ja": "（バスや{人員|じんいん}を）{投入|とうにゅう}する、{増|ふ}やす",
-     "defSv": "Låta fler bussar, tåg eller människor börja arbeta, när det behövs.",
-     "defJa": "{必要|ひつよう}なときに、バスや{電車|でんしゃ}、{人|ひと}を{増|ふ}やして{働|はたら}かせる。",
+     "ja": "（{人|ひと}や{物|もの}を）{投入|とうにゅう}する",
+     "defSv": "Börja använda fler människor eller saker för att lösa ett problem.",
+     "defJa": "{問題|もんだい}を{解決|かいけつ}するために、もっと{多|おお}くの{人|ひと}や{物|もの}を{使|つか}い{始|はじ}める。",
      "concept": false,
      "examples": [
       {
-       "sv": "Under sommaren sätter man in fler bussar till stranden.",
-       "ja": "{夏|なつ}の{間|あいだ}は、{海岸|かいがん}{行|ゆ}きのバスが{増|ふ}やされます。"
+       "sv": "Staden satte in fler bussar på morgonen.",
+       "ja": "{市|し}は{朝|あさ}のバスを{増|ふ}やしました。"
       }
      ],
-     "labelSv": "fler bussar, mer personal",
+     "labelSv": "fler resurser",
+     "tags": [
+      "vardag"
+     ],
      "quality": {
       "status": "ai-draft"
      },
-     "level": "B2",
-     "order": 3
+     "order": 3,
+     "level": "B2"
     }
    ],
    "senseInventory": {
@@ -435,6 +497,10 @@
        "ja": "{最初|さいしょ}の{入金|にゅうきん}は{現金|げんきん}でしました。"
       }
      ],
+     "explanation": {
+      "sv": "En insättning är när pengar kommer in på ett konto, till exempel lönen eller pengar som man har satt in själv. Man kan till exempel göra en insättning i appen. Motsatsen är ett uttag.",
+      "ja": "{入金|にゅうきん}とは、{給料|きゅうりょう}や{自分|じぶん}で{入|い}れたお{金|かね}などが{口座|こうざ}に{入|はい}ることです。たとえばアプリで{入金|にゅうきん}できます。{反対|はんたい}は「uttag（{引|ひ}き{出|だ}し）」です。"
+     },
      "tags": [
       "ekonomi",
       "bank"
@@ -443,7 +509,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.föra-över",
@@ -474,6 +544,7 @@
        "ja": "{家賃|やちん}を{私|わたし}の{口座|こうざ}に{振|ふ}り{込|こ}んでくれますか。"
       }
      ],
+     "labelSv": "pengar",
      "explanation": {
       "sv": "Att föra över pengar betyder att flytta pengar från ett konto till ett annat, mellan sina egna konton eller till någon annan. Man gör det oftast i internetbanken eller i mobilen. Substantivet är en överföring. I vardagen säger man också att man flyttar pengar.",
       "ja": "「föra över」は、{自分|じぶん}の{口座|こうざ}どうし、または{他|た}の{人|ひと}の{口座|こうざ}へ、お{金|かね}を{移|うつ}すことです。ふつうはインターネットバンキングやスマートフォンで{行|おこな}います。{名詞|めいし}は「överföring」です。{日常|にちじょう}では「flytta pengar」とも{言|い}います。"
@@ -488,9 +559,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.föra-över.2",
+     "ja": "（データなどを）{移|うつ}す、{転送|てんそう}する",
+     "defSv": "Flytta något, till exempel bilder, från en dator eller telefon till en annan.",
+     "defJa": "{写真|しゃしん}などを、コンピューターや{電話|でんわ}から{別|べつ}のものへ{移|うつ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag förde över bilderna från mobilen till datorn.",
+       "ja": "{携帯|けいたい}からパソコンに{写真|しゃしん}を{移|うつ}しました。"
+      }
+     ],
+     "labelSv": "filer, bilder",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stående-överföring",
@@ -516,12 +614,20 @@
       {
        "sv": "Med en stående överföring sparar jag utan att tänka på det.",
        "ja": "{定期送金|ていきそうきん}を{使|つか}えば、{何|なに}も{考|かんが}えずに{貯金|ちょきん}できます。"
+      },
+      {
+       "sv": "Hon har en stående överföring på 500 kronor till sparkontot den 26:e varje månad.",
+       "ja": "{彼女|かのじょ}は{毎月|まいつき}26{日|にち}に、{貯蓄口座|ちょちくこうざ}へ500クローナの{定期送金|ていきそうきん}をしています。"
       }
      ],
      "explanation": {
       "sv": "En stående överföring är en överföring som man ställer in en gång i internetbanken. Sedan flyttar banken samma summa varje månad på ett visst datum. Många använder det för att spara: pengarna går till sparkontot direkt efter löningen. Det liknar autogiro, men med autogiro är det ett företag som drar pengar för en räkning.",
       "ja": "「stående överföring」は、インターネットバンキングで{一度|いちど}{設定|せってい}しておく{送金|そうきん}です。その{後|あと}は{銀行|ぎんこう}が{毎月|まいつき}{決|き}まった{日|ひ}に{同|おな}じ{金額|きんがく}を{移|うつ}します。{給料日|きゅうりょうび}のすぐ{後|あと}に{貯蓄口座|ちょちくこうざ}へお{金|かね}を{移|うつ}すために{使|つか}う{人|ひと}が{多|おお}いです。「autogiro（{口座振替|こうざふりかえ}）」と{似|に}ていますが、autogiroは{会社|かいしゃ}が{請求|せいきゅう}の{代金|だいきん}を{引|ひ}き{落|お}とすものです。"
      },
+     "collocations": [
+      "lägga upp en stående överföring",
+      "en stående överföring till sparkontot"
+     ],
      "tags": [
       "ekonomi",
       "bank"
@@ -530,7 +636,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kontoutdrag",
@@ -556,12 +666,20 @@
       {
        "sv": "På kontoutdraget ser jag vad jag har betalat i månaden.",
        "ja": "{取引明細|とりひきめいさい}を{見|み}れば、{今月|こんげつ}{何|なに}に{払|はら}ったかがわかります。"
+      },
+      {
+       "sv": "Hyresvärden ville se kontoutdrag för de senaste tre månaderna.",
+       "ja": "{大家|おおや}さんは{最近|さいきん}3か{月分|げつぶん}の{取引明細|とりひきめいさい}を{見|み}たがりました。"
       }
      ],
      "explanation": {
       "sv": "Ett kontoutdrag visar alla insättningar och uttag på ett konto, med datum och belopp, och saldot i början och slutet. Förr kom kontoutdraget på papper, men i dag hittar man det i internetbanken. Man kan behöva visa kontoutdrag när man söker en bostad eller ett lån.",
       "ja": "「kontoutdrag」は、{口座|こうざ}への{入金|にゅうきん}と{引|ひ}き{出|だ}しを、{日付|ひづけ}や{金額|きんがく}、{最初|さいしょ}と{最後|さいご}の{残高|ざんだか}とともにすべて{示|しめ}したものです。{昔|むかし}は{紙|かみ}で{届|とど}きましたが、{今|いま}はインターネットバンキングで{見|み}られます。{住|す}まいやローンを{申|もう}し{込|こ}むときに、{見|み}せるよう{求|もと}められることがあります。"
      },
+     "collocations": [
+      "begära ett kontoutdrag",
+      "kontoutdrag för tre månader"
+     ],
      "tags": [
       "ekonomi",
       "bank"
@@ -570,7 +688,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.insättningsgaranti",
@@ -596,12 +718,20 @@
       {
        "sv": "Tack vare insättningsgarantin är pengarna på kontot trygga.",
        "ja": "{預金保険|よきんほけん}のおかげで、{口座|こうざ}のお{金|かね}は{安全|あんぜん}です。"
+      },
+      {
+       "sv": "Insättningsgarantin gäller inte pengar som man har i aktier.",
+       "ja": "{預金保険|よきんほけん}は、{株|かぶ}に{入|い}れているお{金|かね}には{適用|てきよう}されません。"
       }
      ],
      "explanation": {
       "sv": "Insättningsgarantin betyder att staten lovar att betala tillbaka pengarna på ett bankkonto om banken går i konkurs. Det finns en högsta gräns per person och bank, ungefär en miljon kronor. Garantin gäller bara pengar på konton.",
       "ja": "「insättningsgaranti」は、{銀行|ぎんこう}が{破産|はさん}したとき、{口座|こうざ}のお{金|かね}を{国|くに}が{払|はら}い{戻|もど}すと{約束|やくそく}する{制度|せいど}です。{一人|ひとり}・{一銀行|いちぎんこう}あたりの{上限|じょうげん}があり、およそ100{万|まん}クローナです。{対象|たいしょう}は{口座|こうざ}のお{金|かね}で、{株|かぶ}や{投資信託|とうししんたく}は{含|ふく}まれません。"
      },
+     "collocations": [
+      "omfattas av insättningsgarantin",
+      "insättningsgarantin gäller"
+     ],
      "tags": [
       "ekonomi",
       "bank"
@@ -610,7 +740,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

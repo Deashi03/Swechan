@@ -24,12 +24,20 @@
       {
        "sv": "Tack vare en stor donation kan föreningen köpa en ny buss.",
        "ja": "{多額|たがく}の{寄付|きふ}のおかげで、{協会|きょうかい}は{新|あたら}しいバスを{買|か}えます。"
+      },
+      {
+       "sv": "Museet fick en donation på en miljon kronor.",
+       "ja": "{博物館|はくぶつかん}は100{万|まん}クローナの{寄付|きふ}を{受|う}けました。"
       }
      ],
      "explanation": {
       "sv": "En donation är en gåva, oftast till en organisation, en forskning eller ett sjukhus, och inte till en vän. Ordet är lite formellt och används ofta om större summor. Verbet är donera. I vardagen säger man också att man ger eller skänker pengar.",
       "ja": "「donation」は{贈|おく}り{物|もの}ですが、{友|とも}だちではなく、{団体|だんたい}、{研究|けんきゅう}、{病院|びょういん}などに{贈|おく}るものを{指|さ}します。{少|すこ}しかたい{言葉|ことば}で、{金額|きんがく}が{大|おお}きいときによく{使|つか}います。{動詞|どうし}は「donera」です。ふだんは「ge」や「skänka pengar」とも{言|い}います。"
      },
+     "collocations": [
+      "en stor donation",
+      "ge en donation till …"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gåva",
@@ -70,15 +82,45 @@
       "sv": "Gåva är lite finare än present. Organisationer skriver ofta gåva när de ber om pengar.",
       "ja": "「gåva」は「present」より{少|すこ}し{改|あらた}まった{言葉|ことば}です。{団体|だんたい}がお{金|かね}をお{願|ねが}いするときによく「gåva」と{書|か}きます。"
      },
+     "labelSv": "present",
      "tags": [
       "civilsamhälle",
       "insamlingar"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gåva.2",
+     "ja": "{才能|さいのう}、{天賦|てんぷ}の{才|さい}",
+     "defSv": "Något som någon är mycket bra på från början, utan att ha lärt sig det, till exempel att sjunga.",
+     "defJa": "{習|なら}わなくても{最初|さいしょ}からとても{上手|じょうず}にできること。たとえば{歌|うた}うこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har en gåva att få människor att skratta.",
+       "ja": "{彼女|かのじょ}には{人|ひと}を{笑|わら}わせる{才能|さいのう}があります。"
+      }
+     ],
+     "labelSv": "talang",
+     "collocations": [
+      "ha en gåva att …",
+      "ha en gåva för …"
+     ],
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skänka",
@@ -115,15 +157,46 @@
       "subject": "Hon",
       "complement": "pengar"
      },
+     "labelSv": "ge bort",
      "tags": [
       "civilsamhälle",
       "insamlingar"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.skänka.2",
+     "ja": "（{喜|よろこ}びや{安|やす}らぎを）{与|あた}える",
+     "defSv": "Ge någon en känsla, till exempel glädje eller lugn.",
+     "defJa": "{喜|よろこ}びや{安|やす}らぎなどの{気持|きも}ちを{人|ひと}に{与|あた}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Musiken skänker henne glädje varje dag.",
+       "ja": "{音楽|おんがく}は{毎日|まいにち}{彼女|かのじょ}に{喜|よろこ}びを{与|あた}えてくれます。"
+      }
+     ],
+     "labelSv": "ge en känsla",
+     "collocations": [
+      "skänka glädje",
+      "skänka tröst",
+      "skänka en tanke åt …"
+     ],
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.givare",
@@ -149,6 +222,10 @@
       {
        "sv": "Organisationen tackar alla givare på sin webbplats.",
        "ja": "その{団体|だんたい}は、ウェブサイトですべての{寄付者|きふしゃ}にお{礼|れい}を{述|の}べています。"
+      },
+      {
+       "sv": "Organisationen har fler än tiotusen givare.",
+       "ja": "その{団体|だんたい}には、{一万人|いちまんにん}を{超|こ}える{寄付者|きふしゃ}がいます。"
       }
      ],
      "labelSv": "person",
@@ -156,6 +233,10 @@
       "sv": "En givare är den som ger. Ordet används mest om människor som skänker pengar till en organisation som hjälper andra, men man kan också vara givare av blod eller organ, till exempel blodgivare. Den som får gåvan kallas mottagare.",
       "ja": "「givare」は{与|あた}える{人|ひと}のことです。おもに{人助|ひとだす}けをする{団体|だんたい}にお{金|かね}を{寄付|きふ}する{人|ひと}について{使|つか}いますが、「blodgivare（{献血者|けんけつしゃ}）」のように、{血液|けつえき}や{臓器|ぞうき}を{提供|ていきょう}する{人|ひと}にも{使|つか}います。{受|う}け{取|と}る{側|がわ}は「mottagare」です。"
      },
+     "collocations": [
+      "tacka alla givare",
+      "en trogen givare"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -226,12 +307,20 @@
       {
        "sv": "Som månadsgivare ger han 100 kronor i månaden.",
        "ja": "{毎月|まいつき}の{寄付者|きふしゃ}として、{彼|かれ}は{月|つき}に100クローナを{寄付|きふ}しています。"
+      },
+      {
+       "sv": "Hon blev månadsgivare efter att ha sett ett program om barn i krig.",
+       "ja": "{戦争|せんそう}の{中|なか}の{子|こ}どもたちについての{番組|ばんぐみ}を{見|み}て、{彼女|かのじょ}は{毎月|まいつき}{寄付|きふ}することにしました。"
       }
      ],
      "explanation": {
       "sv": "En månadsgivare har lovat att ge pengar varje månad, oftast genom autogiro från sitt bankkonto. För organisationerna är månadsgivare mycket viktiga, eftersom de vet hur mycket pengar som kommer in och kan planera sitt arbete. Man kan sluta när man vill.",
       "ja": "「månadsgivare」は、{毎月|まいつき}お{金|かね}を{寄付|きふ}すると{約束|やくそく}した{人|ひと}で、たいてい{銀行口座|ぎんこうこうざ}からの{自動引|じどうひ}き{落|お}としを{使|つか}います。{団体|だんたい}にとってはどれだけのお{金|かね}が{入|はい}るかがわかり、{活動|かつどう}を{計画|けいかく}できるので、とても{大切|たいせつ}な{存在|そんざい}です。いつでもやめることができます。"
      },
+     "collocations": [
+      "bli månadsgivare",
+      "sluta som månadsgivare"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -240,7 +329,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.insamlingsbössa",
@@ -266,12 +359,20 @@
       {
        "sv": "Två scouter stod på torget med insamlingsbössor.",
        "ja": "{二人|ふたり}のスカウトが、{募金箱|ぼきんばこ}を{持|も}って{広場|ひろば}に{立|た}っていました。"
+      },
+      {
+       "sv": "Han lade en tjugolapp i insamlingsbössan.",
+       "ja": "{彼|かれ}は{募金箱|ぼきんばこ}に20クローナ{札|さつ}を{入|い}れました。"
       }
      ],
      "explanation": {
       "sv": "En insamlingsbössa är en burk eller låda som man skakar på gator och torg för att samla in pengar. Den är låst så att ingen kan ta pengar ur den på vägen. I dag har många av dem också en kod så att man kan betala med mobilen.",
       "ja": "「insamlingsbössa」（{短|みじか}く「bössa」とも{言|い}う）は、{通|とお}りや{広場|ひろば}で{振|ふ}ってお{金|かね}を{集|あつ}める{缶|かん}や{箱|はこ}です。{途中|とちゅう}でだれもお{金|かね}を{取|と}り{出|だ}せないように{鍵|かぎ}がかかっています。{最近|さいきん}は、スマートフォンで{払|はら}えるコードがついたものも{多|おお}いです。"
      },
+     "collocations": [
+      "skaka insamlingsbössan",
+      "lägga pengar i insamlingsbössan"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -280,7 +381,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.välgörenhet",
@@ -306,12 +411,20 @@
       {
        "sv": "Alla pengar från konserten går till välgörenhet.",
        "ja": "コンサートの{収益|しゅうえき}はすべてチャリティーに{寄付|きふ}されます。"
+      },
+      {
+       "sv": "Varje jul ger företaget pengar till välgörenhet i stället för att köpa julklappar.",
+       "ja": "{毎年|まいとし}クリスマスに、その{会社|かいしゃ}はプレゼントを{買|か}う{代|か}わりにチャリティーにお{金|かね}を{寄付|きふ}します。"
       }
      ],
      "explanation": {
       "sv": "Välgörenhet betyder att man gör gott för andra, till exempel genom att ge pengar till fattiga, sjuka eller barn i krig. Man säger att pengarna går till välgörenhet. Ordet hörs ofta i samband med konserter och stora program på tv.",
       "ja": "「välgörenhet」は、{貧|まず}しい{人|ひと}、{病気|びょうき}の{人|ひと}、{戦争|せんそう}の{中|なか}にいる{子|こ}どもなどにお{金|かね}を{寄付|きふ}して、{人|ひと}のためによいことをすることです。「pengarna går till välgörenhet（お{金|かね}はチャリティーに{使|つか}われる）」と{言|い}います。コンサートやテレビの{大|おお}きなチャリティー{番組|ばんぐみ}などでよく{耳|みみ}にする{言葉|ことば}です。"
      },
+     "collocations": [
+      "gå till välgörenhet",
+      "ge pengar till välgörenhet"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -320,7 +433,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.välgörenhetsorganisation",
@@ -346,12 +463,20 @@
       {
        "sv": "Hon arbetar på en välgörenhetsorganisation som hjälper barn.",
        "ja": "{彼女|かのじょ}は{子|こ}どもを{支援|しえん}する{慈善団体|じぜんだんたい}で{働|はたら}いています。"
+      },
+      {
+       "sv": "Välgörenhetsorganisationen skickar tält och mat till människor som har förlorat sina hem.",
+       "ja": "その{慈善団体|じぜんだんたい}は、{家|いえ}を{失|うしな}った{人々|ひとびと}にテントと{食料|しょくりょう}を{送|おく}ります。"
       }
      ],
      "explanation": {
       "sv": "En välgörenhetsorganisation arbetar till exempel mot fattigdom och sjukdomar eller hjälper människor vid krig och katastrofer. Den lever på gåvor från privatpersoner och företag. Innan man ger pengar kan man kontrollera om organisationen har ett 90-konto.",
       "ja": "{慈善団体|じぜんだんたい}は、{貧困|ひんこん}や{病気|びょうき}と{闘|たたか}ったり、{戦争|せんそう}や{災害|さいがい}のときに{人々|ひとびと}を{助|たす}けたりします。{個人|こじん}や{企業|きぎょう}からの{寄付|きふ}で{運営|うんえい}されています。お{金|かね}を{寄付|きふ}する{前|まえ}に、その{団体|だんたい}が「90-konto」を{持|も}っているか{確|たし}かめることができます。"
      },
+     "collocations": [
+      "ge pengar till en välgörenhetsorganisation",
+      "en känd välgörenhetsorganisation"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -360,7 +485,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skattereduktion",
@@ -386,12 +515,20 @@
       {
        "sv": "Om organisationen är godkänd kan du få skattereduktion för din gåva.",
        "ja": "{団体|だんたい}が{認可|にんか}されていれば、{寄付|きふ}に{対|たい}して{税額控除|ぜいがくこうじょ}を{受|う}けられます。"
+      },
+      {
+       "sv": "Skattereduktionen räknas ut automatiskt, så man behöver inte göra något själv.",
+       "ja": "{税額控除|ぜいがくこうじょ}は{自動的|じどうてき}に{計算|けいさん}されるので、{自分|じぶん}で{何|なに}もする{必要|ひつよう}はありません。"
       }
      ],
      "explanation": {
       "sv": "Skattereduktion betyder att skatten blir lägre. Privatpersoner i Sverige kan få skattereduktion för gåvor till organisationer som Skatteverket har godkänt, om de ger tillräckligt mycket under ett år. Organisationen skickar då in uppgifterna, så att man inte behöver göra något själv. Skattereduktion finns också för till exempel hjälp med städning och reparationer i hemmet.",
       "ja": "「skattereduktion」は{税金|ぜいきん}が{安|やす}くなることです。スウェーデンでは、{税務署|ぜいむしょ}が{認|みと}めた{団体|だんたい}に1{年|ねん}の{間|あいだ}に{一定額|いっていがく}{以上|いじょう}{寄付|きふ}すると、{個人|こじん}が{税額控除|ぜいがくこうじょ}を{受|う}けられます。{団体|だんたい}が{情報|じょうほう}を{届|とど}け{出|で}るので、{自分|じぶん}で{手続|てつづ}きをする{必要|ひつよう}はありません。{家|いえ}の{掃除|そうじ}や{修理|しゅうり}を{頼|たの}んだときにも{税額控除|ぜいがくこうじょ}があります。"
      },
+     "collocations": [
+      "få skattereduktion",
+      "skattereduktion för gåvor"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -400,7 +537,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.katastrofhjälp",
@@ -426,12 +567,20 @@
       {
        "sv": "Pengarna från insamlingen går till katastrofhjälp efter branden.",
        "ja": "{募金|ぼきん}のお{金|かね}は、{火事|かじ}のあとの{災害救援|さいがいきゅうえん}に{使|つか}われます。"
+      },
+      {
+       "sv": "Flera länder skickade katastrofhjälp efter stormen.",
+       "ja": "{嵐|あらし}のあと、いくつもの{国|くに}が{災害救援|さいがいきゅうえん}を{送|おく}りました。"
       }
      ],
      "explanation": {
       "sv": "Katastrofhjälp är snabb hjälp efter en katastrof: mat, rent vatten, tält, mediciner och sjukvård. Den ges av stater, FN och frivilligorganisationer. Efter en stor katastrof startar många organisationer insamlingar, och det kommer ofta in mycket pengar på kort tid.",
       "ja": "「katastrofhjälp」は、{災害|さいがい}のあとすぐに{行|おこな}われる{援助|えんじょ}で、{食料|しょくりょう}、きれいな{水|みず}、テント、{薬|くすり}、{医療|いりょう}などです。{国|くに}や{国連|こくれん}、ボランティア{団体|だんたい}が{行|おこな}います。{大|おお}きな{災害|さいがい}のあとには{多|おお}くの{団体|だんたい}が{募金|ぼきん}を{始|はじ}め、{短|みじか}い{間|あいだ}にたくさんのお{金|かね}が{集|あつ}まることがよくあります。"
      },
+     "collocations": [
+      "skicka katastrofhjälp",
+      "pengar till katastrofhjälp"
+     ],
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -440,7 +589,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.testamentera",
@@ -468,6 +621,10 @@
       {
        "sv": "Hon testamenterade sitt hus till en förening för hemlösa.",
        "ja": "{彼女|かのじょ}は{自分|じぶん}の{家|いえ}を、ホームレス{支援|しえん}の{団体|だんたい}に{遺贈|いぞう}しました。"
+      },
+      {
+       "sv": "Han har testamenterat alla sina böcker till skolans bibliotek.",
+       "ja": "{彼|かれ}は、{自分|じぶん}の{本|ほん}をすべて{学校|がっこう}の{図書館|としょかん}に{遺贈|いぞう}することにしています。"
       }
      ],
      "explanation": {
@@ -478,6 +635,11 @@
       "subject": "Hon",
       "complement": "pengarna till en förening"
      },
+     "collocations": [
+      "testamentera pengar till …",
+      "testamentera bort"
+     ],
+     "register": "formal",
      "tags": [
       "civilsamhälle",
       "insamlingar"
@@ -486,7 +648,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

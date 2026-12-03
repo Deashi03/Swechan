@@ -26,15 +26,43 @@
        "ja": "その{党|とう}の{名簿|めいぼ}には{多|おお}くの{候補者|こうほしゃ}が{載|の}っています。"
       }
      ],
+     "labelSv": "i val",
      "tags": [
       "politik",
       "val"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kandidat.2",
+     "ja": "{学士|がくし}（の{学位|がくい}を{持|も}つ{人|ひと}）",
+     "defSv": "En person som har läst ungefär tre år på universitetet och tagit en examen.",
+     "defJa": "{大学|だいがく}で{約|やく}3{年間|ねんかん}{学|まな}び、{学位|がくい}を{取|と}った{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han blev kandidat i ekonomi förra året.",
+       "ja": "{彼|かれ}は{去年|きょねん}、{経済学|けいざいがく}の{学士|がくし}になりました。"
+      }
+     ],
+     "labelSv": "examen",
+     "tags": [
+      "utbildning"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kandidera",
@@ -61,12 +89,21 @@
       {
        "sv": "Hon kandiderar i valet för första gången.",
        "ja": "{彼女|かのじょ}は{初|はじ}めて{選挙|せんきょ}に{立候補|りっこうほ}します。"
+      },
+      {
+       "sv": "Han har kandiderat för partiet två gånger.",
+       "ja": "{彼|かれ}はその{政党|せいとう}から{二度|にど}{立候補|りっこうほ}しました。"
       }
      ],
      "explanation": {
       "sv": "Att kandidera betyder att man ställer upp som kandidat och hoppas att väljarna ska välja en. Man kan kandidera i ett val, men också till en plats i en förening. I Sverige står kandidaterna på ett partis lista.",
       "ja": "「kandidera」は、{候補者|こうほしゃ}として{名乗|なの}り{出|で}て、{選|えら}ばれることを{目指|めざ}すことです。{選挙|せんきょ}だけでなく、{協会|きょうかい}の{役職|やくしょく}にも{使|つか}います。スウェーデンでは、{候補者|こうほしゃ}は{政党|せいとう}の{名簿|めいぼ}に{名前|なまえ}が{載|の}ります。"
      },
+     "collocations": [
+      "kandidera i valet",
+      "kandidera till riksdagen",
+      "kandidera för ett parti"
+     ],
      "frame": {
       "subject": "Hon"
      },
@@ -78,7 +115,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valrörelse",
@@ -104,12 +145,21 @@
       {
        "sv": "Valrörelsen pågår hela sommaren.",
        "ja": "{選挙戦|せんきょせん}は{夏|なつ}の{間|あいだ}ずっと{続|つづ}きます。"
+      },
+      {
+       "sv": "Under valrörelsen träffade hon väljare varje dag.",
+       "ja": "{選挙戦|せんきょせん}の{間|あいだ}、{彼女|かのじょ}は{毎日|まいにち}{有権者|ゆうけんしゃ}に{会|あ}いました。"
       }
      ],
      "explanation": {
       "sv": "Valrörelsen är hela tiden före ett val, när partierna syns överallt: på gatan, på tv och i sociala medier. Man säger att valrörelsen börjar eller drar igång. Ordet handlar om alla partier tillsammans, inte om ett enda parti.",
       "ja": "「valrörelse」は{選挙前|せんきょまえ}の{期間|きかん}{全体|ぜんたい}で、{街|まち}やテレビ、SNSのあちこちで{政党|せいとう}が{目|め}に{入|はい}る{時期|じき}です。「valrörelsen börjar（{選挙戦|せんきょせん}が{始|はじ}まる）」のように{使|つか}います。{一|ひと}つの{党|とう}ではなく、すべての{党|とう}の{活動|かつどう}をまとめて{指|さ}します。"
      },
+     "collocations": [
+      "under valrörelsen",
+      "valrörelsen drar i gång",
+      "en hård valrörelse"
+     ],
      "tags": [
       "politik",
       "val"
@@ -118,7 +168,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valkampanj",
@@ -154,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kampanja",
@@ -181,12 +239,21 @@
       {
        "sv": "Kandidaterna kampanjar på torget varje lördag.",
        "ja": "{候補者|こうほしゃ}たちは{毎週|まいしゅう}{土曜日|どようび}に{広場|ひろば}で{選挙運動|せんきょうんどう}をします。"
+      },
+      {
+       "sv": "Hela sommaren kampanjade partiet i små städer.",
+       "ja": "{夏|なつ}の{間|あいだ}ずっと、その{政党|せいとう}は{小|ちい}さな{町|まち}で{選挙運動|せんきょうんどう}をしました。"
       }
      ],
      "explanation": {
       "sv": "Att kampanja betyder att man aktivt arbetar för att få stöd, oftast före ett val. Man kan kampanja för ett parti, för en kandidat eller för en fråga. Det kan vara att stå på torget, ringa till människor eller skriva i sociala medier.",
       "ja": "「kampanja」は、{支持|しじ}を{得|え}るために{積極的|せっきょくてき}に{動|うご}くことで、たいてい{選挙前|せんきょまえ}の{活動|かつどう}を{指|さ}します。{政党|せいとう}、{候補者|こうほしゃ}、ある{問題|もんだい}のために{活動|かつどう}します。{広場|ひろば}に{立|た}つ、{電話|でんわ}をかける、SNSに{書|か}くなどがその{例|れい}です。"
      },
+     "collocations": [
+      "kampanja för ett parti",
+      "kampanja på torget",
+      "kampanja mot något"
+     ],
      "frame": {
       "subject": "Partiet"
      },
@@ -198,7 +265,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.budskap",
@@ -226,6 +297,10 @@
        "ja": "その{党|とう}のメッセージは{単純|たんじゅん}です。{学校|がっこう}の{先生|せんせい}をもっと{増|ふ}やすこと。"
       }
      ],
+     "explanation": {
+      "sv": "Ett budskap är det man vill att andra ska förstå och komma ihåg. Det kan vara en kort mening på en affisch eller tanken bakom en bok. Ett bra budskap är enkelt och tydligt.",
+      "ja": "{他|ほか}の{人|ひと}に{分|わ}かってほしい、{覚|おぼ}えてほしいことです。ポスターの{短|みじか}い{一文|いちぶん}のこともあれば、{本|ほん}に{込|こ}められた{考|かんが}えのこともあります。よいメッセージは{簡単|かんたん}で{分|わ}かりやすいものです。"
+     },
      "tags": [
       "politik",
       "val"
@@ -234,7 +309,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vallöfte",
@@ -262,6 +341,10 @@
        "ja": "{有権者|ゆうけんしゃ}はその{党|とう}の{選挙公約|せんきょこうやく}を{覚|おぼ}えています。"
       }
      ],
+     "explanation": {
+      "sv": "Före ett val säger partierna vad de ska göra om de får makten, till exempel sänka skatten. Efter valet kan väljarna se om partiet har hållit sina vallöften.",
+      "ja": "{選挙|せんきょ}の{前|まえ}に、{政党|せいとう}は{政権|せいけん}を{取|と}ったら{何|なに}をするか、たとえば{税金|ぜいきん}を{下|さ}げることなどを{言|い}います。{選挙|せんきょ}の{後|あと}、{有権者|ゆうけんしゃ}はその{政党|せいとう}が{公約|こうやく}を{守|まも}ったかどうかを{確|たし}かめることができます。"
+     },
      "tags": [
       "politik",
       "val"
@@ -270,7 +353,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valfråga",
@@ -296,12 +383,21 @@
       {
        "sv": "Vården är en stor valfråga i år.",
        "ja": "{今年|ことし}は{医療|いりょう}が{選挙|せんきょ}の{大|おお}きな{争点|そうてん}です。"
+      },
+      {
+       "sv": "Klimatet blev en av de viktigaste valfrågorna.",
+       "ja": "{気候|きこう}は{最|もっと}も{重要|じゅうよう}な{選挙|せんきょ}の{争点|そうてん}の{一|ひと}つになりました。"
       }
      ],
      "explanation": {
       "sv": "En valfråga är ett ämne som många väljare bryr sig om när de bestämmer hur de ska rösta, till exempel skolan, vården, jobben eller miljön. Man talar om den viktigaste valfrågan eller om att en fråga blir en valfråga.",
       "ja": "「valfråga」は、{多|おお}くの{有権者|ゆうけんしゃ}が{投票先|とうひょうさき}を{決|き}めるときに{気|き}にするテーマです。たとえば{学校|がっこう}、{医療|いりょう}、{雇用|こよう}、{環境|かんきょう}などです。「den viktigaste valfrågan（{最大|さいだい}の{争点|そうてん}）」のように{使|つか}います。"
      },
+     "collocations": [
+      "en viktig valfråga",
+      "bli en valfråga",
+      "den största valfrågan"
+     ],
      "tags": [
       "politik",
       "val"
@@ -310,7 +406,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valaffisch",
@@ -346,7 +446,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flygblad",
@@ -382,7 +486,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valstuga",
@@ -422,7 +530,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dörrknackning",
@@ -448,12 +560,20 @@
       {
        "sv": "Kandidaten är ute på dörrknackning i vårt område.",
        "ja": "その{候補者|こうほしゃ}は{私|わたし}たちの{地域|ちいき}で{戸別訪問|こべつほうもん}をしています。"
+      },
+      {
+       "sv": "Partiet satsar mycket på dörrknackning i år.",
+       "ja": "その{政党|せいとう}は{今年|ことし}、{戸別訪問|こべつほうもん}に{力|ちから}を{入|い}れています。"
       }
      ],
      "explanation": {
       "sv": "Vid dörrknackning ringer man på hos människor och frågar vad de tycker är viktigt. I Sverige är det ett vanligt sätt att kampanja före ett val. Man säger att man är ute på dörrknackning eller går på dörrknackning.",
       "ja": "「dörrknackning」は、{家|いえ}のベルを{鳴|な}らして、{何|なに}が{大切|たいせつ}だと{思|おも}うかを{住人|じゅうにん}に{聞|き}くことです。スウェーデンでは{選挙運動|せんきょうんどう}のよくある{方法|ほうほう}です。なお、{日本|にほん}では{選挙|せんきょ}での{戸別訪問|こべつほうもん}は{公職選挙法|こうしょくせんきょほう}で{禁止|きんし}されています。"
      },
+     "collocations": [
+      "gå på dörrknackning",
+      "vara ute på dörrknackning"
+     ],
      "tags": [
       "politik",
       "val"
@@ -462,7 +582,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valdebatt",
@@ -498,7 +622,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
