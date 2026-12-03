@@ -23,8 +23,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Emma och Erik blev tillsammans i maj.",
-       "ja": "エマとエリックは5{月|がつ}に{付|つ}き{合|あ}い{始|はじ}めました。"
+       "sv": "Emma och Oskar blev tillsammans i maj.",
+       "ja": "エマとオスカルは5{月|がつ}に{付|つ}き{合|あ}い{始|はじ}めました。"
       }
      ],
      "frame": {
@@ -39,7 +39,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vara-tillsammans",
@@ -80,7 +84,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.flickvän",
@@ -117,7 +125,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kärlekspar",
@@ -154,7 +166,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nykär",
@@ -190,7 +206,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förhållande",
@@ -226,7 +246,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.förhållande.2",
@@ -251,9 +272,56 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 4
+    },
+    {
+     "id": "s.förhållande.3",
+     "ja": "{状況|じょうきょう}、{環境|かんきょう}",
+     "defSv": "Hur livet eller situationen är, till exempel hur man bor och arbetar.",
+     "defJa": "{住|す}み{方|かた}や{働|はたら}き{方|かた}など、{生活|せいかつ}や{状況|じょうきょう}がどうであるか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Många lever under svåra förhållanden.",
+       "ja": "{多|おお}くの{人|ひと}が{厳|きび}しい{環境|かんきょう}で{暮|く}らしています。"
+      }
+     ],
+     "usageNote": {
+      "sv": "Betydelsen används oftast i plural: förhållanden. Man säger leva under svåra förhållanden.",
+      "ja": "この{意味|いみ}ではふつう{複数形|ふくすうけい}の「förhållanden」を{使|つか}います。「leva under svåra förhållanden（{厳|きび}しい{環境|かんきょう}で{暮|く}らす）」のように{言|い}います。"
+     },
+     "labelSv": "villkor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.förhållande.4",
+     "ja": "（{人|ひと}・{集団|しゅうだん}・{国|くに}どうしの）{関係|かんけい}",
+     "defSv": "Hur två personer, grupper eller länder är mot varandra.",
+     "defJa": "{二人|ふたり}の{人|ひと}、{二|ふた}つのグループや{国|くに}が、お{互|たが}いにどのような{関係|かんけい}にあるか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förhållandet mellan de två länderna är gott.",
+       "ja": "その{二|ふた}つの{国|くに}の{関係|かんけい}は{良好|りょうこう}です。"
+      }
+     ],
+     "labelSv": "relation",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stadigt-sällskap",
@@ -274,11 +342,23 @@
       {
        "sv": "Har din bror stadigt sällskap nu?",
        "ja": "お{兄|にい}さんには{今|いま}、{決|き}まった{恋人|こいびと}がいるの？"
+      },
+      {
+       "sv": "Mormor frågade om jag hade stadigt sällskap.",
+       "ja": "{祖母|そぼ}は{私|わたし}に{決|き}まった{恋人|こいびと}がいるかと{聞|き}いた。"
       }
      ],
      "explanation": {
       "sv": "Stadigt sällskap betyder en fast partner, någon man är tillsammans med i ett seriöst förhållande. Man säger att man har stadigt sällskap. Uttrycket är lite gammaldags och används ofta av äldre personer, till exempel när mormor frågar om man har träffat någon. Stadig betyder här fast och säker.",
       "ja": "「stadigt sällskap」は、{真剣|しんけん}に{付|つ}き{合|あ}っている{決|き}まった{相手|あいて}のことです。「ha stadigt sällskap（{決|き}まった{恋人|こいびと}がいる）」のように{使|つか}います。{少|すこ}し{古風|こふう}な{表現|ひょうげん}で、たとえばおばあさんが{恋人|こいびと}ができたかどうか{聞|き}くときなど、{年配|ねんぱい}の{人|ひと}がよく{使|つか}います。ここでの「stadig」は「しっかりした、{安定|あんてい}した」という{意味|いみ}です。"
+     },
+     "collocations": [
+      "ha stadigt sällskap",
+      "träffa stadigt sällskap"
+     ],
+     "usageNote": {
+      "sv": "Uttrycket låter lite gammaldags. Stadigt sällskap är en fast partner som man har varit tillsammans med en tid, medan nykär beskriver ett par som nyss har blivit kära.",
+      "ja": "やや{古風|こふう}な{表現|ひょうげん}です。「stadigt sällskap」はしばらく{付|つ}き{合|あ}っている{決|き}まった{相手|あいて}のことで、「nykär」は{恋|こい}をしたばかりのカップルを{表|あらわ}します。"
      },
      "tags": [
       "kärlek",
@@ -289,7 +369,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-ut-med-det",
@@ -316,11 +400,23 @@
       {
        "sv": "Efter ett halvår gick de ut med det på nätet.",
        "ja": "{半年|はんとし}{後|ご}、{二人|ふたり}はネットで{公表|こうひょう}しました。"
+      },
+      {
+       "sv": "De har inte gått ut med att de är tillsammans än.",
+       "ja": "{二人|ふたり}は{付|つ}き{合|あ}っていることをまだ{公表|こうひょう}していません。"
       }
      ],
      "explanation": {
       "sv": "Att gå ut med något betyder att man berättar det öppet, så att många får veta. Ett nytt par kan vänta en tid innan de går ut med att de är tillsammans, till exempel på sociala medier eller på jobbet. Uttrycket används också om företag och politiker som går ut med nyheter.",
       "ja": "「gå ut med」は、{多|おお}くの{人|ひと}に{知|し}られるように、{何|なに}かを{公|おおやけ}に{話|はな}すことです。{新|あたら}しいカップルは、SNSや{職場|しょくば}で{付|つ}き{合|あ}っていることを{公表|こうひょう}するまで、しばらく{待|ま}つことがあります。{会社|かいしゃ}や{政治家|せいじか}がニュースを{発表|はっぴょう}するときにも{使|つか}います。"
+     },
+     "collocations": [
+      "gå ut med något",
+      "gå ut med nyheten"
+     ],
+     "usageNote": {
+      "sv": "Uttrycket kan också följas av att eller av ett substantiv: De gick ut med att de var ett par. Företaget gick ut med nyheten.",
+      "ja": "「att」や{名詞|めいし}を{続|つづ}けることもできます：De gick ut med att de var ett par.（{二人|ふたり}は{付|つ}き{合|あ}っていると{公表|こうひょう}した）Företaget gick ut med nyheten.（{会社|かいしゃ}はそのニュースを{発表|はっぴょう}した）"
      },
      "frame": {
       "subject": "De"
@@ -334,7 +430,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.jag-älskar-dig",
@@ -366,7 +466,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kärleksförklaring",
@@ -392,12 +496,20 @@
       {
        "sv": "Hans kärleksförklaring kom som en överraskning.",
        "ja": "{彼|かれ}の{愛|あい}の{告白|こくはく}は{驚|おどろ}きでした。"
+      },
+      {
+       "sv": "Boken är en kärleksförklaring till Stockholm.",
+       "ja": "その{本|ほん}はストックホルムへの{愛|あい}を{語|かた}ったものです。"
       }
      ],
      "explanation": {
       "sv": "En kärleksförklaring är när man säger, skriver eller visar att man älskar någon. Det kan vara ett enkelt jag älskar dig, ett brev eller något stort och romantiskt. Ordet används också bildligt om att visa kärlek till något, till exempel en bok som är en kärleksförklaring till Stockholm.",
       "ja": "「kärleksförklaring」は、{誰|だれ}かを{愛|あい}していると{言|い}ったり、{書|か}いたり、{示|しめ}したりすることです。シンプルな「jag älskar dig」でも、{手紙|てがみ}でも、{大|おお}きくロマンチックなことでもかまいません。「ストックホルムへの{愛|あい}を{込|こ}めた{本|ほん}」のように、{物|もの}や{場所|ばしょ}への{愛|あい}を{示|しめ}すたとえとしても{使|つか}います。"
      },
+     "collocations": [
+      "en kärleksförklaring till någon",
+      "en romantisk kärleksförklaring"
+     ],
      "tags": [
       "kärlek",
       "relationer",
@@ -407,7 +519,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.älskling",
@@ -444,7 +560,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sötnos",
@@ -482,7 +602,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smeknamn",
@@ -519,7 +643,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pussas",
@@ -560,7 +688,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kramas",
@@ -601,7 +733,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gosa",
@@ -643,7 +779,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hand-i-hand",
@@ -673,9 +813,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "händer",
+     "order": 1
+    },
+    {
+     "id": "s.hand-i-hand.2",
+     "ja": "（{二|ふた}つのことが）{密接|みっせつ}に{関係|かんけい}して",
+     "defSv": "Om två saker: som hör ihop och ofta finns tillsammans.",
+     "defJa": "{二|ふた}つのことがつながっていて、よくいっしょに{起|お}こる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sömn och hälsa går hand i hand.",
+       "ja": "{睡眠|すいみん}と{健康|けんこう}は{密接|みっせつ}に{関係|かんけい}しています。"
+      }
+     ],
+     "usageNote": {
+      "sv": "Används med gå: två saker går hand i hand.",
+      "ja": "「gå」といっしょに{使|つか}います：två saker går hand i hand（{二|ふた}つのことが{密接|みっせつ}に{関係|かんけい}している）。"
+     },
+     "labelSv": "hör ihop",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.parrelation",
@@ -701,12 +869,20 @@
       {
        "sv": "Kommunikation är viktigt i en parrelation.",
        "ja": "パートナー{関係|かんけい}ではコミュニケーションが{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Boken handlar om hur parrelationer förändras när man får barn.",
+       "ja": "その{本|ほん}は、{子|こ}どもができるとカップルの{関係|かんけい}がどう{変|か}わるかについて{書|か}かれています。"
       }
      ],
      "explanation": {
       "sv": "Parrelation är ett lite formellt ord för förhållandet mellan två personer som är ett par, till exempel sambor eller gifta. Ordet används ofta i artiklar, böcker och samtal med en terapeut, som när man talar om problem i en parrelation. I vardagen säger man oftare förhållande.",
       "ja": "「parrelation」は、{同棲|どうせい}している{二人|ふたり}や{夫婦|ふうふ}など、カップルである{二人|ふたり}の{関係|かんけい}を{表|あらわ}す{少|すこ}しかたい{言葉|ことば}です。{記事|きじ}や{本|ほん}、カウンセラーとの{会話|かいわ}などで「parrelation の{問題|もんだい}」のようによく{使|つか}われます。ふだんは「förhållande」と{言|い}うほうが{多|おお}いです。"
      },
+     "collocations": [
+      "problem i en parrelation",
+      "en jämlik parrelation"
+     ],
      "tags": [
       "kärlek",
       "relationer",
@@ -714,9 +890,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
