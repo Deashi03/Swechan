@@ -92,6 +92,10 @@
       {
        "sv": "Viruset tar över värdcellen.",
        "ja": "ウイルスは{宿主細胞|しゅくしゅさいぼう}を{乗|の}っ{取|と}ります。"
+      },
+      {
+       "sv": "När värdcellen går sönder kommer tusentals nya virus ut.",
+       "ja": "{宿主細胞|しゅくしゅさいぼう}が{壊|こわ}れると、{何千|なんぜん}もの{新|あたら}しいウイルスが{出|で}てきます。"
       }
      ],
      "explanation": {
@@ -104,9 +108,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta sig in i en värdcell",
+      "värdcellen går sönder"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.proteinhölje",
@@ -132,6 +144,10 @@
       {
        "sv": "Ett virus består av arvsmassa och ett proteinhölje.",
        "ja": "ウイルスは{遺伝情報|いでんじょうほう}とタンパク{質|しつ}の{殻|から}でできています。"
+      },
+      {
+       "sv": "Proteinhöljet skyddar virusets arvsmassa.",
+       "ja": "タンパク{質|しつ}の{殻|から}が、ウイルスの{遺伝情報|いでんじょうほう}を{守|まも}っています。"
       }
      ],
      "explanation": {
@@ -144,9 +160,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "virusets proteinhölje",
+      "ett proteinhölje runt arvsmassan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.infektera",
@@ -174,11 +198,15 @@
       {
        "sv": "Viruset infekterar cellerna i näsan.",
        "ja": "ウイルスは{鼻|はな}の{細胞|さいぼう}に{感染|かんせん}します。"
+      },
+      {
+       "sv": "Såret blev infekterat och började göra ont.",
+       "ja": "{傷|きず}が{感染|かんせん}を{起|お}こして、{痛|いた}み{始|はじ}めました。"
       }
      ],
      "explanation": {
-      "sv": "Infektera betyder att virus eller bakterier tar sig in i en cell, ett sår eller en kropp och börjar bli fler där. Man kan säga att ett virus infekterar celler, och att ett sår har blivit infekterat. Substantivet är infektion. I vardagen säger man oftare smitta.",
-      "ja": "「infektera」は、ウイルスや{細菌|さいきん}が{細胞|さいぼう}や{傷|きず}、{体|からだ}に{入|はい}り{込|こ}み、そこで{増|ふ}え{始|はじ}めることです。「ウイルスが{細胞|さいぼう}に{感染|かんせん}する」「{傷|きず}が{化膿|かのう}した（ett infekterat sår）」のように{使|つか}います。{名詞|めいし}は「infektion」です。ふだんの{会話|かいわ}では「smitta（うつる・うつす）」のほうがよく{使|つか}われます。"
+      "sv": "Infektera betyder att virus eller bakterier tar sig in i en cell, ett sår eller en kropp och börjar bli fler där. Man kan säga att ett virus infekterar celler, och att ett sår har blivit infekterat. Substantivet är infektion. Om människor säger man i vardagen oftare att någon har smittats eller har fått en infektion.",
+      "ja": "「infektera」は、ウイルスや{細菌|さいきん}が{細胞|さいぼう}や{傷|きず}、{体|からだ}に{入|はい}り{込|こ}み、そこで{増|ふ}え{始|はじ}めることです。「ウイルスが{細胞|さいぼう}に{感染|かんせん}する」「{傷|きず}が{化膿|かのう}した（ett infekterat sår）」のように{使|つか}います。{名詞|めいし}は「infektion」です。{人|ひと}については、ふだんの{会話|かいわ}では「har smittats（うつった）」や「har fått en infektion（{感染症|かんせんしょう}にかかった）」のほうがよく{使|つか}われます。"
      },
      "frame": {
       "subject": "Viruset",
@@ -190,9 +218,62 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "sjukdom",
+     "order": 1,
+     "collocations": [
+      "infektera celler",
+      "ett infekterat sår",
+      "bli infekterad"
+     ]
+    },
+    {
+     "id": "s.infektera.2",
+     "ja": "（コンピューターウイルスが）{感染|かんせん}する",
+     "defSv": "Om ett datorvirus: komma in i en dator och skada den.",
+     "defJa": "コンピューターウイルスがパソコンに{入|はい}り{込|こ}んで、{害|がい}を{与|あた}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Datorn infekterades av ett virus.",
+       "ja": "パソコンがウイルスに{感染|かんせん}しました。"
+      }
+     ],
+     "labelSv": "datorer",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
+    },
+    {
+     "id": "s.infektera.3",
+     "ja": "（{問題|もんだい}や{関係|かんけい}を）こじらせる",
+     "defSv": "Göra en fråga eller en relation full av ilska och bråk, så att den blir svår att lösa.",
+     "defJa": "{問題|もんだい}や{関係|かんけい}を、{怒|いか}りや{争|あらそ}いでいっぱいにして、{解決|かいけつ}しにくくする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Frågan om skatten har blivit mycket infekterad.",
+       "ja": "{税金|ぜいきん}の{問題|もんだい}は、とてもこじれてしまいました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "usageNote": {
+      "sv": "Används oftast i formen infekterad: en infekterad fråga, en infekterad konflikt.",
+      "ja": "たいてい「infekterad」の{形|かたち}で{使|つか}います：en infekterad fråga（こじれた{問題|もんだい}）、en infekterad konflikt（こじれた{対立|たいりつ}）。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bakteriofag",
@@ -218,6 +299,10 @@
       {
        "sv": "En bakteriofag sätter sig på en bakterie och sprutar in sin arvsmassa.",
        "ja": "バクテリオファージは{細菌|さいきん}にとりつき、{遺伝情報|いでんじょうほう}を{注入|ちゅうにゅう}します。"
+      },
+      {
+       "sv": "Forskare försöker behandla svåra infektioner med bakteriofager.",
+       "ja": "{研究者|けんきゅうしゃ}は、{治|なお}りにくい{感染症|かんせんしょう}をバクテリオファージで{治療|ちりょう}しようとしています。"
       }
      ],
      "explanation": {
@@ -230,9 +315,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bakteriofager infekterar bakterier",
+      "behandla med bakteriofager"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förkylning",
@@ -309,7 +402,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vårta",
@@ -345,7 +442,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

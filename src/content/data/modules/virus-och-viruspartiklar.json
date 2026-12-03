@@ -1,11 +1,11 @@
 {
  "id": "m.virus-och-viruspartiklar",
- "contentVersion": 3,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Virus och viruspartiklar",
  "titleJa": "ウイルスとウイルス{粒子|りゅうし}",
- "descriptionSv": "Virus och viruspartiklar: virus, elektronmikroskop, arvsmassa, proteinhölje, infektera, värdcell, virusinfektion, bakteriofag, förkylning, magsjuka, symtom, inkubationstid, immun, vaccin, mässling, munsår och vårta.",
- "descriptionJa": "ウイルスとウイルス{粒子|りゅうし}：ウイルス、{電子顕微鏡|でんしけんびきょう}、{遺伝情報|いでんじょうほう}、タンパク{質|しつ}の{殻|から}、{感染|かんせん}する、{宿主細胞|しゅくしゅさいぼう}、ウイルス{感染|かんせん}、バクテリオファージ、{風邪|かぜ}、{胃腸炎|いちょうえん}、{症状|しょうじょう}、{潜伏期間|せんぷくきかん}、{免疫|めんえき}のある、ワクチン、はしか、{口唇|こうしん}ヘルペス、いぼ。",
+ "descriptionSv": "Lär dig hur ett virus är byggt och hur det använder våra celler för att bli fler, och hur förkylning, magsjuka, vaccin och immunitet hänger ihop.",
+ "descriptionJa": "ウイルスの{構造|こうぞう}と、ウイルスがわたしたちの{細胞|さいぼう}を{使|つか}って{増|ふ}えるしくみを{学|まな}び、{風邪|かぜ}、{胃腸炎|いちょうえん}、ワクチン、{免疫|めんえき}の{関係|かんけい}を{理解|りかい}します。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
@@ -91,7 +91,7 @@
   "titleSv": "Virus i familjen",
   "paragraphs": [
    "Det är februari, och hela familjen Sato är sjuk. Först fick dottern Mika en förkylning med snuva och hosta. Sedan fick pappa Hiro magsjuka. – Det här är virus, säger mamma Saki, som är sjuksköterska.",
-   "På kvällen förklarar Saki för Mika hur ett virus fungerar. Ett virus är mycket mindre än en bakterie. Man kan bara se det i ett elektronmikroskop. Det består av arvsmassa och ett proteinhölje runt den, men det har ingen egen cell.",
+   "På kvällen förklarar Saki för Mika hur ett virus fungerar. Ett virus är mycket mindre än en bakterie. De flesta virus kan man bara se i ett elektronmikroskop. Det består av arvsmassa och ett proteinhölje runt den, men det har ingen egen cell.",
    "Viruset sätter sig på en cell i kroppen och tar sig in. Det infekterar cellen och använder den som värdcell. Där gör värdcellen tusentals nya virus, som sedan går ut och infekterar fler celler. – Så det är därför jag blir sjuk! säger Mika.",
    "Det dröjer några dagar innan man får symtom. Den tiden kallas inkubationstid. Efter en virusinfektion blir man ofta immun mot just det viruset en tid. Mot vissa virus, till exempel mässling, finns det vaccin.",
    "Mika visar en vårta på foten. – Är det också virus? – Ja, säger Saki. Munsår kommer också från ett virus. Det finns till och med virus som bara infekterar bakterier. De kallas bakteriofager."
@@ -109,8 +109,8 @@
      "I en petriskål"
     ],
     "correctIndex": 0,
-    "explanationSv": "Man kan bara se det i ett elektronmikroskop.",
-    "explanationJa": "{電子顕微鏡|でんしけんびきょう}でしか{見|み}えません。"
+    "explanationSv": "De flesta virus kan man bara se i ett elektronmikroskop.",
+    "explanationJa": "ほとんどのウイルスは{電子顕微鏡|でんしけんびきょう}でしか{見|み}えません。"
    },
    {
     "kind": "choice",
@@ -162,10 +162,36 @@
    }
   ],
   "factSources": [
-   "Ett virus består av arvsmassa (DNA eller RNA) i ett proteinhölje (kapsid), ibland med ett fetthölje utanpå. Virus saknar egen ämnesomsättning och förökar sig bara i värdceller (Nationalencyklopedin, uppslagsordet virus).",
-   "De flesta virus är för små för ett ljusmikroskop och syns bara i elektronmikroskop.",
-   "Vanlig förkylning och vinterkräksjuka (norovirus) orsakas av virus; vårtor orsakas av humant papillomvirus och munsår av herpes simplex-virus (1177 Vårdguiden).",
-   "Bakteriofager infekterar bara bakterier. Mot mässling finns vaccin i det svenska barnvaccinationsprogrammet."
+   {
+    "text": "Ett virus består av arvsmassa (DNA eller RNA) i ett proteinhölje, ibland med ett fetthölje utanpå. Virus har ingen egen ämnesomsättning och förökar sig bara i värdceller.",
+    "source": "Nationalencyklopedin, uppslagsordet ”virus”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "De flesta virus är för små för ett ljusmikroskop och syns bara i elektronmikroskop.",
+    "source": "Nationalencyklopedin, uppslagsordet ”virus”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Förkylning och vinterkräksjuka (norovirus) orsakas av virus. Vårtor orsakas av humant papillomvirus och munsår av herpes simplex-virus.",
+    "source": "1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bakteriofager är virus som bara infekterar bakterier.",
+    "source": "Nationalencyklopedin, uppslagsordet ”bakteriofager”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vaccin mot mässling ingår i det svenska barnvaccinationsprogrammet.",
+    "source": "Folkhälsomyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +202,6 @@
    "Vilka vaccin har du fått?",
    "Tycker du att ett virus är levande? Varför eller varför inte?"
   ]
- }
+ },
+ "standard": 2
 }

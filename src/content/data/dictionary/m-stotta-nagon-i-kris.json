@@ -24,12 +24,20 @@
       {
        "sv": "Att inte kunna sova är en vanlig krisreaktion.",
        "ja": "{眠|ねむ}れないのは、よくある{危機反応|ききはんのう}です。"
+      },
+      {
+       "sv": "Han fick en stark krisreaktion efter olyckan.",
+       "ja": "{事故|じこ}の{後|あと}、{彼|かれ}には{強|つよ}い{危機|きき}{反応|はんのう}が{出|で}ました。"
       }
      ],
      "explanation": {
       "sv": "En krisreaktion är kroppens och känslornas svar på något mycket svårt, till exempel en olycka, ett dödsfall eller ett uppbrott. Den kommer ofta i steg: först chock, sedan starka känslor, och efter en tid kan man börja leva som vanligt igen. Det är normalt att reagera starkt, och de flesta mår bättre med tiden.",
       "ja": "「krisreaktion」は、{事故|じこ}、{死別|しべつ}、{別|わか}れなど、とてもつらい{出来事|できごと}に{対|たい}する{体|からだ}と{心|こころ}の{反応|はんのう}です。たいてい{段階的|だんかいてき}に{現|あらわ}れ、まずショック、{次|つぎ}に{強|つよ}い{感情|かんじょう}が{来|き}て、しばらくするとまたふだんの{生活|せいかつ}を{始|はじ}められるようになります。{強|つよ}く{反応|はんのう}するのは{自然|しぜん}なことで、ほとんどの{人|ひと}は{時間|じかん}とともによくなります。"
      },
+     "collocations": [
+      "en normal krisreaktion",
+      "få en krisreaktion"
+     ],
      "tags": [
       "motgångar",
       "kris",
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.handfallen",
@@ -64,12 +76,24 @@
       {
        "sv": "Jag blev helt handfallen när hon började gråta.",
        "ja": "{彼女|かのじょ}が{泣|な}き{出|だ}したとき、{私|わたし}はどうしていいかまったくわからなくなりました。"
+      },
+      {
+       "sv": "Många står handfallna när en vän är i kris.",
+       "ja": "{友達|ともだち}が{危機|きき}にあるとき、どうしていいかわからなくなる{人|ひと}は{多|おお}いです。"
       }
      ],
      "explanation": {
       "sv": "Den som är handfallen står utan ord och vet inte hur hen ska hjälpa till. Det är vanligt att känna sig handfallen när en vän är i kris, eller när något plötsligt händer. Ordet kommer från att man låter händerna falla, alltså inte gör något med dem.",
       "ja": "「handfallen」な{人|ひと}は、{言葉|ことば}が{出|で}ず、どう{助|たす}ければいいかわかりません。{友人|ゆうじん}が{危機|きき}にあるときや、{何|なに}かが{突然|とつぜん}{起|お}きたときに、こう{感|かん}じるのはよくあることです。{手|て}を{下|さ}ろしたまま{何|なに}もできない、というところから{来|き}た{言葉|ことば}です。"
      },
+     "usageNote": {
+      "sv": "Den som är vilsen vet inte var man är eller vad man ska göra med sitt liv. Handfallen säger att man inte vet vad man ska göra just nu.",
+      "ja": "「vilsen」な{人|ひと}は、{自分|じぶん}がどこにいるのか、{人生|じんせい}で{何|なに}をすべきかわかりません。「handfallen」は、{今|いま}この{場|ば}でどうしていいかわからないことを{表|あらわ}します。"
+     },
+     "collocations": [
+      "stå handfallen",
+      "känna sig handfallen"
+     ],
      "tags": [
       "motgångar",
       "kris",
@@ -79,7 +103,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vara-närvarande",
@@ -108,8 +136,13 @@
        "ja": "いちばん{大切|たいせつ}なのは、{相手|あいて}に{集中|しゅうちゅう}して{話|はなし}を{聞|き}くことです。"
       }
      ],
+     "labelSv": "med hela sig",
      "frame": {
       "subject": "Hon"
+     },
+     "explanation": {
+      "sv": "Att vara närvarande betyder att man är med en människa helt, med alla sina tankar. Man lyssnar och tittar inte på mobilen.",
+      "ja": "「vara närvarande」は、{気持|きも}ちのすべてを{向|む}けて、{相手|あいて}と{一緒|いっしょ}にいることです。{話|はなし}を{聞|き}き、{携帯|けいたい}を{見|み}たりしません。"
      },
      "tags": [
       "motgångar",
@@ -118,9 +151,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vara-närvarande.2",
+     "ja": "{出席|しゅっせき}している、その{場|ば}にいる",
+     "defSv": "Vara på en plats, till exempel på ett möte.",
+     "defJa": "たとえば{会議|かいぎ}など、ある{場所|ばしょ}にいる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Alla elever var närvarande i dag.",
+       "ja": "{今日|きょう}は{生徒|せいと}{全員|ぜんいん}が{出席|しゅっせき}していました。"
+      }
+     ],
+     "labelSv": "på plats",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.det-låter-jobbigt",
@@ -152,7 +209,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tröstande",
@@ -180,6 +241,10 @@
        "ja": "{彼女|かのじょ}は{慰|なぐさ}めの{言葉|ことば}をいくつかかけました。"
       }
      ],
+     "explanation": {
+      "sv": "Något tröstande gör att en ledsen människa mår lite bättre, till exempel några ord, en kram eller en kopp te.",
+      "ja": "{慰|なぐさ}めになるものは、たとえば{言葉|ことば}やハグ、{一杯|いっぱい}のお{茶|ちゃ}のように、{悲|かな}しんでいる{人|ひと}の{気持|きも}ちを{少|すこ}し{楽|らく}にします。"
+     },
      "tags": [
       "motgångar",
       "kris",
@@ -189,7 +254,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känslomässig",
@@ -214,12 +283,20 @@
       {
        "sv": "Hon behöver både känslomässigt stöd och praktisk hjälp.",
        "ja": "{彼女|かのじょ}には、{気持|きも}ちの{面|めん}での{支|ささ}えと{実際|じっさい}の{手伝|てつだ}いの{両方|りょうほう}が{必要|ひつよう}です。"
+      },
+      {
+       "sv": "Det var ett känslomässigt beslut.",
+       "ja": "それは{感情|かんじょう}で{決|き}めたことでした。"
       }
      ],
      "explanation": {
       "sv": "Känslomässig betyder att något handlar om känslor, inte om praktiska saker eller om fakta. Vanliga kombinationer är känslomässigt stöd, ett känslomässigt beslut och en känslomässig reaktion. Om en person säger att hen är känslomässigt trött, betyder det att känslorna har tagit mycket kraft.",
       "ja": "「känslomässig」は、{実際|じっさい}の{作業|さぎょう}や{事実|じじつ}ではなく、{気持|きも}ちに{関|かか}わることを{表|あらわ}します。よく{使|つか}う{組|く}み{合|あ}わせは「känslomässigt stöd（{心|こころ}の{支|ささ}え）」「ett känslomässigt beslut（{感情|かんじょう}に{基|もと}づく{決断|けつだん}）」などです。「känslomässigt trött」と{言|い}えば、{気持|きも}ちの{面|めん}でひどく{疲|つか}れているという{意味|いみ}です。"
      },
+     "collocations": [
+      "känslomässigt stöd",
+      "en känslomässig reaktion"
+     ],
      "tags": [
       "motgångar",
       "kris",
@@ -229,7 +306,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stödperson",
@@ -257,6 +338,10 @@
        "ja": "{姉|あね}が{彼女|かのじょ}のいちばん{大切|たいせつ}な{支|ささ}えになりました。"
       }
      ],
+     "explanation": {
+      "sv": "En stödperson är någon som finns vid ens sida under en svår tid. Det kan vara en vän, en släkting eller någon som har det som uppdrag.",
+      "ja": "「stödperson」は、つらい{時期|じき}にそばにいてくれる{人|ひと}です。{友達|ともだち}や{親戚|しんせき}のこともあれば、それを{役目|やくめ}としている{人|ひと}のこともあります。"
+     },
      "tags": [
       "motgångar",
       "kris",
@@ -266,7 +351,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nära-och-kära",
@@ -289,6 +378,10 @@
        "ja": "つらいときには、{親|した}しい{人|ひと}たちが{必要|ひつよう}です。"
       }
      ],
+     "explanation": {
+      "sv": "Ens nära och kära är de människor som man tycker mest om, till exempel familj och goda vänner. Uttrycket är varmt och lite högtidligt.",
+      "ja": "「nära och kära」は、{家族|かぞく}や{親|した}しい{友達|ともだち}など、いちばん{大切|たいせつ}な{人|ひと}たちのことです。{温|あたた}かく、{少|すこ}しあらたまった{表現|ひょうげん}です。"
+     },
      "tags": [
       "motgångar",
       "kris",
@@ -298,7 +391,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.krisstöd",
@@ -324,12 +421,24 @@
       {
        "sv": "Alla som såg olyckan fick krisstöd.",
        "ja": "{事故|じこ}を{目撃|もくげき}した{人|ひと}は{全員|ぜんいん}、{心|こころ}のケアを{受|う}けました。"
+      },
+      {
+       "sv": "Skolan erbjöd krisstöd till eleverna.",
+       "ja": "{学校|がっこう}は{生徒|せいと}たちに{心|こころ}のケアを{提供|ていきょう}しました。"
       }
      ],
      "explanation": {
       "sv": "Krisstöd ges ofta av vården, kyrkan, skolan eller arbetsplatsen när något svårt har hänt, till exempel en olycka eller ett dödsfall. Man får prata med någon som har lärt sig hur man hjälper människor i kris, en eller flera gånger. Målet är att man ska få tala om det som har hänt och inte vara ensam med det.",
       "ja": "「krisstöd」は、{事故|じこ}や{死別|しべつ}などがあったときに、{医療機関|いりょうきかん}、{教会|きょうかい}、{学校|がっこう}、{職場|しょくば}などが{提供|ていきょう}する{支援|しえん}です。{危機|きき}にある{人|ひと}の{助|たす}け{方|かた}を{学|まな}んだ{人|ひと}と、{一回|いっかい}または{何回|なんかい}か{話|はな}すことができます。{起|お}きたことを{話|はな}し、{一人|ひとり}で{抱|かか}え{込|こ}まないようにすることが{目的|もくてき}です。"
      },
+     "usageNote": {
+      "sv": "Ett stödsamtal är ett enda samtal som ska ge stöd. Professionell hjälp kan pågå längre, till exempel hos en psykolog. Krisstöd ges direkt efter något mycket svårt.",
+      "ja": "「stödsamtal」は、{支|ささ}えになるための{一回|いっかい}の{面談|めんだん}です。「professionell hjälp」は、たとえば{心理士|しんりし}のもとで、もっと{長|なが}く{続|つづ}くことがあります。「krisstöd」は、とてもつらいことがあった{直後|ちょくご}に{受|う}けるものです。"
+     },
+     "collocations": [
+      "erbjuda krisstöd",
+      "få krisstöd"
+     ],
      "tags": [
       "motgångar",
       "kris",
@@ -339,7 +448,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.professionell-hjälp",
@@ -367,6 +480,10 @@
        "ja": "{睡眠|すいみん}の{問題|もんだい}がよくならないなら、{専門家|せんもんか}の{助|たす}けを{求|もと}めるべきです。"
       }
      ],
+     "explanation": {
+      "sv": "Professionell hjälp är hjälp från någon som har det som sitt yrke, till exempel en läkare. Man söker professionell hjälp när vänner och familj inte räcker.",
+      "ja": "「professionell hjälp」は、たとえば{医師|いし}のように、それを{仕事|しごと}にしている{人|ひと}からの{助|たす}けです。{友達|ともだち}や{家族|かぞく}だけでは{足|た}りないときに、{専門家|せんもんか}の{助|たす}けを{求|もと}めます。"
+     },
      "tags": [
       "motgångar",
       "kris",
@@ -376,7 +493,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

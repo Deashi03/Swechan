@@ -38,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.läsglasögon",
@@ -74,7 +78,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.glasögonbåge",
@@ -110,7 +118,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kontaktlins",
@@ -146,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.optiker",
@@ -182,7 +198,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ögonläkare",
@@ -218,7 +238,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.synundersökning",
@@ -254,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.synfel",
@@ -290,7 +318,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.närsynt",
@@ -323,9 +355,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är närsynt ser bra det som är nära, till exempel en bok, men suddigt det som är långt bort. Motsatsen är långsynt.",
+      "ja": "「närsynt」の{人|ひと}は、{本|ほん}など{近|ちか}くのものはよく{見|み}えますが、{遠|とお}くのものはぼやけます。{反対|はんたい}は「långsynt」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.långsynt",
@@ -358,9 +398,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är långsynt ser bra långt bort men har svårt att se skarpt på nära håll, till exempel när man läser. Motsatsen är närsynt.",
+      "ja": "「långsynt」の{人|ひと}は、{遠|とお}くはよく{見|み}えますが、{本|ほん}を{読|よ}むときなど{近|ちか}くのものがはっきり{見|み}えにくいです。{反対|はんたい}は「närsynt」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.suddig",
@@ -387,15 +435,42 @@
        "ja": "{眼鏡|めがね}がないと{全部|ぜんぶ}ぼやけて{見|み}えます。"
       }
      ],
+     "labelSv": "syn",
      "tags": [
       "kropp",
       "syn"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Suddig säger man när kanterna inte är skarpa, till exempel på en bild, en text eller det man ser utan glasögon. Motsatsen är skarp.",
+      "ja": "「suddig」は、{写真|しゃしん}や{文字|もじ}、{眼鏡|めがね}なしで{見|み}たものなど、{輪郭|りんかく}がはっきりしないときに{使|つか}います。{反対|はんたい}は「skarp」です。"
      }
+    },
+    {
+     "id": "s.suddig.2",
+     "ja": "あいまいな、ぼんやりした",
+     "defSv": "Som inte är tydlig, till exempel ett minne eller en regel.",
+     "defJa": "{記憶|きおく}やルールなどが、はっきりしていない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag har bara ett suddigt minne av den dagen.",
+       "ja": "その{日|ひ}のことは、ぼんやりとしか{覚|おぼ}えていません。"
+      }
+     ],
+     "labelSv": "otydlig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.synskadad",
@@ -420,6 +495,10 @@
       {
        "sv": "Synskadade kan läsa med hjälp av mobilen.",
        "ja": "{視覚障害|しかくしょうがい}のある{人|ひと}は、スマートフォンの{助|たす}けを{借|か}りて{読|よ}めます。"
+      },
+      {
+       "sv": "Hon är svårt synskadad och har en ledarhund.",
+       "ja": "{彼女|かのじょ}は{重|おも}い{視覚障害|しかくしょうがい}があり、{盲導犬|もうどうけん}を{連|つ}れています。"
       }
      ],
      "explanation": {
@@ -432,9 +511,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "synskadade personer",
+      "svårt synskadad"
+     ],
+     "usageNote": {
+      "sv": "Blind betyder att man inte ser alls. Synskadad är bredare och används både om den som ser lite och om den som är blind.",
+      "ja": "「blind」はまったく{見|み}えないことです。「synskadad」はもっと{広|ひろ}い{意味|いみ}で、{少|すこ}し{見|み}える{人|ひと}にも、まったく{見|み}えない{人|ひと}にも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.blind",
@@ -461,15 +552,46 @@
        "ja": "{彼女|かのじょ}は{生|う}まれつき{目|め}が{見|み}えません。"
       }
      ],
+     "labelSv": "ögon",
      "tags": [
       "kropp",
       "syn"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Blind betyder att man inte ser alls. Om någon ser lite säger man hellre att personen är synskadad.",
+      "ja": "「blind」は、まったく{見|み}えないという{意味|いみ}です。{少|すこ}し{見|み}える{人|ひと}には「synskadad」と{言|い}うほうがふつうです。"
+     }
+    },
+    {
+     "id": "s.blind.2",
+     "ja": "（〜が）{見|み}えていない",
+     "defSv": "Som inte ser eller förstår något som andra ser.",
+     "defJa": "ほかの{人|ひと}にはわかることが、わからない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är blind för sina egna fel.",
+       "ja": "{彼|かれ}は{自分|じぶん}の{欠点|けってん}が{見|み}えていません。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "usageNote": {
+      "sv": "Man säger ofta blind för något.",
+      "ja": "「blind för 〜」（〜が{見|み}えていない）の{形|かたち}でよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.färgblind",
@@ -502,9 +624,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är färgblind ser färger men har svårt att skilja vissa färger åt, oftast rött och grönt. Det är mycket vanligare hos män än hos kvinnor.",
+      "ja": "「färgblind」の{人|ひと}は{色|いろ}が{見|み}えますが、いくつかの{色|いろ}、とくに{赤|あか}と{緑|みどり}の{区別|くべつ}がつきにくいです。{女性|じょせい}より{男性|だんせい}にずっと{多|おお}いです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.grå-starr",
@@ -525,6 +655,10 @@
       {
        "sv": "Morfar ska operera grå starr.",
        "ja": "おじいさんは{白内障|はくないしょう}の{手術|しゅじゅつ}を{受|う}けます。"
+      },
+      {
+       "sv": "Efter operationen för grå starr såg hon färgerna klart igen.",
+       "ja": "{白内障|はくないしょう}の{手術|しゅじゅつ}の{後|あと}、{彼女|かのじょ}はまた{色|いろ}がはっきり{見|み}えるようになりました。"
       }
      ],
      "explanation": {
@@ -537,9 +671,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få grå starr",
+      "operera grå starr"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

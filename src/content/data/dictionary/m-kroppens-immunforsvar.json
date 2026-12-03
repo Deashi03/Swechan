@@ -24,7 +24,16 @@
       {
        "sv": "Sömn och bra mat gör immunförsvaret starkare.",
        "ja": "{睡眠|すいみん}と{良|よ}い{食事|しょくじ}は{免疫|めんえき}を{強|つよ}くします。"
+      },
+      {
+       "sv": "Hennes immunförsvar är svagt efter sjukdomen.",
+       "ja": "{病気|びょうき}のあと、{彼女|かのじょ}の{免疫|めんえき}は{弱|よわ}くなっています。"
       }
+     ],
+     "collocations": [
+      "ett starkt immunförsvar",
+      "stärka immunförsvaret",
+      "ett försvagat immunförsvar"
      ],
      "explanation": {
       "sv": "Immunförsvaret är kroppens försvar mot sjukdomar. Det består av bland annat vita blodkroppar, antikroppar och lymfkörtlar. När något farligt kommer in i kroppen känner immunförsvaret igen det och försöker ta bort det. Det minns också sjukdomar man har haft, så att man ofta inte blir sjuk av samma sak igen.",
@@ -39,7 +48,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.antikropp",
@@ -65,7 +78,15 @@
       {
        "sv": "Efter vaccinet har kroppen antikroppar.",
        "ja": "ワクチンのあと、{体|からだ}には{抗体|こうたい}があります。"
+      },
+      {
+       "sv": "Kroppen bildar antikroppar mot viruset.",
+       "ja": "{体|からだ}はそのウイルスに{対|たい}する{抗体|こうたい}をつくります。"
       }
+     ],
+     "collocations": [
+      "bilda antikroppar",
+      "ha antikroppar mot"
      ],
      "explanation": {
       "sv": "En antikropp är ett litet ämne som kroppen gör när den har mött ett visst virus eller en viss bakterie. Antikroppen passar bara på just den sorten, ungefär som en nyckel i ett lås, och hjälper kroppen att ta bort den. Både sjukdomar och vaccin gör att kroppen bildar antikroppar.",
@@ -80,7 +101,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lymfkörtel",
@@ -106,7 +131,15 @@
       {
        "sv": "Lymfkörtlarna på halsen är svullna.",
        "ja": "{首|くび}のリンパ{節|せつ}が{腫|は}れています。"
+      },
+      {
+       "sv": "Läkaren kände på hans lymfkörtlar.",
+       "ja": "{医者|いしゃ}は{彼|かれ}のリンパ{節|せつ}を{触|さわ}って{調|しら}べました。"
       }
+     ],
+     "collocations": [
+      "svullna lymfkörtlar",
+      "känna på lymfkörtlarna"
      ],
      "explanation": {
       "sv": "Lymfkörtlar är små körtlar, ungefär som ärtor, som finns på många ställen i kroppen, till exempel på halsen, i armhålorna och i ljumsken. Där hjälper de kroppen att skydda sig mot sjukdomar. När man har en infektion kan lymfkörtlarna bli svullna och ömma, och det känner läkaren efter på halsen.",
@@ -121,7 +154,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smitta",
@@ -150,6 +187,7 @@
        "ja": "ほかの{人|ひと}にうつさないよう、{家|いえ}にいてください。"
       }
      ],
+     "labelSv": "sjukdom",
      "frame": {
       "subject": "Hon",
       "complement": "andra"
@@ -162,8 +200,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.smitta.2",
+     "ja": "（{気持|きも}ちが）うつる",
+     "defSv": "Om en känsla, till exempel glädje: gå över till andra.",
+     "defJa": "{喜|よろこ}びなどの{気持|きも}ちが、ほかの{人|ひと}にうつる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes skratt smittade hela klassen.",
+       "ja": "{彼女|かのじょ}の{笑|わら}いがクラスのみんなにうつりました。"
+      }
+     ],
+     "labelSv": "känslor",
+     "level": "B1",
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smittsam",
@@ -190,6 +250,7 @@
        "ja": "この{病気|びょうき}はとてもうつりやすいです。"
       }
      ],
+     "labelSv": "sjukdom",
      "tags": [
       "kropp",
       "funktion",
@@ -198,8 +259,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.smittsam.2",
+     "ja": "（{笑|わら}いなどが）うつりやすい",
+     "defSv": "Om ett skratt eller en känsla: som gör att andra också känner så.",
+     "defJa": "{笑|わら}いや{気持|きも}ちが、ほかの{人|ひと}も{同|おな}じ{気持|きも}ちにさせる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har ett smittsamt skratt.",
+       "ja": "{彼|かれ}の{笑|わら}いはうつりやすいです。"
+      }
+     ],
+     "labelSv": "skratt",
+     "level": "B1",
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dra-på-sig",
@@ -228,6 +311,7 @@
        "ja": "{風邪|かぜ}をひいてしまいました。"
       }
      ],
+     "labelSv": "sjukdom",
      "frame": {
       "subject": "Hon"
      },
@@ -239,8 +323,48 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dra-på-sig.2",
+     "ja": "（{服|ふく}を）さっと{着|き}る",
+     "defSv": "Ta på sig kläder, ofta snabbt.",
+     "defJa": "{服|ふく}を{着|き}る。{急|いそ}いで{着|き}ることが{多|おお}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon drog på sig jackan och sprang ut.",
+       "ja": "{彼女|かのじょ}はジャケットをさっと{着|き}て、{走|はし}って{出|で}ていきました。"
+      }
+     ],
+     "labelSv": "kläder",
+     "level": "B1",
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.dra-på-sig.3",
+     "ja": "（けがなどを）{負|お}う、{招|まね}く",
+     "defSv": "Få något dåligt, till exempel en skada, ofta genom det man själv gör.",
+     "defJa": "けがなど、よくないことを{自分|じぶん}の{行動|こうどう}で{招|まね}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han drog på sig en skada i knät.",
+       "ja": "{彼|かれ}は{膝|ひざ}にけがを{負|お}いました。"
+      }
+     ],
+     "labelSv": "något dåligt",
+     "level": "B2",
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.inkubationstid",
@@ -266,11 +390,19 @@
       {
        "sv": "Inkubationstiden är ungefär två dagar.",
        "ja": "{潜伏期間|せんぷくきかん}はおよそ2{日|か}です。"
+      },
+      {
+       "sv": "Sjukdomen har en lång inkubationstid.",
+       "ja": "その{病気|びょうき}は{潜伏期間|せんぷくきかん}が{長|なが}いです。"
       }
      ],
+     "collocations": [
+      "en kort inkubationstid",
+      "en lång inkubationstid"
+     ],
      "explanation": {
-      "sv": "Inkubationstid är den tid som går från att man har fått in ett virus eller en bakterie i kroppen till att man märker att man är sjuk. Under den tiden känner man sig frisk men kan ibland redan smitta andra. För en vanlig förkylning är inkubationstiden ett par dagar, men för vissa sjukdomar är den flera veckor.",
-      "ja": "「inkubationstid」は、ウイルスや{細菌|さいきん}が{体|からだ}に{入|はい}ってから、{病気|びょうき}だと{気|き}づくまでの{時間|じかん}です。その{間|あいだ}は{元気|げんき}に{感|かん}じますが、すでにほかの{人|ひと}にうつすこともあります。ふつうの{風邪|かぜ}なら{数日|すうじつ}ですが、{病気|びょうき}によっては{数週間|すうしゅうかん}のこともあります。"
+      "sv": "Inkubationstid är den tid som går från att man har fått in ett virus eller en bakterie i kroppen till att man märker att man är sjuk. Under den tiden känner man sig frisk men kan ibland redan smitta andra. För en vanlig förkylning är inkubationstiden ofta bara ungefär ett dygn, men för vissa sjukdomar är den flera veckor.",
+      "ja": "「inkubationstid」は、ウイルスや{細菌|さいきん}が{体|からだ}に{入|はい}ってから、{病気|びょうき}だと{気|き}づくまでの{時間|じかん}です。その{間|あいだ}は{元気|げんき}に{感|かん}じますが、すでにほかの{人|ひと}にうつすこともあります。ふつうの{風邪|かぜ}ならたいてい{約|やく}1{日|にち}ですが、{病気|びょうき}によっては{数週間|すうしゅうかん}のこともあります。"
      },
      "tags": [
       "kropp",
@@ -281,7 +413,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vaccin",
@@ -318,7 +454,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vaccinera",
@@ -360,7 +500,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.immun",
@@ -385,8 +529,21 @@
       {
        "sv": "Efter vissa sjukdomar är man immun.",
        "ja": "ある{種|しゅ}の{病気|びょうき}にかかったあとは{免疫|めんえき}があります。"
+      },
+      {
+       "sv": "Vaccinet gör att man blir immun.",
+       "ja": "ワクチンで{免疫|めんえき}がつきます。"
       }
      ],
+     "labelSv": "sjukdom",
+     "collocations": [
+      "bli immun",
+      "vara immun mot"
+     ],
+     "usageNote": {
+      "sv": "Man är immun mot en viss sjukdom. Immunförsvaret är det i kroppen som gör en immun. Motståndskraft kan vara bra eller dålig, men immun är man eller inte.",
+      "ja": "「immun」は、ある{病気|びょうき}に{免疫|めんえき}があることです。「immunförsvar」は、{免疫|めんえき}をつくる{体|からだ}のしくみです。「motståndskraft」は{強|つよ}かったり{弱|よわ}かったりしますが、「immun」はあるかないかのどちらかです。"
+     },
      "explanation": {
       "sv": "Den som är immun mot en sjukdom blir inte sjuk av den, eftersom immunförsvaret redan känner igen den, efter att man har haft sjukdomen eller fått ett vaccin. Man kan också säga att man är immun mot något annat, alltså att det inte påverkar en.",
       "ja": "ある{病気|びょうき}に「immun」な{人|ひと}は、その{病気|びょうき}にかかったり、ワクチンを{打|う}ったりして{免疫|めんえき}がすでにそれを{知|し}っているので、{病気|びょうき}になりません。{何|なに}かに{影響|えいきょう}されないという{意味|いみ}でも{使|つか}います。"
@@ -399,8 +556,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.immun.2",
+     "ja": "（{何|なに}かに）{動|どう}じない、{影響|えいきょう}されない",
+     "defSv": "Som inte påverkas av något, till exempel av vad andra säger.",
+     "defJa": "ほかの{人|ひと}が{言|い}うことなどに、{影響|えいきょう}されない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon verkar immun mot stress.",
+       "ja": "{彼女|かのじょ}はストレスに{動|どう}じないようです。"
+      }
+     ],
+     "labelSv": "påverkas inte",
+     "level": "B2",
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.motståndskraft",
@@ -426,8 +605,21 @@
       {
        "sv": "Barn som är ute mycket får bättre motståndskraft.",
        "ja": "よく{外|そと}で{遊|あそ}ぶ{子|こ}どもは{抵抗力|ていこうりょく}がつきます。"
+      },
+      {
+       "sv": "Han har dålig motståndskraft och blir ofta förkyld.",
+       "ja": "{彼|かれ}は{抵抗力|ていこうりょく}が{弱|よわ}く、よく{風邪|かぜ}をひきます。"
       }
      ],
+     "collocations": [
+      "god motståndskraft",
+      "dålig motståndskraft",
+      "stärka motståndskraften"
+     ],
+     "usageNote": {
+      "sv": "Motståndskraft kan vara stark eller svag. Den som är immun mot en viss sjukdom blir inte sjuk alls av den.",
+      "ja": "「motståndskraft」は{強|つよ}いことも{弱|よわ}いこともあります。ある{病気|びょうき}に「immun」な{人|ひと}は、その{病気|びょうき}にまったくかかりません。"
+     },
      "explanation": {
       "sv": "Motståndskraft betyder att man klarar sig bra mot något som kan skada en, till exempel sjukdomar, kyla eller stress. Man säger att man har dålig motståndskraft om man blir sjuk ofta. Ordet används också om människor som klarar svåra saker i livet utan att ge upp.",
       "ja": "「motståndskraft」は、{病気|びょうき}・{寒|さむ}さ・ストレスなど、{自分|じぶん}を{傷|きず}つけるかもしれないものに{負|ま}けない{力|ちから}です。よく{病気|びょうき}になる{人|ひと}を「{抵抗力|ていこうりょく}がない」と{言|い}います。{人生|じんせい}のつらいことにくじけない{人|ひと}についても{使|つか}います。"
@@ -441,7 +633,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.antibiotika",
@@ -467,7 +663,15 @@
       {
        "sv": "Antibiotika hjälper inte mot förkylning.",
        "ja": "{抗生物質|こうせいぶっしつ}は{風邪|かぜ}には{効|き}きません。"
+      },
+      {
+       "sv": "Han fick antibiotika av läkaren.",
+       "ja": "{彼|かれ}は{医者|いしゃ}から{抗生物質|こうせいぶっしつ}をもらいました。"
       }
+     ],
+     "collocations": [
+      "ta antibiotika",
+      "få antibiotika"
      ],
      "explanation": {
       "sv": "Antibiotika är medicin som tar död på bakterier. Den hjälper mot sjukdomar som orsakas av bakterier, men inte mot virus, till exempel vanlig förkylning. I Sverige är läkare noga med att inte ge antibiotika när det inte behövs, eftersom bakterier annars kan bli starkare mot medicinen, så att den slutar fungera.",
@@ -482,7 +686,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bli-frisk",
@@ -523,7 +731,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tvätta-händerna",
@@ -555,7 +767,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.försvagad",
@@ -580,7 +796,15 @@
       {
        "sv": "Efter sjukdomen har hon ett försvagat immunförsvar.",
        "ja": "{病気|びょうき}のあと、{彼女|かのじょ}は{免疫|めんえき}が{弱|よわ}まっています。"
+      },
+      {
+       "sv": "Efter den långa sjukdomen var han försvagad.",
+       "ja": "{長|なが}い{病気|びょうき}のあと、{彼|かれ}は{弱|よわ}っていました。"
       }
+     ],
+     "collocations": [
+      "ett försvagat immunförsvar",
+      "försvagade muskler"
      ],
      "explanation": {
       "sv": "Försvagad betyder att något har blivit svagare. Man pratar ofta om ett försvagat immunförsvar, till exempel hos äldre, efter en svår sjukdom eller när man tar viss medicin. Då blir man lättare sjuk och ska vara extra försiktig med smitta. Ordet kan också användas om muskler, hus eller ekonomi.",
@@ -595,7 +819,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

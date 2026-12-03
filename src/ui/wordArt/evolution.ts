@@ -9,7 +9,7 @@
  * layout: korsning (horse + donkey = mule) and ofruktsam (the mule without a foal beside a grey mare with one).
  * Digits and maths signs only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waGrow, waIn, type Svg } from './kit';
 import { HL, heart } from './people';
 import { P as F, greyed } from './blindFix';
 
@@ -194,7 +194,7 @@ export const EVOLUTION_MOTIFS: Record<string, Svg> = {
   'evo.selektion': all(bg(), ...[[22, 16, LEAF], [36, 12, '#a0673d'], [50, 18, LEAF], [64, 12, '#a0673d'], [78, 18, LEAF], [92, 14, '#a0673d'], [44, 28, LEAF], [72, 28, '#a0673d']].map(([bx, by, c]) => at(bx as number, by as number, 0.7, ellipse(0, 0, 6, 4.4, c as string, C.ink, 1), line('M0 -4.4 L0 4.4', C.ink, 0.7), circle(6, 0, 2.2, C.ink, null))),
     path('M14 40 L106 40 L80 70 L40 70 Z', '#e6edf2', C.ink, 1.6), line(range(9).map((i) => `M${22 + i * 10} 40 L${42 + i * 4.5} 70`).join(' '), C.grey, 0.8), line('M28 50 L92 50 M34 60 L86 60', C.grey, 0.8),
     greyed(at(36, 46, 0.7, ellipse(0, 0, 6, 4.4, '#a0673d', C.ink, 1)), at(84, 46, 0.7, ellipse(0, 0, 6, 4.4, '#a0673d', C.ink, 1)), at(66, 56, 0.7, ellipse(0, 0, 6, 4.4, '#a0673d', C.ink, 1))),
-    arrow(60, 72, 60, 84, HL, 2.6), rect(20, 92, 80, 18, '#d8eccb', 4, C.ink, 1.2), ...[34, 52, 70, 88].map((bx) => at(bx, 101, 0.8, ellipse(0, 0, 6, 4.4, LEAF, C.ink, 1), line('M0 -4.4 L0 4.4', C.ink, 0.7), circle(6, 0, 2.2, C.ink, null)))),
+    waIn('b6-evo-selektion', 0, -12, arrow(60, 72, 60, 84, HL, 2.6), rect(20, 92, 80, 18, '#d8eccb', 4, C.ink, 1.2), ...[34, 52, 70, 88].map((bx) => at(bx, 101, 0.8, ellipse(0, 0, 6, 4.4, LEAF, C.ink, 1), line('M0 -4.4 L0 4.4', C.ink, 0.7), circle(6, 0, 2.2, C.ink, null))))),
   'evo.mimikry': all(bg('#eef6ea'), field(96), at(78, 96, 1, line('M0 0 L0 -26', GRASS2, 2.4), ...range(6).map((i) => g(`rotate(${i * 60} 0 -32)`, ellipse(0, -38, 3.4, 6, WHITE, C.ink, 0.9))), circle(0, -32, 4, YEL, C.ink, 1)),
     insect(80, 60, 1.3, 'fly'), ring(80, 58, 18, 14), atF(26, 80, 1.3, bird(0, 0, 1, { body: '#d06a3a', wing: '#7a5a3a', head: '#5a4a3a' })),
     path('M10 26 C10 12 46 12 46 26 C46 38 10 38 10 26 Z', WHITE, C.ink, 1.4), circle(22, 44, 2.6, WHITE, C.ink, 1), circle(26, 52, 1.8, WHITE, C.ink, 1), insect(30, 28, 0.9, 'wasp'),
@@ -204,7 +204,7 @@ export const EVOLUTION_MOTIFS: Record<string, Svg> = {
     arrow(60, 62, 60, 76, HL, 2.6), ...[36, 60, 84].map((px) => at(px, 104, 0.6, dogD(0, 0, 1, { col: '#e3c07a', len: 18, leg: 8, h: 8 })))),
   'evo.hundras': all(bg(), field(104), at(22, 104, 0.95, dogD(0, 0, 1, { len: 30, leg: 5, h: 9, col: '#8a4a2a', ears: 'flop' })),
     at(56, 104, 0.95, dogD(0, 0, 1, { len: 18, leg: 14, h: 10, col: '#f4f2ee', curly: true, tail: 'up' })), at(94, 104, 1, dogD(0, 0, 1, { len: 24, leg: 30, h: 13, col: '#9a9ca2', ears: 'up', tail: 'down' }))),
-  'evo.förädla.2': all(bg(), field(106, SAND), tomatoPlant(26, 0.9, 1.8, 5), arrow(46, 70, 66, 70, HL, 3), tomatoPlant(90, 1.15, 6.5, 3), rect(4, 106, 112, 6, '#a0673d', 0, null)),
+  'evo.förädla.2': all(bg(), field(106, SAND), tomatoPlant(26, 0.9, 1.8, 5), waIn('b6-evo-foradla', -10, 0, arrow(46, 70, 66, 70, HL, 3)), waGrow('b6-evo-foradla-planta', tomatoPlant(90, 1.15, 6.5, 3)), rect(4, 106, 112, 6, '#a0673d', 0, null)),
   // ── Artbildning ────────────────────────────────────────────────────
   'evo.artbildning': all(bg(SKY), sea(60), island(60, 34, 44), ...[48, 60, 72].map((bx) => bird(bx, 26, 0.5, { body: '#b08a5a', wing: '#7a5a3a' })),
     arrow(46, 38, 28, 74, HL, 2.4), arrow(74, 38, 92, 74, HL, 2.4), island(24, 100, 38), island(96, 100, 38),

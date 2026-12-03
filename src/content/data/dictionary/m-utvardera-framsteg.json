@@ -26,15 +26,40 @@
        "ja": "{彼女|かのじょ}は{毎回|まいかい}トレーニングの{後|あと}に{記録帳|きろくちょう}をつけます。"
       }
      ],
+     "labelSv": "egna anteckningar",
      "tags": [
       "lärande",
       "utvärdering"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.loggbok.2",
+     "ja": "{航海日誌|こうかいにっし}、{航空日誌|こうくうにっし}",
+     "defSv": "En bok på ett fartyg eller ett flygplan där man skriver vad som händer under resan.",
+     "defJa": "{船|ふね}や{飛行機|ひこうき}で、{旅|たび}の{間|あいだ}に{起|お}きたことを{書|か}く{記録|きろく}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kaptenen skrev i loggboken varje dag.",
+       "ja": "{船長|せんちょう}は{毎日|まいにち}{航海日誌|こうかいにっし}をつけていました。"
+      }
+     ],
+     "level": "B2",
+     "labelSv": "på fartyg",
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utgångsläge",
@@ -60,12 +85,20 @@
       {
        "sv": "Skriv ner ditt utgångsläge, så att du kan se dina framsteg senare.",
        "ja": "あとで{進歩|しんぽ}がわかるように、{今|いま}の{出発点|しゅっぱつてん}を{書|か}いておきましょう。"
+      },
+      {
+       "sv": "Laget har ett bra utgångsläge inför den sista matchen.",
+       "ja": "チームは{最終戦|さいしゅうせん}に{向|む}けてよい{位置|いち}にいます。"
       }
      ],
      "explanation": {
       "sv": "Utgångsläget är situationen när något börjar. Om man vill se hur mycket man har lärt sig, är det bra att veta sitt utgångsläge, till exempel hur många ord man kunde den första dagen. Ordet används också i sport: ett bra utgångsläge betyder att man har en bra start.",
       "ja": "「utgångsläge」は、{何|なに}かが{始|はじ}まるときの{状況|じょうきょう}です。どれだけ{学|まな}んだかを{知|し}りたいなら、たとえば{初日|しょにち}にいくつ{単語|たんご}を{知|し}っていたかなど、{自分|じぶん}の{出発点|しゅっぱつてん}を{知|し}っておくとよいでしょう。スポーツでも{使|つか}い、「ett bra utgångsläge（よい{出発点|しゅっぱつてん}）」は、よいスタートを{切|き}ったという{意味|いみ}です。"
      },
+     "collocations": [
+      "ett bra utgångsläge",
+      "jämfört med utgångsläget"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -74,7 +107,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-ett-steg-framåt",
@@ -106,6 +143,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Uttrycket betyder att man blir lite bättre. Det kan handla om en person, men också om ett företag eller ett land.",
+      "ja": "{少|すこ}しよくなるという{意味|いみ}の{表現|ひょうげん}です。{人|ひと}だけでなく、{会社|かいしゃ}や{国|くに}についても{使|つか}えます。"
+     },
      "tags": [
       "lärande",
       "utvärdering"
@@ -114,7 +155,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-rätt-väg",
@@ -137,6 +182,10 @@
        "ja": "まだ{目標|もくひょう}には{達|たっ}していないけれど、{正|ただ}しい{方向|ほうこう}に{進|すす}んでいます。"
       }
      ],
+     "explanation": {
+      "sv": "Man säger det för att visa att någon gör rätt, fast målet inte är nått än. Det är ett sätt att uppmuntra.",
+      "ja": "まだ{目標|もくひょう}に{届|とど}いていなくても、{正|ただ}しいことをしていると{伝|つた}えるために{言|い}います。{励|はげ}ましの{言|い}い{方|かた}です。"
+     },
      "tags": [
       "lärande",
       "utvärdering"
@@ -145,7 +194,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stå-och-stampa",
@@ -172,6 +225,10 @@
       {
        "sv": "Jag har stått och stampat i flera veckor.",
        "ja": "{私|わたし}は{何週間|なんしゅうかん}も{足踏|あしぶ}みしています。"
+      },
+      {
+       "sv": "Förhandlingarna står och stampar.",
+       "ja": "{交渉|こうしょう}は{足踏|あしぶ}み{状態|じょうたい}です。"
       }
      ],
      "explanation": {
@@ -187,6 +244,15 @@
      "frame": {
       "subject": "Hon"
      },
+     "usageNote": {
+      "sv": "Stå och stampa är ett verb om att inte komma framåt. Platå är ett substantiv om en sådan tid: man hamnar på en platå.",
+      "ja": "「stå och stampa」は{進|すす}まないことを{表|あらわ}す{動詞|どうし}です。「platå」はそういう{時期|じき}を{表|あらわ}す{名詞|めいし}で、「hamna på en platå」と{言|い}います。"
+     },
+     "collocations": [
+      "arbetet står och stampar",
+      "stå och stampa på samma ställe"
+     ],
+     "register": "informal",
      "tags": [
       "lärande",
       "utvärdering"
@@ -195,7 +261,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tillbakagång",
@@ -221,6 +291,10 @@
       {
        "sv": "Efter en lång paus kom en liten tillbakagång.",
        "ja": "{長|なが}い{休|やす}みのあと、{少|すこ}し{逆戻|ぎゃくもど}りしました。"
+      },
+      {
+       "sv": "Efter förkylningen märkte hon en tillbakagång i träningen.",
+       "ja": "{風邪|かぜ}のあと、{彼女|かのじょ}はトレーニングで{後退|こうたい}したことに{気|き}づきました。"
       }
      ],
      "explanation": {
@@ -233,6 +307,10 @@
        "relation": "antonym"
       }
      ],
+     "collocations": [
+      "en kraftig tillbakagång",
+      "få en tillbakagång"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -241,7 +319,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mätbar",
@@ -266,12 +348,20 @@
       {
        "sv": "Sätt upp mätbara mål, till exempel tio nya ord om dagen.",
        "ja": "{一日|いちにち}に{新|あたら}しい{単語|たんご}を10{個|こ}など、{測定|そくてい}できる{目標|もくひょう}を{立|た}てましょう。"
+      },
+      {
+       "sv": "Resultatet ska vara mätbart.",
+       "ja": "{結果|けっか}は{測定|そくてい}できるものでなければなりません。"
       }
      ],
      "explanation": {
       "sv": "Något är mätbart om man kan se hur mycket det är med en siffra eller ett tydligt resultat. Ett mål som jag ska bli bättre är svårt att mäta, men jag ska kunna 500 ord före sommaren är mätbart. Mätbara mål gör det lättare att se sina framsteg.",
       "ja": "{数字|すうじ}やはっきりした{結果|けっか}でどれくらいかがわかるものは「mätbar（{測定|そくてい}できる）」です。「もっと{上手|じょうず}になる」という{目標|もくひょう}は{測|はか}りにくいですが、「{夏|なつ}までに500{語|ご}{覚|おぼ}える」なら{測定|そくてい}できます。{測定|そくてい}できる{目標|もくひょう}にすると、{自分|じぶん}の{進歩|しんぽ}が{見|み}えやすくなります。"
      },
+     "collocations": [
+      "mätbara mål",
+      "mätbara resultat"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -280,7 +370,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utvärdera",
@@ -307,6 +401,10 @@
       {
        "sv": "Efter en månad utvärderade hon sin plan.",
        "ja": "1か{月|げつ}{後|ご}、{彼女|かのじょ}は{自分|じぶん}の{計画|けいかく}を{評価|ひょうか}しました。"
+      },
+      {
+       "sv": "Kursen utvärderas av eleverna varje år.",
+       "ja": "その{講座|こうざ}は{毎年|まいとし}{生徒|せいと}によって{評価|ひょうか}されます。"
       }
      ],
      "explanation": {
@@ -317,6 +415,15 @@
       "subject": "Hon",
       "complement": "planen"
      },
+     "usageNote": {
+      "sv": "Utvärdera är verbet, det man gör. Utvärdering är substantivet: själva arbetet, eller frågorna som man svarar på.",
+      "ja": "「utvärdera」は{動詞|どうし}、つまりすることです。「utvärdering」は{名詞|めいし}で、{評価|ひょうか}の{作業|さぎょう}そのもの、または{答|こた}える{質問|しつもん}を{指|さ}します。"
+     },
+     "collocations": [
+      "utvärdera en kurs",
+      "utvärdera resultatet"
+     ],
+     "register": "formal",
      "tags": [
       "lärande",
       "utvärdering"
@@ -325,7 +432,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utvärdering",
@@ -351,12 +462,24 @@
       {
        "sv": "Efter kursen fyllde alla i en utvärdering.",
        "ja": "{講座|こうざ}のあと、{全員|ぜんいん}が{評価|ひょうか}アンケートに{記入|きにゅう}しました。"
+      },
+      {
+       "sv": "Utvärderingen visade att de flesta var nöjda.",
+       "ja": "{評価|ひょうか}の{結果|けっか}、ほとんどの{人|ひと}が{満足|まんぞく}していることがわかりました。"
       }
      ],
      "explanation": {
       "sv": "En utvärdering är när man tittar tillbaka på något och tänker på hur det har gått. På kurser i Sverige får man nästan alltid fylla i en utvärdering i slutet. Där svarar man på frågor om vad som var bra och vad som kan bli bättre.",
       "ja": "「utvärdering」は、{物事|ものごと}を{振|ふ}り{返|かえ}って、どうだったかを{考|かんが}えることです。スウェーデンの{講座|こうざ}では、{最後|さいご}にほとんど{必|かなら}ず{評価|ひょうか}アンケートに{記入|きにゅう}します。よかった{点|てん}や、もっとよくできる{点|てん}についての{質問|しつもん}に{答|こた}えます。"
      },
+     "usageNote": {
+      "sv": "Utvärdering är substantivet till utvärdera. En självskattning är en sorts utvärdering där man bedömer sig själv.",
+      "ja": "「utvärdering」は「utvärdera」の{名詞|めいし}です。「självskattning」は、{自分|じぶん}で{自分|じぶん}を{評価|ひょうか}する{評価|ひょうか}の{一種|いっしゅ}です。"
+     },
+     "collocations": [
+      "fylla i en utvärdering",
+      "göra en utvärdering"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -365,7 +488,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.självskattning",
@@ -391,12 +518,24 @@
       {
        "sv": "Kursen började med en självskattning.",
        "ja": "{講座|こうざ}は{自己評価|じこひょうか}から{始|はじ}まりました。"
+      },
+      {
+       "sv": "Enligt hennes självskattning är hon bäst på att läsa.",
+       "ja": "{自己評価|じこひょうか}によると、{彼女|かのじょ}がいちばん{得意|とくい}なのは{読|よ}むことです。"
       }
      ],
      "explanation": {
       "sv": "Självskattning betyder att man själv säger hur bra man är på något, eller hur man mår, i stället för att någon annan gör det. Man svarar till exempel på frågan hur säker känner du dig när du pratar svenska? Självskattningar är vanliga i skolor, på jobb och i vården.",
       "ja": "「självskattning（{自己評価|じこひょうか}）」は、ほかの{人|ひと}ではなく、{自分|じぶん}で、どれくらいできるか、または{体調|たいちょう}がどうかを{答|こた}えることです。たとえば「スウェーデン{語|ご}を{話|はな}すとき、どれくらい{自信|じしん}がありますか？」という{質問|しつもん}に{答|こた}えます。{学校|がっこう}・{職場|しょくば}・{医療|いりょう}でよく{使|つか}われます。"
      },
+     "usageNote": {
+      "sv": "En självskattning är en sorts utvärdering, men det är man själv som svarar om sig själv. I en vanlig utvärdering kan man också svara om en kurs eller en lärare.",
+      "ja": "「självskattning」は{評価|ひょうか}の{一種|いっしゅ}ですが、{自分|じぶん}について{自分|じぶん}で{答|こた}えます。{普通|ふつう}の「utvärdering」では、{講座|こうざ}や{先生|せんせい}について{答|こた}えることもあります。"
+     },
+     "collocations": [
+      "göra en självskattning",
+      "fylla i en självskattning"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -405,7 +544,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förbättringsområde",
@@ -431,12 +574,20 @@
       {
        "sv": "Mitt största förbättringsområde är uttalet.",
        "ja": "{私|わたし}のいちばんの{改善点|かいぜんてん}は{発音|はつおん}です。"
+      },
+      {
+       "sv": "Chefen och jag pratade om mina förbättringsområden.",
+       "ja": "{上司|じょうし}と{私|わたし}は、{私|わたし}の{改善点|かいぜんてん}について{話|はな}し{合|あ}いました。"
       }
      ],
      "explanation": {
       "sv": "Ett förbättringsområde är något som man behöver bli bättre på. Ordet är vanligt på svenska arbetsplatser och i skolan, och det är ett mjukare sätt att prata om sina svaga sidor. I ett samtal med chefen pratar man ofta om sina starka sidor och sina förbättringsområden.",
       "ja": "「förbättringsområde」は、もっとよくする{必要|ひつよう}があることです。スウェーデンの{職場|しょくば}や{学校|がっこう}でよく{使|つか}われ、{自分|じぶん}の{弱点|じゃくてん}をやわらかく{言|い}う{言|い}い{方|かた}です。{上司|じょうし}との{面談|めんだん}では、{自分|じぶん}の{長所|ちょうしょ}と{改善点|かいぜんてん}についてよく{話|はな}します。"
      },
+     "collocations": [
+      "ett förbättringsområde",
+      "mina förbättringsområden"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -445,7 +596,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.följa-upp",
@@ -478,6 +633,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Man följer upp något när man tittar på det igen efter en tid, för att se om det har blivit bättre. Det är vanligt i skolan, på jobbet och i vården.",
+      "ja": "しばらくしてもう{一度|いちど}{確|たし}かめ、よくなったかどうかを{見|み}ることです。{学校|がっこう}や{職場|しょくば}、{医療|いりょう}でよく{使|つか}います。"
+     },
      "tags": [
       "lärande",
       "utvärdering"
@@ -486,7 +645,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.stämma-av",
@@ -514,8 +677,13 @@
       {
        "sv": "Vi stämmer av varje fredag.",
        "ja": "{私|わたし}たちは{毎週金曜日|まいしゅうきんようび}に{確認|かくにん}し{合|あ}います。"
+      },
+      {
+       "sv": "Jag stämmer av med chefen innan jag bestämmer.",
+       "ja": "{決|き}める{前|まえ}に{上司|じょうし}と{確認|かくにん}します。"
       }
      ],
+     "labelSv": "prata",
      "explanation": {
       "sv": "Att stämma av betyder att man träffas eller pratar en kort stund för att se hur ett arbete går och om man tycker samma sak. Det är mycket vanligt på svenska arbetsplatser, där man ofta frågar: ska vi stämma av i morgon? Man kan också stämma av med någon i telefon.",
       "ja": "「stämma av」は、{仕事|しごと}がどう{進|すす}んでいるか、{考|かんが}えが{同|おな}じかを{確|たし}かめるために、{少|すこ}しの{時間|じかん}{会|あ}ったり{話|はな}したりすることです。スウェーデンの{職場|しょくば}ではとてもよく{使|つか}われ、「{明日|あした}、{確認|かくにん}し{合|あ}いましょうか？」のように{言|い}います。{電話|でんわ}で「stämma av」することもあります。"
@@ -523,15 +691,44 @@
      "frame": {
       "subject": "Vi"
      },
+     "collocations": [
+      "stämma av med någon",
+      "stämma av läget"
+     ],
+     "register": "informal",
      "tags": [
       "lärande",
       "utvärdering"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.stämma-av.2",
+     "ja": "（{数字|すうじ}を）{照合|しょうごう}する",
+     "defSv": "Kontrollera att siffror stämmer, till exempel i en kassa.",
+     "defJa": "たとえばレジで、{数字|すうじ}が{合|あ}っているか{確|たし}かめる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Varje kväll stämmer hon av kassan.",
+       "ja": "{毎晩|まいばん}、{彼女|かのじょ}はレジのお{金|かね}を{照合|しょうごう}します。"
+      }
+     ],
+     "level": "B2",
+     "labelSv": "siffror",
+     "order": 2,
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.blicka-tillbaka",
@@ -559,6 +756,10 @@
       {
        "sv": "När hon blickar tillbaka ser hon hur mycket hon har lärt sig.",
        "ja": "{振|ふ}り{返|かえ}ると、{彼女|かのじょ}は{自分|じぶん}がどれほど{多|おお}くを{学|まな}んだかがわかります。"
+      },
+      {
+       "sv": "I talet blickade rektorn tillbaka på skolans hundra år.",
+       "ja": "スピーチで、{校長|こうちょう}は{学校|がっこう}の100{年|ねん}を{振|ふ}り{返|かえ}りました。"
       }
      ],
      "explanation": {
@@ -574,6 +775,11 @@
      "frame": {
       "subject": "Hon"
      },
+     "collocations": [
+      "blicka tillbaka på året",
+      "blicka tillbaka på sitt liv"
+     ],
+     "register": "formal",
      "tags": [
       "lärande",
       "utvärdering"
@@ -582,7 +788,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.överträffa",
@@ -609,6 +819,10 @@
       {
        "sv": "Resultatet överträffade alla hennes förväntningar.",
        "ja": "{結果|けっか}は{彼女|かのじょ}の{期待|きたい}をすべて{上回|うわまわ}りました。"
+      },
+      {
+       "sv": "I dag överträffade du verkligen dig själv!",
+       "ja": "{今日|きょう}はまさに{自分|じぶん}を{超|こ}えましたね！"
       }
      ],
      "explanation": {
@@ -618,6 +832,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "collocations": [
+      "överträffa sig själv",
+      "överträffa förväntningarna"
+     ],
      "tags": [
       "lärande",
       "utvärdering"
@@ -626,7 +844,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
