@@ -3,7 +3,7 @@
  * böcker, betygsblad, examensmössor och tavlor, och forskningsord med artiklar, källor och citattecken.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, betyg och tecken; inga ord.
  */
-import { C, all, arrow, circle, g, line, path, rect, star, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, g, line, path, rect, star, waIn, waPulse, waShake, type Svg } from './kit';
 import { HL, T, bubble } from './people';
 import { figure } from './figures';
 import { SOFT, bust, check, cross } from './manualPhilosophy';
@@ -32,8 +32,8 @@ export const MANUAL_EDUCATION_MOTIFS: Record<string, Svg> = {
   'manu.förutsättning': all(...[[22, C.green, 0.9], [60, C.sky, 0.7], [98, C.yellow, 1]].map(([x, c, h]) => figure({ x: x as number, h: h as number, top: c as string })), rect(52, 92, 16, 20, C.tan, 1, C.ink, 1.2), ...range(3).map((i) => rect(12 + i * 38, 0, 20, 12, SOFT, 3, HL, 1.6)), ...range(3).map((i) => T(22 + i * 38, 10, ['A', 'B', 'C'][i]!, 9, HL))),
   'manu.vetenskaplig': all(article(30, 14, 60, 88), rect(36, 18, 48, 8, HL, 1, null), path('M38 70 L48 60 L58 64 L70 48 L80 52', 'none', HL, 2), T(60, 96, '[1] [2] [3]', 8, HL), circle(96, 24, 12, C.white, HL, 2.4), check(96, 24, HL, 0.8)),
   'manu.publikation': all(article(14, 14, 54, 76), article(28, 24, 54, 76), article(42, 34, 54, 76), rect(42, 34, 54, 76, 'none', 2, HL, 2.6), T(70, 26, '2026', 9, HL)),
-  'manu.referera': all(article(8, 30, 46, 64), T(31, 62, '”', 24, HL), article(68, 20, 44, 56), T(90, 96, '[1]', 14, HL), path('M54 62 C62 48 64 44 68 44', 'none', HL, 2.4), path('M68 44 l-6 0 l3 6 Z', HL, null)),
-  'manu.fabricera': all(article(12, 20, 54, 70), ...[18, 28, 22, 34].map((h, i) => rect(20 + i * 10, 80 - h, 7, h, i === 3 ? HL : C.sky, 1, C.ink, 0.8)), path('M76 40 L106 10 L112 16 L82 46 Z', C.yellow, C.ink, 1.2), path('M76 40 L72 50 L82 46 Z', C.tan, C.ink, 1), cross(94, 84, C.red, 1.6)),
+  'manu.referera': all(article(8, 30, 46, 64), T(31, 62, '”', 24, HL), article(68, 20, 44, 56), T(90, 96, '[1]', 14, HL), waIn('b6c-referera', -8, 8, path('M54 62 C62 48 64 44 68 44', 'none', HL, 2.4), path('M68 44 l-6 0 l3 6 Z', HL, null))),
+  'manu.fabricera': all(article(12, 20, 54, 70), ...[18, 28, 22, 34].map((h, i) => rect(20 + i * 10, 80 - h, 7, h, i === 3 ? HL : C.sky, 1, C.ink, 0.8)), waShake('b6c-fabricera', path('M76 40 L106 10 L112 16 L82 46 Z', C.yellow, C.ink, 1.2), path('M76 40 L72 50 L82 46 Z', C.tan, C.ink, 1)), cross(94, 84, C.red, 1.6)),
   'manu.tes': all(article(20, 30, 80, 80), rect(26, 40, 68, 14, SOFT, 2, HL, 2.6), T(60, 51, '!', 12, HL), ...range(3).map((i) => arrow(40 + i * 20, 92, 46 + i * 7, 58, C.grey, 1.4))),
   'manu.skolgång': all(...range(4).map((i) => all(rect(4 + i * 29, 30, 26, 60, C.white, 3, C.grey2, 1.2), g(`translate(${17 + i * 29} 2) scale(${0.3 + i * 0.08})`, figure({ x: 0, h: 1, top: C.sky })))), arrow(8, 100, 112, 100, HL, 2.4), T(17, 112, '6', 9, HL), T(104, 112, '16', 9, HL), school(60, 26, 0.5)),
   'manu.yrkeshögskola': all(school(30, 30, 1.1, C.navy), path('M14 72 L46 72 L46 92 L14 92 Z', C.grey2, C.ink, 1.2), path('M20 72 L20 64 L28 64 L28 72', C.grey, C.ink, 1), arrow(58, 50, 70, 50, C.ink, 2), figure({ x: 92, h: 0.8, top: C.orange }), path('M86 22 C86 12 98 12 98 22 Z', C.yellow, C.ink, 1.2), rect(84, 22, 16, 3, C.yellow, 1, C.ink, 1), T(30, 108, '1–2', 13, HL)),
