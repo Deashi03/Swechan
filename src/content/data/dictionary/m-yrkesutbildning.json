@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.yrkeshögskola",
@@ -61,12 +65,20 @@
       {
        "sv": "Efter gymnasiet läste hon två år på yrkeshögskolan.",
        "ja": "{高校|こうこう}の{後|あと}、{彼女|かのじょ}は2{年間|ねんかん}{高等職業教育|こうとうしょくぎょうきょういく}を{受|う}けました。"
+      },
+      {
+       "sv": "Han sökte till en utbildning på yrkeshögskolan för att bli programmerare.",
+       "ja": "{彼|かれ}はプログラマーになるために、{高等職業教育|こうとうしょくぎょうきょういく}のコースに{応募|おうぼ}しました。"
       }
      ],
      "explanation": {
       "sv": "Yrkeshögskolan är en svensk skolform efter gymnasiet. Utbildningarna görs tillsammans med arbetslivet, och en stor del av tiden är eleverna ute på en arbetsplats. Man kan läsa till exempel till byggledare eller programmerare. Utbildningen är gratis, och man kan få studiemedel.",
       "ja": "「yrkeshögskola」は、{高校|こうこう}の{後|あと}のスウェーデンの{教育|きょういく}です。{企業|きぎょう}と{協力|きょうりょく}して{行|おこな}われ、{期間|きかん}の{多|おお}くを{職場|しょくば}で{過|す}ごします。たとえば{建築|けんちく}の{現場監督|げんばかんとく}やプログラマーになるための{課程|かてい}があります。{無料|むりょう}で、{学資援助|がくしえんじょ}も{受|う}けられます。"
      },
+     "collocations": [
+      "läsa på yrkeshögskolan",
+      "en utbildning på yrkeshögskolan"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -76,7 +88,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lärlingsutbildning",
@@ -102,12 +118,20 @@
       {
        "sv": "I Tyskland gör många unga en lärlingsutbildning efter skolan.",
        "ja": "ドイツでは、{多|おお}くの{若者|わかもの}が{学校|がっこう}の{後|あと}に{見習|みなら}いとして{職業訓練|しょくぎょうくんれん}を{受|う}けます。"
+      },
+      {
+       "sv": "Efter lärlingsutbildningen fick han fast jobb på företaget.",
+       "ja": "{見習|みなら}い{期間|きかん}を{終|お}えた{後|あと}、{彼|かれ}はその{会社|かいしゃ}で{正社員|せいしゃいん}になりました。"
       }
      ],
      "explanation": {
       "sv": "I en lärlingsutbildning är man en stor del av tiden på en arbetsplats och lär sig yrket där. Man får ofta lön. I till exempel Tyskland är lärlingsutbildningen mycket vanlig: eleverna arbetar några dagar i veckan på ett företag och går i yrkesskola resten av tiden.",
       "ja": "「lärlingsutbildning」では、{期間|きかん}の{多|おお}くを{職場|しょくば}で{過|す}ごし、そこで{仕事|しごと}を{覚|おぼ}えます。{給料|きゅうりょう}が{出|で}ることも{多|おお}いです。たとえばドイツではとても{一般的|いっぱんてき}で、{週|しゅう}に{数日|すうじつ}{会社|かいしゃ}で{働|はたら}き、{残|のこ}りの{日|ひ}は{職業学校|しょくぎょうがっこう}に{通|かよ}います。"
      },
+     "collocations": [
+      "gå en lärlingsutbildning",
+      "en lärlingsutbildning till snickare"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -117,7 +141,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.praktik",
@@ -145,6 +173,7 @@
        "ja": "{課程|かてい}の{間|あいだ}に、{生徒|せいと}は10{週間|しゅうかん}の{実習|じっしゅう}があります。"
       }
      ],
+     "labelSv": "på en arbetsplats",
      "collocations": [
       "göra praktik",
       "vara på praktik"
@@ -156,9 +185,62 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.praktik.2",
+     "ja": "{実践|じっせん}、{実際|じっさい}",
+     "defSv": "Det man gör i verkligheten, och inte bara tänker eller läser om.",
+     "defJa": "{考|かんが}えたり{読|よ}んだりするだけでなく、{実際|じっさい}に{行|おこな}うこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är stor skillnad mellan teori och praktik.",
+       "ja": "{理論|りろん}と{実践|じっせん}には{大|おお}きな{違|ちが}いがあります。"
+      }
+     ],
+     "labelSv": "motsats till teori",
+     "tags": [
+      "skola",
+      "utbildning",
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
+    },
+    {
+     "id": "s.praktik.3",
+     "ja": "（{医者|いしゃ}などの）{診療所|しんりょうじょ}、{事務所|じむしょ}",
+     "defSv": "Den plats där till exempel en läkare eller en tandläkare tar emot sina patienter.",
+     "defJa": "{医者|いしゃ}や{歯医者|はいしゃ}などが{患者|かんじゃ}を{診|み}る{場所|ばしょ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har en egen praktik som tandläkare.",
+       "ja": "{彼女|かのじょ}は{歯医者|はいしゃ}として{自分|じぶん}の{診療所|しんりょうじょ}を{持|も}っています。"
+      }
+     ],
+     "labelSv": "mottagning",
+     "tags": [
+      "skola",
+      "utbildning",
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.teoretisk",
@@ -185,6 +267,11 @@
        "ja": "コースの{最初|さいしょ}の{部分|ぶぶん}は{座学|ざがく}です。"
       }
      ],
+     "labelSv": "som handlar om teori",
+     "explanation": {
+      "sv": "Teoretiska ämnen är till exempel matematik och historia, där man mest läser och skriver. Motsatsen är praktiska ämnen, där man gör saker med händerna.",
+      "ja": "teoretisk な{教科|きょうか}とは、たとえば{数学|すうがく}や{歴史|れきし}のように、{主|おも}に{読|よ}んだり{書|か}いたりする{教科|きょうか}です。{反対|はんたい}は praktisk な{教科|きょうか}で、{手|て}を{使|つか}って{何|なに}かをします。"
+     },
      "tags": [
       "skola",
       "utbildning",
@@ -192,9 +279,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.teoretisk.2",
+     "ja": "（{実際|じっさい}にはまず{起|お}こらない）{理論上|りろんじょう}の",
+     "defSv": "Som kan hända i tanken, men nästan aldrig händer i verkligheten.",
+     "defJa": "{考|かんが}えの{上|うえ}ではありえるが、{実際|じっさい}にはほとんど{起|お}こらない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns en teoretisk risk, men den är mycket liten.",
+       "ja": "{理論上|りろんじょう}の{危険|きけん}はありますが、とても{小|ちい}さいです。"
+      }
+     ],
+     "labelSv": "bara tänkt",
+     "tags": [
+      "skola",
+      "utbildning",
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hantverk",
@@ -231,7 +347,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gesäll",
@@ -257,12 +377,20 @@
       {
        "sv": "Efter tre år som lärling blev hon gesäll.",
        "ja": "3{年間|ねんかん}の{見習|みなら}いの{後|あと}、{彼女|かのじょ}は{一人前|いちにんまえ}の{職人|しょくにん}になりました。"
+      },
+      {
+       "sv": "Som gesäll får man arbeta själv i yrket.",
+       "ja": "{一人前|いちにんまえ}の{職人|しょくにん}になると、その{仕事|しごと}を{一人|ひとり}でしてよいことになります。"
       }
      ],
      "explanation": {
       "sv": "I hantverk finns tre gamla steg: lärling, gesäll och mästare. En lärling lär sig yrket. När lärlingen klarar ett prov blir hen gesäll och kan arbeta själv. En mästare har ännu mer erfarenhet och får lära upp lärlingar.",
       "ja": "{手仕事|てしごと}には{昔|むかし}から{三|みっ}つの{段階|だんかい}があります。「lärling（{見習|みなら}い）」「gesäll（{職人|しょくにん}）」「mästare（{親方|おやかた}・マイスター）」です。{見習|みなら}いが{試験|しけん}に{合格|ごうかく}すると「gesäll」になり、{一人|ひとり}で{働|はたら}けるようになります。「mästare」はさらに{経験|けいけん}があり、{見習|みなら}いを{育|そだ}てることができます。"
      },
+     "collocations": [
+      "bli gesäll",
+      "lärling, gesäll och mästare"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -272,7 +400,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gesällbrev",
@@ -298,12 +430,20 @@
       {
        "sv": "Frisören har ett gesällbrev på väggen.",
        "ja": "その{美容師|びようし}は、{職人資格証|しょくにんしかくしょう}を{壁|かべ}に{飾|かざ}っています。"
+      },
+      {
+       "sv": "Hon tog gesällbrev som snickare förra året.",
+       "ja": "{彼女|かのじょ}は{去年|きょねん}、{大工|だいく}の{職人資格|しょくにんしかく}を{取|と}りました。"
       }
      ],
      "explanation": {
       "sv": "Gesällbrevet är ett papper som visar att man har klarat gesällprovet. För att få det gör man ett praktiskt arbete som granskas av erfarna yrkespersoner, till exempel en frisör som klipper och färgar hår. I Sverige delas gesällbrev ut inom många hantverk.",
       "ja": "「gesällbrev」は、{職人試験|しょくにんしけん}に{合格|ごうかく}したことを{示|しめ}す{書類|しょるい}です。{取|と}るためには{実技|じつぎ}の{課題|かだい}を{行|おこな}い、{経験|けいけん}のある{専門家|せんもんか}に{審査|しんさ}されます。たとえば{美容師|びようし}なら、{髪|かみ}を{切|き}ったり{染|そ}めたりします。スウェーデンでは{多|おお}くの{手仕事|てしごと}で{与|あた}えられています。"
      },
+     "collocations": [
+      "ta gesällbrev",
+      "få sitt gesällbrev"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -313,7 +453,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mästarbrev",
@@ -339,12 +483,20 @@
       {
        "sv": "Han fick sitt mästarbrev efter tio år som snickare.",
        "ja": "{彼|かれ}は{大工|だいく}として10{年|ねん}{働|はたら}いた{後|あと}、マイスター{資格|しかく}を{取|と}りました。"
+      },
+      {
+       "sv": "För att ta mästarbrev måste man redan vara gesäll.",
+       "ja": "マイスター{資格|しかく}を{取|と}るには、すでに{一人前|いちにんまえ}の{職人|しょくにん}でなければなりません。"
       }
      ],
      "explanation": {
       "sv": "Mästarbrevet är det högsta beviset i ett hantverk. För att få det måste man redan vara gesäll och ha arbetat i yrket i flera år. I Tyskland behöver man ofta vara mästare för att få starta ett eget företag i vissa hantverk.",
       "ja": "「mästarbrev」は{手仕事|てしごと}の{最高|さいこう}の{資格|しかく}です。{取|と}るには、すでに{職人|しょくにん}であり、{何年|なんねん}もその{仕事|しごと}をしている{必要|ひつよう}があります。ドイツでは、{一部|いちぶ}の{手仕事|てしごと}で{自分|じぶん}の{会社|かいしゃ}を{始|はじ}めるのにマイスター{資格|しかく}が{必要|ひつよう}なことがあります。"
      },
+     "collocations": [
+      "ta mästarbrev",
+      "ha mästarbrev i ett hantverk"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -354,7 +506,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.certifikat",
@@ -380,12 +536,21 @@
       {
        "sv": "För att få arbeta med gas behöver man ett certifikat.",
        "ja": "ガスを{扱|あつか}う{仕事|しごと}をするには、{資格証明書|しかくしょうめいしょ}が{必要|ひつよう}です。"
+      },
+      {
+       "sv": "Hans certifikat gäller i fem år, och sedan måste han förnya det.",
+       "ja": "{彼|かれ}の{資格証|しかくしょう}は5{年間|ねんかん}{有効|ゆうこう}で、その{後|あと}は{更新|こうしん}しなければなりません。"
       }
      ],
      "explanation": {
       "sv": "Ett certifikat visar att man har klarat en utbildning eller ett prov, ofta inom bygg och teknik. Till exempel behöver den som arbetar med gas eller med vissa maskiner ett certifikat. Ofta gäller certifikatet bara några år, och sedan måste man förnya det.",
       "ja": "「certifikat」は、{教育|きょういく}や{試験|しけん}を{修了|しゅうりょう}したことを{示|しめ}すもので、{建設|けんせつ}や{技術|ぎじゅつ}の{分野|ぶんや}でよく{使|つか}われます。たとえばガスや{特定|とくてい}の{機械|きかい}を{扱|あつか}う{人|ひと}に{必要|ひつよう}です。{有効期間|ゆうこうきかん}が{数年|すうねん}だけで、その{後|あと}{更新|こうしん}しなければならないことがよくあります。"
      },
+     "collocations": [
+      "ta ett certifikat",
+      "förnya sitt certifikat",
+      "certifikatet gäller i fem år"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -425,12 +590,20 @@
       {
        "sv": "Undersköterska är ett bristyrke i många kommuner.",
        "ja": "{准看護師|じゅんかんごし}は、{多|おお}くの{市町村|しちょうそん}で{人手不足|ひとでぶそく}の{職業|しょくぎょう}です。"
+      },
+      {
+       "sv": "Den som läser till ett bristyrke får ofta jobb direkt.",
+       "ja": "{人手不足|ひとでぶそく}の{職業|しょくぎょう}の{資格|しかく}を{取|と}った{人|ひと}は、すぐに{仕事|しごと}が{見|み}つかることが{多|おお}いです。"
       }
      ],
      "explanation": {
       "sv": "Ett bristyrke är ett yrke där arbetsgivarna har svårt att hitta personal. Om man läser till ett bristyrke är chansen stor att man får jobb snabbt. Exempel i Sverige är lärare, sjuksköterska och många hantverksyrken.",
       "ja": "「bristyrke」は、{雇用主|こようぬし}が{人|ひと}を{見|み}つけにくい{職業|しょくぎょう}です。そうした{職業|しょくぎょう}の{教育|きょういく}を{受|う}ければ、すぐに{仕事|しごと}が{見|み}つかる{可能性|かのうせい}が{高|たか}いです。スウェーデンでは{教員|きょういん}、{看護師|かんごし}、{多|おお}くの{手仕事|てしごと}がその{例|れい}です。"
      },
+     "collocations": [
+      "utbilda sig till ett bristyrke",
+      "ett av de största bristyrkena"
+     ],
      "tags": [
       "skola",
       "utbildning",
@@ -440,7 +613,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
