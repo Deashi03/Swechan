@@ -1,11 +1,11 @@
 {
  "id": "m.estrar",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Estrar",
  "titleJa": "エステル",
- "descriptionSv": "Estrar: doft, dofta, arom, flyktig, päron, banan, godis, katalysator, ester, förestring, syntetisk, smakämne, luftfräschare, doftljus, vax, nagellack och lösningsmedel.",
- "descriptionJa": "エステル：{香|かお}り、{香|かお}りがする、アロマ、{揮発性|きはつせい}の、{洋梨|ようなし}、バナナ、お{菓子|かし}、{触媒|しょくばい}、エステル、エステル{化|か}、{合成|ごうせい}の、{香料|こうりょう}、{芳香剤|ほうこうざい}、アロマキャンドル、ろう、マニキュア、{溶剤|ようざい}。",
+ "descriptionSv": "Lär dig hur en ester bildas av en syra och en alkohol, varför många estrar doftar frukt och hur de används som smak i godis, i luftfräschare och som lösningsmedel.",
+ "descriptionJa": "エステルが{酸|さん}とアルコールからどのようにできるのか、なぜ{多|おお}くのエステルが{果物|くだもの}の{香|かお}りがするのか、そしてお{菓子|かし}の{香料|こうりょう}や{芳香剤|ほうこうざい}、{溶剤|ようざい}としてどう{使|つか}われるのかを{学|まな}びます。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
@@ -93,7 +93,7 @@
    "Oskar jobbar på en fabrik som gör godis. – Vet du varför det här godiset doftar päron? frågar han. Det finns inget päron i det. Doften kommer från en ester.",
    "Estrar är ämnen som bildas av en karboxylsyra och en alkohol. Många små estrar är flyktiga, så de blir lätt till gas och når vår näsa. Det är därför de doftar så tydligt. I naturen ger estrar arom åt till exempel bananer, päron och jordgubbar.",
    "På fabriken gör man förestring i stora tankar. Man blandar syran och alkoholen, värmer och tillsätter en katalysator. Då bildas estern och vatten. Den syntetiska estern är samma ämne som det i frukten.",
-   "Smakämnen av estrar finns inte bara i godis. De finns i läsk, i doftljus och i luftfräschare. Vax från bin är också en ester, men en mycket stor, och därför doftar det inte lika mycket.",
+   "Smakämnen av estrar finns inte bara i godis utan också i läsk. Doftljus och luftfräschare innehåller också estrar. Vax från bin är också en ester, men en mycket stor, och därför doftar det inte lika mycket.",
    "Vissa estrar är bra lösningsmedel. Oskars dotter tar bort nagellack med ett medel som innehåller en ester. – Det luktar lite som godis, säger hon. – Ja, det är kemi, svarar Oskar."
   ],
   "questions": [
@@ -162,10 +162,24 @@
    }
   ],
   "factSources": [
-   "En ester bildas av en karboxylsyra och en alkohol under avspjälkning av vatten (förestring, kondensationsreaktion), ofta med svavelsyra som katalysator.",
-   "Många fruktdofter beror på estrar (t.ex. isoamylacetat i banan, propylacetat/hexylacetat i päron); syntetiskt framställda estrar är kemiskt identiska med de naturliga.",
-   "Bivax består till stor del av estrar av långa fettsyror och långa alkoholer. Etylacetat är en ester som används som lösningsmedel, bland annat i vissa nagellacksborttagningsmedel.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "En ester bildas av en karboxylsyra och en alkohol, och samtidigt bildas vatten (förestring). Ofta används svavelsyra som katalysator.",
+    "source": "Nationalencyklopedin, uppslagen ”estrar” och ”förestring”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Många fruktdofter beror på estrar, till exempel isoamylacetat i banan och propylacetat och hexylacetat i päron. Syntetiskt framställda estrar är kemiskt identiska med de naturliga.",
+    "source": "Nationalencyklopedin, uppslaget ”estrar”; Livsmedelsverket, om aromer",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bivax består till stor del av estrar av långa fettsyror och långa alkoholer. Etylacetat är en ester som används som lösningsmedel, bland annat i vissa medel för att ta bort nagellack. Personerna i texten är påhittade.",
+    "source": "Nationalencyklopedin, uppslagen ”vax” och ”etylacetat”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +190,6 @@
    "Har du luftfräschare eller doftljus hemma?",
    "Vilken frukt doftar mest, tycker du?"
   ]
- }
+ },
+ "standard": 2
 }

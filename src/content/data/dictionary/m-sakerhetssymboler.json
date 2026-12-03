@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.explosiv",
@@ -53,18 +57,27 @@
     {
      "id": "s.explosiv.1",
      "ja": "{爆発性|ばくはつせい}の",
-     "defSv": "Som plötsligt kan brinna upp med ett högt ljud, till exempel om det blir varmt eller om man slår på det.",
+     "defSv": "Som plötsligt kan sprängas med ett högt ljud, till exempel om det blir varmt eller om man slår på det.",
      "defJa": "{熱|あつ}くなったり、{衝撃|しょうげき}を{受|う}けたりすると{爆発|ばくはつ}しやすい。",
      "concept": false,
      "examples": [
       {
        "sv": "Fyrverkerier innehåller explosiva ämnen.",
        "ja": "{花火|はなび}には{爆発性|ばくはつせい}の{物質|ぶっしつ}が{含|ふく}まれています。"
+      },
+      {
+       "sv": "Gasen blir explosiv om den blandas med luft.",
+       "ja": "そのガスは{空気|くうき}と{混|ま}ざると{爆発|ばくはつ}しやすくなります。"
       }
      ],
+     "labelSv": "kan explodera",
+     "collocations": [
+      "explosiva ämnen",
+      "explosiva varor"
+     ],
      "explanation": {
-      "sv": "Ett explosivt ämne kan brinna upp på en sekund med ett högt ljud, värme och ljus. Farosymbolen visar en bomb som sprängs. Fyrverkerier och vissa gaser är explosiva. Ordet används också om en situation: en explosiv stämning betyder att ett bråk kan börja när som helst.",
-      "ja": "「explosiv」な{物質|ぶっしつ}は、とても{速|はや}く{反応|はんのう}して、{圧力|あつりょく}、{熱|ねつ}、{音|おと}を{伴|ともな}う{爆発|ばくはつ}を{起|お}こすことがあります。{絵表示|えひょうじ}は{爆発|ばくはつ}する{爆弾|ばくだん}です。{花火|はなび}や{一部|いちぶ}のガスは{爆発性|ばくはつせい}です。{状況|じょうきょう}にも{使|つか}い、「en explosiv stämning」は、いつけんかが{始|はじ}まってもおかしくない{雰囲気|ふんいき}のことです。"
+      "sv": "Ett explosivt ämne kan reagera på en bråkdel av en sekund, och då bildas mycket gas, värme och ett högt ljud. Farosymbolen visar en bomb som sprängs. Fyrverkerier och vissa gaser är explosiva.",
+      "ja": "「explosiv」な{物質|ぶっしつ}は、{一瞬|いっしゅん}で{反応|はんのう}して、たくさんのガスと{熱|ねつ}、{大|おお}きな{音|おと}を{出|だ}すことがあります。{絵表示|えひょうじ}は{爆発|ばくはつ}する{爆弾|ばくだん}です。{花火|はなび}や{一部|いちぶ}のガスは{爆発性|ばくはつせい}です。"
      },
      "tags": [
       "kemi",
@@ -73,9 +86,56 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.explosiv.2",
+     "ja": "（{雰囲気|ふんいき}などが）{一触即発|いっしょくそくはつ}の、{爆発|ばくはつ}しそうな",
+     "defSv": "Om en stämning eller ett humör: där ett bråk lätt kan börja.",
+     "defJa": "{雰囲気|ふんいき}や{気分|きぶん}について：すぐにけんかが{始|はじ}まりそうな。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Stämningen på mötet var explosiv.",
+       "ja": "{会議|かいぎ}の{雰囲気|ふんいき}は{一触即発|いっしょくそくはつ}でした。"
+      }
+     ],
+     "labelSv": "om stämning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
+    },
+    {
+     "id": "s.explosiv.3",
+     "ja": "{爆発的|ばくはつてき}な、{瞬発力|しゅんぱつりょく}のある",
+     "defSv": "Mycket snabb och kraftig.",
+     "defJa": "とても{速|はや}くて{力強|ちからづよ}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har en explosiv start när hon springer.",
+       "ja": "{彼女|かのじょ}は{走|はし}るとき、スタートの{瞬発力|しゅんぱつりょく}がすごいです。"
+      },
+      {
+       "sv": "Antalet användare har haft en explosiv ökning.",
+       "ja": "ユーザーの{数|かず}が{爆発的|ばくはつてき}に{増|ふ}えました。"
+      }
+     ],
+     "labelSv": "snabb och kraftig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.oxiderande",
@@ -101,7 +161,15 @@
       {
        "sv": "Det här medlet är oxiderande och ska inte stå nära något som brinner.",
        "ja": "この{薬品|やくひん}は{酸化性|さんかせい}なので、{燃|も}えるものの{近|ちか}くに{置|お}いてはいけません。"
+      },
+      {
+       "sv": "Oxiderande ämnen ska förvaras långt från papper och tyg.",
+       "ja": "{酸化性|さんかせい}の{物質|ぶっしつ}は、{紙|かみ}や{布|ぬの}から{離|はな}して{保管|ほかん}しなければなりません。"
       }
+     ],
+     "collocations": [
+      "oxiderande ämnen",
+      "ett oxiderande medel"
      ],
      "explanation": {
       "sv": "Ett oxiderande ämne brinner inte alltid själv, men det hjälper en brand genom att ge den syre. Farosymbolen visar en låga ovanför en ring. Exempel är vissa blekmedel. Sådana ämnen ska förvaras långt från bränsle, papper och tyg.",
@@ -116,7 +184,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gas-under-tryck",
@@ -137,7 +209,15 @@
       {
        "sv": "Tuben till grillen innehåller gas under tryck.",
        "ja": "バーベキューグリルのボンベには{高圧|こうあつ}ガスが{入|はい}っています。"
+      },
+      {
+       "sv": "Tuber med gas under tryck ska stå i skugga på sommaren.",
+       "ja": "{高圧|こうあつ}ガスのボンベは、{夏|なつ}は{日陰|ひかげ}に{置|お}かなければなりません。"
       }
+     ],
+     "collocations": [
+      "förvara gas under tryck",
+      "symbolen för gas under tryck"
      ],
      "explanation": {
       "sv": "Gas under tryck är namnet på en farosymbol som visar en gastub. Den sitter till exempel på tuber med gas till grillen och på tuber med gas på sjukhus. Tuben får inte bli för varm, och man ska inte tappa den, eftersom trycket inuti är mycket högt.",
@@ -152,7 +232,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skyddshandske",
@@ -230,7 +314,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dragskåp",
@@ -256,7 +344,15 @@
       {
        "sv": "Arbeta med ämnen som luktar starkt i dragskåpet.",
        "ja": "{強|つよ}いにおいのする{物質|ぶっしつ}は、ドラフトの{中|なか}で{扱|あつか}ってください。"
+      },
+      {
+       "sv": "Stäng luckan på dragskåpet när du är klar.",
+       "ja": "{終|お}わったら、ドラフトの{窓|まど}を{閉|し}めてください。"
       }
+     ],
+     "collocations": [
+      "arbeta i dragskåpet",
+      "luckan på dragskåpet"
      ],
      "explanation": {
       "sv": "I ett dragskåp sugs luften hela tiden ut genom taket, så att gaser och ångor inte kommer ut i rummet. Man står utanför och arbetar med händerna under glasluckan. Luckan ska vara så låg som möjligt. Hemma fungerar köksfläkten på ett liknande sätt.",
@@ -271,7 +367,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ögondusch",

@@ -33,13 +33,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.alkohol.2",
      "ja": "（{化学|かがく}の）アルコール",
      "defSv": "En grupp av ämnen där molekylen har en grupp av en syreatom och en väteatom. Etanol i öl och vin är en av många alkoholer.",
-     "defJa": "{分子|ぶんし}に{酸素|さんそ}{原子|げんし}と{水素|すいそ}{原子|げんし}がひとつずつの{基|き}をもつ{物質|ぶっしつ}のグループ。ビールやワインのエタノールは{多|おお}くのアルコールの{一|ひと}つ。",
+     "defJa": "{分子|ぶんし}に、{酸素|さんそ}{原子|げんし}と{水素|すいそ}{原子|げんし}{一|ひと}つずつからなる{基|き}をもつ{物質|ぶっしつ}のグループ。ビールやワインのエタノールは{多|おお}くのアルコールの{一|ひと}つ。",
      "concept": false,
      "examples": [
       {
@@ -58,9 +59,15 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.alkohol.1"
+   }
   },
   {
    "id": "e.hydroxylgrupp",
@@ -86,7 +93,15 @@
       {
        "sv": "Etanol har en hydroxylgrupp.",
        "ja": "エタノールにはヒドロキシ{基|き}が{一|ひと}つあります。"
+      },
+      {
+       "sv": "Glycerol har tre hydroxylgrupper.",
+       "ja": "グリセロールにはヒドロキシ{基|き}が{三|みっ}つあります。"
       }
+     ],
+     "collocations": [
+      "en hydroxylgrupp på kolatomen",
+      "flera hydroxylgrupper"
      ],
      "explanation": {
       "sv": "En hydroxylgrupp sitter på en kolatom i molekylen. Gruppen är polär, och därför kan små alkoholer blanda sig med vatten. Vissa alkoholer har flera hydroxylgrupper: glykol har två och glycerol har tre.",
@@ -100,7 +115,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.etanol",
@@ -126,7 +145,15 @@
       {
        "sv": "Vin innehåller ungefär tolv procent etanol.",
        "ja": "ワインにはエタノールが{約|やく}12パーセント{含|ふく}まれています。"
+      },
+      {
+       "sv": "Vissa bilar kan köra på en blandning av bensin och etanol.",
+       "ja": "ガソリンとエタノールを{混|ま}ぜた{燃料|ねんりょう}で{走|はし}れる{車|くるま}もあります。"
       }
+     ],
+     "collocations": [
+      "ren etanol",
+      "etanol som bränsle"
      ],
      "explanation": {
       "sv": "Etanol har två kolatomer och en grupp av syre och väte. Den bildas när jäst äter socker. Etanol löser sig bra i vatten, avdunstar snabbt och kan brinna. Därför finns den i drycker, i handsprit och i spolarvätska, och vissa bilar kan köra på den.",
@@ -140,7 +167,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.jäsning",
@@ -166,10 +197,19 @@
       {
        "sv": "Vid jäsningen bildas bubblor av koldioxid.",
        "ja": "{発酵|はっこう}のとき、{二酸化炭素|にさんかたんそ}の{泡|あわ}ができます。"
+      },
+      {
+       "sv": "Under jäsningen blir druvsaften långsamt till vin.",
+       "ja": "{発酵|はっこう}のあいだに、ぶどうの{果汁|かじゅう}はゆっくりワインになります。"
       }
      ],
+     "collocations": [
+      "jäsningen startar",
+      "låta något stå på jäsning"
+     ],
+     "labelSv": "i kemi och matlagning",
      "explanation": {
-      "sv": "Vid jäsning bryter jäst ner socker utan syre. Då bildas etanol och koldioxid. Koldioxiden gör att en deg blir stor, och etanolen gör att saft kan bli vin. Det finns också jäsning med bakterier, som gör till exempel yoghurt.",
+      "sv": "Vid jäsning bryter jäst ner socker utan syre. Då bildas etanol och koldioxid. Koldioxiden gör att en deg blir stor, och etanolen gör att saft kan bli vin. Det finns också jäsning med bakterier, som gör till exempel yoghurt och surkål.",
       "ja": "「jäsning（{発酵|はっこう}）」では、{酵母|こうぼ}が{酸素|さんそ}なしで{糖|とう}を{分解|ぶんかい}し、エタノールと{二酸化炭素|にさんかたんそ}ができます。{二酸化炭素|にさんかたんそ}でパン{生地|きじ}がふくらみ、エタノールで{果汁|かじゅう}がワインになります。ヨーグルトやザワークラウトのように、{細菌|さいきん}による{発酵|はっこう}もあります。"
      },
      "tags": [
@@ -178,9 +218,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.jäsning.2",
+     "ja": "（{社会|しゃかい}の）{不穏|ふおん}な{空気|くうき}、{動揺|どうよう}",
+     "defSv": "Oro bland många människor som vill ändra något i samhället.",
+     "defJa": "{社会|しゃかい}を{変|か}えたいと{思|おも}う{多|おお}くの{人|ひと}の{間|あいだ}に{広|ひろ}がる{不安|ふあん}や{不満|ふまん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var stor jäsning bland arbetarna det året.",
+       "ja": "その{年|とし}、{労働者|ろうどうしゃ}の{間|あいだ}には{大|おお}きな{動揺|どうよう}が{広|ひろ}がっていました。"
+      }
+     ],
+     "labelSv": "i samhället",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.alkoholhalt",
@@ -206,11 +270,20 @@
       {
        "sv": "Vinet har en alkoholhalt på tolv procent.",
        "ja": "そのワインのアルコール{度数|どすう}は12パーセントです。"
+      },
+      {
+       "sv": "Drycker med låg alkoholhalt finns i vanliga matbutiker.",
+       "ja": "アルコール{度数|どすう}の{低|ひく}い{飲|の}み{物|もの}は、ふつうのスーパーで{買|か}えます。"
       }
      ],
+     "collocations": [
+      "en alkoholhalt på fem procent",
+      "hög alkoholhalt",
+      "låg alkoholhalt"
+     ],
      "explanation": {
-      "sv": "Alkoholhalten visar hur stor del av en dryck som är ren alkohol. Om en öl har en alkoholhalt på fem procent, är fem procent av ölen etanol. I Sverige får man bara köpa drycker med hög alkoholhalt på Systembolaget.",
-      "ja": "「alkoholhalt」は、{飲|の}み{物|もの}のうち{純粋|じゅんすい}なアルコールがどれだけの{割合|わりあい}かを{示|しめ}します。アルコール{度数|どすう}5パーセントのビールなら、その5パーセントがエタノールです。スウェーデンでは、アルコール{度数|どすう}の{高|たか}い{飲|の}み{物|もの}は{国営|こくえい}の{酒類|しゅるい}{販売店|はんばいてん}「Systembolaget」でしか{買|か}えません。"
+      "sv": "Alkoholhalten visar hur stor del av en dryck som är ren alkohol. Om en öl har en alkoholhalt på fem procent, är fem procent av ölen etanol. I Sverige får man bara köpa drycker med mer än 3,5 procent alkohol på Systembolaget.",
+      "ja": "「alkoholhalt」は、{飲|の}み{物|もの}のうち{純粋|じゅんすい}なアルコールがどれだけの{割合|わりあい}かを{示|しめ}します。アルコール{度数|どすう}5パーセントのビールなら、その5パーセントがエタノールです。スウェーデンでは、アルコール{度数|どすう}が3,5パーセントを{超|こ}える{飲|の}み{物|もの}は{国営|こくえい}の{酒類|しゅるい}{販売店|はんばいてん}「Systembolaget」でしか{買|か}えません。"
      },
      "tags": [
       "kemi",
@@ -220,7 +293,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rödsprit",
@@ -246,7 +323,16 @@
       {
        "sv": "Hon gör rent fönstren med lite rödsprit.",
        "ja": "{彼女|かのじょ}は{少|すこ}しの{燃料用|ねんりょうよう}アルコールで{窓|まど}をきれいにします。"
+      },
+      {
+       "sv": "Vi tog med en flaska rödsprit till stormköket.",
+       "ja": "アウトドア{用|よう}のアルコールコンロのために、{燃料用|ねんりょうよう}アルコールを1{本|ぽん}{持|も}っていきました。"
       }
+     ],
+     "collocations": [
+      "en flaska rödsprit",
+      "tvätta med rödsprit",
+      "elda med rödsprit"
      ],
      "explanation": {
       "sv": "Rödsprit är etanol som man har gjort omöjlig att dricka. Den har röd färg och smakar mycket illa, och det står på flaskan att den är giftig. Man köper den i vanliga affärer och använder den till exempel för att få bort fett från glas och för att elda i små kök när man är ute i naturen.",
@@ -260,7 +346,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.metanol",
@@ -286,7 +376,16 @@
       {
        "sv": "Metanol kan göra att man blir blind.",
        "ja": "メタノールで{目|め}が{見|み}えなくなることがあります。"
+      },
+      {
+       "sv": "Fartyg som går på metanol släpper ut mindre svavel.",
+       "ja": "メタノールで{動|うご}く{船|ふね}は、{硫黄|いおう}の{排出|はいしゅつ}が{少|すく}なくなります。"
       }
+     ],
+     "collocations": [
+      "metanol som bränsle",
+      "dricka metanol",
+      "förgiftning med metanol"
      ],
      "explanation": {
       "sv": "Metanol har bara en kolatom. Den ser ut och luktar nästan som etanol, men den är mycket farligare. Redan lite metanol kan göra en människa blind eller döda henne. Metanol används i industrin och kan finnas i vissa vätskor till bilen.",
@@ -300,7 +399,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.glykol",
@@ -326,7 +429,15 @@
       {
        "sv": "Kylarvätskan innehåller glykol.",
        "ja": "{冷却水|れいきゃくすい}にはグリコールが{入|はい}っています。"
+      },
+      {
+       "sv": "Han blandade glykol och vatten innan vintern kom.",
+       "ja": "{冬|ふゆ}が{来|く}る{前|まえ}に、{彼|かれ}はグリコールと{水|みず}を{混|ま}ぜました。"
       }
+     ],
+     "collocations": [
+      "glykol i kylarvätskan",
+      "blanda glykol med vatten"
      ],
      "explanation": {
       "sv": "Glykol är en alkohol med två grupper av syre och väte. När man blandar glykol med vatten fryser vätskan först vid mycket låg temperatur. Därför har man glykol i bilens kylarvätska och i vissa system för värme i hus. Glykol smakar sött, men den är giftig.",
@@ -340,7 +451,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.glycerol",
@@ -366,7 +481,15 @@
       {
        "sv": "Den här handkrämen innehåller glycerol.",
        "ja": "このハンドクリームにはグリセロールが{入|はい}っています。"
+      },
+      {
+       "sv": "Glycerol håller kvar vatten i huden.",
+       "ja": "グリセロールは{肌|はだ}の{水分|すいぶん}を{保|たも}ちます。"
       }
+     ],
+     "collocations": [
+      "glycerol och fettsyror",
+      "tvål med glycerol"
      ],
      "explanation": {
       "sv": "Glycerol har tre kolatomer och tre grupper av syre och väte. Den är en tjock, söt vätska som håller kvar vatten. Därför gör den huden mjuk. Glycerol är också en viktig del av fett.",
@@ -380,7 +503,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
