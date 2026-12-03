@@ -1,11 +1,11 @@
 {
  "id": "m.partikelacceleratorer",
- "contentVersion": 2,
- "updatedAt": "2026-12-02",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Partikelacceleratorer",
  "titleJa": "{粒子加速器|りゅうしかそくき}",
- "descriptionSv": "Partikelacceleratorer: partikelaccelerator, accelerera, partikelstråle, vakuum, tunnel, kollision, detektor, experiment, forskningsanläggning, materia, antimateria, positron, neutrino, big bang, strålbehandling och cancer.",
- "descriptionJa": "{粒子加速器|りゅうしかそくき}：{粒子加速器|りゅうしかそくき}、{加速|かそく}する、{粒子|りゅうし}ビーム、{真空|しんくう}、トンネル、{衝突|しょうとつ}、{検出器|けんしゅつき}、{実験|じっけん}、{研究施設|けんきゅうしせつ}、{物質|ぶっしつ}、{反物質|はんぶっしつ}、{陽電子|ようでんし}、ニュートリノ、ビッグバン、{放射線治療|ほうしゃせんちりょう}、がん。",
+ "descriptionSv": "Lär dig hur en partikelaccelerator fungerar, vad forskarna vill ta reda på om materia, antimateria och universums början, och hur samma teknik används i vården.",
+ "descriptionJa": "{粒子加速器|りゅうしかそくき}のしくみ、{研究者|けんきゅうしゃ}が{物質|ぶっしつ}・{反物質|はんぶっしつ}・{宇宙|うちゅう}の{始|はじ}まりについて{何|なに}を{知|し}ろうとしているか、そして{同|おな}じ{技術|ぎじゅつ}が{医療|いりょう}でどう{使|つか}われているかを{学|まな}びます。",
  "categoryId": "R06-A03-T06",
  "tags": [
   "fysik",
@@ -89,7 +89,7 @@
    "Johan och hans dotter Sara är på semester i Schweiz. En dag åker de till en stor forskningsanläggning nära gränsen till Frankrike. Där finns världens största partikelaccelerator. Den ligger i en tunnel 100 meter under marken och är en ring som är 27 kilometer lång.",
    "Guiden förklarar hur den fungerar. – Vi accelererar protoner tills de åker nästan lika fort som ljuset, säger hon. Partikelstrålen går i ett rör med vakuum, så att protonerna inte krockar med luft. Starka magneter håller strålen kvar i ringen.",
    "– På några ställen får vi två strålar att mötas, fortsätter guiden. Vid varje kollision bildas nya partiklar. Runt platsen står en detektor som är stor som ett hus. Den visar vilka partiklar som bildas. På så sätt hittade man år 2012 en partikel som man hade letat efter i nästan 50 år.",
-   "Sara undrar varför man gör sådana experiment. – Vi vill förstå hur universum började, säger guiden. Strax efter big bang fanns det lika mycket materia som antimateria. I dag ser vi nästan bara vanlig materia. Varför? Det vet vi inte än. Guiden berättar också om neutriner, som går rakt igenom hela jorden, och om positroner, som är elektroner med positiv laddning.",
+   "Sara undrar varför man gör sådana experiment. – Vi vill förstå hur universum började, säger guiden. Strax efter big bang fanns det nästan lika mycket materia som antimateria. I dag ser vi nästan bara vanlig materia. Varför? Det vet vi inte än. Guiden berättar också om neutriner, som går rakt igenom hela jorden, och om positroner, som liknar elektroner men har positiv laddning.",
    "På kvällen ringer Johan sin mamma i Sverige. Hon fick strålbehandling mot cancer förra vintern. – Visste du att maskinen på sjukhuset också är en sorts partikelaccelerator? säger Johan. Fast mycket mindre än den i Schweiz."
   ],
   "questions": [
@@ -158,12 +158,36 @@
    }
   ],
   "factSources": [
-   "CERN:s Large Hadron Collider nära Genève är en ring på cirka 27 km, omkring 100 meter under marken; protonerna når mer än 99,99 % av ljusets hastighet. Higgsbosonen upptäcktes där år 2012, nästan 50 år efter att den förutsades (1964).",
-   "I Lund finns MAX IV (synkrotronljus) och European Spallation Source, ESS (neutroner; under uppbyggnad, uppgiften kan ändras).",
-   "Strålbehandling ges oftast med linjäracceleratorer på sjukhus; PET-undersökningar använder positroner.",
-   "Miljarder neutriner från solen passerar varje sekund genom en människokropp; neutrinodetektorer finns bland annat i Japan (Super-Kamiokande) och i isen på Antarktis (IceCube).",
-   "Universums ålder är cirka 13,8 miljarder år.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "CERN:s Large Hadron Collider vid Genève, på gränsen mellan Schweiz och Frankrike, är en ring på cirka 27 km, omkring 100 meter under marken. Protonerna når mer än 99,99 % av ljusets hastighet. Higgsbosonen upptäcktes där år 2012, 48 år efter att den förutsades (1964).",
+    "source": "CERN, ”The Large Hadron Collider”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Lund finns MAX IV (synkrotronljus, invigd 2016), och där byggs European Spallation Source, ESS, som ska använda neutroner.",
+    "source": "MAX IV-laboratoriet; European Spallation Source ERIC",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Strålbehandling ges oftast med linjäracceleratorer på sjukhus. PET-undersökningar använder positroner.",
+    "source": "Cancerfonden, ”Strålbehandling”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Miljarder neutriner från solen passerar varje sekund genom en människokropp. Det finns neutrinodetektorer bland annat i Japan (Super-Kamiokande) och i isen på Antarktis (IceCube).",
+    "source": "Kamioka-observatoriet, Tokyos universitet; IceCube Neutrino Observatory",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kort efter big bang fanns det nästan lika mycket materia som antimateria. Universum är cirka 13,8 miljarder år gammalt.",
+    "source": "CERN, ”The matter-antimatter asymmetry problem”; ESA (Planck)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +198,6 @@
    "Vilka saker i vardagen tror du kommer från fysikforskning?",
    "Vad tror du fanns före big bang?"
   ]
- }
+ },
+ "standard": 2
 }
