@@ -7,7 +7,7 @@
  * egenvektor/egenvärde on the same stretched grid; egenfrekvens/resonans on the same swing with a steady or a
  * growing wave; moturs/medurs on the same clock with the arrow turning the other way).
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { HL, T } from './people';
 import { P, greyed } from './blindFix';
 
@@ -132,7 +132,7 @@ export const LINALG_MOTIFS: Record<string, Svg> = {
 
   // ── 3233 Matrisoperationer ────────────────────────────────────────────
   /** subtrahera: 9 − 4 = 5 with the minus sign highlighted; nine blocks, four of them lifted away with an arrow. */
-  'lina.subtrahera': all(bg(), num(28, 38, '9', 24), mark(48, 30, 20, 22), num(48, 38, '−', 26, HL), num(68, 38, '4', 24), num(98, 38, '= 5', 18, C.grey), ...range(5).map((i) => rect(12 + i * 13, 88, 12, 12, C.sky, 1, C.ink, 1)), ...range(4).map((i) => rect(68 + (i % 2) * 13, 58 + Math.floor(i / 2) * 13, 12, 12, 'none', 1, HL, 1.6)), arrow(64, 94, 74, 86, HL, 2), ground),
+  'lina.subtrahera': all(bg(), num(28, 38, '9', 24), mark(48, 30, 20, 22), num(48, 38, '−', 26, HL), num(68, 38, '4', 24), num(98, 38, '= 5', 18, C.grey), ...range(5).map((i) => rect(12 + i * 13, 88, 12, 12, C.sky, 1, C.ink, 1)), waIn('b6-lina-subtrahera', -14, 26, ...range(4).map((i) => rect(68 + (i % 2) * 13, 58 + Math.floor(i / 2) * 13, 12, 12, 'none', 1, HL, 1.6)), arrow(64, 94, 74, 86, HL, 2)), ground),
   /** elementvis: two 2 × 2 matrices; each pair of numbers on the same place has its own colour, and a thin line joins each pair. */
   'lina.elementvis': (() => { const tint = { '0,0': '#ffd9c7', '0,1': '#d3ecd8', '1,0': '#d6e6f5', '1,1': '#efe0f5' }; const a = mat(28, 52, [['1', '2'], ['3', '4']], { cw: 19, ch: 20, size: 13, tint }), b = mat(92, 52, [['5', '6'], ['7', '8']], { cw: 19, ch: 20, size: 13, tint }); const cols = ['#e4572e', OK, BLUE, C.purple]; return all(bg(), ...[[0, 0], [0, 1], [1, 0], [1, 1]].map(([r, c], i) => path(`M${a.X(c!)} ${a.Y(r!) + 8} C${a.X(c!)} ${88 + i * 5} ${b.X(c!)} ${88 + i * 5} ${b.X(c!)} ${b.Y(r!) + 8}`, 'none', cols[i]!, 1.6)), a.svg, b.svg, num(60, 57, '+', 16)); })(),
   /** matrismultiplikation: matrix A with its first row highlighted · matrix B with its first column highlighted → the result matrix with only the top-left element highlighted. */
@@ -140,11 +140,11 @@ export const LINALG_MOTIFS: Record<string, Svg> = {
   /** skalärprodukt: (2, 3) · (4, 1); arcs join 2 with 4 and 3 with 1; the answer is the single highlighted number 11. */
   'lina.skalärprodukt': all(bg(), num(32, 46, '(2, 3)', 16), num(60, 46, '·', 20), num(88, 46, '(4, 1)', 16), path('M24 26 C40 8 72 8 80 26', 'none', HL, 1.8), path('M38 52 C52 66 82 66 96 52', 'none', BLUE, 1.8), num(60, 80, '2·4 + 3·1', 11, C.grey), circle(60, 98, 13, MARK, HL, 2.4), num(60, 103, '11', 14, HL)),
   /** byta plats: two people on two chairs, with two curved arrows showing that they swap seats. */
-  'lina.byta-plats': all(bg('#f6efe4'), ellipse(30, 110, 20, 5, '#ffd9c7', C.ink, 1.2), ellipse(90, 110, 20, 5, '#d6e6f5', C.ink, 1.2), at(30, 12, 0.88, P({ x: 0, h: 0.95, top: C.orange })), at(90, 12, 0.88, P({ x: 0, h: 0.95, top: C.green })), path('M36 16 C48 0 72 0 84 16', 'none', HL, 3), arrow(80, 12, 85, 18, HL, 3), path('M76 52 C66 62 54 62 44 52', 'none', HL, 3), arrow(48, 56, 43, 50, HL, 3)),
+  'lina.byta-plats': all(bg('#f6efe4'), ellipse(30, 110, 20, 5, '#ffd9c7', C.ink, 1.2), ellipse(90, 110, 20, 5, '#d6e6f5', C.ink, 1.2), at(30, 12, 0.88, P({ x: 0, h: 0.95, top: C.orange })), at(90, 12, 0.88, P({ x: 0, h: 0.95, top: C.green })), waIn('b6-lina-byta-plats-1', -16, 0, path('M36 16 C48 0 72 0 84 16', 'none', HL, 3), arrow(80, 12, 85, 18, HL, 3)), waIn('b6-lina-byta-plats-2', 16, 0, path('M76 52 C66 62 54 62 44 52', 'none', HL, 3), arrow(48, 56, 43, 50, HL, 3))),
   /** kommutativ: 3 · 5 = 5 · 3 in a highlighted frame, with swap arrows over the 3 and the 5 and a tick; 2 + 7 = 7 + 2 smaller below. */
   'lina.kommutativ': all(bg(), rect(8, 30, 104, 38, MARK, 6, HL, 2.4), num(60, 57, '3 · 5 = 5 · 3', 19, HL), path('M20 30 C30 14 44 14 52 30', 'none', BLUE, 2), path('M68 30 C76 14 92 14 100 30', 'none', BLUE, 2), arrow(48, 24, 52, 30, BLUE, 2), arrow(96, 24, 100, 30, BLUE, 2), num(54, 94, '2 + 7 = 7 + 2', 13, C.dark), check(100, 90, 1)),
   /** transponera: a 2 × 3 matrix with the first row orange and the second blue → a 3 × 2 matrix where the orange numbers form the first column and the blue the second. */
-  'lina.transponera': (() => { const tA = { '0,0': '#ffd9c7', '0,1': '#ffd9c7', '0,2': '#ffd9c7', '1,0': '#d6e6f5', '1,1': '#d6e6f5', '1,2': '#d6e6f5' }; const tB = { '0,0': '#ffd9c7', '1,0': '#ffd9c7', '2,0': '#ffd9c7', '0,1': '#d6e6f5', '1,1': '#d6e6f5', '2,1': '#d6e6f5' }; const a = mat(34, 40, [['1', '2', '3'], ['4', '5', '6']], { cw: 16, ch: 18, size: 12, tint: tA }), b = mat(86, 70, [['1', '4'], ['2', '5'], ['3', '6']], { cw: 16, ch: 18, size: 12, tint: tB }); return all(bg(), a.svg, b.svg, path('M38 60 C40 86 56 92 70 84', 'none', HL, 3), arrow(64, 88, 71, 84, HL, 3), num(104, 34, 'T', 13, HL)); })(),
+  'lina.transponera': (() => { const tA = { '0,0': '#ffd9c7', '0,1': '#ffd9c7', '0,2': '#ffd9c7', '1,0': '#d6e6f5', '1,1': '#d6e6f5', '1,2': '#d6e6f5' }; const tB = { '0,0': '#ffd9c7', '1,0': '#ffd9c7', '2,0': '#ffd9c7', '0,1': '#d6e6f5', '1,1': '#d6e6f5', '2,1': '#d6e6f5' }; const a = mat(34, 40, [['1', '2', '3'], ['4', '5', '6']], { cw: 16, ch: 18, size: 12, tint: tA }), b = mat(86, 70, [['1', '4'], ['2', '5'], ['3', '6']], { cw: 16, ch: 18, size: 12, tint: tB }); return all(bg(), a.svg, waIn('b6-lina-transponera', -30, -18, b.svg, path('M38 60 C40 86 56 92 70 84', 'none', HL, 3), arrow(64, 88, 71, 84, HL, 3)), num(104, 34, 'T', 13, HL)); })(),
   /** invers: a card with a grey house turned by an arrow A; a highlighted arrow A⁻¹ turns it back to the start; a tick. */
   'lina.invers': all(bg(), card(8, 34, 30, 34), house(23, 60, C.sky, 1.3), card(82, 34, 30, 34), g('translate(97 51) rotate(90)', house(0, 9, C.sky, 1.3)), arrow(42, 40, 78, 40, C.dark, 2.6), num(60, 32, 'A', 12, C.dark), path('M78 64 C70 80 50 80 42 64', 'none', HL, 3.4), arrow(46, 70, 41, 63, HL, 3.4), mark(60, 92, 34, 20), num(60, 97, 'A⁻¹', 14, HL), check(23, 92, 1)),
 

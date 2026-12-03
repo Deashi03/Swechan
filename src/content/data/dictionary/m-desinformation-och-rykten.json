@@ -471,7 +471,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.spridning.2",
@@ -483,9 +484,18 @@
       {
        "sv": "Resultaten på provet har en stor spridning.",
        "ja": "テストの{結果|けっか}はばらつきが{大|おお}きいです。"
+      },
+      {
+       "sv": "Två klasser kan ha samma medelvärde men olika spridning.",
+       "ja": "{二|ふた}つのクラスで、{平均値|へいきんち}が{同|おな}じでもばらつきが{違|ちが}うことがあります。"
       }
      ],
      "labelSv": "i statistik",
+     "collocations": [
+      "stor spridning",
+      "liten spridning",
+      "spridningen i resultaten"
+     ],
      "explanation": {
       "sv": "I statistik betyder spridning hur olika värdena är. Om alla värden ligger nära varandra är spridningen liten. Om de ligger långt ifrån varandra är spridningen stor. Två klasser kan ha samma medelvärde men helt olika spridning.",
       "ja": "{統計|とうけい}での「spridning」は、{値|あたい}どうしがどれくらい{違|ちが}うかを{表|あらわ}します。すべての{値|あたい}が{近|ちか}くに{集|あつ}まっていればばらつきは{小|ちい}さく、{離|はな}れていればばらつきは{大|おお}きいと{言|い}います。{二|ふた}つのクラスで{平均値|へいきんち}が{同|おな}じでも、ばらつきはまったく{違|ちが}うことがあります。"
@@ -496,9 +506,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

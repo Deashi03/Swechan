@@ -1,11 +1,11 @@
 {
  "id": "m.decimalform",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-02",
  "titleSv": "Decimalform",
  "titleJa": "{小数|しょうすう}の{形|かたち}",
- "descriptionSv": "Decimalform: decimalform, decimal, decimalkomma, tiondel, hundradel, tusendel, nolla, öre, prislapp, hekto, centiliter, millimeter, omvandla, miniräknare och oändlig.",
- "descriptionJa": "{小数|しょうすう}の{形|かたち}：{小数|しょうすう}の{形|かたち}、{小数点以下|しょうすうてんいか}の{位|くらい}、{小数点|しょうすうてん}、10{分|ぶん}の1、100{分|ぶん}の1、1000{分|ぶん}の1、ゼロ、エーレ、{値札|ねふだ}、100グラム、センチリットル、ミリメートル、{変換|へんかん}する、{電卓|でんたく}、{無限|むげん}の。",
+ "descriptionSv": "Lär dig läsa och skriva tal i decimalform, förstå vad tiondelar, hundradelar och tusendelar är och använda decimaltal i priser och mått, med decimalkomma som i Sverige.",
+ "descriptionJa": "{小数|しょうすう}の{読|よ}み{書|か}きと、10{分|ぶん}の1・100{分|ぶん}の1・1000{分|ぶん}の1の{意味|いみ}を{学|まな}び、スウェーデン{式|しき}のコンマを{使|つか}って、{値段|ねだん}や{長|なが}さ・{重|おも}さなどを{小数|しょうすう}で{表|あらわ}せるようになります。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -132,7 +132,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Två hekto är 0,2 kilo.",
-    "explanationJa": "2ヘクトは0.2キロです。"
+    "explanationJa": "2 hekto（200グラム）は0.2キロです。"
    },
    {
     "kind": "truefalse",
@@ -154,8 +154,18 @@
    }
   ],
   "factSources": [
-   "Sverige använder decimalkomma (Språkrådet, Svenska skrivregler); Japan använder decimalpunkt.",
-   "Öresmynt finns inte längre: den sista, 50-öringen, slutade gälla 30 september 2010 (Riksbanken); priser anges ändå i öre."
+   {
+    "text": "I Sverige skriver man decimalkomma, i Japan decimalpunkt.",
+    "source": "Språkrådet, Svenska skrivregler",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Öresmynt finns inte längre: den sista, 50-öringen, slutade gälla den 30 september 2010. Priser anges ändå i öre.",
+    "source": "Sveriges riksbank",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -166,5 +176,6 @@
    "Räknar du i huvudet eller med miniräknare när du handlar?",
    "Saknar du några mynt i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

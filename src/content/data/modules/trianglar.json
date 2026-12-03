@@ -1,11 +1,11 @@
 {
  "id": "m.trianglar",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Trianglar",
  "titleJa": "{三角形|さんかくけい}",
- "descriptionSv": "Trianglar: triangel, sida, hörn, bas, höjd, liksidig, likbent, oliksidig, rätvinklig, spetsvinklig, trubbvinklig, vinkelsumma, katet, hypotenusa, Pythagoras sats, kongruent och likformig.",
- "descriptionJa": "{三角形|さんかくけい}：{三角形|さんかくけい}、{辺|へん}、{頂点|ちょうてん}、{底辺|ていへん}、{高|たか}さ、3{辺|へん}が{等|ひと}しい、2{辺|へん}が{等|ひと}しい、{不等辺|ふとうへん}の、{直角|ちょっかく}の、{鋭角|えいかく}の、{鈍角|どんかく}の、{角|かく}の{和|わ}、{直角|ちょっかく}をはさむ{辺|へん}、{斜辺|しゃへん}、ピタゴラスの{定理|ていり}、{合同|ごうどう}な、{相似|そうじ}な。",
+ "descriptionSv": "Lär dig att beskriva trianglar efter sidor och vinklar, att använda vinkelsumman och Pythagoras sats och att förstå skillnaden mellan kongruenta och likformiga figurer.",
+ "descriptionJa": "{辺|へん}と{角|かく}による{三角形|さんかくけい}の{分類|ぶんるい}、{内角|ないかく}の{和|わ}とピタゴラスの{定理|ていり}の{使|つか}い{方|かた}、そして{合同|ごうどう}と{相似|そうじ}の{違|ちが}いを{学|まな}びます。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -94,7 +94,7 @@
    "– Hur vet vi att hörnet är rätt? frågar Emil. Kenji mäter tre meter längs den ena sidan och fyra meter längs den andra. Sedan mäter han avståndet mellan ändpunkterna. Det är precis fem meter. – Då är det en rät vinkel, säger han. Det är Pythagoras sats: i en rätvinklig triangel med kateterna 3 och 4 är hypotenusan 5.",
    "Taket ska se ut som en likbent triangel, med två lika långa sidor. Basen är lika lång som förrådet är brett, och höjden är avståndet från basen upp till det översta hörnet.",
    "Emil ritar triangeln på ett papper. Vinkeln högst upp är större än 90 grader, så det blir en trubbvinklig triangel. – Vinkelsumman i en triangel är alltid 180 grader, säger Kenji. Om vinklarna vid basen är 30 grader var, är vinkeln högst upp 120 grader. En liksidig triangel skulle bli för hög, eftersom den är spetsvinklig, och en oliksidig triangel skulle se konstig ut.",
-   "De gör två trianglar av trä, en för varje ände av taket. Trianglarna måste vara kongruenta, alltså exakt lika stora. Emil har också gjort en liten modell av förrådet. Den är likformig med det riktiga förrådet: formen är densamma, men allt är tio gånger mindre."
+   "De gör två trianglar av trä, en för varje ände av taket. Trianglarna måste vara kongruenta, alltså ha exakt samma form och storlek. Emil har också gjort en liten modell av förrådet. Den är likformig med det riktiga förrådet: formen är densamma, men allt är tio gånger mindre."
   ],
   "questions": [
    {
@@ -148,7 +148,7 @@
     "focus": "detail",
     "statementSv": "Trianglarna i de två ändarna av taket måste vara lika stora.",
     "correct": true,
-    "explanationSv": "Trianglarna måste vara kongruenta, alltså exakt lika stora.",
+    "explanationSv": "Trianglarna måste vara kongruenta, alltså ha exakt samma form och storlek.",
     "explanationJa": "{両端|りょうはし}の{三角形|さんかくけい}は{合同|ごうどう}でなければなりません。"
    },
    {
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Vinkelsumman i en triangel är 180° (euklidisk geometri).",
-   "Pythagoras sats: a² + b² = c² i en rätvinklig triangel; 3–4–5 är en rätvinklig triangel (9 + 16 = 25). Satsen var känd i Babylonien långt före Pythagoras."
+   {
+    "text": "Vinkelsumman i en triangel är 180°.",
+    "source": "Euklidisk geometri (Euklides, Elementa, bok I)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Pythagoras sats: a² + b² = c² i en rätvinklig triangel. 3–4–5 är en rätvinklig triangel (9 + 16 = 25), och satsen var känd i Babylonien långt före Pythagoras.",
+    "source": "Nationalencyklopedin, uppslagsordet Pythagoras sats; lertavlan Plimpton 322 (Columbia University)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Vad är skillnaden mellan kongruent och likformig?",
    "Vilken sorts triangel tycker du är vackrast?"
   ]
- }
+ },
+ "standard": 2
 }

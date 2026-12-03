@@ -36,9 +36,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Medelpunkten är punkten mitt i en cirkel. Alla punkter på cirkeln ligger lika långt från medelpunkten. Där sätter man passarens spets.",
+      "ja": "「medelpunkt（{中心|ちゅうしん}）」は{円|えん}の{真|ま}ん{中|なか}の{点|てん}です。{円周上|えんしゅうじょう}のすべての{点|てん}は、{中心|ちゅうしん}から{同|おな}じ{距離|きょり}にあります。コンパスの{針|はり}をそこに{置|お}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.radie",
@@ -72,9 +80,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Radien är avståndet från medelpunkten ut till cirkeln. Den är hälften så lång som diametern. Med en större radie blir cirkeln större.",
+      "ja": "「radie（{半径|はんけい}）」は、{中心|ちゅうしん}から{円|えん}までの{距離|きょり}です。{直径|ちょっけい}の{半分|はんぶん}の{長|なが}さです。{半径|はんけい}が{大|おお}きいほど、{円|えん}は{大|おお}きくなります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.passare",
@@ -114,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-en-cirkel",
@@ -141,6 +161,10 @@
       {
        "sv": "Slå en cirkel med radien fyra centimeter.",
        "ja": "{半径|はんけい}4センチの{円|えん}をかきなさい。"
+      },
+      {
+       "sv": "Hon slog en cirkel runt punkten A.",
+       "ja": "{彼女|かのじょ}は{点|てん}Aのまわりに{円|えん}をかきました。"
       }
      ],
      "explanation": {
@@ -156,9 +180,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "slå en cirkel med passaren",
+      "slå en cirkel med radien 4 cm"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rund",
@@ -236,7 +269,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvartscirkel",
@@ -272,7 +309,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.cirkelbåge",
@@ -298,6 +339,10 @@
       {
        "sv": "Regnbågen ser ut som en stor cirkelbåge.",
        "ja": "{虹|にじ}は{大|おお}きな{弧|こ}のように{見|み}えます。"
+      },
+      {
+       "sv": "Mellan punkterna A och B går en kort cirkelbåge.",
+       "ja": "{点|てん}Aと{点|てん}Bの{間|あいだ}には{短|みじか}い{弧|こ}があります。"
       }
      ],
      "explanation": {
@@ -310,9 +355,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en cirkelbåge",
+      "cirkelbågens längd"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.cirkelsektor",
@@ -338,6 +391,10 @@
       {
        "sv": "Varje bit av pizzan är en cirkelsektor.",
        "ja": "ピザの{一切|ひとき}れは、どれも{扇形|おうぎがた}です。"
+      },
+      {
+       "sv": "I diagrammet är den största cirkelsektorn blå.",
+       "ja": "グラフでは、いちばん{大|おお}きい{扇形|おうぎがた}が{青|あお}です。"
       }
      ],
      "explanation": {
@@ -350,9 +407,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en cirkelsektor",
+      "cirkelsektorns area"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.korda",
@@ -378,6 +443,10 @@
       {
        "sv": "Diametern är den längsta kordan i en cirkel.",
        "ja": "{直径|ちょっけい}は{円|えん}のいちばん{長|なが}い{弦|げん}です。"
+      },
+      {
+       "sv": "Kordan mellan A och B går inte genom medelpunkten.",
+       "ja": "AとBを{結|むす}ぶ{弦|げん}は{中心|ちゅうしん}を{通|とお}りません。"
       }
      ],
      "explanation": {
@@ -390,9 +459,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dra en korda",
+      "den längsta kordan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tangent",
@@ -418,6 +495,10 @@
       {
        "sv": "Tangenten är vinkelrät mot radien.",
        "ja": "{接線|せっせん}は{半径|はんけい}に{垂直|すいちょく}です。"
+      },
+      {
+       "sv": "Linjen rör cirkeln i punkten P, så den är en tangent.",
+       "ja": "その{線|せん}は{点|てん}Pで{円|えん}に{接|せっ}しているので、{接線|せっせん}です。"
       }
      ],
      "labelSv": "geometri",
@@ -432,7 +513,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 3
+     "order": 3,
+     "collocations": [
+      "dra en tangent till cirkeln",
+      "tangenten i punkten A"
+     ]
     },
     {
      "id": "s.tangent.2",
@@ -534,6 +619,10 @@
       {
        "sv": "När man kastar en sten i vattnet bildas koncentriska ringar.",
        "ja": "{水|みず}に{石|いし}を{投|な}げると、{同心円|どうしんえん}の{波紋|はもん}ができます。"
+      },
+      {
+       "sv": "Måltavlan består av fem koncentriska cirklar.",
+       "ja": "その{的|まと}は5つの{同心円|どうしんえん}でできています。"
       }
      ],
      "explanation": {
@@ -546,9 +635,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "koncentriska cirklar",
+      "koncentriska ringar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ellips",
@@ -588,7 +685,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "SO:s språkvetenskapliga betydelse (utelämnade ord) är inte med; den är sällsynt utanför grammatiken."
+   }
   },
   {
    "id": "e.pi",
@@ -609,6 +711,10 @@
       {
        "sv": "Om man tar diametern gånger pi får man hur långt det är runt cirkeln.",
        "ja": "{直径|ちょっけい}に{円周率|えんしゅうりつ}をかけると、{円|えん}のまわりの{長|なが}さがわかります。"
+      },
+      {
+       "sv": "Med pi kan man räkna ut hur lång vägen runt en rund damm är.",
+       "ja": "{円周率|えんしゅうりつ}を{使|つか}えば、{丸|まる}い{池|いけ}のまわりの{長|なが}さを{計算|けいさん}できます。"
       }
      ],
      "explanation": {
@@ -621,9 +727,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "talet pi",
+      "pi gånger diametern"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

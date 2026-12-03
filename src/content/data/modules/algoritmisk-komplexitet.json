@@ -1,11 +1,11 @@
 {
  "id": "m.algoritmisk-komplexitet",
- "contentVersion": 3,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Algoritmisk komplexitet",
  "titleJa": "アルゴリズムの{計算量|けいさんりょう}",
- "descriptionSv": "Algoritmisk komplexitet: algoritm, effektiv, komplexitet, indata, sorteringsalgoritm, körtid, programmerare, uppskatta, genomsnitt, i värsta fall, tidskrävande, exponentiell, superdator, flaskhals, beräkning och lagra.",
- "descriptionJa": "アルゴリズムの{計算量|けいさんりょう}：アルゴリズム、{効率的|こうりつてき}な、{計算量|けいさんりょう}、{入力|にゅうりょく}データ、{並|なら}べ{替|か}えアルゴリズム、{実行時間|じっこうじかん}、プログラマー、{見積|みつ}もる、{平均|へいきん}、{最悪|さいあく}の{場合|ばあい}、{時間|じかん}のかかる、{指数関数的|しすうかんすうてき}な、スーパーコンピューター、ボトルネック、{計算|けいさん}、{保存|ほぞん}する。",
+ "descriptionSv": "Lär dig varför två algoritmer som ger samma svar kan vara olika snabba, hur körtiden växer när indatan blir större och varför vissa problem är för tidskrävande även för en superdator.",
+ "descriptionJa": "{同|おな}じ{答|こた}えを{出|だ}す{二|ふた}つのアルゴリズムでも{速|はや}さが{違|ちが}うのはなぜか、{入力|にゅうりょく}データが{大|おお}きくなると{実行時間|じっこうじかん}がどう{増|ふ}えるか、そしてスーパーコンピューターでも{時間|じかん}がかかりすぎる{問題|もんだい}があるのはなぜかを{学|まな}びます。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Antalet jämförelser är uppskattningar: n² ≈ 100 för n = 10; n · log₂ n ≈ 20 miljoner för n = 1 000 000.",
-   "Antalet rundresor genom 20 städer med fast start och utan hänsyn till riktning är 19!/2 ≈ 6 · 10¹⁶, alltså mer än tio miljoner miljarder (10¹⁶)."
+   {
+    "text": "En metod som jämför alla n saker med alla andra behöver ungefär n² jämförelser, alltså ungefär 100 för n = 10. Bättre sorteringsalgoritmer behöver ungefär n · log₂ n jämförelser, alltså ungefär 20 miljoner för n = 1 000 000.",
+    "source": "Knuth, The Art of Computer Programming, vol. 3; Nationalencyklopedin, uppslaget ”sortering”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Antalet rundresor genom 20 städer med fast start, utan hänsyn till riktning, är 19!/2 ≈ 6 · 10¹⁶, alltså mer än tio miljoner miljarder.",
+    "source": "Uträkning; Encyclopaedia Britannica, ”traveling salesman problem”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Kan du ge ett exempel på en flaskhals på jobbet eller i vardagen?",
    "Vad skulle du vilja att en superdator räknade ut?"
   ]
- }
+ },
+ "standard": 2
 }

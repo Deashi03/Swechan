@@ -1,11 +1,11 @@
 {
  "id": "m.optimeringsproblem",
- "contentVersion": 10,
- "updatedAt": "2026-12-02",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-03",
  "titleSv": "Optimeringsproblem",
  "titleJa": "{最適化|さいてきか}の{問題|もんだい}",
- "descriptionSv": "Optimeringsproblem: stängsel, omkrets, mått, bredd, area, optimal, rimlig, burk, volym, minimera, materialåtgång, kartong, maximera, vinst, intäkt, kostnad och avvägning.",
- "descriptionJa": "{最適化|さいてきか}の{問題|もんだい}：{柵|さく}、{周囲|しゅうい}の{長|なが}さ、{寸法|すんぽう}、{幅|はば}、{面積|めんせき}、{最適|さいてき}な、{妥当|だとう}な、{缶|かん}、{体積|たいせき}、{最小化|さいしょうか}する、{材料|ざいりょう}の{使用量|しようりょう}、ボール{箱|ばこ}、{最大化|さいだいか}する、{利益|りえき}、{収益|しゅうえき}、{費用|ひよう}、{比較検討|ひかくけんとう}。",
+ "descriptionSv": "Lär dig lösa optimeringsproblem: skriva en funktion för till exempel area, materialåtgång eller vinst och hitta det största eller minsta värdet med derivatan.",
+ "descriptionJa": "{最適化|さいてきか}の{問題|もんだい}の{解|と}き{方|かた}を{学|まな}びます。{面積|めんせき}、{材料|ざいりょう}の{使用量|しようりょう}、{利益|りえき}などを{関数|かんすう}で{表|あらわ}し、{微分|びぶん}を{使|つか}って{最大値|さいだいち}や{最小値|さいしょうち}を{見|み}つけます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -93,7 +93,7 @@
    "Anders har en liten gård och 40 meter stängsel. Han vill sätta upp stängslet runt en bit mark åt sina får, och marken ska ha formen av en rektangel. Omkretsen blir alltså 40 meter. Men vilka mått ger störst area?",
    "Om bredden är x meter, blir längden 20 − x meter, och arean blir x · (20 − x). Anders deriverar och ser att derivatan är noll när x = 10. Det optimala området är alltså en kvadrat med sidan 10 meter och arean 100 kvadratmeter. Svaret är rimligt: en lång och smal rektangel får mycket mindre area.",
    "Hans dotter Elin arbetar på en fabrik som gör burkar av plåt. Varje burk ska ha volymen en liter. Fabriken vill minimera materialåtgången, alltså använda så lite plåt som möjligt. Elin räknar ut att den optimala burken är lika hög som den är bred. Burkarna packas sedan i kartonger.",
-   "Fabriken vill också maximera sin vinst. Om priset för en burk är högt, får fabriken en stor intäkt för varje burk, men då köper kunderna färre burkar. Om priset är lågt säljer fabriken många burkar, men kostnaden för varje burk är densamma. Att hitta rätt pris är en avvägning.",
+   "Fabriken vill också maximera sin vinst. Om priset för en burk är högt, får fabriken en stor intäkt för varje burk, men då köper kunderna färre burkar. Om priset är lågt säljer fabriken många burkar, men vinsten på varje burk blir liten, eftersom kostnaden för varje burk är densamma. Att hitta rätt pris är en avvägning.",
    "– Det är samma matematik på gården och på fabriken, säger Elin. Man skriver en funktion, deriverar och letar efter det största eller minsta värdet."
   ],
   "questions": [
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "En rektangel med given omkrets får störst area när den är en kvadrat (omkrets 40 m ger sidan 10 m och arean 100 m²).",
-   "En sluten cylinder med given volym får minst yta när höjden är lika med diametern. Gården och fabriken är påhittade."
+   {
+    "text": "En rektangel med given omkrets får störst area när den är en kvadrat: omkretsen 40 m ger sidan 10 m och arean 100 m².",
+    "source": "Nationalencyklopedin, uppslaget ”optimering”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En sluten cylinder med given volym får minst yta när höjden är lika med diametern.",
+    "source": "Nationalencyklopedin, uppslaget ”optimering”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Vad är en optimal temperatur för dig när du sover?",
    "Har du löst ett optimeringsproblem i skolan? Vad handlade det om?"
   ]
- }
+ },
+ "standard": 2
 }

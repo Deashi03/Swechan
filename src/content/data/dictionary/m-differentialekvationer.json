@@ -17,14 +17,22 @@
     {
      "id": "s.differentialekvation.1",
      "ja": "{微分方程式|びぶんほうていしき}",
-     "defSv": "En ekvation där man söker en okänd funktion y, och där både y och lutningen y′ finns med, till exempel y′ = 2y.",
-     "defJa": "{未知|みち}の{関数|かんすう} y を{求|もと}める{方程式|ほうていしき}で、y とその{傾|かたむ}き y′ の{両方|りょうほう}を{含|ふく}むもの。たとえば y′ = 2y。",
+     "defSv": "En ekvation där man söker en okänd funktion y och där derivatan y′ finns med, till exempel y′ = 2y.",
+     "defJa": "{未知|みち}の{関数|かんすう} y を{求|もと}める{方程式|ほうていしき}で、その{導関数|どうかんすう} y′ を{含|ふく}むもの。たとえば y′ = 2y。",
      "concept": false,
      "examples": [
       {
        "sv": "Differentialekvationen y′ = 0,1y beskriver en befolkning som växer.",
        "ja": "{微分方程式|びぶんほうていしき} y′ = 0.1y は、{増|ふ}えていく{人口|じんこう}を{表|あらわ}しています。"
+      },
+      {
+       "sv": "Hon löste differentialekvationen med hjälp av datorn.",
+       "ja": "{彼女|かのじょ}はコンピューターを{使|つか}って{微分方程式|びぶんほうていしき}を{解|と}きました。"
       }
+     ],
+     "collocations": [
+      "lösa en differentialekvation",
+      "ställa upp en differentialekvation"
      ],
      "explanation": {
       "sv": "En vanlig ekvation har ett tal som lösning, till exempel x = 4. En differentialekvation har i stället en funktion som lösning. Den beskriver ett samband mellan hur stort något är och hur snabbt det ändras. Därför används differentialekvationer i fysik, biologi och ekonomi, till exempel för temperatur, bakterier och pengar på ett konto.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riktningsfält",
@@ -64,7 +76,15 @@
       {
        "sv": "I riktningsfältet kan man se hur lösningarna går.",
        "ja": "{方向場|ほうこうば}を{見|み}ると、{解|かい}がどう{進|すす}むかがわかります。"
+      },
+      {
+       "sv": "Datorn ritade ett riktningsfält för ekvationen.",
+       "ja": "コンピューターがその{方程式|ほうていしき}の{方向場|ほうこうば}をかきました。"
       }
+     ],
+     "collocations": [
+      "rita ett riktningsfält",
+      "i riktningsfältet"
      ],
      "explanation": {
       "sv": "Ett riktningsfält ritar man ofta med en dator eller en grafräknare. Man behöver inte lösa differentialekvationen för att se hur lösningarna ser ut: man följer bara strecken, ungefär som en båt som följer strömmen i vattnet.",
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allmän-lösning",
@@ -104,7 +128,15 @@
       {
        "sv": "Den allmänna lösningen till y′ = 2 är y = 2x + C.",
        "ja": "y′ = 2 の{一般解|いっぱんかい}は y = 2x + C です。"
+      },
+      {
+       "sv": "Den allmänna lösningen ger en hel familj av kurvor.",
+       "ja": "{一般解|いっぱんかい}は、たくさんの{曲線|きょくせん}の{集|あつ}まりを{表|あらわ}します。"
       }
+     ],
+     "collocations": [
+      "den allmänna lösningen till",
+      "bestämma den allmänna lösningen"
      ],
      "explanation": {
       "sv": "Den allmänna lösningen är som en hel familj av kurvor. Varje värde på konstanten C ger en egen kurva. I ett riktningsfält ser man att alla dessa kurvor följer samma streck, men ligger olika högt.",
@@ -118,7 +150,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.partikulär-lösning",
@@ -144,7 +180,15 @@
       {
        "sv": "y = 2x + 3 är en partikulär lösning till y′ = 2.",
        "ja": "y = 2x + 3 は y′ = 2 の{特殊解|とくしゅかい}です。"
+      },
+      {
+       "sv": "Med villkoret y(0) = 3 får man den partikulära lösningen y = 2x + 3.",
+       "ja": "y(0) = 3 という{条件|じょうけん}から、{特殊解|とくしゅかい} y = 2x + 3 が{得|え}られます。"
       }
+     ],
+     "collocations": [
+      "en partikulär lösning till",
+      "bestämma den partikulära lösningen"
      ],
      "explanation": {
       "sv": "Om den allmänna lösningen är en familj av kurvor, är en partikulär lösning en av kurvorna i familjen. Man väljer den med hjälp av ett känt värde, till exempel temperaturen när man börjar mäta. Uttrycket partikulär lösning hör man sällan i vardagen. Det används nästan bara i matematik.",
@@ -158,7 +202,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

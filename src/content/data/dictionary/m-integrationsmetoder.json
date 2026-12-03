@@ -24,11 +24,20 @@
       {
        "sv": "Med substitutionen u = 3x + 1 blir uppgiften enkel.",
        "ja": "u = 3x + 1 と{置換|ちかん}すると、{問題|もんだい}が{簡単|かんたん}になります。"
+      },
+      {
+       "sv": "Efter substitutionen byter man tillbaka u mot x² + 1.",
+       "ja": "{置換|ちかん}のあとで、u を x² + 1 に{戻|もど}します。"
       }
      ],
+     "labelSv": "matematik",
+     "collocations": [
+      "göra en substitution",
+      "med substitutionen u = …"
+     ],
      "explanation": {
-      "sv": "Substitution betyder att man sätter något i stället för något annat. När man integrerar (3x + 1) i kvadrat kan man kalla det som står i parentesen för u. Då blir uppgiften u i kvadrat, som är lätt att integrera. Efteråt byter man tillbaka u mot 3x + 1.",
-      "ja": "「substitution」は、あるものを{別|べつ}のものに{置|お}き{換|か}えることです。(3x + 1)² を{積分|せきぶん}するとき、かっこの{中|なか}を u と{呼|よ}ぶことができます。すると{問題|もんだい}は u² になり、{簡単|かんたん}に{積分|せきぶん}できます。{最後|さいご}に u を 3x + 1 に{戻|もど}します。"
+      "sv": "Substitution betyder att man sätter något i stället för något annat. När man integrerar 2x · (x² + 1)² kan man kalla det som står i parentesen för u. Eftersom 2x är derivatan av x² + 1, blir uppgiften då u i kvadrat, som är lätt att integrera. Efteråt byter man tillbaka u mot x² + 1.",
+      "ja": "「substitution」は、あるものを{別|べつ}のものに{置|お}き{換|か}えることです。2x · (x² + 1)² を{積分|せきぶん}するとき、かっこの{中|なか}を u と{呼|よ}ぶことができます。2x は x² + 1 の{導関数|どうかんすう}なので、{問題|もんだい}は u² になり、{簡単|かんたん}に{積分|せきぶん}できます。{最後|さいご}に u を x² + 1 に{戻|もど}します。"
      },
      "tags": [
       "matematik",
@@ -36,9 +45,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.substitution.2",
+     "ja": "{置|お}き{換|か}え、{代替|だいたい}",
+     "defSv": "Det att man byter ut något mot något annat.",
+     "defJa": "あるものを{別|べつ}のものに{取|と}り{替|か}えること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "På apoteket kan man få ett billigare läkemedel genom substitution.",
+       "ja": "{薬局|やっきょく}では、{代替|だいたい}によって、もっと{安|やす}い{薬|くすり}をもらえることがあります。"
+      }
+     ],
+     "labelSv": "byte",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.partiell-integration",
@@ -64,7 +97,15 @@
       {
        "sv": "Integralen av x gånger sinus x löser man med partiell integration.",
        "ja": "x × sin x の{積分|せきぶん}は{部分積分|ぶぶんせきぶん}で{解|と}きます。"
+      },
+      {
+       "sv": "Partiell integration fungerar bäst när den ena faktorn blir enklare när man deriverar den.",
+       "ja": "{部分積分|ぶぶんせきぶん}は、{片方|かたほう}の{因数|いんすう}が{微分|びぶん}すると{簡単|かんたん}になるときに、いちばんうまくいきます。"
       }
+     ],
+     "collocations": [
+      "använda partiell integration",
+      "integrera partiellt"
      ],
      "explanation": {
       "sv": "Partiell integration använder man när funktionen är en produkt, till exempel x gånger sinus x. Man väljer en faktor som blir enklare när man deriverar den, här x, och en faktor som är lätt att integrera, här sinus x. Namnet kommer av att man bara integrerar en del i taget.",
@@ -78,7 +119,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,7 +24,16 @@
       {
        "sv": "Syre har högre elektronegativitet än väte.",
        "ja": "{酸素|さんそ}は{水素|すいそ}より{電気陰性度|でんきいんせいど}が{高|たか}いです。"
+      },
+      {
+       "sv": "Fluor är det grundämne som har högst elektronegativitet.",
+       "ja": "フッ{素|そ}は{電気陰性度|でんきいんせいど}がいちばん{高|たか}い{元素|げんそ}です。"
       }
+     ],
+     "collocations": [
+      "hög elektronegativitet",
+      "högre elektronegativitet än",
+      "skillnad i elektronegativitet"
      ],
      "explanation": {
       "sv": "Elektronegativitet är ett mått på hur hårt en atom drar i de gemensamma elektronerna i en bindning, ungefär som när två personer drar i samma sak. Om två atomer har lika hög elektronegativitet delar de lika. Om den ena drar hårdare hamnar elektronerna närmare den, och bindningen får en positiv och en negativ sida. Fluor och syre har mycket hög elektronegativitet.",
@@ -38,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.polär",
@@ -63,7 +76,16 @@
       {
        "sv": "Vatten är en polär molekyl.",
        "ja": "{水|みず}は{極性|きょくせい}のある{分子|ぶんし}です。"
+      },
+      {
+       "sv": "Socker löser sig bra i vatten, eftersom sockermolekylerna är polära.",
+       "ja": "{砂糖|さとう}の{分子|ぶんし}は{極性|きょくせい}があるので、{砂糖|さとう}は{水|みず}によく{溶|と}けます。"
       }
+     ],
+     "collocations": [
+      "en polär molekyl",
+      "polära ämnen",
+      "polära bindningar"
      ],
      "explanation": {
       "sv": "En polär molekyl har en positiv och en negativ ände, ungefär som en liten magnet. Det händer när atomerna har olika elektronegativitet och molekylen inte är symmetrisk. Vatten är polärt: syresidan är lite negativ och vätesidan lite positiv. Polära ämnen löser sig ofta i vatten.",
@@ -75,9 +97,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i kemi",
+     "order": 1
+    },
+    {
+     "id": "s.polär.2",
+     "ja": "{正反対|せいはんたい}の、{対極|たいきょく}の",
+     "defSv": "Som är helt olika, som två motsatta sidor.",
+     "defJa": "まったく{違|ちが}っていて、{反対|はんたい}の{両側|りょうがわ}のような。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bröderna är polära motsatser.",
+       "ja": "その{兄弟|きょうだい}は{正反対|せいはんたい}です。"
+      }
+     ],
+     "labelSv": "helt olika",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.opolär",
@@ -102,7 +149,15 @@
       {
        "sv": "Olja består av opolära molekyler.",
        "ja": "{油|あぶら}は{無極性|むきょくせい}の{分子|ぶんし}でできています。"
+      },
+      {
+       "sv": "Koldioxid är opolär, eftersom molekylen är rak och symmetrisk.",
+       "ja": "{二酸化炭素|にさんかたんそ}は{分子|ぶんし}がまっすぐで{対称|たいしょう}なので、{無極性|むきょくせい}です。"
       }
+     ],
+     "collocations": [
+      "en opolär molekyl",
+      "opolära ämnen som olja"
      ],
      "explanation": {
       "sv": "En opolär molekyl har ingen positiv eller negativ ände. Antingen har atomerna nästan samma elektronegativitet, som i olja och bensin, eller så är molekylen så symmetrisk att laddningarna tar ut varandra, som i koldioxid. Opolära ämnen löser sig inte i vatten, men de löser sig i andra opolära ämnen.",
@@ -116,7 +171,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lösa-sig",
@@ -155,9 +214,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "i en vätska",
+     "order": 2
+    },
+    {
+     "id": "s.lösa-sig.2",
+     "ja": "（{問題|もんだい}が）{解決|かいけつ}する、うまくいく",
+     "defSv": "Om ett problem: bli bra till slut.",
+     "defJa": "{問題|もんだい}が、{最後|さいご}にはうまくいく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Oroa dig inte, det löser sig.",
+       "ja": "{心配|しんぱい}しないで。なんとかなるよ。"
+      }
+     ],
+     "labelSv": "ordna sig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.blanda-sig",
@@ -196,9 +280,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "om vätskor",
+     "order": 1
+    },
+    {
+     "id": "s.blanda-sig.2",
+     "ja": "（{人々|ひとびと}の{中|なか}に）{交|ま}じる",
+     "defSv": "Gå in bland andra människor och vara tillsammans med dem.",
+     "defJa": "ほかの{人|ひと}たちの{中|なか}に{入|はい}って、{一緒|いっしょ}に{過|す}ごす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter talet blandade hon sig med gästerna.",
+       "ja": "スピーチのあと、{彼女|かのじょ}は{客|きゃく}たちの{中|なか}に{交|ま}じりました。"
+      }
+     ],
+     "labelSv": "med människor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "note": "blanda sig i (lägga sig i) är ett eget uttryck."
+   }
   },
   {
    "id": "e.fettlöslig",
@@ -223,7 +333,15 @@
       {
        "sv": "Vitamin D är fettlösligt.",
        "ja": "ビタミンDは{脂溶性|しようせい}です。"
+      },
+      {
+       "sv": "Vitamin A, D, E och K är fettlösliga.",
+       "ja": "ビタミンA、D、E、Kは{脂溶性|しようせい}です。"
       }
+     ],
+     "collocations": [
+      "fettlösliga vitaminer",
+      "fettlösliga ämnen"
      ],
      "explanation": {
       "sv": "Ett fettlösligt ämne är opolärt och löser sig i fett och olja, men inte i vatten. Vitamin A, D, E och K är fettlösliga, och därför är det bra att äta dem tillsammans med lite fett. Motsatsen är ämnen som löser sig i vatten, som vitamin C och socker.",
@@ -237,7 +355,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vattenavstötande",
@@ -263,7 +385,15 @@
       {
        "sv": "Regnjackan är vattenavstötande.",
        "ja": "このレインジャケットは{水|みず}をはじきます。"
+      },
+      {
+       "sv": "Fåglarnas fjädrar är vattenavstötande.",
+       "ja": "{鳥|とり}の{羽|はね}は{水|みず}をはじきます。"
       }
+     ],
+     "collocations": [
+      "en vattenavstötande jacka",
+      "en vattenavstötande yta"
      ],
      "explanation": {
       "sv": "Ett vattenavstötande material släpper inte in vatten. Vattnet bildar runda droppar på ytan och rinner av. Ofta har materialet en yta av opolära ämnen, som fett eller olja, som vattenmolekylerna inte dras till. Fåglarnas fjädrar och många jackor är vattenavstötande.",
@@ -277,7 +407,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vattenstråle",
@@ -313,7 +447,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

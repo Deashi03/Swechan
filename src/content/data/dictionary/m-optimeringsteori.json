@@ -24,6 +24,10 @@
       {
        "sv": "Målfunktionen visar hela kostnaden för transporterna.",
        "ja": "{目的関数|もくてきかんすう}は{輸送|ゆそう}にかかる{費用|ひよう}の{合計|ごうけい}を{表|あらわ}します。"
+      },
+      {
+       "sv": "Programmet letar efter det minsta värdet på målfunktionen.",
+       "ja": "プログラムは、{目的関数|もくてきかんすう}がいちばん{小|ちい}さくなる{値|あたい}を{探|さが}します。"
       }
      ],
      "explanation": {
@@ -36,9 +40,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "maximera målfunktionen",
+      "minimera målfunktionen",
+      "målfunktionens värde"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bivillkor",
@@ -64,6 +77,10 @@
       {
        "sv": "Ett bivillkor är att lastbilen inte får väga mer än 12 ton.",
        "ja": "トラックの{重|おも}さが12トンを{超|こ}えてはいけない、というのが{制約条件|せいやくじょうけん}の{一|ひと}つです。"
+      },
+      {
+       "sv": "Lösningen måste uppfylla alla bivillkor.",
+       "ja": "{解|かい}は、すべての{制約条件|せいやくじょうけん}を{満|み}たさなければなりません。"
       }
      ],
      "explanation": {
@@ -76,9 +93,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "uppfylla ett bivillkor",
+      "under bivillkoret att"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kapacitet",
@@ -104,6 +129,10 @@
       {
        "sv": "Vägen har en kapacitet på 2 000 bilar i timmen.",
        "ja": "その{道路|どうろ}は1{時間|じかん}に2,000{台|だい}の{車|くるま}を{通|とお}すことができます。"
+      },
+      {
+       "sv": "Sjukhuset arbetar redan med full kapacitet.",
+       "ja": "その{病院|びょういん}は、すでに{能力|のうりょく}いっぱいで{稼働|かどう}しています。"
       }
      ],
      "explanation": {
@@ -116,9 +145,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha en kapacitet på",
+      "full kapacitet",
+      "inte ha kapacitet att"
+     ],
+     "labelSv": "hur mycket",
+     "order": 1
+    },
+    {
+     "id": "s.kapacitet.2",
+     "ja": "（{分野|ぶんや}の）{第一人者|だいいちにんしゃ}、{実力者|じつりょくしゃ}",
+     "defSv": "En person som är mycket duktig på något.",
+     "defJa": "{何|なに}かがとても{得意|とくい}な{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en stor kapacitet inom sitt område.",
+       "ja": "{彼女|かのじょ}は{自分|じぶん}の{分野|ぶんや}の{第一人者|だいいちにんしゃ}です。"
+      }
+     ],
+     "labelSv": "duktig person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.linjärprogrammering",
@@ -144,11 +203,15 @@
       {
        "sv": "Flygbolaget använder linjärprogrammering för att planera sina flyg.",
        "ja": "その{航空会社|こうくうがいしゃ}は{線形計画法|せんけいけいかくほう}を{使|つか}ってフライトを{計画|けいかく}しています。"
+      },
+      {
+       "sv": "Med linjärprogrammering kan fabriken räkna ut hur mycket den ska tillverka av varje vara.",
+       "ja": "{線形計画法|せんけいけいかくほう}を{使|つか}えば、{工場|こうじょう}はそれぞれの{製品|せいひん}をどれだけ{作|つく}るべきかを{計算|けいさん}できます。"
       }
      ],
      "explanation": {
-      "sv": "Linjärprogrammering utvecklades under och efter andra världskriget, för att planera transporter och resurser. Bivillkoren bildar ett område i ett diagram, och den bästa lösningen finns alltid i ett av områdets hörn. Namnet kommer från ett ord för planering och har inget med datorprogram att göra.",
-      "ja": "{線形計画法|せんけいけいかくほう}は、{第二次世界大戦中|だいにじせかいたいせんちゅう}からその{後|ご}にかけて、{輸送|ゆそう}や{資源|しげん}の{計画|けいかく}のために{発展|はってん}しました。{制約条件|せいやくじょうけん}はグラフ{上|じょう}に{一|ひと}つの{領域|りょういき}を{作|つく}り、{最適|さいてき}な{解|かい}は{必|かなら}ずその{領域|りょういき}の{角|かど}のどれかにあります。ここでの「programmering」は「{計画|けいかく}」という{意味|いみ}で、コンピューターのプログラムを{書|か}くことではありません。"
+      "sv": "Linjärprogrammering utvecklades under och efter andra världskriget, för att planera transporter och resurser. Bivillkoren bildar ett område i ett diagram, och om det finns en bästa lösning, finns det alltid en sådan i ett av områdets hörn. Namnet kommer från ett ord för planering och har inget med datorprogram att göra.",
+      "ja": "{線形計画法|せんけいけいかくほう}は、{第二次世界大戦中|だいにじせかいたいせんちゅう}からその{後|ご}にかけて、{輸送|ゆそう}や{資源|しげん}の{計画|けいかく}のために{発展|はってん}しました。{制約条件|せいやくじょうけん}はグラフ{上|じょう}に{一|ひと}つの{領域|りょういき}を{作|つく}り、{最適|さいてき}な{解|かい}があれば、その{領域|りょういき}の{角|かど}のどれかに{必|かなら}ず{一|ひと}つはあります。ここでの「programmering」は「{計画|けいかく}」という{意味|いみ}で、コンピューターのプログラムを{書|か}くことではありません。"
      },
      "tags": [
       "matematik",
@@ -156,9 +219,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lösa ett problem med linjärprogrammering"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.schemaläggning",
@@ -184,6 +254,10 @@
       {
        "sv": "Schemaläggningen för personalen tar flera timmar varje vecka.",
        "ja": "{職員|しょくいん}の{勤務表|きんむひょう}づくりには{毎週|まいしゅう}{何時間|なんじかん}もかかります。"
+      },
+      {
+       "sv": "Hon har ansvar för schemaläggningen på sjukhuset.",
+       "ja": "{彼女|かのじょ}は{病院|びょういん}の{勤務表|きんむひょう}づくりを{担当|たんとう}しています。"
       }
      ],
      "explanation": {
@@ -196,9 +270,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "schemaläggning av personal",
+      "sköta schemaläggningen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ruttplanering",
@@ -224,6 +306,10 @@
       {
        "sv": "Tack vare bättre ruttplanering kör bilarna kortare sträckor.",
        "ja": "ルート{計画|けいかく}がよくなったおかげで、{車|くるま}の{走行距離|そうこうきょり}が{短|みじか}くなりました。"
+      },
+      {
+       "sv": "Förut gjorde man ruttplaneringen för hand.",
+       "ja": "{以前|いぜん}は、ルート{計画|けいかく}を{手作業|てさぎょう}で{行|おこな}っていました。"
       }
      ],
      "explanation": {
@@ -236,9 +322,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bättre ruttplanering",
+      "ett program för ruttplanering"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

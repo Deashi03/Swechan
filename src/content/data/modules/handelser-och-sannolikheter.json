@@ -1,11 +1,11 @@
 {
  "id": "m.handelser-och-sannolikheter",
- "contentVersion": 6,
- "updatedAt": "2026-12-02",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-03",
  "titleSv": "Händelser och sannolikheter",
  "titleJa": "{事象|じしょう}と{確率|かくりつ}",
- "descriptionSv": "Händelser och sannolikheter: händelse, sannolikhet, komplementhändelse, inträffa, bråkform, decimalform, procent, andel, osannolik, trolig, femtio-femtio, risk, väderprognos, mynt, relativ frekvens och de stora talens lag.",
- "descriptionJa": "{事象|じしょう}と{確率|かくりつ}：{事象|じしょう}、{確率|かくりつ}、{余事象|よじしょう}、{起|お}こる、{分数|ぶんすう}の{形|かたち}、{小数|しょうすう}の{形|かたち}、パーセント、{割合|わりあい}、ありそうもない、ありそうな、{五分五分|ごぶごぶ}で、リスク、{天気予報|てんきよほう}、{硬貨|こうか}、{相対度数|そうたいどすう}、{大数|たいすう}の{法則|ほうそく}。",
+ "descriptionSv": "Lär dig vad en händelse och dess komplementhändelse är, hur man skriver sannolikheter i bråkform, decimalform och procent, och hur de stora talens lag förklarar relativ frekvens.",
+ "descriptionJa": "{事象|じしょう}と{余事象|よじしょう}とは{何|なに}か、{確率|かくりつ}を{分数|ぶんすう}・{小数|しょうすう}・パーセントでどう{書|か}くかを{学|まな}び、{大数|たいすう}の{法則|ほうそく}で{相対度数|そうたいどすう}のしくみを{理解|りかい}します。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
@@ -89,7 +89,7 @@
    "Väderprognosen i Kenjis mobil säger: ”70 % risk för regn”. Vad betyder det egentligen? Sannolikheten är ett tal mellan 0 och 1. Man kan skriva den i bråkform, i decimalform eller i procent. Här är sannolikheten 0,7.",
    "Händelsen ”det regnar” är alltså ganska trolig. Komplementhändelsen är ”det regnar inte”. Den har sannolikheten 1 minus 0,7, alltså 0,3 eller 30 procent. Det är inte omöjligt att det blir sol, men det är mindre troligt.",
    "Kenjis kollega Lina tar fram ett mynt. – När man singlar slant är chansen femtio-femtio, säger hon. Händelsen ”krona” har sannolikheten en halv. Att få tio krona i rad är däremot mycket osannolikt, men det kan inträffa.",
-   "Lina berättar att hon en gång singlade slant hundra gånger på en lektion. Andelen krona blev 46 procent. Det är den relativa frekvensen. Ju fler gånger man kastar, desto närmare 50 procent kommer man. Det kallas de stora talens lag.",
+   "Lina berättar att hon en gång singlade slant hundra gånger på en lektion. Andelen krona blev 46 procent. Det är den relativa frekvensen. Ju fler gånger man kastar, desto närmare 50 procent hamnar andelen oftast. Det kallas de stora talens lag.",
    "Kenji tittar ut. Himlen är grå. Han tar med sig ett paraply. – Sjuttio procent är ganska mycket, säger han. På eftermiddagen skiner solen. Ibland händer det som är mindre troligt."
   ],
   "questions": [
@@ -158,7 +158,24 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen. Matematiken är kontrollerad: P(inte A) = 1 − P(A), så 70 % risk för regn ger 30 % för uppehåll; de stora talens lag gäller den relativa frekvensen i många försök, inte enskilda kast."
+   {
+    "text": "Sannolikheten för komplementhändelsen är 1 minus sannolikheten för händelsen, så 70 % risk för regn ger 30 % chans för uppehåll.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "De stora talens lag gäller den relativa frekvensen i många försök, inte utfallet i ett enskilt försök.",
+    "source": "Nationalencyklopedin, uppslaget ”de stora talens lag”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sannolikheten att få krona tio gånger i rad med ett vanligt mynt är 1/1 024.",
+    "source": "Kontrollräkning (ren matematik)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +186,6 @@
    "När säger du att något är femtio-femtio?",
    "Hur skriver man sannolikheter på japanska väderprognoser?"
   ]
- }
+ },
+ "standard": 2
 }

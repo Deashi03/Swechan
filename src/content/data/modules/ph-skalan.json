@@ -1,11 +1,11 @@
 {
  "id": "m.ph-skalan",
- "contentVersion": 2,
- "updatedAt": "2026-11-27",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "pH-skalan",
  "titleJa": "pHスケール",
- "descriptionSv": "pH-skalan: pH-värde, sur, neutral, basisk, indikator, lackmuspapper, rödkål, pH-mätare, destillerat vatten, läskedryck, magsyra, regnvatten, surt regn, försurning, tandemalj och karies.",
- "descriptionJa": "pHスケール：pH{値|ち}、{酸性|さんせい}の、{中性|ちゅうせい}の、{塩基性|えんきせい}の、{指示薬|しじやく}、リトマス{紙|し}、{赤|あか}キャベツ、pHメーター、{蒸留水|じょうりゅうすい}、ソフトドリンク、{胃酸|いさん}、{雨水|あまみず}、{酸性雨|さんせいう}、{酸性化|さんせいか}、{歯|は}のエナメル{質|しつ}、{虫歯|むしば}。",
+ "descriptionSv": "Lär dig hur pH-skalan visar om något är surt, neutralt eller basiskt, hur man mäter pH med en indikator och varför sura drycker och surt regn är ett problem.",
+ "descriptionJa": "pHスケールで{酸性|さんせい}・{中性|ちゅうせい}・{塩基性|えんきせい}をどう{表|あらわ}すか、{指示薬|しじやく}でpHを{調|しら}べる{方法|ほうほう}、そして{酸性|さんせい}の{飲|の}み{物|もの}や{酸性雨|さんせいう}がなぜ{問題|もんだい}なのかを{学|まな}びます。",
  "categoryId": "R06-A04-T04",
  "tags": [
   "kemi",
@@ -86,10 +86,10 @@
  "reading": {
   "titleSv": "Rödkål i köket",
   "paragraphs": [
-   "Mats är lärare i kemi. En kväll gör han ett försök i köket med sin dotter Klara. – Vi ska ta reda på hur sura olika saker är, säger han. Det mäter man med ett tal mellan 0 och 14. Ett pH-värde under 7 är surt, 7 är neutralt och över 7 är basiskt.",
+   "Mats är lärare i kemi. En kväll gör han ett försök i köket med sin dotter Klara. – Vi ska ta reda på hur sura olika saker är, säger han. Det anger man med pH-värdet, ett tal som oftast ligger mellan 0 och 14. Ett pH-värde under 7 är surt, 7 är neutralt och över 7 är basiskt.",
    "Mats har inget lackmuspapper hemma, men han har en rödkål. Han kokar bladen i vatten. Saften blir lila. – Rödkålssaft är en indikator, förklarar han. Den får olika färger i sura och basiska lösningar.",
    "Klara häller saften i sex glas. I det första har hon destillerat vatten, och saften förblir lila. Med vinäger blir den röd, och med citronsaft också. Med tvål blir den grön och med tvättsoda gulgrön. – Vinäger är surt och tvål är basiskt, säger Klara.",
-   "Sedan prövar de en läskedryck. Saften blir röd. – Läsk har ett pH-värde på ungefär 3, säger Mats. Syran löser upp tandemaljen, och då får bakterierna lättare att ge karies. Magsyra är ännu surare, den har pH-värdet 1 eller 2.",
+   "Sedan prövar de en läskedryck. Saften blir röd. – Läsk har ett pH-värde på ungefär 3, säger Mats. Syran löser upp tandemaljen, och då har bakterierna lättare att orsaka karies. Magsyra är ännu surare, den har pH-värdet 1 eller 2.",
    "Till sist berättar Mats om naturen. Regnvatten är alltid lite surt. Men förr kom det mycket surt regn från fabriker, och försurning gjorde att fisk dog i många sjöar. I skolan har de en pH-mätare som visar pH-värdet med siffror. – Men rödkål är roligare, säger Klara."
   ],
   "questions": [
@@ -158,10 +158,30 @@
    }
   ],
   "factSources": [
-   "pH-skalan går i vardagsbruk från 0 till 14; under 7 är surt, 7 är neutralt (rent vatten vid 25 °C) och över 7 är basiskt.",
-   "Rödkålssaft är lila i neutral lösning, röd–rosa i sur och grön–gul i basisk lösning; lackmus blir rött i sur och blått i basisk lösning.",
-   "Ungefärliga pH-värden: magsyra 1–2, citronsaft cirka 2, cola cirka 2,5–3, kaffe cirka 5, rent regnvatten cirka 5,6 (koldioxid), tvål cirka 9–10.",
-   "Surt regn orsakade försurning av många svenska sjöar under 1900-talet, med fiskdöd som följd; sjöarna kalkas sedan 1970–80-talet."
+   {
+    "text": "pH-skalan går i vardagsbruk från 0 till 14. Under 7 är surt, 7 är neutralt (rent vatten vid 25 °C) och över 7 är basiskt.",
+    "source": "Nationalencyklopedin, uppslaget ”pH”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Rödkålssaft är lila i neutral lösning, röd till rosa i sur lösning och grön till gul i basisk lösning. Lackmus blir rött i sur och blått i basisk lösning.",
+    "source": "Nationalencyklopedin, uppslaget ”indikator” och ”lackmus”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ungefärliga pH-värden: magsyra 1–2, citronsaft cirka 2, cola och annan läsk cirka 2,5–3,5, kaffe cirka 5, rent regnvatten cirka 5,6 (på grund av koldioxid) och tvål cirka 9–10.",
+    "source": "Nationalencyklopedin, uppslaget ”pH”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Surt regn gjorde många svenska sjöar sura under 1900-talet, och fisk dog. Sedan 1970-talet kalkas sjöar och vattendrag för att motverka försurningen.",
+    "source": "Naturvårdsverket; Havs- och vattenmyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +192,6 @@
    "Hur skyddar du tandemaljen?",
    "Finns det problem med surt regn eller försurning i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

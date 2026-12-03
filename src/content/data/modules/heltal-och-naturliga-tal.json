@@ -1,11 +1,11 @@
 {
  "id": "m.heltal-och-naturliga-tal",
- "contentVersion": 2,
+ "contentVersion": 3,
  "updatedAt": "2026-12-02",
  "titleSv": "Heltal och naturliga tal",
  "titleJa": "{整数|せいすう}と{自然数|しぜんすう}",
- "descriptionSv": "Heltal och naturliga tal: tal, heltal, naturligt tal, nolla, ordningstal, grundtal, ental, tiotal, hundratal, tusental, positionssystem, ensiffrig, tvåsiffrig, talföljd, oändlig, romersk siffra och räkna baklänges.",
- "descriptionJa": "{整数|せいすう}と{自然数|しぜんすう}：{数|かず}、{整数|せいすう}、{自然数|しぜんすう}、ゼロ、{序数|じょすう}、{基数|きすう}、{一|いち}の{位|くらい}、{十|じゅう}の{位|くらい}、{百|ひゃく}の{位|くらい}、{千|せん}の{位|くらい}、{位取|くらいど}り{記数法|きすうほう}、1{桁|けた}の、2{桁|けた}の、{数列|すうれつ}、{無限|むげん}の、ローマ{数字|すうじ}、カウントダウンする。",
+ "descriptionSv": "Lär dig skilja på heltal och naturliga tal, läsa ett tal efter ental, tiotal, hundratal och tusental och förstå varför vårt sätt att skriva tal är ett positionssystem, till skillnad från romerska siffror.",
+ "descriptionJa": "{整数|せいすう}と{自然数|しぜんすう}の{違|ちが}いを{学|まな}び、{数|かず}を{一|いち}・{十|じゅう}・{百|ひゃく}・{千|せん}の{位|くらい}に{分|わ}けて{読|よ}めるようになります。また、ローマ{数字|すうじ}とちがって、{私|わたし}たちの{数|かず}の{書|か}き{方|かた}がなぜ{位取|くらいど}り{記数法|きすうほう}なのかを{理解|りかい}します。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Skolverket, kursplan och kommentarmaterial i matematik: i svensk skola räknas 0 till de naturliga talen (i japansk skola börjar 自然数 normalt på 1).",
-   "Romerska siffror har inget tecken för noll och är inte ett positionssystem."
+   {
+    "text": "I svensk skola räknas 0 till de naturliga talen; i japansk skola börjar de naturliga talen (shizensū) på 1.",
+    "source": "Svensk standard SS-ISO 80000-2 (ℕ = {0, 1, 2, …}); Skolverket, kommentarmaterial till kursplanen i matematik; Japans utbildningsministerium (MEXT), läroplanen i matematik",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Romerska siffror har inget tecken för noll och är inte ett positionssystem.",
+    "source": "Nationalencyklopedin, uppslaget ”romerska siffror”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Hur säger man stora tal på japanska och på svenska?",
    "När räknar man baklänges?"
   ]
- }
+ },
+ "standard": 2
 }

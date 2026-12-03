@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ekvation",
@@ -68,9 +72,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "usageNote": {
+      "sv": "Få ekvationen att gå ihop betyder i vardagen att få tid eller pengar att räcka till allt.",
+      "ja": "「få ekvationen att gå ihop」は、{日常|にちじょう}では{時間|じかん}やお{金|かね}をうまくやりくりするという{意味|いみ}です。"
+     },
+     "explanation": {
+      "sv": "En ekvation har ett likhetstecken, och båda sidorna är lika mycket värda. I en ekvation finns ett tal som man inte vet, till exempel x i x + 3 = 7. Att lösa ekvationen är att ta reda på vad x är.",
+      "ja": "{方程式|ほうていしき}には{等号|とうごう}があり、{両側|りょうがわ}は{等|ひと}しい{値|あたい}です。{方程式|ほうていしき}には、x + 3 = 7のxのように、わからない{数|かず}があります。{方程式|ほうていしき}を{解|と}くとは、xが{何|なに}かを{見|み}つけることです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "Den bildliga användningen (få ekvationen att gå ihop) står i usageNote."
+   }
   },
   {
    "id": "e.vänsterled",
@@ -96,6 +113,10 @@
       {
        "sv": "I ekvationen 2x + 1 = 9 är vänsterledet 2x + 1.",
        "ja": "2x + 1 = 9という{方程式|ほうていしき}の{左辺|さへん}は2x + 1です。"
+      },
+      {
+       "sv": "Nu står bara x kvar i vänsterledet.",
+       "ja": "これで{左辺|さへん}にはxだけが{残|のこ}っています。"
       }
      ],
      "explanation": {
@@ -108,9 +129,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i vänsterledet",
+      "vänsterledet och högerledet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.högerled",
@@ -136,6 +165,10 @@
       {
        "sv": "I ekvationen 2x + 1 = 9 är högerledet 9.",
        "ja": "2x + 1 = 9という{方程式|ほうていしき}の{右辺|うへん}は9です。"
+      },
+      {
+       "sv": "Efter första steget står talet 440 i högerledet.",
+       "ja": "{最初|さいしょ}のステップのあと、{右辺|うへん}には440があります。"
       }
      ],
      "explanation": {
@@ -148,9 +181,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i högerledet",
+      "flytta till högerledet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lösa",
@@ -241,6 +282,10 @@
       {
        "sv": "I ekvationen x + 4 = 10 är x den obekanta.",
        "ja": "x + 4 = 10という{方程式|ほうていしき}では、xが{未知数|みちすう}です。"
+      },
+      {
+       "sv": "En ekvation med två obekanta är svårare att lösa.",
+       "ja": "{未知数|みちすう}が{二|ふた}つある{方程式|ほうていしき}は、{解|と}くのがもっと{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -253,9 +298,19 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "den obekanta",
+      "en ekvation med en obekant",
+      "två obekanta"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "note": "Adjektivet obekant (okänd) förklaras i explanation; i modulerna används bara substantivet."
+   }
   },
   {
    "id": "e.i-båda-leden",
@@ -276,6 +331,10 @@
       {
        "sv": "Ta bort 3 i båda leden.",
        "ja": "{両辺|りょうへん}から3をひきなさい。"
+      },
+      {
+       "sv": "Om du delar med 2 i båda leden, får du x = 6.",
+       "ja": "{両辺|りょうへん}を2で{割|わ}ると、x = 6になります。"
       }
      ],
      "explanation": {
@@ -288,9 +347,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "dela i båda leden",
+      "ta bort lika mycket i båda leden"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flytta-över",
@@ -318,6 +385,10 @@
       {
        "sv": "Flytta över 5 till högerledet: x + 5 = 9 blir x = 9 − 5.",
        "ja": "5を{右辺|うへん}に{移項|いこう}しなさい：x + 5 = 9はx = 9 − 5になります。"
+      },
+      {
+       "sv": "När du flyttar över −4 till andra sidan, blir det +4.",
+       "ja": "−4を{反対側|はんたいがわ}に{移項|いこう}すると、+4になります。"
       }
      ],
      "explanation": {
@@ -334,9 +405,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "flytta över en term",
+      "flytta över till högerledet"
+     ],
+     "order": 2,
+     "labelSv": "i matematik"
+    },
+    {
+     "id": "s.flytta-över.2",
+     "ja": "（お{金|かね}などを）{移|うつ}す",
+     "defSv": "Föra något från ett ställe till ett annat, till exempel pengar.",
+     "defJa": "お{金|かね}などを、ある{場所|ばしょ}から{別|べつ}の{場所|ばしょ}へ{移|うつ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag flyttade över 500 kronor till mitt sparkonto.",
+       "ja": "500クローナを{貯金口座|ちょきんこうざ}に{移|うつ}しました。"
+      }
+     ],
+     "labelSv": "till ett annat ställe",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
