@@ -27,13 +27,18 @@
       }
      ],
      "labelSv": "rådgivare",
+     "explanation": {
+      "sv": "En mentor är ofta äldre eller har arbetat längre, och träffar den nya regelbundet. En mentor ger råd men bestämmer inte.",
+      "ja": "メンターは{年上|としうえ}だったり{長|なが}く{働|はたら}いていたりすることが{多|おお}く、{新|あたら}しい{人|ひと}と{定期的|ていきてき}に{会|あ}います。{助言|じょげん}はしますが、{決|き}めるのは{本人|ほんにん}です。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.mentor.2",
@@ -53,9 +58,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.erfaren",
@@ -84,6 +94,10 @@
        "ja": "{彼女|かのじょ}は{経験豊富|けいけんほうふ}な{先生|せんせい}です。"
       }
      ],
+     "explanation": {
+      "sv": "En erfaren person har gjort något i många år och vet hur man gör. Den som är ny på något är inte erfaren än.",
+      "ja": "「erfaren」な{人|ひと}は、{何|なに}かを{長|なが}い{年月|ねんげつ}やってきて、やり{方|かた}を{知|し}っています。{始|はじ}めたばかりの{人|ひと}はまだ「erfaren」ではありません。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
@@ -92,7 +106,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.oerfaren",
@@ -125,6 +143,10 @@
        "relation": "antonym"
       }
      ],
+     "explanation": {
+      "sv": "Den som är oerfaren har inte gjort något så många gånger och kan göra misstag. Det är inget fel, för alla är oerfarna i början.",
+      "ja": "「oerfaren」な{人|ひと}は、{何|なに}かをあまりやったことがなく、{間違|まちが}えることもあります。だれでも{最初|さいしょ}はそうなので、{悪|わる}いことではありません。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
@@ -133,7 +155,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lära-ut",
@@ -170,6 +196,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Lära ut betyder att man ger sin kunskap till andra, till exempel som lärare eller kollega. Man lär ut något till någon.",
+      "ja": "「lära ut」は、{先生|せんせい}や{同僚|どうりょう}として、{自分|じぶん}の{知識|ちしき}をほかの{人|ひと}に{伝|つた}えることです。「lära ut 〜 till 〜」と{言|い}います。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
@@ -178,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dela-med-sig-av",
@@ -210,6 +244,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "explanation": {
+      "sv": "Man delar med sig av något när man låter andra få en del av det man har. Det kan vara mat, men också tid, idéer eller erfarenheter.",
+      "ja": "{自分|じぶん}が{持|も}っているものの{一部|いちぶ}をほかの{人|ひと}にあげることです。{食|た}べ{物|もの}だけでなく、{時間|じかん}やアイデア、{経験|けいけん}にも{使|つか}います。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
@@ -218,7 +256,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mentorskap",
@@ -244,12 +286,21 @@
       {
        "sv": "Företaget har mentorskap för alla som är nya.",
        "ja": "その{会社|かいしゃ}には、{新|あたら}しく{入|はい}った{人|ひと}{全員|ぜんいん}のためのメンター{制度|せいど}があります。"
+      },
+      {
+       "sv": "Under sitt mentorskap lärde hon sig mycket om arbetslivet.",
+       "ja": "メンターの{指導|しどう}を{受|う}けている{間|あいだ}に、{彼女|かのじょ}は{仕事|しごと}の{世界|せかい}について{多|おお}くを{学|まな}びました。"
       }
      ],
      "explanation": {
       "sv": "Mentorskap betyder att en person med mycket erfarenhet träffar en person som är ny inom ett område, ofta en gång i månaden under ett år. De pratar om utmaningar, val och mål. På många svenska arbetsplatser, och för personer som är nya i Sverige, finns det mentorskap. Tanken är att båda ska lära sig av varandra.",
       "ja": "「mentorskap（メンター{制度|せいど}）」は、{経験|けいけん}の{豊富|ほうふ}な{人|ひと}が、その{分野|ぶんや}に{新|あたら}しく{入|はい}った{人|ひと}と、たとえば1{年間|ねんかん}{月|つき}に1{回|かい}{会|あ}うことです。{課題|かだい}・{選択|せんたく}・{目標|もくひょう}について{話|はな}し{合|あ}います。スウェーデンの{多|おお}くの{職場|しょくば}や、スウェーデンに{来|き}たばかりの{人|ひと}のためのメンター{制度|せいど}があります。お{互|たが}いに{学|まな}び{合|あ}うという{考|かんが}え{方|かた}です。"
      },
+     "collocations": [
+      "få ett mentorskap",
+      "ett mentorskap för nyanlända",
+      "gå in i ett mentorskap"
+     ],
      "tags": [
       "lärande",
       "mentorskap"
@@ -258,7 +309,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.adept",
@@ -284,12 +339,20 @@
       {
        "sv": "Varje mentor har två adepter.",
        "ja": "メンターはそれぞれ2{人|ふたり}のメンティーを{担当|たんとう}しています。"
+      },
+      {
+       "sv": "Hans adept har nu fått ett eget företag.",
+       "ja": "{彼|かれ}の{指導|しどう}を{受|う}けた{人|ひと}は、{今|いま}では{自分|じぶん}の{会社|かいしゃ}を{持|も}っています。"
       }
      ],
      "explanation": {
       "sv": "En adept är den som har en mentor och lär sig av hen. Ordet används i Sverige när arbetsplatser, föreningar och universitet har mentorskap. Förr betydde adept en elev till en känd lärare. Ordet är inte så vanligt när man pratar med vänner, men det är vanligt på arbetsplatser.",
       "ja": "「adept」は、メンターがついていて、その{人|ひと}から{学|まな}ぶ{人|ひと}です。スウェーデンでは、{職場|しょくば}・{団体|だんたい}・{大学|だいがく}などのメンター{制度|せいど}でこの{言葉|ことば}が{使|つか}われます。{昔|むかし}は、{有名|ゆうめい}な{師|し}につく{弟子|でし}という{意味|いみ}でした。{友達|ともだち}との{会話|かいわ}ではあまり{使|つか}いませんが、{職場|しょくば}ではよく{使|つか}われます。"
      },
+     "collocations": [
+      "mentor och adept",
+      "ta sig an en adept"
+     ],
      "tags": [
       "lärande",
       "mentorskap"
@@ -298,7 +361,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lärling",
@@ -334,7 +401,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.handledare",
@@ -360,6 +431,10 @@
       {
        "sv": "Min handledare läser allt jag skriver.",
        "ja": "{指導|しどう}の{先生|せんせい}は、{私|わたし}が{書|か}いたものを{全部|ぜんぶ}{読|よ}んでくれます。"
+      },
+      {
+       "sv": "Hon har varit handledare för många nya sjuksköterskor.",
+       "ja": "{彼女|かのじょ}はたくさんの{新人|しんじん}{看護師|かんごし}の{指導者|しどうしゃ}をしてきました。"
       }
      ],
      "explanation": {
@@ -372,9 +447,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha en handledare",
+      "en handledare på jobbet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.handleda",
@@ -401,6 +484,10 @@
       {
        "sv": "Hon handleder två nya sjuksköterskor.",
        "ja": "{彼女|かのじょ}は{新人|しんじん}の{看護師|かんごし}2{人|ふたり}を{指導|しどう}しています。"
+      },
+      {
+       "sv": "Han handleder nya kollegor på jobbet.",
+       "ja": "{彼|かれ}は{職場|しょくば}で{新|あたら}しい{同僚|どうりょう}を{指導|しどう}しています。"
       }
      ],
      "explanation": {
@@ -411,6 +498,10 @@
       "subject": "Hon",
       "complement": "honom"
      },
+     "collocations": [
+      "handleda studenter",
+      "handleda någon i något"
+     ],
      "tags": [
       "lärande",
       "mentorskap"
@@ -419,7 +510,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vägleda",
@@ -446,6 +541,10 @@
       {
        "sv": "Hennes mentor vägledde henne under det första året.",
        "ja": "{彼女|かのじょ}のメンターは、{最初|さいしょ}の1{年|ねん}の{間|あいだ}{彼女|かのじょ}を{導|みちび}きました。"
+      },
+      {
+       "sv": "Läraren vägledde henne när hon skulle välja skola.",
+       "ja": "{学校|がっこう}を{選|えら}ぶとき、{先生|せんせい}が{彼女|かのじょ}を{導|みちび}きました。"
       }
      ],
      "explanation": {
@@ -456,6 +555,21 @@
       "subject": "Hon",
       "complement": "honom"
      },
+     "usageNote": {
+      "sv": "Vägleda är ett verb. Den som vägleder bestämmer inte åt den andra.",
+      "ja": "「vägleda」は{動詞|どうし}です。{導|みちび}く{人|ひと}は、{相手|あいて}の{代|か}わりに{決|き}めたりはしません。"
+     },
+     "collocations": [
+      "vägleda någon i ett val",
+      "vägleda unga"
+     ],
+     "register": "formal",
+     "synonyms": [
+      {
+       "senseId": "s.vägledning.1",
+       "relation": "related"
+      }
+     ],
      "tags": [
       "lärande",
       "mentorskap"
@@ -464,7 +578,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.coach",
@@ -501,7 +619,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.coacha",
@@ -535,6 +657,10 @@
       "subject": "Hon",
       "complement": "laget"
      },
+     "explanation": {
+      "sv": "Den som coachar hjälper någon att nå sina mål, ofta genom att fråga och uppmuntra. Ordet används i sport och på jobbet.",
+      "ja": "「coacha」する{人|ひと}は、{多|おお}くは{質問|しつもん}したり{励|はげ}ましたりして、だれかが{目標|もくひょう}に{届|とど}くよう{手助|てだす}けします。スポーツや{職場|しょくば}で{使|つか}います。"
+     },
      "tags": [
       "lärande",
       "mentorskap"
@@ -543,7 +669,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bollplank",
@@ -569,12 +699,21 @@
       {
        "sv": "Min mentor är ett bra bollplank.",
        "ja": "{私|わたし}のメンターはよい{相談相手|そうだんあいて}です。"
+      },
+      {
+       "sv": "Jag använder min syster som bollplank när jag ska fatta beslut.",
+       "ja": "{何|なに}かを{決|き}めるとき、{私|わたし}は{姉|あね}を{相談相手|そうだんあいて}にしています。"
       }
      ],
      "explanation": {
       "sv": "Ett bollplank är egentligen en vägg som man kan slå en boll mot när man tränar, till exempel i tennis. Bollen kommer tillbaka, och på samma sätt får man tillbaka tankar när man pratar med ett bollplank. Man säger ofta att någon är ett bra bollplank.",
       "ja": "「bollplank」は、もともとテニスなどの{練習|れんしゅう}でボールを{打|う}ちつける{壁|かべ}（{壁打|かべう}ちの{壁|かべ}）のことです。ボールがはね{返|かえ}ってくるように、「bollplank」と{話|はな}すと{自分|じぶん}の{考|かんが}えに{反応|はんのう}が{返|かえ}ってきます。「{誰々|だれだれ}はよい{相談相手|そうだんあいて}だ（ett bra bollplank）」のようによく{言|い}います。"
      },
+     "collocations": [
+      "ett bra bollplank",
+      "använda någon som bollplank"
+     ],
+     "register": "informal",
      "tags": [
       "lärande",
       "mentorskap"
@@ -583,7 +722,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.öppna-dörrar",
@@ -610,6 +753,10 @@
       {
        "sv": "Hennes mentor öppnade dörrar som hon inte visste fanns.",
        "ja": "{彼女|かのじょ}のメンターは、{彼女|かのじょ}が{知|し}らなかった{道|みち}を{開|ひら}いてくれました。"
+      },
+      {
+       "sv": "Att kunna svenska öppnar många dörrar.",
+       "ja": "スウェーデン{語|ご}ができると、たくさんの{道|みち}が{開|ひら}けます。"
       }
      ],
      "explanation": {
@@ -619,6 +766,10 @@
      "frame": {
       "subject": "Hon"
      },
+     "collocations": [
+      "öppna dörrar för någon",
+      "språket öppnar dörrar"
+     ],
      "tags": [
       "lärande",
       "mentorskap"
@@ -627,7 +778,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

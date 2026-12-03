@@ -488,6 +488,13 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - inte tillagda: *fraktur* (typsnitt), *bål* (bålskål)
   - äldre förklaringar med okontrollerade påståenden (ländrygg och sjukfrånvaro, korsbandsskador bland unga kvinnor) är orörda
 - **B6 R02-A01, japanska:** 胆汁/苦々しい怒り (*galla*), ぎくしゃくする (*knarra*), 第六感 (*sjätte sinnet*), 名残 (*eko*), 承認、ゴーサイン (*tummen upp*), 調節する för *reglera.1*
+
+- **B6 Livsfaser & personlig utveckling (R02-A06), svenska:**
+  - nya betydelser att granska: *myndig* (en myndig röst, C1), *fröken* (ogift kvinna, gammaldags; exemplet "fröken Berg"), *chilla* (vardagligt), *socialt nätverk* (på internet, B2), *gå framåt* (röra sig, visas först), *integritet.3*, *kränka.2*, *norm.2*, *avvika.2*, *moral.2* (C1, förenklade exempel), *gud.2* (utrop under substantivposten), *berika sig* och *behärska sig* (egna betydelser, konstruktionen i usageNote)
+  - inte tillagd: *kladda* (ta på någon påträngande)
+  - bilder med text sedan tidigare: "!" i *leka tittut*, "1 2 3" i *leka kurragömma*
+- **B6 R02-A06, japanska:** 地域の自治体 (regionen i färdtjänst), ショートステイ施設 (*korttidsboende*), *diskret.2* (誰 två gånger)
+- **B6 R02-A06, fakta:** Svenska kyrkans andel (uträknad 5,4 av 10,6 miljoner, inte en procentsiffra i källan)
 - **B6 Biologi (R06-A05, 2026-12-03):**
   - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *vävnad* (textil), *embryo* (bildligt), *stamträd* och *dela sig* (vardagsbetydelsen först), *fragmentering* (allmänt) och *urlakning* (bildligt, C1); bortvalda: *fink* (polis), *neandertalare* (grov person)
   - böjning: *albino* (*albinos*; SAOL har även *albinoer*), *brås på* (supinum *bråtts på*), *bisonar* behölls
