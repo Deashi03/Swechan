@@ -475,3 +475,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - fakta som är allmänt hållna eller ungefärliga: aktiv brusreducering (NE, Arbetsmiljöverket), Broughton-bron (texten säger bara att den rasade när soldater marscherade i takt), hjärtfrekvens 60–80 "ofta" (1177 anger ett bredare område), havstemperaturen vid Göteborg i juni, varmvattenberedarens storlek; "ESS byggs" och "slutförvaret byggs sedan 2025" ska kontrolleras om ett år
   - namnen Emil, Ella och Linnea i lästexterna finns inte i `quality/characters.json`
   - japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Kemi (R06-A04, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *reaktiv.2* (motsats till proaktiv), *polär.2* (eller eget uttryck *polära motsatser*), *blanda sig.2* (posten *blanda sig i* finns inte), *sur* (blöt), *låga* (känsla, C1), *kristallisera sig* (SO har snarare *utkristallisera sig*), *bottensats.2* (nedsättande), *spjälka* (kemibetydelsen står först); bortvalda: *läsa av* i sport och om streckkoder
+  - exempel som måste klara andra modulers ordförråd är vaga: *avge.2* och *instabil.2* (ordet *elektron* är okänt i de äldre modulerna)
+  - till andra moduler: fel furigana i `s.koncentration.1.defJa` (`{長|なが}い{間考|あいだかんが}え`), onödigt kommatecken i exemplet till `s.mättad.1`, `s.kylare` saknar kylskåpsbetydelsen; namnen Mats och Klara finns inte i `quality/characters.json`
+  - fakta kontrollerade ur minnet: CPK-färgerna och VSEPR, farosymbolernas exakta namn (Kemikalieinspektionen), päronestrar (propyl- och hexylacetat), papper antänds vid cirka 230 °C, läsk pH 2,5–3,5; "fluor finns i tandkräm" står kvar som vardaglig benämning (faktaraden säger fluorid)
+  - japanskan i nya betydelser och förklaringar är AI-utkast
