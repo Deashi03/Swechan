@@ -1,11 +1,11 @@
 {
  "id": "m.erosion-och-vittring",
- "contentVersion": 8,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Erosion och vittring",
  "titleJa": "{浸食|しんしょく}と{風化|ふうか}",
- "descriptionSv": "Erosion och vittring: erosion, transportera, nöta, urholka, ravin, vittra, vittring, på plats, spricka, frostsprängning, skör, kemisk, surt regn, kalksten, vegetation, rotsystem och skydda.",
- "descriptionJa": "{浸食|しんしょく}と{風化|ふうか}：{浸食|しんしょく}、{運|はこ}ぶ、すり{減|へ}らす、えぐる、{峡谷|きょうこく}、{風化|ふうか}する、{風化|ふうか}、その{場|ば}で、ひび、{凍結破砕|とうけつはさい}、もろい、{化学|かがく}の、{酸性雨|さんせいう}、{石灰岩|せっかいがん}、{植生|しょくせい}、{根系|こんけい}、{守|まも}る。",
+ "descriptionSv": "Du lär dig skillnaden mellan vittring och erosion: hur sten går sönder av is och surt regn, och hur vatten och vind för bort jorden.",
+ "descriptionJa": "{風化|ふうか}と{浸食|しんしょく}の{違|ちが}いを{学|まな}びます。{氷|こおり}や{酸性雨|さんせいう}で{石|いし}が{壊|こわ}れるしくみと、{水|みず}や{風|かぜ}が{土|つち}を{運|はこ}び{去|さ}るしくみです。",
  "categoryId": "R05-A01-T06",
  "tags": [
   "natur",
@@ -163,11 +163,30 @@
    }
   ],
   "factSources": [
-   "Vittring är sönderdelning av berg på plats (mekanisk, t.ex. frostsprängning, och kemisk, t.ex. upplösning av kalksten); erosion innebär att material förs bort av vatten, vind eller is (SGU; Nationalencyklopedin, ”vittring”, ”erosion”).",
-   "Vatten utvidgas med ungefär 9 % när det fryser till is; frostsprängning är vanlig i klimat med många växlingar mellan frost och töväder, som i Sverige (SMHI; SGU).",
-   "Försurningen genom surt regn var störst i Sverige på 1970- och 1980-talen; svavelnedfallet har sedan minskat kraftigt, och sjöar har kalkats (Naturvårdsverket, ”Försurning”). Surt regn löser upp kalksten och marmor och skadar stenbyggnader och statyer (Riksantikvarieämbetet).",
-   "Vegetation och rotsystem minskar erosion; på lätta, sandiga jordar i Skåne förekommer vinderosion på våren innan grödan har etablerat sig (Jordbruksverket, ”Vinderosion”).",
-   "Stenmuren vid skolan och läraren Sara är påhittade."
+   {
+    "text": "Vittring är sönderdelning av berg på plats (mekanisk, till exempel frostsprängning, och kemisk, till exempel upplösning av kalksten); erosion innebär att material förs bort av vatten, vind eller is.",
+    "source": "SGU, Sveriges geologiska undersökning; Nationalencyklopedin (vittring, erosion)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vatten utvidgas med ungefär 9 procent när det fryser till is; frostsprängning är vanlig i klimat med många växlingar mellan frost och töväder, som i Sverige.",
+    "source": "SGU, Sveriges geologiska undersökning; SMHI",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Försurningen genom surt regn var störst i Sverige på 1970- och 1980-talen; svavelnedfallet har sedan minskat kraftigt, och sjöar har kalkats. Surt regn löser upp kalksten och marmor och skadar stenbyggnader och statyer.",
+    "source": "Naturvårdsverket (försurning); Riksantikvarieämbetet",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vegetation och rotsystem minskar erosion; på lätta, sandiga jordar i Skåne förekommer vinderosion på våren innan grödan har vuxit upp.",
+    "source": "Jordbruksverket (vinderosion)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +197,6 @@
    "Varför är frostsprängning så vanlig i Sverige?",
    "Finns det problem med erosion där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

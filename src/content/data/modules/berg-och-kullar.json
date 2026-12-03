@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Berg och kullar",
  "titleJa": "{山|やま}と{丘|おか}",
- "descriptionSv": "Berg och kullar: berg, kulle, höjd, fjäll, bergskedja, bergstopp, vid foten av, sluttning, brant, stenig, bestiga, bergsbestigare, trädgräns, kal, snötäckt, över havet, pass och bergig.",
- "descriptionJa": "{山|やま}と{丘|おか}：{山|やま}、{丘|おか}、{高台|たかだい}、{北欧|ほくおう}の{山|やま}、{山脈|さんみゃく}、{頂上|ちょうじょう}、ふもとで、{斜面|しゃめん}、{険|けわ}しい、{石|いし}の{多|おお}い、{登|のぼ}る、{登山家|とざんか}、{森林限界|しんりんげんかい}、むき{出|だ}しの、{雪|ゆき}に{覆|おお}われた、{海抜|かいばつ}、{峠|とうげ}、{山|やま}の{多|おお}い。",
+ "descriptionSv": "Lär dig beskriva berg, kullar och fjäll, säga hur högt något ligger och berätta om en vandring ovanför trädgränsen.",
+ "descriptionJa": "{山|やま}や{丘|おか}、{北欧|ほくおう}の{山|やま}の{描写|びょうしゃ}のしかた、{高|たか}さの{言|い}い{方|かた}、{森林限界|しんりんげんかい}より{上|うえ}を{歩|ある}いた{話|はなし}のしかたを{学|まな}びます。",
  "categoryId": "R05-A01-T01",
  "tags": [
   "natur",
@@ -95,8 +95,8 @@
  "reading": {
   "titleSv": "Från kulle till fjäll",
   "paragraphs": [
-   "Yuki är en påhittad student från Japan. Hon har bott i Skåne ett år. Där är landskapet mest platt, men det finns några låga kullar. – Det här är inte berg, skrattade Yuki första gången hon gick upp på en höjd nära staden.",
-   "I juli åkte hon norrut med två vänner till Abisko i Lappland. Där började de vandra i fjällen. Vid foten av bergen växte det björkar, men högre upp tog träden slut. – Nu är vi ovanför trädgränsen, sa hennes vän Erik. Fjället var kalt, och bara gräs och små växter fanns kvar.",
+   "Yuki är en student från Japan. Hon har bott i Skåne i ett år. Där är landskapet mest platt, men det finns några låga kullar. – Det här är inte berg, skrattade Yuki första gången hon gick upp på en höjd nära staden.",
+   "I juli åkte hon norrut med två vänner till Abisko i Lappland. Där började de vandra i fjällen. Vid foten av bergen växte det björkar, men högre upp tog träden slut. – Nu är vi ovanför trädgränsen, sa hennes vän Nils. Fjället var kalt, och bara gräs och små växter fanns kvar.",
    "Längre bort såg de en lång bergskedja med snötäckta bergstoppar. En av dem var Kebnekaise, Sveriges högsta berg. Det är drygt 2 000 meter över havet. Varje sommar bestiger många människor Kebnekaise, men vägen upp är lång.",
    "Gruppen gick långsamt uppför en brant och stenig sluttning. På en sten satt två bergsbestigare med rep och hjälmar och åt lunch. De skulle över ett pass mellan två berg och sedan vidare mot toppen.",
    "På kvällen satt Yuki utanför tältet och tittade på utsikten. – Fuji är högre, nästan 3 800 meter, men här är det mer tyst, sa hon. Hon tänkte att hon nog skulle komma tillbaka till det bergiga landskapet igen."
@@ -167,10 +167,30 @@
    }
   ],
   "factSources": [
-   "Kebnekaise i Kiruna kommun i Lappland är Sveriges högsta berg och är drygt 2 000 meter över havet (Nordtoppen omkring 2 097 m; Sydtoppens glaciär har smält så att den numera är lägre). Många vandrar och bestiger berget varje sommar (Lantmäteriet; Stockholms universitet, Tarfala forskningsstation).",
-   "I de svenska fjällen bildar fjällbjörk trädgränsen; ovanför den är fjället kalt med gräs, ris och lavar (Nationalencyklopedin, ”trädgräns”, ”fjäll”). Abisko ligger i Lappland vid fjällen.",
-   "Fuji (富士山) är Japans högsta berg, 3 776 meter över havet (Geospatial Information Authority of Japan).",
-   "Skåne har till största delen ett flackt slättlandskap med några låga höjder och kullar (Nationalencyklopedin, ”Skåne”). Yuki, Erik och gruppens vandring är påhittade."
+   {
+    "text": "Kebnekaise i Lappland är Sveriges högsta berg, drygt 2 000 meter över havet. Nordtoppen är omkring 2 097 meter; Sydtoppens glaciär har smält så att den numera är lägre.",
+    "source": "Stockholms universitet, Tarfala forskningsstation; Lantmäteriet",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I de svenska fjällen bildar fjällbjörken trädgränsen; ovanför den är fjället kalt, med gräs, ris och lavar. Abisko ligger i fjällen i Lappland.",
+    "source": "Nationalencyklopedin, ”trädgräns”, ”fjäll”, ”Abisko”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Fuji är Japans högsta berg, 3 776 meter över havet.",
+    "source": "Geospatial Information Authority of Japan",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Skåne är till största delen ett flackt slättlandskap med några låga höjder och kullar.",
+    "source": "Nationalencyklopedin, ”Skåne”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +201,6 @@
    "Skulle du vilja vandra ovanför trädgränsen? Varför eller varför inte?",
    "Vilket berg i världen skulle du helst vilja se?"
   ]
- }
+ },
+ "standard": 2
 }

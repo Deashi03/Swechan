@@ -1,11 +1,11 @@
 {
  "id": "m.rullstensasar",
- "contentVersion": 5,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Rullstensåsar",
  "titleJa": "エスカー",
- "descriptionSv": "Rullstensåsar: ås, rullstensås, sträcka sig, tunnel, rullsten, rundad, sortera, sorterad, slingra sig, grundvatten, rena, dricksvatten, vattentäkt, grustag och gravhög.",
- "descriptionJa": "エスカー：{尾根|おね}、エスカー、{延|の}びる、トンネル、{丸石|まるいし}、{丸|まる}みを{帯|お}びた、{分|わ}ける、そろった、{曲|ま}がりくねる、{地下水|ちかすい}、{浄化|じょうか}する、{飲|の}み{水|みず}、{水源|すいげん}、{砂利採取場|じゃりさいしゅじょう}、{墳丘|ふんきゅう}。",
+ "descriptionSv": "Du lär dig hur rullstensåsar bildades av smältvatten under isen, varför stenarna i dem är runda och varför åsarna är viktiga för dricksvattnet.",
+ "descriptionJa": "エスカーが{氷|こおり}の{下|した}を{流|なが}れた{融氷水|ゆうひょうすい}によってどのようにできたか、なぜその{石|いし}が{丸|まる}いのか、そしてなぜエスカーが{飲|の}み{水|みず}にとって{大切|たいせつ}なのかを{学|まな}びます。",
  "categoryId": "R05-A01-T05",
  "tags": [
   "natur",
@@ -155,12 +155,36 @@
    }
   ],
   "factSources": [
-   "Rullstensåsar bildades av smältvatten som rann i tunnlar och sprickor i och under inlandsisen; materialet är sorterat och stenarna rundade (SGU, Nationalencyklopedin).",
-   "Uppsalaåsen är en av Sveriges största rullstensåsar och går i nord–sydlig riktning genom Uppland och genom Uppsala.",
-   "Uppsalas dricksvatten är grundvatten från Uppsalaåsen och Vattholmaåsen (Uppsala Vatten).",
-   "Grus från rullstensåsar har använts till vägar och betong; täkterna kan skada grundvattnet (SGU).",
-   "De tre stora kungshögarna i Gamla Uppsala ligger på Uppsalaåsen (Riksantikvarieämbetet).",
-   "Yuki och Johan är påhittade personer."
+   {
+    "text": "Rullstensåsar bildades av smältvatten som rann i tunnlar och sprickor i och under inlandsisen; materialet är sorterat och stenarna rundade.",
+    "source": "SGU, Sveriges geologiska undersökning; Nationalencyklopedin (rullstensås)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Uppsalaåsen är en av Sveriges största rullstensåsar och går i nord–sydlig riktning genom Uppland och genom Uppsala.",
+    "source": "SGU, Sveriges geologiska undersökning (Uppsalaåsen)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Uppsalas dricksvatten är grundvatten från Uppsalaåsen och Vattholmaåsen.",
+    "source": "Uppsala Vatten",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Grus från rullstensåsar har använts till vägar och betong; täkterna kan skada grundvattnet, och uttaget av naturgrus har minskat.",
+    "source": "SGU, Sveriges geologiska undersökning (grus, sand och krossberg)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "De tre stora kungshögarna i Gamla Uppsala ligger på Uppsalaåsen.",
+    "source": "Riksantikvarieämbetet (Gamla Uppsala)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -171,5 +195,6 @@
    "Vad är viktigast: grus till vägar eller rent grundvatten? Varför?",
    "Var kommer dricksvattnet ifrån där du bor?"
   ]
- }
+ },
+ "standard": 2
 }

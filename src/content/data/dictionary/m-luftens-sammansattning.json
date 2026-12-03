@@ -24,6 +24,10 @@
       {
        "sv": "Utan atmosfären skulle det inte finnas något liv på jorden.",
        "ja": "{大気|たいき}がなければ、{地球|ちきゅう}に{生命|せいめい}は{存在|そんざい}しないでしょう。"
+      },
+      {
+       "sv": "Jordens atmosfär är tjockast nära marken.",
+       "ja": "{地球|ちきゅう}の{大気|たいき}は、{地面|じめん}の{近|ちか}くでいちばん{濃|こ}いです。"
       }
      ],
      "collocations": [
@@ -41,9 +45,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "runt jorden",
+     "order": 1
+    },
+    {
+     "id": "s.atmosfär.2",
+     "ja": "{雰囲気|ふんいき}",
+     "defSv": "Hur det känns att vara på ett ställe, till exempel om det är lugnt eller trevligt.",
+     "defJa": "ある{場所|ばしょ}にいるときの{感|かん}じ。たとえば{落|お}ち{着|つ}いているか、{楽|たの}しいか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Restaurangen har en lugn och trevlig atmosfär.",
+       "ja": "そのレストランは{落|お}ち{着|つ}いていて{感|かん}じのよい{雰囲気|ふんいき}です。"
+      }
+     ],
+     "labelSv": "stämning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kväve",
@@ -69,6 +98,10 @@
       {
        "sv": "Luften består till största delen av kväve.",
        "ja": "{空気|くうき}の{大部分|だいぶぶん}は{窒素|ちっそ}です。"
+      },
+      {
+       "sv": "Växter behöver kväve för att kunna växa.",
+       "ja": "{植物|しょくぶつ}が{育|そだ}つには{窒素|ちっそ}が{必要|ひつよう}です。"
       }
      ],
      "explanation": {
@@ -82,9 +115,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "flytande kväve",
+      "kväve i luften"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.argon",
@@ -110,6 +151,10 @@
       {
        "sv": "Nästan en procent av luften är argon.",
        "ja": "{空気|くうき}の{約|やく}1パーセントはアルゴンです。"
+      },
+      {
+       "sv": "Fönster med tre glas fylls ibland med argon för att hålla kvar värmen.",
+       "ja": "3{枚|まい}ガラスの{窓|まど}は、{熱|ねつ}を{逃|に}がさないようにアルゴンが{詰|つ}められていることがあります。"
       }
      ],
      "explanation": {
@@ -123,9 +168,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "fylld med argon",
+      "gasen argon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ädelgas",
@@ -151,6 +204,10 @@
       {
        "sv": "Argon är en ädelgas.",
        "ja": "アルゴンは{貴|き}ガスです。"
+      },
+      {
+       "sv": "Ädelgaserna reagerar nästan aldrig med andra ämnen.",
+       "ja": "{貴|き}ガスは、ほかの{物質|ぶっしつ}とほとんど{反応|はんのう}しません。"
       }
      ],
      "explanation": {
@@ -164,9 +221,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ädelgaserna i periodiska systemet",
+      "en ädelgas som argon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vattenånga",
@@ -207,7 +272,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.luftförorening",
@@ -244,7 +313,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

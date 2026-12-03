@@ -8,7 +8,7 @@
  * four layers) share one layout and differ in the highlighted part. Digits only; no words, no brands, no
  * pointing fingers. Abstract words are small symbolic scenes, often with a grey reference beside them.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, type Svg } from './kit';
 import { HL } from './people';
 import { P as F, type Mood, greyed, drop } from './blindFix';
 
@@ -187,29 +187,29 @@ export const ATMOSPHERE_MOTIFS: Record<string, Svg> = {
 
   // 2614 Temperatur och värmeöverföring
   'atmo.reflektera.2': all(bg(SKY), sun(18, 18, 8), field(80, SNOW), line('M4 80 L116 80', C.ink, 1), ...range(8).map((i) => line(`M${10 + i * 14} 90 l6 -3`, '#c9d6e2', 1.2)),
-    arrow(30, 32, 52, 78, C.gold, 2.6), arrow(52, 78, 74, 32, HL, 2.8), arrow(18, 40, 36, 78, C.gold, 2.2), arrow(36, 78, 54, 40, HL, 2.4), thermo(100, 74, 0.2, COLD, 0.8), ring(52, 78, 6)),
+    waIn('atmo-reflektera', -12, -26, arrow(30, 32, 52, 78, C.gold, 2.6)), moving('atmo-reflektera-ut', '0%,35%{opacity:0}70%,100%{opacity:1}', { dur: 2.6 }, arrow(52, 78, 74, 32, HL, 2.8)), waIn('atmo-reflektera-2', -10, -22, arrow(18, 40, 36, 78, C.gold, 2.2)), moving('atmo-reflektera-ut-2', '0%,35%{opacity:0}70%,100%{opacity:1}', { dur: 2.6 }, arrow(36, 78, 54, 40, HL, 2.4)), thermo(100, 74, 0.2, COLD, 0.8), ring(52, 78, 6)),
   'atmo.värmekälla': all(bg('#2b3354'), field(100, '#4a5a3e'), ...[-14, 0, 14].map((d) => line(`M${60 + d - 6} 100 L${60 - d + 6} 92`, C.brown, 3.4)), path('M48 94 C44 80 54 74 52 62 C60 70 62 62 60 52 C70 62 76 74 72 94 Z', C.orange, C.ink, 1.3), path('M54 94 C52 84 58 80 58 72 C64 80 68 86 66 94 Z', C.yellow, null),
     ...[-1, 1].flatMap((s) => [ray(60 + s * 18, 74, 60 + s * 40, 70, WARM, 1.6), ray(60 + s * 16, 60, 60 + s * 36, 44, WARM, 1.6)]), ring(60, 76, 24), stars([[14, 14], [100, 18], [24, 34]])),
   'atmo.värmeöverföring': all(bg('#f6f2ea'), rect(10, 52, 38, 38, '#e2552e', 4, C.ink, 1.6), rect(72, 52, 38, 38, '#6fb4e2', 4, C.ink, 1.6), heat(22, 46, 14, C.red), heat(34, 46, 14, C.red), path('M80 44 l6 -6 M88 44 l6 -6 M96 44 l6 -6', 'none', '#a8d6f2', 1.4),
-    arrow(46, 71, 76, 71, HL, 4), thermo(29, 106, 0.9, C.red, 0.5), thermo(91, 106, 0.15, COLD, 0.5)),
+    waIn('atmo-varmeoverforing', -22, 0, arrow(46, 71, 76, 71, HL, 4)), thermo(29, 106, 0.9, C.red, 0.5), thermo(91, 106, 0.15, COLD, 0.5)),
   'atmo.strålning': all(bg(SPACE), stars([[60, 12], [70, 104], [40, 100], [100, 16], [50, 30]]), circle(4, 60, 30, C.yellow, C.ink, 1.4), ...range(8).map((i) => { const a = -1.2 + i * 0.34; return line(`M${f1(4 + Math.cos(a) * 33)} ${f1(60 + Math.sin(a) * 33)} L${f1(4 + Math.cos(a) * 38)} ${f1(60 + Math.sin(a) * 38)}`, C.gold, 2); }),
-    globe(100, 60, 14), ray(40, 44, 84, 54, WARM, 2.4), ray(42, 60, 84, 60, WARM, 2.4), ray(40, 76, 84, 66, WARM, 2.4), rect(38, 38, 52, 44, 'none', 3, HL, 2.4)),
+    globe(100, 60, 14), waIn('atmo-stralning', -30, 0, ray(40, 44, 84, 54, WARM, 2.4), ray(42, 60, 84, 60, WARM, 2.4), ray(40, 76, 84, 66, WARM, 2.4)), rect(38, 38, 52, 44, 'none', 3, HL, 2.4)),
   'atmo.ledning': all(bg('#f3ede2'), rect(4, 100, 112, 12, '#c9b593', 0, null), path('M10 100 C8 88 16 84 14 74 C20 82 24 76 22 68 C30 78 32 88 30 100 Z', C.orange, C.ink, 1.2), path('M15 100 C14 92 20 88 20 82 C24 88 26 94 25 100 Z', C.yellow, null),
     ...range(10).map((i) => rect(14 + i * 8, 66, 8, 8, ['#e2402a', '#e8582e', '#ee7034', '#f08a40', '#eea25a', '#d9b37a', '#b8b8a0', '#9fb6c4', '#8fb4d6', '#86b0dc'][i]!, 0, null)), rect(14, 66, 80, 8, 'none', 1, C.ink, 1.2),
-    arrow(30, 58, 84, 58, HL, 3), rect(88, 62, 18, 16, C.skin, 5, C.ink, 1.2), line('M88 66 L106 66 M88 70 L106 70 M88 74 L106 74', C.skin2, 0.8), heat(97, 58, 10, C.red, 1.2)),
-  'atmo.konvektion': all(bg('#f3ede2'), pot(60, 92, 64, 50), carrow(60, 82, 64, 52, 60, 50, C.red, 2.6), carrow(56, 48, 34, 44, 34, 60, HL, 2.6), carrow(34, 62, 34, 84, 54, 84, COLD, 2.6), carrow(64, 48, 86, 44, 86, 60, HL, 2.6), carrow(86, 62, 86, 84, 66, 84, COLD, 2.6), heat(52, 34, 18, '#c9ced4'), heat(68, 34, 18, '#c9ced4')),
+    waIn('atmo-ledning', -40, 0, arrow(30, 58, 84, 58, HL, 3)), rect(88, 62, 18, 16, C.skin, 5, C.ink, 1.2), line('M88 66 L106 66 M88 70 L106 70 M88 74 L106 74', C.skin2, 0.8), moving('atmo-ledning-hand', '0%,35%{opacity:0}70%,100%{opacity:1}', { dur: 2.6 }, heat(97, 58, 10, C.red, 1.2))),
+  'atmo.konvektion': all(bg('#f3ede2'), pot(60, 92, 64, 50), waIn('atmo-konvektion-upp', 0, 16, carrow(60, 82, 64, 52, 60, 50, C.red, 2.6)), waIn('atmo-konvektion-v', 10, 0, carrow(56, 48, 34, 44, 34, 60, HL, 2.6)), waIn('atmo-konvektion-vn', 0, -12, carrow(34, 62, 34, 84, 54, 84, COLD, 2.6)), waIn('atmo-konvektion-h', -10, 0, carrow(64, 48, 86, 44, 86, 60, HL, 2.6)), waIn('atmo-konvektion-hn', 0, -12, carrow(86, 62, 86, 84, 66, 84, COLD, 2.6)), heat(52, 34, 18, '#c9ced4'), heat(68, 34, 18, '#c9ced4')),
   'atmo.absorbera': all(bg(SKY), sun(18, 18, 8), field(80, '#3a3a40'), line('M4 80 L116 80', C.ink, 1), line('M10 96 L30 96 M50 96 L70 96 M90 96 L110 96', C.white, 2, '6 6'),
-    arrow(30, 32, 52, 82, C.gold, 2.6), arrow(18, 40, 36, 82, C.gold, 2.2), arrow(46, 30, 68, 82, C.gold, 2.2), ...[40, 56, 72].map((x) => heat(x, 100, 12, C.red, 1.4)), thermo(100, 74, 0.9, C.red, 0.8), oval(52, 88, 28, 8)),
+    waIn('atmo-absorbera', -12, -28, arrow(30, 32, 52, 82, C.gold, 2.6), arrow(18, 40, 36, 82, C.gold, 2.2), arrow(46, 30, 68, 82, C.gold, 2.2)), moving('atmo-absorbera-v', '0%,35%{opacity:0}70%,100%{opacity:1}', { dur: 2.6 }, ...[40, 56, 72].map((x) => heat(x, 100, 12, C.red, 1.4))), thermo(100, 74, 0.9, C.red, 0.8), oval(52, 88, 28, 8)),
   'atmo.utvidga-sig': all(bg('#f6f2ea'), rect(30, 74, 60, 34, '#e86a4a', 3, C.ink, 1.4), rect(30, 74, 60, 6, '#f2a07e', 0, null), ...[44, 60, 76].map((x) => heat(x, 72, 8, C.red, 1.2)), g('translate(0 6)', bottle(60, 98, 16)),
-    arrow(60, 30, 60, 14, HL, 2.6), arrow(42, 42, 30, 36, HL, 2.6), arrow(78, 42, 90, 36, HL, 2.6), thermo(104, 104, 0.85, C.red, 0.6)),
+    waIn('atmo-utvidga-u', 0, 10, arrow(60, 30, 60, 14, HL, 2.6)), waIn('atmo-utvidga-v', 10, 5, arrow(42, 42, 30, 36, HL, 2.6)), waIn('atmo-utvidga-h', -10, 5, arrow(78, 42, 90, 36, HL, 2.6)), thermo(104, 104, 0.85, C.red, 0.6)),
   'atmo.dra-ihop-sig': all(bg('#f6f2ea'), rect(30, 74, 60, 34, '#9fd0ee', 3, C.ink, 1.4), ...[[40, 80], [56, 84], [76, 80]].map(([x, y]) => rect(x!, y!, 8, 7, SNOW, 1, C.ink, 0.8)), g('translate(0 6)', bottle(60, 98, 5, C.red)),
-    arrow(60, 22, 60, 38, HL, 2.6), arrow(36, 34, 48, 46, HL, 2.6), arrow(84, 34, 72, 46, HL, 2.6), thermo(104, 104, 0.15, COLD, 0.6)),
-  'atmo.avkylning': all(bg(NIGHT), moon(98, 18, 7), stars([[14, 14], [40, 22], [70, 10], [24, 44], [110, 44]]), field(96, '#cfdbe4'), ...range(8).map((i) => arrow(12 + i * 14, 92, 12 + i * 14, 72, '#9fc4e6', 1.4)),
-    tree(20, 96, 0.7, '#cfe0d8'), house(96, 96, 0.9, '#d8d0c4', '#8c7a8a'), thermo(60, 60, 0.12, COLD, 1.2), arrow(76, 30, 76, 62, HL, 3)),
+    waIn('atmo-dra-ihop-u', 0, -10, arrow(60, 22, 60, 38, HL, 2.6)), waIn('atmo-dra-ihop-v', -10, -10, arrow(36, 34, 48, 46, HL, 2.6)), waIn('atmo-dra-ihop-h', 10, -10, arrow(84, 34, 72, 46, HL, 2.6)), thermo(104, 104, 0.15, COLD, 0.6)),
+  'atmo.avkylning': all(bg(NIGHT), moon(98, 18, 7), stars([[14, 14], [40, 22], [70, 10], [24, 44], [110, 44]]), field(96, '#cfdbe4'), waIn('atmo-avkylning', 0, 14, ...range(8).map((i) => arrow(12 + i * 14, 92, 12 + i * 14, 72, '#9fc4e6', 1.4))),
+    tree(20, 96, 0.7, '#cfe0d8'), house(96, 96, 0.9, '#d8d0c4', '#8c7a8a'), thermo(60, 60, 0.12, COLD, 1.2), waIn('atmo-avkylning-t', 0, -14, arrow(76, 30, 76, 62, HL, 3))),
 
   // 2615 Vindens uppkomst
   'atmo.tryckskillnad': all(bg('#f3f7fb'), field(100, LAND), rect(8, 30, 40, 70, 'rgba(95,127,184,0.25)', 3, C.ink, 1.2), ...range(18).map((i) => mol(14 + (i % 4) * 9.5, 38 + Math.floor(i / 4) * 13, 'n2', 0.7, i * 23)),
-    rect(72, 30, 40, 70, 'rgba(95,127,184,0.08)', 3, C.ink, 1.2), ...[[80, 46], [100, 60], [86, 80], [104, 90]].map(([x, y]) => mol(x!, y!, 'n2', 0.7, 30)), arrow(42, 70, 80, 70, HL, 4), dial(28, 18, 9, 0.9, C.white, C.grey), dial(92, 18, 9, -0.9, C.white, C.grey)),
+    rect(72, 30, 40, 70, 'rgba(95,127,184,0.08)', 3, C.ink, 1.2), ...[[80, 46], [100, 60], [86, 80], [104, 90]].map(([x, y]) => mol(x!, y!, 'n2', 0.7, 30)), waIn('atmo-tryckskillnad', -24, 0, arrow(42, 70, 80, 70, HL, 4)), dial(28, 18, 9, 0.9, C.white, C.grey), dial(92, 18, 9, -0.9, C.white, C.grey)),
   'atmo.luftström': all(bg(SKY), field(100, LAND), ...[34, 50, 66].map((y, i) => line(`M6 ${y} C30 ${y - 10} 50 ${y + 10} 74 ${y} S100 ${y - 8} 108 ${y}`, i === 1 ? HL : '#7aa6d0', i === 1 ? 3 : 1.8)), arrow(100, 50, 112, 50, HL, 3),
     ...[[30, 42, '#e0a030'], [70, 58, '#d06a30'], [48, 30, '#8cbf4a']].map(([x, y, c]) => g(`translate(${x} ${y}) rotate(30)`, path('M-5 0 C-3 -4 3 -4 5 0 C3 4 -3 4 -5 0 Z', c as string, C.ink, 0.8))), bird(88, 40, 1.2), tree(20, 100, 0.8), tree(100, 100, 0.6)),
   'atmo.sjöbris': all(coast(true), line('M30 76 C30 40 92 40 92 76', '#9aa3ad', 1.4, '3 3'), arrow(30, 70, 30, 46, '#9aa3ad', 1.8), arrow(92, 48, 92, 72, '#9aa3ad', 1.8), arrow(96, 84, 50, 84, HL, 3.4)),
@@ -217,17 +217,17 @@ export const ATMOSPHERE_MOTIFS: Record<string, Svg> = {
   'atmo.halvklot': all(bg(SPACE), stars([[14, 14], [104, 12], [18, 104], [106, 104]]), globe(60, 60, 42), path('M18 60 A42 42 0 0 1 102 60 Z', 'rgba(239,138,60,0.45)', null), path('M18 60 A42 42 0 0 1 102 60 Z', 'none', HL, 3), line('M16 60 L104 60', C.red, 1.8, '4 3')),
   'atmo.passadvind': all(bg(SPACE), globe(60, 60, 46), line('M14 60 L106 60', C.red, 1.6, '4 3'), ...[30, 50, 70, 90].flatMap((x) => [arrow(x + 8, 28, x, 52, HL, 2.6), arrow(x + 8, 92, x, 68, HL, 2.6)]), at(60, 60, 0.7, path('M-8 2 L8 2 L5 6 L-5 6 Z', C.brown, C.ink, 1), line('M0 2 L0 -12', C.ink, 1), path('M0 -12 L7 -2 L0 -2 Z', C.white, C.ink, 0.8))),
   'atmo.rotation': all(bg(SPACE), stars([[14, 14], [104, 14], [14, 104], [104, 104]]), globe(60, 62, 34), path('M60 28 A34 34 0 0 1 60 96 A17 34 0 0 0 60 28 Z', 'rgba(20,24,48,0.55)', null), line('M52 18 L68 106', C.ink, 1.6, '4 3'),
-    path('M20 52 C20 40 100 40 100 52', 'none', HL, 3), arrow(92, 46, 102, 54, HL, 3), path('M20 72 C20 84 100 84 100 72', 'none', HL, 3), sun(10, 62, 4)),
+    moving('atmo-rotation', '0%{transform:translate(-12px,4px);opacity:.15}60%,100%{transform:translate(0,0);opacity:1}', { dur: 2.2 }, path('M20 52 C20 40 100 40 100 52', 'none', HL, 3), arrow(92, 46, 102, 54, HL, 3)), path('M20 72 C20 84 100 84 100 72', 'none', HL, 3), sun(10, 62, 4)),
   'atmo.corioliseffekt': all(bg(SPACE), circle(60, 62, 46, SEA, C.ink, 1.6), circle(60, 62, 3, C.ink, null), line('M60 30 L60 92', C.white, 1.6, '4 3'), path('M60 30 C60 50 70 72 92 84', 'none', HL, 3), arrow(86, 81, 94, 86, HL, 3), arrow(60, 22, 60, 30, C.white, 2),
     path('M20 30 A50 50 0 0 0 20 94', 'none', C.white, 2), arrow(20, 88, 24, 98, C.white, 2), greyed(arrow(60, 74, 60, 94, C.white, 2.4))),
 
   // 2616 Molnbildning
-  'atmo.molnbildning': all(bg(SKY), field(100, LAND), rect(4, 100, 40, 12, SEA, 0, null), vapour([[20, 92], [38, 88], [22, 78], [38, 74], [24, 66]], 2.2), arrow(30, 96, 30, 62, '#7aa6d0', 2.4), stepNo(12, 82, '1'),
+  'atmo.molnbildning': all(bg(SKY), field(100, LAND), rect(4, 100, 40, 12, SEA, 0, null), waIn('atmo-molnbildning-anga', 0, 14, vapour([[20, 92], [38, 88], [22, 78], [38, 74], [24, 66]], 2.2)), arrow(30, 96, 30, 62, '#7aa6d0', 2.4), stepNo(12, 82, '1'),
     thermo(58, 70, 0.15, COLD, 0.8), arrow(40, 58, 62, 40, '#7aa6d0', 2.4), stepNo(12, 52, '2'), line('M20 52 L110 52', '#9aa3ad', 1, '3 3'),
-    cloud(84, 30, 1.4), check(106, 18, 6), oval(84, 30, 28, 14), stepNo(12, 26, '3')),
+    moving('atmo-molnbildning', '0%,40%{transform:scale(.4);opacity:0}80%,100%{transform:scale(1);opacity:1}', { dur: 3.4, spin: true }, cloud(84, 30, 1.4)), check(106, 18, 6), oval(84, 30, 28, 14), stepNo(12, 26, '3')),
   'atmo.kondensationskärna': all(bg('#eef4f8'), circle(60, 60, 42, '#dff0fa', C.ink, 1.8), circle(60, 60, 20, '#9fd0ee', C.ink, 1.2), path('M54 56 L60 52 L66 57 L64 64 L56 65 Z', '#b88a5c', C.ink, 1.2), ring(60, 60, 9),
     ...[[30, 34], [94, 38], [26, 86], [92, 88], [60, 24]].map(([x, y]) => all(mol(x!, y!, 'h2o', 0.9), arrow(x! + (60 - x!) * 0.2, y! + (60 - y!) * 0.2, x! + (60 - x!) * 0.5, y! + (60 - y!) * 0.5, H2O, 1.6)))),
-  'atmo.sväva': all(bg(SKY), field(102, LAND), ellipse(60, 104, 8, 2, 'rgba(0,0,0,0.15)', null), at(60, 40, 1, line('M0 0 L0 22', C.grey, 1.2), ...range(12).map((i) => { const a = (i / 12) * Math.PI * 2; return line(`M0 0 L${f1(Math.cos(a) * 12)} ${f1(Math.sin(a) * 12 - 6)}`, '#c9ced4', 1); }), circle(0, 23, 2, C.brown, null)),
+  'atmo.sväva': all(bg(SKY), field(102, LAND), ellipse(60, 104, 8, 2, 'rgba(0,0,0,0.15)', null), moving('atmo-svava', '0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-6px)}', { dur: 3 }, at(60, 40, 1, line('M0 0 L0 22', C.grey, 1.2), ...range(12).map((i) => { const a = (i / 12) * Math.PI * 2; return line(`M0 0 L${f1(Math.cos(a) * 12)} ${f1(Math.sin(a) * 12 - 6)}`, '#c9ced4', 1); }), circle(0, 23, 2, C.brown, null))),
     path('M30 30 q4 -3 8 0 M80 46 q4 -3 8 0 M28 62 q4 -3 8 0', 'none', '#9aa3ad', 1.2), line('M60 70 L60 96', C.grey, 1, '2 4'), oval(60, 38, 20, 22)),
   'atmo.molndroppe': all(bg(SKY), cloud(30, 30, 1.4), circle(76, 66, 32, C.white, C.ink, 2), ...[[64, 54], [80, 50], [90, 64], [70, 72], [84, 80], [62, 84], [76, 62]].map(([x, y]) => circle(x!, y!, 2, H2O, C.ink, 0.6)), ring(76, 62, 6), line('M100 90 L112 104', C.ink, 4), line('M44 42 L52 46', C.ink, 1.2, '2 2'), greyed(drop(20, 94, 2.4))),
   'atmo.iskristall': all(bg('#d6e6f2'), cloud(28, 24, 1, C.white), circle(66, 66, 36, '#eaf6fd', C.ink, 2), crystal(66, 66, 26, '#7fc0ea'), line('M92 92 L106 106', C.ink, 4), thermo(16, 96, 0.1, COLD, 0.7)),

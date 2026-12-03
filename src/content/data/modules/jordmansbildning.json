@@ -1,11 +1,11 @@
 {
  "id": "m.jordmansbildning",
- "contentVersion": 6,
- "updatedAt": "2026-12-02",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-03",
  "titleSv": "Jordmånsbildning",
  "titleJa": "{土壌生成|どじょうせいせい}",
- "descriptionSv": "Jordmånsbildning: barrskog, lövskog, klimat, berggrund, jordmån, markprofil, istid, årtusende, process, podsol, järn, rost, urlaka, blekjord, rostjord, brunjord och näringsfattig.",
- "descriptionJa": "{土壌生成|どじょうせいせい}：{針葉樹林|しんようじゅりん}、{広葉樹林|こうようじゅりん}、{気候|きこう}、{岩盤|がんばん}、{土壌|どじょう}、{土壌断面|どじょうだんめん}、{氷河期|ひょうがき}、{千年|せんねん}、{過程|かてい}、ポドゾル、{鉄|てつ}、さび、{溶|と}かし{出|だ}す、{漂白層|ひょうはくそう}、{集積層|しゅうせきそう}、{褐色森林土|かっしょくしんりんど}、やせた。",
+ "descriptionSv": "Du lär dig hur jordmånen bildas av klimat, växter och tid, och hur man känner igen en podsol och en brunjord i en markprofil.",
+ "descriptionJa": "{土壌|どじょう}が{気候|きこう}や{植物|しょくぶつ}、{時間|じかん}によってどのようにできるのか、そして{土壌断面|どじょうだんめん}でポドゾルと{褐色森林土|かっしょくしんりんど}をどう{見分|みわ}けるのかを{学|まな}びます。",
  "categoryId": "R05-A01-T06",
  "tags": [
   "natur",
@@ -163,11 +163,30 @@
    }
   ],
   "factSources": [
-   "Podsol är den vanligaste jordmånen i Sverige och dominerar i barrskog; den har ett grått urlakat blekjordsskikt under förnan och ett rostbrunt anrikningsskikt (rostjord) där järn och aluminium har fällts ut (SLU, ”Markinfo: Jordmåner”).",
-   "Barrförna ger surt markvatten som urlakar järn och andra ämnen ur de översta skikten (SLU, Markinfo).",
-   "Brunjord är vanlig i lövskog och på kalkrik, näringsrik mark i södra Sverige; snabb nedbrytning och daggmaskarnas omblandning gör att den saknar tydliga skikt (SLU, Markinfo).",
-   "Jordmånsbildningen började när inlandsisen smälte bort; i Dalarna för omkring tiotusen år sedan (SGU, ”Inlandsisens avsmältning”). Jordmånen formas av klimat, vegetation, djur, jordart och tid.",
-   "Klassens besök i Dalarna och läraren Sara är påhittade."
+   {
+    "text": "Podsol är den vanligaste jordmånen i Sverige och dominerar i barrskog; den har ett grått urlakat blekjordsskikt under förnan och ett rostbrunt skikt (rostjord) där järn och aluminium har fällts ut.",
+    "source": "SLU (Markinfo: jordmåner)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Barrförna ger surt markvatten som urlakar järn och andra ämnen ur de översta skikten.",
+    "source": "SLU (Markinfo)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Brunjord är vanlig i lövskog och på kalkrik, näringsrik mark i södra Sverige; snabb nedbrytning och daggmaskarnas omblandning gör att den saknar tydliga skikt.",
+    "source": "SLU (Markinfo)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jordmånsbildningen började när inlandsisen smälte bort, i Dalarna för omkring tiotusen år sedan. Jordmånen formas av klimat, växter, djur, jordart och tid.",
+    "source": "SGU, Sveriges geologiska undersökning (inlandsisens avsmältning); SLU (Markinfo)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +197,6 @@
    "Varför tror du att det tar så lång tid att bilda en jordmån?",
    "Skulle du vilja gräva en grop och titta på en markprofil? Varför?"
   ]
- }
+ },
+ "standard": 2
 }

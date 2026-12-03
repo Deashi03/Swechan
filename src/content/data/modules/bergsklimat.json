@@ -1,11 +1,11 @@
 {
  "id": "m.bergsklimat",
- "contentVersion": 6,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Bergsklimat",
  "titleJa": "{高山気候|こうざんきこう}",
- "descriptionSv": "Bergsklimat: bergsklimat, höjd, över havet, bergskedja, sluttning, lufttryck, syre, syrebrist, höjdsjuka, UV-strålning, trädgräns, högfjäll, snögräns, glaciär och platå.",
- "descriptionJa": "{高山気候|こうざんきこう}：{高山気候|こうざんきこう}、{高|たか}さ、{海抜|かいばつ}〜、{山脈|さんみゃく}、{斜面|しゃめん}、{気圧|きあつ}、{酸素|さんそ}、{酸素不足|さんそぶそく}、{高山病|こうざんびょう}、{紫外線|しがいせん}、{森林限界|しんりんげんかい}、{高山|こうざん}、{雪線|せっせん}、{氷河|ひょうが}、{高原|こうげん}。",
+ "descriptionSv": "Du lär dig varför det blir kallare och luften tunnare ju högre upp man kommer, hur höjden påverkar kroppen och hur växtligheten och snön ändras uppför ett berg.",
+ "descriptionJa": "{高|たか}く{登|のぼ}るほど{寒|さむ}くなり、{空気|くうき}がうすくなる{理由|りゆう}、{高|たか}さが{体|からだ}にどう{影響|えいきょう}するか、そして{山|やま}を{登|のぼ}るにつれて{植物|しょくぶつ}や{雪|ゆき}がどう{変|か}わるかを{学|まな}びます。",
  "categoryId": "R05-A02-T05",
  "tags": [
   "natur",
@@ -155,11 +155,36 @@
    }
   ],
   "factSources": [
-   "Bergsklimat (höglandsklimat, H) ingår inte i Köppens ursprungliga huvudgrupper men används ofta som en egen klimattyp, t.ex. i Trewarthas klassificering och i skolatlaser.",
-   "Temperaturen i atmosfären sjunker i genomsnitt med cirka 0,65 °C per 100 meter (standardatmosfären, 6,5 °C per km); torr luft svalnar med cirka 1 °C per 100 m.",
-   "Lufttrycket och därmed syrets partialtryck minskar med höjden; höjdsjuka är vanlig över cirka 2 500 meter över havet. UV-strålningen ökar med höjden.",
-   "På höga berg följer zoner efter varandra: skog upp till trädgränsen, därefter kalfjäll/högfjäll och ovanför snögränsen glaciärer; glaciärer finns även nära ekvatorn, t.ex. i Anderna i Ecuador.",
-   "Fuji är 3 776 meter högt; Kebnekaise är cirka 2 100 meter högt; Altiplano-platån i Anderna ligger på cirka 3 700–4 000 meter och staden La Paz på omkring 3 600 meter."
+   {
+    "text": "Bergsklimat (höglandsklimat, H) ingår inte i Köppens ursprungliga huvudgrupper men används ofta som en egen klimattyp, till exempel i Trewarthas klassificering och i skolatlaser.",
+    "source": "Nationalencyklopedin (klimatklassifikation, höglandsklimat)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Temperaturen i atmosfären sjunker i genomsnitt med cirka 0,65 °C per 100 meter (standardatmosfären, 6,5 °C per km).",
+    "source": "SMHI (temperaturens förändring med höjden); ICAO standardatmosfär",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Lufttrycket och därmed syrets tryck i luften minskar med höjden; höjdsjuka är vanlig över cirka 2 500 meter över havet. UV-strålningen ökar med höjden.",
+    "source": "1177 Vårdguiden (höjdsjuka); Strålsäkerhetsmyndigheten (UV-strålning)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "På höga berg följer zoner efter varandra: skog upp till trädgränsen, därefter högfjäll och ovanför snögränsen glaciärer; glaciärer finns även nära ekvatorn, till exempel i Anderna i Ecuador.",
+    "source": "Nationalencyklopedin (trädgräns, snögräns, Anderna)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Fuji är 3 776 meter högt. Altiplano-platån i Anderna ligger på cirka 3 700–4 000 meter, och staden La Paz på omkring 3 600 meter.",
+    "source": "Geospatial Information Authority of Japan (Fuji); Nationalencyklopedin (Altiplano, La Paz)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +195,6 @@
    "Skulle du kunna bo i en stad på 3 500 meters höjd? Varför eller varför inte?",
    "Vilket berg skulle du helst vilja gå upp på?"
   ]
- }
+ },
+ "standard": 2
 }

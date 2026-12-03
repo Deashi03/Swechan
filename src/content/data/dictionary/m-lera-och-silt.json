@@ -66,7 +66,16 @@
       {
        "sv": "Silt känns mjukt som mjöl mellan fingrarna.",
        "ja": "シルトは{指|ゆび}の{間|あいだ}で{小麦粉|こむぎこ}のようにやわらかく{感|かん}じます。"
+      },
+      {
+       "sv": "Floden har lämnat ett lager silt på stranden.",
+       "ja": "{川|かわ}は{岸|きし}にシルトの{層|そう}を{残|のこ}していきました。"
       }
+     ],
+     "collocations": [
+      "fin silt",
+      "silt och lera",
+      "jord med mycket silt"
      ],
      "explanation": {
       "sv": "Silt är en jordart mellan sand och lera. Kornen är mellan 0,002 och 0,06 millimeter, så man ser dem knappt. Torr silt känns som mjöl, och blöt silt blir lätt mjuk och flytande. Silt kan vara ett problem när det fryser, eftersom marken då kan lyfta sig.",
@@ -81,7 +90,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lerjord",
@@ -107,7 +120,16 @@
       {
        "sv": "Lerjord håller kvar vattnet länge.",
        "ja": "{粘土質|ねんどしつ}の{土|つち}は{水|みず}を{長|なが}く{保|たも}ちます。"
+      },
+      {
+       "sv": "Potatis växer sämre i tung lerjord.",
+       "ja": "ジャガイモは{重|おも}い{粘土質|ねんどしつ}の{土|つち}ではあまりよく{育|そだ}ちません。"
       }
+     ],
+     "collocations": [
+      "tung lerjord",
+      "bördig lerjord",
+      "odla på lerjord"
      ],
      "explanation": {
       "sv": "Lerjord är jord med mycket lera i. Den är ofta bördig och håller kvar både vatten och näring, men den är tung att arbeta med. När den är blöt blir den kladdig, och när den torkar blir den hård och får sprickor. Runt Mälaren och i Uppland finns det mycket lerjord.",
@@ -122,7 +144,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lerig",
@@ -149,6 +175,10 @@
        "ja": "{雨|あめ}のあと、{小道|こみち}はぬかるんでいました。"
       }
      ],
+     "explanation": {
+      "sv": "Lerig betyder att något är fullt av blöt lera. Efter regn blir stigar och åkrar leriga, och man får leriga skor.",
+      "ja": "「lerig」は、ぬれた{泥|どろ}でいっぱいだという{意味|いみ}です。{雨|あめ}のあとは{小道|こみち}や{畑|はたけ}がぬかるみ、{靴|くつ}が{泥|どろ}だらけになります。"
+     },
      "tags": [
       "natur",
       "geologi",
@@ -158,7 +188,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dränera",
@@ -186,7 +220,18 @@
       {
        "sv": "Bonden dränerar åkern så att den inte blir för blöt.",
        "ja": "{農家|のうか}は、{畑|はたけ}がぬれすぎないように{排水|はいすい}します。"
+      },
+      {
+       "sv": "Den gamla åkern var dåligt dränerad och stod ofta under vatten.",
+       "ja": "その{古|ふる}い{畑|はたけ}は{排水|はいすい}が{悪|わる}く、よく{水|みず}につかっていました。"
       }
+     ],
+     "labelSv": "om mark",
+     "order": 1,
+     "collocations": [
+      "dränera en åker",
+      "dränera marken",
+      "dåligt dränerad"
      ],
      "explanation": {
       "sv": "Att dränera betyder att få bort vatten som annars blir kvar i marken. På en åker lägger man rör i jorden eller gräver diken, så att vattnet rinner bort. Lerjord behöver ofta dräneras, eftersom leran är tät och håller kvar vattnet. Man dränerar också runt husgrunder.",
@@ -200,8 +245,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dränera.2",
+     "ja": "（{力|ちから}やお{金|かね}を）{奪|うば}う、{消耗|しょうもう}させる",
+     "defSv": "Ta kraft eller pengar från någon, lite i taget.",
+     "defJa": "{人|ひと}から{力|ちから}やお{金|かね}を、{少|すこ}しずつ{奪|うば}っていく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det långa projektet dränerade henne på energi.",
+       "ja": "{長|なが}いプロジェクトで、{彼女|かのじょ}はすっかり{消耗|しょうもう}しました。"
+      }
+     ],
+     "labelSv": "om kraft",
+     "level": "C1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "geologi",
+      "jordarter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

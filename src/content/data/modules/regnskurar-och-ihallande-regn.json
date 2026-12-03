@@ -1,11 +1,11 @@
 {
  "id": "m.regnskurar-och-ihallande-regn",
- "contentVersion": 4,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Regnskurar och ihållande regn",
  "titleJa": "にわか{雨|あめ}と{降|ふ}り{続|つづ}く{雨|あめ}",
- "descriptionSv": "Regnskurar och ihållande regn: regnskur, lokal, övergående, kraftig, regndroppe, ösregn, skyfall, genomblöt, uppehåll, vattenpöl, regnbåge, regnområde, dagsregn, ihållande och uppklarnande.",
- "descriptionJa": "にわか{雨|あめ}と{降|ふ}り{続|つづ}く{雨|あめ}：にわか{雨|あめ}、{局地的|きょくちてき}な、{一時的|いちじてき}な、（{雨|あめ}が）{激|はげ}しい、{雨粒|あまつぶ}、どしゃ{降|ぶ}り、{豪雨|ごうう}、ずぶぬれの、{止|や}み{間|ま}、{水|みず}たまり、{虹|にじ}、{雨域|ういき}、{一日中|いちにちじゅう}{降|ふ}る{雨|あめ}、{長|なが}く{続|つづ}く、{晴|は}れてくること。",
+ "descriptionSv": "Lär dig skilja på korta, lokala regnskurar och regn som håller på hela dagen, förstå var de kommer ifrån och prata om hur man klarar en regnig helg.",
+ "descriptionJa": "{短|みじか}くて{局地的|きょくちてき}なにわか{雨|あめ}と、{一日中|いちにちじゅう}{降|ふ}り{続|つづ}く{雨|あめ}を{区別|くべつ}できるようになります。それぞれの{雨|あめ}がどこから{来|く}るかを{理解|りかい}し、{雨|あめ}の{週末|しゅうまつ}の{過|す}ごし{方|かた}について{話|はな}せるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
   "natur",
@@ -155,8 +155,18 @@
    }
   ],
   "factSources": [
-   "SMHI Kunskapsbanken: skurar kommer från konvektiva moln (stackmoln och bymoln), är kortvariga och lokala; ihållande nederbörd kommer från utbredda molnsystem (regnmoln) vid fronter.",
-   "Regnbågen: syns när solen står bakom betraktaren och solljuset bryts i regndroppar framför betraktaren (allmän fysik, t.ex. SMHI Kunskapsbanken, Regnbåge)."
+   {
+    "text": "Skurar kommer från konvektiva moln (stackmoln och bymoln) och är kortvariga och lokala; ihållande nederbörd kommer från utbredda molnsystem, ofta regnmoln vid fronter.",
+    "source": "SMHI Kunskapsbanken, ”Nederbörd”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En regnbåge syns när solen står bakom betraktaren och solljuset bryts och reflekteras i regndroppar framför betraktaren.",
+    "source": "SMHI Kunskapsbanken, ”Regnbåge”; Nationalencyklopedin, ”regnbåge”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +177,6 @@
    "Vad tycker du om att gå ut när det är dagsregn?",
    "Vad brukar man säga om regn i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }

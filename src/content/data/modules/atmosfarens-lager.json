@@ -1,11 +1,11 @@
 {
  "id": "m.atmosfarens-lager",
- "contentVersion": 4,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Atmosfärens lager",
  "titleJa": "{大気|たいき}の{層|そう}",
- "descriptionSv": "Atmosfärens lager: skikt, tyngdkraft, troposfär, flygplan, jetström, väderballong, stratosfär, ozon, ozonskikt, UV-strålning, mesosfär, meteor, termosfär, norrsken, satellit och rymd.",
- "descriptionJa": "{大気|たいき}の{層|そう}：{層|そう}、{重力|じゅうりょく}、{対流圏|たいりゅうけん}、{飛行機|ひこうき}、ジェット{気流|きりゅう}、{気象観測用|きしょうかんそくよう}の{気球|ききゅう}、{成層圏|せいそうけん}、オゾン、オゾン{層|そう}、{紫外線|しがいせん}、{中間圏|ちゅうかんけん}、{流星|りゅうせい}、{熱圏|ねつけん}、オーロラ、{人工衛星|じんこうえいせい}、{宇宙|うちゅう}。",
+ "descriptionSv": "Lär dig hur atmosfären är uppbyggd i lager från marken upp mot rymden, vad som händer i varje lager och varför ozonskiktet är viktigt.",
+ "descriptionJa": "{大気|たいき}が{地面|じめん}から{宇宙|うちゅう}に{向|む}かってどのような{層|そう}になっているか、それぞれの{層|そう}で{何|なに}が{起|お}こっているか、そしてオゾン{層|そう}がなぜ{大切|たいせつ}なのかを{学|まな}びます。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
@@ -159,12 +159,42 @@
    }
   ],
   "factSources": [
-   "Troposfären når cirka 8 km höjd vid polerna och 16–18 km vid ekvatorn, innehåller cirka 75–80 % av atmosfärens massa och nästan all vattenånga; temperaturen sjunker i genomsnitt cirka 6,5 °C per km (NOAA National Weather Service JetStream, ”Layers of the atmosphere”; SMHI Kunskapsbanken, ”Atmosfärens skikt”).",
-   "Stratosfären sträcker sig till cirka 50 km; ozonskiktet ligger cirka 15–35 km upp och absorberar det mesta av solens UV-strålning, vilket gör att temperaturen stiger med höjden (NASA, ”Ozone Facts”; NOAA, ”Stratosphere”).",
-   "Mesosfären (cirka 50–85 km) är atmosfärens kallaste skikt, ned till cirka −90 °C, och där brinner de flesta meteorer upp; i termosfären syns norrsken (cirka 100–300 km) och där kretsar ISS (cirka 400 km) (NASA, ”Earth's atmosphere layers”; Britannica, ”mesosphere”, ”thermosphere”, ”aurora”).",
-   "Jetströmmar blåser i ett smalt band nära tropopausen, cirka 9–12 km upp, ofta med över 100 m/s i kärnan (NOAA National Weather Service, ”The jet stream”).",
-   "Väderballonger (radiosonder) stiger till cirka 30–35 km innan de spricker (SMHI, ”Radiosondering”; NOAA, ”Radiosonde observations”).",
-   "Ozonhålet över Antarktis upptäcktes på 1980-talet; freoner förbjöds genom Montrealprotokollet (1987), och ozonskiktet återhämtar sig långsamt (UNEP; WMO Scientific Assessment of Ozone Depletion 2022)."
+   {
+    "text": "Troposfären når omkring 8 km höjd vid polerna och 16–18 km vid ekvatorn. Den innehåller ungefär 75–80 % av atmosfärens massa och nästan all vattenånga, och temperaturen sjunker i genomsnitt omkring 6,5 °C per km.",
+    "source": "NOAA National Weather Service, ”JetStream: Layers of the Atmosphere”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stratosfären sträcker sig upp till omkring 50 km. Ozonskiktet ligger ungefär 15–35 km upp och tar upp det mesta av solens UV-strålning, och därför stiger temperaturen med höjden där.",
+    "source": "NASA, ”Ozone Facts”; NOAA, ”Stratosphere”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Mesosfären, omkring 50–85 km upp, är atmosfärens kallaste lager, ned till omkring −90 °C, och där brinner de flesta meteorer upp. I termosfären syns norrsken, omkring 100–300 km upp, och där kretsar rymdstationen ISS, omkring 400 km upp.",
+    "source": "NASA, ”Earth’s Atmosphere”; Encyclopaedia Britannica, ”mesosphere”, ”thermosphere”, ”aurora”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jetströmmar blåser i ett smalt band omkring 9–12 km upp, ofta med över 100 m/s i mitten.",
+    "source": "NOAA National Weather Service, ”The Jet Stream”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Väderballonger med radiosonder stiger till omkring 30–35 km innan de spricker.",
+    "source": "SMHI, ”Radiosondering”; NOAA, ”Radiosonde Observations”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ozonhålet över Antarktis upptäcktes på 1980-talet. Genom Montrealprotokollet (1987) fasades freonerna ut, och ozonskiktet återhämtar sig långsamt.",
+    "source": "UNEP; WMO, ”Scientific Assessment of Ozone Depletion 2022”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +205,6 @@
    "Skulle du vilja åka upp i stratosfären? Varför eller varför inte?",
    "Vad tycker du är mest spännande med atmosfären?"
   ]
- }
+ },
+ "standard": 2
 }

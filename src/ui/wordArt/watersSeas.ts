@@ -7,7 +7,7 @@
  * word names. Sizes of watercourses are shown with people, bridges and boats. Digits only; no words, no brands,
  * no pointing fingers. Abstract words are small symbolic scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -112,7 +112,7 @@ export const WATERS_SEAS_MOTIFS: Record<string, Svg> = {
   // 2531 Flodens delar
   'vatt.flod': all(greenMap(), water('M50 4 C46 24 70 34 62 54 C54 74 34 82 40 112', 20), ship(50, 84, 0.7),
     tree(14, 40, 0.6), tree(96, 30, 0.6), tree(98, 90, 0.7), tree(16, 104, 0.6), house(92, 62, 0.8), house(20, 70, 0.7)),
-  'vatt.flod.2': harbour(42, all(boat(70, 42, 1.1, C.red), moon(56, 16, 6), arrow(84, 70, 84, 48, HL, 2.8), ring(100, 42, 6))),
+  'vatt.flod.2': harbour(42, all(waBob('vatt-flod2-b', 2, boat(70, 42, 1.1, C.red)), moon(56, 16, 6), waIn('vatt-flod2', 0, 12, arrow(84, 70, 84, 48, HL, 2.8)), ring(100, 42, 6))),
   'vatt.källa.2': all(bg(), path('M4 112 L4 50 C30 40 70 44 116 60 L116 112 Z', LAND, C.ink, 1.2), stone(40, 58, 12, 7), stone(58, 60, 9, 6, ROCK2), stone(28, 62, 7, 5),
     path('M46 60 C47 54 50 52 52 56 C54 52 57 54 56 60', 'none', FRESH2, 2), drop(44, 52, 0.8), drop(54, 50, 0.7), water('M50 64 C56 76 74 82 88 94 C96 100 104 106 116 108', 4), spruce(92, 62, 0.8), spruce(104, 66, 0.7), ring(50, 60, 13)),
   'vatt.biflod': all(greenMap(), water('M70 4 C66 30 74 60 66 112', 16), greyed(water('M90 4 C96 20 84 30 76 40', 5)), water('M8 50 C24 46 40 62 64 66', 6), line('M8 50 C24 46 40 62 64 66', HL, 2.2),
@@ -168,18 +168,18 @@ export const WATERS_SEAS_MOTIFS: Record<string, Svg> = {
   'vatt.fors': all(bg(), path('M4 30 L116 90 L116 112 L4 112 Z', '#7fb066', null), path('M4 34 L116 72 L116 100 L4 54 Z', FRESH, C.ink, 1.3),
     ...[[20, 44, 6], [40, 52, 7], [62, 60, 6], [84, 70, 7], [102, 80, 5], [52, 62, 4]].map(([x, y, r]) => all(stone(x!, y!, r!, f1(r! * 0.6), ROCK2), foam(x! - r!, y! - 2, 0.8))),
     flowA(14, 46, 36, 56, C.white, 2), flowA(64, 66, 88, 76, C.white, 2), spruce(14, 28, 0.5), spruce(100, 64, 0.5)),
-  'vatt.forsa': all(bg('#d6ecf8'), path('M4 20 C40 30 70 60 116 66 L116 104 C70 100 40 70 4 56 Z', FRESH2, C.ink, 1.3), ...range(5).map((i) => line(`M${8 + i * 6} ${30 + i * 6} C40 ${40 + i * 6} 70 ${70 + i * 4} 112 ${74 + i * 6}`, C.white, 1.6)),
-    stone(50, 70, 9, 6, ROCK2), stone(84, 86, 8, 5, ROCK2), foam(42, 64, 1.3), foam(76, 80, 1.3), foam(56, 70, 1), arrow(66, 50, 100, 60, HL, 3)),
+  'vatt.forsa': all(bg('#d6ecf8'), path('M4 20 C40 30 70 60 116 66 L116 104 C70 100 40 70 4 56 Z', FRESH2, C.ink, 1.3), moving('vatt-forsa', '0%{transform:translate(-10px,-4px);opacity:.3}100%{transform:translate(0,0);opacity:1}', { dur: 1.2 }, ...range(5).map((i) => line(`M${8 + i * 6} ${30 + i * 6} C40 ${40 + i * 6} 70 ${70 + i * 4} 112 ${74 + i * 6}`, C.white, 1.6))),
+    stone(50, 70, 9, 6, ROCK2), stone(84, 86, 8, 5, ROCK2), foam(42, 64, 1.3), foam(76, 80, 1.3), foam(56, 70, 1), waIn('vatt-forsa-pil', -14, -4, arrow(66, 50, 100, 60, HL, 3))),
   'vatt.fallhöjd': all(bg(), path('M4 112 L4 30 L56 30 L56 112 Z', ROCK, C.ink, 1.3), rect(56, 30, 10, 62, FRESH, 0, null), line('M58 32 L58 90 M62 32 L62 90', C.white, 1.2), ellipse(70, 96, 36, 10, FRESH2, C.ink, 1.2), rect(4, 24, 52, 6, LAND, 0, C.ink, 1),
     line('M84 30 L84 92', HL, 2.6), path('M80 36 L84 28 L88 36 Z M80 86 L84 94 L88 86 Z', HL, null), line('M66 30 L92 30 M76 94 L92 94', HL, 1.2, '3 2'), foam(66, 90)),
   'vatt.dåna': all(bg(), path('M4 112 L4 22 L34 22 L34 112 Z', ROCK, C.ink, 1.3), rect(34, 22, 14, 70, FRESH, 0, null), line('M38 24 L38 90 M43 24 L43 90', C.white, 1.3), ellipse(44, 98, 34, 10, FRESH2, C.ink, 1.2), foam(44, 92, 1.2),
-    ...[10, 18, 26].map((r) => path(`M${54 + r * 0.4} ${56 - r} A${r} ${r} 0 0 1 ${54 + r * 0.4} ${56 + r}`, 'none', HL, 2)),
+    waPulse('vatt-dana', ...[10, 18, 26].map((r) => path(`M${54 + r * 0.4} ${56 - r} A${r} ${r} 0 0 1 ${54 + r * 0.4} ${56 + r}`, 'none', HL, 2))),
     stand(94, 112, 0.6, fig(60, C.orange, 'shock'), reach(60, 1, -1, 48, 30), reach(60, 1, 1, 72, 30))),
   'vatt.virvel': all(bg(FRESH), ...range(4).map((i) => path(`M${60 + 8 + i * 9} 60 A${8 + i * 9} ${f1((8 + i * 9) * 0.8)} 0 1 1 ${60 - 8 - i * 9} 60`, 'none', i % 2 ? C.white : FRESH2, 2.4)),
     circle(60, 60, 4, DEEP, null), ellipse(88, 34, 5, 2.4, '#6b8e4e', C.ink, 1), arrow(96, 40, 88, 62, HL, 2.4), ellipse(30, 86, 4, 2, '#6b8e4e', C.ink, 1)),
   'vatt.forsränning': all(bg(), path('M4 40 L116 70 L116 112 L4 112 Z', FRESH, C.ink, 1.2), ...[[20, 56], [94, 84], [50, 94], [100, 102]].map(([x, y]) => all(stone(x!, y!, 6, 3.5, ROCK2), foam(x! - 6, y! - 2, 0.8))),
-    g('rotate(14 60 74)', ellipse(60, 76, 30, 8, C.orange, C.ink, 1.4), ...[44, 58, 72].map((x, i) => all(circle(x, 62, 4, C.skin, C.ink, 0.9), path(`M${x - 6} 63 C${x - 6} 56 ${x + 6} 56 ${x + 6} 63 Z`, [C.red, C.yellow, C.red][i]!, C.ink, 0.9), rect(x - 5, 66, 10, 8, C.red, 2, C.ink, 0.9))),
-      line('M50 70 L40 84 M78 70 L88 84', WOOD2, 1.6)), foam(30, 80), foam(88, 92)),
+    waIn('vatt-forsranning', -16, -4, g('rotate(14 60 74)', ellipse(60, 76, 30, 8, C.orange, C.ink, 1.4), ...[44, 58, 72].map((x, i) => all(circle(x, 62, 4, C.skin, C.ink, 0.9), path(`M${x - 6} 63 C${x - 6} 56 ${x + 6} 56 ${x + 6} 63 Z`, [C.red, C.yellow, C.red][i]!, C.ink, 0.9), rect(x - 5, 66, 10, 8, C.red, 2, C.ink, 0.9))),
+      line('M50 70 L40 84 M78 70 L88 84', WOOD2, 1.6))), foam(30, 80), foam(88, 92)),
   'vatt.vattenkraft': all(bg(), mountain(24, 60, 36, 30, ROCK, false), rect(4, 40, 40, 30, FRESH, 0, null), path('M44 36 L56 36 L62 112 L44 112 Z', CONCRETE, C.ink, 1.3), line('M50 56 L74 96', C.dark, 4),
     rect(68, 90, 18, 14, C.grey, 2, C.ink, 1.2), circle(77, 97, 4, C.white, C.ink, 1), line('M75 97 L79 97 M77 95 L77 99', C.ink, 1), rect(62, 104, 54, 8, FRESH, 0, null),
     line('M100 30 L94 88 M100 30 L106 88 M96 50 L104 50 M95 66 L105 66', C.dark, 1.4), line('M86 97 L98 82', C.dark, 1), path('M104 16 L98 26 L102 26 L98 36 L108 22 L104 22 L108 16 Z', C.yellow, C.ink, 1), ring(77, 97, 11)),
@@ -193,11 +193,11 @@ export const WATERS_SEAS_MOTIFS: Record<string, Svg> = {
     house(30, 70, 0.8), house(90, 66, 0.8), tree(16, 40, 0.6), tree(100, 34, 0.6), ring(60, 77, 14)),
   'vatt.delta-noun': all(deltaMap(), path('M18 92 L60 44 L102 92 Z', 'none', HL, 2.6)),
   'vatt.flodarm': deltaMap(3),
-  'vatt.förgrena-sig': all(greenMap(), water('M60 112 C60 96 60 84 60 72', 10), water('M60 72 C52 56 36 46 22 30', 6), water('M60 72 C70 56 84 46 98 30', 6), water('M30 40 C28 28 28 18 24 6', 3), water('M30 40 C40 30 44 18 48 6', 3),
-    water('M90 40 C84 28 80 16 78 6', 3), water('M90 40 C100 30 104 20 110 8', 3), ring(60, 72, 10), ring(30, 40, 6), ring(90, 40, 6)),
-  'vatt.breda-ut-sig': all(greenMap('#cfe3b4'), water('M60 4 C60 20 60 30 60 40', 8), path('M60 40 C30 50 14 80 14 104 L106 104 C106 80 90 50 60 40 Z', '#a9d8f2', C.ink, 1.1), ...[[-1, 0.6], [-0.4, 1], [0.4, 1], [1, 0.6]].map(([dx, dy]) => arrow(60, 52, f1(60 + dx! * 38), f1(52 + dy! * 40), HL, 2.4))),
+  'vatt.förgrena-sig': all(greenMap(), water('M60 112 C60 96 60 84 60 72', 10), moving('vatt-forgrena-1', '0%,10%{opacity:0}40%,100%{opacity:1}', { dur: 3.2 }, water('M60 72 C52 56 36 46 22 30', 6), water('M60 72 C70 56 84 46 98 30', 6)), moving('vatt-forgrena-2', '0%,40%{opacity:0}70%,100%{opacity:1}', { dur: 3.2 }, water('M30 40 C28 28 28 18 24 6', 3), water('M30 40 C40 30 44 18 48 6', 3),
+    water('M90 40 C84 28 80 16 78 6', 3), water('M90 40 C100 30 104 20 110 8', 3)), ring(60, 72, 10), ring(30, 40, 6), ring(90, 40, 6)),
+  'vatt.breda-ut-sig': all(greenMap('#cfe3b4'), water('M60 4 C60 20 60 30 60 40', 8), waGrow('vatt-breda-ut-sig', path('M60 40 C30 50 14 80 14 104 L106 104 C106 80 90 50 60 40 Z', '#a9d8f2', C.ink, 1.1)), ...[[-1, 0.6], [-0.4, 1], [0.4, 1], [1, 0.6]].map(([dx, dy]) => arrow(60, 52, f1(60 + dx! * 38), f1(52 + dy! * 40), HL, 2.4))),
   'vatt.sjunka-undan': all(bg(), field(56, '#9cbf74'), path('M4 72 C30 70 90 74 116 70 L116 112 L4 112 Z', MUD, null), ellipse(36, 90, 14, 4, FRESH, C.ink, 1), ellipse(84, 98, 18, 5, FRESH, C.ink, 1), house(100, 56, 0.8), tree(16, 60, 0.6),
-    greyed(line('M4 62 L116 62', FRESH2, 2.4, '4 3')), arrow(60, 64, 60, 88, HL, 2.6)),
+    greyed(line('M4 62 L116 62', FRESH2, 2.4, '4 3')), waIn('vatt-sjunka-undan', 0, -12, arrow(60, 64, 60, 88, HL, 2.6))),
   'vatt.risfält': all(bg(), ...range(3).map((i) => all(rect(4, 40 + i * 24, 112, 24, LAND2, 0, C.ink, 1), rect(8, 44 + i * 24, 104, 18, FRESH, 0, null), ...range(9).map((j) => line(`M${14 + j * 12} ${60 + i * 24} l-2 -9 M${14 + j * 12} ${60 + i * 24} l0 -11 M${14 + j * 12} ${60 + i * 24} l2 -9`, '#5aa04a', 1.2)))),
     mountain(30, 40, 50, 22, '#7fb066', false), mountain(90, 40, 52, 28, '#6a9a58', false)),
   'vatt.bräckvatten': all(greenMap(), rect(4, 70, 112, 42, SEA, 0, null), water('M60 4 C56 24 64 44 60 70', 14), path('M40 70 C40 86 80 86 80 70 Z', '#5aa3cf', null), waves(10, 110, 100), oval(60, 76, 26, 14), fish(44, 50, 0.9, C.green), fish(90, 96, 1, C.orange), fish(64, 76, 0.9, C.yellow)),
@@ -223,8 +223,8 @@ export const WATERS_SEAS_MOTIFS: Record<string, Svg> = {
   'vatt.isberg': all(bg(), rect(4, 40, 112, 72, SEA, 0, null), path('M40 40 L48 20 L58 26 L66 12 L78 40 Z', SNOW, C.ink, 1.3), path('M40 40 L78 40 L92 64 L84 96 L56 104 L30 88 L26 60 Z', ICE2, C.ink, 1.1), line('M4 40 L116 40', C.white, 1.4), waves(80, 112, 46), ship(100, 38, 0.4), oval(58, 64, 40, 46)),
 
   // 2536 Tidvatten och havsströmmar
-  'vatt.ebb': harbour(90, all(path('M34 96 C60 92 80 96 116 94 L116 106 L34 106 Z', MUD2, null), g('rotate(-8 64 96)', boat(64, 96, 1.1, C.red)), line('M34 58 L34 90', '#4f7a3a', 3), path('M34 56 L40 58 L34 62 Z', '#4f7a3a', null), moon(56, 16, 6), arrow(84, 50, 84, 80, HL, 2.8), ring(100, 90, 6))),
-  'vatt.strömma': all(bg(SEA), waves(8, 108, 20), waves(8, 108, 104), path('M4 54 C30 40 60 70 90 52 L116 46 L116 64 L90 70 C60 88 30 58 4 72 Z', '#7fc0e8', C.ink, 1.1), ...[[14, 62], [40, 64], [66, 70], [90, 60]].map(([x, y]) => flowA(x!, y!, x! + 16, y! - 2, FLOW, 2)), bottle(54, 40, 0.5, -10), arrow(96, 80, 114, 74, HL, 2.6)),
+  'vatt.ebb': harbour(90, all(path('M34 96 C60 92 80 96 116 94 L116 106 L34 106 Z', MUD2, null), g('rotate(-8 64 96)', boat(64, 96, 1.1, C.red)), line('M34 58 L34 90', '#4f7a3a', 3), path('M34 56 L40 58 L34 62 Z', '#4f7a3a', null), moon(56, 16, 6), waIn('vatt-ebb', 0, -12, arrow(84, 50, 84, 80, HL, 2.8)), ring(100, 90, 6))),
+  'vatt.strömma': all(bg(SEA), waves(8, 108, 20), waves(8, 108, 104), path('M4 54 C30 40 60 70 90 52 L116 46 L116 64 L90 70 C60 88 30 58 4 72 Z', '#7fc0e8', C.ink, 1.1), waIn('vatt-stromma', -10, 0, ...[[14, 62], [40, 64], [66, 70], [90, 60]].map(([x, y]) => flowA(x!, y!, x! + 16, y! - 2, FLOW, 2))), waBob('vatt-stromma-b', 2, bottle(54, 40, 0.5, -10)), arrow(96, 80, 114, 74, HL, 2.6)),
   'vatt.ekvator': all(bg('#24304f'), circle(60, 60, 42, SEA, C.ink, 1.8), blob(40, 40, 1.2, LAND, 10), blob(76, 80, 1, LAND, -20), blob(84, 36, 0.8, LAND, 30), ellipse(60, 60, 42, 8, 'none', HL, 3), sun(60, 14, 5), circle(60, 18, 0.1, 'none', null)),
   'vatt.isfri': all(bg(), field(30, SNOW), rect(4, 44, 56, 68, SEA, 0, null), waves(8, 56, 60), ship(30, 64, 0.8), house(16, 40, 0.7, '#e8d9c0', '#b84a3a'), okC(50, 22, 6),
     greyed(rect(64, 44, 52, 68, ICE, 0, null), line('M66 60 L84 64 L96 58 L114 66 M70 80 L90 84 L112 78', C.ink, 1), ship(90, 70, 0.6)), line('M62 30 L62 112', C.ink, 1.2), ban(90, 22, 6)),
@@ -237,13 +237,13 @@ export const WATERS_SEAS_MOTIFS: Record<string, Svg> = {
 
   // 2537 Vattnets kretslopp
   'vatt.avdunsta': all(bg(), field(80, '#c9b48a'), sun(90, 22, 8), greyed(ellipse(50, 94, 34, 9, 'none', FRESH2, 1.4)), ellipse(50, 94, 20, 5, FRESH, C.ink, 1.2),
-    ...[36, 50, 64].map((x) => path(`M${x} 84 C${x - 4} 76 ${x + 4} 70 ${x} 62 C${x - 4} 56 ${x + 4} 50 ${x} 44`, 'none', HL, 2)), circle(50, 30, 0.1, 'none', null)),
+    waIn('vatt-avdunsta', 0, 12, ...[36, 50, 64].map((x) => path(`M${x} 84 C${x - 4} 76 ${x + 4} 70 ${x} 62 C${x - 4} 56 ${x + 4} 50 ${x} 44`, 'none', HL, 2))), circle(50, 30, 0.1, 'none', null)),
   'vatt.kondensera': all(bg('#f3ede2'), rect(4, 92, 112, 20, WOOD, 0, C.ink, 1.2), at(60, 70, 2, path('M-10 -20 L10 -20 L8 10 L-8 10 Z', '#e4f2fa', C.ink, 0.8), path('M-9 -12 L9 -12 L8 9 L-8 9 Z', '#bfe3f5', null), rect(-5, -10, 5, 5, ICE, 1, C.ink, 0.5), rect(1, -6, 5, 5, ICE, 1, C.ink, 0.5)),
-    ...[[44, 44], [42, 66], [46, 80], [76, 50], [78, 70], [74, 84], [80, 60]].map(([x, y]) => drop(x!, y!, 0.8, '#9fd4f0')), thermo(100, 64, 4, '#5aa7d6'), ...[16, 24].map((x) => path(`M${x} 80 C${x - 3} 72 ${x + 3} 66 ${x} 58`, 'none', '#b9c4cc', 1.4)), oval(60, 66, 26, 30)),
+    moving('vatt-kondensera', '0%,20%{opacity:0}70%,100%{opacity:1}', { dur: 3 }, ...[[44, 44], [42, 66], [46, 80], [76, 50], [78, 70], [74, 84], [80, 60]].map(([x, y]) => drop(x!, y!, 0.8, '#9fd4f0'))), thermo(100, 64, 4, '#5aa7d6'), ...[16, 24].map((x) => path(`M${x} 80 C${x - 3} 72 ${x + 3} 66 ${x} 58`, 'none', '#b9c4cc', 1.4)), oval(60, 66, 26, 30)),
   'vatt.nederbörd': all(bg(), field(96, LAND), cloud(40, 24, 1.2, '#c9d1d9'), cloud(84, 22, 1.1, '#c9d1d9'), rain(24, 42, 5), rain(28, 58, 4), ...[[74, 44], [86, 52], [96, 44], [80, 64], [94, 70]].map(([x, y]) => flake(x!, y!, 1.3)),
     rect(56, 74, 10, 22, '#e4f2fa', 1, C.ink, 1.1), rect(57, 84, 8, 11, FRESH, 0, null), ...range(4).map((i) => line(`M56 ${78 + i * 4} L59 ${78 + i * 4}`, C.ink, 0.8))),
   'vatt.dagg': all(bg('#fbe9d6'), sun(96, 30, 8), field(96, '#6aa04e'), ...range(9).map((i) => { const x = 14 + i * 11, h = 40 + (i % 3) * 12; return all(path(`M${x - 3} 112 C${x - 2} ${112 - h / 2} ${x + 2} ${112 - h} ${x + 4} ${112 - h} C${x + 2} ${112 - h / 2} ${x + 2} 100 ${x + 3} 112 Z`, '#5f9e48', C.ink, 0.8), drop(x + 2, 112 - h * 0.6, 0.7, '#cfeaff')); }), oval(48, 82, 18, 14)),
-  'vatt.sippra': all(bg(), field(36, LAND), strata(40), ...[[30, 50], [36, 62], [28, 74], [80, 52], [74, 66], [84, 78]].map(([x, y]) => drop(x!, y!, 0.7)), arrow(56, 46, 56, 84, HL, 2.6), cloud(40, 14, 0.8, '#c9d1d9'), rain(30, 24, 4), rect(4, 90, 112, 22, '#6aaedb', 0, null), line('M4 90 L116 90', C.ink, 1)),
+  'vatt.sippra': all(bg(), field(36, LAND), strata(40), waIn('vatt-sippra', 0, -10, ...[[30, 50], [36, 62], [28, 74], [80, 52], [74, 66], [84, 78]].map(([x, y]) => drop(x!, y!, 0.7))), waIn('vatt-sippra-pil', 0, -10, arrow(56, 46, 56, 84, HL, 2.6)), cloud(40, 14, 0.8, '#c9d1d9'), rain(30, 24, 4), rect(4, 90, 112, 22, '#6aaedb', 0, null), line('M4 90 L116 90', C.ink, 1)),
 };
 
 function strata(y0: number): Svg { return all(rect(4, y0, 112, 50, '#b8916a', 0, null), ...[[14, 50], [44, 60], [70, 48], [96, 70], [20, 80], [60, 82], [100, 52]].map(([x, y]) => ellipse(x!, y!, 4, 2.4, ROCK, C.ink, 0.6)), line(`M4 ${y0} L116 ${y0}`, C.ink, 1)); }

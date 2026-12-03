@@ -1,11 +1,11 @@
 {
  "id": "m.moran-och-flyttblock",
- "contentVersion": 8,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Morän och flyttblock",
  "titleJa": "モレーンと{迷子石|まいごいし}",
- "descriptionSv": "Morän och flyttblock: åker, stenig, stenmur, föra med sig, slipa, transportera, lämna kvar, morän, osorterad, kantig, avlagring, ändmorän, stenblock, flyttblock, ton och sägen.",
- "descriptionJa": "モレーンと{迷子石|まいごいし}：{畑|はたけ}、{石|いし}の{多|おお}い、{石垣|いしがき}、{運|はこ}んでいく、{磨|みが}く、{運|はこ}ぶ、{残|のこ}す、モレーン、ばらばらの、{角|かど}ばった、{堆積物|たいせきぶつ}、{終堆石|しゅうたいせき}、{大|おお}きな{石|いし}、{迷子石|まいごいし}、トン、{言|い}い{伝|つた}え。",
+ "descriptionSv": "Du lär dig berätta om stenarna som inlandsisen lämnade efter sig: varför åkrarna är steniga, vad morän är och hur stora flyttblock har hamnat där de ligger.",
+ "descriptionJa": "{氷床|ひょうしょう}が{残|のこ}していった{石|いし}について{話|はな}せるようになります。なぜ{畑|はたけ}に{石|いし}が{多|おお}いのか、モレーンとは{何|なに}か、{大|おお}きな{迷子石|まいごいし}がどうやって{今|いま}の{場所|ばしょ}に{来|き}たのかを{学|まな}びます。",
  "categoryId": "R05-A01-T05",
  "tags": [
   "natur",
@@ -87,10 +87,10 @@
  "reading": {
   "titleSv": "Stenarna som isen lämnade",
   "paragraphs": [
-   "Yuki hälsar på sin vän Erik, som har en gård i Småland. Åkrarna är steniga, och runt dem går långa stenmurar. – Förr plockade man bort stenarna för hand och lade dem i murar, berättar Erik. Men varje vår kommer det fram nya stenar ur marken.",
-   "– Stenarna kommer från istiden, säger Erik. Inlandsisen förde med sig sten, grus och lera när den rörde sig. Den slipade berget och transporterade allt långa vägar. Isen lämnade kvar materialet när den smälte. Det kallas morän.",
+   "Yuki hälsar på sin vän Anders, som har en gård i Småland. Åkrarna är steniga, och runt dem går långa stenmurar. – Förr plockade man bort stenarna för hand och lade dem i murar, berättar Anders. Men varje vår kommer det fram nya stenar ur marken.",
+   "– Stenarna kommer från istiden, säger Anders. Inlandsisen förde med sig sten, grus och lera när den rörde sig. Den slipade berget och transporterade allt långa vägar. Isen lämnade kvar materialet när den smälte. Det kallas morän.",
    "Morän är osorterad: stora block, kantiga stenar, sand och lera ligger blandade. Den är den vanligaste avlagringen i Sverige och täcker ungefär tre fjärdedelar av landet. På några ställen stod kanten på isen stilla länge. Där lade isen upp långa ryggar av morän, så kallade ändmoräner.",
-   "I skogskanten ligger ett enormt stenblock, stort som ett hus. – Det är ett flyttblock, säger Erik. Isen har flyttat det många mil. Stenen är inte av samma sort som berget här omkring. Den väger säkert flera hundra ton.",
+   "I skogskanten ligger ett enormt stenblock, stort som ett hus. – Det är ett flyttblock, säger Anders. Isen har flyttat det många mil. Stenen är inte av samma sort som berget här omkring. Den väger säkert flera hundra ton.",
    "– Enligt en gammal sägen var det en jätte som kastade stenen, fortsätter han. Jätten ville träffa kyrkan i byn, men han kastade för kort. Yuki skrattar. – Isen är nog en bättre förklaring, säger hon."
   ],
   "questions": [
@@ -98,7 +98,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har man gjort med stenarna på Eriks åkrar?",
+    "promptSv": "Vad har man gjort med stenarna på Anderss åkrar?",
     "options": [
      "Sålt dem",
      "Lagt dem i stenmurar",
@@ -159,12 +159,36 @@
    }
   ],
   "factSources": [
-   "Morän är en osorterad jordart av block, sten, grus, sand och lera som inlandsisen har transporterat och avsatt. Den är Sveriges vanligaste jordart och täcker omkring 75 procent av landytan (SGU).",
-   "Ändmoräner bildas framför en iskant som står still under lång tid (SGU, Nationalencyklopedin).",
-   "Flyttblock är block som isen har transporterat långt, ofta av en annan bergart än berggrunden där de ligger (SGU).",
-   "I stenrika odlingsbygder, till exempel i Småland, har odlingssten lagts i stenmurar; tjälen lyfter nya stenar upp mot ytan.",
-   "Sägner om jättar som kastade stora stenar mot kyrkor är vanliga i svensk folktro.",
-   "Yuki och Erik är påhittade personer."
+   {
+    "text": "Morän är en osorterad jordart av block, sten, grus, sand och lera som inlandsisen har transporterat och avsatt. Den är Sveriges vanligaste jordart och täcker omkring 75 procent av landytan.",
+    "source": "SGU, Sveriges geologiska undersökning (jordarter, morän)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ändmoräner bildas framför en iskant som står still under lång tid.",
+    "source": "SGU, Sveriges geologiska undersökning; Nationalencyklopedin (ändmorän)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Flyttblock är block som isen har transporterat långt, ofta av en annan bergart än berggrunden där de ligger.",
+    "source": "SGU, Sveriges geologiska undersökning (flyttblock)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I stenrika odlingsbygder, till exempel i Småland, har odlingssten lagts i stenmurar; tjälen lyfter nya stenar upp mot ytan.",
+    "source": "Naturvårdsverket (stenmurar i jordbruksmark); SGU, Sveriges geologiska undersökning",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sägner om jättar som kastade stora stenar mot kyrkor finns på många platser i Sverige.",
+    "source": "Nationalencyklopedin (jätte); Institutet för språk och folkminnen",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +199,6 @@
    "Hur skulle det vara att odla en åker full av morän?",
    "Känner du till sägner om stenar eller berg från ditt eget land?"
   ]
- }
+ },
+ "standard": 2
 }
