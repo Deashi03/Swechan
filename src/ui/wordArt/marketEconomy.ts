@@ -6,7 +6,7 @@
  * building and a columned central bank with a coin. Grey reference where a contrast helps. No words in
  * the pictures and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, padlock, cloud, sun, drops } from './people';
 import { P as F, type Mood, greyed, coin } from './blindFix';
@@ -161,21 +161,21 @@ export const MARKET_ECONOMY_MOTIFS: Record<string, Svg> = {
   'mark.efterfråga': all(shop(26, 74, 1.1), ...[0, 1, 2].map((i) => all(mini(66 + i * 20, 98, [C.orange, C.sky, C.purple][i]!, 'smile', 0.7))), say(92, 58, 40, 26, 86, 86, all(cup(84, 60, 0.8), ex(102, 58, 12))), ground),
   'mark.marknadspris': all(mini(16, 96, C.orange, 'smile', 0.8), mini(104, 96, C.sky, 'smile', 0.8), balance(60, 40, 0, coin(0, -3, 5), apple(0, -3, 5)), ptag(60, 18, 1.1), ground),
   'mark.stiga': all(greyed(ptag(30, 92, 0.9), thermo(86, 92, 1.0, 0.25)), ptag(30, 34, 1.1), thermo(86, 46, 1.0, 0.9), arrow(30, 78, 30, 52, RED, 2.6), arrow(60, 96, 60, 20, RED, 3)),
-  'mark.sjunka.2': all(chart(10, 50, 70, 56, [0.95, 0.75, 0.5, 0.3, 0.1], C.green), arrow(88, 46, 88, 96, C.green, 3), ptag(92, 106, 0.8), greyed(ptag(30, 26, 1.0))),
+  'mark.sjunka.2': all(chart(10, 50, 70, 56, [0.95, 0.75, 0.5, 0.3, 0.1], C.green), waIn('markSjunka', 0, -18, arrow(88, 46, 88, 96, C.green, 3)), ptag(92, 106, 0.8), greyed(ptag(30, 26, 1.0))),
   'mark.bristvara': all(shelfEmpty(10, 20, 60, 86), milk(56, 76, 1.0), ...[0, 1, 2].map((i) => mini(84 + (i % 2) * 18, 40 + i * 26, [C.orange, C.purple, C.sky][i]!, 'frown', 0.6)), warn(40, 40, 0.9), ground),
   'mark.överskott.2': all(...Array.from({ length: 18 }, (_, i) => milk(18 + (i % 6) * 13, 104 - Math.floor(i / 6) * 22, 1.2)), greyed(mini(106, 92, C.grey, 'flat', 0.7), cart(106, 116, 0.5))),
-  'mark.hamstra': all(fig(26, C.orange, 'shock', { h: 0.86 }), reach(26, 0.86, 1, 50, 78), cart(74, 98, 1.3, all(...Array.from({ length: 10 }, (_, i) => roll(-12 + (i % 4) * 8, -26 - Math.floor(i / 4) * 12, 1.1)))), greyed(shelfEmpty(94, 18, 22, 60)), ground),
+  'mark.hamstra': all(fig(26, C.orange, 'shock', { h: 0.86 }), reach(26, 0.86, 1, 50, 78), waIn('markHamstra', 18, 0, cart(74, 98, 1.3, all(...Array.from({ length: 10 }, (_, i) => roll(-12 + (i % 4) * 8, -26 - Math.floor(i / 4) * 12, 1.1))))), greyed(shelfEmpty(94, 18, 22, 60)), ground),
   'mark.planekonomi': all(govt(60, 30, 0.9), ...[22, 60, 98].map((x) => all(shop(x, 96, 0.55), ptag(x, 70, 0.6))), line('M60 46 L22 60 M60 46 L60 60 M60 46 L98 60', HL, 1.6)),
 
   // ── 1542 Priser och konkurrens ──
   'mark.konkurrent': all(stall(30, 78, 0.9, C.green, all(apple(-10, -6), apple(0, -6), apple(10, -6))), stall(90, 78, 0.9, C.green, all(apple(-10, -6), apple(0, -6), apple(10, -6))), mini(30, 58, C.green, 'frown', 0.6), mini(90, 58, RED, 'smile', 0.6), ring(90, 60, 28, HL), line('M38 52 L56 50', C.grey, 1.4, '2 2'), ground),
-  'mark.konkurrera': all(line('M100 56 L100 112', C.ink, 1.6), path('M100 56 L114 60 L100 64 Z', C.green, C.ink, 1), mini(110, 96, C.yellow, 'smile', 0.6), coin(110, 78, 5), g('translate(-24 0)', fig(40, RED, 'laugh', { h: 0.8 }), box(56, 78, 12, 10)), g('translate(14 0)', fig(40, C.denim, 'laugh', { h: 0.8 }), box(56, 78, 12, 10)), line('M6 60 L18 60 M4 72 L16 72 M6 84 L18 84', C.grey, 1.6), ground),
+  'mark.konkurrera': all(line('M100 56 L100 112', C.ink, 1.6), path('M100 56 L114 60 L100 64 Z', C.green, C.ink, 1), mini(110, 96, C.yellow, 'smile', 0.6), coin(110, 78, 5), waIn('markKonkA', -14, 0, g('translate(-24 0)', fig(40, RED, 'laugh', { h: 0.8 }), box(56, 78, 12, 10))), waIn('markKonkB', -20, 0, g('translate(14 0)', fig(40, C.denim, 'laugh', { h: 0.8 }), box(56, 78, 12, 10))), line('M6 60 L18 60 M4 72 L16 72 M6 84 L18 84', C.grey, 1.6), ground),
   'mark.konkurrenskraftig': all(shop(34, 76, 1.1), star(34, 40, 6, C.gold), ptag(34, 22, 0.8, '#c8e8b8'), people(14, 102, 3, 20, 0.5, (i) => [C.orange, C.sky, C.purple][i]!), greyed(shop(96, 76, 0.75), ptag(96, 46, 0.6)), ground),
   'mark.prissättning': all(fig(30, C.navy, 'calm', { h: 0.88 }), table(84, 40, 112), reach(30, 0.88, 1, 60, 72), tag(76, 72, 1.3, '#f6e3a8', all(coin(2, 0, 4), q(11, 0, 9))), pen(62, 66, 0.8, 30), calcu(100, 74, 0.8)),
-  'mark.priskrig': all(shop(20, 84, 0.7), shop(100, 84, 0.7), ...[0, 1, 2].map((i) => all(tag(24 + i * 6, 28 + i * 16, 0.6 - i * 0.1), tag(96 - i * 6, 28 + i * 16, 0.6 - i * 0.1))), bolt2(60, 40, 1.4), arrow(46, 26, 50, 62, RED, 1.8), arrow(74, 26, 70, 62, RED, 1.8), ground),
-  'mark.pressa-priserna': all(rect(30, 8, 60, 14, C.grey, 2, C.ink, 1.4), line('M60 22 L60 32', C.ink, 4), rect(26, 32, 68, 8, C.silver, 2, C.ink, 1.4), tag(60, 58, 1.6, '#f6e3a8', coin(4, 0, 4)), arrow(18, 30, 18, 70, HL, 2.4), arrow(102, 30, 102, 70, HL, 2.4), people(30, 98, 3, 30, 0.6, (i) => [RED, C.denim, C.green][i]!)),
-  'mark.monopol': all(shop(40, 76, 1.3), tag(40, 26, 1.0, '#f6e3a8', all(coin(0, 0, 4), coin(9, 0, 4))), ...[0, 1, 2].map((i) => all(rect(76, 14 + i * 32, 32, 24, 'none', 2, C.grey, 1.2), cross(92, 26 + i * 32, 0.8))), people(16, 104, 4, 16, 0.4, (i) => [C.orange, C.sky, C.purple, C.green][i]!, () => 'frown')),
-  'mark.dominera': all(shop(40, 70, 2.0), mini(40, 18, RED, 'smile', 0.8), ...[0, 1, 2].map((i) => shop(84 + i * 13, 104, 0.3)), mini(84, 84, C.sky, 'frown', 0.35), mini(110, 84, C.orange, 'frown', 0.35), ground),
+  'mark.priskrig': all(shop(20, 84, 0.7), shop(100, 84, 0.7), ...[0, 1, 2].map((i) => all(tag(24 + i * 6, 28 + i * 16, 0.6 - i * 0.1), tag(96 - i * 6, 28 + i * 16, 0.6 - i * 0.1))), waPulse('markPriskrig', bolt2(60, 40, 1.4)), arrow(46, 26, 50, 62, RED, 1.8), arrow(74, 26, 70, 62, RED, 1.8), ground),
+  'mark.pressa-priserna': all(waIn('markPressa', 0, -10, rect(30, 8, 60, 14, C.grey, 2, C.ink, 1.4), line('M60 22 L60 32', C.ink, 4), rect(26, 32, 68, 8, C.silver, 2, C.ink, 1.4)), tag(60, 58, 1.6, '#f6e3a8', coin(4, 0, 4)), arrow(18, 30, 18, 70, HL, 2.4), arrow(102, 30, 102, 70, HL, 2.4), people(30, 98, 3, 30, 0.6, (i) => [RED, C.denim, C.green][i]!)),
+  'mark.monopol': all(shop(40, 76, 1.3), tag(40, 26, 1.0, '#f6e3a8', all(coin(0, 0, 4), coin(9, 0, 4))), ...[0, 1, 2].map((i) => all(rect(76, 14 + i * 32, 32, 24, 'none', 2, C.grey, 1.2), waPulse(`markMonopol${i}`, cross(92, 26 + i * 32, 0.8)))), people(16, 104, 4, 16, 0.4, (i) => [C.orange, C.sky, C.purple, C.green][i]!, () => 'frown')),
+  'mark.dominera': all(waGrow('markDominera', shop(40, 70, 2.0), mini(40, 18, RED, 'smile', 0.8)), ...[0, 1, 2].map((i) => shop(84 + i * 13, 104, 0.3)), mini(84, 84, C.sky, 'frown', 0.35), mini(110, 84, C.orange, 'frown', 0.35), ground),
   'mark.kartell': all(...[24, 60, 96].map((x, i) => all(mini(x, 70, [C.navy, C.purple, C.brown][i]!, 'smile', 0.9), ptag(x, 100, 0.7))), line('M10 50 C30 30 90 30 110 50', C.grey, 1.6, '3 3'), say(60, 24, 30, 18, 60, 52, T(60, 28, '...', 12, C.navy)), padlock(108, 20, 0.8, false, C.grey)),
   'mark.Konkurrensverket': all(columns(30, 40, 1.0, '#e8eef4'), mag(76, 46, 1.6), shop(76, 94, 0.5), shop(104, 94, 0.5), ptag(76, 76, 0.5), ptag(104, 76, 0.5), ground),
   'mark.avreglering': all(rect(8, 60, 10, 52, C.grey, 1, C.ink, 1.2), path('M18 66 L44 52 L44 70 L18 84 Z', C.grey2, C.ink, 1.2), padlock(30, 30, 1.2, true, C.gold), ...[0, 1, 2].map((i) => all(shop(66 + i * 20, 98 - (i % 2) * 6, 0.45))), arrow(30, 98, 50, 98, HL, 2), ground),
@@ -200,14 +200,14 @@ export const MARKET_ECONOMY_MOTIFS: Record<string, Svg> = {
   'mark.marknadsandel': all(pie(46, 56, 34, 0.3, RED), greyed(shop(100, 90, 0.5)), shop(100, 30, 0.5), circle(100, 56, 5, RED, C.ink, 1), ring(60, 30, 10, HL)),
 
   // ── 1544 Produktivitet och tillväxt ──
-  'mark.producera': all(factory(36, 70, 1.2), belt(66, 114, 86), box(76, 80, 12, 10), box(92, 80, 12, 10), box(108, 80, 12, 10), arrow(66, 64, 110, 64, HL, 2), ground),
-  'mark.produktion': all(belt(8, 112, 70), ...[18, 36, 54, 72, 90].map((x) => box(x, 64, 14, 10)), barChart(84, 34, 1.1, [4, 8, 12, 16], C.green), factory(28, 30, 0.5)),
+  'mark.producera': all(factory(36, 70, 1.2), belt(66, 114, 86), waIn('markProducera', -16, 0, box(76, 80, 12, 10), box(92, 80, 12, 10), box(108, 80, 12, 10)), arrow(66, 64, 110, 64, HL, 2), ground),
+  'mark.produktion': all(belt(8, 112, 70), ...[18, 36, 54, 72, 90].map((x) => box(x, 64, 14, 10)), waGrow('markProduktion', barChart(84, 34, 1.1, [4, 8, 12, 16], C.green)), factory(28, 30, 0.5)),
   'mark.BNP': all(land(30, 50, 1.4, '#d8eccf', true), arrow(56, 50, 70, 50, HL, 2), ...Array.from({ length: 8 }, (_, i) => ellipse(94, 100 - i * 7, 16, 5, C.gold, C.ink, 1.1)), car(20, 104, 0.5, RED), box(40, 104, 12, 10), cup(54, 104, 0.8), line('M74 104 L74 46', C.grey, 1.4)),
   'mark.produktivitet': all(...[0, 1, 2].map((i) => all(clock(24 + i * 36, 18, 9, 1, 0), ...Array.from({ length: [1, 2, 4][i]! }, (_, j) => box(24 + i * 36, 104 - j * 12, 18, 11)))), arrow(14, 90, 100, 42, C.green, 2.4), line('M6 112 L114 112', C.ink, 1.4)),
   'mark.effektivisera': all(greyed(fig(18, C.grey, 'sleepy', { h: 0.6 }), line('M30 30 C40 10 46 50 54 30', C.grey, 2), clock(40, 98, 8, 4, 0)), arrow(50, 66, 72, 66, HL, 2.6), fig(92, C.green, 'smile', { h: 0.6 }), wrench(112, 72, 0.8, 30), arrow(78, 30, 110, 30, C.green, 2.4), clock(68, 98, 8, 1, 0), ground),
   'mark.investering': all(coins(20, 100, 3, 7), arrow(32, 86, 46, 70, HL, 2), gear(60, 56, 14, C.silver), arrow(76, 56, 88, 56, HL, 2), coins(102, 100, 8, 7), cal(102, 30, 0.8, [8], C.green)),
-  'mark.investera': all(company(28, 66, 0.9), fig(64, C.navy, 'smile', { h: 0.85 }), reach(64, 0.85, 1, 86, 74), coin(88, 72, 5), arrow(88, 80, 96, 88, HL, 1.6), robotArm(104, 110, 0.6), ground),
-  'mark.automatisering': all(belt(8, 112, 82), box(30, 76, 14, 10), box(70, 76, 14, 10), robotArm(52, 82, 1.0), robotArm(96, 82, 0.8), greyed(fig(16, C.grey, 'calm', { h: 0.55 }))),
+  'mark.investera': all(company(28, 66, 0.9), fig(64, C.navy, 'smile', { h: 0.85 }), reach(64, 0.85, 1, 86, 74), waIn('markInvestera', -8, -8, coin(88, 72, 5), arrow(88, 80, 96, 88, HL, 1.6)), robotArm(104, 110, 0.6), ground),
+  'mark.automatisering': all(belt(8, 112, 82), box(30, 76, 14, 10), box(70, 76, 14, 10), waSway('markAutoA', 6, robotArm(52, 82, 1.0)), waSway('markAutoB', 6, robotArm(96, 82, 0.8)), greyed(fig(16, C.grey, 'calm', { h: 0.55 }))),
   'mark.digitalisering': all(greyed(...[0, 1, 2, 3].map((i) => doc(26 + i * 2, 70 - i * 4, 0.9))), arrow(48, 60, 64, 60, HL, 2.4), laptop(92, 76, 1.4), phone(100, 30, 1.4)),
   'mark.innovation': all(bulb(60, 58, 1.8), gear(30, 86, 10, C.grey), gear(54, 98, 7, C.silver), star(96, 24, 4, C.gold), star(22, 30, 3, C.gold), mini(94, 92, C.green, 'smile', 0.9)),
   'mark.arbetskraft': all(...Array.from({ length: 8 }, (_, i) => { const x = 16 + (i % 4) * 29, y = 50 + Math.floor(i / 4) * 44; return all(mini(x, y, [C.orange, C.sky, C.green, C.purple, C.yellow, C.denim, C.pink, C.brown][i]!, 'smile', 0.8), i % 3 === 0 ? path(`M${x - 7} ${y - 9} C${x - 7} ${y - 17} ${x + 7} ${y - 17} ${x + 7} ${y - 9} Z`, C.yellow, C.ink, 1) : ''); }), wrench(112, 20, 0.8, 40)),
@@ -219,11 +219,11 @@ export const MARKET_ECONOMY_MOTIFS: Record<string, Svg> = {
   'mark.konjunktur': all(line(waveD(30, 90), C.navy, 3), sun(22, 14, 6), cloud(78, 108, 0.6, C.grey), line('M8 112 L114 112', C.grey, 1.4), arrow(100, 112, 114, 112, C.grey, 1.4)),
   'mark.högkonjunktur': all(greyed(line(waveD(40, 100), C.grey, 2.4)), circle(22, 42, 9, 'none', HL, 2.4), sun(52, 16, 6), factory(78, 52, 0.7), people(64, 98, 3, 16, 0.6, (i) => [C.orange, C.green, C.sky][i]!), coins(110, 104, 4, 5)),
   'mark.lågkonjunktur': all(greyed(line(waveD(14, 70), C.grey, 2.4)), circle(50, 68, 9, 'none', HL, 2.4), cloud(50, 92, 0.7, C.grey), shop(96, 86, 0.6), cross(96, 70, 0.8), mini(20, 98, C.grey, 'frown', 0.7)),
-  'mark.uppgång.2': all(chart(10, 16, 100, 88, [0.15, 0.1, 0.3, 0.55, 0.85], C.green), arrow(70, 64, 100, 30, C.green, 2.6)),
-  'mark.nedgång.2': all(chart(10, 16, 100, 88, [0.85, 0.9, 0.6, 0.35, 0.12], RED), arrow(70, 50, 100, 86, RED, 2.6)),
+  'mark.uppgång.2': all(chart(10, 16, 100, 88, [0.15, 0.1, 0.3, 0.55, 0.85], C.green), waIn('markUppgang', -14, 14, arrow(70, 64, 100, 30, C.green, 2.6))),
+  'mark.nedgång.2': all(chart(10, 16, 100, 88, [0.85, 0.9, 0.6, 0.35, 0.12], RED), waIn('markNedgang', -14, -14, arrow(70, 50, 100, 86, RED, 2.6))),
   'mark.finanskris': all(columns(44, 50, 1.4, '#e8eef4'), line('M40 30 L48 46 L42 60 L50 74', RED, 2.4), bolt2(96, 22, 1.4), chart(74, 62, 40, 36, [0.9, 0.7, 0.2], RED), coin(20, 100, 5), coin(34, 106, 5), mini(100, 106, C.grey, 'frown', 0.5)),
   'mark.arbetsmarknad': all(balance(60, 36, 0, all(briefcase(-6, -6, 0.9), briefcase(6, -6, 0.9), briefcase(0, -16, 0.9)), all(mini(-6, -8, C.orange, 'smile', 0.6), mini(6, -8, C.sky, 'smile', 0.6))), ground),
-  'mark.arbetslöshet': all(...Array.from({ length: 8 }, (_, i) => { const x = 14 + (i % 4) * 30, y = 30 + Math.floor(i / 4) * 50; return i === 1 || i === 6 ? all(mini(x, y, C.grey, 'frown', 0.8), cross(x + 10, y + 16, 0.5)) : greyed(mini(x, y, C.grey, 'smile', 0.8), briefcase(x + 10, y + 18, 0.4, C.grey)); }), ring(44, 36, 18, HL), ring(74, 86, 18, HL)),
+  'mark.arbetslöshet': all(...Array.from({ length: 8 }, (_, i) => { const x = 14 + (i % 4) * 30, y = 30 + Math.floor(i / 4) * 50; return i === 1 || i === 6 ? all(mini(x, y, C.grey, 'frown', 0.8), cross(x + 10, y + 16, 0.5)) : greyed(mini(x, y, C.grey, 'smile', 0.8), briefcase(x + 10, y + 18, 0.4, C.grey)); }), waPulse('markArbetsloshet', ring(44, 36, 18, HL), ring(74, 86, 18, HL))),
   'mark.arbetslös': all(rect(10, 84, 60, 6, C.brown, 2, C.ink, 1.3), line('M14 90 L14 112 M66 90 L66 112', C.brown, 3), fig(40, C.grey, 'frown', { h: 0.8 }), greyed(briefcase(92, 104, 1.1, C.grey)), cross(92, 100, 1.0), doc(94, 50, 0.8), mag(102, 60, 0.8)),
   'mark.långtidsarbetslös': all(fig(32, C.grey, 'sleepy', { h: 0.8 }), cobweb(4, 4, 1.4), ...[0, 1, 2, 3].map((i) => cal(76 + i * 6, 34 + i * 6, 0.8, [8], C.grey)), hourglass(96, 90, 1.2), greyed(briefcase(58, 104, 0.8, C.grey)), ground),
   'mark.ungdomsarbetslöshet': all(...[0, 1, 2].map((i) => all(fig(22 + i * 38, [C.yellow, C.mint, C.pink][i]!, i === 1 ? 'frown' : 'calm', { h: 0.62 }))), q(22, 34, 12), q(60, 34, 12), q(98, 34, 12), greyed(briefcase(60, 14, 0.8, C.grey)), cross(60, 14, 0.7), ground),
@@ -234,9 +234,9 @@ export const MARKET_ECONOMY_MOTIFS: Record<string, Svg> = {
   'mark.hålla-i-pengarna': all(greyed(shop(92, 70, 1.0), gift(94, 100, 0.6)), fig(36, C.green, 'calm', { h: 0.86 }), reach(36, 0.86, -1, 30, 66), reach(36, 0.86, 1, 42, 66), wallet(36, 66, 1.0), ground),
 
   // ── 1546 Handel och import ──
-  'mark.import': all(land(86, 60, 1.6, '#f6e3a8', true), globe(20, 30, 14), ship(36, 90, 0.5), sea, arrow(30, 50, 62, 60, HL, 2.6)),
-  'mark.export': all(land(34, 60, 1.6, '#f6e3a8', true), globe(100, 30, 14), ship(86, 90, 0.5), sea, arrow(60, 60, 92, 48, HL, 2.6)),
-  'mark.exportera': all(factory(26, 62, 0.8), box(52, 92, 14, 12), arrow(58, 76, 72, 76, HL, 2), sea, ship(84, 96, 0.6), arrow(98, 66, 114, 66, HL, 2)),
+  'mark.import': all(land(86, 60, 1.6, '#f6e3a8', true), globe(20, 30, 14), waIn('markImport', -16, 0, ship(36, 90, 0.5)), sea, waIn('markImportPil', -16, -4, arrow(30, 50, 62, 60, HL, 2.6))),
+  'mark.export': all(land(34, 60, 1.6, '#f6e3a8', true), globe(100, 30, 14), waIn('markExport', -16, 0, ship(86, 90, 0.5)), sea, waIn('markExportPil', -16, 4, arrow(60, 60, 92, 48, HL, 2.6))),
+  'mark.exportera': all(factory(26, 62, 0.8), box(52, 92, 14, 12), arrow(58, 76, 72, 76, HL, 2), sea, waIn('markExportera', -14, 0, ship(84, 96, 0.6)), arrow(98, 66, 114, 66, HL, 2)),
   'mark.utrikeshandel': all(land(26, 60, 1.3, '#f6e3a8', true), globe(98, 60, 16), line('M56 10 L56 110', C.grey, 1.4, '4 3'), arrow(42, 40, 80, 40, HL, 2.6), arrow(80, 80, 42, 80, C.denim, 2.6), box(62, 32, 10, 8), box(62, 72, 10, 8), rect(4, 4, 112, 104, 'none', 8, HL, 1.4)),
   'mark.handelspartner': all(land(24, 56, 1.1, '#f6e3a8', true), land(96, 56, 1.1, '#d8eccf'), ring(96, 56, 28, HL), ...[0, 1, 2].map((i) => all(arrow(i % 2 ? 70 : 44, 32 + i * 22, i % 2 ? 44 : 70, 32 + i * 22, i % 2 ? C.denim : HL, 1.8), box(57, 26 + i * 22, 8, 6))), cal(60, 104, 0.4, [0, 4, 8], C.green)),
   'mark.tull.2': all(rect(60, 64, 6, 48, RED, 1, C.ink, 1.2), line('M63 70 L10 70', RED, 4), line('M63 70 L10 70', C.white, 1.6, '6 6'), truck(30, 108, 1.0, C.denim, box(-8, -12, 14, 10)), fig(94, C.navy, 'calm', { h: 0.82 }), reach(94, 0.82, -1, 78, 50), palm(78, 48, 0.9), coin(64, 40, 6), arrow(40, 40, 56, 40, HL, 1.8)),
@@ -251,14 +251,14 @@ export const MARKET_ECONOMY_MOTIFS: Record<string, Svg> = {
   // ── 1547 Ekonomisk politik ──
   'mark.ekonomisk-politik': all(govt(28, 34, 0.75), cbank(92, 38, 0.75), coins(28, 62, 2, 4), T(92, 66, '%', 10, C.ink), line('M28 70 L28 76 L92 76 L92 72', C.ink, 1.6), arrow(60, 76, 60, 84, HL, 2), land(60, 98, 0.8, '#d8eccf'), factory(54, 98, 0.22), shop(70, 100, 0.22)),
   'mark.finanspolitik': all(govt(30, 44, 0.9), mini(12, 98, C.orange, 'smile', 0.45), mini(28, 98, C.sky, 'smile', 0.45), arrow(20, 84, 24, 66, C.green, 1.8), coin(10, 74, 4), arrow(52, 46, 66, 46, HL, 2), school(92, 32, 1.0), chart(70, 66, 44, 40, [0.2, 0.4, 0.7], C.green)),
-  'mark.skattesänkning': all(govt(28, 40, 0.8), greyed(coins(28, 104, 6, 6)), coins(28, 104, 3, 6), arrow(48, 40, 48, 70, C.green, 2.4), fig(88, C.green, 'laugh', { h: 0.8 }), reach(88, 0.8, -1, 74, 74), coins(72, 92, 4, 5), ground),
+  'mark.skattesänkning': all(govt(28, 40, 0.8), greyed(coins(28, 104, 6, 6)), coins(28, 104, 3, 6), waIn('markSkattesankning', 0, -14, arrow(48, 40, 48, 70, C.green, 2.4)), fig(88, C.green, 'laugh', { h: 0.8 }), reach(88, 0.8, -1, 74, 74), coins(72, 92, 4, 5), ground),
   'mark.subvention': all(g('translate(0 0)', rect(6, 60, 64, 30, C.yellow, 4, C.ink, 1.4), rect(10, 66, 56, 12, '#9ad0f0', 2, null), circle(20, 92, 6, C.dark, null), circle(56, 92, 6, C.dark, null)), govt(94, 34, 0.7), coin(88, 70, 5), coin(98, 78, 5), arrow(90, 54, 70, 72, HL, 2), tag(36, 30, 1.1, '#f6e3a8', coin(4, 0, 4)), greyed(tag(36, 48, 0.6))),
-  'mark.stimulera': all(govt(26, 40, 0.8), can(66, 30, 1.0), drops(94, 46), coin(92, 50, 3), sprout(94, 104, 1.4), chart(6, 70, 46, 40, [0.1, 0.3, 0.8], C.green), ground),
+  'mark.stimulera': all(govt(26, 40, 0.8), can(66, 30, 1.0), drops(94, 46), coin(92, 50, 3), waGrow('markStimulera', sprout(94, 104, 1.4)), chart(6, 70, 46, 40, [0.1, 0.3, 0.8], C.green), ground),
   'mark.budgetunderskott': all(govt(60, 30, 0.7), balance(60, 56, 1, coins(0, -2, 2, 5), coins(0, -2, 5, 5)), arrow(16, 60, 16, 40, C.green, 2), arrow(104, 92, 112, 106, RED, 2), minusB(100, 26, 8)),
   'mark.statsskuld': all(govt(26, 54, 0.9), chain(46, 66, 70, 86, 5), weight(84, 94, 16), minusB(84, 94, 6), ...[0, 1, 2, 3].map((i) => rect(70 + i * 11, 40 - i * 8, 9, 8 + i * 8, 'rgba(232,48,44,0.5)', 1, C.ink, 0.8)), cal(104, 14, 0.5), ground),
   'mark.inflationsmål': all(target(48, 56, 34), arrow(104, 22, 52, 54, C.navy, 2.4), T(96, 104, '2%', 18, C.ink)),
   'mark.prisstabilitet': all(chart(10, 14, 100, 60, [0.5, 0.52, 0.5, 0.53, 0.51, 0.52], C.green), ptag(60, 94, 1.2), check(100, 94, 0.9), greyed(line('M18 66 L30 26 L42 62 L54 22', C.grey, 1.4))),
-  'mark.deflation': all(...[0, 1, 2].map((i) => tag(24 + i * 34, 30 + i * 14, 0.9 - i * 0.2, '#c8e8b8')), arrow(90, 30, 106, 62, C.green, 2), greyed(shop(30, 92, 0.6)), mini(80, 96, C.orange, 'flat', 0.7), hourglass(104, 94, 0.8), ground),
+  'mark.deflation': all(...[0, 1, 2].map((i) => tag(24 + i * 34, 30 + i * 14, 0.9 - i * 0.2, '#c8e8b8')), waIn('markDeflation', -8, -16, arrow(90, 30, 106, 62, C.green, 2)), greyed(shop(30, 92, 0.6)), mini(80, 96, C.orange, 'flat', 0.7), hourglass(104, 94, 0.8), ground),
   'mark.penningpolitik': all(cbank(30, 50, 1.0), dial(86, 40, 22, 30), T(86, 54, '%', 12, C.ink), arrow(86, 62, 86, 74, HL, 1.8), ptag(86, 92, 1.0), line('M64 92 L68 92 M104 92 L108 92', C.green, 2), ground),
-  'mark.åtstramning': all(govt(30, 40, 0.8), bag$(80, 70, 2.4), line('M66 44 L94 44', RED, 3), arrow(58, 30, 70, 42, RED, 1.8), arrow(102, 30, 90, 42, RED, 1.8), greyed(coins(26, 104, 3, 5))),
+  'mark.åtstramning': all(govt(30, 40, 0.8), bag$(80, 70, 2.4), line('M66 44 L94 44', RED, 3), waIn('markAtstramA', -8, -8, arrow(58, 30, 70, 42, RED, 1.8)), waIn('markAtstramB', 8, -8, arrow(102, 30, 90, 42, RED, 1.8)), greyed(coins(26, 104, 3, 5))),
 };

@@ -32,13 +32,18 @@
       "bostadsmarknaden",
       "arbetsmarknaden"
      ],
+     "explanation": {
+      "sv": "En marknad är här inte en plats, utan all handel med en viss sorts vara eller tjänst. Man talar till exempel om marknaden för bilar. När många vill köpa och få vill sälja blir priserna på marknaden högre.",
+      "ja": "ここでの「marknad」は{場所|ばしょ}ではなく、ある{種類|しゅるい}の{商品|しょうひん}やサービスの{取引|とりひき}{全体|ぜんたい}のことです。たとえば{車|くるま}の{市場|しじょう}のように{言|い}います。{買|か}いたい{人|ひと}が{多|おお}くて{売|う}りたい{人|ひと}が{少|すく}ないと、{市場|しじょう}の{値段|ねだん}は{上|あ}がります。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.marknad.2",
@@ -64,9 +69,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utbud",
@@ -99,6 +109,10 @@
       "litet utbud",
       "utbud och efterfrågan"
      ],
+     "explanation": {
+      "sv": "Utbud är det som finns att köpa. Om utbudet är stort finns det mycket att välja mellan, och priset blir ofta lägre. Man kan också säga att en butik har ett stort utbud.",
+      "ja": "「utbud」は{買|か}えるものの{量|りょう}のことです。{供給|きょうきゅう}が{多|おお}いと{選|えら}べるものが{多|おお}く、{値段|ねだん}も{安|やす}くなることがよくあります。{店|みせ}の{品|しな}ぞろえが{多|おお}いときにも{使|つか}います。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -107,7 +121,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.efterfrågan",
@@ -140,6 +158,10 @@
       "efterfrågan minskar",
       "stor efterfrågan"
      ],
+     "explanation": {
+      "sv": "Efterfrågan visar hur mycket människor vill köpa. När efterfrågan är större än utbudet brukar priset bli högre. Ordet har ingen plural.",
+      "ja": "「efterfrågan」は、{人|ひと}びとがどれくらい{買|か}いたいと{思|おも}っているかを{表|あらわ}します。{需要|じゅよう}が{供給|きょうきゅう}より{大|おお}きいと、ふつう{値段|ねだん}は{上|あ}がります。この{言葉|ことば}に{複数形|ふくすうけい}はありません。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -148,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.producent",
@@ -274,8 +300,13 @@
       {
        "sv": "Kunderna efterfrågar mer vegetarisk mat.",
        "ja": "{客|きゃく}はもっとベジタリアン{料理|りょうり}を{求|もと}めています。"
+      },
+      {
+       "sv": "Det här är en av de mest efterfrågade bilarna i Sverige.",
+       "ja": "これはスウェーデンでもっとも{需要|じゅよう}のある{車|くるま}の{一|ひと}つです。"
       }
      ],
+     "labelSv": "vilja köpa",
      "explanation": {
       "sv": "Efterfråga betyder att man vill köpa eller få något. Ordet används ofta om många kunder samtidigt: Många kunder efterfrågar varan. Det är lite formellt; i vardagen säger man oftare att många vill ha något. Substantivet är efterfrågan.",
       "ja": "「efterfråga」は、{何|なに}かを{買|か}いたい、{手|て}に{入|い}れたいという{意味|いみ}です。{多|おお}くの{客|きゃく}について{使|つか}うことが{多|おお}く、「Många kunder efterfrågar varan（{多|おお}くの{客|きゃく}がその{商品|しょうひん}を{求|もと}めている）」のように{言|い}います。{少|すこ}しかたい{言葉|ことば}で、ふだんは「många vill ha」とよく{言|い}います。{名詞|めいし}は「efterfrågan」です。"
@@ -284,15 +315,46 @@
       "subject": "Kunderna",
       "complement": "något"
      },
+     "collocations": [
+      "efterfråga en vara",
+      "mycket efterfrågad"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.efterfråga.2",
+     "ja": "（{情報|じょうほう}などを）{求|もと}める",
+     "defSv": "Be om att få något, till exempel information eller åsikter.",
+     "defJa": "{情報|じょうほう}や{意見|いけん}などを{求|もと}める（かたい{言|い}い{方|かた}）。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kommunen efterfrågar åsikter från alla som bor i staden.",
+       "ja": "{市|し}は{町|まち}に{住|す}むすべての{人|ひと}から{意見|いけん}を{求|もと}めています。"
+      }
+     ],
+     "labelSv": "be om",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bristvara",
@@ -328,7 +390,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stiga",
@@ -452,6 +518,10 @@
        "ja": "その{家|いえ}は{市場価格|しじょうかかく}で{売|う}られました。"
       }
      ],
+     "explanation": {
+      "sv": "Marknadspriset bestäms inte av staten, utan av vad köpare vill betala och vad säljare vill ha. Det ändras när utbudet eller efterfrågan ändras. Man säger att något säljs till marknadspris.",
+      "ja": "{市場価格|しじょうかかく}は{国|くに}が{決|き}めるのではなく、{買|か}い{手|て}が{払|はら}いたい{額|がく}と{売|う}り{手|て}がほしい{額|がく}で{決|き}まります。{供給|きょうきゅう}や{需要|じゅよう}が{変|か}わると、{市場価格|しじょうかかく}も{変|か}わります。「{市場価格|しじょうかかく}で{売|う}られる」のように{言|い}います。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -460,7 +530,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.planekonomi",
@@ -486,12 +560,20 @@
       {
        "sv": "I en planekonomi bestämmer staten priserna.",
        "ja": "{計画経済|けいかくけいざい}では、{国|くに}が{値段|ねだん}を{決|き}めます。"
+      },
+      {
+       "sv": "I en planekonomi kan det bli brist på varor som många vill köpa.",
+       "ja": "{計画経済|けいかくけいざい}では、{多|おお}くの{人|ひと}が{買|か}いたい{商品|しょうひん}が{不足|ふそく}することがあります。"
       }
      ],
      "explanation": {
       "sv": "I en planekonomi är det staten, inte marknaden, som planerar vad som ska tillverkas, hur mycket och till vilket pris. Motsatsen är marknadsekonomi, där utbud och efterfrågan styr. Sverige har en marknadsekonomi, men staten bestämmer över vissa saker, till exempel skola och vård.",
       "ja": "「planekonomi（{計画経済|けいかくけいざい}）」では、{市場|しじょう}ではなく{国|くに}が、{何|なに}をどれだけ、いくらで{作|つく}るかを{計画|けいかく}します。{反対|はんたい}は「marknadsekonomi（{市場経済|しじょうけいざい}）」で、{需要|じゅよう}と{供給|きょうきゅう}が{経済|けいざい}を{動|うご}かします。スウェーデンは{市場経済|しじょうけいざい}ですが、{学校|がっこう}や{医療|いりょう}などは{国|くに}や{自治体|じちたい}が{決|き}めています。"
      },
+     "collocations": [
+      "i en planekonomi",
+      "planekonomi och marknadsekonomi"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -500,7 +582,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hamstra",
@@ -564,7 +650,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

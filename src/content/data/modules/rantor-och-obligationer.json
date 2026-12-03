@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-02",
  "titleSv": "Räntor och obligationer",
  "titleJa": "{金利|きんり}と{債券|さいけん}",
- "descriptionSv": "Räntor och obligationer: ränta, låna ut, långivare, låntagare, obligation, statsobligation, företagsobligation, låna upp, löptid, förfalla, ränteintäkt, räntepapper, räntebärande, kreditvärdighet, nominell ränta, realränta, placera och placering.",
- "descriptionJa": "{金利|きんり}と{債券|さいけん}：{金利|きんり}、{貸|か}す、{貸|か}し{手|て}、{借|か}り{手|て}、{債券|さいけん}、{国債|こくさい}、{社債|しゃさい}、{借|か}り{入|い}れる、{期間|きかん}、{満期|まんき}になる、{利息収入|りそくしゅうにゅう}、{金利商品|きんりしょうひん}、{利息|りそく}のつく、{信用力|しんようりょく}、{名目金利|めいもくきんり}、{実質金利|じっしつきんり}、{運用|うんよう}する、{運用先|うんようさき}。",
+ "descriptionSv": "Lär dig hur räntor och obligationer fungerar: vad det betyder att låna ut pengar till en stat eller ett företag, varför risken påverkar räntan och hur inflationen påverkar det man tjänar.",
+ "descriptionJa": "{金利|きんり}と{債券|さいけん}のしくみを{学|まな}びます。{国|くに}や{会社|かいしゃ}にお{金|かね}を{貸|か}すとはどういうことか、なぜリスクが{金利|きんり}に{影響|えいきょう}するのか、そしてインフレが{利益|りえき}にどう{影響|えいきょう}するのかを{知|し}ります。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
@@ -167,10 +167,30 @@
    }
   ],
   "factSources": [
-   "Riksgälden: staten lånar upp pengar bland annat genom att ge ut statsobligationer",
-   "Finansinspektionen: obligationer är lån till stater, kommuner och företag; risken och räntan beror på låntagarens kreditvärdighet",
-   "Riksbanken: realränta är den nominella räntan minus inflationen",
-   "Skatteverket: ränteintäkter beskattas som inkomst av kapital och rapporteras av banken"
+   {
+    "text": "Staten lånar bland annat genom att ge ut statsobligationer, och det är Riksgälden som sköter statens upplåning.",
+    "source": "Riksgälden (riksgalden.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En obligation är ett lån till en stat, en kommun eller ett företag. Ju sämre kreditvärdighet låntagaren har, desto högre ränta brukar den behöva betala.",
+    "source": "Finansinspektionen (fi.se); Konsumenternas Bank- och finansbyrå (konsumenternas.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Realräntan är ungefär den nominella räntan minus inflationen.",
+    "source": "Riksbanken (riksbank.se)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ränteintäkter beskattas som inkomst av kapital, och banken lämnar uppgifter om dem till Skatteverket.",
+    "source": "Skatteverket (skatteverket.se); inkomstskattelagen (1999:1229) 42 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +201,6 @@
    "Varför är realräntan viktigare än den nominella räntan?",
    "Vad tycker du är en säker placering?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Handel och import",
  "titleJa": "{貿易|ぼうえき}と{輸入|ゆにゅう}",
- "descriptionSv": "Handel och import: handel, import, importera, export, exportera, utrikeshandel, handelspartner, handelsavtal, tull, handelshinder, frihandel, inre marknaden, valuta, växelkurs, globalisering, containerfartyg, leveranskedja och ursprungsland.",
- "descriptionJa": "{貿易|ぼうえき}と{輸入|ゆにゅう}：{貿易|ぼうえき}、{輸入|ゆにゅう}、{輸入|ゆにゅう}する、{輸出|ゆしゅつ}、{輸出|ゆしゅつ}する、{外国貿易|がいこくぼうえき}、{貿易相手国|ぼうえきあいてこく}、{貿易協定|ぼうえききょうてい}、{関税|かんぜい}、{貿易障壁|ぼうえきしょうへき}、{自由貿易|じゆうぼうえき}、EU{単一市場|たんいつしじょう}、{通貨|つうか}、{為替|かわせ}レート、グローバル{化|か}、コンテナ{船|せん}、サプライチェーン、{原産国|げんさんこく}。",
+ "descriptionSv": "Lär dig hur Sverige handlar med andra länder, vad som gör handeln lättare eller svårare och hur valutor och växelkurser påverkar priserna.",
+ "descriptionJa": "スウェーデンがほかの{国|くに}とどのように{貿易|ぼうえき}をしているか、{何|なに}が{貿易|ぼうえき}を{簡単|かんたん}にしたり{難|むずか}しくしたりするか、そして{通貨|つうか}や{為替|かわせ}レートが{値段|ねだん}にどう{影響|えいきょう}するかを{学|まな}びます。",
  "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
@@ -166,9 +166,30 @@
    }
   ],
   "factSources": [
-   "SCB och Kommerskollegium: Sveriges utrikeshandel, största handelspartner och exportvaror.",
-   "Tullverket: tull vid import från länder utanför EU.",
-   "EU: den inre marknaden och tullunionen."
+   {
+    "text": "Sveriges största handelspartner finns i Europa, och Norge och Tyskland hör till de allra viktigaste. Exporten av varor och tjänster motsvarar ungefär hälften av Sveriges BNP.",
+    "source": "SCB, utrikeshandel med varor och tjänster (scb.se); Kommerskollegium (kommerskollegium.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Varor som förs in i EU från ett land utanför EU kan kosta tull. Mellan EU-länderna betalar man ingen tull.",
+    "source": "Tullverket (tullverket.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "På EU:s inre marknad kan varor, tjänster, kapital och personer röra sig fritt mellan medlemsländerna. EU är också en tullunion med gemensamma tullar mot andra länder.",
+    "source": "Europeiska unionen (europa.eu); Kommerskollegium",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ursprungslandet måste anges bland annat på färsk frukt och grönsaker och på flera sorters kött.",
+    "source": "Livsmedelsverket (livsmedelsverket.se); EU:s förordning 1169/2011 om livsmedelsinformation",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +200,6 @@
    "Vad tror du att Sverige exporterar till ditt hemland?",
    "Vad är bra och dåligt med globaliseringen?"
   ]
- }
+ },
+ "standard": 2
 }

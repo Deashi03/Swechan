@@ -26,15 +26,43 @@
        "ja": "{競争相手|きょうそうあいて}が{隣|となり}に{店|みせ}を{開|ひら}いたとき、その{店|みせ}は{値段|ねだん}を{下|さ}げました。"
       }
      ],
+     "labelSv": "företag",
      "tags": [
       "ekonomi",
       "marknadsekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.konkurrent.2",
+     "ja": "（{人|ひと}どうしの）ライバル、{競争相手|きょうそうあいて}",
+     "defSv": "En person som vill vinna eller få samma sak som andra, till exempel ett jobb.",
+     "defJa": "{仕事|しごと}などで、{同|おな}じものを{手|て}に{入|い}れようとして{争|あらそ}う{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon hade tio konkurrenter om jobbet.",
+       "ja": "その{仕事|しごと}には、{彼女|かのじょ}のほかに10{人|にん}のライバルがいました。"
+      }
+     ],
+     "labelSv": "om personer",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konkurrera",
@@ -72,13 +100,18 @@
       "subject": "Kaféerna",
       "complement": "om kunderna"
      },
+     "explanation": {
+      "sv": "Företag konkurrerar när de försöker få samma kunder. Konkurrensen gör ofta att priserna blir lägre och att varorna blir bättre. Man konkurrerar med någon om något.",
+      "ja": "{会社|かいしゃ}どうしが{同|おな}じ{客|きゃく}を{得|え}ようとするとき、「konkurrera」と{言|い}います。{競争|きょうそう}があると、{値段|ねだん}が{下|さ}がり、{商品|しょうひん}がよくなることがよくあります。「{誰|だれ}かと（med）{何|なに}かをめぐって（om）{競争|きょうそう}する」のように{使|つか}います。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.konkurrera.2",
@@ -107,9 +140,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.konkurrera.3",
+     "ja": "（{人|ひと}が）{競|きそ}う",
+     "defSv": "Om personer: försöka vara bättre än andra för att få något, till exempel ett jobb eller en plats i ett lag.",
+     "defJa": "{人|ひと}が、{仕事|しごと}やチームの{場所|ばしょ}などを{得|え}るために、ほかの{人|ひと}よりよくなろうとする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tre personer konkurrerar om samma jobb.",
+       "ja": "3{人|にん}が{同|おな}じ{仕事|しごと}をめぐって{競|きそ}っています。"
+      }
+     ],
+     "labelSv": "om personer",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konkurrenskraftig",
@@ -136,12 +196,20 @@
       {
        "sv": "Företaget har konkurrenskraftiga priser.",
        "ja": "その{会社|かいしゃ}は{競争力|きょうそうりょく}のある{値段|ねだん}をつけています。"
+      },
+      {
+       "sv": "Företaget måste bli mer konkurrenskraftigt för att klara sig.",
+       "ja": "その{会社|かいしゃ}は{生|い}き{残|のこ}るために、もっと{競争力|きょうそうりょく}をつけなければなりません。"
       }
      ],
      "explanation": {
       "sv": "Konkurrenskraftig betyder att något klarar sig bra i konkurrensen med andra. Man talar om konkurrenskraftiga priser, en konkurrenskraftig lön eller ett konkurrenskraftigt företag. Substantivet är konkurrenskraft. Ordet är vanligt i nyheter och i jobbannonser.",
       "ja": "「konkurrenskraftig」は、{他|ほか}との{競争|きょうそう}でうまくやっていけるという{意味|いみ}です。「konkurrenskraftiga priser（{競争力|きょうそうりょく}のある{価格|かかく}）」「en konkurrenskraftig lön（{他社|たしゃ}に{負|ま}けない{給料|きゅうりょう}）」のように{使|つか}います。{名詞|めいし}は「konkurrenskraft」です。ニュースや{求人広告|きゅうじんこうこく}でよく{見|み}かけます。"
      },
+     "collocations": [
+      "konkurrenskraftiga priser",
+      "en konkurrenskraftig lön"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -150,7 +218,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.monopol",
@@ -176,12 +248,20 @@
       {
        "sv": "I Sverige har staten monopol på att sälja vin i butik.",
        "ja": "スウェーデンでは、{店|みせ}でワインを{売|う}るのは{国|くに}の{独占|どくせん}です。"
+      },
+      {
+       "sv": "Tidigare hade staten monopol på apoteken.",
+       "ja": "{以前|いぜん}は{国|くに}が{薬局|やっきょく}を{独占|どくせん}していました。"
       }
      ],
      "explanation": {
       "sv": "Monopol betyder att det bara finns en säljare. Då finns det ingen konkurrens, och säljaren kan själv bestämma priset. I Sverige har staten monopol på att sälja alkohol i butik, för att människor ska dricka mindre. Annars är monopol ofta förbjudna eller kontrollerade.",
       "ja": "「monopol（{独占|どくせん}）」は、{売|う}り{手|て}がひとつしかないことです。{競争|きょうそう}がないので、{売|う}り{手|て}が{自由|じゆう}に{値段|ねだん}を{決|き}められます。スウェーデンでは、お{酒|さけ}を{飲|の}む{量|りょう}を{減|へ}らすために、{店|みせ}でのお{酒|さけ}の{販売|はんばい}は{国|くに}の{独占|どくせん}になっています。それ{以外|いがい}の{独占|どくせん}は、{禁止|きんし}されたり{監視|かんし}されたりすることが{多|おお}いです。"
      },
+     "collocations": [
+      "ha monopol på",
+      "statligt monopol"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -190,7 +270,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kartell",
@@ -216,12 +300,20 @@
       {
        "sv": "Byggföretagen fick böter för att de hade bildat en kartell.",
        "ja": "{建設会社|けんせつがいしゃ}はカルテルを{結|むす}んでいたので{罰金|ばっきん}を{科|か}されました。"
+      },
+      {
+       "sv": "Myndigheten har upptäckt flera karteller.",
+       "ja": "{当局|とうきょく}はいくつものカルテルを{見|み}つけてきました。"
       }
      ],
      "explanation": {
       "sv": "En kartell är en grupp företag som i hemlighet bestämmer priser tillsammans i stället för att konkurrera. Då får kunderna betala mer. Karteller är förbjudna enligt lagen, och en myndighet kan kräva att företagen betalar höga böter.",
       "ja": "「kartell（カルテル）」は、{競争|きょうそう}するかわりに、こっそり{一緒|いっしょ}に{値段|ねだん}を{決|き}める{会社|かいしゃ}のグループです。そうなると、{客|きゃく}は{高|たか}いお{金|かね}を{払|はら}わされます。カルテルは{法律|ほうりつ}で{禁止|きんし}されていて、{役所|やくしょ}は{会社|かいしゃ}に{高|たか}い{罰金|ばっきん}を{求|もと}めることができます。"
      },
+     "collocations": [
+      "bilda en kartell",
+      "vara med i en kartell"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -230,7 +322,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prissättning",
@@ -256,12 +352,20 @@
       {
        "sv": "Kunderna klagade på företagets prissättning.",
        "ja": "{客|きゃく}はその{会社|かいしゃ}の{価格設定|かかくせってい}に{文句|もんく}を{言|い}いました。"
+      },
+      {
+       "sv": "Prissättningen på flygbiljetter ändras hela tiden.",
+       "ja": "{航空券|こうくうけん}の{価格設定|かかくせってい}はいつも{変|か}わります。"
       }
      ],
      "explanation": {
       "sv": "Prissättning handlar om hur man sätter priset på något. Ett företag tänker på vad varan kostar att tillverka, vad konkurrenterna tar och vad kunderna vill betala. Uttrycket sätta ett pris betyder att bestämma priset.",
       "ja": "「prissättning」は、{何|なに}かの{値段|ねだん}をどうつけるかということです。{会社|かいしゃ}は、{作|つく}るのにかかる{費用|ひよう}、{競争相手|きょうそうあいて}の{値段|ねだん}、{客|きゃく}がいくらなら{払|はら}うかを{考|かんが}えます。「sätta ett pris」は「{値段|ねだん}をつける」という{意味|いみ}です。"
      },
+     "collocations": [
+      "prissättningen på",
+      "en rimlig prissättning"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -270,7 +374,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.priskrig",
@@ -298,6 +406,10 @@
        "ja": "ガソリンスタンドの{間|あいだ}で{値下|ねさ}げ{競争|きょうそう}が{起|お}きました。"
       }
      ],
+     "explanation": {
+      "sv": "I ett priskrig sänker företagen priserna för att ta kunder från varandra. För kunderna kan det vara bra en tid, men företagen kan förlora mycket pengar. Ofta slutar det med att något företag försvinner.",
+      "ja": "{値下|ねさ}げ{競争|きょうそう}では、{会社|かいしゃ}が{互|たが}いの{客|きゃく}を{奪|うば}うために{値段|ねだん}を{下|さ}げます。{客|きゃく}にとってはしばらくよいこともありますが、{会社|かいしゃ}は{大|おお}きな{損|そん}をすることがあります。{最後|さいご}にはどこかの{会社|かいしゃ}がなくなることもよくあります。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -306,7 +418,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pressa-priserna",
@@ -333,6 +449,10 @@
       {
        "sv": "Fler flygbolag pressar priserna på resor.",
        "ja": "{航空会社|こうくうがいしゃ}が{増|ふ}えると、{旅行|りょこう}の{値段|ねだん}が{押|お}し{下|さ}げられます。"
+      },
+      {
+       "sv": "Billiga varor från andra länder har pressat priserna i butikerna.",
+       "ja": "{外国|がいこく}からの{安|やす}い{商品|しょうひん}が、{店|みせ}の{値段|ねだん}を{押|お}し{下|さ}げてきました。"
       }
      ],
      "explanation": {
@@ -342,6 +462,10 @@
      "frame": {
       "subject": "Konkurrensen"
      },
+     "collocations": [
+      "pressa priserna nedåt",
+      "priserna pressas"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -350,7 +474,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Konkurrensverket",
@@ -373,6 +501,10 @@
        "ja": "{競争庁|きょうそうちょう}は、{会社|かいしゃ}が{値段|ねだん}について{協力|きょうりょく}していたかを{調|しら}べています。"
       }
      ],
+     "explanation": {
+      "sv": "Konkurrensverket är en statlig myndighet som kontrollerar att företag inte gör upp om priser i hemlighet. Den ser också till att stora företag inte använder sin makt för att skada konkurrensen. Företag som bryter mot reglerna kan få betala en hög avgift.",
+      "ja": "{競争庁|きょうそうちょう}は、{会社|かいしゃ}がこっそり{値段|ねだん}を{決|き}め{合|あ}っていないかを{調|しら}べる{国|くに}の{機関|きかん}です。また、{大|おお}きな{会社|かいしゃ}が{力|ちから}を{使|つか}って{競争|きょうそう}をじゃましないように{見張|みは}っています。ルールを{破|やぶ}った{会社|かいしゃ}は、{高|たか}い{課徴金|かちょうきん}を{払|はら}わなければならないことがあります。"
+     },
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -381,7 +513,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avreglering",
@@ -407,12 +543,20 @@
       {
        "sv": "Efter avregleringen kunde man välja mellan flera elbolag.",
        "ja": "{規制緩和|きせいかんわ}の{後|あと}、いくつもの{電力会社|でんりょくがいしゃ}から{選|えら}べるようになりました。"
+      },
+      {
+       "sv": "Efter avregleringen av apoteken öppnade många nya apotek.",
+       "ja": "{薬局|やっきょく}の{規制緩和|きせいかんわ}の{後|あと}、{新|あたら}しい{薬局|やっきょく}がたくさん{開|ひら}きました。"
       }
      ],
      "explanation": {
       "sv": "En avreglering betyder att staten slutar bestämma över en marknad och släpper in fler företag. I Sverige har man till exempel gjort avregleringar av el, telefon och apotek. Tanken är att konkurrensen ska ge lägre priser och fler val, men alla är inte överens om att det alltid blir bättre.",
       "ja": "「avreglering（{規制緩和|きせいかんわ}）」は、{国|くに}が{市場|しじょう}を{管理|かんり}するのをやめ、より{多|おお}くの{会社|かいしゃ}を{参入|さんにゅう}させることです。スウェーデンでは、{電力|でんりょく}、{電話|でんわ}、{薬局|やっきょく}などで{規制緩和|きせいかんわ}が{行|おこな}われました。{競争|きょうそう}によって{値段|ねだん}が{下|さ}がり、{選択肢|せんたくし}が{増|ふ}えるという{考|かんが}えですが、いつも{良|よ}くなるとは{限|かぎ}らないという{意見|いけん}もあります。"
      },
+     "collocations": [
+      "avregleringen av elmarknaden",
+      "en avreglering av"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
@@ -421,7 +565,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dominera",
@@ -448,8 +596,13 @@
       {
        "sv": "Två stora kedjor dominerar marknaden för livsmedel.",
        "ja": "{二|ふた}つの{大|おお}きなチェーンが{食品|しょくひん}{市場|しじょう}を{支配|しはい}しています。"
+      },
+      {
+       "sv": "Ett företag som dominerar marknaden kan höja priserna.",
+       "ja": "{市場|しじょう}を{支配|しはい}する{会社|かいしゃ}は、{値段|ねだん}を{上|あ}げることができます。"
       }
      ],
+     "labelSv": "ha makt",
      "explanation": {
       "sv": "Dominera betyder att vara störst och ha mest makt. Ett företag som dominerar en marknad har så många kunder att det kan påverka priserna. Det är inte förbjudet att vara stor, men ett stort företag får inte använda sin makt för att skada konkurrensen.",
       "ja": "「dominera」は、いちばん{大|おお}きく、いちばん{力|ちから}があるという{意味|いみ}です。{市場|しじょう}を{支配|しはい}している{会社|かいしゃ}は{客|きゃく}がとても{多|おお}いので、{値段|ねだん}に{影響|えいきょう}を{与|あた}えることができます。{大|おお}きいこと{自体|じたい}は{禁止|きんし}されていませんが、その{力|ちから}を{利用|りよう}して{競争|きょうそう}を{妨|さまた}げてはいけません。"
@@ -458,15 +611,46 @@
       "subject": "Företaget",
       "complement": "marknaden"
      },
+     "collocations": [
+      "dominera marknaden",
+      "ett dominerande företag"
+     ],
      "tags": [
       "ekonomi",
       "marknadsekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.dominera.2",
+     "ja": "（{色|いろ}などが）{目立|めだ}つ、{大部分|だいぶぶん}を{占|し}める",
+     "defSv": "Vara det som finns eller syns mest, till exempel en färg i en bild.",
+     "defJa": "{絵|え}の{中|なか}の{色|いろ}などが、いちばん{多|おお}く{見|み}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Blått dominerar i rummet.",
+       "ja": "その{部屋|へや}は{青|あお}が{中心|ちゅうしん}です。"
+      }
+     ],
+     "labelSv": "synas mest",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

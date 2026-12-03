@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Marknader och branscher",
  "titleJa": "{市場|しじょう}と{業界|ぎょうかい}",
- "descriptionSv": "Marknader och branscher: bransch, sektor, näringsliv, offentlig sektor, privat sektor, industri, tillverkningsindustri, skogsindustri, gruvindustri, jordbruk, tjänstesektor, detaljhandel, partihandel, besöksnäring, storföretag, småföretag, aktör och marknadsandel.",
- "descriptionJa": "{市場|しじょう}と{業界|ぎょうかい}：{業界|ぎょうかい}、{部門|ぶもん}、{産業界|さんぎょうかい}、{公共部門|こうきょうぶもん}、{民間部門|みんかんぶもん}、{工業|こうぎょう}、{製造業|せいぞうぎょう}、{林業|りんぎょう}・{木材産業|もくざいさんぎょう}、{鉱業|こうぎょう}、{農業|のうぎょう}、サービス{部門|ぶもん}、{小売業|こうりぎょう}、{卸売業|おろしうりぎょう}、{観光産業|かんこうさんぎょう}、{大企業|だいきぎょう}、{中小企業|ちゅうしょうきぎょう}、プレーヤー、{市場|しじょう}シェア。",
+ "descriptionSv": "Lär dig hur ekonomin delas in i sektorer och branscher, från gruvor och skog till handel och turism, och hur man talar om stora och små företag.",
+ "descriptionJa": "{鉱山|こうざん}や{林業|りんぎょう}から{商業|しょうぎょう}や{観光|かんこう}まで、{経済|けいざい}がどのように{部門|ぶもん}や{業界|ぎょうかい}に{分|わ}けられるか、そして{大|おお}きな{会社|かいしゃ}と{小|ちい}さな{会社|かいしゃ}についてどう{話|はな}すかを{学|まな}びます。",
  "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
@@ -166,9 +166,30 @@
    }
   ],
   "factSources": [
-   "SCB: sysselsatta efter näringsgren; de flesta arbetar i tjänstesektorn.",
-   "Tillväxtverket: de allra flesta svenska företag har färre än 50 anställda.",
-   "SGU: järnmalmsbrytning i Norrbotten."
+   {
+    "text": "De flesta sysselsatta i Sverige arbetar i tjänstesektorn, och ungefär sju av tio arbetar i privat sektor.",
+    "source": "SCB, sysselsatta efter näringsgren och sektor (scb.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "De allra flesta företag i Sverige har färre än 50 anställda, och många har inga anställda alls.",
+    "source": "Tillväxtverket (tillvaxtverket.se); SCB:s företagsregister",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Enligt EU:s definition har ett litet företag färre än 50 anställda, och ett stort företag har 250 anställda eller fler.",
+    "source": "EU-kommissionens rekommendation 2003/361/EG",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det mesta av Sveriges järnmalm bryts i Norrbotten, bland annat i Kiruna och Malmberget.",
+    "source": "SGU, bergverksstatistik (sgu.se); LKAB",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +200,6 @@
    "Vilka branscher är viktiga i ditt hemland?",
    "Vad är för- och nackdelar med att arbeta i offentlig sektor jämfört med privat sektor?"
   ]
- }
+ },
+ "standard": 2
 }
