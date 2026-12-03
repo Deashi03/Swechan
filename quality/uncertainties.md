@@ -461,3 +461,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - *nollställa* har ingen bildlig betydelse; *munk*: bakverket kunde stå först i `order`; `s.sorterad.1` (geologi) används om en sorterad lista i *Träd och sökning*; `s.pil.1` ("som man skjuter mot fienden") är för snäv
   - fakta kontrollerade ur minnet: NE-uppslagen (geometrisk serie, normalkraft, exponentiell tillväxt, optimering), SMHI om temperatur och numeriska prognosmodeller, Britannica (Newton's law of cooling), Skatteverket SKV 704 (personnummer)
   - japanska: *terrasspunkt* 停留点 är bredare än ordet; {既知形|きちけい} för bestämd form; japanskan i nya betydelser och förklaringar är AI-utkast
+
+- **B6 Fysik (R06-A03, 2026-12-03):**
+  - betydelseinventeringen är gjord mot SO ur minnet och bör stickprovas; särskilt *pendel* (pendeltåg, vanligt utanför Stockholm?), *induktion* (grundbetydelse slutledning), ordningen där vardagsbetydelsen står först (*kvantsprång*, *sönderfall*, *sammanflätning*, *kvantum*, *huvudsats*); bortvalda: *svävning* (det att sväva), *interferens* (språklig), *spinn* (bollrotation), *sublimera* (psykologisk), *blänk* (vatten på is, genus osäkert)
+  - *primärfärg* om målarfärger löst med en not om *grundfärg*; `s.mottagare.1` är snäv (brev eller paket); `s.isolering.1`/`.2` säger "en annan betydelse" fast det nu finns tre; `s.kolv.1` nämner majskolv; `s.impuls.1` saknar kollokationer
+  - fakta som är allmänt hållna eller ungefärliga: aktiv brusreducering (NE, Arbetsmiljöverket), Broughton-bron (texten säger bara att den rasade när soldater marscherade i takt), hjärtfrekvens 60–80 "ofta" (1177 anger ett bredare område), havstemperaturen vid Göteborg i juni, varmvattenberedarens storlek; "ESS byggs" och "slutförvaret byggs sedan 2025" ska kontrolleras om ett år
+  - namnen Emil, Ella och Linnea i lästexterna finns inte i `quality/characters.json`
+  - japanskan i nya betydelser och förklaringar är AI-utkast
