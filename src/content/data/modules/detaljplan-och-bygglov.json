@@ -1,11 +1,11 @@
 {
  "id": "m.detaljplan-och-bygglov",
- "contentVersion": 5,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Detaljplan och bygglov",
  "titleJa": "{地区詳細計画|ちくしょうさいけいかく}と{建築許可|けんちくきょか}",
- "descriptionSv": "Detaljplan och bygglov: detaljplan, översiktsplan, bygglov, byggnadsnämnd, stadsbyggnadskontor, samråd, ritning, tomt, byggnadshöjd, tillbyggnad, friggebod, attefallshus, grannehörande, strandskydd, startbesked, slutbesked, svartbygge och överklaga.",
- "descriptionJa": "{地区詳細計画|ちくしょうさいけいかく}と{建築許可|けんちくきょか}：{地区詳細計画|ちくしょうさいけいかく}、{総合計画|そうごうけいかく}、{建築許可|けんちくきょか}、{建築委員会|けんちくいいんかい}、{都市計画局|としけいかくきょく}、{協議|きょうぎ}、{図面|ずめん}、{敷地|しきち}、{建物|たてもの}の{高|たか}さ、{増築|ぞうちく}、フリッゲボード、アッテファル{住宅|じゅうたく}、{近隣住民|きんりんじゅうみん}への{意見聴取|いけんちょうしゅ}、{水辺|みずべ}の{保護規制|ほごきせい}、{着工許可|ちゃっこうきょか}、{完了検査|かんりょうけんさ}の{合格通知|ごうかくつうち}、{無許可建築|むきょかけんちく}、{不服|ふふく}を{申|もう}し{立|た}てる。",
+ "descriptionSv": "Lär dig hur det går till när man vill bygga till eller bygga nytt: vad detaljplanen säger, hur man söker bygglov och vilka beslut kommunen fattar på vägen.",
+ "descriptionJa": "{増築|ぞうちく}や{新築|しんちく}をしたいときの{流|なが}れを{学|まな}びます。{地区計画|ちくけいかく}に{何|なに}が{書|か}かれているか、{建築許可|けんちくきょか}をどう{申請|しんせい}するか、そして{途中|とちゅう}で{市|し}がどんな{決定|けってい}をするのかがわかるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
   "samhälle",
@@ -167,8 +167,36 @@
    }
   ],
   "factSources": [
-   "Boverket: friggebod (högst 15 m², bygglovsbefriad, regler från 1979) och attefallshus (högst 30 m², regler från 2014) togs bort ur plan- och bygglagen den 1 december 2025 och ersattes av bygglovsbefriad komplementbyggnad och komplementbostadshus (högst 30 m² inom detaljplan); orden lever kvar i vardagsspråket.",
-   "Plan- och bygglagen: startbesked, slutbesked, grannehörande vid avvikelse från detaljplan; strandskydd normalt 100 meter enligt miljöbalken."
+   {
+    "text": "Den 1 december 2025 ändrades plan- och bygglagen: reglerna om friggebodar och attefallshus ersattes av nya regler för bygglovsbefriade byggnader, och man får bygga små hus på högst 30 kvadratmeter utan bygglov. Orden friggebod och attefallshus lever kvar i vardagsspråket.",
+    "source": "Boverket, Lista med PBL-ändringar som trädde i kraft den 1 december 2025",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Man får inte börja bygga förrän byggnadsnämnden har gett startbesked, och man får inte ta en ny byggnad i bruk förrän man har fått slutbesked.",
+    "source": "Plan- och bygglagen (2010:900) 10 kap.; Boverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Om en åtgärd avviker från detaljplanen eller ska göras utanför detaljplan ska kommunen ge grannar som berörs möjlighet att yttra sig.",
+    "source": "Plan- och bygglagen (2010:900) 9 kap. 25 §; Boverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Strandskyddet gäller i regel 100 meter från stranden vid hav, sjöar och vattendrag och kan utvidgas till 300 meter.",
+    "source": "Miljöbalken 7 kap.; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som bygger utan lov eller börjar utan startbesked kan få betala en byggsanktionsavgift.",
+    "source": "Plan- och bygglagen (2010:900) 11 kap.; Boverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +207,6 @@
    "Tycker du att grannarna ska få säga sitt om ett bygge?",
    "Finns det liknande regler för strandskydd i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }
