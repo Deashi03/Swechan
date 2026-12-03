@@ -26,6 +26,10 @@
        "ja": "ローンの{金利|きんり}は4パーセントです。"
       }
      ],
+     "explanation": {
+      "sv": "Ränta räknas oftast i procent per år. Den som lånar betalar ränta, och den som sparar får ränta.",
+      "ja": "{利子|りし}はふつう{年|ねん}{何|なん}パーセントで{表|あらわ}します。お{金|かね}を{借|か}りる{人|ひと}は{利子|りし}を{払|はら}い、{貯金|ちょきん}する{人|ひと}は{利子|りし}を{受|う}け{取|と}ります。"
+     },
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -34,7 +38,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sparränta",
@@ -60,12 +68,21 @@
       {
        "sv": "Sparräntan är bara två procent i år.",
        "ja": "{今年|ことし}の{預金金利|よきんきんり}はたった2パーセントです。"
+      },
+      {
+       "sv": "Vissa banker ger högre sparränta än andra.",
+       "ja": "{銀行|ぎんこう}によっては、ほかより{高|たか}い{預金金利|よきんきんり}をつけます。"
       }
      ],
      "explanation": {
       "sv": "Sparränta är den ränta som banken betalar till den som har pengar på ett konto. Den räknas i procent per år. Om sparräntan är två procent och man har 10 000 kronor, får man ungefär 200 kronor på ett år.",
       "ja": "「sparränta」は、{口座|こうざ}にお{金|かね}を{預|あず}けている{人|ひと}に{銀行|ぎんこう}が{払|はら}う{金利|きんり}で、{年|ねん}{何|なん}パーセントで{表|あらわ}します。{金利|きんり}が2パーセントで10,000クローナ{預|あず}けていれば、{一年|いちねん}でおよそ200クローナもらえます。"
      },
+     "collocations": [
+      "hög sparränta",
+      "få sparränta",
+      "sparräntan på kontot"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -74,7 +91,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.låneränta",
@@ -100,11 +121,24 @@
       {
        "sv": "Låneräntan har gått ner lite i år.",
        "ja": "{今年|ことし}はローンの{金利|きんり}が{少|すこ}し{下|さ}がりました。"
+      },
+      {
+       "sv": "De försökte förhandla med banken om en lägre låneränta.",
+       "ja": "{彼|かれ}らは{銀行|ぎんこう}と{交渉|こうしょう}して、ローンの{金利|きんり}を{下|さ}げてもらおうとしました。"
       }
      ],
      "explanation": {
       "sv": "Låneränta är det som det kostar att låna pengar, räknat i procent per år. Banken tar alltid högre ränta på lån än den betalar på sparpengar. Låneräntan beror bland annat på vilken sorts lån det är och på Riksbankens styrränta.",
       "ja": "「låneränta」は、お{金|かね}を{借|か}りるのにかかる{費用|ひよう}で、{年|ねん}{何|なん}パーセントで{表|あらわ}します。{銀行|ぎんこう}は、{預金|よきん}に{払|はら}う{金利|きんり}よりも{高|たか}い{金利|きんり}をローンにつけます。ローンの{金利|きんり}は、ローンの{種類|しゅるい}やリクスバンクの{政策金利|せいさくきんり}などによって{変|か}わります。"
+     },
+     "collocations": [
+      "låg låneränta",
+      "låneräntan går upp",
+      "förhandla om låneräntan"
+     ],
+     "usageNote": {
+      "sv": "Låneränta är räntan i procent, till exempel fyra procent. Räntekostnad är hur många kronor man betalar i ränta.",
+      "ja": "「låneränta」は4パーセントのような{金利|きんり}そのもので、「räntekostnad」は{利息|りそく}として{払|はら}う{金額|きんがく}（クローナ）です。"
      },
      "tags": [
       "ekonomi",
@@ -114,7 +148,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räntekostnad",
@@ -140,11 +178,24 @@
       {
        "sv": "Familjens räntekostnader ökade med 2 000 kronor i månaden.",
        "ja": "{家族|かぞく}の{利息|りそく}の{支払|しはら}いは{月|つき}2,000クローナ{増|ふ}えました。"
+      },
+      {
+       "sv": "Räntekostnaden för lånet blir ungefär 6 000 kronor i år.",
+       "ja": "このローンの{利息|りそく}の{支払|しはら}いは、{今年|ことし}およそ6,000クローナになります。"
       }
      ],
      "explanation": {
       "sv": "Räntekostnad är de pengar som man betalar till banken för att få låna. Räntekostnaden är inte samma sak som att betala tillbaka lånet: skulden blir inte mindre av räntan. Man säger oftast räntekostnader i plural.",
       "ja": "「räntekostnad」は、お{金|かね}を{借|か}りるために{銀行|ぎんこう}に{払|はら}うお{金|かね}です。ローンを{返|かえ}すこととは{違|ちが}い、{利息|りそく}を{払|はら}っても{借金|しゃっきん}は{減|へ}りません。ふつうは{複数形|ふくすうけい}の「räntekostnader」を{使|つか}います。"
+     },
+     "collocations": [
+      "höga räntekostnader",
+      "räntekostnaderna ökar",
+      "dra av räntekostnader"
+     ],
+     "usageNote": {
+      "sv": "Räntekostnad räknas i kronor, låneränta i procent. Om låneräntan går upp ökar räntekostnaden.",
+      "ja": "「räntekostnad」はクローナで、「låneränta」はパーセントで{表|あらわ}します。ローンの{金利|きんり}が{上|あ}がると、{利息|りそく}の{支払|しはら}いも{増|ふ}えます。"
      },
      "tags": [
       "ekonomi",
@@ -154,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ränta-på-ränta",
@@ -175,12 +230,20 @@
       {
        "sv": "Tack vare ränta på ränta blir sparpengarna fler för varje år.",
        "ja": "{複利|ふくり}のおかげで、{貯金|ちょきん}は{年|とし}ごとに{増|ふ}えていきます。"
+      },
+      {
+       "sv": "Ju tidigare man börjar spara, desto mer hinner ränta på ränta ge.",
+       "ja": "{早|はや}く{貯金|ちょきん}を{始|はじ}めるほど、{複利|ふくり}の{効果|こうか}が{大|おお}きくなります。"
       }
      ],
      "explanation": {
       "sv": "Ränta på ränta betyder att räntan som man har fått börjar ge ränta själv. Om man sparar länge växer pengarna därför snabbare och snabbare. Det fungerar också åt andra hållet: en skuld som man inte betalar blir större och större.",
       "ja": "「ränta på ränta」は、もらった{利息|りそく}にもまた{利息|りそく}がつくことです。{長|なが}く{貯金|ちょきん}するほど、お{金|かね}はどんどん{速|はや}く{増|ふ}えます。{逆|ぎゃく}も{同|おな}じで、{払|はら}わない{借金|しゃっきん}はどんどん{大|おお}きくなります。"
      },
+     "collocations": [
+      "ränta på ränta-effekten",
+      "få ränta på ränta"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -189,7 +252,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.styrränta",
@@ -215,12 +282,31 @@
       {
        "sv": "Riksbanken sänkte styrräntan i går.",
        "ja": "リクスバンクは{昨日|きのう}、{政策金利|せいさくきんり}を{下|さ}げました。"
+      },
+      {
+       "sv": "Riksbanken höjde inte styrräntan den här gången.",
+       "ja": "リクスバンクは{今回|こんかい}、{政策金利|せいさくきんり}を{上|あ}げませんでした。"
       }
      ],
      "explanation": {
       "sv": "Riksbanken är Sveriges centralbank. Den bestämmer styrräntan för att inflationen ska ligga nära två procent. När styrräntan går upp höjer bankerna oftast räntorna på lån och sparande, och när den går ner blir räntorna lägre. Därför påverkar styrräntan många familjers ekonomi.",
       "ja": "リクスバンク（Riksbanken）はスウェーデンの{中央銀行|ちゅうおうぎんこう}です。インフレ{率|りつ}を2パーセント{前後|ぜんご}に{保|たも}つために{政策金利|せいさくきんり}を{決|き}めます。{政策金利|せいさくきんり}が{上|あ}がると、{銀行|ぎんこう}はふつうローンや{預金|よきん}の{金利|きんり}を{上|あ}げ、{下|さ}がると{金利|きんり}も{下|さ}がります。そのため、{政策金利|せいさくきんり}は{多|おお}くの{家庭|かてい}の{家計|かけい}に{影響|えいきょう}します。"
      },
+     "collocations": [
+      "höja styrräntan",
+      "sänka styrräntan",
+      "lämna styrräntan oförändrad"
+     ],
+     "usageNote": {
+      "sv": "Styrräntan är Riksbankens viktigaste verktyg för att hålla inflationen nere. Bankerna följer oftast styrräntan när de bestämmer sina egna räntor.",
+      "ja": "{政策金利|せいさくきんり}は、インフレを{抑|おさ}えるためのリクスバンクのいちばん{大切|たいせつ}な{道具|どうぐ}です。{銀行|ぎんこう}は{自分|じぶん}の{金利|きんり}を{決|き}めるとき、たいてい{政策金利|せいさくきんり}に{合|あ}わせます。"
+     },
+     "synonyms": [
+      {
+       "senseId": "s.penningpolitik.1",
+       "relation": "related"
+      }
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -229,7 +315,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räntehöjning",
@@ -255,12 +345,20 @@
       {
        "sv": "Efter räntehöjningen blev bolånet dyrare.",
        "ja": "{利上|りあ}げの{後|あと}、{住宅|じゅうたく}ローンが{高|たか}くなりました。"
+      },
+      {
+       "sv": "Banken meddelade en räntehöjning på 0,25 procentenheter.",
+       "ja": "{銀行|ぎんこう}は0.25ポイントの{利上|りあ}げを{発表|はっぴょう}しました。"
       }
      ],
      "explanation": {
       "sv": "En räntehöjning betyder att räntan blir högre. Det kan vara Riksbanken som höjer styrräntan, eller en bank som höjer räntan på lån eller sparande. För den som har lån blir det dyrare, men den som sparar får mer.",
       "ja": "「räntehöjning」は{金利|きんり}が{上|あ}がることです。リクスバンクが{政策金利|せいさくきんり}を{上|あ}げることも、{銀行|ぎんこう}がローンや{預金|よきん}の{金利|きんり}を{上|あ}げることもあります。お{金|かね}を{借|か}りている{人|ひと}には{負担|ふたん}が{増|ふ}えますが、{貯金|ちょきん}している{人|ひと}は{多|おお}くもらえます。"
      },
+     "collocations": [
+      "en räntehöjning på … procentenheter",
+      "ännu en räntehöjning"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -269,7 +367,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räntesänkning",
@@ -295,12 +397,20 @@
       {
        "sv": "Många väntar på en räntesänkning.",
        "ja": "{多|おお}くの{人|ひと}が{利下|りさ}げを{待|ま}っています。"
+      },
+      {
+       "sv": "Efter räntesänkningen blev månadskostnaden för bolånet lägre.",
+       "ja": "{利下|りさ}げの{後|あと}、{住宅|じゅうたく}ローンの{月々|つきづき}の{支払|しはら}いが{減|へ}りました。"
       }
      ],
      "explanation": {
       "sv": "En räntesänkning betyder att räntan blir lägre. Då blir det billigare att ha lån, men man får mindre betalt för sina sparpengar. Nyheter om räntesänkningar är viktiga för många familjer med bolån.",
       "ja": "「räntesänkning」は{金利|きんり}が{下|さ}がることです。ローンの{負担|ふたん}は{軽|かる}くなりますが、{貯金|ちょきん}についてもらえる{利息|りそく}は{減|へ}ります。{利下|りさ}げのニュースは、{住宅|じゅうたく}ローンのある{多|おお}くの{家庭|かてい}にとって{大切|たいせつ}です。"
      },
+     "collocations": [
+      "vänta på en räntesänkning",
+      "en räntesänkning på … procentenheter"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -309,7 +419,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inflation",
@@ -335,21 +449,67 @@
       {
        "sv": "Inflationen var hög för några år sedan.",
        "ja": "{数年前|すうねんまえ}はインフレ{率|りつ}が{高|たか}かったです。"
+      },
+      {
+       "sv": "Riksbanken försöker få ner inflationen till två procent.",
+       "ja": "リクスバンクはインフレ{率|りつ}を2パーセントまで{下|さ}げようとしています。"
       }
      ],
+     "labelSv": "priser",
      "explanation": {
       "sv": "Inflation betyder att priserna i allmänhet går upp, inte bara på en enda vara. Varje månad mäter man hur mycket priserna har förändrats. Riksbanken vill att inflationen ska vara ungefär två procent per år. När inflationen är hög blir pengarna mindre värda.",
       "ja": "「inflation」は、{一|ひと}つの{商品|しょうひん}だけでなく、{物価|ぶっか}{全体|ぜんたい}が{上|あ}がることです。{統計局|とうけいきょく}（SCB）が{毎月|まいつき}{物価|ぶっか}の{変化|へんか}を{調|しら}べています。リクスバンクはインフレ{率|りつ}を{年|ねん}およそ2パーセントにしたいと{考|かんが}えています。インフレが{高|たか}いと、お{金|かね}の{価値|かち}が{下|さ}がります。"
      },
+     "collocations": [
+      "hög inflation",
+      "inflationen stiger",
+      "få ner inflationen",
+      "inflationen ligger på … procent"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.inflation.2",
+     "ja": "（{言葉|ことば}や{評価|ひょうか}の）インフレ、{価値|かち}の{低下|ていか}",
+     "defSv": "När något används så mycket att det blir mindre värt.",
+     "defJa": "あまりに{多|おお}く{使|つか}われて{価値|かち}が{下|さ}がること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det har blivit inflation i ordet ”fantastisk”.",
+       "ja": "「fantastisk（すばらしい）」という{言葉|ことば}は{使|つか}われすぎて、{価値|かち}が{下|さ}がっています。"
+      },
+      {
+       "sv": "Många lärare oroar sig för inflation i betygen.",
+       "ja": "{多|おお}くの{教師|きょうし}が{成績|せいせき}のインフレを{心配|しんぱい}しています。"
+      }
+     ],
+     "labelSv": "om ord och betyg",
+     "collocations": [
+      "inflation i något",
+      "betygsinflation"
+     ],
+     "tags": [
+      "språk"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prisökning",
@@ -385,7 +545,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.matpris",
@@ -421,7 +585,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.köpkraft",
@@ -447,12 +615,21 @@
       {
        "sv": "När priserna går upp snabbare än lönerna minskar köpkraften.",
        "ja": "{物価|ぶっか}が{給料|きゅうりょう}より{速|はや}く{上|あ}がると、{購買力|こうばいりょく}が{下|さ}がります。"
+      },
+      {
+       "sv": "Pensionärernas köpkraft har blivit sämre.",
+       "ja": "{年金生活者|ねんきんせいかつしゃ}の{購買力|こうばいりょく}は{下|さ}がりました。"
       }
      ],
      "explanation": {
       "sv": "Köpkraft handlar om vad lönen eller pensionen räcker till. Om lönen går upp med två procent men priserna går upp med fem procent, så har man fått lägre köpkraft, fast man har fler kronor.",
       "ja": "「köpkraft」は、{給料|きゅうりょう}や{年金|ねんきん}で{何|なに}がどれだけ{買|か}えるかということです。{給料|きゅうりょう}が2パーセント{上|あ}がっても{物価|ぶっか}が5パーセント{上|あ}がれば、お{金|かね}は{増|ふ}えても{購買力|こうばいりょく}は{下|さ}がったことになります。"
      },
+     "collocations": [
+      "köpkraften minskar",
+      "stärka köpkraften",
+      "hushållens köpkraft"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -461,7 +638,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.penningvärde",
@@ -487,12 +668,21 @@
       {
        "sv": "Hög inflation gör att penningvärdet går ner.",
        "ja": "インフレが{高|たか}いと、{貨幣価値|かへいかち}が{下|さ}がります。"
+      },
+      {
+       "sv": "Riksbanken ska se till att penningvärdet är stabilt.",
+       "ja": "リクスバンクの{役目|やくめ}は、{貨幣価値|かへいかち}を{安定|あんてい}させることです。"
       }
      ],
      "explanation": {
       "sv": "Penningvärde är ett lite formellt ord för hur mycket pengar är värda. Om penningvärdet går ner kan man köpa mindre för samma summa. Det är samma sak som att priserna går upp.",
       "ja": "「penningvärde」は、お{金|かね}の{価値|かち}を{表|あらわ}す{少|すこ}しかたい{言葉|ことば}です。{貨幣価値|かへいかち}が{下|さ}がると、{同|おな}じ{金額|きんがく}で{買|か}えるものが{減|へ}ります。これは{物価|ぶっか}が{上|あ}がるのと{同|おな}じことです。"
      },
+     "collocations": [
+      "penningvärdet sjunker",
+      "ett stabilt penningvärde"
+     ],
+     "register": "formal",
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -501,7 +691,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.urholka",
@@ -528,6 +722,10 @@
       {
        "sv": "Inflationen urholkar sparpengarna.",
        "ja": "インフレで{貯金|ちょきん}が{目減|めべ}りします。"
+      },
+      {
+       "sv": "Pensionen har urholkats av de höga priserna.",
+       "ja": "{年金|ねんきん}は{高|たか}い{物価|ぶっか}で{目減|めべ}りしました。"
       }
      ],
      "labelSv": "om värde",
@@ -535,6 +733,11 @@
       "sv": "Att urholka betyder egentligen att ta bort det som finns inuti något, så att det blir tomt. I ekonomi betyder det att värdet blir mindre lite i taget, utan att man märker det med en gång. Man säger att inflationen urholkar lönen, pensionen eller sparpengarna.",
       "ja": "「urholka」はもともと「{中|なか}をくりぬく」という{意味|いみ}です。{経済|けいざい}の{話|はなし}では、すぐには{気|き}づかないうちに{価値|かち}が{少|すこ}しずつ{減|へ}っていくことを{表|あらわ}します。「インフレが{給料|きゅうりょう}・{年金|ねんきん}・{貯金|ちょきん}を{目減|めべ}りさせる」のように{使|つか}います。"
      },
+     "collocations": [
+      "urholka värdet",
+      "urholka köpkraften",
+      "urholkas av inflationen"
+     ],
      "frame": {
       "subject": "Inflationen",
       "complement": "sparpengarna"
@@ -573,7 +776,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räntefri",
@@ -598,12 +805,21 @@
       {
        "sv": "Butiken erbjuder räntefri delbetalning i tre månader.",
        "ja": "その{店|みせ}は3か{月|げつ}{無利子|むりし}の{分割払|ぶんかつばら}いを{提供|ていきょう}しています。"
+      },
+      {
+       "sv": "Lånet är räntefritt, men det kostar en avgift varje månad.",
+       "ja": "このローンは{無利子|むりし}ですが、{毎月|まいつき}{手数料|てすうりょう}がかかります。"
       }
      ],
      "explanation": {
       "sv": "Räntefri betyder att man inte betalar någon ränta. Butiker erbjuder ofta räntefri delbetalning eller räntefria lån. Men det kan ändå finnas avgifter, och om man inte betalar i tid kan det bli dyrt. Därför ska man läsa villkoren noga.",
       "ja": "「räntefri」は、{利息|りそく}を{払|はら}わなくてよいという{意味|いみ}です。お{店|みせ}はよく{無利子|むりし}の{分割払|ぶんかつばら}いやローンを{勧|すす}めます。しかし{手数料|てすうりょう}がかかることもあり、{期限|きげん}までに{払|はら}わないと{高|たか}くつくことがあります。だから{条件|じょうけん}をよく{読|よ}むことが{大切|たいせつ}です。"
      },
+     "collocations": [
+      "räntefri delbetalning",
+      "ett räntefritt lån",
+      "räntefritt i tre månader"
+     ],
      "tags": [
       "ekonomi",
       "privatekonomi"
@@ -612,7 +828,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
