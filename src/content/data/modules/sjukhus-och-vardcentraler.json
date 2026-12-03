@@ -1,11 +1,11 @@
 {
  "id": "m.sjukhus-och-vardcentraler",
- "contentVersion": 3,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Sjukhus och vårdcentraler",
  "titleJa": "{病院|びょういん}と{診療所|しんりょうじょ}",
- "descriptionSv": "Sjukhus och vårdcentraler: sjukhus, universitetssjukhus, vårdcentral, mottagning, akutmottagning, röntgen, operationssal, intensivvård, vårdavdelning, vara inlagd, besökstid, korridor, sjukhussäng, sjuksköterska, undersköterska, vårdplats, förlossningsavdelning och remiss.",
- "descriptionJa": "{病院|びょういん}と{診療所|しんりょうじょ}：{病院|びょういん}、{大学病院|だいがくびょういん}、{診療所|しんりょうじょ}、{外来|がいらい}、{救急外来|きゅうきゅうがいらい}、レントゲン、{手術室|しゅじゅつしつ}、{集中治療|しゅうちゅうちりょう}、{病棟|びょうとう}、{入院|にゅういん}している、{面会時間|めんかいじかん}、{廊下|ろうか}、{病院|びょういん}のベッド、{看護師|かんごし}、{准看護師|じゅんかんごし}、{病床|びょうしょう}、{産科病棟|さんかびょうとう}、{紹介状|しょうかいじょう}。",
+ "descriptionSv": "Du lär dig hitta rätt på ett sjukhus, berätta om en tid som inlagd och förstå skillnaden mellan sjukhusets avdelningar och vårdcentralen.",
+ "descriptionJa": "{病院|びょういん}の{中|なか}で{目的|もくてき}の{場所|ばしょ}を{見|み}つけ、{入院|にゅういん}していたときのことを{話|はな}し、{病院|びょういん}の{病棟|びょうとう}と{診療所|しんりょうじょ}の{違|ちが}いがわかるようになります。",
  "categoryId": "R03-A05-T02",
  "tags": [
   "samhälle",
@@ -167,7 +167,12 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "När man behöver vård som inte är akut vänder man sig i första hand till vårdcentralen; vid allvarliga skador, som ett benbrott, söker man akutmottagningen.",
+    "source": "1177 Vårdguiden",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +183,6 @@
    "Vad tar du med när du hälsar på någon på sjukhuset?",
    "Hur är sjukhusen där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

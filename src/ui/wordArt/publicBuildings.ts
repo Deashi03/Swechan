@@ -8,7 +8,7 @@
  * blue with wave lines. Abstract words are small symbolic scenes with a grey reference. Digits only;
  * no words in the pictures and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { arm } from './people';
 import { P as F, type Mood, greyed, coin } from './blindFix';
@@ -277,7 +277,7 @@ export const PUBLIC_BUILDING_MOTIFS: Record<string, Svg> = {
     line('M14 98 L14 82 M46 98 L46 82', C.gold, 2), path('M14 84 Q30 92 46 84', 'none', '#b8323c', 2), fig(64, C.orange, 'smile', { h: 0.56 })),
   'offb.utställning': all(rect(4, 8, 112, 104, '#f4f2ee', 0, null), rect(4, 94, 112, 18, '#d9d4ca', 0, null), line('M4 94 L116 94', C.ink, 1.2),
     frame(10, 26, 26, 20, landscape(13, 29, 20, 14)), frame(46, 20, 28, 30, all(rect(49, 23, 22, 24, '#f6d6a8', 0, null), circle(60, 33, 5, C.skin, C.ink, 1), path('M51 47 C51 38 69 38 69 47 Z', C.navy, null))), frame(84, 26, 26, 20, all(rect(87, 29, 20, 14, C.white, 0, null), circle(93, 36, 4, RED, null), rect(98, 32, 7, 8, C.denim, 0, null))),
-    fig(30, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }), fig(60, C.green, 'smile', { h: 0.64 }), fig(92, C.purple, 'smile', { h: 0.6 })),
+    waIn('offb-utstallning', -12, 0, fig(30, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }), fig(60, C.green, 'smile', { h: 0.64 }), fig(92, C.purple, 'smile', { h: 0.6 }))),
   'offb.konsthall': all(ground, rect(10, 34, 100, 78, C.white, 1, C.ink, 1.8), rect(10, 28, 100, 8, C.dark, 1, C.ink, 1.4),
     rect(18, 44, 60, 40, '#e6f4fb', 1, C.ink, 1.4), circle(36, 60, 9, RED, C.ink, 1.2), rect(48, 52, 14, 22, C.yellow, 0, C.ink, 1.2), path('M60 80 L72 60 L76 80 Z', C.denim, C.ink, 1.2),
     rect(86, 44, 16, 64, '#d64545', 1, C.ink, 1.4), circle(94, 60, 4, C.yellow, null), rect(90, 72, 8, 8, C.white, 0, null), path('M90 96 L98 86 L98 96 Z', C.navy, null), rect(28, 88, 22, 24, '#bfe3f5', 1, C.ink, 1.6), fig(64, C.navy, 'smile', { h: 0.44 })),
@@ -293,7 +293,7 @@ export const PUBLIC_BUILDING_MOTIFS: Record<string, Svg> = {
   'offb.monter': all(rect(4, 8, 112, 104, '#efe8da', 0, null), rect(24, 74, 72, 38, C.brown, 1, C.ink, 1.8), rect(24, 26, 72, 48, 'rgba(220,240,252,0.55)', 2, C.ink, 1.8), line('M30 32 L42 44 M32 46 L44 58', C.white, 1.6),
     vase(44, 72, 1.3), all(circle(66, 66, 6, 'none', C.gold, 2.2), circle(66, 60, 2.4, RED, C.ink, 0.8)), all(path('M78 72 L82 54 L86 54 L90 72 Z', '#8a8f96', C.ink, 1.2), line('M84 54 L84 46', C.brown, 2)), line('M28 112 L28 74', C.ink, 0.1)),
   'offb.guidad-visning': all(rect(4, 8, 112, 104, '#f4f2ee', 0, null), frame(56, 16, 40, 30, landscape(59, 19, 34, 24)),
-    fig(28, C.green, 'smile', { h: 0.96, hairStyle: 'long' }), reach(28, 0.96, 1, 46, 30), line('M46 30 L46 10', C.ink, 1.6), path('M46 10 L58 13 L46 16 Z', C.yellow, C.ink, 1), say(16, 18, 16, 12, 22, 28, all(circle(12, 18, 1.3, C.ink, null), circle(16, 18, 1.3, C.ink, null), circle(20, 18, 1.3, C.ink, null))),
+    fig(28, C.green, 'smile', { h: 0.96, hairStyle: 'long' }), reach(28, 0.96, 1, 46, 30), waSway('offb-guidad-flagga', 6, line('M46 30 L46 10', C.ink, 1.6), path('M46 10 L58 13 L46 16 Z', C.yellow, C.ink, 1)), say(16, 18, 16, 12, 22, 28, waPulse('offb-guidad-prat', circle(12, 18, 1.3, C.ink, null), circle(16, 18, 1.3, C.ink, null), circle(20, 18, 1.3, C.ink, null))),
     fig(62, C.orange, 'smile', { h: 0.64 }), fig(80, C.purple, 'smile', { h: 0.66, hairStyle: 'long' }), fig(98, C.navy, 'smile', { h: 0.62 }), fig(112, C.red, 'smile', { h: 0.5, hairStyle: 'long' })),
   'offb.museibutik': all(rect(4, 8, 112, 104, '#f6efe2', 0, null), rect(8, 20, 48, 54, WOOD, 1, C.ink, 1.4), line('M8 38 L56 38 M8 56 L56 56', C.brown, 2),
     ...[14, 26, 38].map((x, i) => rect(x, 24, 9, 12, [C.sky, C.pink, C.mint][i]!, 0.5, C.ink, 0.8)), cupS(20, 52), cupS(40, 52), book(24, 68, 0.6, RED), book(44, 68, 0.6, C.navy),
@@ -306,9 +306,9 @@ export const PUBLIC_BUILDING_MOTIFS: Record<string, Svg> = {
   'offb.konsert': all(rect(4, 8, 112, 104, '#2e2e36', 0, null), stage(84), rect(24, 12, 72, 72, '#47475a', 0, null),
     fig(42, C.purple, 'laugh', { h: 0.62, hairStyle: 'long' }), g('translate(0 0)', path('M28 64 C24 70 30 78 38 74 L52 60 L48 56 Z', C.brown, C.ink, 1.4)),
     fig(78, C.green, 'smile', { h: 0.62 }), line('M90 48 L90 84 M84 84 L96 84', C.ink, 1.6), circle(90, 46, 3, C.dark, C.ink, 1),
-    note(60, 30, 1.1, C.yellow), note(30, 26, 0.8, C.yellow), note(96, 22, 0.8, C.yellow), audience(108, 6, 15, 18)),
+    waBob('offb-konsert-noter', 4, note(60, 30, 1.1, C.yellow), note(30, 26, 0.8, C.yellow), note(96, 22, 0.8, C.yellow)), audience(108, 6, 15, 18)),
   'offb.föreställning.2': all(rect(4, 8, 112, 104, '#2e2e36', 0, null), stage(80), rect(24, 12, 72, 68, '#47475a', 0, null),
-    fig(46, C.red, 'laugh', { h: 0.62, hairStyle: 'long' }), reach(46, 0.62, -1, 30, 38), reach(46, 0.62, 1, 58, 40), fig(74, C.yellow, 'laugh', { h: 0.62 }), reach(74, 0.62, -1, 62, 42), reach(74, 0.62, 1, 90, 36),
+    waBob('offb-forestallning', 3, fig(46, C.red, 'laugh', { h: 0.62, hairStyle: 'long' }), reach(46, 0.62, -1, 30, 38), reach(46, 0.62, 1, 58, 40), fig(74, C.yellow, 'laugh', { h: 0.62 }), reach(74, 0.62, -1, 62, 42), reach(74, 0.62, 1, 90, 36)),
     path('M36 12 L30 80 L90 80 L84 12 Z', 'rgba(255,243,176,0.25)', null), audience(108, 6, 15, 18)),
 
   // ── 1717 Besöka en offentlig byggnad ──────────────────────────────
