@@ -24,6 +24,10 @@
       {
        "sv": "Försök att förstå hur motparten tänker.",
        "ja": "{相手|あいて}がどう{考|かんが}えているか、{理解|りかい}しようとしてください。"
+      },
+      {
+       "sv": "Båda motparterna fick säga vad de tyckte.",
+       "ja": "{双方|そうほう}の{当事者|とうじしゃ}が、{自分|じぶん}の{考|かんが}えを{言|い}うことができました。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lyssna på motparten",
+      "motparten i en förhandling"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-sig-tid",
@@ -76,9 +88,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som tar sig tid låter andra saker vänta, till exempel för att lyssna på en vän. Det visar att man tycker att personen är viktig.",
+      "ja": "{時間|じかん}を{作|つく}る{人|ひと}は、たとえば{友達|ともだち}の{話|はなし}を{聞|き}くために、ほかのことを{後回|あとまわ}しにします。その{人|ひと}を{大切|たいせつ}に{思|おも}っていることが{伝|つた}わります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.med-egna-ord",
@@ -107,9 +127,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "När man säger något med egna ord visar man att man har förstått. I ett svårt samtal kan man säga motpartens tankar med egna ord för att kontrollera att man har förstått rätt.",
+      "ja": "{自分|じぶん}の{言葉|ことば}で{言|い}うと、{理解|りかい}したことが{伝|つた}わります。{難|むずか}しい{話|はな}し{合|あ}いでは、{相手|あいて}の{考|かんが}えを{自分|じぶん}の{言葉|ことば}で{言|い}い{直|なお}して、{正|ただ}しく{理解|りかい}できたかを{確|たし}かめることができます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förståelse",
@@ -147,9 +175,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "för någon",
+     "explanation": {
+      "sv": "Förståelse betyder inte att man håller med, utan att man förstår varför den andra känner som hen gör. Man säger ofta ”Jag har förståelse för det”.",
+      "ja": "förståelse は{同意|どうい}することではなく、{相手|あいて}がなぜそう{感|かん}じるのかを{理解|りかい}することです。「Jag har förståelse för det（それはよくわかります）」とよく{言|い}います。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.förståelse.2",
+     "ja": "{理解|りかい}（{力|りょく}）",
+     "defSv": "Det att man förstår hur något fungerar eller vad det betyder.",
+     "defJa": "ものの{仕組|しく}みや{意味|いみ}がわかること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kursen gav mig en bättre förståelse av svensk historia.",
+       "ja": "その{講座|こうざ}で、スウェーデンの{歴史|れきし}をよりよく{理解|りかい}できるようになりました。"
+      }
+     ],
+     "labelSv": "att förstå något",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.synvinkel",
@@ -175,6 +232,10 @@
       {
        "sv": "Från hennes synvinkel var det orättvist.",
        "ja": "{彼女|かのじょ}の{観点|かんてん}から{見|み}ると、それは{不公平|ふこうへい}でした。"
+      },
+      {
+       "sv": "Försök se saken ur hennes synvinkel.",
+       "ja": "{彼女|かのじょ}の{観点|かんてん}から{物事|ものごと}を{見|み}てみてください。"
       }
      ],
      "explanation": {
@@ -187,9 +248,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "från min synvinkel",
+      "ur en annan synvinkel"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fördomsfri",
@@ -214,6 +283,10 @@
       {
        "sv": "Försök att lyssna med ett fördomsfritt sinne.",
        "ja": "{偏見|へんけん}を{持|も}たずに{聞|き}くようにしてください。"
+      },
+      {
+       "sv": "Hon gick in i samtalet helt fördomsfritt.",
+       "ja": "{彼女|かのじょ}は{偏見|へんけん}をまったく{持|も}たずに、その{話|はな}し{合|あ}いに{臨|のぞ}みました。"
       }
      ],
      "explanation": {
@@ -226,9 +299,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett fördomsfritt sinne",
+      "vara fördomsfri"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mottaglig",
@@ -253,11 +334,15 @@
       {
        "sv": "Han är inte mottaglig för kritik just nu.",
        "ja": "{彼|かれ}は{今|いま}は{批判|ひはん}を{受|う}け{入|い}れる{状態|じょうたい}ではありません。"
+      },
+      {
+       "sv": "Efter en paus var han mer mottaglig för förslaget.",
+       "ja": "{休憩|きゅうけい}のあと、{彼|かれ}はその{提案|ていあん}をもっと{受|う}け{入|い}れやすくなっていました。"
       }
      ],
      "explanation": {
-      "sv": "Mottaglig betyder att man är öppen för något och kan ta emot det, till exempel nya idéer, kritik eller ett förslag. Om någon är mycket arg är hen ofta inte mottaglig, och då kan det vara bättre att vänta. Ordet används också om sjukdomar: att vara mottaglig för förkylningar.",
-      "ja": "「mottaglig」は、たとえば{新|あたら}しい{考|かんが}え・{批判|ひはん}・{提案|ていあん}などに{心|こころ}を{開|ひら}いていて、{受|う}け{入|い}れられることです。とても{怒|おこ}っている{人|ひと}はたいてい{受|う}け{入|い}れる{状態|じょうたい}になく、{待|ま}ったほうがよいこともあります。{病気|びょうき}についても「mottaglig för förkylningar（{風邪|かぜ}をひきやすい）」のように{使|つか}います。"
+      "sv": "Mottaglig betyder att man är öppen för något och kan ta emot det, till exempel nya idéer, kritik eller ett förslag. Om någon är mycket arg är hen ofta inte mottaglig, och då kan det vara bättre att vänta.",
+      "ja": "mottaglig は、{新|あたら}しいアイデアや{批判|ひはん}、{提案|ていあん}などに{心|こころ}を{開|ひら}いて、{受|う}け{入|い}れられることです。とても{怒|おこ}っている{人|ひと}はたいてい{受|う}け{入|い}れられないので、{待|ま}ったほうがいいこともあります。"
      },
      "tags": [
       "konflikt",
@@ -265,9 +350,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "öppen",
+     "collocations": [
+      "mottaglig för kritik",
+      "mottaglig för nya idéer"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.mottaglig.2",
+     "ja": "（{病気|びょうき}に）かかりやすい",
+     "defSv": "Som lätt blir sjuk av något, till exempel en förkylning.",
+     "defJa": "かぜなどの{病気|びょうき}にかかりやすい。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Små barn är mer mottagliga för förkylningar.",
+       "ja": "{小|ちい}さい{子|こ}どもは、かぜをひきやすいです。"
+      }
+     ],
+     "labelSv": "för sjukdom",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.avfärda",
@@ -294,6 +408,10 @@
       {
        "sv": "Han avfärdade hennes idé direkt.",
        "ja": "{彼|かれ}は{彼女|かのじょ}のアイデアをすぐにはねつけました。"
+      },
+      {
+       "sv": "Mina idéer avfärdades som dumma.",
+       "ja": "{私|わたし}のアイデアは、ばかげていると{一蹴|いっしゅう}されました。"
       }
      ],
      "explanation": {
@@ -309,9 +427,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "avfärda en idé",
+      "avfärda någons känslor",
+      "avfärda något direkt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känna-sig-hörd",
@@ -338,11 +465,15 @@
       {
        "sv": "Hon kände sig hörd efter samtalet.",
        "ja": "{話|はな}し{合|あ}いの{後|あと}、{彼女|かのじょ}は{話|はなし}を{聞|き}いてもらえたと{感|かん}じました。"
+      },
+      {
+       "sv": "Varje person på mötet ska få känna sig hörd.",
+       "ja": "{会議|かいぎ}では、{一人|ひとり}ひとりが{話|はなし}を{聞|き}いてもらえたと{感|かん}じられるようにします。"
       }
      ],
      "explanation": {
-      "sv": "Att känna sig hörd betyder att man märker att den andra har lyssnat och förstått, även om hen inte håller med. Många konflikter blir mindre när var och en känner sig hörd. Uttrycket är vanligt i samtal om relationer och på arbetsplatser.",
-      "ja": "「känna sig hörd」は、たとえ{同意|どうい}してくれなくても、{相手|あいて}が{聞|き}いて{理解|りかい}してくれたと{気|き}づくことです。{両方|りょうほう}が{話|はなし}を{聞|き}いてもらえたと{感|かん}じると、{多|おお}くの{対立|たいりつ}は{小|ちい}さくなります。{人間関係|にんげんかんけい}や{職場|しょくば}についての{話|はなし}でよく{使|つか}われる{表現|ひょうげん}です。"
+      "sv": "Att känna sig hörd betyder att man märker att den andra har lyssnat och förstått, även om hen inte håller med. Många konflikter blir mindre när var och en känner sig hörd. Uttrycket är vanligt i samtal om relationer och på arbetsplatser. Det beskriver vad den som pratar känner. Lyhörd beskriver den som lyssnar, förståelse är det lyssnaren visar, och att sätta sig in i något är det lyssnaren gör.",
+      "ja": "känna sig hörd は、{相手|あいて}が{賛成|さんせい}しなくても、{話|はなし}を{聞|き}いて{理解|りかい}してくれたと{感|かん}じることです。それぞれが{話|はなし}を{聞|き}いてもらえたと{感|かん}じると、{多|おお}くの{対立|たいりつ}は{小|ちい}さくなります。{人間関係|にんげんかんけい}や{職場|しょくば}についての{話|はなし}でよく{使|つか}われます。これは{話|はな}す{側|がわ}の{気持|きも}ちを{表|あらわ}します。lyhörd は{聞|き}く{側|がわ}の{人|ひと}を{表|あらわ}し、förståelse は{聞|き}く{人|ひと}が{示|しめ}す{理解|りかい}、sätta sig in i は{聞|き}く{人|ひと}がすること（{相手|あいて}の{立場|たちば}になって{考|かんが}えること）です。"
      },
      "frame": {
       "subject": "Hon"
@@ -353,9 +484,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "känna sig hörd och sedd",
+      "få känna sig hörd"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känsloladdad",
@@ -380,6 +519,10 @@
       {
        "sv": "Pengar är ett känsloladdat ämne för många.",
        "ja": "お{金|かね}は{多|おお}くの{人|ひと}にとって{感情的|かんじょうてき}になりやすい{話題|わだい}です。"
+      },
+      {
+       "sv": "Samtalet om arvet blev mycket känsloladdat.",
+       "ja": "{遺産|いさん}についての{話|はな}し{合|あ}いは、とても{感情的|かんじょうてき}になりました。"
       }
      ],
      "explanation": {
@@ -392,9 +535,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett känsloladdat ämne",
+      "en känsloladdad diskussion"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-ett-steg-tillbaka",
@@ -421,6 +572,10 @@
       {
        "sv": "Vi tar ett steg tillbaka och tänker efter.",
        "ja": "いったん{一歩|いっぽ}{引|ひ}いて、よく{考|かんが}えましょう。"
+      },
+      {
+       "sv": "Jag behövde ta ett steg tillbaka innan jag kunde svara.",
+       "ja": "{答|こた}える{前|まえ}に、{一歩|いっぽ}{引|ひ}いて{考|かんが}える{必要|ひつよう}がありました。"
       }
      ],
      "explanation": {
@@ -436,9 +591,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta ett steg tillbaka och tänka",
+      "behöva ta ett steg tillbaka"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tona-ner",
@@ -466,6 +629,10 @@
       {
        "sv": "Kan vi tona ner det här lite?",
        "ja": "これを{少|すこ}し{穏|おだ}やかにしませんか。"
+      },
+      {
+       "sv": "Chefen försökte tona ner problemet på mötet.",
+       "ja": "{上司|じょうし}は{会議|かいぎ}で、その{問題|もんだい}を{大|おお}げさにしないようにしました。"
       }
      ],
      "explanation": {
@@ -481,9 +648,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tona ner konflikten",
+      "tona ner sin kritik"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.underliggande",
@@ -509,11 +684,15 @@
       {
        "sv": "Det underliggande problemet är att hon är stressad.",
        "ja": "{根底|こんてい}にある{問題|もんだい}は、{彼女|かのじょ}がストレスを{抱|かか}えていることです。"
+      },
+      {
+       "sv": "Bakom bråket fanns underliggande känslor av orättvisa.",
+       "ja": "けんかの{裏|うら}には、{不公平|ふこうへい}だという{隠|かく}れた{気持|きも}ちがありました。"
       }
      ],
      "explanation": {
-      "sv": "Underliggande betyder att något ligger under det man ser. I en konflikt kan man bråka om disken, men det underliggande problemet kan vara att någon känner sig ensam eller inte sedd. Den som lyssnar noga kan hitta de underliggande behoven, och då blir konflikten lättare att lösa.",
-      "ja": "「underliggande」は、{目|め}に{見|み}えるものの{下|した}にあることです。{対立|たいりつ}では、{皿洗|さらあら}いのことでけんかしていても、{根底|こんてい}にある{問題|もんだい}は、{誰|だれ}かが{孤独|こどく}を{感|かん}じていたり、{気|き}にかけてもらえていないと{感|かん}じていたりすることかもしれません。よく{聞|き}く{人|ひと}は{根底|こんてい}にある{必要|ひつよう}を{見|み}つけることができ、そうすると{対立|たいりつ}は{解決|かいけつ}しやすくなります。"
+      "sv": "Underliggande betyder att något ligger under det man ser. I en konflikt kan man bråka om disken, men det underliggande problemet kan vara att någon känner sig ensam eller inte sedd. Den som lyssnar noga kan hitta de underliggande behoven, och då blir konflikten lättare att lösa. Underliggande är ett adjektiv som beskriver något, medan grundproblem är ett substantiv för det viktigaste problemet.",
+      "ja": "underliggande は、{目|め}に{見|み}えるものの{下|した}にある、という{意味|いみ}です。{争|あらそ}いでは{皿洗|さらあら}いのことでけんかしていても、{根底|こんてい}にある{問題|もんだい}は、{誰|だれ}かが{孤独|こどく}を{感|かん}じていたり、{大切|たいせつ}にされていないと{感|かん}じていたりすることかもしれません。よく{話|はなし}を{聞|き}く{人|ひと}は{根底|こんてい}にある{望|のぞ}みを{見|み}つけることができ、そうすると{対立|たいりつ}は{解決|かいけつ}しやすくなります。underliggande は{物事|ものごと}を{表|あらわ}す{形容詞|けいようし}で、grundproblem はいちばん{大切|たいせつ}な{問題|もんだい}を{表|あらわ}す{名詞|めいし}です。"
      },
      "tags": [
       "konflikt",
@@ -521,9 +700,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "det underliggande problemet",
+      "underliggande behov",
+      "en underliggande orsak"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

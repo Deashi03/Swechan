@@ -37,9 +37,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "vad som är dåligt",
+     "explanation": {
+      "sv": "Kritik kan vara hård och orättvis, men också lugn och hjälpsam. Bra kritik handlar om vad någon har gjort och inte om vem hen är.",
+      "ja": "{批判|ひはん}は{厳|きび}しくて{不公平|ふこうへい}なこともありますが、{落|お}ち{着|つ}いていて{役|やく}に{立|た}つこともあります。よい{批判|ひはん}は、その{人|ひと}が{何|なに}をしたかについてであり、その{人|ひと}がどんな{人|ひと}かについてではありません。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.kritik.2",
+     "ja": "{批評|ひひょう}、レビュー",
+     "defSv": "Det som skrivs i en tidning om en bok, en film eller en konsert, och som kan vara bra eller dåligt.",
+     "defJa": "{本|ほん}や{映画|えいが}、コンサートについて{新聞|しんぶん}などに{書|か}かれるもの。よいこともあれば、{悪|わる}いこともある。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Filmen fick fin kritik i tidningarna.",
+       "ja": "その{映画|えいが}は{新聞|しんぶん}でよい{批評|ひひょう}をもらいました。"
+      }
+     ],
+     "labelSv": "i tidningen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.saklig",
@@ -66,11 +95,15 @@
       {
        "sv": "Vi måste hålla diskussionen saklig.",
        "ja": "{議論|ぎろん}を{客観的|きゃっかんてき}に{保|たも}たなければなりません。"
+      },
+      {
+       "sv": "Hon svarade lugnt och sakligt på alla frågor.",
+       "ja": "{彼女|かのじょ}はすべての{質問|しつもん}に、{落|お}ち{着|つ}いて{客観的|きゃっかんてき}に{答|こた}えました。"
       }
      ],
      "explanation": {
       "sv": "Saklig betyder att man pratar om själva saken, alltså om fakta och om vad som har hänt, och inte låter känslor eller tankar om personen styra. Saklig kritik handlar om ett arbete eller ett beteende, inte om vem någon är. Man säger ofta att man ska kritisera sakligt eller hålla tonen saklig.",
-      "ja": "「saklig」は、{感情|かんじょう}や{相手|あいて}への{思|おも}いに{左右|さゆう}されず、{物事|ものごと}そのもの、つまり{事実|じじつ}や{起|お}こったことについて{話|はな}すことです。「saklig kritik（{客観的|きゃっかんてき}な{批判|ひはん}）」は、その{人|ひと}がどんな{人|ひと}かではなく、{仕事|しごと}や{行動|こうどう}についての{批判|ひはん}です。「kritisera sakligt（{客観的|きゃっかんてき}に{批判|ひはん}する）」「hålla tonen saklig（{冷静|れいせい}な{口調|くちょう}を{保|たも}つ）」とよく{言|い}います。"
+      "ja": "saklig は、{気持|きも}ちやその{人|ひと}についての{考|かんが}えに{左右|さゆう}されず、{事実|じじつ}や{起|お}きたことなど、{物事|ものごと}そのものについて{話|はな}すことです。{客観的|きゃっかんてき}な{批判|ひはん}は、{仕事|しごと}や{行動|こうどう}についてであり、その{人|ひと}がどんな{人|ひと}かについてではありません。「{客観的|きゃっかんてき}に{批判|ひはん}する」「{客観的|きゃっかんてき}な{口調|くちょう}を{保|たも}つ」とよく{言|い}います。"
      },
      "tags": [
       "konflikt",
@@ -78,9 +111,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "saklig kritik",
+      "hålla tonen saklig",
+      "en saklig diskussion"
+     ],
+     "usageNote": {
+      "sv": "Konkret betyder att man ger tydliga exempel. Kritik kan vara saklig utan att vara konkret, men den bästa kritiken är både och.",
+      "ja": "konkret は{具体的|ぐたいてき}な{例|れい}を{出|だ}すことです。{批判|ひはん}は{客観的|きゃっかんてき}でも{具体的|ぐたいてき}でないことがありますが、いちばんよい{批判|ひはん}はその{両方|りょうほう}を{備|そな}えています。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.osaklig",
@@ -105,11 +151,15 @@
       {
        "sv": "Hans kritik var osaklig och elak.",
        "ja": "{彼|かれ}の{批判|ひはん}は{的外|まとはず}れで{意地悪|いじわる}でした。"
+      },
+      {
+       "sv": "Diskussionen blev osaklig när de började prata om varandras familjer.",
+       "ja": "お{互|たが}いの{家族|かぞく}の{話|はなし}を{始|はじ}めると、{議論|ぎろん}は{的外|まとはず}れになりました。"
       }
      ],
      "explanation": {
       "sv": "Osaklig är motsatsen till saklig. Osaklig kritik handlar inte om arbetet eller om fakta, utan till exempel om hur någon ser ut eller vem hen är. Den kan också vara överdriven eller orättvis. Om någon blir osaklig i en diskussion kan man be personen att hålla sig till ämnet.",
-      "ja": "「osaklig」は「saklig」の{反対|はんたい}です。「osaklig kritik（{的外|まとはず}れな{批判|ひはん}）」は、{仕事|しごと}や{事実|じじつ}ではなく、たとえば{見|み}た{目|め}やその{人|ひと}{自身|じしん}についての{批判|ひはん}です。{大|おお}げさだったり{不公平|ふこうへい}だったりすることもあります。{議論|ぎろん}で{誰|だれ}かが{客観的|きゃっかんてき}でなくなったら、{話題|わだい}から{外|はず}れないように{頼|たの}むことができます。"
+      "ja": "osaklig は saklig（{客観的|きゃっかんてき}な）の{反対|はんたい}です。osaklig な{批判|ひはん}は、{仕事|しごと}や{事実|じじつ}についてではなく、たとえば{見|み}た{目|め}やその{人|ひと}の{人柄|ひとがら}についてです。{大|おお}げさだったり{不公平|ふこうへい}だったりすることもあります。{議論|ぎろん}で{誰|だれ}かが osaklig になったら、{本題|ほんだい}から{外|はず}れないように{頼|たの}むことができます。"
      },
      "tags": [
       "konflikt",
@@ -117,9 +167,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "osaklig kritik",
+      "bli osaklig"
+     ],
+     "usageNote": {
+      "sv": "Ett personangrepp är alltid osakligt, men osaklig kritik behöver inte gå mot personen. Den kan också bara vara fel eller överdriven.",
+      "ja": "personangrepp（{人身攻撃|じんしんこうげき}）はいつも osaklig ですが、osaklig な{批判|ひはん}が{必|かなら}ずその{人|ひと}に{向|む}けられているとは{限|かぎ}りません。ただ{間違|まちが}っていたり、{大|おお}げさだったりすることもあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.konkret",
@@ -154,9 +216,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "tydlig",
+     "explanation": {
+      "sv": "Konkret kritik säger exakt vad som är fel, till exempel ”tre siffror i tabellen stämmer inte” i stället för ”det är dåligt”. Den är lättare att förstå och att göra något åt.",
+      "ja": "{具体的|ぐたいてき}な{批判|ひはん}は、「よくない」ではなく、「{表|ひょう}の{数字|すうじ}が3つ{合|あ}っていない」のように、{何|なに}が{間違|まちが}っているかを{正確|せいかく}に{言|い}います。わかりやすく、{直|なお}しやすいです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.konkret.2",
+     "ja": "（{物|もの}として）{実在|じつざい}する、{具象的|ぐしょうてき}な",
+     "defSv": "Som finns på riktigt och som man kan se eller ta på.",
+     "defJa": "{本当|ほんとう}にあって、{見|み}たり{触|さわ}ったりできる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ett bord är något konkret, men en idé är det inte.",
+       "ja": "{机|つくえ}は{形|かたち}のあるものですが、アイデアはそうではありません。"
+      }
+     ],
+     "labelSv": "som man kan ta på",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.påpeka",
@@ -196,7 +287,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.anmärkning",
@@ -222,11 +317,15 @@
       {
        "sv": "Chefen hade bara en liten anmärkning på rapporten.",
        "ja": "{上司|じょうし}は{報告書|ほうこくしょ}について{小|ちい}さな{指摘|してき}を{一|ひと}つしただけでした。"
+      },
+      {
+       "sv": "Bilen gick igenom besiktningen utan anmärkning.",
+       "ja": "その{車|くるま}は{指摘|してき}なしで{車検|しゃけん}に{通|とお}りました。"
       }
      ],
      "explanation": {
-      "sv": "En anmärkning är några korta, kritiska ord om något som inte är bra eller inte följer reglerna. Man kan ha en anmärkning på ett arbete, eller få en anmärkning om man har gjort fel, till exempel i skolan eller vid en kontroll. Ordet är lite formellt och vanligt på jobbet.",
-      "ja": "「anmärkning」は、よくないことや{規則|きそく}に{合|あ}っていないことについての、{短|みじか}い{批判的|ひはんてき}な{言葉|ことば}です。{仕事|しごと}に{対|たい}して「ha en anmärkning（{指摘|してき}がある）」と{言|い}ったり、{学校|がっこう}や{検査|けんさ}などで{間違|まちが}いをして「få en anmärkning（{注意|ちゅうい}を{受|う}ける）」と{言|い}ったりします。{少|すこ}しかたい{言葉|ことば}で、{職場|しょくば}でよく{使|つか}われます。"
+      "sv": "En anmärkning är några korta, kritiska ord om något som inte är bra eller inte följer reglerna. Man kan ha en anmärkning på ett arbete, eller få en anmärkning om man har gjort fel, till exempel i skolan eller vid en kontroll. Ordet är lite formellt och vanligt på jobbet. Verbet påpeka liknar det: den som påpekar ett fel gör en anmärkning.",
+      "ja": "anmärkning は、よくないことや{規則|きそく}に{合|あ}っていないことについての、{短|みじか}い{批判|ひはん}の{言葉|ことば}です。{仕事|しごと}について anmärkning をすることもあれば、{学校|がっこう}や{検査|けんさ}などで{間違|まちが}いをして anmärkning を{受|う}けることもあります。{少|すこ}し{改|あらた}まった{言葉|ことば}で、{職場|しょくば}でよく{使|つか}われます。{動詞|どうし}の påpeka（{指摘|してき}する）と{似|に}ていて、{間違|まちが}いを påpeka する{人|ひと}は anmärkning をしています。"
      },
      "tags": [
       "konflikt",
@@ -234,9 +333,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "kritik",
+     "collocations": [
+      "ha en anmärkning på något",
+      "få en anmärkning",
+      "utan anmärkning"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.anmärkning.2",
+     "ja": "{注|ちゅう}、{注記|ちゅうき}",
+     "defSv": "Några korta ord som förklarar något, till exempel längst ner på en sida.",
+     "defJa": "ページのいちばん{下|した}などにある、{何|なに}かを{説明|せつめい}する{短|みじか}い{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Läs anmärkningen längst ner på sidan.",
+       "ja": "ページのいちばん{下|した}の{注|ちゅう}を{読|よ}んでください。"
+      }
+     ],
+     "labelSv": "kommentar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.framföra",
@@ -263,6 +392,10 @@
       {
        "sv": "Han framförde sin kritik på mötet.",
        "ja": "{彼|かれ}は{会議|かいぎ}で{批判|ひはん}を{述|の}べました。"
+      },
+      {
+       "sv": "Jag ska framföra din hälsning till mamma.",
+       "ja": "お{母|かあ}さんにあなたからのよろしくを{伝|つた}えておきます。"
       }
      ],
      "labelSv": "åsikt",
@@ -279,7 +412,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "framföra kritik",
+      "framföra synpunkter",
+      "framföra en hälsning"
+     ]
     },
     {
      "id": "s.framföra.2",
@@ -345,11 +483,15 @@
       {
        "sv": "Tack för din konstruktiva kritik!",
        "ja": "{建設的|けんせつてき}な{批判|ひはん}をありがとう！"
+      },
+      {
+       "sv": "Mötet var lugnt och konstruktivt.",
+       "ja": "{会議|かいぎ}は{落|お}ち{着|つ}いていて、{建設的|けんせつてき}でした。"
       }
      ],
      "explanation": {
-      "sv": "Konstruktiv beskriver något som bygger upp i stället för att bryta ner. Konstruktiv kritik säger både vad som inte fungerar och hur det kan bli bättre. Den ges på ett vänligt sätt, så att den andra vill lyssna. På svenska arbetsplatser talar man ofta om att ge och ta emot konstruktiv kritik.",
-      "ja": "「konstruktiv」は、{壊|こわ}すのではなく{積|つ}み{上|あ}げるようなことを{表|あらわ}します。「konstruktiv kritik（{建設的|けんせつてき}な{批判|ひはん}）」は、うまくいっていない{点|てん}と、どうすればよくなるかの{両方|りょうほう}を{伝|つた}えます。{相手|あいて}が{聞|き}きたくなるように、{親切|しんせつ}に{伝|つた}えます。スウェーデンの{職場|しょくば}では、{建設的|けんせつてき}な{批判|ひはん}を{伝|つた}え、{受|う}け{入|い}れることがよく{話題|わだい}になります。"
+      "sv": "Konstruktiv beskriver något som bygger upp i stället för att bryta ner. Konstruktiv kritik säger både vad som inte fungerar och hur det kan bli bättre, ofta med ett förbättringsförslag. Den ges på ett vänligt sätt, så att den andra vill lyssna. På svenska arbetsplatser talar man ofta om att ge och ta emot konstruktiv kritik.",
+      "ja": "konstruktiv は、{壊|こわ}すのではなく{築|きず}き{上|あ}げるものを{表|あらわ}します。{建設的|けんせつてき}な{批判|ひはん}は、うまくいっていないことと、それをどうよくできるかの{両方|りょうほう}を、よく förbättringsförslag（{改善案|かいぜんあん}）と{一緒|いっしょ}に{伝|つた}えます。{相手|あいて}が{聞|き}きたくなるように、{感|かん}じよく{伝|つた}えます。スウェーデンの{職場|しょくば}では、{建設的|けんせつてき}な{批判|ひはん}をすることと{受|う}け{止|と}めることがよく{話題|わだい}になります。"
      },
      "tags": [
       "konflikt",
@@ -357,9 +499,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "konstruktiv kritik",
+      "ett konstruktivt samtal",
+      "vara konstruktiv"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förbättringsförslag",
@@ -393,9 +544,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett förbättringsförslag gör kritik konstruktiv, eftersom det visar vad man kan göra i stället. På många arbetsplatser kan alla lämna förbättringsförslag.",
+      "ja": "{改善案|かいぜんあん}があると、{代|か}わりに{何|なに}ができるかがわかるので、{批判|ひはん}が{建設的|けんせつてき}になります。{多|おお}くの{職場|しょくば}では、{誰|だれ}でも{改善案|かいぜんあん}を{出|だ}すことができます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-sig-till-saken",
@@ -422,6 +581,10 @@
       {
        "sv": "Försök att hålla dig till saken.",
        "ja": "{本題|ほんだい}から{外|はず}れないようにしてください。"
+      },
+      {
+       "sv": "Om vi håller oss till saken blir mötet kortare.",
+       "ja": "{本題|ほんだい}から{外|はず}れなければ、{会議|かいぎ}は{短|みじか}くなります。"
       }
      ],
      "explanation": {
@@ -437,9 +600,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hålla sig till saken",
+      "kan vi hålla oss till saken?"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.personangrepp",
@@ -465,11 +636,15 @@
       {
        "sv": "Det där var inte kritik, det var ett personangrepp.",
        "ja": "それは{批判|ひはん}ではなく、{人身攻撃|じんしんこうげき}でした。"
+      },
+      {
+       "sv": "När han inte hade fler argument gick han till personangrepp.",
+       "ja": "{彼|かれ}はもう{反論|はんろん}がなくなると、{人身攻撃|じんしんこうげき}に{出|で}ました。"
       }
      ],
      "explanation": {
-      "sv": "Ett personangrepp är när man går emot själva personen i stället för att diskutera saken. Man säger till exempel ”Du är lat” i stället för ”Rapporten blev sen”. Personangrepp är osakliga och gör konflikter värre. Man säger att någon går till personangrepp.",
-      "ja": "「personangrepp」は、{物事|ものごと}を{議論|ぎろん}する{代|か}わりに、{人|ひと}そのものを{攻撃|こうげき}することです。たとえば「{報告書|ほうこくしょ}が{遅|おく}れた」ではなく「あなたは{怠|なま}け{者|もの}だ」と{言|い}うことです。{人身攻撃|じんしんこうげき}は{客観的|きゃっかんてき}でなく、{対立|たいりつ}を{悪化|あっか}させます。「gå till personangrepp（{人身攻撃|じんしんこうげき}に{走|はし}る）」と{言|い}います。"
+      "sv": "Ett personangrepp är när man går emot själva personen i stället för att diskutera saken. Man säger till exempel ”Du är lat” i stället för ”Rapporten blev sen”. Personangrepp är alltid osakliga och gör konflikter värre. Man säger att någon går till personangrepp.",
+      "ja": "personangrepp は、{物事|ものごと}について{議論|ぎろん}するのではなく、その{人|ひと}{自身|じしん}を{攻撃|こうげき}することです。たとえば「{報告書|ほうこくしょ}が{遅|おく}れた」ではなく「あなたは{怠|なま}け{者|もの}だ」と{言|い}うようなことです。{人身攻撃|じんしんこうげき}はいつも osaklig（{客観的|きゃっかんてき}でない）で、{争|あらそ}いを{悪|わる}くします。「{誰|だれ}かが{人身攻撃|じんしんこうげき}に{出|で}る」と{言|い}います。"
      },
      "tags": [
       "konflikt",
@@ -477,9 +652,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå till personangrepp",
+      "ett grovt personangrepp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nedlåtande",
@@ -505,6 +688,10 @@
       {
        "sv": "Han pratade till henne med en nedlåtande ton.",
        "ja": "{彼|かれ}は{見下|みくだ}したような{口調|くちょう}で{彼女|かのじょ}に{話|はな}しました。"
+      },
+      {
+       "sv": "Sluta vara så nedlåtande mot de nya kollegorna!",
+       "ja": "{新|あたら}しい{同僚|どうりょう}たちを、そんなに{見下|みくだ}すのはやめなさい。"
       }
      ],
      "explanation": {
@@ -517,9 +704,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en nedlåtande ton",
+      "vara nedlåtande mot någon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hacka-på",
@@ -546,6 +741,10 @@
       {
        "sv": "Sluta hacka på din bror!",
        "ja": "{弟|おとうと}にいちいち{文句|もんく}をつけるのはやめなさい！"
+      },
+      {
+       "sv": "Hon känner att chefen hackar på henne hela tiden.",
+       "ja": "{彼女|かのじょ}は、{上司|じょうし}にいつもいちいち{文句|もんく}をつけられていると{感|かん}じています。"
       }
      ],
      "register": "informal",
@@ -564,7 +763,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-kritik",
@@ -602,9 +805,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som kan ta kritik lyssnar, tänker efter och blir bättre, i stället för att bli sur. Det är en viktig färdighet på jobbet.",
+      "ja": "{批判|ひはん}を{受|う}け{止|と}められる{人|ひと}は、{不機嫌|ふきげん}になるのではなく、{聞|き}いて、よく{考|かんが}えて、{成長|せいちょう}します。{仕事|しごと}ではこれが{大切|たいせつ}な{能力|のうりょく}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kritisk",
@@ -638,7 +849,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "En kritisk person tror inte direkt på allt, utan frågar och letar efter fel. Det kan vara bra, till exempel när man läser nyheter.",
+      "ja": "{批判的|ひはんてき}な{人|ひと}は、{何|なん}でもすぐに{信|しん}じるのではなく、{疑問|ぎもん}を{持|も}って{間違|まちが}いを{探|さが}します。たとえばニュースを{読|よ}むときには、これはよいことです。"
+     },
+     "order": 1
     },
     {
      "id": "s.kritisk.2",
@@ -659,9 +875,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ris-och-ros",
@@ -682,6 +903,10 @@
       {
        "sv": "Efter föreställningen fick vi både ris och ros.",
        "ja": "{公演|こうえん}の{後|あと}、{私|わたし}たちは{批判|ひはん}も{称賛|しょうさん}も{受|う}けました。"
+      },
+      {
+       "sv": "Ge oss gärna ris och ros efter kursen!",
+       "ja": "{講座|こうざ}のあとで、ぜひご{意見|いけん}やご{感想|かんそう}をお{聞|き}かせください。"
       }
      ],
      "explanation": {
@@ -694,9 +919,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få ris och ros",
+      "skicka ris och ros"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
