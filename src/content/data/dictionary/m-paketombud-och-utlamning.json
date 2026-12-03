@@ -24,6 +24,10 @@
       {
        "sv": "Mataffären är ombud för posten.",
        "ja": "そのスーパーは{郵便|ゆうびん}の{取次店|とりつぎてん}です。"
+      },
+      {
+       "sv": "Ombudet har öppet till klockan tio på kvällen.",
+       "ja": "その{取次店|とりつぎてん}は{夜|よる}10{時|じ}まで{開|あ}いています。"
       }
      ],
      "tags": [
@@ -35,6 +39,14 @@
      "explanation": {
       "sv": "Ett ombud är en butik eller person som gör något åt ett annat företag. Ett postombud är till exempel en mataffär där man kan hämta och lämna paket åt posten. Ordet kan också betyda en person som talar för någon annan.",
       "ja": "「ombud」は、ほかの{会社|かいしゃ}の{代|か}わりに{仕事|しごと}をする{店|みせ}や{人|ひと}です。{郵便|ゆうびん}の{取次店|とりつぎてん}は、{郵便局|ゆうびんきょく}の{代|か}わりに{荷物|にもつ}を{受|う}け{渡|わた}しするスーパーなどです。{誰|だれ}かの{代理人|だいりにん}という{意味|いみ}もあります。"
+     },
+     "collocations": [
+      "ombud för posten",
+      "lämna paketet hos ombudet"
+     ],
+     "usageNote": {
+      "sv": "Ett paketombud är ett ombud för paket. Ordet ombud är bredare och används också om andra företag än posten.",
+      "ja": "paketombud は{荷物|にもつ}を{扱|あつか}う{取次店|とりつぎてん}です。ombud はもっと{広|ひろ}い{言葉|ことば}で、{郵便|ゆうびん}{以外|いがい}の{会社|かいしゃ}の{取次店|とりつぎてん}にも{使|つか}います。"
      },
      "labelSv": "butik"
     },
@@ -55,7 +67,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.paketombud",
@@ -90,7 +106,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kiosk",
@@ -125,7 +145,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utlämningsställe",
@@ -151,6 +175,10 @@
       {
        "sv": "Välj utlämningsställe.",
        "ja": "{受取場所|うけとりばしょ}を{選|えら}んでください。"
+      },
+      {
+       "sv": "Mitt närmaste utlämningsställe ligger i mataffären.",
+       "ja": "{私|わたし}のいちばん{近|ちか}い{受取場所|うけとりばしょ}はスーパーの{中|なか}にあります。"
       }
      ],
      "tags": [
@@ -162,9 +190,21 @@
      "explanation": {
       "sv": "Ett utlämningsställe är den plats där man hämtar sitt paket, till exempel en kiosk, en mataffär eller ett paketskåp. När man handlar på nätet kan man ofta välja utlämningsställe.",
       "ja": "「utlämningsställe」は、キオスク・スーパー・{宅配|たくはい}ロッカーなど、{荷物|にもつ}を{受|う}け{取|と}る{場所|ばしょ}です。ネットで{買|か}うとき、よく{選|えら}べます。"
+     },
+     "collocations": [
+      "välja utlämningsställe",
+      "närmaste utlämningsställe"
+     ],
+     "usageNote": {
+      "sv": "Ett paketombud är en butik. Ett utlämningsställe kan vara en butik, men också ett paketskåp.",
+      "ja": "paketombud は{店|みせ}です。utlämningsställe は{店|みせ}のこともありますが、{宅配|たくはい}ロッカーのこともあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.paketskåp",
@@ -199,7 +239,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lucka-dörr",
@@ -301,7 +345,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hämta-ut",
@@ -345,7 +393,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utlämning",
@@ -371,8 +423,13 @@
       {
        "sv": "Utlämningen sker i kassan.",
        "ja": "{引|ひ}き{渡|わた}しはレジで{行|おこな}われます。"
+      },
+      {
+       "sv": "Paketet är klart för utlämning.",
+       "ja": "{荷物|にもつ}はお{渡|わた}しできます。"
       }
      ],
+     "labelSv": "paket",
      "tags": [
       "post"
      ],
@@ -382,9 +439,41 @@
      "explanation": {
       "sv": "Utlämning är när man får ut ett paket eller en vara som väntar på en, ofta efter att man har visat vem man är. Det står ofta på en skylt var utlämningen finns.",
       "ja": "「utlämning」は、よく{本人|ほんにん}{確認|かくにん}のあとで、{自分|じぶん}を{待|ま}っている{荷物|にもつ}や{商品|しょうひん}を{受|う}け{取|と}ることです。{引|ひ}き{渡|わた}し{場所|ばしょ}は{看板|かんばん}によく{書|か}いてあります。"
-     }
+     },
+     "collocations": [
+      "utlämning av paket",
+      "utlämningen sker i kassan"
+     ],
+     "usageNote": {
+      "sv": "Hämta ut är det kunden gör. Utlämning är när personalen ger paketet till kunden. En kvittens visar efteråt att man har fått det.",
+      "ja": "hämta ut はお{客|きゃく}がすることです。utlämning は{店員|てんいん}がお{客|きゃく}に{荷物|にもつ}を{渡|わた}すことです。kvittens は、あとで{受|う}け{取|と}ったことを{示|しめ}すものです。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.utlämning.2",
+     "ja": "（{容疑者|ようぎしゃ}の）{引|ひ}き{渡|わた}し",
+     "defSv": "När ett land skickar en person som kanske har gjort ett brott till ett annat land.",
+     "defJa": "ある{国|くに}が、{罪|つみ}を{犯|おか}したかもしれない{人|ひと}をほかの{国|くに}に{引|ひ}き{渡|わた}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Landet sa nej till utlämning av mannen.",
+       "ja": "その{国|くに}はその{男|おとこ}の{引|ひ}き{渡|わた}しを{拒否|きょひ}しました。"
+      }
+     ],
+     "labelSv": "till ett annat land",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.legitimation",
@@ -410,8 +499,13 @@
       {
        "sv": "Du måste visa legitimation.",
        "ja": "{身分|みぶん}{証明書|しょうめいしょ}を{見|み}せなければなりません。"
+      },
+      {
+       "sv": "Har du någon legitimation med dig?",
+       "ja": "{何|なに}か{身分|みぶん}{証明書|しょうめいしょ}を{持|も}っていますか。"
       }
      ],
+     "labelSv": "id",
      "tags": [
       "post"
      ],
@@ -421,9 +515,41 @@
      "explanation": {
       "sv": "En legitimation är ett kort med bild som visar vem man är, till exempel ett körkort eller ett pass. Man kan behöva visa legitimation när man hämtar paket eller köper vissa varor.",
       "ja": "「legitimation」は、{運転免許証|うんてんめんきょしょう}やパスポートなど、{写真|しゃしん}つきで{自分|じぶん}が{誰|だれ}かを{示|しめ}すカードです。{荷物|にもつ}の{受|う}け{取|と}りや、{一部|いちぶ}の{商品|しょうひん}を{買|か}うときに{見|み}せる{必要|ひつよう}があります。"
-     }
+     },
+     "collocations": [
+      "visa legitimation",
+      "giltig legitimation"
+     ],
+     "usageNote": {
+      "sv": "Ett id-kort är en sorts legitimation. Ett körkort och ett pass är också legitimation. Man behöver den när man ska hämta något personligen.",
+      "ja": "id-kort は{身分|みぶん}{証明書|しょうめいしょ}の{一種|いっしゅ}です。{運転|うんてん}{免許証|めんきょしょう}やパスポートも{身分|みぶん}{証明書|しょうめいしょ}です。{本人|ほんにん}（personligen）が{何|なに}かを{受|う}け{取|と}るときに{必要|ひつよう}です。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.legitimation.2",
+     "ja": "（{医師|いし}などの）{免許|めんきょ}",
+     "defSv": "Ett bevis från staten att man får arbeta som till exempel läkare eller sjuksköterska.",
+     "defJa": "{医師|いし}や{看護師|かんごし}などとして{働|はたら}いてよいという、{国|くに}が{出|だ}す{証明|しょうめい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har fått legitimation som läkare.",
+       "ja": "{彼女|かのじょ}は{医師|いし}の{免許|めんきょ}を{取|と}りました。"
+      }
+     ],
+     "labelSv": "yrke",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.id-kort",
@@ -458,7 +584,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.personligen",
@@ -486,6 +616,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Personligen betyder att man själv måste vara där. Ingen annan får göra det åt en.",
+      "ja": "personligen は、{自分|じぶん}がその{場|ば}にいなければならないということです。ほかの{人|ひと}が{代|か}わりにすることはできません。"
      }
     },
     {
@@ -510,7 +644,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fullmakt",
@@ -536,6 +674,10 @@
       {
        "sv": "Erik kan hämta paketet med en fullmakt.",
        "ja": "エリックは{委任状|いにんじょう}があれば{荷物|にもつ}を{受|う}け{取|と}れます。"
+      },
+      {
+       "sv": "Mamma gav mig fullmakt att prata med banken.",
+       "ja": "{母|はは}は{私|わたし}に、{銀行|ぎんこう}と{話|はな}すための{委任状|いにんじょう}をくれました。"
       }
      ],
      "tags": [
@@ -547,9 +689,17 @@
      "explanation": {
       "sv": "En fullmakt är ett papper där man skriver att en annan person får göra något åt en, till exempel hämta ett paket eller prata med banken. Man skriver under den själv.",
       "ja": "「fullmakt」は、{荷物|にもつ}の{受|う}け{取|と}りや{銀行|ぎんこう}との{話|はな}し{合|あ}いなど、{自分|じぶん}の{代|か}わりにほかの{人|ひと}がしてよいと{書|か}く{紙|かみ}です。{自分|じぶん}で{署名|しょめい}します。"
-     }
+     },
+     "collocations": [
+      "skriva en fullmakt",
+      "ge någon fullmakt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.liggetid",
@@ -575,6 +725,10 @@
       {
        "sv": "Liggetiden är sju dagar.",
        "ja": "{保管|ほかん}{期間|きかん}は7{日間|にちかん}です。"
+      },
+      {
+       "sv": "Liggetiden går ut på fredag.",
+       "ja": "{保管|ほかん}{期間|きかん}は{金曜日|きんようび}に{終|お}わります。"
       }
      ],
      "tags": [
@@ -586,9 +740,17 @@
      "explanation": {
       "sv": "Liggetid är hur länge ett paket väntar hos ombudet innan det skickas tillbaka till den som skickade det. Den är ofta en eller två veckor, så man ska hämta i tid.",
       "ja": "「liggetid」は、{荷物|にもつ}が{取次店|とりつぎてん}で{送|おく}り{主|ぬし}に{返|かえ}されるまで{保管|ほかん}される{期間|きかん}です。よく1〜2{週間|しゅうかん}なので、{早|はや}めに{受|う}け{取|と}りましょう。"
-     }
+     },
+     "collocations": [
+      "liggetiden går ut",
+      "sju dagars liggetid"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvittens",
@@ -614,6 +776,10 @@
       {
        "sv": "Du får en kvittens i mejlen.",
        "ja": "メールで{受領|じゅりょう}{証明|しょうめい}が{届|とど}きます。"
+      },
+      {
+       "sv": "Spara kvittensen tills du vet att allt är rätt.",
+       "ja": "すべて{正|ただ}しいとわかるまで{受領|じゅりょう}{証明|しょうめい}を{保存|ほぞん}しておいてください。"
       }
      ],
      "tags": [
@@ -625,9 +791,21 @@
      "explanation": {
       "sv": "En kvittens är ett bevis på att man har fått något, till exempel ett mejl efter att man har hämtat ett paket. Ordet är formellt; i vardagen säger man ofta kvitto.",
       "ja": "「kvittens」は、{荷物|にもつ}を{受|う}け{取|と}ったあとのメールなど、{何|なに}かを{受|う}け{取|と}ったという{証明|しょうめい}です。{改|あらた}まった{言葉|ことば}で、ふだんは「kvitto」とよく{言|い}います。"
+     },
+     "collocations": [
+      "få en kvittens",
+      "kvittens på …"
+     ],
+     "usageNote": {
+      "sv": "Utlämning är när man får paketet. Kvittensen kommer efter utlämningen och visar att man har fått det.",
+      "ja": "utlämning は{荷物|にもつ}を{受|う}け{取|と}ることです。kvittens はその{後|あと}に{届|とど}き、{受|う}け{取|と}ったことを{示|しめ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

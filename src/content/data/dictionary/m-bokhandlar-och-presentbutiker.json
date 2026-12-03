@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pocketbok",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inbunden",
@@ -97,15 +105,44 @@
        "ja": "ハードカバーの{本|ほん}のほうが{高|たか}いです。"
       }
      ],
+     "labelSv": "om bok",
      "tags": [
       "handel",
       "butik"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "En inbunden bok har hårda pärmar och är dyrare än en pocketbok. Den håller längre.",
+      "ja": "ハードカバーの{本|ほん}は{表紙|ひょうし}が{硬|かた}く、{文庫本|ぶんこぼん}より{高|たか}いです。そのぶん{長持|ながも}ちします。"
      }
+    },
+    {
+     "id": "s.inbunden.2",
+     "ja": "{内気|うちき}な、{打|う}ち{解|と}けない",
+     "defSv": "Som inte pratar så mycket om sig själv och vad man känner.",
+     "defJa": "{自分|じぶん}のことや{気持|きも}ちをあまり{話|はな}さない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är lite inbunden och säger inte så mycket.",
+       "ja": "{彼|かれ}は{少|すこ}し{内気|うちき}で、あまり{話|はな}しません。"
+      }
+     ],
+     "labelSv": "om person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bästsäljare",
@@ -141,7 +178,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bokrea",
@@ -177,7 +218,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.presentbutik",
@@ -213,7 +258,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.souvenir",
@@ -249,7 +298,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.prydnad",
@@ -283,9 +336,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En prydnad har man inte för att använda den, utan för att den är fin att titta på. Det kan till exempel vara en liten fågel av glas på en hylla.",
+      "ja": "{置物|おきもの}は{使|つか}うためではなく、{見|み}て{楽|たの}しむためのものです。たとえば、{棚|たな}の{上|うえ}のガラスの{小|ちい}さな{鳥|とり}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ge-bort",
@@ -315,6 +376,7 @@
        "ja": "その{本|ほん}を{友|とも}だちにあげたいです。"
       }
      ],
+     "labelSv": "present",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -328,9 +390,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ge-bort.2",
+     "ja": "（{勝|か}ちなどを）みすみす{逃|のが}す",
+     "defSv": "Förlora något, till exempel en match, för att man gör dumma fel.",
+     "defJa": "つまらないミスをして、{試合|しあい}などを{落|お}とす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Laget gav bort segern i sista minuten.",
+       "ja": "チームは{最後|さいご}の1{分|ぷん}で{勝|か}ちをみすみす{逃|のが}しました。"
+      }
+     ],
+     "labelSv": "förlora i onödan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.presentpapper",
@@ -366,7 +452,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-in",
@@ -396,6 +486,7 @@
        "ja": "{本|ほん}を{包|つつ}んでもらえますか？"
       }
      ],
+     "labelSv": "paket",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -409,9 +500,71 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.slå-in.2",
+     "ja": "（{窓|まど}などを）たたき{割|わ}る",
+     "defSv": "Slå sönder något, till exempel en ruta eller en dörr.",
+     "defJa": "{窓|まど}ガラスやドアなどをたたいて{壊|こわ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Någon hade slagit in rutan på bilen.",
+       "ja": "{誰|だれ}かが{車|くるま}の{窓|まど}ガラスをたたき{割|わ}っていました。"
+      }
+     ],
+     "labelSv": "krossa",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
+    },
+    {
+     "id": "s.slå-in.3",
+     "ja": "（{予想|よそう}などが）{当|あ}たる",
+     "defSv": "Bli som någon har sagt att det ska bli.",
+     "defJa": "{誰|だれ}かが{言|い}ったとおりになる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det hon sa slog in: det började regna på kvällen.",
+       "ja": "{彼女|かのじょ}の{言|い}ったとおりになりました。{夜|よる}に{雨|あめ}が{降|ふ}り{始|はじ}めたのです。"
+      }
+     ],
+     "labelSv": "bli sant",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
+    },
+    {
+     "id": "s.slå-in.4",
+     "ja": "（{番号|ばんごう}を）{打|う}ち{込|こ}む",
+     "defSv": "Trycka in siffror, till exempel en kod eller ett nummer.",
+     "defJa": "コードや{番号|ばんごう}などの{数字|すうじ}を{押|お}して{入|い}れる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Slå in din kod och tryck på knappen.",
+       "ja": "コードを{入力|にゅうりょく}して、ボタンを{押|お}してください。"
+      }
+     ],
+     "labelSv": "siffror",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 4
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.presentinslagning",
@@ -437,6 +590,10 @@
       {
        "sv": "Presentinslagning är gratis.",
        "ja": "ギフト{包装|ほうそう}は{無料|むりょう}です。"
+      },
+      {
+       "sv": "Butiken har gratis presentinslagning hela december.",
+       "ja": "その{店|みせ}では12{月|がつ}の{間|あいだ}ずっと、ギフト{包装|ほうそう}が{無料|むりょう}です。"
       }
      ],
      "tags": [
@@ -449,9 +606,21 @@
      "explanation": {
       "sv": "Presentinslagning betyder att butiken slår in presenten åt en i fint papper, ofta med en rosett. I Sverige är det ofta gratis, särskilt runt jul.",
       "ja": "「presentinslagning」は、{店|みせ}がプレゼントをきれいな{紙|かみ}で、よくリボンをつけて{包|つつ}んでくれることです。スウェーデンでは、{特|とく}にクリスマスのころはよく{無料|むりょう}です。"
-     }
+     },
+     "usageNote": {
+      "sv": "Slå in är det man gör med papper och band. Presentinslagning är namnet på hjälpen i butiken: personalen slår in presenten åt en.",
+      "ja": "「slå in」は{紙|かみ}やリボンで{包|つつ}むことです。「presentinslagning」は{店|みせ}のサービスの{名前|なまえ}で、{店員|てんいん}が{代|か}わりにプレゼントを{包|つつ}んでくれます。"
+     },
+     "collocations": [
+      "gratis presentinslagning",
+      "be om presentinslagning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rosett",
@@ -487,7 +656,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gratulationskort",
@@ -523,7 +696,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byteslapp",
@@ -549,6 +726,10 @@
       {
        "sv": "Vill du ha en byteslapp?",
        "ja": "{交換|こうかん}{券|けん}はいりますか？"
+      },
+      {
+       "sv": "Kan jag få en byteslapp till den här tröjan?",
+       "ja": "このセーターに{交換|こうかん}{券|けん}をもらえますか。"
       }
      ],
      "tags": [
@@ -561,9 +742,17 @@
      "explanation": {
       "sv": "En byteslapp är en lapp som man lägger med en present. Den visar inget pris, men med den kan den som får presenten byta den i butiken om den inte passar eller om man redan har en likadan.",
       "ja": "「byteslapp」は、プレゼントに{添|そ}える{紙|かみ}です。{値段|ねだん}は{書|か}いてありませんが、{合|あ}わなかったり{同|おな}じものを{持|も}っていたりしたら、もらった{人|ひと}が{店|みせ}で{交換|こうかん}できます。"
-     }
+     },
+     "collocations": [
+      "be om en byteslapp",
+      "lägga med en byteslapp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

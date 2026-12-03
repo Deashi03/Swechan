@@ -170,9 +170,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med jämna pengar behöver kassören inte ge tillbaka någon växel. Ordet är vanligt i butiker och på bussar.",
+      "ja": "ちょうどの{金額|きんがく}なら、レジの{人|ひと}はおつりを{渡|わた}す{必要|ひつよう}がありません。{店|みせ}やバスでよく{使|つか}う{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ha-jämnt",
@@ -212,7 +220,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.växla",
@@ -373,6 +385,10 @@
       {
        "sv": "Hon växlar in sina yen på banken.",
        "ja": "{彼女|かのじょ}は{銀行|ぎんこう}で{円|えん}を{換金|かんきん}します。"
+      },
+      {
+       "sv": "Han växlade in sina gamla sedlar.",
+       "ja": "{彼|かれ}は{古|ふる}いお{札|さつ}を{換金|かんきん}しました。"
       }
      ],
      "grammarNotes": [
@@ -392,9 +408,17 @@
      "explanation": {
       "sv": "Att växla in betyder att man lämnar pengar och får andra pengar tillbaka, till exempel gamla sedlar som inte gäller längre, eller yen som man byter till kronor.",
       "ja": "「växla in」は、もう{使|つか}えない{古|ふる}いお{札|さつ}や、クローナに{替|か}えたい{円|えん}など、お{金|かね}を{渡|わた}して{別|べつ}のお{金|かね}を{受|う}け{取|と}ることです。"
-     }
+     },
+     "collocations": [
+      "växla in pengar",
+      "växla in gamla sedlar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slå-fel",
@@ -423,6 +447,7 @@
        "ja": "レジ{係|がかり}がチーズの{値段|ねだん}を{打|う}ち{間違|まちが}えました。"
       }
      ],
+     "labelSv": "i kassan",
      "frame": {
       "subject": "Han"
      },
@@ -432,9 +457,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.slå-fel.2",
+     "ja": "（{計画|けいかく}などが）{失敗|しっぱい}する、{当|あ}てが{外|はず}れる",
+     "defSv": "Bli på ett annat sätt än man hade tänkt.",
+     "defJa": "{思|おも}っていたのとは{違|ちが}う{結果|けっか}になる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Planen slog fel, och vi kom för sent.",
+       "ja": "{計画|けいかく}がうまくいかず、{私|わたし}たちは{遅|おく}れました。"
+      }
+     ],
+     "labelSv": "misslyckas",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.originalkvitto",
@@ -470,7 +519,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.öppet-köp",
@@ -491,6 +544,10 @@
       {
        "sv": "Butiken har 30 dagars öppet köp.",
        "ja": "その{店|みせ}は30{日間|にちかん}の{返品|へんぴん}{保証|ほしょう}があります。"
+      },
+      {
+       "sv": "Är det öppet köp på skorna?",
+       "ja": "その{靴|くつ}は{返品|へんぴん}できますか。"
       }
      ],
      "tags": [
@@ -503,9 +560,17 @@
      "explanation": {
       "sv": "Öppet köp betyder att man får lämna tillbaka en vara inom en viss tid och få pengarna tillbaka, även om inget är fel på den. Många svenska butiker har 30 dagars öppet köp. Det är inte en lag, utan något butiken själv bestämmer.",
       "ja": "「öppet köp」は、{商品|しょうひん}に{問題|もんだい}がなくても、{決|き}まった{期間|きかん}{内|ない}なら{返品|へんぴん}して{返金|へんきん}してもらえることです。スウェーデンの{多|おお}くの{店|みせ}は30{日間|にちかん}です。{法律|ほうりつ}ではなく、{店|みせ}が{自分|じぶん}で{決|き}めていることです。"
-     }
+     },
+     "collocations": [
+      "30 dagars öppet köp",
+      "ha öppet köp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bytesrätt",
@@ -531,6 +596,10 @@
       {
        "sv": "Det är bytesrätt men inte öppet köp.",
        "ja": "{交換|こうかん}はできますが{返金|へんきん}はできません。"
+      },
+      {
+       "sv": "Presenten har bytesrätt i en månad.",
+       "ja": "そのプレゼントは1か{月|げつ}{交換|こうかん}できます。"
       }
      ],
      "tags": [
@@ -543,9 +612,17 @@
      "explanation": {
       "sv": "Bytesrätt betyder att man får byta en vara mot en annan, men inte få pengarna tillbaka. Det är vanligt för presenter. Öppet köp är bättre, för då får man pengarna tillbaka.",
       "ja": "「bytesrätt」は、{商品|しょうひん}を{別|べつ}のものと{交換|こうかん}できるけれど、お{金|かね}は{返|かえ}ってこないという{意味|いみ}です。プレゼントによくあります。「öppet köp」なら{返金|へんきん}されるので、そのほうが{有利|ゆうり}です。"
-     }
+     },
+     "collocations": [
+      "ha bytesrätt",
+      "bytesrätt i 30 dagar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byta-till",
@@ -585,7 +662,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återbetalning",
@@ -611,6 +692,10 @@
       {
        "sv": "Återbetalningen kommer till ditt kort.",
        "ja": "{返金|へんきん}はカードに{戻|もど}ります。"
+      },
+      {
+       "sv": "Hon väntar fortfarande på sin återbetalning.",
+       "ja": "{彼女|かのじょ}はまだ{返金|へんきん}を{待|ま}っています。"
       }
      ],
      "tags": [
@@ -623,9 +708,17 @@
      "explanation": {
       "sv": "En återbetalning är när man får tillbaka pengar som man har betalat, till exempel när man har lämnat tillbaka en vara. Pengarna kommer ofta tillbaka till samma kort som man betalade med.",
       "ja": "「återbetalning」は、{商品|しょうひん}を{返品|へんぴん}したときなど、{払|はら}ったお{金|かね}が{戻|もど}ってくることです。たいてい{払|はら}ったときと{同|おな}じカードに{戻|もど}ります。"
-     }
+     },
+     "collocations": [
+      "få en återbetalning",
+      "begära återbetalning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återbetala",
@@ -652,6 +745,10 @@
       {
        "sv": "Vi återbetalar hela beloppet.",
        "ja": "{全額|ぜんがく}を{払|はら}い{戻|もど}します。"
+      },
+      {
+       "sv": "Pengarna återbetalas inom fem dagar.",
+       "ja": "お{金|かね}は5{日|か}{以内|いない}に{払|はら}い{戻|もど}されます。"
       }
      ],
      "frame": {
@@ -668,9 +765,18 @@
      "explanation": {
       "sv": "Återbetala betyder ge tillbaka pengar som någon har betalat. Det är ett formellt ord som företag använder: ”Vi återbetalar hela beloppet till ditt kort.”",
       "ja": "「återbetala」は、{払|はら}われたお{金|かね}を{返|かえ}すことです。{会社|かいしゃ}が{使|つか}う{改|あらた}まった{言葉|ことば}で、「{全額|ぜんがく}をカードに{払|はら}い{戻|もど}します」のように{言|い}います。"
-     }
+     },
+     "collocations": [
+      "återbetala beloppet",
+      "återbetala till kortet"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillgodokvitto",
@@ -696,6 +802,10 @@
       {
        "sv": "Jag fick ett tillgodokvitto i stället för pengar.",
        "ja": "お{金|かね}の{代|か}わりに{店|みせ}で{使|つか}える{伝票|でんぴょう}をもらいました。"
+      },
+      {
+       "sv": "Jag handlade för tillgodokvittot i går.",
+       "ja": "{昨日|きのう}、{預|あず}かり{証|しょう}で{買|か}い{物|もの}をしました。"
       }
      ],
      "tags": [
@@ -708,9 +818,17 @@
      "explanation": {
       "sv": "Ett tillgodokvitto är ett kvitto på pengar som man har kvar i en viss butik. Man får det i stället för pengar när man lämnar tillbaka något, och man kan bara handla för det i samma butik.",
       "ja": "「tillgodokvitto」は、ある{店|みせ}で{使|つか}えるお{金|かね}が{残|のこ}っていることを{示|しめ}す{伝票|でんぴょう}です。{返品|へんぴん}したときにお{金|かね}の{代|か}わりにもらい、{同|おな}じ{店|みせ}でしか{使|つか}えません。"
-     }
+     },
+     "collocations": [
+      "få ett tillgodokvitto",
+      "handla för ett tillgodokvitto"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.presentkort",
@@ -746,7 +864,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,6 +24,10 @@
       {
        "sv": "Din försändelse har skickats.",
        "ja": "お{荷物|にもつ}は{発送|はっそう}されました。"
+      },
+      {
+       "sv": "Försändelsen är för stor för brevlådan.",
+       "ja": "その{郵便物|ゆうびんぶつ}は{郵便受|ゆうびんう}けには{大|おお}きすぎます。"
       }
      ],
      "tags": [
@@ -37,9 +41,18 @@
      "explanation": {
       "sv": "En försändelse är ett formellt ord för något som skickas, till exempel ett paket eller ett brev. Ordet står ofta i meddelanden från posten och andra företag som skickar paket.",
       "ja": "「försändelse」は、{小包|こづつみ}や{手紙|てがみ}など、{送|おく}られるものを{指|さ}す{改|あらた}まった{言葉|ことば}です。{郵便局|ゆうびんきょく}や{運送会社|うんそうがいしゃ}からのお{知|し}らせによく{出|で}てきます。"
-     }
+     },
+     "collocations": [
+      "din försändelse har skickats",
+      "en stor försändelse"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spåra",
@@ -129,8 +142,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.spåra.4",
+     "ja": "（{動物|どうぶつ}の）{跡|あと}をたどる",
+     "defSv": "Följa spåren efter ett djur eller en person, till exempel i snön.",
+     "defJa": "{雪|ゆき}の{上|うえ}などで、{動物|どうぶつ}や{人|ひと}の{足跡|あしあと}をたどる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hunden spårade katten genom skogen.",
+       "ja": "{犬|いぬ}は{猫|ねこ}の{跡|あと}をたどって{森|もり}を{抜|ぬ}けました。"
+      }
+     ],
+     "labelSv": "djur",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårning",
@@ -167,7 +202,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårningsnummer",
@@ -204,7 +243,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spårningslänk",
@@ -241,7 +284,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.status",
@@ -305,7 +352,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.uppdatering",
@@ -391,6 +442,7 @@
        "ja": "お{荷物|にもつ}は{配送中|はいそうちゅう}です。"
       }
      ],
+     "labelSv": "resa",
      "tags": [
       "handel",
       "internet",
@@ -398,9 +450,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.på-väg.2",
+     "ja": "（〜しようと）しているところ",
+     "defSv": "Om något som snart ska hända.",
+     "defJa": "もうすぐ{何|なに}かが{起|お}こること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag var på väg att ringa dig när du ringde.",
+       "ja": "あなたに{電話|でんわ}しようとしていたところに、あなたから{電話|でんわ}が{来|き}ました。"
+      }
+     ],
+     "labelSv": "snart",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2,
+     "usageNote": {
+      "sv": "Ofta i uttrycket på väg att: Jag var på väg att gå.",
+      "ja": "よく「på väg att + {動詞|どうし}」の{形|かたち}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sorteringsterminal",
@@ -426,6 +506,10 @@
       {
        "sv": "Paketet har kommit till sorteringsterminalen.",
        "ja": "{荷物|にもつ}は{仕分|しわ}けセンターに{着|つ}きました。"
+      },
+      {
+       "sv": "Paketet har lämnat sorteringsterminalen och är på väg.",
+       "ja": "{荷物|にもつ}は{仕分|しわ}けセンターを{出|で}て、こちらに{向|む}かっています。"
       }
      ],
      "tags": [
@@ -439,9 +523,17 @@
      "explanation": {
       "sv": "En sorteringsterminal är en stor byggnad där posten tar emot tusentals paket och delar upp dem efter vart de ska. Därifrån skickas de vidare till rätt stad.",
       "ja": "「sorteringsterminal」は、{郵便局|ゆうびんきょく}が{何千|なんぜん}もの{荷物|にもつ}を{受|う}け{取|と}り、{行|い}き{先|さき}ごとに{分|わ}ける{大|おお}きな{建物|たてもの}です。そこから{正|ただ}しい{町|まち}へ{送|おく}られます。"
-     }
+     },
+     "collocations": [
+      "på sorteringsterminalen",
+      "lämna sorteringsterminalen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.under-transport",
@@ -471,9 +563,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Under transport betyder att paketet har lämnat butiken men inte kommit fram. Det står ofta så i spårningen.",
+      "ja": "「under transport」は、{荷物|にもつ}が{店|みせ}を{出|で}たけれど、まだ{届|とど}いていないことです。{追跡|ついせき}{画面|がめん}によくこう{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ute-för-leverans",
@@ -503,9 +603,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ute för leverans är det sista steget innan paketet kommer. Då är paketet i bilen som kör ut det, och det kommer oftast samma dag.",
+      "ja": "「ute för leverans」は、{荷物|にもつ}が{届|とど}く{前|まえ}の{最後|さいご}の{段階|だんかい}です。{荷物|にもつ}は{配達|はいたつ}の{車|くるま}に{載|の}っていて、たいていその{日|ひ}のうちに{届|とど}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.beräknad",
@@ -530,6 +638,10 @@
       {
        "sv": "Beräknad leverans är på torsdag.",
        "ja": "お{届|とど}け{予定|よてい}は{木曜日|もくようび}です。"
+      },
+      {
+       "sv": "Beräknad tid för resan är tre timmar.",
+       "ja": "その{旅|たび}にかかる{時間|じかん}は、3{時間|じかん}の{見込|みこ}みです。"
       }
      ],
      "tags": [
@@ -543,9 +655,21 @@
      "explanation": {
       "sv": "Beräknad betyder att man tror att något kommer att hända vid en viss tid, efter att ha räknat ut det. ”Beräknad leverans” är ingen garanti, bara vad man tror.",
       "ja": "「beräknad」は、{計算|けいさん}した{結果|けっか}、ある{時期|じき}に{起|お}こると{思|おも}われるという{意味|いみ}です。「お{届|とど}け{予定|よてい}」は{保証|ほしょう}ではなく、{見込|みこ}みにすぎません。"
-     }
+     },
+     "usageNote": {
+      "sv": "Leveranstid är hur lång tid det tar. Beräknad leverans är den dag då man tror att paketet kommer, men det kan bli senare.",
+      "ja": "「leveranstid」は{届|とど}くまでにかかる{時間|じかん}です。「beräknad leverans」は{荷物|にもつ}が{届|とど}くと{思|おも}われる{日|ひ}ですが、{遅|おく}れることもあります。"
+     },
+     "collocations": [
+      "beräknad leverans",
+      "beräknad tid"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avisera",
@@ -572,8 +696,13 @@
       {
        "sv": "Vi aviserar dig med sms.",
        "ja": "SMSでお{知|し}らせします。"
+      },
+      {
+       "sv": "Butiken aviserar mig alltid med sms.",
+       "ja": "その{店|みせ}はいつもSMSで{知|し}らせてくれます。"
       }
      ],
+     "labelSv": "paket",
      "frame": {
       "subject": "Firman",
       "complement": "kunden"
@@ -589,9 +718,41 @@
      "explanation": {
       "sv": "Att avisera betyder att man skickar ett meddelande om att något har kommit eller ska komma, till exempel ett paket. Ordet är formellt och används mest av posten och företag.",
       "ja": "「avisera」は、{荷物|にもつ}などが{届|とど}いた、または{届|とど}くことを{知|し}らせることです。{改|あらた}まった{言葉|ことば}で、{主|おも}に{郵便局|ゆうびんきょく}や{会社|かいしゃ}が{使|つか}います。"
-     }
+     },
+     "order": 1,
+     "usageNote": {
+      "sv": "Avisera är verbet: företaget aviserar en. En avisering är meddelandet som man får.",
+      "ja": "「avisera」は{動詞|どうし}で、{会社|かいしゃ}が{客|きゃく}に{知|し}らせることです。「avisering」は{受|う}け{取|と}る{通知|つうち}そのものです。"
+     },
+     "collocations": [
+      "avisera kunden",
+      "avisera med sms"
+     ]
+    },
+    {
+     "id": "s.avisera.2",
+     "ja": "（{前|まえ}もって）{予告|よこく}する",
+     "defSv": "Säga i förväg att man tänker göra något.",
+     "defJa": "これから{何|なに}かをすることを{前|まえ}もって{知|し}らせる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Företaget har aviserat att priserna ska höjas.",
+       "ja": "その{会社|かいしゃ}は{値上|ねあ}げを{予告|よこく}しています。"
+      }
+     ],
+     "labelSv": "meddela i förväg",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avisering",
@@ -617,6 +778,10 @@
       {
        "sv": "Jag fick en avisering i mobilen.",
        "ja": "{携帯|けいたい}に{通知|つうち}が{来|き}ました。"
+      },
+      {
+       "sv": "Ta med aviseringen när du hämtar paketet.",
+       "ja": "{荷物|にもつ}を{取|と}りに{行|い}くときは、{通知|つうち}を{持|も}って{行|い}ってください。"
       }
      ],
      "tags": [
@@ -630,9 +795,21 @@
      "explanation": {
       "sv": "En avisering är ett meddelande, ofta i mobilen, om att ett paket har kommit och kan hämtas. I aviseringen står ofta var paketet finns och hur länge det ligger kvar.",
       "ja": "「avisering」は、{荷物|にもつ}が{届|とど}いて{受|う}け{取|と}れるという、よく{携帯|けいたい}に{来|く}るお{知|し}らせです。どこにあって、いつまで{保管|ほかん}されるかがよく{書|か}いてあります。"
-     }
+     },
+     "usageNote": {
+      "sv": "En avisering är meddelandet. Avisera är verbet, det som företaget gör när det skickar meddelandet.",
+      "ja": "「avisering」は{通知|つうち}そのものです。「avisera」は{動詞|どうし}で、{会社|かいしゃ}が{通知|つうち}を{送|おく}ることです。"
+     },
+     "collocations": [
+      "få en avisering",
+      "avisering med sms"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.levererad",
@@ -666,9 +843,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Levererad betyder att paketet har kommit fram. Då står det så i spårningen.",
+      "ja": "「levererad」は、{荷物|にもつ}が{届|とど}いたという{意味|いみ}です。そのとき、{追跡|ついせき}{画面|がめん}にこう{書|か}いてあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
