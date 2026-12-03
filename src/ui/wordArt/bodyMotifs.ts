@@ -2,7 +2,7 @@
  * Word illustrations for Kroppen & sinnena (0.13 pilot), built with body.ts.
  * Keys are motif ids as used in src/content/data/images/wordVisuals.json.
  */
-import { C, all, g, line, path, rect, type Svg } from './kit';
+import { C, all, circle, g, line, moving, path, rect, waPulse, type Svg } from './kit';
 import { faceFeatures, headFront, headProfile, skull } from './body';
 import { boneSection, jointType, kneeJoint, muscles, skeleton, tendon } from './anatomy';
 import { HAIR, armSkin, axelbred, chestHair, compare, faceSkin, figure, hairHead, skinTones } from './figures';
@@ -310,9 +310,12 @@ export const BODY_MOTIFS: Record<string, Svg> = {
   'kropp.stukning': M.sprain(),
   'kropp.sträckning': M.strainedMuscle(false),
   'kropp.muskelbristning': M.strainedMuscle(true),
-  'kropp.röntga': M.xray(),
+  // B6: the X-ray picture appears and the lamp blinks (poster = M.xray()).
+  'kropp.röntga': all(rect(14, 6, 92, 108, '#1f2d44', 8, C.ink, 2.4), moving('rontga-bild', '0%{opacity:.15}45%,100%{opacity:1}', { dur: 2.8 }, g('translate(60 60) scale(0.78) translate(-60 -60)', skull().replace(new RegExp(C.beige, 'g'), '#e9f2ff'))), waPulse('rontga-lampa', circle(98, 14, 3, C.mint, null))),
   'kropp.gips': M.cast(false),
-  'kropp.gipsa': M.cast(true),
+  // B6: the hands go up and down along the leg while the cast is put on (poster = M.cast(true)).
+  'kropp.gipsa': all(legSide([]), path('M44 64 L66 64 C66 76 64 84 62 92 L52 92 C48 84 44 76 44 64 Z', C.white, C.ink, 2.4), line('M45 70 L66 70 M45 78 L65 78 M47 86 L63 86', C.grey2, 1.6),
+    moving('gipsa-hander', '0%,100%{transform:translate(0,0)}50%{transform:translate(0,14px)}', { dur: 2.4 }, all(rect(66, 50, 18, 14, C.white, 4, C.ink, 2), path('M30 40 C40 36 50 40 54 50 L50 56 C44 48 36 46 30 48 Z', C.skin, C.ink, 2), path('M92 40 C82 36 72 40 68 50 L72 56 C78 48 86 46 92 48 Z', C.skin, C.ink, 2)))),
   'kropp.krycka': M.crutch(),
   'kropp.mitella': M.sling(),
   'kropp.stödbandage': M.elasticBandage(),
