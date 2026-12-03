@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.stukning-och-fraktur",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-02",
  "titleSv": "Stukning och fraktur",
  "titleJa": "ねんざと{骨折|こっせつ}",
- "descriptionSv": "Stukning och fraktur: halkolycka, snedsteg, svullna, ispåse, elastisk binda, högläge, lägga upp benet, belasta, stödja på, bruten, röntgenbild, felställning, spjäla, rullstol och läkningstid.",
- "descriptionJa": "ねんざと{骨折|こっせつ}：{転倒事故|てんとうじこ}、{踏|ふ}み{外|はず}し、{腫|は}れる、アイスパック、{弾性包帯|だんせいほうたい}、{患部|かんぶ}を{高|たか}くした{姿勢|しせい}、{脚|あし}を{上|あ}げておく、{体重|たいじゅう}をかける、（{脚|あし}に）{体重|たいじゅう}をかける、{折|お}れた、レントゲン{写真|しゃしん}、{骨|ほね}のずれ、{副木|そえぎ}を{当|あ}てる、{車椅子|くるまいす}、{治癒|ちゆ}にかかる{期間|きかん}。",
+ "descriptionSv": "Lär dig vad man gör när någon har stukat foten eller brutit ett ben: hur man minskar svullnaden, när man ska söka vård och vad som händer på akuten.",
+ "descriptionJa": "{足|あし}をねんざしたときや{骨|ほね}を{折|お}ったときにすることを{学|まな}びます。{腫|は}れを{抑|おさ}える{方法|ほうほう}、{病院|びょういん}に{行|い}くべきとき、{救急外来|きゅうきゅうがいらい}で{何|なに}をするかがわかるようになります。",
  "categoryId": "R02-A02-T05",
  "tags": [
   "hälsa",
@@ -156,7 +157,24 @@
    }
   ],
   "factSources": [
-   "En stukad fot behandlas med tryckbandage och högläge, och man bör söka vård om man inte kan stödja på foten; en fraktur gipsas och läker ofta på omkring sex veckor, långsammare hos äldre (1177 Vårdguiden: stukad fot, benbrott)."
+   {
+    "text": "Vid en stukning hjälper tryck med en elastisk binda och högläge mot svullnaden, och kyla kan lindra smärtan.",
+    "source": "1177: Stukning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som inte kan stödja på foten efter en stukning bör söka vård, eftersom foten kan vara bruten.",
+    "source": "1177: Stukad fot",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett benbrott tar ofta flera veckor att läka, och hos äldre läker benet långsammare.",
+    "source": "1177: Benbrott",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
