@@ -1,11 +1,11 @@
 {
  "id": "m.metamorfos-och-livscykler",
- "contentVersion": 8,
- "updatedAt": "2026-12-02",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-03",
  "titleSv": "Metamorfos och livscykler",
  "titleJa": "{変態|へんたい}とライフサイクル",
- "descriptionSv": "Metamorfos och livscykler: livscykel, stadium, larv, kläcka, puppa, förpuppa sig, kokong, fullbildad, metamorfos, fullständig förvandling, nymf, ofullständig förvandling, gräshoppa, trollslända, dagslända, fluga och mygga.",
- "descriptionJa": "{変態|へんたい}とライフサイクル：ライフサイクル、{段階|だんかい}、{幼虫|ようちゅう}、ふ{化|か}する、さなぎ、さなぎになる、{繭|まゆ}、{成虫|せいちゅう}の、{変態|へんたい}、{完全変態|かんぜんへんたい}、（{不完全変態|ふかんぜんへんたい}の）{幼虫|ようちゅう}、{不完全変態|ふかんぜんへんたい}、バッタ、トンボ、カゲロウ、ハエ、{蚊|か}。",
+ "descriptionSv": "Lär dig beskriva insekternas livscykler och förklara skillnaden mellan fullständig och ofullständig förvandling.",
+ "descriptionJa": "{昆虫|こんちゅう}のライフサイクルを{説明|せつめい}できるようになり、{完全変態|かんぜんへんたい}と{不完全変態|ふかんぜんへんたい}のちがいを{理解|りかい}します。",
  "categoryId": "R05-A03-T04",
  "tags": [
   "natur",
@@ -92,7 +92,7 @@
   "titleSv": "Från ägg till fjäril",
   "paragraphs": [
    "Klass 9B har ett projekt om insekternas livscykel. Läraren Johan har några små larver i en låda med nät. De ska bli fjärilar. Johan förklarar att många insekter går igenom fyra stadier: ägg, larv, puppa och fullbildad insekt. Det kallas fullständig förvandling.",
-   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten larv ut. Larverna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig. Vissa larver, till exempel många nattfjärilar, spinner en kokong runt sig först.",
+   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten larv ut. Larverna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig. Vissa larver, till exempel larverna hos många nattfjärilar, spinner en kokong runt sig först.",
    "Inne i puppan händer något fantastiskt. Larvens kropp byggs om till en fjäril. Den här stora förändringen kallas metamorfos. Efter ett par veckor kommer en fullbildad fjäril ut. Den sitter stilla en stund och låter vingarna torka innan den flyger iväg.",
    "Men alla insekter blir inte puppor. Gräshoppor och trollsländor har ofullständig förvandling. Ur ägget kommer en nymf som liknar en liten vuxen insekt utan vingar. Nymfen ömsar skinn flera gånger innan den blir fullbildad. Trollsländans nymfer lever i vatten, ofta i ett år eller längre.",
    "Även flugor och myggor har fullständig förvandling. Myggornas larver lever i vatten, och därför finns det många myggor nära sjöar. Dagsländan lever också länge i vattnet som nymf, men den vuxna dagsländan lever bara några timmar eller dagar. – Varje art har sin egen livscykel, säger Johan."
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Insekter med fullständig förvandling (holometabola: till exempel fjärilar, skalbaggar, bin, myror, flugor och myggor) går igenom stadierna ägg, larv, puppa och fullbildad insekt (imago).",
-   "Larven slutar äta före förpuppningen; hos många nattfjärilar spinner larven en kokong av silke runt puppan. I puppan omvandlas kroppen (metamorfos) och den kläckta fjärilen låter vingarna torka innan den flyger.",
-   "Insekter med ofullständig förvandling (hemimetabola: till exempel gräshoppor, trollsländor och dagsländor) har stadierna ägg, nymf och fullbildad insekt; nymfen ömsar hud flera gånger och saknar puppstadium.",
-   "Trollsländornas nymfer lever i vatten, ofta ett till flera år beroende på art. Myggornas larver lever i vatten.",
-   "Dagsländornas nymfer lever i vatten i upp till ett par år, medan de vuxna dagsländorna bara lever några timmar till några dagar."
+   {
+    "text": "Insekter med fullständig förvandling (till exempel fjärilar, skalbaggar, bin, myror, flugor och myggor) går igenom stadierna ägg, larv, puppa och fullbildad insekt.",
+    "source": "Nationalencyklopedin, ”metamorfos”; Encyclopaedia Britannica, ”metamorphosis”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Larven slutar äta före förpuppningen; hos många nattfjärilar spinner larven en kokong av silke runt puppan. I puppan omvandlas kroppen, och den kläckta fjärilen låter vingarna torka innan den flyger.",
+    "source": "Encyclopaedia Britannica, ”lepidopteran”, ”pupa”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Insekter med ofullständig förvandling (till exempel gräshoppor, trollsländor och dagsländor) har stadierna ägg, nymf och fullbildad insekt; nymfen ömsar hud flera gånger och har inget puppstadium.",
+    "source": "Nationalencyklopedin, ”metamorfos”; Encyclopaedia Britannica, ”metamorphosis”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Trollsländornas nymfer lever i vatten, ofta ett till flera år beroende på art. Myggornas larver lever i vatten.",
+    "source": "Nationalencyklopedin, ”trollsländor”, ”myggor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dagsländornas nymfer lever i vatten i upp till ett par år, medan de vuxna dagsländorna bara lever några timmar till några dagar.",
+    "source": "Nationalencyklopedin, ”dagsländor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Varför tror du att larver och fullbildade insekter ser så olika ut?",
    "Hur skyddar du dig mot myggor på sommaren?"
   ]
- }
+ },
+ "standard": 2
 }

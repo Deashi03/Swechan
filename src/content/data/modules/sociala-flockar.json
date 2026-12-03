@@ -1,11 +1,11 @@
 {
  "id": "m.sociala-flockar",
- "contentVersion": 7,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Sociala flockar",
  "titleJa": "{群|む}れの{社会|しゃかい}",
- "descriptionSv": "Sociala flockar: flock, flockdjur, social, ensamlevande, hjord, stim, koloni, rangordning, ledare, dominant, underordnad, samarbeta, flockjakt, hålla vakt, turas om och unge.",
- "descriptionJa": "{群|む}れの{社会|しゃかい}：{群|む}れ、{群|む}れで{暮|く}らす{動物|どうぶつ}、{社交的|しゃこうてき}な、{単独|たんどく}で{暮|く}らす、（{草食|そうしょく}{動物|どうぶつ}の）{群|む}れ、（{魚|さかな}の）{群|む}れ、コロニー、{順位|じゅんい}、リーダー、{優位|ゆうい}な、{下位|かい}の、{協力|きょうりょく}する、{群|む}れでの{狩|か}り、{見張|みは}りをする、{交代|こうたい}でする、{子|こ}ども。",
+ "descriptionSv": "Du lär dig varför vissa djur lever i flockar, hjordar, stim och kolonier medan andra lever ensamma, och hur djuren i en grupp samarbetar.",
+ "descriptionJa": "{群|む}れ、（{草食動物|そうしょくどうぶつ}の）{群|む}れ、{魚|さかな}の{群|む}れ、コロニーで{暮|く}らす{動物|どうぶつ}と{単独|たんどく}で{暮|く}らす{動物|どうぶつ}がいる{理由|りゆう}、そしてグループの{中|なか}で{動物|どうぶつ}がどのように{協力|きょうりょく}するかを{学|まな}びます。",
  "categoryId": "R05-A03-T06",
  "tags": [
   "natur",
@@ -87,8 +87,8 @@
  "reading": {
   "titleSv": "Tillsammans är man stark",
   "paragraphs": [
-   "Leo gör ett skolarbete om djur som lever i grupp. Han ringer sin moster Elsa, som forskar om vargar. – Vargen är ett socialt djur och ett flockdjur, säger Elsa. Den lever i en flock. Men lodjuret är ensamlevande och träffar andra lodjur nästan bara när de ska para sig.",
-   "– Vad är skillnaden mellan en flock och en hjord? frågar Leo. – En hjord är djur som betar, till exempel renar, svarar Elsa. Fiskar lever i stim, och många sjöfåglar bor i en stor koloni på en ö.",
+   "Leo gör ett skolarbete om djur som lever i grupp. Han ringer sin faster Elsa, som forskar om vargar. – Vargen är ett socialt djur och ett flockdjur, säger Elsa. Den lever i en flock. Men lodjuret är ensamlevande och träffar andra lodjur nästan bara när de ska para sig.",
+   "– Vad är skillnaden mellan en flock och en hjord? frågar Leo. – En hjord är en grupp djur som betar, till exempel renar, svarar Elsa. Fiskar lever i stim, och många sjöfåglar bor i en stor koloni på en ö.",
    "– Har vargflocken en ledare? frågar Leo. – En vargflock är oftast en familj, säger Elsa. Föräldrarna leder flocken, och ungarna från de senaste åren följer dem. Förr talade man mycket om en sträng rangordning med en dominant varg som styr över alla underordnade. Men i dag tror många forskare att den bilden mest stämmer för vargar i djurparker.",
    "– I flocken samarbetar vargarna, fortsätter Elsa. Med flockjakt kan de fånga en älg. När gäss äter på en åker, är det några av dem som håller vakt, och de turas om. – Så därför är det bra att leva i grupp, säger Leo."
   ],
@@ -120,7 +120,7 @@
      "Sjöfåglar på en ö"
     ],
     "correctIndex": 2,
-    "explanationSv": "En hjord är djur som betar, till exempel renar …",
+    "explanationSv": "En hjord är en grupp djur som betar, till exempel renar …",
     "explanationJa": "トナカイなどの{草|くさ}を{食|た}べる{動物|どうぶつ}です。"
    },
    {
@@ -158,12 +158,36 @@
    }
   ],
   "factSources": [
-   "En vargflock består oftast av ett föräldrapar och deras ungar från de senaste ett–två åren; föräldrarna leder flocken.",
-   "Bilden av en ”alfavarg” som kämpar sig till makten bygger främst på studier av vargar i fångenskap; många forskare, bland andra David Mech, menar att den inte beskriver vilda vargflockar väl.",
-   "Lodjur, björn och järv är i huvudsak ensamlevande; renar lever i hjordar, många sjöfåglar häckar i kolonier.",
-   "Vargar kan jaga stora byten som älg tillsammans. I flockar av gäss och andra fåglar håller ofta några individer utkik medan de andra äter.",
-   "Hos höns kallas rangordningen hackordning, ett begrepp från den norske forskaren Thorleif Schjelderup-Ebbe.",
-   "Leo och Elsa är påhittade."
+   {
+    "text": "En vargflock består oftast av ett föräldrapar och deras ungar från de senaste ett–två åren; föräldrarna leder flocken.",
+    "source": "Skandinaviska vargforskningsprojektet (SKANDULV); Mech, Canadian Journal of Zoology 77 (1999)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bilden av en alfavarg som kämpar sig till makten bygger främst på studier av vargar i fångenskap. Många forskare, bland andra David Mech, menar att den inte beskriver vilda vargflockar väl.",
+    "source": "Mech, Canadian Journal of Zoology 77 (1999)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Lodjur, björn och järv lever i huvudsak ensamma. Renar lever i hjordar, och många sjöfåglar häckar i kolonier.",
+    "source": "Svenska Jägareförbundet (viltfakta); Artdatabanken, SLU",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vargar kan jaga stora byten som älg tillsammans. I flockar av gäss och andra fåglar håller ofta några individer utkik medan de andra äter.",
+    "source": "Svenska Jägareförbundet (viltfakta) (varg); Naturhistoriska riksmuseet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Hos höns kallas rangordningen hackordning, ett begrepp från den norske forskaren Thorleif Schjelderup-Ebbe (1921).",
+    "source": "Nationalencyklopedin (hackordning)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +198,6 @@
    "Tycker du att människor är flockdjur?",
    "Har du sett en rangordning bland husdjur, till exempel hundar eller höns?"
   ]
- }
+ },
+ "standard": 2
 }

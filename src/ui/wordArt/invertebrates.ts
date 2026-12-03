@@ -11,7 +11,7 @@
  * outline or arrow) marks the part a word names; concepts are small scenes with a grey reference panel that lacks
  * the property. Digits only; no words, no letters, no brands, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, waShake, type Svg } from './kit';
 import { HL } from './people';
 
 // ── Palette ──────────────────────────────────────────────────────────
@@ -294,7 +294,7 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
     circle(60, 56, 9, C.white, HL, 2.4), num(60, 60, '6', 11, HL)),
   'insekt.fjäril': all(meadow(), flower(34, 84, 1.3, C.pink, C.yellow, 20), flower(92, 92, 1, C.lilac, C.yellow, 14), rot(62, 44, 12, 1.15, bfly({ fw: '#ef8a3c', hw: '#e0602a', tips: C.ink, spots: [[-26, -18, 2.4, C.ink], [-30, -24, 1.6, C.white], [-18, 12, 2, C.ink]] }))),
   'insekt.fladdra.2': all(meadow(), flower(98, 88, 1.2, C.pink, C.yellow, 18), line('M10 76 C20 50 30 84 42 56 C52 34 62 70 74 44', HL, 1.8, '3 3'),
-    rot(24, 66, -20, 0.36, bfly({ fw: '#f7c35a', hw: '#ef9a3c', grey: true })), rot(48, 50, 10, 0.4, bfly({ fw: '#f7c35a', hw: '#ef9a3c', grey: true })), rot(80, 38, 20, 0.7, bfly({ fw: '#f7c35a', hw: '#ef9a3c', spots: [[-24, -18, 2.4, C.ink]] })),
+    rot(24, 66, -20, 0.36, bfly({ fw: '#f7c35a', hw: '#ef9a3c', grey: true })), rot(48, 50, 10, 0.4, bfly({ fw: '#f7c35a', hw: '#ef9a3c', grey: true })), moving('insekt-fladdra', '0%{transform:translate(-30px,14px)}35%{transform:translate(-18px,-4px)}70%{transform:translate(-8px,8px)}100%{transform:translate(0,0)}', { dur: 3.2 }, rot(80, 38, 20, 0.7, bfly({ fw: '#f7c35a', hw: '#ef9a3c', spots: [[-24, -18, 2.4, C.ink]] }))),
     path('M66 30 l-4 -3 M66 46 l-4 3 M94 30 l4 -3 M94 46 l4 3', 'none', C.ink, 1.2)),
   'insekt.dagfjäril': all(bg('#cfe8f7'), sunS(98, 20, 8), field(92), flower(56, 84, 1.6, C.white, C.yellow, 20), at(56, 74, 1.3, bflySide('#ef8a3c', '#c9a46a', true)), grassTufts(100, [14, 90, 104])),
   'insekt.nattfjäril': all(night(), moon(22, 22, 7), rect(4, 96, 112, 16, '#3e4a3a', 0, null), line('M86 96 L86 30 L74 30', '#5a5d63', 3), path('M66 30 L82 30 L80 38 L68 38 Z', '#5a5d63', C.ink, 1), circle(74, 42, 6, '#ffe9a0', C.ink, 1),
@@ -317,9 +317,9 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
   'insekt.humla': all(bg('#e6f2dc'), field(98, GRASS), at(56, 70, 2.4, flower(0, 0, 1, '#b48ad6', '#f2c94c')), rot(58, 58, -10, 2, bee('bumble'))),
   'insekt.geting': all(bg('#f3e6d4'), rect(4, 88, 112, 24, '#c9a27a', 0, null), rect(24, 52, 22, 38, 'rgba(230,240,250,0.8)', 2, C.ink, 1.4), rect(26, 62, 18, 26, '#f29a3c', 0, null), at(84, 92, 1, ellipse(0, 0, 20, 5, C.white, C.ink, 1.2), path('M-12 -2 C-10 -10 10 -10 12 -2 Z', '#d9a05a', C.ink, 1)),
     rot(78, 52, 30, 2.1, bee('wasp'))),
-  'insekt.surra': all(bg('#e6f2dc'), field(98, GRASS), flower(24, 86, 1.3, C.pink, C.yellow, 12), rot(60, 52, 15, 2, bee('bumble')), ...[0, 1, 2].map((i) => path(`M${88 + i * 7} ${36 - i * 2} C${92 + i * 8} 44 ${92 + i * 8} 56 ${88 + i * 7} ${64 + i * 2}`, 'none', HL, 2)), ...[0, 1, 2].map((i) => path(`M${30 - i * 7} ${36 - i * 2} C${26 - i * 8} 44 ${26 - i * 8} 56 ${30 - i * 7} ${64 + i * 2}`, 'none', HL, 2))),
+  'insekt.surra': all(bg('#e6f2dc'), field(98, GRASS), flower(24, 86, 1.3, C.pink, C.yellow, 12), waShake('insekt-surra', rot(60, 52, 15, 2, bee('bumble'))), ...[0, 1, 2].map((i) => path(`M${88 + i * 7} ${36 - i * 2} C${92 + i * 8} 44 ${92 + i * 8} 56 ${88 + i * 7} ${64 + i * 2}`, 'none', HL, 2)), ...[0, 1, 2].map((i) => path(`M${30 - i * 7} ${36 - i * 2} C${26 - i * 8} 44 ${26 - i * 8} 56 ${30 - i * 7} ${64 + i * 2}`, 'none', HL, 2))),
   'insekt.pollinera': all(meadow(), flower(22, 62, 1.6, '#f7f0a8', '#e9a825', 30), flower(98, 62, 1.6, '#f7f0a8', '#e9a825', 30), line('M28 50 C44 22 76 22 92 50', HL, 2, '4 3'), path('M92 50 l-7 -3 l1 7 Z', HL, null),
-    rot(60, 30, 80, 1.3, bee('honey')), ...[[50, 34], [56, 38], [64, 37], [70, 33]].map(([x, y]) => circle(x!, y!, 1.6, '#f2c94c', C.ink, 0.6))),
+    moving('insekt-pollinera', '0%{transform:translate(-30px,16px)}100%{transform:translate(0,0)}', { dur: 3 }, rot(60, 30, 80, 1.3, bee('honey')), ...[[50, 34], [56, 38], [64, 37], [70, 33]].map(([x, y]) => circle(x!, y!, 1.6, '#f2c94c', C.ink, 0.6)))),
   'insekt.biodlare': all(meadow(), hive(92, 98, 1.1),
     at(44, 0, 1, path('M30 66 L58 66 L58 110 L48 110 L44 82 L40 110 L30 110 Z', '#f4f4ee', C.ink, 1.4), path('M28 36 L60 36 L60 70 L28 70 Z', '#f4f4ee', C.ink, 1.4), path('M28 38 L18 66 L25 68 L32 46 Z M60 38 L70 62 L64 66 L56 46 Z', '#f4f4ee', C.ink, 1.4), circle(21, 69, 4, '#e6c24a', C.ink, 1.2), circle(67, 66, 4, '#e6c24a', C.ink, 1.2),
       circle(44, 24, 11, C.skin, C.ink, 1.4), path('M30 26 C30 34 58 34 58 26 L56 36 C50 40 38 40 32 36 Z', 'rgba(60,60,60,0.45)', C.ink, 1), path('M26 16 L62 16 L58 10 C54 4 34 4 30 10 Z', '#f4f4ee', C.ink, 1.4), line('M33 20 L33 34 M38 22 L38 36 M44 22 L44 37 M50 22 L50 36 M55 20 L55 34', 'rgba(40,40,40,0.5)', 0.6),
@@ -357,14 +357,14 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
   'insekt.bladlus': all(bg('#e6f2dc'), line('M8 84 C40 76 80 72 112 60', LEAF2, 7), line('M8 84 C40 76 80 72 112 60', '#8fcf6a', 4.4), leafShape(96, 40, 1.4, -30),
     ...[[24, 80, 1.6], [42, 76, 1.9], [62, 72, 1.6], [80, 68, 1.9], [98, 62, 1.4]].map(([x, y, s]) => rot(x!, y!, -10, s!, aphid()))),
   'insekt.honungsdagg': all(bg('#e6f2dc'), line('M4 70 C40 62 80 58 116 52', LEAF2, 7), line('M4 70 C40 62 80 58 116 52', '#8fcf6a', 4.4), rot(42, 62, -8, 2.6, aphid()), dropS(26, 70, 1.6, '#f3e3a0'), ring(26, 70, 9), at(80, 96, 1.7, flipX(antS()))),
-  'insekt.svärma': all(bg('#cfe3f2'), field(96, '#8aa86a'), mound(60, 104, 60, 26), ...range(10).map((i) => rot(16 + ((i * 41) % 90), 18 + ((i * 29) % 52), (i * 61) % 360 - 30, 0.65, antS({ wings: true })))),
+  'insekt.svärma': all(bg('#cfe3f2'), field(96, '#8aa86a'), mound(60, 104, 60, 26), moving('insekt-svarma', '0%{transform:translate(0,34px);opacity:.2}70%,100%{transform:translate(0,0);opacity:1}', { dur: 3 }, ...range(10).map((i) => rot(16 + ((i * 41) % 90), 18 + ((i * 29) % 52), (i * 61) % 360 - 30, 0.65, antS({ wings: true }))))),
   'insekt.bevingad': all(bg('#efe6d2'), rect(4, 90, 112, 22, '#c9a87a', 0, null), at(54, 86, 2.1, antS({ wings: true })), oval(42, 55, 26, 11), greyPanel(80, 8, 32, 26, at(94, 30, 1, antS({ grey: true })))),
   'insekt.termit': all(bg('#f2e0b8'), rect(4, 96, 112, 16, '#d9b98a', 0, null), path('M24 98 C26 70 30 40 36 18 C40 40 42 52 48 60 C52 48 54 40 58 36 C62 52 66 76 68 98 Z', '#c99a5a', C.ink, 1.4), line('M34 40 l2 6 M30 66 l3 4 M56 56 l2 6 M46 80 l3 3', '#9a7040', 1.2),
     at(86, 98, 1.5, termite())),
   // 2734 Skalbaggar
   'insekt.skalbagge': all(bg('#e2ecd6'), leafShape(60, 66, 3.2, -15), at(60, 64, 2.4, beetle({ col: '#3f6e4a', col2: '#2b4a34', shine: true }))),
   'insekt.täckvinge': all(bg('#d4e8f5'), at(60, 64, 2.4, beetle({ col: '#b0582a', open: true })), oval(46, 66, 13, 22), oval(74, 66, 13, 22)),
-  'insekt.glänsa': all(bg('#f2ede2'), at(44, 62, 2.6, beetle({ col: '#2f9a6a', col2: '#1f6a4a', shine: true })), ...[[22, 26], [68, 34], [62, 96]].map(([x, y]) => path(`M${x} ${y! - 6} L${x! + 1.6} ${y! - 1.6} L${x! + 6} ${y} L${x! + 1.6} ${y! + 1.6} L${x} ${y! + 6} L${x! - 1.6} ${y! + 1.6} L${x! - 6} ${y} L${x! - 1.6} ${y! - 1.6} Z`, '#fff3b0', C.gold, 0.8)),
+  'insekt.glänsa': all(bg('#f2ede2'), at(44, 62, 2.6, beetle({ col: '#2f9a6a', col2: '#1f6a4a', shine: true })), ...[[22, 26], [68, 34], [62, 96]].map(([x, y], i) => moving(`insekt-glansa-${i}`, '0%,100%{opacity:1}50%{opacity:.15}', { dur: 1.6, delay: i * 0.5 }, path(`M${x} ${y! - 6} L${x! + 1.6} ${y! - 1.6} L${x! + 6} ${y} L${x! + 1.6} ${y! + 1.6} L${x} ${y! + 6} L${x! - 1.6} ${y! + 1.6} L${x! - 6} ${y} L${x! - 1.6} ${y! - 1.6} Z`, '#fff3b0', C.gold, 0.8))),
     greyPanel(80, 8, 32, 34, at(96, 28, 0.9, beetle({ col: GREY, grey: true })))),
   'insekt.artrik': all(bg('#f2ede2'), panel(6, 6, 108, 62, rect(7, 7, 106, 60, '#d8ecc8', 3, null), pine(20, 60, 1.2), flower(40, 54, 0.9, C.pink, C.yellow, 8), flower(92, 56, 0.8, C.lilac, C.yellow, 6), rot(60, 30, 10, 0.4, bfly({ fw: '#ef8a3c', hw: '#e0602a' })),
     at(76, 50, 0.6, ladybird()), rot(34, 30, 30, 0.5, bee('honey')), at(104, 30, 0.5, beetle({ col: '#3f6e4a' })), at(56, 60, 0.4, antS()), at(84, 22, 0.35, bee('bumble'))),
@@ -389,7 +389,7 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
   'insekt.spindel': all(bg('#efe9df'), path('M4 4 L116 4 L116 112 L4 112 Z', '#e6ded0', null), line('M4 4 L60 60 M4 34 L50 50 M34 4 L50 46 M4 70 L46 60', '#cfc7b8', 0.8), at(60, 60, 2.0, spider('#5a4434'))),
   'insekt.spindeldjur': all(bg('#f2ede2'), panel(6, 6, 52, 50, at(32, 30, 1.2, spider('#5a4434'))), panel(62, 6, 52, 50, at(88, 34, 1.4, tick())), panel(6, 60, 52, 48, at(32, 82, 0.8, harvestman())),
     circle(60, 58, 9, C.white, HL, 2.4), num(60, 62, '8', 11, HL), greyPanel(62, 60, 52, 48, at(88, 84, 1.3, beetle({ col: GREY, grey: true })), cross(88, 84, 14))),
-  'insekt.spinna.2': all(bg('#dfe8ef'), line('M10 10 L110 10', C.ink, 1.4), line('M60 10 L60 54', '#f4f8fb', 1.6), rot(60, 70, 180, 2.2, spider('#6b4a32', true)), ring(60, 54, 7), line('M54 56 C40 72 30 90 20 104 M66 56 C80 72 92 88 104 100', '#f4f8fb', 1.4), line('M54 56 C40 72 30 90 20 104 M66 56 C80 72 92 88 104 100', '#b9c6d2', 0.6)),
+  'insekt.spinna.2': all(bg('#dfe8ef'), line('M10 10 L110 10', C.ink, 1.4), line('M60 10 L60 54', '#f4f8fb', 1.6), moving('insekt-spinna', '0%{transform:translate(0,-16px)}100%{transform:translate(0,0)}', { dur: 2.8 }, rot(60, 70, 180, 2.2, spider('#6b4a32', true))), ring(60, 54, 7), line('M54 56 C40 72 30 90 20 104 M66 56 C80 72 92 88 104 100', '#f4f8fb', 1.4), line('M54 56 C40 72 30 90 20 104 M66 56 C80 72 92 88 104 100', '#b9c6d2', 0.6)),
   'insekt.spindelnät': all(bg('#5d7a5a'), all(...range(12).map((i) => { const a = (i / 12) * Math.PI * 2; return line(`M60 58 L${f1(60 + Math.cos(a) * 50)} ${f1(58 + Math.sin(a) * 50)}`, '#f4f8fb', 0.9); })),
     ...range(6).map((k) => path(range(13).map((i) => { const a = (i / 12) * Math.PI * 2, r = 8 + k * 7.4; return `${i ? 'L' : 'M'}${f1(60 + Math.cos(a) * r)} ${f1(58 + Math.sin(a) * r)}`; }).join(' '), 'none', '#f4f8fb', 0.8)), ...[[38, 40], [84, 66], [70, 34], [44, 78], [92, 46]].map(([x, y]) => circle(x!, y!, 1.6, '#e8f6ff', '#9fd1ff', 0.6))),
   'insekt.korsspindel': all(bg('#5d7a5a'), ...range(10).map((i) => { const a = (i / 10) * Math.PI * 2; return line(`M60 60 L${f1(60 + Math.cos(a) * 52)} ${f1(60 + Math.sin(a) * 52)}`, 'rgba(244,248,251,0.7)', 0.7); }),
@@ -397,7 +397,7 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
   'insekt.lockespindel': all(bg('#efe9df'), rect(4, 4, 112, 108, '#e6ded0', 0, null), line('M4 70 L116 70', '#d4cabb', 1), at(60, 52, 1.7, harvestman())),
   'insekt.fästingbett': all(skinBg(), circle(60, 70, 22, 'rgba(214,69,69,0.18)', null), at(60, 70, 2.6, tick(true)), ring(60, 70, 30)),
   // 2736 Maskar och snäckor
-  'insekt.luckra-upp': all(bg(), field(26, GRASS), panel(6, 32, 52, 76, rect(7, 33, 50, 74, '#7a5a3e', 2, null), ...range(18).map((i) => circle(12 + ((i * 29) % 44), 40 + ((i * 17) % 62), 3, '#9a7a56', null)), line('M20 40 C24 56 14 70 22 90 M42 38 C36 54 46 72 40 96', '#c9a882', 3.4), at(30, 76, 0.7, wormPath('M-12 0 C-6 -6 2 4 10 -2')), arrow(46, 40, 46, 66, WATER, 2), arrow(16, 40, 16, 60, '#cfe3f2', 2)),
+  'insekt.luckra-upp': all(bg(), field(26, GRASS), panel(6, 32, 52, 76, rect(7, 33, 50, 74, '#7a5a3e', 2, null), ...range(18).map((i) => circle(12 + ((i * 29) % 44), 40 + ((i * 17) % 62), 3, '#9a7a56', null)), line('M20 40 C24 56 14 70 22 90 M42 38 C36 54 46 72 40 96', '#c9a882', 3.4), waIn('insekt-luckra-mask', -8, 6, at(30, 76, 0.7, wormPath('M-12 0 C-6 -6 2 4 10 -2'))), waIn('insekt-luckra-p', 0, -12, arrow(46, 40, 46, 66, WATER, 2), arrow(16, 40, 16, 60, '#cfe3f2', 2))),
     greyPanel(62, 32, 52, 76, rect(63, 33, 50, 74, '#a8a49e', 2, null), line('M66 50 L110 50 M66 70 L110 70 M66 90 L110 90', '#8f8b86', 2), arrow(88, 36, 88, 46, GREY2, 2), cross(88, 60, 6))),
   'insekt.vinbergssnäcka': all(bg('#e2ecd6'), rect(4, 92, 112, 20, '#9a9590', 0, null), leafShape(22, 86, 1.2, -20), at(58, 92, 2, snail('#d4b07a', '#cfbca2'))),
   'insekt.snigel': all(bg('#e2ecd6'), field(90, GRASS), grassTufts(92, [12, 96, 106]), at(58, 90, 1.7, slug('#6f6a62'))),
@@ -419,14 +419,14 @@ export const INVERTEBRATE_MOTIFS: Record<string, Svg> = {
   'insekt.larv': all(bg('#e6f2dc'), line('M8 70 C40 60 80 58 112 50', '#7a5a3a', 3.4), leafShape(40, 52, 2, -30), at(72, 54, 1.9, caterpillar()), strip(1)),
   'insekt.puppa': all(bg('#e6f2dc'), line('M10 14 L110 14', '#7a5a3a', 4), leafShape(30, 26, 1.2, 30), at(64, 16, 1.9, chrysalis()), strip(2)),
   'insekt.förpuppa-sig': all(bg('#e6f2dc'), line('M8 14 L112 14', '#7a5a3a', 4), at(30, 16, 1, line('M0 0 L0 6', C.ink, 1.4), g('rotate(90) translate(26 0)', caterpillar('#7cc44f', false, 6))),
-    arrow(46, 46, 70, 46, HL, 3), at(88, 16, 1.7, chrysalis())),
+    waIn('insekt-forpuppa-p', -12, 0, arrow(46, 46, 70, 46, HL, 3)), moving('insekt-forpuppa', '0%,25%{opacity:.2}70%,100%{opacity:1}', { dur: 3 }, at(88, 16, 1.7, chrysalis()))),
   'insekt.fullbildad': all(bg('#e6f2dc'), rot(62, 42, 0, 0.95, bfly({ fw: '#ef8a3c', hw: '#e0602a', tips: C.ink, spots: [[-26, -18, 2.4, C.ink], [-18, 12, 2, C.ink]] })), strip(3)),
   'insekt.metamorfos': all(bg(), rect(4, 58, 112, 54, WATER, 0, null), line('M4 58 L116 58', C.white, 1.2), path('M86 58 C90 50 116 48 116 52 L116 58 Z', '#8a7a5a', C.ink, 1), ellipse(96, 58, 18, 4, '#7fb356', C.ink, 1.1),
-    at(36, 106, 1.1, frogStage(0)), at(62, 92, 1.05, frogStage(1)), at(80, 76, 1.05, frogStage(2)), at(94, 56, 1.2, frogStage(3)),
+    at(36, 106, 1.1, frogStage(0)), moving('insekt-metamorfos-1', '0%,22%{opacity:.15}36%,100%{opacity:1}', { dur: 4.4 }, at(62, 92, 1.05, frogStage(1))), moving('insekt-metamorfos-2', '0%,44%{opacity:.15}58%,100%{opacity:1}', { dur: 4.4 }, at(80, 76, 1.05, frogStage(2))), moving('insekt-metamorfos-3', '0%,66%{opacity:.15}80%,100%{opacity:1}', { dur: 4.4 }, at(94, 56, 1.2, frogStage(3))),
     path('M10 92 C16 50 50 30 84 30', 'none', HL, 3), path('M86 30 l-8 -4 l0 9 Z', HL, null)),
-  'insekt.fullständig-förvandling': all(bg('#f2ede2'), cycle([stageIcon(0), stageIcon(1), stageIcon(2), stageIcon(3)]), circle(60, 58, 11, C.white, HL, 2.4), num(60, 62, '4', 12, HL)),
+  'insekt.fullständig-förvandling': all(bg('#f2ede2'), cycle([stageIcon(0), moving('insekt-fullst-1', '0%,22%{opacity:.15}36%,100%{opacity:1}', { dur: 4.4 }, stageIcon(1)), moving('insekt-fullst-2', '0%,44%{opacity:.15}58%,100%{opacity:1}', { dur: 4.4 }, stageIcon(2)), moving('insekt-fullst-3', '0%,66%{opacity:.15}80%,100%{opacity:1}', { dur: 4.4 }, stageIcon(3))]), circle(60, 58, 11, C.white, HL, 2.4), num(60, 62, '4', 12, HL)),
   'insekt.nymf': all(bg('#d4e8f5'), rect(4, 30, 112, 82, '#6fa8d6', 0, null), line('M4 30 L116 30', C.white, 1.2), rect(4, 100, 112, 12, '#8a7a5a', 0, null), line('M80 112 C78 80 84 50 82 20', LEAF2, 3), at(56, 80, 1.8, dragonNymph()), ring(58, 78, 26)),
-  'insekt.ofullständig-förvandling': all(bg('#f2ede2'), cycle([at(0, 2, 1.4, egg()), at(2, 4, 0.3, grasshopper('#6fb33f', false)), at(3, 7, 0.46, grasshopper())]), circle(60, 58, 11, C.white, HL, 2.4), num(60, 62, '3', 12, HL),
+  'insekt.ofullständig-förvandling': all(bg('#f2ede2'), cycle([at(0, 2, 1.4, egg()), moving('insekt-ofullst-1', '0%,28%{opacity:.15}42%,100%{opacity:1}', { dur: 4 }, at(2, 4, 0.3, grasshopper('#6fb33f', false))), moving('insekt-ofullst-2', '0%,56%{opacity:.15}70%,100%{opacity:1}', { dur: 4 }, at(3, 7, 0.46, grasshopper()))]), circle(60, 58, 11, C.white, HL, 2.4), num(60, 62, '3', 12, HL),
     greyPanel(92, 92, 22, 18, at(103, 90, 0.4, chrysalis('#8fbf5a', true)), cross(103, 101, 6))),
   'insekt.gräshoppa': all(bg('#e6f2dc'), field(94, GRASS), blade(30, 100, 70), blade(90, 100, 60), line('M10 96 L110 96', GRASS2, 1), at(58, 88, 1.7, grasshopper())),
   'insekt.trollslända': all(bg('#d4e8f5'), rect(4, 76, 112, 36, WATER, 0, null), line('M4 76 L116 76', C.white, 1.2), line('M20 112 L20 40 M28 112 L30 50', '#7a9a4a', 2.4), rot(66, 48, 90, 1.25, dragonfly())),
