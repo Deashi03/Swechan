@@ -26,15 +26,40 @@
        "ja": "{彼|かれ}はパソコンの{前|まえ}で{座|すわ}る{姿勢|しせい}が{悪|わる}いです。"
       }
      ],
+     "labelSv": "kroppen",
      "tags": [
       "kropp",
       "hållning"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hållning.2",
+     "ja": "（{問題|もんだい}に{対|たい}する）{態度|たいど}、{立場|たちば}",
+     "defSv": "Vad man tycker om en fråga och hur man visar det.",
+     "defJa": "ある{問題|もんだい}についてどう{考|かんが}え、それをどう{示|しめ}すか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Partiet har en tydlig hållning i frågan.",
+       "ja": "その{政党|せいとう}はこの{問題|もんだい}について{明確|めいかく}な{立場|たちば}をとっています。"
+      }
+     ],
+     "labelSv": "åsikt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rak-i-ryggen",
@@ -57,15 +82,44 @@
        "ja": "{背筋|せすじ}を{伸|の}ばして{座|すわ}って！"
       }
      ],
+     "labelSv": "hållning",
      "tags": [
       "kropp",
       "hållning"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Man sitter eller står rak i ryggen när ryggen inte är böjd framåt. Föräldrar säger ofta så till barn som sitter dåligt.",
+      "ja": "{背中|せなか}が{前|まえ}に{曲|ま}がっていないとき、「rak i ryggen」で{座|すわ}ったり{立|た}ったりしています。{姿勢|しせい}の{悪|わる}い{子|こ}どもに、{親|おや}がよくこう{言|い}います。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.rak-i-ryggen.2",
+     "ja": "{堂々|どうどう}と、{胸|むね}を{張|は}って",
+     "defSv": "Stolt och utan att skämmas, också när något har gått dåligt.",
+     "defJa": "うまくいかなかったときでも、{恥|は}じずに{誇|ほこ}りを{持|も}って。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han förlorade matchen men gick därifrån rak i ryggen.",
+       "ja": "{彼|かれ}は{試合|しあい}に{負|ま}けましたが、{胸|むね}を{張|は}ってそこを{去|さ}りました。"
+      }
+     ],
+     "labelSv": "stolt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sjunka-ihop",
@@ -109,7 +163,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.framåtlutad",
@@ -134,6 +192,10 @@
       {
        "sv": "Hon sitter framåtlutad över boken.",
        "ja": "{彼女|かのじょ}は{本|ほん}の{上|うえ}に{前|まえ}かがみで{座|すわ}っています。"
+      },
+      {
+       "sv": "Han stod framåtlutad mot bordet.",
+       "ja": "{彼|かれ}はテーブルに{向|む}かって{前|まえ}かがみで{立|た}っていました。"
       }
      ],
      "explanation": {
@@ -146,9 +208,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Framåtlutad beskriver hur man sitter eller står just nu: överkroppen lutar framåt. Kutryggig betyder att ryggen har blivit böjd högt upp, ofta efter många år.",
+      "ja": "「framåtlutad」は、{今|いま}の{座|すわ}り{方|かた}や{立|た}ち{方|かた}で{上半身|じょうはんしん}が{前|まえ}に{傾|かたむ}いていることです。「kutryggig」は、{長|なが}い{年月|ねんげつ}のうちに{背中|せなか}の{上|うえ}のほうが{曲|ま}がってしまったことです。"
+     },
+     "collocations": [
+      "sitta framåtlutad",
+      "framåtlutad över datorn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kutryggig",
@@ -173,6 +247,10 @@
       {
        "sv": "Han har blivit kutryggig med åren.",
        "ja": "{彼|かれ}は{年|とし}とともに{猫背|ねこぜ}になりました。"
+      },
+      {
+       "sv": "Gå inte så kutryggig!",
+       "ja": "そんなに{猫背|ねこぜ}で{歩|ある}かないで！"
       }
      ],
      "explanation": {
@@ -185,9 +263,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Kutryggig är motsatsen till rak i ryggen. Den som är kutryggig har en böjd rygg och axlar som hänger framåt.",
+      "ja": "「kutryggig」は「rak i ryggen」（{背筋|せすじ}を{伸|の}ばして）の{反対|はんたい}です。{背中|せなか}が{曲|ま}がって、{肩|かた}が{前|まえ}に{出|で}ています。"
+     },
+     "collocations": [
+      "bli kutryggig",
+      "gå kutryggig"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sittställning",
@@ -213,6 +303,10 @@
       {
        "sv": "Byt sittställning ofta.",
        "ja": "{座|すわ}る{姿勢|しせい}をよく{変|か}えてください。"
+      },
+      {
+       "sv": "En bra sittställning ger mindre ont i nacken.",
+       "ja": "よい{座|すわ}り{姿勢|しせい}だと、{首|くび}の{痛|いた}みが{減|へ}ります。"
       }
      ],
      "explanation": {
@@ -225,9 +319,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Sittställning är hur man sitter. Ergonomisk beskriver en sak, till exempel en stol, som är gjord för att ge en bra sittställning.",
+      "ja": "「sittställning」は{座|すわ}り{方|かた}のことです。「ergonomisk」は、いすなどの{物|もの}がよい{座|すわ}り{姿勢|しせい}になるように{作|つく}られていることを{表|あらわ}します。"
+     },
+     "collocations": [
+      "byta sittställning",
+      "en bra sittställning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ergonomisk",
@@ -252,6 +358,10 @@
       {
        "sv": "Kontoret har ergonomiska stolar.",
        "ja": "そのオフィスには{体|からだ}にやさしい{椅子|いす}があります。"
+      },
+      {
+       "sv": "Hon köpte en ergonomisk mus för att slippa ont i armen.",
+       "ja": "{彼女|かのじょ}は{腕|うで}が{痛|いた}くならないように、{体|からだ}にやさしいマウスを{買|か}いました。"
       }
      ],
      "explanation": {
@@ -264,9 +374,21 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "usageNote": {
+      "sv": "Ergonomisk beskriver saker och arbetsplatser som passar kroppen. Sittställning är hur man själv sitter; även på en ergonomisk stol kan man ha en dålig sittställning.",
+      "ja": "「ergonomisk」は、{体|からだ}に{合|あ}うように{作|つく}られた{物|もの}や{職場|しょくば}を{表|あらわ}します。「sittställning」は{自分|じぶん}の{座|すわ}り{方|かた}のことで、{体|からだ}にやさしいいすでも{悪|わる}い{姿勢|しせい}で{座|すわ}ることはあります。"
+     },
+     "collocations": [
+      "en ergonomisk stol",
+      "en ergonomisk arbetsplats"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.balans",
@@ -383,7 +505,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tappa-balansen",
@@ -423,7 +549,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.balansera",
@@ -462,7 +592,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.balansera.2",
@@ -478,8 +609,8 @@
      ],
      "labelSv": "i kemi",
      "explanation": {
-      "sv": "Att balansera en reaktionsformel betyder att man ser till att varje sorts atom finns lika många gånger före och efter pilen. Man räknar atomerna och ändrar sedan bara koefficienterna, aldrig indexen. Det liknar en våg som ska väga lika på båda sidor. Ordet betyder också att hålla balansen med kroppen.",
-      "ja": "「balansera」は、{化学反応式|かがくはんのうしき}で、{矢印|やじるし}の{前|まえ}と{後|あと}にどの{原子|げんし}も{同|おな}じ{数|かず}だけあるようにすることです。{原子|げんし}を{数|かぞ}え、{係数|けいすう}だけを{変|か}えます。{添|そ}え{字|じ}は{変|か}えません。{両側|りょうがわ}がつり{合|あ}う{天秤|てんびん}に{似|に}ています。{体|からだ}のバランスをとるという{意味|いみ}もあります。"
+      "sv": "Att balansera en reaktionsformel betyder att varje sorts atom ska finnas lika många gånger före och efter pilen. Man räknar atomerna och ändrar bara koefficienterna, aldrig indexen. Det liknar en våg som ska väga lika på båda sidor.",
+      "ja": "「balansera」は、{化学反応式|かがくはんのうしき}で、{矢印|やじるし}の{前|まえ}と{後|あと}にどの{原子|げんし}も{同|おな}じ{数|かず}だけあるようにすることです。{原子|げんし}を{数|かぞ}え、{係数|けいすう}だけを{変|か}えて、{添|そ}え{字|じ}は{決|けっ}して{変|か}えません。{両側|りょうがわ}がつり{合|あ}う{天秤|てんびん}に{似|に}ています。"
      },
      "tags": [
       "kemi",
@@ -487,9 +618,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.balansera.3",
+     "ja": "（{複数|ふくすう}のものの）バランスをとる",
+     "defSv": "Se till att två saker får lika stor plats, till exempel jobb och familj, eller att pengarna räcker i en budget.",
+     "defJa": "{仕事|しごと}と{家庭|かてい}のように{二|ふた}つのものがつり{合|あ}うようにする。また、{予算|よさん}でお{金|かね}が{足|た}りるようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är svårt att balansera jobb och familj.",
+       "ja": "{仕事|しごと}と{家庭|かてい}のバランスをとるのは{難|むずか}しいです。"
+      }
+     ],
+     "labelSv": "få att gå ihop",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tyngdpunkt",
@@ -515,8 +670,13 @@
       {
        "sv": "Sänk tyngdpunkten, så står du stadigare.",
        "ja": "{重心|じゅうしん}を{下|さ}げれば、もっと{安定|あんてい}して{立|た}てます。"
+      },
+      {
+       "sv": "Hon flyttade tyngdpunkten till vänster ben.",
+       "ja": "{彼女|かのじょ}は{重心|じゅうしん}を{左足|ひだりあし}に{移|うつ}しました。"
       }
      ],
+     "labelSv": "vikt",
      "explanation": {
       "sv": "Tyngdpunkten är den plats där vikten är i balans, ungefär som mitten. Om man böjer på knäna kommer tyngdpunkten längre ner, och då står man stadigare. Därför säger man till barn som lär sig cykla eller åka på isen att de ska böja knäna. Ordet används också om vad som är viktigast i något.",
       "ja": "「tyngdpunkt」は、{重|おも}さがつり{合|あ}う{場所|ばしょ}、つまりだいたい{中心|ちゅうしん}です。ひざを{曲|ま}げると{重心|じゅうしん}が{下|さ}がり、より{安定|あんてい}して{立|た}てます。だから{自転車|じてんしゃ}や{氷|こおり}の{上|うえ}で{滑|すべ}ることを{習|なら}う{子|こ}どもに、ひざを{曲|ま}げなさいと{言|い}います。「{最|もっと}も{重要|じゅうよう}な{点|てん}」という{意味|いみ}でも{使|つか}います。"
@@ -527,9 +687,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "sänka tyngdpunkten",
+      "flytta tyngdpunkten"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.tyngdpunkt.2",
+     "ja": "{重点|じゅうてん}",
+     "defSv": "Det som är viktigast i något.",
+     "defJa": "ある{物事|ものごと}のなかで、いちばん{大切|たいせつ}なところ。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Kursen har sin tyngdpunkt på att prata.",
+       "ja": "このコースは{話|はな}すことに{重点|じゅうてん}を{置|お}いています。"
+      }
+     ],
+     "labelSv": "det viktigaste",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ostadig",
@@ -556,15 +744,44 @@
        "ja": "{病気|びょうき}のとき、{彼|かれ}は{足|あし}もとがふらついていました。"
       }
      ],
+     "labelSv": "kroppen",
      "tags": [
       "kropp",
       "hållning"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Den som är ostadig står eller går inte säkert och kan lätt ramla. Man kan bli ostadig när man är sjuk, trött eller gammal.",
+      "ja": "「ostadig」な{人|ひと}は、{立|た}ち{方|かた}や{歩|ある}き{方|かた}がしっかりしていなくて、{転|ころ}びやすいです。{病気|びょうき}のときや{疲|つか}れたとき、{年|とし}をとったときにふらつくことがあります。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ostadig.2",
+     "ja": "（{天気|てんき}が）{変|か}わりやすい",
+     "defSv": "Om väder: som ändras ofta, med både sol och regn.",
+     "defJa": "{天気|てんき}について：{晴|は}れたり{雨|あめ}が{降|ふ}ったりして、よく{変|か}わる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vädret är ostadigt i helgen.",
+       "ja": "{週末|しゅうまつ}は{天気|てんき}が{変|か}わりやすいです。"
+      }
+     ],
+     "labelSv": "väder",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.snubbla",
@@ -593,6 +810,7 @@
        "ja": "{石|いし}につまずきました。"
       }
      ],
+     "labelSv": "med foten",
      "frame": {
       "subject": "Hon"
      },
@@ -602,9 +820,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.snubbla.2",
+     "ja": "（{言葉|ことば}に）つかえる",
+     "defSv": "Säga fel eller tveka när man pratar.",
+     "defJa": "{話|はな}すときに{言|い}い{間違|まちが}えたり、つかえたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han var nervös och snubblade på orden.",
+       "ja": "{彼|かれ}は{緊張|きんちょう}していて、{言葉|ことば}につかえました。"
+      }
+     ],
+     "labelSv": "i talet",
+     "usageNote": {
+      "sv": "Används oftast i uttrycket snubbla på orden.",
+      "ja": "ふつう「snubbla på orden」（{言葉|ことば}につかえる）という{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.luta-sig",
@@ -633,6 +879,7 @@
        "ja": "{彼女|かのじょ}は{壁|かべ}にもたれています。"
       }
      ],
+     "labelSv": "kroppen",
      "frame": {
       "subject": "Han"
      },
@@ -642,9 +889,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.luta-sig.2",
+     "ja": "（{根拠|こんきょ}として）{頼|たよ}る、もとにする",
+     "defSv": "Använda något som stöd för det man säger eller gör.",
+     "defJa": "{言|い}うことやすることの{支|ささ}えとして、{何|なに}かを{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon lutar sig mot vad läkarna säger.",
+       "ja": "{彼女|かのじょ}は{医者|いしゃ}たちの{言|い}うことをよりどころにしています。"
+      }
+     ],
+     "labelSv": "stöd",
+     "usageNote": {
+      "sv": "Används oftast med mot: luta sig mot något.",
+      "ja": "ふつう「mot」と{一緒|いっしょ}に{使|つか}います：luta sig mot något（{何|なに}かをよりどころにする）。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

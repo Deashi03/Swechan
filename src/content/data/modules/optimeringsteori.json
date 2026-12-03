@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Optimeringsteori",
  "titleJa": "{最適化理論|さいてきかりろん}",
- "descriptionSv": "Optimeringsteori: logistik, leverera, resurs, budget, kostnad, maximera, optimal, målfunktion, bivillkor, kapacitet, linjärprogrammering, pröva sig fram, avvägning, effektiv, ruttplanering, schemaläggning och flaskhals.",
- "descriptionJa": "{最適化理論|さいてきかりろん}：ロジスティクス、{配達|はいたつ}する、{資源|しげん}、{予算|よさん}、{費用|ひよう}、{最大化|さいだいか}する、{最適|さいてき}な、{目的関数|もくてきかんすう}、{制約条件|せいやくじょうけん}、{容量|ようりょう}、{線形計画法|せんけいけいかくほう}、{試行錯誤|しこうさくご}する、{兼|か}ね{合|あ}い、{効率的|こうりつてき}な、ルート{計画|けいかく}、スケジューリング、ボトルネック。",
+ "descriptionSv": "Lär dig hur företag använder matematik för att hitta den bästa planen, vad målfunktion och bivillkor är och varför man ofta måste göra en avvägning mellan kostnad och service.",
+ "descriptionJa": "{会社|かいしゃ}が{最|もっと}もよい{計画|けいかく}を{見|み}つけるために{数学|すうがく}をどう{使|つか}うか、{目的関数|もくてきかんすう}と{制約条件|せいやくじょうけん}とは{何|なに}か、そしてなぜ{費用|ひよう}とサービスの{兼|か}ね{合|あ}いを{考|かんが}えなければならないことが{多|おお}いのかを{学|まな}びます。",
  "categoryId": "R06-A02-T06",
  "tags": [
   "matematik",
@@ -90,11 +90,11 @@
  "reading": {
   "titleSv": "Den bästa vägen",
   "paragraphs": [
-   "Mika arbetar med logistik på ett företag som levererar paket i Göteborg. Varje morgon ska tolv bilar lämna flera tusen paket. Mikas uppgift är att hitta den optimala planen. Målfunktionen är enkel: kostnaden för bränsle och arbetstid ska bli så låg som möjligt.",
+   "Maja arbetar med logistik på ett företag som levererar paket i Göteborg. Varje morgon ska tolv bilar lämna flera tusen paket. Majas uppgift är att hitta den optimala planen. Målfunktionen är enkel: kostnaden för bränsle och arbetstid ska bli så låg som möjligt.",
    "Men det finns många bivillkor. Varje bil har en viss kapacitet och kan inte ta hur många paket som helst. Förarna får inte jobba mer än åtta timmar, och en del kunder vill ha sina paket före klockan tio. Företagets resurser, budget och regler bestämmer vad som är möjligt.",
-   "Förut gjorde man ruttplaneringen för hand och fick pröva sig fram. I dag använder Mika ett program som bygger på linjärprogrammering och andra metoder. Programmet hittar på några minuter en plan som är mycket mer effektiv än den gamla.",
-   "Ibland finns det ingen plan som är bäst på alla sätt. Om bilarna kör kortare sträckor, får en del kunder vänta längre. Det blir en avvägning mellan kostnad och service. Mikas chef vill maximera vinsten, och Mika ritar en kurva som visar vinsten för olika antal bilar. Vinsten är som störst vid tolv bilar.",
-   "Ett av de största problemen finns i lagret. Alla paket ska gå igenom en enda maskin som sorterar dem, och den är en flaskhals. Hur bra ruttplaneringen än är, kan bilarna inte åka förrän paketen är sorterade. Nästa år ska företaget köpa en maskin till. Mika har också fått ansvar för schemaläggningen i lagret, och där väntar nya problem."
+   "Förut gjorde man ruttplaneringen för hand och fick pröva sig fram. I dag använder Maja ett program som bygger på linjärprogrammering och andra metoder. Programmet hittar på några minuter en plan som är mycket mer effektiv än den gamla.",
+   "Ibland finns det ingen plan som är bäst på alla sätt. Om bilarna kör kortare sträckor, får en del kunder vänta längre. Det blir en avvägning mellan kostnad och service. Majas chef vill maximera vinsten, och Maja ritar en kurva som visar vinsten för olika antal bilar. Vinsten är som störst vid tolv bilar.",
+   "Ett av de största problemen finns i lagret. Alla paket ska gå igenom en enda maskin som sorterar dem, och den är en flaskhals. Hur bra ruttplaneringen än är, kan bilarna inte åka förrän paketen är sorterade. Nästa år ska företaget köpa en maskin till. Maja har också fått ansvar för schemaläggningen i lagret, och där väntar nya problem."
   ],
   "questions": [
    {
@@ -162,9 +162,18 @@
    }
   ],
   "factSources": [
-   "Påhittad scen; företaget är inte verkligt.",
-   "Linjärprogrammering utvecklades av bl.a. Leonid Kantorovitj (1939) och George Dantzig (simplexmetoden, 1947). Om ett linjärt problem har en optimal lösning finns en sådan i ett hörn av det tillåtna området.",
-   "20 adresser kan besökas i 20! ≈ 2,4 · 10¹⁸ olika ordningar."
+   {
+    "text": "Linjärprogrammering utvecklades av bland andra Leonid Kantorovitj (1939) och George Dantzig, som lade fram simplexmetoden 1947. Om ett linjärt problem har en optimal lösning, finns en sådan i ett hörn av det tillåtna området.",
+    "source": "Encyclopaedia Britannica, ”linear programming”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "20 adresser kan besökas i 20! ≈ 2,4 · 10¹⁸ olika ordningar.",
+    "source": "Uträkning",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +184,6 @@
    "Vilka bivillkor har du när du planerar en resa?",
    "Hur görs schemaläggningen på din arbetsplats eller i din skola?"
   ]
- }
+ },
+ "standard": 2
 }

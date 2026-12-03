@@ -24,7 +24,15 @@
       {
        "sv": "Väntevärdet för ett tärningskast är 3,5.",
        "ja": "サイコロを1{回|かい}{振|ふ}るときの{期待値|きたいち}は3.5です。"
+      },
+      {
+       "sv": "Spelet har ett negativt väntevärde, så man förlorar i längden.",
+       "ja": "そのゲームは{期待値|きたいち}がマイナスなので、{長|なが}い{目|め}で{見|み}ると{損|そん}をします。"
       }
+     ],
+     "collocations": [
+      "väntevärdet för X",
+      "ett negativt väntevärde"
      ],
      "explanation": {
       "sv": "Väntevärdet räknar man ut genom att ta varje möjligt värde gånger dess sannolikhet och lägga ihop allt. För en tärning blir det 3,5, fast ingen sida visar 3,5. Väntevärdet säger alltså inte vad som händer nästa gång, utan vad man får i genomsnitt i längden. I spel visar ett negativt väntevärde att man förlorar pengar i längden.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.varians",
@@ -57,17 +69,25 @@
     {
      "id": "s.varians.1",
      "ja": "{分散|ぶんさん}",
-     "defSv": "Ett mått på hur mycket värdena sprider sig kring medelvärdet.",
-     "defJa": "{値|あたい}が{平均|へいきん}のまわりにどれだけ{散|ち}らばっているかを{表|あらわ}す{数|かず}。{平均|へいきん}からのずれを2{乗|じょう}したものの{平均|へいきん}。",
+     "defSv": "Ett mått på hur mycket värdena sprider sig kring medelvärdet. Man räknar med avstånden i kvadrat.",
+     "defJa": "{値|あたい}が{平均|へいきん}のまわりにどれだけ{散|ち}らばっているかを{表|あらわ}す{数|かず}。{平均|へいきん}からのずれを2{乗|じょう}して{計算|けいさん}する。",
      "concept": false,
      "examples": [
       {
        "sv": "Två spel kan ha samma väntevärde men olika varians.",
        "ja": "2つのゲームは、{期待値|きたいち}が{同|おな}じでも{分散|ぶんさん}が{違|ちが}うことがあります。"
+      },
+      {
+       "sv": "Variansen blir noll om alla värden är lika.",
+       "ja": "すべての{値|あたい}が{同|おな}じなら、{分散|ぶんさん}は0になります。"
       }
      ],
+     "collocations": [
+      "en stor varians",
+      "räkna ut variansen"
+     ],
      "explanation": {
-      "sv": "För att räkna ut variansen tar man varje värdes avstånd till medelvärdet, tar avståndet gånger sig självt och tar medelvärdet av resultaten. En stor varians betyder att värdena ligger långt ifrån varandra; en liten varians att de ligger nära medelvärdet. Därför får variansen en annan enhet, till exempel kronor i kvadrat.",
+      "sv": "För att räkna ut variansen tar man varje värdes avstånd till medelvärdet, tar avståndet gånger sig självt och tar medelvärdet av resultaten. En stor varians betyder att värdena ligger långt ifrån varandra; en liten varians att de ligger nära medelvärdet. Eftersom man tar avstånden i kvadrat får variansen en annan enhet, till exempel kronor i kvadrat.",
       "ja": "{分散|ぶんさん}を{求|もと}めるには、それぞれの{値|あたい}と{平均|へいきん}との{差|さ}を2{乗|じょう}して、その{平均|へいきん}をとります。{分散|ぶんさん}が{大|おお}きいと{値|あたい}は{互|たが}いに{離|はな}れていて、{小|ちい}さいと{平均|へいきん}の{近|ちか}くに{集|あつ}まっています。{差|さ}を2{乗|じょう}するので、{分散|ぶんさん}の{単位|たんい}は「クローナの2{乗|じょう}」のように{変|か}わります。"
      },
      "tags": [
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.standardavvikelse",
@@ -97,14 +121,22 @@
     {
      "id": "s.standardavvikelse.1",
      "ja": "{標準偏差|ひょうじゅんへんさ}",
-     "defSv": "Ett mått på hur långt värdena i genomsnitt ligger från medelvärdet; roten ur variansen.",
+     "defSv": "Ett mått på ungefär hur långt värdena ligger från medelvärdet; roten ur variansen.",
      "defJa": "{値|あたい}が{平均|へいきん}からだいたいどれだけ{離|はな}れているかを{表|あらわ}す{数|かず}。{分散|ぶんさん}の{平方根|へいほうこん}。",
      "concept": false,
      "examples": [
       {
        "sv": "Medellängden är 167 centimeter och standardavvikelsen är 6 centimeter.",
        "ja": "{平均身長|へいきんしんちょう}は167センチで、{標準偏差|ひょうじゅんへんさ}は6センチです。"
+      },
+      {
+       "sv": "Med en liten standardavvikelse ligger värdena nära medelvärdet.",
+       "ja": "{標準偏差|ひょうじゅんへんさ}が{小|ちい}さいと、{値|あたい}は{平均|へいきん}の{近|ちか}くに{集|あつ}まります。"
       }
+     ],
+     "collocations": [
+      "en standardavvikelse på",
+      "inom en standardavvikelse"
      ],
      "explanation": {
       "sv": "Standardavvikelsen är kvadratroten ur variansen, och den har samma enhet som värdena, till exempel centimeter eller kronor. Därför är den lättare att förstå. I en normalfördelning ligger ungefär två tredjedelar av alla värden inom en standardavvikelse från medelvärdet. Man skriver den ofta med den grekiska bokstaven σ.",
@@ -118,7 +150,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skraplott",
@@ -137,7 +173,7 @@
     {
      "id": "s.skraplott.1",
      "ja": "スクラッチくじ",
-     "defSv": "En liten kartong där man skrapar bort ett lager med ett mynt för att se om man har vunnit.",
+     "defSv": "Ett litet kort av papper där man skrapar bort ett lager med ett mynt för att se om man har vunnit.",
      "defJa": "コインなどで{表面|ひょうめん}を{削|けず}って、{当|あ}たりかどうかを{見|み}るくじ。",
      "concept": false,
      "examples": [
@@ -154,7 +190,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

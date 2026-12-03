@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Linjära transformationer",
  "titleJa": "{線形変換|せんけいへんかん}",
- "descriptionSv": "Linjära transformationer: vektor, matris, transformation, origo, rutnät, rotation, moturs, medurs, vinkel, spegla, spegelbild, förstora, skjuvning, projektion, invers och datorgrafik.",
- "descriptionJa": "{線形変換|せんけいへんかん}：ベクトル、{行列|ぎょうれつ}、{変換|へんかん}、{原点|げんてん}、{方眼|ほうがん}、{回転|かいてん}、{反時計回|はんとけいまわ}りに、{時計回|とけいまわ}りに、{角度|かくど}、{対称|たいしょう}に{移|うつ}す、{鏡|かがみ}に{映|うつ}った{姿|すがた}、{拡大|かくだい}する、せん{断|だん}、{射影|しゃえい}、{逆行列|ぎゃくぎょうれつ}、コンピューターグラフィックス。",
+ "descriptionSv": "Lär dig hur linjära transformationer som rotation, spegling, förstoring, skjuvning och projektion flyttar punkter i planet, hur de skrivs som matriser och varför de är viktiga i datorgrafik.",
+ "descriptionJa": "{回転|かいてん}・{対称移動|たいしょういどう}・{拡大|かくだい}・せん{断|だん}・{射影|しゃえい}などの{線形変換|せんけいへんかん}が{平面|へいめん}の{点|てん}をどう{動|うご}かすか、{行列|ぎょうれつ}でどう{表|あらわ}すか、そしてコンピューターグラフィックスでなぜ{大切|たいせつ}かを{学|まな}びます。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Påhittad vardagsscen. Matematiken är kontrollerad: rotation, spegling, förstoring och skjuvning är inverterbara linjära avbildningar; en projektion har determinanten 0 och saknar invers."
+   {
+    "text": "Rotation, spegling, förstoring och skjuvning är inverterbara linjära avbildningar, medan en projektion har determinanten 0 och saknar invers.",
+    "source": "Nationalencyklopedin, uppslaget ”linjär avbildning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I matematik räknas vinklar och rotationer positivt moturs.",
+    "source": "Nationalencyklopedin, uppslaget ”vinkel”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Var ser du spegelbilder och skuggor i vardagen?",
    "Varför tror du att datorer behöver räkna så snabbt i spel?"
   ]
- }
+ },
+ "standard": 2
 }

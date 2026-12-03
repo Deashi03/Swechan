@@ -26,6 +26,7 @@
        "ja": "{人間|にんげん}には{五感|ごかん}があります。"
       }
      ],
+     "labelSv": "kroppen",
      "tags": [
       "kropp",
       "sinnen"
@@ -33,8 +34,56 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.sinne.2",
+     "ja": "（〜の）センス、{感覚|かんかく}",
+     "defSv": "En förmåga att förstå eller tycka om något, till exempel ordning.",
+     "defJa": "{整理整頓|せいりせいとん}などを{理解|りかい}したり{楽|たの}しんだりする{力|ちから}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har sinne för detaljer.",
+       "ja": "{彼女|かのじょ}は{細|こま}かいところに{気|き}を{配|くば}るセンスがあります。"
+      }
+     ],
+     "labelSv": "förmåga",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "usageNote": {
+      "sv": "Man säger ofta ha sinne för något, till exempel sinne för humor.",
+      "ja": "「ha sinne för 〜」（〜のセンスがある）の{形|かたち}でよく{使|つか}います。"
+     }
+    },
+    {
+     "id": "s.sinne.3",
+     "ja": "{心|こころ}、{気持|きも}ち",
+     "defSv": "Tankar och känslor.",
+     "defJa": "{考|かんが}えや{気持|きも}ち。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter samtalet var han lätt till sinnes.",
+       "ja": "{話|はな}し{合|あ}いの{後|あと}、{彼|かれ}は{気|き}が{楽|らく}になりました。"
+      }
+     ],
+     "labelSv": "tankar",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "usageNote": {
+      "sv": "Man säger till exempel lätt till sinnes, alltså glad och lugn.",
+      "ja": "「lätt till sinnes」は、{明|あか}るく{落|お}ち{着|つ}いた{気分|きぶん}という{意味|いみ}です。"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sinnesintryck",
@@ -60,6 +109,10 @@
       {
        "sv": "En stor stad ger många sinnesintryck.",
        "ja": "{大都市|だいとし}にはたくさんの{感覚|かんかく}{刺激|しげき}があります。"
+      },
+      {
+       "sv": "Efter en dag i stan var hon trött av alla sinnesintryck.",
+       "ja": "{町|まち}で{一日|いちにち}{過|す}ごした{後|あと}、{彼女|かのじょ}はたくさんの{刺激|しげき}で{疲|つか}れていました。"
       }
      ],
      "explanation": {
@@ -72,9 +125,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "många sinnesintryck",
+      "ta in sinnesintryck"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lägga-märke-till",
@@ -114,7 +175,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.iaktta",
@@ -141,8 +206,13 @@
       {
        "sv": "Hon satt på en bänk och iakttog människorna.",
        "ja": "{彼女|かのじょ}はベンチに{座|すわ}って{人々|ひとびと}を{観察|かんさつ}しました。"
+      },
+      {
+       "sv": "Forskarna iakttog djuren i flera veckor.",
+       "ja": "{研究者|けんきゅうしゃ}たちは{何週間|なんしゅうかん}も{動物|どうぶつ}を{観察|かんさつ}しました。"
       }
      ],
+     "labelSv": "titta",
      "explanation": {
       "sv": "Att iaktta betyder att titta noga och under en längre tid, ofta utan att själv vara med. Man kan iaktta fåglar, barn som leker eller människor på ett kafé. Ordet är lite formellt och används ofta i skolan och i vetenskap, till exempel när man iakttar vad som händer när man testar något i skolan.",
       "ja": "「iaktta」は、たいてい{自分|じぶん}は{加|くわ}わらずに、{注意深|ちゅういぶか}く{長|なが}く{見|み}ることです。{鳥|とり}・{遊|あそ}んでいる{子|こ}ども・カフェの{人々|ひとびと}などを{観察|かんさつ}できます。{少|すこ}し{改|あらた}まった{言葉|ことば}で、{学校|がっこう}や{科学|かがく}でよく{使|つか}い、{例|たと}えば{学校|がっこう}で{何|なに}かを{試|ため}すときに{何|なに}が{起|お}こるかを{観察|かんさつ}するときに{使|つか}います。"
@@ -157,9 +227,39 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "iaktta noga",
+      "iaktta fåglar"
+     ],
+     "usageNote": {
+      "sv": "Uppmärksam är ett adjektiv om en person som märker mycket. Iaktta är ett verb: man tittar länge och noga på något.",
+      "ja": "「uppmärksam」は、よく{気|き}がつく{人|ひと}を{表|あらわ}す{形容詞|けいようし}です。「iaktta」は{動詞|どうし}で、{何|なに}かを{長|なが}い{間|あいだ}じっくり{見|み}ることです。"
      }
+    },
+    {
+     "id": "s.iaktta.2",
+     "ja": "（{規則|きそく}などを）{守|まも}る",
+     "defSv": "Följa en regel eller ett råd. Ordet är formellt.",
+     "defJa": "{規則|きそく}や{助言|じょげん}に{従|したが}う。{改|あらた}まった{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Iaktta försiktighet när vägarna är hala.",
+       "ja": "{道|みち}が{滑|すべ}りやすいときは、{十分|じゅうぶん}{注意|ちゅうい}してください。"
+      }
+     ],
+     "labelSv": "följa",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.uppmärksam",
@@ -186,6 +286,7 @@
        "ja": "{道|みち}を{渡|わた}るときは{注意|ちゅうい}してください。"
       }
      ],
+     "labelSv": "märker",
      "tags": [
       "kropp",
       "sinnen"
@@ -193,8 +294,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.uppmärksam.2",
+     "ja": "{思|おも}いやりのある、{気|き}が{利|き}く",
+     "defSv": "Som tänker på vad andra behöver och gör något vänligt för dem.",
+     "defJa": "ほかの{人|ひと}に{必要|ひつよう}なことを{考|かんが}えて、{親切|しんせつ}にする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vad uppmärksamt av dig att komma ihåg min födelsedag!",
+       "ja": "{私|わたし}の{誕生日|たんじょうび}を{覚|おぼ}えていてくれるなんて、{気|き}が{利|き}くね！"
+      }
+     ],
+     "labelSv": "omtänksam",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bländad",
@@ -219,6 +342,10 @@
       {
        "sv": "Jag blev bländad av en bil med helljus.",
        "ja": "ハイビームの{車|くるま}に{目|め}がくらみました。"
+      },
+      {
+       "sv": "Bländad av solen såg hon inte cyklisten.",
+       "ja": "{太陽|たいよう}がまぶしくて、{彼女|かのじょ}は{自転車|じてんしゃ}の{人|ひと}が{見|み}えませんでした。"
       }
      ],
      "explanation": {
@@ -232,7 +359,16 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "av ljus"
+     "labelSv": "av ljus",
+     "collocations": [
+      "bli bländad",
+      "bländad av solen",
+      "bländad av helljus"
+     ],
+     "usageNote": {
+      "sv": "Den som är bländad ser dåligt en kort stund. Då kisar man ofta, alltså gör ögonen smala. Ljuskänslig betyder att man alltid störs lätt av ljus, inte bara en gång.",
+      "ja": "「bländad」の{人|ひと}は、しばらくよく{見|み}えません。そのとき、よく「kisa」、つまり{目|め}を{細|ほそ}めます。「ljuskänslig」は、{一度|いちど}だけでなくいつも{光|ひかり}に{弱|よわ}いという{意味|いみ}です。"
+     }
     },
     {
      "id": "s.bländad.2",
@@ -251,7 +387,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ljuskänslig",
@@ -309,7 +449,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ljudkänslig",
@@ -334,6 +478,10 @@
       {
        "sv": "Han är ljudkänslig och arbetar med hörselskydd.",
        "ja": "{彼|かれ}は{音|おと}に{敏感|びんかん}なので、イヤーマフをつけて{仕事|しごと}をします。"
+      },
+      {
+       "sv": "Många ljudkänsliga barn har svårt att vara i stora klassrum.",
+       "ja": "{音|おと}に{敏感|びんかん}な{子|こ}どもの{多|おお}くは、{大|おお}きな{教室|きょうしつ}にいるのが{苦手|にがて}です。"
       }
      ],
      "explanation": {
@@ -346,9 +494,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara ljudkänslig",
+      "ljudkänsliga barn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.överstimulerad",
@@ -373,6 +529,10 @@
       {
        "sv": "Barnet blev överstimulerat på födelsedagskalaset.",
        "ja": "その{子|こ}は{誕生日|たんじょうび}パーティーで{刺激|しげき}を{受|う}けすぎました。"
+      },
+      {
+       "sv": "Efter festen kände han sig helt överstimulerad.",
+       "ja": "パーティーの{後|あと}、{彼|かれ}は{刺激|しげき}を{受|う}けすぎてくたくたでした。"
       }
      ],
      "explanation": {
@@ -385,9 +545,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bli överstimulerad",
+      "känna sig överstimulerad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-för-öronen",
@@ -427,7 +595,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-för-näsan",
@@ -467,7 +639,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.känna-på-sig",
@@ -507,7 +683,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sjätte-sinnet",
@@ -528,6 +708,10 @@
       {
        "sv": "Mamma har sjätte sinnet, hon vet alltid vad jag tänker.",
        "ja": "{母|はは}は{第六感|だいろっかん}があって、いつも{私|わたし}の{考|かんが}えがわかります。"
+      },
+      {
+       "sv": "Hon verkar ha ett sjätte sinne för när något är fel.",
+       "ja": "{彼女|かのじょ}は、{何|なに}かがおかしいときに{気|き}づく{第六感|だいろっかん}を{持|も}っているようです。"
       }
      ],
      "explanation": {
@@ -540,9 +724,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha sjätte sinnet"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.susa",
@@ -582,7 +773,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.knarra",
@@ -611,6 +806,7 @@
        "ja": "{床|ゆか}を{歩|ある}くとギシギシ{鳴|な}ります。"
       }
      ],
+     "labelSv": "ljud",
      "frame": {
       "subject": "Dörren"
      },
@@ -621,8 +817,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.knarra.2",
+     "ja": "（{物事|ものごと}が）ぎくしゃくする",
+     "defSv": "Om något som människor gör tillsammans: inte gå bra.",
+     "defJa": "{人|ひと}が{一緒|いっしょ}にしていることが、うまくいかない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det knarrar mellan grannarna.",
+       "ja": "{隣|となり}の{人|ひと}たちの{関係|かんけい}がぎくしゃくしています。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "usageNote": {
+      "sv": "Man säger ofta att det knarrar i något, till exempel i ett samarbete.",
+      "ja": "「det knarrar i 〜」（〜がぎくしゃくしている）の{形|かたち}でよく{使|つか}います。"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -441,7 +441,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.linjär.2",
@@ -453,11 +454,20 @@
       {
        "sv": "Sambandet mellan tid och pris är linjärt.",
        "ja": "{時間|じかん}と{値段|ねだん}の{関係|かんけい}は{一次|いちじ}の{関係|かんけい}です。"
+      },
+      {
+       "sv": "Om linjen blir böjd är sambandet inte linjärt.",
+       "ja": "{線|せん}が{曲|ま}がるなら、その{関係|かんけい}は{一次|いちじ}の{関係|かんけい}ではありません。"
       }
      ],
      "labelSv": "matematik",
+     "collocations": [
+      "ett linjärt samband",
+      "en linjär funktion",
+      "linjär ökning"
+     ],
      "explanation": {
-      "sv": "I matematiken är ett samband linjärt när grafen blir en rak linje. Det betyder att y ökar eller minskar lika mycket varje gång x ökar med ett. Man talar om linjära samband och linjära funktioner. Om grafen blir böjd är sambandet inte linjärt.",
+      "sv": "I matematiken är ett samband linjärt när grafen blir en rak linje. Det betyder att y ökar eller minskar lika mycket varje gång x ökar med ett. Man talar om linjära samband och linjära funktioner. Om linjen blir böjd är sambandet inte linjärt.",
       "ja": "{数学|すうがく}では、グラフがまっすぐな{線|せん}になる{関係|かんけい}を「linjär」と{言|い}います。x が 1 {増|ふ}えるたびに、y が{同|おな}じだけ{増|ふ}えたり{減|へ}ったりするということです。「linjära samband（{一次|いちじ}の{関係|かんけい}）」「linjära funktioner（{一次関数|いちじかんすう}）」のように{使|つか}います。{反対|はんたい}は「icke-linjär（{非線形|ひせんけい}の）」で、たとえばグラフが{曲|ま}がる{場合|ばあい}です。"
      },
      "tags": [
@@ -466,9 +476,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.linjär.3",
+     "ja": "（テレビが）{番組表|ばんぐみひょう}どおりに{放送|ほうそう}される",
+     "defSv": "Om tv: som visas på bestämda tider, så att man inte själv kan välja när man tittar.",
+     "defJa": "テレビについて：{決|き}まった{時間|じかん}に{放送|ほうそう}され、いつ{見|み}るかを{自分|じぶん}で{選|えら}べない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Allt färre tittar på linjär tv.",
+       "ja": "リアルタイムでテレビ{放送|ほうそう}を{見|み}る{人|ひと}はますます{減|へ}っています。"
+      }
+     ],
+     "labelSv": "tv",
+     "tags": [
+      "medier",
+      "tv"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

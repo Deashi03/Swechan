@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Differentialekvationer",
  "titleJa": "{微分方程式|びぶんほうていしき}",
- "descriptionSv": "Differentialekvationer: förändring, samband, i takt med, temperatur, termometer, rumstemperatur, svalna, avta, bakterie, ögonblick, lösning, uppfylla, proportionell, differentialekvation, riktningsfält, allmän lösning och partikulär lösning.",
- "descriptionJa": "{微分方程式|びぶんほうていしき}：{変化|へんか}、{関係|かんけい}、〜につれて、{温度|おんど}、{温度計|おんどけい}、{室温|しつおん}、{冷|さ}める、おさまる、{細菌|さいきん}、{瞬間|しゅんかん}、（{方程式|ほうていしき}の）{解|かい}、{満|み}たす、{比例|ひれい}した、{微分方程式|びぶんほうていしき}、{方向場|ほうこうば}、{一般解|いっぱんかい}、{特殊解|とくしゅかい}。",
+ "descriptionSv": "Lär dig vad en differentialekvation är, hur ett riktningsfält visar lösningarna och skillnaden mellan allmän och partikulär lösning, med ett exempel om kaffe som svalnar.",
+ "descriptionJa": "{微分方程式|びぶんほうていしき}とは{何|なに}か、{方向場|ほうこうば}が{解|かい}のようすをどう{示|しめ}すか、{一般解|いっぱんかい}と{特殊解|とくしゅかい}の{違|ちが}いを、{冷|さ}めていくコーヒーの{例|れい}で{学|まな}びます。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
@@ -92,7 +92,7 @@
   "paragraphs": [
    "Hiroshi och Elin gör ett projekt i matematik. De ska undersöka hur kaffe svalnar. Elin häller upp en kopp kaffe som är 80 grader, och Hiroshi sätter en termometer i koppen. Rumstemperaturen är 20 grader.",
    "Var femte minut skriver de upp temperaturen. I början sjunker den snabbt, men sedan avtar förändringen. När kaffet är 60 grader varmare än rummet svalnar det mycket snabbare än när det bara är 10 grader varmare.",
-   "Läraren förklarar sambandet: hur snabbt kaffet svalnar är proportionellt mot skillnaden mellan kaffets och rummets temperatur. I varje ögonblick gäller alltså T′ = −k(T − 20). Det är en differentialekvation, eftersom den innehåller både temperaturen T och hur snabbt temperaturen ändras.",
+   "Läraren förklarar sambandet: hur snabbt kaffet svalnar är proportionellt mot skillnaden mellan kaffets och rummets temperatur. I varje ögonblick gäller alltså T′ = −k(T − 20). Det är en differentialekvation, eftersom den innehåller derivatan T′, alltså hur snabbt temperaturen ändras.",
    "Med datorn ritar de ett riktningsfält. Strecken visar att alla kurvor närmar sig 20 grader i takt med att tiden går. Den allmänna lösningen innehåller en konstant C, så den ger en hel familj av kurvor.",
    "Hiroshi och Elin vill ha den partikulära lösningen som passar just deras kaffe, alltså kurvan som börjar på 80 grader. De kontrollerar att funktionen uppfyller ekvationen och jämför lösningen med sina mätningar. – Bakterier som växer kan man beskriva på ett liknande sätt, säger läraren. Men då blir de fler och fler i stället för att närma sig ett värde."
   ],
@@ -136,11 +136,11 @@
      "Den har två lösningar",
      "Den handlar om kaffe",
      "Den har ett minustecken",
-     "Den innehåller både temperaturen och hur snabbt den ändras"
+     "Den innehåller derivatan, alltså hur snabbt temperaturen ändras"
     ],
     "correctIndex": 3,
-    "explanationSv": "… eftersom den innehåller både temperaturen T och hur snabbt temperaturen ändras.",
-    "explanationJa": "{温度|おんど}と、{温度|おんど}の{変化|へんか}の{速|はや}さの{両方|りょうほう}を{含|ふく}むからです。"
+    "explanationSv": "… eftersom den innehåller derivatan T′, alltså hur snabbt temperaturen ändras.",
+    "explanationJa": "{温度|おんど}の{変化|へんか}の{速|はや}さを{表|あらわ}す{導関数|どうかんすう} T′ を{含|ふく}むからです。"
    },
    {
     "kind": "truefalse",
@@ -162,7 +162,18 @@
    }
   ],
   "factSources": [
-   "Att ett föremål svalnar ungefär i proportion till temperaturskillnaden mot omgivningen (Newtons avsvalningslag, T′ = −k(T − T₀)) är en standardmodell i gymnasiets Matematik 5 och i fysik; projektet och siffrorna är påhittade."
+   {
+    "text": "Ett föremål svalnar ungefär i proportion till temperaturskillnaden mot omgivningen: T′ = −k(T − T₀) (Newtons avsvalningslag).",
+    "source": "Encyclopaedia Britannica, uppslaget ”Newton’s law of cooling”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En differentialekvation innehåller en okänd funktion och dess derivator; den allmänna lösningen innehåller en godtycklig konstant.",
+    "source": "Nationalencyklopedin, uppslaget ”differentialekvation”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +184,6 @@
    "Vad kan man använda differentialekvationer till i samhället?",
    "Tycker du att det är lättare att förstå en formel eller en bild, till exempel ett riktningsfält?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.åder",
@@ -62,6 +66,7 @@
        "ja": "{彼|かれ}の{手|て}には{血管|けっかん}が{浮|う}き{出|で}ています。"
       }
      ],
+     "labelSv": "blodkärl",
      "tags": [
       "kropp",
       "organ"
@@ -69,8 +74,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.åder.2",
+     "ja": "（{岩|いわ}の{中|なか}の）{鉱脈|こうみゃく}",
+     "defSv": "En smal rand av metall eller av ett annat ämne inne i berget.",
+     "defJa": "{岩|いわ}の{中|なか}にある、{金属|きんぞく}などの{細|ほそ}い{筋|すじ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "De hittade en åder av guld i berget.",
+       "ja": "{彼|かれ}らは{山|やま}で{金|きん}の{鉱脈|こうみゃく}を{見|み}つけました。"
+      }
+     ],
+     "labelSv": "i berget",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pulsåder",
@@ -96,8 +123,13 @@
       {
        "sv": "Man kan känna pulsådern på halsen.",
        "ja": "{首|くび}の{動脈|どうみゃく}に{触|ふ}れることができます。"
+      },
+      {
+       "sv": "Blodet i pulsådrorna kommer direkt från hjärtat.",
+       "ja": "{動脈|どうみゃく}の{血|ち}は{心臓|しんぞう}から{直接|ちょくせつ}{来|き}ます。"
       }
      ],
+     "labelSv": "blodkärl",
      "explanation": {
       "sv": "En pulsåder går från hjärtat ut till resten av kroppen. Blodet i pulsådrorna är rikt på syre och trycks ut med kraft varje gång hjärtat slår. Därför kan man känna pulsen på ställen där en pulsåder går nära huden, till exempel på handleden och halsen.",
       "ja": "「pulsåder」は、{心臓|しんぞう}から{体|からだ}のほかの{部分|ぶぶん}へ{向|む}かう{血管|けっかん}です。{動脈|どうみゃく}の{血|ち}は{酸素|さんそ}を{多|おお}く{含|ふく}み、{心臓|しんぞう}が{打|う}つたびに{強|つよ}く{押|お}し{出|だ}されます。そのため、{手首|てくび}や{首|くび}など{動脈|どうみゃく}が{皮膚|ひふ}の{近|ちか}くを{通|とお}るところで{脈|みゃく}に{触|ふ}れられます。"
@@ -108,9 +140,40 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "känna pulsådern",
+      "pulsådern på halsen",
+      "en stor pulsåder"
+     ],
+     "usageNote": {
+      "sv": "Blodkärl är ordet för alla rör som blodet går i. En pulsåder för blodet från hjärtat, och en ven för det tillbaka. Åder kan betyda båda, men oftast menar man en ven.",
+      "ja": "「blodkärl」は{血|ち}が{流|なが}れるすべての{管|くだ}を{指|さ}します。「pulsåder」は{心臓|しんぞう}から{血|ち}を{運|はこ}び{出|だ}し、「ven」は{心臓|しんぞう}へ{戻|もど}します。「åder」はどちらにも{使|つか}えますが、ふつうは{静脈|じょうみゃく}を{指|さ}します。"
      }
+    },
+    {
+     "id": "s.pulsåder.2",
+     "ja": "（{町|まち}の）{大動脈|だいどうみゃく}、{幹線道路|かんせんどうろ}",
+     "defSv": "En viktig gata eller väg där mycket trafik går.",
+     "defJa": "{車|くるま}や{人|ひと}がたくさん{通|とお}る、{大切|たいせつ}な{道|みち}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Storgatan är stadens pulsåder.",
+       "ja": "{大通|おおどお}りは{町|まち}の{大動脈|だいどうみゃく}です。"
+      }
+     ],
+     "labelSv": "väg",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ven",
@@ -136,6 +199,10 @@
       {
        "sv": "Läkaren tar blod från en ven i armen.",
        "ja": "{医者|いしゃ}が{腕|うで}の{静脈|じょうみゃく}から{採血|さいけつ}します。"
+      },
+      {
+       "sv": "Venerna syns som blå streck på handleden.",
+       "ja": "{手首|てくび}の{静脈|じょうみゃく}は{青|あお}い{線|せん}のように{見|み}えます。"
       }
      ],
      "explanation": {
@@ -148,9 +215,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ta blod från en ven",
+      "venerna i armen",
+      "blå vener"
+     ],
+     "usageNote": {
+      "sv": "En ven för blodet tillbaka till hjärtat, medan en pulsåder för det ut från hjärtat. Blodkärl är ordet för båda.",
+      "ja": "「ven」は{血|ち}を{心臓|しんぞう}へ{戻|もど}す{血管|けっかん}で、「pulsåder」は{心臓|しんぞう}から{運|はこ}び{出|だ}す{血管|けっかん}です。「blodkärl」は{両方|りょうほう}を{指|さ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.aorta",
@@ -176,6 +256,10 @@
       {
        "sv": "Aortan är ungefär lika tjock som en tumme.",
        "ja": "{大動脈|だいどうみゃく}はだいたい{親指|おやゆび}くらいの{太|ふと}さです。"
+      },
+      {
+       "sv": "Allt blod från hjärtat går ut i aortan.",
+       "ja": "{心臓|しんぞう}から{出|で}る{血|ち}はすべて{大動脈|だいどうみゃく}を{通|とお}ります。"
       }
      ],
      "explanation": {
@@ -188,9 +272,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "aortan",
+      "en vidgad aorta",
+      "pumpas ut i aortan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kranskärl",
@@ -216,6 +309,10 @@
       {
        "sv": "Om ett kranskärl blir stopp kan hjärtat skadas.",
        "ja": "{冠動脈|かんどうみゃく}が{詰|つ}まると{心臓|しんぞう}が{傷|きず}つくことがあります。"
+      },
+      {
+       "sv": "Läkarna öppnade det trånga kranskärlet igen.",
+       "ja": "{医師|いし}たちは{細|ほそ}くなった{冠動脈|かんどうみゃく}をまた{広|ひろ}げました。"
       }
      ],
      "explanation": {
@@ -228,9 +325,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett trångt kranskärl",
+      "kranskärlen runt hjärtat",
+      "vidga ett kranskärl"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förmak",
@@ -256,8 +362,13 @@
       {
        "sv": "Blodet kommer in i förmaket.",
        "ja": "{血|ち}は{心房|しんぼう}に{入|はい}ります。"
+      },
+      {
+       "sv": "Hjärtat har två förmak.",
+       "ja": "{心臓|しんぞう}には{心房|しんぼう}が{二|ふた}つあります。"
       }
      ],
+     "labelSv": "hjärta",
      "explanation": {
       "sv": "Hjärtat har fyra rum: två förmak högst upp och två kammare under dem. Blodet kommer först in i förmaken och trycks sedan ner i kamrarna. Ordet förmak betyder egentligen ett rum som man går igenom före ett annat rum. Man hör ordet i biologi och om sjukdomar i hjärtat.",
       "ja": "{心臓|しんぞう}には{四|よっ}つの{部屋|へや}があります。{上|うえ}に{二|ふた}つの「förmak（{心房|しんぼう}）」、その{下|した}に{二|ふた}つの「kammare（{心室|しんしつ}）」です。{血|ち}はまず{心房|しんぼう}に{入|はい}り、それから{心室|しんしつ}へ{押|お}し{出|だ}されます。「förmak」はもともと、{別|べつ}の{部屋|へや}の{前|まえ}に{通|とお}る{部屋|へや}という{意味|いみ}です。{生物|せいぶつ}や{心臓|しんぞう}の{病気|びょうき}の{話|はなし}で{聞|き}きます。"
@@ -268,9 +379,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vänster förmak",
+      "höger förmak",
+      "förmaksflimmer"
+     ]
+    },
+    {
+     "id": "s.förmak.2",
+     "ja": "{控|ひか}えの{間|ま}",
+     "defSv": "Ett rum som man går igenom innan man kommer in i ett finare rum.",
+     "defJa": "{立派|りっぱ}な{部屋|へや}に{入|はい}る{前|まえ}に{通|とお}る{部屋|へや}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Gästerna fick vänta i förmaket.",
+       "ja": "{客|きゃく}たちは{控|ひか}えの{間|ま}で{待|ま}たされました。"
+      }
+     ],
+     "labelSv": "rum",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kammare",
@@ -296,6 +434,10 @@
       {
        "sv": "Vänster kammare pumpar ut blodet i kroppen.",
        "ja": "{左心室|さしんしつ}が{血|ち}を{全身|ぜんしん}に{送|おく}り{出|だ}します。"
+      },
+      {
+       "sv": "Hjärtats kamrar drar ihop sig när hjärtat slår.",
+       "ja": "{心臓|しんぞう}が{打|う}つとき、{心室|しんしつ}が{縮|ちぢ}みます。"
       }
      ],
      "labelSv": "hjärta",
@@ -309,7 +451,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vänster kammare",
+      "höger kammare",
+      "hjärtats kamrar"
+     ]
     },
     {
      "id": "s.kammare.2",
@@ -393,6 +540,10 @@
       {
        "sv": "Han har fått en ny hjärtklaff.",
        "ja": "{彼|かれ}は{新|あたら}しい{心臓弁|しんぞうべん}を{入|い}れました。"
+      },
+      {
+       "sv": "Läkaren hörde att en av hjärtklaffarna inte stängde ordentligt.",
+       "ja": "{医師|いし}は、{心臓弁|しんぞうべん}の{一|ひと}つがきちんと{閉|し}まっていない{音|おと}に{気|き}づきました。"
       }
      ],
      "explanation": {
@@ -405,9 +556,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "byta hjärtklaff",
+      "en läckande hjärtklaff",
+      "hjärtklaffarna stänger sig"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärtslag",
@@ -435,6 +595,7 @@
        "ja": "{心臓|しんぞう}は1{分間|ぷんかん}におよそ70{回|かい}{拍動|はくどう}します。"
       }
      ],
+     "labelSv": "hjärtat slår",
      "tags": [
       "kropp",
       "organ"
@@ -442,8 +603,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.hjärtslag.2",
+     "ja": "（{突然|とつぜん}の）{心臓発作|しんぞうほっさ}",
+     "defSv": "En plötslig sjukdom i hjärtat som gör att man dör. Ordet är lite gammaldags.",
+     "defJa": "{心臓|しんぞう}が{突然|とつぜん}{止|と}まって{死|し}んでしまう{病気|びょうき}。{少|すこ}し{古|ふる}い{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Farfar dog av ett hjärtslag.",
+       "ja": "{祖父|そふ}は{心臓発作|しんぞうほっさ}で{亡|な}くなりました。"
+      }
+     ],
+     "labelSv": "plötslig död",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärtattack",
@@ -479,7 +662,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hjärtinfarkt",
@@ -505,6 +692,10 @@
       {
        "sv": "Hjärtinfarkt är en vanlig dödsorsak.",
        "ja": "{心筋梗塞|しんきんこうそく}はよくある{死因|しいん}です。"
+      },
+      {
+       "sv": "Hon fick en hjärtinfarkt men klarade sig tack vare snabb hjälp.",
+       "ja": "{彼女|かのじょ}は{心筋梗塞|しんきんこうそく}を{起|お}こしましたが、すぐに{助|たす}けが{来|き}たので{助|たす}かりました。"
       }
      ],
      "explanation": {
@@ -517,9 +708,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en hjärtinfarkt",
+      "drabbas av hjärtinfarkt",
+      "överleva en hjärtinfarkt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.blodpropp",
@@ -545,6 +745,10 @@
       {
        "sv": "Att sitta still länge kan ge blodpropp i benen.",
        "ja": "{長|なが}くじっと{座|すわ}っていると{脚|あし}に{血栓|けっせん}ができることがあります。"
+      },
+      {
+       "sv": "Efter operationen fick han en blodpropp i benet.",
+       "ja": "{手術|しゅじゅつ}の{後|あと}、{彼|かれ}は{脚|あし}に{血栓|けっせん}ができました。"
       }
      ],
      "explanation": {
@@ -557,9 +761,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en blodpropp",
+      "en blodpropp i benet",
+      "medicin mot blodpropp"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.åderförkalkning",
@@ -585,6 +798,10 @@
       {
        "sv": "Rökning ökar risken för åderförkalkning.",
        "ja": "{喫煙|きつえん}は{動脈硬化|どうみゃくこうか}のリスクを{高|たか}めます。"
+      },
+      {
+       "sv": "Åderförkalkning märks ofta inte förrän efter många år.",
+       "ja": "{動脈硬化|どうみゃくこうか}は、{何年|なんねん}もたってから{気|き}づくことが{多|おお}いです。"
       }
      ],
      "explanation": {
@@ -597,9 +814,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få åderförkalkning",
+      "minska risken för åderförkalkning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.pacemaker",
@@ -625,8 +850,13 @@
       {
        "sv": "Mormor har fått en pacemaker.",
        "ja": "おばあちゃんはペースメーカーを{入|い}れました。"
+      },
+      {
+       "sv": "Läkarna opererade in en pacemaker under huden.",
+       "ja": "{医師|いし}たちは{皮膚|ひふ}の{下|した}にペースメーカーを{埋|う}め{込|こ}みました。"
       }
      ],
+     "labelSv": "apparat",
      "explanation": {
       "sv": "En pacemaker är en liten apparat med ett batteri som läkare sätter in under huden, nära hjärtat. Den skickar små signaler som får hjärtat att slå när det själv slår för långsamt eller inte jämnt. Den som har pacemaker ska berätta det i säkerhetskontrollen på flygplatsen. Ordet kommer från engelskan.",
       "ja": "「pacemaker」は、{医者|いしゃ}が{心臓|しんぞう}の{近|ちか}くの{皮膚|ひふ}の{下|した}に{入|い}れる、{電池|でんち}つきの{小|ちい}さな{装置|そうち}です。{心臓|しんぞう}が{自分|じぶん}で{打|う}つのが{遅|おそ}すぎたり{不規則|ふきそく}だったりするとき、{小|ちい}さな{信号|しんごう}を{送|おく}って{打|う}たせます。ペースメーカーを{入|い}れている{人|ひと}は、{空港|くうこう}の{保安|ほあん}{検査|けんさ}でそれを{伝|つた}えます。{英語|えいご}から{来|き}た{言葉|ことば}です。"
@@ -637,9 +867,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få en pacemaker",
+      "operera in en pacemaker",
+      "ha pacemaker"
+     ]
+    },
+    {
+     "id": "s.pacemaker.2",
+     "ja": "（{陸上|りくじょう}の）ペースメーカー",
+     "defSv": "En person som springer först i början av ett lopp och håller jämn fart för de andra.",
+     "defJa": "レースの{初|はじ}めに{先頭|せんとう}を{走|はし}り、ほかの{選手|せんしゅ}のために{同|おな}じ{速|はや}さを{保|たも}つランナー。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Två pacemakers sprang först de första tjugo kilometerna.",
+       "ja": "{最初|さいしょ}の20キロは、{二人|ふたり}のペースメーカーが{先頭|せんとう}を{走|はし}りました。"
+      }
+     ],
+     "labelSv": "löpning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

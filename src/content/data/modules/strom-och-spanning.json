@@ -1,11 +1,11 @@
 {
  "id": "m.strom-och-spanning",
- "contentVersion": 9,
+ "contentVersion": 11,
  "updatedAt": "2026-12-03",
  "titleSv": "Ström och spänning",
  "titleJa": "{電流|でんりゅう}と{電圧|でんあつ}",
- "descriptionSv": "Ström och spänning: batteri, pluspol, minuspol, ström, uttag, stickkontakt, spänning, växelström, likström, laddare, powerbank, kraftledning, elnät, strömavbrott, mätare och effekt.",
- "descriptionJa": "{電流|でんりゅう}と{電圧|でんあつ}：{電池|でんち}、プラス{極|きょく}、マイナス{極|きょく}、{電流|でんりゅう}、コンセント、プラグ、{電圧|でんあつ}、{交流|こうりゅう}、{直流|ちょくりゅう}、{充電器|じゅうでんき}、モバイルバッテリー、{送電線|そうでんせん}、{送電網|そうでんもう}、{停電|ていでん}、メーター、{仕事率|しごとりつ}。",
+ "descriptionSv": "Lär dig skillnaden mellan ström och spänning, mellan likström från batterier och växelström i vägguttaget, och hur elen kommer hem till dig genom elnätet.",
+ "descriptionJa": "{電流|でんりゅう}と{電圧|でんあつ}の{違|ちが}い、{電池|でんち}の{直流|ちょくりゅう}とコンセントの{交流|こうりゅう}の{違|ちが}い、そして{電気|でんき}が{送電網|そうでんもう}を{通|とお}ってどのように{家|いえ}まで{届|とど}くのかを{学|まな}びます。",
  "categoryId": "R06-A03-T04",
  "tags": [
   "fysik",
@@ -158,8 +158,18 @@
    }
   ],
   "factSources": [
-   "Batterier ger likström; vägguttag i Sverige ger växelström med spänningen 230 volt.",
-   "Elektronerna rör sig från minuspolen till pluspolen; strömmens riktning räknas av tradition från plus till minus."
+   {
+    "text": "Batterier ger likström; vägguttag i Sverige ger växelström med spänningen 230 volt och frekvensen 50 hertz.",
+    "source": "Elsäkerhetsverket; Svenska kraftnät",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Elektronerna rör sig från minuspolen till pluspolen; strömmens riktning räknas av tradition från plus till minus.",
+    "source": "Nationalencyklopedin, uppslaget ”elektrisk ström”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -170,5 +180,6 @@
    "Vilka apparater hemma använder mest el, tror du?",
    "Hur många laddare har du hemma?"
   ]
- }
+ },
+ "standard": 2
 }

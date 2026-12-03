@@ -8,7 +8,7 @@
  * definitionsmängd/värdemängd, öka/minska, högsta/lägsta värde) share one layout where only the marked
  * part differs. Digits, maths signs and the variable names x and y only; no words, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { HL, T, mini } from './people';
 import { greyed } from './blindFix';
 import { clock } from './time';
@@ -90,7 +90,7 @@ const crowd = (counts: number[], up: boolean) => {
   const xs = up ? [14, 48, 92] : [28, 72, 106], out: Svg[] = [];
   const spots: Record<number, [number, number][]> = { 1: [[0, 0]], 3: [[-13, 0], [0, 0], [13, 0]], 5: [[-8, -17], [8, -17], [-15, 0], [0, 0], [15, 0]] };
   counts.forEach((n, gi) => spots[n]!.forEach(([dx, dy], i) => out.push(g(`translate(${xs[gi]! + dx} ${100 + dy}) scale(0.78)`, mini(0, 0, [C.orange, BLUE, GREEN, C.purple, C.yellow][i % 5]!)))));
-  return all(line('M4 112 L116 112', C.grey2, 2), ...out, up ? arrow(12, 58, 104, 22, HL, 4) : arrow(12, 22, 104, 58, HL, 4));
+  return all(line('M4 112 L116 112', C.grey2, 2), ...out, waIn(up ? 'b6a01-oka' : 'b6a01-minska', -14, up ? 5 : -5, up ? arrow(12, 58, 104, 22, HL, 4) : arrow(12, 22, 104, 58, HL, 4)));
 };
 const hillPic = (top: boolean) => {
   const c = top ? 'M22 90 C46 90 48 22 64 22 C80 22 84 90 106 90' : 'M22 26 C46 26 48 92 64 92 C80 92 84 26 106 26';
@@ -209,7 +209,7 @@ export const FUNCTION_MOTIFS: Record<string, Svg> = {
   'funk.kurva': all(q1({ labels: false }), greyed(line(`M${P(0, 1)[0]} ${P(0, 1)[1]} L${P(7, 5)[0]} ${P(7, 5)[1]}`, C.grey, 1.6, '4 3')), path('M22 86 C36 20 56 18 66 52 S92 92 106 30', 'none', HL, 3.6)),
   'funk.tidsaxel': all(grid(22, 14, 106, 74, 12), arrow(22, 80, 22, 8, C.grey, 2), arrow(14, 74, 114, 74, HL, 4), line([30, 62, 94].map((x) => `M${x} 70 L${x} 78`).join(' '), HL, 2.4),
     clock(30, 96, 9, 8, 0), clock(62, 96, 9, 12, 0), clock(94, 96, 9, 4, 0), greyed(path('M22 60 C40 54 60 40 100 30', 'none', C.grey, 2))),
-  'funk.plana-ut': all(q1({ labels: false }), path('M22 96 C34 50 48 32 66 28', 'none', C.ink, 2.6), line('M66 28 L108 27', HL, 4), arrow(70, 42, 104, 42, HL, 2.4), arrow(104, 42, 70, 42, HL, 2.4), greyed(line('M66 28 L96 4', C.grey, 1.4, '3 3'))),
+  'funk.plana-ut': all(q1({ labels: false }), path('M22 96 C34 50 48 32 66 28', 'none', C.ink, 2.6), waIn('b6a01-plana', -14, 0, line('M66 28 L108 27', HL, 4), arrow(70, 42, 104, 42, HL, 2.4), arrow(104, 42, 70, 42, HL, 2.4)), greyed(line('M66 28 L96 4', C.grey, 1.4, '3 3'))),
   'funk.högsta-värde': hillPic(true),
   'funk.lägsta-värde': hillPic(false),
   'funk.förlopp': all(...[[30, 30, 'ok'], [90, 30, 'sick'], [90, 88, 'fever'], [30, 88, 'ok2']].map(([x, y, m]) => all(rect((x as number) - 26, (y as number) - 24, 52, 48, C.white, 6, C.grey2, 1.2),

@@ -22,9 +22,17 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Den betingade sannolikheten för regn är större när det är molnigt.",
-       "ja": "{曇|くも}っているときは、{雨|あめ}が{降|ふ}る{条件付|じょうけんつ}き{確率|かくりつ}が{大|おお}きくなります。"
+       "sv": "Sannolikheten för regn är 20 procent, men den betingade sannolikheten för regn när det är molnigt är 50 procent.",
+       "ja": "{雨|あめ}の{確率|かくりつ}は20パーセントですが、{曇|くも}っているときの{雨|あめ}の{条件付|じょうけんつ}き{確率|かくりつ}は50パーセントです。"
+      },
+      {
+       "sv": "Betingade sannolikheter är viktiga när läkare tolkar provsvar.",
+       "ja": "{医師|いし}が{検査結果|けんさけっか}を{読|よ}み{取|と}るとき、{条件付|じょうけんつ}き{確率|かくりつ}は{大切|たいせつ}です。"
       }
+     ],
+     "collocations": [
+      "den betingade sannolikheten för A givet B",
+      "räkna ut en betingad sannolikhet"
      ],
      "explanation": {
       "sv": "Betingad sannolikhet betyder att man räknar sannolikheten med ny information. Man tittar bara på de fall där det man vet är sant. Om man vet att en tärning visar ett jämnt tal (2, 4 eller 6) är sannolikheten för en sexa en tredjedel, inte en sjättedel. Man skriver P(A | B) och läser: sannolikheten för A om man vet att B har hänt.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.träddiagram",
@@ -64,7 +76,15 @@
       {
        "sv": "Rita ett träddiagram för två kast med ett mynt.",
        "ja": "コインを2{回|かい}{投|な}げるときの{樹形図|じゅけいず}をかきなさい。"
+      },
+      {
+       "sv": "I träddiagrammet ser man att det finns fyra möjliga vägar.",
+       "ja": "{樹形図|じゅけいず}を{見|み}ると、4{通|とお}りの{道|みち}があることがわかります。"
       }
+     ],
+     "collocations": [
+      "rita ett träddiagram",
+      "grenarna i ett träddiagram"
      ],
      "explanation": {
       "sv": "Ett träddiagram börjar i en punkt och delar sig i grenar, en för varje utfall. Efter varje gren kommer nya grenar för nästa steg. Man skriver sannolikheten på varje gren. För att få sannolikheten för en hel väg tar man sannolikheterna längs vägen gånger varandra.",
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snabbtest",
@@ -114,7 +138,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.falskt-positiv",
@@ -139,7 +167,15 @@
       {
        "sv": "Ungefär fem procent av svaren var falskt positiva.",
        "ja": "{結果|けっか}のおよそ5パーセントが{偽陽性|ぎようせい}でした。"
+      },
+      {
+       "sv": "Testet var falskt positivt, och han var inte alls sjuk.",
+       "ja": "その{検査|けんさ}は{偽陽性|ぎようせい}で、{彼|かれ}はまったく{病気|びょうき}ではありませんでした。"
       }
+     ],
+     "collocations": [
+      "ett falskt positivt svar",
+      "falskt positiva provsvar"
      ],
      "explanation": {
       "sv": "Ett falskt positivt svar betyder att testet säger ja, men att det egentligen är nej. Testet visar till exempel att man har en infektion, fast man är frisk. Inga tester är helt säkra. När en sjukdom är sällsynt kan många av de positiva svaren vara falskt positiva, och därför gör man ofta ett nytt prov.",
@@ -153,7 +189,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fyrfältstabell",
@@ -179,7 +219,15 @@
       {
        "sv": "I fyrfältstabellen ser man hur många som var sjuka och hade ett positivt test.",
        "ja": "{四分割表|よんぶんかつひょう}を{見|み}ると、{病気|びょうき}で{検査|けんさ}が{陽性|ようせい}だった{人|ひと}が{何人|なんにん}いるかがわかります。"
+      },
+      {
+       "sv": "Hon ställde upp resultaten i en fyrfältstabell.",
+       "ja": "{彼女|かのじょ}は{結果|けっか}を{四分割表|よんぶんかつひょう}にまとめました。"
       }
+     ],
+     "collocations": [
+      "ställa upp en fyrfältstabell",
+      "rutorna i en fyrfältstabell"
      ],
      "explanation": {
       "sv": "En fyrfältstabell har fyra rutor. Raderna kan till exempel vara sjuk och frisk, och kolumnerna positivt och negativt test. I varje ruta skriver man hur många personer som hör dit. Med tabellen är det lätt att räkna ut betingade sannolikheter, eftersom man kan läsa av en rad eller en kolumn i taget.",
@@ -193,7 +241,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

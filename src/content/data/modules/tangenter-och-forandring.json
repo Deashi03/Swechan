@@ -1,11 +1,11 @@
 {
  "id": "m.tangenter-och-forandring",
- "contentVersion": 5,
- "updatedAt": "2026-11-22",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-02",
  "titleSv": "Tangenter och förändring",
  "titleJa": "{接線|せっせん}と{変化|へんか}",
- "descriptionSv": "Tangenter och förändring: kurva, fallande, gradvis, plana ut, vågrät, tangent, nudda, tangeringspunkt, lutning, derivata, vinkelrät, normal, räta linjens ekvation, k-värde, förutsäga, stigande och skärningspunkt.",
- "descriptionJa": "{接線|せっせん}と{変化|へんか}：{曲線|きょくせん}、{右下|みぎさ}がりの、だんだん、{横|よこ}ばいになる、{水平|すいへい}な、{接線|せっせん}、{軽|かる}く{触|ふ}れる、{接点|せってん}、{傾|かたむ}き、{微分係数|びぶんけいすう}、{垂直|すいちょく}な、{法線|ほうせん}、{直線|ちょくせん}の{式|しき}、k の{値|あたい}、{予測|よそく}する、{右上|みぎあ}がりの、{交点|こうてん}。",
+ "descriptionSv": "Lär dig beskriva hur en kurva förändras med tangenter och normaler, och hur man skriver tangentens ekvation med derivatan som k-värde.",
+ "descriptionJa": "{接線|せっせん}と{法線|ほうせん}を{使|つか}って{曲線|きょくせん}の{変化|へんか}を{説明|せつめい}し、{微分係数|びぶんけいすう}を k の{値|あたい}として{接線|せっせん}の{式|しき}を{書|か}く{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
@@ -91,7 +91,7 @@
   "titleSv": "Skidor och tangenter",
   "paragraphs": [
    "Jonas åker skidor. Backen ser ut som en kurva i ett koordinatsystem. Den är fallande hela vägen men blir gradvis mindre brant. Den planar ut längst ner och blir nästan vågrät.",
-   "I varje punkt åker Jonas i samma riktning som tangenten. Tangenten nuddar kurvan i en enda punkt, tangeringspunkten. Tangentens lutning är derivatan i den punkten. Högt upp är derivatan −1, längre ner bara −0,2.",
+   "I varje punkt åker Jonas i samma riktning som tangenten. Tangenten nuddar kurvan i en punkt, tangeringspunkten. Tangentens lutning är derivatan i den punkten. Högt upp är derivatan −1, längre ner bara −0,2.",
    "Den linje som är vinkelrät mot tangenten i tangeringspunkten kallas normalen. När Jonas står i backen, trycker snön på skidorna i normalens riktning.",
    "Med räta linjens ekvation kan man skriva upp tangentens ekvation. K-värdet är derivatan i tangeringspunkten. Tangenten kan användas för att förutsäga hur kurvan går en liten bit till. Det fungerar bra nära punkten, men sämre längre bort.",
    "Nedanför backen börjar en stigande väg upp mot stugan. Där backen och vägen möts finns en skärningspunkt mellan de två kurvorna. – Matematik är roligare på snö, säger Jonas."
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Påhittad backe; talen för derivatan är exempel.",
-   "Tangentens k-värde är derivatan i tangeringspunkten; normalens k-värde är −1/k. Normalkraften från underlaget verkar vinkelrätt mot underlaget (förenklad fysik)."
+   {
+    "text": "Tangentens k-värde är derivatan i tangeringspunkten, och normalen har k-värdet −1/k.",
+    "source": "Nationalencyklopedin, uppslagen ”tangent” och ”normal”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Normalkraften från ett underlag verkar vinkelrätt mot underlaget.",
+    "source": "Nationalencyklopedin, uppslaget ”normalkraft”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "När har du försökt förutsäga hur något ska utvecklas?",
    "Vad är skillnaden mellan en tangent och en normal?"
   ]
- }
+ },
+ "standard": 2
 }

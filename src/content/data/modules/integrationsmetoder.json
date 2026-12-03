@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Integrationsmetoder",
  "titleJa": "{積分|せきぶん}の{方法|ほうほう}",
- "descriptionSv": "Integrationsmetoder: metod, faktor, produkt, parentes, skriva om, förenkla, knep, pröva sig fram, slarvfel, steg för steg, bråk, formelsamling, sinus, cosinus, substitution och partiell integration.",
- "descriptionJa": "{積分|せきぶん}の{方法|ほうほう}：{方法|ほうほう}、{因数|いんすう}、{積|せき}、かっこ、{書|か}き{直|なお}す、（{式|しき}を）{簡単|かんたん}にする、こつ、{試行錯誤|しこうさくご}する、ケアレスミス、{一歩|いっぽ}ずつ、{分数|ぶんすう}、{公式集|こうしきしゅう}、サイン、コサイン、{置換積分|ちかんせきぶん}、{部分積分|ぶぶんせきぶん}。",
+ "descriptionSv": "Lär dig integrera med substitution och partiell integration, skriva om uttryck innan du börjar och undvika vanliga slarvfel.",
+ "descriptionJa": "{置換積分|ちかんせきぶん}と{部分積分|ぶぶんせきぶん}による{積分|せきぶん}のしかた、{始|はじ}める{前|まえ}に{式|しき}を{書|か}き{直|なお}すこと、よくあるケアレスミスを{避|さ}けることを{学|まな}びます。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
@@ -86,7 +86,7 @@
  "reading": {
   "titleSv": "Flera vägar till svaret",
   "paragraphs": [
-   "Aiko pluggar till ett prov i matematik på universitetet. Hon har en formelsamling, men den hjälper inte alltid. – Att integrera är svårare än att derivera, säger hennes kompis Erik. Det finns ingen regel som alltid fungerar. Man behöver flera olika metoder.",
+   "Aiko pluggar till ett prov i matematik på universitetet. Hon har en formelsamling, men den hjälper inte alltid. – Att integrera är svårare än att derivera, säger hennes man Erik, som är lärare. Det finns ingen regel som alltid fungerar. Man behöver flera olika metoder.",
    "Den första uppgiften är att integrera cosinus x. Den kan Aiko direkt: svaret är sinus x + C. Den andra är svårare: 2x gånger (x² + 1) i kvadrat. Erik visar ett knep som heter substitution. Han kallar det som står i parentesen för u. Då blir uppgiften u i kvadrat, och den är lätt att integrera.",
    "Den tredje uppgiften är x gånger sinus x. Det är en produkt av två faktorer, och då kan man använda partiell integration. Aiko prövar sig fram. Först väljer hon fel faktor, och uttrycket blir längre i stället för kortare. Sedan byter hon och lyckas.",
    "– Gör det steg för steg, säger Erik. Och skriv om uttrycket innan du börjar. Ibland kan man förenkla ett bråk eller ta bort en parentes, och då blir integralen mycket lättare. Det är inte alltid den första metoden som är den bästa.",
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "Primitiva funktioner till sinus och cosinus (∫ cos x = sin x + C, ∫ sin x = −cos x + C), substitution och partiell integration ingår i gymnasiets Matematik 4 och i inledande högskolekurser; personerna är påhittade."
+   {
+    "text": "En primitiv funktion till cos x är sin x + C, och en primitiv funktion till sin x är −cos x + C.",
+    "source": "Nationalencyklopedin, uppslaget ”primitiv funktion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Substitution och partiell integration är två standardmetoder för att beräkna integraler; partiell integration bygger på produktregeln för derivator.",
+    "source": "Nationalencyklopedin, uppslaget ”integral”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Vilka slarvfel gör du oftast, i matematik eller i svenska?",
    "Får man ha en formelsamling på prov där du har studerat?"
   ]
- }
+ },
+ "standard": 2
 }

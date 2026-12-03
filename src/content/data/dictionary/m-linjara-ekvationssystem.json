@@ -24,7 +24,15 @@
       {
        "sv": "Ekvationssystemet x + y = 10 och x − y = 2 har lösningen x = 6, y = 4.",
        "ja": "{連立方程式|れんりつほうていしき}x + y = 10、x − y = 2の{解|かい}は、x = 6、y = 4です。"
+      },
+      {
+       "sv": "Sådana problem är lättast att lösa med ett ekvationssystem.",
+       "ja": "そのような{問題|もんだい}は、{連立方程式|れんりつほうていしき}を{使|つか}うといちばん{簡単|かんたん}に{解|と}けます。"
       }
+     ],
+     "collocations": [
+      "lösa ett ekvationssystem",
+      "ett ekvationssystem med två obekanta"
      ],
      "explanation": {
       "sv": "Ett ekvationssystem består av två eller flera ekvationer som hör ihop. Man söker värden på de obekanta som stämmer i alla ekvationerna på en gång. Ofta skriver man ekvationerna under varandra. Med två obekanta behöver man i regel två ekvationer.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.substitutionsmetod",
@@ -64,7 +76,15 @@
       {
        "sv": "Med substitutionsmetoden skriver man först y = 10 − x och sätter sedan in det i den andra ekvationen.",
        "ja": "{代入法|だいにゅうほう}では、まずy = 10 − xと{書|か}き、それをもう{一方|いっぽう}の{方程式|ほうていしき}に{代入|だいにゅう}します。"
+      },
+      {
+       "sv": "Substitutionsmetoden passar bra när en obekant redan står ensam i en ekvation.",
+       "ja": "{代入法|だいにゅうほう}は、{一|ひと}つの{未知数|みちすう}がすでに{方程式|ほうていしき}の{片側|かたがわ}に{一|ひと}つだけあるときに{向|む}いています。"
       }
+     ],
+     "collocations": [
+      "lösa med substitutionsmetoden",
+      "använda substitutionsmetoden"
      ],
      "explanation": {
       "sv": "I substitutionsmetoden löser man först ut en obekant, till exempel y = 10 − x. Sedan sätter man in det uttrycket i stället för y i den andra ekvationen. Då får man en vanlig ekvation med bara x, som är lätt att lösa.",
@@ -78,7 +98,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.eliminera",
@@ -99,14 +123,23 @@
     {
      "id": "s.eliminera.1",
      "ja": "{消去|しょうきょ}する、{取|と}り{除|のぞ}く",
-     "defSv": "Få bort en obekant ur en ekvation, eller ta bort något helt.",
-     "defJa": "{方程式|ほうていしき}から{未知数|みちすう}を{消|け}す。または、{何|なに}かを{完全|かんぜん}に{取|と}り{除|のぞ}く。",
+     "defSv": "Räkna så att en obekant försvinner ur en ekvation.",
+     "defJa": "{計算|けいさん}して、{方程式|ほうていしき}から{未知数|みちすう}を{消|け}す。",
      "concept": false,
      "examples": [
       {
        "sv": "När man adderar ekvationerna elimineras y.",
        "ja": "{方程式|ほうていしき}を{足|た}すと、yが{消去|しょうきょ}されます。"
+      },
+      {
+       "sv": "Först eliminerade hon x, sedan räknade hon ut y.",
+       "ja": "{彼女|かのじょ}はまずxを{消去|しょうきょ}し、それからyを{計算|けいさん}しました。"
       }
+     ],
+     "labelSv": "i matematik",
+     "collocations": [
+      "eliminera en obekant",
+      "eliminera x"
      ],
      "explanation": {
       "sv": "Att eliminera en obekant betyder att man räknar så att den försvinner. Om den ena ekvationen innehåller +y och den andra −y, försvinner y när man adderar dem. Ordet används också utanför matematiken, till exempel om att eliminera en risk eller ett problem.",
@@ -122,9 +155,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.eliminera.2",
+     "ja": "（{完全|かんぜん}に）{取|と}り{除|のぞ}く、なくす",
+     "defSv": "Ta bort något helt, till exempel en risk eller ett fel.",
+     "defJa": "リスクや{間違|まちが}いなどを、{完全|かんぜん}に{取|と}り{除|のぞ}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Med en bättre plan kan vi eliminera de flesta riskerna.",
+       "ja": "もっとよい{計画|けいかく}があれば、ほとんどのリスクをなくすことができます。"
+      }
+     ],
+     "labelSv": "ta bort helt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.additionsmetod",
@@ -150,7 +207,15 @@
       {
        "sv": "Med additionsmetoden adderar man x + y = 10 och x − y = 2 och får 2x = 12.",
        "ja": "{加減法|かげんほう}では、x + y = 10とx − y = 2を{足|た}して2x = 12を{得|え}ます。"
+      },
+      {
+       "sv": "Additionsmetoden går snabbt när en obekant har motsatta tecken i de två ekvationerna.",
+       "ja": "{加減法|かげんほう}は、ある{未知数|みちすう}の{符号|ふごう}が{二|ふた}つの{方程式|ほうていしき}で{反対|はんたい}のときに、{早|はや}く{解|と}けます。"
       }
+     ],
+     "collocations": [
+      "lösa med additionsmetoden",
+      "additionsmetoden eller substitutionsmetoden"
      ],
      "explanation": {
       "sv": "I additionsmetoden lägger man ihop två ekvationer, vänsterled med vänsterled och högerled med högerled. Om en obekant har motsatta tecken i ekvationerna elimineras den. Ibland måste man först räkna en av ekvationerna gånger ett tal för att det ska gå.",
@@ -164,7 +229,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sakna-lösning",
@@ -191,7 +260,15 @@
       {
        "sv": "Systemet x + y = 3 och x + y = 5 saknar lösning.",
        "ja": "{連立方程式|れんりつほうていしき}x + y = 3、x + y = 5には{解|かい}がありません。"
+      },
+      {
+       "sv": "Ekvationen x + 1 = x saknar lösning.",
+       "ja": "{方程式|ほうていしき}x + 1 = xには{解|かい}がありません。"
       }
+     ],
+     "collocations": [
+      "ekvationen saknar lösning",
+      "systemet saknar lösning"
      ],
      "explanation": {
       "sv": "Ett ekvationssystem saknar lösning om ekvationerna säger emot varandra. x + y kan inte vara både 3 och 5. Om man ritar de två ekvationerna som linjer blir de parallella, så de har ingen skärningspunkt.",
@@ -208,7 +285,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.oändligt-många-lösningar",
@@ -229,7 +310,15 @@
       {
        "sv": "Systemet x + y = 3 och 2x + 2y = 6 har oändligt många lösningar.",
        "ja": "{連立方程式|れんりつほうていしき}x + y = 3、2x + 2y = 6には{無数|むすう}の{解|かい}があります。"
+      },
+      {
+       "sv": "Ekvationen 2x + 2 = 2(x + 1) har oändligt många lösningar.",
+       "ja": "{方程式|ほうていしき}2x + 2 = 2(x + 1)には{無数|むすう}の{解|かい}があります。"
       }
+     ],
+     "collocations": [
+      "ha oändligt många lösningar",
+      "ett system med oändligt många lösningar"
      ],
      "explanation": {
       "sv": "Om den ena ekvationen bara är den andra gånger ett tal, säger de samma sak. Då stämmer varje punkt på linjen, och systemet har oändligt många lösningar. I en bild ligger de två linjerna precis på varandra. Ett ekvationssystem har alltså antingen en lösning, ingen lösning eller oändligt många lösningar.",
@@ -243,7 +332,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

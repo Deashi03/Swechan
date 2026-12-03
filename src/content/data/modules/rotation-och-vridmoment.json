@@ -1,11 +1,11 @@
 {
  "id": "m.rotation-och-vridmoment",
- "contentVersion": 7,
- "updatedAt": "2026-12-02",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-03",
  "titleSv": "Rotation och vridmoment",
  "titleJa": "{回転|かいてん}とトルク",
- "descriptionSv": "Rotation och vridmoment: rotation, rotationsaxel, mutter, skiftnyckel, dra åt, vridmoment, kugghjul, varv, varvtal, gångjärn, hävstång, gungbräda, balans, tyngdpunkt, karusell, centrifugalkraft och centripetalkraft.",
- "descriptionJa": "{回転|かいてん}とトルク：{回転|かいてん}、{回転軸|かいてんじく}、ナット、モンキーレンチ、{締|し}める、トルク、{歯車|はぐるま}、{一周|いっしゅう}、{回転数|かいてんすう}、{蝶番|ちょうつがい}、てこ、シーソー、バランス、{重心|じゅうしん}、メリーゴーラウンド、{遠心力|えんしんりょく}、{向心力|こうしんりょく}。",
+ "descriptionSv": "Lär dig hur saker som snurrar fungerar: varför en lång skiftnyckel och en hävstång gör jobbet lättare, hur kugghjul ändrar varvtalet och skillnaden mellan centripetalkraft och centrifugalkraft.",
+ "descriptionJa": "{回|まわ}るもののしくみを{学|まな}びます。{長|なが}いレンチやてこを{使|つか}うと{作業|さぎょう}が{楽|らく}になる{理由|りゆう}、{歯車|はぐるま}が{回転数|かいてんすう}を{変|か}えるしくみ、{向心力|こうしんりょく}と{遠心力|えんしんりょく}の{違|ちが}いがわかります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -93,7 +93,7 @@
    "Sofia har en liten cykelverkstad. En morgon kommer en kund med ett hjul som inte snurrar fint. Hjulets rotation är ojämn, och det låter konstigt. Sofia tittar på mitten av hjulet, där rotationsaxeln går.",
    "Muttern på axeln sitter löst. Sofia tar en skiftnyckel och drar åt den. – Ju längre skiftnyckel, desto större vridmoment, säger hon. Därför behöver hon inte använda så mycket kraft.",
    "Sedan byter hon ett kugghjul på kundens cykel. Med ett stort kugghjul bak blir det lättare att trampa uppför backar, men hjulet snurrar färre varv för varje varv som man trampar. När man cyklar snabbt på en rak väg har pedalerna ett högt varvtal.",
-   "På eftermiddagen ska Sofia laga dörren till verkstaden. Ett gångjärn har gått sönder. Hon använder ett långt rör som hävstång för att lyfta dörren lite. Hon trycker längst ut på röret, långt från stenen som röret vilar på.",
+   "På eftermiddagen ska Sofia laga dörren till verkstaden. Ett gångjärn har gått sönder. Hon använder ett långt rör som hävstång för att lyfta dörren lite. Röret vilar på en sten nära dörren, och Sofia trycker längst ut på röret, långt från stenen.",
    "På kvällen går Sofia med sin dotter till en lekplats. På gungbrädan sitter Sofia nära mitten och dottern längst ut, så att det blir balans. Sedan står dottern på ett ben. – Håll tyngdpunkten över foten! säger Sofia. Till sist åker de karusell. – Det känns som om jag ska flyga ut! ropar dottern. – Det är centrifugalkraften, säger Sofia. Men egentligen är det centripetalkraften från karusellen som håller dig kvar."
   ],
   "questions": [
@@ -162,9 +162,30 @@
    }
   ],
   "factSources": [
-   "Jordens rotationsaxel lutar cirka 23,4 grader.",
-   "Vridmoment = kraft · avståndet till rotationsaxeln; enheten är newtonmeter.",
-   "Tvättmaskiner centrifugerar ofta med 1 000–1 600 varv per minut; en bilmotor går ofta på 1 500–2 500 varv per minut vid lugn körning (ungefärliga värden)."
+   {
+    "text": "Jordens rotationsaxel lutar ungefär 23,4 grader mot jordbanans plan.",
+    "source": "NASA, ”Earth Fact Sheet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vridmoment = kraft · avståndet till rotationsaxeln. Enheten är newtonmeter (Nm).",
+    "source": "Nationalencyklopedin, uppslaget ”vridmoment”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tvättmaskiner centrifugerar ofta med 1 000–1 600 varv per minut; högsta varvtalet står på energimärkningen.",
+    "source": "EU:s energimärkning för tvättmaskiner (förordning (EU) 2019/2014)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid sparsam körning växlar man upp när motorn går på ungefär 2 000 varv per minut.",
+    "source": "Transportstyrelsen, råd om sparsam körning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +196,6 @@
    "Tycker du om att åka karusell?",
    "Varför sitter handtaget långt från gångjärnen på en dörr?"
   ]
- }
+ },
+ "standard": 2
 }

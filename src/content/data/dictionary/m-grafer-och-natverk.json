@@ -24,6 +24,10 @@
       {
        "sv": "Varje station på kartan är en nod.",
        "ja": "{路線図|ろせんず}の{駅|えき}はそれぞれ{頂点|ちょうてん}です。"
+      },
+      {
+       "sv": "Grafen har sex noder och åtta kanter.",
+       "ja": "そのグラフには{頂点|ちょうてん}が{六|むっ}つ、{辺|へん}が{八|や}つあります。"
       }
      ],
      "labelSv": "i graf",
@@ -37,7 +41,11 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en nod i nätverket",
+      "noder och kanter"
+     ]
     },
     {
      "id": "s.nod.2",
@@ -49,6 +57,10 @@
       {
        "sv": "Repet rör sig inte alls vid noderna.",
        "ja": "ロープは{節|ふし}のところではまったく{動|うご}きません。"
+      },
+      {
+       "sv": "När repet sitter fast i båda ändarna är ändarna alltid noder.",
+       "ja": "ロープの{両端|りょうはし}が{固定|こてい}されているとき、{両端|りょうはし}はいつも{節|ふし}です。"
       }
      ],
      "labelSv": "i stående våg",
@@ -56,6 +68,10 @@
       "sv": "I en stående våg finns det punkter som aldrig rör sig. De kallas noder. På en sträng som sitter fast i båda ändarna är ändarna alltid noder. Mitt emellan två noder ligger en buk, där strängen svänger mest.",
       "ja": "{定常波|ていじょうは}には、まったく{動|うご}かない{点|てん}があります。これを「nod（{節|ふし}）」と{言|い}います。{両端|りょうはし}が{固定|こてい}された{弦|げん}では、{両端|りょうはし}はいつも{節|ふし}です。{二|ふた}つの{節|ふし}のちょうど{間|あいだ}には「buk（{腹|はら}）」があり、そこで{弦|げん}がいちばん{大|おお}きく{振動|しんどう}します。"
      },
+     "collocations": [
+      "noder och bukar",
+      "vid noderna"
+     ],
      "tags": [
       "fysik",
       "vågor",
@@ -65,7 +81,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riktad-graf",
@@ -91,6 +111,10 @@
       {
        "sv": "En stad med många enkelriktade gator kan beskrivas med en riktad graf.",
        "ja": "{一方通行|いっぽうつうこう}の{道|みち}が{多|おお}い{町|まち}は、{有向|ゆうこう}グラフで{表|あらわ}せます。"
+      },
+      {
+       "sv": "I en riktad graf ritar man kanterna som pilar.",
+       "ja": "{有向|ゆうこう}グラフでは、{辺|へん}を{矢印|やじるし}で{描|か}きます。"
       }
      ],
      "explanation": {
@@ -103,9 +127,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en riktad graf",
+      "kanterna i en riktad graf"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kortaste-vägen",
@@ -138,9 +170,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Kortaste vägen är den väg mellan två platser som är kortast av alla. En karta i mobilen räknar ut den när man frågar efter vägen. Den kortaste vägen är inte alltid den snabbaste, till exempel om det är kö.",
+      "ja": "「kortaste vägen」は、{二|ふた}つの{場所|ばしょ}の{間|あいだ}でいちばん{短|みじか}い{道|みち}です。スマートフォンの{地図|ちず}は、{道|みち}を{調|しら}べるとそれを{計算|けいさん}します。{渋滞|じゅうたい}があるときなど、いちばん{短|みじか}い{道|みち}がいちばん{速|はや}いとはかぎりません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förbindelse",
@@ -166,6 +206,10 @@
       {
        "sv": "Det finns en direkt förbindelse mellan Stockholm och Tokyo.",
        "ja": "ストックホルムと{東京|とうきょう}の{間|あいだ}には{直行便|ちょっこうびん}があります。"
+      },
+      {
+       "sv": "På vintern är förbindelserna mellan ön och fastlandet dåliga.",
+       "ja": "{冬|ふゆ}は、{島|しま}と{本土|ほんど}の{間|あいだ}の{交通|こうつう}の{便|びん}が{悪|わる}くなります。"
       }
      ],
      "explanation": {
@@ -178,9 +222,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en direkt förbindelse",
+      "förbindelse mellan A och B",
+      "dålig förbindelse"
+     ],
+     "labelSv": "mellan platser",
+     "order": 1
+    },
+    {
+     "id": "s.förbindelse.2",
+     "ja": "つながり、{関係|かんけい}",
+     "defSv": "Ett samband eller en kontakt mellan saker eller människor.",
+     "defJa": "ものごとや{人|ひと}の{間|あいだ}のつながりや{関係|かんけい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Polisen undersöker om det finns någon förbindelse mellan de två bränderna.",
+       "ja": "{警察|けいさつ}は、{二|ふた}つの{火事|かじ}の{間|あいだ}に{何|なに}かつながりがあるかを{調|しら}べています。"
+      }
+     ],
+     "labelSv": "samband",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
+    },
+    {
+     "id": "s.förbindelse.3",
+     "ja": "{化合物|かごうぶつ}",
+     "defSv": "Ett ämne som består av två eller flera grundämnen som har gått ihop.",
+     "defJa": "{二|ふた}つ{以上|いじょう}の{元素|げんそ}が{結|むす}びついてできた{物質|ぶっしつ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vatten är en kemisk förbindelse.",
+       "ja": "{水|みず}は{化合物|かごうぶつ}です。"
+      }
+     ],
+     "labelSv": "i kemi",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

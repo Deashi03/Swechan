@@ -1,11 +1,11 @@
 {
  "id": "m.forbranning",
- "contentVersion": 6,
- "updatedAt": "2026-12-02",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-03",
  "titleSv": "Förbränning",
  "titleJa": "{燃焼|ねんしょう}",
- "descriptionSv": "Förbränning: förbränning, bränsle, syre, brinna, tända, låga, koldioxid, vattenånga, antändningstemperatur, brandtriangel, kväva, brandfilt, glöd, aska, kolmonoxid, fullständig förbränning, ofullständig förbränning och sot.",
- "descriptionJa": "{燃焼|ねんしょう}：{燃焼|ねんしょう}、{燃料|ねんりょう}、{酸素|さんそ}、{燃|も}える、（{火|ひ}を）つける、{炎|ほのお}、{二酸化炭素|にさんかたんそ}、{水蒸気|すいじょうき}、{発火点|はっかてん}、{燃焼|ねんしょう}の{三要素|さんようそ}、{空気|くうき}を{断|た}って{消|け}す、{消火|しょうか}ブランケット、{燠火|おきび}、{灰|はい}、{一酸化炭素|いっさんかたんそ}、{完全燃焼|かんぜんねんしょう}、{不完全燃焼|ふかんぜんねんしょう}、すす。",
+ "descriptionSv": "Lär dig vad som händer när något brinner, vad en eld behöver enligt brandtriangeln, hur man släcker en brand säkert och varför ofullständig förbränning kan ge farlig kolmonoxid.",
+ "descriptionJa": "{物|もの}が{燃|も}えるときに{何|なに}が{起|お}こるか、{燃焼|ねんしょう}の{三要素|さんようそ}から{見|み}た{火|ひ}に{必要|ひつよう}なもの、{安全|あんぜん}な{火|ひ}の{消|け}し{方|かた}、そして{不完全燃焼|ふかんぜんねんしょう}で{危険|きけん}な{一酸化炭素|いっさんかたんそ}ができる{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A04-T03",
  "tags": [
   "kemi",
@@ -97,7 +97,7 @@
    "Familjen Nilsson är i sin stuga i Värmland. Pappa Johan tänder en eld i kaminen. Veden är bränslet, och när den brinner reagerar den med syret i luften. Det är en förbränning: det bildas värme, ljus, koldioxid och vattenånga.",
    "Dottern Maja tittar på lågorna. – Varför börjar inte veden brinna av sig själv? frågar hon. – Den måste först bli tillräckligt varm, säger Johan. Varje ämne har en antändningstemperatur. Papper börjar till exempel brinna vid ungefär 230 grader. Därför tänder jag papper och tunna pinnar först.",
    "Johan ritar brandtriangeln på ett papper: bränsle, syre och värme. – Om något av de tre saknas slocknar elden, säger han. Om det börjar brinna i en kastrull kan man kväva elden med ett lock eller en brandfilt. Då kommer det inget syre till.",
-   "När elden har brunnit länge ligger det glöd och aska kvar i kaminen. – När elden får mycket luft blir det en fullständig förbränning, säger Johan. Men om man stänger spjället blir det för lite syre. Då blir det en ofullständig förbränning, med sot och rök.",
+   "När elden har brunnit länge ligger det glöd och aska kvar i kaminen. – När elden får tillräckligt med luft blir det en fullständig förbränning, säger Johan. Men om man stänger spjället blir det för lite syre. Då blir det en ofullständig förbränning, med sot och rök.",
    "– Det farligaste är kolmonoxid, fortsätter Johan. Den gasen bildas vid ofullständig förbränning, och man kan varken se den eller känna lukten av den. Därför stänger vi aldrig spjället förrän all glöd har slocknat."
   ],
   "questions": [
@@ -166,11 +166,30 @@
    }
   ],
   "factSources": [
-   "Vid fullständig förbränning av ved och andra kolföreningar bildas koldioxid och vatten; vid ofullständig förbränning (för lite syre) bildas även sot och kolmonoxid.",
-   "Papper antänds vid ungefär 230 °C (cirka 218–246 °C beroende på papperssort); siffran är ungefärlig.",
-   "Kolmonoxid är färglös och luktlös. Räddningstjänsten varnar för att stänga spjället innan all glöd har slocknat, eftersom kolmonoxid då kan komma in i rummet.",
-   "Brinnande olja i en stekpanna ska kvävas med lock eller brandfilt, inte släckas med vatten.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Vid fullständig förbränning av ved och andra kolföreningar bildas koldioxid och vatten. Vid ofullständig förbränning, med för lite syre, bildas också sot och kolmonoxid.",
+    "source": "Nationalencyklopedin, uppslaget ”förbränning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Papper antänds vid ungefär 230 °C. Temperaturen varierar med papperssort, så siffran är ungefärlig.",
+    "source": "Nationalencyklopedin, uppslaget ”antändningstemperatur”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kolmonoxid är färglös och luktlös. Spjället ska inte stängas förrän all glöd har slocknat, eftersom kolmonoxid annars kan komma in i rummet.",
+    "source": "Myndigheten för samhällsskydd och beredskap (MSB); Brandskyddsföreningen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Brinnande olja i en stekpanna ska kvävas med lock eller brandfilt och aldrig släckas med vatten.",
+    "source": "Brandskyddsföreningen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +200,6 @@
    "Har du en brandvarnare eller en kolmonoxidvarnare hemma?",
    "Hur värmer man hus i Japan, och vilka bränslen använder man?"
   ]
- }
+ },
+ "standard": 2
 }

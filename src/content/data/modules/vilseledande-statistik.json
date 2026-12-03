@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Vilseledande statistik",
  "titleJa": "{誤解|ごかい}を{招|まね}く{統計|とうけい}",
- "descriptionSv": "Vilseledande statistik: vilseledande, manipulera, källkritik, bruten axel, förvrängd, överdriva, plocka russinen ur kakan, utelämna, i absoluta tal, procentenhet, korrelation, orsakssamband, av en slump, statistiskt säkerställd, misstolka, förhastad och ifrågasätta.",
- "descriptionJa": "{誤解|ごかい}を{招|まね}く{統計|とうけい}：{誤解|ごかい}を{招|まね}く、{操作|そうさ}する、{情報源|じょうほうげん}の{批判的|ひはんてき}な{検討|けんとう}、{途中|とちゅう}を{省略|しょうりゃく}した{軸|じく}、ゆがんだ、{大|おお}げさにする、{都合|つごう}のいいものだけを{選|えら}ぶ、{省|はぶ}く、{実際|じっさい}の{数|かず}で、パーセントポイント、{相関|そうかん}、{因果関係|いんがかんけい}、{偶然|ぐうぜん}に、{統計的|とうけいてき}に{有意|ゆうい}な、{誤解|ごかい}する、{早|はや}まった、{疑問|ぎもん}を{投|な}げかける。",
+ "descriptionSv": "Lär dig känna igen när ett diagram eller en siffra ger en falsk bild, och varför ett samband mellan två saker inte behöver betyda att den ena orsakar den andra.",
+ "descriptionJa": "グラフや{数字|すうじ}が{誤|あやま}った{印象|いんしょう}を{与|あた}えるときの{見分|みわ}け{方|かた}と、{二|ふた}つのものに{関係|かんけい}があっても{一方|いっぽう}が{他方|たほう}の{原因|げんいん}とは{限|かぎ}らない{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
@@ -162,8 +162,30 @@
    }
   ],
   "factSources": [
-   "Exemplet med glass och drunkningsolyckor är ett vanligt läroboksexempel på korrelation utan orsakssamband; texten anger inga verkliga siffror.",
-   "Siffrorna om brott, parti och företag är påhittade exempel."
+   {
+    "text": "En diagramaxel som inte börjar på noll kan få små skillnader att se stora ut.",
+    "source": "Darrell Huff, How to Lie with Statistics (1954), kapitlet ”The Gee-Whiz Graph”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En ökning från 4 till 6 procent är en ökning med två procentenheter, men med 50 procent.",
+    "source": "Språkrådet (Institutet för språk och folkminnen), språkråd om procent och procentenheter",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En korrelation mellan två storheter visar inte att den ena orsakar den andra.",
+    "source": "NE, ”korrelation”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "De flesta drunkningsolyckor i Sverige sker under sommarmånaderna. Siffrorna om brott, parti och företag i texten är påhittade.",
+    "source": "Svenska Livräddningssällskapet, drunkningsstatistik",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +196,6 @@
    "Varför tror du att reklam ofta plockar russinen ur kakan?",
    "Vilka frågor brukar du ställa när du läser statistik i nyheterna?"
   ]
- }
+ },
+ "standard": 2
 }

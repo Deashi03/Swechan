@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-03",
  "titleSv": "Frekvens och fördelning",
  "titleJa": "{度数|どすう}と{分布|ぶんぷ}",
- "descriptionSv": "Frekvens och fördelning: tärning, utfall, streck, frekvens, förekomma, frekvenstabell, oftast, sällan, totalt, relativ frekvens, andel, procent, fördelning, jämnt fördelad, gruppera och intervall.",
- "descriptionJa": "{度数|どすう}と{分布|ぶんぷ}：サイコロ、{結果|けっか}、{線|せん}、{度数|どすう}、{現|あらわ}れる、{度数分布表|どすうぶんぷひょう}、たいてい、めったに〜ない、{全部|ぜんぶ}で、{相対度数|そうたいどすう}、{割合|わりあい}、パーセント、{配分|はいぶん}、{均等|きんとう}に{分|わ}かれた、グループに{分|わ}ける、{区間|くかん}。",
+ "descriptionSv": "Lär dig räkna hur ofta något förekommer, göra en frekvenstabell med streck, räkna ut relativ frekvens i procent och gruppera värden i intervall.",
+ "descriptionJa": "{何|なに}かが{出|で}てくる{回数|かいすう}の{数|かぞ}え{方|かた}、{線|せん}を{使|つか}った{度数分布表|どすうぶんぷひょう}の{作|つく}り{方|かた}、パーセントで{表|あらわ}す{相対度数|そうたいどすう}、{値|あたい}を{区間|くかん}に{分|わ}ける{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
@@ -87,9 +87,9 @@
   "titleSv": "Är tärningen rättvis?",
   "paragraphs": [
    "Lina vill veta om hennes tärning är rättvis. Hon kastar den 60 gånger och skriver upp varje utfall. För varje kast gör hon ett streck vid rätt siffra. När hon har fyra streck drar hon det femte snett över de andra.",
-   "Sedan räknar hon strecken och gör en frekvenstabell. Frekvensen visar hur många gånger varje siffra förekommer. Sexan kom oftast, 13 gånger. Ettan kom mer sällan, bara 7 gånger. Totalt blev det 60 kast.",
+   "Sedan räknar hon strecken och gör en frekvenstabell. Frekvensen visar hur många gånger varje siffra förekommer. Sexan kom oftast, 13 gånger. Ettan kom mest sällan, bara 7 gånger. Totalt blev det 60 kast.",
    "Lina räknar också ut den relativa frekvensen. Sexan kom 13 av 60 gånger, alltså en andel på ungefär 22 procent. Om tärningen är rättvis borde varje siffra komma ungefär 10 gånger av 60, alltså cirka 17 procent.",
-   "Hennes lärare tycker ändå att fördelningen ser normal ut. – Med bara 60 kast blir det sällan helt jämnt fördelat, förklarar han. Om du kastar tusen gånger blir skillnaderna mindre.",
+   "Hennes lärare tycker ändå att fördelningen ser normal ut. – Med bara 60 kast blir det sällan helt jämnt fördelat, förklarar han. Om du kastar tusen gånger kommer varje siffra närmare 17 procent.",
    "Nästa uppgift handlar om sömn. Alla i klassen skriver hur många timmar de sover. Eftersom svaren är så olika grupperar Lina dem i intervall: 5–6 timmar, 7–8 timmar och 9–10 timmar. De flesta hamnar i intervallet 7–8 timmar."
   ],
   "questions": [
@@ -135,7 +135,7 @@
      "Femman"
     ],
     "correctIndex": 1,
-    "explanationSv": "Ettan kom mer sällan, bara 7 gånger.",
+    "explanationSv": "Ettan kom mest sällan, bara 7 gånger.",
     "explanationJa": "1は7{回|かい}しか{出|で}ませんでした。"
    },
    {
@@ -158,7 +158,18 @@
    }
   ],
   "factSources": [
-   "På en rättvis tärning är chansen för varje sida 1/6, alltså ungefär 17 procent (matematisk sanning). Linas kast är påhittade."
+   {
+    "text": "På en rättvis tärning är sannolikheten för varje sida 1/6, alltså ungefär 17 procent. Linas kast är påhittade.",
+    "source": "NE, ”sannolikhet”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ju fler kast man gör, desto närmare 1/6 kommer den relativa frekvensen för varje sida (de stora talens lag).",
+    "source": "NE, ”de stora talens lag”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +180,6 @@
    "Hur skulle du göra en frekvenstabell över dina vänners favoritmat?",
    "Tror du att en tärning alltid är rättvis?"
   ]
- }
+ },
+ "standard": 2
 }

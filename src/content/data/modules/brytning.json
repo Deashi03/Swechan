@@ -1,11 +1,11 @@
 {
  "id": "m.brytning",
- "contentVersion": 6,
- "updatedAt": "2026-11-28",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-03",
  "titleSv": "Brytning",
  "titleJa": "{屈折|くっせつ}",
- "descriptionSv": "Brytning: brytning, vinkel, brytningsvinkel, lodrät, gränsyta, vakuum, ljushastighet, sugrör, förvrängd, akvarium, djup, grund, glittra, totalreflektion, optisk fiber och luftspegling.",
- "descriptionJa": "{屈折|くっせつ}：{屈折|くっせつ}、{角度|かくど}、{屈折角|くっせつかく}、{垂直|すいちょく}な、{境界面|きょうかいめん}、{真空|しんくう}、{光速|こうそく}、ストロー、ゆがんだ、{水槽|すいそう}、{深|ふか}い、{浅|あさ}い、きらきら{光|ひか}る、{全反射|ぜんはんしゃ}、{光|ひかり}ファイバー、{蜃気楼|しんきろう}。",
+ "descriptionSv": "Lär dig varför ljus bryts när det går från ett ämne till ett annat, hur infallsvinkel och brytningsvinkel hänger ihop, och hur brytning och totalreflektion förklarar knäckta sugrör, optisk fiber och luftspeglingar.",
+ "descriptionJa": "{光|ひかり}がある{物質|ぶっしつ}から{別|べつ}の{物質|ぶっしつ}に{進|すす}むときになぜ{屈折|くっせつ}するのか、{入射角|にゅうしゃかく}と{屈折角|くっせつかく}がどう{関係|かんけい}するのか、そして{屈折|くっせつ}と{全反射|ぜんはんしゃ}で、{折|お}れて{見|み}えるストロー、{光|ひかり}ファイバー、{蜃気楼|しんきろう}がどう{説明|せつめい}できるかを{学|まな}びます。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
@@ -158,10 +158,24 @@
    }
   ],
   "factSources": [
-   "Ljushastigheten i vakuum är 299 792 km/s (nästan 300 000 km/s); i vatten och glas är den lägre, och därför bryts ljuset vid gränsytan.",
-   "Ljus som går från luft till vatten bryts mot normalen (brytningsvinkeln blir mindre än infallsvinkeln); ljus som kommer lodrätt mot ytan går rakt igenom.",
-   "Totalreflektion kan ske när ljus går från vatten eller glas mot luft och träffar ytan snettare än gränsvinkeln; den används i optiska fibrer.",
-   "Vardagsscen; personerna är påhittade."
+   {
+    "text": "Ljushastigheten i vakuum är exakt 299 792 458 m/s (nästan 300 000 km/s); i vatten och glas är den lägre, och därför bryts ljuset vid gränsytan.",
+    "source": "BIPM, SI-broschyren (definitionen av metern)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ljus som går från luft till vatten bryts mot normalen (brytningsvinkeln blir mindre än infallsvinkeln); ljus som kommer lodrätt mot ytan går rakt igenom.",
+    "source": "Nationalencyklopedin, uppslaget ”brytning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Totalreflektion kan ske när ljus går från vatten eller glas mot luft och träffar ytan snettare än gränsvinkeln; den används i optiska fibrer.",
+    "source": "Nationalencyklopedin, uppslaget ”totalreflexion”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +186,6 @@
    "Har du sett en luftspegling på en varm väg?",
    "Har du fiber hemma, och vet du hur det fungerar?"
   ]
- }
+ },
+ "standard": 2
 }
