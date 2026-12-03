@@ -8,7 +8,7 @@
  * for scale; an orange ring or orange colour on the part that the word names (anatomy). Digits only; no words,
  * no brands, no pointing fingers. Abstract words are small symbolic scenes with a grey reference as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -294,7 +294,7 @@ export const AQUATIC_MOTIFS: Record<string, Svg> = {
     at(92, 96, 1, path('M-10 0 L10 0 L8 -12 L-8 -12 Z', '#f2c84a', C.ink, 1), ...range(5).map((i) => circle(-6 + i * 3, -6, 1.6, '#f6dc7a', null))), at(24, 98, 1, path('M-12 0 C-12 -10 12 -10 12 0 Z', '#e6c48a', C.ink, 1))),
   'fisk.meta': all(bg(), rect(4, 70, 112, 42, FRESH, 0, null), line('M4 70 L116 70', C.white, 1.2), rect(4, 62, 44, 6, WOOD, 1, C.ink, 1.1), line('M12 68 L12 112 M40 68 L40 112', WOOD2, 3),
     stand(26, 62, 0.55, fig(60, C.orange, 'smile', { hairStyle: 'long' }), reach(60, 1, 1, 82, 66)), line('M30 42 L80 12', C.ink, 2.4), line('M80 12 L96 66', '#9aa3ad', 0.8), line('M96 72 L96 92', '#9aa3ad', 0.8),
-    at(96, 70, 1, path('M0 -6 L2 0 L0 5 L-2 0 Z', C.red, C.ink, 0.8), rect(-2, -1, 4, 2, C.white, 0, null)), fishAt(84, 96, 0.5, PERCH, true), path('M96 92 c0 3 -3 3 -3 1', 'none', C.ink, 0.9)),
+    waBob('fisk-meta', 2.5, at(96, 70, 1, path('M0 -6 L2 0 L0 5 L-2 0 Z', C.red, C.ink, 0.8), rect(-2, -1, 4, 2, C.white, 0, null))), fishAt(84, 96, 0.5, PERCH, true), path('M96 92 c0 3 -3 3 -3 1', 'none', C.ink, 0.9)),
   'fisk.flöte': all(bg(), rect(4, 58, 112, 54, FRESH, 0, null), line('M4 58 L116 58', C.white, 1.4), ellipse(60, 58, 26, 4, 'none', '#ffffff', 1.2), ellipse(60, 58, 36, 6, 'none', '#ffffff', 0.9),
     line('M60 8 L60 40', '#9aa3ad', 1), at(60, 52, 2.6, path('M0 -8 L3 -1 L0 8 L-3 -1 Z', C.red, C.ink, 0.6), path('M-3 -1 L3 -1 L0 8 Z', C.white, C.ink, 0.6), line('M0 -8 L0 -12', C.ink, 0.6)),
     line('M60 74 L60 94', '#9aa3ad', 0.9), path('M60 94 c0 4 -4 4 -4 1', 'none', C.ink, 1.2), fishAt(84, 98, 0.6, ROACH), ring(60, 52, 18)),
@@ -361,7 +361,7 @@ export const AQUATIC_MOTIFS: Record<string, Svg> = {
   'fisk.krabba': all(water(SEA), sandFloor(80, SAND), stone(98, 96, 14, 6), crabAt(56, 72, 1.25)),
   'fisk.klo.2': all(water(SEA), sandFloor(90, SAND), at(70, 70, 1.5, crabTop({ col: '#c8502a' })), ring(37, 35, 15)),
   'fisk.känselspröt': all(water(FRESH), mudFloor(100), crayAt(60, 70, 1.1, { col: '#6a5a3a', antenna: HL })),
-  'fisk.ömsa': all(water(FRESH), mudFloor(100), greyed(crayAt(34, 64, 0.85, { col: 'rgba(220,210,190,0.7)' })), crayAt(86, 62, 0.95, { col: '#6a5a3a' }), arrow(50, 40, 70, 40, HL, 2.4)),
+  'fisk.ömsa': all(water(FRESH), mudFloor(100), greyed(crayAt(34, 64, 0.85, { col: 'rgba(220,210,190,0.7)' })), moving('fisk-omsa', '0%,20%{opacity:.3}70%,100%{opacity:1}', { dur: 3 }, crayAt(86, 62, 0.95, { col: '#6a5a3a' })), waIn('fisk-omsa-p', -12, 0, arrow(50, 40, 70, 40, HL, 2.4))),
   'fisk.flodkräfta': all(water(FRESH), stone(20, 100, 14, 7), stone(98, 104, 16, 6, ROCK2), crayAt(60, 64, 1.15, { col: '#4a3a2a', claw: '#5a3a2a', spot: '#c8402a' })),
   'fisk.signalkräfta': all(water(FRESH), mudFloor(100), crayAt(60, 64, 1.15, { col: '#7a5a3a', spot: '#e8f4f0' }), ring(45, 36.4, 7), ring(75, 36.4, 7)),
   'fisk.kräftpest': all(water(FRESH), mudFloor(98), g('rotate(180 40 78)', crayAt(40, 78, 0.6, { col: '#8a7a6a' })), greyed(crayAt(86, 90, 0.45, { col: '#8a7a6a' }, 90)), lens(80, 40, 22, all(...range(9).map((i) => all(circle(68 + (i % 3) * 12, 30 + ((i / 3) | 0) * 10, 2.6, '#c8402a', C.ink, 0.5), line(`M${68 + (i % 3) * 12} ${32.6 + ((i / 3) | 0) * 10} l2 4`, '#c8402a', 0.8)))), -1, 1), ban(18, 20, 8)),
@@ -387,7 +387,7 @@ export const AQUATIC_MOTIFS: Record<string, Svg> = {
     at(30, 86, 1, ...range(6).map((i) => rect(-21 + i * 7, -5, 6, 10, BONE, 1.5, C.ink, 1)), line('M-22 0 L22 0', C.ink, 0.8), line('M-24 -14 L24 14 M-24 14 L24 -14', C.red, 3.6)),
     at(86, 76, 0.72, octopus()), ellipse(86, 70, 15, 15, 'none', HL, 2.4)),
   'fisk.blåmussla': all(water(SEA), path('M4 112 L4 80 C30 70 80 70 116 84 L116 112 Z', ROCK, C.ink, 1.3), ...[[30, 76, -20], [46, 72, 10], [62, 74, -30], [80, 78, 20], [96, 82, -10], [40, 88, 30], [70, 90, -10]].map(([x, y, r]) => atR(x!, y!, 0.75, r!, musselShell('#1f2a4a'))), at(58, 40, 1.4, musselShell('#1f2a4a', true))),
-  'fisk.filtrera.2': all(water(SEA), sandFloor(96, SAND), at(60, 76, 1.5, musselShell('#2f3550', true)), ...range(12).map((i) => circle(10 + (i % 4) * 7, 50 + ((i / 4) | 0) * 7, 1.2, '#8a7a4a', null)), arrow(26, 66, 40, 72, '#8a7a4a', 2), arrow(80, 72, 100, 62, HL, 2.6), ...range(3).map((i) => circle(98 + i * 5, 50 - i * 4, 1.6, 'none', '#ffffff', 0.9))),
+  'fisk.filtrera.2': all(water(SEA), sandFloor(96, SAND), at(60, 76, 1.5, musselShell('#2f3550', true)), ...range(12).map((i) => circle(10 + (i % 4) * 7, 50 + ((i / 4) | 0) * 7, 1.2, '#8a7a4a', null)), waIn('fisk-filtrera-a', -10, -4, arrow(26, 66, 40, 72, '#8a7a4a', 2)), waIn('fisk-filtrera-b', -10, 5, arrow(80, 72, 100, 62, HL, 2.6)), ...range(3).map((i) => circle(98 + i * 5, 50 - i * 4, 1.6, 'none', '#ffffff', 0.9))),
   'fisk.ostron': all(bg('#f3ede2'), ellipse(60, 84, 48, 14, '#e8eef2', C.ink, 1.2), ...range(10).map((i) => rect(18 + i * 8, 80 + (i % 2) * 3, 6, 4, '#ffffff', 1, '#c8d8e4', 0.6)), at(42, 74, 1.1, oysterShell(true)), at(82, 66, 1, oysterShell(false))),
   'fisk.kammussla': all(water(SEA), sandFloor(100, SAND), at(60, 56, 1.8, scallop()), line('M98 44 L110 40 M98 52 L112 52 M98 60 L110 64', '#ffffff', 1.4), bubbles(24, 40, 3)),
   'fisk.flodpärlmussla': all(water('#cfe6f2'), stone(18, 102, 12, 6), stone(100, 104, 14, 6, ROCK2), path('M4 104 C30 100 80 106 116 102 L116 112 L4 112 Z', '#b49a72', null),
@@ -430,7 +430,7 @@ export const AQUATIC_MOTIFS: Record<string, Svg> = {
     lens(70, 38, 22, all(...[[62, 32], [72, 28], [78, 40], [64, 44], [70, 38]].map(([x, y]) => all(circle(x!, y!, 3.4, '#9ad06a', C.ink, 0.7), circle(x!, y!, 1, '#3a7a2a', null)))), -1, 1)),
   'fisk.havsanemon': reefBg(all(stone(60, 104, 34, 8, ROCK2), anemone(60, 96, 2))),
   'fisk.clownfisk': reefBg(all(anemone(80, 104, 1.1), clownfish(54, 54, 2.2))),
-  'fisk.symbios': reefBg(all(anemone(60, 104, 1.8), clownfish(60, 62, 1), path('M38 52 C30 36 40 22 54 26', 'none', HL, 2.2), arrow(48, 25, 56, 27, HL, 2.2), path('M82 52 C90 36 80 22 66 26', 'none', HL, 2.2), arrow(72, 25, 64, 27, HL, 2.2))),
+  'fisk.symbios': reefBg(all(anemone(60, 104, 1.8), waBob('fisk-symbios-f', 4, clownfish(60, 62, 1)), waIn('fisk-symbios-a', -6, 10, path('M38 52 C30 36 40 22 54 26', 'none', HL, 2.2), arrow(48, 25, 56, 27, HL, 2.2)), waIn('fisk-symbios-b', 6, 10, path('M82 52 C90 36 80 22 66 26', 'none', HL, 2.2), arrow(72, 25, 64, 27, HL, 2.2)))),
   'fisk.papegojfisk': reefBg(all(branchCoral(20, 100, 1.1, '#f0a07a'), brainCoral(96, 102, 1.3), fishAt(64, 56, 1.2, { L: 30, H: 11, B: 10, col: '#3ab0a0', belly: '#9ad8c8', tail: 'moon', T: 9, finCol: '#d85aa8', dorsal: [[-14, 18, 4]], anal: [[4, 18, 4]], eye: 2.4,
     marks: all(line('M-20 -6 C-10 -10 10 -10 20 -6 M-20 4 C-10 8 10 8 20 4', '#f2c84a', 1), path('M-24 -2 C-20 -6 -16 -6 -14 -2', 'none', '#d85aa8', 1.4)), over: all(path('M-30 0 C-30 -4 -27 -6 -24 -5 L-24 5 C-27 6 -30 4 -30 0 Z', '#f2f0e8', C.ink, 1), line('M-30 0 L-24 0', C.ink, 0.8)) }),
     ...range(8).map((i) => circle(98 + (i % 3) * 4, 64 + ((i / 3) | 0) * 4, 1, '#ffffff', null)))),
@@ -438,12 +438,12 @@ export const AQUATIC_MOTIFS: Record<string, Svg> = {
   'fisk.sjöborre': all(water(SEA), path('M4 112 L4 84 C30 78 80 78 116 86 L116 112 Z', ROCK, C.ink, 1.2), urchin(60, 66, 1.9)),
   'fisk.manet': all(water('#3f86c0'), jelly(60, 40, 2), bubbles(100, 90, 3)),
   'fisk.korallblekning': all(water('#7fcbe6'), rect(4, 4, 112, 10, '#b8e4f4', 3, null), sandFloor(100, '#f2e2b4'), branchCoral(26, 100, 1.4, '#f8f8f4'), brainCoral(58, 102, 1.4, '#f4f4ee'), fanCoral(88, 100, 1.2, '#f2f2ec'),
-    thermo(106, 40, 22, C.red), sun(22, 22, 5), greyed(at(70, 34, 0.5, branchCoral(0, 20, 1, '#f08a6a'), brainCoral(24, 22, 1, '#d8b45a'))), arrow(62, 40, 62, 56, C.dark, 1.6)),
+    waPulse('fisk-blekning-t', thermo(106, 40, 22, C.red)), sun(22, 22, 5), greyed(at(70, 34, 0.5, branchCoral(0, 20, 1, '#f08a6a'), brainCoral(24, 22, 1, '#d8b45a'))), waIn('fisk-blekning-p', 0, -10, arrow(62, 40, 62, 56, C.dark, 1.6))),
   'fisk.havsförsurning': all(surface(40, SEA), at(24, 40, 1, rect(-10, -16, 20, 16, '#9aa3ad', 1, C.ink, 1), rect(2, -28, 5, 12, '#7a8290', 0, C.ink, 1), circle(5, -32, 4, '#c9ced4', null), circle(9, -36, 5, '#c9ced4', null)),
-    ...[[46, 18], [66, 24], [86, 16]].map(([x, y]) => at(x!, y!, 1, circle(0, 0, 3.4, C.dark, C.ink, 0.7), circle(-6, 0, 2.6, C.red, C.ink, 0.7), circle(6, 0, 2.6, C.red, C.ink, 0.7))), arrow(66, 30, 66, 52, C.dark, 1.8), sandFloor(100, SAND),
+    moving('fisk-forsurning', '0%{transform:translate(0,-12px);opacity:.3}100%{transform:translate(0,0);opacity:1}', { dur: 2.4 }, ...[[46, 18], [66, 24], [86, 16]].map(([x, y]) => at(x!, y!, 1, circle(0, 0, 3.4, C.dark, C.ink, 0.7), circle(-6, 0, 2.6, C.red, C.ink, 0.7), circle(6, 0, 2.6, C.red, C.ink, 0.7)))), waIn('fisk-forsurning-p', 0, -10, arrow(66, 30, 66, 52, C.dark, 1.8)), sandFloor(100, SAND),
     at(46, 88, 1.2, path('M0 12 C-14 12 -20 -2 -16 -10 C-10 -18 10 -18 16 -10 C20 -2 14 12 0 12 Z', 'none', C.ink, 1.3, ).replace('<path', '<path stroke-dasharray="3 2"'), path('M-10 2 C-6 -6 6 -6 10 2', 'none', '#9aa3ad', 1)),
     branchCoral(88, 102, 1, '#e8d8d0'), ring(46, 86, 20)),
-  'fisk.snorkla': all(rect(4, 4, 112, 36, SKY, 3, null), rect(4, 40, 112, 72, '#7fcbe6', 0, null), line('M4 40 L116 40', '#ffffff', 1.6), sun(98, 18, 5), at(56, 44, 1.5, swimmer({ mask: true, snorkel: true, suit: '#d85a6a' })),
+  'fisk.snorkla': all(rect(4, 4, 112, 36, SKY, 3, null), rect(4, 40, 112, 72, '#7fcbe6', 0, null), line('M4 40 L116 40', '#ffffff', 1.6), sun(98, 18, 5), moving('fisk-snorkla', '0%{transform:translate(-16px,0)}50%{transform:translate(-8px,1.5px)}100%{transform:translate(0,0)}', { dur: 3.2 }, at(56, 44, 1.5, swimmer({ mask: true, snorkel: true, suit: '#d85a6a' }))),
     sandFloor(104, '#f2e2b4'), brainCoral(30, 106, 1), branchCoral(90, 106, 1, '#f2c84a'), clownfish(70, 88, 0.7)),
 };
 void num; void DEEP; void LAND; void cloud; void seagull; void SALMON; void MACKEREL; void HERRING; void TUNA; void range; void stand;
