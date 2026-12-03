@@ -547,3 +547,15 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
   - *felmarginal* används också i *toleranser*, *datering av föremål*, *geografiska koordinatsystem* och *urval och population*, där .2 (utrymme för misstag) eller mätfel kanske passar bättre än opinionsbetydelsen
 - **B6 R03-A06, japanska:** 美辞麗句 (*retorik*.2), 売れ線の (*kommersiell*.2)
 - **B6 R03-A06, fakta (ur minnet, inte webbkontrollerat):** NE:s uppslagsord ”omvänd pyramid” och ”löpsedel”; Snopes för hajbilderna; TF 3 kap. och YGL 2 kap. som rätt till anonymitet; MPF sedan 2022; radio- och tv-lagens krav på att ange produktplacering (paragraf inte angiven, källa Mediemyndigheten); NIX-Adresserat och ”Ingen reklam, tack”; att ”i samarbete med” inte räcker som reklammärkning; Black Week; censurförbudet anges bara med kapitel (TF 1 kap., YGL 1 kap.); att SVT:s och SR:s sändningstillstånd från 2026 kräver opartiskhet och saklighet
+- **B6 Landskap & geologi (R05-A01), svenska:**
+  - nya betydelser att granska: *kontinental.2* ("kontinental frukost", definierad som typisk för länder längre söderut i Europa), *karg* (kargt svar), *grovkornig* (om humor), *flack* (om en film, C1), *en ras* (djur, som betydelse 3 i posten *ett ras* med egen böjning; SO har två uppslagsord)
+  - `synonyms: related` i stället för en mening om förväxlingsordet: *avdunsta*–*flyktig*, *kondensera*–*kondensation* (orden lärs ut senare)
+  - "påhittad"-meningarna är strukna ur lästexterna i hela R05 (avviker från praxis i 0.42)
+- **B6 R05-A01, japanska:** *korvsjö* har en extra rad om 三日月湖 som upplysning för japanska elever
+- **B6 R05-A01, fakta:** i huvudsak kontrollerade mot kunskap om källorna, inte hämtade en och en; Tuveskredet "omkring 65" hus (källor anger 65 eller 67); Pangea "för omkring 300 miljoner år sedan" och fjällen "kanske lika höga som Himalaya" är försiktiga förenklingar; hängbron i Skuleskogen (*Dalar och raviner*) är en del av berättelsen
+- **B6 R05-A01, bilder:** rörelsen i *skjuta ut* och *smalna av* är inte blindtestad (stillbilden är det)
+- **Till R01 (`food.json`):** `s.klyfta.1` defJa nämner också tomatklyftor (トマトやじゃがいもを縦に切った切れも言う), vilket saknas i svenskan och redan är `s.klyfta.3`; meningen bör strykas
+
+- **B6 Väder & klimat (R05-A02), fakta:** "jorden har blivit ungefär 1,2 grader varmare" (medel 2015–2024; kan bli 1,3); "flera år på 2020-talet har varit rekordvarma" (bara 2023 och 2024 har slagit rekord); polarnatten i Kiruna "omkring tre veckor"; Altiplano 3 700–4 000 m och La Paz omkring 3 600 m; de starkaste tornadorna "mer än 90 m/s" (EF5-gränsen är 89,4 m/s); Japans värmerekord 41,1 °C (Kumagaya 2018) står som "då nytt rekord"; förbudet mot kvicksilver i varor 2009 och Montrealprotokollet 1987 inte kontrollerade mot källa; "det blåser mer vid kusten än i inlandet" bygger på SMHI:s text om vad som bromsar vinden
+- **B6 R05-A02, svenska:** *tempererad.2* (om vatten och dryck) och *beräkna.2* (i förväg) är inte slagna upp ordagrant i SO; synonymlänkar i stället för en mening om förväxlingsordet: *tromb*–*tornado*, *meteor*–*stjärnfall*
+- **B6 R05-A02, figurer:** Lina, Hiro och Mona finns inte i `quality/characters.json`

@@ -1,11 +1,11 @@
 {
  "id": "m.vaxthusgaser",
- "contentVersion": 6,
+ "contentVersion": 10,
  "updatedAt": "2026-12-03",
  "titleSv": "Växthusgaser",
  "titleJa": "{温室効果|おんしつこうか}ガス",
- "descriptionSv": "Växthusgaser: koldioxid, halt, mätstation, miljondel, utsläpp, förbränning, fossilt bränsle, kol, olja, naturgas, avskogning, metan, idisslare, jordbruk, våtmark, vattenånga och kolsänka.",
- "descriptionJa": "{温室効果|おんしつこうか}ガス：{二酸化炭素|にさんかたんそ}、{含有量|がんゆうりょう}、{観測所|かんそくじょ}、{百万分|ひゃくまんぶん}の{一|いち}、{排出|はいしゅつ}、{燃焼|ねんしょう}、{化石燃料|かせきねんりょう}、{石炭|せきたん}、{石油|せきゆ}、{天然|てんねん}ガス、{森林破壊|しんりんはかい}、メタン、{反芻動物|はんすうどうぶつ}、{農業|のうぎょう}、{湿地|しっち}、{水蒸気|すいじょうき}、{炭素吸収源|たんそきゅうしゅうげん}。",
+ "descriptionSv": "Du lär dig vilka gaser som håller kvar värmen, var utsläppen kommer ifrån och hur man mäter hur mycket koldioxid det finns i luften.",
+ "descriptionJa": "どんなガスが{熱|ねつ}をとどめるのか、{排出|はいしゅつ}はどこから{来|く}るのか、そして{空気中|くうきちゅう}の{二酸化炭素|にさんかたんそ}の{量|りょう}をどう{測|はか}るのかを{学|まな}びます。",
  "categoryId": "R05-A02-T06",
  "tags": [
   "natur",
@@ -92,7 +92,7 @@
   "titleSv": "Gaserna som håller kvar värmen",
   "paragraphs": [
    "Yuki och Lena tittar på ett diagram på Lenas dator. – Den här linjen visar halten av koldioxid i luften, säger Lena. Mätningarna kommer från en mätstation på Hawaii, där man har mätt koldioxid sedan 1958. Linjen går uppåt hela tiden.",
-   "– Före industrins tid var halten ungefär 280 miljondelar, förklarar Lena. I dag är den drygt 420 miljondelar. Det betyder att ungefär 420 av en miljon delar luft är koldioxid. Det låter lite, men det har stor betydelse för klimatet.",
+   "– Före industrins tid var halten ungefär 280 miljondelar, förklarar Lena. I dag är den över 420 miljondelar. Det betyder att ungefär 420 av en miljon delar luft är koldioxid. Det låter lite, men det har stor betydelse för klimatet.",
    "– Varifrån kommer all koldioxid? frågar Yuki. – Mest från förbränning av fossila bränslen, säger Lena. När vi bränner kol, olja och naturgas för att få el, värme och transporter blir det stora utsläpp. Avskogning bidrar också, eftersom träden lagrar kol.",
    "– Metan är en annan viktig växthusgas, fortsätter Lena. Den håller kvar mycket mer värme än koldioxid, men den stannar i atmosfären en kortare tid, ungefär tolv år. Metan kommer bland annat från idisslare som kor och får, från jordbruk med ris och från våtmarker.",
    "– I den naturliga växthuseffekten är vattenånga den viktigaste gasen, säger Lena. Men mängden vattenånga beror på temperaturen: varm luft kan hålla mer vattenånga. Till sist berättar hon om kolsänkor. Skogar och hav tar upp ungefär hälften av den koldioxid som människor släpper ut. Resten stannar i atmosfären, och därför ökar halten."
@@ -122,10 +122,10 @@
      "Ungefär 280 miljondelar",
      "Ungefär 42 procent",
      "Ungefär 1958 miljondelar",
-     "Drygt 420 miljondelar"
+     "Över 420 miljondelar"
     ],
     "correctIndex": 3,
-    "explanationSv": "I dag är den drygt 420 miljondelar.",
+    "explanationSv": "I dag är den över 420 miljondelar.",
     "explanationJa": "{現在|げんざい}は420ppm{余|あま}りです。"
    },
    {
@@ -163,12 +163,36 @@
    }
   ],
   "factSources": [
-   "NOAA Global Monitoring Laboratory: kontinuerliga mätningar av koldioxid vid Mauna Loa-observatoriet på Hawaii sedan 1958 (Keelingkurvan); årsmedelvärdet passerade 420 ppm omkring 2023 och fortsätter att öka.",
-   "IPCC AR6 WG1 (2021): förindustriell koldioxidhalt omkring 280 ppm; förbränning av fossila bränslen är den största källan till ökningen, och förändrad markanvändning (främst avskogning) bidrar också.",
-   "IPCC AR6 / Global Carbon Project: land och hav tar tillsammans upp ungefär hälften av människans koldioxidutsläpp; resten stannar i atmosfären.",
-   "IPCC AR6: metan är per molekyl en betydligt starkare växthusgas än koldioxid men har en livslängd i atmosfären på omkring 12 år; viktiga källor är idisslare, risodling, våtmarker, avfall och läckage vid utvinning av fossila bränslen.",
-   "Vattenånga står för den största delen av den naturliga växthuseffekten, men mängden styrs av temperaturen (Clausius–Clapeyrons samband: varmare luft kan hålla mer vattenånga).",
-   "Personerna är påhittade."
+   {
+    "text": "Koldioxid har mätts utan avbrott vid Mauna Loa-observatoriet på Hawaii sedan 1958 (Keelingkurvan). Årsmedelvärdet passerade 420 ppm 2023 (421 ppm) och har sedan fortsatt att öka med 2–3 ppm per år.",
+    "source": "NOAA Global Monitoring Laboratory (Mauna Loa)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Före industrialiseringen var koldioxidhalten omkring 280 ppm; förbränning av fossila bränslen är den största källan till ökningen, och förändrad markanvändning (främst avskogning) bidrar också.",
+    "source": "IPCC AR6 WG1 (2021)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Land och hav tar tillsammans upp ungefär hälften av människans koldioxidutsläpp; resten stannar i atmosfären.",
+    "source": "IPCC AR6 WG1 (2021); Global Carbon Project",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Metan är per molekyl en betydligt starkare växthusgas än koldioxid men stannar i atmosfären bara omkring 12 år; viktiga källor är idisslare, risodling, våtmarker, avfall och läckage vid utvinning av fossila bränslen.",
+    "source": "IPCC AR6 WG1 (2021)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vattenånga står för den största delen av den naturliga växthuseffekten, men mängden styrs av temperaturen: varmare luft kan hålla mer vattenånga.",
+    "source": "IPCC AR6 WG1 (2021); SMHI Kunskapsbanken (växthusgaser)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +203,6 @@
    "Varför är skogar och hav viktiga för klimatet?",
    "Hur får man el och värme i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }

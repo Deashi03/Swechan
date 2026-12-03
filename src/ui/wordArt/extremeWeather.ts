@@ -8,7 +8,7 @@
  * strength, form or duration; abstract words and adjectives are small symbolic scenes with a grey
  * reference beside them. Digits only; no words, no brands, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, waPulse, waShake, type Svg } from './kit';
 import { HL, bolt } from './people';
 import { P as F, type Mood, greyed, drop } from './blindFix';
 
@@ -128,16 +128,16 @@ export const EXTREME_WEATHER_MOTIFS: Record<string, Svg> = {
     rect(62, 50, 52, 40, '#b9c4d0', 3, C.ink, 1.2), house(88, 86, 1.6), path('M63 89 L63 70 C76 64 100 66 113 70 L113 89 Z', SNOW, C.ink, 1), wind(64, 56, 62, 2, 12, '#eef2f6', 1.6), flakes([[70, 58], [84, 56], [104, 60], [96, 54]], 2),
     rect(4, 4, 112, 88, 'none', 4, HL, 2.6), triangle(60, 48, 0.8, '#f2a03c'),
     greyed(rect(40, 94, 40, 16, SKY, 2, C.ink, 1), sun(52, 102, 3), cloud(68, 102, 0.35))),
-  'extrem.dra-in-över': all(bg(SKY), path('M4 4 L64 4 C58 30 66 60 60 112 L4 112 Z', STORMSKY, null), waves(88, SEA, C.white, 3), path('M60 88 L116 88 L116 112 L60 112 Z', '#d9c38a', null), line('M60 88 L116 88', C.ink, 1),
-    darkCloud(22, 22, 1.3), darkCloud(48, 30, 1.1), rain(8, 56, 40, 8, '#dfe8f2'), sun(98, 18, 7), house(88, 88, 1), house(106, 88, 0.8), carrow(42, 54, 64, 46, 86, 54, HL, 3)),
-  'extrem.blåsa-omkull': all(bg('#c8d2dc'), field(98, '#6f9e58'), wind(6, 30, 54, 3, 22), greyed(tree(20, 98, 1.1)),
-    at(70, 98, 1, rect(-3, -4, 6, 4, C.brown, 1, C.ink, 1), g('rotate(64 0 -2)', rect(-2.5, -34, 5, 32, C.brown, 1, C.ink, 1), circle(0, -42, 11, LAND2, C.ink, 1.2))), carrow(62, 50, 84, 52, 98, 76, HL, 2.6), arrow(36, 80, 52, 80, C.grey, 1.6)),
+  'extrem.dra-in-över': all(bg(SKY), waIn('extrem-dra-in-himmel', -24, 0, path('M4 4 L64 4 C58 30 66 60 60 112 L4 112 Z', STORMSKY, null)), waves(88, SEA, C.white, 3), path('M60 88 L116 88 L116 112 L60 112 Z', '#d9c38a', null), line('M60 88 L116 88', C.ink, 1),
+    waIn('extrem-dra-in', -24, 0, darkCloud(22, 22, 1.3), darkCloud(48, 30, 1.1), rain(8, 56, 40, 8, '#dfe8f2')), sun(98, 18, 7), house(88, 88, 1), house(106, 88, 0.8), waIn('extrem-dra-in-pil', -16, 0, carrow(42, 54, 64, 46, 86, 54, HL, 3))),
+  'extrem.blåsa-omkull': all(bg('#c8d2dc'), field(98, '#6f9e58'), waIn('extrem-blasa-omkull-v', -16, 0, wind(6, 30, 54, 3, 22)), greyed(tree(20, 98, 1.1)),
+    at(70, 98, 1, rect(-3, -4, 6, 4, C.brown, 1, C.ink, 1), g('rotate(64 0 -2)', rect(-2.5, -34, 5, 32, C.brown, 1, C.ink, 1), circle(0, -42, 11, LAND2, C.ink, 1.2))), waIn('extrem-blasa-omkull', -10, -8, carrow(62, 50, 84, 52, 98, 76, HL, 2.6)), arrow(36, 80, 52, 80, C.grey, 1.6)),
   'extrem.rotvälta': all(bg(SKY), field(92, '#6f8e4c'), fir(12, 92, 1.1), fir(108, 92, 0.9),
     ellipse(36, 94, 12, 4, '#5a4632', C.ink, 1), rect(44, 80, 46, 7, C.brown, 2, C.ink, 1.2), path('M86 70 L112 83 L86 96 Z', '#3f7d4e', C.ink, 1.2), path('M80 74 L100 83 L80 92 Z', '#4f8f5e', C.ink, 1),
     path('M28 94 C20 66 52 62 48 94 Z', '#7a5a3c', C.ink, 1.3), ...[[-7, -8], [0, -14], [7, -8], [-3, -4], [4, -18]].map(([dx, dy]) => line(`M38 84 l${dx} ${dy}`, '#4a3626', 1.6)), oval(38, 78, 16, 18)),
   'extrem.orkan.2': all(bg('#1f2a48'), stars([[12, 12], [108, 14], [104, 100]]), rect(4, 70, 112, 42, SEA2, 0, null), path('M4 4 L116 4 L116 70 L4 70 Z', SEA, null), path('M70 70 C76 58 96 56 116 62 L116 80 L84 82 Z', LAND, C.ink, 1), spiral(48, 46, 30), ring(48, 46, 36), thermo(102, 32, 0.8, C.red, 0.7)),
   'extrem.stormflod': all(bg(STORMSKY), darkCloud(30, 18, 1.1), wind(10, 32, 44, 2, 22), path('M4 70 L60 70 L60 112 L4 112 Z', '#b9b0a0', C.ink, 1), house(16, 70, 1.1), house(40, 70, 1.1, '#e8d9c0', '#3d6fa0'),
-    path('M4 76 C30 72 50 78 116 66 L116 112 L4 112 Z', 'rgba(95,163,208,0.85)', C.ink, 1), line('M60 92 L116 92', C.grey, 1.6, '4 3'), path('M70 66 q8 -10 16 0 q8 -10 16 0', 'none', C.white, 2), arrow(108, 82, 70, 76, HL, 3), arrow(96, 100, 96, 72, HL, 2.2)),
+    moving('extrem-stormflod', '0%,15%{transform:translate(0,16px)}70%,100%{transform:translate(0,0)}', { dur: 3.2 }, path('M4 76 C30 72 50 78 116 66 L116 112 L4 112 Z', 'rgba(95,163,208,0.85)', C.ink, 1)), line('M60 92 L116 92', C.grey, 1.6, '4 3'), moving('extrem-stormflod-v', '0%,15%{transform:translate(0,16px)}70%,100%{transform:translate(0,0)}', { dur: 3.2 }, path('M70 66 q8 -10 16 0 q8 -10 16 0', 'none', C.white, 2)), waIn('extrem-stormflod-a', 14, 2, arrow(108, 82, 70, 76, HL, 3)), waIn('extrem-stormflod-b', 0, 12, arrow(96, 100, 96, 72, HL, 2.2))),
 
   // 2632 Tromber och tornador
   'extrem.tromb': all(bg('#b4c0cc'), field(96, LAND), path('M4 4 L116 4 L116 30 C80 36 40 36 4 30 Z', '#6b7484', null), funnel(62, 30, 56, 96, 20, 3), ellipse(56, 96, 9, 3, 'rgba(160,140,110,0.7)', null), debris([[48, 88], [66, 86], [60, 80]]),
@@ -146,14 +146,14 @@ export const EXTREME_WEATHER_MOTIFS: Record<string, Svg> = {
     debris([[34, 70], [96, 62], [40, 52], [100, 80], [28, 84], [92, 44]]), car(98, 78, 0.6, C.denim), g('rotate(30 30 60)', rect(26, 58, 10, 4, C.brown, 1, C.ink, 0.8)), house(14, 90, 0.6), box(6, 26, 108, 70)),
   'extrem.virvelvind': all(bg('#f2e6c8'), field(96, DRY), sun(98, 18, 7), carrow(44, 92, 30, 86, 44, 80, HL, 2), carrow(44, 80, 62, 74, 48, 66, HL, 2), carrow(48, 66, 30, 58, 46, 50, HL, 2),
     ...[[38, 88, 0], [54, 78, 60], [36, 70, 120], [56, 60, 30], [40, 52, 90]].map(([x, y, r]) => leaf(x!, y!, r!)), ellipse(46, 96, 12, 2.6, 'rgba(160,130,80,0.5)', null), fig(90, C.green, 'shock', 0.7)),
-  'extrem.virvla': all(bg('#d8e4ee'), field(98, SNOW), house(32, 98, 1.6, '#e8d9c0', '#8c4a3a'), carrow(70, 90, 112, 76, 92, 50, '#7aa0c8', 1.6), carrow(92, 50, 66, 30, 52, 44, '#7aa0c8', 1.6), carrow(52, 44, 64, 66, 84, 64, '#7aa0c8', 1.6),
-    flakes([[74, 86], [100, 72], [96, 52], [74, 34], [56, 46], [66, 62], [86, 62], [108, 88]], 2.6), oval(82, 60, 32, 32)),
+  'extrem.virvla': all(bg('#d8e4ee'), field(98, SNOW), house(32, 98, 1.6, '#e8d9c0', '#8c4a3a'), moving('extrem-virvla', '0%{transform:rotate(-140deg)}100%{transform:rotate(0)}', { dur: 1.8, spin: true }, carrow(70, 90, 112, 76, 92, 50, '#7aa0c8', 1.6), carrow(92, 50, 66, 30, 52, 44, '#7aa0c8', 1.6), carrow(52, 44, 64, 66, 84, 64, '#7aa0c8', 1.6),
+    flakes([[74, 86], [100, 72], [96, 52], [74, 34], [56, 46], [66, 62], [86, 62], [108, 88]], 2.6)), oval(82, 60, 32, 32)),
   'extrem.trattformad': all(bg('#f6f2ea'), path('M14 30 L58 30 L40 96 L32 96 Z', '#b9c4d0', C.ink, 1.6), ellipse(36, 30, 22, 5, '#d4dde6', C.ink, 1.4), box(10, 22, 52, 80),
     greyed(rect(74, 30, 30, 66, '#b9c4d0', 2, C.ink, 1.6), ellipse(89, 30, 15, 4, '#d4dde6', C.ink, 1.4)), arrow(36, 44, 36, 84, HL, 2)),
   'extrem.skydrag': all(bg('#aab8c6'), path('M4 4 L116 4 L116 28 C80 34 40 34 4 28 Z', '#5d6878', null), waves(80, SEA, C.white, 3), funnel(54, 28, 60, 80, 16, 3, '#9aa2ae'), ellipse(60, 80, 10, 3, 'rgba(255,255,255,0.8)', null),
     at(100, 84, 0.6, boat(0, 0, 1)), ring(58, 58, 26), path('M4 100 L36 100 L44 112 L4 112 Z', '#d9c38a', null)),
   'extrem.slita-loss': all(bg(STORMSKY), field(100, '#6f9e58'), wind(6, 24, 44, 3, 20), rect(16, 66, 46, 34, '#e8d9c0', 0, C.ink, 1.2), path('M12 66 L39 46 L66 66 Z', '#7a7f8a', C.ink, 1.2), rect(34, 82, 9, 18, C.dark, 0, null),
-    path('M39 46 L66 66 L54 66 Z', '#d9c9b0', C.ink, 0.8), g('rotate(-30 84 46)', rect(68, 42, 32, 8, '#9aa3ad', 1, C.ink, 1.2), line('M72 46 L96 46', C.ink, 0.6)), arrow(62, 56, 78, 44, HL, 2.6), line('M60 58 l3 -3 M57 60 l3 -3', C.ink, 1.2)),
+    path('M39 46 L66 66 L54 66 Z', '#d9c9b0', C.ink, 0.8), waIn('extrem-slita-loss', -20, 14, g('rotate(-30 84 46)', rect(68, 42, 32, 8, '#9aa3ad', 1, C.ink, 1.2), line('M72 46 L96 46', C.ink, 0.6))), waIn('extrem-slita-loss-pil', -10, 8, arrow(62, 56, 78, 44, HL, 2.6)), line('M60 58 l3 -3 M57 60 l3 -3', C.ink, 1.2)),
   'extrem.stormjägare': all(bg('#9aa6b4'), rect(4, 90, 112, 22, '#d6c08a', 0, null), path('M4 4 L116 4 L116 22 C80 28 40 28 4 22 Z', '#4f5868', null), funnel(28, 22, 30, 90, 30, 8), car(76, 104, 1.6, '#e8e4dc'),
     fig(104, C.orange, 'shock', 0.62), rect(86, 60, 10, 7, C.dark, 1, C.ink, 1), circle(86, 63.5, 2.6, '#9fc4e6', C.ink, 0.8), line('M96 64 L100 66', C.skin, 3), line('M84 63 L52 56', HL, 1.4, '3 2')),
   'extrem.fönsterlös': all(bg('#f3eee4'), rect(4, 104, 112, 8, '#c9b593', 0, null),
@@ -162,18 +162,18 @@ export const EXTREME_WEATHER_MOTIFS: Record<string, Svg> = {
 
   // 2633 Översvämningar
   'extrem.vattennivå': all(bg(SKY), river(90), gauge(60, 40, 104), line('M38 90 L82 90', HL, 2.6), arrow(98, 104, 98, 92, HL, 2.4), arrow(98, 76, 98, 88, HL, 2.4), tree(16, 78, 0.7), tree(104, 78, 0.7)),
-  'extrem.högvatten': all(bg('#d4dde6'), cloud(30, 18, 0.9, C.grey2), river(78, 80), line('M44 96 L76 96', C.grey, 1.6, '4 3'), gauge(60, 50, 104), line('M28 78 L92 78', HL, 2.6), tree(16, 78, 0.7), tree(104, 78, 0.7), arrow(100, 98, 100, 82, HL, 2)),
-  'extrem.svämma-över': all(bg('#c8d2dc'), cloud(60, 16, 1, C.grey2), rain(40, 80, 26, 5), river(74, 80), path('M4 78 L116 78 L116 84 L4 84 Z', 'rgba(95,163,208,0.85)', null), line('M44 98 L76 98', C.grey, 1.6, '4 3'),
-    arrow(40, 78, 14, 78, HL, 2.6), arrow(80, 78, 106, 78, HL, 2.6), tree(22, 78, 0.7), tree(98, 78, 0.7)),
+  'extrem.högvatten': all(bg('#d4dde6'), cloud(30, 18, 0.9, C.grey2), river(78, 80), line('M44 96 L76 96', C.grey, 1.6, '4 3'), gauge(60, 50, 104), waIn('extrem-hogvatten', 0, 14, line('M28 78 L92 78', HL, 2.6)), tree(16, 78, 0.7), tree(104, 78, 0.7), waIn('extrem-hogvatten-pil', 0, 10, arrow(100, 98, 100, 82, HL, 2))),
+  'extrem.svämma-över': all(bg('#c8d2dc'), cloud(60, 16, 1, C.grey2), moving('extrem-svamma-over-r', '0%{transform:translate(0,-8px);opacity:.3}100%{transform:translate(0,0);opacity:1}', { dur: 1 }, rain(40, 80, 26, 5)), river(74, 80), moving('extrem-svamma-over', '0%,20%{opacity:0}60%,100%{opacity:1}', { dur: 3 }, path('M4 78 L116 78 L116 84 L4 84 Z', 'rgba(95,163,208,0.85)', null)), line('M44 98 L76 98', C.grey, 1.6, '4 3'),
+    waIn('extrem-svamma-over-a', 14, 0, arrow(40, 78, 14, 78, HL, 2.6)), waIn('extrem-svamma-over-b', -14, 0, arrow(80, 78, 106, 78, HL, 2.6)), tree(22, 78, 0.7), tree(98, 78, 0.7)),
   'extrem.översvämma': all(bg('#c8d2dc'), field(80, LAND), house(30, 80, 1.3), house(92, 80, 1.3, '#e8d9c0', '#3d6fa0'), tree(60, 80, 0.8), rect(4, 78, 112, 34, 'none', 0, null),
-    path('M4 112 L4 72 C24 70 40 74 60 72 C80 70 96 74 116 72 L116 112 Z', 'rgba(111,148,158,0.75)', C.ink, 1), arrow(14, 96, 28, 96, HL, 2.2), arrow(106, 96, 92, 96, HL, 2.2), arrow(60, 104, 60, 90, HL, 2.2), cloud(60, 20, 1, C.grey2), rain(44, 76, 30, 5)),
+    moving('extrem-oversvamma', '0%,15%{transform:translate(0,22px)}70%,100%{transform:translate(0,0)}', { dur: 3.2 }, path('M4 112 L4 72 C24 70 40 74 60 72 C80 70 96 74 116 72 L116 112 Z', 'rgba(111,148,158,0.75)', C.ink, 1)), waIn('extrem-oversvamma-a', -10, 0, arrow(14, 96, 28, 96, HL, 2.2)), waIn('extrem-oversvamma-b', 10, 0, arrow(106, 96, 92, 96, HL, 2.2)), waIn('extrem-oversvamma-c', 0, 10, arrow(60, 104, 60, 90, HL, 2.2)), cloud(60, 20, 1, C.grey2), rain(44, 76, 30, 5)),
   'extrem.stå-under-vatten': all(bg('#d4dde6'), rect(4, 46, 112, 66, FLOOD, 0, null), line('M4 46 L116 46', FLOOD2, 1.4), rect(10, 20, 30, 26, '#e8d9c0', 0, C.ink, 1.1), path('M6 20 L25 8 L44 20 Z', '#8c4a3a', C.ink, 1.1),
-    car(76, 70, 1.4, C.red), line('M100 46 L100 16', C.ink, 1.6), circle(100, 14, 6, C.white, C.red, 2), rect(4, 46, 112, 66, 'rgba(111,148,158,0.55)', 0, null), line('M4 46 L116 46', C.ink, 1), box(56, 52, 44, 30)),
+    car(76, 70, 1.4, C.red), line('M100 46 L100 16', C.ink, 1.6), circle(100, 14, 6, C.white, C.red, 2), moving('extrem-sta-under-vatten', '0%,15%{transform:translate(0,30px)}70%,100%{transform:translate(0,0)}', { dur: 3.2 }, rect(4, 46, 112, 66, 'rgba(111,148,158,0.55)', 0, null), line('M4 46 L116 46', C.ink, 1)), box(56, 52, 44, 30)),
   'extrem.vårflod': all(bg(SKY), sun(100, 16, 7), path('M4 80 L4 58 L28 22 L48 50 L66 26 L96 66 L116 70 L116 80 Z', '#9a8a78', C.ink, 1.2), path('M20 35 L28 22 L36 34 L32 38 L28 34 L24 38 Z M58 38 L66 26 L74 38 L70 42 L66 38 L62 42 Z', SNOW, C.ink, 0.8),
-    ...[[30, 40], [64, 44]].map(([x, y]) => all(drop(x!, y! + 6, 0.5), arrow(x!, y! + 10, x!, y! + 18, '#5fa3d0', 1.6))), river(78, 80), line('M44 96 L76 96', C.grey, 1.6, '4 3'), arrow(100, 98, 100, 82, HL, 2.2),
+    ...[[30, 40], [64, 44]].map(([x, y], i) => waIn(`extrem-varflod-${i}`, 0, -8, drop(x!, y! + 6, 0.5), arrow(x!, y! + 10, x!, y! + 18, '#5fa3d0', 1.6))), river(78, 80), line('M44 96 L76 96', C.grey, 1.6, '4 3'), waIn('extrem-varflod-pil', 0, 10, arrow(100, 98, 100, 82, HL, 2.2)),
     at(18, 78, 0.8, rect(-1.5, -16, 3, 16, C.white, 1, C.ink, 1), ...[[-5, -18], [4, -20], [0, -24], [6, -14], [-6, -12]].map(([x, y]) => circle(x!, y!, 2.6, '#a8dc7a', C.ink, 0.6))), path('M86 78 l2 -4 l2 4 M94 78 l2 -5 l2 5', 'none', '#e0b23c', 1.6)),
   'extrem.länsa': all(bg('#efe8dc'), rect(4, 50, 112, 4, C.dark, 0, null), rect(4, 4, 112, 46, SKY, 0, null), field(46, LAND), rect(8, 54, 104, 54, '#d9cfbf', 0, C.ink, 1.2), rect(9, 90, 102, 17, FLOOD, 0, null), line('M9 76 L111 76', C.grey, 1.4, '4 3'),
-    pump(38, 100, 1), line('M38 86 C38 70 52 66 52 40 L70 40', '#3d6fa0', 3), arrow(70, 40, 86, 40, HL, 2.6), path('M86 38 q6 2 10 8', 'none', '#5fa3d0', 2.4), fig(80, C.denim, 'smile', 0.5), arrow(54, 98, 44, 98, HL, 1.8)),
+    pump(38, 100, 1), line('M38 86 C38 70 52 66 52 40 L70 40', '#3d6fa0', 3), waIn('extrem-lansa', -10, 0, arrow(70, 40, 86, 40, HL, 2.6)), waPulse('extrem-lansa-v', path('M86 38 q6 2 10 8', 'none', '#5fa3d0', 2.4)), fig(80, C.denim, 'smile', 0.5), waIn('extrem-lansa-b', 8, 0, arrow(54, 98, 44, 98, HL, 1.8))),
 
   // 2634 Värmeböljor
   'extrem.maxtemperatur': all(bg('#fbf4e6'), line('M14 96 L108 96 M14 96 L14 20', C.ink, 1.4), path('M14 84 C30 82 40 40 60 34 C80 40 90 80 108 82', 'none', WARM, 3), circle(60, 34, 4, C.red, C.ink, 1), ring(60, 34, 9),
@@ -186,7 +186,7 @@ export const EXTREME_WEATHER_MOTIFS: Record<string, Svg> = {
     bed(64, 94), head(44, 76), path('M50 80 L94 80 L96 86 L50 86 Z', '#f2c0c0', C.ink, 1), heat(70, 74, 12, WARM, 1.4), heat(82, 74, 12, WARM, 1.4), thermo(102, 66, 0.6, C.red, 0.8), num(102, 34, '20', 9, C.white), oval(102, 52, 11, 28)),
   'extrem.värmerekord': all(bg('#fbf4e6'), line('M10 40 L110 40', C.grey, 2, '5 4'), greyed(thermo(30, 100, 0.55, C.red, 2.6)), thermo(76, 100, 1, C.red, 2.6), line('M70 30 L82 24 M72 40 L84 38', C.red, 1.6), sparkle(86, 28, 4, C.gold), sparkle(64, 32, 3, C.gold),
     at(100, 26, 1, path('M-8 -12 L8 -12 L6 0 C4 6 -4 6 -6 0 Z', C.gold, C.ink, 1.2), path('M-8 -10 C-14 -10 -14 -2 -6 -1 M8 -10 C14 -10 14 -2 6 -1', 'none', C.ink, 1.2), rect(-2, 5, 4, 5, C.gold, 0, C.ink, 1), rect(-7, 10, 14, 4, C.brown, 1, C.ink, 1), num(0, -3, '1', 8)), box(62, 8, 28, 102)),
-  'extrem.uttorkning': all(bg(HOT), sun(100, 18, 8), field(100, '#c9b08a'), fig(46, C.sky, 'sick', 0.9), drop(62, 30, 0.6), drop(30, 36, 0.6), at(84, 100, 1, path('M-6 0 L-6 -22 L-3 -26 L3 -26 L6 -22 L6 0 Z', 'rgba(220,240,252,0.6)', C.ink, 1.2), rect(-3, -30, 6, 4, C.denim, 1, C.ink, 0.8)), ring(84, 86, 16),
+  'extrem.uttorkning': all(bg(HOT), sun(100, 18, 8), field(100, '#c9b08a'), fig(46, C.sky, 'sick', 0.9), waIn('extrem-uttorkning', 0, -6, drop(62, 30, 0.6), drop(30, 36, 0.6)), at(84, 100, 1, path('M-6 0 L-6 -22 L-3 -26 L3 -26 L6 -22 L6 0 Z', 'rgba(220,240,252,0.6)', C.ink, 1.2), rect(-3, -30, 6, 4, C.denim, 1, C.ink, 0.8)), ring(84, 86, 16),
     at(96, 52, 0.9, drop(0, 0, 1.6, '#8cc7e8')), line('M90 58 L102 46', C.red, 2.4)),
   'extrem.luftkonditionering': all(bg('#eef4f8'), rect(4, 100, 112, 12, '#c9b593', 0, null), rect(12, 40, 32, 30, HOT, 1, C.ink, 1.2), sun(28, 52, 5), ac(76, 24, 1.2), ...[60, 76, 92].map((x) => all(line(`M${x} 34 q-4 8 0 16 q4 8 0 16`, COLD, 1.8))),
     fig(80, C.green, 'calm', 0.6), thermo(104, 92, 0.25, COLD, 0.6), oval(76, 24, 28, 12)),
@@ -201,20 +201,20 @@ export const EXTREME_WEATHER_MOTIFS: Record<string, Svg> = {
   // 2636 Snöoväder och halka
   'extrem.snöoväder': all(bg('#aeb8c4'), field(96, SNOW), cloud(60, 16, 1.6, '#8a94a2'), wind(6, 40, 60, 3, 20, '#eef2f6'), flakes([[18, 34], [40, 30], [70, 34], [96, 32], [28, 70], [60, 74], [84, 66], [104, 76], [48, 52], [90, 50]], 2.6),
     house(30, 96, 1.4), path('M4 96 C20 86 34 92 46 96 Z', SNOW, C.ink, 0.8), fir(90, 96, 1.1, '#5f8a6a'), path('M70 96 C86 84 104 88 116 96 Z', SNOW, C.ink, 0.8)),
-  'extrem.snökaos': all(bg('#c8d0da'), rect(4, 80, 112, 32, '#e6eaf0', 0, null), flakes([[14, 18], [40, 14], [70, 20], [98, 12], [24, 40], [60, 36], [92, 42]], 2.2), bus(34, 84, 1.1), car(78, 92, 1.1, C.denim), car(102, 100, 0.9, C.yellow),
+  'extrem.snökaos': all(bg('#c8d0da'), rect(4, 80, 112, 32, '#e6eaf0', 0, null), moving('extrem-snokaos', '0%{transform:translate(0,-12px);opacity:.3}100%{transform:translate(0,0);opacity:1}', { dur: 1.6 }, flakes([[14, 18], [40, 14], [70, 20], [98, 12], [24, 40], [60, 36], [92, 42]], 2.2)), bus(34, 84, 1.1), car(78, 92, 1.1, C.denim), car(102, 100, 0.9, C.yellow),
     path('M4 86 C20 78 50 82 64 88 L64 112 L4 112 Z', SNOW, C.ink, 0.8), path('M64 98 C80 90 100 94 116 92 L116 112 L64 112 Z', SNOW, C.ink, 0.8), triangle(92, 60, 0.9, C.yellow), box(6, 50, 108, 58)),
   'extrem.insnöad': all(bg('#d4dce6'), flakes([[10, 14], [34, 10], [58, 16], [82, 10], [106, 14]], 2),
     rect(10, 42, 54, 44, '#b8402f', 0, C.ink, 1.3), path('M6 42 L37 20 L68 42 Z', C.white, C.ink, 1.3), rect(40, 50, 18, 14, '#f6e7a0', 1, C.ink, 1), head(49, 59, 'ok'), path('M46 62.5 q3 -1.6 6 0', 'none', C.ink, 0.9), rect(16, 58, 12, 28, C.dark, 0, C.ink, 1),
     path('M4 112 L4 62 C14 54 30 56 38 66 C48 70 60 70 72 76 L72 112 Z', SNOW, C.ink, 1.2), oval(24, 70, 14, 18), carrow(40, 34, 30, 28, 22, 50, HL, 2),
     greyed(rect(78, 66, 34, 30, '#b8402f', 0, C.ink, 1.1), path('M75 66 L95 52 L115 66 Z', C.white, C.ink, 1.1), rect(84, 78, 8, 18, C.dark, 0, null), path('M72 112 L72 98 L84 96 L92 96 L116 98 L116 112 Z', SNOW, C.ink, 0.8), rect(84, 96, 8, 16, '#9aa3ad', 0, null))),
-  'extrem.köra-fast.2': all(bg('#d4dce6'), field(92, SNOW), g('rotate(-6 56 88)', car(56, 92, 2.2, C.red)), path('M14 112 L14 92 C30 86 44 92 52 98 C66 92 84 88 106 94 L106 112 Z', SNOW, C.ink, 0.9),
-    ...[[30, 82], [26, 74], [36, 76], [22, 84]].map(([x, y]) => circle(x!, y!, 2, C.white, C.ink, 0.6)), carrow(48, 100, 36, 108, 30, 96, HL, 2), path('M36 92 q-8 -10 -16 -6', 'none', C.grey, 1.4), oval(42, 98, 14, 9)),
+  'extrem.köra-fast.2': all(bg('#d4dce6'), field(92, SNOW), waShake('extrem-kora-fast', g('rotate(-6 56 88)', car(56, 92, 2.2, C.red))), path('M14 112 L14 92 C30 86 44 92 52 98 C66 92 84 88 106 94 L106 112 Z', SNOW, C.ink, 0.9),
+    waIn('extrem-kora-fast-s', 8, 6, ...[[30, 82], [26, 74], [36, 76], [22, 84]].map(([x, y]) => circle(x!, y!, 2, C.white, C.ink, 0.6))), carrow(48, 100, 36, 108, 30, 96, HL, 2), path('M36 92 q-8 -10 -16 -6', 'none', C.grey, 1.4), oval(42, 98, 14, 9)),
 
   // 2637 Vädervarningar
   'extrem.vädervarning': all(bg(STORMSKY), darkCloud(28, 22, 1), wind(8, 40, 52, 2, 14), phone(68, 66, 1.6), triangle(68, 52, 0.9, '#f2a03c'), darkCloud(68, 80, 0.5), line('M60 86 l-2 4 M68 86 l-2 4 M76 86 l-2 4', C.denim, 1), box(48, 30, 40, 72)),
   'extrem.varningsnivå': all(bg('#f6f2ea'), triangle(24, 74, 1.1, '#f2d34e'), triangle(60, 66, 1.4, '#f2a03c'), triangle(98, 56, 1.8, '#e04a3a'), carrow(16, 40, 50, 18, 92, 22, HL, 2.6), line('M8 100 L112 100', C.grey, 1.4)),
   'extrem.hålla-sig-uppdaterad': all(bg('#eef2f6'), fig(30, C.denim, 'smile', 0.9), phone(58, 58, 0.8, all(triangle(0, -4, 0.45, '#f2a03c'), line('M-6 8 L6 8 M-6 11 L3 11', C.grey, 1))), line('M44 58 L46 66', C.skin, 4),
-    carrow(78, 34, 104, 30, 104, 56, HL, 2.4), carrow(104, 60, 104, 84, 80, 82, HL, 2.4), radio(96, 98, 0.6), at(92, 42, 1, circle(0, 0, 8, C.white, C.ink, 1.2), line('M0 0 L0 -5 M0 0 L4 2', C.ink, 1.4))),
+    moving('extrem-uppdaterad', '0%{transform:rotate(-90deg);opacity:.3}60%,100%{transform:rotate(0);opacity:1}', { dur: 2.4, spin: true }, carrow(78, 34, 104, 30, 104, 56, HL, 2.4), carrow(104, 60, 104, 84, 80, 82, HL, 2.4)), radio(96, 98, 0.6), at(92, 42, 1, circle(0, 0, 8, C.white, C.ink, 1.2), line('M0 0 L0 -5 M0 0 L4 2', C.ink, 1.4))),
   'extrem.hemberedskap': all(bg(SKY), rect(4, 106, 112, 6, LAND, 0, null), path('M8 40 L50 10 L92 40 Z', '#b84a3a', C.ink, 1.4), rect(12, 40, 76, 66, '#f6efe0', 0, C.ink, 1.6), line('M50 40 L50 106', C.ink, 1.2),
     rect(16, 50, 26, 22, '#cfe6f5', 1, C.ink, 1), fig(30, C.green, 'smile', 0.32), fig(40, C.orange, 'smile', 0.26),
     shelf(54, 68, 32), shelf(54, 88, 32), shelf(54, 104, 32), jerry(62, 68, 0.5), jerry(74, 68, 0.5), can(82, 68, 0.7), can(60, 88, 0.7), can(68, 88, 0.7, '#3a8a5a'), radio(78, 86, 0.4), torch(66, 102, 0.7), at(80, 104, 0.8, rect(-2, -10, 4, 10, C.white, 1, C.ink, 0.8)), box(52, 54, 36, 54),

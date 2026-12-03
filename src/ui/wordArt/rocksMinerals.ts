@@ -7,7 +7,7 @@
  * Abstract words are small symbolic scenes: the coloured idea dominates and a grey copy stands beside it as contrast
  * where that helps. Digits only; no words, no letters, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waGrow, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -229,7 +229,7 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
   /** pressa ihop: a tall loose stack of layers under a heavy weight with thick arrows pressing down → the same stack pressed thin and tight. */
   'berg.pressa-ihop': all(bg(), ground, ...[0, 1, 2, 3].map((i) => rect(10, 108 - (i + 1) * 13 + 2, 36, 10, [SANDST, '#c9a070', LIME, '#a88a6a'][i]!, 2, C.ink, 1)), ...[0, 1, 2, 3].map((i) => dots(10, 108 - (i + 1) * 13 + 2, 36, 10, 8, '#7a6a5a', 80 + i, 0.8)),
     rect(8, 46, 40, 10, '#5d6470', 2, C.ink, 1.3), press(28, 18, 28, 42), arrow(54, 84, 66, 84, C.accent, 3),
-    ...[0, 1, 2, 3].map((i) => rect(72, 108 - (i + 1) * 6, 38, 6, [SANDST, '#c9a070', LIME, '#a88a6a'][i]!, 0, C.ink, 1)), rect(70, 74, 42, 10, '#5d6470', 2, C.ink, 1.3), press(91, 40, 91, 70), press(78, 46, 82, 70), press(104, 46, 100, 70)),
+    ...[0, 1, 2, 3].map((i) => rect(72, 108 - (i + 1) * 6, 38, 6, [SANDST, '#c9a070', LIME, '#a88a6a'][i]!, 0, C.ink, 1)), moving('berg-pressa-ihop', '0%,10%{transform:translate(0,-14px)}60%,100%{transform:translate(0,0)}', { dur: 2.6 }, rect(70, 74, 42, 10, '#5d6470', 2, C.ink, 1.3), press(91, 40, 91, 70), press(78, 46, 82, 70), press(104, 46, 100, 70))),
   /** sedimentär: the finished rock – a large block of stone built of clear horizontal layers in sandy colours with a small fossil shell in one layer; a grey speckled granite block without layers stands beside it as contrast. */
   'berg.sedimentär': all(bg(), ground, block(8, 40, 62, 68, LIME, all(layersTex(8, 40, 62, 68, ['#e3c48a', '#c9a070', LIME, '#a88a6a', '#e3c48a', '#bfa080', LIME, '#c9a070']), ammonite(44, 76, 0.9), shell(24, 94, 0.6, '#8a7a62')), 8, 'bSd'),
     greyed(block(84, 80, 26, 28, GRAN, granTex(84, 80, 26, 28, 95, 3.4), 6, 'bSd2'))),
@@ -277,8 +277,8 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
     greyed(block(18, 94, 34, 14, LIME, layersTex(18, 94, 34, 14, [LIME, '#b0784e', LIME, '#b0784e']), 4, 'bVk2')), ground),
   /** klyva: an axe coming down into a log on a chopping block, the log splitting lengthwise into two halves that fall apart. */
   'berg.klyva': all(bg(), ground, rect(36, 92, 48, 16, '#8a5a3a', 2, C.ink, 1.4), ellipse(60, 92, 24, 5, '#c99a6a', C.ink, 1.2),
-    path('M42 92 L46 50 L58 48 L58 92 Z', '#d9b07a', C.ink, 1.3), path('M62 92 L62 48 L74 50 L78 92 Z', '#d9b07a', C.ink, 1.3), ellipse(52, 49, 6, 2.4, '#e9cfa0', C.ink, 1), ellipse(68, 49, 6, 2.4, '#e9cfa0', C.ink, 1),
-    rot(60, 46, 0, 1, path('M-7 0 L7 0 L5 -12 L-5 -12 Z', STEEL, C.ink, 1.3)), line('M60 34 L96 14', WOOD, 4), forearm(116, 6, 98, 14), line('M44 60 l-8 -2 M76 60 l8 -2', GREY, 1.4)),
+    moving('berg-klyva-v', '0%,40%{transform:translate(4px,0)}70%,100%{transform:translate(0,0)}', { dur: 2.6 }, path('M42 92 L46 50 L58 48 L58 92 Z', '#d9b07a', C.ink, 1.3)), moving('berg-klyva-h', '0%,40%{transform:translate(-4px,0)}70%,100%{transform:translate(0,0)}', { dur: 2.6 }, path('M62 92 L62 48 L74 50 L78 92 Z', '#d9b07a', C.ink, 1.3)), moving('berg-klyva-v', '0%,40%{transform:translate(4px,0)}70%,100%{transform:translate(0,0)}', { dur: 2.6 }, ellipse(52, 49, 6, 2.4, '#e9cfa0', C.ink, 1)), moving('berg-klyva-h', '0%,40%{transform:translate(-4px,0)}70%,100%{transform:translate(0,0)}', { dur: 2.6 }, ellipse(68, 49, 6, 2.4, '#e9cfa0', C.ink, 1)),
+    moving('berg-klyva-yxa', '0%{transform:translate(5px,-9px)}40%,100%{transform:translate(0,0)}', { dur: 2.6 }, rot(60, 46, 0, 1, path('M-7 0 L7 0 L5 -12 L-5 -12 Z', STEEL, C.ink, 1.3)), line('M60 34 L96 14', WOOD, 4), forearm(116, 6, 98, 14)), line('M44 60 l-8 -2 M76 60 l8 -2', GREY, 1.4)),
   /** skiffer: a house roof covered in rows of flat dark-grey slate tiles; in front, a stack of thin slate slabs, one being split off. */
   'berg.skiffer': all(bg(SKY), ground, path('M10 60 L60 22 L110 60 Z', SLATE, C.ink, 1.6), ...[0, 1, 2, 3, 4].map((i) => line(`M${f1(60 - (i + 1) * 9.6)} ${f1(22 + (i + 1) * 7.3)} L${f1(60 + (i + 1) * 9.6)} ${f1(22 + (i + 1) * 7.3)}`, '#4a535e', 1)),
     ...(() => { const out: Svg[] = []; for (let i = 0; i < 5; i++) { const y = 22 + (i + 1) * 7.3, half = (i + 1) * 9.6; for (let x = 60 - half + 6; x < 60 + half - 2; x += 7) out.push(line(`M${f1(x + (i % 2) * 3)} ${f1(y - 7)} L${f1(x + (i % 2) * 3)} ${f1(y)}`, '#4a535e', 0.8)); } return out; })(),
@@ -317,7 +317,7 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
     arrow(36, 104, 36, 18, C.accent, 2.6), lump(94, 100, 12, 8, '#e2eadc', 9), gem(94, 20, 1.6, '#bfe6f5'), sparkle(106, 12, 3.4, C.yellow), line('M78 101 L84 101 M78 20 L84 20', C.ink, 1.2)),
   /** repa: a hand drags the sharp tip of a crystal across a pane of glass and leaves a thin white scratch behind it. */
   'berg.repa-verb': all(bg(), ground, path('M10 104 L26 44 L110 44 L94 104 Z', 'rgba(190,225,245,0.7)', C.ink, 1.6), line('M30 56 L42 52', C.white, 2), path('M30 88 C44 82 58 80 74 74', 'none', C.white, 2.2), path('M30 88 C44 82 58 80 74 74', 'none', 'rgba(43,42,51,0.35)', 0.6),
-    crystal(78, 74, 8, 14, QTZ, 30), forearm(116, 30, 92, 52), motion(26, 82, -1)),
+    moving('berg-repa', '0%,10%{transform:translate(-40px,13px)}70%,100%{transform:translate(0,0)}', { dur: 2.6 }, crystal(78, 74, 8, 14, QTZ, 30), forearm(116, 30, 92, 52)), motion(26, 82, -1)),
   /** kalkspat: a clear, slanted crystal lying on a striped page; seen through the crystal every line appears twice. */
   'berg.kalkspat': all(bg(), ground, rect(10, 30, 100, 76, C.white, 2, C.ink, 1.4), ...[0, 1, 2, 3, 4, 5, 6].map((i) => line(`M18 ${42 + i * 9} L102 ${42 + i * 9}`, '#5a6270', 2.4)),
     path('M34 52 L74 44 L92 76 L52 86 Z', 'rgba(245,250,252,0.92)', C.ink, 1.4), clip('bKs', 'M34 52 L74 44 L92 76 L52 86 Z', ...[0, 1, 2, 3, 4, 5, 6].map((i) => line(`M18 ${42 + i * 9} L102 ${42 + i * 9}`, '#5a6270', 1.8)), ...[0, 1, 2, 3, 4, 5, 6].map((i) => line(`M18 ${46.5 + i * 9} L102 ${46.5 + i * 9}`, '#5a6270', 1.8))),
@@ -375,9 +375,9 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
     rect(56, 30, 10, 76, C.white, 2, C.ink, 1.3), rect(57.5, 46, 7, 58, C.accent, 1, null),
     greyed(lump(88, 98, 16, 11, '#6a6470', 29), circle(84, 96, 1.8, '#c9cfd6', C.ink, 0.5), circle(94, 100, 1.8, '#c9cfd6', C.ink, 0.5), rect(108, 50, 8, 56, C.white, 2, C.ink, 1.2), rect(109.5, 94, 5, 10, C.accent, 1, null))),
   /** utvinna: a lump of ore goes into a small smelting works with a glowing opening → out comes a shiny metal bar: something valuable taken out of the rock. */
-  'berg.utvinna': all(bg(), ground, lump(18, 98, 12, 10, '#8a8478', 31), ...[[14, 94], [22, 100]].map(([x, y]) => circle(x!, y!, 1.8, COPPER, null)), arrow(32, 96, 40, 96, C.accent, 2.4),
-    rect(42, 62, 40, 46, '#9a5a42', 1, C.ink, 1.4), rect(70, 30, 8, 32, '#7a4a3a', 0.5, C.ink, 1.2), path('M50 108 L50 92 C50 84 74 84 74 92 L74 108 Z', '#3a2a2a', C.ink, 1.2), ellipse(62, 100, 9, 5, HOT, null), ellipse(62, 100, 5, 3, HOT2, null),
-    path('M72 26 C68 18 80 14 76 6', 'none', GREY, 2), arrow(86, 96, 94, 96, C.accent, 2.4), bar(106, 104, 1.1, STEEL), sparkle(108, 90, 3, C.white)),
+  'berg.utvinna': all(bg(), ground, lump(18, 98, 12, 10, '#8a8478', 31), ...[[14, 94], [22, 100]].map(([x, y]) => circle(x!, y!, 1.8, COPPER, null)), waIn('berg-utvinna-in', -8, 0, arrow(32, 96, 40, 96, C.accent, 2.4)),
+    rect(42, 62, 40, 46, '#9a5a42', 1, C.ink, 1.4), rect(70, 30, 8, 32, '#7a4a3a', 0.5, C.ink, 1.2), path('M50 108 L50 92 C50 84 74 84 74 92 L74 108 Z', '#3a2a2a', C.ink, 1.2), waPulse('berg-utvinna-glod', ellipse(62, 100, 9, 5, HOT, null), ellipse(62, 100, 5, 3, HOT2, null)),
+    path('M72 26 C68 18 80 14 76 6', 'none', GREY, 2), waIn('berg-utvinna-ut', -8, 0, arrow(86, 96, 94, 96, C.accent, 2.4)), waIn('berg-utvinna-bar', -14, 0, bar(106, 104, 1.1, STEEL), sparkle(108, 90, 3, C.white))),
 
   // ── 2516 Stenbrott och gruvor ──
   /** schakt: a cut through a mine – a head-frame tower on the surface, a long straight shaft (outlined in orange) going down with a lift cage in it, and tunnels branching off sideways. */
@@ -395,8 +395,8 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
     cart(88, 104, 0.9)),
   /** spränga: a rock cliff blown apart – a big yellow-orange burst with dust clouds and pieces of rock flying out in all directions. */
   'berg.spränga': all(bg(SKY), ground, path('M4 112 L4 50 L40 40 L46 112 Z', '#9a948c', C.ink, 1.4), path('M84 112 L88 44 L116 50 L116 112 Z', '#9a948c', C.ink, 1.4),
-    path('M64 18 L70 40 L92 30 L78 50 L100 62 L76 64 L82 86 L64 70 L50 90 L52 66 L28 70 L46 54 L28 36 L52 44 Z', HOT2, C.ink, 1.4), path('M64 34 L68 46 L80 42 L72 54 L84 60 L70 62 L72 74 L64 66 L56 76 L56 64 L44 64 L54 56 L44 46 L56 50 Z', HOT, null),
-    ...[[18, 24, 20], [100, 20, -30], [104, 76, 40], [14, 82, -20], [40, 14, 10]].map(([x, y, r]) => rot(x!, y!, r!, 1, path('M-5 -3 L3 -5 L6 2 L-2 5 Z', '#7e7870', C.ink, 1))),
+    waGrow('berg-spranga', path('M64 18 L70 40 L92 30 L78 50 L100 62 L76 64 L82 86 L64 70 L50 90 L52 66 L28 70 L46 54 L28 36 L52 44 Z', HOT2, C.ink, 1.4), path('M64 34 L68 46 L80 42 L72 54 L84 60 L70 62 L72 74 L64 66 L56 76 L56 64 L44 64 L54 56 L44 46 L56 50 Z', HOT, null)),
+    waGrow('berg-spranga-bitar', ...[[18, 24, 20], [100, 20, -30], [104, 76, 40], [14, 82, -20], [40, 14, 10]].map(([x, y, r]) => rot(x!, y!, r!, 1, path('M-5 -3 L3 -5 L6 2 L-2 5 Z', '#7e7870', C.ink, 1)))),
     path('M30 100 C24 92 36 86 42 92 C48 84 60 88 58 96 C66 94 70 104 62 106 L32 106 C24 106 24 100 30 100 Z', '#d8d2c8', C.ink, 1.1)),
   /** sprängämne: a rock face with drilled holes, each filled with a charge, wires running to a detonator box marked with a warning triangle. */
   'berg.sprängämne': all(bg(SKY), ground, path('M4 112 L4 20 L80 14 L84 112 Z', '#9a948c', C.ink, 1.6), dots(4, 20, 80, 92, 40, '#7e7870', 251, 1),
@@ -448,7 +448,7 @@ export const ROCKS_MINERALS_MOTIFS: Record<string, Svg> = {
   'berg.stadium': all(bg(), ground, greyed(seedling(16, 100, 0), seedling(40, 100, 1), seedling(96, 100, 3)), seedling(68, 100, 2), rect(54, 64, 28, 44, 'none', 4, C.accent, 2.2), arrow(22, 86, 30, 86, '#9aa3ad', 1.6), arrow(48, 86, 54, 86, '#9aa3ad', 1.6), arrow(82, 86, 86, 86, '#9aa3ad', 1.6)),
   /** transportera: a yellow truck loaded with stones driving along a road, with motion lines behind it. */
   'berg.transportera': all(bg(SKY), rect(4, 96, 112, 16, '#8a8f96', 0, null), line('M10 104 L24 104 M40 104 L54 104 M70 104 L84 104 M100 104 L114 104', C.white, 1.6),
-    truck(64, 98, 1.3, all(lump(-22, -16, 6, 4, '#9a948c', 41, 1), lump(-12, -18, 6, 5, '#8a8478', 43, 1), lump(-2, -16, 5, 4, '#a49c90', 47, 1), lump(-16, -22, 5, 4, '#9a948c', 49, 1))), motion(14, 74, -1)),
+    moving('berg-transportera', '0%{transform:translate(-44px,0)}70%,100%{transform:translate(0,0)}', { dur: 3 }, truck(64, 98, 1.3, all(lump(-22, -16, 6, 4, '#9a948c', 41, 1), lump(-12, -18, 6, 5, '#8a8478', 43, 1), lump(-2, -16, 5, 4, '#a49c90', 47, 1), lump(-16, -22, 5, 4, '#9a948c', 49, 1)))), motion(14, 74, -1)),
   /** ständig: along a band of time that runs through day and night (sun, moon, sun, moon), drops fall from a tap without a single break; below, a grey copy of the band has long gaps with no drops. */
   'berg.ständig': all(bg(), sunI(18, 14), moonI(46, 14), sunI(74, 14), moonI(102, 14), rect(6, 26, 108, 4, '#e8eef4', 1, null), rect(32, 26, 28, 4, '#3d4a66', 0, null), rect(88, 26, 26, 4, '#3d4a66', 0, null),
     ...Array.from({ length: 11 }, (_, i) => drip(f1(10 + i * 10), 46 + (i % 2) * 6, 1.2)), rect(6, 60, 108, 6, C.accent, 3, C.ink, 1.1),

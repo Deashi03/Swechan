@@ -1,11 +1,11 @@
 {
  "id": "m.stormar-och-orkaner",
- "contentVersion": 3,
- "updatedAt": "2026-11-23",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Stormar och orkaner",
  "titleJa": "{嵐|あらし}とハリケーン",
- "descriptionSv": "Stormar och orkaner: oväder, storm, vindstyrka, kuling, orkan, vindby, extremväder, dra in över, härja, blåsa omkull, rotvälta, drabba, strömavbrott, tyfon och stormflod.",
- "descriptionJa": "{嵐|あらし}とハリケーン：{悪天候|あくてんこう}、{嵐|あらし}、{風速|ふうそく}、{海上|かいじょう}の{強風|きょうふう}、ハリケーン{級|きゅう}の{暴風|ぼうふう}、{突風|とっぷう}、{異常気象|いじょうきしょう}、{襲来|しゅうらい}する、{猛威|もうい}をふるう、{風|かぜ}で{倒|たお}れる、{根|ね}こそぎ{倒|たお}れた{木|き}、{襲|おそ}う、{停電|ていでん}、ハリケーン、{台風|たいふう}、{高潮|たかしお}。",
+ "descriptionSv": "Lär dig berätta om stormen Gudrun och om tyfoner i Japan, förstå hur man mäter vindstyrka och vad som skiljer kuling, storm och orkan.",
+ "descriptionJa": "{嵐|あらし}グードルンや{日本|にほん}の{台風|たいふう}について{話|はな}せるようになります。{風|かぜ}の{強|つよ}さの{測|はか}り{方|かた}や、kuling・storm・orkanのちがいを{学|まな}びます。",
  "categoryId": "R05-A02-T04",
  "tags": [
   "natur",
@@ -159,12 +159,42 @@
    }
   ],
   "factSources": [
-   "Stormen Gudrun drog in över södra Sverige den 8–9 januari 2005 med byvindar på över 40 m/s på flera platser; den räknas som en av de svåraste stormarna i Sverige i modern tid (SMHI, ”Stormen Gudrun”).",
-   "Gudrun fällde cirka 75 miljoner kubikmeter skog, ungefär en normal årsavverkning i hela Sverige, med störst skador i Småland; flera hundra tusen elkunder blev strömlösa, en del i flera veckor (Skogsstyrelsen, ”Stormen Gudrun – skogsskador”; Energimyndigheten/Svenska kraftnät, rapporter om stormen Gudrun 2005).",
-   "SMHI:s vindskala bygger på medelvind under 10 minuter; till sjöss kallas 14–24 m/s kuling, 25–32 m/s storm och 33 m/s eller mer orkan (SMHI Kunskapsbanken, ”Beaufortskalan”/”Vindskala”).",
-   "Tropiska cykloner med minst cirka 33 m/s kallas orkaner (hurricanes) över Atlanten och nordöstra Stilla havet och tyfoner i nordvästra Stilla havet (WMO, ”Tropical cyclones”).",
-   "I genomsnitt bildas cirka 25 tyfoner per år och cirka 3 når land på Japans huvudöar; flest tyfoner påverkar Japan i augusti och september (Japan Meteorological Agency, ”台風の上陸数・接近数”, normalvärden).",
-   "Stormflod uppstår när vind och lågt lufttryck höjer havsnivån mot en kust (SMHI Kunskapsbanken, ”Stormflod”; NOAA, ”Storm surge”)."
+   {
+    "text": "Stormen Gudrun drog in över södra Sverige den 8–9 januari 2005 med byvindar på över 40 m/s på flera platser; den räknas som en av de svåraste stormarna i Sverige i modern tid.",
+    "source": "SMHI, ”Stormen Gudrun”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Gudrun fällde cirka 75 miljoner kubikmeter skog, ungefär en normal årsavverkning i hela Sverige, med störst skador i Småland. Flera hundra tusen elkunder blev strömlösa, en del i flera veckor.",
+    "source": "Skogsstyrelsen, ”Stormen Gudrun”; Energimyndigheten, ”Stormen Gudrun – konsekvenser för elförsörjningen”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vindstyrka anges som medelvind under 10 minuter; till sjöss kallas 14–24 m/s kuling, 25–32 m/s storm och 33 m/s eller mer orkan.",
+    "source": "SMHI Kunskapsbanken, ”Beaufortskalan”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tropiska cykloner med medelvind på minst cirka 33 m/s kallas orkaner (hurricanes) över Atlanten och nordöstra Stilla havet och tyfoner i nordvästra Stilla havet.",
+    "source": "WMO, ”Tropical cyclones”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I genomsnitt bildas cirka 25 tyfoner per år, och cirka 3 når land på Japans huvudöar; flest i augusti och september.",
+    "source": "Japan Meteorological Agency, ”台風の発生数・上陸数”, normalvärden 1991–2020",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Stormflod uppstår när vind och lågt lufttryck höjer havsnivån mot en kust.",
+    "source": "SMHI Kunskapsbanken, ”Stormflod”; NOAA, ”Storm surge”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +205,6 @@
    "Hur får du veta att ett oväder drar in?",
    "Varför tror du att stormar ger stora skador i skogen?"
   ]
- }
+ },
+ "standard": 2
 }

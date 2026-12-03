@@ -1,11 +1,11 @@
 {
  "id": "m.markanvandning",
- "contentVersion": 6,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Markanvändning",
  "titleJa": "{土地利用|とちりよう}",
- "descriptionSv": "Markanvändning: markanvändning, jordbruk, åkermark, plöja, betesmark, odlingslandskap, skogsbruk, kalhygge, bebyggelse, exploatera, asfaltera, detaljplan, markägare, naturreservat, prioritera och hållbar.",
- "descriptionJa": "{土地利用|とちりよう}：{土地利用|とちりよう}、{農業|のうぎょう}、{耕地|こうち}、{耕|たがや}す、{放牧地|ほうぼくち}、{農村景観|のうそんけいかん}、{林業|りんぎょう}、{皆伐地|かいばつち}、{市街地|しがいち}、{開発|かいはつ}する、アスファルトで{舗装|ほそう}する、{地区詳細計画|ちくしょうさいけいかく}、{土地|とち}の{所有者|しょゆうしゃ}、{自然保護区|しぜんほごく}、{優先|ゆうせん}する、{持続可能|じぞくかのう}な。",
+ "descriptionSv": "Du lär dig hur marken i Sverige används till skog, jordbruk och bebyggelse, och kan diskutera vem som ska bestämma när olika intressen krockar.",
+ "descriptionJa": "スウェーデンの{土地|とち}が{森林|しんりん}・{農業|のうぎょう}・{市街地|しがいち}にどのように{使|つか}われているかを{学|まな}び、{利害|りがい}がぶつかるときに{誰|だれ}が{決|き}めるべきかを{話|はな}し{合|あ}えるようになります。",
  "categoryId": "R05-A01-T06",
  "tags": [
   "natur",
@@ -159,11 +159,30 @@
    }
   ],
   "factSources": [
-   "Markanvändningen i Sverige: skogsmark omkring 68–69 % av landarealen, jordbruksmark omkring 8 % varav åkermark omkring 6 %, bebyggd mark med tillhörande mark (inklusive vägar) omkring 3 % (SCB, ”Markanvändningen i Sverige”, 2020).",
-   "Åkerarealen var som störst under 1920-talet (omkring 3,7–3,8 miljoner hektar) och är i dag omkring 2,5 miljoner hektar, det vill säga ungefär en tredjedel mindre (Jordbruksverket; SCB).",
-   "Enligt miljöbalken 3 kap. 4 § får brukningsvärd jordbruksmark tas i anspråk för bebyggelse bara för att tillgodose väsentliga samhällsintressen. Kommunen reglerar markanvändningen i detaljplaner enligt plan- och bygglagen.",
-   "Den bästa åkermarken finns i Skåne och i Mälardalen; kalavverkning är den vanligaste avverkningsmetoden i svenskt skogsbruk (Skogsstyrelsen). Betesdjur håller odlingslandskapet öppet (Naturvårdsverket).",
-   "Läraren Sara och Kenji är påhittade."
+   {
+    "text": "Markanvändningen i Sverige: skogsmark omkring 68–69 procent av landarealen, jordbruksmark omkring 8 procent, varav åkermark omkring 6 procent, och bebyggd mark med tillhörande mark (inklusive vägar) omkring 3 procent.",
+    "source": "SCB (Markanvändningen i Sverige, 2020)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Åkerarealen var som störst under 1920-talet (omkring 3,7–3,8 miljoner hektar) och är i dag omkring 2,5 miljoner hektar, det vill säga ungefär en tredjedel mindre.",
+    "source": "Jordbruksverket; SCB",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Enligt miljöbalken 3 kap. 4 § får brukningsvärd jordbruksmark bebyggas bara för att tillgodose väsentliga samhällsintressen. Kommunen reglerar markanvändningen i detaljplaner enligt plan- och bygglagen.",
+    "source": "Miljöbalken (1998:808) 3 kap. 4 §; plan- och bygglagen (2010:900)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den bästa åkermarken finns i Skåne och i Mälardalen; kalavverkning är den vanligaste avverkningsmetoden i svenskt skogsbruk. Betesdjur håller odlingslandskapet öppet.",
+    "source": "Jordbruksverket; Skogsstyrelsen; Naturvårdsverket",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +193,6 @@
    "Vad tycker du om kalhyggen?",
    "Hur kan man använda marken på ett hållbart sätt?"
   ]
- }
+ },
+ "standard": 2
 }
