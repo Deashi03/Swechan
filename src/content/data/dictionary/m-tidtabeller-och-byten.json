@@ -26,6 +26,7 @@
        "ja": "{次|つぎ}のバスがいつか{時刻表|じこくひょう}で{見|み}て。"
       }
      ],
+     "labelSv": "buss och tåg",
      "tags": [
       "resor",
       "kollektivtrafik",
@@ -33,9 +34,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.tidtabell.2",
+     "ja": "{予定|よてい}、スケジュール",
+     "defSv": "En plan för när olika saker ska hända.",
+     "defJa": "いろいろなことをいつするかの{計画|けいかく}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi håller tidtabellen.",
+       "ja": "{私|わたし}たちは{予定|よてい}どおりに{進|すす}んでいます。"
+      }
+     ],
+     "labelSv": "plan",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avgångstavla",
@@ -72,7 +97,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ankomst",
@@ -109,7 +138,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ankomma",
@@ -150,7 +183,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.byte",
@@ -299,7 +336,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.direktbuss",
@@ -336,7 +377,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.realtid",
@@ -362,6 +407,10 @@
       {
        "sv": "I appen ser man bussarna i realtid.",
        "ja": "アプリでバスの{位置|いち}をリアルタイムで{見|み}られます。"
+      },
+      {
+       "sv": "Avgångstavlan visar tiderna i realtid.",
+       "ja": "{発車案内板|はっしゃあんないばん}はリアルタイムで{時刻|じこく}を{表示|ひょうじ}します。"
       }
      ],
      "explanation": {
@@ -373,11 +422,23 @@
       "kollektivtrafik",
       "tid"
      ],
+     "collocations": [
+      "i realtid",
+      "följa bussen i realtid"
+     ],
+     "usageNote": {
+      "sv": "En avgångstavla på stationen kan också visa avgångar i realtid, men i appen kan man dessutom se var bussen är på kartan.",
+      "ja": "{駅|えき}の{発車案内板|はっしゃあんないばん}（avgångstavla）もリアルタイムで{発車|はっしゃ}を{表示|ひょうじ}することがありますが、アプリでは{地図|ちず}の{上|うえ}でバスがどこにいるかも{見|み}られます。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.var-tionde-minut",
@@ -409,7 +470,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.turtäthet",
@@ -435,6 +500,10 @@
       {
        "sv": "Turtätheten är bättre på dagen.",
        "ja": "{昼間|ひるま}のほうが{本数|ほんすう}が{多|おお}いです。"
+      },
+      {
+       "sv": "Kommunen vill öka turtätheten på linje 4.",
+       "ja": "{市|し}は4{番|ばん}{路線|ろせん}の{運行本数|うんこうほんすう}を{増|ふ}やしたいと{考|かんが}えています。"
       }
      ],
      "explanation": {
@@ -446,11 +515,24 @@
       "kollektivtrafik",
       "tid"
      ],
+     "collocations": [
+      "hög turtäthet",
+      "låg turtäthet",
+      "öka turtätheten"
+     ],
+     "usageNote": {
+      "sv": "Om bussen går var tionde minut är turtätheten hög. Om avgångarna är glesa är turtätheten låg.",
+      "ja": "バスが10{分|ぷん}ごと（var tionde minut）に{来|く}るなら、{運行本数|うんこうほんすう}は{多|おお}いです。{発車|はっしゃ}がまばら（glesa）なら、{運行本数|うんこうほんすう}は{少|すく}ないです。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gles",
@@ -475,6 +557,10 @@
       {
        "sv": "På landet är bussarna glesa.",
        "ja": "{田舎|いなか}ではバスの{本数|ほんすう}が{少|すく}ないです。"
+      },
+      {
+       "sv": "På kvällen är avgångarna glesa.",
+       "ja": "{夜|よる}は{発車|はっしゃ}の{本数|ほんすう}が{少|すく}ないです。"
       }
      ],
      "explanation": {
@@ -486,11 +572,24 @@
       "kollektivtrafik",
       "tid"
      ],
+     "collocations": [
+      "glesa avgångar",
+      "gles trafik",
+      "en gles skog"
+     ],
+     "usageNote": {
+      "sv": "Glesa avgångar betyder låg turtäthet: i tidtabellen är det långt mellan bussarna, och sista bussen kan gå tidigt.",
+      "ja": "{発車|はっしゃ}がまばらだということは、{運行本数|うんこうほんすう}（turtäthet）が{少|すく}ないということです。{時刻表|じこくひょう}（tidtabell）ではバスとバスの{間|あいだ}が{長|なが}く、{終|しゅう}バス（sista bussen）が{早|はや}いこともあります。"
+     },
      "quality": {
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nattbuss",
@@ -527,7 +626,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.helgtrafik",
@@ -564,7 +667,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sista-bussen",
@@ -596,7 +703,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.reception",
@@ -62,15 +66,40 @@
        "ja": "{鍵|かぎ}はフロントに{預|あず}けてください。"
       }
      ],
+     "labelSv": "hotell",
      "tags": [
       "resor",
       "hotell"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.reception.2",
+     "ja": "レセプション、{歓迎会|かんげいかい}",
+     "defSv": "En fin fest där man tar emot och hälsar på gäster, till exempel efter ett bröllop.",
+     "defJa": "{結婚式|けっこんしき}の{後|あと}などに、{招待|しょうたい}したお{客|きゃく}さんを{迎|むか}える{改|あらた}まったパーティー。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter bröllopet var det reception på hotellet.",
+       "ja": "{結婚式|けっこんしき}の{後|あと}、ホテルでレセプションがありました。"
+      }
+     ],
+     "labelSv": "fest",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.receptionist",
@@ -106,7 +135,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lediga-rum",
@@ -137,7 +170,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.enkelrum",
@@ -173,7 +210,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dubbelrum",
@@ -209,7 +250,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tvåbäddsrum",
@@ -245,7 +290,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.svit",
@@ -271,8 +320,13 @@
       {
        "sv": "De bodde i en svit på bröllopsresan.",
        "ja": "{二人|ふたり}は{新婚|しんこん}{旅行|りょこう}でスイートルームに{泊|と}まりました。"
+      },
+      {
+       "sv": "Sviten har ett eget vardagsrum med utsikt över havet.",
+       "ja": "そのスイートルームには、{海|うみ}が{見|み}える{専用|せんよう}のリビングがあります。"
       }
      ],
+     "labelSv": "hotell",
      "explanation": {
       "sv": "En svit är det finaste och dyraste rummet på ett hotell. Den har ofta ett eget vardagsrum, ett sovrum och ett stort badrum. Man bor i en svit på speciella resor, till exempel en bröllopsresa. Ordet betyder egentligen att flera rum hör ihop.",
       "ja": "「svit」はホテルでいちばん{豪華|ごうか}で{高|たか}い{部屋|へや}です。よく{専用|せんよう}のリビング、{寝室|しんしつ}、{大|おお}きな{浴室|よくしつ}があります。{新婚|しんこん}{旅行|りょこう}など{特別|とくべつ}な{旅|たび}で{泊|と}まります。もともとは、いくつかの{部屋|へや}がつながっているという{意味|いみ}です。"
@@ -283,9 +337,65 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "collocations": [
+      "bo i en svit",
+      "boka en svit",
+      "hotellets finaste svit"
+     ],
+     "usageNote": {
+      "sv": "Alla rum på ett hotell är hotellrum, men en svit är ett särskilt stort och fint hotellrum med flera rum.",
+      "ja": "ホテルの{部屋|へや}はどれも「hotellrum」ですが、「svit」はいくつかの{部屋|へや}がある、{特別|とくべつ}に{広|ひろ}くて{豪華|ごうか}な{部屋|へや}です。"
      }
+    },
+    {
+     "id": "s.svit.2",
+     "ja": "{後遺症|こういしょう}、（{悪|わる}い）{影響|えいきょう}",
+     "defSv": "Problem som finns kvar efter en sjukdom eller en olycka.",
+     "defJa": "{病気|びょうき}や{事故|じこ}のあとに{残|のこ}る{問題|もんだい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har fortfarande sviter efter olyckan.",
+       "ja": "{彼|かれ}には{今|いま}も{事故|じこ}の{後遺症|こういしょう}があります。"
+      }
+     ],
+     "labelSv": "följder",
+     "usageNote": {
+      "sv": "Används nästan bara i plural: sviter, sviterna efter något.",
+      "ja": "ほとんど{複数形|ふくすうけい}だけで{使|つか}います：sviter、sviterna efter …（…の{後遺症|こういしょう}）。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
+    },
+    {
+     "id": "s.svit.3",
+     "ja": "{組曲|くみきょく}",
+     "defSv": "Ett musikstycke med flera delar som hör ihop.",
+     "defJa": "いくつかの{部分|ぶぶん}がつながってできている{音楽|おんがく}の{作品|さくひん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon spelade en svit i fyra delar på piano.",
+       "ja": "{彼女|かのじょ}はピアノで、4つの{部分|ぶぶん}からなる{組曲|くみきょく}を{弾|ひ}きました。"
+      }
+     ],
+     "labelSv": "musik",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nyckelkort",
@@ -321,7 +431,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.extrasäng",
@@ -357,7 +471,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.minibar",
@@ -393,7 +511,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rumsservice",
@@ -429,7 +551,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stör-ej",
@@ -458,9 +584,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Stör ej betyder att man inte vill att någon ska komma in eller störa. På hotell hänger man skylten på dörren, så att ingen kommer in och städar.",
+      "ja": "「Stör ej」は、{誰|だれ}にも{入|はい}ってきたり{邪魔|じゃま}したりしてほしくないという{意味|いみ}です。ホテルでは、{誰|だれ}も{掃除|そうじ}に{入|はい}ってこないように、この{札|ふだ}をドアにかけます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.havsutsikt",
@@ -496,7 +630,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vandrarhem",
@@ -522,6 +660,10 @@
       {
        "sv": "Vi bodde på vandrarhem för att spara pengar.",
        "ja": "お{金|かね}を{節約|せつやく}するためにユースホステルに{泊|と}まりました。"
+      },
+      {
+       "sv": "Vandrarhemmet hade ett stort kök som alla fick använda.",
+       "ja": "そのユースホステルには、{誰|だれ}でも{使|つか}える{大|おお}きな{台所|だいどころ}がありました。"
       }
      ],
      "explanation": {
@@ -534,9 +676,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "bo på vandrarhem",
+      "ett vandrarhem i stan"
+     ],
+     "usageNote": {
+      "sv": "Ett hotellrum har man för sig själv, med egen säng och ofta eget badrum. På ett vandrarhem kan man också hyra ett eget rum, men ofta delar man rum, kök och toalett med andra.",
+      "ja": "「hotellrum」は{自分|じぶん}だけの{部屋|へや}で、{自分|じぶん}のベッドがあり、よく{専用|せんよう}のバスルームもあります。「vandrarhem」でも{個室|こしつ}を{借|か}りられますが、よくほかの{人|ひと}と{部屋|へや}・{台所|だいどころ}・トイレを{共有|きょうゆう}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

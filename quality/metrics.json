@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 2015,
-  "B2+ med ett exempel": 7550,
-  "B2+ utan användningsuppgift": 7160,
-  "abstrakt B1 utan förklaring": 1411,
+  "B2+ förväxlingsord som inte nämns": 1926,
+  "B2+ med ett exempel": 7436,
+  "B2+ utan användningsuppgift": 7053,
+  "abstrakt B1 utan förklaring": 1368,
   "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 1261,
+  "beskrivning som bara räknar upp orden": 1219,
   "frågeförklaring citerar text som saknas": 0,
-  "glosa med två betydelser": 3,
+  "glosa med två betydelser": 2,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 470,
+  "ord med animation": 469,
   "ord utan bild": 0,
   "planerad animation saknas": 74,
-  "poster med flera betydelser": 849,
+  "poster med flera betydelser": 827,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 2929
+  "verb och processord utan animation": 2804
  },
  "exceptions": [
   {
@@ -198,16 +198,30 @@
   {
    "date": "2026-12-03",
    "metric": "ord med animation",
-   "reason": "B6 R05-A01 lämnar äldre-omfånget",
+   "reason": "B6 Resor & lokaltrafik (R01-A06) lämnar äldre-omfånget",
    "from": 474,
-   "to": 470
+   "to": 473
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 Resor & lokaltrafik (R01-A06) lämnar äldre-omfånget",
+   "from": 866,
+   "to": 845
+  },
+  {
+   "date": "2026-12-03",
+   "metric": "ord med animation",
+   "reason": "B6 R05-A01 lämnar äldre-omfånget",
+   "from": 473,
+   "to": 469
   },
   {
    "date": "2026-12-03",
    "metric": "poster med flera betydelser",
    "reason": "B6 R05-A01 lämnar äldre-omfånget",
-   "from": 866,
-   "to": 849
+   "from": 845,
+   "to": 827
   }
  ]
 }

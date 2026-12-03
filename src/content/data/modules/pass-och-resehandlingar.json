@@ -1,11 +1,11 @@
 {
  "id": "m.pass-och-resehandlingar",
- "contentVersion": 4,
- "updatedAt": "2026-11-27",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Pass och resehandlingar",
  "titleJa": "パスポートと{渡航|とこう}{書類|しょるい}",
- "descriptionSv": "Pass och resehandlingar: pass, passfoto, visum, passkontroll, gräns, gränskontroll, Schengenområdet, nationalitet, medborgare, medborgarskap, uppehållstillstånd, ambassad, resehandling, reseförsäkring och förtulla.",
- "descriptionJa": "パスポートと{渡航|とこう}{書類|しょるい}：パスポート、パスポート{写真|しゃしん}、ビザ、{出入国|しゅつにゅうこく}{審査|しんさ}、{国境|こっきょう}、{国境|こっきょう}{検問|けんもん}、シェンゲン{圏|けん}、{国籍|こくせき}、{国民|こくみん}、{市民権|しみんけん}、{在留|ざいりゅう}{許可|きょか}、{大使館|たいしかん}、{渡航|とこう}{書類|しょるい}、{旅行|りょこう}{保険|ほけん}、{申告|しんこく}する。",
+ "descriptionSv": "Lär dig prata om pass, visum och andra papper du behöver för att resa, och om skillnaden mellan att vara medborgare och att ha uppehållstillstånd.",
+ "descriptionJa": "{旅|たび}に{必要|ひつよう}なパスポートやビザなどの{書類|しょるい}について{話|はな}せるようになります。{国民|こくみん}であることと{在留|ざいりゅう}{許可|きょか}を{持|も}っていることの{違|ちが}いも{分|わ}かるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
   "resor",
@@ -87,8 +87,8 @@
    "Nu ska hon resa hem till Japan över jul. Först kollar hon sitt pass. Det går ut snart, så hon måste förnya det på Japans ambassad i Stockholm. Hon tar ett nytt passfoto.",
    "Japaner behöver inget visum till Sverige för korta resor. Men Yui bor här, så hon måste visa sitt kort om uppehållstillstånd i passkontrollen.",
    "Hon köper också en reseförsäkring. Innan hon åker lägger hon alla resehandlingar på samma ställe: pass, biljett och försäkring.",
-   "På vägen hem mellanlandar hon i Helsingfors. Eftersom Sverige och Finland båda ingår i Schengenområdet, är det ingen gränskontroll mellan dem. Men vid gränsen i Japan frågar tullen: – Har du något att förtulla?",
-   "Hennes svenska vän Jonas frågar en gång om hon vill byta nationalitet. – Nej, säger Yui. Japan tillåter inte två medborgarskap."
+   "På vägen hem mellanlandar hon i Helsingfors. Sverige och Finland ingår båda i Schengenområdet. Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet. I Japan blir det gränskontroll igen, och vid gränsen frågar tullen: – Har du något att förtulla?",
+   "Hennes svenska vän Jonas frågar en gång om hon vill byta nationalitet. – Nej, säger Yui. Japan tillåter i regel inte två medborgarskap."
   ],
   "questions": [
    {
@@ -125,10 +125,10 @@
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Det är gränskontroll mellan Sverige och Finland.",
-    "correct": false,
-    "explanationSv": "… är det ingen gränskontroll mellan dem.",
-    "explanationJa": "ありません。"
+    "statementSv": "Yui går igenom passkontrollen i Helsingfors.",
+    "correct": true,
+    "explanationSv": "Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet.",
+    "explanationJa": "はい。シェンゲン{圏|けん}を{出|で}るヘルシンキで{審査|しんさ}を{受|う}けます。"
    },
    {
     "kind": "choice",
@@ -151,12 +151,35 @@
     "focus": "inference",
     "statementSv": "Yui vill inte bli svensk medborgare nu.",
     "correct": true,
-    "explanationSv": "Nej, säger Yui. Japan tillåter inte två medborgarskap.",
+    "explanationSv": "Nej, säger Yui. Japan tillåter i regel inte två medborgarskap.",
     "explanationJa": "なりたくありません。"
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Japanska medborgare behöver inte visum för korta besök i Sverige (upp till 90 dagar).",
+    "source": "Migrationsverket, ”Besöka Sverige upp till 90 dagar”; förordning (EU) 2018/1806, bilaga II",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Japans ambassad i Stockholm tar emot ansökningar om nytt japanskt pass.",
+    "source": "Japans ambassad i Sverige (se.emb-japan.go.jp), konsulära tjänster",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som lämnar Schengenområdet går igenom passkontroll vid den yttre gränsen, till exempel i Helsingfors vid flyg till Japan.",
+    "source": "Kodex om Schengengränserna, förordning (EU) 2016/399",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Japan tillåter i regel inte dubbelt medborgarskap: den som har två medborgarskap måste välja ett.",
+    "source": "Japans justitieministerium (法務省), ”The Choice of Nationality”; japanska nationalitetslagen (lag nr 147 från 1950)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -167,5 +190,6 @@
    "Köper du alltid reseförsäkring?",
    "Vad tycker du om att kunna ha två medborgarskap?"
   ]
- }
+ },
+ "standard": 2
 }
