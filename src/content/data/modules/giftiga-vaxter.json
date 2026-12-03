@@ -1,11 +1,11 @@
 {
  "id": "m.giftiga-vaxter",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Giftiga växter",
  "titleJa": "{有毒植物|ゆうどくしょくぶつ}",
- "descriptionSv": "Giftiga växter: giftig, giftväxt, gift, förgiftning, förtära, ätlig, förväxla, liljekonvalj, fingerborgsblomma, stormhatt, odört, tibast, besksöta, jätteloka, växtsaft, blåsa, illamående och kräkas.",
- "descriptionJa": "{有毒植物|ゆうどくしょくぶつ}：{有毒|ゆうどく}な、{有毒植物|ゆうどくしょくぶつ}、{毒|どく}、{中毒|ちゅうどく}、{摂取|せっしゅ}する、{食|た}べられる、{取|と}り{違|ちが}える、スズラン、ジギタリス、トリカブト、ドクゼリ、セイヨウオニシバリ、ビタースイート、ジャイアント・ホグウィード、{植物|しょくぶつ}の{汁|しる}、{水|みず}ぶくれ、{吐|は}き{気|け}、{吐|は}く。",
+ "descriptionSv": "Lär dig känna igen vanliga giftiga växter i Sverige, vad som gör dem farliga och vad man gör om någon har ätit av en giftig växt.",
+ "descriptionJa": "スウェーデンによくある{有毒植物|ゆうどくしょくぶつ}の{見分|みわ}け{方|かた}と{危険|きけん}な{理由|りゆう}、そして{有毒植物|ゆうどくしょくぶつ}を{口|くち}にしてしまったときにすべきことを{学|まな}びます。",
  "categoryId": "R05-A04-T02",
  "tags": [
   "natur",
@@ -99,7 +99,7 @@
    "I förskolans trädgård växer liljekonvaljer, fingerborgsblommor och stormhatt. – De är vackra, men alla tre innehåller gift, säger Elin. Stormhatten är en av de mest giftiga växterna i Norden. Kenta blir förvånad. Han kände igen stormhatten från Japan, men han visste inte att den fanns i Sverige.",
    "Vid sjön visar Elin en växt med vita blommor som ett paraply. – Det är odört. Den är farlig, eftersom man kan förväxla den med ätliga växter. Vid stranden klättrar besksöta med blanka röda bär. I skogen växer tibast, som också har röda bär. – Röda bär lockar barn, så vi lär dem att aldrig äta bär utan att fråga.",
    "Längs vägen står några enorma växter som är högre än Kenta. Det är jätteloka. – Rör den inte! säger Elin. Om man får växtsaften på huden och sedan är i solen kan man få stora blåsor, ungefär som brännskador.",
-   "Tillbaka på förskolan går de igenom vad man ska göra om ett barn har förtärt en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring efter råd. Om barnet får illamående, kräks eller blir trött kan det vara en förgiftning, och då ska man ringa 112. Kenta skriver upp allt i sin telefon."
+   "Tillbaka på förskolan går de igenom vad man ska göra om ett barn har förtärt en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring efter råd. Om barnet får illamående eller kräks kan det vara en förgiftning. Om barnet blir mycket trött eller får svårt att andas ska man ringa 112. Kenta skriver upp allt i sin telefon."
   ],
   "questions": [
    {
@@ -167,9 +167,30 @@
    }
   ],
   "factSources": [
-   "Giftighet hos liljekonvalj, fingerborgsblomma, stormhatt, odört, tibast och besksöta: Giftinformationscentralen, växtlistan (giftinformation.se), kontrollerad 2026.",
-   "Jätteloka (Heracleum mantegazzianum): från Kaukasus, invasiv främmande art; växtsaften gör huden ljuskänslig och kan ge blåsor (Naturvårdsverket; Giftinformationscentralen).",
-   "Råd vid misstänkt förgiftning (ta bort rester ur munnen, ge lite att dricka, ring efter råd, vid akuta symtom 112): Giftinformationscentralen och 1177 Vårdguiden. Rådet kan ändras."
+   {
+    "text": "Liljekonvalj, fingerborgsblomma, stormhatt, odört, tibast och besksöta är giftiga.",
+    "source": "Giftinformationscentralen, växtlistan",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stormhatten är en av de giftigaste växterna i Norden.",
+    "source": "Giftinformationscentralen, ”Stormhatt”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Jättelokan kommer från Kaukasus och är en invasiv främmande art. Växtsaften gör huden känslig för sol och kan ge blåsor.",
+    "source": "Naturvårdsverket, ”Jätteloka”; Giftinformationscentralen",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Har någon ätit av en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring Giftinformationscentralen för råd. Vid allvarliga symtom, till exempel svårt att andas eller om personen är svår att väcka, ring 112.",
+    "source": "Giftinformationscentralen; 1177 Vårdguiden",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +201,6 @@
    "Vad skulle du göra om ett barn hade ätit av en okänd växt?",
    "Tycker du att man ska ha giftiga växter i trädgårdar där barn leker?"
   ]
- }
+ },
+ "standard": 2
 }
