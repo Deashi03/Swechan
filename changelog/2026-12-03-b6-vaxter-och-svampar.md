@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-04: etapp B6 och B7, Växter & svampar (R05-A04) enligt standard 2
+## Osläppt – 2026-12-03: etapp B6 och B7, Växter & svampar (R05-A04) enligt standard 2
 
 Fjärde överämnet i region 5. Alla 42 befintliga moduler i *Växter & svampar* har nu `"standard": 2` och uppfyller kvalitetskontraktet. Det var 1 200 kontraktsfel, och alla är rättade. Språkgranskningen B7 gjordes i samma pass.
 
