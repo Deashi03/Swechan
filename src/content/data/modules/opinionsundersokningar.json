@@ -1,11 +1,15 @@
 {
  "id": "m.opinionsundersokningar",
  "contentVersion": 6,
+<<<<<<< HEAD
+=======
+ "standard": 2,
+>>>>>>> b6/a06-c
  "updatedAt": "2026-12-03",
  "titleSv": "Opinionsundersökningar",
  "titleJa": "{世論調査|よろんちょうさ}",
- "descriptionSv": "Opinionsundersökningar: opinion, opinionsundersökning, opinionsmätning, opinionsinstitut, väljarbarometer, tillfråga, urval, slumpmässig, representativ, respondent, svarsfrekvens, felmarginal, statistiskt säkerställd, väljarstöd, procentenhet, gå framåt och backa.",
- "descriptionJa": "{世論調査|よろんちょうさ}：{世論|よろん}、{世論調査|よろんちょうさ}、（{政党|せいとう}{支持|しじ}の）{世論調査|よろんちょうさ}、{世論調査|よろんちょうさ}{機関|きかん}、{政党|せいとう}{支持率|しじりつ}{調査|ちょうさ}、{意見|いけん}を{尋|たず}ねる、{標本|ひょうほん}、{無作為|むさくい}の、{代表的|だいひょうてき}な、{回答者|かいとうしゃ}、{回答率|かいとうりつ}、{誤差|ごさ}、{統計的|とうけいてき}に{有意|ゆうい}な、{支持率|しじりつ}、ポイント、{支持|しじ}を{伸|の}ばす、{支持|しじ}を{減|へ}らす。",
+ "descriptionSv": "Du lär dig att läsa och förstå opinionsmätningar. Du får veta hur ett opinionsinstitut frågar väljarna, vad felmarginal och svarsfrekvens betyder och när en förändring är statistiskt säkerställd.",
+ "descriptionJa": "{世論|よろん}{調査|ちょうさ}の{読|よ}み{方|かた}と{理解|りかい}のしかたを{学|まな}びます。{世論|よろん}{調査|ちょうさ}{機関|きかん}が{有権者|ゆうけんしゃ}にどう{質問|しつもん}するのか、{誤差|ごさ}や{回答率|かいとうりつ}が{何|なに}を{意味|いみ}するのか、そしていつ{変化|へんか}が{統計的|とうけいてき}に{有意|ゆうい}と{言|い}えるのかがわかります。",
  "categoryId": "R03-A06-T05",
  "tags": [
   "debatt",
@@ -163,7 +167,12 @@
    }
   ],
   "factSources": [
-   "Kommunen, partierna, siffrorna och personerna är påhittade. Att en felmarginal på cirka 2 procentenheter är vanlig vid 1 000 intervjuer stämmer ungefär för andelar nära 10–20 procent."
+   {
+    "text": "Om man frågar 1 000 slumpmässigt utvalda personer är felmarginalen ungefär ±2 procentenheter för ett parti som har 10–20 procent (med 95 procents säkerhet).",
+    "source": "Standardformeln för felmarginalen för en andel, 1,96 · √(p(1 − p)/n); Statistiska centralbyrån, Partisympatiundersökningen (scb.se)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

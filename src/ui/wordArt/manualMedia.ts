@@ -3,7 +3,11 @@
  * skärmar, mikrofoner, pratbubblor och vågar, och kontrastpar för saklig mot vinklad framställning.
  * Orange visar det ordet betyder, grått det som ordet inte är. Bara siffror, tecken och symboler; inga ord.
  */
+<<<<<<< HEAD
 import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, waSway, type Svg } from './kit';
+=======
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
+>>>>>>> b6/a06-c
 import { HL, T, heart, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -42,7 +46,7 @@ export const MANUAL_MEDIA_MOTIFS: Record<string, Svg> = {
   'manm2.åsiktsfrihet': all(...[0, 1, 2].map((i) => all(bust(20 + i * 40, 86, 0.75, [C.green, C.sky, C.yellow][i]!, i === 1), thought(20 + i * 40, 36, 30, [check(20, 36, C.green, 0.7), cross(60, 36, C.red, 0.7), T(100, 42, '?', 12, HL)][i]!)))),
   'manm2.inskränkning': all(rect(10, 30, 100, 60, C.white, 4, C.ink, 1.8), waIn('b5-inskrankning-1', 20, 0, rect(10, 30, 40, 60, SOFT, 4, HL, 2.4)), waIn('b5-inskrankning-2', -20, 0, rect(70, 30, 40, 60, SOFT, 4, HL, 2.4)), bust(60, 58, 0.6, C.green), arrow(48, 104, 56, 104, HL, 2.4), arrow(72, 104, 64, 104, HL, 2.4)),
   'manm2.pressfrihet': all(paper(14, 30, 50, 64), mic(84, 60, 1.6), greyed(lock(100, 100, 0.8, C.grey2)), cross(100, 100, HL, 1.2), path('M18 22 L58 22', HL, '2.4'), path('M66 30 C72 18 80 14 90 16', 'none', HL, 2)),
-  'manm2.ensamansvar': all(bust(60, 50, 1.3, HL), ...[[16, 96], [40, 104], [80, 104], [104, 96]].map(([x, y]) => bust(x!, y!, 0.45, C.grey2)), rect(42, 74, 36, 26, C.tan, 2, C.ink, 1.6), T(60, 92, '§', 14), T(98, 24, '1', 22, HL)),
+  'manm2.ensamansvar': all(waGrow('b6-ensamansvar-1', bust(60, 50, 1.3, HL)), ...[[16, 96], [40, 104], [80, 104], [104, 96]].map(([x, y]) => bust(x!, y!, 0.45, C.grey2)), rect(42, 74, 36, 26, C.tan, 2, C.ink, 1.6), T(60, 92, '§', 14), waPulse('b6-ensamansvar-2', T(98, 24, '1', 22, HL))),
   'manm2.upphovsrätt': all(rect(18, 22, 52, 66, C.white, 3, C.ink, 1.8), path('M24 76 L36 54 L46 66 L54 58 L64 76 Z', C.mint, null), circle(54, 36, 6, C.yellow, null), circle(88, 70, 22, SOFT, HL, 3), T(88, 79, '©', 26, HL), bust(30, 104, 0.4, C.green)),
   'manm2.förtal': all(bust(26, 70, 1, C.dark), bubble(74, 26, 56, all(bust(64, 26, 0.35, C.sky), cross(84, 26, HL, 0.9))), ...range(3).map((i) => bust(66 + i * 18, 96, 0.4, C.grey2)), T(104, 108, '§', 14, HL)),
   'manm2.förtala': all(bust(28, 66, 1, C.dark), waIn('b5-fortala-1', -14, 0, all(bubble(76, 24, 50, cross(76, 24, HL, 0.9)), arrow(46, 50, 64, 40, HL, 2.4))), bust(96, 86, 0.8, C.sky, true)),
