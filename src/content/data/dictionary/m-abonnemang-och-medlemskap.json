@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mobilabonnemang",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.operatör",
@@ -184,7 +192,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.surf",
@@ -220,7 +232,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.obegränsad",
@@ -253,9 +269,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Obegränsad används ofta om abonnemang. Med obegränsad surf kan man använda internet hur mycket som helst.",
+      "ja": "obegränsad はよくプランについて{使|つか}います。データ{無制限|むせいげん}（obegränsad surf）なら、インターネットをいくらでも{使|つか}えます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bindningstid",
@@ -281,6 +305,10 @@
       {
        "sv": "Abonnemanget har tolv månaders bindningstid.",
        "ja": "そのプランは12か{月|げつ}の{縛|しば}りがあります。"
+      },
+      {
+       "sv": "Bindningstiden går ut i mars.",
+       "ja": "{契約|けいやく}の{縛|しば}りは3{月|がつ}に{終|お}わります。"
       }
      ],
      "tags": [
@@ -293,9 +321,21 @@
      "explanation": {
       "sv": "Bindningstid är den tid som man måste behålla ett abonnemang eller avtal innan man får säga upp det, till exempel 12 eller 24 månader. Ofta är priset lägre om bindningstiden är lång.",
       "ja": "「bindningstid」は、{解約|かいやく}できるようになるまで、{契約|けいやく}を{続|つづ}けなければならない{期間|きかん}で、{例|たと}えば12か{月|げつ}や24か{月|げつ}です。{期間|きかん}が{長|なが}いほど{料金|りょうきん}が{安|やす}いことがよくあります。"
+     },
+     "collocations": [
+      "tolv månaders bindningstid",
+      "utan bindningstid"
+     ],
+     "usageNote": {
+      "sv": "Ett abonnemang kan ha bindningstid eller inte. Bindningstiden säger hur länge man måste behålla abonnemanget.",
+      "ja": "abonnemang（プラン）には{縛|しば}りがあるものとないものがあります。bindningstid は、どのくらいの{期間|きかん}プランを{続|つづ}けなければならないかを{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.månadsvis",
@@ -324,9 +364,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Månadsvis betyder en månad i taget. Man kan betala eller säga upp något månadsvis.",
+      "ja": "månadsvis は、1か{月|げつ}ずつということです。{支払|しはら}いや{解約|かいやく}を{月|つき}ごとにすることができます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medlemskap",
@@ -360,9 +408,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Medlemskap är det man har när man är medlem. Man kan säga upp sitt medlemskap om man inte vill vara med längre.",
+      "ja": "medlemskap は、{会員|かいいん}であるときに{持|も}っているものです。もう{続|つづ}けたくないときは、{会員|かいいん}{資格|しかく}を{解約|かいやく}できます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bli-medlem",
@@ -402,7 +458,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-ur",
@@ -432,6 +492,7 @@
        "ja": "{彼|かれ}は{去年|きょねん}クラブを{退会|たいかい}しました。"
       }
      ],
+     "labelSv": "klubb",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -444,9 +505,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gå-ur.2",
+     "ja": "（しみが）{落|お}ちる",
+     "defSv": "Försvinna när man tvättar, om en fläck.",
+     "defJa": "{洗|あら}ったときに、しみが{消|き}える。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Fläcken gick inte ur i tvätten.",
+       "ja": "しみは{洗濯|せんたく}で{落|お}ちませんでした。"
+      }
+     ],
+     "labelSv": "fläck",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medlemsavgift",
@@ -482,7 +567,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.årsavgift",
@@ -518,7 +607,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.medlemskort",
@@ -554,7 +647,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gymkort",
@@ -590,7 +687,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

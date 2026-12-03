@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.support",
@@ -62,15 +66,40 @@
        "ja": "アプリが{動|うご}かないときはサポートに{連絡|れんらく}してください。"
       }
      ],
+     "labelSv": "teknik",
      "tags": [
       "tjänster",
       "kommunikation"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.support.2",
+     "ja": "{応援|おうえん}、{支|ささ}え",
+     "defSv": "Hjälp och stöd från andra människor.",
+     "defJa": "ほかの{人|ひと}からの{助|たす}けや{支|ささ}え。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tack för all support!",
+       "ja": "{応援|おうえん}ありがとう！"
+      }
+     ],
+     "labelSv": "stöd",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.knappval",
@@ -96,6 +125,10 @@
       {
        "sv": "Gör ett knappval: tryck 1 för faktura.",
        "ja": "{番号|ばんごう}を{選|えら}んでください。{請求書|せいきゅうしょ}については1を{押|お}してください。"
+      },
+      {
+       "sv": "Efter tre knappval fick jag tala med en person.",
+       "ja": "3{回|かい}{番号|ばんごう}を{選|えら}んだ{後|あと}、{人|ひと}と{話|はな}せました。"
       }
      ],
      "tags": [
@@ -108,9 +141,17 @@
      "explanation": {
       "sv": "Knappval är när en automatisk röst i telefonen ber en trycka på en siffra för att välja, till exempel ”tryck 1 för faktura”. Det är vanligt när man ringer kundtjänst.",
       "ja": "「knappval」は、{電話|でんわ}の{自動|じどう}{音声|おんせい}が「{請求書|せいきゅうしょ}は1を{押|お}してください」のように、{番号|ばんごう}を{押|お}して{選|えら}ばせることです。カスタマーサービスに{電話|でんわ}するとよくあります。"
-     }
+     },
+     "collocations": [
+      "göra ett knappval",
+      "välja med knappval"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vänligen",
@@ -139,9 +180,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Vänligen är formellt och används mest på skyltar, i mejl och i meddelanden. I vardagen säger man hellre snälla eller kan du.",
+      "ja": "vänligen はあらたまった{言葉|ことば}で、{主|おも}に{看板|かんばん}やメール、お{知|し}らせで{使|つか}います。ふだんは snälla や kan du をよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vänta-i-telefon",
@@ -181,7 +230,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.köplats",
@@ -217,7 +270,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ringa-tillbaka",
@@ -261,7 +318,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.chatt",
@@ -297,7 +358,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.chatta",
@@ -337,7 +402,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.chattbot",
@@ -373,7 +442,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.koppla-vidare",
@@ -414,7 +487,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.handläggare",
@@ -440,6 +517,10 @@
       {
        "sv": "Din handläggare heter Anna.",
        "ja": "あなたの{担当者|たんとうしゃ}はアンナです。"
+      },
+      {
+       "sv": "Min handläggare ringde mig i går.",
+       "ja": "きのう{担当者|たんとうしゃ}から{電話|でんわ}がありました。"
       }
      ],
      "tags": [
@@ -452,9 +533,21 @@
      "explanation": {
       "sv": "En handläggare är en person på ett företag eller en myndighet som arbetar med ens ärende och tar beslut om det. Om man har en egen handläggare kan man fråga just den personen.",
       "ja": "「handläggare」は、{会社|かいしゃ}や{役所|やくしょ}で{自分|じぶん}の{案件|あんけん}を{担当|たんとう}し、それについて{決|き}める{人|ひと}です。{担当者|たんとうしゃ}が{決|き}まっていれば、その{人|ひと}に{直接|ちょくせつ}{聞|き}けます。"
+     },
+     "collocations": [
+      "en handläggare på …",
+      "prata med sin handläggare"
+     ],
+     "usageNote": {
+      "sv": "Kundtjänst är den del av företaget som svarar på frågor. En handläggare är en person som arbetar med just ditt ärende. Verbet heter handlägga.",
+      "ja": "kundtjänst は{会社|かいしゃ}の{中|なか}で{質問|しつもん}に{答|こた}える{部分|ぶぶん}です。handläggare は、あなたの{件|けん}を{担当|たんとう}する{一人|ひとり}の{人|ひと}です。{動詞|どうし}は handlägga です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ärendenummer",
@@ -490,7 +583,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.felsöka",
@@ -517,6 +614,10 @@
       {
        "sv": "Vi felsöker problemet.",
        "ja": "{問題|もんだい}の{原因|げんいん}を{調|しら}べます。"
+      },
+      {
+       "sv": "Han felsökte routern i en timme.",
+       "ja": "{彼|かれ}は1{時間|じかん}ルーターの{不具合|ふぐあい}の{原因|げんいん}を{調|しら}べました。"
       }
      ],
      "frame": {
@@ -532,9 +633,21 @@
      "explanation": {
       "sv": "Att felsöka betyder att man steg för steg försöker hitta vad som är fel, till exempel varför internet inte fungerar. Support brukar felsöka tillsammans med kunden.",
       "ja": "「felsöka」は、インターネットがつながらない{理由|りゆう}など、{何|なに}が{悪|わる}いのかを{一歩|いっぽ}ずつ{探|さが}すことです。サポートはよくお{客|きゃく}と{一緒|いっしょ}に{原因|げんいん}を{調|しら}べます。"
+     },
+     "collocations": [
+      "felsöka ett problem",
+      "felsöka datorn"
+     ],
+     "usageNote": {
+      "sv": "Att starta om är ofta det första man gör när man felsöker. Felsöka är hela arbetet med att hitta felet.",
+      "ja": "{再起動|さいきどう}（starta om）は、{原因|げんいん}を{調|しら}べるときに{最初|さいしょ}によくすることです。felsöka は、{問題|もんだい}を{見|み}つけるための{作業|さぎょう}{全体|ぜんたい}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.starta-om",
@@ -564,6 +677,7 @@
        "ja": "ルーターを{再起動|さいきどう}してみてください。"
       }
      ],
+     "labelSv": "dator",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -577,9 +691,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.starta-om.2",
+     "ja": "やり{直|なお}す",
+     "defSv": "Börja med något från början igen.",
+     "defJa": "{何|なに}かを{最初|さいしょ}からもう{一度|いちど}{始|はじ}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi startar om från början.",
+       "ja": "{最初|さいしょ}からやり{直|なお}します。"
+      }
+     ],
+     "labelSv": "börja om",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

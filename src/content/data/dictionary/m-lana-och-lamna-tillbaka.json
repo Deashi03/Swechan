@@ -43,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.få-låna",
@@ -84,7 +88,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lämna-tillbaka",
@@ -129,7 +137,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återlämna",
@@ -156,6 +168,10 @@
       {
        "sv": "Du ska återlämna boken inom tre veckor.",
        "ja": "{本|ほん}は{三週間|さんしゅうかん}{以内|いない}に{返却|へんきゃく}してください。"
+      },
+      {
+       "sv": "Böckerna ska återlämnas senast på fredag.",
+       "ja": "{本|ほん}は{金曜日|きんようび}までに{返却|へんきゃく}しなければなりません。"
       }
      ],
      "frame": {
@@ -172,9 +188,18 @@
      "explanation": {
       "sv": "Återlämna betyder lämna tillbaka, men det är mer formellt. Man ser ordet i regler och brev: ”Boken ska återlämnas senast den 3 maj.”",
       "ja": "「återlämna」は「{返|かえ}す」という{意味|いみ}ですが、もっと{改|あらた}まった{言葉|ことば}です。{規則|きそく}や{手紙|てがみ}で、「{本|ほん}は5{月|がつ}3{日|か}までに{返却|へんきゃく}してください」のように{見|み}かけます。"
-     }
+     },
+     "collocations": [
+      "återlämna böcker",
+      "återlämna nyckeln"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ge-tillbaka",
@@ -204,6 +229,7 @@
        "ja": "{私|わたし}のお{金|かね}を{返|かえ}してくれる？"
       }
      ],
+     "labelSv": "lämna igen",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -218,8 +244,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ge-tillbaka.2",
+     "ja": "おつりを{渡|わた}す",
+     "defSv": "Ge pengar tillbaka när någon har betalat mer än det kostar.",
+     "defJa": "{値段|ねだん}より{多|おお}く{払|はら}った{人|ひと}に、お{金|かね}を{返|かえ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon gav tillbaka tio kronor till mig.",
+       "ja": "{彼女|かのじょ}は{私|わたし}に10クローナのおつりをくれました。"
+      }
+     ],
+     "labelSv": "pengar i affären",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.få-tillbaka",
@@ -249,6 +297,7 @@
        "ja": "{一年後|いちねんご}に{本|ほん}を{返|かえ}してもらいました。"
       }
      ],
+     "labelSv": "få igen",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -263,8 +312,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.få-tillbaka.2",
+     "ja": "おつりをもらう",
+     "defSv": "Få pengar tillbaka när man har betalat mer än det kostar.",
+     "defJa": "{値段|ねだん}より{多|おお}く{払|はら}って、お{金|かね}を{返|かえ}してもらう。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag betalade hundra kronor och fick tillbaka tjugo.",
+       "ja": "100クローナ{払|はら}って、20クローナのおつりをもらいました。"
+      }
+     ],
+     "labelSv": "pengar i affären",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.utlånad",
@@ -297,9 +368,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Utlånad används ofta om böcker: Boken är utlånad. Det betyder att man inte kan låna den just nu.",
+      "ja": "utlånad はよく{本|ほん}について{使|つか}います：「その{本|ほん}は{貸|か}し{出|だ}し{中|ちゅう}です」。{今|いま}は{借|か}りられないという{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.behålla",
@@ -374,6 +453,7 @@
        "ja": "{本|ほん}を{大事|だいじ}にしてね！"
       }
      ],
+     "labelSv": "sköta om",
      "frame": {
       "subject": "Han",
       "complement": "cykeln"
@@ -385,8 +465,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ta-hand-om.2",
+     "ja": "（{仕事|しごと}を）{引|ひ}き{受|う}ける",
+     "defSv": "Se till att något blir gjort.",
+     "defJa": "{何|なに}かがきちんと{終|お}わるようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag tar hand om disken i kväll.",
+       "ja": "{今夜|こんや}は{私|わたし}がお{皿|さら}{洗|あら}いを{引|ひ}き{受|う}けます。"
+      }
+     ],
+     "labelSv": "ordna",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vara-rädd-om",
@@ -427,7 +529,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skick",
@@ -463,7 +569,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slarvig",
@@ -496,9 +606,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Slarvig kan handla om en person, men också om arbete: en slarvig text. Motsatsen är noggrann.",
+      "ja": "slarvig は{人|ひと}だけでなく、{仕事|しごと}にも{使|つか}います：「いいかげんな{文章|ぶんしょう}」。{反対|はんたい}は noggrann（ていねいな）です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pålitlig",
@@ -531,9 +649,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Pålitlig används om människor, men också om saker och information: en pålitlig bil. Man kan lita på att de fungerar eller stämmer.",
+      "ja": "pålitlig は{人|ひと}だけでなく、{物|もの}や{情報|じょうほう}にも{使|つか}います：「{信頼|しんらい}できる{車|くるま}」。ちゃんと{動|うご}く、{正|ただ}しいと{信|しん}じられるという{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skyldig",
@@ -567,6 +693,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man är skyldig någon något: Jag är skyldig dig hundra kronor. Man kan också vara skyldig någon en tjänst.",
+      "ja": "「{誰|だれ}かに{何|なに}かを{借|か}りている」と{言|い}います：「あなたに100クローナ{借|か}りています」。{誰|だれ}かに{借|か}りがある、という{意味|いみ}でも{使|つか}えます。"
      }
     },
     {
@@ -617,7 +747,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kvitt",
@@ -643,8 +777,13 @@
       {
        "sv": "Nu är vi kvitt.",
        "ja": "これで{貸|か}し{借|か}りなしです。"
+      },
+      {
+       "sv": "Du betalade mitt kaffe och jag betalade din lunch, så nu är vi kvitt.",
+       "ja": "あなたが{私|わたし}のコーヒー{代|だい}を、{私|わたし}があなたの{昼|ひる}ごはん{代|だい}を{払|はら}ったから、これで{貸|か}し{借|か}りなしです。"
       }
      ],
+     "labelSv": "inte skyldig",
      "tags": [
       "vardag",
       "problem"
@@ -655,9 +794,39 @@
      "explanation": {
       "sv": "Kvitt betyder att ingen är skyldig den andra något längre, varken pengar eller en tjänst. Man säger ”nu är vi kvitt” när man har betalat tillbaka eller gjort något bra tillbaka.",
       "ja": "「kvitt」は、お{金|かね}でも{恩|おん}でも、もうどちらも{相手|あいて}に{借|か}りがないという{意味|いみ}です。お{金|かね}を{返|かえ}したり、お{返|かえ}しをしたりしたときに「これで{貸|か}し{借|か}りなしだ」と{言|い}います。"
-     }
+     },
+     "collocations": [
+      "nu är vi kvitt",
+      "vara kvitt"
+     ]
+    },
+    {
+     "id": "s.kvitt.2",
+     "ja": "〜をなくす、{手放|てばな}す",
+     "defSv": "Bli kvitt: bli av med något som man inte vill ha.",
+     "defJa": "いらないものをなくす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag vill bli kvitt den gamla soffan.",
+       "ja": "{古|ふる}いソファーを{手放|てばな}したいです。"
+      }
+     ],
+     "labelSv": "bli kvitt",
+     "usageNote": {
+      "sv": "Används i uttrycket bli kvitt något.",
+      "ja": "bli kvitt という{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

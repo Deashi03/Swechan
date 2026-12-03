@@ -34,7 +34,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.märke.2",
@@ -60,9 +61,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.märke.3",
+     "ja": "（{表面|ひょうめん}についた）{跡|あと}、しみ",
+     "defSv": "En fläck eller ett spår som syns på något.",
+     "defJa": "{何|なに}かの{上|うえ}に{見|み}える{汚|よご}れや{跡|あと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Glaset lämnade ett märke på bordet.",
+       "ja": "グラスでテーブルに{跡|あと}がつきました。"
+      }
+     ],
+     "labelSv": "fläck",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.eget-märke",
@@ -94,7 +119,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.variant",
@@ -131,7 +160,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storpack",
@@ -168,7 +201,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.smaksatt",
@@ -202,9 +239,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "På förpackningen står det vilken smak man har lagt till, till exempel en frukt. Yoghurt utan extra smak är inte smaksatt.",
+      "ja": "パッケージには、{果物|くだもの}など、どんな{味|あじ}がついているかが{書|か}いてあります。{味|あじ}のついていないヨーグルトは「smaksatt」ではありません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.naturell",
@@ -238,9 +283,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Naturell yoghurt har ingen extra smak och ofta inget socker. Man kan själv lägga till frukt eller sylt.",
+      "ja": "「naturell」のヨーグルトには{味|あじ}がついていなくて、{砂糖|さとう}も{入|はい}っていないことが{多|おお}いです。{自分|じぶん}で{果物|くだもの}やジャムを{入|い}れられます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.osötad",
@@ -274,9 +327,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ordet står ofta på drycker och flingor. Osötad betyder inte alltid att det inte finns socker alls, för frukt har eget socker.",
+      "ja": "「osötad」は、{飲|の}み{物|もの}やシリアルによく{書|か}いてあります。{果物|くだもの}にはもともと{糖分|とうぶん}があるので、{砂糖|さとう}がまったくないという{意味|いみ}とは{限|かぎ}りません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.innehållsförteckning",
@@ -312,7 +373,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.innehållsförteckning.2",
@@ -334,9 +396,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillsats",
@@ -362,6 +429,10 @@
       {
        "sv": "Den här korven har inga tillsatser.",
        "ja": "このソーセージは{添加物|てんかぶつ}が{入|はい}っていません。"
+      },
+      {
+       "sv": "Många vill äta mat utan tillsatser.",
+       "ja": "{添加物|てんかぶつ}の{入|はい}っていない{食|た}べ{物|もの}を{食|た}べたい{人|ひと}が{多|おお}いです。"
       }
      ],
      "tags": [
@@ -375,9 +446,18 @@
      "explanation": {
       "sv": "En tillsats är ett ämne som man lägger till i mat för att den ska hålla längre, få bättre färg eller smak. På förpackningar står tillsatser ofta som en kod, till exempel E330.",
       "ja": "「tillsats」は、{長持|ながも}ちさせたり、{色|いろ}や{味|あじ}をよくしたりするために{食品|しょくひん}に{加|くわ}える{物質|ぶっしつ}です。{包装|ほうそう}には、E330のように「E{番号|ばんごう}」で{書|か}かれることがよくあります。"
-     }
+     },
+     "collocations": [
+      "utan tillsatser",
+      "fri från tillsatser",
+      "innehålla tillsatser"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.spår-av",
@@ -407,9 +487,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "”Kan innehålla spår av nötter” står på varor som har gjorts nära nötter. För den som inte tål nötter är det viktigt att läsa det.",
+      "ja": "「Kan innehålla spår av nötter（ナッツが{微量|びりょう}に{含|ふく}まれている{可能性|かのうせい}があります）」は、ナッツの{近|ちか}くで{作|つく}られた{商品|しょうひん}に{書|か}いてあります。ナッツが{食|た}べられない{人|ひと}には、{読|よ}むことが{大切|たいせつ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.näringsvärde",
@@ -435,6 +523,10 @@
       {
        "sv": "Näringsvärdet står på baksidan.",
        "ja": "{栄養|えいよう}{成分|せいぶん}は{裏|うら}に{書|か}いてあります。"
+      },
+      {
+       "sv": "Läs näringsvärdet innan du köper.",
+       "ja": "{買|か}う{前|まえ}に{栄養成分|えいようせいぶん}を{読|よ}んでください。"
       }
      ],
      "tags": [
@@ -448,9 +540,18 @@
      "explanation": {
       "sv": "Näringsvärde är information om vad maten innehåller, till exempel hur mycket energi, fett, socker och protein det finns i 100 gram. Det står ofta i en tabell på förpackningen.",
       "ja": "「näringsvärde」は、100グラムあたりのエネルギー・{脂肪|しぼう}・{砂糖|さとう}・たんぱく{質|しつ}など、{食|た}べ{物|もの}に{何|なに}が{含|ふく}まれているかという{情報|じょうほう}です。たいてい{包装|ほうそう}に{表|ひょう}で{書|か}いてあります。"
-     }
+     },
+     "collocations": [
+      "näringsvärde per 100 gram",
+      "läsa näringsvärdet",
+      "högt näringsvärde"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sista-förbrukningsdag",
@@ -486,7 +587,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slutsåld",
@@ -520,9 +625,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Om en vara är slutsåld finns den inte i butiken just nu. Ofta kommer det mer om några dagar.",
+      "ja": "{商品|しょうひん}が「slutsåld」なら、{今|いま}{店|みせ}にはありません。{数日|すうじつ}で{入荷|にゅうか}することがよくあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fråga-efter",
@@ -563,7 +676,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.leta-upp",
@@ -608,7 +725,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

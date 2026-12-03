@@ -26,9 +26,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man använder i förväg när man gör något före något annat, så att man är klar i tid. Man kan till exempel betala eller köpa mat i förväg.",
+      "ja": "{何|なに}かの{前|まえ}に、{間|ま}に{合|あ}うように{別|べつ}のことをしておくときに{使|つか}います。たとえば、{前|まえ}もってお{金|かね}を{払|はら}ったり、{食|た}べ{物|もの}を{買|か}ったりできます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.strax",
@@ -51,14 +59,43 @@
        "ja": "{食事|しょくじ}はもうすぐできます。"
       }
      ],
+     "labelSv": "snart",
      "tags": [
       "tid"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Strax säger att något händer mycket snart, ofta inom några minuter. Man hör det ofta i affärer: ”Jag kommer strax!”",
+      "ja": "strax は、{何|なに}かがもうすぐ、たいてい{数分|すうふん}のうちに{起|お}こることを{表|あらわ}します。お{店|みせ}でよく{聞|き}きます：「Jag kommer strax!」（すぐ{行|い}きます）。"
      }
+    },
+    {
+     "id": "s.strax.2",
+     "ja": "すぐ{近|ちか}くに、すぐ（{隣|となり}・{下|した}など）",
+     "defSv": "Mycket nära en plats.",
+     "defJa": "ある{場所|ばしょ}のすぐ{近|ちか}くに。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Affären ligger strax bredvid skolan.",
+       "ja": "その{店|みせ}は{学校|がっこう}のすぐ{隣|となり}にあります。"
+      }
+     ],
+     "labelSv": "nära",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.så-fort",
@@ -86,9 +123,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Så fort visar att två saker händer direkt efter varandra: när den första händer, kommer den andra med en gång. Efter så fort kommer en hel mening: så fort du kommer hem.",
+      "ja": "så fort は、{二|ふた}つのことが{続|つづ}けて{起|お}こることを{表|あらわ}します。{一|ひと}つ{目|め}が{起|お}こると、すぐに{二|ふた}つ{目|め}が{起|お}こります。så fort のあとには{文|ぶん}が{続|つづ}きます：så fort du kommer hem（{家|いえ}に{着|つ}いたらすぐ）。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.samtidigt",
@@ -111,12 +156,37 @@
        "ja": "みんなが{同時|どうじ}に{話|はな}しました。"
       }
      ],
+     "labelSv": "samma tid",
      "tags": [
       "tid"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Man säger ofta att någon gör två saker samtidigt, till exempel lagar mat och pratar i telefon. Med ”samtidigt som” kan man sätta ihop två meningar: Han kom samtidigt som jag gick.",
+      "ja": "{料理|りょうり}をしながら{電話|でんわ}で{話|はな}すなど、{二|ふた}つのことを{同時|どうじ}にするときによく{使|つか}います。「samtidigt som」で{二|ふた}つの{文|ぶん}をつなぐこともできます：Han kom samtidigt som jag gick.（{私|わたし}が{出|で}たのと{同時|どうじ}に{彼|かれ}が{来|き}ました）。"
      }
+    },
+    {
+     "id": "s.samtidigt.2",
+     "ja": "その{一方|いっぽう}で、でも{同時|どうじ}に",
+     "defSv": "Används för att visa en annan sida av samma sak.",
+     "defJa": "{同|おな}じことの{別|べつ}の{面|めん}を{示|しめ}すときに{使|つか}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jobbet är svårt. Samtidigt är det roligt.",
+       "ja": "その{仕事|しごと}は{難|むずか}しいです。でも{同時|どうじ}に、{楽|たの}しいです。"
+      }
+     ],
+     "labelSv": "men också",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
    ],
    "senseInventory": {
@@ -151,9 +221,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Under tiden står ofta först i en ny mening. Den första meningen berättar vad som händer, och den andra vad någon gör medan det händer.",
+      "ja": "under tiden は、よく{新|あたら}しい{文|ぶん}の{最初|さいしょ}に{来|き}ます。{前|まえ}の{文|ぶん}で{起|お}こっていることを{言|い}い、{次|つぎ}の{文|ぶん}でその{間|あいだ}に{誰|だれ}かが{何|なに}をするかを{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.därefter",
@@ -174,8 +252,13 @@
       {
        "sv": "Först äter vi, därefter går vi ut.",
        "ja": "まず{食|た}べて、そのあと{出|で}かけます。"
+      },
+      {
+       "sv": "Han flyttade till Malmö, och kort därefter fick han ett nytt jobb.",
+       "ja": "{彼|かれ}はマルメに{引|ひ}っ{越|こ}し、そのすぐあとで{新|あたら}しい{仕事|しごと}を{見|み}つけました。"
       }
      ],
+     "labelSv": "sedan",
      "tags": [
       "tid"
      ],
@@ -185,9 +268,38 @@
      "explanation": {
       "sv": "Därefter betyder ”efter det” och används när man berättar vad som händer i ordning. Ordet är lite formellt; i vardagen säger man oftare ”sedan” eller ”efter det”.",
       "ja": "「därefter」は「そのあと」という{意味|いみ}で、{物事|ものごと}を{順番|じゅんばん}に{説明|せつめい}するときに{使|つか}います。{少|すこ}し{改|あらた}まった{言葉|ことば}で、ふだんは「sedan」や「efter det」をよく{使|つか}います。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "kort därefter",
+      "strax därefter"
+     ],
+     "register": "formal"
+    },
+    {
+     "id": "s.därefter.2",
+     "ja": "それなりに、それ{相応|そうおう}に",
+     "defSv": "På ett sätt som passar det man just har sagt.",
+     "defJa": "{直前|ちょくぜん}に{言|い}ったことに{見合|みあ}ったように。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Maten var billig, och kvaliteten var därefter.",
+       "ja": "{料理|りょうり}は{安|やす}く、{質|しつ}もそれなりでした。"
+      }
+     ],
+     "labelSv": "i förhållande till",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.innan-dess",
@@ -215,9 +327,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ordet dess står för en tid som man precis har sagt, till exempel ”klockan sju”. Innan dess betyder då före klockan sju.",
+      "ja": "dess は、{直前|ちょくぜん}に{言|い}った{時間|じかん}（たとえば「klockan sju」）を{指|さ}します。その{場合|ばあい}、innan dess は「7{時|じ}より{前|まえ}に」という{意味|いみ}になります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dessförinnan",
@@ -238,6 +358,10 @@
       {
        "sv": "Mötet är klockan tio. Dessförinnan ska alla läsa papperet.",
        "ja": "{会議|かいぎ}は10{時|じ}です。その{前|まえ}に{全員|ぜんいん}が{書類|しょるい}を{読|よ}んでおくこと。"
+      },
+      {
+       "sv": "Han flyttade i maj, men dessförinnan bodde han hos sin bror.",
+       "ja": "{彼|かれ}は5{月|がつ}に{引|ひ}っ{越|こ}しましたが、それ{以前|いぜん}は{兄弟|きょうだい}の{家|いえ}に{住|す}んでいました。"
       }
      ],
      "tags": [
@@ -249,9 +373,18 @@
      "explanation": {
       "sv": "Dessförinnan betyder ”före det” eller ”innan dess”. Det är ett formellt ord som man mest läser, till exempel i brev från myndigheter.",
       "ja": "「dessförinnan」は「その{前|まえ}に」という{意味|いみ}です。{改|あらた}まった{言葉|ことば}で、{役所|やくしょ}からの{手紙|てがみ}など、{主|おも}に{書|か}き{言葉|ことば}で{見|み}かけます。"
-     }
+     },
+     "collocations": [
+      "kort dessförinnan",
+      "dagen dessförinnan"
+     ],
+     "register": "formal"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.till-dess",
@@ -279,9 +412,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Till dess pekar på en tid som man redan har sagt. Man använder det ofta när någon ska vänta: Bussen kommer klockan tre. Till dess kan vi fika.",
+      "ja": "till dess は、すでに{言|い}った{時間|じかん}を{指|さ}します。{誰|だれ}かが{待|ま}つときによく{使|つか}います：Bussen kommer klockan tre. Till dess kan vi fika.（バスは3{時|じ}に{来|き}ます。それまでお{茶|ちゃ}にしましょう）。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fram-till",
@@ -304,14 +445,43 @@
        "ja": "その{店|みせ}は9{時|じ}まで{開|あ}いています。"
       }
      ],
+     "labelSv": "tid",
      "tags": [
       "tid"
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Efter fram till kommer en tid, till exempel fram till nio eller fram till jul. Då slutar det som håller på.",
+      "ja": "fram till のあとには、fram till nio（9{時|じ}まで）や fram till jul（クリスマスまで）のように{時間|じかん}が{来|き}ます。そのときに、{続|つづ}いていたことが{終|お}わります。"
      }
+    },
+    {
+     "id": "s.fram-till.2",
+     "ja": "〜のところまで",
+     "defSv": "Ända till en plats.",
+     "defJa": "ある{場所|ばしょ}のところまで。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Gå fram till dörren och knacka.",
+       "ja": "ドアのところまで{行|い}って、ノックしてください。"
+      }
+     ],
+     "labelSv": "plats",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sedan-dess",
@@ -339,9 +509,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I meningar med sedan dess står verbet ofta i formen har gjort: Vi har varit vänner sedan dess.",
+      "ja": "sedan dess のある{文|ぶん}では、{動詞|どうし}がよく「har + {過去分詞|かこぶんし}」の{形|かたち}になります：Vi har varit vänner sedan dess.（それ{以来|いらい}ずっと{友達|ともだち}です）。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-efterhand",
@@ -362,6 +540,10 @@
       {
        "sv": "I efterhand förstod jag att hon hade rätt.",
        "ja": "あとになって、{彼女|かのじょ}が{正|ただ}しかったとわかりました。"
+      },
+      {
+       "sv": "Du kan också betala i efterhand.",
+       "ja": "あとから{払|はら}うこともできます。"
       }
      ],
      "tags": [
@@ -373,9 +555,17 @@
      "explanation": {
       "sv": "I efterhand betyder senare, när något redan har hänt. Man använder det ofta när man förstår något först efteråt, till exempel ”i efterhand förstod jag att det var fel”.",
       "ja": "「i efterhand」は、{何|なに}かが{起|お}こったあとで、という{意味|いみ}です。「あとになって{間違|まちが}いだとわかった」のように、あとから{気|き}づくときによく{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "förstå i efterhand",
+      "betala i efterhand"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-förrgår",
@@ -403,9 +593,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man räknar bakåt: i går är en dag före i dag, och i förrgår är två dagar före.",
+      "ja": "{後|うし}ろに{数|かぞ}えます：i går（きのう）は{今日|きょう}の1{日|にち}{前|まえ}、i förrgår（おととい）は2{日|にち}{前|まえ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.i-övermorgon",
@@ -433,9 +631,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man räknar framåt: i morgon är en dag efter i dag, och i övermorgon är två dagar efter.",
+      "ja": "{前|まえ}に{数|かぞ}えます：i morgon（あした）は{今日|きょう}の1{日|にち}{後|あと}、i övermorgon（あさって）は2{日|にち}{後|あと}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förrförra",
@@ -461,6 +667,10 @@
       {
        "sv": "Förrförra veckan var jag sjuk.",
        "ja": "{先々週|せんせんしゅう}は{病気|びょうき}でした。"
+      },
+      {
+       "sv": "Vi var i Japan förrförra sommaren.",
+       "ja": "{私|わたし}たちは{一昨年|おととし}の{夏|なつ}、{日本|にほん}にいました。"
       }
      ],
      "tags": [
@@ -472,9 +682,18 @@
      "explanation": {
       "sv": "Förrförra betyder den före den förra. Om det nu är vecka 10, så var förra veckan vecka 9 och förrförra veckan vecka 8. Man säger också förrförra året.",
       "ja": "「förrförra」は「{前|まえ}の{前|まえ}の」という{意味|いみ}です。{今|いま}が10{週目|しゅうめ}なら、{先週|せんしゅう}は9{週目|しゅうめ}、{先々週|せんせんしゅう}は8{週目|しゅうめ}です。「förrförra året」（{一昨年|おととし}）とも{言|い}います。"
-     }
+     },
+     "collocations": [
+      "förrförra veckan",
+      "förrförra året",
+      "förrförra sommaren"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

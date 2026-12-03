@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.expedit",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kan-jag-hjälpa-dig",
@@ -104,7 +112,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jag-tittar-bara",
@@ -136,7 +148,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.titta-runt",
@@ -177,7 +193,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ingen-fara",
@@ -209,7 +229,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lager-förråd",
@@ -371,9 +395,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I lager betyder att butiken har varan och kan sälja den nu. Om varan inte finns i lager kan man ofta beställa den.",
+      "ja": "「i lager」は、{店|みせ}にその{商品|しょうひん}があって、すぐに{売|う}れることです。{在庫|ざいこ}がなければ、{注文|ちゅうもん}できることがよくあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kolla-upp",
@@ -419,7 +451,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kolla-med",
@@ -460,7 +496,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.beställa-hem",
@@ -502,7 +542,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hålla-undan",
@@ -530,8 +574,13 @@
       {
        "sv": "Butiken kan hålla undan varor i en dag.",
        "ja": "その{店|みせ}は{一日|いちにち}{商品|しょうひん}を{取|と}り{置|お}きできます。"
+      },
+      {
+       "sv": "Expediten höll undan jackan åt mig till lördag.",
+       "ja": "{店員|てんいん}がジャケットを{土曜日|どようび}まで{取|と}り{置|お}きしてくれました。"
       }
      ],
+     "labelSv": "i butik",
      "grammarNotes": [
       "gn.particle-verb"
      ],
@@ -549,9 +598,37 @@
      "explanation": {
       "sv": "Att hålla undan en vara betyder att butiken sparar den åt en kund en kort tid, till exempel en dag, så att ingen annan köper den. Man kan fråga: ”Kan ni hålla undan den till i morgon?”",
       "ja": "「hålla undan」は、ほかの{人|ひと}に{買|か}われないよう、{店|みせ}がお{客|きゃく}のために{一日|いちにち}など{短|みじか}い{間|あいだ}{商品|しょうひん}を{取|と}っておくことです。「{明日|あした}まで{取|と}り{置|お}きしてもらえますか」と{聞|き}けます。"
-     }
+     },
+     "order": 1,
+     "collocations": [
+      "hålla undan en vara",
+      "hålla undan till i morgon"
+     ]
+    },
+    {
+     "id": "s.hålla-undan.2",
+     "ja": "（リードを）{守|まも}りきる、{逃|に}げ{切|き}る",
+     "defSv": "Fortsätta att vara först, så att de som kommer bakom inte kommer ikapp.",
+     "defJa": "{先頭|せんとう}のままで、{後|うし}ろの{人|ひと}に{追|お}いつかれないようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon var först i loppet och höll undan hela vägen in i mål.",
+       "ja": "{彼女|かのじょ}はレースの{先頭|せんとう}を{走|はし}り、ゴールまで{逃|に}げ{切|き}りました。"
+      }
+     ],
+     "labelSv": "i tävling",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fråga-om-råd",
@@ -592,7 +669,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.visa-vägen",
@@ -621,6 +702,7 @@
        "ja": "スタッフがレジまで{案内|あんない}してくれます。"
       }
      ],
+     "labelSv": "hitta",
      "frame": {
       "subject": "Han"
      },
@@ -631,9 +713,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.visa-vägen.2",
+     "ja": "（{手本|てほん}となって）{道|みち}を{示|しめ}す",
+     "defSv": "Vara först med något, så att andra kan göra likadant.",
+     "defJa": "{先|さき}に{何|なに}かをして、{他|ほか}の{人|ひと}が{同|おな}じようにできるようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skolan visar vägen och lagar all mat själv.",
+       "ja": "その{学校|がっこう}は{料理|りょうり}をすべて{自分|じぶん}たちで{作|つく}り、{手本|てほん}を{示|しめ}しています。"
+      }
+     ],
+     "labelSv": "vara ett exempel",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,6 +24,10 @@
       {
        "sv": "Barn har ett stort behov av att sova.",
        "ja": "{子|こ}どもにはたくさん{眠|ねむ}ることが{必要|ひつよう}です。"
+      },
+      {
+       "sv": "Ring mig vid behov.",
+       "ja": "{必要|ひつよう}なら{電話|でんわ}してください。"
       }
      ],
      "tags": [
@@ -36,9 +40,18 @@
      "explanation": {
       "sv": "Ett behov är något som man verkligen behöver, till exempel mat, vila eller hjälp. Man kan också säga att man har behov av något. Ordet är lite formellt.",
       "ja": "「behov」は、{食|た}べ{物|もの}・{休息|きゅうそく}・{助|たす}けなど、{本当|ほんとう}に{必要|ひつよう}なものです。「〜が{必要|ひつよう}だ」という{意味|いみ}で「ha behov av」とも{言|い}います。{少|すこ}し{改|あらた}まった{言葉|ことば}です。"
-     }
+     },
+     "collocations": [
+      "ha behov av",
+      "vid behov",
+      "efter behov"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tvungen",
@@ -71,9 +84,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man använder det med att, till exempel: Jag är tvungen att gå. Det betyder nästan samma sak som måste, men låter lite starkare.",
+      "ja": "「att」といっしょに{使|つか}います。{例|たと}えば「Jag är tvungen att gå」（{行|い}かなければなりません）です。「måste」とほぼ{同|おな}じ{意味|いみ}ですが、{少|すこ}し{強|つよ}く{聞|き}こえます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.obligatorisk",
@@ -98,6 +119,10 @@
       {
        "sv": "Skolan är obligatorisk för alla barn.",
        "ja": "{学校|がっこう}はすべての{子|こ}どもにとって{義務|ぎむ}です。"
+      },
+      {
+       "sv": "Det är obligatoriskt att gå i skolan.",
+       "ja": "{学校|がっこう}に{通|かよ}うことは{義務|ぎむ}です。"
       }
      ],
      "tags": [
@@ -110,9 +135,23 @@
      "explanation": {
       "sv": "Obligatorisk betyder att alla måste göra det; man kan inte välja bort det. Skolan är obligatorisk för barn i Sverige, och vissa kurser eller möten kan också vara obligatoriska.",
       "ja": "「obligatorisk」は、みんながしなければならず、{選|えら}んでやめることはできないという{意味|いみ}です。スウェーデンでは{子|こ}どもの{学校|がっこう}は{義務|ぎむ}で、{講座|こうざ}や{会議|かいぎ}が{必須|ひっす}のこともあります。"
-     }
+     },
+     "collocations": [
+      "obligatorisk för alla",
+      "obligatorisk närvaro"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.tvungen.1",
+       "relation": "near"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.frivillig",
@@ -137,6 +176,10 @@
       {
        "sv": "Läxan är frivillig.",
        "ja": "その{宿題|しゅくだい}は{任意|にんい}です。"
+      },
+      {
+       "sv": "Det är frivilligt att komma på festen.",
+       "ja": "パーティーに{来|く}るかどうかは{自由|じゆう}です。"
       }
      ],
      "synonyms": [
@@ -155,9 +198,21 @@
      "explanation": {
       "sv": "Frivillig betyder att man själv får välja om man vill göra något; ingen säger att man måste. Läxor kan vara frivilliga, och man kan arbeta frivilligt utan betalt för att hjälpa andra.",
       "ja": "「frivillig」は、するかどうかを{自分|じぶん}で{選|えら}べて、{誰|だれ}にも{強制|きょうせい}されないという{意味|いみ}です。{宿題|しゅくだい}が{任意|にんい}のこともあり、ほかの{人|ひと}を{助|たす}けるために{無償|むしょう}で{働|はたら}くこともできます。"
+     },
+     "collocations": [
+      "frivilligt arbete",
+      "helt frivilligt"
+     ],
+     "usageNote": {
+      "sv": "Om något är frivilligt, får man välja själv, och då kan man göra det man föredrar.",
+      "ja": "{何|なに}かが「frivillig」なら{自分|じぶん}で{選|えら}べるので、{好|この}むほう（föredra）をすることができます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slippa",
@@ -186,6 +241,7 @@
        "ja": "{今日|きょう}は{皿洗|さらあら}いをしなくて{済|す}みます。"
       }
      ],
+     "labelSv": "inte behöva",
      "frame": {
       "subject": "Hon"
      },
@@ -196,8 +252,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.slippa.2",
+     "ja": "（{中|なか}に）{入|はい}れる",
+     "defSv": "Få komma in eller ut.",
+     "defJa": "{中|なか}に{入|はい}れたり、{外|そと}に{出|で}られたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi slapp inte in på konserten.",
+       "ja": "コンサートに{入|はい}れませんでした。"
+      }
+     ],
+     "labelSv": "komma in",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ha-lust",
@@ -237,7 +315,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.känna-för",
@@ -278,7 +360,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sugen",
@@ -313,9 +399,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man är ofta sugen på något gott, till exempel glass eller choklad. Man kan vara sugen på att göra något också, som att resa.",
+      "ja": "よくアイスやチョコレートなど、おいしいものが{食|た}べたいときに{使|つか}います。{旅行|りょこう}など、{何|なに}かをしたいときにも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.längta",
@@ -355,7 +449,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.längtan",
@@ -381,6 +479,10 @@
       {
        "sv": "Hennes längtan hem till Japan är stor.",
        "ja": "{彼女|かのじょ}の{日本|にほん}への{郷愁|きょうしゅう}は{大|おお}きいです。"
+      },
+      {
+       "sv": "Längtan efter våren är stor i februari.",
+       "ja": "2{月|がつ}には{春|はる}が{待|ま}ち{遠|どお}しくてたまりません。"
       }
      ],
      "tags": [
@@ -393,9 +495,18 @@
      "explanation": {
       "sv": "Längtan är känslan när man saknar något eller någon och vill att det ska komma, till exempel längtan hem eller längtan efter sommaren. Den kan vara både skön och lite ledsen.",
       "ja": "「längtan」は、{何|なに}かや{誰|だれ}かが{恋|こい}しくて、{来|き}てほしいと{思|おも}う{気持|きも}ちです。{故郷|こきょう}への{思|おも}いや{夏|なつ}を{待|ま}ちわびる{気持|きも}ちなどです。{心地|ここち}よくもあり、{少|すこ}し{悲|かな}しくもあります。"
-     }
+     },
+     "collocations": [
+      "längtan efter",
+      "längtan hem",
+      "en stark längtan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.önskan",
@@ -431,7 +542,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.önskelista",
@@ -467,7 +582,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.föredra",
@@ -494,6 +613,10 @@
       {
        "sv": "Jag föredrar te framför kaffe.",
        "ja": "コーヒーより{紅茶|こうちゃ}の{方|ほう}が{好|す}きです。"
+      },
+      {
+       "sv": "Hon föredrar att jobba hemma.",
+       "ja": "{彼女|かのじょ}は{家|いえ}で{働|はたら}くほうが{好|す}きです。"
       }
      ],
      "frame": {
@@ -510,9 +633,21 @@
      "explanation": {
       "sv": "Att föredra betyder att man tycker bättre om en sak än en annan och hellre väljer den. Man säger ”jag föredrar te framför kaffe”. Det är lite mer formellt än ”jag tycker mer om”.",
       "ja": "「föredra」は、あるものをほかのものより{好|この}み、そちらを{選|えら}ぶという{意味|いみ}です。「コーヒーよりお{茶|ちゃ}が{好|す}きです」のように{使|つか}います。「jag tycker mer om」より{少|すこ}し{改|あらた}まった{言|い}い{方|かた}です。"
+     },
+     "collocations": [
+      "föredra något framför något",
+      "föredra att"
+     ],
+     "usageNote": {
+      "sv": "Om något är frivilligt, får man välja själv, och då väljer man det man föredrar.",
+      "ja": "{何|なに}かが「frivillig」（{任意|にんい}）なら、{自分|じぶん}で{選|えら}べるので、{好|この}むほうを{選|えら}びます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vägra",
@@ -552,7 +687,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ha-råd",
@@ -592,7 +731,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
