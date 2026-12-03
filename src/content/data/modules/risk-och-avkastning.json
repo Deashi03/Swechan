@@ -1,11 +1,11 @@
 {
  "id": "m.risk-och-avkastning",
- "contentVersion": 5,
- "updatedAt": "2026-11-29",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Risk och avkastning",
  "titleJa": "リスクとリターン",
- "descriptionSv": "Risk och avkastning: risk, avkastning, ta risker, riskfylld, riskfri, risknivå, svänga, volatil, kursuppgång, kursfall, värde, värdeökning, värdeminskning, sparhorisont, på kort sikt, på lång sikt och garanterad.",
- "descriptionJa": "リスクとリターン：リスク、{利回|りまわ}り、リスクを{取|と}る、リスクの{高|たか}い、リスクのない、リスク{水準|すいじゅん}、{変動|へんどう}する、{値動|ねうご}きの{激|はげ}しい、{株価|かぶか}の{上昇|じょうしょう}、{株価|かぶか}の{下落|げらく}、{価値|かち}、{価値|かち}の{上昇|じょうしょう}、{価値|かち}の{下落|げらく}、{貯蓄期間|ちょちくきかん}、{短期的|たんきてき}に、{長期的|ちょうきてき}に、{保証|ほしょう}された。",
+ "descriptionSv": "Lär dig hur risk och avkastning hänger ihop, varför kurser går upp och ner och hur länge man tänker spara påverkar hur stor risk man kan ta.",
+ "descriptionJa": "リスクと{利回|りまわ}りがどう{関係|かんけい}しているか、なぜ{株価|かぶか}が{上|あ}がったり{下|さ}がったりするのか、そして{貯蓄|ちょちく}する{期間|きかん}の{長|なが}さが、{取|と}れるリスクの{大|おお}きさにどう{影響|えいきょう}するかを{学|まな}びます。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "EU:s Priip-förordning: fondernas faktablad visar en riskindikator på en skala från 1 till 7",
-   "Finansinspektionen och Konsumentverket: historisk avkastning är ingen garanti för framtida avkastning; högre förväntad avkastning innebär högre risk",
-   "Börskurserna föll kraftigt under pandemin våren 2020 och steg sedan igen",
-   "Polisen och Konsumentverket varnar för investeringsbedrägerier som lovar hög garanterad avkastning"
+   {
+    "text": "Faktabladet för en fond visar en riskindikator på en skala från 1 till 7.",
+    "source": "EU:s Priip-förordning (1286/2014); Finansinspektionen (fi.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Historisk avkastning är ingen garanti för framtida avkastning, och högre förväntad avkastning innebär högre risk.",
+    "source": "Finansinspektionen (fi.se); Konsumenternas Bank- och finansbyrå (konsumenternas.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Börskurserna föll kraftigt när pandemin bröt ut våren 2020 och steg sedan igen under samma år.",
+    "source": "Nasdaq Stockholm, kursutvecklingen för OMXS30 under 2020",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Polisen och Konsumentverket varnar för investeringsbedrägerier som lovar hög och garanterad avkastning.",
+    "source": "Polisen (polisen.se); Konsumentverket (hallakonsument.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Vad skulle du göra om dina fonder gick ner trettio procent?",
    "Har du hört talas om bedrägerier med garanterad avkastning?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -8,7 +8,7 @@
  * exchange (a building with a board of arrows), the state (parliament with flag) and an older figure
  * for pension. Amounts and ages are digits only; a grey version is the contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waGrow, waIn, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, globe } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -122,17 +122,17 @@ const noSign = (x: number, y: number, r: number) => all(circle(x, y, r, 'none', 
 export const BANKING_MOTIFS: Record<string, Svg> = {
   // ── Bankkonton och överföringar ──
   'bank.bankkonto': all(bank(32, 82, 1.1), curveArrow('M56 66 C66 56 72 52 80 52', 80, 52, 0, C.green, 2.2), acct(92, 52, 0.9), stack(92, 98, 4, 9), coin(70, 44, 4), ground),
-  'bank.öppna-ett-konto': all(counter(82), suit(88, 'smile', 0.8), fig(28, C.orange, 'smile', { h: 0.82 }), reach(28, 0.82, 1, 48, 74), idCard(52, 70, 0.8), reach(88, 0.8, -1, 70, 66), acct(64, 56, 0.55, C.navy, ''), plusB(64, 38, 7), sparkle(78, 44, 4)),
+  'bank.öppna-ett-konto': all(counter(82), suit(88, 'smile', 0.8), fig(28, C.orange, 'smile', { h: 0.82 }), reach(28, 0.82, 1, 48, 74), idCard(52, 70, 0.8), reach(88, 0.8, -1, 70, 66), acct(64, 56, 0.55, C.navy, ''), waGrow('bankOppna', plusB(64, 38, 7), sparkle(78, 44, 4))),
   'bank.lönekonto': all(company(24, 82, 0.8), page(24, 26, 0.8, T(0, 8, '25', 9)), curveArrow('M44 62 C56 50 70 48 78 52', 78, 52, 10, C.green, 2.4), bill(58, 44, 0.5), acct(92, 64, 0.95, C.green, briefcase(10, -1, 0.5)), ring(92, 64, 26), ground),
   'bank.sparkonto': all(acct(36, 40, 1, '#c79a2a', jar(10, -1, 0.32, 0.6)), column(30, 106, 16, 14), column(54, 106, 26, 14), column(78, 106, 38, 14), curveArrow('M24 80 C48 76 70 68 90 54', 90, 54, -35, C.green, 2), pct(100, 40, 14, C.green), ground),
   'bank.kontonummer': all(acct(60, 34, 1.4), rect(10, 70, 100, 22, C.white, 3, C.ink, 1.4), T(60, 86, '1234 567 890', 12, C.navy), ring(60, 81, 0, HL), rect(12, 72, 96, 18, 'none', 3, HL, 2.2), line('M60 54 L60 68', C.grey, 1.6, '3 2')),
   'bank.clearingnummer': all(bank(30, 38, 0.8), rect(8, 72, 104, 22, C.white, 3, C.ink, 1.4), T(78, 88, '567 890', 12, C.grey), T(29, 88, '1234', 12, C.navy), rect(10, 74, 38, 18, 'none', 3, HL, 2.4), arrow(30, 58, 30, 70, HL, 2.2), acct(90, 40, 0.7, C.grey)),
   'bank.internetbank': all(screenL(56, 78, 1.5, all(bank(0, -14, 0.34), coin(12, -10, 2.4), line('M-14 -6 L-4 -6', C.navy, 1.4))), fig(104, C.orange, 'smile', { h: 0.62 }), phoneB(18, 92, 0.7, bank(0, -2, 0.22)), ground),
   'bank.saldo': all(phoneB(44, 60, 2, all(acct(0, -6, 0.32), T(0, 8, '5 200', 6, C.navy))), mag(80, 64, 1.2), fig(102, C.orange, 'calm', { h: 0.62 }), ground),
-  'bank.sätta-in': all(fig(24, C.orange, 'smile', { h: 0.82 }), reach(24, 0.82, 1, 50, 46), bill(56, 44, 0.6), arrow(70, 44, 80, 58, C.green, 2.4), acct(90, 74, 1, C.navy, plusB(10, -2, 5)), ground),
+  'bank.sätta-in': all(fig(24, C.orange, 'smile', { h: 0.82 }), reach(24, 0.82, 1, 50, 46), waIn('bankSattaIn', -10, -10, bill(56, 44, 0.6), arrow(70, 44, 80, 58, C.green, 2.4)), acct(90, 74, 1, C.navy, plusB(10, -2, 5)), ground),
   'bank.insättning': all(rect(16, 14, 88, 92, C.white, 3, C.ink, 1.6), acct(34, 30, 0.5), ...[0, 1, 2, 3].map((i) => line(`M24 ${54 + i * 13} L70 ${54 + i * 13}`, C.grey2, 2)), plusB(88, 67, 6), T(88, 59, '', 1), minusB(88, 80, 5, C.grey2), minusB(88, 93, 5, C.grey2), greyed(plusB(88, 54, 5)), rect(20, 61, 80, 12, 'none', 2, HL, 2), arrow(116, 67, 100, 67, C.green, 2)),
-  'bank.uttag.2': all(acct(30, 50, 1.1), stack(30, 96, 2, 9), greyed(stack(30, 84, 2, 9)), curveArrow('M56 50 C66 44 72 50 76 58', 76, 58, 60, RED, 2.4), bill(78, 74, 0.7), minusB(56, 30, 8), fig(106, C.orange, 'smile', { h: 0.5 }), ground),
-  'bank.föra-över': all(acct(28, 56, 0.9), acct(92, 56, 0.9, C.green), curveArrow('M30 36 C50 18 70 18 90 36', 90, 36, 40, C.green, 2.6), coin(52, 24, 4.5), coin(64, 22, 4.5), phoneB(60, 92, 0.6, arrow(-5, 0, 5, 0, C.green, 1.6)), ground),
+  'bank.uttag.2': all(acct(30, 50, 1.1), stack(30, 96, 2, 9), greyed(stack(30, 84, 2, 9)), curveArrow('M56 50 C66 44 72 50 76 58', 76, 58, 60, RED, 2.4), waIn('bankUttag', -16, -12, bill(78, 74, 0.7)), minusB(56, 30, 8), fig(106, C.orange, 'smile', { h: 0.5 }), ground),
+  'bank.föra-över': all(acct(28, 56, 0.9), acct(92, 56, 0.9, C.green), curveArrow('M30 36 C50 18 70 18 90 36', 90, 36, 40, C.green, 2.6), waIn('bankForaOver', -20, 8, coin(52, 24, 4.5), coin(64, 22, 4.5)), phoneB(60, 92, 0.6, arrow(-5, 0, 5, 0, C.green, 1.6)), ground),
   'bank.stående-överföring': all(...[0, 1, 2].map((i) => all(page(22 + i * 38, 24, 0.75, T(0, 8, '26', 8)), curveArrow(`M${12 + i * 38} 64 C${18 + i * 38} 50 ${26 + i * 38} 50 ${32 + i * 38} 60`, 32 + i * 38, 60, 60, C.green, 1.8), coin(22 + i * 38, 50, 3.4))), acct(30, 86, 0.6), jar(94, 88, 0.6, 0.7), line('M44 86 L80 86', C.green, 1.6, '3 2'), ground),
   'bank.kontoutdrag': all(rect(18, 8, 84, 100, C.white, 3, C.ink, 1.6), acct(34, 22, 0.42), line('M50 18 L90 18 M50 26 L80 26', C.grey2, 2), ...[0, 1, 2, 3, 4, 5].map((i) => all(line(`M26 ${44 + i * 10} L40 ${44 + i * 10}`, C.grey, 1.6), line(`M46 ${44 + i * 10} L72 ${44 + i * 10}`, C.grey2, 1.6), i % 3 === 0 ? plusB(88, 44 + i * 10, 3.6) : minusB(88, 44 + i * 10, 3.6))), line('M26 102 L94 102', C.ink, 1.4)),
   'bank.insättningsgaranti': all(g('translate(28 70) rotate(-8)', bank(0, 0, 0.9)), crack(28, 70, 1.2), ex(10, 30, 16), shield(84, 60, 2.2, 'rgba(47,74,122,0.18)'), acct(84, 62, 0.6), flagSE(74, 18, 0.9), stack(84, 100, 2, 8), ground),
@@ -141,9 +141,9 @@ export const BANKING_MOTIFS: Record<string, Svg> = {
   'bank.obligation': all(fig(24, C.orange, 'smile', { h: 0.84 }), reach(24, 0.84, 1, 42, 66), couponBond(66, 60, 1.35), ...[0, 1, 2].map((i) => coin(98 + (i % 2) * 8, 92 - i * 10, 4)), curveArrow('M88 92 C80 104 60 106 44 100', 44, 100, 190, C.green, 1.8), ground),
   'bank.statsobligation': all(parliament(64, 44, 1), bond(36, 86, 0.9, -6, flagSE(-6, -14, 0.6)), bond(90, 86, 0.9, 6, flagSE(-6, -14, 0.6)), ground),
   'bank.företagsobligation': all(company(64, 40, 0.9), bond(36, 88, 0.9, -6, mini(0, -9, 0.8)), bond(90, 88, 0.9, 6, mini(0, -9, 0.8)), ground),
-  'bank.låna-upp': all(parliament(60, 40, 0.95), ...[16, 40, 80, 104].map((x, i) => all(fig(x, [C.orange, C.green, C.sky, C.purple][i]!, 'smile', { h: 0.42 }), arrow(x, 76, x + (60 - x) * 0.45, 62, C.green, 1.8))), stack(60, 104, 5, 10), ground),
+  'bank.låna-upp': all(parliament(60, 40, 0.95), ...[16, 40, 80, 104].map((x, i) => all(fig(x, [C.orange, C.green, C.sky, C.purple][i]!, 'smile', { h: 0.42 }), arrow(x, 76, x + (60 - x) * 0.45, 62, C.green, 1.8))), waGrow('bankLanaUpp', stack(60, 104, 5, 10)), ground),
   'bank.löptid': all(coin(14, 50, 6), arrow(22, 50, 32, 50, C.green, 1.8), line('M30 64 L100 64', C.ink, 2), ...[0, 1, 2, 3, 4, 5].map((i) => all(line(`M${30 + i * 14} 60 L${30 + i * 14} 68`, C.ink, 1.6), i ? T(30 + i * 14, 80, String(i), 9, C.navy) : '')), line('M30 40 L100 40', HL, 2.4), arrow(64, 40, 100, 40, HL, 2.4), arrow(64, 40, 30, 40, HL, 2.4), coin(108, 50, 6), bond(64, 98, 0.6), hourglass(18, 94, 0.8)),
-  'bank.förfalla': all(page(30, 36, 1.6, ring(4, 6, 7)), bond(30, 88, 0.8), curveArrow('M48 82 C64 76 76 72 84 66', 84, 66, -30, C.green, 2.4), stack(96, 74, 5, 10), ground),
+  'bank.förfalla': all(page(30, 36, 1.6, ring(4, 6, 7)), bond(30, 88, 0.8), curveArrow('M48 82 C64 76 76 72 84 66', 84, 66, -30, C.green, 2.4), waIn('bankForfalla', -16, 0, stack(96, 74, 5, 10)), ground),
   'bank.ränteintäkt': all(bond(26, 50, 1), acct(84, 74, 1, C.navy), ...[0, 1, 2].map((i) => coin(46 + i * 10, 46 + i * 7, 4.2)), curveArrow('M40 40 C56 36 70 46 76 58', 76, 58, 60, C.green, 2.2), pct(60, 24, 14, C.green), plusB(102, 52, 7), ground),
   'bank.placera.2': all(fig(22, C.orange, 'calm', { h: 0.8 }), reach(22, 0.8, 1, 44, 52), stack(44, 50, 2, 6), curveArrow('M50 42 C62 26 78 24 88 30', 88, 30, 20, HL, 2), curveArrow('M52 56 C66 60 76 70 82 78', 82, 78, 60, HL, 2), bond(98, 32, 0.6), jar(96, 86, 0.6, 0.4), ground),
   'bank.placering': all(bond(34, 54, 1.4), stack(34, 104, 3, 10), ring(34, 54, 30), greyed(jar(92, 84, 0.7, 0.4), coin(92, 36, 8)), ground),
@@ -179,18 +179,18 @@ export const BANKING_MOTIFS: Record<string, Svg> = {
   'bank.risknivå': all(fund(60, 44, 1.2, fundShares(3)), riskScale(12, 82, 98, 4), ground),
   'bank.svänga.2': all(chart(10, 24, 100, 64, zig(100, 64, 18), C.navy), arrow(30, 22, 30, 8, C.green, 2), arrow(60, 22, 60, 8, C.green, 2), arrow(45, 92, 45, 106, RED, 2), arrow(75, 92, 75, 106, RED, 2)),
   'bank.volatil': all(chart(10, 10, 100, 46, [[6, 24], [14, 6], [22, 40], [30, 10], [38, 38], [46, 4], [54, 36], [62, 8], [70, 40], [78, 12], [86, 34], [94, 18]], RED), greyed(chart(10, 64, 100, 42, [[6, 22], [94, 18]], C.ink)), ex(104, 18, 12)),
-  'bank.kursuppgång': all(chart(30, 18, 84, 70, upLine(84, 70), C.green), arrow(96, 64, 110, 30, C.green, 3.4), fig(14, C.orange, 'laugh', { h: 0.5 }), ground),
-  'bank.kursfall': all(chart(6, 12, 84, 70, [[6, 14], [26, 18], [42, 12], [50, 46], [58, 56], [78, 62]], RED), arrow(48, 18, 64, 60, RED, 3.4), fig(104, C.orange, 'shock', { h: 0.5 }), ground),
+  'bank.kursuppgång': all(chart(30, 18, 84, 70, upLine(84, 70), C.green), waIn('bankKursupp', -10, 12, arrow(96, 64, 110, 30, C.green, 3.4)), fig(14, C.orange, 'laugh', { h: 0.5 }), ground),
+  'bank.kursfall': all(chart(6, 12, 84, 70, [[6, 14], [26, 18], [42, 12], [50, 46], [58, 56], [78, 62]], RED), waIn('bankKursfall', -8, -14, arrow(48, 18, 64, 60, RED, 3.4)), fig(104, C.orange, 'shock', { h: 0.5 }), ground),
   'bank.värdeökning': all(house(26, 46, 1.3), greyed(column(26, 104, 18, 18)), house(86, 46, 1.3), column(86, 104, 42, 18), arrow(46, 82, 66, 82, HL, 2.2), arrow(108, 96, 108, 60, C.green, 2.6), ground),
-  'bank.värdeminskning': all(car(28, 46, 1), column(28, 104, 42, 18), g('translate(88 46)', car(0, 0, 1, '#7a9cc8')), column(88, 104, 16, 18), arrow(48, 82, 68, 82, HL, 2.2), arrow(110, 60, 110, 96, RED, 2.6), ground),
+  'bank.värdeminskning': all(car(28, 46, 1), column(28, 104, 42, 18), g('translate(88 46)', car(0, 0, 1, '#7a9cc8')), column(88, 104, 16, 18), arrow(48, 82, 68, 82, HL, 2.2), waIn('bankVardeminsk', 0, -14, arrow(110, 60, 110, 96, RED, 2.6)), ground),
   'bank.sparhorisont': all(fig(16, C.orange, 'smile', { h: 0.55 }), line('M28 104 C50 96 70 70 108 40', C.grey, 3, '5 4'), ...[0, 1, 2, 3].map((i) => page(40 + i * 20, 100 - i * 18 - 14, 0.5)), line('M108 40 L108 14', C.ink, 1.6), path('M108 14 L122 19 L108 24 Z', HL, C.ink, 1), jar(106, 70, 0.55, 0.9), ground),
   'bank.på-kort-sikt': all(chart(8, 30, 104, 56, [[6, 44], [20, 30], [30, 38], [40, 22], [50, 34], [58, 18], [66, 40], [76, 28], [86, 30], [98, 12]], C.navy), rect(54, 32, 22, 52, 'rgba(228,87,46,0.18)', 2, HL, 2), hourglass(65, 18, 0.7)),
   'bank.på-lång-sikt': all(chart(8, 30, 104, 56, [[6, 44], [20, 30], [30, 38], [40, 22], [50, 34], [58, 18], [66, 40], [76, 28], [86, 30], [98, 12]], C.navy), line('M14 76 L106 40', C.green, 2.4, '5 3'), rect(10, 32, 100, 52, 'none', 2, HL, 2), page(20, 16, 0.5), page(100, 16, 0.5), arrow(34, 14, 86, 14, HL, 1.8)),
   'bank.garanterad': all(doc(44, 56, 1.8, all(circle(6, 10, 6, RED, C.ink, 0.8), pct(-2, -6, 10)), 3), shield(92, 46, 1.2, C.navy, okB(0, 0, 6)), stack(92, 100, 3, 9), ground),
 
   // ── Diversifiering ──
-  'bank.diversifiera': all(stack(60, 30, 4, 10), arrow(52, 34, 20, 66, HL, 2), arrow(56, 36, 46, 66, HL, 2), arrow(64, 36, 74, 66, HL, 2), arrow(68, 34, 100, 66, HL, 2), share(18, 88, 0.7), bond(44, 88, 0.7), house(74, 92, 0.9), globe(100, 90, 11), ground),
-  'bank.diversifiering': all(pie(36, 56, 26, [[0.25, '#e9c27a'], [0.2, '#8cc7e8'], [0.15, '#a8dcc0'], [0.2, C.gold], [0.2, '#c7b3e6']]), greyed(circle(96, 56, 16, '#e9c27a', C.ink, 1.4)), T(66, 62, '≠', 16, C.grey), ground),
+  'bank.diversifiera': all(stack(60, 30, 4, 10), waIn('bankDiversifiera', 0, -14, arrow(52, 34, 20, 66, HL, 2), arrow(56, 36, 46, 66, HL, 2), arrow(64, 36, 74, 66, HL, 2), arrow(68, 34, 100, 66, HL, 2)), share(18, 88, 0.7), bond(44, 88, 0.7), house(74, 92, 0.9), globe(100, 90, 11), ground),
+  'bank.diversifiering': all(waSway('bankDiversifiering', 8, pie(36, 56, 26, [[0.25, '#e9c27a'], [0.2, '#8cc7e8'], [0.15, '#a8dcc0'], [0.2, C.gold], [0.2, '#c7b3e6']])), greyed(circle(96, 56, 16, '#e9c27a', C.ink, 1.4)), T(66, 62, '≠', 16, C.grey), ground),
   'bank.riskspridning': all(greyed(column(26, 52, 26, 22)), stormCloud(26, 14, 0.8), strike(26, 26, 0.8), cross(26, 40, 1.6), line('M4 56 L116 56', C.grey2, 1.4, '3 3'), ...[0, 1, 2, 3].map((i) => all(i === 0 ? '' : column(52 + i * 20, 102, 14, 14), i === 0 ? cross(52, 92, 1) : okB(52 + i * 20, 74, 5))), stormCloud(52, 64, 0.6), strike(52, 76, 0.6), ground),
   'bank.sprida-riskerna': all(fig(20, C.orange, 'calm', { h: 0.8 }), reach(20, 0.8, 1, 40, 66), coin(44, 64, 4.5), arrow(50, 60, 62, 48, HL, 1.8), arrow(50, 66, 66, 72, HL, 1.8), arrow(48, 72, 58, 96, HL, 1.8), jar(76, 44, 0.45, 0.4), jar(80, 76, 0.45, 0.4), jar(70, 100, 0.4, 0.4), stormCloud(102, 18, 0.8), strike(102, 32, 0.7), jar(104, 56, 0.45, 0), crack(104, 56, 0.6), okB(80, 60, 4), okB(70, 84, 4), ground),
   'bank.lägga-alla-ägg-i-samma-korg': all(fig(60, C.orange, 'calm', { h: 0.82 }), reach(60, 0.82, 1, 86, 72), basket(90, 76, 1.3, 11), greyed(basket(22, 104, 0.8), basket(36, 104, 0.8)), ground),
@@ -199,8 +199,8 @@ export const BANKING_MOTIFS: Record<string, Svg> = {
   'bank.fördelning': all(pie(44, 58, 34, [[0.6, '#e9c27a'], [0.4, '#8cc7e8']]), share(98, 34, 0.6), T(98, 58, '60 %', 11, C.navy), bond(98, 80, 0.6), T(98, 104, '40 %', 11, C.navy)),
   'bank.geografisk': all(regionMap(58, 58, 1.3), pin(22, 36), pin(66, 30), pin(36, 82), pin(94, 76), compass(100, 22, 1.1), mag(40, 52, 0.9)),
   'bank.motverka': all(chart(10, 16, 70, 60, [[6, 12], [24, 18], [40, 44], [64, 50]], RED), arrow(38, 24, 52, 52, RED, 2.6), arrow(106, 92, 70, 60, C.green, 3.4), fund(100, 96, 0.5, fundBonds(3)), ground),
-  'bank.jämna-ut': all(chart(10, 10, 100, 34, zig(100, 34, 10), C.navy, false, 2), chart(10, 10, 100, 34, zig(100, 34, -10), C.orange, false, 2), arrow(60, 50, 60, 64, HL, 2.4), chart(10, 70, 100, 34, [[6, 17], [94, 17]], C.green)),
-  'bank.ombalansera': all(pie(24, 46, 18, [[0.8, '#e9c27a'], [0.2, '#8cc7e8']]), arrow(46, 46, 70, 46, HL, 2.4), pie(94, 46, 18, [[0.6, '#e9c27a'], [0.4, '#8cc7e8']]), curveArrow('M30 74 C46 90 74 90 90 74', 90, 74, -40, HL, 1.8), scaleTilt(60, 96, 0.5, 0), ground),
+  'bank.jämna-ut': all(chart(10, 10, 100, 34, zig(100, 34, 10), C.navy, false, 2), chart(10, 10, 100, 34, zig(100, 34, -10), C.orange, false, 2), waIn('bankJamnaUt', 0, -10, arrow(60, 50, 60, 64, HL, 2.4)), chart(10, 70, 100, 34, [[6, 17], [94, 17]], C.green)),
+  'bank.ombalansera': all(pie(24, 46, 18, [[0.8, '#e9c27a'], [0.2, '#8cc7e8']]), waIn('bankOmbalansera', -12, 0, arrow(46, 46, 70, 46, HL, 2.4)), pie(94, 46, 18, [[0.6, '#e9c27a'], [0.4, '#8cc7e8']]), curveArrow('M30 74 C46 90 74 90 90 74', 90, 74, -40, HL, 1.8), scaleTilt(60, 96, 0.5, 0), ground),
 
   // ── Börsens aktörer ──
   'bank.börs': all(exchange(60, 72, 1.5), ground),

@@ -1,11 +1,11 @@
 {
  "id": "m.pensionssparande",
- "contentVersion": 2,
- "updatedAt": "2026-11-17",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Pensionssparande",
  "titleJa": "{年金|ねんきん}のための{貯蓄|ちょちく}",
- "descriptionSv": "Pensionssparande: pension, pensionssystem, allmän pension, pensionsavgift, inkomstpension, premiepension, garantipension, tjänstepension, privat pensionssparande, pensionsspara, pensionskapital, pensionsbesked, pensionsprognos, riktålder, ta ut pension, livsvarig och efterlevandeskydd.",
- "descriptionJa": "{年金|ねんきん}のための{貯蓄|ちょちく}：{年金|ねんきん}、{年金制度|ねんきんせいど}、{公的年金|こうてきねんきん}、{年金保険料|ねんきんほけんりょう}、{所得比例年金|しょとくひれいねんきん}、{積立年金|つみたてねんきん}、{保証年金|ほしょうねんきん}、{企業年金|きぎょうねんきん}、{個人年金貯蓄|こじんねんきんちょちく}、{年金|ねんきん}のために{貯蓄|ちょちく}する、{年金資産|ねんきんしさん}、{年金|ねんきん}の{通知|つうち}、{年金見込額|ねんきんみこみがく}の{試算|しさん}、{目安年齢|めやすねんれい}、{年金|ねんきん}を{受|う}け{取|と}る、{終身|しゅうしん}の、{遺族保障|いぞくほしょう}。",
+ "descriptionSv": "Lär dig hur det svenska pensionssystemet är uppbyggt, hur pensionen räknas ut och vad du själv kan göra för att få en bättre pension.",
+ "descriptionJa": "スウェーデンの{年金制度|ねんきんせいど}のしくみ、{年金|ねんきん}の{計算|けいさん}のされ{方|かた}、そしてよりよい{年金|ねんきん}を{受|う}け{取|と}るために{自分|じぶん}で{何|なに}ができるかを{学|まな}びます。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Pensionsmyndigheten: pensionsavgiften är 18,5 procent av den pensionsgrundande inkomsten, varav 16 procent till inkomstpension och 2,5 procent till premiepension",
-   "Pensionsmyndigheten: riktåldern för pension är 67 år 2026; andra åldersgränser i pensionssystemet följer riktåldern",
-   "Pensionsmyndigheten: den som inte väljer fonder i premiepensionen får ett statligt förvalsalternativ",
-   "Skatteverket: avdragsrätten för privat pensionssparande togs bort för de flesta från 2016",
-   "Den allmänna pensionen betalas ut livsvarigt; efterlevandeskydd kan väljas i premiepensionen och ofta i tjänstepensionen"
+   {
+    "text": "Pensionsavgiften är 18,5 procent av den pensionsgrundande inkomsten. 16 procent går till inkomstpensionen och 2,5 procent till premiepensionen.",
+    "source": "Pensionsmyndigheten (pensionsmyndigheten.se); socialförsäkringsbalken 62 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Riktåldern för pension är 67 år 2026. Andra åldersgränser i pensionssystemet följer riktåldern.",
+    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som inte själv väljer fonder i premiepensionen får pengarna i ett statligt förvalsalternativ.",
+    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rätten att dra av privat pensionssparande i deklarationen togs bort för de flesta från 2016.",
+    "source": "Skatteverket (skatteverket.se)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den allmänna pensionen betalas ut så länge man lever. Efterlevandeskydd kan väljas i premiepensionen och ofta i tjänstepensionen.",
+    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vid vilken ålder vill du gå i pension?",
    "Hur fungerar pensionssystemet i ditt hemland jämfört med Sverige?"
   ]
- }
+ },
+ "standard": 2
 }
