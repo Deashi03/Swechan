@@ -24,6 +24,10 @@
       {
        "sv": "Vilket släktskap har du med henne?",
        "ja": "{彼女|かのじょ}とはどういう{親戚関係|しんせきかんけい}ですか？"
+      },
+      {
+       "sv": "Släktskapet mellan dem var svårt att förstå.",
+       "ja": "{二人|ふたり}がどういう{親戚|しんせき}なのかは、わかりにくいものでした。"
       }
      ],
      "explanation": {
@@ -37,9 +41,41 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "släkt",
+     "collocations": [
+      "nära släktskap",
+      "avlägset släktskap",
+      "släktskap med någon"
+     ],
+     "usageNote": {
+      "sv": "Släktskap är det vanliga ordet för hur man är släkt. Blodsband är släktskap som man är född med. En förfader levde före en, och en ättling kommer efter. Att härstamma från något betyder att släkten kommer därifrån.",
+      "ja": "「släktskap」は、どのように{親戚|しんせき}であるかを{表|あらわ}す{一般的|いっぱんてき}な{言葉|ことば}です。「blodsband」は{生|う}まれつきの{血|ち}のつながりです。「förfader」は{自分|じぶん}より{前|まえ}に{生|い}きた{祖先|そせん}、「ättling」は{後|あと}に{生|う}まれた{子孫|しそん}です。「härstamma」は、{一族|いちぞく}がある{場所|ばしょ}などから{来|き}ていることを{表|あらわ}します。"
      }
+    },
+    {
+     "id": "s.släktskap.2",
+     "ja": "（{言語|げんご}などの）{近|ちか}い{関係|かんけい}",
+     "defSv": "När två saker, till exempel två språk, liknar varandra för att de har samma bakgrund.",
+     "defJa": "2つの{言語|げんご}などが、{同|おな}じ{起源|きげん}を{持|も}つために{似|に}ていること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det finns ett nära släktskap mellan de två språken.",
+       "ja": "その2つの{言語|げんご}には{近|ちか}い{関係|かんけい}があります。"
+      }
+     ],
+     "labelSv": "likhet",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.blodsband",
@@ -65,6 +101,10 @@
       {
        "sv": "Vi har inga blodsband, men hon är som en syster för mig.",
        "ja": "{血|ち}のつながりはありませんが、{彼女|かのじょ}は{私|わたし}にとって{姉|あね}のような{存在|そんざい}です。"
+      },
+      {
+       "sv": "Blodsband är inte allt, säger hon, vänner kan också vara familj.",
+       "ja": "{血|ち}のつながりがすべてではない、{友達|ともだち}も{家族|かぞく}になれる、と{彼女|かのじょ}は{言|い}います。"
       }
      ],
      "explanation": {
@@ -78,9 +118,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "inga blodsband",
+      "starka blodsband"
+     ],
+     "usageNote": {
+      "sv": "Blodsband är en sorts släktskap: man är släkt för att man är född i samma familj. Släktskap kan också komma av att någon gifter sig in i familjen.",
+      "ja": "「blodsband」は{親戚|しんせき}{関係|かんけい}（släktskap）の{一|ひと}つで、{同|おな}じ{家族|かぞく}に{生|う}まれたことによるつながりです。{親戚|しんせき}{関係|かんけい}は、{誰|だれ}かが{結婚|けっこん}して{家族|かぞく}に{入|はい}ることでも{生|う}まれます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nära-släkt",
@@ -112,7 +164,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.släktträff",
@@ -149,7 +205,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förnamn",
@@ -186,7 +246,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mellannamn",
@@ -221,9 +285,32 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "extra namn"
+    },
+    {
+     "id": "s.mellannamn.2",
+     "ja": "（{最後|さいご}の{姓|せい}の{前|まえ}の）もう{一|ひと}つの{姓|せい}",
+     "defSv": "Ett efternamn som står före det sista efternamnet, till exempel Berg i Sara Berg Lindblom.",
+     "defJa": "{最後|さいご}の{姓|せい}の{前|まえ}に{置|お}かれる、もう{一|ひと}つの{姓|せい}。たとえば Sara Berg Lindblom の Berg。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har sin mammas efternamn som mellannamn.",
+       "ja": "{彼|かれ}は{母親|ははおや}の{姓|せい}をミドルネームにしています。"
+      }
+     ],
+     "labelSv": "efternamn",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.efternamn",
@@ -260,7 +347,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.flicknamn",
@@ -286,6 +377,10 @@
       {
        "sv": "Mamma tog tillbaka sitt flicknamn när hon blev ensam igen.",
        "ja": "{母|はは}はひとりになったとき、{旧姓|きゅうせい}に{戻|もど}しました。"
+      },
+      {
+       "sv": "Hon bytte inte namn utan har kvar sitt flicknamn.",
+       "ja": "{彼女|かのじょ}は{名字|みょうじ}を{変|か}えず、{旧姓|きゅうせい}のままです。"
       }
      ],
      "explanation": {
@@ -299,9 +394,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta tillbaka sitt flicknamn",
+      "ha kvar sitt flicknamn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.släktnamn",
@@ -327,6 +430,10 @@
       {
        "sv": "Lindblom är ett gammalt släktnamn i vår familj.",
        "ja": "リンドブロムはうちの{家|いえ}に{古|ふる}くから{伝|つた}わる{名字|みょうじ}です。"
+      },
+      {
+       "sv": "Många släktnamn kommer från naturen, till exempel Berg och Lindblom.",
+       "ja": "{一族|いちぞく}の{名字|みょうじ}には、Berg（{山|やま}）や Lindblom のように、{自然|しぜん}に{由来|ゆらい}するものが{多|おお}くあります。"
       }
      ],
      "explanation": {
@@ -340,9 +447,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett gammalt släktnamn",
+      "byta släktnamn",
+      "föra släktnamnet vidare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.namnsdag",
@@ -383,7 +499,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.heta-efter",
@@ -424,7 +544,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-pappas-sida",
@@ -460,7 +584,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.härstamma",
@@ -487,6 +615,10 @@
       {
        "sv": "Släkten härstammar från en liten by i Värmland.",
        "ja": "その{一族|いちぞく}はヴェルムランドの{小|ちい}さな{村|むら}の{出身|しゅっしん}です。"
+      },
+      {
+       "sv": "Hennes mammas släkt härstammar från en liten ö i södra Japan.",
+       "ja": "{彼女|かのじょ}の{母方|ははかた}の{一族|いちぞく}は、{日本|にほん}の{南|みなみ}にある{小|ちい}さな{島|しま}の{出身|しゅっしん}です。"
       }
      ],
      "explanation": {
@@ -503,9 +635,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "härstamma från",
+      "härstamma från en liten by"
+     ],
+     "usageNote": {
+      "sv": "Härstamma är ett verb och säger varifrån släkten kommer. Släktskap är ett substantiv och säger hur man är släkt med någon.",
+      "ja": "「härstamma」は{動詞|どうし}で、{一族|いちぞく}がどこから{来|き}たかを{表|あらわ}します。「släktskap」は{名詞|めいし}で、{誰|だれ}かとどのように{親戚|しんせき}であるかを{表|あらわ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förfader",
@@ -531,6 +675,10 @@
       {
        "sv": "Mina förfäder var bönder i Småland.",
        "ja": "{私|わたし}の{祖先|そせん}はスモーランドの{農民|のうみん}でした。"
+      },
+      {
+       "sv": "Hans förfäder kom till Sverige från ett annat land för länge sedan.",
+       "ja": "{彼|かれ}の{祖先|そせん}は、ずっと{昔|むかし}にほかの{国|くに}からスウェーデンに{来|き}ました。"
       }
      ],
      "explanation": {
@@ -544,9 +692,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "våra förfäder",
+      "förfäder och förmödrar"
+     ],
+     "usageNote": {
+      "sv": "En förfader levde långt före en själv, och en ättling lever långt efter. Båda orden handlar om släktskap bakåt eller framåt i tiden.",
+      "ja": "「förfader」は{自分|じぶん}よりずっと{前|まえ}に{生|い}きた{祖先|そせん}で、「ättling」はずっと{後|あと}に{生|う}まれた{子孫|しそん}です。どちらも、{時間|じかん}をさかのぼったり{下|くだ}ったりする{親戚|しんせき}{関係|かんけい}（släktskap）の{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ättling",
@@ -572,6 +732,10 @@
       {
        "sv": "Han säger att han är ättling till en kung.",
        "ja": "{彼|かれ}は{王|おう}の{子孫|しそん}だと{言|い}っています。"
+      },
+      {
+       "sv": "Många av hans ättlingar bor i dag i Amerika.",
+       "ja": "{彼|かれ}の{子孫|しそん}の{多|おお}くは、{今|いま}アメリカに{住|す}んでいます。"
       }
      ],
      "explanation": {
@@ -585,9 +749,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "en ättling till",
+      "ättlingar i flera generationer"
+     ],
+     "usageNote": {
+      "sv": "En ättling kommer efter i släkten, och en förfader kommer före. Släktskap är det vanliga ordet för hur man är släkt.",
+      "ja": "「ättling」は{一族|いちぞく}の{中|なか}で{後|あと}に{生|う}まれた{人|ひと}、「förfader」は{前|まえ}に{生|い}きた{人|ひと}です。「släktskap」は、どのように{親戚|しんせき}であるかを{表|あらわ}す{一般的|いっぱんてき}な{言葉|ことば}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.släktdrag",
@@ -613,6 +789,10 @@
       {
        "sv": "De stora öronen är ett släktdrag hos oss.",
        "ja": "{大|おお}きな{耳|みみ}はうちの{家系|かけい}の{特徴|とくちょう}です。"
+      },
+      {
+       "sv": "Det röda håret är ett släktdrag på mammas sida.",
+       "ja": "{赤|あか}い{髪|かみ}は{母方|ははかた}の{家系|かけい}の{特徴|とくちょう}です。"
       }
      ],
      "explanation": {
@@ -626,9 +806,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "ett typiskt släktdrag",
+      "ett släktdrag hos oss"
+     ],
+     "usageNote": {
+      "sv": "Ett släktdrag är något som många i släkten har gemensamt. En likhet kan finnas mellan vilka två personer som helst, även om de inte är släkt.",
+      "ja": "「släktdrag」は、{親戚|しんせき}の{多|おお}くに{共通|きょうつう}する{特徴|とくちょう}です。「likhet（{似|に}ているところ）」は、{親戚|しんせき}でなくても、どんな{二人|ふたり}の{間|あいだ}にもありえます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.likhet",
@@ -663,9 +855,36 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "lika",
+     "explanation": {
+      "sv": "Likhet är det som är lika hos två personer eller saker, till exempel samma ögon eller samma skratt. Man säger ofta att det finns en stor likhet mellan två personer. Motsatsen är skillnad.",
+      "ja": "「likhet」は、{同|おな}じ{目|め}や{同|おな}じ{笑|わら}い{方|かた}など、{二人|ふたり}の{人|ひと}や2つの{物|もの}の{似|に}ているところです。よく「det finns en stor likhet（とてもよく{似|に}ている）」と{言|い}います。{反対|はんたい}の{言葉|ことば}は「skillnad（{違|ちが}い）」です。"
      }
+    },
+    {
+     "id": "s.likhet.2",
+     "ja": "{平等|びょうどう}",
+     "defSv": "Att alla människor har samma rätt.",
+     "defJa": "すべての{人|ひと}が{同|おな}じ{権利|けんり}を{持|も}っていること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Likhet inför lagen betyder att lagen är lika för alla.",
+       "ja": "{法|ほう}の{下|もと}の{平等|びょうどう}とは、{法律|ほうりつ}がすべての{人|ひと}に{同|おな}じように{当|あ}てはまるということです。"
+      }
+     ],
+     "labelSv": "samma rätt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ta-efter",
@@ -707,7 +926,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

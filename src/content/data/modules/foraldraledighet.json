@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.foraldraledighet",
- "contentVersion": 4,
- "updatedAt": "2026-11-27",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Föräldraledighet",
  "titleJa": "{育児休業|いくじきゅうぎょう}",
- "descriptionSv": "Föräldraledighet: föräldraledighet, föräldraledig, mammaledig, pappaledig, ta ut, föräldradag, föräldrapenning, ansöka, pappamånad, dubbeldag, överlåta, jämställd, gå ner i tid, barnbidrag, föräldragrupp, babysim och lattepappa.",
- "descriptionJa": "{育児休業|いくじきゅうぎょう}：{育休|いくきゅう}、{育休中|いくきゅうちゅう}の、（{母親|ははおや}が）{育休中|いくきゅうちゅう}の、（{父親|ちちおや}が）{育休中|いくきゅうちゅう}の、（{休暇|きゅうか}などを）{取|と}る、{育休|いくきゅう}の{取得日|しゅとくび}、{育児休業給付金|いくじきゅうぎょうきゅうふきん}、{申請|しんせい}する、{父親|ちちおや}に{割|わ}り{当|あ}てられた{育休|いくきゅう}、{両親|りょうしん}が{同時|どうじ}に{育休|いくきゅう}を{取|と}る{日|ひ}、{譲|ゆず}る、{平等|びょうどう}な、{勤務時間|きんむじかん}を{減|へ}らす、{児童手当|じどうてあて}、{親|おや}のグループ、ベビースイミング、{育休中|いくきゅうちゅう}のパパ。",
+ "descriptionSv": "Lär dig hur föräldraledigheten fungerar i Sverige och hur du pratar om föräldradagar, föräldrapenning och att vara hemma med barn.",
+ "descriptionJa": "スウェーデンの{育児休業|いくじきゅうぎょう}のしくみを{知|し}り、{育休|いくきゅう}の{日数|にっすう}や{給付金|きゅうふきん}、{子|こ}どもと{家|いえ}で{過|す}ごすことについて{話|はな}せるようになります。",
  "categoryId": "R02-A04-T04",
  "tags": [
   "familj",
@@ -92,7 +93,7 @@
   "titleSv": "Kenji är pappaledig",
   "paragraphs": [
    "I Sverige har föräldrar tillsammans 480 föräldradagar för varje barn. Karin var mammaledig det första året. Nu är det Kenjis tur att vara föräldraledig.",
-   "Innan föräldraledigheten måste man ansöka hos Försäkringskassan. Föräldrapenningen är ungefär 80 procent av lönen. Kenji tar ut fem dagar i veckan. Tre av hans månader är pappamånader, och de kan Karin inte få. Efter födseln tog de dubbeldagar i två veckor, och Karin har också överlåtit några av sina dagar till Kenji.",
+   "Under föräldraledigheten får man föräldrapenning, och den ansöker man om hos Försäkringskassan. Föräldrapenningen är ungefär 80 procent av lönen. Kenji tar ut fem dagar i veckan. Tre av hans månader är pappamånader, och de kan Karin inte få. Efter födseln tog de dubbeldagar i två veckor, och Karin har också överlåtit några av sina dagar till Kenji.",
    "Kenjis kollegor i Tokyo blir förvånade. Där är det fortfarande ovanligt att vara pappaledig så länge. Men Karin och Kenji vill ha en jämställd familj, och Kenjis svenska chef tycker att det är självklart.",
    "På dagarna går Kenji och Mika på babysim och träffar föräldragruppen från BVC. Efteråt sitter flera pappor med barnvagnar på kaféet. Karin skrattar och kallar dem lattepappor.",
    "När Kenji börjar jobba igen ska han gå ner i tid, så att han kan hämta Mika tidigt. Familjen får också barnbidrag varje månad, och det hjälper."
@@ -163,9 +164,48 @@
    }
   ],
   "factSources": [
-   "Försäkringskassan: Föräldrapenning – 480 dagar per barn, 90 reserverade dagar per förälder, högst 60 dubbeldagar före 15 månader (regler från 1 juli 2024), möjlighet att överlåta dagar till annan försäkrad.",
-   "Försäkringskassan: Barnbidrag 1 250 kronor per månad och barn till och med kvartalet då barnet fyller 16 år, utbetalning den 20:e.",
-   "Föräldraledighetslagen 7 §: rätt till förkortning av normal arbetstid med upp till en fjärdedel tills barnet fyllt åtta år."
+   {
+    "text": "Föräldrarna har tillsammans 480 dagar med föräldrapenning per barn. 90 dagar är reserverade för var och en av föräldrarna, och 390 dagar ger ersättning på sjukpenningnivå (ungefär 80 procent av lönen, upp till ett tak).",
+    "source": "Försäkringskassan, ”Föräldrapenning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Efter barnets fyraårsdag får högst 96 dagar med föräldrapenning sparas.",
+    "source": "Försäkringskassan, ”Föräldrapenning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Föräldrarna kan ta ut högst 60 dubbeldagar, och de ska användas innan barnet är 15 månader.",
+    "source": "Försäkringskassan, ”Föräldrapenning” (regler från 1 juli 2024)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Sedan 1 juli 2024 kan föräldrar överlåta en del av sina dagar med föräldrapenning till en annan försäkrad person, till exempel en morförälder.",
+    "source": "Försäkringskassan, ”Föräldrapenning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den första månaden som var reserverad för pappan infördes i föräldraförsäkringen 1995.",
+    "source": "Försäkringskassan, föräldraförsäkringens historia",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Barnbidraget är 1 250 kronor i månaden per barn till och med kvartalet då barnet fyller 16 år och betalas ut den 20:e varje månad.",
+    "source": "Försäkringskassan, ”Barnbidrag”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Föräldrar har rätt att förkorta sin arbetstid med upp till en fjärdedel tills barnet har fyllt åtta år eller har gått ut första klass.",
+    "source": "Föräldraledighetslagen (1995:584) 7 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
