@@ -1,11 +1,11 @@
 {
  "id": "m.ekosystemtjanster",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-09",
  "titleSv": "Ekosystemtjänster",
  "titleJa": "{生態系|せいたいけい}サービス",
- "descriptionSv": "Ekosystemtjänster: ekosystemtjänst, tjänst, pollinatör, pollinera, humla, fröspridning, nyckelpiga, bladlus, skadedjur, bördig, våtmark, dämpa, översvämning, vattenrening, kolsänka, virke, rekreation och kollapsa.",
- "descriptionJa": "{生態系|せいたいけい}サービス：{生態系|せいたいけい}サービス、サービス、{送粉者|そうふんしゃ}、{受粉|じゅふん}させる、マルハナバチ、{種子散布|しゅしさんぷ}、テントウムシ、アブラムシ、{害虫|がいちゅう}、{肥沃|ひよく}な、{湿地|しっち}、{和|やわ}らげる、{洪水|こうずい}、{水|みず}の{浄化|じょうか}、{炭素吸収源|たんそきゅうしゅうげん}、{木材|もくざい}、レクリエーション、{崩壊|ほうかい}する。",
+ "descriptionSv": "Lär dig vad naturen gör för människor utan att vi betalar för det, till exempel pollinering, rent vatten och skydd mot översvämningar, och varför det är svårt att ersätta när ett ekosystem förstörs.",
+ "descriptionJa": "{受粉|じゅふん}、きれいな{水|みず}、{洪水|こうずい}を{防|ふせ}ぐはたらきなど、お{金|かね}を{払|はら}わなくても{自然|しぜん}が{人間|にんげん}にしてくれることと、{生態系|せいたいけい}が{壊|こわ}れるとそれを{代|か}わりにするのがなぜ{難|むずか}しいのかを{学|まな}びます。",
  "categoryId": "R05-A05-T01",
  "tags": [
   "natur",
@@ -97,7 +97,7 @@
    "Naturen ger oss mycket som vi inte betalar för. Sådana tjänster från naturen kallas ekosystemtjänster. Utan dem skulle vi inte kunna leva.",
    "Bin, humlor och andra pollinatörer pollinerar många av de växter som vi äter, till exempel äpplen och jordgubbar. Fåglar och andra djur hjälper till med fröspridningen, så att nya träd kan växa.",
    "I ett äppelträd kan nyckelpigor äta upp bladlöss. På så sätt håller naturen skadedjuren borta utan gift. Daggmaskar och andra nedbrytare gör jorden bördig.",
-   "En våtmark samlar vatten och dämpar översvämningar efter kraftigt regn. Samtidigt sker en naturlig vattenrening, eftersom växter och bakterier tar bort näringsämnen ur vattnet. Skogar och myrar är också kolsänkor som tar upp koldioxid ur luften.",
+   "En våtmark samlar vatten och dämpar översvämningar efter kraftigt regn. Samtidigt sker en naturlig vattenrening, eftersom växter och bakterier tar bort näringsämnen ur vattnet. Skogar och myrar kan också vara kolsänkor som tar upp koldioxid ur luften.",
    "Skogen ger oss dessutom virke och möjligheter till rekreation. Men om vi förstör för mycket, kan ett ekosystem kollapsa. Då försvinner tjänsterna, och det blir dyrt eller omöjligt att ersätta dem."
   ],
   "questions": [
@@ -166,10 +166,36 @@
    }
   ],
   "factSources": [
-   "Ekosystemtjänster delas ofta in i försörjande, reglerande, kulturella och stödjande tjänster (enligt Millennium Ecosystem Assessment och Naturvårdsverket).",
-   "Bin och humlor pollinerar bland annat äpplen och jordgubbar; nyckelpigor och deras larver äter bladlöss.",
-   "Våtmarker håller kvar vatten och minskar risken för översvämningar och kan rena vatten från näringsämnen som kväve och fosfor.",
-   "Skogar och opåverkade myrar kan binda kol; dikade myrar kan i stället släppa ut koldioxid."
+   {
+    "text": "Ekosystemtjänster är det som naturens ekosystem ger människor och som bidrar till vår välfärd, till exempel pollinering, vattenrening och rekreation.",
+    "source": "Naturvårdsverket, ”Ekosystemtjänster”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bin och humlor pollinerar bland annat äpplen och jordgubbar. Nyckelpigor och deras larver äter bladlöss.",
+    "source": "Nationalencyklopedin, ”pollinering”, ”nyckelpigor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Fåglar och andra djur sprider frön, till exempel när de äter bär.",
+    "source": "Nationalencyklopedin, ”fröspridning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Våtmarker håller kvar vatten, minskar risken för översvämningar och kan rena vatten från näringsämnen som kväve och fosfor.",
+    "source": "Naturvårdsverket, ”Våtmarker”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Skogar och opåverkade myrar kan binda kol, men dikade myrar släpper i stället ut koldioxid.",
+    "source": "Naturvårdsverket, ”Våtmarker”; SLU",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +206,6 @@
    "Vad kan man göra för att hjälpa pollinatörer i en stad?",
    "Vad skulle hända om alla bin och humlor försvann?"
   ]
- }
+ },
+ "standard": 2
 }

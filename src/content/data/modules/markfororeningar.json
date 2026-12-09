@@ -1,11 +1,11 @@
 {
  "id": "m.markfororeningar",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-09",
  "titleSv": "Markföroreningar",
  "titleJa": "{土壌汚染|どじょうおせん}",
- "descriptionSv": "Markföroreningar: markförorening, förorenad, gift, giftig, tungmetall, bly, kvicksilver, bekämpningsmedel, deponi, lakvatten, läcka ut, grundvatten, förgifta, gruvavfall, tryckimpregnerad, jordprov och sanera.",
- "descriptionJa": "{土壌汚染|どじょうおせん}：{土壌汚染|どじょうおせん}、{汚染|おせん}された、{毒|どく}、{有毒|ゆうどく}な、{重金属|じゅうきんぞく}、{鉛|なまり}、{水銀|すいぎん}、{農薬|のうやく}、{埋立地|うめたてち}、{浸出水|しんしゅつすい}、{漏|も}れ{出|だ}す、{地下水|ちかすい}、{毒|どく}で{汚染|おせん}する、{鉱山廃棄物|こうざんはいきぶつ}、{防腐剤|ぼうふざい}を{加圧注入|かあつちゅうにゅう}した、{土壌|どじょう}サンプル、{浄化|じょうか}する。",
+ "descriptionSv": "Du lär dig förklara hur gamla verksamheter har förorenat marken, hur gifter kan spridas till vattnet och hur en förorenad plats undersöks och saneras.",
+ "descriptionJa": "{昔|むかし}の{産業|さんぎょう}がどのように{土地|とち}を{汚染|おせん}したか、{毒|どく}がどう{水|みず}に{広|ひろ}がるか、{汚染|おせん}された{場所|ばしょ}をどう{調|しら}べて{浄化|じょうか}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
   "natur",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Enligt Naturvårdsverket finns det i Sverige omkring 80 000 områden som kan vara förorenade.",
-   "Marken vid många gamla glasbruk i Småland är förorenad av bland annat bly, arsenik och kadmium (Länsstyrelsen i Kalmar och Kronobergs län, Glasbruksprojektet).",
-   "Vanliga källor till förorenad mark är bland annat bensinstationer, sågverk med impregnering, gruvor, pappersbruk och kemtvättar (Naturvårdsverket).",
-   "Förorenad jord grävs ofta bort och körs till en deponi som tar emot förorenade massor.",
-   "Tryckimpregnerat trä ska inte eldas utan lämnas på återvinningscentralen."
+   {
+    "text": "Enligt Naturvårdsverket finns det i Sverige drygt 80 000 områden som kan vara förorenade.",
+    "source": "Naturvårdsverket, ”Förorenade områden”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Marken vid många gamla glasbruk i Småland är förorenad av bland annat bly, arsenik och kadmium.",
+    "source": "Länsstyrelsen i Kalmar län och Länsstyrelsen i Kronobergs län, Glasbruksprojektet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vanliga källor till förorenad mark är bland annat bensinstationer, sågverk med impregnering, gruvor, pappersbruk och kemtvättar.",
+    "source": "Naturvårdsverket, ”Förorenade områden”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Förorenad jord grävs ofta bort och körs till en deponi som får ta emot förorenade massor.",
+    "source": "Naturvårdsverket; Avfall Sverige",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Tryckimpregnerat trä ska inte eldas utan lämnas på återvinningscentralen.",
+    "source": "Avfall Sverige, Sorteringsguiden; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vet du om det finns förorenad mark där du bor?",
    "Vad kan man göra för att inte förorena marken i dag?"
   ]
- }
+ },
+ "standard": 2
 }

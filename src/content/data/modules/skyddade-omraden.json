@@ -1,11 +1,11 @@
 {
  "id": "m.skyddade-omraden",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-09",
  "titleSv": "Skyddade områden",
  "titleJa": "{保護地域|ほごちいき}",
- "descriptionSv": "Skyddade områden: skyddat område, nationalpark, inrätta, naturreservat, världsarv, biotopskydd, naturminne, fågelskyddsområde, tillträdesförbud, strandskydd, fridlyst, skötsel, skötselplan, orörd, allemansrätt, naturum och besökare.",
- "descriptionJa": "{保護地域|ほごちいき}：{保護地域|ほごちいき}、{国立公園|こくりつこうえん}、{設|もう}ける、{自然保護区|しぜんほごく}、{世界遺産|せかいいさん}、{生息地保護|せいそくちほご}、{天然記念物|てんねんきねんぶつ}、{鳥類保護区|ちょうるいほごく}、{立入禁止|たちいりきんし}、{水辺|みずべ}の{保護規制|ほごきせい}、（{法律|ほうりつ}で）{保護|ほご}されている、{管理|かんり}、{管理計画|かんりけいかく}、{手|て}つかずの、{自然享受権|しぜんきょうじゅけん}、ナトゥールム、{訪問者|ほうもんしゃ}。",
+ "descriptionSv": "Du lär dig prata om olika sätt att skydda naturen i Sverige, från nationalparker till enskilda träd, och om vilka regler som gäller när man besöker skyddad natur.",
+ "descriptionJa": "{国立公園|こくりつこうえん}から{一本|いっぽん}の{木|き}まで、スウェーデンで{自然|しぜん}を{守|まも}るさまざまな{方法|ほうほう}と、{保護|ほご}された{自然|しぜん}を{訪|おとず}れるときの{決|き}まりについて{話|はな}せるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
   "natur",
@@ -163,11 +163,30 @@
    }
   ],
   "factSources": [
-   "Sverige inrättade 1909 nio nationalparker, de första i Europa; i dag finns ett trettiotal nationalparker. Nationalparker bildas på mark som staten äger, efter beslut av riksdagen och regeringen (Naturvårdsverket, ”Nationalparker”; miljöbalken 7 kap. 2 §).",
-   "Det finns flera tusen naturreservat i Sverige; ungefär en sjundedel av Sveriges land- och sötvattensyta är formellt skyddad (Naturvårdsverket/SCB, ”Skyddad natur”, ungefärlig andel som ändras från år till år).",
-   "Biotopskydd, naturminne, strandskydd och fågelskyddsområden (djur- och växtskyddsområden med tillträdesförbud under en del av året) regleras i miljöbalken 7 kap. Strandskyddet gäller normalt 100 meter från strandlinjen. Alla vilda orkidéer är fridlysta i Sverige (artskyddsförordningen).",
-   "Naturum är besökscentrum vid nationalparker, naturreservat och världsarv; de flesta är gratis att besöka (Naturvårdsverket, ”Naturum”).",
-   "Kenji, Maja och den beskrivna nationalparken är påhittade."
+   {
+    "text": "Sverige inrättade 1909 nio nationalparker, de första i Europa; i dag finns 31 nationalparker. Nationalparker bildas på mark som staten äger, efter beslut av riksdagen och regeringen.",
+    "source": "Naturvårdsverket, Nationalparker; miljöbalken 7 kap. 2 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det finns flera tusen naturreservat i Sverige. I slutet av 2025 var 15,7 procent av Sveriges totala areal, inklusive havet, formellt skyddad.",
+    "source": "SCB och Naturvårdsverket, Skyddad natur 2025-12-31",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Biotopskydd, naturminne, strandskydd och djur- och växtskyddsområden, där det kan råda tillträdesförbud under en del av året, regleras i miljöbalken 7 kap. Strandskyddet gäller normalt 100 meter från strandlinjen. Alla vilda orkidéer är fridlysta i Sverige.",
+    "source": "Miljöbalken 7 kap.; artskyddsförordningen (2007:845)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Naturum är besökscentrum vid nationalparker, naturreservat och världsarv, och de flesta är gratis att besöka.",
+    "source": "Naturvårdsverket, Naturum",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +197,6 @@
    "Är det rimligt med tillträdesförbud i naturen? När?",
    "Vad skulle du vilja se på ett naturum?"
   ]
- }
+ },
+ "standard": 2
 }

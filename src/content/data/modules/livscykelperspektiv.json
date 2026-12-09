@@ -1,11 +1,11 @@
 {
  "id": "m.livscykelperspektiv",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Livscykelperspektiv",
  "titleJa": "ライフサイクルの{視点|してん}",
- "descriptionSv": "Livscykelperspektiv: livscykel, livscykelanalys, från vagga till grav, tillverkning, transport, förpackning, användning, kassera, återvinningsbar, utsläpp, miljöpåverkan, koldioxid, klimatavtryck, energiåtgång, ekologiskt fotavtryck, miljömärkt och jämföra.",
- "descriptionJa": "ライフサイクルの{視点|してん}：ライフサイクル、ライフサイクルアセスメント、{揺|ゆ}りかごから{墓場|はかば}まで、{製造|せいぞう}、{輸送|ゆそう}、{包装|ほうそう}、{使用|しよう}、{廃棄|はいき}する、リサイクル{可能|かのう}な、{排出|はいしゅつ}、{環境|かんきょう}への{影響|えいきょう}、{二酸化炭素|にさんかたんそ}、{気候|きこう}への{負荷|ふか}、エネルギー{消費量|しょうひりょう}、エコロジカル・フットプリント、エコラベル{付|つ}きの、{比|くら}べる。",
+ "descriptionSv": "Du lär dig följa en vara genom hela dess liv, från gruvan till soptunnan, och prata om var i livscykeln den påverkar miljön mest.",
+ "descriptionJa": "{製品|せいひん}の{一生|いっしょう}を{鉱山|こうざん}からごみ{箱|ばこ}までたどり、ライフサイクルのどこで{環境|かんきょう}にいちばん{影響|えいきょう}を{与|あた}えるかについて{話|はな}せるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
   "natur",
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "En livscykelanalys (LCA) beskriver en produkts miljöpåverkan från råvaruutvinning till avfallshantering och är standardiserad i ISO 14040 och ISO 14044 (Naturvårdsverket; Svenska institutet för standarder).",
-   "För mobiltelefoner står tillverkningen för den största delen av klimatpåverkan under livscykeln, medan användningen står för en mindre del (livscykelanalyser publicerade av tillverkare; Naturvårdsverket).",
-   "Om alla människor levde som en genomsnittlig svensk skulle det enligt WWF behövas ungefär fyra jordklot (WWF, ”Living Planet Report”; Global Footprint Network)."
+   {
+    "text": "En livscykelanalys (LCA) beskriver en produkts miljöpåverkan från råvaruutvinning till avfallshantering och är standardiserad i ISO 14040 och ISO 14044.",
+    "source": "Naturvårdsverket; Svenska institutet för standarder (SIS)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "För mobiltelefoner står tillverkningen för den största delen av klimatpåverkan under livscykeln, medan användningen står för en mindre del.",
+    "source": "Livscykelanalyser publicerade av tillverkare; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Om alla människor levde som en genomsnittlig svensk skulle det behövas ungefär fyra jordklot.",
+    "source": "WWF, Living Planet Report; Global Footprint Network",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Tittar du efter miljömärkta varor när du handlar?",
    "Vilken sak i ditt liv tror du har störst klimatavtryck?"
   ]
- }
+ },
+ "standard": 2
 }

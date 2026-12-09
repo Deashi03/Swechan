@@ -26,7 +26,16 @@
       {
        "sv": "I Sverige förädlar man järnmalm till stål.",
        "ja": "スウェーデンでは、{鉄鉱石|てっこうせき}を{加工|かこう}して{鋼|はがね}にしています。"
+      },
+      {
+       "sv": "Mycket av skogen förädlas till papper och virke.",
+       "ja": "{森|もり}の{木|き}の{多|おお}くは、{紙|かみ}や{木材|もくざい}に{加工|かこう}されます。"
       }
+     ],
+     "collocations": [
+      "förädla råvaror",
+      "förädla malm till metall",
+      "förädlade produkter"
      ],
      "labelSv": "råvaror",
      "explanation": {
@@ -157,7 +166,16 @@
       {
        "sv": "Batterier till elbilar behöver mycket litium.",
        "ja": "{電気自動車|でんきじどうしゃ}の{電池|でんち}には、たくさんのリチウムが{必要|ひつよう}です。"
+      },
+      {
+       "sv": "Det mesta litiumet bryts i Australien och Sydamerika.",
+       "ja": "リチウムの{大部分|だいぶぶん}は、オーストラリアと{南|みなみ}アメリカで{採掘|さいくつ}されています。"
       }
+     ],
+     "collocations": [
+      "bryta litium",
+      "efterfrågan på litium",
+      "batterier med litium"
      ],
      "explanation": {
       "sv": "Litium är en metall som finns i de flesta batterier som man kan ladda. När fler människor köper elbilar ökar efterfrågan på litium, och därför letar man efter nya fyndigheter.",
@@ -172,7 +190,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.knapphet",
@@ -198,7 +220,18 @@
       {
        "sv": "Knappheten på vatten blir ett stort problem.",
        "ja": "{水|みず}の{不足|ふそく}は{大|おお}きな{問題|もんだい}になります。"
+      },
+      {
+       "sv": "Under kriget rådde det knapphet på mat.",
+       "ja": "{戦争中|せんそうちゅう}は、{食|た}べ{物|もの}が{不足|ふそく}していました。"
       }
+     ],
+     "labelSv": "brist",
+     "order": 1,
+     "collocations": [
+      "knapphet på vatten",
+      "råda knapphet",
+      "knappheten ökar"
      ],
      "explanation": {
       "sv": "Knapphet betyder att det inte finns tillräckligt av något, till exempel vatten, mat eller metaller. Ordet är formellt och vanligt i nyheter och när man talar om ekonomi. Om en vara blir knapp, blir den ofta dyrare. I vardagen säger man oftare brist.",
@@ -212,8 +245,44 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.knapphet.2",
+     "ja": "（{言葉|ことば}の）{簡潔|かんけつ}さ",
+     "defSv": "När man säger eller skriver något med få ord.",
+     "defJa": "{少|すく}ない{言葉|ことば}で{話|はな}したり{書|か}いたりすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hans texter är kända för sin knapphet.",
+       "ja": "{彼|かれ}の{文章|ぶんしょう}は、その{簡潔|かんけつ}さで{知|し}られています。"
+      },
+      {
+       "sv": "Svaret var skrivet med stor knapphet.",
+       "ja": "その{答|こた}えは、とても{簡潔|かんけつ}に{書|か}かれていました。"
+      }
+     ],
+     "collocations": [
+      "språkets knapphet",
+      "med stor knapphet"
+     ],
+     "labelSv": "kort sätt att skriva",
+     "level": "C1",
+     "order": 2,
+     "tags": [
+      "natur",
+      "miljö",
+      "resurser"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skrot",
@@ -241,6 +310,41 @@
        "ja": "{古|ふる}い{車|くるま}はスクラップになりました。"
       }
      ],
+     "labelSv": "metall",
+     "order": 1,
+     "tags": [
+      "natur",
+      "miljö",
+      "resurser"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
+    },
+    {
+     "id": "s.skrot.2",
+     "ja": "がらくた",
+     "defSv": "Gamla saker som inte är värda något.",
+     "defJa": "{何|なん}の{価値|かち}もない{古|ふる}い{物|もの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vinden är full av gammalt skrot.",
+       "ja": "{屋根裏|やねうら}は{古|ふる}いがらくたでいっぱいです。"
+      },
+      {
+       "sv": "Den gamla datorn är bara skrot nu.",
+       "ja": "その{古|ふる}いパソコンは、もうただのがらくたです。"
+      }
+     ],
+     "collocations": [
+      "gammalt skrot",
+      "bara skrot"
+     ],
+     "register": "informal",
+     "labelSv": "skräp",
+     "level": "B2",
+     "order": 2,
      "tags": [
       "natur",
       "miljö",
@@ -250,7 +354,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
