@@ -26,11 +26,16 @@
        "ja": "{判決|はんけつ}は{二週間後|にしゅうかんご}に{出|で}ます。"
       }
      ],
+     "labelSv": "i domstol",
      "collocations": [
       "få sin dom",
       "en dom i tingsrätten",
       "domen gäller"
      ],
+     "explanation": {
+      "sv": "En dom är det sista beslutet i ett mål. I domen står till exempel om den tilltalade är skyldig och vilket straff hen får, och varför domstolen har bestämt så.",
+      "ja": "「dom（{判決|はんけつ}）」は、{事件|じけん}についての{最後|さいご}の{決定|けってい}です。{判決|はんけつ}には、{例|たと}えば{被告人|ひこくにん}が{有罪|ゆうざい}かどうか、どんな{刑|けい}になるか、そして{裁判所|さいばんしょ}がなぜそう{決|き}めたかが{書|か}かれています。"
+     },
      "tags": [
       "juridik",
       "domstol"
@@ -38,8 +43,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.dom.2",
+     "ja": "（{厳|きび}しい）{評価|ひょうか}、{判定|はんてい}",
+     "defSv": "Det som någon tycker om något, när det är ett tydligt och ofta hårt omdöme.",
+     "defJa": "{誰|だれ}かが{何|なに}かについて{持|も}つ、はっきりした、しばしば{厳|きび}しい{意見|いけん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Tidningarnas dom över filmen var hård.",
+       "ja": "その{映画|えいが}に{対|たい}する{新聞|しんぶん}の{評価|ひょうか}は{厳|きび}しいものでした。"
+      }
+     ],
+     "labelSv": "omdöme",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brottmål",
@@ -65,7 +92,15 @@
       {
        "sv": "Domaren arbetar mest med brottmål.",
        "ja": "その{裁判官|さいばんかん}は、{主|おも}に{刑事事件|けいじじけん}を{担当|たんとう}しています。"
+      },
+      {
+       "sv": "De flesta brottmål tar bara en dag i domstolen.",
+       "ja": "{刑事事件|けいじじけん}の{多|おお}くは、{裁判所|さいばんしょ}で1{日|にち}しかかかりません。"
       }
+     ],
+     "collocations": [
+      "döma i brottmål",
+      "ett brottmål i tingsrätten"
      ],
      "explanation": {
       "sv": "Ett brottmål handlar om ett brott. Då är det staten som för talan mot den misstänkta personen, och domstolen bestämmer om personen är skyldig. När två parter inte är överens om till exempel pengar eller ett avtal handlar målet i stället om en tvist.",
@@ -79,7 +114,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tingsrätt",
@@ -105,6 +144,10 @@
       {
        "sv": "Målet ska prövas i tingsrätten i maj.",
        "ja": "その{事件|じけん}は{五月|ごがつ}に{地方裁判所|ちほうさいばんしょ}で{審理|しんり}されます。"
+      },
+      {
+       "sv": "Hon har arbetat som domare vid Göteborgs tingsrätt i tio år.",
+       "ja": "{彼女|かのじょ}は10{年間|ねんかん}、ヨーテボリ{地方裁判所|ちほうさいばんしょ}で{裁判官|さいばんかん}として{働|はたら}いてきました。"
       }
      ],
      "collocations": [
@@ -123,7 +166,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.hovrätt",
@@ -149,7 +196,15 @@
       {
        "sv": "Hovrätten ändrade tingsrättens dom.",
        "ja": "{高等裁判所|こうとうさいばんしょ}は{地方裁判所|ちほうさいばんしょ}の{判決|はんけつ}を{変更|へんこう}しました。"
+      },
+      {
+       "sv": "Båda parter har överklagat till hovrätten.",
+       "ja": "{双方|そうほう}が{高等裁判所|こうとうさいばんしょ}に{控訴|こうそ}しました。"
       }
+     ],
+     "collocations": [
+      "överklaga till hovrätten",
+      "hovrättens dom"
      ],
      "explanation": {
       "sv": "Hovrätten är den andra nivån bland domstolarna. Den prövar mål där någon har överklagat en dom från tingsrätten. Det finns sex hovrätter i Sverige. Hovrätten kan låta domen stå kvar eller ändra den.",
@@ -163,7 +218,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Högsta-domstolen",
@@ -184,7 +243,15 @@
       {
        "sv": "Högsta domstolen tar bara upp ett fåtal mål varje år.",
        "ja": "{最高裁判所|さいこうさいばんしょ}が{毎年|まいとし}{取|と}り{上|あ}げる{事件|じけん}は、ごくわずかです。"
+      },
+      {
+       "sv": "Domen från Högsta domstolen kommer att påverka många liknande mål.",
+       "ja": "{最高裁判所|さいこうさいばんしょ}の{判決|はんけつ}は、{似|に}た{多|おお}くの{事件|じけん}に{影響|えいきょう}を{与|あた}えるでしょう。"
       }
+     ],
+     "collocations": [
+      "Högsta domstolens dom",
+      "pröva i Högsta domstolen"
      ],
      "explanation": {
       "sv": "Högsta domstolen ligger i Stockholm. Den tar bara upp mål som är viktiga för hur lagen ska tolkas i framtiden. Därför blir domarna från Högsta domstolen ofta prejudikat för andra domstolar.",
@@ -198,7 +265,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allmän-domstol",
@@ -224,6 +295,10 @@
       {
        "sv": "Tvisten ska prövas i allmän domstol.",
        "ja": "その{紛争|ふんそう}は{一般裁判所|いっぱんさいばんしょ}で{審理|しんり}されます。"
+      },
+      {
+       "sv": "Brottmål och tvister om pengar hör till de allmänna domstolarna.",
+       "ja": "{刑事事件|けいじじけん}とお{金|かね}をめぐる{争|あらそ}いは、{一般裁判所|いっぱんさいばんしょ}が{扱|あつか}います。"
       }
      ],
      "register": "formal",
@@ -239,7 +314,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.instans",
@@ -265,6 +344,10 @@
       {
        "sv": "Tingsrätten är första instans.",
        "ja": "{地方裁判所|ちほうさいばんしょ}は{第一審|だいいっしん}です。"
+      },
+      {
+       "sv": "Målet gick vidare till högre instans.",
+       "ja": "その{事件|じけん}は{上級審|じょうきゅうしん}に{進|すす}みました。"
       }
      ],
      "collocations": [
@@ -285,7 +368,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättegång",
@@ -325,7 +412,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nämndeman",
@@ -351,7 +442,15 @@
       {
        "sv": "I tingsrätten dömer en domare och tre nämndemän.",
        "ja": "{地方裁判所|ちほうさいばんしょ}では、{裁判官|さいばんかん}{一人|ひとり}と{参審員|さんしんいん}{三人|さんにん}が{裁判|さいばん}をします。"
+      },
+      {
+       "sv": "Min granne blev nämndeman förra året och dömer nu några dagar varje månad.",
+       "ja": "{私|わたし}の{隣人|りんじん}は{去年|きょねん}{参審員|さんしんいん}になり、{今|いま}は{毎月|まいつき}{何日|なんにち}か{裁判|さいばん}に{加|くわ}わっています。"
       }
+     ],
+     "collocations": [
+      "bli nämndeman",
+      "nämndemännen i tingsrätten"
      ],
      "explanation": {
       "sv": "Nämndemän är vanliga människor som väljs av kommunen eller regionen för att döma i domstol några dagar per månad. I ett brottmål i tingsrätten sitter oftast en domare som är jurist och tre nämndemän. Nämndemännen röstar på samma sätt som domaren. Japan har ett liknande system.",
@@ -365,7 +464,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lekman",
@@ -391,6 +494,10 @@
       {
        "sv": "Nämndemännen är lekmän och inte jurister.",
        "ja": "{参審員|さんしんいん}は{法律家|ほうりつか}ではなく、{素人|しろうと}です。"
+      },
+      {
+       "sv": "Texten är skriven så att även en lekman kan förstå den.",
+       "ja": "その{文章|ぶんしょう}は、{専門家|せんもんか}でない{人|ひと}にもわかるように{書|か}かれています。"
       }
      ],
      "register": "formal",
@@ -406,7 +513,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättssal",
@@ -432,7 +543,15 @@
       {
        "sv": "Alla reste sig när domaren kom in i rättssalen.",
        "ja": "{裁判官|さいばんかん}が{法廷|ほうてい}に{入|はい}ってくると、{全員|ぜんいん}が{立|た}ち{上|あ}がりました。"
+      },
+      {
+       "sv": "Rättssalen var så full att några fick stå längst bak.",
+       "ja": "{法廷|ほうてい}はとても{混|こ}んでいたので、{何人|なんにん}かはいちばん{後|うし}ろに{立|た}たなければなりませんでした。"
       }
+     ],
+     "collocations": [
+      "i rättssalen",
+      "lämna rättssalen"
      ],
      "explanation": {
       "sv": "I rättssalen sitter de som dömer framme vid ett bord, ofta lite högre upp. Parterna sitter på var sin sida, och de som vill lyssna sitter längst bak. Man får inte ta bilder eller filma under rättegången.",
@@ -446,7 +565,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.pröva",
@@ -473,9 +596,18 @@
       {
        "sv": "Domstolen ska pröva målet i höst.",
        "ja": "{裁判所|さいばんしょ}は{秋|あき}にその{事件|じけん}を{審理|しんり}します。"
+      },
+      {
+       "sv": "Hennes ansökan har ännu inte prövats.",
+       "ja": "{彼女|かのじょ}の{申請|しんせい}は、まだ{審査|しんさ}されていません。"
       }
      ],
      "labelSv": "granska och besluta",
+     "collocations": [
+      "pröva ett mål",
+      "pröva en ansökan",
+      "prövas i hovrätten"
+     ],
      "explanation": {
       "sv": "När en domstol prövar ett mål går den igenom fakta och lag och bestämmer sedan vad som gäller. Även myndigheter prövar, till exempel en ansökan. Pröva kan också betyda att testa något, till exempel att pröva en ny maträtt.",
       "ja": "{裁判所|さいばんしょ}が「pröva」するとは、{事実|じじつ}と{法律|ほうりつ}を{検討|けんとう}して、どうなるかを{決|き}めることです。{官庁|かんちょう}が{申請|しんせい}を{審査|しんさ}するときにも{使|つか}います。「{新|あたら}しい{料理|りょうり}を{試|ため}す」のように「{試|ため}す」という{意味|いみ}もあります。"
@@ -490,7 +622,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.pröva.2",
@@ -502,6 +635,10 @@
       {
        "sv": "Nu ska vi pröva om idén stämmer.",
        "ja": "では、その{考|かんが}えが{正|ただ}しいかどうか{確|たし}かめましょう。"
+      },
+      {
+       "sv": "Vi prövade idén på tre olika sätt.",
+       "ja": "{私|わたし}たちはそのアイデアを3つの{違|ちが}うやり{方|かた}で{確|たし}かめました。"
       }
      ],
      "labelSv": "testa om något stämmer",
@@ -513,6 +650,11 @@
       "subject": "Forskaren",
       "complement": "hypotesen"
      },
+     "collocations": [
+      "pröva en hypotes",
+      "pröva en teori",
+      "pröva om något stämmer"
+     ],
      "tags": [
       "utbildning",
       "forskning",
@@ -520,9 +662,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.pröva.3",
+     "ja": "{試|ため}す、やってみる",
+     "defSv": "Göra något för första gången för att se hur det är.",
+     "defJa": "どんなものか{知|し}るために、はじめて{何|なに}かをしてみる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vill du pröva att laga mat själv?",
+       "ja": "{自分|じぶん}で{料理|りょうり}をしてみたいですか。"
+      }
+     ],
+     "labelSv": "försöka",
+     "collocations": [
+      "pröva på något",
+      "pröva något nytt"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.jävig",
@@ -547,6 +717,10 @@
       {
        "sv": "Domaren var jävig, eftersom den tilltalade var hennes granne.",
        "ja": "{被告人|ひこくにん}が{隣人|りんじん}だったので、その{裁判官|さいばんかん}には{除斥|じょせき}の{理由|りゆう}がありました。"
+      },
+      {
+       "sv": "Hon kände sig jävig och lämnade mötet när frågan om hennes brors företag kom upp.",
+       "ja": "{弟|おとうと}の{会社|かいしゃ}の{話|はなし}が{出|で}ると、{彼女|かのじょ}は{自分|じぶん}に{利害関係|りがいかんけい}があると{考|かんが}えて{会議|かいぎ}を{退席|たいせき}しました。"
       }
      ],
      "register": "formal",
@@ -562,7 +736,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,7 +24,15 @@
       {
        "sv": "Nyhetsvärderingen skiljer sig mellan olika tidningar.",
        "ja": "ニュース{価値|かち}の{判断|はんだん}は、{新聞|しんぶん}によって{違|ちが}います。"
+      },
+      {
+       "sv": "I dagens nyhetsvärdering hamnade stormen först.",
+       "ja": "{今日|きょう}のニュース{価値|かち}の{判断|はんだん}では、{嵐|あらし}がいちばん{上|うえ}に{来|き}ました。"
       }
+     ],
+     "collocations": [
+      "redaktionens nyhetsvärdering",
+      "göra en nyhetsvärdering"
      ],
      "explanation": {
       "sv": "Varje dag händer det mycket mer än vad som kan stå i en tidning. Nyhetsvärdering är när redaktionen väljer: vad ska med, vad ska stå först och vad blir bara en notis? Man tänker till exempel på om det är nytt, om det har hänt nära läsarna, om många drabbas och om det är ovanligt.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nyhetsvärde",
@@ -64,7 +76,16 @@
       {
        "sv": "En hund som biter en människa har litet nyhetsvärde.",
        "ja": "{犬|いぬ}が{人|ひと}をかんでも、ニュース{価値|かち}はあまりありません。"
+      },
+      {
+       "sv": "Polisen tyckte inte att olyckan hade något nyhetsvärde.",
+       "ja": "{警察|けいさつ}はその{事故|じこ}にニュース{価値|かち}があるとは{思|おも}いませんでした。"
       }
+     ],
+     "collocations": [
+      "högt nyhetsvärde",
+      "ha nyhetsvärde",
+      "sakna nyhetsvärde"
      ],
      "explanation": {
       "sv": "Nyhetsvärde är hur stor chansen är att något som har hänt blir en nyhet. Något som är nytt, ovanligt och viktigt för många har högt nyhetsvärde. Ett gammalt skämt bland journalister säger att om en hund biter en människa är det ingen nyhet, men om en människa biter en hund är det en nyhet.",
@@ -78,7 +99,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.aktuell",
@@ -105,6 +130,7 @@
        "ja": "その{問題|もんだい}は{今|いま}まさに{話題|わだい}になっています。"
       }
      ],
+     "labelSv": "just nu",
      "collocations": [
       "en aktuell fråga",
       "aktuella nyheter"
@@ -113,15 +139,52 @@
       "sv": "Aktuell betyder att något gäller nu. Det betyder inte verklig.",
       "ja": "「aktuell」は「{今|いま}の」という{意味|いみ}で、「{実際|じっさい}の」という{意味|いみ}ではありません（{英語|えいご}の actual とは{違|ちが}います）。"
      },
+     "explanation": {
+      "sv": "En aktuell nyhet är ny, och en aktuell fråga är något som många pratar om i dag. Om något inte längre är aktuellt, gäller det inte nu.",
+      "ja": "「aktuell」なニュースは{新|あたら}しいニュースで、「aktuell」な{問題|もんだい}は{今|いま}{多|おお}くの{人|ひと}が{話|はな}している{問題|もんだい}です。もう「aktuell」でないものは、{今|いま}は{当|あ}てはまりません。"
+     },
      "tags": [
       "medier",
       "nyheter"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.aktuell.2",
+     "ja": "（〜の）{候補|こうほ}になっている、{検討|けんとう}{中|ちゅう}の",
+     "defSv": "Som man funderar på eller som kan hända snart.",
+     "defJa": "{考|かんが}えている{最中|さいちゅう}の、または{近|ちか}いうちに{起|お}こるかもしれない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är inte aktuellt att flytta just nu.",
+       "ja": "{今|いま}のところ、{引|ひ}っ{越|こ}すことは{考|かんが}えていません。"
+      }
+     ],
+     "labelSv": "möjlig",
+     "collocations": [
+      "bli aktuell",
+      "inte aktuellt",
+      "aktuell för ett jobb"
+     ],
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dramatisk",
@@ -148,15 +211,52 @@
        "ja": "その{映画|えいが}はドラマチックな{終|お}わり{方|かた}をします。"
       }
      ],
+     "labelSv": "spännande",
+     "explanation": {
+      "sv": "Dramatisk används om något som är plötsligt, spännande och ofta farligt, till exempel slutet på en film. Om något har ändrats dramatiskt, har det ändrats mycket och snabbt.",
+      "ja": "{突然|とつぜん}ではらはらする、{危|あぶ}ないことも{多|おお}いものに{使|つか}います。たとえば{映画|えいが}の{結末|けつまつ}です。{何|なに}かが「dramatiskt」に{変|か}わったと{言|い}えば、{大|おお}きく{速|はや}く{変|か}わったという{意味|いみ}です。"
+     },
      "tags": [
       "medier",
       "nyheter"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.dramatisk.2",
+     "ja": "{演劇|えんげき}の、{劇|げき}の",
+     "defSv": "Som har med teater att göra.",
+     "defJa": "{演劇|えんげき}に{関係|かんけい}がある。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han har skrivit flera dramatiska texter för teatern.",
+       "ja": "{彼|かれ}は{劇場|げきじょう}のために{戯曲|ぎきょく}をいくつか{書|か}いています。"
+      }
+     ],
+     "labelSv": "teater",
+     "collocations": [
+      "dramatisk text",
+      "dramatisk konst"
+     ],
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sensation",
@@ -182,7 +282,16 @@
       {
        "sv": "Det var en sensation när det lilla laget vann.",
        "ja": "{小|ちい}さなチームが{勝|か}ったのは、{大|おお}きなセンセーションでした。"
+      },
+      {
+       "sv": "Hennes nya bok blev en sensation i hela landet.",
+       "ja": "{彼女|かのじょ}の{新|あたら}しい{本|ほん}は{国中|くにじゅう}で{大評判|だいひょうばん}になりました。"
       }
+     ],
+     "collocations": [
+      "väcka sensation",
+      "en stor sensation",
+      "göra en sensation av något"
      ],
      "explanation": {
       "sv": "En sensation är något så oväntat att det väcker stor uppmärksamhet. Om en tidning gör en sensation av något, gör den det större och mer dramatiskt än det är. Det är inte positivt när en tidning gör en sensation av allt.",
@@ -196,7 +305,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.allmänintresse",
@@ -222,6 +335,10 @@
       {
        "sv": "Frågan om skolans pengar är av allmänintresse.",
        "ja": "{学校|がっこう}の{予算|よさん}の{問題|もんだい}は、{社会|しゃかい}{一般|いっぱん}の{関心事|かんしんじ}です。"
+      },
+      {
+       "sv": "Tidningen tyckte att olyckan var av stort allmänintresse.",
+       "ja": "{新聞|しんぶん}はその{事故|じこ}が{公共|こうきょう}の{大|おお}きな{関心事|かんしんじ}だと{考|かんが}えました。"
       }
      ],
      "collocations": [
@@ -239,7 +356,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nedprioritera",
@@ -266,7 +387,15 @@
       {
        "sv": "Tidningen nedprioriterade nyheten om skolan.",
        "ja": "その{新聞|しんぶん}は{学校|がっこう}のニュースを{後回|あとまわ}しにしました。"
+      },
+      {
+       "sv": "Tidningen har nedprioriterat frågan om skolan i flera år.",
+       "ja": "その{新聞|しんぶん}は{何年|なんねん}も{学校|がっこう}の{問題|もんだい}を{後回|あとまわ}しにしてきました。"
       }
+     ],
+     "collocations": [
+      "nedprioritera en fråga",
+      "bli nedprioriterad"
      ],
      "explanation": {
       "sv": "Att nedprioritera är motsatsen till att prioritera. När man nedprioriterar något, säger man att det får vänta eller bli mindre. En redaktion kan nedprioritera en nyhet om något större händer samma dag.",
@@ -280,7 +409,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.toppnyhet",
@@ -308,6 +441,10 @@
        "ja": "{嵐|あらし}が{今日|きょう}のトップニュースでした。"
       }
      ],
+     "explanation": {
+      "sv": "Toppnyheten är den nyhet som redaktionen tycker är viktigast just nu. Den står överst på förstasidan eller kommer först i nyheterna på tv.",
+      "ja": "トップニュースは、{編集部|へんしゅうぶ}が{今|いま}いちばん{大事|だいじ}だと{考|かんが}えるニュースです。{一面|いちめん}のいちばん{上|うえ}に{載|の}ったり、テレビのニュースで{最初|さいしょ}に{伝|つた}えられたりします。"
+     },
      "tags": [
       "medier",
       "nyheter"
@@ -316,7 +453,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -24,7 +24,16 @@
       {
        "sv": "Biståndshandläggaren kom hem till mormor och frågade hur hon klarar sig.",
        "ja": "{審査担当|しんさたんとう}の{職員|しょくいん}が{祖母|そぼ}の{家|いえ}に{来|き}て、どのように{暮|く}らしているかを{聞|き}きました。"
+      },
+      {
+       "sv": "Ring biståndshandläggaren om du behöver mer hjälp.",
+       "ja": "もっと{手助|てだす}けが{必要|ひつよう}なら、{審査担当|しんさたんとう}の{職員|しょくいん}に{電話|でんわ}してください。"
       }
+     ],
+     "collocations": [
+      "träffa en biståndshandläggare",
+      "kontakta biståndshandläggaren",
+      "biståndshandläggare på kommunen"
      ],
      "explanation": {
       "sv": "Den som vill ha hemtjänst eller en plats på ett äldreboende ansöker hos kommunen. Då pratar en biståndshandläggare med personen, ofta hemma, och tar reda på vad hen behöver hjälp med. Det liknar lite hur man i Japan bedömer hur mycket vård en person behöver.",
@@ -38,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.biståndsbeslut",
@@ -64,7 +77,16 @@
       {
        "sv": "Enligt biståndsbeslutet får han hjälp med att duscha två gånger i veckan.",
        "ja": "{支給決定|しきゅうけってい}によると、{彼|かれ}は{週|しゅう}に{二回|にかい}シャワーの{手助|てだす}けを{受|う}けられます。"
+      },
+      {
+       "sv": "Han tänker överklaga biståndsbeslutet.",
+       "ja": "{彼|かれ}は{支給決定|しきゅうけってい}に{不服|ふふく}を{申|もう}し{立|た}てるつもりです。"
       }
+     ],
+     "collocations": [
+      "få ett biståndsbeslut",
+      "överklaga ett biståndsbeslut",
+      "enligt biståndsbeslutet"
      ],
      "explanation": {
       "sv": "I biståndsbeslutet står det vilken hjälp man får, till exempel hjälp med mat, städning eller att duscha. Är man inte nöjd med beslutet kan man överklaga det. Om man behöver mer hjälp senare kan man ansöka igen.",
@@ -78,7 +100,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.brukare",
@@ -104,7 +130,17 @@
       {
        "sv": "Personalen frågar varje brukare vad hen vill äta.",
        "ja": "{職員|しょくいん}は{利用者|りようしゃ}{一人|ひとり}ひとりに、{何|なに}を{食|た}べたいかを{聞|き}きます。"
+      },
+      {
+       "sv": "Hemtjänsten har ett hundratal brukare i området.",
+       "ja": "この{地区|ちく}の{訪問介護|ほうもんかいご}には、{約|やく}100{人|にん}の{利用者|りようしゃ}がいます。"
       }
+     ],
+     "labelSv": "omsorg",
+     "collocations": [
+      "brukare i hemtjänsten",
+      "brukarens önskemål",
+      "sätta brukaren i centrum"
      ],
      "explanation": {
       "sv": "Brukare är ett ord som används i äldreomsorgen och i annan omsorg för den som får hjälp. Ordet visar att personen inte bara är patient, utan själv ska få vara med och bestämma om sin vardag.",
@@ -116,9 +152,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.brukare.2",
+     "ja": "（{農場|のうじょう}の）{耕作者|こうさくしゃ}",
+     "defSv": "En person som bor på en gård och tar hand om jorden och djuren där.",
+     "defJa": "{農場|のうじょう}に{住|す}んで、{畑|はたけ}や{動物|どうぶつ}の{世話|せわ}をする{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Gården har haft samma brukare i fyrtio år.",
+       "ja": "その{農場|のうじょう}は、40{年間|ねんかん}{同|おな}じ{人|ひと}が{耕|たがや}してきました。"
+      }
+     ],
+     "labelSv": "jordbruk",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kontaktperson",
@@ -154,7 +214,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.genomförandeplan",
@@ -180,7 +244,16 @@
       {
        "sv": "I genomförandeplanen står det att hon vill ha kaffe före duschen.",
        "ja": "{実施計画|じっしけいかく}には、{彼女|かのじょ}がシャワーの{前|まえ}にコーヒーを{飲|の}みたいと{書|か}いてあります。"
+      },
+      {
+       "sv": "Kontaktpersonen och brukaren går igenom genomförandeplanen varje halvår.",
+       "ja": "{担当者|たんとうしゃ}と{利用者|りようしゃ}は、{半年|はんとし}ごとに{実施計画|じっしけいかく}を{見直|みなお}します。"
       }
+     ],
+     "collocations": [
+      "skriva en genomförandeplan",
+      "följa genomförandeplanen",
+      "enligt genomförandeplanen"
      ],
      "explanation": {
       "sv": "Biståndsbeslutet säger vad man ska få, och genomförandeplanen säger hur det ska gå till. Kontaktpersonen skriver planen tillsammans med brukaren, och där står också vad personen själv tycker är viktigt.",
@@ -194,7 +267,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.matdistribution",
@@ -220,7 +297,16 @@
       {
        "sv": "Med matdistribution får farmor lunch hem varje dag.",
        "ja": "{配食|はいしょく}サービスで、{祖母|そぼ}は{毎日|まいにち}{昼食|ちゅうしょく}を{届|とど}けてもらっています。"
+      },
+      {
+       "sv": "Morfar har ansökt om matdistribution, eftersom han inte orkar laga mat längre.",
+       "ja": "{祖父|そふ}はもう{料理|りょうり}をする{元気|げんき}がないので、{配食|はいしょく}サービスを{申|もう}し{込|こ}みました。"
       }
+     ],
+     "collocations": [
+      "få matdistribution",
+      "ansöka om matdistribution",
+      "matdistribution från kommunen"
      ],
      "explanation": {
       "sv": "Matdistribution är en sorts hjälp i äldreomsorgen. Maten lagas i ett stort kök och körs hem i lådor, kall eller varm, några gånger i veckan eller varje dag. Man betalar för maten, ungefär som för en vanlig lunch.",
@@ -234,7 +320,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tillsyn",
@@ -260,9 +350,18 @@
       {
        "sv": "Hon får tillsyn två gånger varje natt.",
        "ja": "{彼女|かのじょ}は{毎晩|まいばん}{二回|にかい}、{見守|みまも}りの{訪問|ほうもん}を{受|う}けています。"
+      },
+      {
+       "sv": "Många vill hellre ha tillsyn via kamera än att någon kommer in på natten.",
+       "ja": "{夜中|よなか}にだれかが{入|はい}ってくるより、カメラでの{見守|みまも}りのほうがいいという{人|ひと}も{多|おお}いです。"
       }
      ],
      "labelSv": "titta till",
+     "collocations": [
+      "få tillsyn",
+      "tillsyn på natten",
+      "tillsyn via kamera"
+     ],
      "explanation": {
       "sv": "Tillsyn betyder att någon ser till att en person mår bra. I hemtjänsten kan personalen komma in en kort stund på natten, eller titta till brukaren med en liten kamera. Ordet används också när en myndighet kontrollerar att regler följs.",
       "ja": "「tillsyn」は、{誰|だれ}かがその{人|ひと}の{様子|ようす}に{気|き}を{配|くば}ることです。{訪問介護|ほうもんかいご}では、{職員|しょくいん}が{夜|よる}に{少|すこ}しの{間|あいだ}{訪問|ほうもん}したり、{小|ちい}さなカメラで{利用者|りようしゃ}の{様子|ようす}を{確|たし}かめたりします。{役所|やくしょ}がルールが{守|まも}られているかを{確|たし}かめる「{監督|かんとく}」の{意味|いみ}でも{使|つか}われます。"
@@ -301,7 +400,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nattpatrull",
@@ -327,7 +430,16 @@
       {
        "sv": "Om larmet går på natten kommer nattpatrullen.",
        "ja": "{夜|よる}に{緊急通報|きんきゅうつうほう}があると、{夜間巡回|やかんじゅんかい}チームが{来|き}ます。"
+      },
+      {
+       "sv": "Han arbetar i nattpatrullen och sover på dagarna.",
+       "ja": "{彼|かれ}は{夜間巡回|やかんじゅんかい}チームで{働|はたら}いていて、{昼間|ひるま}に{寝|ね}ています。"
       }
+     ],
+     "collocations": [
+      "nattpatrullen kommer",
+      "arbeta i nattpatrullen",
+      "ringa nattpatrullen"
      ],
      "explanation": {
       "sv": "Nattpatrullen är den del av hemtjänsten som arbetar på natten. Personalen åker bil mellan brukarna, ger tillsyn och kommer när någon har tryckt på sitt trygghetslarm.",
@@ -341,7 +453,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.demensboende",
@@ -367,7 +483,16 @@
       {
        "sv": "Morfar flyttade till ett demensboende i våras.",
        "ja": "{祖父|そふ}は{今年|ことし}の{春|はる}、{認知症|にんちしょう}の{人|ひと}のための{施設|しせつ}に{移|うつ}りました。"
+      },
+      {
+       "sv": "Det kan vara lång väntetid för en plats på ett demensboende.",
+       "ja": "{認知症|にんちしょう}の{人|ひと}のための{施設|しせつ}に{入|はい}るには、{長|なが}く{待|ま}つことがあります。"
       }
+     ],
+     "collocations": [
+      "flytta till ett demensboende",
+      "plats på demensboende",
+      "personalen på demensboendet"
      ],
      "explanation": {
       "sv": "Ett demensboende är ett särskilt boende för personer med demens. Där bor man ofta i små grupper med egna rum och ett kök som alla delar, och personalen vet hur man hjälper personer som har svårt att minnas. Ofta kan man inte öppna dörrarna själv, så att ingen går vilse.",
@@ -381,7 +506,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.avlösning",
@@ -407,7 +536,17 @@
       {
        "sv": "Med avlösning kan hon gå på gymmet två timmar i veckan.",
        "ja": "{介護|かいご}を{交代|こうたい}してもらえるので、{彼女|かのじょ}は{週|しゅう}に{二時間|にじかん}ジムに{行|い}けます。"
+      },
+      {
+       "sv": "Kommunen erbjuder avlösning i hemmet för anhöriga.",
+       "ja": "{市|し}は、{家族|かぞく}のために{自宅|じたく}での{介護|かいご}の{交代|こうたい}サービスを{提供|ていきょう}しています。"
       }
+     ],
+     "labelSv": "för anhöriga",
+     "collocations": [
+      "få avlösning",
+      "avlösning i hemmet",
+      "ansöka om avlösning"
      ],
      "explanation": {
       "sv": "Många anhöriga tar hand om en man, en fru eller en förälder hemma, och det kan vara tungt. Kommunen kan då ge avlösning: någon från hemtjänsten stannar hos personen några timmar, så att den anhöriga får tid för sig själv. I många kommuner är det gratis.",
@@ -419,9 +558,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.avlösning.2",
+     "ja": "（{仕事|しごと}や{見張|みは}りの）{交代|こうたい}",
+     "defSv": "När en ny person tar över ett arbete efter någon annan, så att den första kan gå och vila.",
+     "defJa": "{新|あたら}しい{人|ひと}がほかの{人|ひと}の{仕事|しごと}を{引|ひ}き{継|つ}ぎ、{前|まえ}の{人|ひと}が{休|やす}めるようにすること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Klockan sex kom avlösningen, och de som hade jobbat på natten kunde gå hem.",
+       "ja": "6{時|じ}に{交代|こうたい}の{人|ひと}が{来|き}て、{夜|よる}に{働|はたら}いていた{人|ひと}たちは{家|いえ}に{帰|かえ}れました。"
+      }
+     ],
+     "labelSv": "byte av vakt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

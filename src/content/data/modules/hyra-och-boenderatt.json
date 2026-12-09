@@ -1,11 +1,11 @@
 {
  "id": "m.hyra-och-boenderatt",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Hyra och boenderätt",
  "titleJa": "{賃貸|ちんたい}と{住|す}まいの{権利|けんり}",
- "descriptionSv": "Hyra och boenderätt: hyresvärd, hyresgäst, hyreslagen, hyresnämnden, förstahandskontrakt, besittningsskydd, andrahandsuthyrning, samtycke, svartkontrakt, ockerhyra, bruksvärde, störning, hyresskuld, förverka, vräka och vräkning.",
- "descriptionJa": "{賃貸|ちんたい}と{住|す}まいの{権利|けんり}：{大家|おおや}、{借|か}り{主|ぬし}、{借家法|しゃっかほう}、{賃貸|ちんたい}{紛争|ふんそう}{委員会|いいんかい}、{大家|おおや}との{直接|ちょくせつ}の{賃貸契約|ちんたいけいやく}、{居住権|きょじゅうけん}の{保護|ほご}、{又貸|またが}し、{同意|どうい}、{闇|やみ}{契約|けいやく}、{法外|ほうがい}な{家賃|やちん}、{使用価値|しようかち}、{迷惑|めいわく}{行為|こうい}、{家賃|やちん}の{滞納|たいのう}、（{権利|けんり}を）{失|うしな}う、{強制的|きょうせいてき}に{退去|たいきょ}させる、{強制退去|きょうせいたいきょ}。",
+ "descriptionSv": "Lär dig vilka regler som gäller när du hyr en bostad, hur hyran bestäms och vad som kan leda till att man måste flytta.",
+ "descriptionJa": "{住|す}まいを{借|か}りるときのルール、{家賃|やちん}の{決|き}まり{方|かた}、{退去|たいきょ}しなければならなくなる{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R03-A02-T05",
  "tags": [
   "juridik",
@@ -158,11 +158,42 @@
    }
   ],
   "factSources": [
-   "Hyreslagen är 12 kap. jordabalken (1970:994). Avtalsvillkor som inskränker hyresgästens rättigheter enligt kapitlet är i regel ogiltiga (12 kap. 1 §).",
-   "En hyresgäst i första hand har besittningsskydd, det vill säga rätt till förlängning av hyresavtalet, utom när hyresvärden har ett godtagbart skäl som anges i lagen (12 kap. 45–46 §§). Vid andrahandsupplåtelse av en hel lägenhet kan besittningsskyddet avtalas bort, och det uppkommer först när hyresförhållandet varat längre än två år (12 kap. 45 §).",
-   "Hyresgästen får hyra ut lägenheten i andra hand bara med hyresvärdens samtycke eller hyresnämndens tillstånd (12 kap. 39–40 §§). Hyresrätten kan förverkas bland annat vid dröjsmål med hyran, otillåten andrahandsuthyrning och allvarliga störningar (12 kap. 42 §). Sägs avtalet upp på grund av obetald hyra ska socialnämnden underrättas.",
-   "Hyran ska vara skälig och bestäms enligt bruksvärdesprincipen, i jämförelse med likvärdiga lägenheter (12 kap. 55 §). Vid andrahandsuthyrning kan hyresgästen ansöka hos hyresnämnden om återbetalning av hyra som överstiger skälig hyra (12 kap. 55 e §).",
-   "Det är straffbart både att ta emot och sedan 2019 att lämna betalning för ett hyreskontrakt (12 kap. 65 a §). Hyresnämnden prövar hyrestvister och försöker i första hand medla; ansökan är avgiftsfri (domstol.se). Avhysning verkställs av Kronofogden efter beslut av domstol eller Kronofogden."
+   {
+    "text": "Hyreslagen är 12 kap. jordabalken. Avtalsvillkor som inskränker hyresgästens rättigheter enligt kapitlet är i regel ogiltiga (12 kap. 1 §).",
+    "source": "Jordabalken (1970:994) 12 kap.",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En hyresgäst i första hand har besittningsskydd, det vill säga rätt till förlängning av hyresavtalet, utom när hyresvärden har ett godtagbart skäl som anges i lagen (12 kap. 45–46 §§). Vid andrahandsupplåtelse av en hel lägenhet kan besittningsskyddet avtalas bort, och det uppkommer först när hyresförhållandet varat längre än två år (12 kap. 45 §).",
+    "source": "Jordabalken (1970:994) 12 kap. 45–46 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hyresgästen får hyra ut lägenheten i andra hand bara med hyresvärdens samtycke eller hyresnämndens tillstånd (12 kap. 39–40 §§). Hyresrätten kan förverkas bland annat vid dröjsmål med hyran, otillåten andrahandsuthyrning och allvarliga störningar (12 kap. 42 §). Sägs avtalet upp på grund av obetald hyra ska socialnämnden underrättas.",
+    "source": "Jordabalken (1970:994) 12 kap. 39–42 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hyran ska vara skälig och bestäms enligt bruksvärdesprincipen, i jämförelse med likvärdiga lägenheter (12 kap. 55 §). Vid andrahandsuthyrning kan hyresgästen ansöka hos hyresnämnden om återbetalning av hyra som överstiger skälig hyra (12 kap. 55 e §).",
+    "source": "Jordabalken (1970:994) 12 kap. 55 och 55 e §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det är straffbart både att ta emot och, sedan den 1 juli 2019, att lämna betalning för ett hyreskontrakt (12 kap. 65 a §).",
+    "source": "Jordabalken (1970:994) 12 kap. 65 a §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hyresnämnden prövar hyrestvister och försöker i första hand medla; ansökan är avgiftsfri. Avhysning verkställs av Kronofogden efter beslut av domstol eller Kronofogden.",
+    "source": "Sveriges Domstolar, domstol.se; Kronofogden, kronofogden.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +204,6 @@
    "Är det rimligt att hyran bestäms efter bruksvärdet?",
    "Har du hyrt i andra hand? Hur gick det?"
   ]
- }
+ },
+ "standard": 2
 }

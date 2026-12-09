@@ -107,7 +107,16 @@
       {
        "sv": "Konflikten blev en väpnad konflikt.",
        "ja": "その{対立|たいりつ}は{武力紛争|ぶりょくふんそう}になりました。"
+      },
+      {
+       "sv": "Väpnade män tog kontroll över flygplatsen.",
+       "ja": "{武装|ぶそう}した{男|おとこ}たちが{空港|くうこう}を{制圧|せいあつ}しました。"
       }
+     ],
+     "collocations": [
+      "en väpnad konflikt",
+      "ett väpnat angrepp",
+      "väpnade grupper"
      ],
      "explanation": {
       "sv": "Väpnad används i uttryck som väpnad konflikt, väpnat angrepp och väpnade grupper. En väpnad konflikt är en konflikt där man använder vapen, men den behöver inte vara ett krig mellan två länder. Ordet är formellt och vanligt i nyheter.",
@@ -122,7 +131,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inbördeskrig",
@@ -148,7 +161,16 @@
       {
        "sv": "Inbördeskriget delade landet i två delar.",
        "ja": "{内戦|ないせん}によって、その{国|くに}は{二|ふた}つに{分|わ}かれました。"
+      },
+      {
+       "sv": "Många flydde från landet när inbördeskriget bröt ut.",
+       "ja": "{内戦|ないせん}が{始|はじ}まると、{多|おお}くの{人|ひと}がその{国|くに}から{逃|に}げました。"
       }
+     ],
+     "collocations": [
+      "ett blodigt inbördeskrig",
+      "under inbördeskriget",
+      "bryta ut ett inbördeskrig"
      ],
      "explanation": {
       "sv": "I ett inbördeskrig slåss människor från samma land mot varandra, till exempel regeringen mot en annan grupp. Inbördeskrig kan pågå i många år och göra att många människor måste lämna sina hem.",
@@ -163,7 +185,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.invasion",
@@ -189,7 +215,17 @@
       {
        "sv": "Invasionen började tidigt på morgonen.",
        "ja": "{侵攻|しんこう}は{早朝|そうちょう}に{始|はじ}まりました。"
+      },
+      {
+       "sv": "Efter invasionen flydde miljontals människor.",
+       "ja": "{侵攻|しんこう}の{後|あと}、{何百万人|なんびゃくまんにん}もの{人|ひと}が{逃|に}げました。"
       }
+     ],
+     "labelSv": "militär",
+     "collocations": [
+      "en invasion av",
+      "inleda en invasion",
+      "efter invasionen"
      ],
      "explanation": {
       "sv": "En invasion är ett stort angrepp där ett lands armé går över gränsen och in i ett annat land. Målet är ofta att ta kontroll över landet eller en del av det. Ordet används också om djur och växter som sprider sig snabbt till nya områden.",
@@ -203,8 +239,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.invasion.2",
+     "ja": "（{人|ひと}や{虫|むし}などが）{大量|たいりょう}に{押|お}し{寄|よ}せること",
+     "defSv": "När väldigt många människor eller djur kommer till ett ställe på en gång.",
+     "defJa": "とても{多|おお}くの{人|ひと}や{動物|どうぶつ}が{一度|いちど}にある{場所|ばしょ}にやって{来|く}ること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En invasion av fåglar kom till staden.",
+       "ja": "{鳥|とり}の{大群|たいぐん}が{町|まち}に{押|お}し{寄|よ}せました。"
+      }
+     ],
+     "labelSv": "många på en gång",
+     "tags": [
+      "politik",
+      "internationellt",
+      "krig"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ockupera",
@@ -232,7 +296,17 @@
       {
        "sv": "Soldaterna ockuperade staden i två år.",
        "ja": "{兵士|へいし}たちはその{町|まち}を2{年間|ねんかん}{占領|せんりょう}しました。"
+      },
+      {
+       "sv": "Området har varit ockuperat sedan kriget.",
+       "ja": "その{地域|ちいき}は{戦争|せんそう}{以来|いらい}{占領|せんりょう}されています。"
       }
+     ],
+     "labelSv": "militärt",
+     "collocations": [
+      "ockupera ett land",
+      "ockuperat område",
+      "under ockupationen"
      ],
      "explanation": {
       "sv": "Att ockupera betyder att en armé tar ett område och stannar där, fast det tillhör ett annat land. Under andra världskriget ockuperades till exempel Norge och Danmark. Ordet kan också användas om att ta ett hus eller en plats för att protestera.",
@@ -250,8 +324,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ockupera.2",
+     "ja": "（{建物|たてもの}や{場所|ばしょ}を）{占拠|せんきょ}する",
+     "defSv": "Gå in i ett hus eller på en plats och stanna där, ofta för att protestera.",
+     "defJa": "{抗議|こうぎ}などのために、{建物|たてもの}や{場所|ばしょ}に{入|はい}ってそこにとどまる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Studenterna ockuperade skolan i en vecka.",
+       "ja": "{学生|がくせい}たちは1{週間|しゅうかん}、{学校|がっこう}を{占拠|せんきょ}しました。"
+      }
+     ],
+     "labelSv": "ta en plats",
+     "tags": [
+      "politik",
+      "internationellt",
+      "krig"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.civilbefolkning",
@@ -277,7 +379,15 @@
       {
        "sv": "Civilbefolkningen flydde från staden.",
        "ja": "{一般市民|いっぱんしみん}はその{町|まち}から{逃|に}げました。"
+      },
+      {
+       "sv": "Kriget drabbade framför allt civilbefolkningen.",
+       "ja": "{戦争|せんそう}の{被害|ひがい}を{受|う}けたのは、{主|おも}に{一般市民|いっぱんしみん}でした。"
       }
+     ],
+     "collocations": [
+      "skydda civilbefolkningen",
+      "angrepp mot civilbefolkningen"
      ],
      "explanation": {
       "sv": "Civilbefolkningen är alla som inte deltar i kriget: barn, äldre och vuxna som arbetar med andra saker. Enligt internationella regler måste civilbefolkningen skyddas i krig.",
@@ -292,7 +402,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.krigsbrott",
@@ -318,7 +432,16 @@
       {
        "sv": "Ledaren dömdes för krigsbrott.",
        "ja": "その{指導者|しどうしゃ}は{戦争犯罪|せんそうはんざい}で{有罪|ゆうざい}になりました。"
+      },
+      {
+       "sv": "Många krigsbrott har aldrig straffats.",
+       "ja": "{多|おお}くの{戦争犯罪|せんそうはんざい}は、{一度|いちど}も{罰|ばっ}せられていません。"
       }
+     ],
+     "collocations": [
+      "begå krigsbrott",
+      "dömas för krigsbrott",
+      "utreda krigsbrott"
      ],
      "explanation": {
       "sv": "Även i krig finns det regler. Man får till exempel inte angripa sjukhus, skolor eller civilbefolkningen, och man måste behandla fångar väl. Den som bryter mot reglerna kan dömas för krigsbrott, både i sitt eget land och i en internationell domstol.",
@@ -333,7 +456,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.humanitär",
@@ -358,7 +485,16 @@
       {
        "sv": "Hjälporganisationerna ger humanitär hjälp.",
        "ja": "{援助団体|えんじょだんたい}は{人道支援|じんどうしえん}を{行|おこな}っています。"
+      },
+      {
+       "sv": "Han fick stanna i Sverige av humanitära skäl.",
+       "ja": "{彼|かれ}は{人道的|じんどうてき}な{理由|りゆう}でスウェーデンにとどまることを{許|ゆる}されました。"
       }
+     ],
+     "collocations": [
+      "humanitär hjälp",
+      "en humanitär kris",
+      "humanitära skäl"
      ],
      "explanation": {
       "sv": "Humanitär används mest i uttryck som humanitär hjälp och humanitär kris. Humanitär hjälp är mat, vatten, mediciner och skydd som människor behöver för att överleva. En humanitär kris är när väldigt många människor plötsligt behöver sådan hjälp.",
@@ -373,7 +509,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vapenvila",
@@ -399,7 +539,16 @@
       {
        "sv": "Under vapenvilan kunde hjälpen komma fram.",
        "ja": "{停戦中|ていせんちゅう}に{支援|しえん}が{届|とど}きました。"
+      },
+      {
+       "sv": "Vapenvilan bröts redan efter två dagar.",
+       "ja": "{停戦|ていせん}はわずか2{日|か}で{破|やぶ}られました。"
       }
+     ],
+     "collocations": [
+      "komma överens om vapenvila",
+      "bryta vapenvilan",
+      "en vapenvila råder"
      ],
      "explanation": {
       "sv": "En vapenvila betyder att man slutar slåss, men kriget är inte slut. Ofta är en vapenvila det första steget mot fred, och sedan börjar fredssamtal. Om någon sida börjar använda vapen igen säger man att den bryter vapenvilan.",
@@ -414,7 +563,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fredssamtal",
@@ -440,7 +593,16 @@
       {
        "sv": "Fredssamtalen pågick i flera månader.",
        "ja": "{和平交渉|わへいこうしょう}は{何|なん}か{月|げつ}も{続|つづ}きました。"
+      },
+      {
+       "sv": "De nya fredssamtalen ska hållas i ett annat land.",
+       "ja": "{新|あたら}しい{和平交渉|わへいこうしょう}は{別|べつ}の{国|くに}で{行|おこな}われる{予定|よてい}です。"
       }
+     ],
+     "collocations": [
+      "inleda fredssamtal",
+      "fredssamtal mellan",
+      "fredssamtalen strandade"
      ],
      "explanation": {
       "sv": "Fredssamtal används oftast i plural. Ofta hålls fredssamtalen i ett annat land, och en medlare hjälper sidorna att förhandla. Fredssamtal kan ta lång tid och ibland misslyckas de, men om de lyckas kan de leda till ett fredsavtal.",
@@ -455,7 +617,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fredsavtal",
@@ -492,7 +658,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

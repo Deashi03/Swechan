@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.samarbeta",
@@ -76,7 +80,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.försvar",
@@ -112,6 +120,10 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Försvaret är allt som ett land har för att kunna skydda sig mot våld. Regeringen bestämmer hur mycket pengar försvaret får.",
+      "ja": "「försvar」は、{国|くに}が{暴力|ぼうりょく}から{自分|じぶん}を{守|まも}るために{持|も}っているもの{全部|ぜんぶ}です。{防衛|ぼうえい}にどれだけお{金|かね}を{使|つか}うかは{政府|せいふ}が{決|き}めます。"
      }
     },
     {
@@ -200,9 +212,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Militär används om allt som har med ett lands försvar att göra, till exempel militär hjälp eller en militär flygplats.",
+      "ja": "「militär」は、{国|くに}の{防衛|ぼうえい}にかかわることすべてに{使|つか}います。{例|たと}えば「militär hjälp（{軍事支援|ぐんじしえん}）」や「en militär flygplats（{軍用飛行場|ぐんようひこうじょう}）」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.allians",
@@ -228,7 +248,16 @@
       {
        "sv": "Länderna bildade en allians efter kriget.",
        "ja": "{戦争|せんそう}の{後|あと}、{各国|かっこく}は{同盟|どうめい}を{結|むす}びました。"
+      },
+      {
+       "sv": "Partierna gick till val som en allians.",
+       "ja": "{各党|かくとう}は{連合|れんごう}として{選挙|せんきょ}に{臨|のぞ}みました。"
       }
+     ],
+     "collocations": [
+      "bilda en allians",
+      "gå med i en allians",
+      "en militär allians"
      ],
      "explanation": {
       "sv": "En allians är när länder lovar att stå på samma sida och hjälpa varandra. Oftast menar man en militär allians, där länderna lovar att skydda varandra. Men ordet kan också användas om partier eller företag som samarbetar.",
@@ -243,7 +272,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.angripa",
@@ -271,9 +304,18 @@
       {
        "sv": "Landet angrep sitt grannland på natten.",
        "ja": "その{国|くに}は{夜|よる}に{隣国|りんごく}を{攻撃|こうげき}しました。"
+      },
+      {
+       "sv": "De angrep staden tidigt på morgonen.",
+       "ja": "{彼|かれ}らは{早朝|そうちょう}にその{町|まち}を{攻撃|こうげき}しました。"
       }
      ],
      "labelSv": "med våld",
+     "collocations": [
+      "angripa ett land",
+      "bli angripen",
+      "angripa från luften"
+     ],
      "explanation": {
       "sv": "Att angripa betyder att man börjar använda våld mot någon. Ordet är lite formellt och vanligt i nyheter och lagtexter. Man kan angripa ett land, en stad eller en person. Ordet används också om sjukdomar och om hård kritik: att angripa ett förslag.",
       "ja": "「angripa」は{誰|だれ}かに{対|たい}して{暴力|ぼうりょく}を{使|つか}い{始|はじ}めることです。「anfalla」とほぼ{同|おな}じ{意味|いみ}ですが、{少|すこ}し{改|あらた}まった{言葉|ことば}で、ニュースや{法律|ほうりつ}の{文章|ぶんしょう}によく{出|で}てきます。{国|くに}、{町|まち}、{人|ひと}を{攻撃|こうげき}することに{使|つか}います。{病気|びょうき}や、「angripa ett förslag（{提案|ていあん}を{激|はげ}しく{批判|ひはん}する）」のような{厳|きび}しい{批判|ひはん}にも{使|つか}います。"
@@ -289,7 +331,13 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.anfalla.1",
+       "relation": "near"
+      }
+     ]
     },
     {
      "id": "s.angripa.2",
@@ -314,9 +362,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 3
+    },
+    {
+     "id": "s.angripa.3",
+     "ja": "（{言葉|ことば}で）{攻撃|こうげき}する、{激|はげ}しく{批判|ひはん}する",
+     "defSv": "Säga eller skriva mycket hårda saker om någon eller något.",
+     "defJa": "ある{人|ひと}や{物事|ものごと}について、とても{厳|きび}しいことを{言|い}ったり{書|か}いたりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Ministern angreps hårt i debatten.",
+       "ja": "{大臣|だいじん}は{討論|とうろん}で{激|はげ}しく{批判|ひはん}されました。"
+      }
+     ],
+     "labelSv": "med ord",
+     "tags": [
+      "politik",
+      "internationellt",
+      "säkerhet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.angrepp",
@@ -342,7 +419,17 @@
       {
        "sv": "Angreppet kom tidigt på morgonen.",
        "ja": "{攻撃|こうげき}は{早朝|そうちょう}に{行|おこな}われました。"
+      },
+      {
+       "sv": "Ett angrepp mot ett medlemsland är ett angrepp mot alla.",
+       "ja": "{加盟国|かめいこく}への{攻撃|こうげき}は、すべての{国|くに}への{攻撃|こうげき}です。"
       }
+     ],
+     "labelSv": "med våld",
+     "collocations": [
+      "ett angrepp mot",
+      "ett väpnat angrepp",
+      "utsättas för angrepp"
      ],
      "explanation": {
       "sv": "Ett angrepp är det som händer när någon angriper. I politiska texter talar man ofta om angrepp mot ett land, och om rätten att skydda sig mot ett angrepp. Man kan också tala om angrepp på internet.",
@@ -355,9 +442,43 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.anfall.1",
+       "relation": "near"
+      }
+     ]
+    },
+    {
+     "id": "s.angrepp.2",
+     "ja": "（{言葉|ことば}による）{攻撃|こうげき}、{激|はげ}しい{批判|ひはん}",
+     "defSv": "Mycket hård kritik mot någon eller något.",
+     "defJa": "ある{人|ひと}や{物事|ものごと}に{対|たい}する、とても{厳|きび}しい{批判|ひはん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Artikeln var ett angrepp på regeringen.",
+       "ja": "その{記事|きじ}は{政府|せいふ}への{攻撃|こうげき}でした。"
+      }
+     ],
+     "labelSv": "med ord",
+     "tags": [
+      "politik",
+      "internationellt",
+      "säkerhet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.försvarsallians",
@@ -383,7 +504,15 @@
       {
        "sv": "Landet är med i en försvarsallians.",
        "ja": "その{国|くに}は{防衛同盟|ぼうえいどうめい}に{加盟|かめい}しています。"
+      },
+      {
+       "sv": "Efter kriget bildade länderna en försvarsallians.",
+       "ja": "{戦争|せんそう}の{後|あと}、{各国|かっこく}は{防衛同盟|ぼうえいどうめい}を{結成|けっせい}しました。"
       }
+     ],
+     "collocations": [
+      "gå med i en försvarsallians",
+      "en försvarsallians mellan"
      ],
      "explanation": {
       "sv": "En försvarsallians är en militär allians som bara ska användas för försvar, inte för att angripa andra. Länderna lovar att hjälpa varandra om någon angriper ett av dem. Tanken är att ingen ska våga angripa, eftersom alla länderna står tillsammans.",
@@ -398,7 +527,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Nato",
@@ -419,7 +552,16 @@
       {
        "sv": "Sverige blev medlem i Nato 2024.",
        "ja": "スウェーデンは2024{年|ねん}にNATOに{加盟|かめい}しました。"
+      },
+      {
+       "sv": "Frågan om Nato diskuterades länge i Sverige.",
+       "ja": "NATOの{問題|もんだい}は、スウェーデンで{長|なが}い{間|あいだ}{議論|ぎろん}されました。"
       }
+     ],
+     "collocations": [
+      "gå med i Nato",
+      "medlem i Nato",
+      "Natos generalsekreterare"
      ],
      "explanation": {
       "sv": "Nato bildades 1949 av USA och flera länder i Europa. Det viktigaste i Nato är löftet att ett angrepp mot ett medlemsland räknas som ett angrepp mot alla. Finland blev medlem 2023 och Sverige 2024. Namnet är en förkortning från engelska.",
@@ -434,7 +576,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.alliansfri",
@@ -459,7 +605,15 @@
       {
        "sv": "Under lång tid var Sverige ett alliansfritt land.",
        "ja": "スウェーデンは{長|なが}い{間|あいだ}、{非同盟|ひどうめい}の{国|くに}でした。"
+      },
+      {
+       "sv": "Sverige var militärt alliansfritt i över tvåhundra år.",
+       "ja": "スウェーデンは200{年|ねん}{以上|いじょう}にわたって{軍事的|ぐんじてき}に{非同盟|ひどうめい}でした。"
       }
+     ],
+     "collocations": [
+      "militärt alliansfri",
+      "ett alliansfritt land"
      ],
      "explanation": {
       "sv": "Ett alliansfritt land har inte lovat att skydda något annat land, och inga andra länder har lovat att skydda det. Sverige var alliansfritt i mycket lång tid, och politiken kallades alliansfrihet. Den tiden tog slut när Sverige blev medlem i Nato.",
@@ -474,7 +628,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.Försvarsmakten",
@@ -495,7 +653,15 @@
       {
        "sv": "Hon arbetar i Försvarsmakten.",
        "ja": "{彼女|かのじょ}はスウェーデン{軍|ぐん}で{働|はたら}いています。"
+      },
+      {
+       "sv": "Försvarsmakten behöver mer pengar.",
+       "ja": "スウェーデン{軍|ぐん}にはもっとお{金|かね}が{必要|ひつよう}です。"
       }
+     ],
+     "collocations": [
+      "arbeta i Försvarsmakten",
+      "Försvarsmaktens soldater"
      ],
      "explanation": {
       "sv": "Försvarsmakten är namnet på Sveriges militär, och den är en statlig myndighet. Försvarsmakten ska skydda Sverige, men den hjälper också till i samhället, till exempel vid stora bränder, och den deltar i internationella uppdrag.",
@@ -510,7 +676,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.säkerhetspolitik",
@@ -536,7 +706,15 @@
       {
        "sv": "Sveriges säkerhetspolitik har förändrats mycket.",
        "ja": "スウェーデンの{安全保障政策|あんぜんほしょうせいさく}は{大|おお}きく{変|か}わりました。"
+      },
+      {
+       "sv": "Kriget i Ukraina förändrade säkerhetspolitiken i hela Europa.",
+       "ja": "ウクライナでの{戦争|せんそう}は、ヨーロッパ{全体|ぜんたい}の{安全保障政策|あんぜんほしょうせいさく}を{変|か}えました。"
       }
+     ],
+     "collocations": [
+      "svensk säkerhetspolitik",
+      "en säkerhetspolitisk fråga"
      ],
      "explanation": {
       "sv": "Säkerhetspolitik handlar om hur ett land ska vara tryggt. Det gäller försvaret, men också allianser, samarbete med andra länder och skydd mot till exempel angrepp på internet. Utrikespolitik och säkerhetspolitik hänger nära ihop.",
@@ -551,7 +729,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ansluta-sig",
@@ -578,7 +760,16 @@
       {
        "sv": "Finland anslöt sig till Nato 2023.",
        "ja": "フィンランドは2023{年|ねん}にNATOに{加盟|かめい}しました。"
+      },
+      {
+       "sv": "Fler och fler länder har anslutit sig till avtalet.",
+       "ja": "ますます{多|おお}くの{国|くに}がその{協定|きょうてい}に{加|くわ}わっています。"
       }
+     ],
+     "labelSv": "bli medlem",
+     "collocations": [
+      "ansluta sig till Nato",
+      "ansluta sig till en grupp"
      ],
      "explanation": {
       "sv": "Att ansluta sig till något betyder att man går med i det. Det används ofta om länder som går med i en organisation eller en allians. Man säger ansluta sig till. Ordet är lite formellt; i vardagen säger man oftare gå med i.",
@@ -596,8 +787,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.ansluta-sig.2",
+     "ja": "（{意見|いけん}などに）{賛成|さんせい}する、{同調|どうちょう}する",
+     "defSv": "Säga att man tycker samma sak som någon annan.",
+     "defJa": "ほかの{人|ひと}と{同|おな}じ{考|かんが}えだと{言|い}う。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon anslöt sig till hans åsikt.",
+       "ja": "{彼女|かのじょ}は{彼|かれ}の{意見|いけん}に{賛成|さんせい}しました。"
+      }
+     ],
+     "labelSv": "hålla med",
+     "tags": [
+      "politik",
+      "internationellt",
+      "säkerhet"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.grannland",
@@ -634,7 +853,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.nordisk",
@@ -670,7 +893,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.solidaritet",
@@ -696,7 +923,16 @@
       {
        "sv": "Länderna visade solidaritet med varandra.",
        "ja": "{各国|かっこく}は{互|たが}いに{連帯|れんたい}を{示|しめ}しました。"
+      },
+      {
+       "sv": "Av solidaritet med de andra slutade de också arbeta.",
+       "ja": "ほかの{人|ひと}たちとの{連帯|れんたい}から、{彼|かれ}らも{仕事|しごと}をやめました。"
       }
+     ],
+     "collocations": [
+      "visa solidaritet med",
+      "av solidaritet",
+      "internationell solidaritet"
      ],
      "explanation": {
       "sv": "Solidaritet betyder att man står på någon annans sida och hjälper till, även när man själv inte har något problem. Mellan länder kan solidaritet betyda att man skickar hjälp efter en katastrof eller lovar att skydda varandra. Ordet används också om människor i ett samhälle.",
@@ -711,7 +947,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

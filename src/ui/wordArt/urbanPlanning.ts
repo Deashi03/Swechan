@@ -8,7 +8,7 @@
  * words are small symbolic scenes with a grey reference. Digits only; no words in the pictures and no
  * pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { arm } from './people';
 import { P as F, type Mood, greyed, coin, drop } from './blindFix';
@@ -256,12 +256,12 @@ export const URBAN_PLANNING_MOTIFS: Record<string, Svg> = {
 
   // ── 1735 Nybyggnation ─────────────────────────────────────────────
   'splan.nybyggnation': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(bld(6, 52, 26, 60, '#aaa', 2, 4)), crane(84, 22, 30, 30),
-    rect(40, 70, 36, 42, '#e8e2d4', 0, C.ink, 1.4), line('M40 84 L76 84 M40 98 L76 98 M52 70 L52 112 M64 70 L64 112', C.grey, 1.2), line('M40 70 L40 56 L76 56 L76 70', C.grey, 1.4, '3 2'), rect(98, 92, 16, 20, '#e8e2d4', 0, C.ink, 1.2), line('M84 52 L84 70', C.ink, 1), rect(78, 70, 12, 6, WOOD, 0.5, C.ink, 1)),
+    rect(40, 70, 36, 42, '#e8e2d4', 0, C.ink, 1.4), line('M40 84 L76 84 M40 98 L76 98 M52 70 L52 112 M64 70 L64 112', C.grey, 1.2), waPulse('splan-nybyggnation-vaning', line('M40 70 L40 56 L76 56 L76 70', C.grey, 1.4, '3 2')), rect(98, 92, 16, 20, '#e8e2d4', 0, C.ink, 1.2), waBob('splan-nybyggnation-last', 5, line('M84 52 L84 70', C.ink, 1), rect(78, 70, 12, 6, WOOD, 0.5, C.ink, 1))),
   'splan.nyproduktion': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, lawn(104), bld(28, 30, 64, 82, C.white, 4, 5), rect(54, 94, 12, 18, '#bfe3f5', 1, C.ink, 1.2), sparkle(20, 30, 5), sparkle(100, 22, 5), sparkle(104, 70, 4),
     all(line('M14 112 L14 84', C.brown, 2), rect(6, 70, 20, 14, C.white, 1, C.ink, 1.2), keyS(11, 77, 0.7)), tree(108, 104, 0.6)),
   'splan.bostadsbyggande': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, bld(10, 86, 22, 26, C.beige, 2, 1), bld(36, 70, 22, 42, '#f4c46a', 2, 3), bld(62, 52, 22, 60, BRICK, 2, 4), rect(88, 40, 22, 72, '#e8e2d4', 0, C.ink, 1.4), line('M88 58 L110 58 M88 76 L110 76 M88 94 L110 94 M99 40 L99 112', C.grey, 1), scaffold(88, 110, 40, 112),
-    arrow(14, 70, 92, 22, C.green, 3)),
-  'splan.exploatera': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(rect(6, 70, 44, 42, '#aaa', 0, null), conifer(16, 82, 0.6), tree(36, 84, 0.6), flower(28, 100, '#888')), arrow(52, 80, 66, 80, C.accent, 3),
+    waIn('splan-bostadsbyggande', -12, 10, arrow(14, 70, 92, 22, C.green, 3))),
+  'splan.exploatera': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(rect(6, 70, 44, 42, '#aaa', 0, null), conifer(16, 82, 0.6), tree(36, 84, 0.6), flower(28, 100, '#888')), waIn('splan-exploatera-pil', -8, 0, arrow(52, 80, 66, 80, C.accent, 3)),
     rect(68, 70, 46, 42, '#d8cfc0', 0, null), bld(70, 60, 18, 52, '#f4c46a', 1, 4), bld(92, 74, 20, 38, BRICK, 2, 2), line('M68 108 L114 108', ROAD, 3)),
   'splan.byggherre': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, fig(34, '#2b3550', 'smile', { h: 0.92, bottom: '#2b3550' }), on(34, 0.92, helmet(C.white), path('M-3 -42 L0 -30 L3 -42 Z', C.white, null), line('M0 -40 L0 -26', RED, 2)),
     reach(34, 0.92, 1, 54, 70), all(rect(50, 58, 28, 20, C.white, 1, C.ink, 1.2), path('M54 74 L54 64 L64 60 L74 64 L74 74 Z', 'none', '#2f5fa8', 1.4)), coinStack(16, 108, 4), builder(92, 0.72), say(98, 26, 18, 14, 94, 42, check(98, 26.5, 1))),
@@ -276,7 +276,7 @@ export const URBAN_PLANNING_MOTIFS: Record<string, Svg> = {
   'splan.byggarbetare': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, builder(56, 1), reach(56, 1, 1, 84, 66), reach(56, 1, -1, 30, 66), rect(18, 60, 80, 6, WOOD, 1, C.ink, 1.2), greyed(scaffold(96, 116, 30, 112))),
   'splan.gjuta': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, path('M4 112 L4 90 L60 90 L60 112', 'none', C.ink, 0), rect(10, 96, 50, 16, '#b8b8b2', 0, null), rect(8, 90, 4, 22, WOOD, 0.5, C.ink, 1), rect(58, 90, 4, 22, WOOD, 0.5, C.ink, 1), line('M10 98 L58 98', C.grey, 0.8),
     g('translate(80 104)', rect(-14, -30, 46, 26, C.white, 2, C.ink, 1.4), g('rotate(-14 8 -22)', ellipse(8, -22, 20, 12, '#e8862c', C.ink, 1.6), line('M-4 -30 L20 -14 M4 -32 L22 -20', C.white, 1.6)), path('M-14 -12 L-30 -6', 'none', C.grey, 4), circle(-6, 0, 5, C.dark, C.ink, 1), circle(22, 0, 5, C.dark, C.ink, 1)),
-    path('M48 86 C42 90 40 94 40 98 L52 98 C52 94 50 90 48 86 Z', '#9a9a94', C.ink, 1), line('M66 84 L48 86', C.grey, 4), line('M66 84 L48 86', C.ink, 0.6), builder(24, 0.56)),
+    waIn('splan-gjuta', 2, -8, path('M48 86 C42 90 40 94 40 98 L52 98 C52 94 50 90 48 86 Z', '#9a9a94', C.ink, 1)), line('M66 84 L48 86', C.grey, 4), line('M66 84 L48 86', C.ink, 0.6), builder(24, 0.56)),
   'splan.visningslägenhet': all(rect(4, 8, 112, 104, '#f6efe2', 0, null), rect(4, 84, 112, 28, '#e8d3b0', 0, null), rect(14, 22, 30, 26, '#bfe3f5', 1, C.ink, 1.4), all(rect(18, 70, 40, 14, C.mint, 4, C.ink, 1.4), rect(16, 62, 44, 10, C.mint, 4, C.ink, 1.4)), all(rect(66, 74, 18, 3, WOOD, 1, C.ink, 1), line('M68 77 L68 84 M82 77 L82 84', C.brown, 1.6)), vaseS(75, 74),
     fig(92, C.purple, 'smile', { h: 0.82, hairStyle: 'long' }), fig(104, C.denim, 'smile', { h: 0.88 }), fig(56, '#2b3550', 'smile', { h: 0.84, bottom: '#2b3550' }), reach(56, 0.84, -1, 40, 62), all(rect(60, 52, 8, 10, C.white, 1, C.ink, 0.8))),
   'splan.inflyttningsklar': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(rect(6, 40, 40, 72, '#ddd', 0, '#888', 1.2), scaffold(6, 46, 44, 112)), rect(62, 40, 46, 72, '#f4c46a', 1, C.ink, 1.6), win(74, 56, 10, 10), win(96, 56, 10, 10), win(74, 80, 10, 10), win(96, 80, 10, 10), rect(80, 96, 12, 16, C.brown, 0.5, C.ink, 1.2),
@@ -284,20 +284,20 @@ export const URBAN_PLANNING_MOTIFS: Record<string, Svg> = {
 
   // ── 1736 Renovering av stadsdelar ─────────────────────────────────
   'splan.rusta-upp': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, rect(14, 30, 70, 82, '#c9c2b4', 0, C.ink, 1.6), rect(14, 30, 34, 82, '#f4c46a', 0, C.ink, 1.6), worn(64, 46), worn(72, 70), worn(56, 88),
-    win(30, 48, 10, 10), win(30, 76, 10, 10), all(rect(58, 43, 10, 10, '#c9d4dc', 1, C.ink, 1.2), line('M58 43 L68 53', C.ink, 0.8)), win(70, 76, 10, 10), fig(98, C.white, 'smile', { h: 0.84, bottom: C.white }), reach(98, 0.84, -1, 56, 60), line('M56 60 L48 54', C.brown, 2.4), rect(44, 48, 6, 9, OCHRE, 1, C.ink, 1)),
+    win(30, 48, 10, 10), win(30, 76, 10, 10), all(rect(58, 43, 10, 10, '#c9d4dc', 1, C.ink, 1.2), line('M58 43 L68 53', C.ink, 0.8)), win(70, 76, 10, 10), fig(98, C.white, 'smile', { h: 0.84, bottom: C.white }), reach(98, 0.84, -1, 56, 60), waBob('splan-rusta-upp', 3, line('M56 60 L48 54', C.brown, 2.4), rect(44, 48, 6, 9, OCHRE, 1, C.ink, 1))),
   'splan.upprustning': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(rect(6, 70, 44, 42, '#ccc', 0, null), line('M14 112 L14 84 M10 84 L18 84', '#888', 2), path('M28 104 L40 100', 'none', '#888', 1.6), worn(34, 80)), arrow(52, 86, 66, 86, C.accent, 3),
     rect(68, 70, 46, 42, '#e9e2d0', 0, null), all(rect(72, 88, 20, 4, WOOD, 1, C.ink, 1), line('M74 92 L74 98 M90 92 L90 98', C.brown, 2)), tree(104, 104, 0.6), flower(78, 108, C.pink), flower(86, 108, C.yellow), lampPost(98, 112, 34, false), sparkle(80, 76, 4)),
   'splan.ombyggnad': all(rect(4, 8, 112, 104, '#f2efe8', 0, null), rect(10, 24, 100, 80, 'none', 1, C.ink, 2), line('M60 24 L60 104', C.grey, 2, '4 3'), cross(60, 64, 6),
     line('M36 24 L36 104 M84 24 L84 104', C.ink, 2.4), all(rect(14, 80, 18, 10, C.tan, 1, C.ink, 1), rect(14, 60, 8, 12, '#bfe3f5', 1, C.ink, 1)), all(rect(88, 70, 18, 22, C.sky, 2, C.ink, 1), rect(88, 66, 6, 6, C.white, 1, C.ink, 0.8)),
-    builder(48, 0.46), arrow(40, 16, 80, 16, C.accent, 2)),
+    builder(48, 0.46), waIn('splan-ombyggnad', -12, 0, arrow(40, 16, 80, 16, C.accent, 2))),
   'splan.rivning': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, path('M50 112 L50 50 L66 40 L74 56 L82 48 L90 60 L96 112 Z', '#c9b8a6', C.ink, 1.6), win(62, 70, 8, 9), win(80, 86, 8, 9), ...[[60, 104], [72, 106], [86, 100], [96, 108]].map(([x, y]) => rect(x!, y!, 7, 5, '#b09a86', 1, C.ink, 0.8)),
-    all(path('M10 104 L10 92 L32 92 L36 104 Z', C.yellow, C.ink, 1.4), rect(14, 80, 12, 12, C.yellow, 1, C.ink, 1.4), line('M32 92 L42 56 L48 66', C.yellow, 3.4), path('M44 62 L54 60 L54 72 L46 72 Z', C.dark, C.ink, 1.2), rect(8, 104, 30, 5, C.dark, 2, C.ink, 1)),
-    smoke(70, 40, '#d6cfc6'), smoke(86, 34, '#d6cfc6')),
+    all(path('M10 104 L10 92 L32 92 L36 104 Z', C.yellow, C.ink, 1.4), rect(14, 80, 12, 12, C.yellow, 1, C.ink, 1.4), waSway('splan-rivning', 6, line('M32 92 L42 56 L48 66', C.yellow, 3.4), path('M44 62 L54 60 L54 72 L46 72 Z', C.dark, C.ink, 1.2)), rect(8, 104, 30, 5, C.dark, 2, C.ink, 1)),
+    waPulse('splan-rivning-damm', smoke(70, 40, '#d6cfc6'), smoke(86, 34, '#d6cfc6'))),
   'splan.fasadrenovering': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, rect(20, 16, 80, 96, '#bfb8aa', 0, C.ink, 1.6), rect(20, 16, 40, 96, '#f6d99a', 0, null), line('M20 16 L20 112 M100 16 L100 112', C.ink, 1.6), worn(78, 30), worn(86, 66),
-    ...[32, 48, 72, 88].flatMap((x) => [32, 60, 88].map((y) => win(x, y, 8, 10))), scaffold(14, 106, 22, 112), builder(66, 0.48), line('M74 76 L62 66', C.brown, 2), rect(57, 61, 7, 8, '#f6d99a', 1, C.ink, 0.8)),
+    ...[32, 48, 72, 88].flatMap((x) => [32, 60, 88].map((y) => win(x, y, 8, 10))), scaffold(14, 106, 22, 112), builder(66, 0.48), waBob('splan-fasadrenovering', 3, line('M74 76 L62 66', C.brown, 2), rect(57, 61, 7, 8, '#f6d99a', 1, C.ink, 0.8))),
   'splan.tilläggsisolera': all(rect(4, 8, 112, 104, '#f4f1ea', 0, null), greyed(rect(10, 20, 8, 40, '#bbb', 0, C.ink, 1.2), path('M24 40 L40 40', 'none', '#777', 2), heatUp(30, 40, '#777', 0.6), path('M24 30 L40 30', 'none', '#777', 1.4), arrow(22, 50, 40, 50, '#777', 1.6)),
     rect(56, 18, 10, 90, '#c9a084', 0, C.ink, 1.4), path('M66 18 L88 18 L88 108 L66 108 Z', '#f2d25c', C.ink, 1.4), path('M66 26 q5 4 11 0 q5 -4 11 0 M66 40 q5 4 11 0 q5 -4 11 0 M66 54 q5 4 11 0 q5 -4 11 0 M66 68 q5 4 11 0 q5 -4 11 0 M66 82 q5 4 11 0 q5 -4 11 0 M66 96 q5 4 11 0 q5 -4 11 0', 'none', '#c9a43a', 1.2),
-    rect(88, 18, 6, 90, '#efe9dc', 0, C.ink, 1.2), heatUp(48, 66, RED, 0.9), arrow(42, 58, 54, 58, RED, 2), path('M54 52 L44 40', 'none', RED, 0), arrow(54, 76, 44, 82, RED, 2), radiator(22, 92)),
+    rect(88, 18, 6, 90, '#efe9dc', 0, C.ink, 1.2), waPulse('splan-tillaggsisolera', heatUp(48, 66, RED, 0.9)), arrow(42, 58, 54, 58, RED, 2), path('M54 52 L44 40', 'none', RED, 0), arrow(54, 76, 44, 82, RED, 2), radiator(22, 92)),
   'splan.evakueringslägenhet': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, rect(6, 28, 40, 84, C.beige, 0, C.ink, 1.6), rect(14, 40, 24, 20, '#9da3aa', 0, C.ink, 1), line('M18 44 L34 56 M34 44 L18 56', C.grey, 1.2), builder(26, 0.42),
     rect(76, 40, 38, 72, '#a7c4a0', 0, C.ink, 1.6), win(86, 56, 9, 10, true), win(104, 56, 9, 10), win(86, 80, 9, 10), win(104, 80, 9, 10), arrow(48, 76, 74, 76, C.accent, 2.6),
     fig(58, C.orange, 'smile', { h: 0.48 }), boxS(66, 112, 10, 8), all(rect(52, 16, 22, 18, C.white, 2, C.ink, 1.2), rect(52, 16, 22, 5, RED, 1, null), ...Array.from({ length: 8 }, (_, i) => rect(55 + (i % 4) * 4.4, 24 + Math.floor(i / 4) * 4, 3, 3, i < 6 ? C.green : C.grey2, 0.5, null)))),

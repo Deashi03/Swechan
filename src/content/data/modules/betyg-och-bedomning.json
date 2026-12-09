@@ -1,11 +1,11 @@
 {
  "id": "m.betyg-och-bedomning",
- "contentVersion": 7,
+ "contentVersion": 8,
  "updatedAt": "2026-12-03",
  "titleSv": "Betyg och bedömning",
  "titleJa": "{成績|せいせき}と{評価|ひょうか}",
- "descriptionSv": "Betyg och bedömning: betyg, prov, rätta, godkänd, underkänd, omprov, bedömning, bedöma, underlag, betygsskala, betygskriterium, sätta betyg, nationellt prov, terminsbetyg, slutbetyg, skriftligt omdöme, utvecklingssamtal och individuell utvecklingsplan.",
- "descriptionJa": "{成績|せいせき}と{評価|ひょうか}：{成績|せいせき}、テスト、{採点|さいてん}する、{合格|ごうかく}の、{不合格|ふごうかく}の、{再試験|さいしけん}、{評価|ひょうか}、{評価|ひょうか}する、{判断材料|はんだんざいりょう}、{成績|せいせき}の{段階|だんかい}、{評価基準|ひょうかきじゅん}、{成績|せいせき}をつける、{全国学力|ぜんこくがくりょく}テスト、{学期末|がっきまつ}の{成績|せいせき}、{卒業時|そつぎょうじ}の{成績|せいせき}、{文章|ぶんしょう}による{評価|ひょうか}、{三者面談|さんしゃめんだん}、{個人|こじん}{学習計画|がくしゅうけいかく}。",
+ "descriptionSv": "Du lär dig hur betyg och bedömning fungerar i den svenska skolan: betygsskalan från A till F, när eleverna får betyg och vad som gäller i de lägre årskurserna, nationella prov och omprov, och hur ett utvecklingssamtal går till.",
+ "descriptionJa": "スウェーデンの{学校|がっこう}の{成績|せいせき}と{評価|ひょうか}のしくみを{学|まな}びます。AからFまでの{成績|せいせき}の{段階|だんかい}、いつ{成績|せいせき}がつくのか、{低学年|ていがくねん}ではどうなっているのか、{全国学力|ぜんこくがくりょく}テストと{再試験|さいしけん}、そして{三者面談|さんしゃめんだん}の{進|すす}め{方|かた}がわかるようになります。",
  "categoryId": "R03-A04-T01",
  "tags": [
   "skola",
@@ -167,10 +167,30 @@
    }
   ],
   "factSources": [
-   "Skollagen 10 kap. och Skolverket: betygsskalan har stegen A–F, där A–E är godkända betyg och F icke godkänt; betyg sätts från årskurs 6, terminsbetyg i slutet av varje termin och slutbetyg i årskurs 9",
-   "Skolverket: betygskriterier (före 1 juli 2022 kunskapskrav) beskriver betygen E, C och A; D och B sätts när kriterierna för det lägre betyget och till övervägande del för det högre är uppfyllda",
-   "Skolverket: nationella prov görs i årskurs 3, 6 och 9 och i vissa gymnasiekurser; läraren ska särskilt beakta provresultatet vid betygssättningen (skollagen 3 kap. 16 §)",
-   "Skollagen 10 kap. 12–13 §§: utvecklingssamtal minst en gång per termin; individuell utvecklingsplan med skriftliga omdömen i de årskurser där betyg inte sätts"
+   {
+    "text": "Betygsskalan har stegen A–F, där A–E är godkända betyg och F inte godkänt. Betyg sätts från årskurs 6: terminsbetyg i slutet av varje termin och slutbetyg i årskurs 9.",
+    "source": "Skollagen (2010:800) 10 kap.; Skolverket (skolverket.se)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Betygskriterierna (före den 1 juli 2022 kallade kunskapskrav) beskriver betygen E, C och A; D och B sätts när kriterierna för det lägre betyget och till övervägande del för det högre är uppfyllda.",
+    "source": "Skolverket (skolverket.se)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Nationella prov görs i årskurs 3, 6 och 9 och i vissa ämnen på gymnasiet; läraren ska särskilt beakta provresultatet vid betygssättningen.",
+    "source": "Skolverket (skolverket.se); skollagen (2010:800) 3 kap. 16 §; SCB, Nationella prov årskurs 3/6/9",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Utvecklingssamtal ska hållas minst en gång per termin; i de årskurser där betyg inte sätts ska eleven få en individuell utvecklingsplan med skriftliga omdömen.",
+    "source": "Skollagen (2010:800) 10 kap. 12–13 §§",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +201,6 @@
    "Vad är bättre: många små prov eller ett stort prov?",
    "Vad vill du prata om på ett utvecklingssamtal?"
   ]
- }
+ },
+ "standard": 2
 }

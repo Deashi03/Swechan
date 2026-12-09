@@ -1,11 +1,11 @@
 {
  "id": "m.rattssubjekt",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Rättssubjekt",
  "titleJa": "{権利主体|けんりしゅたい}",
- "descriptionSv": "Rättssubjekt: rättssubjekt, fysisk person, juridisk person, personnummer, rättskapacitet, rättshandling, part, myndig, omyndig, vårdnadshavare, förmyndare, god man, huvudman, företrädare och stiftelse.",
- "descriptionJa": "{権利主体|けんりしゅたい}：{権利主体|けんりしゅたい}、{自然人|しぜんじん}、{法人|ほうじん}、{個人番号|こじんばんごう}、{権利能力|けんりのうりょく}、{法律行為|ほうりつこうい}、{当事者|とうじしゃ}、{成年|せいねん}に{達|たっ}した、{未成年|みせいねん}の、{親権者|しんけんしゃ}、{後見人|こうけんにん}、{補佐人|ほさにん}、{本人|ほんにん}、{代理人|だいりにん}、{財団|ざいだん}。",
+ "descriptionSv": "Du lär dig vem som kan ha rättigheter och skyldigheter enligt lagen: människor, företag och stiftelser, och vem som får företräda barn och vuxna som behöver hjälp.",
+ "descriptionJa": "{法律|ほうりつ}の{上|うえ}で{権利|けんり}と{義務|ぎむ}をもてるのはだれか（{人間|にんげん}、{会社|かいしゃ}、{財団|ざいだん}）、そして{子|こ}どもや{助|たす}けが{必要|ひつよう}な{大人|おとな}のために、だれが{代|か}わりに{行動|こうどう}できるのかを{学|まな}びます。",
  "categoryId": "R03-A02-T01",
  "tags": [
   "juridik",
@@ -154,11 +154,30 @@
    }
   ],
   "factSources": [
-   "Den som inte har fyllt 18 år är omyndig och får inte själv råda över sin egendom eller åta sig förbindelser, om inte annat är särskilt föreskrivet (föräldrabalken 9 kap. 1 §). Den som har fyllt 16 år får själv råda över det som hen har förvärvat genom eget arbete (föräldrabalken 9 kap. 3 §).",
-   "Föräldrar som har vårdnaden om ett barn är normalt också barnets förmyndare (föräldrabalken 10 kap. 2 §).",
-   "Tingsrätten kan besluta om godmanskap för den som på grund av sjukdom, psykisk störning, försvagat hälsotillstånd eller liknande behöver hjälp; godmanskap kräver i regel den enskildes samtycke, och den som får hjälp behåller sin rättshandlingsförmåga (föräldrabalken 11 kap. 4–5 §§).",
-   "En stiftelse bildas genom att egendom avskiljs för att varaktigt förvaltas som en självständig förmögenhet för ett bestämt ändamål (stiftelselagen (1994:1220) 1 kap. 2 §).",
-   "Personerna i berättelsen är påhittade."
+   {
+    "text": "Den som inte har fyllt 18 år är omyndig och får inte själv råda över sin egendom eller åta sig förbindelser, om inte annat är särskilt föreskrivet. Den som har fyllt 16 år får själv råda över det som hen har tjänat genom eget arbete.",
+    "source": "Föräldrabalken 9 kap. 1 och 3 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Föräldrar som har vårdnaden om ett barn är normalt också barnets förmyndare.",
+    "source": "Föräldrabalken 10 kap. 2 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tingsrätten kan besluta om godmanskap för den som på grund av sjukdom, psykisk störning, försvagat hälsotillstånd eller liknande behöver hjälp. Godmanskap kräver i regel den enskildes samtycke, och den som får hjälp behåller sin rättshandlingsförmåga.",
+    "source": "Föräldrabalken 11 kap. 4–5 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En stiftelse bildas genom att egendom avskiljs för att varaktigt förvaltas som en självständig förmögenhet för ett bestämt ändamål.",
+    "source": "Stiftelselagen (1994:1220) 1 kap. 2 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +188,6 @@
    "Är det bra att barn inte får skriva under avtal? Varför?",
    "Känner du till någon stiftelse eller förening som gör något viktigt?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -24,7 +24,15 @@
       {
        "sv": "Polisen ändrade brottsrubriceringen när de fick veta mer.",
        "ja": "{警察|けいさつ}は、より{多|おお}くのことがわかったので{罪名|ざいめい}を{変|か}えました。"
+      },
+      {
+       "sv": "Polisen gav brottet en ny brottsrubricering.",
+       "ja": "{警察|けいさつ}はその{犯罪|はんざい}に{新|あたら}しい{罪名|ざいめい}をつけました。"
       }
+     ],
+     "collocations": [
+      "ändra brottsrubriceringen",
+      "under brottsrubriceringen"
      ],
      "explanation": {
       "sv": "En brottsrubricering är det namn som ett brott har i lagen. Polisen väljer en brottsrubricering när någon gör en anmälan, och den kan ändras under utredningen eller i domstolen.",
@@ -38,7 +46,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stöld",
@@ -74,7 +86,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stjäla",
@@ -104,6 +120,7 @@
        "ja": "{誰|だれ}かが{私|わたし}の{自転車|じてんしゃ}を{盗|ぬす}みました。"
       }
      ],
+     "labelSv": "ta en sak",
      "frame": {
       "subject": "Någon",
       "complement": "något"
@@ -115,8 +132,39 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.stjäla.2",
+     "ja": "（{注目|ちゅうもく}・{時間|じかん}などを）{奪|うば}う",
+     "defSv": "Ta något som inte är en sak, till exempel tid eller uppmärksamhet.",
+     "defJa": "{時間|じかん}や{注目|ちゅうもく}など、{物|もの}ではないものを{取|と}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den lilla hunden stal all uppmärksamhet på festen.",
+       "ja": "{小|ちい}さな{犬|いぬ}がパーティーの{注目|ちゅうもく}をすっかり{集|あつ}めてしまいました。"
+      },
+      {
+       "sv": "Mötet stal hela min eftermiddag.",
+       "ja": "その{会議|かいぎ}のせいで、{午後|ごご}がまるごとつぶれました。"
+      }
+     ],
+     "labelSv": "tid, uppmärksamhet",
+     "collocations": [
+      "stjäla uppmärksamheten",
+      "stjäla tid",
+      "stjäla showen"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.snatteri",
@@ -142,7 +190,15 @@
       {
        "sv": "Han åkte fast för snatteri i mataffären.",
        "ja": "{彼|かれ}はスーパーで{万引|まんび}きをして{捕|つか}まりました。"
+      },
+      {
+       "sv": "Det var första gången hon åkte fast för snatteri.",
+       "ja": "{彼女|かのじょ}が{万引|まんび}きで{捕|つか}まったのは、それが{初|はじ}めてでした。"
       }
+     ],
+     "collocations": [
+      "åka fast för snatteri",
+      "misstänkt för snatteri"
      ],
      "explanation": {
       "sv": "Snatteri är en stöld där det som någon tar inte är värt så mycket. Sedan 2017 heter brottet ringa stöld i lagen, men i vardagen och i tidningar säger man fortfarande snatteri. Det vanligaste är att någon tar varor i en butik utan att betala. Straffet är oftast böter.",
@@ -156,7 +212,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inbrott",
@@ -192,7 +252,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rån",
@@ -228,7 +292,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.misshandel",
@@ -264,7 +332,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.olaga-hot",
@@ -285,7 +357,15 @@
       {
        "sv": "Han skickade ett sms om att han skulle döda henne och dömdes för olaga hot.",
        "ja": "{彼|かれ}は{彼女|かのじょ}を{殺|ころ}すというメッセージを{送|おく}り、{脅迫罪|きょうはくざい}で{有罪|ゆうざい}になりました。"
+      },
+      {
+       "sv": "Hon polisanmälde grannen för olaga hot.",
+       "ja": "{彼女|かのじょ}は{隣人|りんじん}を{脅迫|きょうはく}で{警察|けいさつ}に{訴|うった}えました。"
       }
+     ],
+     "collocations": [
+      "dömas för olaga hot",
+      "polisanmäla olaga hot"
      ],
      "explanation": {
       "sv": "Olaga hot betyder att någon säger att hen ska begå ett brott mot en annan person, till exempel att slå eller döda hen, så att personen blir allvarligt rädd för sin säkerhet. Det kan ske med ord, i ett sms eller med händerna.",
@@ -299,7 +379,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ofredande",
@@ -325,7 +409,15 @@
       {
        "sv": "Mannen som knuffade och ropade efter folk på bussen dömdes för ofredande.",
        "ja": "バスで{人|ひと}を{押|お}したり{大声|おおごえ}で{呼|よ}びかけたりした{男|おとこ}は、{迷惑行為|めいわくこうい}の{罪|つみ}で{有罪|ゆうざい}になりました。"
+      },
+      {
+       "sv": "Att ringa någon hela tiden mitt i natten kan vara ofredande.",
+       "ja": "{夜中|よなか}にだれかに{何度|なんど}も{電話|でんわ}をかけることは、{迷惑行為|めいわくこうい}になりえます。"
       }
+     ],
+     "collocations": [
+      "sexuellt ofredande",
+      "dömas för ofredande"
      ],
      "explanation": {
       "sv": "Ofredande är ett brott där någon kränker en annan person, till exempel genom att knuffa hen, ta på hen utan lov, ringa hela tiden eller skicka obehagliga meddelanden. Det är ett mindre allvarligt brott än misshandel eller olaga hot, men det kan vara mycket obehagligt för den som drabbas.",
@@ -339,7 +431,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skadegörelse",
@@ -365,7 +461,16 @@
       {
        "sv": "Ungdomarna dömdes för skadegörelse efter att ha krossat fönstren.",
        "ja": "{若者|わかもの}たちは{窓|まど}を{割|わ}ったため、{器物損壊|きぶつそんかい}で{有罪|ゆうざい}になりました。"
+      },
+      {
+       "sv": "Att måla på ett tåg utan lov räknas som skadegörelse.",
+       "ja": "{許可|きょか}なく{電車|でんしゃ}に{絵|え}をかくことは、{器物損壊|きぶつそんかい}とみなされます。"
       }
+     ],
+     "collocations": [
+      "grov skadegörelse",
+      "ringa skadegörelse",
+      "anmäla skadegörelse"
      ],
      "explanation": {
       "sv": "Skadegörelse betyder att man förstör eller skadar en sak som någon annan äger, till exempel krossar en ruta, sparkar sönder en dörr eller målar på en vägg. Den som gör skadegörelse måste ofta också betala för skadan.",
@@ -379,7 +484,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.klotter",
@@ -415,7 +524,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rattfylleri",
@@ -441,7 +554,16 @@
       {
        "sv": "Polisen stoppade honom och misstänker honom för rattfylleri.",
        "ja": "{警察|けいさつ}は{彼|かれ}を{止|と}め、{飲酒運転|いんしゅうんてん}の{疑|うたが}いをかけています。"
+      },
+      {
+       "sv": "Hon förlorade körkortet efter att ha åkt fast för rattfylleri.",
+       "ja": "{彼女|かのじょ}は{飲酒運転|いんしゅうんてん}で{捕|つか}まって、{免許|めんきょ}を{失|うしな}いました。"
       }
+     ],
+     "collocations": [
+      "grovt rattfylleri",
+      "misstänkt för rattfylleri",
+      "åka fast för rattfylleri"
      ],
      "explanation": {
       "sv": "Gränsen i Sverige är mycket låg: redan efter ett glas vin kan det vara rattfylleri. Om man har druckit mycket räknas det som grovt rattfylleri. Ratt betyder det runda som man styr bilen med.",
@@ -455,7 +577,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mord",
@@ -491,7 +617,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.dråp",
@@ -517,8 +647,20 @@
       {
        "sv": "Hon dömdes för dråp och inte för mord.",
        "ja": "{彼女|かのじょ}は{殺人|さつじん}ではなく{故殺|こさつ}で{有罪|ゆうざい}になりました。"
+      },
+      {
+       "sv": "Han var misstänkt för mord, men domstolen dömde honom för dråp.",
+       "ja": "{彼|かれ}は{殺人|さつじん}の{疑|うたが}いをかけられていましたが、{裁判所|さいばんしょ}は{故殺罪|こさつざい}としました。"
       }
      ],
+     "collocations": [
+      "dömas för dråp",
+      "åtalas för dråp"
+     ],
+     "usageNote": {
+      "sv": "Mord och dråp betyder båda att någon dödar en annan människa med uppsåt. Dråp används när domstolen tycker att brottet är mindre grovt, och straffet blir då kortare.",
+      "ja": "「mord」も「dråp」も、{故意|こい}に{人|ひと}を{殺|ころ}すことです。{裁判所|さいばんしょ}がそれほど{重大|じゅうだい}でないと{判断|はんだん}したときに「dråp」が{使|つか}われ、{刑|けい}は{短|みじか}くなります。"
+     },
      "explanation": {
       "sv": "Både mord och dråp betyder att någon med uppsåt har dödat en annan människa. Dråp är en mindre grov form, till exempel om gärningspersonen var mycket arg och rädd efter att själv ha blivit utsatt för våld. Straffet för dråp är lägre än för mord. Om någon dör på grund av oaktsamhet kallas brottet i stället vållande till annans död.",
       "ja": "「mord（{殺人|さつじん}）」も「dråp（{故殺|こさつ}）」も、{故意|こい}に{人|ひと}を{殺|ころ}したという{意味|いみ}です。「dråp」はそれより{軽|かる}い{形|かたち}で、たとえば{犯人|はんにん}が{自分|じぶん}も{暴力|ぼうりょく}を{受|う}けた{後|あと}にひどく{興奮|こうふん}して{行動|こうどう}した{場合|ばあい}などです。{故殺|こさつ}の{刑|けい}は{殺人|さつじん}より{軽|かる}くなります。{過失|かしつ}で{人|ひと}が{死|し}んだ{場合|ばあい}は「vållande till annans död（{過失致死|かしつちし}）」になります。"
@@ -531,7 +673,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

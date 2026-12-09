@@ -7,7 +7,7 @@
  * block with a flag, here the tax office), a navy shield (insurance), the % sign (interest), price
  * tags with arrows (prices), and a grey reference where a contrast helps. Amounts are digits only.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -149,22 +149,22 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.bidrag': all(office(24, 86, 0.75), curveArrow('M40 46 C54 30 70 34 74 48', 74, 48, 70, C.green, 2.4), coin(52, 34, 4.5), coin(62, 32, 4.5), fig(84, C.orange, 'smile', { h: 0.78 }), child(106, C.yellow), ground),
   'pek.försörjningsstöd': all(townHall(26, 90, 0.9), curveArrow('M44 60 C56 46 70 46 78 56', 78, 56, 50, C.green, 2.4), coin(60, 46, 4.5), fig(90, C.orange, 'frown', { h: 0.8 }), openWallet(110, 92, 0.45), house(74, 24, 0.6), food(106, 24, 0.6), ground),
   'pek.gå-plus': all(bars(24, 104, 24, 10, [70, 40], [C.green, RED]), stack(70, 72, 3, 9), limit(58, 82, 64, C.green), plusB(96, 30, 13), fig(100, C.orange, 'laugh', { h: 0.6 }), ground),
-  'pek.gå-minus': all(bars(24, 104, 24, 10, [40, 70], [C.green, RED]), limit(20, 50, 64, RED), minusB(96, 30, 13), fig(100, C.orange, 'frown', { h: 0.6 }), ground),
-  'pek.spendera': all(fig(54, C.orange, 'laugh', { h: 0.85 }), reach(54, 0.85, -1, 30, 72), bag(26, 86, 0.9, C.orange), bag(82, 88, 0.9, C.purple), reach(54, 0.85, 1, 80, 74), coin(30, 44, 5), coin(20, 30, 5), coin(36, 22, 5), curveArrow('M42 56 C36 44 30 36 22 22', 22, 22, 240, RED, 1.8), ground),
-  'pek.lägga-pengar-på': all(fig(22, C.orange, 'smile', { h: 0.78 }), reach(22, 0.78, 1, 40, 62), coin(44, 58, 5), curveArrow('M50 54 C60 44 66 44 72 50', 72, 50, 40, HL, 2.2), stack(58, 46, 2, 6), shirt(78, 72, 1.1), shirt(98, 74, 1.1, C.green), shirt(88, 96, 1.1, C.red), shirt(106, 98, 1, C.yellow), ground),
+  'pek.gå-minus': all(bars(24, 104, 24, 10, [40, 70], [C.green, RED]), limit(20, 50, 64, RED), waPulse('pek-ga-minus', minusB(96, 30, 13)), fig(100, C.orange, 'frown', { h: 0.6 }), ground),
+  'pek.spendera': all(fig(54, C.orange, 'laugh', { h: 0.85 }), reach(54, 0.85, -1, 30, 72), bag(26, 86, 0.9, C.orange), bag(82, 88, 0.9, C.purple), reach(54, 0.85, 1, 80, 74), waIn('pek-spendera', 12, 16, coin(30, 44, 5), coin(20, 30, 5), coin(36, 22, 5), curveArrow('M42 56 C36 44 30 36 22 22', 22, 22, 240, RED, 1.8)), ground),
+  'pek.lägga-pengar-på': all(fig(22, C.orange, 'smile', { h: 0.78 }), reach(22, 0.78, 1, 40, 62), waIn('pek-lagga-pengar-pa', -12, 4, coin(44, 58, 5), curveArrow('M50 54 C60 44 66 44 72 50', 72, 50, 40, HL, 2.2)), stack(58, 46, 2, 6), shirt(78, 72, 1.1), shirt(98, 74, 1.1, C.green), shirt(88, 96, 1.1, C.red), shirt(106, 98, 1, C.yellow), ground),
 
   // ── Budget och sparande ──
   'pek.budget': all(budgetSheet(52, 60, 1.6, [22, 14, 8]), g('translate(100 64) rotate(30)', rect(-2, -16, 4, 26, C.navy, 1, C.ink, 1), path('M-2 10 L0 15 L2 10 Z', C.tan, C.ink, 0.8)), stack(98, 104, 3, 9)),
   'pek.hushållsbudget': all(path('M14 50 L60 12 L106 50 Z', RED, C.ink, 1.6), rect(20, 50, 80, 62, '#f3dcc4', 1, C.ink, 1.6), budgetSheet(60, 80, 1, [20, 12, 8])),
-  'pek.budgetera': all(fig(20, C.orange, 'calm', { h: 0.74 }), reach(20, 0.74, 1, 38, 50), coin(40, 48, 4.5), ...[0, 1, 2].map((i) => envelope(66, 36 + i * 28, 1.1)), g('translate(66 40) scale(0.36)', house(0, 0)), g('translate(66 68) scale(0.33)', food(0, 0)), g('translate(66 96) scale(0.36)', bus(0, 0)), stack(98, 46, 4, 7), stack(98, 74, 3, 7), stack(98, 102, 2, 7), ground),
-  'pek.räkna-på': all(fig(26, C.orange, 'calm', { h: 0.82 }), reach(26, 0.82, 1, 46, 74), calc(54, 74, 1.1), think(26, 0.82, 1, 56, 36, (cx, cy) => all(car(cx - 6, cy + 2, 0.7), q(cx + 18, cy - 4, 12))), ground),
+  'pek.budgetera': all(fig(20, C.orange, 'calm', { h: 0.74 }), reach(20, 0.74, 1, 38, 50), coin(40, 48, 4.5), ...[0, 1, 2].map((i) => envelope(66, 36 + i * 28, 1.1)), g('translate(66 40) scale(0.36)', house(0, 0)), g('translate(66 68) scale(0.33)', food(0, 0)), g('translate(66 96) scale(0.36)', bus(0, 0)), waIn('pek-budgetera', -24, 0, stack(98, 46, 4, 7), stack(98, 74, 3, 7), stack(98, 102, 2, 7)), ground),
+  'pek.räkna-på': all(fig(26, C.orange, 'calm', { h: 0.82 }), reach(26, 0.82, 1, 46, 74), calc(54, 74, 1.1), waPulse('pek-rakna-pa', think(26, 0.82, 1, 56, 36, (cx, cy) => all(car(cx - 6, cy + 2, 0.7), q(cx + 18, cy - 4, 12)))), ground),
   'pek.överskott': all(invoice(20, 40, 1, all(circle(0, 0, 8, 'none', C.green, 2), line('M-4 0 L-1 3 L4 -3', C.green, 2))), invoice(46, 40, 1, all(circle(0, 0, 8, 'none', C.green, 2), line('M-4 0 L-1 3 L4 -3', C.green, 2))), invoice(72, 40, 1, all(circle(0, 0, 8, 'none', C.green, 2), line('M-4 0 L-1 3 L4 -3', C.green, 2))), stack(60, 104, 5, 12), ring(60, 92, 22, C.green), plusB(96, 84, 9), ground),
   'pek.underskott': all(invoice(24, 40, 1), invoice(52, 40, 1), invoice(80, 40, 1), stack(40, 104, 2, 12), rect(66, 80, 26, 24, 'none', 3, RED, 2), line('M66 80 L92 80', RED, 2, '4 3'), q(79, 92, 16, RED), minusB(104, 70, 8), ground),
   'pek.sparande': all(jar(30, 82, 0.8, 0.25), jar(62, 78, 0.9, 0.5), jar(96, 74, 1, 0.85), arrow(20, 30, 100, 18, C.green, 2.6), ground),
   'pek.oförutsedd': all(washer(36, 94, 1.1), path('M24 74 L30 82 L26 86 L34 94', 'none', C.ink, 1.6), crash(52, 70, 1), fig(92, C.orange, 'shock', { h: 0.8 }), ex(76, 24, 18), invoice(34, 40, 0.8), ground),
   'pek.sparmål': all(jar(44, 76, 1.5, 0.55), limit(16, 72, 36, HL), plane(92, 34, 1.1), arrow(76, 36, 70, 36, HL, 2), arrow(44, 66, 44, 46, C.green, 2.4), ground),
-  'pek.spara-ihop': all(jar(22, 92, 0.6, 0.2), jar(52, 88, 0.7, 0.55), jar(84, 84, 0.8, 0.95), arrow(34, 60, 72, 50, C.green, 2), bike(84, 34, 1.1), ring(84, 34, 20), ground),
-  'pek.spräcka-budgeten': all(limit(10, 110, 56, C.ink), greyed(column(30, 104, 36, 20)), column(80, 104, 72, 24, C.gold), path('M68 56 L74 50 L80 58 L86 48 L92 56', 'none', RED, 2.6), crash(80, 30, 1.1), ex(104, 30, 16), ground),
+  'pek.spara-ihop': all(jar(22, 92, 0.6, 0.2), jar(52, 88, 0.7, 0.55), jar(84, 84, 0.8, 0.95), waIn('pek-spara-ihop', -20, 6, arrow(34, 60, 72, 50, C.green, 2)), bike(84, 34, 1.1), ring(84, 34, 20), ground),
+  'pek.spräcka-budgeten': all(limit(10, 110, 56, C.ink), greyed(column(30, 104, 36, 20)), column(80, 104, 72, 24, C.gold), path('M68 56 L74 50 L80 58 L86 48 L92 56', 'none', RED, 2.6), waShake('pek-spracka-budgeten', crash(80, 30, 1.1)), ex(104, 30, 16), ground),
   'pek.hålla-budgeten': all(limit(10, 110, 50, C.ink), column(40, 104, 40, 22), column(78, 104, 46, 22), okB(98, 26, 11), ground),
   'pek.engångsutgift': all(...[0, 1, 2, 3].map((i) => page(18 + i * 28, 30, 0.9, '', i === 1 ? HL : C.grey)), greyed(column(18, 104, 6, 14), column(74, 104, 6, 14), column(102, 104, 6, 14)), column(46, 104, 52, 18), glasses(46, 34, 0.7), ring(46, 30, 16), ground),
 
@@ -175,10 +175,10 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.räntekostnad': all(house(18, 98, 0.8), fig(40, C.orange, 'frown', { h: 0.74 }), doc(82, 54, 1.9, all(g('translate(0 -12) scale(0.28)', bank(0, 0)), pct(-5, 4, 11, RED), coin(6, 4, 3.6), coin(6, 0.5, 3.6), T(0, 15, '−', 10, RED)), 0), ...[0, 1, 2].map((i) => page(16 + i * 14, 22, 0.42)), ground),
   'pek.ränta-på-ränta': all(column(18, 104, 12, 14), column(40, 104, 20, 14), column(62, 104, 34, 14), column(84, 104, 56, 14), column(106, 104, 88, 14), curveArrow('M14 84 C50 80 80 60 102 10', 102, 10, -60, C.green, 2.2), pct(32, 32, 18, C.green)),
   'pek.styrränta': all(centralBank(60, 58, 1.1), rect(42, 82, 36, 16, C.white, 3, C.ink, 1.4), pct(60, 90, 13, HL), arrow(30, 96, 14, 104, C.grey, 1.8), arrow(90, 96, 106, 104, C.grey, 1.8), bank(12, 104, 0.32), bank(108, 104, 0.32), ground),
-  'pek.räntehöjning': all(pct(44, 64, 50, C.navy), arrow(92, 96, 92, 24, RED, 4.4), house(26, 102, 0.6), ground),
-  'pek.räntesänkning': all(pct(44, 64, 50, C.navy), arrow(92, 24, 92, 96, C.green, 4.4), house(26, 102, 0.6), ground),
+  'pek.räntehöjning': all(pct(44, 64, 50, C.navy), waIn('pek-rantehojning', 0, 24, arrow(92, 96, 92, 24, RED, 4.4)), house(26, 102, 0.6), ground),
+  'pek.räntesänkning': all(pct(44, 64, 50, C.navy), waIn('pek-rantesankning', 0, -24, arrow(92, 24, 92, 96, C.green, 4.4)), house(26, 102, 0.6), ground),
   'pek.inflation': all(food(22, 30, 1), shirt(60, 30, 1), bus(98, 30, 1), house(22, 82, 1), phone(60, 80, 0.8), g('translate(98 86)', rect(-14, -22, 28, 40, '#8a5a3a', 3, C.ink, 1.5), rect(-10, -10, 20, 14, C.yellow, 1, null)), ...[[38, 22], [76, 22], [114, 22], [38, 74], [74, 72], [114, 74]].map(([a, b]) => arrow(a!, b! + 12, a!, b! - 6, RED, 2.6)), ground),
-  'pek.prisökning': all(g('translate(36 74)', rect(-14, -22, 28, 40, '#8a5a3a', 3, C.ink, 1.5), rect(-10, -10, 20, 14, C.yellow, 1, null), circle(0, -3, 4, '#5a3a1a', null)), greyed(tag(84, 84, '50', 1)), tag(84, 42, '65', 1.1), arrow(84, 70, 84, 56, RED, 2.6), ground),
+  'pek.prisökning': all(g('translate(36 74)', rect(-14, -22, 28, 40, '#8a5a3a', 3, C.ink, 1.5), rect(-10, -10, 20, 14, C.yellow, 1, null), circle(0, -3, 4, '#5a3a1a', null)), greyed(tag(84, 84, '50', 1)), waIn('pek-prisokning', 0, 26, tag(84, 42, '65', 1.1), arrow(84, 70, 84, 56, RED, 2.6)), ground),
   'pek.matpris': all(cart(52, 92, 1.5, all(food(-2, -16, 0.9), circle(12, -20, 5, C.yellow, C.ink, 1))), tag(92, 38, '89', 1.2), line('M80 40 C72 44 66 56 62 64', C.ink, 1.2), ground),
   'pek.köpkraft': all(greyed(bill(22, 22, 0.8), bag(22, 72, 1.3, C.orange), food(22, 50, 0.6), food(18, 60, 0.5)), bill(82, 22, 0.8), bag(82, 72, 1.3, C.orange), food(82, 60, 0.4), arrow(44, 66, 60, 66, HL, 2.4), arrow(106, 50, 106, 80, RED, 2.6), ground),
   'pek.penningvärde': all(greyed(coin(28, 60, 20)), arrow(54, 60, 72, 60, HL, 2.6), coin(92, 60, 11), arrow(92, 30, 92, 44, RED, 2.4), tag(92, 94, '?', 0.9), ground),
@@ -194,11 +194,11 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.kreditupplysning': all(rect(14, 26, 54, 70, '#f2cf6b', 3, C.ink, 1.6), circle(30, 46, 7, C.skin, C.ink, 1.2), path('M20 62 C20 52 40 52 40 62 Z', C.orange, C.ink, 1.2), line('M46 42 L62 42 M46 50 L62 50 M20 72 L62 72 M20 80 L56 80', C.grey, 2), mag(50, 66, 1.3), envelope(96, 70, 1.1, ''), arrow(70, 70, 80, 70, HL, 2), ground),
   'pek.fast-ränta': all(rect(12, 24, 96, 66, C.white, 3, C.ink, 1.4), line('M20 56 L100 56', HL, 3), pct(28, 44, 14), padlock(96, 38, 1), ...[0, 1, 2, 3, 4].map((i) => line(`M${24 + i * 18} 82 L${24 + i * 18} 86`, C.ink, 1.4)), ground),
   'pek.rörlig-ränta': all(rect(12, 24, 96, 66, C.white, 3, C.ink, 1.4), line('M20 60 C30 40 40 72 52 54 C62 40 72 70 84 50 C92 38 96 52 100 46', HL, 3), pct(28, 40, 14), ...[0, 1, 2, 3, 4].map((i) => line(`M${24 + i * 18} 82 L${24 + i * 18} 86`, C.ink, 1.4)), ground),
-  'pek.amortera': all(rect(10, 16, 100, 14, RED, 2, C.ink, 1.4), rect(84, 16, 26, 14, C.paper, 2, C.ink, 1.4), arrow(97, 34, 97, 46, C.green, 2.2), fig(28, C.orange, 'smile', { h: 0.72 }), reach(28, 0.72, 1, 50, 72), coin(54, 72, 5), curveArrow('M60 70 C70 62 78 64 84 72', 84, 72, 40, C.green, 2.2), bank(96, 96, 0.6), ground),
+  'pek.amortera': all(rect(10, 16, 100, 14, RED, 2, C.ink, 1.4), rect(84, 16, 26, 14, C.paper, 2, C.ink, 1.4), arrow(97, 34, 97, 46, C.green, 2.2), fig(28, C.orange, 'smile', { h: 0.72 }), reach(28, 0.72, 1, 50, 72), waIn('pek-amortera', -14, 4, coin(54, 72, 5), curveArrow('M60 70 C70 62 78 64 84 72', 84, 72, 40, C.green, 2.2)), bank(96, 96, 0.6), ground),
   'pek.amortering': all(rect(10, 46, 100, 20, RED, 2, C.ink, 1.6), rect(78, 46, 32, 20, C.paper, 2, C.ink, 1.6), line('M78 46 L78 66', C.ink, 1.6), coin(94, 56, 7), arrow(94, 72, 94, 96, C.green, 2.6), page(26, 92, 0.9), ring(94, 56, 14), ground),
   'pek.amorteringskrav': all(doc(24, 40, 1.3, para(0, -2, 22, C.navy), 0), arrow(44, 40, 58, 40, HL, 2.4), house(88, 38, 1.4), rect(8, 76, 104, 12, C.white, 2, C.ink, 1.4), rect(8, 76, 80, 12, RED, 2, C.ink, 1.4), line('M60 70 L60 94', C.ink, 2, '3 2'), ...[0, 1, 2].map((i) => all(page(30 + i * 30, 104, 0.4), coin(42 + i * 30, 104, 4))), curveArrow('M88 72 C94 64 100 64 104 70', 104, 70, 60, C.green, 1.8)),
   'pek.skuld.2': all(fig(40, C.orange, 'frown', { h: 0.82 }), weight(40, 22, 1.2), T(40, 26, '−', 14, C.white), line('M30 34 L24 52 M50 34 L56 52', C.skin, 4), bank(96, 92, 0.6), doc(96, 40, 0.7, minusB(0, 4, 6), 2), ground),
-  'pek.betala-av': all(...[0, 1, 2, 3].map((i) => all(rect(12 + i * 26, 104 - (60 - i * 14), 20, 60 - i * 14, RED, 2, C.ink, 1.3), page(22 + i * 26, 24, 0.6))), arrow(14, 34, 110, 72, C.green, 2.4), ground),
+  'pek.betala-av': all(...[0, 1, 2, 3].map((i) => all(rect(12 + i * 26, 104 - (60 - i * 14), 20, 60 - i * 14, RED, 2, C.ink, 1.3), page(22 + i * 26, 24, 0.6))), waIn('pek-betala-av', -40, -16, arrow(14, 34, 110, 72, C.green, 2.4)), ground),
   'pek.privatlån': all(bank(24, 84, 0.8), curveArrow('M44 54 C58 40 72 40 80 52', 80, 52, 50, C.green, 2.4), coin(62, 42, 4.5), car(88, 98, 1.2), greyed(house(98, 46, 0.9)), cross(98, 46, 1.4), ground),
 
   // ── Försäkringar ──
@@ -236,14 +236,14 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   // ── Ekonomiska prioriteringar ──
   'pek.nödvändighet': all(jacket(24, 42, 1.3), food(60, 44, 1.2), house(96, 44, 1.4), okB(24, 72, 7), okB(60, 72, 7), okB(96, 72, 7), greyed(cake(60, 98, 0.8))),
   'pek.lyx': all(greyed(bike(22, 98, 0.9)), car(80, 96, 1.6, '#d4a020'), gem(80, 40, 1.6), sparkle(56, 30, 7), sparkle(104, 26, 8), sparkle(108, 66, 6), sparkle(52, 66, 5), ground),
-  'pek.unna-sig': all(fig(38, C.orange, 'love', { h: 0.82 }), reach(38, 0.82, 1, 62, 62), cake(74, 64, 0.8), sparkle(90, 40, 6), greyed(page(100, 92, 0.7)), ground),
+  'pek.unna-sig': all(fig(38, C.orange, 'love', { h: 0.82 }), reach(38, 0.82, 1, 62, 62), waIn('pek-unna-sig', 16, 0, cake(74, 64, 0.8), sparkle(90, 40, 6)), greyed(page(100, 92, 0.7)), ground),
   'pek.ekonomiskt-utrymme': all(rect(10, 56, 100, 28, C.white, 3, C.ink, 1.6), rect(10, 56, 56, 28, C.gold, 3, C.ink, 1.6), rect(66, 56, 44, 28, 'rgba(79,157,105,0.18)', 3, C.green, 2), sofa(88, 46, 0.7), curveArrow('M88 34 C88 44 88 50 88 60', 88, 60, 90, C.green, 2), ground),
   'pek.avvägning': all(scales(60, 64, 1.4, 0, stack(0, 2, 3, 6), sparkle(0, -2, 6, C.gold)), q(60, 22, 14), ground),
-  'pek.köpstopp': all(cart(44, 90, 1.6, ''), g('translate(84 44)', circle(0, 0, 16, RED, C.ink, 1.6), rect(-10, -3, 20, 6, C.white, 1, null)), shirt(28, 50, 0.8), bag(52, 48, 0.6), page(96, 92, 0.8), ground),
-  'pek.köpa-begagnat': all(bike(60, 96, 1.2, '#7a8a9a'), fig(18, C.orange, 'smile', { h: 0.76 }), fig(102, C.green, 'smile', { h: 0.76 }), reach(18, 0.76, 1, 40, 62), coin(44, 60, 4.5), path('M60 80 C60 74 64 72 66 76', 'none', C.ink, 1), rect(66, 72, 10, 6, '#f6e08a', 1, C.ink, 0.8), ground),
+  'pek.köpstopp': all(cart(44, 90, 1.6, ''), waShake('pek-kopstopp', g('translate(84 44)', circle(0, 0, 16, RED, C.ink, 1.6), rect(-10, -3, 20, 6, C.white, 1, null))), shirt(28, 50, 0.8), bag(52, 48, 0.6), page(96, 92, 0.8), ground),
+  'pek.köpa-begagnat': all(bike(60, 96, 1.2, '#7a8a9a'), fig(18, C.orange, 'smile', { h: 0.76 }), fig(102, C.green, 'smile', { h: 0.76 }), reach(18, 0.76, 1, 40, 62), waIn('pek-kopa-begagnat', -12, 0, coin(44, 60, 4.5)), path('M60 80 C60 74 64 72 66 76', 'none', C.ink, 1), rect(66, 72, 10, 6, '#f6e08a', 1, C.ink, 0.8), ground),
   'pek.hushålla': all(jar(22, 46, 0.9, 0.35), ...[0, 1, 2, 3, 4, 5, 6].map((i) => day(46 + (i % 4) * 18, i < 4 ? 36 : 62)), curveArrow('M34 40 C38 34 40 34 42 36', 42, 36, 30, HL, 1.6), okB(100, 62, 7), fig(22, C.green, 'calm', { h: 0.42 }), ground),
   'pek.konsumtion': all(cart(30, 92, 1.1, all(food(0, -14, 0.6))), cart(70, 96, 1.1, all(shirt(0, -14, 0.6))), cart(102, 70, 0.8, all(phone(0, -14, 0.5))), bag(104, 102, 0.6), arrow(14, 30, 106, 30, HL, 2.4), ground),
-  'pek.konsumera': all(fig(30, C.orange, 'laugh', { h: 0.8 }), reach(30, 0.8, 1, 54, 74), cart(76, 92, 1.4, all(food(-2, -16, 0.7), shirt(10, -18, 0.6), phone(-12, -18, 0.5))), coin(58, 40, 5), coin(70, 30, 5), ground),
+  'pek.konsumera': all(fig(30, C.orange, 'laugh', { h: 0.8 }), reach(30, 0.8, 1, 54, 74), cart(76, 92, 1.4, all(food(-2, -16, 0.7), shirt(10, -18, 0.6), phone(-12, -18, 0.5))), waIn('pek-konsumera', -12, 20, coin(58, 40, 5), coin(70, 30, 5)), ground),
   'pek.levnadsstandard': all(rect(8, 92, 32, 20, C.grey2, 1, C.ink, 1.3), rect(44, 72, 32, 40, C.grey2, 1, C.ink, 1.3), rect(80, 52, 32, 60, C.yellow, 1, C.ink, 1.3), house(24, 80, 0.6), house(60, 58, 0.8), house(96, 34, 1.1), car(96, 88, 0.6)),
   'pek.leva-över-sina-tillgångar': all(stack(50, 112, 2, 16), fig(50, C.purple, 'shock', { h: 0.72 }), bag(26, 90, 0.8), bag(76, 92, 0.8, C.red), car(96, 98, 0.8, '#d4a020'), path('M30 104 L36 98 M64 106 L70 100', 'none', RED, 2), minusB(96, 30, 10), invoice(18, 40, 0.8, ex(0, 0, 10))),
   'pek.ekonomisk-trygghet': all(stack(56, 112, 4, 22), fig(56, C.orange, 'calm', { h: 0.72 }), dome(56, 14, 90), shield(100, 30, 0.8, C.navy, okB(0, 0, 5)), ground),
