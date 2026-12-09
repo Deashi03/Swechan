@@ -1,11 +1,11 @@
 {
  "id": "m.utgravningar",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Utgrävningar",
  "titleJa": "{発掘|はっくつ}",
- "descriptionSv": "Utgrävningar: arkeologi, arkeolog, arkeologisk, utgrävning, gräva ut, fältarbete, uppdragsarkeologi, länsstyrelse, grävmaskin, schakt, spade, murslev, pensel, hink, såll, sålla och frilägga.",
- "descriptionJa": "{発掘|はっくつ}：{考古学|こうこがく}、{考古学者|こうこがくしゃ}、{考古学的|こうこがくてき}な、{発掘|はっくつ}、{発掘|はっくつ}する、フィールドワーク、{記録保存|きろくほぞん}{調査|ちょうさ}、{県|けん}{行政|ぎょうせい}{府|ふ}、ショベルカー、トレンチ、スコップ、こて、{刷毛|はけ}、バケツ、ふるい、ふるいにかける、{掘|ほ}り{出|だ}して{露出|ろしゅつ}させる。",
+ "descriptionSv": "Följ en arkeologisk utgrävning från start till slut: varför den görs, vem som beslutar och betalar, och vilka redskap arkeologerna använder när de gräver ut, sållar och frilägger.",
+ "descriptionJa": "{考古学|こうこがく}の{発掘|はっくつ}を{最初|さいしょ}から{最後|さいご}までたどります。なぜ{行|おこな}うのか、{誰|だれ}が{決|き}めて{誰|だれ}が{費用|ひよう}を{払|はら}うのか、そして{考古学者|こうこがくしゃ}が{掘|ほ}ったり、ふるいにかけたり、{掘|ほ}り{出|だ}したりするときにどんな{道具|どうぐ}を{使|つか}うのかを{学|まな}びます。",
  "categoryId": "R04-A05-T01",
  "tags": [
   "arkeologi",
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "I Sverige krävs länsstyrelsens tillstånd för att ändra eller ta bort en fornlämning. Länsstyrelsen beslutar om arkeologisk undersökning, och den som ska bygga (exploatören) betalar normalt kostnaden (kulturmiljölagen, 2 kap.; Riksantikvarieämbetet, ”Uppdragsarkeologi”).",
-   "Långhus var den vanliga bostaden på gårdarna i Skandinavien under järnåldern (Nationalencyklopedin, ”långhus”).",
-   "Yuki, Karin och utgrävningen är en påhittad scen."
+   {
+    "text": "I Sverige krävs länsstyrelsens tillstånd för att ändra eller ta bort en fornlämning.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Länsstyrelsen beslutar om arkeologisk undersökning, och den som ska bygga (exploatören) betalar normalt kostnaden.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.; Riksantikvarieämbetet, ”Uppdragsarkeologi”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Långhus var den vanliga bostaden på gårdarna i Skandinavien under järnåldern.",
+    "source": "Nationalencyklopedin, ”långhus”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Är det rätt att bygga på en plats där det finns spår från förr?",
    "Finns det kända utgrävningar där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }
