@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-09",
  "titleSv": "Skogsbruk",
  "titleJa": "{林業|りんぎょう}",
- "descriptionSv": "Skogsbruk: skogsbruk, avverka, skogsägare, motorsåg, skördare, kalhygge, stubbe, timmer, sågverk, virke, pappersbruk, massaved, gallring, planta, återplantera, lövträd och hyggesfri.",
- "descriptionJa": "{林業|りんぎょう}：{林業|りんぎょう}、{伐採|ばっさい}する、{森林所有者|しんりんしょゆうしゃ}、チェーンソー、ハーベスタ、{皆伐地|かいばつち}、{切|き}り{株|かぶ}、{丸太|まるた}、{製材所|せいざいじょ}、{木材|もくざい}、{製紙工場|せいしこうじょう}、パルプ{材|ざい}、{間伐|かんばつ}、{苗|なえ}、{植林|しょくりん}する、{広葉樹|こうようじゅ}、{皆伐|かいばつ}をしない。",
+ "descriptionSv": "Du lär dig prata om hur skogen sköts och används i Sverige, från plantering och gallring till avverkning, och om skillnaden mellan kalhyggen och hyggesfritt skogsbruk.",
+ "descriptionJa": "スウェーデンの{森|もり}の{手入|てい}れと{利用|りよう}のしかたを、{植林|しょくりん}や{間伐|かんばつ}から{伐採|ばっさい}まで{話|はな}せるようになり、{皆伐|かいばつ}と{皆伐|かいばつ}をしない{林業|りんぎょう}の{違|ちが}いもわかるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
   "natur",
@@ -102,7 +102,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför äger Lena skog?",
+    "promptSv": "Hur har Lena fått sin skog?",
     "options": [
      "Hon har köpt den av staten",
      "Hon har ärvt den efter sin morfar",
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "Omkring hälften av Sveriges skogsmark ägs av enskilda personer, ungefär 300 000 skogsägare; resten ägs främst av skogsbolag och staten (Skogsstyrelsen, ”Skogsstatistisk årsbok”).",
-   "Enligt skogsvårdslagen måste skogsägaren se till att ny skog kommer upp efter avverkning, och avverkning av mer än en halv hektar ska anmälas till Skogsstyrelsen (Skogsvårdslagen 1979:429; Skogsstyrelsen).",
-   "I Sverige är omloppstiden för gran och tall ofta 60–120 år, beroende på var i landet skogen växer (Skogsstyrelsen; SLU)."
+   {
+    "text": "Ungefär hälften av Sveriges produktiva skogsmark ägs av enskilda personer, drygt 300 000 skogsägare; resten ägs främst av skogsbolag och staten.",
+    "source": "Skogsstyrelsen, Fastighets- och ägarstruktur i skogsbruket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Enligt skogsvårdslagen måste skogsägaren se till att ny skog kommer upp efter avverkning, och avverkning av mer än en halv hektar ska anmälas till Skogsstyrelsen.",
+    "source": "Skogsvårdslagen (1979:429); Skogsstyrelsen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I Sverige är omloppstiden för gran och tall ofta 60–120 år, beroende på var i landet skogen växer.",
+    "source": "Skogsstyrelsen; Sveriges lantbruksuniversitet (SLU)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Vilka saker hemma hos dig är gjorda av trä eller papper?",
    "Är hyggesfritt skogsbruk en bra idé? Varför?"
   ]
- }
+ },
+ "standard": 2
 }

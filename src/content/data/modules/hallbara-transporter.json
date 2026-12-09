@@ -1,11 +1,11 @@
 {
  "id": "m.hallbara-transporter",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Hållbara transporter",
  "titleJa": "{持続可能|じぞくかのう}な{交通|こうつう}",
- "descriptionSv": "Hållbara transporter: kollektivtrafik, färdmedel, resvana, cykelpendlare, elsparkcykel, elbuss, biodrivmedel, elbil, laddstolpe, samåka, bilpool, trängselskatt, miljözon, godstransport, godståg, flygskam och nattåg.",
- "descriptionJa": "{持続可能|じぞくかのう}な{交通|こうつう}：{公共交通機関|こうきょうこうつうきかん}、{交通手段|こうつうしゅだん}、{移動|いどう}の{習慣|しゅうかん}、{自転車|じてんしゃ}{通勤者|つうきんしゃ}、{電動|でんどう}キックボード、{電気|でんき}バス、バイオ{燃料|ねんりょう}、{電気自動車|でんきじどうしゃ}、{充電|じゅうでん}スタンド、{相乗|あいの}りする、カーシェアリング、{混雑税|こんざつぜい}、{環境|かんきょう}ゾーン、{貨物輸送|かもつゆそう}、{貨物列車|かもつれっしゃ}、{飛|と}び{恥|はじ}、{夜行|やこう}{列車|れっしゃ}。",
+ "descriptionSv": "Du lär dig prata om hur man reser och fraktar varor på ett sätt som är bättre för klimatet, och om vad städer och politiker gör för att ändra människors resvanor.",
+ "descriptionJa": "{気候|きこう}にやさしい{移動|いどう}や{貨物輸送|かもつゆそう}のしかた、そして{人々|ひとびと}の{移動|いどう}の{習慣|しゅうかん}を{変|か}えるために{町|まち}や{政治家|せいじか}が{何|なに}をしているかについて{話|はな}せるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
   "natur",
@@ -93,7 +93,7 @@
   "paragraphs": [
    "Transporterna står för ungefär en tredjedel av Sveriges utsläpp av växthusgaser, och det mesta kommer från vägtrafiken. Därför är hållbara transporter en viktig del av klimatpolitiken. Det handlar både om bättre teknik och om att människor väljer andra färdmedel.",
    "Många städer satsar på kollektivtrafik och cykelvägar för att ändra invånarnas resvanor. Yuki är cykelpendlare och cyklar sju kilometer till jobbet. – Jag är snabbare än bilarna i rusningstrafiken, säger hon. Kortare sträckor åker hon ibland elsparkcykel. Stadens bussar är elbussar eller körs på biodrivmedel.",
-   "För den som behöver bil finns elbilar, och laddstolpar blir allt vanligare. Man kan också samåka med kollegor eller dela bil i en bilpool. I Stockholm och Göteborg måste den som kör bil betala trängselskatt när de kör in i stan, och i flera städer finns miljözoner där gamla lastbilar inte får köra.",
+   "För den som behöver bil finns elbilar, och laddstolpar blir allt vanligare. Man kan också samåka med kollegor eller dela bil i en bilpool. I Stockholm och Göteborg måste man betala trängselskatt när man kör bil in i eller ut ur stan på vardagar, och i flera städer finns miljözoner där gamla lastbilar inte får köra.",
    "En stor del av utsläppen kommer från godstransport. Ett godståg kan ersätta många lastbilar och släpper ut mycket mindre koldioxid per ton gods. Men järnvägen räcker inte till, och det tar lång tid att bygga nya spår.",
    "Flyget är en annan fråga. För några år sedan blev ordet flygskam känt även utanför Sverige. Yukis kollega Erik reser nu för tiden med nattåg när han ska till Berlin. – Det tar längre tid, men jag kommer fram utvilad, säger han."
   ],
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Inrikes transporter står för ungefär en tredjedel av Sveriges territoriella utsläpp av växthusgaser, och vägtrafiken för den största delen av dessa (Naturvårdsverket, ”Utsläpp av växthusgaser från inrikes transporter”; andelen ändras något från år till år).",
-   "Trängselskatt tas ut i Stockholm (permanent sedan 2007) och Göteborg (sedan 2013) (Transportstyrelsen). Kommuner får införa miljözoner; miljözon klass 1 gäller tunga fordon, och klass 2 och 3 kan även omfatta lätta fordon (Transportstyrelsen, trafikförordningen).",
-   "Godstransport på järnväg och sjöfart ger betydligt lägre utsläpp per tonkilometer än lastbil (Trafikverket). Ordet flygskam fick internationell spridning omkring 2018–2019 (Språkrådet, nyordslistan 2018).",
-   "Yuki och Erik är påhittade."
+   {
+    "text": "Inrikes transporter står för drygt en tredjedel av Sveriges territoriella utsläpp av växthusgaser, och vägtrafiken för den största delen av dessa.",
+    "source": "Naturvårdsverket, Inrikes transporter, utsläpp av växthusgaser",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Trängselskatt tas ut i Stockholm (permanent sedan 2007) och Göteborg (sedan 2013). Kommuner får införa miljözoner; miljözon klass 1 gäller tunga fordon, och klass 2 och 3 kan även omfatta lätta fordon.",
+    "source": "Transportstyrelsen; trafikförordningen (1998:1276)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Godstransport på järnväg och med fartyg ger betydligt lägre utsläpp per tonkilometer än med lastbil.",
+    "source": "Trafikverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ordet flygskam fanns med på Språkrådets nyordslista 2018 och fick sedan internationell spridning.",
+    "source": "Språkrådet, Nyordslistan 2018",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Är trängselskatt och miljözoner en bra idé?",
    "Har du rest med nattåg i stället för att flyga?"
   ]
- }
+ },
+ "standard": 2
 }

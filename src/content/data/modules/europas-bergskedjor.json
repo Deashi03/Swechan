@@ -1,11 +1,11 @@
 {
  "id": "m.europas-bergskedjor",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-09",
  "titleSv": "Europas bergskedjor",
  "titleJa": "ヨーロッパの{山脈|さんみゃく}",
- "descriptionSv": "Europas bergskedjor: bergskedja, bergstopp, över havet, snötäckt, glaciär, skida, alpin, sluttning, dal, trädgräns, bergsby, pass, tunnel, linbana, skidort, lavin, bestiga och naturlig gräns.",
- "descriptionJa": "ヨーロッパの{山脈|さんみゃく}：{山脈|さんみゃく}、{山頂|さんちょう}、{海抜|かいばつ}、{雪|ゆき}に{覆|おお}われた、{氷河|ひょうが}、スキー、{高山|こうざん}の、{斜面|しゃめん}、{谷|たに}、{森林限界|しんりんげんかい}、{山村|さんそん}、{峠|とうげ}、トンネル、ロープウェー、スキーリゾート、{雪崩|なだれ}、{登|のぼ}る、{自然|しぜん}の{境界|きょうかい}。",
+ "descriptionSv": "Lär dig beskriva Europas stora bergskedjor och livet i bergen: hur man reser genom Alperna, vad man gör på en skidort och varför berg ofta blir gränser mellan länder.",
+ "descriptionJa": "ヨーロッパの{大|おお}きな{山脈|さんみゃく}と{山|やま}での{暮|く}らしについて{説明|せつめい}できるようになります。アルプスの{越|こ}え{方|かた}、スキーリゾートでの{過|す}ごし{方|かた}、そして{山|やま}がなぜよく{国境|こっきょう}になるのかを{学|まな}びます。",
  "categoryId": "R05-A06-T02",
  "tags": [
   "natur",
@@ -162,15 +162,35 @@
     "focus": "inference",
     "statementSv": "Mont Blanc är högre än Elbrus.",
     "correct": false,
-    "explanationSv": "Mont Blanc är ungefär 4 800 meter över havet, men Elbrus är 5 642 meter över havet.",
+    "explanationSv": "Den högsta bergstoppen är Mont Blanc, som är ungefär 4 800 meter över havet. … I Kaukasus ligger berget Elbrus, som är 5 642 meter över havet.",
     "explanationJa": "エルブルス{山|さん}のほうがモンブランより{高|たか}いです。"
    }
   ],
   "factSources": [
-   "Alperna går genom Frankrike, Monaco, Schweiz, Liechtenstein, Italien, Tyskland, Österrike och Slovenien (Alpkonventionen; Encyclopaedia Britannica, ”Alps”). Mont Blanc är cirka 4 806 meter över havet; höjden varierar något med snötäcket (Encyclopaedia Britannica, ”Mont Blanc”).",
-   "Brennerpasset förbinder Österrike och Italien. Gotthardbastunneln öppnade 2016 och är 57 kilometer lång, världens längsta järnvägstunnel (SBB; Encyclopaedia Britannica, ”Gotthard Base Tunnel”).",
-   "Pyrenéerna bildar gränsen mellan Spanien och Frankrike (med Andorra mellan dem). Elbrus i Kaukasus är 5 642 meter över havet och räknas som Europas högsta berg om Kaukasus räknas till Europa (Encyclopaedia Britannica, ”Pyrenees”, ”Mount Elbrus”).",
-   "Antalet bestigningar av Mont Blanc anges till omkring 20 000 per år (Chamonix kommun); texten säger tusentals."
+   {
+    "text": "Alperna går genom Frankrike, Monaco, Schweiz, Liechtenstein, Italien, Tyskland, Österrike och Slovenien. Mont Blanc är ungefär 4 805 meter över havet; höjden ändras lite med snön på toppen och mättes 2025 till 4 807 meter.",
+    "source": "Alpkonventionen; Encyclopaedia Britannica, ”Alps”, ”Mont Blanc”; departementet Haute-Savoie, mätning 2025",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Brennerpasset förbinder Österrike och Italien. Gotthardbastunneln i Schweiz öppnade 2016 och är 57 kilometer lång, världens längsta järnvägstunnel.",
+    "source": "SBB; Encyclopaedia Britannica, ”Gotthard Base Tunnel”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Pyrenéerna bildar gränsen mellan Spanien och Frankrike, med Andorra mitt i bergen. Elbrus i Kaukasus är 5 642 meter över havet och är Europas högsta berg om man räknar Kaukasus till Europa.",
+    "source": "Encyclopaedia Britannica, ”Pyrenees”, ”Mount Elbrus”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Omkring 20 000 personer bestiger Mont Blanc varje år.",
+    "source": "Chamonix-Mont-Blanc kommun",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +201,6 @@
    "Skulle du vilja bestiga ett högt berg? Varför eller varför inte?",
    "Vad är bäst på en skidort, tycker du?"
   ]
- }
+ },
+ "standard": 2
 }

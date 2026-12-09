@@ -624,6 +624,15 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R05-A04, japanska:** styvmorsviolens saga säger 継母 men svenskan "en elak mamma" (ordförrådet); japanskan nämner Linné vid namn, svenskan inte
 - **Till R01 (`m-forvaringskarl-och-burkar`):** *tät* saknar betydelsen "ofta" (med täta mellanrum)
 
+- **B6 Ekologi & miljö (R05-A05), fakta:** storspovens och fjällrävens kategori i Rödlistan 2025 inte kontrollerad (texterna säger bara "har minskat kraftigt" och "fortfarande hotad"); lämmelår vart tredje till femte år inte hämtat från källa; LKAB:s andel av EU:s järnmalm (omkring 80 procent) kontrollerad bara via Wikipedia; nattåget Stockholm–Berlin inte kontrollerat för 2026; kommunerna avråder oftast från bad vid algblomning snarare än utfärdar badförbud (*badförbud* är modulordet); miljöstationer vid bensinstationer finns inte i alla kommuner; en liten bilverkstad lämnar sällan miljörapport (*Miljölagstiftning*)
+- **B6 R05-A05, svenska:** *sällsynt* 'förstärkande' (sällsynt vacker) satt till C1, gränsfall; *miljömål*/*miljökvalitetsmål* förklaras i en användningsnot för *miljömål* eftersom ordförrådsspärren inte tillät det andra ordet i förklaringen
+- **B6 R05-A05, fasta figurer:** Erik (lärare) är Yukis kollega i *Hållbara transporter*; "Aiko har bott i Stockholm i två år" (*Luftföroreningar*) är inte jämfört med andra moduler
+- **Till R01 (`m-sortera-och-slanga-sopor`):** exemplet "Det är en krona i pant på burken." är inaktuellt; panten är två kronor sedan 1 september 2025
+
+- **B6 Världsgeografi (R05-A06), fakta:** ekvidistansen 20 m på fjällkartan i lästexten för *Höjdkurvor* inte bekräftad; Etiopiska höglandet "omkring 1 500–2 500 m", Fish River Canyon och källan för oshiya i Tokyo inte kontrollerade mot källa; Hawaiis bosättning dateras olika (faktaraden säger 750–1 000 år sedan); Tuvalus högsta punkt (4,6 m) inte kontrollerad; "NE, 'världskarta'" och Chamonix 20 000 bestigningar på uppslagsnivå
+- **B6 R05-A06, svenska:** *saltsjön*, *herde* (präst), *amerikan* (bil) bygger på SO ur minnet; *cyklon* saknar den meteorologiska betydelsen "lågtryck" (inte bekräftad i SO)
+- **B6 R05-A06, fasta figurer:** Hiro (*Latitud och longitud*) finns inte i `quality/characters.json`
+- **Till R02 (`m-ben-och-skelettdelar`):** *bäcken* saknar musikbetydelsen (cymbaler)
 - **B6 Kommunikation & samspel (R02-A05), svenska:**
   - nya betydelser och nivåer att granska: *kovändning.2* (förenklad utan ordet segel), *hålla med.2* (förse med kläder, ålderdomligt), *gå på.3* (fortsätta, vardagligt), C1 på *hävda.2*, *medge.2*, *konsekvens.2*, *belägg.2*; B2/C1 på *bryta upp.3*, *rasera.2*, *förhandling.2*, *öppenhet.2*; *lyssna av* (läkare) och *skina upp* (väder) som egna betydelser; *tvetydig.2* (sexuell dubbelbetydelse) bör granskas av en människa
   - inte tillagda: *tilltal* (dragningskraft), *ytlig* om kunskaper som egen betydelse, *eka* (båt), *med detsamma* som egen post

@@ -1,11 +1,11 @@
 {
  "id": "m.vattenfororeningar",
- "contentVersion": 8,
+ "contentVersion": 10,
  "updatedAt": "2026-12-09",
  "titleSv": "Vattenföroreningar",
  "titleJa": "{水質汚染|すいしつおせん}",
- "descriptionSv": "Vattenföroreningar: vattenförorening, avlopp, avloppsvatten, reningsverk, dagvatten, näringsämne, övergödning, konstgödsel, algblomning, alg, syrebrist, död botten, oljeutsläpp, olja, förorenad, läcka ut och badförbud.",
- "descriptionJa": "{水質汚染|すいしつおせん}：{水質汚染|すいしつおせん}、{排水管|はいすいかん}、{下水|げすい}、{下水処理場|げすいしょりじょう}、{雨水|あまみず}、{栄養素|えいようそ}、{富栄養化|ふえいようか}、{化学肥料|かがくひりょう}、{藻類|そうるい}の{大量発生|たいりょうはっせい}、{藻|も}、{酸素不足|さんそぶそく}、{死|し}の{海底|かいてい}、{石油流出|せきゆりゅうしゅつ}、{石油|せきゆ}、{汚染|おせん}された、{漏|も}れ{出|だ}す、{遊泳禁止|ゆうえいきんし}。",
+ "descriptionSv": "Du lär dig förklara hur övergödning, algblomning och syrebrist hänger ihop i Östersjön och beskriva andra sätt som sjöar och hav förorenas på.",
+ "descriptionJa": "バルト{海|かい}で{富栄養化|ふえいようか}、{藻類|そうるい}の{大量発生|たいりょうはっせい}、{酸素不足|さんそぶそく}がどうつながっているかを{説明|せつめい}し、{湖|みずうみ}や{海|うみ}が{汚染|おせん}されるほかの{原因|げんいん}を{述|の}べられるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
   "natur",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Östersjön är ett innanhav där vattnet byts ut långsamt, det tar flera decennier (Havs- och vattenmyndigheten).",
-   "Övergödningen i Östersjön beror främst på kväve och fosfor från jordbruk och avlopp; den ger algblomning och syrefria bottnar (Havs- och vattenmyndigheten, SMHI).",
-   "Östersjön har några av världens största syrefria eller syrefattiga bottnar (SMHI).",
-   "Algblomning av cyanobakterier är vanlig i Östersjön på sommaren, och vissa arter är giftiga för människor och djur (SMHI, Folkhälsomyndigheten).",
-   "Dagvatten från gator kan föra med sig bland annat olja, metaller och partiklar till sjöar och vattendrag."
+   {
+    "text": "Östersjön är ett innanhav där vattnet byts ut långsamt; det tar flera decennier.",
+    "source": "Havs- och vattenmyndigheten; SMHI",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Övergödningen i Östersjön beror främst på kväve och fosfor från jordbruk och avlopp; den ger algblomning och syrefria bottnar.",
+    "source": "Havs- och vattenmyndigheten; SMHI",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Östersjön har några av världens största syrefria eller syrefattiga bottnar.",
+    "source": "SMHI, ”Syrgas i Östersjön”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Algblomning av cyanobakterier är vanlig i Östersjön på sommaren, och vissa arter är giftiga för människor och djur.",
+    "source": "SMHI; Folkhälsomyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dagvatten från gator kan föra med sig bland annat olja, metaller och partiklar till sjöar och vattendrag.",
+    "source": "Havs- och vattenmyndigheten; Svenskt Vatten, ”Dagvatten”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vad kan man göra hemma för att avloppsvattnet ska bli renare?",
    "Hur är vattnet i sjöar och hav där du kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

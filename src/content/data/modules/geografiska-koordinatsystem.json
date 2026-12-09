@@ -1,11 +1,11 @@
 {
  "id": "m.geografiska-koordinatsystem",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-09",
  "titleSv": "Geografiska koordinatsystem",
  "titleJa": "{地理座標系|ちりざひょうけい}",
- "descriptionSv": "Geografiska koordinatsystem: koordinat, koordinatsystem, breddgrad, längdgrad, position, ange, satellit, GPS, navigera, sjökort, sjömil, lantmätare, kartlägga, noggrannhet, felmarginal och du är här.",
- "descriptionJa": "{地理座標系|ちりざひょうけい}：{座標|ざひょう}、{座標系|ざひょうけい}、{緯度|いど}、{経度|けいど}、{位置|いち}、{示|しめ}す、{人工衛星|じんこうえいせい}、GPS、{航行|こうこう}する、{海図|かいず}、{海里|かいり}、{測量士|そくりょうし}、{地図|ちず}を{作|つく}る、{正確|せいかく}さ、{誤差|ごさ}、{現在地|げんざいち}。",
+ "descriptionSv": "Lär dig hur man anger en exakt position med koordinater, hur GPS och sjökort används och varför det kan vara viktigt att kunna sina koordinater när man behöver hjälp.",
+ "descriptionJa": "{座標|ざひょう}を{使|つか}って{正確|せいかく}な{位置|いち}を{伝|つた}える{方法|ほうほう}、GPSや{海図|かいず}の{使|つか}い{方|かた}、そして{助|たす}けが{必要|ひつよう}なときに{自分|じぶん}の{座標|ざひょう}がわかることがなぜ{大切|たいせつ}なのかを{学|まな}びます。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -159,10 +159,30 @@
    }
   ],
   "factSources": [
-   "En sjömil (nautisk mil) är definierad som 1 852 meter och motsvarar ungefär en bågminut längs en meridian (allmän kunskap).",
-   "Koordinaterna 59,86° N, 17,64° O ligger i Uppsala; Uppsala ligger nära 60° N (allmän geografisk kunskap).",
-   "Lantmäteriet är den svenska myndighet som ansvarar för kartor och fastighetsindelning; svenska kartor använder bl.a. koordinatsystemet SWEREF 99 med koordinater i meter (Lantmäteriet, uppgift som kan ändras).",
-   "GPS i mobiler har ofta en noggrannhet på några meter, sämre mellan höga hus (allmän kunskap; varierar)."
+   {
+    "text": "En sjömil, eller nautisk mil, är 1 852 meter och motsvarar ungefär en bågminut längs en meridian.",
+    "source": "Nationalencyklopedin, ”nautisk mil”; Sjöfartsverket",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Koordinaterna 59,86° N, 17,64° O ligger i Uppsala.",
+    "source": "Lantmäteriet, ”Min karta”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Lantmäteriet är den svenska myndighet som gör kartor och har hand om fastighetsindelningen. Svenska kartor använder koordinatsystemet SWEREF 99, där koordinaterna anges i meter.",
+    "source": "Lantmäteriet, ”Referenssystem”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En GPS i en mobil visar ofta positionen på några meter när under öppen himmel, men noggrannheten blir sämre mellan höga hus.",
+    "source": "GPS.gov, ”GPS Accuracy”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +193,6 @@
    "Hur hittade människor rätt innan det fanns GPS?",
    "Vilka problem kan det finnas om alla bara litar på GPS?"
   ]
- }
+ },
+ "standard": 2
 }

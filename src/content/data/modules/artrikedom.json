@@ -1,11 +1,11 @@
 {
  "id": "m.artrikedom",
- "contentVersion": 12,
+ "contentVersion": 13,
  "updatedAt": "2026-12-09",
  "titleSv": "Artrikedom",
  "titleJa": "{種|しゅ}の{豊|ゆた}かさ",
- "descriptionSv": "Artrikedom: art, biologisk mångfald, mångfald, artrikedom, artrik, artfattig, varierad, naturtyp, förekomma, sällsynt, vimla av, inventera, tropisk, regnskog, korallrev, monokultur, utarmning och gynna.",
- "descriptionJa": "{種|しゅ}の{豊|ゆた}かさ：{種|しゅ}、{生物多様性|せいぶつたようせい}、{多様性|たようせい}、{種|しゅ}の{豊|ゆた}かさ、{種|しゅ}の{多|おお}い、{種|しゅ}の{少|すく}ない、バラエティに{富|と}んだ、{自然環境|しぜんかんきょう}のタイプ、{生息|せいそく}する、まれな、〜でいっぱいだ、{調査|ちょうさ}して{記録|きろく}する、{熱帯|ねったい}の、{熱帯雨林|ねったいうりん}、サンゴ{礁|しょう}、{単一栽培|たんいつさいばい}、{自然|しぜん}の{貧弱化|ひんじゃくか}、{有利|ゆうり}にする。",
+ "descriptionSv": "Du lär dig beskriva hur många arter som finns på en plats, jämföra artrika och artfattiga miljöer och förklara varför den biologiska mångfalden minskar.",
+ "descriptionJa": "ある{場所|ばしょ}にどれだけの{種|しゅ}がいるかを{表|あらわ}し、{種|しゅ}の{多|おお}い{環境|かんきょう}と{少|すく}ない{環境|かんきょう}を{比|くら}べ、{生物多様性|せいぶつたようせい}が{減|へ}る{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T03",
  "tags": [
   "natur",
@@ -139,7 +139,7 @@
     "statementSv": "Granskogen var artfattig.",
     "correct": true,
     "explanationSv": "Den är bra för att få virke, men den är artfattig.",
-    "explanationJa": "トウヒの{林|はやし}では12{種|しゅ}しか{見|み}つかりませんでした。"
+    "explanationJa": "{材木|ざいもく}をとるにはよいけれど、{種|しゅ}が{少|すく}ないと{言|い}っています。"
    },
    {
     "kind": "choice",
@@ -167,9 +167,18 @@
    }
   ],
   "factSources": [
-   "Tropiska regnskogar och korallrev hör till de mest artrika miljöerna på jorden (Naturvårdsverket; SLU Artdatabanken, ”Biologisk mångfald”).",
-   "Många ängar och hagmarker i Sverige har under 1900-talet blivit åker, skog eller vuxit igen, vilket har minskat artrikedomen i odlingslandskapet (Jordbruksverket, ”Ängs- och betesmarker”).",
-   "Klassen, läraren och siffrorna från inventeringen är påhittade."
+   {
+    "text": "Tropiska regnskogar och korallrev hör till de mest artrika miljöerna på jorden.",
+    "source": "Naturvårdsverket och SLU Artdatabanken, ”Biologisk mångfald”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Många ängar och hagmarker i Sverige har under 1900-talet blivit åker eller skog eller vuxit igen, och det har minskat artrikedomen i odlingslandskapet.",
+    "source": "Jordbruksverket, ”Ängs- och betesmarker”; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +189,6 @@
    "Vad tycker du är bäst: en kort gräsmatta eller en äng med många blommor?",
    "Vilka naturtyper finns i ditt hemland?"
   ]
- }
+ },
+ "standard": 2
 }
