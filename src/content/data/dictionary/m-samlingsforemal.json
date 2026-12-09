@@ -24,7 +24,15 @@
       {
        "sv": "Museet har över 200 000 samlingsföremål.",
        "ja": "その{博物館|はくぶつかん}には20{万点|まんてん}を{超|こ}える{収蔵品|しゅうぞうひん}があります。"
+      },
+      {
+       "sv": "Varje samlingsföremål har ett eget nummer.",
+       "ja": "{収蔵品|しゅうぞうひん}には{一点|いってん}ずつ{番号|ばんごう}があります。"
       }
+     ],
+     "collocations": [
+      "registrera ett samlingsföremål",
+      "museets samlingsföremål"
      ],
      "explanation": {
       "sv": "Ett samlingsföremål är en sak som ett museum äger och tar hand om för alltid. Varje samlingsföremål har ett eget nummer och en egen beskrivning. Bara en liten del av samlingsföremålen visas i utställningarna. De flesta ligger i förrådet.",
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.deponera",
@@ -67,7 +79,16 @@
       {
        "sv": "Familjen har deponerat sina gamla brev på museet.",
        "ja": "その{家族|かぞく}は{古|ふる}い{手紙|てがみ}を{博物館|はくぶつかん}に{寄託|きたく}しています。"
+      },
+      {
+       "sv": "Tavlorna är deponerade hos museet.",
+       "ja": "それらの{絵|え}は{博物館|はくぶつかん}に{寄託|きたく}されています。"
       }
+     ],
+     "labelSv": "lämna hos någon",
+     "collocations": [
+      "deponera på ett museum",
+      "deponera pengar"
      ],
      "explanation": {
       "sv": "Att deponera betyder att man lämnar något till en annan för att det ska vara säkert där, men man äger det fortfarande. En familj kan till exempel deponera en gammal tavla på ett museum. Då får museet visa och ta hand om tavlan, men familjen kan få tillbaka den. Man kan också deponera pengar. Om man ger bort något för alltid kallas det i stället att skänka.",
@@ -85,8 +106,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.deponera.2",
+     "ja": "（ごみを）{埋|う}め{立|た}てる",
+     "defSv": "Lägga sopor i marken på en särskild plats, där de ska ligga kvar.",
+     "defJa": "ごみを{埋|う}め{立|た}て{地|ち}に{捨|す}てて、そのままにしておく。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Förr deponerade man nästan alla sopor.",
+       "ja": "{昔|むかし}は、ほとんどすべてのごみを{埋|う}め{立|た}てていました。"
+      }
+     ],
+     "labelSv": "sopor",
+     "level": "C1",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.magasin",
@@ -112,7 +156,15 @@
       {
        "sv": "I magasinet står hyllor med tusentals lådor.",
        "ja": "{収蔵庫|しゅうぞうこ}には、{何千|なんぜん}もの{箱|はこ}が{並|なら}んだ{棚|たな}があります。"
+      },
+      {
+       "sv": "Föremålen förvaras i ett magasin utanför staden.",
+       "ja": "{品々|しなじな}は{町|まち}の{外|そと}にある{収蔵庫|しゅうぞうこ}に{保管|ほかん}されています。"
       }
+     ],
+     "collocations": [
+      "förvara i magasinet",
+      "museets magasin"
      ],
      "explanation": {
       "sv": "Ett magasin är ett förråd, och på ett museum är det platsen där de flesta föremålen finns. Där är det mörkt, svalt och lika varmt hela året, så att föremålen håller länge. Besökare kommer sällan in i magasinet. Ordet magasin kan också betyda en tidning med bilder, men den betydelsen är ovanlig i dag.",
@@ -145,7 +197,12 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09",
+    "note": "Den allmänna betydelsen förråd eller lager ingår i betydelse 1."
+   }
   },
   {
    "id": "e.inventarienummer",
@@ -171,7 +228,15 @@
       {
        "sv": "Inventarienumret står skrivet under koppen.",
        "ja": "{登録番号|とうろくばんごう}はカップの{底|そこ}に{書|か}いてあります。"
+      },
+      {
+       "sv": "Alla föremål i samlingen har inventarienummer.",
+       "ja": "コレクションのすべての{品|しな}に{登録番号|とうろくばんごう}があります。"
       }
+     ],
+     "collocations": [
+      "ge ett inventarienummer",
+      "föremålets inventarienummer"
      ],
      "explanation": {
       "sv": "Ett inventarienummer är som ett namn för ett föremål. Numret skrivs direkt på föremålet eller på en liten lapp, och samma nummer står i museets lista. Om man vet numret kan man hitta allt som museet vet om föremålet: var det kommer ifrån, hur gammalt det är och var det står.",
@@ -186,7 +251,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.katalogisera",
@@ -214,7 +283,15 @@
       {
        "sv": "Hon katalogiserar de nya föremålen varje fredag.",
        "ja": "{彼女|かのじょ}は{毎週|まいしゅう}{金曜日|きんようび}に{新|あたら}しい{品|しな}を{目録|もくろく}に{登録|とうろく}します。"
+      },
+      {
+       "sv": "Hela samlingen är nu katalogiserad.",
+       "ja": "コレクション{全体|ぜんたい}が{今|いま}では{目録|もくろく}に{登録|とうろく}されています。"
       }
+     ],
+     "collocations": [
+      "katalogisera samlingen",
+      "katalogisera böcker"
      ],
      "explanation": {
       "sv": "Att katalogisera betyder att man skriver ner fakta om varje sak och ordnar den i en lista eller ett system. På ett museum skriver man till exempel vad föremålet är, hur stort det är, vad det är gjort av och var det kommer ifrån. Bibliotek katalogiserar också sina böcker.",
@@ -233,7 +310,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.gallra",
@@ -261,7 +342,15 @@
       {
        "sv": "Museet gallrar bland de föremål som det har flera av.",
        "ja": "{博物館|はくぶつかん}は、{同|おな}じものがいくつもある{品|しな}を{整理|せいり}して{減|へ}らしています。"
+      },
+      {
+       "sv": "Arkivet gallrades, och bara de viktigaste papperen sparades.",
+       "ja": "{資料|しりょう}が{整理|せいり}され、{大切|たいせつ}な{書類|しょるい}だけが{残|のこ}されました。"
       }
+     ],
+     "collocations": [
+      "gallra i samlingen",
+      "gallra bland papperen"
      ],
      "labelSv": "ta bort onödigt",
      "explanation": {
@@ -311,7 +400,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   }
  ]
 }

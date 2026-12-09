@@ -1,11 +1,11 @@
 {
  "id": "m.foremals-funktion-och-proveniens",
- "contentVersion": 9,
+ "contentVersion": 12,
  "updatedAt": "2026-12-09",
  "titleSv": "Föremåls funktion och proveniens",
  "titleJa": "{品|しな}の{役割|やくわり}と{来歴|らいれき}",
- "descriptionSv": "Föremåls funktion och proveniens: funktion, avsedd, vardagsföremål, praktisk, bruksspår, slitage, lyxföremål, statussymbol, symbolisk, rituell, offergåva, ursprung, tillverkningsort, importvara, handelsväg, proveniens och ägare.",
- "descriptionJa": "{品|しな}の{役割|やくわり}と{来歴|らいれき}：{機能|きのう}、～{向|む}けの、{日用品|にちようひん}、{実用的|じつようてき}な、{使用痕|しようこん}、すり{減|へ}り、{贅沢品|ぜいたくひん}、ステータスシンボル、{象徴的|しょうちょうてき}な、{儀式|ぎしき}の、お{供|そな}え{物|もの}、{原産地|げんさんち}、{製造地|せいぞうち}、{輸入品|ゆにゅうひん}、{交易路|こうえきろ}、{来歴|らいれき}、{持|も}ち{主|ぬし}。",
+ "descriptionSv": "Lär dig hur forskare tar reda på vad ett föremål användes till och var det gjordes, och varför ett föremåls proveniens är viktig.",
+ "descriptionJa": "{研究者|けんきゅうしゃ}が、ある{品|しな}が{何|なに}に{使|つか}われ、どこで{作|つく}られたのかをどう{調|しら}べるか、そしてなぜ{来歴|らいれき}が{大切|たいせつ}なのかを{学|まな}びます。",
  "categoryId": "R04-A05-T03",
  "tags": [
   "historia",
@@ -163,10 +163,24 @@
    }
   ],
   "factSources": [
-   "Bruksspårsanalys (mikroslitageanalys) av verktyg görs i mikroskop och kan visa vilket material ett verktyg har använts på (Nationalencyklopedin, ”slitspårsanalys”).",
-   "Vapen och smycken offrades i sjöar och våtmarker under järnåldern, till exempel i Skedemosse på Öland (Nationalencyklopedin, ”offerfynd”, ”Skedemosse”).",
-   "Helgöbuddhan, en liten buddhafigur av brons, hittades vid utgrävningar på Helgö i Mälaren på 1950-talet och anses vara tillverkad i norra Indien eller nuvarande Pakistan omkring 500-talet e.Kr. (Historiska museet; Nationalencyklopedin, ”Helgö”). Exakt tillverkningsort och datering är osäkra.",
-   "Saki och Karin är en påhittad scen."
+   {
+    "text": "Bruksspårsanalys (mikroslitageanalys) av verktyg görs i mikroskop och kan visa vilket material ett verktyg har använts på.",
+    "source": "Nationalencyklopedin, slitspårsanalys",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vapen och smycken offrades i sjöar och våtmarker under järnåldern, till exempel i Skedemosse på Öland.",
+    "source": "Nationalencyklopedin, offerfynd, Skedemosse",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Helgöbuddhan, en liten buddhafigur av brons, hittades vid utgrävningar på Helgö i Mälaren på 1950-talet och anses vara tillverkad i norra Indien eller nuvarande Pakistan omkring 500-talet e.Kr. Exakt tillverkningsort och datering är osäkra.",
+    "source": "Historiska museet; Nationalencyklopedin, Helgö",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +191,6 @@
    "Vilka importvaror använder du varje dag?",
    "Tycker du att museer ska lämna tillbaka föremål till de länder de kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

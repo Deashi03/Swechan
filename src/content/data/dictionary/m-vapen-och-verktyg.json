@@ -24,7 +24,15 @@
       {
        "sv": "Han gjorde kniven vass på en slipsten.",
        "ja": "{彼|かれ}は{砥石|といし}でナイフを{研|と}ぎました。"
+      },
+      {
+       "sv": "På gården fanns en stor slipsten.",
+       "ja": "{農場|のうじょう}には{大|おお}きな{砥石|といし}がありました。"
       }
+     ],
+     "collocations": [
+      "slipa på en slipsten",
+      "en slipsten med hål"
      ],
      "explanation": {
       "sv": "En slipsten är en hård sten som man använder för att göra en egg vass. Man drar kniven fram och tillbaka mot stenen, ofta med lite vatten. Förr hade nästan varje gård en slipsten, och små slipstenar med ett hål kunde man bära i bältet.",
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skära-redskap",
@@ -65,7 +77,15 @@
       {
        "sv": "Förr skördade man säden med skära.",
        "ja": "{昔|むかし}は{鎌|かま}で{穀物|こくもつ}を{刈|か}り{取|と}りました。"
+      },
+      {
+       "sv": "Skäran har ett böjt blad av järn.",
+       "ja": "{鎌|かま}には{鉄|てつ}の{曲|ま}がった{刃|は}がついています。"
       }
+     ],
+     "collocations": [
+      "skörda med skära",
+      "en skära av järn"
      ],
      "labelSv": "redskap",
      "explanation": {
@@ -112,7 +132,15 @@
       {
        "sv": "Med eldstålet tände han elden på några sekunder.",
        "ja": "{彼|かれ}は{火打|ひう}ち{金|がね}で、{数秒|すうびょう}で{火|ひ}をつけました。"
+      },
+      {
+       "sv": "Han bar ett eldstål i bältet.",
+       "ja": "{彼|かれ}はベルトに{火打|ひう}ち{金|がね}をつけていました。"
       }
+     ],
+     "collocations": [
+      "eldstål och flinta",
+      "slå med eldstålet"
      ],
      "explanation": {
       "sv": "Ett eldstål är en liten bit hårt järn. Man slår det mot en vass sten, till exempel flinta, och då flyger små heta gnistor ut. Gnistorna får torrt gräs eller svamp att börja brinna. Innan det fanns tändstickor hade många ett eldstål i bältet.",
@@ -127,7 +155,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smida",
@@ -154,11 +186,20 @@
       {
        "sv": "Smeden smider en ny kniv.",
        "ja": "{鍛冶屋|かじや}が{新|あたら}しいナイフを{鍛|きた}えています。"
+      },
+      {
+       "sv": "Smeden smidde en yxa av järnet.",
+       "ja": "{鍛冶屋|かじや}はその{鉄|てつ}で{斧|おの}を{鍛|きた}えました。"
       }
      ],
+     "labelSv": "metall",
+     "collocations": [
+      "smida järn",
+      "smida ett svärd"
+     ],
      "explanation": {
-      "sv": "Att smida betyder att man värmer järn eller annan metall tills den blir röd och mjuk och sedan formar den med hammaren. Så gjorde smeden yxor, knivar, spikar och svärd. Man kan också säga att någon smider planer, alltså planerar något i hemlighet.",
-      "ja": "「smida」は、{鉄|てつ}などの{金属|きんぞく}を{赤|あか}くやわらかくなるまで{熱|ねっ}し、ハンマーで{形|かたち}を{作|つく}ることです。{鍛冶屋|かじや}はこうして{斧|おの}やナイフ、{釘|くぎ}、{剣|けん}を{作|つく}りました。「smida planer」は「ひそかに{計画|けいかく}を{練|ね}る」という{意味|いみ}です。"
+      "sv": "Att smida betyder att man värmer järn eller annan metall tills den blir röd och mjuk och sedan formar den med hammaren. Så gjorde smeden yxor, knivar, spikar och svärd.",
+      "ja": "「smida」は、{鉄|てつ}などの{金属|きんぞく}を{赤|あか}く{柔|やわ}らかくなるまで{熱|ねっ}し、ハンマーで{形|かたち}を{作|つく}ることです。{鍛冶屋|かじや}はこうして{斧|おの}やナイフ、{釘|くぎ}、{剣|けん}を{作|つく}りました。"
      },
      "frame": {
       "subject": "Smeden",
@@ -172,8 +213,38 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.smida.2",
+     "ja": "（{計画|けいかく}を）{練|ね}る",
+     "defSv": "Planera något, ofta i hemlighet.",
+     "defJa": "（ひそかに）{計画|けいかく}を{立|た}てる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "De smidde planer för framtiden.",
+       "ja": "{彼|かれ}らは{将来|しょうらい}の{計画|けいかく}を{練|ね}りました。"
+      }
+     ],
+     "labelSv": "planera",
+     "level": "C1",
+     "usageNote": {
+      "sv": "Används nästan bara i uttrycket smida planer.",
+      "ja": "「smida planer（{計画|けいかく}を{練|ね}る）」という{表現|ひょうげん}でほとんど{使|つか}います。"
+     },
+     "tags": [
+      "abstrakt"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.smida.1"
+   }
   },
   {
    "id": "e.städ",
@@ -199,7 +270,15 @@
       {
        "sv": "Hammaren slog mot städet.",
        "ja": "ハンマーが{金床|かなとこ}を{打|う}ちました。"
+      },
+      {
+       "sv": "Städet var tungt och svart.",
+       "ja": "{金床|かなとこ}は{重|おも}くて{黒|くろ}いものでした。"
       }
+     ],
+     "collocations": [
+      "smida på städet",
+      "hammare och städ"
      ],
      "explanation": {
       "sv": "Ett städ är smedens viktigaste redskap efter hammaren. Det är ett tungt och hårt block, ofta med en spets i ena änden. Smeden håller den varma metallen på städet med en tång och slår på den med hammaren.",
@@ -214,7 +293,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sköldbuckla",
@@ -240,7 +323,15 @@
       {
        "sv": "Av skölden fanns bara sköldbucklan kvar.",
        "ja": "{盾|たて}のうち、{中央|ちゅうおう}の{金具|かなぐ}だけが{残|のこ}っていました。"
+      },
+      {
+       "sv": "Sköldbucklan skyddade handen.",
+       "ja": "{盾|たて}の{中央|ちゅうおう}の{金具|かなぐ}が{手|て}を{守|まも}っていました。"
       }
+     ],
+     "collocations": [
+      "en sköldbuckla av järn",
+      "hitta en sköldbuckla"
      ],
      "explanation": {
       "sv": "En sköldbuckla är en rund och hög del av järn mitt på en sköld av trä. Bakom den håller man i skölden, så sköldbucklan skyddar handen. Träet i skölden försvinner i jorden, men sköldbucklan finns ofta kvar och visar att det har legat en sköld där.",
@@ -255,7 +346,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ringbrynja",
@@ -281,7 +376,15 @@
       {
        "sv": "Riddaren bar en tung ringbrynja.",
        "ja": "{騎士|きし}は{重|おも}い{鎖帷子|くさりかたびら}を{着|き}ていました。"
+      },
+      {
+       "sv": "En ringbrynja var mycket dyr.",
+       "ja": "{鎖帷子|くさりかたびら}はとても{高価|こうか}でした。"
       }
+     ],
+     "collocations": [
+      "bära ringbrynja",
+      "en tung ringbrynja"
      ],
      "explanation": {
       "sv": "En ringbrynja består av tusentals små ringar av järn som sitter ihop med varandra. Den är tung men går att röra sig i. Det tog mycket lång tid att göra en ringbrynja, så den var dyr, och bara rika krigare hade en.",
@@ -296,7 +399,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

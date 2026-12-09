@@ -8,7 +8,7 @@
  * Digits only; no words or letters, no brands, no pointing fingers. Abstract words are small symbolic
  * scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, glassOf, greyed } from './blindFix';
@@ -154,10 +154,10 @@ export const MUSEUM_MOTIFS: Record<string, Svg> = {
   'mus.magasin': all(rect(4, 4, 112, 108, '#cfd3d8', 3, null), rect(4, 100, 112, 12, '#9aa3ad', 0, null), ...[14, 50, 86].map((x) => all(rect(x, 14, 24, 86, 'none', 0, C.dark, 1.4), ...[34, 56, 78, 98].map((y) => line(`M${x} ${y} L${x + 24} ${y}`, C.dark, 1.6)),
     crate(x + 7, 34, 10, 10), crate(x + 18, 34, 8, 8), crate(x + 12, 56, 18, 12), vase(x + 7, 78, 0.4), crate(x + 17, 78, 10, 10), crate(x + 12, 98, 18, 14))), circle(60, 8, 3, C.yellow, C.ink, 1), path('M50 10 L70 10 L84 40 L36 40 Z', 'rgba(242,193,78,0.25)', null)),
   'mus.inventarienummer': all(room(), table(92), cupM(44, 92, 3.2), at(80, 62, 1, line('M-24 10 L-8 2', C.ink, 0.8), rect(-8, -8, 36, 16, C.white, 2, C.ink, 1.3), circle(-4, 0, 1.6, 'none', C.ink, 0.8), T(12, 3.4, '1987:12', 7.4, C.ink)), T(44, 84, '12', 6, C.ink), ring(90, 62, 21), ring(44, 82, 7)),
-  'mus.katalogisera': all(room(), table(80), monitor(78, 56, 40, 30, all(...[0, 1, 2, 3].map((r) => all(rect(61, 45 + r * 6, 5, 4, CLAY, 0.5, null), line(`M68 ${47 + r * 6} L94 ${47 + r * 6}`, C.grey, 1.2))), rect(60, 63, 36, 5, 'rgba(228,87,46,0.25)', 0.5, null))),
+  'mus.katalogisera': all(room(), table(80), monitor(78, 56, 40, 30, all(...[0, 1, 2, 3].map((r) => all(rect(61, 45 + r * 6, 5, 4, CLAY, 0.5, null), line(`M68 ${47 + r * 6} L94 ${47 + r * 6}`, C.grey, 1.2))), waPulse('mus-katalogisera', rect(60, 63, 36, 5, 'rgba(228,87,46,0.25)', 0.5, null)))),
     vase(30, 80, 0.8), at(36, 66, 1, rect(0, -3, 10, 6, C.white, 1, C.ink, 0.7), T(5, 1.6, '7', 4.4, C.ink)), rect(62, 78, 30, 4, C.grey2, 1, C.ink, 0.8), staff(104, 'calm', { h: 0.7, hairStyle: 'long' }), reach(104, 0.7, -1, 90, 78)),
   'mus.gallra': all(room(), rect(8, 40, 70, 3, WOOD, 1, C.ink, 1), ...[0, 1, 2, 3, 4].map((i) => (i === 2 ? cupM(18 + i * 13, 40, 1) : greyed(cupM(18 + i * 13, 40, 1)))), okC(44, 22, 5), ring(44, 34, 11),
-    crate(92, 100, 30, 22), cupM(86, 84, 0.8, C.grey2), cupM(98, 82, 0.8, C.grey2), arrow(74, 50, 90, 74, HL, 2.6), staff(40, 'calm', { h: 0.62 })),
+    crate(92, 100, 30, 22), waIn('mus-gallra', -14, -24, cupM(86, 84, 0.8, C.grey2), cupM(98, 82, 0.8, C.grey2)), arrow(74, 50, 90, 74, HL, 2.6), staff(40, 'calm', { h: 0.62 })),
   // 2334 Proveniens och ägande
   'mus.ägarhistorik': all(room(112, PAPER), painting(60, 22, 34, 24), line('M10 70 L110 70', C.ink, 1.6), ...[[18, '1820', C.red], [42, '1880', C.green], [94, '1960', C.denim]].map(([x, y, c]) => all(circle(x as number, 54, 7, C.skin, C.ink, 1.2), path(`M${(x as number) - 7} 52 C${(x as number) - 7} 44 ${(x as number) + 7} 44 ${(x as number) + 7} 52 C${(x as number) + 3} 49 ${(x as number) - 3} 49 ${(x as number) - 7} 52 Z`, C.hair, null), path(`M${(x as number) - 9} 66 C${(x as number) - 9} 60 ${(x as number) + 9} 60 ${(x as number) + 9} 66 Z`, c as string, C.ink, 1), circle(x as number, 70, 2.4, C.ink, null), T(x as number, 84, y as string, 7, C.ink))),
     dash('M54 70 L80 70', C.white, 3, '0'), dash('M54 70 L80 70', HL, 1.8, '2 3'), qm(67, 60, 12, HL), arrow(24, 96, 98, 96, C.grey, 2), line('M60 34 L60 40', C.grey, 1)),
@@ -193,7 +193,7 @@ export const MUSEUM_MOTIFS: Record<string, Svg> = {
     at(84, 22, 1.1, path('M-14 6 C-20 6 -20 -4 -13 -4 C-12 -12 -2 -14 2 -8 C6 -14 16 -10 14 -3 C20 -3 20 6 14 6 Z', C.white, C.ink, 1.3)), dash('M74 32 L66 50 M94 32 L104 66', C.denim, 1.4, '2 3'),
     monitor(64, 68, 40, 30, all(rect(48, 57, 10, 14, '#7a3b3b', 1, null), rect(60, 57, 10, 14, '#3b5a7a', 1, null), rect(72, 57, 8, 14, '#4a7a3b', 1, null), line('M48 76 L80 76', C.grey, 1))),
     at(104, 80, 1, rect(-8, -14, 16, 28, C.dark, 3, C.ink, 1.2), rect(-6, -11, 12, 20, SCREEN, 1, null), rect(-4, -8, 8, 12, '#7a3b3b', 1, null)), box(42, 10, 74, 98)),
-  'mus.skanna.2': all(room(), table(84), at(36, 78, 1, rect(-28, -6, 56, 12, C.grey2, 2, C.ink, 1.4), rect(-24, -9, 48, 4, 'rgba(255,255,255,0.7)', 1, C.ink, 1), rect(-14, -13, 24, 4, '#f4eedc', 0.5, C.ink, 0.8), line('M-26 -2 L26 -2', '#9be27a', 2.4)), line('M10 -2', C.ink, 1),
+  'mus.skanna.2': all(room(), table(84), at(36, 78, 1, rect(-28, -6, 56, 12, C.grey2, 2, C.ink, 1.4), rect(-24, -9, 48, 4, 'rgba(255,255,255,0.7)', 1, C.ink, 1), rect(-14, -13, 24, 4, '#f4eedc', 0.5, C.ink, 0.8), waPulse('mus-skanna', line('M-26 -2 L26 -2', '#9be27a', 2.4))), line('M10 -2', C.ink, 1),
     monitor(90, 50, 36, 28, all(rect(78, 42, 24, 16, '#f4eedc', 1, C.ink, 0.6), circle(86, 48, 2, C.skin, null), path('M82 56 C84 50 88 50 90 56 Z', C.orange, null))), arrow(60, 66, 74, 58, HL, 2.2), rect(23, 61, 26, 10, 'none', 2, HL, 2)),
   'mus.digitalisera': all(room(), table(90), vase(20, 90, 1.1), at(48, 66, 1, rect(-8, -6, 16, 12, C.dark, 2, C.ink, 1.2), circle(0, 0, 4, SCREEN, C.ink, 1), rect(-4, -9, 6, 3, C.dark, 1, null)), line('M48 72 L44 90 M48 72 L52 90', C.dark, 1.6),
     arrow(58, 60, 70, 60, HL, 2.4), monitor(92, 56, 38, 30, all(thumbV(92, 66, 1.4), ...[0, 1, 2].map((i) => rect(77, 46 + i * 5, 6, 3, C.grey, 0, null))))),
@@ -202,7 +202,7 @@ export const MUSEUM_MOTIFS: Record<string, Svg> = {
   'mus.sökbar': all(room(), greyed(...[[14, 104], [24, 100], [34, 104], [20, 94], [30, 92], [26, 86]].map(([x, y], i) => (i % 2 ? cupM(x!, y!, 0.6) : vase(x!, y!, 0.3))), qm(30, 72, 12, C.ink)),
     ...[0, 1, 2].map((r) => all(...[0, 1, 2, 3].map((c) => { const x = 52 + c * 17, y = 30 + r * 26; return all(r % 2 ? cupM(x, y, 0.7) : vase(x, y, 0.32), line(`M${x + 4} ${y - 6} L${x + 8} ${y - 9}`, C.ink, 0.6), rect(x + 7, y - 12, 7, 5, [C.yellow, C.mint, C.rose, C.lilac][(r + c) % 4]!, 1, C.ink, 0.7)); }))),
     at(98, 66, 1, circle(0, 0, 9, 'rgba(190,225,245,0.5)', C.ink, 2), line('M6 6 L13 13', C.dark, 3.4)), ring(94, 62, 6), sparkle(110, 50, 3)),
-  'mus.ladda-ner': all(room(), monitor(36, 40, 50, 36, all(painting(36, 38, 30, 20))), arrow(70, 30, 88, 54, HL, 2.6), at(92, 78, 1, rect(-14, -22, 28, 44, C.dark, 3, C.ink, 1.4), rect(-12, -18, 24, 32, SCREEN, 1, null), painting(0, -6, 18, 14), rect(-10, 10, 20, 3, C.white, 1, C.ink, 0.6), rect(-10, 10, 14, 3, GOOD, 1, null)),
+  'mus.ladda-ner': all(room(), monitor(36, 40, 50, 36, all(painting(36, 38, 30, 20))), arrow(70, 30, 88, 54, HL, 2.6), at(92, 78, 1, rect(-14, -22, 28, 44, C.dark, 3, C.ink, 1.4), rect(-12, -18, 24, 32, SCREEN, 1, null), waIn('mus-ladda-ner', -10, -14, painting(0, -6, 18, 14)), rect(-10, 10, 20, 3, C.white, 1, C.ink, 0.6), rect(-10, 10, 14, 3, GOOD, 1, null)),
     line('M84 92 L100 92', C.ink, 1), ring(92, 72, 24)),
   'mus.virtuell': all(rect(4, 4, 112, 108, '#e6ecf2', 3, null), dash('M10 20 L50 12 L50 60 L10 66 Z', C.purple, 1.4), dash('M70 12 L110 20 L110 66 L70 60 Z', C.purple, 1.4), at(30, 40, 1, painting(0, 0, 22, 16)), at(90, 40, 1, painting(0, 0, 22, 16)), dash('M52 100 L56 74 L64 74 L68 100', C.purple, 1.4), bust(60, 74, 0.6, '#e6e0f4'),
     fig(60, C.green, 'laugh', { hairStyle: 'short', h: 0.62 }), on(60, 0.62, rect(-12, -62, 24, 10, C.dark, 3, C.ink, 1.4), line('M-12 -57 L-14 -56 M12 -57 L14 -56', C.dark, 2)), ring(60, 57, 11)),
