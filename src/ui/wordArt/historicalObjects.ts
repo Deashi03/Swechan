@@ -7,7 +7,7 @@
  * robe. The thing the word names is in full colour and often marked with an orange ring; a grey copy is the
  * contrast. No words or letters (only digits), no brands, no pointing fingers, no religious symbols.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, drop, greyed } from './blindFix';
@@ -198,7 +198,7 @@ export const HISTORICAL_OBJECT_MOTIFS: Record<string, Svg> = {
   // ── 2323 Mynt och betalningsmedel ──
   'fyn.silvermynt': all(room('#2f3a52'), coinBig(54, 56, 26), coinS(96, 30, 9), coinS(98, 82, 10), coinS(24, 98, 8), coinStack(20, 40, 5), shine(40, 38, 5), shine(102, 76, 3)),
   'fyn.prägla.2': all(room(), rect(30, 86, 30, 26, IRON, 2, C.ink, 1.6), rect(36, 78, 18, 8, '#7a808a', 1, C.ink, 1.3), ellipse(45, 76, 9, 2.6, SILVER, C.ink, 1.2), rect(39, 52, 12, 22, '#7a808a', 1, C.ink, 1.3),
-    hammer(58, 42, 1, -70), sparks(45, 76), arrow(68, 84, 80, 84, HL, 2.4), coinBig(98, 84, 13), ground),
+    waIn('fyn-prägla', 0, -8, hammer(58, 42, 1, -70)), waPulse('fyn-prägla-g', sparks(45, 76)), arrow(68, 84, 80, 84, HL, 2.4), coinBig(98, 84, 13), ground),
   'fyn.myntverk': all(room('#efe6d6'), rect(46, 12, 28, 16, '#bfe3f5', 1, C.ink, 1.4), line('M60 12 L60 28', C.ink, 1), fig(24, C.denim, 'calm', { h: 0.84 }), rect(34, 92, 14, 20, IRON, 1, C.ink, 1.3), ellipse(41, 92, 4, 1.4, SILVER, C.ink, 0.8), reach(24, 0.84, 1, 40, 66), hammer(42, 62, 0.55, -50),
     fig(96, C.green, 'calm', { h: 0.84 }), rect(72, 92, 14, 20, IRON, 1, C.ink, 1.3), ellipse(79, 92, 4, 1.4, SILVER, C.ink, 0.8), reach(96, 0.84, -1, 80, 66), hammer(78, 62, 0.55, 50), coinStack(60, 108, 7), coinS(54, 74, 4), coinS(66, 70, 4), coinS(60, 60, 4)),
   'fyn.betalningsmedel': all(room(), coinS(22, 30, 9), rect(38, 22, 26, 15, '#9fcf9a', 2, C.ink, 1.3), circle(51, 29.5, 4, 'none', '#4f8f4a', 1), rect(12, 54, 24, 15, C.navy, 2, C.ink, 1.3), rect(14, 58, 20, 3, C.dark, 0, null), hackPieces(52, 62),
@@ -211,7 +211,7 @@ export const HISTORICAL_OBJECT_MOTIFS: Record<string, Svg> = {
   'fyn.silverskatt': all(rect(4, 4, 112, 108, '#dfeef6', 3, null), soil(36), path('M30 36 C30 72 94 72 94 36', SOIL2, C.ink, 1.4), rot(52, 64, -60, 1.3, path('M-9 -28 L9 -28 L8 -22 C17 -18 18 -4 9 0 L-9 0 C-18 -4 -17 -18 -8 -22 Z', CLAY, C.ink, 1.4)),
     ...[[70, 74], [78, 80], [64, 82], [86, 72], [74, 88], [90, 84]].map(([x, y]) => coinS(x!, y!, 4.6)), twistRing(80, 60, 7, 3.4, SILVER, SILVER2, 2.4), shine(76, 68, 4), shine(94, 78, 3), sparkle(60, 20, 4, GOLD), sparkle(80, 16, 3, GOLD)),
   'fyn.gräva-ner': all(rect(4, 4, 112, 82, '#2f3a62', 3, null), circle(98, 20, 7, '#fff2c0', null), soil(86), path('M58 86 C58 104 90 104 90 86', '#3e2a1a', C.ink, 1.4),
-    fig(34, C.brown, 'calm'), reach(34, 1, 1, 52, 60), line('M52 60 L70 96', WOOD, 3), path('M66 92 L78 95 L73 106 L64 102 Z', IRON, C.ink, 1.2), pot(102, 86, 0.6), arrow(96, 62, 80, 82, HL, 2.2)),
+    fig(34, C.brown, 'calm'), reach(34, 1, 1, 52, 60), line('M52 60 L70 96', WOOD, 3), path('M66 92 L78 95 L73 106 L64 102 Z', IRON, C.ink, 1.2), waIn('fyn-gräva-ner', 6, -10, pot(102, 86, 0.6)), arrow(96, 62, 80, 82, HL, 2.2)),
   'fyn.myntfynd': all(rect(4, 4, 112, 108, '#dfeef6', 3, null), soil(46), coinS(58, 80, 10, '#c9cfa8', SILVER2), ringMark(58, 80, 16), rot(86, 62, 40, 1, rect(-3, -18, 6, 18, WOOD, 1, C.ink, 1.2), rect(-5, 0, 10, 8, '#e8d8a8', 1, C.ink, 1.2)),
     line('M24 46 L24 76', C.ink, 1.6), path('M24 50 L40 55 L24 60 Z', C.yellow, C.ink, 1), num(30, 58, '1', 7), glass(30, 92, 9)),
   'fyn.falskmyntare': all(rect(4, 4, 112, 108, '#2f3550', 3, null), circle(60, 16, 6, 'rgba(242,193,78,0.5)', null), fig(34, C.dark, 'angry'), table(84), reach(34, 1, 1, 54, 74), rect(48, 76, 18, 8, '#8a8f99', 1, C.ink, 1.2), coinS(57, 72, 3.4),
