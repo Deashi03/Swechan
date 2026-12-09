@@ -8,7 +8,7 @@
  * letters, no real flags or brands, no pointing fingers. Abstract words are small symbolic scenes with a grey
  * reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -257,7 +257,7 @@ export const EAST_ASIAN_HISTORY_MOTIFS: Record<string, Svg> = {
   'ostas.sköldpaddsskepp': all(bg(), sea(76), waves(8, 112, 84), waves(12, 112, 96), waves(6, 112, 106), turtleShip(56, 86, 1.25), cloud(22, 24, 0.7), cloud(96, 20, 0.6)),
   // 2417 Modern östasiatisk historia
   'ostas.annektera': all(sea(4), path('M4 40 C30 30 60 34 84 30 L84 112 L4 112 Z', '#d98a6a', C.ink, 1.4), path('M84 30 C96 28 108 34 116 30 L116 112 L84 112 Z', '#d98a6a', C.ink, 1.4), dash('M84 30 L84 112', C.ink, 1.4, '3 3'),
-    arrow(54, 70, 100, 70, HL, 3), greyed(at(100, 18, 1, rect(-14, -8, 28, 16, '#a8c98a', 2, C.ink, 1), rect(-30, -8, 14, 16, '#d98a6a', 2, C.ink, 1), line('M-16 -8 L-16 8', C.ink, 1.4))), arrow(78, 18, 86, 18, C.grey, 1.6)),
+    waIn('a06-annektera', -14, 0, arrow(54, 70, 100, 70, HL, 3)), greyed(at(100, 18, 1, rect(-14, -8, 28, 16, '#a8c98a', 2, C.ink, 1), rect(-30, -8, 14, 16, '#d98a6a', 2, C.ink, 1), line('M-16 -8 L-16 8', C.ink, 1.4))), arrow(78, 18, 86, 18, C.grey, 1.6)),
   'ostas.kolonialstyre': all(bg(), field(92, '#d9c08a'), at(62, 92, 1, rect(-34, -34, 68, 34, '#efe6d2', 0, C.ink, 1.4), path('M-40 -34 L0 -50 L40 -34 Z', '#c9b48a', C.ink, 1.4), ...[-26, -14, 14, 26].map((d) => rect(d - 2.4, -32, 4.8, 30, '#d9cbb0', 0, C.ink, 0.9)), rect(-8, -22, 16, 22, '#5a4a3a', 0, C.ink, 1)),
     flagGen(62, 42, 30, '#3f6fb5', C.white), stand(62, 92, 0.34, fig(60, C.dark, 'calm', { bottom: C.dark }), on(60, 1, path('M-11 -62 L11 -62 L9 -70 L-9 -70 Z', C.black, C.ink, 1))),
     ...[[16, 112], [30, 112], [94, 112], [108, 112]].map(([x, y]) => stand(x!, y!, 0.3, fig(60, '#7a8a6a', 'frown'))), at(14, 40, 0.6, line('M0 0 L0 -26', '#7a5a3a', 3), path('M0 -26 C-10 -30 -14 -24 -16 -20 M0 -26 C10 -30 14 -24 16 -20 M0 -26 C-4 -36 4 -36 6 -32', 'none', '#4f9d3a', 3)),
@@ -277,5 +277,5 @@ export const EAST_ASIAN_HISTORY_MOTIFS: Record<string, Svg> = {
   'ostas.höghastighetståg': all(bg(), path('M60 66 L84 30 L108 66 Z', '#8fa4c0', C.ink, 1.3), path('M77 40 L84 30 L91 40 L87 38 L84 41 L80 38 Z', C.white, null), field(80, '#9ccc7a'), rect(4, 84, 112, 6, C.grey, 0, C.ink, 1), line('M4 90 L116 90', C.dark, 1.6),
     shinkansen(54, 84, 0.95), line('M4 64 L22 64 M8 70 L24 70 M2 76 L18 76', C.grey, 1.6)),
   'ostas.demokratisering': all(bg('#f3ece2'), greyed(stand(24, 112, 0.56, soldier(60, C.grey, 'angry')), at(24, 30, 0.8, path('M-6 -4 L-6 -12 C-6 -20 6 -20 6 -12 L6 -4', 'none', C.ink, 2), rect(-9, -4, 18, 14, C.grey, 2, C.ink, 1.2))),
-    arrow(42, 70, 60, 70, HL, 3), ballotBox(90, 100, 1.2), stand(74, 112, 0.5, fig(60, '#ef8a3c', 'smile', { hairStyle: 'long' })), reach(74, 0.5, 1, 86, 68), stand(108, 112, 0.5, fig(60, '#4f9d69', 'smile')), sparkle(90, 50, 3)),
+    waIn('a06-demokratisering', -10, 0, arrow(42, 70, 60, 70, HL, 3)), ballotBox(90, 100, 1.2), stand(74, 112, 0.5, fig(60, '#ef8a3c', 'smile', { hairStyle: 'long' })), reach(74, 0.5, 1, 86, 68), stand(108, 112, 0.5, fig(60, '#4f9d69', 'smile')), sparkle(90, 50, 3)),
 };
