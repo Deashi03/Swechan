@@ -5,15 +5,7 @@
  * (verb och substantiv, rätt och fel). Orange visar det ordet betyder, grått det som ordet inte är.
  * Bara siffror, tecken och symboler; inga ord.
  */
-<<<<<<< HEAD
-<<<<<<< HEAD
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, type Svg } from './kit';
-=======
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, type Svg } from './kit';
->>>>>>> 953d0198
-=======
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waIn, waPulse, type Svg } from './kit';
->>>>>>> 864f1b59
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waGrow, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart, cloud, globe, thought, bubble } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
