@@ -1,11 +1,11 @@
 {
  "id": "m.dricksvatten-och-avlopp",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Dricksvatten och avlopp",
  "titleJa": "{飲料水|いんりょうすい}と{下水|げすい}",
- "descriptionSv": "Dricksvatten och avlopp: dricksvatten, kranvatten, rena, grundvatten, vattenverk, vattenledning, ledningsnät, vattenmätare, vattenläcka, vattenavstängning, kokningsrekommendation, avlopp, reningsverk, dagvatten, vattenbrist och bevattningsförbud.",
- "descriptionJa": "{飲料水|いんりょうすい}と{下水|げすい}：{飲料水|いんりょうすい}、{水道水|すいどうすい}、{浄化|じょうか}する、{地下水|ちかすい}、{浄水場|じょうすいじょう}、{水道管|すいどうかん}、{配管網|はいかんもう}、{水道|すいどう}メーター、{漏水|ろうすい}、{断水|だんすい}、{煮沸勧告|しゃふつかんこく}、{排水|はいすい}、{下水処理場|げすいしょりじょう}、{雨水|あまみず}、{水不足|みずぶそく}、{散水禁止|さんすいきんし}。",
+ "descriptionSv": "Lär dig hur dricksvattnet kommer till kranen och hur avloppsvattnet renas, och vad man gör vid en vattenavstängning, en kokningsrekommendation eller ett bevattningsförbud.",
+ "descriptionJa": "{飲|の}み{水|みず}がどのように{蛇口|じゃぐち}まで{届|とど}き、{下水|げすい}がどのように{浄化|じょうか}されるのかを{学|まな}びます。{断水|だんすい}、{煮沸勧告|しゃふつかんこく}、{散水禁止|さんすいきんし}のときにどうすればいいかもわかるようになります。",
  "categoryId": "R03-A05-T03",
  "tags": [
   "samhällsservice",
@@ -158,7 +158,30 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Ungefär hälften av det kommunala dricksvattnet i Sverige kommer från grundvatten och hälften från ytvatten (sjöar och vattendrag).",
+    "source": "Svenskt Vatten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Uppsalas dricksvatten är grundvatten från Uppsalaåsen.",
+    "source": "Uppsala Vatten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vid en kokningsrekommendation ska vatten som man dricker eller lagar mat med kokas upp; man kan duscha och tvätta som vanligt.",
+    "source": "Livsmedelsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dagvatten leds ofta orenat direkt ut i sjöar och vattendrag.",
+    "source": "Svenskt Vatten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -169,5 +192,6 @@
    "Vad gör man när det är vattenbrist där du kommer ifrån?",
    "Vad får man inte spola ner i toaletten?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -26,6 +26,7 @@
        "ja": "{石器時代|せっきじだい}には、{人々|ひとびと}は{狩|か}りと{漁|りょう}で{暮|く}らしていました。"
       }
      ],
+     "labelSv": "tid i historien",
      "usageNote": {
       "sv": "Man säger nästan alltid stenåldern, i bestämd form. Den senare delen, när jordbruket kom, kallas bondestenåldern.",
       "ja": "ほとんどいつも{既知形|きちけい}の「stenåldern」で{使|つか}います。{農業|のうぎょう}が{始|はじ}まった{後|あと}の{時代|じだい}は「bondestenåldern（{新石器時代|しんせっきじだい}）」と{呼|よ}ばれます。"
@@ -37,8 +38,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.stenålder.2",
+     "ja": "（{比喩的|ひゆてき}に）{大昔|おおむかし}、{時代遅|じだいおく}れ",
+     "defSv": "En tid som känns mycket gammal, när man pratar om saker som inte är moderna.",
+     "defJa": "{現代的|げんだいてき}でないものについて{言|い}うときの、とても{古|ふる}く{感|かん}じられる{時代|じだい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Pappas gamla telefon är från stenåldern.",
+       "ja": "{父|ちち}の{古|ふる}い{電話|でんわ}は{大昔|おおむかし}のものです。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.flinta",
@@ -74,7 +97,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.yxa",
@@ -110,7 +137,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skaft",
@@ -136,8 +167,13 @@
       {
        "sv": "Yxan hade ett skaft av trä.",
        "ja": "その{斧|おの}には{木|き}の{柄|え}がついていました。"
+      },
+      {
+       "sv": "Skaftet på hammaren gick av när han slog för hårt.",
+       "ja": "{強|つよ}くたたきすぎて、ハンマーの{柄|え}が{折|お}れました。"
       }
      ],
+     "labelSv": "redskap",
      "explanation": {
       "sv": "Skaftet är den del av ett redskap som man håller i, till exempel på en yxa, en hammare, en kniv eller en sked. På stenåldern band man fast en vass sten på ett skaft av trä. Då kunde man slå hårdare.",
       "ja": "「skaft」は、{斧|おの}、ハンマー、ナイフ、スプーンなどの{道具|どうぐ}の、{手|て}で{持|も}つ{部分|ぶぶん}です。{石器時代|せっきじだい}には、{鋭|するど}い{石|いし}を{木|き}の{柄|え}にしばりつけました。そうすると、より{強|つよ}くたたくことができました。"
@@ -148,12 +184,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett skaft av trä",
+      "yxans skaft",
+      "ett långt skaft"
+     ]
+    },
+    {
+     "id": "s.skaft.2",
+     "ja": "（ブーツの）{筒|つつ}",
+     "defSv": "Den del av en stövel som sitter runt benet.",
+     "defJa": "ブーツの、{足|あし}のまわりをおおう{部分|ぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Stövlarna har höga skaft.",
+       "ja": "そのブーツは{筒|つつ}が{長|なが}いです。"
+      }
+     ],
+     "labelSv": "stövel",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-19",
+    "date": "2026-12-02",
     "coreSense": "s.skaft.1"
    }
   },
@@ -231,7 +290,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-11-22"
+    "date": "2026-12-02"
    }
   },
   {
@@ -268,7 +327,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.harpun",
@@ -294,6 +357,10 @@
       {
        "sv": "Fiskaren kastade harpunen i vattnet.",
        "ja": "{漁師|りょうし}は{水|みず}の{中|なか}に{銛|もり}を{投|な}げました。"
+      },
+      {
+       "sv": "På stenåldern fiskade man med harpuner av ben.",
+       "ja": "{石器時代|せっきじだい}には、{骨|ほね}の{銛|もり}で{魚|さかな}をとりました。"
       }
      ],
      "explanation": {
@@ -306,9 +373,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kasta en harpun",
+      "en harpun av ben",
+      "jaga säl med harpun"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.horn",
@@ -336,6 +412,7 @@
        "ja": "{彼|かれ}らは{角|つの}でくしを{作|つく}りました。"
       }
      ],
+     "labelSv": "på djur",
      "tags": [
       "historia",
       "förhistoria"
@@ -343,8 +420,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.horn.2",
+     "ja": "ホルン、{角笛|つのぶえ}",
+     "defSv": "Något som man blåser i för att få ett högt ljud.",
+     "defJa": "{息|いき}を{吹|ふ}きこんで{大|おお}きな{音|おと}を{出|だ}すもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Någon blåste i ett horn långt borta.",
+       "ja": "{遠|とお}くで{誰|だれ}かが{角笛|つのぶえ}を{吹|ふ}きました。"
+      }
+     ],
+     "labelSv": "instrument",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stockbåt",
@@ -370,6 +469,10 @@
       {
        "sv": "De tog sig över sjön i en stockbåt.",
        "ja": "{彼|かれ}らは{丸木舟|まるきぶね}で{湖|みずうみ}を{渡|わた}りました。"
+      },
+      {
+       "sv": "I mossen hittade man en stockbåt som var flera tusen år gammal.",
+       "ja": "{沼地|ぬまち}から、{数千年前|すうせんねんまえ}の{丸木舟|まるきぶね}が{見|み}つかりました。"
       }
      ],
      "explanation": {
@@ -382,9 +485,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "paddla en stockbåt",
+      "en stockbåt av ek",
+      "hitta en stockbåt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lerkärl",
@@ -410,6 +522,10 @@
       {
        "sv": "Bönderna förvarade säd i stora lerkärl.",
        "ja": "{農民|のうみん}たちは{大|おお}きな{土器|どき}に{穀物|こくもつ}を{保存|ほぞん}しました。"
+      },
+      {
+       "sv": "I jorden hittade man bitar av ett gammalt lerkärl.",
+       "ja": "{土|つち}の{中|なか}から{古|ふる}い{土器|どき}のかけらが{見|み}つかりました。"
       }
      ],
      "explanation": {
@@ -422,9 +538,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett lerkärl med mat",
+      "bitar av lerkärl",
+      "göra lerkärl"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -24,8 +24,13 @@
       {
        "sv": "Folket var rädda för stadens tyrann.",
        "ja": "{人々|ひとびと}は{町|まち}の{暴君|ぼうくん}を{恐|おそ}れていました。"
+      },
+      {
+       "sv": "Till slut jagade folket bort tyrannen.",
+       "ja": "ついに{人々|ひとびと}は{暴君|ぼうくん}を{追|お}い{出|だ}しました。"
       }
      ],
+     "labelSv": "härskare",
      "explanation": {
       "sv": "I det gamla Grekland var en tyrann en man som hade tagit makten i en stad på egen hand, ofta med hjälp av soldater. Alla tyranner var inte dåliga ledare; en del var populära. I dag betyder tyrann en ledare som är mycket hård och elak, och man kan också säga om en person som bestämmer över alla hemma att han eller hon är en tyrann.",
       "ja": "{古代|こだい}ギリシャの「tyrann（{僭主|せんしゅ}）」は、{兵士|へいし}の{力|ちから}などを{借|か}りて、{自分|じぶん}の{力|ちから}で{都市|とし}の{権力|けんりょく}を{奪|うば}った{男|おとこ}のことでした。すべての{僭主|せんしゅ}が{悪人|あくにん}だったわけではなく、{人気|にんき}のある{人|ひと}もいました。{今|いま}では「tyrann」は{残酷|ざんこく}で{厳|きび}しい{支配者|しはいしゃ}を{意味|いみ}し、{家|いえ}で{何|なん}でも{自分|じぶん}で{決|き}めてしまう{人|ひと}のことを{言|い}うこともあります。"
@@ -37,9 +42,35 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "styras av en tyrann",
+      "störta en tyrann"
+     ]
+    },
+    {
+     "id": "s.tyrann.2",
+     "ja": "{暴君|ぼうくん}（のような{人|ひと}）",
+     "defSv": "En person som är elak och vill bestämma över alla andra, till exempel hemma eller på jobbet.",
+     "defJa": "{意地悪|いじわる}で、{家|いえ}や{職場|しょくば}などで{周|まわ}りの{人|ひと}をみな{支配|しはい}しようとする{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hans chef var en riktig tyrann.",
+       "ja": "{彼|かれ}の{上司|じょうし}は{本当|ほんとう}の{暴君|ぼうくん}でした。"
+      }
+     ],
+     "labelSv": "elak person",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.slav",
@@ -67,6 +98,7 @@
        "ja": "アテネにはたくさんの{奴隷|どれい}がいました。"
       }
      ],
+     "labelSv": "ofri människa",
      "tags": [
       "historia",
       "antiken",
@@ -75,8 +107,59 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.slav.2",
+     "ja": "（{何|なに}かの）とりこ",
+     "defSv": "En person som inte kan låta bli något, till exempel mobilen.",
+     "defJa": "スマートフォンなど、{何|なに}かをやめられない{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han är slav under sin mobil.",
+       "ja": "{彼|かれ}はスマホのとりこです。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "collocations": [
+      "vara slav under något"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
+    },
+    {
+     "id": "s.slav.3",
+     "ja": "スラブ{人|じん}",
+     "defSv": "En person som tillhör en stor grupp av folk i östra Europa.",
+     "defJa": "{東|ひがし}ヨーロッパの{大|おお}きな{民族|みんぞく}グループに{属|ぞく}する{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Slaverna bor främst i östra Europa.",
+       "ja": "スラブ{人|じん}は{主|おも}に{東|ひがし}ヨーロッパに{住|す}んでいます。"
+      }
+     ],
+     "labelSv": "folk",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "inflection": {
+      "kind": "noun",
+      "gender": "en",
+      "indefSg": "slav",
+      "defSg": "slaven",
+      "indefPl": "slaver",
+      "defPl": "slaverna"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.folkstyre",
@@ -102,6 +185,10 @@
       {
        "sv": "Demokrati betyder folkstyre.",
        "ja": "「デモクラシー」は{民衆|みんしゅう}による{政治|せいじ}という{意味|いみ}です。"
+      },
+      {
+       "sv": "Folkstyret i Aten började omkring år 508 före Kristus.",
+       "ja": "アテネの{民主政|みんしゅせい}は{紀元前|きげんぜん}508{年|ねん}ごろに{始|はじ}まりました。"
       }
      ],
      "explanation": {
@@ -121,9 +208,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett land med folkstyre",
+      "folkstyrets idé"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.direkt-demokrati",
@@ -149,6 +244,10 @@
       {
        "sv": "Aten hade en direkt demokrati.",
        "ja": "アテネは{直接民主制|ちょくせつみんしゅせい}でした。"
+      },
+      {
+       "sv": "I en direkt demokrati röstar medborgarna själva om lagarna.",
+       "ja": "{直接民主制|ちょくせつみんしゅせい}では、{市民|しみん}が{自分|じぶん}たちで{法律|ほうりつ}に{投票|とうひょう}します。"
       }
      ],
      "explanation": {
@@ -162,9 +261,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "införa direkt demokrati",
+      "direkt och representativ demokrati"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.folkförsamling",
@@ -190,6 +297,10 @@
       {
        "sv": "Folkförsamlingen röstade om kriget.",
        "ja": "{民会|みんかい}は{戦争|せんそう}について{投票|とうひょう}しました。"
+      },
+      {
+       "sv": "I folkförsamlingen fick alla medborgare tala.",
+       "ja": "{民会|みんかい}では、すべての{市民|しみん}が{発言|はつげん}できました。"
       }
      ],
      "explanation": {
@@ -203,9 +314,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tala inför folkförsamlingen",
+      "folkförsamlingen röstade"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.talare",
@@ -242,7 +361,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ämbete",
@@ -268,6 +391,10 @@
       {
        "sv": "Hon fick ett högt ämbete.",
        "ja": "{彼女|かのじょ}は{高|たか}い{官職|かんしょく}に{就|つ}きました。"
+      },
+      {
+       "sv": "Domaren lämnade sitt ämbete efter tjugo år.",
+       "ja": "その{裁判官|さいばんかん}は20{年後|ねんご}に{職|しょく}を{退|しりぞ}きました。"
       }
      ],
      "explanation": {
@@ -281,9 +408,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett offentligt ämbete",
+      "få ett ämbete",
+      "lämna sitt ämbete"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lotta",
@@ -310,6 +446,10 @@
       {
        "sv": "Vi lottade om vem som skulle börja.",
        "ja": "{誰|だれ}から{始|はじ}めるか、くじで{決|き}めました。"
+      },
+      {
+       "sv": "Platserna lottades bland alla som ville vara med.",
+       "ja": "{席|せき}は、{参加|さんか}したい{人|ひと}{全員|ぜんいん}の{中|なか}からくじで{決|き}められました。"
       }
      ],
      "explanation": {
@@ -326,9 +466,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "lotta om något",
+      "lotta ut ett pris"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landsförvisa",
@@ -356,6 +504,10 @@
       {
        "sv": "Kungen landsförvisade sina fiender.",
        "ja": "{王|おう}は{敵|てき}を{国外|こくがい}に{追放|ついほう}しました。"
+      },
+      {
+       "sv": "Politikern blev landsförvisad i tio år.",
+       "ja": "その{政治家|せいじか}は{十年間|じゅうねんかん}{国外|こくがい}に{追放|ついほう}されました。"
       }
      ],
      "explanation": {
@@ -373,9 +525,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "landsförvisa någon",
+      "bli landsförvisad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lerskärva",
@@ -401,6 +561,10 @@
       {
        "sv": "Han skrev ett namn på en lerskärva.",
        "ja": "{彼|かれ}は{陶片|とうへん}に{名前|なまえ}を{書|か}きました。"
+      },
+      {
+       "sv": "Man har hittat många lerskärvor med namn på politiker.",
+       "ja": "{政治家|せいじか}の{名前|なまえ}が{書|か}かれた{陶片|とうへん}がたくさん{見|み}つかっています。"
       }
      ],
      "explanation": {
@@ -414,9 +578,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skriva på en lerskärva",
+      "en lerskärva med ett namn"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

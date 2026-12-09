@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kalla-till-möte",
@@ -61,12 +65,21 @@
       {
        "sv": "Chefen kallade till möte på fredag.",
        "ja": "{上司|じょうし}は{金曜日|きんようび}に{会議|かいぎ}を{招集|しょうしゅう}しました。"
+      },
+      {
+       "sv": "Ordföranden kallade alla medlemmar till ett extra möte.",
+       "ja": "{議長|ぎちょう}は、{全会員|ぜんかいいん}を{臨時|りんじ}の{会議|かいぎ}に{招集|しょうしゅう}しました。"
       }
      ],
      "explanation": {
       "sv": "Att kalla till möte betyder att man bjuder in en grupp till ett möte och berättar när och var det ska vara. Det är ofta chefen eller ordföranden som kallar till möte. Inbjudan heter kallelse, och i den står ofta dagordningen.",
       "ja": "「kalla till möte」は、{会議|かいぎ}がいつどこであるかを{知|し}らせて、グループを{会議|かいぎ}に{呼|よ}ぶことです。{上司|じょうし}や{議長|ぎちょう}がすることが{多|おお}いです。その{知|し}らせは「kallelse（{招集状|しょうしゅうじょう}）」といい、たいてい{議題|ぎだい}も{書|か}かれています。"
      },
+     "collocations": [
+      "kalla till möte",
+      "kalla personalen till möte",
+      "kalla till ett extra möte"
+     ],
      "frame": {
       "subject": "Chefen"
      },
@@ -78,7 +91,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.mötesrum",
@@ -114,7 +131,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.arbetsplatsträff",
@@ -140,12 +161,21 @@
       {
        "sv": "På arbetsplatsträffen pratade vi om det nya schemat.",
        "ja": "{職場|しょくば}ミーティングで、{新|あたら}しいシフト{表|ひょう}について{話|はな}し{合|あ}いました。"
+      },
+      {
+       "sv": "Ta upp frågan på nästa APT!",
+       "ja": "その{問題|もんだい}は、{次|つぎ}の{職場|しょくば}ミーティングで{出|だ}してください。"
       }
      ],
      "explanation": {
       "sv": "En arbetsplatsträff är ett möte där chefen och personalen träffas, ofta en gång i månaden. Där får alla information och kan ta upp frågor om arbetet, till exempel scheman, förändringar och hur man mår på jobbet. Ordet förkortas ofta APT, och man säger: Vi har APT på torsdag.",
       "ja": "「arbetsplatsträff」は、{上司|じょうし}と{職員|しょくいん}が、たいてい{月|つき}に{一回|いっかい}{集|あつ}まる{会議|かいぎ}です。みんなが{情報|じょうほう}を{受|う}け{取|と}り、シフト、{変更|へんこう}、{職場|しょくば}での{体調|たいちょう}など、{仕事|しごと}についての{問題|もんだい}を{出|だ}すことができます。よく「APT」と{略|りゃく}され、「Vi har APT på torsdag（{木曜日|もくようび}にAPTがある）」のように{言|い}います。"
      },
+     "collocations": [
+      "ha arbetsplatsträff",
+      "ta upp något på arbetsplatsträffen",
+      "APT"
+     ],
      "tags": [
       "arbete",
       "möten"
@@ -154,7 +184,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.veckomöte",
@@ -182,6 +216,10 @@
        "ja": "{毎週月曜日|まいしゅうげつようび}の{九時|くじ}に{週例会議|しゅうれいかいぎ}があります。"
       }
      ],
+     "explanation": {
+      "sv": "Ett veckomöte är ett möte som samma grupp har varje vecka, ofta samma dag och tid. Där planerar man veckan och tar upp frågor.",
+      "ja": "「veckomöte」は、{同|おな}じグループが{毎週|まいしゅう}、たいてい{同|おな}じ{曜日|ようび}と{時間|じかん}に{開|ひら}く{会議|かいぎ}です。{一週間|いっしゅうかん}の{計画|けいかく}を{立|た}て、{問題|もんだい}を{話|はな}し{合|あ}います。"
+     },
      "tags": [
       "arbete",
       "möten"
@@ -190,7 +228,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avstämning",
@@ -216,21 +258,65 @@
       {
        "sv": "Vi har en kort avstämning varje morgon.",
        "ja": "{毎朝|まいあさ}、{短|みじか}い{確認|かくにん}の{打|う}ち{合|あ}わせがあります。"
+      },
+      {
+       "sv": "Ska vi ta en snabb avstämning efter lunch?",
+       "ja": "{昼食|ちゅうしょく}の{後|あと}に、さっと{確認|かくにん}の{打|う}ち{合|あ}わせをしましょうか。"
       }
      ],
+     "labelSv": "möte",
      "explanation": {
       "sv": "En avstämning är ett kort möte eller samtal där man ser hur arbetet går. Man berättar vad man har gjort, vad som är kvar och om det finns problem. Det är vanligt på svenska arbetsplatser att ha en snabb avstämning på morgonen eller innan ett stort projekt börjar.",
       "ja": "「avstämning」は、{仕事|しごと}の{進|すす}み{具合|ぐあい}を{確|たし}かめる{短|みじか}い{会議|かいぎ}や{話|はな}し{合|あ}いです。{何|なに}をしたか、{何|なに}が{残|のこ}っているか、{問題|もんだい}はあるかを{話|はな}します。スウェーデンの{職場|しょくば}では、{朝|あさ}や{大|おお}きなプロジェクトの{前|まえ}に{短|みじか}い{確認|かくにん}をすることがよくあります。"
      },
+     "collocations": [
+      "ha en avstämning",
+      "en snabb avstämning",
+      "stämma av"
+     ],
      "tags": [
       "arbete",
       "möten"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.avstämning.2",
+     "ja": "（{数字|すうじ}や{口座|こうざ}の）{照合|しょうごう}",
+     "defSv": "När man kontrollerar att siffror stämmer, till exempel i ett konto.",
+     "defJa": "{口座|こうざ}などの{数字|すうじ}が{合|あ}っているかを{確|たし}かめること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Varje månad gör ekonomen en avstämning av kontot.",
+       "ja": "{毎月|まいつき}、{経理|けいり}の{担当者|たんとうしゃ}が{口座|こうざ}の{照合|しょうごう}をします。"
+      },
+      {
+       "sv": "Vid avstämningen fattades 200 kronor i kassan.",
+       "ja": "{照合|しょうごう}すると、レジのお{金|かね}が200クローナ{足|た}りませんでした。"
+      }
+     ],
+     "labelSv": "siffror",
+     "collocations": [
+      "göra en avstämning av något"
+     ],
+     "tags": [
+      "ekonomi"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sekreterare",
@@ -288,7 +374,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.skogens-tradslag",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-09",
  "titleSv": "Skogens trädslag",
  "titleJa": "{森|もり}の{樹種|じゅしゅ}",
- "descriptionSv": "Skogens trädslag: trädslag, skogsmark, barrskog, lövskog, blandskog, granskog, tallskog, dominera, tät, gles, bokskog, ädellövträd, fjällbjörk, urskog, glänta och skogsbryn.",
- "descriptionJa": "{森|もり}の{樹種|じゅしゅ}：{樹種|じゅしゅ}、{森林地|しんりんち}、{針葉樹林|しんようじゅりん}、{広葉樹林|こうようじゅりん}、{混交林|こんこうりん}、トウヒの{森|もり}、{松林|まつばやし}、{大部分|だいぶぶん}を{占|し}める、{密|みつ}な、まばらな、ブナの{森|もり}、{貴重|きちょう}な{広葉樹|こうようじゅ}、{山地|さんち}のカバノキ、{原生林|げんせいりん}、{森|もり}の{中|なか}の{空|あ}き{地|ち}、{森|もり}の{縁|ふち}。",
+ "descriptionSv": "Lär dig hur skogen förändras från söder till norr i Sverige, vilka trädslag som dominerar var och hur man beskriver hur en skog ser ut.",
+ "descriptionJa": "スウェーデンの{森|もり}が{南|みなみ}から{北|きた}へどう{変|か}わるか、どこでどの{樹種|じゅしゅ}が{多|おお}いのか、そして{森|もり}のようすの{表|あらわ}し{方|かた}を{学|まな}びます。",
  "categoryId": "R05-A04-T01",
  "tags": [
   "natur",
@@ -159,13 +159,42 @@
    }
   ],
   "factSources": [
-   "Ungefär 69–70 procent av Sveriges landyta är skogsmark (Skogsstyrelsen).",
-   "Gran och tall dominerar i svensk skog; björk är det vanligaste lövträdet.",
-   "Ädellövträd enligt skogsvårdslagen: ask, avenbok, bok, ek, fågelbär, lind, lönn och alm; de växer framför allt i södra Sverige och har särskilt skydd.",
-   "Bokskog finns främst i Skåne, Blekinge och Halland.",
-   "Fjällbjörk bildar trädgränsen i de svenska fjällen.",
-   "Endast en liten del av Sveriges skog är urskog, främst i fjällnära områden och i skyddade områden.",
-   "Haruto och Sara är påhittade."
+   {
+    "text": "Omkring 68 procent av Sveriges landareal är skogsmark (2020).",
+    "source": "SCB, ”Marken i Sverige”",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Gran och tall dominerar i svensk skog, och björk är det vanligaste lövträdet.",
+    "source": "SLU Riksskogstaxeringen, ”Skogsdata 2025”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enligt skogsvårdsförordningen är ask, avenbok, bok, ek, fågelbär, lind, lönn och alm ädellövträd. De växer främst i södra Sverige, och ädellövskog har särskilda regler i skogsvårdslagen.",
+    "source": "Skogsvårdslagen (1979:429); skogsvårdsförordningen (1993:1096)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bokskog finns främst i Skåne, Blekinge och Halland.",
+    "source": "Nationalencyklopedin, ”bok”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Fjällbjörken bildar trädgränsen i stora delar av de svenska fjällen.",
+    "source": "Nationalencyklopedin, ”fjällbjörk”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bara en liten del av Sveriges skog är urskog, främst i fjällnära områden och i skyddade områden.",
+    "source": "Naturvårdsverket, ”Skog, formellt skyddad”; Skogsstyrelsen, ”Fjällnära skog”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +205,6 @@
    "Har du varit i en urskog eller en mycket gammal skog?",
    "Varför tror du att det finns så mycket skog i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.kontravallationslinjer-och-kringvarn",
- "contentVersion": 2,
- "updatedAt": "2026-11-19",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
  "titleSv": "Kontravallationslinjer och kringvärn",
  "titleJa": "{対城線|たいじょうせん}と{環状防御|かんじょうぼうぎょ}",
- "descriptionSv": "Kontravallationslinjer och kringvärn: vallgrav, befästning, mur, vall, jordvall, gräva, löpgrav, påle, palissad, förskansa sig, skans, kontravallation, cirkumvallation, kringvärn, försvarslinje och omsluta.",
- "descriptionJa": "{対城線|たいじょうせん}と{環状防御|かんじょうぼうぎょ}：{堀|ほり}、{防御施設|ぼうぎょしせつ}、{壁|かべ}、{土手|どて}、{土塁|どるい}、{掘|ほ}る、{塹壕|ざんごう}、{杭|くい}、{柵|さく}、{立|た}てこもる、{砦|とりで}、{対城線|たいじょうせん}、{対援軍線|たいえんぐんせん}、{環状防御|かんじょうぼうぎょ}、{防衛線|ぼうえいせん}、{取|と}り{囲|かこ}む。",
+ "descriptionSv": "Lär dig hur angriparna byggde vallar, gravar och skansar runt en stad, både mot staden och mot hjälp som kom utifrån.",
+ "descriptionJa": "{攻|せ}める{側|がわ}が{町|まち}の{周|まわ}りに、{町|まち}に{向|む}けても{外|そと}からの{援軍|えんぐん}に{向|む}けても、{土塁|どるい}や{溝|みぞ}や{砦|とりで}をどのように{作|つく}ったかを{学|まな}びます。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
@@ -93,7 +93,7 @@
    "Först grävde soldaterna en djup vallgrav. Jorden från graven använde de till en hög jordvall. På vallen satte de ofta en palissad av pålar. De grävde också löpgravar, där de kunde gå nära muren utan att synas.",
    "Denna inre ring, som vände mot staden, kallas kontravallation. Den gjorde det svårt för dem i staden att göra utfall. Men angriparna hade också en fiende i ryggen: en annan armé kunde komma utifrån för att rädda staden.",
    "Därför byggde man ibland en andra ring längre ut, en cirkumvallation, som vände utåt. Nu hade armén ett kringvärn åt alla håll. Den kunde förskansa sig mellan sina två försvarslinjer och slåss åt båda hållen. På viktiga punkter byggde de små skansar.",
-   "En känd kung byggde en gång sådana två ringar runt en stad. Hans vallar omslöt staden helt. Den som var inne kunde inte komma ut, och den som kom utifrån kunde inte komma in. Det var ett mycket stort arbete, men det gjorde att han vann kriget."
+   "En känd ledare från Rom byggde en gång sådana två ringar runt en stad. Hans vallar omslöt staden helt. Den som var inne kunde inte komma ut, och den som kom utifrån kunde inte komma in. Det var ett mycket stort arbete, men det hjälpte honom att vinna kriget."
   ],
   "questions": [
    {
@@ -145,10 +145,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Kungens vallar omslöt staden helt.",
+    "statementSv": "Ledarens vallar omslöt staden helt.",
     "correct": true,
     "explanationSv": "Hans vallar omslöt staden helt.",
-    "explanationJa": "{王|おう}の{土手|どて}は{町|まち}を{完全|かんぜん}に{取|と}り{囲|かこ}みました。"
+    "explanationJa": "その{指導者|しどうしゃ}の{土塁|どるい}は{町|まち}を{完全|かんぜん}に{取|と}り{囲|かこ}みました。"
    },
    {
     "kind": "truefalse",
@@ -161,8 +161,18 @@
    }
   ],
   "factSources": [
-   "Kontravallation (linje mot den belägrade staden) och cirkumvallation (yttre linje mot en undsättningsarmé) är standardbegrepp inom belägringskonst.",
-   "Julius Caesars dubbla cirkumvallations- och kontravallationslinjer vid belägringen av Alesia 52 f.Kr."
+   {
+    "text": "Kontravallation är en linje vänd mot den belägrade staden och cirkumvallation en yttre linje mot en armé som kommer för att undsätta staden.",
+    "source": "Nationalencyklopedin, artikeln belägring",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Julius Caesar lät bygga dubbla linjer av vallar och gravar runt Alesia år 52 f.Kr., och segern där avgjorde kriget i Gallien.",
+    "source": "Nationalencyklopedin, artiklarna Alesia och Caesar",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +183,6 @@
    "Är det bättre att anfalla snabbt eller att bygga lugnt och vänta? Varför?",
    "Finns det gamla vallar eller skansar kvar nära dig? Har du sett någon?"
   ]
- }
+ },
+ "standard": 2
 }

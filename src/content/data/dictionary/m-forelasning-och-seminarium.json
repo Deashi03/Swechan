@@ -26,6 +26,7 @@
        "ja": "{講義|こうぎ}は10{時|じ}15{分|ふん}に{始|はじ}まります。"
       }
      ],
+     "labelSv": "tal om ett ämne",
      "usageNote": {
       "sv": "På svenska universitet börjar föreläsningar ofta kvart över, även om det står till exempel 10–12 i schemat.",
       "ja": "スウェーデンの{大学|だいがく}では、{時間割|じかんわり}に「10–12」とあっても、{講義|こうぎ}は15{分|ふん}{過|す}ぎに{始|はじ}まることがよくあります。"
@@ -36,9 +37,42 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.föreläsning.2",
+     "ja": "お{説教|せっきょう}、{長|なが}い{小言|こごと}",
+     "defSv": "När någon pratar länge om vad en annan person har gjort fel eller borde göra.",
+     "defJa": "{相手|あいて}が{何|なに}を{間違|まちが}えたか、{何|なに}をすべきかを{長々|ながなが}と{話|はな}すこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag fick en lång föreläsning av pappa om att spara pengar.",
+       "ja": "{父|ちち}から、お{金|かね}を{貯|た}めることについて{長|なが}いお{説教|せっきょう}をされました。"
+      },
+      {
+       "sv": "Hon orkade inte höra ännu en föreläsning om hur hon borde leva.",
+       "ja": "{彼女|かのじょ}は、どう{生|い}きるべきかというお{説教|せっきょう}をまた{聞|き}く{気|き}にはなれませんでした。"
+      }
+     ],
+     "labelSv": "tillsägelse",
+     "collocations": [
+      "hålla en föreläsning för någon",
+      "få en föreläsning"
+     ],
+     "register": "informal",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.föreläsare",
@@ -74,7 +108,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.föreläsa",
@@ -114,7 +152,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.föreläsningssal",
@@ -150,7 +192,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gästföreläsare",
@@ -186,7 +232,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.inspelad",
@@ -213,6 +263,10 @@
        "ja": "{講義|こうぎ}は{録画|ろくが}されているので、{家|いえ}で{見|み}ることができます。"
       }
      ],
+     "explanation": {
+      "sv": "Det som är inspelat har man spelat in med ljud eller film, så att man kan se eller höra det senare. Många föreläsningar läggs ut inspelade på nätet.",
+      "ja": "「inspelad」なものは、{音声|おんせい}や{動画|どうが}で{記録|きろく}してあるので、{後|あと}で{見|み}たり{聞|き}いたりできます。{多|おお}くの{講義|こうぎ}が{録画|ろくが}されてネットに{載|の}せられています。"
+     },
      "tags": [
       "utbildning",
       "universitet"
@@ -221,7 +275,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.seminarium",
@@ -247,7 +305,16 @@
       {
        "sv": "På seminariet diskuterade vi boken som vi hade läst.",
        "ja": "ゼミでは、{読|よ}んできた{本|ほん}について{話|はな}し{合|あ}いました。"
+      },
+      {
+       "sv": "Hon missade seminariet och fick skriva en text i stället.",
+       "ja": "{彼女|かのじょ}はゼミを{休|やす}んだので、{代|か}わりにレポートを{書|か}かなければなりませんでした。"
       }
+     ],
+     "collocations": [
+      "ha seminarium",
+      "förbereda sig inför seminariet",
+      "ett obligatoriskt seminarium"
      ],
      "explanation": {
       "sv": "På en föreläsning lyssnar man mest, men på ett seminarium ska alla vara med och prata. Man har läst något före och diskuterar det i en grupp på kanske tio till tjugo personer. Seminarier är ofta obligatoriska, och ibland får man betyg på hur man deltar.",
@@ -261,7 +328,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.seminariegrupp",
@@ -287,7 +358,15 @@
       {
        "sv": "Vi är tolv personer i min seminariegrupp.",
        "ja": "{私|わたし}のゼミのグループは12{人|にん}です。"
+      },
+      {
+       "sv": "Läraren delade in oss i fyra seminariegrupper.",
+       "ja": "{先生|せんせい}は{私|わたし}たちを4つのゼミのグループに{分|わ}けました。"
       }
+     ],
+     "collocations": [
+      "dela in i seminariegrupper",
+      "i min seminariegrupp"
      ],
      "explanation": {
       "sv": "På stora kurser delas studenterna in i flera seminariegrupper, så att alla kan komma till tals. Man har oftast samma seminariegrupp under hela kursen och lär känna varandra. Många studenter får sina första vänner där.",
@@ -301,7 +380,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.läsanvisning",
@@ -327,7 +410,15 @@
       {
        "sv": "Enligt läsanvisningen ska vi läsa kapitel tre till seminariet.",
        "ja": "{読|よ}む{範囲|はんい}の{案内|あんない}によると、ゼミまでに{第|だい}3{章|しょう}を{読|よ}むことになっています。"
+      },
+      {
+       "sv": "Läsanvisningarna ligger på kursens sida på nätet.",
+       "ja": "{読書|どくしょ}の{指示|しじ}は、ネット{上|じょう}の{科目|かもく}のページにあります。"
       }
+     ],
+     "collocations": [
+      "följa läsanvisningen",
+      "enligt läsanvisningen"
      ],
      "explanation": {
       "sv": "Före ett seminarium får man ofta en läsanvisning. Där står vilka texter eller sidor man ska läsa, och ibland några frågor som man ska fundera på. Den som har följt läsanvisningen kan vara med i diskussionen på seminariet.",
@@ -341,7 +432,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ventilera",
@@ -368,9 +463,18 @@
       {
        "sv": "På seminariet ventilerar vi varandras texter.",
        "ja": "ゼミでは、お{互|たが}いの{文章|ぶんしょう}について{話|はな}し{合|あ}います。"
+      },
+      {
+       "sv": "Vi ventilerade idén med chefen innan vi bestämde något.",
+       "ja": "{何|なに}かを{決|き}める{前|まえ}に、{私|わたし}たちはそのアイデアを{上司|じょうし}と{検討|けんとう}しました。"
       }
      ],
      "labelSv": "diskutera",
+     "collocations": [
+      "ventilera en text",
+      "ventilera en fråga"
+     ],
+     "register": "formal",
      "explanation": {
       "sv": "På universitetet ventilerar man ofta texter på seminarier: alla läser en text före och säger sedan vad som är bra och vad som kan bli bättre. Man kan också ventilera en idé eller en fråga. Ordet är lite formellt.",
       "ja": "{大学|だいがく}では、ゼミでよく{文章|ぶんしょう}を「ventilera」します。{全員|ぜんいん}が{前|まえ}もって{読|よ}み、よい{点|てん}やよくできる{点|てん}を{言|い}います。アイデアや{問題|もんだい}を「ventilera」することもあります。{少|すこ}しかたい{言葉|ことば}です。"
@@ -385,7 +489,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
     },
     {
      "id": "s.ventilera.2",
@@ -410,9 +515,14 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.redovisa",
@@ -479,7 +589,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.redovisning",
@@ -515,8 +629,38 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.redovisning.2",
+     "ja": "{会計報告|かいけいほうこく}、{経理|けいり}",
+     "defSv": "En text som visar hur mycket pengar en förening eller ett företag har fått in och använt.",
+     "defJa": "{団体|だんたい}や{会社|かいしゃ}がどれだけお{金|かね}を{受|う}け{取|と}り、{使|つか}ったかを{示|しめ}す{文書|ぶんしょ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Föreningens redovisning visade att pengarna räckte hela året.",
+       "ja": "その{団体|だんたい}の{会計報告|かいけいほうこく}から、お{金|かね}が1{年間|ねんかん}{足|た}りたことがわかりました。"
+      },
+      {
+       "sv": "Hon arbetar med redovisning på ett stort företag.",
+       "ja": "{彼女|かのじょ}は{大|おお}きな{会社|かいしゃ}で{経理|けいり}の{仕事|しごと}をしています。"
+      }
+     ],
+     "labelSv": "ekonomi",
+     "collocations": [
+      "ekonomisk redovisning",
+      "arbeta med redovisning"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lärarledd",
@@ -541,7 +685,15 @@
       {
        "sv": "Kursen har bara sex timmar lärarledd undervisning i veckan.",
        "ja": "その{科目|かもく}には、{教員|きょういん}による{授業|じゅぎょう}が{週|しゅう}に6{時間|じかん}しかありません。"
+      },
+      {
+       "sv": "Studenterna ville ha fler lärarledda seminarier.",
+       "ja": "{学生|がくせい}たちは、{教員|きょういん}が{指導|しどう}するゼミをもっと{増|ふ}やしてほしいと{思|おも}っていました。"
       }
+     ],
+     "collocations": [
+      "lärarledd undervisning",
+      "lärarledda timmar"
      ],
      "explanation": {
       "sv": "På universitetet är det vanligt med få lärarledda timmar. Resten av veckan ska studenten läsa och arbeta själv. En kurs på helfart kan ha bara sex till tio timmar lärarledd tid i veckan, och många nya studenter blir förvånade.",
@@ -555,7 +707,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.laboration",
@@ -581,7 +737,15 @@
       {
        "sv": "På laborationen undersökte vi vatten från sjön.",
        "ja": "{実験|じっけん}で、{私|わたし}たちは{湖|みずうみ}の{水|みず}を{調|しら}べました。"
+      },
+      {
+       "sv": "Efter laborationen skrev vi en rapport om resultatet.",
+       "ja": "{実験|じっけん}のあと、{私|わたし}たちは{結果|けっか}についてレポートを{書|か}きました。"
       }
+     ],
+     "collocations": [
+      "göra en laboration",
+      "skriva en labbrapport"
      ],
      "explanation": {
       "sv": "Laborationer är vanliga i ämnen som kemi, biologi och fysik. Studenterna arbetar ofta två och två och skriver sedan en rapport om vad de har gjort.",
@@ -595,7 +759,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

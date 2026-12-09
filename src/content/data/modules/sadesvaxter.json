@@ -1,11 +1,11 @@
 {
  "id": "m.sadesvaxter",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
  "titleSv": "Sädesväxter",
  "titleJa": "{穀物|こくもつ}",
- "descriptionSv": "Sädesväxter: sädesväxt, spannmål, säd, sädesslag, vete, råg, korn, havre, dinkel, sädesfält, höstsäd, vårsäd, skördetröska, tröska, agnar, halm och stubbåker.",
- "descriptionJa": "{穀物|こくもつ}：{穀物|こくもつ}（{植物|しょくぶつ}）、{穀物|こくもつ}、{穀物|こくもつ}の{種類|しゅるい}、{小麦|こむぎ}、ライ{麦|むぎ}、{大麦|おおむぎ}、オート{麦|むぎ}、スペルト{小麦|こむぎ}、{麦畑|むぎばたけ}、{秋|あき}まきの{穀物|こくもつ}、{春|はる}まきの{穀物|こくもつ}、コンバイン、{脱穀|だっこく}する、もみ{殻|がら}、わら、{刈|か}り{株|かぶ}の{畑|はたけ}。",
+ "descriptionSv": "Lär dig om de vanligaste sädesslagen, skillnaden mellan höstsäd och vårsäd och vad som händer under ett år på en åker, från sådd till skörd.",
+ "descriptionJa": "{代表的|だいひょうてき}な{穀物|こくもつ}の{種類|しゅるい}、{秋|あき}まきと{春|はる}まきのちがい、そして{種|たね}まきから{収穫|しゅうかく}までの{畑|はたけ}の1{年|ねん}を{学|まな}びます。",
  "categoryId": "R05-A04-T03",
  "tags": [
   "växter",
@@ -91,7 +91,7 @@
  "reading": {
   "titleSv": "Ett år på Johans åkrar",
   "paragraphs": [
-   "Johan är bonde i södra Sverige. Han odlar fyra olika sädesslag: vete, råg, korn och havre. – Alla sädesväxter är egentligen gräs, säger han. Vi har bara valt de gräs som har stora och goda frön.",
+   "Johan är bonde i södra Sverige. Han odlar fyra vanliga sädesslag: vete, råg, korn och havre. – Alla sädesväxter är egentligen gräs, säger han. Vi har bara valt de gräs som har stora och goda frön.",
    "Hans år börjar på hösten. I september sår han höstsäd: höstvete och höstråg. Säden hinner bli grön innan snön kommer, och under vintern ligger den och väntar. Rågen klarar kyla bättre än vetet. På våren, när jorden har blivit torr, sår Johan vårsäd: korn och havre. På en liten åker odlar han också dinkel, eftersom en affär i stan som säljer bröd vill köpa den.",
    "I juni är sädesfälten gröna, och man kan se hur axen växer. Havren har inget ax. Den har en vippa som hänger. I augusti har alla fälten blivit gula, och det är dags att skörda.",
    "Johan kör skördetröskan från morgon till kväll. Maskinen skär säden och tröskar den på en gång. Kornen stannar inne i maskinen, och agnarna blåser ut bakom den. Halmen ligger kvar på fältet. Johan pressar den och ger den till kor och hästar. Kvar blir en stubbåker, där fåglar letar efter korn som har fallit ner.",
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "Vete är det sädesslag som odlas på störst areal i Sverige, följt av korn och havre; höstsäd sås på sensommaren eller hösten och skördas året därpå, vårsäd sås och skördas samma år; i norra Sverige odlas främst vårsäd (Jordbruksverket, ”Jordbruksstatistisk sammanställning”).",
-   "Havre har vippa, medan vete, råg och korn har ax; råg är det mest köldtåliga sädesslaget; dinkel (Triticum spelta) är ett gammalt vetesläkte. Uttrycket ”skilja agnarna från vetet” kommer från när man kastade säden i vinden (Svenska Akademiens ordbok, ”agn”).",
-   "Johan och hans gård är påhittade."
+   {
+    "text": "Vete är det sädesslag som odlas på störst areal i Sverige, följt av korn och havre; höstsäd sås på sensommaren eller hösten och skördas året därpå, vårsäd sås och skördas samma år; i norra Sverige odlas främst vårsäd.",
+    "source": "Jordbruksverket, ”Jordbruksstatistisk sammanställning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Havre har vippa, medan vete, råg och korn har ax; råg är det mest köldtåliga sädesslaget; dinkel (Triticum spelta) är en gammal sorts vete.",
+    "source": "Nationalencyklopedin, ”havre”, ”råg”, ”dinkel”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Uttrycket ”skilja agnarna från vetet” kommer från när man kastade den tröskade säden i vinden, så att de lätta agnarna blåste bort.",
+    "source": "Svenska Akademiens ordbok, ”agn”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Har du sett en skördetröska eller ett sädesfält?",
    "Tycker du om bröd av råg eller dinkel?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -24,6 +24,10 @@
       {
        "sv": "Ett företag är ett rättssubjekt och kan äga saker.",
        "ja": "{会社|かいしゃ}は{権利主体|けんりしゅたい}なので、{物|もの}を{所有|しょゆう}することができます。"
+      },
+      {
+       "sv": "Djur är inte rättssubjekt, så en hund kan inte äga något.",
+       "ja": "{動物|どうぶつ}は{権利主体|けんりしゅたい}ではないので、{犬|いぬ}は{何|なに}も{所有|しょゆう}できません。"
       }
      ],
      "register": "technical",
@@ -39,7 +43,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fysisk-person",
@@ -65,6 +73,10 @@
       {
        "sv": "Både fysiska personer och företag måste betala skatt.",
        "ja": "{自然人|しぜんじん}も{会社|かいしゃ}も{税金|ぜいきん}を{払|はら}わなければなりません。"
+      },
+      {
+       "sv": "Bara en fysisk person kan gifta sig.",
+       "ja": "{結婚|けっこん}できるのは{自然人|しぜんじん}だけです。"
       }
      ],
      "register": "technical",
@@ -80,7 +92,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.juridisk-person",
@@ -106,6 +122,10 @@
       {
        "sv": "En kommun är en juridisk person.",
        "ja": "{自治体|じちたい}は{法人|ほうじん}です。"
+      },
+      {
+       "sv": "En förening kan bli en juridisk person och då själv äga saker.",
+       "ja": "{団体|だんたい}は{法人|ほうじん}になることができ、そうすると{自分|じぶん}で{物|もの}を{所有|しょゆう}できます。"
       }
      ],
      "register": "technical",
@@ -121,7 +141,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättskapacitet",
@@ -147,6 +171,10 @@
       {
        "sv": "Ett nyfött barn har rättskapacitet och kan till exempel ärva pengar.",
        "ja": "{生|う}まれたばかりの{子|こ}どもにも{権利能力|けんりのうりょく}があり、たとえばお{金|かね}を{相続|そうぞく}できます。"
+      },
+      {
+       "sv": "Rättskapaciteten börjar när man föds och slutar när man dör.",
+       "ja": "{権利能力|けんりのうりょく}は、{生|う}まれたときに{始|はじ}まり、{死|し}んだときに{終|お}わります。"
       }
      ],
      "register": "technical",
@@ -162,7 +190,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rättshandling",
@@ -188,6 +220,10 @@
       {
        "sv": "Att skriva under ett kontrakt är en rättshandling.",
        "ja": "{契約書|けいやくしょ}に{署名|しょめい}することは{法律行為|ほうりつこうい}です。"
+      },
+      {
+       "sv": "Ett barn kan inte göra stora rättshandlingar, till exempel köpa en lägenhet, utan sina föräldrar.",
+       "ja": "{子|こ}どもは、{親|おや}なしでマンションを{買|か}うような{大|おお}きな{法律行為|ほうりつこうい}をすることはできません。"
       }
      ],
      "register": "technical",
@@ -203,7 +239,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.part",
@@ -229,6 +269,10 @@
       {
        "sv": "Båda parterna skrev under avtalet.",
        "ja": "{双方|そうほう}の{当事者|とうじしゃ}が{契約書|けいやくしょ}に{署名|しょめい}しました。"
+      },
+      {
+       "sv": "Domstolen lyssnade på båda parter innan den beslutade.",
+       "ja": "{裁判所|さいばんしょ}は、{決|き}める{前|まえ}に{双方|そうほう}の{当事者|とうじしゃ}の{話|はなし}を{聞|き}きました。"
       }
      ],
      "collocations": [
@@ -247,7 +291,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omyndig",
@@ -272,7 +320,15 @@
       {
        "sv": "Eftersom Leo är omyndig, måste hans föräldrar skriva under.",
        "ja": "レオは{未成年|みせいねん}なので、{両親|りょうしん}が{署名|しょめい}しなければなりません。"
+      },
+      {
+       "sv": "Omyndiga får inte ta lån.",
+       "ja": "{未成年者|みせいねんしゃ}はお{金|かね}を{借|か}りることができません。"
       }
+     ],
+     "collocations": [
+      "vara omyndig",
+      "ett omyndigt barn"
      ],
      "explanation": {
       "sv": "Den som är omyndig får inte själv göra viktiga rättshandlingar, till exempel låna pengar eller skriva under ett hyresavtal. I Sverige är alla omyndiga tills de fyller 18 år. Det finns några undantag: den som har fyllt 16 år får till exempel själv bestämma över pengar som hen har fått genom sitt arbete.",
@@ -286,7 +342,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.förmyndare",
@@ -312,8 +372,13 @@
       {
        "sv": "Föräldrarna är barnets förmyndare.",
        "ja": "{両親|りょうしん}がその{子|こ}どもの{後見人|こうけんにん}です。"
+      },
+      {
+       "sv": "Om föräldrarna dör, kan en domstol utse en annan förmyndare för barnet.",
+       "ja": "{両親|りょうしん}が{亡|な}くなった{場合|ばあい}、{裁判所|さいばんしょ}がその{子|こ}どもにほかの{後見人|こうけんにん}を{選|えら}ぶことがあります。"
       }
      ],
+     "labelSv": "för barn",
      "register": "formal",
      "explanation": {
       "sv": "En förmyndare tar hand om ett barns ekonomi och skriver under avtal för barnet. Om föräldrarna har vårdnaden om barnet är de nästan alltid också förmyndare. Vårdnadshavaren bestämmer om barnets vardag, till exempel skola och vård, medan förmyndaren ansvarar för barnets pengar.",
@@ -326,8 +391,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.förmyndare.2",
+     "ja": "（{人|ひと}を{子|こ}ども{扱|あつか}いする）{保護者気取|ほごしゃきど}りの{人|ひと}",
+     "defSv": "Någon som vill bestämma över andra vuxna, som om de vore barn.",
+     "defJa": "ほかの{大人|おとな}のことを、まるで{子|こ}どものように{決|き}めたがる{人|ひと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Staten ska inte vara vår förmyndare.",
+       "ja": "{国|くに}がわたしたちの{保護者|ほごしゃ}のようにふるまうべきではありません。"
+      }
+     ],
+     "labelSv": "bestämmer över andra",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.god-man",
@@ -353,6 +440,10 @@
       {
        "sv": "Efter sjukdomen fick Olle en god man som hjälper honom med räkningarna.",
        "ja": "{病気|びょうき}のあと、オッレには{請求書|せいきゅうしょ}の{支払|しはら}いを{手伝|てつだ}ってくれる{補佐人|ほさにん}がつきました。"
+      },
+      {
+       "sv": "Barn som kommer till Sverige utan sina föräldrar får en god man som hjälper dem.",
+       "ja": "{親|おや}なしでスウェーデンに{来|き}た{子|こ}どもには、{手助|てだす}けをする{補佐人|ほさにん}がつきます。"
       }
      ],
      "register": "formal",
@@ -368,7 +459,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.huvudman",
@@ -394,6 +489,10 @@
       {
        "sv": "Den gode mannen träffar sin huvudman varje månad.",
        "ja": "その{補佐人|ほさにん}は{毎月|まいつき}、{本人|ほんにん}に{会|あ}います。"
+      },
+      {
+       "sv": "Den gode mannen måste fråga sin huvudman innan han säljer huset.",
+       "ja": "{補佐人|ほさにん}は、{家|いえ}を{売|う}る{前|まえ}に{本人|ほんにん}に{聞|き}かなければなりません。"
       }
      ],
      "labelSv": "den som har god man",
@@ -420,9 +519,18 @@
       {
        "sv": "Kommunen är huvudman för de flesta skolor i Sverige.",
        "ja": "スウェーデンのほとんどの{学校|がっこう}は、{市町村|しちょうそん}が{設置者|せっちしゃ}です。"
+      },
+      {
+       "sv": "Huvudmannen måste se till att skolan har tillräckligt med lärare.",
+       "ja": "{設置者|せっちしゃ}は、{学校|がっこう}に{十分|じゅうぶん}な{数|かず}の{教員|きょういん}がいるようにしなければなりません。"
       }
      ],
      "labelSv": "i skolan",
+     "collocations": [
+      "vara huvudman för en skola",
+      "enskild huvudman",
+      "kommunen som huvudman"
+     ],
      "explanation": {
       "sv": "Huvudmannen är den som äger och driver en skola och som har det juridiska ansvaret för den. För de flesta skolor är det kommunen. En friskola har en enskild huvudman, till exempel ett företag, en stiftelse eller en förening. Huvudmannen ansvarar för att skolan följer skollagen och har tillräckligt med pengar och personal.",
       "ja": "「huvudman」は、{学校|がっこう}を{所有|しょゆう}・{運営|うんえい}し、{法的|ほうてき}な{責任|せきにん}を{負|お}うものです。ほとんどの{学校|がっこう}では{市町村|しちょうそん}がこれにあたります。{独立系|どくりつけい}の{学校|がっこう}では、{会社|かいしゃ}、{財団|ざいだん}、{団体|だんたい}などの{民間|みんかん}の{設置者|せっちしゃ}です。{設置者|せっちしゃ}は、{学校|がっこう}が{法律|ほうりつ}を{守|まも}り、{十分|じゅうぶん}なお{金|かね}と{職員|しょくいん}を{持|も}つことに{責任|せきにん}があります。"
@@ -436,7 +544,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.företrädare",
@@ -462,6 +574,10 @@
       {
        "sv": "Barnets företrädare är föräldrarna.",
        "ja": "{子|こ}どもの{代理人|だいりにん}は{両親|りょうしん}です。"
+      },
+      {
+       "sv": "Företagets företrädare skrev under avtalet.",
+       "ja": "{会社|かいしゃ}の{代表者|だいひょうしゃ}が{契約書|けいやくしょ}に{署名|しょめい}しました。"
       }
      ],
      "register": "formal",
@@ -495,7 +611,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stiftelse",
@@ -521,7 +641,16 @@
       {
        "sv": "Stiftelsen ger pengar till forskning om cancer.",
        "ja": "その{財団|ざいだん}はがんの{研究|けんきゅう}にお{金|かね}を{出|だ}しています。"
+      },
+      {
+       "sv": "Hon bildade en stiftelse för att hjälpa barn i fattiga länder.",
+       "ja": "{彼女|かのじょ}は、{貧|まず}しい{国|くに}の{子|こ}どもを{助|たす}けるために{財団|ざいだん}をつくりました。"
       }
+     ],
+     "collocations": [
+      "bilda en stiftelse",
+      "en ideell stiftelse",
+      "pengar från en stiftelse"
      ],
      "explanation": {
       "sv": "En stiftelse bildas när någon ger bort pengar eller annat som ska användas till ett bestämt mål för alltid, till exempel forskning, kultur eller hjälp till barn. Stiftelsen har inga ägare och inga medlemmar. Den är en egen juridisk person.",
@@ -535,7 +664,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.hallbar-stadsutveckling",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Hållbar stadsutveckling",
  "titleJa": "{持続可能|じぞくかのう}な{都市開発|としかいはつ}",
- "descriptionSv": "Hållbar stadsutveckling: hållbar, stadsutveckling, förtätning, blandstad, klimatsmart, energieffektiv, passivhus, solpanel, fjärrvärme, laddstolpe, bilpool, samåka, utsläpp, klimatanpassning, översvämning, skyfall och klimatneutral.",
- "descriptionJa": "{持続可能|じぞくかのう}な{都市開発|としかいはつ}：{持続可能|じぞくかのう}な、{町|まち}づくり、{高密度化|こうみつどか}、{複合用途|ふくごうようと}の{街|まち}、{気候|きこう}に{配慮|はいりょ}した、{省|しょう}エネの、パッシブハウス、ソーラーパネル、{地域暖房|ちいきだんぼう}、{充電|じゅうでん}スタンド、カーシェアリング、{相乗|あいの}りする、{排出|はいしゅつ}、{気候変動|きこうへんどう}への{適応|てきおう}、{洪水|こうずい}、{集中豪雨|しゅうちゅうごうう}、カーボンニュートラルな。",
+ "descriptionSv": "Lär dig prata om hur städer kan byggas för att ge mindre utsläpp och klara ett förändrat klimat, med tätare stadsdelar, energisnåla hus och nya sätt att resa.",
+ "descriptionJa": "{排出|はいしゅつ}を{減|へ}らし、{変|か}わっていく{気候|きこう}に{対応|たいおう}できる{町|まち}をどう{作|つく}るかについて、{密度|みつど}の{高|たか}い{地区|ちく}、{省|しょう}エネの{家|いえ}、{新|あたら}しい{移動|いどう}の{方法|ほうほう}などを{通|とお}して{話|はな}せるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
   "samhälle",
@@ -164,8 +164,18 @@
    }
   ],
   "factSources": [
-   "Sveriges klimatmål: nettonollutsläpp av växthusgaser senast 2045 (klimatlagen/Naturvårdsverket).",
-   "Energiföretagen: fjärrvärme är det vanligaste uppvärmningssättet för flerbostadshus i Sverige."
+   {
+    "text": "Sveriges klimatmål är att senast år 2045 inte ha några nettoutsläpp av växthusgaser.",
+    "source": "Klimatlagen (2017:720) och det klimatpolitiska ramverket; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fjärrvärme är det vanligaste sättet att värma flerbostadshus i Sverige.",
+    "source": "Energiföretagen Sverige",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +186,6 @@
    "Vad tycker du om förtätning: ska man bygga inne i staden eller utanför?",
    "Har du varit med om ett skyfall eller en översvämning?"
   ]
- }
+ },
+ "standard": 2
 }

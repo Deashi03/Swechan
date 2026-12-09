@@ -1,11 +1,11 @@
 {
  "id": "m.borsens-aktorer",
- "contentVersion": 2,
- "updatedAt": "2026-11-26",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-03",
  "titleSv": "Börsens aktörer",
  "titleJa": "{証券取引所|しょうけんとりひきじょ}の{参加者|さんかしゃ}",
- "descriptionSv": "Börsens aktörer: börs, börsnoterad, aktiemarknad, finansmarknad, köpare, säljare, mäklare, courtage, köpkurs, säljkurs, investerare, småsparare, institutionell investerare, fondförvaltare, analytiker, börsintroduktion och insiderhandel.",
- "descriptionJa": "{証券取引所|しょうけんとりひきじょ}の{参加者|さんかしゃ}：{証券取引所|しょうけんとりひきじょ}、{上場|じょうじょう}している、{株式市場|かぶしきしじょう}、{金融市場|きんゆうしじょう}、{買|か}い{手|て}、{売|う}り{手|て}、{証券会社|しょうけんがいしゃ}、{売買手数料|ばいばいてすうりょう}、{買|か}い{値|ね}、{売|う}り{値|ね}、{投資家|とうしか}、{個人投資家|こじんとうしか}、{機関投資家|きかんとうしか}、ファンドマネージャー、アナリスト、{新規上場|しんきじょうじょう}、インサイダー{取引|とりひき}。",
+ "descriptionSv": "Lär dig vem som köper och säljer på börsen, vad mäklare och analytiker gör och vilka regler som gäller för handeln.",
+ "descriptionJa": "{証券取引所|しょうけんとりひきじょ}で{誰|だれ}が{売|う}り{買|か}いしているのか、{証券会社|しょうけんがいしゃ}やアナリストが{何|なに}をしているのか、そして{取引|とりひき}にはどんなルールがあるのかを{学|まな}びます。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Finansinspektionen har tillsyn över den svenska finansmarknaden",
-   "EU:s marknadsmissbruksförordning (MAR) och lagen om straff för marknadsmissbruk förbjuder insiderhandel",
-   "Privatpersoner handlar på börsen via en bank eller ett värdepappersbolag (mäklare), som tar ut courtage",
-   "Vid en börsintroduktion ska företaget ge ut ett prospekt som godkänns av Finansinspektionen"
+   {
+    "text": "Finansinspektionen har tillsyn över den svenska finansmarknaden.",
+    "source": "Finansinspektionen (fi.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Insiderhandel är förbjuden enligt EU:s marknadsmissbruksförordning (MAR) och straffbar enligt svensk lag.",
+    "source": "EU-förordning 596/2014 (MAR); lagen (2016:1307) om straff för marknadsmissbruk på värdepappersmarknaden",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Privatpersoner handlar på börsen via en bank eller ett värdepappersbolag, som oftast tar ut courtage.",
+    "source": "Finansinspektionen (fi.se); Konsumenternas Bank- och finansbyrå (konsumenternas.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Inför en börsintroduktion ska företaget ge ut ett prospekt som har godkänts av Finansinspektionen.",
+    "source": "EU:s prospektförordning (2017/1129); Finansinspektionen (fi.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Varför tror du att insiderhandel är förbjudet?",
    "Vilka företag i ditt hemland skulle du vilja vara aktieägare i?"
   ]
- }
+ },
+ "standard": 2
 }

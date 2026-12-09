@@ -27,6 +27,11 @@
        "ja": "その{王|おう}は30{年間|ねんかん}{国|くに}を{治|おさ}めました。"
       }
      ],
+     "labelSv": "kung eller drottning",
+     "explanation": {
+      "sv": "Den som regerar har den högsta makten i landet. Man säger att en kung regerar i trettio år eller regerar över ett land.",
+      "ja": "「regera」する{人|ひと}は、{国|くに}でいちばん{高|たか}い{権力|けんりょく}を{持|も}っています。「regera i trettio år（30{年間|ねんかん}{統治|とうち}する）」「regera över ett land（{国|くに}を{治|おさ}める）」のように{言|い}います。"
+     },
      "frame": {
       "subject": "Kungen"
      },
@@ -38,8 +43,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.regera.2",
+     "ja": "（{政党|せいとう}・{政府|せいふ}が）{政権|せいけん}を{担|にな}う",
+     "defSv": "Om ett parti eller en regering: styra ett land.",
+     "defJa": "{政党|せいとう}や{政府|せいふ}が{国|くに}を{治|おさ}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Partiet regerade ensamt i många år.",
+       "ja": "その{政党|せいとう}は{何年|なんねん}も{単独|たんどく}で{政権|せいけん}を{担|にな}いました。"
+      }
+     ],
+     "labelSv": "regering",
+     "level": "B1",
+     "tags": [
+      "samhälle"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kröna",
@@ -67,7 +97,17 @@
       {
        "sv": "Kungen kröntes i domkyrkan i Uppsala.",
        "ja": "{王|おう}はウプサラの{大聖堂|だいせいどう}で{戴冠|たいかん}しました。"
+      },
+      {
+       "sv": "Den nya drottningen kröntes inför tusentals människor.",
+       "ja": "{新|あたら}しい{女王|じょおう}は{何千人|なんぜんにん}もの{人々|ひとびと}の{前|まえ}で{戴冠|たいかん}しました。"
       }
+     ],
+     "labelSv": "kung",
+     "collocations": [
+      "kröna en kung",
+      "krönas i domkyrkan",
+      "kröna någon till kung"
      ],
      "explanation": {
       "sv": "Att kröna en kung betyder att man sätter kronan på hans huvud vid en stor fest i kyrkan. Ofta var det en biskop som krönte kungen. Då visade man att kungen hade fått sin makt av Gud. Den sista kröningen i Sverige var år 1873.",
@@ -85,8 +125,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.kröna.2",
+     "ja": "（{最後|さいご}に）{有終|ゆうしゅう}の{美|び}を{飾|かざ}る",
+     "defSv": "Göra något ännu bättre med en sista, fin del.",
+     "defJa": "{最後|さいご}にすばらしいことを{加|くわ}えて、さらによいものにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon krönte sitt sista år med att vinna guld.",
+       "ja": "{彼女|かのじょ}は{最後|さいご}の{年|とし}に{金|きん}メダルを{取|と}って{有終|ゆうしゅう}の{美|び}を{飾|かざ}りました。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "level": "C1",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tronföljare",
@@ -112,7 +177,15 @@
       {
        "sv": "Kungens äldsta son var tronföljare.",
        "ja": "{王|おう}の{長男|ちょうなん}が{王位継承者|おういけいしょうしゃ}でした。"
+      },
+      {
+       "sv": "Kronprinsessan Victoria är Sveriges tronföljare.",
+       "ja": "ヴィクトリア{皇太子|こうたいし}はスウェーデンの{王位継承者|おういけいしょうしゃ}です。"
       }
+     ],
+     "collocations": [
+      "bli tronföljare",
+      "tronföljare till Sveriges tron"
      ],
      "explanation": {
       "sv": "Tronföljaren är den som står först i tur att bli kung eller drottning. I dagens Sverige är kungens äldsta barn tronföljare, oavsett om det är en flicka eller en pojke. Det har gällt sedan 1980.",
@@ -127,7 +200,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.valrike",
@@ -153,6 +230,10 @@
       {
        "sv": "Under medeltiden var Sverige ett valrike.",
        "ja": "{中世|ちゅうせい}のスウェーデンは{選挙王制|せんきょおうせい}の{国|くに}でした。"
+      },
+      {
+       "sv": "I ett valrike kunde stormännen välja vem de ville till kung.",
+       "ja": "{選挙王制|せんきょおうせい}の{国|くに}では、{有力者|ゆうりょくしゃ}たちが{好|す}きな{人|ひと}を{王|おう}に{選|えら}ぶことができました。"
       }
      ],
      "register": "historical",
@@ -169,7 +250,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.storman",
@@ -195,6 +280,10 @@
       {
        "sv": "Stormännen valde en ny kung.",
        "ja": "{有力者|ゆうりょくしゃ}たちが{新|あたら}しい{王|おう}を{選|えら}びました。"
+      },
+      {
+       "sv": "Många stormän ägde stora gods och hade egna soldater.",
+       "ja": "{多|おお}くの{有力者|ゆうりょくしゃ}は{大|おお}きな{荘園|しょうえん}と{自分|じぶん}の{兵士|へいし}を{持|も}っていました。"
       }
      ],
      "register": "historical",
@@ -211,7 +300,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riksråd",
@@ -237,6 +330,10 @@
       {
        "sv": "Riksrådet bestod av stormän och biskopar.",
        "ja": "{王国参事会|おうこくさんじかい}は{有力者|ゆうりょくしゃ}と{司教|しきょう}たちで{構成|こうせい}されていました。"
+      },
+      {
+       "sv": "Kungen kallade riksrådet till möte i Stockholm.",
+       "ja": "{王|おう}はストックホルムで{王国参事会|おうこくさんじかい}を{招集|しょうしゅう}しました。"
       }
      ],
      "register": "historical",
@@ -253,7 +350,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.landskapslag",
@@ -279,6 +380,10 @@
       {
        "sv": "Varje landskap hade sin egen landskapslag.",
        "ja": "どの{地方|ちほう}にも{独自|どくじ}の{地方法|ちほうほう}がありました。"
+      },
+      {
+       "sv": "Västgötalagen är den äldsta av landskapslagarna.",
+       "ja": "ヴェステルイェートランド{法|ほう}は、{地方法|ちほうほう}の{中|なか}でもっとも{古|ふる}いものです。"
       }
      ],
      "register": "historical",
@@ -295,7 +400,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.eriksgata",
@@ -313,7 +422,7 @@
    "senses": [
     {
      "id": "s.eriksgata.1",
-     "ja": "エーリック{街道巡行|かいどうじゅんこう}（{新王|しんおう}の{国内巡行|こくないじゅんこう}）",
+     "ja": "エリクスガータ（{新王|しんおう}の{国内巡行|こくないじゅんこう}）",
      "defSv": "Förr: en resa som en ny kung gjorde genom landskapen, så att folket där skulle godkänna honom.",
      "defJa": "{昔|むかし}、{新|あたら}しい{王|おう}が{各地方|かくちほう}の{人々|ひとびと}に{認|みと}めてもらうために、{地方|ちほう}を{巡|めぐ}った{旅|たび}。",
      "concept": false,
@@ -321,6 +430,10 @@
       {
        "sv": "Efter valet red kungen eriksgata genom landet.",
        "ja": "{選挙|せんきょ}の{後|あと}、{王|おう}は{国内|こくない}を{巡行|じゅんこう}しました。"
+      },
+      {
+       "sv": "På sin eriksgata besökte kungen de viktigaste landskapen.",
+       "ja": "エリクスガータで、{王|おう}は{主|おも}な{地方|ちほう}を{訪|おとず}れました。"
       }
      ],
      "register": "historical",
@@ -337,7 +450,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fogde",
@@ -363,6 +480,10 @@
       {
        "sv": "Fogden bodde på en borg och tog in skatten.",
        "ja": "{代官|だいかん}は{城|しろ}に{住|す}み、{税|ぜい}を{集|あつ}めました。"
+      },
+      {
+       "sv": "Bönderna klagade på att fogden tog för mycket skatt.",
+       "ja": "{農民|のうみん}たちは、{代官|だいかん}が{税|ぜい}を{取|と}りすぎると{不満|ふまん}を{言|い}いました。"
       }
      ],
      "register": "historical",
@@ -379,7 +500,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.maktkamp",
@@ -405,7 +530,16 @@
       {
        "sv": "Efter kungens död blev det en lång maktkamp.",
        "ja": "{王|おう}の{死後|しご}、{長|なが}い{権力闘争|けんりょくとうそう}が{起|お}こりました。"
+      },
+      {
+       "sv": "Bröderna förde en hård maktkamp om tronen.",
+       "ja": "{兄弟|きょうだい}は{王位|おうい}をめぐって{激|はげ}しい{権力闘争|けんりょくとうそう}を{繰|く}り{広|ひろ}げました。"
       }
+     ],
+     "collocations": [
+      "en maktkamp om tronen",
+      "en hård maktkamp",
+      "maktkampen inom partiet"
      ],
      "explanation": {
       "sv": "En maktkamp är en kamp om vem som ska bestämma. Det kan vara ett krig, men också en strid med ord och planer. Ordet används i dag också om politik och om arbetsplatser: Det pågår en maktkamp inom partiet.",
@@ -420,7 +554,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.avsätta",
@@ -448,7 +586,16 @@
       {
        "sv": "Stormännen avsatte kungen år 1364.",
        "ja": "{有力者|ゆうりょくしゃ}たちは1364{年|ねん}に{王|おう}を{廃位|はいい}しました。"
+      },
+      {
+       "sv": "Kungen blev avsatt efter bara några år.",
+       "ja": "その{王|おう}はわずか{数年|すうねん}で{廃位|はいい}されました。"
       }
+     ],
+     "collocations": [
+      "avsätta kungen",
+      "bli avsatt",
+      "avsätta regeringen"
      ],
      "labelSv": "ta makten från",
      "order": 2,
@@ -563,7 +710,16 @@
       {
        "sv": "År 1397 bildade Danmark, Norge och Sverige en union.",
        "ja": "1397{年|ねん}、デンマーク、ノルウェー、スウェーデンは{連合|れんごう}を{結成|けっせい}しました。"
+      },
+      {
+       "sv": "Sverige lämnade unionen med Danmark och Norge år 1523.",
+       "ja": "スウェーデンは1523{年|ねん}にデンマーク、ノルウェーとの{連合|れんごう}から{離|はな}れました。"
       }
+     ],
+     "collocations": [
+      "bilda en union",
+      "lämna unionen",
+      "i union med"
      ],
      "labelSv": "länder",
      "explanation": {
