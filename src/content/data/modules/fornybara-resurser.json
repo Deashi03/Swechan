@@ -1,11 +1,11 @@
 {
  "id": "m.fornybara-resurser",
- "contentVersion": 5,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Förnybara resurser",
  "titleJa": "{再生可能|さいせいかのう}な{資源|しげん}",
- "descriptionSv": "Förnybara resurser: förnybar, fossilt bränsle, ändlig, outtömlig, ta slut, solenergi, solcell, vindkraft, vindkraftverk, vattenkraft, ved, bioenergi, biobränsle, bergvärme, förbruka, ersätta och hållbar.",
- "descriptionJa": "{再生可能|さいせいかのう}な{資源|しげん}：{再生可能|さいせいかのう}な、{化石燃料|かせきねんりょう}、{有限|ゆうげん}の、{尽|つ}きることのない、{尽|つ}きる、{太陽|たいよう}エネルギー、{太陽電池|たいようでんち}、{風力|ふうりょく}、{風力発電機|ふうりょくはつでんき}、{水力|すいりょく}、{薪|まき}、バイオエネルギー、バイオ{燃料|ねんりょう}、{地中熱|ちちゅうねつ}{暖房|だんぼう}、{消費|しょうひ}する、{代|か}わりにする、{持続可能|じぞくかのう}な。",
+ "descriptionSv": "Du lär dig prata om energi som tar slut och energi som kommer tillbaka, om Sveriges vanligaste energikällor och om skillnaden mellan förnybart och hållbart.",
+ "descriptionJa": "{尽|つ}きるエネルギーと{再生|さいせい}するエネルギー、スウェーデンの{主|おも}なエネルギー{源|げん}、そして「{再生可能|さいせいかのう}」と「{持続可能|じぞくかのう}」の{違|ちが}いについて{話|はな}せるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
   "natur",
@@ -93,8 +93,8 @@
   "paragraphs": [
    "Klass 8B har tema energi. Läraren Anna börjar med en fråga: – Vad händer när olja och kol tar slut? Fossila bränslen är ändliga. Det tog miljoner år för dem att bildas, och vi förbrukar dem på några hundra år.",
    "Förnybar energi är annorlunda. Solen, vinden och vattnet kommer tillbaka hela tiden. Solens energi är nästan outtömlig. Solceller på taket gör el av solljus, och solenergi blir allt vanligare i Sverige.",
-   "Vindkraft har vuxit snabbt. På slätter och ute till havs står vindkraftverk med stora vingar. I norra Sverige finns många älvar med vattenkraft. Tillsammans med kärnkraften ger vattenkraften och vindkraften det mesta av Sveriges el.",
-   "Skogen är också en förnybar resurs. Bioenergi kommer från sådant som växer. Grenar och rester från skogen blir biobränsle som värmer hela städer, och många villor värms med ved. Andra hus har bergvärme, som tar värme från berget under huset.",
+   "Vindkraft har vuxit snabbt. I skogar och på slätter, och på några platser ute till havs, står vindkraftverk med stora vingar. I norra Sverige finns många älvar med vattenkraft. Tillsammans med kärnkraften ger vattenkraften och vindkraften det mesta av Sveriges el.",
+   "Skogen är också en förnybar resurs. Bioenergi kommer från sådant som växer. Grenar och rester från skogen blir biobränsle som värmer hela städer, och många villor värms med ved. Andra hus har bergvärme, som tar värme från berget djupt nere i marken.",
    "– Men förnybart betyder inte alltid hållbart, säger Anna. Om vi hugger ner skogen snabbare än den växer upp igen, tar den också slut. Vi kan ersätta kol och olja med förnybar energi, men vi måste också förbruka mindre."
   ],
   "questions": [
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "Fossila bränslen som kol, olja och naturgas har bildats under miljontals år och är ändliga resurser (Nationalencyklopedin; Energimyndigheten).",
-   "Vattenkraft, kärnkraft och vindkraft står tillsammans för den största delen av Sveriges elproduktion, och vindkraften har ökat snabbt sedan 2010-talet (Energimyndigheten; Energiföretagen Sverige, ”Elåret”).",
-   "Bioenergi, främst från skogens restprodukter, är en av de största energikällorna i Sveriges energitillförsel (Energimyndigheten, ”Energiläget”)."
+   {
+    "text": "Fossila bränslen som kol, olja och naturgas har bildats under miljontals år och är ändliga resurser.",
+    "source": "Nationalencyklopedin (fossila bränslen); Energimyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vattenkraft, kärnkraft och vindkraft står tillsammans för den största delen av Sveriges elproduktion, och vindkraften har ökat snabbt sedan 2010-talet.",
+    "source": "Energimyndigheten, Energiläget; Energiföretagen Sverige, Elåret",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Bioenergi, främst från skogens restprodukter, är en av de största energikällorna i Sverige och värmer bland annat städer genom fjärrvärme.",
+    "source": "Energimyndigheten, Energiläget",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Vad tycker du om vindkraftverk i naturen?",
    "Hur kan man förbruka mindre energi i vardagen?"
   ]
- }
+ },
+ "standard": 2
 }

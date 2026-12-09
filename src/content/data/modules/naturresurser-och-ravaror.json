@@ -1,11 +1,11 @@
 {
  "id": "m.naturresurser-och-ravaror",
- "contentVersion": 9,
+ "contentVersion": 10,
  "updatedAt": "2026-12-03",
  "titleSv": "Naturresurser och råvaror",
  "titleJa": "{天然資源|てんねんしげん}と{原料|げんりょう}",
- "descriptionSv": "Naturresurser och råvaror: naturresurs, råvara, mineral, malm, järnmalm, gruva, gruvarbetare, dagbrott, fyndighet, utvinna, stål, förädla, koppar, efterfrågan, litium, knapphet, skrot och gruvavfall.",
- "descriptionJa": "{天然資源|てんねんしげん}と{原料|げんりょう}：{天然資源|てんねんしげん}、{原料|げんりょう}、{鉱物|こうぶつ}、{鉱石|こうせき}、{鉄鉱石|てっこうせき}、{鉱山|こうざん}、{鉱山労働者|こうざんろうどうしゃ}、{露天掘|ろてんぼ}り、{鉱床|こうしょう}、{採取|さいしゅ}する、{鋼|はがね}、{加工|かこう}する、{銅|どう}、{需要|じゅよう}、リチウム、{不足|ふそく}、スクラップ、{鉱山廃棄物|こうざんはいきぶつ}。",
+ "descriptionSv": "Du lär dig prata om naturresurser och råvaror, om hur malm blir metall och om varför gruvor både behövs och påverkar naturen.",
+ "descriptionJa": "{天然資源|てんねんしげん}と{原料|げんりょう}、{鉱石|こうせき}が{金属|きんぞく}になるまで、そして{鉱山|こうざん}が{必要|ひつよう}である{一方|いっぽう}で{自然|しぜん}に{影響|えいきょう}を{与|あた}えることについて{話|はな}せるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
   "natur",
@@ -167,9 +167,30 @@
    }
   ],
   "factSources": [
-   "Kiruna och Malmberget i Norrbotten har stora järnmalmsfyndigheter, och Sverige står för omkring 80 procent av den järnmalm som bryts inom EU (LKAB; SGU, ”Bergverksstatistik”).",
-   "Aitik nära Gällivare är ett dagbrott och en av Europas största koppargruvor (Boliden; SGU).",
-   "Litium används i laddningsbara batterier, bland annat i elbilar och mobiltelefoner, och efterfrågan har ökat kraftigt (SGU; IEA)."
+   {
+    "text": "Kiruna och Malmberget i Norrbotten har stora järnmalmsfyndigheter, och omkring 80 procent av den järnmalm som bryts i EU kommer från LKAB:s gruvor där.",
+    "source": "LKAB; SGU, Bergverksstatistik",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Aitik nära Gällivare är ett dagbrott och en av Europas största koppargruvor.",
+    "source": "Boliden; SGU",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Litium används i laddningsbara batterier, bland annat i elbilar och mobiltelefoner, och efterfrågan har ökat kraftigt.",
+    "source": "SGU; Internationella energiorganet (IEA)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Skrot av järn och stål kan smältas om till nytt stål många gånger.",
+    "source": "Jernkontoret",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +201,6 @@
    "Skulle du vilja bo nära en gruva? Varför eller varför inte?",
    "Hur kan vi använda metaller många gånger?"
   ]
- }
+ },
+ "standard": 2
 }

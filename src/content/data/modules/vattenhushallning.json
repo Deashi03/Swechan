@@ -1,11 +1,11 @@
 {
  "id": "m.vattenhushallning",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Vattenhushållning",
  "titleJa": "{水資源|みずしげん}の{管理|かんり}",
- "descriptionSv": "Vattenhushållning: grundvatten, grundvattennivå, sötvatten, dricksvatten, vattentäkt, vattenverk, reningsverk, torka, vattenbrist, bevattningsförbud, vattenförbrukning, vattenmätare, snålspolande, regnvatten, regntunna, droppbevattning och avsaltning.",
- "descriptionJa": "{水資源|みずしげん}の{管理|かんり}：{地下水|ちかすい}、{地下水位|ちかすいい}、{淡水|たんすい}、{飲料水|いんりょうすい}、{水源|すいげん}、{浄水場|じょうすいじょう}、{下水処理場|げすいしょりじょう}、{干|かん}ばつ、{水不足|みずぶそく}、{散水禁止|さんすいきんし}、{水|みず}の{使用量|しようりょう}、{水道|すいどう}メーター、{節水型|せっすいがた}の、{雨水|あまみず}、{雨水|あまみず}タンク、{点滴|てんてき}かんがい、{海水淡水化|かいすいたんすいか}。",
+ "descriptionSv": "Du lär dig prata om var dricksvattnet kommer ifrån, vad som händer när det blir vattenbrist och hur man kan spara vatten hemma.",
+ "descriptionJa": "{飲料水|いんりょうすい}がどこから{来|く}るのか、{水不足|みずぶそく}になると{何|なに}が{起|お}こるのか、そして{家|いえ}で{水|みず}を{節約|せつやく}する{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
   "natur",
@@ -93,7 +93,7 @@
   "paragraphs": [
    "Sommaren var varm och torr. I juli kom ett brev från kommunen: det blev bevattningsförbud. Grundvattennivån var låg, och ingen fick vattna sin trädgård med slang.",
    "Ungefär hälften av dricksvattnet i Sverige kommer från grundvatten, och resten kommer från sjöar och vattendrag. En plats där man tar vatten kallas vattentäkt. I vattenverket renas vattnet, och när vi har använt det går det till reningsverket.",
-   "Sverige har mycket sötvatten, men torka kan ge vattenbrist även här. Familjen Lind tittade på vattenmätaren och blev förvånad. Deras vattenförbrukning var nästan 600 liter om dagen.",
+   "Sverige har mycket sötvatten, men torka kan ge vattenbrist även här. Familjen Lind, som är tre personer, tittade på vattenmätaren och blev förvånad. Deras vattenförbrukning var nästan 600 liter om dagen, mycket mer än i en vanlig familj.",
    "De bytte till en snålspolande dusch och började duscha kortare. Nu samlar de regnvatten från taket i en regntunna, och i trädgården har de droppbevattning.",
    "På Gotland räcker grundvattnet inte alltid. Där gör man därför en del av dricksvattnet av havsvatten genom avsaltning. – Det kostar mycket energi, så det är bättre att spara på vattnet, säger Anna Lind."
   ],
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Ungefär hälften av det kommunala dricksvattnet i Sverige kommer från grundvatten (inklusive konstgjort grundvatten) och resten från sjöar och vattendrag (Svenskt Vatten).",
-   "En person i Sverige använder i genomsnitt omkring 140 liter vatten per dygn i hemmet (Svenskt Vatten).",
-   "Region Gotland framställer en del av dricksvattnet genom avsaltning av havsvatten, eftersom grundvattnet på ön inte alltid räcker (Region Gotland).",
-   "Kommuner kan införa bevattningsförbud när grundvattennivåerna är låga, som under flera torra somrar i slutet av 2010-talet (SGU; Svenskt Vatten)."
+   {
+    "text": "Ungefär hälften av det kommunala dricksvattnet i Sverige kommer från grundvatten, inklusive konstgjort grundvatten, och resten från sjöar och vattendrag.",
+    "source": "Svenskt Vatten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En person i Sverige använder i genomsnitt omkring 140 liter vatten per dygn i hemmet.",
+    "source": "Svenskt Vatten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Region Gotland framställer en del av dricksvattnet genom avsaltning av havsvatten, eftersom grundvattnet på ön inte alltid räcker.",
+    "source": "Region Gotland",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kommuner kan införa bevattningsförbud när grundvattennivåerna är låga, som under flera torra somrar i slutet av 2010-talet.",
+    "source": "SGU (grundvattennivåer); Svenskt Vatten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Hur mycket vatten tror du att du använder varje dag?",
    "Vad kan man göra hemma för att minska vattenförbrukningen?"
   ]
- }
+ },
+ "standard": 2
 }
