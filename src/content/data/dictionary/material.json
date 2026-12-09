@@ -150,6 +150,10 @@
       {
        "sv": "Frukosten består av bröd, ost och te.",
        "ja": "{朝|あさ}ごはんは、パンとチーズとお{茶|ちゃ}です。"
+      },
+      {
+       "sv": "Blandningen bestod av salt och vatten.",
+       "ja": "その{混|ま}ぜたものは{塩|しお}と{水|みず}でできていました。"
       }
      ],
      "usageNote": {
@@ -271,6 +275,10 @@
       {
        "sv": "En viktig egenskap hos glas är att man kan se genom det.",
        "ja": "ガラスの{大切|たいせつ}な{性質|せいしつ}は、{向|む}こうが{見|み}えることです。"
+      },
+      {
+       "sv": "Metaller har många bra egenskaper.",
+       "ja": "{金属|きんぞく}には{良|よ}い{性質|せいしつ}がたくさんあります。"
       }
      ],
      "collocations": [
@@ -288,7 +296,11 @@
       "ja": "「egenskap」は、{重|おも}い・{硬|かた}い・{柔|やわ}らかい・やさしいなど、ある{物|もの}や{人|ひと}に{特有|とくゆう}のことです。{素材|そざい}は、その{性質|せいしつ}を{見|み}て{比|くら}べることができます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.fast",
@@ -324,6 +336,11 @@
      "id": "s.fast.1",
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 3,
+     "explanation": {
+      "sv": "Ett ämne kan vara fast, flytande eller en gas. Ett fast ämne har en egen form, som is, sten och trä. Om man värmer det, kan det bli flytande.",
+      "ja": "{物質|ぶっしつ}は{固体|こたい}・{液体|えきたい}・{気体|きたい}のどれかになります。{固体|こたい}は{氷|こおり}や{石|いし}や{木|き}のように、{自分|じぶん}の{形|かたち}を{持|も}っています。{温|あたた}めると{液体|えきたい}になることがあります。"
      }
     },
     {
@@ -344,9 +361,39 @@
      "id": "s.fast.2",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.fast.3",
+     "ja": "{決|き}まった、{固定|こてい}の",
+     "defSv": "Som är bestämt och inte ändras, till exempel ett pris eller ett jobb.",
+     "defJa": "{決|き}まっていて{変|か}わらない。たとえば{値段|ねだん}や{仕事|しごと}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon har ett fast jobb.",
+       "ja": "{彼女|かのじょ}には{決|き}まった{仕事|しごと}があります。"
+      }
+     ],
+     "labelSv": "som inte ändras",
+     "collocations": [
+      "fast pris",
+      "fast jobb",
+      "fast anställning"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09",
+    "coreSense": "s.fast.2"
+   }
   },
   {
    "id": "e.flytande",
@@ -383,6 +430,10 @@
      "id": "s.flytande.1",
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett flytande ämne har ingen egen form. Det rinner och får samma form som glaset eller flaskan som det är i. Vatten och mjölk är flytande.",
+      "ja": "{液体|えきたい}には{自分|じぶん}の{形|かたち}がありません。{流|なが}れて、{入|はい}っているコップやびんと{同|おな}じ{形|かたち}になります。{水|みず}や{牛乳|ぎゅうにゅう}は{液体|えきたい}です。"
      }
     },
     {
@@ -557,6 +608,7 @@
        "ja": "{水|みず}の{温度|おんど}は{何度|なんど}ですか。"
       }
      ],
+     "labelSv": "hur varmt",
      "tags": [
       "fysik"
      ],
@@ -564,8 +616,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.temperatur.2",
+     "ja": "（{体|からだ}の）{熱|ねつ}",
+     "defSv": "När kroppen är varmare än vanligt, för att man är sjuk.",
+     "defJa": "{病気|びょうき}のために、{体|からだ}がいつもより{熱|あつ}いこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnet har lite temperatur i dag.",
+       "ja": "{子|こ}どもは{今日|きょう}{少|すこ}し{熱|ねつ}があります。"
+      }
+     ],
+     "labelSv": "feber",
+     "register": "informal",
+     "collocations": [
+      "ha temperatur"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.grad",

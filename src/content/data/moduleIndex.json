@@ -3,12 +3,13 @@
  "modules": [
   {
    "id": "m.hemmet-vardag",
-   "contentVersion": 8,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 9,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Hemmet och vardagliga aktiviteter",
    "titleJa": "{家|いえ}と{毎日|まいにち}の{家事|かじ}",
-   "descriptionSv": "Rum och saker i hemmet, och det man gör varje dag: städa, tvätta, diska och laga mat.",
-   "descriptionJa": "{家|いえ}の{部屋|へや}や{物|もの}、{掃除|そうじ}・{洗濯|せんたく}・{皿洗|さらあら}い・{料理|りょうり}などの{家事|かじ}に{関|かん}する{言葉|ことば}。",
+   "descriptionSv": "Du lär dig prata om hemmet och om sysslorna där, till exempel säga vad som behöver göras när det är stökigt och berätta vem som gör vad.",
+   "descriptionJa": "{家|いえ}と{家事|かじ}について{話|はな}せるようになります。たとえば、{散|ち}らかっているときに{何|なに}をしなければならないかを{言|い}ったり、{誰|だれ}が{何|なに}をするかを{説明|せつめい}したりします。",
    "categoryId": "c.vardag.hemmet",
    "tags": [
     "vardag",
@@ -105,12 +106,13 @@
   },
   {
    "id": "m.material-amnen",
-   "contentVersion": 10,
+   "contentVersion": 11,
+   "standard": 2,
    "updatedAt": "2026-12-09",
    "titleSv": "Material och ämnen",
    "titleJa": "{材料|ざいりょう}と{物質|ぶっしつ}",
-   "descriptionSv": "Vad saker är gjorda av: ämnen, material, fast, flytande och gas. En grund för modulen om atomer.",
-   "descriptionJa": "ものは{何|なに}でできているのか。{物質|ぶっしつ}、{材料|ざいりょう}、{固体|こたい}・{液体|えきたい}・{気体|きたい}について{学|まな}びます。「{原子|げんし}と{分子|ぶんし}」の{準備|じゅんび}になるモジュールです。",
+   "descriptionSv": "Du lär dig beskriva vad saker är gjorda av och hur ett ämne kan ändra form när temperaturen ändras. Modulen är en grund för modulen om atomer.",
+   "descriptionJa": "ものが{何|なに}でできているかや、{温度|おんど}が{変|か}わると{物質|ぶっしつ}の{状態|じょうたい}がどう{変|か}わるかを{説明|せつめい}できるようになります。「{原子|げんし}と{分子|ぶんし}」の{準備|じゅんび}になるモジュールです。",
    "categoryId": "c.stem.fysik",
    "tags": [
     "kemi",
@@ -210,12 +212,13 @@
   },
   {
    "id": "m.atomer-molekyler",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomer och molekyler",
    "titleJa": "{原子|げんし}と{分子|ぶんし}",
-   "descriptionSv": "Vad ämnen består av: atomens delar, grundämnen, molekyler, kemiska föreningar och reaktioner.",
-   "descriptionJa": "{物質|ぶっしつ}は{何|なに}でできているのか。{原子|げんし}のしくみ、{元素|げんそ}、{分子|ぶんし}、{化合物|かごうぶつ}、{化学反応|かがくはんのう}について{学|まな}びます。",
+   "descriptionSv": "Du lär dig förklara på enkel svenska hur en atom är byggd, hur atomer sitter ihop till molekyler och vad som händer vid en kemisk reaktion.",
+   "descriptionJa": "{原子|げんし}のしくみ、{原子|げんし}がどのように{結|むす}びついて{分子|ぶんし}になるか、{化学反応|かがくはんのう}で{何|なに}が{起|お}こるかを、やさしいスウェーデン{語|ご}で{説明|せつめい}できるようになります。",
    "categoryId": "c.stem.fysik.partiklar",
    "tags": [
     "kemi",
@@ -294,6 +297,10 @@
      "active": true
     },
     {
+     "senseId": "s.reaktion.1",
+     "active": true
+    },
+    {
      "senseId": "s.kemisk.1",
      "active": true
     },
@@ -303,10 +310,6 @@
     },
     {
      "senseId": "s.reagera.1",
-     "active": true
-    },
-    {
-     "senseId": "s.reaktion.1",
      "active": true
     }
    ],
@@ -1834,8 +1837,8 @@
   },
   {
    "id": "m.hallbarhet-och-forvaring",
-   "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Hållbarhet och förvaring",
    "titleJa": "{食品|しょくひん}の{保存|ほぞん}と{日|ひ}もち",
    "descriptionSv": "Hur man förvarar mat i kylskåp, frys och skafferi, vad bäst före betyder och hur man undviker att slänga mat.",
@@ -3918,8 +3921,8 @@
   },
   {
    "id": "m.matsvinn-och-rester",
-   "contentVersion": 2,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 3,
+   "updatedAt": "2026-12-09",
    "titleSv": "Matsvinn och rester",
    "titleJa": "{食品|しょくひん}ロスと{残|のこ}り{物|もの}",
    "descriptionSv": "Du lär dig prata om hur man slänger mindre mat: planera inköpen, använda det som blir över och sortera det som ändå måste slängas.",
@@ -9205,8 +9208,8 @@
   },
   {
    "id": "m.tygers-egenskaper",
-   "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Tygers egenskaper",
    "titleJa": "{布|ぬの}の{特性|とくせい}",
    "descriptionSv": "Att förstå vad som står om tyget när man köper kläder för regn, kyla och träning, och att välja rätt material.",
@@ -34979,8 +34982,8 @@
   {
    "standard": 2,
    "id": "m.familjens-ansvarsfordelning",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Familjens ansvarsfördelning",
    "titleJa": "{家庭内|かていない}の{役割分担|やくわりぶんたん}",
    "descriptionSv": "Lär dig prata om hur en familj delar på ansvaret hemma, och om hur könsrollerna har förändrats.",
@@ -82494,8 +82497,8 @@
   },
   {
    "id": "m.existens-och-varande",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Existens och varande",
    "titleJa": "{存在|そんざい}と{有|う}",
    "descriptionSv": "Lär dig att tala om några av filosofins största frågor: vad det betyder att något existerar, vad ting består av och vad som gör något till det det är.",
@@ -91942,7 +91945,7 @@
   },
   {
    "id": "m.mineralens-egenskaper",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Mineralens egenskaper",
    "titleJa": "{鉱物|こうぶつ}の{性質|せいしつ}",
@@ -92290,8 +92293,8 @@
   },
   {
    "id": "m.jordskorpan",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Jordskorpan",
    "titleJa": "{地殻|ちかく}",
    "descriptionSv": "Lär dig tala om jordklotets yttersta skikt: hur tunn jordskorpan är, hur kontinental och oceanisk jordskorpa skiljer sig åt och hur djupt människor har kunnat borra.",
@@ -92375,7 +92378,7 @@
   },
   {
    "id": "m.manteln-och-karnan",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Manteln och kärnan",
    "titleJa": "マントルと{核|かく}",
@@ -93419,8 +93422,8 @@
   },
   {
    "id": "m.vattnets-kretslopp",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Vattnets kretslopp",
    "titleJa": "{水|みず}の{循環|じゅんかん}",
    "descriptionSv": "Lär dig beskriva hur vattnet går runt mellan hav, luft och mark: hur det avdunstar, blir moln och nederbörd och till slut blir grundvatten.",
@@ -94196,7 +94199,7 @@
   },
   {
    "id": "m.lera-och-silt",
-   "contentVersion": 13,
+   "contentVersion": 14,
    "updatedAt": "2026-12-09",
    "titleSv": "Lera och silt",
    "titleJa": "{粘土|ねんど}とシルト",
@@ -94471,7 +94474,7 @@
   },
   {
    "id": "m.erosion-och-vittring",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Erosion och vittring",
    "titleJa": "{浸食|しんしょく}と{風化|ふうか}",
@@ -95206,8 +95209,8 @@
   },
   {
    "id": "m.varme-och-kyla",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Värme och kyla",
    "titleJa": "{暑|あつ}さと{寒|さむ}さ",
    "descriptionSv": "Lär dig att prata om temperatur och om hur värme och kyla känns, från kvav sommarhetta till råkalla och isande vinterdagar, och om skillnaden mellan norra och södra Sverige.",
@@ -95390,7 +95393,7 @@
   },
   {
    "id": "m.luftens-sammansattning",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Luftens sammansättning",
    "titleJa": "{空気|くうき}の{組成|そせい}",
@@ -95657,8 +95660,8 @@
   },
   {
    "id": "m.temperatur-och-varmeoverforing",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Temperatur och värmeöverföring",
    "titleJa": "{温度|おんど}と{熱|ねつ}の{移動|いどう}",
    "descriptionSv": "Lär dig hur värme flyttar sig från varma till kalla saker, varför mörka ytor blir varmare än ljusa och hur värmen sprids i ett rum och i atmosfären.",
@@ -95827,8 +95830,8 @@
   },
   {
    "id": "m.molnbildning",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Molnbildning",
    "titleJa": "{雲|くも}のでき{方|かた}",
    "descriptionSv": "Lär dig hur ett moln blir till: vad som får luften att stiga, varför den svalnar och hur vattenångan blir till droppar och iskristaller.",
@@ -96256,8 +96259,8 @@
   },
   {
    "id": "m.aska-och-blixtar",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Åska och blixtar",
    "titleJa": "{雷|かみなり}と{稲妻|いなずま}",
    "descriptionSv": "Lär dig förklara hur åska och blixtar uppstår, räkna ut hur långt bort ett åskväder är och veta hur man skyddar sig när det åskar.",
@@ -96511,7 +96514,7 @@
   },
   {
    "id": "m.vaderfronter",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "updatedAt": "2026-12-09",
    "titleSv": "Väderfronter",
    "titleJa": "{前線|ぜんせん}",
@@ -104823,8 +104826,8 @@
   },
   {
    "id": "m.svampplockning-och-sakerhet",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Svampplockning och säkerhet",
    "titleJa": "きのこ{採|と}りと{安全|あんぜん}",
    "descriptionSv": "Lär dig vad du behöver på en svamptur, hur du plockar svamp på ett säkert sätt och vad du gör för att inte gå vilse i skogen.",
@@ -107630,7 +107633,7 @@
   },
   {
    "id": "m.genetisk-variation-i-ekosystem",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Genetisk variation i ekosystem",
    "titleJa": "{生態系|せいたいけい}の{遺伝的多様性|いでんてきたようせい}",
@@ -108200,7 +108203,7 @@
   },
   {
    "id": "m.luftfororeningar",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Luftföroreningar",
    "titleJa": "{大気汚染|たいきおせん}",
@@ -118805,7 +118808,7 @@
   },
   {
    "id": "m.differentialekvationer",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Differentialekvationer",
    "titleJa": "{微分方程式|びぶんほうていしき}",
@@ -121761,7 +121764,7 @@
   },
   {
    "id": "m.kraft-och-massa",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Kraft och massa",
    "titleJa": "{力|ちから}と{質量|しつりょう}",
@@ -121853,7 +121856,7 @@
   },
   {
    "id": "m.newtons-rorelselagar",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Newtons rörelselagar",
    "titleJa": "ニュートンの{運動|うんどう}の{法則|ほうそく}",
@@ -122033,7 +122036,7 @@
   },
   {
    "id": "m.rorelsemangd-och-impuls",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Rörelsemängd och impuls",
    "titleJa": "{運動量|うんどうりょう}と{力積|りきせき}",
@@ -122572,7 +122575,7 @@
   },
   {
    "id": "m.resonans",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Resonans",
    "titleJa": "{共振|きょうしん}と{共鳴|きょうめい}",
@@ -123487,8 +123490,8 @@
   },
   {
    "id": "m.elektrisk-laddning",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektrisk laddning",
    "titleJa": "{電荷|でんか}",
    "descriptionSv": "Lär dig hur atomer kan få positiv eller negativ laddning, varför olika laddningar attraherar och lika laddningar repellerar varandra, och varför man får en stöt av statisk elektricitet en torr vinterdag.",
@@ -123755,8 +123758,8 @@
   },
   {
    "id": "m.elektriska-falt",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektriska fält",
    "titleJa": "{電場|でんば}",
    "descriptionSv": "Lär dig vad ett elektriskt fält är och hur man ritar det med fältlinjer, hur blixtar uppstår i ett åskmoln, och varför man är skyddad i en bil som fungerar som en Faradays bur.",
@@ -124112,8 +124115,8 @@
   },
   {
    "id": "m.temperatur-och-varme",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Temperatur och värme",
    "titleJa": "{温度|おんど}と{熱|ねつ}",
    "descriptionSv": "Lär dig skillnaden mellan temperatur och värme, hur man mäter temperatur i grader Celsius och i kelvin och varför varma och kalla saker till slut får samma temperatur.",
@@ -124204,8 +124207,8 @@
   },
   {
    "id": "m.aggregationstillstand",
-   "contentVersion": 14,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 15,
+   "updatedAt": "2026-12-09",
    "titleSv": "Aggregationstillstånd",
    "titleJa": "{物質|ぶっしつ}の{状態|じょうたい}",
    "descriptionSv": "Lär dig beskriva hur ämnen går mellan fast form, flytande form och gas, till exempel när is smälter, vatten kokar eller torris sublimerar.",
@@ -124296,7 +124299,7 @@
   },
   {
    "id": "m.varmekapacitet",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Värmekapacitet",
    "titleJa": "{熱容量|ねつようりょう}",
@@ -124572,8 +124575,8 @@
   },
   {
    "id": "m.entropi",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Entropi",
    "titleJa": "エントロピー",
    "descriptionSv": "Lär dig vad entropi betyder och varför saker blandas och sprids ut av sig själva men aldrig blir ordnade igen av sig själva.",
@@ -124756,7 +124759,7 @@
   },
   {
    "id": "m.atomer-och-subatomara-partiklar",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "updatedAt": "2026-12-09",
    "titleSv": "Atomer och subatomära partiklar",
    "titleJa": "{原子|げんし}と{亜原子粒子|あげんしりゅうし}",
@@ -124848,7 +124851,7 @@
   },
   {
    "id": "m.elektroner-och-kvanttal",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Elektroner och kvanttal",
    "titleJa": "{電子|でんし}と{量子数|りょうしすう}",
@@ -125388,8 +125391,8 @@
   },
   {
    "id": "m.atomens-grunddelar",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomens grunddelar",
    "titleJa": "{原子|げんし}の{基本的|きほんてき}な{構成|こうせい}",
    "descriptionSv": "Lär dig vad en atom består av – kärna, protoner, neutroner och elektroner – och hur positiva och negativa laddningar drar till sig eller stöter bort varandra, till exempel när en ballong fastnar i håret.",
@@ -125480,8 +125483,8 @@
   },
   {
    "id": "m.grundamnen",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Grundämnen",
    "titleJa": "{元素|げんそ}",
    "descriptionSv": "Lär dig vad ett grundämne är och känn igen vanliga grundämnen i vardagen: i luften, i köket, i simhallen och i mobilen.",
@@ -125568,8 +125571,8 @@
   },
   {
    "id": "m.atomnummer-och-masstal",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomnummer och masstal",
    "titleJa": "{原子番号|げんしばんごう}と{質量数|しつりょうすう}",
    "descriptionSv": "Lär dig läsa en ruta i periodiska systemet och räkna ut hur många protoner, neutroner och elektroner en atom har med hjälp av atomnummer och masstal.",
@@ -125660,7 +125663,7 @@
   },
   {
    "id": "m.periodiska-systemets-grupper",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Periodiska systemets grupper",
    "titleJa": "{周期表|しゅうきひょう}の{族|ぞく}",
@@ -125844,7 +125847,7 @@
   },
   {
    "id": "m.isotoper",
-   "contentVersion": 7,
+   "contentVersion": 8,
    "updatedAt": "2026-12-09",
    "titleSv": "Isotoper",
    "titleJa": "{同位体|どういたい}",
@@ -125936,8 +125939,8 @@
   },
   {
    "id": "m.elektronskal-och-valenselektroner",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektronskal och valenselektroner",
    "titleJa": "{電子殻|でんしかく}と{価電子|かでんし}",
    "descriptionSv": "Lär dig hur elektronerna är fördelade i skal, varför ädelgaserna är stabila och hur natrium och klor byter elektroner och blir salt.",
@@ -126028,8 +126031,8 @@
   },
   {
    "id": "m.molekyler-och-kemiska-formler",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Molekyler och kemiska formler",
    "titleJa": "{分子|ぶんし}と{化学式|かがくしき}",
    "descriptionSv": "Lär dig hur atomer binder till varandra och bildar molekyler, och hur man läser och skriver kemiska formler som H₂O, O₂ och CO₂.",
@@ -126120,8 +126123,8 @@
   },
   {
    "id": "m.kovalenta-bindningar",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kovalenta bindningar",
    "titleJa": "{共有結合|きょうゆうけつごう}",
    "descriptionSv": "Lär dig hur atomer delar på elektronpar i kovalenta bindningar och vad skillnaden är mellan enkel-, dubbel- och trippelbindningar.",
@@ -126208,8 +126211,8 @@
   },
   {
    "id": "m.joner-och-jonbindning",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Joner och jonbindning",
    "titleJa": "イオンとイオン{結合|けつごう}",
    "descriptionSv": "Lär dig hur atomer blir positiva och negativa joner och hur jonbindningar håller ihop salter som natriumklorid i kristaller.",
@@ -126640,8 +126643,8 @@
   },
   {
    "id": "m.reaktanter-och-produkter",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Reaktanter och produkter",
    "titleJa": "{反応物|はんのうぶつ}と{生成物|せいせいぶつ}",
    "descriptionSv": "Lär dig skilja på kemiska och fysikaliska förändringar, vad reaktanter och produkter är och varför vissa reaktioner ger ifrån sig värme medan andra tar upp värme – med exempel från bakning och köket.",
@@ -126728,7 +126731,7 @@
   },
   {
    "id": "m.reaktionsformler",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Reaktionsformler",
    "titleJa": "{化学反応式|かがくはんのうしき}",
@@ -126824,7 +126827,7 @@
   },
   {
    "id": "m.balansera-reaktioner",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Balansera reaktioner",
    "titleJa": "{化学反応式|かがくはんのうしき}の{係数|けいすう}を{合|あ}わせる",
@@ -127008,7 +127011,7 @@
   },
   {
    "id": "m.oxidation-och-reduktion",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Oxidation och reduktion",
    "titleJa": "{酸化|さんか}と{還元|かんげん}",
@@ -127192,8 +127195,8 @@
   },
   {
    "id": "m.reaktionshastighet",
-   "contentVersion": 13,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 14,
+   "updatedAt": "2026-12-09",
    "titleSv": "Reaktionshastighet",
    "titleJa": "{反応速度|はんのうそくど}",
    "descriptionSv": "Lär dig vad som gör att en kemisk reaktion går snabbt eller långsamt – temperatur, kontaktyta och katalysatorer – med exempel från köket och matförvaring.",
@@ -127460,8 +127463,8 @@
   },
   {
    "id": "m.starka-och-svaga-syror",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Starka och svaga syror",
    "titleJa": "{強酸|きょうさん}と{弱酸|じゃくさん}",
    "descriptionSv": "Lär dig skillnaden mellan starka och svaga syror, vad som händer när en syra lämnar ifrån sig vätejoner och varför stark inte betyder samma sak som koncentrerad.",
@@ -127900,8 +127903,8 @@
   },
   {
    "id": "m.kolvaten",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kolväten",
    "titleJa": "{炭化水素|たんかすいそ}",
    "descriptionSv": "Lär dig vad kolväten är, hur olja delas upp i gasol, bensin och asfalt efter kolkedjornas längd och varför fossila bränslen påverkar klimatet.",
@@ -128536,8 +128539,8 @@
   },
   {
    "id": "m.laboratorieglas",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Laboratorieglas",
    "titleJa": "{実験器具|じっけんきぐ}（ガラス{器具|きぐ}）",
    "descriptionSv": "Lär dig känna igen och använda glas och redskap i skolans laboratorium, till exempel provrör, bägare och kolvar, och hur man hanterar dem säkert.",
@@ -128809,7 +128812,7 @@
   },
   {
    "id": "m.vaga-och-mata",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Väga och mäta",
    "titleJa": "{量|はか}ることと{測|はか}ること",
@@ -129701,8 +129704,8 @@
   },
   {
    "id": "m.cellsignalering",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Cellsignalering",
    "titleJa": "{細胞|さいぼう}の{情報伝達|じょうほうでんたつ}",
    "descriptionSv": "Lär dig hur celler skickar signaler till varandra med ämnen och receptorer, och hur allergi, kaffe, lukt och hormoner hänger ihop med cellsignalering.",
@@ -129793,8 +129796,8 @@
   },
   {
    "id": "m.dna-och-rna",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "DNA och RNA",
    "titleJa": "DNAとRNA",
    "descriptionSv": "Lär dig hur DNA och RNA är byggda, hur baserna passar ihop och hur man kan få fram DNA ur jordgubbar i köket.",
@@ -129881,7 +129884,7 @@
   },
   {
    "id": "m.gener-och-kromosomer",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Gener och kromosomer",
    "titleJa": "{遺伝子|いでんし}と{染色体|せんしょくたい}",
@@ -130417,7 +130420,7 @@
   },
   {
    "id": "m.naturligt-urval",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Naturligt urval",
    "titleJa": "{自然選択|しぜんせんたく}",
@@ -133376,8 +133379,8 @@
   },
   {
    "id": "m.gasjattarna",
-   "contentVersion": 16,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 17,
+   "updatedAt": "2026-12-09",
    "titleSv": "Gasjättarna",
    "titleJa": "{巨大|きょだい}ガス{惑星|わくせい}",
    "descriptionSv": "Lär dig beskriva de stora planeterna långt från solen: vad de består av, deras stormar, ringar och månar, och skillnaden mellan gasjättar och isjättar.",
@@ -134365,7 +134368,7 @@
   },
   {
    "id": "m.karnfusion-i-stjarnor",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Kärnfusion i stjärnor",
    "titleJa": "{恒星|こうせい}の{核融合|かくゆうごう}",
@@ -134640,7 +134643,7 @@
   },
   {
    "id": "m.supernovor",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Supernovor",
    "titleJa": "{超新星|ちょうしんせい}",
@@ -134733,8 +134736,8 @@
   },
   {
    "id": "m.neutronstjarnor",
-   "contentVersion": 12,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 13,
+   "updatedAt": "2026-12-09",
    "titleSv": "Neutronstjärnor",
    "titleJa": "{中性子星|ちゅうせいしせい}",
    "descriptionSv": "Lär dig beskriva neutronstjärnor och pulsarer: hur hårt materia kan pressas ihop, varför en pulsar blinkar som en fyr och vad som händer när två neutronstjärnor kolliderar.",
@@ -135368,7 +135371,7 @@
   },
   {
    "id": "m.mork-materia",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Mörk materia",
    "titleJa": "ダークマター（{暗黒物質|あんこくぶっしつ}）",
@@ -135457,7 +135460,7 @@
   },
   {
    "id": "m.kosmisk-bakgrundsstralning",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Kosmisk bakgrundsstrålning",
    "titleJa": "{宇宙|うちゅう}マイクロ{波|は}{背景放射|はいけいほうしゃ}",
@@ -135550,7 +135553,7 @@
   },
   {
    "id": "m.raketer-och-raketmotorer",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Raketer och raketmotorer",
    "titleJa": "ロケットとロケットエンジン",
@@ -136360,7 +136363,7 @@
   },
   {
    "id": "m.spektroskopi",
-   "contentVersion": 13,
+   "contentVersion": 14,
    "updatedAt": "2026-12-09",
    "titleSv": "Spektroskopi",
    "titleJa": "{分光学|ぶんこうがく}",
@@ -141053,7 +141056,7 @@
   },
   {
    "id": "m.listor-och-objekt",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Listor och objekt",
    "titleJa": "リストとオブジェクト",
@@ -143287,7 +143290,7 @@
   },
   {
    "id": "m.modeller-och-parametrar",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Modeller och parametrar",
    "titleJa": "モデルとパラメーター",
@@ -144638,7 +144641,7 @@
   },
   {
    "id": "m.kondensatorer",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Kondensatorer",
    "titleJa": "コンデンサー",
@@ -149908,8 +149911,8 @@
   },
   {
    "id": "m.kompositmaterial",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kompositmaterial",
    "titleJa": "{複合材料|ふくごうざいりょう}",
    "descriptionSv": "Vad ett kompositmaterial är och varför man kombinerar material: hur fibrer och harts blir lätta och starka material i cyklar, båtar och vindkraftverk, och hur armering och gips används i hus. Texten handlar om en cykel av kolfiber och om att bygga.",
@@ -150187,7 +150190,7 @@
   },
   {
    "id": "m.gjutning",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Gjutning",
    "titleJa": "{鋳造|ちゅうぞう}",
@@ -152322,7 +152325,7 @@
   },
   {
    "id": "m.bjalklag",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Bjälklag",
    "titleJa": "{床組|ゆかぐ}み",
@@ -161205,7 +161208,7 @@
   },
   {
    "id": "m.miljo-och-personbeskrivning",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Miljö- och personbeskrivning",
    "titleJa": "{舞台|ぶたい}と{人物|じんぶつ}の{描写|びょうしゃ}",
@@ -175838,8 +175841,8 @@
   },
   {
    "id": "m.rollspelssystem",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Rollspelssystem",
    "titleJa": "RPGのしくみ",
    "descriptionSv": "Du lär dig att förklara hur ett rollspel fungerar: hur en spelfigur blir starkare med erfarenhetspoäng och ny utrustning, vad man gör när livet tar slut och hur datorns rollspel hänger ihop med rollspel runt ett bord.",
