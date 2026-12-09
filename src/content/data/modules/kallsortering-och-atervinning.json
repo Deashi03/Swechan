@@ -1,11 +1,11 @@
 {
  "id": "m.kallsortering-och-atervinning",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-09",
  "titleSv": "Källsortering och återvinning",
  "titleJa": "ごみの{分別|ぶんべつ}とリサイクル",
- "descriptionSv": "Källsortering och återvinning: källsortering, källsortera, återvinningsstation, matavfall, biogas, restavfall, energiåtervinning, pappersförpackning, platta till, glasförpackning, skölja ur, färgat glas, ofärgat glas, pant, pantburk, materialåtervinning och återvunnen.",
- "descriptionJa": "ごみの{分別|ぶんべつ}とリサイクル：ごみの{分別|ぶんべつ}、ごみを{分別|ぶんべつ}する、リサイクルステーション、{生|なま}ごみ、バイオガス、その{他|た}のごみ、サーマルリサイクル、{紙|かみ}の{容器|ようき}・{包装|ほうそう}、{平|たい}らにつぶす、ガラス{容器|ようき}、すすぐ、{色|いろ}つきガラス、{無色|むしょく}ガラス、デポジット、デポジット{付|つ}きの{缶|かん}、マテリアルリサイクル、リサイクルされた。",
+ "descriptionSv": "Du lär dig hur källsorteringen fungerar i ett svenskt hem, vad som händer med matavfall, restavfall och förpackningar och varför materialåtervinning är bättre än att bränna soporna.",
+ "descriptionJa": "スウェーデンの{家庭|かてい}でごみの{分別|ぶんべつ}がどう{行|おこな}われるか、{生|なま}ごみ、その{他|た}のごみ、{容器|ようき}・{包装|ほうそう}がどうなるか、なぜマテリアルリサイクルのほうが{燃|も}やすよりよいのかを{学|まな}びます。",
  "categoryId": "R05-A05-T04",
  "tags": [
   "natur",
@@ -92,11 +92,11 @@
  "reading": {
   "titleSv": "Rätt sak i rätt kärl",
   "paragraphs": [
-   "Yui har precis flyttat till en lägenhet i Malmö. Under diskbänken i köket står flera små kärl. Hennes granne Erik visar hur källsorteringen fungerar i huset.",
+   "Yui har precis flyttat till en lägenhet i Malmö. Under diskbänken i köket står flera små kärl. Hennes granne Nils visar hur källsorteringen fungerar i huset.",
    "Matavfallet lägger man i en papperspåse. Det blir biogas och gödsel. Restavfall är det som blir kvar, till exempel blöjor och dammsugarpåsar. Det går till energiåtervinning: man bränner det och får värme till husen och el.",
    "Förpackningar lämnar man på återvinningsstationen eller i husets soprum. Pappersförpackningar ska man platta till, och glasförpackningar ska man skölja ur. Glaset sorteras i färgat glas och ofärgat glas.",
-   "Burkar och flaskor med pant lämnar man i affären. – En pantburk ger en krona tillbaka, säger Erik. Det är som att hitta pengar på gatan!",
-   "Materialåtervinning är bättre än energiåtervinning, förklarar Erik. Av gamla burkar kan man göra nya burkar, och återvunnen plast kan bli nya förpackningar. Yui tycker att det är mycket att lära sig, men hon känner igen idén. I Japan källsorterar man också noga."
+   "Burkar och flaskor med pant lämnar man i affären. – En pantburk ger oftast två kronor tillbaka, säger Nils. Det är som att hitta pengar på gatan!",
+   "Materialåtervinning är bättre än energiåtervinning, förklarar Nils. Av gamla burkar kan man göra nya burkar, och återvunnen plast kan bli nya förpackningar. Yui tycker att det är mycket att lära sig, men hon känner igen idén. I Japan källsorterar man också noga."
   ],
   "questions": [
    {
@@ -157,17 +157,37 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tycker att energiåtervinning är bättre än materialåtervinning.",
+    "statementSv": "Nils tycker att energiåtervinning är bättre än materialåtervinning.",
     "correct": false,
-    "explanationSv": "Materialåtervinning är bättre än energiåtervinning, förklarar Erik.",
-    "explanationJa": "エリックはマテリアルリサイクルのほうがよいと{言|い}っています。"
+    "explanationSv": "Materialåtervinning är bättre än energiåtervinning, förklarar Nils.",
+    "explanationJa": "ニルスはマテリアルリサイクルのほうがよいと{言|い}っています。"
    }
   ],
   "factSources": [
-   "Matavfall rötas ofta till biogas och biogödsel; restavfall går till energiåtervinning, där värmen blir fjärrvärme och el (Avfall Sverige).",
-   "Enligt avfallshierarkin är materialåtervinning bättre än energiåtervinning, som i sin tur är bättre än deponering (EU:s avfallsdirektiv, Naturvårdsverket).",
-   "Glasförpackningar sorteras i färgat och ofärgat glas (Förpackningsinsamlingen / FTI).",
-   "Panten på en vanlig burk är en krona i Sverige (Returpack/Pantamera)."
+   {
+    "text": "Matavfall rötas ofta till biogas och biogödsel; restavfall går till energiåtervinning, där värmen blir fjärrvärme och el.",
+    "source": "Avfall Sverige, ”Svensk avfallshantering”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Enligt avfallshierarkin är materialåtervinning bättre än energiåtervinning, som i sin tur är bättre än deponering.",
+    "source": "EU:s avfallsdirektiv (2008/98/EG); Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Glasförpackningar sorteras i färgat och ofärgat glas.",
+    "source": "Avfall Sverige, Sorteringsguiden",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Panten på burkar och små PET-flaskor höjdes den 1 september 2025 från en krona till två kronor; under en övergångstid gäller beloppet som står på förpackningen.",
+    "source": "Returpack/Pantamera, ”Pant och avgifter 2026”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +198,6 @@
    "Hur skiljer sig källsorteringen i Sverige från den i ditt hemland?",
    "Brukar du panta burkar och flaskor?"
   ]
- }
+ },
+ "standard": 2
 }

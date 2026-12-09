@@ -1,11 +1,11 @@
 {
  "id": "m.naturvard",
- "contentVersion": 9,
+ "contentVersion": 10,
  "updatedAt": "2026-12-09",
  "titleSv": "Naturvård",
  "titleJa": "{自然保護|しぜんほご}",
- "descriptionSv": "Naturvård: naturvård, bevara, naturvärde, skötsel, slåtter, beta, växa igen, röja, ideell, volontär, fågelholk, insektshotell, övervaka, naturvårdsbränning, naturhänsyn, död ved, lämna kvar och kantzon.",
- "descriptionJa": "{自然保護|しぜんほご}：{自然保護|しぜんほご}、{守|まも}り{続|つづ}ける、{自然|しぜん}の{価値|かち}、{管理|かんり}、{草刈|くさか}り、{草|くさ}を{食|は}む、{草木|くさき}に{覆|おお}われる、{切|き}り{開|ひら}く、ボランティアの、ボランティア、{巣箱|すばこ}、{虫|むし}のホテル、{監視|かんし}する、{計画的|けいかくてき}な{野焼|のや}き、{自然|しぜん}への{配慮|はいりょ}、{枯|か}れ{木|き}、{残|のこ}す、{緩衝帯|かんしょうたい}。",
+ "descriptionSv": "Du lär dig beskriva praktisk naturvård, som slåtter, röjning och övervakning av arter, och förklara hur skogsbruket ska ta hänsyn till naturen.",
+ "descriptionJa": "{草刈|くさか}り、{低木|ていぼく}の{切|き}り{払|はら}い、{種|しゅ}の{監視|かんし}などの{実際|じっさい}の{自然保護|しぜんほご}を{説明|せつめい}し、{林業|りんぎょう}が{自然|しぜん}にどう{配慮|はいりょ}すべきかを{述|の}べられるようになります。",
  "categoryId": "R05-A05-T03",
  "tags": [
   "natur",
@@ -167,10 +167,24 @@
    }
   ],
   "factSources": [
-   "Naturvårdsbränning används av bland andra länsstyrelser och skogsbolag för att gynna brandberoende arter, till exempel vissa skalbaggar och svampar (Naturvårdsverket; Skogsstyrelsen).",
-   "Enligt skogsvårdslagen (30 §) ska den som brukar skog ta hänsyn till naturvårdens intressen, till exempel genom att spara äldre träd, död ved och skyddszoner (kantzoner) mot vattendrag (Skogsstyrelsen, ”Miljöhänsyn”).",
-   "Frivilliga övervakar dagfjärilar i hela Sverige inom Svensk dagfjärilsövervakning (Lunds universitet, Naturvårdsverket).",
-   "Föreningen, ängen, Yusuf och Lena är påhittade."
+   {
+    "text": "Naturvårdsbränning används av bland andra länsstyrelser och skogsbolag för att gynna arter som behöver brand, till exempel vissa skalbaggar och svampar.",
+    "source": "Naturvårdsverket; Skogsstyrelsen, ”Naturvårdsbränning”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enligt skogsvårdslagen (30 §) ska den som brukar skog ta hänsyn till naturvårdens intressen, till exempel genom att spara äldre träd, död ved och skyddszoner (kantzoner) mot vattendrag.",
+    "source": "Skogsstyrelsen, ”Miljöhänsyn”; skogsvårdslagen 30 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Frivilliga räknar dagfjärilar i hela Sverige inom Svensk dagfjärilsövervakning.",
+    "source": "Lunds universitet; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +195,6 @@
    "Vad tycker du om att man bränner skog med flit?",
    "Vilken plats nära dig har höga naturvärden?"
   ]
- }
+ },
+ "standard": 2
 }

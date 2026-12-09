@@ -1,11 +1,11 @@
 {
  "id": "m.hotade-arter",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-09",
  "titleSv": "Hotade arter",
  "titleJa": "{絶滅危惧種|ぜつめつきぐしゅ}",
- "descriptionSv": "Hotade arter: hotad, utrotningshotad, rödlista, rödlistad, bestånd, livskraftig, nära hotad, sårbar, utdöd, dö ut, utrota, överfiske, tjuvjakt, fridlyst, artskydd, återhämta sig, ål och fjällräv.",
- "descriptionJa": "{絶滅危惧種|ぜつめつきぐしゅ}：{絶滅|ぜつめつ}のおそれがある、{絶滅|ぜつめつ}の{危機|きき}にある、レッドリスト、レッドリストに{載|の}っている、{生息数|せいそくすう}、{健全|けんぜん}な、{準絶滅危惧|じゅんぜつめつきぐ}の、{傷|きず}つきやすい、{絶滅|ぜつめつ}した、{絶滅|ぜつめつ}する、{根絶|こんぜつ}する、{乱獲|らんかく}、{密猟|みつりょう}、{保護|ほご}されている、{種|しゅ}の{保護|ほご}、{回復|かいふく}する、ウナギ、ホッキョクギツネ。",
+ "descriptionSv": "Du lär dig hur rödlistan delar in arter efter hur hotade de är, vad som hotar ålen, torsken och fjällräven och hur artskydd kan hjälpa en art att återhämta sig.",
+ "descriptionJa": "レッドリストが{絶滅|ぜつめつ}の{危険度|きけんど}によって{種|しゅ}をどう{分|わ}けるか、ウナギ、タラ、ホッキョクギツネを{何|なに}が{脅|おびや}かしているか、{種|しゅ}の{保護|ほご}がどのように{回復|かいふく}を{助|たす}けるかを{学|まな}びます。",
  "categoryId": "R05-A05-T03",
  "tags": [
   "natur",
@@ -167,12 +167,36 @@
    }
   ],
   "factSources": [
-   "Den svenska rödlistan tas fram av SLU Artdatabanken ungefär vart femte år (2000, 2005, 2010, 2015, 2020, 2025) och använder IUCN:s kategorier: nationellt utdöd, akut hotad, starkt hotad, sårbar, nära hotad, kunskapsbrist och livskraftig; akut hotad, starkt hotad och sårbar räknas som hotade (SLU Artdatabanken, ”Rödlistan”).",
-   "Ålen är bedömd som akut hotad i Sverige; vandringshinder som dammar och kraftverk samt fiske nämns bland orsakerna (SLU Artdatabanken; Havs- och vattenmyndigheten).",
-   "Det östra beståndet av torsk i Östersjön är så svagt att riktat fiske har varit stoppat sedan 2019/2020 (Havs- och vattenmyndigheten; EU).",
-   "Fjällräven jagades hårt för pälsen i början av 1900-talet och har varit fridlyst i Sverige sedan 1928; tack vare bland annat stödutfodring och jakt på rödräv har beståndet ökat något, men arten är fortfarande rödlistad (Naturvårdsverket, åtgärdsprogram för fjällräv; SLU Artdatabanken).",
-   "Illegal jakt är ett hot mot stora rovdjur som varg, järv och lodjur i Sverige (Naturvårdsverket; Polisen).",
-   "Sara är påhittad. Hon sammanfattar rödlistans kategorier förenklat: ”utdöd” står i rödlistan för nationellt utdöd."
+   {
+    "text": "Den svenska rödlistan tas fram av SLU Artdatabanken ungefär vart femte år (senast 2025) och använder IUCN:s kategorier: nationellt utdöd, akut hotad, starkt hotad, sårbar, nära hotad, kunskapsbrist och livskraftig. Akut hotad, starkt hotad och sårbar räknas som hotade. Texten skriver förenklat ”utdöda i Sverige” om kategorin nationellt utdöd.",
+    "source": "SLU Artdatabanken, ”Rödlistan”; Sveriges rödlista 2025",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ålen är bedömd som akut hotad i Sverige; vandringshinder som dammar och kraftverk och fiske är bland orsakerna.",
+    "source": "SLU Artdatabanken; Havs- och vattenmyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det östra beståndet av torsk i Östersjön är så svagt att riktat fiske har varit stoppat sedan 2019.",
+    "source": "Havs- och vattenmyndigheten; EU:s fiskeregler för Östersjön",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fjällräven jagades hårt för pälsen i början av 1900-talet och har varit fridlyst i Sverige sedan 1928. Tack vare bland annat stödutfodring har beståndet ökat något, men arten är fortfarande hotad.",
+    "source": "Naturvårdsverket, åtgärdsprogram för fjällräv 2025–2029; SLU Artdatabanken",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Illegal jakt är ett hot mot stora rovdjur som varg, järv och lodjur i Sverige.",
+    "source": "Naturvårdsverket; Polisen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -183,5 +207,6 @@
    "Är det viktigt att rädda en art som nästan har dött ut? Varför?",
    "Vad kan en vanlig person göra för hotade arter?"
   ]
- }
+ },
+ "standard": 2
 }

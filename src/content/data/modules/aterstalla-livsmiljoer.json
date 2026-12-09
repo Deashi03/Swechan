@@ -1,11 +1,11 @@
 {
  "id": "m.aterstalla-livsmiljoer",
- "contentVersion": 12,
+ "contentVersion": 13,
  "updatedAt": "2026-12-09",
  "titleSv": "Återställa livsmiljöer",
  "titleJa": "{生息地|せいそくち}の{再生|さいせい}",
- "descriptionSv": "Återställa livsmiljöer: återställa, våtmark, dike, fylla igen, vattennivå, restaurering, vattendrag, kraftverk, vandringshinder, fisktrappa, slingra sig, plantera, fragmenterad, spridningskorridor, sammanhängande, återinföra, bäver och dämma upp.",
- "descriptionJa": "{生息地|せいそくち}の{再生|さいせい}：{元|もと}に{戻|もど}す、{湿地|しっち}、{溝|みぞ}、{埋|う}める、{水位|すいい}、{再生|さいせい}{事業|じぎょう}、{河川|かせん}、{発電所|はつでんしょ}、{魚|さかな}の{移動|いどう}を{妨|さまた}げるもの、{魚道|ぎょどう}、{曲|ま}がりくねる、{植|う}える、{分断|ぶんだん}された、{生態|せいたい}{回廊|かいろう}、ひと{続|つづ}きの、{再導入|さいどうにゅう}する、ビーバー、せき{止|と}める。",
+ "descriptionSv": "Du lär dig beskriva hur man återställer våtmarker och vattendrag, varför djur behöver sammanhängande natur och hur arter kan återinföras.",
+ "descriptionJa": "{湿地|しっち}や{川|かわ}をどのように{元|もと}に{戻|もど}すか、なぜ{動物|どうぶつ}にはひと{続|つづ}きの{自然|しぜん}が{必要|ひつよう}なのか、{種|しゅ}をどのように{再導入|さいどうにゅう}できるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T03",
  "tags": [
   "natur",
@@ -167,11 +167,30 @@
    }
   ],
   "factSources": [
-   "En stor del av Sveriges våtmarker har dikats ut eller torrlagts, särskilt i södra Sverige och i jordbrukslandskapet; i dag restaureras och anläggs våtmarker med statligt stöd, bland annat för biologisk mångfald, vattenrening och minskad översvämningsrisk (Naturvårdsverket, ”Våtmarker”; Länsstyrelserna).",
-   "Dammar och kraftverk är vandringshinder för lax och öring; fiskvägar som fisktrappor och utrivning av dammar används för att återställa vattendrag (Havs- och vattenmyndigheten).",
-   "Bävern utrotades i Sverige under 1800-talet (den sista sköts enligt uppgift 1871) och återinfördes från Norge mellan 1922 och 1939; i dag finns den i nästan hela landet (Naturvårdsverket; Svenska Jägareförbundet).",
-   "Pilgrimsfalken har återetablerats i Sverige med hjälp av utsättning av uppfödda fåglar (Naturskyddsföreningens projekt Pilgrimsfalk; SLU Artdatabanken).",
-   "Anders och hans gård är påhittade."
+   {
+    "text": "En stor del av Sveriges våtmarker har dikats ut eller torrlagts, särskilt i södra Sverige och i jordbrukslandskapet. I dag restaureras och anläggs våtmarker med statligt stöd, bland annat för biologisk mångfald, renare vatten och mindre risk för översvämningar.",
+    "source": "Naturvårdsverket, ”Våtmarker”; Länsstyrelserna",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dammar och kraftverk är vandringshinder för lax och öring; fiskvägar som fisktrappor och utrivning av dammar används för att återställa vattendrag.",
+    "source": "Havs- och vattenmyndigheten",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Bävern utrotades i Sverige under 1800-talet (den sista sköts enligt uppgift 1871) och återinfördes från Norge mellan 1922 och 1939; i dag finns den i nästan hela landet.",
+    "source": "Naturvårdsverket; Svenska Jägareförbundet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Pilgrimsfalken har återetablerats i Sverige med hjälp av utsättning av uppfödda fåglar.",
+    "source": "Naturskyddsföreningen, Projekt Pilgrimsfalk; SLU Artdatabanken",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -182,5 +201,6 @@
    "Vilket djur skulle du vilja återinföra i ditt hemland?",
    "Vad tycker du om bävern: hjälper den naturen, eller gör den skada?"
   ]
- }
+ },
+ "standard": 2
 }
