@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.rostmeddelanden",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-09",
  "titleSv": "Röstmeddelanden",
  "titleJa": "ボイスメッセージ",
- "descriptionSv": "Röstmeddelanden: röstmeddelande, spela in, lämna ett meddelande, telefonsvarare, röstbrevlåda, pip, prata in, hålla inne, inspelning, spela upp, lyssna av, radera, återkomma, snarast, för tillfället, abonnent, kortfattad och långrandig.",
- "descriptionJa": "ボイスメッセージ：ボイスメッセージ、{録音|ろくおん}する、メッセージを{残|のこ}す、{留守番電話|るすばんでんわ}、ボイスメールボックス、ピーという{音|おと}、（{声|こえ}を）{吹|ふ}き{込|こ}む、（ボタンを）{押|お}し{続|つづ}ける、{録音|ろくおん}、{再生|さいせい}する、（{留守電|るすでん}を）{聞|き}く、{削除|さくじょ}する、{改|あらた}めて{連絡|れんらく}する、できるだけ{早|はや}く、{今|いま}のところ、{加入者|かにゅうしゃ}、{簡潔|かんけつ}な、{長|なが}ったらしい。",
+ "descriptionSv": "Lär dig lämna ett tydligt röstmeddelande och förstå de meddelanden och automatiska röster som du hör i telefonen.",
+ "descriptionJa": "わかりやすい{留守電|るすでん}メッセージを{残|のこ}し、{電話|でんわ}で{聞|き}くメッセージや{自動音声|じどうおんせい}を{理解|りかい}できるようになります。",
  "categoryId": "R02-A05-T06",
  "tags": [
   "kommunikation",
@@ -94,22 +95,22 @@
  "reading": {
   "titleSv": "Meddelanden efter pipet",
   "paragraphs": [
-   "Aikos chef Erik ringde i går kväll, men Aiko var på bio och hade mobilen avstängd. Därför gick samtalet till hennes telefonsvarare. Erik lämnade ett meddelande efter pipet.",
-   "När filmen var slut ville Aiko lyssna av röstbrevlådan. Hon spelade upp Eriks röstmeddelande. Det var långrandigt: Erik pratade om vädret, sin hund och sin semester. Först efter två minuter kom det viktiga: ”Ring mig snarast!”",
-   "Aiko försökte ringa tillbaka, men hon hörde bara en röst som sa att abonnenten inte kunde svara för tillfället. Hon förstod att Eriks mobil var avstängd.",
-   "Då ville Aiko spela in ett eget röstmeddelande i mobilen. Hon höll inne knappen och pratade in ett kortfattat svar: ”Hej Erik, jag har fått ditt meddelande. Jag återkommer i morgon förmiddag.”",
-   "Efteråt lyssnade hon på inspelningen och tyckte att hennes röst lät konstig. Hon raderade den och gjorde en ny. – Varför låter man alltid så konstig på en inspelning? frågade hon sin sambo."
+   "Aikos chef Anders ringde i går kväll, men Aiko var på bio och hade mobilen avstängd. Därför gick samtalet till hennes telefonsvarare. Anders lämnade ett meddelande efter pipet.",
+   "När filmen var slut ville Aiko lyssna av röstbrevlådan. Hon spelade upp Anderss röstmeddelande. Det var långrandigt: Anders pratade om vädret, sin hund och sin semester. Först efter två minuter kom det viktiga: ”Ring mig snarast!”",
+   "Aiko försökte ringa tillbaka, men hon hörde bara en röst som sa att abonnenten inte kunde svara för tillfället. Hon förstod att Anderss mobil var avstängd.",
+   "Då ville Aiko spela in ett eget röstmeddelande i mobilen. Hon höll inne knappen och pratade in ett kortfattat svar: ”Hej Anders, jag har fått ditt meddelande. Jag återkommer i morgon förmiddag.”",
+   "Efteråt lyssnade hon på inspelningen och tyckte att hennes röst lät konstig. Hon raderade den och gjorde en ny. – Varför låter man alltid så konstig på en inspelning? frågade hon Anders."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "cause",
-    "promptSv": "Varför gick Eriks samtal till telefonsvararen?",
+    "promptSv": "Varför gick Anderss samtal till telefonsvararen?",
     "options": [
-     "Aiko ville inte prata med Erik",
+     "Aiko ville inte prata med Anders",
      "Aiko var på bio och hade mobilen avstängd",
-     "Erik ringde fel nummer",
+     "Anders ringde fel nummer",
      "Aikos röstbrevlåda var full"
     ],
     "correctIndex": 1,
@@ -120,7 +121,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad pratade Erik om först i sitt meddelande?",
+    "promptSv": "Vad pratade Anders om först i sitt meddelande?",
     "options": [
      "Ett möte i morgon",
      "Aikos lön",
@@ -128,14 +129,14 @@
      "En film"
     ],
     "correctIndex": 2,
-    "explanationSv": "Erik pratade om vädret, sin hund och sin semester.",
+    "explanationSv": "Anders pratade om vädret, sin hund och sin semester.",
     "explanationJa": "{天気|てんき}、{犬|いぬ}、{休暇|きゅうか}の{話|はなし}でした。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Eriks meddelande var långrandigt. Vad betyder det?",
+    "promptSv": "Anderss meddelande var långrandigt. Vad betyder det?",
     "options": [
      "Det var mycket kort",
      "Det var svårt att höra",
@@ -150,7 +151,7 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Aiko fick prata med Erik när hon ringde tillbaka.",
+    "statementSv": "Aiko fick prata med Anders när hon ringde tillbaka.",
     "correct": false,
     "explanationSv": "… hon hörde bara en röst som sa att abonnenten inte kunde svara …",
     "explanationJa": "{録音|ろくおん}の{声|こえ}が{聞|き}こえただけでした。"
@@ -162,7 +163,7 @@
     "promptSv": "Varför raderade Aiko sin första inspelning?",
     "options": [
      "Den var för lång",
-     "Erik bad henne om det",
+     "Anders bad henne om det",
      "Hon tyckte att hennes röst lät konstig",
      "Hon hade sagt fel namn"
     ],
@@ -170,9 +171,6 @@
     "explanationSv": "… tyckte att hennes röst lät konstig. Hon raderade den …",
     "explanationJa": "{自分|じぶん}の{声|こえ}が{変|へん}に{聞|き}こえたからです。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {

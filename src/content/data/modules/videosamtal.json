@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.videosamtal",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Videosamtal",
  "titleJa": "ビデオ{通話|つうわ}",
- "descriptionSv": "Videosamtal: videosamtal, videomöte, kamera, mikrofon, headset, koppla upp sig, uppkoppling, hör du mig, stänga av mikrofonen, bakgrundsljud, eka, hacka, pixlig, fördröjning, prata i munnen på varandra, skärm och dela skärmen.",
- "descriptionJa": "ビデオ{通話|つうわ}：ビデオ{通話|つうわ}、ビデオ{会議|かいぎ}、カメラ、マイク、ヘッドセット、（ネットに）{接続|せつぞく}する、{回線|かいせん}、{聞|き}こえる？、マイクをオフにする、{周|まわ}りの{音|おと}、エコーがかかる、（{映像|えいぞう}・{音声|おんせい}が）{途切|とぎ}れる、{画像|がぞう}が{粗|あら}い、{遅延|ちえん}、{互|たが}いの{話|はな}しにかぶせて{話|はな}す、{画面|がめん}、{画面|がめん}を{共有|きょうゆう}する。",
+ "descriptionSv": "Lär dig klara ett videomöte: koppla upp dig, få ljud och bild att fungera och säga till när tekniken krånglar.",
+ "descriptionJa": "ビデオ{会議|かいぎ}に{参加|さんか}できるようになります。{接続|せつぞく}のしかた、{音|おと}と{映像|えいぞう}の{調整|ちょうせい}、{機械|きかい}の{調子|ちょうし}が{悪|わる}いときの{伝|つた}え{方|かた}を{学|まな}びます。",
  "categoryId": "R02-A05-T06",
  "tags": [
   "kommunikation",
@@ -91,10 +92,10 @@
   "titleSv": "Ett möte på skärmen",
   "paragraphs": [
    "Aiko jobbar hemifrån på fredagar. Klockan nio har hennes grupp ett videomöte. Hon sätter på datorn, tar på sig sitt headset och kopplar upp sig. Men i dag är uppkopplingen dålig.",
-   "– Hör du mig? frågar chefen Erik. Aikos kamera fungerar, men ingen hör henne. Till slut förstår hon varför. Hon har stängt av mikrofonen utan att veta om det. Alla skrattar.",
-   "Mötet fortsätter. Johan sitter på ett kafé, och det finns mycket bakgrundsljud. När Sara pratar ekar det. Sedan hackar Erik, och hans bild blir pixlig. Det är också en fördröjning, så alla börjar prata i munnen på varandra.",
-   "Nu ska Aiko visa sina siffror. Hon delar skärmen. – Ser ni min skärm nu? frågar hon. – Ja, nu syns allt, säger Erik.",
-   "På kvällen har Aiko ett videosamtal med sin familj i Japan. Där är det redan morgon. Hennes mamma håller mobilen för nära ansiktet, så Aiko ser bara en näsa. Videosamtal är inte alltid lätt, men det är bättre än att inte ses alls."
+   "– Hör du mig? frågar chefen Anders. Aikos kamera fungerar, men ingen hör henne. Till slut förstår hon varför. Hon har stängt av mikrofonen utan att veta om det. Alla skrattar.",
+   "Mötet fortsätter. Johan sitter på ett kafé, och det finns mycket bakgrundsljud. När Sara pratar ekar det. Sedan hackar Anders, och hans bild blir pixlig. Det är också en fördröjning, så alla börjar prata i munnen på varandra.",
+   "Nu ska Aiko visa sina siffror. Hon delar skärmen. – Ser ni min skärm nu? frågar hon. – Ja, nu syns allt, säger Anders.",
+   "Sent på kvällen har Aiko ett videosamtal med sin familj i Japan. Där är det redan morgon. Hennes mamma håller mobilen för nära ansiktet, så Aiko ser bara en näsa. Videosamtal är inte alltid lätt, men det är bättre än att inte ses alls."
   ],
   "questions": [
    {
@@ -120,7 +121,7 @@
     "options": [
      "Johan satt på ett kafé",
      "Sara hade musik på",
-     "Erik var på ett tåg",
+     "Anders var på ett tåg",
      "Aikos dator var gammal"
     ],
     "correctIndex": 0,
@@ -135,7 +136,7 @@
     "options": [
      "Det var en fördröjning",
      "Alla var arga",
-     "Erik pratade för tyst",
+     "Anders pratade för tyst",
      "Mötet var för långt"
     ],
     "correctIndex": 0,
@@ -146,7 +147,7 @@
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Vad betyder det att Erik hackar?",
+    "promptSv": "Vad betyder det att Anders hackar?",
     "options": [
      "Hans ljud och bild stannar och går igen",
      "Han skär grönsaker",
@@ -163,12 +164,9 @@
     "focus": "inference",
     "statementSv": "Det är samma tid i Sverige och Japan.",
     "correct": false,
-    "explanationSv": "På kvällen … Där är det redan morgon.",
+    "explanationSv": "Sent på kvällen … Där är det redan morgon.",
     "explanationJa": "スウェーデンが{夜|よる}のとき、{日本|にほん}はもう{朝|あさ}です。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {
