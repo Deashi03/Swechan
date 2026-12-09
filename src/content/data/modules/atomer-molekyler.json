@@ -1,11 +1,12 @@
 {
  "id": "m.atomer-molekyler",
- "contentVersion": 10,
- "updatedAt": "2026-12-03",
+ "contentVersion": 11,
+ "standard": 2,
+ "updatedAt": "2026-12-09",
  "titleSv": "Atomer och molekyler",
  "titleJa": "{原子|げんし}と{分子|ぶんし}",
- "descriptionSv": "Vad ämnen består av: atomens delar, grundämnen, molekyler, kemiska föreningar och reaktioner.",
- "descriptionJa": "{物質|ぶっしつ}は{何|なに}でできているのか。{原子|げんし}のしくみ、{元素|げんそ}、{分子|ぶんし}、{化合物|かごうぶつ}、{化学反応|かがくはんのう}について{学|まな}びます。",
+ "descriptionSv": "Du lär dig förklara på enkel svenska hur en atom är byggd, hur atomer sitter ihop till molekyler och vad som händer vid en kemisk reaktion.",
+ "descriptionJa": "{原子|げんし}のしくみ、{原子|げんし}がどのように{結|むす}びついて{分子|ぶんし}になるか、{化学反応|かがくはんのう}で{何|なに}が{起|お}こるかを、やさしいスウェーデン{語|ご}で{説明|せつめい}できるようになります。",
  "categoryId": "c.stem.fysik.partiklar",
  "tags": [
   "kemi",
@@ -84,6 +85,10 @@
    "active": true
   },
   {
+   "senseId": "s.reaktion.1",
+   "active": true
+  },
+  {
    "senseId": "s.kemisk.1",
    "active": true
   },
@@ -93,10 +98,6 @@
   },
   {
    "senseId": "s.reagera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reaktion.1",
    "active": true
   }
  ],
@@ -177,7 +178,30 @@
    }
   ],
   "factSources": [
-   "Allmän skolkemi; antal kända grundämnen enligt IUPAC (118)."
+   {
+    "text": "En atom är för liten för att synas i ett vanligt ljusmikroskop. Den har en kärna av protoner (positiv laddning) och neutroner (ingen laddning), och runt kärnan finns elektroner (negativ laddning). Nästan hela massan finns i kärnan, och en neutral atom har lika många elektroner som protoner.",
+    "source": "Nationalencyklopedin, uppslaget ”atom”",
+    "checked": "2026-12-10",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Antalet protoner (atomnumret) bestämmer grundämnet: väte har 1 proton och syre 8.",
+    "source": "Nationalencyklopedin, uppslaget ”grundämne”; IUPAC, periodiska systemet",
+    "checked": "2026-12-10",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Man känner till 118 grundämnen.",
+    "source": "IUPAC, periodiska systemet (iupac.org)",
+    "checked": "2026-12-10",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En vattenmolekyl (H₂O) består av två väteatomer och en syreatom. Kol bildar väldigt många föreningar och finns i alla levande organismer.",
+    "source": "Nationalencyklopedin, uppslagen ”vatten” och ”kol”",
+    "checked": "2026-12-10",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {

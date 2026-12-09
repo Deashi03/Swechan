@@ -3,12 +3,13 @@
  "modules": [
   {
    "id": "m.hemmet-vardag",
-   "contentVersion": 8,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 9,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Hemmet och vardagliga aktiviteter",
    "titleJa": "{家|いえ}と{毎日|まいにち}の{家事|かじ}",
-   "descriptionSv": "Rum och saker i hemmet, och det man gör varje dag: städa, tvätta, diska och laga mat.",
-   "descriptionJa": "{家|いえ}の{部屋|へや}や{物|もの}、{掃除|そうじ}・{洗濯|せんたく}・{皿洗|さらあら}い・{料理|りょうり}などの{家事|かじ}に{関|かん}する{言葉|ことば}。",
+   "descriptionSv": "Du lär dig prata om hemmet och om sysslorna där, till exempel säga vad som behöver göras när det är stökigt och berätta vem som gör vad.",
+   "descriptionJa": "{家|いえ}と{家事|かじ}について{話|はな}せるようになります。たとえば、{散|ち}らかっているときに{何|なに}をしなければならないかを{言|い}ったり、{誰|だれ}が{何|なに}をするかを{説明|せつめい}したりします。",
    "categoryId": "c.vardag.hemmet",
    "tags": [
     "vardag",
@@ -105,12 +106,13 @@
   },
   {
    "id": "m.material-amnen",
-   "contentVersion": 10,
+   "contentVersion": 11,
+   "standard": 2,
    "updatedAt": "2026-12-09",
    "titleSv": "Material och ämnen",
    "titleJa": "{材料|ざいりょう}と{物質|ぶっしつ}",
-   "descriptionSv": "Vad saker är gjorda av: ämnen, material, fast, flytande och gas. En grund för modulen om atomer.",
-   "descriptionJa": "ものは{何|なに}でできているのか。{物質|ぶっしつ}、{材料|ざいりょう}、{固体|こたい}・{液体|えきたい}・{気体|きたい}について{学|まな}びます。「{原子|げんし}と{分子|ぶんし}」の{準備|じゅんび}になるモジュールです。",
+   "descriptionSv": "Du lär dig beskriva vad saker är gjorda av och hur ett ämne kan ändra form när temperaturen ändras. Modulen är en grund för modulen om atomer.",
+   "descriptionJa": "ものが{何|なに}でできているかや、{温度|おんど}が{変|か}わると{物質|ぶっしつ}の{状態|じょうたい}がどう{変|か}わるかを{説明|せつめい}できるようになります。「{原子|げんし}と{分子|ぶんし}」の{準備|じゅんび}になるモジュールです。",
    "categoryId": "c.stem.fysik",
    "tags": [
     "kemi",
@@ -210,12 +212,13 @@
   },
   {
    "id": "m.atomer-molekyler",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomer och molekyler",
    "titleJa": "{原子|げんし}と{分子|ぶんし}",
-   "descriptionSv": "Vad ämnen består av: atomens delar, grundämnen, molekyler, kemiska föreningar och reaktioner.",
-   "descriptionJa": "{物質|ぶっしつ}は{何|なに}でできているのか。{原子|げんし}のしくみ、{元素|げんそ}、{分子|ぶんし}、{化合物|かごうぶつ}、{化学反応|かがくはんのう}について{学|まな}びます。",
+   "descriptionSv": "Du lär dig förklara på enkel svenska hur en atom är byggd, hur atomer sitter ihop till molekyler och vad som händer vid en kemisk reaktion.",
+   "descriptionJa": "{原子|げんし}のしくみ、{原子|げんし}がどのように{結|むす}びついて{分子|ぶんし}になるか、{化学反応|かがくはんのう}で{何|なに}が{起|お}こるかを、やさしいスウェーデン{語|ご}で{説明|せつめい}できるようになります。",
    "categoryId": "c.stem.fysik.partiklar",
    "tags": [
     "kemi",
@@ -294,6 +297,10 @@
      "active": true
     },
     {
+     "senseId": "s.reaktion.1",
+     "active": true
+    },
+    {
      "senseId": "s.kemisk.1",
      "active": true
     },
@@ -304,22 +311,19 @@
     {
      "senseId": "s.reagera.1",
      "active": true
-    },
-    {
-     "senseId": "s.reaktion.1",
-     "active": true
     }
    ],
    "bodyFile": "atomer-molekyler.json"
   },
   {
    "id": "m.krig-forsvar",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-02",
+   "contentVersion": 7,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Krig och försvar",
    "titleJa": "{戦争|せんそう}と{防衛|ぼうえい}",
-   "descriptionSv": "Grundord om krig: fiende, soldat, vapen, anfalla och försvara. En grund för modulen om medeltida borgar.",
-   "descriptionJa": "{戦争|せんそう}に{関|かん}する{基本|きほん}の{言葉|ことば}：{敵|てき}、{兵士|へいし}、{武器|ぶき}、{攻撃|こうげき}する、{守|まも}る。「{中世|ちゅうせい}の{城|しろ}」の{準備|じゅんび}になるモジュールです。",
+   "descriptionSv": "Lär dig berätta om krig och försvar i historien: vem som anfaller och vem som försvarar sig, hur en strid går till och hur den slutar. Modulen är en grund för modulen om medeltida borgar.",
+   "descriptionJa": "{歴史|れきし}の{中|なか}の{戦争|せんそう}と{防衛|ぼうえい}について{話|はな}せるようになります。だれが{攻|せ}めてだれが{守|まも}るのか、{戦|たたか}いがどう{進|すす}み、どう{終|お}わるのかを{学|まな}びます。「{中世|ちゅうせい}の{城|しろ}」の{準備|じゅんび}になるモジュールです。",
    "categoryId": "c.humaniora.historia.militar",
    "tags": [
     "historia",
@@ -418,8 +422,9 @@
   },
   {
    "id": "m.medeltida-borgar",
-   "contentVersion": 3,
-   "updatedAt": "2026-11-04",
+   "contentVersion": 4,
+   "standard": 2,
+   "updatedAt": "2026-12-09",
    "titleSv": "Medeltida slott och belägringar",
    "titleJa": "{中世|ちゅうせい}の{城|しろ}と{包囲戦|ほういせん}",
    "descriptionSv": "Hur medeltida borgar var byggda, hur de försvarades och hur angripare försökte erövra dem. Bygger på modulen Krig och försvar.",
@@ -1232,8 +1237,8 @@
   },
   {
    "id": "m.torrvaror-och-konserver",
-   "contentVersion": 7,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Torrvaror och konserver",
    "titleJa": "{乾物|かんぶつ}と{缶詰|かんづめ}",
    "descriptionSv": "Mat som håller länge: torrvaror, konserver och förpackningar, och att ha ett förråd för en kris.",
@@ -1834,8 +1839,8 @@
   },
   {
    "id": "m.hallbarhet-och-forvaring",
-   "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Hållbarhet och förvaring",
    "titleJa": "{食品|しょくひん}の{保存|ほぞん}と{日|ひ}もち",
    "descriptionSv": "Hur man förvarar mat i kylskåp, frys och skafferi, vad bäst före betyder och hur man undviker att slänga mat.",
@@ -3918,8 +3923,8 @@
   },
   {
    "id": "m.matsvinn-och-rester",
-   "contentVersion": 2,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 3,
+   "updatedAt": "2026-12-09",
    "titleSv": "Matsvinn och rester",
    "titleJa": "{食品|しょくひん}ロスと{残|のこ}り{物|もの}",
    "descriptionSv": "Du lär dig prata om hur man slänger mindre mat: planera inköpen, använda det som blir över och sortera det som ändå måste slängas.",
@@ -9205,8 +9210,8 @@
   },
   {
    "id": "m.tygers-egenskaper",
-   "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Tygers egenskaper",
    "titleJa": "{布|ぬの}の{特性|とくせい}",
    "descriptionSv": "Att förstå vad som står om tyget när man köper kläder för regn, kyla och träning, och att välja rätt material.",
@@ -34979,8 +34984,8 @@
   {
    "standard": 2,
    "id": "m.familjens-ansvarsfordelning",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Familjens ansvarsfördelning",
    "titleJa": "{家庭内|かていない}の{役割分担|やくわりぶんたん}",
    "descriptionSv": "Lär dig prata om hur en familj delar på ansvaret hemma, och om hur könsrollerna har förändrats.",
@@ -44303,8 +44308,8 @@
   },
   {
    "id": "m.demokrati-och-diktatur",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 4,
+   "updatedAt": "2026-12-09",
    "titleSv": "Demokrati och diktatur",
    "titleJa": "{民主主義|みんしゅしゅぎ}と{独裁|どくさい}",
    "descriptionSv": "Lär dig förklara skillnaden mellan demokrati och diktatur: vem som har makten, hur folket väljer sina ledare och vad som händer när friheten tas bort.",
@@ -46106,8 +46111,8 @@
   },
   {
    "id": "m.valresultat-och-regeringsskifte",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Valresultat och regeringsskifte",
    "titleJa": "{選挙結果|せんきょけっか}と{政権交代|せいけんこうたい}",
    "descriptionSv": "Du lär dig att tala om ett valresultat, om vinnare och förlorare på valnatten, och om vad som händer när makten byter händer och en ny regering tar över.",
@@ -47395,7 +47400,7 @@
   },
   {
    "id": "m.internationella-konflikter",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Internationella konflikter",
    "titleJa": "{国際紛争|こくさいふんそう}",
@@ -60298,8 +60303,8 @@
   },
   {
    "id": "m.landmarken-och-motesplatser",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Landmärken och mötesplatser",
    "titleJa": "ランドマークと{待|ま}ち{合|あ}わせ{場所|ばしょ}",
    "descriptionSv": "Du lär dig visa en vän runt i en stad, bestämma var ni ska träffas och berätta om kända byggnader och platser som turister vill se.",
@@ -67749,8 +67754,8 @@
   },
   {
    "id": "m.jordbrukets-uppkomst",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Jordbrukets uppkomst",
    "titleJa": "{農業|のうぎょう}の{始|はじ}まり",
    "descriptionSv": "Lär dig hur jordbruket började i Mellanöstern och kom till Sverige, hur de första bönderna odlade och höll djur, och hur jordbruket förändrade samhället.",
@@ -67934,8 +67939,8 @@
   },
   {
    "id": "m.bronsalderns-samhallen",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Bronsålderns samhällen",
    "titleJa": "{青銅器時代|せいどうきじだい}の{社会|しゃかい}",
    "descriptionSv": "Lär dig hur bronsen kom till Norden genom handel, hur hantverkarna göt redskap och smycken, och hur metallen gav vissa familjer makt och rikedom.",
@@ -68396,8 +68401,8 @@
   },
   {
    "id": "m.sparta-och-krigarkultur",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Sparta och krigarkultur",
    "titleJa": "スパルタと{戦士|せんし}の{文化|ぶんか}",
    "descriptionSv": "Lär dig hur livet i Sparta handlade om krig, hur pojkarna uppfostrades till soldater, och varför orden spartansk och lakonisk används än i dag.",
@@ -68496,8 +68501,8 @@
   },
   {
    "id": "m.romerska-republiken",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Romerska republiken",
    "titleJa": "ローマの{共和政|きょうわせい}",
    "descriptionSv": "Lär dig hur Rom styrdes utan kung, hur makten delades mellan konsuler, senat och folk, och hur republiken till slut gick under i inbördeskrig.",
@@ -68866,8 +68871,8 @@
   },
   {
    "id": "m.feodalism-och-vasaller",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Feodalism och vasaller",
    "titleJa": "{封建制度|ほうけんせいど}と{家臣|かしん}",
    "descriptionSv": "Lär dig hur makten var ordnad under medeltiden, när kungen gav jord i utbyte mot trohet, och hur adeln fick sina privilegier.",
@@ -69333,8 +69338,8 @@
   },
   {
    "id": "m.medeltida-kungamakt",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Medeltida kungamakt",
    "titleJa": "{中世|ちゅうせい}の{王権|おうけん}",
    "descriptionSv": "Lär dig hur kungar valdes och styrde i det medeltida Sverige, vem som delade makten med dem och hur Kalmarunionen bildades.",
@@ -69895,8 +69900,8 @@
   },
   {
    "id": "m.absolutism-och-hovliv",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Absolutism och hovliv",
    "titleJa": "{絶対王政|ぜったいおうせい}と{宮廷生活|きゅうていせいかつ}",
    "descriptionSv": "Lär dig hur enväldiga kungar styrde på 1600-talet, hur livet vid hovet i Versailles såg ut och hur enväldet tog slut i Sverige.",
@@ -71044,8 +71049,8 @@
   },
   {
    "id": "m.andra-varldskrigets-samhallen",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Andra världskrigets samhällen",
    "titleJa": "{第二次世界大戦期|だいにじせかいたいせんき}の{社会|しゃかい}",
    "descriptionSv": "Lär dig berätta om hur människor i Sverige och grannländerna levde under andra världskriget, om nazismens förföljelse av judar under Förintelsen och om hur kriget tog slut 1945.",
@@ -71497,8 +71502,8 @@
   },
   {
    "id": "m.bronsalderns-vapen",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Bronsålderns vapen",
    "titleJa": "{青銅器時代|せいどうきじだい}の{武器|ぶき}",
    "descriptionSv": "Lär dig vilka vapen människorna i Norden gjorde av brons, hur svärdet växte fram ur dolken och varför dyra vapen ofta hamnade i gravar och offerplatser.",
@@ -71590,8 +71595,8 @@
   },
   {
    "id": "m.antikens-infanteri",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Antikens infanteri",
    "titleJa": "{古代|こだい}の{歩兵|ほへい}",
    "descriptionSv": "Lär dig hur soldaterna till fots stred i antikens arméer: vilka vapen det tunga och det lätta infanteriet hade, varför legosoldater var vanliga och vad som kunde avgöra en strid.",
@@ -71682,8 +71687,8 @@
   },
   {
    "id": "m.grekiska-falangen",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Grekiska falangen",
    "titleJa": "ギリシャの{密集隊形|みっしゅうたいけい}",
    "descriptionSv": "Lär dig hur den grekiska falangen fungerade, varför den var stark framifrån men sårbar från sidan, och varför disciplin och sammanhållning kunde avgöra ett slag.",
@@ -71775,8 +71780,8 @@
   },
   {
    "id": "m.romerska-legioner",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Romerska legioner",
    "titleJa": "ローマの{軍団|ぐんだん}",
    "descriptionSv": "Lär dig hur Roms legioner var uppbyggda, hur legionärerna levde, tränade och stred, och varför örnen och fälttecknen var så viktiga för soldaterna.",
@@ -71868,8 +71873,8 @@
   },
   {
    "id": "m.kavalleri-i-antiken",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kavalleri i antiken",
    "titleJa": "{古代|こだい}の{騎兵|きへい}",
    "descriptionSv": "Lär dig hur ryttare användes i antikens krig – för att spana, anfalla i flanken och förfölja en fiende – och varför stigbygeln och krigselefanterna spelade roll.",
@@ -71961,8 +71966,8 @@
   },
   {
    "id": "m.falttag-och-forsorjning",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Fälttåg och försörjning",
    "titleJa": "{遠征|えんせい}と{補給|ほきゅう}",
    "descriptionSv": "Lär dig varför mat och foder ofta avgjorde ett fälttåg: hur en armé marscherade, slog läger och fick sin försörjning genom trossen, och vad som hände när maten tog slut.",
@@ -72148,8 +72153,8 @@
   },
   {
    "id": "m.slottets-byggnadsdelar",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Slottets byggnadsdelar",
    "titleJa": "{城|しろ}の{建物|たてもの}の{部分|ぶぶん}",
    "descriptionSv": "Lär dig vilka delar en medeltida borg bestod av och vad de användes till, vilka material murarna byggdes av och varför borgar som Kalmar byggdes om till slott på 1500-talet.",
@@ -72242,8 +72247,8 @@
   },
   {
    "id": "m.ringmurar-och-torn",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 4,
+   "updatedAt": "2026-12-09",
    "titleSv": "Ringmurar och torn",
    "titleJa": "{城壁|じょうへき}と{塔|とう}",
    "descriptionSv": "Lär dig hur medeltida murar och torn skyddade en stad, med Visby ringmur som exempel, och vad de olika delarna högst upp på muren användes till.",
@@ -72331,8 +72336,8 @@
   },
   {
    "id": "m.vallgravar-och-vindbryggor",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Vallgravar och vindbryggor",
    "titleJa": "{堀|ほり}とはね{橋|ばし}",
    "descriptionSv": "Lär dig hur vallgravar, vallar och vindbryggor gjorde det svårt för en fiende att nå en borgs mur och port, och hur porten skyddades med porttorn, fällgaller och barbakan.",
@@ -72421,8 +72426,8 @@
   },
   {
    "id": "m.borggard-och-karntorn",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Borggård och kärntorn",
    "titleJa": "{城|しろ}の{中庭|なかにわ}と{主塔|しゅとう}",
    "descriptionSv": "Lär dig vilka hus som stod på en medeltida borggård och vad de användes till, hur borgen fick mat och vatten, och varför kärntornet var det sista skyddet.",
@@ -72515,8 +72520,8 @@
   },
   {
    "id": "m.fastningens-forsvar",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Fästningens försvar",
    "titleJa": "{要塞|ようさい}の{守|まも}り",
    "descriptionSv": "Lär dig hur en garnison försvarade en fästning: hur vakthållningen fungerade, vilka vapen man använde från murarna och varför mat och vatten avgjorde hur länge man kunde hålla stånd.",
@@ -72610,8 +72615,8 @@
   },
   {
    "id": "m.kastell-och-borgtyper",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kastell och borgtyper",
    "titleJa": "{要塞|ようさい}と{城|しろ}の{種類|しゅるい}",
    "descriptionSv": "Lär dig att skilja på olika sorters borgar och fästningar – från fornborgar och ringborgar till höjdborgar, vattenborgar, kastell och citadell – och varför läget var så viktigt.",
@@ -72704,8 +72709,8 @@
   },
   {
    "id": "m.livet-innanfor-murarna",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Livet innanför murarna",
    "titleJa": "{城壁|じょうへき}の{中|なか}の{暮|く}らし",
    "descriptionSv": "Lär dig vilka människor som bodde och arbetade i en medeltida borg, hur vardagen såg ut och hur man festade, jagade och höll tornerspel.",
@@ -72798,8 +72803,8 @@
   },
   {
    "id": "m.belagringens-mal",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Belägringens mål",
    "titleJa": "{包囲戦|ほういせん}の{目的|もくてき}",
    "descriptionSv": "Lär dig varför man belägrade borgar och städer under medeltiden och varför vissa platser var så viktiga i krig.",
@@ -72889,8 +72894,8 @@
   },
   {
    "id": "m.omringa-och-avskara",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Omringa och avskära",
    "titleJa": "{包囲|ほうい}と{遮断|しゃだん}",
    "descriptionSv": "Lär dig hur en armé stängde in en stad och hur människorna inne i staden försökte klara sig under en belägring.",
@@ -72978,8 +72983,8 @@
   },
   {
    "id": "m.kontravallationslinjer-och-kringvarn",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kontravallationslinjer och kringvärn",
    "titleJa": "{対城線|たいじょうせん}と{環状防御|かんじょうぼうぎょ}",
    "descriptionSv": "Lär dig hur angriparna byggde vallar, gravar och skansar runt en stad, både mot staden och mot hjälp som kom utifrån.",
@@ -73069,8 +73074,8 @@
   },
   {
    "id": "m.stormstegar-och-anterhakar",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Stormstegar och änterhakar",
    "titleJa": "{攻城|こうじょう}ばしごとかぎ{縄|なわ}",
    "descriptionSv": "Lär dig hur soldater försökte ta sig upp på en mur med stegar och rep, och hur försvararna stoppade dem.",
@@ -73164,7 +73169,7 @@
   },
   {
    "id": "m.belagringsmaskiner",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "updatedAt": "2026-12-09",
    "titleSv": "Belägringsmaskiner",
    "titleJa": "{攻城兵器|こうじょうへいき}",
@@ -73255,8 +73260,8 @@
   },
   {
    "id": "m.stormning-och-plundring",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Stormning och plundring",
    "titleJa": "{突撃|とつげき}と{略奪|りゃくだつ}",
    "descriptionSv": "Lär dig vad som hände när en stad togs med våld, och hur en stad kunde slippa bli bränd och plundrad.",
@@ -73350,8 +73355,8 @@
   },
   {
    "id": "m.kapitulation-och-undsattning",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kapitulation och undsättning",
    "titleJa": "{降伏|こうふく}と{救援|きゅうえん}",
    "descriptionSv": "Lär dig hur en belägrad stad förhandlade om att ge upp, vilka villkor som gällde och vad som hände när hjälp kom utifrån.",
@@ -75719,7 +75724,7 @@
   },
   {
    "id": "m.tempel-och-helgedomar",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Tempel och helgedomar",
    "titleJa": "{寺院|じいん}と{聖域|せいいき}",
@@ -76824,7 +76829,7 @@
   },
   {
    "id": "m.kalifaten",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Kalifaten",
    "titleJa": "カリフ{制|せい}の{国家|こっか}",
@@ -81389,7 +81394,7 @@
   },
   {
    "id": "m.makt-och-auktoritet",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Makt och auktoritet",
    "titleJa": "{権力|けんりょく}と{権威|けんい}",
@@ -82494,8 +82499,8 @@
   },
   {
    "id": "m.existens-och-varande",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Existens och varande",
    "titleJa": "{存在|そんざい}と{有|う}",
    "descriptionSv": "Lär dig att tala om några av filosofins största frågor: vad det betyder att något existerar, vad ting består av och vad som gör något till det det är.",
@@ -84711,7 +84716,7 @@
   },
   {
    "id": "m.vapen-och-verktyg",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Vapen och verktyg",
    "titleJa": "{武器|ぶき}と{道具|どうぐ}",
@@ -85916,7 +85921,7 @@
   },
   {
    "id": "m.slott-och-herrgardar",
-   "contentVersion": 7,
+   "contentVersion": 8,
    "updatedAt": "2026-12-09",
    "titleSv": "Slott och herrgårdar",
    "titleJa": "{城|しろ}と{領主|りょうしゅ}の{館|やかた}",
@@ -87323,7 +87328,7 @@
   },
   {
    "id": "m.svensk-stormaktstid",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Svensk stormaktstid",
    "titleJa": "スウェーデンの{大国時代|たいこくじだい}",
@@ -87800,7 +87805,7 @@
   },
   {
    "id": "m.japans-forhistoriska-perioder",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Japans förhistoriska perioder",
    "titleJa": "{日本|にほん}の{先史時代|せんしじだい}",
@@ -87897,7 +87902,7 @@
   },
   {
    "id": "m.japans-samurajtid",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Japans samurajtid",
    "titleJa": "{日本|にほん}の{武士|ぶし}の{時代|じだい}",
@@ -88576,7 +88581,7 @@
   },
   {
    "id": "m.maurya-och-guptarikena",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Maurya- och Guptarikena",
    "titleJa": "マウリヤ{朝|ちょう}とグプタ{朝|ちょう}",
@@ -89255,7 +89260,7 @@
   },
   {
    "id": "m.persiska-imperier",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Persiska imperier",
    "titleJa": "ペルシアの{諸帝国|しょていこく}",
@@ -89348,7 +89353,7 @@
   },
   {
    "id": "m.bysans-och-regionen",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Bysans och regionen",
    "titleJa": "ビザンツ{帝国|ていこく}とその{周辺|しゅうへん}",
@@ -89542,7 +89547,7 @@
   },
   {
    "id": "m.osmanska-riket",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Osmanska riket",
    "titleJa": "オスマン{帝国|ていこく}",
@@ -89740,7 +89745,7 @@
   },
   {
    "id": "m.nilen-och-nubien",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Nilen och Nubien",
    "titleJa": "ナイル{川|がわ}とヌビア",
@@ -90459,7 +90464,7 @@
   },
   {
    "id": "m.inkariket",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Inkariket",
    "titleJa": "インカ{帝国|ていこく}",
@@ -91942,7 +91947,7 @@
   },
   {
    "id": "m.mineralens-egenskaper",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Mineralens egenskaper",
    "titleJa": "{鉱物|こうぶつ}の{性質|せいしつ}",
@@ -92290,8 +92295,8 @@
   },
   {
    "id": "m.jordskorpan",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Jordskorpan",
    "titleJa": "{地殻|ちかく}",
    "descriptionSv": "Lär dig tala om jordklotets yttersta skikt: hur tunn jordskorpan är, hur kontinental och oceanisk jordskorpa skiljer sig åt och hur djupt människor har kunnat borra.",
@@ -92375,7 +92380,7 @@
   },
   {
    "id": "m.manteln-och-karnan",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Manteln och kärnan",
    "titleJa": "マントルと{核|かく}",
@@ -93419,8 +93424,8 @@
   },
   {
    "id": "m.vattnets-kretslopp",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Vattnets kretslopp",
    "titleJa": "{水|みず}の{循環|じゅんかん}",
    "descriptionSv": "Lär dig beskriva hur vattnet går runt mellan hav, luft och mark: hur det avdunstar, blir moln och nederbörd och till slut blir grundvatten.",
@@ -94196,7 +94201,7 @@
   },
   {
    "id": "m.lera-och-silt",
-   "contentVersion": 13,
+   "contentVersion": 14,
    "updatedAt": "2026-12-09",
    "titleSv": "Lera och silt",
    "titleJa": "{粘土|ねんど}とシルト",
@@ -94471,7 +94476,7 @@
   },
   {
    "id": "m.erosion-och-vittring",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Erosion och vittring",
    "titleJa": "{浸食|しんしょく}と{風化|ふうか}",
@@ -95206,8 +95211,8 @@
   },
   {
    "id": "m.varme-och-kyla",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Värme och kyla",
    "titleJa": "{暑|あつ}さと{寒|さむ}さ",
    "descriptionSv": "Lär dig att prata om temperatur och om hur värme och kyla känns, från kvav sommarhetta till råkalla och isande vinterdagar, och om skillnaden mellan norra och södra Sverige.",
@@ -95390,7 +95395,7 @@
   },
   {
    "id": "m.luftens-sammansattning",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Luftens sammansättning",
    "titleJa": "{空気|くうき}の{組成|そせい}",
@@ -95657,8 +95662,8 @@
   },
   {
    "id": "m.temperatur-och-varmeoverforing",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Temperatur och värmeöverföring",
    "titleJa": "{温度|おんど}と{熱|ねつ}の{移動|いどう}",
    "descriptionSv": "Lär dig hur värme flyttar sig från varma till kalla saker, varför mörka ytor blir varmare än ljusa och hur värmen sprids i ett rum och i atmosfären.",
@@ -95827,8 +95832,8 @@
   },
   {
    "id": "m.molnbildning",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Molnbildning",
    "titleJa": "{雲|くも}のでき{方|かた}",
    "descriptionSv": "Lär dig hur ett moln blir till: vad som får luften att stiga, varför den svalnar och hur vattenångan blir till droppar och iskristaller.",
@@ -96256,8 +96261,8 @@
   },
   {
    "id": "m.aska-och-blixtar",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Åska och blixtar",
    "titleJa": "{雷|かみなり}と{稲妻|いなずま}",
    "descriptionSv": "Lär dig förklara hur åska och blixtar uppstår, räkna ut hur långt bort ett åskväder är och veta hur man skyddar sig när det åskar.",
@@ -96511,7 +96516,7 @@
   },
   {
    "id": "m.vaderfronter",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "updatedAt": "2026-12-09",
    "titleSv": "Väderfronter",
    "titleJa": "{前線|ぜんせん}",
@@ -99052,8 +99057,8 @@
   },
   {
    "id": "m.daggdjurens-anpassningar",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Däggdjurens anpassningar",
    "titleJa": "{哺乳類|ほにゅうるい}の{適応|てきおう}",
    "descriptionSv": "Lär dig hur däggdjur klarar kyla, mörker och brist på mat, till exempel med päls och fett, vinterdvala och särskilt goda sinnen.",
@@ -101893,8 +101898,8 @@
   },
   {
    "id": "m.revir-och-territorium",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Revir och territorium",
    "titleJa": "{縄張|なわば}り",
    "descriptionSv": "Du lär dig vad ett revir är och hur fåglar och däggdjur visar och försvarar sina gränser med sång, trumning, lukt och hot.",
@@ -104823,8 +104828,8 @@
   },
   {
    "id": "m.svampplockning-och-sakerhet",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Svampplockning och säkerhet",
    "titleJa": "きのこ{採|と}りと{安全|あんぜん}",
    "descriptionSv": "Lär dig vad du behöver på en svamptur, hur du plockar svamp på ett säkert sätt och vad du gör för att inte gå vilse i skogen.",
@@ -107630,7 +107635,7 @@
   },
   {
    "id": "m.genetisk-variation-i-ekosystem",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Genetisk variation i ekosystem",
    "titleJa": "{生態系|せいたいけい}の{遺伝的多様性|いでんてきたようせい}",
@@ -108200,7 +108205,7 @@
   },
   {
    "id": "m.luftfororeningar",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Luftföroreningar",
    "titleJa": "{大気汚染|たいきおせん}",
@@ -118805,7 +118810,7 @@
   },
   {
    "id": "m.differentialekvationer",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Differentialekvationer",
    "titleJa": "{微分方程式|びぶんほうていしき}",
@@ -121761,7 +121766,7 @@
   },
   {
    "id": "m.kraft-och-massa",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Kraft och massa",
    "titleJa": "{力|ちから}と{質量|しつりょう}",
@@ -121853,7 +121858,7 @@
   },
   {
    "id": "m.newtons-rorelselagar",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Newtons rörelselagar",
    "titleJa": "ニュートンの{運動|うんどう}の{法則|ほうそく}",
@@ -122033,7 +122038,7 @@
   },
   {
    "id": "m.rorelsemangd-och-impuls",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Rörelsemängd och impuls",
    "titleJa": "{運動量|うんどうりょう}と{力積|りきせき}",
@@ -122572,7 +122577,7 @@
   },
   {
    "id": "m.resonans",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Resonans",
    "titleJa": "{共振|きょうしん}と{共鳴|きょうめい}",
@@ -123487,8 +123492,8 @@
   },
   {
    "id": "m.elektrisk-laddning",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektrisk laddning",
    "titleJa": "{電荷|でんか}",
    "descriptionSv": "Lär dig hur atomer kan få positiv eller negativ laddning, varför olika laddningar attraherar och lika laddningar repellerar varandra, och varför man får en stöt av statisk elektricitet en torr vinterdag.",
@@ -123755,8 +123760,8 @@
   },
   {
    "id": "m.elektriska-falt",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektriska fält",
    "titleJa": "{電場|でんば}",
    "descriptionSv": "Lär dig vad ett elektriskt fält är och hur man ritar det med fältlinjer, hur blixtar uppstår i ett åskmoln, och varför man är skyddad i en bil som fungerar som en Faradays bur.",
@@ -124112,8 +124117,8 @@
   },
   {
    "id": "m.temperatur-och-varme",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Temperatur och värme",
    "titleJa": "{温度|おんど}と{熱|ねつ}",
    "descriptionSv": "Lär dig skillnaden mellan temperatur och värme, hur man mäter temperatur i grader Celsius och i kelvin och varför varma och kalla saker till slut får samma temperatur.",
@@ -124204,8 +124209,8 @@
   },
   {
    "id": "m.aggregationstillstand",
-   "contentVersion": 14,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 15,
+   "updatedAt": "2026-12-09",
    "titleSv": "Aggregationstillstånd",
    "titleJa": "{物質|ぶっしつ}の{状態|じょうたい}",
    "descriptionSv": "Lär dig beskriva hur ämnen går mellan fast form, flytande form och gas, till exempel när is smälter, vatten kokar eller torris sublimerar.",
@@ -124296,7 +124301,7 @@
   },
   {
    "id": "m.varmekapacitet",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Värmekapacitet",
    "titleJa": "{熱容量|ねつようりょう}",
@@ -124572,8 +124577,8 @@
   },
   {
    "id": "m.entropi",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Entropi",
    "titleJa": "エントロピー",
    "descriptionSv": "Lär dig vad entropi betyder och varför saker blandas och sprids ut av sig själva men aldrig blir ordnade igen av sig själva.",
@@ -124756,7 +124761,7 @@
   },
   {
    "id": "m.atomer-och-subatomara-partiklar",
-   "contentVersion": 4,
+   "contentVersion": 5,
    "updatedAt": "2026-12-09",
    "titleSv": "Atomer och subatomära partiklar",
    "titleJa": "{原子|げんし}と{亜原子粒子|あげんしりゅうし}",
@@ -124848,7 +124853,7 @@
   },
   {
    "id": "m.elektroner-och-kvanttal",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Elektroner och kvanttal",
    "titleJa": "{電子|でんし}と{量子数|りょうしすう}",
@@ -125388,8 +125393,8 @@
   },
   {
    "id": "m.atomens-grunddelar",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomens grunddelar",
    "titleJa": "{原子|げんし}の{基本的|きほんてき}な{構成|こうせい}",
    "descriptionSv": "Lär dig vad en atom består av – kärna, protoner, neutroner och elektroner – och hur positiva och negativa laddningar drar till sig eller stöter bort varandra, till exempel när en ballong fastnar i håret.",
@@ -125480,8 +125485,8 @@
   },
   {
    "id": "m.grundamnen",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 8,
+   "updatedAt": "2026-12-09",
    "titleSv": "Grundämnen",
    "titleJa": "{元素|げんそ}",
    "descriptionSv": "Lär dig vad ett grundämne är och känn igen vanliga grundämnen i vardagen: i luften, i köket, i simhallen och i mobilen.",
@@ -125568,8 +125573,8 @@
   },
   {
    "id": "m.atomnummer-och-masstal",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Atomnummer och masstal",
    "titleJa": "{原子番号|げんしばんごう}と{質量数|しつりょうすう}",
    "descriptionSv": "Lär dig läsa en ruta i periodiska systemet och räkna ut hur många protoner, neutroner och elektroner en atom har med hjälp av atomnummer och masstal.",
@@ -125660,7 +125665,7 @@
   },
   {
    "id": "m.periodiska-systemets-grupper",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Periodiska systemets grupper",
    "titleJa": "{周期表|しゅうきひょう}の{族|ぞく}",
@@ -125844,7 +125849,7 @@
   },
   {
    "id": "m.isotoper",
-   "contentVersion": 7,
+   "contentVersion": 8,
    "updatedAt": "2026-12-09",
    "titleSv": "Isotoper",
    "titleJa": "{同位体|どういたい}",
@@ -125936,8 +125941,8 @@
   },
   {
    "id": "m.elektronskal-och-valenselektroner",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Elektronskal och valenselektroner",
    "titleJa": "{電子殻|でんしかく}と{価電子|かでんし}",
    "descriptionSv": "Lär dig hur elektronerna är fördelade i skal, varför ädelgaserna är stabila och hur natrium och klor byter elektroner och blir salt.",
@@ -126028,8 +126033,8 @@
   },
   {
    "id": "m.molekyler-och-kemiska-formler",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Molekyler och kemiska formler",
    "titleJa": "{分子|ぶんし}と{化学式|かがくしき}",
    "descriptionSv": "Lär dig hur atomer binder till varandra och bildar molekyler, och hur man läser och skriver kemiska formler som H₂O, O₂ och CO₂.",
@@ -126120,8 +126125,8 @@
   },
   {
    "id": "m.kovalenta-bindningar",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kovalenta bindningar",
    "titleJa": "{共有結合|きょうゆうけつごう}",
    "descriptionSv": "Lär dig hur atomer delar på elektronpar i kovalenta bindningar och vad skillnaden är mellan enkel-, dubbel- och trippelbindningar.",
@@ -126208,8 +126213,8 @@
   },
   {
    "id": "m.joner-och-jonbindning",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 11,
+   "updatedAt": "2026-12-09",
    "titleSv": "Joner och jonbindning",
    "titleJa": "イオンとイオン{結合|けつごう}",
    "descriptionSv": "Lär dig hur atomer blir positiva och negativa joner och hur jonbindningar håller ihop salter som natriumklorid i kristaller.",
@@ -126640,8 +126645,8 @@
   },
   {
    "id": "m.reaktanter-och-produkter",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Reaktanter och produkter",
    "titleJa": "{反応物|はんのうぶつ}と{生成物|せいせいぶつ}",
    "descriptionSv": "Lär dig skilja på kemiska och fysikaliska förändringar, vad reaktanter och produkter är och varför vissa reaktioner ger ifrån sig värme medan andra tar upp värme – med exempel från bakning och köket.",
@@ -126728,7 +126733,7 @@
   },
   {
    "id": "m.reaktionsformler",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Reaktionsformler",
    "titleJa": "{化学反応式|かがくはんのうしき}",
@@ -126824,7 +126829,7 @@
   },
   {
    "id": "m.balansera-reaktioner",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Balansera reaktioner",
    "titleJa": "{化学反応式|かがくはんのうしき}の{係数|けいすう}を{合|あ}わせる",
@@ -127008,7 +127013,7 @@
   },
   {
    "id": "m.oxidation-och-reduktion",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Oxidation och reduktion",
    "titleJa": "{酸化|さんか}と{還元|かんげん}",
@@ -127192,8 +127197,8 @@
   },
   {
    "id": "m.reaktionshastighet",
-   "contentVersion": 13,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 14,
+   "updatedAt": "2026-12-09",
    "titleSv": "Reaktionshastighet",
    "titleJa": "{反応速度|はんのうそくど}",
    "descriptionSv": "Lär dig vad som gör att en kemisk reaktion går snabbt eller långsamt – temperatur, kontaktyta och katalysatorer – med exempel från köket och matförvaring.",
@@ -127460,8 +127465,8 @@
   },
   {
    "id": "m.starka-och-svaga-syror",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Starka och svaga syror",
    "titleJa": "{強酸|きょうさん}と{弱酸|じゃくさん}",
    "descriptionSv": "Lär dig skillnaden mellan starka och svaga syror, vad som händer när en syra lämnar ifrån sig vätejoner och varför stark inte betyder samma sak som koncentrerad.",
@@ -127900,8 +127905,8 @@
   },
   {
    "id": "m.kolvaten",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 10,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kolväten",
    "titleJa": "{炭化水素|たんかすいそ}",
    "descriptionSv": "Lär dig vad kolväten är, hur olja delas upp i gasol, bensin och asfalt efter kolkedjornas längd och varför fossila bränslen påverkar klimatet.",
@@ -128536,8 +128541,8 @@
   },
   {
    "id": "m.laboratorieglas",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 5,
+   "updatedAt": "2026-12-09",
    "titleSv": "Laboratorieglas",
    "titleJa": "{実験器具|じっけんきぐ}（ガラス{器具|きぐ}）",
    "descriptionSv": "Lär dig känna igen och använda glas och redskap i skolans laboratorium, till exempel provrör, bägare och kolvar, och hur man hanterar dem säkert.",
@@ -128809,7 +128814,7 @@
   },
   {
    "id": "m.vaga-och-mata",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Väga och mäta",
    "titleJa": "{量|はか}ることと{測|はか}ること",
@@ -129701,8 +129706,8 @@
   },
   {
    "id": "m.cellsignalering",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Cellsignalering",
    "titleJa": "{細胞|さいぼう}の{情報伝達|じょうほうでんたつ}",
    "descriptionSv": "Lär dig hur celler skickar signaler till varandra med ämnen och receptorer, och hur allergi, kaffe, lukt och hormoner hänger ihop med cellsignalering.",
@@ -129793,8 +129798,8 @@
   },
   {
    "id": "m.dna-och-rna",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "DNA och RNA",
    "titleJa": "DNAとRNA",
    "descriptionSv": "Lär dig hur DNA och RNA är byggda, hur baserna passar ihop och hur man kan få fram DNA ur jordgubbar i köket.",
@@ -129881,7 +129886,7 @@
   },
   {
    "id": "m.gener-och-kromosomer",
-   "contentVersion": 10,
+   "contentVersion": 11,
    "updatedAt": "2026-12-09",
    "titleSv": "Gener och kromosomer",
    "titleJa": "{遺伝子|いでんし}と{染色体|せんしょくたい}",
@@ -130417,7 +130422,7 @@
   },
   {
    "id": "m.naturligt-urval",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Naturligt urval",
    "titleJa": "{自然選択|しぜんせんたく}",
@@ -133376,8 +133381,8 @@
   },
   {
    "id": "m.gasjattarna",
-   "contentVersion": 16,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 17,
+   "updatedAt": "2026-12-09",
    "titleSv": "Gasjättarna",
    "titleJa": "{巨大|きょだい}ガス{惑星|わくせい}",
    "descriptionSv": "Lär dig beskriva de stora planeterna långt från solen: vad de består av, deras stormar, ringar och månar, och skillnaden mellan gasjättar och isjättar.",
@@ -134365,7 +134370,7 @@
   },
   {
    "id": "m.karnfusion-i-stjarnor",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Kärnfusion i stjärnor",
    "titleJa": "{恒星|こうせい}の{核融合|かくゆうごう}",
@@ -134640,7 +134645,7 @@
   },
   {
    "id": "m.supernovor",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Supernovor",
    "titleJa": "{超新星|ちょうしんせい}",
@@ -134733,8 +134738,8 @@
   },
   {
    "id": "m.neutronstjarnor",
-   "contentVersion": 12,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 13,
+   "updatedAt": "2026-12-09",
    "titleSv": "Neutronstjärnor",
    "titleJa": "{中性子星|ちゅうせいしせい}",
    "descriptionSv": "Lär dig beskriva neutronstjärnor och pulsarer: hur hårt materia kan pressas ihop, varför en pulsar blinkar som en fyr och vad som händer när två neutronstjärnor kolliderar.",
@@ -135368,7 +135373,7 @@
   },
   {
    "id": "m.mork-materia",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Mörk materia",
    "titleJa": "ダークマター（{暗黒物質|あんこくぶっしつ}）",
@@ -135457,7 +135462,7 @@
   },
   {
    "id": "m.kosmisk-bakgrundsstralning",
-   "contentVersion": 12,
+   "contentVersion": 13,
    "updatedAt": "2026-12-09",
    "titleSv": "Kosmisk bakgrundsstrålning",
    "titleJa": "{宇宙|うちゅう}マイクロ{波|は}{背景放射|はいけいほうしゃ}",
@@ -135550,7 +135555,7 @@
   },
   {
    "id": "m.raketer-och-raketmotorer",
-   "contentVersion": 14,
+   "contentVersion": 15,
    "updatedAt": "2026-12-09",
    "titleSv": "Raketer och raketmotorer",
    "titleJa": "ロケットとロケットエンジン",
@@ -136360,7 +136365,7 @@
   },
   {
    "id": "m.spektroskopi",
-   "contentVersion": 13,
+   "contentVersion": 14,
    "updatedAt": "2026-12-09",
    "titleSv": "Spektroskopi",
    "titleJa": "{分光学|ぶんこうがく}",
@@ -139957,7 +139962,7 @@
   },
   {
    "id": "m.sakerhetsuppdateringar",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Säkerhetsuppdateringar",
    "titleJa": "セキュリティ{更新|こうしん}",
@@ -141053,7 +141058,7 @@
   },
   {
    "id": "m.listor-och-objekt",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Listor och objekt",
    "titleJa": "リストとオブジェクト",
@@ -143287,7 +143292,7 @@
   },
   {
    "id": "m.modeller-och-parametrar",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Modeller och parametrar",
    "titleJa": "モデルとパラメーター",
@@ -144638,7 +144643,7 @@
   },
   {
    "id": "m.kondensatorer",
-   "contentVersion": 11,
+   "contentVersion": 12,
    "updatedAt": "2026-12-09",
    "titleSv": "Kondensatorer",
    "titleJa": "コンデンサー",
@@ -145807,7 +145812,7 @@
   },
   {
    "id": "m.vindkraftverk",
-   "contentVersion": 8,
+   "contentVersion": 9,
    "updatedAt": "2026-12-09",
    "titleSv": "Vindkraftverk",
    "titleJa": "{風力発電機|ふうりょくはつでんき}",
@@ -149908,8 +149913,8 @@
   },
   {
    "id": "m.kompositmaterial",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 9,
+   "updatedAt": "2026-12-09",
    "titleSv": "Kompositmaterial",
    "titleJa": "{複合材料|ふくごうざいりょう}",
    "descriptionSv": "Vad ett kompositmaterial är och varför man kombinerar material: hur fibrer och harts blir lätta och starka material i cyklar, båtar och vindkraftverk, och hur armering och gips används i hus. Texten handlar om en cykel av kolfiber och om att bygga.",
@@ -150187,7 +150192,7 @@
   },
   {
    "id": "m.gjutning",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Gjutning",
    "titleJa": "{鋳造|ちゅうぞう}",
@@ -152322,7 +152327,7 @@
   },
   {
    "id": "m.bjalklag",
-   "contentVersion": 9,
+   "contentVersion": 10,
    "updatedAt": "2026-12-09",
    "titleSv": "Bjälklag",
    "titleJa": "{床組|ゆかぐ}み",
@@ -161205,7 +161210,7 @@
   },
   {
    "id": "m.miljo-och-personbeskrivning",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Miljö- och personbeskrivning",
    "titleJa": "{舞台|ぶたい}と{人物|じんぶつ}の{描写|びょうしゃ}",
@@ -162022,7 +162027,7 @@
   },
   {
    "id": "m.fantasy",
-   "contentVersion": 6,
+   "contentVersion": 7,
    "updatedAt": "2026-12-09",
    "titleSv": "Fantasy",
    "titleJa": "ファンタジー",
@@ -173412,8 +173417,8 @@
   },
   {
    "id": "m.brasiliansk-jiu-jitsu",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Brasiliansk jiu-jitsu",
    "titleJa": "ブラジリアン{柔術|じゅうじゅつ}",
    "descriptionSv": "Hur brasiliansk jiu-jitsu fungerar: varför kampen mest sker på marken, vad det betyder att vara i överläge eller underläge, hur man använder kroppsvikt i stället för styrka, hur man ger upp på ett säkert sätt och hur bältena fungerar.",
@@ -175260,8 +175265,8 @@
   },
   {
    "id": "m.samarbets-och-tavlingsspel",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 4,
+   "updatedAt": "2026-12-09",
    "titleSv": "Samarbets- och tävlingsspel",
    "titleJa": "{協力|きょうりょく}ゲームと{対戦|たいせん}ゲーム",
    "descriptionSv": "Hur man talar om spel där man samarbetar och spel där man tävlar: vem som är medspelare och motspelare, vem som leder och vem som vill ha revansch. Du lär dig också prata om hur man är som vinnare och förlorare.",
@@ -175361,7 +175366,7 @@
   },
   {
    "id": "m.strategi-och-taktik",
-   "contentVersion": 7,
+   "contentVersion": 8,
    "updatedAt": "2026-12-09",
    "titleSv": "Strategi och taktik",
    "titleJa": "{戦略|せんりゃく}と{戦術|せんじゅつ}",
@@ -175745,8 +175750,8 @@
   },
   {
    "id": "m.spelvarldar-och-uppdrag",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 7,
+   "updatedAt": "2026-12-09",
    "titleSv": "Spelvärldar och uppdrag",
    "titleJa": "ゲームの{世界|せかい}とクエスト",
    "descriptionSv": "Du lär dig att berätta vad som händer i ett spel: hur spelvärlden ser ut, vilka uppdrag man får, vad som väntar i slutet av en bana och hur man sparar det man har gjort.",
@@ -175838,8 +175843,8 @@
   },
   {
    "id": "m.rollspelssystem",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "contentVersion": 6,
+   "updatedAt": "2026-12-09",
    "titleSv": "Rollspelssystem",
    "titleJa": "RPGのしくみ",
    "descriptionSv": "Du lär dig att förklara hur ett rollspel fungerar: hur en spelfigur blir starkare med erfarenhetspoäng och ny utrustning, vad man gör när livet tar slut och hur datorns rollspel hänger ihop med rollspel runt ett bord.",
@@ -180261,7 +180266,7 @@
   },
   {
    "id": "m.historiska-sevardheter",
-   "contentVersion": 5,
+   "contentVersion": 6,
    "updatedAt": "2026-12-09",
    "titleSv": "Historiska sevärdheter",
    "titleJa": "{歴史的|れきしてき}な{名所|めいしょ}",

@@ -28,11 +28,15 @@ describe('kvalitetsspärren', () => {
   });
 
   it('ett sämre mått fäller spärren', () => {
-    const c = { ...base, vis: new Map(base.vis), faces: new Set(base.faces) };
-    const victim = base.modules[0].words.map((w) => w.senseId).find((s) => c.vis.has(s) && !c.faces.has(s));
+    // Sedan B6 (2026-12-10) har alla moduler standard 2; gör den första modulen befintlig igen i kopian.
+    const legacy = clone(base.modules[0]);
+    delete legacy.standard;
+    const before = { ...base, modules: [legacy, ...base.modules.slice(1)] };
+    const c = { ...before, vis: new Map(base.vis), faces: new Set(base.faces) };
+    const victim = legacy.words.map((w) => w.senseId).find((s) => c.vis.has(s) && !c.faces.has(s));
     c.vis.delete(victim);
     const res = analyse(c);
-    const { worse } = compare(res.metrics, baseRes.metrics);
+    const { worse } = compare(res.metrics, analyse(before).metrics);
     expect(worse.map((w) => w.metric)).toContain('ord utan bild');
   });
 
@@ -54,6 +58,7 @@ describe('kvalitetsspärren', () => {
   it('en ny modul utan standard 2 bryter mot kontraktet', () => {
     const m = clone(base.modules[0]);
     m.id = 'm.zz-syntetisk';
+    delete m.standard;
     const c = { ...base, modules: [...base.modules, m] };
     const res = analyse(c);
     expect(res.violations.some((v) => v.module === 'm.zz-syntetisk' && v.rule === 'standard')).toBe(true);

@@ -101,7 +101,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.badrum",
@@ -140,7 +144,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.säng",
@@ -167,6 +175,7 @@
        "ja": "{猫|ねこ}が{私|わたし}のベッドで{寝|ね}ています。"
       }
      ],
+     "labelSv": "möbel",
      "tags": [
       "hemmet"
      ],
@@ -174,8 +183,36 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.säng.2",
+     "ja": "（{庭|にわ}の）{花壇|かだん}、{畑|はたけ}の{区画|くかく}",
+     "defSv": "En liten bit jord i en trädgård där det växer blommor eller grönsaker.",
+     "defJa": "{庭|にわ}で{花|はな}や{野菜|やさい}が{育|そだ}っている、{小|ちい}さな{土|つち}の{部分|ぶぶん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi har en säng med blommor bakom huset.",
+       "ja": "{家|いえ}の{裏|うら}に{花|はな}の{花壇|かだん}があります。"
+      }
+     ],
+     "labelSv": "i trädgården",
+     "synonyms": [
+      {
+       "senseId": "s.rabatt.2",
+       "relation": "near"
+      }
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.golv",
@@ -214,7 +251,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.fönster",
@@ -444,6 +485,7 @@
        "ja": "あなたの{靴|くつ}は{汚|よご}れています。"
       }
      ],
+     "labelSv": "inte ren",
      "synonyms": [
       {
        "senseId": "s.ren.1",
@@ -463,8 +505,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.smutsig.2",
+     "ja": "（やり{方|かた}が）{汚|きたな}い、ずるい",
+     "defSv": "Som inte är ärlig eller rättvis.",
+     "defJa": "{正直|しょうじき}でない、または{公平|こうへい}でない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det var ett smutsigt spel.",
+       "ja": "それは{汚|きたな}い{試合|しあい}でした。"
+      }
+     ],
+     "labelSv": "inte ärlig",
+     "collocations": [
+      "ett smutsigt spel",
+      "ett smutsigt trick"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.stökig",
@@ -492,6 +560,7 @@
        "ja": "{私|わたし}の{部屋|へや}は{散|ち}らかっています。"
       }
      ],
+     "labelSv": "inte städad",
      "synonyms": [
       {
        "senseId": "s.smutsig.1",
@@ -507,8 +576,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.stökig.2",
+     "ja": "{騒|さわ}がしい、{落|お}ち{着|つ}きがない",
+     "defSv": "Där människor låter mycket och inte är lugna.",
+     "defJa": "{人|ひと}がうるさくて、{落|お}ち{着|つ}いていない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Klassen var stökig i dag.",
+       "ja": "{今日|きょう}はクラスが{騒|さわ}がしかったです。"
+      }
+     ],
+     "labelSv": "inte lugn",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.städa",
@@ -550,7 +641,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.plocka-undan",
@@ -602,7 +697,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.tvätta",
@@ -634,6 +733,7 @@
        "ja": "{食事|しょくじ}の{前|まえ}に{手|て}を{洗|あら}いなさい！"
       }
      ],
+     "labelSv": "göra ren",
      "usageNote": {
       "sv": "Man tvättar kläder, händer och hår. Tallrikar och glas diskar man.",
       "ja": "{服|ふく}や{手|て}、{髪|かみ}には tvätta を{使|つか}います。お{皿|さら}を{洗|あら}うときは diska です。"
@@ -653,8 +753,33 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tvätta.2",
+     "ja": "（お{金|かね}を）ロンダリングする、{洗浄|せんじょう}する",
+     "defSv": "Göra så att pengar från brott ser ut att komma från ärligt arbete.",
+     "defJa": "{犯罪|はんざい}で{得|え}たお{金|かね}を、{正直|しょうじき}な{仕事|しごと}で{得|え}たお{金|かね}のように{見|み}せる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Polisen tror att de tvättade pengar i en restaurang.",
+       "ja": "{警察|けいさつ}は、{彼|かれ}らがレストランでお{金|かね}をロンダリングしたと{考|かんが}えています。"
+      }
+     ],
+     "labelSv": "pengar",
+     "collocations": [
+      "tvätta pengar"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.tvätt",
@@ -681,6 +806,7 @@
        "ja": "{今日|きょう}は{洗濯物|せんたくもの}がたくさんあります。"
       }
      ],
+     "labelSv": "kläder",
      "jaAlt": [
       "洗濯"
      ],
@@ -699,8 +825,52 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.tvätt.2",
+     "ja": "{洗|あら}うこと、{洗濯|せんたく}",
+     "defSv": "När man tvättar något.",
+     "defJa": "{何|なに}かを{洗|あら}うこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bilen behöver en tvätt.",
+       "ja": "{車|くるま}を{洗|あら}う{必要|ひつよう}があります。"
+      }
+     ],
+     "labelSv": "att tvätta",
+     "collocations": [
+      "i tvätten",
+      "en tvätt"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2"
+    },
+    {
+     "id": "s.tvätt.3",
+     "ja": "クリーニング{店|てん}",
+     "defSv": "Ett ställe där man kan lämna kläder och få dem tvättade.",
+     "defJa": "{服|ふく}を{預|あず}けて、{洗|あら}ってもらえる{店|みせ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Jag lämnar mina kläder på tvätten.",
+       "ja": "{服|ふく}をクリーニング{店|てん}に{出|だ}します。"
+      }
+     ],
+     "labelSv": "ställe",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.tvättmaskin",
@@ -735,7 +905,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.hänga",
@@ -803,8 +977,31 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.hänga.3",
+     "ja": "（{友達|ともだち}と）ぶらぶらする、いっしょに{過|す}ごす",
+     "defSv": "Vara någonstans en stund med vänner, utan att göra något särskilt.",
+     "defJa": "{特|とく}に{何|なに}もせずに、{友達|ともだち}としばらくどこかで{過|す}ごす。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi hängde hemma hos en kompis hela kvällen.",
+       "ja": "{夜|よる}の{間|あいだ}ずっと、{友達|ともだち}の{家|いえ}で{過|す}ごしました。"
+      }
+     ],
+     "labelSv": "umgås",
+     "register": "informal",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.vika",
@@ -909,6 +1106,7 @@
        "ja": "{夕|ゆう}ごはんのあと、いっしょにお{皿|さら}を{洗|あら}います。"
       }
      ],
+     "labelSv": "tallrikar",
      "synonyms": [
       {
        "senseId": "s.tvätta.1",
@@ -924,8 +1122,37 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.diska.2",
+     "ja": "{失格|しっかく}にする",
+     "defSv": "Säga att någon inte får vara med längre, för att den inte följt reglerna.",
+     "defJa": "ルールを{守|まも}らなかったので、もう{参加|さんか}させない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon blev diskad för att hon började för tidigt.",
+       "ja": "{彼女|かのじょ}は{始|はじ}めるのが{早|はや}すぎたので{失格|しっかく}になりました。"
+      }
+     ],
+     "labelSv": "i tävling",
+     "register": "informal",
+     "synonyms": [
+      {
+       "senseId": "s.diskvalificera.1",
+       "relation": "near"
+      }
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.diskmaskin",
@@ -1012,7 +1239,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.dammsugare",
@@ -1257,8 +1488,55 @@
       "sv": "Man säger alltid: handla om något.",
       "ja": "かならず「handla om ～」の{形|かたち}で{使|つか}います。"
      }
+    },
+    {
+     "id": "s.handla.3",
+     "ja": "{行動|こうどう}する",
+     "defSv": "Göra något för att ändra en situation.",
+     "defJa": "{状況|じょうきょう}を{変|か}えるために{何|なに}かをする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi måste handla nu, innan det är för sent.",
+       "ja": "{手遅|ておく}れになる{前|まえ}に、{今|いま}{行動|こうどう}しなければなりません。"
+      }
+     ],
+     "labelSv": "göra något",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
+    },
+    {
+     "id": "s.handla.4",
+     "ja": "{取引|とりひき}する、{貿易|ぼうえき}する",
+     "defSv": "handla med: köpa och sälja varor, ofta mellan länder.",
+     "defJa": "{品物|しなもの}を{売|う}ったり{買|か}ったりする。{国|くに}どうしのことが{多|おお}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sverige handlar mycket med Tyskland.",
+       "ja": "スウェーデンはドイツとたくさん{貿易|ぼうえき}をしています。"
+      }
+     ],
+     "labelSv": "handla med",
+     "collocations": [
+      "handla med"
+     ],
+     "usageNote": {
+      "sv": "I den här betydelsen säger man handla med: handla med något eller med någon.",
+      "ja": "この{意味|いみ}では「handla med」の{形|かたち}で{使|つか}います。"
+     },
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.slänga",
@@ -1286,6 +1564,7 @@
        "ja": "ごみを{捨|す}てるのを{忘|わす}れないでね！"
       }
      ],
+     "labelSv": "kasta bort",
      "usageNote": {
       "sv": "Man kan också säga 'kasta'.",
       "ja": "kasta とも{言|い}います。slänga のほうが{会話的|かいわてき}です。"
@@ -1305,8 +1584,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.slänga.2",
+     "ja": "{放|ほう}り{投|な}げる",
+     "defSv": "Kasta något snabbt utan att tänka efter.",
+     "defJa": "あまり{考|かんが}えずに、{何|なに}かを{素早|すばや}く{投|な}げる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han slängde jackan på sängen.",
+       "ja": "{彼|かれ}はジャケットをベッドに{放|ほう}り{投|な}げました。"
+      }
+     ],
+     "labelSv": "kasta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.soppåse",
