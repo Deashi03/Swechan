@@ -1,11 +1,11 @@
 {
  "id": "m.semester-och-ledighet",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-03",
  "titleSv": "Semester och ledighet",
  "titleJa": "{休暇|きゅうか}と{休|やす}み",
- "descriptionSv": "Semester och ledighet: ledighet, semester, semesterdag, semesterlagen, sammanhängande, önskemål, klämdag, ta ledigt, få ledigt, ansöka, kompledig, tjänstledighet, föräldraledighet, vabba, sjukanmäla, sjukskriven och sjukintyg.",
- "descriptionJa": "{休暇|きゅうか}と{休|やす}み：{休|やす}み、{休暇|きゅうか}、{有給休暇|ゆうきゅうきゅうか}の{日|ひ}、{休暇法|きゅうかほう}、{連続|れんぞく}した、{希望|きぼう}、{飛|と}び{石|いし}の{平日|へいじつ}、{休|やす}みを{取|と}る、{休|やす}みをもらう、{申請|しんせい}する、{代休|だいきゅう}を{取|と}っている、{休職|きゅうしょく}、{育児休業|いくじきゅうぎょう}、{子|こ}どもの{看病|かんびょう}で{休|やす}む、{病欠|びょうけつ}の{連絡|れんらく}をする、{病気休職中|びょうききゅうしょくちゅう}の、{診断書|しんだんしょ}。",
+ "descriptionSv": "Här lär du dig att prata om ledighet från jobbet. Du vet vilken rätt du har till semester, kan be om ledigt eller tjänstledighet och kan berätta när du är sjuk eller hemma med ett sjukt barn.",
+ "descriptionJa": "{仕事|しごと}の{休|やす}みについて{話|はな}せるようになります。{休暇|きゅうか}の{権利|けんり}を{知|し}り、{休|やす}みや{休職|きゅうしょく}を{願|ねが}い{出|で}たり、{病気|びょうき}のときや{病気|びょうき}の{子|こ}どもと{家|いえ}にいるときに{伝|つた}えたりできるようになります。",
  "categoryId": "R03-A03-T02",
  "tags": [
   "arbete",
@@ -162,9 +162,30 @@
    }
   ],
   "factSources": [
-   "Semesterlagen (1977:480): arbetstagare har rätt till 25 semesterdagar varje semesterår (4 §); om inte annat har avtalats ska ledigheten förläggas så att arbetstagaren får minst fyra veckors sammanhängande semester under juni–augusti (12 §); semesterdagar över 20 får sparas till ett senare år (18 §).",
-   "Lagen (1991:1047) om sjuklön: från och med den åttonde dagen i sjukperioden ska arbetstagaren styrka nedsättningen av arbetsförmågan med ett läkarintyg (8 §). Tillfällig föräldrapenning vid vård av sjukt barn (vab) betalas av Försäkringskassan.",
-   "Rätt till ledighet för studier finns i lagen (1974:981) om arbetstagares rätt till ledighet för utbildning; annan tjänstledighet beviljas av arbetsgivaren eller enligt kollektivavtal. Kompensationsledighet regleras i kollektivavtal eller avtal med arbetsgivaren."
+   {
+    "text": "Arbetstagare har rätt till 25 semesterdagar varje semesterår. Om inget annat har avtalats ska man få minst fyra veckors sammanhängande semester under juni–augusti. Semesterdagar över 20 får sparas till ett senare år.",
+    "source": "Semesterlagen (1977:480), 4, 12 och 18 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Från och med den åttonde dagen i sjukperioden ska arbetstagaren visa ett läkarintyg.",
+    "source": "Lagen (1991:1047) om sjuklön, 8 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tillfällig föräldrapenning vid vård av sjukt barn (vab) betalas av Försäkringskassan.",
+    "source": "Försäkringskassan: Tillfällig föräldrapenning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rätt till ledighet för studier finns i en egen lag; annan tjänstledighet beviljas av arbetsgivaren eller enligt kollektivavtal.",
+    "source": "Lagen (1974:981) om arbetstagares rätt till ledighet för utbildning",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +196,6 @@
    "Vilka regler för ledighet finns i Japan eller i ditt land?",
    "Vad skulle du göra om du fick ett års tjänstledighet?"
   ]
- }
+ },
+ "standard": 2
 }

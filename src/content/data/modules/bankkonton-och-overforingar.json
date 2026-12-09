@@ -1,11 +1,11 @@
 {
  "id": "m.bankkonton-och-overforingar",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Bankkonton och överföringar",
  "titleJa": "{銀行口座|ぎんこうこうざ}と{送金|そうきん}",
- "descriptionSv": "Bankkonton och överföringar: bankkonto, öppna ett konto, lönekonto, sparkonto, kontonummer, clearingnummer, internetbank, saldo, sätta in, insättning, ta ut pengar, uttag, föra över, överföring, stående överföring, kontoutdrag, avgift och insättningsgaranti.",
- "descriptionJa": "{銀行口座|ぎんこうこうざ}と{送金|そうきん}：{銀行口座|ぎんこうこうざ}、{口座|こうざ}を{開|ひら}く、{給与振込口座|きゅうよふりこみこうざ}、{貯蓄口座|ちょちくこうざ}、{口座番号|こうざばんごう}、クリアリング{番号|ばんごう}、インターネットバンキング、{残高|ざんだか}、{入金|にゅうきん}する、{入金|にゅうきん}、お{金|かね}を{引|ひ}き{出|だ}す、{引|ひ}き{出|だ}し、{振|ふ}り{込|こ}む、{送金|そうきん}、{定期送金|ていきそうきん}、{取引明細|とりひきめいさい}、{手数料|てすうりょう}、{預金保険|よきんほけん}。",
+ "descriptionSv": "Lär dig hur ett svenskt bankkonto fungerar och hur du sköter dina pengar i vardagen, från lönen som kommer in till räkningar och sparande.",
+ "descriptionJa": "スウェーデンの{銀行口座|ぎんこうこうざ}のしくみと、{入|はい}ってくる{給料|きゅうりょう}から{請求書|せいきゅうしょ}の{支払|しはら}いや{貯蓄|ちょちく}まで、{毎日|まいにち}のお{金|かね}の{管理|かんり}のしかたを{学|まな}びます。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
@@ -166,10 +166,30 @@
    }
   ],
   "factSources": [
-   "Penningtvättslagen (2017:630): banken måste ha kundkännedom och fråga nya kunder om pengarnas ursprung och syfte",
-   "Svenska kontonummer består av ett clearingnummer på fyra eller fem siffror och ett kontonummer",
-   "Riksgälden: insättningsgarantin skyddar pengar på konton upp till en gräns per person och institut",
-   "Lagen om betalkonton (2016:892): konsumenter har rätt till ett betalkonto med grundläggande funktioner"
+   {
+    "text": "Banker måste känna sina kunder och fråga nya kunder bland annat varifrån pengarna kommer och vad kontot ska användas till.",
+    "source": "Lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism, 3 kap.; Finansinspektionen (fi.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett svenskt kontonummer består av ett clearingnummer med fyra eller fem siffror och ett kontonummer.",
+    "source": "Svenska Bankföreningen (bankforeningen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Insättningsgarantin skyddar pengar på konton upp till 1 050 000 kronor per person och bank.",
+    "source": "Riksgälden (riksgalden.se); lagen (1995:1571) om insättningsgaranti",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Konsumenter som bor lagligt i EU har rätt till ett betalkonto med grundläggande funktioner.",
+    "source": "Lagen (2010:751) om betaltjänster; Finansinspektionen (fi.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +200,6 @@
    "Har du en stående överföring till ett sparkonto? Varför eller varför inte?",
    "Hur fungerar bankerna i ditt hemland jämfört med i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

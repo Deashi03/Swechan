@@ -1,11 +1,11 @@
 {
  "id": "m.sophamtning-och-atervinning",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Sophämtning och återvinning",
  "titleJa": "ごみ{収集|しゅうしゅう}とリサイクル",
- "descriptionSv": "Sophämtning och återvinning: sophämtning, soptunna, sopbil, renhållning, källsortera, plastförpackning, pappersförpackning, glasförpackning, metallförpackning, matavfall, matavfallspåse, elavfall, återvinningscentral, återvinning, förbränning, deponi och kretslopp.",
- "descriptionJa": "ごみ{収集|しゅうしゅう}とリサイクル：ごみ{収集|しゅうしゅう}、ごみ{容器|ようき}、ごみ{収集車|しゅうしゅうしゃ}、ごみ{処理|しょり}・{清掃事業|せいそうじぎょう}、{分別|ぶんべつ}する、プラスチック{容器|ようき}、{紙|かみ}の{容器|ようき}、ガラス{容器|ようき}、{金属|きんぞく}の{容器|ようき}、{生|なま}ごみ、{生|なま}ごみ{用|よう}の{紙袋|かみぶくろ}、{電気|でんき}・{電子|でんし}ごみ、リサイクルセンター、リサイクル、{焼却|しょうきゃく}、{埋立地|うめたてち}、{循環|じゅんかん}。",
+ "descriptionSv": "Lär dig hur sophämtningen fungerar i en svensk kommun: hur man sorterar förpackningar och matavfall, vart elavfallet ska och vad som händer med soporna efteråt.",
+ "descriptionJa": "スウェーデンの{自治体|じちたい}でごみ{収集|しゅうしゅう}がどのように{行|おこな}われているかを{学|まな}びます。{容器|ようき}・{包装|ほうそう}や{生|なま}ごみの{分|わ}け{方|かた}、{電気|でんき}ごみの{出|だ}し{先|さき}、そしてごみがその{後|あと}どうなるのかがわかるようになります。",
  "categoryId": "R03-A05-T03",
  "tags": [
   "samhällsservice",
@@ -162,7 +162,30 @@
    }
   ],
   "factSources": [
-   "Vardagsscen utan faktapåståenden."
+   {
+    "text": "Mycket lite hushållsavfall läggs på deponi i Sverige; det mesta återvinns eller går till förbränning med energiåtervinning.",
+    "source": "Avfall Sverige, Svensk avfallshantering",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det är förbjudet att deponera brännbart avfall (sedan 2002) och organiskt avfall (sedan 2005).",
+    "source": "Naturvårdsverket; avfallsförordningen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Sedan den 1 januari 2024 ska alla kommuner erbjuda separat insamling av matavfall från hushållen.",
+    "source": "Naturvårdsverket; avfallsförordningen (2020:614)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Hushåll kan lämna elavfall utan avgift på kommunens återvinningscentraler.",
+    "source": "Avfall Sverige; kommunernas information om återvinningscentraler",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -173,5 +196,6 @@
    "Vad gör du med elavfall?",
    "Hur ofta kommer sopbilen där du bor?"
   ]
- }
+ },
+ "standard": 2
 }

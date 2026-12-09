@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.polisanmäla",
@@ -75,7 +79,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.brottsoffer",
@@ -111,7 +119,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.signalement",
@@ -137,7 +149,16 @@
       {
        "sv": "Enligt signalementet är mannen lång och har en röd jacka.",
        "ja": "{人相|にんそう}によると、{男|おとこ}は{背|せ}が{高|たか}く、{赤|あか}い{上着|うわぎ}を{着|き}ています。"
+      },
+      {
+       "sv": "En man som stämde in på signalementet greps vid stationen.",
+       "ja": "{特徴|とくちょう}に{一致|いっち}する{男|おとこ}が{駅|えき}で{逮捕|たいほ}されました。"
       }
+     ],
+     "collocations": [
+      "lämna ett signalement",
+      "stämma in på signalementet",
+      "enligt signalementet"
      ],
      "explanation": {
       "sv": "Ett signalement är en kort beskrivning som polisen använder när de letar efter någon. Det kan handla om ålder, längd, kropp, hår och kläder. Ofta kommer signalementet från ett vittne eller från brottsoffret.",
@@ -151,7 +172,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.efterlysning",
@@ -177,7 +202,16 @@
       {
        "sv": "Polisen gick ut med en efterlysning på en pojke som inte hade kommit hem.",
        "ja": "{警察|けいさつ}は、{家|いえ}に{帰|かえ}ってこない{男|おとこ}の{子|こ}の{捜索|そうさく}を{呼|よ}びかけました。"
+      },
+      {
+       "sv": "Tack vare efterlysningen på tv hittades den gamla mannen samma kväll.",
+       "ja": "テレビでの{捜索|そうさく}の{呼|よ}びかけのおかげで、その{高齢|こうれい}の{男性|だんせい}はその{日|ひ}の{夜|よる}に{見|み}つかりました。"
       }
+     ],
+     "collocations": [
+      "gå ut med en efterlysning",
+      "en efterlysning på någon",
+      "efterlysningen gäller"
      ],
      "explanation": {
       "sv": "En efterlysning kan gälla en person som polisen vill prata med, en person som har försvunnit eller en bil som någon har tagit. Ofta finns efterlysningen på nätet, i tidningen eller på tv, ibland med en bild.",
@@ -191,7 +225,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.misstänkt",
@@ -218,9 +256,14 @@
        "ja": "{彼|かれ}はバーで{男性|だんせい}を{殴|なぐ}った{疑|うたが}いをかけられています。"
       }
      ],
+     "labelSv": "om en person",
      "usageNote": {
       "sv": "Ordet används också som substantiv: en misstänkt, den misstänkte, de misstänkta.",
       "ja": "{名詞|めいし}としても{使|つか}います：en misstänkt（{容疑者|ようぎしゃ}）、den misstänkte（その{容疑者|ようぎしゃ}）、de misstänkta（{容疑者|ようぎしゃ}たち）。"
+     },
+     "explanation": {
+      "sv": "Man är misstänkt när polisen tror att man har gjort något olagligt, men det är inte säkert. Den som är misstänkt är inte dömd.",
+      "ja": "{警察|けいさつ}が、ある{人|ひと}が{違法|いほう}なことをしたと{考|かんが}えているけれども、{確|たし}かではないとき、その{人|ひと}は「misstänkt」です。{容疑|ようぎ}をかけられた{人|ひと}は、{有罪|ゆうざい}と{決|き}まったわけではありません。"
      },
      "tags": [
       "juridik",
@@ -229,8 +272,30 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.misstänkt.2",
+     "ja": "{怪|あや}しい、{不審|ふしん}な",
+     "defSv": "Som gör att man tror att något är fel eller farligt.",
+     "defJa": "{何|なに}かがおかしい、または{危|あぶ}ないと{思|おも}わせるような。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Någon har lämnat en misstänkt väska på stationen.",
+       "ja": "{誰|だれ}かが{駅|えき}に{不審|ふしん}なかばんを{置|お}いていきました。"
+      }
+     ],
+     "labelSv": "konstig, farlig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skäligen-misstänkt",
@@ -251,7 +316,15 @@
       {
        "sv": "Mannen är skäligen misstänkt och ska förhöras i morgon.",
        "ja": "その{男性|だんせい}には{合理的|ごうりてき}な{嫌疑|けんぎ}があり、{明日|あした}{取|と}り{調|しら}べを{受|う}けます。"
+      },
+      {
+       "sv": "En kvinna i 30 års ålder är skäligen misstänkt för bedrägeri.",
+       "ja": "30{代|だい}の{女性|じょせい}が、{詐欺|さぎ}の{容疑|ようぎ}で{合理的|ごうりてき}な{理由|りゆう}があって{疑|うたが}われています。"
       }
+     ],
+     "collocations": [
+      "skäligen misstänkt för något",
+      "den skäligen misstänkte"
      ],
      "explanation": {
       "sv": "Skäligen misstänkt är en grad av misstanke i lagen. Det betyder att det finns tydliga fakta som pekar på en viss person. När polisen förhör någon som är skäligen misstänkt, måste polisen berätta vad misstanken gäller.",
@@ -265,7 +338,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.på-sannolika-skäl",
@@ -286,7 +363,15 @@
       {
        "sv": "Kvinnan är misstänkt på sannolika skäl.",
        "ja": "その{女性|じょせい}には{相当|そうとう}な{理由|りゆう}のある{嫌疑|けんぎ}がかけられています。"
+      },
+      {
+       "sv": "Först när mannen var misstänkt på sannolika skäl fick han stanna i en cell.",
+       "ja": "{男|おとこ}は、{相当|そうとう}な{理由|りゆう}があって{疑|うたが}われるようになってはじめて、{留置場|りゅうちじょう}にとどめ{置|お}かれました。"
       }
+     ],
+     "collocations": [
+      "misstänkt på sannolika skäl",
+      "häktad på sannolika skäl"
      ],
      "explanation": {
       "sv": "Misstänkt på sannolika skäl är en starkare grad av misstanke än skäligen misstänkt. Det betyder att det är sannolikt att personen har gjort det. Först när misstanken är så här stark kan en domstol besluta att personen ska sitta i en cell medan polisen arbetar vidare.",
@@ -300,7 +385,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

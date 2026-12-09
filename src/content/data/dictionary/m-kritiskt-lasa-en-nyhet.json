@@ -24,7 +24,17 @@
       {
        "sv": "Texten har en tydlig tendens: den visar bara fördelarna.",
        "ja": "その{文章|ぶんしょう}にははっきりした{偏|かたよ}りがあります。よい{点|てん}しか{見|み}せていません。"
+      },
+      {
+       "sv": "Den som läser källkritiskt frågar alltid om en källa har någon tendens.",
+       "ja": "{情報源|じょうほうげん}を{批判的|ひはんてき}に{読|よ}む{人|ひと}は、その{情報源|じょうほうげん}に{偏|かたよ}りがないかをいつも{問|と}います。"
       }
+     ],
+     "labelSv": "i en källa",
+     "collocations": [
+      "en tydlig tendens",
+      "källans tendens",
+      "tendenskritik"
      ],
      "explanation": {
       "sv": "Tendens är ett av de fyra klassiska kraven i svensk källkritik, tillsammans med äkthet, tidsnärhet och beroende. En källa med tendens vill något: sälja, övertyga eller få någon att se bra ut. Ordet tendens betyder också i allmänhet att något går åt ett visst håll: en tendens till högre priser.",
@@ -38,7 +48,6 @@
      "quality": {
       "status": "ai-draft"
      },
-     "labelSv": "i en källa",
      "order": 2
     },
     {
@@ -59,7 +68,11 @@
      },
      "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vinkla",
@@ -87,8 +100,21 @@
       {
        "sv": "Artikeln var vinklad så att företaget såg bra ut.",
        "ja": "その{記事|きじ}は、{会社|かいしゃ}がよく{見|み}えるように{偏|かたよ}って{書|か}かれていました。"
+      },
+      {
+       "sv": "Samma nyhet kan vinklas på många olika sätt.",
+       "ja": "{同|おな}じニュースでも、いろいろな{切|き}り{口|くち}で{書|か}くことができます。"
       }
      ],
+     "labelSv": "om nyheter",
+     "collocations": [
+      "vinkla en nyhet",
+      "en vinklad text"
+     ],
+     "usageNote": {
+      "sv": "Substantivet är vinkel: journalisten väljer en vinkel och vinklar sedan texten efter den.",
+      "ja": "{名詞|めいし}は「vinkel」（{切|き}り{口|くち}）です。{記者|きしゃ}は{切|き}り{口|くち}を{選|えら}び、それに{合|あ}わせて{記事|きじ}を「vinkla」します。"
+     },
      "explanation": {
       "sv": "Att vinkla en nyhet betyder att man väljer vad som ska synas mest. Alla nyheter är vinklade på något sätt, men en starkt vinklad text kan ge en felaktig bild. Om man säger att en text är vinklad, menar man oftast att den är orättvis mot någon.",
       "ja": "ニュースを「vinkla」するとは、{何|なに}をいちばん{目立|めだ}たせるかを{選|えら}ぶことです。どのニュースにも{何|なん}らかの{切|き}り{口|くち}がありますが、{強|つよ}く{偏|かたよ}った{記事|きじ}は{間違|まちが}ったイメージを{与|あた}えることがあります。「texten är vinklad」と{言|い}うときは、たいてい{誰|だれ}かに{対|たい}して{不公平|ふこうへい}だという{意味|いみ}です。"
@@ -100,9 +126,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.vinkla.2",
+     "ja": "（{角度|かくど}をつけて）{傾|かたむ}ける、{向|む}ける",
+     "defSv": "Ställa något snett, så att det pekar åt ett visst håll.",
+     "defJa": "{何|なに}かを{斜|なな}めにして、ある{方向|ほうこう}に{向|む}ける。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vinkla lampan så att ljuset faller på boken.",
+       "ja": "{光|ひかり}が{本|ほん}に{当|あ}たるように、ランプの{向|む}きを{変|か}えてください。"
+      }
+     ],
+     "labelSv": "ställa snett",
+     "tags": [
+      "medier",
+      "källkritik",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ensidig",
@@ -127,7 +182,16 @@
       {
        "sv": "Programmet gav en ensidig bild av konflikten.",
        "ja": "その{番組|ばんぐみ}は、{紛争|ふんそう}について{一方的|いっぽうてき}なイメージを{与|あた}えました。"
+      },
+      {
+       "sv": "Rapporteringen om konflikten var ensidig.",
+       "ja": "その{紛争|ふんそう}についての{報道|ほうどう}は{一方的|いっぽうてき}でした。"
       }
+     ],
+     "labelSv": "en sida av saken",
+     "collocations": [
+      "en ensidig bild",
+      "ensidig rapportering"
      ],
      "explanation": {
       "sv": "En ensidig text eller bild visar bara en sida och tar inte med andra perspektiv. Det kan bero på att den som skriver inte vet mer, eller på att hen vill påverka. Motsatsen är nyanserad.",
@@ -146,9 +210,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.ensidig.2",
+     "ja": "{片面|かためん}の、{片側|かたがわ}だけの",
+     "defSv": "Som bara finns på eller gäller en av två sidor.",
+     "defJa": "{二|ふた}つの{面|めん}のうち、{一方|いっぽう}だけにある、または{一方|いっぽう}だけに{関係|かんけい}する。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Skriv ut dokumentet ensidigt.",
+       "ja": "その{書類|しょるい}を{片面|かためん}で{印刷|いんさつ}してください。"
+      }
+     ],
+     "labelSv": "på en sida",
+     "tags": [
+      "medier",
+      "källkritik",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sensationell",
@@ -173,7 +266,16 @@
       {
        "sv": "Rubriken var sensationell, men texten var lugn.",
        "ja": "{見出|みだ}しはセンセーショナルでしたが、{本文|ほんぶん}は{落|お}ち{着|つ}いたものでした。"
+      },
+      {
+       "sv": "Kvällstidningarna skrev sensationella rubriker om brottet.",
+       "ja": "タブロイド{紙|し}はその{犯罪|はんざい}についてセンセーショナルな{見出|みだ}しを{書|か}きました。"
       }
+     ],
+     "labelSv": "om medier",
+     "collocations": [
+      "en sensationell rubrik",
+      "sensationell journalistik"
      ],
      "explanation": {
       "sv": "En sensationell nyhet eller rubrik vill få läsaren att reagera starkt. Den överdriver ofta och använder starka ord för att många ska klicka. Sensationell kan också betyda fantastisk och oväntad, till exempel ett sensationellt resultat i sport.",
@@ -186,8 +288,7 @@
      ],
      "quality": {
       "status": "ai-draft"
-     },
-     "labelSv": "om medier"
+     }
     },
     {
      "id": "s.sensationell.2",
@@ -206,7 +307,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.helhetsbild",
@@ -232,7 +337,16 @@
       {
        "sv": "Man måste läsa flera källor för att få en helhetsbild.",
        "ja": "{全体像|ぜんたいぞう}をつかむには、いくつもの{情報源|じょうほうげん}を{読|よ}まなければなりません。"
+      },
+      {
+       "sv": "Läkaren ville få en helhetsbild innan hon bestämde något.",
+       "ja": "{医者|いしゃ}は{何|なに}かを{決|き}める{前|まえ}に{全体像|ぜんたいぞう}をつかみたいと{思|おも}いました。"
       }
+     ],
+     "collocations": [
+      "få en helhetsbild",
+      "skapa en helhetsbild",
+      "sakna helhetsbild"
      ],
      "explanation": {
       "sv": "Den som har en helhetsbild förstår hur alla delar hänger ihop, och inte bara en liten del. En enda nyhet ger sällan en helhetsbild av en svår fråga. Man säger att man får, skapar eller saknar en helhetsbild.",
@@ -247,7 +361,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utelämna",
@@ -275,7 +393,15 @@
       {
        "sv": "Artikeln utelämnade att forskaren fick betalt av företaget.",
        "ja": "その{記事|きじ}は、{研究者|けんきゅうしゃ}が{会社|かいしゃ}からお{金|かね}をもらっていたことを{書|か}きませんでした。"
+      },
+      {
+       "sv": "Viktiga uppgifter hade utelämnats ur rapporten.",
+       "ja": "{報告書|ほうこくしょ}からは{大事|だいじ}な{情報|じょうほう}が{省|はぶ}かれていました。"
       }
+     ],
+     "collocations": [
+      "utelämna viktiga uppgifter",
+      "utelämna något med avsikt"
      ],
      "explanation": {
       "sv": "Att utelämna något betyder att man låter bli att ta med det. Ibland är det för att texten ska bli kort, men ibland är det för att vilseleda. Det som en text utelämnar kan vara lika viktigt som det den säger. Ordet är formellt.",
@@ -290,7 +416,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.framställa",
@@ -318,7 +448,16 @@
       {
        "sv": "Filmen framställer staden som farlig.",
        "ja": "その{映画|えいが}は、その{町|まち}を{危険|きけん}な{場所|ばしょ}として{描|えが}いています。"
+      },
+      {
+       "sv": "I filmen framställs politikerna som dumma.",
+       "ja": "その{映画|えいが}では、{政治家|せいじか}たちが{愚|おろ}かな{人|ひと}として{描|えが}かれています。"
       }
+     ],
+     "labelSv": "beskriva",
+     "collocations": [
+      "framställa någon som …",
+      "framställas i medierna"
      ],
      "explanation": {
       "sv": "Att framställa någon eller något som något betyder att man ger en viss bild av det. Man frågar sig: Hur framställs gruppen i texten? Är bilden rättvis? Framställa kan också betyda att tillverka något i en fabrik, men det är en annan betydelse.",
@@ -331,8 +470,7 @@
      ],
      "quality": {
       "status": "ai-draft"
-     },
-     "labelSv": "beskriva"
+     }
     },
     {
      "id": "s.framställa.2",
@@ -399,9 +537,18 @@
       {
        "sv": "Texten hade en tydlig slagsida.",
        "ja": "その{文章|ぶんしょう}には、はっきりした{偏|かたよ}りがありました。"
+      },
+      {
+       "sv": "Debatten fick slagsida, eftersom bara en sida fick tala.",
+       "ja": "{一方|いっぽう}の{側|がわ}しか{話|はな}せなかったので、その{討論|とうろん}は{偏|かたよ}ったものになりました。"
       }
      ],
      "labelSv": "partiskhet",
+     "collocations": [
+      "ha slagsida",
+      "en tydlig slagsida",
+      "få slagsida"
+     ],
      "explanation": {
       "sv": "Slagsida betyder från början att en båt lutar åt ena sidan. I bildlig betydelse säger man att en text, en debatt eller en rapport har slagsida när den inte är rättvis och mest visar en sida. Uttrycket är vanligt i debatt om medier.",
       "ja": "「slagsida」は、もともと{船|ふね}が{片側|かたがわ}に{傾|かたむ}くことを{意味|いみ}します。{比喩的|ひゆてき}には、{文章|ぶんしょう}や{討論|とうろん}、{報告|ほうこく}が{公平|こうへい}でなく、おもに{一方|いっぽう}の{側|がわ}だけを{見|み}せているときに「ha slagsida」と{言|い}います。メディアについての{議論|ぎろん}でよく{使|つか}われる{表現|ひょうげん}です。"

@@ -64,6 +64,25 @@
     },
     {
      "id": "s.vinst.3",
+     "ja": "{利点|りてん}、プラス",
+     "defSv": "Något bra som man får ut av något.",
+     "defJa": "{何|なに}かから{得|え}られる、よいこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Den nya vägen blev en stor vinst för byn.",
+       "ja": "{新|あたら}しい{道路|どうろ}は{村|むら}にとって{大|おお}きなプラスになりました。"
+      }
+     ],
+     "labelSv": "fördel",
+     "level": "B2",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3
+    },
+    {
+     "id": "s.vinst.4",
      "ja": "{勝|か}ち、{勝利|しょうり}",
      "defSv": "När man vinner en match.",
      "defJa": "{試合|しあい}に{勝|か}つこと。",
@@ -79,7 +98,7 @@
       "status": "ai-draft"
      },
      "level": "B1",
-     "order": 3
+     "order": 4
     }
    ],
    "senseInventory": {
@@ -184,9 +203,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett företag går med vinst när det får in mer pengar än det betalar ut. Det som blir kvar är vinsten.",
+      "ja": "{会社|かいしゃ}が{払|はら}うお{金|かね}より{入|はい}ってくるお{金|かね}のほうが{多|おお}いとき、{黒字|くろじ}になると{言|い}います。{残|のこ}ったお{金|かね}が{利益|りえき}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-med-förlust",
@@ -224,9 +251,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett företag går med förlust när det betalar ut mer pengar än det får in. Om det fortsätter länge kan företaget få stora problem.",
+      "ja": "{会社|かいしゃ}が{入|はい}ってくるお{金|かね}より{多|おお}くのお{金|かね}を{払|はら}うとき、{赤字|あかじ}になると{言|い}います。それが{長|なが}く{続|つづ}くと、{会社|かいしゃ}は{大|おお}きな{問題|もんだい}を{抱|かか}えることになります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-runt",
@@ -265,9 +300,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 2,
+     "explanation": {
+      "sv": "Om ekonomin går runt räcker pengarna precis till alla kostnader. Det blir ingen förlust, men inte heller någon stor vinst.",
+      "ja": "{収支|しゅうし}がなんとかやっていけるとは、お{金|かね}がすべての{費用|ひよう}にちょうど{足|た}りることです。{赤字|あかじ}にはなりませんが、{大|おお}きな{利益|りえき}も{出|で}ません。"
+     }
+    },
+    {
+     "id": "s.gå-runt.2",
+     "ja": "{歩|ある}き{回|まわ}る、ぐるりと{回|まわ}る",
+     "defSv": "Gå omkring på ett ställe, eller gå i en ring runt något.",
+     "defJa": "ある{場所|ばしょ}をあちこち{歩|ある}く、または{何|なに}かの{周|まわ}りをぐるりと{歩|ある}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi gick runt i stan hela dagen.",
+       "ja": "{私|わたし}たちは{一日中|いちにちじゅう}{町|まち}を{歩|ある}き{回|まわ}りました。"
+      }
+     ],
+     "labelSv": "gå omkring",
+     "order": 1,
+     "level": "A2",
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.lönsam",
@@ -302,9 +365,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Något är lönsamt när det ger mer pengar än det kostar. Man talar om lönsamma företag, butiker eller idéer.",
+      "ja": "{採算|さいさん}が{取|と}れるとは、かかるお{金|かね}より{多|おお}くのお{金|かね}を{生|う}み{出|だ}すことです。{会社|かいしゃ}、{店|みせ}、アイデアなどについて{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.olönsam",
@@ -329,6 +400,10 @@
       {
        "sv": "Företaget stängde sina olönsamma butiker.",
        "ja": "その{会社|かいしゃ}は{採算|さいさん}の{取|と}れない{店|みせ}を{閉|と}じました。"
+      },
+      {
+       "sv": "Lunchen var olönsam, så kaféet slutade med den.",
+       "ja": "ランチは{採算|さいさん}が{取|と}れなかったので、カフェはそれをやめました。"
       }
      ],
      "explanation": {
@@ -341,9 +416,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "olönsam verksamhet",
+      "lägga ner olönsamma delar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vinstmarginal",
@@ -369,6 +452,10 @@
       {
        "sv": "Vinstmarginalen på kaffe är hög.",
        "ja": "コーヒーの{利益率|りえきりつ}は{高|たか}いです。"
+      },
+      {
+       "sv": "Genom att köpa in billigare varor ökade de vinstmarginalen.",
+       "ja": "{安|やす}い{商品|しょうひん}を{仕入|しい}れることで、{利益率|りえきりつ}を{上|あ}げました。"
       }
      ],
      "explanation": {
@@ -381,9 +468,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "hög vinstmarginal",
+      "låg vinstmarginal",
+      "öka vinstmarginalen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.återinvestera",
@@ -411,6 +507,10 @@
       {
        "sv": "De återinvesterade hela vinsten i en ny lokal.",
        "ja": "{彼|かれ}らは{利益|りえき}を{全部|ぜんぶ}、{新|あたら}しい{店舗|てんぽ}に{再投資|さいとうし}しました。"
+      },
+      {
+       "sv": "Pengarna som återinvesterades gav företaget fler kunder.",
+       "ja": "{再投資|さいとうし}されたお{金|かね}のおかげで、{会社|かいしゃ}のお{客|きゃく}さんは{増|ふ}えました。"
       }
      ],
      "explanation": {
@@ -427,9 +527,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "återinvestera vinsten",
+      "återinvestera i företaget"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bokslut",
@@ -455,6 +563,10 @@
       {
        "sv": "I februari gör hon bokslut för förra året.",
        "ja": "2{月|がつ}に{彼女|かのじょ}は{去年|きょねん}の{決算|けっさん}をします。"
+      },
+      {
+       "sv": "Bokslutet visade att företaget hade gått med vinst.",
+       "ja": "{決算|けっさん}によると、その{会社|かいしゃ}は{黒字|くろじ}でした。"
       }
      ],
      "explanation": {
@@ -467,9 +579,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra bokslut",
+      "årsbokslut",
+      "bokslutet visar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konkurs",
@@ -495,6 +616,10 @@
       {
        "sv": "Efter konkursen förlorade alla sina jobb.",
        "ja": "{倒産|とうさん}の{後|あと}、{全員|ぜんいん}が{仕事|しごと}を{失|うしな}いました。"
+      },
+      {
+       "sv": "Banken begärde att företaget skulle försättas i konkurs.",
+       "ja": "{銀行|ぎんこう}は、その{会社|かいしゃ}の{破産|はさん}を{申|もう}し{立|た}てました。"
       }
      ],
      "explanation": {
@@ -507,9 +632,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå i konkurs",
+      "försättas i konkurs",
+      "konkursförvaltare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gå-i-konkurs",
@@ -547,9 +681,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett företag går i konkurs när det inte kan betala det som det är skyldigt. Då måste företaget sluta, och det som finns kvar säljs.",
+      "ja": "{会社|かいしゃ}が{借|か}りているお{金|かね}を{返|かえ}せなくなると、{倒産|とうさん}します。そうなると{会社|かいしゃ}は{営業|えいぎょう}をやめなければならず、{残|のこ}っているものは{売|う}られます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.inkomster-och-utgifter",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Inkomster och utgifter",
  "titleJa": "{収入|しゅうにゅう}と{支出|ししゅつ}",
- "descriptionSv": "Inkomster och utgifter: inkomst, utgift, hushållsekonomi, bidrag, inkomstkälla, extrainkomst, disponibel inkomst, kostnad, boendekostnad, fast utgift, rörlig utgift, räkning, spendera, lägga pengar på, levnadskostnad, gå minus, gå plus och försörjningsstöd.",
- "descriptionJa": "{収入|しゅうにゅう}と{支出|ししゅつ}：{収入|しゅうにゅう}、{支出|ししゅつ}、{家計|かけい}、{手当|てあて}、{収入源|しゅうにゅうげん}、{副収入|ふくしゅうにゅう}、{可処分所得|かしょぶんしょとく}、{費用|ひよう}、{住居費|じゅうきょひ}、{固定費|こていひ}、{変動費|へんどうひ}、{請求書|せいきゅうしょ}、（お{金|かね}を）{使|つか}う、〜にお{金|かね}をかける、{生活費|せいかつひ}、{赤字|あかじ}になる、{黒字|くろじ}になる、{生活保護|せいかつほご}。",
+ "descriptionSv": "Här lär du dig att tala om familjens pengar: vad som kommer in och vad som går ut varje månad. Du lär dig skilja på fasta och rörliga utgifter, förstå vad disponibel inkomst är och berätta om det när pengarna inte räcker.",
+ "descriptionJa": "{家族|かぞく}のお{金|かね}について、{毎月|まいつき}{何|なに}が{入|はい}り{何|なに}が{出|で}ていくかを{話|はな}せるようになります。{固定費|こていひ}と{変動費|へんどうひ}の{違|ちが}い、{可処分所得|かしょぶんしょとく}とは{何|なに}か、お{金|かね}が{足|た}りないときの{言|い}い{方|かた}を{学|まな}びます。",
  "categoryId": "R03-A03-T01",
  "tags": [
   "ekonomi",
@@ -166,9 +166,24 @@
    }
   ],
   "factSources": [
-   "Konsumentverket: hushållets kostnader och råd om hushållsekonomi",
-   "Socialtjänstlagen och Socialstyrelsen: försörjningsstöd söks hos kommunens socialtjänst",
-   "Försäkringskassan: barnbidrag betalas ut för alla barn"
+   {
+    "text": "Konsumentverket visar på sin webbplats vad hushållets vanliga kostnader brukar vara och ger råd om hushållsekonomi.",
+    "source": "Konsumentverket: Hushållets kostnader (konsumentverket.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Försörjningsstöd söks hos socialtjänsten i den kommun där man bor.",
+    "source": "Socialtjänstlagen; Socialstyrelsen: Ekonomiskt bistånd",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Barnbidrag betalas ut för alla barn som bor i Sverige, utan ansökan, till och med det kvartal då barnet fyller 16 år.",
+    "source": "Försäkringskassan: Barnbidrag",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +194,6 @@
    "Vad kan man göra om man går minus flera månader i rad?",
    "Är det vanligt att ha en extrainkomst i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
  "id": "m.lan-och-amortering",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Lån och amortering",
  "titleJa": "ローンと{返済|へんさい}",
- "descriptionSv": "Lån och amortering: lån, låntagare, långivare, bolån, kontantinsats, lånelöfte, kreditprövning, kreditupplysning, betalningsanmärkning, fast ränta, rörlig ränta, amortera, amortering, amorteringskrav, skuld, betala av och privatlån.",
- "descriptionJa": "ローンと{返済|へんさい}：ローン、{借|か}り{手|て}、{貸|か}し{手|て}、{住宅|じゅうたく}ローン、{頭金|あたまきん}、{融資|ゆうし}の{事前承認|じぜんしょうにん}、{与信審査|よしんしんさ}、{信用情報|しんようじょうほう}の{照会|しょうかい}、{支払|しはら}い{遅延|ちえん}の{記録|きろく}、{固定金利|こていきんり}、{変動金利|へんどうきんり}、{少|すこ}しずつ{返済|へんさい}する、{元金返済|がんきんへんさい}、{返済義務|へんさいぎむ}、{借金|しゃっきん}、{返済|へんさい}する、{個人|こじん}ローン。",
+ "descriptionSv": "Här lär du dig vad som händer när man lånar pengar till en bostad eller en bil. Du förstår hur banken prövar om du har råd, kan välja mellan fast och rörlig ränta och förklara skillnaden mellan ränta och amortering.",
+ "descriptionJa": "{住宅|じゅうたく}や{車|くるま}のためにお{金|かね}を{借|か}りるとき{何|なに}が{起|お}こるかを{学|まな}びます。{銀行|ぎんこう}が{返済能力|へんさいのうりょく}をどう{審査|しんさ}するかがわかり、{固定金利|こていきんり}と{変動金利|へんどうきんり}を{選|えら}んだり、{利息|りそく}と{元金返済|がんきんへんさい}の{違|ちが}いを{説明|せつめい}したりできるようになります。",
  "categoryId": "R03-A03-T01",
  "tags": [
   "ekonomi",
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "Lagen om begränsning av bostadskrediter, som gäller från den 1 april 2026 (tidigare Finansinspektionens föreskrifter): amorteringskrav på 1 procent över 50 procent belåning och 2 procent över 70 procent; det skärpta amorteringskravet är borttaget",
-   "Konsumentkreditlagen (2010:1846): kreditprövning",
-   "Kreditupplysningslagen (1973:1173): den som blir kontrollerad får en kopia"
+   {
+    "text": "Från den 1 april 2026 gäller nya regler för bolån: den som lånar mer än 50 procent av bostadens värde ska amortera minst 1 procent per år, och mer än 70 procent minst 2 procent. Det skärpta amorteringskravet för stora lån i förhållande till inkomsten är borttaget.",
+    "source": "Regeringens proposition 2025/26:119 Utveckling av makrotillsynsområdet; Konsumenternas: Nya amorteringsregler (2026-03-30)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som lånar ut pengar till en konsument måste först göra en kreditprövning.",
+    "source": "Konsumentkreditlagen (2010:1846)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som en kreditupplysning gäller får en kopia av uppgifterna.",
+    "source": "Kreditupplysningslagen (1973:1173)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Vad är bra och dåligt med amorteringskravet?",
    "Vilka lån tycker du att man ska undvika?"
   ]
- }
+ },
+ "standard": 2
 }

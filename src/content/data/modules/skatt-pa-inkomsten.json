@@ -1,11 +1,11 @@
 {
  "id": "m.skatt-pa-inkomsten",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-03",
  "titleSv": "Skatt på inkomsten",
  "titleJa": "{所得|しょとく}にかかる{税金|ぜいきん}",
- "descriptionSv": "Skatt på inkomsten: skatt, inkomstskatt, kommunalskatt, statlig inkomstskatt, nettolön, bruttolön, dra skatt, skattetabell, preliminärskatt, avdrag, jobbskatteavdrag, deklaration, deklarera, skatteåterbäring, kvarskatt, skattefri, skattepliktig och svartjobb.",
- "descriptionJa": "{所得|しょとく}にかかる{税金|ぜいきん}：{税金|ぜいきん}、{所得税|しょとくぜい}、{地方所得税|ちほうしょとくぜい}、{国|くに}の{所得税|しょとくぜい}、{手取|てど}りの{給料|きゅうりょう}、{額面給与|がくめんきゅうよ}、{税金|ぜいきん}を{天引|てんび}きする、{源泉徴収税額表|げんせんちょうしゅうぜいがくひょう}、{予定納税|よていのうぜい}、{控除|こうじょ}、{勤労所得|きんろうしょとく}の{税額控除|ぜいがくこうじょ}、{確定申告|かくていしんこく}、{申告|しんこく}する、{税金|ぜいきん}の{還付|かんぷ}、{追加納税|ついかのうぜい}、{非課税|ひかぜい}の、{課税対象|かぜいたいしょう}の、{闇|やみ}{仕事|しごと}。",
+ "descriptionSv": "Här lär du dig hur skatten på lönen fungerar i Sverige. Du förstår skillnaden mellan bruttolön och nettolön, vet vem som drar skatten och kan berätta vad som händer när du deklarerar på våren.",
+ "descriptionJa": "スウェーデンで{給料|きゅうりょう}にかかる{税金|ぜいきん}のしくみを{学|まな}びます。{額面|がくめん}と{手取|てど}りの{違|ちが}い、だれが{税金|ぜいきん}を{天引|てんび}きするかがわかり、{春|はる}の{確定申告|かくていしんこく}で{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
  "categoryId": "R03-A03-T01",
  "tags": [
   "ekonomi",
@@ -167,9 +167,30 @@
    }
   ],
   "factSources": [
-   "Skatteverket: kommunalskatt, statlig inkomstskatt, skattetabeller, jobbskatteavdrag, deklaration, skatteåterbäring och kvarskatt",
-   "Inkomstskattelagen (1999:1229)",
-   "Försäkringskassan: barnbidraget är skattefritt"
+   {
+    "text": "Inkomstskatten består av kommunalskatt och, över en viss inkomstgräns, statlig inkomstskatt på 20 procent. Arbetsgivaren drar preliminärskatt enligt skattetabellen.",
+    "source": "Skatteverket: Belopp och procent – inkomstår 2026; Inkomstskattelagen (1999:1229)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Jobbskatteavdraget infördes 2007 och ingår i skattetabellerna.",
+    "source": "Skatteverket: Jobbskatteavdrag",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den som får skatteåterbäring kan få pengarna redan i april om deklarationen lämnas in digitalt i tid; den som har kvarskatt betalar den oftast i november året efter.",
+    "source": "Skatteverket: Deklarera – viktiga datum",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Barnbidraget är skattefritt.",
+    "source": "Försäkringskassan: Barnbidrag; Inkomstskattelagen (1999:1229)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -180,5 +201,6 @@
    "Har du deklarerat i Sverige? Hur gick det?",
    "Varför är svartjobb ett problem för både personen och samhället?"
   ]
- }
+ },
+ "standard": 2
 }

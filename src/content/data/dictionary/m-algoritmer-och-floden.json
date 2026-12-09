@@ -24,6 +24,10 @@
       {
        "sv": "Algoritmen visar mig mest filmer om katter.",
        "ja": "アルゴリズムは{私|わたし}に{猫|ねこ}の{動画|どうが}ばかり{見|み}せます。"
+      },
+      {
+       "sv": "Appen har ändrat sin algoritm, så nu ser jag fler filmer från personer som jag inte följer.",
+       "ja": "アプリがアルゴリズムを{変|か}えたので、{今|いま}はフォローしていない{人|ひと}の{動画|どうが}をもっと{見|み}るようになりました。"
       }
      ],
      "explanation": {
@@ -37,9 +41,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "algoritmen styr",
+      "algoritmen visar",
+      "ändra algoritmen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.flöde",
@@ -144,6 +157,10 @@
       {
        "sv": "Hon insåg att hon levde i en filterbubbla.",
        "ja": "{彼女|かのじょ}は、{自分|じぶん}がフィルターバブルの{中|なか}にいたことに{気|き}づきました。"
+      },
+      {
+       "sv": "Det är svårt att ta sig ur sin filterbubbla om man bara läser nyheter i appar.",
+       "ja": "アプリでしかニュースを{読|よ}まないと、フィルターバブルから{抜|ぬ}け{出|だ}すのは{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -157,9 +174,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "leva i en filterbubbla",
+      "hamna i en filterbubbla",
+      "ta sig ur sin filterbubbla"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.användare",
@@ -196,7 +222,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kronologisk",
@@ -221,6 +251,10 @@
       {
        "sv": "Förr visades inläggen i kronologisk ordning.",
        "ja": "{以前|いぜん}は、{投稿|とうこう}が{時系列|じけいれつ}で{表示|ひょうじ}されていました。"
+      },
+      {
+       "sv": "Berätta kronologiskt, från början till slut, vad som hände.",
+       "ja": "{何|なに}があったか、{最初|さいしょ}から{最後|さいご}まで{時間|じかん}の{順|じゅん}に{話|はな}してください。"
       }
      ],
      "explanation": {
@@ -234,9 +268,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i kronologisk ordning",
+      "ett kronologiskt flöde"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skräddarsydd",
@@ -261,6 +303,10 @@
       {
        "sv": "Appen ger dig ett skräddarsytt flöde.",
        "ja": "そのアプリは、あなた{向|む}けに{合|あ}わせたフィードを{表示|ひょうじ}します。"
+      },
+      {
+       "sv": "Kursen är skräddarsydd för personer som redan kan lite svenska.",
+       "ja": "そのコースは、すでにスウェーデン{語|ご}が{少|すこ}しできる{人|ひと}に{合|あ}わせて{作|つく}られています。"
       }
      ],
      "explanation": {
@@ -274,9 +320,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "skräddarsydd för",
+      "en skräddarsydd lösning",
+      "ett skräddarsytt erbjudande"
+     ],
+     "labelSv": "anpassad",
+     "order": 1
+    },
+    {
+     "id": "s.skräddarsydd.2",
+     "ja": "（{服|ふく}が）オーダーメイドの、{仕立|した}てた",
+     "defSv": "Om kläder: sydd just för en person, så att de passar precis.",
+     "defJa": "（{服|ふく}について）その{人|ひと}にぴったり{合|あ}うように、その{人|ひと}のためだけに{縫|ぬ}った。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han gifte sig i en skräddarsydd kostym.",
+       "ja": "{彼|かれ}はオーダーメイドのスーツを{着|き}て{結婚|けっこん}しました。"
+      }
+     ],
+     "labelSv": "kläder",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.oändlig",
@@ -310,9 +386,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Oändlig används om något som aldrig tar slut, till exempel rymden eller ett flöde i en app. I vardagen överdriver man ofta: en oändlig kö är bara en mycket lång kö.",
+      "ja": "「oändlig」は、{宇宙|うちゅう}やアプリのフィードのように、{終|お}わりがないものに{使|つか}います。{日常|にちじょう}ではよく{大|おお}げさに{言|い}い、「en oändlig kö」はただとても{長|なが}い{列|れつ}のことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

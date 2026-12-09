@@ -1,11 +1,11 @@
 {
  "id": "m.laroplaner-och-amnen",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Läroplaner och ämnen",
  "titleJa": "{学習指導要領|がくしゅうしどうようりょう}と{教科|きょうか}",
- "descriptionSv": "Läroplaner och ämnen: läroplan, kursplan, ämne, kärnämne, timplan, undervisningstid, valfri, språkval, främmande språk, modersmål, naturvetenskap, samhällskunskap, religionskunskap, geografi, idrott och hälsa, slöjd och ämnesövergripande.",
- "descriptionJa": "{学習指導要領|がくしゅうしどうようりょう}と{教科|きょうか}：{学習指導要領|がくしゅうしどうようりょう}、{教科|きょうか}の{指導要領|しどうようりょう}、{科目|かもく}、{主要科目|しゅようかもく}、{授業時間数|じゅぎょうじかんすう}の{配分表|はいぶんひょう}、{授業時間|じゅぎょうじかん}、{選択|せんたく}の、{言語選択|げんごせんたく}、{外国語|がいこくご}、{母語|ぼご}、{自然科学|しぜんかがく}、{社会科|しゃかいか}、{宗教|しゅうきょう}、{地理|ちり}、{体育|たいいく}、{手工|しゅこう}、{教科横断的|きょうかおうだんてき}な。",
+ "descriptionSv": "Du lär dig vad läroplaner och timplaner bestämmer, vilka ämnen elever läser i Sverige och i andra länder, och hur språkval och ämnesövergripande arbete fungerar.",
+ "descriptionJa": "{学習指導要領|がくしゅうしどうようりょう}や{授業時間数|じゅぎょうじかんすう}の{配分表|はいぶんひょう}が{何|なに}を{決|き}めているか、スウェーデンや{他|ほか}の{国|くに}の{生徒|せいと}がどんな{教科|きょうか}を{学|まな}ぶか、そして{言語|げんご}の{選択|せんたく}や{教科横断的|きょうかおうだんてき}な{学習|がくしゅう}がどう{行|おこな}われるかを{学|まな}びます。",
  "categoryId": "R03-A04-T06",
  "tags": [
   "skola",
@@ -163,10 +163,36 @@
    }
   ],
   "factSources": [
-   "Skolverket (Lgr22): grundskolans ämnen omfattar bl.a. svenska, matematik, engelska, moderna språk (språkval från årskurs 6), idrott och hälsa, slöjd, geografi, religionskunskap, samhällskunskap och de naturorienterande ämnena; den garanterade undervisningstiden per ämne regleras i timplanen (skolförordningen bilaga 1)",
-   "Europeiska kommissionen/Eurydice: engelska är obligatoriskt i nästan alla europeiska länder, och de flesta elever läser ett andra främmande språk",
-   "Finland: grunderna för läroplanen (2014) kräver minst en mångvetenskaplig lärhelhet (ämnesövergripande temaperiod) per läsår",
-   "Japan: skollunchen ingår i den japanska skolans verksamhet, och eleverna serverar maten och städar klassrummen (o-sōji)"
+   {
+    "text": "Grundskolans ämnen i Sverige omfattar bland annat svenska, matematik, engelska, moderna språk (språkval från årskurs 6), idrott och hälsa, slöjd, geografi, religionskunskap, samhällskunskap och de naturorienterande ämnena.",
+    "source": "Skolverket, läroplanen för grundskolan (Lgr22)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den garanterade undervisningstiden per ämne i grundskolan står i timplanen.",
+    "source": "Skolförordningen (2011:185) bilaga 1",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Engelska är obligatoriskt i nästan alla europeiska länder, och de flesta elever läser också ett andra främmande språk.",
+    "source": "Europeiska kommissionen/Eurydice, Key Data on Teaching Languages at School in Europe",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Finlands grunder för läroplanen kräver minst en mångvetenskaplig lärhelhet (ämnesövergripande temaperiod) per läsår.",
+    "source": "Utbildningsstyrelsen (Finland), Grunderna för läroplanen för den grundläggande utbildningen 2014",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Skollunchen är en del av skoldagen i Japan, och eleverna serverar maten och städar klassrummen själva.",
+    "source": "Monbukagakushō (Japans utbildningsministerium)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +203,6 @@
    "Vilket ämne borde få mer undervisningstid?",
    "Finns det ett ämne som du saknade i din skola?"
   ]
- }
+ },
+ "standard": 2
 }
