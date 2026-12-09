@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.programledare",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rekvisita",
@@ -96,6 +104,10 @@
       {
        "sv": "All rekvisita i köket kommer från samma butik.",
        "ja": "{台所|だいどころ}の{小道具|こどうぐ}は、すべて{同|おな}じ{店|みせ}のものです。"
+      },
+      {
+       "sv": "Eleverna gjorde all rekvisita till skolans teater själva.",
+       "ja": "{生徒|せいと}たちは、{学校|がっこう}の{劇|げき}の{小道具|こどうぐ}を{全部|ぜんぶ}{自分|じぶん}たちで{作|つく}りました。"
       }
      ],
      "explanation": {
@@ -108,9 +120,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "rekvisita till en pjäs",
+      "ta fram rekvisita",
+      "ansvara för rekvisitan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.i-bild",
@@ -139,9 +160,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I bild betyder att något syns i det som kameran visar. Man säger att något är i bild eller kommer i bild, och motsatsen är utanför bild.",
+      "ja": "「i bild」は、カメラが{映|うつ}しているものの{中|なか}に{見|み}えることです。「är i bild」や「kommer i bild」と{言|い}い、{反対|はんたい}は「utanför bild」です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.produktplacering",
@@ -167,6 +196,10 @@
       {
        "sv": "Bilen i filmen är en tydlig produktplacering.",
        "ja": "{映画|えいが}に{出|で}てくる{車|くるま}は、はっきりしたプロダクトプレイスメントです。"
+      },
+      {
+       "sv": "Programmet innehåller produktplacering, och det står i början.",
+       "ja": "その{番組|ばんぐみ}にはプロダクトプレイスメントが{含|ふく}まれていて、{最初|さいしょ}にそう{表示|ひょうじ}されます。"
       }
      ],
      "explanation": {
@@ -179,9 +212,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "betald produktplacering",
+      "programmet innehåller produktplacering",
+      "produktplacering i filmer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kommersiell",
@@ -206,6 +248,10 @@
       {
        "sv": "Kanalen är kommersiell och lever på reklam.",
        "ja": "そのチャンネルは{民間|みんかん}の{商業|しょうぎょう}{放送|ほうそう}で、{広告|こうこく}の{収入|しゅうにゅう}で{成|な}り{立|た}っています。"
+      },
+      {
+       "sv": "Appen samlar in uppgifter av kommersiella skäl.",
+       "ja": "そのアプリは{商業的|しょうぎょうてき}な{理由|りゆう}でデータを{集|あつ}めています。"
       }
      ],
      "explanation": {
@@ -218,9 +264,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "kommersiell tv",
+      "en kommersiell kanal",
+      "av kommersiella skäl"
+     ],
+     "labelSv": "affärer"
+    },
+    {
+     "id": "s.kommersiell.2",
+     "ja": "（{作品|さくひん}が）{売|う}れ{線|せん}の",
+     "defSv": "Om musik, filmer och böcker: gjord främst för att många ska tycka om den och köpa den.",
+     "defJa": "（{音楽|おんがく}、{映画|えいが}、{本|ほん}について）{主|おも}に、{多|おお}くの{人|ひと}に{好|この}まれて{売|う}れるように{作|つく}られた。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hennes nya skiva är mer kommersiell än den förra.",
+       "ja": "{彼女|かのじょ}の{新|あたら}しいアルバムは、{前|まえ}のものより{売|う}れ{線|せん}です。"
+      }
+     ],
+     "labelSv": "om musik och film",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.provexemplar",
@@ -246,6 +320,10 @@
       {
        "sv": "Hon fick ett provexemplar av den nya krämen.",
        "ja": "{彼女|かのじょ}は{新|あたら}しいクリームのサンプルをもらいました。"
+      },
+      {
+       "sv": "Förlaget skickade provexemplar av boken till flera journalister.",
+       "ja": "{出版社|しゅっぱんしゃ}は、その{本|ほん}の{見本|みほん}を{何人|なんにん}かの{記者|きしゃ}に{送|おく}りました。"
       }
      ],
      "explanation": {
@@ -258,9 +336,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få ett provexemplar",
+      "skicka ut provexemplar",
+      "ett gratis provexemplar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.i-samarbete-med",
@@ -293,9 +380,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I samarbete med betyder att flera gör något tillsammans. I sociala medier räcker orden inte som reklammärkning: det ska stå ”reklam” tydligt.",
+      "ja": "「i samarbete med」は、いくつかの{人|ひと}や{団体|だんたい}が{一緒|いっしょ}に{何|なに}かをするという{意味|いみ}です。SNSでは、この{言葉|ことば}だけでは{広告|こうこく}の{表示|ひょうじ}として{足|た}りず、「reklam」とはっきり{書|か}く{必要|ひつよう}があります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.smygreklam",
@@ -321,6 +416,10 @@
       {
        "sv": "Konsumentverket tycker att filmen är smygreklam.",
        "ja": "スウェーデン{消費者庁|しょうひしゃちょう}は、その{動画|どうが}はステルスマーケティングだと{考|かんが}えています。"
+      },
+      {
+       "sv": "Inlägget räknades som smygreklam eftersom det inte var märkt.",
+       "ja": "その{投稿|とうこう}は{表示|ひょうじ}がなかったので、ステルスマーケティングとみなされました。"
       }
      ],
      "explanation": {
@@ -333,9 +432,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förbjuden smygreklam",
+      "anmäla smygreklam",
+      "räknas som smygreklam"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.reklammärkning",
@@ -361,6 +469,10 @@
       {
        "sv": "Inlägget saknar reklammärkning.",
        "ja": "その{投稿|とうこう}には{広告|こうこく}{表示|ひょうじ}がありません。"
+      },
+      {
+       "sv": "Konsumentverket ställer krav på tydlig reklammärkning i sociala medier.",
+       "ja": "スウェーデン{消費者庁|しょうひしゃちょう}は、SNSでのはっきりした{広告|こうこく}{表示|ひょうじ}を{求|もと}めています。"
       }
      ],
      "explanation": {
@@ -373,9 +485,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tydlig reklammärkning",
+      "sakna reklammärkning",
+      "krav på reklammärkning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gråzon",
@@ -401,6 +522,10 @@
       {
        "sv": "Om det är reklam eller inte är ofta en gråzon.",
        "ja": "それが{広告|こうこく}かどうかは、よくグレーゾーンになります。"
+      },
+      {
+       "sv": "Appen hamnade i en juridisk gråzon när den började sälja uppgifter om användarna.",
+       "ja": "そのアプリは、ユーザーの{情報|じょうほう}を{売|う}り{始|はじ}めたとき、{法的|ほうてき}なグレーゾーンに{入|はい}りました。"
       }
      ],
      "explanation": {
@@ -413,9 +538,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ligga i en gråzon",
+      "en juridisk gråzon",
+      "hamna i en gråzon"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.marknadsföringslagen",
@@ -436,6 +570,10 @@
       {
        "sv": "Enligt marknadsföringslagen måste reklam vara tydligt märkt.",
        "ja": "マーケティング{法|ほう}によると、{広告|こうこく}ははっきり{表示|ひょうじ}されていなければなりません。"
+      },
+      {
+       "sv": "Konsumentverket anser att företaget har brutit mot marknadsföringslagen.",
+       "ja": "スウェーデン{消費者庁|しょうひしゃちょう}は、その{会社|かいしゃ}がマーケティング{法|ほう}に{違反|いはん}したと{考|かんが}えています。"
       }
      ],
      "explanation": {
@@ -448,9 +586,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bryta mot marknadsföringslagen",
+      "enligt marknadsföringslagen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

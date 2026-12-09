@@ -1,11 +1,11 @@
 {
  "id": "m.regioners-ansvar",
- "contentVersion": 5,
+ "contentVersion": 6,
  "updatedAt": "2026-12-03",
  "titleSv": "Regioners ansvar",
  "titleJa": "{広域|こういき}{自治体|じちたい}の{責任|せきにん}",
- "descriptionSv": "Regioners ansvar: län, landsting, regionfullmäktige, regionval, regionråd, ansvar, sjukvård, vårdcentral, specialistvård, vårdgaranti, patientavgift, högkostnadsskydd, ambulans, tandvård, kollektivtrafik, regional och regional utveckling.",
- "descriptionJa": "{広域|こういき}{自治体|じちたい}の{責任|せきにん}：{県|けん}、ランスティング、{県議会|けんぎかい}、{県議会|けんぎかい}{選挙|せんきょ}、{広域|こういき}{自治体|じちたい}の{常勤|じょうきん}{政治家|せいじか}、{責任|せきにん}、{医療|いりょう}、{診療所|しんりょうじょ}、{専門医|せんもんい}による{医療|いりょう}、{医療|いりょう}{保証|ほしょう}、{患者|かんじゃ}{負担金|ふたんきん}、{高額療養費|こうがくりょうようひ}{制度|せいど}、{救急車|きゅうきゅうしゃ}、{歯科|しか}{医療|いりょう}、{公共交通機関|こうきょうこうつうきかん}、{地域|ちいき}の、{地域|ちいき}{振興|しんこう}。",
+ "descriptionSv": "Du lär dig vad en region är och vad den ansvarar för, framför allt sjukvården, och hur regionens politiker väljs och styr.",
+ "descriptionJa": "レギオン（{広域自治体|こういきじちたい}）とは{何|なに}か、そして{特|とく}に{医療|いりょう}をはじめ、レギオンが{何|なに}に{責任|せきにん}を{持|も}っているか、レギオンの{政治家|せいじか}がどのように{選|えら}ばれ、{運営|うんえい}しているかを{学|まな}びます。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Sverige har 21 län och 21 regioner; Gotland är en kommun som också har regionens uppgifter (skr.se).",
-   "Sedan den 1 januari 2019 kallas alla landsting regioner (skr.se, regeringen.se).",
-   "Regionfullmäktige väljs samma dag som riksdagen och kommunfullmäktige (val.se).",
-   "Regionerna har huvudansvaret för hälso- och sjukvården och ansvarar också för bland annat tandvård för barn och unga, kollektivtrafik och regional utveckling (skr.se; Hälso- och sjukvårdslagen 2017:30; Tandvårdslagen 1985:125).",
-   "Vårdgarantin och högkostnadsskyddet är nationella regler för väntetider och patientavgifter (1177.se, regeringen.se)."
+   {
+    "text": "Sverige har 21 län och 21 regioner. Gotland är en kommun som också har regionens uppgifter.",
+    "source": "skr.se (Sveriges Kommuner och Regioner)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Sedan den 1 januari 2019 kallas alla landsting regioner.",
+    "source": "skr.se (Sveriges Kommuner och Regioner); regeringen.se",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Regionfullmäktige väljs samma dag som riksdagen och kommunfullmäktige.",
+    "source": "val.se (Valmyndigheten)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Regionerna har huvudansvaret för hälso- och sjukvården och ansvarar också för bland annat tandvård för barn och unga, kollektivtrafik och regional utveckling.",
+    "source": "skr.se (Sveriges Kommuner och Regioner); Hälso- och sjukvårdslag (2017:30); Tandvårdslag (1985:125)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vårdgarantin och högkostnadsskyddet är nationella regler för väntetider och patientavgifter.",
+    "source": "1177.se; regeringen.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Åker du ofta kollektivtrafik mellan olika orter?",
    "Vem ansvarar för sjukvården i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

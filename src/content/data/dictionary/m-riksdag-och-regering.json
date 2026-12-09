@@ -26,6 +26,11 @@
        "ja": "{彼女|かのじょ}は{政治|せいじ}に{興味|きょうみ}があって、{毎日|まいにち}ニュースを{読|よ}んでいます。"
       }
      ],
+     "labelSv": "styra samhället",
+     "explanation": {
+      "sv": "Politik handlar om hur ett samhälle ska styras och vad man ska använda gemensamma pengar till. Den som arbetar med politik kallas politiker.",
+      "ja": "{政治|せいじ}とは、{社会|しゃかい}をどう{治|おさ}めるか、みんなのお{金|かね}を{何|なに}に{使|つか}うかということです。{政治|せいじ}の{仕事|しごと}をする{人|ひと}を politiker（{政治家|せいじか}）と{言|い}います。"
+     },
      "tags": [
       "politik",
       "riksdag",
@@ -33,9 +38,36 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.politik.2",
+     "ja": "{方針|ほうしん}、やり{方|かた}",
+     "defSv": "Det sätt som en grupp eller ett företag har bestämt att göra saker på.",
+     "defJa": "グループや{会社|かいしゃ}が{物事|ものごと}をどうするか{決|き}めたやり{方|かた}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är inte företagets politik att ge rabatt.",
+       "ja": "{割引|わりびき}をしないのが、その{会社|かいしゃ}の{方針|ほうしん}です。"
+      }
+     ],
+     "labelSv": "sätt, linje",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riksdag",
@@ -72,7 +104,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riksdagshus",
@@ -109,7 +145,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.riksdagsledamot",
@@ -135,12 +175,26 @@
       {
        "sv": "Riksdagen har 349 riksdagsledamöter.",
        "ja": "スウェーデンの{国会|こっかい}には349{人|にん}の{国会議員|こっかいぎいん}がいます。"
+      },
+      {
+       "sv": "Hon blev riksdagsledamot efter valet.",
+       "ja": "{彼女|かのじょ}は{選挙|せんきょ}のあと{国会議員|こっかいぎいん}になりました。"
       }
      ],
      "explanation": {
       "sv": "Folket väljer riksdagsledamöterna, och de sitter i riksdagen i fyra år. Det finns 349 riksdagsledamöter, och de kommer från olika partier och från hela landet. De röstar om lagar, och de arbetar också med frågor i mindre grupper.",
       "ja": "「riksdagsledamot」は{国民|こくみん}に{選|えら}ばれて、4{年間|ねんかん}{国会|こっかい}に{席|せき}を{持|も}つ{人|ひと}です。{国会議員|こっかいぎいん}は349{人|にん}いて、さまざまな{政党|せいとう}と{国|くに}じゅうの{地域|ちいき}から{来|き}ています。{法律|ほうりつ}について{投票|とうひょう}するほか、{小|ちい}さなグループでも{問題|もんだい}に{取|と}り{組|く}みます。"
      },
+     "collocations": [
+      "bli riksdagsledamot",
+      "riksdagsledamot för ett parti"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.ledamot.1",
+       "relation": "near"
+      }
+     ],
      "tags": [
       "politik",
       "riksdag",
@@ -150,7 +204,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.regering",
@@ -178,6 +236,10 @@
        "ja": "{政府|せいふ}は{毎週|まいしゅう}{会議|かいぎ}を{開|ひら}きます。"
       }
      ],
+     "explanation": {
+      "sv": "Regeringen styr landet med hjälp av myndigheterna. Den lägger fram förslag, men det är riksdagen som beslutar om lagarna.",
+      "ja": "{政府|せいふ}は{行政機関|ぎょうせいきかん}を{使|つか}って{国|くに}を{治|おさ}めます。{政府|せいふ}は{案|あん}を{出|だ}しますが、{法律|ほうりつ}を{決|き}めるのは{国会|こっかい}です。"
+     },
      "tags": [
       "politik",
       "riksdag",
@@ -187,7 +249,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.talman",
@@ -213,12 +279,20 @@
       {
        "sv": "Talmannen leder mötet i kammaren.",
        "ja": "{国会議長|こっかいぎちょう}が{議場|ぎじょう}での{会議|かいぎ}を{進|すす}めます。"
+      },
+      {
+       "sv": "Riksdagen valde en ny talman.",
+       "ja": "{国会|こっかい}は{新|あたら}しい{議長|ぎちょう}を{選|えら}びました。"
       }
      ],
      "explanation": {
       "sv": "Talmannen väljs av riksdagsledamöterna och leder riksdagens arbete. Talmannen ska vara neutral och röstar inte. Efter ett val har talmannen en viktig roll, eftersom det är talmannen som föreslår vem som ska bli chef för den nya regeringen. Ordet används för både män och kvinnor.",
       "ja": "「talman」は{国会議員|こっかいぎいん}によって{選|えら}ばれ、{国会|こっかい}の{仕事|しごと}をまとめます。{中立|ちゅうりつ}の{立場|たちば}で、{投票|とうひょう}はしません。{選挙|せんきょ}の{後|あと}には、{新|あたら}しい{政府|せいふ}を{率|ひき}いる{人|ひと}を{提案|ていあん}するという{大切|たいせつ}な{役割|やくわり}があります。{男性|だんせい}にも{女性|じょせい}にも{使|つか}う{言葉|ことば}です。"
      },
+     "collocations": [
+      "riksdagens talman",
+      "välja talman"
+     ],
      "tags": [
       "politik",
       "riksdag",
@@ -228,7 +302,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stifta-lagar",
@@ -255,6 +333,10 @@
       {
        "sv": "Det är riksdagen som stiftar lagar i Sverige.",
        "ja": "スウェーデンで{法律|ほうりつ}を{制定|せいてい}するのは{国会|こっかい}です。"
+      },
+      {
+       "sv": "Bara riksdagen får stifta lagar.",
+       "ja": "{法律|ほうりつ}を{制定|せいてい}できるのは{国会|こっかい}だけです。"
       }
      ],
      "explanation": {
@@ -264,6 +346,10 @@
      "frame": {
       "subject": "Riksdagen"
      },
+     "collocations": [
+      "stifta en ny lag",
+      "rätten att stifta lagar"
+     ],
      "tags": [
       "politik",
       "riksdag",
@@ -273,7 +359,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fatta-beslut",
@@ -305,6 +395,10 @@
      "frame": {
       "subject": "Riksdagen"
      },
+     "explanation": {
+      "sv": "Fatta beslut är ett lite formellt sätt att säga bestämma. Man fattar ett beslut om något.",
+      "ja": "fatta beslut は「{決|き}める」の{少|すこ}し{改|あらた}まった{言|い}い{方|かた}です。「…について{決|き}める」は fatta beslut om と{言|い}います。"
+     },
      "tags": [
       "politik",
       "riksdag",
@@ -314,7 +408,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.skatt",
@@ -343,6 +441,10 @@
       }
      ],
      "labelSv": "pengar till staten",
+     "explanation": {
+      "sv": "Med skatten betalar alla tillsammans för till exempel skolor, vård och vägar. Hur mycket man betalar beror ofta på hur mycket pengar man får i lön.",
+      "ja": "{税金|ぜいきん}で、{学校|がっこう}や{医療|いりょう}、{道路|どうろ}などの{費用|ひよう}をみんなで{払|はら}います。いくら{払|はら}うかは、{多|おお}くの{場合|ばあい}{給料|きゅうりょう}の{額|がく}によって{決|き}まります。"
+     },
      "tags": [
       "politik",
       "riksdag",
@@ -405,12 +507,20 @@
       {
        "sv": "Riksdagen beslutar om statsbudgeten varje år.",
        "ja": "{国会|こっかい}は{毎年|まいとし}、{国家予算|こっかよさん}を{決|き}めます。"
+      },
+      {
+       "sv": "Statsbudgeten för nästa år är klar.",
+       "ja": "{来年|らいねん}の{国家予算|こっかよさん}ができあがりました。"
       }
      ],
      "explanation": {
       "sv": "Statsbudgeten visar hur mycket pengar staten tar in, mest genom skatt, och vad pengarna ska användas till, till exempel skola, vård och polis. Regeringen gör ett förslag till statsbudget, och sedan fattar riksdagen beslut om den. Det sker varje höst.",
       "ja": "「statsbudget」は、{国|くに}がおもに{税金|ぜいきん}でどれだけお{金|かね}を{得|え}て、それを{学校|がっこう}、{医療|いりょう}、{警察|けいさつ}など{何|なに}に{使|つか}うかを{示|しめ}すものです。{政府|せいふ}が{予算案|よさんあん}を{作|つく}り、そのあと{国会|こっかい}が{決定|けってい}します。これは{毎年|まいとし}{秋|あき}に{行|おこな}われます。"
      },
+     "collocations": [
+      "besluta om statsbudgeten",
+      "förslag till statsbudget"
+     ],
      "tags": [
       "politik",
       "riksdag",
@@ -420,7 +530,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.verkställa",
@@ -447,6 +561,10 @@
       {
        "sv": "Regeringen verkställer riksdagens beslut.",
        "ja": "{政府|せいふ}は{国会|こっかい}の{決定|けってい}を{実行|じっこう}します。"
+      },
+      {
+       "sv": "Beslutet har ännu inte verkställts.",
+       "ja": "その{決定|けってい}はまだ{実行|じっこう}されていません。"
       }
      ],
      "explanation": {
@@ -457,6 +575,10 @@
       "subject": "Regeringen",
       "complement": "ett beslut"
      },
+     "collocations": [
+      "verkställa ett beslut",
+      "verkställa en dom"
+     ],
      "tags": [
       "politik",
       "riksdag",
@@ -466,7 +588,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.morgontidning",
@@ -70,7 +74,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kvällstidning",
@@ -110,7 +118,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gratistidning",
@@ -146,7 +158,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tidningsbud",
@@ -182,7 +198,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.komma-ut",
@@ -212,10 +232,15 @@
        "ja": "その{地元紙|じもとし}は{週|しゅう}に{三日|みっか}{発行|はっこう}されます。"
       }
      ],
+     "labelSv": "om bok, tidning",
      "collocations": [
       "komma ut varje dag",
       "komma ut i bokform"
      ],
+     "explanation": {
+      "sv": "En tidning som kommer ut varje dag kallas dagstidning. Om en bok säger man att den kommer ut när den finns att köpa för första gången.",
+      "ja": "{毎日|まいにち}{出|で}る{新聞|しんぶん}を「dagstidning」と{言|い}います。{本|ほん}については、はじめて{買|か}えるようになったときに「komma ut」と{言|い}います。"
+     },
      "frame": {
       "subject": "Tidningen"
      },
@@ -225,9 +250,83 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.komma-ut.2",
+     "ja": "{外|そと}に{出|で}る",
+     "defSv": "Gå ut ur ett rum eller ett hus.",
+     "defJa": "{部屋|へや}や{家|いえ}から{外|そと}へ{出|で}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Barnen kom ut och lekte i snön.",
+       "ja": "{子|こ}どもたちは{外|そと}に{出|で}て{雪|ゆき}の{中|なか}で{遊|あそ}びました。"
+      }
+     ],
+     "labelSv": "gå ut",
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 1,
+     "level": "A2"
+    },
+    {
+     "id": "s.komma-ut.3",
+     "ja": "（{秘密|ひみつ}などが）{知|し}られる、{明|あ}るみに{出|で}る",
+     "defSv": "Bli känt för andra, fast någon ville att det skulle vara hemligt.",
+     "defJa": "{秘密|ひみつ}にしておきたかったことが、ほかの{人|ひと}に{知|し}られる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Till slut kom det ut att han hade ljugit.",
+       "ja": "ついに、{彼|かれ}がうそをついていたことが{明|あ}るみに{出|で}ました。"
+      }
+     ],
+     "labelSv": "bli känt",
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B1"
+    },
+    {
+     "id": "s.komma-ut.4",
+     "ja": "カミングアウトする",
+     "defSv": "Berätta öppet för andra att man blir kär i personer av samma kön.",
+     "defJa": "{自分|じぶん}が{同|おな}じ{性別|せいべつ}の{人|ひと}を{好|す}きになることを、ほかの{人|ひと}にはっきり{話|はな}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kom ut för sina föräldrar förra året.",
+       "ja": "{彼女|かのじょ}は{去年|きょねん}、{両親|りょうしん}にカミングアウトしました。"
+      }
+     ],
+     "labelSv": "om sexualitet",
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 4,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.upplaga",
@@ -253,7 +352,17 @@
       {
        "sv": "Tidningens upplaga har blivit mindre varje år.",
        "ja": "その{新聞|しんぶん}の{発行部数|はっこうぶすう}は{毎年|まいとし}{減|へ}っています。"
+      },
+      {
+       "sv": "Tidningen trycks i en upplaga på 20 000 exemplar.",
+       "ja": "その{新聞|しんぶん}は2{万部|まんぶ}{印刷|いんさつ}されています。"
       }
+     ],
+     "labelSv": "antal exemplar",
+     "collocations": [
+      "en stor upplaga",
+      "en upplaga på 20 000 exemplar",
+      "upplagan minskar"
      ],
      "explanation": {
       "sv": "Upplaga betyder antalet exemplar som trycks av en tidning eller en bok. En stor upplaga betyder att många köper den. Många papperstidningar har en mindre upplaga i dag än förr, eftersom fler läser nyheter på nätet. Om böcker säger man också första upplagan, det vill säga den första gången boken trycktes.",
@@ -265,9 +374,41 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.upplaga.2",
+     "ja": "（{本|ほん}の）{版|はん}",
+     "defSv": "Alla exemplar av en bok som trycks vid samma tillfälle. En ny upplaga kan ha ändringar.",
+     "defJa": "{同|おな}じときに{印刷|いんさつ}された{本|ほん}のすべて。{新|あたら}しい{版|はん}では{内容|ないよう}が{変|か}わることもある。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Boken kom ut i en ny upplaga med fler bilder.",
+       "ja": "その{本|ほん}は{写真|しゃしん}を{増|ふ}やした{新版|しんぱん}で{出|で}ました。"
+      }
+     ],
+     "labelSv": "version av en bok",
+     "collocations": [
+      "första upplagan",
+      "en ny upplaga"
+     ],
+     "tags": [
+      "medier",
+      "nyheter"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tryckeri",
@@ -303,7 +444,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.läsare",
@@ -339,7 +484,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nyhetssajt",
@@ -375,7 +524,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.betalvägg",
@@ -401,7 +554,16 @@
       {
        "sv": "Artikeln ligger bakom en betalvägg.",
        "ja": "その{記事|きじ}はペイウォールの{向|む}こうにあります（{有料|ゆうりょう}です）。"
+      },
+      {
+       "sv": "Förra året införde tidningen en betalvägg på sin nyhetssajt.",
+       "ja": "{去年|きょねん}、その{新聞|しんぶん}はニュースサイトにペイウォールを{導入|どうにゅう}しました。"
       }
+     ],
+     "collocations": [
+      "ligga bakom en betalvägg",
+      "införa betalvägg",
+      "en artikel bakom betalvägg"
      ],
      "explanation": {
       "sv": "En betalvägg är en spärr på en nyhetssajt. Man kan läsa rubriken och början av artikeln, men för att läsa resten måste man ha en prenumeration eller betala. Man säger att en text ligger bakom en betalvägg. Tidningarna behöver pengarna för att kunna betala sina journalister.",
@@ -415,7 +577,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.redaktion",
@@ -455,7 +621,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mediehus",
@@ -481,7 +651,16 @@
       {
        "sv": "Ett stort mediehus har köpt lokaltidningen.",
        "ja": "{大手|おおて}のメディア{企業|きぎょう}がその{地元紙|じもとし}を{買収|ばいしゅう}しました。"
+      },
+      {
+       "sv": "Mediehuset äger både tidningar och en radiostation.",
+       "ja": "そのメディア{企業|きぎょう}は{新聞|しんぶん}もラジオ{局|きょく}も{持|も}っています。"
       }
+     ],
+     "collocations": [
+      "ett stort mediehus",
+      "ägas av ett mediehus",
+      "mediehusets tidningar"
      ],
      "explanation": {
       "sv": "Ett mediehus är ett företag som äger många medier, till exempel flera dagstidningar, nyhetssajter och ibland radio och tv. I Sverige ägs många lokaltidningar av några få stora mediehus. Ordet hus betyder här företag, inte en byggnad.",
@@ -495,7 +674,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

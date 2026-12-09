@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.fabrik",
@@ -152,7 +156,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lastkaj",
@@ -178,12 +186,20 @@
       {
        "sv": "Lastbilen backar fram till lastkajen.",
        "ja": "トラックが{荷積|にづ}み{場|ば}までバックします。"
+      },
+      {
+       "sv": "Varorna lastades av vid lastkajen tidigt på morgonen.",
+       "ja": "{商品|しょうひん}は{朝早|あさはや}く{荷積|にづ}み{場|ば}で{降|お}ろされました。"
       }
      ],
      "explanation": {
       "sv": "En lastkaj är en hög kant vid ett lager, en fabrik eller en stor butik. Den är lika hög som golvet i en lastbil, så att man lätt kan köra in varorna. Ordet kommer från verbet lasta och från kaj, en kant vid vattnet där båtar lägger till.",
       "ja": "「lastkaj」は、{倉庫|そうこ}や{工場|こうじょう}、{大|おお}きな{店|みせ}にある{高|たか}い{段|だん}です。トラックの{荷台|にだい}と{同|おな}じ{高|たか}さなので、{荷物|にもつ}を{簡単|かんたん}に{運|はこ}び{込|こ}めます。{動詞|どうし}「lasta（{積|つ}む）」と、{船|ふね}が{着|つ}く{岸壁|がんぺき}を{意味|いみ}する「kaj」からできた{言葉|ことば}です。"
      },
+     "collocations": [
+      "vid lastkajen",
+      "backa till lastkajen"
+     ],
      "tags": [
       "stad",
       "arbete"
@@ -192,7 +208,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gaffeltruck",
@@ -218,12 +238,20 @@
       {
        "sv": "Han kör gaffeltruck på ett stort lager.",
        "ja": "{彼|かれ}は{大|おお}きな{倉庫|そうこ}でフォークリフトを{運転|うんてん}しています。"
+      },
+      {
+       "sv": "Gaffeltrucken lyfte pallen upp på den översta hyllan.",
+       "ja": "フォークリフトがパレットをいちばん{上|うえ}の{棚|たな}に{持|も}ち{上|あ}げました。"
       }
      ],
      "explanation": {
       "sv": "En gaffeltruck har en gaffel, alltså två platta armar, som åker upp och ner. Med den lyfter man tunga varor i lager och fabriker. För att få köra en gaffeltruck på jobbet behöver man gå en utbildning.",
       "ja": "「gaffeltruck」には、{上下|じょうげ}に{動|うご}く「gaffel（フォーク）」、つまり{二本|にほん}の{平|ひら}たい{爪|つめ}があります。これで{倉庫|そうこ}や{工場|こうじょう}の{重|おも}い{荷物|にもつ}を{持|も}ち{上|あ}げます。{仕事|しごと}で{運転|うんてん}するには、{講習|こうしゅう}を{受|う}ける{必要|ひつよう}があります。"
      },
+     "collocations": [
+      "köra gaffeltruck",
+      "truckkort"
+     ],
      "tags": [
       "stad",
       "arbete"
@@ -232,7 +260,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.container",
@@ -260,15 +292,44 @@
        "ja": "{港|みなと}には{何百|なんびゃく}ものコンテナが{積|つ}み{重|かさ}ねられています。"
       }
      ],
+     "labelSv": "för transport",
      "tags": [
       "stad",
       "arbete"
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.container.2",
+     "ja": "（ごみ{用|よう}の）コンテナ",
+     "defSv": "En stor öppen låda av metall där man slänger skräp, till exempel när man bygger om.",
+     "defJa": "{改装|かいそう}のときなどに、ごみを{捨|す}てる{大|おお}きな{金属|きんぞく}の{箱|はこ}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi slängde de gamla möblerna i containern på gården.",
+       "ja": "{古|ふる}い{家具|かぐ}を{中庭|なかにわ}のコンテナに{捨|す}てました。"
+      }
+     ],
+     "labelSv": "för skräp",
+     "tags": [
+      "stad",
+      "arbete"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hamn",
@@ -345,7 +406,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skorsten",
@@ -381,7 +446,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.staket",
@@ -447,12 +516,21 @@
       {
        "sv": "Den nedlagda fabriken ska bli bostäder.",
        "ja": "{閉鎖|へいさ}された{工場|こうじょう}は、{住宅|じゅうたく}に{生|う}まれ{変|か}わる{予定|よてい}です。"
+      },
+      {
+       "sv": "Byns skola blev nedlagd för fem år sedan.",
+       "ja": "{村|むら}の{学校|がっこう}は5{年前|ねんまえ}に{閉校|へいこう}になりました。"
       }
      ],
      "explanation": {
       "sv": "Nedlagd betyder att verksamheten har slutat, så att en fabrik, en butik, en skola eller en järnväg inte används längre. Ordet kommer från verbet lägga ner, som här betyder att stänga för alltid. Gamla nedlagda fabriker byggs ibland om till bostäder, kontor eller kulturhus.",
       "ja": "「nedlagd」は、{工場|こうじょう}、{店|みせ}、{学校|がっこう}、{鉄道|てつどう}などの{営業|えいぎょう}が{終|お}わり、もう{使|つか}われていないことを{表|あらわ}します。ここでは「{永久|えいきゅう}に{閉|と}じる」という{意味|いみ}の{動詞|どうし}「lägga ner」から{来|き}ています。{古|ふる}い{閉鎖|へいさ}された{工場|こうじょう}が、{住宅|じゅうたく}やオフィス、{文化|ぶんか}センターに{改装|かいそう}されることもあります。"
      },
+     "collocations": [
+      "en nedlagd fabrik",
+      "en nedlagd järnväg",
+      "bli nedlagd"
+     ],
      "tags": [
       "stad",
       "arbete"
@@ -461,7 +539,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

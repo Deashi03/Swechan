@@ -1,11 +1,11 @@
 {
  "id": "m.att-tolka-en-lagtext",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-03",
  "titleSv": "Att tolka en lagtext",
  "titleJa": "{条文|じょうぶん}を{解釈|かいしゃく}する",
- "descriptionSv": "Att tolka en lagtext: tolka, tolkning, kapitel, paragraf, stycke, lagrum, ordalydelse, definiera, syfte, tillämpa, huvudregel, undantag, gränsfall, tvetydig, analogi och motsatsvis.",
- "descriptionJa": "{条文|じょうぶん}を{解釈|かいしゃく}する：{解釈|かいしゃく}する、{解釈|かいしゃく}、{章|しょう}、{条|じょう}、{項|こう}、{該当条文|がいとうじょうぶん}、{文言|もんごん}、{定義|ていぎ}する、{目的|もくてき}、{適用|てきよう}する、{原則|げんそく}、{例外|れいがい}、{境界例|きょうかいれい}、{曖昧|あいまい}な、{類推|るいすい}、{反対解釈|はんたいかいしゃく}で。",
+ "descriptionSv": "Du lär dig hitta rätt ställe i en lag och förstå hur den är uppbyggd, och hur jurister resonerar när ordalydelsen inte räcker: huvudregler och undantag, lagens syfte och tolkning genom analogi eller motsatsvis.",
+ "descriptionJa": "{法律|ほうりつ}の{中|なか}で{正|ただ}しい{箇所|かしょ}を{見|み}つけ、その{構成|こうせい}を{理解|りかい}することを{学|まな}びます。また、{文言|もんごん}だけではわからないときに{法律家|ほうりつか}がどう{考|かんが}えるか（{原則|げんそく}と{例外|れいがい}、{法律|ほうりつ}の{目的|もくてき}、{類推|るいすい}や{反対解釈|はんたいかいしゃく}）も{学|まな}びます。",
  "categoryId": "R03-A02-T01",
  "tags": [
   "juridik",
@@ -158,10 +158,24 @@
    }
   ],
   "factSources": [
-   "Svenska lagar delas in i kapitel, paragrafer och stycken, och man hänvisar till exempel till ”2 kap. 4 § första stycket” (riksdagen.se, Svensk författningssamling).",
-   "Vid lagtolkning används bland annat ordalydelsen, förarbetena och lagens syfte, samt analogisk och motsatsvis tolkning (Nationalencyklopedin, ne.se, uppslagsordet lagtolkning).",
-   "Enligt legalitetsprincipen får straffbestämmelser inte tillämpas analogt till nackdel för den misstänkte (brottsbalken 1 kap. 1 §; Regeringsformen 2 kap. 10 §).",
-   "Regeln om hundar i parken är påhittad och används bara som övning. Personerna i berättelsen är påhittade."
+   {
+    "text": "Svenska lagar delas in i kapitel, paragrafer och stycken, och man hänvisar till exempel till ”2 kap. 4 § första stycket”.",
+    "source": "Riksdagen (riksdagen.se), Svensk författningssamling",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid lagtolkning används bland annat ordalydelsen, förarbetena och lagens syfte, samt analogisk och motsatsvis tolkning.",
+    "source": "Nationalencyklopedin, uppslagsordet ”lagtolkning”",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Enligt legalitetsprincipen får straffbestämmelser inte tillämpas analogt till nackdel för den misstänkte.",
+    "source": "Brottsbalken 1 kap. 1 §; regeringsformen 2 kap. 10 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +186,6 @@
    "Vad är viktigast när man tolkar en regel: ordalydelsen eller syftet?",
    "Har du varit med om ett gränsfall, till exempel på jobbet eller i skolan?"
   ]
- }
+ },
+ "standard": 2
 }

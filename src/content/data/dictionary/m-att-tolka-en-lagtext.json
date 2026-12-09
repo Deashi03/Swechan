@@ -26,6 +26,7 @@
        "ja": "その{規則|きそく}は、その{法律|ほうりつ}の{第三章|だいさんしょう}にあります。"
       }
      ],
+     "labelSv": "i bok och lag",
      "explanation": {
       "sv": "Ett kapitel är en av de stora delarna i en bok. Många svenska lagar är också delade i kapitel, och varje kapitel består av flera mindre delar.",
       "ja": "「kapitel」は{本|ほん}の{大|おお}きな{区切|くぎ}りの{一|ひと}つです。スウェーデンの{多|おお}くの{法律|ほうりつ}も{章|しょう}に{分|わ}かれていて、それぞれの{章|しょう}はいくつかの{小|ちい}さな{部分|ぶぶん}からできています。"
@@ -37,8 +38,38 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.kapitel.2",
+     "ja": "（{人生|じんせい}や{歴史|れきし}の）ひとつの{時期|じき}",
+     "defSv": "En tid i ens liv eller i historien som är annorlunda än tiden före och efter.",
+     "defJa": "{前後|ぜんご}とちがう、{人生|じんせい}や{歴史|れきし}のひとつの{時期|じき}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "När hon flyttade till Sverige började ett nytt kapitel i hennes liv.",
+       "ja": "スウェーデンに{引|ひ}っ{越|こ}したとき、{彼女|かのじょ}の{人生|じんせい}の{新|あたら}しい{時期|じき}が{始|はじ}まりました。"
+      },
+      {
+       "sv": "Kriget är ett mörkt kapitel i landets historia.",
+       "ja": "{戦争|せんそう}は、その{国|くに}の{歴史|れきし}の{暗|くら}い{時期|じき}です。"
+      }
+     ],
+     "labelSv": "tid i livet",
+     "collocations": [
+      "ett nytt kapitel",
+      "ett mörkt kapitel i historien"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.paragraf",
@@ -64,7 +95,16 @@
       {
        "sv": "Läs paragraf 5 i lagen.",
        "ja": "その{法律|ほうりつ}の{第|だい}5{条|じょう}を{読|よ}んでください。"
+      },
+      {
+       "sv": "Vilken paragraf bröt han mot?",
+       "ja": "{彼|かれ}はどの{条|じょう}に{違反|いはん}したのですか。"
       }
+     ],
+     "collocations": [
+      "enligt paragraf 5",
+      "paragrafen säger",
+      "en paragraf i lagen"
      ],
      "explanation": {
       "sv": "En paragraf är den del av en lag som man oftast talar om. Den skrivs med §, till exempel 4 §. En svensk paragraf motsvarar ungefär en japansk artikel, jō. Lägg märke till att paragraf inte betyder ett stycke i en vanlig text.",
@@ -78,7 +118,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stycke",
@@ -108,8 +152,8 @@
      ],
      "labelSv": "text",
      "explanation": {
-      "sv": "Ett stycke är en del av en text, och ett nytt stycke börjar på en ny rad. I lagar är en paragraf ofta delad i flera stycken, och man säger till exempel 4 § andra stycket. Det motsvarar ungefär en japansk kō. Ordet stycke kan också betyda en bit av något, till exempel ett stycke tårta.",
-      "ja": "「stycke」は{文章|ぶんしょう}の{一部分|いちぶぶん}で、{新|あたら}しい{段落|だんらく}は{新|あたら}しい{行|ぎょう}から{始|はじ}まります。{法律|ほうりつ}では、{一|ひと}つの{条|じょう}がいくつかの「stycke」に{分|わ}かれていることが{多|おお}く、「4 § andra stycket（{第|だい}4{条|じょう}{第|だい}2{項|こう}）」のように{言|い}います。だいたい{日本|にほん}の「{項|こう}」にあたります。「ett stycke tårta（ケーキ{一切|ひとき}れ）」のように「{一部分|いちぶぶん}、{一切|ひとき}れ」という{意味|いみ}もあります。"
+      "sv": "Ett stycke är en del av en text, och ett nytt stycke börjar på en ny rad. I lagar är en paragraf ofta delad i flera stycken, och man säger till exempel 4 § andra stycket. Ordet stycke kan också betyda en bit av något, till exempel ett stycke tårta.",
+      "ja": "「stycke」は{文章|ぶんしょう}の{一部分|いちぶぶん}で、{新|あたら}しい{段落|だんらく}は{新|あたら}しい{行|ぎょう}から{始|はじ}まります。{法律|ほうりつ}では、{一|ひと}つの{条|じょう}がいくつかの「stycke」に{分|わ}かれていることが{多|おお}く、「4 § andra stycket（{第|だい}4{条|じょう}{第|だい}2{項|こう}）」のように{言|い}います。「ett stycke tårta（ケーキ{一切|ひとき}れ）」のように「{一部分|いちぶぶん}、{一切|ひとき}れ」という{意味|いみ}もあります。"
      },
      "tags": [
       "juridik",
@@ -137,8 +181,59 @@
       "status": "ai-draft"
      },
      "order": 1
+    },
+    {
+     "id": "s.stycke.3",
+     "ja": "（{音楽|おんがく}や{劇|げき}の）{作品|さくひん}、{曲|きょく}",
+     "defSv": "Ett verk, till exempel musik eller teater.",
+     "defJa": "{音楽|おんがく}や{劇|げき}などの{作品|さくひん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon spelade ett kort stycke på pianot.",
+       "ja": "{彼女|かのじょ}はピアノで{短|みじか}い{曲|きょく}を{弾|ひ}きました。"
+      },
+      {
+       "sv": "Teatern sätter upp ett nytt stycke i höst.",
+       "ja": "その{劇場|げきじょう}は、この{秋|あき}{新|あたら}しい{劇|げき}を{上演|じょうえん}します。"
+      }
+     ],
+     "labelSv": "musik",
+     "collocations": [
+      "ett musikstycke",
+      "spela ett stycke"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 3,
+     "level": "B2"
+    },
+    {
+     "id": "s.stycke.4",
+     "ja": "（{道|みち}の）ひと{区間|くかん}、{少|すこ}しの{距離|きょり}",
+     "defSv": "En bit av en väg eller en sträcka.",
+     "defJa": "{道|みち}のひと{区切|くぎ}り、ある{程度|ていど}の{距離|きょり}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi gick ett stycke tillsammans.",
+       "ja": "わたしたちは{少|すこ}しの{間|あいだ}いっしょに{歩|ある}きました。"
+      }
+     ],
+     "labelSv": "sträcka",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 4,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02",
+    "coreSense": "s.stycke.2"
+   }
   },
   {
    "id": "e.lagrum",
@@ -164,6 +259,10 @@
       {
        "sv": "I vilket lagrum står regeln?",
        "ja": "その{規則|きそく}はどの{条文|じょうぶん}にありますか。"
+      },
+      {
+       "sv": "Domstolen skrev inte vilket lagrum beslutet byggde på.",
+       "ja": "{裁判所|さいばんしょ}は、その{判断|はんだん}がどの{条文|じょうぶん}にもとづくのかを{書|か}きませんでした。"
       }
      ],
      "register": "technical",
@@ -179,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ordalydelse",
@@ -205,6 +308,10 @@
       {
        "sv": "Enligt lagens ordalydelse gäller regeln bara för bilar.",
        "ja": "{法律|ほうりつ}の{文言|もんごん}によれば、その{規則|きそく}は{車|くるま}にだけ{適用|てきよう}されます。"
+      },
+      {
+       "sv": "Ordalydelsen i avtalet var otydlig, och parterna började bråka.",
+       "ja": "{契約書|けいやくしょ}の{文言|もんごん}がはっきりしなかったので、{当事者|とうじしゃ}は{争|あらそ}い{始|はじ}めました。"
       }
      ],
      "register": "formal",
@@ -220,7 +327,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.definiera",
@@ -248,7 +359,16 @@
       {
        "sv": "Lagen definierar vad som menas med en bostad.",
        "ja": "その{法律|ほうりつ}は、{住居|じゅうきょ}とは{何|なに}かを{定義|ていぎ}しています。"
+      },
+      {
+       "sv": "Kärlek är svårt att definiera.",
+       "ja": "{愛|あい}を{定義|ていぎ}するのは{難|むずか}しいです。"
       }
+     ],
+     "collocations": [
+      "definiera ett begrepp",
+      "definiera något som något",
+      "svårt att definiera"
      ],
      "explanation": {
       "sv": "Att definiera ett ord betyder att man bestämmer exakt vad det står för. I många lagar finns en paragraf i början där viktiga ord definieras. Man kan också definiera ett problem eller ett mål.",
@@ -266,7 +386,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.syfte",
@@ -299,8 +423,8 @@
       "i syfte att"
      ],
      "explanation": {
-      "sv": "Syftet är målet med något. Man frågar till exempel vad syftet med ett möte eller en lag är. När man tolkar en oklar lag, frågar man ofta vilket syfte lagstiftaren hade. Uttrycket i syfte att betyder för att.",
-      "ja": "「syfte」は{何|なに}かの{目標|もくひょう}です。「この{会議|かいぎ}／{法律|ほうりつ}の{目的|もくてき}は{何|なに}か」のように{言|い}います。はっきりしない{法律|ほうりつ}を{解釈|かいしゃく}するときは、{立法者|りっぽうしゃ}にどんな{目的|もくてき}があったかをよく{考|かんが}えます。「i syfte att」は「〜するために」という{意味|いみ}です。"
+      "sv": "Syftet är målet med något, till exempel med ett möte eller en lag. När man tolkar en oklar lag, frågar man ofta vilket syfte lagstiftaren hade. Uttrycket i syfte att betyder för att.",
+      "ja": "「syfte」は、{会議|かいぎ}や{法律|ほうりつ}など、{何|なに}かの{目標|もくひょう}です。はっきりしない{法律|ほうりつ}を{解釈|かいしゃく}するときは、{立法者|りっぽうしゃ}にどんな{目的|もくてき}があったかをよく{考|かんが}えます。「i syfte att」は「〜するために」という{意味|いみ}です。"
      },
      "tags": [
       "juridik",
@@ -310,7 +434,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tillämpa",
@@ -338,6 +466,10 @@
       {
        "sv": "Domstolen tillämpade lagen på fallet.",
        "ja": "{裁判所|さいばんしょ}はその{事件|じけん}に{法律|ほうりつ}を{適用|てきよう}しました。"
+      },
+      {
+       "sv": "Regeln tillämpas bara på barn under tolv år.",
+       "ja": "その{規則|きそく}は、{十二歳|じゅうにさい}{未満|みまん}の{子|こ}どもにだけ{適用|てきよう}されます。"
       }
      ],
      "register": "formal",
@@ -357,7 +489,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.huvudregel",
@@ -383,7 +519,16 @@
       {
        "sv": "Huvudregeln är att alla måste betala, men det finns undantag.",
        "ja": "{原則|げんそく}として{全員|ぜんいん}が{払|はら}わなければなりませんが、{例外|れいがい}もあります。"
+      },
+      {
+       "sv": "Som huvudregel får barn inte arbeta på natten.",
+       "ja": "{原則|げんそく}として、{子|こ}どもは{夜|よる}に{働|はたら}いてはいけません。"
       }
+     ],
+     "collocations": [
+      "som huvudregel",
+      "huvudregeln är att",
+      "ett undantag från huvudregeln"
      ],
      "explanation": {
       "sv": "En huvudregel är den regel som gäller normalt. Ofta följs den av ett eller flera undantag, och då står det till exempel i lagen: Detta gäller inte om … Man säger att något gäller som huvudregel.",
@@ -397,7 +542,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.gränsfall",
@@ -423,7 +572,15 @@
       {
        "sv": "Det här är ett gränsfall som lagen inte säger något tydligt om.",
        "ja": "これは、{法律|ほうりつ}がはっきり{述|の}べていない{境界例|きょうかいれい}です。"
+      },
+      {
+       "sv": "I gränsfall får domaren använda sitt eget omdöme.",
+       "ja": "{境界例|きょうかいれい}では、{裁判官|さいばんかん}は{自分|じぶん}の{判断|はんだん}を{使|つか}ってよいことになっています。"
       }
+     ],
+     "collocations": [
+      "ett svårt gränsfall",
+      "i gränsfall"
      ],
      "explanation": {
       "sv": "Ett gränsfall ligger precis på gränsen mellan två saker, så att man inte vet åt vilket håll det ska räknas. Det är i gränsfallen som tolkningen av en lag blir svår och viktig. Ordet används också i vardagen: Är tomaten en frukt? Det är ett gränsfall.",
@@ -437,7 +594,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.analogi",
@@ -463,6 +624,10 @@
       {
        "sv": "Man kan dra en analogi mellan de två fallen.",
        "ja": "{二|ふた}つの{事件|じけん}の{間|あいだ}で{類推|るいすい}することができます。"
+      },
+      {
+       "sv": "Regeln gäller för bilar, men domstolen tillämpade den genom analogi också på bussar.",
+       "ja": "その{規則|きそく}は{車|くるま}についてのものですが、{裁判所|さいばんしょ}は{類推|るいすい}によってバスにも{適用|てきよう}しました。"
       }
      ],
      "collocations": [
@@ -482,7 +647,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.motsatsvis",
@@ -503,6 +672,10 @@
       {
        "sv": "Om bara bilar är förbjudna, kan man motsatsvis säga att cyklar är tillåtna.",
        "ja": "{車|くるま}だけが{禁止|きんし}されているなら、{反対解釈|はんたいかいしゃく}で、{自転車|じてんしゃ}は{許|ゆる}されていると{言|い}えます。"
+      },
+      {
+       "sv": "Lagen nämner bara vuxna, och motsatsvis gäller den alltså inte för barn.",
+       "ja": "その{法律|ほうりつ}は{大人|おとな}だけを{挙|あ}げているので、{反対解釈|はんたいかいしゃく}すると{子|こ}どもには{適用|てきよう}されません。"
       }
      ],
      "register": "technical",
@@ -518,7 +691,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

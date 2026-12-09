@@ -1,11 +1,11 @@
 {
  "id": "m.huvudforhandling",
- "contentVersion": 4,
+ "contentVersion": 5,
  "updatedAt": "2026-12-03",
  "titleSv": "Huvudförhandling",
  "titleJa": "{公判|こうはん}",
- "descriptionSv": "Huvudförhandling: huvudförhandling, åhörare, inför stängda dörrar, sakframställning, vittne, vittna, avlägga ed, vittnesmål, huvudförhör, ledande fråga, motförhör, tolk, yttra sig, protokollförare, slutanförande och skjuta upp.",
- "descriptionJa": "{公判|こうはん}：{公判|こうはん}、{傍聴人|ぼうちょうにん}、{非公開|ひこうかい}で、{冒頭陳述|ぼうとうちんじゅつ}、{目撃者|もくげきしゃ}（{証人|しょうにん}）、{証言|しょうげん}する、{宣誓|せんせい}する、{証言|しょうげん}、{主尋問|しゅじんもん}、{誘導尋問|ゆうどうじんもん}、{反対尋問|はんたいじんもん}、{通訳|つうやく}、{意見|いけん}を{述|の}べる、{書記官|しょきかん}、{最終弁論|さいしゅうべんろん}、{延期|えんき}する。",
+ "descriptionSv": "Här lär du dig hur en huvudförhandling går till i rättssalen, steg för steg. Du får veta hur vittnen förhörs, vilka som får säga något och när en förhandling hålls inför stängda dörrar.",
+ "descriptionJa": "ここでは、{法廷|ほうてい}での{公判|こうはん}がどのように{進|すす}むかを{一歩|いっぽ}ずつ{学|まな}びます。{証人|しょうにん}がどのように{尋問|じんもん}されるか、{誰|だれ}が{発言|はつげん}できるか、そしてどんなときに{非公開|ひこうかい}で{審理|しんり}が{行|おこな}われるかがわかります。",
  "categoryId": "R03-A02-T04",
  "tags": [
   "juridik",
@@ -158,12 +158,36 @@
    }
   ],
   "factSources": [
-   "Vid huvudförhandling i brottmål framställer åklagaren sitt yrkande och sin sakframställning, den tilltalade får yttra sig, bevisning tas upp och parterna håller slutanföranden (rättegångsbalken 46 kap. 6 och 9 §§).",
-   "Förhandlingar är som huvudregel offentliga men kan hållas inom stängda dörrar, till exempel när uppgifter omfattas av sekretess (rättegångsbalken 5 kap. 1 §).",
-   "Vittnen avlägger ed innan de hörs; vittnen under 15 år avlägger inte ed. Parten som har åberopat vittnet håller förhöret först, och ledande frågor får ställas bara om särskilda skäl föranleder det (rättegångsbalken 36 kap. 11, 13 och 17 §§).",
-   "Den som avlägger osann utsaga under ed kan dömas för mened (brottsbalken 15 kap. 1 §).",
-   "Rätten ska anlita tolk när en part eller ett vittne inte behärskar svenska; förhör vid huvudförhandling dokumenteras normalt genom ljud- och bildupptagning (rättegångsbalken 5 kap. 6 §, 6 kap. 6 §).",
-   "Personerna i berättelsen är påhittade."
+   {
+    "text": "Vid huvudförhandling i brottmål framställer åklagaren sitt yrkande och sin sakframställning, den tilltalade får yttra sig, bevisning tas upp och parterna håller slutanföranden.",
+    "source": "Rättegångsbalken 46 kap. 6 och 9 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Förhandlingar är som huvudregel offentliga men kan hållas inom stängda dörrar, till exempel när uppgifter omfattas av sekretess.",
+    "source": "Rättegångsbalken 5 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vittnen avlägger ed innan de hörs, men vittnen under 15 år avlägger inte ed. Den part som har åberopat vittnet förhör det först, och ledande frågor får bara ställas om det finns särskilda skäl.",
+    "source": "Rättegångsbalken 36 kap. 11, 13 och 17 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som lämnar osann uppgift under ed kan dömas för mened.",
+    "source": "Brottsbalken 15 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Rätten ska anlita tolk när en part eller ett vittne inte behärskar svenska. Förhör vid huvudförhandling dokumenteras normalt med ljud och bild.",
+    "source": "Rättegångsbalken 5 kap. 6 § och 6 kap. 6 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +198,6 @@
    "Vad tror du är svårt för ett vittne under motförhöret?",
    "Varför är det viktigt med tolk i domstolen?"
   ]
- }
+ },
+ "standard": 2
 }

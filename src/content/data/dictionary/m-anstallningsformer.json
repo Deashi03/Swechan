@@ -24,6 +24,10 @@
       {
        "sv": "Vilken anställningsform har du?",
        "ja": "あなたの{雇用形態|こようけいたい}は{何|なん}ですか。"
+      },
+      {
+       "sv": "I platsannonsen står det vilken anställningsform tjänsten har.",
+       "ja": "{求人広告|きゅうじんこうこく}には、その{職|しょく}の{雇用形態|こようけいたい}が{書|か}いてあります。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vilken anställningsform",
+      "olika anställningsformer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fast-anställning",
@@ -82,9 +94,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Fast anställning är det vardagliga ordet för tillsvidareanställning. Anställningen har inget slutdatum och gäller tills någon säger upp den.",
+      "ja": "{正規雇用|せいきこよう}は、tillsvidareanställning（{期間|きかん}の{定|さだ}めのない{雇用|こよう}）の{日常的|にちじょうてき}な{言|い}い{方|かた}です。{終|お}わりの{日|ひ}がなく、どちらかが{解約|かいやく}するまで{続|つづ}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tidsbegränsad",
@@ -109,6 +129,10 @@
       {
        "sv": "Hon har en tidsbegränsad anställning till och med juni.",
        "ja": "{彼女|かのじょ}は6{月|がつ}までの{有期雇用|ゆうきこよう}です。"
+      },
+      {
+       "sv": "Erbjudandet är tidsbegränsat och gäller bara i en vecka.",
+       "ja": "このオファーは{期間限定|きかんげんてい}で、1{週間|しゅうかん}だけ{有効|ゆうこう}です。"
       }
      ],
      "explanation": {
@@ -121,9 +145,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tidsbegränsad anställning",
+      "tidsbegränsat erbjudande",
+      "tidsbegränsat tillstånd"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vikariat",
@@ -149,6 +182,10 @@
       {
        "sv": "Hon har ett vikariat på ett år på skolan.",
        "ja": "{彼女|かのじょ}は{学校|がっこう}で1{年間|ねんかん}の{代替雇用|だいたいこよう}についています。"
+      },
+      {
+       "sv": "Efter vikariatet fick han en fast anställning på skolan.",
+       "ja": "{代替雇用|だいたいこよう}のあと、{彼|かれ}はその{学校|がっこう}で{正規|せいき}に{採用|さいよう}されました。"
       }
      ],
      "explanation": {
@@ -161,9 +198,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ha ett vikariat",
+      "få ett vikariat",
+      "ett vikariat på ett år"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vikarie",
@@ -199,7 +245,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.timanställd",
@@ -236,9 +286,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är timanställd får betalt för de timmar som hen arbetar. Man har inga bestämda timmar varje vecka, utan arbetar när arbetsgivaren hör av sig och behöver hjälp.",
+      "ja": "{時給|じきゅう}で{雇|やと}われている{人|ひと}は、{働|はたら}いた{時間|じかん}の{分|ぶん}だけお{金|かね}をもらいます。{毎週|まいしゅう}{決|き}まった{時間|じかん}はなく、{雇用主|こようぬし}から{連絡|れんらく}があって{人手|ひとで}が{必要|ひつよう}なときに{働|はたら}きます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.sysselsättningsgrad",
@@ -264,6 +322,10 @@
       {
        "sv": "Tjänsten har en sysselsättningsgrad på 75 procent.",
        "ja": "この{職|しょく}の{勤務率|きんむりつ}は75パーセントです。"
+      },
+      {
+       "sv": "Efter föräldraledigheten sänkte hon sin sysselsättningsgrad till 80 procent.",
+       "ja": "{育児休業|いくじきゅうぎょう}のあと、{彼女|かのじょ}は{勤務率|きんむりつ}を80パーセントに{下|さ}げました。"
       }
      ],
      "explanation": {
@@ -276,9 +338,36 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "för en person",
+     "collocations": [
+      "en sysselsättningsgrad på 75 procent",
+      "sänka sin sysselsättningsgrad"
+     ]
+    },
+    {
+     "id": "s.sysselsättningsgrad.2",
+     "ja": "{就業率|しゅうぎょうりつ}",
+     "defSv": "Hur stor del av alla vuxna i ett land som har ett jobb.",
+     "defJa": "ある{国|くに}の{大人|おとな}のうち、{仕事|しごと}を{持|も}っている{人|ひと}の{割合|わりあい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sysselsättningsgraden bland kvinnor är hög i Sverige.",
+       "ja": "スウェーデンでは{女性|じょせい}の{就業率|しゅうぎょうりつ}が{高|たか}いです。"
+      }
+     ],
+     "labelSv": "i ett land",
+     "level": "C1",
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bemanningsföretag",
@@ -304,6 +393,10 @@
       {
        "sv": "Han är anställd på ett bemanningsföretag och jobbar på olika lager.",
        "ja": "{彼|かれ}は{人材派遣会社|じんざいはけんがいしゃ}に{雇|やと}われていて、いろいろな{倉庫|そうこ}で{働|はたら}いています。"
+      },
+      {
+       "sv": "Många unga får sitt första jobb via ett bemanningsföretag.",
+       "ja": "{多|おお}くの{若者|わかもの}は、{人材派遣会社|じんざいはけんがいしゃ}を{通|つう}じて{最初|さいしょ}の{仕事|しごと}を{得|え}ます。"
       }
      ],
      "explanation": {
@@ -316,9 +409,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "jobba via ett bemanningsföretag",
+      "hyra personal från ett bemanningsföretag"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.konsult",
@@ -354,7 +455,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inhyrd",
@@ -379,6 +484,10 @@
       {
        "sv": "Hälften av personalen i lagret är inhyrd.",
        "ja": "{倉庫|そうこ}のスタッフの{半分|はんぶん}は{派遣|はけん}です。"
+      },
+      {
+       "sv": "Under sommaren arbetar flera inhyrda sjuksköterskor på avdelningen.",
+       "ja": "{夏|なつ}の{間|あいだ}は、{何人|なんにん}かの{派遣|はけん}の{看護師|かんごし}がその{病棟|びょうとう}で{働|はたら}いています。"
       }
      ],
      "explanation": {
@@ -391,9 +500,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "inhyrd personal",
+      "en inhyrd läkare"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

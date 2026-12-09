@@ -8,7 +8,7 @@
  * marks, and a grey reference where a contrast helps. No gavels (courts in Sweden and Japan do not use
  * them) and no words in the pictures.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, padlock } from './people';
 import { P as F, type Mood, greyed, coin } from './blindFix';
@@ -138,10 +138,10 @@ export const LAW_BASICS_MOTIFS: Record<string, Svg> = {
   'rgrund.berättigad': all(rect(48, 76, 24, 36, '#cfd8e2', 1, C.ink, 1.6), coins(60, 72, 3, 5), fig(28, C.orange, 'smile', { h: 0.82 }), okB(28, 14, 8), arrow(56, 62, 40, 62, C.green, 2.2), greyed(fig(94, C.grey, 'frown', { h: 0.8 })), noB(94, 16, 7), ground),
   'rgrund.befogenhet': all(fig(30, C.navy, 'calm', { h: 0.95 }), cap(30, geo(30, 0.95).hy - 7, 0.95), reach(30, 0.95, 1, 52, 44), palm(54, 40, 1.1), shield(30, 62, 0.4, C.gold), car(90, 100, 1.1, C.denim), ground),
   'rgrund.åligga': all(contract(60, 26, 0.8), arrow(66, 44, 84, 58, HL, 2.2), greyed(fig(24, C.grey, 'smile', { h: 0.84 })), fig(92, C.green, 'calm', { h: 0.84 }), ring(92, 50, 24, HL), reach(92, 0.84, -1, 74, 82), line('M74 82 L68 106', C.brown, 2.4), path('M62 104 L74 104 L72 112 L64 112 Z', C.yellow, C.ink, 1), ground),
-  'rgrund.ålägga': all(office(26, 64, 0.72), arrow(46, 52, 62, 52, HL, 2.6), doc(56, 30, 0.6, ex(0, 0, 18), 0), company(92, 70, 0.74), fig(84, C.orange, 'calm', { h: 0.42 }), ground),
-  'rgrund.fullgöra': all(doc(36, 58, 1.7, all(check(-6, -11, 0.5), check(-6, -5, 0.5), check(-6, 1, 0.5), check(-6, 7, 0.5)), 0), fig(88, C.green, 'laugh', { h: 0.9 }), reach(88, 0.9, -1, 72, 24), reach(88, 0.9, 1, 104, 24), star(60, 18, 5, C.gold), ground),
+  'rgrund.ålägga': all(office(26, 64, 0.72), waIn('b6-alagga', -16, 0, arrow(46, 52, 62, 52, HL, 2.6), doc(56, 30, 0.6, ex(0, 0, 18), 0)), company(92, 70, 0.74), fig(84, C.orange, 'calm', { h: 0.42 }), ground),
+  'rgrund.fullgöra': all(doc(36, 58, 1.7, all(check(-6, -11, 0.5), check(-6, -5, 0.5), check(-6, 1, 0.5), check(-6, 7, 0.5)), 0), fig(88, C.green, 'laugh', { h: 0.9 }), reach(88, 0.9, -1, 72, 24), reach(88, 0.9, 1, 104, 24), waGrow('b6-fullgora', star(60, 18, 5, C.gold)), ground),
   'rgrund.åsidosätta': all(g('translate(30 96) rotate(-80)', doc(0, 0, 0.9, all(cross(0, 0, 0.6)), 4)), path('M14 82 L26 62 L38 82 Z', C.yellow, C.ink, 1.4), ex(26, 74, 10, C.ink), fig(84, C.purple, 'calm', { h: 0.9 }), arrow(96, 70, 112, 70, C.grey, 2), noB(60, 30, 8), ground),
-  'rgrund.kränkning': all(circle(84, 66, 34, 'rgba(140,199,232,0.25)', null), path('M84 32 A34 34 0 1 1 52 78', 'none', C.denim, 2.4), path('M50 52 L56 58 L50 64 L57 70', 'none', RED, 2.4), fig(92, C.orange, 'shock', { h: 0.78 }), fig(30, '#7a6a8a', 'smile', { h: 0.82 }), reach(30, 0.82, 1, 58, 66), rect(56, 58, 14, 10, C.pink, 1, C.ink, 1.2), padlock(64, 56, 0.4, true), ex(92, 12, 14, RED), ground),
+  'rgrund.kränkning': all(circle(84, 66, 34, 'rgba(140,199,232,0.25)', null), path('M84 32 A34 34 0 1 1 52 78', 'none', C.denim, 2.4), path('M50 52 L56 58 L50 64 L57 70', 'none', RED, 2.4), fig(92, C.orange, 'shock', { h: 0.78 }), fig(30, '#7a6a8a', 'smile', { h: 0.82 }), waIn('b6-krankning', -10, 0, reach(30, 0.82, 1, 58, 66), rect(56, 58, 14, 10, C.pink, 1, C.ink, 1.2), padlock(64, 56, 0.4, true)), ex(92, 12, 14, RED), ground),
   'rgrund.rättsskydd': all(shield(54, 58, 2.4, C.navy, T(0, 6, '§', 16, C.gold)), g('translate(14 0)', fig(80, C.green, 'smile', { h: 0.55 })), ...[30, 50, 70].map((y) => arrow(4, y - 6, 22, y, RED, 2.2)), ground),
 
   // ── 1403 Rättssubjekt ──
@@ -191,7 +191,7 @@ export const LAW_BASICS_MOTIFS: Record<string, Svg> = {
   'rgrund.dispositiv': all(contract(30, 58, 1.2), greyed(lawBook(30, 96, 0.6)), line('M60 14 L60 106', C.grey2, 1.6, '4 4'), doc(88, 58, 1.2, '', 0), lawBook(88, 96, 0.6), curveArrow('M88 82 C80 76 80 70 86 64', 86, 64, -60, C.green, 2)),
 
   // ── 1406 Att tolka en lagtext ──
-  'rgrund.tolka.2': all(doc(40, 70, 1.3, para(0, -6, 12, C.navy), 3), fig(86, C.orange, 'calm', { h: 0.9 }), reach(86, 0.9, -1, 60, 60), mag(54, 58, 1), sb(86, 0.9, -1, 30, 22, (cx, cy) => all(q(cx - 6, cy, 12), ex(cx + 6, cy, 12, C.green)), -4), ground),
+  'rgrund.tolka.2': all(doc(40, 70, 1.3, para(0, -6, 12, C.navy), 3), fig(86, C.orange, 'calm', { h: 0.9 }), reach(86, 0.9, -1, 60, 60), waSway('b6-tolka', 7, mag(54, 58, 1)), sb(86, 0.9, -1, 30, 22, (cx, cy) => all(q(cx - 6, cy, 12), ex(cx + 6, cy, 12, C.green)), -4), ground),
   'rgrund.kapitel': all(openBook(60, 64, 2.0, all(rect(-22, -12, 18, 5, HL, 1, null), lines(-13, -2, 16, 3)), all(rect(4, -12, 18, 5, C.denim, 1, null), lines(13, -2, 16, 3))), num(30, 26, '1', 14, HL), num(90, 26, '2', 14, C.denim)),
   'rgrund.paragraf': all(doc(60, 60, 2.4, all(T(-4, -5, '4', 9, C.ink), T(4, -5, '§', 9, C.navy)), 0), ...[0, 1, 2, 3].map((i) => line(`M44 ${70 + i * 8} L76 ${70 + i * 8}`, C.grey2, 2.4))),
   'rgrund.stycke': all(doc(60, 60, 2.4, all(rect(-11, -14, 22, 10, C.grey2, 1, null), rect(-11, -2, 22, 10, 'rgba(228,87,46,0.45)', 1, C.ink, 0.5), rect(-11, 10, 22, 6, C.grey2, 1, null)), 0)),
@@ -199,7 +199,7 @@ export const LAW_BASICS_MOTIFS: Record<string, Svg> = {
   'rgrund.ordalydelse': all(doc(36, 60, 1.8, '', 0), ...[0, 1, 2, 3, 4].map((i) => all(rect(16, 36 + i * 10, 12, 4, C.ink, 2, null), rect(32, 36 + i * 10, 8, 4, C.ink, 2, null), rect(44, 36 + i * 10, 10, 4, C.ink, 2, null))), circle(88, 56, 20, 'rgba(220,240,252,0.8)', C.ink, 2.4), line('M102 70 L112 82', C.ink, 4), rect(74, 52, 12, 7, C.ink, 3, null), rect(90, 52, 10, 7, C.ink, 3, null)),
   'rgrund.definiera': all(rect(10, 46, 36, 22, C.white, 3, C.ink, 1.6), rect(16, 54, 24, 6, C.ink, 3, null), line('M54 52 L66 52 M54 60 L66 60', C.ink, 2.6), house(92, 60, 1.6), ground),
   'rgrund.syfte': all(lawBook(22, 60, 0.9), arrow(38, 60, 72, 60, HL, 2.4), target(90, 60, 18), fig(92, C.yellow, 'smile', { h: 0.36 }), ground),
-  'rgrund.tillämpa': all(lawBook(30, 34, 1.0), arrow(30, 54, 30, 66, HL, 2.4), rect(16, 66, 28, 8, C.navy, 1, C.ink, 1.2), rect(26, 58, 8, 8, C.brown, 1, C.ink, 1), rect(54, 70, 56, 38, '#f2d48a', 3, C.ink, 1.6), mini(70, 86, C.orange, 'flat', 0.7), mini(94, 86, C.green, 'flat', 0.7), circle(82, 80, 8, 'none', RED, 2), para(82, 80, 10, RED)),
+  'rgrund.tillämpa': all(lawBook(30, 34, 1.0), waIn('b6-tillampa-1', 0, -10, arrow(30, 54, 30, 66, HL, 2.4), rect(16, 66, 28, 8, C.navy, 1, C.ink, 1.2), rect(26, 58, 8, 8, C.brown, 1, C.ink, 1)), rect(54, 70, 56, 38, '#f2d48a', 3, C.ink, 1.6), mini(70, 86, C.orange, 'flat', 0.7), mini(94, 86, C.green, 'flat', 0.7), waPulse('b6-tillampa-2', circle(82, 80, 8, 'none', RED, 2), para(82, 80, 10, RED))),
   'rgrund.huvudregel': all(doc(18, 30, 0.8, para(0, 2, 12, C.navy), 0), arrow(32, 30, 44, 40, HL, 2.4), rect(40, 30, 76, 62, 'rgba(79,157,105,0.15)', 6, C.green, 2), ...[0, 1, 2, 3, 4, 5].map((i) => mini(54 + (i % 3) * 24, 48 + Math.floor(i / 3) * 28, C.green, 'smile', 0.75)), check(104, 22, 1.2), greyed(mini(18, 96, C.grey, 'flat', 0.6))),
   'rgrund.gränsfall': all(rect(6, 30, 54, 70, 'rgba(79,157,105,0.25)', 2, null), rect(60, 30, 54, 70, 'rgba(232,48,44,0.2)', 2, null), line('M60 24 L60 106', C.ink, 2.4, '5 4'), okB(30, 20, 7), noB(90, 20, 7), cat(60, 80, 1.3), q(60, 52, 18)),
   'rgrund.analogi': all(dog(30, 56, 1.3), doc(30, 92, 0.6, para(0, 2, 12, C.navy), 0), curveArrow('M42 30 C54 18 66 18 78 30', 78, 30, 40, HL, 2.2), cat(88, 56, 1.3), T(60, 66, '≈', 18, HL), doc(88, 92, 0.6, para(0, 2, 12, C.navy), 0)),

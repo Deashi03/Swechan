@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.omsättning",
@@ -60,6 +64,10 @@
       {
        "sv": "Företaget hade en omsättning på två miljoner kronor förra året.",
        "ja": "その{会社|かいしゃ}の{去年|きょねん}の{売上高|うりあげだか}は200{万|まん}クローナでした。"
+      },
+      {
+       "sv": "Omsättningen ökade med tio procent, men vinsten blev mindre.",
+       "ja": "{売上高|うりあげだか}は10パーセント{増|ふ}えましたが、{利益|りえき}は{減|へ}りました。"
       }
      ],
      "explanation": {
@@ -72,9 +80,40 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "försäljning",
+     "collocations": [
+      "ha en omsättning på",
+      "omsättningen ökar",
+      "årlig omsättning"
+     ]
+    },
+    {
+     "id": "s.omsättning.2",
+     "ja": "（{人|ひと}の）{入|い}れ{替|か}わり",
+     "defSv": "Hur ofta personer slutar och nya börjar, till exempel på en arbetsplats.",
+     "defJa": "{職場|しょくば}などで、{人|ひと}がやめて{新|あたら}しい{人|ひと}が{入|はい}ってくる{頻度|ひんど}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är stor omsättning på personal i restaurangen.",
+       "ja": "そのレストランはスタッフの{入|い}れ{替|か}わりが{激|はげ}しいです。"
+      }
+     ],
+     "labelSv": "byte av personal",
+     "collocations": [
+      "omsättning på personal"
+     ],
+     "level": "C1",
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.intäkt",
@@ -100,6 +139,10 @@
       {
        "sv": "Restaurangens största intäkt kommer från lunchen.",
        "ja": "そのレストランの{最大|さいだい}の{収益|しゅうえき}はランチから{来|き}ています。"
+      },
+      {
+       "sv": "Intäkterna räckte inte till alla kostnader.",
+       "ja": "{収益|しゅうえき}だけでは、すべての{費用|ひよう}をまかなえませんでした。"
       }
      ],
      "explanation": {
@@ -112,9 +155,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "intäkter och kostnader",
+      "öka intäkterna",
+      "intäkter från försäljning"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.fast-kostnad",
@@ -148,9 +200,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En fast kostnad är lika stor varje månad, hur mycket man än säljer, till exempel hyra och försäkringar. Därför måste man betala den även en månad när det går dåligt.",
+      "ja": "{固定費|こていひ}は、どれだけ{売|う}れても{毎月|まいつき}{同|おな}じ{金額|きんがく}の{費用|ひよう}で、たとえば{家賃|やちん}や{保険|ほけん}です。そのため、{売|う}り{上|あ}げが{少|すく}ない{月|つき}でも{払|はら}わなければなりません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.rörlig-kostnad",
@@ -184,9 +244,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En rörlig kostnad växer när man säljer mer och minskar när man säljer mindre, till exempel varor som man köper in för att sälja. Motsatsen är en fast kostnad.",
+      "ja": "{変動費|へんどうひ}は、たくさん{売|う}れると{増|ふ}え、あまり{売|う}れないと{減|へ}る{費用|ひよう}で、たとえば{売|う}るために{仕入|しい}れる{商品|しょうひん}です。{反対|はんたい}は{固定費|こていひ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.inköp",
@@ -220,9 +288,35 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "i ett företag"
+    },
+    {
+     "id": "s.inköp.2",
+     "ja": "{買|か}った{物|もの}、{買|か}い{物|もの}",
+     "defSv": "Något som man har köpt, till exempel i en affär.",
+     "defJa": "{店|みせ}などで{買|か}った{物|もの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon bar hem alla sina inköp.",
+       "ja": "{彼女|かのじょ}は{買|か}った{物|もの}を{全部|ぜんぶ}{家|いえ}に{持|も}って{帰|かえ}りました。"
+      }
+     ],
+     "labelSv": "det man köper",
+     "collocations": [
+      "göra inköp"
+     ],
+     "level": "B1",
+     "quality": {
+      "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.arbetsgivaravgift",
@@ -248,6 +342,10 @@
       {
        "sv": "Företaget betalar arbetsgivaravgift varje månad.",
        "ja": "その{会社|かいしゃ}は{毎月|まいつき}{雇用主負担|こようぬしふたん}の{社会保険料|しゃかいほけんりょう}を{払|はら}っています。"
+      },
+      {
+       "sv": "Arbetsgivaravgiften gör att en anställd kostar mer än bara lönen.",
+       "ja": "{雇用主負担|こようぬしふたん}の{社会保険料|しゃかいほけんりょう}があるため、{従業員|じゅうぎょういん}を{雇|やと}うと{給料|きゅうりょう}{以上|いじょう}のお{金|かね}がかかります。"
       }
      ],
      "explanation": {
@@ -260,9 +358,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "betala arbetsgivaravgift",
+      "sänkt arbetsgivaravgift"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.personalkostnad",
@@ -288,6 +394,10 @@
       {
        "sv": "Personalkostnaderna är restaurangens största kostnad.",
        "ja": "{人件費|じんけんひ}はそのレストランの{最大|さいだい}の{費用|ひよう}です。"
+      },
+      {
+       "sv": "För att minska personalkostnaderna anställde de inga nya.",
+       "ja": "{人件費|じんけんひ}を{減|へ}らすために、{新|あたら}しい{人|ひと}を{雇|やと}いませんでした。"
       }
      ],
      "explanation": {
@@ -300,9 +410,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "höga personalkostnader",
+      "minska personalkostnaderna"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bokföring",
@@ -342,7 +460,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.bokföra",
@@ -384,7 +506,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.räkenskapsår",
@@ -410,6 +536,10 @@
       {
        "sv": "Vårt räkenskapsår börjar den första juli.",
        "ja": "うちの{会計年度|かいけいねんど}は7{月|がつ}1{日|ついたち}に{始|はじ}まります。"
+      },
+      {
+       "sv": "Under förra räkenskapsåret gick det bra för företaget.",
+       "ja": "{前|ぜん}{会計年度|かいけいねんど}、その{会社|かいしゃ}は{好調|こうちょう}でした。"
       }
      ],
      "explanation": {
@@ -422,9 +552,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förra räkenskapsåret",
+      "räkenskapsåret slutar",
+      "brutet räkenskapsår"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.kalkyl",
@@ -460,7 +599,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

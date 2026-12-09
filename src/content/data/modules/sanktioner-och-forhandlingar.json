@@ -1,11 +1,11 @@
 {
  "id": "m.sanktioner-och-forhandlingar",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-03",
  "titleSv": "Sanktioner och förhandlingar",
  "titleJa": "{制裁|せいさい}と{交渉|こうしょう}",
- "descriptionSv": "Sanktioner och förhandlingar: sanktion, införa, exportförbud, frysa tillgångar, bojkott, bojkotta, påtryckning, ultimatum, häva, förhandla, förhandling, dödläge, medlare, eftergift, genombrott, toppmöte och uppgörelse.",
- "descriptionJa": "{制裁|せいさい}と{交渉|こうしょう}：{制裁|せいさい}、{導入|どうにゅう}する、{輸出禁止|ゆしゅつきんし}、{資産|しさん}を{凍結|とうけつ}する、ボイコット、ボイコットする、{圧力|あつりょく}、{最後通告|さいごつうこく}、{解除|かいじょ}する、{交渉|こうしょう}する、{交渉|こうしょう}、{膠着状態|こうちゃくじょうたい}、{仲介者|ちゅうかいしゃ}、{譲歩|じょうほ}、{突破口|とっぱこう}、{首脳会談|しゅのうかいだん}、{合意|ごうい}。",
+ "descriptionSv": "Lär dig hur länder pressar varandra med sanktioner och bojkotter, och hur förhandlingar kan leda från dödläge till en uppgörelse.",
+ "descriptionJa": "{国|くに}どうしが{制裁|せいさい}やボイコットでどのように{圧力|あつりょく}をかけ{合|あ}うか、そして{交渉|こうしょう}が{行|い}き{詰|づ}まりからどのように{合意|ごうい}にたどり{着|つ}くかを{学|まな}びます。",
  "categoryId": "R03-A01-T05",
  "tags": [
   "politik",
@@ -162,9 +162,24 @@
    }
   ],
   "factSources": [
-   "FN:s säkerhetsråd kan besluta om sanktioner som är bindande för alla medlemsländer (FN-stadgan kap. VII; fn.se).",
-   "EU kan besluta om sanktioner (restriktiva åtgärder), till exempel exportförbud och frysning av tillgångar, och Sverige genomför både FN:s och EU:s sanktioner (regeringen.se).",
-   "Ordet bojkott kommer av namnet på en godsförvaltare i Irland på 1880-talet (SAOB, ne.se)."
+   {
+    "text": "FN:s säkerhetsråd kan besluta om sanktioner som är bindande för alla medlemsländer.",
+    "source": "FN-stadgan, kapitel VII (artikel 41); fn.se",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "EU kan besluta om sanktioner (restriktiva åtgärder), till exempel exportförbud och frysning av tillgångar, och Sverige genomför både FN:s och EU:s sanktioner.",
+    "source": "regeringen.se, Sanktioner",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ordet bojkott kommer av namnet på Charles Boycott, en godsförvaltare i Irland som bojkottades 1880.",
+    "source": "SAOB; Nationalencyklopedin (ne.se)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +190,6 @@
    "Vad gör en bra medlare?",
    "När har du själv förhandlat om något och nått en uppgörelse?"
   ]
- }
+ },
+ "standard": 2
 }
