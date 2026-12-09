@@ -24,6 +24,10 @@
       {
        "sv": "Gamla skogar är en viktig livsmiljö för många fåglar.",
        "ja": "{古|ふる}い{森|もり}は、{多|おお}くの{鳥|とり}にとって{大切|たいせつ}な{生息環境|せいそくかんきょう}です。"
+      },
+      {
+       "sv": "Många arter hotas när deras livsmiljöer försvinner.",
+       "ja": "{生息環境|せいそくかんきょう}がなくなると、{多|おお}くの{種|しゅ}が{危機|きき}にさらされます。"
       }
      ],
      "explanation": {
@@ -36,9 +40,43 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "djur och växter",
+     "order": 1,
+     "collocations": [
+      "en viktig livsmiljö",
+      "livsmiljöer försvinner",
+      "skydda livsmiljöer"
+     ],
+     "usageNote": {
+      "sv": "Livsmiljö är det vanliga ordet. Habitat betyder nästan samma sak men är mer vetenskapligt och används mest i facktexter.",
+      "ja": "「livsmiljö」はふつうの{言葉|ことば}です。「habitat」もほぼ{同|おな}じ{意味|いみ}ですが、より{専門的|せんもんてき}で、おもに{専門的|せんもんてき}な{文章|ぶんしょう}で{使|つか}われます。"
      }
+    },
+    {
+     "id": "s.livsmiljö.2",
+     "ja": "（{人|ひと}の）{生活環境|せいかつかんきょう}",
+     "defSv": "Den miljö där människor bor och lever, till exempel luften, ljudet och naturen nära hemmet.",
+     "defJa": "{人|ひと}が{住|す}んで{暮|く}らす{環境|かんきょう}。たとえば、{家|いえ}の{近|ちか}くの{空気|くうき}、{音|おと}、{自然|しぜん}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Parker och träd ger en bättre livsmiljö i staden.",
+       "ja": "{公園|こうえん}や{木|き}は、{町|まち}によりよい{生活環境|せいかつかんきょう}をもたらします。"
+      }
+     ],
+     "labelSv": "för människor",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.habitat",
@@ -64,6 +102,10 @@
       {
        "sv": "Grodans habitat är fuktiga platser nära vatten.",
        "ja": "カエルの{生息地|せいそくち}は、{水|みず}に{近|ちか}い{湿|しめ}った{場所|ばしょ}です。"
+      },
+      {
+       "sv": "Många habitat vid kusten har förstörts.",
+       "ja": "{海岸|かいがん}の{多|おお}くの{生息地|せいそくち}が{壊|こわ}されてきました。"
       }
      ],
      "explanation": {
@@ -76,9 +118,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en arts habitat",
+      "ett lämpligt habitat",
+      "habitat för fåglar"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förekomma",
@@ -105,6 +156,10 @@
       {
        "sv": "Arten förekommer i hela landet.",
        "ja": "この{種|しゅ}は{国中|くにじゅう}で{見|み}られます。"
+      },
+      {
+       "sv": "Vargen förekom förr i hela Sverige.",
+       "ja": "オオカミは{昔|むかし}、スウェーデン{全土|ぜんど}に{生息|せいそく}していました。"
       }
      ],
      "labelSv": "om djur och växter",
@@ -123,7 +178,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "förekomma i hela landet",
+      "förekomma sparsamt",
+      "förekomma allmänt"
+     ]
     },
     {
      "id": "s.förekomma.2",
@@ -198,9 +258,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "plats, sak",
+     "order": 1
+    },
+    {
+     "id": "s.skydd.2",
+     "ja": "{保護|ほご}、{守|まも}り",
+     "defSv": "Det att man skyddas, så att man inte blir sjuk eller skadad.",
+     "defJa": "{病気|びょうき}になったり、けがをしたりしないように{守|まも}られること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En hjälm ger bra skydd när man cyklar.",
+       "ja": "ヘルメットは、{自転車|じてんしゃ}に{乗|の}るときにしっかり{頭|あたま}を{守|まも}ってくれます。"
+      }
+     ],
+     "labelSv": "det att skyddas",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tillgång",
@@ -226,12 +311,16 @@
       {
        "sv": "I år är tillgången på bär god.",
        "ja": "{今年|ことし}はベリーがたくさんあります。"
+      },
+      {
+       "sv": "När tillgången på möss är stor får ugglorna många ungar.",
+       "ja": "ネズミがたくさんいると、フクロウはたくさんのひなを{育|そだ}てます。"
       }
      ],
      "labelSv": "mängd som finns",
      "explanation": {
-      "sv": "Tillgång på något betyder hur mycket det finns av det. Man säger god eller dålig tillgång på mat, vatten eller bostäder. Man säger alltså tillgång på mat. Ordet har också andra betydelser, till exempel att man har tillgång till något, alltså kan använda det.",
-      "ja": "「tillgång på 〜」は、{何|なに}かがどれだけあるかを{表|あらわ}します。{食|た}べ{物|もの}、{水|みず}、{住宅|じゅうたく}などについて「god tillgång（{豊富|ほうふ}にある）」「dålig tillgång（{少|すく}ない）」と{言|い}います。{前置詞|ぜんちし}は「på」です。「ha tillgång till 〜（〜を{利用|りよう}できる）」のような、ほかの{意味|いみ}もあります。"
+      "sv": "Tillgång på något betyder hur mycket det finns av det. Man säger god eller dålig tillgång på mat, vatten eller bostäder. Med till betyder ordet något annat: har man tillgång till något, kan man använda det.",
+      "ja": "「tillgång på 〜」は、{何|なに}かがどれだけあるかを{表|あらわ}します。{食|た}べ{物|もの}、{水|みず}、{住宅|じゅうたく}などについて「god tillgång（{豊富|ほうふ}にある）」「dålig tillgång（{少|すく}ない）」と{言|い}います。「till」を{使|つか}うと{意味|いみ}が{変|か}わり、「ha tillgång till 〜」は「〜を{利用|りよう}できる」という{意味|いみ}です。"
      },
      "tags": [
       "natur",
@@ -240,7 +329,12 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "collocations": [
+      "god tillgång på",
+      "dålig tillgång på",
+      "tillgången på mat"
+     ]
     },
     {
      "id": "s.tillgång.2",
@@ -259,8 +353,50 @@
       "status": "ai-draft"
      },
      "order": 1
+    },
+    {
+     "id": "s.tillgång.3",
+     "ja": "{資産|しさん}",
+     "defSv": "I plural: pengar, hus och andra saker av värde som en person eller ett företag äger.",
+     "defJa": "（{複数形|ふくすうけい}で）{人|ひと}や{会社|かいしゃ}がもっている、お{金|かね}や{家|いえ}などの{価値|かち}のあるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Företagets tillgångar är större än skulderna.",
+       "ja": "その{会社|かいしゃ}の{資産|しさん}は{負債|ふさい}より{多|おお}いです。"
+      }
+     ],
+     "labelSv": "ekonomi",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
+    },
+    {
+     "id": "s.tillgång.4",
+     "ja": "{貴重|きちょう}な{存在|そんざい}",
+     "defSv": "En person eller sak som är till stor hjälp och har stort värde.",
+     "defJa": "とても{役|やく}に{立|た}ち、{大|おお}きな{価値|かち}がある{人|ひと}や{物|もの}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon är en stor tillgång för laget.",
+       "ja": "{彼女|かのじょ}はチームにとって{大|おお}きな{財産|ざいさん}です。"
+      }
+     ],
+     "labelSv": "värdefull",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 4
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.häckplats",
@@ -286,6 +422,10 @@
       {
        "sv": "Ön är en viktig häckplats för måsar.",
        "ja": "その{島|しま}はカモメにとって{大切|たいせつ}な{営巣地|えいそうち}です。"
+      },
+      {
+       "sv": "Svalorna kommer tillbaka till samma häckplatser varje vår.",
+       "ja": "ツバメは{毎年|まいとし}{春|はる}に、{同|おな}じ{営巣地|えいそうち}に{戻|もど}ってきます。"
       }
      ],
      "explanation": {
@@ -298,9 +438,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en viktig häckplats",
+      "återvända till häckplatsen",
+      "lämna häckplatsen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -24,6 +24,10 @@
       {
        "sv": "På våren växer växtplankton snabbt i sjön.",
        "ja": "{春|はる}には、{湖|みずうみ}で{植物|しょくぶつ}プランクトンが{速|はや}く{増|ふ}えます。"
+      },
+      {
+       "sv": "När det finns mycket växtplankton blir vattnet grönt.",
+       "ja": "{植物|しょくぶつ}プランクトンがたくさんいると、{水|みず}は{緑色|みどりいろ}になります。"
       }
      ],
      "explanation": {
@@ -36,9 +40,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "växtplankton i havet",
+      "mycket växtplankton",
+      "växtplankton växer"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.djurplankton",
@@ -64,6 +77,10 @@
       {
        "sv": "Små fiskar äter djurplankton.",
        "ja": "{小|ちい}さな{魚|さかな}は{動物|どうぶつ}プランクトンを{食|た}べます。"
+      },
+      {
+       "sv": "Sillen lever mest av djurplankton.",
+       "ja": "ニシンは、おもに{動物|どうぶつ}プランクトンを{食|た}べて{生|い}きています。"
       }
      ],
      "explanation": {
@@ -76,9 +93,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "äta djurplankton",
+      "djurplankton i sjön"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.primärkonsument",
@@ -104,11 +129,15 @@
       {
        "sv": "Kon är en primärkonsument, eftersom den bara äter växter.",
        "ja": "ウシは{植物|しょくぶつ}だけを{食|た}べるので、{一次消費者|いちじしょうひしゃ}です。"
+      },
+      {
+       "sv": "Gräshoppor och harar är primärkonsumenter på ängen.",
+       "ja": "バッタやノウサギは、{草原|そうげん}の{一次消費者|いちじしょうひしゃ}です。"
       }
      ],
      "explanation": {
       "sv": "En primärkonsument är det första djuret i näringskedjan, efter producenten. Alla växtätare är primärkonsumenter, till exempel kor, harar, gräshoppor och djurplankton.",
-      "ja": "「primär」は「{一番目|いちばんめ}の」という{意味|いみ}です。「primärkonsument（{一次消費者|いちじしょうひしゃ}）」は、{食物連鎖|しょくもつれんさ}で{生産者|せいさんしゃ}の{次|つぎ}に{来|く}る{最初|さいしょ}の{動物|どうぶつ}です。ウシ、ノウサギ、バッタ、{動物|どうぶつ}プランクトンなど、{草食動物|そうしょくどうぶつ}はすべて{一次消費者|いちじしょうひしゃ}です。"
+      "ja": "「primärkonsument（{一次消費者|いちじしょうひしゃ}）」は、{食物連鎖|しょくもつれんさ}で{生産者|せいさんしゃ}の{次|つぎ}に{来|く}る{最初|さいしょ}の{動物|どうぶつ}です。ウシ、ノウサギ、バッタ、{動物|どうぶつ}プランクトンなど、{草食動物|そうしょくどうぶつ}はすべて{一次消費者|いちじしょうひしゃ}です。"
      },
      "tags": [
       "natur",
@@ -116,9 +145,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en primärkonsument på ängen",
+      "primärkonsumenter som harar och kor"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.sekundärkonsument",
@@ -144,11 +181,15 @@
       {
        "sv": "Grodan är en sekundärkonsument när den äter gräshoppor.",
        "ja": "カエルはバッタを{食|た}べるとき、{二次消費者|にじしょうひしゃ}です。"
+      },
+      {
+       "sv": "Små fiskar som äter djurplankton är sekundärkonsumenter.",
+       "ja": "{動物|どうぶつ}プランクトンを{食|た}べる{小|ちい}さな{魚|さかな}は、{二次消費者|にじしょうひしゃ}です。"
       }
      ],
      "explanation": {
       "sv": "En sekundärkonsument är ett djur som äter växtätare, till exempel en groda som äter insekter eller en räv som äter möss. Samma djur kan ha olika roller: när räven äter bär är den en primärkonsument.",
-      "ja": "「sekundär」は「{二番目|にばんめ}の」という{意味|いみ}です。「sekundärkonsument（{二次消費者|にじしょうひしゃ}）」は、{昆虫|こんちゅう}を{食|た}べるカエルやネズミを{食|た}べるキツネのように、{草食動物|そうしょくどうぶつ}を{食|た}べる{動物|どうぶつ}です。{同|おな}じ{動物|どうぶつ}でも{役割|やくわり}は{変|か}わります。キツネがベリーを{食|た}べるときは、{一次消費者|いちじしょうひしゃ}です。"
+      "ja": "「sekundärkonsument（{二次消費者|にじしょうひしゃ}）」は、{昆虫|こんちゅう}を{食|た}べるカエルやネズミを{食|た}べるキツネのように、{草食動物|そうしょくどうぶつ}を{食|た}べる{動物|どうぶつ}です。{同|おな}じ{動物|どうぶつ}でも{役割|やくわり}は{変|か}わります。キツネがベリーを{食|た}べるときは、{一次消費者|いちじしょうひしゃ}です。"
      },
      "tags": [
       "natur",
@@ -156,9 +197,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en sekundärkonsument i sjön",
+      "fungera som sekundärkonsument"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.näringsnivå",
@@ -184,6 +233,10 @@
       {
        "sv": "Rävar och grodor kan finnas på samma näringsnivå.",
        "ja": "キツネとカエルは{同|おな}じ{栄養段階|えいようだんかい}にいることがあります。"
+      },
+      {
+       "sv": "På varje näringsnivå försvinner en stor del av energin.",
+       "ja": "{栄養段階|えいようだんかい}ごとに、エネルギーの{大部分|だいぶぶん}が{失|うしな}われます。"
       }
      ],
      "explanation": {
@@ -196,9 +249,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "på en högre näringsnivå",
+      "den första näringsnivån"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.biomassa",
@@ -224,6 +285,10 @@
       {
        "sv": "Biomassan av gräs är mycket större än biomassan av harar.",
        "ja": "{草|くさ}の{生物量|せいぶつりょう}は、ノウサギの{生物量|せいぶつりょう}よりずっと{大|おお}きいです。"
+      },
+      {
+       "sv": "I havet kan biomassan av växtplankton ändras snabbt.",
+       "ja": "{海|うみ}では、{植物|しょくぶつ}プランクトンの{生物量|せいぶつりょう}が{急|きゅう}に{変|か}わることがあります。"
       }
      ],
      "explanation": {
@@ -236,9 +301,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "levande",
+     "order": 1,
+     "collocations": [
+      "biomassan av växter",
+      "total biomassa",
+      "biomassan minskar"
+     ]
+    },
+    {
+     "id": "s.biomassa.2",
+     "ja": "バイオマス（{燃料|ねんりょう}）",
+     "defSv": "Växter, trä och annat från naturen som man eldar med eller gör energi av.",
+     "defJa": "{燃|も}やしたり、エネルギーをつくったりするのに{使|つか}う、{植物|しょくぶつ}や{木|き}など{自然|しぜん}からとれるもの。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Värmeverket eldar med biomassa från skogen.",
+       "ja": "その{熱供給施設|ねつきょうきゅうしせつ}は、{森|もり}からとれたバイオマスを{燃|も}やしています。"
+      }
+     ],
+     "labelSv": "bränsle",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
