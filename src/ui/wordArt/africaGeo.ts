@@ -7,7 +7,7 @@
  * orange highlight (fill, outline or ring) on what the word names. A small grey inset shows the contrasting thing.
  * Digits only; no words, no brands, no flags or national symbols, no people shown as types, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, type Svg } from './kit';
 import { HL } from './people';
 import { greyed } from './blindFix';
 
@@ -86,9 +86,9 @@ export const AFRICA_GEO_MOTIFS: Record<string, Svg> = {
     ...[[18, 84], [24, 76], [100, 82], [96, 94], [30, 96], [88, 70], [72, 100], [44, 70]].map(([x, y]) => path(`M${x! - 3} ${y} L${x} ${y! - 3} L${x! + 3} ${y} L${x} ${y! + 3} Z`, C.white, C.grey, 0.6)), at(100, 34, 1, circle(0, 0, 12, C.white, C.ink, 1.2), rect(-6, -2, 12, 8, SALT, 1, C.ink, 0.9), ...[[-4, -6], [0, -8], [4, -6], [-2, -4], [2, -4]].map(([a, b]) => rect(a! - 1, b! - 1, 2, 2, C.white, 0, C.grey, 0.5))), rock(16, 56, 4, ROCK)),
   // 3032 Sahel och savann
   'gaf.ökenspridning': all(bg(HOT), sun(100, 18, 6), path('M4 112 L4 70 C30 66 60 72 116 68 L116 112 Z', '#b9cf7a', C.ink, 1.1), ...range(5).map((i) => all(...range(3).map((r) => line(`M${70 + i * 9} ${80 + r * 10} l0 -6 M${68 + i * 9} ${77 + r * 10} l2 2 l2 -2`, '#5f8f3a', 1)))),
-    path('M4 112 L4 66 C14 60 30 64 40 70 C48 76 54 86 56 112 Z', DUNE, C.ink, 1.1), path('M14 64 C24 62 34 66 40 72 L30 74 Z', DUNE2, null), ...range(3).map((r) => line(`M${44 + r * 3} ${86 + r * 8} l0 -5 M${42 + r * 3} ${84 + r * 8} l2 2 l3 -3`, '#a08a3a', 1)), arrow(30, 50, 62, 50, HL, 3.4), arrow(36, 60, 64, 62, HL, 2.6), line('M10 40 l6 0 M14 46 l8 0', C.grey, 1.2)),
+    waIn('gaf-okenspridning-d', -14, 0, path('M4 112 L4 66 C14 60 30 64 40 70 C48 76 54 86 56 112 Z', DUNE, C.ink, 1.1), path('M14 64 C24 62 34 66 40 72 L30 74 Z', DUNE2, null), ...range(3).map((r) => line(`M${44 + r * 3} ${86 + r * 8} l0 -5 M${42 + r * 3} ${84 + r * 8} l2 2 l3 -3`, '#a08a3a', 1))), waIn('gaf-okenspridning-a', -10, 0, arrow(30, 50, 62, 50, HL, 3.4), arrow(36, 60, 64, 62, HL, 2.6)), line('M10 40 l6 0 M14 46 l8 0', C.grey, 1.2)),
   'gaf.överbetning': all(bg(HOT), sun(100, 18, 6), path('M4 112 L4 66 C40 62 80 68 116 64 L116 112 Z', '#d7bf86', C.ink, 1.1), ...[[14, 76], [30, 84], [54, 78], [80, 86], [100, 76], [22, 98], [70, 100], [96, 102], [46, 104]].map(([x, y]) => line(`M${x} ${y} l1 -2 M${x! + 3} ${y} l0 -2`, '#9a8a4a', 1)),
-    goat(22, 82, 1.1), goat(44, 90, 1.1, '#5a4a3a'), goat(70, 82, 1.1), goat(92, 92, 1.1, '#8a6a4a'), goat(30, 104, 1.1, '#8a6a4a'), goat(60, 106, 1.1), goat(86, 108, 1.1, '#5a4a3a'), goat(52, 74, 1, '#8a6a4a'),
+    waBob('gaf-overbetning-1', -2, goat(22, 82, 1.1)), waBob('gaf-overbetning-2', 2, goat(44, 90, 1.1, '#5a4a3a')), waBob('gaf-overbetning-3', -2, goat(70, 82, 1.1)), waBob('gaf-overbetning-4', 2, goat(92, 92, 1.1, '#8a6a4a')), waBob('gaf-overbetning-5', -2, goat(30, 104, 1.1, '#8a6a4a')), waBob('gaf-overbetning-6', 2, goat(60, 106, 1.1)), waBob('gaf-overbetning-7', -2, goat(86, 108, 1.1, '#5a4a3a')), waBob('gaf-overbetning-8', 2, goat(52, 74, 1, '#8a6a4a')),
     at(24, 30, 0.48, greyed(rect(-28, -22, 56, 44, SKY, 3, C.ink, 2), path('M-28 22 L-28 0 L28 0 L28 22 Z', GRASS, C.ink, 2), ...range(8).map((i) => line(`M${-24 + i * 7} 4 l0 -8 M${-22 + i * 7} 6 l0 -6`, '#4f8f3a', 2)), goat(4, 14, 1.4)))),
   'gaf.herde': all(bg(), savannaGround(82), acacia(98, 82, 0.8), at(30, 106, 1.6, tiny(0, 0, 1, '#8a4a7a', 'M-3.2 -16 L-6 -10 M3.2 -16 L7 -12'), line('M7 -12 L7 -12', C.ink, 1)), line('M42 110 L44 72', '#7a5a3a', 2.2), path('M44 72 C44 66 50 66 50 70', 'none', '#7a5a3a', 2.2),
     goat(62, 96, 1.2), goat(80, 100, 1.2, '#5a4a3a'), goat(70, 108, 1.2, '#8a6a4a'), goat(94, 108, 1.2), cowB(88, 90, 0.9)),
