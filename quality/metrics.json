@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 36,
-  "B2+ med ett exempel": 1188,
-  "B2+ utan användningsuppgift": 1159,
-  "abstrakt B1 utan förklaring": 62,
-  "avvikande läsning": 1,
-  "beskrivning som bara räknar upp orden": 172,
+  "B2+ förväxlingsord som inte nämns": 11,
+  "B2+ med ett exempel": 37,
+  "B2+ utan användningsuppgift": 12,
+  "abstrakt B1 utan förklaring": 3,
+  "avvikande läsning": 0,
+  "beskrivning som bara räknar upp orden": 4,
   "frågeförklaring citerar text som saknas": 0,
   "glosa med två betydelser": 1,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 24,
+  "ord med animation": 8,
   "ord utan bild": 0,
-  "planerad animation saknas": 14,
-  "poster med flera betydelser": 136,
+  "planerad animation saknas": 0,
+  "poster med flera betydelser": 31,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 237
+  "verb och processord utan animation": 26
  },
  "exceptions": [
   {
@@ -439,6 +439,20 @@
    "reason": "tre R03-A06-moduler återfår standard 2 som försvann vid sammanslagningen av #135",
    "from": 139,
    "to": 136
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "ord med animation",
+   "reason": "B6 lägger till fler betydelser och ord i nämnaren",
+   "from": 24,
+   "to": 8
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 inventerar betydelser enligt SO",
+   "from": 136,
+   "to": 31
   }
  ]
 }
