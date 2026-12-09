@@ -628,3 +628,8 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R05-A05, svenska:** *sällsynt* 'förstärkande' (sällsynt vacker) satt till C1, gränsfall; *miljömål*/*miljökvalitetsmål* förklaras i en användningsnot för *miljömål* eftersom ordförrådsspärren inte tillät det andra ordet i förklaringen
 - **B6 R05-A05, fasta figurer:** Erik (lärare) är Yukis kollega i *Hållbara transporter*; "Aiko har bott i Stockholm i två år" (*Luftföroreningar*) är inte jämfört med andra moduler
 - **Till R01 (`m-sortera-och-slanga-sopor`):** exemplet "Det är en krona i pant på burken." är inaktuellt; panten är två kronor sedan 1 september 2025
+
+- **B6 Världsgeografi (R05-A06), fakta:** ekvidistansen 20 m på fjällkartan i lästexten för *Höjdkurvor* inte bekräftad; Etiopiska höglandet "omkring 1 500–2 500 m", Fish River Canyon och källan för oshiya i Tokyo inte kontrollerade mot källa; Hawaiis bosättning dateras olika (faktaraden säger 750–1 000 år sedan); Tuvalus högsta punkt (4,6 m) inte kontrollerad; "NE, 'världskarta'" och Chamonix 20 000 bestigningar på uppslagsnivå
+- **B6 R05-A06, svenska:** *saltsjön*, *herde* (präst), *amerikan* (bil) bygger på SO ur minnet; *cyklon* saknar den meteorologiska betydelsen "lågtryck" (inte bekräftad i SO)
+- **B6 R05-A06, fasta figurer:** Hiro (*Latitud och longitud*) finns inte i `quality/characters.json`
+- **Till R02 (`m-ben-och-skelettdelar`):** *bäcken* saknar musikbetydelsen (cymbaler)
