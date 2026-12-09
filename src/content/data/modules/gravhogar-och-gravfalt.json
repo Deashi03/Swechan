@@ -1,11 +1,11 @@
 {
  "id": "m.gravhogar-och-gravfalt",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Gravhögar och gravfält",
  "titleJa": "{墳丘|ふんきゅう}と{墳墓群|ふんぼぐん}",
- "descriptionSv": "Gravhögar och gravfält: gravhög, grav, begrava, bronsålder, järnålder, gravfält, röse, kremera, aska, brandgrav, urna, skelett, gravgåva, skeppssättning, bautasten, domarring och gånggrift.",
- "descriptionJa": "{墳丘|ふんきゅう}と{墳墓群|ふんぼぐん}：{墳丘|ふんきゅう}、{墓|はか}、{埋葬|まいそう}する、{青銅器時代|せいどうきじだい}、{鉄器時代|てっきじだい}、{墳墓群|ふんぼぐん}、{積石塚|つみいしづか}、{火葬|かそう}する、{灰|はい}、{火葬墓|かそうぼ}、{骨壺|こつつぼ}、{骨格|こっかく}、{副葬品|ふくそうひん}、{船形列石|ふながたれっせき}、{立石|たていし}、{環状列石|かんじょうれっせき}、{羨道墳|せんどうふん}。",
+ "descriptionSv": "Lär dig känna igen de vanligaste fornlämningarna i det svenska landskapet: gravhögar, rösen, skeppssättningar och domarringar. Du får också veta hur människor förr tog hand om sina döda och vilka gravar som är äldst.",
+ "descriptionJa": "スウェーデンの{景観|けいかん}によく{見|み}られる{遺跡|いせき}、つまり{墳丘|ふんきゅう}、{積石塚|つみいしづか}、{船形列石|ふながたれっせき}、{環状列石|かんじょうれっせき}の{見分|みわ}け{方|かた}を{学|まな}びます。また、{昔|むかし}の{人々|ひとびと}が{死者|ししゃ}をどう{葬|ほうむ}ったか、どの{墓|はか}が{一番|いちばん}{古|ふる}いかもわかります。",
  "categoryId": "R04-A05-T02",
  "tags": [
   "historia",
@@ -117,7 +117,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "cause",
-    "promptSv": "Varför kunde man se röset på långt håll från havet?",
+    "promptSv": "Varför syns röset på långt håll från havet?",
     "options": [
      "Det är målat i röda färger",
      "Det ligger högt uppe på berget",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "De flesta av Sveriges gravfält är från järnåldern; rösen av sten från bronsåldern ligger ofta på höjder nära kusten (Riksantikvarieämbetet, raa.se, ”Fornlämningar”; Nationalencyklopedin, ”röse”).",
-   "Brandgravar dominerade i Norden under bronsåldern och stora delar av järnåldern (Nationalencyklopedin, ”brandgrav”).",
-   "Gånggrifter byggdes under yngre stenåldern för omkring 5 000 år sedan; i Sverige finns de flesta i Västergötland (Falbygden) och Skåne (Nationalencyklopedin, ”gånggrift”).",
-   "Domarringar är järnåldersgravar av resta stenar i ring, ofta 7 eller 9 stenar; namnet bygger på en folklig tro om tingsplatser (Nationalencyklopedin, ”domarring”).",
-   "Ale stenar i Skåne är en skeppssättning som är omkring 67 meter lång (Riksantikvarieämbetet, raa.se). I texten: ”nästan sjuttio meter”."
+   {
+    "text": "De flesta av Sveriges gravfält är från järnåldern. Rösen av sten från bronsåldern ligger ofta på höjder nära kusten.",
+    "source": "Riksantikvarieämbetet, ”Fornlämningar”; Nationalencyklopedin, ”röse”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Brandgravar dominerade i Norden under yngre bronsåldern och stora delar av järnåldern.",
+    "source": "Nationalencyklopedin, ”brandgrav”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Gånggrifter byggdes under yngre stenåldern för omkring 5 000 år sedan. I Sverige finns de flesta i Västergötland (Falbygden) och Skåne.",
+    "source": "Nationalencyklopedin, ”gånggrift”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Domarringar är järnåldersgravar av resta stenar i ring, ofta 7 eller 9 stenar. Namnet bygger på en folklig tro om tingsplatser.",
+    "source": "Nationalencyklopedin, ”domarring”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ale stenar i Skåne är en skeppssättning som är omkring 67 meter lång.",
+    "source": "Riksantikvarieämbetet, ”Ale stenar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vad tycker du om att museer visar skelett och gravgåvor?",
    "Hur tar man farväl av de döda i din familj?"
   ]
- }
+ },
+ "standard": 2
 }

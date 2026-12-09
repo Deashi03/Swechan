@@ -6,7 +6,7 @@
  * life is a glowing core or a thought cloud, the soul a pale light, the body solid colour. Digits, ?, = and ! only;
  * no words, no letters and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, cat, cloud, dog, heart } from './people';
 import { P as F, type Mood, greyed, sepia } from './blindFix';
@@ -263,7 +263,7 @@ export const CONSCIOUSNESS_MOTIFS: Record<string, Svg> = {
   'medv.ögonblick': all(bg(), at(40, 30, 1, circle(0, 4, 18, C.white, C.ink, 1.6), rect(-3, -18, 6, 5, C.ink, 1, null), line('M0 4 L0 -8', HL, 2.2), circle(0, 4, 1.6, C.ink, null)), rays(40, 34, 22, 27, 10, GOLD, 1.4),
     ellipse(80, 100, 26, 5, SEA, C.ink, 1.2), drop(80, 74, 1.4), ...[[66, 86], [94, 86], [72, 78], [88, 78]].map(([x, y]) => drop(x!, y!, 0.6)), ground),
   /** leva i nuet: she sits calmly in the sun with a cup; the clock of the past and the calendar of the future are grey. */
-  'medv.leva-i-nuet': all(bg(DAY), sunS(60, 18, 7), rect(40, 86, 40, 6, WOOD, 2, C.ink, 1.4), fig(60, C.green, 'calm', { h: 0.86, hairStyle: 'long' }), reach(60, 0.86, 1, 70, 76),
+  'medv.leva-i-nuet': all(bg(DAY), waPulse('medv-leva-i-nuet', sunS(60, 18, 7)), rect(40, 86, 40, 6, WOOD, 2, C.ink, 1.4), fig(60, C.green, 'calm', { h: 0.86, hairStyle: 'long' }), reach(60, 0.86, 1, 70, 76),
     path('M68 70 L78 70 L77 80 C77 82 69 82 69 80 Z', C.white, C.ink, 1.2), line('M72 66 C70 62 74 60 72 56', GREY, 1),
     greyed(clock(18, 40, 10, 3, 0), at(102, 40, 1, rect(-10, -10, 20, 20, C.white, 1, C.ink, 1.2), line('M-10 -5 L10 -5', C.red, 2.4))), ground),
   /** tidsupplevelse: for the bored man the clock stretches long; for the laughing woman time flies (small fast clock). */
@@ -271,17 +271,17 @@ export const CONSCIOUSNESS_MOTIFS: Record<string, Svg> = {
     fig(90, C.orange, 'laugh', { h: 0.84, hairStyle: 'long' }), clock(90, 18, 8, 4, 50), speed(100, 12, 3, 10, HL), line('M58 10 L58 110', C.grey2, 1.4, '3 3'), ground),
   /** blicka framåt: on the hill she looks towards the sunrise on the horizon. */
   'medv.blicka-framåt': all(bg('#fde3c8'), circle(104, 80, 14, '#f59f5a', null), rays(104, 80, 17, 24, 8, GOLD, 1.4), path('M4 112 L4 90 C24 80 40 82 56 90 L116 92 L116 112 Z', GRASS, C.ink, 1.2),
-    fig(32, '#3f6fb5', 'smile', { h: 0.72 }), arrow(46, 50, 84, 62, HL, 2.2)),
+    fig(32, '#3f6fb5', 'smile', { h: 0.72 }), waIn('medv-blicka-framåt', -12, -4, arrow(46, 50, 84, 62, HL, 2.2))),
   /** mogna (människa): from a restless child to a calm, wiser adult with a book and a lit bulb. */
   'medv.mogna.2': all(bg(), fig(16, C.yellow, 'angry', { h: 0.44 }), arrow(26, 92, 36, 92, HL, 1.6), fig(50, C.green, 'smile', { h: 0.66 }), arrow(62, 88, 72, 88, HL, 1.6),
-    fig(92, '#3f6fb5', 'calm', { h: 0.94 }), cbook(98, 82, 0.5, ROBE), bulb(92, 14, 0.8), ground),
+    waIn('medv-mogna2', -14, 0, fig(92, '#3f6fb5', 'calm', { h: 0.94 }), cbook(98, 82, 0.5, ROBE)), waPulse('medv-mogna2-bulb', bulb(92, 14, 0.8)), ground),
 
   // ── 2247 Artificiellt medvetande ──
   /** datorprogram: a screen full of indented, coloured lines of code. */
   'medv.datorprogram': all(bg(), screen(20, 20, 80, 56, code(28, 28, 7, 60)), ground),
   /** programmera: he types on a laptop and lines of code appear on the screen. */
   'medv.programmera': all(bg(), rect(50, 86, 66, 5, C.tan, 1, C.ink, 1.4), fig(28, '#3f6fb5', 'calm', { h: 0.86 }), reach(28, 0.86, 1, 64, 82),
-    path('M60 86 L104 86 L100 82 L64 82 Z', C.dark, C.ink, 1.2), rect(66, 48, 36, 34, C.dark, 3, C.ink, 1.4), rect(69, 51, 30, 28, SCREEN, 1, null), code(71, 54, 4, 26), ground),
+    path('M60 86 L104 86 L100 82 L64 82 Z', C.dark, C.ink, 1.2), rect(66, 48, 36, 34, C.dark, 3, C.ink, 1.4), rect(69, 51, 30, 28, SCREEN, 1, null), waPulse('medv-programmera', code(71, 54, 4, 26)), ground),
   /** beräkning: numbers go into the computer chip and a result comes out. */
   'medv.beräkning': all(bg(), T(26, 36, '2', 14, C.navy), T(26, 60, '3', 14, C.navy), T(26, 84, '5', 14, C.navy), arrow(36, 54, 46, 54, HL, 2), chip(64, 54, 1.2), arrow(84, 54, 94, 54, HL, 2), T(104, 60, '30', 14, OK), gear(64, 92, 6, GOLD), ground),
   /** artificiell: a factory makes a plastic tree with bolts and a plug; the grey real tree grows from the ground in the sun. */
@@ -305,11 +305,11 @@ export const CONSCIOUSNESS_MOTIFS: Record<string, Svg> = {
   'medv.språkmodell': all(bg(), cbook(20, 90, 0.8, C.red), cbook(26, 70, 0.8, SEA), cbook(18, 50, 0.8, OK), arrow(34, 66, 46, 66, HL, 2), chip(62, 66, 1),
     rect(80, 24, 34, 24, C.white, 6, C.ink, 1.4), path('M86 48 L84 56 L94 48 Z', C.white, C.ink, 1.2), chatLines(85, 31, 24, 3), arrow(70, 50, 82, 44, HL, 1.8), ground),
   /** simulera: the storm rages only on the screen – the woman in front of it stays dry. */
-  'medv.simulera': all(bg(), screen(40, 14, 70, 50, all(cloud(64, 30, 0.9, '#5a6070'), cloud(88, 26, 0.8, '#5a6070'), line('M54 42 l-3 8 M64 44 l-3 8 M74 42 l-3 8 M84 44 l-3 8 M94 42 l-3 8', SEA, 1.6), path('M86 34 L82 44 L86 44 L83 52', 'none', C.yellow, 1.6))),
+  'medv.simulera': all(bg(), screen(40, 14, 70, 50, all(cloud(64, 30, 0.9, '#5a6070'), cloud(88, 26, 0.8, '#5a6070'), waIn('medv-simulera', 2, -6, line('M54 42 l-3 8 M64 44 l-3 8 M74 42 l-3 8 M84 44 l-3 8 M94 42 l-3 8', SEA, 1.6)), path('M86 34 L82 44 L86 44 L83 52', 'none', C.yellow, 1.6))),
     fig(22, C.orange, 'smile', { h: 0.82, hairStyle: 'long' }), sunS(20, 18, 5), ground),
   /** efterlikna: the child copies the teacher exactly – same pose, arms up on the same side; a dashed line and an arrow from original to copy. */
   'medv.efterlikna': all(bg(), fig(32, C.purple, 'smile', { h: 0.94, hairStyle: 'long' }), reach(32, 0.94, -1, 12, 30), reach(32, 0.94, 1, 52, 72),
-    fig(88, C.yellow, 'laugh', { h: 0.6 }), reach(88, 0.6, -1, 74, 50), reach(88, 0.6, 1, 100, 86),
+    waIn('medv-efterlikna', 10, 0, fig(88, C.yellow, 'laugh', { h: 0.6 }), reach(88, 0.6, -1, 74, 50), reach(88, 0.6, 1, 100, 86)),
     arrow(40, 16, 72, 40, HL, 2), line('M12 30 L74 50', GREY, 1, '2 3'), ground),
   /** turingtest: a man chats on a screen; behind the wall are a human and a robot – which one answers? */
   'medv.turingtest': all(bg(), fig(20, '#3f6fb5', 'calm', { h: 0.8 }), qm(20, 18, 16, HL), screen(36, 50, 22, 18, chatLines(39, 54, 16, 3)), rect(66, 20, 6, 92, WOOD, 1, C.ink, 1.4),

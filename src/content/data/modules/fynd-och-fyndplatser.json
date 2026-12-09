@@ -1,11 +1,11 @@
 {
  "id": "m.fynd-och-fyndplatser",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-09",
  "titleSv": "Fynd och fyndplatser",
  "titleJa": "{遺物|いぶつ}と{出土地|しゅつどち}",
- "descriptionSv": "Fynd och fyndplatser: fynd, fyndplats, artefakt, fornfynd, lösfynd, skattfynd, åker, av en slump, påträffa, metalldetektor, bevarad, fragment, fragmentarisk, kulturmiljölagen, lämna in, lösa in och hittelön.",
- "descriptionJa": "{遺物|いぶつ}と{出土地|しゅつどち}：{発見|はっけん}{物|ぶつ}、{出土地|しゅつどち}、{人工物|じんこうぶつ}、{埋蔵|まいぞう}{文化財|ぶんかざい}、{単独|たんどく}{出土|しゅつど}{品|ひん}、{埋蔵|まいぞう}{宝物|ほうもつ}、{畑|はたけ}、{偶然|ぐうぜん}に、{思|おも}いがけず{見|み}つける、{金属|きんぞく}{探知機|たんちき}、{保存|ほぞん}された、{断片|だんぺん}、{断片的|だんぺんてき}な、{文化環境法|ぶんかかんきょうほう}、{提出|ていしゅつ}する、{買|か}い{取|と}る、{報労金|ほうろうきん}。",
+ "descriptionSv": "Lär dig vad du ska göra om du hittar något gammalt: vad ett fornfynd är, varför fyndplatsen är så viktig, vad kulturmiljölagen säger och när staten löser in ett fynd och betalar hittelön.",
+ "descriptionJa": "{古|ふる}い{物|もの}を{見|み}つけたらどうすればよいかを{学|まな}びます。{埋蔵|まいぞう}{文化財|ぶんかざい}とは{何|なに}か、なぜ{出土地|しゅつどち}がそれほど{大切|たいせつ}なのか、{文化環境法|ぶんかかんきょうほう}に{何|なに}が{書|か}かれているか、そして{国|くに}がいつ{発見|はっけん}{物|ぶつ}を{買|か}い{取|と}り、{報労金|ほうろうきん}を{払|はら}うのかを{学|まな}びます。",
  "categoryId": "R04-A05-T01",
  "tags": [
   "arkeologi",
@@ -92,7 +92,7 @@
   "titleSv": "Skatten på åkern",
   "paragraphs": [
    "En vårdag gick bonden Per över sin åker. Av en slump såg han något som lyste i jorden. Det var ett gammalt mynt av silver.",
-   "Per visste att man inte får behålla ett fornfynd. Enligt kulturmiljölagen ska man anmäla det. Han skrev upp exakt var han hade hittat myntet och lämnade in det till länsstyrelsen samma dag.",
+   "Per visste att han inte bara kunde ta hem myntet. Enligt kulturmiljölagen ska man anmäla ett fornfynd av silver. Han skrev upp exakt var han hade hittat myntet och lämnade in det till länsstyrelsen samma dag.",
    "Snart kom arkeologer till fyndplatsen. De använde en metalldetektor och påträffade fler mynt, ett smycke och några fragment av en kruka. Det var ett skattfynd: någon hade grävt ner sina pengar för över tusen år sedan.",
    "Mynten var väl bevarade, men krukan var fragmentarisk. Bara en tredjedel av den fanns kvar. – Det spelar ingen roll, sa Karin. Det viktiga är att vi vet hur allt låg.",
    "Hon förklarade att ett lösfynd, alltså ett föremål som ingen vet var det kommer ifrån, säger mycket mindre. – En artefakt utan sin plats är som ett ord utan mening. Senare bestämde staten att lösa in fyndet, och Per fick hittelön."
@@ -163,10 +163,36 @@
    }
   ],
   "factSources": [
-   "Enligt kulturmiljölagen (2 kap.) ska den som hittar ett fornfynd anmäla det till länsstyrelsen eller polisen. Fornfynd som hör till en fornlämning tillfaller staten; vissa andra fornfynd, till exempel föremål av guld, silver eller koppar, ska erbjudas staten för inlösen, och upphittaren får då hittelön (Riksantikvarieämbetet, ”Fornfynd och hittelön”).",
-   "Att använda metallsökare kräver i regel tillstånd från länsstyrelsen (kulturmiljölagen, 2 kap.). Kulturmiljölagen hette före 2014 kulturminneslagen.",
-   "Gotland är känt för sina många silverskatter från vikingatiden (Nationalencyklopedin, ”silverskatt”, ”Gotland”).",
-   "Per, Karin och fyndet är en påhittad scen."
+   {
+    "text": "Enligt kulturmiljölagen ska den som hittar ett fornfynd som hör till en fornlämning, eller som innehåller till exempel guld, silver eller koppar, anmäla det till länsstyrelsen eller polisen.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.; Riksantikvarieämbetet, ”Fornfynd och hittelön”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fornfynd som hör till en fornlämning tillfaller staten. Vissa andra fornfynd, till exempel föremål av guld, silver eller koppar, ska erbjudas staten för inlösen. Staten betalar då normalt hittelön till upphittaren.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.; Riksantikvarieämbetet, ”Fornfynd och hittelön”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Att använda metallsökare kräver i regel tillstånd från länsstyrelsen.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kulturmiljölagen hette kulturminneslagen fram till 2014.",
+    "source": "SFS 2013:548; Riksantikvarieämbetet, ”Kulturmiljölagen”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Gotland är känt för sina många silverskatter från vikingatiden.",
+    "source": "Nationalencyklopedin, ”silverskatt”, ”Gotland”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +203,6 @@
    "Varför är fyndplatsen så viktig för arkeologer?",
    "Hur är lagen om fornfynd i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }

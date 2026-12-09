@@ -11,7 +11,7 @@
  * the word names is ringed or outlined in orange; a grey copy stands beside it where a contrast helps.
  * Digits only; no words, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, cloud } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -233,7 +233,7 @@ export const RELIGION_BASICS_MOTIFS: Record<string, Svg> = {
     arrow(36, 54, 44, 54, HL, 1.8), arrow(74, 54, 82, 54, HL, 1.8), path('M100 100 C100 110 20 110 20 100', 'none', HL, 1.8), path('M16 96 L20 101 L24 96', 'none', HL, 1.8)),
   'relb.ceremoni': all(ground, at(60, 112, 1, path('M-26 0 L-26 -50 C-26 -76 26 -76 26 -50 L26 0', 'none', '#c9a46a', 4), flower(-26, -50, 1.2), flower(26, -50, 1.2, C.yellow), flower(0, -74, 1.2)),
     priest(60, 0.82), fig(42, C.white, 'smile', { h: 0.72, hairStyle: 'long', bottom: C.white }), fig(78, C.navy, 'smile', { h: 0.76 }), ...[0, 1, 2].map((i) => bust(12, 76 + i * 14, [C.orange, C.green, C.sky][i]!, 0.8)), ...[0, 1, 2].map((i) => bust(108, 76 + i * 14, [C.pink, C.yellow, C.mint][i]!, 0.8))),
-  'relb.förrätta': all(ground, priest(60, 0.95, 'smile', all(rect(-10, -36, 20, 14, '#7a2f2a', 1, C.ink, 1), lines(-8, -32, 16, 2, 4))), reach(60, 0.95, -1, 52, 70, ROBE), reach(60, 0.95, 1, 68, 70, ROBE), ring(60, 50, 22),
+  'relb.förrätta': all(ground, priest(60, 0.95, 'smile', all(rect(-10, -36, 20, 14, '#7a2f2a', 1, C.ink, 1), lines(-8, -32, 16, 2, 4))), reach(60, 0.95, -1, 52, 70, ROBE), waPulse('relb-förrätta', reach(60, 0.95, 1, 68, 70, ROBE)), ring(60, 50, 22),
     fig(22, C.white, 'smile', { h: 0.72, hairStyle: 'long', bottom: C.white }), fig(98, C.navy, 'smile', { h: 0.76 })),
   'relb.rituell': all(ground, robeW(40, 1, 'calm', { top: '#f6efe2' }), on(40, 1, path('M-14 -42 L-4 -42 L-4 2 L-14 2 Z', RED, C.ink, 1), path('M4 -42 L14 -42 L14 2 L4 2 Z', RED, C.ink, 1), ...[-34, -22, -10].map((y) => all(circle(-9, y, 2, GOLD, null), circle(9, y, 2, GOLD, null))), path('M-8 -64 L0 -76 L8 -64 Z', GOLD, C.ink, 1)), ring(40, 74, 30),
     greyed(fig(96, C.grey, 'smile', { h: 0.9 }))),
@@ -245,21 +245,21 @@ export const RELIGION_BASICS_MOTIFS: Record<string, Svg> = {
     smokeC(48, 56, 1.3), smokeC(60, 52, 1.5), smokeC(72, 56, 1.3)),
   'relb.rening': all(ground, at(40, 112, 1, rect(-26, -30, 52, 30, STONE, 3, C.ink, 1.5), ellipse(0, -30, 26, 5, '#8cc7e8', C.ink, 1.3)), line('M60 24 L44 46', WOOD, 2.4), path('M38 44 L50 44 L48 54 L40 54 Z', WOOD, C.ink, 1.2), line('M44 56 L44 66 M40 58 L40 66 M48 58 L48 64', '#5aa7d6', 1.6),
     fig(86, C.sky, 'smile', { h: 0.95 }), reach(86, 0.95, -1, 46, 70, C.sky), reach(86, 0.95, 1, 54, 74, C.sky), sparkle(30, 66, 3, '#5aa7d6')),
-  'relb.välsigna': all(ground, priest(36, 1, 'calm'), reach(36, 1, 1, 70, 52, ROBE), path('M66 52 L70 44 L74 52 Z', C.skin, C.ink, 1), kneel(80, 0.8, C.sky, { flip: true, pray: true }), sparkle(76, 38, 4), sparkle(88, 34, 3), sparkle(68, 30, 3), ring(72, 48, 14)),
+  'relb.välsigna': all(ground, priest(36, 1, 'calm'), reach(36, 1, 1, 70, 52, ROBE), path('M66 52 L70 44 L74 52 Z', C.skin, C.ink, 1), kneel(80, 0.8, C.sky, { flip: true, pray: true }), waPulse('relb-välsigna', sparkle(76, 38, 4), sparkle(88, 34, 3), sparkle(68, 30, 3)), ring(72, 48, 14)),
   'relb.välsignelse': all(ground, path('M30 20 L90 20 L100 96 L20 96 Z', GLOW, null), divine(60, 22, 0.8), ...[[40, 50], [60, 44], [80, 50], [48, 70], [72, 68]].map(([x, y]) => sparkle(x!, y!, 4)), fig(48, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }), fig(72, C.green, 'smile', { h: 0.66 })),
   'relb.procession': all(ground, ...[0, 1, 2, 3, 4].map((i) => all(fig(14 + i * 23, i === 2 ? WHITE : [C.orange, C.sky, WHITE, C.green, C.pink][i]!, 'calm', { h: 0.6, bottom: i === 2 ? WHITE : undefined }), candle(f1(22 + i * 23), 82, 0.7))),
     lo('M50 74 L50 30', WOOD, 2), path('M50 30 L70 34 L50 40 Z', GOLD, C.ink, 1), arrow(84, 24, 112, 24, HL, 2.6)),
   'relb.övergångsrit': all(ground, fig(14, C.pink, 'smile', { h: 0.38 }), fig(40, C.sky, 'smile', { h: 0.62 }), fig(70, C.green, 'smile', { h: 0.92 }), fig(102, '#8a7a6a', 'smile', { h: 0.88, hair: '#d0d0d0' }),
     ...[27, 55, 86].map((x) => all(path(`M${x - 6} 112 L${x - 6} 40 C${x - 6} 30 ${x + 6} 30 ${x + 6} 40 L${x + 6} 112`, 'none', GOLD, 2.2), sparkle(x, 26, 3))), arrow(10, 16, 110, 16, HL, 2.4)),
   // ── Bön och meditation ───────────────────────────────────────────
-  'relb.be': all(ground, kneel(52, 1.1, C.green, { pray: true, eyes: 'closed' }), divine(92, 24, 0.7), path('M74 44 C80 40 82 36 84 34', 'none', GOLD, 1.4, )),
+  'relb.be': all(ground, kneel(52, 1.1, C.green, { pray: true, eyes: 'closed' }), divine(92, 24, 0.7), waPulse('relb-be', path('M74 44 C80 40 82 36 84 34', 'none', GOLD, 1.4, ))),
   'relb.bön': all(ground, fig(26, C.green, 'calm', { h: 0.9 }), at(44, 70, 1, rect(-10, -14, 20, 26, PAGE, 2, C.ink, 1.2), path('M-3 -4 L0 -11 L3 -4 Z', C.skin, C.ink, 0.8), lines(-7, 0, 14, 3, 3.6)), reach(26, 0.9, 1, 36, 74, C.green),
     line('M54 60 C64 50 70 40 78 30', GOLD, 1.4, '3 3'), dashBox(64, 10, 50, 46), at(89, 24, 1, path('M-4 6 L0 -6 L4 6 Z', C.skin, C.ink, 1)), lines(70, 36, 38, 3, 5, '#b08a20')),
   'relb.tillbe': all(ground, glow(60, 24, 13), ...[0, 1, 2].map((i) => {
     const x = 22 + i * 38; return all(fig(x, [C.green, C.orange, C.sky][i]!, 'laugh', { h: 0.62 }), reach(x, 0.62, -1, x - 10, 50, [C.green, C.orange, C.sky][i]!), reach(x, 0.62, 1, x + 10, 50, [C.green, C.orange, C.sky][i]!),
       at(x + 8, 40, 0.5, path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1)), at(x - 10, 38, 0.8, line('M0 4 L0 -6 L5 -7', C.navy, 1.4), circle(-1.4, 4, 1.8, C.navy, null))); })),
-  'relb.knäböja': all(ground, kneel(40, 1.05, C.orange, { pray: false }), ring(40, 98, 18), greyed(fig(96, C.grey, 'smile', { h: 0.9 }))),
-  'relb.knäppa-händerna': all(at(42, 66, 1.05, lo('M-26 40 L-8 6', C.sky, 9), lo('M26 40 L8 6', C.sky, 9), path('M-8 8 C-10 -6 -6 -20 0 -24 C6 -20 10 -6 8 8 Z', C.skin, C.ink, 1.4), line('M0 -22 L0 6', C.ink, 1), line('M-6 -2 L6 -6 M-6 -8 L6 -12 M-6 4 L6 0', C.skin2, 1)), ring(42, 58, 20),
+  'relb.knäböja': all(ground, waIn('relb-knäböja', 0, -8, kneel(40, 1.05, C.orange, { pray: false })), ring(40, 98, 18), greyed(fig(96, C.grey, 'smile', { h: 0.9 }))),
+  'relb.knäppa-händerna': all(at(42, 66, 1.05, lo('M-26 40 L-8 6', C.sky, 9), lo('M26 40 L8 6', C.sky, 9), waBob('relb-knäppa-händerna', 2, path('M-8 8 C-10 -6 -6 -20 0 -24 C6 -20 10 -6 8 8 Z', C.skin, C.ink, 1.4)), line('M0 -22 L0 6', C.ink, 1), line('M-6 -2 L6 -6 M-6 -8 L6 -12 M-6 4 L6 0', C.skin2, 1)), ring(42, 58, 20),
     greyed(at(96, 70, 0.9, path('M-16 0 C-18 -10 -14 -20 -8 -20 L-6 4 Z', C.skin, C.ink, 1.2), path('M16 0 C18 -10 14 -20 8 -20 L6 4 Z', C.skin, C.ink, 1.2)))),
   'relb.andakt': all(ground, rect(4, 4, 112, 108, '#efe6d2', 14, null), ground, candle(60, 70, 1.4), lectern(60, 112, 0.7), ...[0, 1, 2, 3].map((i) => bust(22 + i * 25 - (i > 1 ? 0 : 0), 96, [C.orange, C.green, C.sky, C.pink][i]!, 1)), sparkle(38, 44, 3), sparkle(84, 44, 3)),
   'relb.radband': all(at(60, 56, 1, beads(0, 0, 26, 20, 18, '#8a4a2a', 3.2), line('M0 20 L0 38', '#5a3a1a', 1.6), circle(0, 30, 3.4, '#8a4a2a', C.ink, 1), path('M-4 40 L4 40 L0 48 Z', '#5a3a1a', null)),

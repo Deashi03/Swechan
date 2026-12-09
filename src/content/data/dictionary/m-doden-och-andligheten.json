@@ -65,7 +65,15 @@
       {
        "sv": "Alla människor är dödliga.",
        "ja": "すべての{人間|にんげん}はいつかは{死|し}にます。"
+      },
+      {
+       "sv": "Människan är dödlig, och hon vet om det.",
+       "ja": "{人間|にんげん}はいつか{死|し}ぬ{存在|そんざい}で、そのことを{知|し}っています。"
       }
+     ],
+     "collocations": [
+      "alla är dödliga",
+      "dödliga människor"
      ],
      "labelSv": "som måste dö",
      "explanation": {
@@ -151,11 +159,20 @@
       {
        "sv": "I sagan vill kungen bli odödlig.",
        "ja": "その{物語|ものがたり}の{中|なか}で、{王|おう}は{不死|ふし}になりたがっています。"
+      },
+      {
+       "sv": "Många myter handlar om odödliga gudar.",
+       "ja": "{多|おお}くの{神話|しんわ}は{不死|ふし}の{神々|かみがみ}についての{物語|ものがたり}です。"
       }
      ],
+     "labelSv": "som aldrig dör",
+     "collocations": [
+      "bli odödlig",
+      "en odödlig själ"
+     ],
      "explanation": {
-      "sv": "Odödlig betyder att man aldrig dör. Man använder det också i bildlig betydelse om något som aldrig glöms, till exempel odödlig musik eller en odödlig replik i en film.",
-      "ja": "「odödlig」は{決|けっ}して{死|し}なないことです。「{不朽|ふきゅう}の{音楽|おんがく}」「{映画|えいが}の{名|めい}セリフ」のように、{決|けっ}して{忘|わす}れられないものにも{比喩的|ひゆてき}に{使|つか}います。"
+      "sv": "Odödlig betyder att man aldrig dör. I många myter och religioner är gudarna odödliga, men människorna dödliga.",
+      "ja": "「odödlig」は、{決|けっ}して{死|し}なないという{意味|いみ}です。{多|おお}くの{神話|しんわ}や{宗教|しゅうきょう}では、{神々|かみがみ}は{不死|ふし}ですが、{人間|にんげん}はいつか{死|し}にます。"
      },
      "tags": [
       "filosofi",
@@ -165,8 +182,34 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.odödlig.2",
+     "ja": "{不朽|ふきゅう}の、{不滅|ふめつ}の",
+     "defSv": "Som människor aldrig glömmer.",
+     "defJa": "{人々|ひとびと}にいつまでも{忘|わす}れられない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det är en odödlig sång.",
+       "ja": "それは{不朽|ふきゅう}の{名曲|めいきょく}です。"
+      }
+     ],
+     "labelSv": "aldrig glömd",
+     "level": "B2",
+     "tags": [
+      "vardag"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03",
+    "coreSense": "s.odödlig.1"
+   }
   },
   {
    "id": "e.ändlig",
@@ -191,11 +234,19 @@
       {
        "sv": "Livet är ändligt.",
        "ja": "{人生|じんせい}には{限|かぎ}りがあります。"
+      },
+      {
+       "sv": "Allt på jorden är ändligt.",
+       "ja": "この{世|よ}のものにはすべて{限|かぎ}りがあります。"
       }
      ],
+     "collocations": [
+      "ändliga resurser",
+      "ett ändligt liv"
+     ],
      "explanation": {
-      "sv": "Ändlig är motsatsen till oändlig. Man säger att livet och tiden är ändliga, eller att det vi har på jorden är ändligt. Ordet låter lite formellt och används ofta i filosofi och i samtal om miljö.",
-      "ja": "「ändlig」は「oändlig（{無限|むげん}の）」の{反対|はんたい}です。{人生|じんせい}や{時間|じかん}、{地球|ちきゅう}の{資源|しげん}が{有限|ゆうげん}だと{言|い}うときに{使|つか}います。{少|すこ}しあらたまった{言葉|ことば}で、{哲学|てつがく}や{環境|かんきょう}の{話題|わだい}でよく{使|つか}われます。"
+      "sv": "Ändlig är motsatsen till oändlig. Man säger att livet och tiden är ändliga, eller att det vi har på jorden är ändligt. Substantivet är ändlighet. Ordet låter lite formellt och används ofta i filosofi och i samtal om miljö.",
+      "ja": "「ändlig」は「oändlig（{無限|むげん}の）」の{反対|はんたい}です。{人生|じんせい}や{時間|じかん}には{限|かぎ}りがある、{地球|ちきゅう}にあるものには{限|かぎ}りがある、と{言|い}うときに{使|つか}います。{名詞|めいし}は「ändlighet（{有限性|ゆうげんせい}）」です。{少|すこ}しかたい{言葉|ことば}で、{哲学|てつがく}や{環境|かんきょう}の{話|はなし}でよく{使|つか}われます。"
      },
      "tags": [
       "filosofi",
@@ -206,7 +257,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ändlighet",
@@ -232,7 +287,15 @@
       {
        "sv": "Många tänker på sin egen ändlighet när de blir äldre.",
        "ja": "{年|とし}を{取|と}ると、{自分|じぶん}の{命|いのち}に{限|かぎ}りがあることを{考|かんが}える{人|ひと}が{多|おお}いです。"
+      },
+      {
+       "sv": "Heidegger skrev om människans ändlighet.",
+       "ja": "ハイデガーは{人間|にんげん}の{有限性|ゆうげんせい}について{書|か}きました。"
       }
+     ],
+     "collocations": [
+      "sin egen ändlighet",
+      "människans ändlighet"
      ],
      "explanation": {
       "sv": "Ändlighet är substantivet till ändlig. Att tänka på sin ändlighet betyder att tänka på att man själv en gång ska dö. Ordet är formellt och vanligt i filosofi och religion.",
@@ -247,7 +310,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förgänglighet",
@@ -273,7 +340,15 @@
       {
        "sv": "Blommorna på körsbärsträden påminner oss om livets förgänglighet.",
        "ja": "{桜|さくら}の{花|はな}は{命|いのち}のはかなさを{思|おも}い{出|だ}させます。"
+      },
+      {
+       "sv": "Hösten får många att tänka på förgänglighet.",
+       "ja": "{秋|あき}になると、{多|おお}くの{人|ひと}がはかなさについて{考|かんが}えます。"
       }
+     ],
+     "collocations": [
+      "livets förgänglighet",
+      "en känsla av förgänglighet"
      ],
      "explanation": {
       "sv": "Förgänglighet är substantivet till förgänglig. Det handlar om att ingenting varar för evigt: blommor dör, människor blir gamla och hus faller. Tanken finns i många kulturer, till exempel i den japanska känslan för körsbärsträdens blommor.",
@@ -288,7 +363,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dödsångest",
@@ -314,7 +393,15 @@
       {
        "sv": "Efter olyckan fick han svår dödsångest.",
        "ja": "{事故|じこ}のあと、{彼|かれ}はひどい{死|し}の{不安|ふあん}に{苦|くる}しむようになりました。"
+      },
+      {
+       "sv": "Epikuros ville hjälpa människor mot dödsångest.",
+       "ja": "エピクロスは、{死|し}の{不安|ふあん}から{人々|ひとびと}を{助|たす}けたいと{考|かんが}えました。"
       }
+     ],
+     "collocations": [
+      "lida av dödsångest",
+      "känna dödsångest"
      ],
      "explanation": {
       "sv": "Dödsångest är en stark oro eller rädsla för döden, ens egen eller någon annans. Den kan komma efter en sjukdom eller olycka, men också utan någon tydlig orsak. Man kan prata med en psykolog om dödsångest.",
@@ -329,7 +416,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.livet-efter-döden",
@@ -352,6 +443,10 @@
        "ja": "{多|おお}くの{宗教|しゅうきょう}が{死後|しご}の{世界|せかい}について{何|なに}かを{語|かた}っています。"
       }
      ],
+     "explanation": {
+      "sv": "Livet efter döden är ett liv som många tror kommer efter att kroppen har dött. Olika religioner har olika tankar om det. Andra tror att döden är slutet.",
+      "ja": "「livet efter döden」は、{体|からだ}が{死|し}んだ{後|あと}に{来|く}ると{多|おお}くの{人|ひと}が{信|しん}じている{生|せい}のことです。{宗教|しゅうきょう}によって{考|かんが}え{方|かた}は{違|ちが}います。{死|し}がすべての{終|お}わりだと{考|かんが}える{人|ひと}もいます。"
+     },
      "tags": [
       "filosofi",
       "livsfrågor",
@@ -361,7 +456,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.dödsbädd",
@@ -387,7 +486,15 @@
       {
        "sv": "På sin dödsbädd ville hon träffa hela familjen.",
        "ja": "{死|し}の{床|とこ}で、{彼女|かのじょ}は{家族|かぞく}{全員|ぜんいん}に{会|あ}いたがりました。"
+      },
+      {
+       "sv": "Han låg på sin dödsbädd i flera dagar.",
+       "ja": "{彼|かれ}は{何日|なんにち}も{死|し}の{床|とこ}についていました。"
       }
+     ],
+     "collocations": [
+      "på sin dödsbädd",
+      "ligga på dödsbädden"
      ],
      "explanation": {
       "sv": "Dödsbädd används nästan alltid i uttrycket på sin dödsbädd. Det beskriver de sista timmarna eller dagarna i någons liv, när man ofta säger viktiga saker till sina närmaste.",
@@ -402,7 +509,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.efterlämna",
@@ -429,7 +540,15 @@
       {
        "sv": "Han efterlämnar fru och två barn.",
        "ja": "{彼|かれ}は{妻|つま}と{二人|ふたり}の{子|こ}どもを{残|のこ}して{亡|な}くなりました。"
+      },
+      {
+       "sv": "Hon efterlämnade ett långt brev till sina barn.",
+       "ja": "{彼女|かのじょ}は{子|こ}どもたちに{長|なが}い{手紙|てがみ}を{残|のこ}しました。"
       }
+     ],
+     "collocations": [
+      "efterlämna fru och barn",
+      "efterlämna ett brev"
      ],
      "explanation": {
       "sv": "Efterlämna är ett formellt ord som ofta står i dödsannonser och nyheter: Hon efterlämnar make och barnbarn. Man kan också efterlämna saker, som brev, skulder eller ett stort konstverk.",
@@ -448,7 +567,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.eftervärlden",
@@ -474,7 +597,15 @@
       {
        "sv": "Hans böcker lever kvar för eftervärlden.",
        "ja": "{彼|かれ}の{本|ほん}は{後世|こうせい}のために{残|のこ}っています。"
+      },
+      {
+       "sv": "Han skrev ner sina minnen för eftervärlden.",
+       "ja": "{彼|かれ}は{後世|こうせい}のために{自分|じぶん}の{思|おも}い{出|で}を{書|か}き{残|のこ}しました。"
       }
+     ],
+     "collocations": [
+      "för eftervärlden",
+      "eftervärldens dom"
      ],
      "explanation": {
       "sv": "Eftervärlden betyder kommande generationer, alla som lever efter oss. Man säger att något bevaras för eftervärlden eller att eftervärlden får döma. Ordet används bara i bestämd form.",
@@ -489,7 +620,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

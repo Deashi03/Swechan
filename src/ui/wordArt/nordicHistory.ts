@@ -8,7 +8,7 @@
  * The thing the word names is in full colour and often marked with an orange ring; a grey copy is the
  * contrast. Digits only (years), no words or letters, no brands, no pointing fingers (palms only).
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, bolt } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -229,10 +229,10 @@ export const NORDIC_HISTORY_MOTIFS: Record<string, Svg> = {
   'nord.blodbad': all(rect(4, 4, 112, 108, '#e9e1d4', 3, null), ...[[8, 26], [30, 30], [52, 24], [74, 32], [96, 26]].map(([x, y]) => all(rect(x!, y!, 18, 70 - y!, '#d8b88c', 0.5, C.ink, 1.2), path(`M${x} ${y} L${x! + 9} ${y! - 12} L${x! + 18} ${y} Z`, '#b5452e', C.ink, 1.2), rect(x! + 6, y! + 8, 6, 7, '#5a6a80', 0.5, null))),
     rect(4, 70, 112, 42, '#cfc6b6', 0, null), path('M18 86 C30 78 52 80 64 84 C80 80 100 82 104 92 C96 104 70 106 56 102 C40 106 20 102 18 86 Z', '#9a1f1f', null), ...[[28, 92], [48, 96], [66, 90], [86, 96], [38, 86], [76, 100]].map(([x, y]) => greyed(path(`M${x! - 7} ${y} L${x! + 7} ${y} L${x! + 4} ${y! - 4} L${x! - 4} ${y! - 4} Z`, '#555', C.ink, 1))), sword(60, 70, 1, 90)),
   'nord.avrätta': all(rect(4, 4, 112, 108, '#e3dccd', 3, null), rect(4, 84, 112, 28, '#bfb39c', 0, null), rect(10, 78, 100, 8, WOOD, 1, C.ink, 1.4),
-    fig(86, C.black, 'calm', { h: 0.95, bottom: C.black }), on(86, 0.95, path('M-11 -48 C-13 -66 -8 -70 0 -70 C8 -70 13 -66 11 -48 Z', C.black, C.ink, 1.2), rect(-7, -60, 14, 4, C.skin, 1, null)), axe(70, 26, 1.6, -40), reach(86, 0.95, -1, 72, 36),
+    fig(86, C.black, 'calm', { h: 0.95, bottom: C.black }), on(86, 0.95, path('M-11 -48 C-13 -66 -8 -70 0 -70 C8 -70 13 -66 11 -48 Z', C.black, C.ink, 1.2), rect(-7, -60, 14, 4, C.skin, 1, null)), waSway('a06-avratta', 6, axe(70, 26, 1.6, -40)), reach(86, 0.95, -1, 72, 36),
     kneel(36, 0.62, '#c8c0b0', '#8d949c'), greyed(rect(48, 62, 16, 12, WOOD2, 1, C.ink, 1)), bust(14, 102, '#6b7a5a', '', 0.9), bust(28, 106, '#7a5a8a', '', 0.9), ground),
   'nord.amnesti': all(room('#efe8dc'), rect(54, 20, 58, 84, '#9a9690', 1, C.ink, 1.6), path('M60 104 L60 30 L86 30 L86 104', 'none', C.dark, 2), ...range(5).map((i) => line(`M${60 + i * 6.5} 30 L${60 + i * 6.5} 104`, '#4a4a52', 2)).map((k) => g('translate(30 0) rotate(0)', k)),
-    king(26, 0.95, ROYAL), reach(26, 0.95, 1, 42, 70), palm(42, 66, 1), fig(70, '#c8b89a', 'laugh', { h: 0.85, bottom: '#8d949c' }), chainBroken(56, 94, 0.8), arrow(76, 50, 56, 50, HL, 2.6), ground),
+    king(26, 0.95, ROYAL), reach(26, 0.95, 1, 42, 70), palm(42, 66, 1), fig(70, '#c8b89a', 'laugh', { h: 0.85, bottom: '#8d949c' }), chainBroken(56, 94, 0.8), waIn('a06-amnesti', 10, 0, arrow(76, 50, 56, 50, HL, 2.6)), ground),
   'nord.befrielsekrig': all(skyBg(), path('M4 112 L4 50 C30 44 50 46 70 50 L70 112 Z', LAND, null), line('M70 112 L70 30', RED, 2, '5 4'), poleFlag(16, 104, 'se', 18),
     fig(30, '#a0507a', 'laugh', { h: 0.8, hairStyle: 'long' }), fig(48, SWE, 'laugh', { h: 0.85 }), fig(62, C.green, 'laugh', { h: 0.55 }), reach(30, 0.8, 1, 36, 22), reach(48, 0.85, -1, 44, 22), chainBroken(30, 14, 1.1),
     greyed(...[[88, 0.8], [106, 0.8]].map(([x, s]) => all(fig(+x!, '#888', 'shock', { h: +s! }), on(+x!, +s!, soldierHelm('#888'))))), greyed(poleFlag(112, 60, 'grey', 14)), arrow(74, 104, 114, 104, HL, 3), ground),

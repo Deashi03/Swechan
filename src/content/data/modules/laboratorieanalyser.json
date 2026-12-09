@@ -1,11 +1,11 @@
 {
  "id": "m.laboratorieanalyser",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Laboratorieanalyser",
  "titleJa": "{研究所|けんきゅうじょ}での{分析|ぶんせき}",
- "descriptionSv": "Laboratorieanalyser: analys, analysera, prov, provtagning, osteolog, röntgen, kontaminera, DNA-analys, sammansättning, isotopanalys, kost, ursprung, förkolnad, makrofossil, frö, pollen och pollenanalys.",
- "descriptionJa": "{研究所|けんきゅうじょ}での{分析|ぶんせき}：{分析|ぶんせき}、{分析|ぶんせき}する、サンプル、{検体採取|けんたいさいしゅ}、{骨|ほね}の{専門家|せんもんか}、レントゲン、{汚染|おせん}する、DNA{分析|ぶんせき}、{組成|そせい}、{同位体|どういたい}{分析|ぶんせき}、{食生活|しょくせいかつ}、{出身|しゅっしん}、{炭化|たんか}した、{大型|おおがた}{植物|しょくぶつ}{遺体|いたい}、{種|たね}、{花粉|かふん}、{花粉|かふん}{分析|ぶんせき}。",
+ "descriptionSv": "Lär dig vad som händer med fynd och prover efter utgrävningen. Du får veta vad en osteolog ser i ett skelett, vad DNA- och isotopanalyser kan berätta om en människa och hur frön och pollen visar vad man odlade.",
+ "descriptionJa": "{発掘|はっくつ}の{後|あと}、{遺物|いぶつ}やサンプルがどうなるかを{学|まな}びます。{骨|ほね}の{専門家|せんもんか}が{骨格|こっかく}から{何|なに}を{読|よ}み{取|と}るか、DNA{分析|ぶんせき}や{同位体|どういたい}{分析|ぶんせき}で{人|ひと}について{何|なに}がわかるか、そして{種|たね}や{花粉|かふん}から{何|なに}が{育|そだ}てられていたかがどうわかるのかを{学|まな}びます。",
  "categoryId": "R04-A05-T01",
  "tags": [
   "arkeologi",
@@ -163,9 +163,18 @@
    }
   ],
   "factSources": [
-   "Strontium- och syreisotoper i tandemalj speglar miljön där en person växte upp, och kol- och kväveisotoper i ben speglar kosten (Nationalencyklopedin, ”isotopanalys”; Riksantikvarieämbetet).",
-   "Pollen bevaras väl i syrefattig miljö som sjösediment och torv; pollenanalys används för att följa hur landskap och odling förändrats (Nationalencyklopedin, ”pollenanalys”).",
-   "Maria, Johan och skelettet är en påhittad scen."
+   {
+    "text": "Strontium- och syreisotoper i tandemaljen speglar miljön där en person växte upp, och kol- och kväveisotoper i ben speglar kosten.",
+    "source": "Nationalencyklopedin, ”isotopanalys”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Pollen bevaras väl i syrefattig miljö som sjösediment och torv. Pollenanalys används för att följa hur landskap och odling har förändrats.",
+    "source": "Nationalencyklopedin, ”pollenanalys”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +185,6 @@
    "Är det rätt att göra DNA-analyser av människor som dog för länge sedan?",
    "Vad tror du att framtidens arkeologer kan lära sig av vår mat?"
   ]
- }
+ },
+ "standard": 2
 }

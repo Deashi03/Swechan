@@ -1,11 +1,11 @@
 {
  "id": "m.samlingsforemal",
- "contentVersion": 10,
+ "contentVersion": 11,
  "updatedAt": "2026-12-09",
  "titleSv": "Samlingsföremål",
  "titleJa": "{収蔵品|しゅうぞうひん}",
- "descriptionSv": "Samlingsföremål: samling, samlingsföremål, samlare, skänka, deponera, unik, sällsynt, vardagsföremål, magasin, hylla, förvara, förvaringslåda, ömtålig, inventarienummer, katalogisera, klassificera och gallra.",
- "descriptionJa": "{収蔵品|しゅうぞうひん}：コレクション、{収蔵品|しゅうぞうひん}、コレクター、{寄付|きふ}する、{寄託|きたく}する、{唯一|ゆいいつ}の、まれな、{日用品|にちようひん}、{収蔵庫|しゅうぞうこ}、{棚|たな}、{保存|ほぞん}する、{収納|しゅうのう}ボックス、{壊|こわ}れやすい、{登録番号|とうろくばんごう}、{目録|もくろく}に{登録|とうろく}する、{分類|ぶんるい}する、{選|えら}んで{取|と}り{除|のぞ}く。",
+ "descriptionSv": "Lär dig hur ett museum tar hand om sin samling: hur föremål kommer till museet, hur de registreras och var de förvaras.",
+ "descriptionJa": "{博物館|はくぶつかん}が{収蔵品|しゅうぞうひん}をどのように{管理|かんり}するか、つまり{品|しな}がどのように{博物館|はくぶつかん}に{来|く}るのか、どう{登録|とうろく}され、どこに{保管|ほかん}されるのかを{学|まな}びます。",
  "categoryId": "R04-A05-T04",
  "tags": [
   "historia",
@@ -163,8 +163,24 @@
    }
   ],
   "factSources": [
-   "Allmän beskrivning av samlingsförvaltning på museer: inventarienummer, katalogisering, magasin med jämnt klimat, deposition (föremålet ägs fortfarande av deponenten) och gallring (avyttring) enligt museets riktlinjer. Lisa, samlaren och museet i Uppsala är påhittade; siffrorna är exempel.",
-   "Att större museer bara visar en liten del av samlingen och förvarar resten i magasin är allmänt känt; andelen varierar mellan museer."
+   {
+    "text": "Varje föremål i ett museums samling får ett inventarienummer och katalogiseras; föremål som inte visas förvaras i magasin med jämnt klimat.",
+    "source": "Riksantikvarieämbetet, samlingsförvaltning",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid en deposition äger deponenten fortfarande föremålet, och gallring (avyttring) ur en museisamling ska ske enligt museets riktlinjer och etiska regler.",
+    "source": "ICOM:s etiska regler för museer; Riksantikvarieämbetet, samlingsförvaltning",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Större museer visar bara en liten del av sina samlingar och förvarar resten i magasin; andelen varierar mellan museer.",
+    "source": "Riksantikvarieämbetet, samlingsförvaltning",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +191,6 @@
    "Är det rätt att ett museum gallrar i sin samling?",
    "Skulle du hellre skänka eller deponera en gammal sak till ett museum?"
   ]
- }
+ },
+ "standard": 2
 }

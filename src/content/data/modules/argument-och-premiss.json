@@ -1,11 +1,11 @@
 {
  "id": "m.argument-och-premiss",
- "contentVersion": 6,
+ "contentVersion": 7,
  "updatedAt": "2026-12-09",
  "titleSv": "Argument och premiss",
  "titleJa": "{論証|ろんしょう}と{前提|ぜんてい}",
- "descriptionSv": "Argument och premiss: argument, argumentera, premiss, slutledning, hållbar, övertygande, bärande, resonemang, deduktion, induktion, motargument, invändning, argumentationsfel, personangrepp, halmgubbe och cirkelresonemang.",
- "descriptionJa": "{論証|ろんしょう}と{前提|ぜんてい}：{論拠|ろんきょ}、{論|ろん}じる、{前提|ぜんてい}、{推論|すいろん}、もちこたえる、{説得力|せっとくりょく}のある、{中心|ちゅうしん}となる、{考|かんが}えの{筋道|すじみち}、{演繹|えんえき}、{帰納|きのう}、{反論|はんろん}、{異議|いぎ}、{論証|ろんしょう}の{誤|あやま}り、{人身攻撃|じんしんこうげき}、わら{人形論法|にんぎょうろんぽう}、{循環論法|じゅんかんろんぽう}。",
+ "descriptionSv": "Lär dig hur ett argument är byggt av premisser och slutsats, skillnaden mellan deduktion och induktion och hur man känner igen vanliga argumentationsfel i en diskussion.",
+ "descriptionJa": "{論証|ろんしょう}が{前提|ぜんてい}と{結論|けつろん}からどう{組|く}み{立|た}てられているか、{演繹|えんえき}と{帰納|きのう}の{違|ちが}い、そして{議論|ぎろん}でよくある{論証|ろんしょう}の{誤|あやま}りの{見分|みわ}け{方|かた}を{学|まな}びます。",
  "categoryId": "R04-A04-T01",
  "tags": [
   "filosofi",
@@ -90,7 +90,7 @@
   "titleSv": "Ett argument i tre delar",
   "paragraphs": [
    "Karin ritar ett argument på tavlan. Överst står två premisser och under dem en slutsats. – Ett argument är ett resonemang där premisserna ska ge oss skäl att tro på slutsatsen, säger hon. Själva steget från premisserna till slutsatsen kallas en slutledning.",
-   "– Redan Aristoteles skrev om två sorters slutledningar. Vid deduktion går man från det allmänna till det särskilda. Om premisserna är sanna, måste slutsatsen vara sann. Vid induktion går man från många fall till en regel. Solen har gått upp varje morgon, och därför tror vi att den går upp i morgon också. Men det kan vi aldrig veta helt säkert.",
+   "– Redan Aristoteles skrev om två sorters slutledningar. Vid deduktion går man ofta från det allmänna till det särskilda. Om premisserna är sanna, måste slutsatsen vara sann. Vid induktion går man från många fall till en regel. Solen har gått upp varje morgon, och därför tror vi att den går upp i morgon också. Men det kan vi aldrig veta helt säkert.",
    "Sedan får klassen argumentera om en fråga: ska skoldagen börja klockan nio i stället för åtta? Sara har ett bärande argument: forskning visar att tonåringar sover bättre och lär sig mer om de får sova längre. Det låter både övertygande och hållbart.",
    "Jonas har en invändning: – Sara vill att vi ska sova hela dagen och aldrig plugga! – Det är en halmgubbe, säger Karin. Det har hon inte sagt. Sedan säger Jonas: – Hon är alltid trött, så vem bryr sig om vad hon tycker? – Och det är ett personangrepp, säger Karin. Båda är vanliga argumentationsfel.",
    "Till sist säger Erik: – Skolan ska börja klockan åtta, för det är rätt tid att börja. – Det är ett cirkelresonemang, svarar Karin. Du ger inget nytt skäl. Men ett bra motargument skulle kunna vara att många föräldrar börjar jobba tidigt."
@@ -161,10 +161,24 @@
    }
   ],
   "factSources": [
-   "Aristoteles skilde mellan deduktiva och induktiva slutledningar (Nationalencyklopedin, ”deduktion”, ”induktion”).",
-   "Exemplet med att solen går upp varje morgon används sedan David Hume ofta för att visa att induktiva slutsatser aldrig är helt säkra (Nationalencyklopedin, ”induktion”).",
-   "Forskning om dygnsrytm visar att tonåringar ofta somnar senare och mår bättre av senare skolstart (t.ex. American Academy of Pediatrics 2014).",
-   "Klassrumsdebatten är en påhittad scen."
+   {
+    "text": "Aristoteles skilde mellan deduktiva och induktiva slutledningar.",
+    "source": "Nationalencyklopedin, ”deduktion”, ”induktion”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Exemplet med att solen går upp varje morgon används sedan David Hume ofta för att visa att induktiva slutsatser aldrig är helt säkra.",
+    "source": "Nationalencyklopedin, ”induktion”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Forskning om dygnsrytm visar att tonåringar ofta somnar senare och mår bättre av senare skolstart.",
+    "source": "American Academy of Pediatrics, ”School Start Times for Adolescents” (2014)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +189,6 @@
    "Har du hört någon bygga en halmgubbe i en debatt? Berätta.",
    "Varför är personangrepp vanliga, fast de inte är hållbara argument?"
   ]
- }
+ },
+ "standard": 2
 }

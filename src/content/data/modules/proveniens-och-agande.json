@@ -1,11 +1,11 @@
 {
  "id": "m.proveniens-och-agande",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Proveniens och ägande",
  "titleJa": "{来歴|らいれき}と{所有|しょゆう}",
- "descriptionSv": "Proveniens och ägande: proveniens, ägare, ägarhistorik, arv, gåva, kvitto, auktion, antikhandlare, plundra, krigsbyte, stöldgods, olaglig, koloni, urfolk, omstridd, rättmätig, återlämna och repatriering.",
- "descriptionJa": "{来歴|らいれき}と{所有|しょゆう}：{来歴|らいれき}、{所有者|しょゆうしゃ}、{所有|しょゆう}の{履歴|りれき}、{遺産|いさん}、{贈|おく}り{物|もの}、{領収書|りょうしゅうしょ}、オークション、{骨董商|こっとうしょう}、{略奪|りゃくだつ}する、{戦利品|せんりひん}、{盗品|とうひん}、{違法|いほう}な、{植民地|しょくみんち}、{先住民族|せんじゅうみんぞく}、{争|あらそ}いのある、{正当|せいとう}な、{返却|へんきゃく}する、{返還|へんかん}。",
+ "descriptionSv": "Lär dig varför museer tar reda på vem som har ägt ett föremål, och vad som händer när föremål har stulits eller tagits med våld.",
+ "descriptionJa": "{博物館|はくぶつかん}がなぜ{品|しな}の{持|も}ち{主|ぬし}の{歴史|れきし}を{調|しら}べるのか、そして{盗|ぬす}まれたり{力|ちから}ずくで{奪|うば}われたりした{品|しな}はどうなるのかを{学|まな}びます。",
  "categoryId": "R04-A05-T04",
  "tags": [
   "historia",
@@ -97,7 +97,7 @@
   "paragraphs": [
    "Ett museum i Stockholm vill köpa en gammal tavla av en antikhandlare. Men innan museet köper något måste det veta tavlans proveniens. Vem har ägt den, och hur har den bytt ägare?",
    "Forskaren Johan går igenom tavlans ägarhistorik. Först ägdes den av en familj i Österrike. Sedan gick den i arv i tre generationer. År 1960 köptes den på auktion, och det finns ett kvitto. Men mellan 1938 och 1945 vet ingen var tavlan fanns.",
-   "Under andra världskriget plundrade Hitlers soldater judiska familjer. Många tavlor togs som krigsbyte, och efter kriget såldes de vidare. Om tavlan är stöldgods är det olagligt att sälja den. Då måste den gå tillbaka till den rättmätiga ägaren eller till hennes barn.",
+   "När Hitlers Tyskland tog över Österrike 1938 plundrade man judiska familjer där, och under andra världskriget hände samma sak i många länder. Många tavlor togs som krigsbyte, och efter kriget såldes de vidare. Det är olagligt att sälja något som man vet är stöldgods. Om tavlan är stöldgods bör den gå tillbaka till den rättmätiga ägaren eller till ägarens barn.",
    "Liknande frågor finns om föremål från länder som var kolonier. Ibland fick museer föremål som gåva, men ibland togs de med våld från urfolk. Därför är många föremål omstridda.",
    "I dag återlämnar allt fler museer sådana föremål. En repatriering kan ta många år, men för många människor är den mycket viktig."
   ],
@@ -140,12 +140,12 @@
     "options": [
      "Antikhandlaren har inget kvitto",
      "Tavlan är mycket gammal",
-     "Hitlers soldater plundrade judiska familjer under kriget",
+     "Judiska familjer i Österrike plundrades 1938",
      "Familjen sålde den på auktion"
     ],
     "correctIndex": 2,
-    "explanationSv": "Under andra världskriget plundrade Hitlers soldater judiska familjer.",
-    "explanationJa": "{戦争中|せんそうちゅう}にヒトラーの{兵士|へいし}がユダヤ{人|じん}の{家族|かぞく}から{略奪|りゃくだつ}したからです。"
+    "explanationSv": "När Hitlers Tyskland tog över Österrike 1938 plundrade man judiska familjer där …",
+    "explanationJa": "1938{年|ねん}にヒトラーのドイツがオーストリアを{併合|へいごう}し、ユダヤ{人|じん}の{家族|かぞく}から{略奪|りゃくだつ}したからです。"
    },
    {
     "kind": "truefalse",
@@ -153,8 +153,8 @@
     "focus": "detail",
     "statementSv": "Det är lagligt att sälja stöldgods om man har ett kvitto.",
     "correct": false,
-    "explanationSv": "Om tavlan är stöldgods är det olagligt att sälja den.",
-    "explanationJa": "{盗品|とうひん}を{売|う}ることは{違法|いほう}です。"
+    "explanationSv": "Det är olagligt att sälja något som man vet är stöldgods.",
+    "explanationJa": "{盗品|とうひん}だと{知|し}っていて{売|う}ることは{違法|いほう}です。"
    },
    {
     "kind": "truefalse",
@@ -167,8 +167,30 @@
    }
   ],
   "factSources": [
-   "Nazityskland konfiskerade och plundrade konst och andra föremål från judiska familjer 1933–1945; Washingtonprinciperna (1998) uppmanar museer att utreda proveniensen för föremål med luckor i ägarhistoriken under dessa år. Museet, Johan, tavlan och familjen i Österrike är påhittade.",
-   "Svenska museer har återlämnat föremål och mänskliga kvarlevor, till exempel till samiska företrädare och till urfolk i andra länder (bl.a. Världskulturmuseerna och Statens historiska museer). Hur många och vilka föremål det gäller varierar och kan ändras."
+   {
+    "text": "Nazityskland tog över (annekterade) Österrike i mars 1938, den så kallade Anschluss.",
+    "source": "Nationalencyklopedin, Anschluss",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Nazityskland konfiskerade och plundrade konst och andra föremål från judiska familjer 1933–1945; Washingtonprinciperna (1998) uppmanar museer att utreda proveniensen för föremål med luckor i ägarhistoriken under dessa år.",
+    "source": "Washingtonprinciperna om nazistkonfiskerad konst (1998); Nationalmuseum, proveniensforskning",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Den som säljer något som han eller hon vet är stöldgods kan dömas för häleri.",
+    "source": "Brottsbalken 9 kap. 6 §",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Svenska museer har återlämnat föremål och mänskliga kvarlevor till urfolk; Etnografiska museet i Stockholm lämnade till exempel 2006 tillbaka G’psgolox-totempålen till haislafolket i Kanada.",
+    "source": "Statens museer för världskultur (Etnografiska museet)",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +201,6 @@
    "Har du något föremål med en lång ägarhistorik, till exempel ett arv?",
    "Skulle du köpa något på auktion utan att veta var det kommer ifrån?"
   ]
- }
+ },
+ "standard": 2
 }

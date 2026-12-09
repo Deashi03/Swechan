@@ -8,7 +8,7 @@
  * an orange ring; a grey copy is the contrast. No words or letters (only digits and question marks), no
  * brands, no pointing fingers (palms and thumbs only), no religious symbols.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, thought } from './people';
 import { P as F, type Mood, greyed, sepia } from './blindFix';
@@ -202,8 +202,8 @@ export const HISTORICAL_RESEARCH_MOTIFS: Record<string, Svg> = {
     greyed(thought(30, 24, 40, at(30, 26, 0.6, ellipse(0, 0, 10, 5, '#999', C.ink, 1), line('M-6 4 L-6 9 M6 4 L6 9 M8 -2 L14 -8', C.ink, 1.4)))), cross(46, 14, 0.7),
     thought(88, 24, 40, at(88, 28, 0.7, ship(0, 0, 0.9))), tick(104, 14, 0.7), magnifier(92, 76, 1), arrow(48, 30, 66, 30, HL, 2)),
   'hfor.revidera': all(room(), at(26, 64, 1.8, rect(-12, -16, 24, 32, PAPER, 1, C.ink, 0.8), ...range(5).map((i) => line(`M-8 ${-10 + i * 5} L8 ${-10 + i * 5}`, C.grey, 0.9)), line('M-9 -5 L9 -5 M-9 5 L9 5', C.red, 1.2)), num(26, 104, '1', 9, C.grey),
-    arrow(50, 64, 68, 64, HL, 2.6), at(92, 64, 1.8, rect(-12, -16, 24, 32, PAPER, 1, C.ink, 0.8), ...range(5).map((i) => line(`M-8 ${-10 + i * 5} L8 ${-10 + i * 5}`, i === 1 || i === 3 ? '#2e8a4a' : C.grey, i === 1 || i === 3 ? 1.4 : 0.9))), num(92, 104, '2', 9, HL),
-    rot(59, 24, -8, 1.1, path('M-10 -8 L10 -8 L10 8 L-10 8 Z', PARCH, C.ink, 1.2), line('M-7 -3 L7 -3 M-7 1 L7 1 M-7 5 L3 5', '#8a6a48', 1)), sparkle(74, 14, 3), sparkle(44, 16, 2.4), line('M59 36 L59 54', HL, 1.6, '3 2')),
+    waIn('hfor-revidera-pil', -8, 0, arrow(50, 64, 68, 64, HL, 2.6)), at(92, 64, 1.8, rect(-12, -16, 24, 32, PAPER, 1, C.ink, 0.8), ...range(5).map((i) => line(`M-8 ${-10 + i * 5} L8 ${-10 + i * 5}`, i === 1 || i === 3 ? '#2e8a4a' : C.grey, i === 1 || i === 3 ? 1.4 : 0.9))), num(92, 104, '2', 9, HL),
+    rot(59, 24, -8, 1.1, path('M-10 -8 L10 -8 L10 8 L-10 8 Z', PARCH, C.ink, 1.2), line('M-7 -3 L7 -3 M-7 1 L7 1 M-7 5 L3 5', '#8a6a48', 1)), waPulse('hfor-revidera-glans', sparkle(74, 14, 3), sparkle(44, 16, 2.4)), line('M59 36 L59 54', HL, 1.6, '3 2')),
   'hfor.kontrafaktisk': all(rect(4, 4, 112, 108, '#eef3e4', 3, null), line('M60 112 L60 80', '#8a8f99', 10), line('M60 80 C60 60 40 54 28 44', '#8a8f99', 10), line('M60 80 C60 60 80 54 92 44', HL, 3, '5 4'),
     greyed(castle(26, 36, 0.7), path('M14 36 L18 30 L22 34', 'none', C.ink, 1.2)), thought(92, 22, 40, castle(92, 28, 0.6, '#e8d8a8')), sparkle(104, 12, 3), fig(60, C.orange, 'calm', { h: 0.5 }), qmark(74, 74, 14, HL)),
   'hfor.efterhandsklokhet': all(rect(4, 4, 112, 108, '#eef3e4', 3, null), ellipse(44, 112, 16, 4, '#3a2a1a', null), greyed(fig(18, C.grey, 'smile', { h: 0.72 })), arrow(28, 90, 34, 90, C.grey, 1.6),
@@ -211,8 +211,8 @@ export const HISTORICAL_RESEARCH_MOTIFS: Record<string, Svg> = {
   'hfor.historiebruk': all(room(), sepia(rect(10, 16, 34, 40, '#e8d8b0', 2, C.ink, 1.4), crown(27, 26, 1), circle(27, 36, 6, C.skin, C.ink, 1), path('M18 54 C18 44 36 44 36 54 Z', '#5a4a6a', null)), arrow(46, 36, 60, 36, HL, 2.4),
     rect(62, 12, 46, 52, '#4a8ac0', 3, C.ink, 1.6), crown(85, 24, 1.3), circle(85, 36, 7, C.skin, C.ink, 1.2), path('M74 58 C74 46 96 46 96 58 Z', '#c43b30', null), sparkle(68, 18, 3), sparkle(102, 50, 3), table(84, 54, 112), at(70, 84, 1, rect(-6, -16, 12, 16, '#f2c14e', 2, C.ink, 1.2), crown(0, -9, 0.5)),
     fig(26, C.green, 'smile', { h: 0.62 }), reach(26, 0.62, 1, 40, 80)),
-  'hfor.glorifiera': all(rect(4, 4, 112, 108, '#f3ede2', 3, null), rect(46, 88, 40, 24, '#c9c2b6', 1, C.ink, 1.4), circle(66, 40, 26, '#fbe8a0', null), sparkle(44, 24, 4), sparkle(90, 22, 4), sparkle(94, 56, 3),
-    fig(66, '#c43b30', 'smile', { h: 1, muscle: true, shoulders: 1.3, bottom: C.yellow }), on(66, 1, path('M-8 -68 L-9 -77 L-4 -73 L0 -79 L4 -73 L9 -77 L8 -68 Z', C.yellow, C.ink, 1.2)), on(66, 1, line('M18 -36 L28 -66', C.ink, 2.2), path('M28 -66 L40 -62 L28 -56 Z', C.yellow, C.ink, 1)),
+  'hfor.glorifiera': all(rect(4, 4, 112, 108, '#f3ede2', 3, null), rect(46, 88, 40, 24, '#c9c2b6', 1, C.ink, 1.4), circle(66, 40, 26, '#fbe8a0', null), waPulse('hfor-glorifiera-glans', sparkle(44, 24, 4), sparkle(90, 22, 4), sparkle(94, 56, 3)),
+    fig(66, '#c43b30', 'smile', { h: 1, muscle: true, shoulders: 1.3, bottom: C.yellow }), waBob('hfor-glorifiera-krona', 2, on(66, 1, path('M-8 -68 L-9 -77 L-4 -73 L0 -79 L4 -73 L9 -77 L8 -68 Z', C.yellow, C.ink, 1.2))), on(66, 1, line('M18 -36 L28 -66', C.ink, 2.2), path('M28 -66 L40 -62 L28 -56 Z', C.yellow, C.ink, 1)),
     greyed(fig(22, C.grey, 'calm', { h: 0.55, belly: 0.6 }))),
 
   // ── 2357 Att skriva en historisk framställning ──
@@ -220,14 +220,14 @@ export const HISTORICAL_RESEARCH_MOTIFS: Record<string, Svg> = {
     greyed(rect(92, 52, 20, 60, '#ccc', 1, C.ink, 1.2), ...range(4).map((i) => line(`M96 ${60 + i * 12} L108 ${60 + i * 12}`, C.white, 2))), ringMark(40, 84, 30), ground),
   'hfor.framställning': all(room(), table(96), ...[2, 1, 0].map((i) => rect(28 + i * 3, 30 - i * 3, 52, 64, PAPER, 1, C.ink, 1.3)), rect(34, 36, 40, 6, C.navy, 1, null), rect(34, 46, 18, 3, C.ink, 0.5, null), textLines(34, 53, 40, 3), rect(34, 66, 18, 3, C.ink, 0.5, null),
     rect(56, 64, 18, 14, SEP, 0.5, C.ink, 0.8), textLines(34, 73, 18, 3), num(54, 90, '27', 6), rect(30, 26, 6, 4, C.silver, 1, C.ink, 0.8), pen(96, 90, 1.2, 50)),
-  'hfor.redogöra': all(room(), rect(40, 14, 72, 52, C.white, 2, C.ink, 1.6), ...[[54, '1'], [76, '2'], [98, '3']].map(([x, n]) => all(circle(x as number, 32, 8, '#bfe3f5', C.ink, 1.2), num(x as number, 36, n as string, 10))), arrow(62, 32, 68, 32, C.ink, 1.6), arrow(84, 32, 90, 32, C.ink, 1.6),
+  'hfor.redogöra': all(room(), rect(40, 14, 72, 52, C.white, 2, C.ink, 1.6), ...[[54, '1'], [76, '2'], [98, '3']].map(([x, n]) => all(circle(x as number, 32, 8, '#bfe3f5', C.ink, 1.2), num(x as number, 36, n as string, 10))), waIn('hfor-redogora-steg', -4, 0, arrow(62, 32, 68, 32, C.ink, 1.6), arrow(84, 32, 90, 32, C.ink, 1.6)),
     textLines(48, 48, 56, 3, 5), fig(24, TEAL, 'smile', { h: 0.9 }), reach(24, 0.9, 1, 42, 40), mini(66, 94, C.orange, 1.1), mini(90, 96, C.green, 1), ground),
-  'hfor.skildra': all(room(), table(96), fig(22, C.navy, 'calm', { h: 0.8 }), reach(22, 0.8, 1, 38, 88), doc(46, 88, 0.7, PAPER, 3), pen(40, 86, 0.7, 30),
-    line('M50 76 C56 60 60 50 66 44', HL, 1.6, '2 2'), rect(56, 10, 56, 40, '#bfe3f5', 4, C.ink, 1.6), path('M56 40 C72 34 92 36 112 32 L112 50 L56 50 Z', GRASS, null), house(74, 42, 0.8), circle(102, 18, 4, C.yellow, null), mini(92, 34, C.red, 0.6), mini(100, 35, C.green, 0.55), ground),
+  'hfor.skildra': all(room(), table(96), fig(22, C.navy, 'calm', { h: 0.8 }), reach(22, 0.8, 1, 38, 88), doc(46, 88, 0.7, PAPER, 3), waSway('hfor-skildra-penna', 6, pen(40, 86, 0.7, 30)),
+    waPulse('hfor-skildra-linje', line('M50 76 C56 60 60 50 66 44', HL, 1.6, '2 2')), rect(56, 10, 56, 40, '#bfe3f5', 4, C.ink, 1.6), path('M56 40 C72 34 92 36 112 32 L112 50 L56 50 Z', GRASS, null), house(74, 42, 0.8), circle(102, 18, 4, C.yellow, null), mini(92, 34, C.red, 0.6), mini(100, 35, C.green, 0.55), ground),
   'hfor.källhänvisning': all(room(), rect(8, 14, 60, 84, PAPER, 2, C.ink, 1.6), textLines(14, 24, 48, 3), rect(12, 40, 54, 10, 'rgba(242,193,78,0.55)', 1, null), line('M15 45 L46 45', C.grey, 1.3),
     num(50, 48, '(', 10, HL), book(56, 45, 0.28, C.green), num(62, 48, ')', 10, HL), textLines(14, 60, 48, 6),
     path('M64 40 C80 26 92 40 94 64', 'none', HL, 2.2), path('M90 60 L94 66 L98 60', 'none', HL, 2.2), book(96, 86, 1.3, C.green), ringMark(96, 86, 22), ground),
   'hfor.problematisera': all(room(), greyed(line('M14 30 L50 30', C.ink, 3), path('M50 30 L44 26 L44 34 Z', C.ink, null)), cross(58, 30, 0.8), qmark(24, 80, 18, C.navy),
-    path('M34 76 C48 76 50 56 64 56 M34 76 L66 76 M34 76 C48 76 50 96 64 96', 'none', HL, 2), qmark(74, 60, 14, C.red), qmark(76, 80, 14, C.green), qmark(74, 100, 14, C.purple),
+    path('M34 76 C48 76 50 56 64 56 M34 76 L66 76 M34 76 C48 76 50 96 64 96', 'none', HL, 2), waPulse('hfor-problematisera-fragor', qmark(74, 60, 14, C.red), qmark(76, 80, 14, C.green), qmark(74, 100, 14, C.purple)),
     path('M84 56 C92 56 92 48 100 48 M84 56 C92 56 92 64 100 64', 'none', HL, 1.4), qmark(106, 52, 10, C.orange), qmark(106, 68, 10, C.orange), fig(98, TEAL, 'calm', { h: 0.36 })),
 };
