@@ -38,9 +38,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som bevisar något visar det så säkert att ingen kan säga emot, till exempel med en bild eller ett papper. Det räcker inte att säga att något är sant.",
+      "ja": "{証明|しょうめい}する{人|ひと}は、たとえば{写真|しゃしん}や{書類|しょるい}で、{誰|だれ}も{反論|はんろん}できないほど{確|たし}かにそれを{示|しめ}します。{本当|ほんとう}だと{言|い}うだけでは{足|た}りません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.belägg",
@@ -66,11 +74,15 @@
       {
        "sv": "Det finns inga belägg för att det hjälper.",
        "ja": "それが{効|き}くという{裏付|うらづ}けはありません。"
+      },
+      {
+       "sv": "Har du några belägg för det du säger?",
+       "ja": "あなたの{言|い}うことに{何|なに}か{裏付|うらづ}けはありますか。"
       }
      ],
      "explanation": {
-      "sv": "Belägg är fakta, siffror eller exempel som visar att ett påstående stämmer. Ordet liknar bevis, men ett belägg är ofta inte lika säkert: det visar att något troligen är sant. Man frågar ofta: har du några belägg för det? Det finns inga belägg betyder att ingen har kunnat visa att det stämmer.",
-      "ja": "「belägg」は、{主張|しゅちょう}が{正|ただ}しいと{示|しめ}す{事実|じじつ}・{数字|すうじ}・{例|れい}のことです。「bevis（{証拠|しょうこ}）」に{似|に}ていますが、それほど{確|たし}かではなく、たぶん{本当|ほんとう}だと{示|しめ}すものです。「har du några belägg för det?（その{裏付|うらづ}けはあるの？）」とよく{聞|き}きます。「det finns inga belägg（{裏付|うらづ}けがない）」は、{誰|だれ}も{正|ただ}しいと{示|しめ}せていないという{意味|いみ}です。"
+      "sv": "Belägg är fakta, siffror eller exempel som visar att ett påstående stämmer. Ordet liknar bevis, men ett belägg är ofta inte lika säkert: det visar att något troligen är sant. Med belägg kan man underbygga ett påstående, men man kan sällan bevisa något helt. Det finns inga belägg betyder att ingen har kunnat visa att det stämmer.",
+      "ja": "「belägg」は、{主張|しゅちょう}が{正|ただ}しいことを{示|しめ}す{事実|じじつ}、{数字|すうじ}、{例|れい}のことです。「bevis（{証拠|しょうこ}）」に{似|に}ていますが、それほど{確|たし}かではないことが{多|おお}く、{何|なに}かがおそらく{本当|ほんとう}だということを{示|しめ}します。{裏付|うらづ}けがあれば{主張|しゅちょう}を「underbygga（{裏付|うらづ}ける）」ことはできますが、{完全|かんぜん}に「bevisa（{証明|しょうめい}する）」ことはめったにできません。「Det finns inga belägg」は、{誰|だれ}も{正|ただ}しいと{示|しめ}せていないという{意味|いみ}です。"
      },
      "tags": [
       "samtal",
@@ -79,9 +91,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "belägg för något",
+      "inga belägg",
+      "tydliga belägg"
+     ],
+     "labelSv": "bevis",
+     "order": 1
+    },
+    {
+     "id": "s.belägg.2",
+     "ja": "（{舌|した}などの）{苔|こけ}、{付着物|ふちゃくぶつ}",
+     "defSv": "Ett tunt lager på något, till exempel ett vitt lager på tungan.",
+     "defJa": "{何|なに}かの{表面|ひょうめん}につく{薄|うす}い{層|そう}。たとえば{舌|した}の{白|しろ}い{層|そう}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han hade vitt belägg på tungan.",
+       "ja": "{彼|かれ}の{舌|した}には{白|しろ}い{苔|こけ}がついていました。"
+      }
+     ],
+     "labelSv": "lager",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.källa",
@@ -122,7 +164,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "explanation": {
+      "sv": "En källa visar var en uppgift kommer ifrån. När man läser något på nätet är det bra att fråga: Vilken källa har de? En säker källa är lättare att lita på.",
+      "ja": "{情報源|じょうほうげん}は、{情報|じょうほう}がどこから{来|き}たのかを{示|しめ}します。ネットで{何|なに}かを{読|よ}むときは、「{情報源|じょうほうげん}は{何|なに}？」と{問|と}うのがいいでしょう。{確|たし}かな{情報源|じょうほうげん}は{信|しん}じやすいです。"
+     }
     },
     {
      "id": "s.källa.2",
@@ -213,9 +259,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som har sett något med egna ögon vet att det är sant och behöver inte lita på andra. Bättre än så kan man inte veta något.",
+      "ja": "{自分|じぶん}の{目|め}で{見|み}た{人|ひと}は、それが{本当|ほんとう}だとわかっていて、ほかの{人|ひと}を{信|しん}じる{必要|ひつよう}がありません。これ{以上|いじょう}{確|たし}かな{知|し}り{方|かた}はありません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rykte",
@@ -259,7 +313,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Ett rykte sprids från person till person, och ingen vet var det började. Därför ska man vara försiktig med att tro på rykten.",
+      "ja": "うわさは{人|ひと}から{人|ひと}へ{広|ひろ}がり、どこから{始|はじ}まったのか{誰|だれ}も{知|し}りません。だから、うわさを{信|しん}じるときは{気|き}をつけなければなりません。"
+     },
+     "order": 1
     },
     {
      "id": "s.rykte.2",
@@ -286,6 +345,7 @@
      "quality": {
       "status": "ai-draft"
      },
+     "order": 2,
      "explanation": {
       "sv": "Ett rykte i den här meningen är det som många tycker om en person eller ett företag. Man säger att en restaurang har gott rykte eller dåligt rykte.",
       "ja": "この{意味|いみ}の{評判|ひょうばん}とは、ある{人|ひと}や{会社|かいしゃ}について{多|おお}くの{人|ひと}が{思|おも}っていることです。「{評判|ひょうばん}がいい」「{評判|ひょうばん}が{悪|わる}い」のように{言|い}います。"
@@ -294,7 +354,7 @@
    ],
    "senseInventory": {
     "checkedAgainst": "SO",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
    }
   },
   {
@@ -321,11 +381,15 @@
       {
        "sv": "Det här är bara en andrahandsuppgift.",
        "ja": "これは{又聞|またぎ}きの{情報|じょうほう}にすぎません。"
+      },
+      {
+       "sv": "Tidningen byggde sin text på andrahandsuppgifter.",
+       "ja": "その{新聞|しんぶん}は{又聞|またぎ}きの{情報|じょうほう}をもとに{記事|きじ}を{書|か}きました。"
       }
      ],
      "explanation": {
-      "sv": "En andrahandsuppgift är information som har gått via en annan person innan den kom till en. Om en kollega säger att chefen har sagt något, så är det en andrahandsuppgift. Sådana uppgifter kan vara riktiga, men det är lätt att något blir fel på vägen, så de är mindre säkra än om man har hört det själv.",
-      "ja": "「andrahandsuppgift」は、ほかの{人|ひと}を{通|とお}して{伝|つた}わってきた{情報|じょうほう}です。{同僚|どうりょう}が「{上司|じょうし}がこう{言|い}っていた」と{言|い}えば、それは{又聞|またぎ}きの{情報|じょうほう}です。{正|ただ}しいこともありますが、{途中|とちゅう}で{間違|まちが}いが{入|はい}りやすいので、{自分|じぶん}で{直接|ちょくせつ}{聞|き}いた{情報|じょうほう}より{確|たし}かではありません。"
+      "sv": "Om en kollega säger att chefen har sagt något, så är det en andrahandsuppgift: informationen har gått via en annan person innan den kom till en. Sådana uppgifter kan vara riktiga, men det är lätt att något blir fel på vägen. Ett rykte är ännu mindre säkert, eftersom ingen vet var det kommer ifrån.",
+      "ja": "{同僚|どうりょう}が「{上司|じょうし}がこう{言|い}っていた」と{言|い}えば、それは{又聞|またぎ}きの{情報|じょうほう}です。{自分|じぶん}に{届|とど}く{前|まえ}に、ほかの{人|ひと}を{通|とお}ってきた{情報|じょうほう}だからです。{正|ただ}しいこともありますが、{途中|とちゅう}で{間違|まちが}いが{入|はい}りやすいものです。「rykte（うわさ）」はさらに{不確|ふたし}かで、どこから{来|き}たのか{誰|だれ}にもわかりません。"
      },
      "tags": [
       "samtal",
@@ -334,9 +398,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "enligt andrahandsuppgifter",
+      "bygga på andrahandsuppgifter"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.ord-mot-ord",
@@ -357,6 +429,10 @@
       {
        "sv": "Ingen såg vad som hände, så det står ord mot ord.",
        "ja": "{何|なに}が{起|お}きたか{誰|だれ}も{見|み}ていないので、{言|い}い{分|ぶん}が{食|く}い{違|ちが}ったままです。"
+      },
+      {
+       "sv": "Eftersom ingen annan var där stod det ord mot ord.",
+       "ja": "ほかに{誰|だれ}もいなかったので、{言|い}い{分|ぶん}が{食|く}い{違|ちが}ったままでした。"
       }
      ],
      "explanation": {
@@ -370,9 +446,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "det står ord mot ord"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.svart-på-vitt",
@@ -393,6 +476,10 @@
       {
        "sv": "Jag vill ha det svart på vitt.",
        "ja": "それを{書面|しょめん}でもらいたいです。"
+      },
+      {
+       "sv": "Nu har vi det svart på vitt: mötet är på fredag.",
+       "ja": "これで{書面|しょめん}で{確認|かくにん}できました。{会議|かいぎ}は{金曜日|きんようび}です。"
       }
      ],
      "explanation": {
@@ -406,9 +493,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få det svart på vitt",
+      "ha något svart på vitt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.objektiv",
@@ -433,6 +528,10 @@
       {
        "sv": "En nyhet ska vara objektiv.",
        "ja": "ニュースは{客観的|きゃっかんてき}であるべきです。"
+      },
+      {
+       "sv": "Det är svårt att vara helt objektiv när det gäller sin egen familj.",
+       "ja": "{自分|じぶん}の{家族|かぞく}のこととなると、{完全|かんぜん}に{客観的|きゃっかんてき}でいるのは{難|むずか}しいです。"
       }
      ],
      "explanation": {
@@ -456,9 +555,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara objektiv",
+      "en objektiv bild",
+      "objektiv information"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.skeptisk",
@@ -483,6 +591,10 @@
       {
        "sv": "Jag är skeptisk till den nya reklamen.",
        "ja": "{私|わたし}はその{新|あたら}しい{広告|こうこく}に{懐疑的|かいぎてき}です。"
+      },
+      {
+       "sv": "Många var skeptiska till den nya planen.",
+       "ja": "{多|おお}くの{人|ひと}がその{新|あたら}しい{計画|けいかく}に{懐疑的|かいぎてき}でした。"
       }
      ],
      "explanation": {
@@ -496,9 +608,27 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "skeptisk till något",
+      "vara lite skeptisk"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.tvivla-på.1",
+       "relation": "related"
+      }
+     ],
+     "usageNote": {
+      "sv": "Att ta något med en nypa salt betyder ungefär att man är skeptisk till det.",
+      "ja": "「ta något med en nypa salt（{話半分|はなしはんぶん}に{聞|き}く）」は、{何|なに}かに{懐疑的|かいぎてき}であるというような{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.med-en-nypa-salt",
@@ -519,11 +649,15 @@
       {
        "sv": "Ta det han säger med en nypa salt.",
        "ja": "{彼|かれ}の{言|い}うことは{話半分|はなしはんぶん}に{聞|き}いておきなさい。"
+      },
+      {
+       "sv": "Reklam ska man alltid ta med en nypa salt.",
+       "ja": "{広告|こうこく}はいつも{話半分|はなしはんぶん}に{聞|き}いておくべきです。"
       }
      ],
      "explanation": {
-      "sv": "Att ta något med en nypa salt betyder att man inte tror på allt, eftersom det kanske är överdrivet eller inte helt sant. En nypa salt är lite salt mellan två fingrar. Man säger det ofta om reklam, rykten och vad vissa personer berättar.",
-      "ja": "「ta något med en nypa salt（ひとつまみの{塩|しお}を{添|そ}えて{受|う}け{取|と}る）」は、{大|おお}げさだったり、{完全|かんぜん}には{本当|ほんとう}でなかったりするかもしれないので、{全部|ぜんぶ}は{信|しん}じないという{意味|いみ}です。「nypa salt」は{指|ゆび}{二本|にほん}でつまんだ{少|すこ}しの{塩|しお}のことです。{広告|こうこく}・うわさ・ある{人|ひと}たちの{話|はなし}についてよく{言|い}います。"
+      "sv": "Att ta något med en nypa salt betyder att man inte tror på allt, eftersom det kanske är överdrivet eller inte helt sant. En nypa salt är lite salt mellan två fingrar. Man säger det ofta om reklam, rykten och vad vissa personer berättar. Den som är skeptisk tar ofta det man hör med en nypa salt.",
+      "ja": "「ta något med en nypa salt」は、{大|おお}げさだったり、{完全|かんぜん}には{本当|ほんとう}でなかったりするかもしれないので、すべてを{信|しん}じないということです。「en nypa salt」は{指|ゆび}2{本|ほん}でつまむくらいの{少|すこ}しの{塩|しお}です。{広告|こうこく}やうわさ、ある{人|ひと}たちの{話|はなし}についてよく{言|い}います。「skeptisk（{懐疑的|かいぎてき}な）」な{人|ひと}は、{聞|き}いたことを{話半分|はなしはんぶん}に{聞|き}くことがよくあります。"
      },
      "tags": [
       "samtal",
@@ -532,9 +666,16 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ta något med en nypa salt"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tvivelaktig",
@@ -559,6 +700,10 @@
       {
        "sv": "Sidan har tvivelaktiga källor.",
        "ja": "そのサイトの{情報源|じょうほうげん}は{怪|あや}しげです。"
+      },
+      {
+       "sv": "Han säljer bilar på ett tvivelaktigt sätt.",
+       "ja": "{彼|かれ}は{怪|あや}しげなやり{方|かた}で{車|くるま}を{売|う}っています。"
       }
      ],
      "explanation": {
@@ -578,9 +723,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "tvivelaktiga källor",
+      "en tvivelaktig affär"
+     ],
+     "usageNote": {
+      "sv": "En påhittad historia är inte sann alls, men en tvivelaktig historia kanske är sann.",
+      "ja": "「påhittad（{作|つく}り{話|ばなし}の）」{話|はなし}はまったく{本当|ほんとう}ではありませんが、「tvivelaktig（{疑|うたが}わしい）」{話|はなし}は{本当|ほんとう}かもしれません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.påhittad",
@@ -614,9 +771,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Något påhittat har någon tänkt ut själv, till exempel en historia eller en ursäkt. Det kan vara bra i en saga, men inte i en nyhet.",
+      "ja": "{作|つく}り{話|ばなし}は、{誰|だれ}かが{自分|じぶん}で{考|かんが}え{出|だ}したもので、たとえば{物語|ものがたり}や{言|い}い{訳|わけ}です。おとぎ{話|ばなし}ならいいですが、ニュースではいけません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.lättlurad",
@@ -650,9 +815,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som är lättlurad tror på det mesta som andra säger, också på skämt och lögner. Därför är det lätt att lura den personen.",
+      "ja": "だまされやすい{人|ひと}は、{冗談|じょうだん}やうそも{含|ふく}めて、ほかの{人|ひと}の{言|い}うことをほとんど{信|しん}じてしまいます。だから、その{人|ひと}をだますのは{簡単|かんたん}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-på",
@@ -695,9 +868,56 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Den som går på något tror på det, fast det är ett skämt eller en lögn. Man säger ofta: Jag gick på det! när man förstår att det inte var sant.",
+      "ja": "{真|ま}に{受|う}ける{人|ひと}は、それが{冗談|じょうだん}やうそなのに{信|しん}じてしまいます。{本当|ほんとう}ではなかったとわかったとき、よく「{真|ま}に{受|う}けちゃった！」と{言|い}います。"
+     },
+     "order": 2
+    },
+    {
+     "id": "s.gå-på.2",
+     "ja": "（{乗|の}り{物|もの}に）{乗|の}る",
+     "defSv": "Gå in i en buss, ett tåg eller ett plan.",
+     "defJa": "バス、{電車|でんしゃ}、{飛行機|ひこうき}などに{乗|の}り{込|こ}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi gick på bussen vid skolan.",
+       "ja": "{私|わたし}たちは{学校|がっこう}のところでバスに{乗|の}りました。"
+      }
+     ],
+     "labelSv": "stiga på",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 1
+    },
+    {
+     "id": "s.gå-på.3",
+     "ja": "{続|つづ}く",
+     "defSv": "Fortsätta länge.",
+     "defJa": "{長|なが}く{続|つづ}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Diskussionen gick på i flera timmar.",
+       "ja": "{話|はな}し{合|あ}いは{何時間|なんじかん}も{続|つづ}きました。"
+      }
+     ],
+     "labelSv": "fortsätta",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

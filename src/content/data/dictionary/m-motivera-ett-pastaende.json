@@ -38,9 +38,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som påstår något säger att det är sant, men det är inte säkert att det stämmer. Därför kan påstå låta som att man inte riktigt tror på personen: Han påstår att han var hemma.",
+      "ja": "{主張|しゅちょう}する{人|ひと}は、それが{本当|ほんとう}だと{言|い}いますが、{正|ただ}しいとはかぎりません。そのため「påstå」は、その{人|ひと}をあまり{信|しん}じていないように{聞|き}こえることがあります。「{彼|かれ}は{家|いえ}にいたと{言|い}い{張|は}っている」のように。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.påstående",
@@ -66,11 +74,15 @@
       {
        "sv": "Det är ett påstående som är svårt att visa.",
        "ja": "それは{示|しめ}すのが{難|むずか}しい{主張|しゅちょう}です。"
+      },
+      {
+       "sv": "Hennes påståenden stämde inte.",
+       "ja": "{彼女|かのじょ}の{主張|しゅちょう}は{正|ただ}しくありませんでした。"
       }
      ],
      "explanation": {
-      "sv": "Ett påstående är en mening där man säger att något är på ett visst sätt, till exempel att te är nyttigare än kaffe. Ett påstående kan vara sant eller falskt, och ofta behöver man förklara varför det stämmer. I skolan lär man sig att se skillnad på påståenden och fakta.",
-      "ja": "「påstående」は、たとえば「お{茶|ちゃ}はコーヒーより{体|からだ}にいい」のように、ある{物事|ものごと}がこうだと{言|い}う{文|ぶん}のことです。{主張|しゅちょう}は{本当|ほんとう}のことも{間違|まちが}っていることもあり、なぜ{正|ただ}しいのかを{説明|せつめい}する{必要|ひつよう}があることがよくあります。{学校|がっこう}では、{主張|しゅちょう}と{事実|じじつ}の{違|ちが}いを{見分|みわ}けることを{学|まな}びます。"
+      "sv": "Om någon säger att te är nyttigare än kaffe, är det ett påstående. Det kan vara sant eller falskt, och ofta behöver man förklara varför det stämmer. I skolan lär man sig att se skillnad på påståenden och fakta.",
+      "ja": "{誰|だれ}かが「お{茶|ちゃ}はコーヒーより{体|からだ}にいい」と{言|い}えば、それは{主張|しゅちょう}です。{正|ただ}しいことも{間違|まちが}っていることもあり、なぜ{正|ただ}しいのかを{説明|せつめい}する{必要|ひつよう}があることがよくあります。{学校|がっこう}では、{主張|しゅちょう}と{事実|じじつ}を{区別|くべつ}することを{学|まな}びます。"
      },
      "tags": [
       "samtal",
@@ -79,9 +91,24 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "göra ett påstående",
+      "ett falskt påstående",
+      "stå fast vid sitt påstående"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.tes.1",
+       "relation": "near"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hävda",
@@ -108,6 +135,10 @@
       {
        "sv": "Hon hävdar att hon har rätt.",
        "ja": "{彼女|かのじょ}は{自分|じぶん}が{正|ただ}しいと{主張|しゅちょう}しています。"
+      },
+      {
+       "sv": "Han hävdade bestämt att han inte hade gjort det.",
+       "ja": "{彼|かれ}は、{自分|じぶん}はやっていないと{強|つよ}く{主張|しゅちょう}しました。"
       }
      ],
      "explanation": {
@@ -130,9 +161,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "säga bestämt",
+     "collocations": [
+      "hävda att …",
+      "hävda sin åsikt",
+      "hävda motsatsen"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.hävda.2",
+     "ja": "（{権利|けんり}を）{主張|しゅちょう}する",
+     "defSv": "Kräva något som man tycker att man har rätt till.",
+     "defJa": "{自分|じぶん}に{権利|けんり}があると{思|おも}うものを{求|もと}める。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon hävdade sin rätt att få vara med.",
+       "ja": "{彼女|かのじょ}は{参加|さんか}する{権利|けんり}を{主張|しゅちょう}しました。"
+      }
+     ],
+     "labelSv": "kräva",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.argument",
@@ -176,9 +237,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett argument svarar på frågan varför. Med bra argument blir det lättare att få andra att tro på det man säger. Man har argument för eller emot något.",
+      "ja": "{論拠|ろんきょ}は「なぜ？」という{問|と}いに{答|こた}えるものです。よい{論拠|ろんきょ}があれば、{自分|じぶん}の{言|い}うことをほかの{人|ひと}に{信|しん}じてもらいやすくなります。「argument för/emot（〜に{賛成|さんせい}／{反対|はんたい}する{論拠|ろんきょ}）」の{形|かたち}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.argumentera",
@@ -217,9 +286,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som argumenterar ger skäl, ett i taget, för att visa att den har rätt. Man argumenterar för eller emot något, till exempel i en diskussion eller i en text.",
+      "ja": "{論|ろん}じる{人|ひと}は、{自分|じぶん}が{正|ただ}しいことを{示|しめ}すために、{理由|りゆう}を{一|ひと}つずつ{挙|あ}げます。「argumentera för/emot（〜に{賛成|さんせい}／{反対|はんたい}して{論|ろん}じる）」の{形|かたち}で、{話|はな}し{合|あ}いや{文章|ぶんしょう}の{中|なか}で{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.varför-då",
@@ -261,7 +338,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nämligen",
@@ -295,9 +376,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med nämligen ger man skälet till det man just har sagt: Jag kan inte komma. Jag är nämligen sjuk. Ordet visar att det som kommer är en förklaring.",
+      "ja": "「nämligen」を{使|つか}うと、{今|いま}{言|い}ったことの{理由|りゆう}を{述|の}べられます。「{行|い}けません。というのは、{病気|びょうき}なんです」のように。そのあとに{来|く}るのが{説明|せつめい}だということを{示|しめ}します。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.för-det-första",
@@ -327,9 +416,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med för det första börjar man räkna upp skäl, ett i taget. Efter det kommer för det andra, och ibland för det tredje. Det gör det lätt för den som lyssnar att följa med.",
+      "ja": "「för det första」で、{理由|りゆう}を{一|ひと}つずつ{挙|あ}げ{始|はじ}めます。そのあとに「för det andra（{第二|だいに}に）」、ときには「för det tredje（{第三|だいさん}に）」が{続|つづ}きます。{聞|き}く{人|ひと}が{話|はなし}についていきやすくなります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.för-det-andra",
@@ -359,9 +456,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man säger för det andra när man har sagt ett skäl och vill komma med nästa. Det låter ordnat och visar att man har tänkt efter.",
+      "ja": "{理由|りゆう}を{一|ひと}つ{言|い}って、{次|つぎ}の{理由|りゆう}を{言|い}いたいときに「för det andra」と{言|い}います。{整理|せいり}されて{聞|き}こえ、よく{考|かんが}えたことが{伝|つた}わります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.med-tanke-på",
@@ -391,9 +496,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med tanke på visar vad man tänker på när man säger något: Med tanke på priset är maten bra. Det betyder ungefär eftersom eller när man tänker på.",
+      "ja": "「med tanke på」は、{何|なに}かを{言|い}うときに{何|なに}を{考|かんが}えに{入|い}れているかを{示|しめ}します。「{値段|ねだん}を{考|かんが}えると、{料理|りょうり}はいい」のように。「〜だから」や「〜を{考|かんが}えると」という{意味|いみ}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.grunda-sig-på",
@@ -420,11 +533,15 @@
       {
        "sv": "Hans åsikt grundar sig på egna erfarenheter.",
        "ja": "{彼|かれ}の{意見|いけん}は{自分|じぶん}{自身|じしん}の{経験|けいけん}に{基|もと}づいています。"
+      },
+      {
+       "sv": "Vad grundar du det på?",
+       "ja": "{何|なに}を{根拠|こんきょ}にそう{言|い}うのですか。"
       }
      ],
      "explanation": {
-      "sv": "Om en åsikt eller ett påstående grundar sig på något, är det detta som åsikten bygger på. Man frågar ofta: vad grundar sig det på? Svaret kan vara fakta, en undersökning, egna erfarenheter eller bara en känsla. En åsikt som grundar sig på fakta är lättare att motivera.",
-      "ja": "{意見|いけん}や{主張|しゅちょう}が「grunda sig på」〜というのは、それがその{意見|いけん}の{土台|どだい}だということです。「それは{何|なに}に{基|もと}づいているの？」とよく{聞|き}きます。{答|こた}えは{事実|じじつ}・{調査|ちょうさ}・{自分|じぶん}の{経験|けいけん}、または{単|たん}なる{感覚|かんかく}かもしれません。{事実|じじつ}に{基|もと}づいた{意見|いけん}のほうが、{理由|りゆう}を{説明|せつめい}しやすいです。"
+      "sv": "Om en åsikt grundar sig på något, är det detta som åsikten bygger på. Man frågar ofta: Vad grundar sig det på? Svaret kan vara fakta, en undersökning, egna erfarenheter eller bara en känsla. Ett bra argument grundar sig på något som man kan visa.",
+      "ja": "{意見|いけん}が{何|なに}かに{基|もと}づいているなら、それがその{意見|いけん}の{土台|どだい}です。「それは{何|なに}に{基|もと}づいているの？」とよく{聞|き}きます。{答|こた}えは{事実|じじつ}、{調査|ちょうさ}、{自分|じぶん}の{経験|けいけん}、または{単|たん}なる{感覚|かんかく}かもしれません。よい「argument（{論拠|ろんきょ}）」は、{示|しめ}すことのできるものに{基|もと}づいています。"
      },
      "frame": {
       "subject": "Åsikten",
@@ -437,9 +554,21 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "grunda sig på fakta",
+      "vad grundar sig det på?"
+     ],
+     "usageNote": {
+      "sv": "Grunda sig på säger vad en åsikt bygger på. Underbygga gör man när man själv visar att något stämmer.",
+      "ja": "「grunda sig på」は、{意見|いけん}が{何|なに}に{基|もと}づいているかを{言|い}います。「underbygga（{裏付|うらづ}ける）」は、{自分|じぶん}で{正|ただ}しいことを{示|しめ}すことです。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.underbygga",
@@ -467,11 +596,15 @@
       {
        "sv": "Kan du underbygga det du säger med siffror?",
        "ja": "{言|い}っていることを{数字|すうじ}で{裏付|うらづ}けられますか。"
+      },
+      {
+       "sv": "Argumenten i texten är väl underbyggda.",
+       "ja": "その{文章|ぶんしょう}の{論拠|ろんきょ}はしっかり{裏付|うらづ}けられています。"
       }
      ],
      "explanation": {
-      "sv": "Att underbygga ett påstående betyder att man ger fakta, siffror eller exempel som visar att det stämmer. Ordet är vanligt i skolan, till exempel när läraren säger: underbygg dina argument! Ett påstående som inte är underbyggt är svårt att tro på.",
-      "ja": "{主張|しゅちょう}を「underbygga」するとは、それが{正|ただ}しいと{示|しめ}す{事実|じじつ}・{数字|すうじ}・{例|れい}を{出|だ}すことです。たとえば{先生|せんせい}が「underbygg dina argument!（{論拠|ろんきょ}を{裏付|うらづ}けなさい）」と{言|い}うように、{学校|がっこう}でよく{使|つか}われます。{裏付|うらづ}けのない{主張|しゅちょう}は{信|しん}じにくいものです。"
+      "sv": "Man ger fakta, siffror eller exempel som visar att det man säger stämmer. Ordet är vanligt i skolan, till exempel när läraren säger: Underbygg dina argument! Ett påstående som inte är underbyggt är svårt att tro på. En åsikt kan grunda sig på en känsla, men den som underbygger den visar varför den stämmer.",
+      "ja": "{自分|じぶん}の{言|い}うことが{正|ただ}しいと{示|しめ}す{事実|じじつ}、{数字|すうじ}、{例|れい}を{挙|あ}げます。{学校|がっこう}でよく{使|つか}う{言葉|ことば}で、{先生|せんせい}が「{論拠|ろんきょ}を{裏付|うらづ}けなさい！」と{言|い}ったりします。{裏付|うらづ}けのない{主張|しゅちょう}は{信|しん}じにくいです。{意見|いけん}は{感覚|かんかく}に「grunda sig på（{基|もと}づく）」こともありますが、{裏付|うらづ}ける{人|ひと}はなぜ{正|ただ}しいのかを{示|しめ}します。"
      },
      "frame": {
       "subject": "Hon",
@@ -484,9 +617,24 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "underbygga ett påstående",
+      "underbygga med fakta",
+      "väl underbyggd"
+     ],
+     "synonyms": [
+      {
+       "senseId": "s.belägg.1",
+       "relation": "related"
+      }
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.logisk",
@@ -520,9 +668,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Något logiskt hänger ihop, så att det ena följer av det andra. Om det regnar blir marken blöt, och det är logiskt. Om något inte hänger ihop, säger man att det inte är logiskt.",
+      "ja": "{論理的|ろんりてき}なことは、{一|ひと}つのことからもう{一|ひと}つのことが{導|みちび}かれるようにつながっています。{雨|あめ}が{降|ふ}れば{地面|じめん}がぬれる、これは{論理的|ろんりてき}です。つながっていないことは「{論理的|ろんりてき}ではない」と{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hålla-streck",
@@ -549,11 +705,15 @@
       {
        "sv": "Det argumentet håller inte streck.",
        "ja": "その{論拠|ろんきょ}は{通用|つうよう}しません。"
+      },
+      {
+       "sv": "Hans förklaring höll streck.",
+       "ja": "{彼|かれ}の{説明|せつめい}は{筋|すじ}が{通|とお}っていました。"
       }
      ],
      "explanation": {
-      "sv": "Om ett argument håller streck är det riktigt och bra, även när någon försöker hitta fel i det. Uttrycket används oftast med inte: det håller inte streck. Man säger det om argument, påståenden och förklaringar.",
-      "ja": "{論拠|ろんきょ}が「hålla streck」するとは、{誰|だれ}かが{欠点|けってん}を{探|さが}そうとしても、{正|ただ}しくてしっかりしているということです。たいてい「det håller inte streck（それは{通用|つうよう}しない）」と{否定|ひてい}の{形|かたち}で{使|つか}います。{論拠|ろんきょ}・{主張|しゅちょう}・{説明|せつめい}について{言|い}います。"
+      "sv": "Om ett argument håller streck är det riktigt och bra, även när någon försöker hitta fel i det. Ett argument kan låta logiskt, men det håller streck först när det klarar att man tittar noga på det. Uttrycket används oftast med inte: Det håller inte streck.",
+      "ja": "{論拠|ろんきょ}が「hålla streck」するなら、{誰|だれ}かが{欠点|けってん}を{探|さが}そうとしても、{正|ただ}しくてよいものです。{論拠|ろんきょ}は「logisk（{論理的|ろんりてき}）」に{聞|き}こえても、よく{調|しら}べても{大丈夫|だいじょうぶ}なときに{初|はじ}めて{通用|つうよう}します。たいてい{否定|ひてい}の{形|かたち}で{使|つか}います。「それは{通用|つうよう}しない」のように。"
      },
      "frame": {
       "subject": "Argumentet"
@@ -565,9 +725,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "argumentet håller inte streck",
+      "påståendet håller streck"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.generalisera",
@@ -594,12 +762,16 @@
       {
        "sv": "Nu generaliserar du – alla män gillar inte fotboll.",
        "ja": "それはひとくくりにしすぎです。{男性|だんせい}がみんなサッカー{好|ず}きなわけではありません。"
+      },
+      {
+       "sv": "Man ska inte generalisera om människor från ett land.",
+       "ja": "ある{国|くに}の{人|ひと}たちをひとくくりにして{語|かた}るべきではありません。"
       }
      ],
      "labelSv": "dra för stora slutsatser",
      "explanation": {
-      "sv": "Att generalisera betyder att man tar några exempel och säger att det gäller alla. Om man har träffat två otrevliga personer från en stad och säger att alla därifrån är otrevliga, så generaliserar man. Man hör ofta: nu generaliserar du! Det betyder att argumentet inte håller streck.",
-      "ja": "「generalisera」は、いくつかの{例|れい}から、それが{全員|ぜんいん}に{当|あ}てはまると{言|い}うことです。ある{町|まち}の{感|かん}じの{悪|わる}い{人|ひと}に{二人|ふたり}{会|あ}っただけで、その{町|まち}の{人|ひと}はみんな{感|かん}じが{悪|わる}いと{言|い}うのは「generalisera」です。「nu generaliserar du!（それはひとくくりにしすぎだよ）」とよく{言|い}われます。その{論拠|ろんきょ}は{通用|つうよう}しないという{意味|いみ}です。"
+      "sv": "Om man har träffat två otrevliga personer från en stad och säger att alla därifrån är otrevliga, så generaliserar man. Man hör ofta: Nu generaliserar du! Det betyder att argumentet inte håller streck.",
+      "ja": "ある{町|まち}の{感|かん}じの{悪|わる}い{人|ひと}に{二人|ふたり}{会|あ}っただけで、そこの{人|ひと}はみんな{感|かん}じが{悪|わる}いと{言|い}うなら、それは{一般化|いっぱんか}です。「それはひとくくりにしすぎだよ！」とよく{言|い}います。その{論拠|ろんきょ}は{通用|つうよう}しないという{意味|いみ}です。"
      },
      "frame": {
       "subject": "Hon"
@@ -611,7 +783,12 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "generalisera om något",
+      "generalisera för mycket"
+     ],
+     "order": 1
     },
     {
      "id": "s.generalisera.2",
@@ -647,7 +824,8 @@
      "quality": {
       "status": "ai-draft"
      },
-     "level": "B2"
+     "level": "B2",
+     "order": 2
     }
    ],
    "senseInventory": {
@@ -683,9 +861,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Kort sagt kommer ofta efter en lång förklaring: man har sagt många saker och vill nu säga det viktigaste med några få ord.",
+      "ja": "「kort sagt」は、{長|なが}い{説明|せつめい}のあとによく{来|き}ます。たくさんのことを{言|い}ったあとで、いちばん{大切|たいせつ}なことを{短|みじか}い{言葉|ことば}で{言|い}いたいときに{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

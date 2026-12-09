@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.administratör",
@@ -74,7 +78,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 3
+     "order": 3,
+     "explanation": {
+      "sv": "Administratören bestämmer mest i gruppen. Hen kan lägga till och ta bort personer och ändra gruppens namn och bild.",
+      "ja": "{管理者|かんりしゃ}は、グループでいちばん{権限|けんげん}を{持|も}っている{人|ひと}です。{人|ひと}を{追加|ついか}したり{削除|さくじょ}したり、グループの{名前|なまえ}や{画像|がぞう}を{変|か}えたりできます。"
+     }
     },
     {
      "id": "s.administratör.2",
@@ -161,9 +169,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "När man taggar någon skriver man ett @ och personens namn. Då får hen en notis och ser att meddelandet är till hen.",
+      "ja": "{誰|だれ}かをメンションするときは、＠と{相手|あいて}の{名前|なまえ}を{書|か}きます。すると{相手|あいて}に{通知|つうち}が{届|とど}き、{自分|じぶん}あてのメッセージだとわかります。"
      }
+    },
+    {
+     "id": "s.tagga.2",
+     "ja": "（スプレーなどで）{落書|らくが}きをする",
+     "defSv": "Skriva sitt namn eller ett tecken med färg på väggar och tåg, utan lov.",
+     "defJa": "{許可|きょか}なく、{壁|かべ}や{電車|でんしゃ}にスプレーなどで{自分|じぶん}の{名前|なまえ}や{印|しるし}を{書|か}く。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Någon har taggat på väggen vid stationen.",
+       "ja": "{誰|だれ}かが{駅|えき}のそばの{壁|かべ}に{落書|らくが}きをしました。"
+      }
+     ],
+     "labelSv": "graffiti",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rösta",
@@ -203,7 +239,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.omröstning",
@@ -237,9 +277,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I en omröstning får alla säga vad de vill, och det som flest väljer vinner. I en chatt kan man göra en omröstning med några svar som man trycker på.",
+      "ja": "{投票|とうひょう}では{全員|ぜんいん}が{意見|いけん}を{言|い}え、いちばん{多|おお}くの{人|ひと}が{選|えら}んだものに{決|き}まります。チャットでは、いくつかの{答|こた}えから{押|お}して{選|えら}ぶ{投票|とうひょう}を{作|つく}れます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.scrolla",
@@ -283,7 +331,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.spamma",
@@ -322,9 +374,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som spammar skickar för många meddelanden, ofta reklam eller samma sak flera gånger. Det stör alla andra.",
+      "ja": "spamma する{人|ひと}は、{広告|こうこく}や{同|おな}じ{内容|ないよう}を{何度|なんど}も、{多|おお}すぎるほどメッセージで{送|おく}ります。ほかの{人|ひと}にとっては{迷惑|めいわく}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tysta",
@@ -364,7 +424,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.privatmeddelande",
@@ -398,9 +462,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ett privatmeddelande ser bara den som får det. Man skickar det när något inte passar att skriva till hela gruppen.",
+      "ja": "{個別|こべつ}メッセージは、{受|う}け{取|と}った{人|ひと}しか{見|み}られません。グループ{全体|ぜんたい}に{書|か}くのにふさわしくないことを{伝|つた}えるときに{送|おく}ります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.kasta-ut",
@@ -439,9 +511,37 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "order": 1,
+     "explanation": {
+      "sv": "Att kasta ut någon betyder att man får personen att gå, fast hen inte vill. I en gruppchatt är det administratören som kan kasta ut någon.",
+      "ja": "kasta ut は、{本人|ほんにん}が{望|のぞ}まないのに、その{人|ひと}を{出|で}ていかせることです。グループチャットでは、{管理者|かんりしゃ}が{誰|だれ}かを{追|お}い{出|だ}すことができます。"
      }
+    },
+    {
+     "id": "s.kasta-ut.2",
+     "ja": "（いらない{物|もの}を）{捨|す}てる",
+     "defSv": "Slänga saker som man inte vill ha längre.",
+     "defJa": "もういらない{物|もの}を{捨|す}てる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Vi kastade ut gamla tidningar och trasiga leksaker.",
+       "ja": "{私|わたし}たちは{古|ふる}い{新聞|しんぶん}や{壊|こわ}れたおもちゃを{捨|す}てました。"
+      }
+     ],
+     "labelSv": "slänga",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
