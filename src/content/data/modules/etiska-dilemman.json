@@ -1,11 +1,11 @@
 {
  "id": "m.etiska-dilemman",
- "contentVersion": 6,
+ "contentVersion": 3,
  "updatedAt": "2026-12-03",
  "titleSv": "Etiska dilemman",
  "titleJa": "{倫理的|りんりてき}なジレンマ",
- "descriptionSv": "Etiska dilemman: dilemma, rädda, spårvagnsproblemet, gråzon, gränsfall, ta ställning, intuition, oskyldig, offra, ingripa, organdonation, djurförsök, visselblåsare, civilkurage, oundviklig, det minst onda och nödlögn.",
- "descriptionJa": "{倫理的|りんりてき}なジレンマ：ジレンマ、{救|すく}う、トロッコ{問題|もんだい}、グレーゾーン、きわどいケース、{立場|たちば}をはっきりさせる、{直感|ちょっかん}、{無実|むじつ}の、{犠牲|ぎせい}にする、{介入|かいにゅう}する、{臓器提供|ぞうきていきょう}、{動物実験|どうぶつじっけん}、{内部告発者|ないぶこくはつしゃ}、{正|ただ}しいことのために{声|こえ}を{上|あ}げる{勇気|ゆうき}、{避|さ}けられない、いちばんましなもの、その{場|ば}しのぎのうそ。",
+ "descriptionSv": "Lär dig hur man resonerar om svåra val där inget svar är helt rätt, med spårvagnsproblemet och verkliga exempel från vården och vardagen.",
+ "descriptionJa": "トロッコ{問題|もんだい}や、{医療|いりょう}と{日常|にちじょう}の{実際|じっさい}の{例|れい}を{通|とお}して、どの{答|こた}えも{完全|かんぜん}には{正|ただ}しくない{難|むずか}しい{選択|せんたく}についてどう{考|かんが}えるかを{学|まな}びます。",
  "categoryId": "R04-A04-T03",
  "tags": [
   "filosofi",
@@ -91,7 +91,7 @@
   "titleSv": "Inget svar är helt rätt",
   "paragraphs": [
    "En spårvagn kan inte stanna och kör mot fem personer som arbetar på spåret. Du kan trycka på en knapp så att vagnen byter spår, men där står en annan person. Ska du ingripa och offra en människa för att rädda fem? Det här är spårvagnsproblemet, ett känt dilemma som en filosof från England beskrev 1967.",
-   "De flesta säger att de skulle trycka på knappen. Enligt konsekvensetiken är svaret enkelt: fem liv är mer än ett. Men om man i stället måste skjuta ner en person från en bro för att stoppa vagnen, säger nästan alla nej. Vår intuition säger att det är fel att använda en oskyldig människa som ett medel – precis som Kant menade.",
+   "De flesta säger att de skulle trycka på knappen. Enligt konsekvensetiken är svaret enkelt: fem liv är mer än ett. Men om man i stället måste knuffa ner en person från en bro för att stoppa vagnen, säger nästan alla nej. Vår intuition säger att det är fel att använda en oskyldig människa som ett medel – precis som Kant menade.",
    "Spårvagnsproblemet kan verka konstigt, men liknande dilemman finns i verkligheten. Läkare måste ibland välja vilken patient som ska få hjälp först. Samhället måste ta ställning till organdonation och djurförsök. Ofta finns det inget svar som är helt rätt – man måste välja det minst onda.",
    "Andra dilemman är vardagliga. Är det okej med en nödlögn för att skydda någons känslor? Ska man berätta om en kollega fuskar? En visselblåsare som berättar om fel på sin arbetsplats visar civilkurage, men riskerar att förlora jobbet.",
    "Många etiska frågor ligger i en gråzon, och varje nytt gränsfall måste man tänka igenom på nytt. Ibland är det oundvikligt att någon blir besviken, vad man än gör. Filosofin ger inga färdiga svar, men den hjälper oss att tänka klarare när vi står inför svåra val."
@@ -116,7 +116,7 @@
     "kind": "choice",
     "id": "q2",
     "focus": "cause",
-    "promptSv": "Varför säger nästan alla nej när man måste skjuta ner en person från en bro?",
+    "promptSv": "Varför säger nästan alla nej när man måste knuffa ner en person från en bro?",
     "options": [
      "Bron är för hög",
      "Vagnen stannar ändå",
@@ -162,8 +162,18 @@
    }
   ],
   "factSources": [
-   "Nationalencyklopedin / Stanford Encyclopedia of Philosophy, ”trolley problem”: formulerat av den brittiska filosofen Philippa Foot 1967; varianten med bron (att knuffa ner en person) kommer från Judith Jarvis Thomson (1976/1985).",
-   "Socialstyrelsen, ”Donationsregistret”: i Sverige kan man själv anmäla om man vill donera organ efter sin död."
+   {
+    "text": "Spårvagnsproblemet formulerades av den brittiska filosofen Philippa Foot 1967. Varianten med bron, där man knuffar ner en person, kommer från Judith Jarvis Thomson (1976 och 1985).",
+    "source": "Nationalencyklopedin och Stanford Encyclopedia of Philosophy, uppslagsordet trolley problem",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I Sverige kan man själv anmäla till Socialstyrelsens donationsregister om man vill donera organ efter sin död.",
+    "source": "Socialstyrelsen, Donationsregistret",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +184,6 @@
    "Är en nödlögn ibland det minst onda?",
    "Vad tycker du om organdonation?"
   ]
- }
+ },
+ "standard": 2
 }

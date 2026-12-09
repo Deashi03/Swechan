@@ -5,7 +5,7 @@
  * The state is a neutral pillared building, the law a closed book, rights a shield, power a raised seat. Flags are
  * plain colour fields, crowns plain gold bands. Digits, ? and ! only; no words, no letters and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waGrow, waIn, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { T, arm, cloud, padlock } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -104,7 +104,7 @@ export const POLITICAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
     g('translate(54 0) scale(0.62 1) translate(-54 0)', fig(54, C.denim, 'frown', { h: 0.84 })), sweat(66, 40),
     greyed(fig(108, C.grey, 'laugh', { h: 0.4 }), armsUp(108, 0.4)), ground),
   /** tvinga: a big figure drags a smaller one by the wrist; the smaller one leans back with heels dug in. */
-  'polf.tvinga': all(bg(), fig(84, C.red, 'angry', { h: 1 }), g('rotate(-12 38 112)', fig(38, C.denim, 'frown', { h: 0.76 })), reach(84, 1, -1, 60, 70), line('M50 72 L60 70', C.skin, 5), circle(57, 71, 2.6, C.skin, C.ink, 1),
+  'polf.tvinga': all(bg(), fig(84, C.red, 'angry', { h: 1 }), waIn('polf-tvinga-skjuts', 6, 0, g('rotate(-12 38 112)', fig(38, C.denim, 'frown', { h: 0.76 }))), reach(84, 1, -1, 60, 70), line('M50 72 L60 70', C.skin, 5), circle(57, 71, 2.6, C.skin, C.ink, 1),
     sweat(26, 42), line('M14 112 l6 -3 M20 112 l6 -3', C.brown, 1.6), motion(28, 96, -1), ground),
   /** negativ frihet: nobody stops her – the barrier is raised and the blocking hand is crossed out; grey: stopped at a closed barrier. */
   'polf.negativ-frihet': all(bg(SKY), path('M4 112 L116 112 L116 100 L4 100 Z', '#e9e2cf', null),
@@ -124,11 +124,11 @@ export const POLITICAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   /** begränsa: a speed-limit sign with 50 and a car that must slow down. */
   'polf.begränsa': all(bg(SKY), rect(4, 92, 112, 20, '#9aa0a8', 0, null), line('M10 102 L26 102 M40 102 L56 102 M70 102 L86 102 M100 102 L112 102', C.white, 2),
     line('M92 92 L92 50', C.ink, 2.4), circle(92, 38, 14, C.white, C.red, 4), T(92, 43, '50', 13, C.ink),
-    at(42, 92, 1, path('M-22 0 L-22 -10 L-12 -12 L-6 -20 L10 -20 L16 -12 L24 -10 L24 0 Z', C.denim, C.ink, 1.4), rect(-4, -18, 10, 6, '#cfe6f3', 1, C.ink, 0.9), circle(-12, 0, 5, C.dark, C.ink, 1.2), circle(14, 0, 5, C.dark, C.ink, 1.2)),
+    waIn('polf-begransa-bil', -24, 0, at(42, 92, 1, path('M-22 0 L-22 -10 L-12 -12 L-6 -20 L10 -20 L16 -12 L24 -10 L24 0 Z', C.denim, C.ink, 1.4), rect(-4, -18, 10, 6, '#cfe6f3', 1, C.ink, 0.9), circle(-12, 0, 5, C.dark, C.ink, 1.2), circle(14, 0, 5, C.dark, C.ink, 1.2))),
     ground),
   /** påtvinga: a big figure presses his own red idea-box down onto a smaller person's head; her own green idea is crossed out. */
   'polf.påtvinga': all(bg(), fig(36, C.red, 'angry', { h: 1 }), reach(36, 1, 1, 68, 28), reach(36, 1, 1, 82, 26),
-    rect(66, 18, 20, 14, C.red, 2, C.ink, 1.3), T(76, 30, '!', 11, C.white), arrow(76, 6, 76, 16, C.red, 2.4),
+    waIn('polf-patvinga-last', 0, -6, rect(66, 18, 20, 14, C.red, 2, C.ink, 1.3), T(76, 30, '!', 11, C.white), arrow(76, 6, 76, 16, C.red, 2.4)),
     fig(76, C.green, 'frown', { h: 0.62 }), think(104, 52, 10, 8, all(circle(104, 52, 4, C.green, C.ink, 1), line('M99 47 L109 57 M109 47 L99 57', C.red, 2)), 86, 62), ground),
   /** skadeprincip: smoking alone is allowed (check); smoking beside a child is not (cross). */
   'polf.skadeprincip': all(bg(), line('M60 10 L60 110', C.grey2, 1.6, '4 3'),
@@ -181,11 +181,11 @@ export const POLITICAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
 
   // ── 2233 Makt och auktoritet ──
   /** härska: the ruler with sceptre and crown stands high above his land and its many small subjects. */
-  'polf.härska': all(bg(SKY), stairs(36, 112, 3, 16, 10), crowned(76, 0.7, C.purple, 'smile', 82), reach(76, 0.7, 1, 94, 44, 82), line('M94 44 L96 26', GOLD, 2.4), circle(96, 24, 3, GOLD, C.ink, 1),
+  'polf.härska': all(bg(SKY), stairs(36, 112, 3, 16, 10), crowned(76, 0.7, C.purple, 'smile', 82), reach(76, 0.7, 1, 94, 44, 82), waSway('polf-harska-spira', 8, line('M94 44 L96 26', GOLD, 2.4), circle(96, 24, 3, GOLD, C.ink, 1)),
     crowd([10, 22, 104], 0.36, PALETTE), houseS(16, 80, 0.6), houseS(108, 76, 0.5), ground),
   /** maktutövning: the official brings down a stamp on the citizen's paper; the citizen waits in front of the desk. */
   'polf.maktutövning': all(bg(), fig(34, NAVY, 'calm', { h: 0.9 }), rect(18, 76, 70, 8, C.brown, 1, C.ink, 1.4), line('M24 84 L24 112 M82 84 L82 112', C.brown, 3),
-    doc(64, 72, 20, 8), stamp(64, 50, 1.1), reach(34, 0.9, 1, 64, 32), arrow(78, 40, 70, 58, C.red, 2.2),
+    doc(64, 72, 20, 8), waIn('polf-maktutovn-stampel', 0, -10, stamp(64, 50, 1.1)), reach(34, 0.9, 1, 64, 32), arrow(78, 40, 70, 58, C.red, 2.2),
     fig(102, C.orange, 'frown', { h: 0.62 }), ground),
   /** underordnad: she stands on the lower step and receives the orders; grey: the boss on the higher step. */
   'polf.underordnad': all(bg(), rect(10, 70, 46, 42, STONE, 1, C.ink, 1.3), rect(56, 96, 56, 16, STONE, 1, C.ink, 1.3),
@@ -263,12 +263,12 @@ export const POLITICAL_PHILOSOPHY_MOTIFS: Record<string, Svg> = {
   /** åtnjuta: he relaxes happily under the shelter of a big shield, in the sun. */
   'polf.åtnjuta': all(bg(SKY), circle(98, 22, 9, C.yellow, C.ink, 1.2), rays(98, 22, 12, 17, 10),
     shieldS(52, 52, 2.4, 'rgba(47,74,122,0.2)', path('M-6 0 l4 4 l8 -8', 'none', OK, 2.4)), rect(28, 94, 48, 6, C.brown, 1, C.ink, 1.2),
-    fig(52, C.green, 'laugh', { h: 0.62 }), armsUp(52, 0.62), ground),
+    waBob('polf-atnjuta-glad', 2, fig(52, C.green, 'laugh', { h: 0.62 }), armsUp(52, 0.62)), ground),
   /** åberopa: in court she holds up the law book to the judge. */
   'polf.åberopa': all(bg(), fig(92, C.dark, 'calm', { h: 0.62 }, 92), rect(70, 62, 42, 50, C.brown, 2, C.ink, 1.4),
-    fig(34, C.orange, 'smile', { h: 0.84, hairStyle: 'long' }), reach(34, 0.84, 1, 54, 40), lawBook(58, 34, 0.9), say(58, 10, 22, 12, ex(58, 15, 10, C.red), 52, 22), ground),
+    fig(34, C.orange, 'smile', { h: 0.84, hairStyle: 'long' }), reach(34, 0.84, 1, 54, 40), waIn('polf-aberopa-bok', 0, 10, lawBook(58, 34, 0.9)), say(58, 10, 22, 12, ex(58, 15, 10, C.red), 52, 22), ground),
   /** garantera: a guarantee – a certificate with a gold seal and a check, held firmly. */
-  'polf.garantera': all(bg(), fig(28, NAVY, 'smile', { h: 0.84 }), reach(28, 0.84, 1, 54, 70), doc(74, 62, 40, 44, 2, true), check(74, 50, 1.4), shieldS(100, 98, 0.6, OK), ground),
+  'polf.garantera': all(bg(), fig(28, NAVY, 'smile', { h: 0.84 }), reach(28, 0.84, 1, 54, 70), doc(74, 62, 40, 44, 2, true), waGrow('polf-garantera-bock', check(74, 50, 1.4)), shieldS(100, 98, 0.6, OK), ground),
 
   // ── 2236 Socialt kontrakt ──
   /** socialt kontrakt: all the people sign one contract with the state; they give up a little (arrows up) and the state gives them protection (the shield over them). */
