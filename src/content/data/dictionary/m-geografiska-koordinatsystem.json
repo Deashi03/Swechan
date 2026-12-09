@@ -24,6 +24,10 @@
       {
        "sv": "Latitud och longitud är ett koordinatsystem för hela jorden.",
        "ja": "{緯度|いど}と{経度|けいど}は、{地球全体|ちきゅうぜんたい}のための{座標系|ざひょうけい}です。"
+      },
+      {
+       "sv": "I matten ritar vi punkter i ett koordinatsystem.",
+       "ja": "{数学|すうがく}では、{座標系|ざひょうけい}に{点|てん}をかきます。"
       }
      ],
      "explanation": {
@@ -37,9 +41,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "i ett koordinatsystem",
+      "rita ett koordinatsystem",
+      "använda samma koordinatsystem"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.breddgrad",
@@ -65,6 +78,10 @@
       {
        "sv": "Uppsala ligger nästan på den 60:e breddgraden.",
        "ja": "ウプサラはほぼ{北緯|ほくい}60{度|ど}の{線上|せんじょう}にあります。"
+      },
+      {
+       "sv": "På våra breddgrader är det ljust nästan hela natten i juni.",
+       "ja": "{私|わたし}たちの{住|す}む{地域|ちいき}では、6{月|がつ}は{夜|よる}もほとんど{明|あか}るいです。"
       }
      ],
      "explanation": {
@@ -78,9 +95,22 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "collocations": [
+      "på våra breddgrader",
+      "den 60:e breddgraden",
+      "på samma breddgrad"
+     ],
+     "usageNote": {
+      "sv": "På våra breddgrader betyder ofta i vår del av världen.",
+      "ja": "「på våra breddgrader」は、「{私|わたし}たちの{住|す}む{地域|ちいき}では」という{意味|いみ}でよく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.längdgrad",
@@ -106,6 +136,10 @@
       {
        "sv": "Japan och Australien ligger på nästan samma längdgrader.",
        "ja": "{日本|にほん}とオーストラリアは、ほぼ{同|おな}じ{経度|けいど}にあります。"
+      },
+      {
+       "sv": "Längdgraderna går från nordpolen till sydpolen.",
+       "ja": "{経線|けいせん}は{北極|ほっきょく}から{南極|なんきょく}までのびています。"
       }
      ],
      "explanation": {
@@ -119,9 +153,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "på samma längdgrad",
+      "längdgrader och breddgrader"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.position",
@@ -158,7 +200,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 1
+     "order": 1,
+     "explanation": {
+      "sv": "Ordet används mycket om båtar, flygplan och mobiler, som kan skicka sin position. En position kan man till exempel visa med koordinater.",
+      "ja": "{船|ふね}や{飛行機|ひこうき}、{携帯電話|けいたいでんわ}についてよく{使|つか}います。これらは{自分|じぶん}の{位置|いち}を{送|おく}ることができます。{位置|いち}は、たとえば{座標|ざひょう}で{表|あらわ}します。"
+     }
     },
     {
      "id": "s.position.2",
@@ -254,9 +300,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "uppge",
+     "order": 1
+    },
+    {
+     "id": "s.ange.2",
+     "ja": "（{警察|けいさつ}に）{通報|つうほう}する、{密告|みっこく}する",
+     "defSv": "Berätta för polisen att någon har gjort något som är mot lagen.",
+     "defJa": "だれかが{法律|ほうりつ}に{反|はん}することをしたと、{警察|けいさつ}に{知|し}らせる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Grannen angav honom för polisen.",
+       "ja": "{隣|となり}の{人|ひと}が、{彼|かれ}のことを{警察|けいさつ}に{通報|つうほう}しました。"
+      }
+     ],
+     "labelSv": "till polisen",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2,
+     "collocations": [
+      "ange någon för polisen"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.GPS",
@@ -297,7 +371,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.sjömil",
@@ -323,6 +401,10 @@
       {
        "sv": "Ön ligger tio sjömil från kusten.",
        "ja": "その{島|しま}は{海岸|かいがん}から10{海里|かいり}のところにあります。"
+      },
+      {
+       "sv": "Båten gör ungefär sex sjömil i timmen.",
+       "ja": "{船|ふね}は1{時間|じかん}に{約|やく}6{海里|かいり}{進|すす}みます。"
       }
      ],
      "explanation": {
@@ -336,9 +418,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "tio sjömil från kusten",
+      "mäta avstånd i sjömil"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.lantmätare",
@@ -364,6 +454,10 @@
       {
        "sv": "En lantmätare kom och mätte upp vår tomt.",
        "ja": "{測量士|そくりょうし}が{来|き}て、うちの{土地|とち}を{測量|そくりょう}しました。"
+      },
+      {
+       "sv": "Lantmätarna använder GPS och flygbilder när de gör kartor.",
+       "ja": "{測量士|そくりょうし}は、{地図|ちず}を{作|つく}るときにGPSや{航空写真|こうくうしゃしん}を{使|つか}います。"
       }
      ],
      "explanation": {
@@ -377,9 +471,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "arbeta som lantmätare",
+      "lantmätaren mäter upp tomten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   }
  ]
 }
