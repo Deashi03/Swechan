@@ -1,11 +1,11 @@
 {
  "id": "m.latitud-och-longitud",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Latitud och longitud",
  "titleJa": "{緯度|いど}と{経度|けいど}",
- "descriptionSv": "Latitud och longitud: ekvator, jordaxel, nordpolen, sydpolen, jordglob, halvklot, grad, meridian, nollmeridian, latitud, longitud, nordlig, sydlig, östlig, västlig, polcirkel och vändkrets.",
- "descriptionJa": "{緯度|いど}と{経度|けいど}：{赤道|せきどう}、{地軸|ちじく}、{北極|ほっきょく}、{南極|なんきょく}、{地球儀|ちきゅうぎ}、{半球|はんきゅう}、（{角度|かくど}の）{度|ど}、{子午線|しごせん}、{本初子午線|ほんしょしごせん}、{緯度|いど}、{経度|けいど}、{北|きた}の、{南|みなみ}の、{東|ひがし}の、{西|にし}の、{極圏|きょくけん}の{境界線|きょうかいせん}、{回帰線|かいきせん}。",
+ "descriptionSv": "Lär dig hur latitud och longitud fungerar som ett nät runt jorden och hur man med två tal kan beskriva var en plats ligger.",
+ "descriptionJa": "{緯度|いど}と{経度|けいど}が{地球|ちきゅう}を{囲|かこ}む{網|あみ}のようにどう{働|はたら}くか、そして{二|ふた}つの{数|かず}で{場所|ばしょ}の{位置|いち}をどう{表|あらわ}すかを{学|まな}びます。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -95,7 +95,7 @@
    "Maja ser att det finns fler linjer. Några går runt jorden åt samma håll som ekvatorn. Andra går från nordpolen till sydpolen. – De heter meridianer, förklarar Hiro. Den viktigaste är nollmeridianen, som går genom London.",
    "Med linjerna kan man visa var en plats ligger. Latituden visar hur långt norr eller söder om ekvatorn en plats ligger. Longituden visar hur långt öster eller väster om nollmeridianen den ligger. Båda mäts i grader.",
    "– Var ligger Sverige? frågar Maja. Hiro letar. Stockholm ligger på ungefär 59 grader nordlig latitud och 18 grader östlig longitud. Kiruna ligger ännu nordligare, norr om polcirkeln. Tokyo ligger på ungefär 36 grader nordlig latitud och 140 grader östlig longitud.",
-   "– Finns det platser med västlig longitud? undrar Maja. – Ja, hela Nordamerika och Sydamerika, säger Hiro. Och Australien ligger på sydlig latitud. Mitt genom landet går en vändkrets. Maja snurrar på jordgloben. – Då kan man hitta alla platser på jorden med bara två tal!"
+   "– Finns det platser med västlig longitud? undrar Maja. – Ja, hela Sydamerika och nästan hela Nordamerika, säger Hiro. Och Australien ligger på sydlig latitud. Mitt genom landet går en vändkrets. Maja snurrar på jordgloben. – Då kan man hitta alla platser på jorden med bara två tal!"
   ],
   "questions": [
    {
@@ -163,9 +163,24 @@
    }
   ],
   "factSources": [
-   "Stockholm ca 59,3° N, 18,1° O; Tokyo ca 35,7° N, 139,7° O; Kairo ca 30° N; Sverige ca 55–69° N; Kiruna ligger norr om norra polcirkeln (ca 66,5° N) (allmän geografisk kunskap).",
-   "Nollmeridianen genom Greenwich fastställdes vid den internationella meridiankonferensen i Washington 1884 och går genom bl.a. Storbritannien, Frankrike och Spanien (allmän kunskap).",
-   "Stenbockens vändkrets (ca 23,4° S) går genom Australien (allmän geografisk kunskap)."
+   {
+    "text": "Stockholm ligger på ungefär 59,3° nordlig latitud och 18,1° östlig longitud och Tokyo på ungefär 35,7° N och 139,7° O. Kiruna ligger norr om norra polcirkeln, som går vid ungefär 66,6° N.",
+    "source": "Lantmäteriet; Nationalencyklopedin, ”Stockholm”, ”Tokyo”, ”Kiruna”, ”polcirkel”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vid en internationell konferens i Washington 1884 bestämdes att nollmeridianen skulle gå genom observatoriet i Greenwich i London.",
+    "source": "Nationalencyklopedin, ”nollmeridian”; Royal Museums Greenwich",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Stenbockens vändkrets, vid ungefär 23,4° sydlig latitud, går genom Australien. Sydamerika och nästan hela Nordamerika ligger väster om nollmeridianen; bara några av Aleuterna i Alaska ligger på östlig longitud.",
+    "source": "Nationalencyklopedin, ”vändkrets”, ”Aleuterna”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +191,6 @@
    "Hur tror du att livet är för människor som bor nära ekvatorn?",
    "Vill du någon gång resa till nordpolen eller sydpolen? Varför?"
   ]
- }
+ },
+ "standard": 2
 }

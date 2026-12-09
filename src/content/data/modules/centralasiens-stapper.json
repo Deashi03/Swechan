@@ -1,11 +1,11 @@
 {
  "id": "m.centralasiens-stapper",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-09",
  "titleSv": "Centralasiens stäpper",
  "titleJa": "{中央|ちゅうおう}アジアのステップ",
- "descriptionSv": "Centralasiens stäpper: stäpp, inlandsklimat, inlandsstat, nomad, ryttarfolk, hjord, betesmark, jurta, murmeldjur, kamel, Sidenvägen, Kaspiska havet, Aralsjön, bevattning, bomullsodling, krympa och saltöken.",
- "descriptionJa": "{中央|ちゅうおう}アジアのステップ：ステップ、{内陸性気候|ないりくせいきこう}、{内陸国|ないりくこく}、{遊牧民|ゆうぼくみん}、{騎馬民族|きばみんぞく}、{群|む}れ、{放牧地|ほうぼくち}、ゲル、マーモット、ラクダ、シルクロード、カスピ{海|かい}、アラル{海|かい}、{灌漑|かんがい}、{綿花|めんか}の{栽培|さいばい}、{縮|ちぢ}む、{塩|しお}の{砂漠|さばく}。",
+ "descriptionSv": "Lär dig om livet på Centralasiens stäpper: klimatet långt från havet, hur nomader flyttar med sina djur och vad som hände när man tog vattnet från Aralsjön.",
+ "descriptionJa": "{中央|ちゅうおう}アジアのステップでの{暮|く}らしについて{学|まな}びます。{海|うみ}から{遠|とお}い{土地|とち}の{気候|きこう}、{遊牧民|ゆうぼくみん}が{家畜|かちく}とともにどう{移動|いどう}するか、そしてアラル{海|かい}の{水|みず}を{使|つか}ったときに{何|なに}が{起|お}きたかがわかります。",
  "categoryId": "R05-A06-T03",
  "tags": [
   "geografi",
@@ -94,7 +94,7 @@
    "Centralasien består av Kazakstan, Uzbekistan, Turkmenistan, Kirgizistan och Tadzjikistan. Stora delar av området är stäpp, och klimatet är ett inlandsklimat med heta somrar och en mycket kall vinter. Alla fem länderna är inlandsstater.",
    "I tusentals år har nomader och ryttarfolk levt på stäppen. De flyttar med sina hjordar av får, getter och hästar mellan olika betesmarker. Många bor i en jurta, som man snabbt kan ta ner och sätta upp igen.",
    "På stäppen lever också murmeldjur. På våren kan man se dem stå på bakbenen vid sina hål. Längre söderut, där det är torrare, använder man kamelen. Genom Centralasien gick förr Sidenvägen, och städer som Samarkand blev rika på handeln.",
-   "I väster ligger Kaspiska havet, som är världens största sjö. Längre bort i öster fanns en annan stor sjö, Aralsjön. På 1960-talet började man ta vattnet från floderna som rann till sjön. Man använde det för bevattning av stora bomullsodlingar.",
+   "I väster ligger Kaspiska havet, som är världens största sjö. Längre bort i öster ligger en annan stor sjö, Aralsjön. Från 1960-talet tog man allt mer vatten från floderna som rann till sjön. Man använde det för bevattning av stora bomullsodlingar.",
    "Då krympte Aralsjön snabbt. Fiskebåtar blev liggande på torr mark, och där det förr var sjöbotten finns nu en saltöken. I dag försöker man rädda den norra delen av sjön, och där har vattnet börjat stiga igen."
   ],
   "questions": [
@@ -104,7 +104,7 @@
     "focus": "detail",
     "promptSv": "Vad har de fem länderna i Centralasien gemensamt?",
     "options": [
-     "De har ingen kust mot havet",
+     "De har ingen kust mot en ocean",
      "De ligger alla vid Kaspiska havet",
      "De har en varm vinter",
      "De har stora regnskogar"
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Kazakstan, Uzbekistan, Turkmenistan, Kirgizistan och Tadzjikistan saknar kust mot världshavet; Uzbekistan och Liechtenstein är de enda dubbelt inlandsbelägna länderna (Britannica, ”landlocked country”).",
-   "Kaspiska havet är världens största sjö till ytan (Britannica, ”Caspian Sea”).",
-   "Aralsjön började krympa på 1960-talet när Amu-Darja och Syr-Darja leddes om för bevattning, främst av bomull; den uttorkade sjöbotten blev en salt- och sandöken (Britannica, ”Aral Sea”; UNEP).",
-   "Dammen Kok-Aral (2005) har fått vattnet i norra Aralsjön att stiga igen (Världsbanken, ”Syr Darya Control and Northern Aral Sea Project”).",
-   "Murmeldjur lever i kolonier, sover vintersömn och varnar varandra med visslingar (Britannica, ”marmot”)."
+   {
+    "text": "Kazakstan, Uzbekistan, Turkmenistan, Kirgizistan och Tadzjikistan saknar kust mot världshavet. Kazakstan och Turkmenistan ligger vid Kaspiska havet, som är en sjö.",
+    "source": "Encyclopaedia Britannica, ”landlocked country”, ”Caspian Sea”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kaspiska havet är världens största sjö till ytan.",
+    "source": "Encyclopaedia Britannica, ”Caspian Sea”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Från 1960-talet leddes allt mer vatten från Amu-Darja och Syr-Darja bort för bevattning, främst av bomull, och Aralsjön krympte snabbt; den uttorkade sjöbotten blev en salt- och sandöken.",
+    "source": "Encyclopaedia Britannica, ”Aral Sea”; UNEP",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Dammen Kok-Aral (färdig 2005) har fått vattnet i norra Aralsjön att stiga igen.",
+    "source": "Världsbanken, ”Syr Darya Control and Northern Aral Sea Project”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Murmeldjur lever i kolonier, sover vintersömn och varnar varandra med visslingar.",
+    "source": "Encyclopaedia Britannica, ”marmot”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vad kan vi lära oss av det som hände med Aralsjön?",
    "Finns det en sjö eller flod i ditt land som har förändrats mycket?"
   ]
- }
+ },
+ "standard": 2
 }
