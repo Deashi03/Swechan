@@ -1,11 +1,11 @@
 {
  "id": "m.karttecken-och-symboler",
- "contentVersion": 10,
+ "contentVersion": 12,
  "updatedAt": "2026-12-09",
  "titleSv": "Karttecken och symboler",
  "titleJa": "{地図記号|ちずきごう}とシンボル",
- "descriptionSv": "Karttecken och symboler: symbol, karttecken, teckenförklaring, markera, vägkarta, terrängkarta, kartläsning, streckad, heldragen, stig, järnväg, kraftledning, vattendrag, myr, öppen mark, fyr, utsiktsplats och bebyggelse.",
- "descriptionJa": "{地図記号|ちずきごう}とシンボル：{記号|きごう}、{地図記号|ちずきごう}、{凡例|はんれい}、{印|しるし}をつける、{道路地図|どうろちず}、{地形図|ちけいず}、{読図|どくず}、{破線|はせん}の、{実線|じっせん}の、{小道|こみち}、{鉄道|てつどう}、{送電線|そうでんせん}、{河川|かせん}、{湿原|しつげん}、{開|ひら}けた{土地|とち}、{灯台|とうだい}、{展望台|てんぼうだい}、{建物|たてもの}の{集|あつ}まり。",
+ "descriptionSv": "Lär dig läsa tecknen på en karta för friluftsliv: vad linjer, färger och små symboler betyder och hur teckenförklaringen hjälper dig att förstå landskapet.",
+ "descriptionJa": "アウトドア{用|よう}の{地図|ちず}の{記号|きごう}を{読|よ}めるようになります。{線|せん}や{色|いろ}や{小|ちい}さな{記号|きごう}が{何|なに}を{表|あらわ}すか、そして{凡例|はんれい}を{使|つか}って{景色|けしき}をどう{理解|りかい}するかを{学|まな}びます。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -97,8 +97,8 @@
   "paragraphs": [
    "Kenji och Sara ska vandra till en sjö norr om Umeå. Hemma på köksbordet har de en vägkarta och en terrängkarta. – Vägkartan visar bara vägar och städer, säger Sara. För vandringen behöver vi terrängkartan.",
    "Kenji tittar på terrängkartan. Den är full av färger, linjer och små bilder. – Jag förstår inte alla karttecken, säger han. Sara pekar på en ruta i hörnet. – Där finns teckenförklaringen. Den förklarar vad varje symbol betyder.",
-   "De börjar med linjerna. En heldragen svart linje är en väg, och en streckad linje är en stig. En svart linje med många små streck är en järnväg. En rak linje genom skogen är en kraftledning. Blått är vatten: sjöar och vattendrag. Blå streck på grönt betyder myr.",
-   "Öppen mark är gul på kartan. Där finns ingen skog. Små svarta rutor visar bebyggelse, alltså hus. Nära sjön finns ett tecken för en utsiktsplats, och vid kusten finns en fyr.",
+   "De börjar med linjerna. En heldragen svart linje är en väg, och en streckad linje är en stig. En svart linje med många små streck är en järnväg. En rak linje genom skogen är en kraftledning. Blått är vatten: sjöar och vattendrag. Blå streck betyder myr.",
+   "På den här kartan är öppen mark gul. Där finns ingen skog. Små svarta rutor visar bebyggelse, alltså hus. Nära sjön finns ett tecken för en utsiktsplats, och vid kusten finns en fyr.",
    "Sara tar en penna och markerar vägen de ska gå. – Kartläsning är som ett nytt språk, säger Kenji. – Ja, svarar Sara. Men när man har lärt sig alla karttecken kan man läsa hela landskapet."
   ],
   "questions": [
@@ -153,7 +153,7 @@
     "focus": "detail",
     "statementSv": "Det finns skog på den gula delen av kartan.",
     "correct": false,
-    "explanationSv": "Öppen mark är gul på kartan. Där finns ingen skog.",
+    "explanationSv": "På den här kartan är öppen mark gul. Där finns ingen skog.",
     "explanationJa": "{黄色|きいろ}の{部分|ぶぶん}は{森|もり}のない{開|ひら}けた{土地|とち}です。"
    },
    {
@@ -167,8 +167,18 @@
    }
   ],
   "factSources": [
-   "Karttecknen i lästexten följer vanliga svenska terräng- och orienteringskartor (heldragen linje för väg, streckad för stig, blått för vatten, gult för öppen mark); exakta tecken varierar mellan kartor (allmän kunskap).",
-   "En heldragen linje på vägen (spärrlinje) får inte överskridas i svensk trafik (trafikregler, allmän kunskap)."
+   {
+    "text": "På orienteringskartor är öppen mark gul och skog vit, och myr visas med blå streck. Vägar ritas med heldragna linjer och stigar med streckade linjer. Tecknen skiljer sig något mellan olika kartor.",
+    "source": "Svenska Orienteringsförbundet; International Orienteering Federation, ”ISOM 2017”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "En heldragen linje på vägen, en spärrlinje, får man inte köra över.",
+    "source": "Vägmärkesförordningen (2007:90); Transportstyrelsen",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +189,6 @@
    "Vad är svårast med kartläsning, tycker du?",
    "Har du någon gång gått vilse fast du hade en karta?"
   ]
- }
+ },
+ "standard": 2
 }

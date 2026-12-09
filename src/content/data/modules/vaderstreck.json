@@ -1,11 +1,11 @@
 {
  "id": "m.vaderstreck",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Väderstreck",
  "titleJa": "{方角|ほうがく}",
- "descriptionSv": "Väderstreck: väderstreck, kompass, magnetisk, kompassnål, kompassros, nordost, nordväst, sydost, sydväst, nordlig, sydlig, österut, västerut, orientera sig, Polstjärnan, söderläge och vindflöjel.",
- "descriptionJa": "{方角|ほうがく}：{方角|ほうがく}、コンパス、{磁性|じせい}のある、{方位磁針|ほういじしん}の{針|はり}、{方位図|ほういず}、{北東|ほくとう}、{北西|ほくせい}、{南東|なんとう}、{南西|なんせい}、{北|きた}の、{南|みなみ}の、{東|ひがし}へ、{西|にし}へ、{方角|ほうがく}をつかむ、{北極星|ほっきょくせい}、{南向|みなみむ}き、{風見|かざみ}。",
+ "descriptionSv": "Lär dig tala om väderstreck och hitta rätt med karta och kompass: hur kompassen fungerar, hur man beskriver vind och läge och hur man hittar norr på natten.",
+ "descriptionJa": "{方角|ほうがく}について{話|はな}し、{地図|ちず}とコンパスで{道|みち}を{見|み}つけられるようになります。コンパスのしくみ、{風|かぜ}や{向|む}きの{表|あらわ}し{方|かた}、そして{夜|よる}に{北|きた}を{見|み}つける{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -94,8 +94,8 @@
    "Aiko kommer från Japan och bor i Umeå. En lördag i september går hon på en kurs i skogen. Ledaren heter Lars. – I dag ska ni lära er hur man orienterar sig utan mobil, säger han. Alla får en karta och en kompass.",
    "Först visar Lars hur kompassen fungerar. Kompassnålen är magnetisk, och den röda delen pekar alltid mot norr. På kartan finns en kompassros som visar alla väderstreck. – Norr är alltid uppåt på kartan, säger Lars.",
    "Gruppen ska gå till en sjö som ligger nordost om parkeringen. Först går de österut på en liten väg. Vid ett stort hus står en gammal vindflöjel på taket. – Vinden är nordlig i dag, säger Lars. Det blir en kall dag. I går var vinden sydlig och mycket varmare.",
-   "Vid sjön äter de lunch. Lars frågar var de andra sjöarna på kartan ligger. – En ligger nordväst om oss, och två ligger sydost, säger Aiko. Efter lunch går de västerut och sedan mot sydväst, mot solen som står lågt på himlen. Aiko tänker på sin lägenhet i stan. Balkongen har söderläge, så där är det varmt och ljust hela eftermiddagen.",
-   "När det blir mörkt frågar Lars: – Hur hittar man norr på natten, utan kompass? Aiko vet svaret. – Man letar efter Polstjärnan, säger hon. Lars ler. – Precis. Och om ni ser solen gå ner, vet ni var väster är."
+   "Vid sjön äter de lunch. Lars frågar var de andra sjöarna på kartan ligger. – En ligger nordväst om oss, och två ligger sydost, säger Aiko. Efter lunch går de västerut och sedan mot sydväst, mot solen som står lågt på himlen. Aiko tänker på familjens lägenhet i stan. Balkongen har söderläge, så där är det varmt och ljust hela eftermiddagen.",
+   "När det blir mörkt frågar Lars: – Hur hittar man norr på natten, utan kompass? Aiko vet svaret. – Man letar efter Polstjärnan, säger hon. Lars ler. – Precis. Och om ni ser solen gå ner, vet ni ungefär var väster är."
   ],
   "questions": [
    {
@@ -163,8 +163,24 @@
    }
   ],
   "factSources": [
-   "Kompassnålens norra ände pekar mot den magnetiska nordpolen, som inte ligger exakt vid den geografiska nordpolen; skillnaden är liten i Sverige (allmän geografisk kunskap).",
-   "Polstjärnan står mindre än en grad från himlens nordpol och syns inte från södra halvklotet (allmän astronomisk kunskap)."
+   {
+    "text": "Kompassnålen pekar mot den magnetiska nordpolen, som inte ligger vid den geografiska nordpolen. I Sverige är skillnaden, missvisningen, några grader, och den ändras långsamt med tiden.",
+    "source": "SGU, ”Jordmagnetism”; Lantmäteriet, ”Om meridiankonvergens och missvisning”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Polstjärnan står mindre än en grad från himlens nordpol och syns inte från södra halvklotet.",
+    "source": "Nationalencyklopedin, ”Polstjärnan”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Kring höstdagjämningen i september går solen ner nästan rakt i väster.",
+    "source": "Nationalencyklopedin, ”dagjämning”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -175,5 +191,6 @@
    "Har du någon gång använt en kompass?",
    "Vilket väderstreck vill du helst att din balkong ska ha, och varför?"
   ]
- }
+ },
+ "standard": 2
 }

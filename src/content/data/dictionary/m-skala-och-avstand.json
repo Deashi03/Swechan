@@ -28,9 +28,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Uttrycket används när man jämför något med en bild, en karta eller en dröm. Man säger till exempel att en plan ser bra ut på papperet men fungerar sämre i verkligheten.",
+      "ja": "この{表現|ひょうげん}は、{何|なに}かを{絵|え}や{地図|ちず}や{夢|ゆめ}と{比|くら}べるときに{使|つか}います。たとえば、{計画|けいかく}が{紙|かみ}の{上|うえ}ではよく{見|み}えても、{実際|じっさい}にはうまくいかない、と{言|い}うときに{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.skala-noun",
@@ -161,6 +169,10 @@
       {
        "sv": "En karta visar en förminskad bild av verkligheten.",
        "ja": "{地図|ちず}は{現実|げんじつ}を{縮小|しゅくしょう}した{図|ず}です。"
+      },
+      {
+       "sv": "Kan du förminska bilden så att den får plats på en sida?",
+       "ja": "ページに{入|はい}るように、{画像|がぞう}を{縮小|しゅくしょう}してくれますか。"
       }
      ],
      "explanation": {
@@ -178,9 +190,43 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "göra mindre",
+     "order": 1,
+     "collocations": [
+      "förminska en bild",
+      "förminska en kopia",
+      "en förminskad bild"
+     ]
+    },
+    {
+     "id": "s.förminska.2",
+     "ja": "{軽視|けいし}する、{過小評価|かしょうひょうか}する",
+     "defSv": "Säga eller göra så att något verkar mindre viktigt än det är.",
+     "defJa": "{何|なに}かを{実際|じっさい}よりも{大|たい}したことがないように{言|い}ったり{扱|あつか}ったりする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han förminskar ofta det hon har gjort.",
+       "ja": "{彼|かれ}はよく、{彼女|かのじょ}がしたことを{大|たい}したことがないように{言|い}います。"
+      }
+     ],
+     "labelSv": "göra mindre viktig",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2,
+     "collocations": [
+      "förminska någons arbete",
+      "förminska ett problem"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.förstora",
@@ -221,9 +267,42 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "labelSv": "göra större",
+     "order": 1
+    },
+    {
+     "id": "s.förstora.2",
+     "ja": "{大|おお}げさに{言|い}う、{誇張|こちょう}する",
+     "defSv": "Göra så att något verkar större eller viktigare än det är.",
+     "defJa": "{何|なに}かを{実際|じっさい}よりも{大|おお}きく、または{大切|たいせつ}に{見|み}せる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Du förstorar problemet. Det är inte så farligt.",
+       "ja": "{問題|もんだい}を{大|おお}げさに{言|い}いすぎです。そんなに{大|たい}したことではありません。"
+      }
+     ],
+     "labelSv": "överdriva",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2,
+     "collocations": [
+      "förstora upp ett problem",
+      "förstora upp något"
+     ],
+     "usageNote": {
+      "sv": "Man säger ofta förstora upp i den här betydelsen.",
+      "ja": "この{意味|いみ}では「förstora upp」とよく{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.detaljerad",
@@ -257,9 +336,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ordet används om kartor, bilder, beskrivningar och planer. En detaljerad karta visar små vägar och hus, medan en karta över hela landet bara visar det viktigaste.",
+      "ja": "{地図|ちず}、{絵|え}、{説明|せつめい}、{計画|けいかく}などについて{使|つか}います。{詳|くわ}しい{地図|ちず}には{細|ほそ}い{道|みち}や{家|いえ}まで{載|の}っていますが、{国|くに}{全体|ぜんたい}の{地図|ちず}には{大切|たいせつ}なものしか{載|の}っていません。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.översiktskarta",
@@ -285,6 +372,10 @@
       {
        "sv": "Börja med översiktskartan, så ser du hela regionen.",
        "ja": "まず{広域図|こういきず}を{見|み}れば、{地方|ちほう}{全体|ぜんたい}がわかります。"
+      },
+      {
+       "sv": "På översiktskartan ser man bara de stora vägarna.",
+       "ja": "{広域図|こういきず}では、{大|おお}きな{道路|どうろ}しか{見|み}えません。"
       }
      ],
      "explanation": {
@@ -298,9 +389,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en översiktskarta över regionen",
+      "börja med översiktskartan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   }
  ]
 }
