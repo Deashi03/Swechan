@@ -1,11 +1,11 @@
 {
  "id": "m.barrskogar",
- "contentVersion": 9,
- "updatedAt": "2026-12-03",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-09",
  "titleSv": "Barrskogar",
  "titleJa": "{針葉樹林|しんようじゅりん}",
- "descriptionSv": "Barrskogar: barrskog, gran, tall, barr, kotte, tallmo, ljung, lav, skuggtålig, blåbärsris, fältskikt, mossa, bottenskikt, myrstack, tjäder, vindfälle och död ved.",
- "descriptionJa": "{針葉樹林|しんようじゅりん}：{針葉樹林|しんようじゅりん}、トウヒ、{松|まつ}、{針葉|しんよう}、まつかさ、{乾|かわ}いた{砂地|すなじ}の{松林|まつばやし}、ギョリュウモドキ、{地衣類|ちいるい}、{日陰|ひかげ}に{強|つよ}い、ブルーベリーの{低木|ていぼく}、{草本層|そうほんそう}、コケ、{地表層|ちひょうそう}、アリ{塚|づか}、ヨーロッパオオライチョウ、{風倒木|ふうとうぼく}、{枯|か}れ{木|き}。",
+ "descriptionSv": "Lär dig beskriva den svenska barrskogen: vilka träd som växer där, hur skogen är uppbyggd i skikt från träden ner till mossan och varför döda träd är viktiga för livet i skogen.",
+ "descriptionJa": "スウェーデンの{針葉樹林|しんようじゅりん}について、どんな{木|き}が{生|は}えているか、{森|もり}が{木|き}からコケまでどんな{層|そう}でできているか、そして{枯|か}れた{木|き}がなぜ{森|もり}の{生|い}き{物|もの}にとって{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T02",
  "tags": [
   "natur",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Ungefär 69 procent av Sveriges landareal är skogsmark, och gran och tall utgör tillsammans omkring 80 procent av virkesförrådet (Skogsstyrelsen, ”Skogsstatistisk årsbok”; SLU, Riksskogstaxeringen).",
-   "Tallen klarar torra och näringsfattiga sandmarker, medan granen föredrar fuktigare och näringsrikare mark och är skuggtålig; i barrskog består fältskiktet ofta av blåbärsris, lingonris och ljung och bottenskiktet av mossor och lavar (Nationalencyklopedin, ”barrskog”; Skogsstyrelsen).",
-   "Död ved är livsmiljö för tusentals arter, bland annat insekter, svampar och fåglar; granbarkborren kan föröka sig i färska vindfällen av gran (SLU Artdatabanken; Skogsstyrelsen, ”Granbarkborre”).",
-   "Sara och Leo är påhittade."
+   {
+    "text": "Ungefär två tredjedelar av Sveriges landareal är skog, och gran och tall är de vanligaste trädslagen.",
+    "source": "Skogsstyrelsen, ”Skogsstatistisk årsbok”; SLU, Riksskogstaxeringen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Tallen klarar torr och näringsfattig sandmark, medan granen vill ha fuktigare mark och är skuggtålig.",
+    "source": "Nationalencyklopedin, ”gran”, ”tall”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I barrskog består fältskiktet ofta av blåbärsris, lingonris och ljung och bottenskiktet av mossor och lavar.",
+    "source": "Nationalencyklopedin, ”barrskog”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Död ved är livsmiljö för tusentals arter, bland annat insekter, svampar och fåglar.",
+    "source": "SLU Artdatabanken; Skogsstyrelsen, ”Död ved”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Varför är död ved viktig för naturen?",
    "Finns det barrskog i Japan? Hur skiljer den sig från den svenska?"
   ]
- }
+ },
+ "standard": 2
 }

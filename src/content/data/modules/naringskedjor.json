@@ -1,11 +1,11 @@
 {
  "id": "m.naringskedjor",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Näringskedjor",
  "titleJa": "{食物連鎖|しょくもつれんさ}",
- "descriptionSv": "Näringskedjor: näringskedja, växtätare, köttätare, rovdjur, bytesdjur, jaga, byte, gräshoppa, groda, hök, topprovdjur, överföra, näringsväv, plankton, vara beroende av, jämvikt, rubba och kedjereaktion.",
- "descriptionJa": "{食物連鎖|しょくもつれんさ}：{食物連鎖|しょくもつれんさ}、{草食動物|そうしょくどうぶつ}、{肉食動物|にくしょくどうぶつ}、{捕食者|ほしょくしゃ}、{獲物|えもの}となる{動物|どうぶつ}、{狩|か}る、{獲物|えもの}、バッタ、カエル、タカ、{頂点捕食者|ちょうてんほしょくしゃ}、{移|うつ}す、{食物網|しょくもつもう}、プランクトン、〜に{頼|たよ}っている、つり{合|あ}い、{崩|くず}す、{連鎖反応|れんさはんのう}。",
+ "descriptionSv": "Lär dig beskriva vem som äter vem i naturen, hur energin går vidare i en näringskedja och vad som kan hända när en art försvinner.",
+ "descriptionJa": "{自然|しぜん}の{中|なか}で{誰|だれ}が{誰|だれ}を{食|た}べるのか、{食物連鎖|しょくもつれんさ}の{中|なか}でエネルギーがどう{移|うつ}っていくのか、そして{一|ひと}つの{種|しゅ}がいなくなると{何|なに}が{起|お}こりうるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T01",
  "tags": [
   "natur",
@@ -95,7 +95,7 @@
   "titleSv": "Vem äter vem på ängen?",
   "paragraphs": [
    "I en näringskedja äter varje djur det som kommer före i kedjan. På en äng kan det se ut så här: en gräshoppa äter gräs, gräshoppan blir byte för en groda, och grodan fångas av en hök.",
-   "Gräshoppan är en växtätare. Grodan och höken är köttätare. Båda är rovdjur, men grodan är också ett bytesdjur. Höken jagar grodor, möss och små fåglar. Nästan inga djur jagar en vuxen hök, så den är ett topprovdjur.",
+   "Gräshoppan är en växtätare. Grodan och höken är köttätare. Båda är rovdjur, men grodan är också ett bytesdjur. Höken jagar mest fåglar och små däggdjur, men ibland tar den också en groda. Nästan inga djur jagar en vuxen hök, så den är ett topprovdjur.",
    "När djuren äter växterna, överför växterna energi från solen till djuren. Men det mesta av energin försvinner på vägen. Därför finns det mycket färre rovdjur än växtätare.",
    "I verkligheten äter de flesta djur mer än en sorts mat. Därför hänger alla kedjor ihop i en stor näringsväv. I havet börjar många kedjor med plankton.",
    "Alla arter är beroende av varandra. I ett friskt ekosystem finns det en jämvikt mellan rovdjur och bytesdjur. Om en art försvinner kan det rubba jämvikten och starta en kedjereaktion. Om grodorna dör, blir det till exempel fler gräshoppor och mindre mat för höken."
@@ -166,9 +166,30 @@
    }
   ],
   "factSources": [
-   "Bara en liten del av energin (ofta omkring tio procent) går vidare från ett led i näringskedjan till nästa; resten används eller försvinner som värme.",
-   "Grodor äter insekter och blir själva byte för bland annat ormar, fåglar och däggdjur.",
-   "Duvhök och sparvhök jagar främst fåglar men tar också andra smådjur."
+   {
+    "text": "Bara en liten del av energin, ofta omkring tio procent, går vidare från en näringsnivå till nästa. Resten används av djuren eller försvinner som värme.",
+    "source": "Nationalencyklopedin, ”näringskedja”, ”ekologisk pyramid”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Duvhök och sparvhök jagar främst fåglar. Duvhöken tar också däggdjur som ekorrar och harar och ibland andra smådjur.",
+    "source": "SLU Artdatabanken, ”Duvhök”, ”Sparvhök”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Grodor äter insekter och blir själva byte för bland annat ormar, fåglar och däggdjur.",
+    "source": "Nationalencyklopedin, ”grodor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I havet börjar många näringskedjor med plankton.",
+    "source": "Nationalencyklopedin, ”plankton”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -179,5 +200,6 @@
    "Vad kan hända om en art försvinner ur en näringsväv?",
    "Var finns människan i näringskedjan?"
   ]
- }
+ },
+ "standard": 2
 }

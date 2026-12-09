@@ -4,7 +4,7 @@
  * mynt, mätare och kontrastpar (många mot få arter, ren mot smutsig sjö). Orange visar det ordet betyder,
  * grått det som ordet inte är. Bara siffror och tecken; inga ord.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waGrow, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, type Svg } from './kit';
 import { HL, T, heart } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -28,9 +28,9 @@ const meadow = (y = 104) => rect(0, y, 120, 120 - y, '#cfe8b9', 0, null);
 export const MANUAL_ECOLOGY_MOTIFS: Record<string, Svg> = {
   // Arter och populationer
   'mane.talrik': all(meadow(), ...range(14).map((i) => beetle(14 + (i % 5) * 22 + (Math.floor(i / 5) % 2) * 10, 26 + Math.floor(i / 5) * 28, 0.9, HL))),
-  'mane.förekomma': all(path('M54 8 C62 12 70 22 66 36 C74 48 70 64 62 76 C58 90 50 104 42 112 C34 104 36 92 38 80 C30 66 34 50 40 40 C40 26 46 14 54 8 Z', '#e3f1e6', C.ink, 1.8), ...[[52, 30], [46, 48], [56, 56], [44, 70]].map(([x, y]) => circle(x!, y!, 4.4, HL, C.ink, 1)), greyed(circle(48, 96, 4, C.grey2, C.grey, 1)), flower(96, 56, 1.4, C.purple), line('M84 60 L60 56', HL, 1.6, '3 3')),
+  'mane.förekomma': all(path('M54 8 C62 12 70 22 66 36 C74 48 70 64 62 76 C58 90 50 104 42 112 C34 104 36 92 38 80 C30 66 34 50 40 40 C40 26 46 14 54 8 Z', '#e3f1e6', C.ink, 1.8), ...[[52, 30], [46, 48], [56, 56], [44, 70]].map(([x, y], i) => moving(`b6-mane-forekomma-${i}`, `0%,${10 + i * 15}%{opacity:0}${25 + i * 15}%,100%{opacity:1}`, { dur: 3.2 }, circle(x!, y!, 4.4, HL, C.ink, 1))), greyed(circle(48, 96, 4, C.grey2, C.grey, 1)), flower(96, 56, 1.4, C.purple), line('M84 60 L60 56', HL, 1.6, '3 3')),
   'mane.rubba': all(line('M60 30 L60 100', C.ink, 3), path('M44 104 L76 104 L70 96 L50 96 Z', C.dark, C.ink, 1.2), waIn('b5-rubba-1', 0, 0, g('rotate(-16 60 30)', line('M18 30 L102 30', C.ink, 3), fish(24, 22, 1), bird(96, 20, 1), beetle(88, 22, 0.8))), path('M84 40 C94 36 100 44 104 52', 'none', HL, 2.6), path('M104 52 l-7 -2 l5 -5 Z', HL, null), T(30, 70, '!', 22, HL)),
-  'mane.samexistera': all(meadow(), spruce(60, 96, 2.2), bird(40, 42, 1.1, C.red), bird(84, 60, 1, C.sky), beetle(30, 92, 0.9), path('M86 92 C92 84 100 84 104 92 Z', '#8a5a3a', C.ink, 1.2), heart(60, 18, 0.9, HL)),
+  'mane.samexistera': all(meadow(), spruce(60, 96, 2.2), waBob('b6-mane-samexistera-1', 3, bird(40, 42, 1.1, C.red)), waBob('b6-mane-samexistera-2', 2, bird(84, 60, 1, C.sky)), beetle(30, 92, 0.9), path('M86 92 C92 84 100 84 104 92 Z', '#8a5a3a', C.ink, 1.2), heart(60, 18, 0.9, HL)),
   'mane.artrikedom': all(meadow(), ...[[18, 80, C.pink], [36, 92, C.purple], [58, 82, C.yellow]].map(([x, y, c]) => flower(x as number, y as number, 1, c as string)), bird(28, 30, 1, C.red), bird(80, 22, 0.9, C.sky), beetle(84, 88, 0.9, C.green), beetle(102, 96, 0.8, C.red), fish(60, 50, 1, C.orange), spruce(104, 70, 1), rect(4, 4, 112, 112, 'none', 6, HL, 2.4)),
   'mane.artfattig': all(rect(0, 96, 120, 24, '#e2d8bf', 0, null), ...range(5).map((i) => path(`M${14 + i * 22} 96 L${14 + i * 22} 76`, C.grey, '2')), flower(60, 76, 1, C.grey2), greyed(bird(30, 30, 1, C.grey), fish(90, 40, 1, C.grey)), cross(30, 30, HL, 1), cross(90, 40, HL, 1), rect(4, 4, 112, 112, 'none', 6, HL, 2.4)),
   'mane.genetisk': all(...range(12).map((i) => { const y = 10 + i * 8.5, a = Math.sin(i * 0.8) * 22; return all(line(`M${f1(60 - a)} ${y} L${f1(60 + a)} ${y}`, i % 2 ? HL : C.sky, 2.6), circle(f1(60 - a), y, 3, C.navy, null), circle(f1(60 + a), y, 3, C.navy, null)); })),

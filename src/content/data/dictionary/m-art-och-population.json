@@ -24,6 +24,10 @@
       {
        "sv": "En sjö är ett ekosystem.",
        "ja": "{湖|みずうみ}は{一|ひと}つの{生態系|せいたいけい}です。"
+      },
+      {
+       "sv": "Utsläppen skadar hela ekosystemen i Östersjön.",
+       "ja": "{排出物|はいしゅつぶつ}が、バルト{海|かい}の{生態系|せいたいけい}{全体|ぜんたい}を{傷|きず}つけています。"
       }
      ],
      "explanation": {
@@ -36,9 +40,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "ett känsligt ekosystem",
+      "påverka ekosystemet",
+      "ekosystem i balans"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.population",
@@ -64,6 +77,10 @@
       {
        "sv": "Populationen av sälar i viken har ökat.",
        "ja": "{湾|わん}のアザラシの{個体群|こたいぐん}は{増|ふ}えました。"
+      },
+      {
+       "sv": "Forskarna undersöker hur populationerna av fåglar förändras.",
+       "ja": "{研究者|けんきゅうしゃ}たちは、{鳥|とり}の{個体群|こたいぐん}がどう{変|か}わるかを{調|しら}べています。"
       }
      ],
      "labelSv": "djur och växter",
@@ -78,7 +95,16 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 1
+     "order": 1,
+     "collocations": [
+      "populationen ökar",
+      "populationen minskar",
+      "en livskraftig population"
+     ],
+     "usageNote": {
+      "sv": "Population är det vanliga ordet i biologi. Bestånd används mest om djur som man jagar eller fiskar och om hur många de är, till exempel fiskbestånd.",
+      "ja": "「population」は{生物学|せいぶつがく}でふつうに{使|つか}う{言葉|ことば}です。「bestånd」は、{狩|か}りや{漁|りょう}の{対象|たいしょう}になる{動物|どうぶつ}とその{数|かず}についておもに{使|つか}います（たとえば fiskbestånd）。"
+     }
     },
     {
      "id": "s.population.2",
@@ -145,6 +171,10 @@
       {
        "sv": "Fiskarna är oroliga för att beståndet minskar.",
        "ja": "{漁師|りょうし}たちは、{生息数|せいそくすう}が{減|へ}ることを{心配|しんぱい}しています。"
+      },
+      {
+       "sv": "Jägarna vill att bestånden ska vara stabila.",
+       "ja": "{猟師|りょうし}たちは、{生息数|せいそくすう}が{安定|あんてい}していることを{望|のぞ}んでいます。"
       }
      ],
      "explanation": {
@@ -157,9 +187,58 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "djur",
+     "order": 1,
+     "collocations": [
+      "fiskbestånd",
+      "ett starkt bestånd",
+      "beståndet minskar"
+     ]
+    },
+    {
+     "id": "s.bestånd.2",
+     "ja": "（{図書館|としょかん}などの）{所蔵品|しょぞうひん}、{在庫|ざいこ}",
+     "defSv": "Alla böcker eller saker som till exempel ett bibliotek, ett museum eller ett lager har.",
+     "defJa": "{図書館|としょかん}、{博物館|はくぶつかん}、{倉庫|そうこ}などがもっている{本|ほん}や{物|もの}のすべて。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Biblioteket har ett stort bestånd av gamla kartor.",
+       "ja": "その{図書館|としょかん}は{古|ふる}い{地図|ちず}をたくさん{所蔵|しょぞう}しています。"
+      }
+     ],
+     "labelSv": "samling",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
+    },
+    {
+     "id": "s.bestånd.3",
+     "ja": "（{森|もり}の）{木|き}のまとまり、{林分|りんぶん}",
+     "defSv": "En grupp träd av samma slag som växer tillsammans i en skog.",
+     "defJa": "{森|もり}の{中|なか}でいっしょに{生|は}えている、{同|おな}じ{種類|しゅるい}の{木|き}のまとまり。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "I dalen växer ett gammalt bestånd av ek.",
+       "ja": "{谷|たに}には、{古|ふる}いナラの{林|はやし}があります。"
+      }
+     ],
+     "labelSv": "träd",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.utbredning",
@@ -185,6 +264,10 @@
       {
        "sv": "Artens utbredning är hela norra Europa.",
        "ja": "この{種|しゅ}の{分布|ぶんぷ}は{北|きた}ヨーロッパ{全体|ぜんたい}です。"
+      },
+      {
+       "sv": "Vildsvinet har ökat sin utbredning norrut.",
+       "ja": "イノシシは{分布|ぶんぷ}を{北|きた}へ{広|ひろ}げてきました。"
       }
      ],
      "explanation": {
@@ -197,9 +280,39 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "djur, växter",
+     "order": 1,
+     "collocations": [
+      "ha stor utbredning",
+      "artens utbredning",
+      "utbredningen ökar"
+     ]
+    },
+    {
+     "id": "s.utbredning.2",
+     "ja": "{普及|ふきゅう}、{広|ひろ}がり",
+     "defSv": "Hur vanligt något har blivit bland människor eller över ett område, till exempel en sjukdom eller en ny vana.",
+     "defJa": "{病気|びょうき}や{新|あたら}しい{習慣|しゅうかん}などが、{人々|ひとびと}の{間|あいだ}や{地域|ちいき}にどれだけ{広|ひろ}がったか。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Mobiltelefonens snabba utbredning förändrade vardagen.",
+       "ja": "{携帯電話|けいたいでんわ}の{急速|きゅうそく}な{普及|ふきゅう}が、{日常|にちじょう}を{変|か}えました。"
+      }
+     ],
+     "labelSv": "spridning",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.talrik",
@@ -226,6 +339,10 @@
       {
        "sv": "Måsarna är talrika i hamnen på sommaren.",
        "ja": "{夏|なつ}には、{港|みなと}にカモメがたくさんいます。"
+      },
+      {
+       "sv": "Det finns talrika exempel på arter som har kommit tillbaka.",
+       "ja": "{戻|もど}ってきた{種|しゅ}の{例|れい}は{数多|かずおお}くあります。"
       }
      ],
      "explanation": {
@@ -238,9 +355,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "vara talrik",
+      "talrika exempel",
+      "talrikare än förr"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.avkomma",
@@ -266,6 +392,10 @@
       {
        "sv": "Honan tar hand om sin avkomma i flera månader.",
        "ja": "メスは{何|なん}か{月|げつ}も{自分|じぶん}の{子|こ}どもの{世話|せわ}をします。"
+      },
+      {
+       "sv": "Avkommorna ärver egenskaper från båda föräldrarna.",
+       "ja": "{子|こ}どもたちは、{両親|りょうしん}の{両方|りょうほう}から{性質|せいしつ}を{受|う}け{継|つ}ぎます。"
       }
      ],
      "explanation": {
@@ -278,9 +408,18 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "få avkomma",
+      "ta hand om sin avkomma",
+      "en stor avkomma"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

@@ -9,7 +9,7 @@
  * Abstract adjectives are small symbolic scenes where the coloured idea dominates and a grey copy stands beside it
  * as contrast. Digits only; no words, no brands, no emblems and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -166,7 +166,7 @@ export const NATURE_ENV_MOTIFS: Record<string, Svg> = {
   /** lövfällning: a deciduous tree in autumn with yellow and red leaves; many leaves are falling through the air and lying in a heap on the ground under it; an orange arrow points down. */
   'nmil.lövfällning': all(bg(SKY), field(100, '#c8b070'), path('M54 112 L56 70 L46 54 M56 70 L64 50 M56 80 L70 66 M58 112 Z', WOOD, C.ink, 2.4), line('M56 112 L56 70', WOOD, 5), line('M56 112 L56 70', C.ink, 0.8),
     path('M30 56 C24 44 36 30 48 34 C54 24 72 26 76 34 C88 34 90 50 82 56 C76 62 38 64 30 56 Z', '#e8a83a', C.ink, 1.2), ...[[40, 46, RED], [62, 38, YEL], [74, 50, RED], [52, 52, ORANGE]].map(([a, b, c]) => circle(a as number, b as number, 4, c as string, null)),
-    ...[[24, 72, 20], [36, 84, -30], [84, 70, 40], [94, 88, -10], [70, 92, 60], [20, 96, -50], [46, 96, 10]].map(([a, b, r], i) => rot(a!, b!, r!, 1, path('M0 -4 C3 -2 3 2 0 4 C-3 2 -3 -2 0 -4 Z', i % 2 ? RED : YEL, C.ink, 0.6))),
+    waIn('b6-nmil-lovfallning', 4, -22, ...[[24, 72, 20], [36, 84, -30], [84, 70, 40], [94, 88, -10], [70, 92, 60], [20, 96, -50], [46, 96, 10]].map(([a, b, r], i) => rot(a!, b!, r!, 1, path('M0 -4 C3 -2 3 2 0 4 C-3 2 -3 -2 0 -4 Z', i % 2 ? RED : YEL, C.ink, 0.6)))),
     path('M30 112 C34 104 78 104 84 112 Z', '#d88a3a', C.ink, 1), arrow(102, 54, 102, 92, HL, 2.6)),
   /** ramslök: a damp forest floor carpeted with broad, shiny green leaves and round clusters of small white star flowers; next to it a garlic bulb and smell lines show the strong garlic smell. */
   'nmil.ramslök': all(bg('#d8ead2'), field(92, '#4f7a3a'), ...[10, 26, 42, 58, 74].map((x, i) => all(...[-24, -8, 10, 24].map((r) => rot(x, 112, r, 1, path('M0 0 C-5 -10 -5 -24 0 -32 C5 -24 5 -10 0 0 Z', '#5aaa40', C.ink, 0.8), line('M0 -2 L0 -28', '#3f8a2c', 0.6))), stalk(x + 2, 112, 40 + (i % 2) * 6, 0, GRASS2, 1.2),
@@ -263,8 +263,8 @@ export const NATURE_ENV_MOTIFS: Record<string, Svg> = {
   'nmil.vindpinad': all(bg(SKY), path('M4 112 C10 80 40 70 64 76 L64 112 Z', '#9aa880', C.ink, 1.2), path('M34 76 C36 64 44 56 58 50 M40 66 C48 64 54 62 60 60', 'none', '#6a4a30', 3), ellipse(56, 50, 9, 4, '#6a9a4a', C.ink, 0.9), ellipse(60, 59, 6, 3, '#6a9a4a', C.ink, 0.9), wind(6, 30, 30, C.dark), wind(10, 52, 26, C.dark), wind(4, 72, 18, C.dark), arrow(8, 44, 40, 44, C.dark, 2),
     greyed(path('M68 112 C74 96 96 92 116 96 L116 112 Z', '#9aa880', C.ink, 1.2), leafTree(92, 96, 1.1))),
   /** lavin: a huge mass of snow slides down a steep mountain slope in a cloud of white powder, towards a few small trees at the bottom; orange arrows show the snow rushing down. */
-  'nmil.lavin': all(bg(SKY), path('M4 112 L4 70 L36 16 L54 36 L116 100 L116 112 Z', '#b0bcc8', C.ink, 1.4), path('M26 34 L36 16 L46 28 Z', SNOW, C.ink, 1), path('M38 30 C50 34 56 46 70 56 C84 66 90 80 100 94 C86 98 70 92 60 82 C50 72 42 56 38 30 Z', SNOW, C.ink, 1.2),
-    ...[[92, 90, 10], [80, 84, 9], [100, 98, 8], [70, 76, 8]].map(([a, b, r]) => circle(a!, b!, r!, WHITE, C.ink, 1)), spruce(104, 112, 0.5), spruce(112, 112, 0.45), spruce(16, 112, 0.5), arrow(52, 46, 72, 66, HL, 2.6), arrow(70, 68, 88, 86, HL, 2.6)),
+  'nmil.lavin': all(bg(SKY), path('M4 112 L4 70 L36 16 L54 36 L116 100 L116 112 Z', '#b0bcc8', C.ink, 1.4), path('M26 34 L36 16 L46 28 Z', SNOW, C.ink, 1), waIn('b6-nmil-lavin', -22, -26, path('M38 30 C50 34 56 46 70 56 C84 66 90 80 100 94 C86 98 70 92 60 82 C50 72 42 56 38 30 Z', SNOW, C.ink, 1.2),
+    ...[[92, 90, 10], [80, 84, 9], [100, 98, 8], [70, 76, 8]].map(([a, b, r]) => circle(a!, b!, r!, WHITE, C.ink, 1))), spruce(104, 112, 0.5), spruce(112, 112, 0.45), spruce(16, 112, 0.5), arrow(52, 46, 72, 66, HL, 2.6), arrow(70, 68, 88, 86, HL, 2.6)),
   /** fjällripa: a plump grouse-like bird in white winter plumage sits in the snow, with feathered white feet, a black tail edge, a small black bill and a red comb over the eye; a small inset shows the same bird brown-grey in summer. */
   'nmil.fjällripa': all(bg('#e4ecf2'), rect(4, 86, 112, 26, SNOW, 0, C.ink, 1), ...[[54, 18], [80, 10], [104, 22], [96, 44], [50, 46]].map(([a, b]) => flake(a!, b!, 3)),
     at(66, 96, 2, path('M-16 -4 L-20 -2 L-16 0 Z', '#2e2e36', C.ink, 0.8), ellipse(0, -8, 14, 9, WHITE, C.ink, 1.2), circle(10, -18, 6, WHITE, C.ink, 1.1), path('M15 -18 L19 -17 L15 -16 Z', C.ink, C.ink, 0.6), path('M8 -23 C10 -26 13 -25 13 -22 Z', RED, C.ink, 0.5), circle(11.5, -19.5, 0.9, C.ink, null), line('M8 -20 L14 -20', C.ink, 0.8), ellipse(-2, 1, 3, 2, WHITE, C.ink, 0.7), ellipse(4, 1, 3, 2, WHITE, C.ink, 0.7)),

@@ -1,11 +1,11 @@
 {
  "id": "m.ekologiska-nischer",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Ekologiska nischer",
  "titleJa": "{生態的地位|せいたいてきちい}（ニッチ）",
- "descriptionSv": "Ekologiska nischer: ekologisk nisch, resurs, konkurrera, överlappa, samexistera, dela på, dagaktiv, nattaktiv, födosöka, räv, generalist, specialist, insektsätare, symbios, parasit och värd.",
- "descriptionJa": "{生態的地位|せいたいてきちい}：{生態的地位|せいたいてきちい}、{資源|しげん}、{競合|きょうごう}する、{重|かさ}なり{合|あ}う、{共存|きょうぞん}する、{分|わ}け{合|あ}う、{昼行性|ちゅうこうせい}の、{夜行性|やこうせい}の、{餌|えさ}を{探|さが}す、キツネ、ジェネラリスト、スペシャリスト、{食虫動物|しょくちゅうどうぶつ}、{共生|きょうせい}、{寄生生物|きせいせいぶつ}、{宿主|しゅくしゅ}。",
+ "descriptionSv": "Lär dig vad en arts roll i ekosystemet är, hur arter delar på mat och plats, till exempel genom att vara aktiva vid olika tider, och hur arter kan leva tillsammans i symbios eller som parasit och värd.",
+ "descriptionJa": "{生態系|せいたいけい}の{中|なか}での{種|しゅ}の{役割|やくわり}とは{何|なに}か、{種|しゅ}どうしが{活動|かつどう}する{時間|じかん}をずらすなどして{食|た}べ{物|もの}や{場所|ばしょ}をどう{分|わ}け{合|あ}うのか、そして{共生|きょうせい}や{寄生|きせい}のように{種|しゅ}がいっしょに{生|い}きる{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R05-A05-T01",
  "tags": [
   "natur",
@@ -89,7 +89,7 @@
    "Varje art har en ekologisk nisch. Nischen är artens roll i ekosystemet: vad den äter, var och när den letar efter mat och vilka andra arter den påverkar.",
    "Två arter som använder exakt samma resurser kan inte leva länge på samma plats. De konkurrerar om maten, och till slut tar den ena över. Men om nischerna bara överlappar lite, kan arterna samexistera.",
    "Ormvråken och kattugglan äter båda möss. Men ormvråken är dagaktiv, och kattugglan är nattaktiv. De födosöker alltså vid olika tider och kan dela på samma skog.",
-   "Räven är en generalist. Den äter möss, fåglar, insekter, bär och till och med matrester. Vissa fjärilar är i stället specialister: deras larver kan bara äta en enda sorts växt. Igelkotten är en insektsätare, men den äter också sniglar och maskar. Specialister har svårare än generalister när miljön förändras.",
+   "Räven är en generalist. Den äter möss, fåglar, insekter, bär och till och med matrester. Igelkotten är en insektsätare, men den äter också sniglar och maskar. Vissa fjärilar är i stället specialister: deras larver kan bara äta en enda sorts växt. Specialister har svårare än generalister när miljön förändras.",
    "Arter kan också leva tillsammans på andra sätt. I en symbios hjälper två arter varandra, till exempel svampar och träd. En parasit lever däremot på en annan art, sin värd, och tar mat från den. Fästingen är en parasit, och rådjuret kan vara dess värd."
   ],
   "questions": [
@@ -158,10 +158,36 @@
    }
   ],
   "factSources": [
-   "Konkurrensuteslutningsprincipen: två arter med exakt samma nisch kan inte leva länge på samma plats.",
-   "Ormvråken jagar på dagen och kattugglan på natten; båda tar gärna sorkar och möss.",
-   "Rävar är allätare som anpassar sig till många miljöer; igelkottar äter främst insekter men också sniglar och maskar.",
-   "Många träd lever i symbios med svampar (mykorrhiza); fästingar suger blod från bland annat rådjur."
+   {
+    "text": "Två arter med exakt samma nisch kan inte leva länge på samma plats (konkurrensuteslutningsprincipen).",
+    "source": "Nationalencyklopedin, ”ekologisk nisch”, ”konkurrens”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Ormvråken jagar på dagen och kattugglan på natten. Båda tar gärna sorkar och möss.",
+    "source": "SLU Artdatabanken, ”Ormvråk”, ”Kattuggla”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Räven äter smådjur, fåglar, insekter, bär och matavfall. Igelkotten äter främst insekter men också sniglar och maskar.",
+    "source": "Nationalencyklopedin, ”räv”, ”igelkott”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Larverna hos vissa fjärilar kan bara äta en enda växtart.",
+    "source": "SLU Artdatabanken",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Många träd lever i symbios med svampar (mykorrhiza). Fästingar suger blod från bland annat rådjur.",
+    "source": "Nationalencyklopedin, ”mykorrhiza”, ”fästingar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +198,6 @@
    "Kan du ge ett exempel på två arter som samexisterar?",
    "Vilka resurser konkurrerar människor om i en stad?"
   ]
- }
+ },
+ "standard": 2
 }
