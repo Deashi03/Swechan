@@ -1,11 +1,11 @@
 {
  "id": "m.amerikas-lander-och-huvudstader",
- "contentVersion": 8,
+ "contentVersion": 9,
  "updatedAt": "2026-12-09",
  "titleSv": "Amerikas länder och huvudstäder",
  "titleJa": "アメリカ{大陸|たいりく}の{国|くに}と{首都|しゅと}",
- "descriptionSv": "Amerikas länder och huvudstäder: världsdel, gräns, kanadensare, amerikan, förbundsstat, delstat, provins, huvudstad, mexikan, folkmängd, officiellt språk, spanska, brasilianare, portugisiska, republik, valuta och dollar.",
- "descriptionJa": "アメリカ{大陸|たいりく}の{国|くに}と{首都|しゅと}：{大陸|たいりく}、{国境|こっきょう}、カナダ{人|じん}、アメリカ{人|じん}、{連邦国家|れんぽうこっか}、{州|しゅう}、{州|しゅう}・{地方|ちほう}、{首都|しゅと}、メキシコ{人|じん}、{人口|じんこう}、{公用語|こうようご}、スペイン{語|ご}、ブラジル{人|じん}、ポルトガル{語|ご}、{共和国|きょうわこく}、{通貨|つうか}、ドル。",
+ "descriptionSv": "Du lär dig om de största länderna i Amerika: deras huvudstäder, språk, valutor och hur de styrs, och vad man kallar människorna som bor där.",
+ "descriptionJa": "アメリカ{大陸|たいりく}の{主|おも}な{国|くに}について、{首都|しゅと}、{言語|げんご}、{通貨|つうか}、{国|くに}のしくみ、そしてそこに{住|す}む{人|ひと}の{呼|よ}び{方|かた}を{学|まな}びます。",
  "categoryId": "R05-A06-T05",
  "tags": [
   "geografi",
@@ -93,7 +93,7 @@
   "paragraphs": [
    "Amerika består av två världsdelar, Nordamerika och Sydamerika. Tillsammans har de 35 länder. I norr finns tre stora länder: Kanada, USA och Mexiko. Kanada och USA har världens längsta gräns mellan två länder, och de flesta kanadensare bor ganska nära gränsen. Många amerikaner reser till Kanada på semester.",
    "Kanada, USA och Mexiko är förbundsstater. USA har 50 delstater och Mexiko 31. Kanada har tio provinser. Kanadas huvudstad är Ottawa, inte den största staden Toronto. På samma sätt är Washington huvudstad i USA, fast New York är mycket större.",
-   "Mexikos huvudstad Mexico City är en av världens största städer, och nästan alla mexikaner har släkt eller vänner där. Landet har en folkmängd på omkring 130 miljoner. I Mexiko och i de flesta länder i Centralamerika och Sydamerika är spanska det officiella språket.",
+   "Mexikos huvudstad Mexico City är en av världens största städer, och över 20 miljoner mexikaner bor i och runt staden. Landet har en folkmängd på omkring 130 miljoner. I Mexiko och i de flesta länder i Centralamerika och Sydamerika är spanska det officiella språket.",
    "Brasilien är det största landet i Sydamerika. Det har gräns mot alla länder i världsdelen utom Chile och Ecuador. Brasilianare talar portugisiska. Huvudstaden Brasilia byggdes mitt i landet och blev huvudstad 1960. Före det var Rio de Janeiro huvudstad.",
    "De flesta länder i Amerika är republiker, men i Kanada och i flera länder i Karibien är kungen i Storbritannien också kung. Varje land har sin egen valuta. USA och Kanada har var sin dollar, och några länder, till exempel Ecuador, använder samma dollar som USA."
   ],
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Nord- och Sydamerika (med Centralamerika och Karibien) har 35 självständiga stater som är medlemmar i FN. I svensk skola räknas Nordamerika och Sydamerika som två världsdelar (FN:s statistikavdelning, M49; Nationalencyklopedin).",
-   "Gränsen mellan Kanada och USA är cirka 8 900 km lång, världens längsta gräns mellan två länder; omkring tre fjärdedelar av kanadensarna bor inom cirka 160 km från gränsen (Encyclopaedia Britannica, ”Canada”; Statistics Canada).",
-   "USA har 50 delstater. Mexiko har 32 federala enheter: 31 delstater och huvudstaden Mexico City. Kanada har tio provinser och tre territorier. Kanadas huvudstad är Ottawa och dess största stad Toronto (Britannica).",
-   "Mexikos folkmängd är omkring 130 miljoner (FN, World Population Prospects 2024). Brasilien gränsar till alla länder i Sydamerika utom Chile och Ecuador. Brasilia blev huvudstad 1960 och ersatte Rio de Janeiro (Britannica, ”Brazil”, ”Brasilia”).",
-   "Kanada och flera länder i Karibien (bland andra Jamaica och Bahamas) har kung Charles III som statschef. Ecuador har använt amerikanska dollar som valuta sedan 2000 (Britannica, ”Ecuador”)."
+   {
+    "text": "Nord- och Sydamerika (med Centralamerika och Karibien) har 35 självständiga stater som är medlemmar i FN. I svensk skola räknas Nordamerika och Sydamerika som två världsdelar.",
+    "source": "FN:s statistikavdelning, M49; Nationalencyklopedin, ”Amerika”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Gränsen mellan Kanada och USA är omkring 8 900 km lång, världens längsta gräns mellan två länder; ungefär tre fjärdedelar av kanadensarna bor inom omkring 160 km från gränsen.",
+    "source": "Encyclopaedia Britannica, ”Canada”; Statistics Canada",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "USA har 50 delstater. Mexiko har 32 federala enheter: 31 delstater och huvudstaden Mexico City. Kanada har tio provinser och tre territorier, och Kanadas huvudstad är Ottawa, medan Toronto är största stad.",
+    "source": "Encyclopaedia Britannica, ”United States”, ”Mexico”, ”Canada”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Mexikos folkmängd var omkring 131 miljoner 2024, och storstadsregionen runt Mexico City har över 20 miljoner invånare. Brasilien gränsar till alla länder i Sydamerika utom Chile och Ecuador. Brasilia blev huvudstad 1960 och ersatte Rio de Janeiro.",
+    "source": "FN, World Population Prospects 2024 och World Urbanization Prospects; Encyclopaedia Britannica, ”Brazil”, ”Brasília”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Kanada och flera länder i Karibien (bland andra Jamaica och Bahamas) har kung Charles III som statschef. Ecuador har använt amerikanska dollar som valuta sedan 2000.",
+    "source": "Encyclopaedia Britannica, ”Commonwealth realm”, ”Ecuador”",
+    "checked": "2026-12-09",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Vad är skillnaden mellan en delstat i USA och en prefektur i Japan?",
    "Talar du något annat språk än japanska och svenska, till exempel spanska eller portugisiska?"
   ]
- }
+ },
+ "standard": 2
 }
