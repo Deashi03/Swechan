@@ -7,7 +7,7 @@
  * flags are plain colour fields. Digits only; no words, no brands, no pointing fingers. Abstract words are small
  * symbolic scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, note } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -276,11 +276,11 @@ export const SOUTH_ASIAN_HISTORY_MOTIFS: Record<string, Svg> = {
     sit(30, 112, 0.6, C.white, { mood: 'calm', head: g('translate(0 4)', circle(0, -56, 0.1, C.skin, null)), hair: '#e8e2d4' }), handS(44, 80), at(28, 84, 1, ellipse(0, 0, 6, 4, '#f4f1ea', C.ink, 0.9)), ring(76, 74, 26)),
   'sydas.protestmarsch': all(bg(), path('M4 112 L52 54 L68 54 L116 112 Z', '#d9c49a', C.ink, 1.2), path('M4 54 L52 54 L4 112 Z M68 54 L116 54 L116 112 Z', GRASS, null), sunD(98, 22, 6),
     ...[[56, 58, 0.14], [62, 60, 0.14], [54, 64, 0.18], [64, 66, 0.18], [52, 74, 0.24], [68, 76, 0.24]].map(([x, y, s]) => stand(x!, y!, s!, fig(60, [C.white, '#f2c14e', C.pink][Math.round(x! + y!) % 3]!, 'calm'))),
-    stand(56, 98, 0.36, dhotiMan(60, 1, 'calm'), reach(60, 1, 1, 82, 94)), line('M82 70 L82 112', WOOD, 1.6),
-    stand(36, 108, 0.36, fig(60, C.white, 'smile'), reach(60, 1, 1, 46, 60)), stand(86, 112, 0.36, sari(60, 1, '#f2c14e')), line('M46 60 L46 92', WOOD, 1.4), rect(46, 52, 22, 12, '#3a9a5a', 1, C.ink, 1),
+    waBob('sydas-marsch', 1.6, stand(56, 98, 0.36, dhotiMan(60, 1, 'calm'), reach(60, 1, 1, 82, 94)), line('M82 70 L82 112', WOOD, 1.6),
+    stand(36, 108, 0.36, fig(60, C.white, 'smile'), reach(60, 1, 1, 46, 60)), stand(86, 112, 0.36, sari(60, 1, '#f2c14e')), line('M46 60 L46 92', WOOD, 1.4), rect(46, 52, 22, 12, '#3a9a5a', 1, C.ink, 1)),
     arrow(100, 94, 82, 64, HL, 2.4)),
   'sydas.hungerstrejk': all(bg('#f6eedc'), field(104, '#d9c49a'), sit(44, 108, 0.75, C.white, { mood: 'frown' }), at(44, 108, 0.75, line('M-15 -30 L11 -21 M15 -30 L-11 -21', C.ink, 7.4), line('M-15 -30 L11 -21 M15 -30 L-11 -21', C.skin, 5), circle(11, -21, 3, C.skin, C.ink, 1), circle(-11, -21, 3, C.skin, C.ink, 1)),
-    at(86, 100, 1, ellipse(0, 0, 14, 5, C.white, C.ink, 1.3), path('M-9 -2 C-8 -8 8 -8 9 -2 Z', '#e9b44c', C.ink, 1), circle(-3, -5, 2, '#5aa66a', null)), ban(86, 96, 15, 2.6),
+    at(86, 100, 1, ellipse(0, 0, 14, 5, C.white, C.ink, 1.3), path('M-9 -2 C-8 -8 8 -8 9 -2 Z', '#e9b44c', C.ink, 1), circle(-3, -5, 2, '#5aa66a', null)), waPulse('sydas-hstrejk', ban(86, 96, 15, 2.6)),
     at(84, 36, 1, rect(-20, -16, 40, 32, C.white, 2, C.ink, 1.3), rect(-20, -16, 40, 7, RED, 2, C.ink, 1.1), ...[1, 2, 3, 4, 5, 6].map((n) => all(`<text x="${-14 + ((n - 1) % 3) * 13}" y="${2 + Math.floor((n - 1) / 3) * 10}" font-family="system-ui,sans-serif" font-weight="700" font-size="7" text-anchor="middle" fill="${C.ink}">${n}</text>`, line(`M${-18 + ((n - 1) % 3) * 13} ${-4 + Math.floor((n - 1) / 3) * 10} l7 6 M${-11 + ((n - 1) % 3) * 13} ${-4 + Math.floor((n - 1) / 3) * 10} l-7 6`, RED, 1)))),
     ring(86, 96, 18)),
   // 2427 Sydasiens moderna stater

@@ -24,10 +24,18 @@
       {
        "sv": "Storvesiren styrde mötet när sultanen inte var där.",
        "ja": "スルタンがいないときは、{大宰相|だいさいしょう}が{会議|かいぎ}を{取|と}り{仕切|しき}りました。"
+      },
+      {
+       "sv": "Sultanen kunde avsätta storvesiren när han ville.",
+       "ja": "スルタンはいつでも{大宰相|だいさいしょう}を{解任|かいにん}することができました。"
       }
      ],
+     "collocations": [
+      "sultanens storvesir",
+      "utnämna en ny storvesir"
+     ],
      "explanation": {
-      "sv": "Storvesiren var sultanens närmaste man och styrde riket i arbetet varje dag. Han bestämde över armén och ämbetsmännen. En duktig storvesir kunde ha mycket makt, men sultanen kunde också avsätta honom när han ville.",
+      "sv": "Storvesiren var sultanens närmaste man och styrde riket åt honom varje dag. Han bestämde över armén och ämbetsmännen. En duktig storvesir kunde ha mycket makt, men sultanen kunde också avsätta honom när han ville.",
       "ja": "{大宰相|だいさいしょう}はスルタンの{右腕|みぎうで}で、{日々|ひび}の{政治|せいじ}を{行|おこな}いました。{会議|かいぎ}や{軍|ぐん}、{官僚|かんりょう}を{率|ひき}いました。{有能|ゆうのう}な{大宰相|だいさいしょう}は{大|おお}きな{権力|けんりょく}をもつこともありましたが、スルタンはいつでも{彼|かれ}を{解任|かいにん}することができました。"
      },
      "tags": [
@@ -39,7 +47,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.janitsjar",
@@ -65,7 +77,15 @@
       {
        "sv": "Janitsjarerna bar höga vita mössor.",
        "ja": "イェニチェリは{白|しろ}くて{高|たか}い{帽子|ぼうし}をかぶっていました。"
+      },
+      {
+       "sv": "År 1826 avskaffades janitsjarerna.",
+       "ja": "1826{年|ねん}にイェニチェリは{廃止|はいし}されました。"
       }
+     ],
+     "collocations": [
+      "sultanens janitsjarer",
+      "en kår av janitsjarer"
      ],
      "explanation": {
       "sv": "Janitsjarerna var sultanens bästa soldater från 1300-talet. Under lång tid togs pojkar från kristna familjer på Balkan, fick bli muslimer och lärde sig att bli soldater. Janitsjarerna fick lön och var bland de första i Europa som hade gevär. Senare fick de så mycket makt att de stoppade reformer, och år 1826 avskaffades de.",
@@ -80,7 +100,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.basar",
@@ -106,11 +130,20 @@
       {
        "sv": "På basaren köpte vi kryddor och mattor.",
        "ja": "バザールで、わたしたちはスパイスとじゅうたんを{買|か}いました。"
+      },
+      {
+       "sv": "I basaren finns tusentals små affärer.",
+       "ja": "そのバザールには{何千|なんぜん}もの{小|ちい}さな{店|みせ}があります。"
       }
      ],
+     "labelSv": "marknad",
+     "collocations": [
+      "den stora basaren i Istanbul",
+      "handla på basaren"
+     ],
      "explanation": {
-      "sv": "En basar är en marknad med många stånd och små affärer som ligger tätt intill varandra. Den stora basaren i Istanbul började byggas på 1400-talet och har tusentals affärer. På svenska kan basar också betyda en försäljning där man samlar in pengar, till exempel i en skola eller kyrka.",
-      "ja": "「basar」は、{屋台|やたい}や{小|ちい}さな{店|みせ}がぎっしりと{並|なら}ぶ{市場|いちば}です。イスタンブールのグランドバザールは15{世紀|せいき}に{建設|けんせつ}が{始|はじ}まり、{何千|なんぜん}もの{店|みせ}があります。スウェーデン{語|ご}の「basar」には、{学校|がっこう}や{教会|きょうかい}などでお{金|かね}を{集|あつ}めるための{販売会|はんばいかい}（バザー）という{意味|いみ}もあります。"
+      "sv": "En basar är en marknad med många stånd och små affärer som ligger tätt intill varandra. Den stora basaren i Istanbul började byggas på 1400-talet och har tusentals affärer.",
+      "ja": "「basar」は、{屋台|やたい}や{小|ちい}さな{店|みせ}がぎっしりと{並|なら}ぶ{市場|いちば}です。イスタンブールのグランドバザールは15{世紀|せいき}に{建設|けんせつ}が{始|はじ}まり、{何千|なんぜん}もの{店|みせ}があります。"
      },
      "tags": [
       "historia",
@@ -119,9 +152,34 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.basar.2",
+     "ja": "バザー（{慈善|じぜん}{販売会|はんばいかい}）",
+     "defSv": "En försäljning där man samlar in pengar till något, till exempel i en skola eller en kyrka.",
+     "defJa": "{学校|がっこう}や{教会|きょうかい}などで、{何|なに}かのためにお{金|かね}を{集|あつ}める{販売会|はんばいかい}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Klassen hade en basar för att få pengar till resan.",
+       "ja": "クラスは{旅行|りょこう}のお{金|かね}を{集|あつ}めるためにバザーを{開|ひら}きました。"
+      }
+     ],
+     "labelSv": "försäljning",
+     "level": "B1",
+     "tags": [],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.upplösning",
@@ -147,7 +205,16 @@
       {
        "sv": "Efter rikets upplösning bildades flera nya stater.",
        "ja": "{帝国|ていこく}が{解体|かいたい}した{後|あと}、いくつもの{新|あたら}しい{国|くに}ができました。"
+      },
+      {
+       "sv": "Sovjetunionens upplösning år 1991 gav femton nya stater.",
+       "ja": "1991{年|ねん}のソ{連|れん}{崩壊|ほうかい}によって、15の{新|あたら}しい{国|くに}が{生|う}まれました。"
       }
+     ],
+     "collocations": [
+      "rikets upplösning",
+      "Sovjetunionens upplösning",
+      "vara i upplösning"
      ],
      "explanation": {
       "sv": "Upplösning betyder här att något stort går sönder och slutar att finnas. Man talar om det osmanska rikets upplösning efter första världskriget eller om Sovjetunionens upplösning år 1991. Verbet är upplösa eller lösa upp. Ordet har också andra betydelser, till exempel hur skarp en bild är på en skärm.",
