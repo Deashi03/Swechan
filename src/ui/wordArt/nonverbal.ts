@@ -5,7 +5,7 @@
  * by one; postures use a posable figure (front or side view) so that the body itself shows the word.
  * Speech bubbles hold icons and sound shapes, never words. Swedish gestures are drawn as done in Sweden.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { all, arrow, C, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
 import { HL, arm, cup, heart } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
 import { type Build } from './figures';
@@ -328,6 +328,6 @@ export const NONVERBAL_MOTIFS: Record<string, Svg> = {
   'gest.avvisande': all(ground, fig(26, C.green, 'smile'), arm(37, 40, 52, 52), cup(54, 48), pose({ n: [92, 52], h: [94, 82], head: [96, 40], top: C.lilac, long: true, mood: 'flat', look: [1.4, 0], arms: [[[80, 56], [72, 46]], [[106, 66], [108, 80]]], legs: [[[90, 96], [88, 110]], [[98, 96], [100, 110]]] }), g('translate(70 42)', rect(-4, -8, 8, 14, C.skin, 3, C.ink, 1.2))),
   'gest.inbjudande': all(ground, rect(76, 26, 34, 86, '#f6e6b8', 1, C.ink, 1.6), path('M76 26 L62 32 L62 112 L76 112 Z', '#c8925a', C.ink, 1.4), stand(40, { top: C.orange, long: true, mood: 'laugh', arms: [[[22, 56], [10, 44]], [[58, 56], [70, 44]]] }), heart(40, 14, 0.7), sparkle(96, 40, 4)),
   'gest.taktlös': all(ground, fig(24, C.navy, 'laugh'), say(48, 18, 30, 20, 34, 30, all(rect(40, 18, 16, 8, '#f6d8a8', 1, C.ink, 1), line('M44 18 L44 12 M48 18 L48 12 M52 18 L52 12', C.red, 1.6), qm(60, 14, 10))), F2({ x: 76, top: C.orange, hairStyle: 'long', mood: 'angry' }), F2({ x: 104, h: 0.85, top: C.green, mood: 'shock' })),
-  'gest.trampa-i-klaveret': all(rect(6, 64, 108, 30, C.white, 2, C.ink, 1.8), ...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => line(`M${18 + i * 12} 64 L${18 + i * 12} 94`, C.ink, 1.2)), ...[0, 1, 3, 4, 5, 7].map((i) => rect(14 + i * 12, 64, 8, 18, C.ink, 1, null)), path('M56 26 L64 26 L64 58 L80 62 C84 64 82 70 78 70 L54 68 Z', C.black, C.ink, 1.4), rect(54, 10, 12, 18, C.navy, 1, C.ink, 1.4), line('M24 40 l4 -6 l3 6 l4 -6 M92 36 l4 -6 l3 6 l4 -6', '#e8302c', 2), noteI(30, 30, 0.9, '#e8302c'), noteI(98, 24, 0.9, '#e8302c'), bolt(84, 52, 0.7)),
+  'gest.trampa-i-klaveret': all(rect(6, 64, 108, 30, C.white, 2, C.ink, 1.8), ...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => line(`M${18 + i * 12} 64 L${18 + i * 12} 94`, C.ink, 1.2)), ...[0, 1, 3, 4, 5, 7].map((i) => rect(14 + i * 12, 64, 8, 18, C.ink, 1, null)), waIn('gest-trampa', 0, -12, path('M56 26 L64 26 L64 58 L80 62 C84 64 82 70 78 70 L54 68 Z', C.black, C.ink, 1.4), rect(54, 10, 12, 18, C.navy, 1, C.ink, 1.4)), line('M24 40 l4 -6 l3 6 l4 -6 M92 36 l4 -6 l3 6 l4 -6', '#e8302c', 2), waPulse('gest-trampa-l', noteI(30, 30, 0.9, '#e8302c'), noteI(98, 24, 0.9, '#e8302c'), bolt(84, 52, 0.7))),
   'gest.genomskåda': all(face(44, 60, 28, { b: -1, ba: 4, mc: -0.5, mw: 0.6 }), g('rotate(-12 60 60)', mask(62, 58, 22)), line('M70 92 L70 108', C.brown, 3), mag(90, 30, 14, all(path('M80 28 q4 -3 8 0 M92 28 q4 -3 8 0', 'none', C.ink, 1.6))), line('M30 40 l-6 -4', HL, 1.4)),
 };
