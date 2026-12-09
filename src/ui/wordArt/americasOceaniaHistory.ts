@@ -7,7 +7,7 @@
  * wear plain everyday clothes (no feather headdresses or other clichés). Digits only; no words, no brands, no
  * pointing fingers. Abstract words are small symbolic scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -228,19 +228,19 @@ export const AMERICAS_OCEANIA_MOTIFS: Record<string, Svg> = {
     stand(38, 112, 0.66, fig(60, '#e0b23c', 'smile', { skin: DSKIN, hair: '#2a2420', bottom: '#3a3a40' }))),
   'amoc.straffkoloni': all(bg(), sea(70), ship(30, 72, 0.7), field(84, '#d9c49a'), fence(66, 112, 84, 12), ...[72, 84, 96].map((x) => tent(x, 82, 1)),
     ...[44, 56].map((x) => stand(x, 104, 0.32, fig(60, '#e8dcc0', 'frown', { bottom: '#e8dcc0' }), on(60, 1, line('M-8 -30 L8 -30 M-10 -16 L10 -16', '#7a7a80', 2.4), chain(-10, 46, 10, 46, 4)))), stand(104, 108, 0.34, fig(60, '#c8372d', 'calm', { bottom: C.white }), on(60, 1, hatL('#22252e'))), oval(86, 76, 26, 14)),
-  'amoc.deportera': all(bg(), sea(64), greyed(path('M4 64 L4 40 L22 36 L30 64 Z', '#a9c98a', C.ink, 1.2)), path('M116 64 L116 46 L98 44 L92 64 Z', RED_EARTH, C.ink, 1.2), ship(60, 72, 0.9), stand(54, 70, 0.26, fig(60, '#e8dcc0', 'frown')), stand(68, 70, 0.26, fig(60, '#c8372d', 'calm')), arrow(28, 92, 94, 92, HL, 2.8)),
+  'amoc.deportera': all(bg(), sea(64), greyed(path('M4 64 L4 40 L22 36 L30 64 Z', '#a9c98a', C.ink, 1.2)), path('M116 64 L116 46 L98 44 L92 64 Z', RED_EARTH, C.ink, 1.2), waIn('amoc-deportera-skepp', -16, 0, ship(60, 72, 0.9), stand(54, 70, 0.26, fig(60, '#e8dcc0', 'frown')), stand(68, 70, 0.26, fig(60, '#c8372d', 'calm'))), arrow(28, 92, 94, 92, HL, 2.8)),
   'amoc.fårfarm': all(bg(), field(66, '#b8d48a'), at(92, 66, 1, rect(-14, -14, 28, 14, C.white, 0, C.ink, 1.2), path('M-16 -14 L0 -24 L16 -14 Z', '#b65a3a', C.ink, 1.2)), at(20, 66, 1, line('M0 0 L0 -30', C.ink, 1.4), ...range(6).map((i) => g(`translate(0 -30) rotate(${i * 60})`, path('M0 0 L2 -8 L-2 -8 Z', SILVER, C.ink, 0.6)))),
     fence(6, 114, 108, 8), ...[[26, 86], [46, 80], [66, 88], [86, 84], [36, 100], [60, 102], [94, 100]].map(([x, y]) => sheep(x!, y!, 1)), oval(60, 92, 50, 20)),
   'amoc.guldrush': all(bg(), field(70, '#c9b07a'), rect(4, 92, 112, 20, SEA, 0, null), waves(8, 108, 100), ...[[20, 66], [34, 64], [90, 64], [104, 66]].map(([x, y]) => tent(x!, y!, 1.2)),
     ...[30, 54, 78].map((x, i) => stand(x, 94, 0.34, fig(60, ['#c8372d', '#3f7ab8', '#4f9d69'][i]!, 'laugh'), on(60, 1, hatL('#6a5a4a')), reach(60, 1, 1, 78, 40))), ...[[42, 96], [66, 98], [90, 96]].map(([x, y]) => ellipse(x!, y!, 7, 2.4, IRON, C.ink, 1)),
-    nugget(42, 95), nugget(66, 97), nugget(90, 95), arrow(6, 44, 22, 52, HL, 2), arrow(114, 44, 98, 52, HL, 2), tiny(10, 40, 0.9, C.denim), tiny(110, 40, 0.9, '#8a6bbf'), sparkle(66, 86, 3)),
+    nugget(42, 95), nugget(66, 97), nugget(90, 95), waIn('amoc-guldrush-in', 0, -8, arrow(6, 44, 22, 52, HL, 2), arrow(114, 44, 98, 52, HL, 2), tiny(10, 40, 0.9, C.denim), tiny(110, 40, 0.9, '#8a6bbf')), sparkle(66, 86, 3)),
   'amoc.maori': all(bg(), path('M4 84 C24 64 44 70 60 60 C78 50 96 58 116 52 L116 112 L4 112 Z', '#7fbf5a', C.ink, 1.2),
     at(78, 96, 1, rect(-18, -20, 36, 20, '#8a3a2a', 0, C.ink, 1.3), path('M-24 -18 L0 -38 L24 -18 L18 -18 L0 -32 L-18 -18 Z', '#a8482e', C.ink, 1.2), path('M-3 0 L-3 -12 L3 -12 L3 0 Z', C.dark, null), line('M-14 -18 L-14 0 M14 -18 L14 0', '#e8dcc0', 1.4)),
     at(98, 24, 0.55, path('M0 -24 C6 -18 4 -10 8 -4 L2 0 C-2 -6 -6 -14 0 -24 Z M2 4 C8 8 6 16 0 22 C-6 24 -10 20 -6 14 C-2 10 -2 6 2 4 Z', '#7fbf5a', C.ink, 1.6)), ring(98, 24, 16),
     stand(34, 112, 0.62, fig(60, '#2f4a7a', 'smile', { skin: MSKIN, hairStyle: 'long', bottom: '#3a3a40' }))),
   'amoc.markrättighet': all(bg('#eef3e6'), path('M10 104 L30 70 L110 70 L96 104 Z', '#b8d48a', C.ink, 1.4), `<path d="M10 104 L30 70 L110 70 L96 104 Z" fill="none" stroke="${HL}" stroke-width="2.4" stroke-dasharray="4 3"/>`, tree(90, 86, 0.4, '#4f8a3a'),
     stand(54, 96, 0.5, fig(60, '#4f9d69', 'smile', { skin: DSKIN, bottom: '#3a3a40' }), reach(60, 1, 1, 84, 40, DSKIN)), doc(78, 36, 1.1), greyed(at(22, 34, 1, fence(-12, 12, 0, 10))), ban(22, 30, 12)),
-  'amoc.omhänderta.2': all(bg('#efe9df'), field(102, '#cbbd94'), at(98, 96, 1, path('M-18 0 L-18 -12 L-10 -20 L14 -20 L18 -12 L18 0 Z', '#4a4e58', C.ink, 1.2), circle(-10, 2, 4, C.dark, null), circle(10, 2, 4, C.dark, null), rect(-8, -18, 8, 6, '#bfe3f5', 1, null)),
+  'amoc.omhänderta.2': all(bg('#efe9df'), field(102, '#cbbd94'), waIn('amoc-omhanderta-bil', 12, 0, at(98, 96, 1, path('M-18 0 L-18 -12 L-10 -20 L14 -20 L18 -12 L18 0 Z', '#4a4e58', C.ink, 1.2), circle(-10, 2, 4, C.dark, null), circle(10, 2, 4, C.dark, null), rect(-8, -18, 8, 6, '#bfe3f5', 1, null))),
     stand(70, 104, 0.5, fig(60, '#2f4a7a', 'calm', { bottom: '#2f4a7a' }), on(60, 1, hatL('#2f4a7a')), reach(60, 1, -1, 36, 72)), stand(48, 104, 0.3, fig(60, '#e0b23c', 'frown', { skin: DSKIN })),
     stand(18, 108, 0.5, fig(60, '#c8372d', 'frown', { skin: DSKIN, hairStyle: 'long' }), reach(60, 1, 1, 90, 60, DSKIN)), sweat(20, 60), ring(48, 88, 14)),
 };
