@@ -623,3 +623,12 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R05-A04, svenska:** *ollon* (kroppsdel) visas som annan betydelse i *Svenska lövträd*; vardagsbetydelsen först för *knöl*, *ettårig*, *flerårig* och svampbetydelsen först för *lamell* kan diskuteras; *spricka.2*, *stärkelse.2*, *kalka.2* är mindre centrala; odörtens förväxlingsart "dill" är ändrad till "flera ätliga förväxlingsarter"
 - **B6 R05-A04, japanska:** styvmorsviolens saga säger 継母 men svenskan "en elak mamma" (ordförrådet); japanskan nämner Linné vid namn, svenskan inte
 - **Till R01 (`m-forvaringskarl-och-burkar`):** *tät* saknar betydelsen "ofta" (med täta mellanrum)
+
+- **B6 Kommunikation & samspel (R02-A05), svenska:**
+  - nya betydelser och nivåer att granska: *kovändning.2* (förenklad utan ordet segel), *hålla med.2* (förse med kläder, ålderdomligt), *gå på.3* (fortsätta, vardagligt), C1 på *hävda.2*, *medge.2*, *konsekvens.2*, *belägg.2*; B2/C1 på *bryta upp.3*, *rasera.2*, *förhandling.2*, *öppenhet.2*; *lyssna av* (läkare) och *skina upp* (väder) som egna betydelser; *tvetydig.2* (sexuell dubbelbetydelse) bör granskas av en människa
+  - inte tillagda: *tilltal* (dragningskraft), *ytlig* om kunskaper som egen betydelse, *eka* (båt), *med detsamma* som egen post
+  - omskrivet för ordförrådsspärren: "Bättre än så kan man inte veta något." (*se med egna ögon*); "helt apropå" ligger i usageNote
+  - förväxlingsord som bara fått synonymlänk: *återgälda*, *taktlös*, *ha förhinder*; relationen `near` för *sluten* ~ *avvisande*/*distanserad*
+  - *sänka axlarna* har kvar en definition som börjar med "Också:"
+- **B6 R02-A05, fakta att kontrollera:** kulturpåståenden i *Gester i olika kulturer* (nickning, V-tecknet i Storbritannien, att hålla tummarna), Icehotels rumstemperatur, källtiteln för kungahusets tilltalsregel
+- **B6 R02-A05, till andra överämnen:** *m.belagringsmaskiner* bör använda nya *rasera.2* (riva); *m.demokratiska-institutioner* troligen *öppenhet.2* (insyn); `e.mjuka-upp`, `e.blockera` och `e.känna-av` har `order` på bara en del av betydelserna; `ident.känna-sig-utanför` saknar rörelse
