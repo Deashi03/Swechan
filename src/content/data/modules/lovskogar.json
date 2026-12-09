@@ -1,11 +1,11 @@
 {
  "id": "m.lovskogar",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-09",
  "titleSv": "Lövskogar",
  "titleJa": "{広葉樹林|こうようじゅりん}",
- "descriptionSv": "Lövskogar: lövskog, lövträd, ek, bokskog, ädellövskog, lind, ask, hassel, lövsprickning, vitsippa, ramslök, buskskikt, jätteek, hålträd, hackspett, ekollon, lövfällning och förna.",
- "descriptionJa": "{広葉樹林|こうようじゅりん}：{広葉樹林|こうようじゅりん}、{広葉樹|こうようじゅ}、ナラ、ブナの{森|もり}、{温帯|おんたい}{落葉|らくよう}{広葉樹林|こうようじゅりん}、シナノキ、トネリコ、ハシバミ、{芽吹|めぶ}き、ヤブイチゲ、クマニンニク、{低木層|ていぼくそう}、ナラの{巨木|きょぼく}、{樹洞|じゅどう}のある{木|き}、キツツキ、どんぐり、{落葉|らくよう}、{落葉落枝|らくようらくし}。",
+ "descriptionSv": "Lär dig känna igen lövskogens träd och växter och följ hur skogen förändras under ett år, från vårblommorna före lövsprickningen till lövfällningen på hösten.",
+ "descriptionJa": "{広葉樹林|こうようじゅりん}の{木|き}や{植物|しょくぶつ}を{見分|みわ}けられるようになり、{芽吹|めぶ}き{前|まえ}の{春|はる}の{花|はな}から{秋|あき}の{落葉|らくよう}まで、{森|もり}が{一年|いちねん}でどう{変|か}わるかをたどります。",
  "categoryId": "R05-A05-T02",
  "tags": [
   "natur",
@@ -95,7 +95,7 @@
  "reading": {
   "titleSv": "Lövskogen under ett år",
   "paragraphs": [
-   "Lövskog är mycket vanligare i södra Sverige än i norr. I Skåne och Blekinge finns stora bokskogar, och på många platser växer ädellövskog med ek, lind och ask. Ett lövträd tappar sina löv på hösten och står utan löv hela vintern.",
+   "Lövskog med ek och bok finns främst i södra Sverige. I Skåne och Blekinge finns stora bokskogar, och på många platser växer ädellövskog med ek, lind och ask. Ett lövträd tappar sina löv på hösten och står utan löv hela vintern.",
    "Klass 8B gör ett skolarbete om en lövskog nära skolan. De besöker skogen en gång i månaden. I april, före lövsprickningen, är det ljust på marken. Då blommar vitsipporna som en vit matta, och i de fuktiga delarna växer ramslök som luktar vitlök.",
    "I maj får träden löv, och skogen blir grön och skuggig. Under de höga träden finns ett buskskikt med hassel och unga träd. Eleverna räknar fåglar och ser att det finns fler fåglar här än i granskogen bredvid.",
    "Mitt i skogen står en jätteek som är flera hundra år gammal. Den är ett hålträd: i stammen finns stora hål där fåglar och fladdermöss bor. En hackspett har gjort ett av hålen. På hösten ligger marken under eken full av ekollon, som ekorrar och möss äter.",
@@ -106,7 +106,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var i Sverige är lövskog vanligast?",
+    "promptSv": "Var i Sverige finns lövskog med ek och bok främst?",
     "options": [
      "I fjällen",
      "Längst i norr",
@@ -114,7 +114,7 @@
      "På öarna i Östersjön"
     ],
     "correctIndex": 2,
-    "explanationSv": "Lövskog är mycket vanligare i södra Sverige än i norr.",
+    "explanationSv": "Lövskog med ek och bok finns främst i södra Sverige.",
     "explanationJa": "スウェーデン{南部|なんぶ}です。"
    },
    {
@@ -167,10 +167,36 @@
    }
   ],
   "factSources": [
-   "Lövskog och ädellövskog är vanligast i södra Sverige; bok växer naturligt främst i Skåne, Blekinge och Halland; till ädellövträden räknas enligt skogsvårdslagen bland annat alm, ask, avenbok, bok, ek, fågelbär, lind och lönn, och för ädellövskog gäller särskilda regler (Skogsstyrelsen, ”Ädellövskog”; skogsvårdslagen 1979:429).",
-   "Vårblommor som vitsippa blommar före lövsprickningen, när mycket ljus når marken; ramslök (Allium ursinum) växer i fuktig, näringsrik lövskog och luktar vitlök (Den virtuella floran, Naturhistoriska riksmuseet).",
-   "Träd med en stamdiameter på mer än en meter räknas som jätteträd och är särskilt skyddsvärda; gamla, ihåliga ekar är livsmiljö för hundratals arter av insekter, lavar och svampar samt för fåglar och fladdermöss (Naturvårdsverket, ”Särskilt skyddsvärda träd”, åtgärdsprogram).",
-   "Klass 8B och läraren Omar är påhittade."
+   {
+    "text": "Ädellövskog och bokskog finns främst i södra Sverige. Boken växer naturligt främst i Skåne, Blekinge och Halland.",
+    "source": "Skogsstyrelsen, ”Ädellövskog”; Nationalencyklopedin, ”bok”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Till ädellövträden räknas enligt skogsvårdslagen bland annat ek, bok, ask, lind, alm och lönn.",
+    "source": "Skogsvårdslagen (1979:429); Skogsstyrelsen",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Vitsippan blommar före lövsprickningen, när mycket ljus når marken. Ramslök växer i fuktig, näringsrik lövskog och luktar vitlök.",
+    "source": "Den virtuella floran, Naturhistoriska riksmuseet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Gamla, ihåliga ekar är livsmiljö för hundratals arter, bland annat insekter, lavar, svampar, fåglar och fladdermöss.",
+    "source": "Naturvårdsverket, ”Särskilt skyddsvärda träd”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Löven som faller bryts ner av svampar, maskar och andra nedbrytare och blir till ny jord.",
+    "source": "Nationalencyklopedin, ”förna”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -181,5 +207,6 @@
    "Varför tror du att det finns fler fåglar i lövskog än i granskog?",
    "Finns det gamla, stora träd där du bor? Hur skyddar man dem?"
   ]
- }
+ },
+ "standard": 2
 }
