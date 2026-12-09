@@ -619,6 +619,19 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **B6 R02-A03, fakta att kontrollera:** jantelagens nya definition (NE), svensk tillit (WVS/SOM, senaste mätningen), 1177 om KBT, när en internationell sökande får antagningsbesked (lästexten i *Hopp och förväntan*)
 - **B6 R02-A03, beslut behövs:** *m.omedvetna-vanor* (och *m.flygplansinstrument*) lär ut *s.autopilot.1* (flygplanet), men lästexten och bilden `tanke.autopilot` gäller den bildliga *s.autopilot.2*; ID:t är kvar för att bevara användardata. Max och Aiko framställs i äldre lästexter utanför R02-A03 som par eller nära vänner; Max finns inte i `quality/characters.json`.
 
+- **B6 Växter & svampar (R05-A04), fakta:** liljekonvaljen är fridlyst bara i vissa län och får plockas för eget bruk (texten är förenklad, faktaraden förklarar); Livsmedelsverkets avrådan från stenmurkla kontrollerad via ett citat (sidan gick inte att öppna); antalet lavarter skiljer mellan källor (texten säger "mer än 2 000"); JMA:s snittdatum för körsbärsblomningen varierar; "flera miljoner klyvöppningar" är en uppskattning; NE, Riksförbundet Svensk Trädgård, Den virtuella floran, älgjaktens start och Svampkonsulenternas uppgifter inte kontrollerade mot källa
+- **B6 R05-A04, svenska:** *ollon* (kroppsdel) visas som annan betydelse i *Svenska lövträd*; vardagsbetydelsen först för *knöl*, *ettårig*, *flerårig* och svampbetydelsen först för *lamell* kan diskuteras; *spricka.2*, *stärkelse.2*, *kalka.2* är mindre centrala; odörtens förväxlingsart "dill" är ändrad till "flera ätliga förväxlingsarter"
+- **B6 R05-A04, japanska:** styvmorsviolens saga säger 継母 men svenskan "en elak mamma" (ordförrådet); japanskan nämner Linné vid namn, svenskan inte
+- **Till R01 (`m-forvaringskarl-och-burkar`):** *tät* saknar betydelsen "ofta" (med täta mellanrum)
+
+- **B6 Kommunikation & samspel (R02-A05), svenska:**
+  - nya betydelser och nivåer att granska: *kovändning.2* (förenklad utan ordet segel), *hålla med.2* (förse med kläder, ålderdomligt), *gå på.3* (fortsätta, vardagligt), C1 på *hävda.2*, *medge.2*, *konsekvens.2*, *belägg.2*; B2/C1 på *bryta upp.3*, *rasera.2*, *förhandling.2*, *öppenhet.2*; *lyssna av* (läkare) och *skina upp* (väder) som egna betydelser; *tvetydig.2* (sexuell dubbelbetydelse) bör granskas av en människa
+  - inte tillagda: *tilltal* (dragningskraft), *ytlig* om kunskaper som egen betydelse, *eka* (båt), *med detsamma* som egen post
+  - omskrivet för ordförrådsspärren: "Bättre än så kan man inte veta något." (*se med egna ögon*); "helt apropå" ligger i usageNote
+  - förväxlingsord som bara fått synonymlänk: *återgälda*, *taktlös*, *ha förhinder*; relationen `near` för *sluten* ~ *avvisande*/*distanserad*
+  - *sänka axlarna* har kvar en definition som börjar med "Också:"
+- **B6 R02-A05, fakta att kontrollera:** kulturpåståenden i *Gester i olika kulturer* (nickning, V-tecknet i Storbritannien, att hålla tummarna), Icehotels rumstemperatur, källtiteln för kungahusets tilltalsregel
+- **B6 R02-A05, till andra överämnen:** *m.belagringsmaskiner* bör använda nya *rasera.2* (riva); *m.demokratiska-institutioner* troligen *öppenhet.2* (insyn); `e.mjuka-upp`, `e.blockera` och `e.känna-av` har `order` på bara en del av betydelserna; `ident.känna-sig-utanför` saknar rörelse
 - **B6 Relationer & familj (R02-A04), svenska:**
   - nya betydelser och nivåer att granska: *mellannamn* (äldre juridisk betydelse, efternamn före efternamn; i vardagen ett andra förnamn), *adoptera* ett djur som egen betydelse, *pension* (litet hotell, C1, ålderdomligt), *kolik* hos vuxna (B2), *marskalk.3* (C1, förenklad definition)
   - inte tillagda: *tomte* (dum person), *vagga* som substantiv, *jämställd* (likställd med), *värdesätta* (värdera), *examen* (prov), *sabbatsår* (bibliskt)

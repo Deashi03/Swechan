@@ -1,11 +1,11 @@
 {
  "id": "m.svampens-byggnad",
- "contentVersion": 11,
+ "contentVersion": 12,
  "updatedAt": "2026-12-03",
  "titleSv": "Svampens byggnad",
  "titleJa": "きのこの{体|からだ}のつくり",
- "descriptionSv": "Svampens byggnad: fruktkropp, hatt, undersida, lamell, skivling, rör, tagg, ring, strumpa, välvd, trattformad, slemmig, mjölksaft, genomskärning, blåna och kännetecken.",
- "descriptionJa": "きのこの{体|からだ}のつくり：{子実体|しじつたい}、{傘|かさ}、{裏側|うらがわ}、ひだ、ひだのあるきのこ、{管孔|かんこう}、{針|はり}、つば、つぼ、{丸|まる}く{盛|も}り{上|あ}がった、じょうご{形|がた}の、ぬるぬるした、{乳液|にゅうえき}、{断面|だんめん}、{青|あお}くなる、{特徴|とくちょう}。",
+ "descriptionSv": "Lär dig vad de olika delarna av en svamp heter och vilka kännetecken man tittar på när man vill ta reda på vilken svamp man har hittat.",
+ "descriptionJa": "きのこの{各部分|かくぶぶん}の{名前|なまえ}と、{見|み}つけたきのこが{何|なん}であるかを{調|しら}べるときに{見|み}る{特徴|とくちょう}を{学|まな}びます。",
  "categoryId": "R05-A04-T04",
  "tags": [
   "natur",
@@ -89,7 +89,7 @@
    "Hanna går en kurs om svamp. Läraren håller upp en svamp. – Det vi kallar svamp är egentligen svampens fruktkropp, säger hon. Den har en hatt och en fot. Nu ska vi titta på kännetecknen, ett i taget.",
    "Först tittar de på hatten. Hos unga svampar är hatten ofta välvd, men kantarellen är trattformad. Vissa svampar har en slemmig hatt när det har regnat.",
    "Sedan vänder de på svampen och tittar på hattens undersida. En skivling har tunna lameller där. En sopp har i stället rör, som ser ut som små hål. Och den bleka taggsvampen har små taggar.",
-   "På foten kan det sitta en ring. Längst ner på foten har flugsvamparna en strumpa. – Därför ska man alltid ta upp hela svampen, säger läraren. Annars ser man inte strumpan.",
+   "På foten kan det sitta en ring. Längst ner på foten har många flugsvampar en strumpa. – Därför ska man alltid ta upp hela svampen, säger läraren. Annars ser man inte strumpan.",
    "Till sist skär läraren en sopp i genomskärning. Efter några sekunder börjar köttet blåna. Hanna bryter en riska, och vit mjölksaft kommer ut. – Nu förstår jag varför man måste titta så noga, säger hon."
   ],
   "questions": [
@@ -158,10 +158,24 @@
    }
   ],
   "factSources": [
-   "Skivlingar har lameller under hatten, soppar har rör och taggsvampar har taggar.",
-   "Flugsvampar (Amanita) har ofta ring och strumpa (volva) på foten; strumpan sitter ofta dold i marken.",
-   "Flera soppar blånar när köttet skärs eller trycks; riskor (Lactarius) avger mjölksaft.",
-   "Hanna och läraren är påhittade."
+   {
+    "text": "Skivlingar har lameller under hatten, soppar har rör och taggsvampar har taggar.",
+    "source": "Nationalencyklopedin, ”svampar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Flugsvampar (Amanita) har ofta ring och strumpa (volva) på foten; strumpan sitter ofta dold i marken.",
+    "source": "Nationalencyklopedin, ”flugsvampar”; Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr)",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Flera soppar blånar när köttet skärs eller trycks; riskor (Lactarius) avger mjölksaft.",
+    "source": "Nationalencyklopedin, ”soppar”, ”riskor”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -172,5 +186,6 @@
    "Har du sett en svamp som blånar eller ger mjölksaft?",
    "Tycker du att det är lätt eller svårt att skilja svampar åt?"
   ]
- }
+ },
+ "standard": 2
 }

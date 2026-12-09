@@ -2,22 +2,22 @@
  "_comment": "Lägstanivåer för kvalitetsmåtten. Skrivs av `npm run audit:content -- --update`. Redigera inte för hand.",
  "metrics": {
   "\"kan också betyda\" utan egen betydelse": 0,
-  "B2+ förväxlingsord som inte nämns": 281,
-  "B2+ med ett exempel": 1468,
-  "B2+ utan användningsuppgift": 1437,
-  "abstrakt B1 utan förklaring": 224,
+  "B2+ förväxlingsord som inte nämns": 21,
+  "B2+ med ett exempel": 620,
+  "B2+ utan användningsuppgift": 594,
+  "abstrakt B1 utan förklaring": 24,
   "avvikande läsning": 0,
-  "beskrivning som bara räknar upp orden": 254,
+  "beskrivning som bara räknar upp orden": 130,
   "frågeförklaring citerar text som saknas": 0,
-  "glosa med två betydelser": 2,
+  "glosa med två betydelser": 1,
   "grundord med en betydelse, ej inventerat": 0,
   "namn med fel katakana": 0,
-  "ord med animation": 33,
+  "ord med animation": 31,
   "ord utan bild": 0,
   "planerad animation saknas": 12,
-  "poster med flera betydelser": 198,
+  "poster med flera betydelser": 80,
   "sv/ja ur fas": 0,
-  "verb och processord utan animation": 515
+  "verb och processord utan animation": 134
  },
  "exceptions": [
   {
@@ -380,16 +380,37 @@
   {
    "date": "2026-12-09",
    "metric": "ord med animation",
-   "reason": "B6 R04-A03 och R04-A04 lämnar äldre-omfånget",
+   "reason": "B6 R05-A04 lämnar äldre-omfånget",
    "from": 42,
-   "to": 33
+   "to": 34
   },
   {
    "date": "2026-12-09",
    "metric": "poster med flera betydelser",
-   "reason": "B6 R04-A03 och R04-A04 lämnar äldre-omfånget",
+   "reason": "B6 R05-A04 lämnar äldre-omfånget",
    "from": 252,
-   "to": 198
+   "to": 217
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R02-A05 lämnar äldre-omfånget",
+   "from": 217,
+   "to": 172
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "ord med animation",
+   "reason": "B6 R04-A03–A05 lämnar äldre-omfånget",
+   "from": 44,
+   "to": 31
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "poster med flera betydelser",
+   "reason": "B6 R04-A03–A05 lämnar äldre-omfånget",
+   "from": 172,
+   "to": 80
   }
  ]
 }

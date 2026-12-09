@@ -7,7 +7,7 @@
  * in section with white threads when the word is about what happens under the ground. Abstract words are small
  * symbolic scenes with a grey reference beside them as contrast. Digits only; no words, no brands, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, type Svg } from './kit';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
 
@@ -232,7 +232,7 @@ export const FUNGI_MOTIFS: Record<string, Svg> = {
   'svamp.mjölksaft': all(bg(), path('M14 56 C18 36 52 32 60 48 L54 70 C40 72 24 68 14 56 Z', '#e88a3a', C.ink, 1.4), path('M68 48 L74 70 C86 70 100 66 108 56 C102 40 80 36 68 48 Z', '#e88a3a', C.ink, 1.4), path('M60 48 L54 70 M68 48 L74 70', 'none', '#f8e8d0', 3),
     ...[[57, 58], [70, 60]].map(([x, y]) => circle(x!, y!, 2.6, MILK, C.ink, 0.9)), ...[[58, 76], [57, 88], [59, 100], [70, 80], [71, 94]].map(([x, y]) => drop(x!, y!, 1.4, MILK)), oval(64, 82, 16, 24)),
   'svamp.genomskärning': all(bg(), path('M24 60 C24 30 96 30 96 60 C86 64 70 64 66 64 L68 104 L52 104 L54 64 C50 64 34 64 24 60 Z', '#fbf3e0', C.ink, 1.6), path('M24 60 C24 30 96 30 96 60 C94 46 26 46 24 60 Z', BOLETE, null), path('M26 58 C40 62 50 62 54 62 M66 62 C70 62 80 62 94 58', 'none', '#e8d27a', 3.4), knife(60, 18, 90, 1.1, false), line('M60 26 L60 108', HL, 1.8, '3 3')),
-  'svamp.blåna': all(bg(), path('M10 70 C10 46 50 46 50 70 L44 102 L16 102 Z', '#f2e2a0', C.ink, 1.4), path('M10 70 C10 50 50 50 50 70 C40 66 20 66 10 70 Z', BOLETE, null), arrow(54, 78, 66, 78, HL, 3), path('M70 70 C70 46 110 46 110 70 L104 102 L76 102 Z', '#f2e2a0', C.ink, 1.4), path('M70 70 C70 50 110 50 110 70 C100 66 80 66 70 70 Z', BOLETE, null), path('M76 74 C84 70 96 70 104 76 L102 98 L80 98 Z', BLUEING, null), path('M70 70 C70 46 110 46 110 70 L104 102 L76 102 Z', 'none', C.ink, 1.4)),
+  'svamp.blåna': all(bg(), path('M10 70 C10 46 50 46 50 70 L44 102 L16 102 Z', '#f2e2a0', C.ink, 1.4), path('M10 70 C10 50 50 50 50 70 C40 66 20 66 10 70 Z', BOLETE, null), arrow(54, 78, 66, 78, HL, 3), path('M70 70 C70 46 110 46 110 70 L104 102 L76 102 Z', '#f2e2a0', C.ink, 1.4), path('M70 70 C70 50 110 50 110 70 C100 66 80 66 70 70 Z', BOLETE, null), moving('svamp-blana', '0%,20%{opacity:0}70%,100%{opacity:1}', { dur: 3 }, path('M76 74 C84 70 96 70 104 76 L102 98 L80 98 Z', BLUEING, null)), path('M70 70 C70 46 110 46 110 70 L104 102 L76 102 Z', 'none', C.ink, 1.4)),
   'svamp.undersida': all(bg(), floor(100), fig(84, C.orange, 'smile', 0.9), reach(84, 0.9, -1, 52, 66), rot(44, 58, 160, 1.4, mush(0, 18, 1, { cap: '#c8803a', shape: 'flat' })), oval(44, 60, 22, 8), greyed(mush(18, 108, 0.6))),
 
   // 2834 Mycel och sporer
@@ -285,8 +285,8 @@ export const FUNGI_MOTIFS: Record<string, Svg> = {
     arrow(58, 62, 74, 72, HL, 2.6), bag(92, 98, 1), path('M80 82 L104 82 L104 96 L80 96 Z', '#4a3020', null), oyster(84, 76, 0.5, -30), oyster(94, 72, 0.5, -10), oval(36, 52, 24, 14)),
   'svamp.trästock': all(bg(), floor(96), stock(18, 88, 64, 13), oval(54, 88, 44, 20), greyed(at(102, 108, 0.6, path('M-4 0 L-3 -40 L3 -40 L4 0 Z', BARK, C.ink, 1.2), circle(0, -50, 12, LEAF, C.ink, 1.2)))),
   'svamp.odlingspåse': all(bg(PAPER), rect(4, 100, 112, 12, '#c9a27a', 0, null), at(60, 100, 2, path('M-14 -36 L14 -36 L16 0 L-16 0 Z', '#e8e4d8', C.ink, 0.8), line('M-14 -36 L-10 -42 L10 -42 L14 -36', C.ink, 0.7), thread('M-12 -28 C-6 -32 0 -24 8 -30 M-12 -14 C-4 -18 4 -10 12 -16', 0.8)), oyster(52, 70, 0.7, -40), oyster(54, 76, 0.8, -10), oyster(76, 50, 0.7, -20), oyster(78, 56, 0.6, 20), oval(60, 64, 34, 40)),
-  'svamp.fukta': all(bg(), bag(46, 108, 1.6), oyster(36, 72, 0.9, -30), oyster(40, 80, 1, 0), sprayer(94, 62, 1.4), mist(62, 54), mist(56, 64), drop(48, 64, 0.8), drop(54, 74, 0.7)),
-  'svamp.sterilisera': all(bg(PAPER), rect(4, 104, 112, 8, C.dark, 0, null), path('M22 60 L82 60 L80 104 L24 104 Z', C.silver, C.ink, 1.4), rect(18, 56, 68, 6, C.grey, 2, C.ink, 1.1), path('M24 64 L80 64 L79 70 L25 70 Z', '#9fd0ec', null), bag(52, 98, 0.9, '#e8dcb8'), line('M36 50 q-3 -4 0 -8 q3 -4 0 -8 M52 48 q-3 -4 0 -8 q3 -4 0 -8 M68 50 q-3 -4 0 -8 q3 -4 0 -8', '#9aa3ad', 1.6),
+  'svamp.fukta': all(bg(), bag(46, 108, 1.6), oyster(36, 72, 0.9, -30), oyster(40, 80, 1, 0), sprayer(94, 62, 1.4), waIn('svamp-fukta', 14, -4, mist(62, 54), mist(56, 64), drop(48, 64, 0.8), drop(54, 74, 0.7))),
+  'svamp.sterilisera': all(bg(PAPER), rect(4, 104, 112, 8, C.dark, 0, null), path('M22 60 L82 60 L80 104 L24 104 Z', C.silver, C.ink, 1.4), rect(18, 56, 68, 6, C.grey, 2, C.ink, 1.1), path('M24 64 L80 64 L79 70 L25 70 Z', '#9fd0ec', null), bag(52, 98, 0.9, '#e8dcb8'), moving('svamp-sterilisera', '0%{transform:translate(0,8px);opacity:.15}60%,100%{transform:translate(0,0);opacity:1}', { dur: 2 }, line('M36 50 q-3 -4 0 -8 q3 -4 0 -8 M52 48 q-3 -4 0 -8 q3 -4 0 -8 M68 50 q-3 -4 0 -8 q3 -4 0 -8', '#9aa3ad', 1.6)),
     ...[[100, 30], [104, 52]].map(([x, y]) => all(ellipse(x!, y!, 6, 4, '#8ac06a', C.ink, 1), line(`M${x! - 6} ${y} l-3 -2 M${x! + 6} ${y} l3 2`, C.ink, 0.8), line(`M${x! - 9} ${y! - 7} L${x! + 9} ${y! + 7}`, RED, 2.4))), ...[[20, 100], [36, 102], [62, 102], [84, 100]].map(([x, y]) => path(`M${x} ${y} q-3 -6 0 -10 q2 4 4 0 q2 6 -1 10 Z`, AUT_O, null))),
 
   // 2837 Svampplockning och säkerhet

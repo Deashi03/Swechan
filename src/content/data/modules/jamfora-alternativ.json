@@ -1,11 +1,12 @@
 {
+ "standard": 2,
  "id": "m.jamfora-alternativ",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-09",
  "titleSv": "Jämföra alternativ",
  "titleJa": "{選択肢|せんたくし}を{比|くら}べる",
- "descriptionSv": "Jämföra alternativ: alternativ, valmöjlighet, tänkbar, jämfört med, väga, väga upp, snarare, lika bra, i så fall, mellanting, spela roll, det kvittar, tidskrävande, reservplan, chansa, jämföra äpplen och päron och bäst i test.",
- "descriptionJa": "{選択肢|せんたくし}を{比|くら}べる：{選択肢|せんたくし}、{選択|せんたく}の{可能性|かのうせい}、{考|かんが}えられる、〜と{比|くら}べて、{比|くら}べて{考|かんが}える、{補|おぎな}う、むしろ、どうせなら〜したほうがいい、その{場合|ばあい}は、{中間|ちゅうかん}のもの、{重要|じゅうよう}である、どちらでもいい、{時間|じかん}のかかる、{代|か}わりの{計画|けいかく}、{一|いち}か{八|ばち}かやってみる、{比|くら}べられないものを{比|くら}べる、{比較|ひかく}テストで{最高評価|さいこうひょうか}の。",
+ "descriptionSv": "Lär dig jämföra olika val, säga vad som spelar roll för dig och bestämma dig, med en plan B om något går fel.",
+ "descriptionJa": "いろいろな{選択肢|せんたくし}を{比|くら}べ、{自分|じぶん}にとって{何|なに}が{大切|たいせつ}かを{言|い}い、うまくいかないときの{代|か}わりの{計画|けいかく}も{考|かんが}えて{決|き}められるようになります。",
  "categoryId": "R02-A05-T02",
  "tags": [
   "samtal",
@@ -91,10 +92,10 @@
  "reading": {
   "titleSv": "Till Göteborg",
   "paragraphs": [
-   "Yuki och Erik ska hälsa på en vän i Göteborg. De har flera valmöjligheter: tåg, buss, bil eller flyg. Det finns alltså fyra tänkbara alternativ, och de vill väga dem mot varandra.",
-   "Jämfört med bussen är tåget dyrare, men det går snabbare. Flyget verkar snabbast, men det är tidskrävande att åka till flygplatsen och checka in. Med den tiden är flyget inte snabbare, snarare långsammare. – Då kan vi lika bra ta tåget, säger Erik.",
-   "Yuki tycker att flyget är bättre än tåget. Men Erik säger att det är som att jämföra äpplen och päron. Bilen är ett mellanting: den är snabbare än bussen men billigare än flyget. Men då måste någon köra hela vägen.",
-   "I en tidning läser de att just det tåget är bäst i test. Fördelarna med tåget väger upp nackdelarna, tycker de. Priset spelar roll för Yuki, men inte för Erik. – Det kvittar för mig, säger han. Huvudsaken är att vi kommer fram.",
+   "Yuki och Jonas ska hälsa på en vän i Göteborg. De har flera valmöjligheter: tåg, buss, bil eller flyg. Det finns alltså fyra tänkbara alternativ, och de vill väga dem mot varandra.",
+   "Jämfört med bussen är tåget dyrare, men det går snabbare. Flyget verkar snabbast, men det är tidskrävande att åka till flygplatsen och checka in. Med den tiden är flyget inte snabbare, snarare långsammare. – Då kan vi lika bra ta tåget, säger Jonas.",
+   "Yuki tycker att flyget är bättre än tåget. Men Jonas säger att det är som att jämföra äpplen och päron. Bilen är ett mellanting: den är snabbare än bussen men billigare än flyget. Men då måste någon köra hela vägen.",
+   "I en tidning läser de att just det tåget är bäst i test. Fördelarna med tåget väger upp nackdelarna, tycker de. Priset spelar roll för Yuki, men inte för Jonas. – Det kvittar för mig, säger han. Huvudsaken är att vi kommer fram.",
    "Till sist väljer de tåget. Om tåget blir inställt, tar de i så fall bussen. Det är deras reservplan. – Vi chansar inte, säger Yuki. Vi bokar biljetterna i dag."
   ],
   "questions": [
@@ -102,7 +103,7 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många tänkbara alternativ har Yuki och Erik?",
+    "promptSv": "Hur många tänkbara alternativ har Yuki och Jonas?",
     "options": [
      "Två",
      "Tre",
@@ -132,7 +133,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad menar Erik med ”Det kvittar för mig”?",
+    "promptSv": "Vad menar Jonas med ”Det kvittar för mig”?",
     "options": [
      "Han tycker att tåget är för dyrt",
      "Han vill inte åka",
@@ -140,8 +141,8 @@
      "Han har redan betalat"
     ],
     "correctIndex": 2,
-    "explanationSv": "Priset spelar roll för Yuki, men inte för Erik.",
-    "explanationJa": "{値段|ねだん}はエリックにとってどうでもいいという{意味|いみ}です。"
+    "explanationSv": "Priset spelar roll för Yuki, men inte för Jonas.",
+    "explanationJa": "{値段|ねだん}はヨナスにとってどうでもいいという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -167,9 +168,6 @@
     "explanationSv": "Hon vill inte chansa, så de bokar biljetterna i dag.",
     "explanationJa": "{一|いち}か{八|ばち}かはしたくないので、{今日|きょう}{切符|きっぷ}を{予約|よやく}します。"
    }
-  ],
-  "factSources": [
-   "Vardagsscen utan faktapåståenden."
   ]
  },
  "conversation": {

@@ -24,6 +24,10 @@
       {
        "sv": "Efter lögnen fanns det en stark misstro mellan dem.",
        "ja": "うその{後|あと}、{二人|ふたり}の{間|あいだ}には{強|つよ}い{不信感|ふしんかん}がありました。"
+      },
+      {
+       "sv": "Många känner misstro mot politiker.",
+       "ja": "{多|おお}くの{人|ひと}が{政治家|せいじか}に{不信感|ふしんかん}を{持|も}っています。"
       }
      ],
      "explanation": {
@@ -36,9 +40,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "känna misstro mot någon",
+      "en djup misstro"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.rasera",
@@ -65,6 +77,10 @@
       {
        "sv": "Lögnen raserade allt förtroende.",
        "ja": "そのうそですべての{信頼|しんらい}が{崩|くず}れました。"
+      },
+      {
+       "sv": "Ett enda svek kan rasera flera års vänskap.",
+       "ja": "たった1{度|ど}の{裏切|うらぎ}りが、{何年|なんねん}もの{友情|ゆうじょう}を{壊|こわ}してしまうことがあります。"
       }
      ],
      "explanation": {
@@ -80,9 +96,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "förstöra",
+     "collocations": [
+      "rasera förtroendet",
+      "rasera en relation"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.rasera.2",
+     "ja": "（{建物|たてもの}を）{取|と}り{壊|こわ}す",
+     "defSv": "Riva ner ett hus helt.",
+     "defJa": "{建物|たてもの}を{完全|かんぜん}に{取|と}り{壊|こわ}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det gamla huset raserades för länge sedan.",
+       "ja": "その{古|ふる}い{家|いえ}はずっと{昔|むかし}に{取|と}り{壊|こわ}されました。"
+      }
+     ],
+     "labelSv": "riva",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.bygga-upp",
@@ -121,9 +166,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "skapa",
+     "explanation": {
+      "sv": "Man bygger upp något steg för steg, och det tar tid. Förtroende är svårt att bygga upp, men lätt att förstöra.",
+      "ja": "bygga upp は、{少|すこ}しずつ{何|なに}かを{作|つく}り{上|あ}げることで、{時間|じかん}がかかります。{信頼|しんらい}は{築|きず}くのが{難|むずか}しく、{壊|こわ}すのは{簡単|かんたん}です。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.bygga-upp.2",
+     "ja": "（{建物|たてもの}を）{建|た}て{直|なお}す",
+     "defSv": "Bygga ett hus eller en stad, ofta igen efter att den har förstörts.",
+     "defJa": "{家|いえ}や{町|まち}を、たいていは{壊|こわ}れたあとにもう{一度|いちど}{建|た}てる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Efter branden byggde de upp huset igen.",
+       "ja": "{火事|かじ}のあと、{彼|かれ}らは{家|いえ}を{建|た}て{直|なお}しました。"
+      }
+     ],
+     "labelSv": "hus",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.vinna-tillbaka",
@@ -162,9 +236,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Det man vinner tillbaka har man haft förut, till exempel någons förtroende eller respekt. Det kräver ofta mycket arbete.",
+      "ja": "vinna tillbaka するものは、{以前|いぜん}は{持|も}っていたもの、たとえば{誰|だれ}かの{信頼|しんらい}や{尊敬|そんけい}です。{取|と}り{戻|もど}すにはたいてい{大変|たいへん}な{努力|どりょく}が{必要|ひつよう}です。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.räcka-ut-handen",
@@ -191,6 +273,10 @@
       {
        "sv": "Efter bråket räckte hon ut handen.",
        "ja": "けんかの{後|あと}、{彼女|かのじょ}は{和解|わかい}を{申|もう}し{出|で}ました。"
+      },
+      {
+       "sv": "Efter valet räckte partiledaren ut handen till de andra partierna.",
+       "ja": "{選挙|せんきょ}のあと、{党首|とうしゅ}はほかの{政党|せいとう}に{和解|わかい}を{申|もう}し{出|で}ました。"
       }
      ],
      "explanation": {
@@ -206,9 +292,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "räcka ut handen till någon",
+      "räcka ut en hand"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tomma-ord",
@@ -229,11 +323,15 @@
       {
        "sv": "Hans löften var bara tomma ord.",
        "ja": "{彼|かれ}の{約束|やくそく}は{口先|くちさき}だけでした。"
+      },
+      {
+       "sv": "Utan handling blir ett förlåt bara tomma ord.",
+       "ja": "{行動|こうどう}がなければ、「ごめんなさい」は{口先|くちさき}だけの{言葉|ことば}になります。"
       }
      ],
      "explanation": {
-      "sv": "Tomma ord är ord som låter bra men som inte följs av handling. Om någon säger förlåt men gör samma sak igen, blir ursäkten bara tomma ord. Uttrycket används ofta om löften från personer man inte litar på längre.",
-      "ja": "「tomma ord」は、{聞|き}こえはよくても{行動|こうどう}がともなわない{言葉|ことば}です。{誰|だれ}かが「ごめんなさい」と{言|い}っても、また{同|おな}じことをすれば、その{謝罪|しゃざい}は{口先|くちさき}だけになります。もう{信頼|しんらい}できない{人|ひと}の{約束|やくそく}についてよく{使|つか}われます。"
+      "sv": "Tomma ord är ord som låter bra men som inte följs av handling. Om någon säger förlåt men gör samma sak igen, blir ursäkten bara tomma ord. Uttrycket används ofta om löften från personer man inte litar på längre. Motsatsen är att visa i handling att man menar det.",
+      "ja": "tomma ord は、よく{聞|き}こえても{行動|こうどう}がともなわない{言葉|ことば}です。{誰|だれ}かが{謝|あやま}っても{同|おな}じことを{繰|く}り{返|かえ}せば、その{謝罪|しゃざい}は{口先|くちさき}だけの{言葉|ことば}になります。もう{信頼|しんらい}していない{人|ひと}の{約束|やくそく}について、よく{使|つか}われます。{反対|はんたい}は visa i handling（{行動|こうどう}で{示|しめ}す）ことです。"
      },
      "tags": [
       "konflikt",
@@ -241,9 +339,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "bara tomma ord",
+      "tomma ord och löften"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.visa-i-handling",
@@ -270,6 +376,10 @@
       {
        "sv": "Du måste visa i handling att du har ändrat dig.",
        "ja": "{変|か}わったことを{行動|こうどう}で{示|しめ}さなければなりません。"
+      },
+      {
+       "sv": "Han visade i handling att han hade ändrat sig.",
+       "ja": "{彼|かれ}は{変|か}わったことを{行動|こうどう}で{示|しめ}しました。"
       }
      ],
      "explanation": {
@@ -285,9 +395,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "visa i handling att …",
+      "visa det i handling"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.en-andra-chans",
@@ -316,9 +434,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Den som får en andra chans har gjort fel en gång men får försöka igen. Man säger att man ger någon eller får en andra chans.",
+      "ja": "en andra chans をもらう{人|ひと}は、1{度|ど}{失敗|しっぱい}したけれど、もう{一度|いちど}やってみることができます。「{誰|だれ}かにもう{一度|いちど}チャンスを{与|あた}える」「もう{一度|いちど}チャンスをもらう」と{言|い}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.på-prov",
@@ -339,6 +465,10 @@
       {
        "sv": "Han fick jobbet på prov i sex månader.",
        "ja": "{彼|かれ}は6か{月|げつ}の{試用期間|しようきかん}つきで{仕事|しごと}を{得|え}ました。"
+      },
+      {
+       "sv": "Vi testar den nya ordningen på prov i en månad.",
+       "ja": "{新|あたら}しいやり{方|かた}を1か{月|げつ}、{試験的|しけんてき}に{試|ため}してみます。"
       }
      ],
      "explanation": {
@@ -351,9 +481,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "anställa någon på prov",
+      "gälla på prov"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.öppenhet",
@@ -379,6 +517,10 @@
       {
        "sv": "Öppenhet är viktigt i en relation.",
        "ja": "{隠|かく}しごとのないことは{関係|かんけい}において{大切|たいせつ}です。"
+      },
+      {
+       "sv": "Efter svek behövs mer öppenhet mellan dem.",
+       "ja": "{裏切|うらぎ}りのあとは、2{人|ふたり}の{間|あいだ}にもっと{隠|かく}しごとのなさが{必要|ひつよう}です。"
       }
      ],
      "explanation": {
@@ -391,9 +533,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ärlighet",
+     "collocations": [
+      "öppenhet och ärlighet",
+      "visa öppenhet"
+     ],
+     "order": 1
+    },
+    {
+     "id": "s.öppenhet.2",
+     "ja": "{透明性|とうめいせい}、{公開性|こうかいせい}",
+     "defSv": "När staten, en kommun eller ett företag visar öppet vad de gör och bestämmer.",
+     "defJa": "{国|くに}や{自治体|じちたい}、{会社|かいしゃ}が、していることや{決|き}めたことを{公開|こうかい}していること。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Öppenhet gör det lättare att se hur staten använder pengarna.",
+       "ja": "{透明性|とうめいせい}があると、{国|くに}がお{金|かね}をどう{使|つか}っているかがわかりやすくなります。"
+      }
+     ],
+     "labelSv": "i samhället",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "C1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.trovärdighet",
@@ -419,6 +590,10 @@
       {
        "sv": "Efter lögnen förlorade han sin trovärdighet.",
        "ja": "うその{後|あと}、{彼|かれ}は{信用|しんよう}を{失|うしな}いました。"
+      },
+      {
+       "sv": "Företaget förlorade sin trovärdighet efter lögnerna.",
+       "ja": "うそが{重|かさ}なったあと、その{会社|かいしゃ}は{信用|しんよう}を{失|うしな}いました。"
       }
      ],
      "explanation": {
@@ -431,9 +606,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "förlora sin trovärdighet",
+      "öka trovärdigheten"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gräva-ner-stridsyxan",
@@ -460,11 +643,15 @@
       {
        "sv": "Bröderna grävde ner stridsyxan efter tio år.",
        "ja": "10{年|ねん}{後|ご}、{兄弟|きょうだい}は{和解|わかい}しました。"
+      },
+      {
+       "sv": "Är det inte dags att gräva ner stridsyxan nu?",
+       "ja": "そろそろ{和解|わかい}してもいい{頃|ころ}じゃない？"
       }
      ],
      "explanation": {
-      "sv": "Att gräva ner stridsyxan betyder att två som har varit osams länge bestämmer sig för att sluta och glömma konflikten. Det är en gammal bild av att man slutar kriga. Uttrycket används om familjer, grannar och kollegor, och ibland om länder.",
-      "ja": "「gräva ner stridsyxan」は、{長|なが}い{間|あいだ}{仲|なか}たがいしていた{二人|ふたり}が、{争|あらそ}いをやめて{忘|わす}れようと{決|き}めることです。{戦|たたか}いの{斧|おの}を{地面|じめん}に{埋|う}めて{戦|たたか}いをやめる、という{古|ふる}いイメージから{来|き}ています。{家族|かぞく}・{近所|きんじょ}の{人|ひと}・{同僚|どうりょう}について、ときには{国|くに}についても{使|つか}われます。"
+      "sv": "Att gräva ner stridsyxan betyder att två som har varit osams länge bestämmer sig för att sluta och glömma konflikten. Det är en gammal bild av att man slutar kriga. Uttrycket används om familjer, grannar och kollegor, och ibland om länder. Det är en bildlig och lite skämtsam variant av att försonas.",
+      "ja": "gräva ner stridsyxan は、{長|なが}い{間|あいだ}{仲|なか}が{悪|わる}かった2{人|ふたり}が、{争|あらそ}いをやめて{忘|わす}れることに{決|き}めることです。{戦|たたか}いをやめるという{古|ふる}いたとえです。{家族|かぞく}や{近所|きんじょ}の{人|ひと}、{同僚|どうりょう}について、ときには{国|くに}についても{使|つか}います。försonas（{和解|わかい}する）を、たとえを{使|つか}って{少|すこ}しおどけて{言|い}う{表現|ひょうげん}です。"
      },
      "frame": {
       "subject": "De"
@@ -475,9 +662,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gräva ner stridsyxan med någon",
+      "dags att gräva ner stridsyxan"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.nystart",
@@ -511,9 +706,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "En nystart kan vara en flytt, ett nytt jobb eller ett nytt sätt att vara mot varandra efter ett bråk. Man lämnar det gamla bakom sig.",
+      "ja": "nystart は、{引|ひ}っ{越|こ}しや{新|あたら}しい{仕事|しごと}、けんかのあとのお{互|たが}いへの{新|あたら}しい{接|せっ}し{方|かた}などのことです。{古|ふる}いことは{過去|かこ}のものにします。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.återupprätta",
@@ -540,6 +743,10 @@
       {
        "sv": "Det tog ett år att återupprätta förtroendet.",
        "ja": "{信頼|しんらい}を{回復|かいふく}するのに1{年|ねん}かかりました。"
+      },
+      {
+       "sv": "Förtroendet mellan dem har återupprättats.",
+       "ja": "2{人|ふたり}の{間|あいだ}の{信頼|しんらい}は{回復|かいふく}しました。"
       }
      ],
      "explanation": {
@@ -555,9 +762,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "återupprätta förtroendet",
+      "återupprätta en relation"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-vidare",
@@ -597,9 +812,37 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "explanation": {
+      "sv": "Att gå vidare betyder inte att man glömmer, utan att det dåliga inte längre styr ens liv. Efter ett bråk eller en förlust kan det ta tid.",
+      "ja": "gå vidare は{忘|わす}れることではなく、{悪|わる}い{出来事|できごと}にもう{生活|せいかつ}を{左右|さゆう}されないことです。けんかや{大切|たいせつ}なものを{失|うしな}ったあとでは、{時間|じかん}がかかることもあります。"
+     },
+     "order": 1
+    },
+    {
+     "id": "s.gå-vidare.2",
+     "ja": "{次|つぎ}へ{進|すす}む、{勝|か}ち{進|すす}む",
+     "defSv": "Fortsätta till nästa sak, till exempel på ett möte eller i sport.",
+     "defJa": "{会議|かいぎ}やスポーツなどで、{次|つぎ}のことへ{進|すす}む。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Nu går vi vidare till nästa punkt på mötet.",
+       "ja": "では、{会議|かいぎ}の{次|つぎ}の{議題|ぎだい}に{進|すす}みましょう。"
+      }
+     ],
+     "labelSv": "till nästa",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "order": 2,
+     "level": "B1"
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }

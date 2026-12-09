@@ -23,8 +23,8 @@
      ],
      "register": "informal",
      "usageNote": {
-      "sv": "Hursa kommer från hur sa du.",
-      "ja": "「hursa」は「hur sa du?（{何|なん}て{言|い}ったの？）」が{縮|ちぢ}まった{形|かたち}です。"
+      "sv": "Hursa kommer från hur sa du. Det låter vänligare än va.",
+      "ja": "「hursa」は「hur sa du?（{何|なん}て{言|い}ったの？）」が{縮|ちぢ}まった{形|かたち}です。「va」よりやさしく{聞|き}こえます。"
      },
      "tags": [
       "samtal",
@@ -33,9 +33,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Hursa är kort för hur sa du. Man säger det mest i vardagliga samtal, och det låter vänligt.",
+      "ja": "「hursa」は「hur sa du（なんて{言|い}ったの）」を{短|みじか}くした{言葉|ことば}です。おもにくだけた{会話|かいわ}で{使|つか}い、やさしく{聞|き}こえます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.va",
@@ -71,7 +79,8 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
     },
     {
      "id": "s.va.2",
@@ -94,9 +103,33 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.va.3",
+     "ja": "えっ？（{驚|おどろ}いたとき）",
+     "defSv": "Ett ord som man säger när man blir mycket förvånad.",
+     "defJa": "とても{驚|おどろ}いたときに{言|い}う{言葉|ことば}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Va? Har du vunnit?",
+       "ja": "えっ？{勝|か}ったの？"
+      }
+     ],
+     "labelSv": "förvånad",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "A2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.säga-om",
@@ -139,7 +172,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.mumla",
@@ -180,7 +217,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.obegriplig",
@@ -214,9 +255,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Obegriplig är starkare än svår: det går inte alls att förstå, hur mycket man än försöker. Man säger det om texter och svar, och ibland om det någon gör.",
+      "ja": "「obegriplig」は「svår（{難|むずか}しい）」より{強|つよ}く、どんなにがんばってもまったく{理解|りかい}できないことです。{文章|ぶんしょう}や{答|こた}えについて{言|い}い、{人|ひと}のすることについて{言|い}うこともあります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.gå-över-huvudet-på",
@@ -243,11 +292,15 @@
       {
        "sv": "Hans förklaring gick helt över huvudet på mig.",
        "ja": "{彼|かれ}の{説明|せつめい}は{私|わたし}にはまったく{理解|りかい}できませんでした。"
+      },
+      {
+       "sv": "Skämtet gick över huvudet på barnen.",
+       "ja": "その{冗談|じょうだん}は{子|こ}どもたちには{通|つう}じませんでした。"
       }
      ],
      "explanation": {
-      "sv": "När något går över huvudet på en är det för svårt, så att man inte förstår något alls. Det kan vara en förklaring med många svåra ord eller ett skämt som man inte fattar. Bilden är att orden flyger över huvudet i stället för att komma in i det.",
-      "ja": "「gå över huvudet på」は、{難|むずか}しすぎてまったく{理解|りかい}できないことです。{難|むずか}しい{言葉|ことば}の{多|おお}い{説明|せつめい}や、わからない{冗談|じょうだん}などについて{使|つか}います。{言葉|ことば}が{頭|あたま}に{入|はい}らず、{頭|あたま}の{上|うえ}を{飛|と}んでいくというイメージです。"
+      "sv": "När något går över huvudet på en är det för svårt, så att man inte förstår något alls. Det kan vara en förklaring med många svåra ord eller ett skämt som man inte fattar. Bilden är att orden flyger över huvudet i stället för att komma in i det. Obegriplig säger man om själva saken, men det som går över huvudet på någon är för svårt just för den personen.",
+      "ja": "{何|なに}かが「{頭|あたま}の{上|うえ}を{越|こ}える」と、{難|むずか}しすぎて、まったく{理解|りかい}できません。{難|むずか}しい{言葉|ことば}の{多|おお}い{説明|せつめい}や、わからない{冗談|じょうだん}などです。{言葉|ことば}が{頭|あたま}に{入|はい}らず、{上|うえ}を{飛|と}んでいくイメージです。「obegriplig（{理解|りかい}できない）」はそのもの{自体|じたい}について{言|い}いますが、「gå över huvudet på」はその{人|ひと}にとって{難|むずか}しすぎることを{言|い}います。"
      },
      "frame": {
       "subject": "Det",
@@ -260,9 +313,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "gå helt över huvudet på någon",
+      "det gick mig över huvudet"
+     ],
+     "labelSv": "för svårt",
+     "order": 1
+    },
+    {
+     "id": "s.gå-över-huvudet-på.2",
+     "ja": "（{上司|じょうし}などを）{飛|と}び{越|こ}して{上|うえ}の{人|ひと}に{直接|ちょくせつ}{話|はな}す",
+     "defSv": "Gå direkt till någon som bestämmer mer, utan att fråga den som man egentligen ska fråga först.",
+     "defJa": "{本来|ほんらい}{最初|さいしょ}に{聞|き}くべき{人|ひと}を{通|とお}さずに、もっと{上|うえ}の{人|ひと}に{直接|ちょくせつ}{話|はな}す。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon gick över huvudet på sin chef och pratade direkt med ägaren.",
+       "ja": "{彼女|かのじょ}は{上司|じょうし}を{飛|と}び{越|こ}して、{直接|ちょくせつ}オーナーと{話|はな}しました。"
+      }
+     ],
+     "labelSv": "chef",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.tappa-bort-sig",
@@ -305,9 +387,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Man tappar bort sig när någon pratar länge eller snabbt, eller när en text är lång och svår. Då kan man fråga: Kan du ta det från början?",
+      "ja": "{誰|だれ}かが{長|なが}く{話|はな}したり{速|はや}く{話|はな}したりするとき、また{文章|ぶんしょう}が{長|なが}くて{難|むずか}しいときに、わからなくなります。そんなときは「{最初|さいしょ}からお{願|ねが}いできる？」と{聞|き}けます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.hur-menar-du",
@@ -339,7 +429,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.förenkla",
@@ -382,7 +476,11 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 1
+     "order": 1,
+     "explanation": {
+      "sv": "Den som förenklar tar bort det svåra och säger det viktigaste med enkla ord. Ibland blir det för enkelt, och då kan något viktigt försvinna.",
+      "ja": "{簡単|かんたん}にする{人|ひと}は、{難|むずか}しい{部分|ぶぶん}を{取|と}り{除|のぞ}いて、いちばん{大切|たいせつ}なことをやさしい{言葉|ことば}で{言|い}います。{簡単|かんたん}にしすぎて、{大切|たいせつ}なことがなくなってしまうこともあります。"
+     }
     },
     {
      "id": "s.förenkla.2",
@@ -444,9 +542,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Med andra ord visar att det som kommer sedan säger samma sak som förut, men tydligare eller kortare. Man använder det ofta i slutet av en förklaring.",
+      "ja": "「med andra ord」は、そのあとに{言|い}うことが{前|まえ}と{同|おな}じ{内容|ないよう}で、もっとわかりやすいか{短|みじか}いことを{示|しめ}します。{説明|せつめい}の{最後|さいご}によく{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   },
   {
    "id": "e.aha",
@@ -478,7 +584,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-03"
+   }
   }
  ]
 }
