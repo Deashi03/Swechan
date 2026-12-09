@@ -37,6 +37,10 @@
      "id": "s.fiende.1",
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "I ett krig finns det två sidor. Den andra sidan, som man slåss mot, är fienden. Även en person som vill en illa kan kallas fiende.",
+      "ja": "{戦争|せんそう}には{二|ふた}つの{側|がわ}があります。{自分|じぶん}たちが{戦|たたか}う{相手|あいて}の{側|がわ}が「fiende」です。{自分|じぶん}に{悪|わる}いことをしようとする{人|ひと}も「fiende」と{呼|よ}ぶことがあります。"
      }
     }
    ],
@@ -71,6 +75,7 @@
        "ja": "{武器|ぶき}で{遊|あそ}ぶのは{危険|きけん}です。"
       }
      ],
+     "labelSv": "i krig",
      "usageNote": {
       "sv": "Tänk på formerna: ett vapen – vapnet – vapnen.",
       "ja": "{限定形|げんていけい}に{注意|ちゅうい}：vapnet、vapnen（e が{消|き}えます）。"
@@ -81,9 +86,52 @@
      "id": "s.vapen.1",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.vapen.2",
+     "ja": "（{比喩的|ひゆてき}な）{武器|ぶき}",
+     "defSv": "Något som hjälper en att vinna eller lyckas, fast det inte är ett riktigt vapen.",
+     "defJa": "{勝|か}つためや、うまくいくために{役立|やくだ}つもの。{本物|ほんもの}の{武器|ぶき}ではない。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Humor är hennes bästa vapen.",
+       "ja": "ユーモアは{彼女|かのじょ}の{一番|いちばん}の{武器|ぶき}です。"
+      }
+     ],
+     "labelSv": "bildligt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
+    },
+    {
+     "id": "s.vapen.3",
+     "ja": "{紋章|もんしょう}",
+     "defSv": "En bild som är ett tecken för ett land, en stad eller en familj.",
+     "defJa": "{国|くに}や{町|まち}、{家|いえ}のしるしになる{絵|え}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Staden har ett torn i sitt vapen.",
+       "ja": "その{町|まち}の{紋章|もんしょう}には{塔|とう}が{描|えが}かれています。"
+      }
+     ],
+     "labelSv": "tecken",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 3
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.soldat",
@@ -118,7 +166,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.armé",
@@ -146,15 +198,40 @@
        "ja": "{王|おう}は{大|おお}きな{軍隊|ぐんたい}をもっていました。"
       }
      ],
+     "labelSv": "soldater",
      "tags": [
       "krig"
      ],
      "id": "s.armé.1",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.armé.2",
+     "ja": "（{人|ひと}の）{大群|たいぐん}",
+     "defSv": "En mycket stor grupp människor som gör samma sak.",
+     "defJa": "{同|おな}じことをする、とても{大|おお}きな{人|ひと}の{集|あつ}まり。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "En armé av turister kom till staden.",
+       "ja": "{観光客|かんこうきゃく}の{大群|たいぐん}が{町|まち}にやって{来|き}ました。"
+      }
+     ],
+     "labelSv": "stor grupp",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.strid",
@@ -181,15 +258,40 @@
        "ja": "{戦闘|せんとう}は{長|なが}く、{厳|きび}しいものでした。"
       }
      ],
+     "labelSv": "med vapen",
      "tags": [
       "krig"
      ],
      "id": "s.strid.1",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.strid.2",
+     "ja": "{争|あらそ}い、{対立|たいりつ}",
+     "defSv": "När människor inte är överens och bråkar länge om något.",
+     "defJa": "{人|ひと}の{意見|いけん}が{合|あ}わず、{長|なが}く{争|あらそ}うこと。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det blev en lång strid om den nya vägen.",
+       "ja": "{新|あたら}しい{道路|どうろ}をめぐって、{長|なが}い{争|あらそ}いになりました。"
+      }
+     ],
+     "labelSv": "konflikt",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.kämpa",
@@ -207,9 +309,9 @@
    },
    "senses": [
     {
-     "ja": "{戦|たたか}う、がんばる",
-     "defSv": "Slåss mot någon, eller försöka mycket hårt för att få något.",
-     "defJa": "{誰|だれ}かと{戦|たたか}う。または、{何|なに}かを{手|て}に{入|い}れるために、とてもがんばる。",
+     "ja": "{戦|たたか}う",
+     "defSv": "Slåss mot någon, till exempel i krig.",
+     "defJa": "{戦争|せんそう}などで、{相手|あいて}と{戦|たたか}う。",
      "concept": false,
      "examples": [
       {
@@ -217,9 +319,9 @@
        "ja": "{兵士|へいし}たちは{一晩中|ひとばんじゅう}{戦|たたか}いました。"
       }
      ],
+     "labelSv": "slåss",
      "collocations": [
-      "kämpa mot",
-      "kämpa för"
+      "kämpa mot"
      ],
      "tags": [
       "krig"
@@ -230,9 +332,37 @@
      },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 2
+    },
+    {
+     "id": "s.kämpa.2",
+     "ja": "がんばる、{奮闘|ふんとう}する",
+     "defSv": "Försöka mycket hårt för att klara eller få något.",
+     "defJa": "{何|なに}かをやりとげるため、または{手|て}に{入|い}れるために、とてもがんばる。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Hon kämpade för att klara provet.",
+       "ja": "{彼女|かのじょ}は{試験|しけん}に{合格|ごうかく}するためにがんばりました。"
+      }
+     ],
+     "labelSv": "försöka hårt",
+     "collocations": [
+      "kämpa för",
+      "kämpa på"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B1",
+     "order": 1
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.svärd",
@@ -268,7 +398,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.sköld",
@@ -304,7 +438,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.pil",
@@ -492,6 +630,10 @@
       {
        "sv": "Rustningen var mycket tung.",
        "ja": "{鎧|よろい}はとても{重|おも}かったです。"
+      },
+      {
+       "sv": "På museet kan man se gamla rustningar av metall.",
+       "ja": "{博物館|はくぶつかん}では{金属|きんぞく}の{古|ふる}い{鎧|よろい}を{見|み}ることができます。"
       }
      ],
      "register": "historical",
@@ -507,7 +649,11 @@
       "ja": "{昔|むかし}、{現代|げんだい}の{武器|ぶき}ができるずっと{前|まえ}、{兵士|へいし}は{戦|たたか}いで{金属|きんぞく}の{服|ふく}を{着|き}ていました。それ{全体|ぜんたい}を「rustning」と{言|い}います。{今|いま}は{博物館|はくぶつかん}で{見|み}られます。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.skydda",
@@ -594,7 +740,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.anfalla",
@@ -620,6 +770,10 @@
       {
        "sv": "Fienden anföll från norr.",
        "ja": "{敵|てき}は{北|きた}から{攻撃|こうげき}してきました。"
+      },
+      {
+       "sv": "Fienden kommer att anfalla i morgon.",
+       "ja": "{敵|てき}は{明日|あした}{攻撃|こうげき}してくるでしょう。"
       }
      ],
      "usageNote": {
@@ -634,6 +788,10 @@
       {
        "senseId": "s.belägra.1",
        "relation": "related"
+      },
+      {
+       "senseId": "s.angripa.1",
+       "relation": "near"
       }
      ],
      "tags": [
@@ -652,7 +810,11 @@
       "ja": "「anfalla」は、{自分|じぶん}から{戦|たたか}いを{始|はじ}めて{敵|てき}に{向|む}かっていくことです。{反対|はんたい}は「{守|まも}る」です。{軍|ぐん}だけでなく、{動物|どうぶつ}やスポーツにも{使|つか}います。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.anfall",
@@ -768,6 +930,7 @@
        "ja": "{兵士|へいし}たちは{敵|てき}から{町|まち}を{守|まも}りました。"
       }
      ],
+     "labelSv": "mot anfall",
      "collocations": [
       "försvara sig",
       "försvara mot"
@@ -782,9 +945,33 @@
      },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.försvara.2",
+     "ja": "{弁護|べんご}する、{擁護|ようご}する",
+     "defSv": "Säga att någon eller något är rätt, när andra säger att det är fel.",
+     "defJa": "{人|ひと}が{間違|まちが}っていると{言|い}うときに、{正|ただ}しいと{言|い}って{守|まも}る。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Han försvarade sitt beslut.",
+       "ja": "{彼|かれ}は{自分|じぶん}の{決定|けってい}を{弁護|べんご}しました。"
+      }
+     ],
+     "labelSv": "med ord",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.hota",
@@ -802,9 +989,9 @@
    },
    "senses": [
     {
-     "ja": "{脅|おど}す、（{危険|きけん}が）{迫|せま}る",
-     "defSv": "Säga att man kommer att göra något dåligt mot någon. Också: när något farligt kan hända snart.",
-     "defJa": "{誰|だれ}かに{悪|わる}いことをすると{言|い}う。また、{危険|きけん}なことがもうすぐ{起|お}きそうなこと。",
+     "ja": "{脅|おど}す",
+     "defSv": "Säga att man kommer att göra något dåligt mot någon.",
+     "defJa": "{相手|あいて}に{悪|わる}いことをすると{言|い}う。",
      "concept": false,
      "examples": [
       {
@@ -812,6 +999,7 @@
        "ja": "{敵|てき}は{町|まち}を{攻撃|こうげき}すると{脅|おど}しました。"
       }
      ],
+     "labelSv": "säga",
      "tags": [
       "krig"
      ],
@@ -822,9 +1010,33 @@
      },
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.hota.2",
+     "ja": "（{危険|きけん}が）{迫|せま}る",
+     "defSv": "Om något farligt eller dåligt: kunna hända snart.",
+     "defJa": "{危険|きけん}なことや{悪|わる}いことが、もうすぐ{起|お}こりそうである。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det hotar att börja regna.",
+       "ja": "{今|いま}にも{雨|あめ}が{降|ふ}りだしそうです。"
+      }
+     ],
+     "labelSv": "fara",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.omringa",
@@ -850,6 +1062,10 @@
       {
        "sv": "Armén omringade staden.",
        "ja": "{軍隊|ぐんたい}は{町|まち}を{取|と}り{囲|かこ}みました。"
+      },
+      {
+       "sv": "Huset var omringat av polis.",
+       "ja": "その{家|いえ}は{警察|けいさつ}に{取|と}り{囲|かこ}まれていました。"
       }
      ],
      "tags": [
@@ -866,9 +1082,17 @@
      "explanation": {
       "sv": "Om många soldater står runt en stad på alla sidor, så har de omringat den. Då kan ingen komma in eller ut. Man kan också säga att många människor omringar en känd person.",
       "ja": "たくさんの{兵士|へいし}が{町|まち}の{周|まわ}りをすべて{囲|かこ}むと、「omringa」したことになります。そうすると{誰|だれ}も{出入|でい}りできません。{大勢|おおぜい}の{人|ひと}が{有名人|ゆうめいじん}を{取|と}り{囲|かこ}む、とも{言|い}えます。"
-     }
+     },
+     "collocations": [
+      "omringa staden",
+      "vara omringad av"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.besegra",
@@ -894,6 +1118,10 @@
       {
        "sv": "Armén besegrade fienden.",
        "ja": "{軍隊|ぐんたい}は{敵|てき}を{打|う}ち{負|ま}かしました。"
+      },
+      {
+       "sv": "Laget blev besegrat i matchen.",
+       "ja": "そのチームは{試合|しあい}で{負|ま}けました。"
       }
      ],
      "tags": [
@@ -910,9 +1138,17 @@
      "explanation": {
       "sv": "Att besegra någon är att vinna över den, så att den andra förlorar. Ordet är lite högtidligt och används ofta om krig och stora matcher. I vardagen säger man oftare ”vinna mot”.",
       "ja": "「besegra」は{相手|あいて}に{勝|か}って、{相手|あいて}を{負|ま}かすことです。{少|すこ}し{改|あらた}まった{言葉|ことば}で、{戦争|せんそう}や{大|おお}きな{試合|しあい}によく{使|つか}います。ふだんは「vinna mot」をよく{使|つか}います。"
-     }
+     },
+     "collocations": [
+      "besegra fienden",
+      "bli besegrad"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.ge-upp",
@@ -961,7 +1197,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.makt",
@@ -988,6 +1228,7 @@
        "ja": "{王|おう}は{大|おお}きな{権力|けんりょく}をもっていました。"
       }
      ],
+     "labelSv": "bestämma",
      "tags": [
       "krig",
       "samhälle"
@@ -995,9 +1236,33 @@
      "id": "s.makt.1",
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "order": 1
+    },
+    {
+     "id": "s.makt.2",
+     "ja": "{国|くに}、{大国|たいこく}",
+     "defSv": "Ett land, särskilt ett land som är starkt.",
+     "defJa": "{国|くに}、とくに{力|ちから}のある{国|くに}。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Sverige var en stor makt i Norden på 1600-talet.",
+       "ja": "17{世紀|せいき}、スウェーデンは{北欧|ほくおう}の{大国|たいこく}でした。"
+      }
+     ],
+     "labelSv": "land",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "B2",
+     "order": 2
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   }
  ]
 }
