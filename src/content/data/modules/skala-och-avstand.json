@@ -1,11 +1,11 @@
 {
  "id": "m.skala-och-avstand",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Skala och avstånd",
  "titleJa": "{縮尺|しゅくしゃく}と{距離|きょり}",
- "descriptionSv": "Skala och avstånd: avstånd, kilometer, mil, i verkligheten, skala, motsvara, skalstock, linjal, räkna ut, sträcka, fågelvägen, uppskatta, förminska, förstora, detaljerad, översiktskarta och restid.",
- "descriptionJa": "{縮尺|しゅくしゃく}と{距離|きょり}：{距離|きょり}、キロメートル、ミール（10キロ）、{実際|じっさい}には、{縮尺|しゅくしゃく}、〜に{相当|そうとう}する、スケールバー、{定規|じょうぎ}、{計算|けいさん}する、{区間|くかん}、{直線距離|ちょくせんきょり}で、{見積|みつ}もる、{縮小|しゅくしょう}する、{拡大|かくだい}する、{詳|くわ}しい、{広域図|こういきず}、{移動時間|いどうじかん}。",
+ "descriptionSv": "Lär dig räkna ut avstånd med hjälp av kartans skala, jämföra fågelvägen med vägen och uppskatta hur lång tid en resa tar.",
+ "descriptionJa": "{地図|ちず}の{縮尺|しゅくしゃく}を{使|つか}って{距離|きょり}を{計算|けいさん}し、{直線距離|ちょくせんきょり}と{道|みち}のりを{比|くら}べ、{移動|いどう}にかかる{時間|じかん}を{見積|みつ}もれるようになります。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -163,7 +163,12 @@
    }
   ],
   "factSources": [
-   "Räkneexemplen följer definitionen av skala: 1:50 000 innebär att 1 cm på kartan motsvarar 50 000 cm = 500 m; en svensk mil är 10 km (allmän kunskap)."
+   {
+    "text": "Skalan 1:50 000 betyder att 1 centimeter på kartan motsvarar 50 000 centimeter, alltså 500 meter, i verkligheten. En svensk mil är 10 kilometer.",
+    "source": "Lantmäteriet, ”Kartans skala”; Nationalencyklopedin, ”mil”",
+    "checked": "2026-12-09",
+    "recheck": "aldrig"
+   }
   ]
  },
  "conversation": {
@@ -174,5 +179,6 @@
    "Vilken skala har kartan i din mobil, tror du?",
    "Hur bra är du på att uppskatta avstånd?"
   ]
- }
+ },
+ "standard": 2
 }

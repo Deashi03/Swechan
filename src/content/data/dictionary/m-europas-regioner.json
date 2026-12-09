@@ -34,7 +34,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.indelning",
@@ -69,9 +73,17 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "explanation": {
+      "sv": "Ordet används när man talar om hur något är delat, till exempel ett land i län eller djur i grupper. Samma sak kan ha flera olika indelningar.",
+      "ja": "{国|くに}を{県|けん}に{分|わ}けたり、{動物|どうぶつ}をグループに{分|わ}けたりするなど、{何|なに}かがどう{分|わ}けられているかを{話|はな}すときに{使|つか}います。{同|おな}じものでも、いくつもの{違|ちが}う{分|わ}け{方|かた}があります。"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.gränsa-till",
@@ -111,9 +123,38 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "labelSv": "ha gräns",
+     "order": 1
+    },
+    {
+     "id": "s.gränsa-till.2",
+     "ja": "〜に{近|ちか}い、ほとんど〜だ",
+     "defSv": "Vara nästan något, ofta något dåligt.",
+     "defJa": "ほとんど{何|なに}かと{同|おな}じくらいである。{悪|わる}いことについて{言|い}うことが{多|おお}い。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Det här gränsar till en katastrof.",
+       "ja": "これはほとんど{大惨事|だいさんじ}です。"
+      }
+     ],
+     "labelSv": "nästan vara",
+     "quality": {
+      "status": "ai-draft"
+     },
+     "level": "C1",
+     "order": 2,
+     "collocations": [
+      "gränsa till det omöjliga",
+      "gränsa till en katastrof"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   },
   {
    "id": "e.inlandsstat",
@@ -139,6 +180,10 @@
       {
        "sv": "Schweiz och Österrike är inlandsstater mitt i Europa.",
        "ja": "スイスとオーストリアは、ヨーロッパの{真|ま}ん{中|なか}にある{内陸国|ないりくこく}です。"
+      },
+      {
+       "sv": "Ungern är en inlandsstat och har ingen egen hamn vid havet.",
+       "ja": "ハンガリーは{内陸国|ないりくこく}で、{海|うみ}に{面|めん}した{自国|じこく}の{港|みなと}がありません。"
       }
      ],
      "explanation": {
@@ -152,9 +197,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "collocations": [
+      "en inlandsstat utan kust",
+      "Europas inlandsstater"
+     ]
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-09"
+   }
   }
  ]
 }
