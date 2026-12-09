@@ -1,11 +1,11 @@
 {
  "id": "m.luftfororeningar",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-09",
  "titleSv": "Luftföroreningar",
  "titleJa": "{大気汚染|たいきおせん}",
- "descriptionSv": "Luftföroreningar: luftförorening, förorening, förorena, utsläpp, släppa ut, avgas, smog, partikel, skorsten, vedeldning, dubbdäck, vägdamm, köra på tomgång, luftkvalitet, gränsvärde, andningsbesvär och astma.",
- "descriptionJa": "{大気汚染|たいきおせん}：{大気汚染|たいきおせん}、{汚染|おせん}、{汚染|おせん}する、{排出|はいしゅつ}、{排出|はいしゅつ}する、{排気|はいき}ガス、スモッグ、{粒子|りゅうし}、{煙突|えんとつ}、{薪|まき}を{燃|も}やすこと、スパイクタイヤ、{道路|どうろ}の{粉塵|ふんじん}、アイドリングする、{空気|くうき}の{質|しつ}、{基準値|きじゅんち}、{息苦|いきぐる}しさ、{喘息|ぜんそく}。",
+ "descriptionSv": "Du lär dig beskriva var luftföroreningar i staden kommer ifrån, hur de påverkar hälsan och vad både staden och vanliga människor kan göra för renare luft.",
+ "descriptionJa": "{町|まち}の{大気汚染|たいきおせん}がどこから{来|く}るのか、{健康|けんこう}にどう{影響|えいきょう}するのか、きれいな{空気|くうき}のために{町|まち}や{一人一人|ひとりひとり}が{何|なに}をできるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
   "natur",
@@ -163,11 +163,36 @@
    }
   ],
   "factSources": [
-   "Vägtrafiken är den största källan till luftföroreningar i svenska städer; dubbdäck sliter på vägbanan och ger höga halter av partiklar (PM10) på våren (Naturvårdsverket, SLB-analys).",
-   "Vedeldning i småhus är en stor källa till partiklar vintertid, särskilt med äldre pannor och kaminer (Naturvårdsverket).",
-   "Det finns gränsvärden (miljökvalitetsnormer) för bland annat partiklar och kvävedioxid i utomhusluft (Luftkvalitetsförordningen 2010:477).",
-   "I Stockholm är dubbdäck förbjudna på några gator, till exempel Hornsgatan (sedan 2010).",
-   "Många kommuner har lokala föreskrifter som begränsar tomgångskörning, ofta till en minut."
+   {
+    "text": "Vägtrafiken är den största källan till luftföroreningar i svenska städer; dubbdäck sliter på vägbanan och ger höga halter av partiklar (PM10) på våren.",
+    "source": "Naturvårdsverket, ”Luftföroreningar”; SLB-analys",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vedeldning i småhus är en stor källa till partiklar vintertid, särskilt med äldre pannor och kaminer.",
+    "source": "Naturvårdsverket, ”Vedeldning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det finns gränsvärden (miljökvalitetsnormer) för bland annat partiklar och kvävedioxid i utomhusluft.",
+    "source": "Luftkvalitetsförordningen (2010:477); Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "I Stockholm är dubbdäck förbjudna på några gator, till exempel Hornsgatan (sedan 2010).",
+    "source": "Stockholms stad, ”Dubbdäcksförbud”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Många kommuner har lokala föreskrifter som begränsar tomgångskörning, ofta till en minut.",
+    "source": "Kommunernas lokala trafikföreskrifter, till exempel Stockholms stad; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -178,5 +203,6 @@
    "Har du sett smog någon gång? Var var det?",
    "Vad kan man själv göra för att släppa ut mindre?"
   ]
- }
+ },
+ "standard": 2
 }

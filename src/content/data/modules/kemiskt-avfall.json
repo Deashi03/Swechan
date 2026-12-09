@@ -1,11 +1,11 @@
 {
  "id": "m.kemiskt-avfall",
- "contentVersion": 7,
- "updatedAt": "2026-11-28",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-09",
  "titleSv": "Kemiskt avfall",
  "titleJa": "{化学廃棄物|かがくはいきぶつ}",
- "descriptionSv": "Kemiskt avfall: kemikalie, kemiskt avfall, farligt avfall, varningssymbol, miljöfarlig, hälsofarlig, frätande, brandfarlig, lösningsmedel, färgrest, lysrör, batteri, elavfall, läkemedel, hälla ut, miljöstation och återvinningscentral.",
- "descriptionJa": "{化学廃棄物|かがくはいきぶつ}：{化学薬品|かがくやくひん}、{化学廃棄物|かがくはいきぶつ}、{有害|ゆうがい}ごみ、{警告|けいこく}マーク、{環境|かんきょう}に{有害|ゆうがい}な、{健康|けんこう}に{有害|ゆうがい}な、{腐食性|ふしょくせい}の、{燃|も}えやすい、{溶剤|ようざい}、ペンキの{残|のこ}り、{蛍光灯|けいこうとう}、{電池|でんち}、{電気|でんき}・{電子|でんし}ごみ、{医薬品|いやくひん}、（{液体|えきたい}を）{流|なが}す、{有害|ゆうがい}ごみの{回収所|かいしゅうじょ}、リサイクルセンター。",
+ "descriptionSv": "Du lär dig känna igen farliga produkter hemma, förstå vad varningarna på förpackningarna betyder och förklara hur man blir av med resterna på ett säkert sätt.",
+ "descriptionJa": "{家|いえ}にある{危険|きけん}な{製品|せいひん}を{見分|みわ}け、{容器|ようき}の{警告|けいこく}の{意味|いみ}を{理解|りかい}し、{残|のこ}ったものを{安全|あんぜん}に{処分|しょぶん}する{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
   "natur",
@@ -163,10 +163,30 @@
    }
   ],
   "factSources": [
-   "Färg, lösningsmedel, lysrör, batterier och elavfall räknas som farligt avfall eller elavfall och ska lämnas på återvinningscentral eller annan insamling, inte i hushållssoporna (Avfall Sverige, Naturvårdsverket).",
-   "Överblivna läkemedel ska lämnas på apotek (Läkemedelsverket).",
-   "Varningssymbolerna på kemikalier följer EU:s CLP-förordning; symbolen för miljöfara visar en död fisk och ett dött träd (Kemikalieinspektionen).",
-   "I många kommuner finns miljöstationer, ofta vid bensinstationer, där man kan lämna små mängder farligt avfall; systemet skiljer sig mellan kommuner."
+   {
+    "text": "Färg, lösningsmedel, lysrör, batterier och elavfall räknas som farligt avfall eller elavfall och ska lämnas på återvinningscentral eller annan insamling, inte i hushållssoporna.",
+    "source": "Avfall Sverige, Sorteringsguiden; Naturvårdsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Överblivna läkemedel ska lämnas på apotek.",
+    "source": "Läkemedelsverket",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Varningssymbolerna på kemikalier följer EU:s CLP-förordning; symbolen för miljöfara visar en död fisk och ett dött träd.",
+    "source": "Kemikalieinspektionen, ”Faropiktogram”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "I många kommuner finns miljöstationer, ofta vid bensinstationer, där man kan lämna små mängder farligt avfall; systemet skiljer sig mellan kommuner.",
+    "source": "Avfall Sverige; kommunernas avfallsföreskrifter",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -177,5 +197,6 @@
    "Hur slänger man farligt avfall där du kommer ifrån?",
    "Tittar du på varningssymbolerna när du köper rengöringsmedel?"
   ]
- }
+ },
+ "standard": 2
 }
