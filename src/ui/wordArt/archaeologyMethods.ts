@@ -7,7 +7,7 @@
  * dominates and a grey copy stands beside it as contrast where that helps. Digits, ? and ! only; no words, no letters,
  * no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, type Svg } from './kit';
 import { type Build } from './figures';
 import { T, arm, cloud } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -143,7 +143,7 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
   'arkm.gräva-ut': all(bg(SKY), rect(4, 66, 112, 46, SOIL, 0, null), turfTop(4, 66, 40), path('M44 66 L116 66 L116 112 L44 112 Z', SOIL2, null),
     rect(50, 88, 60, 18, '#d9c08f', 0, C.ink, 1.1), ...[52, 60, 68, 76, 84, 92, 100].map((x) => rect(x, 84, 7, 5, STONE, 1, C.ink, 0.9)), ...[52, 60, 68, 76, 84, 92, 100].map((x) => rect(x, 104, 7, 5, STONE, 1, C.ink, 0.9)),
     rect(4, 66, 46, 46, SOIL, 0, null), path('M50 66 L46 76 L52 88 L46 100 L50 112', 'none', C.ink, 1.2),
-    arch(78, 0.6, 'calm', 92), reach(78, 0.6, 1, 92, 70, 92), spade(98, 92, 0.7, 20), arrow(30, 48, 30, 30, C.accent, 2.4), bucket(30, 62, 0.9), path('M22 54 C26 50 34 50 38 54 Z', SOIL, C.ink, 1),
+    arch(78, 0.6, 'calm', 92), reach(78, 0.6, 1, 92, 70, 92), waShake('arkm-grava-ut-spade', spade(98, 92, 0.7, 20)), waIn('arkm-grava-ut-pil', 0, 8, arrow(30, 48, 30, 30, C.accent, 2.4)), bucket(30, 62, 0.9), path('M22 54 C26 50 34 50 38 54 Z', SOIL, C.ink, 1),
     arch(16, 0.52, 'smile', 66), reach(16, 0.52, 1, 30, 46, 66)),
   /** schakt: a long, straight trench cut through a green field, with the excavator at its end. */
   'arkm.schakt': all(bg(SKY), path('M4 56 L116 56 L116 112 L4 112 Z', GRASS, null), path('M10 64 C30 56 60 56 84 62 L84 70 L10 70 Z', SOIL2, C.ink, 1.2),
@@ -162,13 +162,13 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
     line('M34 50 L36 62 M46 50 L46 62 M58 50 L58 62 M70 50 L70 62 M82 50 L80 62 M28 54 L94 54 M30 58 L92 58', GREY, 0.8), bead(48, 56, C.denim), coin(70, 56, 3.6), shard(58, 57, 0.6),
     line('M26 66 L20 112 M94 66 L100 112', WOOD, 3), path('M38 112 C40 96 80 96 82 112 Z', SOIL, C.ink, 1.2), ...[44, 52, 60, 68, 76].map((x, i) => circle(x, 74 + (i % 2) * 8, 1.5, SOIL, null)), ground),
   /** sålla: a woman shakes the sieve back and forth so the soil falls through; a coin stays in the mesh. */
-  'arkm.sålla': all(bg(), arch(60, 0.84, 'calm'), rect(24, 56, 72, 10, '#c9a06a', 2, C.ink, 1.4), line('M30 61 L90 61', GREY, 0.9), coin(66, 57, 3), reach(60, 0.84, -1, 28, 60), reach(60, 0.84, 1, 92, 60),
-    motion(18, 54, -1), motion(102, 54, 1), ...[34, 44, 54, 76, 86].map((x, i) => circle(x, 74 + (i % 3) * 7, 1.6, SOIL, null)), path('M30 112 C34 100 86 100 90 112 Z', SOIL, C.ink, 1.2), ground),
+  'arkm.sålla': all(bg(), arch(60, 0.84, 'calm'), waShake('arkm-salla-sall', rect(24, 56, 72, 10, '#c9a06a', 2, C.ink, 1.4), line('M30 61 L90 61', GREY, 0.9), coin(66, 57, 3)), reach(60, 0.84, -1, 28, 60), reach(60, 0.84, 1, 92, 60),
+    motion(18, 54, -1), motion(102, 54, 1), waIn('arkm-salla-jord', 0, -8, ...[34, 44, 54, 76, 86].map((x, i) => circle(x, 74 + (i % 3) * 7, 1.6, SOIL, null))), path('M30 112 C34 100 86 100 90 112 Z', SOIL, C.ink, 1.2), ground),
   /** frilägga: a skeleton seen from above comes out of the soil – the head end is free, the feet are still covered; trowel and brush at work. */
   'arkm.frilägga': all(bg(), rect(8, 14, 104, 94, SOIL2, 2, C.ink, 1.3), path('M18 30 L94 30 L94 92 L18 92 Z', '#d9c08f', C.ink, 1.1),
     skull(30, 61, 1.3), line('M40 61 L76 61', '#efe6d2', 3.4), ...[44, 50, 56, 62].map((x) => path(`M${x} 52 C${x + 2} 56 ${x + 2} 66 ${x} 70`, 'none', '#efe6d2', 2)), line('M44 52 L70 46 M44 70 L70 76', '#efe6d2', 2.4), line('M76 61 L96 54 M76 61 L96 68', '#efe6d2', 2.6),
     path('M78 30 L112 30 L112 92 L78 92 C70 80 74 70 70 60 C74 50 70 40 78 30 Z', SOIL2, C.ink, 1.2), ...[[88, 44], [98, 70], [92, 84]].map(([x, y]) => circle(x!, y!, 1.6, SOIL, null)),
-    trowel(76, 46, 1.2, 40), brush(60, 86, 1.2, -30)),
+    trowel(76, 46, 1.2, 40), waShake('arkm-frilagga-pensel', brush(60, 86, 1.2, -30))),
   /** uppdragsarkeologi: archaeologists dig first; behind them the builder in a helmet waits with the planned houses, and the money goes from him to the dig. */
   'arkm.uppdragsarkeologi': all(bg(SKY), rect(4, 90, 112, 22, SOIL, 0, null), turfTop(4, 90, 112), rect(14, 96, 50, 12, '#6a4a30', 0, C.ink, 1),
     dashed('M66 60 L66 40 L78 30 L90 40 L90 60 Z', C.navy, 1.6), dashed('M92 60 L92 44 L102 36 L112 44 L112 60 Z', C.navy, 1.6),
@@ -272,9 +272,9 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
     line('M70 90 L114 90', C.ink, 2), line('M74 86 L74 94 M86 86 L86 94 M98 86 L98 94 M110 86 L110 94', C.ink, 1.4), path('M84 82 C84 76 100 76 100 82', 'none', C.accent, 2.4), rect(84, 86, 16, 8, 'rgba(228,87,46,0.25)', 2, null), ground),
   /** relativ datering: two pots in two layers – the lower one is older (big hourglass), the upper one younger; but the years are only question marks. */
   'arkm.relativ-datering': all(bg(), profile(10, 30, 70, [[SOIL2, 36], [CULT, 40]]), pot(30, 62, 0.8, '#d98a4e'), pot(58, 100, 0.8, '#9a5a30'),
-    hourglass(96, 44, 0.45), hourglass(96, 86, 0.7), line('M86 40 L76 46 M86 84 L76 90', GREY, 1.2), qm(30, 22, 12), qm(58, 22, 12), arrow(96, 74, 96, 58, C.accent, 2)),
+    hourglass(96, 44, 0.45), hourglass(96, 86, 0.7), line('M86 40 L76 46 M86 84 L76 90', GREY, 1.2), qm(30, 22, 12), qm(58, 22, 12), waIn('arkm-relativ-datering-pil', 0, 8, arrow(96, 74, 96, 58, C.accent, 2))),
   /** absolut datering: coloured – the find gets an exact year, the number 950 on a time line with year marks; grey: in the layers there is only an order, older below and younger above, with no number. */
-  'arkm.absolut-datering': all(bg(), line('M66 10 L66 110', C.grey2, 1.6, '4 3'), pot(32, 44, 1), arrow(32, 50, 32, 66, C.accent, 2), rect(12, 68, 40, 18, C.white, 3, C.accent, 2), T(32, 82, '950', 14, C.navy),
+  'arkm.absolut-datering': all(bg(), line('M66 10 L66 110', C.grey2, 1.6, '4 3'), pot(32, 44, 1), waIn('arkm-absolut-datering-pil', 0, -8, arrow(32, 50, 32, 66, C.accent, 2)), rect(12, 68, 40, 18, C.white, 3, C.accent, 2), waPulse('arkm-absolut-datering-ar', T(32, 82, '950', 14, C.navy)),
     line('M8 98 L60 98', C.ink, 2), ...[[12, '900'], [52, '1000']].map(([x, n]) => all(line(`M${x} 94 L${x} 102`, C.ink, 1.4), T(x as number, 110, n as string, 7, C.ink))), line('M32 94 L32 102', C.accent, 2.4),
     greyed(rect(72, 34, 40, 34, SOIL2, 0, C.ink, 1), rect(72, 68, 40, 34, CULT, 0, C.ink, 1), pot(86, 60, 0.6), pot(96, 94, 0.6), arrow(106, 92, 106, 44, C.ink, 1.8), qm(92, 24, 12, GREY))),
   /** isotop: two atoms of the same kind – the same colours, but one has an extra particle and is heavier, so the scale tips. */
@@ -292,7 +292,7 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
     hourglass(54, 106, 0.3), hourglass(90, 106, 0.3), T(10, 64, '½', 9, C.navy), T(10, 81, '¼', 9, C.navy)),
   /** kalibrera: a hand turns the screw of a scale with a known weight until the needle moves from the grey wrong mark to the green right mark. */
   'arkm.kalibrera': all(bg(), rect(26, 70, 64, 30, C.white, 4, C.ink, 1.5), path('M30 66 L86 66 L86 70 L30 70 Z', GREY, C.ink, 1.2), rect(46, 48, 22, 18, C.dark, 2, C.ink, 1.2), T(57, 61, '1', 10, C.white),
-    path('M40 92 A18 18 0 0 1 76 92', 'none', C.ink, 1.4), line('M58 92 L70 80', OK, 2.6), greyed(line('M58 92 L48 78', C.ink, 2.6)), line('M70 77 L72 74', OK, 2), circle(58, 92, 2, C.ink, null),
+    path('M40 92 A18 18 0 0 1 76 92', 'none', C.ink, 1.4), waPulse('arkm-kalibrera-visare', line('M58 92 L70 80', OK, 2.6)), greyed(line('M58 92 L48 78', C.ink, 2.6)), line('M70 77 L72 74', OK, 2), circle(58, 92, 2, C.ink, null),
     circle(96, 92, 5, GREY, C.ink, 1.3), path('M90 82 C96 76 104 80 104 86', 'none', C.accent, 1.8), arrow(102, 84, 104, 88, C.accent, 1.4), ground),
   /** årsring: a cut tree stump showing its rings, wide and narrow, one for every year. */
   'arkm.årsring': all(bg(SKY), path('M24 70 L24 106 C24 112 96 112 96 106 L96 70 Z', '#8a5a34', C.ink, 1.4), ellipse(60, 70, 36, 14, '#e9c98f', '#7a4a24', 2.2),
@@ -398,7 +398,7 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
   /** vittna om: the old pot itself speaks – it has a face, and its speech bubble tells of the past (people by a fire at a long house); an archaeologist listens with a hand at her ear. */
   'arkm.vittna-om': all(bg(), rect(4, 92, 112, 20, SOIL2, 0, null), line('M4 92 L116 92', C.ink, 1.2), pot(30, 100, 1.6), circle(24, 80, 1.8, C.ink, null), circle(36, 80, 1.8, C.ink, null), ellipse(30, 88, 3, 2.4, '#7a2a2a', C.ink, 0.9),
     say(52, 32, 70, 40, all(longhouse(52, 44, 0.5), at(52, 26, 0.6, path('M0 -14 C7 -7 9 -2 7 4 C5 9 -5 9 -7 4 C-9 -2 -5 -5 -3 -9 C-2 -5 0 -5 0 -14 Z', C.orange, C.ink, 1)), fig(28, '#9a6a3e', 'smile', { h: 0.2 }, 50), fig(76, '#9a6a3e', 'smile', { h: 0.2 }, 50)), 36, 72),
-    arch(98, 0.66, 'calm', 92), reach(98, 0.66, -1, 88, 40, 92), path('M82 34 q-4 4 0 8 M78 30 q-7 8 0 16', 'none', C.accent, 1.4)),
+    arch(98, 0.66, 'calm', 92), reach(98, 0.66, -1, 88, 40, 92), waPulse('arkm-vittna-om-ljud', path('M82 34 q-4 4 0 8 M78 30 q-7 8 0 16', 'none', C.accent, 1.4))),
   /** tyda på: three clues – a footprint, ash and a shard – all point with dashed arrows to one likely answer, a house drawn faintly; the gauge stands high but not full: probably, not proven. */
   'arkm.tyda-på': all(bg(), ellipse(16, 96, 4, 7, '#8a6040', null), ellipse(24, 86, 4, 7, '#8a6040', null), ellipse(48, 102, 10, 4, GREY, null), shard(80, 100, 1.1),
     dashed('M20 78 L46 52', C.accent, 1.8), dashed('M48 96 L54 56', C.accent, 1.8), dashed('M78 92 L64 56', C.accent, 1.8),
@@ -406,8 +406,8 @@ export const ARCHAEOLOGY_METHOD_MOTIFS: Record<string, Svg> = {
     path('M86 40 A16 16 0 0 1 118 40', 'none', C.grey2, 5), path('M86 40 A16 16 0 0 1 113.3 28.7', 'none', OK, 5), line('M102 40 L110 28', C.ink, 2), circle(102, 40, 2, C.ink, null), ground),
   /** påvisa: before, an idea with a question mark; the sample is tested and the screen shows a clear peak; after, the same idea stamped with a big green check – now it is shown for certain. */
   'arkm.påvisa': all(bg(LAB), greyed(rect(8, 12, 30, 24, C.white, 3, C.ink, 1.3), path('M16 30 L16 22 L23 16 L30 22 L30 30 Z', '#d2ac5e', C.ink, 1)), qm(46, 30, 13, GREY),
-    tube(18, 70, 1.3), arrow(28, 66, 38, 66, C.accent, 2), rect(40, 48, 40, 34, C.white, 3, C.ink, 1.4), line('M44 76 L76 76', C.ink, 1), path('M44 75 L54 74 L58 54 L62 74 L76 75', 'none', C.red, 2.2), arrow(82, 66, 90, 66, C.accent, 2),
-    rect(78, 12, 34, 28, C.white, 3, OK, 2.4), path('M86 34 L86 24 L94 17 L102 24 L102 34 Z', '#d2ac5e', C.ink, 1), check(100, 70, 1.9), ground),
+    tube(18, 70, 1.3), waIn('arkm-pavisa-pil1', -6, 0, arrow(28, 66, 38, 66, C.accent, 2)), rect(40, 48, 40, 34, C.white, 3, C.ink, 1.4), line('M44 76 L76 76', C.ink, 1), path('M44 75 L54 74 L58 54 L62 74 L76 75', 'none', C.red, 2.2), waIn('arkm-pavisa-pil2', -6, 0, arrow(82, 66, 90, 66, C.accent, 2)),
+    rect(78, 12, 34, 28, C.white, 3, OK, 2.4), path('M86 34 L86 24 L94 17 L102 24 L102 34 Z', '#d2ac5e', C.ink, 1), waPulse('arkm-pavisa-bock', check(100, 70, 1.9)), ground),
   /** etnografisk: a researcher sits with a family living today in their village and writes in her notebook how they cook and live; her page holds little sketches of what she sees. */
   'arkm.etnografisk': all(bg(SKY), path('M72 112 L72 72 L94 58 L116 72 L116 112 Z', '#e6d3b3', C.ink, 1.3), path('M68 74 L94 54 L120 74', 'none', '#9aa3ad', 3), rect(88, 90, 12, 22, '#6b4a2b', 1, C.ink, 1),
     circle(58, 104, 7, C.dark, C.ink, 1.2), path('M54 98 C52 92 56 90 58 94 C60 90 64 92 62 98 Z', C.orange, null), fig(66, C.green, 'smile', { h: 0.5, hairStyle: 'long' }), fig(46, C.red, 'laugh', { h: 0.36 }), circle(36, 108, 3.4, C.yellow, C.ink, 1),
