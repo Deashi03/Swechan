@@ -1,11 +1,11 @@
 {
  "id": "m.skydda-fornlamningar",
- "contentVersion": 10,
- "updatedAt": "2026-12-03",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-09",
  "titleSv": "Skydda fornlämningar",
  "titleJa": "{遺跡|いせき}を{守|まも}る",
- "descriptionSv": "Skydda fornlämningar: fornlämning, kulturarv, skydda, kulturmiljölagen, skyddsområde, länsstyrelse, tillstånd, register, markingrepp, olovlig, plundra, skadegörelse, klotter, slitage, vittra, lav, sly och vårda.",
- "descriptionJa": "{遺跡|いせき}を{守|まも}る：{遺跡|いせき}、{文化遺産|ぶんかいさん}、{守|まも}る、{文化環境法|ぶんかかんきょうほう}、{保護区域|ほごくいき}、{県|けん}{行政|ぎょうせい}{府|ふ}、{許可|きょか}、{登録簿|とうろくぼ}、{土地|とち}の{掘削|くっさく}、{無許可|むきょか}の、{略奪|りゃくだつ}する、{器物損壊|きぶつそんかい}、{落書|らくが}き、{摩耗|まもう}、{風化|ふうか}する、{地衣類|ちいるい}、やぶ、{手入|てい}れする。",
+ "descriptionSv": "Lär dig hur fornlämningar skyddas i Sverige. Du får veta vad kulturmiljölagen säger, varför man behöver tillstånd från länsstyrelsen innan man gräver och vad som hotar fornlämningarna i dag.",
+ "descriptionJa": "スウェーデンで{遺跡|いせき}がどのように{守|まも}られているかを{学|まな}びます。{文化環境法|ぶんかかんきょうほう}に{何|なに}が{書|か}かれているか、なぜ{掘|ほ}る{前|まえ}に{県|けん}{行政|ぎょうせい}{府|ふ}の{許可|きょか}が{必要|ひつよう}なのか、そして{今|いま}{遺跡|いせき}を{脅|おびや}かしているものは{何|なに}かがわかります。",
  "categoryId": "R04-A05-T02",
  "tags": [
   "historia",
@@ -95,10 +95,10 @@
  "reading": {
   "titleSv": "Vem tar hand om fornlämningarna?",
   "paragraphs": [
-   "Emma arbetar med kulturarv på länsstyrelsen. Hennes uppgift är att skydda fornlämningar. – Enligt kulturmiljölagen är alla fornlämningar skyddade, även de som ingen har hittat än, säger hon. Runt varje fornlämning finns dessutom ett skyddsområde.",
+   "Emma arbetar med kulturarv på länsstyrelsen. Hennes uppgift är att skydda fornlämningar. – Enligt kulturmiljölagen är alla fornlämningar skyddade, även de som ingen har hittat än, säger hon. Runt varje fornlämning finns dessutom ett skyddsområde, som i lagen kallas fornlämningsområde.",
    "I dag ska en kommun bygga en ny väg. Vägen går nära ett gravfält. – Före ett sådant markingrepp måste man ha tillstånd från oss, säger Emma. Först tittar hon i ett register över alla kända fornlämningar. Sedan får arkeologer undersöka platsen.",
    "Emma berättar att det är ett brott att gräva olovligt. – Förr plundrade folk gravar för att hitta guld och silver, säger hon. I dag är skadegörelse och klotter på runstenar ett problem. På vissa platser är också slitaget stort, eftersom många besökare går på hällarna.",
-   "Men det största hotet kommer ofta från naturen. Runstenar och hällristningar vittrar av regn och is. Lav växer på stenarna, men man får inte ta bort den själv. På gravfälten växer sly, och då syns gravarna inte längre.",
+   "Men även naturen kan skada fornlämningarna. Runstenar och hällristningar vittrar av regn och is. Lav växer på stenarna, men man får inte ta bort den själv. På gravfälten växer sly, och då syns gravarna inte längre.",
    "På lördag ska Emma och en grupp frivilliga röja sly på ett gravfält. – Alla kan hjälpa till att vårda fornlämningarna, säger hon. Det viktigaste är att respektera dem: gå inte på dem, gräv inte och flytta inga stenar."
   ],
   "questions": [
@@ -167,11 +167,48 @@
    }
   ],
   "factSources": [
-   "Enligt kulturmiljölagen (1988:950), 2 kap., är fornlämningar skyddade utan särskilt beslut, även okända; till en fornlämning hör ett fornlämningsområde runt den. Det är förbjudet att utan tillstånd från länsstyrelsen gräva, ta bort, täcka över, ändra eller skada en fornlämning (Riksantikvarieämbetet, raa.se; lagen.nu).",
-   "Den som bygger och kan komma att skada en fornlämning ska söka tillstånd hos länsstyrelsen, som kan besluta om arkeologisk undersökning (kulturmiljölagen 2 kap. 12–13 §§).",
-   "Riksantikvarieämbetet har ett register över kända fornlämningar (kulturmiljöregistret, sökbart i Fornsök) (raa.se). Fornminnesbrott kan ge böter eller fängelse (kulturmiljölagen 2 kap. 21 §).",
-   "Vittring, lavpåväxt, klotter och slitage är kända hot mot runstenar och hällristningar; lav ska inte tas bort på egen hand (Riksantikvarieämbetet, raa.se). Röjning av sly på fornlämningar görs ofta i samarbete med frivilliga (länsstyrelserna).",
-   "Personen Emma och vägbygget i texten är påhittade."
+   {
+    "text": "Enligt kulturmiljölagen är fornlämningar skyddade utan särskilt beslut, även okända. Till en fornlämning hör ett fornlämningsområde runt den.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.; Riksantikvarieämbetet, ”Fornlämningar”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Det är förbjudet att utan tillstånd från länsstyrelsen gräva, ta bort, täcka över, ändra eller skada en fornlämning.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som bygger och kan komma att skada en fornlämning ska söka tillstånd hos länsstyrelsen, som kan besluta om arkeologisk undersökning.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Riksantikvarieämbetet har ett register över kända fornlämningar, kulturmiljöregistret, som är sökbart i Fornsök.",
+    "source": "Riksantikvarieämbetet, ”Fornsök”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Fornminnesbrott kan ge böter eller fängelse.",
+    "source": "Kulturmiljölagen (1988:950) 2 kap.",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Vittring, lavpåväxt, klotter och slitage är kända hot mot runstenar och hällristningar. Lav ska inte tas bort på egen hand.",
+    "source": "Riksantikvarieämbetet, ”Runstenar”, ”Hällristningar”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Röjning av sly på fornlämningar görs ofta i samarbete med frivilliga.",
+    "source": "Länsstyrelserna, ”Skötsel av fornlämningar”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -182,5 +219,6 @@
    "Skulle du vilja hjälpa till att röja sly på ett gravfält? Varför eller varför inte?",
    "Hur skyddar man gamla platser och kulturarv i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
