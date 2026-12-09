@@ -1,11 +1,11 @@
 {
  "id": "m.myrvegetation",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-09",
  "titleSv": "Myrvegetation",
  "titleJa": "{湿原|しつげん}の{植生|しょくせい}",
- "descriptionSv": "Myrvegetation: myr, våtmark, mosse, kärr, torv, näringsfattig, hölja, gungfly, spång, tuvull, hjortron, tranbär, skvattram, pors, sileshår, köttätande växt och dika.",
- "descriptionJa": "{湿原|しつげん}の{植生|しょくせい}：{湿原|しつげん}、{湿地|しっち}、{高層湿原|こうそうしつげん}、{低層湿原|ていそうしつげん}、{泥炭|でいたん}、{栄養|えいよう}の{乏|とぼ}しい、くぼ{地|ち}、{浮島|うきしま}{状|じょう}の{湿原|しつげん}、{木道|もくどう}、ワタスゲ、ホロムイイチゴ、ツルコケモモ、イソツツジの{仲間|なかま}、ヤチヤナギ、モウセンゴケ、{食虫植物|しょくちゅうしょくぶつ}、{水|みず}を{抜|ぬ}く。",
+ "descriptionSv": "Lär dig skilja på olika slags myrar, känna igen växter och bär som växer där och förstå varför många myrar har dikats och nu görs blöta igen.",
+ "descriptionJa": "いろいろな{湿原|しつげん}のちがい、そこに{生|は}える{植物|しょくぶつ}や{実|み}の{見分|みわ}け{方|かた}、そして{多|おお}くの{湿原|しつげん}がなぜ{水|みず}を{抜|ぬ}かれ、{今|いま}またぬらされているのかを{学|まな}びます。",
  "categoryId": "R05-A04-T03",
  "tags": [
   "växter",
@@ -162,10 +162,24 @@
    }
   ],
   "factSources": [
-   "En mosse får vatten och näring bara från nederbörden och är mycket näringsfattig, medan ett kärr också får vatten från omgivande mark och är rikare; torv bildas med i genomsnitt omkring 0,5–1 mm per år; myrar är särskilt vanliga i norra Sverige (SGU, ”Torv och torvmarker”; Naturvårdsverket, ”Myrar”).",
-   "Sileshår (Drosera) och tätört (Pinguicula) är köttätande växter som får näring från insekter; skvattram (Rhododendron tomentosum) är giftig och starkt doftande; pors (Myrica gale) användes förr för att smaksätta öl före humlen; tuvull (Eriophorum vaginatum) har en vit tofs per strå; hjortron (Rubus chamaemorus) har ett bär per stängel (Den virtuella floran, Naturhistoriska riksmuseet).",
-   "Under 1900-talet dikades många myrar för skogsbruk och jordbruk; dikade torvmarker släpper ut koldioxid, och på flera platser återvätas myrar i dag (Naturvårdsverket, ”Våtmarker och återvätning”).",
-   "Maja och hennes pappa är påhittade."
+   {
+    "text": "En mosse får vatten och näring bara från nederbörden och är mycket näringsfattig, medan ett kärr också får vatten från omgivande mark och är rikare; torv bildas med i genomsnitt omkring 0,5–1 mm per år; myrar är särskilt vanliga i norra Sverige.",
+    "source": "SGU, ”Torv och torvmarker”; Naturvårdsverket, ”Myrar”",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Sileshår (Drosera) och tätört (Pinguicula) är köttätande växter som får näring från insekter; skvattram (Rhododendron tomentosum) är giftig och starkt doftande; pors (Myrica gale) användes förr för att smaksätta öl; tuvull (Eriophorum vaginatum) har en vit tofs per strå; hjortron (Rubus chamaemorus) har ett bär per stängel.",
+    "source": "Den virtuella floran, Naturhistoriska riksmuseet",
+    "checked": "2026-12-03",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Under 1900-talet dikades många myrar för skogsbruk och jordbruk; dikade torvmarker släpper ut koldioxid, och på flera platser återvätas myrar i dag.",
+    "source": "Naturvårdsverket, ”Våtmarker och återvätning”",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
   ]
  },
  "conversation": {
@@ -176,5 +190,6 @@
    "Vad tycker du om köttätande växter?",
    "Varför tror du att man förr dikade myrar, och varför vill man nu göra dem blöta igen?"
   ]
- }
+ },
+ "standard": 2
 }

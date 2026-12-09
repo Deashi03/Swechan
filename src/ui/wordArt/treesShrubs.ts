@@ -6,7 +6,7 @@
  * small symbolic scenes with a grey reference beside them as contrast. Digits only; no words, no brands, no
  * pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waGrow, waIn, type Svg } from './kit';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
 
@@ -148,7 +148,7 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
   'trad.lövsprickning': all(bg(), sun(100, 18), line('M4 80 C30 74 60 70 110 56', BARK, 3.4), line('M40 72 L46 52 M78 64 L86 44', BARK, 2.4),
     ...[[46, 52], [86, 44], [108, 57]].map(([x, y]) => all(ellipse(x!, y!, 3, 5, '#7a9a4a', C.ink, 0.9), leafOval(x! - 4, y! - 6, -30, 0.45, LIGHT), leafOval(x! + 4, y! - 6, 30, 0.45, LIGHT))),
     ellipse(22, 78, 3, 5, '#7a9a4a', C.ink, 0.9), ellipse(62, 70, 3, 5, '#7a9a4a', C.ink, 0.9), ring(86, 40, 13), field(104, GRASS), ...[12, 30, 100].map((x) => all(line(`M${x} 104 L${x} 98`, LEAF2, 1.2), circle(x, 97, 2, C.white, C.ink, 0.6)))),
-  'trad.gulna': all(bg(), leafOval(24, 60, -10, 1.9, LEAF), arrow(44, 60, 56, 60, HL, 2.6), leafOval(72, 60, 0, 1.9, '#b8c040'), arrow(88, 60, 98, 60, HL, 2.6), leafOval(106, 60, 10, 1.6, AUT_Y), line('M10 96 L110 96', C.grey2, 1.4), num(24, 108, '7', 9, C.grey), num(72, 108, '9', 9, C.grey), num(106, 108, '10', 9, C.grey)),
+  'trad.gulna': all(bg(), leafOval(24, 60, -10, 1.9, LEAF), moving('trad-gulna-2', '0%,25%{opacity:0}45%,100%{opacity:1}', { dur: 3.6 }, arrow(44, 60, 56, 60, HL, 2.6), leafOval(72, 60, 0, 1.9, '#b8c040')), moving('trad-gulna-3', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, arrow(88, 60, 98, 60, HL, 2.6), leafOval(106, 60, 10, 1.6, AUT_Y)), line('M10 96 L110 96', C.grey2, 1.4), num(24, 108, '7', 9, C.grey), num(72, 108, '9', 9, C.grey), num(106, 108, '10', 9, C.grey)),
   'trad.höstfärg': all(bg('#f4ead8'), field(100, '#c9b86a'), decid(28, 106, 1.1, AUT_Y), decid(64, 104, 1.2, AUT_R), decid(98, 106, 1.05, AUT_O),
     leafMaple(46, 96, 30, 0.5, AUT_R), leafOval(80, 100, -40, 0.45, AUT_Y), leafOval(14, 98, 60, 0.4, AUT_O), leafMaple(110, 100, -20, 0.45, AUT_Y)),
   'trad.ollon': all(bg(), field(96, '#a9c46a'), line('M4 18 C40 24 70 20 116 12', BARK2, 3), at(40, 34, 1, path('M0 0 C-3 4 -8 2 -10 8 C-6 10 -8 16 -4 20 C-1 18 2 22 4 20 C2 16 6 12 3 8 C6 4 3 0 0 0 Z', LEAF2, C.ink, 1)),
@@ -164,7 +164,7 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
     path('M54 40 C50 46 48 60 52 66 C54 70 62 70 64 64 C66 56 62 46 58 40 Z', AMBER, C.ink, 1.2), path('M57 66 C55 74 56 80 58 82 C60 80 61 74 59 66 Z', AMBER, C.ink, 1), ellipse(58, 86, 3, 4, AMBER, C.ink, 1), circle(56, 52, 2, '#f8d890', null), ring(58, 62, 24)),
   'trad.vintergrön': all(bg('#dde8f2'), rect(4, 96, 112, 16, SNOW, 0, null), spruce(36, 104, 1.5), path('M22 70 L36 52 L50 70 Z M18 88 L36 76 L54 88 Z', 'none', SNOW, 2), greyed(bare(88, 104, 1.2)), flake(14, 20), flake(60, 14), flake(104, 24), flake(76, 40), ring(36, 66, 30)),
   'trad.barra': all(rect(4, 4, 112, 108, '#f3eadb', 3, null), rect(4, 96, 112, 16, '#c9a27a', 0, null), greyed(spruce(56, 90, 1.2)), rect(46, 88, 20, 12, ROOF, 2, C.ink, 1.2),
-    ...range(26).map((i) => line(`M${12 + ((i * 37) % 92)} ${100 + ((i * 13) % 10)} l${i % 2 ? 3 : -3} 1`, NEEDLE, 1.4)), ...range(8).map((i) => line(`M${36 + ((i * 23) % 44)} ${50 + ((i * 17) % 40)} l${i % 2 ? 2 : -2} 3`, NEEDLE, 1.4)), arrow(92, 56, 92, 86, HL, 2.6), arrow(22, 56, 22, 86, HL, 2.6)),
+    ...range(26).map((i) => line(`M${12 + ((i * 37) % 92)} ${100 + ((i * 13) % 10)} l${i % 2 ? 3 : -3} 1`, NEEDLE, 1.4)), waIn('trad-barra', 0, -16, ...range(8).map((i) => line(`M${36 + ((i * 23) % 44)} ${50 + ((i * 17) % 40)} l${i % 2 ? 2 : -2} 3`, NEEDLE, 1.4))), arrow(92, 56, 92, 86, HL, 2.6), arrow(22, 56, 22, 86, HL, 2.6)),
   'trad.enbuske': all(bg(), field(96, '#c9c48a'), ...[[18, 100], [104, 104]].map(([x, y]) => ellipse(x!, y!, 8, 4, '#9a8a78', C.ink, 1)),
     path('M60 106 C42 106 40 80 46 58 C50 40 56 26 60 22 C64 26 72 40 74 58 C80 80 78 106 60 106 Z', '#4a7a6a', C.ink, 1.3), ...range(14).map((i) => line(`M${50 + (i % 4) * 7} ${36 + i * 5} l3 -4`, '#2f5a4a', 1.2)), dots([[54, 60], [66, 72], [58, 86], [68, 50]], '#3a4a7a', 2),
     zoom(96, 30, 16, 66, 56, all(needleTwig(92, 30, 30, 0.6, '#4a7a6a', 4), dots([[102, 32], [98, 38]], '#3a4a7a', 2.6)))),
@@ -192,7 +192,7 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
     ...[[20, 104], [70, 102], [86, 108]].map(([x, y]) => flower5(x!, y!, 1.6, BLOSSOM, C.white)), zoom(96, 30, 18, 62, 52, all(flower5(90, 26, 4, BLOSSOM, '#e88aa8'), cherry(102, 36, 1)))),
   'trad.plommonträd': all(bg(), field(), fruitTree(44, 110, 1.6, FRUIT_PTS.map(([x, y]) => plum(x!, y!, 0.36))), zoom(96, 30, 18, 60, 52, plum(96, 32, 1.4))),
   'trad.bära-frukt': all(bg(), field(), greyed(at(26, 106, 1.1, trunk(0, 0, 7, 24, BARK), crown(0, -36, 13, LEAF, 1.2, 0.9))), arrow(46, 70, 62, 70, HL, 2.8),
-    fruitTree(88, 108, 1.3, [dots(FRUIT_PTS, APPLE, 3.4)]), oval(88, 56, 26, 22)),
+    fruitTree(88, 108, 1.3, [moving('trad-bara-frukt', '0%,25%{opacity:0}45%,100%{opacity:1}', { dur: 3.2 }, dots(FRUIT_PTS, APPLE, 3.4))]), oval(88, 56, 26, 22)),
   'trad.kart': all(bg(), line('M4 24 C40 30 70 24 116 18', BARK, 3), line('M40 28 L40 40', BARK2, 1.4), apple(40, 52, 1.1, '#9ac24a'), ring(40, 52, 18), greyed(line('M84 22 L84 34', BARK2, 1.4), apple(84, 52, 2)),
     path('M30 86 C34 78 46 78 50 86', 'none', C.ink, 1.2), at(40, 96, 1, circle(0, 0, 8, C.skin, C.ink, 1.2), circle(-3, -2, 1, C.ink, null), circle(3, -2, 1, C.ink, null), path('M-3 4 q1.5 -2 3 0 q1.5 2 3 0', 'none', C.ink, 1))),
   'trad.fallfrukt': all(bg(), field(84, GRASS2), at(30, 92, 1.3, trunk(0, 0, 8, 26, BARK), crown(0, -40, 15, LEAF, 1.2, 0.9), dots([[-10, -36], [6, -44], [12, -32]], APPLE, 3)), arrow(52, 50, 58, 76, HL, 2.2), arrow(70, 44, 80, 72, HL, 2.2),
@@ -204,7 +204,7 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
     ...[[90, 52, -20], [100, 64, 15], [86, 72, 40]].map(([x, y, a]) => rot(x!, y!, a!, 1, path('M0 -9 C5 -5 5 5 0 9 C-5 5 -5 -5 0 -9 Z', '#5a3a1e', C.ink, 1.1), path('M-1 -5 C1 -3 1 0 -1 3', 'none', '#8a6a4a', 0.9))), ring(94, 62, 20)),
   'trad.äppelsort': all(bg(), rect(10, 84, 100, 8, C.tan, 2, C.ink, 1.2), apple(26, 66, 1.4, APPLE), apple(60, 66, 1.4, '#a8cc4a'), at(94, 66, 1.4, path('M0 -7 C-4 -10 -10 -8 -10 -1 C-10 6 -5 10 0 8 C5 10 10 6 10 -1 C10 -8 4 -10 0 -7 Z', '#f0c040', C.ink, 1.2), path('M-8 2 C-4 -6 4 -6 8 0 C6 6 -6 8 -8 2 Z', '#e86040', null), line('M0 -7 L1 -12', BARK2, 1.4)),
     ...[26, 60, 94].map((x, i) => all(line(`M${x} 92 L${x} 100`, C.ink, 1), rect(x - 8, 100, 16, 9, C.white, 1, C.ink, 1), num(x, 107.5, String(i + 1), 7)))),
-  'trad.ympa': all(bg(), field(), rect(52, 50, 12, 62, BARK, 2, C.ink, 1.3), path('M52 50 L58 38 L64 50 Z', BARK, C.ink, 1.2), line('M58 40 L58 14', '#7a5a34', 3.4), leafOval(50, 24, -50, 0.6), leafOval(66, 18, 40, 0.6),
+  'trad.ympa': all(bg(), field(), rect(52, 50, 12, 62, BARK, 2, C.ink, 1.3), path('M52 50 L58 38 L64 50 Z', BARK, C.ink, 1.2), waIn('trad-ympa', 0, -14, line('M58 40 L58 14', '#7a5a34', 3.4), leafOval(50, 24, -50, 0.6), leafOval(66, 18, 40, 0.6)),
     rect(50, 38, 16, 14, '#e8e0a0', 1, C.ink, 1.2), line('M50 42 L66 40 M50 46 L66 44 M50 50 L66 48', '#a89a50', 1), ring(58, 44, 14), rot(92, 70, -30, 1, rect(-3, -18, 6, 18, C.silver, 1, C.ink, 1), rect(-4, 0, 8, 16, BARK2, 2, C.ink, 1.1))),
   'trad.spaljé': all(bg(), rect(4, 10, 112, 102, WALL, 0, null), ...range(6).map((i) => line(`M4 ${20 + i * 16} L116 ${20 + i * 16}`, '#d7c49a', 0.8)), field(104, GRASS2),
     ...range(4).map((i) => line(`M14 ${34 + i * 18} L106 ${34 + i * 18}`, '#8a6a4a', 1.6)), ...range(6).map((i) => line(`M${14 + i * 18.4} 30 L${14 + i * 18.4} 100`, '#8a6a4a', 1.6)),
@@ -214,7 +214,7 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
   'trad.buske': all(bg(), field(), greyed(decid(92, 112, 1.25)), blob([[42, 92, 16], [26, 98, 11], [58, 98, 11], [34, 84, 11], [50, 84, 11]], LEAF), ...[34, 42, 50].map((x) => line(`M${x} 112 L${x + (x - 42) * 0.3} 104`, BARK, 2)), oval(42, 94, 30, 20)),
   'trad.prydnadsbuske': all(bg(), field(90), house(60, 90, 2.4), flowerBush(20, 98, '#e88aa8'), flowerBush(100, 98, LILAC), rect(50, 98, 20, 14, '#c9b89a', 0, null)),
   'trad.blomma-verb': all(bg(), field(), greyed(line('M28 106 L28 60', LEAF2, 2.4), path('M28 48 C22 54 22 62 28 64 C34 62 34 54 28 48 Z', '#e88aa8', C.ink, 1.1)), arrow(44, 62, 64, 62, HL, 2.8),
-    line('M88 106 L88 60', LEAF2, 2.4), leafOval(80, 84, -50, 0.6), flower5(88, 48, 7, '#e86a9a', C.yellow), sun(108, 16, 5)),
+    line('M88 106 L88 60', LEAF2, 2.4), leafOval(80, 84, -50, 0.6), waGrow('trad-blomma', flower5(88, 48, 7, '#e86a9a', C.yellow)), sun(108, 16, 5)),
   'trad.syren': all(bg(), field(), blob([[56, 74, 22], [32, 82, 16], [80, 82, 16], [44, 60, 14], [70, 60, 14]], LEAF),
     ...[[40, 56], [64, 50], [84, 66], [28, 76], [56, 72], [74, 84], [46, 86]].map(([x, y]) => at(x!, y!, 1, path('M0 -12 C5 -6 6 2 0 6 C-6 2 -5 -6 0 -12 Z', LILAC, C.ink, 1), dots([[-2, -6], [2, -3], [-1, 0], [1, -9]], '#c8a8e8', 1.3))),
     zoom(100, 24, 14, 64, 50, at(100, 26, 1.4, path('M0 -12 C5 -6 6 2 0 6 C-6 2 -5 -6 0 -12 Z', LILAC, C.ink, 0.8), ...[[-2, -6], [2, -3], [-1, 0], [1, -9]].map(([x, y]) => flower5(x!, y!, 1, '#d8c0f0', C.white))))),
@@ -260,8 +260,8 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
     oval(51, 26, 10, 18), greyed(leafOval(92, 70, 10, 1.6))),
   'trad.vårved': all(bg(), rings(60, 60, 44, 5, 'light')),
   'trad.sommarved': all(bg(), rings(60, 60, 44, 5, 'dark')),
-  'trad.åldersbestämma': all(bg(), rings(46, 62, 38, 5), ...range(5).map((i) => num(f1(46 + ((38 * (i + 0.5)) / 5)), 64, String(i + 1), 6.5)), at(98, 30, 1, circle(0, 0, 9, '#eaf6ff', C.ink, 1.8), line('M6 6 L14 14', C.ink, 3)),
-    path('M84 66 C84 54 112 54 112 66 L112 92 L84 92 Z', C.white, C.ink, 1.2), num(98, 84, '5', 16, HL)),
+  'trad.åldersbestämma': all(bg(), rings(46, 62, 38, 5), ...range(5).map((i) => num(f1(46 + ((38 * (i + 0.5)) / 5)), 64, String(i + 1), 6.5)), waIn('trad-alder-lupp', -50, 30, at(98, 30, 1, circle(0, 0, 9, '#eaf6ff', C.ink, 1.8), line('M6 6 L14 14', C.ink, 3))),
+    path('M84 66 C84 54 112 54 112 66 L112 92 L84 92 Z', C.white, C.ink, 1.2), moving('trad-alder-svar', '0%,55%{opacity:0}75%,100%{opacity:1}', { dur: 3.6 }, num(98, 84, '5', 16, HL))),
   'trad.gynnsam': all(bg(), rect(10, 74, 100, 8, C.grey2, 2, C.ink, 1.2), path('M16 74 A44 44 0 0 1 60 30', 'none', C.ink, 14), path('M16 74 A44 44 0 0 1 60 30', 'none', '#7cc86a', 11), path('M60 30 A44 44 0 0 1 104 74', 'none', C.ink, 14), path('M60 30 A44 44 0 0 1 104 74', 'none', C.grey2, 11),
     sun(38, 44, 6), cloud(54, 50, 0.4), rain(49, 55, 3), greyed(flake(76, 46, 1.6), flake(86, 56, 1.4), rect(78, 62, 18, 6, '#c9b88a', 0, C.ink, 0.8), line('M80 62 l3 3 l-2 3 M88 62 l2 3 l-2 3', C.ink, 0.7)),
     line('M60 74 L27 55', C.ink, 3), circle(60, 74, 4.5, C.dark, C.ink, 1.2), okC(24, 26, 7), field(100, GRASS), line('M26 100 L26 90', LEAF2, 1.6), leafOval(23, 92, -45, 0.4), leafOval(29, 90, 45, 0.4), greyed(line('M96 100 L96 92', LEAF2, 1.4), path('M96 92 C92 94 90 98 90 100 M96 94 C100 96 102 99 102 101', 'none', '#8a8a4a', 1.2))),
@@ -273,10 +273,10 @@ export const TREES_SHRUBS_MOTIFS: Record<string, Svg> = {
   'trad.uråldrig': all(bg(), field(), at(50, 112, 1, path('M-22 0 C-16 -10 -18 -30 -14 -46 C-12 -54 -16 -60 -10 -62 L10 -62 C16 -58 12 -50 14 -44 C18 -28 16 -10 24 0 Z', BARK2, C.ink, 1.4), path('M-10 -10 C-6 -20 -12 -30 -6 -40 M4 -8 C8 -22 2 -34 8 -48', 'none', '#4a2e18', 1.2), ellipse(-2, -30, 4, 7, '#2e2214', null),
     line('M-8 -60 L-30 -74 M8 -60 L30 -78 M0 -62 L2 -82', BARK2, 4), blob([[-30, -80, 11], [30, -82, 11], [0, -88, 12], [-14, -92, 8], [16, -92, 8]], LEAF2)), fig(92, C.orange, 'smile', 0.42), greyed(at(108, 112, 0.35, trunk(0, 0, 8, 30, BARK), crown(0, -42, 15, LEAF)))),
   'trad.diameter': all(bg(), at(60, 112, 1, rect(-40, -44, 80, 44, BARK, 0, C.ink, 1.4)), rings(60, 62, 36, 6), path('M24 62 L96 62', 'none', HL, 2.6), path('M24 62 L31 58 L31 66 Z M96 62 L89 58 L89 66 Z', HL, HL, 1), circle(60, 62, 2.4, C.ink, null)),
-  'trad.fälla.3': all(bg(), field(), rect(26, 98, 14, 8, WOODL, 2, C.ink, 1.2), rot(34, 100, 32, 1, rect(-6, -78, 12, 78, BARK, 1, C.ink, 1.3), crown(0, -88, 14, LEAF)), path('M70 26 C84 34 92 50 96 66', 'none', HL, 2.4), path('M96 66 L90 58 L99 58 Z', HL, HL, 1),
+  'trad.fälla.3': all(bg(), field(), rect(26, 98, 14, 8, WOODL, 2, C.ink, 1.2), moving('trad-falla', '0%,15%{transform:translate(34px,100px) rotate(-32deg) translate(-34px,-100px)}60%,100%{transform:translate(0,0) rotate(0) translate(0,0)}', { dur: 3.4 }, rot(34, 100, 32, 1, rect(-6, -78, 12, 78, BARK, 1, C.ink, 1.3), crown(0, -88, 14, LEAF))), path('M70 26 C84 34 92 50 96 66', 'none', HL, 2.4), path('M96 66 L90 58 L99 58 Z', HL, HL, 1),
     fig(102, C.orange, 'calm', 0.65), saw(64, 100, 0, 0.7), reach(102, 0.65, -1, 74, 101)),
   'trad.såga': all(bg(), rect(4, 100, 112, 12, '#c9b89a', 0, null), line('M24 108 L34 82 L44 108 M76 108 L86 82 L96 108', BARK2, 3), rect(14, 72, 92, 12, WOODD, 2, C.ink, 1.3), ellipse(106, 78, 3, 6, WOODL, C.ink, 1),
-    rot(60, 64, 50, 1, saw(0, 0, 0, 1)), line('M58 84 L56 96 M62 86 L64 98 M60 88 L60 100', '#d8b880', 1.4), path('M52 64 L68 64', 'none', HL, 0), arrow(72, 30, 58, 46, HL, 2.2), arrow(66, 54, 80, 38, HL, 2.2)),
+    moving('trad-saga', '0%,100%{transform:translate(0,0)}50%{transform:translate(-4px,-5px)}', { dur: 0.8 }, rot(60, 64, 50, 1, saw(0, 0, 0, 1))), line('M58 84 L56 96 M62 86 L64 98 M60 88 L60 100', '#d8b880', 1.4), path('M52 64 L68 64', 'none', HL, 0), arrow(72, 30, 58, 46, HL, 2.2), arrow(66, 54, 80, 38, HL, 2.2)),
 
   // 2807 Skogens trädslag
   'trad.trädslag': all(bg(), field(), spruce(22, 104, 1.1), pine(58, 104, 1.05), birch(96, 104, 0.95), ...[22, 58, 96].map((x, i) => all(rect(x - 7, 104, 14, 8, C.white, 1, C.ink, 1), num(x, 111, String(i + 1), 7)))),

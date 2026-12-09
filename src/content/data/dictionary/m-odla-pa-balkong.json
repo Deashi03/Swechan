@@ -35,7 +35,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.odlingssäck",
@@ -72,7 +76,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.ampel",
@@ -98,7 +106,16 @@
       {
        "sv": "Från amplarna hänger långa gröna växter.",
        "ja": "{吊|つ}り{鉢|ばち}から{長|なが}い{緑|みどり}の{植物|しょくぶつ}が{垂|た}れ{下|さ}がっています。"
+      },
+      {
+       "sv": "Vi hängde upp tre amplar med blommor på balkongen.",
+       "ja": "{私|わたし}たちはベランダに、{花|はな}の{吊|つ}り{鉢|ばち}を{三|みっ}つ{吊|つ}るしました。"
       }
+     ],
+     "collocations": [
+      "hänga upp en ampel",
+      "en ampel med blommor",
+      "växter i ampel"
      ],
      "explanation": {
       "sv": "En ampel är en kruka som hänger, i stället för att stå. Den passar för växter som växer nedåt, till exempel vissa blommor och till och med små tomater. På en liten balkong sparar man plats med amplar, eftersom man använder luften och inte golvet.",
@@ -113,7 +130,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.tomatplanta",
@@ -150,7 +171,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.vindutsatt",
@@ -175,7 +200,16 @@
       {
        "sv": "Balkongen på åttonde våningen är mycket vindutsatt.",
        "ja": "8{階|かい}のベランダは、とても{風|かぜ}が{強|つよ}く{当|あ}たります。"
+      },
+      {
+       "sv": "Huset ligger vindutsatt uppe på berget.",
+       "ja": "その{家|いえ}は、{山|やま}の{上|うえ}の{風|かぜ}の{強|つよ}い{場所|ばしょ}に{建|た}っています。"
       }
+     ],
+     "collocations": [
+      "ett vindutsatt läge",
+      "en vindutsatt balkong",
+      "vindutsatta platser"
      ],
      "explanation": {
       "sv": "Vindutsatt beskriver en plats där det ofta blåser, till exempel högt upp i ett hus, vid havet eller på ett fjäll. På en vindutsatt balkong torkar jorden snabbt, och höga växter kan gå sönder. Därför väljer man låga och starka växter där, och ger de höga en pinne att luta sig mot.",
@@ -190,7 +224,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.självbevattnande",
@@ -216,7 +254,16 @@
       {
        "sv": "Med självbevattnande krukor kan vi resa bort en vecka.",
        "ja": "{底面給水式|ていめんきゅうすいしき}の{鉢|はち}があれば、{一週間|いっしゅうかん}{旅行|りょこう}に{出|で}かけられます。"
+      },
+      {
+       "sv": "Den självbevattnande lådan har en liten mätare som visar hur mycket vatten som finns kvar.",
+       "ja": "{底面給水式|ていめんきゅうすいしき}のプランターには、{残|のこ}りの{水|みず}の{量|りょう}がわかる{小|ちい}さなメーターがついています。"
       }
+     ],
+     "collocations": [
+      "självbevattnande krukor",
+      "en självbevattnande balkonglåda",
+      "fylla på vatten i en självbevattnande kruka"
      ],
      "explanation": {
       "sv": "En självbevattnande kruka har ett utrymme för vatten under jorden. Växten suger upp vattnet när den behöver det. Ofta finns det en liten mätare som visar hur mycket vatten som är kvar. Det är praktiskt på en varm balkong, där jorden annars torkar snabbt.",
@@ -231,7 +278,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.stödpinne",
@@ -268,7 +319,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.binda-upp",
@@ -298,6 +353,8 @@
        "ja": "{彼女|かのじょ}はトマトの{株|かぶ}をやわらかいひもで{支柱|しちゅう}に{結|ゆ}わえました。"
       }
      ],
+     "labelSv": "om växter",
+     "order": 1,
      "frame": {
       "subject": "Hon",
       "complement": "plantorna"
@@ -310,8 +367,45 @@
      "quality": {
       "status": "ai-draft"
      }
+    },
+    {
+     "id": "s.binda-upp.2",
+     "ja": "（お{金|かね}や{人|ひと}を）{拘束|こうそく}する、{縛|しば}りつける",
+     "defSv": "Göra så att pengar, tid eller personer inte kan användas till något annat.",
+     "defJa": "お{金|かね}や{時間|じかん}、{人|ひと}を、ほかのことに{使|つか}えないようにする。",
+     "concept": false,
+     "examples": [
+      {
+       "sv": "Bygget binder upp mycket pengar i flera år.",
+       "ja": "その{工事|こうじ}は、{何年|なんねん}も{多|おお}くのお{金|かね}を{拘束|こうそく}します。"
+      },
+      {
+       "sv": "Hon vill inte binda upp sig för ett långt avtal.",
+       "ja": "{彼女|かのじょ}は、{長|なが}い{契約|けいやく}に{縛|しば}られたくありません。"
+      }
+     ],
+     "collocations": [
+      "binda upp pengar",
+      "binda upp personal",
+      "binda upp sig"
+     ],
+     "labelSv": "bildligt",
+     "level": "C1",
+     "order": 2,
+     "tags": [
+      "växter",
+      "natur",
+      "trädgård"
+     ],
+     "quality": {
+      "status": "ai-draft"
+     }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.växtlampa",
@@ -348,7 +442,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": "e.plocksallad",
@@ -385,7 +483,11 @@
       "status": "ai-draft"
      }
     }
-   ]
+   ],
+   "senseInventory": {
+    "checkedAgainst": "SO",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
