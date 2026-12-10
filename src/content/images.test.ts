@@ -1,3 +1,4 @@
+import type { ReviewCardRecord } from '../storage/types';
 import fs from 'node:fs';
 import path from 'node:path';
 import { allWordImages, imageDistractorAllowed, imageFor, quizImageFor } from './images';
@@ -159,8 +160,11 @@ describe('word images – where pictures are used', () => {
   });
   it('review offers picture exercises only for words with a quiz picture', () => {
     const days = Array.from({ length: 30 }, (_, i) => `2026-12-${String(i + 1).padStart(2, '0')}`);
-    expect(days.some((d) => exerciseTypeFor('s.jeans.1|meaning', 'meaning', d, true).startsWith('image'))).toBe(true);
-    expect(days.some((d) => exerciseTypeFor('s.villkor.1|meaning', 'meaning', d, false).startsWith('image'))).toBe(false);
+    // 1.3: a new passive card whose text skill is due (listening already proven)
+    const card = (senseId: string) => ({ id: senseId, senseId, track: 'passive', skills: { listen: { ok: 1 } }, recent: [], reviews: 1, createdAt: 0, createdDate: '2026-12-01', due: 0, source: 'module', sched: { algorithm: 'fsrs', stability: 2, difficulty: 5, state: 2, scheduledDays: 1, learningSteps: 0, reps: 1, lapses: 0 } }) as ReviewCardRecord;
+    expect(days.some((d) => exerciseTypeFor(card('s.jeans.1'), d, false).startsWith('image'))).toBe(true);
+    const noPicture = repo.entries.flatMap((e) => e.senses.map((x) => x.id)).find((id) => !quizImageFor(id))!;
+    expect(days.some((d) => exerciseTypeFor(card(noPicture), d, false).startsWith('image'))).toBe(false);
   });
   it('spelling shows the picture; context sentences and inflection never do', () => {
     const pool = repo.getModule('m.trojor-och-skjortor')!.words.map((w) => w.senseId);

@@ -200,6 +200,8 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null }
     await page.waitForTimeout(100);
   }
   await click('Klar med läsningen');
+  // 1.3: steps 1 and 2 complete the module; the conversation is optional
+  assert(await visible(page.getByText('Modulen räknas som klar för idag')), `module counts after reading (${moduleTitleRe})`);
   await click('Vidare till samtalet');
   // Step 3
   await click('Kopiera samtalsprompt');
@@ -210,7 +212,7 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null }
   }
   if (promptIncludes) assert(clip.includes(promptIncludes), `conversation prompt contains "${promptIncludes}"`);
   await click('Jag har genomfört samtalet');
-  assert(await visible(page.getByText('Modulen är klar!')), `module completed (${moduleTitleRe})`);
+  assert(await visible(page.getByText('Samtalet är klart!')), `conversation done (${moduleTitleRe})`);
   await click('Till startsidan');
 }
 
@@ -257,7 +259,7 @@ try {
   // 20: next day – review earlier words + new module --------------------------
   await page.clock.setSystemTime(new Date('2026-11-03T08:30:00+01:00'));
   await page.reload();
-  assert(await visible(page.getByText('0 av 25 ord')), 'day 2: 25 review tasks from yesterday\'s words');
+  assert(await visible(page.getByText(/0 av \d+ ord/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
   await shot('07-home-day2');
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
@@ -282,7 +284,7 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Exportera progression')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.data.cards.length > 40 && backup.data.dailySessions.length === 2, 'export contains progress');
+  assert(backup.format === 'swechan-backup' && backup.data.cards.length > 25 && backup.data.dailySessions.length === 2, 'export contains progress');
 
   // 0.4 phase F: the new prerequisite chain, reached through the catalog menu ------------
   await page.clock.setSystemTime(new Date('2026-11-04T08:30:00+01:00'));

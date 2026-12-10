@@ -55,7 +55,7 @@ describe('0.3.1 → 0.4 release migration', () => {
   it('resetProgressOnUpdate=false: every table survives unchanged and the step in progress resumes', async () => {
     await seedFull031User();
     const before = userTables((await exportBackup()).data);
-    expect(before.cards.length).toBeGreaterThan(20);
+    expect(before.cards.length).toBeGreaterThanOrEqual(15); // 1.3: one card per sense
     expect(before.reviewEvents.length).toBeGreaterThan(0);
     expect(before.dailySessions.length).toBe(2);
     expect(before.savedWords.length).toBe(1);

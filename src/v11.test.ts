@@ -6,17 +6,15 @@ import { getContent } from './content/repository';
 import { articleFor, canChooseGender, spokenLemma } from './content/genus';
 import { resetAllProgress } from './dev/devTools';
 import { generateExercise, genGender, type GenContext } from './learning/exercises/generate';
-import type { ExerciseResult, GenderExercise } from './learning/exercises/types';
+import type { GenderExercise } from './learning/exercises/types';
 import { buildLearnPlan } from './learning/learnPlan';
 import { acceptedKey, addAcceptedAnswer, getAcceptedAnswers, reloadAcceptedAnswers } from './learning/acceptedAnswers';
-import { addWordsToReview, applyImpliedMeaning, IMPLIED_WITHIN_MS } from './repetition/reviewService';
+import { pickExercise } from './repetition/engine';
 import { retentionFrom } from './stats/stats';
 import { exportBackup, importBackup } from './storage/backup';
-import { getDb } from './storage/db';
 import type { ReviewEventRecord } from './storage/types';
 import { setupTestEnv } from './test/helpers';
 import { splitEnding } from './ui/components/InflectionTable';
-import { exerciseTypeFor } from './ui/screens/ReviewSession';
 
 const repo = getContent();
 const lexOf = (lemma: string) => repo.entries.find((e) => e.lemma === lemma && e.inflection.kind === 'noun');
@@ -94,39 +92,14 @@ describe('Jag hade rätt: sparade svar', () => {
   });
 });
 
-describe('stavning klarar betydelsen', () => {
-  beforeEach(() => setupTestEnv());
-  const sense = repo.modules[0]!.words[0]!.senseId;
-  const at = new Date('2026-03-10T12:00:00Z');
-  const res = (extra: Partial<ExerciseResult> = {}): ExerciseResult =>
-    ({ senseId: sense, dimension: 'spelling', exerciseType: 'spelling', outcome: 'first', attempts: 1, ...extra });
-
-  it('ett rätt stavat ord utan ledtråd ger betydelsekortet "good" om det snart skulle komma', async () => {
-    await addWordsToReview([{ senseId: sense, dimensions: ['meaning', 'spelling'], ratings: {} }], 'module', new Date('2026-03-01T12:00:00Z'), '2026-03-01');
-    const db = getDb();
-    const id = `${sense}|meaning`;
-    await db.cards.update(id, { due: at.getTime() + IMPLIED_WITHIN_MS - 1000 });
-    expect(await applyImpliedMeaning(`${sense}|spelling`, res(), 'review', at, '2026-03-10')).toBe(id);
-    const card = (await db.cards.get(id))!;
-    expect(card.due).toBeGreaterThan(at.getTime() + IMPLIED_WITHIN_MS);
-    const ev = (await db.reviewEvents.toArray()).find((e) => e.cardId === id)!;
-    expect(ev).toMatchObject({ rating: 'good', implied: true });
-  });
-  it('inte med ledtråd, inte vid fel och inte om betydelsen ligger långt fram', async () => {
-    await addWordsToReview([{ senseId: sense, dimensions: ['meaning', 'spelling'], ratings: {} }], 'module', new Date('2026-03-01T12:00:00Z'), '2026-03-01');
-    expect(await applyImpliedMeaning(`${sense}|spelling`, res({ hinted: true }), 'review', at, '2026-03-10')).toBeNull();
-    expect(await applyImpliedMeaning(`${sense}|spelling`, res({ outcome: 'failed' }), 'review', at, '2026-03-10')).toBeNull();
-    await getDb().cards.update(`${sense}|meaning`, { due: at.getTime() + 10 * 86_400_000 });
-    expect(await applyImpliedMeaning(`${sense}|spelling`, res(), 'review', at, '2026-03-10')).toBeNull();
-  });
-});
-
 describe('svårighetsstege för betydelse', () => {
   const days = Array.from({ length: 30 }, (_, i) => `2026-03-${String(i + 1).padStart(2, '0')}`);
-  const kinds = (stability: number) => new Set(days.map((d) => exerciseTypeFor('s.kök.1|meaning', 'meaning', d, false, stability)));
+  // 1.3: the ladder applies when the engine picks understanding in text (here: text proven longest ago).
+  const card = (stability: number) => ({ id: 's.kök.1', track: 'passive' as const, skills: { text: { ok: 1 }, listen: { ok: 2 } }, reviews: 4, sched: { stability } as never });
+  const kinds = (stability: number) => new Set(days.map((d) => pickExercise(card(stability), d, { inflects: false, hasPicture: false })));
   it('nya kort får igenkänning, säkra kort svårare frågor', () => {
-    expect([...kinds(2)].every((t) => ['meaning_choice', 'listen_choice'].includes(t))).toBe(true);
-    expect([...kinds(10)].every((t) => ['reverse_choice', 'context_choice', 'listen_choice'].includes(t))).toBe(true);
+    expect([...kinds(2)].every((t) => t === 'meaning_choice')).toBe(true);
+    expect([...kinds(10)].every((t) => ['reverse_choice', 'context_choice'].includes(t))).toBe(true);
     expect(kinds(40).has('meaning_choice')).toBe(false);
   });
 });

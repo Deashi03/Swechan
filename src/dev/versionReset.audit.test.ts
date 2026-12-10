@@ -12,7 +12,7 @@ import { applyVersionReset, resetAllProgress } from './devTools';
 async function seedOldVersionUser(version: string | null) {
   const env = await setupTestEnv();
   if (version) await setMeta('appVersion', version);
-  await addWordsToReview([{ senseId: 's.kök.1', dimensions: ['meaning', 'spelling'], ratings: {} }], 'module', env.now(), '2026-03-02');
+  await addWordsToReview([{ senseId: 's.kök.1', track: 'passive', rating: 'good' }], 'module', env.now(), '2026-03-02');
   await getDb().savedWords.put({ senseId: 's.arg.1', savedAt: 1, queuedForLearning: false });
   return env;
 }
@@ -23,10 +23,10 @@ describe('version reset audit', () => {
     expect(await applyVersionReset()).toBe(true);
     expect(await getDb().cards.count()).toBe(0);
     expect(await undoLastImport()).toBe(true);
-    expect(await getDb().cards.count()).toBe(2);
+    expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
     // next app start with the same version: data must survive
     expect(await applyVersionReset()).toBe(false);
-    expect(await getDb().cards.count()).toBe(2);
+    expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
   });
 
   it('importing an older backup does not trigger a reset at the next start', async () => {
@@ -38,7 +38,7 @@ describe('version reset audit', () => {
     expect((await importBackup(JSON.stringify(old))).ok).toBe(true);
     expect(await getMeta('appVersion')).toBe(APP_VERSION);
     expect(await applyVersionReset()).toBe(false);
-    expect(await getDb().cards.count()).toBe(2);
+    expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
   });
 
   it('a user with only saved words is treated as having data', async () => {
@@ -58,7 +58,7 @@ describe('version reset audit', () => {
   it('the restore point holds the complete pre-reset data, but never a nested restore point', async () => {
     await seedOldVersionUser('0.3.0');
     await resetAllProgress('test 1');
-    await addWordsToReview([{ senseId: 's.golv.1', dimensions: ['meaning'], ratings: {} }], 'module', new Date(), '2026-03-03');
+    await addWordsToReview([{ senseId: 's.golv.1', track: 'passive', rating: 'good' }], 'module', new Date(), '2026-03-03');
     await resetAllProgress('test 2');
     const rp = (await getDb().meta.get('restorePoint'))!.value as { data: { cards: unknown[]; meta: { key: string }[] } };
     expect(rp.data.cards.length).toBe(1); // only the latest generation is kept
@@ -69,7 +69,7 @@ describe('version reset audit', () => {
     await seedOldVersionUser('0.3.0');
     const { applyVersionResetWith } = await import('./devTools');
     expect(await applyVersionResetWith({ resetProgressOnUpdate: false })).toBe(false);
-    expect(await getDb().cards.count()).toBe(2);
+    expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
     expect(await getMeta('appVersion')).toBe(APP_VERSION);
   });
 });

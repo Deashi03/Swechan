@@ -26,7 +26,7 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
   { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar' },
   { id: 'read', sv: 'Läs en text', ja: '{文章|ぶんしょう}を{読|よ}む', tint: 'tint-read', desc: 'Text + läsförståelse' },
-  { id: 'converse', sv: 'Använd orden i samtal', ja: '{会話|かいわ}で{使|つか}う', tint: 'tint-converse', desc: 'Muntlig träning med ChatGPT' },
+  { id: 'converse', sv: 'Använd orden i samtal', ja: '{会話|かいわ}で{使|つか}う', tint: 'tint-converse', desc: 'Frivillig muntlig träning med ChatGPT' },
 ];
 
 export function moduleStatusLabel(p: ModuleProgressRecord | undefined): string {

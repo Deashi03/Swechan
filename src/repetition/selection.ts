@@ -1,11 +1,10 @@
 /**
- * Daily review selection (pure).
+ * Daily review selection (pure), 1.3 (docs/REPETITION_PLAN_1.3.md 5.5).
  *
- * Priority: (1) due cards, lowest retrievability first, known-difficult cards
- * boosted; (2) if fewer than the target are due, supplement with not-yet-due
- * cards with the lowest retrievability (early review – see fsrsScheduler.ts).
- * Prefers one card per sense so a session covers many different words, and
- * orders the result so the same word never appears twice in a row.
+ * Only due cards are reviewed: the daily count is a ceiling, not a target. When more are due than
+ * fit, the ones that fell due earliest go first and cards due on the same day are shuffled with the
+ * day's seed. A small floor (`floor`, 10) is filled with the weakest not-yet-due cards so a day with
+ * almost nothing due still has a short review. One card per sense, so every card is a different word.
  * Cards created today (today's new module words) are excluded.
  */
 import { createRng, shuffle } from '../lib/random';
@@ -19,7 +18,8 @@ export type SelectionInput = {
   timeZone: string | null;
   limit: number;
   retrievability: (c: ReviewCardRecord) => number;
-  difficultCardIds?: Set<string>;
+  /** Least number of cards in a session when enough cards exist (filled with the weakest not-due cards). */
+  floor?: number;
   /** 1.0: sense pairs the learner has confused (kept apart in the order), as `a|b` with a < b. */
   confusedPairs?: Set<string>;
   /** 1.0: topic of a sense (the first tag), for spreading similar words. */
@@ -33,21 +33,6 @@ export type SelectionResult = { cardIds: string[]; dueCount: number; debt: numbe
 
 export function isDue(card: ReviewCardRecord, today: StudyDate, timeZone: string | null): boolean {
   return toStudyDate(new Date(card.due), timeZone) <= today;
-}
-
-function pickDistinct(sorted: ReviewCardRecord[], limit: number, already: ReviewCardRecord[]): ReviewCardRecord[] {
-  const picked = [...already];
-  const senses = new Set(picked.map((c) => c.senseId));
-  const ids = new Set(picked.map((c) => c.id));
-  for (const c of sorted) {
-    if (picked.length >= limit) break;
-    if (!senses.has(c.senseId)) { picked.push(c); senses.add(c.senseId); ids.add(c.id); }
-  }
-  for (const c of sorted) {
-    if (picked.length >= limit) break;
-    if (!ids.has(c.id)) { picked.push(c); ids.add(c.id); }
-  }
-  return picked;
 }
 
 export const pairKey = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);
@@ -108,31 +93,24 @@ export function spreadItems<T extends { senseId: string }>(items: T[], opts: { m
 
 export function selectReviewCards(input: SelectionInput): SelectionResult {
   const { today, timeZone, limit } = input;
-  const difficult = input.difficultCardIds ?? new Set<string>();
+  const floor = Math.min(limit, input.floor ?? 0);
   const exclude = input.excludeCardIds ?? new Set<string>();
   const eligible = input.cards.filter((c) => c.createdDate < today && !exclude.has(c.id));
-  // Score and due-state are computed once per card: the comparator runs O(n log n) times, and both
-  // retrievability and study-date conversion are too costly to repeat for large card pools.
-  const scores = new Map<string, number>();
-  for (const c of eligible) scores.set(c.id, input.retrievability(c) - (difficult.has(c.id) ? 0.15 : 0));
-  const byScore = (a: ReviewCardRecord, b: ReviewCardRecord) => scores.get(a.id)! - scores.get(b.id)! || a.id.localeCompare(b.id);
-
+  const rng = createRng(input.seed ?? 1);
   const due: ReviewCardRecord[] = [];
   const notDue: ReviewCardRecord[] = [];
   for (const c of eligible) (isDue(c, today, timeZone) ? due : notDue).push(c);
-  // 1.1 (the pedagogical review): when more cards are due than fit today, the ones that fell due
-  // earliest go first, and difficult cards get no head start – otherwise the session fills up with
-  // words that are already forgotten while words that can still be saved slip away. When everything
-  // fits, the order is as before: lowest retrievability first.
-  if (due.length > limit) due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
-  else due.sort(byScore);
-  notDue.sort(byScore);
-
-  let picked = pickDistinct(due, limit, []);
-  const dueTaken = picked.length;
-  if (picked.length < limit) picked = pickDistinct(notDue, limit, picked);
-
-  const rng = createRng(input.seed ?? 1);
+  // Oldest due date first; cards due on the same study date in the day's random order.
+  const dueDate = new Map(due.map((c) => [c.id, toStudyDate(new Date(c.due), timeZone)]));
+  const tie = new Map(shuffle(due, rng).map((c, i) => [c.id, i]));
+  due.sort((a, b) => dueDate.get(a.id)!.localeCompare(dueDate.get(b.id)!) || tie.get(a.id)! - tie.get(b.id)!);
+  const picked = due.slice(0, limit);
+  if (picked.length < floor && notDue.length) {
+    const scores = new Map(notDue.map((c) => [c.id, input.retrievability(c)]));
+    notDue.sort((a, b) => scores.get(a.id)! - scores.get(b.id)! || a.id.localeCompare(b.id));
+    picked.push(...notDue.slice(0, floor - picked.length));
+  }
   const ordered = spreadItems(shuffle(picked, rng), { similar: similarCards(input.confusedPairs, input.topicOf) });
-  return { cardIds: ordered.map((c) => c.id), dueCount: due.length, debt: Math.max(0, due.length - dueTaken), eligibleCount: eligible.length };
+  return { cardIds: ordered.map((c) => c.id), dueCount: due.length, debt: Math.max(0, due.length - limit), eligibleCount: eligible.length };
 }
+

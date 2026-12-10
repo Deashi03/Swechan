@@ -138,26 +138,30 @@ describe('exercise generation', () => {
 });
 
 describe('knowledge levels', () => {
-  const card = (dim: string, stability: number, createdAt = 0): ReviewCardRecord => ({
-    id: `s.x.1|${dim}`, senseId: 's.x.1', dimension: dim as never, createdDate: '2026-01-01', createdAt, due: 0,
-    sched: { algorithm: 'fsrs', stability, difficulty: 5, state: 2, scheduledDays: 1, learningSteps: 0, reps: 2, lapses: 0 }, source: 'module',
+  const DAY = 86_400_000;
+  const card = (skills: ReviewCardRecord['skills'], stability = 3, extra: Partial<ReviewCardRecord> = {}): ReviewCardRecord => ({
+    id: 's.x.1', senseId: 's.x.1', track: 'active', skills, recent: [], reviews: 3, createdDate: '2026-01-01', createdAt: 0, due: 0,
+    sched: { algorithm: 'fsrs', stability, difficulty: 5, state: 2, scheduledDays: 1, learningSteps: 0, reps: 2, lapses: 0 }, source: 'module', ...extra,
   });
   const ev = (dim: string, correct: boolean, attempts = 1, at = 0, phase: ReviewEventRecord['phase'] = 'learn'): ReviewEventRecord =>
     ({ senseId: 's.x.1', dimension: dim as never, exerciseType: 'x', phase, correct, attempts, at, date: '2026-01-01' });
 
-  it('follows the documented criteria', () => {
+  it('1.3: follows the documented criteria, read from the card', () => {
     expect(knowledgeLevel([], [])).toBeNull();
     expect(knowledgeLevel([], [ev('meaning', false)])).toBe('introduced');
-    expect(knowledgeLevel([card('meaning', 3)], [ev('meaning', true)])).toBe('understood');
-    expect(knowledgeLevel([card('meaning', 3), card('spelling', 3)], [ev('meaning', true), ev('spelling', true)])).toBe('active');
-    expect(knowledgeLevel([card('meaning', 3), card('spelling', 3), card('inflection', 3)], [ev('meaning', true), ev('spelling', true)])).toBe('understood');
-    const late = 22 * 86_400_000;
-    expect(knowledgeLevel([card('meaning', 30), card('spelling', 30)], [ev('meaning', true), ev('spelling', true), ev('meaning', true, 1, late, 'review')])).toBe('consolidated');
-    expect(knowledgeLevel([card('meaning', 30), card('spelling', 5)], [ev('meaning', true), ev('spelling', true), ev('meaning', true, 1, late, 'review')])).toBe('active');
+    expect(knowledgeLevel([card({})])).toBe('introduced');
+    expect(knowledgeLevel([card({ text: { ok: DAY } })])).toBe('understood');
+    expect(knowledgeLevel([card({ listen: { ok: DAY } })])).toBe('understood');
+    expect(knowledgeLevel([card({ text: { ok: DAY }, write: { ok: 2 * DAY } })])).toBe('active');
+    expect(knowledgeLevel([card({ text: { ok: DAY }, write: { ok: 2 * DAY, miss: 3 * DAY } })])).toBe('understood');
+    expect(knowledgeLevel([card({ text: { ok: DAY }, write: { ok: 2 * DAY }, inflect: { miss: 3 * DAY } })])).toBe('understood');
+    expect(knowledgeLevel([card({ text: { ok: 22 * DAY }, write: { ok: 2 * DAY } }, 30)])).toBe('consolidated');
+    expect(knowledgeLevel([card({ text: { ok: 22 * DAY }, write: { ok: 2 * DAY } }, 5)])).toBe('active');
   });
-  it('identifies difficult dimensions and confused pairs', () => {
-    const events = [ev('spelling', false), ev('spelling', false), ev('spelling', true), ev('meaning', true), ev('meaning', true), ev('meaning', true)];
-    expect(difficultItems(events, []).map((d) => d.dimension)).toEqual(['spelling']);
+  it('1.3: difficult words are problem words or words forgotten twice, with the skill missed last; confused pairs', () => {
+    const hard = card({ write: { miss: 5 * DAY }, text: { ok: 6 * DAY, miss: 2 * DAY } }, 3, { recent: ['again', 'good', 'again'] });
+    const easy = { ...card({ text: { ok: DAY } }), id: 's.y.1', senseId: 's.y.1' };
+    expect(difficultItems([hard, easy]).map((d) => [d.senseId, d.skill])).toEqual([['s.x.1', 'write']]);
     const conf = [1, 2].map(() => ({ ...ev('meaning', false), confusedWithSenseId: 's.y.1' }));
     expect(confusedPairs(conf)).toEqual([{ a: 's.x.1', b: 's.y.1', count: 2 }]);
   });

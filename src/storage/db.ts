@@ -6,13 +6,14 @@
  * Never delete or rewrite user progress without an explicit migration.
  * The current version is also written into backups (see backup.ts).
  */
+import { mergeCards, migrateDailyV3 } from './migrateV3';
 import Dexie, { type Table } from 'dexie';
 import type {
   DailySessionRecord, MetaKey, ModuleProgressRecord, ReviewCardRecord, ReviewEventRecord, SavedWordRecord,
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 2;
+export const DATA_VERSION = 3;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -39,6 +40,17 @@ export class SwechanDB extends Dexie {
         d.retryPlan ??= [];
         d.retryIndex ??= 0;
       });
+    });
+    // 1.3: one review card per sense (migrateV3.ts). The dimension index goes; the plans of daily
+    // sessions are mapped to the new card ids.
+    this.version(3).stores({ cards: 'id, senseId, due, createdDate' }).upgrade(async (tx) => {
+      const cards = await tx.table('cards').toArray();
+      const events = await tx.table('reviewEvents').toArray();
+      const merged = mergeCards(cards, events);
+      await tx.table('cards').clear();
+      await tx.table('cards').bulkAdd(merged);
+      const daily = await tx.table('dailySessions').toArray();
+      await tx.table('dailySessions').bulkPut(daily.map((d) => migrateDailyV3(d)));
     });
   }
 }

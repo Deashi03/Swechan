@@ -17,7 +17,7 @@ import { quizImageFor } from '../content/images';
 import type { ContentRepository } from '../content/repository';
 import type { ModuleWord } from '../content/schema';
 import { createRng, shuffle } from '../lib/random';
-import type { Dimension, LearnOutcome, LearnPlanItem, LearnSessionState } from '../storage/types';
+import type { Dimension, LearnOutcome, LearnPlanItem, LearnSessionState, Rating } from '../storage/types';
 import { hasInflectionExercise } from './exercises/generate';
 import type { ExerciseType } from './exercises/types';
 import { DIMENSION_OF, isPractice } from './exercises/types';
@@ -26,9 +26,34 @@ import { spreadItems } from '../repetition/selection';
 
 const ex = (senseId: string, exerciseType: ExerciseType): LearnPlanItem => ({ kind: 'exercise', senseId, exerciseType, dimension: DIMENSION_OF[exerciseType] });
 
-export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, seed: number): LearnPlanItem[] {
+/**
+ * 1.3 (docs/REPETITION_PLAN_1.3.md 5.6): words that already have a review card (learned in an earlier
+ * module) are tested first, without their word card – written if the card is active, otherwise
+ * understood. The answer counts as a real review. Right: one context question and the rest is skipped.
+ * Wrong: the word is presented as new, with the usual exercises.
+ */
+function probeItems(words: ModuleWord[], repo: ContentRepository, cards: Map<string, 'active' | 'passive'>): LearnPlanItem[] {
+  return words.flatMap((w) => {
+    const track = cards.get(w.senseId);
+    if (!track || !repo.getLex(w.senseId)) return [];
+    const picture = !!quizImageFor(w.senseId);
+    const asNew: LearnPlanItem[] = [
+      { kind: 'intro', senseId: w.senseId },
+      ex(w.senseId, picture ? 'image_choice' : 'meaning_choice'),
+      ex(w.senseId, 'context_choice'),
+      ...(w.active ? [ex(w.senseId, 'spelling')] : []),
+    ];
+    const type: ExerciseType = track === 'active' ? 'spelling' : picture ? 'image_choice' : 'meaning_choice';
+    return [{ ...ex(w.senseId, type), probe: true, onRight: [ex(w.senseId, 'context_choice')], onWrong: asNew }];
+  });
+}
+
+export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, seed: number, cards: Map<string, 'active' | 'passive'> = new Map()): LearnPlanItem[] {
   const rng = createRng(seed);
-  const plan: LearnPlanItem[] = [];
+  const probes = probeItems(words, repo, cards);
+  const plan: LearnPlanItem[] = probes.map((p) => ({ ...p, batch: 0 }));
+  const shift = probes.length ? 1 : 0;
+  words = words.filter((w) => !cards.has(w.senseId));
   for (let b = 0; b < words.length; b += learnConfig.batchSize) {
     const batch = words.slice(b, b + learnConfig.batchSize).filter((w) => repo.getLex(w.senseId));
     const start = plan.length;
@@ -51,14 +76,14 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
     if (genderWords.length === 4 && batch.some((w) => genderWords.includes(w)))
       plan.push({ kind: 'exercise', senseId: genderWords[0]!.senseId, exerciseType: 'gender_choice', dimension: 'meaning', partners: genderWords.slice(1).map((w) => w.senseId) });
     for (const round of later) plan.push(...spreadItems(shuffle(round, rng), { minGap: 2 }));
-    const batchNo = b / learnConfig.batchSize;
+    const batchNo = b / learnConfig.batchSize + shift;
     for (let i = start; i < plan.length; i++) plan[i] = { ...plan[i]!, batch: batchNo };
   }
   return plan;
 }
 
-export function newLearnSession(words: ModuleWord[], repo: ContentRepository, seed: number): LearnSessionState {
-  return { seed, plan: buildLearnPlan(words, repo, seed), index: 0, results: {} };
+export function newLearnSession(words: ModuleWord[], repo: ContentRepository, seed: number, cards?: Map<string, 'active' | 'passive'>): LearnSessionState {
+  return { seed, plan: buildLearnPlan(words, repo, seed, cards), index: 0, results: {} };
 }
 
 const SEVERITY: Record<LearnOutcome, number> = { first: 0, retry: 1, failed: 2 };
@@ -75,6 +100,13 @@ export function advanceLearnSession(state: LearnSessionState, outcome: LearnOutc
       const key = `${item.senseId}|${item.dimension}`;
       const prev = results[key];
       if (!prev || SEVERITY[outcome] > SEVERITY[prev]) results[key] = outcome;
+    }
+    // 1.3: a probe is followed by one context question when it was right on the first try, and by
+    // the word as new (word card and exercises) otherwise. It is not retried as such.
+    if (item.probe) {
+      const follow = (outcome === 'first' ? item.onRight : item.onWrong) ?? [];
+      plan.splice(state.index + 1, 0, ...follow.map((f) => ({ ...f, batch: item.batch })));
+      return { ...state, plan, results, index: state.index + 1 };
     }
     // A failed exercise comes back until it is answered right (1.0); "Öva igen" brings back a right one once.
     if (outcome === 'failed' || opts.again) {
@@ -93,7 +125,8 @@ export function markWordKnown(state: LearnSessionState, senseId: string, dimensi
   const plan = state.plan.filter((it, i) => i < state.index || it.senseId !== senseId || (it.kind === 'exercise' && isPractice(it.exerciseType)));
   const results = { ...state.results };
   for (const d of dimensions) results[`${senseId}|${d}`] = 'first';
-  return { ...state, plan, results };
+  const known = state.known?.includes(senseId) ? state.known : [...(state.known ?? []), senseId];
+  return { ...state, plan, results, known };
 }
 
 export function isLearnSessionDone(state: LearnSessionState): boolean {
@@ -139,3 +172,26 @@ export function sessionProgress(state: LearnSessionState): { value: number; notc
   for (let i = 1; i < total; i++) if ((state.plan[i]!.batch ?? 0) !== (state.plan[i - 1]!.batch ?? 0)) notches.push(i / total);
   return { value: Math.min(1, state.index / total), notches };
 }
+
+const RANK: Rating[] = ['again', 'hard', 'good', 'easy'];
+
+/**
+ * The words of a finished step 1 as review cards: the track (active words are also written and
+ * inflected), and the first rating – the weakest of the word's results in step 1, and "easy" for a
+ * word the learner marked with "Jag kan redan". Pure.
+ */
+export function wordsFromLearn(words: ModuleWord[], learn: LearnSessionState, repo: ContentRepository): { senseId: string; track: 'active' | 'passive'; rating: Rating }[] {
+  const known = new Set(learn.known ?? []);
+  return words.flatMap((w) => {
+    const dims = dimensionsForWord(w, repo);
+    if (!dims.length) return [];
+    if (known.has(w.senseId)) return [{ senseId: w.senseId, track: w.active ? 'active' : 'passive', rating: 'easy' as Rating }];
+    let worst = 3;
+    for (const d of dims) {
+      const r = learn.results[`${w.senseId}|${d}`];
+      worst = Math.min(worst, RANK.indexOf(r ? (r === 'first' ? 'good' : r === 'retry' ? 'hard' : 'again') : 'hard'));
+    }
+    return [{ senseId: w.senseId, track: w.active ? 'active' as const : 'passive' as const, rating: RANK[Math.min(worst, 2)]! }];
+  });
+}
+

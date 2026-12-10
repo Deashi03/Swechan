@@ -28,13 +28,15 @@ Moduler kan bygga på varandra (`prerequisites`). En förkunskapsmodul lär ut d
 
 - **Fråga direkt efter introduktionen** (1.0, från den japanska appen): varje ord introduceras och prövas genast, sedan kommer nästa ord. Efter en del med minst tre ord drar man orden till deras betydelse (övning, inte bevis: räknas inte i betyget). Därefter lyssning eller betydelse → ord, sammanhang eller hörförståelse av en mening, och sist böjning och nyans.
 - **Fel övning kommer tillbaka tills den är rätt** (1.0), några frågor senare. Bara första svaret räknas, så omprov ändrar inte schemat. "Öva igen" i svarsrutan lägger tillbaka en rätt övning en gång.
-- **Betyg från svarstid och ledtråd** (1.0): rätt men långsamt eller med ledtråd → *Hard*; rätt och snabbt på ett inlärt kort → *Easy*. Gränserna per övningstyp (`PACE`) är rimliga uppskattningar, inte uppmätta.
+- **Betyg från svarstid och ledtråd** (1.0, skärpt i 1.3): fel på första försöket → *Again* (även när andra försöket blev rätt och även när ett skrivet svar nästan var rätt, produktägaren 10 december: stavningen ska sitta), rätt men långsamt eller med ledtråd → *Hard*, annars *Good*. *Easy* finns inte längre i repetitionen; bara "Jag kan redan" i steg 1 ger *Easy* som första betyg. Gränserna per övningstyp (`PACE`) är rimliga uppskattningar, inte uppmätta.
 - **Svit räknar bara rätt på första försöket** (beslut 2 december). Den ska belöna att man kan ordet, inte att man gissar sig fram.
 - **Batchar om 5 ord i steg 1** med introduktion → igenkänning → kontext/produktion → form/nyans. Varierade övningstyper och omkastad ordning så att samma ord inte kommer två gånger i rad (inspirerat av forskning om varierad övning/interleaving, men effekten för just ordinlärning i detta format är inte fastställd).
-- **Initialt FSRS-betyg från steg 1**: första-försöket-rätt → *Good*, rätt efter ledtråd → *Hard*, fel → *Again*. Ord som inte övats i en dimension får *Hard*.
+- **Initialt FSRS-betyg från steg 1** (1.3): ordets svagaste resultat i steg 1 (första-försöket-rätt → *Good*, rätt efter ledtråd → *Hard*, fel → *Again*; inte övat → *Hard*), och *Easy* för "Jag kan redan". Kortet skapas när steg 1 är klart (S1), och första repetitionen är alltid nästa studiedag (S2).
 - **Max 2 försök** innan facit visas (konfigurerbart i `learnConfig.maxAttempts`), samt alltid möjlighet att välja "Jag vet inte" (1.0: i kantmenyn i flervalsfrågor, bredvid Kontrollera i skrivövningar).
 - **Tidig repetition** när färre än dagens mål är förfallna: FSRS får den verkliga förflutna tiden och ökar stabiliteten mindre än vid en repetition i tid (algoritmens egen hantering).
-- **Svåra ord prioriteras** i urvalet (≥2 lapses, eller ≥40 % fel med minst 3 försök) – per dimension, så ett ord man stavar fel får fler stavningsuppgifter.
+- **Ett kort per ord** (1.3, `docs/REPETITION_PLAN_1.3.md`): varje betydelse har ett schema, och färdigheterna turas om (`repetition/engine.ts`): en färdighet som missades senast testas igen; aldrig bevisade färdigheter i ordning (aktiva ord: skriva, lyssna, böja, förstå i text; passiva: text, lyssna); aktiva ord skrivs minst varannan repetition; annars den färdighet som bevisades för längst sedan. Böjning testas när ordet har minst 10 dagars stabilitet. Aldrig samma övningstyp två gånger i rad. Omprovet testar samma färdighet: ett felstavat ord skrivs igen tills det blir rätt, innan passet är slut.
+- **Schemaregler runt FSRS** (1.3): S2 andra repetitionen senast fyra dagar efter den första; S3 ett glömt ord kommer nästa studiedag; S4 ett svårt ord (minst två *Again* bland de fem senaste eller minst fyra glömskor) hålls inom tre dagar tills det klarats tre gånger i rad, och ordkortet visas före omprovet.
+- **Ord som redan finns** (1.3): ett ord i en ny modul som redan har ett kort prövas först, utan ordkort (skrivs om kortet är aktivt, annars förstås). Svaret räknas som en riktig repetition. Rätt: en kontextfråga och resten hoppas över. Fel: ordet presenteras som nytt.
 - **Sammanblandade ord**: om samma par blandas ihop ≥2 gånger visas en jämförelse.
 - **Konversation med ChatGPT**: prompten styr mot naturligt samtal, självkorrigering, prioriterade korrigeringar och tålamod med pauser – i linje med forskning om interaktion och korrigerande feedback, men själva upplägget är inte utvärderat.
 
@@ -49,10 +51,10 @@ Implementerat i `src/learning/knowledge.ts`:
 
 | Nivå | Kriterium |
 |---|---|
-| Introducerat | Ordet har mötts (introduktion eller övning). |
-| Förstått | Minst ett betydelsesvar rätt på första försöket. |
-| Aktivt behärskat | Förstått + stavning rätt på första försöket, och böjning rätt på första försöket om ordet har ett böjningskort. Gäller bara aktiva ord (passiva ord har inget stavningskort). |
-| Långsiktigt befäst | Alla ordets kort har FSRS-stabilitet ≥ 21 dagar **och** ett rätt svar i repetition minst 21 dagar efter att ordet kom in i repetitionen. |
+| Introducerat | Ordet har mötts (det har ett kort, eller bara övningar i steg 1). |
+| Förstått | Förstått i text eller tal i en repetition (en repetition är alltid en senare studiedag än inlärningen). 1.3: läses ur kortet. |
+| Aktivt behärskat | Förstått + senaste skrivsvaret rätt i repetition, och senaste böjningssvaret rätt om böjningen har testats. |
+| Långsiktigt befäst | Kortets FSRS-stabilitet ≥ 21 dagar **och** ett rätt svar i repetition minst 21 dagar efter att ordet kom in i repetitionen. |
 
 Swechan påstår aldrig att ett ord är "permanent inlärt". Statistiken är kumulativ (ett aktivt behärskat ord räknas också som förstått och introducerat).
 
@@ -60,7 +62,10 @@ Swechan påstår aldrig att ett ord är "permanent inlärt". Statistiken är kum
 
 25 nya ord per dag ger på sikt fler förfallna kort än 25 repetitioner per dag hinner med. Swechan:
 - visar **repetitionsskuld** (förfallna kort som inte ryms i dagens obligatoriska repetition),
-- erbjuder **extra repetition** (10 åt gången, mest brådskande först),
+- repeterar från 1.3 **bara förfallna kort**: dagens antal är ett tak, inte ett mål. Fler förfallna än taket: äldst förfallna först, kort som förföll samma dag i dagens slumpordning. Ett golv på 10 kort fylls med de svagaste ännu inte förfallna korten,
+- erbjuder **extra repetition** ("Repetera 10 till": nästa förfallna i samma ordning, eller de svagaste när inget mer är förfallet),
+- räknar dagen som klar efter repetitionen och en modul med steg 1 (orden) och steg 2 (läsningen); samtalet är frivilligt (1.3, produktägaren 10 december),
+- simuleras med `npm run sim:repetition` (`docs/repetition-sim.md`),
 - visar en **rekommendation** när skulden passerar en tröskel (`sessionConfig.debtWarningThreshold`),
 - **minskar aldrig** antalet nya ord eller ändrar takten utan användarens godkännande.
 

@@ -77,7 +77,7 @@ export async function addAllWordsToReview(moduleLimit?: number): Promise<number>
   const repo = getContent();
   const yesterday = addDays(await todayStudyDate(), -1);
   const at = new Date(now().getTime() - 86_400_000);
-  const words = repo.modules.slice(0, moduleLimit ?? repo.modules.length).flatMap((m) => m.words.map((w) => ({ senseId: w.senseId, dimensions: dimensionsForWord(w, repo), ratings: {} })));
+  const words = repo.modules.slice(0, moduleLimit ?? repo.modules.length).flatMap((m) => m.words.filter((w) => dimensionsForWord(w, repo).length).map((w) => ({ senseId: w.senseId, track: w.active ? 'active' as const : 'passive' as const, rating: 'good' as const })));
   const n = await addWordsToReview(words, 'module', at, yesterday);
   await recreateTodaysReview();
   return n;

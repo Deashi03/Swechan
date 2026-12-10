@@ -1,21 +1,23 @@
 /**
  * Module progression (three steps: learn → read → converse).
  * Progress is saved after every answered item so a module can be paused and
- * resumed at any point. When all three steps are done the module is
- * completed, its words enter the review pool, and the daily session is told.
+ * resumed at any point. 1.3: the words enter the review pool when step 1 is
+ * done (S1); the module counts as completed (and counts for the day) when
+ * steps 1 and 2 are done. The conversation is optional (product owner, 10 December).
  */
 import { getContent } from '../content/repository';
 import type { ModuleMeta as Module } from '../content/schema';
 import { registerModuleCompletion } from '../daily/dailySession';
 import { emit } from '../feedback/events';
-import { dimensionsForWord, newLearnSession } from '../learning/learnPlan';
+import { newLearnSession, wordsFromLearn } from '../learning/learnPlan';
 import { levelIndex } from '../learning/placement';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
-import { addWordsToReview, outcomeToRating } from '../repetition/reviewService';
+import { addWordsToReview } from '../repetition/reviewService';
 import { getDb, getMeta } from '../storage/db';
+import { getSettings } from '../storage/settings';
 import { isUnlockAll } from '../dev/devTools';
-import type { Dimension, LearnSessionState, ModuleProgressRecord, PlacementResult, Rating, StepId } from '../storage/types';
+import type { LearnSessionState, ModuleProgressRecord, PlacementResult, StepId } from '../storage/types';
 
 export async function getModuleProgress(moduleId: string): Promise<ModuleProgressRecord | undefined> {
   return getDb().moduleProgress.get(moduleId);
@@ -37,10 +39,13 @@ export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()
   const m = repo.getModule(moduleId);
   if (!m) throw new Error(`Unknown module ${moduleId}`);
   const db = getDb();
+  // 1.3 (5.6): words that already have a review card are tested first.
+  const existing = await db.cards.bulkGet(m.words.map((w) => w.senseId));
+  const cards = new Map(existing.filter((c) => !!c).map((c) => [c!.senseId, c!.track] as const));
   return db.transaction('rw', db.moduleProgress, async () => {
     const p = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
     if (p.learn) return p.learn;
-    const learn = newLearnSession(m.words, repo, hashString(`${moduleId}:${at.getTime()}`));
+    const learn = newLearnSession(m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
     await db.moduleProgress.put({ ...p, learn, steps: { ...p.steps, learn: 'in_progress' } });
     return learn;
   });
@@ -82,23 +87,13 @@ export async function completeStep(moduleId: string, step: StepId, at: Date = cl
     return { ...p, steps: { ...p.steps, [step]: 'completed' } } as ModuleProgressRecord;
   });
   emit({ type: 'module_step_completed', moduleId, step });
-  const allDone = updated.steps.learn === 'completed' && updated.steps.read === 'completed' && updated.steps.converse === 'completed';
-  if (!allDone || updated.status === 'completed') {
+  // S1: the words enter the review pool as soon as step 1 is done, with the ratings from step 1.
+  if (step === 'learn' && updated.learn) await addWordsToReview(wordsFromLearn(m.words, updated.learn, repo), 'module', at, today, (await getSettings()).timeZone);
+  const done = updated.steps.learn === 'completed' && updated.steps.read === 'completed';
+  if (!done || updated.status === 'completed') {
     await db.moduleProgress.put(updated);
     return updated;
   }
-  // Module completed → words enter the review pool with ratings from step 1.
-  const results = updated.learn?.results ?? {};
-  const words = m.words.map((w) => {
-    const dims = dimensionsForWord(w, repo);
-    const ratings: Partial<Record<Dimension, Rating>> = {};
-    for (const d of dims) {
-      const r = results[`${w.senseId}|${d}`];
-      ratings[d] = r ? outcomeToRating(r) : 'hard';
-    }
-    return { senseId: w.senseId, dimensions: dims, ratings };
-  });
-  await addWordsToReview(words, 'module', at, today);
   const completed: ModuleProgressRecord = { ...updated, status: 'completed', completedAt: at.getTime(), completedDate: today };
   await db.moduleProgress.put(completed);
   emit({ type: 'module_completed', moduleId });

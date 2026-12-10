@@ -125,18 +125,14 @@ describe('spridning av frågor', () => {
 });
 
 describe('betyg från svarstid och ledtråd', () => {
-  const learned = { sched: { state: 2, lapses: 0 } } as Parameters<typeof ratingFor>[1];
-  const fresh = { sched: { state: 1, lapses: 0 } } as Parameters<typeof ratingFor>[1];
-  it('1.1: fel eller andra försöket → again, ledtråd/långsamt → hard, rätt skrivet på inlärt kort → easy', () => {
+  it('1.3: fel eller andra försöket → again, ledtråd/långsamt → hard, annars good; inget easy i repetitionen', () => {
     expect(ratingFor(res('s', 'failed'))).toBe('again');
     expect(ratingFor(res('s', 'retry'))).toBe('again');
-    expect(ratingFor(res('s', 'first', { hinted: true, ms: 500 }), learned)).toBe('hard');
-    expect(ratingFor(res('s', 'first', { ms: 60_000 }), learned)).toBe('hard');
-    expect(ratingFor(res('s', 'first', { ms: 500 }), learned)).toBe('good');
-    expect(ratingFor(res('s', 'first', { ms: 500, exerciseType: 'spelling' }), learned)).toBe('easy');
-    expect(ratingFor(res('s', 'first', { exerciseType: 'spelling' }), fresh)).toBe('good');
-    const lapsed = { sched: { state: 2, lapses: 2 } } as Parameters<typeof ratingFor>[1];
-    expect(ratingFor(res('s', 'first', { exerciseType: 'spelling' }), lapsed)).toBe('good');
+    expect(ratingFor(res('s', 'first', { hinted: true, ms: 500 }))).toBe('hard');
+    expect(ratingFor(res('s', 'first', { ms: 60_000 }))).toBe('hard');
+    expect(ratingFor(res('s', 'first', { ms: 500 }))).toBe('good');
+    expect(ratingFor(res('s', 'first', { ms: 500, exerciseType: 'spelling' }))).toBe('good');
+    expect(ratingFor(res('s', 'first', { ms: 120_000, exerciseType: 'spelling' }))).toBe('good');
   });
 });
 
@@ -165,8 +161,8 @@ describe('egna uttal', () => {
 describe('omprov i repetitionen', () => {
   it('ett fel läggs i omprovskön; omprov ändrar inte schemat och kommer igen tills det är rätt', async () => {
     const env = await setupTestEnv();
-    await addWordsToReview([{ senseId: 's.kök.1', dimensions: ['meaning'], ratings: { meaning: 'good' } }], 'module', env.now(), '2026-03-02');
-    env.advanceDays(3);
+    await addWordsToReview([{ senseId: 's.kök.1', track: 'passive', rating: 'good' }], 'module', env.now(), '2026-03-02');
+    env.advanceDays(1);
     const day = await ensureDailySession();
     const id = day.reviewPlan[0]!;
     const d1 = await completeReviewItem(day.date, id, res('s.kök.1', 'failed'));
@@ -186,7 +182,7 @@ describe('omprov i repetitionen', () => {
     const at = new Date('2026-03-03T01:00:00+01:00');
     const today = toStudyDate(at, 'Europe/Stockholm');
     expect(today).toBe('2026-03-02');
-    const card = { due: at.getTime(), sched: { state: 1, lapses: 0, stability: 1, difficulty: 5, elapsed_days: 0, scheduled_days: 0, reps: 1, last_review: at.getTime(), learning_steps: 0 } } as unknown as Parameters<typeof describeReviewNext>[0];
+    const card = { id: 's', senseId: 's', track: 'passive', skills: {}, recent: [], reviews: 1, createdAt: 0, createdDate: '2026-03-01', source: 'module', due: at.getTime(), sched: { algorithm: 'fsrs', state: 1, lapses: 0, stability: 1, difficulty: 5, scheduledDays: 0, reps: 1, lastReview: at.getTime(), learningSteps: 0 } } as Parameters<typeof describeReviewNext>[0];
     const info = describeReviewNext({ ...card, due: new Date('2026-03-03T10:00:00+01:00').getTime() }, res('s', 'failed'), at, today, 'Europe/Stockholm', true);
     expect(info?.text).toBe('Kommer igen i morgon');
   });
@@ -231,7 +227,7 @@ describe('nya övningstyper', () => {
 describe('datamodell v2', () => {
   it('migrerar en säkerhetskopia från v1', () => {
     const b = migrateBackup({ backupVersion: 1, data: { dailySessions: [{ date: '2026-03-02' }] } }) as { backupVersion: number; data: { dailySessions: object[] } };
-    expect(b.backupVersion).toBe(2);
+    expect(b.backupVersion).toBe(3);
     expect(b.data.dailySessions[0]).toEqual({ date: '2026-03-02', retryPlan: [], retryIndex: 0 });
   });
 
@@ -242,7 +238,7 @@ describe('datamodell v2', () => {
     await old.table('dailySessions').put({ date: '2026-03-02', reviewTarget: 25, reviewPlan: ['x|meaning'], reviewIndex: 1 });
     old.close();
     const db = new SwechanDB(name);
-    expect(await db.dailySessions.get('2026-03-02')).toMatchObject({ reviewPlan: ['x|meaning'], reviewIndex: 1, retryPlan: [], retryIndex: 0 });
+    expect(await db.dailySessions.get('2026-03-02')).toMatchObject({ reviewPlan: ['x'], reviewIndex: 1, retryPlan: [], retryIndex: 0 }); // 1.3: one card per sense
     db.close();
     await Dexie.delete(name);
   });

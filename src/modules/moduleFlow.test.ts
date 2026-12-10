@@ -50,34 +50,34 @@ describe('module flow and daily session', () => {
     expect(s.results[`${item.senseId}|${item.kind === 'exercise' ? item.dimension : ''}`]).toBe('failed');
   });
 
-  it('steps unlock in order and the module completes after all three', async () => {
+  it('steps unlock in order; 1.3: the module completes after steps 1 and 2', async () => {
     await setupTestEnv();
     expect(isStepUnlocked(undefined, 'read')).toBe(false);
     await finishLearn(MOD);
     let p = await completeStep(MOD, 'learn');
     expect(isStepUnlocked(p, 'read')).toBe(true);
     expect(isStepUnlocked(p, 'converse')).toBe(false);
-    p = await completeStep(MOD, 'read');
-    expect(p.status).toBe('in_progress');
-    expect(await getDb().cards.count()).toBe(0); // words enter review only on completion
-    p = await completeStep(MOD, 'converse');
-    expect(p.status).toBe('completed');
     const m = getContent().getModule(MOD)!;
+    // 1.3 (S1): the words enter the review pool when step 1 is done – one card per sense
+    expect(await getDb().cards.count()).toBe(new Set(m.words.map((w) => w.senseId)).size);
+    p = await completeStep(MOD, 'read');
+    expect(p.status).toBe('completed'); // 1.3: steps 1 and 2 complete the module; the conversation is optional
     const cards = await getDb().cards.toArray();
     expect(new Set(cards.map((c) => c.senseId)).size).toBe(m.words.length);
-    // active words get production cards too
     const active = m.words.find((w) => w.active)!;
-    expect(cards.filter((c) => c.senseId === active.senseId).map((c) => c.dimension)).toContain('spelling');
+    expect(cards.find((c) => c.senseId === active.senseId)!.track).toBe('active');
+    p = await completeStep(MOD, 'converse');
+    expect(p.status).toBe('completed');
   });
 
-  it('passive words only get a meaning card', async () => {
+  it('passive words get a passive card', async () => {
     await setupTestEnv();
     const mod = getContent().modules.find((x) => x.words.some((w) => !w.active))!;
     await finishLearn(mod.id);
     for (const st of ['learn', 'read', 'converse'] as const) await completeStep(mod.id, st);
     const passive = mod.words.find((w) => !w.active)!;
     const cards = await getDb().cards.where('senseId').equals(passive.senseId).toArray();
-    expect(cards.map((c) => c.dimension)).toEqual(['meaning']);
+    expect(cards.map((c) => c.track)).toEqual(['passive']);
   });
 
   it('a completed module + review completes the day and increments the streak (acceptance flow, 2 days)', async () => {
@@ -101,11 +101,10 @@ describe('module flow and daily session', () => {
     // Day 2: words from day 1 are reviewable; next module is recommended.
     env.advanceDays(1);
     const d2 = await ensureDailySession();
-    expect(d2.reviewPlan.length).toBe(25);
+    expect(d2.reviewPlan.length).toBe(getContent().getModule(MOD)!.words.length); // 1.3: every word due the next day, one card per sense
     expect((await recommendedModule())!.id).not.toBe(MOD);
     for (const id of d2.reviewPlan) {
-      const [senseId, dim] = id.split('|') as [string, 'meaning'];
-      await completeReviewItem(d2.date, id, { senseId, dimension: dim, exerciseType: 'meaning_choice', outcome: 'first', attempts: 1 });
+      await completeReviewItem(d2.date, id, { senseId: id, dimension: 'meaning', exerciseType: 'meaning_choice', outcome: 'first', attempts: 1 });
     }
     const d2mid = await getDb().dailySessions.get(d2.date);
     expect(d2mid!.reviewCompletedAt).toBeDefined();
@@ -134,7 +133,7 @@ describe('module flow and daily session', () => {
     const db = getDb();
     const live = (await db.cards.toArray())[0]!;
     expect(live.sched).toBeDefined();
-    await db.cards.add({ ...live, id: 's.nopprig.1|meaning', senseId: 's.nopprig.1', dimension: 'meaning' }); // removed in 0.7
+    await db.cards.add({ ...live, id: 's.nopprig.1', senseId: 's.nopprig.1' }); // removed in 0.7
     env.advanceDays(30);
     const day = await ensureDailySession();
     expect(day.reviewPlan.length).toBeGreaterThan(0);

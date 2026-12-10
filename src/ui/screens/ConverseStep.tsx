@@ -35,11 +35,11 @@ export function ConverseStep({ id }: { id: string }) {
   if (!m) return <p className="muted">Laddar…</p>;
   if (!ctx) return <p className="muted">Laddar…</p>;
 
-  if (finished || ctx.progress?.status === 'completed') {
+  if (finished || ctx.progress?.steps.converse === 'completed') {
     return (
       <div className="celebrate stack">
         <Jonathan mood="cheer" size={110} />
-        <h1>Modulen är klar! 🎉</h1>
+        <h1>Samtalet är klart! 🎉</h1>
         <p className="muted">Orden från ”{m.titleSv}” finns nu i din repetition.</p>
         <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
       </div>

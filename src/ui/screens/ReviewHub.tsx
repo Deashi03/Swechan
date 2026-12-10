@@ -12,7 +12,7 @@ import { ProgressBar } from '../components/Progress';
 import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 
-const DIM_SV: Record<string, string> = { meaning: 'betydelse', spelling: 'stavning', inflection: 'böjning' };
+const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
 export function ReviewHub() {
   const repo = getContent();
@@ -24,7 +24,7 @@ export function ReviewHub() {
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, load: await reviewLoad(), difficult: difficultItems(events, cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
+    return { day, load: await reviewLoad(), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
   }, []);
   if (!data) return <p className="muted">Laddar…</p>;
   const { day, load, difficult, pairs, pending, stats } = data;
@@ -66,24 +66,24 @@ export function ReviewHub() {
 
       <section>
         <div className="section-title">Svåra ord</div>
-        {difficult.length === 0 ? <p className="small muted">Inga svåra ord just nu. Ord som du ofta svarar fel på visas här, uppdelat på betydelse, stavning och böjning.</p> : (
+        {difficult.length === 0 ? <p className="small muted">Inga svåra ord just nu. Ord som du ofta svarar fel på visas här, med det du missade senast: betydelse, hörförståelse, stavning eller böjning.</p> : (
           <ul className="list card" style={{ padding: '0 16px' }}>
             {difficult.map((d) => {
               const ref = repo.getLex(d.senseId);
               if (!ref) return null;
               return (
-                <li key={`${d.senseId}|${d.dimension}`}>
+                <li key={d.senseId}>
                   <button className="list-item" onClick={() => dict.open({ senseId: d.senseId })}>
                     <span className="grow"><strong lang="sv">{ref.entry.lemma}</strong> <Ja text={ref.sense.ja} className="small ja-gloss" /></span>
-                    <span className="badge">{DIM_SV[d.dimension]}</span>
-                    <span className="xsmall muted">{d.failures}/{d.total} fel</span>
+                    {d.skill && <span className="badge">{SKILL_SV[d.skill]}</span>}
+                    <span className="xsmall muted">glömt {d.failures} av {d.total}</span>
                   </button>
                 </li>
               );
             })}
           </ul>
         )}
-        {difficult.length > 0 && <p className="xsmall faint">Svåra ord prioriteras automatiskt i kommande repetitioner – t.ex. fler stavningsövningar för ord du ofta stavar fel.</p>}
+        {difficult.length > 0 && <p className="xsmall faint">Svåra ord kommer tillbaka inom tre dagar tills du har klarat dem tre gånger i rad, och du ser ordkortet igen innan omprovet.</p>}
       </section>
 
       {pairs.length > 0 && (

@@ -15,13 +15,16 @@ import { completeExtraReview, completeRetryItem, completeReviewItem, ensureDaily
 import { fx } from '../../feedback/fx';
 import { endSessionFx, startSessionFx, useTally } from '../../feedback/sessionFx';
 import { generateExercise } from '../../learning/exercises/generate';
-import { IMAGE_TYPES, LISTEN_TYPES, type ExerciseResult, type ExerciseType } from '../../learning/exercises/types';
+import { type ExerciseResult, type ExerciseType } from '../../learning/exercises/types';
+import { hasInflectionExercise } from '../../learning/exercises/generate';
+import { dimensionOf, isProblem, pickExercise, retryExercise, skillOf } from '../../repetition/engine';
+import { WordIntro } from '../exercises/WordIntro';
 import { now } from '../../lib/clock';
 import { diffDays, toStudyDate } from '../../lib/date';
 import { hashString } from '../../lib/random';
 import { logRetryEvent, previewDue } from '../../repetition/reviewService';
 import { getDb } from '../../storage/db';
-import type { Dimension, ReviewCardRecord } from '../../storage/types';
+import type { ReviewCardRecord } from '../../storage/types';
 import { navigate } from '../app/router';
 import { useSettings } from '../app/hooks';
 import { Jonathan } from '../components/Jonathan';
@@ -34,24 +37,20 @@ import { SessionSummary } from '../session/SessionSummary';
 import { useNoListen } from '../session/listening';
 import { useSpeechReady } from '../session/useSpeechReady';
 
-const MEANING_TYPES: ExerciseType[] = ['meaning_choice', 'reverse_choice', 'context_choice', 'synonym_choice', ...LISTEN_TYPES];
-const MEANING_TYPES_WITH_PICTURE: ExerciseType[] = [...MEANING_TYPES, ...IMAGE_TYPES];
+/** Does the word have an inflection exercise (its card then also proves inflection)? */
+function inflectsOf(senseId: string): boolean {
+  const ref = getContent().getLex(senseId);
+  return !!ref && hasInflectionExercise(ref.entry);
+}
 
 /**
- * The exercise type for a review card, deterministic per card and day. 1.1 (the pedagogical review):
- * meaning cards climb a ladder by how well the word sits (FSRS stability in days): recognition while it
- * is weak, production and listening in the middle, sentences and nuance when it is strong. Within a step
- * the type still varies. Without a stability (tests, previews) every meaning type can come.
- * Listening types fall back to a reading exercise when there is no voice or "Kan inte lyssna nu" is on.
+ * The exercise type for a review (1.3, docs/REPETITION_PLAN_1.3.md 5.2): the engine picks the skill the
+ * word needs (one card per sense, the skills take turns) and a type for it, deterministic per card and
+ * day. A retry tests the same skill as the answer that failed: a misspelled word is written again.
  */
-export function exerciseTypeFor(cardIdValue: string, dimension: Dimension, date: string, hasPicture = false, stability?: number): ExerciseType {
-  if (dimension === 'spelling') return 'spelling';
-  if (dimension === 'inflection') return 'inflection';
-  const types = stability === undefined ? (hasPicture ? MEANING_TYPES_WITH_PICTURE : MEANING_TYPES)
-    : stability < 7 ? ['meaning_choice', 'listen_choice', ...(hasPicture ? ['image_choice' as const] : [])] as ExerciseType[]
-    : stability < 21 ? ['reverse_choice', 'context_choice', 'listen_choice', ...(hasPicture ? ['image_pick' as const] : [])] as ExerciseType[]
-    : ['context_choice', 'listen_sentence', 'synonym_choice', 'reverse_choice'] as ExerciseType[];
-  return types[hashString(cardIdValue + date) % types.length]!;
+export function exerciseTypeFor(card: ReviewCardRecord, date: string, retry: boolean, canListen = true): ExerciseType {
+  const hasPicture = !!quizImageFor(card.senseId);
+  return retry ? retryExercise(card, hasPicture) : pickExercise(card, date, { inflects: inflectsOf(card.senseId), hasPicture, canListen });
 }
 
 /** "i morgon", "om 4 dagar" – never hours for something that comes back another day (japanska appen 0.14). */
@@ -60,17 +59,20 @@ export function dueText(days: number): string {
 }
 
 /** What the answer box says about the next review of `card` after `result`. */
-export function describeReviewNext(card: Pick<ReviewCardRecord, 'sched' | 'due'>, result: ExerciseResult, at: Date, today: string, timeZone: string | null, retry: boolean): NextInfo {
+export function describeReviewNext(card: ReviewCardRecord, result: ExerciseResult, at: Date, today: string, timeZone: string | null, retry: boolean): NextInfo {
   if (retry) {
     const days = Math.max(1, diffDays(today, toStudyDate(new Date(card.due), timeZone)));
     return { text: dueText(days), why: result.outcome === 'failed' ? 'Omprov: övningen kommer igen tills du svarat rätt. Schemat ändras inte av omprov.' : 'Omprov: schemat ändras inte, bara ditt första svar räknas.' };
   }
-  const { due, rating } = previewDue(card, result, at);
+  const { due, rating } = previewDue(card, result, at, today, timeZone);
   const days = Math.max(1, diffDays(today, toStudyDate(new Date(due), timeZone)));
-  const why = result.outcome === 'failed' ? 'Du svarade fel, så ordet kommer snart igen. Övningen kommer också igen i slutet av passet, tills du svarat rätt.'
-    : result.outcome === 'retry' ? 'Det första svaret var fel, så ordet kommer snart igen, även om andra försöket blev rätt.'
+  const written = result.exerciseType === 'spelling' || result.exerciseType === 'inflection';
+  const why = result.outcome === 'failed' && written ? 'Du skrev fel, så ordet kommer igen i morgon. Du skriver det igen i slutet av passet, tills det blir rätt.'
+    : result.outcome === 'failed' ? 'Du svarade fel, så ordet kommer igen i morgon. Övningen kommer också igen i slutet av passet, tills du svarat rätt.'
+    : result.outcome === 'retry' ? 'Det första svaret var fel, så ordet kommer igen i morgon, även om andra försöket blev rätt.'
     : rating === 'hard' && result.hinted ? 'Med ledtråd räknas svaret som svårt, så ordet kommer snart igen.'
     : rating === 'hard' ? 'Svaret tog lite tid, så ordet kommer snart igen.'
+    : result.exerciseType === 'spelling' || result.exerciseType === 'inflection' ? undefined
     : days <= 2 ? 'Ordet är fortfarande nytt för dig, därför kommer det snart igen.'
     : undefined;
   return { text: dueText(days), why };
@@ -108,10 +110,20 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
   const senseIds = useMemo(() => (card ? [card.senseId] : null), [card]);
   const { ready: senseReady } = useSensesReady(senseIds);
   const seedFor = (id: string, d: string, s: number, retry: boolean) => hashString(id + d + (retry ? `r${s}` : ''));
+  // The type is fixed when a step starts: saving the answer updates the card (its last skill), and the
+  // exercise must not change under the answer box before the session moves on.
+  const typeCache = useRef(new Map<string, ExerciseType>());
+  const stepKey = `${currentId}-${step}`;
   const exercise = useMemo(() => {
     if (!card || !date || card.id !== currentId || !senseReady) return null;
-    return generateExercise(exerciseTypeFor(card.id, card.dimension, date, !!quizImageFor(card.senseId), card.sched.stability), card.senseId, { repo: getContent(), poolSenseIds: pool, seed: seedFor(card.id, date, step, inRetry), canListen });
-  }, [card, date, pool, currentId, senseReady, step, inRetry, canListen]);
+    let type = typeCache.current.get(stepKey);
+    if (!type) { type = exerciseTypeFor(card, date, inRetry, canListen); typeCache.current.set(stepKey, type); }
+    return generateExercise(type, card.senseId, { repo: getContent(), poolSenseIds: pool, seed: seedFor(card.id, date, step, inRetry), canListen });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [card?.id, date, pool, currentId, senseReady, step, inRetry, canListen, stepKey]);
+  // 1.3 (5.7): a problem word shows its word card before the retry.
+  const [seenCard, setSeenCard] = useState<string | null>(null);
+  const showCard = inRetry && !!card && card.id === currentId && isProblem(card) && seenCard !== stepKey;
 
   // Kvalitetsplanen A3: preload the visuals of every word in the session, and the next two cards'
   // exercises (with their picture options), so a card never waits for its picture.
@@ -138,7 +150,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
       for (const c of cards) {
         if (!c) continue;
         try {
-          const ex = generateExercise(exerciseTypeFor(c.id, c.dimension, date, !!quizImageFor(c.senseId), c.sched.stability), c.senseId, { repo: getContent(), poolSenseIds: pool, seed: hashString(c.id + date), canListen });
+          const ex = generateExercise(exerciseTypeFor(c, date, false, canListen), c.senseId, { repo: getContent(), poolSenseIds: pool, seed: hashString(c.id + date), canListen });
           preloadVisuals(exerciseSenseIds(ex));
         } catch { preloadVisuals([c.senseId]); }
       }
@@ -152,7 +164,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
   const answers = useMemo<AnswerSession>(() => ({
     canAgain: !inRetry,
     // 1.1: a third lapse (or more) – the answer box offers the whole word card.
-    relearn: !inRetry && !!card && card.sched.lapses >= 2,
+    relearn: !inRetry && !!card && card.sched.lapses >= 2 && !isProblem(card),
     describeNext: (r) => (card && date ? describeReviewNext(card, r, now(), date, settings.timeZone, inRetry) : null),
   }), [card, date, settings.timeZone, inRetry]);
 
@@ -160,8 +172,8 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
     if (!currentId || !date || busy) return;
     setBusy(true);
     try {
-      // The card's dimension decides which memory is updated, even if a fallback exercise type was shown.
-      const result = { ...r, dimension: card!.dimension };
+      // The type actually shown decides which skill is proven (a listening type may fall back to reading).
+      const result = { ...r, dimension: dimensionOf(skillOf(r.exerciseType)) };
       if (inRetry) stats.current.retries++;
       else { stats.current.answered++; if (r.outcome === 'first') stats.current.first++; }
       fx.whoosh();
@@ -198,12 +210,12 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
       <SessionSummary
         title={mode === 'daily' ? 'Dagens repetition är klar!' : 'Extra repetition klar!'}
         tiles={[
-          { value: ids.length, label: 'uppgifter' },
+          { value: ids.length, label: 'ord' },
           ...(s.answered ? [{ value: Math.round((s.first / s.answered) * 100), suffix: '%', label: 'rätt direkt' }] : []),
           { value: retries.length, label: 'omprov' },
           { value: tally.best, label: 'längsta svit' },
         ]}
-        note={<p className="muted">{ids.length} uppgifter genomförda.</p>}
+        note={<p className="muted">{ids.length} ord repeterade.</p>}
         doneLabel="Till startsidan"
         onDone={() => navigate({ name: 'home' })}
         actions={mode === 'extra' ? <button className="btn secondary block" onClick={() => planExtraReviews(10).then((n) => { stats.current = { answered: 0, first: 0, retries: 0 }; startSessionFx(); setExtra({ ids: n, index: 0, retries: [], rIndex: 0 }); })}>10 till</button> : undefined}
@@ -216,11 +228,12 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
         onExit={leave}
         exitLabel="Pausa"
         progress={(index + rIndex) / Math.max(1, ids.length + retries.length)}
-        stepKey={`${currentId}-${step}`}
+        stepKey={showCard ? `${stepKey}-card` : stepKey}
         listening={!!voice}
-        notice={inRetry ? <div className="frame-notice retry">Omprov – övningen kommer igen tills du svarat rätt</div> : undefined}
+        notice={inRetry ? <div className="frame-notice retry">{showCard ? 'Ett svårt ord – titta på ordkortet innan omprovet' : 'Omprov – övningen kommer igen tills du svarat rätt'}</div> : undefined}
       >
-        {exercise ? <ExerciseView key={`${currentId}-${step}`} exercise={exercise} onDone={onDone} />
+        {showCard ? <WordIntro key={`${stepKey}-card`} senseId={card!.senseId} compact={false} onNext={() => setSeenCard(stepKey)} />
+          : exercise ? <ExerciseView key={`${currentId}-${step}`} exercise={exercise} onDone={onDone} />
           : card && card.id === currentId && senseReady ? <div className="stack"><p className="muted">Det här ordet finns inte längre i innehållet och kan inte visas.</p><FrameFoot><button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button></FrameFoot></div>
           : <p className="muted">Laddar…</p>}
       </SessionFrame>
