@@ -14,6 +14,31 @@ import { useSettings } from '../app/hooks';
 import { href, navigate } from '../app/router';
 import { toast } from '../components/Toast';
 import { DevToolsPanel } from './DevTools';
+import { downloadEverything } from '../app/prefetch';
+
+/** 1.2: lessons and dictionary are loaded when needed; this downloads everything for offline use. */
+function OfflineDownload() {
+  const [progress, setProgress] = useState<{ done: number; total: number } | null>(null);
+  const [finished, setFinished] = useState(false);
+  const start = () => {
+    setFinished(false);
+    setProgress({ done: 0, total: 1 });
+    void downloadEverything((done, total) => setProgress({ done, total })).then(() => { setProgress(null); setFinished(true); });
+  };
+  return (
+    <section className="card stack-sm">
+      <h2>Offline</h2>
+      <p className="small muted">Moduler du har påbörjat och orden du repeterar sparas på enheten automatiskt. Vill du kunna öppna alla moduler och hela ordboken utan internet kan du ladda ner allt (cirka 40 MB). Det tar några minuter.</p>
+      {progress ? (
+        <div className="stack-sm" role="status">
+          <div className="progress"><span style={{ width: `${Math.round((progress.done / progress.total) * 100)}%` }} /></div>
+          <span className="xsmall muted">Laddar ner … {Math.round((progress.done / progress.total) * 100)} %</span>
+        </div>
+      ) : <button className="btn secondary block" onClick={start}>Ladda ner allt för offline</button>}
+      {finished && <p className="small" role="status">Allt är nedladdat.</p>}
+    </section>
+  );
+}
 
 function SoundSettings() {
   const s = useSettings();
@@ -145,6 +170,8 @@ export function SettingsScreen() {
           {!persisted && <button className="btn ghost small" onClick={async () => setPersisted(await requestPersistentStorage())}>Begär skydd</button>}
         </div>
       </section>
+
+      <OfflineDownload />
 
       <DevToolsPanel />
 

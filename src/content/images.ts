@@ -59,7 +59,8 @@ export const WordImageSchema = z.discriminatedUnion('kind', [
 export const WordImageFileSchema = z.object({ _comment: z.string().optional(), images: z.array(WordImageSchema) });
 export type WordImage = z.infer<typeof WordImageSchema>;
 
-const parsed = WordImageFileSchema.parse(raw);
+// 1.2: validated in tests and CI; the production build trusts the generated file (no Zod pass at start).
+const parsed = import.meta.env.PROD ? (raw as unknown as z.infer<typeof WordImageFileSchema>) : WordImageFileSchema.parse(raw);
 const bySense = new Map<string, WordImage>(parsed.images.map((i) => [i.senseId, i]));
 
 export function allWordImages(): readonly WordImage[] { return parsed.images; }
