@@ -35,6 +35,7 @@ describe('en och ett', () => {
     expect(canChooseGender(lexOf('kök')!)).toBe(true);
     const verb = repo.entries.find((e) => e.inflection.kind === 'verb')!;
     expect(articleFor(verb)).toBeNull();
+    expect(spokenLemma(verb)).toBe(`att ${verb.lemma}`);
     expect(canChooseGender(verb)).toBe(false);
   });
 });

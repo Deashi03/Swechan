@@ -16,8 +16,9 @@ export function articleFor(entry: EntryLike): 'en' | 'ett' | null {
   return infl.gender;
 }
 
-/** The text read aloud for a word: nouns with their article. */
+/** The text read aloud for a word: nouns with their article, verbs with "att" (1.2). */
 export function spokenLemma(entry: EntryLike): string {
+  if (entry.inflection.kind === 'verb') return /^att\s/i.test(entry.lemma) ? entry.lemma : `att ${entry.lemma}`; // 1.2: "att springa"
   const a = articleFor(entry);
   return a ? `${a} ${entry.lemma}` : entry.lemma;
 }
