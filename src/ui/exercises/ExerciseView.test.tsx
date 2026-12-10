@@ -143,7 +143,9 @@ describe('Japanese about the word is large and dark (0.15)', () => {
     render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
     const right = ex.options[ex.correctIndex]!;
     fireEvent.click(screen.getByText(right.label));
-    if (ex.explanation?.lang === 'ja') expect(document.querySelector('.ja-word')).not.toBeNull();
+    // 1.3.1: after a right answer the box is short (no example); the word's Japanese gloss is still shown
+    expect(document.querySelector('.answer-word .ja-gloss')).not.toBeNull();
+    expect(document.querySelector('.answer-example')).toBeNull();
   });
 });
 

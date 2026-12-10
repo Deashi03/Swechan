@@ -16,7 +16,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { learnConfig } from '../../config/appConfig';
 import { emit } from '../../feedback/events';
-import { burst } from '../../feedback/fx';
 import { getTally, restoreTally, type Tally } from '../../feedback/sessionFx';
 import { acceptedKey, addAcceptedAnswer, getAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { getSpeech } from '../../audio/speech';
@@ -127,7 +126,6 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
     firstMs.current ??= clock() - shownAt.current;
     if (i === ex.correctIndex) {
       setState('correct');
-      burst(optRefs.current[i]);
       emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: wrong.length === 0 });
       return;
     }
@@ -156,12 +154,8 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  // After the answer the box rises from the foot and the middle shrinks; keep the right option in view.
-  useEffect(() => {
-    if (state === 'answering') return;
-    const t = setTimeout(() => optRefs.current[ex.correctIndex]?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' }), 120);
-    return () => clearTimeout(t);
-  }, [state, ex.correctIndex]);
+  // 1.3.1: nothing scrolls after an answer – the answer box lies over the foot of the screen and names
+  // the right word, so the picture and the question stay where they were.
 
   const pictures = ex.options.some((o) => o.image);
   const wordCard = ex.promptLang === 'sv' && (ex.type === 'meaning_choice');
@@ -175,7 +169,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
       <div className="ex-prompt">
         {ex.listen && <ListenPrompt text={ex.listen} onReady={() => setOptionsReady(true)} />}
-        {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={200} mode={pictureMode(ex.type)} /></div>}
+        {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={180} mode={pictureMode(ex.type)} /></div>}
         {ex.prompt && (ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
           : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' ? 'prompt-word fit-word' : 'prompt-sentence'} {...fitWord(ex.prompt)} /></div>)}
@@ -281,7 +275,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
   const submit = () => {
     if (state !== 'answering' || !value.trim()) return;
     const r = checkTypedAnswer(value, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms);
-    if (r.correct) { setAttempts((a) => a + 1); end('correct'); burst(input.current); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
+    if (r.correct) { setAttempts((a) => a + 1); end('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
     wrongAnswers.current.push(value.trim());
     setWrongOnce(true);

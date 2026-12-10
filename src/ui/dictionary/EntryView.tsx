@@ -9,6 +9,9 @@ import { posSv } from '../../learning/exercises/generate';
 import { knowledgeLevel } from '../../learning/knowledge';
 import { queueForLearning, toggleSaved } from '../../modules/savedWords';
 import { getDb } from '../../storage/db';
+import { getSettings } from '../../storage/settings';
+import { devConfig } from '../../config/appConfig';
+import { describeCard } from '../../dev/devTools';
 import { href } from '../app/router';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -30,7 +33,7 @@ function SenseStatus({ senseId }: { senseId: string }) {
       db.reviewEvents.where('senseId').equals(senseId).toArray(),
       db.savedWords.get(senseId),
     ]);
-    return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved };
+    return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, card: cards[0], timeZone: (await getSettings()).timeZone };
   }, [senseId]);
   if (!data) return null;
   return (
@@ -45,6 +48,7 @@ function SenseStatus({ senseId }: { senseId: string }) {
         </button>
       )}
       {!data.inPool && data.saved?.queuedForLearning && <span className="badge">I kön för inlärning</span>}
+      {devConfig.toolsEnabled && data.card && <div className="xsmall muted" style={{ flexBasis: '100%' }} data-testid="dev-card">Utvecklare: {describeCard(data.card, data.timeZone)}</div>}
     </div>
   );
 }

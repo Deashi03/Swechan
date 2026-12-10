@@ -127,6 +127,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
   const part = parts[step];
   return (
     <div className="intro">
+      <div className="intro-head">
       <div className="intro-top">
         <span className="intro-tag">Nytt ord · <Ja text="{新|あたら}しい{言葉|ことば}" className="xsmall" /></span>
         {parts.length > 1 && (
@@ -147,6 +148,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
         <Ja text={sense.ja} className="prompt-ja" as="div" />
         {entry.senses.length > 1 && sense.labelSv && <div className="xsmall muted">Betydelse {entry.senses.findIndex((x) => x.id === senseId) + 1} av {entry.senses.length}: {sense.labelSv}</div>}
         <PronunciationButton word={entry.lemma} />
+      </div>
       </div>
       {part && (
         <section className="intro-part card" key={part.key} aria-label={part.label}>

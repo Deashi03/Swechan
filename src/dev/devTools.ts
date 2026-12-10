@@ -6,9 +6,16 @@
 import { APP_VERSION, devConfig } from '../config/appConfig';
 import { getContent } from '../content/repository';
 import { dimensionsForWord } from '../learning/learnPlan';
-import { addDays } from '../lib/date';
+import { addDays, toStudyDate } from '../lib/date';
+import { createRng, hashString } from '../lib/random';
+import { dimensionOf, isProblem, pickExercise, skillOf } from '../repetition/engine';
+import { isDue } from '../repetition/selection';
+import { hasInflectionExercise } from '../learning/exercises/generate';
+import type { ExerciseResult } from '../learning/exercises/types';
+import { getSettings } from '../storage/settings';
+import type { Rating, ReviewCardRecord } from '../storage/types';
 import { now, setClockOffsetDays, todayStudyDate } from '../lib/clock';
-import { addWordsToReview } from '../repetition/reviewService';
+import { addWordsToReview, reviewedCard } from '../repetition/reviewService';
 import { getDb, getMeta, setMeta, USER_TABLES } from '../storage/db';
 import { exportBackup } from '../storage/backup';
 
@@ -119,4 +126,85 @@ export async function completeTodaysReviewInstantly(): Promise<void> {
   await db.dailySessions.put({ ...rec, reviewIndex: rec.reviewPlan.length, reviewCompletedAt: now().getTime() });
   // re-run day completion check through a no-op module registration if a module is already done
   if (rec.modulesCompleted[0]) await registerModuleCompletion(rec.modulesCompleted[0], now());
+}
+
+/**
+ * 1.3.1: "Simulera studier" – fills the review pool with a realistic history so that the repetition
+ * engine can be tested right away: over the last `days` simulated days a module is learned every
+ * `moduleEvery` days (in recommended order, marked as completed) and the due cards are reviewed each
+ * day with answers that are right with probability `accuracy` (writing a little less often). The answers
+ * go through the app's own rules (`reviewedCard`) and are logged like real reviews, so cards end up with
+ * different skills, intervals and problem words, and today's review has due words. Streak and daily
+ * sessions of past days are not touched.
+ */
+export async function simulateStudyHistory(opts: { days?: number; moduleEvery?: number; accuracy?: number; seed?: number } = {}): Promise<{ modules: number; cards: number; reviews: number; dueToday: number }> {
+  const days = opts.days ?? 14;
+  const moduleEvery = opts.moduleEvery ?? 2;
+  const accuracy = opts.accuracy ?? 0.85;
+  const rng = createRng(opts.seed ?? hashString(String(now().getTime())));
+  const repo = getContent();
+  const db = getDb();
+  const { timeZone, dailyReviewCount } = await getSettings();
+  const done = new Set((await db.moduleProgress.toArray()).map((p) => p.moduleId));
+  const queue = [...repo.modules].sort((a, b) => a.recommendedOrder - b.recommendedOrder).filter((m) => !done.has(m.id));
+  const inflects = (senseId: string) => { const ref = repo.getLex(senseId); return !!ref && hasInflectionExercise(ref.entry); };
+  let modules = 0;
+  let reviews = 0;
+  for (let d = days; d >= 1; d--) {
+    const at = new Date(now().getTime() - d * DAY_MS);
+    const today = toStudyDate(at, timeZone);
+    const due = (await db.cards.where('due').below(at.getTime() + 2 * DAY_MS).toArray())
+      .filter((c) => c.createdDate < today && isDue(c, today, timeZone) && repo.hasSense(c.senseId))
+      .sort((a, b) => a.due - b.due)
+      .slice(0, dailyReviewCount);
+    for (const card of due) {
+      const type = pickExercise(card, today, { inflects: inflects(card.senseId), hasPicture: false });
+      const right = rng() < accuracy * (type === 'spelling' || type === 'inflection' ? 0.9 : 1);
+      const result: ExerciseResult = { senseId: card.senseId, dimension: 'meaning', exerciseType: type, outcome: right ? 'first' : 'failed', attempts: right ? 1 : 2, ms: 4000 };
+      const r = reviewedCard(card, result, at, today, timeZone);
+      await db.transaction('rw', db.cards, db.reviewEvents, async () => {
+        await db.cards.put(r.card);
+        await db.reviewEvents.add({
+          senseId: card.senseId, dimension: dimensionOf(skillOf(type)), exerciseType: type, phase: 'review', correct: right, attempts: result.attempts,
+          at: at.getTime(), date: today, skill: skillOf(type), ms: 4000, ...r.measure, cardId: card.id, rating: r.rating, nextDue: r.card.due,
+        });
+      });
+      reviews++;
+    }
+    if ((days - d) % moduleEvery === 0 && queue.length) {
+      const m = queue.shift()!;
+      const words = m.words.filter((w) => dimensionsForWord(w, repo).length).map((w) => {
+        const u = rng();
+        return { senseId: w.senseId, track: w.active ? 'active' as const : 'passive' as const, rating: (u < 0.7 ? 'good' : u < 0.9 ? 'hard' : 'again') as Rating };
+      });
+      await addWordsToReview(words, 'module', at, today, timeZone);
+      await db.moduleProgress.put({
+        moduleId: m.id, contentVersion: m.contentVersion, status: 'completed', startedAt: at.getTime(), completedAt: at.getTime(), completedDate: today,
+        steps: { learn: 'completed', read: 'completed', converse: 'not_started' },
+      });
+      modules++;
+    }
+  }
+  await recreateTodaysReview();
+  const realToday = await todayStudyDate();
+  const dueToday = (await db.cards.where('due').below(now().getTime() + 2 * DAY_MS).toArray()).filter((c) => c.createdDate < realToday && isDue(c, realToday, timeZone)).length;
+  return { modules, cards: await db.cards.count(), reviews, dueToday };
+}
+
+const DAY_MS = 86_400_000;
+
+/** 1.3.1: one card's state, for the dictionary's developer row. */
+export function describeCard(c: ReviewCardRecord, timeZone: string | null): string {
+  const skills = (['text', 'listen', 'write', 'inflect'] as const).map((s) => {
+    const e = c.skills?.[s];
+    return e ? `${s} ${e.ok ? toStudyDate(new Date(e.ok), timeZone) : '–'}${e.miss ? `/fel ${toStudyDate(new Date(e.miss), timeZone)}` : ''}` : null;
+  }).filter(Boolean).join(', ');
+  return [
+    `${c.track === 'active' ? 'aktivt' : 'passivt'} kort, skapat ${c.createdDate}`,
+    `förfaller ${toStudyDate(new Date(c.due), timeZone)}`,
+    `stabilitet ${c.sched.stability.toFixed(1)} d, svårighet ${c.sched.difficulty.toFixed(1)}, glömt ${c.sched.lapses} ggr`,
+    `${c.reviews} repetitioner, senaste betyg: ${c.recent.join(' ') || '–'}`,
+    `bevisat: ${skills || 'inget ännu'}`,
+    isProblem(c) ? 'svårt ord (S4)' : '',
+  ].filter(Boolean).join(' · ');
 }
