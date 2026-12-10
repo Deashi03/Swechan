@@ -11,7 +11,6 @@
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { devConfig } from '../../config/appConfig';
-import { subscribe } from '../../feedback/events';
 import { fx } from '../../feedback/fx';
 import { clearToast, useTally } from '../../feedback/sessionFx';
 import { updateSettings } from '../../storage/settings';
@@ -88,15 +87,6 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   const tally = useTally();
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
-  // A wrong answer nudges the whole middle sideways once (japanska appen).
-  const [nudge, setNudge] = useState(0);
-  useEffect(() => subscribe((e) => { if (e.type === 'answer_incorrect') setNudge((n) => n + 1); }), []);
-  useEffect(() => {
-    if (!nudge) return;
-    const t = setTimeout(() => setNudge(0), 420);
-    return () => clearTimeout(t);
-  }, [nudge]);
-
   return (
     <InFrame.Provider value={true}>
       <FootContext.Provider value={foot}>
@@ -116,10 +106,10 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
           </header>
           {tally.toast && (
             <div className={`combo-toast${tally.toast.level ? ` milestone l${Math.min(tally.toast.level, 6)}` : ''}`} key={tally.toast.id} onAnimationEnd={clearToast} role="status">
-              <Icon name="flame" size={26} /> {tally.toast.n} i rad!
+              <Icon name="flame" size={16} /> {tally.toast.n} i rad!
             </div>
           )}
-          <div className={`frame-body${nudge ? ' nudge' : ''}`} ref={body}>
+          <div className="frame-body" ref={body}>
             {notice}
             {children}
           </div>

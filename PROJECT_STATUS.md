@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.3.0 (2026-12-10) · **Senast uppdaterad:** 2026-12-10 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.3.1 (2026-12-10) · **Senast uppdaterad:** 2026-12-10 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -14,6 +14,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - **1.1 (2026-12-10):** böjningsvy i stället för de långa grammatikrutorna, en/ett läses upp med substantiven, ny övning "en eller ett" (fyra ord), Ångra och "Jag hade rätt" (sparade godkända svar), skärpt repetition (andra försöket = glömt, Easy bara för skrivna svar, äldst först vid skuld, stavning klarar betydelsen, svårighetsstege, "Lär om ordet") och statistik över rätt på första försöket. Se `changelog/2026-12-10-1.1-bojning-och-pedagogik.md`.
   - **1.2 (2026-12-10):** prestanda. Ordboken öppnas och stängs på en bråkdel av en sekund (tidigare upp till 29 s), appen laddar bara det som behövs efter starten (minne 270 → 103 MB), sökindexet byggs i bakgrunden, "Ladda ner allt för offline" i Inställningar, "att" framför verb och upp till 75 repetitioner per dag. Mät med `npm run perf:app`. Se `changelog/2026-12-10-1.2-prestanda.md` och `docs/PERF_PLAN_1.2.md`.
   - **1.3 (2026-12-10):** den nya repetitionsmotorn (`docs/REPETITION_PLAN_1.3.md`, E0–E3): ett kort per ord där färdigheterna turas om, stavfel skrivs om tills de är rätt, schemaregler S1–S4, bara förfallna kort (golv 10), dagen räknas efter ord + läsning, ord som redan finns prövas först, mätpunkter i varje svar och en simulator (`npm run sim:repetition`). Dexie-version 3. Se `changelog/2026-12-10-1.3-repetitionsmotorn.md`.
+  - **1.3.1 (2026-12-10):** lugnare övningar (svarsrutan lägger sig över i stället för att flytta frågan, inga studs- och gnisteffekter, ordkortets bild står still) och utvecklarverktyget "Simulera studier" på skärmen Repetition. Se `changelog/2026-12-10-1.3.1-lugnare-ovningar.md`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.
 - **Innehåll:** 2 021 publicerade moduler: **hela katalogen** (R01–R08; 2 016 katalogposter och fem ursprungliga moduler). Det sista överämnet, *Naturupplevelser & reseliv* (R08-A06), kom i 0.66. *Teknik & digital värld* (R07), hela *Kultur & fritid* (R08), och alla 36 överämnen i R01–R06 som lyfts i B6 är producerade enligt standard 2. Katalogen har 2 016 moduler i 344 kategorier, och ingen är längre bara planerad. B6 pågår parallellt i flera trådar (se Nästa steg).
 - **Bilder:** cirka 20 700 ordbilder (0.66: 275 nya, 106 rörliga; 0.65: 379 nya, 113 rörliga; 0.64: 420 nya, 166 rörliga; 0.63: 304 nya, 60 rörliga; 0.62: 447 nya; B5: 100 handritade). Inga modulord saknar bild (B5 klar 2026-11-26). Symbol- och adjektivbilder har klarat ett oberoende blindtest.

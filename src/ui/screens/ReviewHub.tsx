@@ -8,6 +8,7 @@ import { getDb } from '../../storage/db';
 import { sessionConfig } from '../../config/appConfig';
 import { navigate } from '../app/router';
 import { Ja } from '../components/Ja';
+import { DevReviewTools } from './DevTools';
 import { ProgressBar } from '../components/Progress';
 import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
@@ -109,9 +110,10 @@ export function ReviewHub() {
         <div className="card small stack-sm">
           <div>Genomförda repetitionsuppgifter: <strong>{stats.reviewsDone}</strong></div>
           <div>Förstådda ord: <strong>{stats.levels.understood}</strong> · Aktivt behärskade: <strong>{stats.levels.active}</strong> · Långsiktigt befästa: <strong>{stats.levels.consolidated}</strong></div>
-          <div className="muted xsmall">Dagligt mål: {day.reviewTarget || '—'} av max {sessionConfig.maxDailyReviewCount}. Ändra i inställningarna.</div>
+          <div className="muted xsmall">I dag: {day.reviewTarget || '—'} ord (bara de som ska repeteras, högst {sessionConfig.maxDailyReviewCount}). Ändra taket i inställningarna.</div>
         </div>
       </section>
+      <DevReviewTools />
     </div>
   );
 }

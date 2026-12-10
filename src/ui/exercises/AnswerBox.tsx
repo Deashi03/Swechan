@@ -2,8 +2,9 @@
  * Svarsrutan (1.0, etapp 4). Samma innehåll i samma ordning efter varje svar: bock eller kryss
  * som ritas och en kort rubrik; ordet på svenska med högtalare och den japanska betydelsen; en
  * exempelmening med översättning; vid fel vad man valde och vad det betyder; när ordet kommer
- * igen och varför; Fortsätt, och efter fel även "Öppna i ordboken". Rutan ligger i ramens fot och
- * trycker ihop mitten i stället för att lägga sig ovanpå svaren.
+ * igen och varför; Fortsätt, och efter fel även "Öppna i ordboken". 1.3.1: rutan lägger sig över
+ * skärmens nederkant (inget i mitten flyttar sig), och efter ett rätt svar är den kort: rubrik, ordet
+ * och Fortsätt. Exempelmeningen visas efter fel, när den behövs.
  */
 import { spokenLemma } from '../../content/genus';
 import { InflectionTable } from '../components/InflectionTable';
@@ -110,7 +111,7 @@ export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, o
         {typed?.frame && <div className="small" lang="sv">{typed.frame[0]}<strong>{typed.accepted[0]}</strong>{typed.frame[1]}</div>}
         {!ok && confused && <div className="answer-confusion small">Du valde <strong lang="sv">{confused.lemma}</strong>, som betyder <Ja text={confused.ja} className="ja-gloss" />.</div>}
         {explanation && <div className="small"><LangText text={explanation.text} lang={explanation.lang} jaClassName="ja-word" /></div>}
-        {example && (
+        {example && !ok && (
           <div className="answer-example">
             <div className="grow" style={{ minWidth: 0 }}>
               <div lang="sv">{example.sv}</div>
