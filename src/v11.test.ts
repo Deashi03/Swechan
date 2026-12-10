@@ -145,3 +145,14 @@ describe('statistik: rätt på första försöket', () => {
     expect(r[2]).toEqual({ dimension: 'spelling', answers: 1, first: 1 });
   });
 });
+
+describe('1.2: dagens repetition', () => {
+  beforeEach(() => setupTestEnv());
+  it('kan ställas upp till 75 men inte högre', async () => {
+    const { updateSettings, getSettings } = await import('./storage/settings');
+    await updateSettings({ dailyReviewCount: 75 });
+    expect((await getSettings()).dailyReviewCount).toBe(75);
+    await updateSettings({ dailyReviewCount: 80 });
+    expect((await getSettings()).dailyReviewCount).toBe(75);
+  });
+});

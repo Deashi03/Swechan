@@ -134,7 +134,10 @@ npm run perf                # övningsflödet (svar → återkoppling, Fortsätt
 - Inga nya beroenden utan motivering (ingen virtualiseringsbiblioteket behövs; en egen fönsterkomponent på ~60 rader räcker).
 - Kör `npm run typecheck && npm test` före varje commit, `npm run build && npm run e2e` efter UI-ändringar, och `npm run perf:app` efter varje etapp. Uppdatera `docs/perf-app.md` och tabellen i avsnitt 1 med före/efter.
 - Dokumentera besluten som ADR i `ARCHITECTURE.md` (förladdning, ordbokslista, sökindex, validering i produktion).
-- Version 1.2.0 och en ny fil i `changelog/` när allt är klart. "att" framför verb (`spokenLemma`) är redan gjort på grenen och ska med i 1.2.
+- Version 1.2.0 och en ny fil i `changelog/` när allt är klart. Redan gjort på grenen och ska med i 1.2:
+  - "att" framför verb (`spokenLemma`, produktägaren 2026-12-10). Nivåtestet ska **inte** ha Ångra.
+  - Dagens repetition kan ställas upp till **max 75** (`sessionConfig.maxDailyReviewCount` 60 → 75, produktägaren 2026-12-10). Standardvärdet 25 står kvar. Kontrollera att inställningsskärmen och ReviewHub visar 75, och lägg till ett test för gränsen i `settings`.
+  - Pedagogiktrådens övriga punkter (Again vid fel första försök, en/ett) finns redan i 1.1. Diktamen, bygg meningen och personliga FSRS-parametrar är inte beställda.
 
 ## 6. Profilera en enskild händelse
 

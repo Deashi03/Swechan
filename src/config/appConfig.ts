@@ -27,10 +27,10 @@ export const streakConfig = {
 export type StreakConfig = { initialFreezes: number; maxFreezes: number; earnFreezeEveryCompletedDays: number };
 
 export const sessionConfig = {
-  /** Default number of review tasks in the daily session (user-adjustable 20–25+). */
+  /** Default number of review tasks in the daily session (user-adjustable 10–75, 1.2). */
   defaultDailyReviewCount: 25,
   minDailyReviewCount: 10,
-  maxDailyReviewCount: 60,
+  maxDailyReviewCount: 75,
   /** Review debt (due cards not covered by today's session) above which we suggest adjusting pace. */
   debtWarningThreshold: 40,
   /**
