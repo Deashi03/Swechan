@@ -70,3 +70,6 @@ export function useTally(): Tally {
 }
 
 export const getTally = () => tally;
+
+/** Ångra (1.1): the combo goes back to what it was before the undone answer. */
+export function restoreTally(t: Tally): void { set(t); }

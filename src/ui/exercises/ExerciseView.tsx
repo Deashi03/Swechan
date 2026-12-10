@@ -17,9 +17,11 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { learnConfig } from '../../config/appConfig';
 import { emit } from '../../feedback/events';
 import { burst } from '../../feedback/fx';
+import { getTally, restoreTally, type Tally } from '../../feedback/sessionFx';
+import { acceptedKey, addAcceptedAnswer, getAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { getSpeech } from '../../audio/speech';
 import { checkTypedAnswer, type NearMiss } from '../../learning/answerCheck';
-import { isChoice, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
+import { isChoice, isGender, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
 import { useSettings } from '../app/hooks';
 import { Ja, LangText } from '../components/Ja';
 import { fitWord } from '../components/fitWord';
@@ -28,14 +30,24 @@ import { WordImage } from '../components/WordImage';
 import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
 import { FrameFoot } from '../session/SessionFrame';
 import { AnswerBox } from './AnswerBox';
+import { GenderView } from './GenderView';
 import { MatchView } from './MatchView';
 import { pictureMode } from './pictureMode';
 
 type Props = { exercise: ExerciseInstance; onDone: (r: ExerciseResult) => void };
+type ViewProps<E> = { ex: E; onDone: (r: ExerciseResult) => void; onUndo: () => void };
 
+/**
+ * Ångra (1.1, japanska appen): an answer is only saved when Fortsätt is pressed, so undoing it shows the
+ * same question again from the start and puts the combo back. Nothing in the schedule has changed yet.
+ */
 export function ExerciseView({ exercise, onDone }: Props) {
+  const [round, setRound] = useState(0);
+  const tallyAtStart = useRef(getTally());
+  const onUndo = () => { restoreTally(tallyAtStart.current); setRound((r) => r + 1); };
   if (isMatch(exercise)) return <MatchView ex={exercise} onDone={onDone} />;
-  return isChoice(exercise) ? <ChoiceView ex={exercise} onDone={onDone} /> : <TypedView ex={exercise} onDone={onDone} />;
+  if (isGender(exercise)) return <GenderView ex={exercise} onDone={onDone} />;
+  return isChoice(exercise) ? <ChoiceView key={round} ex={exercise} onDone={onDone} onUndo={onUndo} /> : <TypedView key={round} ex={exercise} onDone={onDone} onUndo={onUndo} tallyAtStart={tallyAtStart.current} />;
 }
 
 export function Instruction({ sv, ja }: { sv: string; ja: string }) {
@@ -83,7 +95,7 @@ function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) 
   );
 }
 
-function ChoiceView({ ex, onDone }: { ex: ChoiceExercise; onDone: (r: ExerciseResult) => void }) {
+function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
   const [wrong, setWrong] = useState<number[]>([]);
   const [state, setState] = useState<'answering' | 'correct' | 'revealed'>('answering');
   const [showHint, setShowHint] = useState(false);
@@ -215,6 +227,7 @@ function ChoiceView({ ex, onDone }: { ex: ChoiceExercise; onDone: (r: ExerciseRe
             chosen={wrong.length ? ex.options[wrong[0]!] : undefined}
             onContinue={() => finish(false)}
             onAgain={() => finish(true)}
+            onUndo={onUndo}
           />
         )}
       </FrameFoot>
@@ -231,14 +244,19 @@ const NEAR_MISS_MSG: Record<Exclude<NearMiss, null>, { sv: string; ja: string }>
 
 let formSeq = 0;
 
-function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResult) => void }) {
+function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise> & { tallyAtStart: Tally }) {
   const [value, setValue] = useState('');
   const [attempts, setAttempts] = useState(0);
   const [state, setState] = useState<'answering' | 'correct' | 'revealed'>('answering');
   const [near, setNear] = useState<NearMiss>(null);
   const [wrongOnce, setWrongOnce] = useState(false);
   const [showHint, setShowHint] = useState(false);
+  /** "Jag hade rätt" (1.1): the answer the learner stands by, saved as accepted for this word and form. */
+  const [learned, setLearned] = useState<string | null>(null);
+  /** The submitted wrong answers, in order; "Jag hade rätt" turns the last one into a right answer. */
+  const wrongAnswers = useRef<string[]>([]);
   const input = useRef<HTMLInputElement>(null);
+  const key = acceptedKey(ex.type, ex.senseId, ex.accepted[0] ?? '');
   const doneRef = useRef(false);
   const [formId] = useState(() => `typed-${++formSeq}`);
 
@@ -262,15 +280,33 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
 
   const submit = () => {
     if (state !== 'answering' || !value.trim()) return;
-    const r = checkTypedAnswer(value, ex.accepted, ex.otherForms);
+    const r = checkTypedAnswer(value, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms);
     if (r.correct) { setAttempts((a) => a + 1); end('correct'); burst(input.current); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
+    wrongAnswers.current.push(value.trim());
     setWrongOnce(true);
     emit({ type: 'answer_incorrect', senseId: ex.senseId });
     const used = r.nearMiss === 'other-form' ? attempts : attempts + 1; // right word, wrong form: free retry
     setAttempts(used);
     if (used >= learnConfig.maxAttempts) end('revealed');
     else input.current?.select();
+  };
+
+  /** "Jag hade rätt": the last wrong answer meant the same thing. It counts as right (on the first try if it
+   * was the first answer) and is accepted directly next time. Only offered after a typed answer. */
+  const overrideCorrect = () => {
+    const answer = wrongAnswers.current[wrongAnswers.current.length - 1];
+    if (!answer) return;
+    const first = wrongAnswers.current.length === 1;
+    restoreTally(tallyAtStart);
+    void addAcceptedAnswer(key, answer);
+    setLearned(answer);
+    setValue(answer);
+    setWrongOnce(!first);
+    setAttempts(wrongAnswers.current.length);
+    setNear(null);
+    end('correct');
+    emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: first });
   };
 
   const giveUp = () => { setAttempts((a) => Math.max(1, a)); end('revealed'); emit({ type: 'answer_incorrect', senseId: ex.senseId }); };
@@ -322,17 +358,20 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
           </div>
         )}
       </form>
+      {/* 1.1: the hint sits right under the text field, not in the foot: with the iPhone keyboard up the
+          foot grew and pushed the field out of view. */}
+      {state === 'answering' && wrongOnce && (
+        <RetryNote>
+          <strong>{near ? NEAR_MISS_MSG[near].sv : 'Inte riktigt – försök igen!'}</strong>
+          <Ja text={near ? NEAR_MISS_MSG[near].ja : 'もう{一度|いちど}！'} className="small" as="div" />
+          <div className="small">Ledtråd: {ex.hint}</div>
+          <div><button type="button" className="btn ghost small" style={{ paddingLeft: 0 }} onPointerDown={(e) => e.preventDefault()} onClick={overrideCorrect}>Jag hade rätt</button></div>
+        </RetryNote>
+      )}
+      {state === 'answering' && !wrongOnce && showHint && (
+        <RetryNote><div className="small">Ledtråd: {ex.hint}</div></RetryNote>
+      )}
       <FrameFoot>
-        {state === 'answering' && wrongOnce && (
-          <RetryNote>
-            <strong>{near ? NEAR_MISS_MSG[near].sv : 'Inte riktigt – försök igen!'}</strong>
-            <Ja text={near ? NEAR_MISS_MSG[near].ja : 'もう{一度|いちど}！'} className="small" as="div" />
-            <div className="small">Ledtråd: {ex.hint}</div>
-          </RetryNote>
-        )}
-        {state === 'answering' && !wrongOnce && showHint && (
-          <RetryNote><div className="small">Ledtråd: {ex.hint}</div></RetryNote>
-        )}
         {state === 'answering' && (
           <div className="row typed-actions">
             {!wrongOnce && !showHint && <button type="button" className="btn ghost small" onPointerDown={(e) => e.preventDefault()} onClick={() => setShowHint(true)}>Ledtråd</button>}
@@ -341,7 +380,8 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
           </div>
         )}
         {state !== 'answering' && (
-          <AnswerBox ok={state === 'correct'} result={result()} exercise={ex} onContinue={() => finish(false)} onAgain={() => finish(true)} />
+          <AnswerBox ok={state === 'correct'} result={result()} exercise={ex} onContinue={() => finish(false)} onAgain={() => finish(true)}
+            onUndo={onUndo} onOverride={wrongAnswers.current.length ? overrideCorrect : undefined} learned={learned} />
         )}
       </FrameFoot>
     </div>

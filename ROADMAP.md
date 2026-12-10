@@ -226,6 +226,10 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 - Rapportens elva etapper i en uppdatering: ljud och animationer, ny övningsram i tre zoner, svarsruta med exempel och schema, ordkort i delar, fråga direkt, lyssningsövningar med eget uttal, dra ord till betydelse, betyg från svarstid, omprov tills rätt och dygnsgräns 04:00.
 - Kvar: "Studera inte det här ordet" (väntar på produktägarens beslut) och test på riktig iPhone.
 
+## v1.1 – Böjningsvy, en/ett och skärpt repetition (klar)
+- Böjningsvy i stället för grammatikrutor, en/ett i uppläsningen, övningen "en eller ett", Ångra och "Jag hade rätt".
+- Fables förslag 1–5, 7 och 8: strängare betyg, Easy bara för skrivna svar, äldst först vid skuld, stavning klarar betydelsen, svårighetsstege, "Lär om ordet" och statistik över rätt på första försöket.
+
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.
 - Ett befintligt överämne fylls på med visualiseringar (Vardag & hem först).

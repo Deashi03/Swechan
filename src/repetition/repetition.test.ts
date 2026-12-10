@@ -130,10 +130,10 @@ describe('selection (pure)', () => {
     const cards = [mk('a', 'meaning', -1), mk('b', 'meaning', 4), mk('c', 'meaning', 9)];
     expect(selectReviewCards({ ...base, cards, limit: 3 }).cardIds.length).toBe(3);
   });
-  it('boosts difficult cards', () => {
-    const cards = [mk('a', 'meaning', -1), mk('b', 'meaning', -1)];
+  it('1.1: with a backlog, the most overdue cards come first (difficult cards get no bonus)', () => {
+    const cards = [mk('a', 'meaning', -3), mk('b', 'meaning', -1)];
     const r = selectReviewCards({ ...base, cards, limit: 1, difficultCardIds: new Set(['b|meaning']) });
-    expect(r.cardIds).toEqual(['b|meaning']);
+    expect(r.cardIds).toEqual(['a|meaning']);
   });
   it('excludes cards created today', () => {
     expect(selectReviewCards({ ...base, cards: [mk('a', 'meaning', -1, '2026-03-10')], limit: 5 }).cardIds).toEqual([]);

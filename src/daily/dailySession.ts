@@ -12,7 +12,7 @@ import { emit } from '../feedback/events';
 import type { ExerciseResult } from '../learning/exercises/types';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
-import { applyReview, getDifficultCardIds, logRetryEvent } from '../repetition/reviewService';
+import { applyImpliedMeaning, applyReview, getDifficultCardIds, logRetryEvent } from '../repetition/reviewService';
 import { getScheduler } from '../repetition/fsrsScheduler';
 import { selectReviewCards, isDue, pairKey } from '../repetition/selection';
 import { addDays } from '../lib/date';
@@ -105,7 +105,10 @@ export async function completeReviewItem(date: string, cardIdValue: string, resu
     if (!r) throw new Error(`No daily session for ${date}`);
     if (r.reviewPlan[r.reviewIndex] !== cardIdValue) return r; // stale/duplicate submit – ignore
     await applyReview(cardIdValue, result, 'review', at, date);
-    const next: DailySessionRecord = { ...r, reviewIndex: r.reviewIndex + 1, ...withRetry(r, cardIdValue, result) };
+    // 1.1: a right spelling also passes the meaning card; it is then not asked later today.
+    const implied = await applyImpliedMeaning(cardIdValue, result, 'review', at, date);
+    const plan = implied ? r.reviewPlan.filter((id, i) => i <= r.reviewIndex || id !== implied) : r.reviewPlan;
+    const next: DailySessionRecord = { ...r, reviewPlan: plan, reviewIndex: r.reviewIndex + 1, ...withRetry(r, cardIdValue, result) };
     if (next.reviewIndex >= next.reviewPlan.length && !next.reviewCompletedAt) next.reviewCompletedAt = at.getTime();
     await db.dailySessions.put(next);
     return next;
@@ -162,6 +165,7 @@ export async function completeExtraReview(cardIdValue: string, result: ExerciseR
   const today = await todayStudyDate(at);
   await db.transaction('rw', db.dailySessions, db.cards, db.reviewEvents, async () => {
     await applyReview(cardIdValue, result, 'extra', at, today);
+    await applyImpliedMeaning(cardIdValue, result, 'extra', at, today);
     const r = await db.dailySessions.get(today);
     if (r) await db.dailySessions.put({ ...r, extraReviewsDone: r.extraReviewsDone + 1 });
   });

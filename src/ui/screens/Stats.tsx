@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { computeStats } from '../../stats/stats';
+import { computeStats, RETENTION_DAYS, type Stats } from '../../stats/stats';
 import { navigate } from '../app/router';
 import { useStreak } from '../app/hooks';
 
@@ -35,6 +35,7 @@ export function StatsScreen() {
         <div className="row between"><span>Längsta streak</span><strong>{streak?.longest ?? 0}</strong></div>
         <div className="row between"><span>Studiedagar totalt</span><strong>{streak?.totalCompletedDays ?? 0}</strong></div>
       </section>
+      <Retention rows={stats.retention} />
       <section className="card stack-sm">
         <strong>Introducerade ord över tid</strong>
         {tl.length === 0 ? <p className="small muted">Ingen historik ännu.</p> : (
@@ -48,5 +49,24 @@ export function StatsScreen() {
       </section>
       <button className="btn secondary" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
     </div>
+  );
+}
+
+const DIM_SV = { all: 'Alla', meaning: 'Betydelse', spelling: 'Stavning', inflection: 'Böjning' } as const;
+
+/** 1.1: is the schedule working? FSRS aims at about 90 % right on the first try. */
+function Retention({ rows }: { rows: Stats['retention'] }) {
+  const all = rows[0];
+  return (
+    <section className="card small stack-sm">
+      <strong>Rätt på första försöket i repetitionen</strong>
+      <span className="xsmall muted">Senaste {RETENTION_DAYS} dagarna. Målet är ungefär 90 %. Mycket lägre betyder att för mycket hinner glömmas, mycket högre att orden kunde komma mer sällan.</span>
+      {!all || all.answers === 0 ? <p className="muted" style={{ margin: 0 }}>Inga repetitioner ännu.</p> : rows.filter((r) => r.answers > 0).map((r) => (
+        <div key={r.dimension} className="row between">
+          <span>{DIM_SV[r.dimension]} <span className="xsmall muted">({r.answers} svar)</span></span>
+          <strong>{Math.round((r.first / r.answers) * 100)} %</strong>
+        </div>
+      ))}
+    </section>
   );
 }

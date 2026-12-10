@@ -1,3 +1,5 @@
+import { spokenLemma } from '../../content/genus';
+import { InflectionTable } from '../components/InflectionTable';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { fitWord } from '../components/fitWord';
 import { getContent } from '../../content/repository';
@@ -59,7 +61,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
             {infl.kind === 'noun' && <span className="muted" style={{ fontWeight: 400 }}>{infl.gender} </span>}
             {entry.lemma}
           </span></h1>
-          <SpeakButton text={entry.lemma} />
+          <SpeakButton text={spokenLemma(entry)} />
         </div>
         <div className="row wrap small muted" style={{ gap: 6 }}>
           <span>{posSv(entry.pos)}</span>
@@ -79,7 +81,6 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
       )}
       {entry.senses.map((s, i) => {
         const comparisons = repo.comparisonsForSense(s.id);
-        const notes = repo.grammarNotesFor(s.id);
         return (
           <section key={s.id} className="card stack-sm" style={focusSenseId === s.id && entry.senses.length > 1 ? { borderColor: 'var(--c-primary-soft)', borderWidth: 2 } : undefined}>
             <div className="row">
@@ -137,20 +138,6 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
               </div>
             )}
             {comparisons.map((c) => <ComparisonView key={c.id} cmp={c} onOpenSense={onOpenSense} highlight={s.id} />)}
-            {notes.length > 0 && (
-              <details>
-                <summary>Grammatik <Ja text="（{日本語|にほんご}の{説明|せつめい}）" className="small" /></summary>
-                <div className="stack-sm">
-                  {notes.map((n) => (
-                    <div key={n.id} className="small">
-                      <Ja text={n.titleJa} as="div" className="ja-gloss" />
-                      <Ja text={n.bodyJa} as="p" className="ja-word" />
-                      {n.examples.map((x, k) => <div key={k}><span>{x.sv}</span> — <Ja text={x.ja} className="ja-gloss" /></div>)}
-                    </div>
-                  ))}
-                </div>
-              </details>
-            )}
             <SenseStatus senseId={s.id} />
             {repo.modulesForSense(s.id).length > 0 && (
               <div className="small muted">Moduler: {repo.modulesForSense(s.id).map((m, k) => <span key={m.id}>{k > 0 && ', '}<a href={href({ name: 'module', id: m.id })}>{m.titleSv}</a></span>)}</div>
@@ -162,16 +149,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
       {forms.length > 0 && (
         <section className="card">
           <h3>Böjning</h3>
-          <table className="infl">
-            <tbody>
-              {forms.map((f) => (
-                <tr key={f.key}>
-                  <td>{f.labelSv}<br /><Ja text={f.labelJa} className="xsmall" /></td>
-                  <td><strong>{f.form}</strong>{'variants' in infl && infl.variants?.[f.key] && <span className="muted"> / {infl.variants[f.key]!.join(', ')}</span>}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <InflectionTable inflection={infl} senseId={entry.senses[0]?.id} />
         </section>
       )}
       <p className="xsmall faint">Innehållsstatus: {entry.senses.every((s) => s.quality.status === 'reviewed') ? 'granskat' : 'AI-utkast, ej mänskligt granskat ännu'}</p>

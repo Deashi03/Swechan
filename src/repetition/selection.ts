@@ -120,7 +120,12 @@ export function selectReviewCards(input: SelectionInput): SelectionResult {
   const due: ReviewCardRecord[] = [];
   const notDue: ReviewCardRecord[] = [];
   for (const c of eligible) (isDue(c, today, timeZone) ? due : notDue).push(c);
-  due.sort(byScore);
+  // 1.1 (the pedagogical review): when more cards are due than fit today, the ones that fell due
+  // earliest go first, and difficult cards get no head start – otherwise the session fills up with
+  // words that are already forgotten while words that can still be saved slip away. When everything
+  // fits, the order is as before: lowest retrievability first.
+  if (due.length > limit) due.sort((a, b) => a.due - b.due || a.id.localeCompare(b.id));
+  else due.sort(byScore);
   notDue.sort(byScore);
 
   let picked = pickDistinct(due, limit, []);

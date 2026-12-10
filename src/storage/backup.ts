@@ -12,6 +12,7 @@ import { z } from 'zod';
 import { APP_VERSION } from '../config/appConfig';
 import { DATA_VERSION, getDb, USER_TABLES } from './db';
 import { reloadPronunciations } from '../audio/pronunciation';
+import { reloadAcceptedAnswers } from '../learning/acceptedAnswers';
 
 export const BACKUP_FORMAT = 'swechan-backup';
 
@@ -25,7 +26,7 @@ const Event = z.object({
   id: z.number().optional(), cardId: z.string().optional(), senseId: z.string(), dimension: z.enum(['meaning', 'spelling', 'inflection']),
   exerciseType: z.string(), phase: z.enum(['learn', 'review', 'extra']), correct: z.boolean(), attempts: z.number(),
   rating: z.enum(['again', 'hard', 'good', 'easy']).optional(), at: z.number(), date: z.string(), nextDue: z.number().optional(), confusedWithSenseId: z.string().optional(),
-  ms: z.number().optional(), hinted: z.boolean().optional(), retry: z.boolean().optional(),
+  ms: z.number().optional(), hinted: z.boolean().optional(), retry: z.boolean().optional(), implied: z.boolean().optional(),
 });
 const StepStatus = z.enum(['not_started', 'in_progress', 'completed']);
 const Progress = z.object({
@@ -120,6 +121,7 @@ export async function importBackup(text: string): Promise<ImportResult> {
   try {
     await replaceAll(res.data.data, current);
     await reloadPronunciations();
+    await reloadAcceptedAnswers();
   } catch (e) {
     return { ok: false, error: `Importen misslyckades och inget ändrades: ${(e as Error).message}` };
   }
@@ -137,6 +139,7 @@ export async function undoLastImport(): Promise<boolean> {
   if (!rp) return false;
   await replaceAll(rp.data);
   await reloadPronunciations();
+  await reloadAcceptedAnswers();
   return true;
 }
 

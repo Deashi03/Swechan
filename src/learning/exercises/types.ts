@@ -9,7 +9,11 @@
 import type { Dimension } from '../../storage/types';
 
 export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick'
-  | 'listen_choice' | 'listen_sentence' | 'match' | 'spelling' | 'inflection';
+  | 'listen_choice' | 'listen_sentence' | 'match' | 'gender_choice' | 'spelling' | 'inflection';
+
+/** Practice exercises over several words (1.0, 1.1): they never count as evidence for a word's first rating. */
+export const PRACTICE_TYPES: ExerciseType[] = ['match', 'gender_choice'];
+export const isPractice = (t: string) => (PRACTICE_TYPES as string[]).includes(t);
 
 /** Listening exercises (1.0): the word or a sentence is read aloud; they start as meaning exercises. */
 export const LISTEN_TYPES: ExerciseType[] = ['listen_choice', 'listen_sentence'];
@@ -79,13 +83,24 @@ export type MatchExercise = Base & {
   meanings: { senseId: string; label: string }[];
 };
 
-export type ExerciseInstance = ChoiceExercise | TypedExercise | MatchExercise;
+/** Choose en or ett for four nouns (1.1, the product owner's decision 10 December). */
+export type GenderExercise = Base & {
+  type: 'gender_choice';
+  instructionSv: string;
+  instructionJa: string;
+  words: { senseId: string; label: string; gender: 'en' | 'ett'; ja: string }[];
+};
+
+export type ExerciseInstance = ChoiceExercise | TypedExercise | MatchExercise | GenderExercise;
 
 export function isChoice(e: ExerciseInstance): e is ChoiceExercise {
-  return e.type !== 'spelling' && e.type !== 'inflection' && e.type !== 'match';
+  return e.type !== 'spelling' && e.type !== 'inflection' && e.type !== 'match' && e.type !== 'gender_choice';
 }
 export function isMatch(e: ExerciseInstance): e is MatchExercise {
   return e.type === 'match';
+}
+export function isGender(e: ExerciseInstance): e is GenderExercise {
+  return e.type === 'gender_choice';
 }
 
 export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
@@ -98,6 +113,7 @@ export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
   listen_choice: 'meaning',
   listen_sentence: 'meaning',
   match: 'meaning',
+  gender_choice: 'meaning',
   spelling: 'spelling',
   inflection: 'inflection',
 };

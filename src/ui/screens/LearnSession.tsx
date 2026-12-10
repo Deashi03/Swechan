@@ -13,7 +13,7 @@ import { getSpeech } from '../../audio/speech';
 import { fx } from '../../feedback/fx';
 import { endSessionFx, startSessionFx, useTally } from '../../feedback/sessionFx';
 import { generateExercise } from '../../learning/exercises/generate';
-import type { ExerciseResult } from '../../learning/exercises/types';
+import { isPractice, type ExerciseResult } from '../../learning/exercises/types';
 import { advanceLearnSession, isLearnSessionDone, markWordKnown, sessionProgress } from '../../learning/learnPlan';
 import { isWellBelowLevel } from '../../learning/placement';
 import { now, todayStudyDate } from '../../lib/clock';
@@ -35,7 +35,7 @@ import { useSpeechReady } from '../session/useSpeechReady';
 /** Developer shortcut: finish the session as if every exercise was answered correctly. */
 function finishAllForDev(s: LearnSessionState): LearnSessionState {
   const results = { ...s.results };
-  for (const it of s.plan) if (it.kind === 'exercise' && it.exerciseType !== 'match' && !results[`${it.senseId}|${it.dimension}`]) results[`${it.senseId}|${it.dimension}`] = 'first';
+  for (const it of s.plan) if (it.kind === 'exercise' && !isPractice(it.exerciseType) && !results[`${it.senseId}|${it.dimension}`]) results[`${it.senseId}|${it.dimension}`] = 'first';
   return { ...s, results, index: s.plan.length };
 }
 
@@ -129,7 +129,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
 
   const known = () => {
     if (!item || item.kind !== 'intro') return;
-    const dims = [...new Set(state.plan.filter((it) => it.senseId === item.senseId && it.kind === 'exercise' && it.exerciseType !== 'match').map((it) => (it as { dimension: Dimension }).dimension))];
+    const dims = [...new Set(state.plan.filter((it) => it.senseId === item.senseId && it.kind === 'exercise' && !isPractice(it.exerciseType)).map((it) => (it as { dimension: Dimension }).dimension))];
     const marked = markWordKnown(state, item.senseId, dims.length ? dims : ['meaning']);
     const next = { ...marked, index: marked.index + 1 };
     handled.current = state;

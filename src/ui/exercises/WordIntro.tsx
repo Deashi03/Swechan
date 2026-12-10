@@ -11,6 +11,8 @@
  * same task as the tap that led there, because iPhone only speaks in response to a tap.
  * "Jag kan redan det här ordet" sits in a pull-out menu at the edge, not next to Nästa (japanska appen 0.15).
  */
+import { spokenLemma } from '../../content/genus';
+import { InflectionTable } from '../components/InflectionTable';
 import { useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
 import { inflectionForms } from '../../content/morphology';
@@ -43,8 +45,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
   const parts = useMemo<Part[]>(() => {
     if (!ref) return [];
     const { entry, sense } = ref;
-    const forms = inflectionForms(entry.inflection);
-    const notes = repo.grammarNotesFor(senseId);
+    const forms = inflectionForms(sense.inflection ?? entry.inflection);
     const cmp = repo.comparisonsForSense(senseId)[0];
     const examples = sense.examples.slice(0, 2);
     const meaning = (
@@ -89,18 +90,12 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
         </div>
       ),
     });
-    if (forms.length > 1 || entry.senses.length > 1 || notes.length > 0 || cmp) out.push({
+    if (forms.length > 1 || entry.senses.length > 1 || cmp) out.push({
       key: 'more', label: 'Mer om ordet',
       node: (
         <div className="stack-sm">
-          {forms.length > 1 && <div className="small" lang="sv"><span className="xsmall muted" style={{ fontWeight: 800 }}>Böjning </span>{forms.map((f) => f.form).join(' – ')}</div>}
+          {forms.length > 1 && <InflectionTable inflection={sense.inflection ?? entry.inflection} senseId={senseId} />}
           <OtherSenses entry={entry} currentSenseId={senseId} />
-          {notes.map((n) => (
-            <div key={n.id} className="card small stack-sm">
-              <Ja text={n.titleJa} as="div" className="ja-gloss" />
-              <Ja text={n.bodyJa} as="p" className="ja-word" />
-            </div>
-          ))}
           {cmp && <ComparisonView cmp={cmp} highlight={senseId} />}
         </div>
       ),
@@ -110,7 +105,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
 
   const speakPart = (i: number, withWord: boolean) => {
     if (getNoListen() || !ref) return;
-    const texts = [...(withWord ? [ref.entry.lemma] : []), ...(parts[i]?.speak ?? [])];
+    const texts = [...(withWord ? [spokenLemma(ref.entry)] : []), ...(parts[i]?.speak ?? [])];
     if (texts.length) getSpeech().speakAll(texts, { rate: settings.ttsRate, gapMs: 1500 });
   };
 
@@ -147,7 +142,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
             <div className="prompt-word fit-word" lang="sv" {...fitWord(entry.lemma)}>{infl.kind === 'noun' && <span className="muted" style={{ fontWeight: 400 }}>{infl.gender} </span>}{entry.lemma}</div>
             <div className="small muted">{posSv(entry.pos)}{infl.kind === 'verb' && infl.particle ? ' · partikelverb' : ''}</div>
           </div>
-          <SpeakButton text={entry.lemma} />
+          <SpeakButton text={spokenLemma(entry)} />
         </div>
         <Ja text={sense.ja} className="prompt-ja" as="div" />
         {entry.senses.length > 1 && sense.labelSv && <div className="xsmall muted">Betydelse {entry.senses.findIndex((x) => x.id === senseId) + 1} av {entry.senses.length}: {sense.labelSv}</div>}
