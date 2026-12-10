@@ -36,7 +36,7 @@ export async function updateDevState(patch: Partial<DevState>): Promise<DevState
 export async function resetAllProgress(reason: string): Promise<void> {
   const db = getDb();
   const backup = await exportBackup(now());
-  const keep = await db.meta.where('key').anyOf(['settings', 'onboarded', 'pronunciations']).toArray();
+  const keep = await db.meta.where('key').anyOf(['settings', 'onboarded', 'pronunciations', 'acceptedAnswers']).toArray();
   await db.transaction('rw', USER_TABLES.map((t) => db.table(t)), async () => {
     for (const t of USER_TABLES) await db.table(t).clear();
     await db.meta.bulkPut(keep);

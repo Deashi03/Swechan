@@ -37,12 +37,20 @@ import { useSpeechReady } from '../session/useSpeechReady';
 const MEANING_TYPES: ExerciseType[] = ['meaning_choice', 'reverse_choice', 'context_choice', 'synonym_choice', ...LISTEN_TYPES];
 const MEANING_TYPES_WITH_PICTURE: ExerciseType[] = [...MEANING_TYPES, ...IMAGE_TYPES];
 
-/** Vary exercise types for the meaning dimension deterministically per card and day; words with an unambiguous picture also get picture exercises.
- * Listening types fall back to a reading exercise when there is no voice or "Kan inte lyssna nu" is on. */
-export function exerciseTypeFor(cardIdValue: string, dimension: Dimension, date: string, hasPicture = false): ExerciseType {
+/**
+ * The exercise type for a review card, deterministic per card and day. 1.1 (the pedagogical review):
+ * meaning cards climb a ladder by how well the word sits (FSRS stability in days): recognition while it
+ * is weak, production and listening in the middle, sentences and nuance when it is strong. Within a step
+ * the type still varies. Without a stability (tests, previews) every meaning type can come.
+ * Listening types fall back to a reading exercise when there is no voice or "Kan inte lyssna nu" is on.
+ */
+export function exerciseTypeFor(cardIdValue: string, dimension: Dimension, date: string, hasPicture = false, stability?: number): ExerciseType {
   if (dimension === 'spelling') return 'spelling';
   if (dimension === 'inflection') return 'inflection';
-  const types = hasPicture ? MEANING_TYPES_WITH_PICTURE : MEANING_TYPES;
+  const types = stability === undefined ? (hasPicture ? MEANING_TYPES_WITH_PICTURE : MEANING_TYPES)
+    : stability < 7 ? ['meaning_choice', 'listen_choice', ...(hasPicture ? ['image_choice' as const] : [])] as ExerciseType[]
+    : stability < 21 ? ['reverse_choice', 'context_choice', 'listen_choice', ...(hasPicture ? ['image_pick' as const] : [])] as ExerciseType[]
+    : ['context_choice', 'listen_sentence', 'synonym_choice', 'reverse_choice'] as ExerciseType[];
   return types[hashString(cardIdValue + date) % types.length]!;
 }
 
@@ -60,7 +68,7 @@ export function describeReviewNext(card: Pick<ReviewCardRecord, 'sched' | 'due'>
   const { due, rating } = previewDue(card, result, at);
   const days = Math.max(1, diffDays(today, toStudyDate(new Date(due), timeZone)));
   const why = result.outcome === 'failed' ? 'Du svarade fel, så ordet kommer snart igen. Övningen kommer också igen i slutet av passet, tills du svarat rätt.'
-    : rating === 'hard' && result.outcome === 'retry' ? 'Rätt på andra försöket räknas som svårt, så ordet kommer snart igen.'
+    : result.outcome === 'retry' ? 'Det första svaret var fel, så ordet kommer snart igen, även om andra försöket blev rätt.'
     : rating === 'hard' && result.hinted ? 'Med ledtråd räknas svaret som svårt, så ordet kommer snart igen.'
     : rating === 'hard' ? 'Svaret tog lite tid, så ordet kommer snart igen.'
     : days <= 2 ? 'Ordet är fortfarande nytt för dig, därför kommer det snart igen.'
@@ -102,7 +110,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
   const seedFor = (id: string, d: string, s: number, retry: boolean) => hashString(id + d + (retry ? `r${s}` : ''));
   const exercise = useMemo(() => {
     if (!card || !date || card.id !== currentId || !senseReady) return null;
-    return generateExercise(exerciseTypeFor(card.id, card.dimension, date, !!quizImageFor(card.senseId)), card.senseId, { repo: getContent(), poolSenseIds: pool, seed: seedFor(card.id, date, step, inRetry), canListen });
+    return generateExercise(exerciseTypeFor(card.id, card.dimension, date, !!quizImageFor(card.senseId), card.sched.stability), card.senseId, { repo: getContent(), poolSenseIds: pool, seed: seedFor(card.id, date, step, inRetry), canListen });
   }, [card, date, pool, currentId, senseReady, step, inRetry, canListen]);
 
   // Kvalitetsplanen A3: preload the visuals of every word in the session, and the next two cards'
@@ -130,7 +138,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
       for (const c of cards) {
         if (!c) continue;
         try {
-          const ex = generateExercise(exerciseTypeFor(c.id, c.dimension, date, !!quizImageFor(c.senseId)), c.senseId, { repo: getContent(), poolSenseIds: pool, seed: hashString(c.id + date), canListen });
+          const ex = generateExercise(exerciseTypeFor(c.id, c.dimension, date, !!quizImageFor(c.senseId), c.sched.stability), c.senseId, { repo: getContent(), poolSenseIds: pool, seed: hashString(c.id + date), canListen });
           preloadVisuals(exerciseSenseIds(ex));
         } catch { preloadVisuals([c.senseId]); }
       }
@@ -143,6 +151,8 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
 
   const answers = useMemo<AnswerSession>(() => ({
     canAgain: !inRetry,
+    // 1.1: a third lapse (or more) – the answer box offers the whole word card.
+    relearn: !inRetry && !!card && card.sched.lapses >= 2,
     describeNext: (r) => (card && date ? describeReviewNext(card, r, now(), date, settings.timeZone, inRetry) : null),
   }), [card, date, settings.timeZone, inRetry]);
 

@@ -119,6 +119,24 @@ async function runExercises(doneText, { dictCheckAt = -1, drawerCheck = false } 
       }
       continue;
     }
+    if (await isVis(page.locator('.gender-list'))) {
+      // en eller ett (1.1): a remembered article per word, otherwise "en"; the right one is then shown and remembered
+      const rows = page.locator('.gender-row');
+      const n = await rows.count();
+      for (let k = 0; k < n; k++) {
+        const btns = rows.nth(k).locator('.gender-btn');
+        if (await btns.first().isDisabled().catch(() => true)) continue;
+        const word = (await btns.first().getAttribute('aria-label') ?? '').replace(/^en /, '');
+        const known = answers.get(`gender|${word}`) ?? 'en';
+        await tryClick(rows.nth(k).getByRole('button', { name: `${known} ${word}`, exact: true }));
+        await page.waitForTimeout(60);
+        const right = await rows.nth(k).locator('.gender-btn.correct').first().innerText().catch(() => known);
+        answers.set(`gender|${word}`, right.trim());
+      }
+      await page.waitForFunction(() => document.querySelector('.answer-box'), null, { timeout: 1500 }).catch(() => {});
+      await tryClick(btn('Fortsätt'));
+      continue;
+    }
     if (await isVis(choice.first())) {
       const key = await keyOf();
       const known = answers.get(key);

@@ -18,6 +18,7 @@ import { ReviewSession } from '../screens/ReviewSession';
 import { SettingsScreen } from '../screens/Settings';
 import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
+import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { useSettings } from './hooks';
 import { prefetchModuleBodies } from './useModuleBody';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
@@ -54,6 +55,7 @@ export function App() {
     html.classList.toggle('full-motion', settings.reducedMotion === 'full');
   }, [settings.furigana, settings.reducedMotion]);
 
+  useEffect(() => { void loadAcceptedAnswers(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
 
   useEffect(() => { requestPersistentStorage(); prefetchModuleBodies(); }, []);

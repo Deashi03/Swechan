@@ -92,7 +92,7 @@ describe('inlärningsplan 1.0', () => {
     const s0 = newLearnSession(words, repo, 7);
     const id = s0.plan[0]!.senseId;
     const s = markWordKnown(s0, id, ['meaning', 'spelling']);
-    expect(s.plan.some((p) => p.senseId === id && !(p.kind === 'exercise' && p.exerciseType === 'match'))).toBe(false);
+    expect(s.plan.some((p) => p.senseId === id && !(p.kind === 'exercise' && (p.exerciseType === 'match' || p.exerciseType === 'gender_choice')))).toBe(false);
     expect(s.results).toMatchObject({ [`${id}|meaning`]: 'first', [`${id}|spelling`]: 'first' });
   });
 
@@ -127,14 +127,16 @@ describe('spridning av frågor', () => {
 describe('betyg från svarstid och ledtråd', () => {
   const learned = { sched: { state: 2, lapses: 0 } } as Parameters<typeof ratingFor>[1];
   const fresh = { sched: { state: 1, lapses: 0 } } as Parameters<typeof ratingFor>[1];
-  it('fel → again, andra försöket/ledtråd/långsamt → hard, snabbt på inlärt kort → easy', () => {
+  it('1.1: fel eller andra försöket → again, ledtråd/långsamt → hard, rätt skrivet på inlärt kort → easy', () => {
     expect(ratingFor(res('s', 'failed'))).toBe('again');
-    expect(ratingFor(res('s', 'retry'))).toBe('hard');
+    expect(ratingFor(res('s', 'retry'))).toBe('again');
     expect(ratingFor(res('s', 'first', { hinted: true, ms: 500 }), learned)).toBe('hard');
     expect(ratingFor(res('s', 'first', { ms: 60_000 }), learned)).toBe('hard');
-    expect(ratingFor(res('s', 'first', { ms: 500 }), learned)).toBe('easy');
-    expect(ratingFor(res('s', 'first', { ms: 500 }), fresh)).toBe('good');
-    expect(ratingFor(res('s', 'first'), learned)).toBe('good');
+    expect(ratingFor(res('s', 'first', { ms: 500 }), learned)).toBe('good');
+    expect(ratingFor(res('s', 'first', { ms: 500, exerciseType: 'spelling' }), learned)).toBe('easy');
+    expect(ratingFor(res('s', 'first', { exerciseType: 'spelling' }), fresh)).toBe('good');
+    const lapsed = { sched: { state: 2, lapses: 2 } } as Parameters<typeof ratingFor>[1];
+    expect(ratingFor(res('s', 'first', { exerciseType: 'spelling' }), lapsed)).toBe('good');
   });
 });
 

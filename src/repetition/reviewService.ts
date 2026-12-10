@@ -29,6 +29,7 @@ export const PACE: Record<ExerciseType, [number, number]> = {
   listen_choice: [5000, 15000],
   listen_sentence: [7000, 25000],
   match: [0, Infinity],
+  gender_choice: [0, Infinity],
   spelling: [8000, Infinity],
   inflection: [8000, Infinity],
 };
@@ -36,17 +37,24 @@ export const PACE: Record<ExerciseType, [number, number]> = {
 /** FSRS state "Review" (the card has left its learning steps). */
 const STATE_REVIEW = 2;
 
+/** Typed exercises: the answer cannot be a guess among options (1.1, Fable's review). */
+const TYPED: ExerciseType[] = ['spelling', 'inflection'];
+
 /**
- * The rating of a review answer (1.0, etapp 9): wrong → again; right on the second try → hard;
- * right with the hint, or slowly → hard; right and fast on a card that is already learned and has
- * not lapsed repeatedly → easy ("easy" skips learning steps, so new cards never get it); otherwise good.
+ * The rating of a review answer. 1.0 (etapp 9) took response time and the hint into account; 1.1
+ * (the pedagogical review, approved 10 December) makes two changes:
+ *  - a wrong first answer is "again", also when the second try was right: in FSRS "hard" is a pass,
+ *    and the second try in a choice question is one chance in three;
+ *  - "easy" only for a typed answer, right on the first try without the hint, on a card that has left
+ *    its learning steps and has not lapsed repeatedly. A quick choice answer may be a guess: at most "good".
+ * Right with the hint, or slowly in a choice question → hard. Otherwise good.
  */
 export function ratingFor(result: Pick<ExerciseResult, 'outcome' | 'ms' | 'hinted' | 'exerciseType'>, card?: Pick<ReviewCardRecord, 'sched'>): Rating {
-  if (result.outcome !== 'first') return outcomeToRating(result.outcome);
+  if (result.outcome !== 'first') return 'again';
   if (result.hinted) return 'hard';
-  const [fast, slow] = PACE[result.exerciseType] ?? [3000, 12000];
+  const [, slow] = PACE[result.exerciseType] ?? [3000, 12000];
   if (result.ms !== undefined && result.ms > slow) return 'hard';
-  if (result.ms !== undefined && result.ms < fast && card?.sched.state === STATE_REVIEW && card.sched.lapses < 2) return 'easy';
+  if (TYPED.includes(result.exerciseType) && card?.sched.state === STATE_REVIEW && card.sched.lapses < 2) return 'easy';
   return 'good';
 }
 
@@ -101,6 +109,28 @@ export async function applyReview(cardIdValue: string, result: ExerciseResult, p
   await db.cards.put(updated);
   await db.reviewEvents.add({ ...eventFrom(result, phase, at, today), cardId: card.id, rating, nextDue: next.due });
   return updated;
+}
+
+/** How far ahead a meaning card may be due and still be passed by a right spelling (1.1). */
+export const IMPLIED_WITHIN_MS = 3 * 86_400_000;
+
+/**
+ * 1.1 (the pedagogical review): spelling a word right on the first try, without the hint, shows that its
+ * meaning is known too – active recall needs the easier steps (Laufer & Goldstein 2004). The word's
+ * meaning card then gets "good" if it is due or falls due within three days. Never the other way:
+ * a choice question proves nothing about spelling. Must run inside a transaction covering cards + reviewEvents.
+ * Returns the meaning card's id when it was passed.
+ */
+export async function applyImpliedMeaning(spellingCardId: string, result: ExerciseResult, phase: ExercisePhase, at: Date, today: StudyDate): Promise<string | null> {
+  if (result.outcome !== 'first' || result.hinted || !spellingCardId.endsWith('|spelling')) return null;
+  const db = getDb();
+  const id = cardId(result.senseId, 'meaning');
+  const card = await db.cards.get(id);
+  if (!card || card.due > at.getTime() + IMPLIED_WITHIN_MS) return null;
+  const next = getScheduler().review({ sched: card.sched, due: card.due }, 'good', at);
+  await db.cards.put({ ...card, sched: next.sched, due: next.due });
+  await db.reviewEvents.add({ ...eventFrom({ ...result, dimension: 'meaning' }, phase, at, today), cardId: id, rating: 'good', nextDue: next.due, implied: true });
+  return id;
 }
 
 /** Preview of the next due time for an answer, without saving anything (the answer box says when the word comes back). */

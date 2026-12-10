@@ -8,7 +8,8 @@ import type { ContentRepository, LexRef, SenseRef } from '../../content/reposito
 import type { Inflection, VocabularyEntry } from '../../content/schema';
 import { learnConfig } from '../../config/appConfig';
 import { createRng, hashString, lazyShuffle, shuffle } from '../../lib/random';
-import { LISTEN_TYPES, type ChoiceExercise, type ChoiceOption, type ExerciseInstance, type ExerciseType, type MatchExercise, type TypedExercise } from './types';
+import { canChooseGender, spokenLemma } from '../../content/genus';
+import { LISTEN_TYPES, type ChoiceExercise, type ChoiceOption, type ExerciseInstance, type ExerciseType, type GenderExercise, type MatchExercise, type TypedExercise } from './types';
 
 export type GenContext = {
   repo: ContentRepository;
@@ -442,7 +443,7 @@ export function genListenChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise 
   );
   return {
     type: 'listen_choice', senseId: ref.sense.id, dimension: 'meaning',
-    listen: ref.entry.lemma, prompt: '', promptLang: 'sv',
+    listen: spokenLemma(ref.entry), prompt: '', promptLang: 'sv',
     instructionSv: 'Lyssna. Vad betyder ordet?', instructionJa: '{聞|き}いてください。どういう{意味|いみ}ですか。',
     options, correctIndex,
     hint: { text: ref.sense.defSv ? maskAnswer(ref.sense.defSv, ref.entry) : ref.sense.examples[0]!.sv, lang: 'sv' },
@@ -517,6 +518,27 @@ export function genMatch(ref: SenseRef, ctx: GenContext): MatchExercise | null {
   };
 }
 
+/** en or ett for four nouns (1.1): the word and three of the session's other nouns where the choice exists. */
+export function genGender(ref: SenseRef, ctx: GenContext): GenderExercise | null {
+  if (!canChooseGender(ref.entry)) return null;
+  const rng = createRng(ctx.seed + 19);
+  const words: LexRef[] = [ref];
+  const lemmas = new Set([ref.entry.lemma]);
+  for (const id of ctx.partners ?? []) {
+    if (words.length >= 4) break;
+    const r = ctx.repo.getLex(id);
+    if (!r || lemmas.has(r.entry.lemma) || !canChooseGender(r.entry)) continue;
+    lemmas.add(r.entry.lemma);
+    words.push(r);
+  }
+  if (words.length < 4) return null;
+  return {
+    type: 'gender_choice', senseId: ref.sense.id, dimension: 'meaning',
+    instructionSv: 'En eller ett? Välj för varje ord', instructionJa: 'en ですか、ett ですか。それぞれ{選|えら}んでください。',
+    words: shuffle(words, rng).map((w) => ({ senseId: w.sense.id, label: w.entry.lemma, gender: (w.entry.inflection as { gender: 'en' | 'ett' }).gender, ja: w.sense.ja })),
+  };
+}
+
 const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => ExerciseInstance | null> = {
   meaning_choice: genMeaningChoice,
   reverse_choice: genReverseChoice,
@@ -527,6 +549,7 @@ const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => Exerc
   listen_choice: genListenChoice,
   listen_sentence: genListenSentence,
   match: genMatch,
+  gender_choice: genGender,
   spelling: genSpelling,
   inflection: genInflection,
 };

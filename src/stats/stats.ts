@@ -1,7 +1,9 @@
 import { getContent } from '../content/repository';
 import { knowledgeLevel, type KnowledgeLevel } from '../learning/knowledge';
 import { getDb } from '../storage/db';
-import type { ReviewCardRecord, ReviewEventRecord } from '../storage/types';
+import { addDays } from '../lib/date';
+import { todayStudyDate } from '../lib/clock';
+import type { Dimension, ReviewCardRecord, ReviewEventRecord } from '../storage/types';
 
 export type Stats = {
   levels: Record<KnowledgeLevel, number>;
@@ -9,7 +11,12 @@ export type Stats = {
   reviewsDone: number;
   /** Cumulative introduced words per date (for the progress chart). */
   timeline: { date: string; introduced: number }[];
+  /** 1.1: share of review answers right on the first try in the last 30 days, per dimension (FSRS aims at 90 %). */
+  retention: { dimension: Dimension | 'all'; answers: number; first: number }[];
 };
+
+/** Days counted in the retention figure. */
+export const RETENTION_DAYS = 30;
 
 export function groupBySense<T extends { senseId: string }>(rows: T[]): Map<string, T[]> {
   const m = new Map<string, T[]>();
@@ -20,10 +27,10 @@ export function groupBySense<T extends { senseId: string }>(rows: T[]): Map<stri
 export async function computeStats(): Promise<Stats> {
   const db = getDb();
   const [cards, events, progress] = await Promise.all([db.cards.toArray(), db.reviewEvents.toArray(), db.moduleProgress.toArray()]);
-  return statsFrom(cards, events, progress.filter((p) => p.status === 'completed').length);
+  return statsFrom(cards, events, progress.filter((p) => p.status === 'completed').length, await todayStudyDate());
 }
 
-export function statsFrom(cards: ReviewCardRecord[], events: ReviewEventRecord[], modulesCompleted: number): Stats {
+export function statsFrom(cards: ReviewCardRecord[], events: ReviewEventRecord[], modulesCompleted: number, today?: string): Stats {
   const repo = getContent();
   const cBy = groupBySense(cards);
   const eBy = groupBySense(events);
@@ -44,5 +51,16 @@ export function statsFrom(cards: ReviewCardRecord[], events: ReviewEventRecord[]
   for (const d of firstSeen.values()) perDate.set(d, (perDate.get(d) ?? 0) + 1);
   let acc = 0;
   const timeline = [...perDate.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([date, n]) => ({ date, introduced: (acc += n) }));
-  return { levels, modulesCompleted, reviewsDone: events.filter((e) => e.phase !== 'learn').length, timeline };
+  return { levels, modulesCompleted, reviewsDone: events.filter((e) => e.phase !== 'learn').length, timeline, retention: retentionFrom(events, today) };
+}
+
+/** First answers in review (not retries, not cards passed by a spelling) in the last 30 study days. */
+export function retentionFrom(events: ReviewEventRecord[], today?: string): Stats['retention'] {
+  const from = today ? addDays(today, -(RETENTION_DAYS - 1)) : '';
+  const rows = events.filter((e) => e.phase !== 'learn' && !e.retry && !e.implied && e.date >= from && (!today || e.date <= today));
+  const of = (dim: Dimension | 'all') => {
+    const r = dim === 'all' ? rows : rows.filter((e) => e.dimension === dim);
+    return { dimension: dim, answers: r.length, first: r.filter((e) => e.correct && e.attempts <= 1).length };
+  };
+  return [of('all'), of('meaning'), of('spelling'), of('inflection')];
 }

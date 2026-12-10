@@ -65,6 +65,8 @@ export type ReviewEventRecord = {
   hinted?: boolean;
   /** 1.0: a retry ("omprov") in the same session – logged, but it does not change the schedule. */
   retry?: boolean;
+  /** 1.1: the meaning card was passed because the word was spelled right on the first try (not answered itself). */
+  implied?: boolean;
 };
 
 export type StepId = 'learn' | 'read' | 'converse';
@@ -167,4 +169,4 @@ export type PlacementResult = {
   perLevel: Partial<Record<Level, { correct: number; total: number }>>;
 };
 
-export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations';
+export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers';

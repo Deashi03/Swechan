@@ -71,9 +71,9 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 
 | Tabell | Nyckel | Innehåll |
 |---|---|---|
-| `meta` | `key` | `settings`, `streak` (StreakState), `placement`, `installDate`, `restorePoint`, `personalLearn`, `onboarded`, `pronunciations` (1.0: egna uttal, `{ skrivet ord i gemener: uttal }`) |
+| `meta` | `key` | `settings`, `streak` (StreakState), `placement`, `installDate`, `restorePoint`, `personalLearn`, `onboarded`, `pronunciations` (1.0: egna uttal, `{ skrivet ord i gemener: uttal }`), `acceptedAnswers` (1.1: svar godkända med "Jag hade rätt", `{ "<övningstyp>|<senseId>|<rätt form>": [svar] }`) |
 | `cards` | `id` = `senseId|dimension` | Repetitionskort per betydelse och kunskapsdimension (`meaning`, `spelling`, `inflection`); `due`, `createdDate`, algoritmtillstånd `sched` |
-| `reviewEvents` | auto-id | Varje svar: senseId, dimension, övningstyp, fas (`learn/review/extra`), korrekt, antal försök, betyg, tid, studiedatum, nästa förfallotid, ev. sammanblandad betydelse; från 1.0 även `ms` (svarstid i flervalsfrågor), `hinted` (ledtråd använd) och `retry` (omprov som inte ändrade schemat) |
+| `reviewEvents` | auto-id | Varje svar: senseId, dimension, övningstyp, fas (`learn/review/extra`), korrekt, antal försök, betyg, tid, studiedatum, nästa förfallotid, ev. sammanblandad betydelse; från 1.0 även `ms` (svarstid i flervalsfrågor), `hinted` (ledtråd använd) och `retry` (omprov som inte ändrade schemat); från 1.1 även `implied` (betydelsekortet klarades genom en rätt stavning, räknas inte i statistiken) |
 | `moduleProgress` | `moduleId` | Status, stegstatus, steg-1-plan + position + resultat, läsningens svar. Planens övningar kan ha `retry` (kommer igen efter fel eller "Öva igen") och `partners` (övriga ord i dra-till-betydelse, 1.0) |
 | `dailySessions` | `date` | Dagens frysta repetitionsplan, index, klar-tider, avklarade moduler, extrarepetitioner; från version 2 även omprovskön `retryPlan` och `retryIndex` |
 | `savedWords` | `senseId` | Sparade ord, kö för inlärning utanför modul, `learnedAt` |
@@ -93,7 +93,7 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
 
 ### Migrering
 - Version 2 (1.0): `dailySessions` får `retryPlan: []` och `retryIndex: 0`. Inga index ändras. Säkerhetskopior från version 1 uppgraderas på samma sätt i `migrateBackup()`.
-- Egna uttal (`pronunciations`) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen.
+- Egna uttal (`pronunciations`) och godkända svar (`acceptedAnswers`, 1.1) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen. 1.1 kräver ingen ny databasversion: nyckeln och fältet är valfria.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.
 - Import: hela filen valideras med Zod först; nuvarande data sparas som `restorePoint`; ersättning sker i en enda transaktion (allt eller inget).

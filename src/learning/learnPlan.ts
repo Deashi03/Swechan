@@ -20,7 +20,8 @@ import { createRng, shuffle } from '../lib/random';
 import type { Dimension, LearnOutcome, LearnPlanItem, LearnSessionState } from '../storage/types';
 import { hasInflectionExercise } from './exercises/generate';
 import type { ExerciseType } from './exercises/types';
-import { DIMENSION_OF } from './exercises/types';
+import { DIMENSION_OF, isPractice } from './exercises/types';
+import { canChooseGender } from '../content/genus';
 import { spreadItems } from '../repetition/selection';
 
 const ex = (senseId: string, exerciseType: ExerciseType): LearnPlanItem => ({ kind: 'exercise', senseId, exerciseType, dimension: DIMENSION_OF[exerciseType] });
@@ -44,6 +45,11 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
       if (repo.comparisonsForSense(w.senseId).length) later[2]!.push(ex(w.senseId, 'synonym_choice'));
     });
     if (batch.length >= 3) plan.push({ kind: 'exercise', senseId: batch[0]!.senseId, exerciseType: 'match', dimension: 'meaning', partners: batch.slice(1).map((w) => w.senseId) });
+    // en or ett (1.1): four nouns where the choice exists, the batch's own first, then earlier ones in the module.
+    const nouns = [...batch, ...words.slice(0, b)].filter((w) => { const r = repo.getLex(w.senseId); return !!r && canChooseGender(r.entry); });
+    const genderWords = [...new Map(nouns.map((w) => [repo.getLex(w.senseId)!.entry.lemma, w])).values()].slice(0, 4);
+    if (genderWords.length === 4 && batch.some((w) => genderWords.includes(w)))
+      plan.push({ kind: 'exercise', senseId: genderWords[0]!.senseId, exerciseType: 'gender_choice', dimension: 'meaning', partners: genderWords.slice(1).map((w) => w.senseId) });
     for (const round of later) plan.push(...spreadItems(shuffle(round, rng), { minGap: 2 }));
     const batchNo = b / learnConfig.batchSize;
     for (let i = start; i < plan.length; i++) plan[i] = { ...plan[i]!, batch: batchNo };
@@ -65,7 +71,7 @@ export function advanceLearnSession(state: LearnSessionState, outcome: LearnOutc
   const results = { ...state.results };
   if (item.kind === 'exercise' && outcome !== 'seen') {
     // Only the first answer counts for the word's first rating; drag-to-meaning is practice, not evidence.
-    if (!item.retry && item.exerciseType !== 'match') {
+    if (!item.retry && !isPractice(item.exerciseType)) {
       const key = `${item.senseId}|${item.dimension}`;
       const prev = results[key];
       if (!prev || SEVERITY[outcome] > SEVERITY[prev]) results[key] = outcome;
@@ -84,7 +90,7 @@ export function advanceLearnSession(state: LearnSessionState, outcome: LearnOutc
  * previous state is kept by the caller for the six-second undo.
  */
 export function markWordKnown(state: LearnSessionState, senseId: string, dimensions: Dimension[]): LearnSessionState {
-  const plan = state.plan.filter((it, i) => i < state.index || it.senseId !== senseId || (it.kind === 'exercise' && it.exerciseType === 'match'));
+  const plan = state.plan.filter((it, i) => i < state.index || it.senseId !== senseId || (it.kind === 'exercise' && isPractice(it.exerciseType)));
   const results = { ...state.results };
   for (const d of dimensions) results[`${senseId}|${d}`] = 'first';
   return { ...state, plan, results };
