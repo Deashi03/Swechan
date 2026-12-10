@@ -40,28 +40,53 @@ export class DictionaryIndex {
   private exact = new Map<string, Posting[]>();
   private sortedKeys: string[] = [];
 
-  constructor(repo: ContentRepository) {
-    const add = (key: string, p: Posting) => {
-      const k = normalizeQuery(key);
-      if (!k) return;
-      const list = this.exact.get(k);
-      if (list) { if (!list.some((x) => x.entryId === p.entryId && x.senseId === p.senseId && x.kind === p.kind)) list.push(p); }
-      else this.exact.set(k, [p]);
-    };
-    for (const e of repo.lexicon) {
-      add(e.lemma, { entryId: e.id, kind: 'lemma' });
-      for (const f of allForms(e)) if (f !== e.lemma.toLowerCase()) add(f, { entryId: e.id, kind: 'form' });
-      for (const s of e.senses) {
-        for (const t of [...jaTerms(s.ja), ...(s.jaAlt ?? []).flatMap(jaTerms)]) {
-          add(t.base, { entryId: e.id, senseId: s.id, kind: 'japanese' });
-          if (t.kana !== t.base) add(t.kana, { entryId: e.id, senseId: s.id, kind: 'reading' });
-        }
+  private built = 0;
+  private done = false;
+
+  /**
+   * 1.2: the index can be built in portions (`buildSome`) while the browser is idle, so that the first
+   * letter typed in the dictionary does not wait for 19 000 headwords. Any lookup finishes the rest at once.
+   */
+  constructor(private readonly repo: ContentRepository, opts: { lazy?: boolean } = {}) {
+    if (!opts.lazy) this.finish();
+  }
+
+  get ready(): boolean { return this.done; }
+
+  /** Index up to `count` more headwords; returns true when the index is complete. */
+  buildSome(count: number): boolean {
+    if (this.done) return true;
+    const list = this.repo.lexicon;
+    const end = Math.min(list.length, this.built + count);
+    for (let i = this.built; i < end; i++) this.addEntry(list[i]!);
+    this.built = end;
+    if (end >= list.length) { this.sortedKeys = [...this.exact.keys()].sort(); this.done = true; }
+    return this.done;
+  }
+
+  private finish(): void { this.buildSome(Infinity); }
+
+  private add(key: string, p: Posting): void {
+    const k = normalizeQuery(key);
+    if (!k) return;
+    const list = this.exact.get(k);
+    if (list) { if (!list.some((x) => x.entryId === p.entryId && x.senseId === p.senseId && x.kind === p.kind)) list.push(p); }
+    else this.exact.set(k, [p]);
+  }
+
+  private addEntry(e: ContentRepository['lexicon'][number]): void {
+    this.add(e.lemma, { entryId: e.id, kind: 'lemma' });
+    for (const f of allForms(e)) if (f !== e.lemma.toLowerCase()) this.add(f, { entryId: e.id, kind: 'form' });
+    for (const s of e.senses) {
+      for (const t of [...jaTerms(s.ja), ...(s.jaAlt ?? []).flatMap(jaTerms)]) {
+        this.add(t.base, { entryId: e.id, senseId: s.id, kind: 'japanese' });
+        if (t.kana !== t.base) this.add(t.kana, { entryId: e.id, senseId: s.id, kind: 'reading' });
       }
     }
-    this.sortedKeys = [...this.exact.keys()].sort();
   }
 
   search(query: string, limit = 30): DictionaryHit[] {
+    this.finish();
     const q = normalizeQuery(query);
     if (!q) return [];
     const hits: DictionaryHit[] = [];
@@ -96,6 +121,7 @@ export class DictionaryIndex {
 
   /** Entry ids whose forms exactly match a (single- or multi-word) Swedish surface string. */
   lookupForm(surface: string): string[] {
+    this.finish();
     const list = this.exact.get(normalizeQuery(surface)) ?? [];
     return [...new Set(list.filter((p) => p.kind === 'lemma' || p.kind === 'form').map((p) => p.entryId))];
   }

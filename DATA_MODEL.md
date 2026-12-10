@@ -93,6 +93,7 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
 
 ### Migrering
 - Version 2 (1.0): `dailySessions` får `retryPlan: []` och `retryIndex: 0`. Inga index ändras. Säkerhetskopior från version 1 uppgraderas på samma sätt i `migrateBackup()`.
+- `localStorage` `swechan.offlineModules.<version>` (enhetsdata, ingen progression): vilka lektioner som har laddats på enheten. Från 1.2 skrivs den högst en gång per sekund.
 - Egna uttal (`pronunciations`) och godkända svar (`acceptedAnswers`, 1.1) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen. 1.1 kräver ingen ny databasversion: nyckeln och fältet är valfria.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.

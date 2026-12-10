@@ -45,6 +45,9 @@ const lexicon: Plugin = {
 export default defineConfig(({ command }) => ({
   base: './',
   plugins: [react(), assetList, lexicon],
+  // 1.2: large JSON (module index, word pictures, content) is emitted as JSON.parse("…"), which the
+  // browser parses much faster than the same data as a JavaScript object literal.
+  json: { stringify: true },
   // Kvalitetsplanen A4b: the production build loads the dictionary lazily (lexicon at start, full
   // entries per file); tests, tools and the dev server load everything at once.
   resolve: command === 'build' ? { alias: [{ find: /^\.\/dictionarySource$/, replacement: path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'src/content/dictionarySource.lazy.ts') }] } : undefined,

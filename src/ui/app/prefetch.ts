@@ -12,6 +12,7 @@ import { getContent } from '../../content/repository';
 import { markModuleOffline } from '../../content/offlineModules';
 import { recommendedModule } from '../../modules/moduleService';
 import { getDb } from '../../storage/db';
+import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
 import { isFocusRoute, parseHash } from './router';
 import { prefetchModuleVisuals } from './useModuleBody';
 
@@ -78,7 +79,7 @@ let started = false;
 export function prefetchAfterStart(): void {
   if (started) return;
   started = true;
-  setTimeout(() => { void priorityTasks().then((t) => runIdle(t)); }, 1500);
+  setTimeout(() => { void priorityTasks().then((t) => runIdle(t)).then(() => warmDictionaryIndex()); }, 1500);
 }
 
 /** "Ladda ner allt för offline": every lesson and every dictionary file, in portions, with progress. */

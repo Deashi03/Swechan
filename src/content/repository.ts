@@ -92,6 +92,14 @@ function withSenseDefaults(entries: VocabularyEntry[]): VocabularyEntry[] {
   return entries;
 }
 
+/** The dictionary letter of a word: a–z, å, ä, ö (é → e), or "#". */
+export function letterOf(lemma: string): string {
+  const ch = lemma.charAt(0).toLowerCase();
+  if (/[a-zåäö]/.test(ch)) return ch;
+  const base = ch.normalize('NFD').charAt(0);
+  return /[a-z]/.test(base) ? base : '#';
+}
+
 export class ContentRepository {
   /** The light part of every headword (always complete). */
   readonly lexicon: LexEntry[];
@@ -117,12 +125,17 @@ export class ContentRepository {
   private modulesBySense = new Map<string, string[]>();
   private comparisonsBySense = new Map<string, Comparison[]>();
 
+  private lexiconSorted = false;
+  private alpha: LexEntry[] | null = null;
+  private letters: Map<string, LexEntry[]> | null = null;
+
   private bodyCache = new Map<string, Promise<ModuleBody>>();
   private bodyReady = new Map<string, ModuleBody>();
   private loadBody: (bodyFile: string) => Promise<unknown>;
 
   constructor(raw: RawContent) {
     if (raw.lexicon && raw.loadDictionary) {
+      this.lexiconSorted = true; // sorted at build time (lexicon.ts)
       this.loadDictionary = raw.loadDictionary;
       this.lexicon = raw.lexicon.map((row) => { const { file, ...e } = row; this.fileOfEntry.set(e.id, file); return orderSenses(e); });
     } else {
@@ -220,6 +233,28 @@ export class ContentRepository {
     }
     return p;
   }
+  /** 1.2: every headword in Swedish alphabetical order (sorted once; at build time in production). */
+  alphabetical(): LexEntry[] {
+    if (!this.alpha) {
+      const sv = new Intl.Collator('sv');
+      this.alpha = this.lexiconSorted ? this.lexicon : [...this.lexicon].sort((a, b) => sv.compare(a.lemma, b.lemma) || a.id.localeCompare(b.id));
+    }
+    return this.alpha;
+  }
+  /** 1.2: first letter (a–ö, or "#" for anything else) → the headwords that start with it, in order. */
+  byLetter(): Map<string, LexEntry[]> {
+    if (!this.letters) {
+      const out = new Map<string, LexEntry[]>();
+      for (const e of this.alphabetical()) {
+        const key = letterOf(e.lemma);
+        const list = out.get(key);
+        if (list) list.push(e); else out.set(key, [e]);
+      }
+      this.letters = out;
+    }
+    return this.letters;
+  }
+
   /** Index entry (metadata + words) of a published module; undefined for unknown/planned IDs. */
   getModule(id: string) { return this.moduleById.get(id); }
 

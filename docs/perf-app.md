@@ -4,37 +4,35 @@ Mätt 2026-12-10 med `npm run build && npm run perf:app` (scripts/perf-app.mjs):
 
 | Steg | Tid (ms) | Längsta blockerande uppgift (ms) |
 |---|---:|---:|
-| Kallstart: första skärmen (tom cache, 4G) | 4477 |  |
-| Kallstart: överförda byte | 2826 kB |  |
-| Kallstart: hemskärmen klar | 18283 |  |
-| Varm start: hemskärmen klar | 1602 |  |
-| Hem → Ordbok (första gången) | 27008 | 2110 |
-| Ordbok → Hem | 4712 | 4189 |
-| Hem → Ordbok (andra gången) | 15751 | 2285 |
-| Ordbok: skriv bokstav 1 ("k") | 7866 | 0 |
-| Ordbok: skriv bokstav 2 ("kö") | 53 | 0 |
-| Ordbok: skriv bokstav 3 ("kök") | 119 | 0 |
-| Ordbok: öppna ordpost | 167 | 0 |
-| Ordpost → tillbaka till sökningen | 13319 | 2397 |
-| Ordbok → Kurser | 6548 | 6275 |
-| Kurser → Repetition | 11 | 0 |
-| Repetition → Hem | 63 | 0 |
-| Hem → Statistik | 35 | 0 |
-| Statistik → Inställningar | 36 | 0 |
-| Inställningar → Hem | 114 | 0 |
-| Öppna modul | 93 | 0 |
-| Starta Lär dig orden → första ordkortet med bild | 376 | 140 |
-| Fortsätt → nästa fråga/ordkort med bild | 42 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 59 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 58 | 0 |
+| Kallstart: första skärmen (tom cache, 4G) | 4909 |  |
+| Kallstart: överförda byte | 2937 kB |  |
+| Kallstart: hemskärmen klar | 5430 |  |
+| Varm start: hemskärmen klar | 1225 |  |
+| Hem → Ordbok (första gången) | 335 | 233 |
+| Ordbok → Hem | 146 | 0 |
+| Hem → Ordbok (andra gången) | 98 | 0 |
+| Ordbok: skriv bokstav 1 ("k") | 173 | 0 |
+| Ordbok: skriv bokstav 2 ("kö") | 145 | 0 |
+| Ordbok: skriv bokstav 3 ("kök") | 113 | 0 |
+| Ordbok: öppna ordpost | 297 | 0 |
+| Ordpost → tillbaka till sökningen | 112 | 77 |
+| Ordbok → Kurser | 18 | 0 |
+| Kurser → Repetition | 10 | 0 |
+| Repetition → Hem | 102 | 0 |
+| Hem → Statistik | 45 | 0 |
+| Statistik → Inställningar | 47 | 0 |
+| Inställningar → Hem | 42 | 0 |
+| Öppna modul | 120 | 0 |
+| Starta Lär dig orden → första ordkortet med bild | 204 | 135 |
+| Fortsätt → nästa fråga/ordkort med bild | 49 | 0 |
+| Fortsätt → nästa fråga/ordkort med bild | 83 | 0 |
+| Fortsätt → nästa fråga/ordkort med bild | 61 | 0 |
 | Fortsätt → nästa fråga/ordkort med bild | 54 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 66 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 60 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 33 | 0 |
-| Fortsätt → nästa fråga/ordkort med bild | 38 | 0 |
-| Passmeny → Öppna ordboken | 58 | 0 |
+| Fortsätt → nästa fråga/ordkort med bild | 52 | 0 |
+| Fortsätt → nästa fråga/ordkort med bild | 37 | 0 |
+| Passmeny → Öppna ordboken | 46 | 0 |
 | … Öppna ordboken (blad) | 27 | 0 |
-| … Stäng ordboksbladet | 20 | 0 |
-| Lämna passet (kryss) → modulsidan | 75 | 0 |
+| … Stäng ordboksbladet | 19 | 0 |
+| Lämna passet (kryss) → modulsidan | 66 | 0 |
 
-Långa uppgifter (> 50 ms) totalt: 35, längst 7829 ms.
+Långa uppgifter (> 50 ms) totalt: 26, längst 647 ms.

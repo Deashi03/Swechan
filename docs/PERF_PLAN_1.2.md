@@ -1,6 +1,6 @@
 # Prestandaplan för 1.2 – instruktion till Claude
 
-**Skriven 2026-12-10 av Claude till Claude**, efter produktägarens beställning: "Appen är full med lagg och fördröjningar. Det kan ta tid för bilder att ladda, om jag trycker på 'ordbok' tar det flera sekunder innan den öppnar. Samma sak när jag lämnar den. Jag vill att du hittar alla sådana fel i mjukvaran." Läs hela filen innan du ändrar kod. Gör etapperna i ordning, en etapp per commit, och mät före och efter varje etapp.
+**Status: genomförd i 1.2 (2026-12-10), se `changelog/2026-12-10-1.2-prestanda.md`.** **Skriven 2026-12-10 av Claude till Claude**, efter produktägarens beställning: "Appen är full med lagg och fördröjningar. Det kan ta tid för bilder att ladda, om jag trycker på 'ordbok' tar det flera sekunder innan den öppnar. Samma sak när jag lämnar den. Jag vill att du hittar alla sådana fel i mjukvaran." Läs hela filen innan du ändrar kod. Gör etapperna i ordning, en etapp per commit, och mät före och efter varje etapp.
 
 ## 0. Hur du mäter (gör det först och efter varje etapp)
 

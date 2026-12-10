@@ -30,6 +30,9 @@ export function buildLexicon(dictionaries: { file: string; entries: Raw[] }[]): 
       rows.push({ ...pick(e, LEX_ENTRY_KEYS), senses, f });
     }
   }
+  // 1.2: in Swedish alphabetical order, so that the dictionary's word list needs no sorting at runtime.
+  const sv = new Intl.Collator('sv');
+  rows.sort((a, b) => sv.compare(String(a.lemma), String(b.lemma)) || String(a.id).localeCompare(String(b.id)));
   return { files, rows };
 }
 

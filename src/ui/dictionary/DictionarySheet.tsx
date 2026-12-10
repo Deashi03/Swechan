@@ -1,6 +1,7 @@
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
-import { getDictionaryIndex } from '../../dictionary/dictionaryService';
+import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
+import { useQuickSearch } from './useQuickSearch';
 import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
 import { EntryView } from './EntryView';
@@ -41,12 +42,13 @@ export function DictionarySheetProvider({ children }: { children: ReactNode }) {
 function SheetContent({ arg, push }: { arg: OpenArg; push: (a: OpenArg) => void }) {
   const repo = getContent();
   const [q, setQ] = useState(arg.query ?? '');
+  useEffect(() => { warmDictionaryIndex(); }, []);
+  const hits = useQuickSearch(q, 30);
   // Kvalitetsplanen A4b: the full entry is loaded on demand.
   const entryId = arg.entryId ?? (arg.senseId ? repo.getLex(arg.senseId)?.entry.id : undefined);
   if (entryId && repo.getLexEntry(entryId)) {
     return <EntryGate entryId={entryId}>{(entry) => <EntryView entry={entry} focusSenseId={arg.senseId} onOpenSense={(senseId) => push({ senseId })} />}</EntryGate>;
   }
-  const hits = q.trim() ? getDictionaryIndex().search(q, 30) : [];
   return (
     <div className="stack">
       <input className="input search" placeholder="Sök på svenska eller japanska" value={q} onChange={(e) => setQ(e.target.value)} autoFocus aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
