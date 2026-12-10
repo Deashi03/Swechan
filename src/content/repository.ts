@@ -60,6 +60,8 @@ export type RawContent = {
   dictionaries: unknown[];
   /** Kvalitetsplanen A4b (production build): the lexicon; full entries are then loaded with `loadDictionary`. */
   lexicon?: LexRow[];
+  /** 1.2: row numbers of the lexicon in Swedish alphabetical order (computed at build time). */
+  lexiconOrder?: number[];
   /** Loads one dictionary file (by file name, e.g. "m-arbete-och-energi.json"). */
   loadDictionary?: (file: string) => Promise<unknown>;
   categories: unknown;
@@ -125,7 +127,7 @@ export class ContentRepository {
   private modulesBySense = new Map<string, string[]>();
   private comparisonsBySense = new Map<string, Comparison[]>();
 
-  private lexiconSorted = false;
+  private lexiconOrder: number[] | null = null;
   private alpha: LexEntry[] | null = null;
   private letters: Map<string, LexEntry[]> | null = null;
 
@@ -135,7 +137,7 @@ export class ContentRepository {
 
   constructor(raw: RawContent) {
     if (raw.lexicon && raw.loadDictionary) {
-      this.lexiconSorted = true; // sorted at build time (lexicon.ts)
+      this.lexiconOrder = raw.lexiconOrder ?? null; // sorted at build time (lexicon.ts)
       this.loadDictionary = raw.loadDictionary;
       this.lexicon = raw.lexicon.map((row) => { const { file, ...e } = row; this.fileOfEntry.set(e.id, file); return orderSenses(e); });
     } else {
@@ -237,7 +239,7 @@ export class ContentRepository {
   alphabetical(): LexEntry[] {
     if (!this.alpha) {
       const sv = new Intl.Collator('sv');
-      this.alpha = this.lexiconSorted ? this.lexicon : [...this.lexicon].sort((a, b) => sv.compare(a.lemma, b.lemma) || a.id.localeCompare(b.id));
+      this.alpha = this.lexiconOrder ? this.lexiconOrder.map((i) => this.lexicon[i]!) : [...this.lexicon].sort((a, b) => sv.compare(a.lemma, b.lemma) || a.id.localeCompare(b.id));
     }
     return this.alpha;
   }

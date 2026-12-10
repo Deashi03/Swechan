@@ -11,7 +11,7 @@ export const LEX_ENTRY_KEYS = ['id', 'lemma', 'pos', 'level', 'inflection'] as c
 export const LEX_SENSE_KEYS = ['id', 'ja', 'jaAlt', 'labelSv', 'order', 'level', 'inflection', 'tags'] as const;
 
 type Raw = Record<string, unknown>;
-export type CompactLexicon = { files: string[]; rows: (Raw & { f: number })[] };
+export type CompactLexicon = { files: string[]; rows: (Raw & { f: number })[]; alpha?: number[] };
 
 const pick = (o: Raw, keys: readonly string[]) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
 
@@ -30,10 +30,11 @@ export function buildLexicon(dictionaries: { file: string; entries: Raw[] }[]): 
       rows.push({ ...pick(e, LEX_ENTRY_KEYS), senses, f });
     }
   }
-  // 1.2: in Swedish alphabetical order, so that the dictionary's word list needs no sorting at runtime.
+  // 1.2: the Swedish alphabetical order as a list of row numbers, so that the dictionary's word list needs no
+  // sorting at runtime. (The rows themselves stay grouped by file, which compresses much better.)
   const sv = new Intl.Collator('sv');
-  rows.sort((a, b) => sv.compare(String(a.lemma), String(b.lemma)) || String(a.id).localeCompare(String(b.id)));
-  return { files, rows };
+  const alpha = rows.map((_, i) => i).sort((a, b) => sv.compare(String(rows[a]!.lemma), String(rows[b]!.lemma)) || String(rows[a]!.id).localeCompare(String(rows[b]!.id)));
+  return { files, rows, alpha };
 }
 
 /** Rows with their dictionary file name, as ContentRepository expects them. */
