@@ -20,7 +20,7 @@ import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
 import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { useSettings } from './hooks';
-import { prefetchModuleBodies } from './useModuleBody';
+import { prefetchAfterStart } from './prefetch';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
 
 function Screen({ route }: { route: Route }) {
@@ -58,7 +58,7 @@ export function App() {
   useEffect(() => { void loadAcceptedAnswers(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
 
-  useEffect(() => { requestPersistentStorage(); prefetchModuleBodies(); }, []);
+  useEffect(() => { requestPersistentStorage(); prefetchAfterStart(); }, []);
 
   // Send a brand-new user to the welcome screen ONCE, when the onboarding flag
   // first loads. (Re-checking on every route change raced with the flag being

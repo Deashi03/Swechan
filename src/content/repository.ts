@@ -60,6 +60,8 @@ export type RawContent = {
   dictionaries: unknown[];
   /** Kvalitetsplanen A4b (production build): the lexicon; full entries are then loaded with `loadDictionary`. */
   lexicon?: LexRow[];
+  /** 1.2: row numbers of the lexicon in Swedish alphabetical order (computed at build time). */
+  lexiconOrder?: number[];
   /** Loads one dictionary file (by file name, e.g. "m-arbete-och-energi.json"). */
   loadDictionary?: (file: string) => Promise<unknown>;
   categories: unknown;
@@ -75,6 +77,30 @@ export type RawContent = {
 };
 
 export class ModuleNotAvailableError extends Error {}
+
+/**
+ * 1.2 (docs/PERF_PLAN_1.2.md): content in the production build is generated and validated at build time
+ * and in CI (`validate:content`, tests), so it is not validated with Zod again on every start and every
+ * lazy load. Tests, tools and the dev server still validate everything.
+ */
+const TRUST_CONTENT = import.meta.env.PROD;
+function trusted<T>(schema: { parse: (x: unknown) => T }, raw: unknown): T {
+  return TRUST_CONTENT ? (raw as T) : schema.parse(raw);
+}
+/** The defaults the dictionary schema would add (most senses leave them out). */
+function withSenseDefaults(entries: VocabularyEntry[]): VocabularyEntry[] {
+  if (!TRUST_CONTENT) return entries;
+  for (const e of entries) for (const s of e.senses) { s.register ??= 'neutral'; s.concept ??= false; }
+  return entries;
+}
+
+/** The dictionary letter of a word: a–z, å, ä, ö (é → e), or "#". */
+export function letterOf(lemma: string): string {
+  const ch = lemma.charAt(0).toLowerCase();
+  if (/[a-zåäö]/.test(ch)) return ch;
+  const base = ch.normalize('NFD').charAt(0);
+  return /[a-z]/.test(base) ? base : '#';
+}
 
 export class ContentRepository {
   /** The light part of every headword (always complete). */
@@ -101,19 +127,24 @@ export class ContentRepository {
   private modulesBySense = new Map<string, string[]>();
   private comparisonsBySense = new Map<string, Comparison[]>();
 
+  private lexiconOrder: number[] | null = null;
+  private alpha: LexEntry[] | null = null;
+  private letters: Map<string, LexEntry[]> | null = null;
+
   private bodyCache = new Map<string, Promise<ModuleBody>>();
   private bodyReady = new Map<string, ModuleBody>();
   private loadBody: (bodyFile: string) => Promise<unknown>;
 
   constructor(raw: RawContent) {
     if (raw.lexicon && raw.loadDictionary) {
+      this.lexiconOrder = raw.lexiconOrder ?? null; // sorted at build time (lexicon.ts)
       this.loadDictionary = raw.loadDictionary;
       this.lexicon = raw.lexicon.map((row) => { const { file, ...e } = row; this.fileOfEntry.set(e.id, file); return orderSenses(e); });
     } else {
       this.loadedEntries = raw.dictionaries.flatMap((d) => DictionaryFile.parse(d).entries).map(orderSenses);
       this.lexicon = this.loadedEntries;
     }
-    this.categories = CategoriesFile.parse(raw.categories).categories;
+    this.categories = trusted(CategoriesFile, raw.categories).categories;
     if (raw.modules) {
       // Full modules given (tests/tooling): derive the index, keep the bodies in memory.
       const full = raw.modules.map((m) => Module.parse(m));
@@ -121,13 +152,13 @@ export class ContentRepository {
       for (const m of full) this.bodyReady.set(m.id, m);
       this.loadBody = async (f) => full.find((m) => `${m.id.slice(2)}.json` === f);
     } else {
-      this.modules = ModuleIndexFile.parse(raw.moduleIndex).modules;
+      this.modules = trusted(ModuleIndexFile, raw.moduleIndex).modules;
       this.loadBody = raw.loadBody ?? (() => Promise.reject(new Error('No module body loader')));
     }
     this.modules.sort((a, b) => a.recommendedOrder - b.recommendedOrder);
-    this.grammarNotes = GrammarNotesFile.parse(raw.grammarNotes).notes;
-    this.comparisons = ComparisonsFile.parse(raw.comparisons).comparisons;
-    this.placementItems = PlacementFile.parse(raw.placement).items;
+    this.grammarNotes = trusted(GrammarNotesFile, raw.grammarNotes).notes;
+    this.comparisons = trusted(ComparisonsFile, raw.comparisons).comparisons;
+    this.placementItems = trusted(PlacementFile, raw.placement).items;
 
     for (const e of this.lexicon) {
       this.lexEntryById.set(e.id, e);
@@ -177,17 +208,24 @@ export class ContentRepository {
     for (const id of entryIds) { const f = this.fileOfEntry.get(id); if (f && !this.loadedFiles.has(f)) files.add(f); }
     return Promise.all([...files].map((f) => this.loadFile(f))).then(() => undefined);
   }
-  /** Load every dictionary file (in the background after start, for offline use). */
+  /** Load every dictionary file (tests and tools; the app uses dictionaryFiles + ensureFile in portions). */
   ensureAll(): Promise<void> {
     if (!this.loadDictionary) return Promise.resolve();
-    return Promise.all([...new Set(this.fileOfEntry.values())].map((f) => this.loadFile(f))).then(() => undefined);
+    return Promise.all(this.dictionaryFiles().map((f) => this.loadFile(f))).then(() => undefined);
+  }
+  /** 1.2: the dictionary files that are not loaded yet ("Ladda ner allt för offline"). */
+  dictionaryFiles(): string[] {
+    return [...new Set(this.fileOfEntry.values())].filter((f) => !this.loadedFiles.has(f));
+  }
+  ensureFile(file: string): Promise<void> {
+    return this.loadDictionary ? this.loadFile(file) : Promise.resolve();
   }
   private loadFile(file: string): Promise<void> {
     let p = this.fileLoads.get(file);
     if (!p) {
       p = this.loadDictionary!(file).then((raw) => {
         if (this.loadedFiles.has(file)) return;
-        const list = DictionaryFile.parse(raw).entries.map(orderSenses);
+        const list = withSenseDefaults(trusted(DictionaryFile, raw).entries).map(orderSenses);
         this.loadedFiles.add(file);
         this.loadedEntries.push(...list);
         this.indexFullEntries(list);
@@ -197,6 +235,28 @@ export class ContentRepository {
     }
     return p;
   }
+  /** 1.2: every headword in Swedish alphabetical order (sorted once; at build time in production). */
+  alphabetical(): LexEntry[] {
+    if (!this.alpha) {
+      const sv = new Intl.Collator('sv');
+      this.alpha = this.lexiconOrder ? this.lexiconOrder.map((i) => this.lexicon[i]!) : [...this.lexicon].sort((a, b) => sv.compare(a.lemma, b.lemma) || a.id.localeCompare(b.id));
+    }
+    return this.alpha;
+  }
+  /** 1.2: first letter (a–ö, or "#" for anything else) → the headwords that start with it, in order. */
+  byLetter(): Map<string, LexEntry[]> {
+    if (!this.letters) {
+      const out = new Map<string, LexEntry[]>();
+      for (const e of this.alphabetical()) {
+        const key = letterOf(e.lemma);
+        const list = out.get(key);
+        if (list) list.push(e); else out.set(key, [e]);
+      }
+      this.letters = out;
+    }
+    return this.letters;
+  }
+
   /** Index entry (metadata + words) of a published module; undefined for unknown/planned IDs. */
   getModule(id: string) { return this.moduleById.get(id); }
 
@@ -213,7 +273,7 @@ export class ContentRepository {
     let p = this.bodyCache.get(id);
     if (!p) {
       p = this.loadBody(meta.bodyFile).then((raw) => {
-        const body = Module.parse(raw);
+        const body = trusted(Module, raw);
         if (body.id !== id) throw new Error(`Fel modulfil för ${id}`);
         if (body.contentVersion !== meta.contentVersion) throw new Error(`Modulindexet är inaktuellt för ${id} (kör npm run content:index)`);
         this.bodyReady.set(id, body);

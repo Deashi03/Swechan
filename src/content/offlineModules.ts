@@ -9,17 +9,33 @@ import { APP_VERSION } from '../config/appConfig';
 
 const KEY = `swechan.offlineModules.${APP_VERSION}`;
 
-function read(): string[] {
-  try { return JSON.parse(localStorage.getItem(KEY) ?? '[]') as string[]; } catch { return []; }
+// 1.2: read once into memory and write at most once per second (it was read and rewritten for each of
+// 2 021 modules after start, which grew quadratically).
+let ids: Set<string> | null = null;
+let timer: ReturnType<typeof setTimeout> | null = null;
+
+function read(): Set<string> {
+  if (!ids) {
+    try { ids = new Set(JSON.parse(localStorage.getItem(KEY) ?? '[]') as string[]); } catch { ids = new Set(); }
+  }
+  return ids;
+}
+
+function flush(): void {
+  timer = null;
+  try { localStorage.setItem(KEY, JSON.stringify([...read()])); } catch { /* storage unavailable – only a convenience */ }
 }
 
 export function markModuleOffline(id: string): void {
-  try {
-    const ids = read();
-    if (!ids.includes(id)) localStorage.setItem(KEY, JSON.stringify([...ids, id]));
-  } catch { /* storage unavailable – only a convenience */ }
+  const set = read();
+  if (set.has(id)) return;
+  set.add(id);
+  timer ??= setTimeout(flush, 1000);
 }
 
 export function isModuleOffline(id: string): boolean {
-  return read().includes(id);
+  return read().has(id);
 }
+
+/** For tests. */
+export function resetOfflineModulesForTests(): void { ids = null; if (timer) clearTimeout(timer); timer = null; }

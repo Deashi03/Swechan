@@ -323,3 +323,8 @@ a.list-item { text-decoration: none; color: inherit; }
 .option.image-option .word-image { width: 100% !important; height: auto !important; aspect-ratio: 1; max-width: 150px; }
 .option.image-option .opt-label { font-weight: 700; font-size: var(--fs-sm); }
 .intro-picture { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+
+/* 1.2: the dictionary's letter row (the word list shows one letter at a time). */
+.letter-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.letter-btn { min-width: 36px; min-height: 36px; padding: 0 6px; border-radius: var(--r-pill); border: 1px solid var(--c-border, rgba(0, 0, 0, 0.12)); background: var(--c-surface, #fff); color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.letter-btn.on { background: var(--c-primary); border-color: var(--c-primary); color: #fff; }

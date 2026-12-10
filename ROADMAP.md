@@ -230,6 +230,10 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 - Böjningsvy i stället för grammatikrutor, en/ett i uppläsningen, övningen "en eller ett", Ångra och "Jag hade rätt".
 - Fables förslag 1–5, 7 och 8: strängare betyg, Easy bara för skrivna svar, äldst först vid skuld, stavning klarar betydelsen, svårighetsstege, "Lär om ordet" och statistik över rätt på första försöket.
 
+## v1.2 – Prestanda (klar)
+- Förladdning bara av det som behövs, ordbokens bokstavslista, sökindex i bakgrunden, ingen Zod-validering i produktion, snabbare startdata, mätskriptet `npm run perf:app`.
+- "att" framför verb och upp till 75 repetitioner per dag.
+
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.
 - Ett befintligt överämne fylls på med visualiseringar (Vardag & hem först).

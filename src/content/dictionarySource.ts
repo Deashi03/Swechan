@@ -5,6 +5,6 @@
  */
 import type { LexRow } from './repository';
 
-export function dictionarySource(): { dictionaries: unknown[]; lexicon?: LexRow[]; loadDictionary?: (file: string) => Promise<unknown> } {
+export function dictionarySource(): { dictionaries: unknown[]; lexicon?: LexRow[]; lexiconOrder?: number[]; loadDictionary?: (file: string) => Promise<unknown> } {
   return { dictionaries: Object.values(import.meta.glob('./data/dictionary/*.json', { eager: true, import: 'default' })) };
 }

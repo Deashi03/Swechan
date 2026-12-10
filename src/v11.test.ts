@@ -35,6 +35,7 @@ describe('en och ett', () => {
     expect(canChooseGender(lexOf('kök')!)).toBe(true);
     const verb = repo.entries.find((e) => e.inflection.kind === 'verb')!;
     expect(articleFor(verb)).toBeNull();
+    expect(spokenLemma(verb)).toBe(`att ${verb.lemma}`);
     expect(canChooseGender(verb)).toBe(false);
   });
 });
@@ -142,5 +143,16 @@ describe('statistik: rätt på första försöket', () => {
     expect(r[0]).toEqual({ dimension: 'all', answers: 3, first: 2 });
     expect(r[1]).toEqual({ dimension: 'meaning', answers: 2, first: 1 });
     expect(r[2]).toEqual({ dimension: 'spelling', answers: 1, first: 1 });
+  });
+});
+
+describe('1.2: dagens repetition', () => {
+  beforeEach(() => setupTestEnv());
+  it('kan ställas upp till 75 men inte högre', async () => {
+    const { updateSettings, getSettings } = await import('./storage/settings');
+    await updateSettings({ dailyReviewCount: 75 });
+    expect((await getSettings()).dailyReviewCount).toBe(75);
+    await updateSettings({ dailyReviewCount: 80 });
+    expect((await getSettings()).dailyReviewCount).toBe(75);
   });
 });

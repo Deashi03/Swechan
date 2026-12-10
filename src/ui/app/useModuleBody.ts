@@ -1,4 +1,3 @@
-import { allWordImages, photoUrl } from '../../content/images';
 import { preloadVisuals } from '../components/preloadVisual';
 import { useEffect, useState } from 'react';
 import { markModuleOffline } from '../../content/offlineModules';
@@ -40,19 +39,4 @@ export function prefetchModuleVisuals(moduleId: string): void {
   if (!m) return;
   // Kvalitetsplanen A3: every word's visual (illustrations too, not only animations).
   preloadVisuals(m.words.map((w) => w.senseId));
-}
-
-/** Prefetch all published lesson bodies when the browser is idle (makes them available offline). */
-export function prefetchModuleBodies(): void {
-  const run = () => {
-    const repo = getContent();
-    // Kvalitetsplanen A4b: every dictionary chunk too, so that all words work offline (cached by the service worker).
-    repo.ensureAll().catch(() => { /* loaded again on demand */ });
-    for (const m of repo.modules) repo.loadModuleBody(m.id).then(() => markModuleOffline(m.id)).catch(() => { /* retried on open */ });
-    // Word pictures (0.6): the illustration chunk and the photos, so that they are cached by the service worker.
-    import('../wordArt/render').catch(() => undefined);
-    for (const img of allWordImages()) if (img.kind === 'photo') fetch(photoUrl(img.file)).catch(() => undefined);
-  };
-  const w = window as Window & { requestIdleCallback?: (cb: () => void) => void };
-  if (w.requestIdleCallback) w.requestIdleCallback(run); else setTimeout(run, 2000);
 }

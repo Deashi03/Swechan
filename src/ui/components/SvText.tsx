@@ -3,8 +3,8 @@
  * to look it up (e.g. words from earlier modules used in a definition).
  * Words not in the dictionary are plain text.
  */
-import { useMemo } from 'react';
-import { getDictionaryIndex } from '../../dictionary/dictionaryService';
+import { useEffect, useMemo, useState } from 'react';
+import { onDictionaryIndexReady, readyDictionaryIndex } from '../../dictionary/dictionaryService';
 import { segmentText } from '../../dictionary/segmentText';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 
@@ -19,7 +19,10 @@ type Props = {
 
 export function SvText({ text, className, exclude = [], onOpen }: Props) {
   const dict = useDictionarySheet();
-  const spans = useMemo(() => segmentText(text, getDictionaryIndex()), [text]);
+  // 1.2: never build the search index in the middle of a word card; until it is ready the text is plain.
+  const [index, setIndex] = useState(readyDictionaryIndex);
+  useEffect(() => { if (!index) onDictionaryIndexReady(() => setIndex(readyDictionaryIndex())); }, [index]);
+  const spans = useMemo(() => (index ? segmentText(text, index) : [{ text, isWord: false, entryIds: [] as string[] }]), [text, index]);
   return (
     <span lang="sv" className={className}>
       {spans.map((s, i) => {

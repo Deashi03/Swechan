@@ -20,7 +20,8 @@ export const RETENTION_DAYS = 30;
 
 export function groupBySense<T extends { senseId: string }>(rows: T[]): Map<string, T[]> {
   const m = new Map<string, T[]>();
-  for (const r of rows) m.set(r.senseId, [...(m.get(r.senseId) ?? []), r]);
+  // 1.2: push instead of copying the list for every row (that was quadratic with many reviews).
+  for (const r of rows) { const list = m.get(r.senseId); if (list) list.push(r); else m.set(r.senseId, [r]); }
   return m;
 }
 

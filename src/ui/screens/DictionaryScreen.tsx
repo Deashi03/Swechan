@@ -1,7 +1,9 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
-import { getDictionaryIndex } from '../../dictionary/dictionaryService';
+import type { LexEntry } from '../../content/repository';
+import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
+import { useQuickSearch } from '../dictionary/useQuickSearch';
 import { getDb } from '../../storage/db';
 import { href, navigate } from '../app/router';
 import { Ja } from '../components/Ja';
@@ -9,9 +11,51 @@ import { EntryView } from '../dictionary/EntryView';
 import { SearchResults } from '../dictionary/SearchResults';
 import { EntryGate } from '../app/useSenses';
 
+/** Rows shown at a time in the word list (1.2: never all 19 000 words at once). */
+export const LIST_PAGE = 60;
+const LETTERS = 'abcdefghijklmnopqrstuvwxyzåäö#'.split('');
+
+/** 1.2: the search, the letter and the scroll position survive opening a word and going back. */
+const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0 };
+
+function WordList() {
+  const repo = getContent();
+  const groups = repo.byLetter();
+  const [letter, setLetter] = useState(remembered.letter);
+  const [shown, setShown] = useState(remembered.shown);
+  const words: LexEntry[] = groups.get(letter) ?? [];
+  useEffect(() => { remembered.letter = letter; remembered.shown = shown; }, [letter, shown]);
+  return (
+    <section className="stack-sm">
+      <div className="letter-row" role="tablist" aria-label="Bokstav">
+        {LETTERS.filter((l) => groups.has(l)).map((l) => (
+          <button key={l} role="tab" aria-selected={l === letter} className={`letter-btn${l === letter ? ' on' : ''}`} onClick={() => { setLetter(l); setShown(LIST_PAGE); }}>{l.toUpperCase()}</button>
+        ))}
+      </div>
+      <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} ({words.length} av {repo.lexicon.length} ord)</div>
+      <ul className="list card" style={{ padding: '0 16px' }}>
+        {words.slice(0, shown).map((e) => (
+          <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}><span className="grow"><strong lang="sv">{e.lemma}</strong> <Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span></a></li>
+        ))}
+      </ul>
+      {shown < words.length && <button className="btn secondary block" onClick={() => setShown((n) => n + LIST_PAGE)}>Visa fler ({words.length - shown} kvar)</button>}
+    </section>
+  );
+}
+
 export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'saved' }) {
   const repo = getContent();
-  const [q, setQ] = useState('');
+  const [q, setQuery] = useState(remembered.q);
+  const setQ = (v: string) => { remembered.q = v; setQuery(v); };
+  const isList = !entryId && tab !== 'saved';
+  const hits = useQuickSearch(q, 40);
+  useEffect(() => { warmDictionaryIndex(); }, []);
+  // Restore the scroll position of the list after coming back from a word.
+  useLayoutEffect(() => {
+    if (!isList) return;
+    window.scrollTo(0, remembered.scrollY);
+    return () => { remembered.scrollY = window.scrollY; };
+  }, [isList]);
   const saved = useLiveQuery(() => getDb().savedWords.orderBy('savedAt').reverse().toArray(), [], []);
   if (entryId && repo.getLexEntry(entryId)) {
     return (
@@ -51,15 +95,8 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
       ) : (
         <>
           <input className="input search" type="search" placeholder="Svenska, böjningsform, japanska, kana…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
-          {q.trim() ? <SearchResults hits={getDictionaryIndex().search(q, 40)} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} /> : (
-            <section>
-              <div className="section-title">Alla ord ({repo.lexicon.length})</div>
-              <ul className="list card" style={{ padding: '0 16px' }}>
-                {[...repo.lexicon].sort((a, b) => a.lemma.localeCompare(b.lemma, 'sv')).map((e) => (
-                  <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}><span className="grow"><strong lang="sv">{e.lemma}</strong> <Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span></a></li>
-                ))}
-              </ul>
-            </section>
+          {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} /> : (
+            <WordList />
           )}
         </>
       )}
