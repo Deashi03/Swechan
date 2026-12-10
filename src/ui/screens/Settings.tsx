@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
+import { loadPronunciations, setPronunciation, usePronunciationMap } from '../../audio/pronunciation';
 import { APP_VERSION, sessionConfig } from '../../config/appConfig';
 import { allWordImages } from '../../content/images';
 import { getContent } from '../../content/repository';
@@ -13,6 +14,50 @@ import { useSettings } from '../app/hooks';
 import { href, navigate } from '../app/router';
 import { toast } from '../components/Toast';
 import { DevToolsPanel } from './DevTools';
+
+function SoundSettings() {
+  const s = useSettings();
+  const says = usePronunciationMap();
+  useEffect(() => { void loadPronunciations(); }, []);
+  const words = Object.entries(says);
+  return (
+    <section className="card stack-sm">
+      <h2>Ljud och övningar</h2>
+      <label className="row between">
+        <span>Ljudeffekter<br /><span className="xsmall muted">Rätt, fel, svit och avslutning. Skapas i appen, inga ljudfiler.</span></span>
+        <input type="checkbox" checked={s.sound} onChange={(e) => updateSettings({ sound: e.target.checked })} style={{ width: 24, height: 24 }} />
+      </label>
+      <label className="row between">
+        <span>Vibration<br /><span className="xsmall muted">På telefoner som stöder det.</span></span>
+        <input type="checkbox" checked={s.haptics} onChange={(e) => updateSettings({ haptics: e.target.checked })} style={{ width: 24, height: 24 }} />
+      </label>
+      <label className="row between">
+        <span>Ljudfördröjning: {s.audioLag} ms<br /><span className="xsmall muted">Om ljudet kommer efter animationen (till exempel med Bluetooth-hörlurar) väntar animationerna så här mycket extra.</span></span>
+        <input type="range" min={0} max={300} step={20} value={s.audioLag} onChange={(e) => updateSettings({ audioLag: Number(e.target.value) })} aria-label="Ljudfördröjning" />
+      </label>
+      <label className="row between">
+        <span>Instruktion på japanska<br /><span className="xsmall muted">En rad på japanska under uppgiften i övningarna.</span></span>
+        <input type="checkbox" checked={s.jaInstruction} onChange={(e) => updateSettings({ jaInstruction: e.target.checked })} style={{ width: 24, height: 24 }} />
+      </label>
+      <div className="stack-sm">
+        <span>Egna uttal<br /><span className="xsmall muted">Rätta ett ord med ”Fel uttal?” vid ordet. Rättningen gäller överallt där ordet läses upp och följer med i säkerhetskopian.</span></span>
+        {words.length === 0 ? <span className="xsmall muted">Inga rättade ord.</span> : (
+          <ul className="say-list">
+            {words.map(([w, say]) => (
+              <li key={w} className="row between">
+                <span lang="sv"><strong>{w}</strong> läses som ”{say}”</span>
+                <span className="row">
+                  <button className="btn ghost small" onClick={() => getSpeech().speak(w, { rate: s.ttsRate })}>Lyssna</button>
+                  <button className="btn ghost small" onClick={() => void setPronunciation(w, null)}>Ta bort</button>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </section>
+  );
+}
 
 export function SettingsScreen() {
   const s = useSettings();
@@ -78,8 +123,10 @@ export function SettingsScreen() {
           <span>Taltempo</span>
           <input type="range" min={0.6} max={1.2} step={0.1} value={s.ttsRate} onChange={(e) => updateSettings({ ttsRate: Number(e.target.value) })} aria-label="Taltempo" />
         </label>
-        <div className="xsmall muted">Studiedatum: enhetens lokala tid{s.timeZone ? ` (fast tidszon: ${s.timeZone})` : ''}.</div>
+        <div className="xsmall muted">Studiedatum: enhetens lokala tid{s.timeZone ? ` (fast tidszon: ${s.timeZone})` : ''}. En ny studiedag börjar klockan 0{sessionConfig.dayStartHour}.00, så att öva efter midnatt räknas till kvällen innan.</div>
       </section>
+
+      <SoundSettings />
 
       <section className="card stack-sm">
         <h2>Säkerhetskopia</h2>

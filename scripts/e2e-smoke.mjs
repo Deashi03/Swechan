@@ -32,7 +32,8 @@ await new Promise((resolve, reject) => {
 });
 
 const browser = await chromium.launch();
-const context = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: true });
+// Reduced motion: CSS animations off, so Playwright's stability checks don't wait for every shake and slide (1.0 has many).
+const context = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: true });
 await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 const page = await context.newPage();
 const errors = [];
@@ -42,47 +43,110 @@ await page.clock.install({ time: new Date('2026-11-02T09:00:00+01:00') });
 const shot = async (name) => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}.png`, fullPage: false }); };
 const click = (text, opts = {}) => page.getByRole('button', { name: text, exact: opts.exact ?? false }).first().click();
 
-/** Answer step-1 / review exercises until `doneText` is visible. Answers some correctly via the revealed answer. */
-async function runExercises(doneText, { dictCheckAt = -1 } = {}) {
-  for (let i = 0; i < 400; i++) {
-    if (await page.getByText(doneText).first().isVisible().catch(() => false)) return i;
-    if (i >= dictCheckAt && dictCheckAt >= 0 && await page.getByRole('button', { name: 'Jag vet inte' }).isVisible().catch(() => false) && !(await page.locator('.option.wrong, .option.correct').count())) {
+/** Answer step-1 / review exercises until `doneText` is visible. 1.0 UI: intro cards ("Nästa" / "Öva på
+ * ordet"), choice questions (two wrong picks reveal the answer), "Jag vet inte" in the edge drawer, typed
+ * answers with "Jag vet inte" next to "Kontrollera", drag-to-meaning, and the answer box with "Fortsätt". */
+const answers = new Map();
+async function runExercises(doneText, { dictCheckAt = -1, drawerCheck = false } = {}) {
+  const btn = (name) => page.getByRole('button', { name, exact: true }).first();
+  const tryClick = (loc) => loc.click({ timeout: 600 }).then(() => true, () => false);
+  const settled = () => page.waitForFunction(() => document.querySelector('.answer-box') || document.querySelector('.option.wrong'), null, { timeout: 1500 }).catch(() => {});
+  const isVis = (loc) => loc.isVisible().catch(() => false);
+  // 1.0: a failed exercise comes back until it is answered right, so the runner remembers the answers it
+  // was shown (keyed by the question without its options) and answers retries correctly.
+  const keyOf = () => page.evaluate(() => {
+    const ex = document.querySelector('.exercise');
+    if (!ex) return '';
+    const c = ex.cloneNode(true);
+    c.querySelectorAll('.option, button, input, .answer-box, .retry-note').forEach((e) => e.remove());
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }).catch(() => '');
+  const remember = async (key, typed) => {
+    const text = await page.evaluate((typed) => {
+      const box = document.querySelector('.answer-box');
+      if (!box) return null;
+      if (!typed) return document.querySelector('.option.correct')?.textContent ?? null;
+      const framed = box.querySelector('.small[lang="sv"] strong');
+      if (framed) return framed.textContent;
+      const lemma = box.querySelector('.answer-lemma');
+      if (!lemma) return null;
+      const gender = lemma.querySelector('.muted')?.textContent ?? '';
+      return lemma.textContent.slice(gender.length).trim();
+    }, typed).catch(() => null);
+    if (key && text) answers.set(key, text.trim());
+  };
+  const T0 = Date.now();
+  const dbg = process.env.E2E_DEBUG ? (...a) => console.log('  ·', ((Date.now() - T0) / 1000).toFixed(1), ...a) : () => {};
+  for (let i = 0; i < 500; i++) {
+    if (await isVis(page.getByText(doneText).first())) return i;
+    if (process.env.E2E_DEBUG) dbg(i, (await page.locator('.exercise h2, .ex-instruction-sv, h1, h2').first().innerText({ timeout: 300 }).catch(() => '?')).slice(0, 50), await page.locator('.frame-progress').getAttribute('aria-valuenow', { timeout: 300 }).catch(() => ''));
+    const choice = page.locator('.option:not([disabled])');
+    const fresh = await isVis(choice.first()) && !(await page.locator('.option.wrong, .option.correct').count());
+    if (dictCheckAt >= 0 && i >= dictCheckAt && fresh) {
       dictCheckAt = -1;
       const before = await page.locator('main').innerText();
-      await page.getByRole('button', { name: 'Öppna ordboken' }).click();
+      await click('Meny', { exact: true });
+      await click('Öppna ordboken');
       await page.getByRole('dialog').getByLabel('Sök i ordboken').fill('belägrade');
       await page.getByRole('dialog').getByRole('button', { name: /belägra/ }).first().click();
-      assert(await visible(page.getByRole('dialog').getByText('Böjning')), 'dictionary sheet opens during an exercise and finds an inflected form');
+      assert(await visible(page.getByRole('dialog').getByText('Böjning')), 'dictionary sheet opens from the session menu and finds an inflected form');
       await page.getByRole('button', { name: 'Stäng' }).click();
       assert((await page.locator('main').innerText()) === before, 'exercise state is unchanged after closing the dictionary');
-    }
-    const btn = (name) => page.getByRole('button', { name, exact: true }).first();
-    const tryClick = (loc) => loc.click({ timeout: 1500 }).then(() => true, () => false);
-    if (await btn('Jag förstår – nästa').isVisible().catch(() => false)) { await tryClick(btn('Jag förstår – nästa')); continue; }
-    if (await btn('Jag vet inte').isVisible().catch(() => false)) {
-      // choice exercise: pick the first option; after two wrong picks the answer is revealed
-      await tryClick(page.locator('.option:not([disabled])').first());
-      await page.waitForTimeout(60);
-      if (await page.locator('.option.correct').count()) {
-        await page.waitForTimeout(30); // result sheet appears; continue below
-        await page.waitForTimeout(60);
-        if (await btn('Fortsätt').isVisible().catch(() => false)) await tryClick(btn('Fortsätt'));
-        continue;
-      }
-      if (await page.locator('.option:not([disabled])').count()) await tryClick(page.locator('.option:not([disabled])').first());
-      await page.waitForTimeout(60);
-      if (await btn('Fortsätt').isVisible().catch(() => false)) await tryClick(btn('Fortsätt'));
       continue;
     }
-    if (await btn('Visa svaret').isVisible().catch(() => false)) {
-      // typed exercise: one wrong attempt (hint shown), then reveal
-      await page.getByLabel('Ditt svar').fill('xyz').catch(() => {});
-      await tryClick(btn('Kontrollera'));
-      if (await btn('Visa svaret').isVisible().catch(() => false)) await tryClick(btn('Visa svaret'));
+    if (drawerCheck && fresh) {
+      drawerCheck = false;
+      await click('Ledtråd och fler val');
+      await page.getByRole('menuitem', { name: /Jag vet inte/ }).click();
+      assert(await visible(page.locator('.answer-box.fail')), '"Jag vet inte" in the edge drawer shows the answer');
+      await shot('03b-answer-box');
       await tryClick(btn('Fortsätt'));
       continue;
     }
-    if (await btn('Fortsätt').isVisible().catch(() => false)) { await tryClick(btn('Fortsätt')); continue; }
+    if (await isVis(btn('Nästa'))) { await tryClick(btn('Nästa')); continue; }
+    if (await isVis(btn('Öva på ordet'))) { await tryClick(btn('Öva på ordet')); continue; }
+    if (await isVis(page.locator('.match-grid'))) {
+      const word = page.locator('.match-chip.word:not([disabled])').first();
+      if (!(await isVis(word))) { await tryClick(btn('Fortsätt')); continue; }
+      await tryClick(word);
+      const meanings = page.locator('.match-chip.meaning:not([disabled])');
+      const n = await meanings.count();
+      for (let k = 0; k < n; k++) {
+        await tryClick(word);
+        await tryClick(meanings.nth(k));
+        await page.waitForTimeout(80);
+        if (!(await word.isVisible().catch(() => false)) || (await word.isDisabled().catch(() => true))) break;
+      }
+      continue;
+    }
+    if (await isVis(choice.first())) {
+      const key = await keyOf();
+      const known = answers.get(key);
+      if (known) {
+        const opt = choice.filter({ hasText: known }).first();
+        if (await isVis(opt)) { await tryClick(opt); await settled(); await tryClick(btn('Fortsätt')); continue; }
+      }
+      await tryClick(choice.first());
+      await settled();
+      if (!(await page.locator('.answer-box').count()) && await isVis(choice.first())) await tryClick(choice.first());
+      await page.waitForFunction(() => document.querySelector('.answer-box'), null, { timeout: 1500 }).catch(() => {});
+      await remember(key, false);
+      if (await isVis(btn('Fortsätt'))) await tryClick(btn('Fortsätt'));
+      continue;
+    }
+    if (await isVis(page.getByLabel('Ditt svar'))) {
+      // typed exercise: a remembered answer, otherwise one wrong attempt (hint shown), then "Jag vet inte"
+      const key = await keyOf();
+      const known = answers.get(key);
+      await page.getByLabel('Ditt svar').fill(known ?? 'xyz').catch(() => {});
+      await tryClick(btn('Kontrollera'));
+      if (!known && await isVis(btn('Jag vet inte'))) await tryClick(btn('Jag vet inte'));
+      await page.waitForTimeout(80);
+      if (!known) await remember(key, true);
+      await tryClick(btn('Fortsätt'));
+      continue;
+    }
+    if (await isVis(btn('Fortsätt'))) { await tryClick(btn('Fortsätt')); continue; }
     await page.waitForTimeout(100);
   }
   throw new Error(`never reached "${doneText}"`);
@@ -93,7 +157,7 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null }
   // Home's primary button goes straight into the next step; from a module page, start step 1.
   const startBtn = page.getByRole('button', { name: /Starta: Lär dig orden|Fortsätt: Lär dig orden/ });
   if (await startBtn.isVisible().catch(() => false)) await startBtn.click();
-  const n = await runExercises('Bra jobbat!', { dictCheckAt: checks ? 8 : -1 });
+  const n = await runExercises('Bra jobbat!', { dictCheckAt: checks ? 8 : -1, drawerCheck: checks });
   log(`step 1 finished after ${n} interactions`);
   await click('Vidare till läsningen');
   // Step 2
@@ -248,11 +312,12 @@ try {
   // preloaded its pictures.
   await page.goto(`${BASE}#/module/${encodeURIComponent('m.arbete-och-energi')}`);
   await click(/Starta: Lär dig orden|Fortsätt: Lär dig orden/);
-  await page.getByRole('button', { name: 'Jag förstår – nästa' }).first().waitFor();
+  await page.getByRole('button', { name: 'Nästa', exact: true }).first().waitFor();
   await page.waitForTimeout(2500); // the learner reads the first card; preloading runs meanwhile
   const timings = [];
   for (let i = 0; i < 6; i++) {
-    const next = page.getByRole('button', { name: 'Jag förstår – nästa' }).first();
+    // 1.0: every intro is followed by its question; time "Öva på ordet"/"Nästa" → the next screen.
+    const next = page.getByRole('button', { name: /^(Nästa|Öva på ordet)$/ }).first();
     if (!(await next.isVisible().catch(() => false))) break;
     await page.evaluate(() => { document.querySelectorAll('main *').forEach((e) => e.setAttribute('data-old', '1')); window.__t0 = performance.now(); });
     await next.click();

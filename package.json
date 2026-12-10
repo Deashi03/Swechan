@@ -1,7 +1,7 @@
 {
   "name": "swechan",
   "private": true,
-  "version": "0.67.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -26,7 +26,8 @@
     "visuals:import": "node scripts/visuals-import.mjs",
     "visuals:plan": "node scripts/visuals-plan.mjs",
     "scenes:build": "vite-node scripts/scenes/build.ts --",
-    "faces:build": "vite-node scripts/faces/build.ts --"
+    "faces:build": "vite-node scripts/faces/build.ts --",
+    "perf": "node scripts/perf.mjs"
   },
   "dependencies": {
     "dexie": "4.0.11",

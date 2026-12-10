@@ -5,10 +5,9 @@ import { scorePlacement } from '../../learning/placement';
 import { setMeta } from '../../storage/db';
 import { APP_VERSION } from '../../config/appConfig';
 import { navigate } from '../app/router';
+import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { Jonathan } from '../components/Jonathan';
-import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
-import { ProgressBar } from '../components/Progress';
 import type { PlacementResult } from '../../storage/types';
 
 export function PlacementScreen() {
@@ -62,30 +61,31 @@ export function PlacementScreen() {
     );
   }
   const it = items[index]!;
+  // 1.0: the placement test uses the same frame as the exercises (no sounds or combo: it is a test).
   return (
-    <div className="stack">
-      <div className="session-bar">
-        <button className="icon-btn" onClick={skip} aria-label="Avbryt testet"><Icon name="close" /></button>
-        <ProgressBar value={index} max={items.length} label={`Fråga ${index + 1} av ${items.length}`} />
-      </div>
+    <SessionFrame onExit={skip} exitLabel="Avbryt testet" menu={false} progress={index / items.length} stepKey={index}>
       {it.kind === 'meaning' ? (
-        <>
-          <div className="small muted">Vad betyder ordet?</div>
-          <div className="card prompt-word" lang="sv">{it.promptSv}</div>
+        <div className="exercise">
+          <div className="ex-instruction"><h2 className="ex-instruction-sv">Vad betyder ordet?</h2></div>
+          <div className="ex-prompt"><div className="prompt-word" lang="sv">{it.promptSv}</div></div>
           <div className="options">
-            {(it.options ?? []).map((o) => <button key={o} className="option" onClick={() => answer(o === it.answers[0])}><Ja text={o} /></button>)}
+            {(it.options ?? []).map((o, i) => <button key={o} className="option" style={{ '--i': i } as React.CSSProperties} onClick={() => answer(o === it.answers[0])}><Ja text={o} /></button>)}
           </div>
-        </>
+        </div>
       ) : (
-        <form className="stack" onSubmit={(e) => { e.preventDefault(); if (value.trim()) answer(checkTypedAnswer(value, it.answers).correct); }}>
-          <div className="small muted">{it.kind === 'spelling' ? it.promptSv : 'Skriv rätt form.'}</div>
-          <div className="card">{it.promptJa ? <Ja text={it.promptJa} className="prompt-ja" /> : <strong lang="sv">{it.promptSv}</strong>}</div>
+        <form id="placement-form" className="exercise" onSubmit={(e) => { e.preventDefault(); if (value.trim()) answer(checkTypedAnswer(value, it.answers).correct); }}>
+          <div className="ex-instruction"><h2 className="ex-instruction-sv">{it.kind === 'spelling' ? it.promptSv : 'Skriv rätt form.'}</h2></div>
+          <div className="ex-prompt">{it.promptJa ? <Ja text={it.promptJa} className="prompt-ja" /> : <strong lang="sv">{it.promptSv}</strong>}</div>
           <input className="input" value={value} onChange={(e) => setValue(e.target.value)} lang="sv" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} autoFocus aria-label="Ditt svar" />
-          <button className="btn block" type="submit" disabled={!value.trim()}>Nästa</button>
         </form>
       )}
-      <button className="btn ghost block" onClick={() => answer(false)}>Vet inte</button>
-    </div>
+      <FrameFoot>
+        <div className="row">
+          <button className="btn ghost" onClick={() => answer(false)}>Vet inte</button>
+          {it.kind !== 'meaning' && <button className="btn grow" type="submit" form="placement-form" disabled={!value.trim()}>Nästa</button>}
+        </div>
+      </FrameFoot>
+    </SessionFrame>
   );
 }
 

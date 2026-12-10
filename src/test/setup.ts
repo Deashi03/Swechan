@@ -4,6 +4,8 @@ import '@testing-library/jest-dom/vitest';
 // jsdom does not implement scrolling APIs
 window.scrollTo = (() => {}) as typeof window.scrollTo;
 Element.prototype.scrollIntoView = function scrollIntoView() {};
+// jsdom has no canvas: the particles (feedback/fx.ts) draw nothing in tests.
+HTMLCanvasElement.prototype.getContext = (() => null) as typeof HTMLCanvasElement.prototype.getContext;
 
 // Content-wide tests (module:validate, content:report, vocabulary check) run synchronously for tens of seconds
 // back to back. Between tests the runner only awaits microtasks, so the worker never handles the main process's

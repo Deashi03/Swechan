@@ -164,7 +164,7 @@ describe('word images – where pictures are used', () => {
   });
   it('spelling shows the picture; context sentences and inflection never do', () => {
     const pool = repo.getModule('m.trojor-och-skjortor')!.words.map((w) => w.senseId);
-    expect(generateExercise('spelling', 's.skjorta.1', { repo, poolSenseIds: pool, seed: 1 })?.image).toBe('s.skjorta.1');
+    expect((generateExercise('spelling', 's.skjorta.1', { repo, poolSenseIds: pool, seed: 1 }) as { image?: string } | null)?.image).toBe('s.skjorta.1');
     for (const t of ['context_choice', 'inflection', 'reverse_choice'] as const) {
       const ex = generateExercise(t, 's.skjorta.1', { repo, poolSenseIds: pool, seed: 1 });
       expect(ex && 'image' in ex ? ex.image : undefined, t).toBeUndefined();

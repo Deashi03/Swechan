@@ -59,6 +59,12 @@ export type ReviewEventRecord = {
   nextDue?: number;
   /** For choice exercises: the sense the learner wrongly picked. */
   confusedWithSenseId?: string;
+  /** 1.0: response time in ms (choice and listening exercises; never for typing). */
+  ms?: number;
+  /** 1.0: the hint was opened before the right answer. */
+  hinted?: boolean;
+  /** 1.0: a retry ("omprov") in the same session – logged, but it does not change the schedule. */
+  retry?: boolean;
 };
 
 export type StepId = 'learn' | 'read' | 'converse';
@@ -67,7 +73,7 @@ export type StepStatus = 'not_started' | 'in_progress' | 'completed';
 
 export type LearnPlanItem =
   | { kind: 'intro'; senseId: string; batch?: number }
-  | { kind: 'exercise'; senseId: string; exerciseType: string; dimension: Dimension; retry?: boolean; batch?: number };
+  | { kind: 'exercise'; senseId: string; exerciseType: string; dimension: Dimension; retry?: boolean; batch?: number; /** 1.0: the other words of a drag-to-meaning exercise. */ partners?: string[] };
 
 /** Outcome of a sense/dimension during an introduction session. */
 export type LearnOutcome = 'first' | 'retry' | 'failed';
@@ -105,6 +111,12 @@ export type DailySessionRecord = {
   modulesCompleted: string[];
   completedAt?: number;
   extraReviewsDone: number;
+  /**
+   * 1.0 (db v2): retries after today's plan. A card answered wrong comes back until it is answered
+   * right; only the first answer changed its schedule. "Öva igen" also adds a card here.
+   */
+  retryPlan: string[];
+  retryIndex: number;
 };
 
 export type SavedWordRecord = {
@@ -137,6 +149,14 @@ export type Settings = {
   /** null = device local time zone. */
   timeZone: string | null;
   ttsRate: number;
+  /** 1.0: sound effects (Web Audio, no files). */
+  sound: boolean;
+  /** 1.0: vibration with the sounds, on phones that support it. */
+  haptics: boolean;
+  /** 1.0: extra delay (ms) for animations so that they land with the sound; added to the device's own latency. */
+  audioLag: number;
+  /** 1.0: show the Japanese instruction line under the Swedish one in exercises. */
+  jaInstruction: boolean;
 };
 
 export type PlacementResult = {
@@ -147,4 +167,4 @@ export type PlacementResult = {
   perLevel: Partial<Record<Level, { correct: number; total: number }>>;
 };
 
-export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice';
+export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations';

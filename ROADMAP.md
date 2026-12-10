@@ -222,8 +222,9 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v0.67 – Kvalitetslyftet (klar)
 - Inga nya moduler. Alla 2 021 moduler har standard 2 och noll kontraktsfel efter B5–B7: betydelser inventerade, andra exempel, förklaringar, kollokationer, daterade fakta och bild på varje modulord.
 
-## v1.0 – Övningsvy, ljud och pedagogik från japanska appen (pågår)
+## v1.0 – Övningsvy, ljud och pedagogik från japanska appen (klar)
 - Rapportens elva etapper i en uppdatering: ljud och animationer, ny övningsram i tre zoner, svarsruta med exempel och schema, ordkort i delar, fråga direkt, lyssningsövningar med eget uttal, dra ord till betydelse, betyg från svarstid, omprov tills rätt och dygnsgräns 04:00.
+- Kvar: "Studera inte det här ordet" (väntar på produktägarens beslut) och test på riktig iPhone.
 
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.

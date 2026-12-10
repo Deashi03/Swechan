@@ -1,0 +1,64 @@
+/**
+ * Avslutningen (1.0, etapp 2): medalj, ringar och siffror som räknas upp landar på slutmusikens
+ * ackord (fx.ts: HIT_TIMES, FINALE_AT), med konfetti och fyrverkeri. Jonathan står kvar.
+ * Med "minska rörelse" visas allt direkt och utan partiklar.
+ */
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { FINALE_AT, HIT_TIMES, reduced } from '../../feedback/fx';
+import { finishSessionFx } from '../../feedback/sessionFx';
+import { Icon } from '../components/Icon';
+import { Jonathan } from '../components/Jonathan';
+import { useEnterToContinue } from '../exercises/AnswerBox';
+
+function CountUp({ to, suffix = '', delayMs = 0 }: { to: number; suffix?: string; delayMs?: number }) {
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (reduced()) { setN(to); return; }
+    let raf = 0;
+    const start = performance.now() + delayMs;
+    const tick = (t: number) => {
+      const k = Math.min(1, Math.max(0, (t - start) / 700));
+      setN(Math.round(to * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [to, delayMs]);
+  return <>{n}{suffix}</>;
+}
+
+export type SummaryTile = { value: number; suffix?: string; label: string };
+
+export function SessionSummary({ title, tiles, note, actions, onDone, doneLabel }: { title: string; tiles: SummaryTile[]; note?: ReactNode; actions?: ReactNode; onDone: () => void; doneLabel: string }) {
+  const played = useRef(false);
+  useEffect(() => { if (!played.current) { played.current = true; finishSessionFx(); } }, []);
+  useEnterToContinue(onDone);
+  const at = (s: number) => `calc(var(--lag, 0ms) + ${Math.round(s * 1000)}ms)`;
+  return (
+    <div className="summary celebrate">
+      <div className="summary-rays" aria-hidden />
+      <div className="medal-wrap" aria-hidden>
+        {HIT_TIMES.map((t, i) => <i className={`shock${t === FINALE_AT ? ' big' : ''}`} style={{ animationDelay: at(t) }} key={i} />)}
+        <div className="medal" style={{ animationDelay: at(FINALE_AT) }}><Icon name="check" size={52} /></div>
+      </div>
+      <h1 className="done-title" aria-label={title}>
+        {[...title].map((ch, i) => <span aria-hidden key={i} style={{ animationDelay: at(0.25 + i * 0.03) }}>{ch === ' ' ? ' ' : ch}</span>)}
+      </h1>
+      <Jonathan mood="cheer" size={72} />
+      <div className="summary-tiles">
+        {tiles.map((t, i) => {
+          const d = HIT_TIMES[Math.min(i, HIT_TIMES.length - 1)]!;
+          return (
+            <div className="summary-tile" key={t.label} style={{ animationDelay: at(d) }}>
+              <strong><CountUp to={t.value} suffix={t.suffix} delayMs={d * 1000} /></strong>
+              <span>{t.label}</span>
+            </div>
+          );
+        })}
+      </div>
+      {note}
+      <button className="btn block" onClick={onDone}>{doneLabel}</button>
+      {actions}
+    </div>
+  );
+}

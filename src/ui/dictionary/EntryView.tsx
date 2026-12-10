@@ -11,6 +11,7 @@ import { href } from '../app/router';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { SpeakButton } from '../components/SpeakButton';
+import { PronunciationButton } from '../components/Pronunciation';
 import { toast } from '../components/Toast';
 import { ComparisonView } from './ComparisonView';
 import { SvText } from '../components/SvText';
@@ -65,6 +66,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
           {infl.kind === 'verb' && infl.particle && <span className="badge">partikelverb</span>}
           {infl.kind === 'noun' && infl.indefPl === null && <span className="badge">ingen plural</span>}
           <span className="badge">nivå {entry.level}</span>
+          <PronunciationButton word={entry.lemma} />
         </div>
         {entry.pronunciationNote && <p className="small muted" style={{ marginTop: 6 }}>Uttal: {entry.pronunciationNote}</p>}
       </header>

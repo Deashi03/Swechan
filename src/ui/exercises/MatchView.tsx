@@ -1,0 +1,118 @@
+/**
+ * Dra ord till betydelse (1.0, etapp 8). Varje svenskt ord dras till sin japanska betydelse – eller
+ * trycks: först ordet, sedan betydelsen. Ett par som hamnar rätt låses med ett litet ljud.
+ * Ett feldrag är inte ett fel (japanska appen 0.12): paret skakar till och kan provas igen.
+ * Ett markerat val är blått, aldrig rött (japanska appen 0.4).
+ */
+import { useRef, useState } from 'react';
+import { emit } from '../../feedback/events';
+import { fx } from '../../feedback/fx';
+import type { ExerciseResult, MatchExercise } from '../../learning/exercises/types';
+import { Ja } from '../components/Ja';
+import { FrameFoot } from '../session/SessionFrame';
+import { Instruction } from './ExerciseView';
+import { useEnterToContinue } from './AnswerBox';
+
+export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: ExerciseResult) => void }) {
+  const [done, setDone] = useState<Set<string>>(new Set());
+  const [selected, setSelected] = useState<string | null>(null);
+  const [shake, setShake] = useState<string | null>(null);
+  const misses = useRef(0);
+  const start = useRef<string | null>(null);
+  const finished = done.size === ex.words.length;
+  const doneRef = useRef(false);
+
+  const attempt = (wordId: string, meaningId: string) => {
+    if (done.has(wordId)) return;
+    if (wordId === meaningId) {
+      const next = new Set(done).add(wordId);
+      setDone(next);
+      setSelected(null);
+      fx.pop(next.size);
+      if (next.size === ex.words.length) emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: misses.current === 0 });
+    } else {
+      misses.current++;
+      setShake(`${wordId}|${meaningId}`);
+      setTimeout(() => setShake(null), 420);
+      setSelected(null);
+    }
+  };
+
+  const meaningAt = (x: number, y: number) => (document.elementFromPoint?.(x, y) as HTMLElement | null)?.closest<HTMLElement>('[data-meaning]')?.dataset.meaning ?? null;
+
+  const finish = () => {
+    if (doneRef.current) return;
+    doneRef.current = true;
+    onDone({ senseId: ex.senseId, dimension: ex.dimension, exerciseType: 'match', outcome: 'first', attempts: 1 });
+  };
+
+  return (
+    <div className="exercise">
+      <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
+      <div className="match-grid">
+        <div className="match-col" role="group" aria-label="Svenska ord">
+          {ex.words.map((w, i) => {
+            const isDone = done.has(w.senseId);
+            const shaking = shake?.startsWith(`${w.senseId}|`);
+            return (
+              <button
+                key={w.senseId}
+                type="button"
+                lang="sv"
+                className={`match-chip word${isDone ? ' done' : ''}${selected === w.senseId ? ' selected' : ''}${shaking ? ' shake' : ''}`}
+                style={{ '--i': i } as React.CSSProperties}
+                disabled={isDone}
+                aria-pressed={selected === w.senseId}
+                onPointerDown={() => { start.current = w.senseId; setSelected(w.senseId); }}
+                onPointerUp={(e) => {
+                  const m = meaningAt(e.clientX, e.clientY);
+                  if (m && start.current === w.senseId) attempt(w.senseId, m);
+                  start.current = null;
+                }}
+                onClick={() => setSelected(w.senseId)}
+              >
+                {w.label}
+              </button>
+            );
+          })}
+        </div>
+        <div className="match-col" role="group" aria-label="Betydelser">
+          {ex.meanings.map((m, i) => {
+            const isDone = done.has(m.senseId);
+            const shaking = shake?.endsWith(`|${m.senseId}`);
+            return (
+              <button
+                key={m.senseId}
+                type="button"
+                data-meaning={m.senseId}
+                className={`match-chip meaning${isDone ? ' done' : ''}${shaking ? ' shake' : ''}`}
+                style={{ '--i': i } as React.CSSProperties}
+                disabled={isDone}
+                onClick={() => { if (selected) attempt(selected, m.senseId); }}
+              >
+                <Ja text={m.label} className="ja-gloss" />
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      <FrameFoot>
+        {!finished && <p className="small muted match-help">Tryck på ett ord och sedan på dess betydelse, eller dra ordet dit. Feldrag räknas inte som fel.</p>}
+        {finished && <MatchDone onContinue={finish} />}
+      </FrameFoot>
+    </div>
+  );
+}
+
+function MatchDone({ onContinue }: { onContinue: () => void }) {
+  useEnterToContinue(onContinue);
+  return (
+    <>
+      <div className="answer-spacer" aria-hidden />
+      <div className="answer-box ok" role="status" aria-live="polite">
+        <div className="answer-title"><span className="answer-icon" aria-hidden>✓</span><strong>Alla par är klara!</strong></div>
+        <button type="button" className="btn block success" onClick={onContinue} autoFocus>Fortsätt</button>
+      </div>
+    </>
+  );
+}

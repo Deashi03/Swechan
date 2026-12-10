@@ -67,15 +67,15 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 
 `catalogId` (planering) och `moduleId` (publicerad lektion) är olika identiteter. Användardata refererar alltid `moduleId`/`senseId`, aldrig `catalogId`.
 
-## Användardata (IndexedDB `swechan`, Dexie-version 1)
+## Användardata (IndexedDB `swechan`, Dexie-version 2)
 
 | Tabell | Nyckel | Innehåll |
 |---|---|---|
-| `meta` | `key` | `settings`, `streak` (StreakState), `placement`, `installDate`, `restorePoint`, `personalLearn`, `onboarded` |
+| `meta` | `key` | `settings`, `streak` (StreakState), `placement`, `installDate`, `restorePoint`, `personalLearn`, `onboarded`, `pronunciations` (1.0: egna uttal, `{ skrivet ord i gemener: uttal }`) |
 | `cards` | `id` = `senseId|dimension` | Repetitionskort per betydelse och kunskapsdimension (`meaning`, `spelling`, `inflection`); `due`, `createdDate`, algoritmtillstånd `sched` |
-| `reviewEvents` | auto-id | Varje svar: senseId, dimension, övningstyp, fas (`learn/review/extra`), korrekt, antal försök, betyg, tid, studiedatum, nästa förfallotid, ev. sammanblandad betydelse |
-| `moduleProgress` | `moduleId` | Status, stegstatus, steg-1-plan + position + resultat, läsningens svar |
-| `dailySessions` | `date` | Dagens frysta repetitionsplan, index, klar-tider, avklarade moduler, extrarepetitioner |
+| `reviewEvents` | auto-id | Varje svar: senseId, dimension, övningstyp, fas (`learn/review/extra`), korrekt, antal försök, betyg, tid, studiedatum, nästa förfallotid, ev. sammanblandad betydelse; från 1.0 även `ms` (svarstid i flervalsfrågor), `hinted` (ledtråd använd) och `retry` (omprov som inte ändrade schemat) |
+| `moduleProgress` | `moduleId` | Status, stegstatus, steg-1-plan + position + resultat, läsningens svar. Planens övningar kan ha `retry` (kommer igen efter fel eller "Öva igen") och `partners` (övriga ord i dra-till-betydelse, 1.0) |
+| `dailySessions` | `date` | Dagens frysta repetitionsplan, index, klar-tider, avklarade moduler, extrarepetitioner; från version 2 även omprovskön `retryPlan` och `retryIndex` |
 | `savedWords` | `senseId` | Sparade ord, kö för inlärning utanför modul, `learnedAt` |
 
 Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen spårning).
@@ -85,7 +85,15 @@ Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen 
 - **Svåra ord** och **sammanblandade ordpar** beräknas ur `reviewEvents`.
 - **Statistik** (`stats/stats.ts`).
 
+### Inställningar (meta `settings`)
+Utöver tidigare fält finns från 1.0 `sound` (ljudeffekter), `haptics` (vibration), `audioLag` (ljudfördröjning 0–300 ms) och `jaInstruction` (instruktion på japanska). Saknade fält får standardvärden när inställningarna läses, så ingen migrering behövs.
+
+### Studiedag
+Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett pass kl. 01 räknas till föregående dag, både för dagens pass, streak och "kommer igen i morgon".
+
 ### Migrering
+- Version 2 (1.0): `dailySessions` får `retryPlan: []` och `retryIndex: 0`. Inga index ändras. Säkerhetskopior från version 1 uppgraderas på samma sätt i `migrateBackup()`.
+- Egna uttal (`pronunciations`) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.
 - Import: hela filen valideras med Zod först; nuvarande data sparas som `restorePoint`; ersättning sker i en enda transaktion (allt eller inget).
@@ -95,7 +103,7 @@ Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen 
 ```json
 {
   "format": "swechan-backup",
-  "backupVersion": 1,
+  "backupVersion": 2,
   "appVersion": "0.1.0",
   "exportedAt": "2026-11-04T10:00:00.000Z",
   "data": { "meta": [], "cards": [], "reviewEvents": [], "moduleProgress": [], "dailySessions": [], "savedWords": [] }

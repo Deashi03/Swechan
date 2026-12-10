@@ -1,143 +1,224 @@
 /**
- * Exercise presentation + answer handling (UI System) – Fjord layout (0.3).
- * Feedback policy: wrong answer → encourage a new try with an optional hint
- * (the answer is NOT revealed); second wrong answer → correct answer +
- * explanation. The result is shown in a bottom sheet with one "Fortsätt".
- * Typed exercises keep retry feedback inline so the iPhone keyboard never hides it.
+ * Exercise presentation + answer handling (UI System).
+ *
+ * 1.0 (rapporten från japanska appen, etapp 3–4 och 9): the question stands large and free in the
+ * middle of the session frame, the options glide in one at a time and the digit keys choose them.
+ * Everything that happens after an answer lands in the frame's foot (<FrameFoot>):
+ *  - Swechan keeps its two attempts: after the first wrong answer the chosen option shakes and the
+ *    hint is shown in the foot, where the eye already is (the answer is NOT revealed);
+ *  - after a right answer or the second wrong one the answer box rises from the foot: the word with
+ *    a speaker button, its Japanese meaning, an example sentence with translation, what the learner
+ *    chose if it was wrong, when the word comes back, and Fortsätt (+ "Öppna i ordboken" after an error).
+ * Ledtråd and "Jag vet inte" sit in a pull-out menu at the right edge in choice questions and next to
+ * Kontrollera in typed ones (the product owner's decision 10 December). The result also carries the
+ * response time and whether the hint was used (etapp 9: rating from response time and hint).
  */
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { learnConfig } from '../../config/appConfig';
 import { emit } from '../../feedback/events';
+import { burst } from '../../feedback/fx';
+import { getSpeech } from '../../audio/speech';
 import { checkTypedAnswer, type NearMiss } from '../../learning/answerCheck';
-import { isChoice, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
-import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { isChoice, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
+import { useSettings } from '../app/hooks';
 import { Ja, LangText } from '../components/Ja';
 import { fitWord } from '../components/fitWord';
+import { Icon } from '../components/Icon';
 import { WordImage } from '../components/WordImage';
+import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
+import { FrameFoot } from '../session/SessionFrame';
+import { AnswerBox } from './AnswerBox';
+import { MatchView } from './MatchView';
 import { pictureMode } from './pictureMode';
 
 type Props = { exercise: ExerciseInstance; onDone: (r: ExerciseResult) => void };
 
 export function ExerciseView({ exercise, onDone }: Props) {
+  if (isMatch(exercise)) return <MatchView ex={exercise} onDone={onDone} />;
   return isChoice(exercise) ? <ChoiceView ex={exercise} onDone={onDone} /> : <TypedView ex={exercise} onDone={onDone} />;
 }
 
-function Instruction({ sv, ja }: { sv: string; ja: string }) {
+export function Instruction({ sv, ja }: { sv: string; ja: string }) {
+  const s = useSettings();
   return (
-    <div className="small muted" style={{ fontWeight: 600 }}>
-      <div>{sv}</div>
-      <Ja text={ja} className="xsmall" />
+    <div className="ex-instruction">
+      <h2 className="ex-instruction-sv">{sv}</h2>
+      {s.jaInstruction && <Ja text={ja} className="ex-instruction-ja" as="div" />}
     </div>
   );
 }
 
-function ResultSheet({ kind, title, children, onContinue }: { kind: 'ok' | 'fail'; title: React.ReactNode; children?: React.ReactNode; onContinue: () => void }) {
-  const ref = useRef<HTMLButtonElement>(null);
-  useEffect(() => { ref.current?.focus({ preventScroll: true }); }, []);
-  return (
-    <>
-      <div className="sheet-spacer" aria-hidden />
-      <div className={`feedback-sheet ${kind}`} role="status" aria-live="polite">
-        <div className="inner stack-sm">
-          <div className="title">{title}</div>
-          {children}
-          <button ref={ref} type="button" className={`btn block ${kind === 'ok' ? 'success' : ''}`} onClick={onContinue}>Fortsätt</button>
-        </div>
-      </div>
-    </>
-  );
+/** Wall-clock time; injectable through vi.useFakeTimers (Date.now). */
+const clock = () => Date.now();
+
+/** Is a dialog (dictionary, pronunciation, menu) open on top of the exercise? Keys then belong to it. */
+export const dialogOpen = () => !!document.querySelector('[role="dialog"][aria-modal="true"]');
+
+function RetryNote({ children }: { children: React.ReactNode }) {
+  return <div className="retry-note stack-sm" aria-live="polite">{children}</div>;
 }
 
-const KEYS = ['A', 'B', 'C', 'D', 'E'];
+function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) {
+  const s = useSettings();
+  const [playing, setPlaying] = useState(false);
+  const ready = useRef(false);
+  const play = () => {
+    setPlaying(true);
+    getSpeech().speak(text, {
+      rate: s.ttsRate,
+      onEnd: () => {
+        setPlaying(false);
+        // The options appear a second after the reading, so that the learner listens first (japanska appen).
+        if (!ready.current) setTimeout(() => { ready.current = true; onReady(); }, 1000);
+      },
+    });
+  };
+  // Started in the same task as the tap that showed the question (iPhone only speaks in response to a tap).
+  useLayoutEffect(() => { play(); return () => getSpeech().stop(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <button type="button" className={`listen-btn${playing ? ' playing' : ''}`} onClick={play} aria-label="Lyssna igen">
+      <Icon name="speaker" size={40} />
+      <span>{playing ? 'Lyssna …' : 'Lyssna igen'}</span>
+    </button>
+  );
+}
 
 function ChoiceView({ ex, onDone }: { ex: ChoiceExercise; onDone: (r: ExerciseResult) => void }) {
   const [wrong, setWrong] = useState<number[]>([]);
   const [state, setState] = useState<'answering' | 'correct' | 'revealed'>('answering');
   const [showHint, setShowHint] = useState(false);
-  const dict = useDictionarySheet();
+  const [optionsReady, setOptionsReady] = useState(!ex.listen);
+  const shownAt = useRef(clock());
+  const firstMs = useRef<number | undefined>(undefined);
+  const optRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const doneRef = useRef(false);
 
-  const finish = () => {
+  useEffect(() => { if (optionsReady) shownAt.current = clock(); }, [optionsReady]);
+
+  const result = (): ExerciseResult => ({
+    senseId: ex.senseId, dimension: ex.dimension, exerciseType: ex.type,
+    outcome: state === 'revealed' ? 'failed' : wrong.length === 0 ? 'first' : 'retry',
+    attempts: Math.max(1, wrong.length + (state === 'correct' ? 1 : 0)),
+    ...(wrong.length ? { confusedWithSenseId: ex.options[wrong[0]!]!.senseId ?? undefined } : {}),
+    ...(firstMs.current !== undefined ? { ms: firstMs.current } : {}),
+    ...(showHint ? { hinted: true } : {}),
+  });
+
+  const finish = (again = false) => {
     if (doneRef.current) return;
     doneRef.current = true;
-    onDone({
-      senseId: ex.senseId, dimension: ex.dimension, exerciseType: ex.type,
-      outcome: state === 'revealed' ? 'failed' : wrong.length === 0 ? 'first' : 'retry',
-      attempts: Math.max(1, wrong.length + (state === 'correct' ? 1 : 0)),
-      ...(wrong.length ? { confusedWithSenseId: ex.options[wrong[0]!]!.senseId ?? undefined } : {}),
-    });
+    onDone({ ...result(), ...(again ? { again: true } : {}) });
   };
 
   const choose = (i: number) => {
-    if (state !== 'answering' || wrong.includes(i)) return;
-    if (i === ex.correctIndex) { setState('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: wrong.length === 0 }); return; }
+    if (state !== 'answering' || wrong.includes(i) || !optionsReady) return;
+    firstMs.current ??= clock() - shownAt.current;
+    if (i === ex.correctIndex) {
+      setState('correct');
+      burst(optRefs.current[i]);
+      emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: wrong.length === 0 });
+      return;
+    }
     const next = [...wrong, i];
     setWrong(next);
     emit({ type: 'answer_incorrect', senseId: ex.senseId });
     if (next.length >= learnConfig.maxAttempts) setState('revealed');
   };
 
-  const correct = ex.options[ex.correctIndex]!;
-  const wordCard = ex.promptLang === 'sv' && (ex.type === 'meaning_choice');
+  const giveUp = () => {
+    if (state !== 'answering') return;
+    firstMs.current ??= clock() - shownAt.current;
+    setState('revealed');
+    emit({ type: 'answer_incorrect', senseId: ex.senseId });
+  };
+
+  // Digit keys choose an option (1–4), as in the Japanese app.
+  useEffect(() => {
+    if (state !== 'answering') return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey || dialogOpen()) return;
+      const n = Number(e.key);
+      if (Number.isInteger(n) && n >= 1 && n <= ex.options.length) { e.preventDefault(); choose(n - 1); }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
+
+  // After the answer the box rises from the foot and the middle shrinks; keep the right option in view.
+  useEffect(() => {
+    if (state === 'answering') return;
+    const t = setTimeout(() => optRefs.current[ex.correctIndex]?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' }), 120);
+    return () => clearTimeout(t);
+  }, [state, ex.correctIndex]);
+
   const pictures = ex.options.some((o) => o.image);
+  const wordCard = ex.promptLang === 'sv' && (ex.type === 'meaning_choice');
+  const drawer: DrawerItem[] = state === 'answering' && wrong.length === 0 && optionsReady ? [
+    ...(ex.hint && !showHint ? [{ key: 'hint', title: 'Ledtråd', note: 'Visar en ledtråd. Svaret räknas som lite svårare.', icon: 'search' as const, onSelect: () => setShowHint(true) }] : []),
+    { key: 'idk', title: 'Jag vet inte', note: 'Visar rätt svar. Ordet kommer igen.', icon: 'close' as const, tone: 'bad' as const, onSelect: giveUp },
+  ] : [];
+
   return (
-    <div className="stack">
+    <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      <div className="card stack-sm" style={{ padding: '22px 20px', borderRadius: 'var(--r-xl)' }}>
+      <div className="ex-prompt">
+        {ex.listen && <ListenPrompt text={ex.listen} onReady={() => setOptionsReady(true)} />}
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={200} mode={pictureMode(ex.type)} /></div>}
         {ex.prompt && (ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
-          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' ? 'prompt-word fit-word' : ''} {...fitWord(ex.prompt)} /></div>)}
+          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' ? 'prompt-word fit-word' : 'prompt-sentence'} {...fitWord(ex.prompt)} /></div>)}
         {ex.subPrompt && (
-          <div className="small" style={{ background: 'var(--c-primary-tint)', borderRadius: 12, padding: '10px 12px' }}>
+          <div className="ex-subprompt">
             <LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" />
           </div>
         )}
       </div>
-      <div className={`options ${pictures ? 'image-grid' : ''}`} role="group" aria-label="Svarsalternativ">
-        {ex.options.map((o, i) => {
-          const cls = (state !== 'answering' && i === ex.correctIndex) ? 'correct' : wrong.includes(i) ? 'wrong' : state !== 'answering' ? 'dim' : '';
-          const answered = state !== 'answering' || wrong.includes(i);
-          return o.image ? (
-            <button key={i} className={`option image-option ${cls}`} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${KEYS[i]}`}>
-              <WordImage senseId={o.image} size={140} label={answered ? o.label : `Bild ${KEYS[i]}`} />
-              {answered && <span className="opt-label" lang="sv">{o.label}</span>}
-              <span className="opt-key" aria-hidden>{cls === 'correct' ? '✓' : KEYS[i]}</span>
-            </button>
-          ) : (
-            <button key={i} className={`option ${cls}`} onClick={() => choose(i)} disabled={answered}>
-              <LangText text={o.label} lang={o.lang} jaClassName="ja-gloss" />
-              <span className="opt-key" aria-hidden>{cls === 'correct' ? '✓' : KEYS[i]}</span>
-            </button>
-          );
-        })}
-      </div>
-      {state === 'answering' && wrong.length > 0 && (
-        <div className="feedback retry stack-sm" aria-live="polite">
-          <div><strong>Inte riktigt – försök igen!</strong> <Ja text="もう{一度|いちど}！" className="small" /></div>
-          {ex.hint && (showHint ? <div className="small"><LangText text={ex.hint.text} lang={ex.hint.lang} jaClassName="ja-word" /></div> : <button className="btn ghost small" onClick={() => setShowHint(true)}>Visa ledtråd</button>)}
+      {optionsReady ? (
+        <div className={`options ${pictures ? 'image-grid' : ''}`} role="group" aria-label="Svarsalternativ">
+          {ex.options.map((o, i) => {
+            const cls = (state !== 'answering' && i === ex.correctIndex) ? 'correct' : wrong.includes(i) ? 'wrong' : state !== 'answering' ? 'dim' : '';
+            const answered = state !== 'answering' || wrong.includes(i);
+            const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? '✓' : i + 1}</span>;
+            return o.image ? (
+              <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option image-option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${i + 1}`}>
+                <WordImage senseId={o.image} size={140} label={answered ? o.label : `Bild ${i + 1}`} />
+                {answered && <span className="opt-label" lang="sv">{o.label}</span>}
+                {key}
+              </button>
+            ) : (
+              <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered}>
+                {key}
+                <LangText text={o.label} lang={o.lang} jaClassName="ja-gloss" />
+              </button>
+            );
+          })}
         </div>
-      )}
-      {state === 'answering' && wrong.length === 0 && (
-        <div className="row">
-          {ex.hint && !showHint && <button className="btn ghost small" onClick={() => setShowHint(true)}>Ledtråd</button>}
-          {showHint && ex.hint && <div className="small muted grow"><LangText text={ex.hint.text} lang={ex.hint.lang} jaClassName="ja-word" /></div>}
-          <button className="btn ghost small" style={{ marginLeft: 'auto' }} onClick={() => { setState('revealed'); emit({ type: 'answer_incorrect', senseId: ex.senseId }); }}>Jag vet inte</button>
-        </div>
-      )}
-      {state === 'correct' && (
-        <ResultSheet kind="ok" title={<>Rätt! <Ja text="{正解|せいかい}" className="small" /></>} onContinue={finish}>
-          {ex.explanation && <div className="small"><LangText text={ex.explanation.text} lang={ex.explanation.lang} jaClassName="ja-word" /></div>}
-          {ex.note && <div className="small muted"><LangText text={ex.note.text} lang={ex.note.lang} jaClassName="ja-word" /></div>}
-        </ResultSheet>
-      )}
-      {state === 'revealed' && (
-        <ResultSheet kind="fail" title={<>Rätt svar: <LangText text={correct.label} lang={correct.lang} jaClassName="ja-gloss" /></>} onContinue={finish}>
-          {ex.explanation && <div className="small"><LangText text={ex.explanation.text} lang={ex.explanation.lang} jaClassName="ja-word" /></div>}
-          {ex.note && <div className="small muted"><LangText text={ex.note.text} lang={ex.note.lang} jaClassName="ja-word" /></div>}
-          <button type="button" className="btn ghost small" style={{ alignSelf: 'flex-start', paddingLeft: 0 }} onClick={() => dict.open({ senseId: ex.senseId })}>Öppna i ordboken</button>
-        </ResultSheet>
-      )}
+      ) : <div className="options-wait" aria-hidden />}
+      <FrameFoot>
+        {state === 'answering' && wrong.length > 0 && (
+          <RetryNote>
+            <div><strong>Inte riktigt – försök igen!</strong> <Ja text="もう{一度|いちど}！" className="small" /></div>
+            {ex.hint && <div className="small"><LangText text={ex.hint.text} lang={ex.hint.lang} jaClassName="ja-word" /></div>}
+          </RetryNote>
+        )}
+        {state === 'answering' && wrong.length === 0 && showHint && ex.hint && (
+          <RetryNote>
+            <div className="xsmall muted" style={{ fontWeight: 800 }}>Ledtråd</div>
+            <div className="small"><LangText text={ex.hint.text} lang={ex.hint.lang} jaClassName="ja-word" /></div>
+          </RetryNote>
+        )}
+        {state !== 'answering' && (
+          <AnswerBox
+            ok={state === 'correct'}
+            result={result()}
+            exercise={ex}
+            chosen={wrong.length ? ex.options[wrong[0]!] : undefined}
+            onContinue={() => finish(false)}
+            onAgain={() => finish(true)}
+          />
+        )}
+      </FrameFoot>
+      <EdgeDrawer items={drawer} label="Ledtråd och fler val" />
     </div>
   );
 }
@@ -148,26 +229,33 @@ const NEAR_MISS_MSG: Record<Exclude<NearMiss, null>, { sv: string; ja: string }>
   typo: { sv: 'Nästan! Kontrollera stavningen.', ja: 'おしい！つづりを{確認|かくにん}しましょう。' },
 };
 
+let formSeq = 0;
+
 function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResult) => void }) {
   const [value, setValue] = useState('');
   const [attempts, setAttempts] = useState(0);
   const [state, setState] = useState<'answering' | 'correct' | 'revealed'>('answering');
   const [near, setNear] = useState<NearMiss>(null);
   const [wrongOnce, setWrongOnce] = useState(false);
+  const [showHint, setShowHint] = useState(false);
   const input = useRef<HTMLInputElement>(null);
-  const dict = useDictionarySheet();
   const doneRef = useRef(false);
+  const [formId] = useState(() => `typed-${++formSeq}`);
 
   useEffect(() => { input.current?.focus({ preventScroll: true }); }, []);
 
-  const finish = () => {
+  const result = (): ExerciseResult => ({
+    senseId: ex.senseId, dimension: ex.dimension, exerciseType: ex.type,
+    outcome: state === 'revealed' ? 'failed' : wrongOnce ? 'retry' : 'first',
+    attempts: Math.max(1, attempts),
+    // Typing speed on a phone says nothing about how well the word is known (japanska appen 0.3): no time is recorded.
+    ...(showHint ? { hinted: true } : {}),
+  });
+
+  const finish = (again = false) => {
     if (doneRef.current) return;
     doneRef.current = true;
-    onDone({
-      senseId: ex.senseId, dimension: ex.dimension, exerciseType: ex.type,
-      outcome: state === 'revealed' ? 'failed' : wrongOnce ? 'retry' : 'first',
-      attempts: Math.max(1, attempts),
-    });
+    onDone({ ...result(), ...(again ? { again: true } : {}) });
   };
 
   const end = (s: 'correct' | 'revealed') => { input.current?.blur(); setState(s); };
@@ -175,7 +263,7 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
   const submit = () => {
     if (state !== 'answering' || !value.trim()) return;
     const r = checkTypedAnswer(value, ex.accepted, ex.otherForms);
-    if (r.correct) { setAttempts((a) => a + 1); end('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
+    if (r.correct) { setAttempts((a) => a + 1); end('correct'); burst(input.current); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
     setWrongOnce(true);
     emit({ type: 'answer_incorrect', senseId: ex.senseId });
@@ -184,6 +272,8 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
     if (used >= learnConfig.maxAttempts) end('revealed');
     else input.current?.select();
   };
+
+  const giveUp = () => { setAttempts((a) => Math.max(1, a)); end('revealed'); emit({ type: 'answer_incorrect', senseId: ex.senseId }); };
 
   const insert = (ch: string) => {
     const el = input.current;
@@ -196,16 +286,16 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
 
   const cls = state === 'correct' ? 'correct' : state === 'revealed' ? 'wrong' : '';
   return (
-    <div className="stack">
+    <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      <div className="card stack-sm" style={{ padding: '20px', borderRadius: 'var(--r-xl)' }}>
+      <div className="ex-prompt">
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={150} /></div>}
         {ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
           : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className="prompt-word fit-word" {...fitWord(ex.prompt)} /></div>}
-        {ex.subPrompt && <div className="small muted"><LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" /></div>}
+        {ex.subPrompt && <div className="ex-subprompt small"><LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" /></div>}
       </div>
-      <form className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (state === 'answering') submit(); }}>
+      <form id={formId} className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (state === 'answering') submit(); }}>
         <div className="row" style={{ flexWrap: 'wrap' }}>
           {ex.frame?.[0] && <span style={{ fontSize: 'var(--fs-lg)' }}>{ex.frame[0]}</span>}
           <input
@@ -222,41 +312,39 @@ function TypedView({ ex, onDone }: { ex: TypedExercise; onDone: (r: ExerciseResu
             spellCheck={false}
             enterKeyHint="done"
             aria-label="Ditt svar"
-            onFocus={(e) => setTimeout(() => e.target.scrollIntoView?.({ block: 'center', behavior: 'smooth' }), 250)}
           />
           {ex.frame?.[1] && <span style={{ fontSize: 'var(--fs-lg)' }}>{ex.frame[1]}</span>}
         </div>
         {state === 'answering' && (
           <div className="keys" aria-label="Svenska bokstäver">
-            {['å', 'ä', 'ö'].map((ch) => <button type="button" key={ch} className="key" onClick={() => insert(ch)} aria-label={`Skriv ${ch}`}>{ch}</button>)}
-          </div>
-        )}
-        {state === 'answering' && wrongOnce && (
-          <div className="feedback retry stack-sm" aria-live="polite">
-            <strong>{near ? NEAR_MISS_MSG[near].sv : 'Inte riktigt – försök igen!'}</strong>
-            <Ja text={near ? NEAR_MISS_MSG[near].ja : 'もう{一度|いちど}！'} className="small" as="div" />
-            <div className="small">Ledtråd: {ex.hint}</div>
-          </div>
-        )}
-        {state === 'answering' && (
-          <div className="row">
-            <button type="button" className="btn ghost small" onClick={() => { setAttempts((a) => Math.max(1, a)); end('revealed'); emit({ type: 'answer_incorrect', senseId: ex.senseId }); }}>Visa svaret</button>
-            <button type="submit" className="btn grow" disabled={!value.trim()}>Kontrollera</button>
+            {/* Buttons must not take the focus from the text field (the iPhone keyboard would close). */}
+            {['å', 'ä', 'ö'].map((ch) => <button type="button" key={ch} className="key" onPointerDown={(e) => e.preventDefault()} onClick={() => insert(ch)} aria-label={`Skriv ${ch}`}>{ch}</button>)}
           </div>
         )}
       </form>
-      {state === 'correct' && (
-        <ResultSheet kind="ok" title={<>Rätt! <Ja text="{正解|せいかい}" className="small" /></>} onContinue={finish}>
-          <div className="small">{ex.frame ? `${ex.frame[0]}${ex.accepted[0]}${ex.frame[1]}` : ex.accepted[0]}</div>
-        </ResultSheet>
-      )}
-      {state === 'revealed' && (
-        <ResultSheet kind="fail" title={<>Rätt svar: {ex.accepted[0]}</>} onContinue={finish}>
-          {ex.frame && <div className="small">{ex.frame[0]}<strong>{ex.accepted[0]}</strong>{ex.frame[1]}</div>}
-          {ex.explanation && <div className="small"><LangText text={ex.explanation.text} lang={ex.explanation.lang} jaClassName="ja-word" /></div>}
-          <button type="button" className="btn ghost small" style={{ alignSelf: 'flex-start', paddingLeft: 0 }} onClick={() => dict.open({ senseId: ex.senseId })}>Öppna i ordboken</button>
-        </ResultSheet>
-      )}
+      <FrameFoot>
+        {state === 'answering' && wrongOnce && (
+          <RetryNote>
+            <strong>{near ? NEAR_MISS_MSG[near].sv : 'Inte riktigt – försök igen!'}</strong>
+            <Ja text={near ? NEAR_MISS_MSG[near].ja : 'もう{一度|いちど}！'} className="small" as="div" />
+            <div className="small">Ledtråd: {ex.hint}</div>
+          </RetryNote>
+        )}
+        {state === 'answering' && !wrongOnce && showHint && (
+          <RetryNote><div className="small">Ledtråd: {ex.hint}</div></RetryNote>
+        )}
+        {state === 'answering' && (
+          <div className="row typed-actions">
+            {!wrongOnce && !showHint && <button type="button" className="btn ghost small" onPointerDown={(e) => e.preventDefault()} onClick={() => setShowHint(true)}>Ledtråd</button>}
+            <button type="button" className="btn ghost small" onPointerDown={(e) => e.preventDefault()} onClick={giveUp}>Jag vet inte</button>
+            <button type="submit" form={formId} className="btn grow" disabled={!value.trim()} onPointerDown={(e) => e.preventDefault()}>Kontrollera</button>
+          </div>
+        )}
+        {state !== 'answering' && (
+          <AnswerBox ok={state === 'correct'} result={result()} exercise={ex} onContinue={() => finish(false)} onAgain={() => finish(true)} />
+        )}
+      </FrameFoot>
     </div>
   );
 }
+

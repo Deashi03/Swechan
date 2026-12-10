@@ -4,6 +4,7 @@ import { getContent } from './content/repository';
 import { App } from './ui/app/App';
 import { applyVersionReset, loadDevState } from './dev/devTools';
 import './ui/styles/global.css';
+import './ui/styles/session.css';
 
 function renderFatal(message: string) {
   document.getElementById('root')!.innerHTML = `<div style="padding:24px;font-family:sans-serif"><h1>Swechan kunde inte starta</h1><p>${message}</p><p>Din sparade progression påverkas inte.</p></div>`;
