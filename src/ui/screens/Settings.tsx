@@ -113,7 +113,7 @@ export function SettingsScreen() {
       <section className="card stack-sm">
         <h2>Studier</h2>
         <label className="row between">
-          <span>Repetitionsuppgifter per dag<br /><span className="xsmall muted">Standard {sessionConfig.defaultDailyReviewCount}. Gäller från nästa dag.</span></span>
+          <span>Högst antal ord att repetera per dag<br /><span className="xsmall muted">Standard {sessionConfig.defaultDailyReviewCount}. Du repeterar bara de ord som ska repeteras, högst så här många. Gäller från nästa dag.</span></span>
           <span className="row">
             <button className="icon-btn" aria-label="Minska" onClick={() => updateSettings({ dailyReviewCount: s.dailyReviewCount - 5 })}>−</button>
             <strong aria-live="polite">{s.dailyReviewCount}</strong>

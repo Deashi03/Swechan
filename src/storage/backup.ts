@@ -11,13 +11,18 @@
 import { z } from 'zod';
 import { APP_VERSION } from '../config/appConfig';
 import { DATA_VERSION, getDb, USER_TABLES } from './db';
+import { mergeCards, migrateDailyV3 } from './migrateV3';
 import { reloadPronunciations } from '../audio/pronunciation';
 import { reloadAcceptedAnswers } from '../learning/acceptedAnswers';
 
 export const BACKUP_FORMAT = 'swechan-backup';
 
+const Evidence = z.object({ ok: z.number().optional(), miss: z.number().optional() });
+const Rating = z.enum(['again', 'hard', 'good', 'easy']);
 const Card = z.object({
-  id: z.string(), senseId: z.string(), dimension: z.enum(['meaning', 'spelling', 'inflection']),
+  id: z.string(), senseId: z.string(), track: z.enum(['active', 'passive']),
+  skills: z.object({ text: Evidence.optional(), listen: Evidence.optional(), write: Evidence.optional(), inflect: Evidence.optional() }),
+  recent: z.array(Rating), reviews: z.number(), lastType: z.string().optional(), lastSkill: z.enum(['text', 'listen', 'write', 'inflect']).optional(),
   createdDate: z.string(), createdAt: z.number(), due: z.number(),
   sched: z.object({ algorithm: z.literal('fsrs'), stability: z.number(), difficulty: z.number(), state: z.number(), scheduledDays: z.number(), learningSteps: z.number(), reps: z.number(), lapses: z.number(), lastReview: z.number().optional() }),
   source: z.enum(['module', 'personal']),
@@ -27,6 +32,8 @@ const Event = z.object({
   exerciseType: z.string(), phase: z.enum(['learn', 'review', 'extra']), correct: z.boolean(), attempts: z.number(),
   rating: z.enum(['again', 'hard', 'good', 'easy']).optional(), at: z.number(), date: z.string(), nextDue: z.number().optional(), confusedWithSenseId: z.string().optional(),
   ms: z.number().optional(), hinted: z.boolean().optional(), retry: z.boolean().optional(), implied: z.boolean().optional(),
+  skill: z.enum(['text', 'listen', 'write', 'inflect']).optional(), predicted: z.number().optional(), stabilityBefore: z.number().optional(),
+  difficultyBefore: z.number().optional(), elapsedDays: z.number().optional(), probe: z.boolean().optional(),
 });
 const StepStatus = z.enum(['not_started', 'in_progress', 'completed']);
 const Progress = z.object({
@@ -86,6 +93,15 @@ export function migrateBackup(raw: unknown): unknown {
       d.retryIndex ??= 0;
     }
     b.backupVersion = 2;
+  }
+  // v2 → v3 (1.3): one review card per sense; daily plans use the new card ids.
+  if (b?.backupVersion === 2) {
+    const data = (raw as { data?: { cards?: never[]; reviewEvents?: never[]; dailySessions?: never[] } }).data;
+    if (data) {
+      data.cards = mergeCards(data.cards ?? [], data.reviewEvents ?? []) as never[];
+      data.dailySessions = (data.dailySessions ?? []).map((d) => migrateDailyV3(d)) as never[];
+    }
+    b.backupVersion = 3;
   }
   return raw;
 }

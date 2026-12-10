@@ -4,12 +4,13 @@
  * before it enters the review pool.
  */
 import { getContent } from '../content/repository';
-import { dimensionsForWord, newLearnSession } from '../learning/learnPlan';
+import { newLearnSession, wordsFromLearn } from '../learning/learnPlan';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
-import { addWordsToReview, outcomeToRating } from '../repetition/reviewService';
+import { addWordsToReview } from '../repetition/reviewService';
+import { getSettings } from '../storage/settings';
 import { getDb, getMeta, setMeta } from '../storage/db';
-import type { Dimension, LearnSessionState, Rating } from '../storage/types';
+import type { LearnSessionState } from '../storage/types';
 
 export async function toggleSaved(senseId: string, at: Date = clockNow()): Promise<boolean> {
   const db = getDb();
@@ -61,13 +62,8 @@ export async function finishPersonalLearn(at: Date = clockNow()): Promise<void> 
   if (!pl) return;
   const repo = getContent();
   const today = await todayStudyDate(at);
-  const words = pl.senseIds.map((senseId) => {
-    const dims = dimensionsForWord({ senseId, active: true }, repo);
-    const ratings: Partial<Record<Dimension, Rating>> = {};
-    for (const d of dims) { const r = pl.learn.results[`${senseId}|${d}`]; ratings[d] = r ? outcomeToRating(r) : 'hard'; }
-    return { senseId, dimensions: dims, ratings };
-  });
-  await addWordsToReview(words, 'personal', at, today);
+  const words = wordsFromLearn(pl.senseIds.map((senseId) => ({ senseId, active: true })), pl.learn, repo);
+  await addWordsToReview(words, 'personal', at, today, (await getSettings()).timeZone);
   const db = getDb();
   for (const id of pl.senseIds) {
     const w = await db.savedWords.get(id);

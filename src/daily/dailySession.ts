@@ -2,7 +2,7 @@
  * Daily Session System.
  *
  * A study day = (A) mandatory review of earlier-learned words + (B) one
- * completed module, in any order. Today's review plan is fixed when the day
+ * module with steps 1 and 2 done (1.3: the conversation is optional), in any order. Today's review plan is fixed when the day
  * starts so progress like "7/25" survives app restarts. Words learned today
  * are never part of today's mandatory review.
  */
@@ -12,7 +12,8 @@ import { emit } from '../feedback/events';
 import type { ExerciseResult } from '../learning/exercises/types';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
-import { applyImpliedMeaning, applyReview, getDifficultCardIds, logRetryEvent } from '../repetition/reviewService';
+import { applyReview, logRetryEvent } from '../repetition/reviewService';
+import { engineConfig } from '../repetition/engine';
 import { getScheduler } from '../repetition/fsrsScheduler';
 import { selectReviewCards, isDue, pairKey } from '../repetition/selection';
 import { addDays } from '../lib/date';
@@ -32,6 +33,16 @@ async function liveCards() {
   return (await getDb().cards.toArray()).filter((c) => repo.hasSense(c.senseId));
 }
 
+/**
+ * Cards due by the end of today, read through the due index (1.3): a day's review no longer reads the
+ * whole pool. Two days ahead is a safe superset for any time zone and day-start hour; `isDue` decides.
+ */
+async function dueCards(at: Date, today: string, timeZone: string | null) {
+  const repo = getContent();
+  const bound = at.getTime() + 2 * 86_400_000;
+  return (await getDb().cards.where('due').below(bound).toArray()).filter((c) => repo.hasSense(c.senseId) && isDue(c, today, timeZone));
+}
+
 /** Sense pairs confused in the last two weeks (1.0): they are kept apart in the day's order. Reads only those days. */
 async function recentConfusions(today: string): Promise<Set<string>> {
   const events = await getDb().reviewEvents.where('date').aboveOrEqual(addDays(today, -14)).toArray();
@@ -40,17 +51,21 @@ async function recentConfusions(today: string): Promise<Set<string>> {
   return out;
 }
 
-async function planReview(at: Date, today: string, limit: number, exclude?: Set<string>) {
+async function planReview(at: Date, today: string, limit: number, exclude?: Set<string>, floor: number = engineConfig.dailyFloor) {
   const settings = await getSettings();
   const sch = getScheduler();
+  const due = await dueCards(at, today, settings.timeZone);
+  const eligibleDue = due.filter((c) => c.createdDate < today && !exclude?.has(c.id)).length;
+  // The whole pool is read only when the floor has to be filled with not-yet-due cards.
+  const cards = eligibleDue >= Math.min(floor, limit) ? due : await liveCards();
   return selectReviewCards({
-    cards: await liveCards(),
+    cards,
+    floor,
     now: at,
     today,
     timeZone: settings.timeZone,
     limit,
     retrievability: (c) => sch.retrievability({ sched: c.sched, due: c.due }, at),
-    difficultCardIds: await getDifficultCardIds(),
     confusedPairs: await recentConfusions(today),
     topicOf: (senseId) => getContent().getLex(senseId)?.sense.tags?.[0],
     excludeCardIds: exclude,
@@ -100,15 +115,13 @@ async function maybeCompleteDay(rec: DailySessionRecord, at: Date): Promise<Dail
 /** Record one answered task of today's mandatory review. */
 export async function completeReviewItem(date: string, cardIdValue: string, result: ExerciseResult, at: Date = clockNow()): Promise<DailySessionRecord> {
   const db = getDb();
+  const { timeZone } = await getSettings();
   const rec = await db.transaction('rw', db.dailySessions, db.cards, db.reviewEvents, async () => {
     const r = await db.dailySessions.get(date);
     if (!r) throw new Error(`No daily session for ${date}`);
     if (r.reviewPlan[r.reviewIndex] !== cardIdValue) return r; // stale/duplicate submit – ignore
-    await applyReview(cardIdValue, result, 'review', at, date);
-    // 1.1: a right spelling also passes the meaning card; it is then not asked later today.
-    const implied = await applyImpliedMeaning(cardIdValue, result, 'review', at, date);
-    const plan = implied ? r.reviewPlan.filter((id, i) => i <= r.reviewIndex || id !== implied) : r.reviewPlan;
-    const next: DailySessionRecord = { ...r, reviewPlan: plan, reviewIndex: r.reviewIndex + 1, ...withRetry(r, cardIdValue, result) };
+    await applyReview(cardIdValue, result, 'review', at, date, timeZone);
+    const next: DailySessionRecord = { ...r, reviewIndex: r.reviewIndex + 1, ...withRetry(r, cardIdValue, result) };
     if (next.reviewIndex >= next.reviewPlan.length && !next.reviewCompletedAt) next.reviewCompletedAt = at.getTime();
     await db.dailySessions.put(next);
     return next;
@@ -150,22 +163,25 @@ export async function registerModuleCompletion(moduleId: string, at: Date = cloc
   return maybeCompleteDay(next, at);
 }
 
-/** Optional extra reviews beyond the daily target – most urgent first. */
+/**
+ * "Repetera 10 till" (1.3): the next due cards in the same order as the day's review; when nothing more
+ * is due, the weakest not-yet-due cards (practice ahead).
+ */
 export async function planExtraReviews(count: number, at: Date = clockNow()): Promise<string[]> {
   const db = getDb();
   const rec = await ensureDailySession(at);
   const today = rec.date;
   const reviewedToday = new Set((await db.reviewEvents.where('date').equals(today).toArray()).map((e) => e.cardId).filter((x): x is string => !!x));
   const exclude = new Set([...rec.reviewPlan, ...reviewedToday]);
-  return (await planReview(at, today, count, exclude)).cardIds;
+  return (await planReview(at, today, count, exclude, count)).cardIds;
 }
 
 export async function completeExtraReview(cardIdValue: string, result: ExerciseResult, at: Date = clockNow()): Promise<void> {
   const db = getDb();
   const today = await todayStudyDate(at);
+  const { timeZone } = await getSettings();
   await db.transaction('rw', db.dailySessions, db.cards, db.reviewEvents, async () => {
-    await applyReview(cardIdValue, result, 'extra', at, today);
-    await applyImpliedMeaning(cardIdValue, result, 'extra', at, today);
+    await applyReview(cardIdValue, result, 'extra', at, today, timeZone);
     const r = await db.dailySessions.get(today);
     if (r) await db.dailySessions.put({ ...r, extraReviewsDone: r.extraReviewsDone + 1 });
   });
@@ -181,7 +197,7 @@ export async function reviewLoad(at: Date = clockNow()): Promise<ReviewLoad> {
   const today = rec.date;
   const reviewedToday = new Set((await db.reviewEvents.where('date').equals(today).toArray()).map((e) => e.cardId));
   const remainingPlan = new Set(rec.reviewPlan.slice(rec.reviewIndex));
-  const due = (await liveCards()).filter((c) => c.createdDate < today && isDue(c, today, settings.timeZone) && !reviewedToday.has(c.id));
+  const due = (await dueCards(at, today, settings.timeZone)).filter((c) => c.createdDate < today && !reviewedToday.has(c.id));
   const debt = due.filter((c) => !remainingPlan.has(c.id)).length;
   return { dueToday: due.length, coveredToday: rec.reviewPlan.length, debt, warn: debt >= sessionConfig.debtWarningThreshold };
 }

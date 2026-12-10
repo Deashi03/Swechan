@@ -234,6 +234,12 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 - Förladdning bara av det som behövs, ordbokens bokstavslista, sökindex i bakgrunden, ingen Zod-validering i produktion, snabbare startdata, mätskriptet `npm run perf:app`.
 - "att" framför verb och upp till 75 repetitioner per dag.
 
+## v1.3 – Repetitionsmotorn E0–E3 (klar)
+- Ett kort per ord med färdigheter som turas om, stavfel skrivs om tills de är rätt, schemaregler S1–S4, bara förfallna kort med golv 10, dagen räknas efter ord + läsning, ord som redan finns prövas först, mätpunkter och simulator (`docs/REPETITION_PLAN_1.3.md`).
+
+## v1.4 – Repetitionsmotorn E4–E6 (planerad)
+- Böjning utan grundform, en/ett i repetitionen, prognos ("i morgon väntar …") och dagsstatistik.
+
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.
 - Ett befintligt överämne fylls på med visualiseringar (Vardag & hem först).

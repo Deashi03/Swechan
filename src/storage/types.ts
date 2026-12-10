@@ -27,18 +27,42 @@ export type SchedulerState = {
   lastReview?: number;
 };
 
+/**
+ * 1.3 (docs/REPETITION_PLAN_1.3.md): the skills a word is proven in. They share one schedule per sense;
+ * the skills take turns in the review (`pickSkill` in repetition/engine.ts).
+ *   text    – understands the word in writing (word → meaning, meaning → word, picture, sentence, nuance)
+ *   listen  – understands it when it is read aloud
+ *   write   – writes it from the Japanese meaning (active words)
+ *   inflect – writes the right form in a sentence (active words that inflect)
+ */
+export type Skill = 'text' | 'listen' | 'write' | 'inflect';
+export const SKILLS: readonly Skill[] = ['text', 'listen', 'write', 'inflect'];
+
+/** When a skill was last proven (`ok`) and last missed (`miss`) in a real review (ms epoch). */
+export type SkillEvidence = { ok?: number; miss?: number };
+
 export type ReviewCardRecord = {
-  /** `${senseId}|${dimension}` */
+  /** 1.3 (db v3): one card per sense, so the id is the senseId. (v1–v2: `${senseId}|${dimension}`.) */
   id: string;
   senseId: string;
-  dimension: Dimension;
-  /** Study date when the card entered the review pool (module completed / personal word learned). */
+  /** 1.3: active words are to be understood, written and (if they inflect) inflected; passive words understood. */
+  track: 'active' | 'passive';
+  /** Study date when the card entered the review pool (step 1 done / personal word learned). */
   createdDate: StudyDate;
   createdAt: number;
   /** ms epoch of next due time (indexed). */
   due: number;
   sched: SchedulerState;
   source: 'module' | 'personal';
+  /** 1.3: proof per skill from real reviews. */
+  skills: Partial<Record<Skill, SkillEvidence>>;
+  /** 1.3: the ratings of the last five real reviews, oldest first (problem words, 5.7). */
+  recent: Rating[];
+  /** 1.3: number of real reviews (the first two have their own scheduling rules, 5.4). */
+  reviews: number;
+  /** 1.3: exercise type and skill of the last real review (no type twice in a row; the retry tests the same skill). */
+  lastType?: string;
+  lastSkill?: Skill;
 };
 
 export type ExercisePhase = 'learn' | 'review' | 'extra';
@@ -67,6 +91,15 @@ export type ReviewEventRecord = {
   retry?: boolean;
   /** 1.1: the meaning card was passed because the word was spelled right on the first try (not answered itself). */
   implied?: boolean;
+  /** 1.3 measuring points (docs/REPETITION_PLAN_1.3.md 5.10): the skill tested, the model's recall chance just
+   * before the answer, stability and difficulty before it, and whole days since the previous review. */
+  skill?: Skill;
+  predicted?: number;
+  stabilityBefore?: number;
+  difficultyBefore?: number;
+  elapsedDays?: number;
+  /** 1.3: a word met again in a new module was tested before it was presented (5.6); counts as a review. */
+  probe?: boolean;
 };
 
 export type StepId = 'learn' | 'read' | 'converse';
@@ -75,7 +108,9 @@ export type StepStatus = 'not_started' | 'in_progress' | 'completed';
 
 export type LearnPlanItem =
   | { kind: 'intro'; senseId: string; batch?: number }
-  | { kind: 'exercise'; senseId: string; exerciseType: string; dimension: Dimension; retry?: boolean; batch?: number; /** 1.0: the other words of a drag-to-meaning exercise. */ partners?: string[] };
+  | { kind: 'exercise'; senseId: string; exerciseType: string; dimension: Dimension; retry?: boolean; batch?: number; /** 1.0: the other words of a drag-to-meaning exercise. */ partners?: string[];
+      /** 1.3: a word that already has a review card is tested first, without its word card (5.6). */ probe?: boolean;
+      /** 1.3: what follows a probe – one context question when it was right, the word as new when it was wrong. */ onRight?: LearnPlanItem[]; onWrong?: LearnPlanItem[] };
 
 /** Outcome of a sense/dimension during an introduction session. */
 export type LearnOutcome = 'first' | 'retry' | 'failed';
@@ -86,6 +121,8 @@ export type LearnSessionState = {
   index: number;
   /** key `${senseId}|${dimension}` */
   results: Record<string, LearnOutcome>;
+  /** 1.3: words marked "Jag kan redan det här ordet" (first rating Easy). */
+  known?: string[];
 };
 
 export type ModuleProgressRecord = {

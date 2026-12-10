@@ -17,7 +17,7 @@ describe('development tools', () => {
     await updateSettings({ dailyReviewCount: 20 });
     await setMeta('onboarded', true);
     await setMeta('appVersion', '0.0.1');
-    await addWordsToReview([{ senseId: 's.kök.1', dimensions: ['meaning'], ratings: {} }], 'module', env.now(), '2026-03-02');
+    await addWordsToReview([{ senseId: 's.kök.1', track: 'passive', rating: 'good' }], 'module', env.now(), '2026-03-02');
     expect(await applyVersionReset()).toBe(true);
     expect(await getDb().cards.count()).toBe(0);
     expect((await getSettings()).dailyReviewCount).toBe(20);

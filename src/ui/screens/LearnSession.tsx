@@ -17,7 +17,8 @@ import { isPractice, type ExerciseResult } from '../../learning/exercises/types'
 import { advanceLearnSession, isLearnSessionDone, markWordKnown, sessionProgress } from '../../learning/learnPlan';
 import { isWellBelowLevel } from '../../learning/placement';
 import { now, todayStudyDate } from '../../lib/clock';
-import { logLearnEvent } from '../../repetition/reviewService';
+import { applyProbe, logLearnEvent } from '../../repetition/reviewService';
+import { getSettings } from '../../storage/settings';
 import { getMeta } from '../../storage/db';
 import type { Dimension, LearnSessionState, PlacementResult } from '../../storage/types';
 import { Icon } from '../components/Icon';
@@ -111,9 +112,11 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
 
   const commit = (next: LearnSessionState, result?: ExerciseResult) => {
     const at = now();
+    const probe = item?.kind === 'exercise' && !!item.probe;
     setState(next);
     void saves.push(async () => {
-      if (result) await logLearnEvent(result, at, await todayStudyDate());
+      if (result && probe) await applyProbe(result, at, await todayStudyDate(), (await getSettings()).timeZone);
+      else if (result) await logLearnEvent(result, at, await todayStudyDate());
       await onSave(next);
     });
   };
@@ -172,7 +175,8 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         stepKey={state.index}
         listening={!!voice}
         devItems={[{ label: 'Hoppa över steget (utvecklare)', onSelect: () => { const fin = finishAllForDev(state); setState(fin); void saves.push(() => onSave(fin)); } }]}
-        notice={item?.kind === 'exercise' && item.retry ? <div className="frame-notice retry">Omprov – övningen kommer igen tills du svarat rätt</div> : undefined}
+        notice={item?.kind === 'exercise' && item.retry ? <div className="frame-notice retry">Omprov – övningen kommer igen tills du svarat rätt</div>
+          : item?.kind === 'exercise' && item.probe ? <div className="frame-notice">Ett ord du redan har lärt dig – kan du det hoppar vi över resten</div> : undefined}
       >
         {item?.kind === 'intro' && <WordIntro key={`${state.index}`} senseId={item.senseId} compact={compact} onNext={() => advance('seen')} onKnown={known} />}
         {item?.kind === 'exercise' && exercise && (

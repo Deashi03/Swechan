@@ -60,7 +60,9 @@ export function ReadStep({ id }: { id: string }) {
         <div className="celebrate stack">
           <Jonathan mood="cheer" size={88} />
           <h1>Läsningen är klar!</h1>
-          <button className="btn block" onClick={() => navigate({ name: 'converse', id }, { replace: true })}>Vidare till samtalet</button>
+          <p className="muted">Modulen räknas som klar för idag. Samtalet är frivillig extra träning.</p>
+          <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
+          <button className="btn secondary block" onClick={() => navigate({ name: 'converse', id }, { replace: true })}>Vidare till samtalet (frivilligt)</button>
           <button className="btn ghost" onClick={() => setPhase('text')}>Läs texten igen</button>
         </div>
       )}
