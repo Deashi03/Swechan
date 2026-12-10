@@ -15,6 +15,10 @@ const PATHS: Record<string, string> = {
   copy: 'M9 9h10v12H9zM5 15V3h10',
   external: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
   chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+  menu: 'M4 7h16M4 12h16M4 17h16',
+  flame: 'M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.4 1.3-3.9 2.5-5 .2 1.6.9 2.6 2 3 0-3-.5-5.5.5-8Z',
+  undo: 'M9 14 4 9l5-5M4 9h11a5 5 0 0 1 0 10h-3',
+  mic: 'M12 4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3ZM6 11a6 6 0 0 0 12 0M12 17v3',
 };
 
 export function Icon({ name, size = 22, label }: { name: keyof typeof PATHS | string; size?: number; label?: string }) {

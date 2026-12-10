@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '0.67.0';
+export const APP_VERSION = '1.0.0';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
@@ -33,6 +33,11 @@ export const sessionConfig = {
   maxDailyReviewCount: 60,
   /** Review debt (due cards not covered by today's session) above which we suggest adjusting pace. */
   debtWarningThreshold: 40,
+  /**
+   * 1.0: a study day starts at 04:00 local time, not at midnight (as in the Japanese app). Practising
+   * at 01:00 still counts for the evening before, for the streak, the daily session and "i morgon".
+   */
+  dayStartHour: 4,
 } as const;
 
 export const learnConfig = {

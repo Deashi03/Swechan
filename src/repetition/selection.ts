@@ -20,6 +20,10 @@ export type SelectionInput = {
   limit: number;
   retrievability: (c: ReviewCardRecord) => number;
   difficultCardIds?: Set<string>;
+  /** 1.0: sense pairs the learner has confused (kept apart in the order), as `a|b` with a < b. */
+  confusedPairs?: Set<string>;
+  /** 1.0: topic of a sense (the first tag), for spreading similar words. */
+  topicOf?: (senseId: string) => string | undefined;
   /** Cards that must not be picked (e.g. already reviewed today). */
   excludeCardIds?: Set<string>;
   seed?: number;
@@ -46,6 +50,20 @@ function pickDistinct(sorted: ReviewCardRecord[], limit: number, already: Review
   return picked;
 }
 
+export const pairKey = (a: string, b: string) => (a < b ? `${a}|${b}` : `${b}|${a}`);
+
+/** Two review cards are "similar" if the learner has confused them, they are the same headword, or share a topic. */
+export function similarCards(confused?: Set<string>, topicOf?: (senseId: string) => string | undefined) {
+  const entryOf = (senseId: string) => senseId.replace(/\.\d+$/, '');
+  return (a: { senseId: string }, b: { senseId: string }) => {
+    if (a.senseId === b.senseId) return false;
+    if (entryOf(a.senseId) === entryOf(b.senseId)) return true;
+    if (confused?.has(pairKey(a.senseId, b.senseId))) return true;
+    const ta = topicOf?.(a.senseId);
+    return !!ta && ta === topicOf?.(b.senseId);
+  };
+}
+
 /** Reorder so consecutive items have different senses where possible. */
 export function spreadBySense<T extends { senseId: string }>(items: T[]): T[] {
   const rest = [...items];
@@ -54,6 +72,36 @@ export function spreadBySense<T extends { senseId: string }>(items: T[]): T[] {
     const prev = out[out.length - 1];
     const idx = rest.findIndex((x) => x.senseId !== prev?.senseId);
     out.push(rest.splice(idx === -1 ? 0 : idx, 1)[0]!);
+  }
+  return out;
+}
+
+/**
+ * Spread a session so that the same word comes back only after at least `minGap` other questions,
+ * and similar words (`similar`: confused pairs, the same headword, the same topic) are not placed next
+ * to each other (1.0, after the Japanese app). Only the nearest `window` items are considered at each
+ * step – the Japanese app became slow when the whole queue was reordered after every answer (0.13) –
+ * so the cost grows linearly with the length of the session. Where the rules cannot all be kept
+ * (a session with few words) they are relaxed in order: similarity first, then the gap.
+ */
+export function spreadItems<T extends { senseId: string }>(items: T[], opts: { minGap?: number; similar?: (a: T, b: T) => boolean; window?: number } = {}): T[] {
+  const minGap = opts.minGap ?? 3;
+  const win = opts.window ?? 12;
+  const similar = opts.similar;
+  const rest = [...items];
+  const out: T[] = [];
+  const recentClash = (x: T, gap: number) => {
+    for (let k = out.length - 1; k >= 0 && k >= out.length - gap; k--) if (out[k]!.senseId === x.senseId) return true;
+    return false;
+  };
+  while (rest.length) {
+    const prev = out[out.length - 1];
+    const n = Math.min(win, rest.length);
+    let pick = -1;
+    for (let i = 0; i < n && pick < 0; i++) if (!recentClash(rest[i]!, minGap) && !(prev && similar?.(prev, rest[i]!))) pick = i;
+    for (let i = 0; i < n && pick < 0; i++) if (!recentClash(rest[i]!, minGap)) pick = i;
+    for (let i = 0; i < n && pick < 0; i++) if (!recentClash(rest[i]!, 1)) pick = i;
+    out.push(rest.splice(pick < 0 ? 0 : pick, 1)[0]!);
   }
   return out;
 }
@@ -80,6 +128,6 @@ export function selectReviewCards(input: SelectionInput): SelectionResult {
   if (picked.length < limit) picked = pickDistinct(notDue, limit, picked);
 
   const rng = createRng(input.seed ?? 1);
-  const ordered = spreadBySense(shuffle(picked, rng));
+  const ordered = spreadItems(shuffle(picked, rng), { similar: similarCards(input.confusedPairs, input.topicOf) });
   return { cardIds: ordered.map((c) => c.id), dueCount: due.length, debt: Math.max(0, due.length - dueTaken), eligibleCount: eligible.length };
 }

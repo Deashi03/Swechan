@@ -8,7 +8,11 @@
  */
 import type { Dimension } from '../../storage/types';
 
-export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'spelling' | 'inflection';
+export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick'
+  | 'listen_choice' | 'listen_sentence' | 'match' | 'spelling' | 'inflection';
+
+/** Listening exercises (1.0): the word or a sentence is read aloud; they start as meaning exercises. */
+export const LISTEN_TYPES: ExerciseType[] = ['listen_choice', 'listen_sentence'];
 
 /** Picture exercises (0.6): picture → word, word → picture. */
 export const IMAGE_TYPES: ExerciseType[] = ['image_choice', 'image_pick'];
@@ -19,7 +23,11 @@ export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' |
 type Base = { senseId: string; dimension: Dimension };
 
 export type ChoiceExercise = Base & {
-  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick';
+  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence';
+  /** Listening (1.0): this Swedish text is read aloud; the options appear a second after the reading. */
+  listen?: string;
+  /** Example sentence shown with the result (1.0: an example after every answer). */
+  example?: { sv: string; ja: string };
   /** Sense id whose picture is shown as (part of) the prompt. */
   image?: string;
   /** Main prompt (Swedish text or Japanese markup). */
@@ -60,10 +68,24 @@ export type TypedExercise = Base & {
   explanation?: { text: string; lang: 'sv' | 'ja' };
 };
 
-export type ExerciseInstance = ChoiceExercise | TypedExercise;
+/** Drag (or tap) each word to its meaning (1.0). A wrong drag is not an error (japanska appen 0.12). */
+export type MatchExercise = Base & {
+  type: 'match';
+  instructionSv: string;
+  instructionJa: string;
+  /** Swedish words in display order. */
+  words: { senseId: string; label: string }[];
+  /** Japanese meanings in display order (shuffled). */
+  meanings: { senseId: string; label: string }[];
+};
+
+export type ExerciseInstance = ChoiceExercise | TypedExercise | MatchExercise;
 
 export function isChoice(e: ExerciseInstance): e is ChoiceExercise {
-  return e.type !== 'spelling' && e.type !== 'inflection';
+  return e.type !== 'spelling' && e.type !== 'inflection' && e.type !== 'match';
+}
+export function isMatch(e: ExerciseInstance): e is MatchExercise {
+  return e.type === 'match';
 }
 
 export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
@@ -73,6 +95,9 @@ export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
   synonym_choice: 'meaning',
   image_choice: 'meaning',
   image_pick: 'meaning',
+  listen_choice: 'meaning',
+  listen_sentence: 'meaning',
+  match: 'meaning',
   spelling: 'spelling',
   inflection: 'inflection',
 };
@@ -87,4 +112,10 @@ export type ExerciseResult = {
   outcome: Outcome;
   attempts: number;
   confusedWithSenseId?: string;
+  /** 1.0: milliseconds from the moment the question could be answered to the (first) answer. */
+  ms?: number;
+  /** 1.0: the hint was opened before the right answer. */
+  hinted?: boolean;
+  /** 1.0: "Öva igen" – the learner wants this exercise back in the session (does not change the schedule). */
+  again?: boolean;
 };

@@ -1,13 +1,16 @@
 /**
  * Step 1 ("Lära sig orden") session plan.
  *
- * Words are introduced in small batches (default 5). Each batch:
- *   1. short introduction card per word (longer for concept words),
- *   2. recognition round (meaning or reverse choice; picture → word / word → picture when the word has an unambiguous picture),
- *   3. context/production round (context choice; spelling for active words),
- *   4. form/nuance round (inflection for active words; synonym nuance where a comparison exists).
- * Exercise types vary between words; items are interleaved so the same word
- * is not practised twice in a row. Failed items are re-queued a few steps later.
+ * Words are introduced in small batches (default 5). 1.0 (rapporten från japanska appen, etapp 6):
+ *   1. each word is introduced and asked about RIGHT AFTER its introduction (recognition: word or
+ *      picture → meaning), then the next word is introduced;
+ *   2. when the batch has at least three words: drag the words to their meanings (practice, not evidence);
+ *   3. production round: listening to the word, or meaning → word (word → picture for picture words);
+ *   4. context round: the word in a sentence, or listening to a sentence; spelling for active words;
+ *   5. form/nuance round: inflection for active words, synonym nuance where a comparison exists.
+ * So every word goes from the easiest exercise to the hardest. Within a round the same word comes
+ * back only after other questions. A failed exercise comes back a few questions later, again and
+ * again until it is answered right; only the first answer counts for the word's first rating.
  */
 import { learnConfig } from '../config/appConfig';
 import { quizImageFor } from '../content/images';
@@ -18,7 +21,7 @@ import type { Dimension, LearnOutcome, LearnPlanItem, LearnSessionState } from '
 import { hasInflectionExercise } from './exercises/generate';
 import type { ExerciseType } from './exercises/types';
 import { DIMENSION_OF } from './exercises/types';
-import { spreadBySense } from '../repetition/selection';
+import { spreadItems } from '../repetition/selection';
 
 const ex = (senseId: string, exerciseType: ExerciseType): LearnPlanItem => ({ kind: 'exercise', senseId, exerciseType, dimension: DIMENSION_OF[exerciseType] });
 
@@ -26,25 +29,24 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
   const rng = createRng(seed);
   const plan: LearnPlanItem[] = [];
   for (let b = 0; b < words.length; b += learnConfig.batchSize) {
-    const batch = words.slice(b, b + learnConfig.batchSize);
-    for (const w of batch) plan.push({ kind: 'intro', senseId: w.senseId });
-    const r1: LearnPlanItem[] = [];
-    const r2: LearnPlanItem[] = [];
-    const r3: LearnPlanItem[] = [];
-    batch.forEach((w, i) => {
-      const ref = repo.getLex(w.senseId);
-      if (!ref) return;
-      const picture = !!quizImageFor(w.senseId);
-      r1.push(ex(w.senseId, picture ? (i % 2 === 0 ? 'image_choice' : 'image_pick') : i % 2 === 0 ? 'meaning_choice' : 'reverse_choice'));
-      r2.push(ex(w.senseId, i % 2 === 0 ? 'context_choice' : 'reverse_choice'));
-      if (w.active) r2.push(ex(w.senseId, 'spelling'));
-      if (w.active && hasInflectionExercise(ref.entry)) r3.push(ex(w.senseId, 'inflection'));
-      if (repo.comparisonsForSense(w.senseId).length) r3.push(ex(w.senseId, 'synonym_choice'));
-    });
-    const batchNo = b / learnConfig.batchSize;
+    const batch = words.slice(b, b + learnConfig.batchSize).filter((w) => repo.getLex(w.senseId));
     const start = plan.length;
-    for (const round of [r1, r2, r3]) plan.push(...spreadBySense(shuffle(round, rng)));
-    for (let i = start - batch.length; i < plan.length; i++) plan[i] = { ...plan[i]!, batch: batchNo };
+    const later: LearnPlanItem[][] = [[], [], []];
+    batch.forEach((w, i) => {
+      const ref = repo.getLex(w.senseId)!;
+      const picture = !!quizImageFor(w.senseId);
+      plan.push({ kind: 'intro', senseId: w.senseId });
+      plan.push(ex(w.senseId, picture ? 'image_choice' : 'meaning_choice'));
+      later[0]!.push(ex(w.senseId, i % 2 === 0 ? 'listen_choice' : picture ? 'image_pick' : 'reverse_choice'));
+      later[1]!.push(ex(w.senseId, i % 2 === 0 ? 'context_choice' : 'listen_sentence'));
+      if (w.active) later[1]!.push(ex(w.senseId, 'spelling'));
+      if (w.active && hasInflectionExercise(ref.entry)) later[2]!.push(ex(w.senseId, 'inflection'));
+      if (repo.comparisonsForSense(w.senseId).length) later[2]!.push(ex(w.senseId, 'synonym_choice'));
+    });
+    if (batch.length >= 3) plan.push({ kind: 'exercise', senseId: batch[0]!.senseId, exerciseType: 'match', dimension: 'meaning', partners: batch.slice(1).map((w) => w.senseId) });
+    for (const round of later) plan.push(...spreadItems(shuffle(round, rng), { minGap: 2 }));
+    const batchNo = b / learnConfig.batchSize;
+    for (let i = start; i < plan.length; i++) plan[i] = { ...plan[i]!, batch: batchNo };
   }
   return plan;
 }
@@ -56,22 +58,36 @@ export function newLearnSession(words: ModuleWord[], repo: ContentRepository, se
 const SEVERITY: Record<LearnOutcome, number> = { first: 0, retry: 1, failed: 2 };
 
 /** Record an exercise outcome and advance. Pure: returns a new state. */
-export function advanceLearnSession(state: LearnSessionState, outcome: LearnOutcome | 'seen'): LearnSessionState {
+export function advanceLearnSession(state: LearnSessionState, outcome: LearnOutcome | 'seen', opts: { again?: boolean } = {}): LearnSessionState {
   const item = state.plan[state.index];
   if (!item) return state;
   const plan = [...state.plan];
   const results = { ...state.results };
   if (item.kind === 'exercise' && outcome !== 'seen') {
-    if (!item.retry) {
+    // Only the first answer counts for the word's first rating; drag-to-meaning is practice, not evidence.
+    if (!item.retry && item.exerciseType !== 'match') {
       const key = `${item.senseId}|${item.dimension}`;
       const prev = results[key];
       if (!prev || SEVERITY[outcome] > SEVERITY[prev]) results[key] = outcome;
     }
-    if (outcome === 'failed' && !item.retry) {
+    // A failed exercise comes back until it is answered right (1.0); "Öva igen" brings back a right one once.
+    if (outcome === 'failed' || opts.again) {
       plan.splice(Math.min(state.index + 4, plan.length), 0, { ...item, retry: true });
     }
   }
   return { ...state, plan, results, index: state.index + 1 };
+}
+
+/**
+ * "Jag kan redan det här ordet" (1.0): the word's remaining exercises in this session are skipped and
+ * its dimensions count as right on the first try, so it enters the review pool as usual. Pure; the
+ * previous state is kept by the caller for the six-second undo.
+ */
+export function markWordKnown(state: LearnSessionState, senseId: string, dimensions: Dimension[]): LearnSessionState {
+  const plan = state.plan.filter((it, i) => i < state.index || it.senseId !== senseId || (it.kind === 'exercise' && it.exerciseType === 'match'));
+  const results = { ...state.results };
+  for (const d of dimensions) results[`${senseId}|${d}`] = 'first';
+  return { ...state, plan, results };
 }
 
 export function isLearnSessionDone(state: LearnSessionState): boolean {
@@ -83,8 +99,8 @@ export function learnProgress(state: LearnSessionState): { done: number; total: 
 }
 
 /**
- * Progress shown to the learner: only the current part (batch of ~5 words),
- * never the long total ("32/122" was demoralising – feedback 0.3.1).
+ * Progress inside the current part (batch of ~5 words). 1.0 shows one bar for the whole session
+ * (`sessionProgress`) with the parts as notches; this is kept for the "Del x av y" label.
  */
 export function batchProgress(state: LearnSessionState): { part: number; parts: number; doneInPart: number; sizeOfPart: number } {
   const batchOf = (i: number) => state.plan[i]?.batch ?? 0;
@@ -104,4 +120,16 @@ export function dimensionsForWord(word: ModuleWord, repo: ContentRepository): Di
   if (!ref) return [];
   if (!word.active) return ['meaning'];
   return ['meaning', 'spelling', ...(hasInflectionExercise(ref.entry) ? (['inflection'] as Dimension[]) : [])];
+}
+
+/**
+ * Share of the session that is done, for the frame's progress bar (1.0, japanska appen 0.15): done
+ * steps against done + remaining. Retries make the plan longer, so the frame shows it monotonically.
+ */
+export function sessionProgress(state: LearnSessionState): { value: number; notches: number[] } {
+  const total = state.plan.length;
+  if (!total) return { value: 1, notches: [] };
+  const notches: number[] = [];
+  for (let i = 1; i < total; i++) if ((state.plan[i]!.batch ?? 0) !== (state.plan[i - 1]!.batch ?? 0)) notches.push(i / total);
+  return { value: Math.min(1, state.index / total), notches };
 }

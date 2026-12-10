@@ -8,13 +8,17 @@ import type { ContentRepository, LexRef, SenseRef } from '../../content/reposito
 import type { Inflection, VocabularyEntry } from '../../content/schema';
 import { learnConfig } from '../../config/appConfig';
 import { createRng, hashString, lazyShuffle, shuffle } from '../../lib/random';
-import type { ChoiceExercise, ChoiceOption, ExerciseInstance, ExerciseType, TypedExercise } from './types';
+import { LISTEN_TYPES, type ChoiceExercise, type ChoiceOption, type ExerciseInstance, type ExerciseType, type MatchExercise, type TypedExercise } from './types';
 
 export type GenContext = {
   repo: ContentRepository;
   /** Preferred distractor pool (e.g. the module's words or the learner's known words). */
   poolSenseIds: string[];
   seed: number;
+  /** 1.0: listening exercises only when a Swedish voice exists and "Kan inte lyssna nu" is off. */
+  canListen?: boolean;
+  /** 1.0: the other words of a match exercise (the batch's words). */
+  partners?: string[];
 };
 
 const POS_SV: Record<string, string> = {
@@ -425,6 +429,94 @@ export function genImagePick(ref: SenseRef, ctx: GenContext): ChoiceExercise | n
   };
 }
 
+/** Listening 1 (1.0): the word is read aloud → choose its Japanese meaning. */
+export function genListenChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise | null {
+  if (!ctx.canListen) return null;
+  const rng = createRng(ctx.seed + 11);
+  const wrong = distractors(ref, ctx, learnConfig.choiceCount - 1, rng);
+  if (wrong.length < 2) return null;
+  const { options, correctIndex } = assemble(
+    { senseId: ref.sense.id, label: ref.sense.ja, lang: 'ja' },
+    wrong.map((w) => ({ senseId: w.sense.id, label: w.sense.ja, lang: 'ja' as const })),
+    rng,
+  );
+  return {
+    type: 'listen_choice', senseId: ref.sense.id, dimension: 'meaning',
+    listen: ref.entry.lemma, prompt: '', promptLang: 'sv',
+    instructionSv: 'Lyssna. Vad betyder ordet?', instructionJa: '{聞|き}いてください。どういう{意味|いみ}ですか。',
+    options, correctIndex,
+    hint: { text: ref.sense.defSv ? maskAnswer(ref.sense.defSv, ref.entry) : ref.sense.examples[0]!.sv, lang: 'sv' },
+  };
+}
+
+/** Listening 2 (1.0): an example sentence is read aloud → choose its Japanese translation. The wrong
+ * translations come from the session's other words and are about as long as the right one, so that
+ * the length never gives the answer away (japanska appen: "gissning ska inte löna sig"). */
+export function genListenSentence(ref: SenseRef, ctx: GenContext): ChoiceExercise | null {
+  if (!ctx.canListen) return null;
+  const rng = createRng(ctx.seed + 13);
+  const ex = ref.sense.examples[ref.sense.examples.length > 1 ? Math.floor(rng() * 2) : 0]!;
+  const conflicts = conflictsWith(ref);
+  const seen = new Set<string>([ex.ja]);
+  const cands: { senseId: string; ja: string }[] = [];
+  for (const id of ctx.poolSenseIds) {
+    const full = ctx.repo.getSense(id);
+    const lex = ctx.repo.getLex(id);
+    if (!full || !lex || conflicts(lex)) continue;
+    for (const e of full.sense.examples) if (!seen.has(e.ja)) { seen.add(e.ja); cands.push({ senseId: id, ja: e.ja }); }
+  }
+  const len = (t: string) => stripFurigana(t).length;
+  const target = len(ex.ja);
+  const close = shuffle(cands, rng).sort((a, b) => Math.abs(len(a.ja) - target) - Math.abs(len(b.ja) - target));
+  const picked: typeof cands = [];
+  const usedSenses = new Set<string>();
+  for (const c of close) {
+    if (picked.length >= learnConfig.choiceCount - 1) break;
+    if (usedSenses.has(c.senseId)) continue;
+    usedSenses.add(c.senseId);
+    picked.push(c);
+  }
+  if (picked.length < 2) return null;
+  const { options, correctIndex } = assemble(
+    { senseId: ref.sense.id, label: ex.ja, lang: 'ja' },
+    picked.map((c) => ({ senseId: c.senseId, label: c.ja, lang: 'ja' as const })),
+    rng,
+  );
+  return {
+    type: 'listen_sentence', senseId: ref.sense.id, dimension: 'meaning',
+    listen: ex.sv, prompt: '', promptLang: 'sv',
+    instructionSv: 'Lyssna. Vad betyder meningen?', instructionJa: '{聞|き}いてください。{文|ぶん}の{意味|いみ}はどれですか。',
+    options, correctIndex,
+    hint: { text: lemmaLabel(ref.entry), lang: 'sv' },
+    example: { sv: ex.sv, ja: ex.ja },
+  };
+}
+
+/** Drag each word to its meaning (1.0): the word and up to three of the batch's other words. */
+export function genMatch(ref: SenseRef, ctx: GenContext): MatchExercise | null {
+  const rng = createRng(ctx.seed + 17);
+  const words: LexRef[] = [ref];
+  const glosses = new Set(glossSet(ref));
+  const lemmas = new Set([ref.entry.lemma]);
+  for (const id of ctx.partners ?? []) {
+    if (words.length >= 4) break;
+    const r = ctx.repo.getLex(id);
+    if (!r || lemmas.has(r.entry.lemma)) continue;
+    const g = glossSet(r);
+    if ([...g].some((x) => glosses.has(x))) continue;
+    for (const x of g) glosses.add(x);
+    lemmas.add(r.entry.lemma);
+    words.push(r);
+  }
+  if (words.length < 3) return null;
+  return {
+    type: 'match', senseId: ref.sense.id, dimension: 'meaning',
+    instructionSv: 'Para ihop orden med deras betydelse', instructionJa: '{言葉|ことば}と{意味|いみ}を{組|く}み{合|あ}わせてください。',
+    words: shuffle(words, rng).map((w) => ({ senseId: w.sense.id, label: lemmaLabel(w.entry) })),
+    meanings: shuffle(words, rng).map((w) => ({ senseId: w.sense.id, label: w.sense.ja })),
+  };
+}
+
 const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => ExerciseInstance | null> = {
   meaning_choice: genMeaningChoice,
   reverse_choice: genReverseChoice,
@@ -432,11 +524,16 @@ const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => Exerc
   synonym_choice: genSynonymChoice,
   image_choice: genImageChoice,
   image_pick: genImagePick,
+  listen_choice: genListenChoice,
+  listen_sentence: genListenSentence,
+  match: genMatch,
   spelling: genSpelling,
   inflection: genInflection,
 };
 
 const FALLBACK: ExerciseType[] = ['reverse_choice', 'meaning_choice'];
+/** Without a voice (or with "Kan inte lyssna nu") a listening exercise becomes the matching reading exercise. */
+const LISTEN_FALLBACK: ExerciseType[] = ['meaning_choice', 'reverse_choice'];
 
 /** Generate an exercise; falls back to a simpler meaning exercise if the requested type is not applicable. */
 export function generateExercise(type: ExerciseType, senseId: string, ctx: GenContext): ExerciseInstance | null {
@@ -445,7 +542,7 @@ export function generateExercise(type: ExerciseType, senseId: string, ctx: GenCo
   const seeded = { ...ctx, seed: ctx.seed ^ hashString(senseId + type) };
   const first = GENERATORS[type](ref, seeded);
   if (first) return first;
-  for (const fb of FALLBACK) {
+  for (const fb of LISTEN_TYPES.includes(type) ? LISTEN_FALLBACK : FALLBACK) {
     const x = GENERATORS[fb](ref, seeded);
     if (x) return x;
   }

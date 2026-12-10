@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 0.67.0 (2026-12-10) · **Senast uppdaterad:** 2026-12-10 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.0.0 (2026-12-10) · **Senast uppdaterad:** 2026-12-10 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -10,6 +10,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Varje dag: en *Dagens Swechan* med repetition (FSRS, upp till 25 kort) och en ny modul.
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
+  - **1.0 (2026-12-10):** övningarna har lyfts efter förebild i den japanska appen (rapporten "Vad Swechan bör ta efter från japanska appen"): en gemensam övningsram med meny och förlopp, ljud, vibration och svit, en svarsruta med exempel och "kommer igen", nytt ordkort i delar, hörövningar, dra-till-betydelse, omprov tills rätt, betyg från svarstid och ledtråd, egna uttal ("Fel uttal?") och studiedag från kl. 04.00. Se `changelog/2026-12-10-1.0-ovningarna.md`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.
 - **Innehåll:** 2 021 publicerade moduler: **hela katalogen** (R01–R08; 2 016 katalogposter och fem ursprungliga moduler). Det sista överämnet, *Naturupplevelser & reseliv* (R08-A06), kom i 0.66. *Teknik & digital värld* (R07), hela *Kultur & fritid* (R08), och alla 36 överämnen i R01–R06 som lyfts i B6 är producerade enligt standard 2. Katalogen har 2 016 moduler i 344 kategorier, och ingen är längre bara planerad. B6 pågår parallellt i flera trådar (se Nästa steg).
 - **Bilder:** cirka 20 700 ordbilder (0.66: 275 nya, 106 rörliga; 0.65: 379 nya, 113 rörliga; 0.64: 420 nya, 166 rörliga; 0.63: 304 nya, 60 rörliga; 0.62: 447 nya; B5: 100 handritade). Inga modulord saknar bild (B5 klar 2026-11-26). Symbol- och adjektivbilder har klarat ett oberoende blindtest.
@@ -29,7 +30,8 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
    - Beslut: matchningstest för symbolbilder, manuellt spår för bilder som underkänts två gånger (aldrig "ingen bild"), kort förklaring för abstrakta B1-ord.
    - Arbetet görs av Opus (produktägarens val).
 2. Mänsklig granskning av språket: `quality/uncertainties.md`.
-3. Test på fysisk iPhone: Safari/WebKit, riktig svensk röst och "Lägg till på hemskärmen". Inget av detta är testat ännu.
+3. Test på fysisk iPhone: Safari/WebKit, riktig svensk röst och "Lägg till på hemskärmen". Inget av detta är testat ännu. Från 1.0 gäller det särskilt ljudeffekter och vibration, automatisk uppläsning i hörövningar, att övningsramen ryms på skärmen med tangentbordet uppe, och dra-till-betydelse med fingret.
+4. Kvar från rapporten: "Studera inte det här ordet" (väntar på produktägarens beslut).
 
 ## Saknade bilder
 

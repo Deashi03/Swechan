@@ -26,9 +26,13 @@ Moduler kan bygga på varandra (`prerequisites`). En förkunskapsmodul lär ut d
 
 - **15–20 ord per modul och förlopp per del** (0.3.1): användaren upplevde 25 ord och "32/122" som demoraliserande. Kortare moduler och en stapel som bara visar den aktuella delen (~5 ord) gör framstegen tydligare utan att minska antalet repetitioner per ord.
 
+- **Fråga direkt efter introduktionen** (1.0, från den japanska appen): varje ord introduceras och prövas genast, sedan kommer nästa ord. Efter en del med minst tre ord drar man orden till deras betydelse (övning, inte bevis: räknas inte i betyget). Därefter lyssning eller betydelse → ord, sammanhang eller hörförståelse av en mening, och sist böjning och nyans.
+- **Fel övning kommer tillbaka tills den är rätt** (1.0), några frågor senare. Bara första svaret räknas, så omprov ändrar inte schemat. "Öva igen" i svarsrutan lägger tillbaka en rätt övning en gång.
+- **Betyg från svarstid och ledtråd** (1.0): rätt men långsamt eller med ledtråd → *Hard*; rätt och snabbt på ett inlärt kort → *Easy*. Gränserna per övningstyp (`PACE`) är rimliga uppskattningar, inte uppmätta.
+- **Svit räknar bara rätt på första försöket** (beslut 2 december). Den ska belöna att man kan ordet, inte att man gissar sig fram.
 - **Batchar om 5 ord i steg 1** med introduktion → igenkänning → kontext/produktion → form/nyans. Varierade övningstyper och omkastad ordning så att samma ord inte kommer två gånger i rad (inspirerat av forskning om varierad övning/interleaving, men effekten för just ordinlärning i detta format är inte fastställd).
 - **Initialt FSRS-betyg från steg 1**: första-försöket-rätt → *Good*, rätt efter ledtråd → *Hard*, fel → *Again*. Ord som inte övats i en dimension får *Hard*.
-- **Max 2 försök** innan facit visas (konfigurerbart i `learnConfig.maxAttempts`), samt alltid möjlighet att välja "Visa svaret".
+- **Max 2 försök** innan facit visas (konfigurerbart i `learnConfig.maxAttempts`), samt alltid möjlighet att välja "Jag vet inte" (1.0: i kantmenyn i flervalsfrågor, bredvid Kontrollera i skrivövningar).
 - **Tidig repetition** när färre än dagens mål är förfallna: FSRS får den verkliga förflutna tiden och ökar stabiliteten mindre än vid en repetition i tid (algoritmens egen hantering).
 - **Svåra ord prioriteras** i urvalet (≥2 lapses, eller ≥40 % fel med minst 3 försök) – per dimension, så ett ord man stavar fel får fler stavningsuppgifter.
 - **Sammanblandade ord**: om samma par blandas ihop ≥2 gånger visas en jämförelse.

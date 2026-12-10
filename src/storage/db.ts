@@ -12,7 +12,7 @@ import type {
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 1;
+export const DATA_VERSION = 2;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -32,8 +32,14 @@ export class SwechanDB extends Dexie {
       dailySessions: 'date',
       savedWords: 'senseId, savedAt',
     });
-    // Future example:
-    // this.version(2).stores({ ... }).upgrade(async (tx) => { /* migrate records */ });
+    // 1.0: daily sessions get a retry queue (retryPlan, retryIndex); review events may carry
+    // ms, hinted and retry. Indexes are unchanged; existing records are filled in.
+    this.version(2).stores({}).upgrade(async (tx) => {
+      await tx.table('dailySessions').toCollection().modify((d: { retryPlan?: string[]; retryIndex?: number }) => {
+        d.retryPlan ??= [];
+        d.retryIndex ??= 0;
+      });
+    });
   }
 }
 

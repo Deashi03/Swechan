@@ -11,6 +11,7 @@
 import { z } from 'zod';
 import { APP_VERSION } from '../config/appConfig';
 import { DATA_VERSION, getDb, USER_TABLES } from './db';
+import { reloadPronunciations } from '../audio/pronunciation';
 
 export const BACKUP_FORMAT = 'swechan-backup';
 
@@ -24,6 +25,7 @@ const Event = z.object({
   id: z.number().optional(), cardId: z.string().optional(), senseId: z.string(), dimension: z.enum(['meaning', 'spelling', 'inflection']),
   exerciseType: z.string(), phase: z.enum(['learn', 'review', 'extra']), correct: z.boolean(), attempts: z.number(),
   rating: z.enum(['again', 'hard', 'good', 'easy']).optional(), at: z.number(), date: z.string(), nextDue: z.number().optional(), confusedWithSenseId: z.string().optional(),
+  ms: z.number().optional(), hinted: z.boolean().optional(), retry: z.boolean().optional(),
 });
 const StepStatus = z.enum(['not_started', 'in_progress', 'completed']);
 const Progress = z.object({
@@ -36,6 +38,7 @@ const Daily = z.object({
   date: z.string(), reviewTarget: z.number(), reviewPlan: z.array(z.string()), reviewIndex: z.number(),
   reviewCompletedAt: z.number().optional(), noReviewMaterial: z.boolean(), modulesCompleted: z.array(z.string()),
   completedAt: z.number().optional(), extraReviewsDone: z.number(),
+  retryPlan: z.array(z.string()), retryIndex: z.number(),
 });
 const Saved = z.object({ senseId: z.string(), savedAt: z.number(), queuedForLearning: z.boolean(), learnedAt: z.number().optional() });
 const Meta = z.object({ key: z.string(), value: z.unknown() });
@@ -74,7 +77,15 @@ export function migrateBackup(raw: unknown): unknown {
   const b = raw as { backupVersion?: number };
   if (typeof b?.backupVersion === 'number' && b.backupVersion > DATA_VERSION)
     throw new Error('Säkerhetskopian kommer från en nyare version av Swechan. Uppdatera appen först.');
-  // v1 is the first format – future migrations go here, e.g. if (b.backupVersion === 1) { ...; b.backupVersion = 2 }
+  // v1 → v2 (1.0): daily sessions get an empty retry queue.
+  if (b?.backupVersion === 1) {
+    const data = (raw as { data?: { dailySessions?: Record<string, unknown>[] } }).data;
+    for (const d of data?.dailySessions ?? []) {
+      d.retryPlan ??= [];
+      d.retryIndex ??= 0;
+    }
+    b.backupVersion = 2;
+  }
   return raw;
 }
 
@@ -108,6 +119,7 @@ export async function importBackup(text: string): Promise<ImportResult> {
   const current = await snapshot();
   try {
     await replaceAll(res.data.data, current);
+    await reloadPronunciations();
   } catch (e) {
     return { ok: false, error: `Importen misslyckades och inget ändrades: ${(e as Error).message}` };
   }
@@ -124,6 +136,7 @@ export async function undoLastImport(): Promise<boolean> {
   const rp = (await getDb().meta.get('restorePoint'))?.value as { data: Backup['data'] } | undefined;
   if (!rp) return false;
   await replaceAll(rp.data);
+  await reloadPronunciations();
   return true;
 }
 

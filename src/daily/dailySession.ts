@@ -12,9 +12,10 @@ import { emit } from '../feedback/events';
 import type { ExerciseResult } from '../learning/exercises/types';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
-import { applyReview, getDifficultCardIds } from '../repetition/reviewService';
+import { applyReview, getDifficultCardIds, logRetryEvent } from '../repetition/reviewService';
 import { getScheduler } from '../repetition/fsrsScheduler';
-import { selectReviewCards, isDue } from '../repetition/selection';
+import { selectReviewCards, isDue, pairKey } from '../repetition/selection';
+import { addDays } from '../lib/date';
 import { markDayCompleted, loadStreak } from '../streak/streakService';
 import { getDb } from '../storage/db';
 import { getSettings } from '../storage/settings';
@@ -31,6 +32,14 @@ async function liveCards() {
   return (await getDb().cards.toArray()).filter((c) => repo.hasSense(c.senseId));
 }
 
+/** Sense pairs confused in the last two weeks (1.0): they are kept apart in the day's order. Reads only those days. */
+async function recentConfusions(today: string): Promise<Set<string>> {
+  const events = await getDb().reviewEvents.where('date').aboveOrEqual(addDays(today, -14)).toArray();
+  const out = new Set<string>();
+  for (const e of events) if (e.confusedWithSenseId) out.add(pairKey(e.senseId, e.confusedWithSenseId));
+  return out;
+}
+
 async function planReview(at: Date, today: string, limit: number, exclude?: Set<string>) {
   const settings = await getSettings();
   const sch = getScheduler();
@@ -42,6 +51,8 @@ async function planReview(at: Date, today: string, limit: number, exclude?: Set<
     limit,
     retrievability: (c) => sch.retrievability({ sched: c.sched, due: c.due }, at),
     difficultCardIds: await getDifficultCardIds(),
+    confusedPairs: await recentConfusions(today),
+    topicOf: (senseId) => getContent().getLex(senseId)?.sense.tags?.[0],
     excludeCardIds: exclude,
     seed: hashString(today),
   });
@@ -65,6 +76,8 @@ export async function ensureDailySession(at: Date = clockNow()): Promise<DailySe
     ...(sel.cardIds.length === 0 ? { reviewCompletedAt: at.getTime() } : {}),
     modulesCompleted: [],
     extraReviewsDone: 0,
+    retryPlan: [],
+    retryIndex: 0,
   };
   // put-if-absent inside a transaction protects against double creation (two tabs / rapid re-render)
   return db.transaction('rw', db.dailySessions, async () => {
@@ -92,13 +105,39 @@ export async function completeReviewItem(date: string, cardIdValue: string, resu
     if (!r) throw new Error(`No daily session for ${date}`);
     if (r.reviewPlan[r.reviewIndex] !== cardIdValue) return r; // stale/duplicate submit – ignore
     await applyReview(cardIdValue, result, 'review', at, date);
-    const next: DailySessionRecord = { ...r, reviewIndex: r.reviewIndex + 1 };
+    const next: DailySessionRecord = { ...r, reviewIndex: r.reviewIndex + 1, ...withRetry(r, cardIdValue, result) };
     if (next.reviewIndex >= next.reviewPlan.length && !next.reviewCompletedAt) next.reviewCompletedAt = at.getTime();
     await db.dailySessions.put(next);
     return next;
   });
   if (rec.reviewCompletedAt && rec.reviewIndex === rec.reviewPlan.length && !rec.completedAt) emit({ type: 'review_completed' });
   return maybeCompleteDay(rec, at);
+}
+
+/** A wrong answer (or "Öva igen") puts the card in today's retry queue (1.0). */
+function withRetry(r: DailySessionRecord, cardIdValue: string, result: ExerciseResult): Partial<DailySessionRecord> {
+  if (result.outcome !== 'failed' && !result.again) return {};
+  return { retryPlan: [...(r.retryPlan ?? []), cardIdValue] };
+}
+
+/**
+ * One retry after today's plan ("omprov", 1.0). It is logged but does not change the card's schedule:
+ * only the first answer does. A retry answered wrong again comes back once more, until it is right;
+ * the learner can always leave with the cross.
+ */
+export async function completeRetryItem(date: string, cardIdValue: string, result: ExerciseResult, at: Date = clockNow()): Promise<DailySessionRecord> {
+  const db = getDb();
+  return db.transaction('rw', db.dailySessions, db.reviewEvents, async () => {
+    const r = await db.dailySessions.get(date);
+    if (!r) throw new Error(`No daily session for ${date}`);
+    const plan = r.retryPlan ?? [];
+    const idx = r.retryIndex ?? 0;
+    if (plan[idx] !== cardIdValue) return r; // stale/duplicate submit – ignore
+    await logRetryEvent(cardIdValue, result, 'review', at, date);
+    const next: DailySessionRecord = { ...r, retryIndex: idx + 1, ...withRetry({ ...r, retryPlan: plan }, cardIdValue, result) };
+    await db.dailySessions.put(next);
+    return next;
+  });
 }
 
 export async function registerModuleCompletion(moduleId: string, at: Date = clockNow()): Promise<DailySessionRecord> {

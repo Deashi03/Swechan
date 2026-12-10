@@ -46,10 +46,10 @@ describe('ExerciseView', () => {
     fireEvent.change(input, { target: { value: 'fonster' } });
     fireEvent.click(screen.getByRole('button', { name: 'Kontrollera' }));
     expect(screen.getByText(/Titta noga på å, ä och ö/)).toBeInTheDocument();
-    expect(screen.queryByText(/Rätt svar:/)).toBeNull();
+    expect(screen.queryByText(/Rätt svar/)).toBeNull();
     fireEvent.change(input, { target: { value: 'fenster' } });
     fireEvent.click(screen.getByRole('button', { name: 'Kontrollera' }));
-    expect(screen.getByText(/Rätt svar:/)).toBeInTheDocument();
+    expect(screen.getByText(/Rätt svar/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Fortsätt' }));
     expect(results).toEqual([expect.objectContaining({ outcome: 'failed', dimension: 'spelling', attempts: 2 })]);
   });
@@ -111,12 +111,17 @@ describe('ExerciseView', () => {
 describe('WordIntro – explanations for hard words (0.8)', () => {
   it('shows the explanation openly, also in compact mode', () => {
     render(<DictionarySheetProvider><WordIntro senseId="s.specificerad.1" compact onNext={() => undefined} /></DictionarySheetProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Nästa' }));
     const box = screen.getByTestId('word-explanation');
     expect(box.textContent).toMatch(/specificerat kvitto/);
     expect(box.textContent).toMatch(/Förklaring/);
   });
   it('shows no explanation box for an easy word without one', () => {
     render(<DictionarySheetProvider><WordIntro senseId="s.skjorta.1" compact onNext={() => undefined} /></DictionarySheetProvider>);
+    for (let i = 0; i < 5 && screen.queryByRole('button', { name: 'Nästa' }); i++) {
+      expect(screen.queryByTestId('word-explanation')).toBeNull();
+      fireEvent.click(screen.getByRole('button', { name: 'Nästa' }));
+    }
     expect(screen.queryByTestId('word-explanation')).toBeNull();
   });
 });
@@ -124,7 +129,10 @@ describe('WordIntro – explanations for hard words (0.8)', () => {
 describe('Japanese about the word is large and dark (0.15)', () => {
   it('word introduction: definition, example and explanation use ja-word, never the muted style', () => {
     const { container } = render(<DictionarySheetProvider><WordIntro senseId="s.rynka-pannan.1" compact={false} onNext={() => undefined} /></DictionarySheetProvider>);
-    const jaBlocks = [...container.querySelectorAll('[lang="ja"]')].filter((el) => el.closest('.card'));
+    // 1.0: the card shows one part at a time – collect the Japanese of the meaning and the example parts.
+    const seen: Element[] = [...container.querySelectorAll('[lang="ja"]')].filter((el) => el.closest('.card'));
+    fireEvent.click(screen.getByRole('button', { name: 'Nästa' }));
+    const jaBlocks = [...seen, ...[...container.querySelectorAll('[lang="ja"]')].filter((el) => el.closest('.card'))];
     const word = jaBlocks.filter((el) => el.classList.contains('ja-word'));
     expect(word.length).toBeGreaterThanOrEqual(2); // definition + example
     for (const el of word) expect(el.classList.contains('muted')).toBe(false);
