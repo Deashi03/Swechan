@@ -27,28 +27,63 @@ export interface SpeechService {
 /** Roughly how long a Swedish text takes to read, plus a margin: the guard for voices that never fire `onend`. */
 export const guardMs = (text: string, rate = 0.9) => Math.round(1500 + (text.length * 85) / rate);
 
+/** iPhone and iPad (iPadOS reports itself as a Mac with a touch screen). The vendor check keeps
+ *  Chromium's iPhone emulation (e2e) out: it has the iPhone user agent but not Apple's speech. */
+export const isAppleMobile = () =>
+  typeof navigator !== 'undefined' &&
+  navigator.vendor.startsWith('Apple') &&
+  (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+
+/** Picks the Swedish voice from a voice list. Exported for tests. */
+export function pickSwedish(voices: Pick<SpeechSynthesisVoice, 'lang' | 'localService'>[]) {
+  const sv = voices.filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('sv'));
+  return sv.find((v) => v.localService) ?? sv[0] ?? null;
+}
+
+/**
+ * 1.4.2 (iPhone): Safari on iOS
+ *  - only starts speech that a tap started, until the first utterance has played: the first tap
+ *    therefore speaks an empty utterance, after which the app may speak on its own,
+ *  - often returns no voices at first (and in home-screen apps sometimes never): the voice is
+ *    looked up again at every call, and on iPhone the text is spoken with lang sv-SE and the
+ *    system's Swedish voice when the list is empty,
+ *  - can drop an utterance that is spoken right after cancel(), and can be left paused after an
+ *    interruption: cancel only when something is playing, and resume() before speaking,
+ *  - lets an utterance be garbage-collected before it ends: the current one is kept in a field.
+ */
 class BrowserSpeech implements SpeechService {
   private voice: SpeechSynthesisVoice | null = null;
+  /** No voice list, but the system can speak Swedish anyway (iPhone). */
+  private langOnly = false;
   private ready: Promise<boolean> | null = null;
   private run = 0;
-  get voiceName() { return this.voice?.name ?? null; }
+  /** Read by nobody: the reference only keeps the utterance alive until it has ended. */
+  current: SpeechSynthesisUtterance | null = null;
+  get voiceName() { return this.voice?.name ?? (this.langOnly ? 'Systemets svenska röst' : null); }
+
+  private pick(): boolean {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
+    const voices = window.speechSynthesis.getVoices();
+    this.voice = pickSwedish(voices) as SpeechSynthesisVoice | null;
+    this.langOnly = !this.voice && voices.length === 0 && isAppleMobile();
+    return !!this.voice || this.langOnly;
+  }
 
   isAvailable(): Promise<boolean> {
     if (this.ready) return this.ready;
     void loadPronunciations();
-    this.ready = new Promise((resolve) => {
+    const ready: Promise<boolean> = new Promise((resolve) => {
       if (typeof window === 'undefined' || !('speechSynthesis' in window)) return resolve(false);
-      const pick = () => {
-        const voices = window.speechSynthesis.getVoices();
-        const sv = voices.filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('sv'));
-        this.voice = sv.find((v) => v.localService) ?? sv[0] ?? null;
-        return voices.length > 0;
-      };
-      if (pick()) return resolve(!!this.voice);
-      const onChange = () => { pick(); resolve(!!this.voice); };
-      window.speechSynthesis.addEventListener?.('voiceschanged', onChange, { once: true });
-      setTimeout(() => { pick(); resolve(!!this.voice); }, 1500);
+      if (this.pick() && this.voice) return resolve(true);
+      const onChange = () => { if (this.pick() && this.voice) resolve(true); };
+      window.speechSynthesis.addEventListener?.('voiceschanged', onChange);
+      setTimeout(() => {
+        window.speechSynthesis.removeEventListener?.('voiceschanged', onChange);
+        resolve(this.pick());
+      }, 1500);
     });
+    // A negative answer is not kept: the voices may arrive later (iPhone), so the next caller asks again.
+    this.ready = ready.then((ok) => { if (!ok) this.ready = null; return ok; });
     return this.ready;
   }
 
@@ -59,16 +94,18 @@ class BrowserSpeech implements SpeechService {
   speakAll(texts: string[], opts: SpeakOptions & { gapMs?: number } = {}) {
     const queue = texts.filter((t) => t && t.trim());
     const run = ++this.run;
-    if (!this.voice || !queue.length) { opts.onEnd?.(); return; }
-    window.speechSynthesis.cancel();
+    if (!this.voice) this.pick();
+    if ((!this.voice && !this.langOnly) || !queue.length) { opts.onEnd?.(); return; }
+    const synth = window.speechSynthesis;
+    if (synth.speaking || synth.pending) synth.cancel();
     const rate = opts.rate ?? 0.9;
     const next = (i: number) => {
       if (run !== this.run) return;
-      if (i >= queue.length) { opts.onEnd?.(); return; }
+      if (i >= queue.length) { this.current = null; opts.onEnd?.(); return; }
       const text = opts.raw ? queue[i]! : applyPronunciations(queue[i]!);
       const u = new SpeechSynthesisUtterance(text);
-      u.voice = this.voice;
-      u.lang = this.voice!.lang;
+      if (this.voice) u.voice = this.voice;
+      u.lang = this.voice?.lang ?? 'sv-SE';
       u.rate = rate;
       let done = false;
       const after = () => {
@@ -81,15 +118,39 @@ class BrowserSpeech implements SpeechService {
       u.onend = after;
       u.onerror = after;
       const guard = setTimeout(after, guardMs(text, rate));
-      window.speechSynthesis.speak(u);
+      this.current = u;
+      if (synth.paused) synth.resume();
+      synth.speak(u);
     };
     next(0);
   }
 
   stop() {
     this.run++;
+    this.current = null;
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
   }
+}
+
+/** The first tap in the app speaks an empty, silent utterance: after that, iPhone lets the app
+ *  speak without a tap of its own (the word card reads the word when it appears). */
+let primed = false;
+export function primeSpeech() {
+  if (primed || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  primed = true;
+  try {
+    const synth = window.speechSynthesis;
+    if (synth.speaking || synth.pending) return;
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    u.lang = 'sv-SE';
+    synth.speak(u);
+  } catch {
+    /* speech is not required */
+  }
+}
+if (typeof window !== 'undefined') {
+  for (const ev of ['touchend', 'click', 'keydown'] as const) window.addEventListener(ev, primeSpeech, { capture: true, passive: true, once: true });
 }
 
 let service: SpeechService | null = null;
