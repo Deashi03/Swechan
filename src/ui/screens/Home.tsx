@@ -86,7 +86,7 @@ export function Home() {
   return (
     <div className="stack">
       <header className="row" style={{ gap: 12 }}>
-        <Avatar name={moment?.name ?? 'urara'} play={moment?.play ?? false} size={60} label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
+        <Avatar name={moment?.name ?? 'urara'} play={moment?.play ?? false} size={60} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         <div className="grow">
           <div className="row" style={{ gap: 8 }}>
             <span style={{ fontWeight: 800, fontSize: 'var(--fs-lg)', lineHeight: 1.2 }}>{greeting(now.getHours())}</span>

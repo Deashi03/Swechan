@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.4.2';
+export const APP_VERSION = '1.4.3';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).

@@ -342,7 +342,8 @@ try {
     await page.evaluate(() => { document.querySelectorAll('main *').forEach((e) => e.setAttribute('data-old', '1')); window.__t0 = performance.now(); });
     await next.click();
     const h = await page.waitForFunction(() => {
-      const fresh = document.querySelector('main button:not([data-old])');
+      // 1.4.3: a new part of the same word card may have no buttons of its own; its section is always new.
+      const fresh = document.querySelector('main button:not([data-old]), main .intro-part:not([data-old])');
       if (!fresh) return false;
       const img = document.querySelector('main .word-image:not([data-old])');
       return !img || !img.classList.contains('loading') ? performance.now() - window.__t0 : false;

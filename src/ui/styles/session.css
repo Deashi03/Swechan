@@ -267,3 +267,14 @@
 .gender-btn.wrong { border-color: var(--c-error); background: var(--c-error); color: #fff; opacity: 1; }
 .answer-relearn { background: var(--c-warning-tint); border-radius: 12px; padding: 10px 12px; }
 .ex-wordclass { text-align: center; font-weight: 700; letter-spacing: .02em; }
+
+/* 1.4.3: from the second part on, the word card's head is one row (small picture beside the word). */
+.intro.small-head .intro-head { gap: var(--sp-2); }
+.intro.small-head .intro-card { gap: 0; }
+.intro.small-head .intro-card > .row { align-items: center; gap: var(--sp-3); }
+.intro.small-head .prompt-word { --fit-max: var(--fs-xl); }
+.intro-thumb { flex: none; line-height: 0; }
+.intro-thumb .word-image { border-radius: 12px; }
+.prompt-ja.small-ja { font-size: var(--fs-md, 1rem); }
+.intro.shrink .intro-thumb { animation: intro-thumb 0.25s ease-out; }
+@keyframes intro-thumb { from { transform: translateY(40px) scale(2); opacity: 0.4; } to { transform: none; opacity: 1; } }
