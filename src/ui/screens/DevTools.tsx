@@ -32,6 +32,10 @@ export function DevToolsPanel() {
         <span>Lås upp alla modulsteg</span>
         <input type="checkbox" checked={st.unlockAllSteps} onChange={async (e) => setSt(await updateDevState({ unlockAllSteps: e.target.checked }))} style={{ width: 24, height: 24 }} />
       </label>
+      <label className="row between small">
+        <span>Testknappar i frågorna (Test: rätt / Test: fel)</span>
+        <input type="checkbox" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} style={{ width: 24, height: 24 }} />
+      </label>
       <SimulateButtons />
       <button className="btn secondary small" onClick={() => run('Alla ord ligger nu i repetitionen', addAllWordsToReview)}>Lägg alla ord i repetitionen</button>
       <button className="btn secondary small" onClick={() => run('Alla repetitionskort är förfallna', makeAllCardsDue)}>Gör alla repetitionskort förfallna nu</button>

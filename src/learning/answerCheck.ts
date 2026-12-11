@@ -1,7 +1,7 @@
 /**
  * Typed-answer checking.
  * Accepted as equal: surrounding/duplicate whitespace, letter case, Unicode
- * normalisation form. NOT accepted: missing/wrong å, ä, ö (reported as a
+ * normalisation form, and (where the exercise allows it) "att"/"en"/"ett" in front. NOT accepted: missing/wrong å, ä, ö (reported as a
  * specific near miss so the feedback can point it out).
  */
 export type NearMiss = 'diacritics' | 'typo' | 'other-form' | null;
@@ -32,13 +32,18 @@ export function levenshtein(a: string, b: string): number {
 /**
  * @param accepted correct answers
  * @param otherForms forms of the right word that are not what was asked (e.g. inflected form when the base form was asked)
+ * @param optionalPrefixes words that may stand in front of the answer without making it wrong (1.4.1: att, en, ett)
  */
-export function checkTypedAnswer(input: string, accepted: string[], otherForms: string[] = []): CheckResult {
-  const n = normalizeAnswer(input);
+export function checkTypedAnswer(input: string, accepted: string[], otherForms: string[] = [], optionalPrefixes: string[] = []): CheckResult {
+  const full = normalizeAnswer(input);
   const acc = accepted.map(normalizeAnswer);
-  if (acc.includes(n)) return { correct: true, nearMiss: null, normalized: n };
-  if (acc.some((a) => foldDiacritics(a) === foldDiacritics(n))) return { correct: false, nearMiss: 'diacritics', normalized: n };
-  if (otherForms.map(normalizeAnswer).includes(n)) return { correct: false, nearMiss: 'other-form', normalized: n };
-  if (n.length >= 4 && acc.some((a) => levenshtein(a, n) === 1)) return { correct: false, nearMiss: 'typo', normalized: n };
-  return { correct: false, nearMiss: null, normalized: n };
+  if (acc.includes(full)) return { correct: true, nearMiss: null, normalized: full };
+  // 1.4.1: "att", "en" or "ett" in front of the word is never an error (e.g. "att springa", "ett bil").
+  const prefix = optionalPrefixes.map(normalizeAnswer).find((p) => full.startsWith(`${p} `) && full.length > p.length + 1);
+  const n = prefix ? full.slice(prefix.length + 1) : full;
+  if (acc.includes(n)) return { correct: true, nearMiss: null, normalized: full };
+  if (acc.some((a) => foldDiacritics(a) === foldDiacritics(n))) return { correct: false, nearMiss: 'diacritics', normalized: full };
+  if (otherForms.map(normalizeAnswer).includes(n)) return { correct: false, nearMiss: 'other-form', normalized: full };
+  if (n.length >= 4 && acc.some((a) => levenshtein(a, n) === 1)) return { correct: false, nearMiss: 'typo', normalized: full };
+  return { correct: false, nearMiss: null, normalized: full };
 }

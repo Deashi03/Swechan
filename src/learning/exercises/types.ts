@@ -24,7 +24,8 @@ export const IMAGE_TYPES: ExerciseType[] = ['image_choice', 'image_pick'];
 /** `image`: sense id whose picture is the option (image_pick); the label is revealed with the result. */
 export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' | 'ja'; image?: string };
 
-type Base = { senseId: string; dimension: Dimension };
+/** pos (1.4.1): the word class of the answer word, shown with the question ("verb · 動詞"). */
+type Base = { senseId: string; dimension: Dimension; pos?: string };
 
 export type ChoiceExercise = Base & {
   type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence';
@@ -68,6 +69,8 @@ export type TypedExercise = Base & {
   accepted: string[];
   /** Forms of the right word that are not the requested form. */
   otherForms: string[];
+  /** 1.4.1: words that may be written in front of the answer without making it wrong (att, en, ett). */
+  optionalPrefixes?: string[];
   hint: string;
   explanation?: { text: string; lang: 'sv' | 'ja' };
 };

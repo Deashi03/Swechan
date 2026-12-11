@@ -34,14 +34,16 @@ export type HomeMoment = { name: AvatarName; play: boolean; mark?: keyof HomeMem
 
 /**
  * The pure rule for the home header. In order: a freeze saved the streak (once per freeze),
- * good night (the day is done and it is 21 or later, once per evening), the wave (the first
- * opening of the day), otherwise Jonathan stands still.
+ * good night (the day is done and it is 21 or later, once per evening), the greeting (the first
+ * opening of the day), otherwise the figure stands still.
+ * 1.4.1 (produktägarens besked 11 december): Urara sits in the header instead of Jonathan:
+ * she greets with a peace sign, pep-talks with "ganbaru" fists and rests calmly at night.
  */
 export function homeMoment(today: string, hour: number, allDone: boolean, m: HomeMemory): HomeMoment {
-  if (m.freeze && m.freeze !== m.freezeShown) return { name: 'jonathan-peppar', play: true, mark: 'freezeShown' };
-  if (allDone && hour >= 21 && m.night !== today) return { name: 'jonathan-god-natt', play: true, mark: 'night' };
-  if (m.waved !== today) return { name: 'jonathan-vinkar', play: true, mark: 'waved' };
-  return { name: 'jonathan', play: false };
+  if (m.freeze && m.freeze !== m.freezeShown) return { name: 'urara-ganbaru', play: true, mark: 'freezeShown' };
+  if (allDone && hour >= 21 && m.night !== today) return { name: 'urara-vilar', play: true, mark: 'night' };
+  if (m.waved !== today) return { name: 'urara-peace', play: true, mark: 'waved' };
+  return { name: 'urara', play: false };
 }
 
 export function readHomeMemory(): HomeMemory {

@@ -243,6 +243,9 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.4 – Avatarerna Jonathan och Urara (klar)
 - Tretton animationer på sina platser enligt rapporten "Var avatarerna ska placeras i Swechan"; elva vilar tills de får en plats.
 
+## v1.4.1 – Testgenvägar, ordklass och Urara på startsidan (klar)
+- "Test: rätt"/"Test: fel" i frågorna (utvecklare), ordklassen under frågan, "att"/"en"/"ett" framför ett skrivet svar räknas inte som fel, och Urara i startsidans huvud.
+
 ## v1.5 – Repetitionsmotorn E4–E6 (planerad; hette 1.4 i `docs/REPETITION_PLAN_1.3.md`)
 - Böjning utan grundform, en/ett i repetitionen, prognos ("i morgon väntar …") och dagsstatistik.
 

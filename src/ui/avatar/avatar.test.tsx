@@ -38,24 +38,24 @@ describe('pickTogether', () => {
 
 describe('homeMoment', () => {
   it('waves at the first opening of the day and then stands still', () => {
-    expect(homeMoment('2026-12-11', 9, false, none)).toMatchObject({ name: 'jonathan-vinkar', play: true });
-    expect(homeMoment('2026-12-11', 9, false, { ...none, waved: '2026-12-11' })).toEqual({ name: 'jonathan', play: false });
-    expect(homeMoment('2026-12-12', 9, false, { ...none, waved: '2026-12-11' }).name).toBe('jonathan-vinkar');
+    expect(homeMoment('2026-12-11', 9, false, none)).toMatchObject({ name: 'urara-peace', play: true });
+    expect(homeMoment('2026-12-11', 9, false, { ...none, waved: '2026-12-11' })).toEqual({ name: 'urara', play: false });
+    expect(homeMoment('2026-12-12', 9, false, { ...none, waved: '2026-12-11' }).name).toBe('urara-peace');
   });
   it('says good night once, after 21 when the day is done', () => {
     const m = { ...none, waved: '2026-12-11' };
-    expect(homeMoment('2026-12-11', 21, true, m).name).toBe('jonathan-god-natt');
-    expect(homeMoment('2026-12-11', 20, true, m).name).toBe('jonathan');
-    expect(homeMoment('2026-12-11', 22, false, m).name).toBe('jonathan');
-    expect(homeMoment('2026-12-11', 22, true, { ...m, night: '2026-12-11' }).name).toBe('jonathan');
+    expect(homeMoment('2026-12-11', 21, true, m).name).toBe('urara-vilar');
+    expect(homeMoment('2026-12-11', 20, true, m).name).toBe('urara');
+    expect(homeMoment('2026-12-11', 22, false, m).name).toBe('urara');
+    expect(homeMoment('2026-12-11', 22, true, { ...m, night: '2026-12-11' }).name).toBe('urara');
   });
   it('cheers the learner on once when a freeze has saved the streak', () => {
     localStorage.clear();
     emit({ type: 'streak_freeze_used', date: '2026-12-10' });
     const first = homeMoment('2026-12-11', 9, false, readHomeMemory());
-    expect(first.name).toBe('jonathan-peppar');
+    expect(first.name).toBe('urara-ganbaru');
     markHomeMoment(first, '2026-12-11');
-    expect(homeMoment('2026-12-11', 9, false, readHomeMemory()).name).toBe('jonathan');
+    expect(homeMoment('2026-12-11', 9, false, readHomeMemory()).name).toBe('urara');
   });
 });
 

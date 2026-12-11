@@ -20,6 +20,7 @@ import { getTally, restoreTally, type Tally } from '../../feedback/sessionFx';
 import { acceptedKey, addAcceptedAnswer, getAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { getSpeech } from '../../audio/speech';
 import { checkTypedAnswer, type NearMiss } from '../../learning/answerCheck';
+import { posJa, posSv } from '../../learning/exercises/generate';
 import { isChoice, isGender, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
 import { useSettings } from '../app/hooks';
 import { Ja, LangText } from '../components/Ja';
@@ -29,6 +30,7 @@ import { WordImage } from '../components/WordImage';
 import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
 import { FrameFoot } from '../session/SessionFrame';
 import { AnswerBox } from './AnswerBox';
+import { DevAnswerButtons } from './DevAnswerButtons';
 import { GenderView } from './GenderView';
 import { MatchView } from './MatchView';
 import { pictureMode } from './pictureMode';
@@ -47,6 +49,18 @@ export function ExerciseView({ exercise, onDone }: Props) {
   if (isMatch(exercise)) return <MatchView ex={exercise} onDone={onDone} />;
   if (isGender(exercise)) return <GenderView ex={exercise} onDone={onDone} />;
   return isChoice(exercise) ? <ChoiceView key={round} ex={exercise} onDone={onDone} onUndo={onUndo} /> : <TypedView key={round} ex={exercise} onDone={onDone} onUndo={onUndo} tallyAtStart={tallyAtStart.current} />;
+}
+
+/** 1.4.1: the word class of the answer word under the question, e.g. "verb · 動詞" (produktägarens önskemål). */
+export function WordClass({ pos }: { pos?: string }) {
+  const s = useSettings();
+  if (!pos) return null;
+  return (
+    <div className="ex-wordclass xsmall muted" aria-label={`Ordklass: ${posSv(pos)}`}>
+      <span lang="sv">{posSv(pos)}</span>
+      {s.jaInstruction && posJa(pos) && <> · <Ja text={posJa(pos)} /></>}
+    </div>
+  );
 }
 
 export function Instruction({ sv, ja }: { sv: string; ja: string }) {
@@ -167,12 +181,16 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
+      {state === 'answering' && optionsReady && (
+        <DevAnswerButtons onRight={() => choose(ex.correctIndex)} onWrong={() => choose(ex.options.findIndex((_, i) => i !== ex.correctIndex && !wrong.includes(i)))} />
+      )}
       <div className="ex-prompt">
         {ex.listen && <ListenPrompt text={ex.listen} onReady={() => setOptionsReady(true)} />}
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={180} mode={pictureMode(ex.type)} /></div>}
         {ex.prompt && (ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
           : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' ? 'prompt-word fit-word' : 'prompt-sentence'} {...fitWord(ex.prompt)} /></div>)}
+        <WordClass pos={ex.pos} />
         {ex.subPrompt && (
           <div className="ex-subprompt">
             <LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" />
@@ -272,12 +290,13 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
 
   const end = (s: 'correct' | 'revealed') => { input.current?.blur(); setState(s); };
 
-  const submit = () => {
-    if (state !== 'answering' || !value.trim()) return;
-    const r = checkTypedAnswer(value, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms);
+  const submit = (answer = value) => {
+    if (state !== 'answering' || !answer.trim()) return;
+    if (answer !== value) setValue(answer);
+    const r = checkTypedAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms, ex.optionalPrefixes);
     if (r.correct) { setAttempts((a) => a + 1); end('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
-    wrongAnswers.current.push(value.trim());
+    wrongAnswers.current.push(answer.trim());
     setWrongOnce(true);
     emit({ type: 'answer_incorrect', senseId: ex.senseId });
     const used = r.nearMiss === 'other-form' ? attempts : attempts + 1; // right word, wrong form: free retry
@@ -318,11 +337,13 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
+      {state === 'answering' && <DevAnswerButtons onRight={() => submit(ex.accepted[0]!)} onWrong={() => submit('qqqqq')} />}
       <div className="ex-prompt">
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={150} /></div>}
         {ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
           : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className="prompt-word fit-word" {...fitWord(ex.prompt)} /></div>}
+        <WordClass pos={ex.pos} />
         {ex.subPrompt && <div className="ex-subprompt small"><LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" /></div>}
       </div>
       <form id={formId} className="stack-sm" onSubmit={(e) => { e.preventDefault(); if (state === 'answering') submit(); }}>

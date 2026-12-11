@@ -19,8 +19,9 @@ import { addWordsToReview, reviewedCard } from '../repetition/reviewService';
 import { getDb, getMeta, setMeta, USER_TABLES } from '../storage/db';
 import { exportBackup } from '../storage/backup';
 
-export type DevState = { clockOffsetDays: number; unlockAllSteps: boolean };
-const DEFAULT_DEV: DevState = { clockOffsetDays: 0, unlockAllSteps: false };
+/** answerButtons (1.4.1): "Rätt svar"/"Fel svar" in every question (ui/exercises/DevAnswerButtons.tsx). */
+export type DevState = { clockOffsetDays: number; unlockAllSteps: boolean; answerButtons: boolean };
+const DEFAULT_DEV: DevState = { clockOffsetDays: 0, unlockAllSteps: false, answerButtons: true };
 let devState: DevState = { ...DEFAULT_DEV };
 
 export const getDevState = () => devState;
