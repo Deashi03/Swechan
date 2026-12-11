@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.4.2 (2026-12-11) · **Senast uppdaterad:** 2026-12-11 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.4.3 (2026-12-11) · **Senast uppdaterad:** 2026-12-11 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -17,6 +17,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - **1.3.1 (2026-12-10):** lugnare övningar (svarsrutan lägger sig över i stället för att flytta frågan, inga studs- och gnisteffekter, ordkortets bild står still) och utvecklarverktyget "Simulera studier" på skärmen Repetition. Se `changelog/2026-12-10-1.3.1-lugnare-ovningar.md`.
   - **1.3.2 (2026-12-11):** ingen vit skärm efter "Simulera studier" (dagens pass skapades i en databasfråga som bara får läsa) och en felruta i stället för vit skärm vid fel. Se `changelog/2026-12-11-1.3.2-vit-skarm.md`. Publiceras tillsammans med animationerna.
   - **1.4 (2026-12-11):** avatarerna Jonathan och Urara (rapporten "Var avatarerna ska placeras i Swechan"): Jonathan står i startsidans huvud (vinkar första öppningen för dagen, peppar efter en freeze, säger god natt efter kl. 21 när dagen är klar), håller upp en skylt med antalet var tionde rätt i rad, och firar tillsammans med Urara när ett pass är klart. Tretton animationer är inlagda, elva vilar. Se `changelog/2026-12-11-1.4-avatarer.md`.
+  - **1.4.3 (2026-12-11):** ordkortet scrollar aldrig (litet huvud från andra delen, "Mer om ordet" uppdelat i Böjning, Andra betydelser och Jämför med, sidbrytning när ett block inte får plats, "Fel uttal?" i kantmenyn; nytt test `npm run e2e:wordcards`), testknapparna även i dra-frågan och en/ett-frågan, Urara jublar vid 5, 15, 25 i rad, och brytare för Jonathans och Uraras animationer i Inställningar. Se `changelog/2026-12-11-1.4.3-ordkort-figurer.md`.
   - **1.4.2 (2026-12-11):** ljudet på iPhone (iOS 26, hemskärmsapp): uppläsningen låses upp vid första tryckningen och hittar den svenska rösten även när röstlistan kommer sent eller är tom, ljudeffekterna väcks när fingret släpps och ljudmotorn byggs om i stället för att fastna efter bakgrund. Se `changelog/2026-12-11-1.4.2-ljud-iphone.md`.
   - **1.4.1 (2026-12-11):** utvecklarknapparna "Test: rätt" och "Test: fel" i varje fråga (av/på i Utvecklarverktyg, tas bort senare), ordklassen under frågan ("verb · 動詞"), "att", "en" och "ett" framför ett skrivet svar räknas inte som fel (stavfel är fortfarande fel), och Urara i stället för Jonathan i startsidans huvud (hälsar med peace-tecken, peppar efter en freeze, vilar efter kl. 21). Se `changelog/2026-12-11-1.4.1-testgenvagar-ordklass.md`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.

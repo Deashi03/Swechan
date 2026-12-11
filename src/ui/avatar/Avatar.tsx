@@ -5,9 +5,11 @@
  * först när animationen ska spelas. Figurerna har samma skala i alla filer, så `size` (höjden
  * i bildpunkter) ger samma figurstorlek oavsett animation.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { reduced } from '../../feedback/fx';
-import { AVATARS, nextTogether, type AvatarName } from './moments';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { getSettings } from '../../storage/settings';
+import { AVATARS, avatarAllowed, celebrationFor, nextTogether, type AvatarName } from './moments';
 
 const base = (): string => (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
 export const avatarUrl = (name: AvatarName, still = false): string => `${base()}avatar/${name}${still ? '.still' : ''}.webp`;
@@ -26,9 +28,30 @@ export type AvatarProps = {
   text?: string;
   onEnd?: () => void;
   className?: string;
+  /** 1.4.3: shown as a still picture even when the figure is switched off (the home header). */
+  always?: boolean;
 };
 
-export function Avatar({ name, size, label, play = true, delayMs = 0, text, onEnd, className }: AvatarProps) {
+/** 1.4.3: a figure the learner has switched off in Settings is not shown (`always`: a still picture instead). */
+export function Avatar(props: AvatarProps) {
+  const s = useFigureSettings();
+  // Until the settings are read (a few ms), nothing that might be switched off is shown.
+  if (!s) return props.always ? <AvatarStrip {...props} play={false} /> : null;
+  if (avatarAllowed(props.name, s)) return <AvatarStrip {...props} />;
+  if (props.always) return <AvatarStrip {...props} play={false} />;
+  return <Gone onEnd={props.onEnd} />;
+}
+
+/** The settings, or undefined until they have been read (unlike useSettings, which starts with the defaults). */
+const useFigureSettings = () => useLiveQuery(() => getSettings(), []);
+
+/** A switched-off moment still ends, so that whoever waits for it can go on. */
+function Gone({ onEnd }: { onEnd?: () => void }) {
+  useEffect(() => { onEnd?.(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  return null;
+}
+
+export function AvatarStrip({ name, size, label, play = true, delayMs = 0, text, onEnd, className }: AvatarProps) {
   const info = AVATARS[name];
   const animate = play && info.frames > 1 && !reduced();
   // step = index in seq; null = the still image (before the strip is loaded, and when not animating).
@@ -83,7 +106,13 @@ export function Avatar({ name, size, label, play = true, delayMs = 0, text, onEn
 }
 
 /** A finished pass: one of the three animations with both of them, never the same as last time. */
+/** 1.4.3: with one figure switched off the other celebrates alone; with both off, nothing is shown. */
 export function TogetherAvatar({ size = 148, delayMs = 0 }: { size?: number; delayMs?: number }) {
-  const [name] = useState(() => nextTogether());
-  return <Avatar name={name} size={size} delayMs={delayMs} label="Jonathan och Urara firar tillsammans" />;
+  const s = useFigureSettings();
+  const picked = useRef<AvatarName | null | undefined>(undefined);
+  if (s && picked.current === undefined) picked.current = celebrationFor(s, nextTogether);
+  const name = picked.current;
+  if (!name) return null;
+  const label = name.startsWith('tillsammans') ? 'Jonathan och Urara firar tillsammans' : name.startsWith('urara') ? 'Urara jublar' : 'Jonathan applåderar';
+  return <Avatar name={name} size={size} delayMs={delayMs} label={label} />;
 }

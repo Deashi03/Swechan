@@ -16,6 +16,7 @@ import { clearToast, useTally } from '../../feedback/sessionFx';
 import { updateSettings } from '../../storage/settings';
 import { useSettings } from '../app/hooks';
 import { Avatar, avatarUrl } from '../avatar/Avatar';
+import { fifthMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { setNoListen, useNoListen } from './listening';
@@ -87,12 +88,20 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   const pct = Math.round(best.current * 1000) / 10;
   const tally = useTally();
   // 1.4: at 10, 20, 30 … in a row Jonathan holds up a sign with the number. It replaces the toast.
+  // 1.4.3: at 5, 15, 25 … Urara cheers in the same place. A figure switched off in Settings gives the toast instead.
+  const fs = useSettings();
   const [signDone, setSignDone] = useState(0);
   const [signOut, setSignOut] = useState(0);
   const endSign = (id: number) => { setSignOut(id); setTimeout(() => setSignDone(id), 300); };
-  // The strip is fetched a few answers ahead, so the sign appears on the beat.
-  useEffect(() => { if (tally.combo % 10 === 7) new Image().src = avatarUrl('jonathan-skylt'); }, [tally.combo]);
-  const sign = tally.toast?.level && tally.toast.id !== signDone ? tally.toast : null;
+  // The strip is fetched a few answers ahead, so the figure appears on the beat.
+  useEffect(() => {
+    if (tally.combo % 10 === 7 && fs.avatarJonathan) new Image().src = avatarUrl('jonathan-skylt');
+    const fifth = fifthMoment(tally.combo + 2);
+    if (tally.combo % 10 === 3 && fifth && fs.avatarUrara) new Image().src = avatarUrl(fifth);
+  }, [tally.combo, fs.avatarJonathan, fs.avatarUrara]);
+  const t = tally.toast;
+  const signName = !t ? null : t.level ? (fs.avatarJonathan ? 'jonathan-skylt' as const : null) : fs.avatarUrara ? fifthMoment(t.n) : null;
+  const sign = t && signName && t.id !== signDone ? t : null;
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
   return (
@@ -114,12 +123,14 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
           </header>
           {sign && (
             <div className={`combo-sign${signOut === sign.id ? ' out' : ''}`} key={sign.id} role="status" aria-label={`${sign.n} rätt i rad!`}>
-              <Avatar name="jonathan-skylt" size={118} text={String(sign.n)} label="Jonathan håller upp en skylt" onEnd={() => endSign(sign.id)} />
+              {signName === 'jonathan-skylt'
+                ? <Avatar name="jonathan-skylt" size={118} text={String(sign.n)} label="Jonathan håller upp en skylt" onEnd={() => endSign(sign.id)} />
+                : <Avatar name={signName!} size={118} label="Urara jublar" onEnd={() => endSign(sign.id)} />}
             </div>
           )}
-          {tally.toast && !tally.toast.level && (
-            <div className="combo-toast" key={tally.toast.id} onAnimationEnd={clearToast} role="status">
-              <Icon name="flame" size={16} /> {tally.toast.n} i rad!
+          {t && !signName && (
+            <div className="combo-toast" key={t.id} onAnimationEnd={clearToast} role="status">
+              <Icon name="flame" size={16} /> {t.n} i rad!
             </div>
           )}
           <div className="frame-body" ref={body}>

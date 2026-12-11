@@ -196,6 +196,10 @@ export type Settings = {
   audioLag: number;
   /** 1.0: show the Japanese instruction line under the Swedish one in exercises. */
   jaInstruction: boolean;
+  /** 1.4.3: show Jonathan's animations. Off: he is not shown at all. */
+  avatarJonathan: boolean;
+  /** 1.4.3: show Urara's animations. Off: only her still picture in the home header remains. */
+  avatarUrara: boolean;
 };
 
 export type PlacementResult = {

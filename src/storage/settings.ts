@@ -12,6 +12,8 @@ export const DEFAULT_SETTINGS: Settings = {
   haptics: true,
   audioLag: 0,
   jaInstruction: true,
+  avatarJonathan: true,
+  avatarUrara: true,
 };
 
 export async function getSettings(): Promise<Settings> {

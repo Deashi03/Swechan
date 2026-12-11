@@ -47,6 +47,8 @@ jobs:
       - run: playwright install --with-deps chromium
       - run: npm run build
       - run: NODE_PATH="$(npm root -g)" npm run e2e
+      # 1.4.3: no word card may scroll (iPhone SE and iPhone 17, ~300 words, normal and compact).
+      - run: NODE_PATH="$(npm root -g)" npm run e2e:wordcards
 
   deploy:
     # Requires: repository Settings → Pages → Source = "GitHub Actions".

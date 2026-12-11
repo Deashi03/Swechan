@@ -1,7 +1,7 @@
 {
   "name": "swechan",
   "private": true,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,6 +12,7 @@
     "test:watch": "vitest",
     "validate:content": "vitest run src/content/contentValidation.test.ts src/content/vocabularyCheck.test.ts src/content/catalog/catalog.test.ts",
     "e2e": "node scripts/e2e-smoke.mjs",
+    "e2e:wordcards": "node scripts/e2e-wordcards.mjs",
     "catalog:validate": "vite-node scripts/cli/catalog-validate.ts",
     "content:index": "node scripts/build-module-index.mjs",
     "content:version": "node scripts/content-version.mjs",

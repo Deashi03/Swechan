@@ -140,6 +140,14 @@ export function SettingsScreen() {
             <option value="full">Visa alla</option>
           </select>
         </label>
+        <label className="row between">
+          <span>Jonathans animationer<br /><span className="xsmall muted">Skylten vid tio i rad, firandet och de andra ställena där han visas.</span></span>
+          <input type="checkbox" checked={s.avatarJonathan} onChange={(e) => updateSettings({ avatarJonathan: e.target.checked })} style={{ width: 24, height: 24 }} />
+        </label>
+        <label className="row between">
+          <span>Uraras animationer<br /><span className="xsmall muted">Jublet vid fem i rad, firandet och hälsningarna. Avstängt står hon still på startsidan.</span></span>
+          <input type="checkbox" checked={s.avatarUrara} onChange={(e) => updateSettings({ avatarUrara: e.target.checked })} style={{ width: 24, height: 24 }} />
+        </label>
         <div className="row between">
           <span>Uppläsning (svensk röst)<br /><span className="xsmall muted">{voice === undefined ? 'Kontrollerar…' : voice ? `Röst: ${voice}` : 'Ingen svensk röst hittades på enheten'}</span></span>
           {voice && <button className="btn secondary small" onClick={() => getSpeech().speak('Hej! Välkommen till Swechan.', { rate: s.ttsRate })}>Testa</button>}

@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { emit } from '../../feedback/events';
-import { Avatar } from './Avatar';
+import { AvatarStrip as Avatar } from './Avatar';
 import { AVATARS, TOGETHER, homeMoment, markHomeMoment, nextTogether, pickTogether, readHomeMemory, type HomeMemory } from './moments';
 
 const none: HomeMemory = { waved: null, night: null, freeze: null, freezeShown: null };

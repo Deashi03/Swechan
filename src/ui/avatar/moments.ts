@@ -61,3 +61,37 @@ export function markHomeMoment(moment: HomeMoment, today: string): void {
 
 // The streak is settled when the app starts, often before the home screen exists: remember the freeze.
 subscribe((e) => { if (e.type === 'streak_freeze_used') write('freeze', e.date); });
+
+// ---------------------------------------------------------------- 1.4.3: turning a figure off
+
+export type Figure = 'jonathan' | 'urara';
+export type FigureSettings = { avatarJonathan: boolean; avatarUrara: boolean };
+
+/** Which figures an animation shows ("tillsammans" shows both). */
+export function figuresOf(name: AvatarName): Figure[] {
+  if (name.startsWith('tillsammans')) return ['jonathan', 'urara'];
+  return name.startsWith('urara') ? ['urara'] : ['jonathan'];
+}
+
+const on = (f: Figure, s: FigureSettings) => (f === 'jonathan' ? s.avatarJonathan : s.avatarUrara) !== false;
+
+/** May this animation be shown? Only when every figure in it is switched on. */
+export function avatarAllowed(name: AvatarName, s: FigureSettings): boolean {
+  return figuresOf(name).every((f) => on(f, s));
+}
+
+/** The end-of-pass celebration: both together, or the one who is left alone, or nothing. */
+export function celebrationFor(s: FigureSettings, together: () => TogetherName): AvatarName | null {
+  const j = on('jonathan', s);
+  const u = on('urara', s);
+  if (j && u) return together();
+  if (j) return 'jonathan-applad';
+  if (u) return 'urara-jubel';
+  return null;
+}
+
+/** 5, 15, 25 … in a row: Urara cheers, alternating between two animations. 10, 20 … is Jonathan's sign. */
+export function fifthMoment(n: number): AvatarName | null {
+  if (n < 5 || n % 10 !== 5) return null;
+  return Math.floor(n / 10) % 2 === 0 ? 'urara-jubel' : 'urara-ratt-svar';
+}

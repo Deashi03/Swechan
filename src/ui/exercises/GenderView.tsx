@@ -14,6 +14,7 @@ import { Ja } from '../components/Ja';
 import { FrameFoot } from '../session/SessionFrame';
 import { useEnterToContinue } from './AnswerBox';
 import { Instruction } from './ExerciseView';
+import { DevAnswerButtons } from './DevAnswerButtons';
 
 export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: ExerciseResult) => void }) {
   const [picked, setPicked] = useState<Record<string, 'en' | 'ett'>>({});
@@ -31,6 +32,19 @@ export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: Exe
     getSpeech().speak(`${w.gender} ${w.label}`, { rate: s.ttsRate });
   };
 
+  // 1.4.3: developer shortcuts. "Test: rätt" answers every remaining word right, "Test: fel" the first one wrong and the rest right.
+  const devAnswer = (firstWrong: boolean) => {
+    let n = answered;
+    const next = { ...picked };
+    ex.words.filter((w) => !picked[w.senseId]).forEach((w, i) => {
+      const g = firstWrong && i === 0 ? (w.gender === 'en' ? 'ett' : 'en') : w.gender;
+      next[w.senseId] = g;
+      if (g === w.gender) { fx.pop(++n); emit({ type: 'answer_correct', senseId: w.senseId, firstTry: true }); }
+      else { n++; emit({ type: 'answer_incorrect', senseId: w.senseId }); }
+    });
+    setPicked(next);
+  };
+
   const finish = () => {
     if (doneRef.current) return;
     doneRef.current = true;
@@ -40,6 +54,7 @@ export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: Exe
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
+      {!finished && <DevAnswerButtons onRight={() => devAnswer(false)} onWrong={() => devAnswer(true)} />}
       <div className="gender-list" role="group" aria-label="Substantiv">
         {ex.words.map((w, i) => {
           const p = picked[w.senseId];

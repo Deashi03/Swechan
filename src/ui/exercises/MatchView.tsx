@@ -12,6 +12,7 @@ import { Ja } from '../components/Ja';
 import { FrameFoot } from '../session/SessionFrame';
 import { Instruction } from './ExerciseView';
 import { useEnterToContinue } from './AnswerBox';
+import { DevAnswerButtons } from './DevAnswerButtons';
 
 export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: ExerciseResult) => void }) {
   const [done, setDone] = useState<Set<string>>(new Set());
@@ -38,6 +39,20 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
     }
   };
 
+  // 1.4.3: developer shortcuts. "Test: rätt" puts every remaining pair in place, "Test: fel" makes one wrong drag.
+  const devRight = () => {
+    const all = new Set(ex.words.map((w) => w.senseId));
+    setDone(all);
+    setSelected(null);
+    fx.pop(all.size);
+    emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: misses.current === 0 });
+  };
+  const devWrong = () => {
+    const w = ex.words.find((x) => !done.has(x.senseId));
+    const m = ex.meanings.find((x) => w && x.senseId !== w.senseId && !done.has(x.senseId)) ?? ex.meanings.find((x) => w && x.senseId !== w.senseId);
+    if (w && m) attempt(w.senseId, m.senseId);
+  };
+
   const meaningAt = (x: number, y: number) => (document.elementFromPoint?.(x, y) as HTMLElement | null)?.closest<HTMLElement>('[data-meaning]')?.dataset.meaning ?? null;
 
   const finish = () => {
@@ -49,6 +64,7 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
+      {!finished && <DevAnswerButtons onRight={devRight} onWrong={devWrong} />}
       <div className="match-grid">
         <div className="match-col" role="group" aria-label="Svenska ord">
           {ex.words.map((w, i) => {
