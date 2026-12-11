@@ -240,7 +240,10 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.3.1 – Lugnare övningar och testverktyg (klar)
 - Svarsrutan över nederkanten, färre effekter, stillastående ordkort, "Simulera studier" och kortets tillstånd i ordboken (utvecklare).
 
-## v1.4 – Repetitionsmotorn E4–E6 (planerad)
+## v1.4 – Avatarerna Jonathan och Urara (klar)
+- Tretton animationer på sina platser enligt rapporten "Var avatarerna ska placeras i Swechan"; elva vilar tills de får en plats.
+
+## v1.5 – Repetitionsmotorn E4–E6 (planerad; hette 1.4 i `docs/REPETITION_PLAN_1.3.md`)
 - Böjning utan grundform, en/ett i repetitionen, prognos ("i morgon väntar …") och dagsstatistik.
 
 ## Senare – två spår per release

@@ -13,7 +13,7 @@ import type { PlacementResult } from '../../storage/types';
 import { navigate } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { LessonLoadError } from './ReadStep';
-import { Jonathan } from '../components/Jonathan';
+import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { toast } from '../components/Toast';
@@ -38,7 +38,7 @@ export function ConverseStep({ id }: { id: string }) {
   if (finished || ctx.progress?.steps.converse === 'completed') {
     return (
       <div className="celebrate stack">
-        <Jonathan mood="cheer" size={110} />
+        <Avatar name="jonathan-applad" size={140} label="Jonathan applåderar" />
         <h1>Samtalet är klart! 🎉</h1>
         <p className="muted">Orden från ”{m.titleSv}” finns nu i din repetition.</p>
         <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>

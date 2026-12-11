@@ -15,6 +15,7 @@ import { fx } from '../../feedback/fx';
 import { clearToast, useTally } from '../../feedback/sessionFx';
 import { updateSettings } from '../../storage/settings';
 import { useSettings } from '../app/hooks';
+import { Avatar, avatarUrl } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { setNoListen, useNoListen } from './listening';
@@ -85,6 +86,13 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   best.current = Math.max(best.current, Math.min(1, Math.max(0, progress)));
   const pct = Math.round(best.current * 1000) / 10;
   const tally = useTally();
+  // 1.4: at 10, 20, 30 … in a row Jonathan holds up a sign with the number. It replaces the toast.
+  const [signDone, setSignDone] = useState(0);
+  const [signOut, setSignOut] = useState(0);
+  const endSign = (id: number) => { setSignOut(id); setTimeout(() => setSignDone(id), 300); };
+  // The strip is fetched a few answers ahead, so the sign appears on the beat.
+  useEffect(() => { if (tally.combo % 10 === 7) new Image().src = avatarUrl('jonathan-skylt'); }, [tally.combo]);
+  const sign = tally.toast?.level && tally.toast.id !== signDone ? tally.toast : null;
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
   return (
@@ -104,8 +112,13 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
               {tally.combo >= 2 && <span className="combo" key={tally.combo}><Icon name="flame" size={14} /> {tally.combo} i rad</span>}
             </div>
           </header>
-          {tally.toast && (
-            <div className={`combo-toast${tally.toast.level ? ` milestone l${Math.min(tally.toast.level, 6)}` : ''}`} key={tally.toast.id} onAnimationEnd={clearToast} role="status">
+          {sign && (
+            <div className={`combo-sign${signOut === sign.id ? ' out' : ''}`} key={sign.id} role="status" aria-label={`${sign.n} rätt i rad!`}>
+              <Avatar name="jonathan-skylt" size={118} text={String(sign.n)} label="Jonathan håller upp en skylt" onEnd={() => endSign(sign.id)} />
+            </div>
+          )}
+          {tally.toast && !tally.toast.level && (
+            <div className="combo-toast" key={tally.toast.id} onAnimationEnd={clearToast} role="status">
               <Icon name="flame" size={16} /> {tally.toast.n} i rad!
             </div>
           )}

@@ -1,0 +1,61 @@
+/**
+ * When the avatars appear (1.4, rapporten "Var avatarerna ska placeras i Swechan").
+ * Pure rules plus a little device-local memory (localStorage), so that a moment is shown once
+ * and not every time a screen is opened. Nothing here is user data: it is not in the backup.
+ */
+import { subscribe } from '../../feedback/events';
+import manifest from './manifest.json';
+
+export type AvatarName = keyof typeof manifest;
+export type AvatarInfo = { w: number; h: number; frames: number; seq: number[][]; text?: { x: number; y: number; from: number } };
+export const AVATARS = manifest as Record<AvatarName, AvatarInfo>;
+
+export const TOGETHER = ['tillsammans-klapp', 'tillsammans-high-five', 'tillsammans-hjarta'] as const satisfies readonly AvatarName[];
+export type TogetherName = (typeof TOGETHER)[number];
+
+const read = (k: string): string | null => { try { return localStorage.getItem(`swechan.avatar.${k}`); } catch { return null; } };
+const write = (k: string, v: string) => { try { localStorage.setItem(`swechan.avatar.${k}`, v); } catch { /* private mode: the moment is simply shown again */ } };
+
+/** The pure rule: any of the three, never the one shown last time. `rnd` is 0–1. */
+export function pickTogether(last: string | null, rnd: number): TogetherName {
+  const pool = TOGETHER.filter((n) => n !== last);
+  return pool[Math.min(pool.length - 1, Math.floor(rnd * pool.length))]!;
+}
+
+/** The animation for a finished pass. Remembers the choice, so the next one is different. */
+export function nextTogether(rnd: number = Math.random()): TogetherName {
+  const pick = pickTogether(read('together'), rnd);
+  write('together', pick);
+  return pick;
+}
+
+export type HomeMemory = { waved: string | null; night: string | null; freeze: string | null; freezeShown: string | null };
+export type HomeMoment = { name: AvatarName; play: boolean; mark?: keyof HomeMemory };
+
+/**
+ * The pure rule for the home header. In order: a freeze saved the streak (once per freeze),
+ * good night (the day is done and it is 21 or later, once per evening), the wave (the first
+ * opening of the day), otherwise Jonathan stands still.
+ */
+export function homeMoment(today: string, hour: number, allDone: boolean, m: HomeMemory): HomeMoment {
+  if (m.freeze && m.freeze !== m.freezeShown) return { name: 'jonathan-peppar', play: true, mark: 'freezeShown' };
+  if (allDone && hour >= 21 && m.night !== today) return { name: 'jonathan-god-natt', play: true, mark: 'night' };
+  if (m.waved !== today) return { name: 'jonathan-vinkar', play: true, mark: 'waved' };
+  return { name: 'jonathan', play: false };
+}
+
+export function readHomeMemory(): HomeMemory {
+  return { waved: read('waved'), night: read('night'), freeze: read('freeze'), freezeShown: read('freezeShown') };
+}
+
+/** Called when the moment has been put on screen. */
+export function markHomeMoment(moment: HomeMoment, today: string): void {
+  if (!moment.mark) return;
+  if (moment.mark === 'freezeShown') {
+    write('freezeShown', read('freeze') ?? today);
+    write('waved', today); // the pep talk is the day's greeting
+  } else write(moment.mark, today);
+}
+
+// The streak is settled when the app starts, often before the home screen exists: remember the freeze.
+subscribe((e) => { if (e.type === 'streak_freeze_used') write('freeze', e.date); });

@@ -1,13 +1,13 @@
 /**
  * Avslutningen (1.0, etapp 2): medalj, ringar och siffror som räknas upp landar på slutmusikens
- * ackord (fx.ts: HIT_TIMES, FINALE_AT), med konfetti och fyrverkeri. Jonathan står kvar.
+ * ackord (fx.ts: HIT_TIMES, FINALE_AT), med konfetti och fyrverkeri. Jonathan och Urara firar tillsammans (1.4).
  * Med "minska rörelse" visas allt direkt och utan partiklar.
  */
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { FINALE_AT, HIT_TIMES, reduced } from '../../feedback/fx';
 import { finishSessionFx } from '../../feedback/sessionFx';
 import { Icon } from '../components/Icon';
-import { Jonathan } from '../components/Jonathan';
+import { TogetherAvatar } from '../avatar/Avatar';
 import { useEnterToContinue } from '../exercises/AnswerBox';
 
 function CountUp({ to, suffix = '', delayMs = 0 }: { to: number; suffix?: string; delayMs?: number }) {
@@ -44,7 +44,7 @@ export function SessionSummary({ title, tiles, note, actions, onDone, doneLabel 
       <h1 className="done-title" aria-label={title}>
         {[...title].map((ch, i) => <span aria-hidden key={i} style={{ animationDelay: at(0.25 + i * 0.03) }}>{ch === ' ' ? ' ' : ch}</span>)}
       </h1>
-      <Jonathan mood="cheer" size={72} />
+      <TogetherAvatar delayMs={600} />
       <div className="summary-tiles">
         {tiles.map((t, i) => {
           const d = HIT_TIMES[Math.min(i, HIT_TIMES.length - 1)]!;

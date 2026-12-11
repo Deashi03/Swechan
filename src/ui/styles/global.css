@@ -237,8 +237,6 @@ details[open] > summary::before { transform: rotate(90deg); }
 .avatar-wrap { display: flex; align-items: flex-end; gap: var(--sp-3); }
 .bubble { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md) var(--r-md) var(--r-md) 4px; padding: var(--sp-2) var(--sp-3); box-shadow: var(--shadow-sm); font-size: var(--fs-sm); }
 .avatar { flex-shrink: 0; }
-.avatar.bounce { animation: bounce 500ms ease; }
-.avatar.shake { animation: shake 400ms ease; }
 @keyframes bounce { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
 @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
 
@@ -274,9 +272,13 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--sp-4) 0; }
 .sense-num.current { background: var(--c-primary); color: var(--c-on-primary); }
 
 /* ---- Fjord components (0.3) ---- */
-.jonathan { border-radius: 50%; background: var(--c-jonathan-bg); color: var(--c-jonathan-fg); display: flex; align-items: center; justify-content: center; font-weight: var(--fw-bold); flex-shrink: 0; position: relative; box-shadow: inset 0 0 0 2px rgba(185, 132, 0, 0.18); }
-.jonathan.bounce { animation: bounce 500ms ease; }
-.jonathan.shake { animation: shake 400ms ease; }
+/* Avatarerna (1.4): en bildremsa som bakgrund, se ui/avatar/Avatar.tsx. */
+.avatar { display: inline-block; flex-shrink: 0; position: relative; background-repeat: no-repeat; vertical-align: bottom; }
+.avatar-text { position: absolute; transform: translate(-50%, -50%); font-weight: 800; line-height: 1; color: #4a3728; font-variant-numeric: tabular-nums; }
+.celebrate > .avatar { align-self: center; }
+/* The welcome file has room for the speech bubble to the right: centre the figure, not the canvas. */
+.avatar-welcome { transform: translateX(13%); }
+.empty-state { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); padding: var(--sp-4) 0; text-align: center; }
 
 .feedback-sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: var(--sp-4) var(--sp-5) calc(env(safe-area-inset-bottom) + var(--sp-5)); border-top: 2px solid transparent; animation: sheet-in var(--t-normal) ease-out; }
 .feedback-sheet .inner { max-width: var(--content-max); margin: 0 auto; }
