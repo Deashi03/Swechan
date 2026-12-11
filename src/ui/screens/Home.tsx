@@ -1,6 +1,6 @@
 /**
  * Home ("Hem") – Fjord layout (0.3):
- *   header (Jonathan + greeting + streak) → "Dagens pass" hero card with both
+ *   header (Urara + greeting + streak) → "Dagens pass" hero card with both
  *   parts and ONE primary action → week → "Dagens svenska ord" → notices.
  */
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -27,7 +27,7 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
 
-const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = { 'jonathan-vinkar': 'Jonathan vinkar', 'jonathan-peppar': 'Jonathan peppar dig', 'jonathan-god-natt': 'Jonathan säger god natt' };
+const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = { 'urara-peace': 'Urara hälsar', 'urara-ganbaru': 'Urara peppar dig', 'urara-vilar': 'Urara säger god natt' };
 
 const capitalize = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
@@ -60,7 +60,7 @@ export function Home() {
   const reviewDone = !!day?.reviewCompletedAt;
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
   const allDone = !!day?.completedAt;
-  // 1.4: Jonathan in the header. The moment is chosen once per visit, when the day's session is known.
+  // 1.4: the avatar in the header (Urara from 1.4.1). The moment is chosen once per visit, when the day's session is known.
   const [moment, setMoment] = useState<HomeMoment | null>(null);
   useEffect(() => {
     if (moment || !today || !day) return;
@@ -86,7 +86,7 @@ export function Home() {
   return (
     <div className="stack">
       <header className="row" style={{ gap: 12 }}>
-        <Avatar name={moment?.name ?? 'jonathan'} play={moment?.play ?? false} size={60} label={HOME_LABEL[moment?.name ?? 'jonathan'] ?? 'Jonathan'} />
+        <Avatar name={moment?.name ?? 'urara'} play={moment?.play ?? false} size={60} label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         <div className="grow">
           <div className="row" style={{ gap: 8 }}>
             <span style={{ fontWeight: 800, fontSize: 'var(--fs-lg)', lineHeight: 1.2 }}>{greeting(now.getHours())}</span>

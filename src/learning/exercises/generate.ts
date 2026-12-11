@@ -27,6 +27,12 @@ const POS_SV: Record<string, string> = {
   conjunction: 'konjunktion', pronoun: 'pronomen', numeral: 'räkneord', interjection: 'interjektion', phrase: 'fras',
 };
 export const posSv = (pos: string) => POS_SV[pos] ?? pos;
+const POS_JA: Record<string, string> = {
+  noun: '{名詞|めいし}', verb: '{動詞|どうし}', adjective: '{形容詞|けいようし}', adverb: '{副詞|ふくし}', preposition: '{前置詞|ぜんちし}',
+  conjunction: '{接続詞|せつぞくし}', pronoun: '{代名詞|だいめいし}', numeral: '{数詞|すうし}', interjection: '{間投詞|かんとうし}', phrase: '{表現|ひょうげん}',
+};
+/** Japanese name of a word class (furigana markup), 1.4.1. */
+export const posJa = (pos: string) => POS_JA[pos] ?? '';
 
 function glossTerms(markup: string): string[] {
   return stripFurigana(markup).split(/[、；;,（）()]/).map((s) => s.trim()).filter((s) => s.length > 0);
@@ -176,7 +182,7 @@ export function genMeaningChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
   );
   const ctxLine = contextLine(ref);
   return {
-    type: 'meaning_choice', senseId: ref.sense.id, dimension: 'meaning',
+    type: 'meaning_choice', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos,
     prompt: lemmaLabel(ref.entry), promptLang: 'sv',
     subPrompt: ctxLine, subPromptLang: 'sv',
     instructionSv: ctxLine ? 'Vad betyder ordet i den här meningen?' : 'Vad betyder ordet?',
@@ -197,7 +203,7 @@ export function genReverseChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
     rng,
   );
   return {
-    type: 'reverse_choice', senseId: ref.sense.id, dimension: 'meaning',
+    type: 'reverse_choice', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos,
     prompt: maskAnswer(ref.sense.ja, ref.entry), promptLang: 'ja', subPrompt: maskAnswer(ref.sense.defJa, ref.entry), subPromptLang: 'ja',
     instructionSv: 'Vilket svenskt ord passar?', instructionJa: 'どのスウェーデン{語|ご}ですか。',
     options, correctIndex,
@@ -299,7 +305,8 @@ export function genSpelling(ref: SenseRef, ctx: GenContext): TypedExercise {
   const e = ref.entry;
   const accepted = e.inflection.kind === 'noun' ? [e.lemma, `${e.inflection.gender} ${e.lemma}`] : [e.lemma];
   return {
-    type: 'spelling', senseId: ref.sense.id, dimension: 'spelling',
+    optionalPrefixes: ['att', 'en', 'ett'], // 1.4.1: "att springa", "ett hus" are never wrong
+    type: 'spelling', senseId: ref.sense.id, dimension: 'spelling', pos: ref.entry.pos,
     ...(imageFor(ref.sense.id) ? { image: ref.sense.id } : {}),
     prompt: maskAnswer(ref.sense.ja, ref.entry), promptLang: 'ja', subPrompt: maskAnswer(ref.sense.defJa, ref.entry), subPromptLang: 'ja',
     instructionSv: 'Skriv ordet på svenska.',
@@ -403,7 +410,7 @@ export function genImageChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise |
     rng,
   );
   return {
-    type: 'image_choice', senseId: ref.sense.id, dimension: 'meaning', image: ref.sense.id,
+    type: 'image_choice', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos, image: ref.sense.id,
     // The Japanese word is shown under the picture (product owner 0.16): some pictures are hard to read alone.
     prompt: ref.sense.ja, promptLang: 'ja',
     instructionSv: 'Vilket ord passar till bilden?', instructionJa: '{絵|え}に{合|あ}う{言葉|ことば}はどれですか。',
@@ -421,7 +428,7 @@ export function genImagePick(ref: SenseRef, ctx: GenContext): ChoiceExercise | n
   const opt = (r: LexRef): ChoiceOption => ({ senseId: r.sense.id, label: lemmaLabel(r.entry), lang: 'sv', image: r.sense.id });
   const { options, correctIndex } = assemble(opt(ref), wrong.map(opt), rng);
   return {
-    type: 'image_pick', senseId: ref.sense.id, dimension: 'meaning',
+    type: 'image_pick', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos,
     prompt: lemmaLabel(ref.entry), promptLang: 'sv',
     instructionSv: 'Vilken bild passar till ordet?', instructionJa: '{言葉|ことば}に{合|あ}う{絵|え}はどれですか。',
     options, correctIndex,
