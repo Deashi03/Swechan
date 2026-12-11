@@ -111,23 +111,44 @@ export function audioSessionEnd(afterMs = 0) {
   }, afterMs)
 }
 
+/** Stänger ljudmotorn helt. Nästa tryckning bygger en ny (1.4.2, se nedan). */
+function dropEngine() {
+  stopKeepAlive()
+  const old = engine
+  engine = null
+  resumeAskedAt = 0
+  strings.clear()
+  if (old) void old.ctx.close().catch(() => {})
+}
+
+/** När en tryckning senast bad ljudet att starta utan att det ännu har startat. */
+let resumeAskedAt = 0
+
 /** iPhone spelar bara upp ljud som startats av en tryckning, och tystar webbljud när
  *  ringsignalen är avstängd. Därför väcks ljudet vid varje tryckning, och appen ber om
- *  att få spela upp som en vanlig mediaapp. */
+ *  att få spela upp som en vanlig mediaapp.
+ *
+ *  1.4.2 (iPhone 17, iOS 26): en tryckning räknas först när fingret släpps (pointerup,
+ *  touchend, click), inte vid pointerdown. Ljudmotorn kan dessutom fastna så att resume()
+ *  aldrig blir klar, särskilt i hemskärmsappar som har legat i bakgrunden. Står den
+ *  fortfarande still vid nästa tryckning byggs en ny, och när appen göms stängs motorn helt
+ *  i stället för att pausas. */
 function unlock() {
   if (!getSnap().settings.sound) return
   try {
     const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession
     if (session && session.type !== 'playback') session.type = 'playback'
+    if (engine && engine.ctx.state !== 'running' && resumeAskedAt && performance.now() - resumeAskedAt > 400) dropEngine()
     engine ??= build()
     const { ctx } = engine
     if (ctx.state !== 'running') {
-      void ctx.resume()
+      resumeAskedAt ||= performance.now()
+      void ctx.resume().then(() => { resumeAskedAt = 0 }, () => {})
       const src = ctx.createBufferSource()
       src.buffer = ctx.createBuffer(1, 1, 22050)
       src.connect(ctx.destination)
       src.start(0)
-    }
+    } else resumeAskedAt = 0
     if (sessionActive) startKeepAlive()
     else {
       // Utanför pass: väck ljudet för ett enstaka ljud och stäng av igen strax efteråt.
@@ -140,10 +161,10 @@ function unlock() {
   }
 }
 if (typeof window !== 'undefined') {
-  for (const ev of ['pointerdown', 'touchend', 'keydown'] as const) window.addEventListener(ev, unlock, { capture: true, passive: true })
-  // Spara batteri när appen inte syns; ljudet väcks igen vid nästa tryckning.
+  for (const ev of ['pointerup', 'touchend', 'click', 'keydown'] as const) window.addEventListener(ev, unlock, { capture: true, passive: true })
+  // Spara batteri när appen inte syns; ljudet byggs upp igen vid nästa tryckning.
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden' && engine?.ctx.state === 'running') void engine.ctx.suspend()
+    if (document.visibilityState === 'hidden') dropEngine()
   })
 }
 
