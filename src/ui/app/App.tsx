@@ -20,6 +20,7 @@ import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
 import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { useSettings } from './hooks';
+import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
 
@@ -76,7 +77,7 @@ export function App() {
     <DictionarySheetProvider>
       <div className="app">
         <main className={`screen ${focus ? 'focus-mode' : ''}`}>
-          <Screen route={route} />
+          <ErrorBoundary resetKey={JSON.stringify(route)}><Screen route={route} /></ErrorBoundary>
         </main>
         {!focus && <TabBar current={route} />}
         <ToastHost />

@@ -135,6 +135,8 @@ ui  ──►  daily / modules / dictionary / conversation / stats / audio / fee
 
 51. **Stillastående övningsvy** (1.3.1) – svarsrutan är absolut placerad i ramen (`.frame-foot .answer-box`) och lägger sig över nederkanten; övningen rullar inte längre till rätt alternativ efter svaret. Ordkortets bild och ord ligger i ett klistrat huvud (`.intro-head`, `position: sticky`), så långa delar rullar under dem. Effekter som flyttar eller skalar innehåll (studs, gnistor, skak, inflygning) är borttagna; kvar är korta toningar och färgbyten. Utvecklarverktyget `simulateStudyHistory()` (`dev/devTools.ts`) skapar en historik genom appens egna regler (`reviewedCard`).
 
+52. **Inga skrivningar i `useLiveQuery`** (1.3.2) – en live query får bara läsa; Dexie avbryter en skrivning med `ReadOnlyError`, och utan felgräns blev skärmen vit. Dagens pass skapas därför i en effekt (`ensureDailySession()`), och frågorna läser `dailySessions.get(today)`; `reviewLoad(at, day)` räknar utan att skriva när passet skickas med. `ErrorBoundary` runt varje skärm visar en felruta som nollställs när vyn byts.
+
 ## Praktiska lärdomar (kod)
 
 - Kör `npm run content:index` efter varje ändring i en modulfil. Modulindexet är genererat.

@@ -189,11 +189,15 @@ export async function completeExtraReview(cardIdValue: string, result: ExerciseR
 
 export type ReviewLoad = { dueToday: number; coveredToday: number; debt: number; warn: boolean };
 
-/** Review debt: due cards that today's mandatory session does not cover. */
-export async function reviewLoad(at: Date = clockNow()): Promise<ReviewLoad> {
+/**
+ * Review debt: due cards that today's mandatory session does not cover. Pass today's session to read
+ * without writing (1.3.2): inside a live query (useLiveQuery) no write is allowed, and creating the day's
+ * session there crashed the screen.
+ */
+export async function reviewLoad(at: Date = clockNow(), day?: DailySessionRecord): Promise<ReviewLoad> {
   const db = getDb();
   const settings = await getSettings();
-  const rec = await ensureDailySession(at);
+  const rec = day ?? (await ensureDailySession(at));
   const today = rec.date;
   const reviewedToday = new Set((await db.reviewEvents.where('date').equals(today).toArray()).map((e) => e.cardId));
   const remainingPlan = new Set(rec.reviewPlan.slice(rec.reviewIndex));

@@ -1,4 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import { useEffect, useState } from 'react';
+import { useToday } from '../app/hooks';
 import { getContent } from '../../content/repository';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
 import { confusedPairs, difficultItems } from '../../learning/knowledge';
@@ -18,15 +20,23 @@ const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförs
 export function ReviewHub() {
   const repo = getContent();
   const dict = useDictionarySheet();
+  // 1.3.2: the day's session is created outside the live query (writes are not allowed inside one, and
+  // creating it there gave a white screen after "Simulera studier"); the query only reads.
+  const today = useToday();
+  const [ready, setReady] = useState(false);
+  useEffect(() => { if (today) void ensureDailySession().then(() => setReady(true)); }, [today]);
   const data = useLiveQuery(async () => {
-    const day = await ensureDailySession();
+    if (!today || !ready) return undefined;
     const db = getDb();
+    const day = await db.dailySessions.get(today);
+    if (!day) return null;
     const [events, cards] = await Promise.all([db.reviewEvents.toArray(), db.cards.toArray()]);
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, load: await reviewLoad(), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
-  }, []);
+    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
+  }, [today, ready]);
+  useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
   if (!data) return <p className="muted">Laddar…</p>;
   const { day, load, difficult, pairs, pending, stats } = data;
 

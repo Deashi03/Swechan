@@ -48,7 +48,10 @@ export function Home() {
   const installDate = useLiveQuery(() => getMeta<string>('installDate'), []);
   const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length]);
   const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id]);
-  const load = useLiveQuery(() => (ready ? reviewLoad() : undefined), [ready, day?.reviewIndex]);
+  // 1.3.2: read-only inside the live query – the day's session is created in the effect above.
+  const load = useLiveQuery(() => (ready && day ? reviewLoad(clockNow(), day) : undefined), [ready, day]);
+  // The session can disappear (developer tools plan the day again): create it again outside the query.
+  useEffect(() => { if (ready && today && day === undefined) void ensureDailySession(); }, [ready, today, day]);
   const dict = useDictionarySheet();
 
   const reviewDone = !!day?.reviewCompletedAt;
