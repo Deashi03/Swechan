@@ -17,6 +17,7 @@ import { globalSearch } from '../../dictionary/globalSearch';
 import { getDb } from '../../storage/db';
 import type { ModuleProgressRecord } from '../../storage/types';
 import { href, navigate } from '../app/router';
+import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
@@ -143,7 +144,7 @@ function SearchResults({ query, catalog }: { query: string; catalog: CatalogInde
     return [published, words, areas, planned].filter((s) => s.rows.length > 0);
   }, [query, catalog, repo, dict]);
 
-  if (!sections.length) return <p className="muted small">{catalog ? 'Inga träffar.' : 'Söker…'}</p>;
+  if (!sections.length) return catalog ? <div className="empty-state"><Avatar name="jonathan-funderar" size={112} label="Jonathan funderar" /><p className="muted small">Inga träffar.</p></div> : <p className="muted small">Söker…</p>;
   return (
     <div className="stack-sm">
       {sections.map((s) => {

@@ -6,7 +6,7 @@ import { setMeta } from '../../storage/db';
 import { APP_VERSION } from '../../config/appConfig';
 import { navigate } from '../app/router';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
-import { Jonathan } from '../components/Jonathan';
+import { Avatar } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
 import type { PlacementResult } from '../../storage/types';
 
@@ -41,7 +41,7 @@ export function PlacementScreen() {
   if (result) {
     return (
       <div className="stack celebrate">
-        <Jonathan mood="happy" size={96} />
+        <Avatar name="jonathan-stolt" size={140} label="Jonathan är stolt" />
         <h1>Tack!</h1>
         <p>{result.estimatedLevel ? <>Ditt ordförråd verkar ligga ungefär på nivå <strong>{result.estimatedLevel}</strong>.</> : 'Vi börjar från grunden.'}</p>
         <p className="small muted">Det här är en grov uppskattning från ett kort test – inte en officiell eller validerad CEFR-bedömning. Den används för att föreslå moduler, anpassa samtalsprompten och korta ner introduktionen av mycket enkla ord. Du kan göra om testet i inställningarna.</p>
@@ -92,7 +92,7 @@ export function PlacementScreen() {
 export function WelcomeScreen() {
   return (
     <div className="stack celebrate">
-      <Jonathan mood="happy" size={120} />
+      <Avatar name="jonathan-valkommen" size={184} className="avatar-welcome" label="Jonathan vinkar och säger hej" />
       <h1>Välkommen till Swechan!</h1>
       <Ja as="p" text="Swechan へようこそ！{毎日|まいにち}{少|すこ}しずつ、スウェーデン{語|ご}の{言葉|ことば}を{増|ふ}やしていきましょう。" />
       <p className="muted">Varje dag: repetera tidigare ord och lär dig en ny modul med 15–20 ord.</p>

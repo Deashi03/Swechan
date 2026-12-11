@@ -1,3 +1,4 @@
+import { Avatar } from '../avatar/Avatar';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -75,7 +76,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
         <a role="tab" aria-selected={tab === 'saved'} className={`btn small ${tab === 'saved' ? '' : 'secondary'}`} href={href({ name: 'dictionary', tab: 'saved' })}>Sparade ord ({saved.length})</a>
       </div>
       {tab === 'saved' ? (
-        saved.length === 0 ? <p className="muted small">Inga sparade ord ännu. Tryck på ”Spara ord” i en ordpost.</p> : (
+        saved.length === 0 ? <div className="empty-state"><Avatar name="urara-tanker" size={112} label="Urara tänker" /><p className="muted small">Inga sparade ord ännu. Tryck på ”Spara ord” i en ordpost.</p></div> : (
           <ul className="list card" style={{ padding: '0 16px' }}>
             {saved.map((w) => {
               const ref = repo.getLex(w.senseId);

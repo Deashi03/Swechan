@@ -15,7 +15,7 @@ import { completeStep, getModuleProgress, saveReadState } from '../../modules/mo
 import { navigate } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { useSettings } from '../app/hooks';
-import { Jonathan } from '../components/Jonathan';
+import { TogetherAvatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { ProgressBar } from '../components/Progress';
@@ -58,7 +58,7 @@ export function ReadStep({ id }: { id: string }) {
       {phase === 'questions' && <Questions moduleId={id} questions={m.reading.questions} initial={progress?.read} onDone={() => setPhase('done')} />}
       {phase === 'done' && (
         <div className="celebrate stack">
-          <Jonathan mood="cheer" size={88} />
+          <TogetherAvatar />
           <h1>Läsningen är klar!</h1>
           <p className="muted">Modulen räknas som klar för idag. Samtalet är frivillig extra träning.</p>
           <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>

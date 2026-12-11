@@ -17,7 +17,8 @@ import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
 import { useStreak, useToday } from '../app/hooks';
-import { Jonathan, useJonathanMood } from '../components/Jonathan';
+import { Avatar } from '../avatar/Avatar';
+import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { ProgressBar } from '../components/Progress';
@@ -25,6 +26,8 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
+
+const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = { 'jonathan-vinkar': 'Jonathan vinkar', 'jonathan-peppar': 'Jonathan peppar dig', 'jonathan-god-natt': 'Jonathan säger god natt' };
 
 const capitalize = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
@@ -57,7 +60,14 @@ export function Home() {
   const reviewDone = !!day?.reviewCompletedAt;
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
   const allDone = !!day?.completedAt;
-  const { mood, pulse } = useJonathanMood(allDone ? 'happy' : 'idle');
+  // 1.4: Jonathan in the header. The moment is chosen once per visit, when the day's session is known.
+  const [moment, setMoment] = useState<HomeMoment | null>(null);
+  useEffect(() => {
+    if (moment || !today || !day) return;
+    const m = homeMoment(today, clockNow().getHours(), allDone, readHomeMemory());
+    markHomeMoment(m, today);
+    setMoment(m);
+  }, [moment, today, day, allDone]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
   const resetNotice = useLiveQuery(() => getMeta<string>('resetNotice'), []);
@@ -76,7 +86,7 @@ export function Home() {
   return (
     <div className="stack">
       <header className="row" style={{ gap: 12 }}>
-        <Jonathan mood={mood} pulse={pulse} size={48} />
+        <Avatar name={moment?.name ?? 'jonathan'} play={moment?.play ?? false} size={60} label={HOME_LABEL[moment?.name ?? 'jonathan'] ?? 'Jonathan'} />
         <div className="grow">
           <div className="row" style={{ gap: 8 }}>
             <span style={{ fontWeight: 800, fontSize: 'var(--fs-lg)', lineHeight: 1.2 }}>{greeting(now.getHours())}</span>

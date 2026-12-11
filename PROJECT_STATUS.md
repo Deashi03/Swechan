@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.3.2 (2026-12-11, väntar på publicering tillsammans med animationerna) · **Senast uppdaterad:** 2026-12-10 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.4.0 (2026-12-11) · **Senast uppdaterad:** 2026-12-11 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -16,6 +16,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - **1.3 (2026-12-10):** den nya repetitionsmotorn (`docs/REPETITION_PLAN_1.3.md`, E0–E3): ett kort per ord där färdigheterna turas om, stavfel skrivs om tills de är rätt, schemaregler S1–S4, bara förfallna kort (golv 10), dagen räknas efter ord + läsning, ord som redan finns prövas först, mätpunkter i varje svar och en simulator (`npm run sim:repetition`). Dexie-version 3. Se `changelog/2026-12-10-1.3-repetitionsmotorn.md`.
   - **1.3.1 (2026-12-10):** lugnare övningar (svarsrutan lägger sig över i stället för att flytta frågan, inga studs- och gnisteffekter, ordkortets bild står still) och utvecklarverktyget "Simulera studier" på skärmen Repetition. Se `changelog/2026-12-10-1.3.1-lugnare-ovningar.md`.
   - **1.3.2 (2026-12-11):** ingen vit skärm efter "Simulera studier" (dagens pass skapades i en databasfråga som bara får läsa) och en felruta i stället för vit skärm vid fel. Se `changelog/2026-12-11-1.3.2-vit-skarm.md`. Publiceras tillsammans med animationerna.
+  - **1.4 (2026-12-11):** avatarerna Jonathan och Urara (rapporten "Var avatarerna ska placeras i Swechan"): Jonathan står i startsidans huvud (vinkar första öppningen för dagen, peppar efter en freeze, säger god natt efter kl. 21 när dagen är klar), håller upp en skylt med antalet var tionde rätt i rad, och firar tillsammans med Urara när ett pass är klart. Tretton animationer är inlagda, elva vilar. Se `changelog/2026-12-11-1.4-avatarer.md`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.
 - **Innehåll:** 2 021 publicerade moduler: **hela katalogen** (R01–R08; 2 016 katalogposter och fem ursprungliga moduler). Det sista överämnet, *Naturupplevelser & reseliv* (R08-A06), kom i 0.66. *Teknik & digital värld* (R07), hela *Kultur & fritid* (R08), och alla 36 överämnen i R01–R06 som lyfts i B6 är producerade enligt standard 2. Katalogen har 2 016 moduler i 344 kategorier, och ingen är längre bara planerad. B6 pågår parallellt i flera trådar (se Nästa steg).
 - **Bilder:** cirka 20 700 ordbilder (0.66: 275 nya, 106 rörliga; 0.65: 379 nya, 113 rörliga; 0.64: 420 nya, 166 rörliga; 0.63: 304 nya, 60 rörliga; 0.62: 447 nya; B5: 100 handritade). Inga modulord saknar bild (B5 klar 2026-11-26). Symbol- och adjektivbilder har klarat ett oberoende blindtest.
@@ -37,7 +38,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
 2. Mänsklig granskning av språket: `quality/uncertainties.md`.
 3. Test på fysisk iPhone: Safari/WebKit, riktig svensk röst och "Lägg till på hemskärmen". Inget av detta är testat ännu. Från 1.0 gäller det särskilt ljudeffekter och vibration, automatisk uppläsning i hörövningar, att övningsramen ryms på skärmen med tangentbordet uppe, och dra-till-betydelse med fingret.
 4. Kvar från rapporten: "Studera inte det här ordet" (väntar på produktägarens beslut).
-5. Repetitionsmotorn E4–E6 (1.4): böjning utan grundform, en/ett i repetitionen, prognos och dagsstatistik (`docs/REPETITION_PLAN_1.3.md`). Jämför mätpunkterna i svaren med simuleringen när det finns verkliga data.
+5. Repetitionsmotorn E4–E6 (1.5; kallas 1.4 i planen, men 1.4 blev avatarerna): böjning utan grundform, en/ett i repetitionen, prognos och dagsstatistik (`docs/REPETITION_PLAN_1.3.md`). Jämför mätpunkterna i svaren med simuleringen när det finns verkliga data.
 6. Offline: från 1.2 sparas bara påbörjade moduler och orden som repeteras automatiskt; resten laddas när det behövs eller med "Ladda ner allt för offline". Testa offline på iPhone.
 
 ## Saknade bilder

@@ -27,7 +27,7 @@ import { getDb } from '../../storage/db';
 import type { ReviewCardRecord } from '../../storage/types';
 import { navigate } from '../app/router';
 import { useSettings } from '../app/hooks';
-import { Jonathan } from '../components/Jonathan';
+import { Avatar } from '../avatar/Avatar';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { AnswerContext, type AnswerSession, type NextInfo } from '../exercises/AnswerBox';
 import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
@@ -199,7 +199,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
     if (ids.length === 0) {
       return (
         <div className="celebrate stack">
-          <Jonathan mood="cheer" size={96} />
+          <Avatar name="urara-vilar" size={132} label="Urara vilar" />
           <h1>Inget att repetera just nu</h1>
           <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
         </div>
