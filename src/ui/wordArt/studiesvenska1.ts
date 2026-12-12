@@ -56,6 +56,12 @@ const sci = (x: number, h = 1, mood: Mood = 'calm') => { const s = 0.84 * h, y0 
   return all(P({ x, top: '#f4f6f8', mood, h }), circle(x - hr * 0.36, hy, hr * 0.3, 'rgba(255,255,255,0.3)', C.ink, 1), circle(x + hr * 0.36, hy, hr * 0.3, 'rgba(255,255,255,0.3)', C.ink, 1)); };
 const flask = (x: number, y: number, s = 1, col: string = C.green) => g(`translate(${x} ${y}) scale(${s})`, path('M-3 -12 L3 -12 L3 -4 L10 8 C11 11 9 12 7 12 L-7 12 C-9 12 -11 11 -10 8 L-3 -4 Z', 'rgba(220,240,252,0.7)', C.ink, 1.3), path('M-7.5 4 L7.5 4 L10 8 C11 11 9 12 7 12 L-7 12 C-9 12 -11 11 -10 8 Z', col, null), line('M-4 -12 L4 -12', C.ink, 1.6));
 
+/** Small experience icons: a mountain hike, a cooking pot, a book. (x, y) = centre. */
+const icon = (x: number, y: number, k: string, s = 1) => g(`translate(${x} ${y}) scale(${s})`,
+  k === 'mtn' ? all(path('M-12 8 L-3 -8 L2 0 L5 -4 L12 8 Z', '#9fc6a0', C.ink, 1.3), path('M-6 -3 L-3 -8 L0 -3 Z', C.white, null))
+    : k === 'pot' ? all(path('M-9 -2 L9 -2 L7 9 L-7 9 Z', '#c8714a', C.ink, 1.3), rect(-11, -5, 22, 3.6, '#b5603c', 1, C.ink, 1.1), line('M-3 -8 q-2 -3 0 -6 M3 -8 q-2 -3 0 -6', C.grey, 1.2))
+    : all(path('M0 -5 C-4 -8 -9 -8 -12 -6 L-12 8 C-9 6 -4 6 0 9 C4 6 9 6 12 8 L12 -6 C9 -8 4 -8 0 -5 Z', BLUE, C.ink, 1.3), line('M0 -5 L0 9', C.ink, 1.1), path('M-10 -4 L-2 -3 L-2 6 L-10 5 Z M2 -3 L10 -4 L10 5 L2 6 Z', C.white, null)));
+
 export const STUDIESVENSKA1: Record<string, Svg> = {
   // ── Definiera och beskriva ──
   /** What a word means: a card with a word (dark bar) – arrow – the meaning appears (a bird leaves an open cage). */
@@ -75,12 +81,17 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
     house(90, 84, 1.3, C.tan, HL), greyed(tree(108, 92, 0.6), house(24, 104, 0.7)), ground),
 
   // ── Delar och helhet ──
-  /** The content of a text: out of an open book rises what it tells – a little world with a sun, a hill, a house and a walker. */
-  'sv1.innehåll.2': all(path('M42 76 L12 56 L108 56 L78 76 Z', 'rgba(246,224,138,0.5)', null),
-    waGrow('sv1-innh', rect(8, 6, 104, 52, '#dff0fa', 10, null), path('M8 44 C30 32 50 34 70 42 C86 48 100 42 112 38 L112 48 C112 54 108 58 102 58 L18 58 C12 58 8 54 8 48 Z', '#9fd08a', null),
-      circle(26, 22, 7, C.yellow, C.ink, 1.3), ...range(8).map((i) => { const a = (i / 8) * Math.PI * 2; return line(`M${f1(26 + Math.cos(a) * 10)} ${f1(22 + Math.sin(a) * 10)} L${f1(26 + Math.cos(a) * 13)} ${f1(22 + Math.sin(a) * 13)}`, C.gold, 1.6); }),
-      tree(46, 48, 0.75), house(90, 50, 0.9, C.tan, HL), g('translate(0 -62)', fig(66, C.orange, 'smile', 0.24)), rect(8, 6, 104, 52, 'none', 10, HL, 2.6)),
-    openBook(60, 90, 1.8, BLUE, true), ground),
+  /** The content of a text (manual track): left the closed grey cover – you see nothing of what it says; right the opened page, and each paragraph turns into a small picture of what it tells (a sunny day, a walk to a house, a meal with a friend). No box, nothing to unpack: the content is what the lines say. */
+  'sv1.innehåll.2': all(greyed(rect(6, 46, 26, 36, C.grey, 3, C.ink, 1.6), line('M10 46 L10 82', C.ink, 1.2), rect(13, 54, 14, 4, C.grey2, 1, null)),
+    arrow(34, 64, 44, 64, HL, 2.6),
+    path('M46 6 L108 6 L114 12 L114 112 L46 112 Z', C.white, C.ink, 1.8), path('M108 6 L108 12 L114 12', 'none', C.ink, 1.4),
+    ...range(3).map((i) => { const y = 12 + i * 34, nm = `sv1-innh-${i}`;
+      const pic = i === 0 ? all(circle(96, y + 11, 6, C.yellow, C.ink, 1.2), ...range(6).map((k) => { const a = (k / 6) * Math.PI * 2; return line(`M${f1(96 + Math.cos(a) * 8.5)} ${f1(y + 11 + Math.sin(a) * 8.5)} L${f1(96 + Math.cos(a) * 11)} ${f1(y + 11 + Math.sin(a) * 11)}`, C.gold, 1.4); }))
+        : i === 1 ? all(line(`M83 ${y + 24} L110 ${y + 24}`, '#6fae5a', 2), house(103, y + 23, 0.55, C.tan, HL), g(`translate(0 ${y - 88})`, fig(88, C.orange, 'smile', 0.2)))
+        : all(ellipse(96, y + 18, 12, 3.4, C.white, C.ink, 1.2), circle(96, y + 14, 4, HL, C.ink, 1), mini(85, y + 9, BLUE, 0.42), mini(107, y + 9, C.green, 0.42, 'smile', true));
+      return all(rect(50, y, 30, 28, i === 1 ? HI : 'none', 2, null), ...range(4).map((k) => line(`M52 ${y + 4 + k * 7} L${78 - (k === 3 ? 10 : 0)} ${y + 4 + k * 7}`, '#9aa3ad', 1.6)),
+        moving(nm, `0%,${10 + i * 12}%{transform:translate(-14px,0) scale(.4);opacity:0}${40 + i * 12}%,100%{transform:translate(0,0) scale(1);opacity:1}`, { dur: 4.2, spin: true }, rect(83, y, 28, 28, '#eef6fb', 4, HL, 1.8), pic),
+        line(`M79 ${y + 14} L83 ${y + 14}`, HL, 1.8)); })),
   /** A course covers ten weeks: a row of ten week squares, an orange bracket grows over all of them. */
   'sv1.omfatta': all(rect(4, 20, 112, 24, C.white, 3, C.ink, 1.4), rect(4, 20, 112, 8, HL, 3, C.ink, 1.4), openBook(60, 92, 1.4, C.green),
     ...range(10).map((i) => rect(7 + i * 10.8, 31, 8.6, 9, i < 10 ? SOFT : C.white, 1.5, C.ink, 1)),
@@ -142,12 +153,15 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
   /** Explanation: a teacher shows a step diagram on the board; the student's question mark turns into a bulb. */
   'sv1.förklaring.1': all(board(6, 12, 62, 46, all(circle(18, 35, 6, BLUE, C.ink, 1.2), arrow(25, 35, 33, 35, C.white, 1.8), circle(39, 35, 6, C.yellow, C.ink, 1.2), arrow(46, 35, 54, 35, C.white, 1.8), circle(60, 35, 5, HL, C.ink, 1.2))),
     fig(30, C.purple, 'smile', 0.62, { hairStyle: 'long' }), fig(92, C.orange, 'laugh', 0.62), greyed(q(78, 26, 16)), bulb(100, 30, 0.9), arrow(80, 38, 92, 32, HL, 2)),
-  /** Based on: three cards lie at the bottom (sun, wall, roof); the new drawing is built from exactly these pieces – dashed lines show where each one comes from. */
-  'sv1.utifrån.2': all(rect(14, 6, 92, 58, C.white, 4, C.ink, 1.6),
-    ...[[22, 'sun'], [60, 'wall'], [98, 'roof']].map(([x, k]) => all(rect((x as number) - 15, 88, 30, 22, SOFT, 3, HL, 2.2),
-      k === 'sun' ? circle(x as number, 99, 6, C.yellow, C.ink, 1.3) : k === 'wall' ? rect((x as number) - 7, 92, 14, 14, C.tan, 1, C.ink, 1.3) : path(`M${(x as number) - 10} 106 L${x} 93 L${(x as number) + 10} 106 Z`, C.red, C.ink, 1.3))),
-    line('M22 88 L32 32 M60 88 L64 60 M98 88 L78 36', C.grey, 1.4, '3 3'),
-    waIn('sv1-utifr', 0, 34, circle(32, 24, 9, C.yellow, C.ink, 1.4), rect(52, 38, 28, 22, C.tan, 1, C.ink, 1.5), rect(62, 46, 8, 14, C.brown, 1, C.ink, 1.1), path('M46 39 L66 18 L86 39 Z', C.red, C.ink, 1.5)), ground),
+  /** Based on (manual track): her own experiences sit in her thought bubble (a mountain hike, cooking, a book she read); the same three pieces drop down and become the foundation stones, and her idea (the bulb) is set on top of exactly them. */
+  'sv1.utifrån.2': all(ground,
+    fig(18, C.purple, 'calm', 0.62, { hairStyle: 'long' }),
+    think(66, 20, 76, 30, 1, ''), circle(32, 50, 1.4, C.white, C.ink, 0.9),
+    ...[[44, 'mtn'], [66, 'pot'], [88, 'book']].map(([x, k]) => icon(x as number, 20, k as string, 0.8)),
+    line('M44 34 L46 90 M66 36 L66 70 M88 34 L86 90', C.grey, 1.3, '3 3'),
+    ...[[46, 'mtn'], [86, 'book'], [66, 'pot']].map(([x, k], i) => moving(`sv1-utifr-${i}`, `0%,${8 + i * 10}%{transform:translate(0,-60px);opacity:0}${30 + i * 10}%,100%{transform:translate(0,0);opacity:1}`, { dur: 4.2 },
+      k === 'pot' ? all(rect(53, 70, 26, 20, SOFT, 3, HL, 2.2), icon(66, 80, 'pot', 0.75)) : all(rect((x as number) - 13, 90, 26, 21, SOFT, 3, HL, 2.2), icon(x as number, 100, k as string, 0.75)))),
+    moving('sv1-utifr-top', '0%,50%{transform:translate(0,-40px);opacity:0}70%,100%{transform:translate(0,0);opacity:1}', { dur: 4.2 }, bulb(66, 54, 1.25))),
 
   // ── Teorier och modeller ──
   /** Research: a researcher with a flask, a magnifier and a chart of results. */

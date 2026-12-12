@@ -5,7 +5,7 @@
  * (data), speech and thought bubbles with icons (never words), checks and crosses, and a grey reference
  * where a contrast helps. Verbs move (K10): the moving part carries the meaning, the base state is the poster.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waIn, waPulse, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, heart, line, moving, path, rect, star, waIn, waPulse, waSway, type Svg } from './kit';
 import { type Build } from './figures';
 import { T } from './people';
 import { P, greyed, type Mood } from './blindFix';
@@ -55,6 +55,9 @@ const say = (cx: number, cy: number, w: number, h: number, tx: number, ty: numbe
 /** Thought bubble whose small circles go down-left (side 1) or down-right (side −1). */
 const think = (cx: number, cy: number, w: number, h: number, side: 1 | -1, inner: Svg = '') => all(ellipse(cx, cy, w / 2, h / 2, C.white, C.ink, 1.5), circle(cx - side * (w / 4), cy + h / 2 + 4, 2.6, C.white, C.ink, 1.1), circle(cx - side * (w / 4 + 5), cy + h / 2 + 10, 1.8, C.white, C.ink, 1), inner);
 
+/** A raised open palm (holding something off, "wait"), seen from the front; (x, y) = centre. */
+const hold = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, path('M-4 6 L-4 -4 C-4 -6 -2 -6 -2 -4 L-2 -7 C-2 -9 0 -9 0 -7 L0 -8 C0 -10 2 -10 2 -8 L2 -6 C2 -8 4 -8 4 -6 L4 2 L6 -1 C7 -2 8.5 -1 7.6 0.6 L4 7 Z', C.skin, C.ink, 1.1));
+
 // ── Things ───────────────────────────────────────────────────────────
 /** A sheet with n text lines. */
 const sheet = (x: number, y: number, w: number, h: number, n = 4, col: string = C.white, lc = LN) => all(rect(x, y, w, h, col, 2, C.ink, 1.4), ...Array.from({ length: n }, (_, i) => line(`M${x + 5} ${f1(y + 8 + i * ((h - 14) / Math.max(1, n - 1)))} L${x + w - 5} ${f1(y + 8 + i * ((h - 14) / Math.max(1, n - 1)))}`, lc, 1.4)));
@@ -85,11 +88,19 @@ export const STUDIESVENSKA3: Record<string, string> = {
     T(16, 80, '1', 9, LN), T(36, 80, '4', 9, LN), T(56, 80, '2', 9, LN), T(16, 92, '3', 10, C.navy), T(36, 92, '5', 10, C.navy), T(56, 92, '8', 10, C.navy), T(16, 104, '2', 9, LN), T(36, 104, '1', 9, LN), T(56, 104, '6', 9, LN),
     path('M10 84 L62 84 L112 48 L62 48 Z', 'rgba(246,224,138,0.45)', null),
     waIn('sv3-framga', -40, 40, rect(62, 8, 52, 40, C.white, 4, HL, 2.6), line('M70 40 L82 32 L92 34 L106 16', HL, 3.4), path('M106 14 L98 16 L104 22 Z', HL, HL, 1.4), path('M60 6 l-4 -3 M116 6 l3 -3 M116 50 l3 3', 'none', GOLD, 1.8))),
-  // förhålla sig: something new stands there (the big parcel with ?); she turns to face it squarely with open hands and takes her stand on the marked spot – the grey one just walks away from it.
-  'sv3.förhålla-sig': all(ground, rect(6, 46, 40, 50, C.tan, 3, C.ink, 1.8), line('M26 46 L26 96 M6 60 L46 60', '#a0673d', 2), q(26, 80, 18, C.navy), ellipse(26, 104, 24, 4, 'rgba(0,0,0,0.08)', null),
-    greyed(fig(104, C.sky, 'calm', { h: 0.55 }), arrow(98, 104, 116, 104, C.ink, 1.8)),
-    ellipse(72, 111, 16, 3.6, 'rgba(228,87,46,0.35)', HL, 1.6), line('M64 28 L48 40 M64 32 L48 52', HL, 1.6, '3 3'),
-    waIn('sv3-forhalla-sig', 24, 0, fig(72, C.green, 'calm', { hairStyle: 'long', h: 0.9 }, [[58, 58], [50, 52]], [[86, 60], [58, 66]]))),
+  // förhålla sig (manual track): one and the same new plan goes up on the stand between them (the timetable with the new star). Both turn to it, and each takes a stance towards it:
+  // she opens her arms to it (heart), he holds it off with a raised palm and leans back (grey rain cloud). The thing is identical – the attitude to it is the point.
+  'sv3.förhålla-sig': all(ground,
+    line('M50 56 L44 112 M70 56 L76 112 M60 56 L60 112', '#a0673d', 2.4),
+    waIn('sv3-forhalla-plan', 0, -24, rect(40, 22, 40, 34, C.white, 3, C.ink, 1.8),
+      ...Array.from({ length: 9 }, (_, i) => rect(44 + (i % 3) * 11, 26 + Math.floor(i / 3) * 9, 9, 7, i === 4 ? HL : '#dfe5ec', 1.5, C.ink, 0.8)), star(78, 24, 7, GOLD)),
+    line('M30 50 L40 44', HL, 1.8, '3 3'), line('M90 50 L80 44', HL, 1.8, '3 3'),
+    moving('sv3-forhalla-a', '0%,20%{transform:translate(-6px,0)}50%,100%{transform:translate(0,0)}', { dur: 3.6 },
+      fig(20, C.orange, 'love', { hairStyle: 'long', h: 0.7 }, [[10, 62], [6, 50]], [[32, 62], [38, 52]]),
+      say(18, 20, 24, 20, 20, 44, heart(18, 21, 5.5, C.red))),
+    moving('sv3-forhalla-b', '0%,20%{transform:translate(0,0) rotate(0)}50%,100%{transform:translate(5px,0) rotate(4deg)}', { dur: 3.6, spin: true },
+      fig(100, C.sky, 'frown', { h: 0.7 }, [[90, 64], [82, 58]]), hold(80, 57),
+      say(104, 20, 24, 20, 102, 44, all(cloud(104, 17, 0.6, C.grey2), rain(104, 24))))),
   // ta hänsyn till: planning the trip, she thinks of the rain – and puts the umbrella into the plan.
   'sv3.hänsyn.2': all(ground, rect(8, 82, 70, 6, C.tan, 2, C.ink, 1.6), line('M16 88 L16 112 M70 88 L70 112', C.brown, 3), sheet(14, 58, 40, 24, 0), line('M20 66 L34 66 M20 74 L34 74', LN, 1.4), umbrella(44, 66, 0.8), circle(44, 70, 10, 'none', HL, 2),
     fig(96, C.purple, 'calm', { hairStyle: 'long' }, [[80, 70], [60, 76]]), think(84, 22, 40, 26, -1, all(cloud(84, 18, 0.9), rain(84, 26))), arrow(70, 32, 52, 54, HL, 2)),
