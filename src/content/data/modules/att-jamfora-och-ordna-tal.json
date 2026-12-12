@@ -1,0 +1,147 @@
+{
+ "id": "m.att-jamfora-och-ordna-tal",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-12",
+ "titleSv": "Att jämföra och ordna tal",
+ "titleJa": "{数|かず}を{比|くら}べて{並|なら}べる",
+ "descriptionSv": "Lär dig jämföra tal med tecken och ord, ordna dem efter storlek åt båda hållen och hitta talet mittemellan två andra.",
+ "descriptionJa": "{記号|きごう}と{言葉|ことば}で{数|かず}を{比|くら}べ、{大|おお}きさの{順|じゅん}にどちらの{向|む}きにも{並|なら}べ、2つの{数|かず}のちょうど{真|ま}ん{中|なか}の{数|かず}を{見|み}つけられるようになります。",
+ "categoryId": "R06-A01-T01",
+ "tags": [
+  "matematik",
+  "tal"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.talens-storleksordning"
+ ],
+ "related": [],
+ "recommendedOrder": 3100.035,
+ "words": [
+  {
+   "senseId": "s.mindre-än.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lika-med.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lika-stor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.storleksordning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-stigande-ordning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-fallande-ordning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mittemellan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.näst-störst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.betydligt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-tabellform.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Att jämföra och ordna tal",
+  "paragraphs": [
+   "När man jämför två tal, kan man använda tre tecken. Tecknet > betyder större än, som i 8 > 5. Tecknet < betyder mindre än, som i 3 < 9. Tecknet = betyder lika med, som i 2 + 3 = 5. Om två tal är lika stora, skriver man alltså = mellan dem.",
+   "Ibland ska man skriva flera tal i storleksordning. Då kan man göra det i stigande ordning, från det minsta till det största: 2, 5, 9, 14. Eller så gör man det i fallande ordning, från det största till det minsta: 14, 9, 5, 2.",
+   "När talen står i ordning, är det lätt att hitta det största och det minsta talet. I listan 14, 9, 5, 2 är 14 störst och 9 näst störst. Det minsta talet är 2.",
+   "Ett tal kan också ligga mittemellan två andra tal. Talet 5 ligger mittemellan 2 och 8. Skillnaden mellan 2 och 5 är lika stor som skillnaden mellan 5 och 8. Man hittar det genom att lägga ihop talen och dela med två: 2 + 8 = 10, och 10 delat med 2 är 5.",
+   "Om man har många tal, kan man skriva dem i tabellform. Kenji har skrivit upp temperaturen i tre städer en dag i januari. I Kiruna var det −12 grader, i Stockholm −2 och i Malmö 3 grader. I tabellen ser man snabbt att det var betydligt kallare i Kiruna än i Malmö. I fallande ordning blir det Malmö, Stockholm, Kiruna."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilket tecken betyder mindre än?",
+    "options": [
+     ">",
+     "=",
+     "+",
+     "<"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Tecknet < betyder mindre än, som i 3 < 9.",
+    "explanationJa": "「<」は「mindre än（〜より{小|ちい}さい）」という{意味|いみ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vilket uttryck passar? ”Talen 2, 5, 9, 14 står …”",
+    "options": [
+     "i fallande ordning",
+     "i tabellform",
+     "mittemellan",
+     "i stigande ordning"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då kan man göra det i stigande ordning, från det minsta till det största: 2, 5, 9, 14.",
+    "explanationJa": "{小|ちい}さい{数|かず}から{大|おお}きい{数|かず}へ{並|なら}んでいるので、「i stigande ordning（{小|ちい}さい{順|じゅん}に）」です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Vilket tal ligger mittemellan 4 och 10?",
+    "options": [
+     "7",
+     "6",
+     "5",
+     "14"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Man hittar det genom att lägga ihop talen och dela med två: 2 + 8 = 10, och 10 delat med 2 är 5.",
+    "explanationJa": "4＋10＝14で、14を2で{割|わ}ると7になります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "I listan 14, 9, 5, 2 är 9 näst störst.",
+    "correct": true,
+    "explanationSv": "I listan 14, 9, 5, 2 är 14 störst och 9 näst störst.",
+    "explanationJa": "いちばん{大|おお}きいのは14で、2{番目|ばんめ}に{大|おお}きいのは9です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Det var varmare i Stockholm än i Kiruna.",
+    "correct": true,
+    "explanationSv": "I Kiruna var det −12 grader, i Stockholm −2 och i Malmö 3 grader.",
+    "explanationJa": "−2は−12より{大|おお}きいので、ストックホルムのほうが{暖|あたた}かかったです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att jämföra och ordna saker, till exempel priser, temperaturer och längder.",
+  "discussionPoints": [
+   "Hur ordnar du saker hemma, till exempel böcker eller kläder?",
+   "När jämför du priser, och hur gör du det?",
+   "Vilken stad i Japan är betydligt varmare eller kallare än den stad där du bor?",
+   "När är det bättre att visa tal i tabellform än i en text?"
+  ]
+ },
+ "standard": 2
+}
