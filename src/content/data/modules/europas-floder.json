@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Europas floder",
  "titleJa": "ヨーロッパの{川|かわ}",
- "descriptionSv": "Lär dig beskriva Europas stora floder från källan till mynningen och förstå varför floder och kanaler fortfarande är viktiga vattenvägar för handel och turism.",
- "descriptionJa": "ヨーロッパの{大|おお}きな{川|かわ}を{源流|げんりゅう}から{河口|かこう}まで{説明|せつめい}できるようになり、{川|かわ}や{運河|うんが}が{今|いま}も{貿易|ぼうえき}や{観光|かんこう}の{大切|たいせつ}な{水路|すいろ}である{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva en flod från källan till mynningen och känna till några av Europas största floder och deras roll som gränser och vägar.",
+ "descriptionJa": "{川|かわ}を{源流|げんりゅう}から{河口|かこう}まで{説明|せつめい}し、ヨーロッパの{大|おお}きな{川|かわ}と、それが{国境|こっきょう}や{交通路|こうつうろ}として{果|は}たす{役割|やくわり}を{知|し}ります。",
  "categoryId": "R05-A06-T02",
  "tags": [
   "natur",
@@ -65,9 +65,9 @@
   "paragraphs": [
    "Europas längsta flod är Volga i Ryssland. Den är ungefär 3 500 kilometer lång och rinner ut i Kaspiska havet. Volga har ett mycket stort avrinningsområde och många bifloder.",
    "Den näst längsta floden är Donau. Källan ligger i Tyskland, och sedan rinner floden genom eller längs tio länder. På vägen passerar den fyra huvudstäder: Wien, Bratislava, Budapest och Belgrad. Donau rinner ut i Svarta havet, och vid mynningen har floden byggt upp ett stort delta.",
-   "Rhen börjar i Alperna i Schweiz och rinner ut i Nordsjön. Rhen är en av de viktigaste vattenvägarna i Europa, eftersom floden är segelbar en lång väg uppströms. Varje dag åker långa pråmar med sand, olja och bilar på floden. Duisburg i Tyskland har en av världens största flodhamnar.",
-   "Donau och Rhen har sina källor ganska nära varandra, men en vattendelare skiljer dem åt. Rhen rinner mot norr och Donau mot öster. Sedan 1992 finns det en kanal mellan floderna, med många slussar. Nu kan en båt åka hela vägen från Nordsjön till Svarta havet.",
-   "I dag är flodkryssningar populära. Turisterna sitter på båten och ser städer, slott och små byar där floden slingrar sig mellan bergen. Men floderna kan också vara farliga. År 2002 blev det en stor översvämning vid floden Elbe, och många hus i Dresden stod under vatten."
+   "Rhen börjar i Alperna i Schweiz och rinner ut i Nordsjön. Rhen är en av de viktigaste vägarna för båtar i Europa. Varje dag åker långa båtar med varor på floden.",
+   "Donau och Rhen har sina källor ganska nära varandra, men en vattendelare skiljer dem åt. Regn som faller på ena sidan hamnar till slut i Nordsjön, och regn som faller på andra sidan hamnar i Svarta havet.",
+   "Floder har ofta varit naturliga gränser mellan länder. En del av Rhen är gränsen mellan Tyskland och Frankrike, och en del av Donau är gränsen mellan Serbien och Rumänien. Turister åker gärna båt där floden slingrar sig mellan berg och små byar."
   ],
   "questions": [
    {
@@ -83,7 +83,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Europas längsta flod är Volga i Ryssland.",
-    "explanationJa": "ヨーロッパでいちばん{長|なが}い{川|かわ}はロシアのヴォルガ{川|がわ}です。"
+    "explanationJa": "ヨーロッパでいちばん{長|なが}い{川|かわ}は、ロシアのヴォルガ{川|がわ}です。"
    },
    {
     "kind": "choice",
@@ -97,41 +97,41 @@
      "I Medelhavet"
     ],
     "correctIndex": 2,
-    "explanationSv": "Donau rinner ut i Svarta havet …",
+    "explanationSv": "Donau rinner ut i Svarta havet, och vid mynningen har floden byggt upp ett stort delta.",
     "explanationJa": "ドナウ{川|がわ}は{黒海|こっかい}に{注|そそ}ぎます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är Rhen en viktig vattenväg?",
-    "options": [
-     "Floden är segelbar en lång väg uppströms",
-     "Floden är Europas längsta flod",
-     "Floden har inga bifloder",
-     "Floden rinner ut i Svarta havet"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Rhen är en av de viktigaste vattenvägarna i Europa, eftersom floden är segelbar en lång väg uppströms.",
-    "explanationJa": "ライン{川|がわ}はかなり{上流|じょうりゅう}まで{船|ふね}が{通|とお}れるからです。"
+    "focus": "inference",
+    "statementSv": "Regn som faller nära källorna till Donau och Rhen kan hamna i olika hav.",
+    "correct": true,
+    "explanationSv": "Regn som faller på ena sidan hamnar till slut i Nordsjön, och regn som faller på andra sidan hamnar i Svarta havet.",
+    "explanationJa": "{分水嶺|ぶんすいれい}のどちら{側|がわ}に{降|ふ}るかで、{北海|ほっかい}にも{黒海|こっかい}にも{行|い}きます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I dag kan en båt åka hela vägen från Nordsjön till Svarta havet.",
-    "correct": true,
-    "explanationSv": "Nu kan en båt åka hela vägen från Nordsjön till Svarta havet.",
-    "explanationJa": "{運河|うんが}ができたので、{北海|ほっかい}から{黒海|こっかい}まで{船|ふね}で{行|い}けます。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”En mindre flod som rinner ut i en större flod kallas en …”",
+    "options": [
+     "källa",
+     "mynning",
+     "biflod",
+     "delta"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Volga har ett mycket stort avrinningsområde och många bifloder.",
+    "explanationJa": "{大|おお}きな{川|かわ}に{流|なが}れ{込|こ}む{小|ちい}さな{川|かわ}は「biflod（{支流|しりゅう}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Rhen och Donau rinner åt samma håll.",
+    "focus": "detail",
+    "statementSv": "En del av Rhen är gränsen mellan Serbien och Rumänien.",
     "correct": false,
-    "explanationSv": "Rhen rinner mot norr och Donau mot öster.",
-    "explanationJa": "ライン{川|がわ}は{北|きた}へ、ドナウ{川|がわ}は{東|ひがし}へ{流|なが}れます。"
+    "explanationSv": "En del av Rhen är gränsen mellan Tyskland och Frankrike, och en del av Donau är gränsen mellan Serbien och Rumänien.",
+    "explanationJa": "セルビアとルーマニアの{国境|こっきょう}になっているのはドナウ{川|がわ}で、ライン{川|がわ}はドイツとフランスの{国境|こっきょう}の{一部|いちぶ}です。"
    }
   ],
   "factSources": [
@@ -142,32 +142,26 @@
     "recheck": "aldrig"
    },
    {
-    "text": "Rhen börjar i de schweiziska Alperna och rinner ut i Nordsjön. Den är en av Europas mest trafikerade vattenvägar, och Duisburg räknas som en av världens största inlandshamnar.",
-    "source": "Encyclopaedia Britannica, ”Rhine River”; duisport",
+    "text": "Rhen börjar i de schweiziska Alperna och rinner ut i Nordsjön. Den är en av Europas mest trafikerade vattenvägar.",
+    "source": "Encyclopaedia Britannica, ”Rhine River”",
     "checked": "2026-12-09",
     "recheck": "aldrig"
    },
    {
-    "text": "Main–Donau-kanalen öppnade 1992 och förbinder Rhen, via Main, med Donau, så att fartyg kan gå från Nordsjön till Svarta havet.",
-    "source": "Encyclopaedia Britannica, ”Main-Danube Canal”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I augusti 2002 svämmade Elbe över, och Dresden drabbades svårt.",
-    "source": "Encyclopaedia Britannica, ”Elbe River”; Stadt Dresden",
-    "checked": "2026-12-09",
+    "text": "Den europeiska huvudvattendelaren skiljer Rhens avrinningsområde (Nordsjön) från Donaus (Svarta havet) i södra Tyskland. Övre Rhen bildar en del av gränsen mellan Tyskland och Frankrike, och Donau bildar en del av gränsen mellan Serbien och Rumänien (vid Järnporten).",
+    "source": "Encyclopaedia Britannica, ”Rhine River”, ”Danube River”, ”Iron Gate”",
+    "checked": "2026-12-12",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om floder i Europa och i era egna länder.",
+  "scenarioSv": "Ni pratar om floder i Europa och i ert eget land.",
   "discussionPoints": [
-   "Vilken flod i Europa skulle du vilja se? Varför?",
-   "Vilka stora floder finns det i ditt land, och var rinner de ut?",
-   "Skulle du vilja åka på en flodkryssning?",
-   "Vad kan man göra för att skydda städer mot översvämningar?"
+   "Vilken är den längsta floden i ditt land? Var rinner den ut?",
+   "Har du åkt båt på en flod? Var var det?",
+   "Finns det naturliga gränser i ditt land, till exempel berg eller floder?",
+   "Vilken europeisk flod skulle du vilja se? Varför?"
   ]
  },
  "standard": 2
