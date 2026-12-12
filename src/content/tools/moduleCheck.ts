@@ -32,7 +32,7 @@ export function checkModules(moduleIds: string[], repo: ContentRepository, core:
     for (const i of vocab) if (i.where.startsWith(moduleId)) errors.push(`${i.where}: okända ord [${i.unknown.join(', ')}]`);
     for (const i of cat) if (i.where === moduleId) errors.push(`katalog: ${i.message}`);
     const n = meta.words.length;
-    if (n < 15 || n > 20) errors.push(`${n} målord (ska vara 15–20)`);
+    if (n !== 10 && (n < 15 || n > 20)) errors.push(`${n} målord (ska vara 15–20, eller exakt 10 i en tiomodul)`);
     return { moduleId, errors };
   });
 }

@@ -2,7 +2,7 @@
  "_comment": "Kvalitetskontraktet (version 2). Gäller nya moduler och befintliga moduler med \"standard\": 2. Kontrolleras av npm run audit:content (CI och tools/production/check.sh). Ett ord kontrolleras i den modul där det först är modulord.",
  "version": 2,
  "rules": {
-  "K1": { "text": "Varje modulord har animation, scen eller symbol. Efter två underkända testomgångar går ordet till det manuella spåret och skapas för hand – en modul publiceras inte med tomma kort." },
+  "K1": { "text": "Varje modulord har animation, scen eller symbol. Efter två underkända testomgångar går ordet till det manuella spåret och skapas för hand – en modul publiceras inte med tomma kort. Undantag (etapp 5, planen för två system): ett funktionsord eller fast uttryck som ingen bild kan visa utan att vilseleda (till exempel däremot, således, när det gäller) får planen \"text\": kortet bär då betydelsen med en förklaring på svenska och japanska och minst två exempel. Gäller aldrig substantiv, verb eller adjektiv.", "textMinExamples": 2 },
   "K2": { "text": "Levererad bildsort = planens. plan: animation kräver animation, om inte planen har waiver med skäl. plan: none är inte tillåten för modulord." },
   "K3": { "text": "Ordposten har senseInventory: alla vanliga betydelser är kontrollerade och inlagda (de behöver inte vara modulord)." },
   "K4": { "text": "Ett lemma i grundordförrådet har grundbetydelsen som betydelse; senseInventory.coreSense pekar på den." },

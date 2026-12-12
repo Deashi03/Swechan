@@ -48,7 +48,7 @@ Ordningen i `words` är alltså också **inlärningsordningen**. Lägg grundläg
 
 ## Planeringskatalogen (0.4)
 
-- Nya moduler hämtar ämne och svensk titel från `planning/catalog/swechan-catalog.v1.json`. Hitta aldrig på modulnamn eller ämnen utanför katalogen.
+- Nya moduler hämtar ämne och svensk titel från `planning/catalog/swechan-catalog.v2.json`. Hitta aldrig på modulnamn eller ämnen utanför katalogen.
 - En publicerad lektion får ett eget `m.*`-ID. När den motsvarar exakt en katalogpost: lägg en post i `links` i `publishedMapping.json` (med `verifiedBy`). Annars: `compatibilityPlacements` i en kategori där menyskärmen fortfarande har högst åtta val (kontrolleras av `npm run catalog:validate`).
 - Japanska titlar i katalogen är `null` tills en människa har översatt och granskat dem. AI-förslag får inte markeras som granskade.
 
@@ -87,7 +87,7 @@ Kontrollen känner igen böjda former av verbuttryck (`v('ta sig till', ...)`, `
 ## Produktion i stor skala (0.5)
 
 - **Ett överämne i taget.** Gör klart en ämnesgrupp (alla sju moduler) innan nästa påbörjas.
-- **Rätt ord i rätt ämne.** Sök i katalogen (`planning/catalog/swechan-catalog.v1.json`) efter titlar som passar ordet bättre innan det görs till målord; spara t.ex. ekonomiord till Samhälle → Privatekonomi och kroppsord till Människan.
+- **Rätt ord i rätt ämne.** Sök i katalogen (`planning/catalog/swechan-catalog.v2.json`) efter titlar som passar ordet bättre innan det görs till målord; spara t.ex. ekonomiord till Samhälle → Privatekonomi och kroppsord till Människan.
 - **Sammansättningar** av två kända ord godtas av ordförrådskontrollen (`fläskfilé`, `vardagsmat`), men målordet självt räknas bara om det står i sin egen form i lästexten. Partikelverb måste stå sammanhängande ("hoppa över", inte "hoppar Erik över"); passiv form och delade partiklar känns inte igen.
 - **Pluraliska ord** (*sopor*, *jeans* m.fl.): använd singularlemma om det finns, annars en post utan böjning (`kind: none`) och bara grundformen i texterna. Reflexiva verb (*ta på sig*) har ingen `particle`.
 - **Bild (produktägarens regel från 0.29):** allt som produceras ska ha bild, animation eller symbol. Varje nytt modulord får en ordbild i samma omgång som modulen, och symbol- och adjektivbilder ska klara blindtestet innan release. `validateContent` stoppar modulord utan visualisering och modulord vars plan säger "ingen bild". Ett ord utan bild godtas bara om planen har `status: "manual"` (det manuella spåret, kvalitetsplanen A5); det finns inga hårdkodade undantagslistor längre.

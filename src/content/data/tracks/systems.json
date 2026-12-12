@@ -1,6 +1,6 @@
 {
- "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json.",
- "version": 1,
+ "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead).",
+ "version": 2,
  "systems": [
   {
    "id": "vardag",
@@ -201,6 +201,14 @@
      "titleSv": "Studier & språk",
      "weight": 1.2,
      "areas": [
+      {
+       "area": "R08-A07",
+       "start": 0,
+       "lead": {
+        "first": 1,
+        "every": 3
+       }
+      },
       {
        "area": "R03-A04",
        "start": 0,

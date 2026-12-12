@@ -43,13 +43,13 @@ Varje modul har `contentVersion` och `updatedAt`. Användarens `ModuleProgress.c
 
 ## Planeringskatalog (0.4)
 
-`planning/catalog/swechan-catalog.v1.json` – produktägarens auktoritativa planeringsdata (ändras inte av appen):
+`planning/catalog/swechan-catalog.v2.json` – produktägarens auktoritativa planeringsdata (ändras inte av appen):
 
 ```
 CatalogCategory  catalogCategoryId (R01 · R01-A01 · R01-A01-T01), parentCatalogCategoryId, titleSv, titleJa (null = ej granskad)
 CatalogModule    catalogId (SWC-XXX-nn-nn-nn), catalogCategoryId (alltid en ämnesgrupp), titleSv, titleJa, status planned|published, targetWordCount 15–20
 ```
-8 rotområden → 48 underområden → 288 ämnesgrupper → 2 016 moduler (7 per ämnesgrupp). En planerad post har inga ord, texter eller övningar och kan aldrig startas.
+8 rotområden → 49 underområden → 292 ämnesgrupper → 2 044 moduler (7 per ämnesgrupp). Version 2 (2026-12-12) lade till Studiesvenska (R08-A07) med fyra ämnesgrupper och 28 tiomoduler (`targetWordCount` 10). En planerad post har inga ord, texter eller övningar och kan aldrig startas.
 
 `src/content/data/catalog/publishedMapping.json` – appens koppling till publicerade lektioner:
 - `links`: verifierad 1:1 `catalogId` ⇔ `moduleId` med `verifiedBy` (0.4: de tre matlagningsmodulerna; 0.5: 105 kopplingar). Den publicerade lektionen ersätter då den planerade posten i ämnesgruppens meny.

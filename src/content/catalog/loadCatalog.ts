@@ -12,7 +12,7 @@ let ready: CatalogIndex | null = null;
 
 export function loadCatalog(): Promise<CatalogIndex> {
   if (!cached) {
-    cached = import('../../../planning/catalog/swechan-catalog.v1.json')
+    cached = import('../../../planning/catalog/swechan-catalog.v2.json')
       .then((m) => {
         ready = new CatalogIndex(m.default, mapping, getContent().modules.map((x) => x.id));
         return ready;

@@ -1,4 +1,4 @@
-import realCatalog from '../../../planning/catalog/swechan-catalog.v1.json';
+import realCatalog from '../../../planning/catalog/swechan-catalog.v2.json';
 import mapping from '../data/catalog/publishedMapping.json';
 import { getContent } from '../repository';
 import { recommendedModule, startOrResumeLearn } from '../../modules/moduleService';
@@ -14,7 +14,7 @@ const index = new CatalogIndex(realCatalog, mapping, publishedIds);
 const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.filter((l) => !l.catalogId.startsWith(prefix)) });
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
-describe('real planning catalog (planning/catalog/swechan-catalog.v1.json)', () => {
+describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
   it('has 344 categories (8 → 48 → 288) and 2 016 planned modules', () => {
     expect(index.categories.length).toBe(344);
     expect(index.modules.length).toBe(2016);

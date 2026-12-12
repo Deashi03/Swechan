@@ -210,19 +210,29 @@ function simulate(config: TrackConfig, mods: OrderModule[], needs: Map<string, N
 
   // --- Universitetsord: one ladder per subject ---
   const uSystem = config.systems.find((s) => s.id === 'universitet')!;
-  type Ladder = { area: string; track: string; start: number; ids: string[]; head: number };
+  type Ladder = { area: string; track: string; start: number; ids: string[]; head: number; lead?: { first: number; every: number } };
   const ladders: Ladder[] = [];
   for (const t of uSystem.tracks) for (const a of t.areas) {
     const topicRank = (topicId: string) => { const code = topicId.slice(8); const i = a.topicOrder?.indexOf(code) ?? -1; return i >= 0 ? i : 100 + Number(code.slice(1)); };
     const ids = mods.filter((m) => m.system === 'universitet' && m.track === t.id && m.area === a.area)
       .sort((x, y) => topicRank(x.topicId) - topicRank(y.topicId) || x.catalogOrder - y.catalogOrder || x.id.localeCompare(y.id)).map((m) => m.id);
-    if (ids.length) ladders.push({ area: a.area, track: t.id, start: a.start ?? 0, ids, head: 0 });
+    if (ids.length) ladders.push({ area: a.area, track: t.id, start: a.start ?? 0, ids, head: 0, ...(a.lead ? { lead: a.lead } : {}) });
   }
   const uCred = new Map<string, number>(uSystem.tracks.map((t) => [t.id, 0]));
   let uLastTrack: string | undefined;
+  let uPos = 0;
   const pickU = (): string | undefined => {
-    const live = ladders.filter((l) => l.head < l.ids.length);
-    if (!live.length) return undefined;
+    uPos++;
+    // a leading subject (Studiesvenska) takes its fixed days and is otherwise left out of the turns
+    const lead = ladders.find((l) => l.lead && l.head < l.ids.length && uPos >= l.lead.first && (uPos - l.lead.first) % l.lead.every === 0);
+    if (lead) { uLastTrack = lead.track; uReal++; return lead.ids[lead.head++]; }
+    const live = ladders.filter((l) => l.head < l.ids.length && !l.lead);
+    if (!live.length) {
+      const rest = ladders.find((l) => l.head < l.ids.length);
+      if (!rest) return undefined;
+      uLastTrack = rest.track; uReal++;
+      return rest.ids[rest.head++];
+    }
     const tracks = uSystem.tracks.filter((t) => live.some((l) => l.track === t.id));
     const total = tracks.reduce((a, t) => a + (t.weight ?? 1), 0);
     for (const t of tracks) uCred.set(t.id, Math.min(uCred.get(t.id)! + (t.weight ?? 1) / total, 1.5));

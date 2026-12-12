@@ -1,4 +1,4 @@
-import catalogFile from '../../../planning/catalog/swechan-catalog.v1.json';
+import catalogFile from '../../../planning/catalog/swechan-catalog.v2.json';
 import coreJson from '../data/core/coreVocabulary.json';
 import mapping from '../data/catalog/publishedMapping.json';
 import { CatalogIndex } from '../catalog/catalogIndex';
