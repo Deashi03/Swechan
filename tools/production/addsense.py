@@ -23,3 +23,17 @@ def set_label(sid,label):
                     s.clear(); s.update(items[:i]+[('labelSv',label)]+items[i:])
                     json.dump(d,open(f,'w'),ensure_ascii=False,indent=1); print('label',sid,'->',label); return
     raise SystemExit('saknar '+sid)
+def set_sense(sid, **fields):
+    """Rewrite fields of an existing sense in place (idempotent), e.g. when a sense moves to an earlier module
+    and its texts must pass that module's vocabulary check. Field names as in the JSON (defSv, defJa, examples,
+    explanation, usageNote, collocations, labelSv, frame, level …); a value None removes the field."""
+    for f in glob.glob(D+'dictionary/*.json'):
+        d=json.load(open(f),object_pairs_hook=collections.OrderedDict)
+        for e in d['entries']:
+            for s in e['senses']:
+                if s['id']!=sid: continue
+                for k,v in fields.items():
+                    if v is None: s.pop(k,None)
+                    else: s[k]=v
+                json.dump(d,open(f,'w'),ensure_ascii=False,indent=1); print('set',sid,'->',f.split('/')[-1],','.join(fields)); return sid
+    raise SystemExit('saknar '+sid)
