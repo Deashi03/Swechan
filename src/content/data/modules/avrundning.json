@@ -1,11 +1,11 @@
 {
  "id": "m.avrundning",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-12",
  "titleSv": "Avrundning",
  "titleJa": "{四捨五入|ししゃごにゅう}",
- "descriptionSv": "Lär dig avrunda tal uppåt och nedåt, skriva ungefär lika med när svaret inte är exakt och förstå hur öresavrundning fungerar när man betalar kontant i Sverige.",
- "descriptionJa": "{数|かず}の{切|き}り{上|あ}げと{切|き}り{捨|す}て、{答|こた}えが{正確|せいかく}でないときの「ほぼ{等|ひと}しい（≈）」の{使|つか}い{方|かた}を{学|まな}び、スウェーデンで{現金|げんきん}で{払|はら}うときのエーレの{端数処理|はすうしょり}のしくみを{理解|りかい}します。",
+ "descriptionSv": "Lär dig när och hur man avrundar ett tal uppåt eller nedåt, vad ett närmevärde är och hur man säger ungefärliga mått i vardagen.",
+ "descriptionJa": "{数|かず}をいつ、どのように{切|き}り{上|あ}げたり{切|き}り{捨|す}てたりするか、{近似値|きんじち}とは{何|なに}か、そして{日常|にちじょう}でおおよその{量|りょう}をどう{言|い}うかを{学|まな}びます。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -60,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "48 kronor, tack",
+  "titleSv": "Avrundning",
   "paragraphs": [
-   "Omar köper kaffe och en bulle på ett kafé. Det kostar 47,60 kronor. Han vill betala kontant. – Då blir det 48 kronor, säger kvinnan i kassan. Omar undrar varför.",
-   "– Det är öresavrundning, förklarar hon. När man betalar kontant avrundar man till hela kronor. Under 50 öre ska man avrunda nedåt, och från 50 öre ska man avrunda uppåt. Med kort betalar man exakt 47,60.",
-   "Hemma tänker Omar på avrundning i matematik. Regeln är enkel: om nästa siffra är fem eller mer, ska man avrunda uppåt. Talet 3,5 ligger precis halvvägs mellan 3 och 4, men man avrundar ändå till 4.",
-   "Han räknar ut 10 delat med 3 på miniräknaren och får 3,333… Om man avrundar till två decimaler, alltså till hundradelar, blir det 3,33. Det är ett närmevärde, inte ett exakt svar. Därför skriver man ungefär lika med: 10/3 ≈ 3,33.",
-   "I vardagen uppskattar man ofta i runda tal, och ett ungefärligt svar räcker för det mesta. Men Omars syster arbetar på ett laboratorium, och där måste man räkna noga med värdesiffror. Nästa dag har Omar jämna pengar på kaféet: 48 kronor."
+   "Ibland behöver man inte ett exakt tal. Då kan man göra en avrundning, alltså ändra talet till ett enklare tal som ligger nära. Om en vara kostar 1 980 kronor, kan man säga att den kostar 2 000 kronor i runda tal.",
+   "Regeln är enkel. Man tittar på siffran efter den plats som man vill behålla. Är den 5 eller mer, ska man avrunda uppåt: 3,7 blir 4. Är den 4 eller mindre, ska man avrunda nedåt: 3,2 blir 3.",
+   "Talet 3,5 ligger halvvägs mellan 3 och 4. Det är lika långt till båda. Ändå brukar man avrunda uppåt, så 3,5 blir 4.",
+   "Efter en avrundning får man ett närmevärde. Det ligger nära det rätta värdet, men det är inte exakt. 10 delat med 3 är 3,333… med oändligt många decimaler. Ett närmevärde är 3,33. Då skriver man ≈, som betyder ungefär lika med: 10/3 ≈ 3,33.",
+   "Avrundning används ofta för mått i vardagen. En skruv kan vara 4,8 millimeter, men man säger 5 millimeter. En liten flaska läsk är ofta 33 centiliter, alltså ungefär en tredjedel av en liter. Och i affären kan man be om två hekto ost, fast vågen visar 212 gram."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket betalar Omar kontant?",
+    "promptSv": "Vad blir 1 980 kronor i runda tal, enligt texten?",
     "options": [
-     "47 kronor",
-     "47,60 kronor",
-     "50 kronor",
-     "48 kronor"
+     "2 000 kronor",
+     "1 900 kronor",
+     "1 000 kronor",
+     "1 990 kronor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Då blir det 48 kronor, säger kvinnan i kassan.",
-    "explanationJa": "{現金|げんきん}では48クローナです。"
+    "correctIndex": 0,
+    "explanationSv": "Om en vara kostar 1 980 kronor, kan man säga att den kostar 2 000 kronor i runda tal.",
+    "explanationJa": "1980クローナは、ざっと2000クローナと{言|い}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir priset 48 kronor och inte 47 kronor?",
+    "focus": "inference",
+    "promptSv": "Man gör en avrundning av 6,4 till ett heltal. Vad blir det?",
     "options": [
-     "Kaféet vill ha mer pengar",
-     "Kaffet blev dyrare",
-     "Man ska avrunda uppåt från 50 öre",
-     "Omar betalar med kort"
+     "7",
+     "6",
+     "6,5",
+     "5"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Under 50 öre ska man avrunda nedåt, och från 50 öre ska man avrunda uppåt.",
-    "explanationJa": "50エーレ{以上|いじょう}は{切|き}り{上|あ}げるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad blir 3,5 avrundat till ett heltal?",
-    "options": [
-     "3",
-     "3,4",
-     "5",
-     "4"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Talet 3,5 ligger precis halvvägs mellan 3 och 4, men man avrundar ändå till 4.",
-    "explanationJa": "3,5 は 4 になります。"
+    "correctIndex": 1,
+    "explanationSv": "Är den 4 eller mindre, ska man avrunda nedåt: 3,2 blir 3.",
+    "explanationJa": "{小数点|しょうすうてん}の{後|あと}の{数字|すうじ}が4なので{切|き}り{捨|す}てて、6になります。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Med kort betalar man det exakta priset.",
-    "correct": true,
-    "explanationSv": "Med kort betalar man exakt 47,60.",
-    "explanationJa": "カードでは{正確|せいかく}な{値段|ねだん}を{払|はら}います。"
+    "statementSv": "Talet 3,5 blir 3 efter en avrundning.",
+    "correct": false,
+    "explanationSv": "Ändå brukar man avrunda uppåt, så 3,5 blir 4.",
+    "explanationJa": "3,5は3と4のちょうど{真|ま}ん{中|なか}ですが、ふつうは{切|き}り{上|あ}げて4にします。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vilket tecken betyder ungefär lika med?",
+    "options": [
+     "=",
+     "<",
+     ">",
+     "≈"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då skriver man ≈, som betyder ungefär lika med: 10/3 ≈ 3,33.",
+    "explanationJa": "「ほぼ{等|ひと}しい」は≈と{書|か}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "3,33 är det exakta svaret på 10/3.",
+    "statementSv": "Ett närmevärde är alltid exakt.",
     "correct": false,
-    "explanationSv": "Det är ett närmevärde, inte ett exakt svar.",
-    "explanationJa": "3,33 は{近似値|きんじち}で、{正確|せいかく}な{答|こた}えではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid kontant betalning avrundas priset till hela kronor sedan den 30 september 2010: under 50 öre avrundas nedåt, från 50 öre uppåt.",
-    "source": "Sveriges riksbank",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Om nästa siffra är 5 eller mer avrundar man uppåt, annars nedåt. Det är den vanliga skolregeln i Sverige.",
-    "source": "Nationalencyklopedin, uppslaget ”avrundning”; Skolverket, kursplan i matematik",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Det ligger nära det rätta värdet, men det är inte exakt.",
+    "explanationJa": "{近似値|きんじち}は{正|ただ}しい{値|あたい}に{近|ちか}いですが、{正確|せいかく}ではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om när man avrundar och när man behöver exakta tal.",
+  "scenarioSv": "Ni pratar om när man behöver exakta tal och när det räcker med runda tal.",
   "discussionPoints": [
-   "Betalar du ibland kontant? Har du märkt öresavrundning?",
-   "När räcker det att svara i runda tal?",
-   "Hur avrundar man i Japan, och skriver man ≈ eller ≒?",
-   "När är det viktigt att räkna exakt?"
+   "När säger du priser i runda tal, och när säger du det exakta priset?",
+   "Hur avrundar man när man betalar kontant i Sverige och i Japan?",
+   "När är det viktigt att ett mått är exakt, till exempel i millimeter?",
+   "Vilka mått använder ni i Japan i stället för hekto och centiliter?"
   ]
  },
  "standard": 2
