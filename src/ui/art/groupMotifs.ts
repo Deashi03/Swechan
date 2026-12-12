@@ -309,6 +309,11 @@ export const GROUP_MOTIFS: Record<string, Motif> = {
   tg_routemap: { parts: [p('M6 12 L22 8 L42 12 L58 8 V52 L42 56 L22 52 L6 56 Z', 'light'), p('M22 8 V52 M42 12 V56', 'line'), p('M12 44 C20 40 18 30 28 30 C38 30 34 20 44 18', 'line'), c(12, 44, 3, 'accent2'), p('M44 6 C38 6 37 14 44 22 C51 14 50 6 44 6 Z', 'main'), c(44, 11, 2, 'light')] },
   tg_balloon: { parts: [p('M32 4 C46 4 54 14 54 24 C54 34 42 40 38 46 H26 C22 40 10 34 10 24 C10 14 18 4 32 4 Z', 'main'), p('M32 4 C24 12 24 36 28 46 M32 4 C40 12 40 36 36 46', 'line'), p('M12 22 C20 26 44 26 52 22', 'line'), p('M28 46 L26 52 M36 46 L38 52', 'line'), q(24, 52, 16, 8, 'accent', 2, G.brown)] },
   tg_passport: { parts: [q(14, 6, 36, 52, 'main', 4), c(32, 26, 10, 'light'), p('M22 26 H42 M32 16 V36 M32 16 C27 21 27 31 32 36 M32 16 C37 21 37 31 32 36', 'line'), q(22, 42, 20, 3, 'light', 1), q(26, 48, 12, 3, 'light', 1), c(52, 50, 8, 'accent2'), p('M48 50 H56', 'line')] },
+  // ── R08-A07 Studiesvenska ──
+  tg_describebubble: { parts: [p('M14 10 H50 Q54 10 54 14 V38 Q54 42 50 42 H26 L16 52 V42 H14 Q10 42 10 38 V14 Q10 10 14 10 Z', 'main'), c(22, 26, 6, 'light'), p('M32 32 L38 20 L44 32 Z', 'accent'), q(46, 22, 6, 10, 'accent2', 1)] },
+  tg_venn: { parts: [c(23, 32, 16, 'main'), c(41, 32, 16, 'accent'), p('M32 18.8 A16 16 0 0 1 32 45.2 A16 16 0 0 1 32 18.8 Z', 'accent2'), c(23, 32, 16, 'line'), c(41, 32, 16, 'line')] },
+  tg_debate: { parts: [p('M10 8 H34 Q38 8 38 12 V26 Q38 30 34 30 H20 L12 38 V30 H10 Q6 30 6 26 V12 Q6 8 10 8 Z', 'main'), p('M16 19 H28 M22 13 V25', 'line'), p('M30 30 H54 Q58 30 58 34 V48 Q58 52 54 52 H52 V60 L44 52 H30 Q26 52 26 48 V34 Q26 30 30 30 Z', 'accent'), p('M36 41 H48', 'line')] },
+  tg_classroomboard: { parts: [q(10, 8, 44, 24, 'accent2', 2), p('M16 15 H34 M16 21 H28', 'line'), c(44, 20, 5, 'light'), q(10, 40, 44, 5, 'main', 2), p('M15 45 V56 M49 45 V56', 'line'), p('M20 40 C24 35 29 35 32 37 C35 35 40 35 44 40 Z', 'light'), p('M32 37 V40', 'line')] },
 };
 
 /** Motif per topic group (ämnesgrupp). Filled in root by root. */
@@ -361,4 +366,5 @@ export const GROUP_MOTIF: Record<string, string> = {
   'R08-A04-T01': 'tg_dumbbell', 'R08-A04-T02': 'tg_stopwatch', 'R08-A04-T03': 'tg_hoop', 'R08-A04-T04': 'tg_boxingglove', 'R08-A04-T05': 'tg_skis', 'R08-A04-T06': 'tg_whistle',
   'R08-A05-T01': 'tg_boardgame', 'R08-A05-T02': 'tg_gamepad', 'R08-A05-T03': 'tg_scissorscraft', 'R08-A05-T04': 'tg_stamp2', 'R08-A05-T05': 'tg_chefhat', 'R08-A05-T06': 'tg_bunting',
   'R08-A06-T01': 'tg_campfire', 'R08-A06-T02': 'tg_landscapemix', 'R08-A06-T03': 'tg_landmark', 'R08-A06-T04': 'tg_routemap', 'R08-A06-T05': 'tg_balloon', 'R08-A06-T06': 'tg_passport',
+  'R08-A07-T01': 'tg_describebubble', 'R08-A07-T02': 'tg_venn', 'R08-A07-T03': 'tg_debate', 'R08-A07-T04': 'tg_classroomboard',
 };

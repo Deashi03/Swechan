@@ -38,6 +38,10 @@ const suitcase = (x: number, y: number, s: number, hue: number = G.orange): Part
 const ear = (x: number, y: number): Part[] => [p(`M${x} ${y} C${x} ${y - 16} ${x + 24} ${y - 20} ${x + 26} ${y - 4} C${x + 28} ${y + 6} ${x + 18} ${y + 8} ${x + 18} ${y + 16} C${x + 18} ${y + 26} ${x + 4} ${y + 28} ${x + 2} ${y + 20}`, 'main'), p(`M${x + 8} ${y} C${x + 8} ${y - 8} ${x + 18} ${y - 10} ${x + 18} ${y - 2} C${x + 18} ${y + 2} ${x + 12} ${y + 2} ${x + 12} ${y + 8}`, 'line')];
 const mouth = (x: number, y: number, open: number): Part[] => [p(`M${x - 14} ${y} C${x - 8} ${y - 8} ${x + 8} ${y - 8} ${x + 14} ${y} C${x + 8} ${y + open} ${x - 8} ${y + open} ${x - 14} ${y} Z`, 'main', G.red), p(`M${x - 10} ${y} H${x + 10}`, 'line')];
 
+const domino = (x: number, deg: number, hue: number): Part => { const a = (deg * Math.PI) / 180; const pt = (dx: number, dy: number) => `${(x + dx * Math.cos(a) - dy * Math.sin(a)).toFixed(1)} ${(54 + dx * Math.sin(a) + dy * Math.cos(a)).toFixed(1)}`; return p(`M${pt(0, 0)} L${pt(-5, 0)} L${pt(-5, -22)} L${pt(0, -22)} Z`, 'main', hue); };
+const gear = (x: number, y: number, ro: number, ri: number, n: number, hue?: number): Part => { const s = (Math.PI * 2) / n; const pts = Array.from({ length: n }, (_, i) => [[ri, i * s], [ro, i * s + s * 0.15], [ro, i * s + s * 0.5], [ri, i * s + s * 0.65]]).flat().map(([r, a]) => `${(x + Math.cos(a!) * r!).toFixed(1)} ${(y + Math.sin(a!) * r!).toFixed(1)}`); return p(`M${pts.join(' L')} Z`, 'main', hue); };
+const leaf = (x: number, y: number, s: number, d: number): Part => p(`M${x} ${y} Q${x + d * 8 * s} ${y - 8 * s} ${x + d * 12 * s} ${y - 2 * s} Q${x + d * 6 * s} ${y + 2 * s} ${x} ${y} Z`, 'main', G.green);
+
 export const R08_MODULE_MOTIFS: Record<string, Motif> = {
   // KUL-01-01 Ordförråd & grammatik
   k_wordclasses: { parts: [q(4, 14, 16, 12, 'main', 3), q(24, 14, 18, 12, 'main', 3, G.green), q(46, 14, 14, 12, 'main', 3, G.orange), p('M12 30 V38 H52 V30 M32 30 V44', 'line'), q(20, 44, 24, 12, 'light', 3)] },
@@ -327,6 +331,35 @@ export const R08_MODULE_MOTIFS: Record<string, Motif> = {
   k_culturaldiff: { parts: [c(20, 32, 14, 'main', G.blue), c(44, 32, 14, 'main', G.orange), p('M32 22 C34 26 34 38 32 42 C30 38 30 26 32 22 Z', 'main', G.green)] },
   k_describetrip: { parts: [...openBook(4, 26, 40, 24), q(12, 6, 18, 14, 'light', 1), p('M14 18 L20 12 L24 16 L28 12', 'line'), ...suitcase(52, 42, 0.45), p('M40 14 L56 6', 'line')] },
   k_problemsabroad: { parts: [...suitcase(22, 36, 0.9), p('M46 10 L62 38 H30 Z', 'main', G.yellow), p('M46 20 V30', 'line'), c(46, 34, 1.4, 'line'), ...globe(48, 52, 7)] },
+  // KUL-07 Studiesvenska
+  k_definewords: { parts: [q(4, 24, 20, 14, 'main', 3), p('M27 28 H34 M27 34 H34', 'line'), ...doc(38, 12, 22, 38, 4)] },
+  k_partswhole: { parts: [p('M28 34 L28 16 A18 18 0 1 0 46 34 Z', 'main'), p('M28 34 V52 M10 34 H28', 'line'), p('M34 28 L34 10 A18 18 0 0 1 52 28 Z', 'main', G.orange)] },
+  k_precisezoom: { parts: [...doc(6, 8, 32, 46, 5), c(42, 36, 13, 'light'), q(32, 33, 20, 6, 'main', 2, G.yellow), p('M34 36 H50', 'line'), c(42, 36, 13, 'line'), p('M51 45 L57 51', 'line')] },
+  k_quantitybars: { parts: [q(9, 45, 13, 9, 'main', 2), ...[0, 1].map((i) => q(25, 45 - i * 10, 13, 9, 'main', 2, G.orange)), ...[0, 1, 2, 3].map((i) => q(41, 45 - i * 10, 13, 9, 'main', 2, G.green)), p('M8 56 H56', 'line')] },
+  k_textsequence: { parts: [...[0, 1, 2].map((i) => [q(18, 6 + i * 20, 30, 12, 'light', 2), p(`M22 ${12 + i * 20} H${i === 2 ? 36 : 44}`, 'line'), c(10, 12 + i * 20, 4, 'main', [G.green, G.orange, G.red][i])]).flat(), p('M33 19 V25 M30 22 L33 25 L36 22 M33 39 V45 M30 42 L33 45 L36 42', 'line')] },
+  k_squiggletobulb: { parts: [p('M6 36 C10 20 18 46 22 30 C26 16 12 22 16 38 C18 46 26 42 24 32', 'line'), arrowR(28, 38, 32), c(50, 28, 9, 'main', G.yellow), q(46, 36, 8, 8, 'main', 2, G.slate), p('M50 14 V11 M41 20 L39 18 M59 20 L61 18', 'line')] },
+  k_modeldiagram: { parts: [q(10, 10, 44, 36, 'light', 2), p('M10 10 H54 V46 H10 Z', 'line'), p('M32 18 L20 38 H44 Z', 'line'), c(32, 18, 5, 'main'), c(20, 38, 5, 'main', G.orange), c(44, 38, 5, 'main', G.green), p('M20 46 L16 58 M44 46 L48 58', 'line')] },
+  k_domino: { parts: [p('M8 54 H58', 'line'), domino(14, 62, G.blue), domino(25, 36, G.orange), domino(36, 14, G.green), domino(46, 0, G.red), domino(56, 0, G.purple), arrowR(30, 52, 18)] },
+  k_gears: { parts: [gear(22, 38, 14, 10, 8), c(22, 38, 4, 'light'), gear(44, 21, 11, 8, 7, G.orange), c(44, 21, 3, 'light')] },
+  k_comparescale: { parts: [p('M32 16 V54 M22 54 H42 M10 18 H54 M12 18 L6 34 M12 18 L18 34 M52 18 L46 34 M52 18 L58 34', 'line'), c(32, 16, 3, 'main'), p('M5 34 H19 C19 41 5 41 5 34 Z', 'main', G.slate), p('M45 34 H59 C59 41 45 41 45 34 Z', 'main', G.slate), c(12, 28, 5, 'main', G.red), q(47, 24, 10, 10, 'main', 2, G.green)] },
+  k_development: { parts: [q(8, 54, 48, 4, 'main', 2, G.brown), p('M14 54 V48 M30 54 V38 M48 54 V22', 'line'), leaf(14, 49, 0.5, 1), leaf(14, 49, 0.5, -1), leaf(30, 44, 0.8, 1), leaf(30, 42, 0.8, -1), leaf(48, 42, 1, 1), leaf(48, 34, 1, -1), c(48, 19, 5, 'main', G.yellow), arrowR(8, 30, 28)] },
+  k_contextframe: { parts: [q(10, 10, 44, 42, 'main', 3, G.brown), q(15, 15, 34, 32, 'light', 1), p('M15 47 C22 38 42 38 49 47 Z', 'main', G.green), c(42, 22, 4, 'main', G.yellow), ...fig(28, 34, 0.55, 'main', G.orange)] },
+  k_barriergate: { parts: [p('M24 54 H56', 'line'), q(14, 24, 7, 30, 'main', 2, G.slate), q(11, 52, 13, 4, 'main', 2, G.slate), q(21, 28, 38, 6, 'light', 3), q(27, 28, 6, 6, 'main', 0, G.red), q(39, 28, 6, 6, 'main', 0, G.red), q(51, 28, 6, 6, 'main', 0, G.red), c(42, 14, 8, 'main', G.green), check(42, 14, 0.8)] },
+  k_individsociety: { parts: [...fig(12, 30, 0.6, 'light'), ...fig(23, 26, 0.6, 'light'), ...fig(41, 26, 0.6, 'light'), ...fig(52, 30, 0.6, 'light'), ...fig(32, 42, 1, 'main', G.orange)] },
+  k_assertclaim: { parts: [...fig(18, 44, 1.1, 'main'), bubble(26, 10, 28, 20, 'light'), p('M40 14 V22', 'line'), c(40, 26, 1.4, 'line')] },
+  k_citedsources: { parts: [...doc(22, 6, 20, 26, 3), p('M15 38 L26 32 M49 38 L38 32', 'line'), q(8, 36, 14, 16, 'main', 2, G.blue), p('M12 36 V52', 'line'), q(42, 36, 14, 16, 'main', 2, G.green), p('M46 36 V52', 'line'), check(32, 46)] },
+  k_questionshades: { parts: [bubble(12, 6, 40, 30, 'main'), p('M26 15 C26 9 38 9 38 16 C38 21 32 21 32 26 V27', 'line'), c(32, 31, 1.4, 'line'), q(12, 46, 9, 8, 'main', 2, G.red), q(23, 46, 9, 8, 'main', 2, G.orange), q(34, 46, 9, 8, 'main', 2, G.yellow), q(45, 46, 9, 8, 'main', 2, G.green)] },
+  k_aimmethod: { parts: [q(12, 46, 12, 10, 'main', 1), q(24, 40, 12, 16, 'main', 1), q(36, 34, 12, 22, 'main', 1), c(46, 18, 12, 'main', G.red), c(46, 18, 8, 'light'), c(46, 18, 4, 'main', G.red), p('M22 34 L45 19 M45 19 L38 19 M45 19 L42 25', 'line')] },
+  k_resultschart: { parts: [p('M10 8 V50 H54', 'line'), q(16, 36, 8, 14, 'main', 1), q(28, 26, 8, 24, 'main', 1, G.orange), q(40, 18, 8, 32, 'main', 1, G.green), p('M20 28 L32 18 L44 10', 'line'), c(20, 28, 2.5, 'main', G.red), c(32, 18, 2.5, 'main', G.red), c(44, 10, 2.5, 'main', G.red)] },
+  k_funnelconclude: { parts: [c(18, 12, 3, 'main', G.red), c(28, 9, 3, 'main', G.green), c(37, 12, 3, 'main', G.orange), c(46, 9, 3, 'main', G.blue), p('M12 18 H52 L36 36 V46 H28 V36 Z', 'main'), c(32, 54, 6, 'main', G.green), check(32, 54, 0.7)] },
+  k_evaluategauge: { parts: [p('M32 42 L10 42 A22 22 0 0 1 21 23 Z', 'main', G.red), p('M32 42 L21 23 A22 22 0 0 1 43 23 Z', 'main', G.yellow), p('M32 42 L43 23 A22 22 0 0 1 54 42 Z', 'main', G.green), c(32, 42, 9, 'light'), q(10, 42, 44, 8, 'main', 3, G.slate), p('M32 42 L44 28', 'line'), c(32, 42, 3, 'main')] },
+  k_taskinstructions: { parts: [q(12, 10, 32, 46, 'main', 3, G.brown), q(16, 16, 24, 36, 'light', 2), q(22, 6, 12, 7, 'main', 2, G.slate), ...[0, 1, 2].map((i) => q(19, 21 + i * 10, 6, 6, 'main', 1)), p('M28 24 H37 M28 34 H37 M28 44 H34', 'line'), check(22, 23, 0.6), check(22, 33, 0.6), p('M46 52 L54 26 L58 27.5 L50 53.5 Z', 'main', G.orange), p('M46 52 L50 53.5 L47 58 Z', 'line')] },
+  k_lecture: { parts: [q(8, 10, 34, 24, 'main', 2, G.green), p('M13 17 H30 M13 23 H26 M13 28 H34', 'line'), ...fig(52, 36, 0.7, 'main', G.orange), p('M46 30 L38 24', 'line'), ...[18, 32, 46].map((x) => [c(x, 50, 4.5, 'main', G.slate), p(`M${x - 8} 64 C${x - 8} 55 ${x + 8} 55 ${x + 8} 64 Z`, 'main', G.slate)]).flat()] },
+  k_seminartable: { parts: [...fig(18, 36, 0.7, 'main', G.orange), ...fig(32, 34, 0.7, 'main'), ...fig(46, 36, 0.7, 'main', G.green), q(8, 42, 48, 6, 'main', 2, G.brown), p('M14 48 V58 M50 48 V58', 'line'), q(14, 38, 9, 4, 'light', 1), q(36, 38, 9, 4, 'light', 1), bubble(34, 4, 20, 12, 'light')] },
+  k_groupwork: { parts: [q(32, 8, 18, 18, 'main', 2, G.green), q(14, 8, 18, 18, 'main', 2, G.orange), c(32, 17, 4, 'main', G.orange), p('M18 30 L22 24 M46 30 L42 24', 'line'), ...fig(18, 46, 0.75, 'main'), ...fig(32, 46, 0.75, 'main', G.slate), ...fig(46, 46, 0.75, 'main', G.purple)] },
+  k_courselit: { parts: [...openBook(8, 12, 36, 18), q(30, 20, 11, 4, 'main', 1, G.yellow), p('M30 22 H40', 'line'), q(14, 34, 32, 7, 'main', 2, G.blue), q(10, 41, 38, 7, 'main', 2, G.red), q(13, 48, 34, 7, 'main', 2, G.green), p('M47 36 L55 16 L60 18 L52 38 Z', 'main', G.yellow), p('M47 36 L52 38 L48 42 Z', 'line')] },
+  k_mindbook: { parts: [p('M20 58 V46 C12 42 10 32 12 24 C14 12 26 6 38 8 C50 10 56 20 54 30 L58 38 L54 40 V46 C54 50 50 52 44 50 V58 Z', 'main'), p('M18 24 C22 21 27 21 31 24 C35 21 40 21 44 24 V36 C40 33 35 33 31 36 C27 33 22 33 18 36 Z', 'light'), p('M31 24 V36', 'line'), star(44, 15, 4, 'main', G.yellow)] },
+  k_emailteacher: { parts: [q(12, 12, 40, 30, 'main', 3, G.slate), q(16, 16, 32, 22, 'light', 1), p('M6 44 H58 L54 50 H10 Z', 'main', G.slate), q(22, 21, 20, 13, 'main', 1, G.yellow), p('M22 21 H42 V34 H22 Z M22 21 L32 29 L42 21', 'line')] },
 };
 
 function cloudlet(x: number, y: number): Part { return p(`M${x - 10} ${y + 4} C${x - 14} ${y + 4} ${x - 14} ${y - 4} ${x - 8} ${y - 3} C${x - 6} ${y - 9} ${x + 2} ${y - 9} ${x + 4} ${y - 4} C${x + 10} ${y - 6} ${x + 14} ${y} ${x + 10} ${y + 4} Z`, 'light'); }
@@ -585,4 +618,33 @@ export const R08_MODULE_MOTIF: Record<string, string> = {
   'SWC-KUL-06-06-05': 'k_culturaldiff',
   'SWC-KUL-06-06-06': 'k_describetrip',
   'SWC-KUL-06-06-07': 'k_problemsabroad',
+  // KUL-07 Studiesvenska
+  'SWC-KUL-07-01-01': 'k_definewords',
+  'SWC-KUL-07-01-02': 'k_partswhole',
+  'SWC-KUL-07-01-03': 'k_precisezoom',
+  'SWC-KUL-07-01-04': 'k_quantitybars',
+  'SWC-KUL-07-01-05': 'k_textsequence',
+  'SWC-KUL-07-01-06': 'k_squiggletobulb',
+  'SWC-KUL-07-01-07': 'k_modeldiagram',
+  'SWC-KUL-07-02-01': 'k_domino',
+  'SWC-KUL-07-02-02': 'k_gears',
+  'SWC-KUL-07-02-03': 'k_comparescale',
+  'SWC-KUL-07-02-04': 'k_development',
+  'SWC-KUL-07-02-05': 'k_contextframe',
+  'SWC-KUL-07-02-06': 'k_barriergate',
+  'SWC-KUL-07-02-07': 'k_individsociety',
+  'SWC-KUL-07-03-01': 'k_assertclaim',
+  'SWC-KUL-07-03-02': 'k_citedsources',
+  'SWC-KUL-07-03-03': 'k_questionshades',
+  'SWC-KUL-07-03-04': 'k_aimmethod',
+  'SWC-KUL-07-03-05': 'k_resultschart',
+  'SWC-KUL-07-03-06': 'k_funnelconclude',
+  'SWC-KUL-07-03-07': 'k_evaluategauge',
+  'SWC-KUL-07-04-01': 'k_taskinstructions',
+  'SWC-KUL-07-04-02': 'k_lecture',
+  'SWC-KUL-07-04-03': 'k_seminartable',
+  'SWC-KUL-07-04-04': 'k_groupwork',
+  'SWC-KUL-07-04-05': 'k_courselit',
+  'SWC-KUL-07-04-06': 'k_mindbook',
+  'SWC-KUL-07-04-07': 'k_emailteacher',
 };
