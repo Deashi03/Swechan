@@ -450,3 +450,16 @@ input[type='range'].slider::-moz-range-thumb { width: 26px; height: 26px; border
 .seg { display: inline-flex; background: var(--c-surface-2); border-radius: var(--r-pill); padding: 3px; gap: 2px; }
 .seg button { border: 0; background: transparent; color: var(--c-text-muted); font: inherit; font-size: var(--fs-xs); font-weight: 700; padding: 6px 12px; border-radius: var(--r-pill); min-height: 32px; cursor: pointer; transition: background var(--t-fast), color var(--t-fast); }
 .seg button[aria-pressed='true'] { background: var(--c-surface); color: var(--c-text); box-shadow: var(--shadow-sm); }
+
+/* 1.5 (P8): parts of a compound word. */
+.compound { margin: 6px 0 0; }
+.compound-part { border: 0; background: var(--c-primary-tint); color: var(--c-primary-strong); font: inherit; font-weight: 700; padding: 2px 8px; border-radius: var(--r-sm); cursor: pointer; }
+/* 1.5 (U9): one scrolling row of letters, the gloss on its own line. */
+.letter-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--sp-4)); padding: 2px var(--sp-4); scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+.letter-row::-webkit-scrollbar { display: none; }
+.letter-btn { flex: none; scroll-snap-align: start; }
+.word-row { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.word-row .ja-gloss { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hit-row { display: flex; align-items: center; gap: var(--sp-2); }
+.hit-row > .list-item { flex: 1; min-width: 0; }
+.recent-chips { display: flex; flex-wrap: wrap; gap: 6px; }

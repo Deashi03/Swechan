@@ -37,6 +37,9 @@ import { otherSenseBlocks } from './OtherSenses';
 import { PhotoCredit, WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { fitWord } from '../components/fitWord';
+import { compoundParts } from '../../content/compounds';
+import { CompoundLine } from '../dictionary/EntryView';
+import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
 import { ReportSheet } from '../components/ReportSheet';
 import { FrameFoot } from '../session/SessionFrame';
@@ -143,6 +146,9 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
   const [reportOpen, setReportOpen] = useState(false);
   const speechReady = useSpeechReady();
   const custom = usePronunciation(ref?.entry.lemma ?? '');
+  const dict = useDictionarySheet();
+  // 1.5 (P8): the parts of a compound word, as links to the dictionary.
+  const compound = ref ? compoundParts(ref.entry, getContent().lexicon) : null;
   const root = useRef<HTMLDivElement>(null);
 
   const parts = useMemo<Part[]>(() => {
@@ -274,6 +280,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
         </div>
         {!smallHead && <Ja text={sense.ja} className="prompt-ja" as="div" />}
         {!smallHead && entry.senses.length > 1 && sense.labelSv && <div className="xsmall muted">Betydelse {entry.senses.findIndex((x) => x.id === senseId) + 1} av {entry.senses.length}: {sense.labelSv}</div>}
+        {compound && <CompoundLine parts={compound} onOpen={(entryId) => dict.open({ entryId })} />}
       </div>
       </div>
       {part && (

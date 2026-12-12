@@ -8,6 +8,11 @@ import type { VocabularyEntry } from '../../content/schema';
 import { posSv } from '../../learning/exercises/generate';
 import { knowledgeLevel } from '../../learning/knowledge';
 import { queueForLearning, toggleSaved } from '../../modules/savedWords';
+import { excludeWord, getExcluded, includeWord } from '../../learning/excluded';
+import { addRecentLookup } from '../../learning/recentLookups';
+import { compoundParts } from '../../content/compounds';
+import { ReportSheet } from '../components/ReportSheet';
+import { useEffect, useState } from 'react';
 import { getDb } from '../../storage/db';
 import { getSettings } from '../../storage/settings';
 import { devConfig } from '../../config/appConfig';
@@ -25,31 +30,63 @@ const LEVEL_SV = { introduced: 'Introducerat', understood: 'Förstått', active:
 const REGISTER_SV: Record<string, string> = { informal: 'vardagligt', formal: 'formellt', technical: 'fackspråk', historical: 'historiskt', literary: 'litterärt' };
 const REL_SV: Record<string, string> = { synonym: 'synonym', near: 'närliggande', antonym: 'motsats', related: 'relaterat' };
 
-function SenseStatus({ senseId }: { senseId: string }) {
+function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
+  const [reporting, setReporting] = useState(false);
   const data = useLiveQuery(async () => {
     const db = getDb();
-    const [cards, events, saved] = await Promise.all([
+    const [cards, events, saved, excluded] = await Promise.all([
       db.cards.where('senseId').equals(senseId).toArray(),
       db.reviewEvents.where('senseId').equals(senseId).toArray(),
       db.savedWords.get(senseId),
+      getExcluded(),
     ]);
-    return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, card: cards[0], timeZone: (await getSettings()).timeZone };
+    return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, excluded: excluded.some((w) => w.senseId === senseId), card: cards[0], timeZone: (await getSettings()).timeZone };
   }, [senseId]);
   if (!data) return null;
+  // 1.5 (Q8): taking a word out of the review is a real loss (the word may be forgotten), so it asks first.
+  const remove = async () => {
+    if (!confirm(`Ta bort ”${word}” ur repetitionen? Du repeterar inte ordet längre och kan glömma det. Du kan ångra under Inställningar.`)) return;
+    await excludeWord(senseId);
+    toast('Borttaget ur repetitionen');
+  };
   return (
     <div className="row wrap" style={{ gap: 8 }}>
       {data.level && <span className="chip done">{LEVEL_SV[data.level]}</span>}
       <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => toast((await toggleSaved(senseId)) ? 'Ordet sparades' : 'Borttaget från sparade ord')}>
         <Icon name="bookmark" size={16} /> {data.saved ? 'Sparat' : 'Spara ord'}
       </button>
-      {!data.inPool && !data.saved?.queuedForLearning && (
-        <button className="btn secondary small" onClick={async () => { await queueForLearning(senseId); toast('Lagt i kön ”Egna ord att lära”'); }}>
-          + Lär mig ordet
-        </button>
+      {data.excluded ? (
+        <>
+          <span className="badge">Studeras inte</span>
+          <button className="btn secondary small" onClick={async () => { await includeWord(senseId); toast('Ordet studeras igen'); }}>Studera igen</button>
+        </>
+      ) : (
+        <>
+          {!data.inPool && !data.saved?.queuedForLearning && (
+            <button className="btn secondary small" onClick={async () => { await queueForLearning(senseId); toast('Ordet introduceras först och kommer sedan i repetitionen'); }}>
+              <Icon name="plus" size={16} /> Lägg till i repetitionen
+            </button>
+          )}
+          {!data.inPool && data.saved?.queuedForLearning && <span className="badge">I kön för inlärning</span>}
+          {data.inPool && <button className="btn ghost small" onClick={() => void remove()}><Icon name="hide" size={16} /> Ta bort ur repetitionen</button>}
+        </>
       )}
-      {!data.inPool && data.saved?.queuedForLearning && <span className="badge">I kön för inlärning</span>}
+      <button className="btn ghost small" onClick={() => setReporting(true)}><Icon name="flag" size={16} /> Rapportera fel</button>
+      {reporting && <ReportSheet senseId={senseId} word={word} onClose={() => setReporting(false)} />}
       {devConfig.toolsEnabled && data.card && <div className="xsmall muted" style={{ flexBasis: '100%' }} data-testid="dev-card">Utvecklare: {describeCard(data.card, data.timeZone)}</div>}
     </div>
+  );
+}
+
+/** 1.5 (P8): "kökssoffa = kök + soffa", each part a link to its own entry. */
+export function CompoundLine({ parts, onOpen }: { parts: { text: string; entryId: string; lemma: string }[]; onOpen: (entryId: string) => void }) {
+  return (
+    <p className="compound small" data-testid="compound-parts">
+      <span className="muted">Sammansatt av </span>
+      {parts.map((p, i) => (
+        <span key={i}>{i > 0 && <span className="muted"> + </span>}<button type="button" className="compound-part" onClick={() => onOpen(p.entryId)} title={p.lemma}>{p.text}</button></span>
+      ))}
+    </p>
   );
 }
 
@@ -57,6 +94,8 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
   const repo = getContent();
   const forms = inflectionForms(entry.inflection);
   const infl = entry.inflection;
+  const parts = compoundParts(entry, repo.lexicon);
+  useEffect(() => { void addRecentLookup(entry.id); }, [entry.id]);
   return (
     <article className="stack" lang="sv">
       <header>
@@ -74,6 +113,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
           <span className="badge">nivå {entry.level}</span>
           <PronunciationButton word={entry.lemma} />
         </div>
+        {parts && <CompoundLine parts={parts} onOpen={(id) => onOpenSense(repo.getLexEntry(id)!.senses[0]!.id)} />}
         {entry.pronunciationNote && <p className="small muted" style={{ marginTop: 6 }}>Uttal: {entry.pronunciationNote}</p>}
       </header>
 
@@ -142,7 +182,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
               </div>
             )}
             {comparisons.map((c) => <ComparisonView key={c.id} cmp={c} onOpenSense={onOpenSense} highlight={s.id} />)}
-            <SenseStatus senseId={s.id} />
+            <SenseStatus senseId={s.id} word={entry.lemma} />
             {repo.modulesForSense(s.id).length > 0 && (
               <div className="small muted">Moduler: {repo.modulesForSense(s.id).map((m, k) => <span key={m.id}>{k > 0 && ', '}<a href={href({ name: 'module', id: m.id })}>{m.titleSv}</a></span>)}</div>
             )}
