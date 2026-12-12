@@ -34,6 +34,9 @@ set_sense('s.insikt.1',usageNote={'sv':'Den som får en insikt blir medveten om 
   synonyms=[{'senseId':'s.inse.1','relation':'related'},{'senseId':'s.tankeväckande.1','relation':'related'},{'senseId':'s.tankeställare.1','relation':'related'}])
 
 E=[]
+from vocfix import link
+link('s.praktik.2', 's.praktisk.2', relation='near')  # K5: the picture is declared confusable with praktisk (blind test round 2)
+
 order=['s.kunskap.1','s.förmåga.1','s.erfarenhet.1','s.upplevelse.1','s.uppleva.2','s.praktik.2','s.praktisk.2','s.förståelse.2','s.insikt.1','s.medveten.1']
 passive=set()
 words=[(k if k.startswith('s.') else 's.'+k.replace(' ','-')+'.1')+('*' if k in passive else '') for k in order]
