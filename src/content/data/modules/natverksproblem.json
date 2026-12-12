@@ -4,13 +4,13 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Nätverksproblem",
  "titleJa": "ネットワークのトラブル",
- "descriptionSv": "Du lär dig att beskriva vad som är fel när internet krånglar, att leta efter orsaken steg för steg och att förklara problemet för kundtjänst eller en tekniker.",
- "descriptionJa": "インターネットの{調子|ちょうし}が{悪|わる}いときに{何|なに}が{問題|もんだい}なのかを{説明|せつめい}し、{一|ひと}つずつ{原因|げんいん}を{探|さが}して、カスタマーサービスや{技術者|ぎじゅつしゃ}に{問題|もんだい}を{伝|つた}えられるようになります。",
+ "descriptionSv": "Lär dig beskriva vanliga problem med internet och mobil, förklara varför de uppstår och berätta vad man kan göra steg för steg för att lösa dem.",
+ "descriptionJa": "インターネットや{携帯|けいたい}によくあるトラブルを{説明|せつめい}し、その{原因|げんいん}と、{解決|かいけつ}のために{順番|じゅんばん}に{何|なに}をすればよいかを{話|はな}せるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
-  "datorer",
   "internet",
-  "nätverk"
+  "nätverk",
+  "vardag"
  ],
  "level": "B1",
  "prerequisites": [
@@ -61,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Inget internet mitt i mötet",
+  "titleSv": "När internet inte fungerar",
   "paragraphs": [
-   "Sofia jobbar hemifrån två dagar i veckan. En tisdag, mitt i ett viktigt möte, ser hon att datorn tappar uppkopplingen. Efter några minuter fungerar den igen, men sedan händer samma sak en gång till. Uppkopplingen är instabil hela förmiddagen.",
-   "Sofia vill hitta orsaken och börjar felsöka. Först tittar hon på routern. En lampa som brukar lysa grönt lyser nu rött. Hon kontrollerar nätverkskabeln och märker att den sitter löst. Kanske är det glappkontakt?",
-   "Hon byter kabel och gör som alla brukar säga. Hon drar ur routerns sladd, väntar en halv minut och startar om den. Först blir allt bra, men efter en timme kommer samma problem tillbaka. Hon stänger av datorn och sätter på den igen, men det hjälper inte.",
-   "Sofia ringer till kundtjänst hos internetleverantören och får ett ärendenummer. – Det har inte varit något strömavbrott eller något annat avbrott i ert område, säger kvinnan som svarar. Prova att återställa routern till fabriksinställningarna.",
-   "Det hjälper inte heller. Till slut skickar företaget en tekniker. Han ser att det är fel på uttaget i väggen, och efter tjugo minuter är allt lagat. Sofia kan äntligen jobba igen."
+   "Alla som använder internet råkar ibland ut för problem. Datorn kan tappa uppkopplingen mitt i ett möte, eller så blir uppkopplingen instabil. Det betyder att internet slutar fungera en stund, kommer tillbaka och sedan försvinner igen.",
+   "Ofta beror problemet på platsen. I en källare eller en tunnel har mobilen ofta dålig täckning, eftersom radiovågorna har svårt att gå genom jord och berg. I glesbygd, där det bor få människor, kan det vara långt till närmaste mobilmast.",
+   "Om internet hemma inte fungerar kan man börja med att titta på routern. Små lampor visar hur den mår. På många routrar betyder en lampa som lyser grönt att allt fungerar, medan rött betyder att något är fel. Kontrollera också att kablarna sitter fast.",
+   "Nästa steg är ofta att starta om routern. Stäng av den, vänta en halv minut och sätt på den igen. Det låter enkelt, men det löser många problem.",
+   "Om inget hjälper kan man ringa internetleverantörens kundtjänst. De kan se om det är ett större fel i området, till exempel efter ett strömavbrott. Ibland måste företaget skicka någon som lagar felet på plats."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När tappar Sofias dator uppkopplingen första gången?",
+    "promptSv": "Vad betyder det att uppkopplingen är instabil?",
     "options": [
-     "När hon äter lunch",
-     "På kvällen",
-     "När hon startar datorn",
-     "Mitt i ett viktigt möte"
+     "Internet är långsamt hela tiden",
+     "Internet försvinner och kommer tillbaka",
+     "Internet fungerar aldrig",
+     "Internet är mycket snabbt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En tisdag, mitt i ett viktigt möte, ser hon att datorn tappar uppkopplingen.",
-    "explanationJa": "{大事|だいじ}な{会議|かいぎ}の{最中|さいちゅう}に{接続|せつぞく}が{切|き}れます。"
+    "correctIndex": 1,
+    "explanationSv": "Det betyder att internet slutar fungera en stund, kommer tillbaka och sedan försvinner igen.",
+    "explanationJa": "{不安定|ふあんてい}とは、ネットがしばらく{切|き}れて、また{戻|もど}り、そしてまた{切|き}れることです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken färg har lampan på routern när det är problem?",
-    "options": [
-     "Grön",
-     "Blå",
-     "Gul",
-     "Röd"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "En lampa som brukar lysa grönt lyser nu rött.",
-    "explanationJa": "いつもは{緑|みどり}のランプが、いまは{赤|あか}く{光|ひか}っています。"
+    "statementSv": "I en källare har mobilen ofta dålig täckning.",
+    "correct": true,
+    "explanationSv": "I en källare eller en tunnel har mobilen ofta dålig täckning, eftersom radiovågorna har svårt att gå genom jord och berg.",
+    "explanationJa": "{電波|でんぱ}は{土|つち}や{岩|いわ}を{通|とお}りにくいので、{地下室|ちかしつ}ではたいてい{電波|でんぱ}が{悪|わる}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Sofia för att starta om routern?",
+    "promptSv": "Vilket ord passar? ”… routern: stäng av den och sätt på den igen.”",
     "options": [
-     "Hon köper en ny router",
-     "Hon drar ur sladden och väntar en stund",
-     "Hon ringer till kundtjänst",
-     "Hon byter till en ny kabel"
+     "Lys",
+     "Tappa",
+     "Ring",
+     "Starta om"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hon drar ur routerns sladd, väntar en halv minut och startar om den.",
-    "explanationJa": "コードを{抜|ぬ}いて{三十秒|さんじゅうびょう}{待|ま}ち、{再起動|さいきどう}します。"
+    "correctIndex": 3,
+    "explanationSv": "Stäng av den, vänta en halv minut och sätt på den igen.",
+    "explanationJa": "「starta om（{再起動|さいきどう}する）」は、{電源|でんげん}を{切|き}ってまた{入|い}れることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det har varit ett strömavbrott i Sofias område.",
+    "focus": "inference",
+    "statementSv": "En röd lampa på routern visar ofta att allt fungerar.",
     "correct": false,
-    "explanationSv": "– Det har inte varit något strömavbrott eller något annat avbrott i ert område …",
-    "explanationJa": "{停電|ていでん}もほかの{障害|しょうがい}もなかった、と{言|い}われました。"
+    "explanationSv": "På många routrar betyder en lampa som lyser grönt att allt fungerar, medan rött betyder att något är fel.",
+    "explanationJa": "{多|おお}くのルーターでは、{緑|みどり}はすべて{正常|せいじょう}、{赤|あか}は{何|なに}かの{問題|もんだい}を{意味|いみ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Felet satt inte i routern.",
-    "correct": true,
-    "explanationSv": "Han ser att det är fel på uttaget i väggen …",
-    "explanationJa": "{原因|げんいん}は{壁|かべ}の{差|さ}し{込|こ}み{口|ぐち}でした。"
+    "promptSv": "Varför kan det vara bra att ringa kundtjänst?",
+    "options": [
+     "De kan se om det är ett fel i området",
+     "De kan flytta en mobilmast direkt",
+     "De kan göra källaren större",
+     "De kan stänga av strömmen i hela landet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De kan se om det är ett större fel i området, till exempel efter ett strömavbrott.",
+    "explanationJa": "カスタマーサービスは、{停電|ていでん}のあとなど、{地域|ちいき}{全体|ぜんたい}に{問題|もんだい}があるかどうかを{確|たし}かめられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om problem med internet och om vad man kan göra.",
+  "scenarioSv": "Ni pratar om problem med internet och mobil och vad ni gör för att lösa dem.",
   "discussionPoints": [
-   "Vad gör du först när du tappar uppkopplingen?",
-   "Har du någon gång ringt till kundtjänst för att internet inte fungerade? Hur gick det?",
-   "Brukar du starta om routern? Hjälper det?",
-   "Har en tekniker någon gång kommit hem till dig?"
+   "Vad gör du först när internet slutar fungera?",
+   "Har du varit med om ett strömavbrott? Vad hände?",
+   "Hur är det att ringa en kundtjänst på svenska? Vad är svårt?",
+   "Skulle du vilja bo i glesbygd? Vad skulle vara bra och dåligt?"
   ]
  },
  "standard": 2
