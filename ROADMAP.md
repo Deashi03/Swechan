@@ -251,8 +251,17 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.5 – Ordkortet, ljudsynk, glidande flikar, Statistik och valen ur rapporten (klar)
 - Svenska och japanska på samma kort, ljud i takt, ⋯-knapp i stället för kantfliken, glidande flikar, Statistik som flik, progressionen behålls, dagen med repetition ELLER modul, prognos, säkerhetskopia var 60:e dag, Min kö, egen framsteg i Kurser, Studera inte, senaste uppslag, mörkt läge, diktamen, skriv i mening, en/ett, Träna paret, sammansatta ord, Rapportera fel och rättelserna ur felrapporten.
 
-## v1.6 – Repetitionsmotorn, resten (planerad; hette tidigare 1.5, och 1.4 i `docs/REPETITION_PLAN_1.3.md`)
-- Repetitionsbördan: minnesmål, tak och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
+## v1.6 – Två system, högst tio nya ord om dagen och textrepetitionen (klar)
+- Etapp 1–3 i `docs/TRACKS_PLAN.md`: Vardagssvenska och Universitetsord varannan dag, dagsdelar med högst tio nya ord, modulen klar efter texten, samtalet frivilligt, taket 250, och en tidigare text med tre frågor efter ordrepetitionen.
+
+## v1.7 – Stigen med två sidor (klar)
+- Etapp 4 i `docs/TRACKS_PLAN.md`: startsidan som en stig med Vardagssvenska till vänster och Universitetsord till höger, modulens ark med förhandsord och Min kö, och streckade ord som ännu inte är inlärda i texterna.
+
+## Nästa: två system, etapp 5–10 (`docs/TRACKS_PLAN.md`)
+- Studiesvenska, Grundkursen i Universitetsord (omskrivna texter), Vardag 1, kurser och inriktning, blandmoduler och resten av kurserna.
+
+## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
+- Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
 - Böjning utan grundform.
 
 ## Senare – två spår per release

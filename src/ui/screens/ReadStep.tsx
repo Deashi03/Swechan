@@ -1,7 +1,8 @@
 /**
  * Step 2 – interactive reading + comprehension questions.
  * Tapping a word opens the dictionary sheet on top; the text and scroll
- * position stay exactly where they were.
+ * position stay exactly where they were. 1.6: the text and the questions are also used by the daily text
+ * review (TextReview.tsx), and the words of the text are saved when it is read (the review's weights).
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
@@ -12,6 +13,8 @@ import { getDictionaryIndex } from '../../dictionary/dictionaryService';
 import { segmentText } from '../../dictionary/segmentText';
 import { emit } from '../../feedback/events';
 import { completeStep, getModuleProgress, saveReadState } from '../../modules/moduleService';
+import { saveTextEntries } from '../../daily/textReview';
+import { isNewInText, newWordContext, type NewWordContext } from '../../content/newWords';
 import { navigate } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { useSettings } from '../app/hooks';
@@ -54,15 +57,23 @@ export function ReadStep({ id }: { id: string }) {
         <button className="icon-btn" onClick={() => navigate({ name: 'module', id })} aria-label="Tillbaka till modulen"><Icon name="close" /></button>
         <strong className="grow">Steg 2 · Läsning</strong>
       </div>
-      {phase === 'text' && <ReadingText moduleId={id} onDone={async () => { await saveReadState(id, { answers: {}, questionIndex: 0, textRead: true }); setPhase('questions'); }} />}
-      {phase === 'questions' && <Questions moduleId={id} questions={m.reading.questions} initial={progress?.read} onDone={() => setPhase('done')} />}
+      {phase === 'text' && <ReadingText moduleId={id} onDone={async (entryIds) => { await saveTextEntries(id, entryIds); await saveReadState(id, { answers: {}, questionIndex: 0, textRead: true }); setPhase('questions'); }} />}
+      {phase === 'questions' && (
+        <Questions
+          questions={m.reading.questions}
+          initial={progress?.read}
+          onAnswer={(answers, questionIndex) => saveReadState(id, { answers, questionIndex, textRead: true })}
+          finishLabel="Klar med läsningen"
+          onFinish={async () => { await completeStep(id, 'read'); setPhase('done'); }}
+        />
+      )}
       {phase === 'done' && (
         <div className="celebrate stack">
           <TogetherAvatar />
           <h1>Läsningen är klar!</h1>
-          <p className="muted">Modulen räknas som klar för idag. Samtalet är frivillig extra träning.</p>
+          <p className="muted">Modulen är klar. Vill du prata om orden finns ett frivilligt samtal.</p>
           <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
-          <button className="btn secondary block" onClick={() => navigate({ name: 'converse', id }, { replace: true })}>Vidare till samtalet (frivilligt)</button>
+          {m.conversation && <button className="btn ghost block" onClick={() => navigate({ name: 'converse', id }, { replace: true })}>Prata om orden (frivilligt)</button>}
           <button className="btn ghost" onClick={() => setPhase('text')}>Läs texten igen</button>
         </div>
       )}
@@ -70,7 +81,7 @@ export function ReadStep({ id }: { id: string }) {
   );
 }
 
-function ReadingText({ moduleId, onDone }: { moduleId: string; onDone: () => void }) {
+export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texten – till frågorna', hardEntryIds, intro }: { moduleId: string; onDone: (entryIds: string[]) => void; doneLabel?: string; hardEntryIds?: ReadonlySet<string>; intro?: string }) {
   const repo = getContent();
   const m = repo.getLoadedModuleBody(moduleId)!; // loaded by ReadStep before rendering
   const dict = useDictionarySheet();
@@ -81,6 +92,10 @@ function ReadingText({ moduleId, onDone }: { moduleId: string; onDone: () => voi
   const targetEntries = useMemo(() => new Set(m.words.map((w) => repo.getLex(w.senseId)?.entry.id)), [m, repo]);
   const senseFor = (entryId: string) => m.words.find((w) => repo.getLex(w.senseId)?.entry.id === entryId)?.senseId;
   const paragraphs = useMemo(() => m.reading.paragraphs.map((p) => segmentText(p, getDictionaryIndex())), [m]);
+  // 1.7 (etapp 4): words the learner has not learned yet get a dashed underline.
+  const [ctx, setCtx] = useState<NewWordContext | null>(null);
+  useEffect(() => { let alive = true; newWordContext(moduleId).then((c) => alive && setCtx(c), () => {}); return () => { alive = false; }; }, [moduleId]);
+  const anyNew = useMemo(() => !!ctx && paragraphs.some((spans) => spans.some((s) => s.isWord && isNewInText(s.entryIds, ctx, repo))), [ctx, paragraphs, repo]);
 
   const toggleSpeech = () => {
     const sp = getSpeech();
@@ -100,7 +115,7 @@ function ReadingText({ moduleId, onDone }: { moduleId: string; onDone: () => voi
         )}
       </div>
       {voice === false && <p className="xsmall faint">Uppläsning är inte tillgänglig: ingen svensk röst hittades på enheten. (På iPhone: Inställningar → Hjälpmedel → Uppläst innehåll → Röster → Svenska.)</p>}
-      <p className="small muted">Tryck på ett ord för att slå upp det. Understrukna ord är modulens målord.</p>
+      <p className="small muted">{intro ?? 'Tryck på ett ord för att slå upp det. Understrukna ord är modulens målord.'}{anyNew && <> <span className="new-word-key">Streckade ord</span> har du inte lärt dig än.</>}</p>
       <div className="card reading" lang="sv">
         {paragraphs.map((spans, pi) => (
           <p key={pi}>
@@ -109,10 +124,12 @@ function ReadingText({ moduleId, onDone }: { moduleId: string; onDone: () => voi
               const key = `${pi}-${si}`;
               const entryId = s.entryIds[0];
               const isTarget = !!entryId && targetEntries.has(entryId);
+              const isHard = !!entryId && !!hardEntryIds?.has(entryId);
+              const isNewWord = !isTarget && !!ctx && s.isWord && isNewInText(s.entryIds, ctx, repo);
               return (
                 <button
                   key={si}
-                  className={`word-link ${isTarget ? 'target' : ''} ${active === key ? 'active' : ''}`}
+                  className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${isNewWord ? 'new-word' : ''} ${active === key ? 'active' : ''}`}
                   onClick={() => {
                     setActive(key);
                     if (entryId) dict.open({ entryId, senseId: isTarget ? senseFor(entryId) : undefined });
@@ -126,12 +143,19 @@ function ReadingText({ moduleId, onDone }: { moduleId: string; onDone: () => voi
           </p>
         ))}
       </div>
-      <button className="btn block" onClick={() => { getSpeech().stop(); onDone(); }}>Jag har läst texten – till frågorna</button>
+      <button className="btn block" onClick={() => { getSpeech().stop(); onDone([...new Set(paragraphs.flatMap((spans) => spans.flatMap((sp) => (sp.isWord && sp.entryIds[0] ? [sp.entryIds[0]] : []))))]); }}>{doneLabel}</button>
     </div>
   );
 }
 
-function Questions({ moduleId, questions, initial, onDone }: { moduleId: string; questions: ReadingQuestion[]; initial?: { answers: Record<string, boolean>; questionIndex: number }; onDone: () => void }) {
+/** The comprehension questions, one at a time. `onAnswer` saves after every answer (pause/resume safe). */
+export function Questions({ questions, initial, onAnswer, onFinish, finishLabel }: {
+  questions: ReadingQuestion[];
+  initial?: { answers: Record<string, boolean>; questionIndex: number };
+  onAnswer: (answers: Record<string, boolean>, nextIndex: number, questionId: string, correct: boolean) => Promise<unknown>;
+  onFinish: () => Promise<void>;
+  finishLabel: string;
+}) {
   const [index, setIndex] = useState(initial?.questionIndex ?? 0);
   const [answers, setAnswers] = useState<Record<string, boolean>>(initial?.answers ?? {});
   const [picked, setPicked] = useState<number | null>(null);
@@ -143,7 +167,7 @@ function Questions({ moduleId, questions, initial, onDone }: { moduleId: string;
       <div className="stack celebrate">
         <h2>{correct} av {questions.length} rätt</h2>
         <p className="muted">{correct === questions.length ? 'Utmärkt läsförståelse!' : 'Bra! Läs gärna texten igen om något var oklart.'}</p>
-        <button className="btn block" onClick={async () => { await completeStep(moduleId, 'read'); onDone(); }}>Klar med läsningen</button>
+        <button className="btn block" onClick={() => void onFinish()}>{finishLabel}</button>
       </div>
     );
   }
@@ -153,7 +177,7 @@ function Questions({ moduleId, questions, initial, onDone }: { moduleId: string;
   const next = async () => {
     const nextAnswers = { ...answers, [q.id]: picked === correctIndex };
     const nextIndex = index + 1;
-    await saveReadState(moduleId, { answers: nextAnswers, questionIndex: nextIndex, textRead: true });
+    await onAnswer(nextAnswers, nextIndex, q.id, picked === correctIndex);
     setAnswers(nextAnswers);
     setPicked(null);
     setIndex(nextIndex);

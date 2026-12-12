@@ -195,3 +195,25 @@ export function wordsFromLearn(words: ModuleWord[], learn: LearnSessionState, re
   });
 }
 
+
+/**
+ * 1.6 (etapp 2, docs/TRACKS_PLAN.md): the day parts of a module's step 1, at most `maxNew` new words each.
+ * Words that already have a review card are not new; they stay in the part where they fall in the module's
+ * order. A module with more new words is split in equal parts in its own order (16 → 8 + 8, 23 → 8 + 8 + 7),
+ * so that no day is lighter than needed. Pure.
+ */
+export function planLearnParts(words: ModuleWord[], hasCard: (senseId: string) => boolean, maxNew: number): string[][] {
+  const fresh = words.filter((w) => !hasCard(w.senseId)).length;
+  const count = Math.max(1, Math.ceil(fresh / maxNew));
+  if (count === 1) return [words.map((w) => w.senseId)];
+  const size = Math.ceil(fresh / count);
+  const parts: string[][] = [[]];
+  let inPart = 0;
+  for (const w of words) {
+    const isNew = !hasCard(w.senseId);
+    if (isNew && inPart === size && parts.length < count) { parts.push([]); inPart = 0; }
+    parts[parts.length - 1]!.push(w.senseId);
+    if (isNew) inPart++;
+  }
+  return parts;
+}

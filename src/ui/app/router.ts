@@ -13,6 +13,7 @@ export type Route =
   | { name: 'converse'; id: string }
   | { name: 'review' }
   | { name: 'reviewSession'; mode: 'daily' | 'extra' }
+  | { name: 'textReview' }
   | { name: 'personalLearn' }
   | { name: 'pairDrill'; a: string; b: string }
   | { name: 'dictionary'; entryId?: string; tab?: 'saved' }
@@ -34,6 +35,7 @@ export function parseHash(hash: string): Route {
     case 'review':
       if (b === 'session') return { name: 'reviewSession', mode: c === 'extra' ? 'extra' : 'daily' };
       if (b === 'personal') return { name: 'personalLearn' };
+      if (b === 'text') return { name: 'textReview' };
       if (b === 'pair' && c && d) return { name: 'pairDrill', a: c, b: d };
       return { name: 'review' };
     case 'dictionary':
@@ -59,6 +61,7 @@ export function href(r: Route): string {
     case 'review': return '#/review';
     case 'reviewSession': return `#/review/session/${r.mode}`;
     case 'personalLearn': return '#/review/personal';
+    case 'textReview': return '#/review/text';
     case 'pairDrill': return `#/review/pair/${e(r.a)}/${e(r.b)}`;
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
@@ -85,5 +88,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'personalLearn', 'pairDrill', 'placement', 'welcome'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'pairDrill', 'placement', 'welcome'].includes(r.name);
 }

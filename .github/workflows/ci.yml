@@ -25,6 +25,7 @@ jobs:
       - run: npm run content:version -- --check
       - run: npm run audit:content -- --check
       - run: npm run catalog:validate
+      - run: npm run tracks:order -- --check
       - run: npm run build
       - run: node scripts/bundle-report.mjs --check
       - uses: actions/upload-pages-artifact@v3

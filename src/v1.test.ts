@@ -229,7 +229,7 @@ describe('nya övningstyper', () => {
 describe('datamodell v2', () => {
   it('migrerar en säkerhetskopia från v1', () => {
     const b = migrateBackup({ backupVersion: 1, data: { dailySessions: [{ date: '2026-03-02' }] } }) as { backupVersion: number; data: { dailySessions: object[] } };
-    expect(b.backupVersion).toBe(3);
+    expect(b.backupVersion).toBe(4);
     expect(b.data.dailySessions[0]).toEqual({ date: '2026-03-02', retryPlan: [], retryIndex: 0 });
   });
 
