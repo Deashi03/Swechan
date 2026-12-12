@@ -897,6 +897,11 @@ export const MOTIFS: Record<string, Motif> = {
     p('M30 14 L26 6 M30 14 L34 6', 'line'),
     p('M46 50 L56 34 L60 50 Z', 'accent', H.green),
   ] },
+  ar_studybubble: { parts: [
+    p('M32 40 C24 34 14 34 6 36 V56 C14 54 24 54 32 58 Z', 'main'), p('M32 40 C40 34 50 34 58 36 V56 C50 54 40 54 32 58 Z', 'accent'),
+    p('M16 6 H48 Q52 6 52 10 V24 Q52 28 48 28 H30 L22 34 V28 H16 Q12 28 12 24 V10 Q12 6 16 6 Z', 'light'),
+    p('M32 10 L44 15 L32 20 L20 15 Z', 'accent2'), p('M26 18 V22 C29 25 35 25 38 22 V18', 'line'),
+  ] },
   ...GROUP_MOTIFS,
   ...R01_MODULE_MOTIFS,
   ...R02_MODULE_MOTIFS,
@@ -921,7 +926,7 @@ export const AREA_MOTIF: Record<string, string> = {
   'R05-A01': 'ar_crystal', 'R05-A02': 'ar_weather', 'R05-A03': 'ar_paw', 'R05-A04': 'ar_leafflower', 'R05-A05': 'ar_ecoglobe', 'R05-A06': 'ar_worldmap',
   'R06-A01': 'ar_mathsigns', 'R06-A02': 'ar_curve', 'R06-A03': 'ar_magnet', 'R06-A04': 'ar_molecule', 'R06-A05': 'ar_dna', 'R06-A06': 'ar_planet',
   'R07-A01': 'ar_wifi', 'R07-A02': 'ar_chip', 'R07-A03': 'ar_battery', 'R07-A04': 'ar_gear', 'R07-A05': 'ar_bridge', 'R07-A06': 'ar_plane',
-  'R08-A01': 'ar_quill', 'R08-A02': 'ar_note', 'R08-A03': 'ar_frame', 'R08-A04': 'ar_ball', 'R08-A05': 'ar_dice', 'R08-A06': 'ar_tent',
+  'R08-A01': 'ar_quill', 'R08-A02': 'ar_note', 'R08-A03': 'ar_frame', 'R08-A04': 'ar_ball', 'R08-A05': 'ar_dice', 'R08-A06': 'ar_tent', 'R08-A07': 'ar_studybubble',
 };
 /** Base hue per root area – every module and sub-area inherits it. */
 export const ROOT_HUE: Record<string, number> = {
