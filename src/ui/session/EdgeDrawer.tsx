@@ -1,41 +1,39 @@
 /**
- * Utdragbar meny vid högerkanten (1.0, efter japanska appen 0.15). Val man sällan gör –
- * Ledtråd, "Jag vet inte", "Jag kan redan det här ordet" – ska inte ligga intill knappen man
- * trycker på hela tiden. En liten flik sticker ut vid kanten; ett tryck drar ut menyn, ett tryck
- * utanför eller på fliken igen skjuter in den.
+ * Fler val (1.0, efter japanska appen 0.15): val man sällan gör – Ledtråd, "Jag vet inte", "Jag kan redan det
+ * här ordet", "Fel uttal?" – ska inte ligga intill knappen man trycker på hela tiden.
+ *
+ * 1.5 (produktägarens önskemål 11 december, 1.4.4 punkt 3): fliken vid högerkanten låg över kortet. Nu är det en
+ * rund ⋯-knapp nere till vänster, i höjd med huvudknappen, som öppnar ett blad nerifrån med samma val. Knappen
+ * öppnar bara bladet, så ett felslag gör ingenting av sig självt. Namnet EdgeDrawer är kvar för anroparnas skull.
  */
-import { useEffect, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { fx } from '../../feedback/fx';
+import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
 
-export type DrawerItem = { key: string; title: string; note?: string; icon?: 'check' | 'close' | 'search'; tone?: 'good' | 'bad' | 'neutral'; onSelect: () => void };
+export type DrawerItem = { key: string; title: string; note?: string; icon?: 'check' | 'close' | 'search' | 'hide' | 'flag' | 'speaker'; tone?: 'good' | 'bad' | 'neutral'; onSelect: () => void };
 
 export function EdgeDrawer({ items, label = 'Fler val', children }: { items: DrawerItem[]; label?: string; children?: ReactNode }) {
   const [open, setOpen] = useState(false);
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.stopPropagation(); setOpen(false); } };
-    window.addEventListener('keydown', onKey, true);
-    return () => window.removeEventListener('keydown', onKey, true);
-  }, [open]);
   if (!items.length) return null;
   return (
     <>
-      <div className={`edge-scrim${open ? ' open' : ''}`} onClick={() => setOpen(false)} aria-hidden="true" />
-      <div className={`edge-drawer${open ? ' open' : ''}`}>
-        <button type="button" className="edge-tab" aria-expanded={open} aria-controls="edge-menu" aria-label={open ? 'Stäng menyn' : label} onClick={() => { fx.tap(); setOpen((o) => !o); }}>
-          <Icon name="back" size={18} />
-        </button>
-        <div className="edge-panel" id="edge-menu" role="menu" inert={!open}>
-          {items.map((it, i) => (
-            <button key={it.key} type="button" role="menuitem" className="edge-choice" style={{ '--i': i } as React.CSSProperties} onClick={() => { setOpen(false); it.onSelect(); }}>
-              {it.icon && <span className={`edge-choice-icon ${it.tone ?? 'neutral'}`}><Icon name={it.icon} size={18} /></span>}
-              <span><strong>{it.title}</strong>{it.note && <small>{it.note}</small>}</span>
-            </button>
-          ))}
-          {children}
-        </div>
-      </div>
+      <button type="button" className="more-btn" aria-haspopup="dialog" aria-expanded={open} aria-label={label} onClick={() => { fx.tap(); setOpen(true); }}>
+        <Icon name="dots" size={24} />
+      </button>
+      {open && (
+        <BottomSheet title={label} onClose={() => setOpen(false)}>
+          <div className="more-list" role="menu">
+            {items.map((it, i) => (
+              <button key={it.key} type="button" role="menuitem" className="edge-choice" style={{ '--i': i } as React.CSSProperties} onClick={() => { setOpen(false); it.onSelect(); }}>
+                <span className={`edge-choice-icon ${it.tone ?? 'neutral'}`}><Icon name={it.icon ?? 'chevron'} size={18} /></span>
+                <span><strong>{it.title}</strong>{it.note && <small>{it.note}</small>}</span>
+              </button>
+            ))}
+            {children}
+          </div>
+        </BottomSheet>
+      )}
     </>
   );
 }

@@ -204,6 +204,7 @@ h1.fit-box .fit-word { --fit-max: var(--fs-xl); }
 }
 .sheet-head { display: flex; align-items: center; gap: var(--sp-2); padding: var(--sp-3) var(--sp-4) var(--sp-2); }
 .sheet-body { overflow-y: auto; padding: 0 var(--sp-4) var(--sp-6); -webkit-overflow-scrolling: touch; }
+.sheet-drag { touch-action: none; cursor: grab; }
 .sheet-grip { width: 40px; height: 5px; background: var(--c-border); border-radius: var(--r-pill); margin: var(--sp-2) auto 0; }
 @keyframes sheet-in { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 
@@ -341,3 +342,11 @@ a.list-item { text-decoration: none; color: inherit; }
    every line, which looked like double spacing. As its own inline box it gets its own, normal line height.
    Lines with Japanese keep the extra room for furigana (.ja, .ja-word). */
 span.xsmall.muted, span.small.muted, span.xsmall.faint { display: inline-block; line-height: 1.4; }
+
+/* 1.5: pill choices (report sheet, theme). */
+.choice-list { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.choice-pill { border: 1.5px solid var(--c-border); background: var(--c-surface); color: inherit; font: inherit; font-size: var(--fs-sm); padding: 8px 12px; border-radius: var(--r-pill); cursor: pointer; }
+.choice-pill.on { border-color: var(--c-primary); background: var(--c-primary-tint); color: var(--c-primary-strong); font-weight: var(--fw-bold); }
+
+/* 1.5: Swedish and Japanese of one explanation in one card (WordIntro). */
+.lang-pair .ja-word { border-top: 1px solid rgba(20, 33, 58, 0.08); padding-top: 6px; }

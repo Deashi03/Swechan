@@ -1,6 +1,7 @@
 /**
  * Repetition Engine – persistence-facing operations.
  */
+import { excludedSet } from '../learning/excluded';
 import { getDb } from '../storage/db';
 import type { ExercisePhase, Rating, ReviewCardRecord, ReviewEventRecord } from '../storage/types';
 import type { ExerciseResult, ExerciseType, Outcome } from '../learning/exercises/types';
@@ -64,8 +65,11 @@ export async function addWordsToReview(words: NewWord[], source: ReviewCardRecor
   const db = getDb();
   const sch = getScheduler();
   let created = 0;
+  // 1.5 (Q8): words the learner chose not to study never get a card.
+  const excluded = await excludedSet();
   await db.transaction('rw', db.cards, async () => {
     for (const w of words) {
+      if (excluded.has(w.senseId)) continue;
       const id = cardId(w.senseId);
       const old = await db.cards.get(id);
       if (old) {

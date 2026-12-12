@@ -5,6 +5,7 @@
  * done (S1); the module counts as completed (and counts for the day) when
  * steps 1 and 2 are done. The conversation is optional (product owner, 10 December).
  */
+import { excludedSet } from '../learning/excluded';
 import { getContent } from '../content/repository';
 import type { ModuleMeta as Module } from '../content/schema';
 import { registerModuleCompletion } from '../daily/dailySession';
@@ -42,10 +43,13 @@ export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()
   // 1.3 (5.6): words that already have a review card are tested first.
   const existing = await db.cards.bulkGet(m.words.map((w) => w.senseId));
   const cards = new Map(existing.filter((c) => !!c).map((c) => [c!.senseId, c!.track] as const));
+  // 1.5 (Q8): words the learner chose not to study are left out (unless that would leave nothing).
+  const excluded = await excludedSet();
   return db.transaction('rw', db.moduleProgress, async () => {
     const p = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
     if (p.learn) return p.learn;
-    const learn = newLearnSession(m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
+    const words = m.words.filter((w) => !excluded.has(w.senseId));
+    const learn = newLearnSession(words.length ? words : m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
     await db.moduleProgress.put({ ...p, learn, steps: { ...p.steps, learn: 'in_progress' } });
     return learn;
   });

@@ -125,22 +125,20 @@
 .btn.danger { background: var(--c-error); }
 
 /* ---- Utdragbar meny vid kanten ---- */
-.edge-scrim { position: fixed; inset: 0; z-index: 29; background: var(--c-overlay); opacity: 0; pointer-events: none; transition: opacity 0.3s; }
-.edge-scrim.open { opacity: 1; pointer-events: auto; }
-.edge-drawer {
-  position: fixed; right: 0; top: 46%; z-index: 30; display: flex; align-items: center;
-  transform: translateX(calc(100% - 30px)); transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+/* 1.5: the ⋯ button for the rare choices (EdgeDrawer.tsx), bottom left at the height of the main button. The
+   foot makes room for it when it holds a button. */
+.more-btn {
+  position: fixed; z-index: 30; left: max(var(--sp-4), calc((100vw - var(--content-max)) / 2 + var(--sp-4)));
+  bottom: calc(env(safe-area-inset-bottom) + var(--sp-3)); width: 52px; height: 52px; border-radius: 50%;
+  border: 1.5px solid var(--c-border); background: var(--c-surface); color: var(--c-text-muted);
+  display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow-press); transition: transform var(--t-fast);
 }
-.edge-drawer.open { transform: translateX(0); }
-.edge-tab {
-  width: 30px; height: 64px; border: 1px solid var(--c-border); border-right: 0; border-radius: 14px 0 0 14px;
-  background: var(--c-surface); color: var(--c-text-muted); display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow-md);
-}
-.edge-tab svg { transition: transform 0.4s; }
-.edge-drawer.open .edge-tab svg { transform: rotate(180deg); }
-.edge-panel { width: min(300px, 78vw); background: var(--c-surface); border-radius: var(--r-lg) 0 0 var(--r-lg); box-shadow: var(--shadow-md); padding: var(--sp-2); display: flex; flex-direction: column; gap: 2px; }
+.more-btn:active { transform: scale(0.94); background: var(--c-surface-2); transition: none; }
+.frame:has(.more-btn) .frame-foot:not(:empty) { padding-left: calc(var(--sp-4) + 52px + var(--sp-2)); }
+.frame.kb .more-btn { display: none; }
+.more-list { display: flex; flex-direction: column; gap: 2px; }
+.more-list .edge-choice { animation: fx-risein 0.28s backwards; animation-delay: calc(var(--i, 0) * 50ms + 60ms); }
 .edge-choice { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-3); border: 0; background: none; border-radius: var(--r-sm); text-align: left; font: inherit; color: inherit; cursor: pointer; }
-.edge-drawer.open .edge-choice { animation: fx-risein 0.3s backwards; animation-delay: calc(var(--i, 0) * 60ms + 120ms); }
 .edge-choice:active { background: var(--c-surface-2); }
 .edge-choice small { display: block; font-size: var(--fs-xs); color: var(--c-text-muted); font-weight: var(--fw-normal); }
 .edge-choice-icon { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--c-surface-2); color: var(--c-text-muted); }
