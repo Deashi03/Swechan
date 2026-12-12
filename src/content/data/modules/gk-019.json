@@ -1,0 +1,167 @@
+{
+ "id": "m.gk-019",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
+ "titleSv": "Universitet & högskola, fortsättning 1",
+ "titleJa": "{科目|かもく}と{課程|かてい}",
+ "descriptionSv": "Du lär dig hur studier på ett svenskt universitet är upplagda: skillnaden mellan att gå ett program och att läsa fristående kurser, hur högskolepoäng och studietakt fungerar och vad man gör i början och slutet av en kurs.",
+ "descriptionJa": "スウェーデンの{大学|だいがく}での{学|まな}び{方|かた}のしくみを{学|まな}びます。{課程|かてい}に{入|はい}ることと{単科|たんか}コースを{取|と}ることの{違|ちが}い、{単位|たんい}と{学習|がくしゅう}のペースのしくみ、そして{科目|かもく}の{初|はじ}めと{終|お}わりに{何|なに}をするかがわかるようになります。",
+ "categoryId": "R03-A04-T02",
+ "tags": [
+  "utbildning",
+  "universitet"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.kurser-och-program"
+ ],
+ "related": [],
+ "recommendedOrder": 1600.019,
+ "words": [
+  {
+   "senseId": "s.högskolepoäng.1",
+   "active": true
+  },
+  {
+   "senseId": "s.studietakt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-helfart.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-halvfart.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kurslitteratur.1",
+   "active": true
+  },
+  {
+   "senseId": "s.schema.1",
+   "active": true
+  },
+  {
+   "senseId": "s.upprop.1",
+   "active": true
+  },
+  {
+   "senseId": "s.registrera-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.obligatorisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.valfri.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Program eller fristående kurser?",
+  "paragraphs": [
+   "Johan och Sara bor i samma studentkorridor i Linköping, men de studerar på olika sätt. Johan går ett utbildningsprogram till ingenjör. Programmet är fem år långt, och han vet redan vilka kurser han ska läsa varje termin.",
+   "Sara läser fristående kurser. Den här terminen läser hon psykologi på helfart. Hennes kurs ger 30 högskolepoäng. Förra året läste hon två kurser på halvfart, eftersom hon också jobbade på ett kafé.",
+   "Första veckan har båda upprop. Uppropet är obligatoriskt, så man måste komma. Efter uppropet måste de också registrera sig på nätet. Sedan får de sitt schema och en lista med kurslitteratur. Johan suckar när han ser hur mycket böckerna kostar.",
+   "Sara gillar att själv bestämma vad hon ska läsa. Nästa år vill hon läsa en distanskurs i japanska med låg studietakt. Den har bara två kursträffar i Stockholm. I sommar vill hon läsa en sommarkurs i statistik.",
+   "Johans program har också valfria kurser, men först det fjärde året. – Det är bra att allt är planerat, säger han. När terminen är slut fyller båda i en kursutvärdering. Sara skriver att hon vill ha mer tid för diskussioner."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur läser Johan?",
+    "options": [
+     "Han läser fristående kurser",
+     "Han läser bara på sommaren",
+     "Han läser en distanskurs",
+     "Han går ett utbildningsprogram"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Johan går ett utbildningsprogram till ingenjör.",
+    "explanationJa": "{技師|ぎし}になるための{課程|かてい}で{学|まな}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "cause",
+    "promptSv": "Varför läste Sara på halvfart förra året?",
+    "options": [
+     "Hon var sjuk",
+     "Hon bodde i Kiruna",
+     "Hon hade inget schema",
+     "Hon jobbade också"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "… eftersom hon också jobbade på ett kafé.",
+    "explanationJa": "カフェでも{働|はたら}いていたからです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad måste man göra efter uppropet?",
+    "options": [
+     "Fylla i en kursutvärdering",
+     "Köpa en studentkorridor",
+     "Läsa en sommarkurs",
+     "Registrera sig på nätet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Efter uppropet måste de också registrera sig på nätet.",
+    "explanationJa": "インターネットで{登録|とうろく}しなければなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Saras distanskurs har kursträffar i Stockholm.",
+    "correct": true,
+    "explanationSv": "Den har bara två kursträffar i Stockholm.",
+    "explanationJa": "ストックホルムでのスクーリングが2{回|かい}あります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Johan kan välja alla sina kurser själv.",
+    "correct": false,
+    "explanationSv": "Johans program har också valfria kurser, men först det fjärde året.",
+    "explanationJa": "{選択科目|せんたくかもく}は4{年目|ねんめ}になってからです。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Ett läsår på heltid motsvarar 60 högskolepoäng, alltså 1,5 högskolepoäng per vecka.",
+    "source": "Högskoleförordningen (1993:100) 6 kap. 2 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Lärosätena ska ge studenterna möjlighet att lämna synpunkter på kurser genom kursvärderingar.",
+    "source": "Högskoleförordningen (1993:100) 1 kap. 14 §",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "En civilingenjörsexamen omfattar 300 högskolepoäng, alltså fem år på heltid.",
+    "source": "Högskoleförordningen (1993:100) bilaga 2, examensordningen",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur man kan studera på universitetet.",
+  "discussionPoints": [
+   "Vill du hellre gå ett program eller läsa fristående kurser? Varför?",
+   "Skulle du kunna läsa på helfart och jobba samtidigt?",
+   "Vad är bra och dåligt med en distanskurs?",
+   "Vad skulle du skriva i en kursutvärdering?"
+  ]
+ },
+ "standard": 2
+}

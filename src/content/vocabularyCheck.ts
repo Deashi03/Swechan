@@ -173,7 +173,14 @@ export function forEachModuleText(repo: ContentRepository, m: Module, base: Know
   }
 }
 
-export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): VocabIssue[] {
+/**
+ * What the learner knows before a module when following the recommended path (two systems, etapp 6):
+ * the new rule of the vocabulary check is "core + the module's own words + everything earlier on the path",
+ * in addition to the prerequisites. Built by `pathKnowledge` in tools/trackOrder.ts.
+ */
+export type PathKnowledge = { before(moduleId: string): KnownSet | undefined };
+
+export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary, path?: PathKnowledge): VocabIssue[] {
   const checker = new VocabularyChecker(core);
   const issues: VocabIssue[] = [];
   const check = (where: string, text: string | undefined, known: KnownSet) => {
@@ -187,7 +194,9 @@ export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): 
   for (const meta of repo.modules) {
     const m: Module | undefined = repo.getLoadedModuleBody(meta.id);
     if (!m) { issues.push({ where: meta.id, unknown: [], text: 'Lektionskroppen är inte laddad (använd toolingRepository())' }); continue; }
-    const base = formsOfSenses(repo, prerequisiteClosure(repo, m).flatMap((p) => p.words.map((w) => w.senseId)));
+    const prereq = formsOfSenses(repo, prerequisiteClosure(repo, m).flatMap((p) => p.words.map((w) => w.senseId)));
+    const onPath = path?.before(m.id);
+    const base = onPath ? layered(prereq, onPath) : prereq;
     for (const w of m.words) if (repo.getSense(w.senseId) && !moduleOfSense.has(w.senseId)) moduleOfSense.set(w.senseId, meta);
     forEachModuleText(repo, m, base, check);
   }

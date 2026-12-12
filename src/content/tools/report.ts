@@ -7,6 +7,7 @@ import { validateCatalog } from '../catalog/validateCatalog';
 import type { ContentRepository } from '../repository';
 import { visualCoverage } from '../visualPlan';
 import { validateContent } from '../validateContent';
+import { recommendedPathKnowledge } from './recommendedPath';
 import { checkVocabulary, type CoreVocabulary } from '../vocabularyCheck';
 
 export type ContentReport = {
@@ -32,7 +33,7 @@ export function buildContentReport(repo: ContentRepository, core: CoreVocabulary
   for (const e of repo.entries) lemmaCount.set(`${e.lemma}|${e.pos}`, (lemmaCount.get(`${e.lemma}|${e.pos}`) ?? 0) + 1);
   const duplicateLemmas = [...lemmaCount].filter(([, n]) => n > 1).map(([k]) => k.replace('|', ' (') + ')');
   const brokenReferences = validateContent(repo).map((i) => `${i.where}: ${i.message}`);
-  const unintroducedWords = checkVocabulary(repo, core).map((i) => `${i.where}: [${i.unknown.join(', ')}]`);
+  const unintroducedWords = checkVocabulary(repo, core, recommendedPathKnowledge(repo)).map((i) => `${i.where}: [${i.unknown.join(', ')}]`);
   const catalogIssues = validateCatalog(catalog, repo.modules.map((m) => m.id)).map((i) => `${i.where}: ${i.message}`);
   const tr = catalog.translationStatus();
   const moduleSenses = [...new Set(repo.modules.flatMap((m) => m.words.map((w) => w.senseId)))];
