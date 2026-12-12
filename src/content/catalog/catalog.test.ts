@@ -15,15 +15,15 @@ const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.fil
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
 describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
-  it('has 344 categories (8 → 48 → 288) and 2 016 planned modules', () => {
-    expect(index.categories.length).toBe(344);
-    expect(index.modules.length).toBe(2016);
+  it('has 349 categories (8 → 49 → 292) and 2 044 planned modules', () => {
+    expect(index.categories.length).toBe(349);
+    expect(index.modules.length).toBe(2044);
     const roots = index.childCategories(null);
     expect(roots.length).toBe(8);
     const areas = roots.flatMap((r) => index.childCategories(r.catalogCategoryId));
-    expect(areas.length).toBe(48);
+    expect(areas.length).toBe(49);
     const topics = areas.flatMap((a) => index.childCategories(a.catalogCategoryId));
-    expect(topics.length).toBe(288);
+    expect(topics.length).toBe(292);
     for (const t of topics) expect(index.plannedModulesIn(t.catalogCategoryId).length).toBe(7);
   });
 
@@ -52,7 +52,7 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
       'Natur & geografi', 'Matematik & naturvetenskap', 'Teknik & digital värld', 'Kultur & fritid',
     ]);
     expect(index.getModule('SWC-HIS-02-03-07')?.titleSv).toBe('Kapitulation och undsättning');
-    expect(index.modules.every((m) => m.status === 'planned' && m.targetWordCount >= 15 && m.targetWordCount <= 20)).toBe(true);
+    expect(index.modules.every((m) => m.status === 'planned' && (m.targetWordCount === 10 || (m.targetWordCount >= 15 && m.targetWordCount <= 20)))).toBe(true);
     expect(index.translationStatus()).toEqual({ categoriesWithJa: 0, modulesWithJa: 0 });
   });
 
@@ -111,7 +111,7 @@ describe('planned modules cannot be started as lessons', () => {
   });
   it('the lazy loader returns the same validated index', async () => {
     const loaded = await loadCatalog();
-    expect(loaded.modules.length).toBe(2016);
+    expect(loaded.modules.length).toBe(2044);
     expect(await loadCatalog()).toBe(loaded); // cached
   });
 });

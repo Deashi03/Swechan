@@ -61,4 +61,4 @@ conv=('Ni försöker säga exakt vad ett vanligt ord betyder.',
 module('definiera-och-beskriva','SWC-KUL-07-01-01','{定義|ていぎ}と{記述|きじゅつ}',
  'Hur man säger exakt vad ett ord eller ett begrepp betyder i en akademisk text: definiera, beskriva, ange kriterier och förklara med andra ord.',
  '{学術的|がくじゅつてき}な{文章|ぶんしょう}で、{言葉|ことば}や{概念|がいねん}の{意味|いみ}を{正確|せいかく}に{述|の}べる{方法|ほうほう}を{学|まな}びます：{定義|ていぎ}する、{記述|きじゅつ}する、{基準|きじゅん}を{示|しめ}す、{別|べつ}の{言葉|ことば}で{説明|せつめい}する。',
- 'B1',['m.ordklasser-och-satsdelar'],words,reading,conv,E,4868)
+ 'B1',[],words,reading,conv,E,4868)

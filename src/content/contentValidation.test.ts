@@ -11,21 +11,26 @@ describe('content validation', () => {
     expect(issues).toEqual([]);
   });
 
-  it('has at least three complete modules with 15–20 words', () => {
+  it('has at least three complete modules with 15–20 words, or ten words (tiomoduler, Studiesvenska 1.8)', () => {
     const repo = getContent();
     expect(repo.modules.length).toBeGreaterThanOrEqual(3);
     for (const m of repo.modules) {
-      expect(m.words.length).toBeGreaterThanOrEqual(15);
-      expect(m.words.length).toBeLessThanOrEqual(20);
+      const n = m.words.length;
+      expect(n === 10 || (n >= 15 && n <= 20), `${m.id}: ${n} ord`).toBe(true);
     }
   });
 
-  it('every module word has a picture, animation or symbol – or waits in the manual track (kvalitetsplanen A5)', () => {
+  it('every module word has a picture, animation or symbol – or is a text word, or waits in the manual track (kvalitetsplanen A5)', () => {
     const repo = getContent();
-    const missing = repo.modules.flatMap((m) => m.words.map((w) => w.senseId)).filter((id) => !imageFor(id) && !visualMissingAllowed(id));
+    const plan = allPlannedVisuals();
+    const missing = repo.modules
+      .flatMap((m) => m.words.map((w) => w.senseId))
+      .filter((id) => !imageFor(id) && !visualMissingAllowed(id) && plan[id]?.kind !== 'text');
     expect(missing).toEqual([]);
     // no module word is planned as "none", and a word in the manual track really lacks a picture
     for (const m of repo.modules) for (const w of m.words) expect(allPlannedVisuals()[w.senseId]?.kind, w.senseId).not.toBe('none');
     for (const [id, p] of Object.entries(allPlannedVisuals())) if (p.status === 'manual') expect(imageFor(id), id).toBeUndefined();
+    // a text word (function word, 1.8) never has a picture
+    for (const [id, p] of Object.entries(plan)) if (p.kind === 'text') expect(imageFor(id), id).toBeUndefined();
   });
 });
