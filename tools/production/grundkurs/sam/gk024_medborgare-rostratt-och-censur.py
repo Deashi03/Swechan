@@ -31,11 +31,11 @@ fix('s.medborgarskap.1', examples=[
                'ja': '「medborgarskap」は、ある{国|くに}に{属|ぞく}していることです。パスポートを{見|み}れば、どの{国|くに}の{国籍|こくせき}かがわかります。ある{国|くに}に{一定|いってい}の{期間|きかん}{住|す}む{許可|きょか}を{持|も}っているだけの{人|ひと}は、その{国|くに}の{国民|こくみん}ではありません。'})
 
 reading = ('Vem får rösta?', [
- 'En medborgare är en person som enligt lagen hör till ett land. Medborgarskap ger rätt till ett pass från landet, och i en demokrati ger det också rösträtt. I Sverige får alla svenska medborgare som har fyllt 18 år rösta i valet till riksdagen. Den som är medborgare i ett annat land kan ändå få rösta i valen till kommun och region, om hen har bott i Sverige en tid.',
+ 'En medborgare är en person som enligt lagen hör till ett land. I en demokrati ger medborgarskap rösträtt. I Sverige får alla svenska medborgare som har fyllt 18 år rösta i valet till riksdagen. Den som är medborgare i ett annat land kan ändå få rösta i valen till kommun och region, om hen har bott i Sverige en tid.',
  'Rösträtt för alla har inte alltid funnits. Länge fick bara män med pengar eller mark rösta i valen till riksdagen. I Sverige infördes rösträtt för både kvinnor och män i början av 1900-talet, och det första valet där alla vuxna fick rösta var 1921. Före dess hade många människor protesterat i många år.',
  'Men även när ett land har infört demokrati kan den försvinna. Ibland tar en liten grupp makten i en statskupp. De nya makthavarna avskaffar då ofta de fria valen, och folket förlorar sin rösträtt.',
  'I en diktatur finns det ofta censur. Det betyder att regimen bestämmer vad tidningar, böcker och sidor på internet får säga. Regimen fängslar ofta dem som protesterar, fast de inte har gjort något fel. Därför vågar många inte säga vad de tycker.',
- 'I Sverige är det annorlunda. Lagen säger att det inte får finnas censur, och alla får protestera mot det som politikerna bestämmer. Men demokratin fungerar bara om medborgarna använder sin röst. Därför är det viktigt att rösta i varje val.'],
+ 'I Sverige är det annorlunda. Lagen säger att det inte får finnas censur, och alla får protestera mot det som politikerna bestämmer. Men demokratin fungerar bara om medborgarna använder sin röst.'],
  [ch('q1', 'detail', 'Vem får rösta i valet till riksdagen i Sverige?', ['Svenska medborgare som har fyllt 18 år', 'Alla som bor i Sverige', 'Bara de som betalar skatt', 'Alla som har fyllt 16 år'],
      'I Sverige får alla svenska medborgare som har fyllt 18 år rösta i valet till riksdagen.', 'スウェーデンでは、18{歳|さい}{以上|いじょう}のスウェーデン{国民|こくみん}がみな{国会|こっかい}の{選挙|せんきょ}で{投票|とうひょう}できます。'),
   tf('q2', 'detail', 'Det första valet i Sverige där alla vuxna fick rösta var 1921.', True,
