@@ -1,17 +1,17 @@
 {
  "id": "m.talens-storleksordning",
  "contentVersion": 5,
- "updatedAt": "2026-12-02",
- "titleSv": "Talens storleksordning",
- "titleJa": "{数|かず}の{大小|だいしょう}",
- "descriptionSv": "Lär dig jämföra tal med tecknen för större än, mindre än och lika med, ordna tal i stigande och fallande ordning och använda ord som överstiga och understiga när det finns en gräns.",
- "descriptionJa": "「〜より{大|おお}きい」「〜より{小|ちい}さい」「イコール」の{記号|きごう}で{数|かず}を{比|くら}べ、{数|かず}を{小|ちい}さい{順|じゅん}や{大|おお}きい{順|じゅん}に{並|なら}べ、{限度|げんど}があるときに överstiga（〜を{超|こ}える）や understiga（〜を{下回|したまわ}る）のような{言葉|ことば}を{使|つか}えるようになります。",
+ "updatedAt": "2026-12-12",
+ "titleSv": "Delare, multipler och primtal",
+ "titleJa": "{約数|やくすう}、{倍数|ばいすう}、{素数|そすう}",
+ "descriptionSv": "Lär dig avgöra när ett tal går att dela med ett annat, förklara hur delare och multipler hör ihop och känna igen primtal.",
+ "descriptionJa": "ある{数|かず}が{別|べつ}の{数|かず}で{割|わ}り{切|き}れるかを{判断|はんだん}し、{約数|やくすう}と{倍数|ばいすう}の{関係|かんけい}を{説明|せつめい}して、{素数|そすう}を{見分|みわ}けられるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
   "tal"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.udda-och-jamna-tal"
  ],
@@ -60,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vilket tal är störst?",
+  "titleSv": "Delare, multipler och primtal",
   "paragraphs": [
-   "På fredagar spelar Anna och hennes vänner ett spel med frågor. I kväll handlar alla frågor om tal. Först ska de jämföra två tal och sätta rätt tecken mellan dem: större än, mindre än eller lika med.",
-   "– Vilket tal är störst av 199, 919 och 991? frågar Jonas. – 991, svarar Anna. Det är betydligt större än 199. Talet 919 är näst störst.",
-   "Nästa uppgift är att skriva talen 40, 4 000, 400 och 4 i storleksordning. Elin skriver dem i stigande ordning: 4, 40, 400, 4 000. Jonas skriver dem i fallande ordning. Båda har rätt. – Varje tal är tio gånger så stort som det förra, säger Anna. Talen 10, 100 och 1 000 kallas tiopotenser.",
-   "– Vilket tal ligger mittemellan 30 och 50? frågar Elin. – 40, förstås. Avståndet är tio åt båda hållen. Det är lika stor skillnad till båda talen.",
-   "Den sista frågan handlar om pengar. Spelet får inte kosta mer än 100 kronor per person. – Vi får alltså inte överstiga 100 kronor, säger Elin. Om vi understiger gränsen får vi pengar över till glass! I jämförelse med förra veckan var frågorna lätta."
+   "Ett tal är delbart med ett annat tal om det går jämnt upp när man delar. Talet 12 är delbart med 3, eftersom 12 delat med 3 är 4 och ingenting blir över. Men 12 är inte delbart med 5. Då blir det 2 över.",
+   "Om 12 är delbart med 3, säger man att 3 är en delare till 12. Delarna till 12 är 1, 2, 3, 4, 6 och 12. Samtidigt är 12 en multipel av 3. Multiplerna av 3 får man om man tar 3 en gång, två gånger, tre gånger och så vidare: 3, 6, 9, 12, 15. Talet 24 är dubbelt så stort som 12, och det är också en multipel av 3. Varannan multipel av 3 är jämn: 6, 12, 18 och så vidare.",
+   "Ett primtal är ett heltal större än 1 som bara har två delare: 1 och talet självt. Talen 2, 3, 5, 7 och 11 är primtal. Talet 9 är inte ett primtal, eftersom det är delbart med 3. Talet 1 är inte heller ett primtal.",
+   "Varannat heltal är jämnt, och alla jämna tal är delbara med 2. Därför är nästan alla primtal udda. Det finns bara ett undantag: talet 2. Det är det enda jämna primtalet.",
+   "På många gator i Sverige har husen udda husnummer på ena sidan och jämna på den andra. Om man går längs gatan och jämför husnumren, ser man att de kommer i ordning. Huset med nummer 15 kommer efter huset med nummer 13, eftersom 15 är större än 13."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket tal är näst störst av 199, 919 och 991?",
+    "promptSv": "Vilka tal är delare till 12, enligt texten?",
     "options": [
-     "991",
-     "919",
-     "199",
-     "100"
+     "3, 6, 9 och 12",
+     "2, 3, 5 och 7",
+     "1, 2, 3, 4, 6 och 12",
+     "12, 24 och 36"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Talet 919 är näst störst.",
-    "explanationJa": "2{番目|ばんめ}に{大|おお}きいのは919です。"
+    "correctIndex": 2,
+    "explanationSv": "Delarna till 12 är 1, 2, 3, 4, 6 och 12.",
+    "explanationJa": "12の{約数|やくすう}は1、2、3、4、6、12です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur skriver Elin talen?",
-    "options": [
-     "Från det största till det minsta",
-     "Från det minsta till det största",
-     "Bara de udda talen",
-     "Med romerska siffror"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Elin skriver dem i stigande ordning: 4, 40, 400, 4 000.",
-    "explanationJa": "エリンは{小|ちい}さい{順|じゅん}に{書|か}きました。"
+    "focus": "inference",
+    "statementSv": "Talet 15 är ett primtal.",
+    "correct": false,
+    "explanationSv": "Ett primtal är ett heltal större än 1 som bara har två delare: 1 och talet självt.",
+    "explanationJa": "15は1と15のほかに、3と5でも{割|わ}り{切|き}れるので、{素数|そすう}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att man inte får överstiga 100 kronor?",
+    "promptSv": "Vilket ord passar? ”Talet 2 är ett …: det är det enda jämna primtalet.”",
     "options": [
-     "Man måste betala exakt 100 kronor",
-     "Man får inte betala mindre än 100 kronor",
-     "Man får inte betala alls",
-     "Man får inte betala mer än 100 kronor"
+     "undantag",
+     "husnummer",
+     "delare",
+     "multipel"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Spelet får inte kosta mer än 100 kronor per person.",
-    "explanationJa": "100クローナより{多|おお}く{払|はら}ってはいけないという{意味|いみ}です。"
+    "correctIndex": 0,
+    "explanationSv": "Det finns bara ett undantag: talet 2.",
+    "explanationJa": "{素数|そすう}はほとんど{奇数|きすう}ですが、2だけは{例外|れいがい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Talet 40 ligger mittemellan 30 och 50.",
-    "correct": true,
-    "explanationSv": "– 40, förstås. Avståndet är tio åt båda hållen.",
-    "explanationJa": "40は30と50のちょうど{真|ま}ん{中|なか}です。"
+    "statementSv": "Talet 12 är delbart med 5.",
+    "correct": false,
+    "explanationSv": "Men 12 är inte delbart med 5.",
+    "explanationJa": "12は5で{割|わ}り{切|き}れません。2{余|あま}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jonas och Elin skrev talen i samma ordning.",
-    "correct": false,
-    "explanationSv": "Elin skriver dem i stigande ordning … Jonas skriver dem i fallande ordning.",
-    "explanationJa": "{二人|ふたり}は{逆|ぎゃく}の{順|じゅん}に{書|か}きました。"
+    "promptSv": "Vilket tal är en multipel av 3?",
+    "options": [
+     "16",
+     "20",
+     "18",
+     "25"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Multiplerna av 3 får man om man tar 3 en gång, två gånger, tre gånger och så vidare: 3, 6, 9, 12, 15.",
+    "explanationJa": "18は3の6{倍|ばい}なので、3の{倍数|ばいすう}です。ほかの{数|かず}は3で{割|わ}り{切|き}れません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför tal och storlekar i vardagen.",
+  "scenarioSv": "Ni pratar om tal som går att dela och om tal som finns runt omkring er.",
   "discussionPoints": [
-   "Hur skriver man större än och mindre än i Japan?",
-   "Vilka priser jämför du när du handlar?",
-   "Vad är det största tal du har ett namn för på japanska?",
-   "När finns det en gräns som man inte får överstiga?"
+   "Hur fungerar husnummer i Japan, och hur fungerar de i Sverige?",
+   "Vilka delare har ditt födelseår eller din ålder?",
+   "Varför kan det vara bra att veta om ett tal går att dela jämnt, till exempel när man delar mat?",
+   "Känner du till några regler som har ett undantag?"
   ]
  },
  "standard": 2
