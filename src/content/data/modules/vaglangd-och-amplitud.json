@@ -1,11 +1,11 @@
 {
  "id": "m.vaglangd-och-amplitud",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Våglängd och amplitud",
  "titleJa": "{波長|はちょう}と{振幅|しんぷく}",
- "descriptionSv": "Lär dig beskriva vågor med fysikens ord: våglängd, amplitud, vågtopp och vågdal. Du får också veta skillnaden mellan transversella och longitudinella vågor och hur man pratar om vågor på sjön och vid havet.",
- "descriptionJa": "{波長|はちょう}、{振幅|しんぷく}、{波|なみ}の{山|やま}、{波|なみ}の{谷|たに}といった{物理|ぶつり}の{言葉|ことば}で{波|なみ}を{説明|せつめい}できるようになります。{横波|よこなみ}と{縦波|たてなみ}の{違|ちが}いや、{湖|みずうみ}や{海|うみ}の{波|なみ}についての{話|はな}し{方|かた}も{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva en vågs delar, skillnaden mellan olika sorters vågor och hur vatten rör sig när en våg passerar.",
+ "descriptionJa": "{波|なみ}の{各部分|かくぶぶん}の{名前|なまえ}、{波|なみ}の{種類|しゅるい}の{違|ちが}い、そして{波|なみ}が{通|とお}るときに{水|みず}がどう{動|うご}くかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T02",
  "tags": [
   "fysik",
@@ -13,7 +13,7 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.gk-182"
+  "m.frekvens-och-periodiska-rorelser"
  ],
  "related": [],
  "recommendedOrder": 3310.189,
@@ -62,11 +62,11 @@
  "reading": {
   "titleSv": "Vågor i skärgården",
   "paragraphs": [
-   "Kenji och hans dotter Saki tar färjan ut i skärgården. Vid bryggan är vattnet nästan stilla. Det blåser bara lite, och på vattenytan syns små krusningar. Vattnet skvalpar mot båtarna i hamnen.",
+   "Kenji och hans dotter Saki åker båt ut i skärgården. I hamnen är vattnet nästan stilla. Det blåser bara lite, och på vattenytan syns små krusningar. Vattnet skvalpar mot båtarna.",
    "Saki kastar en boll i vattnet. Bollen guppar upp och ner på vågorna men flyttar sig nästan inte. – Vågen går framåt, men vattnet går mest upp och ner, säger Kenji. En våg där delarna rör sig upp och ner medan vågen går framåt kallas i fysiken för en transversell våg, och vattenvågor liknar den. Ljud är i stället en longitudinell våg.",
-   "När färjan kommer ut från hamnen och förbi vågbrytaren blir vågorna högre. Färjan lyfter på varje vågtopp och sjunker ner i varje vågdal. Avståndet från en vågtopp till nästa är våglängden, och hur högt vågen går från mittläget är amplituden.",
-   "Ute vid havet kommer långa, jämna vågor, en dyning från en storm långt borta. Vid klipporna blir det vita bränningar, och några ungdomar surfar på vågorna. En snabb motorbåt kör förbi, och svallvågorna slår mot färjan.",
-   "– Kan vågorna bli ännu större? frågar Saki. – Ja, efter en jordbävning kan det komma en tsunami, säger Kenji. Den har en mycket lång våglängd och kan bli farlig när den når land. Men här i skärgården behöver vi inte vara rädda för det."
+   "När båten kommer ut från hamnen, blir vågorna högre. Båten lyfter på varje vågtopp och sjunker ner i varje vågdal. Avståndet från en vågtopp till nästa är våglängden, och hur högt vågen går från mittläget är amplituden.",
+   "Ute vid det öppna havet kommer långa, jämna vågor. De kan komma från en hård vind långt borta. Vid klipporna slår vågorna sönder och blir vita av skum.",
+   "– Kan vågorna bli ännu större? frågar Saki. – Ja, när det blåser mycket hårt kan de bli flera meter höga, säger Kenji. Men i dag är amplituden liten, så vi kan åka lugnt."
   ],
   "questions": [
    {
@@ -75,62 +75,62 @@
     "focus": "detail",
     "promptSv": "Vad händer med bollen som Saki kastar i vattnet?",
     "options": [
-     "Den flyttar sig snabbt mot land",
-     "Den sjunker till botten",
-     "Den guppar upp och ner på samma ställe",
-     "Den följer med färjan"
+     "Den följer med vågen långt bort",
+     "Den sjunker",
+     "Den hamnar på klipporna",
+     "Den guppar upp och ner men flyttar sig nästan inte"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanationSv": "Bollen guppar upp och ner på vågorna men flyttar sig nästan inte.",
-    "explanationJa": "ボールは{上下|じょうげ}に{揺|ゆ}れますが、ほとんど{移動|いどう}しません。"
+    "explanationJa": "ボールは{波|なみ}の{上|うえ}で{上下|じょうげ}しますが、ほとんど{移動|いどう}しません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
+    "focus": "detail",
     "promptSv": "Vad är våglängden?",
     "options": [
      "Avståndet från en vågtopp till nästa",
      "Hur högt vågen går från mittläget",
-     "Hur snabbt färjan kör",
-     "Hur många vågor det finns"
+     "Hur snabbt båten åker",
+     "Hur länge det blåser"
     ],
     "correctIndex": 0,
-    "explanationSv": "Avståndet från en vågtopp till nästa är våglängden …",
+    "explanationSv": "Avståndet från en vågtopp till nästa är våglängden, och hur högt vågen går från mittläget är amplituden.",
     "explanationJa": "{波|なみ}の{山|やま}から{次|つぎ}の{山|やま}までの{距離|きょり}が{波長|はちょう}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir vågorna högre?",
-    "options": [
-     "Saki kastar en boll",
-     "Det börjar regna",
-     "Färjan stannar vid bryggan",
-     "Färjan kommer ut förbi vågbrytaren"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "När färjan kommer ut från hamnen och förbi vågbrytaren blir vågorna högre.",
-    "explanationJa": "{防波堤|ぼうはてい}の{外|そと}に{出|で}たからです。"
+    "focus": "inference",
+    "statementSv": "Vattnet i hamnen är lugnare än utanför hamnen.",
+    "correct": true,
+    "explanationSv": "När båten kommer ut från hamnen, blir vågorna högre.",
+    "explanationJa": "{港|みなと}を{出|で}ると{波|なみ}が{高|たか}くなるので、{港|みなと}の{中|なか}のほうが{穏|おだ}やかです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Svallvågorna kom från en snabb motorbåt.",
-    "correct": true,
-    "explanationSv": "En snabb motorbåt kör förbi, och svallvågorna slår mot färjan.",
-    "explanationJa": "{引|ひ}き{波|なみ}はモーターボートからでした。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Det blåser lite, och på sjön syns små …”",
+    "options": [
+     "krusningar",
+     "vågdalar",
+     "amplituder",
+     "våglängder"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det blåser bara lite, och på vattenytan syns små krusningar.",
+    "explanationJa": "{弱|よわ}い{風|かぜ}で{水面|すいめん}にできる{小|ちい}さな{波|なみ}は「krusningar（さざ{波|なみ}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji tycker att de ska vara rädda för en tsunami i skärgården.",
+    "statementSv": "I dag är vågorna mycket höga vid det öppna havet.",
     "correct": false,
-    "explanationSv": "Men här i skärgården behöver vi inte vara rädda för det.",
-    "explanationJa": "{群島|ぐんとう}では{心配|しんぱい}しなくていいと{言|い}っています。"
+    "explanationSv": "Men i dag är amplituden liten, så vi kan åka lugnt.",
+    "explanationJa": "{今日|きょう}は{振幅|しんぷく}が{小|ちい}さいので、{波|なみ}は{高|たか}くありません。"
    }
   ],
   "factSources": [
@@ -141,20 +141,20 @@
     "recheck": "aldrig"
    },
    {
-    "text": "En tsunami har mycket lång våglängd, ofta över 100 kilometer, och kan bli hög och farlig när den når grunt vatten.",
-    "source": "SMHI, ”Tsunami”",
-    "checked": "2026-12-02",
+    "text": "Ett flytande föremål på vattenvågor rör sig främst upp och ner (i små cirklar) och följer inte med vågen framåt. Ljud i luft är en longitudinell våg.",
+    "source": "Nationalencyklopedin, uppslagen ”vattenvågor” och ”ljud”",
+    "checked": "2026-12-12",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vågor på vatten och om hur man kan beskriva dem.",
+  "scenarioSv": "Ni pratar om vatten, vågor och båtar.",
   "discussionPoints": [
-   "När har du sett riktigt stora vågor?",
-   "Hur skulle du förklara skillnaden mellan våglängd och amplitud?",
-   "Varför flyttar sig en boll nästan inte fast vågorna går framåt?",
-   "Vad gör man i Japan för att skydda sig mot stora vågor?"
+   "Har du åkt båt när det var höga vågor? Hur kändes det?",
+   "Vilket ljud tycker du om: vatten som skvalpar, regn eller vind?",
+   "Varför tror du att vattnet går mest upp och ner, fast vågen går framåt?",
+   "Var i ditt land kan man se stora vågor från havet?"
   ]
  },
  "standard": 2
