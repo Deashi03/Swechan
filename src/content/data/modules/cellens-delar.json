@@ -1,17 +1,17 @@
 {
  "id": "m.cellens-delar",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-12",
  "titleSv": "Cellens delar",
  "titleJa": "{細胞|さいぼう}のつくり",
- "descriptionSv": "Lär dig vad en cell består av, hur växtceller och djurceller skiljer sig åt och hur man tittar på celler i mikroskop.",
- "descriptionJa": "{細胞|さいぼう}が{何|なに}でできているか、{植物細胞|しょくぶつさいぼう}と{動物細胞|どうぶつさいぼう}がどう{違|ちが}うか、{顕微鏡|けんびきょう}で{細胞|さいぼう}をどう{観察|かんさつ}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva vad en cell är, hur man undersöker celler i mikroskop och hur celler hos växter och djur skiljer sig åt.",
+ "descriptionJa": "{細胞|さいぼう}とは{何|なに}か、{顕微鏡|けんびきょう}で{細胞|さいぼう}をどう{調|しら}べるか、そして{植物|しょくぶつ}と{動物|どうぶつ}の{細胞|さいぼう}がどう{違|ちが}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T01",
  "tags": [
   "biologi",
-  "cellbiologi"
+  "naturvetenskap"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 3510.058,
@@ -58,107 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Lök i mikroskopet",
+  "titleSv": "Det minsta som lever",
   "paragraphs": [
-   "Aiko har köpt ett enkelt mikroskop till sin son Leo. En lördag sitter de vid köksbordet och vill titta på något mikroskopiskt. – Allt levande består av celler, säger Aiko. Men de flesta celler är för små för att se med bara ögonen.",
-   "Leo tar en tunn hinna från en lök och lägger den på ett objektglas. I mikroskopet ser han många små rutor bredvid varandra. – Det är växtceller, säger Aiko. Runt varje cell finns en cellvägg som gör cellen fast. Inne i cellen finns cytoplasman och en stor vakuol med vatten.",
-   "Sedan tittar de på ett blad från en växt i köksfönstret. Där är cellerna fulla av små gröna prickar. – Det är kloroplaster, förklarar Aiko. Kloroplasten och vakuolen är organeller, små delar som har olika uppgifter i cellen.",
-   "Till sist tar Leo en droppe vatten från en damm. Där rör sig något litet som hela tiden ändrar form. Det är en amöba, och den är encellig. – Vi människor är flercelliga, säger Aiko. Våra celler är djurceller, och de har ingen cellvägg.",
-   "Likadana celler bildar en vävnad. Huden är en vävnad av hudceller, och i hjärnan finns nervceller som skickar signaler. – Så jag består också av celler, precis som löken! säger Leo."
+   "Alla växter, djur och människor är byggda av celler. En cell är den minsta levande delen av en organism. De flesta celler är mikroskopiska. Man kan alltså bara se dem med ett mikroskop.",
+   "För att titta på celler lägger man något tunt på ett objektglas. Det kan vara en droppe vatten från en sjö eller en tunn bit av en lök. Sedan lägger man objektglaset under mikroskopet och tittar.",
+   "I en droppe vatten från en sjö kan man se små organismer som rör sig. Många av dem är encelliga. De består bara av en enda cell, men de kan ändå äta och röra sig. En amöba är ett exempel. Den har ingen fast form, utan ändrar form hela tiden när den rör sig.",
+   "Människor, djur och träd är flercelliga. De består av väldigt många celler som arbetar tillsammans. Inne i varje cell finns cytoplasman, en tjock vätska som består mest av vatten. I cytoplasman ligger organellerna. Det är små delar som har olika uppgifter, ungefär som kroppens organ.",
+   "Celler hos växter har något som celler hos djur saknar: en cellvägg. Det är ett fast lager runt cellen. I mikroskopet ser cellerna i en lök därför ut som små rum med väggar. Cellväggen gör att växter kan stå raka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad såg Leo när han tittade på löken?",
+    "promptSv": "Vad lägger man det man vill titta på i mikroskopet på?",
     "options": [
-     "Många små rutor",
-     "Små gröna prickar",
-     "Ett litet djur som ändrade form",
-     "Bara vatten"
+     "En amöba",
+     "Ett objektglas",
+     "En cellvägg",
+     "En organell"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I mikroskopet ser han många små rutor bredvid varandra.",
-    "explanationJa": "たくさんの{小|ちい}さな{四角|しかく}が{見|み}えました。"
+    "correctIndex": 1,
+    "explanationSv": "För att titta på celler lägger man något tunt på ett objektglas.",
+    "explanationJa": "{細胞|さいぼう}を{見|み}るには、{薄|うす}いものをスライドガラスにのせます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad finns runt varje växtcell?",
-    "options": [
-     "En cellvägg",
-     "En vakuol",
-     "En kloroplast",
-     "En droppe vatten"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Runt varje cell finns en cellvägg som gör cellen fast.",
-    "explanationJa": "{細胞壁|さいぼうへき}があります。"
+    "statementSv": "En amöba har en fast form.",
+    "correct": false,
+    "explanationSv": "Den har ingen fast form, utan ändrar form hela tiden när den rör sig.",
+    "explanationJa": "アメーバには{決|き}まった{形|かたち}がなく、{動|うご}くときにいつも{形|かたち}を{変|か}えます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är en organell?",
+    "focus": "inference",
+    "promptSv": "Vilken av de här cellerna har en cellvägg?",
     "options": [
-     "En liten del i cellen med en egen uppgift",
-     "En grupp av likadana celler",
-     "En sorts mikroskop",
-     "Ett litet djur i vatten"
+     "En cell i en människas hud",
+     "En cell i en hund",
+     "En amöba",
+     "En cell i en lök"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Kloroplasten och vakuolen är organeller, små delar som har olika uppgifter i cellen.",
-    "explanationJa": "{細胞|さいぼう}の{中|なか}で{決|き}まった{働|はたら}きをする{小|ちい}さな{部分|ぶぶん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Celler hos växter har något som celler hos djur saknar: en cellvägg.",
+    "explanationJa": "{植物|しょくぶつ}の{細胞|さいぼう}には{細胞壁|さいぼうへき}がありますが、{動物|どうぶつ}の{細胞|さいぼう}にはありません。タマネギは{植物|しょくぶつ}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Människans celler har en cellvägg.",
-    "correct": false,
-    "explanationSv": "Våra celler är djurceller, och de har ingen cellvägg.",
-    "explanationJa": "{人間|にんげん}の{細胞|さいぼう}は{動物細胞|どうぶつさいぼう}で、{細胞壁|さいぼうへき}はありません。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”En bakterie består bara av en cell. Den är …”",
+    "options": [
+     "flercellig",
+     "encellig",
+     "fast",
+     "flytande"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Många av dem är encelliga.",
+    "explanationJa": "{一|ひと}つの{細胞|さいぼう}だけでできている{生物|せいぶつ}は「encellig（{単細胞|たんさいぼう}の）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Amöban består av bara en cell.",
-    "correct": true,
-    "explanationSv": "Det är en amöba, och den är encellig.",
-    "explanationJa": "アメーバは{単細胞|たんさいぼう}の{生物|せいぶつ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Växtceller har cellvägg av cellulosa, kloroplaster och ofta en stor vakuol. Djurceller har varken cellvägg eller kloroplaster.",
-    "source": "Nationalencyklopedin, uppslagen ”cell” och ”växtcell”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Amöbor är encelliga organismer som ändrar form när de rör sig och tar sin mat genom att omsluta den.",
-    "source": "Nationalencyklopedin, uppslaget ”amöbor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Människokroppen består enligt uppskattningar av ungefär 30–40 biljoner (tusentals miljarder) celler.",
-    "source": "Bianconi m.fl., Annals of Human Biology 2013; Sender, Fuchs och Milo, PLOS Biology 2016",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Man kan se de flesta celler med bara ögonen.",
+    "correct": false,
+    "explanationSv": "De flesta celler är mikroskopiska.",
+    "explanationJa": "ほとんどの{細胞|さいぼう}は{顕微鏡|けんびきょう}でしか{見|み}えないほど{小|ちい}さいので、{目|め}だけでは{見|み}えません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om celler och om att titta i mikroskop.",
+  "scenarioSv": "Ni pratar om celler och om vad man kan se i ett mikroskop.",
   "discussionPoints": [
-   "Har du någon gång tittat i ett mikroskop? Vad såg du?",
-   "Vad är skillnaden mellan en växtcell och en djurcell?",
-   "Vilka vävnader finns i din kropp?",
-   "Vad tror du att en encellig organism behöver för att leva?"
+   "Har du tittat i ett mikroskop någon gång? Vad såg du?",
+   "Vad skulle du vilja titta på i ett mikroskop?",
+   "Varför tror du att växter behöver en cellvägg, men inte djur?",
+   "Vilka encelliga organismer känner du till?"
   ]
  },
  "standard": 2
