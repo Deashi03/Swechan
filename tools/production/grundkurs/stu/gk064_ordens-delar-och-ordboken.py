@@ -13,8 +13,8 @@ fix('s.bindestreck.1',
  defSv='Ett kort streck mellan två delar av ett ord, till exempel i 50-tal och 1900-talet.',
  defJa='{言葉|ことば}の{二|ふた}つの{部分|ぶぶん}の{間|あいだ}に{入|い}れる{短|みじか}い{線|せん}。たとえば「50-tal（50{年代|ねんだい}）」や「1900-talet（1900{年代|ねんだい}）」。',
  examples=[{'sv': 'Man skriver 50-tal med bindestreck.', 'ja': '「50-tal（50{年代|ねんだい}）」はハイフンをつけて{書|か}きます。'}],
- explanation={'sv': 'Bindestreck använder man bland annat när en del av ordet är en bokstav, en förkortning eller en siffra, som i 50-tal och 1900-talet. Andra sammansättningar skriver man utan bindestreck.',
-              'ja': 'ハイフンは、50-tal（50{年代|ねんだい}）や 1900-talet（1900{年代|ねんだい}）のように、{言葉|ことば}の{一部|いちぶ}が{文字|もじ}、{略語|りゃくご}、{数字|すうじ}のときなどに{使|つか}います。ほかの{複合語|ふくごうご}はハイフンなしで{書|か}きます。'})
+ explanation={'sv': 'Bindestreck använder man bland annat när en del av ordet är en förkortning eller en siffra, som i 50-tal och 1900-talet. Andra sammansättningar skriver man utan bindestreck.',
+              'ja': 'ハイフンは、50-tal（50{年代|ねんだい}）や 1900-talet（1900{年代|ねんだい}）のように、{言葉|ことば}の{一部|いちぶ}が{略語|りゃくご}や{数字|すうじ}のときなどに{使|つか}います。ほかの{複合語|ふくごうご}はハイフンなしで{書|か}きます。'})
 fix('s.prefix.1',
  examples=[{'sv': 'Prefixet o- ger ordet motsatt betydelse: vanlig och ovanlig.', 'ja': '{接頭辞|せっとうじ}「o-」は、{言葉|ことば}に{反対|はんたい}の{意味|いみ}を{与|あた}えます：vanlig（ふつうの）と ovanlig（{珍|めずら}しい）。'}],
  explanation={'sv': 'Ett vanligt svenskt prefix är o-, som i ofarlig och ovanlig. Prefixet o- fungerar ungefär som ett japanskt tecken som betyder ”inte”.',
