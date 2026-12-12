@@ -1,18 +1,18 @@
 {
  "id": "m.kandidat-och-masterexamen",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Kandidat- och masterexamen",
- "titleJa": "{学士号|がくしごう}と{修士号|しゅうしごう}",
- "descriptionSv": "Du lär dig hur högre utbildning i Sverige är indelad i nivåer och vilka examina man kan ta, från kandidatexamen till doktorsexamen, så att du kan jämföra med utbildning i Japan och planera dina egna studier.",
- "descriptionJa": "スウェーデンの{高等教育|こうとうきょういく}がどのようなレベルに{分|わ}かれ、{学士号|がくしごう}から{博士号|はくしごう}までどんな{学位|がくい}が{取|と}れるかを{学|まな}びます。{日本|にほん}の{教育|きょういく}と{比|くら}べたり、{自分|じぶん}の{進路|しんろ}を{考|かんが}えたりできるようになります。",
+ "updatedAt": "2026-12-12",
+ "titleSv": "Betyg, omtentor och examen",
+ "titleJa": "{成績|せいせき}、{再試験|さいしけん}と{学位|がくい}",
+ "descriptionSv": "Lär dig hur studenterna bedöms på en kurs, vilka betyg som finns, vad man gör om man inte klarar en tenta och vad det betyder att ta examen.",
+ "descriptionJa": "{科目|かもく}で{学生|がくせい}がどのように{評価|ひょうか}されるか、どんな{成績|せいせき}があるか、{試験|しけん}に{落|お}ちたらどうするか、そして{卒業|そつぎょう}するとはどういうことかを{学|まな}びます。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
   "universitet",
   "examen"
  ],
- "level": "B2",
+ "level": "B1",
  "prerequisites": [
   "m.tentamen-och-examination"
  ],
@@ -61,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vilken examen ska jag ta?",
+  "titleSv": "Från tenta till examen",
   "paragraphs": [
-   "Emil är 22 år och läser på universitetet i Lund. Han går ett treårigt program på grundnivå med statsvetenskap som huvudområde. I juni ska han ta examen. Då får han en kandidatexamen.",
-   "Emil vet inte vad han ska göra sedan. Ska han börja jobba eller studera vidare? Hans syster Ida är redan utexaminerad. Hon gick en treårig utbildning till sjuksköterska, och det är en yrkesexamen. Hon fick jobb direkt.",
-   "Emils lärare tycker att han ska söka till ett masterprogram på avancerad nivå. En masterexamen tar två år. Det finns också en magisterexamen som bara tar ett år, men den är mindre vanlig i hans ämne. Programmet som Emil tittar på har en inriktning mot internationell politik och undervisas på engelska.",
-   "Kanske vill Emil forska en dag. Då måste han fortsätta till forskarnivå och ta en doktorsexamen. Det tar minst fyra år till. – Ta ett steg i taget, säger Ida.",
-   "I juni hämtar Emil sitt examensbevis. Han har bestämt sig för att jobba ett år först och sedan söka till masterprogrammet. Mamma och pappa kommer till Lund och bjuder på middag."
+   "På många svenska universitet skriver man inte sitt namn på tentan. I stället får man en anonymkod, en kod med siffror och bokstäver. Då vet läraren inte vem som har skrivit svaren, och alla bedöms på samma sätt.",
+   "Alla kurser har inte en tenta. Ibland består examinationen av inlämningsuppgifter, som man gör hemma och lämnar in före ett visst datum. På andra kurser har man ett muntligt prov, där man svarar genom att prata med läraren.",
+   "Många kurser har tre betyg. Den som inte har klarat kursen är underkänd. Den som har klarat det som behövs är godkänd. Den som kan ännu mer blir väl godkänd, och det är det högsta betyget.",
+   "Om man blir underkänd på en tenta kan man skriva en omtenta några veckor senare. Om det bara fattas lite i en inlämningsuppgift får man ibland komplettera den, alltså lägga till det som saknas.",
+   "När man har klarat alla kurser i en utbildning kan man ta examen. En examen är alltså inte ett prov, utan det man får när utbildningen är klar. Med en examen kan man söka jobb, till exempel som lärare eller sjuksköterska."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken examen får Emil i juni?",
+    "promptSv": "Varför skriver man en anonymkod på tentan?",
     "options": [
-     "En masterexamen",
-     "En kandidatexamen",
-     "En doktorsexamen",
-     "En yrkesexamen"
+     "Så att tentan går fortare",
+     "Så att läraren inte vet vem som har skrivit svaren",
+     "Så att man kan skriva en omtenta",
+     "Så att man får väl godkänt"
     ],
     "correctIndex": 1,
-    "explanationSv": "Då får han en kandidatexamen.",
-    "explanationJa": "{学士号|がくしごう}をもらいます。"
+    "explanationSv": "Då vet läraren inte vem som har skrivit svaren, och alla bedöms på samma sätt.",
+    "explanationJa": "{先生|せんせい}が{誰|だれ}の{答案|とうあん}か{知|し}らずに、{全員|ぜんいん}を{同|おな}じように{評価|ひょうか}するためです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför har Ida en yrkesexamen?",
-    "options": [
-     "Hon har studerat till sjuksköterska",
-     "Hon har läst statsvetenskap",
-     "Hon har en doktorsexamen",
-     "Hon har läst ett masterprogram"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Hon gick en treårig utbildning till sjuksköterska, och det är en yrkesexamen.",
-    "explanationJa": "{看護師|かんごし}になるための{課程|かてい}を{終|お}えたからです。"
+    "statementSv": "En examen är ett prov i slutet av en kurs.",
+    "correct": false,
+    "explanationSv": "En examen är alltså inte ett prov, utan det man får när utbildningen är klar.",
+    "explanationJa": "「examen」は{試験|しけん}ではなく、{教育|きょういく}を{終|お}えたときにもらう{学位|がくい}や{資格|しかく}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur lång tid tar en magisterexamen?",
+    "promptSv": "Vilket betyg är högst?",
     "options": [
-     "Ett år",
-     "Två år",
-     "Tre år",
-     "Fyra år"
+     "Godkänd",
+     "Underkänd",
+     "Omtenta",
+     "Väl godkänd"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det finns också en magisterexamen som bara tar ett år …",
-    "explanationJa": "1{年|ねん}だけです。"
+    "correctIndex": 3,
+    "explanationSv": "Den som kan ännu mer blir väl godkänd, och det är det högsta betyget.",
+    "explanationJa": "いちばん{上|うえ}の{成績|せいせき}は「väl godkänd（{優|ゆう}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Masterprogrammet som Emil tittar på undervisas på engelska.",
-    "correct": true,
-    "explanationSv": "… och undervisas på engelska.",
-    "explanationJa": "{英語|えいご}で{行|おこな}われます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Emil börjar på masterprogrammet direkt efter sommaren.",
-    "correct": false,
-    "explanationSv": "Han har bestämt sig för att jobba ett år först …",
-    "explanationJa": "まず1{年|ねん}{働|はたら}くことにしました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kandidatexamen omfattar 180 högskolepoäng med minst 90 högskolepoäng fördjupning i huvudområdet; magisterexamen 60, masterexamen 120 och doktorsexamen 240 högskolepoäng.",
-    "source": "Högskoleförordningen (1993:100) bilaga 2, examensordningen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "Den som blir underkänd en gång kan ändå klara kursen.",
+    "correct": true,
+    "explanationSv": "Om man blir underkänd på en tenta kan man skriva en omtenta några veckor senare.",
+    "explanationJa": "{再試験|さいしけん}があるので、{一度|いちど}{不合格|ふごうかく}になっても{合格|ごうかく}できます。"
    },
    {
-    "text": "Högskoleutbildning ges på grundnivå, avancerad nivå och forskarnivå.",
-    "source": "Högskolelagen (1992:1434) 1 kap. 7 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Studenter som inte är medborgare i ett land inom EES eller i Schweiz betalar i regel anmälningsavgift och studieavgift.",
-    "source": "Förordning (2010:543) om anmälningsavgift och studieavgift vid universitet och högskolor",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Det fattas en sida i din text. Du måste … den.”",
+    "options": [
+     "tentera",
+     "examinera",
+     "komplettera",
+     "redovisa"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om det bara fattas lite i en inlämningsuppgift får man ibland komplettera den, alltså lägga till det som saknas.",
+    "explanationJa": "{足|た}りない{部分|ぶぶん}を{加|くわ}えることを「komplettera」と{言|い}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om olika examina och om vad man kan göra efter universitetet.",
+  "scenarioSv": "Ni pratar om betyg och om att ta examen.",
   "discussionPoints": [
-   "Vad är skillnaden mellan en kandidatexamen och en masterexamen?",
-   "Är det bättre att ta en yrkesexamen eller en generell examen? Varför?",
-   "Skulle du vilja studera vidare på avancerad nivå?",
-   "Hur ser systemet med examina ut i Japan?"
+   "Vad tycker du om att skriva en anonymkod i stället för sitt namn?",
+   "Vill du hellre ha en muntlig tenta eller en inlämningsuppgift? Varför?",
+   "Är det bra att man kan skriva en omtenta? Varför eller varför inte?",
+   "Vilken examen skulle du vilja ta i Sverige?"
   ]
  },
  "standard": 2
