@@ -4,14 +4,14 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Källa och avsändare",
  "titleJa": "{情報源|じょうほうげん}と{発信者|はっしんしゃ}",
- "descriptionSv": "Lär dig fråga vem som står bakom en text och varför, och hur du bedömer om en källa är trovärdig eller vill påverka dig.",
- "descriptionJa": "{文章|ぶんしょう}の{背後|はいご}にだれがいて、なぜ{書|か}いたのかを{問|と}う{方法|ほうほう}と、{情報源|じょうほうげん}が{信頼|しんらい}できるのか、それとも{読|よ}む{人|ひと}に{影響|えいきょう}を{与|あた}えようとしているのかを{判断|はんだん}する{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig fråga vem som står bakom en text och varför, och skilja mellan källor från tiden då något hände och källor som skrevs senare.",
+ "descriptionJa": "{文章|ぶんしょう}を{作|つく}ったのは{誰|だれ}で、なぜ{作|つく}ったのかを{問|と}い、{出来事|できごと}の{当時|とうじ}の{資料|しりょう}と{後|あと}で{書|か}かれた{資料|しりょう}を{区別|くべつ}できるようになります。",
  "categoryId": "R03-A06-T02",
  "tags": [
   "medier",
   "källkritik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.lokala-och-internationella-nyheter"
  ],
@@ -62,93 +62,85 @@
  "reading": {
   "titleSv": "Vem står bakom texten?",
   "paragraphs": [
-   "Aiko hittade en text på nätet om en ny dryck. Enligt texten blir man friskare och minns bättre om man dricker den varje dag. Hon ville köpa drycken, men först frågade hon sin lärare Lars vad han tyckte.",
-   "– Det första vi gör är källkritik, sa Lars. Vilken är källan, och vem är avsändaren? Man måste veta vem som står bakom en text och vilket syfte den har. Vill avsändaren berätta fakta, eller vill hen sälja något?",
-   "De läste sidan noga. Där fanns inga kontaktuppgifter, och texten var anonym. Längst ner fanns en länk till en butik som säljer drycken. – Texten har nog ett dolt syfte, sa Lars. Företaget har ett egenintresse av att du köper drycken. Då kan avsändaren vara partisk.",
-   "– Men det står att en expert har testat drycken, sa Aiko. – Vad heter experten, och var arbetar hen? frågade Lars. Det stod inte. Lars förklarade att en oberoende expert är mer trovärdig än en som får betalt av företaget.",
-   "Sedan läste de på Livsmedelsverkets webbplats. En myndighet är ofta en tillförlitlig källa. De läste också vad en intresseorganisation för konsumenter skrev, och vad en privatperson skrev på sin egen sida. – Fråga alltid vem som säger något, och varför, sa Lars. Aiko köpte inte drycken."
+   "Sara skriver en uppsats om en gammal fabrik i sin stad. Hon hittar en sida på nätet med mycket fakta. Men vem står bakom sidan? Hon letar efter kontaktuppgifter, men det finns inga namn, ingen adress och inget telefonnummer. Det gör henne osäker.",
+   "En annan sida är gjord av ett företag som vill bygga bostäder där fabriken låg. Texten ser ut att bara ge fakta, men den har ett dolt syfte. Företaget har ett egenintresse av att folk tycker att fabriken var ful och farlig. Texten är alltså partisk.",
+   "Sara går till stadens museum. Där finns primärkällor: brev, foton och protokoll från tiden då fabriken fanns. De är samtida med det som hände, och de har god tidsnärhet.",
+   "Hon läser också en bok om stadens historia. Den är en sekundärkälla, eftersom författaren inte var med själv. Boken ger en bra bild av hela historien, men Sara kontrollerar vilka källor den bygger på.",
+   "Till sist hittar hon en rapport från en myndighet om hur fabriken påverkade naturen. Myndigheten har inget att vinna på frågan, så Sara tycker att rapporten är en bra källa."
   ],
   "questions": [
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad stod det i texten om drycken?",
-    "options": [
-     "Att man blir friskare och minns bättre",
-     "Att den är billig",
-     "Att den smakar gott",
-     "Att den kommer från Sverige"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Enligt texten blir man friskare och minns bättre om man dricker den varje dag.",
-    "explanationJa": "{健康|けんこう}になり、{記憶力|きおくりょく}がよくなると{書|か}いてありました。"
+    "statementSv": "Sidan på nätet hade både namn och telefonnummer.",
+    "correct": false,
+    "explanationSv": "Hon letar efter kontaktuppgifter, men det finns inga namn, ingen adress och inget telefonnummer.",
+    "explanationJa": "そのサイトには{名前|なまえ}も{住所|じゅうしょ}も{電話番号|でんわばんごう}もありませんでした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad saknades på sidan?",
+    "focus": "usage",
+    "promptSv": "Varför är företagets text partisk?",
     "options": [
-     "Kontaktuppgifter",
-     "En länk till en butik",
-     "En text om drycken",
-     "Ett namn på drycken"
+     "Företaget vinner själv på vad folk tycker",
+     "Den skrevs för länge sedan",
+     "Den har inga bilder",
+     "Den är för kort"
     ],
     "correctIndex": 0,
-    "explanationSv": "Där fanns inga kontaktuppgifter, och texten var anonym.",
-    "explanationJa": "{連絡先|れんらくさき}がありませんでした。"
+    "explanationSv": "Företaget har ett egenintresse av att folk tycker att fabriken var ful och farlig.",
+    "explanationJa": "{人々|ひとびと}が{工場|こうじょう}を{醜|みにく}くて{危険|きけん}だったと{思|おも}えば、{会社|かいしゃ}の{得|とく}になるからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan avsändaren vara partisk, enligt Lars?",
+    "focus": "detail",
+    "promptSv": "Vilka primärkällor hittar Sara på museet?",
     "options": [
-     "Texten är för lång",
-     "Företaget vill att man köper drycken",
-     "Experten är för ung",
-     "Sidan är på engelska"
+     "Böcker om stadens historia",
+     "Sidor på nätet",
+     "Brev, foton och protokoll",
+     "Texter från företaget"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Företaget har ett egenintresse av att du köper drycken.",
-    "explanationJa": "{会社|かいしゃ}は、{飲|の}み{物|もの}が{売|う}れると{得|とく}をするからです。"
+    "correctIndex": 2,
+    "explanationSv": "Där finns primärkällor: brev, foton och protokoll från tiden då fabriken fanns.",
+    "explanationJa": "{工場|こうじょう}があった{時代|じだい}の{手紙|てがみ}、{写真|しゃしん}、{議事録|ぎじろく}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lars menar att en oberoende expert är mer trovärdig än en som får betalt av företaget.",
+    "focus": "usage",
+    "statementSv": "Boken om stadens historia är en sekundärkälla.",
     "correct": true,
-    "explanationSv": "Lars förklarade att en oberoende expert är mer trovärdig än en som får betalt av företaget.",
-    "explanationJa": "そのとおりです。"
+    "explanationSv": "Den är en sekundärkälla, eftersom författaren inte var med själv.",
+    "explanationJa": "{著者|ちょしゃ}は{自分|じぶん}でその{場|ば}にいたわけではないので、{二次資料|にじしりょう}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko köpte drycken till slut.",
-    "correct": false,
-    "explanationSv": "Aiko köpte inte drycken.",
-    "explanationJa": "アイコは{飲|の}み{物|もの}を{買|か}いませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Livsmedelsverket är den svenska myndighet som arbetar med frågor om mat och dryck.",
-    "source": "Livsmedelsverket (livsmedelsverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför litar Sara på myndighetens rapport?",
+    "options": [
+     "Rapporten är gammal",
+     "Myndigheten har inget att vinna på frågan",
+     "Rapporten är kort",
+     "Hon känner någon på myndigheten"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Myndigheten har inget att vinna på frågan, så Sara tycker att rapporten är en bra källa.",
+    "explanationJa": "その{行政機関|ぎょうせいきかん}はこの{問題|もんだい}で{得|とく}をすることがないので、サラはよい{情報源|じょうほうげん}だと{考|かんが}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man tar reda på vem som står bakom en text.",
+  "scenarioSv": "Ni pratar om hur man bedömer en källa.",
   "discussionPoints": [
-   "Vilka källor brukar du lita på?",
-   "Hur tar du reda på vem som är avsändaren på en webbplats?",
-   "Har du läst en text som hade ett dolt syfte?",
-   "Är en myndighet alltid en trovärdig källa?"
+   "Hur tar du reda på vem som står bakom en sida på nätet?",
+   "Ge ett exempel på en text som kan ha ett dolt syfte.",
+   "Varför är primärkällor viktiga i historia?",
+   "Kan en källa vara partisk och ändå vara användbar? Hur?"
   ]
  },
  "standard": 2
