@@ -311,6 +311,7 @@ const GROUPS: Record<string, () => Promise<Motifs>> = {
   'manh.': () => import('./manualHistory1').then((m) => m.MANUAL_HISTORY1_MOTIFS),
   'manr.': () => import('./manualPoliticsReligion').then((m) => m.MANUAL_POLITICS_RELIGION_MOTIFS),
   'sv1.': () => import('./studiesvenska1').then((m) => m.STUDIESVENSKA1),
+  'sv2.': () => import('./studiesvenska2').then((m) => m.STUDIESVENSKA2),
 };
 const loaded: Motifs = {};
 const pending = new Map<string, Promise<void>>();
