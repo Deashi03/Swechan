@@ -14,6 +14,7 @@ import { segmentText } from '../../dictionary/segmentText';
 import { emit } from '../../feedback/events';
 import { completeStep, getModuleProgress, saveReadState } from '../../modules/moduleService';
 import { saveTextEntries } from '../../daily/textReview';
+import { isNewInText, newWordContext, type NewWordContext } from '../../content/newWords';
 import { navigate } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { useSettings } from '../app/hooks';
@@ -91,6 +92,10 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
   const targetEntries = useMemo(() => new Set(m.words.map((w) => repo.getLex(w.senseId)?.entry.id)), [m, repo]);
   const senseFor = (entryId: string) => m.words.find((w) => repo.getLex(w.senseId)?.entry.id === entryId)?.senseId;
   const paragraphs = useMemo(() => m.reading.paragraphs.map((p) => segmentText(p, getDictionaryIndex())), [m]);
+  // 1.7 (etapp 4): words the learner has not learned yet get a dashed underline.
+  const [ctx, setCtx] = useState<NewWordContext | null>(null);
+  useEffect(() => { let alive = true; newWordContext(moduleId).then((c) => alive && setCtx(c), () => {}); return () => { alive = false; }; }, [moduleId]);
+  const anyNew = useMemo(() => !!ctx && paragraphs.some((spans) => spans.some((s) => s.isWord && isNewInText(s.entryIds, ctx, repo))), [ctx, paragraphs, repo]);
 
   const toggleSpeech = () => {
     const sp = getSpeech();
@@ -110,7 +115,7 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
         )}
       </div>
       {voice === false && <p className="xsmall faint">Uppläsning är inte tillgänglig: ingen svensk röst hittades på enheten. (På iPhone: Inställningar → Hjälpmedel → Uppläst innehåll → Röster → Svenska.)</p>}
-      <p className="small muted">{intro ?? 'Tryck på ett ord för att slå upp det. Understrukna ord är modulens målord.'}</p>
+      <p className="small muted">{intro ?? 'Tryck på ett ord för att slå upp det. Understrukna ord är modulens målord.'}{anyNew && <> <span className="new-word-key">Streckade ord</span> har du inte lärt dig än.</>}</p>
       <div className="card reading" lang="sv">
         {paragraphs.map((spans, pi) => (
           <p key={pi}>
@@ -120,10 +125,11 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
               const entryId = s.entryIds[0];
               const isTarget = !!entryId && targetEntries.has(entryId);
               const isHard = !!entryId && !!hardEntryIds?.has(entryId);
+              const isNewWord = !isTarget && !!ctx && s.isWord && isNewInText(s.entryIds, ctx, repo);
               return (
                 <button
                   key={si}
-                  className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${active === key ? 'active' : ''}`}
+                  className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${isNewWord ? 'new-word' : ''} ${active === key ? 'active' : ''}`}
                   onClick={() => {
                     setActive(key);
                     if (entryId) dict.open({ entryId, senseId: isTarget ? senseFor(entryId) : undefined });

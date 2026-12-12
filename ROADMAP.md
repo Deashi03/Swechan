@@ -254,8 +254,11 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.6 – Två system, högst tio nya ord om dagen och textrepetitionen (klar)
 - Etapp 1–3 i `docs/TRACKS_PLAN.md`: Vardagssvenska och Universitetsord varannan dag, dagsdelar med högst tio nya ord, modulen klar efter texten, samtalet frivilligt, taket 250, och en tidigare text med tre frågor efter ordrepetitionen.
 
-## Nästa: två system, etapp 4–10 (`docs/TRACKS_PLAN.md`)
-- Stigen med två sidor, Studiesvenska, Grundkursen i Universitetsord (omskrivna texter), Vardag 1, kurser och inriktning, blandmoduler och resten av kurserna.
+## v1.7 – Stigen med två sidor (klar)
+- Etapp 4 i `docs/TRACKS_PLAN.md`: startsidan som en stig med Vardagssvenska till vänster och Universitetsord till höger, modulens ark med förhandsord och Min kö, och streckade ord som ännu inte är inlärda i texterna.
+
+## Nästa: två system, etapp 5–10 (`docs/TRACKS_PLAN.md`)
+- Studiesvenska, Grundkursen i Universitetsord (omskrivna texter), Vardag 1, kurser och inriktning, blandmoduler och resten av kurserna.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).

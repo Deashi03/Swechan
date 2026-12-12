@@ -271,6 +271,17 @@ try {
   assert(await visible(page.getByText('Inga tidigare ord ännu')), 'day 1: no review material → review counts as done');
   assert(await visible(page.getByLabel(/Streak: 0 dagar/)), 'streak starts at 0');
   await shot('02-home-day1');
+  // 1.7 (etapp 4): the path with two sides – the recommended module, and a coming module's sheet
+  {
+    const pathRegion = page.getByRole('region', { name: 'Stigen' });
+    assert(await visible(pathRegion.getByRole('button', { name: /Vardagssvenska, rekommenderad i dag$/ })), 'the path shows the recommended module in Vardagssvenska');
+    await pathRegion.getByRole('button', { name: /Universitetsord, om \d+ dagar$/ }).first().click();
+    const sheet = page.getByRole('dialog');
+    assert(await visible(sheet.getByText('Förhandsord')), 'a coming module opens its sheet with fore-words');
+    assert(await visible(sheet.getByRole('button', { name: 'Lägg i Min kö' })), 'the sheet offers Min kö');
+    await shot('02b-module-sheet');
+    await sheet.getByRole('button', { name: 'Stäng' }).click();
+  }
 
   // 5–15: day 1 – the first part of module A (1.6: at most ten new words a day) --------------------
   await click('Starta dagens modul');
@@ -305,7 +316,8 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.getByText('Universitetsord', { exact: true })), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.locator('.today-rows').getByText(/^Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, rekommenderad i dag$/ })), 'day 3: the path has moved to the other side');
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
   await click('Till startsidan');

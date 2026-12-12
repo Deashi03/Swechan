@@ -17,7 +17,7 @@ Produktägaren godkände planen 12 december 2026 ("Ämnesspår för modulerna �
 | 1. Två system och ordningen | Inställningsfilen `src/content/data/tracks/systems.json`, ordningsskriptet `npm run tracks:order` (varannan dag, ämnenas trappor), måttet för okända ordformer längs vägen (`quality/track-path.json`, kontrolleras i CI), arbetslistan `quality/backlog/forhandsord.json`, rekommenderad modul längs vägen, system och spår på startsidan och modulsidan | 1.6 |
 | 2. Tio ord och två steg | Högst tio nya ord om dagen i moduler som inte är omskurna (dagsdelar), dagens ord in i repetitionen samma dag, modulen klar efter texten, samtalet som frivillig länk, taket 250 | 1.6 |
 | 3. Textrepetitionen | Urvalet med vikter i `textReviewConfig`, steget efter ordrepetitionen, markering av svåra ord, ny lagring (Dexie 4), tester | 1.6 |
-| 4. Stigen med två sidor | Ny startsida med stig, modulens ark, ord som saknas markeras i texten | – |
+| 4. Stigen med två sidor | Startsidan är en stig med Vardagssvenska till vänster och Universitetsord till höger (`ui/home/PathView.tsx`, utsnittet i `modules/pathWindow.ts`), systemens framsteg överst, dagens pass med knappen till den rekommenderade modulen och "I morgon". En kommande modul öppnar sitt ark med nivå, nya ord, när den nås, förhandsord, "Gör den här nu" och "Lägg i Min kö". Ord i texterna som ännu inte är inlärda är streckade (`content/newWords.ts`) | 1.7 |
 | 5. Studiesvenska | Ny katalogversion och 28 moduler byggda på Akademisk ordlista | – |
 | 6. Grundkursen i Universitetsord | 246 tiomoduler med titlar, omskrivna förklaringar och egna texter; omsorgspasset | – |
 | 7. Vardag 1 | 209 tiomoduler med texter; Kompissvenska och Småord & sambandsord | – |
