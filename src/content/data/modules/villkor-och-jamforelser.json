@@ -2,17 +2,17 @@
  "id": "m.villkor-och-jamforelser",
  "contentVersion": 10,
  "updatedAt": "2026-12-12",
- "titleSv": "Villkor och jämförelser",
- "titleJa": "{条件|じょうけん}と{比較|ひかく}",
- "descriptionSv": "Hur man talar om de beslut som ett program fattar: hur datorn jämför två värden, vad som händer när ett villkor är sant eller falskt och hur man förklarar logiken bakom en app.",
- "descriptionJa": "プログラムが{行|おこな}う{判断|はんだん}について{話|はな}す{方法|ほうほう}を{学|まな}びます。コンピューターが{二|ふた}つの{値|あたい}をどのように{比|くら}べるか、{条件|じょうけん}が{真|しん}または{偽|ぎ}のときに{何|なに}が{起|お}こるか、そしてアプリの{背後|はいご}にある{論理|ろんり}をどう{説明|せつめい}するかを{学|まな}びます。",
+ "titleSv": "Datatyper och villkor i koden",
+ "titleJa": "コードのデータ{型|がた}と{条件|じょうけん}",
+ "descriptionSv": "Lär dig förklara vilka sorters värden datorn arbetar med, hur koden väljer mellan två vägar och varför programmerare bygger på färdig kod.",
+ "descriptionJa": "コンピューターが{扱|あつか}う{値|あたい}の{種類|しゅるい}、コードが{二|ふた}つの{道|みち}からどう{選|えら}ぶか、そしてプログラマーがなぜ{出来上|できあ}がったコードの{上|うえ}に{作|つく}るのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
   "teknik",
-  "logik"
+  "datorer"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.variabler-och-datatyper"
  ],
@@ -61,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vem får komma in?",
+  "titleSv": "Vad datorn vet om ett värde",
   "paragraphs": [
-   "Den andra veckan på kursen ska Kenji och de andra skriva en app för en bio. Appen ska kontrollera om en person får se en film som är förbjuden för barn under 15 år.",
-   "– Här behöver vi ett villkor, säger Sara. Vi skriver en villkorssats: om åldern är större än eller lika med 15, visar appen biljetten. Annars visar den ett meddelande. Villkoret är uppfyllt om personen är 15 år eller äldre.",
-   "Datorn gör en jämförelse mellan två värden, och svaret är alltid sant eller falskt. – Det kallas sanningsvärde, säger Sara. Om villkoret är falskt, visar programmet ingen biljett.",
-   "Kenjis kompis Omar testar appen. Han skriver in åldern 14, och appen säger nej. – Det stämmer, säger Kenji. 14 är mindre än 15. Sedan skriver Omar 15. – I så fall borde den säga ja, säger Omar. Men appen säger nej igen!",
-   "Kenji jämför koden med uppgiften. Han har skrivit ”större än 15” i stället för ”större än eller lika med 15”. – Det är ett vanligt fel, säger Sara. Datorn är helt logisk, den gör precis det som står i koden. Kenji ändrar koden, och nu fungerar appen."
+   "I koden har varje värde en datatyp. Datatypen säger vilken sorts värde det är och vad datorn kan göra med det. Talet 42 är ett heltal. Talet 3,5 är ett decimaltal, eftersom det har siffror efter kommat. I de flesta programmeringsspråk skriver man 3.5 med en prick i stället för ett komma.",
+   "Text kallas en sträng. En sträng är en rad av tecken: bokstäver, siffror, mellanslag och andra tecken. Namnet Kenji är en sträng med fem tecken. Även siffror kan vara en sträng, och då kan datorn inte räkna med dem.",
+   "En variabel kan ändras, men ibland behöver man ett värde som aldrig ändras. Det kallas en konstant. Antalet dagar i en vecka är ett bra exempel: det är alltid sju. Datorn lagrar både variabler och konstanter i sitt minne medan koden körs.",
+   "Koden måste ofta välja vad den ska göra. Då använder man en villkorssats. Den kontrollerar ett villkor, till exempel om en person är minst 18 år. Om villkoret är uppfyllt gör datorn en sak. Annars gör den något annat.",
+   "Få programmerare skriver all kod själva. Ofta bygger de en app eller en webbplats på ett ramverk. Ett ramverk är färdig kod som ger delar och regler, så att man inte behöver börja från början. Man sparar tid, men man måste följa ramverkets sätt att arbeta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska appen kontrollera?",
+    "promptSv": "Hur skriver man 3,5 i de flesta programmeringsspråk?",
     "options": [
-     "Om en person har betalat",
-     "Om en person är gammal nog att se filmen",
-     "Hur många som sitter på bion",
-     "Vilken film som är bäst"
+     "Med ett komma",
+     "Som en sträng",
+     "Som ett heltal",
+     "Med en prick"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Appen ska kontrollera om en person får se en film som är förbjuden för barn under 15 år.",
-    "explanationJa": "15{歳|さい}{未満|みまん}は{見|み}られない{映画|えいが}を、その{人|ひと}が{見|み}てもよいかどうかです。"
+    "correctIndex": 3,
+    "explanationSv": "I de flesta programmeringsspråk skriver man 3.5 med en prick i stället för ett komma.",
+    "explanationJa": "ほとんどのプログラミング{言語|げんご}では、コンマの{代|か}わりに{点|てん}を{使|つか}って3.5と{書|か}きます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör appen om villkoret inte är uppfyllt?",
-    "options": [
-     "Den visar biljetten",
-     "Den stänger av sig",
-     "Den visar ett meddelande",
-     "Den frågar om åldern en gång till"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Annars visar den ett meddelande.",
-    "explanationJa": "{条件|じょうけん}が{満|み}たされない{場合|ばあい}は、メッセージを{表示|ひょうじ}します。"
+    "statementSv": "Namnet Kenji är en sträng med fem tecken.",
+    "correct": true,
+    "explanationSv": "Namnet Kenji är en sträng med fem tecken.",
+    "explanationJa": "「Kenji」という{名前|なまえ}は5{文字|もじ}の{文字列|もじれつ}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför säger appen nej när Omar skriver 15?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Antalet dagar i en vecka ändras aldrig. Det är en …”",
     "options": [
-     "Kenji har skrivit fel villkor i koden",
-     "Omar är för ung",
-     "Datorn är trasig",
-     "Sara har ändrat koden"
+     "variabel",
+     "konstant",
+     "sträng",
+     "villkorssats"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han har skrivit ”större än 15” i stället för ”större än eller lika med 15”.",
-    "explanationJa": "ケンジがコードに{間違|まちが}った{条件|じょうけん}を{書|か}いたからです。"
+    "correctIndex": 1,
+    "explanationSv": "Det kallas en konstant.",
+    "explanationJa": "{変|か}わらない{値|あたい}は「konstant（{定数|ていすう}）」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Svaret på en jämförelse kan vara både sant och falskt.",
-    "correct": false,
-    "explanationSv": "Datorn gör en jämförelse mellan två värden, och svaret är alltid sant eller falskt.",
-    "explanationJa": "{答|こた}えはいつも{真|しん}か{偽|ぎ}のどちらかです。"
+    "focus": "inference",
+    "statementSv": "Om en person är 16 år och villkoret är ”minst 18 år”, gör datorn det som står efter annars.",
+    "correct": true,
+    "explanationSv": "Annars gör den något annat.",
+    "explanationJa": "16{歳|さい}では「18{歳|さい}{以上|いじょう}」という{条件|じょうけん}が{満|み}たされないので、コンピューターは「annars（そうでなければ）」の{部分|ぶぶん}を{実行|じっこう}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Datorn gjorde precis det som Kenji hade skrivit.",
-    "correct": true,
-    "explanationSv": "Datorn är helt logisk, den gör precis det som står i koden.",
-    "explanationJa": "コンピューターはコードに{書|か}かれたとおりに{動|うご}きます。"
+    "promptSv": "Varför bygger många programmerare på ett ramverk?",
+    "options": [
+     "De sparar tid",
+     "De behöver inte följa några regler",
+     "Koden blir alltid kortare än tio rader",
+     "Datorn behöver inget minne"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Man sparar tid, men man måste följa ramverkets sätt att arbeta.",
+    "explanationJa": "フレームワークを{使|つか}えば{時間|じかん}を{節約|せつやく}できますが、そのやり{方|かた}に{従|したが}う{必要|ひつよう}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om villkor och jämförelser i vardagen och i appar.",
+  "scenarioSv": "Ni pratar om hur en dator fattar beslut och om skillnaden mellan text och tal i koden.",
   "discussionPoints": [
-   "Vilka villkor måste vara uppfyllda för att du ska gå ut och springa?",
-   "Kan du ge ett exempel på en app som jämför två värden?",
-   "Vad gör du på helgen om det regnar, och vad gör du annars?",
-   "Varför är det bra att datorer är logiska? Finns det nackdelar?"
+   "Tänk på en app du använder. Vilka villkor tror du att den kontrollerar?",
+   "Varför tror du att datorn behöver veta datatypen för ett värde?",
+   "Ge exempel på något i livet som är en konstant och något som är en variabel.",
+   "Vilka fördelar och nackdelar har det att bygga på ett ramverk?"
   ]
  },
  "standard": 2
