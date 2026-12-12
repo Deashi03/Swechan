@@ -122,8 +122,8 @@ export function audioSessionEnd(afterMs = 0) {
     if (sessionActive) return
     stopKeepAlive()
     if (engine?.ctx.state === 'running') void engine.ctx.suspend()
-    const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession
-    if (session) session.type = 'auto'
+    // 1.5.1: the audio session stays on "playback". Switching it back and forth between sessions can leave a
+    // home-screen app on iPhone without sound until it is restarted.
   }, afterMs)
 }
 
@@ -131,17 +131,43 @@ export function audioSessionEnd(afterMs = 0) {
 let musicUntil = 0
 
 /** Stänger ljudmotorn helt. Nästa tryckning bygger en ny (1.4.2, se nedan). */
-function dropEngine() {
+function dropEngine(reason: string) {
   stopKeepAlive()
   const old = engine
   engine = null
   resumeAskedAt = 0
+  gestureStarted = false
+  needsRebuild = ''
   strings.clear()
-  if (old) void old.ctx.close().catch(() => {})
+  if (old) {
+    audioLog.add(`motorn stängd: ${reason}`)
+    void old.ctx.close().catch(() => {})
+  }
 }
 
 /** När en tryckning senast bad ljudet att starta utan att det ännu har startat. */
 let resumeAskedAt = 0
+/** 1.5.1: the current engine has been started inside a real tap (pointerup, touchend, click, keydown). */
+let gestureStarted = false
+/** 1.5.1: why the engine must be replaced at the next tap ('' = it need not). */
+let needsRebuild = ''
+/** 1.5.1: the engine's clock at the last tap, to see that a "running" engine really runs. */
+let clockSeen = { ctx: 0, wall: 0 }
+
+/** Bygger en ny motor och följer dess tillstånd (iPhone: "interrupted" efter samtal, Siri och andra appar). */
+function newEngine(): Engine {
+  const e = build()
+  audioCounters.builds++
+  audioLog.add(`ny motor (${e.ctx.sampleRate} Hz, ${e.ctx.state})`)
+  e.ctx.onstatechange = () => {
+    if (engine !== e) return
+    const st = e.ctx.state as string
+    audioLog.add(`motorn: ${st}`)
+    if (st === 'interrupted') needsRebuild = 'avbruten av systemet'
+  }
+  clockSeen = { ctx: e.ctx.currentTime, wall: performance.now() }
+  return e
+}
 
 /** iPhone spelar bara upp ljud som startats av en tryckning, och tystar webbljud när
  *  ringsignalen är avstängd. Därför väcks ljudet vid varje tryckning, och appen ber om
@@ -151,25 +177,53 @@ let resumeAskedAt = 0
  *  touchend, click), inte vid pointerdown. Ljudmotorn kan dessutom fastna så att resume()
  *  aldrig blir klar, särskilt i hemskärmsappar som har legat i bakgrunden. Står den
  *  fortfarande still vid nästa tryckning byggs en ny, och när appen göms stängs motorn helt
- *  i stället för att pausas. */
-function unlock() {
+ *  i stället för att pausas.
+ *
+ *  1.5.1: 1.5 byggde och startade motorn redan vid pointerdown, och hoppade sedan över
+ *  släppet om motorn sade "running". På iPhone kan en motor som startats utan riktig
+ *  tryckning säga "running" och ändå vara tyst, och då startades den aldrig på riktigt.
+ *  Nu byggs och startas motorn bara vid släppet (pointerdown väcker bara en motor som redan
+ *  startats på riktigt). En motor byts också ut om iPhone har avbrutit den, eller om den
+ *  säger "running" men dess klocka står still. Ljudsessionen står kvar på "playback". */
+function unlock(gesture: boolean) {
   if (!getSnap().settings.sound) return
   try {
+    if (!gesture) {
+      // pointerdown: only wake an engine that a real tap has started; never build or replace one here.
+      if (engine && gestureStarted && engine.ctx.state !== 'running') void engine.ctx.resume().catch(() => {})
+      return
+    }
     const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession
-    if (session && session.type !== 'playback') session.type = 'playback'
-    if (engine && engine.ctx.state !== 'running' && resumeAskedAt && performance.now() - resumeAskedAt > 400) dropEngine()
+    if (session && session.type !== 'playback') {
+      session.type = 'playback'
+      audioLog.add('ljudsession: playback')
+    }
+    if (engine) {
+      const st = engine.ctx.state as string
+      const now = performance.now()
+      const stalled = st === 'running' && now - clockSeen.wall > 800 && engine.ctx.currentTime - clockSeen.ctx < 0.05
+      if (needsRebuild) dropEngine(needsRebuild)
+      else if (stalled) dropEngine('klockan stod still')
+      else if (st !== 'running' && resumeAskedAt && now - resumeAskedAt > 400) dropEngine('resume blev aldrig klar')
+    }
     const fresh = !engine
-    engine ??= build()
+    engine ??= newEngine()
     const { ctx } = engine
     if (fresh && sessionActive) prepareHarp()
-    if (ctx.state !== 'running') {
+    if (ctx.state !== 'running' || !gestureStarted) {
       resumeAskedAt ||= performance.now()
-      void ctx.resume().then(() => { resumeAskedAt = 0 }, () => {})
+      const e = engine
+      void ctx.resume().then(
+        () => { if (engine === e) resumeAskedAt = 0 },
+        (err: unknown) => audioLog.add(`resume nekades: ${err instanceof Error ? err.name : String(err)}`),
+      )
       const src = ctx.createBufferSource()
       src.buffer = ctx.createBuffer(1, 1, 22050)
       src.connect(ctx.destination)
       src.start(0)
+      gestureStarted = true
     } else resumeAskedAt = 0
+    clockSeen = { ctx: ctx.currentTime, wall: performance.now() }
     // 1.5: the output is kept awake while the app is in use, not only during a session: a sleeping output
     // wakes up too late for the sound that follows the tap. Outside a session it sleeps after a minute.
     startKeepAlive()
@@ -183,32 +237,81 @@ function unlock() {
     }
     measureLatency()
     syncLag()
-  } catch {
-    /* ljud är inte nödvändigt */
+  } catch (err) {
+    audioLog.add(`fel i ljudstarten: ${err instanceof Error ? err.message : String(err)}`)
   }
 }
 /** Hur länge ljudet hålls vaket utanför ett pass efter senaste tryckningen. */
 const IDLE_SLEEP_MS = 60_000
 
 if (typeof window !== 'undefined') {
-  // 1.5: the engine starts waking when the finger touches the screen (pointerdown, as in the Japanese app), so
-  // it is running when the answer is counted on release. iOS 26 only accepts the start on release, so those
-  // events stay as the fallback from 1.4.2.
+  // 1.5: pointerdown wakes an engine early, so it runs when the answer is counted on release. 1.5.1: the engine
+  // is only built and started on release (pointerup, touchend, click) or a key, which iOS counts as a tap.
   for (const ev of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'] as const) window.addEventListener(ev, onInput, { capture: true, passive: true })
   // Spara batteri när appen inte syns; ljudet byggs upp igen vid nästa tryckning.
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'hidden') dropEngine()
+    audioLog.add(`appen ${document.visibilityState === 'hidden' ? 'göms' : 'visas'}`)
+    if (document.visibilityState === 'hidden') dropEngine('appen göms')
   })
+  // 1.5.1: a page restored from the back/forward cache, or frozen without a visibility change, starts afresh too.
+  window.addEventListener('pagehide', () => dropEngine('sidan lämnas'))
+  window.addEventListener('pageshow', (e) => { if ((e as PageTransitionEvent).persisted) dropEngine('sidan återställd') })
   // 1.5: the echo's noise is computed when the browser is idle after start, not in the first tap.
   const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }).requestIdleCallback
   ;(ric ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => noiseData(48000), { timeout: 5000 })
 }
 
-/** One tap fires up to four events; once the engine runs, the later ones have nothing to do. */
+/** One tap fires up to four events; once the engine runs and was started by a real tap, the later ones have
+ *  nothing to do (unless it must be replaced). */
 function onInput(e: Event) {
-  if (e.type === 'pointerdown') syncLog.press(performance.now())
-  if (engine && engine.ctx.state === 'running' && keepAlive && e.type !== 'pointerdown' && e.type !== 'keydown') return
-  unlock()
+  if (e.type === 'pointerdown') {
+    syncLog.press(performance.now())
+    unlock(false)
+    return
+  }
+  if (engine && gestureStarted && !needsRebuild && engine.ctx.state === 'running' && keepAlive && e.type !== 'keydown') {
+    const now = performance.now()
+    if (now - clockSeen.wall < 800 || engine.ctx.currentTime - clockSeen.ctx >= 0.05) {
+      clockSeen = { ctx: engine.ctx.currentTime, wall: now }
+      return
+    }
+  }
+  unlock(true)
+}
+
+// ---------------------------------------------------------------- Ljuddiagnos (1.5.1)
+
+/** A short log of what the sound engine and the speech did, for the developer panel ("Ljuddiagnos"). */
+export const audioLog = {
+  entries: [] as { at: number; text: string }[],
+  add(text: string) {
+    this.entries = [{ at: Date.now(), text }, ...this.entries].slice(0, 40)
+  },
+}
+export const audioCounters = { builds: 0 }
+
+/** Everything the panel shows about the effects engine right now. */
+export function audioState() {
+  const ctx = engine?.ctx as (AudioContext & { outputLatency?: number }) | undefined
+  const session = (navigator as unknown as { audioSession?: { type: string; state?: string } }).audioSession
+  return {
+    sound: getSnap().settings.sound,
+    engine: ctx ? (ctx.state as string) : 'ingen motor',
+    sampleRate: ctx?.sampleRate ?? 0,
+    clock: ctx ? Math.round(ctx.currentTime * 10) / 10 : 0,
+    startedByTap: gestureStarted,
+    keepAlive: !!keepAlive,
+    sessionActive,
+    audioSession: session ? `${session.type}${session.state ? ` (${session.state})` : ''}` : 'stöds inte',
+    builds: audioCounters.builds,
+    pendingRebuild: needsRebuild,
+  }
+}
+
+/** Replace the engine now (the panel's button; it is pressed, so this is a real tap). */
+export function rebuildAudio() {
+  dropEngine('byggs om för hand')
+  unlock(true)
 }
 
 // ---------------------------------------------------------------- Ljudsynk (1.5)
@@ -282,7 +385,9 @@ let override: Engine | null = null
 function audio(): Engine | null {
   if (override) return override
   if (!getSnap().settings.sound) return null
-  unlock()
+  // A sound that is not played right after a tap (a timer, the end of a reading) may only wake the engine.
+  if (!engine) return null
+  if (engine.ctx.state !== 'running') void engine.ctx.resume().catch(() => {})
   return engine
 }
 

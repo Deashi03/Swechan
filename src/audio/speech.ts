@@ -11,6 +11,7 @@
  *  - "Kan inte lyssna nu" (listening.ts) turns off listening exercises, not the speaker buttons.
  */
 import { applyPronunciations, loadPronunciations } from './pronunciation';
+import { audioLog } from '../feedback/fx';
 
 export type SpeakOptions = { rate?: number; onEnd?: () => void; /** Read exactly as written (preview of a correction). */ raw?: boolean };
 
@@ -22,7 +23,11 @@ export interface SpeechService {
   speakAll(texts: string[], opts?: SpeakOptions & { gapMs?: number }): void;
   stop(): void;
   readonly voiceName: string | null;
+  /** 1.5.1: for Ljuddiagnos in the developer tools. */
+  state?(): SpeechState;
 }
+
+export type SpeechState = { supported: boolean; voice: string; voices: number; speaking: boolean; pending: boolean; paused: boolean; asked: number; started: number };
 
 /** Roughly how long a Swedish text takes to read, plus a margin: the guard for voices that never fire `onend`. */
 export const guardMs = (text: string, rate = 0.9) => Math.round(1500 + (text.length * 85) / rate);
@@ -59,6 +64,21 @@ class BrowserSpeech implements SpeechService {
   private run = 0;
   /** Read by nobody: the reference only keeps the utterance alive until it has ended. */
   current: SpeechSynthesisUtterance | null = null;
+  /** 1.5.1: utterances that actually started (for Ljuddiagnos). */
+  started = 0;
+  spoken = 0;
+  /** Everything Ljuddiagnos shows about the speech right now. */
+  state(): SpeechState {
+    const ok = typeof window !== 'undefined' && 'speechSynthesis' in window;
+    const synth = ok ? window.speechSynthesis : null;
+    return {
+      supported: ok,
+      voice: this.voiceName ?? 'ingen',
+      voices: synth ? synth.getVoices().length : 0,
+      speaking: !!synth?.speaking, pending: !!synth?.pending, paused: !!synth?.paused,
+      asked: this.spoken, started: this.started,
+    };
+  }
   get voiceName() { return this.voice?.name ?? (this.langOnly ? 'Systemets svenska röst' : null); }
 
   private pick(): boolean {
@@ -116,9 +136,16 @@ class BrowserSpeech implements SpeechService {
         else next(i + 1);
       };
       u.onend = after;
-      u.onerror = after;
+      u.onerror = (e) => {
+        // 1.5.1: the reason is shown in Ljuddiagnos. "interrupted"/"canceled" also come when the app itself stops.
+        const why = (e as SpeechSynthesisErrorEvent).error ?? 'okänt';
+        if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why}`);
+        after();
+      };
+      u.onstart = () => { this.started++; };
       const guard = setTimeout(after, guardMs(text, rate));
       this.current = u;
+      this.spoken++;
       if (synth.paused) synth.resume();
       synth.speak(u);
     };
@@ -151,6 +178,13 @@ export function primeSpeech() {
 }
 if (typeof window !== 'undefined') {
   for (const ev of ['touchend', 'click', 'keydown'] as const) window.addEventListener(ev, primeSpeech, { capture: true, passive: true, once: true });
+  // 1.5.1: after the app has been in the background, iPhone can leave the speech queue stuck ("speaking" with
+  // nothing heard, and every later utterance waits behind it). It is emptied when the app is shown again.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !('speechSynthesis' in window)) return;
+    const synth = window.speechSynthesis;
+    if (synth.speaking || synth.pending || synth.paused) { audioLog.add('uppläsningskön tömd när appen visades'); synth.cancel(); }
+  });
 }
 
 let service: SpeechService | null = null;
