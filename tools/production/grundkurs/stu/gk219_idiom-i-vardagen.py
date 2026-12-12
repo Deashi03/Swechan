@@ -20,13 +20,13 @@ fix('s.ha-tummen-mitt-i-handen.1', examples=[
  'sv': 'Om tummen satt mitt i handen skulle det vara svårt att hålla i en kniv eller en sax. Uttrycket är vanligt när man skämtar om sig själv.',
  'ja': 'もし{親指|おやゆび}が{手|て}のひらの{真|ま}ん{中|なか}にあったら、ナイフやはさみを{持|も}つのは{難|むずか}しいでしょう。{自分|じぶん}のことを{冗談|じょうだん}めかして{言|い}うときによく{使|つか}います。'})
 reading = ('Yukis första vecka', [
- 'Yuki har fått sitt första jobb i Sverige, på ett litet företag i Göteborg. Kvällen före första dagen har hon fjärilar i magen. Hennes svenska kollegor använder många idiom, och Yuki skriver upp dem i en bok.',
- 'Redan första dagen går en dator sönder. Yuki blir stressad, men chefen Lars säger: – Ingen ko på isen. Vi har en till. Lars har is i magen. Han blir nästan aldrig stressad.',
- 'Företaget säljer till en enda stor kund. – Det är farligt att lägga alla ägg i samma korg, säger Lars. Om kunden försvinner sitter vi med skägget i brevlådan. Därför letar de efter fler kunder.',
+ 'Yuki har fått sitt första jobb i Sverige, på ett litet företag i Göteborg. Kvällen före första dagen är hon nervös: hon har fjärilar i magen. Hennes svenska kollegor använder många idiom, och Yuki skriver upp dem i en bok.',
+ 'Redan första dagen går en dator sönder. Yuki blir stressad, men chefen Lars säger: – Ingen ko på isen. Vi har en till. Lars brukar ha is i magen. Han blir nästan aldrig stressad.',
+ 'Företaget säljer till en enda stor kund. – Det är farligt att lägga alla ägg i samma korg, säger Lars. Om kunden försvinner kommer vi att sitta med skägget i brevlådan. Därför letar de efter fler kunder.',
  'En säljare från ett annat företag kommer på besök. Han lovar guld och gröna skogar, men han svarar aldrig rakt på frågorna om priset. – Han går som katten kring het gröt, säger Lars efteråt. Till slut ber Lars honom att lägga korten på bordet.',
  'På fredagen ska Yuki sätta upp en hylla på kontoret, men det går inte bra. – Jag har tummen mitt i handen, skrattar hon. Lars berättar om en man som fick ett fint jobb bara för att hans pappa kände chefen. – Han gled in på en räkmacka, säger Lars.'],
  [ch('q1', 'detail', 'Hur känner sig Yuki kvällen före första dagen?', ['Nervös och glad', 'Arg', 'Trött', 'Ledsen'],
-     'Kvällen före första dagen har hon fjärilar i magen.', '{初日|しょにち}の{前|まえ}の{晩|ばん}、ユキはどきどきしています。'),
+     'Kvällen före första dagen är hon nervös: hon har fjärilar i magen.', '{初日|しょにち}の{前|まえ}の{晩|ばん}、ユキはどきどきしています。'),
   ch('q2', 'usage', 'Vad menar Lars med ”Ingen ko på isen”?', ['Att det inte är någon fara', 'Att det är bråttom', 'Att de behöver en ny chef', 'Att det är kallt ute'],
      'Ingen ko på isen. Vi har en till.', 'もう{一台|いちだい}あるので{心配|しんぱい}ない、という{意味|いみ}です。'),
   tf('q3', 'inference', 'Företaget har många stora kunder.', False,
