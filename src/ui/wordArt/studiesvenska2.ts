@@ -5,11 +5,13 @@
  * och siffror; inga ord.
  */
 import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, waIn, waPulse, type Svg } from './kit';
-import { HL, T } from './people';
+import { HL, T, balloon } from './people';
 import { figure } from './figures';
 import { SOFT, bust, check } from './manualPhilosophy';
+import { greyed } from './blindFix';
 
 const GR = C.grey;
+const BLUEW = '#5aa7e8';
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 /** A sheet of paper with a heading bar and text lines. */
 const sheet = (x: number, y: number, w: number, h: number, col: string = C.ink) => all(rect(x, y, w, h, C.white, 2, col, 1.6), rect(x + 4, y + 4, w - 8, 5, col === C.ink ? C.ink : col, 1, null), ...range(Math.max(0, Math.floor((h - 14) / 6))).map((i) => line(`M${x + 4} ${y + 14 + i * 6} L${x + w - 4} ${y + 14 + i * 6}`, C.grey2, 1.3)));
@@ -23,23 +25,24 @@ const clock = (x: number, y: number, r = 9, h = -60, m = 90, col: string = C.whi
 const sunIcon = (x: number, y: number, r = 5, col: string = C.yellow) => all(...range(8).map((i) => { const a = (i / 8) * Math.PI * 2; return line(`M${(x + Math.cos(a) * (r + 2)).toFixed(1)} ${(y + Math.sin(a) * (r + 2)).toFixed(1)} L${(x + Math.cos(a) * (r + 5)).toFixed(1)} ${(y + Math.sin(a) * (r + 5)).toFixed(1)}`, col === C.yellow ? C.gold : col, 1.6); }), circle(x, y, r, col, C.ink, 1.3));
 const moon = (x: number, y: number, s = 1, col: string = C.yellow) => g(`translate(${x} ${y}) scale(${s})`, path('M3 -8 C-6 -8 -8 4 -2 8 C4 11 9 6 9 3 C4 6 -2 2 3 -8 Z', col, C.ink, 1.3));
 const tiredFace = (x: number, y: number, col: string = C.yellow) => all(circle(x, y, 8, col, C.ink, 1.3), line(`M${x - 5} ${y - 1} L${x - 1} ${y - 1} M${x + 1} ${y - 1} L${x + 5} ${y - 1} M${x - 3} ${y + 4} L${x + 3} ${y + 4}`, C.ink, 1.3));
-const bike = (x: number, y: number, flat = false, col: string = C.red) => all(circle(x - 12, y, 7, 'none', C.ink, 1.8), flat ? path(`M${x + 5} ${y + 6} C${x + 6} ${y - 6} ${x + 18} ${y - 6} ${x + 19} ${y + 6} Z`, 'none', C.ink, 1.8) : circle(x + 12, y, 7, 'none', C.ink, 1.8),
-  line(`M${x - 12} ${y} L${x - 4} ${y - 10} L${x + 8} ${y - 10} L${x + 12} ${y} M${x - 4} ${y - 10} L${x} ${y} L${x + 8} ${y - 10} M${x - 6} ${y - 14} L${x - 1} ${y - 14} M${x + 8} ${y - 10} L${x + 7} ${y - 15} L${x + 11} ${y - 16}`, col, 2));
 const plant = (x: number, y: number, s: number, col: string = C.green) => g(`translate(${x} ${y}) scale(${s})`, line('M0 0 L0 -22', C.brown, 2.4), path('M0 -10 C-10 -12 -12 -20 -10 -24 C-2 -22 0 -16 0 -10 Z', col, C.ink, 1.2), path('M0 -16 C8 -18 12 -26 10 -30 C2 -28 0 -22 0 -16 Z', col, C.ink, 1.2), circle(0, -24, 4, col, C.ink, 1.2));
 const house = (x: number, y: number, s = 1, col: string = C.tan) => g(`translate(${x} ${y}) scale(${s})`, path('M-10 0 L-10 -14 L0 -22 L10 -14 L10 0 Z', col, C.ink, 1.4), rect(-3, -8, 6, 8, C.brown, 1, null));
 const tower = (x: number, y: number, w: number, h: number, col: string = C.sky) => all(rect(x - w / 2, y - h, w, h, col, 1, C.ink, 1.4), ...range(Math.floor(h / 10)).map((i) => rect(x - w / 4 - 1, y - h + 4 + i * 10, w / 2 + 2, 4, C.white, 1, null)));
 const bird = (x: number, y: number, beak: string, col: string = C.sky) => all(ellipse(x, y, 13, 9, col, C.ink, 1.6), circle(x + 10, y - 8, 6, col, C.ink, 1.6), circle(x + 12, y - 9, 1.2, C.ink, null), path(`M${x + 15} ${y - 8} L${x + 22} ${y - 6} L${x + 15} ${y - 5} Z`, beak, C.ink, 1), path(`M${x - 11} ${y - 2} L${x - 20} ${y - 8} L${x - 18} ${y + 2} Z`, col, C.ink, 1.2), line(`M${x - 2} ${y + 9} L${x - 3} ${y + 15} M${x + 3} ${y + 9} L${x + 4} ${y + 15}`, C.ink, 1.4));
 const magnifier = (x: number, y: number, r = 11) => all(circle(x, y, r, 'rgba(255,255,255,0.55)', C.ink, 3), line(`M${x + r * 0.7} ${y + r * 0.7} L${x + r * 1.6} ${y + r * 1.6}`, C.ink, 4.4));
-const piece = (x: number, y: number, col: string, stroke: string = C.ink) => g(`translate(${x} ${y})`, path('M-12 -12 L-3 -12 C-4 -18 4 -18 3 -12 L12 -12 L12 -3 C18 -4 18 4 12 3 L12 12 L3 12 C4 6 -4 6 -3 12 L-12 12 Z', col, stroke, 1.6));
 const pill = (x: number, y: number) => g(`translate(${x} ${y}) rotate(-30)`, rect(-10, -4.5, 20, 9, C.white, 4.5, C.ink, 1.4), path('M0 -4.5 L5.5 -4.5 C8 -4.5 10 -2 10 0 C10 2 8 4.5 5.5 4.5 L0 4.5 Z', C.red, null), rect(-10, -4.5, 20, 9, 'none', 4.5, C.ink, 1.4));
 const tie = (x: number, y: number) => path(`M${x - 2} ${y} L${x + 2} ${y} L${x + 3} ${y + 12} L${x} ${y + 15} L${x - 3} ${y + 12} Z`, C.red, C.ink, 0.9);
 const house2 = (x: number, y: number, col: string) => all(rect(x - 9, y - 12, 18, 12, col, 1, C.ink, 1.3), path(`M${x - 11} ${y - 12} L${x} ${y - 20} L${x + 11} ${y - 12} Z`, C.red, C.ink, 1.3));
 
 export const STUDIESVENSKA2: Record<string, Svg> = {
   // ── Orsak och följd ───────────────────────────────────────────────────────
-  // anledning: läraren frågar varför studenten är sen; studenten visar skälet (cykeln med punktering)
-  'sv2.anledning': all(rect(4, 4, 112, 112, '#f2ede3', 8, null), clock(24, 22, 11, -40, 90), bust(30, 62, 0.95, C.purple, true), T(56, 36, '?', 22, C.ink),
-    bust(88, 80, 0.95, C.green), path('M58 30 C58 16 112 14 114 30 C116 44 100 48 96 48 L90 60 L88 48 C66 47 58 40 58 30 Z', SOFT, HL, 2.4), bike(87, 36, true, C.red), line('M98 38 l4 4 M102 38 l-4 4', HL, 1.6)),
+  // anledning: why is there a party? The reason (the occasion) is lit up – the diploma that was just received; the arrow goes from it to the party.
+  'sv2.anledning': all(balloon(14, 28, C.red), balloon(36, 22, C.yellow), balloon(58, 30, C.sky),
+    bust(24, 80, 0.8, C.green), bust(54, 84, 0.8, C.purple, true), ...[[24, 80], [54, 84]].map(([x, y]) => path(`M${x! - 3} ${y! + 4} Q${x} ${y! + 7.5} ${x! + 3} ${y! + 4}`, 'none', C.ink, 1.3)),
+    ...[[8, 60, C.red], [44, 56, C.green], [70, 62, C.yellow], [30, 50, C.sky], [72, 86, C.red]].map(([x, y, c]) => g(`rotate(${(x as number) % 50} ${x} ${y})`, rect(x as number, y as number, 4, 2.6, c as string, 0.5, null))),
+    waPulse('sv2-anledning', circle(92, 38, 24, SOFT, HL, 2.8)), g('translate(92 36) rotate(-24)', rect(-17, -6, 34, 12, C.white, 6, C.ink, 1.5), ellipse(-17, 0, 3, 6, '#eceef0', C.ink, 1.2), line('M-10 -6 L-10 6', C.red, 3)),
+    path('M96 44 L92 58 L97 54 L101 58 L100 44 Z', C.red, C.ink, 1), coin(98, 44, 5.5),
+    waIn('sv2-anledning-a', 12, -12, arrow(80, 62, 66, 76, HL, 3.2))),
 
   // ── Påverkan och samband ──────────────────────────────────────────────────
   // faktor: tre saker påverkar ett resultat (en planta); en av dem (solen) är markerad
@@ -52,14 +55,18 @@ export const STUDIESVENSKA2: Record<string, Svg> = {
   // förhållande: hur två personer fungerar tillsammans – en dubbelpil mellan två studenter (grått: två som inte har något med varandra att göra)
   'sv2.förhållande.3': all(bust(26, 34, 0.95, C.green), bust(94, 34, 0.95, C.orange, true), path('M40 46 L80 46', 'none', HL, 4), path('M42 46 l8 -6 l0 12 Z M78 46 l-8 -6 l0 12 Z', HL, null), rect(46, 22, 28, 14, SOFT, 4, HL, 1.6), path('M52 29 l4 3 l8 -6', 'none', HL, 2),
     bust(30, 86, 0.6, C.grey, false, true), bust(90, 86, 0.6, C.grey, false, true), line('M50 96 L70 96', GR, 1.4, '2 4')),
-  // koppling: två lappar på anslagstavlan är förbundna med ett orange snöre; de andra hänger för sig själva
-  'sv2.koppling.2': all(rect(4, 8, 112, 96, '#d9b98a', 6, C.ink, 2), rect(10, 14, 100, 84, '#e8cfa6', 3, null),
-    card(32, 34, all(moon(28, 34, 0.8), T(39, 39, 'z', 9, C.navy))), card(88, 72, tiredFace(88, 72, C.yellow)), line('M32 22 C48 60 70 40 88 60', HL, 3), card(86, 32, all(rect(78, 28, 16, 8, C.sky, 1, C.ink, 1)), false), card(34, 78, all(circle(34, 78, 5, C.mint, C.ink, 1)), false),
-    circle(32, 22, 3, HL, C.ink, 1), circle(88, 60, 3, HL, C.ink, 1)),
-  // koppla: en penna drar linjen mellan två kort (sömn och trötthet) medan studenten tänker
-  'sv2.koppla.2': all(card(24, 26, all(moon(20, 26, 0.8), T(31, 31, 'z', 9, C.navy))), card(96, 26, tiredFace(96, 26)), line('M38 26 L82 26', HL, 3, '5 4'),
-    moving('sv2-koppla', '0%{transform:translate(-40px,0);opacity:.3}60%,100%{transform:translate(0,0);opacity:1}', { dur: 2.8 }, g('rotate(40 80 18)', rect(77, -4, 7, 24, C.yellow, 1, C.ink, 1.2), path('M77 20 L80.5 27 L84 20 Z', C.tan, C.ink, 1))),
-    bust(60, 74, 1.1, C.green), path('M46 52 C44 44 52 40 60 46', 'none', 'none'), sheet(30, 96, 60, 18)),
+  // koppling: two islands joined by an orange bridge – there is a link between them; a small grey island lies alone without one.
+  'sv2.koppling.2': all(rect(4, 38, 112, 74, '#bfe3f5', 6, null), line('M14 92 q4 -3 8 0 q4 3 8 0 M76 102 q4 -3 8 0 q4 3 8 0 M86 46 q4 -3 8 0', '#8cc7e8', 1.6),
+    ellipse(22, 66, 20, 9, '#9fd08a', C.ink, 1.6), rect(20, 50, 4, 12, C.brown, 1, C.ink, 1), circle(22, 46, 8, C.green, C.ink, 1.3),
+    ellipse(98, 66, 20, 9, '#9fd08a', C.ink, 1.6), house2(98, 64, C.beige),
+    path('M36 64 Q60 36 84 64', 'none', C.ink, 7), path('M36 64 Q60 36 84 64', 'none', HL, 4.4), line('M44 56 L44 46 M52 51 L52 40 M60 50 L60 38 M68 51 L68 40 M76 56 L76 46', HL, 1.6), path('M42 46 Q60 26 78 46', 'none', HL, 2),
+    greyed(ellipse(56, 98, 14, 6, '#9fd08a', C.ink, 1.4), circle(56, 90, 5, C.green, C.ink, 1.2))),
+  // koppla: the student stretches a red string from the sleep card to the tired card – she links them herself; the other cards stay apart.
+  'sv2.koppla.2': all(rect(4, 4, 112, 62, '#d9b98a', 6, C.ink, 2), rect(10, 10, 100, 50, '#e8cfa6', 3, null),
+    card(26, 30, all(moon(22, 30, 0.8), T(33, 35, 'z', 9, C.navy))), card(94, 30, tiredFace(94, 30)), card(60, 46, all(rect(52, 42, 16, 8, C.sky, 1, C.ink, 1)), false),
+    moving('sv2-koppla', '0%{transform:scaleX(.15);opacity:.4}60%,100%{transform:scaleX(1);opacity:1}', { dur: 2.8 }, `<g style="transform-origin:26px 18px">${line('M26 18 C40 4 64 4 80 30', HL, 3)}</g>`),
+    circle(26, 18, 3, HL, C.ink, 1), bust(84, 84, 0.85, C.green), line('M96 101 L82 36', C.ink, 7.4), line('M96 101 L82 36', C.green, 4.8), circle(81, 32, 3.6, C.skin, C.ink, 1.2),
+    path('M78 86 Q84 90 90 86', 'none', C.ink, 1.3)),
 
   // ── Jämföra och skilja ────────────────────────────────────────────────────
   // liknande: två nästan likadana muggar (≈); en grå sak som inte liknar dem
@@ -85,13 +92,17 @@ export const STUDIESVENSKA2: Record<string, Svg> = {
   // ske: en dag i kalendern och en klocka; det som händer slår ut som en stjärna
   'sv2.ske': all(rect(8, 18, 66, 70, C.white, 4, C.ink, 1.8), rect(8, 18, 66, 14, C.red, 4, C.ink, 1.8), ...range(12).map((i) => rect(13 + (i % 4) * 15, 37 + Math.floor(i / 4) * 16, 11, 11, i === 6 ? SOFT : '#eceef0', 2, i === 6 ? HL : GR, i === 6 ? 2 : 1)),
     clock(94, 30, 14, -100, 0), line('M66 74 L80 82', HL, 2), waGrow('sv2-ske', path('M94 64 L98 76 L110 76 L100 84 L104 96 L94 88 L84 96 L88 84 L78 76 L90 76 Z', C.yellow, HL, 2))),
-  // tendens: punkter som sprider sig men i stort sett går uppåt; en svag streckad linje
-  'sv2.tendens.2': all(arrow(14, 104, 114, 104, C.ink, 2), arrow(14, 104, 14, 8, C.ink, 2), ...[[24, 88], [32, 80], [40, 92], [48, 72], [56, 82], [64, 66], [72, 76], [80, 58], [88, 70], [96, 50], [104, 62]].map(([x, y]) => circle(x!, y!, 3.4, C.sky, C.ink, 1.1)),
-    waIn('sv2-tendens', -10, 6, line('M20 92 L108 52', HL, 3, '6 4'), path('M108 52 l-9 -1 l4 8 Z', HL, null))),
+  // tendens: the path forks; most walkers take the right branch (orange), only one goes left – the way things tend to go.
+  'sv2.tendens.2': all(line('M60 112 L60 76 L16 24 M60 76 L104 24', C.ink, 19), line('M60 112 L60 76 L16 24 M60 76 L104 24', '#ecdcc0', 16), line('M60 100 L60 78 L98 32', HL, 2.4, '6 4'), path('M104 25 L92 30 L99 37 Z', HL, null),
+    greyed(g('translate(0 -60)', figure({ x: 34, h: 0.3, top: C.grey }))),
+    waIn('sv2-tendens', -14, 16, ...[[70, 66, C.green], [80, 54, C.purple], [90, 42, C.orange], [60, 92, C.sky]].map(([x, y, c]) => g(`translate(0 ${(y as number) - 112})`, figure({ x: x as number, h: 0.3, top: c as string }))))),
 
   // ── Sammanhang och ramar ──────────────────────────────────────────────────
-  // sammanhang: pusselbitar som hänger ihop till en helhet; en grå bit ligger för sig
-  'sv2.sammanhang': all(rect(14, 22, 76, 52, SOFT, 4, HL, 2.4), piece(27, 35, C.sky), piece(51, 35, C.yellow), piece(75, 35, C.mint), piece(27, 61, C.mint), piece(51, 61, C.sky), piece(75, 61, C.yellow), g('translate(98 96) rotate(18)', piece(0, 0, '#eceef0', GR))),
+  // sammanhang: four puzzle pieces whose river runs on from one piece to the next – they hang together; a grey piece does not fit in.
+  'sv2.sammanhang': all(...[[24, 36], [64.8, 36], [24, 76.8], [64.8, 76.8]].map(([x, y]) => g(`translate(${x} ${y}) scale(1.7)`, path('M-12 -12 L-3 -12 C-4 -18 4 -18 3 -12 L12 -12 L12 -3 C18 -4 18 4 12 3 L12 12 L3 12 C4 6 -4 6 -3 12 L-12 12 Z', '#d6ebc2', C.ink, 1))),
+    sunIcon(76, 24, 6), circle(18, 74, 6, C.green, C.ink, 1.2), rect(16.5, 79, 3, 6, C.brown, 1, null),
+    path('M6 40 C22 34 34 52 44 58 C56 66 62 70 70 76 C78 82 80 90 84 96', 'none', C.ink, 8), path('M6 40 C22 34 34 52 44 58 C56 66 62 70 70 76 C78 82 80 90 84 96', 'none', BLUEW, 5.4),
+    rect(4, 14, 82, 86, 'none', 6, HL, 2.6), greyed(g('translate(106 102) rotate(18) scale(0.7)', path('M-12 -12 L-3 -12 C-4 -18 4 -18 3 -12 L12 -12 L12 -3 C18 -4 18 4 12 3 L12 12 L3 12 C4 6 -4 6 -3 12 L-12 12 Z', '#eceef0', C.ink, 1.6), line('M-8 -6 L8 6', C.ink, 3)))),
   // ram: uppgiften har ramar – högst 6 sidor och en tid; studenten rör sig fritt innanför
   'sv2.ram.3': all(rect(16, 14, 88, 92, 'none', 4, HL, 3.4), ...[[16, 14], [104, 14], [16, 106], [104, 106]].map(([x, y]) => circle(x!, y!, 3.6, HL, C.ink, 1)), sheet(26, 24, 30, 38), T(42, 82, '≤ 6', 14, HL), clock(84, 36, 12, -90, -10), g('translate(0 0)', figure({ x: 76, h: 0.6, top: C.green })),
     line('M4 60 L12 60 M108 60 L116 60', GR, 2, '2 3')),

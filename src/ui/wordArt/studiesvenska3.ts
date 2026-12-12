@@ -60,17 +60,11 @@ const think = (cx: number, cy: number, w: number, h: number, side: 1 | -1, inner
 const sheet = (x: number, y: number, w: number, h: number, n = 4, col: string = C.white, lc = LN) => all(rect(x, y, w, h, col, 2, C.ink, 1.4), ...Array.from({ length: n }, (_, i) => line(`M${x + 5} ${f1(y + 8 + i * ((h - 14) / Math.max(1, n - 1)))} L${x + w - 5} ${f1(y + 8 + i * ((h - 14) / Math.max(1, n - 1)))}`, lc, 1.4)));
 /** A small bar chart with its axes; (x, y) is the corner of the axes. */
 const bars = (x: number, y: number, s = 1, hs: number[] = [10, 16, 12], cols: string[] = [BLUE, C.orange, C.green]) => g(`translate(${x} ${y}) scale(${s})`, line('M-13 8 L13 8 M-13 8 L-13 -12', C.ink, 1.2), ...hs.map((h, i) => rect(-10 + i * 7, 8 - h, 5, h, cols[i % cols.length]!, 1, null)));
-const bookC = (x: number, y: number, s = 1, col: string = BLUE) => g(`translate(${x} ${y}) scale(${s})`, rect(-10, -13, 20, 26, col, 2, C.ink, 1.3), line('M-6 -13 L-6 13', 'rgba(0,0,0,0.25)', 1.4), rect(-3, -8, 10, 5, 'rgba(255,255,255,0.75)', 1, null));
-const magnifier = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, line('M6 6 L14 14', C.brown, 3.4), circle(0, 0, 8, 'rgba(220,240,252,0.6)', C.ink, 2));
-const bulb = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, circle(0, -3, 8, HI, C.ink, 1.4), rect(-4, 4, 8, 6, C.grey2, 1, C.ink, 1.2), path('M-6 -15 L-8 -18 M0 -16 L0 -20 M6 -15 L8 -18', 'none', HL, 1.6));
 const board = (x: number, y: number, w: number, h: number, inner: Svg = '') => all(rect(x, y, w, h, '#2f5a46', 3, C.ink, 1.8), rect(x + 3, y + 3, w - 6, h - 6, '#3a6b54', 2, null), inner);
 const cloud = (x: number, y: number, s = 1, col: string = C.grey2) => g(`translate(${x} ${y}) scale(${s})`, path('M-12 4 C-16 4 -16 -4 -10 -4 C-10 -10 -2 -12 2 -7 C5 -11 13 -9 12 -3 C17 -3 17 4 12 4 Z', col, C.ink, 1.2));
 const rain = (x: number, y: number) => line(`M${x - 6} ${y} l-2 5 M${x} ${y} l-2 5 M${x + 6} ${y} l-2 5`, BLUE, 1.6);
 const umbrella = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, path('M-10 0 C-10 -9 10 -9 10 0 C7 -2 4 -2 0 0 C-4 -2 -7 -2 -10 0 Z', C.red, C.ink, 1.2), path('M0 0 L0 9 C0 11 -3 11 -3 9', 'none', C.ink, 1.3));
 const lamp = (x: number, lit: boolean) => all(path(`M${x - 12} 60 L${x + 12} 60 L${x + 7} 44 L${x - 7} 44 Z`, lit ? GOLD : C.grey2, C.ink, 1.4), line(`M${x} 60 L${x} 100`, C.ink, 2.4), rect(x - 10, 100, 20, 6, C.grey, 2, C.ink, 1.4), lit ? path(`M${x - 16} 70 L${x - 22} 78 M${x} 66 L${x} 76 M${x + 16} 70 L${x + 22} 78`, 'none', HL, 1.8) : '');
-const target = (x: number, y: number, r = 16) => all(circle(x, y, r, C.white, C.ink, 1.6), circle(x, y, r * 0.66, RED, C.ink, 1.2), circle(x, y, r * 0.33, C.white, C.ink, 1.2), circle(x, y, r * 0.12, RED, null));
-const stepBox = (x: number, y: number, n: string, inner: Svg) => all(rect(x - 15, y - 15, 30, 30, C.white, 4, C.ink, 1.6), circle(x - 13, y - 13, 6, HL, C.ink, 1.1), T(x - 13, y - 10, n, 8, C.white), inner);
-const roof = (x: number, y: number, w: number, col: string = C.red) => path(`M${x - w / 2} ${y} L${x} ${y - 16} L${x + w / 2} ${y} Z`, col, C.ink, 1.6);
 const pie = (x: number, y: number, r: number, frac: number, col: string, rest: string = C.grey2) => {
   const a = -Math.PI / 2 + frac * 2 * Math.PI, ex2 = x + r * Math.cos(a), ey = y + r * Math.sin(a);
   return all(circle(x, y, r, rest, C.ink, 1.4), path(`M${x} ${y} L${x} ${y - r} A${r} ${r} 0 ${frac > 0.5 ? 1 : 0} 1 ${f1(ex2)} ${f1(ey)} Z`, col, C.ink, 1.4));
@@ -86,25 +80,41 @@ export const STUDIESVENSKA3: Record<string, string> = {
   // betona: the teacher points to one line on the board and says it with weight – the double underline and "!" flash.
   'sv3.betona.2': all(ground, board(8, 12, 64, 50, all(line('M16 24 L62 24 M16 34 L54 34 M16 54 L58 54', 'rgba(255,255,255,0.45)', 2), line('M16 44 L62 44', C.white, 2.6))), waPulse('sv3-betona', line('M14 48 L64 48 M14 51.5 L64 51.5', HL, 2), ex(66, 40, 16, HI)),
     fig(96, C.purple, 'calm', { hairStyle: 'long' }, [[82, 52], [70, 46]]), say(100, 10, 22, 16, 98, 22, ex(100, 10, 12)), greyed(mini(40, 96, C.sky, 'flat', 0.8))),
-  // framgå: she reads the table – the meaning rises out of it, like a bulb in her thoughts.
-  'sv3.framgå': all(ground, rect(10, 70, 56, 6, C.tan, 2, C.ink, 1.6), line('M18 76 L18 112 M58 76 L58 112', C.brown, 3), sheet(16, 46, 38, 24, 0), line('M16 54 L54 54 M16 62 L54 62 M29 46 L29 70 M42 46 L42 70', C.ink, 1), rect(42, 62, 12, 8, HI, 0, null),
-    fig(88, C.orange, 'calm', {}, [[74, 60], [62, 64]]), waIn('sv3-framga', -20, 30, arrow(36, 44, 44, 30, HL, 2), think(54, 14, 30, 22, -1, bulb(54, 16, 0.7)))),
-  // förhålla sig: two people and the same text – one simply accepts it, the other turns the magnifier on it.
-  'sv3.förhålla-sig': all(ground, sheet(46, 66, 28, 36, 4), say(42, 10, 22, 16, 28, 20, ok(42, 10, 6)), greyed(fig(20, C.sky, 'smile')), fig(100, C.green, 'calm', { hairStyle: 'long' }, [[90, 60], [82, 70]]),
-    waSway('sv3-forhalla-sig', 12, magnifier(76, 74, 1)), say(78, 10, 22, 16, 92, 20, q(78, 10, 13))),
+  // framgå: the answer lifts out of the table itself – from the marked row (3, 5, 8) a light rises and the clear rising arrow comes out of the page.
+  'sv3.framgå': all(ground, rect(6, 58, 60, 50, C.white, 3, C.ink, 1.6), line('M6 70 L66 70 M6 82 L66 82 M6 94 L66 94 M26 58 L26 108 M46 58 L46 108', LN, 1.2), rect(7, 83, 58, 10, HI, 0, null),
+    T(16, 80, '1', 9, LN), T(36, 80, '4', 9, LN), T(56, 80, '2', 9, LN), T(16, 92, '3', 10, C.navy), T(36, 92, '5', 10, C.navy), T(56, 92, '8', 10, C.navy), T(16, 104, '2', 9, LN), T(36, 104, '1', 9, LN), T(56, 104, '6', 9, LN),
+    path('M10 84 L62 84 L112 48 L62 48 Z', 'rgba(246,224,138,0.45)', null),
+    waIn('sv3-framga', -40, 40, rect(62, 8, 52, 40, C.white, 4, HL, 2.6), line('M70 40 L82 32 L92 34 L106 16', HL, 3.4), path('M106 14 L98 16 L104 22 Z', HL, HL, 1.4), path('M60 6 l-4 -3 M116 6 l3 -3 M116 50 l3 3', 'none', GOLD, 1.8))),
+  // förhålla sig: something new stands there (the big parcel with ?); she turns to face it squarely with open hands and takes her stand on the marked spot – the grey one just walks away from it.
+  'sv3.förhålla-sig': all(ground, rect(6, 46, 40, 50, C.tan, 3, C.ink, 1.8), line('M26 46 L26 96 M6 60 L46 60', '#a0673d', 2), q(26, 80, 18, C.navy), ellipse(26, 104, 24, 4, 'rgba(0,0,0,0.08)', null),
+    greyed(fig(104, C.sky, 'calm', { h: 0.55 }), arrow(98, 104, 116, 104, C.ink, 1.8)),
+    ellipse(72, 111, 16, 3.6, 'rgba(228,87,46,0.35)', HL, 1.6), line('M64 28 L48 40 M64 32 L48 52', HL, 1.6, '3 3'),
+    waIn('sv3-forhalla-sig', 24, 0, fig(72, C.green, 'calm', { hairStyle: 'long', h: 0.9 }, [[58, 58], [50, 52]], [[86, 60], [58, 66]]))),
   // ta hänsyn till: planning the trip, she thinks of the rain – and puts the umbrella into the plan.
   'sv3.hänsyn.2': all(ground, rect(8, 82, 70, 6, C.tan, 2, C.ink, 1.6), line('M16 88 L16 112 M70 88 L70 112', C.brown, 3), sheet(14, 58, 40, 24, 0), line('M20 66 L34 66 M20 74 L34 74', LN, 1.4), umbrella(44, 66, 0.8), circle(44, 70, 10, 'none', HL, 2),
     fig(96, C.purple, 'calm', { hairStyle: 'long' }, [[80, 70], [60, 76]]), think(84, 22, 40, 26, -1, all(cloud(84, 18, 0.9), rain(84, 26))), arrow(70, 32, 52, 54, HL, 2)),
-  // syfta till: the study (a sheet) sends its arrow at the target – what it wants to reach.
-  'sv3.syfta': all(ground, sheet(8, 50, 30, 38, 4), bars(23, 74, 0.6), target(96, 56, 20), waIn('sv3-syfta', -50, 0, arrow(42, 60, 86, 57, HL, 3)), path('M40 50 l-4 -4 M40 70 l-4 4', 'none', C.grey, 1.4)),
-  // tillvägagångssätt: how it was done, step by step – questions, people, chart.
-  'sv3.tillvägagångssätt': all(stepBox(22, 40, '1', sheet(14, 30, 16, 20, 3)), stepBox(60, 40, '2', all(mini(54, 44, C.sky, 'smile', 0.45), mini(66, 44, C.orange, 'smile', 0.45, true))), stepBox(98, 40, '3', bars(100, 42, 0.6)),
-    arrow(38, 40, 44, 40, HL, 2), arrow(76, 40, 82, 40, HL, 2), path('M22 62 C40 82 80 82 98 62', 'none', C.grey, 1.6, ), arrow(92, 70, 98, 62, C.grey, 1.6), mini(60, 100, C.green, 'smile', 0.8)),
+  // syfta till: she heads up the path towards the flag on the top – that is what she is aiming for.
+  'sv3.syfta': all(ground, path('M2 112 L62 24 L118 112 Z', '#cfe3c4', C.ink, 1.8), path('M54 36 L62 24 L70 36 L66 34 L62 38 L58 34 Z', C.white, null),
+    line('M62 24 L62 6', C.ink, 2), path('M62 6 L80 10 L62 15 Z', HL, C.ink, 1.2), line('M14 106 C40 100 66 92 46 80 C30 70 70 64 56 50 C50 44 60 36 61 30', C.brown, 1.8, '4 3'),
+    waIn('sv3-syfta', -16, 16, g('translate(0 -30) ', fig(44, C.orange, 'smile', { hairStyle: 'long', h: 0.4 }))), arrow(64, 70, 66, 46, HL, 2.6), circle(62, 14, 20, 'none', HL, 1.6)),
+  // tillvägagångssätt: how you go about it – the recipe card shows the steps in order (crack the egg, whisk, fry); she is on step 2 and follows it.
+  'sv3.tillvägagångssätt': all(ground, rect(6, 6, 50, 104, C.white, 4, C.ink, 1.8), line('M6 40 L56 40 M6 74 L56 74', LN, 1.2),
+    ...[23, 57, 91].map((y, i) => all(circle(16, y - 10, 6, HL, C.ink, 1.1), T(16, y - 6.5, String(i + 1), 9, C.white))),
+    ellipse(38, 22, 7, 9, '#fbf3e4', C.ink, 1.3), line('M32 20 L36 23 L40 19 L44 22', C.ink, 1.2), path('M40 33 C40 37 36 37 36 35', 'none', '#f2c14e', 2),
+    path('M26 56 C26 68 50 68 50 56 Z', C.white, C.ink, 1.4), ellipse(38, 56, 12, 2.6, GOLD, C.ink, 1), line('M44 44 L38 56', C.ink, 1.4), ellipse(45, 43, 2.6, 4, 'none', C.ink, 1.2),
+    ellipse(36, 92, 12, 4, C.dark, C.ink, 1.3), ellipse(36, 91, 7, 2.4, GOLD, null), line('M48 92 L54 90', C.ink, 3),
+    rect(8, 42, 46, 30, 'none', 3, HL, 2.6), arrow(58, 57, 70, 57, HL, 2.6),
+    fig(94, C.purple, 'calm', { hairStyle: 'long', h: 0.86 }, [[82, 86], [86, 94]], [[110, 80], [100, 86]]), path('M80 92 C80 104 106 104 106 92 Z', C.white, C.ink, 1.6), ellipse(93, 92, 13, 3, GOLD, C.ink, 1.1),
+    waSway('sv3-tillv', 14, g('translate(0 0)', line('M100 86 L96 72', C.ink, 1.6), ellipse(96, 70, 3, 5, 'none', C.ink, 1.3)))),
   // resultat: many answer sheets go in – what comes out is the chart with the finding.
   'sv3.resultat': all(greyed(sheet(6, 22, 20, 26, 3), sheet(12, 30, 20, 26, 3), sheet(18, 38, 20, 26, 3)), arrow(42, 52, 54, 52, HL, 2.6), rect(58, 22, 56, 58, C.white, 3, C.ink, 1.8), bars(86, 54, 1.4, [8, 12, 26], [C.grey2, C.grey2, GOLD]), star(102, 30, 6, GOLD), sheet(22, 84, 76, 24, 2, C.white)),
-  // framträda: among scattered grey dots, a clear rising line slowly appears.
-  'sv3.framträda': all(line('M14 104 L110 104 M14 104 L14 10', C.ink, 1.6), ...[[24, 92], [30, 84], [38, 88], [46, 74], [52, 80], [60, 66], [66, 70], [74, 56], [80, 62], [88, 44], [94, 50], [102, 34], [34, 66], [70, 92], [56, 40]].map(([x, y]) => circle(x!, y!, 2.6, C.grey, null)),
-    moving('sv3-framtrada', '0%{opacity:.1}60%,100%{opacity:1}', { dur: 3 }, line('M20 94 L106 30', HL, 3.4), circle(106, 30, 4, HL, null))),
+  // framträda: three frames – in the fog there is almost nothing, then a shape, and in the last frame the house and the tree stand out clearly.
+  'sv3.framträda': all(...[0, 1, 2].map((i) => {
+    const x = 4 + i * 39, scene = all(line(`M${x + 2} 86 L${x + 32} 86`, C.grey2, 2), rect(x + 6, 62, 14, 22, C.tan, 1, C.ink, 1.3), path(`M${x + 3} 63 L${x + 13} 52 L${x + 23} 63 Z`, C.red, C.ink, 1.3), rect(x + 11, 74, 5, 10, C.brown, 1, null), rect(x + 26, 72, 3, 12, C.brown, 1, null), circle(x + 27.5, 66, 6, C.green, C.ink, 1.2));
+    const fog = (o: number) => line(`M${x + 4} 58 q6 -3 12 0 q6 3 12 0 M${x + 2} 70 q6 -3 12 0 q6 3 12 0 M${x + 6} 80 q6 -3 12 0 q6 3 12 0`, `rgba(201,206,212,${o})`, 5);
+    return all(rect(x, 34, 34, 60, i === 2 ? C.white : '#eceef0', 4, i === 2 ? HL : C.grey, i === 2 ? 2.6 : 1.4),
+      i === 0 ? all(`<g opacity="0.12">${scene}</g>`, fog(1)) : i === 1 ? all(`<g opacity="0.45">${scene}</g>`, fog(0.6)) : moving('sv3-framtrada', '0%{opacity:.1}60%,100%{opacity:1}', { dur: 3 }, scene));
+  }), arrow(38, 104, 116, 104, HL, 2.6)),
   // visa sig: the question mark on the card fades away, and the answer shows itself.
   'sv3.visa-sig': all(ground, fig(26, C.green, 'shock', {}, undefined, [[42, 56], [50, 66]]), moving('sv3-visa-sig-q', '0%,30%{opacity:1}55%,100%{opacity:.2}', { dur: 3.2 }, think(50, 10, 26, 14, 1, q(50, 10, 12, C.grey))), rect(56, 34, 54, 64, C.white, 4, C.ink, 1.8),
     moving('sv3-visa-sig-a', '0%,30%{opacity:0}55%,100%{opacity:1}', { dur: 3.2 }, bars(84, 70, 1.3, [6, 10, 24], [C.grey2, C.grey2, GOLD]), ok(98, 44, 7))),
@@ -121,7 +131,10 @@ export const STUDIESVENSKA3: Record<string, string> = {
   'sv3.betydande': all(greyed(pie(28, 62, 18, 0.08, C.grey)), pie(82, 60, 30, 0.42, HL), mini(82, 104, C.green, 'smile', 0.6), mini(28, 104, C.grey, 'flat', 0.6)),
   // väsentlig: the keystone at the top of the arch – the piece that the whole thing rests on.
   'sv3.väsentlig': all(ground, ...[[16, 104], [16, 90], [18, 76], [22, 62], [30, 50], [41, 41], [79, 41], [90, 50], [98, 62], [102, 76], [104, 90], [104, 104]].map(([x, y]) => rect(x! - 8, y! - 7, 16, 14, C.beige, 2, C.ink, 1.4)), waIn('sv3-vasentlig', 0, -14, path('M50 30 L70 30 L66 47 L54 47 Z', GOLD, C.ink, 1.8)), star(60, 16, 6, GOLD), path('M46 18 L40 12 M74 18 L80 12', 'none', HL, 1.8)),
-  // giltig: the conclusion (roof) rests on pillars of data and sources – it holds; the grey one on a single stick does not.
-  'sv3.giltig.2': all(ground, greyed(roof(24, 58, 34), line('M24 58 L24 112', C.brown, 2), path('M18 70 L30 82', 'none', C.ink, 1.2)), no(24, 30, 7),
-    roof(82, 46, 56, C.green), rect(58, 46, 12, 66, C.white, 2, C.ink, 1.6), rect(76, 46, 12, 66, C.white, 2, C.ink, 1.6), rect(94, 46, 12, 66, C.white, 2, C.ink, 1.6), bars(64, 76, 0.36), bookC(82, 78, 0.4), sheet(96, 70, 8, 12, 2), ok(82, 16, 8)),
+  // giltig: the reasoning on the sheet holds all the way (dot → dot → star) and gets the red seal stamped on it; the grey sheet beside it has a gap and gets none.
+  'sv3.giltig.2': all(greyed(rect(4, 34, 34, 50, C.white, 2, C.ink, 1.4), circle(12, 46, 3, C.grey, null), line('M15 46 L22 46', C.ink, 1.4), circle(30, 58, 3, C.grey, null), line('M27 62 L24 66', C.ink, 1.4, '2 3'), star(21, 74, 5, C.grey2)), no(21, 94, 6),
+    rect(44, 30, 64, 80, C.white, 3, C.ink, 1.8), circle(56, 44, 4.5, BLUE, C.ink, 1.2), arrow(62, 44, 80, 44, C.ink, 2), circle(86, 44, 4.5, BLUE, C.ink, 1.2), arrow(86, 50, 76, 62, C.ink, 2), star(70, 68, 7, GOLD),
+    circle(90, 92, 12, 'rgba(232,48,44,0.08)', RED, 2.6), path('M84 92 L88.5 97 L97 87', 'none', RED, 2.6),
+    moving('sv3-giltig', '0%,20%{transform:translateY(-26px)}45%{transform:translateY(0)}60%,100%{transform:translateY(-6px)}', { dur: 2.8 }, rect(80, 4, 20, 8, C.brown, 3, C.ink, 1.4), rect(86, 10, 8, 10, C.brown, 1, C.ink, 1.2), rect(80, 20, 20, 7, RED, 1.5, C.ink, 1.3)),
+    path('M74 80 l-4 -3 M106 80 l4 -3', 'none', HL, 1.6)),
 };

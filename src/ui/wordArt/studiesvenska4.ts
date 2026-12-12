@@ -6,7 +6,7 @@
  * a number is the point), with a grey reference where a contrast helps. Verbs move (K10): the moving part
  * carries the meaning, the base state is the poster.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waIn, waPulse, waSpin, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { T } from './people';
 import { P, greyed, type Mood } from './blindFix';
@@ -70,13 +70,9 @@ const spine = (x: number, y: number, h: number, col: string, emblem: Svg = '') =
 const tiny = (x: number, y: number, r = 3.4) => all(circle(x, y, r, '#bfe3f5', C.ink, 0.9), path(`M${f1(x - r * 0.6)} ${f1(y - r * 0.2)} q${f1(r * 0.5)} ${f1(-r * 0.5)} ${f1(r * 0.9)} 0 q${f1(r * 0.2)} ${f1(r * 0.6)} ${f1(-r * 0.4)} ${f1(r * 0.8)} Z`, C.green, null));
 /** A book seen from the front with a number on the cover. */
 const bookN = (x: number, y: number, col: string, n: string, thick = 0) => all(rect(x - 14 + thick, y - 20 + thick * 0.4, 28, 40, C.white, 2, C.ink, 1.2), rect(x - 14, y - 20, 28, 40, col, 2, C.ink, 1.6), line(`M${x - 9} ${y - 20} L${x - 9} ${y + 20}`, 'rgba(0,0,0,0.25)', 1.6), rect(x - 5, y - 12, 15, 9, 'rgba(255,255,255,0.8)', 1, null), T(x + 3, y + 13, n, 14, C.white));
-/** A gear with n teeth. */
-const gear = (x: number, y: number, r: number, col: string, n = 8) => {
-  const pts: string[] = [];
-  for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * Math.PI * 2, rr = i % 2 ? r : r * 1.28; pts.push(`${f1(x + rr * Math.cos(a))} ${f1(y + rr * Math.sin(a))}`); }
-  return all(path('M' + pts.join(' L') + ' Z', col, C.ink, 1.2), circle(x, y, r * 0.35, C.white, C.ink, 1));
-};
-const block = (x: number, y: number, col: string, w = 14, h = 10) => rect(x - w / 2, y - h / 2, w, h, col, 1.5, C.ink, 1.3);
+/** Circle, triangle and square in a row: a message. */
+const shapes = (x: number, y: number) => all(circle(x - 11, y, 4, BLUE, C.ink, 1.1), path(`M${x - 4} ${y + 4} L${x} ${y - 4} L${x + 4} ${y + 4} Z`, GOLD, C.ink, 1.1), rect(x + 7, y - 4, 8, 8, C.green, 1, C.ink, 1.1));
+const SOFT2 = '#fde3d6';
 
 export const STUDIESVENSKA4: Record<string, string> = {
   // uppgift: the task sheet – numbered things to do, each with a box to tick; the first one is done.
@@ -99,9 +95,11 @@ export const STUDIESVENSKA4: Record<string, string> = {
   // inlägg: around the seminar table one person has the word – her short contribution in the bubble; the others listen.
   'sv4.inlägg.2': all(tableTop(84), greyed(mini(22, 72, C.sky, 'flat', 0.9), mini(98, 72, C.green, 'flat', 0.9, true)), mini(60, 70, C.orange, 'smile', 1, true), sheet(50, 78, 20, 6, 0),
     line('M71 76 L80 58', C.ink, 4.4), line('M71 76 L80 58', C.orange, 2.8), circle(80, 56, 3.2, C.skin, C.ink, 1.1), waPulse('sv4-inlagg', say(46, 26, 38, 26, 56, 52, all(bulb(38, 30, 0.7), arrow(46, 26, 58, 26, HL, 1.8))))),
-  // organisation: on the right the work is ordered – who does what, each row with its task and a check; on the left a grey heap.
-  'sv4.organisation.2': all(greyed(g('translate(8 70) rotate(-14)', rect(0, 0, 18, 22, C.white, 2, C.ink, 1.2)), g('translate(14 62) rotate(18)', rect(0, 0, 18, 22, C.white, 2, C.ink, 1.2)), g('translate(4 84) rotate(6)', rect(0, 0, 18, 22, C.white, 2, C.ink, 1.2)), q(22, 46, 16, C.grey)),
-    rect(40, 10, 74, 98, C.white, 4, C.ink, 1.8), ...[0, 1, 2].map((i) => all(mini(52, 30 + i * 28, [C.sky, C.orange, C.green][i]!, 'smile', 0.55, i === 1), arrow(60, 30 + i * 28, 70, 30 + i * 28, HL, 1.6), i === 0 ? sheet(73, 22 + i * 28, 14, 16, 2) : i === 1 ? bars(82, 31 + i * 28, 0.5) : g(`translate(80 ${30 + i * 28}) scale(0.5)`, rect(-10, -13, 20, 26, BLUE, 2, C.ink, 2)), ok(104, 30 + i * 28, 5)))),
+  // organisation: the work gets an organisation – one person at the top, lines down to three people, each with their own task (text, chart, book); the boxes come into place.
+  'sv4.organisation.2': all(rect(42, 4, 36, 32, SOFT2, 4, HL, 2.4), mini(60, 20, C.navy, 'smile', 0.85),
+    line('M60 36 L60 46 M20 46 L100 46 M20 46 L20 54 M60 46 L60 54 M100 46 L100 54', HL, 2.6),
+    waIn('sv4-organisation', 0, -16, ...[[20, C.sky], [60, C.orange], [100, C.green]].map(([x, c], i) => all(rect((x as number) - 17, 54, 34, 30, C.white, 4, C.ink, 1.6), mini(x as number, 70, c as string, 'smile', 0.7, i === 1),
+      i === 0 ? sheet(12, 90, 16, 20, 3) : i === 1 ? bars(60, 100, 0.6) : g('translate(100 100) scale(0.6)', rect(-10, -13, 20, 26, BLUE, 2, C.ink, 2)))))),
   // litteratur (om ett ämne): the course list and the shelf of books and articles that all deal with the same topic (the globe).
   'sv4.litteratur.2': all(line('M6 96 L80 96', C.brown, 3), spine(8, 96, 44, BLUE, tiny(13.5, 66)), spine(20, 96, 50, C.red, tiny(25.5, 62)), spine(32, 96, 40, C.green, tiny(37.5, 70)), spine(44, 96, 48, C.navy, tiny(49.5, 64)),
     g('translate(58 50) rotate(8)', rect(0, 0, 18, 26, C.white, 1.5, C.ink, 1.2), tiny(9, 7), line('M3 14 L15 14 M3 18 L15 18 M3 22 L12 22', LN, 1.1)), greyed(spine(66, 96, 30, C.orange)),
@@ -113,12 +111,17 @@ export const STUDIESVENSKA4: Record<string, string> = {
     path('M86 30 L106 30 M90 40 L112 40 M86 50 L104 50', 'none', C.grey, 1.6), mini(98, 96, C.green, 'smile', 0.9)),
   // upplaga: the same book again – the old grey edition 1 and the new edition 2, a little thicker.
   'sv4.upplaga.2': all(ground, greyed(bookN(32, 70, C.navy, '1')), arrow(52, 70, 68, 70, HL, 2.6), bookN(88, 68, C.navy, '2', 3), star(104, 40, 6, GOLD), path('M74 44 l-4 -4 M76 54 l-5 0', 'none', HL, 1.4)),
-  // förståelse: she sees how the parts work together – the gears turn in her thoughts; the grey one only sees a tangle.
-  'sv4.förståelse.2': all(ground, greyed(fig(18, C.sky, 'frown'), think(36, 12, 24, 18, 1, path('M28 12 C32 2 40 22 44 10 C46 4 34 6 30 16', 'none', C.ink, 1.4))),
-    fig(96, C.orange, 'smile', { hairStyle: 'long' }), think(71, 18, 36, 28, -1, all(waSpin('sv4-forstaelse-a', 6, gear(64, 18, 6.5, BLUE)), g('translate(78 18)', waSpin('sv4-forstaelse-b', 6, g('rotate(22)', gear(0, 0, 6.5, GOLD)))))), ok(92, 6, 6)),
-  // praktik: from the grey book (theory) to the hands that really build the thing.
-  'sv4.praktik.2': all(ground, greyed(path('M8 52 L30 56 L52 52 L52 80 L30 84 L8 80 Z', C.white, C.ink, 1.4), line('M30 56 L30 84', C.ink, 1.2), line('M12 62 L26 64 M12 68 L26 70 M34 64 L48 62 M34 70 L48 68', LN, 1.2)), arrow(40, 40, 56, 40, HL, 2.6),
-    fig(92, C.green, 'smile', {}, [[80, 76], [72, 92]], [[100, 82], [92, 94]]), block(70, 107, BLUE), block(86, 107, C.red), block(78, 97, GOLD), waIn('sv4-praktik', 0, -14, block(78, 87, C.orange)), path('M66 84 l-4 -3 M90 84 l4 -3', 'none', HL, 1.4)),
+  // förståelse: she says three shapes in a row; in the orange listener's head the same shapes arrive in the right order (understood, tick); the grey listener only gets a jumble.
+  'sv4.förståelse.2': all(ground, fig(16, C.purple, 'smile', { hairStyle: 'long', h: 0.7 }), say(32, 16, 44, 20, 20, 36, shapes(32, 16)),
+    greyed(fig(60, C.sky, 'frown', { h: 0.6 }), think(62, 40, 30, 18, 1, all(rect(51, 37, 6, 6, C.green, 1, C.ink, 1), q(63, 40, 11, C.ink), circle(72, 41, 3, BLUE, C.ink, 1)))),
+    fig(100, C.orange, 'smile', { h: 0.7 }), think(96, 16, 40, 22, -1, waIn('sv4-forstaelse', -50, 0, shapes(96, 16))), ok(112, 30, 6)),
+  // praktik: the plan (grey card) says walk round the lawn on the paved path; in practice people take the worn short cut across the grass – she walks it.
+  'sv4.praktik.2': all(rect(4, 6, 112, 106, '#cfe3c4', 6, null), line('M16 112 L16 24 L96 24', '#b9bfc6', 12), line('M16 112 L16 24 L96 24', C.white, 1, '4 6'),
+    rect(94, 8, 22, 26, C.tan, 2, C.ink, 1.4), rect(100, 18, 8, 16, C.brown, 1, C.ink, 1),
+    line('M22 108 C40 84 70 52 98 34', '#b88f5c', 9), ...[[30, 98], [38, 90], [70, 58], [78, 50], [86, 43]].map(([x, y]) => ellipse(x!, y!, 1.6, 2.6, '#7a5a35', null)),
+    line('M30 100 C44 82 70 54 94 38', HL, 2, '5 4'),
+    waIn('sv4-praktik', -20, 24, g('translate(0 -42)', fig(61, C.green, 'smile', { h: 0.36 }))),
+    greyed(rect(74, 74, 38, 32, C.white, 2, C.ink, 1.4), line('M80 100 L80 80 L106 80', C.ink, 2.4, '3 2'), path('M104 77 L109 80 L104 83 Z', C.ink, null))),
   // hantera: the tangled problem goes into her hands and comes out as a straight, calm line.
   'sv4.hantera': all(ground, fig(60, C.purple, 'calm', { hairStyle: 'long' }, [[44, 56], [42, 68]], [[76, 56], [78, 68]]),
     path('M6 70 C12 56 24 84 28 66 C32 52 16 58 22 74 C26 84 34 70 40 68', 'none', RED, 2.4), ex(16, 48, 14),

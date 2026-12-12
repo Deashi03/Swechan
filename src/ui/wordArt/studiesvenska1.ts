@@ -5,7 +5,7 @@
  * reference gives the contrast. Verbs move (the moving part is drawn in its final state = poster frame).
  * No letters or words, only numbers and signs.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, waSpin, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, waIn, waSpin, type Svg } from './kit';
 import { P, greyed, type Mood } from './blindFix';
 import { T } from './people';
 
@@ -28,7 +28,6 @@ const greyMini = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(
 const fig = (x: number, top: string, mood: Mood = 'smile', h = 1, more: object = {}) => P({ x, top, mood, h, ...more });
 const think = (cx: number, cy: number, w: number, h: number, side: 1 | -1, inner: Svg = '') => all(ellipse(cx, cy, w / 2, h / 2, C.white, C.ink, 1.5), circle(cx - side * (w / 4), cy + h / 2 + 4, 2.6, C.white, C.ink, 1.1), circle(cx - side * (w / 4 + 5), cy + h / 2 + 10, 1.8, C.white, C.ink, 1), inner);
 const board = (x: number, y: number, w: number, h: number, inner: Svg = '') => all(rect(x, y, w, h, '#2f5d4e', 3, C.ink, 1.8), rect(x + 2, y + 2, w - 4, h - 4, 'none', 2, '#a0673d', 1.4), inner);
-const bookC = (x: number, y: number, s = 1, col: string = BLUE) => g(`translate(${x} ${y}) scale(${s})`, rect(-10, -13, 20, 26, col, 2, C.ink, 1.3), line('M-6 -13 L-6 13', 'rgba(0,0,0,0.25)', 1.4), rect(-3, -8, 10, 5, 'rgba(255,255,255,0.75)', 1, null));
 const openBook = (x: number, y: number, s = 1, col: string = BLUE, hi = false) => g(`translate(${x} ${y}) scale(${s})`,
   path('M-16 9 C-12 7 -6 7 0 10 C6 7 12 7 16 9 L16 12 C12 10 6 10 0 13 C-6 10 -12 10 -16 12 Z', col, C.ink, 1.1),
   path('M0 -6 C-6 -9 -12 -9 -16 -7 L-16 9 C-12 7 -6 7 0 10 C6 7 12 7 16 9 L16 -7 C12 -9 6 -9 0 -6 Z', C.white, C.ink, 1.4), line('M0 -6 L0 10', C.ink, 1.1),
@@ -76,9 +75,12 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
     house(90, 84, 1.3, C.tan, HL), greyed(tree(108, 92, 0.6), house(24, 104, 0.7)), ground),
 
   // ── Delar och helhet ──
-  /** The content of a text: a grey closed cover (the form) and an open book whose lines become pictures. */
-  'sv1.innehåll.2': all(greyed(bookC(20, 72, 1.3, C.navy)), openBook(66, 84, 1.7, BLUE, true),
-    think(80, 30, 64, 40, 1, all(tree(62, 42, 0.6), circle(80, 24, 5, C.yellow, C.ink, 1.2), house(98, 42, 0.6, C.tan, HL))), ground),
+  /** The content of a text: out of an open book rises what it tells – a little world with a sun, a hill, a house and a walker. */
+  'sv1.innehåll.2': all(path('M42 76 L12 56 L108 56 L78 76 Z', 'rgba(246,224,138,0.5)', null),
+    waGrow('sv1-innh', rect(8, 6, 104, 52, '#dff0fa', 10, null), path('M8 44 C30 32 50 34 70 42 C86 48 100 42 112 38 L112 48 C112 54 108 58 102 58 L18 58 C12 58 8 54 8 48 Z', '#9fd08a', null),
+      circle(26, 22, 7, C.yellow, C.ink, 1.3), ...range(8).map((i) => { const a = (i / 8) * Math.PI * 2; return line(`M${f1(26 + Math.cos(a) * 10)} ${f1(22 + Math.sin(a) * 10)} L${f1(26 + Math.cos(a) * 13)} ${f1(22 + Math.sin(a) * 13)}`, C.gold, 1.6); }),
+      tree(46, 48, 0.75), house(90, 50, 0.9, C.tan, HL), g('translate(0 -62)', fig(66, C.orange, 'smile', 0.24)), rect(8, 6, 104, 52, 'none', 10, HL, 2.6)),
+    openBook(60, 90, 1.8, BLUE, true), ground),
   /** A course covers ten weeks: a row of ten week squares, an orange bracket grows over all of them. */
   'sv1.omfatta': all(rect(4, 20, 112, 24, C.white, 3, C.ink, 1.4), rect(4, 20, 112, 8, HL, 3, C.ink, 1.4), openBook(60, 92, 1.4, C.green),
     ...range(10).map((i) => rect(7 + i * 10.8, 31, 8.6, 9, i < 10 ? SOFT : C.white, 1.5, C.ink, 1)),
@@ -88,9 +90,12 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
   'sv1.aspekt': all(path('M60 34 L88 48 L60 62 L32 48 Z', '#e4e7eb', C.ink, 1.6), path('M32 48 L60 62 L60 96 L32 82 Z', SOFT, HL, 2.4), path('M60 62 L88 48 L88 82 L60 96 Z', '#d8dde2', C.ink, 1.6),
     coin(46, 72, 7), greyed(heart(74, 74, 0.8), path('M54 46 C60 38 68 42 64 50 C58 52 54 50 54 46 Z', C.green, C.ink, 1)),
     mini(14, 74, C.orange, 0.9), arrow(22, 72, 34, 72, HL, 2.4), greyed(mini(106, 72, C.green, 0.9), mini(60, 16, C.purple, 0.8)), ground),
-  /** The rest: two figures are taken out to the left; the remaining group is orange inside a ring. */
-  'sv1.övrig': all(greyed(mini(14, 56, C.green, 0.85), mini(14, 86, C.purple, 0.85)), line('M30 36 L30 104', C.grey2, 2, '4 3'),
-    rect(38, 34, 76, 72, SOFT, 10, null), dashRect(38, 34, 76, 72, HL, 2.4), ...range(6).map((i) => mini(52 + (i % 3) * 24, 54 + Math.floor(i / 3) * 30, HL, 0.85))),
+  /** The rest: four eggs have already been taken out into the bowl (grey); the remaining six in the carton are lit up in orange. */
+  'sv1.övrig': all(rect(6, 60, 108, 48, '#e9dcc4', 6, C.ink, 1.6), rect(48, 62, 64, 44, SOFT, 5, null),
+    ...[17, 38].flatMap((x) => [74, 95].map((y) => `<circle cx="${x}" cy="${y}" r="8" fill="#d8c7a6" stroke="${C.grey}" stroke-width="1.4" stroke-dasharray="3 2"/>`)),
+    ...[60, 82, 103].flatMap((x) => [74, 95].map((y) => all(ellipse(x, y, 7, 8.6, '#f3d3a4', C.ink, 1.6), ellipse(x - 2, y - 3, 2, 3, 'rgba(255,255,255,0.7)', null)))), dashRect(48, 62, 64, 44, HL, 2.6),
+    greyed(path('M6 26 C6 50 52 50 52 26 Z', C.white, C.ink, 1.6), waIn('sv1-ovrig', 6, 46, ...[[16, 24], [26, 21], [36, 24], [44, 22]].map(([x, y]) => ellipse(x!, y!, 5.5, 6.8, '#f3d3a4', C.ink, 1.3))), arrow(28, 58, 28, 50, C.ink, 2)),
+    ...[60, 82, 103].map((x) => arrow(x, 50, x, 58, HL, 2))),
 
   // ── Exempel och precisering ──
   /** General: one big umbrella covers a whole crowd of different people. */
@@ -114,10 +119,11 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
   'sv1.omfattande': all(greyed(rect(12, 78, 24, 6, C.grey, 1, C.ink, 1.2)),
     ...range(7).map((i) => rect(48, 96 - i * 11, 60, 11, i % 2 ? C.white : '#f4efe4', 1, C.ink, 1)), rect(44, 18, 68, 12, HL, 2, C.ink, 1.6), rect(44, 96, 68, 8, HL, 2, C.ink, 1.6),
     line('M52 28 L52 96', C.grey2, 1), T(78, 62, '900', 13, C.navy), ground),
-  /** To a large extent: a long orange band stretches over most of a ruler; a short grey band above. */
-  'sv1.utsträckning': all(rect(10, 70, 100, 16, C.white, 2, C.ink, 1.4), ...range(11).map((i) => line(`M${10 + i * 10} 86 L${10 + i * 10} ${i % 5 ? 81 : 77}`, C.ink, 1)),
-    greyed(rect(10, 40, 24, 10, C.grey, 2, C.ink, 1.2)),
-    moving('sv1-utstr', '0%{transform:scaleX(.2)}60%,100%{transform:scaleX(1)}', { dur: 3 }, `<g style="transform-origin:10px 60px">${rect(10, 54, 84, 12, HL, 2, C.ink, 1.4)}${arrow(84, 60, 104, 60, HL, 2.6)}</g>`)),
+  /** Extent: a colour has spread far over the field; the measuring arrow shows how far it reaches. A small grey patch for contrast. */
+  'sv1.utsträckning': all(rect(4, 12, 112, 80, '#e4efd8', 8, C.grey2, 1.4),
+    greyed(path('M92 70 C90 62 102 60 106 66 C112 70 106 80 98 78 C92 78 92 74 92 70 Z', C.grey, C.ink, 1.2), line('M92 100 L106 100 M92 95 L92 105 M106 95 L106 105', C.grey, 2)),
+    waGrow('sv1-utstr', path('M12 54 C8 34 30 20 48 24 C62 16 86 24 86 42 C92 58 82 82 60 82 C44 90 16 80 12 54 Z', SOFT, HL, 2.6)), circle(46, 52, 5, HL, C.ink, 1.2),
+    line('M12 56 L12 104 M86 44 L86 104', HL, 1.4, '3 3'), arrow(49, 100, 13, 100, HL, 2.6), arrow(49, 100, 85, 100, HL, 2.6)),
   /** Additional: three blue blocks and one more orange block that comes in with a plus. */
   'sv1.ytterligare': all(...range(3).map((i) => rect(10 + i * 24, 66, 20, 34, BLUE, 2, C.ink, 1.4)),
     waIn('sv1-ytter', 20, -20, rect(86, 66, 20, 34, HL, 2, C.ink, 1.4), T(96, 52, '+', 24, HL)), ground),
@@ -136,17 +142,22 @@ export const STUDIESVENSKA1: Record<string, Svg> = {
   /** Explanation: a teacher shows a step diagram on the board; the student's question mark turns into a bulb. */
   'sv1.förklaring.1': all(board(6, 12, 62, 46, all(circle(18, 35, 6, BLUE, C.ink, 1.2), arrow(25, 35, 33, 35, C.white, 1.8), circle(39, 35, 6, C.yellow, C.ink, 1.2), arrow(46, 35, 54, 35, C.white, 1.8), circle(60, 35, 5, HL, C.ink, 1.2))),
     fig(30, C.purple, 'smile', 0.62, { hairStyle: 'long' }), fig(92, C.orange, 'laugh', 0.62), greyed(q(78, 26, 16)), bulb(100, 30, 0.9), arrow(80, 38, 92, 32, HL, 2)),
-  /** Based on: a pile of question notes at the bottom; a plan is built on top of them. */
-  'sv1.utifrån.2': all(...[[18, 96], [42, 100], [66, 96], [90, 100]].map(([x, y]) => all(rect(x! - 10, y! - 9, 20, 16, HI, 2, C.ink, 1.2), q(x!, y! - 1, 11, C.navy))),
-    arrow(54, 84, 54, 60, HL, 3), rect(26, 12, 64, 44, C.white, 3, HL, 2.4), ...range(3).map((i) => all(rect(32, 20 + i * 11, 8, 7, HL, 1, null), line(`M44 ${24 + i * 11} L82 ${24 + i * 11}`, C.grey, 1.6))), ground),
+  /** Based on: three cards lie at the bottom (sun, wall, roof); the new drawing is built from exactly these pieces – dashed lines show where each one comes from. */
+  'sv1.utifrån.2': all(rect(14, 6, 92, 58, C.white, 4, C.ink, 1.6),
+    ...[[22, 'sun'], [60, 'wall'], [98, 'roof']].map(([x, k]) => all(rect((x as number) - 15, 88, 30, 22, SOFT, 3, HL, 2.2),
+      k === 'sun' ? circle(x as number, 99, 6, C.yellow, C.ink, 1.3) : k === 'wall' ? rect((x as number) - 7, 92, 14, 14, C.tan, 1, C.ink, 1.3) : path(`M${(x as number) - 10} 106 L${x} 93 L${(x as number) + 10} 106 Z`, C.red, C.ink, 1.3))),
+    line('M22 88 L32 32 M60 88 L64 60 M98 88 L78 36', C.grey, 1.4, '3 3'),
+    waIn('sv1-utifr', 0, 34, circle(32, 24, 9, C.yellow, C.ink, 1.4), rect(52, 38, 28, 22, C.tan, 1, C.ink, 1.5), rect(62, 46, 8, 14, C.brown, 1, C.ink, 1.1), path('M46 39 L66 18 L86 39 Z', C.red, C.ink, 1.5)), ground),
 
   // ── Teorier och modeller ──
   /** Research: a researcher with a flask, a magnifier and a chart of results. */
   'sv1.forskning': all(sci(30, 0.9), rect(52, 72, 62, 6, C.tan, 2, C.ink, 1.4), line('M58 78 L58 112 M108 78 L108 112', C.brown, 2.4), flask(66, 60, 1), magnifier(84, 60, 7, 40),
     rect(76, 14, 38, 36, C.white, 2, C.ink, 1.4), bars(82, 44, [10, 18, 26], [BLUE, C.green, HL], 7, 4), ground),
-  /** Approach: an orange figure checks a text with a magnifier (tick and cross); a grey figure just nods. */
-  'sv1.förhållningssätt': all(greyed(fig(18, C.green, 'calm', 0.6)), greyed(sheet(30, 60, 18, 22, 3)), rect(56, 26, 30, 38, C.white, 2, C.ink, 1.4), line('M61 34 L80 34 M61 42 L78 42 M61 50 L80 50', C.grey, 1.4), tick(84, 34, 0.6), cross(84, 50, 0.45),
-    magnifier(72, 44, 9, 45), fig(100, C.orange, 'calm', 0.66), q(108, 16, 14, HL), ground),
+  /** Approach (attitude): the same pile of study books – the grey one turns away under a rain cloud; the orange one turns to it gladly, with a sun in her thoughts. */
+  'sv1.förhållningssätt': all(...range(6).map((i) => rect(44 + (i % 2) * 2, 100 - i * 10, 30, 10, [BLUE, C.red, C.green, C.yellow, C.purple, C.orange][i]!, 2, C.ink, 1.3)),
+    greyed(fig(18, C.green, 'frown', 0.62), think(22, 22, 30, 20, -1, all(cloudy(22, 20, 0.55, C.grey2), line('M16 28 l-2 4 M22 28 l-2 4 M28 28 l-2 4', C.navy, 1.4))), arrow(26, 104, 6, 104, C.ink, 2)),
+    fig(100, C.orange, 'laugh', 0.62, { hairStyle: 'long' }), think(98, 22, 30, 22, 1, all(circle(98, 22, 5, C.yellow, C.ink, 1.2), ...range(8).map((i) => { const a = (i / 8) * Math.PI * 2; return line(`M${f1(98 + Math.cos(a) * 7)} ${f1(22 + Math.sin(a) * 7)} L${f1(98 + Math.cos(a) * 9.5)} ${f1(22 + Math.sin(a) * 9.5)}`, C.gold, 1.4); }))),
+    waIn('sv1-forhs', 14, 0, arrow(88, 74, 78, 74, HL, 3)), ground),
   /** Model: the real world (grey, detailed) – arrow – a simple diagram of sea, cloud and rain. */
   'sv1.modell.4': all(greyed(rect(4, 54, 46, 52, '#bfe3f5', 3, C.ink, 1.2), tree(16, 82, 0.7), tree(40, 80, 0.8), house(28, 90, 0.7), cloudy(26, 64, 0.6), path('M4 96 C16 90 30 100 50 94 L50 106 L4 106 Z', '#5aa7e8', null)),
     arrow(52, 70, 64, 70, HL, 2.6),
