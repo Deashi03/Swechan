@@ -1,11 +1,11 @@
 {
  "id": "m.europas-bergskedjor",
  "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Europas bergskedjor",
  "titleJa": "ヨーロッパの{山脈|さんみゃく}",
- "descriptionSv": "Lär dig beskriva Europas stora bergskedjor och livet i bergen: hur man reser genom Alperna, vad man gör på en skidort och varför berg ofta blir gränser mellan länder.",
- "descriptionJa": "ヨーロッパの{大|おお}きな{山脈|さんみゃく}と{山|やま}での{暮|く}らしについて{説明|せつめい}できるようになります。アルプスの{越|こ}え{方|かた}、スキーリゾートでの{過|す}ごし{方|かた}、そして{山|やま}がなぜよく{国境|こっきょう}になるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva Europas stora bergskedjor och naturen i bergen, och varför berg ofta har skilt länder och folk från varandra.",
+ "descriptionJa": "ヨーロッパの{大|おお}きな{山脈|さんみゃく}と{山|やま}の{自然|しぜん}を{説明|せつめい}し、なぜ{山|やま}がしばしば{国|くに}や{人々|ひとびと}を{分|わ}けてきたのかを{学|まな}びます。",
  "categoryId": "R05-A06-T02",
  "tags": [
   "natur",
@@ -61,13 +61,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Genom Europas berg",
+  "titleSv": "Bergen i Europa",
   "paragraphs": [
    "Europas största bergskedja är Alperna. De går genom åtta länder, från Frankrike i väster till Österrike och Slovenien i öster. Den högsta bergstoppen är Mont Blanc, som är ungefär 4 800 meter över havet. Mont Blanc är snötäckt hela året.",
-   "Det alpina landskapet har branta sluttningar, djupa dalar och stora glaciärer. Högt upp, ovanför trädgränsen, växer bara gräs och små blommor. Många människor bor i bergsbyar nere i dalarna.",
-   "Förr var det svårt att resa över Alperna. Man fick gå över höga pass, till exempel Brennerpasset mellan Österrike och Italien. I dag finns det långa tunnlar. Gotthardbastunneln i Schweiz är 57 kilometer lång och är världens längsta tunnel för tåg.",
-   "På vintern kommer många turister till skidorterna. De åker linbana upp på berget och skidor ner. Men bergen kan vara farliga. Efter mycket snö kan det gå laviner. Varje sommar bestiger också tusentals människor Mont Blanc.",
-   "Andra stora bergskedjor i Europa är Pyrenéerna, Karpaterna och Kaukasus. Pyrenéerna är en naturlig gräns mellan Spanien och Frankrike. I Kaukasus ligger berget Elbrus, som är 5 642 meter över havet. Om man räknar Kaukasus till Europa är Elbrus Europas högsta berg."
+   "Längre ner på bergen växer ofta barrskog. Högre upp finns bara gräs och små blommor, och högst upp ligger stora glaciärer. Många människor bor i byar långt ner, där det är varmare.",
+   "Förr var det svårt att resa över Alperna. I dag finns det långa tunnlar. Gotthardbastunneln i Schweiz är 57 kilometer lång och är världens längsta tunnel för tåg. På vintern kommer många turister för att åka skidor.",
+   "Andra stora bergskedjor i Europa är Pyrenéerna, Karpaterna och Kaukasus. I Kaukasus ligger berget Elbrus, som är 5 642 meter över havet. Men det är omstritt om Kaukasus hör till Europa. Om man räknar det till Europa, är Elbrus Europas högsta berg.",
+   "Berg har ofta skilt länder från varandra. Pyrenéerna ligger till exempel mellan Spanien och Frankrike. Men under kalla kriget var det järnridån, inte ett berg, som delade Europa. I dag kan man resa fritt i stora delar av Europa och se mångfalden av språk och kulturer i bergen."
   ],
   "questions": [
    {
@@ -89,49 +89,49 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var bor många människor i Alperna?",
+    "promptSv": "Vad växer längre ner på bergen i Alperna?",
     "options": [
-     "I bergsbyar nere i dalarna",
-     "Ovanför trädgränsen",
-     "På glaciärerna",
-     "Uppe på Mont Blanc"
+     "Bara gräs",
+     "Ingenting",
+     "Bara små blommor",
+     "Barrskog"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Många människor bor i bergsbyar nere i dalarna.",
-    "explanationJa": "{多|おお}くの{人|ひと}は{谷|たに}の{山村|さんそん}に{住|す}んでいます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför var det svårt att resa över Alperna förr?",
-    "options": [
-     "Det fanns för många skidorter",
-     "Man fick gå över höga pass",
-     "Det fanns inga dalar",
-     "Man fick åka linbana"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Man fick gå över höga pass, till exempel Brennerpasset mellan Österrike och Italien.",
-    "explanationJa": "{昔|むかし}は{高|たか}い{峠|とうげ}を{越|こ}えなければなりませんでした。"
+    "correctIndex": 3,
+    "explanationSv": "Längre ner på bergen växer ofta barrskog.",
+    "explanationJa": "{山|やま}の{低|ひく}いところには、よく{針葉樹林|しんようじゅりん}があります。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Alla är överens om att Elbrus är Europas högsta berg.",
+    "correct": false,
+    "explanationSv": "Men det är omstritt om Kaukasus hör till Europa.",
+    "explanationJa": "コーカサスがヨーロッパに{入|はい}るかどうかは{意見|いけん}が{分|わ}かれているので、みんなが{同|おな}じ{考|かんが}えではありません。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Pyrenéerna är en naturlig gräns mellan Spanien och Frankrike.",
-    "correct": true,
-    "explanationSv": "Pyrenéerna är en naturlig gräns mellan Spanien och Frankrike.",
-    "explanationJa": "ピレネー{山脈|さんみゃく}はスペインとフランスの{自然|しぜん}の{境界|きょうかい}です。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Det ligger snö på Mont Blanc hela året. Berget är …”",
+    "options": [
+     "snötäckt",
+     "omstritt",
+     "europeiskt",
+     "beläget"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Mont Blanc är snötäckt hela året.",
+    "explanationJa": "モンブランは{一年中|いちねんじゅう}{雪|ゆき}に{覆|おお}われています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mont Blanc är högre än Elbrus.",
+    "statementSv": "Under kalla kriget var det ett berg som delade Europa.",
     "correct": false,
-    "explanationSv": "Den högsta bergstoppen är Mont Blanc, som är ungefär 4 800 meter över havet. … I Kaukasus ligger berget Elbrus, som är 5 642 meter över havet.",
-    "explanationJa": "エルブルス{山|さん}のほうがモンブランより{高|たか}いです。"
+    "explanationSv": "Men under kalla kriget var det järnridån, inte ett berg, som delade Europa.",
+    "explanationJa": "{冷戦|れいせん}の{間|あいだ}にヨーロッパを{分|わ}けていたのは、{山|やま}ではなく{鉄|てつ}のカーテンでした。"
    }
   ],
   "factSources": [
@@ -142,7 +142,7 @@
     "recheck": "årligen"
    },
    {
-    "text": "Brennerpasset förbinder Österrike och Italien. Gotthardbastunneln i Schweiz öppnade 2016 och är 57 kilometer lång, världens längsta järnvägstunnel.",
+    "text": "Gotthardbastunneln i Schweiz öppnade 2016 och är 57 kilometer lång, världens längsta järnvägstunnel.",
     "source": "SBB; Encyclopaedia Britannica, ”Gotthard Base Tunnel”",
     "checked": "2026-12-09",
     "recheck": "aldrig"
@@ -152,12 +152,6 @@
     "source": "Encyclopaedia Britannica, ”Pyrenees”, ”Mount Elbrus”",
     "checked": "2026-12-09",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Omkring 20 000 personer bestiger Mont Blanc varje år.",
-    "source": "Chamonix-Mont-Blanc kommun",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
    }
   ]
  },
@@ -166,8 +160,8 @@
   "discussionPoints": [
    "Har du varit i Alperna eller i andra höga berg?",
    "Vilket är det högsta berget i ditt land, och hur högt är det?",
-   "Skulle du vilja bestiga ett högt berg? Varför eller varför inte?",
-   "Vad är bäst på en skidort, tycker du?"
+   "Skulle du vilja gå upp på ett högt berg? Varför eller varför inte?",
+   "Har du åkt skidor? Var och hur gick det?"
   ]
  },
  "standard": 2
