@@ -5,7 +5,6 @@ import { getContent } from '../../content/repository';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
 import { confusedPairs, difficultItems } from '../../learning/knowledge';
 import { pendingPersonalWords } from '../../modules/savedWords';
-import { computeStats } from '../../stats/stats';
 import { getDb } from '../../storage/db';
 import { sessionConfig } from '../../config/appConfig';
 import { navigate } from '../app/router';
@@ -35,11 +34,11 @@ export function ReviewHub() {
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
+    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
   }, [today, ready]);
   useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
   if (!data) return <p className="muted">Laddar…</p>;
-  const { day, load, difficult, pairs, pending, stats } = data;
+  const { day, load, difficult, pairs, pending } = data;
 
   return (
     <div className="stack">
@@ -116,14 +115,7 @@ export function ReviewHub() {
         </section>
       )}
 
-      <section>
-        <div className="section-title">Statistik</div>
-        <div className="card small stack-sm">
-          <div>Genomförda repetitionsuppgifter: <strong>{stats.reviewsDone}</strong></div>
-          <div>Förstådda ord: <strong>{stats.levels.understood}</strong> · Aktivt behärskade: <strong>{stats.levels.active}</strong> · Långsiktigt befästa: <strong>{stats.levels.consolidated}</strong></div>
-          <div className="muted xsmall">I dag: {day.reviewTarget || '—'} ord (bara de som ska repeteras, högst {sessionConfig.maxDailyReviewCount}). Ändra taket i inställningarna.</div>
-        </div>
-      </section>
+      <p className="xsmall faint">I dag: {day.reviewTarget || '—'} ord (bara de som ska repeteras, högst {sessionConfig.maxDailyReviewCount}). Ändra taket i inställningarna. Siffror och prognos finns under <a href="#/stats">Statistik</a>.</p>
       <DevReviewTools />
     </div>
   );

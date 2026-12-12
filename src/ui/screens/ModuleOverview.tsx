@@ -22,6 +22,7 @@ import { href, navigate } from '../app/router';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { PageHeader } from '../components/PageHeader';
 
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
   { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar' },
@@ -70,10 +71,7 @@ export function ModuleOverview({ id }: { id: string }) {
   const missingPrereq = m.prerequisites.filter((p) => !completedIds.has(p));
   return (
     <div className="stack">
-      <nav className="crumbs" aria-label="Kategori">
-        <a href={href({ name: 'explore' })}>Kurser</a>
-        {catPath.map((c) => <span key={c.catalogCategoryId}>› <a href={href({ name: 'explore', categoryId: c.catalogCategoryId })}>{c.titleSv}</a></span>)}
-      </nav>
+      <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; navigate(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
       <header>
         <h1>{m.titleSv}</h1>
         <Ja text={m.titleJa} className="muted" as="div" />

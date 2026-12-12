@@ -11,6 +11,7 @@ import { Ja } from '../components/Ja';
 import { EntryView } from '../dictionary/EntryView';
 import { SearchResults } from '../dictionary/SearchResults';
 import { EntryGate } from '../app/useSenses';
+import { PageHeader } from '../components/PageHeader';
 
 /** Rows shown at a time in the word list (1.2: never all 19 000 words at once). */
 export const LIST_PAGE = 60;
@@ -61,7 +62,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   if (entryId && repo.getLexEntry(entryId)) {
     return (
       <div className="stack">
-        <button className="btn ghost small" style={{ paddingLeft: 0 }} onClick={() => history.back()}>‹ Tillbaka</button>
+        <PageHeader title="Ordbok" onBack={() => history.back()} />
         <EntryGate entryId={entryId}>
           {(entry) => <EntryView entry={entry} onOpenSense={(senseId) => navigate({ name: 'dictionary', entryId: repo.getLex(senseId)!.entry.id })} />}
         </EntryGate>

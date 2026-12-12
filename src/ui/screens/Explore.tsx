@@ -23,6 +23,7 @@ import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { ModuleCard } from './ModuleOverview';
 import { Art } from '../art/LazyArt';
+import { PageHeader } from '../components/PageHeader';
 
 /** Results per search section page (search results are a menu → paginate). */
 export const SEARCH_PAGE_SIZE = 8;
@@ -102,6 +103,7 @@ export function Explore({ categoryId }: { categoryId?: string }) {
 
   return (
     <div className="stack">
+      {cat ? <PageHeader title="Kurser" onBack={() => navigate(cat.parentCatalogCategoryId ? { name: 'explore', categoryId: cat.parentCatalogCategoryId } : { name: 'explore' })} /> : null}
       <h1>{cat ? cat.titleSv : 'Kurser'}</h1>
       <input className="input search" type="search" placeholder="Sök moduler, ämnen och ord" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Global sökning" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
