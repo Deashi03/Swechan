@@ -102,6 +102,12 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   const t = tally.toast;
   const signName = !t ? null : t.level ? (fs.avatarJonathan ? 'jonathan-skylt' as const : null) : fs.avatarUrara ? fifthMoment(t.n) : null;
   const sign = t && signName && t.id !== signDone ? t : null;
+  // 1.5: under "Minska rörelse" there is no animation whose end clears the toast, so a timer does it too.
+  useEffect(() => {
+    if (!t || signName) return;
+    const id = setTimeout(clearToast, 1700);
+    return () => clearTimeout(id);
+  }, [t?.id, signName]); // eslint-disable-line react-hooks/exhaustive-deps
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
   return (

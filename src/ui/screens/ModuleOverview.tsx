@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Art } from '../art/Art';
+import { Art } from '../art/LazyArt';
 import { useEffect, useState } from 'react';
 import type { CatalogIndex } from '../../content/catalog/catalogIndex';
 import { loadCatalog } from '../../content/catalog/loadCatalog';

@@ -12,7 +12,13 @@ import { getSettings } from '../../storage/settings';
 import { AVATARS, avatarAllowed, celebrationFor, nextTogether, type AvatarName } from './moments';
 
 const base = (): string => (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
-export const avatarUrl = (name: AvatarName, still = false): string => `${base()}avatar/${name}${still ? '.still' : ''}.webp`;
+const hashes: Record<string, string> = typeof __AVATAR_HASHES__ === 'undefined' ? {} : __AVATAR_HASHES__;
+/** 1.5: the strip's fingerprint is part of the address, so a replaced strip is never taken from an old cache. */
+export const avatarUrl = (name: AvatarName, still = false): string => {
+  const file = `${name}${still ? '.still' : ''}.webp`;
+  const v = hashes[file];
+  return `${base()}avatar/${file}${v ? `?v=${v}` : ''}`;
+};
 
 export type AvatarProps = {
   name: AvatarName;

@@ -95,7 +95,10 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
   }, [mode]);
   useEffect(() => { startSessionFx(); return () => endSessionFx(); }, []);
   const day = useLiveQuery(() => (date ? getDb().dailySessions.get(date) : undefined), [date]);
-  const pool = useLiveQuery(async () => [...new Set((await getDb().cards.toArray()).map((c) => c.senseId))], [], []);
+  // 1.5 (buggrapporten 3): the pool of words for distractors is read once when the session starts. It does not
+  // change during a session, and a live query re-read the whole table after every saved answer.
+  const [pool, setPool] = useState<string[]>([]);
+  useEffect(() => { void getDb().cards.toCollection().primaryKeys().then((keys) => setPool([...new Set(keys.map((k) => String(k)))])); }, []);
 
   const ids = mode === 'daily' ? day?.reviewPlan ?? [] : extra?.ids ?? [];
   const index = mode === 'daily' ? day?.reviewIndex ?? 0 : extra?.index ?? 0;

@@ -87,7 +87,7 @@ html.no-furigana rt { display: none; }
   transition: transform var(--t-fast), opacity var(--t-fast);
   text-decoration: none;
 }
-.btn:active { transform: scale(0.97); }
+.btn:active:not(:disabled) { transform: scale(0.97); transition-duration: 0s; }
 .btn:disabled { opacity: 0.45; cursor: default; transform: none; }
 .btn.block { width: 100%; }
 .btn.secondary { background: var(--c-surface); color: var(--c-primary); border: 1.5px solid var(--c-border); }
@@ -151,9 +151,12 @@ html.no-furigana rt { display: none; }
   display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); color: inherit;
 }
 .option .opt-key { flex-shrink: 0; line-height: 1.4; align-self: center; font-size: 12px; font-weight: 800; color: var(--c-text-muted); border: 1px solid var(--c-border); border-radius: 7px; padding: 2px 7px; }
-.option:active { transform: scale(0.99); }
+/* 1.5: the pressed state shows the moment the finger touches (iOS needs the touchstart listener in main.tsx),
+   and the right/wrong colour waits for the sound's measured delay (--lag), so that they land together. */
+.option:active:not(:disabled) { transform: scale(0.985); background: var(--c-surface-2); transition: none; }
 .option.correct { border-color: var(--c-success); background: var(--c-success-tint); box-shadow: 0 3px 0 var(--c-success); }
 .option.wrong { border-color: var(--c-error); background: var(--c-error-tint); box-shadow: 0 3px 0 var(--c-error); }
+.option.correct, .option.wrong { transition: border-color 0.1s, background 0.1s, box-shadow 0.1s; transition-delay: var(--lag, 0ms); }
 .option:disabled { cursor: default; }
 .option.dim { opacity: 0.55; }
 

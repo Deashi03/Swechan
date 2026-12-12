@@ -22,7 +22,7 @@ import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { ModuleCard } from './ModuleOverview';
-import { Art } from '../art/Art';
+import { Art } from '../art/LazyArt';
 
 /** Results per search section page (search results are a menu → paginate). */
 export const SEARCH_PAGE_SIZE = 8;

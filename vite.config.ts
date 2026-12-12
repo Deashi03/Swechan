@@ -5,6 +5,7 @@ import type { Plugin } from 'vite';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import crypto from 'node:crypto';
 import { buildLexicon } from './src/content/lexicon';
 
 
@@ -40,11 +41,44 @@ const lexicon: Plugin = {
   },
 };
 
+/**
+ * 1.5 (buggrapporten 4): the blind-test records in the word-picture register (about 576 kB) are production
+ * notes that the app never reads. They are removed from the register in the production build only; tests and
+ * tools read the file as it is.
+ */
+const stripBlindTests: Plugin = {
+  name: 'swechan-strip-blind-tests',
+  apply: 'build',
+  enforce: 'pre',
+  transform(code, id) {
+    if (!id.endsWith('/src/content/data/images/wordVisuals.json')) return null;
+    const data = JSON.parse(code) as { images: Record<string, unknown>[] };
+    for (const img of data.images) delete img.blindTest;
+    return { code: JSON.stringify(data), map: null };
+  },
+};
+
+/**
+ * 1.5 (buggrapporten 6): a short fingerprint of every avatar strip. The strips keep fixed names in public/avatar,
+ * so the app asks for `<name>.webp?v=<fingerprint>`: a replaced strip gets a new address and is never played
+ * with the timing list of another version.
+ */
+function avatarHashes(): Record<string, string> {
+  const dir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'public/avatar');
+  if (!fs.existsSync(dir)) return {};
+  const out: Record<string, string> = {};
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.webp')).sort()) {
+    out[f] = crypto.createHash('sha1').update(fs.readFileSync(path.join(dir, f))).digest('hex').slice(0, 8);
+  }
+  return out;
+}
+
 // base: './' keeps every asset path relative, so the same build works on
 // GitHub Pages (/Swechan/), any sub-path and locally. Routing is hash-based.
 export default defineConfig(({ command }) => ({
   base: './',
-  plugins: [react(), assetList, lexicon],
+  define: { __AVATAR_HASHES__: JSON.stringify(avatarHashes()) },
+  plugins: [react(), assetList, lexicon, stripBlindTests],
   // 1.2: large JSON (module index, word pictures, content) is emitted as JSON.parse("…"), which the
   // browser parses much faster than the same data as a JavaScript object literal.
   json: { stringify: true },
