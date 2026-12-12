@@ -6,13 +6,19 @@ import { APP_VERSION, sessionConfig } from '../../config/appConfig';
 import { allWordImages } from '../../content/images';
 import { getContent } from '../../content/repository';
 import { getScheduler } from '../../repetition/fsrsScheduler';
-import { downloadJson, exportBackup, hasRestorePoint, importBackup, undoLastImport } from '../../storage/backup';
+import { hasRestorePoint, importBackup, saveBackupFile, undoLastImport } from '../../storage/backup';
+import { getExcluded, includeWord } from '../../learning/excluded';
+import { getReports, removeReport, reportsAsText, REPORT_KINDS } from '../../learning/errorReports';
+import { PageHeader } from '../components/PageHeader';
+import { Segmented, SettingSlider, SettingSwitch } from '../components/Controls';
+import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
 import type { PlacementResult } from '../../storage/types';
 import { useSettings } from '../app/hooks';
 import { href, navigate } from '../app/router';
 import { toast } from '../components/Toast';
+import { Icon } from '../components/Icon';
 import { DevToolsPanel } from './DevTools';
 import { downloadEverything } from '../app/prefetch';
 
@@ -48,22 +54,10 @@ function SoundSettings() {
   return (
     <section className="card stack-sm">
       <h2>Ljud och övningar</h2>
-      <label className="row between">
-        <span>Ljudeffekter<br /><span className="xsmall muted">Rätt, fel, svit och avslutning. Skapas i appen, inga ljudfiler.</span></span>
-        <input type="checkbox" checked={s.sound} onChange={(e) => updateSettings({ sound: e.target.checked })} style={{ width: 24, height: 24 }} />
-      </label>
-      <label className="row between">
-        <span>Vibration<br /><span className="xsmall muted">På telefoner som stöder det.</span></span>
-        <input type="checkbox" checked={s.haptics} onChange={(e) => updateSettings({ haptics: e.target.checked })} style={{ width: 24, height: 24 }} />
-      </label>
-      <label className="row between">
-        <span>Ljudfördröjning: {s.audioLag} ms<br /><span className="xsmall muted">Om ljudet kommer efter animationen (till exempel med Bluetooth-hörlurar) väntar animationerna så här mycket extra.</span></span>
-        <input type="range" min={0} max={300} step={20} value={s.audioLag} onChange={(e) => updateSettings({ audioLag: Number(e.target.value) })} aria-label="Ljudfördröjning" />
-      </label>
-      <label className="row between">
-        <span>Instruktion på japanska<br /><span className="xsmall muted">En rad på japanska under uppgiften i övningarna.</span></span>
-        <input type="checkbox" checked={s.jaInstruction} onChange={(e) => updateSettings({ jaInstruction: e.target.checked })} style={{ width: 24, height: 24 }} />
-      </label>
+      <SettingSwitch label="Ljudeffekter" hint="Rätt, fel, svit och avslutning. Skapas i appen, inga ljudfiler." checked={s.sound} onChange={(v) => updateSettings({ sound: v })} />
+      <SettingSwitch label="Vibration" hint="På telefoner som stöder det." checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
+      <SettingSlider label={<>Ljudfördröjning: {s.audioLag} ms</>} hint="Om ljudet kommer efter animationen (till exempel med Bluetooth-hörlurar) väntar animationerna så här mycket extra." min={0} max={300} step={20} value={s.audioLag} onChange={(v) => updateSettings({ audioLag: v })} ariaLabel="Ljudfördröjning" />
+      <SettingSwitch label="Instruktion på japanska" hint="En rad på japanska under uppgiften i övningarna." checked={s.jaInstruction} onChange={(v) => updateSettings({ jaInstruction: v })} />
       <div className="stack-sm">
         <span>Egna uttal<br /><span className="xsmall muted">Rätta ett ord med ”Fel uttal?” vid ordet. Rättningen gäller överallt där ordet läses upp och följer med i säkerhetskopian.</span></span>
         {words.length === 0 ? <span className="xsmall muted">Inga rättade ord.</span> : (
@@ -84,6 +78,55 @@ function SoundSettings() {
   );
 }
 
+/** 1.5 (Q8): words marked "Studera inte", with undo. */
+function ExcludedWords() {
+  const list = useLiveQuery(() => getExcluded(), []);
+  const dict = useDictionarySheet();
+  if (!list?.length) return null;
+  const repo = getContent();
+  return (
+    <section className="card stack-sm">
+      <h2>Ord du inte studerar ({list.length})</h2>
+      <p className="xsmall muted" style={{ margin: 0 }}>De kommer inte i moduler eller repetition. Ångra så kommer ordet tillbaka, med det du redan har lärt dig.</p>
+      <ul className="say-list">
+        {list.map((w) => (
+          <li key={w.senseId} className="row between">
+            <button type="button" className="btn ghost small" style={{ paddingLeft: 0 }} lang="sv" onClick={() => dict.open({ senseId: w.senseId })}><strong>{repo.getLex(w.senseId)?.entry.lemma ?? w.senseId}</strong></button>
+            <button className="btn ghost small" onClick={async () => { await includeWord(w.senseId); toast('Ordet studeras igen'); }}>Ångra</button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** 1.5 (P10): the learner's error reports, ready to copy into a message. */
+function ErrorReports() {
+  const list = useLiveQuery(() => getReports(), []);
+  if (!list?.length) return null;
+  const repo = getContent();
+  const lemma = (id: string) => repo.getLex(id)?.entry.lemma ?? id;
+  const kind = (k: string) => REPORT_KINDS.find((x) => x.key === k)?.sv ?? k;
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(reportsAsText(list, lemma)); toast('Kopierat'); } catch { toast('Kunde inte kopiera'); }
+  };
+  return (
+    <section className="card stack-sm">
+      <h2>Rapporterade fel ({list.length})</h2>
+      <p className="xsmall muted" style={{ margin: 0 }}>Fel du har markerat i ordkort och ordbok. Kopiera listan och skicka den, så rättas innehållet.</p>
+      <ul className="say-list">
+        {list.map((r) => (
+          <li key={r.at} className="row between">
+            <span className="small"><strong lang="sv">{lemma(r.senseId)}</strong> · {kind(r.kind)}{r.note ? `: ${r.note}` : ''}</span>
+            <button className="btn ghost small" onClick={() => void removeReport(r.at)}>Ta bort</button>
+          </li>
+        ))}
+      </ul>
+      <button className="btn secondary block" onClick={() => void copy()}>Kopiera listan</button>
+    </section>
+  );
+}
+
 export function SettingsScreen() {
   const s = useSettings();
   const placement = useLiveQuery(() => getMeta<PlacementResult>('placement'), []);
@@ -94,10 +137,9 @@ export function SettingsScreen() {
   const file = useRef<HTMLInputElement>(null);
   useEffect(() => { getSpeech().isAvailable().then((ok) => setVoice(ok ? getSpeech().voiceName : null)); navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(null)); }, []);
 
+  const lastBackup = useLiveQuery(() => getMeta<number>('lastBackupAt'), []);
   const doExport = async () => {
-    const b = await exportBackup();
-    downloadJson(`swechan-backup-${b.exportedAt.slice(0, 10)}.json`, b);
-    toast('Säkerhetskopian är skapad');
+    if (await saveBackupFile()) toast('Säkerhetskopian är sparad');
   };
   const doImport = async (f: File) => {
     if (!confirm('Importera säkerhetskopian? Nuvarande data ersätts (en återställningspunkt sparas först).')) return;
@@ -107,8 +149,7 @@ export function SettingsScreen() {
 
   return (
     <div className="stack">
-      <button className="btn ghost small" style={{ paddingLeft: 0 }} onClick={() => navigate({ name: 'home' })}>‹ Hem</button>
-      <h1>Inställningar</h1>
+      <PageHeader title="Inställningar" onBack={() => navigate({ name: 'home' })} backLabel="Hem" />
 
       <section className="card stack-sm">
         <h2>Studier</h2>
@@ -128,34 +169,22 @@ export function SettingsScreen() {
 
       <section className="card stack-sm">
         <h2>Visning</h2>
-        <label className="row between">
-          <span>Visa furigana</span>
-          <input type="checkbox" checked={s.furigana} onChange={(e) => updateSettings({ furigana: e.target.checked })} style={{ width: 24, height: 24 }} />
-        </label>
-        <label className="row between">
+        <div className="setting">
+          <span>Utseende</span>
+          <Segmented label="Utseende" value={s.theme} onChange={(v) => updateSettings({ theme: v })} options={[{ value: 'system', label: 'System' }, { value: 'light', label: 'Ljust' }, { value: 'dark', label: 'Mörkt' }]} />
+        </div>
+        <SettingSwitch label="Visa furigana" checked={s.furigana} onChange={(v) => updateSettings({ furigana: v })} />
+        <div className="setting">
           <span>Animationer</span>
-          <select value={s.reducedMotion} onChange={(e) => updateSettings({ reducedMotion: e.target.value as never })} className="input" style={{ width: 'auto', minHeight: 40, fontSize: 'var(--fs-sm)' }}>
-            <option value="system">Följ systemet</option>
-            <option value="reduce">Minska</option>
-            <option value="full">Visa alla</option>
-          </select>
-        </label>
-        <label className="row between">
-          <span>Jonathans animationer<br /><span className="xsmall muted">Skylten vid tio i rad, firandet och de andra ställena där han visas.</span></span>
-          <input type="checkbox" checked={s.avatarJonathan} onChange={(e) => updateSettings({ avatarJonathan: e.target.checked })} style={{ width: 24, height: 24 }} />
-        </label>
-        <label className="row between">
-          <span>Uraras animationer<br /><span className="xsmall muted">Jublet vid fem i rad, firandet och hälsningarna. Avstängt står hon still på startsidan.</span></span>
-          <input type="checkbox" checked={s.avatarUrara} onChange={(e) => updateSettings({ avatarUrara: e.target.checked })} style={{ width: 24, height: 24 }} />
-        </label>
+          <Segmented label="Animationer" value={s.reducedMotion} onChange={(v) => updateSettings({ reducedMotion: v })} options={[{ value: 'system', label: 'System' }, { value: 'reduce', label: 'Färre' }, { value: 'full', label: 'Alla' }]} />
+        </div>
+        <SettingSwitch label="Jonathans animationer" hint="Skylten vid tio i rad, firandet och de andra ställena där han visas." checked={s.avatarJonathan} onChange={(v) => updateSettings({ avatarJonathan: v })} />
+        <SettingSwitch label="Uraras animationer" hint="Jublet vid fem i rad, firandet och hälsningarna. Avstängt står hon still på startsidan." checked={s.avatarUrara} onChange={(v) => updateSettings({ avatarUrara: v })} />
         <div className="row between">
           <span>Uppläsning (svensk röst)<br /><span className="xsmall muted">{voice === undefined ? 'Kontrollerar…' : voice ? `Röst: ${voice}` : 'Ingen svensk röst hittades på enheten'}</span></span>
           {voice && <button className="btn secondary small" onClick={() => getSpeech().speak('Hej! Välkommen till Swechan.', { rate: s.ttsRate })}>Testa</button>}
         </div>
-        <label className="row between">
-          <span>Taltempo</span>
-          <input type="range" min={0.6} max={1.2} step={0.1} value={s.ttsRate} onChange={(e) => updateSettings({ ttsRate: Number(e.target.value) })} aria-label="Taltempo" />
-        </label>
+        <SettingSlider label={<>Taltempo: {Math.round(s.ttsRate * 100)} %</>} min={0.6} max={1.2} step={0.1} value={s.ttsRate} onChange={(v) => updateSettings({ ttsRate: v })} ariaLabel="Taltempo" />
         <div className="xsmall muted">Studiedatum: enhetens lokala tid{s.timeZone ? ` (fast tidszon: ${s.timeZone})` : ''}. En ny studiedag börjar klockan 0{sessionConfig.dayStartHour}.00, så att öva efter midnatt räknas till kvällen innan.</div>
       </section>
 
@@ -163,8 +192,9 @@ export function SettingsScreen() {
 
       <section className="card stack-sm">
         <h2>Säkerhetskopia</h2>
-        <p className="small muted">Din progression sparas bara lokalt på den här enheten. Lokal lagring är inte en permanent säkerhetskopia – exportera regelbundet och spara filen t.ex. i iCloud Drive.</p>
-        <button className="btn block" onClick={doExport}>Exportera progression</button>
+        <p className="small muted">Din progression sparas bara på den här telefonen. Spara en säkerhetskopia i Filer (till exempel iCloud Drive) ungefär varannan månad; appen påminner dig. Med ”Importera” läser appen tillbaka filen.</p>
+        <p className="xsmall muted" style={{ margin: 0 }}>{lastBackup ? `Senast sparad ${new Date(lastBackup).toLocaleDateString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'Ingen säkerhetskopia sparad ännu.'}</p>
+        <button className="btn block" onClick={doExport}><Icon name="share" size={18} /> Spara säkerhetskopia</button>
         <button className="btn secondary block" onClick={() => file.current?.click()}>Importera säkerhetskopia</button>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) doImport(f); e.target.value = ''; }} />
         {importMsg && <p className="small" role="status">{importMsg}</p>}
@@ -181,9 +211,11 @@ export function SettingsScreen() {
 
       <OfflineDownload />
 
-      <DevToolsPanel />
+      <ExcludedWords />
 
-      <a className="card clickable" href={href({ name: 'stats' })} style={{ textDecoration: 'none' }}><strong>Statistik och kunskapsutveckling ›</strong></a>
+      <ErrorReports />
+
+      <DevToolsPanel />
 
       <details className="card small">
         <summary><strong>Bildkällor</strong></summary>

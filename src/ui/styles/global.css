@@ -263,7 +263,7 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--sp-4) 0; }
 .section-title { font-size: var(--fs-sm); font-weight: var(--fw-bold); color: var(--c-text-muted); text-transform: uppercase; letter-spacing: 0.04em; margin: var(--sp-6) 0 var(--sp-2); }
 .crumbs { font-size: var(--fs-sm); color: var(--c-text-muted); display: flex; flex-wrap: wrap; gap: 4px; }
 .crumbs button { background: none; border: 0; padding: 0; color: var(--c-primary); cursor: pointer; font: inherit; }
-.step-num { width: 32px; height: 32px; border-radius: 50%; background: white; display: flex; align-items: center; justify-content: center; font-weight: var(--fw-bold); flex-shrink: 0; }
+.step-num { width: 32px; height: 32px; border-radius: 50%; background: var(--c-surface); display: flex; align-items: center; justify-content: center; font-weight: var(--fw-bold); flex-shrink: 0; }
 .step-num.done { background: var(--c-primary); color: white; }
 .bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 90px; }
 .bar-chart span { flex: 1; background: var(--c-primary-soft); border-radius: 4px 4px 0 0; min-height: 2px; }
@@ -312,7 +312,7 @@ a.list-item { text-decoration: none; color: inherit; }
 .art svg { width: 100%; height: 100%; display: block; }
 
 /* Word pictures (0.6) */
-.word-image { display: inline-block; flex-shrink: 0; border-radius: 16px; overflow: hidden; background: #f6f2ea; line-height: 0; }
+.word-image { display: inline-block; flex-shrink: 0; border-radius: 16px; overflow: hidden; background: #f6f2ea; line-height: 0; filter: var(--paper-filter, none); }
 .word-image svg { width: 100%; height: 100%; display: block; }
 .word-image.photo { object-fit: cover; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); border: 3px solid #fff; outline: 1px solid var(--c-border); }
 /* Kvalitetsplanen A3: the pulse starts after 300 ms, so a picture that is (almost) ready never flickers. */
@@ -416,3 +416,37 @@ html[data-tab-slide='fade']::view-transition-new(root) { animation: tab-fade-in 
 .stairs { display: flex; flex-direction: column; gap: 10px; }
 .stair { display: flex; flex-direction: column; gap: 4px; padding-left: calc(var(--i) * 10px); }
 .stair-bar { height: 8px; border-radius: var(--r-pill); background: linear-gradient(90deg, var(--c-primary-soft), var(--c-primary)); transition: width var(--t-normal); }
+
+/* 1.5 (U2): switches and sliders instead of the native checkboxes. The input stays a checkbox for screen readers. */
+input[type='checkbox'].switch {
+  appearance: none; -webkit-appearance: none; flex: none; position: relative; width: 51px; height: 31px; margin: 0;
+  border-radius: var(--r-pill); background: var(--c-border); cursor: pointer; transition: background var(--t-normal) var(--ease-out);
+}
+input[type='checkbox'].switch::after {
+  content: ''; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); transition: transform var(--t-normal) var(--ease-out);
+}
+input[type='checkbox'].switch:checked { background: var(--c-success); }
+input[type='checkbox'].switch:checked::after { transform: translateX(20px); }
+input[type='checkbox'].switch:focus-visible { outline: 2px solid var(--c-primary); outline-offset: 2px; }
+input[type='range'].slider {
+  -webkit-appearance: none; appearance: none; width: 100%; height: 28px; background: transparent; margin: 0;
+  --pct: 50%;
+}
+input[type='range'].slider::-webkit-slider-runnable-track {
+  height: 6px; border-radius: var(--r-pill);
+  background: linear-gradient(90deg, var(--c-primary) var(--pct), var(--c-border) var(--pct));
+}
+input[type='range'].slider::-moz-range-track { height: 6px; border-radius: var(--r-pill); background: var(--c-border); }
+input[type='range'].slider::-moz-range-progress { height: 6px; border-radius: var(--r-pill); background: var(--c-primary); }
+input[type='range'].slider::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 26px; height: 26px; margin-top: -10px; border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3), 0 0 0 0.5px rgba(0, 0, 0, 0.08);
+}
+input[type='range'].slider::-moz-range-thumb { width: 26px; height: 26px; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
+.setting { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); }
+.setting-col { display: flex; flex-direction: column; gap: var(--sp-2); }
+.setting-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.seg { display: inline-flex; background: var(--c-surface-2); border-radius: var(--r-pill); padding: 3px; gap: 2px; }
+.seg button { border: 0; background: transparent; color: var(--c-text-muted); font: inherit; font-size: var(--fs-xs); font-weight: 700; padding: 6px 12px; border-radius: var(--r-pill); min-height: 32px; cursor: pointer; transition: background var(--t-fast), color var(--t-fast); }
+.seg button[aria-pressed='true'] { background: var(--c-surface); color: var(--c-text); box-shadow: var(--shadow-sm); }

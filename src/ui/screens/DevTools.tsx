@@ -31,11 +31,11 @@ export function DevToolsPanel() {
       {st.clockOffsetDays !== 0 && <button className="btn ghost small" onClick={async () => setSt(await updateDevState({ clockOffsetDays: 0 }))}>Tillbaka till riktigt datum</button>}
       <label className="row between small">
         <span>Lås upp alla modulsteg</span>
-        <input type="checkbox" checked={st.unlockAllSteps} onChange={async (e) => setSt(await updateDevState({ unlockAllSteps: e.target.checked }))} style={{ width: 24, height: 24 }} />
+        <input type="checkbox" className="switch" checked={st.unlockAllSteps} onChange={async (e) => setSt(await updateDevState({ unlockAllSteps: e.target.checked }))} />
       </label>
       <label className="row between small">
         <span>Testknappar i frågorna (Test: rätt / Test: fel)</span>
-        <input type="checkbox" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} style={{ width: 24, height: 24 }} />
+        <input type="checkbox" className="switch" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} />
       </label>
       <SimulateButtons />
       <AudioSync />

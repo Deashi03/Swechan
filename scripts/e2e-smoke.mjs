@@ -281,7 +281,7 @@ try {
 
   // 22: export -----------------------------------------------------------------
   await page.goto(`${BASE}#/settings`);
-  const [dl] = await Promise.all([page.waitForEvent('download'), click('Exportera progression')]);
+  const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
   assert(backup.format === 'swechan-backup' && backup.data.cards.length > 25 && backup.data.dailySessions.length === 2, 'export contains progress');
@@ -321,7 +321,7 @@ try {
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
   await page.goto(`${BASE}#/settings`);
-  const [dl2] = await Promise.all([page.waitForEvent('download'), click('Exportera progression')]);
+  const [dl2] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const backup2 = JSON.parse(fs.readFileSync(await dl2.path(), 'utf8'));
   const newCards = backup2.data.cards.filter((c) => ['s.potatis.1', 's.morot.1', 's.skala.1'].includes(c.senseId));
   assert(newCards.length >= 3, `words from the new module became review cards (${newCards.length})`);

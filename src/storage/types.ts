@@ -200,6 +200,8 @@ export type Settings = {
   avatarJonathan: boolean;
   /** 1.4.3: show Urara's animations. Off: only her still picture in the home header remains. */
   avatarUrara: boolean;
+  /** 1.5 (U7): colour theme. 'system' follows the device. */
+  theme: 'system' | 'light' | 'dark';
 };
 
 export type PlacementResult = {

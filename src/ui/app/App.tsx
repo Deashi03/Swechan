@@ -56,6 +56,21 @@ export function App() {
     html.classList.toggle('full-motion', settings.reducedMotion === 'full');
   }, [settings.furigana, settings.reducedMotion]);
 
+  // 1.5 (U7): dark mode – 'system' leaves the choice to prefers-color-scheme in tokens.css.
+  useEffect(() => {
+    const html = document.documentElement;
+    if (settings.theme === 'system') delete html.dataset.theme;
+    else html.dataset.theme = settings.theme;
+    const sync = () => {
+      const dark = settings.theme === 'dark' || (settings.theme === 'system' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0f1421' : '#f7f8fa');
+    };
+    sync();
+    const mq = window.matchMedia?.('(prefers-color-scheme: dark)');
+    mq?.addEventListener?.('change', sync);
+    return () => mq?.removeEventListener?.('change', sync);
+  }, [settings.theme]);
+
   useEffect(() => { void loadAcceptedAnswers(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
 
