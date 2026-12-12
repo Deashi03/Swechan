@@ -4,12 +4,12 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Argument och premiss",
  "titleJa": "{論証|ろんしょう}と{前提|ぜんてい}",
- "descriptionSv": "Lär dig hur ett argument är byggt av premisser och slutsats, skillnaden mellan deduktion och induktion och hur man känner igen vanliga argumentationsfel i en diskussion.",
- "descriptionJa": "{論証|ろんしょう}が{前提|ぜんてい}と{結論|けつろん}からどう{組|く}み{立|た}てられているか、{演繹|えんえき}と{帰納|きのう}の{違|ちが}い、そして{議論|ぎろん}でよくある{論証|ろんしょう}の{誤|あやま}りの{見分|みわ}け{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig hur ett argument är byggt av premisser, slutledning och slutsats, varför man inte ska dra slutsatser för snabbt och hur man känner igen två vanliga fel i en diskussion.",
+ "descriptionJa": "{論証|ろんしょう}が{前提|ぜんてい}・{推論|すいろん}・{結論|けつろん}からどのように{組|く}み{立|た}てられているか、なぜ{急|いそ}いで{結論|けつろん}を{出|だ}してはいけないか、そして{議論|ぎろん}でよくある{二|ふた}つの{誤|あやま}りの{見分|みわ}け{方|かた}を{学|まな}びます。",
  "categoryId": "R04-A04-T01",
  "tags": [
   "filosofi",
-  "tänkande",
+  "logik",
   "argumentation"
  ],
  "level": "B2",
@@ -61,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett argument i tre delar",
+  "titleSv": "Hur ett argument är byggt",
   "paragraphs": [
-   "Karin ritar ett argument på tavlan. Överst står två premisser och under dem en slutsats. – Ett argument är ett resonemang där premisserna ska ge oss skäl att tro på slutsatsen, säger hon. Själva steget från premisserna till slutsatsen kallas en slutledning.",
-   "– Redan Aristoteles skrev om två sorters slutledningar. Vid deduktion går man ofta från det allmänna till det särskilda. Om premisserna är sanna, måste slutsatsen vara sann. Vid induktion går man från många fall till en regel. Solen har gått upp varje morgon, och därför tror vi att den går upp i morgon också. Men det kan vi aldrig veta helt säkert.",
-   "Sedan får klassen argumentera om en fråga: ska skoldagen börja klockan nio i stället för åtta? Sara har ett bärande argument: forskning visar att tonåringar sover bättre och lär sig mer om de får sova längre. Det låter både övertygande och hållbart.",
-   "Jonas har en invändning: – Sara vill att vi ska sova hela dagen och aldrig plugga! – Det är en halmgubbe, säger Karin. Det har hon inte sagt. Sedan säger Jonas: – Hon är alltid trött, så vem bryr sig om vad hon tycker? – Och det är ett personangrepp, säger Karin. Båda är vanliga argumentationsfel.",
-   "Till sist säger Erik: – Skolan ska börja klockan åtta, för det är rätt tid att börja. – Det är ett cirkelresonemang, svarar Karin. Du ger inget nytt skäl. Men ett bra motargument skulle kunna vara att många föräldrar börjar jobba tidigt."
+   "Ett argument består av premisser och en slutsats. Premisserna är de påståenden som man bygger på. Slutsatsen är det man vill visa. Steget från premisserna till slutsatsen kallas en slutledning.",
+   "Ett klassiskt exempel är: ”Alla människor kommer att dö. Sokrates är en människa.” Slutsatsen att Sokrates kommer att dö följer av de två premisserna. Man kan härleda slutsatsen steg för steg. Om premisserna är sanna och slutledningen är riktig, måste slutsatsen också vara sann.",
+   "Vi drar slutsatser hela tiden i vardagen, men ofta för snabbt. Kenji ser att Sara inte svarar på hans meddelande och tror att hon är arg. Det är en förhastad slutsats. Hon kanske bara sover.",
+   "I en diskussion vill man att ens argument ska vara övertygande. Men ett argument kan låta övertygande utan att vara hållbart. Ett hållbart argument klarar kritik. Ett vanligt fel är en halmgubbe: man ändrar det den andra personen har sagt till något svagare och argumenterar sedan mot det. Om Sara säger att skolan ska börja senare, och Ali svarar ”Sara vill att vi ska sova hela dagen”, bygger Ali en halmgubbe.",
+   "Ett annat fel är ett cirkelresonemang. Då finns slutsatsen redan i premisserna. ”Skolan ska börja klockan åtta, för det är rätt tid att börja” ger inget nytt skäl. Argumentet går bara runt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kallar Karin steget från premisserna till slutsatsen?",
+    "promptSv": "Vad kallas steget från premisserna till slutsatsen?",
     "options": [
-     "En slutledning",
-     "En invändning",
+     "En premiss",
      "En halmgubbe",
-     "En deduktion"
+     "En slutledning",
+     "Ett cirkelresonemang"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Själva steget från premisserna till slutsatsen kallas en slutledning.",
-    "explanationJa": "{前提|ぜんてい}から{結論|けつろん}へ{進|すす}む{一歩|いっぽ}は「{推論|すいろん}」と{呼|よ}ばれます。"
+    "correctIndex": 2,
+    "explanationSv": "Steget från premisserna till slutsatsen kallas en slutledning.",
+    "explanationJa": "{前提|ぜんてい}から{結論|けつろん}へ{進|すす}む{一歩|いっぽ}は「slutledning（{推論|すいろん}）」と{呼|よ}ばれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "inference",
-    "promptSv": "Vad vill Karin visa när hon talar om solen?",
-    "options": [
-     "Att deduktion alltid är fel",
-     "Att en induktion inte är helt säker",
-     "Att Aristoteles bodde i Grekland",
-     "Att solen inte går upp i morgon"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Solen har gått upp varje morgon … Men det kan vi aldrig veta helt säkert.",
-    "explanationJa": "{帰納|きのう}による{結論|けつろん}は、もっともらしくても{完全|かんぜん}には{確|たし}かではありません。"
+    "statementSv": "Kenji vet säkert att Sara är arg.",
+    "correct": false,
+    "explanationSv": "Hon kanske bara sover.",
+    "explanationJa": "サラはただ{寝|ね}ているだけかもしれません。ケンジの{結論|けつろん}は{早|はや}まったものです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilket är Saras bärande argument?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Det är en … slutsats. Du har inte tänkt efter.”",
     "options": [
-     "Alla elever vill sova hela dagen",
-     "Föräldrarna börjar jobba tidigt",
-     "Tonåringar sover bättre och lär sig mer om de får sova längre",
-     "Skolan har alltid börjat klockan nio"
+     "förhastad",
+     "hållbar",
+     "övertygande",
+     "riktig"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Forskning visar att tonåringar sover bättre och lär sig mer om de får sova längre.",
-    "explanationJa": "{十代|じゅうだい}の{若者|わかもの}は{長|なが}く{眠|ねむ}るとよく{眠|ねむ}れ、よく{学|まな}べるという{研究|けんきゅう}です。"
+    "correctIndex": 0,
+    "explanationSv": "Det är en förhastad slutsats.",
+    "explanationJa": "よく{考|かんが}えずに{急|いそ}いで{出|だ}した{結論|けつろん}は「förhastad（{早|はや}まった）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "När Jonas säger att Sara alltid är trött, gör han ett personangrepp.",
-    "correct": true,
-    "explanationSv": "– Och det är ett personangrepp, säger Karin.",
-    "explanationJa": "{意見|いけん}ではなくサラ{本人|ほんにん}を{攻撃|こうげき}しています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "cause",
-    "statementSv": "Eriks argument är bra, eftersom han ger ett nytt skäl.",
+    "focus": "detail",
+    "statementSv": "Ett argument som låter övertygande är alltid hållbart.",
     "correct": false,
-    "explanationSv": "Det är ett cirkelresonemang, svarar Karin. Du ger inget nytt skäl.",
-    "explanationJa": "エリックは{新|あたら}しい{理由|りゆう}を{挙|あ}げていないので、{循環論法|じゅんかんろんぽう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Aristoteles skilde mellan deduktiva och induktiva slutledningar.",
-    "source": "Nationalencyklopedin, ”deduktion”, ”induktion”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Men ett argument kan låta övertygande utan att vara hållbart.",
+    "explanationJa": "{説得力|せっとくりょく}があるように{聞|き}こえても、{批判|ひはん}に{耐|た}えられるとは{限|かぎ}りません。"
    },
    {
-    "text": "Exemplet med att solen går upp varje morgon används sedan David Hume ofta för att visa att induktiva slutsatser aldrig är helt säkra.",
-    "source": "Nationalencyklopedin, ”induktion”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Forskning om dygnsrytm visar att tonåringar ofta somnar senare och mår bättre av senare skolstart.",
-    "source": "American Academy of Pediatrics, ”School Start Times for Adolescents” (2014)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är ”Skolan ska börja klockan åtta, för det är rätt tid att börja” ett svagt argument?",
+    "options": [
+     "Det är ett personangrepp",
+     "Det har för många premisser",
+     "Det bygger på induktion",
+     "Det ger inget nytt skäl"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "”Skolan ska börja klockan åtta, för det är rätt tid att börja” ger inget nytt skäl.",
+    "explanationJa": "{結論|けつろん}がすでに{前提|ぜんてい}に{含|ふく}まれていて、{新|あたら}しい{理由|りゆう}がない{循環論法|じゅんかんろんぽう}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni argumenterar för och emot en fråga och letar efter argumentationsfel.",
+  "scenarioSv": "Ni argumenterar för och emot en fråga och letar efter fel i argumenten.",
   "discussionPoints": [
    "Ska skoldagen börja senare? Ge ett argument med två premisser.",
-   "Vilket motargument är starkast mot din åsikt?",
+   "Har du någon gång dragit en förhastad slutsats? Vad hände?",
    "Har du hört någon bygga en halmgubbe i en debatt? Berätta.",
-   "Varför är personangrepp vanliga, fast de inte är hållbara argument?"
+   "Vad gör ett argument övertygande för dig?"
   ]
  },
  "standard": 2
