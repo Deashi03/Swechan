@@ -86,7 +86,15 @@ Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen 
 - **Statistik** (`stats/stats.ts`).
 
 ### Inställningar (meta `settings`)
-Utöver tidigare fält finns från 1.0 `sound` (ljudeffekter), `haptics` (vibration), `audioLag` (ljudfördröjning 0–300 ms) och `jaInstruction` (instruktion på japanska). Saknade fält får standardvärden när inställningarna läses, så ingen migrering behövs.
+Utöver tidigare fält finns från 1.0 `sound` (ljudeffekter), `haptics` (vibration), `audioLag` (ljudfördröjning 0–300 ms) och `jaInstruction` (instruktion på japanska), från 1.4.3 `avatarJonathan` och `avatarUrara`, och från 1.5 `theme` (`system | light | dark`). Saknade fält får standardvärden när inställningarna läses, så ingen migrering behövs.
+
+### Meta-nycklar från 1.5
+Alla är valfria, saknas de används standardvärdet, och de följer med säkerhetskopian (hela `meta` exporteras). Ingen ny databasversion.
+- `lastBackupAt` (ms): senaste sparade säkerhetskopia. Påminnelsen visas 60 dagar efter den (eller efter `installDate`).
+- `moduleQueue` (`string[]`, modul-id, högst 20): *Min kö*. Färdiga moduler hoppas över.
+- `excludedWords` (`{ senseId, at, card? }[]`): ord som inte studeras. `card` är det borttagna repetitionskortet, så att Ångra ger tillbaka schema och historik.
+- `errorReports` (`{ senseId, kind, note?, at }[]`): "Rapportera fel".
+- `recentLookups` (`string[]`, post-id, högst 10, nyast först): senaste uppslag i ordboken.
 
 ### Studiedag
 Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett pass kl. 01 räknas till föregående dag, både för dagens pass, streak och "kommer igen i morgon".

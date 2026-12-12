@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.4.3 (2026-12-11) · **Senast uppdaterad:** 2026-12-11 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.5 (2026-12-12) · **Senast uppdaterad:** 2026-12-12 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -18,6 +18,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - **1.3.2 (2026-12-11):** ingen vit skärm efter "Simulera studier" (dagens pass skapades i en databasfråga som bara får läsa) och en felruta i stället för vit skärm vid fel. Se `changelog/2026-12-11-1.3.2-vit-skarm.md`. Publiceras tillsammans med animationerna.
   - **1.4 (2026-12-11):** avatarerna Jonathan och Urara (rapporten "Var avatarerna ska placeras i Swechan"): Jonathan står i startsidans huvud (vinkar första öppningen för dagen, peppar efter en freeze, säger god natt efter kl. 21 när dagen är klar), håller upp en skylt med antalet var tionde rätt i rad, och firar tillsammans med Urara när ett pass är klart. Tretton animationer är inlagda, elva vilar. Se `changelog/2026-12-11-1.4-avatarer.md`.
   - **1.4.3 (2026-12-11):** ordkortet scrollar aldrig (litet huvud från andra delen, "Mer om ordet" uppdelat i Böjning, Andra betydelser och Jämför med, sidbrytning när ett block inte får plats, "Fel uttal?" i kantmenyn; nytt test `npm run e2e:wordcards`), testknapparna även i dra-frågan och en/ett-frågan, Urara jublar vid 5, 15, 25 i rad, och brytare för Jonathans och Uraras animationer i Inställningar. Se `changelog/2026-12-11-1.4.3-ordkort-figurer.md`.
+  - **1.5 (2026-12-12):** svenska och japanska på samma kort, ljudet i takt med animationerna (mätt fördröjning, verktyget Ljudsynk), "Fler val" i en ⋯-knapp nere till vänster, flikar som glider som iPhones hemskärm, Statistik som egen flik, och produktägarens val ur rapporten: progressionen behålls mellan versioner, dagen räknas med repetition ELLER modul, prognos, påminnelse om säkerhetskopia, Min kö, egen framsteg i Kurser, Studera inte / Ta bort ur repetitionen, senaste uppslag och Lägg till i repetitionen, mörkt läge, egna reglage, svarstiden räknas inte längre, diktamen, skriv ordet i en mening (mogna ord), en/ett i repetitionen, Träna paret, sammansatta ord och Rapportera fel. Dessutom rättelserna ur felrapporten. Se `changelog/2026-12-12-1.5-val-ur-rapporten.md`.
   - **1.4.2 (2026-12-11):** ljudet på iPhone (iOS 26, hemskärmsapp): uppläsningen låses upp vid första tryckningen och hittar den svenska rösten även när röstlistan kommer sent eller är tom, ljudeffekterna väcks när fingret släpps och ljudmotorn byggs om i stället för att fastna efter bakgrund. Se `changelog/2026-12-11-1.4.2-ljud-iphone.md`.
   - **1.4.1 (2026-12-11):** utvecklarknapparna "Test: rätt" och "Test: fel" i varje fråga (av/på i Utvecklarverktyg, tas bort senare), ordklassen under frågan ("verb · 動詞"), "att", "en" och "ett" framför ett skrivet svar räknas inte som fel (stavfel är fortfarande fel), och Urara i stället för Jonathan i startsidans huvud (hälsar med peace-tecken, peppar efter en freeze, vilar efter kl. 21). Se `changelog/2026-12-11-1.4.1-testgenvagar-ordklass.md`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.
@@ -30,7 +31,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Matchningstest för symbolbilder, manuellt bildspår i stället för "ingen bild", rörelse i motiv (`moving()`).
   - Betydelser: `order`, `level` och `inflection` per betydelse, `senseInventory` per post (`tools/production/senses.py`).
 - **Regler som stoppas av validering och tester:** kontrollerat ordförråd, furigana, förklaringar för B2-ord och svårare, 15–20 ord per modul, bild eller manuellt spår för varje modulord, blindtest för symbol- och adjektivbilder, kvalitetsspärren och kontraktet.
-- **Utvecklingsläge är på.** `devConfig.resetProgressOnUpdate = true`: varje ny `APP_VERSION` nollställer all progression. Det är produktägarens önskemål under utvecklingen, och en återställningspunkt sparas. Läget måste stängas av innan appen används på riktigt. Ändra det aldrig utan produktägarens besked.
+- **Progressionen behålls mellan versioner** från 1.5 (`devConfig.resetProgressOnUpdate = false`, produktägarens beslut 12 december). "Nollställ allt" finns i Utvecklarverktyg och sparar en återställningspunkt. Utvecklarverktygen döljer produktägaren själv senare (Q9).
 
 ## Nästa steg
 
@@ -40,8 +41,8 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
    - Arbetet görs av Opus (produktägarens val).
 2. Mänsklig granskning av språket: `quality/uncertainties.md`.
 3. Test på fysisk iPhone: Safari/WebKit, riktig svensk röst och "Lägg till på hemskärmen". Inget av detta är testat ännu. Från 1.0 gäller det särskilt ljudeffekter och vibration, automatisk uppläsning i hörövningar, att övningsramen ryms på skärmen med tangentbordet uppe, och dra-till-betydelse med fingret.
-4. Kvar från rapporten: "Studera inte det här ordet" (väntar på produktägarens beslut).
-5. Repetitionsmotorn E4–E6 (1.5; kallas 1.4 i planen, men 1.4 blev avatarerna): böjning utan grundform, en/ett i repetitionen, prognos och dagsstatistik (`docs/REPETITION_PLAN_1.3.md`). Jämför mätpunkterna i svaren med simuleringen när det finns verkliga data.
+4. Test av 1.5 på iPhone: ljudsynken (Utvecklarverktyg → Ljudsynk), flikarnas glidning, mörkt läge, delningsbladet för säkerhetskopian och diktamen med den svenska rösten.
+5. Repetitionsmotorn, resten (nu **1.6**; kallades 1.5, och 1.4 i `docs/REPETITION_PLAN_1.3.md`): repetitionsbördan (minnesmål, tak, längre intervall – produktägaren 12 december: "Vi lämnar det problemet för en senare uppdatering") och böjning utan grundform. En/ett i repetitionen och prognosen kom i 1.5. Jämför mätpunkterna i svaren med simuleringen när det finns verkliga data.
 6. Offline: från 1.2 sparas bara påbörjade moduler och orden som repeteras automatiskt; resten laddas när det behövs eller med "Ladda ner allt för offline". Testa offline på iPhone.
 
 ## Saknade bilder

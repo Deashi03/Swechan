@@ -18,7 +18,7 @@ export const TABS: { route: Route; label: string; icon: string; match: Route['na
   { route: { name: 'dictionary' }, label: 'Ordbok', icon: 'book', match: ['dictionary'] },
 ];
 
-/** The tab a route belongs to, or -1 for pages outside the tabs (Inställningar). */
+/** The tab a route belongs to (Inställningar belongs to Hem), or -1 for the focus pages outside the tabs. */
 export function tabIndexOf(r: Route): number {
   return TABS.findIndex((t) => t.match.includes(r.name));
 }
@@ -43,9 +43,11 @@ function settled(maxMs = 140): Promise<void> {
       const main = document.querySelector('.screen');
       const loading = !main || main.childElementCount === 0 || /Laddar…/.test(main.textContent ?? '');
       if (!loading || performance.now() - start > maxMs) resolve();
-      else requestAnimationFrame(check);
+      else setTimeout(check, 16);
     };
-    requestAnimationFrame(check);
+    // Timers, not requestAnimationFrame: the browser does not draw frames while the transition waits for the
+    // new page, so an animation-frame loop would never run and the transition would time out after 4 s.
+    setTimeout(check, 0);
   });
 }
 

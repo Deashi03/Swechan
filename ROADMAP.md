@@ -246,8 +246,14 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.4.1 – Testgenvägar, ordklass och Urara på startsidan (klar)
 - "Test: rätt"/"Test: fel" i frågorna (utvecklare), ordklassen under frågan, "att"/"en"/"ett" framför ett skrivet svar räknas inte som fel, och Urara i startsidans huvud.
 
-## v1.5 – Repetitionsmotorn E4–E6 (planerad; hette 1.4 i `docs/REPETITION_PLAN_1.3.md`)
-- Böjning utan grundform, en/ett i repetitionen, prognos ("i morgon väntar …") och dagsstatistik.
+## v1.4.3 – Ordkortet utan scroll och figurbrytare (klar)
+
+## v1.5 – Ordkortet, ljudsynk, glidande flikar, Statistik och valen ur rapporten (klar)
+- Svenska och japanska på samma kort, ljud i takt, ⋯-knapp i stället för kantfliken, glidande flikar, Statistik som flik, progressionen behålls, dagen med repetition ELLER modul, prognos, säkerhetskopia var 60:e dag, Min kö, egen framsteg i Kurser, Studera inte, senaste uppslag, mörkt läge, diktamen, skriv i mening, en/ett, Träna paret, sammansatta ord, Rapportera fel och rättelserna ur felrapporten.
+
+## v1.6 – Repetitionsmotorn, resten (planerad; hette tidigare 1.5, och 1.4 i `docs/REPETITION_PLAN_1.3.md`)
+- Repetitionsbördan: minnesmål, tak och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
+- Böjning utan grundform.
 
 ## Senare – två spår per release
 - Nytt överämne (nästa enligt katalogen efter *Människan & hälsa*) som räknas som klart först när varje modulord har visualisering.

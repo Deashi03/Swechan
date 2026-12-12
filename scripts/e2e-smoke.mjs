@@ -247,7 +247,7 @@ try {
   await doModule('Hemmet', { checks: true });
 
   // 18–19: day completed, streak updated ------------------------------------
-  assert(await visible(page.getByText('Klart för idag!')), 'daily session completed');
+  assert(await visible(page.getByText('Dagen är klar')), 'daily session completed');
   assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'streak is 1 after day 1');
   await shot('06-home-day1-done');
 
@@ -265,10 +265,17 @@ try {
   await runExercises('Dagens repetition är klar!');
   await shot('08-review-done');
   await click('Till startsidan');
-  assert(await visible(page.getByText('1 del kvar')), 'only module left on day 2');
-  await click('Starta dagens modul');
-  await doModule('Material');
+  // 1.5 (Q3): the review alone completes the day; the module is offered as optional.
+  assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
   assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
+  await click('Gör en modul också (frivilligt)');
+  await doModule('Material');
+  assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'the optional module does not count twice');
+
+  // 1.5 (U5, 1.4.4 point 4): Statistik is a tab, and switching tabs glides without errors.
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Statistik' }).click();
+  assert(await visible(page.getByRole('heading', { name: 'Statistik' })), 'Statistik tab opens');
+  await shot('08b-stats');
 
   // Explore + dictionary tabs -------------------------------------------------
   await page.getByRole('link', { name: 'Kurser' }).click();

@@ -130,7 +130,7 @@ function MyQueue({ progress }: { progress: Map<string, ModuleProgressRecord> }) 
 
 function OverallLine({ ids, progress }: { ids: string[]; progress: Map<string, ModuleProgressRecord> }) {
   const done = ids.filter((id) => progress.get(id)?.status === 'completed').length;
-  return <p className="small muted" style={{ margin: 0 }}>Du har gjort <strong>{done}</strong> av {ids.length} moduler. Välj ett område.</p>;
+  return <p className="small muted" style={{ margin: 0 }}>Du har gjort <strong>{done.toLocaleString('sv-SE')}</strong> av {ids.length.toLocaleString('sv-SE')} moduler. Välj ett område.</p>;
 }
 
 export function Explore({ categoryId }: { categoryId?: string }) {
