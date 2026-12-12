@@ -119,7 +119,7 @@ describe('planned modules cannot be started as lessons', () => {
 describe('validator catches structural problems (synthetic fixtures, tests only)', () => {
   const cat = (id: string, parent: string | null) => ({ catalogCategoryId: id, parentCatalogCategoryId: parent, titleSv: `Test ${id}`, titleJa: null });
   const mod = (id: string, c: string, extra: object = {}) => ({ catalogId: id, catalogCategoryId: c, titleSv: `Test ${id}`, titleJa: null, status: 'planned', targetWordCount: 18, ...extra });
-  const file = (categories: object[], modules: object[]) => ({ schemaVersion: '0.4-plan-index-v1', sourceTaxonomyVersion: 'test', categories, modules });
+  const file = (categories: object[], modules: object[]) => ({ schemaVersion: '0.5-plan-index-v2', sourceTaxonomyVersion: 'test', categories, modules });
   const empty = { links: [], compatibilityPlacements: [] };
   const v = (f: object, m: object = empty, pub: string[] = []) => validateCatalog(new CatalogIndex(f, m, pub), pub).map((i) => i.message);
 
