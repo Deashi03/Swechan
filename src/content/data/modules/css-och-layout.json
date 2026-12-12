@@ -1,16 +1,16 @@
 {
  "id": "m.css-och-layout",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "CSS och layout",
  "titleJa": "CSSとレイアウト",
- "descriptionSv": "Du lär dig att beskriva hur en webbsida ser ut och hur delarna på sidan är ordnade, och att förklara hur man ändrar utseendet på alla sidor på en gång med CSS.",
- "descriptionJa": "ウェブページの{見|み}た{目|め}や、ページの{各部分|かくぶぶん}がどのように{並|なら}んでいるかを{説明|せつめい}し、CSSですべてのページの{見|み}た{目|め}を{一度|いちど}に{変|か}える{方法|ほうほう}を{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta hur en webbplats får sitt utseende och sin ordning, och följ hur en enkel webbplats planeras, prövas och kommer ut på nätet.",
+ "descriptionJa": "ウェブサイトの{見|み}た{目|め}や{配置|はいち}がどのように{決|き}まるかを{説明|せつめい}できるようになります。また、{簡単|かんたん}なウェブサイトが{計画|けいかく}され、{確認|かくにん}され、{公開|こうかい}されるまでの{流|なが}れを{追|お}います。",
  "categoryId": "R07-A02-T02",
  "tags": [
   "programmering",
   "webb",
-  "design"
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
@@ -61,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En ny stil för kaféet",
+  "titleSv": "Ett kafé får en webbplats",
   "paragraphs": [
-   "Efter två veckor börjar kursen med CSS. Med CSS bestämmer man hur en webbsida ser ut. Lars säger att man ska samla alla regler i en stilmall. Då får alla sidor på webbplatsen samma utseende.",
-   "Saki öppnar Elins webbplats igen. Kaféets skylt är mörkgrön, så hon tar fram färgkoden för den gröna färgen. Den blir bakgrundsfärg i sidhuvudet. Texten i stycket är för liten, så hon gör teckenstorleken större. Sedan centrerar hon rubriken.",
-   "Nu vill hon göra en ny layout. Hon delar sidan i ett rutnät med tre kolumner: bilder till vänster, text i mitten och öppettider till höger. Men två bilder överlappar varandra. Saki ökar avståndet mellan dem och lägger till en marginal runt texten. Lars visar hur man justerar måtten i pixlar.",
-   "I mobilen är menyn för stor, så Saki döljer den på små skärmar. – Det kan vi lösa bättre senare i kursen, säger Lars.",
-   "Till sist jämför Saki alla sidor. Färgerna och texten ser likadana ut överallt. – Nu har webbplatsen ett enhetligt utseende, säger Elin. Hon är glad."
+   "Elin har ett litet kafé i Uppsala. Hon vill ha en webbplats, och hennes vän Omar har lovat att bygga den. Först ritar de en layout på papper. Varje sida ska ha ett sidhuvud med kaféets namn och en meny. Längst ner kommer en sidfot med adress och telefonnummer.",
+   "Omar skriver sidorna i HTML. Sedan gör han en stilmall. Där bestämmer han vilka färger och vilken storlek texten ska ha. Kaféets skylt är mörkgrön, så han letar upp färgkoden för samma gröna färg. Eftersom alla sidor använder samma stilmall räcker det att skriva koden en gång.",
+   "På sidan med öppettider gör Omar en tabell. Varje dag får en egen rad, och tiderna står bredvid. På samma sida vill Elin visa vägen till kaféet. Omar bäddar in en karta, så att besökarna kan se den utan att lämna sidan. Han lägger också till en länk till kaféets sida på sociala medier.",
+   "Innan de publicerar webbplatsen förhandsgranskar de den både i datorn och i mobilen. I mobilen är menyn för stor, så Omar gör den mindre.",
+   "Till sist trycker Elin på knappen, och sidan finns på nätet. Hon skickar länken till alla sina vänner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var ska man samla alla regler, enligt Lars?",
+    "promptSv": "Vad står i sidfoten på Elins webbplats?",
     "options": [
-     "I sidfoten",
-     "I en tabell",
-     "I en stilmall",
-     "I en bild"
+     "Kaféets namn och en meny",
+     "En karta",
+     "Adress och telefonnummer",
+     "Öppettiderna"
     ],
     "correctIndex": 2,
-    "explanationSv": "Lars säger att man ska samla alla regler i en stilmall.",
-    "explanationJa": "ラーシュは、すべての{決|き}まりをスタイルシートにまとめるべきだと{言|い}っています。"
+    "explanationSv": "Längst ner kommer en sidfot med adress och telefonnummer.",
+    "explanationJa": "ページのいちばん{下|した}のフッターには、{住所|じゅうしょ}と{電話番号|でんわばんごう}が{入|はい}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Saki med rubriken?",
-    "options": [
-     "Hon centrerar den",
-     "Hon döljer den",
-     "Hon gör den grön",
-     "Hon tar bort den"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Sedan centrerar hon rubriken.",
-    "explanationJa": "サキは{見出|みだ}しを{中央|ちゅうおう}にそろえます。"
+    "statementSv": "Omar använder en egen stilmall för varje sida.",
+    "correct": false,
+    "explanationSv": "Eftersom alla sidor använder samma stilmall räcker det att skriva koden en gång.",
+    "explanationJa": "すべてのページが{同|おな}じスタイルシートを{使|つか}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många kolumner har den nya layouten?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Kartan syns direkt på sidan, för Omar har … den.”",
     "options": [
-     "Två",
-     "Tre",
-     "En",
-     "Fyra"
+     "förhandsgranskat",
+     "publicerat",
+     "bäddat in",
+     "ritat"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hon delar sidan i ett rutnät med tre kolumner …",
-    "explanationJa": "ページを{三列|さんれつ}のグリッドに{分|わ}けています。"
+    "correctIndex": 2,
+    "explanationSv": "Omar bäddar in en karta, så att besökarna kan se den utan att lämna sidan.",
+    "explanationJa": "ページを{離|はな}れずに{地図|ちず}が{見|み}られるのは、オマルが{地図|ちず}を{埋|う}め{込|こ}んだからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Två bilder överlappar varandra i början.",
+    "focus": "inference",
+    "statementSv": "Om Omar inte hade förhandsgranskat sidan i mobilen hade menyn kanske varit för stor när sidan kom ut på nätet.",
     "correct": true,
-    "explanationSv": "Men två bilder överlappar varandra.",
-    "explanationJa": "{最初|さいしょ}は{二|に}{枚|まい}の{画像|がぞう}が{重|かさ}なっていました。"
+    "explanationSv": "I mobilen är menyn för stor, så Omar gör den mindre.",
+    "explanationJa": "スマートフォンでプレビューしたので、メニューが{大|おお}きすぎることに{気|き}づいて{直|なお}せました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Elin tycker att sidorna ser olika ut.",
-    "correct": false,
-    "explanationSv": "– Nu har webbplatsen ett enhetligt utseende, säger Elin.",
-    "explanationJa": "エリンは、{見|み}た{目|め}が{統一|とういつ}されたと{満足|まんぞく}しています。"
+    "promptSv": "Varför letar Omar upp en färgkod?",
+    "options": [
+     "Webbplatsen ska ha samma gröna färg som skylten",
+     "Tabellen behöver fler rader",
+     "Länken fungerar inte",
+     "Kartan syns inte i mobilen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Kaféets skylt är mörkgrön, så han letar upp färgkoden för samma gröna färg.",
+    "explanationJa": "カフェの{看板|かんばん}と{同|おな}じ{緑色|みどりいろ}をウェブサイトにも{使|つか}いたいので、カラーコードを{調|しら}べます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur webbsidor ser ut.",
+  "scenarioSv": "Ni pratar om webbplatser för små företag, till exempel kaféer och butiker.",
   "discussionPoints": [
-   "Vilka färger tycker du passar på en webbplats för ett kafé?",
-   "Vill du ha stor eller liten teckenstorlek när du läser i mobilen?",
-   "Vilken webbplats tycker du har en snygg layout?",
-   "Varför är det bra att en webbplats har ett enhetligt utseende?"
+   "Vad vill du kunna hitta på webbplatsen för ett kafé eller en restaurang?",
+   "Vilka färger och vilken layout tycker du gör en webbplats trevlig?",
+   "Använder du oftast webbplatser i datorn eller i mobilen? Vad är skillnaden?",
+   "Skulle du hellre bygga en webbplats själv eller be någon annan? Varför?"
   ]
  },
  "standard": 2

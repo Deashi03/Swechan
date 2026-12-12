@@ -1,16 +1,16 @@
 {
  "id": "m.bandbredd-och-svarstid",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
- "titleSv": "Bandbredd och svarstid",
- "titleJa": "{帯域幅|たいいきはば}と{応答時間|おうとうじかん}",
- "descriptionSv": "Du lär dig att beskriva hur snabbt internet är och varför det ibland går långsamt: skillnaden mellan hur mycket data som får plats och hur snabbt den kommer fram, hur man mäter hastigheten och vad som händer när en film stannar.",
- "descriptionJa": "インターネットの{速|はや}さと、ときどき{遅|おそ}くなる{理由|りゆう}を{説明|せつめい}できるようになります。どれだけのデータが{通|とお}れるかと、どれだけ{速|はや}く{届|とど}くかの{違|ちが}い、{速度|そくど}の{測|はか}り{方|かた}、{映画|えいが}が{止|と}まるときに{何|なに}が{起|お}きているかを{学|まな}びます。",
+ "updatedAt": "2026-12-12",
+ "titleSv": "Hastighet och geoblockering på nätet",
+ "titleJa": "ネットの{速度|そくど}とジオブロッキング",
+ "descriptionSv": "Lär dig förklara varför internet ibland går långsamt, hur man mäter hastigheten och varför en film kan vara stoppad när man är i ett annat land.",
+ "descriptionJa": "インターネットがときどき{遅|おそ}くなる{理由|りゆう}、{速度|そくど}の{測|はか}り{方|かた}、そしてほかの{国|くに}にいると{映画|えいが}が{見|み}られなくなる{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
-  "datorer",
   "internet",
-  "nätverk"
+  "nätverk",
+  "datorer"
  ],
  "level": "B2",
  "prerequisites": [
@@ -61,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Varför är internet så segt?",
+  "titleSv": "Snabbt, segt och blockerat",
   "paragraphs": [
-   "Aiko och Erik bor med sina barn Mia och Leo i ett radhus i Linköping. På kvällarna är internet ofta segt. Erik har videosamtal med sin syster i Australien, Aiko streamar en film och barnen spelar datorspel. Filmen buffrar, och bilden i Eriks samtal hackar.",
-   "Aiko gör ett hastighetstest i mobilen. Hon mäter hastigheten både på morgonen och på kvällen i en vecka. På morgonen går det snabbt, men på kvällen går det mycket långsammare. I genomsnitt får de bara hälften av den hastighet som de betalar för.",
-   "Aiko ringer till kundtjänst hos internetleverantören. – Ni är fyra personer som använder internet samtidigt, säger Jonas på kundtjänst. Då räcker inte er bandbredd. Uppkopplingen har inte tillräcklig kapacitet, så den blir överbelastad på kvällen.",
-   "Leo klagar mest på svarstiden. När han spelar måste allt ske i realtid. Svarstiden är ofta över 80 millisekunder, och den lilla fördröjningen gör att han förlorar. – Ni har fiber, så svarstiden borde vara kortare, säger Jonas. Det kan bero på er gamla router.",
-   "Familjen väljer ett abonnemang med större bandbredd och köper en ny router. Det visar sig att den gamla routern var flaskhalsen. Nu fungerar allt, och ingen tycker att internet är segt längre."
+   "Ibland känns internet segt. Sidor kommer upp långsamt, och filmer stannar. Då kan man göra ett hastighetstest. Testet mäter hur mycket data som kan gå till och från datorn på en sekund. Eftersom hastigheten ändras under dagen är det bra att mäta flera gånger och räkna ut ett genomsnitt.",
+   "Ett viktigt ord är bandbredd. Bandbredden visar hur mycket data som kan gå genom uppkopplingen på en viss tid. Man kan jämföra med en väg: på en bred väg kan många bilar köra samtidigt. Om fyra personer i en familj tittar på film på kvällen räcker bandbredden kanske inte. Då blir internet segt för alla.",
+   "Även internetleverantörens nät klarar bara en viss mängd data åt gången. Det kallas nätets kapacitet. När många använder nätet samtidigt, till exempel en söndagskväll, kan det bli kö, precis som på en väg när alla kör till jobbet.",
+   "En annan sak som kan stoppa en film är geoblockering. En svensk tjänst för film och tv kan till exempel se på din IP-adress att du är i utlandet. Då får du inte titta, eftersom företaget bara har rätt att visa filmen i Sverige.",
+   "Vissa vill dölja sin IP-adress, till exempel för att vara mer anonyma på nätet. Det går att göra med särskilda tjänster, men man blir sällan helt anonym. Att gå runt geoblockering kan också bryta mot reglerna hos tjänsten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med Aikos film på kvällarna?",
+    "promptSv": "Varför är det bra att mäta hastigheten flera gånger?",
     "options": [
-     "Den blir för ljus",
-     "Den går för fort",
-     "Den buffrar",
-     "Den börjar om"
+     "Testet är alltid fel första gången",
+     "Routern behöver vila",
+     "Bandbredden blir större",
+     "Hastigheten ändras under dagen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Filmen buffrar, och bilden i Eriks samtal hackar.",
-    "explanationJa": "{映画|えいが}が{読|よ}み{込|こ}み{中|ちゅう}で{止|と}まります。"
+    "correctIndex": 3,
+    "explanationSv": "Eftersom hastigheten ändras under dagen är det bra att mäta flera gånger och räkna ut ett genomsnitt.",
+    "explanationJa": "{速度|そくど}は{一日|いちにち}の{中|なか}で{変|か}わるので、{何度|なんど}か{測|はか}って{平均|へいきん}を{出|だ}すとよいです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "När mäter Aiko hastigheten?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Om alla i familjen tittar på film samtidigt räcker inte …”",
     "options": [
-     "Bara på natten",
-     "På morgonen och på kvällen",
-     "Bara mitt på dagen",
-     "När barnen sover"
+     "bandbredden",
+     "geoblockeringen",
+     "genomsnittet",
+     "hastighetstestet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hon mäter hastigheten både på morgonen och på kvällen i en vecka.",
-    "explanationJa": "{一週間|いっしゅうかん}、{朝|あさ}と{夜|よる}の{両方|りょうほう}で{測|はか}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Om fyra personer i en familj tittar på film på kvällen räcker bandbredden kanske inte.",
+    "explanationJa": "{家族|かぞく}みんなが{同時|どうじ}に{映画|えいが}を{見|み}ると、{帯域幅|たいいきはば}が{足|た}りないことがあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är svarstiden viktig för Leo?",
-    "options": [
-     "Han laddar ner stora filer",
-     "När han spelar måste allt ske i realtid",
-     "Han har många videosamtal",
-     "Han tittar på film"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "När han spelar måste allt ske i realtid.",
-    "explanationJa": "ゲームでは、すべてがリアルタイムで{起|お}こる{必要|ひつよう}があるからです。"
+    "focus": "detail",
+    "statementSv": "En tjänst för film och tv kan se på IP-adressen att man är i utlandet.",
+    "correct": true,
+    "explanationSv": "En svensk tjänst för film och tv kan till exempel se på din IP-adress att du är i utlandet.",
+    "explanationJa": "{映画|えいが}やテレビのサービスは、IPアドレスから{利用者|りようしゃ}が{外国|がいこく}にいることがわかります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Jonas säger att familjen har för stor bandbredd.",
+    "focus": "inference",
+    "statementSv": "Den som döljer sin IP-adress blir alltid helt anonym.",
     "correct": false,
-    "explanationSv": "Då räcker inte er bandbredd.",
-    "explanationJa": "{帯域幅|たいいきはば}が{足|た}りない、と{言|い}っています。"
+    "explanationSv": "Det går att göra med särskilda tjänster, men man blir sällan helt anonym.",
+    "explanationJa": "IPアドレスを{隠|かく}しても、{完全|かんぜん}に{匿名|とくめい}になることはめったにありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den gamla routern gjorde internet långsammare.",
-    "correct": true,
-    "explanationSv": "Det visar sig att den gamla routern var flaskhalsen.",
-    "explanationJa": "{古|ふる}いルーターがボトルネックになっていました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bandbredd mäts i megabit per sekund och svarstid i millisekunder; gränserna 20 och 100 millisekunder är ungefärliga tumregler.",
-    "source": "Internetstiftelsen, Bredbandskollen",
-    "checked": "2026-11-19",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan internet bli segt en söndagskväll, enligt texten?",
+    "options": [
+     "Det finns geoblockering på söndagar",
+     "Alla gör hastighetstest då",
+     "Routern stänger av sig",
+     "Många använder nätet samtidigt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När många använder nätet samtidigt, till exempel en söndagskväll, kan det bli kö, precis som på en väg när alla kör till jobbet.",
+    "explanationJa": "{日曜|にちよう}の{夜|よる}のように、たくさんの{人|ひと}が{同時|どうじ}にネットを{使|つか}うと、{混|こ}むことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur snabbt internet är hemma och på jobbet.",
+  "scenarioSv": "Ni pratar om när internet är segt och om filmer och tjänster som inte går att använda i alla länder.",
   "discussionPoints": [
-   "Brukar du tycka att internet är segt? När?",
-   "Har du gjort ett hastighetstest någon gång? Vad visade det?",
-   "Vad är viktigast för dig: stor bandbredd eller kort svarstid?",
-   "Vad gör du när en film buffrar?"
+   "När brukar internet vara segt hemma hos dig?",
+   "Har du gjort ett hastighetstest? Vad visade det?",
+   "Har du stött på geoblockering i Sverige eller i Japan? Vad hände?",
+   "Tycker du att det är viktigt att kunna vara anonym på nätet? Varför?"
   ]
  },
  "standard": 2

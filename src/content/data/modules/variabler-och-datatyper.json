@@ -1,11 +1,11 @@
 {
  "id": "m.variabler-och-datatyper",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Variabler och datatyper",
- "titleJa": "{変数|へんすう}とデータ{型|がた}",
- "descriptionSv": "Hur man pratar om programmering på svenska: vad kod och programmeringsspråk är, hur ett program sparar värden i variabler och vilka sorters data ett program kan arbeta med.",
- "descriptionJa": "スウェーデン{語|ご}でプログラミングについて{話|はな}す{方法|ほうほう}を{学|まな}びます。コードやプログラミング{言語|げんご}とは{何|なに}か、プログラムが{値|あたい}を{変数|へんすう}にどのように{保存|ほぞん}するか、そしてプログラムがどんな{種類|しゅるい}のデータを{扱|あつか}えるかを{学|まな}びます。",
+ "updatedAt": "2026-12-12",
+ "titleSv": "Kod, variabler och värden",
+ "titleJa": "コード、{変数|へんすう}と{値|あたい}",
+ "descriptionSv": "Lär dig förklara vad det betyder att programmera, hur kod är uppbyggd och hur en variabel får ett värde som kan ändras.",
+ "descriptionJa": "プログラミングとは{何|なに}か、コードがどのようにできているか、そして{変数|へんすう}がどのように{変|か}わりうる{値|あたい}を{持|も}つかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
@@ -59,87 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Första kvällen på kursen",
+  "titleSv": "Från kodrad till variabel",
   "paragraphs": [
-   "Kenji bor i Malmö och jobbar på ett lager. Han har alltid tyckt att datorer är spännande, och nu går han en kvällskurs där han lär sig att programmera. Läraren heter Sara. Hon är programmerare på ett företag som gör appar.",
-   "– Ett program är en lång rad steg som datorn ska följa, säger Sara. Vi skriver stegen som kod i ett programmeringsspråk. Varje kodrad säger åt datorn att göra en sak. Kenji tänker att programmera är som att skriva ett mycket noggrant recept.",
-   "Först lär de sig om variabler. Sara skriver ålder = 42 på tavlan. – Nu har vi en variabel som heter ålder, säger hon. Vi tilldelar den värdet 42. Likhetstecknet betyder inte ”är lika med” här, utan ”lägg in”.",
-   "Sedan pratar de om datatyper. 42 är ett heltal, och priset 19,90 är ett decimaltal. Kenjis namn är en sträng, alltså text. – Datorn måste veta datatypen, säger Sara. Man kan räkna med tal, men man kan inte räkna med en sträng.",
-   "Till sist skriver alla ett litet program. Programmet lagrar ett namn och en ålder och visar dem på skärmen. Det räknar också hur många tecken namnet har: Kenji har fem. Sara visar en konstant också: en vecka har alltid sju dagar. På natten sitter Kenji hemma och kodar vidare."
+   "En dator gör bara det som någon har sagt åt den att göra. Att programmera betyder att skriva ner vad datorn ska göra, steg för steg. Den som gör det som arbete kallas programmerare. Många programmerare arbetar med appar eller spel.",
+   "Stegen skrivs i ett programmeringsspråk. Ett programmeringsspråk har egna ord och egna regler, som svenska eller japanska. Men datorn är mycket mer noga än en människa. Om man glömmer ett enda tecken förstår datorn ofta ingenting.",
+   "Texten som man skriver kallas kod. Den består av kodrader, och varje kodrad säger åt datorn att göra en sak. Datorn läser oftast raderna i ordning, uppifrån och ner. Ordet koda betyder ungefär samma sak som programmera, men det är lite mer vardagligt.",
+   "En viktig del av koden är variabler. En variabel är ett namn som står för ett värde, till exempel ett tal eller en text. Raden ålder = 42 skapar en variabel som heter ålder. Man säger att man tilldelar variabeln värdet 42. Senare kan man ge den ett nytt värde. Därför heter den variabel: värdet kan ändras.",
+   "I matematik betyder x = 5 att två saker är lika mycket värda. I många programmeringsspråk betyder likhetstecknet något annat: lägg värdet till höger i variabeln till vänster. Därför kan man skriva x = x + 1. Det är fel i matematik, men i koden betyder det bara att värdet blir ett större."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför går Kenji kursen?",
+    "promptSv": "Vad händer ofta om man glömmer ett enda tecken i koden?",
     "options": [
-     "Hans chef vill att han ska gå den",
-     "Han ska bli lärare",
-     "Han har fått en ny dator",
-     "Han har alltid tyckt att datorer är spännande"
+     "Datorn rättar felet själv",
+     "Koden blir snabbare",
+     "Datorn förstår ingenting",
+     "Ingenting händer"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Han har alltid tyckt att datorer är spännande, och nu går han en kvällskurs där han lär sig att programmera.",
-    "explanationJa": "{前|まえ}からコンピューターがおもしろいと{思|おも}っていたからです。"
+    "correctIndex": 2,
+    "explanationSv": "Om man glömmer ett enda tecken förstår datorn ofta ingenting.",
+    "explanationJa": "{記号|きごう}を{一|ひと}つ{忘|わす}れただけで、コンピューターは{何|なに}もわからなくなることがよくあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder likhetstecknet i ålder = 42?",
+    "promptSv": "Vilket ord passar? ”Raden x = 5 … variabeln x värdet 5.”",
     "options": [
-     "Åldern är alltid lika med 42",
-     "Datorn ska jämföra två tal",
-     "Lägg in värdet 42 i variabeln",
-     "Programmet ska sluta"
+     "kodar",
+     "programmerar",
+     "tilldelar",
+     "läser"
     ],
     "correctIndex": 2,
-    "explanationSv": "Likhetstecknet betyder inte ”är lika med” här, utan ”lägg in”.",
-    "explanationJa": "ここでは「{等|ひと}しい」ではなく「{入|い}れる」という{意味|いみ}です。"
+    "explanationSv": "Man säger att man tilldelar variabeln värdet 42.",
+    "explanationJa": "{変数|へんすう}に{値|あたい}を{入|い}れることを「tilldela（{割|わ}り{当|あ}てる）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vilken datatyp är priset 19,90?",
-    "options": [
-     "Ett decimaltal",
-     "Ett heltal",
-     "En sträng",
-     "En konstant"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "42 är ett heltal, och priset 19,90 är ett decimaltal.",
-    "explanationJa": "19,90は{小数|しょうすう}です。"
+    "statementSv": "Koda är ett mer formellt ord än programmera.",
+    "correct": false,
+    "explanationSv": "Ordet koda betyder ungefär samma sak som programmera, men det är lite mer vardagligt.",
+    "explanationJa": "「koda」は「programmera」とほぼ{同|おな}じ{意味|いみ}ですが、もっとくだけた{言葉|ことば}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Enligt Sara kan man räkna med en sträng.",
-    "correct": false,
-    "explanationSv": "Man kan räkna med tal, men man kan inte räkna med en sträng.",
-    "explanationJa": "{文字列|もじれつ}で{計算|けいさん}することはできません。"
+    "focus": "inference",
+    "statementSv": "Efter raderna x = 1 och x = x + 1 har variabeln x värdet 2.",
+    "correct": true,
+    "explanationSv": "Det är fel i matematik, men i koden betyder det bara att värdet blir ett större.",
+    "explanationJa": "x = x + 1は「xの{値|あたい}を1{増|ふ}やす」という{意味|いみ}なので、1が2になります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji tyckte att den första kvällen var rolig.",
-    "correct": true,
-    "explanationSv": "På natten sitter Kenji hemma och kodar vidare.",
-    "explanationJa": "{夜|よる}も{家|いえ}でコードを{書|か}き{続|つづ}けているので、{楽|たの}しかったと{考|かんが}えられます。"
+    "promptSv": "Varför heter en variabel just variabel?",
+    "options": [
+     "Den är alltid ett tal",
+     "Den står alltid först på raden",
+     "Värdet kan ändras",
+     "Den finns i alla språk"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Därför heter den variabel: värdet kan ändras.",
+    "explanationJa": "{値|あたい}が{変|か}わりうるので、「variabel（{変数|へんすう}）」と{呼|よ}ばれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om programmering och om att lära sig något nytt på kvällarna.",
+  "scenarioSv": "Ni pratar om att programmera: vad det är, vem som gör det och om ni själva har skrivit kod.",
   "discussionPoints": [
-   "Har du någon gång provat att programmera?",
-   "Vilka programmeringsspråk har du hört talas om?",
-   "Vilka variabler skulle ett program om dig själv ha?",
-   "Varför vill så många lära sig att koda i dag?"
+   "Har du någon gång skrivit kod? Vad gjorde koden?",
+   "Vilka appar använder du varje dag, och vad tror du är svårt med att göra dem?",
+   "Varför tror du att datorn behöver så noga regler?",
+   "Skulle du vilja arbeta som programmerare? Varför eller varför inte?"
   ]
  },
  "standard": 2
