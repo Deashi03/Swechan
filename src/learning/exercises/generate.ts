@@ -546,6 +546,109 @@ export function genGender(ref: SenseRef, ctx: GenContext): GenderExercise | null
   };
 }
 
+/** 1.5 (P3): dictation – the word is read aloud and written. The meaning is the hint (homophones). */
+export function genDictation(ref: SenseRef, ctx: GenContext): TypedExercise | null {
+  if (!ctx.canListen) return null;
+  const base = genSpelling(ref, ctx);
+  const e = ref.entry;
+  return {
+    ...base,
+    type: 'dictation',
+    image: undefined,
+    listen: spokenLemma(e),
+    prompt: '', promptLang: 'sv', subPrompt: undefined, subPromptLang: undefined,
+    instructionSv: 'Lyssna och skriv ordet.',
+    instructionJa: '{聞|き}いて、{言葉|ことば}を{書|か}いてください。',
+    hint: `${stripFurigana(ref.sense.ja)} · börjar på ”${e.lemma.slice(0, 1)}”`,
+  };
+}
+
+/**
+ * 1.5 (P5): write the missing word of an example sentence in the form the sentence needs. The Japanese
+ * translation is the prompt; only for words that are already mature (engine: three weeks' stability).
+ */
+export function genSentenceWrite(ref: SenseRef, ctx: GenContext): TypedExercise | null {
+  void ctx;
+  for (const ex of ref.sense.examples) {
+    const hit = findFormInSentence(ex.sv, ref.entry);
+    if (!hit) continue;
+    const surface = ex.sv.slice(hit.start, hit.end);
+    const before = ex.sv.slice(0, hit.start);
+    const after = ex.sv.slice(hit.end);
+    // A sentence that is only the word gives nothing to work with.
+    if (!before.trim() && !after.replace(/[.!?]/g, '').trim()) continue;
+    const accepted = [surface];
+    return {
+      type: 'sentence_write', senseId: ref.sense.id, dimension: 'spelling', pos: ref.entry.pos,
+      prompt: ex.ja, promptLang: 'ja',
+      instructionSv: 'Skriv ordet som fattas, i rätt form.',
+      instructionJa: '{文|ぶん}に{合|あ}う{形|かたち}で、{足|た}りない{言葉|ことば}を{書|か}いてください。',
+      frame: [before, after],
+      accepted,
+      otherForms: allForms(ref.entry).filter((f) => f !== surface.toLowerCase()),
+      hint: `Grundform: ${ref.entry.lemma}`,
+      explanation: { text: ex.sv, lang: 'sv' },
+    };
+  }
+  return null;
+}
+
+/** 1.5 (P6): en or ett for one noun in the review. The Japanese meaning is shown, so it is about the gender only. */
+export function genArticleChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise | null {
+  if (!canChooseGender(ref.entry) || ref.entry.inflection.kind !== 'noun') return null;
+  const rng = createRng(ctx.seed + 23);
+  const lemma = ref.entry.lemma;
+  const right = ref.entry.inflection.gender;
+  const other = right === 'en' ? 'ett' : 'en';
+  const { options, correctIndex } = assemble({ senseId: ref.sense.id, label: `${right} ${lemma}`, lang: 'sv' }, [{ senseId: null, label: `${other} ${lemma}`, lang: 'sv' }], rng);
+  // The options always read "en …" before "ett …", so the order never hints.
+  const ordered = [...options].sort((a, b) => a.label.localeCompare(b.label, 'sv'));
+  return {
+    type: 'article_choice', senseId: ref.sense.id, dimension: 'inflection', pos: ref.entry.pos,
+    prompt: lemma, promptLang: 'sv', subPrompt: ref.sense.ja, subPromptLang: 'ja',
+    instructionSv: 'En eller ett?', instructionJa: 'en ですか、ett ですか。',
+    options: ordered, correctIndex: ordered.indexOf(options[correctIndex]!),
+    explanation: { text: ref.sense.examples[0]?.sv ?? `${right} ${lemma}`, lang: 'sv' },
+  };
+}
+
+/**
+ * 1.5 (P7): "Träna paret" – three sentences where the learner chooses between two words they mix up. Each
+ * sentence is an example of one of the two; the other is offered in the same form where it has one.
+ */
+export function genPairDrill(a: string, b: string, repo: ContentRepository, count = 3): ChoiceExercise[] {
+  const refA = repo.getSense(a), refB = repo.getSense(b);
+  if (!refA || !refB) return [];
+  const make = (target: SenseRef, other: SenseRef, ex: { sv: string; ja: string }): ChoiceExercise | null => {
+    const hit = findFormInSentence(ex.sv, target.entry);
+    if (!hit) return null;
+    const surface = ex.sv.slice(hit.start, hit.end);
+    const keepCase = (w: string) => (surface[0] === surface[0]!.toUpperCase() ? w[0]!.toUpperCase() + w.slice(1) : w);
+    const otherForm = other.entry.pos === target.entry.pos ? formOf(other.entry.inflection, hit.formKey, other.entry.lemma) : null;
+    const otherLabel = keepCase(otherForm ?? other.entry.lemma);
+    if (otherLabel.toLowerCase() === surface.toLowerCase()) return null;
+    const options: ChoiceOption[] = [{ senseId: target.sense.id, label: keepCase(surface), lang: 'sv' }, { senseId: other.sense.id, label: otherLabel, lang: 'sv' }]
+      .sort((x, y) => x.label.localeCompare(y.label, 'sv')) as ChoiceOption[];
+    return {
+      type: 'context_choice', senseId: target.sense.id, dimension: 'meaning', pos: target.entry.pos,
+      prompt: `${ex.sv.slice(0, hit.start)}＿＿＿${ex.sv.slice(hit.end)}`, promptLang: 'sv',
+      instructionSv: 'Vilket av de två orden passar?', instructionJa: 'どちらの{言葉|ことば}が{合|あ}いますか。',
+      options, correctIndex: options.findIndex((o) => o.senseId === target.sense.id),
+      hint: { text: ex.ja, lang: 'ja' },
+      explanation: { text: ex.sv, lang: 'sv' },
+      note: { text: ex.ja, lang: 'ja' },
+    };
+  };
+  const fromA = refA.sense.examples.map((ex) => make(refA, refB, ex)).filter((x): x is ChoiceExercise => !!x);
+  const fromB = refB.sense.examples.map((ex) => make(refB, refA, ex)).filter((x): x is ChoiceExercise => !!x);
+  const out: ChoiceExercise[] = [];
+  for (let i = 0; out.length < count && (i < fromA.length || i < fromB.length); i++) {
+    if (fromA[i]) out.push(fromA[i]!);
+    if (out.length < count && fromB[i]) out.push(fromB[i]!);
+  }
+  return out;
+}
+
 const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => ExerciseInstance | null> = {
   meaning_choice: genMeaningChoice,
   reverse_choice: genReverseChoice,
@@ -559,6 +662,9 @@ const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => Exerc
   gender_choice: genGender,
   spelling: genSpelling,
   inflection: genInflection,
+  dictation: genDictation,
+  sentence_write: genSentenceWrite,
+  article_choice: genArticleChoice,
 };
 
 const FALLBACK: ExerciseType[] = ['reverse_choice', 'meaning_choice'];
@@ -572,6 +678,9 @@ export function generateExercise(type: ExerciseType, senseId: string, ctx: GenCo
   const seeded = { ...ctx, seed: ctx.seed ^ hashString(senseId + type) };
   const first = GENERATORS[type](ref, seeded);
   if (first) return first;
+  // 1.5: a writing or inflection variant that does not apply falls back to its plain form, not to a choice.
+  if (type === 'dictation' || type === 'sentence_write') return GENERATORS.spelling(ref, seeded);
+  if (type === 'article_choice') { const x = GENERATORS.inflection(ref, seeded); if (x) return x; }
   for (const fb of LISTEN_TYPES.includes(type) ? LISTEN_FALLBACK : FALLBACK) {
     const x = GENERATORS[fb](ref, seeded);
     if (x) return x;

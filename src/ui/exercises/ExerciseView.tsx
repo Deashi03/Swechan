@@ -189,7 +189,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={180} mode={pictureMode(ex.type)} /></div>}
         {ex.prompt && (ex.promptLang === 'ja'
           ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
-          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' ? 'prompt-word fit-word' : 'prompt-sentence'} {...fitWord(ex.prompt)} /></div>)}
+          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className={wordCard || ex.type === 'image_pick' || ex.type === 'article_choice' ? 'prompt-word fit-word' : 'prompt-sentence'} {...fitWord(ex.prompt)} /></div>)}
         <WordClass pos={ex.pos} />
         {ex.subPrompt && (
           <div className="ex-subprompt">
@@ -339,10 +339,11 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
       {state === 'answering' && <DevAnswerButtons onRight={() => submit(ex.accepted[0]!)} onWrong={() => submit('qqqqq')} />}
       <div className="ex-prompt">
+        {ex.listen && <ListenPrompt text={ex.listen} onReady={() => undefined} />}
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={150} /></div>}
-        {ex.promptLang === 'ja'
-          ? <LangText text={ex.prompt} lang="ja" className="prompt-ja" />
-          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className="prompt-word fit-word" {...fitWord(ex.prompt)} /></div>}
+        {ex.prompt && (ex.promptLang === 'ja'
+          ? <LangText text={ex.prompt} lang="ja" className={ex.type === 'sentence_write' ? 'prompt-ja ja-sentence' : 'prompt-ja'} />
+          : <div className="fit-box"><LangText text={ex.prompt} lang="sv" className="prompt-word fit-word" {...fitWord(ex.prompt)} /></div>)}
         <WordClass pos={ex.pos} />
         {ex.subPrompt && <div className="ex-subprompt small"><LangText text={ex.subPrompt} lang={ex.subPromptLang ?? 'sv'} jaClassName="ja-word" /></div>}
       </div>

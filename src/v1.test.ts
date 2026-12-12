@@ -129,7 +129,9 @@ describe('betyg från svarstid och ledtråd', () => {
     expect(ratingFor(res('s', 'failed'))).toBe('again');
     expect(ratingFor(res('s', 'retry'))).toBe('again');
     expect(ratingFor(res('s', 'first', { hinted: true, ms: 500 }))).toBe('hard');
-    expect(ratingFor(res('s', 'first', { ms: 60_000 }))).toBe('hard');
+    expect(ratingFor(res('s', 'first', { ms: 60_000 }))).toBe('good'); // 1.5 (P1): time no longer counts
+    expect(ratingFor(res('s', 'first', { ms: 500 }), { recent: ['good', 'again'] })).toBe('hard'); // first right after forgetting
+    expect(ratingFor(res('s', 'first', { ms: 500 }), { recent: ['again', 'good'] })).toBe('good');
     expect(ratingFor(res('s', 'first', { ms: 500 }))).toBe('good');
     expect(ratingFor(res('s', 'first', { ms: 500, exerciseType: 'spelling' }))).toBe('good');
     expect(ratingFor(res('s', 'first', { ms: 120_000, exerciseType: 'spelling' }))).toBe('good');

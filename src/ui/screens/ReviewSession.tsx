@@ -29,6 +29,7 @@ import { navigate } from '../app/router';
 import { useSettings } from '../app/hooks';
 import { Avatar } from '../avatar/Avatar';
 import { ExerciseView } from '../exercises/ExerciseView';
+import { TYPED_TYPES } from '../../learning/exercises/types';
 import { AnswerContext, type AnswerSession, type NextInfo } from '../exercises/AnswerBox';
 import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
 import { useSensesReady } from '../app/useSenses';
@@ -66,13 +67,13 @@ export function describeReviewNext(card: ReviewCardRecord, result: ExerciseResul
   }
   const { due, rating } = previewDue(card, result, at, today, timeZone);
   const days = Math.max(1, diffDays(today, toStudyDate(new Date(due), timeZone)));
-  const written = result.exerciseType === 'spelling' || result.exerciseType === 'inflection';
+  const written = (TYPED_TYPES as string[]).includes(result.exerciseType);
   const why = result.outcome === 'failed' && written ? 'Du skrev fel, så ordet kommer igen i morgon. Du skriver det igen i slutet av passet, tills det blir rätt.'
     : result.outcome === 'failed' ? 'Du svarade fel, så ordet kommer igen i morgon. Övningen kommer också igen i slutet av passet, tills du svarat rätt.'
     : result.outcome === 'retry' ? 'Det första svaret var fel, så ordet kommer igen i morgon, även om andra försöket blev rätt.'
     : rating === 'hard' && result.hinted ? 'Med ledtråd räknas svaret som svårt, så ordet kommer snart igen.'
-    : rating === 'hard' ? 'Svaret tog lite tid, så ordet kommer snart igen.'
-    : result.exerciseType === 'spelling' || result.exerciseType === 'inflection' ? undefined
+    : rating === 'hard' ? 'Förra gången glömde du ordet. Nu sitter det igen, men det kommer snart tillbaka en gång till.'
+    : written ? undefined
     : days <= 2 ? 'Ordet är fortfarande nytt för dig, därför kommer det snart igen.'
     : undefined;
   return { text: dueText(days), why };

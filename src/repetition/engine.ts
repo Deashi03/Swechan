@@ -37,8 +37,8 @@ const DAY = 86_400_000;
 
 /** The skill an exercise type tests. */
 export function skillOf(type: string): Skill {
-  if (type === 'spelling') return 'write';
-  if (type === 'inflection') return 'inflect';
+  if (type === 'spelling' || type === 'dictation' || type === 'sentence_write') return 'write';
+  if (type === 'inflection' || type === 'article_choice') return 'inflect';
   if (type === 'listen_choice' || type === 'listen_sentence') return 'listen';
   return 'text';
 }
@@ -82,10 +82,23 @@ export function pickSkill(card: Pick<ReviewCardRecord, 'track' | 'skills' | 'las
   return [...req].sort((a, b) => (card.skills[a]?.ok ?? 0) - (card.skills[b]?.ok ?? 0))[0]!;
 }
 
-/** Exercise types per skill. Understanding in text climbs the 1.1 ladder by stability. */
-function typesFor(skill: Skill, stability: number, hasPicture: boolean): ExerciseType[] {
-  if (skill === 'write') return ['spelling'];
-  if (skill === 'inflect') return ['inflection'];
+/**
+ * Exercise types per skill. Understanding in text climbs the 1.1 ladder by stability. 1.5: writing climbs too –
+ * from the Japanese word (spelling), to the heard word (dictation, P3) from a week's stability, to the missing
+ * word of a sentence in the right form (P5, product owner: "Bara när ordet redan är moget") from three weeks.
+ * Inflection alternates with en/ett for nouns (P6); for other words that type falls back to inflection.
+ */
+export const DICTATION_FROM_STABILITY = 7;
+export const SENTENCE_WRITE_FROM_STABILITY = 21;
+function typesFor(skill: Skill, stability: number, hasPicture: boolean, canListen = true): ExerciseType[] {
+  if (skill === 'write') {
+    return [
+      'spelling',
+      ...(canListen && stability >= DICTATION_FROM_STABILITY ? (['dictation'] as ExerciseType[]) : []),
+      ...(stability >= SENTENCE_WRITE_FROM_STABILITY ? (['sentence_write'] as ExerciseType[]) : []),
+    ];
+  }
+  if (skill === 'inflect') return ['inflection', 'article_choice'];
   if (skill === 'listen') return stability < 21 ? ['listen_choice'] : ['listen_sentence', 'listen_choice'];
   if (stability < 7) return ['meaning_choice', ...(hasPicture ? (['image_choice'] as ExerciseType[]) : [])];
   if (stability < 21) return ['reverse_choice', 'context_choice', ...(hasPicture ? (['image_pick'] as ExerciseType[]) : [])];
@@ -98,7 +111,7 @@ function typesFor(skill: Skill, stability: number, hasPicture: boolean): Exercis
  */
 export function pickExercise(card: Pick<ReviewCardRecord, 'id' | 'track' | 'skills' | 'lastSkill' | 'lastType' | 'sched' | 'reviews'>, date: StudyDate, opts: { inflects: boolean; hasPicture: boolean; canListen?: boolean }): ExerciseType {
   const skill = pickSkill(card, opts.inflects, opts.canListen ?? true);
-  const types = typesFor(skill, card.sched.stability, opts.hasPicture);
+  const types = typesFor(skill, card.sched.stability, opts.hasPicture, opts.canListen ?? true);
   const fresh = types.filter((t) => t !== card.lastType);
   const pool = fresh.length ? fresh : types;
   return pool[hashString(card.id + date) % pool.length]!;
@@ -110,6 +123,8 @@ export function pickExercise(card: Pick<ReviewCardRecord, 'id' | 'track' | 'skil
  */
 export function retryExercise(card: Pick<ReviewCardRecord, 'lastSkill' | 'lastType' | 'sched'>, hasPicture: boolean): ExerciseType {
   const skill = card.lastSkill ?? 'text';
+  // 1.5: a failed dictation or sentence is retried as itself (the same way of writing the word).
+  if ((skill === 'write' || skill === 'inflect') && card.lastType && skillOf(card.lastType) === skill) return card.lastType as ExerciseType;
   if (skill === 'write' || skill === 'inflect' || skill === 'listen') return typesFor(skill, card.sched.stability, hasPicture)[0]!;
   return (card.lastType as ExerciseType | undefined) ?? 'meaning_choice';
 }

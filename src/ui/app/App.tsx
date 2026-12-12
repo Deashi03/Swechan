@@ -22,6 +22,7 @@ import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { useSettings } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
+import { PairDrillScreen } from '../screens/PairDrill';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
 
 function Screen({ route }: { route: Route }) {
@@ -36,6 +37,7 @@ function Screen({ route }: { route: Route }) {
     case 'review': return <ReviewHub />;
     case 'reviewSession': return <ReviewSession key={route.mode} mode={route.mode} />;
     case 'personalLearn': return <PersonalLearnScreen />;
+    case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
     case 'settings': return <SettingsScreen />;
     case 'stats': return <StatsScreen />;

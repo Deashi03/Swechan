@@ -9,7 +9,12 @@
 import type { Dimension } from '../../storage/types';
 
 export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick'
-  | 'listen_choice' | 'listen_sentence' | 'match' | 'gender_choice' | 'spelling' | 'inflection';
+  | 'listen_choice' | 'listen_sentence' | 'match' | 'gender_choice' | 'spelling' | 'inflection'
+  /** 1.5 (P3, P5, P6): hear the word and write it; write the missing word of a sentence; en or ett for one noun. */
+  | 'dictation' | 'sentence_write' | 'article_choice';
+
+/** 1.5: typed exercises (a text field instead of options). */
+export const TYPED_TYPES: ExerciseType[] = ['spelling', 'inflection', 'dictation', 'sentence_write'];
 
 /** Practice exercises over several words (1.0, 1.1): they never count as evidence for a word's first rating. */
 export const PRACTICE_TYPES: ExerciseType[] = ['match', 'gender_choice'];
@@ -28,7 +33,7 @@ export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' |
 type Base = { senseId: string; dimension: Dimension; pos?: string };
 
 export type ChoiceExercise = Base & {
-  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence';
+  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence' | 'article_choice';
   /** Listening (1.0): this Swedish text is read aloud; the options appear a second after the reading. */
   listen?: string;
   /** Example sentence shown with the result (1.0: an example after every answer). */
@@ -55,7 +60,9 @@ export type ChoiceExercise = Base & {
 };
 
 export type TypedExercise = Base & {
-  type: 'spelling' | 'inflection';
+  type: 'spelling' | 'inflection' | 'dictation' | 'sentence_write';
+  /** 1.5 (P3): dictation – this Swedish text is read aloud and is the prompt. */
+  listen?: string;
   /** Sense id whose picture is shown with the prompt. */
   image?: string;
   prompt: string;
@@ -97,7 +104,7 @@ export type GenderExercise = Base & {
 export type ExerciseInstance = ChoiceExercise | TypedExercise | MatchExercise | GenderExercise;
 
 export function isChoice(e: ExerciseInstance): e is ChoiceExercise {
-  return e.type !== 'spelling' && e.type !== 'inflection' && e.type !== 'match' && e.type !== 'gender_choice';
+  return !(TYPED_TYPES as string[]).includes(e.type) && e.type !== 'match' && e.type !== 'gender_choice';
 }
 export function isMatch(e: ExerciseInstance): e is MatchExercise {
   return e.type === 'match';
@@ -119,6 +126,9 @@ export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
   gender_choice: 'meaning',
   spelling: 'spelling',
   inflection: 'inflection',
+  dictation: 'spelling',
+  sentence_write: 'spelling',
+  article_choice: 'inflection',
 };
 
 export type Outcome = 'first' | 'retry' | 'failed';

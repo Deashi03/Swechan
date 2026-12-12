@@ -111,11 +111,13 @@ export function ReviewHub() {
             const a = repo.getSense(p.a), b = repo.getSense(p.b);
             if (!a || !b) return null;
             const shared = repo.comparisonsForSense(p.a).find((c) => c.items.some((i) => i.senseId === p.b));
-            if (shared) return <ComparisonView key={`${p.a}${p.b}`} cmp={shared} onOpenSense={(id) => dict.open({ senseId: id })} />;
+            const drill = <button className="btn secondary small" onClick={() => navigate({ name: 'pairDrill', a: p.a, b: p.b })}>Träna paret</button>;
+            if (shared) return <div key={`${p.a}${p.b}`} className="stack-sm"><ComparisonView cmp={shared} onOpenSense={(id) => dict.open({ senseId: id })} />{drill}</div>;
             return (
               <div key={`${p.a}${p.b}`} className="card stack-sm small">
                 <strong>{a.entry.lemma} ↔ {b.entry.lemma}</strong>
                 {[a, b].map((r) => <div key={r.sense.id}><strong lang="sv">{r.entry.lemma}</strong>: <Ja text={r.sense.ja} className="ja-gloss" /> — {r.sense.defSv}</div>)}
+                <div>{drill}</div>
               </div>
             );
           })}
