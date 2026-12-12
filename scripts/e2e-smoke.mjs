@@ -247,7 +247,7 @@ try {
   await doModule('Hemmet', { checks: true });
 
   // 18–19: day completed, streak updated ------------------------------------
-  assert(await visible(page.getByText('Klart för idag!')), 'daily session completed');
+  assert(await visible(page.getByText('Dagen är klar')), 'daily session completed');
   assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'streak is 1 after day 1');
   await shot('06-home-day1-done');
 
@@ -265,10 +265,17 @@ try {
   await runExercises('Dagens repetition är klar!');
   await shot('08-review-done');
   await click('Till startsidan');
-  assert(await visible(page.getByText('1 del kvar')), 'only module left on day 2');
-  await click('Starta dagens modul');
-  await doModule('Material');
+  // 1.5 (Q3): the review alone completes the day; the module is offered as optional.
+  assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
   assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
+  await click('Gör en modul också (frivilligt)');
+  await doModule('Material');
+  assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'the optional module does not count twice');
+
+  // 1.5 (U5, 1.4.4 point 4): Statistik is a tab, and switching tabs glides without errors.
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Statistik' }).click();
+  assert(await visible(page.getByRole('heading', { name: 'Statistik' })), 'Statistik tab opens');
+  await shot('08b-stats');
 
   // Explore + dictionary tabs -------------------------------------------------
   await page.getByRole('link', { name: 'Kurser' }).click();
@@ -281,7 +288,7 @@ try {
 
   // 22: export -----------------------------------------------------------------
   await page.goto(`${BASE}#/settings`);
-  const [dl] = await Promise.all([page.waitForEvent('download'), click('Exportera progression')]);
+  const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
   assert(backup.format === 'swechan-backup' && backup.data.cards.length > 25 && backup.data.dailySessions.length === 2, 'export contains progress');
@@ -321,7 +328,7 @@ try {
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
   await page.goto(`${BASE}#/settings`);
-  const [dl2] = await Promise.all([page.waitForEvent('download'), click('Exportera progression')]);
+  const [dl2] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const backup2 = JSON.parse(fs.readFileSync(await dl2.path(), 'utf8'));
   const newCards = backup2.data.cards.filter((c) => ['s.potatis.1', 's.morot.1', 's.skala.1'].includes(c.senseId));
   assert(newCards.length >= 3, `words from the new module became review cards (${newCards.length})`);

@@ -5,7 +5,7 @@
  * Every form can be tapped to hear it. The general notes are still there behind "Om böjningen", for
  * whoever wants them, but never shown by themselves.
  */
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { getSpeech } from '../../audio/speech';
 import { getContent } from '../../content/repository';
 import { inflectionForms, type FormInfo } from '../../content/morphology';
@@ -50,11 +50,17 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
   const by = (k: string) => forms.find((f) => f.key === k);
   const variants = 'variants' in inflection && inflection.variants ? Object.values(inflection.variants).flat() : [];
   const grammar = notes && senseId ? getContent().grammarNotesFor(senseId) : [];
+  // 1.5 (U1): every cell keeps its form on one line (the article with the noun); long forms get a smaller size
+  // for the whole table instead of breaking, so the columns stay equal.
+  const shown = inflection.kind === 'noun' ? [`${inflection.gender} ${inflection.indefSg}`, ...forms.filter((f) => f.key !== 'indefSg').map((f) => f.form)] : forms.map((f) => (f.key === 'supine' ? `har ${f.form}` : f.form));
+  const longest = shown.reduce((m, f) => Math.max(m, [...f].length), 0);
+  const size = longest <= 10 ? undefined : longest <= 13 ? '0.95rem' : longest <= 16 ? '0.85rem' : '0.78rem';
+  const fit = { ...(size ? { '--infl-size': size } : {}) } as CSSProperties;
   let body: ReactNode;
   if (inflection.kind === 'noun') {
     const base = inflection.indefSg;
     body = (
-      <div className="infl-noun" role="table" aria-label="Böjning">
+      <div className="infl-noun" role="table" aria-label="Böjning" style={fit}>
         <div className="infl-head" role="row">
           <span className={`infl-gender ${inflection.gender}`} role="columnheader">{inflection.gender}-ord</span>
           <span role="columnheader">obestämd<Ja text="{未知形|みちけい}" className="infl-ja" as="div" /></span>
@@ -82,7 +88,7 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     const base = inflection.kind === 'verb' ? inflection.infinitive.replace(/a$/, '') : inflection.kind === 'adjective' ? inflection.common : '';
     const list = inflection.kind === 'verb' ? forms.filter((f) => f.key !== 'pastParticiple') : forms;
     body = (
-      <div className="infl-line" role="table" aria-label="Böjning">
+      <div className="infl-line" role="table" aria-label="Böjning" style={{ ...fit, gridTemplateColumns: `repeat(${list.length <= 3 ? list.length : 2}, minmax(0, 1fr))` }}>
         {list.map((f) => (
           <div key={f.key} className="infl-item" role="row">
             <span className="infl-label" role="rowheader">{f.labelSv}<Ja text={f.labelJa} className="infl-ja" as="div" /></span>

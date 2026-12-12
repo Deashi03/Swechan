@@ -37,7 +37,11 @@ import { otherSenseBlocks } from './OtherSenses';
 import { PhotoCredit, WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { fitWord } from '../components/fitWord';
-import { EdgeDrawer } from '../session/EdgeDrawer';
+import { compoundParts } from '../../content/compounds';
+import { CompoundLine } from '../dictionary/EntryView';
+import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
+import { ReportSheet } from '../components/ReportSheet';
 import { FrameFoot } from '../session/SessionFrame';
 import { getNoListen } from '../session/listening';
 import { useEnterToContinue } from './AnswerBox';
@@ -102,9 +106,42 @@ function useFitPage(total: number, offset: number, resetKey: string, body: () =>
 }
 
 /** The zoom steps for a single block that does not fit (`zoom` scales text and tables alike). */
-const SHRINK = [1, 0.9, 0.8, 0.72];
+const SHRINK = [1, 0.9, 0.8, 0.72, 0.66];
 
-export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: string; compact: boolean; onNext: () => void; onKnown?: () => void }) {
+/**
+ * 1.5 (produktägarens önskemål 11 december, 1.4.4 punkt 1): Swedish and Japanese are always on the same page.
+ * A long text is cut at sentence boundaries into pairs (Swedish sentences with their Japanese counterparts),
+ * so each page still holds both languages. A text with a single sentence in either language stays whole and
+ * shrinks instead. Exported for tests.
+ */
+export const PAIR_SPLIT_CHARS = 420;
+const plain = (ja: string) => ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1');
+export function sentencePairs(sv: string, ja: string): { sv: string; ja: string }[] {
+  if (sv.length + plain(ja).length * 1.6 <= PAIR_SPLIT_CHARS) return [{ sv, ja }];
+  const svS = sv.match(/[^.!?]+[.!?]+["”»)]*\s*|[^.!?]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [sv];
+  const jaS = ja.match(/[^。！？]+[。！？]+[」』）]*|[^。！？]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [ja];
+  if (svS.length < 2 || jaS.length < 2) return [{ sv, ja }];
+  // Cut where the Swedish length is closest to the middle. With as many sentences in both languages the
+  // Japanese is cut after the same sentence; otherwise at the same share of its length, which keeps each
+  // half on the same topic (both texts explain the word in the same order).
+  const cutAt = (parts: string[], share: number) => {
+    const total = parts.reduce((n, x) => n + x.length, 0);
+    let acc = 0, cut = 1, best = Infinity;
+    for (let i = 1; i < parts.length; i++) {
+      acc += parts[i - 1]!.length;
+      if (Math.abs(total * share - acc) < best) { best = Math.abs(total * share - acc); cut = i; }
+    }
+    return { cut, share: acc && total ? parts.slice(0, cut).reduce((n, x) => n + x.length, 0) / total : share };
+  };
+  const svCut = cutAt(svS, 0.5);
+  const jaCut = svS.length === jaS.length ? svCut.cut : cutAt(jaS, svCut.share).cut;
+  return [
+    { sv: svS.slice(0, svCut.cut).join(' '), ja: jaS.slice(0, jaCut).join('') },
+    { sv: svS.slice(svCut.cut).join(' '), ja: jaS.slice(jaCut).join('') },
+  ];
+}
+
+export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { senseId: string; compact: boolean; onNext: () => void; onKnown?: () => void; onExclude?: () => void }) {
   const repo = getContent();
   const ref = repo.getSense(senseId);
   const settings = useSettings();
@@ -113,8 +150,12 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
   // 0 = big picture, 1 = smaller picture (small phones), 2 = one row. Raised when the first part does not fit.
   const [headLevel, setHeadLevel] = useState(0);
   const [sayOpen, setSayOpen] = useState(false);
+  const [reportOpen, setReportOpen] = useState(false);
   const speechReady = useSpeechReady();
   const custom = usePronunciation(ref?.entry.lemma ?? '');
+  const dict = useDictionarySheet();
+  // 1.5 (P8): the parts of a compound word, as links to the dictionary.
+  const compound = ref ? compoundParts(ref.entry, getContent().lexicon) : null;
   const root = useRef<HTMLDivElement>(null);
 
   const parts = useMemo<Part[]>(() => {
@@ -128,7 +169,8 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
       node: (
         <div className="stack-sm">
           <p style={{ margin: 0 }}><SvText text={sense.defSv} exclude={[entry.id]} /></p>
-          {(sense.concept || sense.explanation || !compact) && <Ja text={sense.defJa} as="p" className="ja-word" />}
+          {/* 1.5: the Japanese definition is always shown under the Swedish one. */}
+          <Ja text={sense.defJa} as="p" className="ja-word" />
         </div>
       ),
     };
@@ -148,24 +190,24 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
       out.push({ key: 'meaning', label: 'Betydelse', blocks: [meaning] });
       if (exampleBlocks.length) out.push({ key: 'examples', label: 'Exempel', blocks: exampleBlocks });
     }
-    // 1.4.3: Swedish and Japanese are separate blocks, so a long explanation can take two pages.
-    const explanation: Block[] = [];
-    if (sense.explanation) explanation.push(
-      {
-        key: 'explanation-sv',
+    // 1.5: one block per text with the Swedish on top and the Japanese right under it, so the page break can
+    // never separate them (1.4.3 had them as separate blocks). Long texts become sentence pairs.
+    const pairBlocks = (key: string, tint: string, text: { sv: string; ja: string }, head?: ReactNode): Block[] => {
+      const pairs = sentencePairs(text.sv, text.ja);
+      return pairs.map((pair, i) => ({
+        key: `${key}-${i}`,
         node: (
-          <div className="card tint-primary small stack-sm" style={{ boxShadow: 'none' }} data-testid="word-explanation">
-            <div className="xsmall muted" style={{ fontWeight: 800 }}>Förklaring · <Ja text="{詳|くわ}しい{説明|せつめい}" /></div>
-            <div><SvText text={sense.explanation.sv} exclude={[entry.id]} /></div>
+          <div className={`card ${tint} small stack-sm lang-pair`} style={{ boxShadow: 'none' }} data-testid={`word-${key}`}>
+            {head && <div className="xsmall muted" style={{ fontWeight: 800 }}>{head}{pairs.length > 1 ? ` (${i + 1}/${pairs.length})` : ''}</div>}
+            <div lang="sv"><SvText text={pair.sv} exclude={[entry.id]} /></div>
+            <Ja text={pair.ja} as="div" className="ja-word" />
           </div>
         ),
-      },
-      { key: 'explanation-ja', node: <div className="card tint-primary small" style={{ boxShadow: 'none' }}><Ja text={sense.explanation.ja} as="div" className="ja-word" /></div> },
-    );
-    if (sense.usageNote) explanation.push(
-      { key: 'usage-sv', node: <div className="card tint-warning small" style={{ boxShadow: 'none' }}><SvText text={sense.usageNote.sv} exclude={[entry.id]} /></div> },
-      { key: 'usage-ja', node: <div className="card tint-warning small" style={{ boxShadow: 'none' }}><Ja text={sense.usageNote.ja} as="div" className="ja-word" /></div> },
-    );
+      }));
+    };
+    const explanation: Block[] = [];
+    if (sense.explanation) explanation.push(...pairBlocks('explanation', 'tint-primary', sense.explanation, <>Förklaring · <Ja text="{詳|くわ}しい{説明|せつめい}" /></>));
+    if (sense.usageNote) explanation.push(...pairBlocks('usage', 'tint-warning', sense.usageNote));
     if (explanation.length) out.push({ key: 'explanation', label: 'Förklaring', blocks: explanation });
     // 1.4.3: what used to be one long "Mer om ordet" is three parts of its own.
     if (forms.length > 1) out.push({ key: 'forms', label: 'Böjning', blocks: [{ key: 'forms', node: <InflectionTable inflection={sense.inflection ?? entry.inflection} senseId={senseId} /> }] });
@@ -214,9 +256,11 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
   const { entry, sense } = ref;
   const infl = entry.inflection;
   const hasImage = !!imageFor(senseId);
-  const drawer = [
+  const drawer: DrawerItem[] = [
     ...(onKnown ? [{ key: 'known', title: 'Jag kan redan det här ordet', note: 'Hoppar över övningarna för ordet. Det repeteras som vanligt. Går att ångra.', icon: 'check' as const, tone: 'good' as const, onSelect: onKnown }] : []),
-    ...(speechReady ? [{ key: 'say', title: custom ? 'Eget uttal' : 'Fel uttal?', note: `Rätta hur ”${entry.lemma}” läses upp.`, onSelect: () => setSayOpen(true) }] : []),
+    ...(onExclude ? [{ key: 'exclude', title: 'Studera inte det här ordet', note: 'Ordet hoppas över och kommer inte i repetitionen. Ångra under Inställningar.', icon: 'hide' as const, onSelect: onExclude }] : []),
+    ...(speechReady ? [{ key: 'say', title: custom ? 'Eget uttal' : 'Fel uttal?', note: `Rätta hur ”${entry.lemma}” läses upp.`, icon: 'speaker' as const, onSelect: () => setSayOpen(true) }] : []),
+    { key: 'report', title: 'Rapportera fel', note: 'Fel översättning, läsning, exempel eller bild.', icon: 'flag' as const, onSelect: () => setReportOpen(true) },
   ];
   return (
     <div className={`intro${smallHead ? ' small-head' : ''}${smallHead && !reduced() ? ' shrink' : ''}`} ref={root}>
@@ -243,6 +287,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
         </div>
         {!smallHead && <Ja text={sense.ja} className="prompt-ja" as="div" />}
         {!smallHead && entry.senses.length > 1 && sense.labelSv && <div className="xsmall muted">Betydelse {entry.senses.findIndex((x) => x.id === senseId) + 1} av {entry.senses.length}: {sense.labelSv}</div>}
+        {compound && <CompoundLine parts={compound} onOpen={(entryId) => dict.open({ entryId })} />}
       </div>
       </div>
       {part && (
@@ -258,6 +303,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown }: { senseId: stri
       </FrameFoot>
       {drawer.length > 0 && <EdgeDrawer label="Fler val för ordet" items={drawer} />}
       {sayOpen && <PronunciationDialog word={entry.lemma} onClose={() => setSayOpen(false)} />}
+      {reportOpen && <ReportSheet senseId={senseId} word={entry.lemma} onClose={() => setReportOpen(false)} />}
     </div>
   );
 }

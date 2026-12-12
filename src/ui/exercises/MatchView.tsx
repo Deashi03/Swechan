@@ -13,6 +13,7 @@ import { FrameFoot } from '../session/SessionFrame';
 import { Instruction } from './ExerciseView';
 import { useEnterToContinue } from './AnswerBox';
 import { DevAnswerButtons } from './DevAnswerButtons';
+import { Icon } from '../components/Icon';
 
 export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: ExerciseResult) => void }) {
   const [done, setDone] = useState<Set<string>>(new Set());
@@ -126,7 +127,7 @@ function MatchDone({ onContinue }: { onContinue: () => void }) {
     <>
       <div className="answer-spacer" aria-hidden />
       <div className="answer-box ok" role="status" aria-live="polite">
-        <div className="answer-title"><span className="answer-icon" aria-hidden>✓</span><strong>Alla par är klara!</strong></div>
+        <div className="answer-title"><span className="answer-icon" aria-hidden><Icon name="check" size={16} /></span><strong>Alla par är klara!</strong></div>
         <button type="button" className="btn block success" onClick={onContinue} autoFocus>Fortsätt</button>
       </div>
     </>

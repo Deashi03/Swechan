@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Art } from '../art/Art';
+import { Art } from '../art/LazyArt';
 import { useEffect, useState } from 'react';
 import type { CatalogIndex } from '../../content/catalog/catalogIndex';
 import { loadCatalog } from '../../content/catalog/loadCatalog';
@@ -22,6 +22,9 @@ import { href, navigate } from '../app/router';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { PageHeader } from '../components/PageHeader';
+import { toast } from '../components/Toast';
+import { addToModuleQueue, getModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
 
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
   { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar' },
@@ -31,7 +34,7 @@ const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[
 
 export function moduleStatusLabel(p: ModuleProgressRecord | undefined): string {
   if (!p) return 'Ej påbörjad';
-  if (p.status === 'completed') return 'Klar ✓';
+  if (p.status === 'completed') return 'Klar';
   const n = Object.values(p.steps).filter((s) => s === 'completed').length;
   return `Pågår · ${n}/3 steg`;
 }
@@ -57,6 +60,15 @@ export function ModuleCard({ m, progress }: { m: Module; progress?: ModuleProgre
   );
 }
 
+/** 1.5 (Q6): put the module in "Min kö" (Kurser), so that it is recommended next. */
+function QueueButton({ id }: { id: string }) {
+  const queued = useLiveQuery(async () => (await getModuleQueue()).includes(id), [id]);
+  if (queued === undefined) return null;
+  return queued
+    ? <button className="btn secondary small" style={{ marginTop: 10 }} onClick={() => void removeFromModuleQueue(id)}><Icon name="check" size={16} /> I min kö</button>
+    : <button className="btn secondary small" style={{ marginTop: 10 }} onClick={async () => { await addToModuleQueue(id); toast('Lagd i din kö under Kurser'); }}><Icon name="queue" size={16} /> Lägg i min kö</button>;
+}
+
 export function ModuleOverview({ id }: { id: string }) {
   const repo = getContent();
   const m = repo.getModule(id);
@@ -70,10 +82,7 @@ export function ModuleOverview({ id }: { id: string }) {
   const missingPrereq = m.prerequisites.filter((p) => !completedIds.has(p));
   return (
     <div className="stack">
-      <nav className="crumbs" aria-label="Kategori">
-        <a href={href({ name: 'explore' })}>Kurser</a>
-        {catPath.map((c) => <span key={c.catalogCategoryId}>› <a href={href({ name: 'explore', categoryId: c.catalogCategoryId })}>{c.titleSv}</a></span>)}
-      </nav>
+      <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; navigate(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
       <header>
         <h1>{m.titleSv}</h1>
         <Ja text={m.titleJa} className="muted" as="div" />
@@ -85,6 +94,7 @@ export function ModuleOverview({ id }: { id: string }) {
           {isModuleOffline(m.id) && <span className="badge" title="Lektionen är sparad på enheten och fungerar utan internet">Sparad offline</span>}
           {m.tags.map((t) => <span key={t} className="badge">#{t}</span>)}
         </div>
+        {progress?.status !== 'completed' && <QueueButton id={m.id} />}
       </header>
       {missingPrereq.length > 0 && (
         <div className="card tint-warning small stack-sm">

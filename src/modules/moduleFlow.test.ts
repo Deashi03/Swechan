@@ -80,7 +80,7 @@ describe('module flow and daily session', () => {
     expect(cards.map((c) => c.track)).toEqual(['passive']);
   });
 
-  it('a completed module + review completes the day and increments the streak (acceptance flow, 2 days)', async () => {
+  it('review OR a module completes the day and increments the streak (acceptance flow, 2 days)', async () => {
     const env = await setupTestEnv();
     const events: LearningEvent[] = [];
     const unsub = subscribe((e) => events.push(e));
@@ -108,12 +108,12 @@ describe('module flow and daily session', () => {
     }
     const d2mid = await getDb().dailySessions.get(d2.date);
     expect(d2mid!.reviewCompletedAt).toBeDefined();
-    expect(d2mid!.completedAt).toBeUndefined(); // only one of two parts done
+    expect(d2mid!.completedAt).toBeDefined(); // 1.5 (Q3): review alone completes the day
+    expect((await getMeta<StreakState>('streak'))!.current).toBe(2);
     const next = (await recommendedModule())!.id;
     await finishLearn(next);
     for (const st of ['learn', 'read', 'converse'] as const) await completeStep(next, st);
-    expect((await getDb().dailySessions.get(d2.date))!.completedAt).toBeDefined();
-    expect((await getMeta<StreakState>('streak'))!.current).toBe(2);
+    expect((await getMeta<StreakState>('streak'))!.current).toBe(2); // the module the same day does not double-count
     unsub();
   });
 

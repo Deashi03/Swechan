@@ -10,7 +10,7 @@ import { spokenLemma } from '../../content/genus';
 import { InflectionTable } from '../components/InflectionTable';
 import { createContext, useContext, useEffect, useRef } from 'react';
 import { getContent } from '../../content/repository';
-import type { ChoiceOption, ExerciseInstance, ExerciseResult } from '../../learning/exercises/types';
+import { isChoice, type ChoiceOption, type ExerciseInstance, type ExerciseResult } from '../../learning/exercises/types';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Ja, LangText } from '../components/Ja';
 import { Icon } from '../components/Icon';
@@ -83,7 +83,7 @@ export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, o
   const example = exampleFor(exercise);
   const next = session.describeNext?.(result) ?? null;
   const confused = chosen?.senseId ? lemmaWithGender(chosen.senseId) : null;
-  const typed = exercise.type === 'spelling' || exercise.type === 'inflection' ? exercise : null;
+  const typed = !isChoice(exercise) && 'accepted' in exercise ? exercise : null;
   // The Japanese meaning and an example are always shown; the exercise's own explanation only where it adds
   // something (the nuance of a synonym pair), so that the box stays short enough for a phone.
   const explanation = exercise.type === 'synonym_choice' && exercise.explanation ? exercise.explanation : null;

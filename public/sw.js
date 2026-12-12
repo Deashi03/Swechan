@@ -36,13 +36,14 @@ async function prune() {
     if (!res.ok) return;
     const current = await res.json();
     const meta = await caches.open(STATIC);
-    const prevRes = await meta.match('./__asset-list-previous');
-    const previous = prevRes ? await prevRes.json() : [];
-    const keep = new Set([...current, ...previous].map((f) => scopePath + f));
-    const cache = await caches.open(ASSETS);
-    for (const req of await cache.keys()) if (!keep.has(new URL(req.url).pathname)) await cache.delete(req);
+    // 1.5 (buggrapporten 5): keep this release's files and the files of the release before it (the list stored
+    // as "current" until now). An app still running the previous code can then load its lazy parts after an
+    // update. Until 1.4.3 the list from two releases back was kept instead of the previous one.
     const lastRes = await meta.match('./__asset-list-current');
     const last = lastRes ? await lastRes.json() : [];
+    const keep = new Set([...current, ...last].map((f) => scopePath + f));
+    const cache = await caches.open(ASSETS);
+    for (const req of await cache.keys()) if (!keep.has(new URL(req.url).pathname)) await cache.delete(req);
     if (JSON.stringify(last) !== JSON.stringify(current)) {
       await meta.put('./__asset-list-previous', new Response(JSON.stringify(last)));
       await meta.put('./__asset-list-current', new Response(JSON.stringify(current)));

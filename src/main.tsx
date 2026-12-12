@@ -10,6 +10,9 @@ function renderFatal(message: string) {
   document.getElementById('root')!.innerHTML = `<div style="padding:24px;font-family:sans-serif"><h1>Swechan kunde inte starta</h1><p>${message}</p><p>Din sparade progression påverkas inte.</p></div>`;
 }
 
+// 1.5: Safari on iPhone only shows :active (the pressed state) on pages that listen for touchstart.
+document.addEventListener('touchstart', () => {}, { passive: true });
+
 async function start() {
   try {
     getContent(); // validate bundled content once at startup

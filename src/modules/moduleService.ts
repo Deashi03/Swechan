@@ -5,6 +5,8 @@
  * done (S1); the module counts as completed (and counts for the day) when
  * steps 1 and 2 are done. The conversation is optional (product owner, 10 December).
  */
+import { openModuleQueue } from './moduleQueue';
+import { excludedSet } from '../learning/excluded';
 import { getContent } from '../content/repository';
 import type { ModuleMeta as Module } from '../content/schema';
 import { registerModuleCompletion } from '../daily/dailySession';
@@ -42,10 +44,13 @@ export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()
   // 1.3 (5.6): words that already have a review card are tested first.
   const existing = await db.cards.bulkGet(m.words.map((w) => w.senseId));
   const cards = new Map(existing.filter((c) => !!c).map((c) => [c!.senseId, c!.track] as const));
+  // 1.5 (Q8): words the learner chose not to study are left out (unless that would leave nothing).
+  const excluded = await excludedSet();
   return db.transaction('rw', db.moduleProgress, async () => {
     const p = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
     if (p.learn) return p.learn;
-    const learn = newLearnSession(m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
+    const words = m.words.filter((w) => !excluded.has(w.senseId));
+    const learn = newLearnSession(words.length ? words : m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
     await db.moduleProgress.put({ ...p, learn, steps: { ...p.steps, learn: 'in_progress' } });
     return learn;
   });
@@ -113,6 +118,9 @@ export async function recommendedModule(): Promise<Module | undefined> {
   const progress = await getDb().moduleProgress.toArray();
   const inProgress = progress.filter((p) => p.status === 'in_progress').sort((a, b) => b.startedAt - a.startedAt);
   for (const p of inProgress) { const m = repo.getModule(p.moduleId); if (m) return m; }
+  // 1.5 (Q6): the learner's own queue comes before the automatic choice.
+  const queued = await openModuleQueue((id) => !!repo.getModule(id));
+  if (queued.length) return repo.getModule(queued[0]!);
   const done = new Set(progress.filter((p) => p.status === 'completed').map((p) => p.moduleId));
   const open = repo.modules.filter((m) => !done.has(m.id));
   const ready = open.filter((m) => m.prerequisites.every((id) => done.has(id) || !repo.getModule(id)));

@@ -11,10 +11,32 @@ import { Ja } from '../components/Ja';
 import { EntryView } from '../dictionary/EntryView';
 import { SearchResults } from '../dictionary/SearchResults';
 import { EntryGate } from '../app/useSenses';
+import { PageHeader } from '../components/PageHeader';
+import { clearRecentLookups, getRecentLookups } from '../../learning/recentLookups';
 
 /** Rows shown at a time in the word list (1.2: never all 19 000 words at once). */
 export const LIST_PAGE = 60;
 const LETTERS = 'abcdefghijklmnopqrstuvwxyzåäö#'.split('');
+const fmt = (n: number) => n.toLocaleString('sv-SE');
+
+/** 1.5 (Q10): the words looked up most recently, as one tap each. */
+function RecentLookups() {
+  const repo = getContent();
+  const ids = useLiveQuery(() => getRecentLookups(), [], []);
+  const entries = ids.map((id) => repo.getLexEntry(id)).filter((e): e is LexEntry => !!e);
+  if (!entries.length) return null;
+  return (
+    <section className="stack-sm">
+      <div className="row between">
+        <div className="section-title" style={{ margin: 0 }}>Senast uppslagna</div>
+        <button className="btn ghost small" onClick={() => void clearRecentLookups()}>Rensa</button>
+      </div>
+      <div className="recent-chips">
+        {entries.map((e) => <a key={e.id} className="chip" href={href({ name: 'dictionary', entryId: e.id })} lang="sv">{e.lemma}</a>)}
+      </div>
+    </section>
+  );
+}
 
 /** 1.2: the search, the letter and the scroll position survive opening a word and going back. */
 const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0 };
@@ -33,10 +55,10 @@ function WordList() {
           <button key={l} role="tab" aria-selected={l === letter} className={`letter-btn${l === letter ? ' on' : ''}`} onClick={() => { setLetter(l); setShown(LIST_PAGE); }}>{l.toUpperCase()}</button>
         ))}
       </div>
-      <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} ({words.length} av {repo.lexicon.length} ord)</div>
+      <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} · {fmt(words.length)} av {fmt(repo.lexicon.length)} ord</div>
       <ul className="list card" style={{ padding: '0 16px' }}>
         {words.slice(0, shown).map((e) => (
-          <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}><span className="grow"><strong lang="sv">{e.lemma}</strong> <Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span></a></li>
+          <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}><span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span></a></li>
         ))}
       </ul>
       {shown < words.length && <button className="btn secondary block" onClick={() => setShown((n) => n + LIST_PAGE)}>Visa fler ({words.length - shown} kvar)</button>}
@@ -61,7 +83,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   if (entryId && repo.getLexEntry(entryId)) {
     return (
       <div className="stack">
-        <button className="btn ghost small" style={{ paddingLeft: 0 }} onClick={() => history.back()}>‹ Tillbaka</button>
+        <PageHeader title="Ordbok" onBack={() => history.back()} />
         <EntryGate entryId={entryId}>
           {(entry) => <EntryView entry={entry} onOpenSense={(senseId) => navigate({ name: 'dictionary', entryId: repo.getLex(senseId)!.entry.id })} />}
         </EntryGate>
@@ -97,7 +119,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
         <>
           <input className="input search" type="search" placeholder="Svenska, böjningsform, japanska, kana…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
           {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} /> : (
-            <WordList />
+            <><RecentLookups /><WordList /></>
           )}
         </>
       )}

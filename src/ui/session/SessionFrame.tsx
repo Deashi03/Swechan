@@ -102,6 +102,12 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   const t = tally.toast;
   const signName = !t ? null : t.level ? (fs.avatarJonathan ? 'jonathan-skylt' as const : null) : fs.avatarUrara ? fifthMoment(t.n) : null;
   const sign = t && signName && t.id !== signDone ? t : null;
+  // 1.5: under "Minska rörelse" there is no animation whose end clears the toast, so a timer does it too.
+  useEffect(() => {
+    if (!t || signName) return;
+    const id = setTimeout(clearToast, 1700);
+    return () => clearTimeout(id);
+  }, [t?.id, signName]); // eslint-disable-line react-hooks/exhaustive-deps
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
   return (
@@ -179,7 +185,7 @@ function FrameMenu({ onClose, devItems, listening }: { onClose: () => void; devI
           <span>Instruktion på japanska<small>Visar en rad på japanska under uppgiften.</small></span>
         </label>
         {devConfig.toolsEnabled && devItems?.map((d) => (
-          <button key={d.label} className="frame-menu-item dev" onClick={() => { onClose(); d.onSelect(); }} aria-label={d.label}>⏭ <span>{d.label}</span></button>
+          <button key={d.label} className="frame-menu-item dev" onClick={() => { onClose(); d.onSelect(); }} aria-label={d.label}><Icon name="chevron" size={18} /> <span>{d.label}</span></button>
         ))}
         <button className="btn block" onClick={onClose}>Stäng</button>
       </div>

@@ -112,9 +112,10 @@ describe('WordIntro – explanations for hard words (0.8)', () => {
   it('shows the explanation openly, also in compact mode', () => {
     render(<DictionarySheetProvider><WordIntro senseId="s.specificerad.1" compact onNext={() => undefined} /></DictionarySheetProvider>);
     fireEvent.click(screen.getByRole('button', { name: 'Nästa' }));
-    const box = screen.getByTestId('word-explanation');
-    expect(box.textContent).toMatch(/specificerat kvitto/);
-    expect(box.textContent).toMatch(/Förklaring/);
+    // 1.5: a long explanation is split into Swedish+Japanese pairs, one card per half.
+    const text = screen.getAllByTestId('word-explanation').map((b) => b.textContent).join(' ');
+    expect(text).toMatch(/specificerat kvitto/);
+    expect(text).toMatch(/Förklaring/);
   });
   it('shows no explanation box for an easy word without one', () => {
     render(<DictionarySheetProvider><WordIntro senseId="s.skjorta.1" compact onNext={() => undefined} /></DictionarySheetProvider>);

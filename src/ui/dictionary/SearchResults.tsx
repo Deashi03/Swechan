@@ -3,11 +3,28 @@ import type { DictionaryHit } from '../../dictionary/searchIndex';
 import { posSv } from '../../learning/exercises/generate';
 import { Ja } from '../components/Ja';
 import { Icon } from '../components/Icon';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { getDb } from '../../storage/db';
+import { queueForLearning } from '../../modules/savedWords';
+import { excludedSet } from '../../learning/excluded';
+import { toast } from '../components/Toast';
+
+/** 1.5 (Q10): which of the shown senses can still be added to the review (not studied, queued or excluded). */
+function useAddable(senseIds: string[]): Set<string> {
+  const key = senseIds.join('|');
+  return useLiveQuery(async () => {
+    const db = getDb();
+    const [cards, saved, excluded] = await Promise.all([db.cards.bulkGet(senseIds), db.savedWords.bulkGet(senseIds), excludedSet()]);
+    return new Set(senseIds.filter((id, i) => !cards[i] && !saved[i]?.queuedForLearning && !excluded.has(id)));
+  }, [key], new Set<string>());
+}
 
 export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen: (entryId: string, senseId?: string) => void }) {
   const repo = getContent();
   const seen = new Set<string>();
   const rows = hits.filter((h) => { const k = h.senseId ?? h.entryId; if (seen.has(h.entryId)) return false; seen.add(h.entryId); return !!k; });
+  const senseOf = (h: DictionaryHit) => (h.senseId && repo.getLex(h.senseId)?.sense) || repo.getLexEntry(h.entryId)!.senses[0]!;
+  const addable = useAddable(rows.map((h) => senseOf(h).id));
   if (!rows.length) return <p className="muted small">Inga träffar.</p>;
   return (
     <ul className="list" aria-label="Sökresultat">
@@ -15,7 +32,7 @@ export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen:
         const e = repo.getLexEntry(h.entryId)!;
         const sense = (h.senseId && repo.getLex(h.senseId)?.sense) || e.senses[0]!;
         return (
-          <li key={h.entryId}>
+          <li key={h.entryId} className="hit-row">
             <button className="list-item" onClick={() => onOpen(h.entryId, h.senseId)}>
               <span className="grow">
                 <strong>{e.lemma}</strong> <span className="xsmall muted">{posSv(e.pos)}</span>
@@ -26,6 +43,11 @@ export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen:
               </span>
               <Icon name="chevron" size={18} />
             </button>
+            {addable.has(sense.id) && (
+              <button type="button" className="icon-btn" aria-label={`Lägg till ${e.lemma} i repetitionen`} onClick={async () => { await queueForLearning(sense.id); toast(`”${e.lemma}” introduceras först och kommer sedan i repetitionen`); }}>
+                <Icon name="plus" size={18} />
+              </button>
+            )}
           </li>
         );
       })}

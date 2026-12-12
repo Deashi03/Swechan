@@ -1,14 +1,18 @@
 /**
  * Home ("Hem") – Fjord layout (0.3):
- *   header (Urara + greeting + streak) → "Dagens pass" hero card with both
- *   parts and ONE primary action → week → "Dagens svenska ord" → notices.
+ *   header (Urara + greeting) → "Dagens pass" hero card with both parts and ONE primary action →
+ *   tomorrow's forecast → week (the streak) → "Dagens svenska ord".
+ * 1.5: either part completes the day (Q3); the forecast for tomorrow (Q2); a backup reminder every 60 days
+ * (Q5); the version badge and the reset notice moved to Inställningar, the streak is shown once, no emoji (U4, U10).
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
-import { APP_VERSION } from '../../config/appConfig';
 import { now as clockNow } from '../../lib/clock';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
+import { computeForecast } from '../../stats/forecast';
+import { backupDue, saveBackupFile } from '../../storage/backup';
+import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getModuleProgress, isStepUnlocked, recommendedModule } from '../../modules/moduleService';
 import { calendarDays } from '../../streak/streak';
@@ -70,16 +74,26 @@ export function Home() {
   }, [moment, today, day, allDone]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
-  const resetNotice = useLiveQuery(() => getMeta<string>('resetNotice'), []);
-  const partsLeft = (reviewDone ? 0 : 1) + (moduleDone ? 0 : 1);
   const modSteps = recProgress ? Object.values(recProgress.steps).filter((s) => s === 'completed').length : 0;
+  const forecast = useLiveQuery(() => (ready && day ? computeForecast(day) : undefined), [ready, day]);
+  // Wrapped, so that "not loaded yet" (undefined) differs from "never saved" ({ at: undefined }).
+  const backup = useLiveQuery(async () => ({ at: await getMeta<number>('lastBackupAt') }), []);
+  const [backupLater, setBackupLater] = useState(false);
+  const installedAt = installDate ? new Date(`${installDate}T12:00:00`).getTime() : undefined;
+  const showBackup = !!backup && !backupLater && backupDue(backup.at, installedAt, now.getTime());
 
-  // ONE primary action: continue with whatever comes next.
-  const next: { label: string; route: Route } | null = !reviewDone
-    ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt där du slutade' : 'Starta dagens pass', route: { name: 'reviewSession', mode: 'daily' } }
-    : !moduleDone && rec
-      ? { label: recProgress ? 'Fortsätt med modulen' : 'Starta dagens modul', route: { name: nextModuleStep(recProgress), id: rec.id } }
-      : null;
+  // ONE primary action: continue with whatever comes next. 1.5 (Q3): once the day is done, the other part is
+  // offered as optional.
+  const reviewRoute: Route = { name: 'reviewSession', mode: 'daily' };
+  const moduleRoute: Route | null = rec ? { name: nextModuleStep(recProgress), id: rec.id } : null;
+  const reviewOpen = !reviewDone && !day?.noReviewMaterial;
+  const next: { label: string; route: Route } | null = !allDone
+    ? reviewOpen
+      ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt där du slutade' : 'Starta dagens pass', route: reviewRoute }
+      : moduleRoute ? { label: recProgress ? 'Fortsätt med modulen' : 'Starta dagens modul', route: moduleRoute } : null
+    : reviewOpen
+      ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt med repetitionen' : 'Repetera också (frivilligt)', route: reviewRoute }
+      : !moduleDone && moduleRoute ? { label: recProgress ? 'Fortsätt med modulen (frivilligt)' : 'Gör en modul också (frivilligt)', route: moduleRoute } : null;
 
   const wotd = today ? wordOfTheDay(today) : undefined;
 
@@ -90,27 +104,34 @@ export function Home() {
         <div className="grow">
           <div className="row" style={{ gap: 8 }}>
             <span style={{ fontWeight: 800, fontSize: 'var(--fs-lg)', lineHeight: 1.2 }}>{greeting(now.getHours())}</span>
-            <span className="badge" title="Version" aria-label={`Version ${APP_VERSION}`}>v{APP_VERSION}</span>
           </div>
           <div className="small muted">{capitalize(DATE_FMT.format(now))}</div>
         </div>
-        <span className="chip streak" aria-label={`Streak: ${streak?.current ?? 0} ${streak?.current === 1 ? 'dag' : 'dagar'}`}>🔥 {streak?.current ?? 0}</span>
-        <a className="icon-btn" href={href({ name: 'settings' })} aria-label="Inställningar och statistik"><Icon name="gear" /></a>
+        <a className="icon-btn" href={href({ name: 'settings' })} aria-label="Inställningar"><Icon name="gear" /></a>
       </header>
 
-      {resetNotice && (
-        <div className="card tint-warning small row between" role="status">
-          <span>{resetNotice}</span>
-          <button className="btn ghost small" onClick={() => getDb().meta.delete('resetNotice')}>OK</button>
-        </div>
+      {showBackup && (
+        <section className="card tint-primary stack-sm" aria-label="Säkerhetskopia">
+          <div className="row" style={{ gap: 10, alignItems: 'flex-start' }}>
+            <span className="icon-circle"><Icon name="share" size={18} /></span>
+            <span className="grow small"><strong>Dags att spara en säkerhetskopia</strong><br /><span className="muted">Din progression finns bara på den här telefonen. Spara filen i Filer, så kan du återställa den under Inställningar.</span></span>
+          </div>
+          <div className="row" style={{ gap: 8 }}>
+            <button className="btn small grow" onClick={async () => { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); }}>Spara säkerhetskopia</button>
+            <button className="btn ghost small" onClick={() => setBackupLater(true)}>Senare</button>
+          </div>
+        </section>
       )}
 
       <section className="card primary stack-sm" aria-labelledby="today-title" style={{ padding: 18, borderRadius: 'var(--r-xl)' }}>
         <span className="hero-glow" aria-hidden />
         <div className="xsmall" style={{ fontWeight: 800, letterSpacing: '0.08em', opacity: 0.85 }}>DAGENS PASS</div>
         <h2 id="today-title" style={{ margin: 0, fontSize: 'var(--fs-xl)' }}>
-          {allDone ? 'Klart för idag! 🎉' : partsLeft === 2 ? '2 delar · ca 20 min' : '1 del kvar'}
+          {allDone ? <span className="row" style={{ gap: 8 }}><Icon name="check" size={26} /> Dagen är klar</span> : 'Repetition eller modul'}
         </h2>
+        <div className="xsmall" style={{ opacity: 0.85, marginTop: -2 }}>
+          {allDone ? `Sviten är ${streak?.current ?? 0} ${streak?.current === 1 ? 'dag' : 'dagar'}. Resten är frivilligt.` : day?.noReviewMaterial ? 'I dag räknas dagen när modulen är klar.' : 'En av delarna räcker för dagen. Båda ger mest.'}
+        </div>
         <div className="hero-seg" style={{ marginTop: 6 }}>
           <div>
             <div className="row between"><strong className="small">Repetition</strong>{reviewDone && <Icon name="check" size={16} />}</div>
@@ -126,11 +147,11 @@ export function Home() {
           </div>
         </div>
         {next ? (
-          <button className="btn light block" style={{ marginTop: 10 }} onClick={() => navigate(next.route)}>{next.label}</button>
+          <button className={`btn block ${allDone ? 'on-primary-ghost' : 'light'}`} style={{ marginTop: 10 }} onClick={() => navigate(next.route)}>{next.label}</button>
         ) : (
-          <div className="small" style={{ marginTop: 6, opacity: 0.9 }}>Streaken är {streak?.current} {streak?.current === 1 ? 'dag' : 'dagar'}. Vill du göra mer? Prova extra repetition eller en ny modul.</div>
+          <div className="small" style={{ marginTop: 6, opacity: 0.9 }}>Båda delarna är gjorda. Vill du göra mer? Prova extra repetition under Repetition.</div>
         )}
-        {!moduleDone && rec && reviewDone === false && (
+        {!allDone && !moduleDone && rec && reviewOpen && (
           <a href={href({ name: 'module', id: rec.id })} className="xsmall" style={{ color: '#fff', opacity: 0.85, textAlign: 'center' }}>Gå direkt till modulen</a>
         )}
       </section>
@@ -142,6 +163,17 @@ export function Home() {
         </div>
       )}
 
+      {forecast && forecast.tomorrow.words + forecast.tomorrow.waiting > 0 && (
+        <a className="card clickable row" style={{ gap: 12, textDecoration: 'none', color: 'inherit' }} href={href({ name: 'stats' })} aria-label="Prognos för i morgon">
+          <span className="icon-circle"><Icon name="clock" size={18} /></span>
+          <span className="grow small">
+            <strong>I morgon väntar {forecast.tomorrow.words} {forecast.tomorrow.words === 1 ? 'ord' : 'ord'}</strong>, ungefär {forecast.tomorrow.minutes} min
+            {forecast.tomorrow.waiting > 0 && <><br /><span className="muted xsmall">{forecast.tomorrow.waiting} ord till får vänta till dagen efter.</span></>}
+          </span>
+          <Icon name="chevron" size={18} />
+        </a>
+      )}
+
       <div>
         <div className="section-head"><span>Veckan</span><a href={href({ name: 'stats' })}>Statistik</a></div>
         {streak && today && (
@@ -149,14 +181,14 @@ export function Home() {
             <div className="week" style={{ flex: 1, maxWidth: 250 }}>
               {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
                 <div key={d.date} className="day">
-                  <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? '❄' : d.mark === 'completed' || d.mark === 'today-done' ? '✓' : ''}</span>
+                  <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={15} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={15} /> : ''}</span>
                   {weekdayShortSv(d.date)}
                 </div>
               ))}
             </div>
             <div style={{ textAlign: 'right' }}>
-              <div style={{ fontSize: 22, fontWeight: 800, lineHeight: 1 }}>{streak.current}</div>
-              <div className="xsmall muted">dagar · ❄ {streak.freezes}</div>
+              <div className="row" style={{ gap: 4, justifyContent: 'flex-end', fontSize: 22, fontWeight: 800, lineHeight: 1, color: 'var(--c-streak)' }} aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={20} />{streak.current}</div>
+              <div className="xsmall muted row" style={{ gap: 3, justifyContent: 'flex-end' }}>{streak.current === 1 ? 'dag' : 'dagar'} · <Icon name="snow" size={12} label="Freezes" /> {streak.freezes}</div>
             </div>
           </section>
         )}

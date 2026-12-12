@@ -13,6 +13,8 @@ export type Stats = {
   timeline: { date: string; introduced: number }[];
   /** 1.1: share of review answers right on the first try in the last 30 days, per dimension (FSRS aims at 90 %). */
   retention: { dimension: Dimension | 'all'; answers: number; first: number }[];
+  /** 1.5 (U5): answers per study day for the last 14 days (oldest first), learning and review. */
+  perDay: { date: string; learn: number; review: number }[];
 };
 
 /** Days counted in the retention figure. */
@@ -52,7 +54,20 @@ export function statsFrom(cards: ReviewCardRecord[], events: ReviewEventRecord[]
   for (const d of firstSeen.values()) perDate.set(d, (perDate.get(d) ?? 0) + 1);
   let acc = 0;
   const timeline = [...perDate.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([date, n]) => ({ date, introduced: (acc += n) }));
-  return { levels, modulesCompleted, reviewsDone: events.filter((e) => e.phase !== 'learn').length, timeline, retention: retentionFrom(events, today) };
+  return { levels, modulesCompleted, reviewsDone: events.filter((e) => e.phase !== 'learn').length, timeline, retention: retentionFrom(events, today), perDay: perDayFrom(events, today) };
+}
+
+/** 1.5: answers per study day for the 14 days up to `today`. */
+export function perDayFrom(events: ReviewEventRecord[], today?: string): Stats['perDay'] {
+  if (!today) return [];
+  const days = Array.from({ length: 14 }, (_, i) => ({ date: addDays(today, i - 13), learn: 0, review: 0 }));
+  const at = new Map(days.map((d) => [d.date, d]));
+  for (const e of events) {
+    const d = at.get(e.date);
+    if (!d || e.retry) continue;
+    if (e.phase === 'learn') d.learn++; else d.review++;
+  }
+  return days;
 }
 
 /** First answers in review (not retries, not cards passed by a spelling) in the last 30 study days. */

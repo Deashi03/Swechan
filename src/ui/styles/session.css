@@ -125,22 +125,20 @@
 .btn.danger { background: var(--c-error); }
 
 /* ---- Utdragbar meny vid kanten ---- */
-.edge-scrim { position: fixed; inset: 0; z-index: 29; background: var(--c-overlay); opacity: 0; pointer-events: none; transition: opacity 0.3s; }
-.edge-scrim.open { opacity: 1; pointer-events: auto; }
-.edge-drawer {
-  position: fixed; right: 0; top: 46%; z-index: 30; display: flex; align-items: center;
-  transform: translateX(calc(100% - 30px)); transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1);
+/* 1.5: the ⋯ button for the rare choices (EdgeDrawer.tsx), bottom left at the height of the main button. The
+   foot makes room for it when it holds a button. */
+.more-btn {
+  position: fixed; z-index: 30; left: max(var(--sp-4), calc((100vw - var(--content-max)) / 2 + var(--sp-4)));
+  bottom: calc(env(safe-area-inset-bottom) + var(--sp-3)); width: 52px; height: 52px; border-radius: 50%;
+  border: 1.5px solid var(--c-border); background: var(--c-surface); color: var(--c-text-muted);
+  display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow-press); transition: transform var(--t-fast);
 }
-.edge-drawer.open { transform: translateX(0); }
-.edge-tab {
-  width: 30px; height: 64px; border: 1px solid var(--c-border); border-right: 0; border-radius: 14px 0 0 14px;
-  background: var(--c-surface); color: var(--c-text-muted); display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow-md);
-}
-.edge-tab svg { transition: transform 0.4s; }
-.edge-drawer.open .edge-tab svg { transform: rotate(180deg); }
-.edge-panel { width: min(300px, 78vw); background: var(--c-surface); border-radius: var(--r-lg) 0 0 var(--r-lg); box-shadow: var(--shadow-md); padding: var(--sp-2); display: flex; flex-direction: column; gap: 2px; }
+.more-btn:active { transform: scale(0.94); background: var(--c-surface-2); transition: none; }
+.frame:has(.more-btn) .frame-foot:not(:empty) { padding-left: calc(var(--sp-4) + 52px + var(--sp-2)); }
+.frame.kb .more-btn { display: none; }
+.more-list { display: flex; flex-direction: column; gap: 2px; }
+.more-list .edge-choice { animation: fx-risein 0.28s backwards; animation-delay: calc(var(--i, 0) * 50ms + 60ms); }
 .edge-choice { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-3); border: 0; background: none; border-radius: var(--r-sm); text-align: left; font: inherit; color: inherit; cursor: pointer; }
-.edge-drawer.open .edge-choice { animation: fx-risein 0.3s backwards; animation-delay: calc(var(--i, 0) * 60ms + 120ms); }
 .edge-choice:active { background: var(--c-surface-2); }
 .edge-choice small { display: block; font-size: var(--fs-xs); color: var(--c-text-muted); font-weight: var(--fw-normal); }
 .edge-choice-icon { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--c-surface-2); color: var(--c-text-muted); }
@@ -237,21 +235,21 @@
 /* Böjningsvyn (1.1) */
 .infl-view { margin: var(--sp-1) 0; }
 .infl-noun { display: grid; gap: 6px; }
-.infl-head, .infl-row { display: grid; grid-template-columns: 5.2em 1fr 1fr; gap: 6px; align-items: center; }
+.infl-head, .infl-row { display: grid; grid-template-columns: 5.2em minmax(0, 1fr) minmax(0, 1fr); gap: 6px; align-items: center; }
 .infl-head { font-size: var(--fs-xs); color: var(--c-text-muted); font-weight: 700; }
 .infl-rowhead, .infl-label { font-size: var(--fs-xs); color: var(--c-text-muted); font-weight: 700; line-height: 1.2; }
 .infl-ja { font-size: 10px; font-weight: 500; color: var(--c-ja-ruby); }
-.infl-cell { background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; min-height: 2.6em; display: flex; align-items: center; flex-wrap: wrap; }
+.infl-cell { background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; min-height: 2.6em; display: flex; align-items: center; flex-wrap: nowrap; white-space: nowrap; min-width: 0; overflow: hidden; }
 .infl-cell.empty { justify-content: center; color: var(--c-text-faint); }
-.infl-form { all: unset; cursor: pointer; font-size: var(--fs-md, 1.05rem); font-weight: 700; color: var(--c-text); }
+.infl-form { all: unset; cursor: pointer; font-size: var(--infl-size, var(--fs-md, 1.05rem)); min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--c-text); }
 .infl-form:focus-visible { outline: 2px solid var(--c-primary); border-radius: 4px; }
 .infl-end { color: var(--c-primary); }
-.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; }
+.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; font-size: var(--infl-size, inherit); flex: none; }
 .infl-gender { justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 800; color: #fff; }
 .infl-gender.en { background: #3f6fb5; }
 .infl-gender.ett { background: #4f9d69; }
 .infl-line { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5em, 1fr)); gap: 6px; }
-.infl-item { display: flex; flex-direction: column; gap: 2px; background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; }
+.infl-item { display: flex; flex-direction: column; gap: 2px; background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; min-width: 0; white-space: nowrap; }
 .infl-more summary { cursor: pointer; color: var(--c-text-muted); }
 
 /* En eller ett (1.1) */
@@ -278,3 +276,4 @@
 .prompt-ja.small-ja { font-size: var(--fs-md, 1rem); }
 .intro.shrink .intro-thumb { animation: intro-thumb 0.25s ease-out; }
 @keyframes intro-thumb { from { transform: translateY(40px) scale(2); opacity: 0.4; } to { transform: none; opacity: 1; } }
+.infl-item .infl-label { white-space: normal; }

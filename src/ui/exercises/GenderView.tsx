@@ -15,6 +15,7 @@ import { FrameFoot } from '../session/SessionFrame';
 import { useEnterToContinue } from './AnswerBox';
 import { Instruction } from './ExerciseView';
 import { DevAnswerButtons } from './DevAnswerButtons';
+import { Icon } from '../components/Icon';
 
 export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: ExerciseResult) => void }) {
   const [picked, setPicked] = useState<Record<string, 'en' | 'ett'>>({});
@@ -94,7 +95,7 @@ function GenderDone({ wrong, total, onContinue }: { wrong: GenderExercise['words
       <div className="answer-spacer" aria-hidden />
       <div className={`answer-box ${ok ? 'ok' : 'fail'}`} role="status" aria-live="polite">
         <div className="answer-title">
-          <span className="answer-icon" aria-hidden>{ok ? '✓' : '✕'}</span>
+          <span className="answer-icon" aria-hidden><Icon name={ok ? 'check' : 'close'} size={16} /></span>
           <strong>{ok ? 'Alla rätt!' : `${total - wrong.length} av ${total} rätt`}</strong>
         </div>
         {!ok && <div className="small" lang="sv">Det heter {wrong.map((w, i) => <span key={w.senseId}>{i > 0 && ', '}<strong>{w.gender} {w.label}</strong></span>)}. Övningen kommer igen senare i passet.</div>}

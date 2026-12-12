@@ -170,3 +170,41 @@ export function downloadJson(filename: string, obj: unknown) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+/** 1.5 (Q5): how often the home screen reminds about a backup (produktägaren: "varannan månad"). */
+export const BACKUP_REMINDER_DAYS = 60;
+
+/**
+ * 1.5 (Q5): export a backup and hand it to the phone. On iPhone the share sheet opens with the file, so it can
+ * be saved in Filer (iCloud Drive) with one tap; elsewhere the file is downloaded. The file is the same
+ * versioned backup that "Återställ från fil" in Inställningar reads. Returns false if the learner closed the
+ * share sheet without saving.
+ */
+export async function saveBackupFile(at = new Date()): Promise<boolean> {
+  const b = await exportBackup(at);
+  const name = `swechan-backup-${b.exportedAt.slice(0, 10)}.json`;
+  const text = JSON.stringify(b, null, 1);
+  const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
+  let saved = true;
+  if (typeof File !== 'undefined' && nav.share && nav.canShare) {
+    const file = new File([text], name, { type: 'application/json' });
+    if (nav.canShare({ files: [file] })) {
+      try {
+        await nav.share({ files: [file], title: 'Swechan – säkerhetskopia' });
+      } catch (e) {
+        // Closed without saving: no reminder reset. Any other failure: fall back to a download.
+        if ((e as Error)?.name === 'AbortError') saved = false;
+        else downloadJson(name, b);
+      }
+    } else downloadJson(name, b);
+  } else downloadJson(name, b);
+  if (saved) await getDb().meta.put({ key: 'lastBackupAt', value: at.getTime() });
+  return saved;
+}
+
+/** True when the last backup (or the first day, if there is none) is at least `BACKUP_REMINDER_DAYS` old. */
+export function backupDue(lastBackupAt: number | undefined, installedAt: number | undefined, now: number): boolean {
+  const since = lastBackupAt ?? installedAt;
+  if (since === undefined) return false;
+  return now - since >= BACKUP_REMINDER_DAYS * 86_400_000;
+}

@@ -14,6 +14,7 @@ export type Route =
   | { name: 'review' }
   | { name: 'reviewSession'; mode: 'daily' | 'extra' }
   | { name: 'personalLearn' }
+  | { name: 'pairDrill'; a: string; b: string }
   | { name: 'dictionary'; entryId?: string; tab?: 'saved' }
   | { name: 'settings' }
   | { name: 'stats' }
@@ -22,7 +23,7 @@ export type Route =
 
 export function parseHash(hash: string): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
-  const [a, b, c] = parts;
+  const [a, b, c, d] = parts;
   switch (a) {
     case undefined: return { name: 'home' };
     case 'explore': return b ? { name: 'explore', categoryId: b } : { name: 'explore' };
@@ -33,6 +34,7 @@ export function parseHash(hash: string): Route {
     case 'review':
       if (b === 'session') return { name: 'reviewSession', mode: c === 'extra' ? 'extra' : 'daily' };
       if (b === 'personal') return { name: 'personalLearn' };
+      if (b === 'pair' && c && d) return { name: 'pairDrill', a: c, b: d };
       return { name: 'review' };
     case 'dictionary':
       if (b === 'saved') return { name: 'dictionary', tab: 'saved' };
@@ -57,6 +59,7 @@ export function href(r: Route): string {
     case 'review': return '#/review';
     case 'reviewSession': return `#/review/session/${r.mode}`;
     case 'personalLearn': return '#/review/personal';
+    case 'pairDrill': return `#/review/pair/${e(r.a)}/${e(r.b)}`;
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
@@ -82,5 +85,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'personalLearn', 'placement', 'welcome'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'personalLearn', 'pairDrill', 'placement', 'welcome'].includes(r.name);
 }

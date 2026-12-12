@@ -1,6 +1,7 @@
 /**
  * Repetition Engine – persistence-facing operations.
  */
+import { excludedSet } from '../learning/excluded';
 import { getDb } from '../storage/db';
 import type { ExercisePhase, Rating, ReviewCardRecord, ReviewEventRecord } from '../storage/types';
 import type { ExerciseResult, ExerciseType, Outcome } from '../learning/exercises/types';
@@ -16,7 +17,8 @@ export function outcomeToRating(o: Outcome): Rating {
 }
 
 /**
- * Response time per exercise type: [fast, slow] in ms (1.0, after the Japanese app's srs.ts).
+ * Response time per exercise type: [fast, slow] in ms (1.0, after the Japanese app's srs.ts). 1.5: only a
+ * reference for statistics; the rating no longer uses it (see ratingFor).
  * Typing has no "slow": how fast someone types on a phone says nothing about how well they know
  * the word (the Japanese app's mistake in 0.3).
  */
@@ -33,21 +35,27 @@ export const PACE: Record<ExerciseType, [number, number]> = {
   gender_choice: [0, Infinity],
   spelling: [8000, Infinity],
   inflection: [8000, Infinity],
+  dictation: [8000, Infinity],
+  sentence_write: [8000, Infinity],
+  article_choice: [2000, 8000],
 };
 
 /**
  * The rating of a review answer (docs/REPETITION_PLAN_1.3.md 5.3):
  *  - wrong on the first try → again, also when the second try was right, and also when a written answer
  *    was nearly right (product owner 10 December: spelling has to sit);
- *  - right with the hint, or slowly in a choice or listening question → hard;
+ *  - right with the hint → hard;
+ *  - 1.5 (P1, product owner 12 December: "I princip ingen vikt bör läggas vid tid. Hitta andra strategier"):
+ *    the answer time no longer counts. Instead, the first right answer after the word was forgotten is hard:
+ *    the word is still shaky, so it comes back a little sooner and has to be right once more before the
+ *    interval grows normally. The time is still logged (ms) as a measurement, never as a judgement;
  *  - otherwise good. 1.3 removes "easy" from the review: with one card per sense every second answer is
  *    written, and "easy" for each of them would stretch the intervals too fast.
  */
-export function ratingFor(result: Pick<ExerciseResult, 'outcome' | 'ms' | 'hinted' | 'exerciseType'>): Rating {
+export function ratingFor(result: Pick<ExerciseResult, 'outcome' | 'hinted' | 'exerciseType'>, card?: Pick<ReviewCardRecord, 'recent'>): Rating {
   if (result.outcome !== 'first') return 'again';
   if (result.hinted) return 'hard';
-  const [, slow] = PACE[result.exerciseType] ?? [3000, 12000];
-  if (result.ms !== undefined && result.ms > slow) return 'hard';
+  if (card?.recent?.length && card.recent[card.recent.length - 1] === 'again') return 'hard';
   return 'good';
 }
 
@@ -64,8 +72,11 @@ export async function addWordsToReview(words: NewWord[], source: ReviewCardRecor
   const db = getDb();
   const sch = getScheduler();
   let created = 0;
+  // 1.5 (Q8): words the learner chose not to study never get a card.
+  const excluded = await excludedSet();
   await db.transaction('rw', db.cards, async () => {
     for (const w of words) {
+      if (excluded.has(w.senseId)) continue;
       const id = cardId(w.senseId);
       const old = await db.cards.get(id);
       if (old) {
@@ -103,7 +114,7 @@ export async function logLearnEvent(result: ExerciseResult, at: Date, today: Stu
 /** The card after a review, and what to log: FSRS's schedule with the rules S2–S4, and the card's bookkeeping. Pure. */
 export function reviewedCard(card: ReviewCardRecord, result: ExerciseResult, at: Date, today: StudyDate, timeZone: string | null): { card: ReviewCardRecord; rating: Rating; measure: Pick<ReviewEventRecord, 'predicted' | 'stabilityBefore' | 'difficultyBefore' | 'elapsedDays'> } {
   const sch = getScheduler();
-  const rating = ratingFor(result);
+  const rating = ratingFor(result, card);
   const before = { sched: card.sched, due: card.due };
   const next = sch.review(before, rating, at);
   const due = ruledDue(next.due, rating, card, next.sched.lapses, at, today, timeZone);

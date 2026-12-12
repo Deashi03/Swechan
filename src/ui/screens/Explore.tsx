@@ -22,7 +22,9 @@ import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { ModuleCard } from './ModuleOverview';
-import { Art } from '../art/Art';
+import { Art } from '../art/LazyArt';
+import { PageHeader } from '../components/PageHeader';
+import { moveInModuleQueue, openModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
 
 /** Results per search section page (search results are a menu → paginate). */
 export const SEARCH_PAGE_SIZE = 8;
@@ -55,22 +57,26 @@ function Crumbs({ catalog, categoryId }: { catalog: CatalogIndex; categoryId: st
   );
 }
 
-function CountLine({ planned, published }: { planned: number; published: number }) {
+/** 1.5 (Q7): the learner's own progress – "3 av 12 moduler klara" – instead of how many are planned. */
+function CountLine({ ids, progress }: { ids: string[]; progress: Map<string, ModuleProgressRecord> }) {
+  if (!ids.length) return <span className="xsmall faint">Kommer senare</span>;
+  const done = ids.filter((id) => progress.get(id)?.status === 'completed').length;
+  const started = ids.some((id) => progress.get(id)?.status === 'in_progress');
   return (
-    <span className="xsmall muted">
-      {published > 0 && <span style={{ color: 'var(--c-success)', fontWeight: 700 }}>{published} klar{published === 1 ? '' : 'a'} att studera · </span>}
-      {planned} planerade
+    <span className="count-line">
+      <span className="xsmall muted">{done === ids.length ? <><Icon name="check" size={12} /> Alla {ids.length} klara</> : `${done} av ${ids.length} klara${started ? ' · pågår' : ''}`}</span>
+      <span className="count-bar" aria-hidden><span style={{ width: `${(done / ids.length) * 100}%` }} /></span>
     </span>
   );
 }
 
-function MenuRow({ item, progress }: { item: MenuItem; progress: Map<string, ModuleProgressRecord> }) {
+function MenuRow({ item, progress, catalog }: { item: MenuItem; progress: Map<string, ModuleProgressRecord>; catalog: CatalogIndex }) {
   if (item.kind === 'category') {
     return (
       <li>
         <a className="list-item" href={href({ name: 'explore', categoryId: item.id })}>
           <Art id={item.id} size={item.id.length === 3 ? 52 : 40} />
-          <span className="grow"><strong>{item.titleSv}</strong><br /><CountLine planned={item.plannedCount} published={item.publishedCount} /></span>
+          <span className="grow"><strong>{item.titleSv}</strong><br /><CountLine ids={catalog.publishedBelow(item.id)} progress={progress} /></span>
           <Icon name="chevron" size={18} />
         </a>
       </li>
@@ -92,6 +98,41 @@ function MenuRow({ item, progress }: { item: MenuItem; progress: Map<string, Mod
   );
 }
 
+/** 1.5 (Q6): "Min kö" – modules the learner picked, in their order. They come before the automatic choice. */
+function MyQueue({ progress }: { progress: Map<string, ModuleProgressRecord> }) {
+  const repo = getContent();
+  const ids = useLiveQuery(() => openModuleQueue((id) => !!repo.getModule(id)), [progress], []);
+  if (!ids.length) return null;
+  return (
+    <section className="stack-sm" aria-label="Min kö">
+      <div className="section-title" style={{ marginTop: 0 }}>Min kö</div>
+      <ol className="list card queue-list" style={{ padding: '0 8px 0 16px' }}>
+        {ids.map((id, i) => {
+          const m = repo.getModule(id)!;
+          return (
+            <li key={id} className="queue-row">
+              <a className="list-item" href={href({ name: 'module', id })}>
+                <span className="queue-num">{i + 1}</span>
+                <span className="grow"><strong>{m.titleSv}</strong><br /><span className="xsmall muted">{i === 0 ? 'Nästa modul på startsidan' : `${m.words.length} ord`}</span></span>
+              </a>
+              <span className="queue-actions">
+                <button type="button" className="icon-btn" aria-label={`Flytta upp ${m.titleSv}`} disabled={i === 0} onClick={() => void moveInModuleQueue(id, -1)}><span className="rot-up"><Icon name="chevron" size={16} /></span></button>
+                <button type="button" className="icon-btn" aria-label={`Flytta ner ${m.titleSv}`} disabled={i === ids.length - 1} onClick={() => void moveInModuleQueue(id, 1)}><span className="rot-down"><Icon name="chevron" size={16} /></span></button>
+                <button type="button" className="icon-btn" aria-label={`Ta bort ${m.titleSv} ur kön`} onClick={() => void removeFromModuleQueue(id)}><Icon name="close" size={16} /></button>
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+function OverallLine({ ids, progress }: { ids: string[]; progress: Map<string, ModuleProgressRecord> }) {
+  const done = ids.filter((id) => progress.get(id)?.status === 'completed').length;
+  return <p className="small muted" style={{ margin: 0 }}>Du har gjort <strong>{done.toLocaleString('sv-SE')}</strong> av {ids.length.toLocaleString('sv-SE')} moduler. Välj ett område.</p>;
+}
+
 export function Explore({ categoryId }: { categoryId?: string }) {
   const { catalog, error, retry } = useCatalog();
   const [q, setQ] = useState('');
@@ -102,14 +143,16 @@ export function Explore({ categoryId }: { categoryId?: string }) {
 
   return (
     <div className="stack">
+      {cat ? <PageHeader title="Kurser" onBack={() => navigate(cat.parentCatalogCategoryId ? { name: 'explore', categoryId: cat.parentCatalogCategoryId } : { name: 'explore' })} /> : null}
       <h1>{cat ? cat.titleSv : 'Kurser'}</h1>
       <input className="input search" type="search" placeholder="Sök moduler, ämnen och ord" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Global sökning" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
         <>
           {cat && <Crumbs catalog={catalog} categoryId={cat.catalogCategoryId} />}
-          {!cat && <p className="small muted">Välj ett område. Moduler märkta <span className="badge">Planerad</span> finns i kursplanen men är inte färdiga än.</p>}
+          {!cat && <MyQueue progress={progress} />}
+          {!cat && <OverallLine ids={catalog.publishedBelow(null)} progress={progress} />}
           <ul className="list card" style={{ padding: '0 16px' }} aria-label="Val">
-            {items.map((it) => <MenuRow key={`${it.kind}:${it.id}`} item={it} progress={progress} />)}
+            {items.map((it) => <MenuRow key={`${it.kind}:${it.id}`} item={it} progress={progress} catalog={catalog} />)}
           </ul>
         </>
       )}

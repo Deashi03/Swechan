@@ -91,6 +91,15 @@ export class CatalogIndex {
     return { planned, published };
   }
 
+  /** 1.5 (Q7): the published lessons below a category (any depth), for "3 av 12 klara". */
+  publishedBelow(categoryId: string | null): string[] {
+    const own = categoryId === null ? [] : [
+      ...this.placedPublishedIn(categoryId),
+      ...this.plannedModulesIn(categoryId).map((m) => this.linkByCatalogId.get(m.catalogId)).filter((id): id is string => !!id),
+    ];
+    return [...own, ...this.childCategories(categoryId).flatMap((c) => this.publishedBelow(c.catalogCategoryId))];
+  }
+
   /**
    * The choices shown on one menu screen (null = root). Never more than
    * MAX_MENU_CHOICES – guaranteed by validateCatalog() and tests.

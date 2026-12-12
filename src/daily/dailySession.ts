@@ -1,8 +1,8 @@
 /**
  * Daily Session System.
  *
- * A study day = (A) mandatory review of earlier-learned words + (B) one
- * module with steps 1 and 2 done (1.3: the conversation is optional), in any order. Today's review plan is fixed when the day
+ * A study day = (A) the review of earlier-learned words and (B) one module with steps 1 and 2 done
+ * (1.3: the conversation is optional). From 1.5 either part completes the day (`dayIsDone`). Today's review plan is fixed when the day
  * starts so progress like "7/25" survives app restarts. Words learned today
  * are never part of today's mandatory review.
  */
@@ -103,8 +103,16 @@ export async function ensureDailySession(at: Date = clockNow()): Promise<DailySe
   });
 }
 
+/**
+ * 1.5 (Q3, produktägarens beslut 12 december): the day counts when the review OR a module is done. The other
+ * part is optional for the rest of the day. A day without words to review needs the module.
+ */
+export function dayIsDone(rec: Pick<DailySessionRecord, 'reviewCompletedAt' | 'noReviewMaterial' | 'modulesCompleted'>): boolean {
+  return rec.modulesCompleted.length > 0 || (!!rec.reviewCompletedAt && !rec.noReviewMaterial);
+}
+
 async function maybeCompleteDay(rec: DailySessionRecord, at: Date): Promise<DailySessionRecord> {
-  if (rec.completedAt || !rec.reviewCompletedAt || rec.modulesCompleted.length === 0) return rec;
+  if (rec.completedAt || !dayIsDone(rec)) return rec;
   const done = { ...rec, completedAt: at.getTime() };
   await getDb().dailySessions.put(done);
   await markDayCompleted(rec.date);

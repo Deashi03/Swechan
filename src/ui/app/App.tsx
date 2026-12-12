@@ -22,6 +22,7 @@ import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { useSettings } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
+import { PairDrillScreen } from '../screens/PairDrill';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
 
 function Screen({ route }: { route: Route }) {
@@ -36,6 +37,7 @@ function Screen({ route }: { route: Route }) {
     case 'review': return <ReviewHub />;
     case 'reviewSession': return <ReviewSession key={route.mode} mode={route.mode} />;
     case 'personalLearn': return <PersonalLearnScreen />;
+    case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
     case 'settings': return <SettingsScreen />;
     case 'stats': return <StatsScreen />;
@@ -55,6 +57,21 @@ export function App() {
     html.classList.toggle('reduce-motion', settings.reducedMotion === 'reduce');
     html.classList.toggle('full-motion', settings.reducedMotion === 'full');
   }, [settings.furigana, settings.reducedMotion]);
+
+  // 1.5 (U7): dark mode – 'system' leaves the choice to prefers-color-scheme in tokens.css.
+  useEffect(() => {
+    const html = document.documentElement;
+    if (settings.theme === 'system') delete html.dataset.theme;
+    else html.dataset.theme = settings.theme;
+    const sync = () => {
+      const dark = settings.theme === 'dark' || (settings.theme === 'system' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0f1421' : '#f7f8fa');
+    };
+    sync();
+    const mq = window.matchMedia?.('(prefers-color-scheme: dark)');
+    mq?.addEventListener?.('change', sync);
+    return () => mq?.removeEventListener?.('change', sync);
+  }, [settings.theme]);
 
   useEffect(() => { void loadAcceptedAnswers(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);

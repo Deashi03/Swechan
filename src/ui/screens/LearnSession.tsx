@@ -6,6 +6,7 @@
  * with the parts as notches, the combo row, sound and particles, and the finish with music.
  * "Jag kan redan det här ordet" skips a word's exercises with a six-second undo row.
  */
+import { excludeWord, includeWord } from '../../learning/excluded';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -75,7 +76,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
   // Kvalitetsplanen A3: the next card is shown at once; answers are saved in the background, in order.
   const saves = useMemo(() => createSaveQueue(), []);
   const handled = useRef<LearnSessionState | null>(null);
-  const [undo, setUndo] = useState<{ prev: LearnSessionState; word: string } | null>(null);
+  const [undo, setUndo] = useState<{ prev: LearnSessionState; word: string; excluded?: string } | null>(null);
   const tally = useTally();
   useEffect(() => { startSessionFx(); void getSpeech().isAvailable(); return () => endSessionFx(); }, []);
   const onExit = () => { void saves.flush().then(exitNow); };
@@ -130,13 +131,22 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
     commit(next, result);
   };
 
-  const known = () => {
+  // 1.5 (Q8): "Studera inte det här ordet" – the word's exercises are skipped as for a known word, and the word
+  // is excluded, so it never gets a review card. The undo row brings both back.
+  const exclude = async () => {
+    if (!item || item.kind !== 'intro') return;
+    const id = item.senseId;
+    await excludeWord(id);
+    known(id);
+  };
+
+  const known = (excluded?: string) => {
     if (!item || item.kind !== 'intro') return;
     const dims = [...new Set(state.plan.filter((it) => it.senseId === item.senseId && it.kind === 'exercise' && !isPractice(it.exerciseType)).map((it) => (it as { dimension: Dimension }).dimension))];
     const marked = markWordKnown(state, item.senseId, dims.length ? dims : ['meaning']);
     const next = { ...marked, index: marked.index + 1 };
     handled.current = state;
-    setUndo({ prev: state, word: lemmaOf(item.senseId) });
+    setUndo({ prev: state, word: lemmaOf(item.senseId), ...(excluded ? { excluded } : {}) });
     if (next.plan[next.index]?.kind === 'intro') fx.newWord();
     commit(next);
   };
@@ -178,7 +188,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         notice={item?.kind === 'exercise' && item.retry ? <div className="frame-notice retry">Omprov – övningen kommer igen tills du svarat rätt</div>
           : item?.kind === 'exercise' && item.probe ? <div className="frame-notice">Ett ord du redan har lärt dig – kan du det hoppar vi över resten</div> : undefined}
       >
-        {item?.kind === 'intro' && <WordIntro key={`${state.index}`} senseId={item.senseId} compact={compact} onNext={() => advance('seen')} onKnown={known} />}
+        {item?.kind === 'intro' && <WordIntro key={`${state.index}`} senseId={item.senseId} compact={compact} onNext={() => advance('seen')} onKnown={() => known()} onExclude={() => void exclude()} />}
         {item?.kind === 'exercise' && exercise && (
           <ExerciseView key={`${state.index}`} exercise={exercise} onDone={(r) => advance(r.outcome, r)} />
         )}
@@ -187,8 +197,8 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         )}
         {undo && (
           <div className="undo-bar" role="status">
-            <span><strong lang="sv">{undo.word}</strong> markerat som känt.</span>
-            <button className="btn small secondary" onClick={() => { const prev = undo.prev; setUndo(null); handled.current = null; commit(prev); }}><Icon name="undo" size={16} /> Ångra</button>
+            <span><strong lang="sv">{undo.word}</strong> {undo.excluded ? 'studeras inte.' : 'markerat som känt.'}</span>
+            <button className="btn small secondary" onClick={() => { const { prev, excluded } = undo; setUndo(null); handled.current = null; if (excluded) void includeWord(excluded); commit(prev); }}><Icon name="undo" size={16} /> Ångra</button>
           </div>
         )}
       </SessionFrame>

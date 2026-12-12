@@ -14,6 +14,7 @@ export const DEFAULT_SETTINGS: Settings = {
   jaInstruction: true,
   avatarJonathan: true,
   avatarUrara: true,
+  theme: 'system',
 };
 
 export async function getSettings(): Promise<Settings> {

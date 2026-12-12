@@ -5,7 +5,6 @@ import { getContent } from '../../content/repository';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
 import { confusedPairs, difficultItems } from '../../learning/knowledge';
 import { pendingPersonalWords } from '../../modules/savedWords';
-import { computeStats } from '../../stats/stats';
 import { getDb } from '../../storage/db';
 import { sessionConfig } from '../../config/appConfig';
 import { navigate } from '../app/router';
@@ -14,6 +13,8 @@ import { DevReviewTools } from './DevTools';
 import { ProgressBar } from '../components/Progress';
 import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { Icon } from '../components/Icon';
+import { Avatar } from '../avatar/Avatar';
 
 const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
@@ -34,22 +35,28 @@ export function ReviewHub() {
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), stats: await computeStats(), cardCount: cards.length };
+    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
   }, [today, ready]);
   useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
   if (!data) return <p className="muted">Laddar…</p>;
-  const { day, load, difficult, pairs, pending, stats } = data;
+  const { day, load, difficult, pairs, pending } = data;
 
   return (
     <div className="stack">
       <h1>Repetition</h1>
       <section className="card tint-review stack-sm">
         <strong>Dagens repetition</strong>
-        {day.noReviewMaterial ? <p className="small muted" style={{ margin: 0 }}>Inga tidigare inlärda ord ännu. Gör en modul först – orden kommer hit från och med i morgon.</p> : (
+        {day.noReviewMaterial ? (
+          <div className="empty-state" style={{ padding: 0 }}>
+            <Avatar name="urara-tanker" size={96} label="Urara tänker" />
+            <p className="small muted" style={{ margin: 0 }}>Inga ord att repetera ännu. Orden från dagens modul kommer hit i morgon.</p>
+            <button className="btn secondary small" onClick={() => navigate({ name: 'home' })}>Till dagens modul</button>
+          </div>
+        ) : (
           <>
             <div className="small">{day.reviewIndex}/{day.reviewTarget} uppgifter</div>
             <ProgressBar value={day.reviewIndex} max={day.reviewTarget} label="Dagens repetition" />
-            {day.reviewCompletedAt ? <span className="chip done">Klar ✓</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Starta'}</button>}
+            {day.reviewCompletedAt ? <span className="chip done"><Icon name="check" size={14} /> Klar</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Starta'}</button>}
           </>
         )}
       </section>
@@ -104,25 +111,20 @@ export function ReviewHub() {
             const a = repo.getSense(p.a), b = repo.getSense(p.b);
             if (!a || !b) return null;
             const shared = repo.comparisonsForSense(p.a).find((c) => c.items.some((i) => i.senseId === p.b));
-            if (shared) return <ComparisonView key={`${p.a}${p.b}`} cmp={shared} onOpenSense={(id) => dict.open({ senseId: id })} />;
+            const drill = <button className="btn secondary small" onClick={() => navigate({ name: 'pairDrill', a: p.a, b: p.b })}>Träna paret</button>;
+            if (shared) return <div key={`${p.a}${p.b}`} className="stack-sm"><ComparisonView cmp={shared} onOpenSense={(id) => dict.open({ senseId: id })} />{drill}</div>;
             return (
               <div key={`${p.a}${p.b}`} className="card stack-sm small">
                 <strong>{a.entry.lemma} ↔ {b.entry.lemma}</strong>
                 {[a, b].map((r) => <div key={r.sense.id}><strong lang="sv">{r.entry.lemma}</strong>: <Ja text={r.sense.ja} className="ja-gloss" /> — {r.sense.defSv}</div>)}
+                <div>{drill}</div>
               </div>
             );
           })}
         </section>
       )}
 
-      <section>
-        <div className="section-title">Statistik</div>
-        <div className="card small stack-sm">
-          <div>Genomförda repetitionsuppgifter: <strong>{stats.reviewsDone}</strong></div>
-          <div>Förstådda ord: <strong>{stats.levels.understood}</strong> · Aktivt behärskade: <strong>{stats.levels.active}</strong> · Långsiktigt befästa: <strong>{stats.levels.consolidated}</strong></div>
-          <div className="muted xsmall">I dag: {day.reviewTarget || '—'} ord (bara de som ska repeteras, högst {sessionConfig.maxDailyReviewCount}). Ändra taket i inställningarna.</div>
-        </div>
-      </section>
+      <p className="xsmall faint">I dag: {day.reviewTarget || '—'} ord (bara de som ska repeteras, högst {sessionConfig.maxDailyReviewCount}). Ändra taket i inställningarna. Siffror och prognos finns under <a href="#/stats">Statistik</a>.</p>
       <DevReviewTools />
     </div>
   );

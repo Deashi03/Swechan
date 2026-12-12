@@ -2,17 +2,17 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.4.3';
+export const APP_VERSION = '1.5';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
  * resetProgressOnUpdate: every new APP_VERSION starts all users from zero
- *   (a restore point is saved first). MUST be set to false before real use –
- *   it intentionally overrides the "preserve user data" rule.
+ *   (a restore point is saved first). Off from 1.5 (product owner's decision 12 December, Q1):
+ *   progress is kept between versions; "Nollställ all progression" in the developer tools remains.
  * toolsEnabled: shows the developer tools (time travel, unlock, shortcuts).
  */
 export const devConfig = {
-  resetProgressOnUpdate: true,
+  resetProgressOnUpdate: false,
   toolsEnabled: true,
 } as const;
 

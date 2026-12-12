@@ -79,7 +79,7 @@ let started = false;
 export function prefetchAfterStart(): void {
   if (started) return;
   started = true;
-  setTimeout(() => { void priorityTasks().then((t) => runIdle(t)).then(() => warmDictionaryIndex()); }, 1500);
+  setTimeout(() => { void priorityTasks().then((t) => runIdle([() => import('../art/Art'), ...t])).then(() => warmDictionaryIndex()); }, 1500);
 }
 
 /** "Ladda ner allt för offline": every lesson and every dictionary file, in portions, with progress. */
@@ -89,6 +89,7 @@ export function downloadEverything(onProgress: (done: number, total: number) => 
     ...repo.dictionaryFiles().map((f) => () => repo.ensureFile(f)),
     ...repo.modules.map((m) => () => repo.loadModuleBody(m.id).then(() => markModuleOffline(m.id))),
     () => import('../wordArt/render'),
+    () => import('../art/Art'),
   ];
   return runIdle(tasks, { onProgress, ignoreFocus: true });
 }

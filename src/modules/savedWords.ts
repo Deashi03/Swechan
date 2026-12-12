@@ -11,6 +11,7 @@ import { addWordsToReview } from '../repetition/reviewService';
 import { getSettings } from '../storage/settings';
 import { getDb, getMeta, setMeta } from '../storage/db';
 import type { LearnSessionState } from '../storage/types';
+import { excludedSet } from '../learning/excluded';
 
 export async function toggleSaved(senseId: string, at: Date = clockNow()): Promise<boolean> {
   const db = getDb();
@@ -30,9 +31,10 @@ export async function queueForLearning(senseId: string, at: Date = clockNow()): 
 export async function pendingPersonalWords(): Promise<string[]> {
   const db = getDb();
   const saved = await db.savedWords.toArray();
+  const excluded = await excludedSet();
   const out: string[] = [];
   for (const w of saved) {
-    if (!w.queuedForLearning || w.learnedAt) continue;
+    if (!w.queuedForLearning || w.learnedAt || excluded.has(w.senseId)) continue;
     if (await db.cards.where('senseId').equals(w.senseId).count()) continue;
     out.push(w.senseId);
   }

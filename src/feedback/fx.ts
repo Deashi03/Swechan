@@ -45,12 +45,12 @@ function build(existing?: AudioContext): Engine {
   master.gain.value = 0.9
   master.connect(comp).connect(ctx.destination)
 
-  const len = Math.floor(ctx.sampleRate * 1.4)
+  // 1.5: the noise behind the echo and the shared noise are computed once per sample rate and copied into
+  // each new engine, so that the first tap after the app returns from the background does not compute them.
+  const data = noiseData(ctx.sampleRate)
+  const len = data.impulse[0]!.length
   const impulse = ctx.createBuffer(2, len, ctx.sampleRate)
-  for (let ch = 0; ch < 2; ch++) {
-    const d = impulse.getChannelData(ch)
-    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.2)
-  }
+  for (let ch = 0; ch < 2; ch++) impulse.getChannelData(ch).set(data.impulse[ch]!)
   const reverb = ctx.createConvolver()
   reverb.buffer = impulse
   const wet = ctx.createGain()
@@ -58,10 +58,24 @@ function build(existing?: AudioContext): Engine {
   wet.connect(reverb).connect(master)
   // Ett delat brus som alla brusljud klipper ur, i stället för att skapa nytt varje gång.
   const noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate)
-  const nd = noise.getChannelData(0)
-  for (let i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1
+  noise.getChannelData(0).set(data.noise)
 
   return { ctx, out: master, wet, noise }
+}
+
+let noiseCache: { rate: number; impulse: Float32Array[]; noise: Float32Array } | null = null
+function noiseData(rate: number) {
+  if (noiseCache?.rate === rate) return noiseCache
+  const len = Math.floor(rate * 1.4)
+  const impulse = [0, 1].map(() => {
+    const d = new Float32Array(len)
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3.2)
+    return d
+  })
+  const noise = new Float32Array(rate)
+  for (let i = 0; i < noise.length; i++) noise[i] = Math.random() * 2 - 1
+  noiseCache = { rate, impulse, noise }
+  return noiseCache
 }
 
 // Mobiler stänger av ljudutgången efter en stunds tystnad, och nästa ljud kommer då för
@@ -102,6 +116,8 @@ export function audioSessionStart() {
 export function audioSessionEnd(afterMs = 0) {
   sessionActive = false
   clearTimeout(sleepTimer)
+  // 1.5: music that is still playing (the finish) is never cut off when the session closes early.
+  afterMs = Math.max(afterMs, musicUntil - performance.now())
   sleepTimer = setTimeout(() => {
     if (sessionActive) return
     stopKeepAlive()
@@ -110,6 +126,9 @@ export function audioSessionEnd(afterMs = 0) {
     if (session) session.type = 'auto'
   }, afterMs)
 }
+
+/** När den senast startade musiken (avslutningen) har klingat ut, i performance.now()-tid. */
+let musicUntil = 0
 
 /** Stänger ljudmotorn helt. Nästa tryckning bygger en ny (1.4.2, se nedan). */
 function dropEngine() {
@@ -139,8 +158,10 @@ function unlock() {
     const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession
     if (session && session.type !== 'playback') session.type = 'playback'
     if (engine && engine.ctx.state !== 'running' && resumeAskedAt && performance.now() - resumeAskedAt > 400) dropEngine()
+    const fresh = !engine
     engine ??= build()
     const { ctx } = engine
+    if (fresh && sessionActive) prepareHarp()
     if (ctx.state !== 'running') {
       resumeAskedAt ||= performance.now()
       void ctx.resume().then(() => { resumeAskedAt = 0 }, () => {})
@@ -149,23 +170,85 @@ function unlock() {
       src.connect(ctx.destination)
       src.start(0)
     } else resumeAskedAt = 0
-    if (sessionActive) startKeepAlive()
-    else {
-      // Utanför pass: väck ljudet för ett enstaka ljud och stäng av igen strax efteråt.
+    // 1.5: the output is kept awake while the app is in use, not only during a session: a sleeping output
+    // wakes up too late for the sound that follows the tap. Outside a session it sleeps after a minute.
+    startKeepAlive()
+    if (!sessionActive) {
       clearTimeout(sleepTimer)
-      sleepTimer = setTimeout(() => !sessionActive && engine?.ctx.state === 'running' && void engine.ctx.suspend(), 4000)
+      sleepTimer = setTimeout(() => {
+        if (sessionActive || performance.now() < musicUntil) return
+        stopKeepAlive()
+        if (engine?.ctx.state === 'running') void engine.ctx.suspend()
+      }, IDLE_SLEEP_MS)
     }
+    measureLatency()
     syncLag()
   } catch {
     /* ljud är inte nödvändigt */
   }
 }
+/** Hur länge ljudet hålls vaket utanför ett pass efter senaste tryckningen. */
+const IDLE_SLEEP_MS = 60_000
+
 if (typeof window !== 'undefined') {
-  for (const ev of ['pointerup', 'touchend', 'click', 'keydown'] as const) window.addEventListener(ev, unlock, { capture: true, passive: true })
+  // 1.5: the engine starts waking when the finger touches the screen (pointerdown, as in the Japanese app), so
+  // it is running when the answer is counted on release. iOS 26 only accepts the start on release, so those
+  // events stay as the fallback from 1.4.2.
+  for (const ev of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'] as const) window.addEventListener(ev, onInput, { capture: true, passive: true })
   // Spara batteri när appen inte syns; ljudet byggs upp igen vid nästa tryckning.
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') dropEngine()
   })
+  // 1.5: the echo's noise is computed when the browser is idle after start, not in the first tap.
+  const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }).requestIdleCallback
+  ;(ric ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => noiseData(48000), { timeout: 5000 })
+}
+
+/** One tap fires up to four events; once the engine runs, the later ones have nothing to do. */
+function onInput(e: Event) {
+  if (e.type === 'pointerdown') syncLog.press(performance.now())
+  if (engine && engine.ctx.state === 'running' && keepAlive && e.type !== 'pointerdown' && e.type !== 'keydown') return
+  unlock()
+}
+
+// ---------------------------------------------------------------- Ljudsynk (1.5)
+
+/** The output delay iPhone does not report: measured from getOutputTimestamp, smoothed (ms). */
+let measuredMs = 0
+function measureLatency() {
+  const ctx = engine?.ctx as (AudioContext & { getOutputTimestamp?: () => AudioTimestamp }) | undefined
+  if (!ctx || ctx.state !== 'running' || !ctx.getOutputTimestamp) return
+  try {
+    const ts = ctx.getOutputTimestamp()
+    if (!ts.contextTime || !ts.performanceTime) return
+    // What is heard now was scheduled for contextTime when performanceTime was now; ctx.currentTime is what
+    // is being scheduled. The difference is the time from a scheduled sound to the ear.
+    const heardNow = ts.contextTime + (performance.now() - ts.performanceTime) / 1000
+    const ms = (ctx.currentTime - heardNow) * 1000
+    if (!(ms >= 0 && ms < 400)) return
+    measuredMs = measuredMs ? measuredMs * 0.7 + ms * 0.3 : ms
+  } catch {
+    /* inte tillgängligt */
+  }
+}
+
+export type SyncEntry = { at: number; press?: number; ms?: number; state: string; lag: number; reported: number; measured: number }
+const SYNC_MAX = 12
+export const syncLog = {
+  entries: [] as SyncEntry[],
+  lastPress: 0,
+  press(t: number) { this.lastPress = t },
+  /** A sound was scheduled: how long after the finger came down, and what the engine looked like. */
+  sound() {
+    const t = performance.now()
+    const ctx = engine?.ctx as (AudioContext & { outputLatency?: number }) | undefined
+    const press = this.lastPress && t - this.lastPress < 2000 ? this.lastPress : undefined
+    this.entries = [{
+      at: Date.now(), press: press && Math.round(t - press), state: ctx?.state ?? 'ingen motor', lag: lagMs(),
+      reported: ctx ? Math.round(((ctx.baseLatency || 0) + (ctx.outputLatency || 0)) * 1000) : 0, measured: Math.round(measuredMs),
+    }, ...this.entries].slice(0, SYNC_MAX)
+    this.lastPress = 0
+  },
 }
 
 /** Hur många millisekunder ljudet når örat efter att det startats. Enheten rapporterar
@@ -175,8 +258,10 @@ export function lagMs(): number {
   const settings = getSnap().settings
   if (!settings.sound) return 0
   const ctx = engine?.ctx as (AudioContext & { outputLatency?: number }) | undefined
-  const measured = ctx ? ((ctx.baseLatency || 0) + (ctx.outputLatency || 0)) * 1000 : 0
-  return Math.round(Math.min(400, Math.max(0, measured + (settings.audioLag || 0))))
+  const reported = ctx ? ((ctx.baseLatency || 0) + (ctx.outputLatency || 0)) * 1000 : 0
+  // 1.5: iPhone often reports almost nothing; the measured delay is used when it is larger.
+  const device = Math.max(reported, measuredMs)
+  return Math.round(Math.min(400, Math.max(0, device + (settings.audioLag || 0))))
 }
 
 /** Lägger fördröjningen i en CSS-variabel som stilmallen använder för sina animationer. */
@@ -408,6 +493,7 @@ export const fx = {
    *  nivå för nivå. Var femte rätt avslutas med en löpning. I en lång svit stannar ljudet inte
    *  på den högsta nivån utan går i vågor (se streakTier), så att det fortsätter att förändras. */
   correct(n = 1) {
+    syncLog.sound()
     const combo = Math.max(0, Math.floor(n) - 1)
     const tier = streakTier(combo)
     const root = (combo % 5) + tier
@@ -439,6 +525,7 @@ export const fx = {
   },
   /** Fel svar – mjuk, dov och kort, så att det inte känns som ett straff. */
   wrong() {
+    syncLog.sound()
     tone(233, 0, 0.2, { type: 'triangle', gain: 0.32, slideTo: 196 })
     tone(155, 0.13, 0.34, { type: 'triangle', gain: 0.3, slideTo: 123 })
     noise(0, 0.07, { from: 300, gain: 0.12, type: 'lowpass' })
@@ -446,6 +533,7 @@ export const fx = {
   },
   /** Ett par hamnar rätt i dra-övningen. */
   pop(i = 0) {
+    syncLog.sound()
     const f = deg(i + 2)
     tone(f, 0, 0.14, { gain: 0.26, slideTo: f * 1.5, attack: 0.003 })
     mallet(f * 1.5, 0.06, 0.3, 0.16)
@@ -453,6 +541,7 @@ export const fx = {
   },
   /** Knapptryck. */
   tap() {
+    syncLog.sound()
     tone(1400, 0, 0.035, { gain: 0.09, slideTo: 900, wet: 0 })
     noise(0, 0.012, { from: 3500, gain: 0.05 })
   },
@@ -462,6 +551,7 @@ export const fx = {
   },
   /** Ny del av ordkortet visas. */
   reveal() {
+    syncLog.sound()
     mallet(note(7), 0, 0.3, 0.14)
     noise(0, 0.12, { from: 900, to: 2400, gain: 0.03 })
   },
@@ -474,6 +564,7 @@ export const fx = {
   /** Passet är klart: ett harpsvep uppåt, tre ackord som stiger (C–F–G) med harpan
    *  rullande under, och ett stort slutackord med ett sista svep upp i diskanten. */
   complete() {
+    musicUntil = performance.now() + 5200
     // Uppåtsvepet och den inledande figuren.
     HARP_GLISS.forEach((semi, i) => harp(note(semi), i * 0.034, 0.1 + i * 0.008))
     ;[0, 4, 7, 12].forEach((semi, i) => mallet(note(semi), 0.1 + i * 0.1, 0.5, 0.22))

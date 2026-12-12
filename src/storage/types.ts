@@ -200,6 +200,8 @@ export type Settings = {
   avatarJonathan: boolean;
   /** 1.4.3: show Urara's animations. Off: only her still picture in the home header remains. */
   avatarUrara: boolean;
+  /** 1.5 (U7): colour theme. 'system' follows the device. */
+  theme: 'system' | 'light' | 'dark';
 };
 
 export type PlacementResult = {
@@ -210,4 +212,5 @@ export type PlacementResult = {
   perLevel: Partial<Record<Level, { correct: number; total: number }>>;
 };
 
-export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers';
+export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers'
+  /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups';
