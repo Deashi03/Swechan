@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.5.1';
+export const APP_VERSION = '1.6';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
@@ -27,10 +27,14 @@ export const streakConfig = {
 export type StreakConfig = { initialFreezes: number; maxFreezes: number; earnFreezeEveryCompletedDays: number };
 
 export const sessionConfig = {
-  /** Default number of review tasks in the daily session (user-adjustable 10–75, 1.2). */
-  defaultDailyReviewCount: 25,
+  /**
+   * Default number of review tasks in the daily session (user-adjustable). 1.6 (docs/TRACKS_PLAN.md, fråga 12):
+   * with ten new words a day the review grows to ~116 words a day after a year and ~218 after three, so the
+   * default is 250 – the cap only guards against a single unreasonable day. A value the learner set stays.
+   */
+  defaultDailyReviewCount: 250,
   minDailyReviewCount: 10,
-  maxDailyReviewCount: 75,
+  maxDailyReviewCount: 250,
   /** Review debt (due cards not covered by today's session) above which we suggest adjusting pace. */
   debtWarningThreshold: 40,
   /**
@@ -47,6 +51,34 @@ export const learnConfig = {
   maxAttempts: 2,
   /** Number of options in multiple choice exercises. */
   choiceCount: 4,
+  /**
+   * 1.6 (etapp 2): at most this many new words a day in one module. A longer module is learned over several
+   * days in equal parts (16 words → 8 + 8). Words that already have a review card are not new.
+   */
+  maxNewWordsPerDay: 10,
+} as const;
+
+/**
+ * 1.6 (etapp 3, docs/TRACKS_PLAN.md "Textrepetition"): after the day's word review the learner reads an earlier
+ * module's text again and answers three of its questions. The text is drawn at random, weighted towards texts
+ * that contain words she has answered wrong in the review lately.
+ */
+export const textReviewConfig = {
+  /** Every earlier text has this weight, so that any of them can come. */
+  baseWeight: 1,
+  /** Added per word of the text answered wrong in the review within `windowDays`. */
+  weightPerHardWord: 2,
+  /** A word answered wrong today counts this many times. */
+  todayFactor: 2,
+  /** At most this many words count, so that no text is more than 1 + 2 × 4 = 9 times as likely as another. */
+  maxHardWords: 4,
+  windowDays: 30,
+  /** A text shown within this many days is not chosen again. */
+  restDays: 14,
+  /** Below this many texts to choose from, the one shown longest ago (or never) is chosen instead. */
+  minPool: 15,
+  /** Questions asked from the text's five; first those answered wrong the previous time. */
+  questions: 3,
 } as const;
 
 export const repetitionConfig = {

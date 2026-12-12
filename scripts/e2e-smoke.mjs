@@ -170,13 +170,39 @@ async function runExercises(doneText, { dictCheckAt = -1, drawerCheck = false } 
   throw new Error(`never reached "${doneText}"`);
 }
 
-async function doModule(moduleTitleRe, { checks = false, promptIncludes = null } = {}) {
+// 1.6: the study day of the fake clock (November 2026). `toDay` moves the clock and reloads the page.
+let day = 2;
+async function toDay(d) {
+  day = d;
+  await page.clock.setSystemTime(new Date(`2026-11-${String(d).padStart(2, '0')}T08:30:00+01:00`));
+  await page.reload();
+}
+const isoDay = () => `2026-11-${String(day).padStart(2, '0')}`;
+
+/**
+ * Steps 1 and 2 of a module, and the optional conversation. 1.6 (etapp 2): a module with more than ten new
+ * words is learned in day parts; after a part the next one waits until tomorrow. `onPart` runs after each
+ * part but the last (default: check the wait, then go to the next day and continue the module).
+ */
+async function doModule(moduleTitleRe, { checks = false, promptIncludes = null, onPart = null } = {}) {
   // Step 1
   // Home's primary button goes straight into the next step; from a module page, start step 1.
   const startBtn = page.getByRole('button', { name: /Starta: Lär dig orden|Fortsätt: Lär dig orden/ });
   if (await startBtn.isVisible().catch(() => false)) await startBtn.click();
-  const n = await runExercises('Bra jobbat!', { dictCheckAt: checks ? 8 : -1, drawerCheck: checks });
-  log(`step 1 finished after ${n} interactions`);
+  for (let part = 1; ; part++) {
+    const n = await runExercises('Bra jobbat!', { dictCheckAt: checks && part === 1 ? 8 : -1, drawerCheck: checks && part === 1 });
+    log(`step 1, part ${part} finished after ${n} interactions`);
+    const later = page.getByRole('button', { name: 'Klart för i dag – nästa del i morgon' });
+    if (!(await later.isVisible().catch(() => false))) break;
+    await later.click();
+    assert(await visible(page.getByText(/nästa del i morgon/).first()), `the next part of ${moduleTitleRe} waits until tomorrow`);
+    assert(await page.getByRole('button', { name: /Fortsätt: Lär dig orden/ }).isDisabled(), 'step 1 cannot continue the same day');
+    const moduleUrl = page.url();
+    if (onPart) await onPart(part);
+    else await toDay(day + 1);
+    await page.goto(moduleUrl);
+    await click(/Fortsätt: Lär dig orden/);
+  }
   await click('Vidare till läsningen');
   // Step 2
   await page.getByRole('heading', { level: 1 }).first().waitFor();
@@ -191,19 +217,10 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null }
     assert(y > 0 && Math.abs(y2 - y) < 5, `reading position is preserved after closing the sheet (${y} → ${y2})`);
   }
   await click('Jag har läst texten');
-  for (let i = 0; i < 60; i++) {
-    if (await page.getByRole('button', { name: 'Klar med läsningen' }).isVisible().catch(() => false)) break;
-    const opt = page.locator('.option:not([disabled])').first();
-    if (await opt.isVisible().catch(() => false)) { await opt.click({ timeout: 1500 }).catch(() => {}); continue; }
-    const cont = page.getByRole('button', { name: 'Fortsätt', exact: true });
-    if (await cont.isVisible().catch(() => false)) { await cont.click({ timeout: 1500 }).catch(() => {}); continue; }
-    await page.waitForTimeout(100);
-  }
-  await click('Klar med läsningen');
-  // 1.3: steps 1 and 2 complete the module; the conversation is optional
-  assert(await visible(page.getByText('Modulen räknas som klar för idag')), `module counts after reading (${moduleTitleRe})`);
-  await click('Vidare till samtalet');
-  // Step 3
+  await answerQuestions('Klar med läsningen');
+  // 1.6: steps 1 and 2 complete the module; the conversation is an optional link
+  assert(await visible(page.getByText('Modulen är klar.', { exact: false })), `module counts after reading (${moduleTitleRe})`);
+  await click('Prata om orden (frivilligt)');
   await click('Kopiera samtalsprompt');
   const clip = await page.evaluate(() => navigator.clipboard.readText());
   if (checks) {
@@ -214,6 +231,19 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null }
   await click('Jag har genomfört samtalet');
   assert(await visible(page.getByText('Samtalet är klart!')), `conversation done (${moduleTitleRe})`);
   await click('Till startsidan');
+}
+
+/** Answers the comprehension questions (whatever is first) until `doneLabel` shows, then clicks it. */
+async function answerQuestions(doneLabel) {
+  for (let i = 0; i < 60; i++) {
+    if (await page.getByRole('button', { name: doneLabel }).isVisible().catch(() => false)) break;
+    const opt = page.locator('.option:not([disabled])').first();
+    if (await opt.isVisible().catch(() => false)) { await opt.click({ timeout: 1500 }).catch(() => {}); continue; }
+    const cont = page.getByRole('button', { name: 'Fortsätt', exact: true });
+    if (await cont.isVisible().catch(() => false)) { await cont.click({ timeout: 1500 }).catch(() => {}); continue; }
+    await page.waitForTimeout(100);
+  }
+  await click(doneLabel);
 }
 
 try {
@@ -242,35 +272,54 @@ try {
   assert(await visible(page.getByLabel(/Streak: 0 dagar/)), 'streak starts at 0');
   await shot('02-home-day1');
 
-  // 5–15: complete module A ------------------------------------------------
+  // 5–15: day 1 – the first part of module A (1.6: at most ten new words a day) --------------------
   await click('Starta dagens modul');
-  await doModule('Hemmet', { checks: true });
+  await doModule('Hemmet', {
+    checks: true,
+    onPart: async () => {
+      // 18–19: a day part counts for the day
+      await page.goto(BASE);
+      assert(await visible(page.getByText('Dagen är klar')), 'day 1 is complete after the first part of the module');
+      assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'streak is 1 after day 1');
+      await shot('06-home-day1-done');
+      // 21: persists after closing the app
+      await page.reload();
+      await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+      assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'progress survives reload');
+      // 20: next day – review the first part's words, then the rest of the module
+      await toDay(3);
+      assert(await visible(page.getByText(/0 av \d+ ord/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
+      await shot('07-home-day2');
+      await click('Starta dagens pass');
+      await runExercises('Dagens repetition är klar!');
+      await shot('08-review-done');
+      await click('Till startsidan');
+      // 1.5 (Q3): the review alone completes the day.
+      assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
+      assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
+      // 1.6 (etapp 3): no earlier text yet, so no text review
+      assert(!(await page.getByLabel('Dagens textrepetition').isVisible().catch(() => false)), 'no text review before a text has been read');
+    },
+  });
+  assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'finishing the module does not count the day twice');
 
-  // 18–19: day completed, streak updated ------------------------------------
-  assert(await visible(page.getByText('Dagen är klar')), 'daily session completed');
-  assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'streak is 1 after day 1');
-  await shot('06-home-day1-done');
-
-  // 21: persists after closing the app --------------------------------------
-  await page.reload();
-  await page.getByText('DAGENS PASS', { exact: true }).waitFor();
-  assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'progress survives reload');
-
-  // 20: next day – review earlier words + new module --------------------------
-  await page.clock.setSystemTime(new Date('2026-11-03T08:30:00+01:00'));
-  await page.reload();
-  assert(await visible(page.getByText(/0 av \d+ ord/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
-  await shot('07-home-day2');
+  // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
+  await toDay(4);
+  assert(await visible(page.getByText('Universitetsord', { exact: true })), 'day 3: the recommended module is in Universitetsord');
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
-  await shot('08-review-done');
   await click('Till startsidan');
-  // 1.5 (Q3): the review alone completes the day; the module is offered as optional.
-  assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
-  assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
-  await click('Gör en modul också (frivilligt)');
-  await doModule('Material');
-  assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'the optional module does not count twice');
+  // 1.6 (etapp 3): the text review comes after the word review
+  await click('Läs dagens text (3 frågor)');
+  await page.getByRole('heading', { level: 1 }).first().waitFor();
+  await shot('08a-text-review');
+  await click(/Jag har läst texten/);
+  await answerQuestions('Klar med textrepetitionen');
+  assert(await visible(page.getByText('Textrepetitionen är klar!')), 'the text review is done after three questions');
+  await click('Till startsidan');
+  assert(await visible(page.getByLabel('Dagens textrepetition')), 'the home screen shows the day\'s text');
+  await click('Starta dagens modul');
+  await doModule('Ordklasser');
 
   // 1.5 (U5, 1.4.4 point 4): Statistik is a tab, and switching tabs glides without errors.
   await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Statistik' }).click();
@@ -291,10 +340,10 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.data.cards.length > 25 && backup.data.dailySessions.length === 2, 'export contains progress');
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 4 && backup.data.cards.length > 25 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length === 1, 'export contains progress and the text review');
 
-  // 0.4 phase F: the new prerequisite chain, reached through the catalog menu ------------
-  await page.clock.setSystemTime(new Date('2026-11-04T08:30:00+01:00'));
+  // 0.4 phase F: the catalog menu ------------
+  await toDay(day + 1);
   await page.goto(`${BASE}#/explore`);
   await page.getByRole('link', { name: /Vardag & hem/ }).first().click();
   await page.getByRole('link', { name: /Mat & måltider/ }).first().click();
@@ -317,14 +366,14 @@ try {
   await page.getByRole('link', { name: /Vanliga grönsaker/ }).first().click();
   await shot('10-module-gronsaker');
   await page.getByRole('button', { name: /Starta: Lär dig orden/ }).waitFor({ timeout: 15000 }); // CI is slower than local runs
+  assert(await visible(page.getByText(/Vardagssvenska · /)), 'the module page shows its system and track');
   await doModule('Vanliga grönsaker', { promptIncludes: '- potatis – じゃがいも' });
   await page.goto(`${BASE}#/explore`);
   await page.getByLabel('Global sökning').fill('Skära och hacka');
   await page.getByRole('link', { name: /Skära och hacka/ }).first().click();
-  assert(await visible(page.getByRole('button', { name: /Starta: Lär dig orden/ })), 'next module in the chain is found by search and can be started');
-  await page.clock.setSystemTime(new Date('2026-11-05T08:30:00+01:00'));
+  assert(await visible(page.getByRole('button', { name: /Starta: Lär dig orden/ })), 'another module is found by search and can be started');
+  await toDay(day + 1);
   await page.goto(BASE);
-  await page.reload();
   await click('Starta dagens pass');
   await runExercises('Dagens repetition är klar!');
   await page.goto(`${BASE}#/settings`);
@@ -332,7 +381,7 @@ try {
   const backup2 = JSON.parse(fs.readFileSync(await dl2.path(), 'utf8'));
   const newCards = backup2.data.cards.filter((c) => ['s.potatis.1', 's.morot.1', 's.skala.1'].includes(c.senseId));
   assert(newCards.length >= 3, `words from the new module became review cards (${newCards.length})`);
-  assert(backup2.data.reviewEvents.some((e) => e.date === '2026-11-05'), 'day 4 review completed with events');
+  assert(backup2.data.reviewEvents.some((e) => e.date === isoDay()), 'the last day\'s review completed with events');
 
   // Kvalitetsplanen A3: time from "next" to a visible picture in a module whose words come from many
   // picture chunks (Matematik & naturvetenskap). Budget: median under 150 ms once the session has

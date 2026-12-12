@@ -14,7 +14,9 @@ import { computeForecast } from '../../stats/forecast';
 import { backupDue, saveBackupFile } from '../../storage/backup';
 import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
-import { getModuleProgress, isStepUnlocked, recommendedModule } from '../../modules/moduleService';
+import { getModuleProgress, isStepUnlocked, learnPartWaiting, recommendedModule } from '../../modules/moduleService';
+import { modulePlace } from '../../content/trackPathRuntime';
+import { ensureTextReview, getTextReview } from '../../daily/textReview';
 import { calendarDays } from '../../streak/streak';
 import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
@@ -42,7 +44,7 @@ function greeting(hour: number): string {
 }
 
 function nextModuleStep(p: ModuleProgressRecord | undefined): StepId {
-  for (const s of ['learn', 'read', 'converse'] as StepId[]) if (p?.steps[s] !== 'completed' && isStepUnlocked(p, s)) return s;
+  for (const s of ['learn', 'read'] as StepId[]) if (p?.steps[s] !== 'completed' && isStepUnlocked(p, s)) return s;
   return 'learn';
 }
 
@@ -53,8 +55,15 @@ export function Home() {
   const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today, ready]);
   const streak = useStreak();
   const installDate = useLiveQuery(() => getMeta<string>('installDate'), []);
-  const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length]);
-  const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id]);
+  const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length]);
+  const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
+  // 1.6 (etapp 1): which system and track the recommended module belongs to.
+  const [recPlace, setRecPlace] = useState<Awaited<ReturnType<typeof modulePlace>>>(null);
+  useEffect(() => { if (rec) modulePlace(rec.id).then(setRecPlace).catch(() => setRecPlace(null)); else setRecPlace(null); }, [rec]);
+  // 1.6 (etapp 3): the day's text review is chosen once the word review is done (outside the live query: it writes).
+  const reviewFinished = !!day?.reviewCompletedAt || !!day?.noReviewMaterial;
+  useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
+  const text = useLiveQuery(() => (today ? getTextReview(today) : undefined), [today, reviewFinished]);
   // 1.3.2: read-only inside the live query – the day's session is created in the effect above.
   const load = useLiveQuery(() => (ready && day ? reviewLoad(clockNow(), day) : undefined), [ready, day]);
   // The session can disappear (developer tools plan the day again): create it again outside the query.
@@ -63,6 +72,9 @@ export function Home() {
 
   const reviewDone = !!day?.reviewCompletedAt;
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
+  const partDone = !moduleDone && (day?.learnPartsDone?.length ?? 0) > 0;
+  const waiting = !!today && learnPartWaiting(recProgress, today);
+  const textOpen = !!text && !text.completedAt;
   const allDone = !!day?.completedAt;
   // 1.4: the avatar in the header (Urara from 1.4.1). The moment is chosen once per visit, when the day's session is known.
   const [moment, setMoment] = useState<HomeMoment | null>(null);
@@ -74,7 +86,7 @@ export function Home() {
   }, [moment, today, day, allDone]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
-  const modSteps = recProgress ? Object.values(recProgress.steps).filter((s) => s === 'completed').length : 0;
+  const modSteps = recProgress ? (['learn', 'read'] as const).filter((s) => recProgress.steps[s] === 'completed').length : 0;
   const forecast = useLiveQuery(() => (ready && day ? computeForecast(day) : undefined), [ready, day]);
   // Wrapped, so that "not loaded yet" (undefined) differs from "never saved" ({ at: undefined }).
   const backup = useLiveQuery(async () => ({ at: await getMeta<number>('lastBackupAt') }), []);
@@ -85,15 +97,20 @@ export function Home() {
   // ONE primary action: continue with whatever comes next. 1.5 (Q3): once the day is done, the other part is
   // offered as optional.
   const reviewRoute: Route = { name: 'reviewSession', mode: 'daily' };
-  const moduleRoute: Route | null = rec ? { name: nextModuleStep(recProgress), id: rec.id } : null;
+  const moduleRoute: Route | null = rec && !waiting ? { name: nextModuleStep(recProgress), id: rec.id } : null;
   const reviewOpen = !reviewDone && !day?.noReviewMaterial;
+  // 1.6: the day in three parts – the word review, the text review, the recommended module.
+  const textRoute: Route = { name: 'textReview' };
+  const textLabel = text && text.index > 0 ? 'Fortsätt med dagens text' : 'Läs dagens text (3 frågor)';
   const next: { label: string; route: Route } | null = !allDone
     ? reviewOpen
       ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt där du slutade' : 'Starta dagens pass', route: reviewRoute }
+      : textOpen ? { label: textLabel, route: textRoute }
       : moduleRoute ? { label: recProgress ? 'Fortsätt med modulen' : 'Starta dagens modul', route: moduleRoute } : null
     : reviewOpen
       ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt med repetitionen' : 'Repetera också (frivilligt)', route: reviewRoute }
-      : !moduleDone && moduleRoute ? { label: recProgress ? 'Fortsätt med modulen (frivilligt)' : 'Gör en modul också (frivilligt)', route: moduleRoute } : null;
+      : textOpen ? { label: textLabel, route: textRoute }
+      : !moduleDone && !partDone && moduleRoute ? { label: recProgress ? 'Fortsätt med modulen' : 'Starta dagens modul', route: moduleRoute } : null;
 
   const wotd = today ? wordOfTheDay(today) : undefined;
 
@@ -141,17 +158,23 @@ export function Home() {
             <div style={{ marginTop: 8 }}><ProgressBar value={day?.noReviewMaterial ? 1 : day?.reviewIndex ?? 0} max={day?.noReviewMaterial ? 1 : day?.reviewTarget ?? 0} label="Repetition" onPrimary /></div>
           </div>
           <div>
-            <div className="row between"><strong className="small">{moduleDone ? 'Modul klar' : 'Ny modul'}</strong>{moduleDone && <Icon name="check" size={16} />}</div>
-            <div className="xsmall" style={{ opacity: 0.85 }}>{moduleDone ? doneModule?.titleSv : rec?.titleSv ?? 'Alla moduler klara'}</div>
-            <div style={{ marginTop: 8 }}><ProgressBar value={moduleDone ? 3 : modSteps} max={3} label="Dagens modul" onPrimary /></div>
+            <div className="row between"><strong className="small">{moduleDone ? 'Modul klar' : partDone ? 'Dagens ord klara' : recPlace?.systemTitle ?? 'Ny modul'}</strong>{(moduleDone || partDone) && <Icon name="check" size={16} />}</div>
+            <div className="xsmall" style={{ opacity: 0.85 }}>{moduleDone ? doneModule?.titleSv : rec ? `${rec.titleSv}${waiting ? ' · nästa del i morgon' : ''}` : 'Alla moduler klara'}</div>
+            <div style={{ marginTop: 8 }}><ProgressBar value={moduleDone ? 2 : modSteps} max={2} label="Dagens modul" onPrimary /></div>
           </div>
         </div>
+        {text && (
+          <a href={href(textRoute)} className="xsmall row" style={{ color: '#fff', opacity: 0.9, gap: 6, textDecoration: 'none', marginTop: 4 }} aria-label="Dagens textrepetition">
+            {text.completedAt ? <Icon name="check" size={14} /> : <Icon name="chevron" size={14} />}
+            <span>Dagens text: {getContent().getModule(text.moduleId)?.titleSv} · {Object.keys(text.answers).length} av {text.questionIds.length} frågor</span>
+          </a>
+        )}
         {next ? (
           <button className={`btn block ${allDone ? 'on-primary-ghost' : 'light'}`} style={{ marginTop: 10 }} onClick={() => navigate(next.route)}>{next.label}</button>
         ) : (
           <div className="small" style={{ marginTop: 6, opacity: 0.9 }}>Båda delarna är gjorda. Vill du göra mer? Prova extra repetition under Repetition.</div>
         )}
-        {!allDone && !moduleDone && rec && reviewOpen && (
+        {!allDone && !moduleDone && rec && !waiting && reviewOpen && (
           <a href={href({ name: 'module', id: rec.id })} className="xsmall" style={{ color: '#fff', opacity: 0.85, textAlign: 'center' }}>Gå direkt till modulen</a>
         )}
       </section>

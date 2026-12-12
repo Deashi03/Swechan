@@ -125,7 +125,8 @@ describe('1.2: dagens repetition', () => {
     const { updateSettings, getSettings } = await import('./storage/settings');
     await updateSettings({ dailyReviewCount: 75 });
     expect((await getSettings()).dailyReviewCount).toBe(75);
-    await updateSettings({ dailyReviewCount: 80 });
-    expect((await getSettings()).dailyReviewCount).toBe(75);
+    // 1.6: the cap goes to 250 (docs/TRACKS_PLAN.md, fråga 12).
+    await updateSettings({ dailyReviewCount: 260 });
+    expect((await getSettings()).dailyReviewCount).toBe(250);
   });
 });

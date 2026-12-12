@@ -136,6 +136,43 @@ const layered = (...sets: KnownSet[]): KnownSet => ({ has: (w) => sets.some((s) 
 
 export type VocabIssue = { where: string; unknown: string[]; text: string };
 
+/**
+ * Every Swedish text of a module together with the vocabulary it may use: `base` (what the learner knows
+ * from outside the module) plus the module's own words by rule (3) above. Shared by the prerequisite check
+ * below and the check along the recommended path (`tools/trackOrder.ts`), so both apply the same rules.
+ */
+export function forEachModuleText(repo: ContentRepository, m: Module, base: KnownSet, visit: (where: string, text: string | undefined, known: KnownSet) => void): void {
+  const ids = m.words.map((w) => w.senseId);
+  const all = layered(base, formsOfSenses(repo, ids));
+  m.words.forEach((w, k) => {
+    const ref = repo.getSense(w.senseId);
+    if (!ref) return;
+    const ownForms = new Set(allForms(ref.entry));
+    const self = layered(base, formsOfSenses(repo, ids.slice(0, k)), ownForms);
+    const s = ref.sense;
+    visit(`${m.id} › ${s.id} defSv`, s.defSv, self);
+    s.examples.forEach((ex, i) => visit(`${m.id} › ${s.id} example ${i + 1}`, ex.sv, self));
+    visit(`${m.id} › ${s.id} usageNote`, s.usageNote?.sv, all);
+    visit(`${m.id} › ${s.id} förklaring`, s.explanation?.sv, self);
+    if (s.frame) visit(`${m.id} › ${s.id} övningsram`, `${s.frame.subject ?? ''} ${s.frame.complement ?? ''}`, self);
+    // other senses of the same headword are shown in the introduction
+    for (const other of ref.entry.senses) {
+      if (other.id === s.id || ids.includes(other.id)) continue;
+      visit(`${m.id} › ${other.id} (annan betydelse) defSv`, other.defSv, layered(all, ownForms));
+      other.examples.forEach((ex, i) => visit(`${m.id} › ${other.id} (annan betydelse) example ${i + 1}`, ex.sv, layered(all, ownForms)));
+    }
+  });
+  m.reading.paragraphs.forEach((p, i) => visit(`${m.id} › lästext stycke ${i + 1}`, p, all));
+  visit(`${m.id} › lästext rubrik`, m.reading.titleSv, all);
+  for (const q of m.reading.questions) {
+    if (q.kind === 'choice') {
+      visit(`${m.id} › ${q.id} fråga`, q.promptSv, all);
+      q.options.forEach((o, i) => visit(`${m.id} › ${q.id} alternativ ${i + 1}`, o, all));
+    } else visit(`${m.id} › ${q.id} påstående`, q.statementSv, all);
+    visit(`${m.id} › ${q.id} förklaring`, q.explanationSv, all);
+  }
+}
+
 export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): VocabIssue[] {
   const checker = new VocabularyChecker(core);
   const issues: VocabIssue[] = [];
@@ -151,36 +188,8 @@ export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): 
     const m: Module | undefined = repo.getLoadedModuleBody(meta.id);
     if (!m) { issues.push({ where: meta.id, unknown: [], text: 'Lektionskroppen är inte laddad (använd toolingRepository())' }); continue; }
     const base = formsOfSenses(repo, prerequisiteClosure(repo, m).flatMap((p) => p.words.map((w) => w.senseId)));
-    const ids = m.words.map((w) => w.senseId);
-    const all = union(base, formsOfSenses(repo, ids));
-    m.words.forEach((w, k) => {
-      const ref = repo.getSense(w.senseId);
-      if (!ref) return;
-      if (!moduleOfSense.has(w.senseId)) moduleOfSense.set(w.senseId, meta);
-      const ownForms = new Set(allForms(ref.entry));
-      const self = union(base, formsOfSenses(repo, ids.slice(0, k)), ownForms);
-      const s = ref.sense;
-      check(`${m.id} › ${s.id} defSv`, s.defSv, self);
-      s.examples.forEach((ex, i) => check(`${m.id} › ${s.id} example ${i + 1}`, ex.sv, self));
-      check(`${m.id} › ${s.id} usageNote`, s.usageNote?.sv, all);
-      check(`${m.id} › ${s.id} förklaring`, s.explanation?.sv, self);
-      if (s.frame) check(`${m.id} › ${s.id} övningsram`, `${s.frame.subject ?? ''} ${s.frame.complement ?? ''}`, self);
-      // other senses of the same headword are shown in the introduction
-      for (const other of ref.entry.senses) {
-        if (other.id === s.id || ids.includes(other.id)) continue;
-        check(`${m.id} › ${other.id} (annan betydelse) defSv`, other.defSv, union(all, ownForms));
-        other.examples.forEach((ex, i) => check(`${m.id} › ${other.id} (annan betydelse) example ${i + 1}`, ex.sv, union(all, ownForms)));
-      }
-    });
-    m.reading.paragraphs.forEach((p, i) => check(`${m.id} › lästext stycke ${i + 1}`, p, all));
-    check(`${m.id} › lästext rubrik`, m.reading.titleSv, all);
-    for (const q of m.reading.questions) {
-      if (q.kind === 'choice') {
-        check(`${m.id} › ${q.id} fråga`, q.promptSv, all);
-        q.options.forEach((o, i) => check(`${m.id} › ${q.id} alternativ ${i + 1}`, o, all));
-      } else check(`${m.id} › ${q.id} påstående`, q.statementSv, all);
-      check(`${m.id} › ${q.id} förklaring`, q.explanationSv, all);
-    }
+    for (const w of m.words) if (repo.getSense(w.senseId) && !moduleOfSense.has(w.senseId)) moduleOfSense.set(w.senseId, meta);
+    forEachModuleText(repo, m, base, check);
   }
 
   // Comparisons: in the context of the first module that contains one of their senses.

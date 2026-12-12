@@ -15,7 +15,9 @@ function placementPath(catalog: CatalogIndex | null, moduleId: string) {
 }
 import { getContent } from '../../content/repository';
 import type { ModuleMeta as Module } from '../../content/schema';
-import { getModuleProgress, isStepUnlocked } from '../../modules/moduleService';
+import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting } from '../../modules/moduleService';
+import { modulePlace } from '../../content/trackPathRuntime';
+import { useToday } from '../app/hooks';
 import { getDb } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { href, navigate } from '../app/router';
@@ -26,17 +28,17 @@ import { PageHeader } from '../components/PageHeader';
 import { toast } from '../components/Toast';
 import { addToModuleQueue, getModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
 
+/** 1.6 (etapp 2): two steps; the conversation is an optional link under them. */
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
-  { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar' },
+  { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar, högst tio nya ord om dagen' },
   { id: 'read', sv: 'Läs en text', ja: '{文章|ぶんしょう}を{読|よ}む', tint: 'tint-read', desc: 'Text + läsförståelse' },
-  { id: 'converse', sv: 'Använd orden i samtal', ja: '{会話|かいわ}で{使|つか}う', tint: 'tint-converse', desc: 'Frivillig muntlig träning med ChatGPT' },
 ];
 
 export function moduleStatusLabel(p: ModuleProgressRecord | undefined): string {
   if (!p) return 'Ej påbörjad';
   if (p.status === 'completed') return 'Klar';
-  const n = Object.values(p.steps).filter((s) => s === 'completed').length;
-  return `Pågår · ${n}/3 steg`;
+  const n = (['learn', 'read'] as const).filter((s) => p.steps[s] === 'completed').length;
+  return `Pågår · ${n}/2 steg`;
 }
 
 export function ModuleCard({ m, progress }: { m: Module; progress?: ModuleProgressRecord }) {
@@ -49,9 +51,6 @@ export function ModuleCard({ m, progress }: { m: Module; progress?: ModuleProgre
           <Ja text={m.titleJa} className="small muted" as="div" />
         </div>
       </div>
-      {m.prerequisites.length > 0 && (
-        <div className="xsmall muted" style={{ marginTop: 4 }}>Bygger på: {m.prerequisites.map((id) => getContent().getModule(id)?.titleSv).filter(Boolean).join(', ')}</div>
-      )}
       <div className="row between xsmall muted" style={{ marginTop: 4 }}>
         <span>{m.words.length} ord</span>
         <span>{moduleStatusLabel(progress)}</span>
@@ -74,12 +73,17 @@ export function ModuleOverview({ id }: { id: string }) {
   const m = repo.getModule(id);
   const progress = useLiveQuery(() => getModuleProgress(id), [id]);
   const completedIds = useLiveQuery(async () => new Set((await getDb().moduleProgress.where('status').equals('completed').toArray()).map((p) => p.moduleId)), [], new Set<string>());
+  const [place, setPlace] = useState<Awaited<ReturnType<typeof modulePlace>>>(null);
+  useEffect(() => { modulePlace(id).then(setPlace).catch(() => setPlace(null)); }, [id]);
+  const today = useToday();
   const dict = useDictionarySheet();
   const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
   useEffect(() => { loadCatalog().then(setCatalog).catch(() => setCatalog(null)); }, []);
   if (!m) return <p>Modulen finns inte.</p>;
   const catPath = placementPath(catalog, m.id);
-  const missingPrereq = m.prerequisites.filter((p) => !completedIds.has(p));
+  const missingPrereq = m.prerequisites.filter((p) => !completedIds.has(p) && repo.getModule(p));
+  const part = learnPartLabel(progress);
+  const waiting = !!today && learnPartWaiting(progress, today);
   return (
     <div className="stack">
       <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; navigate(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
@@ -88,6 +92,7 @@ export function ModuleOverview({ id }: { id: string }) {
         <Ja text={m.titleJa} className="muted" as="div" />
         <p className="small" style={{ marginTop: 8 }}>{m.descriptionSv}</p>
         <Ja text={m.descriptionJa} as="p" className="small muted" />
+        {place && <div className="small muted" style={{ marginBottom: 6 }}><strong>{place.systemTitle}</strong> · {place.trackTitle} · modul {place.position} av {place.of}</div>}
         <div className="row wrap" style={{ gap: 6 }}>
           <span className="badge">Nivå {m.level}</span>
           <span className="badge">{m.words.length} ord</span>
@@ -97,11 +102,7 @@ export function ModuleOverview({ id }: { id: string }) {
         {progress?.status !== 'completed' && <QueueButton id={m.id} />}
       </header>
       {missingPrereq.length > 0 && (
-        <div className="card tint-warning small stack-sm">
-          <div><strong>Den här modulen bygger på:</strong> {missingPrereq.map((p) => <a key={p} href={href({ name: 'module', id: p })}>{repo.getModule(p)?.titleSv}</a>)}</div>
-          <div>Förklaringarna använder ord från den modulen. Gör den gärna först – men du kan också börja direkt.</div>
-          <Ja as="div" className="xsmall muted" text="このモジュールの{説明|せつめい}には、{前|まえ}のモジュールの{言葉|ことば}が{使|つか}われています。" />
-        </div>
+        <div className="xsmall muted">Texterna använder också ord från {missingPrereq.map((p, i) => <span key={p}>{i > 0 && ', '}<a href={href({ name: 'module', id: p })}>{repo.getModule(p)?.titleSv}</a></span>)}. Slå upp ett ord genom att trycka på det.</div>
       )}
       {STEPS.map((s, i) => {
         const status = progress?.steps[s.id] ?? 'not_started';
@@ -112,21 +113,22 @@ export function ModuleOverview({ id }: { id: string }) {
             <div className="grow">
               <strong>{s.sv}</strong>
               <Ja text={s.ja} className="small ja-gloss" as="div" />
-              <div className="xsmall muted">{s.desc}</div>
+              <div className="xsmall muted">{s.id === 'learn' && part && status !== 'completed' ? `Del ${part.part} av ${part.parts}${waiting ? ' · nästa del i morgon' : ''}` : s.desc}</div>
             </div>
             {status === 'completed' && s.id !== 'learn' ? (
               <button className="btn secondary small" onClick={() => navigate({ name: s.id, id })}>Öppna</button>
             ) : status === 'completed' ? (
               <span className="chip done">Klar</span>
             ) : (
-              <button className="btn small" disabled={!unlocked} onClick={() => navigate({ name: s.id, id })} aria-label={`${status === 'in_progress' ? 'Fortsätt' : 'Starta'}: ${s.sv}`}>
+              <button className="btn small" disabled={!unlocked || (s.id === 'learn' && waiting)} onClick={() => navigate({ name: s.id, id })} aria-label={`${status === 'in_progress' ? 'Fortsätt' : 'Starta'}: ${s.sv}`}>
                 {status === 'in_progress' ? 'Fortsätt' : 'Starta'}
               </button>
             )}
           </div>
         );
       })}
-      {!isStepUnlocked(progress, 'read') && <p className="xsmall faint">Stegen låses upp i tur och ordning.</p>}
+      {!isStepUnlocked(progress, 'read') && <p className="xsmall faint">Stegen låses upp i tur och ordning. Modulen är klar när texten är läst.</p>}
+      <a className="small" href={href({ name: 'converse', id: m.id })} style={{ textAlign: 'center' }}>Prata om orden – frivilligt samtal{progress?.steps.converse === 'completed' ? ' (gjort)' : ''}</a>
       <details>
         <summary>Modulens ord ({m.words.length})</summary>
         <ul className="list">
