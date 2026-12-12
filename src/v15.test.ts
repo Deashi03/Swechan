@@ -75,9 +75,14 @@ describe('1.4.4 point 1: Swedish and Japanese on the same card', () => {
     expect(pairs.map((p) => p.sv).join(' ')).toBe(sv);
     expect(pairs.map((p) => p.ja).join('')).toBe(ja);
   });
-  it('never splits when the sentence counts differ (the halves would not match)', () => {
+  it('never splits a single Japanese sentence; different counts are cut at the same share', () => {
     const sv = Array.from({ length: 6 }, () => 'En lång svensk mening som förklarar ordet ganska utförligt.').join(' ');
     expect(sentencePairs(sv, 'ひとつの文。')).toHaveLength(1);
+    const ja = Array.from({ length: 4 }, (_, i) => `これは${i}番目のかなり長い説明の文です。`).join('');
+    const pairs = sentencePairs(sv, ja);
+    expect(pairs).toHaveLength(2);
+    expect(pairs.map((p) => p.ja).join('')).toBe(ja);
+    expect(pairs.every((p) => p.sv && p.ja)).toBe(true);
   });
 });
 

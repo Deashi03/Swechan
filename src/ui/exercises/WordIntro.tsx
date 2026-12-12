@@ -111,8 +111,8 @@ const SHRINK = [1, 0.9, 0.8, 0.72, 0.66];
 /**
  * 1.5 (produktägarens önskemål 11 december, 1.4.4 punkt 1): Swedish and Japanese are always on the same page.
  * A long text is cut at sentence boundaries into pairs (Swedish sentences with their Japanese counterparts),
- * so each page still holds both languages. Only when both languages have as many sentences; otherwise the
- * text stays whole and shrinks instead. Exported for tests.
+ * so each page still holds both languages. A text with a single sentence in either language stays whole and
+ * shrinks instead. Exported for tests.
  */
 export const PAIR_SPLIT_CHARS = 420;
 const plain = (ja: string) => ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1');
@@ -120,17 +120,24 @@ export function sentencePairs(sv: string, ja: string): { sv: string; ja: string 
   if (sv.length + plain(ja).length * 1.6 <= PAIR_SPLIT_CHARS) return [{ sv, ja }];
   const svS = sv.match(/[^.!?]+[.!?]+["”»)]*\s*|[^.!?]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [sv];
   const jaS = ja.match(/[^。！？]+[。！？]+[」』）]*|[^。！？]+$/g)?.map((x) => x.trim()).filter(Boolean) ?? [ja];
-  if (svS.length !== jaS.length || svS.length < 2) return [{ sv, ja }];
-  // Two halves, cut where the Swedish length is closest to the middle.
-  const total = svS.reduce((n, x) => n + x.length, 0);
-  let acc = 0, cut = 1, best = Infinity;
-  for (let i = 1; i < svS.length; i++) {
-    acc += svS[i - 1]!.length;
-    if (Math.abs(total / 2 - acc) < best) { best = Math.abs(total / 2 - acc); cut = i; }
-  }
+  if (svS.length < 2 || jaS.length < 2) return [{ sv, ja }];
+  // Cut where the Swedish length is closest to the middle. With as many sentences in both languages the
+  // Japanese is cut after the same sentence; otherwise at the same share of its length, which keeps each
+  // half on the same topic (both texts explain the word in the same order).
+  const cutAt = (parts: string[], share: number) => {
+    const total = parts.reduce((n, x) => n + x.length, 0);
+    let acc = 0, cut = 1, best = Infinity;
+    for (let i = 1; i < parts.length; i++) {
+      acc += parts[i - 1]!.length;
+      if (Math.abs(total * share - acc) < best) { best = Math.abs(total * share - acc); cut = i; }
+    }
+    return { cut, share: acc && total ? parts.slice(0, cut).reduce((n, x) => n + x.length, 0) / total : share };
+  };
+  const svCut = cutAt(svS, 0.5);
+  const jaCut = svS.length === jaS.length ? svCut.cut : cutAt(jaS, svCut.share).cut;
   return [
-    { sv: svS.slice(0, cut).join(' '), ja: jaS.slice(0, cut).join('') },
-    { sv: svS.slice(cut).join(' '), ja: jaS.slice(cut).join('') },
+    { sv: svS.slice(0, svCut.cut).join(' '), ja: jaS.slice(0, jaCut).join('') },
+    { sv: svS.slice(svCut.cut).join(' '), ja: jaS.slice(jaCut).join('') },
   ];
 }
 
