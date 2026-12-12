@@ -1,6 +1,6 @@
 {
  "id": "m.ifragasatta-och-nyansera",
- "contentVersion": 1,
+ "contentVersion": 3,
  "updatedAt": "2026-12-12",
  "titleSv": "Ifrågasätta och nyansera",
  "titleJa": "{疑問|ぎもん}を{持|も}つ・{多面的|ためんてき}に{見|み}る",
@@ -60,13 +60,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Papper eller skärm?",
+  "titleSv": "Papper eller dator?",
   "paragraphs": [
-   "I dag diskuterar gruppen en artikel. Författaren hävdar att studenter lär sig mer när de läser på papper än när de läser på en skärm. Ali håller med direkt. – Jag minns alltid mer när jag läser en vanlig bok, säger han.",
-   "Karin vill att gruppen ska förhålla sig kritisk till artikeln. – Tro inte på allt som står i en text, säger hon. Ifrågasätt det! Vem har gjort undersökningen, och hur?",
-   "Sara läser noga och hittar ett problem. Undersökningen gjordes med bara trettio studenter. – Artikeln är visserligen intressant, säger hon. Men trettio personer är inte många.",
-   "Kenji tycker att Ali delvis har rätt. – Jag läser också bättre på papper, säger han. Samtidigt använder jag skärmen när jag söker efter ord. Det är svårt att säga att det ena alltid är bättre. – Bra, säger Karin. Nu nyanserar du bilden. Man måste också ta hänsyn till vad man läser och varför.",
-   "Till sist skriver gruppen några meningar tillsammans: ”Det finns visst stöd för att papper hjälper oss att minnas. Undersökningarna är dock ofta små. Det är emellertid inte säkert att samma sak gäller alla sorters texter.”"
+   "I dag diskuterar gruppen en artikel. Författaren hävdar att studenter lär sig mer när de läser på papper än när de läser på en dator. Ali håller med direkt. – Jag minns alltid mer när jag läser en vanlig bok, säger han.",
+   "Karin vill att gruppen ska förhålla sig kritisk till artikeln. – Tro inte på allt som står i en text, säger hon. Ifrågasätt det! Vem har gjort försöket, och hur?",
+   "Sara läser noga och hittar ett problem. Försöket gjordes med bara trettio studenter. – Artikeln är visserligen intressant, säger hon. Men trettio personer är inte många.",
+   "Kenji tycker att Ali delvis har rätt. – Jag läser också bättre på papper, säger han. Samtidigt använder jag datorn när jag söker efter ord. Det är svårt att säga att det ena alltid är bättre. – Bra, säger Karin. Nu nyanserar du bilden. Man måste också ta hänsyn till vad man läser och varför.",
+   "Till sist skriver gruppen några meningar tillsammans: ”Det finns visst stöd för att papper hjälper oss att minnas. Försöken är dock ofta små. Det är emellertid inte säkert att samma sak gäller alla sorters texter.”"
   ],
   "questions": [
    {
@@ -75,14 +75,14 @@
     "focus": "detail",
     "promptSv": "Vad hävdar författaren av artikeln?",
     "options": [
-     "Att skärmar är bättre än böcker",
+     "Att datorer är bättre än böcker",
      "Att studenter läser för lite",
      "Att studenter lär sig mer när de läser på papper",
      "Att man inte ska läsa på kvällen"
     ],
     "correctIndex": 2,
-    "explanationSv": "Författaren hävdar att studenter lär sig mer när de läser på papper än när de läser på en skärm.",
-    "explanationJa": "{紙|かみ}で{読|よ}むほうが{画面|がめん}で{読|よ}むより{多|おお}くを{学|まな}べると{主張|しゅちょう}しています。"
+    "explanationSv": "Författaren hävdar att studenter lär sig mer när de läser på papper än när de läser på en dator.",
+    "explanationJa": "{紙|かみ}で{読|よ}むほうがパソコンで{読|よ}むより{多|おお}くを{学|まな}べると{主張|しゅちょう}しています。"
    },
    {
     "kind": "choice",
@@ -103,22 +103,22 @@
     "kind": "choice",
     "id": "q3",
     "focus": "cause",
-    "promptSv": "Varför tycker Sara att undersökningen har ett problem?",
+    "promptSv": "Varför tycker Sara att försöket har ett problem?",
     "options": [
-     "Den är för gammal",
-     "Den handlar inte om studenter",
-     "Ingen vet vem som har gjort den",
-     "Den gjordes med bara trettio studenter"
+     "Det är för gammalt",
+     "Det gjordes med bara trettio studenter",
+     "Det gällde inte studenter",
+     "Ingen vet vem som har gjort det"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Undersökningen gjordes med bara trettio studenter.",
-    "explanationJa": "{調査|ちょうさ}の{対象|たいしょう}が30{人|にん}の{学生|がくせい}だけだからです。"
+    "correctIndex": 1,
+    "explanationSv": "Försöket gjordes med bara trettio studenter.",
+    "explanationJa": "{実験|じっけん}の{対象|たいしょう}が30{人|にん}の{学生|がくせい}だけだからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Kenji tycker att papper alltid är bättre än skärm.",
+    "statementSv": "Kenji tycker att papper alltid är bättre än dator.",
     "correct": false,
     "explanationSv": "Det är svårt att säga att det ena alltid är bättre.",
     "explanationJa": "ケンジは、どちらかがいつもよいとは{言|い}えないと{考|かんが}えています。"
@@ -127,17 +127,17 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Gruppen skriver att undersökningarna ofta är små.",
+    "statementSv": "Gruppen skriver att försöken ofta är små.",
     "correct": true,
-    "explanationSv": "Undersökningarna är dock ofta små.",
-    "explanationJa": "グループは、{調査|ちょうさ}が{小規模|しょうきぼ}なことが{多|おお}いと{書|か}いています。"
+    "explanationSv": "Försöken är dock ofta små.",
+    "explanationJa": "グループは、{実験|じっけん}が{小規模|しょうきぼ}なことが{多|おお}いと{書|か}いています。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni diskuterar hur man läser en text kritiskt.",
   "discussionPoints": [
-   "Läser du hellre på papper eller på en skärm? Varför?",
+   "Läser du hellre på papper eller på en dator? Varför?",
    "Vad frågar du dig när du läser en ny artikel?",
    "Ge ett exempel på något som är delvis sant.",
    "Varför är det bra att nyansera i en diskussion?"
