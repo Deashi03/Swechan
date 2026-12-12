@@ -4,12 +4,12 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Arbete och energi",
  "titleJa": "{仕事|しごと}とエネルギー",
- "descriptionSv": "Lär dig vad arbete, energi och effekt betyder i fysiken, hur lägesenergi blir rörelseenergi och varför ingen maskin har en verkningsgrad på 100 procent.",
- "descriptionJa": "{物理|ぶつり}での{仕事|しごと}、エネルギー、{仕事率|しごとりつ}の{意味|いみ}を{学|まな}びます。{位置|いち}エネルギーが{運動|うんどう}エネルギーに{変|か}わるしくみと、{効率|こうりつ}が100パーセントの{機械|きかい}がない{理由|りゆう}もわかります。",
+ "descriptionSv": "Lär dig hur fysiken beskriver arbete, energi och effekt, och hur energi går över från en form till en annan utan att försvinna.",
+ "descriptionJa": "{物理|ぶつり}で{仕事|しごと}・エネルギー・{仕事率|しごとりつ}をどう{表|あらわ}すか、そしてエネルギーが{消|き}えずに{別|べつ}の{形|かたち}に{変|か}わるしくみを{学|まな}びます。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
-  "mekanik"
+  "energi"
  ],
  "level": "B2",
  "prerequisites": [
@@ -62,75 +62,75 @@
  "reading": {
   "titleSv": "Energi hela dagen",
   "paragraphs": [
-   "Ali äter frukost innan han cyklar till jobbet. Maten innehåller energi, som ofta anges i kalorier. Kroppen lagrar energin och förbrukar den när Ali rör sig.",
-   "När Ali cyklar sker en energiomvandling: energin från maten blir rörelseenergi. Det är mörkt, så han har lampan på. Den får el från en dynamo som snurrar mot hjulet. På vägen upp för backen gör Ali ett stort arbete, eftersom han måste lyfta både sig själv och cykeln till en högre höjd.",
-   "Uppe på backen har Ali och cykeln mycket lägesenergi. När han rullar nedför backen omvandlar han lägesenergin till rörelseenergi, och farten ökar. När han bromsar blir rörelseenergin till värme på grund av friktionen.",
-   "På kvällen åker Ali berg-och-dal-bana med sina barn. Vagnen dras upp till toppen och åker sedan snabbt ned. Det är samma fysik som i backen med cykeln.",
-   "Hemma laddar han mobilens batteri. Mycket av elen kommer från vattenkraft i norra Sverige. – Vilken effekt har laddaren? frågar dottern. – Inte så hög, men den har hög verkningsgrad, svarar Ali. Det mesta av elen hamnar alltså i batteriet."
+   "Ali cyklar till jobbet varje morgon. Kroppen får energi från maten. När han cyklar sker en energiomvandling: energin från maten blir till rörelseenergi. Det är mörkt, så han har lampan på. Den får el från en dynamo som snurrar mot hjulet.",
+   "På vägen upp för backen gör Ali ett stort arbete, eftersom han måste lyfta både sig själv och cykeln till en högre höjd. Arbete är kraft gånger sträcka. Uppe på backen har Ali och cykeln mycket lägesenergi.",
+   "När han rullar nedför backen omvandlas lägesenergin till rörelseenergi, och farten ökar. När han bromsar blir rörelseenergin till värme på grund av friktionen. Energin försvinner alltså inte. Den går bara över till en annan form.",
+   "På jobbet står en tung låda på en hylla. Krafterna på lådan är i jämvikt: tyngdkraften drar nedåt, och hyllan trycker uppåt lika mycket. Ali och en kollega bär två likadana lådor upp för trappan. De gör lika mycket arbete, men kollegan går snabbare. Hon har alltså större effekt, eftersom effekt säger hur snabbt ett arbete görs.",
+   "Hemma sätter Ali in en ny lampa. Den har hög verkningsgrad. Den omvandlar en stor del av elen till ljus, och bara lite blir värme. Hans gamla lampa blev i stället mycket varm."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var får Alis cykellampa sin el ifrån?",
+    "promptSv": "Var får lampan på Alis cykel el ifrån?",
     "options": [
-     "Från en dynamo",
      "Från ett batteri",
-     "Från vattenkraft",
-     "Från solen"
+     "Från en dynamo",
+     "Från maten",
+     "Från backen"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanationSv": "Den får el från en dynamo som snurrar mot hjulet.",
-    "explanationJa": "{車輪|しゃりん}に{当|あ}たって{回|まわ}るダイナモからです。"
+    "explanationJa": "{車輪|しゃりん}に{当|あ}たって{回|まわ}るダイナモから{電気|でんき}をもらいます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför gör Ali ett stort arbete i backen?",
-    "options": [
-     "Han bromsar hela tiden",
-     "Han cyklar på plan mark",
-     "Lampan förbrukar mycket el",
-     "Han måste lyfta sig själv och cykeln högre upp"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… eftersom han måste lyfta både sig själv och cykeln till en högre höjd.",
-    "explanationJa": "{自分|じぶん}と{自転車|じてんしゃ}を{高|たか}いところへ{持|も}ち{上|あ}げなければならないからです。"
+    "focus": "inference",
+    "statementSv": "Energin försvinner när Ali bromsar.",
+    "correct": false,
+    "explanationSv": "Energin försvinner alltså inte.",
+    "explanationJa": "ブレーキをかけると{運動|うんどう}エネルギーは{熱|ねつ}になります。エネルギーは{消|き}えません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer med lägesenergin när Ali rullar nedför backen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Två personer gör samma arbete, men den ena är snabbare. Den snabba har större …”",
     "options": [
-     "Den blir till kalorier",
-     "Den lagras i batteriet",
-     "Den blir till rörelseenergi",
-     "Den blir större"
+     "höjd",
+     "effekt",
+     "jämvikt",
+     "verkningsgrad"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När han rullar nedför backen omvandlar han lägesenergin till rörelseenergi, och farten ökar.",
-    "explanationJa": "{位置|いち}エネルギーが{運動|うんどう}エネルギーに{変|か}わります。"
+    "correctIndex": 1,
+    "explanationSv": "Hon har alltså större effekt, eftersom effekt säger hur snabbt ett arbete görs.",
+    "explanationJa": "「effekt（{仕事率|しごとりつ}）」は、{仕事|しごと}をどれだけ{速|はや}くするかを{表|あらわ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "När Ali bromsar blir rörelseenergin till värme.",
-    "correct": true,
-    "explanationSv": "När han bromsar blir rörelseenergin till värme på grund av friktionen.",
-    "explanationJa": "{摩擦|まさつ}のために{運動|うんどう}エネルギーが{熱|ねつ}になります。"
+    "promptSv": "Varför ligger lådan still på hyllan?",
+    "options": [
+     "Krafterna på den är i jämvikt",
+     "Den har ingen massa",
+     "Den har mycket rörelseenergi",
+     "Ali håller i den"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Krafterna på lådan är i jämvikt: tyngdkraften drar nedåt, och hyllan trycker uppåt lika mycket.",
+    "explanationJa": "{重力|じゅうりょく}が{下|した}に{引|ひ}き、{棚|たな}が{同|おな}じだけ{上|うえ}に{押|お}すので、{力|ちから}がつり{合|あ}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Berg-och-dal-banan fungerar på ett helt annat sätt än cykeln i backen.",
-    "correct": false,
-    "explanationSv": "Det är samma fysik som i backen med cykeln.",
-    "explanationJa": "{坂|さか}を{下|くだ}る{自転車|じてんしゃ}と{同|おな}じしくみです。"
+    "statementSv": "En lampa med hög verkningsgrad blir mindre varm än en lampa med låg verkningsgrad.",
+    "correct": true,
+    "explanationSv": "Den omvandlar en stor del av elen till ljus, och bara lite blir värme.",
+    "explanationJa": "{効率|こうりつ}が{高|たか}いと、{電気|でんき}の{多|おお}くが{光|ひかり}になり、{熱|ねつ}になるのは{少|すこ}しだけです。"
    }
   ],
   "factSources": [
@@ -147,20 +147,20 @@
     "recheck": "aldrig"
    },
    {
-    "text": "Vattenkraft står för ungefär 40 procent av Sveriges elproduktion ett normalt år, och de flesta stora kraftverken ligger i norra Sverige.",
-    "source": "Energimyndigheten, ”Energiläget”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "text": "Effekt är arbete per tidsenhet (P = W/t). Energiprincipen: energi kan inte skapas eller förstöras, bara omvandlas.",
+    "source": "Nationalencyklopedin, uppslagen ”effekt” och ”energiprincipen”",
+    "checked": "2026-12-12",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om energi i vardagen.",
+  "scenarioSv": "Ni pratar om energi i er vardag.",
   "discussionPoints": [
-   "Hur kommer du till jobbet eller skolan, och vilken energi använder du?",
-   "Vilka saker hemma förbrukar mest el?",
-   "Har du åkt berg-och-dal-bana? Hur kändes det?",
-   "Hur kan man spara energi hemma?"
+   "Vilka energiomvandlingar sker hemma hos dig under en vanlig dag?",
+   "Har du en cykel med dynamo eller med lampor som har batteri?",
+   "Vad tänker du på när du köper en ny lampa eller en ny maskin till hemmet?",
+   "Var i ditt land kommer elen ifrån?"
   ]
  },
  "standard": 2
