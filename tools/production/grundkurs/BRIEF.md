@@ -54,9 +54,14 @@ orden: `defSv`, exemplen, `explanation`, `usageNote`, `frame` – och **de andra
    - `node scripts/audit-content.mjs --module <modul-ID>` → "uppfyller kontraktet"
    - `npm run -s module:validate -- <modul-ID>` → inga fel för modulen (rader om *katalog* får du bortse från: placeringen
      i katalogen görs av integratören).
-   Kör skriptet igen efter varje ändring (det är idempotent).
-5. `git add -A && git commit -m "Grundkurs <n>: <titel>"` efter varje modul (engelska eller svenska går bra), så att inget går
-   förlorat om du avbryts. Pusha inte.
+   Kör skriptet igen efter varje ändring (det är idempotent). Får modulen ett nytt ID: kör
+   `python3 tools/production/grundkurs/rename_new.py && npm run -s content:index` efter skriptet, så att ordningen och
+   förkunskaperna pekar på det nya ID:t (annars visar module:validate falska fel). Kör **aldrig** `npm run tracks:order`:
+   ordningen är fryst.
+5. `git add -A && git commit -m "Grundkurs <n>: <titel>"` efter varje modul, så att inget går förlorat om du avbryts.
+   Avsluta commit-meddelandet med en tom rad och raderna
+   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` och
+   `Claude-Session: https://claude.ai/code/session_01MuhnHL4zVPR5hdnvoj3dYQ`. Pusha inte.
 
 ## Språk och stil
 - Svenska enligt SAOL/SO, naturlig och enkel. Korta meningar, men inte barnsliga: läsaren är vuxen och ska läsa på

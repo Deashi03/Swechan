@@ -218,7 +218,8 @@ function simulate(config: TrackConfig, mods: OrderModule[], needs: Map<string, N
   for (const t of uSystem.tracks) for (const a of t.areas) {
     const topicRank = (topicId: string) => { const code = topicId.slice(8); const i = a.topicOrder?.indexOf(code) ?? -1; return i >= 0 ? i : 100 + Number(code.slice(1)); };
     const ids = mods.filter((m) => m.system === 'universitet' && m.track === t.id && m.area === a.area)
-      .sort((x, y) => Number(y.ten) - Number(x.ten) || topicRank(x.topicId) - topicRank(y.topicId) || x.catalogOrder - y.catalogOrder || x.id.localeCompare(y.id)).map((m) => m.id);
+      // ten-word modules follow their cut (recommendedOrder), the older modules the catalogue's topics
+      .sort((x, y) => Number(y.ten) - Number(x.ten) || (x.ten && y.ten ? 0 : topicRank(x.topicId) - topicRank(y.topicId)) || x.catalogOrder - y.catalogOrder || x.id.localeCompare(y.id)).map((m) => m.id);
     if (ids.length) ladders.push({ area: a.area, track: t.id, start: a.start ?? 0, ids, head: 0, ...(a.lead ? { lead: a.lead } : {}) });
   }
   const uCred = new Map<string, number>(uSystem.tracks.map((t) => [t.id, 0]));
@@ -302,7 +303,7 @@ export function orderProblems(config: TrackConfig, mods: OrderModule[], order: T
         const area = system.tracks.find((t) => t.id === m.track)?.areas.find((a) => a.area === m.area);
         const code = m.topicId.slice(8);
         const i = area?.topicOrder?.indexOf(code) ?? -1;
-        const rank = (m.ten ? 0 : 1e12) + (i >= 0 ? i : 100 + Number(code.slice(1))) * 1e6 + m.catalogOrder;
+        const rank = m.ten ? m.catalogOrder : 1e12 + (i >= 0 ? i : 100 + Number(code.slice(1))) * 1e6 + m.catalogOrder;
         if ((heads.get(m.area) ?? -1) > rank) out.push(`${id}: kommer före ett tidigare steg i ämnets trappa (${m.area})`);
         heads.set(m.area, rank);
       }
