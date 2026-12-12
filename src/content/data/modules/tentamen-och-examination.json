@@ -1,11 +1,11 @@
 {
  "id": "m.tentamen-och-examination",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Tentamen och examination",
  "titleJa": "（{大学|だいがく}の）{試験|しけん}と{評価|ひょうか}",
- "descriptionSv": "Du lär dig hur man blir bedömd på en kurs vid ett svenskt universitet: olika sorters tentor och vad som gäller under en salstenta, vilka betyg man kan få och vad man gör om man inte blir godkänd.",
- "descriptionJa": "スウェーデンの{大学|だいがく}の{科目|かもく}でどのように{評価|ひょうか}されるかを{学|まな}びます。いろいろな{種類|しゅるい}の{試験|しけん}と{教室|きょうしつ}での{筆記試験|ひっきしけん}のルール、どんな{成績|せいせき}があるか、そして{合格|ごうかく}できなかったときにどうするかがわかるようになります。",
+ "descriptionSv": "Lär dig hur en kurs på ett svenskt universitet avslutas: vilka sorters tentor som finns, vad som gäller när man skriver dem och vem som bestämmer betyget.",
+ "descriptionJa": "スウェーデンの{大学|だいがく}で{科目|かもく}がどのように{締|し}めくくられるかを{学|まな}びます。どんな{種類|しゅるい}の{試験|しけん}があるか、{試験|しけん}を{受|う}けるときのルール、そして{誰|だれ}が{成績|せいせき}を{決|き}めるかがわかります。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
@@ -14,7 +14,7 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.gk-031"
+  "m.seminarier-och-redovisningar"
  ],
  "related": [],
  "recommendedOrder": 1600.033,
@@ -61,97 +61,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Tentaperioden",
+  "titleSv": "När kursen är slut",
   "paragraphs": [
-   "Det är januari och tentaperiod. Elin läser ekonomi i Umeå och ska tentera två kurser på en vecka. På schemat står det tentamen, men alla säger tenta. Examinationen på den första kursen är en salstenta, och på den andra kursen är det en hemtenta.",
-   "Salstentan skrivs i ett stort rum med trehundra platser. Elin visar sin legitimation för en tentavakt och får sin anonymkod. Hon skriver koden på varje papper i stället för sitt namn. Mobilen måste ligga i väskan längst bak i rummet.",
-   "Tentan tar fem timmar. Efter tre timmar har Elin svarat på alla frågor, men hon är osäker på den sista. Hon räcker upp handen och frågar tentavakten om hon får gå på toaletten.",
-   "Hemtentan får hon på onsdagen. Hon har tre dagar på sig och får använda kurslitteraturen. Sedan ska hon också göra en muntlig redovisning för examinatorn, eftersom examinatorn vill examinera studenterna på två sätt.",
-   "Tre veckor senare kommer resultaten. Elin är godkänd på hemtentan och får till och med väl godkänd. Men på salstentan är hon underkänd. Det fattades bara lite. – Du kan skriva omtentan i mars, säger hennes lärare. På inlämningsuppgiften saknas ett diagram, så den måste hon komplettera."
+   "I slutet av en kurs kommer examinationen. Det är det sätt som läraren använder för att se om studenterna har nått målen med kursen. Läraren examinerar ofta kursen med en tentamen. Studenterna säger nästan alltid tenta, men i brev från universitetet står det tentamen.",
+   "När man skriver en tentamen säger man att man tenterar kursen. Många kurser slutar samtidigt, så i slutet av terminen kommer en tentaperiod. Då har studenterna många tentor på kort tid och läser varje kväll.",
+   "Det finns två vanliga sorters tentor. En salstenta skriver man i ett stort rum tillsammans med många andra, utan böcker och utan mobil. En tentavakt går runt i rummet och ser till att alla följer reglerna.",
+   "En hemtenta skriver man i stället hemma under några dagar, och då får man använda böcker. Men man måste skriva alla svar själv. Hemtentor är vanliga i ämnen där man ska skriva längre texter.",
+   "Varje kurs har en examinator. Det är den lärare som bestämmer vilket betyg studenterna får. Ofta är det samma person som har föreläst på kursen. Om man inte håller med om sitt betyg kan man prata med examinatorn."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken examination har den första kursen?",
+    "promptSv": "Vad får man använda på en hemtenta?",
     "options": [
-     "En salstenta",
-     "En hemtenta",
-     "En muntlig redovisning",
-     "En inlämningsuppgift"
+     "Hjälp av andra studenter",
+     "En tentavakt",
+     "Böcker",
+     "Andras svar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Examinationen på den första kursen är en salstenta …",
-    "explanationJa": "{最初|さいしょ}の{科目|かもく}は{教室|きょうしつ}での{試験|しけん}です。"
+    "correctIndex": 2,
+    "explanationSv": "En hemtenta skriver man i stället hemma under några dagar, och då får man använda böcker.",
+    "explanationJa": "{持|も}ち{帰|かえ}り{試験|しけん}では{本|ほん}を{使|つか}ってもかまいません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad skriver Elin på varje papper?",
-    "options": [
-     "Sitt namn",
-     "Sitt telefonnummer",
-     "Sin anonymkod",
-     "Examinatorns namn"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Hon skriver koden på varje papper i stället för sitt namn.",
-    "explanationJa": "{名前|なまえ}の{代|か}わりにコードを{書|か}きます。"
+    "statementSv": "”Tentamen” är ett mer formellt ord än ”tenta”.",
+    "correct": true,
+    "explanationSv": "Studenterna säger nästan alltid tenta, men i brev från universitetet står det tentamen.",
+    "explanationJa": "{学生|がくせい}どうしでは「tenta」、{大学|だいがく}からの{手紙|てがみ}では{正式|せいしき}な「tentamen」が{使|つか}われます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "I slutet av terminen har studenterna ofta mycket att göra.",
+    "correct": true,
+    "explanationSv": "Då har studenterna många tentor på kort tid och läser varje kväll.",
+    "explanationJa": "{試験期間|しけんきかん}には{短|みじか}い{間|あいだ}に{試験|しけん}がたくさんあるので、{忙|いそが}しくなります。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad får Elin använda på hemtentan?",
-    "options": [
-     "Mobilen och en vän",
-     "Inga hjälpmedel alls",
-     "Kurslitteraturen",
-     "Gamla tentor från tentavakten"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… och får använda kurslitteraturen.",
-    "explanationJa": "{指定図書|していとしょ}を{使|つか}ってもかまいません。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Elin blev underkänd på hemtentan.",
-    "correct": false,
-    "explanationSv": "Elin är godkänd på hemtentan och får till och med väl godkänd.",
-    "explanationJa": "{持|も}ち{帰|かえ}り{試験|しけん}では{優|ゆう}をもらいました。"
+    "promptSv": "Vem bestämmer vilket betyg studenterna får?",
+    "options": [
+     "Tentavakten",
+     "Studenterna",
+     "Prefekten",
+     "Examinatorn"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det är den lärare som bestämmer vilket betyg studenterna får.",
+    "explanationJa": "{成績|せいせき}を{決|き}めるのは「examinator（{評価責任者|ひょうかせきにんしゃ}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Elin kan få ett nytt försök på salstentan.",
-    "correct": true,
-    "explanationSv": "– Du kan skriva omtentan i mars, säger hennes lärare.",
-    "explanationJa": "3{月|がつ}に{再試験|さいしけん}を{受|う}けられます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Lärosätet bestämmer själv vilken betygsskala som ska användas; vanliga är underkänd, godkänd och väl godkänd (U/G/VG) och A–F.",
-    "source": "Högskoleförordningen (1993:100) 6 kap. 18 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En student som har underkänts två gånger på samma prov har rätt att begära att en annan examinator bestämmer betyget.",
-    "source": "Högskoleförordningen (1993:100) 6 kap. 22 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Många lärosäten, till exempel Uppsala universitet och Lunds universitet, låter studenterna skriva salstentor med en anonymkod i stället för namn.",
-    "source": "Uppsala universitet (uu.se); Lunds universitet (lu.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag ska … kursen i historia på fredag.”",
+    "options": [
+     "examinera",
+     "föreläsa",
+     "tentera",
+     "redovisa"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "När man skriver en tentamen säger man att man tenterar kursen.",
+    "explanationJa": "{学生|がくせい}が{試験|しけん}を{受|う}けるときは「tentera」を{使|つか}います。「examinera」は{評価|ひょうか}する{側|がわ}の{言葉|ことば}です。"
    }
   ]
  },
@@ -159,9 +139,9 @@
   "scenarioSv": "Ni pratar om tentor och prov på universitetet.",
   "discussionPoints": [
    "Vill du hellre skriva en salstenta eller en hemtenta? Varför?",
-   "Vad tycker du om att skriva en anonymkod i stället för sitt namn?",
+   "Hur förbereder du dig under en tentaperiod?",
    "Hur känner du dig före en viktig tenta?",
-   "Vad gör du om du blir underkänd på en tenta?"
+   "Hur skiljer sig prov på universitetet i Japan från prov i Sverige?"
   ]
  },
  "standard": 2
