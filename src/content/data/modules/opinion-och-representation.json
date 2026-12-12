@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Opinion och representation",
  "titleJa": "{世論|よろん}と{代表制|だいひょうせい}",
- "descriptionSv": "Lär dig hur folket kan påverka politiken mellan valen: genom sina representanter, i tidningar, med namninsamlingar och genom organisationer.",
- "descriptionJa": "{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に、{国民|こくみん}が{代表者|だいひょうしゃ}や{新聞|しんぶん}、{署名運動|しょめいうんどう}、{団体|だんたい}を{通|とお}してどのように{政治|せいじ}に{影響|えいきょう}を{与|あた}えられるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur de folkvalda företräder folket, hur man mäter vad folket tycker och hur medborgarna kan påverka mellan valen.",
+ "descriptionJa": "{選挙|せんきょ}で{選|えら}ばれた{人|ひと}がどのように{国民|こくみん}を{代表|だいひょう}するのか、{国民|こくみん}の{考|かんが}えをどう{測|はか}るのか、そして{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に{市民|しみん}がどう{影響|えいきょう}を{与|あた}えられるのかを{学|まな}びます。",
  "categoryId": "R03-A01-T01",
  "tags": [
   "politik",
@@ -60,95 +60,101 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur hörs folkets röst?",
+  "titleSv": "Folket och de folkvalda",
   "paragraphs": [
-   "I Sverige bestämmer folket inte allt direkt. I stället väljer väljarna representanter som ska representera dem. De folkvalda har ett uppdrag: att företräda folket och fatta beslut för hela landet.",
-   "Men vad tycker folket mellan valen? Det visar opinionsundersökningar. Företag frågar till exempel tusen personer om deras åsikt, och tidningarna skriver om hur opinionen förändras.",
-   "Medborgarna kan också själva påverka. Man kan skriva en insändare eller en debattartikel och framföra sina argument. Man kan starta en namninsamling, och i dag gör många det på internet.",
-   "Det finns också intresseorganisationer, till exempel för pensionärer, och lobbyister som arbetar för företag. De träffar politiker och försöker påverka besluten. En del tycker att lobbyister har för stor makt, andra att de ger politikerna viktig kunskap.",
-   "För att demokratin ska fungera måste väljarna ha förtroende för de folkvalda. Om de folkvalda inte lyssnar på väljarna kan de förlora förtroendet, och kanske också nästa val."
+   "I en demokrati väljer folket representanter i val. De folkvalda ska representera väljarna och arbeta för det som väljarna vill. Man säger också att de företräder folket. Att sitta i riksdagen är ett uppdrag som man får av folket för fyra år.",
+   "För att uppdraget ska fungera behövs förtroende. Väljarna måste kunna lita på att de folkvalda gör det som de har lovat. Om väljarna förlorar förtroendet, kan de välja någon annan i nästa val.",
+   "Men vad tycker folket mellan valen? Det visar opinionsundersökningar. Man frågar till exempel tusen personer vad de tycker eller vilket parti de vill rösta på. Tidningarna skriver sedan om hur opinionen förändras. Resultatet är ändå aldrig helt säkert.",
+   "Medborgarna kan också själva påverka. Man kan skriva i en tidning eller ordna en namninsamling. I dag gör många det på internet. Om tusentals människor skriver på, blir det svårare för politikerna att inte lyssna.",
+   "Den som bor i Sverige har också skyldigheter mot landet. Ett exempel är totalförsvarsplikt. Den gäller för alla mellan 16 och 70 år och betyder att man kan behöva hjälpa till om det blir krig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är de folkvaldas uppdrag?",
+    "promptSv": "Hur länge gäller uppdraget att sitta i riksdagen?",
     "options": [
-     "Att företräda folket och fatta beslut",
-     "Att skriva insändare",
-     "Att göra opinionsundersökningar",
-     "Att arbeta för ett företag"
+     "Fyra år",
+     "Ett år",
+     "Sex år",
+     "Hela livet"
     ],
     "correctIndex": 0,
-    "explanationSv": "De folkvalda har ett uppdrag: att företräda folket och fatta beslut för hela landet.",
-    "explanationJa": "{国民|こくみん}を{代表|だいひょう}し、{決定|けってい}を{下|くだ}すことです。"
+    "explanationSv": "Att sitta i riksdagen är ett uppdrag som man får av folket för fyra år.",
+    "explanationJa": "{国会議員|こっかいぎいん}の{仕事|しごと}は、{国民|こくみん}から4{年間|ねんかん}{任|まか}されるものです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad visar opinionsundersökningar?",
-    "options": [
-     "Vem som vann valet",
-     "Hur många partier det finns",
-     "Hur mycket lön lobbyisterna får",
-     "Vad folket tycker mellan valen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Men vad tycker folket mellan valen? Det visar opinionsundersökningar.",
-    "explanationJa": "{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に{国民|こくみん}がどう{考|かんが}えているかを{示|しめ}します。"
+    "focus": "inference",
+    "statementSv": "Om väljarna inte litar på de folkvalda, kan de välja någon annan i nästa val.",
+    "correct": true,
+    "explanationSv": "Om väljarna förlorar förtroendet, kan de välja någon annan i nästa val.",
+    "explanationJa": "{有権者|ゆうけんしゃ}は{信頼|しんらい}を{失|うしな}うと、{次|つぎ}の{選挙|せんきょ}でほかの{人|ひと}を{選|えら}べます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Många startar namninsamlingar på internet i dag.",
-    "correct": true,
-    "explanationSv": "Man kan starta en namninsamling, och i dag gör många det på internet.",
-    "explanationJa": "{今|いま}は{多|おお}くの{人|ひと}がインターネットで{署名運動|しょめいうんどう}を{始|はじ}めます。"
+    "statementSv": "En opinionsundersökning visar alltid helt säkert vad folket tycker.",
+    "correct": false,
+    "explanationSv": "Resultatet är ändå aldrig helt säkert.",
+    "explanationJa": "{世論調査|よろんちょうさ}の{結果|けっか}は、{完全|かんぜん}に{確|たし}かなものではありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla tycker att lobbyister har för stor makt.",
-    "correct": false,
-    "explanationSv": "En del tycker att lobbyister har för stor makt, andra att de ger politikerna viktig kunskap.",
-    "explanationJa": "{意見|いけん}は{分|わ}かれています。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Över tusen personer skrev på …”",
+    "options": [
+     "opinionen",
+     "förtroendet",
+     "uppdraget",
+     "namninsamlingen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man kan skriva i en tidning eller ordna en namninsamling.",
+    "explanationJa": "{名前|なまえ}を{書|か}いて{同|おな}じ{意見|いけん}を{示|しめ}すのは「namninsamling（{署名運動|しょめいうんどう}）」です。"
    },
    {
     "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "promptSv": "Vad kan hända om de folkvalda inte lyssnar på väljarna?",
+    "focus": "detail",
+    "promptSv": "Vem har totalförsvarsplikt?",
     "options": [
-     "De får mer makt",
-     "Opinionen försvinner",
-     "De kan förlora förtroendet och nästa val",
-     "Väljarna får inte rösta"
+     "Bara män mellan 18 och 30 år",
+     "Bara de folkvalda",
+     "Alla som bor i Sverige och är mellan 16 och 70 år",
+     "Bara svenska medborgare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Om de folkvalda inte lyssnar på väljarna kan de förlora förtroendet, och kanske också nästa val.",
-    "explanationJa": "{信頼|しんらい}を{失|うしな}い、{次|つぎ}の{選挙|せんきょ}で{負|ま}けるかもしれません。"
+    "explanationSv": "Den gäller för alla mellan 16 och 70 år och betyder att man kan behöva hjälpa till om det blir krig.",
+    "explanationJa": "スウェーデンに{住|す}む16{歳|さい}から70{歳|さい}までのすべての{人|ひと}にあります。"
    }
   ],
   "factSources": [
    {
-    "text": "Den svenska folkstyrelsen förverkligas genom ett representativt och parlamentariskt statsskick, och riksdagen är folkets främsta företrädare.",
-    "source": "Regeringsformen 1 kap. 1 och 4 §§ (riksdagen.se)",
-    "checked": "2026-12-02",
+    "text": "Riksdagens ledamöter väljs för fyra år.",
+    "source": "Regeringsformen 3 kap. 3 § (riksdagen.se)",
+    "checked": "2026-12-12",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Totalförsvarsplikt gäller för alla som bor i Sverige från 16 till 70 års ålder.",
+    "source": "Lag (1994:1809) om totalförsvarsplikt 1 kap. 2 § (riksdagen.se)",
+    "checked": "2026-12-12",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur medborgarna kan påverka mellan valen.",
+  "scenarioSv": "Ni pratar om hur folket kan påverka politiken mellan valen.",
   "discussionPoints": [
    "Har du skrivit på en namninsamling? Vad handlade den om?",
-   "Litar du på opinionsundersökningar?",
-   "Vad skulle du skriva en insändare om?",
-   "Har du förtroende för de folkvalda i ditt land?"
+   "Litar du på opinionsundersökningar? Varför eller varför inte?",
+   "Vad kan en folkvald politiker göra för att få väljarnas förtroende?",
+   "Finns det något som liknar totalförsvarsplikt i Japan?"
   ]
  },
  "standard": 2
