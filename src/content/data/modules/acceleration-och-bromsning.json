@@ -1,0 +1,148 @@
+{
+ "id": "m.acceleration-och-bromsning",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-12",
+ "titleSv": "Acceleration och bromsning",
+ "titleJa": "{加速|かそく}とブレーキ",
+ "descriptionSv": "Lär dig beskriva hur hastigheten ökar och minskar, räkna mellan meter per sekund och kilometer i timmen, och förklara varför bromssträckan beror på farten.",
+ "descriptionJa": "{速度|そくど}がどのように{上|あ}がったり{下|さ}がったりするかを{説明|せつめい}し、{秒速|びょうそく}と{時速|じそく}を{換算|かんさん}し、{制動距離|せいどうきょり}がなぜ{速|はや}さによって{変|か}わるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R06-A03-T01",
+ "tags": [
+  "fysik",
+  "mekanik",
+  "trafik"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.hastighet-och-acceleration"
+ ],
+ "related": [],
+ "recommendedOrder": 3310.046,
+ "words": [
+  {
+   "senseId": "s.kilometer-i-timmen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.meter-per-sekund.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konstant-hastighet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.acceleration.1",
+   "active": true
+  },
+  {
+   "senseId": "s.retardation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bromsa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bromssträcka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sakta-ner.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hastighetsgräns.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fartkamera.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Fortare och långsammare",
+  "paragraphs": [
+   "Hastighet kan man mäta på olika sätt. I trafiken använder man kilometer i timmen, men i fysiken använder man oftast meter per sekund. En meter per sekund är 3,6 kilometer i timmen. Om en bil kör 36 kilometer i timmen, rör den sig alltså tio meter varje sekund.",
+   "Om en bil kör lika fort hela tiden och åt samma håll, har den konstant hastighet. Men när bilen börjar köra, ökar hastigheten. Det kallas acceleration. Accelerationen visar hur mycket hastigheten ökar varje sekund.",
+   "När hastigheten minskar, kallar man det retardation. I vardagen säger man att bilen saktar ner. Om man bromsar hårt, blir retardationen stor.",
+   "Bromssträckan är den sträcka som bilen rör sig från att man bromsar tills den står stilla. Den blir mycket längre när bilen kör fort. Om hastigheten blir dubbelt så hög, blir bromssträckan ungefär fyra gånger så lång. På is och snö blir den ännu längre.",
+   "Därför finns det en hastighetsgräns på alla vägar. Vid skolor är den ofta låg, eftersom barn kan springa ut på vägen. På vissa ställen står det en fartkamera. Den tar bilder på bilar som kör fortare än hastighetsgränsen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur många kilometer i timmen är en meter per sekund?",
+    "options": [
+     "10",
+     "36",
+     "1",
+     "3,6"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En meter per sekund är 3,6 kilometer i timmen.",
+    "explanationJa": "{秒速|びょうそく}1メートルは{時速|じそく}3.6キロです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "När en bil börjar köra, har den konstant hastighet.",
+    "correct": false,
+    "explanationSv": "Men när bilen börjar köra, ökar hastigheten.",
+    "explanationJa": "{車|くるま}が{走|はし}り{始|はじ}めると{速度|そくど}が{上|あ}がるので、{一定|いってい}の{速度|そくど}ではありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "En bil kör dubbelt så fort som förut. Hur lång blir bromssträckan?",
+    "options": [
+     "Lika lång",
+     "Dubbelt så kort",
+     "Ungefär hälften så lång",
+     "Ungefär fyra gånger så lång"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om hastigheten blir dubbelt så hög, blir bromssträckan ungefär fyra gånger så lång.",
+    "explanationJa": "{速度|そくど}が2{倍|ばい}になると、{制動距離|せいどうきょり}はおよそ4{倍|ばい}になります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Bilen står vid ett rött ljus. När det blir grönt, får den en stor …”",
+    "options": [
+     "acceleration",
+     "retardation",
+     "bromssträcka",
+     "hastighetsgräns"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det kallas acceleration.",
+    "explanationJa": "{速度|そくど}が{上|あ}がることを「acceleration（{加速|かそく}）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "En bil som kör lika fort hela tiden på en rak väg har ingen acceleration.",
+    "correct": true,
+    "explanationSv": "Om en bil kör lika fort hela tiden och åt samma håll, har den konstant hastighet.",
+    "explanationJa": "ずっと{同|おな}じ{速|はや}さで{同|おな}じ{向|む}きに{走|はし}る{車|くるま}は{速度|そくど}が{変|か}わらないので、{加速度|かそくど}はありません。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om fart och trafik där ni bor.",
+  "discussionPoints": [
+   "Vilken hastighetsgräns finns på gatan där du bor?",
+   "Vad tycker du om fartkameror?",
+   "Varför blir bromssträckan längre när det är is på vägen?",
+   "Har du åkt något med stor acceleration, till exempel ett flygplan eller ett snabbt tåg?"
+  ]
+ },
+ "standard": 2
+}

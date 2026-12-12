@@ -1,19 +1,19 @@
 {
  "id": "m.kraft-och-massa",
  "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Kraft och massa",
  "titleJa": "{力|ちから}と{質量|しつりょう}",
- "descriptionSv": "Lär dig skilja mellan massa, tyngd och vikt, mäta krafter i newton med en dynamometer och förklara hur friktion, luftmotstånd och normalkraft påverkar det som ligger still eller rör sig.",
- "descriptionJa": "{質量|しつりょう}、{重|おも}さ（{重力|じゅうりょく}）、{日常語|にちじょうご}の「{重|おも}さ」の{違|ちが}いを{学|まな}び、ばねばかりで{力|ちから}をニュートン{単位|たんい}で{測|はか}ります。また、{摩擦|まさつ}、{空気抵抗|くうきていこう}、{垂直抗力|すいちょくこうりょく}が、{止|と}まっている{物|もの}や{動|うご}いている{物|もの}にどうはたらくかを{説明|せつめい}します。",
+ "descriptionSv": "Lär dig beskriva vanliga krafter i vardagen, skilja mellan massa och tyngd, och förklara varför olika saker faller olika fort i luften.",
+ "descriptionJa": "{日常|にちじょう}のさまざまな{力|ちから}を{説明|せつめい}し、{質量|しつりょう}と{重|おも}さを{区別|くべつ}し、{空気|くうき}の{中|なか}でものによって{落|お}ちる{速|はや}さがちがう{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
   "mekanik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.gk-046"
+  "m.acceleration-och-bromsning"
  ],
  "related": [],
  "recommendedOrder": 3310.052,
@@ -60,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Majas fysikläxa",
+  "titleSv": "Krafter omkring oss",
   "paragraphs": [
-   "Maja går i åttan och har läxa i fysik. Hon ska förklara skillnaden mellan massa och tyngd. Hennes pappa ställer en påse mjöl på vågen. – Den väger två kilo, säger han. – Ja, men i fysiken säger man att massan är två kilogram, svarar Maja.",
-   "Maja har lånat en dynamometer från skolan. Den har en fjäder inuti. Hon hänger påsen på kroken, och fjädern blir längre. Dynamometern visar ungefär 20 newton. – Det är påsens tyngd, alltså hur hårt tyngdkraften drar i påsen, förklarar hon. I vardagen säger man ofta vikt om både massa och tyngd.",
-   "Sedan ställer hon påsen på bordet. Tyngdkraften drar påsen nedåt, och bordet trycker uppåt med en normalkraft. Krafterna är lika stora, så den resulterande kraften blir noll och påsen ligger still.",
-   "Maja skjuter en låda över golvet. Det går tungt, för friktionen bromsar. På isen utanför huset halkar man lätt, eftersom friktionen är liten där.",
-   "Till sist tittar de på en film. En fallskärm gör att en människa faller långsamt, tack vare stort luftmotstånd. I en rymdstation svävar människorna i tyngdlöshet. – Men deras massa är densamma som på jorden, säger Maja."
+   "En kraft kan få ett föremål att börja röra sig, ändra fart eller riktning, eller ändra form. Man mäter kraft i newton. Den kraft som drar allt mot jorden kallas tyngdkraft. Ett föremål med massan ett kilo dras mot jorden med ungefär tio newton.",
+   "I vardagen säger man att något har en vikt på ett kilo. I fysiken är det massan som mäts i kilo, och tyngden är den kraft som jorden drar med. På månen är tyngdkraften mycket svagare. Där har en sten samma massa som på jorden, men mycket mindre tyngd.",
+   "När en kopp står på ett bord, drar tyngdkraften koppen nedåt. Samtidigt trycker bordet uppåt med en normalkraft. De två krafterna är lika stora, och därför står koppen still.",
+   "Om man skjuter en låda över golvet, bromsar friktionen. På is är friktionen liten, och därför glider man lätt. När något rör sig genom luften, bromsar luften det också. Det kallas luftmotstånd.",
+   "Maja släpper en sten och ett papper samtidigt och mäter tiden med ett stoppur. Stenen är nästan i fritt fall och kommer ner först. Papperet har stort luftmotstånd och faller långsamt. Utan luft skulle båda komma ner samtidigt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar dynamometern när påsen hänger på kroken?",
+    "promptSv": "Ungefär hur stor är tyngden för ett föremål med massan ett kilo?",
     "options": [
-     "Två kilogram",
-     "Ungefär 20 newton",
-     "Noll newton",
-     "Ungefär 200 newton"
+     "En newton",
+     "Hundra newton",
+     "Ett kilo",
+     "Tio newton"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Dynamometern visar ungefär 20 newton.",
-    "explanationJa": "ばねばかりはおよそ20ニュートンを{示|しめ}します。"
+    "correctIndex": 3,
+    "explanationSv": "Ett föremål med massan ett kilo dras mot jorden med ungefär tio newton.",
+    "explanationJa": "{質量|しつりょう}1キロの{物|もの}は、およそ10ニュートンの{力|ちから}で{地球|ちきゅう}に{引|ひ}っ{張|ぱ}られます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är normalkraften i texten?",
-    "options": [
-     "Kraften som bordet trycker uppåt med",
-     "Kraften som drar påsen nedåt",
-     "Påsens massa",
-     "Kraften som bromsar lådan"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… och bordet trycker uppåt med en normalkraft.",
-    "explanationJa": "テーブルが{袋|ふくろ}を{上|うえ}に{押|お}す{力|ちから}です。"
+    "focus": "inference",
+    "statementSv": "En sten har mindre massa på månen än på jorden.",
+    "correct": false,
+    "explanationSv": "Där har en sten samma massa som på jorden, men mycket mindre tyngd.",
+    "explanationJa": "{月|つき}でも{石|いし}の{質量|しつりょう}は{地球|ちきゅう}と{同|おな}じです。{小|ちい}さくなるのは{重|おも}さ（{重力|じゅうりょく}の{大|おお}きさ）だけです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför halkar man lätt på isen?",
+    "focus": "detail",
+    "promptSv": "Varför står koppen still på bordet?",
     "options": [
-     "Friktionen är liten",
-     "Luftmotståndet är stort",
-     "Normalkraften är noll",
-     "Massan blir mindre"
+     "Tyngdkraften och normalkraften är lika stora",
+     "Det finns ingen tyngdkraft på bordet",
+     "Friktionen drar koppen uppåt",
+     "Koppen har ingen massa"
     ],
     "correctIndex": 0,
-    "explanationSv": "På isen utanför huset halkar man lätt, eftersom friktionen är liten där.",
-    "explanationJa": "{氷|こおり}の{上|うえ}では{摩擦|まさつ}が{小|ちい}さいからです。"
+    "explanationSv": "De två krafterna är lika stora, och därför står koppen still.",
+    "explanationJa": "{重力|じゅうりょく}と{垂直抗力|すいちょくこうりょく}が{同|おな}じ{大|おお}きさなので、カップは{動|うご}きません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den resulterande kraften på påsen på bordet är noll.",
-    "correct": true,
-    "explanationSv": "Krafterna är lika stora, så den resulterande kraften blir noll och påsen ligger still.",
-    "explanationJa": "ふたつの{力|ちから}が{同|おな}じ{大|おお}きさなので、{合力|ごうりょく}はゼロです。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Man glider lätt på is, eftersom … är liten där.”",
+    "options": [
+     "friktionen",
+     "tyngden",
+     "vikten",
+     "normalkraften"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På is är friktionen liten, och därför glider man lätt.",
+    "explanationJa": "{氷|こおり}の{上|うえ}では{摩擦|まさつ}が{小|ちい}さいので、{滑|すべ}りやすいです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Människorna i rymdstationen har mindre massa än på jorden.",
+    "focus": "detail",
+    "statementSv": "Papperet kommer ner före stenen.",
     "correct": false,
-    "explanationSv": "– Men deras massa är densamma som på jorden, säger Maja.",
-    "explanationJa": "{質量|しつりょう}は{地球|ちきゅう}の{上|うえ}と{同|おな}じです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Tyngdkraften på 1 kg nära jordytan är ungefär 9,8 N. Därför har 2 kg mjöl tyngden ungefär 20 N, och 100 g har tyngden ungefär 1 N.",
-    "source": "Nationalencyklopedin, uppslagen ”newton” och ”tyngdacceleration”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Astronauter i en rymdstation svävar eftersom stationen och allt i den faller fritt runt jorden. Deras massa är densamma som på jorden.",
-    "source": "NASA, ”What Is Microgravity?”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Stenen är nästan i fritt fall och kommer ner först.",
+    "explanationJa": "{石|いし}はほぼ{自由落下|じゆうらっか}するので、{先|さき}に{落|お}ちます。{紙|かみ}は{空気抵抗|くうきていこう}が{大|おお}きく、ゆっくり{落|お}ちます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om krafter i vardagen.",
+  "scenarioSv": "Ni pratar om krafter som ni känner i vardagen.",
   "discussionPoints": [
-   "När har du nytta av friktion?",
-   "Har du halkat på isen någon gång? Vad hände?",
-   "Skulle du vilja uppleva tyngdlöshet?",
-   "Säger man vikt, massa eller tyngd på ditt språk?"
+   "Var i vardagen märker du friktion, till exempel när du går eller cyklar?",
+   "Hur skulle det kännas att gå på månen, där tyngdkraften är svagare?",
+   "Varför tror du att cyklister böjer sig framåt när de cyklar fort?",
+   "Säger man vikt eller massa på japanska i vardagen? Är det samma skillnad som på svenska?"
   ]
  },
  "standard": 2

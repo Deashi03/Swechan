@@ -1,11 +1,11 @@
 {
  "id": "m.cellkarnan",
  "contentVersion": 9,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-12",
  "titleSv": "Cellkärnan",
  "titleJa": "{細胞核|さいぼうかく}",
- "descriptionSv": "Lär dig vad som finns i cellkärnan, hur man färgar och tittar på sina egna celler och vad som skiljer eukaryoter från prokaryoter.",
- "descriptionJa": "{細胞核|さいぼうかく}の{中|なか}に{何|なに}があるか、{自分|じぶん}の{細胞|さいぼう}をどう{染|そ}めて{観察|かんさつ}するか、{真核生物|しんかくせいぶつ}と{原核生物|げんかくせいぶつ}は{何|なに}が{違|ちが}うかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva cellkärnan och dess delar, vad arvsmassan gör, och skilja mellan organismer med och utan cellkärna.",
+ "descriptionJa": "{細胞核|さいぼうかく}とその{部分|ぶぶん}、{遺伝情報|いでんじょうほう}の{働|はたら}きを{説明|せつめい}し、{核|かく}のある{生物|せいぶつ}とない{生物|せいぶつ}を{区別|くべつ}できるようになります。",
  "categoryId": "R06-A05-T01",
  "tags": [
   "biologi",
@@ -13,7 +13,7 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.gk-071"
+  "m.transport-genom-cellmembranet"
  ],
  "related": [],
  "recommendedOrder": 3510.077,
@@ -60,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Celler från munnen",
+  "titleSv": "Kärnan i cellen",
   "paragraphs": [
-   "Yui läser biologi på komvux. I dag ska klassen titta på sina egna celler. Läraren Per ger alla en tops. Yui stryker topsen mot slemhinnan på insidan av kinden och gnider den sedan mot ett objektglas.",
-   "Per droppar ett blått färgämne på glaset. – Utan färgämne syns cellerna nästan inte, förklarar han. I mikroskopet ser Yui många platta celler. Mitt i varje cell finns en mörkblå prick. Det är cellkärnan.",
-   "Per förklarar att arvsmassan ligger i cellkärnan. Runt kärnan finns ett kärnmembran med små kärnporer, där ämnen går in och ut. Inne i kärnan ser Yui också en ännu mörkare prick, en nukleol.",
-   "Sedan tittar klassen på lökceller med jodlösning och på jäst från affären. Även jästcellerna har en cellkärna. – Djur, växter och svampar är eukaryoter, säger Per. Men bakterier är prokaryoter. De har ingen cellkärna, och arvsmassan ligger fritt i cellen.",
-   "Till sist berättar Per att en äggcell och en spermie har bara hälften av arvsmassan var. Vid befruktningen smälter de två kärnorna ihop till en. – Så allt började med en enda cellkärna, säger Yui och ler."
+   "Nästan alla celler i kroppen har en cellkärna. Den är ofta den största organellen i cellen, och i mikroskopet syns den som en mörk prick. I cellkärnan finns arvsmassan, alltså alla gener som vi har fått från våra föräldrar. Därför styr cellkärnan vad cellen gör.",
+   "Runt cellkärnan ligger kärnmembranet, en hinna i två lager. Det skyddar arvsmassan. I kärnmembranet finns små hål, som kallas kärnporer. Genom dem kan ämnen och meddelanden gå in i och ut ur kärnan. Inne i kärnan syns ofta en liten mörk del. Det är nukleolen.",
+   "Det finns celler som saknar cellkärna. Människans röda blodkroppar har ingen kärna. De är fulla av ett ämne som tar upp syre, och de för syret runt i kroppen. Om man lägger dem i rent vatten, sväller de och kan spricka.",
+   "Organismer vars celler har en cellkärna kallas eukaryoter. Djur, växter och svampar är eukaryoter. Även jäst, som man bakar bröd med, är en eukaryot, fast den bara består av en cell.",
+   "Bakterier är annorlunda. En bakterie är också en enda cell, men den har ingen cellkärna. Dess gener ligger fritt i cytoplasman. Därför är bakterier inte eukaryoter."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var tog Yui cellerna ifrån?",
+    "promptSv": "Var finns arvsmassan i en djurcell?",
     "options": [
-     "Från huden på handen",
-     "Från en lök",
-     "Från slemhinnan i munnen",
-     "Från ett hårstrå"
+     "I cellmembranet",
+     "I kärnporerna",
+     "I cellkärnan",
+     "I blodet"
     ],
     "correctIndex": 2,
-    "explanationSv": "Yui stryker topsen mot slemhinnan på insidan av kinden.",
-    "explanationJa": "{頬|ほお}の{内側|うちがわ}の{粘膜|ねんまく}から{取|と}りました。"
+    "explanationSv": "I cellkärnan finns arvsmassan, alltså alla gener som vi har fått från våra föräldrar.",
+    "explanationJa": "{細胞核|さいぼうかく}の{中|なか}に、{親|おや}から{受|う}け{継|つ}いだすべての{遺伝子|いでんし}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför använde de ett färgämne?",
-    "options": [
-     "Färgen dödar bakterierna",
-     "Utan färg syns cellerna nästan inte",
-     "Cellerna blir större",
-     "Färgen luktar gott"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Utan färgämne syns cellerna nästan inte, förklarar han.",
-    "explanationJa": "{染料|せんりょう}がないと、{細胞|さいぼう}はほとんど{見|み}えないからです。"
+    "focus": "detail",
+    "statementSv": "Människans röda blodkroppar har en cellkärna.",
+    "correct": false,
+    "explanationSv": "Människans röda blodkroppar har ingen kärna.",
+    "explanationJa": "ヒトの{赤血球|せっけっきゅう}には{核|かく}がありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad finns i cellkärnan?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Ämnen går in i och ut ur kärnan genom små hål som kallas …”",
     "options": [
-     "Arvsmassan",
-     "Jodlösningen",
-     "Kloroplaster",
-     "Saltlösning"
+     "kärnporer",
+     "nukleoler",
+     "eukaryoter",
+     "bakterier"
     ],
     "correctIndex": 0,
-    "explanationSv": "Per förklarar att arvsmassan ligger i cellkärnan.",
-    "explanationJa": "{遺伝情報|いでんじょうほう}があります。"
+    "explanationSv": "I kärnmembranet finns små hål, som kallas kärnporer.",
+    "explanationJa": "{核膜|かくまく}にある{小|ちい}さな{穴|あな}を「kärnporer（{核膜孔|かくまくこう}）」と{呼|よ}びます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Bakterier har en cellkärna.",
+    "focus": "inference",
+    "statementSv": "Jäst och bakterier är båda eukaryoter.",
     "correct": false,
-    "explanationSv": "De har ingen cellkärna, och arvsmassan ligger fritt i cellen.",
-    "explanationJa": "{細菌|さいきん}には{核|かく}がありません。"
+    "explanationSv": "Därför är bakterier inte eukaryoter.",
+    "explanationJa": "{酵母|こうぼ}は{真核生物|しんかくせいぶつ}ですが、{細菌|さいきん}には{核|かく}がないので{真核生物|しんかくせいぶつ}ではありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jäst är en eukaryot.",
-    "correct": true,
-    "explanationSv": "Även jästcellerna har en cellkärna. – Djur, växter och svampar är eukaryoter.",
-    "explanationJa": "{酵母|こうぼ}の{細胞|さいぼう}にも{核|かく}があるので、{真核生物|しんかくせいぶつ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Djur, växter, svampar och många encelliga organismer som jäst och amöbor är eukaryoter och har cellkärna. Prokaryoter (bakterier och arkéer) saknar cellkärna, och deras arvsmassa ligger fritt i cellen, ofta som en ringformad kromosom.",
-    "source": "Nationalencyklopedin, uppslagen ”eukaryoter” och ”prokaryoter”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kärnmembranet består av två membran och har kärnporer som styr transporten mellan kärnan och cytoplasman. I nukleolen bildas delar till ribosomerna.",
-    "source": "Nationalencyklopedin, uppslagen ”cellkärna” och ”nukleol”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Celler från munnens slemhinna tas med en tops och färgas ofta med metylenblått. Lökceller färgas ofta med jodlösning.",
-    "source": "Vanlig skollaboration i biologi (laborationshandledningar för grundskolan och gymnasiet)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ägg- och spermieceller har en enkel kromosomuppsättning. Vid befruktningen förenas deras kärnor.",
-    "source": "Nationalencyklopedin, uppslaget ”befruktning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför är en svamp en eukaryot?",
+    "options": [
+     "Den består bara av en cell",
+     "Den har inga gener",
+     "Dess celler har en cellkärna",
+     "Den saknar cytoplasma"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Organismer vars celler har en cellkärna kallas eukaryoter.",
+    "explanationJa": "{細胞|さいぼう}に{核|かく}がある{生物|せいぶつ}を{真核生物|しんかくせいぶつ}と{呼|よ}ぶからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om cellkärnan och om att titta på sina egna celler.",
+  "scenarioSv": "Ni pratar om celler, gener och arv.",
   "discussionPoints": [
-   "Skulle du vilja se dina egna celler i mikroskop?",
-   "Vad är skillnaden mellan en eukaryot och en prokaryot?",
-   "Varför tror du att cellkärnan har ett eget membran?",
-   "Bakar du med jäst? Visste du att jästen är levande celler?"
+   "Vad har du fått från dina föräldrar, tror du – utseende, sätt att vara, något annat?",
+   "Har du bakat bröd med jäst? Vad händer med degen?",
+   "Varför tror du att röda blodkroppar inte behöver en cellkärna?",
+   "Var i vardagen hör man om bakterier?"
   ]
  },
  "standard": 2
