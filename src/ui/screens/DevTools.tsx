@@ -8,7 +8,9 @@ import {
 } from '../../dev/devTools';
 import { now, todayStudyDate } from '../../lib/clock';
 import { toast } from '../components/Toast';
-import { fx, syncLog, type SyncEntry } from '../../feedback/fx';
+import { audioLog, audioState, fx, rebuildAudio, syncLog, type SyncEntry } from '../../feedback/fx';
+import { getSpeech } from '../../audio/speech';
+import { useSettings } from '../app/hooks';
 
 export function DevToolsPanel() {
   const [st, setSt] = useState<DevState>(getDevState());
@@ -38,6 +40,7 @@ export function DevToolsPanel() {
         <input type="checkbox" className="switch" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} />
       </label>
       <SimulateButtons />
+      <AudioDiagnosis />
       <AudioSync />
       <button className="btn secondary small" onClick={() => run('Alla ord ligger nu i repetitionen', addAllWordsToReview)}>Lägg alla ord i repetitionen</button>
       <button className="btn secondary small" onClick={() => run('Alla repetitionskort är förfallna', makeAllCardsDue)}>Gör alla repetitionskort förfallna nu</button>
@@ -123,6 +126,58 @@ function AudioSync() {
           </tbody>
         </table>
       )}
+    </div>
+  );
+}
+
+/**
+ * 1.5.1: Ljuddiagnos. What the effects engine and the speech look like right now, the last things that happened
+ * to them, three tests and a report to copy and send. Made for the iPhone 17 home-screen app, where sound came
+ * and went; the report tells which part is silent and why.
+ */
+function AudioDiagnosis() {
+  const settings = useSettings();
+  const [tick, setTick] = useState(0);
+  useEffect(() => { const id = setInterval(() => setTick((t) => t + 1), 500); return () => clearInterval(id); }, []);
+  const a = audioState();
+  const sp = getSpeech().state?.();
+  const standalone = typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
+  const ios = /OS (\d+[_\d]*) like Mac OS X/.exec(navigator.userAgent)?.[1]?.replace(/_/g, '.') ?? 'inte iOS';
+  const rows: [string, string][] = [
+    ['Version', APP_VERSION],
+    ['iOS', ios],
+    ['Öppnad', standalone ? 'från hemskärmen' : 'i webbläsaren'],
+    ['Ljudeffekter (inställning)', a.sound ? 'på' : 'av'],
+    ['Motor', `${a.engine}${a.startedByTap ? ', startad av tryck' : ''}`],
+    ['Motorns klocka', `${a.clock} s`],
+    ['Tyst håll-vaken-signal', a.keepAlive ? 'på' : 'av'],
+    ['Ljudsession', a.audioSession],
+    ['Motorer byggda', String(a.builds)],
+    ['Uppläsning', sp ? `${sp.supported ? sp.voice : 'stöds inte'} (${sp.voices} röster)` : '–'],
+    ['Uppläsningar', sp ? `${sp.started} startade av ${sp.asked}` : '–'],
+    ['Talkön', sp ? [sp.speaking && 'talar', sp.pending && 'väntar', sp.paused && 'pausad'].filter(Boolean).join(', ') || 'tom' : '–'],
+  ];
+  const report = () => [...rows.map(([k, v]) => `${k}: ${v}`), '', ...audioLog.entries.map((e) => `${new Date(e.at).toLocaleTimeString('sv-SE')} ${e.text}`)].join('\n');
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(report()); toast('Rapporten är kopierad'); } catch { toast('Kunde inte kopiera'); }
+  };
+  void tick;
+  return (
+    <div className="stack-sm" aria-label="Ljuddiagnos">
+      <strong className="small">Ljuddiagnos</strong>
+      <div className="xsmall muted">Om ljudet är tyst: tryck på Testton och Testa uppläsning, och sedan Kopiera rapport och skicka den. Hjälper det att trycka Bygg om ljudmotorn?</div>
+      <table className="xsmall" style={{ width: '100%', borderCollapse: 'collapse' }}>
+        <tbody>{rows.map(([k, v]) => <tr key={k}><td className="muted">{k}</td><td align="right">{v}</td></tr>)}</tbody>
+      </table>
+      <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
+        <button className="btn secondary small" onClick={() => fx.correct(1)}>Testton</button>
+        <button className="btn secondary small" onClick={() => getSpeech().speak('Hej! Hör du mig?', { rate: settings.ttsRate })}>Testa uppläsning</button>
+        <button className="btn secondary small" onClick={() => { rebuildAudio(); fx.correct(1); }}>Bygg om ljudmotorn</button>
+        <button className="btn small" onClick={copy}>Kopiera rapport</button>
+      </div>
+      <div className="xsmall" style={{ maxHeight: 160, overflowY: 'auto', fontFamily: 'ui-monospace, monospace' }} aria-label="Ljudlogg">
+        {audioLog.entries.length === 0 ? <span className="faint">Inget har hänt än.</span> : audioLog.entries.map((e, i) => <div key={`${e.at}-${i}`}>{new Date(e.at).toLocaleTimeString('sv-SE')} {e.text}</div>)}
+      </div>
     </div>
   );
 }
