@@ -39,7 +39,7 @@ export function ConverseStep({ id }: { id: string }) {
     return (
       <div className="celebrate stack">
         <Avatar name="jonathan-applad" size={140} label="Jonathan applåderar" />
-        <h1>Samtalet är klart! 🎉</h1>
+        <h1>Samtalet är klart!</h1>
         <p className="muted">Orden från ”{m.titleSv}” finns nu i din repetition.</p>
         <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
       </div>
@@ -68,7 +68,7 @@ export function ConverseStep({ id }: { id: string }) {
         </ol>
         <Ja as="p" className="small muted" text="プロンプトをコピーして ChatGPT に{貼|は}り{付|つ}け、{音声|おんせい}モードで{話|はな}しましょう。{終|お}わったら、ここに{戻|もど}って「{完了|かんりょう}」を{押|お}してください。" />
       </div>
-      <button className="btn block" onClick={copy}><Icon name="copy" size={18} /> {copied ? 'Kopierad ✓ – kopiera igen' : 'Kopiera samtalsprompt'}</button>
+      <button className="btn block" onClick={copy}><Icon name="copy" size={18} /> {copied ? 'Kopierad – kopiera igen' : 'Kopiera samtalsprompt'}</button>
       <a className="btn secondary block" href={chatGptProvider.externalUrl} target="_blank" rel="noopener noreferrer"><Icon name="external" size={18} /> Öppna ChatGPT</a>
       <details>
         <summary>Visa prompten</summary>

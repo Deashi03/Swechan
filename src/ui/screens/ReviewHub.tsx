@@ -14,6 +14,7 @@ import { DevReviewTools } from './DevTools';
 import { ProgressBar } from '../components/Progress';
 import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
+import { Icon } from '../components/Icon';
 
 const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
@@ -49,7 +50,7 @@ export function ReviewHub() {
           <>
             <div className="small">{day.reviewIndex}/{day.reviewTarget} uppgifter</div>
             <ProgressBar value={day.reviewIndex} max={day.reviewTarget} label="Dagens repetition" />
-            {day.reviewCompletedAt ? <span className="chip done">Klar ✓</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Starta'}</button>}
+            {day.reviewCompletedAt ? <span className="chip done"><Icon name="check" size={14} /> Klar</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Starta'}</button>}
           </>
         )}
       </section>

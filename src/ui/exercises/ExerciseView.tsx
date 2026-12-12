@@ -202,7 +202,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
           {ex.options.map((o, i) => {
             const cls = (state !== 'answering' && i === ex.correctIndex) ? 'correct' : wrong.includes(i) ? 'wrong' : state !== 'answering' ? 'dim' : '';
             const answered = state !== 'answering' || wrong.includes(i);
-            const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? '✓' : i + 1}</span>;
+            const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? <Icon name="check" size={13} /> : i + 1}</span>;
             return o.image ? (
               <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option image-option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${i + 1}`}>
                 <WordImage senseId={o.image} size={140} label={answered ? o.label : `Bild ${i + 1}`} />

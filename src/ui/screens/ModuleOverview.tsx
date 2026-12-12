@@ -31,7 +31,7 @@ const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[
 
 export function moduleStatusLabel(p: ModuleProgressRecord | undefined): string {
   if (!p) return 'Ej påbörjad';
-  if (p.status === 'completed') return 'Klar ✓';
+  if (p.status === 'completed') return 'Klar';
   const n = Object.values(p.steps).filter((s) => s === 'completed').length;
   return `Pågår · ${n}/3 steg`;
 }

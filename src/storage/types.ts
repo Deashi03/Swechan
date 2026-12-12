@@ -210,4 +210,5 @@ export type PlacementResult = {
   perLevel: Partial<Record<Level, { correct: number; total: number }>>;
 };
 
-export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers';
+export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers'
+  /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups';

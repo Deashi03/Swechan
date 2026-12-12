@@ -185,7 +185,7 @@ function FrameMenu({ onClose, devItems, listening }: { onClose: () => void; devI
           <span>Instruktion på japanska<small>Visar en rad på japanska under uppgiften.</small></span>
         </label>
         {devConfig.toolsEnabled && devItems?.map((d) => (
-          <button key={d.label} className="frame-menu-item dev" onClick={() => { onClose(); d.onSelect(); }} aria-label={d.label}>⏭ <span>{d.label}</span></button>
+          <button key={d.label} className="frame-menu-item dev" onClick={() => { onClose(); d.onSelect(); }} aria-label={d.label}><Icon name="chevron" size={18} /> <span>{d.label}</span></button>
         ))}
         <button className="btn block" onClick={onClose}>Stäng</button>
       </div>
