@@ -7,15 +7,23 @@ TAGS[:]=['universitet','argumentation']
 set_sense('s.betona.2',
   examples=[{'sv':'Läkaren betonade att jag måste vila.','ja':'{医者|いしゃ}は{私|わたし}が{休|やす}まなければならないと{強調|きょうちょう}しました。'},
             {'sv':'I sin text betonar hon att alla barn har rätt att gå i skolan.','ja':'{彼女|かのじょ}は{文章|ぶんしょう}の{中|なか}で、すべての{子|こ}どもに{学校|がっこう}へ{行|い}く{権利|けんり}があると{強調|きょうちょう}しています。'}],
-  explanation={'sv':'Den som betonar något säger det extra tydligt, så att ingen missar det. Man betonar ofta ett krav eller en risk: Hon betonade att man inte får komma för sent. Ordet kommer från att säga ett ord starkare än de andra.',
-               'ja':'「betona」する{人|ひと}は、だれも{聞|き}き{逃|のが}さないように、{特|とく}にはっきりと{言|い}います。よく{要求|ようきゅう}や{危険|きけん}について{使|つか}います：「Hon betonade att man inte får komma för sent（{彼女|かのじょ}は{遅|おく}れてはいけないと{強調|きょうちょう}した）」。もとは、ある{語|ご}をほかの{語|ご}より{強|つよ}く{言|い}うという{意味|いみ}から{来|き}ています。'},
+  explanation={'sv':'Den som betonar något säger det extra tydligt, så att alla märker det. Man betonar ofta ett krav eller en risk: Hon betonade att man inte får komma för sent. Ordet kommer från att säga ett ord starkare än de andra.',
+               'ja':'「betona」する{人|ひと}は、みんなが{気|き}づくように、{特|とく}にはっきりと{言|い}います。よく{要求|ようきゅう}や{危険|きけん}について{使|つか}います：「Hon betonade att man inte får komma för sent（{彼女|かのじょ}は{遅|おく}れてはいけないと{強調|きょうちょう}した）」。もとは、ある{語|ご}をほかの{語|ご}より{強|つよ}く{言|い}うという{意味|いみ}から{来|き}ています。'},
   collocations=['betona att …','betona vikten av något','betona en risk'],
   usageNote={'sv':'Betona och framhålla betyder nästan samma sak. Betona hörs ofta om krav och risker, framhålla om fördelar och goda sidor.',
              'ja':'「betona」と「framhålla」はほとんど{同|おな}じ{意味|いみ}です。「betona」は{要求|ようきゅう}や{危険|きけん}について、「framhålla」は{利点|りてん}やよい{面|めん}についてよく{使|つか}われます。'})
 
+# Strict vocabulary (first Studiesvenska module has no prerequisites): core words only in these senses.
+set_sense('s.hävda.1',explanation={'sv':'Hävda liknar påstå, men den som hävdar något säger det ofta mer bestämt och står för det. Man hävdar sin uppfattning eller hävdar att något är sant. Påstå kan ibland låta som att man inte tror på personen: han påstår att han var hemma.',
+  'ja':'「hävda」は「påstå」に{似|に}ていますが、「hävda」する{人|ひと}はたいていもっときっぱりと{言|い}い、その{発言|はつげん}に{責任|せきにん}を{持|も}ちます。{自分|じぶん}の{考|かんが}えを{主張|しゅちょう}したり、あることが{本当|ほんとう}だと{主張|しゅちょう}したりします。「påstå」は、「han påstår att han var hemma（{彼|かれ}は{家|いえ}にいたと{言|い}い{張|は}っている）」のように、{相手|あいて}を{信|しん}じていないように{聞|き}こえることがあります。'})
+set_sense('s.hävda.2',defSv='Säga bestämt att man ska få något som man tycker att man har rätt till.')
+set_sense('s.betona.1',examples=[{'sv':'I ordet tomat betonar man den andra delen.','ja':'「tomat」という{語|ご}では、{後|うし}ろの{部分|ぶぶん}を{強|つよ}く{発音|はつおん}します。'},
+  {'sv':'Om du betonar fel ord kan meningen betyda något annat.','ja':'{違|ちが}う{語|ご}を{強|つよ}く{言|い}うと、{文|ぶん}の{意味|いみ}が{変|か}わることがあります。'}])
+set_sense('s.argument.1',defSv='Ett skäl som man ger för att visa att det man påstår eller tycker är riktigt.',defJa='{自分|じぶん}が{主張|しゅちょう}していることや{考|かんが}えていることが{正|ただ}しいと{示|しめ}すために{挙|あ}げる{理由|りゆう}。')
+
 E=[
 v('konstatera','1 konstaterar konstaterade konstaterat konstatera','B2',
-  s('（{事実|じじつ}として）{述|の}べる、{確認|かくにん}する','Säga eller skriva att något är så, ofta efter att man har sett eller undersökt det.','{見|み}たり{調|しら}べたりしたあとで、あることがそうだと{言|い}ったり{書|か}いたりする。',
+  s('（{事実|じじつ}として）{述|の}べる、{確認|かくにん}する','Säga eller skriva att något är så, ofta efter att man har sett eller kontrollerat det.','{見|み}たり{確|たし}かめたりしたあとで、あることがそうだと{言|い}ったり{書|か}いたりする。',
     'Hon tittade på klockan och konstaterade att bussen redan hade gått.','{彼女|かのじょ}は{時計|とけい}を{見|み}て、バスはもう{出|で}てしまったと{確認|かくにん}しました。',
     frame='Hon|',coll=['konstatera att …','kan konstatera','det konstateras att …'],
     ex2=('Läraren konstaterar att alla har gjort uppgiften.','{先生|せんせい}は、{全員|ぜんいん}が{課題|かだい}をやったことを{確認|かくにん}します。'),
@@ -29,7 +37,7 @@ v('framhålla','4 framhåller framhöll framhållit framhåll pp=framhållen','B
     ex2=('I texten framhåller hon hur bra det är att cykla.','{彼女|かのじょ}は{文章|ぶんしょう}の{中|なか}で、{自転車|じてんしゃ}に{乗|の}ることがどんなによいかを{強調|きょうちょう}しています。'),
     expl=('Den som framhåller något lyfter fram det, så att det syns mer än resten. Man framhåller ofta fördelar, goda sidor eller ett bra exempel: Hon framhöll hur mycket han hade hjälpt till. Ordet är vanligt i tal och i texter om vad någon har sagt.',
           '「framhålla」する{人|ひと}は、あることをほかのことより{目立|めだ}つように{取|と}り{上|あ}げます。{利点|りてん}やよい{面|めん}、よい{例|れい}についてよく{使|つか}います：「Hon framhöll hur mycket han hade hjälpt till（{彼女|かのじょ}は{彼|かれ}がどれほど{手伝|てつだ}ってくれたかを{強調|きょうちょう}した）」。スピーチや、だれかが{言|い}ったことを{伝|つた}える{文章|ぶんしょう}でよく{使|つか}われます。'),
-    note=('Framhålla och betona betyder nästan samma sak. Framhålla används gärna om fördelar, betona om krav och risker. Partikeln står fast i ordet: man säger framhåller, inte håller fram.',
+    note=('Framhålla och betona betyder nästan samma sak. Framhålla används gärna om fördelar, betona om krav och risker. Fram står fast i ordet: man säger framhåller, inte håller fram.',
           '「framhålla」と「betona」はほとんど{同|おな}じ{意味|いみ}です。「framhålla」は{利点|りてん}に、「betona」は{要求|ようきゅう}や{危険|きけん}によく{使|つか}われます。「fram」は{動詞|どうし}にくっついたままで、「håller fram」とは{言|い}いません。')),
   inv='SO'),
 x('enligt','preposition','A2',
@@ -51,12 +59,12 @@ reading=('Vem säger vad?',[
  'Kenji läser svenska i Uppsala. Inför en lektion läser han en artikel i tidningen. Där argumenterar forskaren Lars Berg för att unga ska använda mobilen mindre på kvällen. Han påstår att nästan alla tonåringar sover för lite. Kenji blir förvånad. Kan det verkligen stämma?',
  'På lektionen tar läraren Karin upp artikeln. – Enligt Berg sover unga en timme mindre än för tio år sedan, säger hon. Men bara för att en forskare säger något är det inte ett faktum. Det blir ett faktum först när någon kan visa att det stämmer.',
  'Sara hävdar bestämt att Berg har rätt. – Jag ser det hos alla mina vänner, säger hon. Ali påpekar att Berg inte skriver var siffrorna kommer från. – Det är ett bra argument, säger Karin. Man måste kunna se var en uppgift kommer från.',
- 'Sedan läser de resten av artikeln. Berg konstaterar att många skolor redan har regler för mobilen. Han framhåller att god sömn hjälper unga att lära sig, och han betonar att föräldrarna också har ett ansvar.',
+ 'Sedan läser de resten av artikeln. Berg konstaterar att många skolor redan har regler för mobilen. Han framhåller att unga lär sig bättre när de sover bra, och han betonar att föräldrarna också har en viktig roll.',
  'Till nästa vecka ska Kenji skriva en kort text om artikeln. Han ska visa tydligt vad Berg säger och vad han själv tycker. – Skriv inte bara att Berg har fel, säger Karin. Ge skäl!'],
- [ch('q1','detail','Vad påstår Lars Berg i artikeln?',['Att nästan alla tonåringar sover för lite','Att unga ska ha mobilen i skolan','Att föräldrarna inte har något ansvar','Att unga sover mer än förr'],'Han påstår att nästan alla tonåringar sover för lite.','{彼|かれ}は、ほとんどすべての{十代|じゅうだい}の{若者|わかもの}が{睡眠|すいみん}{不足|ぶそく}だと{主張|しゅちょう}しています。'),
+ [ch('q1','detail','Vad påstår Lars Berg i artikeln?',['Att nästan alla tonåringar sover för lite','Att unga ska ha mobilen i skolan','Att föräldrarna inte kan göra något','Att unga sover mer än förr'],'Han påstår att nästan alla tonåringar sover för lite.','{彼|かれ}は、ほとんどすべての{十代|じゅうだい}の{若者|わかもの}が{睡眠|すいみん}{不足|ぶそく}だと{主張|しゅちょう}しています。'),
   ch('q2','usage','Varför säger Karin att det Berg säger inte är ett faktum?',['Ingen har visat att det stämmer','Berg är inte forskare','Artikeln är för kort','Alla vet redan att det är fel'],'Det blir ett faktum först när någon kan visa att det stämmer.','{本当|ほんとう}だと{示|しめ}されて{初|はじ}めて{事実|じじつ}になるからです。'),
   ch('q3','detail','Vad påpekar Ali?',['Att Berg inte skriver var siffrorna kommer från','Att Sara har rätt','Att skolor ska ha regler för mobilen','Att han själv sover för lite'],'Ali påpekar att Berg inte skriver var siffrorna kommer från.','アリは、バーリが{数字|すうじ}の{出所|でどころ}を{書|か}いていないと{指摘|してき}しています。'),
-  tf('q4','detail','Berg betonar att bara skolorna har ett ansvar.',False,'… och han betonar att föräldrarna också har ett ansvar.','バーリは、{親|おや}にも{責任|せきにん}があると{強調|きょうちょう}しています。'),
+  tf('q4','detail','Berg betonar att bara skolorna har en viktig roll.',False,'… och han betonar att föräldrarna också har en viktig roll.','バーリは、{親|おや}にも{大切|たいせつ}な{役割|やくわり}があると{強調|きょうちょう}しています。'),
   tf('q5','inference','Karin vill att Kenji ska ge skäl för det han tycker.',True,'– Skriv inte bara att Berg har fel, säger Karin. Ge skäl!','カリンは、ただ「{間違|まちが}っている」と{書|か}くのではなく、{理由|りゆう}を{挙|あ}げるように{言|い}っています。')])
 conv=('Ni pratar om hur man vet om det någon säger är sant.',
  ['Vad är skillnaden mellan att påstå något och att konstatera något?','Vilket argument tycker du är bäst i en diskussion om mobilen?','Hur kan man visa att något är ett faktum?','Enligt vem eller vad får du dina nyheter?'])
