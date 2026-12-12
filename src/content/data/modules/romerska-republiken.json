@@ -1,19 +1,20 @@
 {
  "id": "m.romerska-republiken",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Romerska republiken",
  "titleJa": "ローマの{共和政|きょうわせい}",
- "descriptionSv": "Lär dig hur Rom styrdes utan kung, hur makten delades mellan konsuler, senat och folk, och hur republiken till slut gick under i inbördeskrig.",
- "descriptionJa": "{王|おう}のいないローマがどのように{治|おさ}められていたか、{執政官|しっせいかん}、{元老院|げんろういん}、{民衆|みんしゅう}の{間|あいだ}で{権力|けんりょく}がどう{分|わ}けられていたか、そして{共和政|きょうわせい}が{最後|さいご}に{内戦|ないせん}の{中|なか}でどう{崩|くず}れたかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur Rom blev en republik, hur makten delades mellan konsuler och senat, och vilken plats soldater och slavar hade i samhället.",
+ "descriptionJa": "ローマがどのように{共和政|きょうわせい}になったか、{権力|けんりょく}が{執政官|しっせいかん}と{元老院|げんろういん}の{間|あいだ}でどう{分|わ}けられていたか、そして{兵士|へいし}と{奴隷|どれい}が{社会|しゃかい}でどんな{立場|たちば}にあったかを{学|まな}びます。",
  "categoryId": "R04-A01-T02",
  "tags": [
   "historia",
-  "antiken"
+  "antiken",
+  "rom"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.gk-088"
+  "m.spartas-harda-uppfostran"
  ],
  "related": [],
  "recommendedOrder": 1900.094,
@@ -60,113 +61,101 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett rike utan kung",
+  "titleSv": "Romerska republiken",
   "paragraphs": [
-   "Enligt en gammal berättelse jagade romarna bort sin siste kung år 509 före Kristus. Sedan dess ville de aldrig mer ha en kung. Rom blev en republik, en stat där makten delades mellan flera personer och grupper.",
-   "Varje år valde man två konsuler som styrde staten tillsammans. Den ena konsuln kunde stoppa den andra, så att ingen av dem fick för mycket makt. Senaten var ett råd av rika och viktiga män. Senatorerna gav råd till konsulerna och bestämde mycket om pengar och krig.",
-   "Folket i Rom var delat i två grupper. Patricierna kom från gamla, rika familjer. Plebejerna var alla andra fria människor, till exempel bönder och hantverkare. Efter långa konflikter fick plebejerna egna ledare, folktribuner. En folktribun hade vetorätt och kunde stoppa beslut som var dåliga för folket.",
-   "Republiken tog först makten över hela Italien och sedan över länder runt hela Medelhavet. De nya länderna blev romerska provinser som styrdes från Rom. Men när republiken växte blev det också fler konflikter i Rom, och under det sista århundradet före Kristus kom flera inbördeskrig.",
-   "Om det var kris kunde man utse en diktator som fick all makt, men bara i sex månader. År 44 före Kristus blev Julius Caesar diktator för resten av livet. Många senatorer var rädda att han ville bli kung. De gjorde en sammansvärjning, och den 15 mars samma år mördade de Caesar."
+   "Rom var först en liten stad i Italien som styrdes av kungar. Enligt romarna själva jagade de bort sin siste kung omkring år 509 före Kristus. Sedan blev Rom en republik, alltså en stat utan kung, där ledarna väljs.",
+   "Varje år valde man två konsuler som styrde staten tillsammans. Den ena konsuln kunde stoppa den andra, så att ingen av dem fick för mycket makt. Senaten var ett råd av män från rika och viktiga familjer. Där talade man om krig, pengar och lagar.",
+   "Romerska soldater var kända för sin disciplin. I strid stod de nära varandra och höll sina stora sköldar framför sig. För en romare var ära mycket viktigt: den som var tapper i krig fick respekt, och kanske senare ett högt ämbete.",
+   "Republiken tog makten över hela Italien och sedan över länder runt hela Medelhavet. Många människor som romarna vann över i krig blev slavar. De var ofria och måste arbeta på stora gårdar eller i städerna.",
+   "Ibland gjorde slavarna uppror. Det mest kända upproret började år 73 före Kristus. Då lämnade tusentals slavar sina ägare och slogs mot Rom. Efter två år förlorade de mot de romerska soldaterna."
   ],
   "questions": [
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför valde romarna två konsuler i stället för en?",
-    "options": [
-     "Så att de kunde vila varannan dag",
-     "Eftersom kungen ville det",
-     "Så att ingen av dem fick för mycket makt",
-     "Eftersom senaten var för liten"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Den ena konsuln kunde stoppa den andra, så att ingen av dem fick för mycket makt.",
-    "explanationJa": "{一方|いっぽう}がもう{一方|いっぽう}を{止|と}められるので、どちらも{権力|けんりょく}を{持|も}ちすぎないようにするためでした。"
+    "focus": "detail",
+    "statementSv": "Rom hade alltid varit en republik.",
+    "correct": false,
+    "explanationSv": "Rom var först en liten stad i Italien som styrdes av kungar.",
+    "explanationJa": "ローマは{最初|さいしょ}、{王|おう}が{治|おさ}めるイタリアの{小|ちい}さな{町|まち}でした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka var plebejerna?",
+    "focus": "inference",
+    "promptSv": "Varför valde man två konsuler i stället för en?",
     "options": [
-     "De rikaste familjerna i Rom",
-     "Senatorerna",
-     "Kungens soldater",
-     "Alla fria människor som inte var patricier"
+     "Så att de kunde vara i två städer",
+     "Så att ingen av dem fick för mycket makt",
+     "För att det fanns två senater",
+     "För att en konsul var för ung"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Plebejerna var alla andra fria människor, till exempel bönder och hantverkare.",
-    "explanationJa": "パトリキ{以外|いがい}の、{自由|じゆう}な{人々|ひとびと}{全員|ぜんいん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Den ena konsuln kunde stoppa den andra, så att ingen av dem fick för mycket makt.",
+    "explanationJa": "{一人|ひとり}の{執政官|しっせいかん}がもう{一人|ひとり}を{止|と}められるので、どちらも{権力|けんりょく}を{持|も}ちすぎないようになっていました。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad kunde en folktribun göra med sin vetorätt?",
+    "promptSv": "Vilket ord passar? ”Soldaten höll sin … framför kroppen.”",
     "options": [
-     "Välja nya senatorer",
-     "Bli kung",
-     "Börja ett krig",
-     "Stoppa beslut som var dåliga för folket"
+     "ära",
+     "senat",
+     "sköld",
+     "republik"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En folktribun hade vetorätt och kunde stoppa beslut som var dåliga för folket.",
-    "explanationJa": "{民衆|みんしゅう}にとって{悪|わる}い{決定|けってい}を{止|と}めることができました。"
+    "correctIndex": 2,
+    "explanationSv": "I strid stod de nära varandra och höll sina stora sköldar framför sig.",
+    "explanationJa": "{戦|たたか}いで{体|からだ}の{前|まえ}に{持|も}って{身|み}を{守|まも}るものは「sköld（{盾|たて}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "En diktator i den romerska republiken fick normalt makten i hela sitt liv.",
-    "correct": false,
-    "explanationSv": "… en diktator som fick all makt, men bara i sex månader.",
-    "explanationJa": "ふつうは{六|ろっ}か{月|げつ}だけでした。"
+    "promptSv": "Vad hände med många människor som romarna vann över i krig?",
+    "options": [
+     "De blev konsuler",
+     "De fick sitta i senaten",
+     "De fick åka hem",
+     "De blev slavar"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Många människor som romarna vann över i krig blev slavar.",
+    "explanationJa": "ローマ{人|じん}が{戦争|せんそう}で{打|う}ち{負|ま}かした{人々|ひとびと}の{多|おお}くは{奴隷|どれい}になりました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Senatorerna som mördade Caesar ville inte ha en kung.",
-    "correct": true,
-    "explanationSv": "Många senatorer var rädda att han ville bli kung.",
-    "explanationJa": "{彼|かれ}が{王|おう}になろうとしているのではないかと{恐|おそ}れていました。"
+    "statementSv": "Slavarna som gjorde uppror år 73 före Kristus vann till slut över Rom.",
+    "correct": false,
+    "explanationSv": "Efter två år förlorade de mot de romerska soldaterna.",
+    "explanationJa": "2{年後|ねんご}、{彼|かれ}らはローマの{兵士|へいし}たちに{敗|やぶ}れました。"
    }
   ],
   "factSources": [
    {
-    "text": "Enligt traditionen fördrevs Roms siste kung 509 f.Kr. Republiken leddes av två konsuler, som valdes för ett år i taget, och av senaten.",
-    "source": "Nationalencyklopedin, ”Rom” (historia)",
-    "checked": "2026-12-02",
+    "text": "Enligt romersk tradition fördrevs den siste kungen omkring 509 f.Kr., och Rom blev en republik med två årligen valda konsuler.",
+    "source": "Nationalencyklopedin, ”Romerska riket”",
+    "checked": "2026-12-12",
     "recheck": "aldrig"
    },
    {
-    "text": "Folktribunerna var plebejernas ämbetsmän och hade rätt att lägga veto mot beslut av andra ämbetsmän och av senaten.",
-    "source": "Nationalencyklopedin, ”folktribun”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I republiken utsågs en diktator vid kris, för högst sex månader.",
-    "source": "Nationalencyklopedin, ”diktator”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Julius Caesar blev diktator på livstid 44 f.Kr. och mördades av en grupp senatorer den 15 mars samma år.",
-    "source": "Nationalencyklopedin, ”Caesar, Gaius Julius”",
-    "checked": "2026-12-02",
+    "text": "Spartacus slavuppror varade 73–71 f.Kr. och slogs ner av romerska trupper.",
+    "source": "Nationalencyklopedin, ”Spartacus”",
+    "checked": "2026-12-12",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur makten delades i den romerska republiken.",
+  "scenarioSv": "Ni pratar om den romerska republiken och om hur makt kan delas.",
   "discussionPoints": [
-   "Är det en bra idé att ha två ledare samtidigt?",
-   "Varför tror du att romarna inte ville ha en kung?",
-   "Vilka likheter finns det mellan den romerska republiken och dagens demokratier?",
-   "Finns det någon som har vetorätt i ditt land eller i din familj?"
+   "Är det en bra idé att ha två ledare samtidigt? Varför eller varför inte?",
+   "Vilka länder är republiker i dag, och vilka har en kung eller kejsare?",
+   "Varför tror du att ära var så viktigt för romarna?",
+   "Vad vet du om Spartacus eller om andra uppror i historien?"
   ]
  },
  "standard": 2
