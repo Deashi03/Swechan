@@ -7,7 +7,7 @@ import { addWordsToReview } from '../repetition/reviewService';
 import { exportBackup, importBackup, undoLastImport } from '../storage/backup';
 import { getDb, getMeta, setMeta } from '../storage/db';
 import { setupTestEnv } from '../test/helpers';
-import { applyVersionReset, resetAllProgress } from './devTools';
+import { applyVersionResetWith, resetAllProgress } from './devTools';
 
 async function seedOldVersionUser(version: string | null) {
   const env = await setupTestEnv();
@@ -20,12 +20,12 @@ async function seedOldVersionUser(version: string | null) {
 describe('version reset audit', () => {
   it('undoing a development reset is NOT wiped again at the next start', async () => {
     await seedOldVersionUser('0.3.0');
-    expect(await applyVersionReset()).toBe(true);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(true);
     expect(await getDb().cards.count()).toBe(0);
     expect(await undoLastImport()).toBe(true);
     expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
     // next app start with the same version: data must survive
-    expect(await applyVersionReset()).toBe(false);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(false);
     expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
   });
 
@@ -37,7 +37,7 @@ describe('version reset audit', () => {
     expect(old.data.meta.find((m) => m.key === 'appVersion')?.value).toBe('0.3.0');
     expect((await importBackup(JSON.stringify(old))).ok).toBe(true);
     expect(await getMeta('appVersion')).toBe(APP_VERSION);
-    expect(await applyVersionReset()).toBe(false);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(false);
     expect(await getDb().cards.count()).toBe(1); // 1.3: one card per sense
   });
 
@@ -45,14 +45,14 @@ describe('version reset audit', () => {
     await setupTestEnv();
     await setMeta('appVersion', '0.3.0');
     await getDb().savedWords.put({ senseId: 's.arg.1', savedAt: 1, queuedForLearning: false });
-    expect(await applyVersionReset()).toBe(true);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(true);
     expect(await getDb().savedWords.count()).toBe(0);
   });
 
   it('users from before version tracking (no appVersion stored) are reset once, then stable', async () => {
     await seedOldVersionUser(null);
-    expect(await applyVersionReset()).toBe(true);
-    expect(await applyVersionReset()).toBe(false);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(true);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(false);
   });
 
   it('the restore point holds the complete pre-reset data, but never a nested restore point', async () => {

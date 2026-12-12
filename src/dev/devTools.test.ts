@@ -7,7 +7,7 @@ import { undoLastImport } from '../storage/backup';
 import { getDb, getMeta, setMeta } from '../storage/db';
 import { getSettings, updateSettings } from '../storage/settings';
 import { setupTestEnv } from '../test/helpers';
-import { addAllWordsToReview, applyVersionReset, completeTodaysReviewInstantly, loadDevState, makeAllCardsDue, updateDevState } from './devTools';
+import { addAllWordsToReview, applyVersionReset, applyVersionResetWith, completeTodaysReviewInstantly, loadDevState, makeAllCardsDue, updateDevState } from './devTools';
 
 describe('development tools', () => {
   afterEach(async () => { await updateDevState({ clockOffsetDays: 0, unlockAllSteps: false }); });
@@ -18,20 +18,20 @@ describe('development tools', () => {
     await setMeta('onboarded', true);
     await setMeta('appVersion', '0.0.1');
     await addWordsToReview([{ senseId: 's.kök.1', track: 'passive', rating: 'good' }], 'module', env.now(), '2026-03-02');
-    expect(await applyVersionReset()).toBe(true);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(true);
     expect(await getDb().cards.count()).toBe(0);
     expect((await getSettings()).dailyReviewCount).toBe(20);
     expect(await getMeta('onboarded')).toBe(true);
     expect(await getMeta('appVersion')).toBe(APP_VERSION);
     expect(await getMeta<string>('resetNotice')).toMatch(APP_VERSION);
-    expect(await applyVersionReset()).toBe(false); // same version: nothing happens
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(false); // same version: nothing happens
     expect(await undoLastImport()).toBe(true); // restore point brings the data back
     expect(await getDb().cards.count()).toBe(1);
   });
 
   it('does not reset a brand-new install (no data)', async () => {
     await setupTestEnv();
-    expect(await applyVersionReset()).toBe(false);
+    expect(await applyVersionResetWith({ resetProgressOnUpdate: true })).toBe(false);
     expect(await getMeta('appVersion')).toBe(APP_VERSION);
   });
 
@@ -66,5 +66,17 @@ describe('development tools', () => {
     await completeTodaysReviewInstantly();
     const after = (await getDb().dailySessions.toArray())[0]!;
     expect(after.reviewCompletedAt).toBeDefined();
+  });
+});
+
+describe('1.5: progress is kept across versions', () => {
+  it('the shipped config keeps progress on a new version', async () => {
+    const env = await setupTestEnv();
+    await setMeta('onboarded', true);
+    await setMeta('appVersion', '0.0.1');
+    await addWordsToReview([{ senseId: 's.kök.1', track: 'passive', rating: 'good' }], 'module', env.now(), '2026-03-02');
+    expect(await applyVersionReset()).toBe(false);
+    expect(await getDb().cards.count()).toBe(1);
+    expect(await getMeta('appVersion')).toBe(APP_VERSION);
   });
 });
