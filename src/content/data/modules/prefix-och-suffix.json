@@ -1,17 +1,17 @@
 {
  "id": "m.prefix-och-suffix",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Prefix och suffix",
- "titleJa": "{接頭辞|せっとうじ}と{接尾辞|せつびじ}",
- "descriptionSv": "Hur små delar före och efter ett ord ändrar betydelsen: hur man känner igen vanliga prefix och suffix, vad som skiljer ett suffix från en ändelse och hur man hittar grundformen i ordboken.",
- "descriptionJa": "{言葉|ことば}の{前|まえ}や{後|あと}につく{小|ちい}さな{部分|ぶぶん}が、どのように{意味|いみ}を{変|か}えるかを{学|まな}びます。よく{使|つか}う{接頭辞|せっとうじ}と{接尾辞|せつびじ}の{見分|みわ}け{方|かた}、{接尾辞|せつびじ}と{語尾|ごび}の{違|ちが}い、そして{辞書|じしょ}で{原形|げんけい}を{見|み}つける{方法|ほうほう}がわかります。",
+ "updatedAt": "2026-12-12",
+ "titleSv": "Ordens delar och ordboken",
+ "titleJa": "{言葉|ことば}の{部分|ぶぶん}と{辞書|じしょ}",
+ "descriptionSv": "Lär dig vad de olika delarna i ett svenskt ord heter, hur man skriver sammansättningar rätt, hur nya ord kommer till och hur man hittar ett ord i ordboken.",
+ "descriptionJa": "スウェーデン{語|ご}の{言葉|ことば}の{各部分|かくぶぶん}の{名前|なまえ}、{複合語|ふくごうご}の{正|ただ}しい{書|か}き{方|かた}、{新|あたら}しい{言葉|ことば}がどのように{生|う}まれるか、そして{辞書|じしょ}で{言葉|ことば}を{見|み}つける{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R08-A01-T01",
  "tags": [
   "språk",
   "ordbildning"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.ordbildning"
  ],
@@ -60,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Små delar som gör nya ord",
+  "titleSv": "Ord i delar och i ordboken",
   "paragraphs": [
-   "Kenji och hans kompis Saki pluggar inför ett prov på komvux. Provet handlar om prefix och suffix. – Titta, säger Saki. Om man sätter o- före ärlig får man oärlig. Ett prefix kan alltså ge ordet motsatt betydelse.",
-   "De hittar fler exempel: ofarlig, orättvis och otålig. Prefixet miss- finns i missnöjd och misslyckas. – Det är lite som japanska tecken som betyder ”inte”, säger Kenji.",
-   "Sedan tittar de på suffix. Av vänlig blir vänlighet, av läsa blir läsare och av barn blir barndom. En tröja som man kan tvätta är tvättbar. Alla de här orden är avledningar.",
-   "– Men vad är skillnaden mellan ett suffix och en ändelse? frågar Saki. Kenji förklarar att ett suffix gör ett nytt ord, men att en ändelse bara visar en annan form av samma ord, som i bilar och bilen.",
-   "Till sist övar de på att hitta grundformen. – Om du ser ordet ”misslyckades” måste du slå upp ”misslyckas”, säger Kenji. Saki skrattar: – Jag hoppas att vi inte misslyckas på provet!"
+   "Många svenska ord är sammansättningar. Den första delen kallas förled och den sista efterled. I ordet tandläkare är tand förled och läkare efterled. Efterledet säger vad saken är, och förledet säger vilken sorts sak det är: en tandläkare är en läkare, inte en tand.",
+   "En sammansättning skriver man som ett ord. Om man delar upp den i två ord blir det en särskrivning, och då kan betydelsen ändras. Ibland sätter man ett bindestreck mellan delarna, till exempel när en del är en siffra, som i 50-tal.",
+   "Man kan också bygga ord med ett prefix, en kort del före ordet. Prefixet o- gör att ordet får motsatt betydelse: vanlig blir ovanlig. Den del av ett ord som inte ändras när ordet böjs kallas stam. I läser och läste är stammen läs-.",
+   "Språket ändras hela tiden. Nya saker behöver nya ord, och varje år kommer det nyord. Många ord blir också kortare: bio är ett kortord för biograf. Ett kortord säger man precis som det står.",
+   "När man inte förstår ett ord kan man slå upp det i en ordbok. Det ord som man letar efter kallas uppslagsord. Verb står ofta som uppslagsord i formen springa, inte sprang. Långa sammansättningar har ofta inget eget uppslagsord, och då får man slå upp delarna var för sig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad handlar provet om?",
+    "promptSv": "Vilken del av ordet ”tandläkare” är efterled?",
     "options": [
-     "Svensk historia",
-     "Prefix och suffix",
-     "Japanska tecken",
-     "Uttal"
+     "läkare",
+     "tand",
+     "tandläkare",
+     "ett bindestreck"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Provet handlar om prefix och suffix.",
-    "explanationJa": "{接頭辞|せっとうじ}と{接尾辞|せつびじ}についての{試験|しけん}です。"
+    "correctIndex": 0,
+    "explanationSv": "I ordet tandläkare är tand förled och läkare efterled.",
+    "explanationJa": "「tandläkare」の{後部要素|こうぶようそ}は「läkare（{医者|いしゃ}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad gör prefixet o- i ordet oärlig?",
-    "options": [
-     "Det gör ordet längre",
-     "Det ger ordet motsatt betydelse",
-     "Det visar att ordet är ett verb",
-     "Det gör ordet mer artigt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Ett prefix kan alltså ge ordet motsatt betydelse.",
-    "explanationJa": "{接頭辞|せっとうじ}は{言葉|ことば}に{反対|はんたい}の{意味|いみ}を{与|あた}えることがあります。"
+    "focus": "detail",
+    "statementSv": "En särskrivning kan ändra betydelsen av ett ord.",
+    "correct": true,
+    "explanationSv": "Om man delar upp den i två ord blir det en särskrivning, och då kan betydelsen ändras.",
+    "explanationJa": "{複合語|ふくごうご}を{分|わ}けて{書|か}くと、{意味|いみ}が{変|か}わることがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är en tvättbar tröja?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Bio är ett … för biograf.”",
     "options": [
-     "En tröja som är smutsig",
-     "En tröja som är ny",
-     "En tröja som man kan tvätta",
-     "En tröja som är för liten"
+     "prefix",
+     "nyord",
+     "uppslagsord",
+     "kortord"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En tröja som man kan tvätta är tvättbar.",
-    "explanationJa": "{洗|あら}えるセーターのことです。"
+    "correctIndex": 3,
+    "explanationSv": "Många ord blir också kortare: bio är ett kortord för biograf.",
+    "explanationJa": "「bio」は「biograf（{映画館|えいがかん}）」を{短|みじか}くした{短縮語|たんしゅくご}（kortord）です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Enligt Kenji gör en ändelse ett nytt ord.",
-    "correct": false,
-    "explanationSv": "Kenji förklarar att ett suffix gör ett nytt ord, men att en ändelse bara visar en annan form av samma ord, som i bilar och bilen.",
-    "explanationJa": "{新|あたら}しい{言葉|ことば}を{作|つく}るのは{接尾辞|せつびじ}で、{語尾|ごび}は{同|おな}じ{言葉|ことば}の{別|べつ}の{形|かたち}を{示|しめ}すだけです。"
+    "focus": "inference",
+    "statementSv": "Om man inte hittar en lång sammansättning i ordboken kan man slå upp förledet och efterledet.",
+    "correct": true,
+    "explanationSv": "Långa sammansättningar har ofta inget eget uppslagsord, och då får man slå upp delarna var för sig.",
+    "explanationJa": "{長|なが}い{複合語|ふくごうご}が{辞書|じしょ}にないときは、{部分|ぶぶん}を{別々|べつべつ}に{引|ひ}けばよいです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Grundformen av ”misslyckades” är ”misslyckas”.",
-    "correct": true,
-    "explanationSv": "– Om du ser ordet ”misslyckades” måste du slå upp ”misslyckas”, säger Kenji.",
-    "explanationJa": "{辞書|じしょ}では「misslyckas」を{引|ひ}きます。"
+    "focus": "usage",
+    "promptSv": "Vad gör prefixet o- i ordet ”ovanlig”?",
+    "options": [
+     "Det gör ordet kortare",
+     "Det ger ordet motsatt betydelse",
+     "Det gör ordet till ett nyord",
+     "Det gör ordet till ett verb"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Prefixet o- gör att ordet får motsatt betydelse: vanlig blir ovanlig.",
+    "explanationJa": "「o-」は{言葉|ことば}に{反対|はんたい}の{意味|いみ}を{与|あた}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur prefix och suffix kan hjälpa er att förstå nya ord.",
+  "scenarioSv": "Ni pratar om hur svenska ord är byggda och hur man använder en ordbok.",
   "discussionPoints": [
-   "Vilka svenska ord med o- eller miss- känner du till?",
-   "Vilket suffix tycker du är lättast att känna igen?",
-   "Hur gör du när du inte hittar ett böjt ord i ordboken?",
-   "Finns det något i japanskan som liknar svenska prefix och suffix?"
+   "Vilken ordbok eller app använder du när du läser svenska?",
+   "Vilka svenska kortord känner du till? Finns det liknande ord på japanska?",
+   "Har du sett en rolig särskrivning?",
+   "Vilka nyord har kommit till japanskan de senaste åren?"
   ]
  },
  "standard": 2
