@@ -45,7 +45,7 @@ reading = ('Hur ett universitet är byggt', [
  [ch('q1', 'detail', 'Vad har en fakultet, enligt texten?', ['Flera ämnen som hör ihop', 'Bara ett ämne', 'Bara kontor', 'Inga lärare'],
      'En fakultet har flera ämnen som hör ihop, till exempel medicin eller teknik.', '{学部|がくぶ}には、{関係|かんけい}のあるいくつかの{科目|かもく}があります。'),
   tf('q2', 'detail', 'Lärosäte är namnet på en högskola i Uppsala.', False,
-     'Lärosäte är alltså inte ett namn, utan ett ord for alla skolor av den sorten.'.replace(' for ', ' för '),
+     'Lärosäte är alltså inte ett namn, utan ett ord för alla skolor av den sorten.',
      '「lärosäte」は{学校|がっこう}の{名前|なまえ}ではなく、{大学|だいがく}などをまとめて{言|い}う{言葉|ことば}です。'),
   ch('q3', 'usage', 'Vem är chef för en institution?', ['En prefekt', 'En doktorand', 'En lektor', 'En student'],
      'Chef för en institution är en prefekt.', '{学科|がっか}（institution）の{長|ちょう}は「prefekt（{学科長|がっかちょう}）」です。'),
