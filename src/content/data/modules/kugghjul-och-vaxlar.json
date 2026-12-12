@@ -4,13 +4,13 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Kugghjul och växlar",
  "titleJa": "{歯車|はぐるま}とギア",
- "descriptionSv": "Hur kugghjul och växlar överför kraft i en bil, på en cykel och i en klocka, och hur man pratar om att byta växel när man tar körkort eller cyklar uppför en backe.",
- "descriptionJa": "{車|くるま}、{自転車|じてんしゃ}、{時計|とけい}の{中|なか}で{歯車|はぐるま}とギアがどのように{力|ちから}を{伝|つた}えるか、そして{運転免許|うんてんめんきょ}を{取|と}るときや{自転車|じてんしゃ}で{坂|さか}を{上|のぼ}るときに、ギアを{変|か}えることについてどう{話|はな}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur kugghjul för en rörelse vidare, varför hjul av olika storlek snurrar olika fort och hur växlar används på en cykel och i en bil.",
+ "descriptionJa": "{歯車|はぐるま}がどのように{動|うご}きを{伝|つた}えるか、{大|おお}きさの{違|ちが}う{歯車|はぐるま}がなぜ{違|ちが}う{速|はや}さで{回|まわ}るか、そして{自転車|じてんしゃ}や{車|くるま}でギアがどのように{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T01",
  "tags": [
   "teknik",
   "maskiner",
-  "fordon"
+  "fysik"
  ],
  "level": "B1",
  "prerequisites": [],
@@ -59,95 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Körlektion med manuell växellåda",
+  "titleSv": "Hur kugghjul arbetar",
   "paragraphs": [
-   "Kenji har bott i Sverige i två år och tar nu lektioner för att få körkort. Hans lärare heter Ingrid. Bilen på körskolan har manuell växellåda, men flera av Kenjis vänner har tagit körkort i en automatväxlad bil.",
-   "– Först ska du förstå hur bilen fungerar, säger Ingrid. Motorn driver hjulen, och mellan motorn och hjulen sitter växellådan. Inne i den finns kugghjul i olika storlekar. Kuggarna på ett hjul passar in mellan kuggarna på nästa, så när ett hjul snurrar, snurrar nästa också.",
-   "– När du kör långsamt använder du en låg växel, fortsätter hon. Då är utväxlingen låg, och hjulen får mycket vridmoment. När farten ökar, byter du till en högre växel. Annars blir motorns varvtal för högt och motorn låter illa.",
-   "Kenji trampar ner kopplingen och växlar från ettan till tvåan. Det skrapar lite. – Ta det lugnt, säger Ingrid. Släpp kopplingen långsamt. Hon berättar också att det sitter en kuggstång mellan ratten och framhjulen. När man vrider på ratten, snurrar man ett litet kugghjul som flyttar stången och hjulen åt sidan.",
-   "Efter lektionen tänker Kenji på sin farfars gamla klocka hemma i Japan. När han var liten öppnade de den tillsammans och såg urverket med alla små kugghjul. – En bil är egentligen en stor maskin av samma sort, säger han och skrattar."
+   "En maskin är en sak med delar som rör sig och gör ett arbete åt oss. I många maskiner finns kugghjul. Ett kugghjul är ett hjul med små delar runt kanten. Varje sådan del kallas en kugge. När två kugghjul sitter mot varandra går kuggarna in i varandra. Om man snurrar det ena hjulet, driver det det andra.",
+   "Två kugghjul som sitter ihop snurrar åt olika håll. Om de är olika stora snurrar de också olika fort. Om ett stort hjul med 30 kuggar driver ett litet med 10 kuggar, snurrar det lilla hjulet runt tre gånger medan det stora snurrar en gång. Förhållandet mellan hjulen kallas utväxling.",
+   "På en cykel väljer man växel. Med en låg växel är det lätt att cykla uppför. Med en hög växel går det fort på plan väg. I en bil sitter kugghjulen i en växellåda. I en bil med manuell växellåda byter man växel själv med handen.",
+   "En kuggstång är en rak stång med kuggar. När ett litet kugghjul snurrar mot kuggstången, flyttas stången åt sidan. Så fungerar det i många bilar: när man svänger, flyttar kuggstången framhjulen åt höger eller vänster.",
+   "Mycket små kugghjul finns i ett urverk. Ett urverk är delarna inne i en klocka som får visarna att gå runt. Man säger också att något går som ett urverk när det fungerar utan problem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken sorts växellåda har bilen på körskolan?",
+    "promptSv": "Vad kallas de små delarna runt kanten på ett kugghjul?",
     "options": [
-     "En automatväxlad växellåda",
-     "En manuell växellåda",
-     "Ingen växellåda",
-     "En elektrisk växellåda"
+     "Växlar",
+     "Kuggar",
+     "Visare",
+     "Stänger"
     ],
     "correctIndex": 1,
-    "explanationSv": "Bilen på körskolan har manuell växellåda.",
-    "explanationJa": "マニュアルのギアボックスです。"
+    "explanationSv": "Varje sådan del kallas en kugge.",
+    "explanationJa": "{歯車|はぐるま}のふちにある{小|ちい}さな{部分|ぶぶん}を「kugge（{歯|は}）」と{呼|よ}びます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad sitter mellan motorn och hjulen?",
-    "options": [
-     "Ratten",
-     "Kuggstången",
-     "Växellådan",
-     "Kopplingen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Motorn driver hjulen, och mellan motorn och hjulen sitter växellådan.",
-    "explanationJa": "エンジンと{車輪|しゃりん}のあいだにはギアボックスがあります。"
+    "statementSv": "Två kugghjul som sitter ihop snurrar åt samma håll.",
+    "correct": false,
+    "explanationSv": "Två kugghjul som sitter ihop snurrar åt olika håll.",
+    "explanationJa": "かみ{合|あ}っている{二|ふた}つの{歯車|はぐるま}は、{反対|はんたい}の{方向|ほうこう}に{回|まわ}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ska Kenji byta till en högre växel när farten ökar?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vägen går uppför. Välj en låg …”",
     "options": [
-     "Annars går kopplingen sönder",
-     "Annars kan han inte svänga",
-     "Annars blir det för tungt att trampa",
-     "Annars blir motorns varvtal för högt"
+     "kuggstång",
+     "växel",
+     "maskin",
+     "urverk"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Annars blir motorns varvtal för högt och motorn låter illa.",
-    "explanationJa": "そうしないとエンジンの{回転数|かいてんすう}が{高|たか}くなりすぎるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Med en låg växel är det lätt att cykla uppför.",
+    "explanationJa": "{低|ひく}いギア（växel）なら、{上|のぼ}り{坂|ざか}でも{楽|らく}にこげます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji trampar ner kopplingen när han byter växel.",
+    "focus": "inference",
+    "statementSv": "Om ett hjul med 20 kuggar driver ett hjul med 10 kuggar, snurrar det lilla hjulet runt två gånger medan det stora snurrar en gång.",
     "correct": true,
-    "explanationSv": "Kenji trampar ner kopplingen och växlar från ettan till tvåan.",
-    "explanationJa": "ケンジはクラッチを{踏|ふ}んでギアを{変|か}えます。"
+    "explanationSv": "Om ett stort hjul med 30 kuggar driver ett litet med 10 kuggar, snurrar det lilla hjulet runt tre gånger medan det stora snurrar en gång.",
+    "explanationJa": "{歯|は}の{数|かず}の{比|ひ}で{決|き}まります。20{対|たい}10なら、{小|ちい}さい{歯車|はぐるま}は{二回転|にかいてん}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji har aldrig sett hur det ser ut inne i en klocka.",
-    "correct": false,
-    "explanationSv": "När han var liten öppnade de den tillsammans och såg urverket med alla små kugghjul.",
-    "explanationJa": "{子|こ}どものころ、{祖父|そふ}と{一緒|いっしょ}に{時計|とけい}を{開|あ}けて、{中|なか}の{機械|きかい}を{見|み}たことがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kugghjul i olika storlekar överför kraft: ett litet kugghjul som drivs av ett större snurrar fler varv, och en låg växel ger mer kraft men lägre fart. I en manuell växellåda byter föraren växel med hjälp av kopplingen.",
-    "source": "Nationalencyklopedin, uppslagen ”kugghjul” och ”växellåda”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Vad gör en kuggstång med rörelsen från ett kugghjul?",
+    "options": [
+     "Gör den snabbare runt",
+     "Stoppar den helt",
+     "Byter växel automatiskt",
+     "Gör om den till en rörelse åt sidan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När ett litet kugghjul snurrar mot kuggstången, flyttas stången åt sidan.",
+    "explanationJa": "{歯車|はぐるま}がラックに{当|あ}たって{回|まわ}ると、{棒|ぼう}が{横|よこ}に{動|うご}きます。{回|まわ}る{動|うご}きがまっすぐな{動|うご}きに{変|か}わるのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilar, cyklar och andra maskiner med kugghjul och växlar.",
+  "scenarioSv": "Ni pratar om maskiner med kugghjul som ni använder i vardagen.",
   "discussionPoints": [
-   "Har du kört bil med manuell växellåda eller automatväxlad bil? Vad är lättast?",
-   "Hur många växlar har din cykel, och när brukar du växla?",
-   "Vilka maskiner med kugghjul har du hemma?",
-   "Har du någon gång öppnat en klocka eller en annan maskin för att se hur den fungerar?"
+   "Var i ditt hem eller på din cykel finns det kugghjul?",
+   "Kör du helst bil med manuell eller automatisk växellåda? Varför?",
+   "Vilken växel använder du när du cyklar uppför, och varför?",
+   "Vad betyder det att något går som ett urverk? Ge ett exempel från ditt liv."
   ]
  },
  "standard": 2
