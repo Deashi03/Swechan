@@ -1,17 +1,17 @@
 {
  "id": "m.termer-och-koefficienter",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-12",
  "titleSv": "Termer och koefficienter",
  "titleJa": "{項|こう}と{係数|けいすう}",
- "descriptionSv": "Lär dig att dela upp ett uttryck i termer, att hitta koefficienter och förtecken och att känna igen termer av samma slag, med en beställning på ett kafé som exempel.",
- "descriptionJa": "{式|しき}を{項|こう}に{分|わ}け、{係数|けいすう}や{符号|ふごう}を{見|み}つけ、{同類項|どうるいこう}を{見分|みわ}ける{方法|ほうほう}を、カフェの{注文|ちゅうもん}を{例|れい}に{学|まな}びます。",
+ "descriptionSv": "Lär dig skriva en kostnad med en bokstav, beskriva delarna i ett sådant uttryck och räkna ut värdet när du vet vad bokstaven står för.",
+ "descriptionJa": "{費用|ひよう}を{文字|もじ}を{使|つか}って{表|あらわ}し、その{式|しき}の{各部分|かくぶぶん}を{説明|せつめい}して、{文字|もじ}が{表|あらわ}す{数|かず}がわかれば{値|あたい}を{計算|けいさん}できるようになります。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
   "algebra"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.variabler-och-konstanter"
  ],
@@ -60,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Beställningen på kaféet",
+  "titleSv": "Termer och koefficienter",
   "paragraphs": [
-   "Ali arbetar på ett kafé och ska räkna ut vad en beställning kostar. En kund köper tre bullar som kostar x kronor styck och två koppar kaffe som kostar y kronor styck. Hela beställningen kan skrivas som 3x + 2y. Uttrycket består av två termer, och styckpriserna är x och y.",
-   "I termen 3x är talet 3 en koefficient. Det visar hur många bullar kunden köper. På samma sätt är 2 koefficienten i termen 2y. Båda termerna är variabeltermer, eftersom en variabel ingår i dem.",
-   "Kunden har också en rabatt på 15 kronor. Då blir uttrycket 3x + 2y − 15. Talet 15 bildar en konstantterm, eftersom det inte finns någon bokstav i termen. Förtecknet framför 15 är minus, så termen är −15.",
-   "Sedan vill kunden ha en bulle till. Uttrycket blir 3x + 2y − 15 + x. I termen x ser man ingen koefficient, men koefficienten 1 är underförstådd. Termerna 3x och x är termer av samma slag, eftersom de har samma variabel.",
-   "Ali tycker att det är bra att dela upp ett uttryck i termer. Då kan man sortera dem och skilja på variabeltermer och konstanttermer. En bulle kostar 25 kronor och en kopp kaffe 30 kronor. Summan blir sammanlagt 4 · 25 + 2 · 30 − 15 = 145 kronor."
+   "Ett gym har en fast avgift på 200 kronor i månaden. Dessutom kostar varje besök 30 kronor. Hur mycket man betalar varierar, eftersom det beror på hur många gånger man går dit. Antalet besök kan vi kalla x. Då är x en variabel, alltså en bokstav som står för ett tal som kan ändras.",
+   "Priset för en månad kan man skriva som ett algebraiskt uttryck: 200 + 30x. Uttrycket har två termer, 200 och 30x. Termerna skiljs åt av plus eller minus. Talet 30 framför x kallas koefficient. Det visar vad man ska ta x gånger.",
+   "Om man går dit 5 gånger, kan man sätta in x = 5 i uttrycket: 200 + 30 · 5 = 350. Det kostar alltså 350 kronor den månaden. Termen 200 är samma varje månad, men termen 30x är rörlig.",
+   "När man skriver 30x, utelämnar man tecknet för gånger. 30x betyder alltså 30 · x. Om det inte står något tal framför bokstaven, som i x + 4, är koefficienten 1. Man utelämnar ettan.",
+   "Gymmet frågade sina 200 medlemmar hur ofta de tränar. 50 av dem tränar varje vecka. Den relativa frekvensen är då 50/200, alltså 25 procent. Med relativ frekvens kan man jämföra grupper som är olika stora."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är koefficienten i termen 2y?",
+    "promptSv": "Vad är koefficienten i termen 30x?",
     "options": [
-     "2",
-     "y",
-     "3",
-     "15"
+     "x",
+     "30",
+     "200",
+     "1"
     ],
-    "correctIndex": 0,
-    "explanationSv": "På samma sätt är 2 koefficienten i termen 2y.",
-    "explanationJa": "2yの{係数|けいすう}は2です。"
+    "correctIndex": 1,
+    "explanationSv": "Talet 30 framför x kallas koefficient.",
+    "explanationJa": "xの{前|まえ}の30が{係数|けいすう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför är 15 en konstantterm?",
+    "focus": "inference",
+    "promptSv": "Hur mycket kostar gymmet en månad när man går dit 10 gånger?",
     "options": [
-     "Den har förtecknet plus",
-     "Den är en variabel",
-     "Den står först i uttrycket",
-     "Det finns ingen bokstav i den"
+     "300 kronor",
+     "230 kronor",
+     "500 kronor",
+     "2 000 kronor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Talet 15 bildar en konstantterm, eftersom det inte finns någon bokstav i termen.",
-    "explanationJa": "{文字|もじ}を{含|ふく}まないからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilken koefficient är underförstådd i termen x?",
-    "options": [
-     "1",
-     "0",
-     "3",
-     "15"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I termen x ser man ingen koefficient, men koefficienten 1 är underförstådd.",
-    "explanationJa": "xの{係数|けいすう}は1で、{書|か}かれていません。"
+    "correctIndex": 2,
+    "explanationSv": "Om man går dit 5 gånger, kan man sätta in x = 5 i uttrycket: 200 + 30 · 5 = 350.",
+    "explanationJa": "x = 10を{代入|だいにゅう}すると、200 + 30 · 10 = 500で、500クローナです。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Termen 200 ändras varje månad.",
+    "correct": false,
+    "explanationSv": "Termen 200 är samma varje månad, men termen 30x är rörlig.",
+    "explanationJa": "200の{項|こう}は{毎月同|まいつきおな}じで、{変|か}わるのは30xの{項|こう}です。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "statementSv": "Termerna 3x och 2y är termer av samma slag.",
-    "correct": false,
-    "explanationSv": "Termerna 3x och 2y har olika variabler. Termer av samma slag har samma variabel, som 3x och x.",
-    "explanationJa": "3xと2yは{変数|へんすう}が{違|ちが}うので{同類項|どうるいこう}ではありません。{同類項|どうるいこう}は、3xとxのように{同|おな}じ{変数|へんすう}をもつ{項|こう}です。"
+    "promptSv": "Vilket uttryck passar? ”I 4y + 1 kan man … y = 2 och få 9.”",
+    "options": [
+     "utelämna",
+     "variera",
+     "skilja",
+     "sätta in"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om man går dit 5 gånger, kan man sätta in x = 5 i uttrycket: 200 + 30 · 5 = 350.",
+    "explanationJa": "{文字|もじ}の{代|か}わりに{数|かず}を{入|い}れることを「sätta in（{代入|だいにゅう}する）」と{言|い}います。4 · 2 + 1 = 9です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Med rabatten kostade beställningen mindre än 150 kronor.",
+    "statementSv": "I uttrycket y + 7 är koefficienten framför y lika med 1.",
     "correct": true,
-    "explanationSv": "Summan blir sammanlagt 4 · 25 + 2 · 30 − 15 = 145 kronor.",
-    "explanationJa": "{合計|ごうけい}は145クローナです。"
+    "explanationSv": "Om det inte står något tal framför bokstaven, som i x + 4, är koefficienten 1.",
+    "explanationJa": "{文字|もじ}の{前|まえ}に{数|かず}がなければ、{係数|けいすう}は1です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att räkna ut priser och om matematiska ord på svenska och japanska.",
+  "scenarioSv": "Ni pratar om kostnader som är fasta och kostnader som ändras, och om hur man kan skriva dem med bokstäver.",
   "discussionPoints": [
-   "Hur räknar du ut vad du ska betala när du handlar?",
-   "Är det lätt att skilja på variabeltermer och konstanttermer?",
-   "Vilka matematiska ord är svårast på svenska?",
-   "Vad heter koefficient och term på japanska?"
+   "Vilka fasta avgifter betalar du varje månad?",
+   "Vad har du som har ett rörligt pris, till exempel el eller resor?",
+   "Kan du skriva ett algebraiskt uttryck för något du betalar, till exempel kaffe eller bussresor?",
+   "Varför kan det vara bra att räkna med bokstäver i stället för med tal?"
   ]
  },
  "standard": 2
