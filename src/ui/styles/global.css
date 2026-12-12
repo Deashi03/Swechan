@@ -463,3 +463,17 @@ input[type='range'].slider::-moz-range-thumb { width: 26px; height: 26px; border
 .hit-row { display: flex; align-items: center; gap: var(--sp-2); }
 .hit-row > .list-item { flex: 1; min-width: 0; }
 .recent-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+/* 1.5 (Q7): own progress per area. */
+.count-line { display: flex; flex-direction: column; gap: 4px; margin-top: 2px; }
+.count-line .xsmall { display: inline-flex; align-items: center; gap: 3px; }
+.count-bar { display: block; height: 4px; width: 100%; max-width: 160px; border-radius: var(--r-pill); background: var(--c-surface-2); overflow: hidden; }
+.count-bar > span { display: block; height: 100%; background: var(--c-success); border-radius: inherit; }
+/* 1.5 (Q6): Min kö. */
+.queue-list { list-style: none; margin: 0; }
+.queue-row { display: flex; align-items: center; gap: 4px; }
+.queue-row > .list-item { flex: 1; min-width: 0; }
+.queue-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--c-primary-tint); color: var(--c-primary-strong); font-weight: 800; font-size: var(--fs-xs); }
+.queue-actions { display: flex; flex: none; }
+.queue-actions .icon-btn { width: 36px; height: 36px; min-width: 36px; }
+.queue-actions .icon-btn:disabled { opacity: 0.3; }
+.rot-up, .rot-down { display: inline-flex; } .rot-up { transform: rotate(-90deg); } .rot-down { transform: rotate(90deg); }

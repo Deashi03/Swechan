@@ -23,6 +23,8 @@ import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { PageHeader } from '../components/PageHeader';
+import { toast } from '../components/Toast';
+import { addToModuleQueue, getModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
 
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
   { id: 'learn', sv: 'Lär dig orden', ja: '{言葉|ことば}を{覚|おぼ}える', tint: 'tint-module', desc: 'Interaktiva övningar' },
@@ -58,6 +60,15 @@ export function ModuleCard({ m, progress }: { m: Module; progress?: ModuleProgre
   );
 }
 
+/** 1.5 (Q6): put the module in "Min kö" (Kurser), so that it is recommended next. */
+function QueueButton({ id }: { id: string }) {
+  const queued = useLiveQuery(async () => (await getModuleQueue()).includes(id), [id]);
+  if (queued === undefined) return null;
+  return queued
+    ? <button className="btn secondary small" style={{ marginTop: 10 }} onClick={() => void removeFromModuleQueue(id)}><Icon name="check" size={16} /> I min kö</button>
+    : <button className="btn secondary small" style={{ marginTop: 10 }} onClick={async () => { await addToModuleQueue(id); toast('Lagd i din kö under Kurser'); }}><Icon name="queue" size={16} /> Lägg i min kö</button>;
+}
+
 export function ModuleOverview({ id }: { id: string }) {
   const repo = getContent();
   const m = repo.getModule(id);
@@ -83,6 +94,7 @@ export function ModuleOverview({ id }: { id: string }) {
           {isModuleOffline(m.id) && <span className="badge" title="Lektionen är sparad på enheten och fungerar utan internet">Sparad offline</span>}
           {m.tags.map((t) => <span key={t} className="badge">#{t}</span>)}
         </div>
+        {progress?.status !== 'completed' && <QueueButton id={m.id} />}
       </header>
       {missingPrereq.length > 0 && (
         <div className="card tint-warning small stack-sm">

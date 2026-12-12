@@ -5,6 +5,7 @@
  * done (S1); the module counts as completed (and counts for the day) when
  * steps 1 and 2 are done. The conversation is optional (product owner, 10 December).
  */
+import { openModuleQueue } from './moduleQueue';
 import { excludedSet } from '../learning/excluded';
 import { getContent } from '../content/repository';
 import type { ModuleMeta as Module } from '../content/schema';
@@ -117,6 +118,9 @@ export async function recommendedModule(): Promise<Module | undefined> {
   const progress = await getDb().moduleProgress.toArray();
   const inProgress = progress.filter((p) => p.status === 'in_progress').sort((a, b) => b.startedAt - a.startedAt);
   for (const p of inProgress) { const m = repo.getModule(p.moduleId); if (m) return m; }
+  // 1.5 (Q6): the learner's own queue comes before the automatic choice.
+  const queued = await openModuleQueue((id) => !!repo.getModule(id));
+  if (queued.length) return repo.getModule(queued[0]!);
   const done = new Set(progress.filter((p) => p.status === 'completed').map((p) => p.moduleId));
   const open = repo.modules.filter((m) => !done.has(m.id));
   const ready = open.filter((m) => m.prerequisites.every((id) => done.has(id) || !repo.getModule(id)));

@@ -14,6 +14,7 @@ import { ProgressBar } from '../components/Progress';
 import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Icon } from '../components/Icon';
+import { Avatar } from '../avatar/Avatar';
 
 const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
@@ -45,7 +46,13 @@ export function ReviewHub() {
       <h1>Repetition</h1>
       <section className="card tint-review stack-sm">
         <strong>Dagens repetition</strong>
-        {day.noReviewMaterial ? <p className="small muted" style={{ margin: 0 }}>Inga tidigare inlärda ord ännu. Gör en modul först – orden kommer hit från och med i morgon.</p> : (
+        {day.noReviewMaterial ? (
+          <div className="empty-state" style={{ padding: 0 }}>
+            <Avatar name="urara-tanker" size={96} label="Urara tänker" />
+            <p className="small muted" style={{ margin: 0 }}>Inga ord att repetera ännu. Orden från dagens modul kommer hit i morgon.</p>
+            <button className="btn secondary small" onClick={() => navigate({ name: 'home' })}>Till dagens modul</button>
+          </div>
+        ) : (
           <>
             <div className="small">{day.reviewIndex}/{day.reviewTarget} uppgifter</div>
             <ProgressBar value={day.reviewIndex} max={day.reviewTarget} label="Dagens repetition" />
