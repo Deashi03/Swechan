@@ -7,6 +7,8 @@ fix('s.tappa-motivationen.1', examples=[{'sv': 'Han tappade motivationen i novem
 fix('s.prokrastinera.1', usageNote={
  'sv': 'Prokrastinera beskriver vad man gör, inte vilken sorts person man är. Ett vardagligare sätt att säga det är skjuta upp.',
  'ja': 'prokrastinera は、どんな{人|ひと}かではなく、{何|なに}をするかを{表|あらわ}します。もっと{日常的|にちじょうてき}な{言|い}い{方|かた}は skjuta upp です。'})
+# odisciplinerad är okänt på vägen: länkas i stället för att nämnas (K5)
+fix('s.prokrastinera.1', synonyms=[{'senseId': 's.odisciplinerad.1', 'relation': 'related'}])
 fix('s.dyslexi.1', explanation={
  'sv': 'Den som har dyslexi har svårt att koppla ihop bokstäver och ljud. Därför går det långsamt att läsa, och det blir lätt fel när man skriver. Dyslexi betyder inte att man har svårt att tänka. Med hjälp av ljudböcker och en dator som läser texten högt kan man studera som alla andra.',
  'ja': 'ディスレクシアがある{人|ひと}は、{文字|もじ}と{音|おと}を{結|むす}びつけることが{苦手|にがて}です。そのため、{読|よ}むのに{時間|じかん}がかかり、{書|か}くときに{間違|まちが}えやすくなります。ディスレクシアは、{考|かんが}える{力|ちから}が{弱|よわ}いということではありません。オーディオブックや、{文章|ぶんしょう}を{読|よ}み{上|あ}げるコンピューターを{使|つか}えば、ほかの{人|ひと}と{同|おな}じように{勉強|べんきょう}できます。'})

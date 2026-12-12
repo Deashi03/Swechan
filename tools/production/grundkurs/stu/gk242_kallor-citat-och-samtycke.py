@@ -3,6 +3,8 @@ from gk import *
 fix('s.trovärdig.1', usageNote={
  'sv': 'Trovärdig handlar om att man kan tro på det som sägs. En överdriven recension, eller en som ett företag har betalat för, är ofta mindre trovärdig. En recension från någon som verkligen har köpt varan är ofta mer trovärdig.',
  'ja': '「trovärdig」は、{言|い}われていることを{信|しん}じられるかどうかです。{大|おお}げさなレビューや、{会社|かいしゃ}がお{金|かね}を{払|はら}って{書|か}かせたレビューは、あまり{信用|しんよう}できないことが{多|おお}いです。{実際|じっさい}に{商品|しょうひん}を{買|か}った{人|ひと}のレビューは{信用|しんよう}しやすいことが{多|おお}いです。'})
+# sponsrad och verifierad är okända på vägen: länkas i stället för att nämnas (K5)
+fix('s.trovärdig.1', synonyms=[{'senseId': 's.seriös.1', 'relation': 'near'}, {'senseId': 's.sponsrad.1', 'relation': 'related'}, {'senseId': 's.verifierad.1', 'relation': 'related'}])
 fix('s.fotnot.1', explanation={
  'sv': 'En fotnot används för att visa källor eller för extra förklaringar som inte passar i texten. I texten står en liten siffra högt upp, och samma siffra finns längst ner på sidan. Fotnoter är vanliga i historia och i texter om lagar.',
  'ja': '{脚注|きゃくちゅう}は、{出典|しゅってん}の{表示|ひょうじ}や、{本文|ほんぶん}に{入|い}れにくい{補足|ほそく}の{説明|せつめい}に{使|つか}います。{本文|ほんぶん}に{小|ちい}さな{数字|すうじ}を{上|うえ}のほうに{書|か}き、{同|おな}じ{数字|すうじ}をページのいちばん{下|した}に{書|か}きます。{歴史|れきし}や{法律|ほうりつ}についての{文章|ぶんしょう}でよく{使|つか}われます。'})

@@ -9,6 +9,8 @@ fix('s.pugga.1', examples=[
 fix('s.grundlig.1', usageNote={
  'sv': 'Grundlig handlar om att göra något helt, utan att hoppa över något, och noggrannhet är att göra det rätt. Den som dubbelkollar vill vara säker. Att vara grundlig är positivt, men den som bryr sig om för små saker är inte grundlig utan för noggrann.',
  'ja': 'grundlig は、{何|なに}も{飛|と}ばさずに{全部|ぜんぶ}することで、noggrannhet は{正|ただ}しくすることです。dubbelkolla する{人|ひと}は{確|たし}かめたいのです。grundlig はよい{意味|いみ}ですが、{細|こま}かすぎることを{気|き}にする{人|ひと}は grundlig ではなく、{細|こま}かすぎるのです。'})
+# förväxlingsorden petig och perfektionist är okända på vägen: de nämns inte i texten utan länkas (K5)
+fix('s.grundlig.1', synonyms=[{'senseId': 's.petig.1', 'relation': 'near'}, {'senseId': 's.perfektionist.1', 'relation': 'related'}])
 fix('s.utan-och-innan.1', explanation={
  'sv': 'Att kunna något utan och innan betyder att man kan det helt, ända ner till de minsta delarna. Man kan till exempel kunna en sång, en stad eller ett spel utan och innan. Uttrycket används nästan alltid med verben kunna eller känna.',
  'ja': '「kunna 〜 utan och innan」は、{何|なに}かをいちばん{細|こま}かいところまで、{完全|かんぜん}に{知|し}っているという{意味|いみ}です。たとえば{歌|うた}・{町|まち}・ゲームなどを「utan och innan」{知|し}っています。ほとんどいつも{動詞|どうし}「kunna（できる）」か「känna（{知|し}っている）」といっしょに{使|つか}います。'})
