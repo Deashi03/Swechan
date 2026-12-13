@@ -1,0 +1,148 @@
+{
+ "id": "m.problem-i-videomotet",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Problem i videomötet",
+ "titleJa": "ビデオ{会議|かいぎ}のトラブル",
+ "descriptionSv": "Lär dig säga till när ljud eller bild inte fungerar i ett videomöte, och be andra göra något åt det.",
+ "descriptionJa": "ビデオ{会議|かいぎ}で{音|おと}や{画像|がぞう}がうまくいかないときにそれを{伝|つた}え、{相手|あいて}に{対処|たいしょ}を{頼|たの}めるようになります。",
+ "categoryId": "R02-A05-T06",
+ "tags": [
+  "samtal",
+  "teknik",
+  "arbete"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.ringa-och-svara-i-telefon"
+ ],
+ "related": [],
+ "recommendedOrder": 1100.143,
+ "words": [
+  {
+   "senseId": "s.videomöte.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kamera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mikrofon.1",
+   "active": true
+  },
+  {
+   "senseId": "s.headset.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hör-du-mig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stänga-av-mikrofonen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bakgrundsljud.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pixlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skärm.2",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett möte hemifrån",
+  "paragraphs": [
+   "På fredagar jobbar Yuki hemma. Klockan nio har hon ett videomöte med sin grupp. Hon sätter sig vid köksbordet, startar datorn och ser sina kollegor på skärmen. Men de kan inte se henne.",
+   "– Yuki, kan du sätta på kameran? säger Daniel. Yuki trycker på en knapp, och nu syns hon. – Hör du mig, Daniel? frågar hon. – Ja, men det ekar när du pratar, svarar han. Yuki hämtar sitt headset. Datorns egen mikrofon är inte så bra.",
+   "Nu är ljudet bättre. Daniel börjar visa en plan för nästa månad. Men hans bild blir pixlig, och det är svårt att höra vad han säger. – Din uppkoppling är dålig, säger Yuki. Kan du stänga av kameran? Då blir ljudet bättre.",
+   "Mitt i mötet börjar grannen borra i väggen. Det blir mycket bakgrundsljud i Yukis kök. Hon stänger av mikrofonen och skriver i chatten: ”Förlåt, min granne borrar. Jag lyssnar, men jag säger inget just nu.”",
+   "Efter mötet dricker Yuki en kopp te. Hon tänker att det är skönt att jobba hemma, men på måndag ser hon fram emot att träffa alla på kontoret igen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var sitter Yuki under mötet?",
+    "options": [
+     "På kontoret",
+     "I soffan",
+     "På ett kafé",
+     "Vid köksbordet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Hon sätter sig vid köksbordet, startar datorn och ser sina kollegor på skärmen.",
+    "explanationJa": "ユキは{台所|だいどころ}のテーブルに{座|すわ}っています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Varför hämtar Yuki sitt headset?",
+    "options": [
+     "Hennes kamera fungerar inte",
+     "Daniel ber henne om det",
+     "Det ekar när hon pratar",
+     "Hon vill lyssna på musik"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Ja, men det ekar när du pratar, svarar han.",
+    "explanationJa": "ユキが{話|はな}すとエコーがかかるからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "När Daniels bild är pixlig kan man se honom mycket bra.",
+    "correct": false,
+    "explanationSv": "Men hans bild blir pixlig, och det är svårt att höra vad han säger.",
+    "explanationJa": "「pixlig」は{画像|がぞう}が{粗|あら}くて、はっきり{見|み}えないことです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför stänger Yuki av mikrofonen?",
+    "options": [
+     "Hon vill inte prata med Daniel",
+     "Mötet är slut",
+     "De andra ska inte höra ljudet från grannen",
+     "Hennes headset är trasigt"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det blir mycket bakgrundsljud i Yukis kök.",
+    "explanationJa": "{隣|となり}の{人|ひと}がドリルを{使|つか}っていて{周|まわ}りの{音|おと}がうるさいので、ほかの{人|ひと}に{聞|き}こえないようにしました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Yuki vill jobba hemma varje dag.",
+    "correct": false,
+    "explanationSv": "Hon tänker att det är skönt att jobba hemma, men på måndag ser hon fram emot att träffa alla på kontoret igen.",
+    "explanationJa": "ユキは{在宅|ざいたく}{勤務|きんむ}もいいと{思|おも}っていますが、{月曜日|げつようび}にみんなに{会|あ}うのを{楽|たの}しみにしています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du har ett videomöte eller ett videosamtal med vänner, och tekniken krånglar.",
+  "discussionPoints": [
+   "Vad säger du när de andra inte hör dig?",
+   "Vad gör du när det är mycket bakgrundsljud där du sitter?",
+   "Tycker du om att ha kameran på i ett möte? Varför eller varför inte?",
+   "Vad är bättre: att jobba hemma eller på ett kontor?"
+  ]
+ },
+ "standard": 2
+}
