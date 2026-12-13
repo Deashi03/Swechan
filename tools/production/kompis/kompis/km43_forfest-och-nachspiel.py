@@ -1,0 +1,77 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+
+# knytkalas (moved): rewritten so that it passes the vocabulary check of this module
+set_sense('s.knytkalas.1', explanation={'sv': 'Ett knytkalas är en fest där varje gäst tar med sig en maträtt, så att värden inte behöver laga all mat själv. Knytkalas är vanligt bland vänner, kollegor och i föreningar, och det är ett billigt och mysigt sätt att träffas.',
+  'ja': '「knytkalas」は、{招|まね}く{人|ひと}が{料理|りょうり}を{全部|ぜんぶ}{作|つく}らなくてすむように、お{客|きゃく}が{一品|いっぴん}ずつ{料理|りょうり}を{持|も}ってくるパーティーです。{友達|ともだち}・{同僚|どうりょう}・サークルの{間|あいだ}でよく{行|おこな}われ、{安|やす}くて{楽|たの}しく{集|あつ}まれる{方法|ほうほう}です。'})
+
+E = [
+n('efterfest', 'en efterfesten efterfester efterfesterna', 'B1',
+  s('{二次会|にじかい}、アフターパーティー', 'En fest som börjar när en annan fest är slut eller när krogen har stängt.',
+    'ほかのパーティーが{終|お}わったあとや、バーが{閉|し}まったあとに{始|はじ}まるパーティー。',
+    'Efter bröllopet var det efterfest i hotellets bar.', '{結婚式|けっこんしき}のあと、ホテルのバーで{二次会|にじかい}がありました。',
+    tags=['fritid'],
+    expl=('En förfest är före den stora festen, en efterfest är efter. Efterfest kan man säga om alla sorters fester, också på ett jobb eller efter ett bröllop.',
+          '「förfest」は{本番|ほんばん}のパーティーの{前|まえ}、「efterfest」はそのあとです。「efterfest」は{職場|しょくば}や{結婚式|けっこんしき}のあとなど、どんなパーティーにも{使|つか}えます。')),
+  inv='SO'),
+n('nachspiel', 'ett nachspielet nachspiel nachspielen', 'B2',
+  s('（{夜遅|よるおそ}くの）{二次会|にじかい}', 'En fest hemma hos någon sent på natten, när krogen har stängt.',
+    'バーが{閉|し}まったあと、{夜遅|よるおそ}くに{誰|だれ}かの{家|いえ}で{開|ひら}くパーティー。',
+    'Krogen stängde klockan tre, så vi hade nachspiel hos Ali.', 'バーが3{時|じ}に{閉|し}まったので、アリの{家|いえ}で{二次会|にじかい}をしました。',
+    reg='informal', lab='vardagligt', coll=['ha nachspiel', 'nachspiel hos någon', 'gå på nachspiel'], syn=[('s.efterfest.1', 'near')], tags=['fritid'],
+    expl=('Nachspiel är ett ord från Tyskland och betyder ungefär efterspel. Det är nästan samma sak som en efterfest, men ordet låter mer som studenter och unga: det är sent, man är hemma hos någon och grannarna vill sova.',
+          '「nachspiel」はドイツから{来|き}た{言葉|ことば}で、「あとの{遊|あそ}び」というような{意味|いみ}です。「efterfest」とほとんど{同|おな}じですが、{学生|がくせい}や{若者|わかもの}の{言葉|ことば}という{感|かん}じが{強|つよ}く、{夜遅|よるおそ}く、{誰|だれ}かの{家|いえ}で、{近所|きんじょ}の{人|ひと}は{寝|ね}たい{時間|じかん}、というイメージです。'),
+    note=('Säg inte nachspiel om en fin middag; det låter som en sen och lite stökig fest.', 'フォーマルな{夕食会|ゆうしょくかい}には{使|つか}いません。{夜遅|よるおそ}くの、ちょっと{騒|さわ}がしいパーティーという{感|かん}じがします。'),
+    ex2=('Det blev inget nachspiel, alla var för trötta.', 'みんな{疲|つか}れすぎていて、{二次会|にじかい}はありませんでした。')),
+  inv='SO'),
+n('vickning', 'en vickningen vickningar vickningarna', 'B2',
+  s('（パーティーの）{夜食|やしょく}', 'Enkel, varm mat som man får sent på en fest, ofta runt midnatt.',
+    'パーティーの{夜遅|よるおそ}く、たいてい{夜中|よなか}の12{時|じ}ごろに{出|で}る、{簡単|かんたん}な{温|あたた}かい{食事|しょくじ}。',
+    'Vid midnatt bjöd de på vickning: korv och bröd.', '{夜中|よなか}の12{時|じ}に、ソーセージとパンの{夜食|やしょく}が{出|で}ました。',
+    coll=['servera vickning', 'bjuda på vickning', 'fixa vickning'], tags=['mat', 'fritid'],
+    expl=('Vickning är den sista maten på en lång fest, till exempel ett bröllop eller en sittning. Det är ofta varmt och salt: korv, soppa eller toast. Ett mellanmål kan man äta när som helst, men vickning hör bara till festen.',
+          '「vickning」は、{結婚式|けっこんしき}や{学生|がくせい}のディナーパーティーなど、{長|なが}いパーティーの{最後|さいご}に{出|で}る{食事|しょくじ}です。ソーセージ、スープ、トーストなど、{温|あたた}かくて{塩|しお}けのあるものが{多|おお}いです。{間食|かんしょく}（mellanmål）はいつでも{食|た}べられますが、「vickning」はパーティーのときだけです。'),
+    ex2=('Vem fixar vickningen i kväll?', '{今夜|こんや}の{夜食|やしょく}は{誰|だれ}が{用意|ようい}する？')),
+  inv='SO'),
+v('dra vidare', '4 drar_vidare drog_vidare dragit_vidare dra_vidare', 'B1',
+  s('{次|つぎ}の{場所|ばしょ}へ{移|うつ}る', 'Gå från ett ställe till nästa, till exempel från en förfest till krogen.',
+    'ある{場所|ばしょ}から{次|つぎ}の{場所|ばしょ}へ{行|い}く。たとえば{前|まえ}パーティーからバーへ。',
+    'Ska vi dra vidare till nästa ställe?', '{次|つぎ}の{店|みせ}に{移|うつ}ろうか？',
+    reg='informal', lab='vardagligt', tags=['fritid', 'samtal'],
+    expl=('Dra är vardagligt för gå eller åka, och dra vidare betyder att man lämnar ett ställe för att fortsätta någon annanstans. Man säger det ofta när kvällen är ung och man inte vill gå hem än.',
+          '「dra」は「gå（{行|い}く）」「åka（{乗|の}り{物|もの}で{行|い}く）」のくだけた{言|い}い{方|かた}で、「dra vidare」はある{場所|ばしょ}を{出|で}て{別|べつ}の{場所|ばしょ}で{続|つづ}けることです。{夜|よる}はまだこれからで、まだ{帰|かえ}りたくないときによく{言|い}います。'),
+    note=('Vardagligt, med vänner.', '{友|とも}だちどうしのくだけた{言葉|ことば}です。')),
+  particle='vidare', inv='SO'),
+n('leg', 'ett leget leg legen', 'B1',
+  s('{身分証|みぶんしょう}', 'Ett kort som visar vem man är och hur gammal man är, till exempel ett pass eller ett körkort.',
+    '{名前|なまえ}と{年齢|ねんれい}を{証明|しょうめい}するカード。パスポートや{運転免許証|うんてんめんきょしょう}など。',
+    'Har du leg? Du ser väldigt ung ut.', '{身分証|みぶんしょう}ある？すごく{若|わか}く{見|み}えるけど。',
+    reg='informal', lab='vardagligt', tags=['vardag', 'samhälle'],
+    expl=('Leg är det vardagliga ordet för ett sådant kort. Man visar leg på krogen, i affären när man köper något som har en åldersgräns och på posten. Ett studentkort räknas inte som leg.',
+          '「leg」は{身分証明書|みぶんしょうめいしょ}のくだけた{言|い}い{方|かた}です。バー、{年齢制限|ねんれいせいげん}のある{商品|しょうひん}を{買|か}うとき、{郵便|ゆうびん}の{受|う}け{取|と}りなどで{見|み}せます。{学生証|がくせいしょう}は{身分証|みぶんしょう}になりません。')),
+  inv='SO'),
+]
+
+words = ['s.förfest.1', 's.krog.1', 's.efterfest.1', 's.nachspiel.1', 's.vickning.1', 's.festa.1', 's.dansgolv.1', 's.dra-vidare.1', 's.knytkalas.1', 's.leg.1']
+reading = ('Johan fyller år', [
+  'På lördag fyller Johan år. ”Först förfest hos Elin”, skriver han i chatten. ”Det blir knytkalas, så alla tar med något att äta.”',
+  'Vid elva vill gänget dra vidare till en krog i stan. I dörren måste alla visa leg. Kenji har glömt sitt och måste springa hem och hämta det. När han kommer tillbaka är kön lång.',
+  'På krogen är dansgolvet fullt, och de festar tills krogen stänger klockan tre. Ingen vill gå hem.',
+  '– Nachspiel hos mig! ropar Johan. På efterfesten i hans korridor fixar Sara vickning: varm korv och bröd. Klockan fem somnar Kenji på soffan med en korv i handen.'],
+  [ch('q1', 'detail', 'Var är förfesten?', ['Hos Elin', 'Hos Johan', 'På krogen', 'I korridoren'],
+      'Först förfest hos Elin', 'エリンの{家|いえ}です。'),
+   ch('q2', 'usage', 'Vad betyder det att det blir knytkalas?', ['Alla tar med något att äta', 'Johan lagar all mat', 'Man äter på krogen', 'Ingen får äta'],
+      'Det blir knytkalas, så alla tar med något att äta.', 'みんなが{食|た}べ{物|もの}を{持|も}ってきます。'),
+   ch('q3', 'detail', 'Varför måste Kenji springa hem?', ['Han har glömt sitt leg', 'Han har glömt maten', 'Han är trött', 'Han ska byta kläder'],
+      'Kenji har glömt sitt och måste springa hem och hämta det.', '{身分証|みぶんしょう}を{忘|わす}れたからです。'),
+   tf('q4', 'inference', 'Kvällen slutar när krogen stänger.', False,
+      'På krogen är dansgolvet fullt, och de festar tills krogen stänger klockan tre. Ingen vill gå hem.', 'バーが{閉|し}まったあと、ヨハンの{家|いえ}で{二次会|にじかい}があります。'),
+   ch('q5', 'usage', 'Vad är vickningen den här natten?', ['Varm korv och bröd', 'Tårta och kaffe', 'Sallad', 'Kanelbullar'],
+      'På efterfesten i hans korridor fixar Sara vickning: varm korv och bröd.', '{夜食|やしょく}は{温|あたた}かいソーセージとパンです。')])
+conv = ('Ni pratar om hur en kväll ute kan se ut, i Sverige och i Japan.',
+  ['Har man förfest i Japan? Hur går en kväll ute till där?', 'Vad tycker du är bästa vickningen sent på natten?', 'Vad tycker du om knytkalas?', 'Dansar du gärna, eller står du hellre vid sidan av dansgolvet?'])
+kmod('forfest-och-nachspiel', '{前|まえ}パーティーと{二次会|にじかい}',
+  'Hur man pratar om en hel kväll ute med kompisar, från festen före till festen efter: att ta med mat, gå vidare till krogen, visa leg i dörren och äta något sent på natten.',
+  '{友|とも}だちと{過|す}ごす{夜|よる}について、{前|まえ}パーティーから{二次会|にじかい}まで{話|はな}せるようになります。{食|た}べ{物|もの}を{持|も}ち{寄|よ}ること、バーへ{移|うつ}ること、{入|い}り{口|ぐち}で{身分証|みぶんしょう}を{見|み}せること、{夜遅|よるおそ}くに{何|なに}か{食|た}べることです。',
+  'B1', words, reading, conv, E,
+  factSources=[('På en krog i Sverige måste man vara minst 18 år för att få köpa alkohol; krogen får också bestämma en högre ålder för att komma in.', 'Alkohollagen (2010:1622) 8 kap. 19 §', 'årligen')])
