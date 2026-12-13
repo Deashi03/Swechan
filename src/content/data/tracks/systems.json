@@ -1,6 +1,6 @@
 {
- "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead).",
- "version": 2,
+ "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead). Version 3 (etapp 7): Kompissvenska (R02-A07) och Småord & sambandsord (R02-A08) i spåret Samtal & umgänge; Vardag 1 ligger först i Vardagssvenska (tools/production/vardag1/order.py).",
+ "version": 3,
  "systems": [
   {
    "id": "vardag",
@@ -77,6 +77,14 @@
        "topics": [
         "T02"
        ]
+      },
+      {
+       "area": "R02-A07",
+       "priority": 3
+      },
+      {
+       "area": "R02-A08",
+       "priority": 3
       }
      ]
     },

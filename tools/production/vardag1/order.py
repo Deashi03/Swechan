@@ -2,7 +2,7 @@
 it is; the order is frozen since etapp 6, see docs/TRACKS_PLAN.md).
 
 Vardag 1 comes first, day by day as units.json says: the ten-word modules and the modules of the new subjects
-(new_subjects.json: day k of Kompissvenska / Småord & sambandsord → module ID; a day whose module does not exist yet
+(../kompis/new_subjects.json: day k of Kompissvenska / Småord & sambandsord → module ID; a day whose module does not exist yet
 is skipped). Then every other everyday module in the order it had before etapp 7 (order_before.json), without the
 retired ones. Idempotent; run after apply_cut.py, rename_new.py and whenever a new-subject module is added.
 """
@@ -18,7 +18,7 @@ mods_words = {}
 for f in glob.glob(os.path.join(D, 'modules', '*.json')):
     m = json.load(open(f))
     if len(m['words']) == 10: mods_words[tuple(w['senseId'] for w in m['words'])] = m['id']
-ns_file = os.path.join(vd.HERE, 'new_subjects.json')
+ns_file = os.path.join(vd.HERE, '..', 'kompis', 'new_subjects.json')
 ns = json.load(open(ns_file)) if os.path.exists(ns_file) else {}
 seq = []
 for d in U['days']:
@@ -53,6 +53,7 @@ def track_of(mid):
 op = os.path.join(D, 'tracks', 'order.json')
 o = json.load(open(op))
 o['systems']['vardag'] = [[mid, track_of(mid)] for mid in seq]
+o['configVersion'] = cfg['version']
 rows = lambda k: ',\n'.join('   ' + json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in o['systems'][k])
 open(op, 'w').write('{\n "_comment": ' + json.dumps(o['_comment'], ensure_ascii=False) + ',\n "configVersion": ' + str(o['configVersion'])
                     + ',\n "systems": {\n  "vardag": [\n' + rows('vardag') + '\n  ],\n  "universitet": [\n' + rows('universitet') + '\n  ]\n }\n}\n')
