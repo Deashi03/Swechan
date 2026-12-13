@@ -60010,10 +60010,10 @@
    "id": "m.primar-och-sekundarkallor",
    "contentVersion": 14,
    "updatedAt": "2026-12-13",
-   "titleSv": "Primär- och sekundärkällor",
-   "titleJa": "{一次資料|いちじしりょう}と{二次資料|にじしりょう}",
-   "descriptionSv": "Lär dig skilja på källor från någon som var med och källor som bygger på andra, och varför tid och beroende mellan källor spelar roll när du bedömer en uppgift.",
-   "descriptionJa": "その{場|ば}にいた{人|ひと}による{情報源|じょうほうげん}と、ほかの{情報源|じょうほうげん}に{基|もと}づく{情報源|じょうほうげん}を{区別|くべつ}する{方法|ほうほう}、そして{情報|じょうほう}を{判断|はんだん}するときに{時間|じかん}や{情報源|じょうほうげん}どうしの{依存関係|いぞんかんけい}が{大切|たいせつ}な{理由|りゆう}を{学|まな}びます。",
+   "titleSv": "Granska källor och fakta",
+   "titleJa": "{情報源|じょうほうげん}と{事実|じじつ}を{検証|けんしょう}する",
+   "descriptionSv": "Lär dig bedöma om en källa går att lita på och skilja mellan fakta och åsikter i en text.",
+   "descriptionJa": "{情報源|じょうほうげん}が{信頼|しんらい}できるかどうかを{判断|はんだん}し、{文章|ぶんしょう}の{中|なか}の{事実|じじつ}と{意見|いけん}を{区別|くべつ}できるようになります。",
    "categoryId": "R03-A06-T02",
    "tags": [
     "medier",
@@ -60072,18 +60072,20 @@
   {
    "id": "m.desinformation-och-rykten",
    "contentVersion": 9,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-13",
    "titleSv": "Desinformation och rykten",
    "titleJa": "{偽情報|にせじょうほう}とうわさ",
-   "descriptionSv": "Lär dig vad som skiljer desinformation från vanliga misstag, hur rykten och falska uppgifter sprids, och hur man kan avslöja dem.",
-   "descriptionJa": "{偽情報|にせじょうほう}とふつうの{間違|まちが}いの{違|ちが}い、うわさや{偽|にせ}の{情報|じょうほう}が{広|ひろ}まる{仕組|しく}み、そしてそれを{見破|みやぶ}る{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig känna igen olika sorters falska och osäkra uppgifter och förstå hur de sprids och hur man kan kontrollera dem.",
+   "descriptionJa": "いろいろな{種類|しゅるい}の{偽|にせ}の{情報|じょうほう}や{不確|ふたし}かな{情報|じょうほう}を{見分|みわ}け、それがどのように{広|ひろ}まり、どう{確|たし}かめられるかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A06-T02",
    "tags": [
     "medier",
     "källkritik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.primar-och-sekundarkallor"
+   ],
    "related": [],
    "recommendedOrder": 1800.5089,
    "words": [
@@ -60146,7 +60148,9 @@
     "bilder"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.desinformation-och-rykten"
+   ],
    "related": [],
    "recommendedOrder": 1800.5095,
    "words": [
@@ -60200,16 +60204,17 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Kritiskt läsa en nyhet",
    "titleJa": "ニュースを{批判的|ひはんてき}に{読|よ}む",
-   "descriptionSv": "Lär dig läsa en nyhet med kritiska ögon: se vad som saknas, hur texten är vinklad och om bilden den ger är nyanserad.",
-   "descriptionJa": "ニュースを{批判的|ひはんてき}な{目|め}で{読|よ}めるようになります。{何|なに}が{欠|か}けているか、{記事|きじ}がどんな{切|き}り{口|くち}で{書|か}かれているか、そしてその{内容|ないよう}がバランスのとれたものかを{見|み}ます。",
+   "descriptionSv": "Lär dig se vilken vinkel en nyhet har, upptäcka när en text eller en bild är vinklad eller falsk och läsa rubriker med kritiska ögon.",
+   "descriptionJa": "ニュースの{切|き}り{口|くち}を{見抜|みぬ}き、{文章|ぶんしょう}や{写真|しゃしん}が{偏|かたよ}っていたり{偽物|にせもの}だったりするときに{気|き}づき、{見出|みだ}しを{批判的|ひはんてき}に{読|よ}めるようになります。",
    "categoryId": "R03-A06-T02",
    "tags": [
     "medier",
-    "källkritik",
-    "nyheter"
+    "källkritik"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.manipulerade-bilder"
+   ],
    "related": [],
    "recommendedOrder": 1800.5097,
    "words": [
@@ -60263,15 +60268,17 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Annonser och kampanjer",
    "titleJa": "{広告|こうこく}とキャンペーン",
-   "descriptionSv": "Lär dig prata om hur ett företag gör reklam för en ny vara, från budskapet till reklamfilmen och affischerna, och om varför en del människor vill slippa reklam.",
-   "descriptionJa": "{企業|きぎょう}が{新|あたら}しい{商品|しょうひん}をどのように{宣伝|せんでん}するか、メッセージからコマーシャルやポスターまでについて、そしてなぜ{広告|こうこく}を{避|さ}けたい{人|ひと}もいるのかについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig tala om var reklam finns, vem som står bakom den och hur man kan läsa den med kritiska ögon.",
+   "descriptionJa": "{広告|こうこく}がどこにあるか、{誰|だれ}がその{背後|はいご}にいるか、そして{広告|こうこく}を{批判的|ひはんてき}に{見|み}る{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R03-A06-T04",
    "tags": [
     "medier",
     "reklam"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kritiskt-lasa-en-nyhet"
+   ],
    "related": [],
    "recommendedOrder": 1800.5102,
    "words": [
@@ -119520,18 +119527,19 @@
    "id": "m.instruktioner-och-manualer",
    "contentVersion": 6,
    "updatedAt": "2026-12-13",
-   "titleSv": "Instruktioner och manualer",
-   "titleJa": "{説明書|せつめいしょ}とマニュアル",
-   "descriptionSv": "Texter som förklarar hur man gör: hur instruktioner och manualer är uppbyggda med steg, uppmaningar och bilder, och hur man hittar hjälp när något inte fungerar.",
-   "descriptionJa": "やり{方|かた}を{説明|せつめい}する{文章|ぶんしょう}：{説明書|せつめいしょ}やマニュアルが、{手順|てじゅん}、{指示|しじ}、{絵|え}でどのように{組|く}み{立|た}てられているか、そしてうまくいかないときにどこで{助|たす}けを{見|み}つけるかを{学|まな}びます。",
+   "titleSv": "Från krönika till manual",
+   "titleJa": "コラムからマニュアルまで",
+   "descriptionSv": "Lär dig jämföra texter som vill underhålla eller få läsaren att tänka med texter som ska hjälpa läsaren att göra något.",
+   "descriptionJa": "{読者|どくしゃ}を{楽|たの}しませたり{考|かんが}えさせたりする{文章|ぶんしょう}と、{読者|どくしゃ}が{何|なに}かをするのを{助|たす}ける{文章|ぶんしょう}を{比|くら}べられるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
-    "texttyper",
-    "instruktioner",
-    "vardag"
+    "litteratur",
+    "texttyper"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.kronikor-och-essaer"
+   ],
    "related": [],
    "recommendedOrder": 4310.5108,
    "words": [
@@ -119583,18 +119591,20 @@
    "id": "m.recensioner",
    "contentVersion": 9,
    "updatedAt": "2026-12-13",
-   "titleSv": "Recensioner",
-   "titleJa": "レビュー",
-   "descriptionSv": "Hur man talar och skriver om böcker och filmer: hur en recension är uppbyggd, hur man ger både beröm och kritik, och hur man förstår betyg och omdömen i tidningar och på nätet.",
-   "descriptionJa": "{本|ほん}や{映画|えいが}についての{話|はな}し{方|かた}と{書|か}き{方|かた}：レビューの{構成|こうせい}、ほめることと{批判|ひはん}することの{両方|りょうほう}を{伝|つた}える{方法|ほうほう}、そして{新聞|しんぶん}やネットの{点数|てんすう}や{評価|ひょうか}の{読|よ}み{方|かた}を{学|まな}びます。",
+   "titleSv": "Instruktioner och recensioner",
+   "titleJa": "{説明書|せつめいしょ}とレビュー",
+   "descriptionSv": "Lär dig förstå och skriva korta instruktioner och läsa recensioner och omdömen med kritiska ögon.",
+   "descriptionJa": "{短|みじか}い{説明書|せつめいしょ}を{理解|りかい}して{書|か}き、レビューや{評価|ひょうか}を{批判的|ひはんてき}に{読|よ}めるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
     "recension",
-    "kultur"
+    "texttyper"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.instruktioner-och-manualer"
+   ],
    "related": [],
    "recommendedOrder": 4310.5114,
    "words": [
@@ -119648,16 +119658,18 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Romaner och noveller",
    "titleJa": "{長編小説|ちょうへんしょうせつ}と{短編小説|たんぺんしょうせつ}",
-   "descriptionSv": "Du lär dig tala om skönlitteratur: skillnaden mellan en roman och en novell, hur en bok blir till hos ett förlag och hur du berättar vad en bok gav dig, till exempel i en bokcirkel på biblioteket.",
-   "descriptionJa": "{文学作品|ぶんがくさくひん}について{話|はな}せるようになります。{長編小説|ちょうへんしょうせつ}と{短編小説|たんぺんしょうせつ}の{違|ちが}い、{本|ほん}が{出版社|しゅっぱんしゃ}でどのように{生|う}まれるか、そして{図書館|としょかん}の{読書会|どくしょかい}などで、{本|ほん}から{何|なに}を{得|え}たかを{伝|つた}える{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig tala om olika sorters skönlitteratur och förstå hur recensenter beskriver och bedömer en bok.",
+   "descriptionJa": "いろいろな{種類|しゅるい}の{文学|ぶんがく}について{話|はな}し、{批評家|ひひょうか}が{本|ほん}をどのように{描写|びょうしゃ}し{評価|ひょうか}するかを{理解|りかい}できるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
     "böcker",
     "läsning"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.recensioner"
+   ],
    "related": [],
    "recommendedOrder": 4310.512,
    "words": [
@@ -119708,19 +119720,21 @@
   {
    "id": "m.deckare-och-thrillers",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Deckare och thrillers",
-   "titleJa": "{推理小説|すいりしょうせつ}とスリラー",
-   "descriptionSv": "Du lär dig tala om spänningslitteratur: vad som skiljer en deckare från en thriller och en rysare, vem som utreder brottet och hur en mordgåta byggs upp tills sanningen kommer fram i sista kapitlet.",
-   "descriptionJa": "サスペンス{文学|ぶんがく}について{話|はな}せるようになります。{推理小説|すいりしょうせつ}とスリラーやホラーの{違|ちが}い、{誰|だれ}が{事件|じけん}を{捜査|そうさ}するのか、そして{最後|さいご}の{章|しょう}で{真実|しんじつ}が{明|あ}らかになるまで、{殺人|さつじん}の{謎|なぞ}がどのように{組|く}み{立|た}てられるかを{学|まな}びます。",
+   "updatedAt": "2026-12-13",
+   "titleSv": "Bokens väg till läsaren",
+   "titleJa": "{本|ほん}が{読者|どくしゃ}に{届|とど}くまで",
+   "descriptionSv": "Lär dig förstå hur en bok blir till och når läsarna, och tala om spännande genrer och om hur du själv läser.",
+   "descriptionJa": "{本|ほん}がどのように{作|つく}られて{読者|どくしゃ}に{届|とど}くかを{理解|りかい}し、はらはらするジャンルや{自分|じぶん}の{読|よ}み{方|かた}について{話|はな}せるようになります。",
    "categoryId": "R08-A01-T04",
    "tags": [
     "litteratur",
     "böcker",
-    "brott"
+    "läsning"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.romaner-och-noveller"
+   ],
    "related": [],
    "recommendedOrder": 4310.5126,
    "words": [
@@ -119769,13 +119783,13 @@
    "bodyFile": "deckare-och-thrillers.json"
   },
   {
-   "id": "m.fo-128",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Skönlitteraturens genrer, fortsättning 1 (utkast)",
-   "titleJa": "{推理小説|すいりしょうせつ}とスリラー",
-   "descriptionSv": "Du lär dig tala om spänningslitteratur: vad som skiljer en deckare från en thriller och en rysare, vem som utreder brottet och hur en mordgåta byggs upp tills sanningen kommer fram i sista kapitlet.",
-   "descriptionJa": "サスペンス{文学|ぶんがく}について{話|はな}せるようになります。{推理小説|すいりしょうせつ}とスリラーやホラーの{違|ちが}い、{誰|だれ}が{事件|じけん}を{捜査|そうさ}するのか、そして{最後|さいご}の{章|しょう}で{真実|しんじつ}が{明|あ}らかになるまで、{殺人|さつじん}の{謎|なぞ}がどのように{組|く}み{立|た}てられるかを{学|まな}びます。",
+   "id": "m.brott-och-spar-i-deckare",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Brott och spår i deckare",
+   "titleJa": "{推理小説|すいりしょうせつ}の{犯罪|はんざい}と{手|て}がかり",
+   "descriptionSv": "Lär dig tala om hur en deckare är byggd och vilka personer och begrepp som brukar finnas i den.",
+   "descriptionJa": "{推理小説|すいりしょうせつ}がどのように{組|く}み{立|た}てられているか、そしてよく{出|で}てくる{人物|じんぶつ}や{言葉|ことば}について{話|はな}せるようになります。",
    "categoryId": "R08-A01-T04",
    "tags": [
     "litteratur",
@@ -119783,7 +119797,9 @@
     "brott"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.deckare-och-thrillers"
+   ],
    "related": [],
    "recommendedOrder": 4310.5128,
    "words": [
@@ -119829,7 +119845,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-128.json"
+   "bodyFile": "brott-och-spar-i-deckare.json"
   },
   {
    "id": "m.science-fiction",
