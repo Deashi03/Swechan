@@ -1,18 +1,20 @@
 {
  "id": "m.hoger-och-vanster",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Höger och vänster",
  "titleJa": "{右|みぎ}と{左|ひだり}",
- "descriptionSv": "Lär dig förstå och ge en enkel vägbeskrivning på gatan, så att du kan säga åt vilket håll någon ska gå och var den ska svänga.",
- "descriptionJa": "{道|みち}で{簡単|かんたん}な{道案内|みちあんない}を{聞|き}いて{理解|りかい}し、{自分|じぶん}でも{説明|せつめい}できるようになります。どちらの{方向|ほうこう}に{行|い}き、どこで{曲|ま}がるかを{言|い}えます。",
+ "descriptionSv": "Lär dig fråga efter vägen och förklara åt vilket håll någon ska gå.",
+ "descriptionJa": "{道|みち}を{尋|たず}ねたり、どちらの{方向|ほうこう}に{行|い}けばいいかを{説明|せつめい}したりできるようになります。",
  "categoryId": "R01-A06-T02",
  "tags": [
-  "resor",
-  "vägbeskrivning"
+  "vägen",
+  "riktning"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.resa-mellan-svenska-stader"
+ ],
  "related": [],
  "recommendedOrder": 600.032,
  "words": [
@@ -58,15 +60,14 @@
   }
  ],
  "reading": {
-  "titleSv": "Var ligger biblioteket?",
+  "titleSv": "Var ligger hotellet?",
   "paragraphs": [
-   "En man med en karta stannar Leo på gatan. – Ursäkta, var ligger biblioteket?",
-   "– Gå rakt fram till kyrkan. Sväng åt vänster där. Gå förbi kiosken. Sedan ser du en skola på höger hand.",
-   "– Ta andra tvärgatan efter skolan. Vik av till höger där. Biblioteket är det röda huset i hörnet, vänster om banken.",
-   "– Och om jag går till höger vid kyrkan?",
-   "– Då går du fel. Då måste du vända om. Men om du kommer till ett stort gatuhörn med en park på vänster hand, har du gått för långt.",
-   "– Jag kan också följa med ända fram, säger Leo. Jag ska åt samma håll.",
-   "Mannen svänger åt höger med Leo, och de går tillsammans. Biblioteket ligger höger om ett kafé."
+   "En man med en karta stannar Sara på gatan. – Hej, kan du hjälpa mig? Var ligger hotellet?",
+   "– Gå rakt fram till kyrkan. Sväng åt vänster där. Gå förbi skolan. Sedan ser du en park på höger hand.",
+   "– Ta den andra gatan efter parken och sväng åt höger. Hotellet är det stora gula huset i hörnet, vänster om banken.",
+   "– Och om jag går åt höger vid kyrkan? – Då går du fel. Men om du kommer till ett stort gatuhörn med en affär på vänster hand, har du gått för långt.",
+   "– Jag kan också följa med, säger Sara. Jag ska åt samma håll.",
+   "De går tillsammans och svänger åt vänster vid kyrkan. Efter tio minuter står de framför hotellet. Banken ligger höger om den."
   ],
   "questions": [
    {
@@ -78,11 +79,11 @@
      "Till kyrkan",
      "Till banken",
      "Till skolan",
-     "Till biblioteket"
+     "Till hotellet"
     ],
     "correctIndex": 3,
-    "explanationSv": "Var ligger biblioteket?",
-    "explanationJa": "{図書館|としょかん}です。"
+    "explanationSv": "Var ligger hotellet?",
+    "explanationJa": "ホテルへの{道|みち}を{聞|き}いています。"
    },
    {
     "kind": "choice",
@@ -92,55 +93,55 @@
     "options": [
      "Svänga åt höger",
      "Svänga åt vänster",
-     "Vända om",
-     "Gå rakt fram"
+     "Gå tillbaka",
+     "Stanna och vänta"
     ],
     "correctIndex": 1,
     "explanationSv": "Sväng åt vänster där.",
-    "explanationJa": "{左|ひだり}に{曲|ま}がります。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Biblioteket är ett rött hus.",
-    "correct": true,
-    "explanationSv": "Biblioteket är det röda huset i hörnet.",
-    "explanationJa": "{赤|あか}い{家|いえ}です。"
+    "explanationJa": "{教会|きょうかい}のところで{左|ひだり}に{曲|ま}がります。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad betyder det om mannen ser en park på vänster hand?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Mannen ser parken ”på höger hand”. Var är parken?",
     "options": [
-     "Att han är framme",
-     "Att han ska svänga",
-     "Att han har gått för långt",
-     "Att han ska ta bussen"
+     "Bakom honom",
+     "På hans vänstra sida",
+     "På hans högra sida",
+     "Långt fram"
     ],
     "correctIndex": 2,
-    "explanationSv": "… har du gått för långt.",
-    "explanationJa": "{行|い}き{過|す}ぎたということです。"
+    "explanationSv": "Sedan ser du en park på höger hand.",
+    "explanationJa": "「på höger hand」は{歩|ある}いている{人|ひと}から{見|み}て{右側|みぎがわ}という{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Om mannen ser en affär på vänster hand vid ett stort gatuhörn, har han gått för långt.",
+    "correct": true,
+    "explanationSv": "Men om du kommer till ett stort gatuhörn med en affär på vänster hand, har du gått för långt.",
+    "explanationJa": "{大|おお}きな{街角|まちかど}で{左手|ひだりて}にお{店|みせ}が{見|み}えたら、{行|い}き{過|す}ぎです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo går ensam vidare.",
+    "statementSv": "Sara ska till en annan plats än mannen.",
     "correct": false,
-    "explanationSv": "De går tillsammans.",
-    "explanationJa": "{一緒|いっしょ}に{行|い}きます。"
+    "explanationSv": "Jag ska åt samma håll.",
+    "explanationJa": "サラも{同|おな}じ{方向|ほうこう}に{行|い}くので、いっしょに{歩|ある}きます。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni övar på att förklara vägen. En av er frågar efter en plats och den andra beskriver vägen med höger, vänster och rakt fram.",
   "discussionPoints": [
-   "Hur går man från skolan till stationen?",
+   "Hur går man från din bostad till närmaste busshållplats?",
    "Vad finns i hörnet nära där du bor?",
-   "Har du någon gång behövt vända om?",
-   "Vilket ord är svårast: höger om eller på höger hand?"
+   "Har du någon gång gått fel i en ny stad? Vad hände?",
+   "Vilket är svårast: höger om eller på höger hand?"
   ]
  },
  "standard": 2
