@@ -1,0 +1,155 @@
+{
+ "id": "m.vd-198",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-03",
+ "titleSv": "Vägbeskrivningar, fortsättning 1 (utkast)",
+ "titleJa": "{遅延|ちえん}と{運行|うんこう}{障害|しょうがい}",
+ "descriptionSv": "Lär dig förstå trafikinformation när tåg och bussar är försenade, hitta andra sätt att resa och få pengar tillbaka efter en lång försening.",
+ "descriptionJa": "{電車|でんしゃ}やバスが{遅|おく}れたときに{運行情報|うんこうじょうほう}を{理解|りかい}し、ほかの{移動手段|いどうしゅだん}を{見|み}つけ、{長|なが}い{遅延|ちえん}のあとでお{金|かね}を{返|かえ}してもらう{方法|ほうほう}を{学|まな}びます。",
+ "categoryId": "R01-A06-T02",
+ "tags": [
+  "resor",
+  "kollektivtrafik",
+  "problem"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 600.198,
+ "words": [
+  {
+   "senseId": "s.utrop.1",
+   "active": true
+  },
+  {
+   "senseId": "s.taxi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förseningsersättning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.resegaranti.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvärgata.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vika-av.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vända-om.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ända-fram.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svänga-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.komma-fram-till.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En dålig morgon",
+  "paragraphs": [
+   "Erik kollar trafikinformationen. Det är trafikstörningar på pendeltåget. På grund av signalfel är det stopp i trafiken i tjugo minuter.",
+   "Igår var det ett växelfel, och i helgen blir det spårarbete. Då går inga tåg, bara ersättningsbussar.",
+   "På stationen hör Erik ett utrop: ”Tåget mot stan är inställt.” Han går till bussen i stället.",
+   "Men en gata är avstängd, så bussen kör en omledning. Den stannar inte vid Eriks vanliga hållplats.",
+   "Erik kommer fram en timme för sent. Om resan blir mer än 20 minuter försenad, kan man ta taxi och få tillbaka pengarna för den. Det står i resegarantin. Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
+   "Nästa dag går allt som vanligt igen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "cause",
+    "promptSv": "Varför är det stopp i trafiken?",
+    "options": [
+     "Spårarbete",
+     "Snö",
+     "Signalfel",
+     "En olycka"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På grund av signalfel är det stopp i trafiken.",
+    "explanationJa": "{信号|しんごう}{故障|こしょう}のためです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vad går i helgen i stället för tåg?",
+    "options": [
+     "Taxi",
+     "Ersättningsbussar",
+     "Spårvagnar",
+     "Ingenting"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då går inga tåg, bara ersättningsbussar.",
+    "explanationJa": "{代行|だいこう}バスです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Bussen stannar vid Eriks vanliga hållplats.",
+    "correct": false,
+    "explanationSv": "Den stannar inte vid Eriks vanliga hållplats.",
+    "explanationJa": "{止|と}まりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad ansöker Erik om?",
+    "options": [
+     "Förseningsersättning",
+     "Ett nytt kort",
+     "Ett periodkort",
+     "En taxi"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Nu ansöker han om förseningsersättning.",
+    "explanationJa": "{遅延|ちえん}{補償|ほしょう}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Erik tog inte taxi.",
+    "correct": true,
+    "explanationSv": "Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
+    "explanationJa": "エリックはバスに{乗|の}ったので、タクシーには{乗|の}りませんでした。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Om en resa i kollektivtrafiken väntas bli mer än 20 minuter försenad har resenären rätt till ersättning för skäliga kostnader för annan transport, till exempel taxi, och till prisavdrag.",
+    "source": "Lag (2015:953) om kollektivtrafikresenärers rättigheter, 14–15 §§ (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om förseningar och störningar i trafiken: vad som brukar hända, hur man får information och om man kan få pengar tillbaka.",
+  "discussionPoints": [
+   "Har du varit med om en stor trafikstörning?",
+   "Var kollar du trafikinformation?",
+   "Finns det ersättningsbussar i Japan?",
+   "Kan man få förseningsersättning i Japan?"
+  ]
+ },
+ "standard": 2
+}

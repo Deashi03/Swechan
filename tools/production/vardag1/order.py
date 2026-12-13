@@ -1,0 +1,59 @@
+"""Etapp 7: lays out the order of Vardagssvenska in src/content/data/tracks/order.json (Universitetsord is left as
+it is; the order is frozen since etapp 6, see docs/TRACKS_PLAN.md).
+
+Vardag 1 comes first, day by day as units.json says: the ten-word modules and the modules of the new subjects
+(new_subjects.json: day k of Kompissvenska / Småord & sambandsord → module ID; a day whose module does not exist yet
+is skipped). Then every other everyday module in the order it had before etapp 7 (order_before.json), without the
+retired ones. Idempotent; run after apply_cut.py, rename_new.py and whenever a new-subject module is added.
+"""
+import glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import vd
+
+D = vd.D
+U = vd.UNITS
+ids = set(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(D, 'modules', '*.json')))
+ids = {'m.' + x for x in ids}
+mods_words = {}
+for f in glob.glob(os.path.join(D, 'modules', '*.json')):
+    m = json.load(open(f))
+    if len(m['words']) == 10: mods_words[tuple(w['senseId'] for w in m['words'])] = m['id']
+ns_file = os.path.join(vd.HERE, 'new_subjects.json')
+ns = json.load(open(ns_file)) if os.path.exists(ns_file) else {}
+seq = []
+for d in U['days']:
+    if 'unit' in d:
+        u = vd.unit(d['unit'])
+        mid = u['moduleId'] or mods_words.get(tuple(u['words'])) or vd.PROV.format(u['n'])
+        if mid not in ids: sys.exit(f'tiomodul {u["n"]} saknas ({mid}) – kör apply_cut.py')
+        seq.append(mid)
+    else:
+        mid = ns.get(d['new'], {}).get(str(d['k']))
+        if mid and mid in ids: seq.append(mid)
+placed = set(seq)
+retired = set(U['retired']) - {u['moduleId'] for u in U['units'] if u['moduleId']}
+before = json.load(open(os.path.join(vd.HERE, 'order_before.json')))['vardag']
+for mid in before:
+    if mid in placed or mid in retired: continue
+    if mid not in ids: sys.exit(f'{mid} finns i den gamla ordningen men inte bland modulerna')
+    seq.append(mid); placed.add(mid)
+
+# the track of each module, from systems.json
+cfg = json.load(open(os.path.join(D, 'tracks', 'systems.json')))
+mapping = json.load(open(os.path.join(D, 'catalog', 'publishedMapping.json')))
+placements = {p['moduleId']: p['catalogCategoryId'] for p in mapping.get('compatibilityPlacements', [])}
+def track_of(mid):
+    m = json.load(open(vd._path(mid)))
+    topic = m['categoryId'] if re.fullmatch(r'R\d\d-A\d\d-T\d\d', m['categoryId']) else placements.get(mid)
+    area, code = topic[:7], topic[8:]
+    for t in next(s for s in cfg['systems'] if s['id'] == 'vardag')['tracks']:
+        for a in t['areas']:
+            if a['area'] == area and ('topics' not in a or code in a['topics']): return t['id']
+    sys.exit(f'{mid}: {topic} hör inte till Vardagssvenska')
+op = os.path.join(D, 'tracks', 'order.json')
+o = json.load(open(op))
+o['systems']['vardag'] = [[mid, track_of(mid)] for mid in seq]
+rows = lambda k: ',\n'.join('   ' + json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in o['systems'][k])
+open(op, 'w').write('{\n "_comment": ' + json.dumps(o['_comment'], ensure_ascii=False) + ',\n "configVersion": ' + str(o['configVersion'])
+                    + ',\n "systems": {\n  "vardag": [\n' + rows('vardag') + '\n  ],\n  "universitet": [\n' + rows('universitet') + '\n  ]\n }\n}\n')
+print(f'Vardagssvenska: {len(seq)} moduler, varav {sum(1 for x in seq[:len(U["days"])] )} i början; {len(placed - set(before))} nya')

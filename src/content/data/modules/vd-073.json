@@ -1,0 +1,145 @@
+{
+ "id": "m.vd-073",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Brev och vykort (utkast)",
+ "titleJa": "{手紙|てがみ}とはがき",
+ "descriptionSv": "Lär dig skriva och skicka ett brev eller vykort: hur man börjar och slutar ett brev, vem som är avsändare och mottagare, och var man lämnar posten.",
+ "descriptionJa": "{手紙|てがみ}やはがきの{書|か}き{方|かた}と{出|だ}し{方|かた}を{学|まな}びます。{手紙|てがみ}の{書|か}き{出|だ}しと{結|むす}び、{差出人|さしだしにん}と{受取人|うけとりにん}、{郵便|ゆうびん}をどこに{出|だ}すかについてです。",
+ "categoryId": "R01-A05-T05",
+ "tags": [
+  "post"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 500.073,
+ "words": [
+  {
+   "senseId": "s.vykort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.julkort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.handskriven.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kära.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hälsning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allt-gott.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tack-för-senast.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avsändare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.posta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ort.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett brev till Japan",
+  "paragraphs": [
+   "Mia har en penvän i Japan som heter Yui. De skriver handskrivna brev till varandra. Mia tycker att det är roligare än att skicka mejl.",
+   "Hon börjar brevet: ”Kära Yui! Tack för senast! Det var så roligt att träffa dig i sommar.” Sedan skriver hon om skolan och om snön.",
+   "Hon slutar: ”Många hälsningar och allt gott, Mia.” Hon lägger också ett vykort från Stockholm och ett julkort i kuvertet.",
+   "På kuvertet skriver hon adressen till mottagaren. Avsändaren skriver hon på baksidan.",
+   "Mia går inte till något postkontor. Hon går till en gul postlåda på gatan och postar brevet.",
+   "Tre veckor senare kommer brevbäraren. Ett brev från Yui faller in genom brevinkastet."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var bor Mias penvän?",
+    "options": [
+     "I Stockholm",
+     "I Kina",
+     "I Göteborg",
+     "I Japan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Mia har en penvän i Japan som heter Yui.",
+    "explanationJa": "{日本|にほん}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Hur börjar Mia brevet?",
+    "options": [
+     "Kära Yui!",
+     "Hej Yui!",
+     "Allt gott!",
+     "Många hälsningar!"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon börjar brevet: ”Kära Yui!”",
+    "explanationJa": "「Kära Yui!」です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Mia skriver avsändaren på framsidan.",
+    "correct": false,
+    "explanationSv": "Avsändaren skriver hon på baksidan.",
+    "explanationJa": "{裏|うら}に{書|か}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Var postar Mia brevet?",
+    "options": [
+     "På ett postkontor",
+     "I mataffären",
+     "I en postlåda på gatan",
+     "Hos brevbäraren"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Hon går till en gul postlåda på gatan och postar brevet.",
+    "explanationJa": "{道|みち}のポストです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Mia och Yui har träffats.",
+    "correct": true,
+    "explanationSv": "”Det var så roligt att träffa dig i sommar.”",
+    "explanationJa": "{夏|なつ}に{会|あ}いました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om brev och vykort: om ni skriver brev, vem ni skickar vykort till och hur man börjar och slutar ett brev på svenska och japanska.",
+  "discussionPoints": [
+   "När skrev du ett handskrivet brev senast?",
+   "Skickar du vykort när du reser?",
+   "Hur börjar och slutar man ett brev på japanska?",
+   "Skickar ni julkort eller nyårskort i din familj?"
+  ]
+ },
+ "standard": 2
+}
