@@ -1,11 +1,11 @@
 {
  "id": "m.omkrets-och-area",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Omkrets och area",
  "titleJa": "{周|まわ}りの{長|なが}さと{面積|めんせき}",
- "descriptionSv": "Lär dig skillnaden mellan omkrets och area, hur man räknar ut dem för en rektangel och en sammansatt figur, och hur area mäts i kvadratmeter och hektar.",
- "descriptionJa": "{周|まわ}りの{長|なが}さと{面積|めんせき}の{違|ちが}い、{長方形|ちょうほうけい}や{複合図形|ふくごうずけい}での{求|もと}め{方|かた}、そして{平方|へいほう}メートルやヘクタールでの{面積|めんせき}の{表|あらわ}し{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig räkna ut hur långt det är runt en figur och hur stor ytan inuti är, och välja rätt enhet för längd och yta.",
+ "descriptionJa": "{図形|ずけい}のまわりの{長|なが}さと{中|なか}の{面|めん}の{広|ひろ}さを{計算|けいさん}し、{長|なが}さと{面積|めんせき}に{合|あ}った{単位|たんい}を{選|えら}べるようになります。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -60,95 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "En plats för grönsaker",
+  "titleSv": "Runt och inuti en figur",
   "paragraphs": [
-   "Yuki och hennes man har köpt ett hus med en stor tomt. Nu vill Yuki göra en plats där hon kan odla grönsaker. Platsen ska vara en rektangel som är sex meter lång och fyra meter bred.",
-   "Först behöver hon ett staket runt platsen. Då måste hon räkna ut omkretsen. Hon lägger ihop alla sidlängder: 6 + 4 + 6 + 4 = 20. Omkretsen är alltså 20 meter. Meter är en längdenhet.",
-   "Sedan vill hon veta hur stor yta hon ska fylla med jord. Det är arean. För en rektangel tar man längden gånger bredden: 6 · 4 = 24. Arean är 24 kvadratmeter. Kvadratmeter är en areaenhet.",
-   "Yuki ritar platsen på rutat papper. Varje ruta är en kvadratcentimeter, och tio gånger tio rutor blir en kvadratdecimeter. Hon ritar också en liten triangel bredvid rektangeln, så att det blir en sammansatt figur. Då räknar hon ut arean för varje del och lägger ihop dem.",
-   "Huset har en boyta på 120 kvadratmeter, och hela tomten är 1 200 kvadratmeter. – Det är bara en liten del av ett hektar, säger hennes man. Ett hektar är 10 000 kvadratmeter, och hundra hektar är en kvadratkilometer."
+   "Omkretsen är hur långt det är runt en figur. I en rektangel lägger man ihop alla fyra sidlängderna. En rektangel med sidorna 5 centimeter och 3 centimeter har omkretsen 5 + 3 + 5 + 3 = 16 centimeter. Omkrets mäter man i en längdenhet, till exempel centimeter eller meter.",
+   "Omkretsen av en cirkel räknar man ut med talet pi, som är ungefär 3,14. Pi visar hur många gånger längre det är runt cirkeln än rakt igenom den. Om diametern är 10 centimeter, är omkretsen ungefär 3,14 · 10 = 31,4 centimeter.",
+   "Arean visar hur stor ytan inuti en figur är. Den mäter man i en areaenhet. En kvadratcentimeter är ytan av en kvadrat med sidan 1 centimeter. Rektangeln med sidorna 5 och 3 centimeter har arean 5 · 3 = 15 kvadratcentimeter. Det ser man tydligt om man ritar den på rutat papper med rutor som är 1 centimeter: man kan räkna 15 rutor.",
+   "En decimeter är 10 centimeter. En kvadratdecimeter är därför 10 · 10 = 100 kvadratcentimeter, och inte 10. För stora ytor av mark använder man hektar. En hektar är 10 000 kvadratmeter, till exempel en kvadrat med sidan 100 meter."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste Yuki räkna ut omkretsen?",
+    "focus": "inference",
+    "promptSv": "En kvadrat har sidlängden 4 centimeter. Hur stor är omkretsen?",
     "options": [
-     "Hon behöver ett staket runt platsen",
-     "Hon ska köpa jord",
-     "Hon vill rita på rutat papper",
-     "Hon ska sälja tomten"
+     "8 centimeter",
+     "16 centimeter",
+     "12 centimeter",
+     "4 centimeter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Först behöver hon ett staket runt platsen. Då måste hon räkna ut omkretsen.",
-    "explanationJa": "{周|まわ}りに{柵|さく}が{必要|ひつよう}だからです。"
+    "correctIndex": 1,
+    "explanationSv": "I en rektangel lägger man ihop alla fyra sidlängderna.",
+    "explanationJa": "4つの{辺|へん}をたすので、4 + 4 + 4 + 4 = 16センチです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur stor är arean av platsen?",
+    "promptSv": "Ungefär hur stort är talet pi?",
     "options": [
-     "20 kvadratmeter",
-     "10 kvadratmeter",
-     "120 kvadratmeter",
-     "24 kvadratmeter"
+     "3,14",
+     "31,4",
+     "10",
+     "100"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Arean är 24 kvadratmeter.",
-    "explanationJa": "6×4で、{面積|めんせき}は24{平方|へいほう}メートルです。"
+    "correctIndex": 0,
+    "explanationSv": "Omkretsen av en cirkel räknar man ut med talet pi, som är ungefär 3,14.",
+    "explanationJa": "{円周率|えんしゅうりつ}は{約|やく}3,14です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vilket av orden är en areaenhet?",
+    "focus": "inference",
+    "promptSv": "Hur stor är arean av en rektangel med sidorna 6 och 2 centimeter?",
     "options": [
-     "Meter",
-     "Hektar",
-     "Liter",
-     "Kilo"
+     "16 kvadratcentimeter",
+     "8 kvadratcentimeter",
+     "12 kvadratcentimeter",
+     "12 centimeter"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett hektar är 10 000 kvadratmeter …",
-    "explanationJa": "ヘクタールは{面積|めんせき}の{単位|たんい}です。"
+    "correctIndex": 2,
+    "explanationSv": "Rektangeln med sidorna 5 och 3 centimeter har arean 5 · 3 = 15 kvadratcentimeter.",
+    "explanationJa": "{同|おな}じように、6 × 2 = 12{平方|へいほう}センチメートルです。{面積|めんせき}の{単位|たんい}を{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Omkretsen räknar man ut genom att ta längden gånger bredden.",
+    "statementSv": "En kvadratdecimeter är 10 kvadratcentimeter.",
     "correct": false,
-    "explanationSv": "Hon lägger ihop alla sidlängder … För en rektangel tar man längden gånger bredden … Det är arean.",
-    "explanationJa": "{周|まわ}りの{長|なが}さは{辺|へん}を{足|た}し、{面積|めんせき}は{縦|たて}×{横|よこ}で{求|もと}めます。"
+    "explanationSv": "En kvadratdecimeter är därför 10 · 10 = 100 kvadratcentimeter, och inte 10.",
+    "explanationJa": "1{平方|へいほう}デシメートルは10 × 10 = 100{平方|へいほう}センチメートルです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Yukis tomt är större än ett hektar.",
-    "correct": false,
-    "explanationSv": "… hela tomten är 1 200 kvadratmeter. – Det är bara en liten del av ett hektar …",
-    "explanationJa": "1200{平方|へいほう}メートルは1ヘクタール（1{万|まん}{平方|へいほう}メートル）より{小|ちい}さいです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "1 hektar = 10 000 m², 100 hektar = 1 km² och 1 dm² = 100 cm².",
-    "source": "BIPM, SI-broschyren (hektar är en enhet som godtas för användning tillsammans med SI)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "usage",
+    "promptSv": "Vilken enhet passar bäst när man anger hur stor en skog är?",
+    "options": [
+     "Kvadratcentimeter",
+     "Kvadratdecimeter",
+     "Hektar",
+     "Centimeter"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "För stora ytor av mark använder man hektar.",
+    "explanationJa": "{広|ひろ}い{土地|とち}にはヘクタールを{使|つか}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om omkrets och area i hemmet.",
+  "scenarioSv": "Ni pratar om hur man mäter längd och yta hemma och i naturen.",
   "discussionPoints": [
-   "Hur stor boyta har din bostad, ungefär?",
-   "När behöver man räkna ut area i vardagen?",
-   "Mäter man bostäder i kvadratmeter i Japan, eller på något annat sätt?",
-   "Vad är lättast att förstå: omkrets eller area?"
+   "Hur stor är din bostad i kvadratmeter? Är det stort eller litet i Japan?",
+   "När behöver man veta omkretsen av något i vardagen?",
+   "Använde ni decimeter i skolan i Japan? Vilka enheter använde ni?",
+   "Hur många hektar tror du att en stor park i din stad är?"
   ]
  },
  "standard": 2
