@@ -9,7 +9,7 @@ import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waBo
 import { type Build } from './figures';
 import { T } from './people';
 import { P, greyed, type Mood } from './blindFix';
-import { bed, block, door, win } from './homeKit';
+import { bed, block, win } from './homeKit';
 
 // ── Basics ───────────────────────────────────────────────────────────
 const HL = C.accent;
@@ -63,7 +63,6 @@ const say = (cx: number, cy: number, w: number, h: number, tx: number, ty: numbe
 const think = (cx: number, cy: number, w: number, h: number, side: 1 | -1, inner: Svg = '') => all(ellipse(cx, cy, w / 2, h / 2, C.white, C.ink, 1.5), circle(cx - side * (w / 4), cy + h / 2 + 4, 2.6, C.white, C.ink, 1.1), circle(cx - side * (w / 4 + 5), cy + h / 2 + 10, 1.8, C.white, C.ink, 1), inner);
 const q = (x: number, y: number, sz = 14, col: string = C.navy) => T(x, y + sz * 0.36, '?', sz, col);
 const ok = (x: number, y: number, r = 8) => all(circle(x, y, r, C.green, C.ink, 1.2), path(`M${f1(x - r * 0.45)} ${y} L${f1(x - r * 0.1)} ${f1(y + r * 0.35)} L${f1(x + r * 0.5)} ${f1(y - r * 0.4)}`, 'none', C.white, r * 0.22));
-const no = (x: number, y: number, r = 8) => all(circle(x, y, r, RED, C.ink, 1.2), line(`M${f1(x - r * 0.4)} ${f1(y - r * 0.4)} L${f1(x + r * 0.4)} ${f1(y + r * 0.4)} M${f1(x + r * 0.4)} ${f1(y - r * 0.4)} L${f1(x - r * 0.4)} ${f1(y + r * 0.4)}`, C.white, r * 0.25));
 
 // ── Things ───────────────────────────────────────────────────────────
 const sheet = (x: number, y: number, w: number, h: number, n = 4, col: string = C.white, lc = LN) => all(rect(x, y, w, h, col, 2, C.ink, 1.4), ...Array.from({ length: n }, (_, i) => line(`M${x + 4} ${f1(y + 6 + i * ((h - 12) / Math.max(1, n - 1)))} L${x + w - 4} ${f1(y + 6 + i * ((h - 12) / Math.max(1, n - 1)))}`, lc, 1.3)));
@@ -82,7 +81,6 @@ const uni = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})
 /** A calendar sheet with `n` days; the days in `hl` are coloured. */
 const cal = (x: number, y: number, w: number, h: number, hl: number[] = [], col: string = HL, cols = 7, rows = 2) => all(rect(x, y, w, h, C.white, 3, C.ink, 1.5), rect(x, y, w, 9, C.red, 3, C.ink, 1.5),
   ...Array.from({ length: cols * rows }, (_, i) => { const cw = (w - 6) / cols, ch = (h - 15) / rows; return rect(x + 3 + (i % cols) * cw + 0.6, y + 12 + Math.floor(i / cols) * ch + 0.6, cw - 1.2, ch - 1.2, hl.includes(i) ? col : '#f3f1ec', 1, null); }));
-const SOFT = '#fde3d6';
 const board = (x: number, y: number, w: number, h: number) => all(rect(x, y, w, h, '#2f5a46', 3, C.ink, 1.8), rect(x + 3, y + 3, w - 6, h - 6, '#3a6b54', 2, null), line(`M${x + 8} ${y + 10} L${x + w - 14} ${y + 10} M${x + 8} ${y + 17} L${x + w - 24} ${y + 17}`, 'rgba(255,255,255,0.7)', 1.4));
 
 export const KOMPISC: Record<string, string> = {
@@ -95,15 +93,15 @@ export const KOMPISC: Record<string, string> = {
   'kmc.nolla.3': all(ground, greyed(ov(18, RED, 6, 'smile', { h: 0.8 }), ov(102, RED, 6, 'smile', { h: 0.8 })),
     ov(60, OVG, 0, 'shock', { hairStyle: 'long' }, [[44, 56], [46, 46]], [[76, 56], [74, 46]]), g('translate(60 44)', rect(-15, -9, 30, 18, '#f3ecd2', 1, C.ink, 1.3), line('M-15 -3 L15 -3 M-5 -9 L-5 9 M5 -9 L5 9', '#c8bd96', 0.8), path('M-10 6 C-4 0 2 4 10 -6', 'none', HL, 1.4)), q(84, 14, 16)),
   // fadder: an older student (overall full of patches) has a hand on the shoulder of the new one and shows the way with an open hand.
-  'kmc.fadder.1': all(ground, path('M96 112 L96 64 M90 64 L116 64 L116 76 L90 76 Z', C.ink, null), rect(88, 60, 28, 14, C.white, 2, C.ink, 1.3), arrow(92, 67, 112, 67, HL, 2.2), line('M100 74 L100 112', C.brown, 3),
+  'kmc.fadder': all(ground, path('M96 112 L96 64 M90 64 L116 64 L116 76 L90 76 Z', C.ink, null), rect(88, 60, 28, 14, C.white, 2, C.ink, 1.3), arrow(92, 67, 112, 67, HL, 2.2), line('M100 74 L100 112', C.brown, 3),
     ov(30, RED, 6, 'smile', {}, [[24, 50], [44, 44]], [[56, 48], [72, 44]]), ov(56, OVG, 0, 'smile', { h: 0.82, hairStyle: 'long' })),
   // kår: one big union under one emblem speaks for all the students – the crowd below, the speaker at the university.
-  'kmc.kår.1': all(ground, g('translate(86 74)', path('M-28 -36 L0 -50 L28 -36 Z', C.beige, C.ink, 1.6), rect(-26, -36, 52, 6, C.beige, 1, C.ink, 1.4), ...[-18, -6, 6, 18].map((cx) => rect(cx - 3, -30, 6, 26, C.white, 1, C.ink, 1.2)), rect(-28, -4, 56, 5, C.beige, 1, C.ink, 1.4)),
+  'kmc.kår': all(ground, g('translate(86 74)', path('M-28 -36 L0 -50 L28 -36 Z', C.beige, C.ink, 1.6), rect(-26, -36, 52, 6, C.beige, 1, C.ink, 1.4), ...[-18, -6, 6, 18].map((cx) => rect(cx - 3, -30, 6, 26, C.white, 1, C.ink, 1.2)), rect(-28, -4, 56, 5, C.beige, 1, C.ink, 1.4)),
     g('translate(30 30)', path('M0 -18 L16 -12 C16 4 9 13 0 18 C-9 13 -16 4 -16 -12 Z', BLUE, C.ink, 1.8), star(0, -1, 8, GOLD)),
     ...[8, 22, 36, 50].map((x, i) => mini(x, 96, [C.orange, C.green, C.purple, C.sky][i]!, 'smile', 0.8, i % 2 === 1)), mini(16, 76, C.red, 'smile', 0.8), mini(42, 76, C.navy, 'smile', 0.8, true),
     line('M30 50 L30 66', C.grey, 1.4, '3 3'), waPulse('kmc-kar', say(84, 96, 28, 16, 62, 90, all(line('M76 92 L92 92 M76 97 L88 97 M76 102 L90 102', LN, 1.4)))), arrow(58, 86, 70, 80, HL, 2)),
   // kårhus: the students' own house – a flag with the union emblem, a sign with coffee and a beer glass, students going in.
-  'kmc.kårhus.1': all(ground, rect(20, 44, 80, 68, '#c9775a', 2, C.ink, 2), path('M16 46 L60 22 L104 46 Z', C.dark, C.ink, 1.8), line('M60 22 L60 4', C.ink, 1.6), path('M60 4 L76 8 L60 12 Z', BLUE, C.ink, 1.1),
+  'kmc.kårhus': all(ground, rect(20, 44, 80, 68, '#c9775a', 2, C.ink, 2), path('M16 46 L60 22 L104 46 Z', C.dark, C.ink, 1.8), line('M60 22 L60 4', C.ink, 1.6), path('M60 4 L76 8 L60 12 Z', BLUE, C.ink, 1.1),
     ...[34, 86].map((x) => all(rect(x - 8, 54, 16, 14, '#fff3b0', 1, C.ink, 1.2), line(`M${x} 54 L${x} 68`, C.ink, 0.8))), rect(48, 50, 24, 18, C.white, 2, C.ink, 1.4), mug(56, 60, C.white, false), beer(66, 61, 0.7),
     rect(50, 80, 20, 32, C.brown, 1, C.ink, 1.4), circle(66, 96, 1.4, C.gold, null), mini(30, 98, C.green, 'smile', 0.8), mini(92, 98, C.orange, 'smile', 0.8, true)),
   // overall (studentoverall): the overall itself, top tied round the waist, both legs full of colourful patches.
@@ -111,17 +109,17 @@ export const KOMPISC: Record<string, string> = {
     path('M38 30 C50 24 70 24 82 30 C70 34 50 34 38 30 Z', '#b52a2a', C.ink, 1.6), path('M56 30 L60 22 L64 30', 'none', C.ink, 1.2),
     ...[[44, 50, GOLD], [46, 66, BLUE], [42, 82, C.white], [48, 96, C.purple], [74, 48, C.green], [74, 64, C.orange], [78, 80, GOLD], [72, 94, BLUE], [86, 68, C.white]].map(([x, y, c]) => all(circle(x as number, y as number, 5, c as string, C.ink, 1.1), circle(x as number, y as number, 2.6, 'none', C.ink, 0.6)))),
   // tygmärke: a round embroidered cloth patch is sewn onto the fabric; needle and thread go in and out.
-  'kmc.tygmärke.1': all(rect(4, 8, 112, 104, RED, 6, C.ink, 2), line('M4 40 L116 40 M4 76 L116 76', '#c23a3a', 1, '2 4'),
+  'kmc.tygmärke': all(rect(4, 8, 112, 104, RED, 6, C.ink, 2), line('M4 40 L116 40 M4 76 L116 76', '#c23a3a', 1, '2 4'),
     circle(56, 62, 30, GOLD, C.ink, 2), circle(56, 62, 26, 'none', C.white, 2, ), circle(56, 62, 22, BLUE, null), star(56, 62, 14, C.white),
     ...Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2; return line(`M${f1(56 + Math.cos(a) * 28)} ${f1(62 + Math.sin(a) * 28)} L${f1(56 + Math.cos(a) * 32)} ${f1(62 + Math.sin(a) * 32)}`, C.ink, 1.4); }),
     waSway('kmc-tygmarke', 8, g('translate(94 34)', line('M-6 4 C10 -6 14 -18 6 -26', '#2a2a8a', 1.4), line('M-10 8 L18 -18', C.silver, 2.4), circle(16, -16, 1.2, C.paper, null)))),
   // spex: a student play on a little stage – a "Napoleon" with paper hat and wooden sword; the audience laughs and asks for the scene again with raised arms.
-  'kmc.spex.1': all(rect(4, 6, 112, 70, '#5a2a3a', 2, C.ink, 2), path('M4 6 C14 30 18 50 16 76 L4 76 Z M116 6 C106 30 102 50 104 76 L116 76 Z', '#b0303a', C.ink, 1.6), rect(4, 70, 112, 8, C.brown, 1, C.ink, 1.6),
+  'kmc.spex': all(rect(4, 6, 112, 70, '#5a2a3a', 2, C.ink, 2), path('M4 6 C14 30 18 50 16 76 L4 76 Z M116 6 C106 30 102 50 104 76 L116 76 Z', '#b0303a', C.ink, 1.6), rect(4, 70, 112, 8, C.brown, 1, C.ink, 1.6),
     g('translate(0 -36)', fig(60, C.navy, 'laugh', { h: 0.72, bg: '#5a2a3a' }, [[44, 76], [36, 70]], [[74, 74], [86, 62]]), path('M47 45 C50 33 70 33 73 45 C66 42 54 42 47 45 Z', C.ink, C.ink, 1), line('M86 62 L100 46', C.tan, 2.4), circle(60, 98, 2, GOLD, null)),
     ...[14, 34, 54, 74, 94].map((x, i) => mini(x + 6, 102, [C.orange, C.green, C.purple, C.sky, C.pink][i]!, 'laugh', 0.85, i % 2 === 0)),
     waBob('kmc-spex', 4, line('M30 96 L24 82 M70 96 L76 82', C.ink, 3.6), circle(24, 81, 2.4, C.skin, C.ink, 1), circle(76, 81, 2.4, C.skin, C.ink, 1))),
   // studentförening: the notice board with the student groups – football, film and Japan – and two students choosing one.
-  'kmc.studentförening.1': all(ground, rect(8, 8, 104, 58, '#c99a6a', 3, C.ink, 2),
+  'kmc.studentförening': all(ground, rect(8, 8, 104, 58, '#c99a6a', 3, C.ink, 2),
     ...[[28, C.white, ball(28, 32, 9)], [60, '#e3f0fa', clap(60, 34, 1.1)], [92, '#fdeaea', flagJp(92, 32, 1.2)]].map(([x, col, inner]) => all(rect((x as number) - 14, 16, 28, 40, col as string, 2, C.ink, 1.3), circle(x as number, 18, 2, RED, C.ink, 0.8), inner as Svg, ...[0, 1, 2].map((i) => mini((x as number) - 8 + i * 8, 50, [C.orange, C.green, C.sky][i]!, 'smile', 0.32)))),
     fig(40, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }), fig(78, C.green, 'smile', { h: 0.62 }, undefined, [[86, 86], [92, 70]])),
   // ── k34 Korridor och studentrum ──
@@ -132,28 +130,28 @@ export const KOMPISC: Record<string, string> = {
     rect(86, 10, 28, 100, '#fdf3dc', 0, C.ink, 1.8), line('M86 52 L86 68', '#fdf3dc', 2.6), rect(90, 14, 20, 10, C.grey2, 1, C.ink, 1.1), circle(95, 19, 2.4, C.dark, null), circle(105, 19, 2.4, C.dark, null), rect(92, 46, 18, 28, C.tan, 2, C.ink, 1.2), ...[0, 1, 2].map((i) => circle(96 + (i % 2) * 10, 42 + i * 16, 2.6, C.brown, C.ink, 0.8)), rect(98, 84, 12, 22, C.white, 1, C.ink, 1.1),
     mini(46, 60, C.orange, 'smile', 0.6), mini(70, 60, C.green, 'smile', 0.6, true)),
   // studentrum: one small room – a bed, a desk with a laptop and books, a window; the student reads at the desk.
-  'kmc.studentrum.1': all(rect(4, 8, 112, 104, '#f2e9da', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.6), win(86, 34, 30, 28), bed(36, 96, 0.9, BLUE),
+  'kmc.studentrum': all(rect(4, 8, 112, 104, '#f2e9da', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.6), win(86, 34, 30, 28), bed(36, 96, 0.9, BLUE),
     rect(70, 70, 42, 4, C.tan, 1, C.ink, 1.4), line('M74 74 L74 100 M108 74 L108 100', C.brown, 2.4), rect(92, 60, 14, 10, C.dark, 1.5, C.ink, 1.2), path('M90 70 L108 70', 'none', C.ink, 1.6), ...[[72, RED], [76, C.green], [80, GOLD]].map(([x, c]) => rect(x as number, 56, 4, 14, c as string, 1, C.ink, 0.9)),
     mini(84, 62, C.purple, 'smile', 0.75, true), rect(14, 20, 20, 14, C.white, 1, C.ink, 1.1), flagJp(24, 27, 0.8)),
   // studentbostad: a block of homes just for students – students with backpacks and boxes on their way in; a grey ordinary family can't.
-  'kmc.studentbostad.1': all(ground, block(54, 104, 72, 5, '#e6d3b3', 4), rect(48, 86, 12, 18, C.brown, 1, C.ink, 1.2), g('translate(54 8)', path('M-12 0 L0 -6 L12 0 L0 6 Z', C.ink, C.ink, 1), line('M8 2 L8 8', C.ink, 1.2), circle(8, 9, 1.4, GOLD, null)), rect(36, 8, 36, 2, 'none', 0, null),
+  'kmc.studentbostad': all(ground, block(54, 104, 72, 5, '#e6d3b3', 4), rect(48, 86, 12, 18, C.brown, 1, C.ink, 1.2), g('translate(54 8)', path('M-12 0 L0 -6 L12 0 L0 6 Z', C.ink, C.ink, 1), line('M8 2 L8 8', C.ink, 1.2), circle(8, 9, 1.4, GOLD, null)), rect(36, 8, 36, 2, 'none', 0, null),
     fig(100, C.orange, 'smile', { h: 0.62 }, undefined, [[106, 92], [108, 86]]), rect(103, 80, 12, 10, C.tan, 1, C.ink, 1.1), path('M93 74 L91 90 L97 90 Z', C.navy, C.ink, 1), fig(14, C.green, 'smile', { h: 0.62, hairStyle: 'long' }), path('M7 74 L5 90 L11 90 Z', RED, C.ink, 1)),
   // gemensamt kök: one kitchen, three people – each cooks on their own part of the long stove, each has an own cupboard with a colour.
-  'kmc.gemensamt-kök.1': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), ...[0, 1, 2, 3].map((i) => rect(10 + i * 26, 12, 22, 18, [RED, BLUE, C.green, GOLD][i]!, 2, C.ink, 1.3)), ...[0, 1, 2, 3].map((i) => circle(17 + i * 26, 21, 1.4, C.white, null)),
+  'kmc.gemensamt-kök': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), ...[0, 1, 2, 3].map((i) => rect(10 + i * 26, 12, 22, 18, [RED, BLUE, C.green, GOLD][i]!, 2, C.ink, 1.3)), ...[0, 1, 2, 3].map((i) => circle(17 + i * 26, 21, 1.4, C.white, null)),
     rect(6, 78, 108, 34, C.white, 1, C.ink, 1.6), rect(6, 74, 108, 6, C.grey2, 1, C.ink, 1.4), rect(42, 84, 36, 24, C.dark, 2, C.ink, 1.4), rect(46, 90, 28, 14, '#5a5560', 1, null), line('M46 87 L74 87', C.silver, 1.6), ...[16, 30, 90, 104].map((x) => line(`M${x} 84 L${x} 108`, C.grey2, 1)), ...[22, 98].map((x) => line(`M${x - 3} 88 L${x + 3} 88`, C.ink, 1.6)), ...[24, 60, 96].map((x) => all(ellipse(x, 72, 10, 3, C.dark, C.ink, 1.2), path(`M${x - 9} 72 L${x - 8} 64 L${x + 8} 64 L${x + 9} 72 Z`, C.silver, C.ink, 1.2))),
     mini(24, 46, RED, 'smile', 0.8), mini(60, 46, BLUE, 'smile', 0.8, true), mini(96, 46, C.green, 'smile', 0.8)),
   // korridorsfest: the hall of the corridor at night – doors open on both sides, people dance in the middle, music and balloons.
-  'kmc.korridorsfest.1': all(rect(4, 8, 112, 104, '#463e5e', 4, C.ink, 2), path('M30 40 L90 40 L116 112 L4 112 Z', '#6a5f86', null), line('M30 40 L4 112 M90 40 L116 112', C.ink, 1.4), rect(30, 14, 60, 26, '#5a5076', 0, C.ink, 1.4),
+  'kmc.korridorsfest': all(rect(4, 8, 112, 104, '#463e5e', 4, C.ink, 2), path('M30 40 L90 40 L116 112 L4 112 Z', '#6a5f86', null), line('M30 40 L4 112 M90 40 L116 112', C.ink, 1.4), rect(30, 14, 60, 26, '#5a5076', 0, C.ink, 1.4),
     ...[[12, 50], [22, 46]].map(([x, y]) => rect(x!, y!, 8, 30, '#fff3b0', 0, C.ink, 1)), ...[[100, 50], [90, 46]].map(([x, y]) => rect(x!, y!, 8, 30, '#fff3b0', 0, C.ink, 1)),
     g('translate(0 0)', fig(40, C.orange, 'laugh', { h: 0.62, bg: '#6a5f86' }, [[30, 74], [28, 62]], [[50, 74], [54, 62]]), fig(80, C.green, 'laugh', { h: 0.62, hairStyle: 'long', bg: '#6a5f86' }, [[70, 76], [66, 66]], [[90, 76], [94, 64]])),
     fig(60, C.pink, 'smile', { h: 0.55, bg: '#6a5f86' }),
     waBob('kmc-fest', 4, music(40, 26, 0.9, GOLD), music(80, 22, 0.9, C.pink)), ...[[16, 24, RED], [104, 22, BLUE]].map(([x, y, c]) => all(line(`M${x} ${(y as number) + 10} L${(x as number) + 2} ${(y as number) + 24}`, C.white, 0.8), ellipse(x as number, y as number, 6, 8, c as string, C.ink, 1.2)))),
   // arg lapp: a note on the fridge – an angry face and many exclamation marks, pointing at the dirty dishes left in the sink below.
-  'kmc.arg-lapp.1': all(rect(10, 6, 56, 106, C.white, 4, C.ink, 2), line('M10 44 L66 44', C.ink, 1.6), rect(56, 22, 4, 12, C.grey, 1, C.ink, 1), rect(56, 54, 4, 16, C.grey, 1, C.ink, 1),
+  'kmc.arg-lapp': all(rect(10, 6, 56, 106, C.white, 4, C.ink, 2), line('M10 44 L66 44', C.ink, 1.6), rect(56, 22, 4, 12, C.grey, 1, C.ink, 1), rect(56, 54, 4, 16, C.grey, 1, C.ink, 1),
     waShake('kmc-arg-lapp', g('translate(38 70) rotate(-4)', rect(-20, -16, 40, 34, '#fff59a', 1, C.ink, 1.4), circle(0, -26, 3, RED, C.ink, 1), circle(-10, -6, 7, C.white, C.ink, 1.2), line('M-14 -10 L-11 -8 M-6 -10 L-9 -8', C.ink, 1.2), path('M-13 -1 Q-10 -4 -7 -1', 'none', C.ink, 1.2), T(9, 0, '!!!', 14, RED), line('M-15 8 L15 8 M-15 13 L9 13', LN, 1.4))),
     rect(70, 70, 46, 42, C.grey2, 1, C.ink, 1.6), rect(74, 66, 38, 8, C.silver, 2, C.ink, 1.4), ...[[80, 64], [90, 60], [100, 63]].map(([x, y]) => ellipse(x!, y!, 9, 3, C.white, C.ink, 1.2)), path('M84 56 L92 46 L96 50 L88 60 Z', C.white, C.ink, 1.1), ...[[82, 60], [96, 58], [104, 62]].map(([x, y]) => circle(x!, y!, 1.6, '#8a6a3a', null)), line('M108 54 L112 50 M110 58 L115 56', C.grey, 1.2)),
   // kylskåpshylla: an open fridge with four shelves, each with a name tag in its own colour; one shelf (the student's own, yellow) is pulled out a little.
-  'kmc.kylskåpshylla.1': all(rect(20, 6, 74, 106, C.white, 4, C.ink, 2), rect(26, 12, 62, 94, '#e8f4fa', 2, C.ink, 1.2), path('M94 8 L114 16 L114 104 L94 110 Z', '#f3f6f8', C.ink, 1.6),
+  'kmc.kylskåpshylla': all(rect(20, 6, 74, 106, C.white, 4, C.ink, 2), rect(26, 12, 62, 94, '#e8f4fa', 2, C.ink, 1.2), path('M94 8 L114 16 L114 104 L94 110 Z', '#f3f6f8', C.ink, 1.6),
     ...[0, 1, 2, 3].map((i) => all(line(`M26 ${34 + i * 22} L88 ${34 + i * 22}`, C.ink, 1.6), rect(28, 26 + i * 22, 12, 6, [RED, BLUE, GOLD, C.green][i]!, 1, C.ink, 0.8))),
     rect(46, 22, 8, 12, C.white, 1, C.ink, 1), ellipse(66, 30, 7, 4, C.orange, C.ink, 1), rect(48, 46, 10, 10, '#f2d8a0', 1, C.ink, 1), rect(72, 64, 8, 14, BLUE, 1, C.ink, 1),
     waIn('kmc-kylskapshylla', -10, 0, g('translate(6 0)', rect(24, 76, 66, 4, HI, 1, C.ink, 1.4), rect(28, 70, 12, 6, GOLD, 1, C.ink, 0.8), circle(50, 72, 4, C.red, C.ink, 1), rect(60, 64, 8, 12, C.white, 1, C.ink, 1), ellipse(78, 73, 6, 3, '#f2c14e', C.ink, 1))),
@@ -164,33 +162,33 @@ export const KOMPISC: Record<string, string> = {
     ellipse(48, 84, 26, 5, 'rgba(220,240,252,0.8)', C.ink, 1.2), moving('kmc-micra', '0%{transform:scaleX(1)}25%{transform:scaleX(.35)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.35)}100%{transform:scaleX(1)}', { dur: 2.4, spin: true }, rect(32, 66, 32, 16, C.white, 3, C.ink, 1.4), rect(33, 72, 13, 9, C.orange, 1, null), rect(48, 72, 15, 9, '#e8d6a0', 1, null)),
     waPulse('kmc-micra-anga', line('M40 60 C37 54 43 50 40 44 M48 60 C45 54 51 50 48 44 M56 60 C53 54 59 50 56 44', C.grey, 1.6)), line('M14 104 L106 104', C.grey2, 2)),
   // fikarum: the room for breaks at work – a round table with cups and buns, the coffee machine and the fridge, two people talking.
-  'kmc.fikarum.1': all(rect(4, 8, 112, 104, '#f4ece0', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.4), win(60, 28, 26, 22), rect(92, 30, 20, 56, C.white, 2, C.ink, 1.4), line('M92 52 L112 52', C.ink, 1.2), rect(108, 36, 2, 10, C.grey, 1, null), rect(108, 58, 2, 14, C.grey, 1, null),
+  'kmc.fikarum': all(rect(4, 8, 112, 104, '#f4ece0', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.4), win(60, 28, 26, 22), rect(92, 30, 20, 56, C.white, 2, C.ink, 1.4), line('M92 52 L112 52', C.ink, 1.2), rect(108, 36, 2, 10, C.grey, 1, null), rect(108, 58, 2, 14, C.grey, 1, null),
     rect(10, 56, 24, 30, C.tan, 1, C.ink, 1.4), rect(12, 40, 18, 16, C.dark, 2, C.ink, 1.2), rect(15, 48, 10, 8, 'rgba(220,240,252,0.8)', 1, C.ink, 0.8), rect(16, 52, 8, 4, '#6b3e1f', 0, null),
     ellipse(62, 82, 26, 6, C.tan, C.ink, 1.6), line('M62 88 L62 108 M52 108 L72 108', C.brown, 3), mug(52, 74, C.white, true), mug(72, 74, RED, true), bun(62, 77, 0.6),
     mini(38, 76, C.orange, 'smile', 0.85, true), mini(86, 76, C.navy, 'smile', 0.85)),
   // fikapaus: the work stops – the laptop is closed, the clock says three, and the two colleagues sit with coffee and a cinnamon bun.
-  'kmc.fikapaus.1': all(ground, circle(96, 24, 15, C.white, C.ink, 1.8), line('M96 24 L96 13 M96 24 L105 24', C.ink, 2), circle(96, 24, 1.6, C.ink, null),
+  'kmc.fikapaus': all(ground, circle(96, 24, 15, C.white, C.ink, 1.8), line('M96 24 L96 13 M96 24 L105 24', C.ink, 2), circle(96, 24, 1.6, C.ink, null),
     rect(6, 82, 108, 6, C.tan, 2, C.ink, 1.6), line('M14 88 L14 112 M106 88 L106 112', C.brown, 3), path('M14 82 L40 82 L38 78 L16 78 Z', C.dark, C.ink, 1.2), greyed(sheet(18, 60, 18, 18, 3)),
     mini(42, 68, C.green, 'smile', 0.95, true), mini(84, 68, C.orange, 'smile', 0.95), mug(54, 74, C.white, true), mug(72, 74, C.sky, true), bun(63, 79, 0.7),
     waBob('kmc-fikapaus', 2, path('M30 30 C34 24 40 24 42 30 M48 26 C52 20 58 20 60 26', 'none', C.grey, 1.4))),
   // kaffekassa: a box with a slot next to the coffee pot – coins drop into it, one for each cup.
-  'kmc.kaffekassa.1': all(ground, rect(64, 60, 44, 52, C.tan, 2, C.ink, 1.8), rect(78, 58, 16, 4, C.ink, 1, null), rect(70, 74, 32, 22, C.white, 2, C.ink, 1.2), mug(86, 86, C.white, false),
+  'kmc.kaffekassa': all(ground, rect(64, 60, 44, 52, C.tan, 2, C.ink, 1.8), rect(78, 58, 16, 4, C.ink, 1, null), rect(70, 74, 32, 22, C.white, 2, C.ink, 1.2), mug(86, 86, C.white, false),
     waIn('kmc-kaffekassa', 0, -26, circle(86, 50, 5, C.gold, C.ink, 1.2), circle(86, 50, 2.6, 'none', '#b88a20', 1)),
     rect(14, 66, 32, 46, C.dark, 3, C.ink, 1.6), rect(18, 52, 24, 16, C.dark, 2, C.ink, 1.4), path('M20 84 L40 84 L38 104 L22 104 Z', 'rgba(220,240,252,0.7)', C.ink, 1.2), rect(23, 92, 14, 11, '#6b3e1f', 0, null), mug(56, 104, RED, true),
     ...[[106, 106], [112, 108], [72, 108]].map(([x, y]) => all(circle(x!, y!, 3.4, C.gold, C.ink, 0.9)))),
   // ── k36 Tentaplugg ──
   // tentaplugg: late at night behind a wall of books – the lamp is on, cups everywhere, and the exam day is circled on the calendar.
-  'kmc.tentaplugg.1': all(rect(4, 8, 112, 104, '#3b4366', 4, C.ink, 2), circle(98, 26, 8, '#f4ecb0', null), circle(102, 23, 7, '#3b4366', null), cal(8, 14, 40, 28, [11], RED),
+  'kmc.tentaplugg': all(rect(4, 8, 112, 104, '#3b4366', 4, C.ink, 2), circle(98, 26, 8, '#f4ecb0', null), circle(102, 23, 7, '#3b4366', null), cal(8, 14, 40, 28, [11], RED),
     circle(43, 33, 5, 'none', RED, 1.6), rect(6, 88, 108, 6, C.tan, 1, C.ink, 1.6), line('M14 94 L14 112 M106 94 L106 112', C.brown, 3),
     mini(60, 64, C.orange, 'frown', 1.1), path('M50 54 l-3 -4 M60 50 l0 -5 M70 54 l3 -4', 'none', C.ink, 1.2),
     ...[[18, 84, RED], [18, 76, BLUE], [20, 68, C.green], [96, 84, GOLD], [98, 76, C.purple], [96, 68, RED], [98, 60, BLUE]].map(([x, y, c]) => rect((x as number) - 12, y as number, 24, 8, c as string, 1, C.ink, 1.1)),
     sheet(44, 76, 32, 12, 2), mug(36, 82, C.white, false), mug(86, 52, C.white, false), line('M108 88 L100 70 L92 66', C.grey, 2), path('M86 62 L98 62 L94 70 L90 70 Z', HI, C.ink, 1.1)),
   // tentavecka: the whole week in the calendar is exam after exam – a paper and a pencil on every day, Monday to Friday.
-  'kmc.tentavecka.1': all(ground, rect(6, 14, 108, 62, C.white, 4, C.ink, 1.8), rect(6, 14, 108, 12, RED, 4, C.ink, 1.8),
+  'kmc.tentavecka': all(ground, rect(6, 14, 108, 62, C.white, 4, C.ink, 1.8), rect(6, 14, 108, 12, RED, 4, C.ink, 1.8),
     ...[0, 1, 2, 3, 4].map((i) => all(rect(10 + i * 21, 30, 18, 42, '#fbf3e2', 2, C.ink, 1), sheet(13 + i * 21, 38, 12, 16, 3), line(`M${22 + i * 21} 62 L${28 + i * 21} 52`, GOLD, 2.4), circle(19 + i * 21, 66, 2, i < 2 ? C.green : C.grey2, null))),
     mini(30, 100, C.sky, 'frown', 0.8), mini(60, 100, C.purple, 'frown', 0.8, true), mini(90, 100, C.green, 'flat', 0.8)),
   // pluggkompis: two friends at one table with one book between them – one explains (light bulb), the other gets it.
-  'kmc.pluggkompis.1': all(ground, rect(10, 82, 100, 6, C.tan, 2, C.ink, 1.6), line('M18 88 L18 112 M102 88 L102 112', C.brown, 3),
+  'kmc.pluggkompis': all(ground, rect(10, 82, 100, 6, C.tan, 2, C.ink, 1.6), line('M18 88 L18 112 M102 88 L102 112', C.brown, 3),
     mini(34, 68, C.orange, 'smile', 1.1, true), mini(86, 68, C.green, 'smile', 1.1), path('M48 82 L60 76 L72 82 L72 84 L60 79 L48 84 Z', C.white, C.ink, 1.3), line('M60 76 L60 82', C.ink, 1),
     line('M44 80 L52 76', C.ink, 4.4), line('M44 80 L52 76', C.orange, 2.8), say(34, 26, 30, 22, 36, 50, all(circle(34, 25, 6, HI, C.ink, 1.1), rect(31, 31, 6, 3, C.grey2, 1, C.ink, 0.8))),
     think(88, 26, 28, 20, -1, ok(88, 26, 6)), mug(102, 78, RED, false)),
@@ -201,7 +199,7 @@ export const KOMPISC: Record<string, string> = {
     path('M70 30 C100 34 100 86 70 90', 'none', HL, 2.6, ), path('M74 85 L69 90 L76 94', 'none', HL, 2.6),
     moving('kmc-skippa', '0%{transform:translate(0,0)}50%{transform:translate(22px,30px)}100%{transform:translate(0,60px)}', { dur: 2.2 }, mini(80, 26, C.orange, 'smile', 0.7))),
   // hinna ikapp: the others' work is already at the line; her bar grows until it reaches the line too, and the pile of papers shrinks.
-  'kmc.hinna-ikapp.1': all(ground, line('M88 14 L88 72', HL, 2, '4 3'), greyed(rect(10, 18, 78, 14, C.grey, 3, C.ink, 1.2), mini(98, 25, C.grey, 'smile', 0.6)),
+  'kmc.hinna-ikapp': all(ground, line('M88 14 L88 72', HL, 2, '4 3'), greyed(rect(10, 18, 78, 14, C.grey, 3, C.ink, 1.2), mini(98, 25, C.grey, 'smile', 0.6)),
     rect(10, 44, 78, 14, C.white, 3, C.ink, 1.2), moving('kmc-hinna-ikapp', '0%{transform:scaleX(.4)}70%,100%{transform:scaleX(1)}', { dur: 3 }, rect(10, 44, 78, 14, C.green, 3, C.ink, 1.2)), ok(100, 51, 7),
     fig(36, C.purple, 'smile', { h: 0.5, hairStyle: 'long' }, [[26, 92], [24, 84]], [[46, 92], [48, 84]]), ...[0, 1, 2].map((i) => sheet(64 + i * 2, 98 - i * 4, 22, 14, 2))),
   // läsa (studera): with books under her arm she walks into the university; above it the subject she studies (a chart and coins: economics).
@@ -214,7 +212,7 @@ export const KOMPISC: Record<string, string> = {
     waSway('kmc-klara', 6, g('translate(0 -34)', fig(60, C.green, 'smile', { h: 0.62 }, [[48, 76], [38, 70]], [[72, 76], [82, 70]]))), ok(100, 24, 8)),
   // ── k37 Sittning och fest ──
   // sittning: the long table seen from the end – candles, plates and glasses, songbooks open, people in fine clothes on both sides, one stands with a glass.
-  'kmc.sittning.1': all(rect(4, 8, 112, 104, '#4a3a5a', 4, C.ink, 2), path('M44 44 L76 44 L112 112 L8 112 Z', C.white, C.ink, 1.6),
+  'kmc.sittning': all(rect(4, 8, 112, 104, '#4a3a5a', 4, C.ink, 2), path('M44 44 L76 44 L112 112 L8 112 Z', C.white, C.ink, 1.6),
     ...[[50, 52], [70, 52], [44, 68], [76, 68], [36, 88], [84, 88]].map(([x, y]) => ellipse(x!, y!, 6 + (y! - 44) * 0.1, 2.4 + (y! - 44) * 0.05, '#f3f1ec', C.ink, 1)),
     ...[[60, 50], [60, 70], [60, 96]].map(([x, y], i) => all(rect(x! - 1.5 - i * 0.4, y! - 10 - i * 3, 3 + i * 0.8, 10 + i * 3, C.white, 1, C.ink, 0.8), path(`M${x} ${y! - 16 - i * 3} q2 3 0 5 q-2 -2 0 -5 Z`, GOLD, null))),
     ...[[30, 52, C.navy], [24, 72, C.dark], [16, 96, C.navy]].map(([x, y, c], i) => mini(x as number, y as number, c as string, 'smile', 0.7 + i * 0.15)),
@@ -222,44 +220,44 @@ export const KOMPISC: Record<string, string> = {
     path('M50 82 L60 78 L70 82 L70 86 L60 82 L50 86 Z', RED, C.ink, 1), wine(46, 104, '#a3243b', 0.8), wine(74, 104, '#a3243b', 0.8),
     waBob('kmc-sittning', 2, music(24, 26, 0.8, GOLD), music(96, 26, 0.8, GOLD))),
   // snapsvisa: four friends hold up small glasses and sing together from the songbook before they drink – notes in the air.
-  'kmc.snapsvisa.1': all(ground, rect(6, 88, 108, 6, C.tan, 2, C.ink, 1.6), line('M14 94 L14 112 M106 94 L106 112', C.brown, 3),
+  'kmc.snapsvisa': all(ground, rect(6, 88, 108, 6, C.tan, 2, C.ink, 1.6), line('M14 94 L14 112 M106 94 L106 112', C.brown, 3),
     ...[[22, C.navy, false], [48, '#a3243b', true], [74, C.green, false], [100, C.purple, true]].map(([x, c, l]) => mini(x as number, 74, c as string, 'laugh', 1, l as boolean)),
     ...[22, 48, 74, 100].map((x) => all(line(`M${x + 8} 86 L${x + 12} 66`, C.ink, 4), line(`M${x + 8} 86 L${x + 12} 66`, C.skin, 2.6), shot(x + 12, 64, 0.9))),
     path('M50 86 L60 82 L70 86 L70 88 L60 84 L50 88 Z', RED, C.ink, 1),
     waBob('kmc-snapsvisa', 4, music(22, 30, 1, C.navy), music(54, 22, 1, C.navy), music(86, 30, 1, C.navy))),
   // bordsherre: at the fine dinner table he sits next to her, turns to her, talks and raises his glass to her; the others at the table are grey.
-  'kmc.bordsherre.1': all(rect(4, 84, 112, 28, C.white, 2, C.ink, 1.6), greyed(mini(14, 72, C.dark, 'smile', 0.9), mini(106, 72, C.dark, 'smile', 0.9, true)),
+  'kmc.bordsherre': all(rect(4, 84, 112, 28, C.white, 2, C.ink, 1.6), greyed(mini(14, 72, C.dark, 'smile', 0.9), mini(106, 72, C.dark, 'smile', 0.9, true)),
     mini(44, 70, C.navy, 'smile', 1.2), mini(76, 70, '#a3243b', 'laugh', 1.2, true), line('M52 86 L60 68', C.ink, 4.4), line('M52 86 L60 68', C.navy, 2.8), wine(60, 70, '#f3e7b0', 0.8), wine(84, 84, '#f3e7b0', 0.8),
     say(58, 26, 30, 18, 50, 52, all(circle(50, 26, 2.2, C.navy, null), circle(58, 26, 2.2, C.navy, null), circle(66, 26, 2.2, C.navy, null))),
     ellipse(44, 96, 10, 3, '#f3f1ec', C.ink, 1), ellipse(76, 96, 10, 3, '#f3f1ec', C.ink, 1)),
   // ── k38 Utbytesstudent och kursare ──
   // kursare: in the lecture hall two students sit side by side with the same course book (same cover); the rest of the hall is grey.
-  'kmc.kursare.1': all(rect(4, 8, 112, 104, '#efe7da', 4, C.ink, 2), board(28, 14, 64, 26), greyed(...[16, 40, 80, 104].map((x) => mini(x, 62, C.grey, 'smile', 0.8))),
+  'kmc.kursare': all(rect(4, 8, 112, 104, '#efe7da', 4, C.ink, 2), board(28, 14, 64, 26), greyed(...[16, 40, 80, 104].map((x) => mini(x, 62, C.grey, 'smile', 0.8))),
     rect(6, 72, 108, 8, C.tan, 1, C.ink, 1.4), rect(6, 102, 108, 8, C.tan, 1, C.ink, 1.4), greyed(mini(20, 92, C.grey, 'smile', 0.9), mini(100, 92, C.grey, 'smile', 0.9)),
     mini(46, 90, C.orange, 'smile', 1, true), mini(74, 90, C.green, 'smile', 1), book(44, 104, C.purple, 0.55), book(76, 104, C.purple, 0.55), star(44, 102, 3, GOLD), star(76, 102, 3, GOLD),
     path('M52 80 Q60 74 68 80', 'none', HL, 1.6)),
   // terminsstart: the calendar turns to the end of August and the new term begins – students with bags and a suitcase stream into the university.
-  'kmc.terminsstart.1': all(ground, uni(84, 104, 1.05), rect(6, 8, 36, 30, C.white, 3, C.ink, 1.4), rect(6, 8, 36, 9, RED, 3, C.ink, 1.4), T(24, 33, '8', 14, C.ink), circle(34, 24, 0, 'none', null),
+  'kmc.terminsstart': all(ground, uni(84, 104, 1.05), rect(6, 8, 36, 30, C.white, 3, C.ink, 1.4), rect(6, 8, 36, 9, RED, 3, C.ink, 1.4), T(24, 33, '8', 14, C.ink), circle(34, 24, 0, 'none', null),
     waIn('kmc-terminsstart', -24, 0, fig(22, C.orange, 'smile', { h: 0.55 }, undefined, [[28, 96], [32, 92]]), rect(30, 92, 10, 16, C.navy, 2, C.ink, 1.1), line('M35 92 L35 88', C.ink, 1.4),
       fig(46, C.green, 'smile', { h: 0.55, hairStyle: 'long' }), path('M38 70 L36 86 L42 86 Z', C.purple, C.ink, 1)),
     path('M50 44 c4 -3 8 0 10 -4 M100 30 c3 -2 6 0 8 -3', 'none', C.orange, 2)),
   // studentkort: the student card in the phone – photo, name lines and the student cap; next to it a price tag that is cut in half.
-  'kmc.studentkort.1': all(g('translate(4 0)', rect(26, 8, 48, 96, C.dark, 7, C.ink, 2), rect(30, 16, 40, 78, '#eaf3fa', 2, null), circle(50, 98, 2.4, C.grey, null),
+  'kmc.studentkort': all(g('translate(4 0)', rect(26, 8, 48, 96, C.dark, 7, C.ink, 2), rect(30, 16, 40, 78, '#eaf3fa', 2, null), circle(50, 98, 2.4, C.grey, null),
     rect(32, 26, 36, 50, C.white, 3, C.ink, 1.2), rect(32, 26, 36, 9, BLUE, 3, null), path('M44 31 L50 28 L56 31 L50 34 Z', C.ink, null), rect(36, 40, 14, 17, '#cfe3f0', 1, C.ink, 0.9), mini(43, 52, C.orange, 'smile', 0.45),
     line('M53 43 L65 43 M53 48 L63 48 M53 53 L61 53 M36 64 L64 64 M36 69 L58 69', LN, 1.4)),
     g('translate(98 70) rotate(12)', path('M-12 -16 L10 -16 L14 -2 L10 12 L-12 12 Z', C.yellow, C.ink, 1.4), circle(6, -2, 2, C.white, C.ink, 0.9), line('M-8 -6 L2 2', RED, 2), T(-3, 8, '½', 10, RED))),
   // studentpub: a cosy bar run by students – the counter with taps, a student behind it, friends with glasses at a little table.
-  'kmc.studentpub.1': all(rect(4, 8, 112, 104, '#5b4636', 4, C.ink, 2), ...[[20, 20], [50, 16], [80, 20]].map(([x, y]) => all(line(`M${x} 8 L${x} ${y}`, C.ink, 1), circle(x!, y! + 4, 4, '#ffd77a', C.ink, 1))),
+  'kmc.studentpub': all(rect(4, 8, 112, 104, '#5b4636', 4, C.ink, 2), ...[[20, 20], [50, 16], [80, 20]].map(([x, y]) => all(line(`M${x} 8 L${x} ${y}`, C.ink, 1), circle(x!, y! + 4, 4, '#ffd77a', C.ink, 1))),
     rect(4, 66, 112, 10, C.brown, 1, C.ink, 1.6), rect(4, 76, 112, 36, '#7a5236', 1, C.ink, 1.4), ...[70, 80, 90].map((x) => all(line(`M${x} 66 L${x} 52 L${x + 4} 52`, C.silver, 2.4), circle(x, 50, 2.2, RED, C.ink, 0.8))),
     mini(30, 52, BLUE, 'smile', 1, true), g('translate(30 46)', path('M-8 -8 L0 -12 L8 -8 L0 -4 Z', C.ink, null)), beer(48, 60, 0.7), beer(98, 60, 0.7),
     mini(26, 96, C.green, 'laugh', 0.9), mini(60, 96, C.orange, 'laugh', 0.9, true), mini(94, 96, C.purple, 'smile', 0.9), beer(42, 104, 0.6), beer(78, 104, 0.6)),
   // mingla: with a glass in her hand she goes from one little group to the next, a short chat with each.
-  'kmc.mingla.1': all(ground, fig(14, C.navy, 'smile', { h: 0.62 }), fig(30, C.green, 'smile', { h: 0.62, hairStyle: 'long' }), fig(92, C.orange, 'smile', { h: 0.62 }), fig(108, C.sky, 'smile', { h: 0.62 }),
+  'kmc.mingla': all(ground, fig(14, C.navy, 'smile', { h: 0.62 }), fig(30, C.green, 'smile', { h: 0.62, hairStyle: 'long' }), fig(92, C.orange, 'smile', { h: 0.62 }), fig(108, C.sky, 'smile', { h: 0.62 }),
     say(22, 16, 22, 14, 22, 30, all(circle(17, 16, 1.6, C.navy, null), circle(22, 16, 1.6, C.navy, null), circle(27, 16, 1.6, C.navy, null))), say(100, 16, 22, 14, 100, 30, all(circle(95, 16, 1.6, C.navy, null), circle(100, 16, 1.6, C.navy, null), circle(105, 16, 1.6, C.navy, null))),
     path('M30 112 C44 104 76 104 90 112', 'none', HL, 1.6, ), path('M84 106 L90 112 L82 112', 'none', HL, 1.6),
     moving('kmc-mingla', '0%,10%{transform:translate(-14px,0)}50%,60%{transform:translate(14px,0)}100%{transform:translate(-14px,0)}', { dur: 4 }, fig(60, '#a3243b', 'smile', { h: 0.62, hairStyle: 'long' }, undefined, [[68, 86], [70, 78]]), wine(70, 80, '#f3e7b0', 0.7))),
   // gasque: an old festive hall with a chandelier and portraits – long table, candelabra, everyone in evening dress standing up to sing from the songbook.
-  'kmc.gasque.1': all(rect(4, 8, 112, 104, '#7a2f3a', 4, C.ink, 2), ...[24, 96].map((x) => all(rect(x - 9, 16, 18, 22, '#e0b23c', 1, C.ink, 1.2), rect(x - 6, 19, 12, 16, '#5a4a3a', 1, null), circle(x, 25, 3, C.skin, null))),
+  'kmc.gasque': all(rect(4, 8, 112, 104, '#7a2f3a', 4, C.ink, 2), ...[24, 96].map((x) => all(rect(x - 9, 16, 18, 22, '#e0b23c', 1, C.ink, 1.2), rect(x - 6, 19, 12, 16, '#5a4a3a', 1, null), circle(x, 25, 3, C.skin, null))),
     line('M60 8 L60 18', C.ink, 1.2), path('M46 22 Q60 30 74 22', 'none', GOLD, 2), ...[46, 53, 60, 67, 74].map((x) => all(line(`M${x} ${x === 60 ? 26 : 24} L${x} 18`, GOLD, 1.4), circle(x, 16, 1.6, '#fff3b0', null))),
     ...[[18, C.dark, false], [40, '#2f6b4a', true], [80, C.dark, false], [102, '#a3243b', true]].map(([x, c, l]) => mini(x as number, 64, c as string, 'laugh', 1.05, l as boolean)),
     ...[18, 40, 80, 102].map((x) => path(`M${x - 7} 78 L${x} 74 L${x + 7} 78 L${x + 7} 81 L${x} 77 L${x - 7} 81 Z`, C.white, C.ink, 0.9)),
@@ -267,136 +265,136 @@ export const KOMPISC: Record<string, string> = {
     waBob('kmc-gasque', 3, music(60, 48, 0.8, GOLD))),
   // ── k39 Studentlägenhet och bostadskö ──
   // studentlägenhet: a small flat of her own seen in section – bed, her own little kitchen (stove, fridge) and her own bathroom door; she cooks.
-  'kmc.studentlägenhet.1': all(rect(4, 14, 112, 98, '#f2e9da', 2, C.ink, 2), path('M6 16 L60 5 L114 16', 'none', C.ink, 2), line('M78 14 L78 112', C.ink, 1.6), line('M4 96 L116 96', C.ink, 1),
+  'kmc.studentlägenhet': all(rect(4, 14, 112, 98, '#f2e9da', 2, C.ink, 2), path('M6 16 L60 5 L114 16', 'none', C.ink, 2), line('M78 14 L78 112', C.ink, 1.6), line('M4 96 L116 96', C.ink, 1),
     bed(40, 108, 0.7, C.purple), win(30, 40, 20, 18),
     rect(84, 26, 26, 52, '#dfe9ee', 1, C.ink, 1.2), circle(104, 52, 1.6, C.ink, null), rect(90, 34, 14, 10, C.white, 2, C.ink, 1), path('M92 64 C92 58 102 58 102 64', 'none', C.sky, 1.6),
     rect(42, 70, 34, 26, C.white, 1, C.ink, 1.4), rect(42, 66, 34, 4, C.grey2, 1, C.ink, 1.2), circle(50, 66, 2.6, C.dark, null), circle(60, 66, 2.6, C.dark, null), rect(66, 50, 10, 46, C.white, 1, C.ink, 1.2), line('M66 62 L76 62', C.ink, 1),
     path('M45 64 L55 64 L54 58 L46 58 Z', C.silver, C.ink, 1), line('M48 56 C46 52 50 50 48 46', C.grey2, 1.2), mini(28, 76, C.orange, 'smile', 0.8, true)),
   // köpoäng: the housing queue – each person has a bar of points that grows every day; the one with the tallest bar (gold) gets the key to the flat.
-  'kmc.köpoäng.1': all(ground, block(100, 112, 28, 4, '#e6d3b3', 2), rect(96, 96, 8, 16, C.brown, 1, C.ink, 1.1),
+  'kmc.köpoäng': all(ground, block(100, 112, 28, 4, '#e6d3b3', 2), rect(96, 96, 8, 16, C.brown, 1, C.ink, 1.1),
     ...[[18, 14, C.grey], [38, 24, C.grey], [58, 36, C.grey], [78, 50, GOLD]].map(([x, h, c]) => all(rect((x as number) - 5, 68 - (h as number), 10, h as number, c as string, 1.5, C.ink, 1.1))),
     greyed(mini(18, 92, C.grey, 'smile', 0.8), mini(38, 92, C.grey, 'smile', 0.8, true), mini(58, 92, C.grey, 'smile', 0.8)), mini(78, 92, C.green, 'smile', 0.85, true),
     cal(4, 8, 30, 20, [0, 1, 2, 3, 4, 5, 6], C.green, 7, 1), arrow(36, 18, 48, 18, C.green, 1.8),
     waGrow('kmc-kopoang', g('translate(88 8)', circle(-8, 0, 5, 'none', C.gold, 2.4), line('M-3 0 L8 0 M5 0 L5 4 M8 0 L8 3', C.gold, 2.4)))),
   // möblerad: a room with everything already in it – bed, table and chair, lamp, rug; the grey room next to it is empty.
-  'kmc.möblerad.1': all(greyed(rect(4, 30, 40, 60, C.white, 2, C.ink, 1.4), win(24, 50, 14, 12)),
+  'kmc.möblerad': all(greyed(rect(4, 30, 40, 60, C.white, 2, C.ink, 1.4), win(24, 50, 14, 12)),
     rect(50, 14, 66, 96, '#f2e9da', 3, C.ink, 2), line('M50 86 L116 86', C.ink, 1.2), win(96, 34, 16, 14), bed(72, 104, 0.55, BLUE), ellipse(84, 104, 22, 3, '#d98c6a', null),
     rect(92, 70, 20, 3, C.tan, 1, C.ink, 1.1), line('M95 73 L95 86 M109 73 L109 86', C.brown, 1.8), line('M90 64 L90 86 M86 76 L90 76', C.brown, 1.6), line('M106 70 L106 58', C.ink, 1), path('M101 58 L111 58 L108 52 L104 52 Z', GOLD, C.ink, 1),
     rect(54, 24, 14, 10, C.white, 1, C.ink, 1), rect(56, 26, 10, 6, '#bfe3f5', 0, null), ok(112, 20, 6)),
   // hyra ut: the owner gives her key to the new tenant, and the money goes back the other way – the flat behind them.
-  'kmc.hyra-ut.1': all(ground, block(60, 48, 30, 2, '#e6d3b3', 2), rect(56, 36, 8, 12, C.brown, 1, C.ink, 1),
+  'kmc.hyra-ut': all(ground, block(60, 48, 30, 2, '#e6d3b3', 2), rect(56, 36, 8, 12, C.brown, 1, C.ink, 1),
     fig(18, C.purple, 'smile', { h: 0.62, hairStyle: 'long' }, undefined, [[28, 84], [36, 80]]), fig(102, C.green, 'smile', { h: 0.62 }, [[92, 84], [84, 80]]),
     waIn('kmc-hyra-ut', -22, 0, g('translate(52 80)', circle(-5, 0, 4, 'none', C.gold, 2.2), line('M-1 0 L7 0 M4 0 L4 3', C.gold, 2.2))),
     waIn('kmc-hyra-ut-pengar', 24, 0, circle(66, 66, 4.6, C.gold, C.ink, 1.1), circle(74, 62, 4.6, C.gold, C.ink, 1.1)),
     arrow(38, 92, 74, 92, HL, 2), arrow(82, 54, 46, 54, C.gold, 2)),
   // flytta in: with a moving box in her arms she walks in through the open door of the new flat; more boxes wait on the floor.
-  'kmc.flytta-in.1': all(ground, rect(56, 20, 60, 92, '#f2e9da', 2, C.ink, 2), rect(66, 44, 24, 68, '#fff3b0', 1, C.ink, 1.4), path('M66 44 L56 50 L56 112 L66 112 Z', C.brown, C.ink, 1.4),
+  'kmc.flytta-in': all(ground, rect(56, 20, 60, 92, '#f2e9da', 2, C.ink, 2), rect(66, 44, 24, 68, '#fff3b0', 1, C.ink, 1.4), path('M66 44 L56 50 L56 112 L66 112 Z', C.brown, C.ink, 1.4),
     ...[[98, 100], [104, 88], [108, 100]].map(([x, y]) => rect(x! - 7, y! - 6, 14, 12, C.tan, 1, C.ink, 1.1)), rect(92, 30, 18, 14, C.white, 1, C.ink, 1), circle(101, 37, 3, GOLD, null),
     waIn('kmc-flytta-in', -30, 0, fig(56, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }, [[48, 82], [52, 78]], [[64, 82], [60, 78]]), rect(46, 68, 20, 14, C.tan, 1, C.ink, 1.3), line('M46 72 L66 72', C.brown, 1))),
   // korridorsrum: one of the doors along the corridor is hers – it stands open on a small room with a bed; the shared kitchen is at the end.
-  'kmc.korridorsrum.1': all(rect(4, 8, 112, 104, '#e9e1d2', 4, C.ink, 2), path('M40 36 L80 36 L80 76 L40 76 Z', '#f8efd8', C.ink, 1.4), path('M4 112 L40 76 L80 76 L116 112 Z', '#cdbfa6', C.ink, 1.4), line('M4 8 L40 36 M116 8 L80 36', C.ink, 1.4),
+  'kmc.korridorsrum': all(rect(4, 8, 112, 104, '#e9e1d2', 4, C.ink, 2), path('M40 36 L80 36 L80 76 L40 76 Z', '#f8efd8', C.ink, 1.4), path('M4 112 L40 76 L80 76 L116 112 Z', '#cdbfa6', C.ink, 1.4), line('M4 8 L40 36 M116 8 L80 36', C.ink, 1.4),
     rect(50, 44, 20, 24, C.white, 1, C.ink, 1), path('M54 52 L66 52 L66 60 L54 60 Z', C.silver, C.ink, 1), line('M57 50 C55 47 59 46 57 43 M63 50 C61 47 65 46 63 43', C.grey2, 1),
     path('M88 44 L104 30 L104 100 L88 84 Z', C.white, C.ink, 1.2), path('M16 30 L32 44 L32 84 L16 100 Z', '#fff3b0', C.ink, 1.4), path('M16 30 L4 26 L4 104 L16 100 Z', C.brown, C.ink, 1.2),
     path('M18 82 L30 74 L30 80 L18 90 Z', BLUE, C.ink, 1), path('M18 80 L22 77 L22 81 L18 84 Z', C.white, C.ink, 0.8), mini(24, 62, C.orange, 'smile', 0.6, true)),
   // ── k40 Pank och studentrabatt ──
   // extrajobb: evenings after the lectures she works a few hours at the till – the backpack with books is behind the counter, the moon outside.
-  'kmc.extrajobb.1': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), rect(70, 14, 40, 28, '#3b4366', 2, C.ink, 1.4), circle(98, 26, 6, '#f4ecb0', null), circle(101, 24, 5, '#3b4366', null),
+  'kmc.extrajobb': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), rect(70, 14, 40, 28, '#3b4366', 2, C.ink, 1.4), circle(98, 26, 6, '#f4ecb0', null), circle(101, 24, 5, '#3b4366', null),
     ...[0, 1].map((i) => all(rect(8, 22 + i * 20, 54, 3, C.tan, 1, C.ink, 1), ...[0, 1, 2, 3, 4].map((j) => rect(12 + j * 10, 12 + i * 20, 7, 10, [RED, GOLD, C.green, BLUE, C.orange][(i + j) % 5]!, 1, C.ink, 0.8)))),
     mini(46, 66, C.green, 'smile', 1.1, true), g('translate(46 62)', rect(-6, 4, 12, 8, C.white, 1, C.ink, 0.8)), rect(4, 78, 112, 34, C.tan, 1, C.ink, 1.6), rect(74, 64, 24, 14, C.dark, 2, C.ink, 1.2), rect(77, 67, 18, 8, '#9fe0a8', 1, null),
     path('M14 78 L12 62 L26 60 L28 78 Z', C.navy, C.ink, 1.2), book(20, 64, RED, 0.4), mini(104, 96, C.orange, 'smile', 0.8)),
   // knaper: the money jar is almost empty – only a few coins at the bottom, just above the red line; days are still left on the calendar.
-  'kmc.knaper.1': all(ground, path('M30 30 L78 30 L82 108 L26 108 Z', 'rgba(220,240,252,0.55)', C.ink, 2), rect(28, 24, 52, 8, C.grey2, 2, C.ink, 1.6),
+  'kmc.knaper': all(ground, path('M30 30 L78 30 L82 108 L26 108 Z', 'rgba(220,240,252,0.55)', C.ink, 2), rect(28, 24, 52, 8, C.grey2, 2, C.ink, 1.6),
     line('M26 105.5 L82 105.5', RED, 1.6, '4 3'), ...[[38, 101], [50, 102], [62, 101], [44, 96], [56, 97], [70, 102]].map(([x, y]) => ellipse(x!, y!, 6, 2.6, C.gold, C.ink, 0.9)),
     greyed(path('M88 50 L112 50 L114 108 L86 108 Z', C.grey2, C.ink, 1.4), rect(88, 52, 24, 54, C.grey, 1, null)),
     cal(84, 8, 32, 26, [11, 12, 13], RED, 7, 2), mini(16, 100, C.sky, 'frown', 0.8)),
   // ── k41 Labb och slutspurt ──
   // labb: the lab room – a long bench with flasks and a rack of test tubes, a sink, and a student in a white coat and glasses.
-  'kmc.labb.1': all(rect(4, 8, 112, 104, '#e6eef0', 4, C.ink, 2), rect(4, 76, 112, 6, '#5a6b74', 1, C.ink, 1.6), rect(8, 82, 104, 30, C.white, 1, C.ink, 1.4), line('M60 82 L60 112', C.ink, 1),
+  'kmc.labb': all(rect(4, 8, 112, 104, '#e6eef0', 4, C.ink, 2), rect(4, 76, 112, 6, '#5a6b74', 1, C.ink, 1.6), rect(8, 82, 104, 30, C.white, 1, C.ink, 1.4), line('M60 82 L60 112', C.ink, 1),
     ...[[14, 40], [36, 40], [86, 40], [108, 40]].map(([x, y]) => rect(x! - 8, y! - 26, 16, 22, '#cfe3f0', 1, C.ink, 1)),
     path('M76 52 L84 52 L84 60 L94 74 L66 74 L76 60 Z', 'rgba(220,240,252,0.7)', C.ink, 1.4), path('M70 70 L90 70 L94 74 L66 74 Z', C.green, null), rect(96, 64, 16, 10, C.tan, 1, C.ink, 1), ...[99, 104, 109].map((x, i) => all(rect(x - 1.6, 54, 3.2, 16, 'rgba(220,240,252,0.8)', 1, C.ink, 0.8), rect(x - 1.6, 62, 3.2, 8, [RED, BLUE, GOLD][i]!, 0, null))),
     F({ x: 34, top: C.white, bottom: C.navy, mood: 'smile', h: 0.62 }, undefined, [[44, 76], [52, 70]]), g('translate(34 72)', rect(-6.5, -17.6, 5.4, 3.4, 'none', 1, C.ink, 1), rect(1.1, -17.6, 5.4, 3.4, 'none', 1, C.ink, 1))),
   // labba: two students at the bench – she pours from the test tube into the flask and the liquid bubbles and changes colour; he writes it down.
-  'kmc.labba.1': all(rect(4, 74, 112, 6, '#5a6b74', 1, C.ink, 1.6), line('M4 112 L116 112', C.grey2, 2), mini(28, 58, C.white, 'smile', 1.1, true), mini(96, 58, C.white, 'smile', 1.1), sheet(84, 62, 22, 14, 2),
+  'kmc.labba': all(rect(4, 74, 112, 6, '#5a6b74', 1, C.ink, 1.6), line('M4 112 L116 112', C.grey2, 2), mini(28, 58, C.white, 'smile', 1.1, true), mini(96, 58, C.white, 'smile', 1.1), sheet(84, 62, 22, 14, 2),
     path('M54 44 L64 44 L64 54 L76 72 L42 72 L54 54 Z', 'rgba(220,240,252,0.7)', C.ink, 1.6), path('M48 64 L70 64 L76 72 L42 72 Z', C.purple, null),
     waSway('kmc-labba-ror', 10, g('translate(44 30) rotate(-40)', rect(-3, -16, 6, 22, 'rgba(220,240,252,0.8)', 2, C.ink, 1.1), rect(-3, -6, 6, 12, BLUE, 1, null))), line('M48 34 L36 46', C.ink, 4.6), line('M48 34 L36 46', C.white, 3),
     waIn('kmc-labba', 0, 16, circle(54, 58, 2.2, 'none', C.purple, 1.2), circle(60, 50, 2.6, 'none', C.purple, 1.2), circle(64, 40, 2, 'none', C.purple, 1.2), circle(58, 34, 1.6, 'none', C.purple, 1.2))),
   // kollegieblock: a big lined notebook with a metal spiral and punched holes along the edge; one page is half torn out.
-  'kmc.kollegieblock.1': all(rect(22, 10, 76, 100, '#2f6b8a', 3, C.ink, 2), rect(28, 14, 68, 94, C.white, 1, C.ink, 1.4), ...Array.from({ length: 11 }, (_, i) => line(`M34 ${30 + i * 7} L92 ${30 + i * 7}`, '#a9c9e6', 1)), line('M40 18 L40 106', '#e89a9a', 1),
+  'kmc.kollegieblock': all(rect(22, 10, 76, 100, '#2f6b8a', 3, C.ink, 2), rect(28, 14, 68, 94, C.white, 1, C.ink, 1.4), ...Array.from({ length: 11 }, (_, i) => line(`M34 ${30 + i * 7} L92 ${30 + i * 7}`, '#a9c9e6', 1)), line('M40 18 L40 106', '#e89a9a', 1),
     ...Array.from({ length: 10 }, (_, i) => all(circle(28, 18 + i * 9.4, 2, '#f6f2ea', C.ink, 0.8), path(`M20 ${16 + i * 9.4} C16 ${18 + i * 9.4} 18 ${22 + i * 9.4} 28 ${20 + i * 9.4}`, 'none', C.silver, 2.2))),
     line('M46 36 L84 36 M46 43 L78 43 M46 50 L82 50', C.navy, 1.4), g('translate(96 80) rotate(35)', rect(-3, -22, 6, 32, GOLD, 1, C.ink, 1.2), path('M-3 10 L0 16 L3 10 Z', C.beige, C.ink, 1))),
   // slutspurt: the last days on the calendar – she runs as fast as she can with her books towards the finish line before the end.
-  'kmc.slutspurt.1': all(ground, cal(70, 6, 46, 30, [12, 13], RED), line('M104 112 L104 52', C.ink, 1.6), path('M104 52 L116 56 L104 60 Z', C.white, C.ink, 1), line('M96 70 L112 70', HL, 2, '3 2'),
+  'kmc.slutspurt': all(ground, cal(70, 6, 46, 30, [12, 13], RED), line('M104 112 L104 52', C.ink, 1.6), path('M104 52 L116 56 L104 60 Z', C.white, C.ink, 1), line('M96 70 L112 70', HL, 2, '3 2'),
     waIn('kmc-slutspurt', -22, 0, g('rotate(12 54 112)', F({ x: 54, top: C.orange, mood: 'shock', h: 0.7, hairStyle: 'long' }, [[42, 66], [36, 74]], [[66, 60], [72, 52]]), book(72, 50, BLUE, 0.5)),
       line('M22 50 L34 50 M18 60 L32 60 M22 70 L34 70', C.grey, 2))),
   // läsa in: alone at home without a teacher (grey board) she works through the book chapter by chapter; ticks appear one by one.
-  'kmc.läsa-in.1': all(ground, greyed(rect(6, 10, 40, 26, '#2f5a46', 2, C.ink, 1.4), mini(26, 52, C.grey, 'smile', 0.7)), line('M8 8 L46 40', RED, 2.4),
+  'kmc.läsa-in': all(ground, greyed(rect(6, 10, 40, 26, '#2f5a46', 2, C.ink, 1.4), mini(26, 52, C.grey, 'smile', 0.7)), line('M8 8 L46 40', RED, 2.4),
     rect(52, 10, 62, 54, C.white, 3, C.ink, 1.6), ...[0, 1, 2, 3].map((i) => all(rect(58, 16 + i * 12, 8, 8, '#f3f1ec', 1, C.ink, 1), line(`M70 ${20 + i * 12} L104 ${20 + i * 12}`, LN, 1.6))),
     waIn('kmc-lasa-in', 0, -6, ...[0, 1, 2].map((i) => path(`M59 ${20 + i * 12} L61.5 ${22.5 + i * 12} L65.5 ${16.5 + i * 12}`, 'none', C.green, 2))),
     rect(30, 86, 60, 4, C.tan, 1, C.ink, 1.4), mini(60, 74, C.purple, 'smile', 1, true), path('M46 86 L60 80 L74 86 L74 88 L60 83 L46 88 Z', BLUE, C.ink, 1.2), mug(86, 82, C.white, true)),
   // tentasal: a big hall with rows of small single desks far apart – everyone writes in silence; the clock on the wall.
-  'kmc.tentasal.1': all(rect(4, 8, 112, 104, '#eae4d8', 4, C.ink, 2), circle(60, 22, 9, C.white, C.ink, 1.6), line('M60 22 L60 15 M60 22 L65 22', C.ink, 1.4),
+  'kmc.tentasal': all(rect(4, 8, 112, 104, '#eae4d8', 4, C.ink, 2), circle(60, 22, 9, C.white, C.ink, 1.6), line('M60 22 L60 15 M60 22 L65 22', C.ink, 1.4),
     ...[[22, 52, 0.55], [60, 52, 0.55], [98, 52, 0.55], [16, 80, 0.7], [60, 80, 0.7], [104, 80, 0.7]].map(([x, y, s], i) => all(mini(x!, y!, [C.orange, C.green, C.sky, C.purple, C.navy, RED][i]!, 'flat', s!, i % 2 === 1), rect(x! - 12 * s! - 4, y! + 10 * s! + 2, 24 * s! + 8, 4, C.tan, 1, C.ink, 1), rect(x! - 6 * s!, y! + 10 * s!, 12 * s!, 3, C.white, 0, C.ink, 0.6))),
     line('M8 106 L112 106', C.grey2, 1.4)),
   // ── k42 Fikabröd och kakor ──
   // fikabröd: a plate full of things for fika – a cinnamon bun, cookies, a piece of cake and a small tart – next to the coffee.
-  'kmc.fikabröd.1': g('translate(-4 -16) scale(1.1)', ellipse(56, 88, 48, 14, C.white, C.ink, 1.8), ellipse(56, 86, 40, 10, '#f3f1ec', null), bun(38, 78, 1.4),
+  'kmc.fikabröd': g('translate(-4 -16) scale(1.1)', ellipse(56, 88, 48, 14, C.white, C.ink, 1.8), ellipse(56, 86, 40, 10, '#f3f1ec', null), bun(38, 78, 1.4),
     ...[[60, 84], [72, 80], [66, 74]].map(([x, y]) => all(circle(x!, y!, 7, '#e8b868', C.ink, 1.2), circle(x! - 2, y! - 1, 1, '#8a5a2b', null), circle(x! + 2, y! + 2, 1, '#8a5a2b', null))),
     path('M80 84 L96 84 L94 70 L82 70 Z', '#5b3420', C.ink, 1.2), rect(80, 66, 16, 5, '#f3f1ec', 1, C.ink, 1), mug(98, 58, C.white, true), mug(24, 58, RED, true)),
   // havremjölk: a carton with oats on it pours into the coffee; the coffee turns light.
-  'kmc.havremjölk.1': all(ground, g('translate(40 54) rotate(-28)', rect(-16, -30, 32, 56, '#f2e6c4', 2, C.ink, 1.8), path('M-16 -30 L0 -42 L16 -30 Z', '#e8d6a0', C.ink, 1.6),
+  'kmc.havremjölk': all(ground, g('translate(40 54) rotate(-28)', rect(-16, -30, 32, 56, '#f2e6c4', 2, C.ink, 1.8), path('M-16 -30 L0 -42 L16 -30 Z', '#e8d6a0', C.ink, 1.6),
       line('M0 6 L0 -18', '#b08a3a', 1.6), ...[-14, -8, -2].map((y) => all(ellipse(-4, y, 3, 1.6, '#d8b15a', C.ink, 0.6), ellipse(4, y - 2, 3, 1.6, '#d8b15a', C.ink, 0.6))), path('M-12 16 C-4 12 4 20 12 16 L12 22 L-12 22 Z', C.white, null)),
     waIn('kmc-havremjolk', -6, -8, path('M66 46 C70 56 72 64 74 74', 'none', '#f6efd8', 4)), path('M60 78 L92 78 L88 106 C88 110 64 110 64 106 Z', C.white, C.ink, 1.8), path('M92 84 C102 84 102 98 89 98', 'none', C.ink, 1.8), ellipse(76, 80, 15, 3, '#c9a27a', C.ink, 1)),
   // chokladboll: round brown balls rolled in white coconut, on a little plate.
-  'kmc.chokladboll.1': all(ellipse(60, 92, 50, 14, C.white, C.ink, 1.8), ...[[38, 78], [60, 82], [82, 78], [50, 64], [72, 64]].map(([x, y]) => all(circle(x!, y!, 12, '#5b3420', C.ink, 1.6),
+  'kmc.chokladboll': all(ellipse(60, 92, 50, 14, C.white, C.ink, 1.8), ...[[38, 78], [60, 82], [82, 78], [50, 64], [72, 64]].map(([x, y]) => all(circle(x!, y!, 12, '#5b3420', C.ink, 1.6),
     ...[[-5, -4], [3, -6], [6, 2], [-2, 4], [-7, 3], [1, -1], [8, -3]].map(([dx, dy]) => rect(x! + dx! - 1.2, y! + dy! - 0.6, 2.4, 1.2, C.white, 0.5, null))))),
   // mazarin: small tarts with white icing on top; one is cut so the yellow almond filling shows.
-  'kmc.mazarin.1': g('translate(-6 -22) scale(1.1)', ellipse(60, 96, 50, 12, C.white, C.ink, 1.8),
+  'kmc.mazarin': g('translate(-6 -22) scale(1.1)', ellipse(60, 96, 50, 12, C.white, C.ink, 1.8),
     ...[[34, 70], [86, 70]].map(([x, y]) => all(path(`M${x! - 16} ${y} L${x! - 12} ${y! + 18} L${x! + 12} ${y! + 18} L${x! + 16} ${y} Z`, '#d9a35a', C.ink, 1.6), ...[-10, -4, 2, 8].map((dx) => line(`M${x! + dx} ${y! + 2} L${x! + dx * 0.8} ${y! + 16}`, '#b8823a', 1)), ellipse(x!, y!, 16, 4, C.white, C.ink, 1.4))),
     path('M50 84 L54 100 L74 100 L70 84 Z', '#d9a35a', C.ink, 1.4), path('M51 86 L54 98 L72 98 L69 86 Z', '#f2d27a', null), path('M50 84 L70 84', C.white, C.ink, 2.4)),
   // ── k43 Förfest och nachspiel ──
   // efterfest: the big party is over (grey hall, flat balloons, door shut) – the arrow goes on to a smaller party that keeps going.
-  'kmc.efterfest.1': all(ground, greyed(rect(6, 40, 46, 72, C.white, 2, C.ink, 1.6), path('M6 40 L29 24 L52 40 Z', C.grey, C.ink, 1.4), rect(22, 86, 14, 26, C.grey, 1, C.ink, 1.2), ellipse(14, 58, 4, 3, C.grey, C.ink, 1), line('M14 61 L15 70', C.ink, 0.8), ellipse(44, 60, 3, 2.4, C.grey, C.ink, 1)),
+  'kmc.efterfest': all(ground, greyed(rect(6, 40, 46, 72, C.white, 2, C.ink, 1.6), path('M6 40 L29 24 L52 40 Z', C.grey, C.ink, 1.4), rect(22, 86, 14, 26, C.grey, 1, C.ink, 1.2), ellipse(14, 58, 4, 3, C.grey, C.ink, 1), line('M14 61 L15 70', C.ink, 0.8), ellipse(44, 60, 3, 2.4, C.grey, C.ink, 1)),
     arrow(54, 70, 66, 70, HL, 2.6), rect(68, 46, 48, 66, '#fff3b0', 2, C.ink, 1.8), path('M68 46 L92 30 L116 46 Z', C.red, C.ink, 1.4),
     mini(80, 82, C.orange, 'laugh', 0.75), mini(104, 82, C.green, 'laugh', 0.75, true), mini(92, 100, C.purple, 'laugh', 0.75), ...[[78, 58, RED], [106, 56, BLUE]].map(([x, y, c]) => all(line(`M${x} ${(y as number) + 7} L${(x as number) + 1} ${(y as number) + 16}`, C.ink, 0.8), ellipse(x as number, y as number, 5, 6.5, c as string, C.ink, 1.1))),
     waBob('kmc-efterfest', 3, music(92, 20, 0.7, C.navy))),
   // nachspiel: three o'clock at night in a small flat – friends on the floor and the sofa chatting with glasses; next door the neighbour lies awake.
-  'kmc.nachspiel.1': all(rect(4, 8, 112, 104, '#2e3352', 4, C.ink, 2), rect(10, 14, 72, 92, '#f6dfa8', 2, C.ink, 1.6), circle(98, 20, 6, '#f4ecb0', null), circle(101, 18, 5, '#2e3352', null),
+  'kmc.nachspiel': all(rect(4, 8, 112, 104, '#2e3352', 4, C.ink, 2), rect(10, 14, 72, 92, '#f6dfa8', 2, C.ink, 1.6), circle(98, 20, 6, '#f4ecb0', null), circle(101, 18, 5, '#2e3352', null),
     circle(66, 28, 8, C.white, C.ink, 1.2), line('M66 28 L66 23 M66 28 L70 30', C.ink, 1.2), rect(14, 72, 40, 18, C.purple, 4, C.ink, 1.4),
     mini(24, 66, C.orange, 'laugh', 0.85), mini(44, 66, C.green, 'laugh', 0.85, true), mini(68, 88, C.sky, 'laugh', 0.85), wine(36, 98, '#a3243b', 0.7), beer(56, 100, 0.6),
     rect(86, 56, 26, 22, '#3a405f', 2, C.ink, 1.2), mini(99, 70, C.grey, 'frown', 0.7), path('M92 52 l3 -3 M99 50 l0 -4 M106 52 l-3 -3', 'none', C.white, 1.2)),
   // vickning: around midnight (clock), party hats on – a plate of hot sausages and bread arrives, steaming.
-  'kmc.vickning.1': all(circle(98, 22, 13, C.white, C.ink, 1.6), line('M98 22 L98 12 M98 22 L98.5 13', C.ink, 2), circle(98, 22, 1.4, C.ink, null),
+  'kmc.vickning': all(circle(98, 22, 13, C.white, C.ink, 1.6), line('M98 22 L98 12 M98 22 L98.5 13', C.ink, 2), circle(98, 22, 1.4, C.ink, null),
     ...[[18, 36], [38, 30]].map(([x, y], i) => path(`M${x! - 6} ${y! + 6} L${x} ${y! - 10} L${x! + 6} ${y! + 6} Z`, [C.pink, GOLD][i]!, C.ink, 1.2)), mini(18, 56, C.navy, 'laugh', 0.9), mini(38, 50, '#a3243b', 'laugh', 0.9, true),
     ellipse(66, 92, 46, 13, C.white, C.ink, 1.8), ...[[50, 86], [62, 90], [74, 86]].map(([x, y]) => path(`M${x! - 10} ${y} C${x! - 10} ${y! - 6} ${x! + 10} ${y! - 6} ${x! + 10} ${y} C${x! + 10} ${y! + 5} ${x! - 10} ${y! + 5} ${x! - 10} ${y} Z`, '#c0603a', C.ink, 1.2)),
     path('M84 90 L104 90 L102 82 L86 82 Z', '#e8c27a', C.ink, 1.1), line('M54 72 C52 68 56 66 54 62 M64 74 C62 70 66 68 64 64 M74 72 C72 68 76 66 74 62', C.grey, 1.4)),
   // dra vidare: the group leaves the first place (a lit window) and walks on along the street to the next one (a bar sign with a glass).
-  'kmc.dra-vidare.1': all(ground, rect(4, 44, 28, 68, '#e6d3b3', 2, C.ink, 1.6), rect(10, 54, 16, 14, '#fff3b0', 1, C.ink, 1), rect(12, 86, 12, 26, C.brown, 1, C.ink, 1.1),
+  'kmc.dra-vidare': all(ground, rect(4, 44, 28, 68, '#e6d3b3', 2, C.ink, 1.6), rect(10, 54, 16, 14, '#fff3b0', 1, C.ink, 1), rect(12, 86, 12, 26, C.brown, 1, C.ink, 1.1),
     rect(88, 36, 28, 76, '#6a4a5a', 2, C.ink, 1.6), rect(92, 44, 20, 16, '#2e2e36', 3, C.ink, 1.2), wine(102, 58, '#ff6aa0', 0.7), rect(94, 86, 14, 26, '#f6c86a', 1, C.ink, 1.1),
     arrow(36, 30, 82, 30, HL, 2.4),
     moving('kmc-dra-vidare', '0%{transform:translate(-14px,0)}100%{transform:translate(16px,0)}', { dur: 3 }, fig(44, C.orange, 'laugh', { h: 0.55 }), fig(58, C.green, 'laugh', { h: 0.55, hairStyle: 'long' }), fig(72, C.purple, 'laugh', { h: 0.55 }))),
   // leg: at the door of the bar she holds up her ID card (photo, name, birth date); the doorman checks it.
-  'kmc.leg.1': all(ground, rect(78, 20, 38, 92, '#4a3a5a', 2, C.ink, 1.6), rect(86, 34, 22, 78, '#2e2e36', 1, C.ink, 1.2),
+  'kmc.leg': all(ground, rect(78, 20, 38, 92, '#4a3a5a', 2, C.ink, 1.6), rect(86, 34, 22, 78, '#2e2e36', 1, C.ink, 1.2),
     fig(96, C.black, 'calm', { h: 0.75, bg: '#2e2e36' }, [[84, 62], [76, 54]]), fig(26, C.orange, 'smile', { h: 0.7, hairStyle: 'long' }, undefined, [[40, 66], [46, 54]]),
     g('translate(54 42)', rect(-14, -10, 28, 19, C.white, 2, C.ink, 1.4), rect(-14, -10, 28, 5, BLUE, 2, null), rect(-11, -3, 9, 10, '#cfe3f0', 1, C.ink, 0.8), mini(-6.5, 3, C.orange, 'smile', 0.32, true), line('M1 -1 L11 -1 M1 3 L9 3 M1 6 L11 6', LN, 1.1))),
   // fylla (på fyllan): at a night party a tipsy student (rosy cheeks) sways with a raised beer and does not notice that the phone falls out of the pocket.
-  'kmc.fylla-noun.1': all(rect(4, 8, 112, 104, '#3b4366', 4, C.ink, 2), circle(98, 24, 8, '#f4ecb0', null), circle(102, 21, 7, '#3b4366', null),
+  'kmc.fylla-noun': all(rect(4, 8, 112, 104, '#3b4366', 4, C.ink, 2), circle(98, 24, 8, '#f4ecb0', null), circle(102, 21, 7, '#3b4366', null),
     path('M8 18 C30 28 50 28 72 18', 'none', C.ink, 0.8), ...[14, 26, 38, 50, 62].map((x, i) => circle(x + 4, 22 + (i % 2 ? 3 : 2), 2.4, [GOLD, RED, BLUE, C.green, C.orange][i]!, C.ink, 0.6)),
     waSway('kmc-fylla', 5, fig(50, C.orange, 'blush', { bg: '#3b4366' }, [[30, 62], [28, 74]], [[70, 44], [72, 30]]), beer(73, 26)),
     path('M38 30 c-2 -3 2 -5 0 -8 M62 22 c2 -3 -2 -5 0 -8', 'none', '#f08aa0', 1.4),
     g('translate(86 98) rotate(28)', rect(-5, -8, 10, 16, C.dark, 2, C.ink, 1.2), rect(-3.5, -6, 7, 11, '#9fd0f0', 1, null)), line('M74 82 L80 88 M78 78 L84 84', C.white, 1.2), line('M4 112 L116 112', C.grey, 2)),
   // packad: very drunk at night: a figure leans on a lamp post with swirly eyes, empty bottles around the feet.
-  'kmc.packad.1': all(rect(4, 8, 112, 104, '#2e3350', 4, C.ink, 2), line('M86 112 L86 26', C.dark, 3.4), path('M78 26 L94 26 L90 18 L82 18 Z', C.dark, C.ink, 1.2), path('M80 27 L60 110 L112 110 L92 27 Z', 'rgba(255,240,160,0.18)', null), circle(86, 28, 3, '#fff3b0', null),
+  'kmc.packad': all(rect(4, 8, 112, 104, '#2e3350', 4, C.ink, 2), line('M86 112 L86 26', C.dark, 3.4), path('M78 26 L94 26 L90 18 L82 18 Z', C.dark, C.ink, 1.2), path('M80 27 L60 110 L112 110 L92 27 Z', 'rgba(255,240,160,0.18)', null), circle(86, 28, 3, '#fff3b0', null),
     g('rotate(-12 60 112)', fig(62, C.green, 'sick', { bg: '#2e3350' }, [[50, 66], [46, 78]], [[76, 52], [84, 46]])),
     star(30, 18, 5, GOLD), star(44, 8, 4.4, GOLD), star(60, 14, 5, GOLD), path('M26 30 C30 26 34 30 38 26 M54 26 C58 22 62 26 66 22', 'none', GOLD, 1.2),
     ...[[22, 108, -20], [32, 110, 70], [100, 108, 10], [108, 110, -80]].map(([x, y, r]) => g(`translate(${x} ${y}) rotate(${r})`, rect(-3, -10, 6, 12, '#3f9a5a', 1.5, C.ink, 1), rect(-1.5, -14, 3, 4, '#3f9a5a', 0.5, C.ink, 0.8))),
     line('M4 112 L116 112', C.grey, 2)),
   // baksmälla: the morning after: in bed, face in pain, harsh sun through the window, a glass of water by the bed, empty cans on the floor.
-  'kmc.baksmälla.1': all(rect(70, 14, 36, 30, '#bfe6fa', 2, C.ink, 1.6), line('M88 14 L88 44 M70 29 L106 29', C.ink, 1), circle(98, 22, 5, GOLD, null), line('M92 30 L76 46 M98 32 L90 50 M86 26 L66 40', GOLD, 1.4),
+  'kmc.baksmälla': all(rect(70, 14, 36, 30, '#bfe6fa', 2, C.ink, 1.6), line('M88 14 L88 44 M70 29 L106 29', C.ink, 1), circle(98, 22, 5, GOLD, null), line('M92 30 L76 46 M98 32 L90 50 M86 26 L66 40', GOLD, 1.4),
     bed(52, 92, 1.2, C.purple), g('translate(-6 0)', mini(38, 76, C.sky, 'frown', 1)), path('M24 66 l-5 -4 M28 62 l-2 -6 M48 64 l5 -4', 'none', RED, 1.4),
     rect(94, 80, 16, 32, C.tan, 1, C.ink, 1.4), path('M98 66 L106 66 L105 80 L99 80 Z', 'rgba(220,240,252,0.8)', C.ink, 1.1), rect(99, 70, 6, 9, '#bfe6fa', 0.5, null),
     ...[[30, 109, 90], [44, 110, 75], [70, 109, 0]].map(([x, y, r]) => g(`translate(${x} ${y}) rotate(${r})`, rect(-3.5, -5, 7, 10, RED, 1.5, C.ink, 1), line('M-3.5 -2 L3.5 -2', C.white, 1))), line('M4 112 L116 112', C.grey2, 2)),
   // bakis: the next day at the kitchen table: green-faced in sunglasses, holding the head, a big glass of water and a coffee.
-  'kmc.bakis.1': all(rect(14, 10, 32, 28, '#bfe6fa', 2, C.ink, 1.6), circle(24, 20, 5, GOLD, null), line('M14 24 L46 24 M30 10 L30 38', C.ink, 1),
+  'kmc.bakis': all(rect(14, 10, 32, 28, '#bfe6fa', 2, C.ink, 1.6), circle(24, 20, 5, GOLD, null), line('M14 24 L46 24 M30 10 L30 38', C.ink, 1),
     fig(64, C.purple, 'sick', { h: 1.05 }, [[46, 54], [50, 36]], [[82, 54], [78, 36]]),
     g('translate(64 -9.6)', rect(-8.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), rect(1.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), line('M-1.5 28.5 L1.5 28.5', C.ink, 1)),
     rect(8, 76, 104, 6, C.tan, 1, C.ink, 1.6), line('M16 82 L16 112 M104 82 L104 112', C.brown, 3),
@@ -404,6 +402,25 @@ export const KOMPISC: Record<string, string> = {
   // ångest (efter festen): the next morning a student holds the head in shock; a thought bubble shows him on the table at the party shouting, with a sweat drop.
   'kmc.ångest.2': all(ground, fig(36, C.sky, 'shock', { h: 0.95 }, [[18, 54], [26, 36]], [[54, 54], [46, 36]]), path('M52 26 C54 30 50 32 52 26 Z', '#9fd0f0', C.ink, 0.8), path('M20 30 l-4 -2 M18 38 l-5 0', 'none', C.ink, 1.2),
     think(84, 34, 56, 46, 1, all(mini(80, 42, C.sky, 'laugh', 0.9), beer(66, 42, 0.6), say(100, 22, 16, 12, 88, 32, T(100, 25.5, '!!', 8, RED))))),
+  // Systembolaget: the green state shop: a shop front with a green sign, bottles of wine in the window, a "20+" mark on the door and a customer showing her ID card.
+  'kmc.Systembolaget': all(ground, rect(6, 22, 108, 90, '#e9e4d8', 2, C.ink, 1.8), rect(6, 22, 108, 16, '#1f7a4a', 2, C.ink, 1.8), path('M14 30 l6 -4 l6 4 l6 -4 l6 4', 'none', '#fff3b0', 2),
+    rect(12, 46, 52, 40, '#cfe8f4', 2, C.ink, 1.6), line('M12 66 L64 66', C.brown, 2), ...[18, 26, 34, 42, 50, 58].map((x, i) => g(`translate(${x} ${i < 3 ? 64 : 64})`, rect(-3, -14, 6, 14, i % 2 ? '#7a1f3a' : '#2f6a3a', 1.5, C.ink, 0.9), rect(-1.2, -18, 2.4, 4, i % 2 ? '#7a1f3a' : '#2f6a3a', 0.5, C.ink, 0.7))),
+    ...[20, 32, 44, 56].map((x, i) => g(`translate(${x} 84)`, rect(-3.5, -14, 7, 14, i % 2 ? '#2f6a3a' : '#c9a24a', 1.5, C.ink, 0.9), rect(-1.4, -18, 2.8, 4, i % 2 ? '#2f6a3a' : '#c9a24a', 0.5, C.ink, 0.7))),
+    rect(72, 50, 34, 62, '#bfe0ee', 2, C.ink, 1.6), line('M89 50 L89 112', C.ink, 1), circle(98, 62, 7, C.white, C.ink, 1.2), T(98, 64.6, '20+', 6.4, RED),
+    fig(40, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }, undefined, [[52, 84], [60, 76]]), g('translate(62 72)', rect(-6, -4, 12, 8, C.white, 1.5, C.ink, 1), rect(-4.6, -2.4, 3.6, 4.8, '#cfe3f0', 0.5, null), line('M0 -1 L4.6 -1 M0 1.6 L4 1.6', LN, 0.9))),
+  // fyllo: on a night street a drunk man with a bottle shouts and sings loudly; two people walk past with annoyed faces and keep away.
+  'kmc.fyllo': all(rect(4, 8, 112, 104, '#2e3350', 4, C.ink, 2), circle(22, 24, 7, '#f4ecb0', null), circle(26, 21, 6, '#2e3350', null),
+    g('rotate(-8 44 112)', fig(44, C.red, 'laugh', { bg: '#2e3350', h: 0.95 }, [[30, 58], [24, 44]], [[58, 60], [64, 72]]), g('translate(64 76)', rect(-3, -10, 6, 14, '#3f9a5a', 1.5, C.ink, 1), rect(-1.3, -14, 2.6, 4, '#3f9a5a', 0.5, C.ink, 0.8))),
+    music(16, 46, 0.7, '#fff3b0'), music(62, 14, 0.8, '#fff3b0'), path('M50 20 l6 -3 M52 26 l7 0 M50 32 l6 3', 'none', '#fff3b0', 1.6),
+    fig(88, C.sky, 'frown', { h: 0.68, bg: '#2e3350' }), fig(104, C.purple, 'angry', { h: 0.64, hairStyle: 'long', bg: '#2e3350' }), line('M4 112 L116 112', C.grey, 2)),
+  // nyktra till: on a bench with a big bottle of water while the clock goes round; the dizzy stars rise from the head and fade: he becomes clear again.
+  'kmc.nyktra-till': all(ground, rect(80, 14, 30, 30, C.white, 15, C.ink, 1.6), line('M95 29 L95 19', C.ink, 1.8), moving('kmc-nyktra-klocka', '0%{transform:rotate(0)}100%{transform:rotate(360deg)}', { dur: 3 }, g('translate(95 29)', line('M0 0 L7 4', RED, 1.6))),
+    fig(48, C.green, 'calm', { h: 0.95 }, [[34, 64], [38, 76]], [[60, 62], [64, 52]]), g('translate(66 54)', rect(-4, -12, 8, 18, 'rgba(190,225,245,0.9)', 2, C.ink, 1.2), rect(-2, -15, 4, 3, BLUE, 0.5, C.ink, 0.8)),
+    moving('kmc-nyktra-till', '0%{transform:translate(0,18px);opacity:1}100%{transform:translate(0,0);opacity:1}', { dur: 3 }, star(34, 10, 4.4, 'rgba(242,193,78,0.35)'), star(48, 6, 3.6, 'rgba(242,193,78,0.3)'), star(62, 10, 4, 'rgba(242,193,78,0.35)')),
+    path('M40 22 l-4 -2 M56 22 l4 -2', 'none', C.ink, 1)),
+  // skämmas: at a party a student has knocked over a glass (a puddle on the floor); others look at him, he goes red and hides the face in his hands, sinking down.
+  'kmc.skämmas': all(ground, moving('kmc-skammas', '0%{transform:translate(0,-4px)}60%,100%{transform:translate(0,0)}', { dur: 2.6 }, fig(46, C.orange, 'blush', { h: 1 }, [[32, 52], [42, 26]], [[60, 52], [50, 26]]), ellipse(46, 26, 11, 6, 'rgba(232,80,80,0.35)', null)),
+    path('M32 16 l-4 -3 M60 16 l4 -3 M30 24 l-5 0', 'none', RED, 1.4), path('M64 22 C66 26 62 28 64 22 Z', '#9fd0f0', C.ink, 0.8),
+    ellipse(46, 110, 20, 3.2, 'rgba(190,225,245,0.9)', C.ink, 1), g('translate(66 108) rotate(80)', path('M-4 -6 L4 -6 L3 4 L-3 4 Z', 'rgba(220,240,252,0.8)', C.ink, 1)),
+    fig(88, C.sky, 'shock', { h: 0.7 }), fig(106, C.purple, 'calm', { h: 0.66, hairStyle: 'long' }), path('M80 44 l-6 -2 M98 46 l-5 -3', 'none', C.ink, 1)),
 };
-// helpers for the later modules of the group (removed when all are used)
-void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];

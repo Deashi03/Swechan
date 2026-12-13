@@ -14,7 +14,7 @@ add_sense('e.overall', 2, s('（{学生|がくせい}の）つなぎ',
   expl=('Studentoverallen är vanligast på utbildningar i teknik. Färgen visar vilken utbildning man går, och man syr fast märken på den efter varje fest. Man tvättar den sällan, och det är en del av skämtet.',
         '{学生|がくせい}のつなぎは、{特|とく}に{工学系|こうがくけい}の{学科|がっか}でよく{見|み}られます。{色|いろ}でどの{学科|がっか}かがわかり、パーティーのたびにワッペンを{縫|ぬ}いつけます。めったに{洗|あら}わないのも、ジョークの{一部|いちぶ}です。')))
 # nolla: the new student (the first two senses are the digit and the insult)
-add_sense('e.nolla', 3, s('{新入生|しんにゅうせい}', 'En ny student under nollningen.', '{新入生歓迎|しんにゅうせいかんげい}{期間|きかん}の{新|あたら}しい{学生|がくせい}。',
+add_sense('e.nolla', 3, s('{新入生|しんにゅうせい}', 'En student som just har börjat och är helt ny.', '{新入生歓迎|しんにゅうせいかんげい}{期間|きかん}の{新|あたら}しい{学生|がくせい}。',
   'Alla nollor fick en karta över staden.', '{新入生|しんにゅうせい}は{全員|ぜんいん}、{町|まち}の{地図|ちず}をもらいました。',
   lab='ny student', order=3, reg='informal', tags=['studier', 'vardag'],
   expl=('Under nollningen kallas alla nya studenter nollor, och det är inte elakt. Man brukar säga att det beror på att man inte har klarat någon kurs än. När nollningen är slut är man inte längre nolla.',

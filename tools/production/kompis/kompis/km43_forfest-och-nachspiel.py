@@ -74,4 +74,4 @@ kmod('forfest-och-nachspiel', '{前|まえ}パーティーと{二次会|にじ�
   'Hur man pratar om en hel kväll ute med kompisar, från festen före till festen efter: att ta med mat, gå vidare till krogen, visa leg i dörren och äta något sent på natten.',
   '{友|とも}だちと{過|す}ごす{夜|よる}について、{前|まえ}パーティーから{二次会|にじかい}まで{話|はな}せるようになります。{食|た}べ{物|もの}を{持|も}ち{寄|よ}ること、バーへ{移|うつ}ること、{入|い}り{口|ぐち}で{身分証|みぶんしょう}を{見|み}せること、{夜遅|よるおそ}くに{何|なに}か{食|た}べることです。',
   'B1', words, reading, conv, E,
-  factSources=[('På en krog i Sverige måste man vara minst 18 år för att få köpa alkohol; krogen får också bestämma en högre ålder för att komma in.', 'Alkohollagen (2010:1622) 8 kap. 19 §', 'årligen')])
+  factSources=[('På en krog i Sverige måste man vara minst 18 år för att få köpa alkohol; krogen får också bestämma en högre ålder för att komma in.', 'Alkohollagen (2010:1622) 3 kap. 7 §', 'årligen')])
