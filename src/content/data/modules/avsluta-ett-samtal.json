@@ -1,20 +1,20 @@
 {
- "standard": 2,
  "id": "m.avsluta-ett-samtal",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Avsluta ett samtal",
- "titleJa": "{会話|かいわ}を{終|お}える",
- "descriptionSv": "Lär dig avsluta ett samtal på ett vänligt sätt, säga hej då och önska någon något gott.",
- "descriptionJa": "{会話|かいわ}を{感|かん}じよく{終|お}わらせ、さようならを{言|い}って、{相手|あいて}によいことを{願|ねが}う{言|い}い{方|かた}を{学|まな}びます。",
+ "titleJa": "{会話|かいわ}の{終|お}わり{方|かた}",
+ "descriptionSv": "Lär dig avsluta ett samtal eller en träff på ett trevligt sätt och önska någon något gott när ni skiljs.",
+ "descriptionJa": "{会話|かいわ}や{集|あつ}まりを{感|かん}じよく{終|お}わらせ、{別|わか}れるときに{相手|あいて}によいことを{願|ねが}う{言葉|ことば}を{言|い}えるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
-  "kommunikation",
-  "hej då"
+  "kommunikation"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.meddelanden-i-mobilen"
+ ],
  "related": [],
  "recommendedOrder": 1100.037,
  "words": [
@@ -60,93 +60,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Fredag eftermiddag",
+  "titleSv": "Fredag för Omar",
   "paragraphs": [
-   "Det är fredag eftermiddag. Kenji har haft en lång pratstund med Johan i fikarummet. Johan tittar på klockan och säger: – Vi får nog runda av nu. Jag ska inte uppehålla dig längre.",
-   "Kenji går till Maria. – Tack för i dag! säger han. – Trevlig helg! svarar Maria. – Tack, detsamma! Ha det bra! säger Kenji.",
-   "På kvällen träffar Kenji sin vän Yuki på ett kafé. Yuki ska flytta till Tokyo nästa vecka. De tackar för sig när kaféet stänger. – Det var trevligt att ses, säger Kenji. – Lycka till i Tokyo, och ta hand om dig!",
-   "– Hälsa till din familj! säger Yuki. – Vi hörs, eller hur? – Absolut. Vi ses snart igen!",
-   "De skiljs vid tunnelbanan. – Hej då! säger Yuki. Kenji vinkar av henne när tåget åker. Han säger inte adjö, för de ska ju träffas igen."
+   "Det är fredag, och svenskkursen är snart slut för veckan. Läraren Lena tittar på klockan. – Tack för i dag, säger hon. Trevlig helg! – Tack, detsamma! svarar Omar och de andra.",
+   "Saki har ett viktigt möte om ett nytt jobb på måndag. Hon är lite orolig. – Lycka till! säger Omar när de går ut. Du kommer att klara det.",
+   "På vägen hem går Omar förbi sin gamla granne Elsa. Hon är nittio år och har varit sjuk. De har en lång pratstund i köket med kaffe. Efter en timme börjar Omar runda av: – Jag måste nog gå nu. Det var trevligt att ses!",
+   "– Hälsa till din fru! säger Elsa. – Det ska jag göra. Ta hand om dig nu, säger Omar. Ha det bra! Elsa står i fönstret och vinkar när han går.",
+   "På lördag äter Omar och hans fru middag hos några vänner. De pratar och skrattar, och det blir sent. De tackar för sig vid midnatt: – Tack för maten och för en fin kväll!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem säger ”Vi får nog runda av nu”?",
+    "promptSv": "Vad säger Lena när lektionen är slut?",
     "options": [
-     "Maria",
-     "Yuki",
-     "Johan",
-     "Kenji"
+     "Tack för i dag",
+     "Lycka till",
+     "Ta hand om dig",
+     "Hälsa till din fru"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Johan tittar på klockan och säger: – Vi får nog runda av nu.",
-    "explanationJa": "ヨハンです。"
+    "correctIndex": 0,
+    "explanationSv": "– Tack för i dag, säger hon.",
+    "explanationJa": "レーナは「{今日|きょう}はありがとう」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför säger Kenji ”Tack, detsamma!” till Maria?",
+    "promptSv": "Varför säger Omar ”Lycka till” till Saki?",
     "options": [
-     "Han vill ha mer kaffe",
-     "Han förstod inte vad hon sa",
-     "Han önskar henne också en trevlig helg",
-     "Han vill byta ämne"
+     "Hon ska flytta",
+     "Hon är sjuk",
+     "Hon fyller år",
+     "Hon har ett viktigt möte om ett jobb"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Maria säger ”Trevlig helg!”, och Kenji önskar henne samma sak tillbaka.",
-    "explanationJa": "「よい{週末|しゅうまつ}を」に「あなたも」と{返|かえ}しています。"
+    "correctIndex": 3,
+    "explanationSv": "Saki har ett viktigt möte om ett nytt jobb på måndag.",
+    "explanationJa": "サキは{月曜日|げつようび}に{新|あたら}しい{仕事|しごと}についての{大事|だいじ}な{面談|めんだん}があるからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vart ska Yuki flytta?",
-    "options": [
-     "Till Osaka",
-     "Till Göteborg",
-     "Till Tokyo",
-     "Till Kyoto"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Yuki ska flytta till Tokyo nästa vecka.",
-    "explanationJa": "{東京|とうきょう}です。"
+    "focus": "inference",
+    "statementSv": "Omar och Elsa har känt varandra länge.",
+    "correct": true,
+    "explanationSv": "På vägen hem går Omar förbi sin gamla granne Elsa.",
+    "explanationJa": "エルサはオマルの{昔|むかし}の{隣人|りんじん}です。だからオマルは「{会|あ}えてよかった」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför säger Kenji inte adjö till Yuki?",
+    "focus": "usage",
+    "promptSv": "Hur visar Omar hos Elsa att han snart vill gå?",
     "options": [
-     "Han är arg på henne",
-     "Han glömmer det",
-     "Yuki har redan gått",
-     "De ska träffas igen"
+     "Han ringer sin fru",
+     "Han tar mer kaffe",
+     "Han rundar av och säger att han måste gå",
+     "Han säger trevlig helg"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Han säger inte adjö, för de ska ju träffas igen.",
-    "explanationJa": "また{会|あ}うので、「adjö（さようなら）」とは{言|い}いません。"
+    "correctIndex": 2,
+    "explanationSv": "Efter en timme börjar Omar runda av: – Jag måste nog gå nu.",
+    "explanationJa": "1{時間|じかん}{後|ご}、オマルは「そろそろ{行|い}かなくちゃ」と{言|い}って{話|はなし}をしめくくります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Johan vill fortsätta prata länge.",
+    "focus": "detail",
+    "statementSv": "Omar och hans fru går hem från middagen före tio.",
     "correct": false,
-    "explanationSv": "Johan vill runda av och inte uppehålla Kenji längre.",
-    "explanationJa": "ヨハンは{話|はなし}を{終|お}わりにしようとしています。"
+    "explanationSv": "De tackar för sig vid midnatt: – Tack för maten och för en fin kväll!",
+    "explanationJa": "{二人|ふたり}は{夜|よる}の12{時|じ}にお{礼|れい}を{言|い}って{帰|かえ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni avslutar ett samtal på ett vänligt sätt.",
+  "scenarioSv": "Du ska gå hem efter en kväll hos vänner, eller avsluta ett samtal med en granne.",
   "discussionPoints": [
-   "Hur säger man hej då på japanska till en vän och till en chef?",
-   "Vad säger du när du vill avsluta ett samtal utan att vara oartig?",
-   "Säger man något speciellt på fredagar i ditt land?",
-   "Brukar du vinka av gäster när de åker hem?"
+   "Hur säger man på ett trevligt sätt att man vill gå?",
+   "Vad säger du till en vän som ska göra något svårt?",
+   "Vad säger man i Japan när man går från en middag?",
+   "Vem skulle du vilja hälsa till i dag?"
   ]
- }
+ },
+ "standard": 2
 }
