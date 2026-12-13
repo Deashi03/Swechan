@@ -211,6 +211,26 @@ export const KOMPISC: Record<string, string> = {
   'kmc.klara.2': all(rect(4, 86, 112, 26, '#9fd0f0', 3, null), line('M10 96 q6 -3 12 0 M44 102 q6 -3 12 0 M84 96 q6 -3 12 0', C.white, 1.4), rect(4, 80, 18, 32, '#a9c98e', 2, C.ink, 1.4), rect(98, 80, 18, 32, '#a9c98e', 2, C.ink, 1.4),
     rect(16, 78, 88, 6, C.brown, 3, C.ink, 1.4),
     waSway('kmc-klara', 6, g('translate(0 -34)', fig(60, C.green, 'smile', { h: 0.62 }, [[48, 76], [38, 70]], [[72, 76], [82, 70]]))), ok(100, 24, 8)),
+  // ── k37 Sittning och fest ──
+  // sittning: the long table seen from the end – candles, plates and glasses, songbooks open, people in fine clothes on both sides, one stands with a glass.
+  'kmc.sittning.1': all(rect(4, 8, 112, 104, '#4a3a5a', 4, C.ink, 2), path('M44 44 L76 44 L112 112 L8 112 Z', C.white, C.ink, 1.6),
+    ...[[50, 52], [70, 52], [44, 68], [76, 68], [36, 88], [84, 88]].map(([x, y]) => ellipse(x!, y!, 6 + (y! - 44) * 0.1, 2.4 + (y! - 44) * 0.05, '#f3f1ec', C.ink, 1)),
+    ...[[60, 50], [60, 70], [60, 96]].map(([x, y], i) => all(rect(x! - 1.5 - i * 0.4, y! - 10 - i * 3, 3 + i * 0.8, 10 + i * 3, C.white, 1, C.ink, 0.8), path(`M${x} ${y! - 16 - i * 3} q2 3 0 5 q-2 -2 0 -5 Z`, GOLD, null))),
+    ...[[30, 52, C.navy], [24, 72, C.dark], [16, 96, C.navy]].map(([x, y, c], i) => mini(x as number, y as number, c as string, 'smile', 0.7 + i * 0.15)),
+    ...[[90, 52, '#a3243b'], [96, 72, C.navy], [104, 96, '#2f6b4a']].map(([x, y, c], i) => mini(x as number, y as number, c as string, 'laugh', 0.7 + i * 0.15, true)),
+    path('M50 82 L60 78 L70 82 L70 86 L60 82 L50 86 Z', RED, C.ink, 1), wine(46, 104, '#a3243b', 0.8), wine(74, 104, '#a3243b', 0.8),
+    waBob('kmc-sittning', 2, music(24, 26, 0.8, GOLD), music(96, 26, 0.8, GOLD))),
+  // snapsvisa: four friends hold up small glasses and sing together from the songbook before they drink – notes in the air.
+  'kmc.snapsvisa.1': all(ground, rect(6, 88, 108, 6, C.tan, 2, C.ink, 1.6), line('M14 94 L14 112 M106 94 L106 112', C.brown, 3),
+    ...[[22, C.navy, false], [48, '#a3243b', true], [74, C.green, false], [100, C.purple, true]].map(([x, c, l]) => mini(x as number, 74, c as string, 'laugh', 1, l as boolean)),
+    ...[22, 48, 74, 100].map((x) => all(line(`M${x + 8} 86 L${x + 12} 66`, C.ink, 4), line(`M${x + 8} 86 L${x + 12} 66`, C.skin, 2.6), shot(x + 12, 64, 0.9))),
+    path('M50 86 L60 82 L70 86 L70 88 L60 84 L50 88 Z', RED, C.ink, 1),
+    waBob('kmc-snapsvisa', 4, music(22, 30, 1, C.navy), music(54, 22, 1, C.navy), music(86, 30, 1, C.navy))),
+  // bordsherre: at the fine dinner table he sits next to her, turns to her, talks and raises his glass to her; the others at the table are grey.
+  'kmc.bordsherre.1': all(rect(4, 84, 112, 28, C.white, 2, C.ink, 1.6), greyed(mini(14, 72, C.dark, 'smile', 0.9), mini(106, 72, C.dark, 'smile', 0.9, true)),
+    mini(44, 70, C.navy, 'smile', 1.2), mini(76, 70, '#a3243b', 'laugh', 1.2, true), line('M52 86 L60 68', C.ink, 4.4), line('M52 86 L60 68', C.navy, 2.8), wine(60, 70, '#f3e7b0', 0.8), wine(84, 84, '#f3e7b0', 0.8),
+    say(58, 26, 30, 18, 50, 52, all(circle(50, 26, 2.2, C.navy, null), circle(58, 26, 2.2, C.navy, null), circle(66, 26, 2.2, C.navy, null))),
+    ellipse(44, 96, 10, 3, '#f3f1ec', C.ink, 1), ellipse(76, 96, 10, 3, '#f3f1ec', C.ink, 1)),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
