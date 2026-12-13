@@ -26,6 +26,15 @@ const family = (who: 'dad' | 'mum' | 'bro' | 'sis') => {
   const sis = who === 'sis' ? fig(72, C.orange, 'laugh', 0.66, { hairStyle: 'long' }) : grey(72, 0.66, { hairStyle: 'long' });
   return all(ground, dad, mum, bro, sis);
 };
+/** A banknote (x, y = top left). */
+const note = (x: number, y: number, rot = 0, col = '#9fd3a8') => g(`translate(${x} ${y}) rotate(${rot})`, rect(0, 0, 34, 18, col, 2, C.ink, 1.4), circle(17, 9, 5, 'none', '#4f9d69', 1.4), rect(3, 3, 28, 12, 'none', 1, '#4f9d69', 0.8));
+const coin = (x: number, y: number, r = 5) => all(circle(x, y, r, C.gold, C.ink, 1.2), circle(x, y, r * 0.55, 'none', '#b88a20', 1));
+const tableTop = (y = 84) => all(rect(8, y, 104, 6, C.tan, 2, C.ink, 1.8), line(`M16 ${y + 6} L16 112 M104 ${y + 6} L104 112`, C.brown, 3));
+/** A plate of food: meatballs, potatoes and greens. */
+const meal = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, ellipse(0, 0, 22, 7, C.white, C.ink, 1.6), ellipse(0, -1, 15, 4, '#eef0f2', null),
+  ...[-9, -3, 3].map((dx, i) => circle(dx, -4 - (i % 2) * 2, 3.6, '#8a5a34', C.ink, 1)), ellipse(10, -4, 4.5, 3.4, '#f2d27a', C.ink, 1), ellipse(14, -3, 3.5, 2.6, '#f2d27a', C.ink, 1), path('M-14 -3 q3 -5 6 0', '#6fae5a', C.ink, 0.9));
+const fork = (x: number, y: number, rot = 0) => g(`translate(${x} ${y}) rotate(${rot})`, rect(-1, 0, 2, 16, C.silver, 1, C.ink, 0.8), path('M-3 0 L-3 -6 M-1 0 L-1 -6 M1 0 L1 -6 M3 0 L3 -6', 'none', C.ink, 0.9), rect(-3.4, -1, 6.8, 2.4, C.silver, 1, C.ink, 0.8));
+const sparklePair = (x: number, y: number) => all(line(`M${x} ${y - 6} L${x} ${y + 6} M${x - 6} ${y} L${x + 6} ${y}`, C.gold, 2), line(`M${x + 12} ${y + 8} l0 6 M${x + 9} ${y + 11} l6 0`, C.gold, 1.6));
 const ball = (x: number, y: number, r = 6) => all(circle(x, y, r, C.white, C.ink, 1.4), path(`M${x - 2} ${y - 2} l3 -1 l2 2 l-1 3 l-3 0 Z`, C.ink, null));
 
 export const KOMPISB: Record<string, Svg> = {
@@ -52,5 +61,35 @@ export const KOMPISB: Record<string, Svg> = {
   'kmb.farsa': family('dad'),
   /** Family: the mother is in colour. */
   'kmb.morsa': family('mum'),
+  // ── Käk, bärs och stålar ──
+  /** A big plate of everyday food with a fork, steam rising. */
+  'kmb.käk': all(tableTop(86), meal(60, 82, 1.7), fork(100, 70, 20), line('M48 56 q-3 -5 0 -10 q3 -5 0 -10 M60 52 q-3 -5 0 -10 q3 -5 0 -10 M72 56 q-3 -5 0 -10 q3 -5 0 -10', C.grey2, 1.6)),
+  /** Someone eating at a table: the fork goes from the plate to the mouth again and again. */
+  'kmb.käka': all(fig(60, C.green, 'smile', 1), tableTop(84), meal(60, 82, 1.2),
+    moving('kmb-kaka', '0%,100%{transform:translate(0,0)}45%,55%{transform:translate(4px,34px)}', { dur: 2 },
+      line('M71 44 L66 30', C.ink, 6), line('M71 44 L66 30', C.green, 4), circle(66, 30, 3.2, C.skin, C.ink, 1.2), fork(66, 30, -150), circle(64, 16, 2.4, '#8a5a34', C.ink, 0.9))),
+  /** A bowl of popcorn and nuts and an open bag of crisps: salty snacks. */
+  'kmb.snacks': all(tableTop(92),
+    g('translate(30 90)', path('M-16 0 L-12 -30 L12 -30 L16 0 Z', '#e2483d', C.ink, 1.6), path('M-12 -30 L-10 -36 L10 -36 L12 -30', 'none', C.ink, 1.4), circle(0, -16, 6, C.yellow, C.ink, 1.2), ...[-6, 0, 6].map((dx) => ellipse(dx, -38, 4, 3, '#f4cf72', C.ink, 1))),
+    g('translate(78 90)', path('M-24 -14 C-24 2 24 2 24 -14 Z', '#5aa7e8', C.ink, 1.6),
+      ...[[-16, -18], [-8, -21], [0, -19], [8, -22], [16, -18], [-12, -25], [4, -27], [12, -26], [-4, -24]].map(([dx, dy]) => circle(dx!, dy!, 3.6, '#fdf3d8', C.ink, 0.9)),
+      ellipse(-18, -12, 3, 2, '#b5793f', C.ink, 0.8), ellipse(18, -13, 3, 2, '#b5793f', C.ink, 0.8))),
+  /** A glass of beer with foam and a brown bottle. */
+  'kmb.bärs': all(tableTop(94),
+    path('M44 92 L42 46 L70 46 L68 92 Z', '#f2b23c', C.ink, 1.8), path('M40 48 C38 38 48 34 52 40 C54 32 66 34 66 40 C74 38 74 48 70 48 Z', C.white, C.ink, 1.6),
+    path('M70 56 C80 56 80 78 69 78', 'none', C.ink, 2.4), ...[[52, 70], [58, 80], [60, 62]].map(([x, y]) => circle(x!, y!, 1.6, '#fde7a8', null)),
+    path('M86 92 L86 66 C86 60 90 58 90 52 L90 40 L96 40 L96 52 C96 58 100 60 100 66 L100 92 Z', '#7a4a22', C.ink, 1.6), rect(87, 70, 12, 10, '#f2e3c0', 1, C.ink, 1)),
+  /** A big pile of banknotes and coins. */
+  'kmb.stålar': all(ground, note(18, 90, -6), note(40, 92, 4), note(62, 88, -3, '#b7dfa0'), note(30, 80, 8), note(52, 76, -8, '#b7dfa0'), note(36, 64, 3),
+    coin(90, 104, 6), coin(100, 98, 6), coin(94, 90, 6), coin(16, 106, 5), sparklePair(60, 50)),
+  /** A price tag with a number and the coins that pay it. */
+  'kmb.spänn': all(ground, g('translate(48 46) rotate(-10)', path('M-22 -14 L18 -14 L30 0 L18 14 L-22 14 Z', C.white, C.ink, 1.8), circle(20, 0, 3, C.paper, C.ink, 1.2), T(-4, 8, '50', 20, C.ink)),
+    coin(30, 100, 9), coin(52, 102, 9), coin(74, 100, 9), coin(96, 102, 9), coin(63, 88, 9)),
+  /** A wallet so full of money that notes stick out of it. */
+  'kmb.kosing': all(ground, note(30, 40, -20), note(52, 34, 10, '#b7dfa0'), note(40, 30, -4),
+    rect(20, 50, 80, 50, '#7a4a22', 6, C.ink, 2), path('M64 62 L100 62 L100 88 L64 88 C58 88 58 62 64 62 Z', '#8f5a2c', C.ink, 1.6), circle(70, 75, 3, C.gold, C.ink, 1.2), sparklePair(96, 26)),
+  /** A sack of money with coins spilling out. */
+  'kmb.deg.2': all(ground, path('M36 110 C20 110 22 72 44 60 L40 48 L80 48 L76 60 C98 72 100 110 84 110 Z', C.beige, C.ink, 2), path('M42 52 L78 52', 'none', '#a0673d', 3),
+    circle(60, 86, 12, C.gold, C.ink, 1.6), circle(60, 86, 7, 'none', '#b88a20', 1.4), coin(98, 106, 6), coin(106, 98, 5), coin(16, 106, 6), note(70, 32, 20), note(28, 34, -14, '#b7dfa0')),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
