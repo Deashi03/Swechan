@@ -1,5 +1,9 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.alpin.1', explanation={
+    'sv': 'Alpin betyder att något hör till höga berg, och ordet kommer från Alperna. Man talar om ett alpint landskap och alpina växter, och den som åker skidor nerför branta backar åker alpint. Ordet används också om höga berg i andra delar av världen.',
+    'ja': '「alpin」は、{高|たか}い{山|やま}に{関係|かんけい}があるという{意味|いみ}で、アルプス（Alperna）から{来|き}た{言葉|ことば}です。「ett alpint landskap（{高山|こうざん}の{景色|けしき}）」「alpina växter（{高山植物|こうざんしょくぶつ}）」のように{使|つか}い、{急|きゅう}な{坂|さか}をスキーで{滑|すべ}り{降|お}りることを「åka alpint（アルペンスキーをする）」と{言|い}います。アルプス{以外|いがい}の{高|たか}い{山|やま}についても{使|つか}います。'})
+fix('s.lavin.2', examples=[{'sv': 'Efter beslutet kom en lavin av arga brev.', 'ja': 'その{決定|けってい}のあと、{怒|おこ}った{手紙|てがみ}が{殺到|さっとう}しました。'}])
 fix('s.linbana.1', defSv='Små vagnar som hänger i en tjock kabel och åker upp och ner för en sluttning.')
 fix('s.bestiga.1',
     examples=[{'sv': 'Den förste som besteg väggen fick en belöning.', 'ja': '{最初|さいしょ}に{城壁|じょうへき}を{登|のぼ}りきった{者|もの}は{褒美|ほうび}をもらいました。'},

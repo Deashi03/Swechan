@@ -29,9 +29,10 @@ fix('s.laddningstid.2', examples=[
     {'sv': 'Stora bilder gör laddningstiden längre.', 'ja': '{大|おお}きな{画像|がぞう}があると{読|よ}み{込|こ}み{時間|じかん}が{長|なが}くなります。'},
     {'sv': 'Vi måste korta laddningstiden på vår webbplats.', 'ja': '{私|わたし}たちのウェブサイトの{読|よ}み{込|こ}み{時間|じかん}を{短|みじか}くしなければなりません。'}],
     explanation={
-    'sv': 'Laddningstiden är de sekunder man väntar innan sidan syns. Är laddningstiden lång lämnar många besökare sidan. Ordet används också om tiden det tar att fylla ett batteri med el.',
-    'ja': '{読|よ}み{込|こ}み{時間|じかん}とは、ページが{表示|ひょうじ}されるまで{待|ま}つ{数秒|すうびょう}のことです。これが{長|なが}いと、{多|おお}くの{訪問者|ほうもんしゃ}はページを{離|はな}れてしまいます。バッテリーの{充電|じゅうでん}にかかる{時間|じかん}についても{使|つか}われます。'})
-fix('s.laddningstid.1', defSv='Den tid det tar att fylla ett batteri med el, till exempel i en mobil eller en bil.')
+    'sv': 'Laddningstiden är de sekunder man väntar innan sidan syns. Är laddningstiden lång lämnar många besökare sidan. Ordet används också om tiden det tar att fylla en mobil eller en bil med el.',
+    'ja': '{読|よ}み{込|こ}み{時間|じかん}とは、ページが{表示|ひょうじ}されるまで{待|ま}つ{数秒|すうびょう}のことです。これが{長|なが}いと、{多|おお}くの{訪問者|ほうもんしゃ}はページを{離|はな}れてしまいます。スマホや{車|くるま}に{電気|でんき}をためるのにかかる{時間|じかん}についても{使|つか}われます。'})
+fix('s.laddningstid.1', defSv='Den tid det tar att fylla till exempel en mobil eller en bil med el.',
+    defJa='スマホや{電気自動車|でんきじどうしゃ}などに{電気|でんき}をためるのにかかる{時間|じかん}。')
 
 reading = ('Sidor som svarar', [
  'En webbsida som bara är byggd med HTML och en stilmall är statisk. Den visar samma text och samma bilder för alla, tills någon ändrar koden. För att sidan ska kunna göra något medan man använder den behövs ett skriptspråk. Det vanligaste skriptspråket på webben är JavaScript, och det körs direkt i webbläsaren.',

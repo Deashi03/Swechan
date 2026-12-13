@@ -1,8 +1,11 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
 # utan spetsiga (som adjektiv), grekiskan
+fix('s.rätvinklig.1', examples=[{'sv': 'En rätvinklig triangel har en rät vinkel, alltså 90 grader.', 'ja': '{直角三角形|ちょっかくさんかくけい}には、90{度|ど}の{角|かく}、つまり{直角|ちょっかく}が{一|ひと}つあります。'}],
+    explanation={'sv': 'En rätvinklig triangel har en rät vinkel på 90 grader, alltså ett hörn som på ett papper. De andra två vinklarna är tillsammans 90 grader. Den längsta sidan ligger mitt emot den räta vinkeln.',
+                 'ja': '「rätvinklig」な{三角形|さんかくけい}には90{度|ど}の{直角|ちょっかく}、つまり{紙|かみ}の{角|かど}のような{角|かく}があります。ほかの2つの{角|かく}を{合|あ}わせると90{度|ど}です。いちばん{長|なが}い{辺|へん}は{直角|ちょっかく}の{向|む}かい{側|がわ}にあります。'})
 fix('s.trubbvinklig.1', explanation={
-    'sv': 'En trubbvinklig triangel har en vinkel som är större än 90 grader. Den kan bara ha en sådan vinkel, eftersom alla tre vinklarna tillsammans är 180 grader. De två andra är då spetsiga vinklar.',
+    'sv': 'En trubbvinklig triangel har en trubbig vinkel, alltså en som är större än 90 grader. Den kan bara ha en trubbig vinkel, eftersom alla tre vinklarna tillsammans är 180 grader. De två andra är då spetsiga vinklar.',
     'ja': '{鈍角三角形|どんかくさんかくけい}には、90{度|ど}より{大|おお}きい{角|かく}が{一|ひと}つあります。3つの{角|かく}の{合計|ごうけい}は180{度|ど}なので、そういう{角|かく}は{一|ひと}つしかありえず、ほかの2つの{角|かく}は{鋭角|えいかく}になります。'})
 fix('s.hypotenusa.1', explanation={
     'sv': 'Hypotenusan finns bara i rätvinkliga trianglar. Den ligger mitt emot den räta vinkeln och är alltid den längsta sidan. Ordet används nästan bara i matematiken.',

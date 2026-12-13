@@ -7,11 +7,11 @@ fix('s.rösta-blankt.1', explanation={
     'ja': '「rösta blankt」は、{投票所|とうひょうじょ}には{行|い}くものの、どの{党|とう}も{選|えら}ばないことです。そのための{名前|なまえ}のない{用紙|ようし}があります。{白票|はくひょう}は{数|かぞ}えられて{統計|とうけい}に{出|で}ますが、どの{党|とう}の{得|とく}にもなりません。どの{党|とう}にも{満足|まんぞく}していないことを{示|しめ}すために{白票|はくひょう}を{投|とう}じる{人|ひと}もいます。'})
 fix('s.förtidsrösta.1', defSv='Rösta före valdagen, på ett särskilt ställe för det.',
     defJa='{投票日|とうひょうび}より{前|まえ}に、そのための{特別|とくべつ}な{場所|ばしょ}で{投票|とうひょう}する。',
-    examples=[{'sv': 'Vi förtidsröstade på stationen i lördags.', 'ja': '{私|わたし}たちは{先週|せんしゅう}の{土曜日|どようび}に{駅|えき}で{期日前投票|きじつぜんとうひょう}をしました。'},
+    examples=[{'sv': 'Vi förtidsröstade i köpcentrumet i lördags.', 'ja': '{私|わたし}たちは{先週|せんしゅう}の{土曜日|どようび}にショッピングセンターで{期日前投票|きじつぜんとうひょう}をしました。'},
               {'sv': 'Hon ska förtidsrösta, eftersom hon reser bort på valdagen.', 'ja': '{彼女|かのじょ}は{投票日|とうひょうび}に{旅行|りょこう}に{出|で}かけるので、{期日前投票|きじつぜんとうひょう}をするつもりです。'}],
     explanation={
-    'sv': 'I Sverige kan alla förtidsrösta under några veckor före valdagen. Det finns särskilda platser för det, till exempel i köpcentrum och på stationer. Många förtidsröstar för att de ska resa eller arbeta på valdagen, men man behöver inte ha något skäl.',
-    'ja': 'スウェーデンでは、{投票日|とうひょうび}の{数週間前|すうしゅうかんまえ}から{誰|だれ}でも{期日前投票|きじつぜんとうひょう}ができます。ショッピングセンターや{駅|えき}などに{専用|せんよう}の{場所|ばしょ}があります。{投票日|とうひょうび}に{旅行|りょこう}や{仕事|しごと}があるので{利用|りよう}する{人|ひと}が{多|おお}いですが、{理由|りゆう}は{必要|ひつよう}ありません。'})
+    'sv': 'I Sverige kan alla förtidsrösta under några veckor före valdagen. Det finns särskilda platser för det, till exempel i köpcentrum och i stadshuset. Många förtidsröstar för att de ska resa eller arbeta på valdagen, men man behöver inte ha något skäl.',
+    'ja': 'スウェーデンでは、{投票日|とうひょうび}の{数週間前|すうしゅうかんまえ}から{誰|だれ}でも{期日前投票|きじつぜんとうひょう}ができます。ショッピングセンターや{市役所|しやくしょ}などに{専用|せんよう}の{場所|ばしょ}があります。{投票日|とうひょうび}に{旅行|りょこう}や{仕事|しごと}があるので{利用|りよう}する{人|ひと}が{多|おお}いですが、{理由|りゆう}は{必要|ひつよう}ありません。'})
 fix('s.budröst.1', examples=[
     {'sv': 'Morfar är sjuk, så mamma lämnar hans budröst.', 'ja': '{祖父|そふ}は{病気|びょうき}なので、{母|はは}が{代|か}わりに{祖父|そふ}の{票|ひょう}を{届|とど}けます。'},
     {'sv': 'Den som är sjuk kan rösta med en budröst.', 'ja': '{病気|びょうき}の{人|ひと}は、{代|か}わりに{票|ひょう}を{届|とど}けてもらう{方法|ほうほう}で{投票|とうひょう}できます。'}],
@@ -24,7 +24,7 @@ paras = [
  'Den första väljaren kommer med sitt röstkort. Hon tar några valsedlar och går bakom valskärmen. Där väljer hon en valsedel, kryssar kanske en person på den och lägger den i ett valkuvert. Ingen ser vilket parti hon väljer. Det kallas valhemligheten, och den gör att alla kan rösta som de själva vill.',
  'Sedan visar hon sin legitimation för Kenji. Han letar upp hennes namn i röstlängden och markerar att hon har röstat. På så sätt kan ingen rösta två gånger. Till sist lägger Kenji hennes kuvert i valurnan.',
  'Under dagen kommer en man med en budröst från sin mamma, som är sjuk och inte kan gå ut. En ung kvinna berättar att hon röstar blankt, eftersom hon inte tycker om något av partierna. Hennes röst räknas, men den hjälper inget parti.',
- 'Många har redan röstat. Under några veckor före valdagen kunde alla förtidsrösta, till exempel i köpcentrum och på stationer. När vallokalen stänger klockan åtta öppnar Kenji och de andra röstmottagarna valurnan och börjar räkna rösterna.']
+ 'Många har redan röstat. Under några veckor före valdagen kunde alla förtidsrösta, till exempel i köpcentrum och i stadshuset. När vallokalen stänger klockan åtta öppnar Kenji och de andra röstmottagarna valurnan och börjar räkna rösterna.']
 qs = [
  ch('q1', 'detail', 'När får valurnan öppnas?', ['När vallokalen har stängt på kvällen', 'Klockan sju på morgonen', 'När den första väljaren har röstat', 'När någon vill se hur det går'],
     'Valurnan är tom och stängd, och ingen får öppna den förrän vallokalen har stängt på kvällen.', '{投票箱|とうひょうばこ}は、{夜|よる}に{投票所|とうひょうじょ}が{閉|し}まるまで{誰|だれ}も{開|あ}けてはいけません。'),

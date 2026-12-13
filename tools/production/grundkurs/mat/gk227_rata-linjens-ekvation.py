@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.kryss.1', examples=[{'sv': 'Ett kryss över en bild betyder ”inte”.', 'ja': '{絵|え}の{上|うえ}のバツ{印|じるし}は「{不可|ふか}」という{意味|いみ}です。'}])
+# s.graf.2 hör till en modul utanför Grundkursen men visas på ordkortet för s.graf.1.
+fix('s.graf.2', examples=[{'sv': 'En karta över tunnelbanan kan ses som en graf.', 'ja': '{地下鉄|ちかてつ}の{路線図|ろせんず}はグラフと{見|み}ることができます。'}])
 # utan återge; "ax" lästes som ett ord: skrivs a · x
 fix('s.spegla.3', defSv='Visa hur något är, till exempel en känsla eller en tid.',
     defJa='{感情|かんじょう}や{時代|じだい}などが、どうであるかを{示|しめ}す。')

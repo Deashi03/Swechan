@@ -3,7 +3,7 @@ from gk import *
 # Orden och deras andra betydelser: utan halten, formel, skicklig, apotek, paket, säkring, styck, förpackning, symbol, geometrin, alternativen
 fix('s.gränsvärde.1', examples=[
     {'sv': 'Luften var så dålig i går att den var över gränsvärdet.', 'ja': '{昨日|きのう}は{空気|くうき}がとても{悪|わる}く、{基準値|きじゅんち}を{超|こ}えていました。'},
-    {'sv': 'Halterna på den stora gatan var över gränsvärdet flera dagar i mars.', 'ja': 'その{大通|おおどお}りでは、3{月|がつ}に{何日|なんにち}も{基準値|きじゅんち}を{超|こ}えました。'}],
+    {'sv': 'Smutsen i luften på den stora gatan var över gränsvärdet flera dagar i mars.', 'ja': 'その{大通|おおどお}りでは、3{月|がつ}に{何日|なんにち}も{空気|くうき}の{汚|よご}れが{基準値|きじゅんち}を{超|こ}えました。'}],
     explanation={'sv': 'Ett gränsvärde är en gräns som myndigheter har bestämt. Om det finns mer av ett ämne än gränsvärdet, kan det vara farligt, och då måste man göra något. Man säger att något ligger under eller över gränsvärdet.',
                  'ja': '「gränsvärde」は、{役所|やくしょ}などが{決|き}めた{限度|げんど}です。ある{物質|ぶっしつ}がこれより{多|おお}いと{危険|きけん}かもしれないので、{対策|たいさく}が{必要|ひつよう}になります。「under／över gränsvärdet（{基準値|きじゅんち}{以下|いか}／{以上|いじょう}）」のように{使|つか}います。'})
 fix('s.storhet.1', explanation={

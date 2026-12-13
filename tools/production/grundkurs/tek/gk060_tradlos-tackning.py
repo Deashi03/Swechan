@@ -9,8 +9,8 @@ fix('s.räckvidd.3', defSv='Hur långt signalen når från en router eller någo
     defJa='ルーターなど、{無線|むせん}で{送|おく}るものの{電波|でんぱ}が、どのくらい{遠|とお}くまで{届|とど}くか。',
     explanation={'sv': 'Om wifit fungerar i vardagsrummet men inte i sovrummet längst bort, når routerns räckvidd inte ända dit. Väggar och golv gör räckvidden kortare, och en extra router kan göra den längre. Räckvidd handlar om hur långt en signal når, inte om hur bra den är på just en plats.',
                  'ja': 'Wi-Fiが{居間|いま}では{使|つか}えるのに、いちばん{奥|おく}の{寝室|しんしつ}では{使|つか}えないなら、ルーターの{電波|でんぱ}がそこまで{届|とど}いていないのです。{壁|かべ}や{床|ゆか}があると{届|とど}く{距離|きょり}は{短|みじか}くなり、ルーターをもう{一台|いちだい}{置|お}くと{長|なが}くなります。「räckvidd」は{電波|でんぱ}がどこまで{届|とど}くかのことで、ある{場所|ばしょ}での{電波|でんぱ}の{良|よ}さのことではありません。'})
-fix('s.räckvidd.1', defSv='Hur långt en bil som går på el kan köra innan batteriet är tomt.',
-    defJa='{電気|でんき}で{走|はし}る{車|くるま}が、バッテリーがなくなるまでにどのくらい{走|はし}れるか。')
+fix('s.räckvidd.1', defSv='Hur långt en bil som går på el kan köra innan den behöver mer el.',
+    defJa='{電気|でんき}で{走|はし}る{車|くるま}が、{電気|でんき}がなくなるまでにどのくらい{走|はし}れるか。')
 fix('s.räckvidd.2', defSv='Hur många personer som ser något på nätet, till exempel en film eller en bild.',
     defJa='{動画|どうが}や{画像|がぞう}など、ネット{上|じょう}のものを{何人|なんにん}が{見|み}るか。')
 fix('s.radiovåg.1', defSv='En våg som vi inte kan se eller höra, och som används för radio, tv och mobiler.',
@@ -29,7 +29,7 @@ fix('s.störning.2', defSv='Något som gör signalen från en router eller en mo
 fix('s.störning.1', examples=[{'sv': 'Grannarna klagade på störningar varje natt.', 'ja': '{近所|きんじょ}の{人|ひと}たちは、{毎晩|まいばん}の{騒音|そうおん}について{苦情|くじょう}を{言|い}いました。'},
                               {'sv': 'Om störningarna fortsätter, måste familjen kanske flytta.', 'ja': '{騒音|そうおん}が{続|つづ}くと、その{家族|かぞく}は{引|ひ}っ{越|こ}さなければならないかもしれません。'}])
 fix('s.täckning.2', explanation={
-    'sv': 'Om du står i en källare och samtalet bryts, eller om mobilen visar att du inte kan ringa ute i skogen, då har du ingen täckning. I städerna är täckningen oftast bra, men ute på landet och under marken kan den vara dålig. Räckvidd handlar om hur långt en router eller mast når; täckning handlar om att signalen finns just där du är.',
+    'sv': 'Om du står i källaren och samtalet bryts, eller om mobilen visar att du inte kan ringa ute i skogen, då har du ingen täckning. I städerna är täckningen oftast bra, men ute på landet och under marken kan den vara dålig. Räckvidd handlar om hur långt en router eller mast når; täckning handlar om att signalen finns just där du är.',
     'ja': '{地下室|ちかしつ}で{通話|つうわ}が{切|き}れたり、{森|もり}の{中|なか}でスマホが{電話|でんわ}をかけられないと{表示|ひょうじ}したりしたら、それは「ingen täckning（{圏外|けんがい}）」です。{町|まち}ではたいてい{電波|でんぱ}が{良|よ}いですが、{田舎|いなか}や{地下|ちか}では{悪|わる}いことがあります。「räckvidd」はルーターや{基地局|きちきょく}の{電波|でんぱ}がどこまで{届|とど}くかで、「täckning」はあなたがいるその{場所|ばしょ}に{電波|でんぱ}があるかどうかです。'})
 fix('s.streck.2', defSv='De små strecken på mobilen som visar hur bra kontakt man har med nätet.',
     defJa='ネットにどのくらいよくつながっているかを{示|しめ}す、スマホの{小|ちい}さな{棒|ぼう}。')

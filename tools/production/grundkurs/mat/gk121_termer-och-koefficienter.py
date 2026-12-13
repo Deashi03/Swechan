@@ -10,9 +10,15 @@ fix('s.koefficient.2', examples=[
     {'sv': 'I 2H₂O är koefficienten 2.', 'ja': '2H₂Oの{係数|けいすう}は2です。'},
     {'sv': 'Han ändrade koefficienterna tills det fanns lika många atomer på båda sidor.', 'ja': '{彼|かれ}は、{両側|りょうがわ}の{原子|げんし}の{数|かず}が{同|おな}じになるまで{係数|けいすう}を{変|か}えました。'}])
 # s.utelämna.1 (från m.kritiskt-lasa-en-nyhet): utan vilseleda
+fix('s.fast-avgift.1', explanation={
+    'sv': 'En fast avgift är lika stor varje gång, hur mycket man än använder. Ett exempel är det man betalar för mobilen varje månad, även om man inte ringer. Motsatsen är en avgift som ändras.',
+    'ja': '「fast avgift（{固定料金|こていりょうきん}）」は、どれだけ{使|つか}っても{毎回|まいかい}{同|おな}じ{金額|きんがく}です。たとえば、{電話|でんわ}をかけなくても{毎月|まいつき}{払|はら}う{携帯電話|けいたいでんわ}の{料金|りょうきん}です。{反対|はんたい}は、{変|か}わる{料金|りょうきん}です。'})
+fix('s.utelämna.1', examples=[
+    {'sv': 'Artikeln utelämnade att forskaren fick betalt av företaget.', 'ja': 'その{記事|きじ}は、{研究者|けんきゅうしゃ}が{会社|かいしゃ}からお{金|かね}をもらっていたことを{書|か}きませんでした。'},
+    {'sv': 'Viktiga uppgifter hade utelämnats ur texten.', 'ja': '{文章|ぶんしょう}からは{大事|だいじ}な{情報|じょうほう}が{省|はぶ}かれていました。'}])
 fix('s.utelämna.1', explanation={
-    'sv': 'Att utelämna något betyder att man låter bli att ta med det. Ibland är det för att texten ska bli kort, men ibland är det för att lura läsaren. Det som en text utelämnar kan vara lika viktigt som det den säger. Ordet är formellt.',
-    'ja': '「utelämna」は、{何|なに}かを{含|ふく}めないでおくことです。{文章|ぶんしょう}を{短|みじか}くするためのこともありますが、{読|よ}む{人|ひと}をだますためのこともあります。{文章|ぶんしょう}が{書|か}かなかったことは、{書|か}いたことと{同|おな}じくらい{大切|たいせつ}な{場合|ばあい}があります。かたい{言葉|ことば}です。'})
+    'sv': 'Att utelämna något betyder att man låter bli att ta med det. Ibland är det för att texten ska bli kort, men ibland är det för att läsaren inte ska få veta allt. Det som en text utelämnar kan vara lika viktigt som det den säger. Ordet är formellt.',
+    'ja': '「utelämna」は、{何|なに}かを{含|ふく}めないでおくことです。{文章|ぶんしょう}を{短|みじか}くするためのこともありますが、{読|よ}む{人|ひと}にすべてを{知|し}らせないためのこともあります。{文章|ぶんしょう}が{書|か}かなかったことは、{書|か}いたことと{同|おな}じくらい{大切|たいせつ}な{場合|ばあい}があります。かたい{言葉|ことば}です。'})
 reading = ('Termer och koefficienter', [
  'Ett gym har en fast avgift på 200 kronor i månaden. Dessutom kostar varje besök 30 kronor. Hur mycket man betalar varierar, eftersom det beror på hur många gånger man går dit. Antalet besök kan vi kalla x. Då är x en variabel, alltså en bokstav som står för ett tal som kan ändras.',
  'Priset för en månad kan man skriva som ett algebraiskt uttryck: 200 + 30x. Uttrycket har två termer, 200 och 30x. Termerna skiljs åt av plus eller minus. Talet 30 framför x kallas koefficient. Det visar vad man ska ta x gånger.',

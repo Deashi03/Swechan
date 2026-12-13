@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.ATP.1', explanation={
+    'sv': 'Man kan tänka på ATP som cellens pengar: cellen gör ATP i mitokondrierna och använder det när den behöver energi, till exempel när en muskel drar ihop sig. Kroppen gör av med väldigt mycket ATP varje dag.',
+    'ja': 'ATPは{細胞|さいぼう}のお{金|かね}のようなものだと{考|かんが}えるとわかりやすいでしょう。{細胞|さいぼう}はミトコンドリアでATPをつくり、{筋肉|きんにく}が{縮|ちぢ}むときなど、エネルギーが{必要|ひつよう}なときにそれを{使|つか}います。{体|からだ}は{毎日|まいにち}とても{多|おお}くのATPを{使|つか}っています。'})
 fix('s.glukos.1',
     examples=[{'sv': 'Kroppen gör om maten till glukos.', 'ja': '{体|からだ}は{食|た}べ{物|もの}をグルコースに{変|か}えます。'},
               {'sv': 'Cellerna använder glukos för att få energi.', 'ja': '{細胞|さいぼう}はエネルギーを{得|え}るためにグルコースを{使|つか}います。'}],

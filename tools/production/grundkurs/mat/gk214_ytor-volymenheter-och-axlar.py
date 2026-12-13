@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.kubikmeter.1', examples=[{'sv': 'Det får plats 20 kubikmeter i flyttbilen.', 'ja': 'その{引|ひ}っ{越|こ}しトラックには20{立方|りっぽう}メートル{入|はい}ります。'}])
 # utan pyramid, korsar, ursprung
 fix('s.basyta.1', explanation={
     'sv': 'Basytan är den yta som en kropp står på. För en cylinder är basytan en cirkel, och för en kub är den en kvadrat. När man räknar volym använder man ofta basytans area gånger höjden.',
@@ -13,14 +14,14 @@ fix('s.origo.1', explanation={
 reading = ('Ytor, volym och axlar', [
  'En geometrisk kropp har flera ytor. Den yta som kroppen står på kallas basyta. De ytor som står på sidorna kallas sidoytor. Ett prisma har två likadana månghörningar som botten och topp, och rektanglar som sidoytor. Ett prisma med trianglar i båda ändarna ser ut som ett tält.',
  'Om man vill måla en låda, måste man veta begränsningsytan, alltså arean av alla ytor tillsammans. En kub med kanten 2 decimeter har sex ytor på 2 · 2 = 4 kvadratdecimeter. Begränsningsytan är alltså 6 · 4 = 24 kvadratdecimeter.',
- 'Volym mäter man till exempel i kubikcentimeter, kubikdecimeter eller kubikmeter. En kubikdecimeter är lika mycket som en liter, och den rymmer 1 000 kubikcentimeter, eftersom 10 · 10 · 10 = 1 000. En kubikmeter är en kub där varje kant är en meter. Den rymmer 1 000 liter.',
+ 'Volym mäter man till exempel i kubikcentimeter, kubikdecimeter eller kubikmeter. En kubikdecimeter är lika mycket som en liter, och i den får 1 000 kubikcentimeter plats, eftersom 10 · 10 · 10 = 1 000. En kubikmeter är en kub där varje kant är en meter. I den får 1 000 liter plats.',
  'I ett koordinatsystem finns det två tallinjer. X-axeln är vågrät och går från vänster till höger. Y-axeln är lodrät och går nerifrån och upp. Den punkt där axlarna skär varandra kallas origo. Där är båda talen noll, och man skriver punkten (0, 0).'],
  [ch('q1', 'detail', 'Vad kallas den yta som en kropp står på?', ['Basyta', 'Sidoyta', 'Begränsningsyta', 'Origo'],
      'Den yta som kroppen står på kallas basyta.', '{立体|りったい}が{乗|の}っている{面|めん}は{底面|ていめん}です。'),
   ch('q2', 'inference', 'En kub har kanten 3 centimeter. Hur stor är begränsningsytan?', ['54 kvadratcentimeter', '9 kvadratcentimeter', '27 kvadratcentimeter', '36 kvadratcentimeter'],
      'Om man vill måla en låda, måste man veta begränsningsytan, alltså arean av alla ytor tillsammans.', '1つの{面|めん}は3 × 3 = 9{平方|へいほう}センチで、{面|めん}が6つあるので9 × 6 = 54{平方|へいほう}センチです。'),
   ch('q3', 'detail', 'Hur många kubikcentimeter är en kubikdecimeter?', ['1 000', '10', '100', '10 000'],
-     'En kubikdecimeter är lika mycket som en liter, och den rymmer 1 000 kubikcentimeter, eftersom 10 · 10 · 10 = 1 000.', '10 × 10 × 10 = 1 000なので、1{立方|りっぽう}デシメートルは1 000{立方|りっぽう}センチメートルです。'),
+     'En kubikdecimeter är lika mycket som en liter, och i den får 1 000 kubikcentimeter plats, eftersom 10 · 10 · 10 = 1 000.', '10 × 10 × 10 = 1 000なので、1{立方|りっぽう}デシメートルは1 000{立方|りっぽう}センチメートルです。'),
   tf('q4', 'detail', 'Y-axeln är vågrät.', False,
      'Y-axeln är lodrät och går nerifrån och upp.', 'y{軸|じく}は{縦|たて}の{軸|じく}で、{下|した}から{上|うえ}へ{向|む}かいます。'),
   ch('q5', 'usage', 'Vilket ord passar? ”Punkten (0, 0) kallas …”', ['origo', 'basyta', 'prisma', 'x-axeln'],

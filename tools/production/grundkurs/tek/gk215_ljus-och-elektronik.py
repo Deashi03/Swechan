@@ -8,19 +8,19 @@ fix('s.dimbar.1', defSv='Om en lampa är dimbar, kan man göra ljuset svagare oc
     examples=[{'sv': 'Köp en dimbar LED-lampa om du har ett reglage för ljuset.', 'ja': '{明|あか}るさを{変|か}えるつまみがあるなら、{調光|ちょうこう}できるLED{電球|でんきゅう}を{買|か}ってください。'},
               {'sv': 'Lampan i sovrummet är inte dimbar, så den flimrar.', 'ja': '{寝室|しんしつ}の{電球|でんきゅう}は{調光|ちょうこう}{対応|たいおう}ではないので、ちらつきます。'}],
     explanation={
-    'sv': 'Alla LED-lampor går inte att dimma. Om man sätter en vanlig LED-lampa i en lampa med ett sådant reglage, kan den flimra, surra eller gå sönder. Därför står det på lådan om lampan är dimbar. Gamla glödlampor gick alltid att dimma.',
+    'sv': 'Alla LED-lampor är inte dimbara. Om man sätter en vanlig LED-lampa i en lampa med ett sådant reglage, kan den flimra, surra eller gå sönder. Därför står det på lådan om lampan är dimbar. Gamla glödlampor var alltid dimbara.',
     'ja': 'すべてのLED{電球|でんきゅう}が{調光|ちょうこう}できるわけではありません。{普通|ふつう}のLED{電球|でんきゅう}を{調光|ちょうこう}つまみ{付|つ}きの{照明|しょうめい}に{付|つ}けると、ちらついたり、ジーという{音|おと}がしたり、{壊|こわ}れたりすることがあります。そのため、{箱|はこ}には{調光|ちょうこう}できるかどうかが{書|か}いてあります。{昔|むかし}の{白熱電球|はくねつでんきゅう}はいつも{調光|ちょうこう}できました。'})
 fix('s.varmvit.1', defSv='Om ljus är varmvitt, är det lite gult och mjukt, som från en glödlampa eller ett levande ljus.',
     explanation={
     'sv': 'Varmvitt ljus är lite gult och känns mysigt, och det är vanligt i svenska hem. Kallvitt ljus är lite blått och vanligt på kontor och i badrum. På lådan står ofta ett tal för ljusets färg: ju lägre tal, desto varmare ljus.',
     'ja': '{電球色|でんきゅういろ}の{光|ひかり}は{黄色|きいろ}っぽく、くつろいだ{感|かん}じがして、スウェーデンの{家|いえ}でよく{使|つか}われます。{昼白色|ちゅうはくしょく}や{昼光色|ちゅうこうしょく}のような{青白|あおじろ}い{光|ひかり}（kallvitt）は、オフィスや{浴室|よくしつ}によく{使|つか}われます。{箱|はこ}には{光|ひかり}の{色|いろ}を{表|あらわ}す{数字|すうじ}が{書|か}かれていることが{多|おお}く、{数字|すうじ}が{低|ひく}いほど{暖|あたた}かい{色|いろ}になります。'})
-fix('s.transistor.1', defSv='En liten del av halvledare som kan förstärka en signal eller fungera som en brytare utan delar som rör sig.',
-    defJa='{半導体|はんどうたい}でできた{小|ちい}さな{部品|ぶひん}。{信号|しんごう}を{増幅|ぞうふく}したり、{動|うご}く{部分|ぶぶん}のないスイッチとして{働|はたら}いたりする。',
+fix('s.transistor.1', defSv='En liten del av halvledare som kan göra en signal starkare eller fungera som en brytare utan delar som rör sig.',
+    defJa='{半導体|はんどうたい}でできた{小|ちい}さな{部品|ぶひん}。{信号|しんごう}を{強|つよ}くしたり、{動|うご}く{部分|ぶぶん}のないスイッチとして{働|はたら}いたりする。',
     examples=[{'sv': 'En modern dator innehåller mer än tusen miljoner transistorer.', 'ja': '{最新|さいしん}のコンピューターには、10{億|おく}を{超|こ}えるトランジスタが{入|はい}っています。'},
               {'sv': 'För varje år får det plats fler transistorer i en dator.', 'ja': '{年|とし}を{追|お}うごとに、コンピューターにより{多|おお}くのトランジスタが{入|はい}るようになっています。'}],
     explanation={
-    'sv': 'En transistor har tre ben. En liten ström på det ena benet styr en mycket större ström genom de två andra. Därför kan den förstärka ljudet i en radio eller slå av och på strömmen väldigt många gånger i sekunden i en dator. En diod släpper bara igenom ström åt ett håll, men en transistor kan man styra.',
-    'ja': 'トランジスタには{足|あし}が{三本|さんぼん}あります。{一本|いっぽん}の{足|あし}に{流|なが}れる{小|ちい}さな{電流|でんりゅう}が、{残|のこ}りの{二本|にほん}を{通|とお}るずっと{大|おお}きな{電流|でんりゅう}を{制御|せいぎょ}します。そのため、ラジオの{音|おと}を{増幅|ぞうふく}したり、コンピューターの{中|なか}で{一秒|いちびょう}に{非常|ひじょう}に{多|おお}くの{回数|かいすう}、{電流|でんりゅう}を{入|い}れたり{切|き}ったりできます。ダイオードは{電流|でんりゅう}を{一方向|いちほうこう}に{通|とお}すだけですが、トランジスタは{制御|せいぎょ}することができます。'})
+    'sv': 'En transistor har tre ben. En liten ström på det ena benet styr en mycket större ström genom de två andra. Därför kan den göra ljudet i en radio starkare eller slå av och på strömmen väldigt många gånger i sekunden i en dator. En diod släpper bara igenom ström åt ett håll, men en transistor kan man styra.',
+    'ja': 'トランジスタには{足|あし}が{三本|さんぼん}あります。{一本|いっぽん}の{足|あし}に{流|なが}れる{小|ちい}さな{電流|でんりゅう}が、{残|のこ}りの{二本|にほん}を{通|とお}るずっと{大|おお}きな{電流|でんりゅう}を{制御|せいぎょ}します。そのため、ラジオの{音|おと}を{強|つよ}くしたり、コンピューターの{中|なか}で{一秒|いちびょう}に{非常|ひじょう}に{多|おお}くの{回数|かいすう}、{電流|でんりゅう}を{入|い}れたり{切|き}ったりできます。ダイオードは{電流|でんりゅう}を{一方向|いちほうこう}に{通|とお}すだけですが、トランジスタは{制御|せいぎょ}することができます。'})
 fix('s.elektronik.1', defSv='Teknik med små delar som styr elektrisk ström, och saker som bygger på den, till exempel mobiler och datorer.')
 fix('s.strömbrytare.1', defSv='En knapp på väggen som man sätter på och stänger av lampan med.')
 fix('s.mikrochip.1', defSv='En liten platta av kisel med väldigt många transistorer och andra små delar.')

@@ -1,5 +1,10 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.osmos.1',
+    examples=[{'sv': 'Genom osmos går vattnet ut ur gurkan när man saltar den.', 'ja': 'キュウリに{塩|しお}をふると、{浸透|しんとう}によって{水|みず}が{外|そと}に{出|で}てきます。'},
+              {'sv': 'När man lägger russin i vatten blir de större genom osmos.', 'ja': 'レーズンを{水|みず}につけると、{浸透|しんとう}によって{大|おお}きくなります。'}],
+    explanation={'sv': 'Osmos är när vatten rör sig genom en halvgenomsläpplig hinna, till exempel ett cellmembran. Vattnet går till den sida där det finns mest salt eller socker, så att skillnaden blir mindre. Därför kommer det vatten ur grönsaker som man saltar, och därför blir russin större i vatten.',
+                 'ja': '「osmos」は、{水|みず}が{半透性|はんとうせい}の{膜|まく}を{通|とお}って{移動|いどう}することです。{水|みず}は{塩|しお}や{糖|とう}が{多|おお}いほうへ{移|うつ}り、{濃|こ}さの{差|さ}を{小|ちい}さくしようとします。{塩|しお}をふった{野菜|やさい}から{水|みず}が{出|で}たり、レーズンを{水|みず}につけると{大|おお}きくなったりするのはそのためです。'})
 fix('s.halvgenomsläpplig.1',
     examples=[{'sv': 'Cellmembranet är halvgenomsläppligt.', 'ja': '{細胞膜|さいぼうまく}は{半透性|はんとうせい}です。'},
               {'sv': 'Hinnan är halvgenomsläpplig, så bara små partiklar kommer igenom.', 'ja': 'その{膜|まく}は{半透性|はんとうせい}なので、{小|ちい}さな{粒子|りゅうし}しか{通|とお}れません。'}],

@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.glesbefolkad.1', explanation={
+    'sv': 'Glesbefolkad betyder att det bor få människor i ett område och att de bor långt från varandra. Där kan det vara långt till närmaste granne, affär eller skola. Motsatsen är tätbefolkad.',
+    'ja': '「glesbefolkad」は、ある{地域|ちいき}に{住|す}む{人|ひと}が{少|すく}なく、{互|たが}いに{遠|とお}く{離|はな}れて{住|す}んでいるという{意味|いみ}です。{隣|となり}の{家|いえ}や{店|みせ}、{学校|がっこう}まで{遠|とお}いこともあります。{反対|はんたい}は「tätbefolkad」です。'})
 fix('s.enklav.1', explanation={
     'sv': 'En enklav är ett land eller en del av ett land som ligger helt inne i ett annat land. San Marino och Vatikanstaten är enklaver i Italien, eftersom Italien finns runt dem på alla sidor. Ordet är ganska ovanligt och används mest i texter om länder och politik.',
     'ja': '「enklav」は、ほかの{国|くに}の{中|なか}に{完全|かんぜん}に{入|はい}っている{国|くに}や{領土|りょうど}のことです。サンマリノとバチカン{市国|しこく}は、まわりをすべてイタリアに{囲|かこ}まれているので「enklav」です。あまりふだんは{使|つか}わず、{主|おも}に{国|くに}や{政治|せいじ}についての{文章|ぶんしょう}で{使|つか}う{言葉|ことば}です。'})

@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.utbredning.1', explanation={
+    'sv': 'En arts utbredning är det område på kartan där arten lever. Man kan säga att en art har stor eller liten utbredning, och att utbredningen ökar eller minskar. I böcker om djur och växter visas utbredningen ofta som en färgad del av en karta.',
+    'ja': '「utbredning」は、ある{種|しゅ}が{住|す}んでいる{地図|ちず}の{上|うえ}の{範囲|はんい}のことです。{分布|ぶんぷ}が{広|ひろ}い・{狭|せま}い、{分布|ぶんぷ}が{広|ひろ}がる・{縮|ちぢ}む、と{言|い}えます。{動物|どうぶつ}や{植物|しょくぶつ}の{本|ほん}では、{分布|ぶんぷ}は{地図|ちず}の{色|いろ}のついた{部分|ぶぶん}でよく{示|しめ}されます。'})
 fix('s.ekosystem.1', explanation={
     'sv': 'Ett ekosystem kan vara stort eller litet: en skog, en sjö, en äng eller till och med ett gammalt träd. Allt som lever där hänger ihop med varandra och med miljön, till exempel ljus, vatten och jord. Om något förändras i ett ekosystem påverkar det ofta många andra delar.',
     'ja': '「ekosystem（{生態系|せいたいけい}）」は{大|おお}きいことも{小|ちい}さいこともあります。{森|もり}、{湖|みずうみ}、{草原|そうげん}、{古|ふる}い{木|き}{一本|いっぽん}でも{生態系|せいたいけい}です。そこに{生|い}きるものはすべて、おたがいに、そして{光|ひかり}・{水|みず}・{土|つち}などの{環境|かんきょう}とつながっています。{生態系|せいたいけい}の{一部|いちぶ}が{変|か}わると、ほかの{多|おお}くの{部分|ぶぶん}にも{影響|えいきょう}が{出|で}ることがよくあります。'})

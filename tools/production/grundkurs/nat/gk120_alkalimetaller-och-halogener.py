@@ -29,12 +29,12 @@ fix('s.alkalimetall.1',
     explanation={'sv': 'Alkalimetallerna står längst till vänster i periodiska systemet, i grupp 1. De är så mjuka att man kan skära dem med en kniv, och de reagerar mycket starkt med vatten. Därför hittar man dem aldrig som rena metaller i naturen, utan bara tillsammans med andra ämnen, till exempel i salt.',
                  'ja': '「alkalimetall（アルカリ{金属|きんぞく}）」は{周期表|しゅうきひょう}のいちばん{左|ひだり}、{第|だい}1{族|ぞく}にあります。ナイフで{切|き}れるほどやわらかく、{水|みず}と{激|はげ}しく{反応|はんのう}します。そのため、{自然界|しぜんかい}では{純粋|じゅんすい}な{金属|きんぞく}としては{見|み}つからず、{塩|しお}のように、ほかの{物質|ぶっしつ}と{一緒|いっしょ}になった{形|かたち}でだけ{見|み}つかります。'})
 fix('s.litium.1',
-    defSv='En lätt, silvervit metall som man använder i batterier, till exempel i mobiler och i bilar som går på el.',
-    defJa='{携帯電話|けいたいでんわ}や{電気|でんき}で{走|はし}る{車|くるま}などの{電池|でんち}に{使|つか}う、{軽|かる}い{銀白色|ぎんはくしょく}の{金属|きんぞく}。',
-    examples=[{'sv': 'Batterier till bilar som går på el behöver mycket litium.', 'ja': '{電気|でんき}で{走|はし}る{車|くるま}の{電池|でんち}には、たくさんのリチウムが{必要|ひつよう}です。'},
+    defSv='En lätt, silvervit metall som man använder i delar som lagrar el, till exempel i mobiler och i bilar som går på el.',
+    defJa='{携帯電話|けいたいでんわ}や{電気|でんき}で{走|はし}る{車|くるま}などで、{電気|でんき}をためる{部品|ぶひん}に{使|つか}う、{軽|かる}い{銀白色|ぎんはくしょく}の{金属|きんぞく}。',
+    examples=[{'sv': 'Bilar som går på el behöver mycket litium.', 'ja': '{電気|でんき}で{走|はし}る{車|くるま}には、たくさんのリチウムが{必要|ひつよう}です。'},
               {'sv': 'Det mesta litiumet bryts i Australien och Sydamerika.', 'ja': 'リチウムの{大部分|だいぶぶん}は、オーストラリアと{南|みなみ}アメリカで{採掘|さいくつ}されています。'}],
-    explanation={'sv': 'Litium är en metall som finns i de flesta batterier som man kan fylla på med el igen. När fler människor köper bilar som går på el, vill fler köpa litium. Därför letar man efter nya platser där det finns litium i marken.',
-                 'ja': '「litium」は、もう{一度|いちど}{電気|でんき}をためられる{電池|でんち}（{充電池|じゅうでんち}）のほとんどに{入|はい}っている{金属|きんぞく}です。{電気|でんき}で{走|はし}る{車|くるま}を{買|か}う{人|ひと}が{増|ふ}えると、リチウムを{買|か}いたい{人|ひと}も{増|ふ}えます。そのため、{地中|ちちゅう}にリチウムがある{新|あたら}しい{場所|ばしょ}が{探|さが}されています。'})
+    explanation={'sv': 'Litium är en metall som finns i de flesta mobiler och i bilar som går på el. Där hjälper den till att lagra el som man kan fylla på igen och igen. När fler människor köper bilar som går på el, vill fler köpa litium. Därför letar man efter nya platser där det finns litium i marken.',
+                 'ja': '「litium」は、ほとんどの{携帯電話|けいたいでんわ}や{電気|でんき}で{走|はし}る{車|くるま}に{入|はい}っている{金属|きんぞく}です。そこでは、{何度|なんど}でも{補充|ほじゅう}できる{電気|でんき}をためるのに{役立|やくだ}っています。{電気|でんき}で{走|はし}る{車|くるま}を{買|か}う{人|ひと}が{増|ふ}えると、リチウムを{買|か}いたい{人|ひと}も{増|ふ}えます。そのため、{地中|ちちゅう}にリチウムがある{新|あたら}しい{場所|ばしょ}が{探|さが}されています。'})
 fix('s.natrium.1',
     examples=[{'sv': 'Läraren lade en liten bit natrium i vattnet.', 'ja': '{先生|せんせい}は{小|ちい}さなナトリウムのかけらを{水|みず}に{入|い}れました。'},
               {'sv': 'Rent natrium måste man skydda från luft och vatten, eftersom det reagerar med dem.', 'ja': '{純粋|じゅんすい}なナトリウムは{空気|くうき}や{水|みず}と{反応|はんのう}するので、それらから{守|まも}らなければなりません。'}],

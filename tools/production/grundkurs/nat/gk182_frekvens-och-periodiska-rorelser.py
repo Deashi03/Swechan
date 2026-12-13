@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.periodisk.1', defSv='Som händer på samma sätt efter lika lång tid, igen och igen.')
 fix('s.hertz.1',
     examples=[{'sv': 'Elen hemma i Sverige har frekvensen 50 hertz.', 'ja': 'スウェーデンの{家庭|かてい}の{電気|でんき}の{周波数|しゅうはすう}は50ヘルツです。'},
               {'sv': 'Människor kan inte höra ljud över ungefär 20 000 hertz.', 'ja': '{人|ひと}は、およそ20 000ヘルツより{高|たか}い{音|おと}を{聞|き}くことができません。'}],

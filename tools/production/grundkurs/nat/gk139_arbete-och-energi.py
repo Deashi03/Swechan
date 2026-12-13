@@ -13,8 +13,8 @@ fix('s.rörelseenergi.1', explanation={
     'sv': 'Rörelseenergin beror på massan och på hastigheten. Om hastigheten blir dubbelt så stor blir rörelseenergin fyra gånger så stor. Därför blir en olycka i 100 kilometer i timmen mycket värre än en olycka i 50.',
     'ja': '{運動|うんどう}エネルギーは{質量|しつりょう}と{速度|そくど}で{決|き}まります。{速度|そくど}が2{倍|ばい}になると、{運動|うんどう}エネルギーは4{倍|ばい}になります。そのため、{時速|じそく}100キロでの{事故|じこ}は{時速|じそく}50キロでの{事故|じこ}よりずっと{深刻|しんこく}です。'})
 fix('s.dynamo.1', explanation={
-    'sv': 'En dynamo gör om rörelseenergi till elektrisk energi. Förr hade nästan alla cyklar en dynamo som låg mot hjulet. I dag har många cyklar en dynamo inne i framhjulet eller lampor med batteri.',
-    'ja': 'ダイナモは{運動|うんどう}エネルギーを{電気|でんき}エネルギーに{変|か}えます。{昔|むかし}はほとんどの{自転車|じてんしゃ}に、{車輪|しゃりん}に{当|あ}てるダイナモがついていました。{今|いま}は{前輪|ぜんりん}の{中|なか}に{組|く}み{込|こ}まれたダイナモや、{電池|でんち}{式|しき}のライトも{多|おお}いです。'})
+    'sv': 'En dynamo gör om rörelseenergi till elektrisk energi. Förr hade nästan alla cyklar en dynamo som låg mot hjulet. I dag har många cyklar en dynamo inne i framhjulet eller lampor som inte behöver någon dynamo.',
+    'ja': 'ダイナモは{運動|うんどう}エネルギーを{電気|でんき}エネルギーに{変|か}えます。{昔|むかし}はほとんどの{自転車|じてんしゃ}に、{車輪|しゃりん}に{当|あ}てるダイナモがついていました。{今|いま}は{前輪|ぜんりん}の{中|なか}に{組|く}み{込|こ}まれたダイナモや、ダイナモのいらないライトも{多|おお}いです。'})
 fix('s.energiomvandling.1', explanation={
     'sv': 'Energi kan aldrig försvinna eller skapas, bara gå över till en annan form. Det kallas energiprincipen. När du cyklar sker flera energiomvandlingar: energin i maten blir till rörelseenergi, och när du bromsar blir rörelseenergin till värme.',
     'ja': 'エネルギーは{消|き}えることも{新|あたら}しく{生|う}まれることもなく、{別|べつ}の{形|かたち}に{変|か}わるだけです。これを「energiprincipen（エネルギー{保存|ほぞん}の{法則|ほうそく}）」と{言|い}います。{自転車|じてんしゃ}をこぐと、{食|た}べ{物|もの}のエネルギーが{運動|うんどう}エネルギーになり、ブレーキをかけると{運動|うんどう}エネルギーが{熱|ねつ}に{変|か}わる、というように{何度|なんど}も{変換|へんかん}が{起|お}こります。'})
@@ -32,7 +32,7 @@ reading = ('Energi hela dagen', [
  'När han rullar nedför backen omvandlas lägesenergin till rörelseenergi, och farten ökar. När han bromsar blir rörelseenergin till värme på grund av friktionen. Energin försvinner alltså inte. Den går bara över till en annan form.',
  'På jobbet står en tung låda på en hylla. Krafterna på lådan är i jämvikt: tyngdkraften drar nedåt, och hyllan trycker uppåt lika mycket. Ali och en kollega bär två likadana lådor upp för trappan. De gör lika mycket arbete, men kollegan går snabbare. Hon har alltså större effekt, eftersom effekt säger hur snabbt ett arbete görs.',
  'Hemma sätter Ali in en ny lampa. Den har hög verkningsgrad. Den omvandlar en stor del av elen till ljus, och bara lite blir värme. Hans gamla lampa blev i stället mycket varm.'],
- [ch('q1', 'detail', 'Var får lampan på Alis cykel el ifrån?', ['Från en dynamo', 'Från ett batteri', 'Från maten', 'Från backen'],
+ [ch('q1', 'detail', 'Var får lampan på Alis cykel el ifrån?', ['Från en dynamo', 'Från solen', 'Från maten', 'Från backen'],
      'Den får el från en dynamo som snurrar mot hjulet.', '{車輪|しゃりん}に{当|あ}たって{回|まわ}るダイナモから{電気|でんき}をもらいます。'),
   tf('q2', 'inference', 'Energin försvinner när Ali bromsar.', False,
      'Energin försvinner alltså inte.', 'ブレーキをかけると{運動|うんどう}エネルギーは{熱|ねつ}になります。エネルギーは{消|き}えません。'),

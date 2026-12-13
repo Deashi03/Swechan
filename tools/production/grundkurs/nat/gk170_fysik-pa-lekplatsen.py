@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.svängning.1', defSv='En rörelse fram och tillbaka eller upp och ner kring samma läge, som händer igen och igen.')
 fix('s.gungbräda.1', defSv='En lång bräda som vilar på mitten, så att två barn kan sitta i var sin ände och åka upp och ner.')
 fix('s.balans.2', defSv='När olika delar är lika starka eller viktiga, så att helheten känns lugn och trygg.',
     defJa='いろいろな{部分|ぶぶん}が{同|おな}じくらい{強|つよ}い、または{大切|たいせつ}で、{全体|ぜんたい}が{落|お}ち{着|つ}いて{安心|あんしん}できる{感|かん}じがすること。')
@@ -16,7 +17,7 @@ fix('s.centripetalkraft.1',
     explanation={'sv': 'Allt som rör sig runt i en ring behöver en kraft in mot mitten, annars skulle det fortsätta rakt fram. För en bil i en kurva är det friktionen mellan hjulen och vägen som ger centripetalkraften. För månen är det jordens tyngdkraft.',
                  'ja': '{円|えん}を{描|えが}いて{動|うご}くものには、{中心|ちゅうしん}に{向|む}かう{力|ちから}が{必要|ひつよう}です。それがなければ、まっすぐ{進|すす}んでしまいます。カーブを{曲|ま}がる{車|くるま}では、タイヤと{道路|どうろ}の{間|あいだ}の{摩擦|まさつ}が{向心力|こうしんりょく}になります。{月|つき}の{場合|ばあい}は{地球|ちきゅう}の{重力|じゅうりょく}です。'})
 fix('s.svängning.1', explanation={
-    'sv': 'En svängning är en rörelse som går fram och tillbaka kring ett mittläge och som upprepas. En gunga, en pendel och en vikt i en fjäder gör svängningar. Inom fysiken säger man att något svänger eller är i svängning. Svängningar kan också skapa vågor och ljud.',
+    'sv': 'En svängning är en rörelse som går fram och tillbaka kring ett mittläge, igen och igen. En gunga, en pendel och en vikt i en fjäder gör svängningar. Inom fysiken säger man att något svänger eller är i svängning. Svängningar kan också skapa vågor och ljud.',
     'ja': '「svängning」は、{真|ま}ん{中|なか}の{位置|いち}を{中心|ちゅうしん}に{行|い}ったり{来|き}たりをくり{返|かえ}す{動|うご}きです。ブランコ、{振|ふ}り{子|こ}、ばねにつけたおもりは、どれも{振動|しんどう}します。{物理|ぶつり}では「något svänger」「är i svängning」と{言|い}います。{振動|しんどう}は{波|なみ}や{音|おと}を{生|う}み{出|だ}すこともあります。'})
 fix('s.svängning.2', examples=[{'sv': 'Efter mötet kom en svängning: plötsligt ville de flesta något annat.', 'ja': '{会議|かいぎ}のあと{流|なが}れが{変|か}わり、{急|きゅう}にほとんどの{人|ひと}が{別|べつ}のことを{望|のぞ}むようになりました。'}])
 reading = ('En eftermiddag på lekplatsen', [

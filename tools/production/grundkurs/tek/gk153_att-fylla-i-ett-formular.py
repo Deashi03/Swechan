@@ -15,7 +15,7 @@ reading = ('Kenji handlar på nätet', [
  'I det första fältet står det med grå text ”Förnamn och efternamn”. Det är en platshållartext. Den visar vad man ska skriva och försvinner när man börjar skriva. Bredvid några fält finns en asterisk, en liten stjärna. Den betyder att fältet är obligatoriskt: det måste fyllas i.',
  'Längre ner väljer Kenji land i en rullgardinsmeny. Sedan ska han välja hur jackan ska skickas. Där finns tre alternativknappar, och han kan bara välja en av dem. Till sist finns det två kryssrutor: en för att få nyheter och en för att godkänna butikens villkor. I kryssrutor kan man välja flera saker, eller ingen alls.',
  'Kenji klickar på ”Betala”, men formuläret skickas inte. Vid hans e-postadress står det med röd text: ”Adressen saknar @”. Det är validering. Datorn kontrollerar att uppgifterna har rätt form innan de sparas.',
- 'Validering görs ofta två gånger. Först kontrollerar webbläsaren inmatningen, så att kunden får veta om felet direkt. Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det är lätt att lura en webbläsare.'],
+ 'Validering görs ofta två gånger. Först kontrollerar webbläsaren inmatningen, så att kunden får veta om felet direkt. Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det går att ändra det som webbläsaren skickar.'],
  [ch('q1', 'detail', 'Vad betyder en asterisk vid ett fält?', ['Att fältet måste fyllas i', 'Att fältet är fel', 'Att man kan välja flera saker', 'Att fältet är tomt'],
      'Den betyder att fältet är obligatoriskt: det måste fyllas i.', 'アスタリスクは、その{欄|らん}が{必須|ひっす}で、{必|かなら}ず{記入|きにゅう}しなければならないことを{表|あらわ}します。'),
   tf('q2', 'detail', 'Platshållartexten står kvar när man börjar skriva.', False,
@@ -24,8 +24,8 @@ reading = ('Kenji handlar på nätet', [
      'Där finns tre alternativknappar, och han kan bara välja en av dem.', 'ラジオボタンでは、{一|ひと}つだけ{選|えら}ぶことができます。'),
   tf('q4', 'inference', 'Kenji har glömt att skriva @ i sin e-postadress.', True,
      'Vid hans e-postadress står det med röd text: ”Adressen saknar @”.', 'メールアドレスの{横|よこ}に「@がありません」と{赤|あか}い{文字|もじ}で{出|で}ているので、@を{書|か}き{忘|わす}れたとわかります。'),
-  ch('q5', 'inference', 'Varför kontrollerar butikens dator uppgifterna en gång till?', ['Det är lätt att lura en webbläsare', 'Kenji har inte fyllt i något', 'Webbläsaren har ingen validering', 'Nätbutiken saknar en rullgardinsmeny'],
-     'Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det är lätt att lura en webbläsare.', 'ブラウザのチェックはごまかしやすいので、{店|みせ}のコンピューターでももう{一度|いちど}{確|たし}かめます。')])
+  ch('q5', 'inference', 'Varför kontrollerar butikens dator uppgifterna en gång till?', ['Det går att ändra det som webbläsaren skickar', 'Kenji har inte fyllt i något', 'Webbläsaren har ingen validering', 'Nätbutiken saknar en rullgardinsmeny'],
+     'Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det går att ändra det som webbläsaren skickar.', 'ブラウザが{送|おく}るデータは{書|か}き{換|か}えられるので、{店|みせ}のコンピューターでももう{一度|いちど}{確|たし}かめます。')])
 conv = ('Ni pratar om att handla på nätet och fylla i formulär.',
  ['Vad köpte du senast i en nätbutik? Hur gick det?', 'Vilka uppgifter tycker du inte om att lämna i ett formulär?',
   'Läser du villkoren innan du klickar i kryssrutan? Varför eller varför inte?', 'Vad är det mest irriterande med formulär på nätet?'])

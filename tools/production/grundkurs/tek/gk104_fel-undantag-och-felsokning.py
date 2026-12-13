@@ -1,5 +1,11 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.ogiltig.1', examples=[{'sv': 'Den gamla biljetten är ogiltig.', 'ja': '{古|ふる}い{切符|きっぷ}はもう{使|つか}えません。'}],
+    explanation={'sv': 'Ett ogiltigt kort eller en gammal biljett kan man inte använda längre. Motsatsen är giltig.',
+                 'ja': '「ogiltig」なカードや{古|ふる}い{切符|きっぷ}は、もう{使|つか}えません。{反対|はんたい}は「giltig（{有効|ゆうこう}な）」です。'})
+# s.ogiltig.2 hör till en modul utanför Grundkursen men visas på ordkortet för s.ogiltig.1.
+fix('s.ogiltig.2', defSv='Om en röst: som inte räknas, till exempel för att det ligger två olika partier i kuvertet.',
+    defJa='{票|ひょう}が{数|かぞ}えられない。たとえば{封筒|ふうとう}に{別|べつ}の{党|とう}の{用紙|ようし}が{二枚|にまい}{入|はい}っている{場合|ばあい}。')
 # "program", "fil", "server" och "starta" är ännu inte kända på vägen.
 fix('s.krascha.1', defSv='Plötsligt sluta fungera helt, om en dator, en mobil eller en app.',
     defJa='パソコンやスマホ、アプリが{突然|とつぜん}まったく{動|うご}かなくなる。')
@@ -14,8 +20,8 @@ fix('s.undantag.2',
               {'sv': 'Ett undantag uppstod när internet försvann.', 'ja': 'インターネットが{切|き}れたため、{例外|れいがい}が{発生|はっせい}しました。'}],
     explanation={'sv': 'Ett undantag är ett problem som uppstår medan koden körs, till exempel när någon skriver en bokstav där det ska stå en siffra, eller när internet försvinner. Om ingen del av koden tar hand om undantaget, kraschar appen. Därför skriver programmerare kod som fångar undantag och visar ett tydligt meddelande i stället. En bugg är ett fel i själva koden, medan ett undantag kan uppstå även när koden är rätt skriven.',
                  'ja': '「undantag（{例外|れいがい}）」は、コードが{動|うご}いている{間|あいだ}に{起|お}こる{問題|もんだい}です。たとえば、{数字|すうじ}を{入|い}れるべきところに{文字|もじ}が{入力|にゅうりょく}されたときや、インターネットが{切|き}れたときです。コードのどの{部分|ぶぶん}も{例外|れいがい}を{処理|しょり}しなければ、アプリはクラッシュします。そのためプログラマーは、{例外|れいがい}をとらえて、{代|か}わりにわかりやすいメッセージを{表示|ひょうじ}するコードを{書|か}きます。「bugg（バグ）」はコードそのものの{誤|あやま}りですが、{例外|れいがい}はコードが{正|ただ}しく{書|か}かれていても{起|お}こることがあります。'})
-fix('s.undantag.1', examples=[{'sv': 'Jag dricker aldrig kaffe på kvällen, men i dag är ett undantag.', 'ja': '{私|わたし}は{夜|よる}にコーヒーを{飲|の}みませんが、{今日|きょう}は{例外|れいがい}です。'},
-                              {'sv': 'Alla kom, med undantag av Erik.', 'ja': 'エリック{以外|いがい}はみんな{来|き}ました。'}])
+fix('s.undantag.1', examples=[{'sv': 'Jag dricker aldrig kaffe på kvällen, men i dag gör jag ett undantag.', 'ja': '{私|わたし}は{夜|よる}にコーヒーを{飲|の}みませんが、{今日|きょう}は{例外|れいがい}です。'},
+                              {'sv': 'Alla kom, med undantag av Sara.', 'ja': 'サラ{以外|いがい}はみんな{来|き}ました。'}])
 fix('s.syntaxfel.1',
     examples=[{'sv': 'Koden fungerar inte på grund av ett syntaxfel.', 'ja': '{構文|こうぶん}エラーのせいで、コードが{動|うご}きません。'},
               {'sv': 'Det saknas en parentes, och därför får du ett syntaxfel.', 'ja': 'かっこが{一|ひと}つ{足|た}りないので、{構文|こうぶん}エラーになります。'}],

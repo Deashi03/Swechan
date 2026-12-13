@@ -4,8 +4,13 @@ fix('s.cell.1', examples=[{'sv': 'Människans kropp består av väldigt många c
 fix('s.cell.2', defSv='En liten fyrkant i en tabell, där man skriver en siffra eller en text.',
     defJa='{表|ひょう}の{中|なか}の{一|ひと}つのマス。そこに{数字|すうじ}や{文字|もじ}を{入|い}れる。')
 fix('s.cell.3', defSv='Ett litet rum där en fånge bor.', defJa='{囚人|しゅうじん}が{住|す}む{小|ちい}さな{部屋|へや}。')
-fix('s.cell.4', examples=[{'sv': 'Batteriet i bilen består av tusentals små celler.', 'ja': '{車|くるま}のバッテリーは、{何千|なんぜん}もの{小|ちい}さなセルでできています。'},
-                          {'sv': 'Varje cell i batteriet kontrolleras av en dator.', 'ja': 'バッテリーの{中|なか}のセルは、{一|ひと}つ{一|ひと}つコンピューターで{管理|かんり}されています。'}])
+fix('s.cell.4',
+    defSv='En liten del som kan lagra el, till exempel i en mobil eller i en bil som går på el. Många celler tillsammans kan lagra mycket el.',
+    defJa='{携帯電話|けいたいでんわ}や{電気|でんき}で{走|はし}る{車|くるま}などに{入|はい}っている、{電気|でんき}をためることができる{小|ちい}さな{部品|ぶひん}。たくさんのセルが{集|あつ}まると、{多|おお}くの{電気|でんき}をためられる。',
+    examples=[{'sv': 'En bil som går på el har tusentals små celler.', 'ja': '{電気|でんき}で{走|はし}る{車|くるま}には、{何千|なんぜん}もの{小|ちい}さなセルが{入|はい}っています。'},
+              {'sv': 'Varje cell i bilen kontrolleras av en dator.', 'ja': '{車|くるま}の{中|なか}のセルは、{一|ひと}つ{一|ひと}つコンピューターで{管理|かんり}されています。'}],
+    explanation={'sv': 'En cell är den minsta delen som lagrar el i till exempel en mobil eller en bil som går på el. Den kan vara rund eller se ut som en tunn platta. I en bil som går på el sitter tusentals celler ihop. Om en cell går sönder kan man ibland byta bara den delen.',
+                 'ja': 'セルは、{携帯電話|けいたいでんわ}や{電気|でんき}で{走|はし}る{車|くるま}などで{電気|でんき}をためる、いちばん{小|ちい}さな{部分|ぶぶん}です。{丸|まる}い{形|かたち}のものや、{薄|うす}い{板|いた}のような{形|かたち}のものがあります。{電気|でんき}で{走|はし}る{車|くるま}では{何千|なんぜん}ものセルがつながっています。セルが{一|ひと}つ{壊|こわ}れたときは、その{部分|ぶぶん}だけを{交換|こうかん}できることもあります。'})
 fix('s.mikroskop.1', defSv='Ett verktyg med linser som gör mycket små saker stora, så att man kan se dem.')
 fix('s.mikroskopisk.1',
     examples=[{'sv': 'Cellerna i kroppen är mikroskopiska.', 'ja': '{体|からだ}の{細胞|さいぼう}は、{顕微鏡|けんびきょう}でしか{見|み}えないほど{小|ちい}さいです。'},

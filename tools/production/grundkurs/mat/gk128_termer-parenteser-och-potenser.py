@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.konstantterm.1', explanation={
+    'sv': 'En konstantterm är en term utan variabel. Den är bara ett tal, till exempel 7 eller −9. Värdet på en konstantterm är alltid detsamma, vilket tal variabeln än har. I vardagen kan en fast avgift vara en konstantterm i ett uttryck för vad något kostar.',
+    'ja': '「konstantterm（{定数項|ていすうこう}）」は{変数|へんすう}を{含|ふく}まない{項|こう}で、7や−9のように{数|かず}だけです。{変数|へんすう}がどんな{値|あたい}でも、{定数項|ていすうこう}の{値|あたい}は{変|か}わりません。{日常|にちじょう}では、{料金|りょうきん}の{式|しき}の{基本料金|きほんりょうきん}が{定数項|ていすうこう}にあたります。'})
 # Orden hade inga okända ordformer längs vägen; bara texten skrivs om.
 reading = ('Termer, parenteser och potenser', [
  'Ett algebraiskt uttryck består av termer. I uttrycket 4x + 7 är 4x en variabelterm, eftersom den har en variabel. 7 är en konstantterm, eftersom den bara är ett tal. Varje term har ett förtecken. I 5 − 2x har termen 2x förtecknet minus, så termen är −2x. Om det inte står något förtecken först, är det plus som är underförstått.',
