@@ -49,5 +49,5 @@ gk(142, 'oppenhet-och-granskning-av-makten', 'Öppenhet och granskning av makten
    'スウェーデンで{市民|しみん}や{記者|きしゃ}が{役所|やくしょ}の{仕事|しごと}をどうやって{知|し}ることができるのか、そして{情報公開|じょうほうこうかい}がなぜ{権力|けんりょく}の{乱用|らんよう}を{防|ふせ}ぐのかを{説明|せつめい}できるようになります。',
    'B2', reading, conv, tags=['demokrati', 'myndigheter', 'medier'],
    factSources=[('Var och en har rätt att ta del av allmänna handlingar, om de inte är hemliga enligt lag.', 'Tryckfrihetsförordningen 2 kap. 1–2 §§ (riksdagen.se)', 'årligen'),
-                ('En myndighet får inte fråga vem den är som vill läsa en allmän handling eller varför, om det inte behövs för att pröva sekretess.', 'Tryckfrihetsförordningen 2 kap. 18 § (riksdagen.se)', 'årligen'),
+                ('En myndighet får inte fråga vem den är som vill läsa en allmän handling eller varför, om det inte behövs för att pröva sekretess.', 'Tryckfrihetsförordningen 2 kap. (riksdagen.se)', 'årligen'),
                 ('Myndigheterna ska iaktta saklighet och opartiskhet.', 'Regeringsformen 1 kap. 9 § (riksdagen.se)', 'årligen')])

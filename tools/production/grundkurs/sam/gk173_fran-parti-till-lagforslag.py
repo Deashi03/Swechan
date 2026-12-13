@@ -28,4 +28,4 @@ gk(173, 'fran-parti-till-lagforslag', 'Från parti till lagförslag', '{政党|�
    'B2', reading, conv, tags=['politik', 'partier', 'riksdag'],
    factSources=[('Partier som fått tillräckligt många röster i riksdagsval får statligt partistöd.', 'Lagen (1972:625) om statligt stöd till politiska partier (riksdagen.se)', 'årligen'),
                 ('Riksdagsledamöter kan lägga fram egna förslag (motioner), och riksdagen kan bifalla, avslå eller ändra regeringens propositioner.', 'Riksdagsordningen 9 och 10 kap. (riksdagen.se)', 'årligen'),
-                ('Regeringen lämnar budgetpropositionen till riksdagen på hösten.', 'Riksdagsordningen 9 kap. 3 § (riksdagen.se)', 'årligen')])
+                ('Regeringen lämnar budgetpropositionen till riksdagen på hösten.', 'Riksdagsordningen 9 kap. (riksdagen.se)', 'årligen')])

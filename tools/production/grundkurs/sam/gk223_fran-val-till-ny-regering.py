@@ -29,5 +29,5 @@ gk(223, 'fran-val-till-ny-regering', 'Från val till ny regering', '{選挙|せ�
    'スウェーデンで、{選挙|せんきょ}から{新|あたら}しい{政府|せいふ}が{就任|しゅうにん}するまでの{間|あいだ}に{何|なに}が{起|お}こるのかを{説明|せつめい}できるようになります。',
    'B2', reading, conv, tags=['politik', 'val', 'regering'],
    factSources=[('Talmannens förslag till statsminister godkänns om inte mer än hälften av riksdagens ledamöter röstar nej; efter fyra nej ska extra val hållas inom tre månader.', 'Regeringsformen 6 kap. 4–5 §§ (riksdagen.se)', 'årligen'),
-                ('En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.', 'Regeringsformen 6 kap. 10 § (riksdagen.se)', 'årligen'),
+                ('En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.', 'Regeringsformen 6 kap. (riksdagen.se)', 'årligen'),
                 ('Statsministern lämnar en regeringsförklaring när riksmötet öppnar på hösten.', 'Riksdagen: Riksmötets öppnande (riksdagen.se)', 'årligen')])

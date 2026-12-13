@@ -26,5 +26,5 @@ gk(216, 'regeringsbildning', 'Regeringsbildning', '{組閣|そかく}',
    'スウェーデンで{選挙|せんきょ}の{後|あと}に{新|あたら}しい{政府|せいふ}がどのようにつくられるのか、そしてなぜ{政党|せいとう}どうしが{交渉|こうしょう}し{協力|きょうりょく}しなければならないことが{多|おお}いのかを{説明|せつめい}できるようになります。',
    'B2', reading, conv, tags=['politik', 'regering', 'riksdag'],
    factSources=[('Talmannen samråder med partiledarna och föreslår en statsminister; förslaget godkänns om inte mer än hälften av riksdagens ledamöter röstar nej.', 'Regeringsformen 6 kap. 4–5 §§ (riksdagen.se)', 'årligen'),
-                ('En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.', 'Regeringsformen 6 kap. 10 § (riksdagen.se)', 'årligen'),
+                ('En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.', 'Regeringsformen 6 kap. (riksdagen.se)', 'årligen'),
                 ('Debatter och voteringar i riksdagens kammare sänds direkt på riksdagens webbplats.', 'Riksdagen: Webb-tv (riksdagen.se)', 'årligen')])

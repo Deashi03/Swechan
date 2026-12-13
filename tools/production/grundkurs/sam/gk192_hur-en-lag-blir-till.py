@@ -46,5 +46,5 @@ gk(192, 'hur-en-lag-blir-till', 'Hur en lag blir till', '{法律|ほうりつ}�
    'スウェーデンで、ある{問題|もんだい}から{新|あたら}しい{法律|ほうりつ}ができるまでの{流|なが}れと、{政府|せいふ}と{国会議員|こっかいぎいん}がどのように{法律|ほうりつ}を{提案|ていあん}できるのかを{説明|せつめい}できるようになります。',
    'B2', reading, conv, tags=['politik', 'riksdag', 'lag'],
    factSources=[('Innan regeringen fattar beslut ska den i regel inhämta upplysningar och yttranden från berörda myndigheter och andra (remiss).', 'Regeringsformen 7 kap. 2 § (riksdagen.se)', 'årligen'),
-                ('Riksdagsledamöterna kan väcka motioner under den allmänna motionstiden på hösten och med anledning av propositioner.', 'Riksdagsordningen 9 kap. 13–14 §§ (riksdagen.se)', 'årligen'),
+                ('Riksdagsledamöterna kan väcka motioner under den allmänna motionstiden på hösten och med anledning av propositioner.', 'Riksdagsordningen 9 kap. (riksdagen.se)', 'årligen'),
                 ('Väljare kan i riksdagsvalet markera en kandidat på valsedeln (personröst).', 'Vallagen (2005:837) och Valmyndigheten: Personröst (val.se)', 'årligen')])
