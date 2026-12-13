@@ -56,7 +56,7 @@ describe('content:report', () => {
   it('summarises published/planned modules, review status and translations', () => {
     const r = buildContentReport(repo, core, catalog);
     expect(r.publishedModules).toBe(repo.modules.length);
-    expect(r.plannedModules).toBe(2044 - catalog.mapping.links.length);
+    expect(r.plannedModules).toBe(2109 - catalog.mapping.links.length);
     expect(r.sensesReviewed).toBe(0); // nothing is human-reviewed yet – and AI must not claim it
     expect(r.catalogTitlesJa.modules).toBe(0);
     expect(r.brokenReferences).toEqual([]);
