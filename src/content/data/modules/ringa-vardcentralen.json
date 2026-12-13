@@ -1,0 +1,156 @@
+{
+ "id": "m.ringa-vardcentralen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Ringa vårdcentralen för en tid",
+ "titleJa": "{診療所|しんりょうじょ}に{電話|でんわ}して{予約|よやく}する",
+ "descriptionSv": "Lär dig boka en tid i vården på telefon eller på nätet, förstå vad rösten i telefonen säger och veta vart du vänder dig om du inte är nöjd.",
+ "descriptionJa": "{電話|でんわ}やネットで{医療機関|いりょうきかん}の{予約|よやく}をとり、{電話|でんわ}の{音声案内|おんせいあんない}を{理解|りかい}し、{医療|いりょう}に{満足|まんぞく}できないときにどこに{相談|そうだん}すればよいかがわかるようになります。",
+ "categoryId": "R02-A02-T02",
+ "tags": [
+  "hälsa",
+  "vård",
+  "vårdbesök"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.forkyld-med-ont-i-halsen"
+ ],
+ "related": [],
+ "recommendedOrder": 800.129,
+ "words": [
+  {
+   "senseId": "s.läkartid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.boka-tid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.akuttid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.första-lediga-tid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.telefonkö.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bli-uppringd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återuppringning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vårdbesök.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vårdkontakt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.Patientnämnden.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Att boka en läkartid",
+  "paragraphs": [
+   "Leos pappa Erik har haft ont i knät länge och vill boka tid hos en läkare. Klockan åtta ringer han vårdcentralen.",
+   "Det är lång telefonkö. En röst säger: – Tryck 1 för återuppringning. Erik trycker in sitt telefonnummer. – Du blir uppringd i dag mellan tio och elva.",
+   "Sjuksköterskan ringer halv elva. – Det är inte bråttom, så du behöver ingen akuttid, säger hon. Första lediga tid är på torsdag om två veckor. Erik får en läkartid, och dagen innan får han ett sms om tiden.",
+   "Hon berättar att han också kan boka tid på nätet, på 1177.se. Där kan han också få ett vårdbesök i ett videosamtal. Varje vårdkontakt sparas där, så att läkaren kan läsa om den.",
+   "Erik minns förra året. Då väntade Aiko länge på svar efter ett vårdbesök, men ingen ringde tillbaka. Till slut skrev hon till Patientnämnden. Efter det fick hon svar från vården inom en vecka."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför vill Erik träffa en läkare?",
+    "options": [
+     "Han har ont i örat",
+     "Han har ont i knät",
+     "Han har ont i magen",
+     "Han är förkyld"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Leos pappa Erik har haft ont i knät länge och vill boka tid hos en läkare.",
+    "explanationJa": "エリックは{長|なが}い{間|あいだ}{膝|ひざ}が{痛|いた}いので、{医者|いしゃ}の{予約|よやく}をとりたいのです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vad gör Erik när det är lång telefonkö?",
+    "options": [
+     "Han lägger på",
+     "Han väljer återuppringning",
+     "Han åker till vårdcentralen",
+     "Han skickar ett brev"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Erik trycker in sitt telefonnummer.",
+    "explanationJa": "エリックは{自分|じぶん}の{電話番号|でんわばんごう}を{入力|にゅうりょく}して、{折|お}り{返|かえ}し{電話|でんわ}を{選|えら}びます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Erik får en akuttid samma dag.",
+    "correct": false,
+    "explanationSv": "Första lediga tid är på torsdag om två veckor.",
+    "explanationJa": "いちばん{早|はや}い{空|あ}きは2{週間後|しゅうかんご}の{木曜日|もくようび}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Rösten säger: ”Du blir uppringd.” Vad betyder det?",
+    "options": [
+     "Erik ska ringa till någon",
+     "Erik får ett brev",
+     "Någon ringer till Erik",
+     "Erik ska vänta i kön"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Du blir uppringd i dag mellan tio och elva.",
+    "explanationJa": "「bli uppringd」は、{相手|あいて}から{電話|でんわ}がかかってくるという{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Patientnämnden hjälpte Aiko att få svar.",
+    "correct": true,
+    "explanationSv": "Efter det fick hon svar från vården inom en vecka.",
+    "explanationJa": "{患者委員会|かんじゃいいんかい}に{手紙|てがみ}を{書|か}いたあと、1{週間|しゅうかん}{以内|いない}に{医療機関|いりょうきかん}から{返事|へんじ}が{来|き}ました。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Många vårdcentraler har återuppringning när man ringer, och man kan ofta boka tid och ha videosamtal via 1177.se. Patientnämnden finns i alla regioner och hjälper patienter att få svar från vården.",
+    "source": "1177.se: Boka tid i vården; 1177.se: Patientnämnden",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att boka tid i vården.",
+  "discussionPoints": [
+   "Hur bokar man en läkartid i Japan?",
+   "Har du varit med om ett vårdbesök i ett videosamtal?",
+   "Vad gör du när det är lång telefonkö?",
+   "Vad kan man göra om man inte är nöjd med vården?"
+  ]
+ },
+ "standard": 2
+}
