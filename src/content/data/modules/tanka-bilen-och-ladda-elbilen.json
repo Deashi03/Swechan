@@ -1,9 +1,9 @@
 {
- "id": "m.v2-014",
- "contentVersion": 6,
+ "id": "m.tanka-bilen-och-ladda-elbilen",
+ "contentVersion": 1,
  "updatedAt": "2026-12-13",
- "titleSv": "Tankning och laddning (utkast)",
- "titleJa": "{給油|きゅうゆ}と{充電|じゅうでん}",
+ "titleSv": "Tanka bilen och ladda elbilen",
+ "titleJa": "{車|くるま}の{給油|きゅうゆ}と{電気自動車|でんきじどうしゃ}の{充電|じゅうでん}",
  "descriptionSv": "Lär dig tanka en bil med bensin eller diesel och ladda en elbil, och prata om hur långt bilen kommer innan den behöver mer.",
  "descriptionJa": "ガソリンや{軽油|けいゆ}で{車|くるま}に{給油|きゅうゆ}したり、{電気自動車|でんきじどうしゃ}を{充電|じゅうでん}したりする{言葉|ことば}と、{次|つぎ}の{給油|きゅうゆ}や{充電|じゅうでん}までどのくらい{走|はし}れるかを{話|はな}す{言葉|ことば}を{学|まな}びます。",
  "categoryId": "R01-A06-T03",
@@ -12,7 +12,9 @@
   "bil"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.cykelns-delar-och-tillbehor"
+ ],
  "related": [],
  "recommendedOrder": 600.5014,
  "words": [
@@ -60,41 +62,40 @@
  "reading": {
   "titleSv": "På väg norrut",
   "paragraphs": [
-   "Leos familj ska köra till en stuga i norra Sverige. Pappa kör den gamla bilen, och mamma kör deras nya elbil.",
-   "Efter två timmar stannar pappa på en bensinstation. Han ställer sig vid en pump och öppnar tanklocket. Bilen går på diesel, inte bensin. Han tankar fullt och fyller på spolarvätska. Sedan köper han kaffe på macken.",
-   "Mamma kör till en snabbladdare. Hon tar fram laddkabeln och kopplar in bilen. Det tar fyrtio minuter.",
+   "Aiko, Erik och barnen ska köra till en stuga i norra Sverige. De har två bilar med sig: Erik kör den gamla bilen, och Aiko kör deras nya elbil.",
+   "Efter två timmar stannar Erik på en bensinstation. Han ställer sig vid en pump och öppnar tanklocket. Bilen går på diesel, inte bensin. Han tankar fullt och fyller på spolarvätska. Sedan köper han kaffe på macken.",
+   "Aiko kör till en snabbladdare. Hon tar fram laddkabeln och kopplar in bilen. Det tar fyrtio minuter.",
    "– Elbilens räckvidd är kortare på vintern, säger hon. Det är kallt nu.",
-   "– Nästa gång kanske vi ska köpa en laddhybrid, säger pappa. Då kan vi använda både el och bränsle.",
-   "Vid stugan finns en laddstolpe. Där kan mamma ladda bilen över natten."
+   "Vid stugan finns en laddstolpe. Där kan Aiko ladda bilen över natten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad går pappas bil på?",
+    "promptSv": "Vad går Eriks bil på?",
     "options": [
-     "Bensin",
      "Diesel",
+     "Bensin",
      "El",
      "Gas"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanationSv": "Bilen går på diesel, inte bensin.",
-    "explanationJa": "ディーゼルです。"
+    "explanationJa": "エリックの{車|くるま}はディーゼルで{走|はし}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör pappa vid pumpen?",
+    "focus": "usage",
+    "promptSv": "Vad gör Erik vid pumpen?",
     "options": [
      "Laddar bilen",
      "Köper en ny bil",
-     "Byter en lampa",
-     "Tankar fullt och fyller på spolarvätska"
+     "Tankar fullt och fyller på spolarvätska",
+     "Byter en lampa"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Han tankar fullt och fyller på spolarvätska.",
     "explanationJa": "{満|まん}タンにしてウォッシャー{液|えき}を{補充|ほじゅう}します。"
    },
@@ -111,7 +112,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Det tar fyrtio minuter.",
-    "explanationJa": "40{分|ぷん}です。"
+    "explanationJa": "{急速充電|きゅうそくじゅうでん}には40{分|ぷん}かかります。"
    },
    {
     "kind": "truefalse",
@@ -120,16 +121,16 @@
     "statementSv": "Räckvidden är längre på vintern.",
     "correct": false,
     "explanationSv": "Elbilens räckvidd är kortare på vintern.",
-    "explanationJa": "{冬|ふゆ}は{短|みじか}くなります。"
+    "explanationJa": "{電気自動車|でんきじどうしゃ}の{航続距離|こうぞくきょり}は{冬|ふゆ}には{短|みじか}くなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mamma kan ladda bilen vid stugan.",
+    "statementSv": "Aiko behöver inte åka till en snabbladdare på morgonen.",
     "correct": true,
-    "explanationSv": "Vid stugan finns en laddstolpe.",
-    "explanationJa": "{充電|じゅうでん}スタンドがあります。"
+    "explanationSv": "Där kan Aiko ladda bilen över natten.",
+    "explanationJa": "{小屋|こや}の{充電|じゅうでん}スタンドで{一晩中|ひとばんじゅう}{充電|じゅうでん}できるので、{朝|あさ}に{急速充電器|きゅうそくじゅうでんき}へ{行|い}く{必要|ひつよう}はありません。"
    }
   ],
   "factSources": [
@@ -145,7 +146,7 @@
   "scenarioSv": "Ni pratar om bensin, diesel och elbilar.",
   "discussionPoints": [
    "Är elbilar vanliga i Japan?",
-   "Vad kostar bensin i Japan?",
+   "Hur ofta tankar eller laddar du, om du har bil?",
    "Skulle du vilja ha en elbil? Varför?",
    "Vad köper man på en bensinstation i Japan?"
   ]
