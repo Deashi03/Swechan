@@ -6,6 +6,9 @@ fix('s.association.2', examples=[{'sv': 'Hon är med i en association för lära
                                    'ja': '{彼女|かのじょ}は{世界中|せかいじゅう}の{教師|きょうし}のための{協会|きょうかい}に{入|はい}っています。'}])
 # rim är ett ljudmönster, ingen process: definitionen börjar inte längre med ”När” (K10 räknade det som processord)
 fix('s.rim.1', defSv='Samma ljud i slutet av två ord, till exempel i sol och stol.')
+fix('s.minnesregel.1', usageNote={
+ 'sv': 'En minnesregel är ett knep för att komma ihåg något bestämt, till exempel en ordning eller en regel. Ett knep kan vara vilket bra sätt som helst att göra något lättare.',
+ 'ja': 'minnesregel は、{順番|じゅんばん}や{決|き}まりなど、{決|き}まったことを{覚|おぼ}えるための{工夫|くふう}です。knep は、{何|なに}かを{楽|らく}にするためのどんなよい{方法|ほうほう}でもかまいません。'})
 reading = ('Att minnas med rim och bilder', [
  'Allt som vi lär oss hamnar inte i långtidsminnet. Det mesta glömmer vi efter en kort tid. Men det finns många knep som gör det lättare att minnas. De flesta bygger på samma idé: man ska koppla ihop det nya med något som man redan kan.',
  'Ett vanligt knep är en minnesregel. Man tar begynnelsebokstaven i varje ord som man ska komma ihåg och gör en ny mening av dem. Meningen kan vara konstig, men det gör inget. En konstig mening är ofta lättare att minnas än en vanlig.',

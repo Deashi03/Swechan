@@ -4,7 +4,12 @@ fix('s.prenumeration.1',
  defSv='När man betalar varje månad eller varje år för att få en tidning eller en tjänst.',
  defJa='{新聞|しんぶん}やサービスを{受|う}けるために、{毎月|まいつき}や{毎年|まいとし}お{金|かね}を{払|はら}うこと。',
  explanation={'sv': 'En prenumeration är när man betalar, ofta varje månad, för att få något, till exempel en tidning eller en tjänst på nätet. Den fortsätter tills man säger upp den.',
-              'ja': '「prenumeration」は、{新聞|しんぶん}やネットのサービスなどを{受|う}けるために、よく{毎月|まいつき}お{金|かね}を{払|はら}うことです。{解約|かいやく}するまで{続|つづ}きます。'})
+              'ja': '「prenumeration」は、{新聞|しんぶん}やネットのサービスなどを{受|う}けるために、よく{毎月|まいつき}お{金|かね}を{払|はら}うことです。{解約|かいやく}するまで{続|つづ}きます。'},
+ usageNote={'sv': 'Man säger prenumeration på något: Jag har en prenumeration på tidningen. Man beställer en prenumeration när man börjar, säger upp den när man inte vill ha den längre och förnyar den när en ny period börjar.',
+            'ja': '「prenumeration på 〜（〜の{定期購読|ていきこうどく}）」と{言|い}います：Jag har en prenumeration på tidningen.（{新聞|しんぶん}を{定期購読|ていきこうどく}しています）{始|はじ}めるときは「beställa（{申|もう}し{込|こ}む）」、やめるときは「säga upp（{解約|かいやく}する）」、{新|あたら}しい{期間|きかん}が{始|はじ}まるときは「förnya（{更新|こうしん}する）」と{言|い}います。'})
+fix('s.kvällstidning.1', explanation={
+ 'sv': 'I Sverige finns två sorters dagstidningar. Morgontidningar kommer på morgonen, och många får dem hem varje dag och betalar för dem varje månad. Kvällstidningar har stora rubriker och skriver mycket om brott, sport och kändisar. Förr kom de ut på eftermiddagen, därför heter de kvällstidningar. I dag läser de flesta dem på nätet.',
+ 'ja': 'スウェーデンの{日刊紙|にっかんし}には{二|ふた}{種類|しゅるい}あります。{朝刊紙|ちょうかんし}は{朝|あさ}に{出|で}て、{多|おお}くの{人|ひと}が{毎日|まいにち}{家|いえ}に{届|とど}けてもらい、{毎月|まいつき}お{金|かね}を{払|はら}っています。「kvällstidning」は{大|おお}きな{見出|みだ}しで、{事件|じけん}、スポーツ、{有名人|ゆうめいじん}のことをよく{書|か}きます。{昔|むかし}は{午後|ごご}に{出|で}ていたので「{夕方|ゆうがた}の{新聞|しんぶん}」と{呼|よ}ばれますが、{今|いま}はほとんどの{人|ひと}がネットで{読|よ}んでいます。'})
 fix('s.komma-ut.3', examples=[
  {'sv': 'Till slut kom det ut att han inte hade sagt sanningen.', 'ja': 'ついに、{彼|かれ}が{本当|ほんとう}のことを{言|い}っていなかったことが{明|あ}るみに{出|で}ました。'}])
 fix('s.upplaga.1', explanation={

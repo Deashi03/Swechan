@@ -9,6 +9,12 @@ fix('s.brödtext.1', examples=[
  explanation={
  'sv': 'Brödtext är den vanliga texten i en artikel eller en bok. Den har mindre bokstäver än rubriken och ingressen, och det är där man får veta allt mer noga. Man brukar säga att namnet kommer från att det var den texten som tryckarna fick betalt för, alltså sitt bröd.',
  'ja': '「brödtext」は、{記事|きじ}や{本|ほん}のふつうの{文章|ぶんしょう}、つまり{本文|ほんぶん}のことです。{見出|みだ}しやリード{文|ぶん}より{文字|もじ}が{小|ちい}さく、すべてのことがここでもっと{詳|くわ}しくわかります。{昔|むかし}、{印刷|いんさつ}する{人|ひと}がこの{部分|ぶぶん}で{給料|きゅうりょう}、つまり「パン（bröd）」を{得|え}ていたことから、この{名前|なまえ}がついたと{言|い}われています。'})
+fix('s.betalvägg.1', explanation={
+ 'sv': 'En betalvägg är något som stänger en del av en nyhetssajt för den som inte betalar. Man kan läsa rubriken och början av artikeln, men för att läsa resten måste man ha en prenumeration eller betala. Man säger att en text ligger bakom en betalvägg. Tidningarna behöver pengarna för att kunna betala sina journalister.',
+ 'ja': '「betalvägg」は、お{金|かね}を{払|はら}わない{人|ひと}にはニュースサイトの{一部|いちぶ}を{閉|と}じてしまうしくみです。{見出|みだ}しと{記事|きじ}の{最初|さいしょ}は{読|よ}めますが、{続|つづ}きを{読|よ}むには{定期購読|ていきこうどく}するか、お{金|かね}を{払|はら}う{必要|ひつよう}があります。「ligga bakom en betalvägg（ペイウォールの{向|む}こうにある）」と{言|い}います。{新聞社|しんぶんしゃ}は、{記者|きしゃ}に{給料|きゅうりょう}を{払|はら}うためにそのお{金|かね}が{必要|ひつよう}です。'})
+fix('s.mediehus.1', examples=[
+ {'sv': 'Ett stort mediehus har köpt lokaltidningen.', 'ja': '{大手|おおて}のメディア{企業|きぎょう}がその{地元紙|じもとし}を{買収|ばいしゅう}しました。'},
+ {'sv': 'Mediehuset äger både tidningar och radio.', 'ja': 'そのメディア{企業|きぎょう}は{新聞|しんぶん}もラジオも{持|も}っています。'}])
 reading = ('Från redaktionen till läsaren', [
  'En tidning görs av en redaktion: journalister och andra som arbetar tillsammans. Förr läste de flesta nyheterna på papper. I dag läser många dem på en nyhetssajt i mobilen. Ofta äger ett stort mediehus både tidningen och nyhetssajten, och ibland också radio och tv.',
  'Att göra nyheter kostar pengar. Därför har många nyhetssajter en betalvägg. Man kan läsa rubriken och början av texten gratis, men för resten måste man betala. Papperstidningen kostar också pengar, men där får man ofta en bilaga på helgen, till exempel om mat eller resor.',

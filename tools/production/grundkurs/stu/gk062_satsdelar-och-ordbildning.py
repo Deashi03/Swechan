@@ -22,8 +22,8 @@ fix('s.ordbildning.1', explanation={
  'sv': 'Om man kan lite ordbildning förstår man många ord som man aldrig har sett: en tandläkare är en läkare för tänderna. De två vanligaste sätten är att sätta ihop två ord och att lägga till en kort del före eller efter ett ord, som o- i ovanlig.',
  'ja': '{語形成|ごけいせい}が{少|すこ}しわかると、{見|み}たことのない{言葉|ことば}もたくさん{理解|りかい}できます。「tandläkare」は{歯|は}（tand）のための{医者|いしゃ}（läkare）です。もっとも{多|おお}い{方法|ほうほう}は、{二|ふた}つの{言葉|ことば}を{組|く}み{合|あ}わせることと、「ovanlig（{珍|めずら}しい）」の「o-」のように、{言葉|ことば}の{前|まえ}や{後|あと}に{短|みじか}い{部分|ぶぶん}をつけることです。'})
 fix('s.sammansättning.2', explanation={
- 'sv': 'På svenska skriver man sammansättningar som ett enda ord, utan mellanrum: kaffekopp, inte kaffe kopp. Därför kan svenska ord bli mycket långa, till exempel busshållplats.',
- 'ja': 'スウェーデン{語|ご}では、{複合語|ふくごうご}をスペースなしで{一語|いちご}として{書|か}きます。「kaffe kopp」ではなく「kaffekopp（コーヒーカップ）」です。そのため、「busshållplats（バス{停|てい}）」のように、とても{長|なが}い{言葉|ことば}ができます。'})
+ 'sv': 'På svenska skriver man sammansättningar som ett enda ord, utan mellanrum: kaffekopp, inte kaffe kopp. Därför kan svenska ord bli mycket långa, till exempel universitetslärare.',
+ 'ja': 'スウェーデン{語|ご}では、{複合語|ふくごうご}をスペースなしで{一語|いちご}として{書|か}きます。「kaffe kopp」ではなく「kaffekopp（コーヒーカップ）」です。そのため、「universitetslärare（{大学|だいがく}の{教員|きょういん}）」のように、とても{長|なが}い{言葉|ことば}ができます。'})
 fix('s.sammansättning.1', examples=[
  {'sv': 'Provet visar metallens sammansättning.', 'ja': '{検査|けんさ}によって、その{金属|きんぞく}の{組成|そせい}がわかります。'},
  {'sv': 'Sammansättningen av jorden var annorlunda längre ner.', 'ja': 'もっと{深|ふか}いところでは、{土|つち}の{組成|そせい}が{違|ちが}っていました。'}])

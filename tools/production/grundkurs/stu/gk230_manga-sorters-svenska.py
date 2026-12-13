@@ -17,12 +17,15 @@ fix('s.talspråk.1', examples=[{'sv': 'I talspråk säger många ”nåt” i st
  explanation={
  'sv': 'Talspråk är inte fel, men det skiljer sig från hur man skriver. Man säger till exempel ofta ”nåt” och ”sen” men skriver ”något” och ”sedan”.',
  'ja': '{話|はな}し{言葉|ことば}はまちがいではありませんが、{書|か}くときの{言葉|ことば}とは{違|ちが}います。たとえば、よく「nåt」「sen」と{言|い}いますが、{書|か}くときは「något」「sedan」と{書|か}きます。'})
+fix('s.svordom.1', explanation={
+ 'sv': 'Många svenska svordomar kommer från religionen. Man bör undvika svordomar i formella situationer, till exempel på ett möte på jobbet.',
+ 'ja': 'スウェーデン{語|ご}のののしり{言葉|ことば}には、{宗教|しゅうきょう}から{来|き}たものが{多|おお}くあります。{職場|しょくば}の{会議|かいぎ}のような{改|あらた}まった{場面|ばめん}では、ののしり{言葉|ことば}を{使|つか}わないほうがいいです。'})
 reading = ('Många sorters svenska', [
  'Det finns inte bara en svenska. Det finns stor variation i hur människor talar, beroende på var de kommer ifrån, hur gamla de är och vem de pratar med.',
  'En dialekt är ett sätt att tala som hör till en viss del av landet. I Skåne låter svenska annorlunda än i Stockholm eller i Norrland. Förr kunde människor från olika delar av landet ha svårt att förstå varandra. Genom skolan, tidningarna och radion lärde sig alla till slut ett gemensamt riksspråk.',
  'Det finns också skillnad mellan talspråk och skriftspråk. När vi pratar säger många ”sen”, men i skriftspråket skriver man ”sedan”. Talspråk är inte fel, men det passar inte alltid i en text.',
  'Olika grupper har också sitt eget språk. Läkare och forskare använder fackspråk med ord som andra inte förstår. Förr var myndighetsspråk ofta krångligt, med långa meningar och svåra ord. I dag arbetar myndigheterna med klarspråk, så att alla ska kunna förstå deras brev.',
- 'Till sist spelar tonen stor roll. Samma sak kan sägas i en vänlig eller en arg ton. Och en svordom kan vara helt normal bland vänner, men den passar inte på en intervju för ett jobb.'],
+ 'Till sist spelar tonen stor roll. Samma sak kan sägas i en vänlig eller en arg ton. Och en svordom kan vara helt normal bland vänner, men den passar inte på ett möte på jobbet.'],
  [ch('q1', 'usage', 'Vad är en dialekt?', ['Ett sätt att tala som hör till en del av landet', 'Ett språk som läkare använder', 'Det språk som man skriver', 'Ett fult ord'],
      'En dialekt är ett sätt att tala som hör till en viss del av landet.', '{方言|ほうげん}は、{国|くに}のある{地域|ちいき}に{特有|とくゆう}の{話|はな}し{方|かた}です。'),
   ch('q2', 'detail', 'Hur lärde sig alla ett gemensamt riksspråk?', ['Genom skolan, tidningarna och radion', 'Genom att flytta till Stockholm', 'Genom att läsa myndighetsspråk', 'Genom att tala dialekt'],
@@ -31,8 +34,8 @@ reading = ('Många sorters svenska', [
      'Talspråk är inte fel, men det passar inte alltid i en text.', '{話|はな}し{言葉|ことば}はまちがいではありませんが、{文章|ぶんしょう}にはいつも{合|あ}うわけではありません。'),
   tf('q4', 'inference', 'Brev från myndigheter är lättare att förstå i dag än förr.', True,
      'I dag arbetar myndigheterna med klarspråk, så att alla ska kunna förstå deras brev.', '{今|いま}は{役所|やくしょ}がわかりやすい{言葉|ことば}で{書|か}くように{取|と}り{組|く}んでいます。'),
-  ch('q5', 'usage', 'Var passar en svordom inte, enligt texten?', ['På en intervju för ett jobb', 'Bland vänner', 'Hemma i köket', 'I ett samtal med en syster'],
-     'Och en svordom kan vara helt normal bland vänner, men den passar inte på en intervju för ett jobb.', 'ののしり{言葉|ことば}は{友|とも}だちの{間|あいだ}ではふつうでも、{就職|しゅうしょく}の{面接|めんせつ}には{合|あ}いません。')])
+  ch('q5', 'usage', 'Var passar en svordom inte, enligt texten?', ['På ett möte på jobbet', 'Bland vänner', 'Hemma i köket', 'I ett samtal med en syster'],
+     'Och en svordom kan vara helt normal bland vänner, men den passar inte på ett möte på jobbet.', 'ののしり{言葉|ことば}は{友|とも}だちの{間|あいだ}ではふつうでも、{職場|しょくば}の{会議|かいぎ}には{合|あ}いません。')])
 conv = ('Ni pratar om olika sorters svenska och japanska.',
  ['Vilka dialekter finns det i Japan? Kan du någon?', 'Vilka skillnader mellan talspråk och skriftspråk finns det på japanska?',
   'Har du fått ett brev från en myndighet som var svårt att förstå?', 'I vilka situationer är tonen extra viktig?'])

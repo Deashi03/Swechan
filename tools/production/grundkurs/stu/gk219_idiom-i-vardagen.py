@@ -2,7 +2,13 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from gk import *
 fix('s.lägga-alla-ägg-i-samma-korg.1', examples=[
  {'sv': 'Spara inte alla pengar på samma ställe – lägg inte alla ägg i samma korg.', 'ja': 'お{金|かね}を{全部|ぜんぶ}{一|ひと}つの{所|ところ}に{預|あず}けてはいけません。すべてを{一|ひと}つにかけないように。'},
- {'sv': 'Lägg inte alla ägg i samma korg när du söker jobb.', 'ja': '{仕事|しごと}を{探|さが}すときは、{一|ひと}つのことにすべてをかけないようにしましょう。'}])
+ {'sv': 'Lägg inte alla ägg i samma korg när du söker jobb.', 'ja': '{仕事|しごと}を{探|さが}すときは、{一|ひと}つのことにすべてをかけないようにしましょう。'}],
+ defSv='Riskera allt på en enda sak, så att man förlorar allt om det går dåligt.',
+ explanation={'sv': 'Uttrycket betyder att man riskerar allt på en enda sak. Om korgen tappas går alla ägg sönder på en gång. Man använder det om pengar, men också om jobb, utbildning eller planer. Det finns ett liknande uttryck på japanska.',
+              'ja': 'この{表現|ひょうげん}は、すべてを{一|ひと}つのことにかけることを{表|あらわ}します。かごを{落|お}とせば、{卵|たまご}は{全部|ぜんぶ}{一度|いちど}に{割|わ}れてしまいます。お{金|かね}のほか、{仕事|しごと}、{教育|きょういく}、{計画|けいかく}などにも{使|つか}います。{日本語|にほんご}にも{同|おな}じような{言|い}い{方|かた}があります。'})
+fix('s.ha-is-i-magen.1', explanation={
+ 'sv': 'Att ha is i magen betyder att man håller sig lugn och väntar på rätt tillfälle, i stället för att stressa eller göra något för snabbt. Man säger det ofta om sport, affärer eller svåra beslut. Bilden är att man är kall och lugn inuti, som om man hade is i magen.',
+ 'ja': '「ha is i magen（おなかに{氷|こおり}がある）」は、あせったり{急|いそ}ぎすぎたりせず、{落|お}ち{着|つ}いてよい{機会|きかい}を{待|ま}つことです。スポーツ・ビジネス・{難|むずか}しい{決定|けってい}についてよく{使|つか}います。おなかに{氷|こおり}があるかのように、{心|こころ}の{中|なか}が{冷|つめ}たく{落|お}ち{着|つ}いているというイメージです。'})
 fix('s.ingen-ko-på-isen.1', explanation={
  'sv': 'Uttrycket kommer från bondesamhället: en ko som gick ut på isen kunde gå igenom isen och dö, och då var det verkligen bråttom. Man säger ofta ”det är ingen ko på isen” för att lugna någon.',
  'ja': 'この{表現|ひょうげん}は{農業|のうぎょう}{社会|しゃかい}から{来|き}ています。{牛|うし}が{氷|こおり}の{上|うえ}に{出|で}ると、{氷|こおり}が{割|わ}れて{死|し}んでしまうことがあり、そのときは{本当|ほんとう}に{急|いそ}ぐ{必要|ひつよう}がありました。{人|ひと}を{安心|あんしん}させるために、よく「det är ingen ko på isen」と{言|い}います。'})

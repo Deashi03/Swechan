@@ -30,7 +30,9 @@ fix('s.studievägledare.1',
               'ja': '{大学|だいがく}の「studievägledare」は、{科目|かもく}、{課程|かてい}、{規則|きそく}についてよく{知|し}っています。{学生|がくせい}の{希望|きぼう}を{聞|き}き、{道|みち}を{見|み}つける{手助|てだす}けをします。{守秘義務|しゅひぎむ}があるので、{悩|なや}みを{話|はな}すこともできます。'})
 fix('s.vägleda.1', examples=[
  {'sv': 'Hennes handledare vägledde henne under det första året.', 'ja': '{彼女|かのじょ}の{指導者|しどうしゃ}は、{最初|さいしょ}の1{年|ねん}の{間|あいだ}{彼女|かのじょ}を{導|みちび}きました。'},
- {'sv': 'Läraren vägledde henne när hon skulle välja skola.', 'ja': '{学校|がっこう}を{選|えら}ぶとき、{先生|せんせい}が{彼女|かのじょ}を{導|みちび}きました。'}])
+ {'sv': 'Läraren vägledde henne när hon skulle välja skola.', 'ja': '{学校|がっこう}を{選|えら}ぶとき、{先生|せんせい}が{彼女|かのじょ}を{導|みちび}きました。'}],
+ explanation={'sv': 'Att vägleda betyder att man hjälper någon att hitta rätt, ungefär som när man visar vägen för någon som inte hittar rätt väg. Ordet används ofta om viktiga val, till exempel vad man ska studera eller vilket jobb man ska söka. Den som vägleder bestämmer inte, utan hjälper den andra att tänka.',
+              'ja': '「vägleda」は、{道|みち}がわからない{人|ひと}に{道|みち}を{教|おし}えるように、{誰|だれ}かが{正|ただ}しい{方向|ほうこう}を{見|み}つけられるよう{助|たす}けることです。{何|なに}を{勉強|べんきょう}するか、どんな{仕事|しごと}に{応募|おうぼ}するかなど、{大切|たいせつ}な{選択|せんたく}についてよく{使|つか}います。{導|みちび}く{人|ひと}は{決|き}めるのではなく、{相手|あいて}が{自分|じぶん}で{考|かんが}えられるように{手助|てだす}けします。'})
 fix('s.studieval.1',
  examples=[{'sv': 'Studievalet är svårt när man är intresserad av allt.', 'ja': '{何|なに}にでも{興味|きょうみ}があると、{進路|しんろ}を{選|えら}ぶのは{難|むずか}しいです。'},
            {'sv': 'Hennes studieval blev till slut en utbildning i socialt arbete.', 'ja': '{彼女|かのじょ}が{最終的|さいしゅうてき}に{選|えら}んだのは、{社会福祉|しゃかいふくし}の{課程|かてい}でした。'}],

@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.respondent.1', explanation={
+ 'sv': 'Respondent är ett fackord för den som svarar på en enkät eller på frågor från en forskare. I vardagen säger man hellre de som svarade.',
+ 'ja': '「respondent」は、アンケートや{研究者|けんきゅうしゃ}の{質問|しつもん}に{答|こた}える{人|ひと}を{指|さ}す{専門用語|せんもんようご}です。ふだんは「de som svarade（{答|こた}えた{人|ひと}たち）」と{言|い}うほうが{多|おお}いです。'})
 reading = ('Karins enkät', [
  'Karin ska skriva en uppsats. Hennes första frågeställning var: Hur har studenter det? Hennes handledare tyckte att den var för bred. – Du måste precisera vad du vill veta, sa hon.',
  'Karin skrev en problemformulering. Många studenter arbetar vid sidan av studierna, och det kan göra att de ligger efter. Men ingen vet hur vanligt det är på hennes universitet. Ur problemformuleringen kom en tydlig forskningsfråga: Hur många timmar i veckan arbetar studenterna, och hur påverkar det studierna?',

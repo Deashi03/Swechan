@@ -7,6 +7,10 @@ fix('s.referentgranskad.1', explanation={
  'sv': 'Innan en artikel publiceras i en vetenskaplig tidskrift skickas den till några andra forskare inom samma område. De granskar texten och säger om den är tillräckligt bra. Ofta måste författarna ändra mycket. En artikel som andra forskare har granskat på det sättet är referentgranskad.',
  'ja': '{学術誌|がくじゅつし}に{載|の}る{前|まえ}に、{論文|ろんぶん}は{同|おな}じ{分野|ぶんや}のほかの{研究者|けんきゅうしゃ}{何人|なんにん}かに{送|おく}られます。{彼|かれ}らは{文章|ぶんしょう}を{点検|てんけん}し、{十分|じゅうぶん}によいかどうかを{判断|はんだん}します。{著者|ちょしゃ}はたくさん{直|なお}すことがよくあります。このように{点検|てんけん}された{論文|ろんぶん}が「referentgranskad（{査読付|さどくつ}き）」です。'})
 fix('s.fältarbete.1', defSv='När forskare åker ut och samlar in uppgifter på den plats som de studerar.')
+fix('s.förkasta.1', defSv='Bestämma att en idé eller ett förslag inte stämmer eller inte är bra nog, och sluta tro på det.')
+fix('s.observation.1', explanation={
+ 'sv': 'Observation är en metod där forskaren själv tittar på vad människor gör, i stället för att fråga dem. Man kan till exempel sitta i ett klassrum och anteckna. Det ger ofta en annan bild än när man frågar människor, eftersom det man säger och det man gör inte alltid är samma sak.',
+ 'ja': '{観察|かんさつ}は、{人|ひと}に{聞|き}くかわりに、{研究者|けんきゅうしゃ}{自身|じしん}が{人|ひと}の{行動|こうどう}を{見|み}る{方法|ほうほう}です。たとえば{教室|きょうしつ}に{座|すわ}ってメモを{取|と}ります。{言|い}うこととすることはいつも{同|おな}じとは{限|かぎ}らないので、{人|ひと}に{質問|しつもん}するときとは{違|ちが}う{様子|ようす}が{見|み}えることがよくあります。'})
 reading = ('Elin och fåglarna', [
  'Elin är doktorand i biologi. I sin avhandling vill hon ta reda på varför vissa fåglar kommer tillbaka till samma skog varje år. Varje vår gör hon fältarbete i en stor skog i norra Sverige.',
  'Under fältarbetet observerar hon fåglarna i flera timmar varje dag. Hon skriver ner varje observation: när fåglarna kommer, var de håller till och vad de äter. Hon gör också mätningar av hur varmt det är och hur mycket mat som finns.',

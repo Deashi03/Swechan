@@ -19,9 +19,15 @@ fix('s.kontrollgrupp.1', defSv='En grupp i ett experiment som inte får det som 
 fix('s.orsakssamband.1', explanation={
  'sv': 'Ett orsakssamband betyder att en sak händer därför att en annan sak har hänt. Om två saker bara händer samtidigt är det inte säkert att det finns ett orsakssamband. När någon ska betala för en skada måste det också finnas ett orsakssamband: skadan måste bero på det som personen gjorde. Ordet är vanligt i vetenskap och statistik.',
  'ja': '「orsakssamband（{因果関係|いんがかんけい}）」は、あることが{別|べつ}のことが{起|お}きたために{起|お}こるという{関係|かんけい}です。{二|ふた}つのことが{同|おな}じ{時|とき}に{起|お}きただけなら、{因果関係|いんがかんけい}があるとは{限|かぎ}りません。{誰|だれ}かが{損害|そんがい}を{賠償|ばいしょう}するときにも{因果関係|いんがかんけい}が{必要|ひつよう}です。つまり、{損害|そんがい}がその{人|ひと}のしたことによって{生|しょう}じたものでなければなりません。この{言葉|ことば}は{科学|かがく}や{統計|とうけい}でよく{使|つか}います。'})
-fix('s.transkribera.1', explanation={
- 'sv': 'Efter en intervju brukar forskaren transkribera inspelningen. Det betyder att man skriver ner varje ord, ibland också pauser och skratt. En timmes intervju kan ta fem timmar att transkribera. I dag kan datorer hjälpa till.',
- 'ja': 'インタビューのあと、{研究者|けんきゅうしゃ}はふつう{録音|ろくおん}を{文字|もじ}に{起|お}こします。すべての{言葉|ことば}を、ときには{間|ま}や{笑|わら}い{声|ごえ}も{書|か}き{出|だ}します。1{時間|じかん}のインタビューを{文字|もじ}に{起|お}こすのに5{時間|じかん}かかることもあります。{今|いま}はコンピューターも{手伝|てつだ}ってくれます。'})
+fix('s.transkribera.1',
+ defSv='Skriva ner exakt vad som sägs i en inspelning, till exempel när man har intervjuat någon.',
+ defJa='{誰|だれ}かにインタビューしたときなどの{録音|ろくおん}で{話|はな}されていることを、そのまま{書|か}き{出|だ}す。',
+ examples=[{'sv': 'Det tar lång tid att transkribera ett samtal.', 'ja': '{会話|かいわ}を{文字|もじ}に{起|お}こすのは{時間|じかん}がかかります。'},
+           {'sv': 'Allt som de intervjuade sa transkriberades ord för ord.', 'ja': 'インタビューを{受|う}けた{人|ひと}たちが{言|い}ったことは、すべて{一語一語|いちごいちご}{文字|もじ}に{起|お}こされました。'}],
+ frame={'subject': 'Hon', 'complement': 'inspelningen'},
+ explanation={
+ 'sv': 'När forskaren har intervjuat någon brukar hen transkribera inspelningen. Det betyder att man skriver ner varje ord, ibland också pauser och skratt. Ett samtal på en timme kan ta fem timmar att transkribera. I dag kan datorer hjälpa till.',
+ 'ja': '{誰|だれ}かにインタビューしたあと、{研究者|けんきゅうしゃ}はふつう{録音|ろくおん}を{文字|もじ}に{起|お}こします。すべての{言葉|ことば}を、ときには{間|ま}や{笑|わら}い{声|ごえ}も{書|か}き{出|だ}します。1{時間|じかん}の{会話|かいわ}を{文字|もじ}に{起|お}こすのに5{時間|じかん}かかることもあります。{今|いま}はコンピューターも{手伝|てつだ}ってくれます。'})
 reading = ('Musik och minne', [
  'Anders är forskare och intresserad av minnet. Han har ett antagande: lugn musik hjälper oss att komma ihåg. Men ett antagande räcker inte. Han måste pröva det.',
  'Först gör han en förutsägelse: Om antagandet stämmer, kommer de som lyssnar på musik att minnas fler ord. Sedan planerar han ett experiment med sextio försökspersoner. Hälften lyssnar på lugn musik medan de lär sig tjugo ord. De andra är kontrollgrupp och lär sig samma ord utan musik.',

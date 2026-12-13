@@ -11,6 +11,9 @@ fix('s.fotnot.1', explanation={
 fix('s.avidentifiera.1', explanation={
  'sv': 'När man avidentifierar uppgifter tar man bort namn, personnummer, adresser och annat som kan visa vem någon är. Ofta får personerna nya namn eller nummer i stället. På så sätt kan forskarna använda uppgifterna utan att någon får veta vilka deltagarna är.',
  'ja': '「avidentifiera」するときは、{名前|なまえ}、{個人番号|こじんばんごう}、{住所|じゅうしょ}など、{誰|だれ}なのかがわかる{情報|じょうほう}を{消|け}します。かわりに{新|あたら}しい{名前|なまえ}や{番号|ばんごう}をつけることがよくあります。こうすれば、{参加者|さんかしゃ}が{誰|だれ}なのかを{誰|だれ}にも{知|し}られずに、{研究者|けんきゅうしゃ}が{情報|じょうほう}を{使|つか}えます。'})
+fix('s.avidentifiera.1', examples=[
+ {'sv': 'Alla svar avidentifieras innan de publiceras.', 'ja': 'すべての{回答|かいとう}は、{発表|はっぴょう}される{前|まえ}に{匿名化|とくめいか}されます。'},
+ {'sv': 'Uppgifterna avidentifierades innan forskarna fick läsa dem.', 'ja': '{研究者|けんきゅうしゃ}が{読|よ}む{前|まえ}に、{情報|じょうほう}は{匿名化|とくめいか}されました。'}])
 fix('s.konfidentiell.1', examples=[
  {'sv': 'Samtalet är konfidentiellt.', 'ja': 'この{話|はなし}は{内密|ないみつ}です。'},
  {'sv': 'Allt du berättar för läkaren behandlas konfidentiellt.', 'ja': '{医者|いしゃ}に{話|はな}すことはすべて{内密|ないみつ}に{扱|あつか}われます。'}],

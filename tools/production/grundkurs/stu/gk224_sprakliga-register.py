@@ -1,8 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
 fix('s.formell.1', explanation={
- 'sv': 'Formellt språk har ofta längre ord och hela meningar, som ”Vi ber er att svara så snart som möjligt” i stället för ”Svara snabbt!”. Motsatsen är informell.',
- 'ja': '{改|あらた}まった{言葉|ことば}づかいでは、「Svara snabbt!（{早|はや}く{返事|へんじ}してね）」ではなく「Vi ber er att svara så snart som möjligt（できるだけ{早|はや}くご{返答|へんとう}ください）」のように、{長|なが}めの{言葉|ことば}や{完全|かんぜん}な{文|ぶん}をよく{使|つか}います。{反対|はんたい}は「informell（くだけた）」です。'})
+ 'sv': 'Formellt språk har ofta längre ord och hela meningar, som ”Vi ber er att svara så snart som möjligt” i stället för ”Svara snabbt!”. Motsatsen är vardagligt språk, som man använder med vänner.',
+ 'ja': '{改|あらた}まった{言葉|ことば}づかいでは、「Svara snabbt!（{早|はや}く{返事|へんじ}してね）」ではなく「Vi ber er att svara så snart som möjligt（できるだけ{早|はや}くご{返答|へんとう}ください）」のように、{長|なが}めの{言葉|ことば}や{完全|かんぜん}な{文|ぶん}をよく{使|つか}います。{反対|はんたい}は、{友達|ともだち}と{話|はな}すときのくだけた{言葉|ことば}づかいです。'})
 reading = ('Du eller ni?', [
  'Kenji har flyttat till Sverige för att studera. På japanska märks det tydligt i verbformerna om man talar formellt eller informellt. På svenska fungerar det på ett annat sätt. Där märks registret mer i valet av ord och i tonen.',
  'Det första som Kenji lägger märke till är tilltalet. I Sverige duar man nästan alla, även lärare, chefer och läkare. Man använder förnamnet. Det kändes konstigt i början, men Kenji tänker: man får ta seden dit man kommer.',

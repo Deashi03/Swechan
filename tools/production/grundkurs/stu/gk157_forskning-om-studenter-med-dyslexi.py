@@ -9,10 +9,13 @@ fix('s.forskningsprojekt.1', defSv='Ett arbete där en eller flera forskare unde
     defJa='{一人|ひとり}または{複数|ふくすう}の{研究者|けんきゅうしゃ}が、{決|き}まった{期間|きかん}に{何|なに}かを{研究|けんきゅう}する{仕事|しごと}。',
     examples=[{'sv': 'Forskningsprojektet pågår i tre år.', 'ja': 'その{研究|けんきゅう}プロジェクトは3{年間|ねんかん}{続|つづ}きます。'},
               {'sv': 'Hon leder ett stort forskningsprojekt om barns språk.', 'ja': '{彼女|かのじょ}は{子|こ}どもの{言語|げんご}についての{大|おお}きな{研究|けんきゅう}プロジェクトを{率|ひき}いています。'}])
+fix('s.samla-in.1', explanation={
+ 'sv': 'Man samlar in när man tar emot något från många, till exempel pengar för att hjälpa andra eller svar på frågor. Företag och appar samlar också in uppgifter om dem som använder dem.',
+ 'ja': 'たとえば、ほかの{人|ひと}を{助|たす}けるためのお{金|かね}や{質問|しつもん}への{答|こた}えのように、{多|おお}くの{人|ひと}から{何|なに}かを{受|う}け{取|と}るとき samla in と{言|い}います。{会社|かいしゃ}やアプリも、{使|つか}う{人|ひと}の{情報|じょうほう}を{集|あつ}めます。'})
 reading = ('Hjälp för studenter med dyslexi', [
  'Sofia är forskare vid ett universitet. Hennes forskningsområde är hur vuxna med dyslexi studerar. Just nu leder hon ett forskningsprojekt om studenter med dyslexi. Projektet ska pågå i tre år.',
  'Först läste hon många studier för att förstå forskningsläget. Hon såg att forskarna vet mycket om barn med dyslexi i skolan. Om studenter på universitetet finns det mycket färre studier.',
- 'Sedan började datainsamlingen. Sofia skickade en enkät till studenter med dyslexi på fem universitet. Hon samlade in svar från nästan fyrahundra personer. Senare intervjuade hon också tjugo av dem.',
+ 'Sedan började datainsamlingen. Sofia skickade en enkät till studenter med dyslexi på fem universitet. Hon samlade in svar från nästan fyrahundra personer. Senare pratade hon också länge med tjugo av dem.',
  'Svaren visar att många använder ljudböcker och talsyntes. Med talsyntes kan de lyssna på texter som inte finns som ljudbok, till exempel en artikel. Många skriver att de ofta ligger efter i början av terminen och behöver helgerna för att komma ikapp.',
  'En student skrev: ”Jag har lärt mig att sänka kraven. Mina anteckningar behöver inte vara perfekta.” Sofia hoppas att projektet ska hjälpa universiteten att ge studenterna rätt stöd.'],
  [ch('q1', 'detail', 'Vad handlar Sofias forskningsprojekt om?', ['Studenter med dyslexi', 'Barn som lär sig läsa', 'Lärare på universitetet', 'Ljudböcker för barn'],

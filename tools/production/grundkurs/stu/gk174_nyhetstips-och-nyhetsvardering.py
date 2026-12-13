@@ -7,7 +7,9 @@ fix('s.bevaka.1', explanation={
  'sv': 'När en journalist bevakar något, följer hen det noga och berättar om det. Man kan bevaka ett val, en match eller ett helt ämne som sport eller skola. Bevaka kan också betyda att se till att ingen kommer in, till exempel att polisen bevakar ett hus.',
  'ja': '{記者|きしゃ}が「bevaka」すると{言|い}うのは、ある{出来事|できごと}をよく{追|お}いかけて{伝|つた}えることです。{選挙|せんきょ}、サッカーの{試合|しあい}や、スポーツ、{学校|がっこう}などの{分野|ぶんや}{全体|ぜんたい}を{担当|たんとう}することもあります。「bevaka」には、{誰|だれ}も{入|はい}らないように「{見張|みは}る」という{意味|いみ}もあり、たとえば「{警察|けいさつ}が{家|いえ}を{見張|みは}る」ときにも{使|つか}います。'})
 fix('s.research.1', defSv='Arbetet med att ta reda på fakta innan man skriver en text, till exempel en artikel.',
-    defJa='{記事|きじ}などの{文章|ぶんしょう}を{書|か}く{前|まえ}に、{事実|じじつ}を{調|しら}べる{仕事|しごと}。')
+    defJa='{記事|きじ}などの{文章|ぶんしょう}を{書|か}く{前|まえ}に、{事実|じじつ}を{調|しら}べる{仕事|しごと}。',
+    examples=[{'sv': 'Reportern gjorde en veckas research innan hon skrev artikeln.', 'ja': 'レポーターは{記事|きじ}を{書|か}く{前|まえ}に{一週間|いっしゅうかん}リサーチをしました。'},
+              {'sv': 'Efter mycket research hittade hon den gamla rapporten.', 'ja': 'たくさん{下調|したしら}べをしたあと、{彼女|かのじょ}は{古|ふる}い{報告書|ほうこくしょ}を{見|み}つけました。'}])
 fix('s.reportage.1', defSv='En längre text där en journalist berättar om en plats eller om människor, ofta efter att ha varit där själv. Det finns reportage i radio och tv också.',
     defJa='{記者|きしゃ}が{自分|じぶん}で{現地|げんち}に{行|い}き、その{場所|ばしょ}や{人々|ひとびと}について{伝|つた}える{長|なが}めの{記事|きじ}。ラジオやテレビのルポもある。')
 fix('s.nyhetsvärdering.1', explanation={

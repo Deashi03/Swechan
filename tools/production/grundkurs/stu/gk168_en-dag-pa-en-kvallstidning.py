@@ -9,6 +9,9 @@ fix('s.omvänd-pyramid.1', defSv='Ett sätt att skriva nyheter där det viktigas
  explanation={
  'sv': 'En omvänd pyramid är en form som står på spetsen: bred upptill och smal nedtill. När man skriver nyheter betyder det att rubriken och ingressen säger det viktigaste, och att brödtexten sedan berättar mer, med det minst viktiga sist. Den som bara läser början ska ändå förstå nyheten.',
  'ja': '「omvänd pyramid」は、{先|さき}を{下|した}にして{立|た}てた、{上|うえ}が{広|ひろ}く{下|した}が{細|ほそ}い{逆|ぎゃく}ピラミッドの{形|かたち}です。ニュースを{書|か}くときには、{見出|みだ}しとリード{文|ぶん}でいちばん{大事|だいじ}なことを{言|い}い、そのあと{本文|ほんぶん}でさらに{詳|くわ}しく{伝|つた}え、いちばん{大事|だいじ}でないことを{最後|さいご}に{書|か}く{書|か}き{方|かた}を{言|い}います。{最初|さいしょ}だけ{読|よ}んだ{人|ひと}にもニュースがわかるようにするためです。'})
+fix('s.nyhetschef.1', explanation={
+ 'sv': 'Nyhetschefen leder arbetet med dagens nyheter. Hen bestämmer vilka nyheter redaktionen ska arbeta mest med och vilka reportrar och fotografer som ska göra vad. På en stor redaktion finns det ofta en nyhetschef på dagen och en på natten.',
+ 'ja': '「nyhetschef」は、その{日|ひ}のニュースの{仕事|しごと}をまとめる{人|ひと}です。{編集部|へんしゅうぶ}がどのニュースに{一番|いちばん}{力|ちから}を{入|い}れるか、どのレポーターやカメラマンが{何|なに}をするかを{決|き}めます。{大|おお}きな{編集部|へんしゅうぶ}には、よく{昼|ひる}の{担当|たんとう}と{夜|よる}の{担当|たんとう}がいます。'})
 reading = ('En dag på en kvällstidning', [
  'Klockan sju på morgonen har redaktionen sitt första möte. Nyhetschefen Lena bestämmer vad som ska göras i dag. En brand i ett stort hus i natt blir dagens viktigaste nyhet. Lena skickar en reporter och en fotograf till platsen.',
  'Reportern Omar pratar med polisen och med människor som bor i huset. Fotografen tar bilder av huset och av människorna utanför. Efter två timmar skickar de text och bilder till redaktionen.',
