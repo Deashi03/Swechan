@@ -11,7 +11,7 @@ Du skriver om en del av en kurs: ett antal **tiomoduler** i ett spår. Kurserna,
 | Vardag 4 | Vardagssvenska | `v4` | `tools/production/vardag4/`, `from v4 import *`, `v4(...)` | 823–1 035 |
 
 Uppdraget säger vilken kurs, vilket spår och vilka nummer (n). Läs den här filen, ett exempel i samma system (Universitetsord:
-`tools/production/grundkurs/mat/gk005_heltal-och-naturliga-tal.py`; Vardag 2:
+`tools/production/grundkurs/mat/gk005_heltal-och-naturliga-tal.py`; Vardagssvenska:
 `tools/production/vardag1/hem/vd001_rummen-hemma-och-stadning.py`; samma byggsätt, du anropar kursens byggare)
 och avsnitten *Språk* och *Förklaringar* i `docs/PRODUCTION_BRIEF.md` (bara de). Läs inte CHANGELOG.md, inte planen och
 inte andra spårs skript.
