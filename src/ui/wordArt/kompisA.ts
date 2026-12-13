@@ -7,8 +7,8 @@
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { type Build } from './figures';
-import { HL, T, arm, cloud, cup, dog, drops, heart, sun } from './people';
-import { P as F, type Mood, drop, greyed } from './blindFix';
+import { HL, T, arm, cloud, cup, dog, drops, heart, note, sun } from './people';
+import { P as F, type Mood, coin, drop, greyed } from './blindFix';
 import { checkIcon } from './labelIcons';
 
 // ── Geometry and figures ─────────────────────────────────────────────
@@ -147,6 +147,25 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.hemmakväll': all(rect(10, 10, 40, 34, '#2f3b63', 3, C.ink, 1.6), circle(24, 22, 6, '#f6e7a8', null), circle(27, 20, 5, '#2f3b63', null), star(40, 18, 1.8, C.yellow), line('M30 10 L30 44 M10 27 L50 27', C.ink, 1.2),
     ground, rect(62, 30, 50, 34, C.dark, 3, C.ink, 1.6), rect(66, 34, 42, 26, '#9fd0f0', 1, null), heart(87, 47, 0.5), rect(10, 64, 66, 30, '#c98a5a', 8, C.ink, 1.8), rect(8, 86, 70, 12, '#d9a06e', 4, C.ink, 1.6),
     sit(42, C.sky, 'calm', 0.72, { hairStyle: 'long' }, 111), path('M24 82 C30 74 56 74 62 82 L64 110 L22 110 Z', '#e88f9f', C.ink, 1.6), line('M30 86 L56 86 M30 96 L56 96', '#f6c0cb', 1.6), cup(90, 100, C.white), rect(80, 106, 22, 6, C.tan, 1, C.ink, 1.2)),
+
+  // ── k13 Najs, gött och schysst ───────────────────────────────────
+  // najs: a friend shows off a shiny new skateboard; the other is impressed. The grey old board lies to the side.
+  'kma.najs': all(ground, fig(30, C.green, 'laugh', { h: 0.9 }), reach(30, 0.9, 1, 48, 40), sparkle(46, 24, 4),
+    fig(84, C.orange, 'smile', { h: 0.94 }), reach(84, 0.94, -1, 66, 74), g('translate(64 80) rotate(-8)', rect(-22, -3, 44, 6, '#e85a8a', 3, C.ink, 1.4), circle(-14, 6, 3, C.yellow, C.ink, 1), circle(14, 6, 3, C.yellow, C.ink, 1)),
+    sparkle(92, 60, 4), sparkle(40, 74, 3), greyed(g('translate(104 108)', rect(-12, -2, 24, 4, C.grey, 2, C.ink, 1), circle(-7, 3, 2, C.grey, C.ink, 0.8), circle(7, 3, 2, C.grey, C.ink, 0.8)))),
+  // gött: lying in a hammock between two trees in the warm sun, eyes closed, completely content.
+  'kma.gött': all(rect(4, 6, 112, 100, '#e6f4fb', 6, null), sun(88, 24, 9), grass, rect(10, 40, 6, 72, C.brown, 1, C.ink, 1.4), circle(13, 36, 12, '#6fae5a', C.ink, 1.4), rect(104, 40, 6, 72, C.brown, 1, C.ink, 1.4), circle(107, 36, 12, '#6fae5a', C.ink, 1.4),
+    path('M16 62 Q60 96 104 62 L104 66 Q60 102 16 66 Z', '#e88f5a', C.ink, 1.6), circle(36, 72, 7, C.skin, C.ink, 1.4), path('M30 70 C30 63 42 63 42 70 C39 67 33 67 30 70 Z', C.hair, null), path('M33 72 q1.5 -1.6 3 0 M38 72 q1.5 -1.6 3 0', 'none', C.ink, 1), path('M34 75 Q36.5 77 39 75', 'none', C.ink, 1),
+    path('M44 76 C56 84 72 84 86 74 L88 70 C74 78 58 78 44 72 Z', C.sky, C.ink, 1.4), line('M92 44 l-5 5 M98 50 l-6 3 M80 40 l-2 6', C.gold, 1.6)),
+  // schysst: someone runs after a stranger and hands back the wallet that was dropped; the other is happy and thankful.
+  'kma.schysst': all(ground, fig(32, C.green, 'smile', { h: 0.94 }), reach(32, 0.94, 1, 56, 62), rect(52, 56, 12, 9, '#8a5a3a', 2, C.ink, 1.2), coin(58, 50, 3),
+    fig(86, C.yellow, 'laugh', { h: 0.92, hairStyle: 'long' }), reach(86, 0.92, -1, 66, 64), heart(60, 30, 0.6), path('M14 110 l-6 0 M16 104 l-6 0', 'none', C.grey, 1.4)),
+  // gullig: a small puppy with big shiny eyes sits and wags its tail; the person bends forward with hearts in the eyes.
+  'kma.gullig': all(ground, fig(84, C.pink, 'love', { hairStyle: 'long' }), reach(84, 1, -1, 62, 78), heart(56, 30, 0.5), heart(70, 22, 0.35),
+    waBob('kma-gullig', 2, g('translate(38 112) scale(1.3)', dog(0, 0, 1))), sparkle(18, 60, 3)),
+  // ljuvlig: in a garden full of flowers someone listens to sweet music with closed eyes and a soft smile.
+  'kma.ljuvlig': all(rect(4, 6, 112, 100, '#fdf0f4', 6, null), grass, flower(14, 98), flower(24, 100, C.yellow), flower(98, 99, C.purple), flower(108, 97), flower(88, 101, C.pink),
+    fig(56, C.lilac, 'calm', { hairStyle: 'long' }), heart(78, 30, 0.4), waBob('kma-ljuv', 3, note(80, 18, 0.9, C.purple), note(96, 30, 0.7, C.pink), note(30, 22, 0.8, C.purple)), sparkle(20, 40, 3), sparkle(96, 50, 3)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
