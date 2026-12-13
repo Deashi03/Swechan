@@ -16,9 +16,9 @@ fix('s.dra-lott.1', defSv='Bestämma något utan att välja själv, till exempel
 fix('s.spelare.1', examples=[{'sv': 'Ett lag i fotboll har elva spelare på planen.', 'ja': 'サッカーのチームはフィールドに{十一人|じゅういちにん}の{選手|せんしゅ}がいます。'}])
 fix('s.spelare.2', defSv='En maskin som spelar upp musik eller film.')
 reading = ('Spelkväll med kortlek', [
- 'Det är spelkväll hemma hos Aiko och Erik. Kenji och Sara har kommit, och i kväll ska de spela kort. Erik tar fram en gammal kortlek. Men när Kenji räknar korten finns det bara 51. – Leken saknar ett kort, säger han. Till slut hittar de det under soffan. Det är ett ess.',
- 'En vanlig kortlek har 52 kort i fyra färger, och det högsta kortet är oftast esset. Ofta finns det också två eller tre jokrar, men i det här spelet använder de inga. Alla drar lott om vem som ska dela ut först, och det blir Erik.',
- 'Erik delar ut fem kort till varje spelare. Resten av korten lägger han mitt på bordet med baksidan upp. Kenji sorterar sina kort efter färg. – Tjuvkika inte, Sara! säger han och skrattar.',
+ 'Det är spelkväll hemma hos Aiko och Erik, och Kenji och Sara har kommit. Erik tar fram en gammal kortlek. Men när Kenji räknar korten finns det bara 51. – Leken saknar ett kort, säger han. Till slut hittar de det under soffan. Det är ett ess.',
+ 'En vanlig kortlek har 52 kort i fyra färger, och det högsta kortet är oftast esset. Ofta finns det också två eller tre jokrar. Alla drar lott om vem som ska dela ut först, och det blir Erik.',
+ 'Erik delar ut fem kort till varje spelare. Resten av korten lägger han mitt på bordet med baksidan upp. – Tjuvkika inte, Sara! säger Kenji och skrattar.',
  'I det här spelet lägger alla ett kort var. Den som lägger det högsta kortet tar sticket. När korten är slut är given slut, och den som har flest stick vinner.',
  'Efter tre givar plockar Aiko fram en liten låda. – Det här är hanafuda, japanska kort, säger hon. På korten finns inga siffror, bara bilder av blommor och växter. – Vad vackra de är, säger Sara. Kan man lägga patiens med dem? – Det vet jag inte, men jag kan visa ett spel för två, säger Aiko.'],
  [ch('q1', 'detail', 'Var hittade de kortet som saknades?', ['Under soffan', 'I en låda', 'På bordet', 'I köket'],
@@ -30,7 +30,7 @@ reading = ('Spelkväll med kortlek', [
   tf('q4', 'detail', 'På korten i hanafuda finns det siffror.', False,
      'På korten finns inga siffror, bara bilder av blommor och växter.', '{花札|はなふだ}には{数字|すうじ}がなく、{花|はな}や{植物|しょくぶつ}の{絵|え}だけがあります。'),
   ch('q5', 'inference', 'Varför säger Kenji ”Tjuvkika inte”?', ['Han skojar och vill inte att Sara ser hans kort', 'Sara har redan sett alla kort', 'Sara vill lägga patiens', 'Han vill dra lott'],
-     '– Tjuvkika inte, Sara! säger han och skrattar.', 'ケンジは{笑|わら}いながら{言|い}っているので、{冗談|じょうだん}です。でも{自分|じぶん}のカードをサラに{見|み}られたくはありません。')])
+     '– Tjuvkika inte, Sara! säger Kenji och skrattar.', 'ケンジは{笑|わら}いながら{言|い}っているので、{冗談|じょうだん}です。でも{自分|じぶん}のカードをサラに{見|み}られたくはありません。')])
 conv = ('Ni ska spela kort och bestämmer vilket spel ni ska spela.',
  ['Vilka kortspel kan du? Vem lärde dig dem?', 'Hur bestämmer ni vem som ska börja när ni spelar?',
   'Har du spelat hanafuda eller andra japanska kortspel? Berätta.', 'Brukar du lägga patiens, med riktiga kort eller på datorn?'])
