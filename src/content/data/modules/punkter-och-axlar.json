@@ -1,17 +1,17 @@
 {
  "id": "m.punkter-och-axlar",
  "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Punkter och axlar",
- "titleJa": "{点|てん}と{軸|じく}",
- "descriptionSv": "Lär dig ange var en punkt ligger med två koordinater, pricka in punkter i ett koordinatsystem och spegla dem i en axel.",
- "descriptionJa": "{二|ふた}つの{座標|ざひょう}で{点|てん}の{位置|いち}を{表|あらわ}し、{座標系|ざひょうけい}に{点|てん}を{書|か}き{込|こ}んだり、{軸|じく}に{関|かん}して{対称|たいしょう}に{移|うつ}したりできるようになります。",
+ "titleJa": "{点|てん}と{座標軸|ざひょうじく}",
+ "descriptionSv": "Lär dig rita upp och gradera ett koordinatsystem, välja en skala och beskriva var en punkt ligger med två tal.",
+ "descriptionJa": "{座標系|ざひょうけい}をかいて{目盛|めも}りをつけ、{目盛|めも}りの{間隔|かんかく}を{選|えら}び、{二|ふた}つの{数|かず}で{点|てん}の{位置|いち}を{表|あらわ}せるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
-  "funktioner"
+  "koordinatsystem"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.matematiska-koordinatsystem"
  ],
@@ -60,87 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "Skatten på det rutade pappret",
+  "titleSv": "Att hitta en punkt",
   "paragraphs": [
-   "Kenta och hans dotter Yuki leker ett spel på rutat papper. Yuki har ritat ett koordinatsystem och gömt en skatt i en punkt. Kenta ska gissa var skatten ligger.",
-   "– Varje punkt har två koordinater, säger Yuki. Först kommer x-koordinaten och sedan y-koordinaten. Du ska säga ett talpar, till exempel (2, 5).",
-   "Kenta gissar (3, 4). Yuki prickar in punkten och markerar den med ett kryss. – Fel! Gå två rutor åt höger, inte åt vänster, och en ruta upp, säger hon. Avståndet till skatten är inte så stort.",
-   "Kenta gissar igen. Nu säger han (5, 5), och det stämmer. Yuki ritar en liten skattkista i punkten. Sedan vill hon visa en sak till. Hon ritar en punkt i (−5, 5), på andra sidan y-axeln.",
-   "– Jag har speglat skatten i y-axeln, säger hon. Den nya punkten är en spegelbild av den gamla, och bilden blir symmetrisk. Mittpunkten mellan de två punkterna är (0, 5), och den ligger precis på y-axeln. Kenta skrattar: – Nu har vi två skatter!"
+   "Ett koordinatsystem är tvådimensionellt. Det har en x-axel åt sidan och en y-axel uppåt. När man ska rita upp ett koordinatsystem, drar man först de två axlarna. Sedan ska man gradera dem. Det betyder att man sätter små streck med samma avstånd och skriver tal vid dem.",
+   "Skalan visar hur stora stegen är. Om man ritar på rutat papper, kan en ruta vara 1, men den kan också vara 5 eller 10. Det beror på hur stora talen är. Om talen går upp till 100, är det bra att låta varje ruta vara 10.",
+   "Var en punkt ligger visar man med ett talpar, till exempel (3, 2). Det första talet är x-koordinaten. Det visar hur långt åt höger eller vänster man ska gå från origo. Det andra talet är y-koordinaten. Det visar hur långt upp eller ner man ska gå. Till punkten (3, 2) går man alltså tre steg åt höger och två steg upp. Ordningen är viktig: (2, 3) är en annan punkt.",
+   "Axlarna delar koordinatsystemet i fyra kvadranter. I första kvadranten, uppe till höger, är båda koordinaterna positiva. Punkten (−4, −1) ligger i tredje kvadranten, nere till vänster, eftersom båda talen är negativa."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ritar Yuki?",
+    "promptSv": "Vad betyder det att gradera en axel?",
     "options": [
-     "En karta över staden",
-     "Ett hus",
-     "Ett koordinatsystem",
-     "En klocka"
+     "Att dra axeln på rutat papper",
+     "Att dela systemet i fyra delar",
+     "Att skriva ett talpar",
+     "Att sätta streck och tal med samma avstånd"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Yuki har ritat ett koordinatsystem och gömt en skatt i en punkt.",
-    "explanationJa": "ユキは{座標系|ざひょうけい}をかきました。"
+    "correctIndex": 3,
+    "explanationSv": "Det betyder att man sätter små streck med samma avstånd och skriver tal vid dem.",
+    "explanationJa": "{軸|じく}に{同|おな}じ{間隔|かんかく}で{小|ちい}さな{線|せん}と{数|かず}をつけることです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket tal kommer först i ett talpar?",
+    "focus": "inference",
+    "promptSv": "Vilken är x-koordinaten för punkten (6, 1)?",
     "options": [
-     "y-koordinaten",
-     "Det största talet",
-     "Det minsta talet",
-     "x-koordinaten"
+     "1",
+     "6",
+     "7",
+     "5"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Först kommer x-koordinaten och sedan y-koordinaten.",
-    "explanationJa": "{最初|さいしょ}は x{座標|ざひょう}です。"
+    "correctIndex": 1,
+    "explanationSv": "Det första talet är x-koordinaten.",
+    "explanationJa": "{最初|さいしょ}の{数|かず}がx{座標|ざひょう}なので、6です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör Yuki när Kenta har gissat (3, 4)?",
+    "focus": "inference",
+    "promptSv": "I vilken kvadrant ligger punkten (5, 2)?",
     "options": [
-     "Hon tar bort koordinatsystemet",
-     "Hon ger honom skatten",
-     "Hon prickar in punkten och markerar den med ett kryss",
-     "Hon byter till ett nytt papper"
+     "Den andra",
+     "Den första",
+     "Den tredje",
+     "Den fjärde"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Yuki prickar in punkten och markerar den med ett kryss.",
-    "explanationJa": "{点|てん}を{書|か}き{込|こ}んで、バツ{印|じるし}をつけます。"
+    "correctIndex": 1,
+    "explanationSv": "I första kvadranten, uppe till höger, är båda koordinaterna positiva.",
+    "explanationJa": "5も2も{正|せい}の{数|かず}なので、{第一象限|だいいちしょうげん}にあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Skatten ligger i punkten (5, 5).",
-    "correct": true,
-    "explanationSv": "Nu säger han (5, 5), och det stämmer.",
-    "explanationJa": "(5, 5) で{正解|せいかい}です。"
+    "statementSv": "Talparen (2, 3) och (3, 2) visar samma punkt.",
+    "correct": false,
+    "explanationSv": "Ordningen är viktig: (2, 3) är en annan punkt.",
+    "explanationJa": "{順番|じゅんばん}が{大切|たいせつ}なので、(2, 3) と (3, 2) は{別|べつ}の{点|てん}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Den speglade punkten ligger på samma sida av y-axeln som skatten.",
-    "correct": false,
-    "explanationSv": "Hon ritar en punkt i (−5, 5), på andra sidan y-axeln.",
-    "explanationJa": "y{軸|じく}の{反対側|はんたいがわ}にあります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Om talen går upp till 100, ska man välja en annan … på axeln.”",
+    "options": [
+     "kvadrant",
+     "skala",
+     "koordinat",
+     "ruta"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Skalan visar hur stora stegen är.",
+    "explanationJa": "{目盛|めも}りの{間隔|かんかく}のことなので「skala」です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om spel och om att hitta rätt plats med hjälp av tal.",
+  "scenarioSv": "Ni pratar om hur man beskriver var något finns, på papper och i verkligheten.",
   "discussionPoints": [
-   "Har du spelat något spel där man gissar koordinater?",
-   "Hur förklarar du vägen till ditt hem: åt höger, åt vänster, hur många kvarter?",
-   "Vad är symmetriskt i ditt hem eller i din stad?",
-   "Var i vardagen behöver man koordinater, till exempel på en karta i mobilen?"
+   "Har du använt koordinater på en karta eller i en app? När?",
+   "Hur skulle du förklara för en vän hur man hittar punkten (−2, 3)?",
+   "Vilka spel känner du till där man använder rutor och koordinater?",
+   "Varför tror du att ordningen i ett talpar är viktig?"
   ]
  },
  "standard": 2
