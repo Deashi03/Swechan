@@ -83,6 +83,7 @@ const uni = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})
 const cal = (x: number, y: number, w: number, h: number, hl: number[] = [], col: string = HL, cols = 7, rows = 2) => all(rect(x, y, w, h, C.white, 3, C.ink, 1.5), rect(x, y, w, 9, C.red, 3, C.ink, 1.5),
   ...Array.from({ length: cols * rows }, (_, i) => { const cw = (w - 6) / cols, ch = (h - 15) / rows; return rect(x + 3 + (i % cols) * cw + 0.6, y + 12 + Math.floor(i / cols) * ch + 0.6, cw - 1.2, ch - 1.2, hl.includes(i) ? col : '#f3f1ec', 1, null); }));
 const SOFT = '#fde3d6';
+const board = (x: number, y: number, w: number, h: number) => all(rect(x, y, w, h, '#2f5a46', 3, C.ink, 1.8), rect(x + 3, y + 3, w - 6, h - 6, '#3a6b54', 2, null), line(`M${x + 8} ${y + 10} L${x + w - 14} ${y + 10} M${x + 8} ${y + 17} L${x + w - 24} ${y + 17}`, 'rgba(255,255,255,0.7)', 1.4));
 
 export const KOMPISC: Record<string, string> = {
   // ── k33 Nollning och kår ──
@@ -231,6 +232,39 @@ export const KOMPISC: Record<string, string> = {
     mini(44, 70, C.navy, 'smile', 1.2), mini(76, 70, '#a3243b', 'laugh', 1.2, true), line('M52 86 L60 68', C.ink, 4.4), line('M52 86 L60 68', C.navy, 2.8), wine(60, 70, '#f3e7b0', 0.8), wine(84, 84, '#f3e7b0', 0.8),
     say(58, 26, 30, 18, 50, 52, all(circle(50, 26, 2.2, C.navy, null), circle(58, 26, 2.2, C.navy, null), circle(66, 26, 2.2, C.navy, null))),
     ellipse(44, 96, 10, 3, '#f3f1ec', C.ink, 1), ellipse(76, 96, 10, 3, '#f3f1ec', C.ink, 1)),
+  // ── k38 Utbytesstudent och kursare ──
+  // kursare: in the lecture hall two students sit side by side with the same course book (same cover); the rest of the hall is grey.
+  'kmc.kursare.1': all(rect(4, 8, 112, 104, '#efe7da', 4, C.ink, 2), board(28, 14, 64, 26), greyed(...[16, 40, 80, 104].map((x) => mini(x, 62, C.grey, 'smile', 0.8))),
+    rect(6, 72, 108, 8, C.tan, 1, C.ink, 1.4), rect(6, 102, 108, 8, C.tan, 1, C.ink, 1.4), greyed(mini(20, 92, C.grey, 'smile', 0.9), mini(100, 92, C.grey, 'smile', 0.9)),
+    mini(46, 90, C.orange, 'smile', 1, true), mini(74, 90, C.green, 'smile', 1), book(44, 104, C.purple, 0.55), book(76, 104, C.purple, 0.55), star(44, 102, 3, GOLD), star(76, 102, 3, GOLD),
+    path('M52 80 Q60 74 68 80', 'none', HL, 1.6)),
+  // terminsstart: the calendar turns to the end of August and the new term begins – students with bags and a suitcase stream into the university.
+  'kmc.terminsstart.1': all(ground, uni(84, 104, 1.05), rect(6, 8, 36, 30, C.white, 3, C.ink, 1.4), rect(6, 8, 36, 9, RED, 3, C.ink, 1.4), T(24, 33, '8', 14, C.ink), circle(34, 24, 0, 'none', null),
+    waIn('kmc-terminsstart', -24, 0, fig(22, C.orange, 'smile', { h: 0.55 }, undefined, [[28, 96], [32, 92]]), rect(30, 92, 10, 16, C.navy, 2, C.ink, 1.1), line('M35 92 L35 88', C.ink, 1.4),
+      fig(46, C.green, 'smile', { h: 0.55, hairStyle: 'long' }), path('M38 70 L36 86 L42 86 Z', C.purple, C.ink, 1)),
+    path('M50 44 c4 -3 8 0 10 -4 M100 30 c3 -2 6 0 8 -3', 'none', C.orange, 2)),
+  // studentkort: the student card in the phone – photo, name lines and the student cap; next to it a price tag that is cut in half.
+  'kmc.studentkort.1': all(g('translate(4 0)', rect(26, 8, 48, 96, C.dark, 7, C.ink, 2), rect(30, 16, 40, 78, '#eaf3fa', 2, null), circle(50, 98, 2.4, C.grey, null),
+    rect(32, 26, 36, 50, C.white, 3, C.ink, 1.2), rect(32, 26, 36, 9, BLUE, 3, null), path('M44 31 L50 28 L56 31 L50 34 Z', C.ink, null), rect(36, 40, 14, 17, '#cfe3f0', 1, C.ink, 0.9), mini(43, 52, C.orange, 'smile', 0.45),
+    line('M53 43 L65 43 M53 48 L63 48 M53 53 L61 53 M36 64 L64 64 M36 69 L58 69', LN, 1.4)),
+    g('translate(98 70) rotate(12)', path('M-12 -16 L10 -16 L14 -2 L10 12 L-12 12 Z', C.yellow, C.ink, 1.4), circle(6, -2, 2, C.white, C.ink, 0.9), line('M-8 -6 L2 2', RED, 2), T(-3, 8, '½', 10, RED))),
+  // studentpub: a cosy bar run by students – the counter with taps, a student behind it, friends with glasses at a little table.
+  'kmc.studentpub.1': all(rect(4, 8, 112, 104, '#5b4636', 4, C.ink, 2), ...[[20, 20], [50, 16], [80, 20]].map(([x, y]) => all(line(`M${x} 8 L${x} ${y}`, C.ink, 1), circle(x!, y! + 4, 4, '#ffd77a', C.ink, 1))),
+    rect(4, 66, 112, 10, C.brown, 1, C.ink, 1.6), rect(4, 76, 112, 36, '#7a5236', 1, C.ink, 1.4), ...[70, 80, 90].map((x) => all(line(`M${x} 66 L${x} 52 L${x + 4} 52`, C.silver, 2.4), circle(x, 50, 2.2, RED, C.ink, 0.8))),
+    mini(30, 52, BLUE, 'smile', 1, true), g('translate(30 46)', path('M-8 -8 L0 -12 L8 -8 L0 -4 Z', C.ink, null)), beer(48, 60, 0.7), beer(98, 60, 0.7),
+    mini(26, 96, C.green, 'laugh', 0.9), mini(60, 96, C.orange, 'laugh', 0.9, true), mini(94, 96, C.purple, 'smile', 0.9), beer(42, 104, 0.6), beer(78, 104, 0.6)),
+  // mingla: with a glass in her hand she goes from one little group to the next, a short chat with each.
+  'kmc.mingla.1': all(ground, fig(14, C.navy, 'smile', { h: 0.62 }), fig(30, C.green, 'smile', { h: 0.62, hairStyle: 'long' }), fig(92, C.orange, 'smile', { h: 0.62 }), fig(108, C.sky, 'smile', { h: 0.62 }),
+    say(22, 16, 22, 14, 22, 30, all(circle(17, 16, 1.6, C.navy, null), circle(22, 16, 1.6, C.navy, null), circle(27, 16, 1.6, C.navy, null))), say(100, 16, 22, 14, 100, 30, all(circle(95, 16, 1.6, C.navy, null), circle(100, 16, 1.6, C.navy, null), circle(105, 16, 1.6, C.navy, null))),
+    path('M30 112 C44 104 76 104 90 112', 'none', HL, 1.6, ), path('M84 106 L90 112 L82 112', 'none', HL, 1.6),
+    moving('kmc-mingla', '0%,10%{transform:translate(-14px,0)}50%,60%{transform:translate(14px,0)}100%{transform:translate(-14px,0)}', { dur: 4 }, fig(60, '#a3243b', 'smile', { h: 0.62, hairStyle: 'long' }, undefined, [[68, 86], [70, 78]]), wine(70, 80, '#f3e7b0', 0.7))),
+  // gasque: an old festive hall with a chandelier and portraits – long table, candelabra, everyone in evening dress standing up to sing from the songbook.
+  'kmc.gasque.1': all(rect(4, 8, 112, 104, '#7a2f3a', 4, C.ink, 2), ...[24, 96].map((x) => all(rect(x - 9, 16, 18, 22, '#e0b23c', 1, C.ink, 1.2), rect(x - 6, 19, 12, 16, '#5a4a3a', 1, null), circle(x, 25, 3, C.skin, null))),
+    line('M60 8 L60 18', C.ink, 1.2), path('M46 22 Q60 30 74 22', 'none', GOLD, 2), ...[46, 53, 60, 67, 74].map((x) => all(line(`M${x} ${x === 60 ? 26 : 24} L${x} 18`, GOLD, 1.4), circle(x, 16, 1.6, '#fff3b0', null))),
+    ...[[18, C.dark, false], [40, '#2f6b4a', true], [80, C.dark, false], [102, '#a3243b', true]].map(([x, c, l]) => mini(x as number, 64, c as string, 'laugh', 1.05, l as boolean)),
+    ...[18, 40, 80, 102].map((x) => path(`M${x - 7} 78 L${x} 74 L${x + 7} 78 L${x + 7} 81 L${x} 77 L${x - 7} 81 Z`, C.white, C.ink, 0.9)),
+    rect(4, 82, 112, 30, C.white, 1, C.ink, 1.6), ...[34, 60, 86].map((x) => all(rect(x - 1.4, 68, 2.8, 14, C.white, 1, C.ink, 0.8), path(`M${x} 63 q2 3 0 5 q-2 -2 0 -5 Z`, GOLD, null))), wine(24, 96, '#a3243b', 0.8), wine(96, 96, '#a3243b', 0.8),
+    waBob('kmc-gasque', 3, music(60, 48, 0.8, GOLD))),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
