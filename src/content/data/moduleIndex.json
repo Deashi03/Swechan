@@ -510,11 +510,11 @@
   {
    "id": "m.skara-och-hacka",
    "contentVersion": 8,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-13",
    "titleSv": "Skära och hacka",
    "titleJa": "{切|き}る・{刻|きざ}む",
-   "descriptionSv": "Hur man skär grönsaker och annan mat: i skivor, strimlor och tärningar, fint eller grovt. Bygger på Vanliga grönsaker.",
-   "descriptionJa": "{野菜|やさい}などの{切|き}り{方|かた}：{薄切|うすぎ}り、{細切|ほそぎ}り、さいの{目|め}、{細|こま}かく・{粗|あら}く。「よく{食|た}べる{野菜|やさい}」の{続|つづ}きです。",
+   "descriptionSv": "Lär dig förklara hur man skär och hackar grönsaker och hur man använder en kniv utan att skära sig.",
+   "descriptionJa": "{野菜|やさい}の{切|き}り{方|かた}や{刻|きざ}み{方|かた}、けがをしないナイフの{使|つか}い{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T03",
    "tags": [
     "mat",
@@ -522,7 +522,9 @@
     "vardag"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nar-vattnet-kokar"
+   ],
    "related": [],
    "recommendedOrder": 5.021,
    "words": [
@@ -573,17 +575,19 @@
   {
    "id": "m.spannmal-och-gryn",
    "contentVersion": 2,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-13",
    "titleSv": "Spannmål och gryn",
    "titleJa": "{穀物|こくもつ}とひき{割|わ}り",
-   "descriptionSv": "Du lär dig hur spannmål går från åkern till frukostbordet: vad bonden odlar, hur kornen blir till mjöl och vilken mat man gör av dem.",
-   "descriptionJa": "{穀物|こくもつ}が{畑|はたけ}から{朝食|ちょうしょく}のテーブルに{届|とど}くまでを{学|まな}びます。{農家|のうか}が{何|なに}を{育|そだ}て、{粒|つぶ}がどのように{粉|こな}になり、そこからどんな{食|た}べ{物|もの}ができるかを{知|し}ります。",
+   "descriptionSv": "Lär dig berätta hur spannmål går från gården till frukostbordet och vilken mat man gör av den.",
+   "descriptionJa": "{穀物|こくもつ}が{農場|のうじょう}から{朝食|ちょうしょく}のテーブルに{届|とど}くまでと、そこからどんな{食|た}べ{物|もの}ができるかを{話|はな}せるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
     "mat"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.skara-och-hacka"
+   ],
    "related": [],
    "recommendedOrder": 5.022,
    "words": [
@@ -632,19 +636,23 @@
    "bodyFile": "spannmal-och-gryn.json"
   },
   {
-   "id": "m.vd-024",
-   "contentVersion": 4,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Beställa och betala på restaurang (utkast)",
-   "titleJa": "レストランでの{注文|ちゅうもん}と{支払|しはら}い",
-   "descriptionSv": "Du lär dig klara ett restaurangbesök från början till slut: boka bord, beställa, säga till när något är fel och välja hur ni betalar.",
-   "descriptionJa": "レストランでの{食事|しょくじ}を{最初|さいしょ}から{最後|さいご}までこなせるようになります。{席|せき}の{予約|よやく}、{注文|ちゅうもん}、{問題|もんだい}があるときの{伝|つた}え{方|かた}、{支払|しはら}い{方法|ほうほう}の{選|えら}び{方|かた}を{学|まな}びます。",
+   "id": "m.ata-ute-pa-restaurang",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Äta ute på restaurang",
+   "titleJa": "レストランで{外食|がいしょく}する",
+   "descriptionSv": "Lär dig boka bord, beställa mat, säga till om något är fel och betala på en restaurang.",
+   "descriptionJa": "レストランで{席|せき}を{予約|よやく}し、{料理|りょうり}を{注文|ちゅうもん}し、{問題|もんだい}があれば{伝|つた}え、{支払|しはら}いができるようになります。",
    "categoryId": "R01-A02-T05",
    "tags": [
-    "mat"
+    "mat",
+    "restaurang",
+    "pengar"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.spannmal-och-gryn"
+   ],
    "related": [],
    "recommendedOrder": 5.024,
    "words": [
@@ -690,7 +698,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-024.json"
+   "bodyFile": "ata-ute-pa-restaurang.json"
   },
   {
    "id": "m.vd-030",
@@ -20229,7 +20237,7 @@
   {
    "id": "m.resa-mellan-svenska-stader",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-13",
    "titleSv": "Resa mellan svenska städer",
    "titleJa": "スウェーデンの{都市間|としかん}の{旅|たび}",
    "descriptionSv": "Lär dig prata om olika sorters städer och delar av Sverige, och jämföra sätt att resa mellan dem.",
@@ -20239,7 +20247,7 @@
     "resor",
     "sverige"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 600.02,
