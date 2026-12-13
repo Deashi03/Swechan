@@ -15,20 +15,23 @@ const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.fil
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
 describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
-  it('has 355 categories (8 → 49 → 298) and 2 044 planned modules', () => {
-    expect(index.categories.length).toBe(355);
-    expect(index.modules.length).toBe(2044);
+  it('has 388 categories (8 → 51 → 329) and 2 109 planned modules', () => {
+    expect(index.categories.length).toBe(388);
+    expect(index.modules.length).toBe(2109);
     const roots = index.childCategories(null);
     expect(roots.length).toBe(8);
     const areas = roots.flatMap((r) => index.childCategories(r.catalogCategoryId));
-    expect(areas.length).toBe(49);
+    expect(areas.length).toBe(51);
     const topics = areas.flatMap((a) => index.childCategories(a.catalogCategoryId));
-    expect(topics.length).toBe(298);
-    // etapp 6: six T07 groups hold Grundkurs modules only; merged entries are not on the menus
+    expect(topics.length).toBe(329);
+    // etapp 6 and 7: the T07/T08 groups hold ten-word modules of the Grundkurs and Vardag 1 only; the new areas
+    // Kompissvenska (R02-A07) and Småord & sambandsord (R02-A08) have ten-word entries, 5–7 per topic group;
+    // merged entries are not on the menus
     const merged = new Set(index.mapping.mergedEntries.map((e) => e.catalogId));
     for (const t of topics) {
       const all = index.modules.filter((m) => m.catalogCategoryId === t.catalogCategoryId);
-      expect(all.length, t.catalogCategoryId).toBe(t.catalogCategoryId.endsWith('-T07') ? 0 : 7);
+      if (/^R02-A0[78]-/.test(t.catalogCategoryId)) expect(all.length, t.catalogCategoryId).toBeGreaterThanOrEqual(5);
+      else expect(all.length, t.catalogCategoryId).toBe(/-T0[78]$/.test(t.catalogCategoryId) ? 0 : 7);
       expect(index.plannedModulesIn(t.catalogCategoryId).length).toBe(all.filter((m) => !merged.has(m.catalogId)).length);
     }
   });
@@ -90,10 +93,10 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
       expect(index.publishedModuleFor(l.catalogId)).toBe(l.moduleId);
       expect(index.isStartable(l.moduleId)).toBe(true);
     }
-    // the topic group still shows at most 7 modules: the link replaces the planned entry
+    // the link replaces the planned entry, so the group shows its 7 entries plus a ten-word module of Vardag 1 (etapp 7)
     const items = index.menuItems('R01-A02-T03');
-    expect(items.length).toBeLessThanOrEqual(7);
-    expect(items.filter((i) => i.kind === 'published').map((i) => i.id).slice(0, 2)).toEqual(['m.skara-och-hacka', 'm.koka-och-sjuda']);
+    expect(items.length).toBeLessThanOrEqual(MAX_MODULES_PER_TOPIC);
+    expect(items.filter((i) => i.kind === 'published').map((i) => i.id)).toEqual(expect.arrayContaining(['m.skara-och-hacka', 'm.koka-och-sjuda']));
   });
 
   it('hides merged entries (etapp 6) from menus and search, and checks them', () => {
@@ -130,7 +133,7 @@ describe('planned modules cannot be started as lessons', () => {
   });
   it('the lazy loader returns the same validated index', async () => {
     const loaded = await loadCatalog();
-    expect(loaded.modules.length).toBe(2044);
+    expect(loaded.modules.length).toBe(2109);
     expect(await loadCatalog()).toBe(loaded); // cached
   });
 });

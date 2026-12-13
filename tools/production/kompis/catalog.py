@@ -25,9 +25,9 @@ cats = [c for c in cat['categories'] if not c['catalogCategoryId'].startswith(('
 mods = [m for m in cat['modules'] if not m['catalogCategoryId'].startswith(('R02-A07', 'R02-A08'))]
 new_cats, new_mods, info, days = [], [], {}, {}
 for subj, (area, title, titleJa, code) in AREA.items():
-    new_cats.append({'catalogCategoryId': area, 'parentCatalogCategoryId': 'R02', 'titleSv': title, 'titleJa': titleJa})
+    new_cats.append({'catalogCategoryId': area, 'parentCatalogCategoryId': 'R02', 'titleSv': title, 'titleJa': None})
     for t in [t for t in plan['topics'] if t['subject'] == subj]:
-        new_cats.append({'catalogCategoryId': f"{area}-{t['topic']}", 'parentCatalogCategoryId': area, 'titleSv': t['titleSv'], 'titleJa': t['titleJa']})
+        new_cats.append({'catalogCategoryId': f"{area}-{t['topic']}", 'parentCatalogCategoryId': area, 'titleSv': t['titleSv'], 'titleJa': None})
     ms = sorted([m for m in plan['modules'] if m['subject'] == subj], key=lambda m: m['k'])
     place = {}
     prev = None
