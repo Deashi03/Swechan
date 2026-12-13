@@ -133,6 +133,20 @@ export const KOMPISA: Record<string, Svg> = {
     moving('kma-hinna1', '0%{transform:rotate(-140deg)}80%,100%{transform:rotate(0)}', { dur: 3, spin: true }, line('M86 34 L80 17', HL, 2.2), line('M86 34 L92 51', 'rgba(0,0,0,0)', 2.2)), circle(86, 34, 2, C.ink, null),
     rect(14, 84, 56, 5, C.tan, 2, C.ink, 1.6), line('M20 89 L20 112 M64 89 L64 112', C.brown, 3), fig(40, C.sky, 'smile', { h: 0.8 }), rect(14, 84, 56, 5, C.tan, 2, C.ink, 1.6), ellipse(50, 82, 9, 3, C.white, C.ink, 1.2),
     reach(40, 0.8, 1, 48, 62), cup(26, 78), waGrow('kma-hinna2', circle(86, 78, 10, C.green, C.ink, 1.4), path('M80 78 L84 82 L92 73', 'none', C.white, 2.6))),
+
+  // ── k11 Haka på och chilla ───────────────────────────────────────
+  // kolla (titta på): two friends on the sofa watch a match on the tv; the ball bounces on the screen.
+  'kma.kolla.2': all(ground, rect(8, 22, 40, 30, C.dark, 3, C.ink, 1.8), rect(12, 26, 32, 22, '#7fc48a', 1, null), line('M28 26 L28 48', C.white, 1), rect(24, 52, 8, 6, C.dark, 1, C.ink, 1.2), rect(10, 58, 36, 54, '#c49a6c', 2, C.ink, 1.6),
+    waBob('kma-kolla', 8, circle(22, 42, 3, C.white, C.ink, 1)),
+    rect(56, 60, 60, 30, '#6f9bd1', 8, C.ink, 1.8), rect(54, 84, 64, 12, '#7aa7dc', 4, C.ink, 1.6), sit(72, C.orange, 'smile', 0.7, { hairStyle: 'long' }, 111), sit(100, C.green, 'smile', 0.7, {}, 111),
+    line('M66 46 L46 38 M94 46 L46 38', HL, 1.2, '2 3')),
+  // haka på: three friends are on their way; a fourth comes running from the side and joins them.
+  'kma.haka-på': all(ground, fig(58, C.green, 'laugh', { h: 0.8 }), fig(78, C.purple, 'smile', { h: 0.84, hairStyle: 'long' }), fig(98, C.yellow, 'smile', { h: 0.78 }), path('M64 22 L100 22', 'none', C.grey, 1.4), path('M94 17 L100 22 L94 27', 'none', C.grey, 1.4),
+    waIn('kma-haka', -26, 0, fig(28, C.orange, 'laugh', { h: 0.84 }), reach(28, 0.84, 1, 44, 52), line('M4 56 L10 56 M4 66 L10 66 M4 76 L10 76', C.grey, 1.6))),
+  // hemmakväll: a dark evening outside; inside, someone sits under a blanket on the sofa with tea and a film.
+  'kma.hemmakväll': all(rect(10, 10, 40, 34, '#2f3b63', 3, C.ink, 1.6), circle(24, 22, 6, '#f6e7a8', null), circle(27, 20, 5, '#2f3b63', null), star(40, 18, 1.8, C.yellow), line('M30 10 L30 44 M10 27 L50 27', C.ink, 1.2),
+    ground, rect(62, 30, 50, 34, C.dark, 3, C.ink, 1.6), rect(66, 34, 42, 26, '#9fd0f0', 1, null), heart(87, 47, 0.5), rect(10, 64, 66, 30, '#c98a5a', 8, C.ink, 1.8), rect(8, 86, 70, 12, '#d9a06e', 4, C.ink, 1.6),
+    sit(42, C.sky, 'calm', 0.72, { hairStyle: 'long' }, 111), path('M24 82 C30 74 56 74 62 82 L64 110 L22 110 Z', '#e88f9f', C.ink, 1.6), line('M30 86 L56 86 M30 96 L56 96', '#f6c0cb', 1.6), cup(90, 100, C.white), rect(80, 106, 22, 6, C.tan, 1, C.ink, 1.2)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
