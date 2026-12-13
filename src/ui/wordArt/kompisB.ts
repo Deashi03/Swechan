@@ -247,5 +247,20 @@ export const KOMPISB: Record<string, Svg> = {
     greyed(g('translate(18 96)', ellipse(0, 0, 9, 4, C.grey, C.ink, 1.2), path('M8 0 L14 -4 L14 4 Z', C.grey, C.ink, 1))),
     g('translate(76 60) rotate(-62)', ellipse(0, 0, 38, 14, '#7fb0a0', C.ink, 2), path('M38 0 L52 -12 L52 12 Z', '#7fb0a0', C.ink, 1.8), circle(-28, -3, 2.4, C.ink, null), path('M-40 4 L-32 4', 'none', C.ink, 1.4), line('M-10 -12 L-6 12 M4 -13 L8 13', '#5d8f80', 1.4)),
     stander(44, C.orange, 'laugh', 0.62, { armR: [14, -14] }), T(30, 40, '!!', 14, HL)),
+  // ── Förkortningar i chatten ──
+  /** A message flies from one phone to another. */
+  'kmb.messa': all(g('translate(28 70)', rect(-14, -26, 28, 52, C.dark, 5, C.ink, 1.8), rect(-11, -21, 22, 40, '#bfe3f5', 2, null), rect(-8, -2, 16, 8, C.white, 3, C.ink, 1)),
+    g('translate(92 70)', rect(-14, -26, 28, 52, C.dark, 5, C.ink, 1.8), rect(-11, -21, 22, 40, '#bfe3f5', 2, null), rect(-8, -16, 16, 8, C.white, 3, C.ink, 1), rect(-8, -4, 16, 8, '#a8dcc0', 3, C.ink, 1)),
+    path('M38 50 C50 30 70 30 82 44', 'none', C.grey, 1.6, ), path('M78 40 L83 45 L76 47 Z', C.grey, null),
+    moving('kmb-messa', '0%{transform:translate(-44px,24px);opacity:.3}60%,100%{transform:translate(0,0);opacity:1}', { dur: 2.4 },
+      g('translate(60 30)', rect(-12, -8, 24, 16, '#a8dcc0', 4, C.ink, 1.4), path('M-6 8 L-2 8 L-8 13 Z', '#a8dcc0', C.ink, 1), line('M-7 -2 L7 -2 M-7 3 L3 3', C.ink, 1.2)))),
+  /** A photo is posted: it slides up into a feed on a phone and hearts appear. */
+  'kmb.posta.2': all(g('translate(60 62)', rect(-30, -50, 60, 100, C.dark, 7, C.ink, 2), rect(-26, -44, 52, 86, C.white, 2, null),
+      rect(-22, 22, 44, 14, '#eef0f2', 2, C.ink, 0.8),
+      moving('kmb-posta', '0%{transform:translate(0,40px);opacity:.2}55%,100%{transform:translate(0,0);opacity:1}', { dur: 2.6 },
+        rect(-22, -38, 44, 52, '#bfe3f5', 2, C.ink, 1.2), circle(10, -26, 6, C.yellow, C.ink, 1), path('M-22 6 L-8 -12 L4 2 L12 -6 L22 6 L22 14 L-22 14 Z', C.green, C.ink, 1))),
+    waGrow('kmb-posta-h', g('translate(100 24) scale(0.6)', path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.4)),
+      g('translate(20 40) scale(0.5)', path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.4))),
+    arrow(108, 100, 108, 70, HL, 3)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
