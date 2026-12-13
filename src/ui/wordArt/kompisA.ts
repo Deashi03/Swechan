@@ -121,6 +121,11 @@ export const KOMPISA: Record<string, Svg> = {
     path('M36 54 q3 -3 6 0', 'none', C.ink, 1.4), ellipse(53, 66, 3.4, 4, '#e0566e', C.ink, 1.2),
     circle(76, 66, 22, C.skin, C.ink, 1.8), path('M54 60 C54 38 98 38 98 60 C92 50 62 50 54 60 Z', '#8a5a3a', C.ink, 1.6), path('M66 64 q3 -3 6 0 M80 64 q3 -3 6 0', 'none', C.ink, 1.4), path('M70 74 Q76 79 82 74', 'none', C.ink, 1.4),
     ellipse(64, 72, 3.4, 2, '#f08aa0', null), ellipse(90, 72, 3.4, 2, '#f08aa0', null), heart(56, 30, 0.7), path('M44 34 q-4 -4 -2 -8 M66 26 q4 -3 3 -8', 'none', '#e0566e', 1.4)),
+
+  // ── k7 Lugnt och ingen fara ──────────────────────────────────────
+  // ta det lugnt (lugna sig): a stressed, angry friend shakes; the calm friend slowly lowers both hands – calm down.
+  'kma.ta-det-lugnt.2': all(ground, waShake('kma-lugnt1', fig(32, C.red, 'angry'), path('M12 18 l4 6 M20 12 l2 7 M44 12 l-2 7 M52 18 l-4 6', 'none', HL, 1.8)),
+    fig(88, C.mint, 'calm'), moving('kma-lugnt2', '0%{transform:translate(0,-12px)}60%,100%{transform:translate(0,0)}', { dur: 2.4 }, reach(88, 1, -1, 62, 62), ellipse(60, 62, 6, 2.4, C.skin, C.ink, 1.2), path('M60 70 l0 8 l-3 -3 M60 78 l3 -3', 'none', C.green, 1.8))),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
