@@ -378,6 +378,32 @@ export const KOMPISC: Record<string, string> = {
   'kmc.leg.1': all(ground, rect(78, 20, 38, 92, '#4a3a5a', 2, C.ink, 1.6), rect(86, 34, 22, 78, '#2e2e36', 1, C.ink, 1.2),
     fig(96, C.black, 'calm', { h: 0.75, bg: '#2e2e36' }, [[84, 62], [76, 54]]), fig(26, C.orange, 'smile', { h: 0.7, hairStyle: 'long' }, undefined, [[40, 66], [46, 54]]),
     g('translate(54 42)', rect(-14, -10, 28, 19, C.white, 2, C.ink, 1.4), rect(-14, -10, 28, 5, BLUE, 2, null), rect(-11, -3, 9, 10, '#cfe3f0', 1, C.ink, 0.8), mini(-6.5, 3, C.orange, 'smile', 0.32, true), line('M1 -1 L11 -1 M1 3 L9 3 M1 6 L11 6', LN, 1.1))),
+  // fylla (på fyllan): at a night party a tipsy student (rosy cheeks) sways with a raised beer and does not notice that the phone falls out of the pocket.
+  'kmc.fylla-noun.1': all(rect(4, 8, 112, 104, '#3b4366', 4, C.ink, 2), circle(98, 24, 8, '#f4ecb0', null), circle(102, 21, 7, '#3b4366', null),
+    path('M8 18 C30 28 50 28 72 18', 'none', C.ink, 0.8), ...[14, 26, 38, 50, 62].map((x, i) => circle(x + 4, 22 + (i % 2 ? 3 : 2), 2.4, [GOLD, RED, BLUE, C.green, C.orange][i]!, C.ink, 0.6)),
+    waSway('kmc-fylla', 5, fig(50, C.orange, 'blush', { bg: '#3b4366' }, [[30, 62], [28, 74]], [[70, 44], [72, 30]]), beer(73, 26)),
+    path('M38 30 c-2 -3 2 -5 0 -8 M62 22 c2 -3 -2 -5 0 -8', 'none', '#f08aa0', 1.4),
+    g('translate(86 98) rotate(28)', rect(-5, -8, 10, 16, C.dark, 2, C.ink, 1.2), rect(-3.5, -6, 7, 11, '#9fd0f0', 1, null)), line('M74 82 L80 88 M78 78 L84 84', C.white, 1.2), line('M4 112 L116 112', C.grey, 2)),
+  // packad: very drunk at night: a figure leans on a lamp post with swirly eyes, empty bottles around the feet.
+  'kmc.packad.1': all(rect(4, 8, 112, 104, '#2e3350', 4, C.ink, 2), line('M86 112 L86 26', C.dark, 3.4), path('M78 26 L94 26 L90 18 L82 18 Z', C.dark, C.ink, 1.2), path('M80 27 L60 110 L112 110 L92 27 Z', 'rgba(255,240,160,0.18)', null), circle(86, 28, 3, '#fff3b0', null),
+    g('rotate(-12 60 112)', fig(62, C.green, 'sick', { bg: '#2e3350' }, [[50, 66], [46, 78]], [[76, 52], [84, 46]])),
+    star(30, 18, 5, GOLD), star(44, 8, 4.4, GOLD), star(60, 14, 5, GOLD), path('M26 30 C30 26 34 30 38 26 M54 26 C58 22 62 26 66 22', 'none', GOLD, 1.2),
+    ...[[22, 108, -20], [32, 110, 70], [100, 108, 10], [108, 110, -80]].map(([x, y, r]) => g(`translate(${x} ${y}) rotate(${r})`, rect(-3, -10, 6, 12, '#3f9a5a', 1.5, C.ink, 1), rect(-1.5, -14, 3, 4, '#3f9a5a', 0.5, C.ink, 0.8))),
+    line('M4 112 L116 112', C.grey, 2)),
+  // baksmälla: the morning after: in bed, face in pain, harsh sun through the window, a glass of water by the bed, empty cans on the floor.
+  'kmc.baksmälla.1': all(rect(70, 14, 36, 30, '#bfe6fa', 2, C.ink, 1.6), line('M88 14 L88 44 M70 29 L106 29', C.ink, 1), circle(98, 22, 5, GOLD, null), line('M92 30 L76 46 M98 32 L90 50 M86 26 L66 40', GOLD, 1.4),
+    bed(52, 92, 1.2, C.purple), g('translate(-6 0)', mini(38, 76, C.sky, 'frown', 1)), path('M24 66 l-5 -4 M28 62 l-2 -6 M48 64 l5 -4', 'none', RED, 1.4),
+    rect(94, 80, 16, 32, C.tan, 1, C.ink, 1.4), path('M98 66 L106 66 L105 80 L99 80 Z', 'rgba(220,240,252,0.8)', C.ink, 1.1), rect(99, 70, 6, 9, '#bfe6fa', 0.5, null),
+    ...[[30, 109, 90], [44, 110, 75], [70, 109, 0]].map(([x, y, r]) => g(`translate(${x} ${y}) rotate(${r})`, rect(-3.5, -5, 7, 10, RED, 1.5, C.ink, 1), line('M-3.5 -2 L3.5 -2', C.white, 1))), line('M4 112 L116 112', C.grey2, 2)),
+  // bakis: the next day at the kitchen table: green-faced in sunglasses, holding the head, a big glass of water and a coffee.
+  'kmc.bakis.1': all(rect(14, 10, 32, 28, '#bfe6fa', 2, C.ink, 1.6), circle(24, 20, 5, GOLD, null), line('M14 24 L46 24 M30 10 L30 38', C.ink, 1),
+    fig(64, C.purple, 'sick', { h: 1.05 }, [[46, 54], [50, 36]], [[82, 54], [78, 36]]),
+    g('translate(64 -9.6)', rect(-8.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), rect(1.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), line('M-1.5 28.5 L1.5 28.5', C.ink, 1)),
+    rect(8, 76, 104, 6, C.tan, 1, C.ink, 1.6), line('M16 82 L16 112 M104 82 L104 112', C.brown, 3),
+    path('M28 54 L40 54 L38 76 L30 76 Z', 'rgba(220,240,252,0.8)', C.ink, 1.2), rect(30, 60, 8, 15, '#bfe6fa', 0.5, null), mug(94, 69, C.white, false)),
+  // ångest (efter festen): the next morning a student holds the head in shock; a thought bubble shows him on the table at the party shouting, with a sweat drop.
+  'kmc.ångest.2': all(ground, fig(36, C.sky, 'shock', { h: 0.95 }, [[18, 54], [26, 36]], [[54, 54], [46, 36]]), path('M52 26 C54 30 50 32 52 26 Z', '#9fd0f0', C.ink, 0.8), path('M20 30 l-4 -2 M18 38 l-5 0', 'none', C.ink, 1.2),
+    think(84, 34, 56, 46, 1, all(mini(80, 42, C.sky, 'laugh', 0.9), beer(66, 42, 0.6), say(100, 22, 16, 12, 88, 32, T(100, 25.5, '!!', 8, RED))))),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
