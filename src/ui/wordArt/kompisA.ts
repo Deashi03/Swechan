@@ -113,6 +113,14 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.stackars': all(ground, cloud(30, 14, 1.1, C.grey), cloud(92, 18, 1, C.grey), drops(28, 28), drops(56, 34), drops(30, 50), drops(92, 32),
     waShake('kma-stackars', dog(44, 112, 1.2), drop(40, 78, 0.6), line('M26 88 q-4 4 0 8 M62 86 q4 4 0 8', C.sky, 1.4)),
     fig(92, C.orange, 'frown', { h: 0.95, hairStyle: 'long' }), reach(92, 0.95, -1, 66, 76)),
+
+  // ── k6 Vi hörs ───────────────────────────────────────────────────
+  // puss: a mum leans over and gives her child a quick kiss on the cheek; a small heart and a lip mark.
+  'kma.puss': all(path('M4 112 C6 92 18 84 34 84 C48 84 56 92 58 112 Z', C.purple, C.ink, 1.8), path('M50 112 C54 96 62 92 76 92 C92 92 102 98 106 112 Z', C.yellow, C.ink, 1.8),
+    path('M10 58 C8 30 30 26 40 34 C46 40 44 80 30 86 C18 88 12 76 10 58 Z', C.hair, C.ink, 1.6), circle(34, 60, 20, C.skin, C.ink, 1.8), path('M14 52 C16 36 36 32 46 42 C36 40 22 44 14 52 Z', C.hair, null),
+    path('M36 54 q3 -3 6 0', 'none', C.ink, 1.4), ellipse(53, 66, 3.4, 4, '#e0566e', C.ink, 1.2),
+    circle(76, 66, 22, C.skin, C.ink, 1.8), path('M54 60 C54 38 98 38 98 60 C92 50 62 50 54 60 Z', '#8a5a3a', C.ink, 1.6), path('M66 64 q3 -3 6 0 M80 64 q3 -3 6 0', 'none', C.ink, 1.4), path('M70 74 Q76 79 82 74', 'none', C.ink, 1.4),
+    ellipse(64, 72, 3.4, 2, '#f08aa0', null), ellipse(90, 72, 3.4, 2, '#f08aa0', null), heart(56, 30, 0.7), path('M44 34 q-4 -4 -2 -8 M66 26 q4 -3 3 -8', 'none', '#e0566e', 1.4)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
