@@ -1,0 +1,101 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+from ka_util import vplan
+
+INF = 'informal'
+# visst och va: betydelserna som modulen lär ut får förklaring och två exempel (textord)
+set_sense('s.visst.2', examples=[{'sv': 'Visst är det vackert här?', 'ja': 'ここ、きれいだよね？'},
+                                 {'sv': 'Visst kommer du i kväll?', 'ja': '{今夜|こんや}{来|く}るよね？'}],
+  explanation={'sv': 'Visst först i en fråga visar att man tror att svaret är ja och vill att den andra ska hålla med: Visst är det kallt? Ordet står först, och verbet kommer direkt efter. Väl i en fråga är mindre säkert.',
+               'ja': '{質問|しつもん}の{最初|さいしょ}に「visst」を{置|お}くと、{答|こた}えは「はい」だと{思|おも}っていて、{相手|あいて}に{同意|どうい}してほしいことを{表|あらわ}します（Visst är det kallt?＝{寒|さむ}いよね？）。「visst」は{最初|さいしょ}に{置|お}き、すぐ{後|あと}に{動詞|どうし}が{来|き}ます。{質問|しつもん}の「väl」は、もっと{自信|じしん}がない{感|かん}じです。'})
+set_sense('s.va.2', labelSv='eller hur', register=INF,
+  examples=[{'sv': 'Det var en fin film, va?', 'ja': 'いい{映画|えいが}だったよね？'},
+            {'sv': 'Du är hungrig, va?', 'ja': 'お{腹|なか}すいてるでしょ？'}],
+  explanation={'sv': 'Va sist i en mening gör den till en fråga där man väntar sig ja, som eller hur men mer vardagligt. Man säger det mycket i tal med vänner. I en text skriver man eller hur.',
+               'ja': '{文|ぶん}の{最後|さいご}の「va」は、「はい」という{答|こた}えを{期待|きたい}する{質問|しつもん}にします。「eller hur」と{同|おな}じですが、よりくだけた{言|い}い{方|かた}です。{友|とも}だちとの{会話|かいわ}でよく{使|つか}います。{文章|ぶんしょう}では「eller hur」と{書|か}きます。'},
+  usageNote={'sv': 'Med vänner, i tal.', 'ja': '{友|とも}だちとの{会話|かいわ}で{使|つか}います。'})
+
+set_sense('s.visst.1', defSv='Ett snällt ja, när någon frågar om något.')
+
+E = [
+x('ju', 'adverb', 'A2',
+  s('〜じゃない、〜でしょ（{知|し}っているはずのこと）', 'Visar att den andra redan vet det man säger, eller borde veta det.', '{相手|あいて}がもう{知|し}っている、または{知|し}っているはずのことだと{示|しめ}す。', 'Du vet ju att jag inte tycker om fisk.', '{私|わたし}が{魚|さかな}を{好|す}きじゃないこと、{知|し}ってるでしょ。', lab='som du vet', order=1,
+    ex2=('Det är ju lördag i morgon!', '{明日|あした}は{土曜日|どようび}じゃない！'),
+    expl=('Ju säger att något är känt för båda: Han är ju sjuk betyder ungefär han är sjuk, det vet du. Ju står efter verbet och betonas inte. Det kan låta lite surt om den andra borde ha vetat. Väl säger i stället att man inte är helt säker.',
+          '「ju」は、{二人|ふたり}ともわかっていることを{表|あらわ}します。「Han är ju sjuk」は「{彼|かれ}は{病気|びょうき}でしょ、{知|し}ってるよね」という{意味|いみ}です。「ju」は{動詞|どうし}の{後|あと}に{置|お}き、{強|つよ}く{読|よ}みません。{相手|あいて}が{知|し}っているはずのときは、{少|すこ}しいらだって{聞|き}こえることもあります。「väl」は{反対|はんたい}に、はっきりわからないことを{表|あらわ}します。')),
+  s('〜すればするほど', 'Ju … desto: när det ena blir mer, blir det andra också mer.', '「ju … desto」の{形|かたち}で：{一方|いっぽう}が{増|ふ}えると、もう{一方|いっぽう}も{増|ふ}える。', 'Ju förr, desto bättre.', '{早|はや}ければ{早|はや}いほどいい。', lab='ju … desto', order=2, lv='B1'),
+  inv=('SO', 1)),
+x('väl', 'adverb', 'A2',
+  s('〜だよね？、〜だろう', 'Visar att man tror något men inte är helt säker, och gärna vill att den andra säger ja.', 'そう{思|おも}っているが、はっきりとはわからず、{相手|あいて}に「うん」と{言|い}ってほしいことを{表|あらわ}す。', 'Du kommer väl i kväll?', '{今夜|こんや}{来|く}るよね？', lab='antar jag', order=1,
+    ex2=('Det går väl bra, tror jag.', 'たぶん{大丈夫|だいじょうぶ}だと{思|おも}うよ。'),
+    expl=('Väl gör det man säger mindre säkert: Det är väl okej betyder ungefär det är nog okej, eller hur? I frågor hoppas man på ja: Du har väl inte glömt? Ju säger att man vet, väl att man tror.',
+          '「väl」は{言|い}い{切|き}りを{弱|よわ}めます。「Det är väl okej」は「たぶん{大丈夫|だいじょうぶ}だよね」という{意味|いみ}です。{質問|しつもん}では「はい」という{答|こた}えを{期待|きたい}します（Du har väl inte glömt?＝{忘|わす}れてないよね？）。「ju」は{知|し}っていること、「väl」は{思|おも}っていることを{表|あらわ}します。')),
+  s('よく、{十分|じゅうぶん}に', 'Bra eller ordentligt.', 'よく、しっかりと。', 'Rummet var väl städat.', '{部屋|へや}はきちんと{片付|かたづ}けられていた。', lab='bra', order=2, lv='B1', reg='formal'),
+  s('いったん〜すると', 'När … väl: när något äntligen har hänt.', '「när … väl」の{形|かたち}で：いったん{何|なに}かが{起|お}こると。', 'När vi väl kom fram var alla trötta.', 'やっと{着|つ}いたときには、みんな{疲|つか}れていた。', lab='när … väl', order=3, lv='B2'),
+  inv=('SO', 1)),
+x('då', 'adverb', 'B1',
+  s('そのとき', 'Vid den tiden.', 'その{時|とき}に。', 'Jag bodde i Tokyo då.', 'そのころ、{私|わたし}は{東京|とうきょう}に{住|す}んでいた。', lab='vid den tiden', order=1, lv='A1',
+    ex2=('Ring mig i morgon, då har jag tid.', '{明日|あした}{電話|でんわ}して。そのときなら{時間|じかん}があるから。')),
+  s('それなら、じゃあ', 'I så fall; om det är så.', 'それなら、もしそうなら。', 'Om det regnar, då stannar vi hemma.', '{雨|あめ}が{降|ふ}ったら、{家|いえ}にいよう。', lab='i så fall', order=2, lv='A2',
+    ex2=('Okej, då ses vi i morgon!', 'オッケー、じゃあまた{明日|あした}！')),
+  s('じゃあ、それで、〜よ（{問|と}いかけ・{促|うなが}し）', 'Ett litet ord sist i en fråga, eller när man ber någon göra något, som gör det mjukare eller visar att man väntar på svar.', '{質問|しつもん}や{頼|たの}みの{最後|さいご}につけて、{柔|やわ}らかくしたり、{答|こた}えを{待|ま}っていることを{示|しめ}したりする{小|ちい}さな{言葉|ことば}。', 'Vad ska vi göra då?', 'じゃあ、{何|なに}をしようか？', lab='i frågor', order=3,
+    ex2=('Kom då, vi är sena!', 'ほら、{来|き}てよ、{遅|おく}れてるんだから！'),
+    expl=('Då sist i en fråga betyder ungefär じゃあ: Varför då? Vem då? Det visar intresse och gör frågan mindre hård. När man ber någon göra något kan det låta som om man inte vill vänta: Kom då! Det här då betonas inte.',
+          '{質問|しつもん}の{最後|さいご}の「då」は「じゃあ」に{近|ちか}い{意味|いみ}です（Varför då?＝どうして？、Vem då?＝だれ？）。{興味|きょうみ}を{示|しめ}し、{質問|しつもん}をきつく{聞|き}こえなくします。{頼|たの}みの{最後|さいご}につけると、{待|ま}ちきれない{感|かん}じになることもあります（Kom då!＝ほら、{来|き}てよ！）。この「då」は{強|つよ}く{読|よ}みません。')),
+  inv=('SO', 1, 'Konjunktionen då (= när, formellt) behandlas inte här.')),
+x('minsann', 'adverb', 'B1',
+  s('まったく、ほんとうに', 'Verkligen; används när man är lite förvånad eller vill säga något extra starkt.', '{本当|ほんとう}に。{少|すこ}し{驚|おどろ}いたときや、{特|とく}に{強|つよ}く{言|い}いたいときに{使|つか}う。', 'Det var minsann inte lätt!', 'まったく{簡単|かんたん}じゃなかったよ！',
+    ex2=('Där är du minsann!', 'なんだ、ここにいたのか！'),
+    expl=('Minsann gör det man säger starkare och visar ofta att man blir förvånad. Ordet låter lite gammaldags och skämtsamt, så unga säger det mest på skämt. Verkligen är vanligare och neutralt.',
+          '「minsann」は{言|い}うことを{強|つよ}め、よく{驚|おどろ}きを{表|あらわ}します。{少|すこ}し{古|ふる}めかしく{冗談|じょうだん}っぽく{聞|き}こえるので、{若|わか}い{人|ひと}はおもにふざけて{使|つか}います。「verkligen」のほうがふつうで、{中立的|ちゅうりつてき}な{言|い}い{方|かた}です。')),
+  inv='SO'),
+x('förstås', 'adverb', 'A2',
+  s('もちろん、{当然|とうぜん}', 'Som man kunde vänta sig; det är inget konstigt.', '{思|おも}ったとおり、もちろん。', 'Bussen var förstås sen igen.', 'もちろん、バスはまた{遅|おく}れていた。',
+    ex2=('– Får jag följa med? – Förstås!', '「ついて{行|い}っていい？」「もちろん！」'),
+    expl=('Förstås säger att något inte är konstigt: Han glömde förstås nyckeln. Som svar betyder det ja, så klart. Ordet kan stå inne i meningen eller ensamt, men inte först i en lång mening.',
+          '「förstås」は、{驚|おどろ}くことではないと{表|あらわ}します（Han glömde förstås nyckeln.＝{案|あん}の{定|じょう}、{彼|かれ}は{鍵|かぎ}を{忘|わす}れた）。{答|こた}えとしては「もちろん」という{意味|いみ}です。{文|ぶん}の{中|なか}にも、{一言|ひとこと}だけでも{使|つか}えますが、{長|なが}い{文|ぶん}の{最初|さいしょ}には{置|お}きません。')),
+  inv=('SO', 1)),
+x('så klart', 'phrase', 'A2',
+  s('もちろん', 'Det är självklart; det kunde inte vara på något annat sätt.', 'もちろん、{当|あ}たり{前|まえ}だ。', '– Kommer du på festen? – Så klart!', '「パーティー{来|く}る？」「もちろん！」', lab='vardagligt', reg=INF,
+    ex2=('Han vann så klart igen.', 'もちろん、{彼|かれ}がまた{勝|か}った。'),
+    expl=('Så klart betyder samma sak som förstås men låter mer vardagligt och glatt. Som svar på en fråga är det ett starkt och snällt ja.',
+          '「så klart」は「förstås」と{同|おな}じ{意味|いみ}ですが、もっとくだけていて{明|あか}るい{感|かん}じです。{質問|しつもん}への{答|こた}えとしては、{強|つよ}くて{感|かん}じのいい「はい」です。')),
+  inv='SO'),
+x('inte sant', 'phrase', 'B1',
+  s('そうでしょう？', 'Sist i en mening: man vill att den andra ska hålla med.', '{文|ぶん}の{最後|さいご}で：{相手|あいて}に{同意|どうい}してほしい。', 'Det är en fin dag, inte sant?', 'いい{日|ひ}ですよね？', order=1,
+    ex2=('Du har varit i Japan, inte sant?', '{日本|にほん}に{行|い}ったことがありますよね？'),
+    expl=('Inte sant sist i en mening betyder samma sak som eller hur, men låter lite mer formellt. Man hör det ofta från lärare och äldre personer. Va är den mest vardagliga formen.',
+          '{文|ぶん}の{最後|さいご}の「inte sant」は「eller hur」と{同|おな}じ{意味|いみ}ですが、{少|すこ}しあらたまった{感|かん}じです。{先生|せんせい}や{年上|としうえ}の{人|ひと}がよく{使|つか}います。「va」がいちばんくだけた{言|い}い{方|かた}です。')),
+  s('うそでしょ！', 'Det är inte sant!: man kan inte tro det man hör.', '「Det är inte sant!」の{形|かたち}で：{聞|き}いたことが{信|しん}じられない。', 'Har du vunnit? Det är inte sant!', '{勝|か}ったの？うそでしょ！', lab='förvåning', order=2, reg=INF),
+  inv='SO'),
+x('antar jag', 'phrase', 'B1',
+  s('〜だと{思|おも}うけど', 'Sist i en mening: man tror det man säger men är inte säker.', '{文|ぶん}の{最後|さいご}で：そう{思|おも}うが、{確|たし}かではない。', 'Han kommer sent, antar jag.', '{彼|かれ}は{遅|おく}れて{来|く}ると{思|おも}うけど。',
+    ex2=('Det blir bra, antar jag.', 'まあ、うまくいくんじゃないかな。'),
+    expl=('Antar jag sätter man efter det man säger för att visa att man gissar. Det låter lugnt och lite osäkert. Jag tror är vanligare först i meningen, men antar jag sist gör det man säger mjukare.',
+          '「antar jag」は、{言|い}ったことの{後|あと}につけて、{推測|すいそく}だということを{示|しめ}します。{落|お}ち{着|つ}いていて、{少|すこ}し{自信|じしん}がない{感|かん}じです。「jag tror」は{文|ぶん}の{最初|さいしょ}に{置|お}くのがふつうですが、{最後|さいご}の「antar jag」は{言|い}い{方|かた}を{柔|やわ}らかくします。')),
+  inv=('SO', None, 'Av anta (förmoda), med omvänd ordföljd efter en sats.')),
+]
+words = ['s.ju.1', 's.väl.1', 's.visst.2', 's.va.2', 's.då.3', 's.minsann.1', 's.förstås.1', 's.så-klart.1', 's.inte-sant.1', 's.antar-jag.1']
+reading = ('Johans födelsedag', [
+ '– Visst fyller Johan år på lördag? frågar Sara. – Ja, du vet ju att han alltid har fest, säger Kenji. Han har väl bjudit dig också?',
+ '– Nej, inte än. Han glömmer förstås att skicka ett meddelande, som vanligt. – Han är ju sådan, säger Kenji och skrattar.',
+ '– Vad ska vi ge honom då? – Något att äta, så klart. Han älskar ju mat. – En stor kaka, antar jag? säger Sara. – Ja, gärna!',
+ 'På lördag kommer de till Johan med en kaka. Han blir jätteglad. – Den här har ni minsann gjort själva! säger han. – Ja, den är god, va? säger Sara.',
+ '– Ni är bäst, säger Johan. Vänner ska hjälpa varandra, inte sant? Nästa år gör jag en kaka till er.'],
+ [ch('q1', 'detail', 'När fyller Johan år?', ['På lördag', 'I dag', 'På söndag', 'Nästa år'],
+     '– Visst fyller Johan år på lördag? frågar Sara.', 'ヨハンの{誕生日|たんじょうび}は{土曜日|どようび}です。'),
+  ch('q2', 'usage', 'Varför säger Kenji ”du vet ju”?', ['Sara känner redan till det', 'Sara vet ingenting om Johan', 'Kenji är arg', 'Kenji är inte säker'],
+     '– Ja, du vet ju att han alltid har fest, säger Kenji.', '「ju」は、サラもそのことを{知|し}っているという{意味|いみ}です。'),
+  tf('q3', 'inference', 'Johan brukar glömma saker.', True,
+     'Han glömmer förstås att skicka ett meddelande, som vanligt.', '「いつものように」とあるので、よく{忘|わす}れることがわかります。'),
+  ch('q4', 'usage', 'Vilket svar väntar sig Sara när hon säger ”den är god, va?”', ['Ja', 'Nej', 'Kanske', 'Vi får se'],
+     '– Ja, den är god, va? säger Sara.', '「va」は「はい」という{答|こた}えを{期待|きたい}しています。'),
+  ch('q5', 'detail', 'Vad ger de Johan?', ['En kaka som de har gjort själva', 'En bok', 'Pengar', 'Blommor'],
+     '– Den här har ni minsann gjort själva! säger han.', '{二人|ふたり}は{手作|てづく}りのケーキをあげました。')])
+conv = ('Du och en kompis pratar om en gemensam vän och om vad ni ska göra.',
+ ['Säg något som din kompis redan vet, med ju.', 'Fråga något som du tror att svaret är ja på, med visst eller väl.', 'Hur säger man ju och väl på japanska?', 'När säger du förstås eller så klart?'])
+vplan(text=['s.ju.1', 's.väl.1', 's.visst.2', 's.va.2', 's.då.3', 's.minsann.1', 's.förstås.1', 's.så-klart.1', 's.inte-sant.1', 's.antar-jag.1'])
+kmod('ju-val-och-visst', '〜でしょ、〜よね',
+     'Lär dig de små ord som visar vad du tror att din kompis vet, och hur du får någon att hålla med dig.',
+     '{友|とも}だちが{何|なに}を{知|し}っていると{思|おも}うかを{表|あらわ}す{小|ちい}さな{言葉|ことば}と、{相手|あいて}に{同意|どうい}してもらう{言|い}い{方|かた}を{学|まな}びます。',
+     'A2', words, reading, conv, E)
