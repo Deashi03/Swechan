@@ -3,16 +3,18 @@
  "contentVersion": 6,
  "updatedAt": "2026-12-13",
  "titleSv": "Avgifter och boendekostnader",
- "titleJa": "{住居費|じゅうきょひ}と{各種料金|かくしゅりょうきん}",
- "descriptionSv": "Du lär dig att räkna ut och jämföra vad det kostar att bo, och att förstå räkningarna för el, värme och bredband.",
- "descriptionJa": "{住|す}むのにどれだけお{金|かね}がかかるかを{計算|けいさん}して{比|くら}べ、{電気|でんき}、{暖房|だんぼう}、インターネットの{請求書|せいきゅうしょ}を{理解|りかい}できるようになります。",
+ "titleJa": "{料金|りょうきん}と{住居費|じゅうきょひ}",
+ "descriptionSv": "Lär dig prata om vad det kostar att bo, läsa en elräkning och jämföra elavtal.",
+ "descriptionJa": "{住|す}むのにかかるお{金|かね}について{話|はな}し、{電気代|でんきだい}の{請求書|せいきゅうしょ}を{読|よ}んで、{電気|でんき}の{契約|けいやく}を{比|くら}べられるようになります。",
  "categoryId": "R01-A01-T06",
  "tags": [
   "hemmet",
   "ekonomi"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.duka-till-fest"
+ ],
  "related": [],
  "recommendedOrder": 200.05,
  "words": [
@@ -60,28 +62,28 @@
  "reading": {
   "titleSv": "Vad kostar det att bo?",
   "paragraphs": [
-   "Eriks syster Lisa och hennes sambo Emil vill veta hur stor deras boendekostnad är. De sätter sig vid bordet med alla räkningar.",
-   "Hyran är den största kostnaden. Uppvärmning och varmvatten ingår i hyran, men inte el och bredband.",
-   "Elräkningen kommer varje månad från elbolaget. På vintern är den högre, för då är förbrukningen större och elpriset ofta högre.",
-   "Emil har ett elavtal med rörligt pris. ”Kanske ska vi byta till fast pris”, säger Lisa. Hon går ner i källaren och tittar på mätaren.",
-   "De hyr också en parkeringsplats på gården. Avgiften för den är fyra hundra kronor i månaden. Sophämtning betalar de inte, den ingår.",
-   "Emil skriver allt i en lista. ”Vattnet betalade vi en gång per kvartal i det gamla huset, men här ingår det”, säger han."
+   "Eriks syster Lisa och hennes sambo Jonas vill veta hur stor deras boendekostnad är. De sätter sig vid bordet med alla räkningar.",
+   "Hyran är det som kostar mest. Uppvärmning och varmvatten ingår i hyran, men inte el och bredband.",
+   "Elräkningen kommer varje månad från elbolaget. På vintern är den högre, för då använder de mer el, och elpriset är ofta högre.",
+   "Jonas har ett elavtal med ett pris som ändras varje månad. – Kanske ska vi byta till fast pris, säger Lisa. Hon går ner i källaren och tittar på mätaren.",
+   "De hyr också en plats för bilen på gården. Avgiften för den är fyra hundra kronor i månaden.",
+   "Just då ringer telefonen. Det är en säljare från ett annat elbolag som vill att de ska byta. – Vi vill tänka på det först, säger Jonas. Skicka gärna ett mejl."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken är den största kostnaden?",
+    "promptSv": "Vad kostar mest för Lisa och Jonas?",
     "options": [
      "Elen",
      "Bredbandet",
-     "Parkeringsplatsen",
-     "Hyran"
+     "Hyran",
+     "Platsen för bilen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hyran är den största kostnaden.",
-    "explanationJa": "{家賃|やちん}が{一番大|いちばんおお}きな{費用|ひよう}です。"
+    "correctIndex": 2,
+    "explanationSv": "Hyran är det som kostar mest.",
+    "explanationJa": "{家賃|やちん}がいちばん{高|たか}いです。"
    },
    {
     "kind": "truefalse",
@@ -89,38 +91,38 @@
     "focus": "detail",
     "statementSv": "Bredband ingår i hyran.",
     "correct": false,
-    "explanationSv": "Uppvärmning och varmvatten ingår, men inte el och bredband.",
-    "explanationJa": "ブロードバンドは{含|ふく}まれていません。"
+    "explanationSv": "Uppvärmning och varmvatten ingår i hyran, men inte el och bredband.",
+    "explanationJa": "{暖房|だんぼう}とお{湯|ゆ}は{家賃|やちん}に{含|ふく}まれていますが、{電気|でんき}とブロードバンドは{含|ふく}まれていません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför är elräkningen högre på vintern?",
     "options": [
-     "De använder mer el och priset är ofta högre.",
+     "De använder mer el, och priset är ofta högre.",
      "De har bytt elbolag.",
      "Hyran har gått upp.",
      "De har köpt en bil."
     ],
     "correctIndex": 0,
-    "explanationSv": "På vintern är förbrukningen större och elpriset ofta högre.",
-    "explanationJa": "{冬|ふゆ}は{使用量|しようりょう}が{多|おお}く、{電気料金|でんきりょうきん}も{高|たか}いことが{多|おお}いです。"
+    "explanationSv": "På vintern är den högre, för då använder de mer el, och elpriset är ofta högre.",
+    "explanationJa": "{冬|ふゆ}は{電気|でんき}をたくさん{使|つか}い、{電気料金|でんきりょうきん}も{高|たか}いことが{多|おお}いからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur mycket kostar parkeringsplatsen?",
+    "focus": "usage",
+    "promptSv": "Vad vill säljaren som ringer?",
     "options": [
-     "Fyra hundra kronor i månaden",
-     "Tre hundra kronor i månaden",
-     "Fyra tusen kronor om året",
-     "Ingenting"
+     "Att de ska betala hyran",
+     "Att de ska byta elbolag",
+     "Att de ska hyra en plats för bilen",
+     "Att de ska titta på mätaren"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Avgiften är fyra hundra kronor i månaden.",
-    "explanationJa": "{月|つき}400クローナです。"
+    "correctIndex": 1,
+    "explanationSv": "Det är en säljare från ett annat elbolag som vill att de ska byta.",
+    "explanationJa": "{別|べつ}の{電力会社|でんりょくがいしゃ}の{販売員|はんばいいん}が、{会社|かいしゃ}を{変|か}えてほしいと{思|おも}っています。"
    },
    {
     "kind": "truefalse",
@@ -128,16 +130,8 @@
     "focus": "inference",
     "statementSv": "Lisa tycker att elavtalet kanske ska ändras.",
     "correct": true,
-    "explanationSv": "Hon säger att de kanske ska byta till fast pris.",
+    "explanationSv": "Kanske ska vi byta till fast pris, säger Lisa.",
     "explanationJa": "{固定料金|こていりょうきん}に{変|か}えたほうがいいかもしれないと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I många svenska hyresrätter ingår värme och varmvatten i hyran, medan hushållsel och bredband betalas separat.",
-    "source": "Hyresgästföreningen, hyresgastforeningen.se",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
    }
   ]
  },
@@ -147,7 +141,7 @@
    "Vad är din största boendekostnad?",
    "Vad ingår i hyran där du bor?",
    "Är elen dyr i Japan på vintern eller på sommaren?",
-   "Hur betalar du dina räkningar?"
+   "Vad säger du när en säljare ringer?"
   ]
  },
  "standard": 2
