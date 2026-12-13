@@ -1,0 +1,147 @@
+{
+ "id": "m.v2-034",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Däck och väglag (utkast)",
+ "titleJa": "タイヤと{路面|ろめん}{状況|じょうきょう}",
+ "descriptionSv": "Lär dig prata om bilens däck och om hur vägen är på vintern, till exempel när den är hal eller när snön har börjat smälta.",
+ "descriptionJa": "{車|くるま}のタイヤのことや、{冬|ふゆ}の{道|みち}の{様子|ようす}、{例|たと}えば{滑|すべ}りやすいときや{雪|ゆき}が{解|と}け{始|はじ}めたときについて{話|はな}せるようになります。",
+ "categoryId": "R01-A06-T03",
+ "tags": [
+  "resor",
+  "bil",
+  "vinter"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 600.5034,
+ "words": [
+  {
+   "senseId": "s.däck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sommardäck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vinterdäck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dubbdäck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.däckbyte.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mönsterdjup.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.väglag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blixthalka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.modd.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Vintern kommer",
+  "paragraphs": [
+   "Det är slutet av oktober. På radion säger de att det blir dåligt väglag i natt, med risk för halka.",
+   "Erik har fortfarande sommardäck på bilen. Han ringer verkstaden och bokar ett däckbyte. – Vill du ha dubbdäck eller vanliga vinterdäck? frågar mannen. – Vanliga vinterdäck, säger Erik.",
+   "På verkstaden kollar de också lufttrycket och mönsterdjupet. Ett av de gamla däcken är för slitet.",
+   "Nästa morgon är vägarna hala. Det har regnat och sedan blivit kallt, så det blev blixthalka. Vägen är inte plogad än.",
+   "En bil framför Erik sladdar lite, men föraren kan snart köra rakt igen. Erik kör långsamt.",
+   "På eftermiddagen blir det varmare. Snön blir till slask och modd. Erik är glad att han har bytt däck i tid."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad säger de på radion?",
+    "options": [
+     "Det blir varmt",
+     "Det blir sol",
+     "Det blir dåligt väglag",
+     "Vägarna är plogade"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det blir dåligt väglag i natt.",
+    "explanationJa": "{路面|ろめん}{状況|じょうきょう}が{悪|わる}くなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vilka däck väljer Erik?",
+    "options": [
+     "Dubbdäck",
+     "Vanliga vinterdäck",
+     "Sommardäck",
+     "Inga nya däck"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vanliga vinterdäck, säger Erik.",
+    "explanationJa": "ふつうの{冬|ふゆ}タイヤです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "På verkstaden kollar de lufttrycket.",
+    "correct": true,
+    "explanationSv": "På verkstaden kollar de också lufttrycket och mönsterdjupet.",
+    "explanationJa": "{確認|かくにん}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "cause",
+    "promptSv": "Varför blev det blixthalka?",
+    "options": [
+     "Det snöade mycket",
+     "Det var mycket sol",
+     "En bil sladdade",
+     "Det regnade och sedan blev det kallt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det har regnat och sedan blivit kallt.",
+    "explanationJa": "{雨|あめ}のあと{寒|さむ}くなったからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Erik bytte däck för sent.",
+    "correct": false,
+    "explanationSv": "Erik är glad att han har bytt däck i tid.",
+    "explanationJa": "{間|ま}に{合|あ}いました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om vinter och bilkörning: snö, is och däck.",
+  "discussionPoints": [
+   "Snöar det mycket där du kommer ifrån?",
+   "Har man vinterdäck i Japan?",
+   "Har du halkat på is någon gång?",
+   "Vad är det värsta väglaget att köra i?"
+  ]
+ },
+ "standard": 2
+}

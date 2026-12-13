@@ -1,0 +1,146 @@
+{
+ "id": "m.v2-002",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-02",
+ "titleSv": "Cykelns delar (utkast)",
+ "titleJa": "{自転車|じてんしゃ}の{部品|ぶひん}",
+ "descriptionSv": "Lär dig namnen på cykelns delar, så att du kan köpa en cykel, se vad som är trasigt och förklara det för någon annan.",
+ "descriptionJa": "{自転車|じてんしゃ}の{部品|ぶひん}の{名前|なまえ}を{覚|おぼ}えて、{自転車|じてんしゃ}を{買|か}ったり、どこが{壊|こわ}れているかを{見|み}て{人|ひと}に{説明|せつめい}したりできるようになります。",
+ "categoryId": "R01-A06-T04",
+ "tags": [
+  "resor",
+  "cykel"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 600.5002,
+ "words": [
+  {
+   "senseId": "s.sadel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.styre.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ram.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eker.1",
+   "active": true
+  },
+  {
+   "senseId": "s.framhjul.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pakethållare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.cykelkorg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.cykelstöd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.cykellås.1",
+   "active": true
+  },
+  {
+   "senseId": "s.cykellampa.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Yui köper en gammal cykel",
+  "paragraphs": [
+   "Yui vill köpa en cykel. Hon hittar en på nätet och åker för att titta på den.",
+   "Cykeln har en röd ram och en stor cykelkorg framtill. Bakom sadeln finns en pakethållare. Det finns också en barnsits, men den behöver Yui inte.",
+   "Hon tittar på framhjulet och bakhjulet. En eker är lite böjd. Stänkskärmen på bakhjulet sitter lite löst.",
+   "– Fungerar cykellampan? frågar Yui. – Ja, både fram och bak, säger säljaren.",
+   "Yui sätter sig på sadeln och håller i styret. Hon cyklar en bit. Däcken är lite mjuka, så säljaren tar fram en cykelpump och pumpar luft genom ventilen.",
+   "Cykelstödet fungerar, och ett cykellås ingår. Yui köper cykeln för 800 kronor."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilken färg har ramen?",
+    "options": [
+     "Blå",
+     "Röd",
+     "Svart",
+     "Vit"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Cykeln har en röd ram.",
+    "explanationJa": "{赤|あか}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Var sitter cykelkorgen?",
+    "options": [
+     "Baktill",
+     "Framtill",
+     "På pakethållaren",
+     "På sidan"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "… en stor cykelkorg framtill.",
+    "explanationJa": "{前|まえ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Alla ekrar är raka.",
+    "correct": false,
+    "explanationSv": "En eker är lite böjd.",
+    "explanationJa": "{一本|いっぽん}{曲|ま}がっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "cause",
+    "promptSv": "Varför tar säljaren fram en cykelpump?",
+    "options": [
+     "Lampan fungerar inte",
+     "Sadeln är för låg",
+     "Däcken är lite mjuka",
+     "Kedjan har gått av"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Däcken är lite mjuka.",
+    "explanationJa": "タイヤが{柔|やわ}らかいからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Yui får ett cykellås utan att betala extra.",
+    "correct": true,
+    "explanationSv": "Ett cykellås ingår.",
+    "explanationJa": "ロックは{付属|ふぞく}しています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om cyklar: vilka delar de har och vad ni använder dem till.",
+  "discussionPoints": [
+   "Har du en cykel? Hur ser den ut?",
+   "Är cykelkorg vanligt i Japan?",
+   "Vad är viktigt när man köper en gammal cykel?",
+   "Har du någon gång fått din cykel stulen?"
+  ]
+ },
+ "standard": 2
+}

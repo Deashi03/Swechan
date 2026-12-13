@@ -1,0 +1,177 @@
+{
+ "id": "m.fo-101",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Brott & straff, fortsättning 1 (utkast)",
+ "titleJa": "{犯罪|はんざい}の{構成要件|こうせいようけん}",
+ "descriptionSv": "Du lär dig vad som krävs för att en handling ska vara ett brott i Sverige: att den står i lag, att gärningspersonen är straffmyndig, och när nödvärn eller samtycke gör att man inte döms.",
+ "descriptionJa": "スウェーデンで{行為|こうい}が{犯罪|はんざい}になるために{何|なに}が{必要|ひつよう}かを{学|まな}びます。{法律|ほうりつ}に{書|か}かれていること、{犯人|はんにん}が{刑事責任年齢|けいじせきにんねんれい}に{達|たっ}していること、そして{正当防衛|せいとうぼうえい}や{同意|どうい}があると{罰|ばっ}せられない{場合|ばあい}があることです。",
+ "categoryId": "R03-A02-T02",
+ "tags": [
+  "juridik",
+  "brott"
+ ],
+ "level": "B2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 1400.5101,
+ "words": [
+  {
+   "senseId": "s.bryta-mot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brottslig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.straffbar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kriminalisera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brottsbalken.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gärning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gärningsperson.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rekvisit.1",
+   "active": true
+  },
+  {
+   "senseId": "s.straffmyndig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nödvärn.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Vad gör en handling till ett brott?",
+  "paragraphs": [
+   "Många saker som vi tycker är fel är inte olagliga. Att ljuga för en vän är dumt, men det är inte ett brott. Ett brott är en gärning som är straffbar enligt lag. De flesta brott står i brottsbalken, men några står i andra lagar.",
+   "Enligt legalitetsprincipen kan ingen få straff för något som inte var brottsligt när det hände. Om riksdagen kriminaliserar en ny handling, gäller den nya lagen bara det som händer efter beslutet. Den som bröt mot en regel innan den blev lag kan alltså inte straffas.",
+   "Varje brott har ett antal rekvisit. För att en person ska dömas måste gärningen uppfylla alla rekvisit. Domstolen frågar till exempel: Vad gjorde gärningspersonen? Gjorde hen det med vilja? Hade hen rätt att göra det? Om ett enda rekvisit saknas, har personen inte begått just det brottet.",
+   "Det finns också särskilda situationer som gör att en gärning inte blir ett brott. De kallas ansvarsfrihetsgrunder. Den som blir angripen får försvara sig i nödvärn, men inte mer än vad som behövs. Ibland spelar samtycke roll: en läkare som opererar en patient begår inget brott, eftersom patienten har sagt ja.",
+   "Till sist måste personen vara straffmyndig. I Sverige blir man det när man fyller 15 år. Sedan 2026 kan också den som har fyllt 14 år få straff, men bara för mycket allvarliga brott. Ett barn som är yngre kan inte få straff, men socialtjänsten kan ge hjälp och stöd till barnet och familjen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var står de flesta brott i Sverige?",
+    "options": [
+     "I grundlagen",
+     "I polisens regler",
+     "I brottsbalken",
+     "I skollagen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "De flesta brott står i brottsbalken, men några står i andra lagar.",
+    "explanationJa": "ほとんどの{犯罪|はんざい}は{刑法典|けいほうてん}に{書|か}かれています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad säger legalitetsprincipen?",
+    "options": [
+     "Man kan bara få straff för något som var brottsligt när det hände",
+     "Alla som bryter mot en regel ska få straff",
+     "Riksdagen bestämmer vem som är skyldig",
+     "En ny lag gäller också det som hände förut"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Enligt legalitetsprincipen kan ingen få straff för något som inte var brottsligt när det hände.",
+    "explanationJa": "{行為|こうい}の{時点|じてん}で{犯罪|はんざい}だったことについてだけ{罰|ばっ}せられます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad händer om ett av rekvisiten saknas?",
+    "options": [
+     "Personen har inte begått just det brottet",
+     "Personen får ett mildare straff",
+     "Domstolen hittar på ett nytt rekvisit",
+     "Personen döms ändå"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om ett enda rekvisit saknas, har personen inte begått just det brottet.",
+    "explanationJa": "{要件|ようけん}が{一|ひと}つでも{欠|か}けていれば、その{犯罪|はんざい}にはなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "En läkare som opererar en patient som har sagt ja begår ett brott.",
+    "correct": false,
+    "explanationSv": "… en läkare som opererar en patient begår inget brott, eftersom patienten har sagt ja.",
+    "explanationJa": "{患者|かんじゃ}が{同意|どうい}しているので、{犯罪|はんざい}にはなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Ett barn på tolv år kan inte få straff i Sverige.",
+    "correct": true,
+    "explanationSv": "Ett barn som är yngre kan inte få straff, men socialtjänsten kan ge hjälp och stöd till barnet och familjen.",
+    "explanationJa": "14{歳|さい}{未満|みまん}の{子|こ}どもは{刑罰|けいばつ}を{受|う}けません。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Ett brott är en gärning som är beskriven i brottsbalken eller i annan lag och för vilken straff är föreskrivet.",
+    "source": "Brottsbalken 1 kap. 1 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Straff får bara dömas ut för en gärning som var straffbar när den begicks, och en straffbestämmelse får inte gälla retroaktivt.",
+    "source": "Regeringsformen 2 kap. 10 §; lagen (1964:163) om införande av brottsbalken 5 §",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Den som inte har fyllt 15 år får inte dömas till påföljd. Riksdagen beslutade den 13 augusti 2026 att den som har fyllt 14 år under fem år från den 10 september 2026 ska kunna dömas för vissa mycket allvarliga brott.",
+    "source": "Brottsbalken 1 kap. 6 §; prop. 2025/26:293, bet. 2025/26:JuU41 (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Nödvärn, nöd och samtycke är ansvarsfrihetsgrunder.",
+    "source": "Brottsbalken 24 kap. 1, 4 och 7 §§",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Trafikbrott som rattfylleri regleras i lagen (1951:649) om straff för vissa trafikbrott, inte i brottsbalken.",
+    "source": "Lagen (1951:649) om straff för vissa trafikbrott",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om vad som är ett brott och vad som bara är fel.",
+  "discussionPoints": [
+   "Kan du ge exempel på något som är fel men inte olagligt?",
+   "Vid vilken ålder blir man straffmyndig i ditt land?",
+   "Varför är legalitetsprincipen viktig i en rättsstat?",
+   "När tycker du att man ska få försvara sig i nödvärn?"
+  ]
+ },
+ "standard": 2
+}

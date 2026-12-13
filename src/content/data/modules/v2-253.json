@@ -1,0 +1,145 @@
+{
+ "id": "m.v2-253",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Badrumsproblem och reparation (utkast)",
+ "titleJa": "バスルームのトラブルと{修理|しゅうり}",
+ "descriptionSv": "Vilka problem som kan uppstå i ett badrum, hur man beskriver dem och hur man får hjälp av en hantverkare och försäkringen.",
+ "descriptionJa": "バスルームで{起|お}こりうるトラブル、その{説明|せつめい}の{仕方|しかた}、そして{職人|しょくにん}や{保険|ほけん}の{助|たす}けを{得|え}る{方法|ほうほう}を{学|まな}びます。",
+ "categoryId": "R01-A01-T04",
+ "tags": [
+  "hemmet"
+ ],
+ "level": "B1",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 200.5253,
+ "words": [
+  {
+   "senseId": "s.ventilation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fläkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fog.1",
+   "active": true
+  },
+  {
+   "senseId": "s.läckage.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vattenskada.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reparera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rörmokare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.offert.1",
+   "active": true
+  },
+  {
+   "senseId": "s.försäkring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.renovering.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Vatten där det inte ska vara",
+  "paragraphs": [
+   "Badrummet har dålig ventilation. Fläkten är gammal, och efter duschen är luften full av fukt. I hörnet av duschen möglar det, och fogarna är svarta.",
+   "En dag ser Erik en spricka i kaklet. Sedan märker han att det finns ett läckage under badkaret. Vattnet har runnit ner i golvet.",
+   "Nästa morgon ropar Aiko från köket. ”Det droppar från taket!” Det har blivit en vattenskada.",
+   "De ringer en rörmokare som reparerar röret. Väggen och golvet måste torka ut i två veckor. Sedan behövs en renovering av hela badrummet.",
+   "Aiko ber tre hantverkare om en offert. De väljer den som verkar bäst, inte den billigaste. Som tur är betalar försäkringen det mesta.",
+   "”Nästa gång köper vi en ny fläkt med en gång”, säger Erik."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad är problemet i duschen?",
+    "options": [
+     "Det finns inget vatten.",
+     "Duschen är för liten.",
+     "Det möglar, och fogarna är svarta.",
+     "Kaklet är nytt."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "I hörnet av duschen möglar det, och fogarna är svarta.",
+    "explanationJa": "シャワーの{隅|すみ}にカビが{生|は}え、{目地|めじ}が{黒|くろ}くなっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "cause",
+    "promptSv": "Varför ropar Aiko från köket?",
+    "options": [
+     "Det droppar från taket.",
+     "Det luktar mögel.",
+     "Fläkten låter för högt.",
+     "Hon behöver en rörmokare."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Aiko ropar att det droppar från taket i köket.",
+    "explanationJa": "{台所|だいどころ}の{天井|てんじょう}から{水|みず}が{落|お}ちてくるからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Väggen och golvet måste torka ut i två veckor.",
+    "correct": true,
+    "explanationSv": "Texten säger att väggen och golvet måste torka ut i två veckor.",
+    "explanationJa": "{壁|かべ}と{床|ゆか}を2{週間|しゅうかん}{乾|かわ}かす{必要|ひつよう}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vem betalar det mesta?",
+    "options": [
+     "Grannen",
+     "Rörmokaren",
+     "Försäkringen",
+     "Erik och Aiko själva"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Försäkringen betalar det mesta.",
+    "explanationJa": "{保険|ほけん}がほとんどを{払|はら}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "De väljer den billigaste hantverkaren.",
+    "correct": false,
+    "explanationSv": "De väljer den som verkar bäst, inte den billigaste.",
+    "explanationJa": "いちばん{安|やす}いところではなく、いちばんよさそうなところを{選|えら}びました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om problem i badrummet: fukt och mögel, läckage, att anlita hantverkare och om försäkringar.",
+  "discussionPoints": [
+   "Har du haft problem med fukt eller mögel hemma?",
+   "Reparerar du saker själv eller ringer du en hantverkare?",
+   "Hur hittar man en bra hantverkare?",
+   "Vad gör man i Japan om det blir en vattenskada?"
+  ]
+ },
+ "standard": 2
+}

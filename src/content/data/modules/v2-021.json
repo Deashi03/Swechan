@@ -1,0 +1,147 @@
+{
+ "id": "m.v2-021",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Livsmedelsbutiken, fortsättning 2 (utkast)",
+ "titleJa": "{正|ただ}しい{商品|しょうひん}を{見|み}つける",
+ "descriptionSv": "Lär dig välja rätt vara bland många liknande: förstå vad som står på förpackningen, hitta det du tål och vill ha, och fråga personalen när något saknas.",
+ "descriptionJa": "よく{似|に}た{商品|しょうひん}の{中|なか}から{正|ただ}しいものを{選|えら}べるようになります。パッケージの{表示|ひょうじ}を{理解|りかい}し、{自分|じぶん}が{食|た}べられるもの・{欲|ほ}しいものを{見|み}つけ、{商品|しょうひん}がないときは{店員|てんいん}に{聞|き}けるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "handel",
+  "butik",
+  "mat"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 500.5021,
+ "words": [
+  {
+   "senseId": "s.sista-förbrukningsdag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slutsåld.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fråga-efter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.leta-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-säsong.1",
+   "active": true
+  },
+  {
+   "senseId": "s.torghandel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blippa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.packa-ner.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bärkasse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.papperspåse.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Rätt yoghurt",
+  "paragraphs": [
+   "Erik ska köpa yoghurt, men det finns så många märken och varianter. Mia vill ha smaksatt yoghurt med jordgubbar. Aiko vill ha naturell.",
+   "Butikens eget märke är billigare än de andra, och det finns också i storpack. Erik tar ett stort paket naturell yoghurt.",
+   "Leo kan inte äta nötter. Därför läser Erik innehållsförteckningen. Där står det: ”Kan innehålla spår av nötter.” Den yoghurten tar han inte.",
+   "Aiko vill ha mat utan tillsatser. Hon tittar också på näringsvärdet: hur mycket socker finns det? Hon vill ha osötad havredryck.",
+   "På köttet tittar Erik på sista förbrukningsdag. Den är i morgon, så han tar ett annat paket.",
+   "Men havredrycken är slutsåld. Erik frågar efter den i butiken, och personalen letar upp en låda längst in i butiken."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilken yoghurt vill Mia ha?",
+    "options": [
+     "Naturell",
+     "Osötad",
+     "Smaksatt",
+     "Laktosfri"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Mia vill ha smaksatt yoghurt med jordgubbar.",
+    "explanationJa": "{味|あじ}つきです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "cause",
+    "promptSv": "Varför läser Erik innehållsförteckningen?",
+    "options": [
+     "Han vill veta priset",
+     "Han letar efter märket",
+     "Aiko bad honom",
+     "Leo kan inte äta nötter"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Leo kan inte äta nötter. Därför läser Erik innehållsförteckningen.",
+    "explanationJa": "レオがナッツを{食|た}べられないからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Butikens eget märke är dyrare.",
+    "correct": false,
+    "explanationSv": "Butikens eget märke är billigare än de andra.",
+    "explanationJa": "プライベートブランドのほうが{安|やす}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad är slutsålt?",
+    "options": [
+     "Havredrycken",
+     "Yoghurten",
+     "Köttet",
+     "Brödet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Men havredrycken är slutsåld.",
+    "explanationJa": "オーツミルクです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Erik får till slut havredryck.",
+    "correct": true,
+    "explanationSv": "Personalen letar upp en låda längst in i butiken.",
+    "explanationJa": "{店員|てんいん}が{店|みせ}の{奥|おく}で{見|み}つけてくれます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att hitta rätt produkt: hur ni väljer märke, om ni läser innehållsförteckningen och vad ni gör när en vara är slutsåld.",
+  "discussionPoints": [
+   "Köper du butikens eget märke eller kända märken?",
+   "Läser du innehållsförteckningen? När?",
+   "Vad är skillnaden mellan bäst före och sista förbrukningsdag?",
+   "Vad gör du om en vara är slutsåld?"
+  ]
+ },
+ "standard": 2
+}

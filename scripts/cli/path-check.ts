@@ -2,10 +2,16 @@
  * npm run path:check -- <modul-ID …>          okända ordformer längs den rekommenderade vägen för de angivna modulerna
  * npm run path:check -- --units 1-40           tiomodulerna 1–40 i Grundkursens omskärning (tools/production/grundkurs/units.json)
  * npm run path:check -- --track TEK            alla tiomoduler i ett spår (STU, SAM, HIS, NAT, MAT, TEK)
- * npm run path:check -- --grundkurs            hela Grundkursen i Universitetsord (de första 275 universitetsdagarna)
+ * npm run path:check -- --grundkurs            hela Grundkursen i Universitetsord (de första 274 universitetsdagarna; 275 före etapp 10)
  * npm run path:check -- --vunits 1-40          tiomodulerna 1–40 i Vardag 1 (tools/production/vardag1/units.json)
  * npm run path:check -- --vtrack hem           alla tiomoduler i Vardag 1 i ett spår (hem, manniskan, samtal, samhalle, fritid)
  * npm run path:check -- --vardag1              hela Vardag 1 i Vardagssvenska (de första 274 vardagsdagarna)
+ * npm run path:check -- --fo 1-40            tiomodulerna 1–40 i Fortsättning (tools/production/fortsattning/units.json; etapp 10)
+ * npm run path:check -- --fotrack historia    alla tiomoduler i Fortsättning i ett spår (studier, samhallsvetenskap, historia, natur, matematik, teknik)
+ * npm run path:check -- --fortsattning         hela Fortsättning i Universitetsord (universitetsdag 275–548)
+ * npm run path:check -- --v2 1-40              tiomodulerna 1–40 i Vardag 2 (tools/production/vardag2/units.json; etapp 10)
+ * npm run path:check -- --v2track hem          alla tiomoduler i Vardag 2 i ett spår (hem, manniskan, samtal, samhalle, fritid)
+ * npm run path:check -- --vardag2              hela Vardag 2 i Vardagssvenska (vardagsdag 275–548)
  * Tillägg: --json (maskinläsbart), --summary (bara antal per modul).
  *
  * Samma regel som `npm run tracks:order -- --check`: en text får använda grundord, modulens egna ord enligt
@@ -22,6 +28,9 @@ import { args, loadAll } from './_shared';
 type Unit = { n: number; track: string; moduleId: string | null; words: string[] };
 const units = (JSON.parse(fs.readFileSync('tools/production/grundkurs/units.json', 'utf8')) as { units: Unit[] }).units;
 const vunits = (JSON.parse(fs.readFileSync('tools/production/vardag1/units.json', 'utf8')) as { units: Unit[] }).units;
+const founits = (JSON.parse(fs.readFileSync('tools/production/fortsattning/units.json', 'utf8')) as { units: Unit[] }).units;
+const v2units = (JSON.parse(fs.readFileSync('tools/production/vardag2/units.json', 'utf8')) as { units: Unit[] }).units;
+const byPrefix: Record<string, Unit[]> = { gk: units, vd: vunits, fo: founits, v2: v2units };
 
 const a = args();
 const json = a.includes('--json');
@@ -32,12 +41,14 @@ const { repo, core } = loadAll();
 const byWords = new Map(repo.modules.filter((m) => m.words.length === 10).map((m) => [m.words.map((w) => w.senseId).join('|'), m.id]));
 const realId = (id: string) => {
   if (repo.getModule(id)) return id;
-  const m = /^m\.(gk|vd)-(\d+)$/.exec(id);
-  const u = m ? (m[1] === 'gk' ? units : vunits).find((x) => x.n === Number(m[2])) : undefined;
+  const m = /^m\.(gk|vd|fo|v2)-(\d+)$/.exec(id);
+  const u = m ? byPrefix[m[1]!]!.find((x) => x.n === Number(m[2])) : undefined;
   return (u && byWords.get(u.words.join('|'))) ?? id;
 };
 const unitId = (u: Unit) => u.moduleId ?? byWords.get(u.words.join('|')) ?? `m.gk-${String(u.n).padStart(3, '0')}`;
 const vunitId = (u: Unit) => u.moduleId ?? byWords.get(u.words.join('|')) ?? `m.vd-${String(u.n).padStart(3, '0')}`;
+const cunitId = (p: string) => (u: Unit) => u.moduleId ?? byWords.get(u.words.join('|')) ?? `m.${p}-${String(u.n).padStart(3, '0')}`;
+const range = (list: Unit[], v: string) => { const [lo, hi] = v.split('-').map(Number); return list.filter((u) => u.n >= lo! && u.n <= (hi ?? lo!)); };
 
 const tp = new TrackPath(TrackConfig.parse(configJson), TrackOrderFile.parse(orderJson));
 const sequence = tp.sequence().map((id) => ({ id: realId(id), system: tp.placeOf(id)!.systemId }));
@@ -54,10 +65,22 @@ if (a.includes('--units')) {
   wanted = vunits.filter((u) => u.n >= lo! && u.n <= (hi ?? lo!)).map(vunitId);
 } else if (a.includes('--vtrack')) {
   wanted = vunits.filter((u) => u.track === val('--vtrack')).map(vunitId);
+} else if (a.includes('--fo')) {
+  wanted = range(founits, val('--fo')).map(cunitId('fo'));
+} else if (a.includes('--fotrack')) {
+  wanted = founits.filter((u) => u.track === val('--fotrack')).map(cunitId('fo'));
+} else if (a.includes('--fortsattning')) {
+  wanted = sequence.filter((s) => s.system === 'universitet').slice(274, 548).map((s) => s.id);
+} else if (a.includes('--v2')) {
+  wanted = range(v2units, val('--v2')).map(cunitId('v2'));
+} else if (a.includes('--v2track')) {
+  wanted = v2units.filter((u) => u.track === val('--v2track')).map(cunitId('v2'));
+} else if (a.includes('--vardag2')) {
+  wanted = sequence.filter((s) => s.system === 'vardag').slice(274, 548).map((s) => s.id);
 } else if (a.includes('--vardag1')) {
   wanted = sequence.filter((s) => s.system === 'vardag').slice(0, 274).map((s) => s.id);
 } else if (a.includes('--grundkurs')) {
-  wanted = sequence.filter((s) => s.system === 'universitet').slice(0, 275).map((s) => s.id);
+  wanted = sequence.filter((s) => s.system === 'universitet').slice(0, 274).map((s) => s.id);
 } else wanted = a.filter((x) => x.startsWith('m.')).map(realId);
 const set = new Set(wanted);
 const last = Math.max(...sequence.map((s, i) => (set.has(s.id) ? i : -1)));
