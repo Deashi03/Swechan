@@ -1,11 +1,11 @@
 {
  "id": "m.funktionsvarden",
  "contentVersion": 5,
- "updatedAt": "2026-12-02",
- "titleSv": "Funktionsvärden",
- "titleJa": "{関数|かんすう}の{値|あたい}",
- "descriptionSv": "Lär dig vad en funktion är, hur man räknar ut ett funktionsvärde med hjälp av en värdetabell och vad definitionsmängd och värdemängd betyder, med en taxiresa som exempel.",
- "descriptionJa": "タクシーの{料金|りょうきん}を{例|れい}に、{関数|かんすう}とは{何|なに}か、{対応表|たいおうひょう}を{使|つか}った{関数|かんすう}の{値|あたい}の{求|もと}め{方|かた}、{定義域|ていぎいき}と{値域|ちいき}の{意味|いみ}を{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Proportionalitet och funktioner",
+ "titleJa": "{比例|ひれい}と{関数|かんすう}",
+ "descriptionSv": "Lär dig känna igen när två storheter är proportionella, beskriva ett samband som en funktion och ange vilka tal som funktionen gäller för.",
+ "descriptionJa": "{二|ふた}つの{量|りょう}が{比例|ひれい}しているかどうかを{見分|みわ}け、{関係|かんけい}を{関数|かんすう}として{表|あらわ}し、その{関数|かんすう}がどの{数|かず}について{成|な}り{立|た}つかを{言|い}えるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
@@ -60,95 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "Vad kostar taxin?",
+  "titleSv": "Från proportionalitet till funktion",
   "paragraphs": [
-   "Hiroshi kommer till Göteborg sent på kvällen och tar en taxi från stationen. På dörren står det att startavgiften är 50 kronor och att varje kilometer kostar 15 kronor. Han vill räkna ut ungefär vad resan kommer att kosta.",
-   "Han tar fram sin miniräknare. Priset beror på hur långt han åker, tänker han. Det är en funktion: y = 15x + 50, där x är antalet kilometer och y priset i kronor. Han tänker på funktionsmaskinen från skolan: man stoppar in ett tal och får ut ett nytt.",
-   "Hiroshi gör en liten värdetabell. Han sätter in x = 2, x = 5 och x = 8. Funktionsvärdet för x = 5 är 15 · 5 + 50 = 125. Fem kilometer motsvarar alltså 125 kronor. Om han ersätter 5 med 8 blir priset 170 kronor.",
-   "Hotellet ligger ungefär fem kilometer bort, så han uppskattar att resan kostar cirka 125 kronor. När taxin stannar visar taxametern 131 kronor. Vägen var lite längre än han trodde.",
-   "På hotellet funderar Hiroshi vidare. Antalet kilometer kan inte vara negativt, så definitionsmängden börjar på noll. Priset kan aldrig bli lägre än startavgiften, så värdemängden börjar på 50 kronor. Sedan somnar han."
+   "Äpplen kostar 30 kronor per kilo. Två kilo kostar 60 kronor och tre kilo 90 kronor. Priset ökar alltså i takt med vikten. När två storheter hänger ihop på det sättet, kallar man det proportionalitet. Man kan skriva y = 30x, där x är antalet kilo och y är priset. Talet 30 är proportionalitetskonstanten. Grafen blir en rak linje genom origo.",
+   "Priset beror på vikten. I matematik säger man att priset är en funktion av vikten. En funktion är en regel som ger exakt ett svar för varje tal som man sätter in. Man kan tänka sig en funktionsmaskin: man stoppar in ett tal, maskinen följer regeln och ett nytt tal kommer ut. Det tal som kommer ut kallas funktionsvärdet.",
+   "Om man hyr en cykel i staden, betalar man en startavgift på 10 kronor och sedan 2 kronor per minut. Då blir priset y = 2x + 10, där x är antalet minuter. Om man cyklar i 15 minuter, blir funktionsvärdet 2 · 15 + 10 = 40 kronor. Dubbelt så lång tid ger inte dubbelt så högt pris, eftersom startavgiften är densamma.",
+   "Definitionsmängden är alla tal som man får sätta in. Antalet minuter kan inte vara negativt, så x måste vara 0 eller mer. Värdemängden är alla svar som funktionen kan ge. Här kan priset aldrig bli lägre än 10 kronor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur stor är startavgiften för taxin?",
+    "promptSv": "Vad är proportionalitetskonstanten i y = 30x?",
     "options": [
-     "15 kronor",
-     "125 kronor",
-     "131 kronor",
-     "50 kronor"
+     "30",
+     "x",
+     "y",
+     "0"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… startavgiften är 50 kronor …",
-    "explanationJa": "{基本料金|きほんりょうきん}は 50 クローナです。"
+    "correctIndex": 0,
+    "explanationSv": "Talet 30 är proportionalitetskonstanten.",
+    "explanationJa": "y = 30xの{比例定数|ひれいていすう}は30です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är funktionsvärdet för x = 5?",
+    "focus": "inference",
+    "promptSv": "Vad kostar cykeln om man cyklar i 20 minuter?",
     "options": [
-     "75",
-     "50",
-     "170",
-     "125"
+     "40 kronor",
+     "30 kronor",
+     "12 kronor",
+     "50 kronor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Funktionsvärdet för x = 5 är 15 · 5 + 50 = 125.",
-    "explanationJa": "x = 5 のとき 125 です。"
+    "explanationSv": "Då blir priset y = 2x + 10, där x är antalet minuter.",
+    "explanationJa": "x = 20を{入|い}れると、2 × 20 + 10 = 50クローナです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "När man hyr cykeln, är det dubbelt så dyrt att cykla dubbelt så länge.",
+    "correct": false,
+    "explanationSv": "Dubbelt så lång tid ger inte dubbelt så högt pris, eftersom startavgiften är densamma.",
+    "explanationJa": "{基本料金|きほんりょうきん}は{変|か}わらないので、{時間|じかん}が2{倍|ばい}でも{料金|りょうきん}は2{倍|ばい}になりません。{比例|ひれい}ではありません。"
    },
    {
     "kind": "choice",
-    "id": "q3",
+    "id": "q4",
     "focus": "usage",
-    "promptSv": "Vad beror priset på?",
+    "promptSv": "Vilket ord passar? ”Det tal som kommer ut ur en funktionsmaskin kallas …”",
     "options": [
-     "Vilken dag det är",
-     "Hur långt han åker",
-     "Hur mycket han väger",
-     "Vilket hotell han bor på"
+     "definitionsmängden",
+     "funktionsvärdet",
+     "startavgiften",
+     "proportionaliteten"
     ],
     "correctIndex": 1,
-    "explanationSv": "Priset beror på hur långt han åker, tänker han.",
-    "explanationJa": "どれだけ{遠|とお}くまで{行|い}くかで{決|き}まります。"
+    "explanationSv": "Det tal som kommer ut kallas funktionsvärdet.",
+    "explanationJa": "{出|で}てくる{数|かず}は「funktionsvärde（{関数|かんすう}の{値|あたい}）」です。"
    },
    {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Taxametern visar exakt det pris som Hiroshi har uppskattat.",
-    "correct": false,
-    "explanationSv": "När taxin stannar visar taxametern 131 kronor.",
-    "explanationJa": "メーターは 131 クローナで、{予想|よそう}より{少|すこ}し{高|たか}かったです。"
-   },
-   {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Priset för taxiresan kan aldrig bli lägre än 50 kronor.",
-    "correct": true,
-    "explanationSv": "Priset kan aldrig bli lägre än startavgiften …",
-    "explanationJa": "{基本料金|きほんりょうきん}より{安|やす}くはなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige bestämmer varje taxibolag själv sina priser, men taxin måste visa ett jämförpris på bilen. Priserna i texten är påhittade.",
-    "source": "Transportstyrelsen, prisinformation i taxi; taxitrafiklagen (2012:211)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "detail",
+    "promptSv": "Vilket är det lägsta pris som man kan betala för cykeln?",
+    "options": [
+     "2 kronor",
+     "0 kronor",
+     "40 kronor",
+     "10 kronor"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Här kan priset aldrig bli lägre än 10 kronor.",
+    "explanationJa": "{料金|りょうきん}は10クローナより{安|やす}くなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om priser som beror på något, till exempel taxi, el eller mobil.",
+  "scenarioSv": "Ni pratar om priser och avgifter i vardagen.",
   "discussionPoints": [
-   "Hur brukar du uppskatta vad en resa kommer att kosta?",
-   "Har taxin i Japan också en startavgift? Hur fungerar det där?",
-   "Vilka andra priser beror på hur mycket man använder, till exempel el eller vatten?",
-   "Tycker du att funktioner är svåra eller roliga? Varför?"
+   "Vilka priser i vardagen är proportionella, till exempel pris per kilo?",
+   "Vilka tjänster har en startavgift i Japan eller i Sverige?",
+   "Vad beror priset på när du reser med tåg eller buss?",
+   "Hur skulle du förklara vad en funktion är för någon som inte har läst matematik?"
   ]
  },
  "standard": 2
