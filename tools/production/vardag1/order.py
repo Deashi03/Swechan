@@ -33,10 +33,18 @@ for d in U['days']:
 placed = set(seq)
 retired = set(U['retired']) - {u['moduleId'] for u in U['units'] if u['moduleId']}
 before = json.load(open(os.path.join(vd.HERE, 'order_before.json')))['vardag']
+rest = []
 for mid in before:
     if mid in placed or mid in retired: continue
     if mid not in ids: sys.exit(f'{mid} finns i den gamla ordningen men inte bland modulerna')
-    seq.append(mid); placed.add(mid)
+    rest.append(mid); placed.add(mid)
+# Universitetsord needs some of these modules' words early (urgency.json, from demand2.ts): a module comes no later
+# than the first university step that needs it, otherwise in its old order (as before etapp 7, Vardagssvenska's order does not follow the prerequisites).
+URG = os.path.join(vd.HERE, 'urgency.json')
+urg = json.load(open(URG)) if os.path.exists(URG) and os.environ.get('VD_NO_URGENCY') != '1' else {}
+start = len(seq)
+key = {mid: min([start + i] + ([urg[mid]['need']] if urg.get(mid, {}).get('need') is not None else [])) for i, mid in enumerate(rest)}
+seq += sorted(rest, key=lambda m: (key[m], rest.index(m)))
 
 # the track of each module, from systems.json
 cfg = json.load(open(os.path.join(D, 'tracks', 'systems.json')))
