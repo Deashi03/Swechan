@@ -12,7 +12,7 @@ reading = ('Filmkvällen', [
  'Filmen börjar, och volymen är mycket hög. – Skruva ner lite, säger Elin. Grannarna har ett litet barn som sover. Jonas skruvar ner ljudet.',
  'Mitt i filmen ringer en mobil högt. Alla tittar på Simon. – Förlåt! säger han och ställer den på ljudlöst. – Nu får alla ha mobilen på ljudlöst, säger Jonas och skrattar.'],
  [ch('q1', 'detail', 'Varför är Simon sen?', ['Mötet på jobbet tar längre tid än han trodde.', 'Han har missat bussen.', 'Han är sjuk.', 'Han har glömt filmkvällen.'],
-     '”Mötet på jobbet drar ut på tiden.', '{会議|かいぎ}が{長引|ながび}いているので、サイモンは{遅|おく}れます。'),
+     '”Mötet på jobbet drar ut på tiden.', '{会議|かいぎ}が{長引|ながび}いているので、シモンは{遅|おく}れます。'),
   tf('q2', 'usage', 'Elin svarar att filmkvällen inte blir av.', False,
      '– Ja, vi väntar på dig, svarar Elin.', 'エリンは「{待|ま}っているよ」と{答|こた}えています。{映画|えいが}の{夜|よる}は{予定|よてい}どおり{行|おこな}われます。'),
   ch('q3', 'detail', 'Varför fungerar inte tv:n först?', ['Kontakten sitter inte i.', 'Fjärrkontrollen är trasig.', 'Volymen är för hög.', 'Det finns ingen el i huset.'],

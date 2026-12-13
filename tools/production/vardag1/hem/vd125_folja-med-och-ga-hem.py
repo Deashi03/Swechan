@@ -8,7 +8,7 @@ reading = ('En kväll som inte blev som vi trodde', [
  'Anna bodde på andra sidan parken, och det var mörkt. Kenji följde hem henne. – Var är Per? frågade hon plötsligt. Ingen hade sett honom gå. – Han smet nog när vi stod under trädet, sa Kenji och skrattade.',
  'På lördagen skickade Per ett meddelande: ”Förlåt att jag bara försvann! Jag var blöt och ville sova.”'],
  [ch('q1', 'detail', 'Varför stannade Jonas inte länge på festen?', ['Han var trött.', 'Han var sjuk.', 'Han tyckte inte om Lisa.', 'Han skulle till en bar.'],
-     'Kenji ville gärna, men Jonas var trött.', 'ジョナスは{疲|つか}れていたので、{早|はや}く{帰|かえ}りました。'),
+     'Kenji ville gärna, men Jonas var trött.', 'ヨナスは{疲|つか}れていたので、{早|はや}く{帰|かえ}りました。'),
   tf('q2', 'detail', 'Kenji, Anna och Per kom fram till baren i stan.', False,
      'Ingen av dem hade paraply, så de vände hem igen.', '{雨|あめ}が{降|ふ}ってきて{傘|かさ}がなかったので、{途中|とちゅう}で{引|ひ}き{返|かえ}しました。'),
   ch('q3', 'usage', 'Anna säger ”Häng med!”. Vad vill hon?', ['Att de andra ska följa med henne.', 'Att de andra ska gå hem.', 'Att de andra ska vänta på henne.', 'Att de andra ska ta av sig jackan.'],

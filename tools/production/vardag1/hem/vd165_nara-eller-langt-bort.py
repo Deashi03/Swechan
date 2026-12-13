@@ -17,7 +17,7 @@ reading = ('Ett besök på landet', [
   ch('q4', 'detail', 'Vem bor på gården?', ['En gammal man som säljer ägg', 'Karins familj', 'Ingen', 'Omars vän'],
      '– Ja, en gammal man som säljer ägg, säger Karin.', '{遠|とお}くの{農場|のうじょう}には、{卵|たまご}を{売|う}っているおじいさんが{住|す}んでいます。'),
   tf('q5', 'inference', 'Karin tycker att hennes by ligger ganska nära stan.', True,
-     '– Den är inte så avlägsen som folk tror, säger Karin.', 'カーリンは、{村|むら}はみんなが{思|おも}うほど{遠|とお}くないと{言|い}っています。バスで40{分|ぷん}です。')])
+     '– Den är inte så avlägsen som folk tror, säger Karin.', 'カリンは、{村|むら}はみんなが{思|おも}うほど{遠|とお}くないと{言|い}っています。バスで40{分|ぷん}です。')])
 conv = ('Ni pratar om var ni bor: vad som ligger nära, vad som ligger långt bort och hur man frågar om vägen.',
  ['Vad har du nära till där du bor?', 'Vad ligger runt hörnet från ditt hem?',
   'Brukar du promenera? Vart går du?', 'Skulle du vilja bo på en avlägsen plats? Varför eller varför inte?'])
