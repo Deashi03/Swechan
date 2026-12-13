@@ -1,0 +1,148 @@
+{
+ "id": "m.lamna-ett-meddelande",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Lämna ett meddelande",
+ "titleJa": "メッセージを{残|のこ}す",
+ "descriptionSv": "Lär dig lämna ett meddelande när någon inte svarar och prata om hur man spelar in och lyssnar på röstmeddelanden.",
+ "descriptionJa": "{相手|あいて}が{電話|でんわ}に{出|で}ないときにメッセージを{残|のこ}し、ボイスメッセージの{録音|ろくおん}や{聞|き}き{方|かた}について{話|はな}せるようになります。",
+ "categoryId": "R02-A05-T06",
+ "tags": [
+  "samtal",
+  "telefon",
+  "digitalt"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.avsluta-ett-samtal"
+ ],
+ "related": [],
+ "recommendedOrder": 1100.042,
+ "words": [
+  {
+   "senseId": "s.röstmeddelande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spela-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lämna-ett-meddelande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.telefonsvarare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.röstbrevlåda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pip.1",
+   "active": true
+  },
+  {
+   "senseId": "s.prata-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hålla-inne.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inspelning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tråd.2",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Elin är sjuk",
+  "paragraphs": [
+   "Elin vaknar en tisdag morgon och mår inte bra. Hon ringer sin chef Markus, men han svarar inte. Samtalet går till hans telefonsvarare. – Hej, det här är Markus. Lämna ett meddelande efter pipet, säger hans röst.",
+   "Pip! Elin pratar in ett kort meddelande: – Hej Markus, det är Elin. Jag är sjuk i dag och kommer inte till jobbet. Ring mig om du har frågor.",
+   "Sedan skriver hon också i jobbets grupp i chattappen. Där finns en tråd om veckans möten, och Elin svarar i tråden att hon inte kan komma i dag.",
+   "Efter lunch ser hon att Markus har skickat ett röstmeddelande. Hon lyssnar på inspelningen: ”Tack för att du hörde av dig. Vila nu, så att du blir frisk!”",
+   "På kvällen ringer Elin sin mamma, men mamma svarar inte. Elin lämnar inget meddelande, för mamma lyssnar aldrig på sin röstbrevlåda. I stället vill hon spela in ett röstmeddelande i chattappen. Hon håller inne knappen medan hon pratar. Fem minuter senare ringer mamma tillbaka."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vart går Elins första samtal?",
+    "options": [
+     "Till Markus telefonsvarare",
+     "Till hennes mamma",
+     "Till jobbets grupp",
+     "Till en läkare"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Samtalet går till hans telefonsvarare.",
+    "explanationJa": "エリンの{電話|でんわ}はマルクスの{留守番電話|るすばんでんわ}につながります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Elin börjar prata när hon har hört pipet.",
+    "correct": true,
+    "explanationSv": "Pip! Elin pratar in ett kort meddelande: – Hej Markus, det är Elin.",
+    "explanationJa": "ピーという{音|おと}のあとで、エリンは{短|みじか}いメッセージを{吹|ふ}き{込|こ}みます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Var svarar Elin om veckans möten?",
+    "options": [
+     "På Markus telefonsvarare",
+     "I ett sms till mamma",
+     "I en tråd i chattappen",
+     "I ett mejl"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där finns en tråd om veckans möten, och Elin svarar i tråden att hon inte kan komma i dag.",
+    "explanationJa": "チャットアプリに{今週|こんしゅう}の{会議|かいぎ}についてのスレッドがあり、エリンはそのスレッドで{返信|へんしん}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför lämnar Elin inget meddelande till sin mamma?",
+    "options": [
+     "Mamma är på jobbet",
+     "Elin har ingen tid",
+     "Röstbrevlådan är trasig",
+     "Mamma lyssnar aldrig på sin röstbrevlåda"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Elin lämnar inget meddelande, för mamma lyssnar aldrig på sin röstbrevlåda.",
+    "explanationJa": "お{母|かあ}さんは{留守電|るすでん}をまったく{聞|き}かないので、エリンはメッセージを{残|のこ}しません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "usage",
+    "statementSv": "Elin släpper knappen innan hon börjar prata.",
+    "correct": false,
+    "explanationSv": "Hon håller inne knappen medan hon pratar.",
+    "explanationJa": "エリンは{話|はな}している{間|あいだ}、ボタンを{押|お}し{続|つづ}けます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du måste lämna ett meddelande till någon som inte svarar, till exempel en chef, en läkare eller en vän.",
+  "discussionPoints": [
+   "Lyssnar du på din röstbrevlåda? Hur ofta?",
+   "Vad säger du när du pratar in ett meddelande på en telefonsvarare?",
+   "Skickar du hellre röstmeddelanden eller skriver du?",
+   "Tycker du om att höra din egen röst på en inspelning?"
+  ]
+ },
+ "standard": 2
+}

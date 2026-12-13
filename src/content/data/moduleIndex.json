@@ -41576,22 +41576,22 @@
    "bodyFile": "meddelanden-i-mobilen.json"
   },
   {
-   "standard": 2,
    "id": "m.avsluta-ett-samtal",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-13",
    "titleSv": "Avsluta ett samtal",
-   "titleJa": "{会話|かいわ}を{終|お}える",
-   "descriptionSv": "Lär dig avsluta ett samtal på ett vänligt sätt, säga hej då och önska någon något gott.",
-   "descriptionJa": "{会話|かいわ}を{感|かん}じよく{終|お}わらせ、さようならを{言|い}って、{相手|あいて}によいことを{願|ねが}う{言|い}い{方|かた}を{学|まな}びます。",
+   "titleJa": "{会話|かいわ}の{終|お}わり{方|かた}",
+   "descriptionSv": "Lär dig avsluta ett samtal eller en träff på ett trevligt sätt och önska någon något gott när ni skiljs.",
+   "descriptionJa": "{会話|かいわ}や{集|あつ}まりを{感|かん}じよく{終|お}わらせ、{別|わか}れるときに{相手|あいて}によいことを{願|ねが}う{言葉|ことば}を{言|い}えるようになります。",
    "categoryId": "R02-A05-T01",
    "tags": [
     "samtal",
-    "kommunikation",
-    "hej då"
+    "kommunikation"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.meddelanden-i-mobilen"
+   ],
    "related": [],
    "recommendedOrder": 1100.037,
    "words": [
@@ -41636,24 +41636,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "avsluta-ett-samtal.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-042",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Röstmeddelanden (utkast)",
-   "titleJa": "ボイスメッセージ",
-   "descriptionSv": "Lär dig lämna ett tydligt röstmeddelande och förstå de meddelanden och automatiska röster som du hör i telefonen.",
-   "descriptionJa": "わかりやすい{留守電|るすでん}メッセージを{残|のこ}し、{電話|でんわ}で{聞|き}くメッセージや{自動音声|じどうおんせい}を{理解|りかい}できるようになります。",
+   "id": "m.lamna-ett-meddelande",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Lämna ett meddelande",
+   "titleJa": "メッセージを{残|のこ}す",
+   "descriptionSv": "Lär dig lämna ett meddelande när någon inte svarar och prata om hur man spelar in och lyssnar på röstmeddelanden.",
+   "descriptionJa": "{相手|あいて}が{電話|でんわ}に{出|で}ないときにメッセージを{残|のこ}し、ボイスメッセージの{録音|ろくおん}や{聞|き}き{方|かた}について{話|はな}せるようになります。",
    "categoryId": "R02-A05-T06",
    "tags": [
-    "kommunikation",
-    "telefon"
+    "samtal",
+    "telefon",
+    "digitalt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.avsluta-ett-samtal"
+   ],
    "related": [],
    "recommendedOrder": 1100.042,
    "words": [
@@ -41698,7 +41701,8 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-042.json"
+   "standard": 2,
+   "bodyFile": "lamna-ett-meddelande.json"
   },
   {
    "standard": 2,
