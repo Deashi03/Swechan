@@ -7,7 +7,7 @@
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { type Build } from './figures';
-import { HL, T, arm, cloud, cup, dog, drops, heart, note, sun } from './people';
+import { HL, T, arm, cloud, crossedArms, cup, dog, drops, heart, note, sun } from './people';
 import { P as F, type Mood, coin, drop, greyed } from './blindFix';
 import { checkIcon } from './labelIcons';
 
@@ -16,6 +16,7 @@ const ground = line('M4 112 L116 112', C.grey2, 2);
 const grass = all(rect(4, 104, 112, 9, '#bfe3a8', 0, null), ground);
 /** Head and shoulder positions of a standing figure (figures.ts) at x with height factor h. */
 const geo = (x: number, h = 1) => { const s = 0.84 * h, ty = 112 - 49 * s; return { s, hy: ty - 56 * s, hr: 10 * s, sy: ty - 38 * s, sl: x - 13 * s, sr: x + 13 * s }; };
+const x0 = (q: ReturnType<typeof geo>, side: 1 | -1, x: number) => x + side * (q.hr + 2);
 const hnd = (x: number, y: number) => circle(x, y, 3, C.skin, C.ink, 1.2);
 /** An arm that starts at the shoulder (side −1 = picture-left, 1 = picture-right) and ends in a hand at (tx, ty). */
 const reach = (x: number, h: number, side: -1 | 1, tx: number, ty: number) => { const q = geo(x, h); return all(arm(side < 0 ? q.sl : q.sr, q.sy, tx, ty), hnd(tx, ty)); };
@@ -166,6 +167,35 @@ export const KOMPISA: Record<string, Svg> = {
   // ljuvlig: in a garden full of flowers someone listens to sweet music with closed eyes and a soft smile.
   'kma.ljuvlig': all(rect(4, 6, 112, 100, '#fdf0f4', 6, null), grass, flower(14, 98), flower(24, 100, C.yellow), flower(98, 99, C.purple), flower(108, 97), flower(88, 101, C.pink),
     fig(56, C.lilac, 'calm', { hairStyle: 'long' }), heart(78, 30, 0.4), waBob('kma-ljuv', 3, note(80, 18, 0.9, C.purple), note(96, 30, 0.7, C.pink), note(30, 22, 0.8, C.purple)), sparkle(20, 40, 3), sparkle(96, 50, 3)),
+
+  // ── k17 Det suger och kämpa på ───────────────────────────────────
+  // sur (på dåligt humör): arms crossed, mouth down, a small dark cloud over the head; a friend offers a cup and is ignored.
+  'kma.sur.3': all(ground, fig(36, C.purple, 'frown'), crossedArms(36), waBob('kma-sur', 2, cloud(18, 12, 0.7, '#7d8590')), path('M50 18 l4 -4 M52 26 l6 0', 'none', HL, 1.6),
+    fig(90, C.yellow, 'smile', { h: 0.92, hairStyle: 'long' }), reach(90, 0.92, -1, 66, 70), cup(66, 66)),
+  // irriterande: a fly circles around the head of someone who tries to read; the reader's face turns angry.
+  'kma.irriterande': all(ground, fig(56, C.sky, 'angry'), reach(56, 1, -1, 46, 62), reach(56, 1, 1, 66, 62),
+    g('translate(56 60)', path('M-14 -10 L0 -7 L14 -10 L14 6 L0 9 L-14 6 Z', C.white, C.ink, 1.4), line('M0 -7 L0 9', C.ink, 1), line('M-11 -4 L-3 -2 M-11 0 L-3 2 M3 -2 L11 -4 M3 2 L11 0', C.grey2, 1)), moving('kma-irr', '0%{transform:translate(0,0)}25%{transform:translate(28px,-8px)}50%{transform:translate(48px,10px)}75%{transform:translate(18px,16px)}100%{transform:translate(0,0)}', { dur: 2.2 },
+      ellipse(30, 30, 2.6, 2, C.ink, null), ellipse(28, 27, 2.4, 1.4, '#dff1fb', C.ink, 0.6), ellipse(32, 27, 2.4, 1.4, '#dff1fb', C.ink, 0.6)),
+    path('M76 24 l4 -4 M80 30 l6 -1 M36 22 l-4 -4', 'none', HL, 1.6)),
+  // störig: a loud speaker on the other side of the room booms music; the person holds the hands over the ears.
+  'kma.störig': all(ground, rect(78, 58, 28, 54, C.dark, 3, C.ink, 1.8), circle(92, 74, 7, C.grey, C.ink, 1.4), circle(92, 98, 10, C.grey, C.ink, 1.4), circle(92, 98, 3, C.ink, null),
+    waPulse('kma-stor', path('M72 84 q-6 -8 0 -16 M66 88 q-10 -12 0 -24 M60 92 q-14 -16 0 -32', 'none', HL, 2), note(64, 40, 0.8, C.purple), note(78, 30, 0.7, C.purple)),
+    fig(30, C.green, 'angry'), (() => { const q = geo(30); return all(arm(q.sl, q.sy, x0(q, -1, 30), q.hy + 2), hnd(x0(q, -1, 30), q.hy + 2), arm(q.sr, q.sy, x0(q, 1, 30), q.hy + 2), hnd(x0(q, 1, 30), q.hy + 2)); })()),
+  // deppa: someone sits on the floor with the head on the knees; a grey rain cloud hangs over them and keeps raining.
+  'kma.deppa': all(ground, greyed(rect(4, 6, 112, 100, '#c9ced4', 6, null)), ellipse(60, 108, 26, 4, '#d7dbe0', null),
+    path('M44 110 C42 92 50 80 60 80 C70 80 78 92 76 110 Z', C.sky, C.ink, 1.8), path('M48 110 C50 98 56 92 62 94 C70 96 74 104 72 110 Z', C.navy, C.ink, 1.6),
+    circle(60, 76, 10, C.skin, C.ink, 1.6), path('M50 74 C50 62 70 62 70 74 C66 68 54 68 50 74 Z', C.hair, C.ink, 1.2), path('M55 80 q5 -3 10 0', 'none', C.ink, 1.3), path('M54 76 l3 0 M63 76 l3 0', 'none', C.ink, 1.3),
+    waBob('kma-depp', 3, cloud(60, 30, 1.3, '#7d8590'), moving('kma-depp2', '0%{transform:translate(0,-6px);opacity:0}30%{opacity:1}100%{transform:translate(0,18px);opacity:0}', { dur: 1.2 }, drops(60, 44), drops(54, 50)))),
+  // gnälla: one friend complains on and on (a grumbling bubble that keeps shaking); the other looks tired and sighs.
+  'kma.gnälla': all(ground, fig(32, C.orange, 'angry', { hairStyle: 'long' }), reach(32, 1, 1, 50, 66),
+    waShake('kma-gnall', all(say(52, 14, 50, 20, 40, 22, all(cloud(38, 14, 0.45, '#7d8590'), T(58, 18, 'bla!', 8, C.red), T(70, 12, '…', 8, C.ink)) ))),
+    fig(90, C.mint, 'sleepy'), path('M104 46 q6 -2 8 2', 'none', C.grey, 1.4), T(106, 40, '…', 9, C.grey)),
+  // hopplös (dålig på något): yet another pancake burns black in the pan; the plate is full of burnt ones and the cook blushes.
+  'kma.hopplös.2': all(ground, rect(6, 84, 70, 6, C.tan, 2, C.ink, 1.6), line('M12 90 L12 112 M70 90 L70 112', C.brown, 3),
+    ellipse(28, 82, 12, 3, C.white, C.ink, 1.2), ellipse(28, 79, 9, 2.2, '#3a2a22', C.ink, 1), ellipse(28, 76, 9, 2.2, '#3a2a22', C.ink, 1), ellipse(28, 73, 9, 2.2, '#3a2a22', C.ink, 1),
+    ellipse(58, 80, 12, 3.6, C.dark, C.ink, 1.4), line('M70 80 L82 74', C.dark, 3), ellipse(58, 78, 8, 2, '#3a2a22', null),
+    waBob('kma-hopp', 2, path('M54 70 q-4 -6 0 -12 q4 -6 0 -12 M62 70 q-4 -6 0 -12 q4 -6 0 -12', 'none', C.grey, 2)),
+    fig(96, C.red, 'blush', { h: 0.94 }), reach(96, 0.94, -1, 82, 74), (() => { const q = geo(96, 0.94); return all(arm(q.sr, q.sy, x0(q, 1, 96), q.hy - 4), hnd(x0(q, 1, 96), q.hy - 4)); })(), T(110, 14, '?', 10, C.navy)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
