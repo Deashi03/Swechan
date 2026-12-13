@@ -1,11 +1,11 @@
 {
  "id": "m.volym-och-rymdgeometri",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
- "titleSv": "Volym och rymdgeometri",
- "titleJa": "{体積|たいせき}と{立体図形|りったいずけい}",
- "descriptionSv": "Lär dig att känna igen geometriska kroppar som kub, rätblock, cylinder, kon och klot, att räkna ut volym och begränsningsyta och att byta mellan volymenheter som liter och kubikdecimeter.",
- "descriptionJa": "{立方体|りっぽうたい}、{直方体|ちょくほうたい}、{円柱|えんちゅう}、{円錐|えんすい}、{球|きゅう}などの{立体|りったい}を{見分|みわ}け、{体積|たいせき}と{表面積|ひょうめんせき}を{計算|けいさん}し、リットルと{立方|りっぽう}デシメートルのような{体積|たいせき}の{単位|たんい}を{換算|かんさん}する{方法|ほうほう}を{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Volym och geometriska kroppar",
+ "titleJa": "{体積|たいせき}と{立体|りったい}",
+ "descriptionSv": "Lär dig dela upp en sammansatt figur, känna igen och beskriva vanliga geometriska kroppar och räkna ut volymen av en låda.",
+ "descriptionJa": "{複合図形|ふくごうずけい}を{分|わ}けて{考|かんが}え、よくある{立体|りったい}を{見分|みわ}けて{説明|せつめい}し、{箱|はこ}の{体積|たいせき}を{計算|けいさん}できるようになります。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -60,95 +60,86 @@
   }
  ],
  "reading": {
-  "titleSv": "Kartonger och kubikmeter",
+  "titleSv": "Från platta figurer till kroppar",
   "paragraphs": [
-   "Kenji och Saki ska flytta och packar sina saker i kartonger. Saki håller upp en kartong. – Den här är inte platt som en ritning på ett papper, säger hon. Ritningen är platt, men kartongen är tredimensionell!",
-   "En kartong är en geometrisk kropp som kallas rätblock. Den har tolv kanter och åtta hörn. Den yta som kartongen står på är basytan, och på sidorna finns fyra sidoytor. Om alla kanter är lika långa är det en kub.",
-   "Kenji räknar ut volymen av en kartong. Den är sex decimeter lång, fyra decimeter bred och fyra decimeter hög: 6 · 4 · 4 = 96 kubikdecimeter. En kubikdecimeter är lika mycket som en liter, så det får plats 96 liter i kartongen.",
-   "Saki vill måla en av kartongerna. Då behöver hon veta begränsningsytan, alltså arean av alla ytor på kartongen tillsammans. I köket packar de en burk som är en cylinder, en boll som är ett klot och en hatt som är en kon. Saki hittar också en liten pyramid av sten och ett prisma av glas.",
-   "Bilen som de har hyrt rymmer 20 kubikmeter. – Hur många kubikcentimeter är det? frågar Saki. – Tjugo miljoner, svarar Kenji och skrattar."
+   "En sammansatt figur består av flera enkla figurer. En trädgård kan till exempel ha formen av en rektangel med en halvcirkel i ena änden. Om man vill sätta ett staket runt trädgården, behöver man veta omkretsen. Om man vill veta hur stor trädgården är, behöver man arean. Då räknar man ut arean för varje del och lägger ihop dem.",
+   "En figur på ett papper är platt. En geometrisk kropp är inte platt: den har längd, bredd och höjd. En kub har sex sidor som alla är lika stora kvadrater, som en tärning. Ett rätblock har sex sidor som är rektanglar, som en vanlig låda. Både en kub och ett rätblock har tolv kanter och åtta hörn.",
+   "Volymen visar hur mycket plats det finns inuti en kropp. Volymen av ett rätblock får man om man tar längden gånger bredden gånger höjden. En låda som är 5 decimeter lång, 4 decimeter bred och 3 decimeter hög har volymen 5 · 4 · 3 = 60 liter. En liter är nämligen lika mycket som en kub där varje kant är en decimeter.",
+   "Alla geometriska kroppar har inte raka kanter. En cylinder har två lika stora cirklar som botten och topp, och en böjd yta runt om. En kon har en cirkel som botten och en spets högst upp. Ett klot är helt runt åt alla håll, som en boll. Jorden är nästan ett klot."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur många kanter har ett rätblock?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Runt trädgården står ett högt …”",
     "options": [
-     "Sex",
-     "Tolv",
-     "Åtta",
-     "Fyra"
+     "klot",
+     "rätblock",
+     "kon",
+     "staket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den har tolv kanter och åtta hörn.",
-    "explanationJa": "{直方体|ちょくほうたい}には{辺|へん}が12{本|ほん}あります。"
+    "correctIndex": 3,
+    "explanationSv": "Om man vill sätta ett staket runt trädgården, behöver man veta omkretsen.",
+    "explanationJa": "{庭|にわ}のまわりに{立|た}てるものは「staket（{柵|さく}）」です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur stor volym har kartongen?",
+    "promptSv": "Hur många kanter har en kub?",
     "options": [
-     "14 kubikdecimeter",
-     "24 kubikdecimeter",
-     "20 kubikmeter",
-     "96 kubikdecimeter"
+     "Sex",
+     "Åtta",
+     "Tolv",
+     "Fyra"
     ],
-    "correctIndex": 3,
-    "explanationSv": "6 · 4 · 4 = 96 kubikdecimeter.",
-    "explanationJa": "{体積|たいせき}は96{立方|りっぽう}デシメートルです。"
+    "correctIndex": 2,
+    "explanationSv": "Både en kub och ett rätblock har tolv kanter och åtta hörn.",
+    "explanationJa": "{立方体|りっぽうたい}には{辺|へん}が12{本|ほん}、{頂点|ちょうてん}が8つあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är begränsningsytan av en kartong?",
+    "focus": "inference",
+    "promptSv": "En låda är 2 decimeter lång, 3 decimeter bred och 4 decimeter hög. Hur stor är volymen?",
     "options": [
-     "Hur mycket som får plats i den",
-     "Längden av alla kanter",
-     "Ytan som den står på",
-     "Arean av alla ytor tillsammans"
+     "24 liter",
+     "9 liter",
+     "14 liter",
+     "12 liter"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… begränsningsytan, alltså arean av alla ytor på kartongen tillsammans.",
-    "explanationJa": "{表面積|ひょうめんせき}は、すべての{面|めん}の{面積|めんせき}の{合計|ごうけい}です。"
+    "correctIndex": 0,
+    "explanationSv": "Volymen av ett rätblock får man om man tar längden gånger bredden gånger höjden.",
+    "explanationJa": "2 × 3 × 4 = 24で、1{立方|りっぽう}デシメートルは1リットルなので24リットルです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "En kubikdecimeter är lika mycket som en liter.",
-    "correct": true,
-    "explanationSv": "En kubikdecimeter är lika mycket som en liter …",
-    "explanationJa": "1{立方|りっぽう}デシメートルは1リットルです。"
+    "statementSv": "En kon har två cirklar, en i botten och en högst upp.",
+    "correct": false,
+    "explanationSv": "En kon har en cirkel som botten och en spets högst upp.",
+    "explanationJa": "{円錐|えんすい}の{円|えん}は{底|そこ}の1つだけで、{上|うえ}はとがっています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En ritning på ett papper är tredimensionell.",
+    "statementSv": "En kvadrat som man ritar på ett papper är en geometrisk kropp.",
     "correct": false,
-    "explanationSv": "Ritningen är platt, men kartongen är tredimensionell!",
-    "explanationJa": "{紙|かみ}の{図|ず}は{二次元|にじげん}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "1 dm³ = 1 liter och 1 m³ = 1 000 000 cm³. En kubikdecimeter vatten väger ungefär 1 kg.",
-    "source": "BIPM, SI-broschyren (litern är ett särskilt namn för kubikdecimeter)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "En figur på ett papper är platt.",
+    "explanationJa": "{紙|かみ}にかいた{正方形|せいほうけい}は{平|たい}らなので、{立体|りったい}ではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om former och volym i vardagen.",
+  "scenarioSv": "Ni letar efter geometriska kroppar hemma och i affären.",
   "discussionPoints": [
-   "Vilka geometriska kroppar kan du hitta i köket?",
-   "Hur många kartonger behövde du när du flyttade senast?",
-   "Är det lättare att tänka i liter eller i kubikdecimeter?",
-   "Har du sett en film i 3D? Hur var det?"
+   "Vilka saker i ditt kök har formen av en cylinder eller ett rätblock?",
+   "Varför tror du att de flesta lådor har formen av ett rätblock?",
+   "Hur vet man hur mycket som får plats i ett kylskåp eller en resväska?",
+   "Vilka byggnader har du sett som har formen av en kon eller ett klot?"
   ]
  },
  "standard": 2
