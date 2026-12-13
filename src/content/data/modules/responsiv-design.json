@@ -1,16 +1,16 @@
 {
  "id": "m.responsiv-design",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Responsiv design",
  "titleJa": "レスポンシブデザイン",
- "descriptionSv": "Du lär dig att tala om hur en webbsida anpassar sig till olika skärmar, hur mobilen hålls och vad som gör en sida lätt att använda.",
- "descriptionJa": "ウェブページがいろいろな{画面|がめん}にどう{合|あ}わせて{変|か}わるか、スマホの{向|む}き、そしてページを{使|つか}いやすくするものは{何|なに}かについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara hur en webbplats kan fungera bra både i mobilen och i datorn, och hur man testar den med olika inställningar i webbläsaren.",
+ "descriptionJa": "ウェブサイトがスマホでもパソコンでもうまく{使|つか}えるしくみと、ブラウザのいろいろな{設定|せってい}でそれを{確|たし}かめる{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
-  "programmering",
   "webb",
-  "design"
+  "design",
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
@@ -61,87 +61,86 @@
   }
  ],
  "reading": {
-  "titleSv": "Samma sida på alla skärmar",
+  "titleSv": "En sida för alla enheter",
   "paragraphs": [
-   "Efter jul börjar en ny del av kursen. Lars visar att de flesta som besöker Elins sida använder mobilen. Men sidan är gjord för en stor skärm. I mobilen måste man zooma och scrolla åt sidan för att kunna läsa.",
-   "Sidan behöver bli responsiv. En responsiv sida anpassar sig efter skärmstorleken. Den ska fungera på alla enheter: en stor dator, en surfplatta och en mobil med pekskärm. Den ska alltså vara mer än bara mobilanpassad.",
-   "Saki gör layouten flexibel. Hon sätter två brytpunkter. När skärmens bredd är mindre än en surfplattas blir tre kolumner till en, och menyn byts mot en hamburgermeny.",
-   "Sedan testar hon sidan i sin egen mobil. I stående läge ser allt bra ut. Men när hon roterar mobilen till liggande läge blir rubriken för stor, och radbrytningen hamnar mitt i kaféets namn.",
-   "Hon ändrar teckenstorleken och testar igen. – En bra användarupplevelse är viktigare än en snygg bild, säger Lars. Elin håller med. Nu kan hennes kunder läsa menyn utan att zooma."
+   "Förr öppnade de flesta webbplatser i en stor dator. I dag använder många människor i stället en mobil eller en surfplatta. Dessa enheter har en pekskärm, och man styr dem med fingret i stället för med en mus. Skärmstorleken kan vara allt från en liten mobil till en stor dator.",
+   "En webbplats som bara är gjord för en stor dator blir svår att använda i mobilen. Texten blir för liten, och knapparna ligger så nära varandra att man trycker på fel knapp. Därför är många webbplatser i dag mobilanpassade: de är lätta att läsa och använda i en mobil.",
+   "Ännu bättre är en responsiv webbplats. Den har samma innehåll på alla enheter, men layouten är flexibel. Delarna flyttas och ändrar storlek av sig själva efter skärmstorleken. På en stor dator kan sidan ha tre kolumner, och i mobilen ligger samma kolumner under varandra. Den som bygger sidan behöver alltså inte göra en egen sida för varje enhet, utan sidan anpassar sig själv.",
+   "När man testar en sida måste man tänka på att alla besökare inte har samma webbläsare. Många har till exempel ett tillägg som stoppar reklam. Ett sådant tillägg kan ibland ta bort delar av sidan. Därför kan man inaktivera tillägget en stund och se om sidan ser annorlunda ut. Efter testet aktiverar man det igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använder de flesta som besöker Elins sida?",
+    "promptSv": "Hur styr man en enhet med pekskärm?",
     "options": [
-     "En stor dator",
-     "Mobilen",
-     "En surfplatta",
-     "En smartklocka"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Lars visar att de flesta som besöker Elins sida använder mobilen.",
-    "explanationJa": "エリンのページを{訪|おとず}れる{人|ひと}のほとんどはスマホを{使|つか}っています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer med menyn på små skärmar?",
-    "options": [
-     "Den försvinner helt",
-     "Den blir större",
-     "Den byts mot en hamburgermeny",
-     "Den flyttas till sidfoten"
+     "Med en mus",
+     "Med rösten",
+     "Med fingret",
+     "Med ett tillägg"
     ],
     "correctIndex": 2,
-    "explanationSv": "… och menyn byts mot en hamburgermeny.",
-    "explanationJa": "メニューはハンバーガーメニューに{置|お}き{換|か}わります。"
+    "explanationSv": "Dessa enheter har en pekskärm, och man styr dem med fingret i stället för med en mus.",
+    "explanationJa": "タッチパネルのついた{機器|きき}は、マウスではなく{指|ゆび}で{操作|そうさ}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En responsiv webbplats har olika innehåll i mobilen och i datorn.",
+    "correct": false,
+    "explanationSv": "Den har samma innehåll på alla enheter, men layouten är flexibel.",
+    "explanationJa": "レスポンシブなサイトは、どの{機器|きき}でも{内容|ないよう}は{同|おな}じで、レイアウトだけが{変|か}わります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad blir fel i liggande läge?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag vill se om tillägget gör sidan långsam, så jag … det en stund.”",
     "options": [
-     "Bilderna försvinner",
-     "Sidan blir mörk",
-     "Rubriken blir för stor",
-     "Kartan syns inte"
+     "inaktiverar",
+     "aktiverar",
+     "anpassar",
+     "centrerar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… blir rubriken för stor …",
-    "explanationJa": "{横向|よこむ}きにすると{見出|みだ}しが{大|おお}きすぎてしまいます。"
+    "correctIndex": 0,
+    "explanationSv": "Därför kan man inaktivera tillägget en stund och se om sidan ser annorlunda ut.",
+    "explanationJa": "{拡張機能|かくちょうきのう}が{原因|げんいん}かどうかを{確|たし}かめるときは、しばらく{無効|むこう}にします。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Saki sätter tre brytpunkter.",
-    "correct": false,
-    "explanationSv": "Hon sätter två brytpunkter.",
-    "explanationJa": "ブレークポイントは{三|みっ}つではなく{二|ふた}つです。"
+    "focus": "inference",
+    "statementSv": "Med en responsiv sida behöver man inte bygga en egen sida för mobilen.",
+    "correct": true,
+    "explanationSv": "Den som bygger sidan behöver alltså inte göra en egen sida för varje enhet, utan sidan anpassar sig själv.",
+    "explanationJa": "レスポンシブなページは{自分|じぶん}で{画面|がめん}に{合|あ}わせるので、{機器|きき}ごとに{別|べつ}のページを{作|つく}る{必要|ひつよう}はありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Elins kunder behöver inte längre zooma för att läsa menyn.",
-    "correct": true,
-    "explanationSv": "Nu kan hennes kunder läsa menyn utan att zooma.",
-    "explanationJa": "お{客|きゃく}さんはもうズームしなくてもメニューを{読|よ}めます。"
+    "promptSv": "Varför trycker man lätt på fel knapp på en sida som inte är mobilanpassad?",
+    "options": [
+     "Webbläsaren är för gammal",
+     "Knapparna ligger för nära varandra",
+     "Tillägget är aktiverat",
+     "Sidan har för många kolumner i mobilen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Texten blir för liten, och knapparna ligger så nära varandra att man trycker på fel knapp.",
+    "explanationJa": "スマホに{対応|たいおう}していないページでは、ボタンどうしが{近|ちか}すぎて、{間違|まちが}ったボタンを{押|お}してしまいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att använda webbplatser i mobilen.",
+  "scenarioSv": "Ni pratar om hur ni använder webbplatser i mobilen, i surfplattan och i datorn.",
   "discussionPoints": [
-   "Använder du oftast mobilen eller datorn när du surfar?",
-   "Vad är jobbigt med webbplatser som inte är mobilanpassade?",
-   "Läser du helst i stående eller liggande läge?",
-   "Vilken app tycker du har en bra användarupplevelse? Varför?"
+   "Vilken enhet använder du mest för att läsa på nätet? Varför?",
+   "Har du använt en webbplats som inte var mobilanpassad? Hur var det?",
+   "Vilka tillägg har du i din webbläsare, och vad gör de?",
+   "Är det bättre att en butik har en app eller en responsiv webbplats, tycker du?"
   ]
  },
  "standard": 2
