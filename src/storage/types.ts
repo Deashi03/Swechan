@@ -192,6 +192,35 @@ export type ReadTextRecord = {
   contentVersion: number;
 };
 
+/**
+ * 1.11 (etapp 8, db v5): an opened reward, so that it is never opened twice. A chest ends every chapter of ten
+ * completed modules (`chapter:<n>`); a trophy ends every course (`course:<courseId>`). The figures are saved
+ * as they were when the reward was opened. `seeded`: recorded without being shown (chapters finished before
+ * 1.11, or older chapters when several finished at once).
+ */
+export type RewardRecord = {
+  id: string;
+  kind: 'chapter' | 'course';
+  /** Chapter number, or the course's number within its system. */
+  number: number;
+  courseId?: string;
+  systemId?: 'vardag' | 'universitet';
+  openedAt: number;
+  seeded?: boolean;
+  /** The modules of the chapter (empty for a course). */
+  moduleIds: string[];
+  /** New words in the chapter or course. */
+  words: number;
+  /** Days in a row when it was opened. */
+  streak: number;
+  /** Study days the chapter took. */
+  days: number;
+  /** The Urara moment the chest unlocked on the home screen. */
+  moment?: string;
+  /** The optional conversation about the chapter's words was done (it never counts for anything). */
+  talkDoneAt?: number;
+};
+
 export type SavedWordRecord = {
   senseId: string;
   savedAt: number;
@@ -236,6 +265,8 @@ export type Settings = {
   avatarUrara: boolean;
   /** 1.5 (U7): colour theme. 'system' follows the device. */
   theme: 'system' | 'light' | 'dark';
+  /** 1.11 (etapp 8): the inriktning – the track of Universitetsord that gets half of the university days. null = none. */
+  focusTrack: string | null;
 };
 
 export type PlacementResult = {

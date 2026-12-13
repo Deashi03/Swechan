@@ -13,7 +13,7 @@ import { ensureTextReview, answerTextReview, pickQuestions, pickText, textWeight
 import { advanceLearnSession, isLearnSessionDone, planLearnParts } from './learning/learnPlan';
 import { completeStep, getModuleProgress, learnPartWaiting, recommendedModule, saveLearnState, startOrResumeLearn } from './modules/moduleService';
 import { exportBackup, migrateBackup, BackupSchema } from './storage/backup';
-import { getDb } from './storage/db';
+import { DATA_VERSION, getDb } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { todayStudyDate } from './lib/clock';
 import { textReviewConfig, sessionConfig } from './config/appConfig';
@@ -173,7 +173,7 @@ describe('etapp 3: the daily text review', () => {
   it('backups carry the text review; a 1.5 backup (v3) is migrated', async () => {
     await setupTestEnv();
     const b = await exportBackup();
-    expect(b.backupVersion).toBe(4);
+    expect(b.backupVersion).toBe(DATA_VERSION);
     expect(BackupSchema.safeParse(b).success).toBe(true);
     const old = JSON.parse(JSON.stringify(b));
     old.backupVersion = 3;

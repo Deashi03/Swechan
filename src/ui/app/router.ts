@@ -21,7 +21,13 @@ export type Route =
   | { name: 'settings' }
   | { name: 'stats' }
   | { name: 'placement' }
-  | { name: 'welcome' };
+  | { name: 'welcome' }
+  /* 1.11 (etapp 8) */
+  | { name: 'system'; id: 'vardag' | 'universitet' }
+  | { name: 'track'; system: 'vardag' | 'universitet'; track: string }
+  | { name: 'chapters' }
+  | { name: 'reward' }
+  | { name: 'chapterTalk'; chapter: number };
 
 export function parseHash(hash: string): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
@@ -48,6 +54,13 @@ export function parseHash(hash: string): Route {
     case 'stats': return { name: 'stats' };
     case 'placement': return { name: 'placement' };
     case 'welcome': return { name: 'welcome' };
+    case 'courses':
+      if (b !== 'vardag' && b !== 'universitet') return { name: 'explore' };
+      return c ? { name: 'track', system: b, track: c } : { name: 'system', id: b };
+    case 'chapters':
+      if (b && /^\d+$/.test(b) && c === 'talk') return { name: 'chapterTalk', chapter: Number(b) };
+      return { name: 'chapters' };
+    case 'reward': return { name: 'reward' };
     default: return { name: 'home' };
   }
 }
@@ -65,6 +78,9 @@ export function href(r: Route): string {
     case 'personalLearn': return '#/review/personal';
     case 'textReview': return '#/review/text';
     case 'pairDrill': return `#/review/pair/${e(r.a)}/${e(r.b)}`;
+    case 'system': return `#/courses/${r.id}`;
+    case 'track': return `#/courses/${r.system}/${e(r.track)}`;
+    case 'chapterTalk': return `#/chapters/${r.chapter}/talk`;
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
@@ -90,5 +106,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'pairDrill', 'placement', 'welcome'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'pairDrill', 'placement', 'welcome', 'reward', 'chapterTalk'].includes(r.name);
 }

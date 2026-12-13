@@ -29,8 +29,12 @@ export function nextTogether(rnd: number = Math.random()): TogetherName {
   return pick;
 }
 
-export type HomeMemory = { waved: string | null; night: string | null; freeze: string | null; freezeShown: string | null };
+/** `shown` (1.11): the chest moments already shown once, comma-separated. */
+export type HomeMemory = { waved: string | null; night: string | null; freeze: string | null; freezeShown: string | null; shown?: string | null };
 export type HomeMoment = { name: AvatarName; play: boolean; mark?: keyof HomeMemory };
+
+/** Stable 0–n pick for a date, so the greeting is the same all day. */
+const dayPick = (date: string, n: number) => [...date].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % n;
 
 /**
  * The pure rule for the home header. In order: a freeze saved the streak (once per freeze),
@@ -39,15 +43,23 @@ export type HomeMoment = { name: AvatarName; play: boolean; mark?: keyof HomeMem
  * 1.4.1 (produktägarens besked 11 december): Urara sits in the header instead of Jonathan:
  * she greets with a peace sign, pep-talks with "ganbaru" fists and rests calmly at night.
  */
-export function homeMoment(today: string, hour: number, allDone: boolean, m: HomeMemory): HomeMoment {
+export function homeMoment(today: string, hour: number, allDone: boolean, m: HomeMemory, unlocked: readonly string[] = []): HomeMoment {
   if (m.freeze && m.freeze !== m.freezeShown) return { name: 'urara-ganbaru', play: true, mark: 'freezeShown' };
   if (allDone && hour >= 21 && m.night !== today) return { name: 'urara-vilar', play: true, mark: 'night' };
-  if (m.waved !== today) return { name: 'urara-peace', play: true, mark: 'waved' };
+  // 1.11 (etapp 8): a moment from a chest is shown the first time the home screen opens after it.
+  const shown = (m.shown ?? '').split(',');
+  const fresh = unlocked.find((n) => n in AVATARS && !shown.includes(n));
+  if (fresh) return { name: fresh as AvatarName, play: true, mark: 'shown' };
+  // The greeting: the peace sign, or one of the unlocked moments, the same all day.
+  if (m.waved !== today) {
+    const pool = ['urara-peace', ...unlocked.filter((n) => n in AVATARS)] as AvatarName[];
+    return { name: pool[dayPick(today, pool.length)]!, play: true, mark: 'waved' };
+  }
   return { name: 'urara', play: false };
 }
 
 export function readHomeMemory(): HomeMemory {
-  return { waved: read('waved'), night: read('night'), freeze: read('freeze'), freezeShown: read('freezeShown') };
+  return { waved: read('waved'), night: read('night'), freeze: read('freeze'), freezeShown: read('freezeShown'), shown: read('shown') };
 }
 
 /** Called when the moment has been put on screen. */
@@ -56,6 +68,9 @@ export function markHomeMoment(moment: HomeMoment, today: string): void {
   if (moment.mark === 'freezeShown') {
     write('freezeShown', read('freeze') ?? today);
     write('waved', today); // the pep talk is the day's greeting
+  } else if (moment.mark === 'shown') {
+    write('shown', [...(read('shown') ?? '').split(',').filter(Boolean), moment.name].join(','));
+    write('waved', today); // the new moment is the day's greeting
   } else write(moment.mark, today);
 }
 

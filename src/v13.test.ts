@@ -14,7 +14,7 @@ import { engineConfig, isProblem, pickExercise, pickSkill, retryExercise, ruledD
 import { addWordsToReview, applyProbe } from './repetition/reviewService';
 import { meanOf, simulate } from './repetition/sim/simulate';
 import { exportBackup, importBackup, migrateBackup } from './storage/backup';
-import { getDb, SwechanDB } from './storage/db';
+import { DATA_VERSION, getDb, SwechanDB } from './storage/db';
 import { mergeCards, migrateDailyV3 } from './storage/migrateV3';
 import type { LearnSessionState, Rating, ReviewCardRecord } from './storage/types';
 import { finishLearnAllParts, setupTestEnv } from './test/helpers';
@@ -192,7 +192,7 @@ describe('1.3 datamigrering till version 3', () => {
     await setupTestEnv();
     const backup = await exportBackup();
     const v2 = { ...backup, backupVersion: 2, data: { ...backup.data, cards: [old('meaning', 500, 9), old('spelling', 300, 2)], dailySessions: [] } };
-    expect((migrateBackup(JSON.parse(JSON.stringify(v2))) as { backupVersion: number }).backupVersion).toBe(4);
+    expect((migrateBackup(JSON.parse(JSON.stringify(v2))) as { backupVersion: number }).backupVersion).toBe(DATA_VERSION);
     const r = await importBackup(JSON.stringify(v2));
     expect(r.ok).toBe(true);
     expect((await getDb().cards.toArray()).map((c) => c.id)).toEqual(['s.kök.1']);

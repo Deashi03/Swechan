@@ -21,7 +21,7 @@ Produktägaren godkände planen 12 december 2026 ("Ämnesspår för modulerna �
 | 5. Studiesvenska | Ny katalogversion (v2, R08-A07) och 28 tiomoduler byggda på Akademisk ordlista, texter mot grundordförrådet, textord för funktionsord, Studiesvenska först i Universitetsord (dag 1 och var tredje universitetsdag) | 1.8 |
 | 6. Grundkursen i Universitetsord | 246 tiomoduler med titlar, omskrivna förklaringar och egna texter (de första 275 universitetsdagarna med Studiesvenska); omskärningen frusen i `tools/production/grundkurs/units.json`; ordförrådskontrollen räknar med vägen; omsorgspasset till noll okända ordformer i Grundkursen; gamla modul-ID:n som hänvisningar, sammanslagna katalogposter och sex nya ämnesgrupper | 1.9 |
 | 7. Vardag 1 | 209 tiomoduler med titlar, texter och frågor (de första 274 vardagsdagarna); omskärningen frusen i `tools/production/vardag1/units.json`; Kompissvenska (47) och Småord & sambandsord (18) i katalogen och på vägen; omsorgspasset till noll okända ordformer i Vardag 1 och Grundkursen; resten av Vardagssvenska efter vad Universitetsord behöver först; 21 nya ämnesgrupper | 1.10 |
-| 8. Kurser, inriktning och belöningar | Översikten under Kurser, inriktning, kapitel, kistor, talövningens länk, pokaler | – |
+| 8. Kurser, inriktning och belöningar | Kurserna i varje system (`courses` i `systems.json`), översikten under Kurser med systemets kurser och spår, inriktningen (`settings.focusTrack`: ämnet får hälften av universitetsdagarna, `focusOrder`), kapitel om tio moduler med kista, Uraras nya stunder och länken till talövningen, pokal per kurs, Dexie 5 (`rewards`) | 1.11 |
 | 9. Blandmoduler | Listan läses igenom, krav, bricka och lås | – |
 | 10. Resten av kurserna | Fortsättning, Vardag 2 och resten, alltid en kurs före | – |
 
@@ -32,3 +32,4 @@ Produktägaren godkände planen 12 december 2026 ("Ämnesspår för modulerna �
 - **Ordningen är fryst** sedan etapp 6 (`src/content/data/tracks/order.json`). En ny beräkning flyttar vad som är känt före varje modul och gör texter som nu är rena osäkra; spara måttet med `npm run tracks:order -- --save-baseline`.
 - **Kompissvenska och Småord & sambandsord** kom i 1.10 och ligger inne i Vardag 1. Studiesvenska kom i 1.8 och börjar Universitetsord.
 - **Textrepetitionens tyngd** räknar alla ord i texten för texter som lästs från 1.6 (orden sparas när texten läses). För texter som lästes före 1.6 räknas modulens egna ord tills texten har visats en gång.
+- **Inriktningen** (1.11) ändrar bara ordningen i appen. Texterna är skrivna för vägen utan inriktning, så ett valt ämne har okända ordformer i Grundkursen (725–1 593 beroende på ämne, `npm run tracks:order -- --focus`). Ämnet behöver ett eget omsorgspass när det är valt.

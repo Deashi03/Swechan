@@ -12,6 +12,7 @@ import { z } from 'zod';
 import { APP_VERSION } from '../config/appConfig';
 import { DATA_VERSION, getDb, USER_TABLES } from './db';
 import { mergeCards, migrateDailyV3 } from './migrateV3';
+import { seedChapters } from '../rewards/chapters';
 import { reloadPronunciations } from '../audio/pronunciation';
 import { reloadAcceptedAnswers } from '../learning/acceptedAnswers';
 
@@ -55,6 +56,11 @@ const TextReview = z.object({
   hardEntryIds: z.array(z.string()), chosenAt: z.number(), completedAt: z.number().optional(),
 });
 const ReadText = z.object({ moduleId: z.string(), entryIds: z.array(z.string()), contentVersion: z.number() });
+const Reward = z.object({
+  id: z.string(), kind: z.enum(['chapter', 'course']), number: z.number(), courseId: z.string().optional(), systemId: z.enum(['vardag', 'universitet']).optional(),
+  openedAt: z.number(), seeded: z.boolean().optional(), moduleIds: z.array(z.string()), words: z.number(), streak: z.number(), days: z.number(),
+  moment: z.string().optional(), talkDoneAt: z.number().optional(),
+});
 const Saved = z.object({ senseId: z.string(), savedAt: z.number(), queuedForLearning: z.boolean(), learnedAt: z.number().optional() });
 const Meta = z.object({ key: z.string(), value: z.unknown() });
 
@@ -72,18 +78,19 @@ export const BackupSchema = z.object({
     savedWords: z.array(Saved),
     textReviews: z.array(TextReview),
     readTexts: z.array(ReadText),
+    rewards: z.array(Reward),
   }),
 });
 export type Backup = z.infer<typeof BackupSchema>;
 
 async function snapshot(): Promise<Backup['data']> {
   const db = getDb();
-  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts] = await Promise.all([
+  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards] = await Promise.all([
     db.meta.toArray(), db.cards.toArray(), db.reviewEvents.toArray(), db.moduleProgress.toArray(), db.dailySessions.toArray(), db.savedWords.toArray(),
-    db.textReviews.toArray(), db.readTexts.toArray(),
+    db.textReviews.toArray(), db.readTexts.toArray(), db.rewards.toArray(),
   ]);
   // Never nest old restore points inside backups.
-  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts } as Backup['data'];
+  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards } as Backup['data'];
 }
 
 export async function exportBackup(at = new Date()): Promise<Backup> {
@@ -119,6 +126,13 @@ export function migrateBackup(raw: unknown): unknown {
     if (data) { data.textReviews ??= []; data.readTexts ??= []; }
     b.backupVersion = 4;
   }
+  // v4 → v5 (1.11, etapp 8): chapters already finished are recorded as opened, so that a restored backup does not
+  // bring a row of old chests.
+  if (b?.backupVersion === 4) {
+    const data = (raw as { data?: { rewards?: unknown[]; moduleProgress?: never[] } }).data;
+    if (data) data.rewards ??= seedChapters(data.moduleProgress ?? [], Date.now());
+    b.backupVersion = 5;
+  }
   return raw;
 }
 
@@ -136,6 +150,7 @@ async function replaceAll(data: Backup['data'], restorePoint?: Backup['data']) {
     await db.savedWords.bulkPut(data.savedWords);
     await db.textReviews.bulkPut(data.textReviews ?? []);
     await db.readTexts.bulkPut(data.readTexts ?? []);
+    await db.rewards.bulkPut(data.rewards ?? []);
     if (restorePoint) await db.meta.put({ key: 'restorePoint', value: { createdAt: Date.now(), data: restorePoint } });
     // Restored/imported data has been migrated to this app version (migrateBackup). Mark it as
     // belonging to the running version, otherwise the development reset (applyVersionReset)

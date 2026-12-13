@@ -15,7 +15,7 @@ import { toStudyDate } from './lib/date';
 import { addWordsToReview, ratingFor } from './repetition/reviewService';
 import { pairKey, similarCards, spreadItems } from './repetition/selection';
 import { exportBackup, importBackup, migrateBackup } from './storage/backup';
-import { getDb, SwechanDB } from './storage/db';
+import { DATA_VERSION, getDb, SwechanDB } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { describeReviewNext } from './ui/screens/ReviewSession';
 
@@ -229,7 +229,7 @@ describe('nya övningstyper', () => {
 describe('datamodell v2', () => {
   it('migrerar en säkerhetskopia från v1', () => {
     const b = migrateBackup({ backupVersion: 1, data: { dailySessions: [{ date: '2026-03-02' }] } }) as { backupVersion: number; data: { dailySessions: object[] } };
-    expect(b.backupVersion).toBe(4);
+    expect(b.backupVersion).toBe(DATA_VERSION);
     expect(b.data.dailySessions[0]).toEqual({ date: '2026-03-02', retryPlan: [], retryIndex: 0 });
   });
 

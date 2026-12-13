@@ -1,11 +1,17 @@
 {
- "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead). Version 3 (etapp 7): Kompissvenska (R02-A07) och Småord & sambandsord (R02-A08) i spåret Samtal & umgänge; Vardag 1 ligger först i Vardagssvenska (tools/production/vardag1/order.py).",
+ "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead). Version 3 (etapp 7): Kompissvenska (R02-A07) och Småord & sambandsord (R02-A08) i spåret Samtal & umgänge; Vardag 1 ligger först i Vardagssvenska (tools/production/vardag1/order.py). Etapp 8: courses delar varje system i kurser (antal moduler; den sista kursen tar resten). De påverkar inte ordningen, så versionen är oförändrad.",
  "version": 3,
  "systems": [
   {
    "id": "vardag",
    "titleSv": "Vardagssvenska",
    "descriptionSv": "Språket för att bo, umgås och arbeta i Sverige.",
+   "courses": [
+    { "id": "vardag1", "titleSv": "Vardag 1", "titleJa": "{日常|にちじょう} 1", "modules": 274 },
+    { "id": "vardag2", "titleSv": "Vardag 2", "titleJa": "{日常|にちじょう} 2", "modules": 274 },
+    { "id": "vardag3", "titleSv": "Vardag 3", "titleJa": "{日常|にちじょう} 3", "modules": 274 },
+    { "id": "vardag4", "titleSv": "Vardag 4", "titleJa": "{日常|にちじょう} 4" }
+   ],
    "tracks": [
     {
      "id": "hem",
@@ -203,6 +209,11 @@
    "id": "universitet",
    "titleSv": "Universitetsord",
    "descriptionSv": "Orden som behövs för att läsa på universitetet, från grunderna i varje ämne.",
+   "courses": [
+    { "id": "grundkurs", "titleSv": "Grundkurs", "titleJa": "{基礎|きそ}コース", "modules": 274 },
+    { "id": "fortsattning", "titleSv": "Fortsättning", "titleJa": "{発展|はってん}コース", "modules": 274 },
+    { "id": "fordjupning", "titleSv": "Fördjupning", "titleJa": "{応用|おうよう}コース" }
+   ],
    "tracks": [
     {
      "id": "studier",

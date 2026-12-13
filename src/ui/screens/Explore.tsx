@@ -6,6 +6,7 @@
  * choices per screen (the search field is not a choice). Published lessons
  * can be opened and started; planned catalog entries only get an
  * information view without a start button.
+ * 1.11 (etapp 8): the two systems come first (SystemsOverview, Courses.tsx).
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
@@ -25,6 +26,7 @@ import { ModuleCard } from './ModuleOverview';
 import { Art } from '../art/LazyArt';
 import { PageHeader } from '../components/PageHeader';
 import { moveInModuleQueue, openModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
+import { SystemsOverview } from './Courses';
 
 /** Results per search section page (search results are a menu → paginate). */
 export const SEARCH_PAGE_SIZE = 8;
@@ -149,6 +151,7 @@ export function Explore({ categoryId }: { categoryId?: string }) {
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
         <>
           {cat && <Crumbs catalog={catalog} categoryId={cat.catalogCategoryId} />}
+          {!cat && <SystemsOverview />}
           {!cat && <MyQueue progress={progress} />}
           {!cat && <OverallLine ids={catalog.publishedBelow(null)} progress={progress} />}
           <ul className="list card" style={{ padding: '0 16px' }} aria-label="Val">
