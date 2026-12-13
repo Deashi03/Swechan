@@ -97,7 +97,11 @@ export class VocabularyChecker {
   unknownWords(text: string, extra: KnownSet): string[] {
     const words = tokenize(text).filter((t) => t.isWord).map((t) => t.text);
     const out: string[] = [];
-    for (let i = 0; i < words.length; i++) {
+    outer: for (let i = 0; i < words.length; i++) {
+      // Long idioms ("sitta med skägget i brevlådan"): a known form of 4–7 words covers all its tokens.
+      for (let n = Math.min(7, words.length - i); n >= 4; n--) {
+        if (extra.has(words.slice(i, i + n).join(' ').toLowerCase())) { i += n - 1; continue outer; }
+      }
       const triple = i + 2 < words.length ? `${words[i]} ${words[i + 1]} ${words[i + 2]}`.toLowerCase() : '';
       if (triple && extra.has(triple)) { i += 2; continue; } // "pytt i panna", "tack för maten"
       const pair = i + 1 < words.length ? `${words[i]} ${words[i + 1]}`.toLowerCase() : '';
