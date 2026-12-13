@@ -7,7 +7,7 @@
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { type Build } from './figures';
-import { HL, T, arm, balloon, cloud, crossedArms, cup, dog, drops, heart, note, sun } from './people';
+import { HL, T, arm, balloon, cloud, crossedArms, cup, dog, drops, heart, mini, note, sun } from './people';
 import { P as F, type Mood, coin, drop, greyed } from './blindFix';
 import { checkIcon } from './labelIcons';
 
@@ -206,6 +206,31 @@ export const KOMPISA: Record<string, Svg> = {
     waBob('kma-hupp', 2, reach(40, 1, 1, 56, 62), circle(48, 66, 7, 'rgba(220,240,255,0.5)', C.ink, 1.8), line('M53 71 L58 78', C.ink, 3)),
     g('translate(18 14)', path('M-16 -10 L16 -10 L16 8 L-4 8 L-8 14 L-8 8 L-16 8 Z', C.white, C.ink, 1.4), circle(0, -1, 2.6, '#8a5a3a', null), path('M8 -4 l3 -3 M-8 -4 l-3 -3', 'none', HL, 1.2)),
     fig(88, C.green, 'sleepy', { h: 0.9 }), reach(88, 0.9, 1, 102, 54), balloon(100, 18, C.red), balloon(108, 26, C.yellow), T(76, 24, '…', 10, C.grey)),
+
+  // ── k24 Gilla och inte gilla ─────────────────────────────────────
+  // gilla (tycka om): someone tastes an ice cream, smiles, and a heart pops up over it.
+  'kma.gilla.2': all(ground, fig(50, C.yellow, 'smile', { hairStyle: 'long' }), reach(50, 1, 1, 66, 50), path('M62 44 L66 60 L70 44 Z', C.tan, C.ink, 1.4), circle(66, 40, 6, '#f6c1d0', C.ink, 1.4),
+    waGrow('kma-gilla', heart(86, 30, 0.8))),
+  // digga: with headphones on, someone nods and sways to the music they love; notes fly around.
+  'kma.digga': all(ground, waSway('kma-digga1', 5, all(fig(56, C.purple, 'laugh'), path('M44 22 C44 8 68 8 68 22', 'none', C.dark, 2.6), rect(41, 20, 6, 10, C.red, 2, C.ink, 1.2), rect(65, 20, 6, 10, C.red, 2, C.ink, 1.2))),
+    waBob('kma-digga2', 4, note(22, 30, 0.9, C.purple), note(92, 22, 0.8, C.pink), note(98, 48, 0.7, C.purple), note(18, 56, 0.7, C.pink))),
+  // avsky: the alarm clock rings in the dark early morning; the person under the blanket glares at it, furious.
+  'kma.avsky': all(rect(4, 6, 112, 100, '#3c4466', 6, null), circle(96, 22, 6, '#f6f2ea', null), ground, rect(8, 80, 104, 14, C.brown, 2, C.ink, 1.8), line('M12 94 L12 110 M108 94 L108 110', C.brown, 3),
+    path('M30 80 C30 66 100 66 108 80 Z', C.sky, C.ink, 1.6), circle(24, 72, 9, C.skin, C.ink, 1.6), path('M15 70 C15 60 33 60 33 70 C29 66 19 66 15 70 Z', C.hair, null), path('M19 69 l4 2 M29 69 l-4 2', 'none', C.ink, 1.4), path('M20 77 Q24 74 28 77', 'none', C.ink, 1.3),
+    waShake('kma-avsky', circle(58, 44, 9, C.red, C.ink, 1.6), circle(58, 44, 6, C.white, null), line('M58 44 L58 40 M58 44 L61 45', C.ink, 1.2), circle(51, 35, 3, C.gold, C.ink, 1), circle(65, 35, 3, C.gold, C.ink, 1), path('M44 38 l-5 -3 M44 46 l-6 0 M72 38 l5 -3 M72 46 l6 0', 'none', HL, 1.6)),
+    path('M34 58 l4 -6 M40 60 l2 -7', 'none', HL, 1.6)),
+  // vidrig: an old fish gives off a terrible green smell; the person holds their nose and turns away, feeling sick.
+  'kma.vidrig': all(ground, rect(6, 86, 60, 6, C.tan, 2, C.ink, 1.6), line('M12 92 L12 112 M60 92 L60 112', C.brown, 3), ellipse(34, 84, 16, 3, C.white, C.ink, 1.2),
+    path('M20 80 C26 72 40 72 46 80 L52 74 L52 86 L46 80 C40 88 26 88 20 80 Z', '#9aa88a', C.ink, 1.4), circle(25, 79, 1.4, C.ink, null),
+    waBob('kma-vidrig', 3, path('M26 70 q-4 -6 0 -12 q4 -6 0 -12 M36 70 q-4 -6 0 -12 q4 -6 0 -12 M46 70 q-4 -6 0 -12 q4 -6 0 -12', 'none', '#6fae5a', 2.2)),
+    fig(90, C.orange, 'sick'), reach(90, 1, -1, 88, 28)),
+  // överskattad: a poster with five stars and a crowd that cheers – but the person who has tasted it looks unimpressed.
+  'kma.överskattad': all(ground, rect(8, 8, 56, 40, C.white, 3, C.ink, 1.6), star(15, 24, 4.6), star(26, 24, 4.6), star(37, 24, 4.6), star(48, 24, 4.6), star(59, 24, 4.6), line('M16 38 L56 38', C.grey2, 2),
+    mini(14, 66, C.red), mini(30, 64, C.green, true), mini(46, 66, C.sky), path('M8 58 l-3 -6 M22 56 l-2 -6 M52 56 l3 -6', 'none', HL, 1.4), rect(4, 72, 52, 40, '#e9e4da', 3, null),
+    fig(88, C.mint, 'frown', { h: 0.94 }), reach(88, 0.94, -1, 72, 70), cup(70, 72), T(104, 26, '…', 12, C.grey)),
+  // kass: a cheap umbrella has turned inside out in the rain and broken; the owner looks at it, annoyed.
+  'kma.kass': all(cloud(30, 16, 1.1, C.grey), cloud(80, 12, 1, '#8a939d'), drops(24, 30), drops(70, 28), drops(100, 40), ground,
+    fig(46, C.red, 'frown'), reach(46, 1, 1, 70, 64), line('M70 64 L76 30', C.ink, 2), path('M58 18 L76 30 L94 16 C88 26 82 30 76 30 C70 30 64 26 58 18 Z', '#5b7fb5', C.ink, 1.6), path('M64 22 L60 12 M88 20 L94 10', 'none', C.ink, 1.4)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
