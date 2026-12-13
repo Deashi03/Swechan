@@ -1,11 +1,11 @@
 {
  "id": "m.soligt-och-molnigt",
  "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Soligt och molnigt",
- "titleJa": "{晴|は}れと{曇|くも}り",
- "descriptionSv": "Lär dig att beskriva väder med sol och moln, säga hur mycket av himlen som är täckt och förstå hur vädret ändrar sig under en dag.",
- "descriptionJa": "{太陽|たいよう}と{雲|くも}のある{天気|てんき}の{言|い}い{表|あらわ}し{方|かた}、{空|そら}がどのくらい{雲|くも}に{覆|おお}われているかの{伝|つた}え{方|かた}、そして{一日|いちにち}の{中|なか}で{天気|てんき}がどう{変|か}わるかを{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sol och solsken",
+ "titleJa": "{太陽|たいよう}と{日差|ひざ}し",
+ "descriptionSv": "Lär dig att prata om soligt väder, säga hur starkt solen skiner och berätta vad du gör en varm dag ute.",
+ "descriptionJa": "{晴|は}れた{天気|てんき}について{話|はな}し、{太陽|たいよう}がどのくらい{強|つよ}く{照|て}っているかを{言|い}い、{暖|あたた}かい{日|ひ}に{外|そと}で{何|なに}をするかを{話|はな}せるようになります。",
  "categoryId": "R05-A02-T01",
  "tags": [
   "natur",
@@ -60,25 +60,25 @@
  "reading": {
   "titleSv": "En dag på stranden",
   "paragraphs": [
-   "Det är lördag i juli. När Lina vaknar skiner solen in genom fönstret. Himlen är klar och det finns inte ett enda moln. – Vilket strålande väder! säger hon till sin bror Omar.",
-   "De tar bussen till stranden. Där är det redan mycket folk. Några solar på filtar och några badar. Mitt på dagen gassar solen, och Lina tar på sig solglasögon. Omar vill hellre sitta i skuggan under ett träd.",
-   "Vid tre blir det molnigt. Ett stort grått moln går för solen och det blir lite kallt. – Tänk om det blir gråväder nu, säger Omar.",
-   "Men efter en halvtimme ser de att solen tittar fram igen. En solstråle lyser på vattnet, och snart är det halvklart. Lina och Omar stannar i solskenet till sju.",
-   "På kvällen säger Omar: – Hoppas att det inte blir mulet i morgon. Vädret i Sverige kan ändra sig snabbt. Men Lina har tittat i telefonen: i morgon blir det också en solig dag."
+   "Det är lördag i juli. När Ida vaknar skiner solen in genom fönstret. Himlen är klar och det finns inte ett enda moln. – Vilket strålande väder! säger hon till sin bror Omar.",
+   "De tar bussen till stranden. Där är det redan mycket folk. Några solar på filtar och några badar. Mitt på dagen gassar solen, och Ida tar på sig solglasögon. Omar vill hellre sitta i skuggan under ett träd.",
+   "Vid tre går ett stort grått moln för solen, och det blir lite kallt. – Tänk om det blir gråväder nu, säger Omar.",
+   "Men efter en halvtimme tittar solen fram igen. En solstråle lyser på vattnet, och snart är det halvklart. Ida och Omar stannar i solskenet till sju.",
+   "På kvällen säger Omar: – Hoppas att det blir fint i morgon också. Vädret i Sverige kan ändra sig snabbt. Men Ida har tittat i telefonen: i morgon blir det också en solig dag."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur var himlen när Lina vaknade?",
+    "promptSv": "Hur var himlen när Ida vaknade?",
     "options": [
-     "Mulen och grå",
+     "Grå och kall",
      "Halvklar",
-     "Full av moln",
-     "Klar, utan moln"
+     "Klar, utan moln",
+     "Mörk"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Himlen är klar och det finns inte ett enda moln.",
     "explanationJa": "{空|そら}は{晴|は}れていて、{雲|くも}がひとつもありませんでした。"
    },
@@ -100,7 +100,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför blev det lite kallt vid tre?",
     "options": [
      "Ett moln gick för solen",
@@ -109,8 +109,8 @@
      "De badade"
     ],
     "correctIndex": 0,
-    "explanationSv": "Ett stort grått moln går för solen och det blir lite kallt.",
-    "explanationJa": "{大|おお}きな{雲|くも}が{太陽|たいよう}をさえぎったからです。"
+    "explanationSv": "Vid tre går ett stort grått moln för solen, och det blir lite kallt.",
+    "explanationJa": "{大|おお}きな{雲|くも}が{太陽|たいよう}をさえぎったので、{少|すこ}し{寒|さむ}くなりました。"
    },
    {
     "kind": "truefalse",
@@ -118,27 +118,33 @@
     "focus": "detail",
     "statementSv": "Solen tittade fram igen efter en halvtimme.",
     "correct": true,
-    "explanationSv": "Men efter en halvtimme ser de att solen tittar fram igen.",
+    "explanationSv": "Men efter en halvtimme tittar solen fram igen.",
     "explanationJa": "30{分|ぷん}{後|ご}に{太陽|たいよう}がまた{顔|かお}を{出|だ}しました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "usage",
-    "statementSv": "Om det är mulet ser man solen hela tiden.",
-    "correct": false,
-    "explanationSv": "Mulet betyder att himlen är helt grå av moln och att man inte ser solen.",
-    "explanationJa": "「mulet」は{空|そら}が{雲|くも}で{覆|おお}われて、{太陽|たいよう}が{見|み}えないことです。"
+    "promptSv": "Vad gör man när man solar?",
+    "options": [
+     "Badar i havet",
+     "Ligger eller sitter i solen",
+     "Sitter i skuggan",
+     "Tar på sig en jacka"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Några solar på filtar och några badar.",
+    "explanationJa": "「sola」は{日|ひ}なたで{横|よこ}になったり{座|すわ}ったりすることです。{浜辺|はまべ}には、{毛布|もうふ}の{上|うえ}で{日光浴|にっこうよく}をする{人|ひと}もいれば、{泳|およ}ぐ{人|ひと}もいました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om soligt och molnigt väder.",
+  "scenarioSv": "Ni pratar om soliga dagar och vad ni gör i solen.",
   "discussionPoints": [
    "Vad gör du helst när solen skiner?",
    "Sitter du hellre i solen eller i skuggan?",
    "Hur känner du dig när det är gråväder länge?",
-   "Hur är vädret i dag: klart, halvklart, molnigt eller mulet?"
+   "När använder du solglasögon?"
   ]
  },
  "standard": 2
