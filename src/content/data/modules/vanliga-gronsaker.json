@@ -1,11 +1,11 @@
 {
  "id": "m.vanliga-gronsaker",
  "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-13",
  "titleSv": "Vanliga grönsaker",
  "titleJa": "よく{食|た}べる{野菜|やさい}",
- "descriptionSv": "Grönsaker man köper och äter i Sverige, och ord för att beskriva dem. Första delen i en kedja om matlagning.",
- "descriptionJa": "スウェーデンでよく{買|か}って{食|た}べる{野菜|やさい}と、{野菜|やさい}を{説明|せつめい}する{言葉|ことば}。{料理|りょうり}のシリーズの1つ{目|め}です。",
+ "descriptionSv": "Lär dig säga vilka grönsaker du köper och äter, och beskriva hur de ser ut och smakar.",
+ "descriptionJa": "{買|か}ったり{食|た}べたりする{野菜|やさい}の{名前|なまえ}を{言|い}い、その{見|み}た{目|め}や{味|あじ}を{説明|せつめい}できるようになります。",
  "categoryId": "R01-A02-T01",
  "tags": [
   "mat",
@@ -13,7 +13,9 @@
   "matlagning"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.fran-tradgarden-och-skogen"
+ ],
  "related": [],
  "recommendedOrder": 5.006,
  "words": [
@@ -59,78 +61,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Grönsaker i affären",
+  "titleSv": "Grönsaker till middagen",
   "paragraphs": [
    "Det är lördag, och Aiko och Erik går till en liten affär för att köpa grönsaker. Mannen i affären säljer mat som han själv har odlat.",
-   "Först köper de potatis och morötter. ”Är potatisen färsk?” frågar Aiko. ”Ja, vi tog upp den från jorden i går”, säger mannen.",
-   "Sedan tittar de på tomater, gurka och paprika. Paprikorna är röda, gula och gröna. Aiko väljer en röd paprika och två tomater. Erik tar en stor sallad och en gurka.",
-   "Längre in i affären finns lök och vitlök. Där finns också kål, ärtor och svamp från skogen. ”I Japan äter vi mycket svamp”, säger Aiko.",
-   "Hemma skalar Erik potatisen och morötterna. Skalet lägger han i en påse. Aiko äter en morot rå. ”Morötter är goda även när de är råa”, säger hon.",
-   "Erik vill odla egna grönsaker nästa sommar. ”Tomater och sallad kan man odla på balkongen”, säger han."
+   "Först köper de potatis och morötter. – Är potatisen färsk? frågar Aiko. – Ja, vi tog upp den från jorden i går, säger mannen.",
+   "Sedan tittar de på tomater, gurka och paprika. Paprikorna är röda, gula och gröna. Aiko väljer en röd paprika och två tomater. Erik tar en gurka och en stor kål.",
+   "Längre in i affären finns lök och vitlök. Erik tar två lökar. – Och vitlök, säger Aiko. Utan vitlök blir maten inte god. Till sist köper de en påse ärtor till barnen.",
+   "Hemma skalar Erik potatisen och morötterna. Aiko skär lök och gråter lite. Mia äter en morot rå. – Morötter är goda även när de är råa, säger hon. Men Leo tittar på ärtorna. – Måste jag äta dem? frågar han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför är potatisen färsk?",
     "options": [
-     "Mannen tog upp den från jorden i går.",
      "Den har legat i en påse länge.",
+     "Den kom upp ur jorden i går.",
      "Erik har odlat den själv.",
      "Den kommer från Japan."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Mannen säger: ”Vi tog upp den från jorden i går.”",
+    "correctIndex": 1,
+    "explanationSv": "– Ja, vi tog upp den från jorden i går, säger mannen.",
     "explanationJa": "{昨日|きのう}{土|つち}から{掘|ほ}り{出|だ}したばかりだからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilka grönsaker köper Aiko?",
+    "promptSv": "Vilka grönsaker väljer Aiko?",
     "options": [
+     "En gurka och en kål",
+     "Lök och ärtor",
      "En röd paprika och två tomater",
-     "En sallad och en gurka",
-     "Kål och ärtor",
-     "Svamp och vitlök"
+     "Potatis och vitlök"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko väljer en röd paprika och två tomater. Erik tar salladen och gurkan.",
+    "correctIndex": 2,
+    "explanationSv": "Aiko väljer en röd paprika och två tomater.",
     "explanationJa": "アイコは{赤|あか}いパプリカ1つとトマト2つを{選|えら}びます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "usage",
-    "statementSv": "Aiko äter moroten rå. Det betyder att hon har kokat den först.",
+    "statementSv": "Mia äter moroten rå. Det betyder att hon har kokat den först.",
     "correct": false,
-    "explanationSv": "Rå betyder att maten inte är kokt eller stekt.",
-    "explanationJa": "rå は「ゆでたり{焼|や}いたりしていない」という{意味|いみ}です。"
+    "explanationSv": "Mia äter en morot rå.",
+    "explanationJa": "rå は「ゆでたり{焼|や}いたりしていない」という{意味|いみ}です。ミアはにんじんをそのまま{食|た}べます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Erik ”skalar” potatisen. Vad gör han?",
+    "focus": "detail",
+    "promptSv": "Vad tycker Aiko om vitlök?",
     "options": [
-     "Han tar bort det tunna skalet.",
-     "Han skär potatisen i två delar.",
-     "Han lägger potatisen i jorden.",
-     "Han köper mer potatis."
+     "Den är för stark.",
+     "Barnen ska äta den.",
+     "Maten blir inte god utan den.",
+     "Den är för dyr."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Att skala är att ta bort skalet.",
-    "explanationJa": "skala は{皮|かわ}をむくことです。"
+    "correctIndex": 2,
+    "explanationSv": "Utan vitlök blir maten inte god.",
+    "explanationJa": "にんにくがないと{料理|りょうり}がおいしくならない、とアイコは{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tror att man inte behöver en trädgård för att odla tomater.",
-    "correct": true,
-    "explanationSv": "Han säger att man kan odla tomater och sallad på balkongen.",
-    "explanationJa": "トマトやレタスはベランダでも{育|そだ}てられる、と{言|い}っています。"
+    "statementSv": "Leo vill gärna äta ärtorna.",
+    "correct": false,
+    "explanationSv": "– Måste jag äta dem? frågar han.",
+    "explanationJa": "レオは「{食|た}べなきゃだめ？」と{聞|き}いています。グリーンピースが{好|す}きではないようです。"
    }
   ]
  },
