@@ -1,0 +1,146 @@
+{
+ "id": "m.v4-087",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-03",
+ "titleSv": "Tåg & långresor, fortsättning 2 (utkast)",
+ "titleJa": "{乗|の}り{換|か}えと{接続|せつぞく}",
+ "descriptionSv": "Lär dig planera en tågresa med byten, förstå olika sorters tåg och klara dig när du missar en anslutning.",
+ "descriptionJa": "{乗|の}り{換|か}えのある{列車|れっしゃ}の{旅|たび}を{計画|けいかく}し、いろいろな{種類|しゅるい}の{列車|れっしゃ}の{違|ちが}いが{分|わ}かるようになります。{接続|せつぞく}に{乗|の}り{遅|おく}れたときにも{困|こま}らないようになります。",
+ "categoryId": "R01-A06-T05",
+ "tags": [
+  "resor",
+  "tåg"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 600.7087,
+ "words": [
+  {
+   "senseId": "s.delsträcka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.resplan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reseplanerare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nästa-avgång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avgående.1",
+   "active": true
+  },
+  {
+   "senseId": "s.säkerhetslinje.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tågtrafik.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tågvärd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.restaurangvagn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.väckning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Resan till Örebro",
+  "paragraphs": [
+   "Jonas ska hälsa på en vän i Örebro. Enligt reseplaneraren finns det inget direkttåg från hans stad. Han måste byta tåg en gång.",
+   "Resplanen ser ut så här: först ett regionaltåg till Hallsberg, sedan ett lokaltåg till Örebro. Bytestiden är bara åtta minuter.",
+   "Den första delsträckan går bra. Men efter en timme stannar tåget. Ett utrop säger: ”Tåget inväntar ett fjärrtåg från andra hållet.”",
+   "Nu är Jonas orolig att han ska missa anslutningen. Tåget gör uppehåll i två små städer till.",
+   "I Hallsberg springer Jonas till perrongen, men anslutningståget har redan gått. Nästa avgång är om fyrtio minuter.",
+   "Jonas köper en kaffe och väntar. – Nästa gång tar jag snabbtåget och åker buss sista biten, tänker han."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "cause",
+    "promptSv": "Varför måste Jonas byta tåg?",
+    "options": [
+     "Tåget är trasigt",
+     "Det finns inget direkttåg",
+     "Han vill köpa kaffe",
+     "Biljetten säger det"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det finns inget direkttåg från hans stad.",
+    "explanationJa": "{直通|ちょくつう}{列車|れっしゃ}がないからです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Hur lång är bytestiden?",
+    "options": [
+     "Fyrtio minuter",
+     "Åtta minuter",
+     "En timme",
+     "Tjugo minuter"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Bytestiden är bara åtta minuter.",
+    "explanationJa": "8{分|ぷん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Tåget stannar för att invänta ett annat tåg.",
+    "correct": true,
+    "explanationSv": "Tåget inväntar ett fjärrtåg från andra hållet.",
+    "explanationJa": "そうです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad händer i Hallsberg?",
+    "options": [
+     "Jonas hinner med tåget",
+     "Jonass vän möter honom",
+     "Jonas tar en buss",
+     "Anslutningståget har redan gått"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "… anslutningståget har redan gått.",
+    "explanationJa": "{接続|せつぞく}{列車|れっしゃ}はもう{出|で}ていました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Jonas kommer fram till Örebro senare än han tänkt.",
+    "correct": true,
+    "explanationSv": "Nästa avgång är om fyrtio minuter.",
+    "explanationJa": "{予定|よてい}より{遅|おそ}くなります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att resa med flera byten.",
+  "discussionPoints": [
+   "Har du missat en anslutning någon gång?",
+   "Vilken reseplanerare använder du?",
+   "Byter du hellre tåg eller tar en längre resa utan byten?",
+   "Hur lång bytestid vill du ha?"
+  ]
+ },
+ "standard": 2
+}

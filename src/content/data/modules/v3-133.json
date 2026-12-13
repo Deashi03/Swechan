@@ -1,0 +1,155 @@
+{
+ "standard": 2,
+ "id": "m.v3-133",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sjukdomar & diagnoser, fortsättning 1 (utkast)",
+ "titleJa": "{結果|けっか}の{知|し}らせと{経過観察|けいかかんさつ}",
+ "descriptionSv": "Lär dig förstå provsvar och besked från läkaren, och vad som händer efteråt med uppföljning, sjukskrivning och intyg.",
+ "descriptionJa": "{検査結果|けんさけっか}や{医者|いしゃ}からの{知|し}らせを{理解|りかい}し、そのあとの{経過観察|けいかかんさつ}、{病気休暇|びょうききゅうか}、{診断書|しんだんしょ}について{話|はな}せるようになります。",
+ "categoryId": "R02-A02-T03",
+ "tags": [
+  "hälsa",
+  "vård",
+  "vårdbesök"
+ ],
+ "level": "B1",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 800.6133,
+ "words": [
+  {
+   "senseId": "s.vårdkö.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjukskriva.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjukskrivning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.läkarintyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.feldiagnos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.covid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.smittspridning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hosta-i-armvecket.1",
+   "active": true
+  },
+  {
+   "senseId": "s.astmatiker.1",
+   "active": true
+  },
+  {
+   "senseId": "s.astmaanfall.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Beskedet",
+  "paragraphs": [
+   "En vecka efter undersökningen ringer läkaren till Leos pappa. – Nu har provsvaren kommit, säger hon.",
+   "– Blodtrycket är lite förhöjt, men de flesta värden ligger inom normalvärdena. EKG:t visade ingen avvikelse. Hjärtat ser bra ut. Pappa tycker att det är ett lugnande besked.",
+   "– Men röntgen visar en skada i knät, säger läkaren. Det är inte något oroande, men du behöver vila det. Jag sjukskriver dig i två veckor. Du får ett läkarintyg som du kan visa på jobbet.",
+   "– Vi gör en vårdplan: du tränar med fysioterapeuten, och sedan gör vi en uppföljning. Om en månad får du en tid för återbesök.",
+   "Pappas sjukskrivning blir längre än två veckor, men efter en månad ser läkaren en tydlig förbättring. – Allt ser bra ut, säger hon.",
+   "Leo var också hemma från skolan en dag när han var förkyld. Mamma frågar om han behöver ett sjukintyg. – Nej, säger läraren, det behövs inte för en dag."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilket värde är lite förhöjt?",
+    "options": [
+     "Blodtrycket",
+     "Blodsockret",
+     "Febern",
+     "Järnet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Blodtrycket är lite förhöjt …",
+    "explanationJa": "{血圧|けつあつ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vad visar röntgen?",
+    "options": [
+     "En skada i knät",
+     "Ingenting",
+     "En skada i hjärtat",
+     "En skada i armen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Men röntgen visar en skada i knät …",
+    "explanationJa": "{膝|ひざ}のけがです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Pappa är sjukskriven i en månad från början.",
+    "correct": false,
+    "explanationSv": "Jag sjukskriver dig i två veckor.",
+    "explanationJa": "{最初|さいしょ}は2{週間|しゅうかん}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad ingår i vårdplanen?",
+    "options": [
+     "En operation",
+     "Nya blodprov varje vecka",
+     "Medicin mot feber",
+     "Träning med fysioterapeuten och en uppföljning"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "… du tränar med fysioterapeuten, och sedan gör vi en uppföljning.",
+    "explanationJa": "{理学療法士|りがくりょうほうし}との{運動|うんどう}と{経過観察|けいかかんさつ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Pappas knä blir bättre.",
+    "correct": true,
+    "explanationSv": "… efter en månad ser läkaren en tydlig förbättring.",
+    "explanationJa": "はっきりと{改善|かいぜん}しました。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "En arbetsgivare kan kräva läkarintyg från den åttonde dagen i en sjukperiod. Under den första veckan räcker det med att sjukanmäla sig.",
+    "source": "Lagen (1991:1047) om sjuklön, 8 §; Försäkringskassan",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att få besked från vården.",
+  "discussionPoints": [
+   "Hur vill du helst få dina provsvar, i telefon eller i en app?",
+   "Vad är ett lugnande besked för dig?",
+   "Behöver man läkarintyg i Japan när man är sjuk från jobbet?",
+   "Varför är uppföljning viktig?"
+  ]
+ }
+}

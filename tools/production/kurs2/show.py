@@ -1,4 +1,4 @@
-"""Shows a ten-word module of Fortsättning or Vardag 2: python3 tools/production/kurs2/show.py <fo|v2> <n> [<n> …]
+"""Shows a ten-word module of Fortsättning, Fördjupning or Vardag 2–4: python3 tools/production/kurs2/show.py <fo|fd|v2|v3|v4> <n> [<n> …]
 
 The unit (subject, place, old title, where the words come from) and its ten words with everything the
 vocabulary check reads: definition, examples, explanation, usage note, frame and the other senses of the headword.
@@ -7,7 +7,7 @@ import glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import k2
 
-C = k2.Course({'fo': 'fortsattning', 'v2': 'vardag2'}[sys.argv[1]])
+C = k2.Course({v[0]: k for k, v in k2.COURSES.items()}[sys.argv[1]])
 entries = {}
 sense = {}
 for f in glob.glob(os.path.join(k2.D, 'dictionary', '*.json')):

@@ -1,0 +1,10147 @@
+{
+ "_comment": "Etapp 10: omskärningen av Vardag 4, frusen 2026-12-13 ur planens units2.json (plans/amnesspar/tva-system) med tools/production/kurs3/cut.py. units: tiomodulerna i vägens ordning (n) med sina tio ord. moduleId null = modulen får ett nytt ID när titeln är skriven. retired: gamla moduler vars ord nu lärs ut i tiomodulerna; deras ID blir en hänvisning (aliases, värdet är tiomodulens n, eller \"<kurs>:<n>\" eller ett modul-ID när orden lärs ut i en annan kurs). keptHolders: gamla moduler som står kvar eftersom de har ord som ingen annan modul lär ut. droppedPlanUnits: planens tiomoduler som utgick eftersom spåret inte hade ord nog (nästa tiomodul i planen tog dagen). refilled: ord som fyllde upp en tiomodul när ord redan lärdes ut i en tidigare kurs.",
+ "course": "vardag4",
+ "system": "vardag",
+ "units": [
+  {
+   "n": 1,
+   "area": "R07-A01",
+   "topic": "R07-A01-T03",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.webblasare-och-flikar",
+   "moduleId": "m.webblasare-och-flikar",
+   "workTitle": "Webbläsare och flikar",
+   "words": [
+    "s.surfa.2",
+    "s.flik.1",
+    "s.adressfält.1",
+    "s.ladda-om.1",
+    "s.bokmärke.1",
+    "s.inkognitoläge.1",
+    "s.skriva-ut.2",
+    "s.webbplats.1",
+    "s.webbadress.1",
+    "s.startsida.1"
+   ],
+   "sources": [
+    [
+     "m.webblasare-och-flikar",
+     7
+    ],
+    [
+     "m.webbplatser-och-webbadresser",
+     3
+    ],
+    [
+     "m.fotohantering",
+     1
+    ],
+    [
+     "m.reseguider-och-turistinformation",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "area": "R01-A04",
+   "topic": "R01-A04-T01",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a04-t01.1",
+   "moduleId": null,
+   "workTitle": "Tid & kalender, fortsättning 1",
+   "words": [
+    "s.mellanstor.1",
+    "s.någonstans.1",
+    "s.laga.1",
+    "s.slarva.1",
+    "s.hyreshöjning.1",
+    "s.sophämtning.1",
+    "s.i-andra-hand.1",
+    "s.finsko.1",
+    "s.klack.1",
+    "s.högklackad.1"
+   ],
+   "sources": [
+    [
+     "m.finskor-och-klackar",
+     3
+    ],
+    [
+     "m.jamfora-storlekar",
+     1
+    ],
+    [
+     "m.tappa-bort-saker",
+     1
+    ],
+    [
+     "m.hemmet-vardag",
+     1
+    ],
+    [
+     "m.veckostadning-och-rutiner",
+     1
+    ],
+    [
+     "m.sophamtning-och-atervinning",
+     1
+    ],
+    [
+     "m.boendeformer-i-sverige",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "area": "R08-A05",
+   "topic": "R08-A05-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.byteshandel",
+   "moduleId": "m.byteshandel",
+   "workTitle": "Byteshandel",
+   "words": [
+    "s.ropa-in.1",
+    "s.göra-en-bra-affär.1",
+    "s.söm.1",
+    "s.raksöm.1",
+    "s.sicksack.2",
+    "s.sömsmån.1",
+    "s.sprätta-upp.1",
+    "s.öva.1",
+    "s.läte.1",
+    "s.kvittra.1"
+   ],
+   "sources": [
+    [
+     "m.somnad",
+     5
+    ],
+    [
+     "m.byteshandel",
+     2
+    ],
+    [
+     "m.sommar-och-detaljer",
+     2
+    ],
+    [
+     "m.faglars-laten-och-beteenden",
+     2
+    ],
+    [
+     "m.andra-och-laga-plagg",
+     1
+    ],
+    [
+     "m.svenska-vokalljud",
+     1
+    ],
+    [
+     "m.kalligrafi",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "area": "R02-A02",
+   "topic": "R02-A02-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.stukning-och-fraktur",
+   "moduleId": null,
+   "workTitle": "Stukning och fraktur",
+   "words": [
+    "s.halkolycka.1",
+    "s.snedsteg.1",
+    "s.svullna.1",
+    "s.ispåse.1",
+    "s.elastisk-binda.1",
+    "s.högläge.1",
+    "s.lägga-upp-benet.1",
+    "s.belasta.1",
+    "s.stödja-på.1",
+    "s.bruten.1"
+   ],
+   "sources": [
+    [
+     "m.stukning-och-fraktur",
+     10
+    ],
+    [
+     "m.idrottsskador-och-sakerhet",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "area": "R01-A01",
+   "topic": "R01-A01-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.toalett-och-handfat",
+   "moduleId": "m.toalett-och-handfat",
+   "workTitle": "Toalett och handfat",
+   "words": [
+    "s.klacksko.1",
+    "s.kilklack.1",
+    "s.pumps.1",
+    "s.ballerinasko.1",
+    "s.lågsko.1",
+    "s.snörsko.1",
+    "s.lacksko.1",
+    "s.lammull.1",
+    "s.merinoull.1",
+    "s.kashmir.1"
+   ],
+   "sources": [
+    [
+     "m.finskor-och-klackar",
+     7
+    ],
+    [
+     "m.ull-och-silke",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "area": "R05-A04",
+   "topic": "R05-A04-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.vattna-och-godsla",
+   "moduleId": "m.vattna-och-godsla",
+   "workTitle": "Vattna och gödsla",
+   "words": [
+    "s.plantskola.1",
+    "s.blomlök.1",
+    "s.vattenkanna.1",
+    "s.vattenslang.1",
+    "s.övervattna.1",
+    "s.dräneringshål.1",
+    "s.gödsla.1",
+    "s.gödsel.1",
+    "s.sandjord.1",
+    "s.jordförbättring.1"
+   ],
+   "sources": [
+    [
+     "m.vattna-och-godsla",
+     6
+    ],
+    [
+     "m.sa-och-plantera",
+     2
+    ],
+    [
+     "m.jord-och-kompost",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "area": "R02-A01",
+   "topic": "R02-A01-T06",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a01-t06.4",
+   "moduleId": null,
+   "workTitle": "Rörelser & kroppsliga uttryck, fortsättning 4",
+   "words": [
+    "s.sprinta.1",
+    "s.halta.1",
+    "s.stappla.1",
+    "s.baklänges.1",
+    "s.hälsena.1",
+    "s.muskelfäste.1",
+    "s.senskida.1",
+    "s.seninflammation.1",
+    "s.överbelasta.1",
+    "s.tennisarmbåge.1"
+   ],
+   "sources": [
+    [
+     "m.senor-och-fasten",
+     6
+    ],
+    [
+     "m.ga-och-springa",
+     4
+    ],
+    [
+     "m.intervaller",
+     1
+    ],
+    [
+     "m.sma-barns-utveckling",
+     1
+    ],
+    [
+     "m.konstakning",
+     1
+    ],
+    [
+     "m.idrottsskador-och-sakerhet",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "area": "R01-A05",
+   "topic": "R01-A05-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.oppettider-och-kundservice",
+   "moduleId": "m.oppettider-och-kundservice",
+   "workTitle": "Öppettider och kundservice",
+   "words": [
+    "s.öppettid.1",
+    "s.på-vardagar.1",
+    "s.kvällsöppet.1",
+    "s.söndagsöppet.1",
+    "s.hålla-öppet.1",
+    "s.lunchstängt.1",
+    "s.stängningsdags.1",
+    "s.mellandagarna.1",
+    "s.inventering.1",
+    "s.postlåda.1"
+   ],
+   "sources": [
+    [
+     "m.oppettider-och-kundservice",
+     9
+    ],
+    [
+     "m.besoka-en-offentlig-byggnad",
+     2
+    ],
+    [
+     "m.brev-och-vykort",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "area": "R05-A06",
+   "topic": "R05-A06-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.geografiska-koordinatsystem",
+   "moduleId": "m.geografiska-koordinatsystem",
+   "workTitle": "Geografiska koordinatsystem",
+   "words": [
+    "s.longitud.1",
+    "s.vändkrets.1",
+    "s.breddgrad.1",
+    "s.längdgrad.1",
+    "s.sjömil.1",
+    "s.lantmätare.1",
+    "s.kraxa.1",
+    "s.hoa.1",
+    "s.kuttra.1",
+    "s.snattra.1"
+   ],
+   "sources": [
+    [
+     "m.geografiska-koordinatsystem",
+     4
+    ],
+    [
+     "m.faglars-laten-och-beteenden",
+     4
+    ],
+    [
+     "m.latitud-och-longitud",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "area": "R02-A05",
+   "topic": "R02-A05-T05",
+   "track": "samtal",
+   "kind": "ren",
+   "planId": "m.tolka-sociala-signaler",
+   "moduleId": null,
+   "workTitle": "Tolka sociala signaler",
+   "words": [
+    "s.monoton.1",
+    "s.frågande.1",
+    "s.darra-på-rösten.1",
+    "s.konstpaus.1",
+    "s.snäsa.1",
+    "s.sarkasm.1",
+    "s.hytta-med-näven.1",
+    "s.sluten.1",
+    "s.vända-ryggen-till.1",
+    "s.bister.1"
+   ],
+   "sources": [
+    [
+     "m.tonfall-och-betoning",
+     6
+    ],
+    [
+     "m.satsmelodi",
+     2
+    ],
+    [
+     "m.kroppshallning",
+     2
+    ],
+    [
+     "m.gester-i-olika-kulturer",
+     1
+    ],
+    [
+     "m.ansiktsuttryck",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "area": "R02-A03",
+   "topic": "R02-A03-T06",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.vanor-och-beteendeforandring",
+   "moduleId": null,
+   "workTitle": "Vanor och beteendeförändring",
+   "words": [
+    "s.nyårslöfte.1",
+    "s.bryta-sitt-löfte.1",
+    "s.beteende.1",
+    "s.beteendemönster.1",
+    "s.beteendeförändring.1",
+    "s.invand.1",
+    "s.vanemässig.1",
+    "s.vanebildande.1",
+    "s.utlösare.1",
+    "s.ta-små-steg.1"
+   ],
+   "sources": [
+    [
+     "m.vanor-och-beteendeforandring",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "area": "R01-A06",
+   "topic": "R01-A06-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a06-t06.2",
+   "moduleId": null,
+   "workTitle": "Flyg & hotell, fortsättning 2",
+   "words": [
+    "s.tömma-fickorna.1",
+    "s.larma.1",
+    "s.förbjudna-föremål.1",
+    "s.sista-utrop.1",
+    "s.lämna-rummet.1",
+    "s.lämna-nyckeln.1",
+    "s.hotellnota.1",
+    "s.betala-i-förväg.1",
+    "s.reservera-ett-belopp.1",
+    "s.handstickad.1"
+   ],
+   "sources": [
+    [
+     "m.in-och-utcheckning",
+     5
+    ],
+    [
+     "m.incheckning-och-sakerhetskontroll",
+     4
+    ],
+    [
+     "m.ull-och-silke",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "area": "R08-A06",
+   "topic": "R08-A06-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.artighetsnormer-pa-resa",
+   "moduleId": "m.artighetsnormer-pa-resa",
+   "workTitle": "Artighetsnormer på resa",
+   "words": [
+    "s.nödsituation.1",
+    "s.provisoriskt-pass.1",
+    "s.strandsatt.1",
+    "s.larmnummer.1",
+    "s.belevad.1",
+    "s.oskick.1",
+    "s.tacka.1",
+    "s.be-om-lov.1",
+    "s.dricksa.1",
+    "s.smörja-in.1"
+   ],
+   "sources": [
+    [
+     "m.artighetsnormer-pa-resa",
+     5
+    ],
+    [
+     "m.hantera-problem-utomlands",
+     4
+    ],
+    [
+     "m.sakerhet-pa-utflykt",
+     1
+    ],
+    [
+     "m.strander-och-bad",
+     1
+    ],
+    [
+     "m.hudvardsrutiner",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "area": "R07-A01",
+   "topic": "R07-A01-T02",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.installningar-och-behorighet",
+   "moduleId": "m.installningar-och-behorighet",
+   "workTitle": "Inställningar och behörighet",
+   "words": [
+    "s.platstjänst.1",
+    "s.nätaggregat.1",
+    "s.port.2",
+    "s.USB-kabel.1",
+    "s.dockningsstation.1",
+    "s.papperskorg.2",
+    "s.tömma.1",
+    "s.räntefri.1",
+    "s.amortering.1",
+    "s.amorteringskrav.1"
+   ],
+   "sources": [
+    [
+     "m.moderkort-och-portar",
+     4
+    ],
+    [
+     "m.mappar-och-filtyper",
+     2
+    ],
+    [
+     "m.lan-och-amortering",
+     2
+    ],
+    [
+     "m.installningar-och-behorighet",
+     1
+    ],
+    [
+     "m.ranta-och-inflation-i-vardagen",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "area": "R01-A03",
+   "topic": "R01-A03-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.lader-och-mocka",
+   "moduleId": "m.lader-och-mocka",
+   "workTitle": "Läder och mocka",
+   "words": [
+    "s.skinnjacka.1",
+    "s.mocka.1",
+    "s.nubuck.1",
+    "s.fårskinn.1",
+    "s.päls.1",
+    "s.pälsmössa.1",
+    "s.fuskpäls.1",
+    "s.konstläder.1",
+    "s.impregnera.1",
+    "s.ullig.1"
+   ],
+   "sources": [
+    [
+     "m.lader-och-mocka",
+     9
+    ],
+    [
+     "m.ull-och-silke",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "area": "R02-A01",
+   "topic": "R02-A01-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.blodcirkulationen",
+   "moduleId": "m.blodcirkulationen",
+   "workTitle": "Blodcirkulationen",
+   "words": [
+    "s.blodomlopp.1",
+    "s.blodtryck.1",
+    "s.högt-blodtryck.1",
+    "s.vilopuls.1",
+    "s.blodplätt.1",
+    "s.levra-sig.1",
+    "s.ge-blod.1",
+    "s.blodgivare.1",
+    "s.blodbrist.1",
+    "s.svimma.1"
+   ],
+   "sources": [
+    [
+     "m.blodcirkulationen",
+     10
+    ],
+    [
+     "m.pulstraning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "area": "R08-A03",
+   "topic": "R08-A03-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.abstrakt-maleri",
+   "moduleId": "m.abstrakt-maleri",
+   "workTitle": "Abstrakt måleri",
+   "words": [
+    "s.föreställande.1",
+    "s.abstrakt.2",
+    "s.kludd.1",
+    "s.utan-titel.1",
+    "s.pionjär.1",
+    "s.före-sin-tid.1",
+    "s.konstriktning.1",
+    "s.provocerande.1",
+    "s.experimentera.1",
+    "s.lysa-upp.1"
+   ],
+   "sources": [
+    [
+     "m.abstrakt-maleri",
+     9
+    ],
+    [
+     "m.designhistoria",
+     1
+    ],
+    [
+     "m.ljus-och-skugga",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "area": "R01-A01",
+   "topic": "R01-A01-T02",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.bord-och-stolar",
+   "moduleId": null,
+   "workTitle": "Bord och stolar",
+   "words": [
+    "s.silke.1",
+    "s.silkesmask.1",
+    "s.kokong.1",
+    "s.lyxig.1",
+    "s.gå-in.1",
+    "s.slitstark.1",
+    "s.noppa-sig.1",
+    "s.skavank.1",
+    "s.tillverkning.1",
+    "s.klädköp.1"
+   ],
+   "sources": [
+    [
+     "m.att-kanna-igen-kvalitet",
+     5
+    ],
+    [
+     "m.ull-och-silke",
+     4
+    ],
+    [
+     "m.metamorfos-och-livscykler",
+     1
+    ],
+    [
+     "m.vardagsskor-och-kangor",
+     1
+    ],
+    [
+     "m.industridesign",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "area": "R08-A02",
+   "topic": "R08-A02-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.regi-och-repetition",
+   "moduleId": "m.regi-och-repetition",
+   "workTitle": "Regi och repetition",
+   "words": [
+    "s.teatergrupp.1",
+    "s.sätta-upp.2",
+    "s.regi.1",
+    "s.repetitionssal.1",
+    "s.genomläsning.2",
+    "s.studera-in.1",
+    "s.stryka.3",
+    "s.improvisation.1",
+    "s.timing.1",
+    "s.dra-igenom.1"
+   ],
+   "sources": [
+    [
+     "m.regi-och-repetition",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "area": "R02-A02",
+   "topic": "R02-A02-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.medvetsloshet",
+   "moduleId": null,
+   "workTitle": "Medvetslöshet",
+   "words": [
+    "s.svimning.1",
+    "s.vid-medvetande.1",
+    "s.medvetslöshet.1",
+    "s.vakna-till.1",
+    "s.ruska.1",
+    "s.känna-efter.1",
+    "s.andas-normalt.1",
+    "s.lyfta-hakan.1",
+    "s.fria-luftvägar.1",
+    "s.stabilt-sidoläge.1"
+   ],
+   "sources": [
+    [
+     "m.medvetsloshet",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "area": "R01-A03",
+   "topic": "R01-A03-T05",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a03-t05.1",
+   "moduleId": null,
+   "workTitle": "Tvätt & klädvård, fortsättning 1",
+   "words": [
+    "s.plantorka.1",
+    "s.hängtorka.1",
+    "s.tål-ej.1",
+    "s.klippa-av.1",
+    "s.fästa.1",
+    "s.handsöm.1",
+    "s.vända-ut-och-in.1",
+    "s.tvättpåse.1",
+    "s.misslyckad.1",
+    "s.vattenspray.1"
+   ],
+   "sources": [
+    [
+     "m.tvattsymboler-och-tvattrad",
+     3
+    ],
+    [
+     "m.laga-knappar-och-sommar",
+     3
+    ],
+    [
+     "m.sortera-efter-farg-och-material",
+     3
+    ],
+    [
+     "m.torka-och-stryka",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "area": "R08-A05",
+   "topic": "R08-A05-T04",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.antikviteter",
+   "moduleId": "m.antikviteter",
+   "workTitle": "Antikviteter",
+   "words": [
+    "s.gala.1",
+    "s.hacka.3",
+    "s.varningsläte.1",
+    "s.flaxa.1",
+    "s.späck.1",
+    "s.isbjörn.1",
+    "s.bifångst.1",
+    "s.koltrast.1",
+    "s.skata.1",
+    "s.kråka.1"
+   ],
+   "sources": [
+    [
+     "m.faglars-laten-och-beteenden",
+     4
+    ],
+    [
+     "m.havslevande-daggdjur",
+     3
+    ],
+    [
+     "m.smafaglar-i-sverige",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "area": "R02-A06",
+   "topic": "R02-A06-T06",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.hantera-stressiga-perioder",
+   "moduleId": "m.hantera-stressiga-perioder",
+   "workTitle": "Hantera stressiga perioder",
+   "words": [
+    "s.hektisk.1",
+    "s.ha-fullt-upp.1",
+    "s.slita-hårt.1",
+    "s.småbarnsår.1",
+    "s.påfrestning.1",
+    "s.prioritera-bort.1",
+    "s.en-sak-i-taget.1",
+    "s.hålla-huvudet-kallt.1",
+    "s.förtrolig.1",
+    "s.diskret.2"
+   ],
+   "sources": [
+    [
+     "m.hantera-stressiga-perioder",
+     8
+    ],
+    [
+     "m.integritet-och-privatliv",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "area": "R01-A01",
+   "topic": "R01-A01-T04",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a01-t04.2",
+   "moduleId": null,
+   "workTitle": "Badrum & hygienutrymmen, fortsättning 2",
+   "words": [
+    "s.potta.1",
+    "s.torkpapper.1",
+    "s.torka-ut.1",
+    "s.rensa.1",
+    "s.handdukstork.1",
+    "s.handdukskrok.1",
+    "s.torka-sig.1",
+    "s.suga-upp.1",
+    "s.nytvättad.1",
+    "s.torktumlare.1"
+   ],
+   "sources": [
+    [
+     "m.handdukar-och-badrumstextil",
+     5
+    ],
+    [
+     "m.toalett-och-handfat",
+     2
+    ],
+    [
+     "m.sma-barns-utveckling",
+     1
+    ],
+    [
+     "m.badrumsproblem-och-reparation",
+     1
+    ],
+    [
+     "m.avlopp-och-vattenkranar",
+     1
+    ],
+    [
+     "m.tvattstuga-och-tvattmaskiner",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "area": "R08-A02",
+   "topic": "R08-A02-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.gitarr-och-bas",
+   "moduleId": "m.gitarr-och-bas",
+   "workTitle": "Gitarr och bas",
+   "words": [
+    "s.gitarr.1",
+    "s.gitarrist.1",
+    "s.akustisk.1",
+    "s.elgitarr.1",
+    "s.elbas.1",
+    "s.basist.1",
+    "s.greppbräda.1",
+    "s.stämskruv.1",
+    "s.stämapparat.1",
+    "s.plektrum.1"
+   ],
+   "sources": [
+    [
+     "m.gitarr-och-bas",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "area": "R02-A02",
+   "topic": "R02-A02-T01",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a02-t01.2",
+   "moduleId": null,
+   "workTitle": "Symtom & besvär, fortsättning 2",
+   "words": [
+    "s.bota.1",
+    "s.lindra.1",
+    "s.kronisk.1",
+    "s.livslång.1",
+    "s.botemedel.1",
+    "s.obotlig.1",
+    "s.leva-med.1",
+    "s.skov.1",
+    "s.MS.1",
+    "s.KOL.1"
+   ],
+   "sources": [
+    [
+     "m.kroniska-sjukdomar",
+     10
+    ],
+    [
+     "m.medicinalvaxter-och-kryddorter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "area": "R02-A05",
+   "topic": "R02-A05-T05",
+   "track": "samtal",
+   "kind": "ren",
+   "planId": "m.blick-och-ogonkontakt",
+   "moduleId": "m.blick-och-ogonkontakt",
+   "workTitle": "Blick och ögonkontakt",
+   "words": [
+    "s.road.1",
+    "s.förnärmad.1",
+    "s.påklistrad.1",
+    "s.stå-skrivet-i-ansiktet.1",
+    "s.avvisande.1",
+    "s.inbjudande.1",
+    "s.taktlös.1",
+    "s.spela-upp.1",
+    "s.pratbubbla.1",
+    "s.missat-samtal.1"
+   ],
+   "sources": [
+    [
+     "m.ansiktsuttryck",
+     4
+    ],
+    [
+     "m.tolka-sociala-signaler",
+     3
+    ],
+    [
+     "m.rostmeddelanden",
+     1
+    ],
+    [
+     "m.illustration",
+     1
+    ],
+    [
+     "m.telefonsamtal",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 28,
+   "area": "R01-A01",
+   "topic": "R01-A01-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.handdukar-och-badrumstextil",
+   "moduleId": "m.handdukar-och-badrumstextil",
+   "workTitle": "Handdukar och badrumstextil",
+   "words": [
+    "s.badhandduk.1",
+    "s.badlakan.1",
+    "s.tvättlapp.1",
+    "s.frotté.1",
+    "s.badrock.1",
+    "s.morgonrock.1",
+    "s.badrumsmatta.1",
+    "s.halkmatta.1",
+    "s.secondhand.1",
+    "s.vintage.1"
+   ],
+   "sources": [
+    [
+     "m.handdukar-och-badrumstextil",
+     8
+    ],
+    [
+     "m.att-kanna-igen-kvalitet",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 29,
+   "area": "R08-A02",
+   "topic": "R08-A02-T02",
+   "track": "fritid",
+   "kind": "ny",
+   "planId": "n.r08-a02-t02.1",
+   "moduleId": null,
+   "workTitle": "Musikinstrument, fortsättning 1",
+   "words": [
+    "s.transponera.2",
+    "s.nyckelharpa.1",
+    "s.stråkkvartett.1",
+    "s.saxofon.1",
+    "s.blåsa.2",
+    "s.säckpipa.1",
+    "s.panflöjt.1",
+    "s.slå-an.1",
+    "s.kapodaster.1",
+    "s.ukulele.1"
+   ],
+   "sources": [
+    [
+     "m.trablasinstrument",
+     4
+    ],
+    [
+     "m.gitarr-och-bas",
+     3
+    ],
+    [
+     "m.strakinstrument",
+     2
+    ],
+    [
+     "m.tonhojd-och-tonart",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 30,
+   "area": "R02-A03",
+   "topic": "R02-A03-T04",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a03-t04.1",
+   "moduleId": null,
+   "workTitle": "Personlighet & temperament, fortsättning 1",
+   "words": [
+    "s.spänd.1",
+    "s.ömma.1",
+    "s.töja.1",
+    "s.stretching.1",
+    "s.rörelseförmåga.1",
+    "s.rörelseomfång.1",
+    "s.vridning.1",
+    "s.ytterläge.1",
+    "s.vig.1",
+    "s.spänstig.1"
+   ],
+   "sources": [
+    [
+     "m.rorelser-och-rorelseomfang",
+     6
+    ],
+    [
+     "m.senor-och-fasten",
+     4
+    ],
+    [
+     "m.rorlighet-och-stretching",
+     4
+    ],
+    [
+     "m.klassisk-balett",
+     1
+    ],
+    [
+     "m.lopningens-teknik",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 31,
+   "area": "R03-A05",
+   "topic": "R03-A05-T03",
+   "track": "samhalle",
+   "kind": "ren",
+   "planId": "m.raddningstjanst",
+   "moduleId": "m.raddningstjanst",
+   "workTitle": "Räddningstjänst",
+   "words": [
+    "s.räddningsinsats.1",
+    "s.rökdykare.1",
+    "s.utrymningsväg.1",
+    "s.nödutgång.1",
+    "s.brandövning.1",
+    "s.eldningsförbud.1",
+    "s.VMA.1",
+    "s.Hesa-Fredrik.1",
+    "s.krisberedskap.1",
+    "s.medborgarservice.1"
+   ],
+   "sources": [
+    [
+     "m.raddningstjanst",
+     9
+    ],
+    [
+     "m.besoka-en-offentlig-byggnad",
+     1
+    ],
+    [
+     "m.ombord-pa-flyget",
+     1
+    ],
+    [
+     "m.eldning-och-matlagning-ute",
+     1
+    ],
+    [
+     "m.medborgarservice",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 32,
+   "area": "R01-A03",
+   "topic": "R01-A03-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.frisyrer-och-hartyper",
+   "moduleId": "m.frisyrer-och-hartyper",
+   "workTitle": "Frisyrer och hårtyper",
+   "words": [
+    "s.frisyr.1",
+    "s.hårtyp.1",
+    "s.lockig.1",
+    "s.vågig.1",
+    "s.tovig.1",
+    "s.hästsvans.1",
+    "s.fläta.1",
+    "s.hårknut.1",
+    "s.lugg.1",
+    "s.bena.1"
+   ],
+   "sources": [
+    [
+     "m.frisyrer-och-hartyper",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 33,
+   "area": "R05-A04",
+   "topic": "R05-A04-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.skogens-tradslag",
+   "moduleId": "m.skogens-tradslag",
+   "workTitle": "Skogens trädslag",
+   "words": [
+    "s.snöbär.1",
+    "s.buxbom.1",
+    "s.giftsvamp.1",
+    "s.flugsvamp.1",
+    "s.lömsk-flugsvamp.1",
+    "s.toppig-giftspindling.1",
+    "s.stenmurkla.1",
+    "s.svampförgiftning.1",
+    "s.fördröjd.1",
+    "s.förväxlingsrisk.1"
+   ],
+   "sources": [
+    [
+     "m.giftsvampar",
+     8
+    ],
+    [
+     "m.prydnadsbuskar",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "area": "R02-A04",
+   "topic": "R02-A04-T02",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a04-t02.2",
+   "moduleId": null,
+   "workTitle": "Vänskap, fortsättning 2",
+   "words": [
+    "s.tackkort.1",
+    "s.känna-med.1",
+    "s.koordination.1",
+    "s.reaktionsförmåga.1",
+    "s.motorik.1",
+    "s.skenben.1",
+    "s.benmärg.1",
+    "s.benskörhet.1",
+    "s.stretcha.1",
+    "s.återhämtning.1"
+   ],
+   "sources": [
+    [
+     "m.rorelser-och-rorelseomfang",
+     3
+    ],
+    [
+     "m.ben-och-skelettdelar",
+     3
+    ],
+    [
+     "m.senor-och-fasten",
+     2
+    ],
+    [
+     "m.visa-uppskattning",
+     1
+    ],
+    [
+     "m.ge-rad-och-stod",
+     1
+    ],
+    [
+     "m.kroppens-aldrande",
+     1
+    ],
+    [
+     "m.rorlighet-och-stretching",
+     1
+    ],
+    [
+     "m.intervaller",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "area": "R01-A05",
+   "topic": "R01-A05-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.kemtvatt-och-skradderi",
+   "moduleId": "m.kemtvatt-och-skradderi",
+   "workTitle": "Kemtvätt och skrädderi",
+   "words": [
+    "s.tvätteri.1",
+    "s.skjorttvätt.1",
+    "s.fläckbehandling.1",
+    "s.inlämningslapp.1",
+    "s.skrädderi.1",
+    "s.skräddare.1",
+    "s.ändringssömnad.1",
+    "s.korta.1",
+    "s.sy-in.1",
+    "s.sy-om.1"
+   ],
+   "sources": [
+    [
+     "m.kemtvatt-och-skradderi",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 36,
+   "area": "R08-A02",
+   "topic": "R08-A02-T03",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.folkmusik",
+   "moduleId": "m.folkmusik",
+   "workTitle": "Folkmusik",
+   "words": [
+    "s.folkmusik.1",
+    "s.spelmanslag.1",
+    "s.polska.1",
+    "s.folkvisa.1",
+    "s.tralla.1",
+    "s.spela-på-gehör.1",
+    "s.folkdans.1",
+    "s.midsommarstång.1",
+    "s.fäbod.1",
+    "s.kulning.1"
+   ],
+   "sources": [
+    [
+     "m.folkmusik",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 37,
+   "area": "R02-A06",
+   "topic": "R02-A06-T04",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.utvardera-framsteg",
+   "moduleId": "m.utvardera-framsteg",
+   "workTitle": "Utvärdera framsteg",
+   "words": [
+    "s.loggbok.1",
+    "s.ta-ett-steg-framåt.1",
+    "s.på-rätt-väg.1",
+    "s.stå-och-stampa.1",
+    "s.tillbakagång.1",
+    "s.blicka-tillbaka.1",
+    "s.medelålder.1",
+    "s.medelålders.1",
+    "s.mitt-i-livet.1",
+    "s.fyrtioårskris.1"
+   ],
+   "sources": [
+    [
+     "m.utvardera-framsteg",
+     6
+    ],
+    [
+     "m.forandringar-i-medelaldern",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 38,
+   "area": "R01-A01",
+   "topic": "R01-A01-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.bostadsannonser-och-visningar",
+   "moduleId": null,
+   "workTitle": "Bostadsannonser och visningar",
+   "words": [
+    "s.mäklare.1",
+    "s.visning.1",
+    "s.objekt.1",
+    "s.spekulant.1",
+    "s.bud.1",
+    "s.utgångspris.1",
+    "s.buda.1",
+    "s.budgivning.1",
+    "s.slutpris.1",
+    "s.pulsvärmare.1"
+   ],
+   "sources": [
+    [
+     "m.bostadsannonser-och-visningar",
+     9
+    ],
+    [
+     "m.byteshandel",
+     2
+    ],
+    [
+     "m.halsdukar-och-handskar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 39,
+   "area": "R08-A03",
+   "topic": "R08-A03-T03",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.hantverkstekniker",
+   "moduleId": "m.hantverkstekniker",
+   "workTitle": "Hantverkstekniker",
+   "words": [
+    "s.gesällprov.1",
+    "s.konsthantverk.1",
+    "s.hemslöjd.1",
+    "s.slöjda.1",
+    "s.fernissa.1",
+    "s.posera.1",
+    "s.stilleben.1",
+    "s.tavelkrok.1",
+    "s.glasbruk.1",
+    "s.platt-tak.1"
+   ],
+   "sources": [
+    [
+     "m.hantverkstekniker",
+     4
+    ],
+    [
+     "m.blyerts-och-kol",
+     2
+    ],
+    [
+     "m.akryl-och-oljefarg",
+     1
+    ],
+    [
+     "m.penslar-och-dukar",
+     1
+    ],
+    [
+     "m.keramik-och-glas",
+     1
+    ],
+    [
+     "m.fasader-och-detaljer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 40,
+   "area": "R02-A02",
+   "topic": "R02-A02-T06",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.somnvanor",
+   "moduleId": null,
+   "workTitle": "Sömnvanor",
+   "words": [
+    "s.insomningsproblem.1",
+    "s.nattsömn.1",
+    "s.sömnvana.1",
+    "s.sömnbehov.1",
+    "s.sömndagbok.1",
+    "s.sömnstörning.1",
+    "s.sömnhygien.1",
+    "s.sömnrutin.1",
+    "s.läggtid.1",
+    "s.andnöd.1"
+   ],
+   "sources": [
+    [
+     "m.somnvanor",
+     9
+    ],
+    [
+     "m.allergier-och-astma",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 41,
+   "area": "R01-A02",
+   "topic": "R01-A02-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.svenska-husmansratter",
+   "moduleId": "m.svenska-husmansratter",
+   "workTitle": "Svenska husmansrätter",
+   "words": [
+    "s.borttappad.1",
+    "s.obekväm.1",
+    "s.storlekstabell.1",
+    "s.midjemått.1",
+    "s.höftmått.1",
+    "s.bröstmått.1",
+    "s.innerbenslängd.1",
+    "s.barnstorlek.1",
+    "s.damstorlek.1",
+    "s.herrstorlek.1"
+   ],
+   "sources": [
+    [
+     "m.kladstorlekar-och-matt",
+     8
+    ],
+    [
+     "m.halsdukar-och-handskar",
+     1
+    ],
+    [
+     "m.finskor-och-klackar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 42,
+   "area": "R08-A05",
+   "topic": "R08-A05-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.kursverksamhet",
+   "moduleId": "m.kursverksamhet",
+   "workTitle": "Kursverksamhet",
+   "words": [
+    "s.föranmälan.1",
+    "s.drop-in.1",
+    "s.kurs.1",
+    "s.kursverksamhet.1",
+    "s.cirkelledare.1",
+    "s.fortsättningskurs.1",
+    "s.kursstart.1",
+    "s.kurstillfälle.1",
+    "s.anmäla-sig.1",
+    "s.anmälan.1"
+   ],
+   "sources": [
+    [
+     "m.kursverksamhet",
+     8
+    ],
+    [
+     "m.workshops",
+     2
+    ],
+    [
+     "m.besoka-frisoren",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "area": "R03-A03",
+   "topic": "R03-A03-T01",
+   "track": "samhalle",
+   "kind": "ny",
+   "planId": "n.r03-a03-t01.1",
+   "moduleId": null,
+   "workTitle": "Privatekonomi, fortsättning 1",
+   "words": [
+    "s.levnadskostnad.1",
+    "s.gå-minus.1",
+    "s.gå-plus.1",
+    "s.försörjningsstöd.1",
+    "s.leva-över-sina-tillgångar.1",
+    "s.ekonomisk-trygghet.1",
+    "s.hålla-budgeten.1",
+    "s.engångsutgift.1",
+    "s.räntesänkning.1",
+    "s.betala-av.1"
+   ],
+   "sources": [
+    [
+     "m.inkomster-och-utgifter",
+     4
+    ],
+    [
+     "m.ekonomiska-prioriteringar",
+     2
+    ],
+    [
+     "m.budget-och-sparande",
+     2
+    ],
+    [
+     "m.resebudget",
+     1
+    ],
+    [
+     "m.ranta-och-inflation-i-vardagen",
+     1
+    ],
+    [
+     "m.lan-och-amortering",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 44,
+   "area": "R01-A06",
+   "topic": "R01-A06-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.in-och-utcheckning",
+   "moduleId": "m.in-och-utcheckning",
+   "workTitle": "In- och utcheckning",
+   "words": [
+    "s.hotellgäst.1",
+    "s.ankomstdag.1",
+    "s.avresedag.1",
+    "s.per-natt.1",
+    "s.ingår-i-priset.1",
+    "s.frukostbuffé.1",
+    "s.tidig-incheckning.1",
+    "s.checka-ut.1",
+    "s.utcheckning.1",
+    "s.sen-utcheckning.1"
+   ],
+   "sources": [
+    [
+     "m.in-och-utcheckning",
+     10
+    ],
+    [
+     "m.jamfora-boenden",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 45,
+   "area": "R02-A02",
+   "topic": "R02-A02-T02",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.undersokning-och-provtagning",
+   "moduleId": "m.undersokning-och-provtagning",
+   "workTitle": "Undersökning och provtagning",
+   "words": [
+    "s.blodprov.1",
+    "s.ta-blodprov.1",
+    "s.EKG.1",
+    "s.svartna-för-ögonen.1",
+    "s.pipande-andning.1",
+    "s.epileptiskt-anfall.1",
+    "s.Alzheimers-sjukdom.1",
+    "s.domning.1",
+    "s.talsvårighet.1",
+    "s.förlamning.1"
+   ],
+   "sources": [
+    [
+     "m.undersokning-och-provtagning",
+     3
+    ],
+    [
+     "m.hjart-karlsjukdomar",
+     3
+    ],
+    [
+     "m.kroniska-sjukdomar",
+     2
+    ],
+    [
+     "m.huvudvark-och-yrsel",
+     1
+    ],
+    [
+     "m.allergier-och-astma",
+     1
+    ],
+    [
+     "m.minnesforandringar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 46,
+   "area": "R08-A03",
+   "topic": "R08-A03-T03",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.stenhuggeri",
+   "moduleId": "m.stenhuggeri",
+   "workTitle": "Stenhuggeri",
+   "words": [
+    "s.i-naturlig-storlek.1",
+    "s.spinnrock.1",
+    "s.tova.1",
+    "s.lapptäcke.1",
+    "s.stenhuggeri.1",
+    "s.hugga.2",
+    "s.klubba.1",
+    "s.mejsel.1",
+    "s.inskription.1",
+    "s.smide.1"
+   ],
+   "sources": [
+    [
+     "m.stenhuggeri",
+     5
+    ],
+    [
+     "m.textilt-hantverk",
+     3
+    ],
+    [
+     "m.skulptera-i-lera",
+     1
+    ],
+    [
+     "m.somnad",
+     1
+    ],
+    [
+     "m.metallskulptur",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 47,
+   "area": "R02-A05",
+   "topic": "R02-A05-T03",
+   "track": "samtal",
+   "kind": "ny",
+   "planId": "n.r02-a05-t03.1",
+   "moduleId": null,
+   "workTitle": "Artighet & sociala normer, fortsättning 1",
+   "words": [
+    "s.prata-i-munnen-på-varandra.1",
+    "s.missförstånd.1",
+    "s.lång-vokal.1",
+    "s.kort-vokal.1",
+    "s.vokallängd.1",
+    "s.minimalt-par.1",
+    "s.förväxla.1",
+    "s.dubbelteckning.1",
+    "s.konsonant.1",
+    "s.tungvrickare.1"
+   ],
+   "sources": [
+    [
+     "m.langa-och-korta-ljud",
+     7
+    ],
+    [
+     "m.svenska-konsonantljud",
+     2
+    ],
+    [
+     "m.videosamtal",
+     1
+    ],
+    [
+     "m.sociala-missforstand",
+     1
+    ],
+    [
+     "m.missforstand-i-text",
+     1
+    ],
+    [
+     "m.giftsvampar",
+     1
+    ],
+    [
+     "m.salamandrar",
+     1
+    ],
+    [
+     "m.ordaccenter",
+     1
+    ],
+    [
+     "m.giftiga-vaxter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 48,
+   "area": "R01-A06",
+   "topic": "R01-A06-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.tagstationer-och-perronger",
+   "moduleId": "m.tagstationer-och-perronger",
+   "workTitle": "Tågstationer och perronger",
+   "words": [
+    "s.järnvägsstation.1",
+    "s.centralstation.1",
+    "s.resecentrum.1",
+    "s.stationsbyggnad.1",
+    "s.väntsal.1",
+    "s.plattform.1",
+    "s.spår.2",
+    "s.spårändring.1",
+    "s.spårspring.1",
+    "s.ankommande.1"
+   ],
+   "sources": [
+    [
+     "m.tagstationer-och-perronger",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 49,
+   "area": "R08-A02",
+   "topic": "R08-A02-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.dansens-rorelseord",
+   "moduleId": "m.dansens-rorelseord",
+   "workTitle": "Dansens rörelseord",
+   "words": [
+    "s.landa.2",
+    "s.svänga.3",
+    "s.svepa.2",
+    "s.falla.1",
+    "s.överspela.1",
+    "s.derniär.1",
+    "s.genrep.1",
+    "s.inspicient.1",
+    "s.tango.1",
+    "s.bugg.2"
+   ],
+   "sources": [
+    [
+     "m.dansens-rorelseord",
+     4
+    ],
+    [
+     "m.regi-och-repetition",
+     2
+    ],
+    [
+     "m.sallskapsdans",
+     2
+    ],
+    [
+     "m.lopningens-teknik",
+     1
+    ],
+    [
+     "m.konstakning",
+     1
+    ],
+    [
+     "m.klattring",
+     1
+    ],
+    [
+     "m.roller-och-rolltolkning",
+     1
+    ],
+    [
+     "m.premiar-och-forestallning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 50,
+   "area": "R02-A02",
+   "topic": "R02-A02-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.skillnaden-mellan-symtom-och-diagnos",
+   "moduleId": null,
+   "workTitle": "Skillnaden mellan symtom och diagnos",
+   "words": [
+    "s.ställa-diagnos.1",
+    "s.diagnostisera.1",
+    "s.misstänka.1",
+    "s.misstanke.1",
+    "s.utredning.1",
+    "s.fastställa.1",
+    "s.bakomliggande.1",
+    "s.syndrom.1",
+    "s.sjukdomsbild.1",
+    "s.symtomfri.1"
+   ],
+   "sources": [
+    [
+     "m.skillnaden-mellan-symtom-och-diagnos",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 51,
+   "area": "R01-A04",
+   "topic": "R01-A04-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.komma-ihag-och-glomma",
+   "moduleId": "m.komma-ihag-och-glomma",
+   "workTitle": "Komma ihåg och glömma",
+   "words": [
+    "s.ha-för-sig.1",
+    "s.minnas-fel.1",
+    "s.ligga-på-tungan.1",
+    "s.minneslapp.1",
+    "s.glömsk.1",
+    "s.glömska.1",
+    "s.minnesgod.1",
+    "s.unisex.1",
+    "s.skostorlek.1",
+    "s.fåll.1"
+   ],
+   "sources": [
+    [
+     "m.komma-ihag-och-glomma",
+     7
+    ],
+    [
+     "m.kladstorlekar-och-matt",
+     2
+    ],
+    [
+     "m.minnesforandringar",
+     1
+    ],
+    [
+     "m.sommar-och-detaljer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 52,
+   "area": "R08-A03",
+   "topic": "R08-A03-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.landskapsmaleri",
+   "moduleId": "m.landskapsmaleri",
+   "workTitle": "Landskapsmåleri",
+   "words": [
+    "s.landskap.3",
+    "s.friluftsmåleri.1",
+    "s.fältstaffli.1",
+    "s.utsikt.1",
+    "s.ödslig.1",
+    "s.skifta.1",
+    "s.spegling.1",
+    "s.idyllisk.1",
+    "s.stämningsfull.1",
+    "s.grodperspektiv.1"
+   ],
+   "sources": [
+    [
+     "m.landskapsmaleri",
+     9
+    ],
+    [
+     "m.fjallvandring",
+     1
+    ],
+    [
+     "m.perspektiv",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 53,
+   "area": "R02-A02",
+   "topic": "R02-A02-T06",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.halsoundersokningar",
+   "moduleId": "m.halsoundersokningar",
+   "workTitle": "Hälsoundersökningar",
+   "words": [
+    "s.hälsoundersökning.1",
+    "s.hälsokontroll.1",
+    "s.väga-sig.1",
+    "s.blodvärde.1",
+    "s.blodtrycksmätning.1",
+    "s.screening.1",
+    "s.mammografi.1",
+    "s.cellprov.1",
+    "s.hörseltest.1",
+    "s.rutinkontroll.1"
+   ],
+   "sources": [
+    [
+     "m.halsoundersokningar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 54,
+   "area": "R01-A06",
+   "topic": "R01-A06-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.biljettyper-och-platser",
+   "moduleId": "m.biljettyper-och-platser",
+   "workTitle": "Biljettyper och platser",
+   "words": [
+    "s.tågbiljett.1",
+    "s.platsbiljett.1",
+    "s.första-klass.1",
+    "s.andra-klass.1",
+    "s.fönsterplats.1",
+    "s.gångplats.1",
+    "s.vagnsnummer.1",
+    "s.platsnummer.1",
+    "s.tyst-avdelning.1",
+    "s.familjeavdelning.1"
+   ],
+   "sources": [
+    [
+     "m.biljettyper-och-platser",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 55,
+   "area": "R08-A02",
+   "topic": "R08-A02-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.repetition-och-soundcheck",
+   "moduleId": "m.repetition-och-soundcheck",
+   "workTitle": "Repetition och soundcheck",
+   "words": [
+    "s.repetition.2",
+    "s.repetera.2",
+    "s.replokal.1",
+    "s.spela-igenom.1",
+    "s.rigga.1",
+    "s.soundcheck.1",
+    "s.medhörning.1",
+    "s.låtlista.1",
+    "s.hitlåt.1",
+    "s.orkesterdike.1"
+   ],
+   "sources": [
+    [
+     "m.repetition-och-soundcheck",
+     8
+    ],
+    [
+     "m.musikproduktion",
+     1
+    ],
+    [
+     "m.dirigent-och-orkester",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 56,
+   "area": "R02-A01",
+   "topic": "R02-A01-T02",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.leder-och-ledband",
+   "moduleId": "m.leder-och-ledband",
+   "workTitle": "Leder och ledband",
+   "words": [
+    "s.ledband.1",
+    "s.instabil.1",
+    "s.svullen.1",
+    "s.brosk.1",
+    "s.menisk.1",
+    "s.korsband.1",
+    "s.ledvätska.1",
+    "s.ledkapsel.1",
+    "s.gångjärnsled.1",
+    "s.kulled.1"
+   ],
+   "sources": [
+    [
+     "m.leder-och-ledband",
+     10
+    ],
+    [
+     "m.idrottsskador-och-sakerhet",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 57,
+   "area": "R01-A02",
+   "topic": "R01-A02-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.specialkost-och-allergener",
+   "moduleId": "m.specialkost-och-allergener",
+   "workTitle": "Specialkost och allergener",
+   "words": [
+    "s.foder.1",
+    "s.fodrad.1",
+    "s.ficklock.1",
+    "s.axelvadd.1",
+    "s.knapphål.1",
+    "s.tryckknapp.1",
+    "s.kardborreband.1",
+    "s.resår.1",
+    "s.dragsko.1",
+    "s.paljett.1"
+   ],
+   "sources": [
+    [
+     "m.sommar-och-detaljer",
+     9
+    ],
+    [
+     "m.monster-och-texturer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 58,
+   "area": "R05-A03",
+   "topic": "R05-A03-T03",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.hajar-och-rockor",
+   "moduleId": null,
+   "workTitle": "Hajar och rockor",
+   "words": [
+    "s.haj.1",
+    "s.rocka.1",
+    "s.broskfisk.1",
+    "s.tandrad.1",
+    "s.vithaj.1",
+    "s.hammarhaj.1",
+    "s.valhaj.1",
+    "s.brugd.1",
+    "s.pigghaj.1",
+    "s.stingrocka.1"
+   ],
+   "sources": [
+    [
+     "m.hajar-och-rockor",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 59,
+   "area": "R02-A06",
+   "topic": "R02-A06-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.forandra-sin-sjalvbild",
+   "moduleId": null,
+   "workTitle": "Förändra sin självbild",
+   "words": [
+    "s.förvandling.1",
+    "s.med-nya-ögon.1",
+    "s.omvärdera.1",
+    "s.inre-röst.1",
+    "s.bekräftelse.2",
+    "s.självrespekt.1",
+    "s.självmedkänsla.1",
+    "s.vara-snäll-mot-sig-själv.1",
+    "s.gråsprängd.1",
+    "s.gå-upp-i-vikt.1"
+   ],
+   "sources": [
+    [
+     "m.forandra-sin-sjalvbild",
+     8
+    ],
+    [
+     "m.forandringar-i-medelaldern",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 60,
+   "area": "R03-A05",
+   "topic": "R03-A05-T02",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.stadshus-och-myndighetskontor",
+   "moduleId": "m.stadshus-och-myndighetskontor",
+   "workTitle": "Stadshus och myndighetskontor",
+   "words": [
+    "s.kontaktcenter.1",
+    "s.medborgarkontor.1",
+    "s.kommunvägledare.1",
+    "s.telefontid.1",
+    "s.kölapp.1",
+    "s.e-legitimation.1",
+    "s.digital-brevlåda.1",
+    "s.felanmäla.1",
+    "s.servicegaranti.1",
+    "s.biståndshandläggare.1"
+   ],
+   "sources": [
+    [
+     "m.medborgarservice",
+     9
+    ],
+    [
+     "m.stadshus-och-myndighetskontor",
+     1
+    ],
+    [
+     "m.aldreomsorg",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 61,
+   "area": "R01-A06",
+   "topic": "R01-A06-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.bagage-och-handbagage",
+   "moduleId": "m.bagage-och-handbagage",
+   "workTitle": "Bagage och handbagage",
+   "words": [
+    "s.kabin.1",
+    "s.kabinväska.1",
+    "s.vätskepåse.1",
+    "s.packlista.1",
+    "s.bagagekvitto.1",
+    "s.bagageband.1",
+    "s.bagageutlämning.1",
+    "s.bagagevagn.1",
+    "s.försvunnet-bagage.1",
+    "s.matkupong.1"
+   ],
+   "sources": [
+    [
+     "m.bagage-och-handbagage",
+     9
+    ],
+    [
+     "m.forsening-och-ombokning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 62,
+   "area": "R05-A03",
+   "topic": "R05-A03-T03",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.sotvattensfiskar",
+   "moduleId": "m.sotvattensfiskar",
+   "workTitle": "Sötvattensfiskar",
+   "words": [
+    "s.sötvattensfisk.1",
+    "s.rovfisk.1",
+    "s.gös.1",
+    "s.braxen.1",
+    "s.röding.1",
+    "s.rom.1",
+    "s.yngel.1",
+    "s.spö.1",
+    "s.bete.1",
+    "s.meta.1"
+   ],
+   "sources": [
+    [
+     "m.sotvattensfiskar",
+     10
+    ],
+    [
+     "m.fortplantning-i-vatten-och-pa-land",
+     1
+    ],
+    [
+     "m.vistelse-vid-sjoar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 63,
+   "area": "R02-A01",
+   "topic": "R02-A01-T02",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.ben-och-skelettdelar",
+   "moduleId": null,
+   "workTitle": "Ben och skelettdelar",
+   "words": [
+    "s.kranium.1",
+    "s.ryggrad.1",
+    "s.kota.1",
+    "s.svanskota.1",
+    "s.revben.1",
+    "s.bröstben.1",
+    "s.nyckelben.1",
+    "s.bäcken.1",
+    "s.höftben.1",
+    "s.gipsa.1"
+   ],
+   "sources": [
+    [
+     "m.ben-och-skelettdelar",
+     9
+    ],
+    [
+     "m.fiskarnas-anatomi",
+     1
+    ],
+    [
+     "m.skador-i-rorelseapparaten",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 64,
+   "area": "R01-A04",
+   "topic": "R01-A04-T02",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.pendla-hemifran",
+   "moduleId": "m.pendla-hemifran",
+   "workTitle": "Pendla hemifrån",
+   "words": [
+    "s.tygaffär.1",
+    "s.bomullsvadd.1",
+    "s.spray.1",
+    "s.impregneringsspray.1",
+    "s.läderfett.1",
+    "s.mjukna.1",
+    "s.diskret.1",
+    "s.olämplig.1",
+    "s.intryck.1",
+    "s.tvätthög.1"
+   ],
+   "sources": [
+    [
+     "m.lader-och-mocka",
+     4
+    ],
+    [
+     "m.stil-och-tillfalle",
+     3
+    ],
+    [
+     "m.bomull-och-linne",
+     2
+    ],
+    [
+     "m.sortera-efter-farg-och-material",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 65,
+   "area": "R08-A06",
+   "topic": "R08-A06-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.vistelse-vid-sjoar",
+   "moduleId": "m.vistelse-vid-sjoar",
+   "workTitle": "Vistelse vid sjöar",
+   "words": [
+    "s.sjöutsikt.1",
+    "s.badbrygga.1",
+    "s.ta-ett-dopp.1",
+    "s.spegelblank.1",
+    "s.plaska.1",
+    "s.roddbåt.1",
+    "s.åra.1",
+    "s.metspö.1",
+    "s.napp.2",
+    "s.mobiltäckning.1"
+   ],
+   "sources": [
+    [
+     "m.vistelse-vid-sjoar",
+     9
+    ],
+    [
+     "m.sakerhet-pa-utflykt",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 66,
+   "area": "R02-A05",
+   "topic": "R02-A05-T05",
+   "track": "samtal",
+   "kind": "ny",
+   "planId": "n.r02-a05-t05.3",
+   "moduleId": null,
+   "workTitle": "Icke-verbal kommunikation, fortsättning 3",
+   "words": [
+    "s.stötande.1",
+    "s.blinka-åt.1",
+    "s.ögonvrå.1",
+    "s.med-glimten-i-ögat.1",
+    "s.luta-sig-tillbaka.1",
+    "s.med-händerna-i-sidorna.1",
+    "s.med-händerna-i-fickorna.1",
+    "s.bredbent.1",
+    "s.göra-sig-liten.1",
+    "s.skruva-på-sig.1"
+   ],
+   "sources": [
+    [
+     "m.kroppshallning",
+     6
+    ],
+    [
+     "m.blick-och-ogonkontakt",
+     3
+    ],
+    [
+     "m.gester-i-olika-kulturer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 67,
+   "area": "R02-A06",
+   "topic": "R02-A06-T01",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.skolbarnets-vardag",
+   "moduleId": "m.skolbarnets-vardag",
+   "workTitle": "Skolbarnets vardag",
+   "words": [
+    "s.kulturskola.1",
+    "s.tappa-en-tand.1",
+    "s.mobba.1",
+    "s.pyssla.1",
+    "s.övergångsålder.1",
+    "s.klimakterium.1",
+    "s.värmevallning.1",
+    "s.det-tomma-boet.1",
+    "s.pensionsålder.1",
+    "s.pensionering.1"
+   ],
+   "sources": [
+    [
+     "m.forandringar-i-medelaldern",
+     4
+    ],
+    [
+     "m.skolbarnets-vardag",
+     3
+    ],
+    [
+     "m.pension-och-pensionering",
+     2
+    ],
+    [
+     "m.forskolealder",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 68,
+   "area": "R01-A03",
+   "topic": "R01-A03-T02",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a03-t02.1",
+   "moduleId": null,
+   "workTitle": "Skor & accessoarer, fortsättning 1",
+   "words": [
+    "s.klä-upp-sig.1",
+    "s.dragkedja.1",
+    "s.dra-upp.1",
+    "s.dra-ner.1",
+    "s.originell.1",
+    "s.modemedveten.1",
+    "s.favoritplagg.1",
+    "s.pannband.1",
+    "s.visare.1",
+    "s.tygkasse.1"
+   ],
+   "sources": [
+    [
+     "m.jackor-och-ytterplagg",
+     3
+    ],
+    [
+     "m.att-beskriva-en-outfit",
+     3
+    ],
+    [
+     "m.klanningar-och-kostymer",
+     1
+    ],
+    [
+     "m.sportiga-vardagsklader",
+     1
+    ],
+    [
+     "m.smycken-och-klockor",
+     1
+    ],
+    [
+     "m.vaskor-och-ryggsackar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 69,
+   "area": "R08-A03",
+   "topic": "R08-A03-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.industridesign",
+   "moduleId": "m.industridesign",
+   "workTitle": "Industridesign",
+   "words": [
+    "s.industridesign.1",
+    "s.formgivare.1",
+    "s.formge.1",
+    "s.produktutveckling.1",
+    "s.konstruera.1",
+    "s.användartest.1",
+    "s.användarvänlig.1",
+    "s.formspråk.1",
+    "s.patent.1",
+    "s.gråskala.1"
+   ],
+   "sources": [
+    [
+     "m.industridesign",
+     9
+    ],
+    [
+     "m.mobeldesign",
+     1
+    ],
+    [
+     "m.informationsdesign",
+     1
+    ],
+    [
+     "m.fargpaletter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 70,
+   "area": "R02-A03",
+   "topic": "R02-A03-T05",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a03-t05.1",
+   "moduleId": null,
+   "workTitle": "Stress & återhämtning, fortsättning 1",
+   "words": [
+    "s.hänsynsfull.1",
+    "s.temperament.1",
+    "s.hetlevrad.1",
+    "s.framförhållning.1",
+    "s.i-onödan.1",
+    "s.bekymra-sig.1",
+    "s.krycka.1",
+    "s.mitella.1",
+    "s.stödbandage.1",
+    "s.rehabilitering.1"
+   ],
+   "sources": [
+    [
+     "m.skador-i-rorelseapparaten",
+     4
+    ],
+    [
+     "m.beskriva-en-manniskas-karaktar",
+     2
+    ],
+    [
+     "m.oro-och-grubbel",
+     2
+    ],
+    [
+     "m.empatisk-och-sjalvisk",
+     1
+    ],
+    [
+     "m.artighetsnormer-pa-resa",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 71,
+   "area": "R01-A06",
+   "topic": "R01-A06-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a06-t06.3",
+   "moduleId": null,
+   "workTitle": "Flyg & hotell, fortsättning 3",
+   "words": [
+    "s.flygläge.1",
+    "s.jetlag.1",
+    "s.mörk-tvätt.1",
+    "s.ljus-tvätt.1",
+    "s.bomullstvätt.1",
+    "s.syntettvätt.1",
+    "s.färga-av-sig.1",
+    "s.färgäkta.1",
+    "s.färgfångare.1",
+    "s.nyköpt.1"
+   ],
+   "sources": [
+    [
+     "m.sortera-efter-farg-och-material",
+     8
+    ],
+    [
+     "m.ombord-pa-flyget",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 72,
+   "area": "R05-A06",
+   "topic": "R05-A06-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.skala-och-avstand",
+   "moduleId": "m.skala-och-avstand",
+   "workTitle": "Skala och avstånd",
+   "words": [
+    "s.tidsskillnad.1",
+    "s.datumgräns.1",
+    "s.vindflöjel.1",
+    "s.i-verkligheten.1",
+    "s.skala-noun.1",
+    "s.skalstock.2",
+    "s.översiktskarta.1",
+    "s.höjdkurva.1",
+    "s.höjdskillnad.1",
+    "s.stare.1"
+   ],
+   "sources": [
+    [
+     "m.skala-och-avstand",
+     4
+    ],
+    [
+     "m.karta-och-kompass",
+     2
+    ],
+    [
+     "m.hojdkurvor",
+     2
+    ],
+    [
+     "m.ombord-pa-flyget",
+     1
+    ],
+    [
+     "m.vaderstreck",
+     1
+    ],
+    [
+     "m.modellbygge",
+     1
+    ],
+    [
+     "m.vandringsdestinationer",
+     1
+    ],
+    [
+     "m.smafaglar-i-sverige",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 73,
+   "area": "R01-A02",
+   "topic": "R01-A02-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a02-t06.2",
+   "moduleId": null,
+   "workTitle": "Kost & matkultur, fortsättning 2",
+   "words": [
+    "s.blodpudding.1",
+    "s.separat.1",
+    "s.fläckborttagning.1",
+    "s.kaffefläck.1",
+    "s.rödvinsfläck.1",
+    "s.gräsfläck.1",
+    "s.ingrodd.1",
+    "s.behandla.1",
+    "s.badda.1",
+    "s.gå-bort.1"
+   ],
+   "sources": [
+    [
+     "m.flackar-och-flackborttagning",
+     8
+    ],
+    [
+     "m.svenska-husmansratter",
+     1
+    ],
+    [
+     "m.sortera-efter-farg-och-material",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 74,
+   "area": "R02-A06",
+   "topic": "R02-A06-T02",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.bilda-familj",
+   "moduleId": null,
+   "workTitle": "Bilda familj",
+   "words": [
+    "s.stadga-sig.1",
+    "s.livskamrat.1",
+    "s.bilda-familj.1",
+    "s.skaffa-barn.1",
+    "s.barnlängtan.1",
+    "s.barnlöshet.1",
+    "s.provrörsbefruktning.1",
+    "s.föräldraskap.1",
+    "s.nybliven.1",
+    "s.familjeliv.1"
+   ],
+   "sources": [
+    [
+     "m.bilda-familj",
+     10
+    ],
+    [
+     "m.pension-och-pensionering",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 75,
+   "area": "R05-A04",
+   "topic": "R05-A04-T04",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.svampodling",
+   "moduleId": "m.svampodling",
+   "workTitle": "Svampodling",
+   "words": [
+    "s.svampodling.1",
+    "s.champinjon.1",
+    "s.kaffesump.1",
+    "s.ostronskivling.1",
+    "s.shiitakesvamp.1",
+    "s.substrat.1",
+    "s.trästock.1",
+    "s.odlingspåse.1",
+    "s.sterilisera.1",
+    "s.fukta.1"
+   ],
+   "sources": [
+    [
+     "m.svampodling",
+     10
+    ],
+    [
+     "m.kaffebryggning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 76,
+   "area": "R03-A05",
+   "topic": "R03-A05-T03",
+   "track": "samhalle",
+   "kind": "ren",
+   "planId": "m.sophamtning-och-atervinning",
+   "moduleId": "m.sophamtning-och-atervinning",
+   "workTitle": "Sophämtning och återvinning",
+   "words": [
+    "s.soptunna.1",
+    "s.sopbil.1",
+    "s.renhållning.1",
+    "s.källsortera.1",
+    "s.plastförpackning.1",
+    "s.pappersförpackning.1",
+    "s.glasförpackning.1",
+    "s.metallförpackning.1",
+    "s.matavfallspåse.1",
+    "s.återvinningscentral.1"
+   ],
+   "sources": [
+    [
+     "m.sophamtning-och-atervinning",
+     10
+    ],
+    [
+     "m.sortera-och-slanga-sopor",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 77,
+   "area": "R01-A06",
+   "topic": "R01-A06-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.hjalmar-och-reflexer",
+   "moduleId": null,
+   "workTitle": "Hjälmar och reflexer",
+   "words": [
+    "s.cykelhjälm.1",
+    "s.sitta-bra.1",
+    "s.hjälmtvång.1",
+    "s.airbaghjälm.1",
+    "s.huvudskada.1",
+    "s.reflexband.1",
+    "s.reflexbricka.1",
+    "s.självlysande.1",
+    "s.mörka-kläder.1",
+    "s.hushållspapper.1"
+   ],
+   "sources": [
+    [
+     "m.hjalmar-och-reflexer",
+     9
+    ],
+    [
+     "m.flackar-och-flackborttagning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 78,
+   "area": "R08-A06",
+   "topic": "R08-A06-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.naturens-arstider",
+   "moduleId": "m.naturens-arstider",
+   "workTitle": "Naturens årstider",
+   "words": [
+    "s.vårvinter.1",
+    "s.skare.1",
+    "s.snösmältning.1",
+    "s.töväder.1",
+    "s.spricka-ut.1",
+    "s.sensommar.1",
+    "s.höstrusk.1",
+    "s.senhöst.1",
+    "s.höstmörker.1",
+    "s.ta-ut-riktningen.1"
+   ],
+   "sources": [
+    [
+     "m.naturens-arstider",
+     9
+    ],
+    [
+     "m.karta-och-kompass",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 79,
+   "area": "R02-A01",
+   "topic": "R02-A01-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.njurar-och-urinvagar",
+   "moduleId": null,
+   "workTitle": "Njurar och urinvägar",
+   "words": [
+    "s.kiss.1",
+    "s.kissnödig.1",
+    "s.urinblåsa.1",
+    "s.urinledare.1",
+    "s.urinrör.1",
+    "s.urinprov.1",
+    "s.blåskatarr.1",
+    "s.dialys.1",
+    "s.ansiktsmuskel.1",
+    "s.nervsystem.1"
+   ],
+   "sources": [
+    [
+     "m.njurar-och-urinvagar",
+     8
+    ],
+    [
+     "m.muskelgrupper",
+     1
+    ],
+    [
+     "m.hjarna-och-nervsystem",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 80,
+   "area": "R01-A05",
+   "topic": "R01-A05-T04",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.bedragerier-vid-natkop",
+   "moduleId": "m.bedragerier-vid-natkop",
+   "workTitle": "Bedrägerier vid nätköp",
+   "words": [
+    "s.bluff.1",
+    "s.bluffsajt.1",
+    "s.för-bra-för-att-vara-sant.1",
+    "s.seriös.1",
+    "s.oseriös.1",
+    "s.förskottsbetalning.1",
+    "s.barnavdelning.1",
+    "s.klädställning.1",
+    "s.hänga-tillbaka.1",
+    "s.larmbricka.1"
+   ],
+   "sources": [
+    [
+     "m.bedragerier-vid-natkop",
+     6
+    ],
+    [
+     "m.kladbutiker",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 81,
+   "area": "R05-A03",
+   "topic": "R05-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.fortplantning-i-vatten-och-pa-land",
+   "moduleId": "m.fortplantning-i-vatten-och-pa-land",
+   "workTitle": "Fortplantning i vatten och på land",
+   "words": [
+    "s.väsa.1",
+    "s.ömsa.1",
+    "s.tappa-svansen.1",
+    "s.yttre-befruktning.1",
+    "s.inre-befruktning.1",
+    "s.läderartad.1",
+    "s.levandefödande.1",
+    "s.sola-sig.1",
+    "s.solvarm.1",
+    "s.söka-skugga.1"
+   ],
+   "sources": [
+    [
+     "m.fortplantning-i-vatten-och-pa-land",
+     4
+    ],
+    [
+     "m.ormar-och-odlor",
+     3
+    ],
+    [
+     "m.vaxelvarm-anpassning",
+     3
+    ],
+    [
+     "m.skargardsutflykter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 82,
+   "area": "R02-A02",
+   "topic": "R02-A02-T02",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a02-t02.1",
+   "moduleId": null,
+   "workTitle": "Vårdbesök, fortsättning 1",
+   "words": [
+    "s.omtöcknad.1",
+    "s.åksjuka.1",
+    "s.fjälla.1",
+    "s.eksem.1",
+    "s.akne.1",
+    "s.förnyad-bedömning.1",
+    "s.patientlag.1",
+    "s.akuten.1",
+    "s.jourcentral.1",
+    "s.halvsidig.1"
+   ],
+   "sources": [
+    [
+     "m.hudutslag-och-klada",
+     3
+    ],
+    [
+     "m.huvudvark-och-yrsel",
+     2
+    ],
+    [
+     "m.patientens-fragor",
+     2
+    ],
+    [
+     "m.vardcentral-och-mottagning",
+     2
+    ],
+    [
+     "m.hjart-karlsjukdomar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 83,
+   "area": "R02-A05",
+   "topic": "R02-A05-T06",
+   "track": "samtal",
+   "kind": "ren",
+   "planId": "m.netikett-och-digital-ton",
+   "moduleId": null,
+   "workTitle": "Netikett och digital ton",
+   "words": [
+    "s.uppföra-sig.1",
+    "s.netikett.1",
+    "s.oskriven-regel.1",
+    "s.god-ton.1",
+    "s.respektfull.1",
+    "s.tonläge.1",
+    "s.mjuka-upp.1",
+    "s.tänka-sig-för.1",
+    "s.i-affekt.1",
+    "s.sje-ljud.1"
+   ],
+   "sources": [
+    [
+     "m.netikett-och-digital-ton",
+     9
+    ],
+    [
+     "m.digitala-konflikter",
+     2
+    ],
+    [
+     "m.artighetsnormer-pa-resa",
+     1
+    ],
+    [
+     "m.normer-och-forvantningar",
+     1
+    ],
+    [
+     "m.sociala-missforstand",
+     1
+    ],
+    [
+     "m.varumarkesidentitet",
+     1
+    ],
+    [
+     "m.svenska-konsonantljud",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 84,
+   "area": "R01-A05",
+   "topic": "R01-A05-T02",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.kvitton-och-fakturor",
+   "moduleId": "m.kvitton-och-fakturor",
+   "workTitle": "Kvitton och fakturor",
+   "words": [
+    "s.inkasso.1",
+    "s.få-rätt.1",
+    "s.adressetikett.1",
+    "s.gallsåpa.1",
+    "s.dosera.1",
+    "s.överdosera.1",
+    "s.mätlock.1",
+    "s.tvättkapsel.1",
+    "s.parfymfri.1",
+    "s.mjukgörande.1"
+   ],
+   "sources": [
+    [
+     "m.tvattmedel-och-skoljmedel",
+     6
+    ],
+    [
+     "m.kvitton-och-fakturor",
+     1
+    ],
+    [
+     "m.klaga-och-begara-ersattning",
+     1
+    ],
+    [
+     "m.kuvert-och-frimarken",
+     1
+    ],
+    [
+     "m.flackar-och-flackborttagning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 85,
+   "area": "R08-A06",
+   "topic": "R08-A06-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.bo-hos-vardfamilj",
+   "moduleId": "m.bo-hos-vardfamilj",
+   "workTitle": "Bo hos värdfamilj",
+   "words": [
+    "s.inackordering.1",
+    "s.husregel.2",
+    "s.vara-till-besvär.1",
+    "s.hålla-ordning.1",
+    "s.kulturutbyte.1",
+    "s.trivas.1",
+    "s.ansvarsfriskrivning.1",
+    "s.säkerhetsutrustning.1",
+    "s.köldchock.1",
+    "s.nedkyld.1"
+   ],
+   "sources": [
+    [
+     "m.bo-hos-vardfamilj",
+     6
+    ],
+    [
+     "m.aventyrsaktiviteters-sakerhet",
+     3
+    ],
+    [
+     "m.kroppstemperatur-och-svettning",
+     1
+    ],
+    [
+     "m.sakerhet-pa-utflykt",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 86,
+   "area": "R02-A01",
+   "topic": "R02-A01-T01",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.beskriva-kroppsliga-kannetecken",
+   "moduleId": null,
+   "workTitle": "Beskriva kroppsliga kännetecken",
+   "words": [
+    "s.fyllig.1",
+    "s.storhjärna.1",
+    "s.hjärnhalva.1",
+    "s.lillhjärna.1",
+    "s.hjärnstam.1",
+    "s.hjärnskakning.1",
+    "s.stroke.1",
+    "s.hjärnblödning.1",
+    "s.epilepsi.1",
+    "s.förlamad.1"
+   ],
+   "sources": [
+    [
+     "m.hjarna-och-nervsystem",
+     9
+    ],
+    [
+     "m.beskriva-kroppsliga-kannetecken",
+     1
+    ],
+    [
+     "m.idrottsskador-och-sakerhet",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 87,
+   "area": "R01-A06",
+   "topic": "R01-A06-T05",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a06-t05.2",
+   "moduleId": null,
+   "workTitle": "Tåg & långresor, fortsättning 2",
+   "words": [
+    "s.delsträcka.1",
+    "s.resplan.1",
+    "s.reseplanerare.1",
+    "s.nästa-avgång.1",
+    "s.avgående.1",
+    "s.säkerhetslinje.1",
+    "s.tågtrafik.1",
+    "s.tågvärd.1",
+    "s.restaurangvagn.1",
+    "s.väckning.1"
+   ],
+   "sources": [
+    [
+     "m.byten-och-anslutningar",
+     4
+    ],
+    [
+     "m.tagstationer-och-perronger",
+     3
+    ],
+    [
+     "m.resa-med-nattag",
+     3
+    ],
+    [
+     "m.planera-en-resrutt",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "area": "R05-A04",
+   "topic": "R05-A04-T04",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.svampens-byggnad",
+   "moduleId": "m.svampens-byggnad",
+   "workTitle": "Svampens byggnad",
+   "words": [
+    "s.fruktkropp.1",
+    "s.hatt.2",
+    "s.undersida.1",
+    "s.lamell.1",
+    "s.skivling.1",
+    "s.rör.2",
+    "s.ring.2",
+    "s.strumpa.2",
+    "s.välvd.1",
+    "s.mjölksaft.1"
+   ],
+   "sources": [
+    [
+     "m.svampens-byggnad",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 89,
+   "area": "R02-A02",
+   "topic": "R02-A02-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.allergier-och-astma",
+   "moduleId": null,
+   "workTitle": "Allergier och astma",
+   "words": [
+    "s.pollensäsong.1",
+    "s.hösnuva.1",
+    "s.pälsdjur.1",
+    "s.pälsdjursallergi.1",
+    "s.kvalster.1",
+    "s.allergitest.1",
+    "s.allergisk-reaktion.1",
+    "s.allergiframkallande.1",
+    "s.anafylaxi.1",
+    "s.adrenalinpenna.1"
+   ],
+   "sources": [
+    [
+     "m.allergier-och-astma",
+     10
+    ],
+    [
+     "m.spindlar-och-kvalster",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 90,
+   "area": "R01-A05",
+   "topic": "R01-A05-T05",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a05-t05.1",
+   "moduleId": null,
+   "workTitle": "Post & paket, fortsättning 1",
+   "words": [
+    "s.ute-för-leverans.1",
+    "s.beräknad.1",
+    "s.avisera.1",
+    "s.avisering.1",
+    "s.levererad.1",
+    "s.fri-retur.1",
+    "s.originalförpackning.1",
+    "s.oanvänd.1",
+    "s.nyskick.1",
+    "s.mjukt-vatten.1"
+   ],
+   "sources": [
+    [
+     "m.paket-och-sparning",
+     5
+    ],
+    [
+     "m.angerratt-och-retur",
+     4
+    ],
+    [
+     "m.samlarvarde-och-skick",
+     2
+    ],
+    [
+     "m.tvattmedel-och-skoljmedel",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "area": "R08-A06",
+   "topic": "R08-A06-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.naturupplevelsers-sinnesintryck",
+   "moduleId": "m.naturupplevelsers-sinnesintryck",
+   "workTitle": "Naturupplevelsers sinnesintryck",
+   "words": [
+    "s.naturupplevelse.1",
+    "s.fågelkvitter.1",
+    "s.porla.1",
+    "s.prassla.1",
+    "s.knastra.1",
+    "s.gnistra.1",
+    "s.brusa.1",
+    "s.barrdoft.1",
+    "s.havsluft.1",
+    "s.ljum.1"
+   ],
+   "sources": [
+    [
+     "m.naturupplevelsers-sinnesintryck",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 92,
+   "area": "R07-A01",
+   "topic": "R07-A01-T02",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.skrivbord-och-fonster",
+   "moduleId": "m.skrivbord-och-fonster",
+   "workTitle": "Skrivbord och fönster",
+   "words": [
+    "s.drivrutin.1",
+    "s.skrivbord.2",
+    "s.fönster.2",
+    "s.dubbelklicka.1",
+    "s.startmeny.1",
+    "s.aktivitetsfält.1",
+    "s.minimera.2",
+    "s.maximera.2",
+    "s.komprimera.1",
+    "s.privatlån.1"
+   ],
+   "sources": [
+    [
+     "m.skrivbord-och-fonster",
+     7
+    ],
+    [
+     "m.uppdateringar-och-drivrutiner",
+     1
+    ],
+    [
+     "m.komprimerade-filer",
+     1
+    ],
+    [
+     "m.lan-och-amortering",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 93,
+   "area": "R02-A04",
+   "topic": "R02-A04-T05",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a04-t05.1",
+   "moduleId": null,
+   "workTitle": "Högtider & familjehändelser, fortsättning 1",
+   "words": [
+    "s.föräldragrupp.1",
+    "s.babysim.1",
+    "s.lattepappa.1",
+    "s.lustgas.1",
+    "s.kejsarsnitt.1",
+    "s.navelsträng.1",
+    "s.hud-mot-hud.1",
+    "s.långbord.1",
+    "s.barnbord.1",
+    "s.luftväg.1"
+   ],
+   "sources": [
+    [
+     "m.graviditet-och-fodsel",
+     4
+    ],
+    [
+     "m.foraldraledighet",
+     3
+    ],
+    [
+     "m.familjesammankomster",
+     2
+    ],
+    [
+     "m.lungor-och-luftvagar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 94,
+   "area": "R01-A06",
+   "topic": "R01-A06-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.resa-med-nattag",
+   "moduleId": "m.resa-med-nattag",
+   "workTitle": "Resa med nattåg",
+   "words": [
+    "s.nattåg.1",
+    "s.kupé.1",
+    "s.bädd.1",
+    "s.sovvagn.1",
+    "s.sovkupé.1",
+    "s.liggvagn.1",
+    "s.överbädd.1",
+    "s.underbädd.1",
+    "s.dela-kupé.1",
+    "s.konduktör.1"
+   ],
+   "sources": [
+    [
+     "m.resa-med-nattag",
+     10
+    ],
+    [
+     "m.planera-en-resrutt",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 95,
+   "area": "R08-A06",
+   "topic": "R08-A06-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.boka-transport",
+   "moduleId": "m.boka-transport",
+   "workTitle": "Boka transport",
+   "words": [
+    "s.bokningssajt.1",
+    "s.biljettpris.1",
+    "s.e-biljett.1",
+    "s.bokningsbekräftelse.1",
+    "s.avboka.1",
+    "s.avbokningsskydd.1",
+    "s.topp.2",
+    "s.hisnande.1",
+    "s.panorama.1",
+    "s.blicka-ut.1"
+   ],
+   "sources": [
+    [
+     "m.boka-transport",
+     6
+    ],
+    [
+     "m.utsiktsplatser",
+     4
+    ],
+    [
+     "m.bokningar-och-avbokningar",
+     2
+    ],
+    [
+     "m.att-beskriva-en-reseupplevelse",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 96,
+   "area": "R02-A06",
+   "topic": "R02-A06-T01",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.spadbarnstid",
+   "moduleId": "m.spadbarnstid",
+   "workTitle": "Spädbarnstid",
+   "words": [
+    "s.allmän-pension.1",
+    "s.garantipension.1",
+    "s.pensionsbesked.1",
+    "s.ta-ut-pension.1",
+    "s.jobba-kvar.1",
+    "s.trappa-ner.1",
+    "s.efterlängtad.1",
+    "s.fri-som-en-fågel.1",
+    "s.upprepa-sig.1",
+    "s.närminne.1"
+   ],
+   "sources": [
+    [
+     "m.pension-och-pensionering",
+     8
+    ],
+    [
+     "m.minnesforandringar",
+     2
+    ],
+    [
+     "m.folja-en-behandling",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 97,
+   "area": "R01-A02",
+   "topic": "R01-A02-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a02-t06.3",
+   "moduleId": null,
+   "workTitle": "Kost & matkultur, fortsättning 3",
+   "words": [
+    "s.kroppkaka.1",
+    "s.löksås.1",
+    "s.lödder.1",
+    "s.skumma.1",
+    "s.klorin.1",
+    "s.klädstreck.1",
+    "s.torkvinda.1",
+    "s.släta-ut.1",
+    "s.vika-ihop.1",
+    "s.strykfri.1"
+   ],
+   "sources": [
+    [
+     "m.torka-och-stryka",
+     5
+    ],
+    [
+     "m.tvattmedel-och-skoljmedel",
+     3
+    ],
+    [
+     "m.svenska-husmansratter",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 98,
+   "area": "R08-A02",
+   "topic": "R08-A02-T02",
+   "track": "fritid",
+   "kind": "ny",
+   "planId": "n.r08-a02-t02.2",
+   "moduleId": null,
+   "workTitle": "Musikinstrument, fortsättning 2",
+   "words": [
+    "s.banjo.1",
+    "s.musikkår.1",
+    "s.näverlur.1",
+    "s.cembalo.1",
+    "s.dragspel.1",
+    "s.fyrhändigt.1",
+    "s.pianostämmare.1",
+    "s.ackompanjera.1",
+    "s.xylofon.1",
+    "s.triangel.2"
+   ],
+   "sources": [
+    [
+     "m.klaverinstrument",
+     5
+    ],
+    [
+     "m.bleckblasinstrument",
+     2
+    ],
+    [
+     "m.slagverk",
+     2
+    ],
+    [
+     "m.gitarr-och-bas",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 99,
+   "area": "R02-A05",
+   "topic": "R02-A05-T05",
+   "track": "samtal",
+   "kind": "ren",
+   "planId": "m.gester-i-olika-kulturer",
+   "moduleId": "m.gester-i-olika-kulturer",
+   "workTitle": "Gester i olika kulturer",
+   "words": [
+    "s.tje-ljud.1",
+    "s.hård-vokal.1",
+    "s.mjuk-vokal.1",
+    "s.stämband.1",
+    "s.tonande.1",
+    "s.tonlös.2",
+    "s.nasal.2",
+    "s.betonad.1",
+    "s.obetonad.1",
+    "s.rytm.2"
+   ],
+   "sources": [
+    [
+     "m.svenska-konsonantljud",
+     7
+    ],
+    [
+     "m.betoningsmonster",
+     3
+    ],
+    [
+     "m.lungor-och-luftvagar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 100,
+   "area": "R01-A03",
+   "topic": "R01-A03-T01",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.sportiga-vardagsklader",
+   "moduleId": "m.sportiga-vardagsklader",
+   "workTitle": "Sportiga vardagskläder",
+   "words": [
+    "s.träningsoverall.1",
+    "s.sportbh.1",
+    "s.cykelbyxor.1",
+    "s.ångstrykjärn.1",
+    "s.stryklapp.1",
+    "s.avigsida.1",
+    "s.rätsida.1",
+    "s.glans.1",
+    "s.ylletvättmedel.1",
+    "s.ylleprogram.1"
+   ],
+   "sources": [
+    [
+     "m.torka-och-stryka",
+     5
+    ],
+    [
+     "m.sportiga-vardagsklader",
+     3
+    ],
+    [
+     "m.varda-ull-och-siden",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 101,
+   "area": "R02-A02",
+   "topic": "R02-A02-T05",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.brannskador",
+   "moduleId": "m.brannskador",
+   "workTitle": "Brännskador",
+   "words": [
+    "s.skållhet.1",
+    "s.skålla-sig.1",
+    "s.ljummet-vatten.1",
+    "s.brännblåsa.1",
+    "s.ytlig.1",
+    "s.plastfolie.1",
+    "s.rökförgiftning.1",
+    "s.eldfarlig.1",
+    "s.svedd.1",
+    "s.skyddseffekt.1"
+   ],
+   "sources": [
+    [
+     "m.brannskador",
+     9
+    ],
+    [
+     "m.vaccination-och-injektion",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 102,
+   "area": "R08-A02",
+   "topic": "R08-A02-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.slagverk",
+   "moduleId": null,
+   "workTitle": "Slagverk",
+   "words": [
+    "s.trumma.1",
+    "s.trumma-verb.1",
+    "s.slagverk.1",
+    "s.trumstock.1",
+    "s.cymbal.1",
+    "s.trumset.1",
+    "s.virveltrumma.1",
+    "s.virvel.2",
+    "s.visp.2",
+    "s.puka.1"
+   ],
+   "sources": [
+    [
+     "m.slagverk",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 103,
+   "area": "R01-A06",
+   "topic": "R01-A06-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.cykelvagar-och-cykelbanor",
+   "moduleId": null,
+   "workTitle": "Cykelvägar och cykelbanor",
+   "words": [
+    "s.cykelväg.1",
+    "s.cykelfält.1",
+    "s.trafikseparerad.1",
+    "s.cykelöverfart.1",
+    "s.cykelpassage.1",
+    "s.cykelställ.1",
+    "s.cykelled.1",
+    "s.cykelpendlare.1",
+    "s.cykelvänlig.1",
+    "s.hyrcykel.1"
+   ],
+   "sources": [
+    [
+     "m.cykelvagar-och-cykelbanor",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 104,
+   "area": "R02-A02",
+   "topic": "R02-A02-T04",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.biverkningar-och-varningar",
+   "moduleId": "m.biverkningar-och-varningar",
+   "workTitle": "Biverkningar och varningar",
+   "words": [
+    "s.dåsighet.1",
+    "s.varningstriangel.1",
+    "s.trafikfarlig.1",
+    "s.interaktion.1",
+    "s.beroende.1",
+    "s.abstinens.1",
+    "s.försiktighet.1",
+    "s.riskera.1",
+    "s.Läkemedelsverket.1",
+    "s.överfunktion.1"
+   ],
+   "sources": [
+    [
+     "m.biverkningar-och-varningar",
+     9
+    ],
+    [
+     "m.diabetes-och-amnesomsattning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "area": "R08-A02",
+   "topic": "R08-A02-T03",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.hip-hop-och-rap",
+   "moduleId": "m.hip-hop-och-rap",
+   "workTitle": "Hip-hop och rap",
+   "words": [
+    "s.hiphop.1",
+    "s.rappa.1",
+    "s.beat.1",
+    "s.sampla.1",
+    "s.scratcha.1",
+    "s.graffiti.1",
+    "s.slagverkare.1",
+    "s.punk.1",
+    "s.schlager.1",
+    "s.dansband.1"
+   ],
+   "sources": [
+    [
+     "m.hip-hop-och-rap",
+     6
+    ],
+    [
+     "m.rock-och-pop",
+     3
+    ],
+    [
+     "m.elektroniska-instrument",
+     1
+    ],
+    [
+     "m.slagverk",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "area": "R03-A05",
+   "topic": "R03-A05-T03",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.kollektivtrafikens-ansvar",
+   "moduleId": "m.kollektivtrafikens-ansvar",
+   "workTitle": "Kollektivtrafikens ansvar",
+   "words": [
+    "s.busslinje.1",
+    "s.linjenät.1",
+    "s.trafikföretag.1",
+    "s.upphandling.1",
+    "s.biljettintäkt.1",
+    "s.dra-in.1",
+    "s.låggolvsbuss.1",
+    "s.sjukresa.1",
+    "s.konsert.1",
+    "s.biståndsbeslut.1"
+   ],
+   "sources": [
+    [
+     "m.kollektivtrafikens-ansvar",
+     8
+    ],
+    [
+     "m.klassisk-musik",
+     1
+    ],
+    [
+     "m.scen-och-publik",
+     1
+    ],
+    [
+     "m.aldreomsorg",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 107,
+   "area": "R01-A05",
+   "topic": "R01-A05-T03",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.elektronikbutiker",
+   "moduleId": "m.elektronikbutiker",
+   "workTitle": "Elektronikbutiker",
+   "words": [
+    "s.hemelektronik.1",
+    "s.laddsladd.1",
+    "s.utställningsexemplar.1",
+    "s.garantitid.1",
+    "s.förlängd-garanti.1",
+    "s.ta-betalt.1",
+    "s.slant.1",
+    "s.spargris.1",
+    "s.återbetala.1",
+    "s.handvarm.1"
+   ],
+   "sources": [
+    [
+     "m.elektronikbutiker",
+     5
+    ],
+    [
+     "m.sedlar-och-mynt",
+     2
+    ],
+    [
+     "m.bankkort-och-kontanter",
+     1
+    ],
+    [
+     "m.vaxel-och-aterbetalning",
+     1
+    ],
+    [
+     "m.varda-ull-och-siden",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 108,
+   "area": "R08-A02",
+   "topic": "R08-A02-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.streetdance",
+   "moduleId": "m.streetdance",
+   "workTitle": "Streetdance",
+   "words": [
+    "s.streetdance.1",
+    "s.breakdance.1",
+    "s.dansstil.1",
+    "s.gatukultur.1",
+    "s.battle.1",
+    "s.ring.4",
+    "s.domare.2",
+    "s.respekt.1",
+    "s.salsa.2",
+    "s.trampa-på-tårna.1"
+   ],
+   "sources": [
+    [
+     "m.streetdance",
+     8
+    ],
+    [
+     "m.sallskapsdans",
+     2
+    ],
+    [
+     "m.tavling-och-domslut",
+     1
+    ],
+    [
+     "m.konstakning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 109,
+   "area": "R02-A06",
+   "topic": "R02-A06-T06",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.besvikelse-och-forlust",
+   "moduleId": null,
+   "workTitle": "Besvikelse och förlust",
+   "words": [
+    "s.krossad.1",
+    "s.bitter.2",
+    "s.gå-miste-om.1",
+    "s.förgäves.1",
+    "s.mista.1",
+    "s.ta-hårt-på.1",
+    "s.oersättlig.1",
+    "s.sorgearbete.1",
+    "s.bearbeta.1",
+    "s.svikta.1"
+   ],
+   "sources": [
+    [
+     "m.besvikelse-och-forlust",
+     9
+    ],
+    [
+     "m.minnesforandringar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 110,
+   "area": "R01-A03",
+   "topic": "R01-A03-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.andra-och-laga-plagg",
+   "moduleId": "m.andra-och-laga-plagg",
+   "workTitle": "Ändra och laga plagg",
+   "words": [
+    "s.lagning.1",
+    "s.sömmerska.1",
+    "s.förkorta.1",
+    "s.fålla.1",
+    "s.ta-in.1",
+    "s.släppa-ut.1",
+    "s.tråckla.1",
+    "s.säkerhetsnål.1",
+    "s.reva.1",
+    "s.lappa.1"
+   ],
+   "sources": [
+    [
+     "m.andra-och-laga-plagg",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 111,
+   "area": "R08-A05",
+   "topic": "R08-A05-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.samlarvarde-och-skick",
+   "moduleId": "m.samlarvarde-och-skick",
+   "workTitle": "Samlarvärde och skick",
+   "words": [
+    "s.samlarvärde.1",
+    "s.värdera.1",
+    "s.samlarobjekt.1",
+    "s.original.1",
+    "s.äkthetsintyg.1",
+    "s.välbevarad.1",
+    "s.eftertraktad.1",
+    "s.stiga-i-värde.1",
+    "s.affektionsvärde.1",
+    "s.dödsbo.1"
+   ],
+   "sources": [
+    [
+     "m.samlarvarde-och-skick",
+     9
+    ],
+    [
+     "m.antikviteter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 112,
+   "area": "R02-A01",
+   "topic": "R02-A01-T04",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.smak-och-lukt",
+   "moduleId": null,
+   "workTitle": "Smak och lukt",
+   "words": [
+    "s.smaksinne.1",
+    "s.känna-lukten-av.1",
+    "s.sniffa.1",
+    "s.lukta-gott.1",
+    "s.matlukt.1",
+    "s.matos.1",
+    "s.stank.1",
+    "s.illaluktande.1",
+    "s.bismak.1",
+    "s.aptit.1"
+   ],
+   "sources": [
+    [
+     "m.smak-och-lukt",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 113,
+   "area": "R01-A01",
+   "topic": "R01-A01-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.forvaringskarl-och-burkar",
+   "moduleId": "m.forvaringskarl-och-burkar",
+   "workTitle": "Förvaringskärl och burkar",
+   "words": [
+    "s.krama-ur.1",
+    "s.vrida-ur.1",
+    "s.filta-sig.1",
+    "s.lanolin.1",
+    "s.klädborste.1",
+    "s.noppborttagare.1",
+    "s.malhål.1",
+    "s.hårinpackning.1",
+    "s.hårolja.1",
+    "s.hårsnodd.1"
+   ],
+   "sources": [
+    [
+     "m.varda-ull-och-siden",
+     7
+    ],
+    [
+     "m.harvardsprodukter",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 114,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "ny",
+   "planId": "n.r05-a04-t02.1",
+   "moduleId": null,
+   "workTitle": "Blommor & örter, fortsättning 1",
+   "words": [
+    "s.granris.1",
+    "s.sav.1",
+    "s.vissna.1",
+    "s.blomsterkrans.1",
+    "s.sju-sorters-blommor.1",
+    "s.landskapsblomma.1",
+    "s.örtte.1",
+    "s.huskur.1",
+    "s.naturläkemedel.1",
+    "s.backsippa.1"
+   ],
+   "sources": [
+    [
+     "m.sommarblommor",
+     4
+    ],
+    [
+     "m.medicinalvaxter-och-kryddorter",
+     3
+    ],
+    [
+     "m.barrtrad",
+     1
+    ],
+    [
+     "m.tradets-delar",
+     1
+    ],
+    [
+     "m.vattna-och-godsla",
+     1
+    ],
+    [
+     "m.vilda-varblommor",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 115,
+   "area": "R02-A06",
+   "topic": "R02-A06-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.kroppens-aldrande",
+   "moduleId": null,
+   "workTitle": "Kroppens åldrande",
+   "words": [
+    "s.åldrande.1",
+    "s.för-sin-ålder.1",
+    "s.gråhårig.1",
+    "s.tappa-håret.1",
+    "s.rynka.1",
+    "s.åldersfläck.1",
+    "s.ledvärk.1",
+    "s.krämpa.1",
+    "s.hörselnedsättning.1",
+    "s.demenssjuk.1"
+   ],
+   "sources": [
+    [
+     "m.kroppens-aldrande",
+     9
+    ],
+    [
+     "m.portrattmaleri",
+     1
+    ],
+    [
+     "m.hudvardsrutiner",
+     1
+    ],
+    [
+     "m.minnesforandringar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 116,
+   "area": "R08-A01",
+   "topic": "R08-A01-T02",
+   "track": "samtal",
+   "kind": "utjämnad",
+   "planId": "m.satsmelodi",
+   "moduleId": "m.satsmelodi",
+   "workTitle": "Satsmelodi",
+   "words": [
+    "s.utrop.2",
+    "s.fras.1",
+    "s.paus.2",
+    "s.knacka.1",
+    "s.partikelverb.1",
+    "s.lyfta-fram.1",
+    "s.ljudskrift.1",
+    "s.svåruttalad.1",
+    "s.sluddra.1",
+    "s.flyta-ihop.2"
+   ],
+   "sources": [
+    [
+     "m.satsmelodi",
+     3
+    ],
+    [
+     "m.betoningsmonster",
+     3
+    ],
+    [
+     "m.svenska-vokalljud",
+     2
+    ],
+    [
+     "m.uttal-i-sammanhangande-tal",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 117,
+   "area": "R01-A04",
+   "topic": "R01-A04-T02",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.morgon-och-kvallsvanor",
+   "moduleId": "m.morgon-och-kvallsvanor",
+   "workTitle": "Morgon- och kvällsvanor",
+   "words": [
+    "s.mjäll.1",
+    "s.torrschampo.1",
+    "s.spraya.1",
+    "s.hårspray.1",
+    "s.hårvax.1",
+    "s.slinga.1",
+    "s.hårtork.1",
+    "s.sminka-sig.1",
+    "s.osminkad.1",
+    "s.kosmetika.1"
+   ],
+   "sources": [
+    [
+     "m.harvardsprodukter",
+     7
+    ],
+    [
+     "m.smink-och-kosmetika",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 118,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.blommans-delar",
+   "moduleId": "m.blommans-delar",
+   "workTitle": "Blommans delar",
+   "words": [
+    "s.blomma.1",
+    "s.kronblad.1",
+    "s.foderblad.1",
+    "s.ståndare.1",
+    "s.ståndarknapp.1",
+    "s.pollenkorn.1",
+    "s.pistill.1",
+    "s.märke.2",
+    "s.fruktämne.1",
+    "s.fröämne.1"
+   ],
+   "sources": [
+    [
+     "m.blommans-delar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 119,
+   "area": "R02-A02",
+   "topic": "R02-A02-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.hjart-karlsjukdomar",
+   "moduleId": "m.hjart-karlsjukdomar",
+   "workTitle": "Hjärt-kärlsjukdomar",
+   "words": [
+    "s.hjärt-kärlsjukdom.1",
+    "s.bröstsmärta.1",
+    "s.kärlkramp.1",
+    "s.hjärtklappning.1",
+    "s.förmaksflimmer.1",
+    "s.hjärtsvikt.1",
+    "s.ballongvidgning.1",
+    "s.blodförtunnande.1",
+    "s.propplösande.1",
+    "s.hängande-mungipa.1"
+   ],
+   "sources": [
+    [
+     "m.hjart-karlsjukdomar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 120,
+   "area": "R01-A05",
+   "topic": "R01-A05-T02",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.att-jamfora-priser",
+   "moduleId": "m.att-jamfora-priser",
+   "workTitle": "Att jämföra priser",
+   "words": [
+    "s.prismedveten.1",
+    "s.jämförelsesajt.1",
+    "s.dyr-i-drift.1",
+    "s.i-längden.1",
+    "s.vara-värd.1",
+    "s.kosta-skjortan.1",
+    "s.överpris.1",
+    "s.ocker.1",
+    "s.fynda.1",
+    "s.kontantfri.1"
+   ],
+   "sources": [
+    [
+     "m.att-jamfora-priser",
+     9
+    ],
+    [
+     "m.samlarvarde-och-skick",
+     1
+    ],
+    [
+     "m.samlarmassor",
+     1
+    ],
+    [
+     "m.bankkort-och-kontanter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 121,
+   "area": "R05-A03",
+   "topic": "R05-A03-T03",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.liv-i-korallrev",
+   "moduleId": "m.liv-i-korallrev",
+   "workTitle": "Liv i korallrev",
+   "words": [
+    "s.polyp.1",
+    "s.papegojfisk.1",
+    "s.sjöstjärna.1",
+    "s.sjöborre.1",
+    "s.korallblekning.1",
+    "s.snorkla.1",
+    "s.fiskebestånd.1",
+    "s.fiskekvot.1",
+    "s.flöte.1",
+    "s.mantarocka.1"
+   ],
+   "sources": [
+    [
+     "m.liv-i-korallrev",
+     6
+    ],
+    [
+     "m.dykning-och-snorkling",
+     1
+    ],
+    [
+     "m.sotvattensfiskar",
+     1
+    ],
+    [
+     "m.vistelse-vid-sjoar",
+     1
+    ],
+    [
+     "m.hajar-och-rockor",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 122,
+   "area": "R02-A04",
+   "topic": "R02-A04-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.jubileum-och-firanden",
+   "moduleId": null,
+   "workTitle": "Jubileum och firanden",
+   "words": [
+    "s.jubileum.1",
+    "s.jubilar.1",
+    "s.bemärkelsedag.1",
+    "s.fylla-jämnt.1",
+    "s.uppvakta.2",
+    "s.årsdag.1",
+    "s.silverbröllop.1",
+    "s.guldbröllop.1",
+    "s.överraskningsfest.1",
+    "s.festklädd.1"
+   ],
+   "sources": [
+    [
+     "m.jubileum-och-firanden",
+     10
+    ],
+    [
+     "m.arstider-och-datum",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 123,
+   "area": "R01-A01",
+   "topic": "R01-A01-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.bostadsratt-och-forening",
+   "moduleId": "m.bostadsratt-och-forening",
+   "workTitle": "Bostadsrätt och förening",
+   "words": [
+    "s.bostadsrättsförening.1",
+    "s.månadsavgift.1",
+    "s.avgiftshöjning.1",
+    "s.bostadsmarknad.1",
+    "s.bostadspris.1",
+    "s.ekonomi.1",
+    "s.underhållsplan.1",
+    "s.ombildning.1",
+    "s.kemtvätt.1",
+    "s.foundation.1"
+   ],
+   "sources": [
+    [
+     "m.bostadsratt-och-forening",
+     8
+    ],
+    [
+     "m.tvatta-klader-och-textilier",
+     1
+    ],
+    [
+     "m.kemtvatt-och-skradderi",
+     1
+    ],
+    [
+     "m.smink-och-kosmetika",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 124,
+   "area": "R03-A05",
+   "topic": "R03-A05-T03",
+   "track": "samhalle",
+   "kind": "ny",
+   "planId": "n.r03-a05-t03.2",
+   "moduleId": null,
+   "workTitle": "Samhällsservice, fortsättning 2",
+   "words": [
+    "s.förbränning.1",
+    "s.brukare.1",
+    "s.kontaktperson.1",
+    "s.genomförandeplan.1",
+    "s.matdistribution.1",
+    "s.tillsyn.1",
+    "s.nattpatrull.1",
+    "s.demensboende.1",
+    "s.avlösning.1",
+    "s.trygghetslarm.1"
+   ],
+   "sources": [
+    [
+     "m.aldreomsorg",
+     9
+    ],
+    [
+     "m.sophamtning-och-atervinning",
+     1
+    ],
+    [
+     "m.vard-och-omsorg",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 125,
+   "area": "R08-A02",
+   "topic": "R08-A02-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.premiar-och-forestallning",
+   "moduleId": "m.premiar-och-forestallning",
+   "workTitle": "Premiär och föreställning",
+   "words": [
+    "s.premiär.1",
+    "s.programblad.1",
+    "s.foajé.1",
+    "s.speltid.1",
+    "s.parkett.2",
+    "s.balkong.2",
+    "s.fullsatt.1",
+    "s.nervös.1",
+    "s.matiné.1",
+    "s.gästspel.1"
+   ],
+   "sources": [
+    [
+     "m.premiar-och-forestallning",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 126,
+   "area": "R02-A06",
+   "topic": "R02-A06-T01",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a06-t01.2",
+   "moduleId": null,
+   "workTitle": "Barndom & ungdom, fortsättning 2",
+   "words": [
+    "s.fritidsledare.1",
+    "s.ettåring.1",
+    "s.mjölktand.1",
+    "s.tandsprickning.1",
+    "s.dregla.1",
+    "s.bitring.1",
+    "s.främlingsrädd.1",
+    "s.moped.1",
+    "s.minnesutredning.1",
+    "s.bromsmedicin.1"
+   ],
+   "sources": [
+    [
+     "m.spadbarnstid",
+     6
+    ],
+    [
+     "m.minnesforandringar",
+     2
+    ],
+    [
+     "m.ungdomars-intressen",
+     1
+    ],
+    [
+     "m.sjalvstandighet-hos-unga",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 127,
+   "area": "R01-A05",
+   "topic": "R01-A05-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.bibliotekstjanster",
+   "moduleId": "m.bibliotekstjanster",
+   "workTitle": "Bibliotekstjänster",
+   "words": [
+    "s.lånetid.1",
+    "s.låna-om.1",
+    "s.reservera.1",
+    "s.e-bok.1",
+    "s.låneautomat.1",
+    "s.återlämningsautomat.1",
+    "s.studieplats.1",
+    "s.fjärrlån.1",
+    "s.svartjobb.1",
+    "s.concealer.1"
+   ],
+   "sources": [
+    [
+     "m.bibliotekstjanster",
+     8
+    ],
+    [
+     "m.skatt-pa-inkomsten",
+     1
+    ],
+    [
+     "m.smink-och-kosmetika",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 128,
+   "area": "R08-A06",
+   "topic": "R08-A06-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.baturer",
+   "moduleId": "m.baturer",
+   "workTitle": "Båtturer",
+   "words": [
+    "s.båttur.1",
+    "s.motorbåt.1",
+    "s.sälsafari.1",
+    "s.segelbåt.1",
+    "s.ombord.1",
+    "s.däck.2",
+    "s.väja.1",
+    "s.promillegräns.1",
+    "s.förtöja.1",
+    "s.sädesärla.1"
+   ],
+   "sources": [
+    [
+     "m.baturer",
+     9
+    ],
+    [
+     "m.smafaglar-i-sverige",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 129,
+   "area": "R01-A06",
+   "topic": "R01-A06-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.pass-och-resehandlingar",
+   "moduleId": "m.pass-och-resehandlingar",
+   "workTitle": "Pass och resehandlingar",
+   "words": [
+    "s.visum.1",
+    "s.passkontroll.1",
+    "s.gränskontroll.1",
+    "s.Schengenområdet.1",
+    "s.resehandling.1",
+    "s.reseförsäkring.1",
+    "s.förtulla.1",
+    "s.valfri-avgång.1",
+    "s.ersättningstrafik.1",
+    "s.puder.1"
+   ],
+   "sources": [
+    [
+     "m.pass-och-resehandlingar",
+     7
+    ],
+    [
+     "m.forsening-och-ombokning",
+     2
+    ],
+    [
+     "m.reseforsakring",
+     1
+    ],
+    [
+     "m.smink-och-kosmetika",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 130,
+   "area": "R02-A06",
+   "topic": "R02-A06-T04",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.studieteknik",
+   "moduleId": "m.studieteknik",
+   "workTitle": "Studieteknik",
+   "words": [
+    "s.studieteknik.1",
+    "s.läsa-på.1",
+    "s.ålder-är-bara-en-siffra.1",
+    "s.färdtjänst.1",
+    "s.seniorboende.1",
+    "s.balanssinne.1",
+    "s.skröplig.1",
+    "s.hålla-sig-i-form.1",
+    "s.minnesstöd.1",
+    "s.minnesträning.1"
+   ],
+   "sources": [
+    [
+     "m.kroppens-aldrande",
+     3
+    ],
+    [
+     "m.studieteknik",
+     2
+    ],
+    [
+     "m.aldres-vardag",
+     2
+    ],
+    [
+     "m.minnesforandringar",
+     2
+    ],
+    [
+     "m.alder-och-livserfarenhet",
+     1
+    ],
+    [
+     "m.kollektivtrafikens-ansvar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 131,
+   "area": "R08-A02",
+   "topic": "R08-A02-T01",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.dynamik-och-klang",
+   "moduleId": "m.dynamik-och-klang",
+   "workTitle": "Dynamik och klang",
+   "words": [
+    "s.klinga-verb.1",
+    "s.tona-bort.1",
+    "s.tystna.1",
+    "s.skrälla.1",
+    "s.artikulera.1",
+    "s.fågelbord.1",
+    "s.trål.1",
+    "s.nektargömme.1",
+    "s.blomskaft.1",
+    "s.häxring.1"
+   ],
+   "sources": [
+    [
+     "m.dynamik-och-klang",
+     4
+    ],
+    [
+     "m.blommans-delar",
+     2
+    ],
+    [
+     "m.uttal-i-sammanhangande-tal",
+     1
+    ],
+    [
+     "m.regi-och-repetition",
+     1
+    ],
+    [
+     "m.smafaglar-i-sverige",
+     1
+    ],
+    [
+     "m.mycel-och-sporer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 132,
+   "area": "R01-A04",
+   "topic": "R01-A04-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.att-hinna-och-forsena-sig",
+   "moduleId": "m.att-hinna-och-forsena-sig",
+   "workTitle": "Att hinna och försena sig",
+   "words": [
+    "s.rouge.1",
+    "s.ögonskugga.1",
+    "s.kajal.1",
+    "s.mascara.1",
+    "s.parfymeri.1",
+    "s.parfymflaska.1",
+    "s.eau-de-toilette.1",
+    "s.doftprov.1",
+    "s.citrus.1",
+    "s.doftnot.1"
+   ],
+   "sources": [
+    [
+     "m.parfym-och-doft",
+     6
+    ],
+    [
+     "m.smink-och-kosmetika",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 133,
+   "area": "R02-A03",
+   "topic": "R02-A03-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.press-och-krav",
+   "moduleId": "m.press-och-krav",
+   "workTitle": "Press och krav",
+   "words": [
+    "s.svalg.1",
+    "s.struphuvud.1",
+    "s.bihåla.1",
+    "s.inhalator.1",
+    "s.lungkapacitet.1",
+    "s.rökare.1",
+    "s.artros.1",
+    "s.reumatism.1",
+    "s.ledinflammation.1",
+    "s.avgifta.1"
+   ],
+   "sources": [
+    [
+     "m.lungor-och-luftvagar",
+     6
+    ],
+    [
+     "m.leder-och-ledband",
+     3
+    ],
+    [
+     "m.lever-och-gallblasa",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 134,
+   "area": "R08-A02",
+   "topic": "R08-A02-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.teaterkritik",
+   "moduleId": "m.teaterkritik",
+   "workTitle": "Teaterkritik",
+   "words": [
+    "s.uppsättning.2",
+    "s.spelglädje.1",
+    "s.fars.1",
+    "s.succé.1",
+    "s.flopp.1",
+    "s.uruppförande.1",
+    "s.scenarbetare.1",
+    "s.dockteater.1",
+    "s.friluftsteater.1",
+    "s.fjärde-väggen.1"
+   ],
+   "sources": [
+    [
+     "m.teaterkritik",
+     5
+    ],
+    [
+     "m.scen-och-scenografi",
+     4
+    ],
+    [
+     "m.dirigent-och-orkester",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 135,
+   "area": "R01-A06",
+   "topic": "R01-A06-T03",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a06-t03.1",
+   "moduleId": null,
+   "workTitle": "Bil & vardagskörning, fortsättning 1",
+   "words": [
+    "s.företräde.1",
+    "s.väjningsplikt.1",
+    "s.högerregeln.1",
+    "s.trafikerad.1",
+    "s.gångtunnel.1",
+    "s.gångbro.1",
+    "s.refug.1",
+    "s.obevakat-övergångsställe.1",
+    "s.registreringsskylt.1",
+    "s.motorhuv.1"
+   ],
+   "sources": [
+    [
+     "m.gangvagar-och-overgangsstallen",
+     5
+    ],
+    [
+     "m.korsningar-och-rondeller",
+     3
+    ],
+    [
+     "m.bilens-delar",
+     2
+    ],
+    [
+     "m.beskriva-en-stadsdel",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 136,
+   "area": "R02-A01",
+   "topic": "R02-A01-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.fortplantningsorgan",
+   "moduleId": "m.fortplantningsorgan",
+   "workTitle": "Fortplantningsorgan",
+   "words": [
+    "s.könsorgan.1",
+    "s.underliv.1",
+    "s.livmoder.1",
+    "s.äggstock.1",
+    "s.slida.1",
+    "s.penis.1",
+    "s.testikel.1",
+    "s.ägglossning.1",
+    "s.menscykel.1",
+    "s.preventivmedel.1"
+   ],
+   "sources": [
+    [
+     "m.fortplantningsorgan",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 137,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.sommarblommor",
+   "moduleId": "m.sommarblommor",
+   "workTitle": "Sommarblommor",
+   "words": [
+    "s.vildblomma.1",
+    "s.prästkrage.1",
+    "s.blåklocka.1",
+    "s.smörblomma.1",
+    "s.vallmo.1",
+    "s.kornblåla.1",
+    "s.rallarros.1",
+    "s.midsommarblomster.1",
+    "s.linnea.1",
+    "s.kaprifol.1"
+   ],
+   "sources": [
+    [
+     "m.sommarblommor",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 138,
+   "area": "R03-A06",
+   "topic": "R03-A06-T03",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.inlagg-och-kommentarer",
+   "moduleId": null,
+   "workTitle": "Inlägg och kommentarer",
+   "words": [
+    "s.filterbubbla.1",
+    "s.beroendeframkallande.1",
+    "s.näthat.1",
+    "s.nätmobbning.1",
+    "s.nättroll.1",
+    "s.deklarera.2",
+    "s.skatteåterbäring.1",
+    "s.kvarskatt.1",
+    "s.skattefri.1",
+    "s.skattepliktig.1"
+   ],
+   "sources": [
+    [
+     "m.skatt-pa-inkomsten",
+     5
+    ],
+    [
+     "m.digitala-konflikter",
+     3
+    ],
+    [
+     "m.algoritmer-och-floden",
+     2
+    ],
+    [
+     "m.biverkningar-och-varningar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 139,
+   "area": "R01-A06",
+   "topic": "R01-A06-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.trafikskyltar-i-vardagen",
+   "moduleId": null,
+   "workTitle": "Trafikskyltar i vardagen",
+   "words": [
+    "s.enkelriktad.1",
+    "s.återvändsgata.1",
+    "s.infart-förbjuden.1",
+    "s.parkering-förbjuden.1",
+    "s.stannande-förbjudet.1",
+    "s.huvudled.1",
+    "s.mysk.1",
+    "s.träig.1",
+    "s.intensiv.1",
+    "s.hålla-i-sig.1"
+   ],
+   "sources": [
+    [
+     "m.trafikskyltar-i-vardagen",
+     6
+    ],
+    [
+     "m.parfym-och-doft",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 140,
+   "area": "R05-A03",
+   "topic": "R05-A03-T01",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.havslevande-daggdjur",
+   "moduleId": "m.havslevande-daggdjur",
+   "workTitle": "Havslevande däggdjur",
+   "words": [
+    "s.delfin.1",
+    "s.späckhuggare.1",
+    "s.sporspridning.1",
+    "s.sporavtryck.1",
+    "s.värdträd.1",
+    "s.utbyte.1",
+    "s.svamptur.1",
+    "s.svampstuvning.1",
+    "s.jaktsäsong.1",
+    "s.genomskärning.1"
+   ],
+   "sources": [
+    [
+     "m.mycel-och-sporer",
+     4
+    ],
+    [
+     "m.havslevande-daggdjur",
+     2
+    ],
+    [
+     "m.matsvampar-i-sverige",
+     2
+    ],
+    [
+     "m.svampplockning-och-sakerhet",
+     1
+    ],
+    [
+     "m.svampens-byggnad",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 141,
+   "area": "R02-A06",
+   "topic": "R02-A06-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.aldres-vardag",
+   "moduleId": "m.aldres-vardag",
+   "workTitle": "Äldres vardag",
+   "words": [
+    "s.senior.1",
+    "s.hålla-igång.1",
+    "s.middagsvila.1",
+    "s.korsord.1",
+    "s.vattengympa.1",
+    "s.pensionärsförening.1",
+    "s.studiecirkel.1",
+    "s.pensionärsrabatt.1",
+    "s.rollator.1",
+    "s.fixartjänst.1"
+   ],
+   "sources": [
+    [
+     "m.aldres-vardag",
+     10
+    ],
+    [
+     "m.kursverksamhet",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 142,
+   "area": "R01-A03",
+   "topic": "R01-A03-T03",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.syntetiska-textilmaterial",
+   "moduleId": "m.syntetiska-textilmaterial",
+   "workTitle": "Syntetiska textilmaterial",
+   "words": [
+    "s.akryl.1",
+    "s.elastan.1",
+    "s.viskos.1",
+    "s.badbyxor.1",
+    "s.petflaska.1",
+    "s.miljövänlig.1",
+    "s.skokräm.1",
+    "s.fälla-upp.1",
+    "s.fälla-ihop.1",
+    "s.glömma-kvar.1"
+   ],
+   "sources": [
+    [
+     "m.syntetiska-textilmaterial",
+     6
+    ],
+    [
+     "m.balten-och-sma-tillbehor",
+     3
+    ],
+    [
+     "m.vardagsskor-och-kangor",
+     1
+    ],
+    [
+     "m.packningslista",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 143,
+   "area": "R08-A03",
+   "topic": "R08-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.logotyper-och-symboler",
+   "moduleId": "m.logotyper-och-symboler",
+   "workTitle": "Logotyper och symboler",
+   "words": [
+    "s.piktogram.1",
+    "s.emblem.1",
+    "s.vapensköld.1",
+    "s.monogram.1",
+    "s.design.1",
+    "s.beställare.1",
+    "s.designa.1",
+    "s.stiliserad.1",
+    "s.igenkännbar.1",
+    "s.ljusmätare.1"
+   ],
+   "sources": [
+    [
+     "m.logotyper-och-symboler",
+     9
+    ],
+    [
+     "m.blandare-och-slutartid",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 144,
+   "area": "R02-A01",
+   "topic": "R02-A01-T05",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.hormoner-och-reglering",
+   "moduleId": "m.hormoner-och-reglering",
+   "workTitle": "Hormoner och reglering",
+   "words": [
+    "s.sockerkick.1",
+    "s.kortisol.1",
+    "s.stresshormon.1",
+    "s.östrogen.1",
+    "s.testosteron.1",
+    "s.hormonbalans.1",
+    "s.sömnmedel.1",
+    "s.vätskebrist.1",
+    "s.luftbrist.1",
+    "s.gallblåsa.1"
+   ],
+   "sources": [
+    [
+     "m.hormoner-och-reglering",
+     6
+    ],
+    [
+     "m.somn-och-vakenhet",
+     1
+    ],
+    [
+     "m.kroppstemperatur-och-svettning",
+     1
+    ],
+    [
+     "m.andningens-forlopp",
+     1
+    ],
+    [
+     "m.lever-och-gallblasa",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 145,
+   "area": "R01-A05",
+   "topic": "R01-A05-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.paketstorlekar",
+   "moduleId": "m.paketstorlekar",
+   "workTitle": "Paketstorlekar",
+   "words": [
+    "s.paketstorlek.1",
+    "s.maxmått.1",
+    "s.skrymmande.1",
+    "s.storbrev.1",
+    "s.varubrev.1",
+    "s.packa-in.1",
+    "s.fylla-ut.1",
+    "s.packtejp.1",
+    "s.tejpa-igen.1",
+    "s.varsamt.1"
+   ],
+   "sources": [
+    [
+     "m.paketstorlekar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 146,
+   "area": "R08-A02",
+   "topic": "R08-A02-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.musikaliska-uttryck",
+   "moduleId": "m.musikaliska-uttryck",
+   "workTitle": "Musikaliska uttryck",
+   "words": [
+    "s.inlevelse.1",
+    "s.vibrato.1",
+    "s.legato.1",
+    "s.staccato.1",
+    "s.melankolisk.1",
+    "s.vissla.1",
+    "s.örhänge.2",
+    "s.ackord.1",
+    "s.grundton.1",
+    "s.grepp.3"
+   ],
+   "sources": [
+    [
+     "m.musikaliska-uttryck",
+     5
+    ],
+    [
+     "m.harmonier-och-ackord",
+     3
+    ],
+    [
+     "m.melodi-och-rytm",
+     2
+    ],
+    [
+     "m.trablasinstrument",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 147,
+   "area": "R02-A02",
+   "topic": "R02-A02-T04",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a02-t04.1",
+   "moduleId": null,
+   "workTitle": "Läkemedel & behandling, fortsättning 1",
+   "words": [
+    "s.utgångsdatum.1",
+    "s.oåtkomlig.1",
+    "s.generika.1",
+    "s.läkemedelsförmån.1",
+    "s.mätsked.1",
+    "s.på-fastande-mage.1",
+    "s.i-samband-med-måltid.1",
+    "s.läkemedelsgenomgång.1",
+    "s.resevaccin.1",
+    "s.vaccinationskort.1"
+   ],
+   "sources": [
+    [
+     "m.dosering-och-intervall",
+     3
+    ],
+    [
+     "m.tabletter-och-kapslar",
+     2
+    ],
+    [
+     "m.recept-och-apotek",
+     2
+    ],
+    [
+     "m.vaccination-och-injektion",
+     2
+    ],
+    [
+     "m.folja-en-behandling",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 148,
+   "area": "R01-A03",
+   "topic": "R01-A03-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.bomull-och-linne",
+   "moduleId": "m.bomull-och-linne",
+   "workTitle": "Bomull och linne",
+   "words": [
+    "s.naturfiber.1",
+    "s.bomullsfält.1",
+    "s.färga.1",
+    "s.denim.1",
+    "s.manchester.1",
+    "s.flanell.1",
+    "s.trikå.1",
+    "s.canvas.1",
+    "s.linneduk.1",
+    "s.tygbit.1"
+   ],
+   "sources": [
+    [
+     "m.bomull-och-linne",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 149,
+   "area": "R08-A02",
+   "topic": "R08-A02-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.elektroniska-instrument",
+   "moduleId": "m.elektroniska-instrument",
+   "workTitle": "Elektroniska instrument",
+   "words": [
+    "s.synt.1",
+    "s.keyboard.1",
+    "s.trummaskin.1",
+    "s.ratt.2",
+    "s.effektpedal.1",
+    "s.distorsion.1",
+    "s.theremin.1",
+    "s.kompa.1",
+    "s.skära-sig.2",
+    "s.kryss.2"
+   ],
+   "sources": [
+    [
+     "m.elektroniska-instrument",
+     7
+    ],
+    [
+     "m.harmonier-och-ackord",
+     2
+    ],
+    [
+     "m.gitarr-och-bas",
+     1
+    ],
+    [
+     "m.jazz-och-blues",
+     1
+    ],
+    [
+     "m.noter-och-pauser",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 150,
+   "area": "R02-A04",
+   "topic": "R02-A04-T04",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.sma-barns-utveckling",
+   "moduleId": null,
+   "workTitle": "Små barns utveckling",
+   "words": [
+    "s.språkutveckling.1",
+    "s.jollra.1",
+    "s.grovmotorik.1",
+    "s.finmotorik.1",
+    "s.ta-sina-första-steg.1",
+    "s.få-tänder.1",
+    "s.självständig.1",
+    "s.trotsålder.1",
+    "s.gallgång.1",
+    "s.gallsten.1"
+   ],
+   "sources": [
+    [
+     "m.sma-barns-utveckling",
+     8
+    ],
+    [
+     "m.rorelser-och-rorelseomfang",
+     2
+    ],
+    [
+     "m.lever-och-gallblasa",
+     2
+    ],
+    [
+     "m.cv-och-personligt-brev",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 151,
+   "area": "R01-A05",
+   "topic": "R01-A05-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.leveransalternativ",
+   "moduleId": "m.leveransalternativ",
+   "workTitle": "Leveransalternativ",
+   "words": [
+    "s.leveransalternativ.1",
+    "s.standardleverans.1",
+    "s.expressleverans.1",
+    "s.hemleverans.1",
+    "s.kvällsleverans.1",
+    "s.tidsfönster.1",
+    "s.budfirma.1",
+    "s.utanför-dörren.1",
+    "s.hämta-i-butik.1",
+    "s.beställningsvara.1"
+   ],
+   "sources": [
+    [
+     "m.leveransalternativ",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 152,
+   "area": "R03-A03",
+   "topic": "R03-A03-T02",
+   "track": "samhalle",
+   "kind": "utjämnad",
+   "planId": "m.arbetsplatskonflikter",
+   "moduleId": "m.arbetsplatskonflikter",
+   "workTitle": "Arbetsplatskonflikter",
+   "words": [
+    "s.arbetsklimat.1",
+    "s.samarbetssvårigheter.1",
+    "s.trakasseri.1",
+    "s.kränkande-särbehandling.1",
+    "s.personalavdelning.1",
+    "s.fackligt-ombud.1",
+    "s.konflikthantering.1",
+    "s.sjukanmäla.1",
+    "s.sjukskriven.1",
+    "s.sjukintyg.1"
+   ],
+   "sources": [
+    [
+     "m.arbetsplatskonflikter",
+     7
+    ],
+    [
+     "m.semester-och-ledighet",
+     3
+    ],
+    [
+     "m.idrottens-etik-och-fair-play",
+     1
+    ],
+    [
+     "m.besked-och-uppfoljning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 153,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.vilda-varblommor",
+   "moduleId": "m.vilda-varblommor",
+   "workTitle": "Vilda vårblommor",
+   "words": [
+    "s.vårblomma.1",
+    "s.slå-ut.1",
+    "s.vitsippsbacke.1",
+    "s.blåsippa.1",
+    "s.tussilago.1",
+    "s.gullviva.1",
+    "s.kabbleka.1",
+    "s.harsyra.1",
+    "s.liljekonvalj.1",
+    "s.styvmorsviol.1"
+   ],
+   "sources": [
+    [
+     "m.vilda-varblommor",
+     10
+    ],
+    [
+     "m.giftiga-vaxter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 154,
+   "area": "R01-A03",
+   "topic": "R01-A03-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.plagg-som-sitter-lost-eller-tajt",
+   "moduleId": "m.plagg-som-sitter-lost-eller-tajt",
+   "workTitle": "Plagg som sitter löst eller tajt",
+   "words": [
+    "s.passform.1",
+    "s.tajt.1",
+    "s.lös.1",
+    "s.åtsittande.1",
+    "s.säckig.1",
+    "s.oversize.1",
+    "s.slimmad.1",
+    "s.figurnära.1",
+    "s.sitta-åt.1",
+    "s.strama.1"
+   ],
+   "sources": [
+    [
+     "m.plagg-som-sitter-lost-eller-tajt",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 155,
+   "area": "R02-A03",
+   "topic": "R02-A03-T04",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.noggrann-och-slarvig",
+   "moduleId": "m.noggrann-och-slarvig",
+   "workTitle": "Noggrann och slarvig",
+   "words": [
+    "s.bukhåla.1",
+    "s.gulsot.1",
+    "s.fettlever.1",
+    "s.skrumplever.1",
+    "s.levervärde.1",
+    "s.förstoppning.1",
+    "s.stickig.1",
+    "s.ögonhåla.1",
+    "s.ögonglob.1",
+    "s.ögonvita.1"
+   ],
+   "sources": [
+    [
+     "m.lever-och-gallblasa",
+     5
+    ],
+    [
+     "m.ogats-delar",
+     3
+    ],
+    [
+     "m.mage-och-tarmar",
+     1
+    ],
+    [
+     "m.barrtrad",
+     1
+    ],
+    [
+     "m.kansel-och-beroring",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 156,
+   "area": "R08-A06",
+   "topic": "R08-A06-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.skargardsutflykter",
+   "moduleId": "m.skargardsutflykter",
+   "workTitle": "Skärgårdsutflykter",
+   "words": [
+    "s.innerskärgård.1",
+    "s.ångbåtsbrygga.1",
+    "s.sjöbod.1",
+    "s.rökeri.1",
+    "s.vindskyddad.1",
+    "s.kobbe.1",
+    "s.naturhamn.1",
+    "s.gästhamn.1",
+    "s.hamnkrog.1",
+    "s.orientera-kartan.1"
+   ],
+   "sources": [
+    [
+     "m.skargardsutflykter",
+     9
+    ],
+    [
+     "m.karta-och-kompass",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 157,
+   "area": "R01-A05",
+   "topic": "R01-A05-T04",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.produktbeskrivningar-och-recensioner",
+   "moduleId": "m.produktbeskrivningar-och-recensioner",
+   "workTitle": "Produktbeskrivningar och recensioner",
+   "words": [
+    "s.produktbeskrivning.1",
+    "s.stämma-med.1",
+    "s.kundomdöme.1",
+    "s.verifierad.1",
+    "s.sponsrad.1",
+    "s.tampong.1",
+    "s.delbetalning.1",
+    "s.orderbekräftelse.1",
+    "s.ordernummer.1",
+    "s.ansiktsmask.1"
+   ],
+   "sources": [
+    [
+     "m.produktbeskrivningar-och-recensioner",
+     5
+    ],
+    [
+     "m.varukorg-och-kassa",
+     3
+    ],
+    [
+     "m.sokmotorer",
+     1
+    ],
+    [
+     "m.apotek-och-hygienbutiker",
+     1
+    ],
+    [
+     "m.hudvardsrutiner",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 158,
+   "area": "R02-A06",
+   "topic": "R02-A06-T04",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a06-t04.2",
+   "moduleId": null,
+   "workTitle": "Lärande & färdigheter, fortsättning 2",
+   "words": [
+    "s.bekanta-sig-med.1",
+    "s.inlärningskurva.1",
+    "s.öppna-dörrar.1",
+    "s.överträffa.1",
+    "s.behärska.1",
+    "s.ha-koll-på.1",
+    "s.briljera.1",
+    "s.bemöta.1",
+    "s.omsorg.2",
+    "s.bo-kvar-hemma.1"
+   ],
+   "sources": [
+    [
+     "m.att-beharska-en-fardighet",
+     3
+    ],
+    [
+     "m.lara-sig-nagot-nytt",
+     2
+    ],
+    [
+     "m.vard-och-omsorg",
+     2
+    ],
+    [
+     "m.mentorskap",
+     1
+    ],
+    [
+     "m.utvardera-framsteg",
+     1
+    ],
+    [
+     "m.att-beskriva-en-reseupplevelse",
+     1
+    ],
+    [
+     "m.minnesforandringar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 159,
+   "area": "R08-A03",
+   "topic": "R08-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.illustration",
+   "moduleId": "m.illustration",
+   "workTitle": "Illustration",
+   "words": [
+    "s.rörelseoskärpa.1",
+    "s.vektorgrafik.1",
+    "s.detaljrik.1",
+    "s.omslag.1",
+    "s.serietecknare.1",
+    "s.seriefigur.1",
+    "s.varumärkesidentitet.1",
+    "s.grafisk-manual.1",
+    "s.designbyrå.1",
+    "s.visitkort.1"
+   ],
+   "sources": [
+    [
+     "m.illustration",
+     5
+    ],
+    [
+     "m.varumarkesidentitet",
+     4
+    ],
+    [
+     "m.blandare-och-slutartid",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 160,
+   "area": "R01-A03",
+   "topic": "R01-A03-T04",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a03-t04.2",
+   "moduleId": null,
+   "workTitle": "Storlek & passform, fortsättning 2",
+   "words": [
+    "s.få-duga.1",
+    "s.liten-i-storleken.1",
+    "s.stor-i-storleken.1",
+    "s.växa-ur.1",
+    "s.veck.1",
+    "s.glappa.1",
+    "s.pösa.1",
+    "s.stretchig.1",
+    "s.sitta-som-gjuten.1",
+    "s.rörelsefrihet.1"
+   ],
+   "sources": [
+    [
+     "m.plagg-som-sitter-lost-eller-tajt",
+     5
+    ],
+    [
+     "m.kladstorlekar-och-matt",
+     3
+    ],
+    [
+     "m.andra-och-laga-plagg",
+     1
+    ],
+    [
+     "m.sommar-och-detaljer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 161,
+   "area": "R02-A04",
+   "topic": "R02-A04-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.student-och-examen",
+   "moduleId": "m.student-och-examen",
+   "workTitle": "Student och examen",
+   "words": [
+    "s.ta-studenten.1",
+    "s.studentmössa.1",
+    "s.utspring.1",
+    "s.studentskylt.1",
+    "s.studentflak.1",
+    "s.tuta.1",
+    "s.studentmottagning.1",
+    "s.nyutexaminerad.1",
+    "s.examensceremoni.1",
+    "s.pupill.1"
+   ],
+   "sources": [
+    [
+     "m.student-och-examen",
+     9
+    ],
+    [
+     "m.ogats-delar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 162,
+   "area": "R08-A04",
+   "topic": "R08-A04-T06",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.idrottsskador-och-sakerhet",
+   "moduleId": "m.idrottsskador-och-sakerhet",
+   "workTitle": "Idrottsskador och säkerhet",
+   "words": [
+    "s.idrottsskada.1",
+    "s.benskydd.1",
+    "s.tejpa.2",
+    "s.skadeförebyggande.1",
+    "s.kylspray.1",
+    "s.överbelastningsskada.1",
+    "s.bår.1",
+    "s.löpteknik.1",
+    "s.steglängd.2",
+    "s.stegfrekvens.1"
+   ],
+   "sources": [
+    [
+     "m.idrottsskador-och-sakerhet",
+     7
+    ],
+    [
+     "m.lopningens-teknik",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 163,
+   "area": "R03-A03",
+   "topic": "R03-A03-T01",
+   "track": "samhalle",
+   "kind": "ren",
+   "planId": "m.lan-och-amortering",
+   "moduleId": "m.lan-och-amortering",
+   "workTitle": "Lån och amortering",
+   "words": [
+    "s.långivare.1",
+    "s.kontantinsats.1",
+    "s.lånelöfte.1",
+    "s.kreditprövning.1",
+    "s.kreditupplysning.1",
+    "s.fast-ränta.1",
+    "s.rörlig-ränta.1",
+    "s.amortera.1",
+    "s.tjänstledighet.1",
+    "s.driven.1"
+   ],
+   "sources": [
+    [
+     "m.lan-och-amortering",
+     8
+    ],
+    [
+     "m.bostadsratt-och-forening",
+     1
+    ],
+    [
+     "m.semester-och-ledighet",
+     1
+    ],
+    [
+     "m.cv-och-personligt-brev",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 164,
+   "area": "R01-A05",
+   "topic": "R01-A05-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.forsenat-eller-saknat-paket",
+   "moduleId": null,
+   "workTitle": "Försenat eller saknat paket",
+   "words": [
+    "s.leveransproblem.1",
+    "s.saknad.1",
+    "s.komma-bort.1",
+    "s.felsorterad.1",
+    "s.spårlöst.1",
+    "s.fraktbolag.1",
+    "s.efterforska.1",
+    "s.efterforskning.1",
+    "s.missad-leverans.1",
+    "s.transportskada.1"
+   ],
+   "sources": [
+    [
+     "m.forsenat-eller-saknat-paket",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 165,
+   "area": "R02-A06",
+   "topic": "R02-A06-T03",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.alder-och-livserfarenhet",
+   "moduleId": null,
+   "workTitle": "Ålder och livserfarenhet",
+   "words": [
+    "s.med-åren.1",
+    "s.livsklok.1",
+    "s.tidsvittne.1",
+    "s.berika.1",
+    "s.levnadsår.1",
+    "s.i-hög-ålder.1",
+    "s.hundraåring.1",
+    "s.livets-höst.1",
+    "s.vårdbiträde.1",
+    "s.omvårdnad.1"
+   ],
+   "sources": [
+    [
+     "m.alder-och-livserfarenhet",
+     8
+    ],
+    [
+     "m.vard-och-omsorg",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 166,
+   "area": "R05-A03",
+   "topic": "R05-A03-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.daggdjurens-anpassningar",
+   "moduleId": "m.daggdjurens-anpassningar",
+   "workTitle": "Däggdjurens anpassningar",
+   "words": [
+    "s.varmblodig.1",
+    "s.gå-i-ide.1",
+    "s.vinterdvala.1",
+    "s.morrhår.1",
+    "s.ekolokalisering.1",
+    "s.viltolycka.1",
+    "s.viltstängsel.1",
+    "s.mullvad.1",
+    "s.vessla.1",
+    "s.hermelin.1"
+   ],
+   "sources": [
+    [
+     "m.daggdjurens-anpassningar",
+     5
+    ],
+    [
+     "m.gnagare-och-smadaggdjur",
+     3
+    ],
+    [
+     "m.vanliga-svenska-daggdjur",
+     2
+    ],
+    [
+     "m.vaxelvarm-anpassning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 167,
+   "area": "R01-A03",
+   "topic": "R01-A03-T03",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.monster-och-texturer",
+   "moduleId": null,
+   "workTitle": "Mönster och texturer",
+   "words": [
+    "s.prickig.1",
+    "s.blommig.1",
+    "s.rutmönster.1",
+    "s.leopardmönster.1",
+    "s.tryck.1",
+    "s.textur.1",
+    "s.sträv.1",
+    "s.luddig.1",
+    "s.glansig.1",
+    "s.ribbad.1"
+   ],
+   "sources": [
+    [
+     "m.monster-och-texturer",
+     10
+    ],
+    [
+     "m.textur-och-yta",
+     2
+    ],
+    [
+     "m.skalbaggar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 168,
+   "area": "R08-A02",
+   "topic": "R08-A02-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.kostym-och-mask",
+   "moduleId": "m.kostym-och-mask",
+   "workTitle": "Kostym och mask",
+   "words": [
+    "s.kostym.2",
+    "s.kostymör.1",
+    "s.kostymskiss.1",
+    "s.korsett.1",
+    "s.mask.3",
+    "s.maskör.1",
+    "s.smink.1",
+    "s.lösskägg.1",
+    "s.loge.1",
+    "s.rolltolkning.1"
+   ],
+   "sources": [
+    [
+     "m.kostym-och-mask",
+     9
+    ],
+    [
+     "m.smink-och-kosmetika",
+     1
+    ],
+    [
+     "m.roller-och-rolltolkning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 169,
+   "area": "R02-A03",
+   "topic": "R02-A03-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.stressreaktioner",
+   "moduleId": null,
+   "workTitle": "Stressreaktioner",
+   "words": [
+    "s.iris.1",
+    "s.hornhinna.1",
+    "s.synnerv.1",
+    "s.näthinna.1",
+    "s.tårkanal.1",
+    "s.tårvätska.1",
+    "s.kroppsvärme.1",
+    "s.svettning.1",
+    "s.transpirera.1",
+    "s.kallsvettas.1"
+   ],
+   "sources": [
+    [
+     "m.ogats-delar",
+     6
+    ],
+    [
+     "m.kroppstemperatur-och-svettning",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 170,
+   "area": "R01-A05",
+   "topic": "R01-A05-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.bokningar-och-avbokningar",
+   "moduleId": "m.bokningar-och-avbokningar",
+   "workTitle": "Bokningar och avbokningar",
+   "words": [
+    "s.boka-online.1",
+    "s.bokningssystem.1",
+    "s.boka-upp.1",
+    "s.avbokning.1",
+    "s.avbokningsregel.1",
+    "s.sen-avbokning.1",
+    "s.avbokningsavgift.1",
+    "s.utebliven.1",
+    "s.återbud.1",
+    "s.byta-dragkedja.1"
+   ],
+   "sources": [
+    [
+     "m.bokningar-och-avbokningar",
+     9
+    ],
+    [
+     "m.kemtvatt-och-skradderi",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 171,
+   "area": "R05-A04",
+   "topic": "R05-A04-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.skadedjur-och-vaxtsjukdomar",
+   "moduleId": "m.skadedjur-och-vaxtsjukdomar",
+   "workTitle": "Skadedjur och växtsjukdomar",
+   "words": [
+    "s.angripa.2",
+    "s.nyttodjur.1",
+    "s.växtsjukdom.1",
+    "s.gråmögel.1",
+    "s.missfärgad.1",
+    "s.såpvatten.1",
+    "s.fiberduk.1",
+    "s.pallkrage.1",
+    "s.hålla-sig.1",
+    "s.salva.1"
+   ],
+   "sources": [
+    [
+     "m.skadedjur-och-vaxtsjukdomar",
+     7
+    ],
+    [
+     "m.nedbrytare-i-naturen",
+     1
+    ],
+    [
+     "m.sa-och-plantera",
+     1
+    ],
+    [
+     "m.skorda-och-forvara",
+     1
+    ],
+    [
+     "m.salvor-och-inhalatorer",
+     1
+    ],
+    [
+     "m.medicinalvaxter-och-kryddorter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 172,
+   "area": "R02-A06",
+   "topic": "R02-A06-T01",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.tonar-och-pubertet",
+   "moduleId": null,
+   "workTitle": "Tonår och pubertet",
+   "words": [
+    "s.hemsjukvård.1",
+    "s.dagverksamhet.1",
+    "s.korttidsboende.1",
+    "s.anhörigvårdare.1",
+    "s.bonusfamilj.1",
+    "s.bollplank.1",
+    "s.tjänstepension.1",
+    "s.huttra.1",
+    "s.frysa-om.1",
+    "s.förfrysning.1"
+   ],
+   "sources": [
+    [
+     "m.vard-och-omsorg",
+     4
+    ],
+    [
+     "m.kroppstemperatur-och-svettning",
+     3
+    ],
+    [
+     "m.bilda-familj",
+     1
+    ],
+    [
+     "m.mentorskap",
+     1
+    ],
+    [
+     "m.pension-och-pensionering",
+     1
+    ],
+    [
+     "m.lon-och-formaner",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 173,
+   "area": "R01-A03",
+   "topic": "R01-A03-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.besoka-frisoren",
+   "moduleId": "m.besoka-frisoren",
+   "workTitle": "Besöka frisören",
+   "words": [
+    "s.frisör.1",
+    "s.frisörsalong.1",
+    "s.frisörstol.1",
+    "s.klippning.1",
+    "s.skyddskappa.1",
+    "s.hårtvätt.1",
+    "s.klippa-sig.1",
+    "s.toppa.1",
+    "s.trimma.1",
+    "s.tunna-ur.1"
+   ],
+   "sources": [
+    [
+     "m.besoka-frisoren",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 174,
+   "area": "R08-A03",
+   "topic": "R08-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.layout-och-rutnat",
+   "moduleId": "m.layout-och-rutnat",
+   "workTitle": "Layout och rutnät",
+   "words": [
+    "s.uppslag.1",
+    "s.luftig.2",
+    "s.trycksak.1",
+    "s.porträttläge.1",
+    "s.slutartid.1",
+    "s.ljuskänslighet.1",
+    "s.överexponerad.1",
+    "s.underexponerad.1",
+    "s.exponering.2",
+    "s.exponera.2"
+   ],
+   "sources": [
+    [
+     "m.blandare-och-slutartid",
+     6
+    ],
+    [
+     "m.layout-och-rutnat",
+     3
+    ],
+    [
+     "m.scrapbooking",
+     1
+    ],
+    [
+     "m.skarpedjup",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 175,
+   "area": "R02-A04",
+   "topic": "R02-A04-T05",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.dop-och-namngivning",
+   "moduleId": "m.dop-och-namngivning",
+   "workTitle": "Dop och namngivning",
+   "words": [
+    "s.döpa.1",
+    "s.dopfunt.1",
+    "s.dopklänning.1",
+    "s.dopfest.1",
+    "s.gudförälder.1",
+    "s.gudbarn.1",
+    "s.dopgåva.1",
+    "s.namngivning.1",
+    "s.namnceremoni.1",
+    "s.namnförslag.1"
+   ],
+   "sources": [
+    [
+     "m.dop-och-namngivning",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 176,
+   "area": "R01-A05",
+   "topic": "R01-A05-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.angerratt-och-retur",
+   "moduleId": "m.angerratt-och-retur",
+   "workTitle": "Ångerrätt och retur",
+   "words": [
+    "s.ångerrätt.1",
+    "s.distansköp.1",
+    "s.retur.1",
+    "s.returnera.1",
+    "s.skicka-tillbaka.1",
+    "s.anmäla-retur.1",
+    "s.returformulär.1",
+    "s.returskäl.1",
+    "s.returetikett.1",
+    "s.returfrakt.1"
+   ],
+   "sources": [
+    [
+     "m.angerratt-och-retur",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 177,
+   "area": "R08-A04",
+   "topic": "R08-A04-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.intervaller",
+   "moduleId": "m.intervaller",
+   "workTitle": "Intervaller",
+   "words": [
+    "s.löparbana.1",
+    "s.tidtagarur.1",
+    "s.joggvila.1",
+    "s.stegringslopp.1",
+    "s.fartlek.1",
+    "s.backintervall.1",
+    "s.pressa-sig.1",
+    "s.ta-ut-sig.1",
+    "s.flåsa.1",
+    "s.hälisättning.1"
+   ],
+   "sources": [
+    [
+     "m.intervaller",
+     9
+    ],
+    [
+     "m.lopningens-teknik",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 178,
+   "area": "R02-A06",
+   "topic": "R02-A06-T02",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a06-t02.2",
+   "moduleId": null,
+   "workTitle": "Vuxenliv, fortsättning 2",
+   "words": [
+    "s.vända-på-slantarna.1",
+    "s.få-det-att-gå-ihop.1",
+    "s.avbetalning.1",
+    "s.snabblån.1",
+    "s.skuldsatt.1",
+    "s.betalningsanmärkning.1",
+    "s.lantliv.1",
+    "s.livsdröm.1",
+    "s.barnfamilj.1",
+    "s.knyta-handen.1"
+   ],
+   "sources": [
+    [
+     "m.ekonomiskt-ansvar",
+     6
+    ],
+    [
+     "m.livsval-och-prioriteringar",
+     2
+    ],
+    [
+     "m.lan-och-amortering",
+     1
+    ],
+    [
+     "m.bilda-familj",
+     1
+    ],
+    [
+     "m.greppa-och-slappa",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 179,
+   "area": "R01-A04",
+   "topic": "R01-A04-T06",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.vikt-och-volym",
+   "moduleId": "m.vikt-och-volym",
+   "workTitle": "Vikt och volym",
+   "words": [
+    "s.nettovikt.1",
+    "s.maxvikt.1",
+    "s.måttsats.1",
+    "s.literpris.1",
+    "s.litervis.1",
+    "s.kilovis.1",
+    "s.klara-sig-själv.1",
+    "s.till-besvär.1",
+    "s.raklödder.1",
+    "s.rakvatten.1"
+   ],
+   "sources": [
+    [
+     "m.vikt-och-volym",
+     6
+    ],
+    [
+     "m.nagelvard-och-rakning",
+     2
+    ],
+    [
+     "m.paketstorlekar",
+     1
+    ],
+    [
+     "m.sjalvstandighet-hos-unga",
+     1
+    ],
+    [
+     "m.vard-och-omsorg",
+     1
+    ],
+    [
+     "m.be-om-en-tjanst",
+     1
+    ],
+    [
+     "m.be-om-praktisk-hjalp",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 180,
+   "area": "R08-A03",
+   "topic": "R08-A03-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.linje-och-form",
+   "moduleId": "m.linje-och-form",
+   "workTitle": "Linje och form",
+   "words": [
+    "s.färg.2",
+    "s.collage.1",
+    "s.naturmaterial.1",
+    "s.konst.1",
+    "s.skissa.1",
+    "s.kontur.1",
+    "s.form.2",
+    "s.geometrisk.1",
+    "s.organisk.2",
+    "s.oval.1"
+   ],
+   "sources": [
+    [
+     "m.linje-och-form",
+     7
+    ],
+    [
+     "m.konstnarliga-material",
+     3
+    ],
+    [
+     "m.illustration",
+     1
+    ],
+    [
+     "m.abstrakt-maleri",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 181,
+   "area": "R01-A03",
+   "topic": "R01-A03-T04",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.stil-och-tillfalle",
+   "moduleId": "m.stil-och-tillfalle",
+   "workTitle": "Stil och tillfälle",
+   "words": [
+    "s.tillställning.1",
+    "s.högtidsdräkt.1",
+    "s.festlig.1",
+    "s.uppklädd.1",
+    "s.finklädd.1",
+    "s.överklädd.1",
+    "s.underklädd.1",
+    "s.avslappnad.1",
+    "s.vaxa.1",
+    "s.föna.1"
+   ],
+   "sources": [
+    [
+     "m.stil-och-tillfalle",
+     8
+    ],
+    [
+     "m.jazz-och-blues",
+     1
+    ],
+    [
+     "m.nagelvard-och-rakning",
+     1
+    ],
+    [
+     "m.harvardsprodukter",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 182,
+   "area": "R02-A04",
+   "topic": "R02-A04-T03",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a04-t03.5",
+   "moduleId": null,
+   "workTitle": "Kärlek & partnerskap, fortsättning 5",
+   "words": [
+    "s.putta.1",
+    "s.AKUT-testet.1",
+    "s.underfunktion.1",
+    "s.applicera.1",
+    "s.tunt-lager.1",
+    "s.gel.1",
+    "s.kortison.1",
+    "s.kortisonkräm.1",
+    "s.lokal.1",
+    "s.nässpray.1"
+   ],
+   "sources": [
+    [
+     "m.salvor-och-inhalatorer",
+     7
+    ],
+    [
+     "m.lyfta-och-bara",
+     1
+    ],
+    [
+     "m.hjart-karlsjukdomar",
+     1
+    ],
+    [
+     "m.diabetes-och-amnesomsattning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 183,
+   "area": "R05-A03",
+   "topic": "R05-A03-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.salamandrar",
+   "moduleId": "m.salamandrar",
+   "workTitle": "Salamandrar",
+   "words": [
+    "s.salamander.1",
+    "s.vattensalamander.1",
+    "s.större-vattensalamander.1",
+    "s.mindre-vattensalamander.1",
+    "s.ryggkam.1",
+    "s.eldsalamander.1",
+    "s.axolotl.1",
+    "s.hudandning.1",
+    "s.växa-ut-igen.1",
+    "s.gömma-sig.1"
+   ],
+   "sources": [
+    [
+     "m.salamandrar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 184,
+   "area": "R01-A06",
+   "topic": "R01-A06-T05",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a06-t05.1",
+   "moduleId": null,
+   "workTitle": "Tåg & långresor, fortsättning 1",
+   "words": [
+    "s.bagageförvaring.1",
+    "s.förvaringsbox.1",
+    "s.utan-uppsikt.1",
+    "s.kvarlämnad.1",
+    "s.av-säkerhetsskäl.1",
+    "s.bistrovagn.1",
+    "s.i-färdriktningen.1",
+    "s.åka-baklänges.1",
+    "s.återbetalningsbar.1",
+    "s.göra-uppehåll.1"
+   ],
+   "sources": [
+    [
+     "m.bagage-pa-taget",
+     5
+    ],
+    [
+     "m.biljettyper-och-platser",
+     4
+    ],
+    [
+     "m.byten-och-anslutningar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 185,
+   "area": "R02-A06",
+   "topic": "R02-A06-T05",
+   "track": "manniskan",
+   "kind": "ny",
+   "planId": "n.r02-a06-t05.1",
+   "moduleId": null,
+   "workTitle": "Identitet & värderingar, fortsättning 1",
+   "words": [
+    "s.bli-varm-i-kläderna.1",
+    "s.övning-ger-färdighet.1",
+    "s.landsman.1",
+    "s.rotlös.1",
+    "s.yrkesroll.1",
+    "s.identitetskris.1",
+    "s.öppenhjärtig.1",
+    "s.ögondroppar.1",
+    "s.örondroppar.1",
+    "s.flockimmunitet.1"
+   ],
+   "sources": [
+    [
+     "m.ova-och-forbattras",
+     2
+    ],
+    [
+     "m.tillhorighet-och-gemenskap",
+     2
+    ],
+    [
+     "m.sjalvbild-och-identitet",
+     2
+    ],
+    [
+     "m.salvor-och-inhalatorer",
+     2
+    ],
+    [
+     "m.integritet-och-privatliv",
+     1
+    ],
+    [
+     "m.vaccination-och-injektion",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 186,
+   "area": "R08-A03",
+   "topic": "R08-A03-T01",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.perspektiv",
+   "moduleId": "m.perspektiv",
+   "workTitle": "Perspektiv",
+   "words": [
+    "s.spiral.1",
+    "s.knottrig.1",
+    "s.räfflad.1",
+    "s.frottage.1",
+    "s.patina.1",
+    "s.försvinningspunkt.1",
+    "s.djupverkan.1",
+    "s.proportion.1",
+    "s.realistisk.2",
+    "s.fågelperspektiv.1"
+   ],
+   "sources": [
+    [
+     "m.perspektiv",
+     5
+    ],
+    [
+     "m.textur-och-yta",
+     4
+    ],
+    [
+     "m.linje-och-form",
+     1
+    ],
+    [
+     "m.antikviteter",
+     1
+    ],
+    [
+     "m.metallskulptur",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 187,
+   "area": "R01-A03",
+   "topic": "R01-A03-T05",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.laga-knappar-och-sommar",
+   "moduleId": "m.laga-knappar-och-sommar",
+   "workTitle": "Laga knappar och sömmar",
+   "words": [
+    "s.sylåda.1",
+    "s.sytråd.1",
+    "s.nålsöga.1",
+    "s.trä-på.1",
+    "s.fingerborg.1",
+    "s.sy-i.1",
+    "s.sy-fast.1",
+    "s.hänga-löst.1",
+    "s.reservknapp.1",
+    "s.gå-upp.1"
+   ],
+   "sources": [
+    [
+     "m.laga-knappar-och-sommar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 188,
+   "area": "R02-A01",
+   "topic": "R02-A01-T04",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.orats-delar",
+   "moduleId": null,
+   "workTitle": "Örats delar",
+   "words": [
+    "s.ytteröra.1",
+    "s.örsnibb.1",
+    "s.öronvax.1",
+    "s.mellanöra.1",
+    "s.hörselben.1",
+    "s.inneröra.1",
+    "s.snäcka.1",
+    "s.balansorgan.1",
+    "s.öroninflammation.1",
+    "s.massvaccination.1"
+   ],
+   "sources": [
+    [
+     "m.orats-delar",
+     9
+    ],
+    [
+     "m.vaccination-och-injektion",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 189,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.giftiga-vaxter",
+   "moduleId": "m.giftiga-vaxter",
+   "workTitle": "Giftiga växter",
+   "words": [
+    "s.giftväxt.1",
+    "s.förgiftning.1",
+    "s.förtära.1",
+    "s.fingerborgsblomma.1",
+    "s.stormhatt.1",
+    "s.odört.1",
+    "s.tibast.1",
+    "s.besksöta.1",
+    "s.växtsaft.1",
+    "s.ympa.1"
+   ],
+   "sources": [
+    [
+     "m.giftiga-vaxter",
+     9
+    ],
+    [
+     "m.frukttrad",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 190,
+   "area": "R01-A06",
+   "topic": "R01-A06-T04",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.reparera-en-cykel",
+   "moduleId": "m.reparera-en-cykel",
+   "workTitle": "Reparera en cykel",
+   "words": [
+    "s.cykelverkstad.1",
+    "s.laga-punktering.1",
+    "s.lagningssats.1",
+    "s.däckjärn.1",
+    "s.byta-slang.1",
+    "s.bromskloss.1",
+    "s.kontrollavgift.1",
+    "s.boendeparkering.1",
+    "s.datumparkering.1",
+    "s.fickparkera.1"
+   ],
+   "sources": [
+    [
+     "m.reparera-en-cykel",
+     6
+    ],
+    [
+     "m.parkera-och-betala",
+     4
+    ]
+   ]
+  },
+  {
+   "n": 191,
+   "area": "R02-A06",
+   "topic": "R02-A06-T02",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.flytta-hemifran",
+   "moduleId": "m.flytta-hemifran",
+   "workTitle": "Flytta hemifrån",
+   "words": [
+    "s.hemmaboende.1",
+    "s.bo-på-hotell-mamma.1",
+    "s.flyga-ur-boet.1",
+    "s.kötid.1",
+    "s.bostadsbidrag.1",
+    "s.vuxenpoäng.1",
+    "s.kollo.1",
+    "s.tågluffa.1",
+    "s.astmamedicin.1",
+    "s.inhalera.1"
+   ],
+   "sources": [
+    [
+     "m.flytta-hemifran",
+     6
+    ],
+    [
+     "m.sjalvstandighet-hos-unga",
+     2
+    ],
+    [
+     "m.salvor-och-inhalatorer",
+     2
+    ],
+    [
+     "m.planera-en-resrutt",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 192,
+   "area": "R08-A03",
+   "topic": "R08-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.fargpaletter",
+   "moduleId": "m.fargpaletter",
+   "workTitle": "Färgpaletter",
+   "words": [
+    "s.läsbarhet.1",
+    "s.skrivstil.1",
+    "s.tryckbokstav.1",
+    "s.färgpalett.1",
+    "s.neutral.4",
+    "s.harmonisk.1",
+    "s.signalfärg.1",
+    "s.färgsätta.1",
+    "s.färgprov.1",
+    "s.tryckfärg.1"
+   ],
+   "sources": [
+    [
+     "m.fargpaletter",
+     7
+    ],
+    [
+     "m.typografi",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 193,
+   "area": "R01-A03",
+   "topic": "R01-A03-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a03-t06.1",
+   "moduleId": null,
+   "workTitle": "Skönhet & grooming, fortsättning 1",
+   "words": [
+    "s.mangla.1",
+    "s.cederträ.1",
+    "s.omsorg.1",
+    "s.page.1",
+    "s.snagg.1",
+    "s.kortklippt.1",
+    "s.långhårig.1",
+    "s.skallig.1",
+    "s.färgning.1",
+    "s.permanenta.1"
+   ],
+   "sources": [
+    [
+     "m.frisyrer-och-hartyper",
+     5
+    ],
+    [
+     "m.varda-ull-och-siden",
+     2
+    ],
+    [
+     "m.besoka-frisoren",
+     2
+    ],
+    [
+     "m.torka-och-stryka",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 194,
+   "area": "R02-A04",
+   "topic": "R02-A04-T04",
+   "track": "manniskan",
+   "kind": "utjämnad",
+   "planId": "m.forskola-och-familjeliv",
+   "moduleId": "m.forskola-och-familjeliv",
+   "workTitle": "Förskola och familjeliv",
+   "words": [
+    "s.barnomsorg.1",
+    "s.maxtaxa.1",
+    "s.inskolning.1",
+    "s.barnskötare.1",
+    "s.utevistelse.1",
+    "s.regnställ.1",
+    "s.ombyte.1",
+    "s.småbarnsförälder.1",
+    "s.livspussel.1",
+    "s.spjälsäng.1"
+   ],
+   "sources": [
+    [
+     "m.forskola-och-familjeliv",
+     9
+    ],
+    [
+     "m.vandringsutrustning",
+     1
+    ],
+    [
+     "m.jackor-och-ytterplagg",
+     1
+    ],
+    [
+     "m.skridskoakning",
+     1
+    ],
+    [
+     "m.packningslista",
+     1
+    ],
+    [
+     "m.hantera-stressiga-perioder",
+     1
+    ],
+    [
+     "m.spadbarnets-vardag",
+     1
+    ],
+    [
+     "m.sangar-och-sovrumsmobler",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 195,
+   "area": "R08-A02",
+   "topic": "R08-A02-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.manus-och-repliker",
+   "moduleId": "m.manus-och-repliker",
+   "workTitle": "Manus och repliker",
+   "words": [
+    "s.dramatiker.1",
+    "s.akt.2",
+    "s.scen.2",
+    "s.scenanvisning.1",
+    "s.stickreplik.1",
+    "s.komma-av-sig.1",
+    "s.sufflör.1",
+    "s.entré.3",
+    "s.sorti.1",
+    "s.dramatisera.1"
+   ],
+   "sources": [
+    [
+     "m.manus-och-repliker",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 196,
+   "area": "R01-A03",
+   "topic": "R01-A03-T04",
+   "track": "hem",
+   "kind": "utjämnad",
+   "planId": "m.fargmatchning",
+   "moduleId": "m.fargmatchning",
+   "workTitle": "Färgmatchning",
+   "words": [
+    "s.matcha.1",
+    "s.gå-ihop.1",
+    "s.ton-i-ton.1",
+    "s.accentfärg.1",
+    "s.gäll.1",
+    "s.marinblå.1",
+    "s.vinröd.1",
+    "s.senapsgul.1",
+    "s.olivgrön.1",
+    "s.spets.1"
+   ],
+   "sources": [
+    [
+     "m.fargmatchning",
+     9
+    ],
+    [
+     "m.fargpaletter",
+     3
+    ],
+    [
+     "m.monster-och-texturer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 197,
+   "area": "R08-A03",
+   "topic": "R08-A03-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.ljus-och-skugga",
+   "moduleId": null,
+   "workTitle": "Ljus och skugga",
+   "words": [
+    "s.skugga-verb.2",
+    "s.egenskugga.1",
+    "s.slagskugga.1",
+    "s.högdager.1",
+    "s.skraffera.1",
+    "s.dunkel.1",
+    "s.vattenfast.1",
+    "s.måla-över.1",
+    "s.linolja.1",
+    "s.terpentin.1"
+   ],
+   "sources": [
+    [
+     "m.ljus-och-skugga",
+     6
+    ],
+    [
+     "m.akryl-och-oljefarg",
+     3
+    ],
+    [
+     "m.akvarell",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 198,
+   "area": "R02-A01",
+   "topic": "R02-A01-T02",
+   "track": "manniskan",
+   "kind": "ren",
+   "planId": "m.muskelgrupper",
+   "moduleId": "m.muskelgrupper",
+   "workTitle": "Muskelgrupper",
+   "words": [
+    "s.muskelgrupp.1",
+    "s.spänna.1",
+    "s.biceps.1",
+    "s.triceps.1",
+    "s.magmuskel.1",
+    "s.ryggmuskel.1",
+    "s.bröstmuskel.1",
+    "s.lårmuskel.1",
+    "s.vadmuskel.1",
+    "s.sätesmuskel.1"
+   ],
+   "sources": [
+    [
+     "m.muskelgrupper",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 199,
+   "area": "R01-A05",
+   "topic": "R01-A05-T06",
+   "track": "hem",
+   "kind": "ny",
+   "planId": "n.r01-a05-t06.1",
+   "moduleId": null,
+   "workTitle": "Vardagliga tjänster, fortsättning 1",
+   "words": [
+    "s.lagningsbar.1",
+    "s.måttsydd.1",
+    "s.provning.1",
+    "s.plattång.1",
+    "s.locktång.1",
+    "s.värmeskydd.1",
+    "s.läppstift.1",
+    "s.läppglans.1",
+    "s.sminkborste.1",
+    "s.sminkborttagning.1"
+   ],
+   "sources": [
+    [
+     "m.smink-och-kosmetika",
+     4
+    ],
+    [
+     "m.kemtvatt-och-skradderi",
+     3
+    ],
+    [
+     "m.harvardsprodukter",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 200,
+   "area": "R05-A04",
+   "topic": "R05-A04-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.beskara-och-gallra",
+   "moduleId": "m.beskara-och-gallra",
+   "workTitle": "Beskära och gallra",
+   "words": [
+    "s.vildvuxen.1",
+    "s.beskära.2",
+    "s.sekatör.1",
+    "s.grensax.1",
+    "s.tjuvskott.1",
+    "s.toppa.2",
+    "s.rensa-ogräs.1",
+    "s.ansa.1",
+    "s.blåna.1",
+    "s.sylta.1"
+   ],
+   "sources": [
+    [
+     "m.beskara-och-gallra",
+     8
+    ],
+    [
+     "m.svampens-byggnad",
+     1
+    ],
+    [
+     "m.skorda-och-forvara",
+     1
+    ],
+    [
+     "m.forvaringskarl-och-burkar",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 201,
+   "area": "R05-A03",
+   "topic": "R05-A03-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.metamorfos-och-livscykler",
+   "moduleId": "m.metamorfos-och-livscykler",
+   "workTitle": "Metamorfos och livscykler",
+   "words": [
+    "s.ollonborre.1",
+    "s.ekoxe.1",
+    "s.lysmask.1",
+    "s.förpuppa-sig.1",
+    "s.fullbildad.1",
+    "s.fullständig-förvandling.1",
+    "s.dagslända.1",
+    "s.nymf.1",
+    "s.ofullständig-förvandling.1",
+    "s.fluga.3"
+   ],
+   "sources": [
+    [
+     "m.metamorfos-och-livscykler",
+     7
+    ],
+    [
+     "m.skalbaggar",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 202,
+   "area": "R01-A03",
+   "topic": "R01-A03-T06",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.nagelvard-och-rakning",
+   "moduleId": "m.nagelvard-och-rakning",
+   "workTitle": "Nagelvård och rakning",
+   "words": [
+    "s.nagelfil.1",
+    "s.fila.1",
+    "s.nagelband.1",
+    "s.manikyr.1",
+    "s.pedikyr.1",
+    "s.mustasch.1",
+    "s.skäggstubb.1",
+    "s.orakad.1",
+    "s.rakapparat.1",
+    "s.trimmer.1"
+   ],
+   "sources": [
+    [
+     "m.nagelvard-och-rakning",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 203,
+   "area": "R08-A03",
+   "topic": "R08-A03-T06",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.funktion-och-estetik",
+   "moduleId": "m.funktion-och-estetik",
+   "workTitle": "Funktion och estetik",
+   "words": [
+    "s.form-följer-funktion.1",
+    "s.stilren.1",
+    "s.dekorativ.1",
+    "s.materialkänsla.1",
+    "s.lagom.1",
+    "s.takkupa.1",
+    "s.frontespis.1",
+    "s.burspråk.1",
+    "s.loftgång.1",
+    "s.smidesräcke.1"
+   ],
+   "sources": [
+    [
+     "m.funktion-och-estetik",
+     5
+    ],
+    [
+     "m.fasader-och-detaljer",
+     5
+    ]
+   ]
+  },
+  {
+   "n": 204,
+   "area": "R05-A03",
+   "topic": "R05-A03-T05",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.vaxelvarm-anpassning",
+   "moduleId": "m.vaxelvarm-anpassning",
+   "workTitle": "Växelvarm anpassning",
+   "words": [
+    "s.gå-i-dvala.1",
+    "s.frostfri.1",
+    "s.övervintringsplats.1",
+    "s.gyttja.1",
+    "s.portal.1",
+    "s.kolonn.2",
+    "s.ornament.1",
+    "s.listverk.1",
+    "s.framfotslöpning.1",
+    "s.pronation.1"
+   ],
+   "sources": [
+    [
+     "m.vaxelvarm-anpassning",
+     4
+    ],
+    [
+     "m.fasader-och-detaljer",
+     4
+    ],
+    [
+     "m.lopningens-teknik",
+     2
+    ]
+   ]
+  },
+  {
+   "n": 205,
+   "area": "R01-A03",
+   "topic": "R01-A03-T02",
+   "track": "hem",
+   "kind": "ren",
+   "planId": "m.halsdukar-och-handskar",
+   "moduleId": "m.halsdukar-och-handskar",
+   "workTitle": "Halsdukar och handskar",
+   "words": [
+    "s.halsduk.1",
+    "s.halsvärmare.1",
+    "s.sjal.1",
+    "s.scarf.1",
+    "s.frusen.1",
+    "s.vante.1",
+    "s.tumvante.1",
+    "s.fingervante.1",
+    "s.lovikkavante.1",
+    "s.muff.1"
+   ],
+   "sources": [
+    [
+     "m.halsdukar-och-handskar",
+     10
+    ],
+    [
+     "m.stickning-och-virkning",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 206,
+   "area": "R08-A03",
+   "topic": "R08-A03-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.mobeldesign",
+   "moduleId": "m.mobeldesign",
+   "workTitle": "Möbeldesign",
+   "words": [
+    "s.glasfasad.1",
+    "s.möbelsnickare.1",
+    "s.karmstol.1",
+    "s.vilstol.1",
+    "s.sittkomfort.1",
+    "s.böjträ.1",
+    "s.faner.1",
+    "s.hållbarhet.2",
+    "s.materialval.1",
+    "s.reparerbar.1"
+   ],
+   "sources": [
+    [
+     "m.mobeldesign",
+     6
+    ],
+    [
+     "m.hallbar-design",
+     3
+    ],
+    [
+     "m.fasader-och-detaljer",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 207,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.vaxtbestamning",
+   "moduleId": "m.vaxtbestamning",
+   "workTitle": "Växtbestämning",
+   "words": [
+    "s.växtbestämning.1",
+    "s.artbestämma.1",
+    "s.släkte.1",
+    "s.växtfamilj.1",
+    "s.vetenskapligt-namn.1",
+    "s.bladform.1",
+    "s.tandad.1",
+    "s.flora.2",
+    "s.bestämningsnyckel.1",
+    "s.förväxlingsart.1"
+   ],
+   "sources": [
+    [
+     "m.vaxtbestamning",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 208,
+   "area": "R08-A04",
+   "topic": "R08-A04-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.pulstraning",
+   "moduleId": "m.pulstraning",
+   "workTitle": "Pulsträning",
+   "words": [
+    "s.hjärtfrekvens.1",
+    "s.maxpuls.1",
+    "s.pulsklocka.1",
+    "s.pulsband.1",
+    "s.pulszon.1",
+    "s.lågintensiv.1",
+    "s.högintensiv.1",
+    "s.tröskelpass.1",
+    "s.konditionstest.1",
+    "s.träningsmatta.1"
+   ],
+   "sources": [
+    [
+     "m.pulstraning",
+     9
+    ],
+    [
+     "m.rorlighet-och-stretching",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 209,
+   "area": "R05-A04",
+   "topic": "R05-A04-T02",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.pollinering",
+   "moduleId": "m.pollinering",
+   "workTitle": "Pollinering",
+   "words": [
+    "s.pollinering.1",
+    "s.kolibri.1",
+    "s.honungsmärke.1",
+    "s.korspollinering.1",
+    "s.självpollinering.1",
+    "s.insektspollinerad.1",
+    "s.vindpollinerad.1",
+    "s.bivänlig.1",
+    "s.spaljé.1",
+    "s.rönnbär.1"
+   ],
+   "sources": [
+    [
+     "m.pollinering",
+     8
+    ],
+    [
+     "m.frukttrad",
+     1
+    ],
+    [
+     "m.svenska-lovtrad",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 210,
+   "area": "R08-A03",
+   "topic": "R08-A03-T05",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.typografi",
+   "moduleId": "m.typografi",
+   "workTitle": "Typografi",
+   "words": [
+    "s.profilprodukt.1",
+    "s.förpackningsdesign.1",
+    "s.omprofilering.1",
+    "s.informationsdesign.1",
+    "s.vägvisning.1",
+    "s.utrymningsplan.1",
+    "s.typografi.1",
+    "s.seriff.1",
+    "s.kursiv.1",
+    "s.radavstånd.1"
+   ],
+   "sources": [
+    [
+     "m.typografi",
+     4
+    ],
+    [
+     "m.varumarkesidentitet",
+     3
+    ],
+    [
+     "m.informationsdesign",
+     3
+    ]
+   ]
+  },
+  {
+   "n": 211,
+   "area": "R05-A04",
+   "topic": "R05-A04-T04",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.nedbrytare-i-naturen",
+   "moduleId": "m.nedbrytare-i-naturen",
+   "workTitle": "Nedbrytare i naturen",
+   "words": [
+    "s.rötsvamp.1",
+    "s.ticka.1",
+    "s.röta.1",
+    "s.murken.1",
+    "s.blomställning.1",
+    "s.blomkorg.1",
+    "s.pressa.2",
+    "s.herbarium.1",
+    "s.exkursion.1",
+    "s.svampsäsong.1"
+   ],
+   "sources": [
+    [
+     "m.nedbrytare-i-naturen",
+     4
+    ],
+    [
+     "m.vaxtbestamning",
+     3
+    ],
+    [
+     "m.blommans-delar",
+     2
+    ],
+    [
+     "m.matsvampar-i-sverige",
+     1
+    ]
+   ]
+  },
+  {
+   "n": 212,
+   "area": "R08-A03",
+   "topic": "R08-A03-T06",
+   "track": "fritid",
+   "kind": "ren",
+   "planId": "m.arkitekturens-stilar",
+   "moduleId": "m.arkitekturens-stilar",
+   "workTitle": "Arkitekturens stilar",
+   "words": [
+    "s.jugend.1",
+    "s.stildrag.1",
+    "s.sekelskifteshus.1",
+    "s.funkis.1",
+    "s.brutalism.1",
+    "s.miljonprogrammet.1",
+    "s.postmodernism.1",
+    "s.monumental.1",
+    "s.inspirerad.1",
+    "s.omdebatterad.1"
+   ],
+   "sources": [
+    [
+     "m.arkitekturens-stilar",
+     10
+    ]
+   ]
+  },
+  {
+   "n": 213,
+   "area": "R08-A03",
+   "topic": "R08-A03-T06",
+   "track": "fritid",
+   "kind": "utjämnad",
+   "planId": "m.designhistoria",
+   "moduleId": "m.designhistoria",
+   "workTitle": "Designhistoria",
+   "words": [
+    "s.modulär.1",
+    "s.restmaterial.1",
+    "s.formgivning.1",
+    "s.brukskonst.1",
+    "s.modernism.1",
+    "s.ikonisk.1",
+    "s.retro.1",
+    "s.estetik.1",
+    "s.funktionell.1",
+    "s.opraktisk.1"
+   ],
+   "sources": [
+    [
+     "m.designhistoria",
+     5
+    ],
+    [
+     "m.funktion-och-estetik",
+     3
+    ],
+    [
+     "m.hallbar-design",
+     2
+    ]
+   ]
+  }
+ ],
+ "retired": [
+  "m.abstrakt-maleri",
+  "m.aldreomsorg",
+  "m.aldres-vardag",
+  "m.algoritmer-och-floden",
+  "m.andra-och-laga-plagg",
+  "m.angerratt-och-retur",
+  "m.ansiktsuttryck",
+  "m.antikviteter",
+  "m.arbetsintervju",
+  "m.arbetsplatskonflikter",
+  "m.arkitekturens-stilar",
+  "m.arstider-och-datum",
+  "m.artighetsnormer-pa-resa",
+  "m.att-beharska-en-fardighet",
+  "m.att-hinna-och-forsena-sig",
+  "m.att-jamfora-priser",
+  "m.att-kanna-igen-kvalitet",
+  "m.badrumsproblem-och-reparation",
+  "m.bagage-och-handbagage",
+  "m.bagage-pa-taget",
+  "m.baturer",
+  "m.be-om-en-tjanst",
+  "m.bedragerier-vid-natkop",
+  "m.beskara-och-gallra",
+  "m.beskriva-en-manniskas-karaktar",
+  "m.beskriva-en-stadsdel",
+  "m.besoka-en-offentlig-byggnad",
+  "m.besoka-frisoren",
+  "m.bestalla-och-betala-pa-restaurang",
+  "m.betoningsmonster",
+  "m.bibliotekstjanster",
+  "m.biljettyper-och-platser",
+  "m.biverkningar-och-varningar",
+  "m.blandare-och-slutartid",
+  "m.blick-och-ogonkontakt",
+  "m.blodcirkulationen",
+  "m.blommans-delar",
+  "m.bo-hos-vardfamilj",
+  "m.boka-transport",
+  "m.bokningar-och-avbokningar",
+  "m.bomull-och-linne",
+  "m.bordtennis",
+  "m.bostadsratt-och-forening",
+  "m.brannskador",
+  "m.budget-och-sparande",
+  "m.butikens-avdelningar",
+  "m.byteshandel",
+  "m.cv-och-personligt-brev",
+  "m.daggdjurens-anpassningar",
+  "m.dalar-och-raviner",
+  "m.dansens-rorelseord",
+  "m.dejting-och-uppvaktning",
+  "m.designhistoria",
+  "m.diabetes-och-amnesomsattning",
+  "m.domaner-och-servrar",
+  "m.dop-och-namngivning",
+  "m.dosering-och-intervall",
+  "m.dynamik-och-klang",
+  "m.ekonomiska-prioriteringar",
+  "m.ekonomiskt-ansvar",
+  "m.elektronikbutiker",
+  "m.elektroniska-instrument",
+  "m.empatisk-och-sjalvisk",
+  "m.fargmatchning",
+  "m.fargpaletter",
+  "m.fasader-och-detaljer",
+  "m.flackar-och-flackborttagning",
+  "m.flytta-hemifran",
+  "m.folkmusik",
+  "m.fore-och-efter",
+  "m.forskola-och-familjeliv",
+  "m.fortplantning-i-vatten-och-pa-land",
+  "m.fortplantningsorgan",
+  "m.fortroende-och-lojalitet",
+  "m.forvaringskarl-och-burkar",
+  "m.fotohantering",
+  "m.fraga-lokalbefolkningen",
+  "m.frisyrer-och-hartyper",
+  "m.frukostmat-och-frukostvanor",
+  "m.funktion-och-estetik",
+  "m.ga-och-springa",
+  "m.gangvagar-och-overgangsstallen",
+  "m.ge-rad-och-stod",
+  "m.geografiska-koordinatsystem",
+  "m.gester-i-olika-kulturer",
+  "m.giftiga-vaxter",
+  "m.giftsvampar",
+  "m.gitarr-och-bas",
+  "m.hallbar-design",
+  "m.halsdukar-och-handskar",
+  "m.halsoundersokningar",
+  "m.handdukar-och-badrumstextil",
+  "m.hantera-stressiga-perioder",
+  "m.hantverkstekniker",
+  "m.harvardsprodukter",
+  "m.havslevande-daggdjur",
+  "m.hip-hop-och-rap",
+  "m.hitta-ratt-produkt",
+  "m.hjalpa-och-stotta",
+  "m.hjart-karlsjukdomar",
+  "m.hojdkurvor",
+  "m.hormoner-och-reglering",
+  "m.hudutslag-och-klada",
+  "m.huvudvark-och-yrsel",
+  "m.hygienartiklar-hemma",
+  "m.idrottshall-och-simhall",
+  "m.idrottsskador-och-sakerhet",
+  "m.illustration",
+  "m.in-och-utcheckning",
+  "m.industridesign",
+  "m.informationsdesign",
+  "m.inkomster-och-utgifter",
+  "m.installningar-och-behorighet",
+  "m.integritet-och-privatliv",
+  "m.intervaller",
+  "m.jamfora-storlekar",
+  "m.jord-och-kompost",
+  "m.kemtvatt-och-skradderi",
+  "m.keramik-och-glas",
+  "m.kladstorlekar-och-matt",
+  "m.klaga-och-begara-ersattning",
+  "m.klanningar-och-kostymer",
+  "m.kollektivtrafikens-ansvar",
+  "m.komma-ihag-och-glomma",
+  "m.komprimerade-filer",
+  "m.konstnarliga-material",
+  "m.korsningar-och-rondeller",
+  "m.kortspel",
+  "m.kostym-och-mask",
+  "m.kroniska-sjukdomar",
+  "m.kroppstemperatur-och-svettning",
+  "m.kursverksamhet",
+  "m.kvitton-och-fakturor",
+  "m.lader-och-mocka",
+  "m.laga-knappar-och-sommar",
+  "m.lan-och-amortering",
+  "m.landmarken-och-motesplatser",
+  "m.landskapsmaleri",
+  "m.langdskidakning",
+  "m.latitud-och-longitud",
+  "m.layout-och-rutnat",
+  "m.leder-och-ledband",
+  "m.lever-och-gallblasa",
+  "m.leveransalternativ",
+  "m.linje-och-form",
+  "m.liv-i-korallrev",
+  "m.logotyper-och-symboler",
+  "m.lokal-matkultur",
+  "m.lungor-och-luftvagar",
+  "m.lyfta-och-bara",
+  "m.manus-och-repliker",
+  "m.mappar-och-filtyper",
+  "m.matbordets-samtal",
+  "m.matsvampar-i-sverige",
+  "m.medborgarservice",
+  "m.mentorskap",
+  "m.metallskulptur",
+  "m.metamorfos-och-livscykler",
+  "m.minnesforandringar",
+  "m.mobeldesign",
+  "m.moderkort-och-portar",
+  "m.modig-och-forsiktig",
+  "m.morgon-och-kvallsvanor",
+  "m.musikaliska-uttryck",
+  "m.muskelgrupper",
+  "m.mycel-och-sporer",
+  "m.nagelvard-och-rakning",
+  "m.naringsamnen-i-maten",
+  "m.naturens-arstider",
+  "m.naturupplevelsers-sinnesintryck",
+  "m.nedbrytare-i-naturen",
+  "m.noggrann-och-slarvig",
+  "m.ont-i-magen",
+  "m.oppettider-och-kundservice",
+  "m.paketstorlekar",
+  "m.parkera-och-betala",
+  "m.pass-och-resehandlingar",
+  "m.patientens-fragor",
+  "m.pendla-hemifran",
+  "m.pension-och-pensionering",
+  "m.perspektiv",
+  "m.plagg-som-sitter-lost-eller-tajt",
+  "m.pollinering",
+  "m.premiar-och-forestallning",
+  "m.press-och-krav",
+  "m.produktbeskrivningar-och-recensioner",
+  "m.pulstraning",
+  "m.raddningstjanst",
+  "m.ranta-och-inflation-i-vardagen",
+  "m.regi-och-repetition",
+  "m.reparera-en-cykel",
+  "m.repetition-och-soundcheck",
+  "m.resa-med-nattag",
+  "m.resebudget",
+  "m.reseguider-och-turistinformation",
+  "m.rorelser-och-rorelseomfang",
+  "m.sa-och-plantera",
+  "m.sakerhet-i-koket",
+  "m.salamandrar",
+  "m.samarbets-och-tavlingsspel",
+  "m.sambo-och-aktenskap",
+  "m.samlarvarde-och-skick",
+  "m.satsmelodi",
+  "m.satta-granser",
+  "m.senor-och-fasten",
+  "m.sjalvbild-och-identitet",
+  "m.sjalvstandighet-hos-unga",
+  "m.skadedjur-och-vaxtsjukdomar",
+  "m.skala-och-avstand",
+  "m.skalbaggar",
+  "m.skargardsutflykter",
+  "m.skarpedjup",
+  "m.skogens-tradslag",
+  "m.skolbarnets-vardag",
+  "m.skolor-och-bibliotek",
+  "m.skorda-och-forvara",
+  "m.skrivbord-och-fonster",
+  "m.skulptera-i-lera",
+  "m.slaktrelationer",
+  "m.smafaglar-i-sverige",
+  "m.smaprata",
+  "m.smink-och-kosmetika",
+  "m.smycken-och-klockor",
+  "m.smyckestillverkning",
+  "m.sociala-missforstand",
+  "m.soffor-och-fatoljer",
+  "m.sommar-och-detaljer",
+  "m.sommarblommor",
+  "m.sophamtning-och-atervinning",
+  "m.sortera-efter-farg-och-material",
+  "m.sotvattensfiskar",
+  "m.spadbarnstid",
+  "m.specialkost-och-allergener",
+  "m.spelstrategier",
+  "m.sportiga-vardagsklader",
+  "m.stadshus-och-myndighetskontor",
+  "m.starka-och-milda-smaker",
+  "m.stenhuggeri",
+  "m.stil-och-tillfalle",
+  "m.streetdance",
+  "m.stresshantering",
+  "m.student-och-examen",
+  "m.studieteknik",
+  "m.svampens-byggnad",
+  "m.svampodling",
+  "m.svampplockning-och-sakerhet",
+  "m.svenska-husmansratter",
+  "m.svenska-vokalljud",
+  "m.syntetiska-textilmaterial",
+  "m.tacka-och-svara-pa-tack",
+  "m.tagstationer-och-perronger",
+  "m.talmodig-och-otalig",
+  "m.teaterkritik",
+  "m.textur-och-yta",
+  "m.tillhorighet-och-gemenskap",
+  "m.toalett-och-handfat",
+  "m.tonfall-och-betoning",
+  "m.torka-och-stryka",
+  "m.trasnideri",
+  "m.tvattmedel-och-skoljmedel",
+  "m.typografi",
+  "m.ull-och-silke",
+  "m.undersokning-och-provtagning",
+  "m.uppdateringar-och-drivrutiner",
+  "m.utatriktad-och-reserverad",
+  "m.utsiktsplatser",
+  "m.utvardera-framsteg",
+  "m.vaderstreck",
+  "m.vaglag-och-sakerhet",
+  "m.vandringsdestinationer",
+  "m.vard-och-omsorg",
+  "m.varda-ull-och-siden",
+  "m.vardcentral-och-mottagning",
+  "m.varumarkesidentitet",
+  "m.vattna-och-godsla",
+  "m.vaxelvarm-anpassning",
+  "m.vaxtbestamning",
+  "m.veckostadning-och-rutiner",
+  "m.videosamtalsprogram",
+  "m.vikt-och-volym",
+  "m.vilda-varblommor",
+  "m.visa-uppskattning",
+  "m.vistelse-vid-sjoar",
+  "m.volleyboll",
+  "m.webblasare-och-flikar",
+  "m.webbplatser-och-webbadresser",
+  "m.workshops"
+ ],
+ "aliases": {
+  "m.aldreomsorg": 124,
+  "m.algoritmer-och-floden": 138,
+  "m.ansiktsuttryck": 27,
+  "m.arbetsintervju": "vardag2:228",
+  "m.arstider-och-datum": 122,
+  "m.att-beharska-en-fardighet": 158,
+  "m.att-kanna-igen-kvalitet": 18,
+  "m.badrumsproblem-och-reparation": 24,
+  "m.bagage-pa-taget": 184,
+  "m.be-om-en-tjanst": 179,
+  "m.beskriva-en-manniskas-karaktar": 70,
+  "m.beskriva-en-stadsdel": 135,
+  "m.besoka-en-offentlig-byggnad": 8,
+  "m.bestalla-och-betala-pa-restaurang": "m.ata-ute-pa-restaurang",
+  "m.betoningsmonster": 99,
+  "m.blandare-och-slutartid": 174,
+  "m.bordtennis": "m.att-spela-pingis",
+  "m.budget-och-sparande": 43,
+  "m.butikens-avdelningar": "vardag2:190",
+  "m.cv-och-personligt-brev": 150,
+  "m.dalar-och-raviner": "m.kuster-och-klippor",
+  "m.dejting-och-uppvaktning": "m.traffa-nagon-via-en-app",
+  "m.diabetes-och-amnesomsattning": 104,
+  "m.domaner-och-servrar": "vardag2:123",
+  "m.dosering-och-intervall": 147,
+  "m.ekonomiska-prioriteringar": 43,
+  "m.ekonomiskt-ansvar": 178,
+  "m.empatisk-och-sjalvisk": 70,
+  "m.fasader-och-detaljer": 203,
+  "m.flackar-och-flackborttagning": 73,
+  "m.fore-och-efter": "m.saga-nar-nagot-ska-handa",
+  "m.fortroende-och-lojalitet": "m.hemligheter-och-lofte",
+  "m.fotohantering": 1,
+  "m.fraga-lokalbefolkningen": "vardag2:132",
+  "m.frukostmat-och-frukostvanor": "vardag2:138",
+  "m.ga-och-springa": 7,
+  "m.gangvagar-och-overgangsstallen": 135,
+  "m.ge-rad-och-stod": 34,
+  "m.giftsvampar": 33,
+  "m.hallbar-design": 206,
+  "m.harvardsprodukter": 117,
+  "m.hitta-ratt-produkt": "vardag2:131",
+  "m.hjalpa-och-stotta": "m.grannar-som-staller-upp",
+  "m.hojdkurvor": 72,
+  "m.hudutslag-och-klada": 82,
+  "m.huvudvark-och-yrsel": 82,
+  "m.hygienartiklar-hemma": "m.i-badrummet-pa-morgonen",
+  "m.idrottshall-och-simhall": "m.sport-och-simning-inomhus",
+  "m.informationsdesign": 210,
+  "m.inkomster-och-utgifter": 43,
+  "m.integritet-och-privatliv": 23,
+  "m.jamfora-storlekar": 2,
+  "m.jord-och-kompost": 6,
+  "m.keramik-och-glas": 39,
+  "m.kladstorlekar-och-matt": 41,
+  "m.klaga-och-begara-ersattning": 84,
+  "m.klanningar-och-kostymer": 68,
+  "m.komprimerade-filer": 92,
+  "m.konstnarliga-material": 180,
+  "m.korsningar-och-rondeller": 135,
+  "m.kortspel": "m.spela-kort-en-fredagskvall",
+  "m.kroniska-sjukdomar": 26,
+  "m.kroppstemperatur-och-svettning": 169,
+  "m.landmarken-och-motesplatser": "m.visa-staden-for-en-gast",
+  "m.langdskidakning": "vardag2:179",
+  "m.latitud-och-longitud": 9,
+  "m.lever-och-gallblasa": 155,
+  "m.lokal-matkultur": "vardag2:216",
+  "m.lungor-och-luftvagar": 133,
+  "m.lyfta-och-bara": 182,
+  "m.mappar-och-filtyper": 14,
+  "m.matbordets-samtal": "vardag2:269",
+  "m.matsvampar-i-sverige": 140,
+  "m.medborgarservice": 60,
+  "m.mentorskap": 158,
+  "m.metallskulptur": 46,
+  "m.minnesforandringar": 96,
+  "m.moderkort-och-portar": 14,
+  "m.modig-och-forsiktig": "m.vaga-eller-ta-det-sakra",
+  "m.mycel-och-sporer": 140,
+  "m.naringsamnen-i-maten": "vardag2:67",
+  "m.ont-i-magen": "m.illamaende-och-krakningar",
+  "m.parkera-och-betala": 190,
+  "m.patientens-fragor": 82,
+  "m.pension-och-pensionering": 96,
+  "m.ranta-och-inflation-i-vardagen": 14,
+  "m.resebudget": 43,
+  "m.reseguider-och-turistinformation": 1,
+  "m.rorelser-och-rorelseomfang": 30,
+  "m.sa-och-plantera": 6,
+  "m.sakerhet-i-koket": "m.brandsakert-hemma",
+  "m.samarbets-och-tavlingsspel": "vardag2:202",
+  "m.sambo-och-aktenskap": "m.fran-sarbo-till-forlovad",
+  "m.satta-granser": "vardag2:251",
+  "m.senor-och-fasten": 7,
+  "m.sjalvbild-och-identitet": 185,
+  "m.sjalvstandighet-hos-unga": 191,
+  "m.skalbaggar": 201,
+  "m.skarpedjup": 174,
+  "m.skolor-och-bibliotek": "m.en-morgon-pa-skolan",
+  "m.skorda-och-forvara": 171,
+  "m.skulptera-i-lera": 46,
+  "m.slaktrelationer": "vardag2:98",
+  "m.smafaglar-i-sverige": 22,
+  "m.smaprata": "vardag2:136",
+  "m.smink-och-kosmetika": 132,
+  "m.smycken-och-klockor": 68,
+  "m.smyckestillverkning": "vardag2:29",
+  "m.sociala-missforstand": 47,
+  "m.soffor-och-fatoljer": "m.skona-mobler-i-vardagsrummet",
+  "m.sommar-och-detaljer": 57,
+  "m.sortera-efter-farg-och-material": 71,
+  "m.spelstrategier": "vardag2:56",
+  "m.starka-och-milda-smaker": "vardag2:51",
+  "m.stresshantering": "vardag2:240",
+  "m.svampplockning-och-sakerhet": 140,
+  "m.svenska-vokalljud": 116,
+  "m.tacka-och-svara-pa-tack": "m.tacka-for-presenter-och-hjalp",
+  "m.talmodig-och-otalig": "vardag2:181",
+  "m.textur-och-yta": 186,
+  "m.tillhorighet-och-gemenskap": 185,
+  "m.tonfall-och-betoning": 10,
+  "m.torka-och-stryka": 97,
+  "m.trasnideri": "vardag2:107",
+  "m.tvattmedel-och-skoljmedel": 84,
+  "m.ull-och-silke": 18,
+  "m.uppdateringar-och-drivrutiner": 92,
+  "m.utatriktad-och-reserverad": "vardag2:19",
+  "m.utsiktsplatser": 95,
+  "m.vaderstreck": 72,
+  "m.vaglag-och-sakerhet": "vardag2:172",
+  "m.vandringsdestinationer": 72,
+  "m.vard-och-omsorg": 172,
+  "m.varda-ull-och-siden": 113,
+  "m.vardcentral-och-mottagning": 82,
+  "m.varumarkesidentitet": 159,
+  "m.veckostadning-och-rutiner": 2,
+  "m.videosamtalsprogram": "m.ga-med-i-ett-mote-pa-natet",
+  "m.visa-uppskattning": 34,
+  "m.volleyboll": "m.slag-och-hopp-i-bollsport",
+  "m.webbplatser-och-webbadresser": 1,
+  "m.workshops": 42
+ },
+ "keptHolders": [
+  "m.svenska-konsonantljud"
+ ],
+ "refilled": [
+  [
+   "s.mellanstor.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.någonstans.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.laga.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.slarva.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.hyreshöjning.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.sophämtning.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.i-andra-hand.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.finsko.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.klack.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.högklackad.1",
+   "n.r01-a04-t01.1"
+  ],
+  [
+   "s.öva.1",
+   "m.byteshandel"
+  ],
+  [
+   "s.läte.1",
+   "m.byteshandel"
+  ],
+  [
+   "s.kvittra.1",
+   "m.byteshandel"
+  ],
+  [
+   "s.klacksko.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.kilklack.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.pumps.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.ballerinasko.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.lågsko.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.snörsko.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.lacksko.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.lammull.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.merinoull.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.kashmir.1",
+   "m.toalett-och-handfat"
+  ],
+  [
+   "s.hälsena.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.muskelfäste.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.senskida.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.seninflammation.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.överbelasta.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.tennisarmbåge.1",
+   "n.r02-a01-t06.4"
+  ],
+  [
+   "s.postlåda.1",
+   "m.oppettider-och-kundservice"
+  ],
+  [
+   "s.kraxa.1",
+   "m.geografiska-koordinatsystem"
+  ],
+  [
+   "s.hoa.1",
+   "m.geografiska-koordinatsystem"
+  ],
+  [
+   "s.kuttra.1",
+   "m.geografiska-koordinatsystem"
+  ],
+  [
+   "s.snattra.1",
+   "m.geografiska-koordinatsystem"
+  ],
+  [
+   "s.monoton.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.frågande.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.darra-på-rösten.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.konstpaus.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.snäsa.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.sarkasm.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.hytta-med-näven.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.sluten.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.vända-ryggen-till.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.bister.1",
+   "m.tolka-sociala-signaler"
+  ],
+  [
+   "s.handstickad.1",
+   "n.r01-a06-t06.2"
+  ],
+  [
+   "s.smörja-in.1",
+   "m.artighetsnormer-pa-resa"
+  ],
+  [
+   "s.räntefri.1",
+   "m.installningar-och-behorighet"
+  ],
+  [
+   "s.amortering.1",
+   "m.installningar-och-behorighet"
+  ],
+  [
+   "s.amorteringskrav.1",
+   "m.installningar-och-behorighet"
+  ],
+  [
+   "s.ullig.1",
+   "m.lader-och-mocka"
+  ],
+  [
+   "s.silke.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.silkesmask.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.kokong.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.lyxig.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.gå-in.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.slitstark.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.noppa-sig.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.skavank.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.tillverkning.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.klädköp.1",
+   "m.bord-och-stolar"
+  ],
+  [
+   "s.gala.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.hacka.3",
+   "m.antikviteter"
+  ],
+  [
+   "s.varningsläte.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.flaxa.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.späck.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.isbjörn.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.bifångst.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.koltrast.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.skata.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.kråka.1",
+   "m.antikviteter"
+  ],
+  [
+   "s.bota.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.lindra.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.kronisk.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.livslång.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.botemedel.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.obotlig.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.leva-med.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.skov.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.MS.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.KOL.1",
+   "n.r02-a02-t01.2"
+  ],
+  [
+   "s.road.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.förnärmad.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.påklistrad.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.stå-skrivet-i-ansiktet.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.avvisande.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.inbjudande.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.taktlös.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.spela-upp.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.pratbubbla.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.missat-samtal.1",
+   "m.blick-och-ogonkontakt"
+  ],
+  [
+   "s.secondhand.1",
+   "m.handdukar-och-badrumstextil"
+  ],
+  [
+   "s.vintage.1",
+   "m.handdukar-och-badrumstextil"
+  ],
+  [
+   "s.spänd.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.ömma.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.töja.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.stretching.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.rörelseförmåga.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.rörelseomfång.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.vridning.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.ytterläge.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.vig.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.spänstig.1",
+   "n.r02-a03-t04.1"
+  ],
+  [
+   "s.medborgarservice.1",
+   "m.raddningstjanst"
+  ],
+  [
+   "s.giftsvamp.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.flugsvamp.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.lömsk-flugsvamp.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.toppig-giftspindling.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.stenmurkla.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.svampförgiftning.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.fördröjd.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.förväxlingsrisk.1",
+   "m.skogens-tradslag"
+  ],
+  [
+   "s.tackkort.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.känna-med.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.koordination.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.reaktionsförmåga.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.motorik.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.skenben.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.benmärg.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.benskörhet.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.stretcha.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.återhämtning.1",
+   "n.r02-a04-t02.2"
+  ],
+  [
+   "s.medelålder.1",
+   "m.utvardera-framsteg"
+  ],
+  [
+   "s.medelålders.1",
+   "m.utvardera-framsteg"
+  ],
+  [
+   "s.mitt-i-livet.1",
+   "m.utvardera-framsteg"
+  ],
+  [
+   "s.fyrtioårskris.1",
+   "m.utvardera-framsteg"
+  ],
+  [
+   "s.pulsvärmare.1",
+   "m.bostadsannonser-och-visningar"
+  ],
+  [
+   "s.platt-tak.1",
+   "m.hantverkstekniker"
+  ],
+  [
+   "s.andnöd.1",
+   "m.somnvanor"
+  ],
+  [
+   "s.borttappad.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.obekväm.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.storlekstabell.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.midjemått.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.höftmått.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.bröstmått.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.innerbenslängd.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.barnstorlek.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.damstorlek.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.herrstorlek.1",
+   "m.svenska-husmansratter"
+  ],
+  [
+   "s.betala-av.1",
+   "n.r03-a03-t01.1"
+  ],
+  [
+   "s.pipande-andning.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.epileptiskt-anfall.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.Alzheimers-sjukdom.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.domning.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.talsvårighet.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.förlamning.1",
+   "m.undersokning-och-provtagning"
+  ],
+  [
+   "s.prata-i-munnen-på-varandra.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.missförstånd.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.lång-vokal.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.kort-vokal.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.vokallängd.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.minimalt-par.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.förväxla.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.dubbelteckning.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.konsonant.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.tungvrickare.1",
+   "n.r02-a05-t03.1"
+  ],
+  [
+   "s.unisex.1",
+   "m.komma-ihag-och-glomma"
+  ],
+  [
+   "s.skostorlek.1",
+   "m.komma-ihag-och-glomma"
+  ],
+  [
+   "s.fåll.1",
+   "m.komma-ihag-och-glomma"
+  ],
+  [
+   "s.foder.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.fodrad.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.ficklock.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.axelvadd.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.knapphål.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.tryckknapp.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.kardborreband.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.resår.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.dragsko.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.paljett.1",
+   "m.specialkost-och-allergener"
+  ],
+  [
+   "s.gråsprängd.1",
+   "m.forandra-sin-sjalvbild"
+  ],
+  [
+   "s.gå-upp-i-vikt.1",
+   "m.forandra-sin-sjalvbild"
+  ],
+  [
+   "s.kontaktcenter.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.medborgarkontor.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.kommunvägledare.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.telefontid.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.kölapp.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.e-legitimation.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.digital-brevlåda.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.felanmäla.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.servicegaranti.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.biståndshandläggare.1",
+   "m.stadshus-och-myndighetskontor"
+  ],
+  [
+   "s.gipsa.1",
+   "m.ben-och-skelettdelar"
+  ],
+  [
+   "s.tygaffär.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.bomullsvadd.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.spray.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.impregneringsspray.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.läderfett.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.mjukna.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.diskret.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.olämplig.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.intryck.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.tvätthög.1",
+   "m.pendla-hemifran"
+  ],
+  [
+   "s.övergångsålder.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.klimakterium.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.värmevallning.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.det-tomma-boet.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.pensionsålder.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.pensionering.1",
+   "m.skolbarnets-vardag"
+  ],
+  [
+   "s.krycka.1",
+   "n.r02-a03-t05.1"
+  ],
+  [
+   "s.mitella.1",
+   "n.r02-a03-t05.1"
+  ],
+  [
+   "s.stödbandage.1",
+   "n.r02-a03-t05.1"
+  ],
+  [
+   "s.rehabilitering.1",
+   "n.r02-a03-t05.1"
+  ],
+  [
+   "s.mörk-tvätt.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.ljus-tvätt.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.bomullstvätt.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.syntettvätt.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.färga-av-sig.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.färgäkta.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.färgfångare.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.nyköpt.1",
+   "n.r01-a06-t06.3"
+  ],
+  [
+   "s.stare.1",
+   "m.skala-och-avstand"
+  ],
+  [
+   "s.separat.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.fläckborttagning.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.kaffefläck.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.rödvinsfläck.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.gräsfläck.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.ingrodd.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.behandla.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.badda.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.gå-bort.1",
+   "n.r01-a02-t06.2"
+  ],
+  [
+   "s.hushållspapper.1",
+   "m.hjalmar-och-reflexer"
+  ],
+  [
+   "s.ansiktsmuskel.1",
+   "m.njurar-och-urinvagar"
+  ],
+  [
+   "s.nervsystem.1",
+   "m.njurar-och-urinvagar"
+  ],
+  [
+   "s.halvsidig.1",
+   "n.r02-a02-t02.1"
+  ],
+  [
+   "s.sje-ljud.1",
+   "m.netikett-och-digital-ton"
+  ],
+  [
+   "s.få-rätt.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.adressetikett.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.gallsåpa.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.dosera.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.överdosera.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.mätlock.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.tvättkapsel.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.parfymfri.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.mjukgörande.1",
+   "m.kvitton-och-fakturor"
+  ],
+  [
+   "s.nedkyld.1",
+   "m.bo-hos-vardfamilj"
+  ],
+  [
+   "s.storhjärna.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.hjärnhalva.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.lillhjärna.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.hjärnstam.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.hjärnskakning.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.stroke.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.hjärnblödning.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.epilepsi.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.förlamad.1",
+   "m.beskriva-kroppsliga-kannetecken"
+  ],
+  [
+   "s.mjukt-vatten.1",
+   "n.r01-a05-t05.1"
+  ],
+  [
+   "s.privatlån.1",
+   "m.skrivbord-och-fonster"
+  ],
+  [
+   "s.luftväg.1",
+   "n.r02-a04-t05.1"
+  ],
+  [
+   "s.allmän-pension.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.garantipension.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.pensionsbesked.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.ta-ut-pension.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.jobba-kvar.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.trappa-ner.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.efterlängtad.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.fri-som-en-fågel.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.upprepa-sig.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.närminne.1",
+   "m.spadbarnstid"
+  ],
+  [
+   "s.lödder.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.skumma.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.klorin.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.klädstreck.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.torkvinda.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.släta-ut.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.vika-ihop.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.strykfri.1",
+   "n.r01-a02-t06.3"
+  ],
+  [
+   "s.tje-ljud.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.hård-vokal.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.mjuk-vokal.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.stämband.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.tonande.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.tonlös.2",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.nasal.2",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.betonad.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.obetonad.1",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.rytm.2",
+   "m.gester-i-olika-kulturer"
+  ],
+  [
+   "s.ångstrykjärn.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.stryklapp.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.avigsida.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.rätsida.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.glans.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.ylletvättmedel.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.ylleprogram.1",
+   "m.sportiga-vardagsklader"
+  ],
+  [
+   "s.biståndsbeslut.1",
+   "m.kollektivtrafikens-ansvar"
+  ],
+  [
+   "s.handvarm.1",
+   "m.elektronikbutiker"
+  ],
+  [
+   "s.svikta.1",
+   "m.besvikelse-och-forlust"
+  ],
+  [
+   "s.krama-ur.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.vrida-ur.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.filta-sig.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.lanolin.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.klädborste.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.noppborttagare.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.malhål.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.hårinpackning.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.hårolja.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.hårsnodd.1",
+   "m.forvaringskarl-och-burkar"
+  ],
+  [
+   "s.demenssjuk.1",
+   "m.kroppens-aldrande"
+  ],
+  [
+   "s.knacka.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.partikelverb.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.lyfta-fram.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.ljudskrift.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.svåruttalad.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.sluddra.1",
+   "m.satsmelodi"
+  ],
+  [
+   "s.flyta-ihop.2",
+   "m.satsmelodi"
+  ],
+  [
+   "s.mjäll.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.torrschampo.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.spraya.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.hårspray.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.hårvax.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.slinga.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.hårtork.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.sminka-sig.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.osminkad.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.kosmetika.1",
+   "m.morgon-och-kvallsvanor"
+  ],
+  [
+   "s.foundation.1",
+   "m.bostadsratt-och-forening"
+  ],
+  [
+   "s.brukare.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.kontaktperson.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.genomförandeplan.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.matdistribution.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.tillsyn.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.nattpatrull.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.demensboende.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.avlösning.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.trygghetslarm.1",
+   "n.r03-a05-t03.2"
+  ],
+  [
+   "s.minnesutredning.1",
+   "n.r02-a06-t01.2"
+  ],
+  [
+   "s.bromsmedicin.1",
+   "n.r02-a06-t01.2"
+  ],
+  [
+   "s.concealer.1",
+   "m.bibliotekstjanster"
+  ],
+  [
+   "s.sädesärla.1",
+   "m.baturer"
+  ],
+  [
+   "s.puder.1",
+   "m.pass-och-resehandlingar"
+  ],
+  [
+   "s.minnesstöd.1",
+   "m.studieteknik"
+  ],
+  [
+   "s.minnesträning.1",
+   "m.studieteknik"
+  ],
+  [
+   "s.artikulera.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.fågelbord.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.trål.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.nektargömme.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.blomskaft.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.häxring.1",
+   "m.dynamik-och-klang"
+  ],
+  [
+   "s.rouge.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.ögonskugga.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.kajal.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.mascara.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.parfymeri.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.parfymflaska.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.eau-de-toilette.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.doftprov.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.citrus.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.doftnot.1",
+   "m.att-hinna-och-forsena-sig"
+  ],
+  [
+   "s.svalg.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.struphuvud.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.bihåla.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.inhalator.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.lungkapacitet.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.rökare.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.artros.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.reumatism.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.ledinflammation.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.avgifta.1",
+   "m.press-och-krav"
+  ],
+  [
+   "s.deklarera.2",
+   "m.inlagg-och-kommentarer"
+  ],
+  [
+   "s.skatteåterbäring.1",
+   "m.inlagg-och-kommentarer"
+  ],
+  [
+   "s.kvarskatt.1",
+   "m.inlagg-och-kommentarer"
+  ],
+  [
+   "s.skattefri.1",
+   "m.inlagg-och-kommentarer"
+  ],
+  [
+   "s.skattepliktig.1",
+   "m.inlagg-och-kommentarer"
+  ],
+  [
+   "s.mysk.1",
+   "m.trafikskyltar-i-vardagen"
+  ],
+  [
+   "s.träig.1",
+   "m.trafikskyltar-i-vardagen"
+  ],
+  [
+   "s.intensiv.1",
+   "m.trafikskyltar-i-vardagen"
+  ],
+  [
+   "s.hålla-i-sig.1",
+   "m.trafikskyltar-i-vardagen"
+  ],
+  [
+   "s.sporspridning.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.sporavtryck.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.värdträd.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.utbyte.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.svamptur.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.svampstuvning.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.jaktsäsong.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.genomskärning.1",
+   "m.havslevande-daggdjur"
+  ],
+  [
+   "s.gallblåsa.1",
+   "m.hormoner-och-reglering"
+  ],
+  [
+   "s.gallgång.1",
+   "m.sma-barns-utveckling"
+  ],
+  [
+   "s.gallsten.1",
+   "m.sma-barns-utveckling"
+  ],
+  [
+   "s.bukhåla.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.gulsot.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.fettlever.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.skrumplever.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.levervärde.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.förstoppning.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.stickig.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.ögonhåla.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.ögonglob.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.ögonvita.1",
+   "m.noggrann-och-slarvig"
+  ],
+  [
+   "s.ansiktsmask.1",
+   "m.produktbeskrivningar-och-recensioner"
+  ],
+  [
+   "s.bemöta.1",
+   "n.r02-a06-t04.2"
+  ],
+  [
+   "s.omsorg.2",
+   "n.r02-a06-t04.2"
+  ],
+  [
+   "s.bo-kvar-hemma.1",
+   "n.r02-a06-t04.2"
+  ],
+  [
+   "s.pupill.1",
+   "m.student-och-examen"
+  ],
+  [
+   "s.löpteknik.1",
+   "m.idrottsskador-och-sakerhet"
+  ],
+  [
+   "s.steglängd.2",
+   "m.idrottsskador-och-sakerhet"
+  ],
+  [
+   "s.stegfrekvens.1",
+   "m.idrottsskador-och-sakerhet"
+  ],
+  [
+   "s.tjänstledighet.1",
+   "m.lan-och-amortering"
+  ],
+  [
+   "s.driven.1",
+   "m.lan-och-amortering"
+  ],
+  [
+   "s.vårdbiträde.1",
+   "m.alder-och-livserfarenhet"
+  ],
+  [
+   "s.omvårdnad.1",
+   "m.alder-och-livserfarenhet"
+  ],
+  [
+   "s.iris.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.hornhinna.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.synnerv.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.näthinna.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.tårkanal.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.tårvätska.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.kroppsvärme.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.svettning.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.transpirera.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.kallsvettas.1",
+   "m.stressreaktioner"
+  ],
+  [
+   "s.hålla-sig.1",
+   "m.skadedjur-och-vaxtsjukdomar"
+  ],
+  [
+   "s.salva.1",
+   "m.skadedjur-och-vaxtsjukdomar"
+  ],
+  [
+   "s.hemsjukvård.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.dagverksamhet.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.korttidsboende.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.anhörigvårdare.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.bonusfamilj.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.bollplank.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.tjänstepension.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.huttra.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.frysa-om.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.förfrysning.1",
+   "m.tonar-och-pubertet"
+  ],
+  [
+   "s.hälisättning.1",
+   "m.intervaller"
+  ],
+  [
+   "s.knyta-handen.1",
+   "n.r02-a06-t02.2"
+  ],
+  [
+   "s.raklödder.1",
+   "m.vikt-och-volym"
+  ],
+  [
+   "s.rakvatten.1",
+   "m.vikt-och-volym"
+  ],
+  [
+   "s.vaxa.1",
+   "m.stil-och-tillfalle"
+  ],
+  [
+   "s.föna.1",
+   "m.stil-och-tillfalle"
+  ],
+  [
+   "s.putta.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.AKUT-testet.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.underfunktion.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.applicera.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.tunt-lager.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.gel.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.kortison.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.kortisonkräm.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.lokal.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.nässpray.1",
+   "n.r02-a04-t03.5"
+  ],
+  [
+   "s.ögondroppar.1",
+   "n.r02-a06-t05.1"
+  ],
+  [
+   "s.örondroppar.1",
+   "n.r02-a06-t05.1"
+  ],
+  [
+   "s.flockimmunitet.1",
+   "n.r02-a06-t05.1"
+  ],
+  [
+   "s.massvaccination.1",
+   "m.orats-delar"
+  ],
+  [
+   "s.astmamedicin.1",
+   "m.flytta-hemifran"
+  ],
+  [
+   "s.inhalera.1",
+   "m.flytta-hemifran"
+  ],
+  [
+   "s.plattång.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.locktång.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.värmeskydd.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.läppstift.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.läppglans.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.sminkborste.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.sminkborttagning.1",
+   "n.r01-a05-t06.1"
+  ],
+  [
+   "s.takkupa.1",
+   "m.funktion-och-estetik"
+  ],
+  [
+   "s.frontespis.1",
+   "m.funktion-och-estetik"
+  ],
+  [
+   "s.burspråk.1",
+   "m.funktion-och-estetik"
+  ],
+  [
+   "s.loftgång.1",
+   "m.funktion-och-estetik"
+  ],
+  [
+   "s.smidesräcke.1",
+   "m.funktion-och-estetik"
+  ],
+  [
+   "s.portal.1",
+   "m.vaxelvarm-anpassning"
+  ],
+  [
+   "s.kolonn.2",
+   "m.vaxelvarm-anpassning"
+  ],
+  [
+   "s.ornament.1",
+   "m.vaxelvarm-anpassning"
+  ],
+  [
+   "s.listverk.1",
+   "m.vaxelvarm-anpassning"
+  ],
+  [
+   "s.framfotslöpning.1",
+   "m.vaxelvarm-anpassning"
+  ],
+  [
+   "s.pronation.1",
+   "m.vaxelvarm-anpassning"
+  ]
+ ],
+ "droppedPlanUnits": [
+  "n.r01-a03-t06.3",
+  "m.varda-ull-och-siden",
+  "m.lopningens-teknik",
+  "m.uttal-i-sammanhangande-tal",
+  "m.medborgarservice",
+  "m.finskor-och-klackar",
+  "m.mycel-och-sporer",
+  "m.lever-och-gallblasa",
+  "m.ansiktsuttryck",
+  "n.r02-a05-t05.2",
+  "m.ogats-delar",
+  "m.faglars-laten-och-beteenden",
+  "m.senor-och-fasten",
+  "m.minnesforandringar",
+  "m.parfym-och-doft",
+  "m.tvattmedel-och-skoljmedel",
+  "m.lungor-och-luftvagar",
+  "m.svenska-konsonantljud",
+  "n.r01-a03-t06.2",
+  "n.r03-a03-t03.2",
+  "m.aldreomsorg",
+  "m.torka-och-stryka",
+  "n.r02-a02-t03.2",
+  "m.kladstorlekar-och-matt",
+  "m.flackar-och-flackborttagning",
+  "m.sortera-efter-farg-och-material",
+  "m.hjarna-och-nervsystem",
+  "n.r02-a02-t05.1",
+  "n.r02-a05-t05.4",
+  "n.r01-a03-t04.1",
+  "m.ull-och-silke",
+  "m.salvor-och-inhalatorer",
+  "m.betoningsmonster",
+  "m.sommar-och-detaljer",
+  "n.r03-a03-t03.1",
+  "m.att-kanna-igen-kvalitet",
+  "m.sociala-missforstand",
+  "m.langa-och-korta-ljud",
+  "m.harvardsprodukter",
+  "m.kroniska-sjukdomar",
+  "n.r05-a03-t02.1",
+  "m.rorelser-och-rorelseomfang",
+  "m.fasader-och-detaljer",
+  "m.ranta-och-inflation-i-vardagen",
+  "n.r03-a03-t01.2",
+  "n.r02-a01-t02.1",
+  "m.vard-och-omsorg",
+  "m.kroppstemperatur-och-svettning",
+  "m.forandringar-i-medelaldern",
+  "m.pension-och-pensionering",
+  "m.smink-och-kosmetika",
+  "m.giftsvampar"
+ ]
+}

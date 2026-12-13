@@ -1,6 +1,7 @@
-"""Etapp 10: builder for the ten-word modules of Fortsättning (Universitetsord) and Vardag 2 (Vardagssvenska).
+"""Etapp 10: builder for the ten-word modules of Fortsättning and Fördjupning (Universitetsord) and Vardag 2–4
+(Vardagssvenska).
 Same API as grundkurs/gk.py and vardag1/vd.py; the course-specific modules fortsattning/fo.py and vardag2/v2.py
-re-export it:
+fordjupning/fd.py, vardag3/v3.py and vardag4/v4.py re-export it:
 
     import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from fo import *                      # or: from v2 import *
@@ -9,7 +10,7 @@ re-export it:
        descSv, descJa, 'B1', reading=(title, [paragraphs], [questions]), conv=(scenario, [points]))
 
 The ten words, their order, the subject and the place on the path come from <course>/units.json (the frozen cut,
-tools/production/kurs2/cut.py) and are never written by hand. `ch`/`tf`/`fix` are the Grundkurs builder's.
+tools/production/kurs2/cut.py for Fortsättning and Vardag 2, kurs3/cut.py for the rest) and are never written by hand. `ch`/`tf`/`fix` are the Grundkurs builder's.
 """
 import glob, json, os, re, sys
 
@@ -19,7 +20,10 @@ sys.path.insert(0, os.path.join(PROD, 'grundkurs'))
 from gk import ch, tf, fix, D, TODAY  # noqa: F401,E402
 
 ORDER_BASE = json.load(open(os.path.join(HERE, 'order_base.json')))
-COURSES = {'fortsattning': ('fo', 'Fortsättning'), 'vardag2': ('v2', 'Vardag 2')}
+# key: (prefix, title, offset in recommendedOrder after the subject's base; the first courses use base - 1 + n/1000)
+COURSES = {'fortsattning': ('fo', 'Fortsättning', -0.5), 'vardag2': ('v2', 'Vardag 2', -0.5),
+           'fordjupning': ('fd', 'Fördjupning', -0.4), 'vardag3': ('v3', 'Vardag 3', -0.4), 'vardag4': ('v4', 'Vardag 4', -0.3)}
+SYSTEM_COURSES = {'universitet': ['fortsattning', 'fordjupning'], 'vardag': ['vardag2', 'vardag3', 'vardag4']}
 
 
 def _path(mid):
@@ -40,7 +44,7 @@ def _id_of_words(words):
 class Course:
     def __init__(self, key):
         self.key = key
-        self.prefix, self.title = COURSES[key]
+        self.prefix, self.title, self.offset = COURSES[key]
         self.dir = os.path.join(PROD, key)
         self.UNITS = json.load(open(os.path.join(self.dir, 'units.json')))
         self.PROV = 'm.' + self.prefix + '-{:03d}'
@@ -57,7 +61,7 @@ class Course:
 
     def order(self, n):
         """recommendedOrder: after the subject's earlier ten-word modules (Grundkurs, Vardag 1: base - 1 + n/1000)."""
-        return ORDER_BASE[self.unit(n)['area']] - 0.5 + n / 10000
+        return ORDER_BASE[self.unit(n)['area']] + self.offset + n / 10000
 
     def _prereq(self, n):
         """Informational: the previous ten-word module in the same subject (the vocabulary check follows the path)."""

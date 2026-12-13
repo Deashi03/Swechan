@@ -1,0 +1,156 @@
+{
+ "id": "m.v4-135",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Bil & vardagskörning, fortsättning 1 (utkast)",
+ "titleJa": "{歩道|ほどう}と{横断歩道|おうだんほどう}",
+ "descriptionSv": "Lär dig gå säkert i stan, var du ska gå över gatan och hur du ser dig för vid övergångsställen och cykelbanor.",
+ "descriptionJa": "{町|まち}を{安全|あんぜん}に{歩|ある}く{方法|ほうほう}、どこで{道|みち}を{渡|わた}るか、{横断歩道|おうだんほどう}や{自転車道|じてんしゃどう}でどう{周|まわ}りに{気|き}をつけるかを{学|まな}びます。",
+ "categoryId": "R01-A06-T03",
+ "tags": [
+  "resor",
+  "vägbeskrivning",
+  "trafik"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 600.7135000000001,
+ "words": [
+  {
+   "senseId": "s.företräde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.väjningsplikt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.högerregeln.1",
+   "active": true
+  },
+  {
+   "senseId": "s.trafikerad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gångtunnel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gångbro.1",
+   "active": true
+  },
+  {
+   "senseId": "s.refug.1",
+   "active": true
+  },
+  {
+   "senseId": "s.obevakat-övergångsställe.1",
+   "active": true
+  },
+  {
+   "senseId": "s.registreringsskylt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.motorhuv.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Leos väg till skolan",
+  "paragraphs": [
+   "Leos lillasyster ska börja gå själv till skolan. Leo visar henne vägen.",
+   "– Vi går på trottoaren, inte på cykelbanan. Där kommer cyklarna fort.",
+   "– Här är en trafikerad gata. Man ska inte gå över gatan var som helst. Vi går till övergångsstället.",
+   "Det är ett obevakat övergångsställe. – Bilarna ska släppa fram gående här, men du måste ändå se dig för. Titta åt båda hållen!",
+   "Gatan är bred, så de stannar på refugen i mitten. Sedan går de vidare.",
+   "Efter det går de en gångväg genom parken och över en gångbro. Under den stora vägen tar de gångtunneln.",
+   "Till sist går de på gågatan, där det inte finns några bilar. – Här är det skönt att vara fotgängare, säger Leo. Men korsa aldrig spåret vid stationen!"
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "cause",
+    "promptSv": "Varför ska de inte gå på cykelbanan?",
+    "options": [
+     "Den är stängd",
+     "Den är smutsig",
+     "Den är för smal",
+     "Där kommer cyklarna fort"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Där kommer cyklarna fort.",
+    "explanationJa": "{自転車|じてんしゃ}が{速|はや}く{来|く}るからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Övergångsstället har trafikljus.",
+    "correct": false,
+    "explanationSv": "Det är ett obevakat övergångsställe.",
+    "explanationJa": "{信号|しんごう}はありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Var stannar de mitt på den breda gatan?",
+    "options": [
+     "På refugen",
+     "På gångbron",
+     "I gångtunneln",
+     "På trottoaren"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De stannar på refugen i mitten.",
+    "explanationJa": "{安全地帯|あんぜんちたい}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Hur kommer de under den stora vägen?",
+    "options": [
+     "Genom gångtunneln",
+     "Över gångbron",
+     "Med bussen",
+     "Över övergångsstället"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Under den stora vägen tar de gångtunneln.",
+    "explanationJa": "{地下道|ちかどう}を{通|とお}ります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Leo tycker att det är bra att gå på gågatan.",
+    "correct": true,
+    "explanationSv": "Här är det skönt att vara fotgängare.",
+    "explanationJa": "{気持|きも}ちがいいと{思|おも}っています。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Vid ett obevakat övergångsställe har förare väjningsplikt mot gående som har gått ut på eller just ska gå ut på övergångsstället.",
+    "source": "Trafikförordning (1998:1276), 3 kap. 61 § (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur man går säkert i trafiken, och om skillnader mellan Sverige och Japan.",
+  "discussionPoints": [
+   "Stannar bilarna vid övergångsställen i Japan?",
+   "Finns det många gångbroar där du bor?",
+   "Har ni gågator i din stad?",
+   "Vad lärde du dig som barn om att gå över gatan?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,0 +1,166 @@
+{
+ "standard": 2,
+ "id": "m.v3-085",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Vänskap, fortsättning 1 (utkast)",
+ "titleJa": "{親|おや}と{子|こ}",
+ "descriptionSv": "Lär dig beskriva olika sorters familjer och berätta hur du själv växte upp och vilken plats du har bland syskonen.",
+ "descriptionJa": "いろいろな{形|かたち}の{家族|かぞく}を{説明|せつめい}し、{自分|じぶん}がどのように{育|そだ}ったか、きょうだいの{中|なか}で{何番目|なんばんめ}かを{話|はな}せるようになります。",
+ "categoryId": "R02-A04-T02",
+ "tags": [
+  "familj",
+  "föräldrar",
+  "barn"
+ ],
+ "level": "B1",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 1000.6085,
+ "words": [
+  {
+   "senseId": "s.adoptivbarn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fosterbarn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flytta-hemifrån.1",
+   "active": true
+  },
+  {
+   "senseId": "s.livstecken.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återuppta-kontakten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hålla-vänskapen-vid-liv.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värdinna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ha-det-trevligt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förråda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förlovning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Olika sorters familjer",
+  "paragraphs": [
+   "Aiko växte upp i Osaka. Hon hade en trygg uppväxt i en vanlig kärnfamilj med mamma, pappa och en bror. Hon är alltså inte enda barn.",
+   "Hennes svenska kollega Karin har en större familj. Hon har tvillingar som är tio år, och hon är själv mellanbarn med en äldre och en yngre bror. Hennes förstfödda bror är redan fyrtio, och hennes lillebror är ett sladdbarn som bara är tjugo.",
+   "Karins vän Jonas är ensamstående pappa. Hans nya partner har en dotter, så han har blivit styvförälder. Många säger hellre bonusförälder och kallar dottern för bonusbarn.",
+   "Grannarna har adopterat en pojke från Chile. Han är adoptivbarn och bor hos dem för alltid. I huset bredvid bor ett fosterbarn, som kanske flyttar hem till sin mamma igen.",
+   "I Sverige har föräldrar oftast gemensam vårdnad, även om de inte bor ihop. På blanketter från skolan står det därför vårdnadshavare. När barnen blir stora vill de flesta flytta hemifrån."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var växte Aiko upp?",
+    "options": [
+     "I Stockholm",
+     "I Tokyo",
+     "I Osaka",
+     "I Göteborg"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Aiko växte upp i Osaka.",
+    "explanationJa": "{大阪|おおさか}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Aiko är enda barn.",
+    "correct": false,
+    "explanationSv": "Hon är alltså inte enda barn.",
+    "explanationJa": "お{兄|にい}さんがいるので、ひとりっ{子|こ}ではありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Hur gammal är Karins lillebror?",
+    "options": [
+     "Tio år",
+     "Fyrtio år",
+     "Trettio år",
+     "Tjugo år"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "… hennes lillebror är ett sladdbarn som bara är tjugo.",
+    "explanationJa": "20{歳|さい}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad har Jonas blivit?",
+    "options": [
+     "Farfar",
+     "Styvförälder",
+     "Fosterbarn",
+     "Vårdnadshavare för grannarna"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "… så han har blivit styvförälder.",
+    "explanationJa": "{継親|けいしん}になりました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Ett fosterbarn bor hos samma familj för alltid.",
+    "correct": false,
+    "explanationSv": "… ett fosterbarn, som kanske flyttar hem till sin mamma igen.",
+    "explanationJa": "{里子|さとご}は{家|いえ}に{戻|もど}ることもあります。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "De flesta föräldrar i Sverige har gemensam vårdnad om sina barn, även när de inte bor ihop.",
+    "source": "Föräldrabalken 6 kap.; Sveriges Domstolar: Vårdnad, boende och umgänge",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett adopterat barn räknas enligt lagen som barn till de nya föräldrarna.",
+    "source": "Föräldrabalken 4 kap. (adoption)",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Ett fosterbarn bor i ett familjehem som socialnämnden i kommunen har ordnat. Barnet blir inte familjehemmets barn enligt lagen.",
+    "source": "Socialtjänstlagen; Socialstyrelsen: Familjehem",
+    "checked": "2026-12-03",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om familjer och uppväxt.",
+  "discussionPoints": [
+   "Var växte du upp?",
+   "Har du syskon, eller är du enda barn?",
+   "Vilka sorters familjer finns i ditt land?",
+   "När flyttade du hemifrån?"
+  ]
+ }
+}

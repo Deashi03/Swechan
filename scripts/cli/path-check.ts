@@ -12,6 +12,9 @@
  * npm run path:check -- --v2 1-40              tiomodulerna 1–40 i Vardag 2 (tools/production/vardag2/units.json; etapp 10)
  * npm run path:check -- --v2track hem          alla tiomoduler i Vardag 2 i ett spår (hem, manniskan, samtal, samhalle, fritid)
  * npm run path:check -- --vardag2              hela Vardag 2 i Vardagssvenska (vardagsdag 275–548)
+ * npm run path:check -- --fd 1-40 | --fdtrack natur | --fordjupning      Fördjupning (universitetsdag 549–)
+ * npm run path:check -- --v3 1-40 | --v3track hem | --vardag3            Vardag 3 (vardagsdag 549–822)
+ * npm run path:check -- --v4 1-40 | --v4track hem | --vardag4            Vardag 4 (vardagsdag 823–)
  * Tillägg: --json (maskinläsbart), --summary (bara antal per modul).
  *
  * Samma regel som `npm run tracks:order -- --check`: en text får använda grundord, modulens egna ord enligt
@@ -30,7 +33,18 @@ const units = (JSON.parse(fs.readFileSync('tools/production/grundkurs/units.json
 const vunits = (JSON.parse(fs.readFileSync('tools/production/vardag1/units.json', 'utf8')) as { units: Unit[] }).units;
 const founits = (JSON.parse(fs.readFileSync('tools/production/fortsattning/units.json', 'utf8')) as { units: Unit[] }).units;
 const v2units = (JSON.parse(fs.readFileSync('tools/production/vardag2/units.json', 'utf8')) as { units: Unit[] }).units;
-const byPrefix: Record<string, Unit[]> = { gk: units, vd: vunits, fo: founits, v2: v2units };
+const fdunits = (JSON.parse(fs.readFileSync('tools/production/fordjupning/units.json', 'utf8')) as { units: Unit[] }).units;
+const v3units = (JSON.parse(fs.readFileSync('tools/production/vardag3/units.json', 'utf8')) as { units: Unit[] }).units;
+const v4units = (JSON.parse(fs.readFileSync('tools/production/vardag4/units.json', 'utf8')) as { units: Unit[] }).units;
+const byPrefix: Record<string, Unit[]> = { gk: units, vd: vunits, fo: founits, v2: v2units, fd: fdunits, v3: v3units, v4: v4units };
+// etapp 10: a course after the first one, by its prefix: --<p> <n|lo-hi>, --<p>track <spår>, --<kurs> for the whole course
+const LATER: { p: string; course: string; system: 'universitet' | 'vardag'; from: number; to: number }[] = [
+  { p: 'fo', course: '--fortsattning', system: 'universitet', from: 274, to: 548 },
+  { p: 'fd', course: '--fordjupning', system: 'universitet', from: 548, to: 548 + fdunits.length },
+  { p: 'v2', course: '--vardag2', system: 'vardag', from: 274, to: 548 },
+  { p: 'v3', course: '--vardag3', system: 'vardag', from: 548, to: 822 },
+  { p: 'v4', course: '--vardag4', system: 'vardag', from: 822, to: 822 + v4units.length },
+];
 
 const a = args();
 const json = a.includes('--json');
@@ -41,7 +55,7 @@ const { repo, core } = loadAll();
 const byWords = new Map(repo.modules.filter((m) => m.words.length === 10).map((m) => [m.words.map((w) => w.senseId).join('|'), m.id]));
 const realId = (id: string) => {
   if (repo.getModule(id)) return id;
-  const m = /^m\.(gk|vd|fo|v2)-(\d+)$/.exec(id);
+  const m = /^m\.(gk|vd|fo|v2|fd|v3|v4)-(\d+)$/.exec(id);
   const u = m ? byPrefix[m[1]!]!.find((x) => x.n === Number(m[2])) : undefined;
   return (u && byWords.get(u.words.join('|'))) ?? id;
 };
@@ -65,18 +79,12 @@ if (a.includes('--units')) {
   wanted = vunits.filter((u) => u.n >= lo! && u.n <= (hi ?? lo!)).map(vunitId);
 } else if (a.includes('--vtrack')) {
   wanted = vunits.filter((u) => u.track === val('--vtrack')).map(vunitId);
-} else if (a.includes('--fo')) {
-  wanted = range(founits, val('--fo')).map(cunitId('fo'));
-} else if (a.includes('--fotrack')) {
-  wanted = founits.filter((u) => u.track === val('--fotrack')).map(cunitId('fo'));
-} else if (a.includes('--fortsattning')) {
-  wanted = sequence.filter((s) => s.system === 'universitet').slice(274, 548).map((s) => s.id);
-} else if (a.includes('--v2')) {
-  wanted = range(v2units, val('--v2')).map(cunitId('v2'));
-} else if (a.includes('--v2track')) {
-  wanted = v2units.filter((u) => u.track === val('--v2track')).map(cunitId('v2'));
-} else if (a.includes('--vardag2')) {
-  wanted = sequence.filter((s) => s.system === 'vardag').slice(274, 548).map((s) => s.id);
+} else if (LATER.some((c) => a.includes(`--${c.p}`) || a.includes(`--${c.p}track`) || a.includes(c.course))) {
+  const c = LATER.find((x) => a.includes(`--${x.p}`) || a.includes(`--${x.p}track`) || a.includes(x.course))!;
+  const list = byPrefix[c.p]!;
+  if (a.includes(`--${c.p}`)) wanted = range(list, val(`--${c.p}`)).map(cunitId(c.p));
+  else if (a.includes(`--${c.p}track`)) wanted = list.filter((u) => u.track === val(`--${c.p}track`)).map(cunitId(c.p));
+  else wanted = sequence.filter((s) => s.system === c.system).slice(c.from, c.to).map((s) => s.id);
 } else if (a.includes('--vardag1')) {
   wanted = sequence.filter((s) => s.system === 'vardag').slice(0, 274).map((s) => s.id);
 } else if (a.includes('--grundkurs')) {

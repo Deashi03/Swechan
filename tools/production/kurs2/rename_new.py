@@ -1,4 +1,4 @@
-"""Etapp 10: replaces the provisional IDs m.fo-NNN / m.v2-NNN (order.json, prerequisites, aliases) with the IDs the
+"""Etapp 10: replaces the provisional IDs m.fo-NNN, m.fd-NNN, m.v2-NNN … (order.json, prerequisites, aliases) with the IDs the
 module scripts chose. Run after the scripts; idempotent. Then `npm run content:index`."""
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -20,7 +20,7 @@ for key in k2.COURSES:
         elif prov in mods: left.append(prov)
 op = os.path.join(D, 'tracks', 'order.json')
 s = open(op).read()
-s = re.sub(r'"(m\.(?:fo|v2)-\d{3})"', lambda m: json.dumps(ren.get(m.group(1), m.group(1))), s)
+s = re.sub(r'"(m\.(?:fo|fd|v2|v3|v4)-\d{3})"', lambda m: json.dumps(ren.get(m.group(1), m.group(1))), s)
 open(op, 'w').write(s)
 af = os.path.join(D, 'moduleAliases.json'); a = json.load(open(af))
 a['aliases'] = {k: ren.get(v, v) for k, v in a['aliases'].items()}

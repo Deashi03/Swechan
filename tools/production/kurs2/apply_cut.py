@@ -1,5 +1,5 @@
-"""Etapp 10, step 1: puts the frozen cut of Fortsättning and Vardag 2 (fortsattning/units.json, vardag2/units.json)
-into the content (same as vardag1/apply_cut.py).
+"""Etapp 10, step 1: puts the frozen cut of the courses after the first (fortsattning/, fordjupning/, vardag2/,
+vardag3/, vardag4/units.json) into the content (same as vardag1/apply_cut.py).
 
 - every ten-word module gets its ten words and its subject; the text is a placeholder (the main source module's)
   until its script in tools/production/<course>/<track>/ has run
@@ -17,7 +17,8 @@ D = k2.D
 mods = {}
 for f in glob.glob(os.path.join(D, 'modules', '*.json')):
     m = json.load(open(f)); mods[m['id']] = m
-aliases = {}
+pending = {}
+ids_of = {}
 for key in k2.COURSES:
     C = k2.Course(key)
     id_of = {}
@@ -26,8 +27,8 @@ for key in k2.COURSES:
         mid = u['moduleId'] or real or C.PROV.format(u['n'])
         id_of[u['n']] = mid
         cur = mods.get(mid)
-        if cur and cur.get('standard') == 2 and cur.get('updatedAt') == k2.TODAY and [w['senseId'] for w in cur['words']] == u['words']:
-            continue  # written by its script already
+        if cur and [w['senseId'] for w in cur['words']] == u['words']:
+            continue  # the skeleton is in place, or its script has run already
         if real: continue
         src = mods.get(u['moduleId']) if u['moduleId'] else None
         if src is None:
@@ -38,7 +39,15 @@ for key in k2.COURSES:
                   'words': [{'senseId': w, 'active': True} for w in u['words']], 'related': [], 'prerequisites': []})
         if not u['moduleId']: m['titleSv'] = u['workTitle'] + ' (utkast)'
         with open(k2._path(mid), 'w') as f: json.dump(m, f, ensure_ascii=False, indent=1); f.write('\n')
-    aliases.update({old: id_of[n] for old, n in C.UNITS['aliases'].items()})
+    ids_of[key] = id_of
+    pending.update({old: (key, v) for old, v in C.UNITS['aliases'].items()})
+
+def target(key, v):
+    # an alias value is the unit n in its own course, '<course>:<n>' in another course, or a module ID
+    if isinstance(v, int): return ids_of[key][v]
+    if ':' in v: c, n = v.split(':'); return ids_of[c][int(n)]
+    return v
+aliases = {old: target(k, v) for old, (k, v) in pending.items()}
 
 for old in aliases:
     p = k2._path(old)
