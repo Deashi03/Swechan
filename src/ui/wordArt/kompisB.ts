@@ -4,7 +4,7 @@
  * adjectives as small symbol scenes where the property dominates and a grey reference gives the
  * contrast. Swear words only as comic-strip signs (#@!) in a speech bubble. No letters that give the word away.
  */
-import { C, all, arrow, sparkle, star, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
+import { C, all, arrow, sparkle, star, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, waShake, waSway, waSpin, type Svg } from './kit';
 import { P, drop, greyed, type Mood } from './blindFix';
 import { T, bubble, phone, flake } from './people';
 
@@ -303,5 +303,42 @@ export const KOMPISB: Record<string, Svg> = {
   'kmb.taggad': all(ground, stander(56, C.red, 'flat', 1, { bottom: C.dark, armL: [-8, 26], armR: [12, -20] }),
     rect(47, 18, 18, 4, C.yellow, 1, C.ink, 1), line('M50 22 L54 21 M62 21 L66 22', C.ink, 1.4), path('M53 31 Q56 29 59 31', 'none', C.ink, 1.2),
     moving('kmb-taggad', '0%,100%{opacity:1}50%{opacity:.3}', { dur: 1.2 }, line('M80 10 L90 4 M82 22 L94 22 M80 34 L90 40 M32 10 L22 4 M30 22 L18 22 M32 34 L22 40', HL, 2.4))),
+  // ── Skämta och retas ──
+  /** Telling a joke with a wink; the friend laughs. The joke bubble pops up again and again. */
+  'kmb.skoja': all(ground, stander(34, C.sky, 'smile', 0.95, { armR: [12, -6] }), path('M28 24.5 q2 -2 4 0', 'none', C.ink, 1.4),
+    stander(88, C.orange, 'laugh', 0.92, { long: true }), line('M78 22 l-4 -3 M100 22 l4 -3', HL, 1.8),
+    waGrow('kmb-skoja', bubble(56, 14, 26, all(circle(56, 12, 6, C.yellow, C.ink, 1), circle(54, 11, 0.9, C.ink, null), path('M57 11 q1.4 -1 2.8 0', 'none', C.ink, 0.9), path('M53.4 14 Q56 16.6 58.6 14', 'none', C.ink, 1))))),
+  /** Copying a friend's silly dance: the copy sways while the others laugh; the friend blushes. */
+  'kmb.driva-med': all(ground, stander(24, C.green, 'flat', 0.9, { armL: [-10, -16], armR: [10, -16] }), ellipse(19, 34, 2, 1.2, '#f08aa0', null), ellipse(29, 34, 2, 1.2, '#f08aa0', null),
+    waSway('kmb-driva', 8, stander(62, C.orange, 'laugh', 0.9, { long: true, armL: [-10, -16], armR: [10, -16] })),
+    stander(100, C.sky, 'laugh', 0.82), line('M92 24 l-3 -4 M108 24 l3 -4', HL, 1.8)),
+  /** A very uncool sweater: a big cat, too many colours, a frilly collar; a grey cool jacket as reference. */
+  'kmb.töntig': all(greyed(g('translate(30 70) scale(0.8)', path('M-16 -26 L16 -26 L22 30 L-22 30 Z', C.dark, C.ink, 1.6), path('M-16 -26 L-28 10 L-20 12 L-12 -12 Z M16 -26 L28 10 L20 12 L12 -12 Z', C.dark, C.ink, 1.4))),
+    g('translate(78 64)', path('M-20 -32 L20 -32 L26 36 L-26 36 Z', '#f39ac0', C.ink, 1.8), path('M-20 -32 L-36 14 L-26 16 L-14 -10 Z M20 -32 L36 14 L26 16 L14 -10 Z', '#f39ac0', C.ink, 1.6),
+      ...[-28, -18, -8, 2, 12].map((dy) => line(`M-22 ${dy + 18} L22 ${dy + 18}`, C.yellow, 1.2)),
+      circle(0, 0, 12, C.orange, C.ink, 1.4), path('M-10 -6 L-8 -16 L-3 -10 Z M10 -6 L8 -16 L3 -10 Z', C.orange, C.ink, 1.2), circle(-4, -1, 1.3, C.ink, null), circle(4, -1, 1.3, C.ink, null), path('M-2 4 Q0 6 2 4', 'none', C.ink, 1),
+      path('M-12 -32 C-8 -24 8 -24 12 -32', C.white, C.ink, 1.2)),
+    ground),
+  /** The one in the uncool outfit stands alone; two grey figures laugh at him behind their hands. */
+  'kmb.tönt': all(ground, stander(80, '#f39ac0', 'sad', 0.96, { bottom: '#c8a46a' }), rect(70, 90, 4, 18, C.white, 1, C.ink, 0.8), rect(86, 90, 4, 18, C.white, 1, C.ink, 0.8),
+    circle(76, 28, 3.6, 'none', C.ink, 1.2), circle(85, 28, 3.6, 'none', C.ink, 1.2), line('M79.6 28 L81.4 28', C.ink, 1.2),
+    greyed(stander(20, C.grey, 'laugh', 0.8), stander(46, C.grey, 'laugh', 0.8, { long: true, armL: [-4, -20] })), line('M28 22 l4 -4 M34 26 l5 -2', HL, 1.6)),
+  /** Two grown-ups sticking out their tongues at each other over a toy; a child shakes the head. */
+  'kmb.larvig': all(ground, stander(26, C.green, 'flat', 1, { armR: [16, 6] }), stander(94, C.orange, 'flat', 1, { long: true, armL: [-16, 6] }),
+    ellipse(26, 33, 2.2, 3, '#e86a7a', C.ink, 0.8), ellipse(94, 33, 2.2, 3, '#e86a7a', C.ink, 0.8),
+    g('translate(60 46)', rect(-8, -6, 16, 12, C.yellow, 2, C.ink, 1.2), circle(-4, 8, 3, C.dark, null), circle(4, 8, 3, C.dark, null)),
+    greyed(stander(60, C.grey, 'flat', 0.5)), line('M52 76 l-4 -2 M68 76 l4 -2', C.grey, 1.4)),
+  /** Nose in the air and arms crossed, looking down on a smaller person. */
+  'kmb.dryg': all(ground, stander(40, C.dark, 'flat', 1, { armL: [-2, 22], armR: [2, 22] }),
+    limb('M28 52 L50 60', C.dark, 5), limb('M52 52 L30 60', C.dark, 5),
+    rect(31, 22, 18, 4, C.skin, 0, null), line('M32 24 L37 23 M43 23 L48 24', C.ink, 1.6), path('M36 32 Q40 30.5 44 32', 'none', C.ink, 1.2),
+    line('M50 18 L56 14', C.ink, 1.2),
+    greyed(stander(90, C.grey, 'sad', 0.72)), line('M58 26 L78 46', C.grey, 1.4, '2 2')),
+  /** A silly propeller hat and fake glasses with a big nose. */
+  'kmb.fånig': all(ground, stander(60, C.sky, 'smile', 1),
+    path('M51 22 C51 12 69 12 69 22 Z', C.red, C.ink, 1.4), rect(52, 16, 16, 3, C.yellow, 1, null), line('M60 12 L60 6', C.ink, 1.4),
+    waSpin('kmb-fanig', 0.8, ellipse(60, 6, 10, 2.4, C.green, C.ink, 1)),
+    circle(56, 26, 3, 'none', C.ink, 1.2), circle(64, 26, 3, 'none', C.ink, 1.2), ellipse(60, 30, 3, 4, '#f0b090', C.ink, 1),
+    greyed(stander(20, C.grey, 'flat', 0.8)), T(24, 22, '?', 12, C.navy)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
