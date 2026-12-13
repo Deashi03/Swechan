@@ -6,7 +6,7 @@
  */
 import { C, all, arrow, sparkle, star, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, waShake, waSway, waSpin, type Svg } from './kit';
 import { P, drop, greyed, type Mood } from './blindFix';
-import { T, bubble, phone, flake } from './people';
+import { T, bubble, phone, flake, thought, note as mnote } from './people';
 
 const HL = C.accent;
 const ground = line('M4 112 L116 112', C.grey2, 2);
@@ -185,21 +185,26 @@ export const KOMPISB: Record<string, Svg> = {
     fig(32, C.sky, 'frown', 0.92),
     moving('kmb-orka', '0%,100%{opacity:1}50%{opacity:.2}', { dur: 1.4 }, rect(20, 4, 26, 12, C.white, 2, C.ink, 1.6), rect(46, 7, 3, 6, C.ink, 1, null), rect(22, 6, 4, 8, '#e8302c', 1, null))),
   // ── Jätte, skit och as ──
-  /** A test paper with a huge green tick and stars; a grey paper with a small tick behind as reference. */
-  'kmb.jättebra': all(greyed(rect(10, 30, 34, 44, C.white, 2, C.ink, 1.4), tick(27, 54, 0.8)),
-    rect(46, 14, 62, 84, C.white, 3, C.ink, 1.8), ...[0, 1, 2, 3].map((i) => line(`M54 ${72 + i * 6} L${100 - (i % 2) * 10} ${72 + i * 6}`, C.grey2, 1.6)),
-    tick(76, 44, 2.6), star(52, 16, 7), star(104, 24, 6), star(102, 92, 5)),
-  /** Five big gold stars in a row (a top rating); below, a grey row with only three. */
-  'kmb.skitbra': all(rect(6, 26, 108, 34, C.white, 6, C.ink, 1.8), ...[0, 1, 2, 3, 4].map((i) => star(19 + i * 20.5, 43, 9)),
-    greyed(rect(24, 74, 72, 22, C.white, 5, C.ink, 1.4), ...[0, 1, 2, 3, 4].map((i) => star(34 + i * 13, 85, 5, i < 3 ? C.yellow : C.white))),
-    sparkle(108, 16, 5), sparkle(12, 18, 4)),
+  /** Jätte- is the polite one: the student tells the teacher (glasses, grey hair, at the desk) that it went very well – a big tick in the bubble, both smile politely. */
+  'kmb.jättebra': all(ground, rect(64, 76, 52, 6, C.tan, 2, C.ink, 1.6), line('M70 82 L70 112 M110 82 L110 112', C.brown, 3), rect(96, 66, 14, 10, C.white, 1, C.ink, 1), line('M99 70 L107 70 M99 73 L105 73', C.grey2, 1),
+    stander(88, C.purple, 'smile', 0.92, { armL: [-2, 26], armR: [2, 26] }), path('M79 30 C79 20 97 20 97 30 C95 25 81 25 79 30 Z', '#c9c9c9', C.ink, 1.2), circle(84.5, 31, 3.2, 'none', C.ink, 1.1), circle(91.5, 31, 3.2, 'none', C.ink, 1.1), line('M87.7 31 L88.3 31', C.ink, 1.1),
+    stander(30, C.sky, 'smile', 0.9, { armL: [-3, 28], armR: [3, 28] }), line('M24 42 L30 48 L36 42', C.white, 1.6),
+    bubble(48, 16, 30, tick(48, 16, 1.2), true)),
+  /** Skit- is for friends: two pals in caps bump fists and shout – a loud, jagged bubble with a big tick and stars. */
+  'kmb.skitbra': all(ground, stander(30, C.green, 'laugh', 0.92, { armL: [-12, -20], armR: [21, 4] }), cap(30, 0.936, C.red), stander(90, C.orange, 'laugh', 0.92, { long: true, armL: [-21, 4], armR: [12, -20] }),
+    path('M54 42 l-3 -4 M60 40 l0 -5 M66 42 l3 -4', 'none', HL, 1.6),
+    path('M38 6 L46 12 L54 4 L60 12 L68 4 L74 12 L84 8 L80 18 L88 24 L78 28 L80 38 L70 32 L62 40 L56 32 L46 38 L46 28 L36 26 L42 18 Z', C.yellow, C.ink, 1.6), tick(62, 22, 1.3),
+    star(14, 16, 6), star(106, 18, 6), sparkle(104, 44, 4)),
   /** On a swing, laughing, with the hair flying; a grey reference only smiles. */
   'kmb.jättekul': all(ground, line('M56 4 L104 4', C.brown, 4), greyed(fig(22, C.sky, 'smile', 0.8)),
     waSway('kmb-jkul', 10, line('M70 4 L64 76 M92 4 L94 76', C.ink, 1.6), rect(58, 76, 42, 5, C.brown, 2, C.ink, 1.4),
       sitter(80, 76, C.orange, 'laugh', 1, { long: true, lean: -6 }), sparkle(102, 30, 5), sparkle(62, 26, 4))),
-  /** A party: two friends dancing and laughing, confetti and music. */
-  'kmb.skitkul': all(ground, stander(36, C.green, 'laugh', 0.92, { armL: [-12, -22], armR: [10, -24] }), stander(84, C.orange, 'laugh', 0.92, { long: true, armL: [-10, -24], armR: [12, -22] }),
-    ...[[8, 30, C.red], [14, 12, C.yellow], [56, 8, C.sky], [104, 10, C.green], [110, 34, C.red], [60, 30, C.purple], [64, 52, C.yellow], [8, 54, C.green], [108, 56, C.sky]].map(([x, y, c]) => rect(x as number, y as number, 4, 6, c as string, 1, null))),
+  /** Skit- for friends again: two pals crash their bumper cars into each other and roar with laughter – a crash star between them. */
+  'kmb.skitkul': all(rect(4, 6, 112, 6, C.grey2, 1, null), line('M4 12 L116 12', C.ink, 1), rect(4, 100, 112, 12, '#dcd6c8', 0, null), ground,
+    line('M28 12 L28 64 M92 12 L92 64', C.grey, 1.6), path('M24 12 l4 -4 l4 4 M88 12 l4 -4 l4 4', 'none', C.gold, 1.4),
+    waIn('kmb-skitkul-a', -8, 0, sitter(28, 76, C.green, 'laugh', 1, {}), path('M6 106 L6 84 C6 76 14 72 22 72 L44 74 C52 74 56 80 56 88 L56 106 Z', C.red, C.ink, 1.8), rect(4, 98, 54, 8, C.dark, 4, C.ink, 1.6)),
+    waIn('kmb-skitkul-b', 8, 0, sitter(92, 76, C.orange, 'laugh', -1, { long: true }), path('M114 106 L114 84 C114 76 106 72 98 72 L76 74 C68 74 64 80 64 88 L64 106 Z', C.sky, C.ink, 1.8), rect(62, 98, 54, 8, C.dark, 4, C.ink, 1.6)),
+    path('M60 74 L63 82 L70 80 L65 86 L70 92 L62 90 L60 98 L58 90 L50 92 L55 86 L50 80 L57 82 Z', C.yellow, C.ink, 1.3), line('M20 30 l-4 -4 M38 30 l4 -4 M84 30 l-4 -4 M102 30 l4 -4', HL, 1.6)),
   /** Very stylish: sunglasses, a smart jacket and sparkles; a grey plain figure as reference. */
   'kmb.skitsnygg': all(ground, greyed(fig(24, C.sky, 'smile', 0.82)),
     fig(76, C.dark, 'smile', 1), path('M66 46 L76 70 L86 46', 'none', C.white, 2), rect(64, 20, 9, 5, C.black, 2, C.ink, 1), rect(79, 20, 9, 5, C.black, 2, C.ink, 1), line('M73 22 L79 22', C.ink, 1.2),
@@ -214,11 +219,12 @@ export const KOMPISB: Record<string, Svg> = {
     rect(92, 20, 10, 70, C.white, 5, C.ink, 1.6), circle(97, 92, 8, '#5aa7d6', C.ink, 1.6), rect(95, 74, 4, 16, '#5aa7d6', 1, null),
     ...[[14, 20], [26, 40], [12, 64], [82, 12], [78, 50], [110, 104]].map(([x, y]) => flake(x!, y!, 0.8))),
   // ── Grymt, sjukt och galet ──
-  /** A concert: a guitarist on stage, the crowd with raised arms, bursts of stars. */
-  'kmb.grym.2': all(rect(4, 76, 112, 8, '#6b4a8a', 1, C.ink, 1.6), g('translate(0 -36)', stander(60, C.red, 'laugh', 0.6, { armL: [-6, 14], armR: [10, 10] })),
-    g('translate(60 52) rotate(-25)', ellipse(0, 0, 8, 6, C.orange, C.ink, 1.2), rect(6, -1.5, 20, 3, C.brown, 1, C.ink, 0.8)),
-    ...[14, 34, 54, 74, 94].map((x, i) => all(limb(`M${x + 6} 100 L${x + (i % 2 ? 12 : 2)} 84`, [C.sky, C.green, C.orange, C.purple, C.yellow][i]!, 4), face(x + 6, 102, 7, 'laugh'))),
-    star(22, 20, 8), star(98, 22, 8), sparkle(40, 12, 5), sparkle(84, 10, 5), line('M28 40 L40 48 M92 40 L80 48', C.yellow, 3)),
+  /** A friend kicks the ball straight into the top corner – the net bulges – and the other friend throws both fists up: very good! */
+  'kmb.grym.2': all(rect(4, 100, 112, 12, '#9fd48a', 0, null), ground,
+    path('M66 30 L114 30 L114 112 M66 30 L66 112', 'none', C.white, 4), path('M66 30 L114 30 L114 112 M66 30 L66 112', 'none', C.ink, 1.2),
+    ...[0, 1, 2, 3, 4, 5].map((i) => line(`M${70 + i * 8} 32 L${70 + i * 8} 110`, '#c9c9c9', 0.8)), ...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => line(`M68 ${38 + i * 8} L112 ${38 + i * 8}`, '#c9c9c9', 0.8)),
+    line('M14 92 C30 40 70 24 104 36', C.grey2, 1.6, '3 3'), ball(104, 38, 6), path('M96 30 l-4 -4 M110 30 l4 -4 M112 44 l4 3', 'none', HL, 1.8), star(92, 18, 5),
+    walker(16, C.red, 1, 'laugh', true), stander(48, C.green, 'laugh', 0.82, { armL: [-6, -24], armR: [6, -24] }), line('M36 26 l-4 -4 M60 26 l4 -4', HL, 1.6)),
   /** A roller coaster loop, the car at the top with arms in the air. */
   'kmb.häftig': all(ground, path('M4 104 C30 104 40 96 46 70 C52 34 92 34 92 64 C92 92 58 92 60 64 C62 40 96 30 116 52', 'none', C.red, 4),
     line('M20 104 L20 112 M40 92 L40 112 M70 90 L70 112 M100 44 L100 112', C.grey, 2),
@@ -294,11 +300,12 @@ export const KOMPISB: Record<string, Svg> = {
     moving('kmb-sno', '0%{transform:translate(0,0)}40%{transform:translate(-24px,8px)}70%,100%{transform:translate(0,0)}', { dur: 2.4 },
       limb('M82 50 L72 64', C.green, 4.4), circle(72, 64, 3.4, C.skin, C.ink, 1.2), rect(64, 58, 3, 12, C.yellow, 1, C.ink, 0.8)),
     T(22, 22, '!', 14, HL)),
-  /** Holding two tickets, eyes shining, the day marked in the calendar: looking forward to it. */
-  'kmb.peppad': all(ground, stander(40, C.orange, 'laugh', 1, { long: true, armR: [14, -18] }),
-    g('translate(66 34) rotate(-12)', rect(-12, -7, 24, 14, C.yellow, 2, C.ink, 1.3), line('M4 -7 L4 7', C.ink, 1, ), circle(-4, 0, 2.5, HL, null)),
-    g('translate(94 70)', rect(-16, -16, 32, 30, C.white, 2, C.ink, 1.4), rect(-16, -16, 32, 8, C.red, 2, C.ink, 1.4), ...[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => rect(-12 + c * 7, -4 + r * 6, 4, 3, C.grey2, 0.5, null)).join('')), circle(-5, 4, 5, 'none', HL, 1.8)),
-    sparkle(18, 22, 5), sparkle(76, 12, 5), sparkle(110, 42, 4)),
+  /** Days crossed off one by one up to the circled day with the concert; she bounces with the tickets in her hand and already sees the stage in her head. */
+  'kmb.peppad': all(ground, g('translate(64 50)', rect(0, 0, 50, 40, C.white, 2, C.ink, 1.6), rect(0, 0, 50, 9, C.red, 2, C.ink, 1.6),
+      ...Array.from({ length: 12 }, (_, i) => { const cx = 7 + (i % 6) * 7.4, cy = 16 + Math.floor(i / 6) * 11; return i < 10 ? line(`M${f1(cx - 2.6)} ${cy - 3} L${f1(cx + 2.6)} ${cy + 3} M${f1(cx + 2.6)} ${cy - 3} L${f1(cx - 2.6)} ${cy + 3}`, C.red, 1.4) : i === 10 ? all(circle(cx, cy, 4.6, 'none', HL, 1.8), star(cx, cy, 2.6)) : rect(cx - 2, cy - 2, 4, 4, C.grey2, 0.5, null); })),
+    waBob('kmb-peppad', 4, stander(34, C.orange, 'laugh', 0.86, { long: true, armL: [-12, -16], armR: [12, -18] }), g('translate(20 32) rotate(-16)', rect(-8, -5, 16, 10, C.yellow, 2, C.ink, 1.2), line('M3 -5 L3 5', C.ink, 0.9)), g('translate(50 30) rotate(14)', rect(-8, -5, 16, 10, C.yellow, 2, C.ink, 1.2), line('M3 -5 L3 5', C.ink, 0.9))),
+    thought(86, 18, 40, all(rect(70, 22, 32, 6, '#6b4a8a', 1, C.ink, 1), face(86, 15, 4, 'laugh'), line('M74 8 L80 20 M98 8 L92 20', C.yellow, 1.6), mnote(96, 16, 0.45, C.purple)), true),
+    sparkle(10, 60, 4), sparkle(60, 40, 3)),
   /** Ready to go: sporty clothes and headband, fist up, energy lines. */
   'kmb.taggad': all(ground, stander(56, C.red, 'flat', 1, { bottom: C.dark, armL: [-8, 26], armR: [12, -20] }),
     rect(47, 18, 18, 4, C.yellow, 1, C.ink, 1), line('M50 22 L54 21 M62 21 L66 22', C.ink, 1.4), path('M53 31 Q56 29 59 31', 'none', C.ink, 1.2),
@@ -312,13 +319,13 @@ export const KOMPISB: Record<string, Svg> = {
   'kmb.driva-med': all(ground, stander(24, C.green, 'flat', 0.9, { armL: [-10, -16], armR: [10, -16] }), ellipse(19, 34, 2, 1.2, '#f08aa0', null), ellipse(29, 34, 2, 1.2, '#f08aa0', null),
     waSway('kmb-driva', 8, stander(62, C.orange, 'laugh', 0.9, { long: true, armL: [-10, -16], armR: [10, -16] })),
     stander(100, C.sky, 'laugh', 0.82), line('M92 24 l-3 -4 M108 24 l3 -4', HL, 1.8)),
-  /** A very uncool sweater: a big cat, too many colours, a frilly collar; a grey cool jacket as reference. */
-  'kmb.töntig': all(greyed(g('translate(30 70) scale(0.8)', path('M-16 -26 L16 -26 L22 30 L-22 30 Z', C.dark, C.ink, 1.6), path('M-16 -26 L-28 10 L-20 12 L-12 -12 Z M16 -26 L28 10 L20 12 L12 -12 Z', C.dark, C.ink, 1.4))),
-    g('translate(78 64)', path('M-20 -32 L20 -32 L26 36 L-26 36 Z', '#f39ac0', C.ink, 1.8), path('M-20 -32 L-36 14 L-26 16 L-14 -10 Z M20 -32 L36 14 L26 16 L14 -10 Z', '#f39ac0', C.ink, 1.6),
-      ...[-28, -18, -8, 2, 12].map((dy) => line(`M-22 ${dy + 18} L22 ${dy + 18}`, C.yellow, 1.2)),
-      circle(0, 0, 12, C.orange, C.ink, 1.4), path('M-10 -6 L-8 -16 L-3 -10 Z M10 -6 L8 -16 L3 -10 Z', C.orange, C.ink, 1.2), circle(-4, -1, 1.3, C.ink, null), circle(4, -1, 1.3, C.ink, null), path('M-2 4 Q0 6 2 4', 'none', C.ink, 1),
-      path('M-12 -32 C-8 -24 8 -24 12 -32', C.white, C.ink, 1.2)),
-    ground),
+  /** Dad proudly shows off his outfit – bucket hat, shirt tucked high, bum bag, white socks in sandals – while the teenager next to him covers her eyes in embarrassment. */
+  'kmb.töntig': all(ground, stander(44, C.white, 'smile', 1, { bottom: '#c8a46a', armL: [-10, 22], armR: [16, -8] }), rect(33, 62, 22, 4, C.brown, 1, C.ink, 1),
+    ellipse(44, 70, 9, 5, '#9be15d', C.ink, 1.3), line('M36 68 L52 68', C.ink, 0.8), ...[40, 46, 52].map((y) => line(`M37 ${y} L51 ${y}`, '#f39ac0', 1.6)),
+    rect(34, 96, 8, 12, C.white, 1, C.ink, 1), rect(46, 96, 8, 12, C.white, 1, C.ink, 1), path('M31 112 L43 112 M47 112 L59 112 M33 108 L41 110 M49 108 L57 110', 'none', C.brown, 2.2),
+    path('M33 20 C33 10 55 10 55 20 L59 24 L29 24 Z', '#e0c070', C.ink, 1.4), sparkle(70, 30, 4),
+    stander(94, C.dark, 'flat', 0.86, { long: true, armL: [-4, 26], armR: [-12, -15] }), ellipse(90, 41, 2.2, 1.2, '#f08aa0', null), ellipse(99, 41, 2.2, 1.2, '#f08aa0', null),
+    path('M84 22 l-4 -4 M104 22 l4 -4 M108 32 l5 0', 'none', C.grey, 1.4), drop(108, 44, 0.6)),
   /** The one in the uncool outfit stands alone; two grey figures laugh at him behind their hands. */
   'kmb.tönt': all(ground, stander(80, '#f39ac0', 'sad', 0.96, { bottom: '#c8a46a' }), rect(70, 90, 4, 18, C.white, 1, C.ink, 0.8), rect(86, 90, 4, 18, C.white, 1, C.ink, 0.8),
     circle(76, 28, 3.6, 'none', C.ink, 1.2), circle(85, 28, 3.6, 'none', C.ink, 1.2), line('M79.6 28 L81.4 28', C.ink, 1.2),
@@ -341,11 +348,13 @@ export const KOMPISB: Record<string, Svg> = {
     circle(56, 26, 3, 'none', C.ink, 1.2), circle(64, 26, 3, 'none', C.ink, 1.2), ellipse(60, 30, 3, 4, '#f0b090', C.ink, 1),
     greyed(stander(20, C.grey, 'flat', 0.8)), T(24, 22, '?', 12, C.navy)),
   // ── Dödstrött och pyttelite ──
-  /** A slumped student at a desk, chin on the hand, in front of a board full of text; the wall clock creeps on. */
-  'kmb.urtråkig': all(rect(8, 10, 58, 40, '#3c5a4a', 2, C.ink, 1.8), ...[0, 1, 2, 3, 4].map((i) => line(`M14 ${18 + i * 7} L${58 - (i % 3) * 8} ${18 + i * 7}`, C.white, 1.4)),
-    circle(94, 24, 13, C.white, C.ink, 1.8), line('M94 24 L94 15', C.ink, 2), waSpin('kmb-urtrakig', 6, line('M94 24 L101 28', C.red, 1.8)),
-    sitter(52, 92, C.sky, 'flat', 1, { lean: 10 }), rect(66, 88, 50, 6, C.tan, 2, C.ink, 1.8), line('M110 94 L110 112', C.brown, 3),
-    limb('M58 66 L68 86', C.sky, 4.4), circle(66, 84, 3, C.skin, C.ink, 1.1)),
+  /** The lecturer drones on with a flat, endless line; the student stares with empty eyes – so bored that a cobweb has grown between the head and the desk. The clock hardly moves. */
+  'kmb.urtråkig': all(ground, rect(6, 10, 46, 30, '#3c5a4a', 2, C.ink, 1.6), ...[0, 1, 2].map((i) => line(`M11 ${17 + i * 7} L${46 - i * 6} ${17 + i * 7}`, C.white, 1.2)),
+    stander(22, C.grey, 'flat', 0.74, { armR: [10, -10] }), bubble(44, 52, 30, line('M31 52 L35 50 L39 52 L43 50 L47 52 L51 50 L55 52', C.grey, 1.4), true),
+    circle(100, 18, 10, C.white, C.ink, 1.6), line('M100 18 L100 11 M100 18 L105 20', C.ink, 1.6),
+    sitter(70, 92, C.sky, 'flat', 1, { lean: 8 }), rect(78, 86, 38, 6, C.tan, 2, C.ink, 1.8), line('M110 92 L110 112', C.brown, 3), limb('M76 66 L84 84', C.sky, 4.4), circle(84, 84, 3, C.skin, C.ink, 1.1),
+    g('translate(86 64)', ...[[-14, -14], [-2, -20], [12, -12], [16, 6], [14, 20]].map(([x, y]) => line(`M0 0 L${x} ${y}`, '#8a8f96', 0.9)), path('M-7 -7 Q0 -8 -1 -10 Q6 -8 6 -6 Q9 -2 8 3 Q8 8 7 10 M-11 -11 Q-2 -14 -2 -16 Q8 -13 9 -9 Q13 -3 12 5 Q12 12 11 15', 'none', '#8a8f96', 0.9)),
+    line('M98 70 L98 78', '#8a8f96', 0.8), circle(98, 80, 2, C.ink, null), path('M95 79 l-2 -1 M95 81 l-2 1 M101 79 l2 -1 M101 81 l2 1', 'none', C.ink, 0.8)),
   /** A big slice of cake on a plate; a smiling face with stars; a grey plain bread roll beside. */
   'kmb.jättegod': all(tableTop(92), greyed(ellipse(22, 86, 10, 6, '#d9b27a', C.ink, 1.4)),
     ellipse(66, 88, 30, 7, C.white, C.ink, 1.6), path('M42 84 L90 84 L90 60 L42 70 Z', '#f6e7c8', C.ink, 1.6), path('M42 70 L90 60 L90 66 L42 76 Z', '#f2a7b8', null), path('M40 70 L92 58 L90 54 L42 64 Z', C.white, C.ink, 1.4),
@@ -373,16 +382,20 @@ export const KOMPISB: Record<string, Svg> = {
     waShake('kmb-superviktig2', g('translate(96 92)', circle(0, 0, 12, C.yellow, C.ink, 1.6), circle(-9, -10, 4, C.yellow, C.ink, 1.2), circle(9, -10, 4, C.yellow, C.ink, 1.2), line('M0 0 L0 -7 M0 0 L5 3', C.ink, 1.6))),
     line('M80 80 l-6 -4 M80 96 l-6 4', C.ink, 1.4)),
   // ── Episkt och klockrent ──
-  /** A figure on a mountain top with arms raised, a huge sun with rays behind: an epic moment. */
-  'kmb.episk.2': all(waSpin('kmb-episk', 24, ...[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((a) => g(`rotate(${a} 60 44)`, path('M58 6 L62 6 L60 20 Z', C.gold, null)))),
-    circle(60, 44, 18, C.yellow, C.ink, 1.6), path('M4 112 L40 64 L52 74 L60 60 L74 76 L116 112 Z', '#8a8fa3', C.ink, 1.8), path('M52 74 L60 60 L68 70 L62 68 Z', C.white, C.ink, 1),
-    g('translate(30 4) scale(0.5)', stander(60, C.red, 'laugh', 1, { armL: [-14, -26], armR: [14, -26] })), sparkle(16, 20, 6), sparkle(104, 18, 6)),
-  /** A cyclist flies high over a ramp with speed lines; the crowd below cheers. */
-  'kmb.brutal.2': all(ground, path('M8 112 L40 112 L40 90 Z', C.tan, C.ink, 1.6),
-    g('translate(70 40) rotate(-18)', circle(-14, 8, 9, 'none', C.ink, 2.2), circle(14, 8, 9, 'none', C.ink, 2.2), path('M-14 8 L-2 -2 L10 -2 L14 8 M-2 -2 L2 8 L-14 8', 'none', C.red, 2.4),
-      limb('M2 -6 L-2 -22', C.orange, 5), face(-2, -28, 6, 'laugh'), limb('M-1 -18 L10 -6', C.orange, 3), limb('M0 -8 L4 2', C.navy, 4)),
-    line('M30 28 L46 32 M26 40 L42 42 M30 52 L44 50', HL, 2),
-    ...[74, 90, 106].map((x, i) => all(face(x, 102, 6, 'laugh'), limb(`M${x - 4} 96 L${x - 8} 86 M${x + 4} 96 L${x + 8} 86`, [C.sky, C.green, C.yellow][i]!, 3))), T(98, 20, '!!', 14, HL)),
+  /** Like a scene from a film: black widescreen bars with film holes, a huge sunset, and the friends standing on the ridge in a heroic pose. */
+  'kmb.episk.2': all(rect(4, 22, 112, 70, '#f6b26b', 0, null), rect(4, 22, 112, 22, '#e98a6a', 0, null), rect(4, 44, 112, 14, '#f4a261', 0, null),
+    waSpin('kmb-episk', 30, ...[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((a) => g(`rotate(${a} 60 78)`, path('M58 40 L62 40 L60 58 Z', '#fde3a0', null)))),
+    circle(60, 78, 20, '#ffd27a', C.ink, 1.4), path('M4 92 L4 82 L30 74 L52 80 L70 72 L92 78 L116 70 L116 92 Z', '#3b3350', C.ink, 1.4),
+    g('translate(0 -26) scale(1)', stander(42, '#2e2840', 'laugh', 0.52, { bottom: '#2e2840', armL: [-10, -14], armR: [6, 12] }), stander(60, '#2e2840', 'smile', 0.56, { long: true, bottom: '#2e2840', armL: [-6, 12], armR: [12, -16] }), stander(78, '#2e2840', 'smile', 0.5, { bottom: '#2e2840' })),
+    path('M30 54 C24 52 20 56 14 54', 'none', '#2e2840', 2.2),
+    rect(4, 6, 112, 16, C.black, 3, null), rect(4, 92, 112, 20, C.black, 3, null), ...Array.from({ length: 9 }, (_, i) => all(rect(9 + i * 12.5, 10, 6, 6, C.paper, 1, null), rect(9 + i * 12.5, 99, 6, 6, C.paper, 1, null)))),
+  /** Brutally strong: she presses a barbell so heavy that the bar bends and the floor cracks; her friend stares with the jaw dropped. */
+  'kmb.brutal.2': all(ground, path('M28 112 L34 104 L30 98 M58 112 L52 106 L58 100', 'none', C.ink, 1.2),
+    stander(44, C.red, 'flat', 0.86, { long: true, bottom: C.dark, armL: [-14, -26], armR: [14, -26] }), rect(36, 15, 16, 3, C.yellow, 1, C.ink, 1),
+    path('M4 32 Q44 20 86 32', 'none', C.ink, 4.4), path('M4 32 Q44 20 86 32', 'none', C.silver, 2.6),
+    ...[[10, 31, 15], [78, 31, 15]].map(([x, y, r]) => all(circle(x!, y!, r!, C.dark, C.ink, 1.8), circle(x!, y!, r! * 0.55, '#555', C.ink, 1), circle(x!, y!, 2, C.silver, null))),
+    waShake('kmb-brutal', path('M20 50 l-6 2 M24 58 l-6 4 M66 50 l6 2 M62 58 l6 4', 'none', HL, 1.8)), drop(56, 30, 0.7),
+    stander(104, C.green, 'flat', 0.7, { armL: [-6, 18], armR: [6, 18] }), ellipse(104, 54, 2, 3, '#c84a4a', C.ink, 0.8), T(104, 30, '!!', 12, HL)),
   /** A statue of a famous figure on a pedestal with a star; small people take photos of it. */
   'kmb.legendarisk': all(ground, rect(36, 74, 48, 30, C.grey2, 2, C.ink, 1.8), rect(30, 102, 60, 10, C.grey2, 2, C.ink, 1.6), star(60, 89, 8),
     g('translate(15 -12) scale(0.75)', stander(60, '#b9a98a', 'smile', 0.9, { armR: [16, -20], bottom: '#b9a98a' })),
@@ -394,10 +407,11 @@ export const KOMPISB: Record<string, Svg> = {
     ellipse(88, 46, 12, 3, 'none', C.red, 2.4), path('M77 46 L81 62 L95 62 L99 46 M81 54 L95 54 M84 46 L86 62 M92 46 L90 62', 'none', C.ink, 1),
     path('M14 96 C24 30 70 10 88 40', 'none', C.grey2, 2, ), circle(88, 54, 6, C.orange, C.ink, 1.4), line('M82 54 L94 54 M88 48 L88 60', C.ink, 0.9),
     tick(28, 40, 2.2), ground),
-  /** One runner breaks the finish tape far ahead; grey runners are far behind. */
-  'kmb.suverän': all(ground, line('M96 60 L96 112', C.grey, 2), line('M70 60 L96 60', HL, 2), rect(92, 52, 8, 8, C.black, 0, null),
-    walker(72, C.green, 1, 'laugh', true), greyed(g('translate(6 30) scale(0.7)', walker(20, C.grey, 1, 'sad', true), walker(48, C.grey, 1, 'sad', true))),
-    line('M48 60 L36 60 M50 72 L38 72', C.grey2, 2), star(100, 26, 7), sparkle(80, 22, 5)),
+  /** Far, far better than the rest: she has already crossed the finish line at an easy stroll, waving and smiling, while the grey runners struggle far behind; a long arrow shows the gap. */
+  'kmb.suverän': all(ground, line('M66 50 L66 112', C.grey, 2), rect(62, 44, 8, 8, C.black, 0, null), rect(62, 44, 4, 4, C.white, 0, null), rect(66, 48, 4, 4, C.white, 0, null),
+    walker(90, C.green, 1, 'laugh', false), limb('M90 54 L100 38', C.green, 4.4), circle(100, 37, 3, C.skin, C.ink, 1.1), path('M104 30 l3 -3 M106 36 l4 0', 'none', C.grey, 1.2),
+    greyed(g('translate(0 40) scale(0.65)', walker(16, C.grey, 1, 'sad', true), walker(40, C.grey, 1, 'sad', true))), drop(6, 70, 0.5), drop(36, 70, 0.5),
+    arrow(32, 100, 84, 100, HL, 2.4), arrow(84, 100, 32, 100, HL, 2.4), star(90, 14, 7), sparkle(110, 50, 4)),
   /** A tiny person looks up at a huge snowy mountain and a waterfall. */
   'kmb.mäktig.2': all(rect(4, 4, 112, 108, '#dceffa', 16, null), path('M4 112 L38 20 L60 50 L80 8 L116 112 Z', '#7d86a0', C.ink, 1.8),
     path('M30 42 L38 20 L46 32 L40 30 Z', C.white, C.ink, 1), path('M70 32 L80 8 L90 30 L82 26 Z', C.white, C.ink, 1),
@@ -418,11 +432,13 @@ export const KOMPISB: Record<string, Svg> = {
     waPulse('kmb-makalos', sparkle(38, 46, 7), sparkle(84, 40, 6), sparkle(72, 18, 5)),
     path('M42 62 L52 50 L68 50 L78 62 L60 100 Z', '#8cc7e8', C.ink, 1.8), path('M42 62 L78 62 M52 50 L56 62 L60 100 L64 62 L68 50', 'none', C.ink, 1), path('M54 54 L58 60', C.white, null)),
   // ── Fula ord att känna igen ──
-  /** A surprised woman with hands on her cheeks sees how tall a boy has grown; old height marks on the door frame. */
-  'kmb.gud.2': all(ground, rect(90, 14, 26, 98, '#e8dcc4', 1, C.ink, 1.6), ...[0, 1, 2].map((i) => line(`M90 ${88 - i * 14} L100 ${88 - i * 14}`, C.red, 1.6)),
-    stander(84, C.green, 'smile', 1.08), line('M90 26 L100 26', HL, 2),
+  /** Gud (vad stor du har blivit)!: the boy shoots up to his new height beside the old pencil marks; his aunt gasps with both hands on the cheeks, eyes wide – a soft burst of surprise, no anger. */
+  'kmb.gud.2': all(ground, rect(90, 14, 26, 98, '#e8dcc4', 1, C.ink, 1.6), ...[0, 1, 2].map((i) => line(`M90 ${88 - i * 14} L100 ${88 - i * 14}`, C.red, 1.6)), line('M90 26 L100 26', HL, 2),
+    moving('kmb-gud-grow', '0%,15%{transform:translate(84px,112px) scale(1,0.6) translate(-84px,-112px)}60%,100%{transform:translate(84px,112px) scale(1,1) translate(-84px,-112px)}', { dur: 3 }, stander(84, C.green, 'smile', 1.08)),
+    arrow(108, 86, 108, 30, C.green, 2),
+    ...[0, 45, 90, 135, 180, 225, 270, 315].map((a) => g(`rotate(${a} 32 36)`, line('M32 12 L32 6', '#f08aa0', 2))),
     fig(32, C.purple, 'shock', 0.82, { hairStyle: 'long' }), limb('M23 56 L24 46 M41 56 L40 46', C.purple, 3.6), circle(25, 44, 2.8, C.skin, C.ink, 1.1), circle(39, 44, 2.8, C.skin, C.ink, 1.1),
-    waPulse('kmb-gud', bubble(30, 16, 22, T(30, 21, '!!', 14, HL)))),
+    sparkle(58, 18, 4), sparkle(10, 22, 3)),
   // ── Fan, jävlar och helvete ──
   /** Hitting his thumb with a hammer while building a shelf: the speech bubble fills with #@! signs; a grey child covers the ears. */
   'kmb.svära': all(ground, rect(78, 40, 34, 72, '#d9b27a', 2, C.ink, 1.6), line('M78 64 L112 64 M78 88 L112 88', C.ink, 1.4),
@@ -443,9 +459,11 @@ export const KOMPISB: Record<string, Svg> = {
     path('M96 34 C96 28 104 28 104 34', 'none', C.ink, 1.2), rect(94, 34, 12, 12, '#dceffa', 2, C.ink, 1.1), circle(100, 40, 2.4, C.gold, C.ink, 0.9), line('M101 41 L106 45', C.gold, 1.4),
     fig(46, C.green, 'angry', 0.95), waShake('kmb-fan', circle(37, 80, 3, C.skin, C.ink, 1.1), circle(55, 80, 3, C.skin, C.ink, 1.1)),
     bubble(22, 16, 32, T(22, 21, '#@!', 13, HL), false)),
-  /** A phone with a smashed screen on the ground; a very angry figure with a big red #@!! bubble and a cloud of steam. */
-  'kmb.jävla': all(ground, g('translate(86 104) rotate(-70)', rect(-7, -12, 14, 24, C.dark, 3, C.ink, 1.6), rect(-5, -9, 10, 17, '#bfe3f5', 1, null), path('M-4 -6 L1 -1 L-2 2 L4 7 M1 -1 L5 -4', 'none', C.ink, 1)),
-    fig(40, C.purple, 'angry', 1), path('M28 22 q-4 -6 2 -8 M52 22 q4 -6 -2 -8', 'none', C.grey2, 2),
-    waShake('kmb-javla', bubble(84, 22, 46, T(84, 28, '#@!!', 15, C.red)))),
+  /** The strongest swear word: an adjective in front of a thing – the bubble shows the grawlix right in front of the smashed phone; the face is red, steam blows from the ears, and the anger meter is at the very top. */
+  'kmb.jävla': all(ground, g('translate(70 106) rotate(-80)', rect(-6, -10, 12, 20, C.dark, 3, C.ink, 1.4), rect(-4.4, -7.6, 8.8, 14, '#bfe3f5', 1, null), path('M-3 -5 L1 -1 L-2 2 L3 6 M1 -1 L4 -4', 'none', C.ink, 0.9)),
+    waShake('kmb-javla', fig(34, C.red, 'angry', 1), circle(34, 25, 7.4, 'rgba(232,48,44,0.35)', null), path('M20 22 q-6 -4 -2 -10 q-6 -2 -2 -8 M48 22 q6 -4 2 -10 q6 -2 2 -8', 'none', C.grey2, 2.2)),
+    bubble(80, 18, 60, all(T(68, 24, '#@!!', 12, C.red), g('translate(98 18)', rect(-5, -9, 10, 17, C.dark, 2, C.ink, 1.2), rect(-3.6, -7, 7.2, 12, '#bfe3f5', 0.5, null), path('M-2 -5 L1 -1 L-1 2 L2 4', 'none', C.ink, 0.8))), true),
+    g('translate(96 92)', path('M-16 0 A16 16 0 0 1 -8 -13.9 L-4 -6.9 A8 8 0 0 0 -8 0 Z', C.green, C.ink, 1), path('M-8 -13.9 A16 16 0 0 1 8 -13.9 L4 -6.9 A8 8 0 0 0 -4 -6.9 Z', C.yellow, C.ink, 1), path('M8 -13.9 A16 16 0 0 1 16 0 L8 0 A8 8 0 0 0 4 -6.9 Z', '#e8302c', C.ink, 1),
+      line('M0 0 L13 -6', C.ink, 2.2), circle(0, 0, 2.4, C.ink, null), rect(-18, 0, 36, 10, C.grey2, 2, C.ink, 1.2))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;

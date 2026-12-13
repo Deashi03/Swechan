@@ -264,12 +264,16 @@ export const KOMPISC: Record<string, string> = {
     rect(4, 82, 112, 30, C.white, 1, C.ink, 1.6), ...[34, 60, 86].map((x) => all(rect(x - 1.4, 68, 2.8, 14, C.white, 1, C.ink, 0.8), path(`M${x} 63 q2 3 0 5 q-2 -2 0 -5 Z`, GOLD, null))), wine(24, 96, '#a3243b', 0.8), wine(96, 96, '#a3243b', 0.8),
     waBob('kmc-gasque', 3, music(60, 48, 0.8, GOLD))),
   // ── k39 Studentlägenhet och bostadskö ──
-  // studentlägenhet: a small flat of her own seen in section – bed, her own little kitchen (stove, fridge) and her own bathroom door; she cooks.
-  'kmc.studentlägenhet': all(rect(4, 14, 112, 98, '#f2e9da', 2, C.ink, 2), path('M6 16 L60 5 L114 16', 'none', C.ink, 2), line('M78 14 L78 112', C.ink, 1.6), line('M4 96 L116 96', C.ink, 1),
-    bed(40, 108, 0.7, C.purple), win(30, 40, 20, 18),
-    rect(84, 26, 26, 52, '#dfe9ee', 1, C.ink, 1.2), circle(104, 52, 1.6, C.ink, null), rect(90, 34, 14, 10, C.white, 2, C.ink, 1), path('M92 64 C92 58 102 58 102 64', 'none', C.sky, 1.6),
-    rect(42, 70, 34, 26, C.white, 1, C.ink, 1.4), rect(42, 66, 34, 4, C.grey2, 1, C.ink, 1.2), circle(50, 66, 2.6, C.dark, null), circle(60, 66, 2.6, C.dark, null), rect(66, 50, 10, 46, C.white, 1, C.ink, 1.2), line('M66 62 L76 62', C.ink, 1),
-    path('M45 64 L55 64 L54 58 L46 58 Z', C.silver, C.ink, 1), line('M48 56 C46 52 50 50 48 46', C.grey2, 1.2), mini(28, 76, C.orange, 'smile', 0.8, true)),
+  // studentlägenhet: right by the university (left), a small flat of her own for students – a graduation-cap sign over the door, and inside, in one small room: bed, desk with books, her own little kitchen and her own shower.
+  'kmc.studentlägenhet': all(ground, uni(18, 112, 0.5), line('M30 104 L36 104', LN, 1.4, '2 2'),
+    rect(38, 30, 78, 82, '#f2e9da', 2, C.ink, 2), path('M36 31 L77 12 L118 31', 'none', C.ink, 2), circle(77, 22, 6.5, C.white, C.ink, 1.2),
+    g('translate(77 22)', path('M-5 -1 L0 -3.6 L5 -1 L0 1.6 Z', C.dark, null), path('M-3 0 L-3 2.6 C-1 4 1 4 3 2.6 L3 0', C.dark, null), line('M4.4 -1 L4.4 3', GOLD, 0.9)),
+    line('M98 30 L98 112', C.ink, 1.4), rect(100, 36, 14, 76, '#dff0f7', 0, null), line('M104 40 L104 46 M102 46 L108 46', C.silver, 2), path('M103 48 l-1 6 M106 48 l0 6 M109 48 l1 6', 'none', BLUE, 1), path('M100 40 C104 60 98 80 100 112', 'none', C.white, 2.4),
+    rect(76, 66, 20, 20, C.white, 1, C.ink, 1.3), circle(81, 66, 2.4, C.dark, null), circle(90, 66, 2.4, C.dark, null), rect(80, 86, 16, 26, C.white, 1, C.ink, 1.2), line('M80 98 L96 98', C.ink, 0.8),
+    path('M80 62 L88 62 L87 58 L81 58 Z', C.silver, C.ink, 0.9), line('M83 56 C81 53 85 51 83 48', C.grey2, 1),
+    win(56, 48, 18, 14), rect(40, 76, 30, 4, C.tan, 1, C.ink, 1.2), line('M43 80 L43 96 M67 80 L67 96', C.brown, 2), book(48, 70, RED, 0.35), book(54, 70, BLUE, 0.35), rect(58, 66, 10, 9, C.dark, 1, C.ink, 0.9),
+    rect(40, 100, 32, 8, C.purple, 2, C.ink, 1.2), rect(40, 96, 8, 5, C.white, 2, C.ink, 1), line('M42 108 L42 112 M70 108 L70 112', C.brown, 2),
+    mini(60, 90, C.orange, 'smile', 0.62, true)),
   // köpoäng: the housing queue – each person has a bar of points that grows every day; the one with the tallest bar (gold) gets the key to the flat.
   'kmc.köpoäng': all(ground, block(100, 112, 28, 4, '#e6d3b3', 2), rect(96, 96, 8, 16, C.brown, 1, C.ink, 1.1),
     ...[[18, 14, C.grey], [38, 24, C.grey], [58, 36, C.grey], [78, 50, GOLD]].map(([x, h, c]) => all(rect((x as number) - 5, 68 - (h as number), 10, h as number, c as string, 1.5, C.ink, 1.1))),
@@ -302,11 +306,14 @@ export const KOMPISC: Record<string, string> = {
     ...[0, 1].map((i) => all(rect(8, 22 + i * 20, 54, 3, C.tan, 1, C.ink, 1), ...[0, 1, 2, 3, 4].map((j) => rect(12 + j * 10, 12 + i * 20, 7, 10, [RED, GOLD, C.green, BLUE, C.orange][(i + j) % 5]!, 1, C.ink, 0.8)))),
     mini(46, 66, C.green, 'smile', 1.1, true), g('translate(46 62)', rect(-6, 4, 12, 8, C.white, 1, C.ink, 0.8)), rect(4, 78, 112, 34, C.tan, 1, C.ink, 1.6), rect(74, 64, 24, 14, C.dark, 2, C.ink, 1.2), rect(77, 67, 18, 8, '#9fe0a8', 1, null),
     path('M14 78 L12 62 L26 60 L28 78 Z', C.navy, C.ink, 1.2), book(20, 64, RED, 0.4), mini(104, 96, C.orange, 'smile', 0.8)),
-  // knaper: the money jar is almost empty – only a few coins at the bottom, just above the red line; days are still left on the calendar.
-  'kmc.knaper': all(ground, path('M30 30 L78 30 L82 108 L26 108 Z', 'rgba(220,240,252,0.55)', C.ink, 2), rect(28, 24, 52, 8, C.grey2, 2, C.ink, 1.6),
-    line('M26 105.5 L82 105.5', RED, 1.6, '4 3'), ...[[38, 101], [50, 102], [62, 101], [44, 96], [56, 97], [70, 102]].map(([x, y]) => ellipse(x!, y!, 6, 2.6, C.gold, C.ink, 0.9)),
-    greyed(path('M88 50 L112 50 L114 108 L86 108 Z', C.grey2, C.ink, 1.4), rect(88, 52, 24, 54, C.grey, 1, null)),
-    cal(84, 8, 32, 26, [11, 12, 13], RED, 7, 2), mini(16, 100, C.sky, 'frown', 0.8)),
+  // knaper: at the till she counts her last coins one by one into her palm – the price on the screen is just barely covered; only bread and pasta in the basket.
+  'kmc.knaper': all(ground, rect(4, 80, 112, 32, '#c9b79a', 2, C.ink, 1.8), line('M4 86 L116 86', C.ink, 1),
+    rect(84, 50, 28, 18, C.dark, 2, C.ink, 1.4), rect(87, 53, 22, 12, '#9fe0a8', 1, null), ...[0, 1, 2].map((i) => circle(93 + i * 5, 59, 1.8, C.gold, C.ink, 0.6)), rect(94, 68, 8, 12, C.grey, 1, C.ink, 1),
+    g('translate(62 78)', rect(-11, -10, 7, 10, '#e9c27a', 2, C.ink, 1), path('M-2 0 L-2 -12 L6 -12 L6 0 Z', '#f2e3b3', C.ink, 1), line('M0 -9 L4 -9', C.red, 1)),
+    fig(36, C.sky, 'frown', { h: 0.92 }, [[24, 66], [30, 70]], [[50, 60], [62, 56]]), path('M24 22 C26 26 22 28 24 22 Z', '#9fd0f0', C.ink, 0.8),
+    ellipse(64, 56, 8, 3.4, C.skin, C.ink, 1.2), circle(60, 53, 3, C.gold, C.ink, 0.9), circle(66, 53, 3, C.gold, C.ink, 0.9),
+    moving('kmc-knaper', '0%,20%{transform:translate(0,-12px);opacity:0}45%,100%{transform:translate(0,0);opacity:1}', { dur: 2.4 }, circle(70, 52, 3, C.gold, C.ink, 0.9)),
+    T(60, 44, '1', 6, C.ink), T(66, 44, '2', 6, C.ink), T(72, 44, '3', 6, C.ink)),
   // ── k41 Labb och slutspurt ──
   // labb: the lab room – a long bench with flasks and a rack of test tubes, a sink, and a student in a white coat and glasses.
   'kmc.labb': all(rect(4, 8, 112, 104, '#e6eef0', 4, C.ink, 2), rect(4, 76, 112, 6, '#5a6b74', 1, C.ink, 1.6), rect(8, 82, 104, 30, C.white, 1, C.ink, 1.4), line('M60 82 L60 112', C.ink, 1),
@@ -399,9 +406,16 @@ export const KOMPISC: Record<string, string> = {
     g('translate(64 -9.6)', rect(-8.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), rect(1.5, 27, 7, 4.4, C.dark, 2, C.ink, 0.9), line('M-1.5 28.5 L1.5 28.5', C.ink, 1)),
     rect(8, 76, 104, 6, C.tan, 1, C.ink, 1.6), line('M16 82 L16 112 M104 82 L104 112', C.brown, 3),
     path('M28 54 L40 54 L38 76 L30 76 Z', 'rgba(220,240,252,0.8)', C.ink, 1.2), rect(30, 60, 8, 15, '#bfe6fa', 0.5, null), mug(94, 69, C.white, false)),
-  // ångest (efter festen): the next morning a student holds the head in shock; a thought bubble shows him on the table at the party shouting, with a sweat drop.
-  'kmc.ångest.2': all(ground, fig(36, C.sky, 'shock', { h: 0.95 }, [[18, 54], [26, 36]], [[54, 54], [46, 36]]), path('M52 26 C54 30 50 32 52 26 Z', '#9fd0f0', C.ink, 0.8), path('M20 30 l-4 -2 M18 38 l-5 0', 'none', C.ink, 1.2),
-    think(84, 34, 56, 46, 1, all(mini(80, 42, C.sky, 'laugh', 0.9), beer(66, 42, 0.6), say(100, 22, 16, 12, 88, 32, T(100, 25.5, '!!', 8, RED))))),
+  // ångest (efter festen): the morning after, in bed: he scrolls to the photo of himself dancing on the table at the party, presses a hand to the forehead and cringes – he knows exactly what he did and regrets it.
+  'kmc.ångest.2': all(rect(84, 10, 28, 26, '#bfe6fa', 2, C.ink, 1.4), line('M98 10 L98 36 M84 23 L112 23', C.ink, 1), circle(106, 16, 3.6, GOLD, null),
+    ground, rect(6, 86, 108, 12, C.brown, 2, C.ink, 1.8), line('M10 98 L10 112 M110 98 L110 112', C.brown, 3), rect(8, 70, 22, 16, C.white, 5, C.ink, 1.4),
+    circle(28, 70, 10, '#f6c3b0', C.ink, 1.6), path('M18 68 C18 56 38 56 38 68 C34 63 22 63 18 68 Z', C.hair, C.ink, 1.1),
+    path('M21 69 l4 2 l-4 2 M35 69 l-4 2 l4 2', 'none', C.ink, 1.2), path('M24 77 q2 -2 4 0 q2 2 4 0', 'none', C.ink, 1.1), ellipse(21, 75, 2.4, 1.3, '#e86a7a', null), ellipse(35, 75, 2.4, 1.3, '#e86a7a', null),
+    path('M34 86 C34 72 110 70 112 86 Z', C.sky, C.ink, 1.6), line('M40 80 L30 62', C.skin, 5), circle(29, 61, 3.4, C.skin, C.ink, 1.1),
+    line('M50 78 L60 58', C.skin, 5), g('translate(62 46) rotate(8)', rect(-11, -18, 22, 34, C.dark, 3, C.ink, 1.6), rect(-9, -15, 18, 26, '#2f3b63', 1, null),
+      rect(-8, 4, 16, 3, C.tan, 0.5, null), line('M-6 7 L-6 10 M6 7 L6 10', C.tan, 1), g('translate(0 -2)', line('M-2 6 L-3 0 M2 6 L3 0', C.navy, 1.6), rect(-3, -6, 6, 7, C.orange, 1, null), line('M-3 -4 L-7 -10 M3 -4 L7 -10', C.orange, 1.4), circle(0, -9, 2.6, C.skin, null), path('M-1.5 -9 q1.5 2 3 0', 'none', C.ink, 0.6)),
+      path('M-8 -13 l2 2 M8 -13 l-2 2 M-7 -4 l2 0', 'none', GOLD, 0.8), beer(-6, 2, 0.35)), circle(58, 60, 3.4, C.skin, C.ink, 1.1),
+    line('M16 50 q3 -6 6 0 q3 -6 6 0 q3 -6 6 0', '#7d8590', 1.6), path('M44 30 l-4 -4 M44 38 l-6 0', 'none', HL, 1.4), path('M40 60 C42 64 38 66 40 60 Z', '#9fd0f0', C.ink, 0.8)),
   // Systembolaget: the green state shop: a shop front with a green sign, bottles of wine in the window, a "20+" mark on the door and a customer showing her ID card.
   'kmc.Systembolaget': all(ground, rect(6, 22, 108, 90, '#e9e4d8', 2, C.ink, 1.8), rect(6, 22, 108, 16, '#1f7a4a', 2, C.ink, 1.8), path('M14 30 l6 -4 l6 4 l6 -4 l6 4', 'none', '#fff3b0', 2),
     rect(12, 46, 52, 40, '#cfe8f4', 2, C.ink, 1.6), line('M12 66 L64 66', C.brown, 2), ...[18, 26, 34, 42, 50, 58].map((x, i) => g(`translate(${x} ${i < 3 ? 64 : 64})`, rect(-3, -14, 6, 14, i % 2 ? '#7a1f3a' : '#2f6a3a', 1.5, C.ink, 0.9), rect(-1.2, -18, 2.4, 4, i % 2 ? '#7a1f3a' : '#2f6a3a', 0.5, C.ink, 0.7))),

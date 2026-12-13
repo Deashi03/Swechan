@@ -29,8 +29,6 @@ const say = (cx: number, cy: number, w: number, h: number, tx: number, ty: numbe
   else { const e = ty > cy ? B : Tp, inw = ty > cy ? -1.6 : 1.6, bx = Math.max(L + 7, Math.min(R - 7, tx)); a = [bx - 5, e]; b = [bx + 5, e]; a2 = [bx - 4, e + inw]; b2 = [bx + 4, e + inw]; }
   return all(path(`M${a[0]} ${a[1]} L${tx} ${ty} L${b[0]} ${b[1]} Z`, fill, C.ink, 1.5), rect(L, Tp, w, h, fill, 6, C.ink, 1.5), path(`M${a2[0]} ${a2[1]} L${tx} ${ty} L${b2[0]} ${b2[1]} Z`, fill, null), inner);
 };
-/** Bubble beside the head of the figure at x (side 1 = right of the head); f draws the content at the bubble centre. */
-const sb = (x: number, h: number, side: 1 | -1, w: number, hh: number, f: (cx: number, cy: number) => Svg, dx = 0, dy = 0) => { const k = geo(x, h), cx = x + side * (k.hr + 6 + w / 2) + dx, cy = k.hy - 8 + dy; return say(cx, cy, w, hh, x + side * (k.hr + 1), k.hy, f(cx, cy)); };
 /** Laugh marks beside a head. */
 const laughM = (x: number, h = 1) => { const q = geo(x, h); return path(`M${x - q.hr - 3} ${q.hy - 9} l-4 -3 M${x - q.hr - 4} ${q.hy - 3} l-5 0 M${x + q.hr + 3} ${q.hy - 9} l4 -3 M${x + q.hr + 4} ${q.hy - 3} l5 0`, 'none', HL, 1.5); };
 /** A figure sitting (front view): upper body of the standing figure, cut at the hips, with knees and shins to the floor at y = floor. */
@@ -47,8 +45,6 @@ const face = (x: number, y: number, r: number, m: 'smile' | 'sad' | 'flat' | 'gr
       : path(`M${x - r * 0.46} ${y + r * 0.2} Q${x} ${y + r * (m === 'grin' ? 0.85 : 0.68)} ${x + r * 0.46} ${y + r * 0.2}${m === 'grin' ? ' Z' : ''}`, m === 'grin' ? '#c84a4a' : 'none', C.ink, 1.1));
 const check = (x: number, y: number, s = 1, col: string = C.green) => checkIcon(x, y, s, col);
 const flower = (x: number, y: number, col: string = C.pink) => all(line(`M${x} ${y} L${x} ${y + 9}`, C.green, 1.4), ...[0, 72, 144, 216, 288].map((a) => circle(x + Math.cos((a * Math.PI) / 180) * 2.6, y + Math.sin((a * Math.PI) / 180) * 2.6, 2, col, C.ink, 0.6)), circle(x, y, 1.5, C.yellow, null));
-/** A firework burst at (x, y). */
-const burst = (x: number, y: number, r: number, col: string) => all(...Array.from({ length: 10 }, (_, i) => { const a = (i / 10) * Math.PI * 2; return line(`M${(x + Math.cos(a) * r * 0.35).toFixed(1)} ${(y + Math.sin(a) * r * 0.35).toFixed(1)} L${(x + Math.cos(a) * r).toFixed(1)} ${(y + Math.sin(a) * r).toFixed(1)}`, col, 2); }), circle(x, y, 2, col, null));
 const paper = (x: number, y: number, rot = 0) => g(`translate(${x} ${y}) rotate(${rot})`, rect(-12, -15, 24, 30, C.white, 2, C.ink, 1.4), line('M-7 -6 L7 -6 M-7 -1 L7 -1 M-7 4 L3 4', C.grey2, 1.4));
 
 export const KOMPISA: Record<string, Svg> = {
@@ -64,17 +60,21 @@ export const KOMPISA: Record<string, Svg> = {
   // härlig: a sunny summer day in the grass, arms wide open and a big laugh; flowers and sun.
   'kma.härlig': all(rect(4, 6, 112, 100, '#dff0fb', 6, null), sun(96, 22, 9), grass, flower(14, 98), flower(26, 100, C.yellow), flower(104, 99), flower(92, 101, C.purple),
     fig(56, C.yellow, 'laugh', { hairStyle: 'long' }), reach(56, 1, -1, 26, 36), reach(56, 1, 1, 86, 36), sparkle(18, 26, 4), sparkle(74, 14, 3)),
-  // underbar: someone stands in wonder before a sunset over the sea, with hearts in the eyes and sparkles all around.
-  'kma.underbar': all(rect(4, 6, 112, 70, '#fbd9b8', 6, null), circle(86, 70, 18, '#f5a64a', null), rect(4, 70, 112, 36, '#5aa7e8', 0, null), line('M70 80 L100 80 M76 86 L96 86', C.white, 1.6), ground,
-    fig(36, C.purple, 'love', { hairStyle: 'long' }), reach(36, 1, -1, 20, 72), reach(36, 1, 1, 52, 72), heart(58, 22, 0.5), sparkle(22, 18, 5), sparkle(70, 40, 4), sparkle(104, 30, 4)),
+  // underbar: she opens a present and light and hearts pour out of the box; hands on the cheeks, heart eyes – how wonderful!
+  'kma.underbar': all(ground, fig(36, C.purple, 'love', { hairStyle: 'long' }), (() => { const q = geo(36); return all(arm(q.sl, q.sy, 27, 31), hnd(27, 31), arm(q.sr, q.sy, 45, 31), hnd(45, 31)); })(),
+    waGrow('kma-underbar', ...[-60, -35, -10, 15, 40].map((a) => { const r = (a - 90) * Math.PI / 180; return line(`M${(86 + Math.cos(r) * 14).toFixed(1)} ${(74 + Math.sin(r) * 14).toFixed(1)} L${(86 + Math.cos(r) * 40).toFixed(1)} ${(74 + Math.sin(r) * 40).toFixed(1)}`, C.gold, 2.4); }),
+      heart(70, 30, 0.45), heart(100, 22, 0.55), heart(86, 40, 0.4), sparkle(62, 48, 4), sparkle(110, 46, 4)),
+    rect(70, 80, 32, 32, C.red, 2, C.ink, 1.8), rect(83, 80, 6, 32, C.yellow, 0, C.ink, 1.2), g('translate(64 100) rotate(-70)', rect(-17, -5, 34, 8, C.red, 2, C.ink, 1.6), rect(-3, -5, 6, 8, C.yellow, 0, C.ink, 1)),
+    path('M74 80 C80 70 92 70 98 80 Z', '#fff3b0', null), sparkle(18, 14, 4)),
   // toppen: a friend holds up a sheet with a gold star and a big tick; the grey sheet beside it is just ordinary.
   'kma.toppen': all(ground, fig(40, C.sky, 'laugh'), reach(40, 1, 1, 66, 46), paper(78, 40, 6), star(78, 34, 7, C.gold), check(78, 48, 0.8), sparkle(98, 20, 5), sparkle(62, 20, 3),
     greyed(g('translate(100 90)', rect(-9, -12, 18, 24, C.white, 2, C.ink, 1.2), line('M-5 -5 L5 -5 M-5 0 L5 0 M-5 5 L2 5', C.grey, 1.2)))),
-  // kanon (vard. jättebra): fireworks burst over a friend who jumps for joy.
-  'kma.kanon-adj': all(rect(4, 6, 112, 100, '#2f3b63', 6, null), ground,
-    waGrow('kma-kanon1', burst(30, 26, 15, C.yellow)), waGrow('kma-kanon2', burst(88, 20, 13, C.pink)), waGrow('kma-kanon3', burst(62, 40, 9, '#8fe0b0')),
-    g('translate(0 -6)', fig(60, C.orange, 'laugh'), reach(60, 1, -1, 40, 46), reach(60, 1, 1, 80, 46)), line('M50 110 l-4 -3 M70 110 l4 -3', C.white, 1.4)),
-
+  // kanon (vard. jättebra): a confetti cannon fires stars and confetti while the friend answers the plan with a big thumb up – kanon!
+  'kma.kanon-adj': all(ground, circle(36, 102, 9, C.brown, C.ink, 1.8), circle(36, 102, 2.4, C.ink, null), g('translate(30 96) rotate(-38)', rect(-8, -8, 38, 16, C.dark, 7, C.ink, 1.8), rect(27, -10, 6, 20, C.dark, 2, C.ink, 1.6)),
+    circle(60, 74, 5, C.grey2, null), circle(66, 70, 4, C.grey2, null),
+    waIn('kma-kanon', -14, 14, ...[[64, 54, C.red], [74, 46, C.yellow], [60, 38, C.sky], [80, 30, C.green], [68, 22, C.purple], [86, 14, C.pink], [52, 24, C.orange], [92, 34, C.red]].map(([x, y, c], i) => g(`rotate(${i * 37} ${x} ${y})`, rect(x as number, y as number, 4, 7, c as string, 1, null))),
+      star(76, 58, 4.4, C.gold), star(54, 46, 3.6, C.gold), star(92, 20, 4, C.gold), star(64, 10, 3.4, C.gold)),
+    fig(98, C.orange, 'laugh', { h: 0.84 }), reach(98, 0.84, -1, 84, 56), (() => g('translate(80 56) scale(0.8)', rect(-9, -2, 6, 13, C.orange, 1, C.ink, 1.2), path('M-3 -2 L1 -2 L3 -11 C3.5 -14 8 -14 8 -10 L7 -3 L12 -3 C15 -3 15 1 13 2 C15 3 14 6 12 6 C13 7 12 10 10 10 L-3 10 Z', C.skin, C.ink, 1.3)))()),
   // ── k3 Hänga med och hitta på ────────────────────────────────────
   // hänga (umgås): three friends lounge on a sofa with snacks and chat in turns, no plan at all.
   'kma.hänga.3': all(ground, rect(10, 54, 100, 34, '#c98a5a', 10, C.ink, 1.8), rect(8, 80, 104, 12, '#d9a06e', 5, C.ink, 1.6), rect(10, 92, 100, 12, '#b5784a', 3, C.ink, 1.6),
@@ -86,11 +86,12 @@ export const KOMPISA: Record<string, Svg> = {
     rect(68, 30, 46, 82, '#8a6b56', 2, C.ink, 1.6), path('M64 32 L91 16 L118 32 Z', C.red, C.ink, 1.4), rect(74, 44, 14, 14, '#ffd27a', 2, C.ink, 1.2), rect(94, 44, 14, 14, '#ffd27a', 2, C.ink, 1.2),
     rect(84, 76, 14, 36, '#5a3a2a', 2, C.ink, 1.4), circle(91, 68, 5, C.white, C.ink, 1), line('M89 65 L89 71 M93 65 L93 71', C.ink, 0.8), line('M4 112 L116 112', C.grey, 2),
     waIn('kma-gaut', -22, 0, fig(36, C.orange, 'laugh', { hairStyle: 'long', h: 0.82 }), fig(58, C.green, 'laugh', { h: 0.86 }))),
-  // pigg på: one friend suggests the cinema; the other lights up and wants to go at once. The grey one is not keen.
-  'kma.pigg.2': all(ground, fig(26, C.green, 'smile', { h: 0.9 }), sb(26, 0.9, 1, 26, 20, (x, y) => all(rect(x - 8, y - 5, 16, 11, C.dark, 2, C.ink, 1), path(`M${x - 2} ${y - 3} L${x + 4} ${y} L${x - 2} ${y + 3} Z`, C.white, null))),
-    fig(78, C.yellow, 'laugh', { hairStyle: 'long' }), reach(78, 1, -1, 60, 18), reach(78, 1, 1, 96, 18), sparkle(56, 34, 4), sparkle(104, 10, 4), sparkle(100, 30, 3),
-    greyed(fig(108, C.grey, 'sleepy', { h: 0.7 }))),
-
+  // pigg på: one friend suggests a swim; the other is already up and keen – swim ring on, towel over the shoulder, bouncing to go. The grey one stays on the sofa.
+  'kma.pigg.2': all(ground, fig(22, C.green, 'smile', { h: 0.84 }), say(24, 14, 32, 20, 24, 28, all(sun(18, 10, 3), line('M10 19 q3 -3 6 0 q3 3 6 0 q3 -3 6 0 q3 3 6 0', '#5aa7e8', 1.8))),
+    waBob('kma-pigg', 4, fig(66, C.yellow, 'laugh', { hairStyle: 'long', h: 0.94 }), reach(66, 0.94, -1, 50, 22), reach(66, 0.94, 1, 84, 20),
+      ellipse(66, 70, 17, 6, C.red, C.ink, 1.6), ellipse(66, 70, 10, 3, C.paper, C.ink, 1.2), path('M59 66 L61 75 M72 66 L71 75', 'none', C.white, 3),
+      path('M56 34 L62 60 L54 60 Z', C.sky, C.ink, 1.2), sparkle(40, 36, 4), sparkle(90, 34, 4)),
+    greyed(rect(92, 88, 26, 14, C.grey, 4, C.ink, 1.2), sit(106, C.grey, 'sleepy', 0.6, {}, 110))),
   // ── k5 Vad jobbigt och vad synd ──────────────────────────────────
   // jobbig: someone drags a heavy box up the stairs, sweating and frowning.
   'kma.jobbig': all(ground, path('M4 112 L4 100 L28 100 L28 88 L52 88 L52 76 L76 76 L76 64 L116 64 L116 112 Z', C.grey2, C.ink, 1.6),
@@ -100,21 +101,31 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.tråkig': all(ground, rect(10, 10, 62, 40, '#2f5d4e', 3, C.ink, 1.8), line('M18 22 L62 22 M18 30 L58 30 M18 38 L50 38', '#9fb8ae', 1.8), circle(96, 24, 11, C.white, C.ink, 1.6), line('M96 24 L96 16 M96 24 L101 27', C.ink, 1.6),
     sit(60, C.sky, 'sleepy', 0.82, {}, 111), rect(22, 84, 76, 6, C.tan, 2, C.ink, 1.6), line('M28 90 L28 112 M92 90 L92 112', C.brown, 3), reach(60, 0.82, 1, 66, 66),
     T(80, 56, 'z', 9, C.navy), T(87, 49, 'z', 11, C.navy)),
-  // trist: a grey, rainy day behind the window; the person inside just stares out without any joy.
-  'kma.trist': all(rect(14, 10, 92, 62, '#aab4bf', 3, C.ink, 1.8), cloud(40, 26, 1.1, C.grey), cloud(78, 22, 1.2, '#8a939d'), drops(38, 40), drops(66, 48), drops(88, 38), drops(52, 58), line('M60 10 L60 72 M14 41 L106 41', C.ink, 1.4),
-    ground, rect(10, 70, 100, 6, '#b8bec5', 2, C.ink, 1.4), greyed(fig(60, C.sky, 'frown', { h: 0.8 }))),
+  // trist: everything is grey – a grey sky, drizzle, a bare tree and a dull street; the person shuffles along with a flat face. A small coloured picture of the same street on a good day is the contrast.
+  'kma.trist': all(greyed(rect(4, 6, 112, 106, '#b9c0c7', 6, null), cloud(30, 18, 1.4, '#8a939d'), cloud(70, 14, 1.3, '#9aa2ab'),
+      rect(6, 50, 22, 62, '#9ba3ac', 1, C.ink, 1.2), rect(30, 58, 20, 54, '#a9b0b8', 1, C.ink, 1.2), ...[[12, 58], [20, 58], [12, 72], [20, 72], [35, 66], [43, 66]].map(([x, y]) => rect(x!, y!, 5, 7, '#cdd2d7', 0.5, C.ink, 0.8)),
+      line('M96 112 L96 60 M96 76 L86 62 M96 70 L106 56 M96 64 L92 52 M89 66 L84 64 M103 60 L108 60', '#6b6f74', 2.6),
+      drops(20, 32), drops(52, 30), drops(84, 36), drops(38, 44), drops(104, 30), ellipse(70, 110, 14, 2.4, '#8f99a3', null),
+      fig(66, '#8a9099', 'frown', { h: 0.82, face: 'neutral' } as Partial<Build>)), line('M4 112 L116 112', C.grey2, 2),
+    g('translate(86 8)', rect(0, 0, 28, 20, '#bfe3f8', 2, C.ink, 1.2), sun(22, 6, 2.4), rect(0, 15, 28, 5, '#9fd48a', 0, null), circle(7, 11, 4, '#4f9d69', C.ink, 0.8), line('M7 15 L7 18', C.brown, 1.4), rect(0, 0, 28, 20, 'none', 2, C.ink, 1.2))),
   // sorglig: two friends watch a sad film (a broken heart in the rain on the screen) and one of them cries.
   'kma.sorglig': all(ground, rect(28, 8, 64, 42, C.dark, 3, C.ink, 1.8), rect(32, 12, 56, 34, '#8fa3b8', 2, null), g('translate(60 30) scale(1.1)', path('M-1 8 C-12 0 -10 -10 -4 -10 C-1 -10 -1 -8 -1 -6 L-3 -2 L0 2 Z', C.red, C.ink, 1.2), path('M2 9 C13 1 11 -10 5 -10 C2 -10 1 -8 1 -6 L-1 -2 L2 2 Z', C.red, C.ink, 1.2)), line('M40 16 l-2 4 M80 16 l-2 4 M46 36 l-2 4', C.white, 1.2),
     fig(36, C.purple, 'frown', { h: 0.82, hairStyle: 'long' }), drop(31, 70, 0.7), drop(41, 72, 0.6), fig(84, C.orange, 'frown', { h: 0.84 }), drop(79, 70, 0.6)),
-  // stackare: someone stands in the rain with a dropped ice cream at the feet; a friend comes with an umbrella and a kind face.
-  'kma.stackare': all(ground, cloud(36, 14, 1.2, C.grey), drops(30, 28), drops(42, 40), drops(24, 52), fig(36, C.sky, 'frown', { h: 0.86 }), drop(31, 52, 0.7), drop(41, 54, 0.6),
-    path('M16 110 C18 104 26 104 28 110 Z', C.pink, C.ink, 1.2), path('M22 104 L26 96 L30 104', C.tan, C.ink, 1),
-    fig(88, C.green, 'smile', { h: 0.9 }), reach(88, 0.9, -1, 66, 40), path('M50 34 C50 18 82 18 82 34 C78 31 74 31 70 34 C66 31 62 31 58 34 C55 31 52 31 50 34 Z', C.purple, C.ink, 1.4), line('M66 34 L66 40', C.ink, 1.4)),
-  // stackars: a small wet dog shivers in the rain; a person bends over it with a worried face.
-  'kma.stackars': all(ground, cloud(30, 14, 1.1, C.grey), cloud(92, 18, 1, C.grey), drops(28, 28), drops(56, 34), drops(30, 50), drops(92, 32),
-    waShake('kma-stackars', dog(44, 112, 1.2), drop(40, 78, 0.6), line('M26 88 q-4 4 0 8 M62 86 q4 4 0 8', C.sky, 1.4)),
-    fig(92, C.orange, 'frown', { h: 0.95, hairStyle: 'long' }), reach(92, 0.95, -1, 66, 76)),
-
+  // stackare: the poor soul himself – soaked in the rain, the ice cream on the ground, the umbrella broken – all alone in the circle of light while grey people hurry past.
+  'kma.stackare': all(ellipse(60, 108, 30, 5, '#e6e1d4', null), ground, path('M36 6 L84 6 L94 108 L26 108 Z', 'rgba(255,240,180,0.45)', null),
+    greyed(fig(12, C.grey, 'smile', { h: 0.72 }), fig(108, C.grey, 'smile', { h: 0.74 })), path('M18 64 l-6 0 M18 70 l-6 0 M114 64 l6 0', 'none', C.grey2, 1.4),
+    cloud(60, 12, 0.9, '#7d8590'), drops(48, 24), drops(72, 26),
+    waShake('kma-stackare', fig(60, C.sky, 'frown', { h: 0.9 }), drop(54, 36, 0.6), drop(66, 34, 0.5),
+      reach(60, 0.9, 1, 78, 62), line('M78 62 L84 40', C.ink, 1.6), path('M74 34 L84 40 L94 30 M80 26 L84 40 L88 24', 'none', '#5b7fb5', 2)),
+    path('M38 110 C40 104 48 104 50 110 Z', C.pink, C.ink, 1.2), path('M44 104 L48 96 L52 104', C.tan, C.ink, 1)),
+  // stackars: close-up of the feeling – a friend tilts the head with soft, pitying eyes and a hand on the heart, looking at the one on crutches with a leg in plaster.
+  'kma.stackars': all(ground, path('M2 112 C2 92 16 84 38 84 C60 84 72 92 72 112 Z', C.orange, C.ink, 1.8),
+    g('rotate(-10 38 56)', circle(38, 56, 24, C.skin, C.ink, 1.8), path('M14 52 C12 24 64 24 62 52 C56 38 22 38 14 52 Z', C.hair, C.ink, 1.6),
+      path('M24 50 L34 47 M52 50 L42 47', 'none', C.ink, 1.6), circle(30, 56, 2.4, C.ink, null), circle(46, 56, 2.4, C.ink, null), circle(31, 55, 0.8, C.white, null), circle(47, 55, 0.8, C.white, null),
+      path('M32 68 Q38 64 44 68', 'none', C.ink, 1.6), ellipse(24, 63, 3, 1.8, '#f08aa0', null), ellipse(52, 63, 3, 1.8, '#f08aa0', null)),
+    line('M30 104 L40 92', C.skin, 7), circle(41, 92, 4.6, C.skin, C.ink, 1.2), heart(40, 98, 0.45),
+    waBob('kma-stackars', 2, heart(68, 34, 0.5, '#f08aa0'), heart(76, 24, 0.35, '#f08aa0')),
+    fig(96, C.green, 'frown', { h: 0.82 }), rect(98, 84, 8, 22, C.white, 2, C.ink, 1.4), line('M84 48 L80 112 M110 48 L114 112', C.grey, 2.4), line('M82 48 L88 48 M108 48 L114 48', C.grey, 2.4)),
   // ── k6 Vi hörs ───────────────────────────────────────────────────
   // puss: a mum leans over and gives her child a quick kiss on the cheek; a small heart and a lip mark.
   'kma.puss': all(path('M4 112 C6 92 18 84 34 84 C48 84 56 92 58 112 Z', C.purple, C.ink, 1.8), path('M50 112 C54 96 62 92 76 92 C92 92 102 98 106 112 Z', C.yellow, C.ink, 1.8),
@@ -150,33 +161,49 @@ export const KOMPISA: Record<string, Svg> = {
     sit(42, C.sky, 'calm', 0.72, { hairStyle: 'long' }, 111), path('M24 82 C30 74 56 74 62 82 L64 110 L22 110 Z', '#e88f9f', C.ink, 1.6), line('M30 86 L56 86 M30 96 L56 96', '#f6c0cb', 1.6), cup(90, 100, C.white), rect(80, 106, 22, 6, C.tan, 1, C.ink, 1.2)),
 
   // ── k13 Najs, gött och schysst ───────────────────────────────────
-  // najs: a friend shows off a shiny new skateboard; the other is impressed. The grey old board lies to the side.
-  'kma.najs': all(ground, fig(30, C.green, 'laugh', { h: 0.9 }), reach(30, 0.9, 1, 48, 40), sparkle(46, 24, 4),
-    fig(84, C.orange, 'smile', { h: 0.94 }), reach(84, 0.94, -1, 66, 74), g('translate(64 80) rotate(-8)', rect(-22, -3, 44, 6, '#e85a8a', 3, C.ink, 1.4), circle(-14, 6, 3, C.yellow, C.ink, 1), circle(14, 6, 3, C.yellow, C.ink, 1)),
-    sparkle(92, 60, 4), sparkle(40, 74, 3), greyed(g('translate(104 108)', rect(-12, -2, 24, 4, C.grey, 2, C.ink, 1), circle(-7, 3, 2, C.grey, C.ink, 0.8), circle(7, 3, 2, C.grey, C.ink, 0.8)))),
-  // gött: lying in a hammock between two trees in the warm sun, eyes closed, completely content.
-  'kma.gött': all(rect(4, 6, 112, 100, '#e6f4fb', 6, null), sun(88, 24, 9), grass, rect(10, 40, 6, 72, C.brown, 1, C.ink, 1.4), circle(13, 36, 12, '#6fae5a', C.ink, 1.4), rect(104, 40, 6, 72, C.brown, 1, C.ink, 1.4), circle(107, 36, 12, '#6fae5a', C.ink, 1.4),
-    path('M16 62 Q60 96 104 62 L104 66 Q60 102 16 66 Z', '#e88f5a', C.ink, 1.6), circle(36, 72, 7, C.skin, C.ink, 1.4), path('M30 70 C30 63 42 63 42 70 C39 67 33 67 30 70 Z', C.hair, null), path('M33 72 q1.5 -1.6 3 0 M38 72 q1.5 -1.6 3 0', 'none', C.ink, 1), path('M34 75 Q36.5 77 39 75', 'none', C.ink, 1),
-    path('M44 76 C56 84 72 84 86 74 L88 70 C74 78 58 78 44 72 Z', C.sky, C.ink, 1.4), line('M92 44 l-5 5 M98 50 l-6 3 M80 40 l-2 6', C.gold, 1.6)),
+  // najs: a friend proudly shows the shiny new sneakers; the other grins and gives a casual thumb up – nice! The old grey pair lies on the floor.
+  'kma.najs': all(ground, fig(30, C.green, 'laugh', { h: 0.9 }), reach(30, 0.9, 1, 46, 72),
+    g('translate(60 66) scale(1.3)', path('M-13 4 L-13 -5 C-9 -6 -5 -8 -3 -11 L4 -11 L6 -4 C12 -2 17 0 17 3 L17 4 Z', '#e85a8a', C.ink, 1.4), rect(-14, 3, 32, 5, C.white, 2, C.ink, 1.2), line('M-1 -8 L4 -7 M-2 -5 L4 -3', C.white, 1.3), path('M-10 0 C-4 1 6 0 14 1', 'none', C.white, 1.4)),
+    sparkle(66, 48, 5), sparkle(48, 52, 3), sparkle(82, 76, 3),
+    fig(94, C.orange, 'laugh', { h: 0.92 }), g('translate(0 10)', path('M85 14 C85 6 103 6 103 14 L110 16 L85 16 Z', C.dark, C.ink, 1.4)), reach(94, 0.92, -1, 80, 48),
+    g('translate(78 46) scale(0.85)', rect(-9, -2, 6, 13, C.orange, 1, C.ink, 1.2), path('M-3 -2 L1 -2 L3 -11 C3.5 -14 8 -14 8 -10 L7 -3 L12 -3 C15 -3 15 1 13 2 C15 3 14 6 12 6 C13 7 12 10 10 10 L-3 10 Z', C.skin, C.ink, 1.3)),
+    greyed(g('translate(60 108)', path('M-12 -5 L-2 -5 L1 0 L10 1 C13 2 13 4 10 4 L-12 4 Z', C.grey, C.ink, 1)))),
+  // gött: a hot sunny day – and then you sink into the cool lake up to the chin, eyes closed: aaah, that feels so good.
+  'kma.gött': all(rect(4, 6, 112, 106, '#dff1fb', 6, null), sun(92, 22, 10), path('M70 40 q3 -4 0 -8 M80 44 q3 -4 0 -8 M104 44 q3 -4 0 -8', 'none', C.orange, 1.6),
+    rect(4, 66, 112, 46, '#7fc0e8', 0, null), line('M4 66 L116 66', C.ink, 1.4), rect(4, 58, 30, 8, C.brown, 1, C.ink, 1.4), line('M10 66 L10 84 M28 66 L28 84', C.brown, 3), rect(8, 50, 14, 8, C.red, 2, C.ink, 1.1),
+    circle(60, 56, 12, C.skin, C.ink, 1.6), path('M48 54 C48 40 72 40 72 54 C66 48 54 48 48 54 Z', C.hair, C.ink, 1.2),
+    path('M53 57 q2.5 -2.5 5 0 M62 57 q2.5 -2.5 5 0', 'none', C.ink, 1.3), path('M55 62 Q60 66 65 62', 'none', C.ink, 1.3), ellipse(52, 61, 2.4, 1.4, '#f08aa0', null), ellipse(68, 61, 2.4, 1.4, '#f08aa0', null),
+    rect(4, 68, 112, 44, 'rgba(110,180,226,0.75)', 0, null), line('M4 68 L116 68', '#4f8fc0', 1.6),
+    waGrow('kma-gott', ellipse(60, 69, 22, 3, 'none', C.white, 1.6), ellipse(60, 69, 32, 5, 'none', C.white, 1.2)),
+    path('M78 40 q6 -2 10 2 M80 32 q6 -2 9 1', 'none', '#5aa7e8', 1.6), path('M20 90 q6 -3 12 0 M76 96 q6 -3 12 0 M50 102 q6 -3 12 0', 'none', C.white, 1.4)),
   // schysst: someone runs after a stranger and hands back the wallet that was dropped; the other is happy and thankful.
   'kma.schysst': all(ground, fig(32, C.green, 'smile', { h: 0.94 }), reach(32, 0.94, 1, 56, 62), rect(52, 56, 12, 9, '#8a5a3a', 2, C.ink, 1.2), coin(58, 50, 3),
     fig(86, C.yellow, 'laugh', { h: 0.92, hairStyle: 'long' }), reach(86, 0.92, -1, 66, 64), heart(60, 30, 0.6), path('M14 110 l-6 0 M16 104 l-6 0', 'none', C.grey, 1.4)),
   // gullig: a small puppy with big shiny eyes sits and wags its tail; the person bends forward with hearts in the eyes.
   'kma.gullig': all(ground, fig(84, C.pink, 'love', { hairStyle: 'long' }), reach(84, 1, -1, 62, 78), heart(56, 30, 0.5), heart(70, 22, 0.35),
     waBob('kma-gullig', 2, g('translate(38 112) scale(1.3)', dog(0, 0, 1))), sparkle(18, 60, 3)),
-  // ljuvlig: in a garden full of flowers someone listens to sweet music with closed eyes and a soft smile.
-  'kma.ljuvlig': all(rect(4, 6, 112, 100, '#fdf0f4', 6, null), grass, flower(14, 98), flower(24, 100, C.yellow), flower(98, 99, C.purple), flower(108, 97), flower(88, 101, C.pink),
-    fig(56, C.lilac, 'calm', { hairStyle: 'long' }), heart(78, 30, 0.4), waBob('kma-ljuv', 3, note(80, 18, 0.9, C.purple), note(96, 30, 0.7, C.pink), note(30, 22, 0.8, C.purple)), sparkle(20, 40, 3), sparkle(96, 50, 3)),
-
+  // ljuvlig: she holds a bouquet to the nose, breathes in the sweet scent with closed eyes and floats up from the ground, enchanted.
+  'kma.ljuvlig': all(ground, ellipse(56, 110, 16, 2.6, '#e6e1d4', null),
+    waBob('kma-ljuv', 3, g('translate(0 -10)', fig(56, C.lilac, 'calm', { hairStyle: 'long', h: 0.92 }), reach(56, 0.92, 1, 70, 40),
+      line('M70 40 L76 30 M70 40 L72 28 M70 40 L80 34', C.green, 1.4), flower(76, 26, C.pink), flower(71, 23, C.red), flower(81, 31, C.yellow), ellipse(57, 32, 1.4, 1, C.ink, null)),
+      path('M76 16 C70 6 86 4 82 14 C80 20 92 22 96 14 M86 26 C96 24 98 32 106 28', 'none', '#f08aa0', 2), heart(100, 10, 0.4), heart(24, 30, 0.45), heart(16, 44, 0.3), sparkle(104, 44, 3), sparkle(30, 14, 3)),
+    path('M44 100 l-6 4 M68 100 l6 4', 'none', C.grey2, 1.4)),
   // ── k17 Det suger och kämpa på ───────────────────────────────────
   // sur (på dåligt humör): arms crossed, mouth down, a small dark cloud over the head; a friend offers a cup and is ignored.
   'kma.sur.3': all(ground, fig(36, C.purple, 'frown'), crossedArms(36), waBob('kma-sur', 2, cloud(18, 12, 0.7, '#7d8590')), path('M50 18 l4 -4 M52 26 l6 0', 'none', HL, 1.6),
     fig(90, C.yellow, 'smile', { h: 0.92, hairStyle: 'long' }), reach(90, 0.92, -1, 66, 70), cup(66, 66)),
-  // irriterande: a fly circles around the head of someone who tries to read; the reader's face turns angry.
-  'kma.irriterande': all(ground, fig(56, C.sky, 'angry'), reach(56, 1, -1, 46, 62), reach(56, 1, 1, 66, 62),
-    g('translate(56 60)', path('M-14 -10 L0 -7 L14 -10 L14 6 L0 9 L-14 6 Z', C.white, C.ink, 1.4), line('M0 -7 L0 9', C.ink, 1), line('M-11 -4 L-3 -2 M-11 0 L-3 2 M3 -2 L11 -4 M3 2 L11 0', C.grey2, 1)), moving('kma-irr', '0%{transform:translate(0,0)}25%{transform:translate(28px,-8px)}50%{transform:translate(48px,10px)}75%{transform:translate(18px,16px)}100%{transform:translate(0,0)}', { dur: 2.2 },
-      ellipse(30, 30, 2.6, 2, C.ink, null), ellipse(28, 27, 2.4, 1.4, '#dff1fb', C.ink, 0.6), ellipse(32, 27, 2.4, 1.4, '#dff1fb', C.ink, 0.6)),
-    path('M76 24 l4 -4 M80 30 l6 -1 M36 22 l-4 -4', 'none', HL, 1.6)),
+  // irriterande: the same small thing again and again – three panels: the tap drips, drips and drips, and the face goes from calm to annoyed to furious.
+  'kma.irriterande': all(...[0, 1, 2].map((i) => { const x = 4 + i * 38, cx = x + 17;
+    const brows = i === 0 ? '' : i === 1 ? line(`M${cx - 8} ${66} L${cx - 3} ${67} M${cx + 8} 66 L${cx + 3} 67`, C.ink, 1.3) : line(`M${cx - 8} 63 L${cx - 3} 67 M${cx + 8} 63 L${cx + 3} 67`, C.ink, 1.6);
+    const mouth = i === 0 ? line(`M${cx - 3} 79 L${cx + 3} 79`, C.ink, 1.3) : i === 1 ? path(`M${cx - 4} 80 Q${cx} 77 ${cx + 4} 80`, 'none', C.ink, 1.3) : path(`M${cx - 5} 81 Q${cx} 75 ${cx + 5} 81 Z`, '#c84a4a', C.ink, 1.2);
+    return all(rect(x, 8, 34, 104, i === 2 ? '#fbe3df' : C.white, 4, C.ink, 1.6), rect(x + 4, 14, 16, 6, C.silver, 2, C.ink, 1.2), rect(x + 16, 18, 5, 8, C.silver, 1, C.ink, 1.2),
+      moving(`kma-irr${i}`, '0%{transform:translate(0,0);opacity:1}70%{opacity:1}100%{transform:translate(0,22px);opacity:0}', { dur: 1, delay: i * 0.33 }, drop(cx + 1.5, 32, 0.8)),
+      ellipse(cx + 1.5, 50, 5, 1.4, 'none', '#5aa7e8', 1.2),
+      path(`M${cx - 15} 112 C${cx - 15} 96 ${cx + 15} 96 ${cx + 15} 112 Z`, C.sky, C.ink, 1.4), circle(cx, 74, 11, i === 2 ? '#f4b0a0' : C.skin, C.ink, 1.4), path(`M${cx - 11} 72 C${cx - 11} 58 ${cx + 11} 58 ${cx + 11} 72 C${cx + 6} 66 ${cx - 6} 66 ${cx - 11} 72 Z`, C.hair, null),
+      circle(cx - 4, 71, 1.3, C.ink, null), circle(cx + 4, 71, 1.3, C.ink, null), brows, mouth,
+      i === 2 ? path(`M${cx - 14} 58 l-3 -4 M${cx + 14} 58 l3 -4 M${cx} 54 l0 -5`, 'none', HL, 1.6) : i === 1 ? path(`M${cx + 12} 62 l3 -3 m-2 5 l4 -1`, 'none', HL, 1.2) : '',
+      line(`M${x + 6} ${104} L${x + 6 + (i + 1) * 7} 104`, C.grey2, 0));
+  })),
   // störig: a loud speaker on the other side of the room booms music; the person holds the hands over the ears.
   'kma.störig': all(ground, rect(78, 58, 28, 54, C.dark, 3, C.ink, 1.8), circle(92, 74, 7, C.grey, C.ink, 1.4), circle(92, 98, 10, C.grey, C.ink, 1.4), circle(92, 98, 3, C.ink, null),
     waPulse('kma-stor', path('M72 84 q-6 -8 0 -16 M66 88 q-10 -12 0 -24 M60 92 q-14 -16 0 -32', 'none', HL, 2), note(64, 40, 0.8, C.purple), note(78, 30, 0.7, C.purple)),
@@ -190,13 +217,12 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.gnälla': all(ground, fig(32, C.orange, 'angry', { hairStyle: 'long' }), reach(32, 1, 1, 50, 66),
     waShake('kma-gnall', all(say(52, 14, 50, 20, 40, 22, all(cloud(38, 14, 0.45, '#7d8590'), T(58, 18, 'bla!', 8, C.red), T(70, 12, '…', 8, C.ink)) ))),
     fig(90, C.mint, 'sleepy'), path('M104 46 q6 -2 8 2', 'none', C.grey, 1.4), T(106, 40, '…', 9, C.grey)),
-  // hopplös (dålig på något): yet another pancake burns black in the pan; the plate is full of burnt ones and the cook blushes.
+  // hopplös (dålig på något): pancake after pancake burns black – a whole stack of failures, smoke from the pan – and the cook just spreads the hands: I can't do it.
   'kma.hopplös.2': all(ground, rect(6, 84, 70, 6, C.tan, 2, C.ink, 1.6), line('M12 90 L12 112 M70 90 L70 112', C.brown, 3),
-    ellipse(28, 82, 12, 3, C.white, C.ink, 1.2), ellipse(28, 79, 9, 2.2, '#3a2a22', C.ink, 1), ellipse(28, 76, 9, 2.2, '#3a2a22', C.ink, 1), ellipse(28, 73, 9, 2.2, '#3a2a22', C.ink, 1),
-    ellipse(58, 80, 12, 3.6, C.dark, C.ink, 1.4), line('M70 80 L82 74', C.dark, 3), ellipse(58, 78, 8, 2, '#3a2a22', null),
-    waBob('kma-hopp', 2, path('M54 70 q-4 -6 0 -12 q4 -6 0 -12 M62 70 q-4 -6 0 -12 q4 -6 0 -12', 'none', C.grey, 2)),
-    fig(96, C.red, 'blush', { h: 0.94 }), reach(96, 0.94, -1, 82, 74), (() => { const q = geo(96, 0.94); return all(arm(q.sr, q.sy, x0(q, 1, 96), q.hy - 4), hnd(x0(q, 1, 96), q.hy - 4)); })(), T(110, 14, '?', 10, C.navy)),
-
+    ellipse(26, 82, 13, 3, C.white, C.ink, 1.2), ...[0, 1, 2, 3, 4, 5, 6].map((i) => ellipse(26 + (i % 2 ? 1 : -1), 79 - i * 3, 10, 2.2, '#3a2a22', C.ink, 1)),
+    ellipse(56, 80, 12, 3.6, C.dark, C.ink, 1.4), line('M44 80 L34 72', C.dark, 3), ellipse(56, 78, 8, 2, '#1e1612', null),
+    waBob('kma-hopp', 3, cloud(56, 52, 0.9, '#6b6f74'), cloud(40, 34, 0.7, '#8a939d')),
+    fig(96, C.red, 'frown', { h: 0.94 }), (() => { const q = geo(96, 0.94); return all(arm(q.sl, q.sy, 80, 54), arm(80, 54, 74, 42), hnd(74, 41), arm(q.sr, q.sy, 112, 54), arm(112, 54, 117, 42), hnd(116, 41)); })(), path('M82 22 l-4 -3 M110 22 l4 -3', 'none', C.grey, 1.4)),
   // ── k19 Sak samma och slappna av ─────────────────────────────────
   // bry sig (om): a friend sits sad on a bench; the other comes over, puts a hand on the shoulder and a heart shows up.
   'kma.bry-sig': all(ground, fig(34, C.purple, 'frown', { h: 0.88, hairStyle: 'long' }), drop(46, 36, 0.5),
@@ -228,7 +254,11 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.överskattad': all(ground, rect(8, 8, 56, 40, C.white, 3, C.ink, 1.6), star(15, 24, 4.6), star(26, 24, 4.6), star(37, 24, 4.6), star(48, 24, 4.6), star(59, 24, 4.6), line('M16 38 L56 38', C.grey2, 2),
     mini(14, 66, C.red), mini(30, 64, C.green, true), mini(46, 66, C.sky), path('M8 58 l-3 -6 M22 56 l-2 -6 M52 56 l3 -6', 'none', HL, 1.4), rect(4, 72, 52, 40, '#e9e4da', 3, null),
     fig(88, C.mint, 'frown', { h: 0.94 }), reach(88, 0.94, -1, 72, 70), cup(70, 72), T(104, 26, '…', 12, C.grey)),
-  // kass: a cheap umbrella has turned inside out in the rain and broken; the owner looks at it, annoyed.
-  'kma.kass': all(cloud(30, 16, 1.1, C.grey), cloud(80, 12, 1, '#8a939d'), drops(24, 30), drops(70, 28), drops(100, 40), ground,
-    fig(46, C.red, 'frown'), reach(46, 1, 1, 70, 64), line('M70 64 L76 30', C.ink, 2), path('M58 18 L76 30 L94 16 C88 26 82 30 76 30 C70 30 64 26 58 18 Z', '#5b7fb5', C.ink, 1.6), path('M64 22 L60 12 M88 20 L94 10', 'none', C.ink, 1.4)),
+  // kass: the brand-new umbrella (the price tag still on) breaks at the first gust – spokes snapped, a piece flying off; the owner glares at it. Grey: a good umbrella that holds.
+  'kma.kass': all(cloud(30, 14, 1, C.grey), drops(22, 28), drops(90, 26), ground,
+    greyed(line('M14 112 L14 70', C.ink, 2), path('M0 70 C0 52 28 52 28 70 Z', '#5b7fb5', C.ink, 1.4)),
+    fig(54, C.red, 'angry'), reach(54, 1, 1, 78, 60), line('M78 60 L82 30', C.ink, 2),
+    waShake('kma-kass', path('M66 18 L82 30 L98 14 C94 22 88 24 82 24 L76 26 C72 24 68 22 66 18 Z', '#5b7fb5', C.ink, 1.6), path('M70 22 L64 10 M94 18 L102 8 M82 30 L80 18', 'none', C.ink, 1.4)),
+    line('M83 38 L92 46', C.ink, 1), g('translate(94 50) rotate(20)', rect(-5, -3, 10, 7, C.white, 1, C.ink, 1), circle(-3, 0.5, 1, C.ink, null)),
+    g('translate(104 34) rotate(40)', path('M-6 0 L6 0 L0 -7 Z', '#5b7fb5', C.ink, 1.2)), path('M100 26 l4 -2 M106 30 l4 0', 'none', C.grey, 1.2), path('M40 20 l-4 -4 M66 22 l3 -5', 'none', HL, 1.6)),
 };
