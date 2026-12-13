@@ -1,0 +1,148 @@
+{
+ "id": "m.hitta-ratt-med-karta-och-kompass",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hitta rätt med karta och kompass",
+ "titleJa": "{地図|ちず}とコンパスで{道|みち}を{見|み}つける",
+ "descriptionSv": "Lär dig att använda karta och kompass, säga åt vilket håll man går och berätta varifrån vinden kommer.",
+ "descriptionJa": "{地図|ちず}とコンパスを{使|つか}い、どの{方角|ほうがく}へ{行|い}くかを{言|い}い、{風|かぜ}がどこから{吹|ふ}いてくるかを{伝|つた}えられるようになります。",
+ "categoryId": "R05-A06-T01",
+ "tags": [
+  "natur",
+  "kartor",
+  "friluftsliv"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.varlden-pa-kartan"
+ ],
+ "related": [],
+ "recommendedOrder": 2999.255,
+ "words": [
+  {
+   "senseId": "s.väderstreck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kompass.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kompassnål.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kompassros.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nordlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sydlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.österut.1",
+   "active": true
+  },
+  {
+   "senseId": "s.västerut.1",
+   "active": true
+  },
+  {
+   "senseId": "s.orientera-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förstora.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En tur i skogen med kompass",
+  "paragraphs": [
+   "Kenji och Anna ska gå en tur i skogen utanför Umeå. Anna har en karta och en kompass i ryggsäcken. – Mobilen kan sluta fungera i skogen, säger hon. Därför är det bra att kunna orientera sig utan den.",
+   "Innan de går tittar de på kartan tillsammans. I hörnet finns en kompassros som visar alla väderstreck. Kenji har tagit en bild av kartan med mobilen. Han förstorar bilden för att se de små vägarna i skogen.",
+   "Anna lägger kompassen på kartan. – Vänta tills kompassnålen står still, säger hon. Den röda delen pekar mot norr. Vi ska gå österut först, och sedan mot söder till sjön.",
+   "Det blåser en kall nordlig vind, så de är glada att de har mössor. Vid sjön är det lugnare. – Om vinden var sydlig skulle det vara varmare, säger Anna.",
+   "På eftermiddagen går de västerut, tillbaka mot bilen. Solen står lågt och lyser dem i ögonen. – Solen går ner i väster, säger Kenji. Då vet jag åt vilket håll vi går, även utan kompass!"
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad finns i hörnet av kartan?",
+    "options": [
+     "En kompassros",
+     "En kompass",
+     "En bild av sjön",
+     "En röd pil"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I hörnet finns en kompassros som visar alla väderstreck.",
+    "explanationJa": "{地図|ちず}の{隅|すみ}には、すべての{方角|ほうがく}を{示|しめ}す{方位図|ほういず}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Varför förstorar Kenji bilden av kartan?",
+    "options": [
+     "För att skicka den till Anna",
+     "För att hitta sjön på mobilen",
+     "För att se de små vägarna",
+     "För att mobilen inte fungerar"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han förstorar bilden för att se de små vägarna i skogen.",
+    "explanationJa": "{森|もり}の{細|ほそ}い{道|みち}が{見|み}えるように、{写真|しゃしん}を{拡大|かくだい}しています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Den röda delen av kompassnålen pekar mot söder.",
+    "correct": false,
+    "explanationSv": "Den röda delen pekar mot norr.",
+    "explanationJa": "{針|はり}の{赤|あか}い{方|ほう}は{北|きた}を{指|さ}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför är Kenji och Anna glada att de har mössor?",
+    "options": [
+     "Det regnar mycket",
+     "Vinden kommer från norr och är kall",
+     "Solen lyser dem i ögonen",
+     "Det är varmt vid sjön"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det blåser en kall nordlig vind, så de är glada att de har mössor.",
+    "explanationJa": "{北|きた}から{冷|つめ}たい{風|かぜ}が{吹|ふ}いているので、{帽子|ぼうし}があってよかったと{思|おも}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "På eftermiddagen kan Kenji se åt vilket håll de går, utan kompass.",
+    "correct": true,
+    "explanationSv": "Då vet jag åt vilket håll vi går, även utan kompass!",
+    "explanationJa": "{太陽|たいよう}は{西|にし}に{沈|しず}むので、ケンジはコンパスがなくても{方角|ほうがく}がわかります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att hitta rätt, i skogen och i en stad.",
+  "discussionPoints": [
+   "Har du använt en kompass någon gång? Var?",
+   "Hur orienterar du dig i en ny stad?",
+   "Vilka väderstreck använder man på japanska när man förklarar vägen?",
+   "Har du gått vilse någon gång? Hur hittade du rätt igen?"
+  ]
+ },
+ "standard": 2
+}
