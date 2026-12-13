@@ -1,5 +1,10 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.omstridd.1', explanation={
+ 'sv': 'Något som är omstritt är något som olika grupper tycker olika om, och där frågan inte är löst. Man talar om en omstridd fråga, ett omstritt beslut eller en omstridd plats. Ordet används ofta i nyheter.',
+ 'ja': '「omstridd」は、いろいろなグループの{考|かんが}えが{違|ちが}っていて、まだ{解決|かいけつ}していないことを{表|あらわ}します。「en omstridd fråga（{論争|ろんそう}のある{問題|もんだい}）」「ett omstritt beslut（{物議|ぶつぎ}を{醸|かも}す{決定|けってい}）」のように{使|つか}い、ニュースによく{出|で}てきます。'})
+fix('s.över-havet.1', defSv='Om hur högt något ligger: räknat från havets yta, så att man kan jämföra olika platser.',
+    defJa='どのくらい{高|たか}いところにあるかについて：{海面|かいめん}から{測|はか}って。いろいろな{場所|ばしょ}を{比|くら}べるときに{使|つか}う。')
 fix('s.omstridd.1', examples=[{'sv': 'Vem som äger huset är en omstridd fråga.', 'ja': 'その{家|いえ}の{所有者|しょゆうしゃ}が{誰|だれ}かは、{争|あらそ}いのある{問題|もんだい}です。'},
                              {'sv': 'Beslutet var omstritt i många år.', 'ja': 'その{決定|けってい}は{何年|なんねん}も{議論|ぎろん}の{的|まと}になりました。'}])
 fix('s.järnridån.1', explanation={

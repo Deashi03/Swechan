@@ -1,5 +1,18 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.särskild-behörighet.1', explanation={
+ 'sv': 'Förutom den grundläggande behörigheten behöver man särskild behörighet till många utbildningar. Det betyder att man måste ha läst vissa kurser på gymnasiet, till exempel fysik eller en högre nivå i matte. Om man saknar en kurs kan man läsa den i en skola för vuxna.',
+ 'ja': '{多|おお}くの{教育課程|きょういくかてい}では、{基礎入学資格|きそにゅうがくしかく}に{加|くわ}えて「särskild behörighet」が{必要|ひつよう}です。{高校|こうこう}で{物理|ぶつり}やより{高|たか}いレベルの{数学|すうがく}など、{決|き}まった{科目|かもく}を{学|まな}んでいなければなりません。{足|た}りない{科目|かもく}は、{大人|おとな}のための{学校|がっこう}で{学|まな}ぶことができます。'})
+fix('s.behörighet.1',
+ examples=[{'sv': 'Hon saknar behörighet i matte.', 'ja': '{彼女|かのじょ}は{数学|すうがく}の{入学資格|にゅうがくしかく}が{足|た}りません。'},
+           {'sv': 'Efter ett år i en skola för vuxna fick han behörighet till utbildningen.', 'ja': '{大人|おとな}のための{学校|がっこう}で1{年|ねん}{勉強|べんきょう}して、{彼|かれ}はその{課程|かてい}の{入学|にゅうがく}{資格|しかく}を{得|え}ました。'}],
+ explanation={'sv': 'För att få börja på högskolan behöver man godkända betyg i vissa kurser från gymnasiet. Det kallas behörighet. Vissa utbildningar vill också att man har läst mer, till exempel mer matte. Den som saknar behörighet kan läsa de kurserna senare, i en skola för vuxna eller på folkhögskola.',
+              'ja': '{大学|だいがく}に{入|はい}るには、{高校|こうこう}のいくつかの{科目|かもく}で{合格|ごうかく}の{成績|せいせき}が{必要|ひつよう}です。これを「behörighet（{入学資格|にゅうがくしかく}）」と{言|い}います。{課程|かてい}によっては、たとえば{数学|すうがく}をもっと{多|おお}く{学|まな}んでいることも{求|もと}められます。{資格|しかく}が{足|た}りない{人|ひと}は、あとで{大人|おとな}のための{学校|がっこう}やフォルクハイスコーラでその{科目|かもく}を{学|まな}べます。'})
+fix('s.grundläggande-behörighet.1',
+ examples=[{'sv': 'Med en examen från gymnasiet har man grundläggande behörighet.', 'ja': '{高校|こうこう}の{卒業資格|そつぎょうしかく}があれば、{基礎入学資格|きそにゅうがくしかく}があります。'},
+           {'sv': 'Hon läste svenska i en skola för vuxna för att få grundläggande behörighet.', 'ja': '{彼女|かのじょ}は{基礎入学資格|きそにゅうがくしかく}を{得|え}るため、{大人|おとな}のための{学校|がっこう}でスウェーデン{語|ご}を{学|まな}びました。'}],
+ explanation={'sv': 'Grundläggande behörighet är kravet för att alls få söka till universitetet. Man får det oftast med en examen från gymnasiet, men vuxna kan också läsa in det i en skola för vuxna. Man måste också kunna svenska och engelska på en viss nivå.',
+              'ja': '「grundläggande behörighet」は、そもそも{大学|だいがく}に{出願|しゅつがん}するための{条件|じょうけん}です。たいていは{高校|こうこう}の{卒業資格|そつぎょうしかく}で{得|え}られますが、{大人|おとな}は{大人|おとな}のための{学校|がっこう}で{取|と}ることもできます。スウェーデン{語|ご}と{英語|えいご}も{一定|いってい}のレベルが{必要|ひつよう}です。'})
 fix('s.uppdragsgivare.1',
  examples=[{'sv': 'Uppdragsgivaren för mitt exjobb är ett stort företag i Malmö.', 'ja': '{私|わたし}の{卒業研究|そつぎょうけんきゅう}の{依頼主|いらいぬし}は、マルメの{大|おお}きな{会社|かいしゃ}です。'},
            {'sv': 'Hennes uppdragsgivare ville veta hur kunderna använde appen.', 'ja': '{彼女|かのじょ}の{依頼主|いらいぬし}は、{客|きゃく}がアプリをどう{使|つか}っているかを{知|し}りたがっていました。'}],
@@ -31,7 +44,7 @@ fix('s.behörighet.2',
 fix('s.särskild-behörighet.1',
  defSv='De extra kurser och betyg som man behöver för en viss utbildning, till exempel mer matte för att läsa teknik.',
  defJa='ある{教育課程|きょういくかてい}のために{必要|ひつよう}な{追加|ついか}の{科目|かもく}や{成績|せいせき}。{例|たと}えば、{工学|こうがく}を{学|まな}ぶためのより{多|おお}くの{数学|すうがく}。',
- examples=[{'sv': 'För att läsa medicin krävs särskild behörighet i kemi och biologi.', 'ja': '{医学|いがく}を{学|まな}ぶには、{化学|かがく}と{生物|せいぶつ}の{特別入学資格|とくべつにゅうがくしかく}が{必要|ひつよう}です。'},
+ examples=[{'sv': 'För att läsa medicin behöver man särskild behörighet i kemi och biologi.', 'ja': '{医学|いがく}を{学|まな}ぶには、{化学|かがく}と{生物|せいぶつ}の{特別入学資格|とくべつにゅうがくしかく}が{必要|ひつよう}です。'},
            {'sv': 'Han saknade särskild behörighet i fysik och kunde inte söka utbildningen.', 'ja': '{彼|かれ}は{物理|ぶつり}の{特別入学資格|とくべつにゅうがくしかく}がなかったので、その{課程|かてい}に{出願|しゅつがん}できませんでした。'}])
 reading = ('Att välja rätt', [
  'Många studenter vet inte vad de ska läsa. Då kan de få studievägledning. Alla svenska universitet har studievägledare, som vet mycket om kurser, utbildningar och regler. Studievägledaren bestämmer inte åt studenten, utan vägleder och hjälper studenten att tänka själv.',

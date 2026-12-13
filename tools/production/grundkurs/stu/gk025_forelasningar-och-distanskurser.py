@@ -1,5 +1,9 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.föreläsare.1', defSv='En person som talar om ett ämne inför många människor, till exempel inför studenterna på ett universitet.',
+    defJa='{大学|だいがく}の{学生|がくせい}など、{大勢|おおぜい}の{人|ひと}の{前|まえ}であるテーマについて{話|はな}す{人|ひと}。')
+fix('s.föreläsningssal.1', defSv='Ett stort rum med många platser, där en föreläsare talar inför studenterna.',
+    defJa='{講師|こうし}が{学生|がくせい}の{前|まえ}で{話|はな}す、{席|せき}がたくさんある{大|おお}きな{部屋|へや}。')
 fix('s.bildspel.1',
  defSv='Många bilder som man visar efter varandra, till exempel på en vägg eller en dator.',
  defJa='{壁|かべ}やパソコンなどに{次々|つぎつぎ}と{映|うつ}す、たくさんの{写真|しゃしん}や{絵|え}。')
@@ -9,11 +13,11 @@ fix('s.hänvisning.1',
  usageNote={'sv': 'Hänvisning är substantivet till hänvisa. En referens är ofta både hänvisningen i texten och den fulla uppgiften i listan över källor sist i texten.',
             'ja': '「hänvisning」は「hänvisa（{参照|さんしょう}させる）」の{名詞|めいし}です。「referens」は、{本文|ほんぶん}の{中|なか}の{表示|ひょうじ}と、{文章|ぶんしょう}の{最後|さいご}の{参考文献一覧|さんこうぶんけんいちらん}にある{完全|かんぜん}な{情報|じょうほう}の{両方|りょうほう}を{指|さ}すことが{多|おお}いです。'})
 reading = ('Olika sätt att lära sig', [
- 'På universitetet är föreläsningen ett vanligt sätt att lära ut. En föreläsare står framför studenterna och talar om ett ämne. Föreläsningen hålls ofta i en stor föreläsningssal med plats för mer än hundra studenter. Många föreläsare visar ett bildspel med text och bilder medan de talar.',
+ 'På universitetet lär man ofta ut genom att en lärare talar inför många studenter. En föreläsare står framför studenterna och talar om ett ämne. Det sker ofta i en stor föreläsningssal med plats för mer än hundra studenter. Många föreläsare visar ett bildspel med text och bilder medan de talar.',
  'Ibland kommer en gästföreläsare. Det är en person som inte arbetar på universitetet, till exempel en läkare eller en polis. Gästföreläsaren föreläser om något som hon kan mycket om från sitt arbete. Det ger studenterna en bild av hur ämnet används utanför universitetet.',
  'En bra föreläsare säger var uppgifterna kommer ifrån. Också i en text på universitetet ska man skriva en hänvisning efter det som man har tagit från en bok eller en artikel. Då kan läsaren själv kontrollera uppgiften.',
  'Alla kan inte komma till campus varje vecka. Då kan man läsa en distanskurs på nätet. Många distanskurser har ändå några kursträffar, när studenterna reser till universitetet och träffar läraren och varandra. På sommaren, när det inte är termin, kan man också läsa en sommarkurs.',
- 'När en kurs är slut fyller studenterna i en kursutvärdering. Där skriver de vad de tyckte om kursen, till exempel om föreläsningarna eller kurslitteraturen. Läraren läser svaren och försöker göra kursen bättre till nästa gång.'],
+ 'När en kurs är slut fyller studenterna i en kursutvärdering. Där skriver de vad de tyckte om kursen, till exempel om föreläsarna eller kurslitteraturen. Läraren läser svaren och försöker göra kursen bättre till nästa gång.'],
  [ch('q1', 'detail', 'Vad är en gästföreläsare?', ['En person som inte arbetar på universitetet', 'En student som visar ett bildspel', 'En lärare på en distanskurs', 'En person som läser kursutvärderingar'],
      'Det är en person som inte arbetar på universitetet, till exempel en läkare eller en polis.',
      'ゲスト{講師|こうし}は、その{大学|だいがく}で{働|はたら}いていない{人|ひと}です。'),

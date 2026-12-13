@@ -1,5 +1,16 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.sträng.1', defSv='Som har höga krav och inte tillåter mycket, eller som ger hårda straff.')
+fix('s.uthållighet.1',
+    synonyms=[{'senseId': 's.kondition.1', 'relation': 'near'}],
+    examples=[{'sv': 'För långa lopp behöver man uthållighet.', 'ja': '{長|なが}いレースには{持久力|じきゅうりょく}が{必要|ひつよう}です。'},
+              {'sv': 'Hon visade stor uthållighet när hon lärde sig svenska.', 'ja': '{彼女|かのじょ}はスウェーデン{語|ご}を{学|まな}ぶときに、とてもねばり{強|づよ}さを{見|み}せました。'}],
+    usageNote={'sv': 'Uthållighet kan handla om kroppen, till exempel hur länge man orkar springa eller cykla. Men ordet är bredare än så och kan också betyda att man inte ger upp med ett svårt arbete.',
+               'ja': '「uthållighet」は、どれだけ{長|なが}く{走|はし}ったり{自転車|じてんしゃ}をこいだりできるかという{体|からだ}のことにも{使|つか}います。でも、もっと{広|ひろ}い{意味|いみ}があり、{難|むずか}しい{仕事|しごと}をあきらめないことも{表|あらわ}します。'})
+fix('s.mod.1',
+    examples=[{'sv': 'Det behövs mod för att säga nej.', 'ja': '{断|ことわ}るには{勇気|ゆうき}がいります。'}],
+    explanation={'sv': 'Det behövs mod för att göra något svårt, till exempel säga vad man tycker eller hoppa i vattnet från en hög plats. Man kan också tappa modet.',
+                 'ja': 'たとえば{自分|じぶん}の{考|かんが}えを{言|い}ったり、{高|たか}いところから{水|みず}に{飛|と}び{込|こ}んだりする{難|むずか}しいことには{勇気|ゆうき}がいります。{勇気|ゆうき}をなくす（tappa modet）こともあります。'})
 fix('s.uppfostran.1', defSv='Det sätt som föräldrar lär sina barn hur de ska vara mot andra och hur de ska leva.',
     defJa='{親|おや}が{子|こ}どもに、ほかの{人|ひと}へのふるまい{方|かた}や{生|い}き{方|かた}を{教|おし}える{方法|ほうほう}。しつけ。')
 fix('s.härda.1', defSv='Göra någon starkare, så att han eller hon klarar mer av kyla, att ha ont och svåra saker.',

@@ -1,5 +1,9 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.slav.3', defSv='En person som tillhör en stor grupp av folk i Europa, främst i öst.',
+    defJa='おもに{東|ひがし}ヨーロッパに{住|す}む、{大|おお}きな{民族|みんぞく}グループに{属|ぞく}する{人|ひと}。',
+    examples=[{'sv': 'Många av slaverna bor i Polen och Ryssland.', 'ja': 'スラブ{人|じん}の{多|おお}くはポーランドやロシアに{住|す}んでいます。'}])
+fix('s.disciplin.1', examples=[{'sv': 'Man behöver disciplin för att plugga varje dag.', 'ja': '{毎日勉強|まいにちべんきょう}するには{自制心|じせいしん}が{必要|ひつよう}です。'}])
 fix('s.utesluta.2', explanation={
     'sv': 'Att utesluta någon betyder att man inte låter personen vara med, eller att man tar bort personen ur en grupp. Man kan utesluta en medlem ur en förening eller ett parti. Det kan också handla om hela grupper, till exempel när kvinnor förr uteslöts från att rösta.',
     'ja': '「utesluta」は、ある{人|ひと}を{仲間|なかま}に{入|い}れない、またはグループから{外|はず}すという{意味|いみ}です。{会|かい}や{政党|せいとう}から{会員|かいいん}を{除名|じょめい}するときに{使|つか}います。{昔|むかし}{女性|じょせい}が{投票|とうひょう}から{締|し}め{出|だ}されていたように、グループ{全体|ぜんたい}について{言|い}うこともあります。'})

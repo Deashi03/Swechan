@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.med-egna-ord.1', explanation={
+ 'sv': 'När man säger något med egna ord visar man att man har förstått. I ett svårt samtal kan man säga vad den andra personen tänker med egna ord, för att kontrollera att man har förstått rätt.',
+ 'ja': '{自分|じぶん}の{言葉|ことば}で{言|い}うと、{理解|りかい}したことが{伝|つた}わります。{難|むずか}しい{話|はな}し{合|あ}いでは、{相手|あいて}の{考|かんが}えを{自分|じぶん}の{言葉|ことば}で{言|い}い{直|なお}して、{正|ただ}しく{理解|りかい}できたかを{確|たし}かめることができます。'})
 fix('s.punktlista.1',
  defSv='En lista där varje sak står på en egen rad och börjar med en liten prick.',
  defJa='{一|ひと}つずつ{別|べつ}の{行|ぎょう}に{書|か}かれ、{小|ちい}さな{点|てん}で{始|はじ}まるリスト。',

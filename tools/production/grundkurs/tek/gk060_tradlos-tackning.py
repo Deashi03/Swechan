@@ -31,8 +31,8 @@ fix('s.störning.1', examples=[{'sv': 'Grannarna klagade på störningar varje n
 fix('s.täckning.2', explanation={
     'sv': 'Om du står i en källare och samtalet bryts, eller om mobilen visar att du inte kan ringa ute i skogen, då har du ingen täckning. I städerna är täckningen oftast bra, men ute på landet och under marken kan den vara dålig. Räckvidd handlar om hur långt en router eller mast når; täckning handlar om att signalen finns just där du är.',
     'ja': '{地下室|ちかしつ}で{通話|つうわ}が{切|き}れたり、{森|もり}の{中|なか}でスマホが{電話|でんわ}をかけられないと{表示|ひょうじ}したりしたら、それは「ingen täckning（{圏外|けんがい}）」です。{町|まち}ではたいてい{電波|でんぱ}が{良|よ}いですが、{田舎|いなか}や{地下|ちか}では{悪|わる}いことがあります。「räckvidd」はルーターや{基地局|きちきょく}の{電波|でんぱ}がどこまで{届|とど}くかで、「täckning」はあなたがいるその{場所|ばしょ}に{電波|でんぱ}があるかどうかです。'})
-fix('s.streck.2', defSv='De små strecken på mobilen som visar hur bra täckning man har.',
-    defJa='{電波|でんぱ}の{強|つよ}さを{示|しめ}す、スマホに{出|で}る{小|ちい}さな{棒|ぼう}。')
+fix('s.streck.2', defSv='De små strecken på mobilen som visar hur bra kontakt man har med nätet.',
+    defJa='ネットにどのくらいよくつながっているかを{示|しめ}す、スマホの{小|ちい}さな{棒|ぼう}。')
 
 reading = ('Var når signalen?', [
  'Mobiler och routrar skickar information med radiovågor. Radiovågor är samma sorts vågor som ljus, men vi kan inte se dem. De går genom luften och även genom väggar. Men varje vägg och varje golv gör signalen lite svagare. Allt som står i vägen för signalen är ett hinder.',

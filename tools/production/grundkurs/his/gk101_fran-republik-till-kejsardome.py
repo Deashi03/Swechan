@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.plebej.1', explanation={
+ 'sv': 'Plebejerna var de flesta romare, till exempel bönder och arbetare. Under lång tid försökte de få samma rättigheter som patricierna, och till slut fick de rätt att bli konsuler.',
+ 'ja': 'プレブスは、{農民|のうみん}や{労働者|ろうどうしゃ}など、ローマ{人|じん}の{大部分|だいぶぶん}でした。{長|なが}い{間|あいだ}パトリキと{同|おな}じ{権利|けんり}を{求|もと}め、ついには{執政官|しっせいかん}になる{権利|けんり}を{得|え}ました。'})
 fix('s.senator.1', explanation={
     'sv': 'I Rom var en senator en man från en rik och viktig familj, som ofta satt i senaten hela livet. Senatorerna bar vita kläder med en bred rand i en dyr färg. I dag är en senator en politiker som folket har valt till senaten, till exempel i USA.',
     'ja': 'ローマの{元老院議員|げんろういんぎいん}は{裕福|ゆうふく}で{重要|じゅうよう}な{家|いえ}の{男性|だんせい}で、たいてい{一生|いっしょう}{元老院|げんろういん}に{議席|ぎせき}を{持|も}っていました。{議員|ぎいん}たちは、{高価|こうか}な{色|いろ}の{太|ふと}い{線|せん}が{入|はい}った{白|しろ}い{服|ふく}を{着|き}ていました。{今|いま}では「senator」は、アメリカなどで{上院|じょういん}に{選|えら}ばれた{政治家|せいじか}のことです。'})

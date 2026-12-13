@@ -10,8 +10,8 @@ fix('s.fakultet.1',
  explanation={'sv': 'Ett universitet har flera fakulteter, till exempel en medicinsk och en juridisk fakultet. Varje fakultet har flera ämnen. Det liknar en fakultet på ett japanskt universitet, men i Sverige söker man oftast till en utbildning eller en kurs, inte till en fakultet.',
               'ja': '{大学|だいがく}には{医学部|いがくぶ}や{法学部|ほうがくぶ}など、いくつかの「fakultet」があります。それぞれの{学部|がくぶ}にはいくつかの{科目|かもく}があります。{日本|にほん}の{学部|がくぶ}に{似|に}ていますが、スウェーデンでは{学部|がくぶ}ではなく、{課程|かてい}や{科目|かもく}に{出願|しゅつがん}するのがふつうです。'})
 fix('s.fakultet.2',
- defSv='Produkten av alla heltal från 1 upp till ett visst tal. Man skriver det så här: 5! = 5 · 4 · 3 · 2 · 1 = 120.',
- defJa='1からある{数|かず}までのすべての{整数|せいすう}を{掛|か}け{合|あ}わせたもの。5! = 5・4・3・2・1 = 120のように{書|か}く。')
+ defSv='Det man får när man tar alla tal från 1 upp till ett visst tal gånger varandra. Man skriver det så här: 5! = 5 · 4 · 3 · 2 · 1 = 120.',
+ defJa='1からある{数|かず}までのすべての{数|かず}を{掛|か}け{合|あ}わせたもの。5! = 5・4・3・2・1 = 120のように{書|か}く。')
 fix('s.institution.2', explanation={
  'sv': 'På svenska universitet kallas en del som har hand om ett ämne ofta institution, till exempel institutionen för psykologi. Där har lärarna och forskarna sina rum, och där får studenterna hjälp med sina kurser. Flera institutioner tillsammans bildar en fakultet.',
  'ja': 'スウェーデンの{大学|だいがく}では、ある{科目|かもく}を{担当|たんとう}する{部分|ぶぶん}を「institution」と{呼|よ}ぶことが{多|おお}いです。{例|たと}えば「institutionen för psykologi（{心理学科|しんりがっか}）」です。{教員|きょういん}や{研究者|けんきゅうしゃ}の{部屋|へや}があり、{学生|がくせい}は{授業|じゅぎょう}についての{手助|てだす}けをここで{受|う}けます。いくつかの「institution」が{集|あつ}まって{学部|がくぶ}（fakultet）になります。'})

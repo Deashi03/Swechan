@@ -1,5 +1,10 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.läsa-mellan-raderna.1',
+ synonyms=[{'senseId': 's.tyda.1', 'relation': 'related'}, {'senseId': 's.antyda.1', 'relation': 'related'}],
+ usageNote={
+ 'sv': 'Den som läser mellan raderna gör en egen tolkning av det som inte står där. Den som skriver säger kanske inte allt rakt ut, och läsaren försöker förstå det ändå.',
+ 'ja': 'läsa mellan raderna は、{書|か}かれていないことを{自分|じぶん}で{解釈|かいしゃく}（tolkning）することです。{書|か}く{人|ひと}は{全部|ぜんぶ}をはっきり{言|い}わないかもしれませんが、{読|よ}む{人|ひと}はそれでも{理解|りかい}しようとします。'})
 reading = ('Att lära sig nya ord', [
  'Den som lär sig ett nytt språk måste komma ihåg många ord. Det som man läser hamnar först i korttidsminnet, och där stannar det bara en kort tid. Det som man vill lägga på minnet måste man arbeta med flera gånger.',
  'Sara läser en svensk text och brukar stryka under de ord som hon inte kan. Ofta kan hon gissa sig till vad ett ord betyder om hon läser meningen runt det. Om det inte går måste hon slå upp ordet i en ordbok. Många böcker har också en ordlista sist i boken.',

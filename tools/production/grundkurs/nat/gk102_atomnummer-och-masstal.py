@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.subtrahera.1', examples=[
+ {'sv': 'Om man subtraherar 3 från 10 får man 7.', 'ja': '10から3を{引|ひ}くと7になります。'},
+ {'sv': 'Hon subtraherade det hon hade betalat för maten från sin lön.', 'ja': '{彼女|かのじょ}は{給料|きゅうりょう}から{食費|しょくひ}を{引|ひ}きました。'}])
 # Obs: på vägen kommer tiomodul 102 före tiomodul 15 (atom, proton, neutron, elektron, laddning …) och 21 (kol, väte).
 # Därför används orden från tiomodul 34: ett grundämnes minsta byggsten, nukleon, positiv laddning, elektronhölje.
 fix('s.atomnummer.1',

@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.dela-upp.1', examples=[{'sv': 'Vi delar upp arbetet mellan oss.', 'ja': '{私|わたし}たちは{仕事|しごと}を{分担|ぶんたん}します。'}])
 fix('s.tidskrävande.1', explanation={
  'sv': 'Något tidskrävande tar så mycket tid att man kanske inte hinner annat. När man ska välja mellan två saker är det ofta ett skäl att välja något annat.',
  'ja': '{時間|じかん}のかかることは、ほかのことをする{時間|じかん}がなくなるほど{時間|じかん}をとります。{二|ふた}つのものから{選|えら}ぶとき、{別|べつ}のものを{選|えら}ぶ{理由|りゆう}になることがよくあります。'})

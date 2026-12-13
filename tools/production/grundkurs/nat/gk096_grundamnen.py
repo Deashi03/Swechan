@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.klor.1', explanation={
+ 'sv': 'Klor är ett grundämne. Rent klor är en giftig gas, men man använder små mängder klor för att döda bakterier i vattnet i simhallar och i dricksvatten. Många tänker på klor när det luktar simhall. Klor finns också i vanligt salt, tillsammans med ett annat grundämne.',
+ 'ja': '「klor（{塩素|えんそ}）」は{元素|げんそ}の{一|ひと}つです。{純粋|じゅんすい}な{塩素|えんそ}は{有毒|ゆうどく}な{気体|きたい}ですが、{少|すこ}しの{量|りょう}を{使|つか}って、プールや{水道水|すいどうすい}の{細菌|さいきん}を{殺|ころ}します。プールのにおいというと、{多|おお}くの{人|ひと}は{塩素|えんそ}を{思|おも}い{浮|う}かべます。ふつうの{塩|しお}にも、ほかの{元素|げんそ}と{一緒|いっしょ}に{塩素|えんそ}が{含|ふく}まれています。'})
 fix('s.kväve.1', explanation={
     'sv': 'Kväve är ett grundämne och en gas. Ungefär 78 procent av luften är kväve, alltså mer än tre fjärdedelar. Kväve kommer in i kroppen med luften hela tiden, men kroppen använder det inte, utan det går ut igen.',
     'ja': '「kväve」は{元素|げんそ}で、{気体|きたい}です。{空気|くうき}のおよそ78パーセント、つまり4{分|ぶん}の3{以上|いじょう}が{窒素|ちっそ}です。{窒素|ちっそ}はいつも{空気|くうき}といっしょに{体|からだ}に{入|はい}ってきますが、{体|からだ}は{使|つか}わず、そのまま{外|そと}に{出|で}ていきます。'})
@@ -11,8 +14,8 @@ fix('s.svavel.1',
 fix('s.jod.1',
     defSv='Ett grundämne som kroppen behöver i små mängder. Det finns i fisk och i växter från havet, och man har det i salt.',
     defJa='{体|からだ}が{少|すこ}しだけ{必要|ひつよう}とする{元素|げんそ}。{魚|さかな}や{海|うみ}の{植物|しょくぶつ}（{海藻|かいそう}）に{含|ふく}まれ、{塩|しお}にも{加|くわ}えられている。',
-    explanation={'sv': 'Jod är ett grundämne som kroppen behöver för att må bra, men bara i mycket små mängder. Det finns mycket jod i fisk och i växter från havet. I Sverige har man jod i det vanliga bordssaltet, eftersom många annars får för lite. Brun jodlösning används också för att göra rent sår.',
-                 'ja': '「jod（ヨウ{素|そ}）」は、{体|からだ}が{健康|けんこう}でいるために{必要|ひつよう}な{元素|げんそ}ですが、ごく{少|すこ}しの{量|りょう}で{十分|じゅうぶん}です。{魚|さかな}や{海|うみ}の{植物|しょくぶつ}（{海藻|かいそう}）に{多|おお}く{含|ふく}まれます。スウェーデンでは、{不足|ふそく}する{人|ひと}が{多|おお}いため、ふつうの{食卓塩|しょくたくえん}にヨウ{素|そ}が{加|くわ}えられています。{茶色|ちゃいろ}いヨウ{素液|そえき}は{傷|きず}の{消毒|しょうどく}にも{使|つか}われます。'})
+    explanation={'sv': 'Jod är ett grundämne som kroppen behöver för att må bra, men bara i mycket små mängder. Det finns mycket jod i fisk och i växter från havet. I Sverige har man jod i det vanliga bordssaltet, eftersom många annars får för lite. Jod används också för att göra rent sår.',
+                 'ja': '「jod（ヨウ{素|そ}）」は、{体|からだ}が{健康|けんこう}でいるために{必要|ひつよう}な{元素|げんそ}ですが、ごく{少|すこ}しの{量|りょう}で{十分|じゅうぶん}です。{魚|さかな}や{海|うみ}の{植物|しょくぶつ}（{海藻|かいそう}）に{多|おお}く{含|ふく}まれます。スウェーデンでは、{不足|ふそく}する{人|ひと}が{多|おお}いため、ふつうの{食卓塩|しょくたくえん}にヨウ{素|そ}が{加|くわ}えられています。ヨウ{素|そ}は{傷|きず}の{消毒|しょうどく}にも{使|つか}われます。'})
 fix('s.kisel.1', explanation={
     'sv': 'Kisel är ett av de vanligaste grundämnena i jorden. Sand och många stenar innehåller mycket kisel. Man använder ren kisel för att göra de små delarna i datorer och mobiler och för att göra solceller. Ett ämne från vanlig sand är alltså viktigt för tekniken i vardagen.',
     'ja': '「kisel（ケイ{素|そ}）」は、{地球|ちきゅう}でとても{多|おお}い{元素|げんそ}の{一|ひと}つです。{砂|すな}や{多|おお}くの{石|いし}にたくさん{含|ふく}まれています。{純粋|じゅんすい}なケイ{素|そ}は、コンピューターや{携帯電話|けいたいでんわ}の{小|ちい}さな{部品|ぶひん}や{太陽電池|たいようでんち}に{使|つか}われます。ふつうの{砂|すな}に{含|ふく}まれる{物質|ぶっしつ}が、{毎日|まいにち}の{技術|ぎじゅつ}に{欠|か}かせないのです。'})

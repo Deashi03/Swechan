@@ -1,5 +1,10 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.läsanvisning.1', examples=[
+ {'sv': 'Enligt läsanvisningen ska vi läsa sidorna 20 till 45 till seminariet.', 'ja': '{読|よ}む{範囲|はんい}の{案内|あんない}によると、ゼミまでに20ページから45ページまでを{読|よ}むことになっています。'},
+ {'sv': 'Läsanvisningarna ligger på kursens sida på nätet.', 'ja': '{読書|どくしょ}の{指示|しじ}は、ネット{上|じょう}の{科目|かもく}のページにあります。'}])
+fix('s.redovisa.2', examples=[
+ {'sv': 'Föreningen måste redovisa vad den har använt pengarna till.', 'ja': 'その{団体|だんたい}は、お{金|かね}を{何|なに}に{使|つか}ったかを{報告|ほうこく}しなければなりません。'}])
 fix('s.förbereda-sig.1',
  defSv='Göra det som behövs innan något händer, så att allt är klart.',
  defJa='{何|なに}かが{起|お}こる{前|まえ}に、{必要|ひつよう}なことをして、すべて{用意|ようい}ができているようにする。',
@@ -9,7 +14,9 @@ fix('s.lärarledd.1',
            {'sv': 'Studenterna ville ha fler lärarledda seminarier.', 'ja': '{学生|がくせい}たちは、{教員|きょういん}が{指導|しどう}するゼミをもっと{増|ふ}やしてほしいと{思|おも}っていました。'}])
 fix('s.laboration.1',
  examples=[{'sv': 'På laborationen studerade vi vatten från sjön.', 'ja': '{実験|じっけん}で、{私|わたし}たちは{湖|みずうみ}の{水|みず}を{調|しら}べました。'},
-           {'sv': 'Efter laborationen skrev vi en rapport om resultatet.', 'ja': '{実験|じっけん}のあと、{私|わたし}たちは{結果|けっか}についてレポートを{書|か}きました。'}])
+           {'sv': 'Efter laborationen skrev vi en kort text om resultatet.', 'ja': '{実験|じっけん}のあと、{私|わたし}たちは{結果|けっか}について{短|みじか}い{文章|ぶんしょう}を{書|か}きました。'}],
+ explanation={'sv': 'Laborationer är vanliga i ämnen som kemi, biologi och fysik. Studenterna arbetar ofta två och två och skriver sedan en kort text om vad de har gjort och vad de har sett.',
+              'ja': '「laboration」は{化学|かがく}、{生物|せいぶつ}、{物理|ぶつり}などでよくあります。{学生|がくせい}は2{人|ふたり}{組|ぐみ}で{作業|さぎょう}することが{多|おお}く、そのあと{何|なに}をしたか、{何|なに}が{見|み}えたかについて{短|みじか}い{文章|ぶんしょう}を{書|か}きます。'})
 fix('s.plagiat.1',
  synonyms=[{'senseId': 's.plagiera.1', 'relation': 'related'}],
  examples=[{'sv': 'Läraren upptäckte att texten var ett plagiat.', 'ja': '{先生|せんせい}は、その{文章|ぶんしょう}が{盗用|とうよう}だと{気|き}づきました。'},
@@ -22,7 +29,7 @@ reading = ('Mer än föreläsningar', [
  'På ett svenskt universitet är den lärarledda tiden ofta kort, kanske bara sex till tio timmar i veckan. Resten av tiden ska studenterna läsa och arbeta själva. Många föreläsningar är inspelade, så att man kan se dem igen hemma.',
  'En viktig del av kursen är seminariet. Då träffas en seminariegrupp på tio eller tolv studenter med en lärare. Före seminariet får alla en läsanvisning, som visar vilka sidor de ska läsa och vilka frågor de ska tänka på. Den som har förberett sig väl kan vara med i samtalet.',
  'På seminariet ventilerar gruppen ofta en text. Det betyder att man säger vad som är bra och vad som kan bli bättre. Ibland ska en grupp också redovisa ett arbete. En redovisning tar oftast tio eller femton minuter, och efteråt får de andra ställa frågor.',
- 'I ämnen som kemi och biologi har studenterna också laborationer. Där gör de försök, ofta två och två, och skriver sedan en rapport om resultatet.',
+ 'I ämnen som kemi och biologi har studenterna också laborationer. Där gör de försök, ofta två och två, och skriver sedan en kort text om resultatet.',
  'I alla texter som man lämnar in måste man skriva var uppgifterna kommer ifrån. Om man tar en annan persons text och säger att den är ens egen, är det ett plagiat. Det är inte tillåtet, och den som gör så kan få lämna universitetet en tid.'],
  [ch('q1', 'detail', 'Vad står det i en läsanvisning?', ['Vilka sidor man ska läsa', 'Hur lång en redovisning ska vara', 'Vilka studenter som är med i gruppen', 'När laborationen börjar'],
      'Före seminariet får alla en läsanvisning, som visar vilka sidor de ska läsa och vilka frågor de ska tänka på.',

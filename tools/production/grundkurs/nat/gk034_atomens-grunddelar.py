@@ -1,5 +1,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.attrahera.2', defSv='Få människor att vilja komma eller vara med.',
+    defJa='{人|ひと}に、{来|き}たい、{参加|さんか}したいと{思|おも}わせる。')
 # Obs: på vägen kommer tiomodul 34 före tiomodul 15 (atom, partikel, proton, elektron, laddning …).
 # Därför beskrivs atomen här med modulens egna ord: byggsten, kärna, nukleon, elektronhölje, positiv/negativ laddning.
 fix('s.byggsten.1',
@@ -23,7 +25,7 @@ fix('s.nukleon.1',
     defJa='{電子|でんし}の{部分|ぶぶん}の{内側|うちがわ}、{原子核|げんしかく}の{中|なか}にある{小|ちい}さな{粒子|りゅうし}の{一|ひと}つ。',
     examples=[{'sv': 'Kärnan består av nukleoner, som sitter mycket nära varandra.', 'ja': '{原子核|げんしかく}は、すぐ{近|ちか}くに{集|あつ}まった{核子|かくし}でできています。'},
               {'sv': 'Ju fler nukleoner kärnan har, desto tyngre är den.', 'ja': '{原子核|げんしかく}の{核子|かくし}が{多|おお}いほど、{原子核|げんしかく}は{重|おも}くなります。'}],
-    explanation={'sv': 'Nukleon är ett gemensamt namn för de små delar som kärnan består av. Det finns två sorter, men båda kallas nukleoner. Elektronhöljet består inte av nukleoner, eftersom det ligger utanför kärnan. Ordet är ovanligt i vardagen och används mest i kemi och fysik.',
+    explanation={'sv': 'Nukleon är ett namn för alla de små delar som kärnan består av. Det finns två sorter, men båda kallas nukleoner. Elektronhöljet består inte av nukleoner, eftersom det ligger utanför kärnan. Ordet är ovanligt i vardagen och används mest i kemi och fysik.',
                  'ja': '「nukleon（{核子|かくし}）」は、{原子核|げんしかく}をつくっている{小|ちい}さな{粒子|りゅうし}をまとめて{呼|よ}ぶ{名前|なまえ}です。{二種類|にしゅるい}（{陽子|ようし}と{中性子|ちゅうせいし}）ありますが、どちらも nukleon と{呼|よ}びます。{電子|でんし}の{部分|ぶぶん}は{原子核|げんしかく}の{外|そと}にあるので、nukleon ではありません。ふだんはあまり{使|つか}わず、おもに{化学|かがく}や{物理|ぶつり}で{使|つか}います。'})
 fix('s.kretsa.1', usageNote={'sv': 'I en enkel bild kretsar elektronhöljet runt kärnan. I verkligheten är det svårare än så.',
                              'ja': '{簡単|かんたん}な{説明|せつめい}では、{電子|でんし}の{部分|ぶぶん}は{原子核|げんしかく}の{周|まわ}りを{回|まわ}っていると{言|い}います。{本当|ほんとう}はもっと{複雑|ふくざつ}です。'})
@@ -51,7 +53,7 @@ fix('s.attrahera.1',
     defJa='（{磁石|じしゃく}や、プラスとマイナスの{電荷|でんか}が）{何|なに}かを{自分|じぶん}のほうへ{引|ひ}き{寄|よ}せる。',
     usageNote={'sv': 'Motsatsen är repellera, att trycka bort. Positiv laddning attraherar negativ laddning.',
                'ja': '{反対|はんたい}は「repellera（{反発|はんぱつ}する）」です。{正|せい}の{電荷|でんか}は{負|ふ}の{電荷|でんか}を{引|ひ}きつけます。'},
-    explanation={'sv': 'Attrahera är ett fackord i fysik. Positiv och negativ laddning attraherar varandra. I vardagen säger man oftare att de drar till sig varandra. Ordet kan också betyda att något lockar människor: Staden attraherar många turister.',
+    explanation={'sv': 'Attrahera är ett fackord i fysik. Positiv och negativ laddning attraherar varandra. I vardagen säger man oftare att de drar till sig varandra. Ordet kan också betyda att något får människor att vilja komma: Staden attraherar många turister.',
                  'ja': '「attrahera」は{物理|ぶつり}の{専門用語|せんもんようご}です。プラスとマイナスの{電荷|でんか}は、{互|たが}いに{引|ひ}きつけ{合|あ}います。ふだんは「dra till sig」とよく{言|い}います。{人|ひと}を{引|ひ}きつけるという{意味|いみ}でも{使|つか}います：「Staden attraherar många turister（その{町|まち}は{多|おお}くの{観光客|かんこうきゃく}を{引|ひ}きつける）」。'})
 fix('s.repellera.1',
     defSv='Om magneter, och om positiv eller negativ laddning: trycka bort något från sig.',

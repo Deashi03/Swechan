@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.förföljelse.1', defSv='När människor blir illa behandlade eller fängslade på grund av till exempel sin tro, vad de tycker eller vilken grupp de tillhör.')
 fix('s.gudomlig.1', defSv='Som man tror har krafter som ingen människa har, och som man ber till i en religion.',
     defJa='{人間|にんげん}を{超|こ}えた{力|ちから}を{持|も}ち、{宗教|しゅうきょう}で{祈|いの}りの{対象|たいしょう}となる。{神|かみ}の、{神|かみ}のような。',
     explanation={'sv': 'Gudomlig betyder att något har samma krafter och samma plats i en religion som de högsta makterna, eller är som dem. Romarna kunde förklara en död kejsare gudomlig, och då byggde man tempel åt honom.',
@@ -11,7 +12,7 @@ fix('s.kristendom.1', explanation={
     'sv': 'Kristendomen är den religion som bygger på Jesus lära och på Bibeln. De som tror på Jesus firar till exempel jul och påsk. I dag är kristendomen den största religionen i världen.',
     'ja': 'キリスト{教|きょう}は、イエスの{教|おし}えと{聖書|せいしょ}にもとづく{宗教|しゅうきょう}です。キリスト{教徒|きょうと}は、たとえばクリスマスや{復活祭|ふっかつさい}を{祝|いわ}います。{今|いま}では{世界|せかい}で{最|もっと}も{信者|しんじゃ}の{多|おお}い{宗教|しゅうきょう}です。'})
 fix('s.förföljelse.1', explanation={
-    'sv': 'Förföljelse betyder att en stat eller en grupp gör livet farligt för vissa människor, till exempel för att de har en viss religion, har vissa åsikter eller tillhör en viss folkgrupp. Den som har flytt från förföljelse kan ha rätt till skydd i ett annat land.',
+    'sv': 'Förföljelse betyder att en stat eller en grupp gör livet farligt för vissa människor, till exempel för att de har en viss religion, tycker på ett visst sätt eller tillhör en viss folkgrupp. Den som har flytt från förföljelse kan ha rätt till skydd i ett annat land.',
     'ja': '「förföljelse」は、{国|くに}やある{集団|しゅうだん}が、{特定|とくてい}の{人々|ひとびと}の{生活|せいかつ}を{危険|きけん}にすることです。{例|たと}えば、ある{宗教|しゅうきょう}を{信|しん}じている、ある{意見|いけん}を{持|も}っている、ある{民族|みんぞく}に{属|ぞく}しているといった{理由|りゆう}です。{迫害|はくがい}から{逃|に}げてきた{人|ひと}は、ほかの{国|くに}で{保護|ほご}を{受|う}ける{権利|けんり}がある{場合|ばあい}があります。'})
 
 reading = ('Det romerska riket under kejsarna', [

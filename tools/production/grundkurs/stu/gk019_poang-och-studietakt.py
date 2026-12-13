@@ -10,9 +10,11 @@ fix('s.på-helfart.1', explanation={
  'ja': '「på helfart（フルタイムで）」は、ほとんど{勉強|べんきょう}についてだけ{使|つか}います。{週|しゅう}に{約|やく}40{時間|じかん}{学|まな}ぶとき、その{科目|かもく}を「på helfart」で{履修|りしゅう}すると{言|い}います。その{半分|はんぶん}を{学|まな}ぶ{人|ひと}は、{半分|はんぶん}のペースで{学|まな}んでいることになります。{仕事|しごと}については「på heltid」と{言|い}います。'})
 fix('s.upprop.2',
  defSv='En text där många människor tillsammans säger att något måste ändras eller ber andra att hjälpa till.',
- defJa='{大勢|おおぜい}の{人|ひと}が{一緒|いっしょ}に、{何|なに}かを{変|か}えなければならないと{訴|うった}えたり、{協力|きょうりょく}を{呼|よ}びかけたりする{文章|ぶんしょう}。')
+ defJa='{大勢|おおぜい}の{人|ひと}が{一緒|いっしょ}に、{何|なに}かを{変|か}えなければならないと{訴|うった}えたり、{協力|きょうりょく}を{呼|よ}びかけたりする{文章|ぶんしょう}。',
+ examples=[{'sv': 'Tusentals människor skrev under ett upprop mot det nya beslutet.', 'ja': '{何千人|なんぜんにん}もの{人|ひと}が{新|あたら}しい{決定|けってい}に{反対|はんたい}する{呼|よ}びかけに{署名|しょめい}しました。'},
+           {'sv': 'Föreningen gick ut med ett upprop för att samla in pengar.', 'ja': 'その{団体|だんたい}はお{金|かね}を{集|あつ}めるために{呼|よ}びかけを{出|だ}しました。'}])
 reading = ('Hur mycket och hur snabbt?', [
- 'En kurs på ett svenskt universitet ger högskolepoäng. Poängen visar hur mycket arbete kursen är. Den som studerar på heltid i en vecka får 1,5 högskolepoäng, och en hel termin ger 30. Poängen säger alltså inget om hur bra man har klarat kursen.',
+ 'En kurs på ett svenskt universitet ger högskolepoäng. De visar hur mycket arbete kursen är. Den som studerar på heltid i en vecka får 1,5 högskolepoäng, och en hel termin ger 30. Högskolepoäng säger alltså inget om hur bra man har klarat kursen.',
  'Studietakten visar hur snabbt man läser. Den som läser på helfart studerar ungefär 40 timmar i veckan och har sällan tid att jobba. Den som läser på halvfart studerar hälften så mycket, och då tar en kurs dubbelt så lång tid. Många som jobbar eller har små barn väljer att läsa på halvfart.',
  'Innan kursen börjar måste man registrera sig, oftast på nätet. Då räknas man som student på kursen. Första dagen har läraren ofta upprop, alltså läser upp namnen för att se vilka som är där. På många kurser är uppropet obligatoriskt. Den som inte kommer kan förlora sin plats.',
  'Sedan får studenterna ett schema som visar när de ska ha lektioner. De får också veta vilken kurslitteratur de ska läsa. Böckerna kan kosta mycket, så många lånar dem i stället för att köpa dem.',

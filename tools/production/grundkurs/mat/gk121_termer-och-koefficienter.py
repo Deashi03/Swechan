@@ -2,7 +2,7 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from gk import *
 # andra betydelser av variabel och koefficient: utan sömn, program, balanserad
 fix('s.variabel.1', examples=[
-    {'sv': 'Forskarna studerade två variabler: hur länge man sover och vilka betyg man får.', 'ja': '{研究者|けんきゅうしゃ}たちは、{睡眠時間|すいみんじかん}と{成績|せいせき}という{二|ふた}つの{変数|へんすう}を{調|しら}べました。'},
+    {'sv': 'Forskarna studerade två variabler: ålder och vikt.', 'ja': '{研究者|けんきゅうしゃ}たちは、{年齢|ねんれい}と{体重|たいじゅう}という{二|ふた}つの{変数|へんすう}を{調|しら}べました。'},
     {'sv': 'Om man ändrar flera variabler samtidigt vet man inte vad som påverkade resultatet.', 'ja': '{複数|ふくすう}の{変数|へんすう}を{同時|どうじ}に{変|か}えると、{何|なに}が{結果|けっか}に{影響|えいきょう}したのかわかりません。'}])
 fix('s.variabel.3', defSv='Ett namn i en kod som står för ett värde som kan ändras medan koden körs.',
     defJa='コードの{中|なか}で、{動|うご}いている{間|あいだ}に{変|か}わることのある{値|あたい}を{表|あらわ}す{名前|なまえ}。')
