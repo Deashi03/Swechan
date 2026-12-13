@@ -1,17 +1,20 @@
 {
  "id": "m.hus-och-lagenheter",
  "contentVersion": 5,
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-12-13",
  "titleSv": "Hus och lägenheter",
  "titleJa": "{一戸建|いっこだ}てとアパート",
- "descriptionSv": "Lär dig berätta vilken sorts bostad du bor i, i stan eller i en förort, och vad som finns runt huset.",
- "descriptionJa": "{自分|じぶん}が{町|まち}や{郊外|こうがい}のどんな{住|す}まいに{住|す}んでいるか、{家|いえ}のまわりに{何|なに}があるかを{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta vilken sorts bostad du bor i, i stan eller utanför, och vad som finns runt huset.",
+ "descriptionJa": "{自分|じぶん}が{町|まち}の{中|なか}や{郊外|こうがい}のどんな{住|す}まいに{住|す}んでいるか、{家|いえ}のまわりに{何|なに}があるかを{話|はな}せるようになります。",
  "categoryId": "R01-A01-T01",
  "tags": [
-  "hemmet"
+  "hemmet",
+  "bostad"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.rummen-hemma-och-stadning"
+ ],
  "related": [],
  "recommendedOrder": 200.005,
  "words": [
@@ -57,14 +60,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Var vill du bo?",
+  "titleSv": "Ett nytt hem för familjen",
   "paragraphs": [
-   "Aiko och Erik bor i en lägenhet i ett hyreshus i centrum. Den ligger på fjärde våningen och har en liten balkong. Nu vill de flytta till något större.",
-   "De åker runt och tittar på olika hus. Först tittar de på ett höghus. ”Utsikten är fin, men det är så högt”, säger Aiko.",
-   "Sedan åker de ut till en förort. Där finns radhus som sitter ihop i långa rader, och några parhus. ”I ett radhus har man grannar på båda sidor”, säger Erik.",
-   "Längre bort ligger villor med stora tomter. Eriks föräldrar bor i en gammal villa av tegel med gul fasad. De har ett garage och en uteplats bakom huset.",
-   "”En villa är dyr, och man måste klippa gräset”, säger Erik. ”Men barn kan leka i trädgården, bakom grinden”, säger Aiko.",
-   "De bestämmer sig för ett radhus. Det har tre våningar, en liten tomt och en uteplats. ”Perfekt”, säger Aiko."
+   "Aiko och Erik bor i en lägenhet i ett hyreshus i centrum. Den ligger på fjärde våningen och har en liten balkong. Nu har Mia och Leo blivit större, och familjen vill flytta till något större.",
+   "De åker runt och tittar på olika hus. Först tittar de på en lägenhet i ett höghus. – Utsikten är fin, men det är så högt, säger Aiko.",
+   "Sedan åker de till ett område utanför stan. Där finns radhus som sitter ihop i långa rader, och några parhus. – I ett radhus har man grannar på båda sidor, säger Erik. I ett parhus har man bara en granne.",
+   "Längre bort ligger villor med stora tomter. Eriks föräldrar bor i en gammal villa där. De har ett garage för bilen och en uteplats bakom huset. – En villa är dyr, och man måste klippa gräset, säger Erik. – Men barnen kan leka på tomten, säger Aiko.",
+   "Till slut hittar de ett radhus med tre våningar, en liten tomt och en uteplats. Hemma tittar de länge på ritningen. – Här kan Mia och Leo få var sitt rum, säger Aiko. – Perfekt, säger Erik."
   ],
   "questions": [
    {
@@ -79,8 +81,8 @@
      "I ett höghus utanför stan"
     ],
     "correctIndex": 0,
-    "explanationSv": "De bor i en lägenhet i ett hyreshus, på fjärde våningen.",
-    "explanationJa": "{今|いま}はアパートの4{階|かい}に{住|す}んでいます。"
+    "explanationSv": "Den ligger på fjärde våningen och har en liten balkong.",
+    "explanationJa": "{今|いま}は{賃貸|ちんたい}アパートの4{階|かい}に{住|す}んでいます。"
    },
    {
     "kind": "choice",
@@ -94,41 +96,41 @@
      "Utsikt över hela stan"
     ],
     "correctIndex": 0,
-    "explanationSv": "Erik säger att man har grannar på båda sidor i ett radhus.",
-    "explanationJa": "テラスハウスでは{両隣|りょうどなり}に{隣人|りんじん}がいると{言|い}っています。"
+    "explanationSv": "– I ett radhus har man grannar på båda sidor, säger Erik.",
+    "explanationJa": "エリックは、テラスハウスでは{両側|りょうがわ}に{隣人|りんじん}がいると{言|い}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Eriks föräldrar bor i en villa av tegel.",
-    "correct": true,
-    "explanationSv": "De bor i en gammal villa av tegel med gul fasad.",
-    "explanationJa": "れんが{造|づく}りの{古|ふる}い{一戸建|いっこだ}てです。"
+    "focus": "usage",
+    "statementSv": "I ett parhus har man grannar på båda sidor.",
+    "correct": false,
+    "explanationSv": "I ett parhus har man bara en granne.",
+    "explanationJa": "{二戸建|にこだ}て{住宅|じゅうたく}では、{隣人|りんじん}は1{軒|けん}だけです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför tycker Erik inte om villor?",
+    "focus": "detail",
+    "promptSv": "Vad tycker Erik inte om med en villa?",
     "options": [
-     "De är för små.",
-     "De ligger för nära centrum.",
-     "De är dyra, och man måste klippa gräset.",
-     "De har ingen trädgård."
+     "Den är för liten.",
+     "Den är dyr, och man måste klippa gräset.",
+     "Den ligger för nära centrum.",
+     "Den har ingen tomt."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Erik säger att en villa är dyr och att man måste klippa gräset.",
-    "explanationJa": "{高|たか}いし、{芝刈|しばか}りをしなければならないからです。"
+    "correctIndex": 1,
+    "explanationSv": "– En villa är dyr, och man måste klippa gräset, säger Erik.",
+    "explanationJa": "{一戸建|いっこだ}ては{高|たか}く、{芝|しば}を{刈|か}らなければならないからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Till slut väljer de ett hus som är mitt emellan en lägenhet och en villa.",
+    "statementSv": "I det nya huset får barnen var sitt rum.",
     "correct": true,
-    "explanationSv": "De väljer ett radhus, med en liten tomt och en uteplats.",
-    "explanationJa": "テラスハウスを{選|えら}びました。アパートと{一戸建|いっこだ}ての{中間|ちゅうかん}です。"
+    "explanationSv": "– Här kan Mia och Leo få var sitt rum, säger Aiko.",
+    "explanationJa": "{図面|ずめん}を{見|み}て、アイコはミアとレオがそれぞれ{自分|じぶん}の{部屋|へや}を{持|も}てると{言|い}っています。"
    }
   ]
  },
