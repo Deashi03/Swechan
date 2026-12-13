@@ -232,6 +232,3 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.kass': all(cloud(30, 16, 1.1, C.grey), cloud(80, 12, 1, '#8a939d'), drops(24, 30), drops(70, 28), drops(100, 40), ground,
     fig(46, C.red, 'frown'), reach(46, 1, 1, 70, 64), line('M70 64 L76 30', C.ink, 2), path('M58 18 L76 30 L94 16 C88 26 82 30 76 30 C70 30 64 26 58 18 Z', '#5b7fb5', C.ink, 1.6), path('M64 22 L60 12 M88 20 L94 10', 'none', C.ink, 1.4)),
 };
-
-/** Shared helpers kept for the later modules of the group (pruned when the group is done). */
-export const KMA_KIT = { sb, face, T, ellipse, moving, waBob, waIn, waPulse, waShake, waSway };
