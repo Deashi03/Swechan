@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Förskola och grundskola",
  "titleJa": "{就学前教育|しゅうがくまえきょういく}と{基礎学校|きそがっこう}",
- "descriptionSv": "Du lär dig hur den svenska skolan är ordnad för små barn: när skolplikten börjar, hur grundskolan är delad i stadier och läsåret i terminer, hur skolvalet går till och vad fritids och föräldramöten är.",
- "descriptionJa": "スウェーデンの{小|ちい}さな{子|こ}どもの{学校|がっこう}のしくみを{学|まな}びます。{就学義務|しゅうがくぎむ}がいつ{始|はじ}まるか、{基礎学校|きそがっこう}がどんな{段階|だんかい}に、{学年度|がくねんど}がどんな{学期|がっき}に{分|わ}かれているか、{学校選択|がっこうせんたく}の{進|すす}め{方|かた}、そして{学童保育|がくどうほいく}や{保護者会|ほごしゃかい}とは{何|なに}かがわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur den svenska skolan är ordnad för barn, från förskolan till högstadiet, och vad som är annorlunda än i Japan.",
+ "descriptionJa": "{保育園|ほいくえん}から{基礎学校|きそがっこう}の{高学年|こうがくねん}まで、スウェーデンの{学校|がっこう}のしくみと、{日本|にほん}との{違|ちが}いを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A04-T01",
  "tags": [
   "skola",
@@ -13,7 +13,9 @@
   "barndom"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.akademisk-argumentation"
+ ],
  "related": [],
  "recommendedOrder": 1600.5021,
  "words": [
@@ -59,114 +61,84 @@
   }
  ],
  "reading": {
-  "titleSv": "Första året i den svenska skolan",
+  "titleSv": "Hur den svenska skolan är ordnad",
   "paragraphs": [
-   "Familjen Sato flyttade från Japan till Uppsala för två år sedan. Dottern Yui har gått på förskolan sedan dess, men i år fyller hon sex år. Då har hon skolplikt. Förskoleklass är obligatorisk, så i augusti ska hon börja skolan.",
-   "Först gjorde föräldrarna ett skolval. De ville att Yui skulle gå i en kommunal skola nära hemmet, men de tittade också på en friskola. I april fick de beskedet om skolplaceringen: Yui fick plats i skolan som ligger två kvarter bort. Skolan är avgiftsfri, och maten är också gratis.",
-   "Grundskolan har tre stadier. Lågstadiet är årskurs 1–3, mellanstadiet årskurs 4–6 och högstadiet årskurs 7–9. Yuis bror Kenji är tio år och går i årskurs 4. Om några år börjar han på högstadiet.",
-   "Ett läsår har två terminer. Höstterminen börjar i augusti och slutar före jul. Vårterminen slutar i juni, och sedan har barnen sommarlov i över två månader.",
-   "Föräldrarna arbetar till fem, så efter skolan går Yui till fritidshemmet. I september var det föräldramöte. Läraren berättade om klassen och svarade på föräldrarnas frågor. Lillebror Hiro är två år och har en förskoleplats. Han ska fortsätta på förskolan i några år till."
+   "I Sverige börjar de flesta barn på förskolan när de är ett eller två år gamla. Föräldrarna söker en förskoleplats hos kommunen, och kommunen måste erbjuda en plats inom fyra månader. Förskolan kostar lite, och avgiften beror på föräldrarnas lön.",
+   "Det år barnet fyller sex år börjar det i förskoleklass. Förskoleklassen är obligatorisk och ligger oftast i samma skola som de första årskurserna. Barnen leker mycket, men de börjar också lära sig bokstäver och siffror.",
+   "Sedan kommer grundskolan, som har nio årskurser och är delad i tre stadier. Lågstadiet är årskurs 1–3. Där har barnen oftast en klasslärare. På mellanstadiet, årskurs 4–6, får eleverna fler lärare och sina första betyg. Högstadiet är årskurs 7–9, och där har eleverna en lärare i varje ämne.",
+   "Grundskolan är avgiftsfri. Eleverna betalar inte för böcker eller lunch. De flesta går i en kommunal skola, men många väljer en friskola. En friskola drivs till exempel av ett företag eller en förening, men den får pengar från kommunen för varje elev och får inte ta betalt.",
+   "Ett läsår börjar i augusti och slutar i juni. Det är delat i en hösttermin och en vårtermin. Efter vårterminen har eleverna sommarlov i ungefär tio veckor. I Japan börjar skolåret i stället i april."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför ska Yui börja skolan i augusti?",
+    "promptSv": "När börjar ett barn i förskoleklass?",
     "options": [
-     "Hennes föräldrar vill det",
-     "Hon fyller sex år och har skolplikt",
-     "Förskolan stänger",
-     "Hon har gått i förskoleklass"
+     "När barnet är ett år",
+     "När barnet fyller sju år",
+     "Efter sommarlovet i årskurs 1",
+     "Det år barnet fyller sex år"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Då har hon skolplikt. Förskoleklass är obligatorisk …",
-    "explanationJa": "6{歳|さい}になると{就学義務|しゅうがくぎむ}があるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Det år barnet fyller sex år börjar det i förskoleklass.",
+    "explanationJa": "{子|こ}どもは6{歳|さい}になる{年|とし}に{就学前|しゅうがくまえ}クラスに{入|はい}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken skola fick Yui plats i?",
-    "options": [
-     "En skola två kvarter bort",
-     "En friskola i centrum",
-     "Samma skola som Hiro",
-     "En skola i en annan stad"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Yui fick plats i skolan som ligger två kvarter bort.",
-    "explanationJa": "{家|いえ}から2ブロック{先|さき}の{学校|がっこう}です。"
+    "statementSv": "Eleverna i grundskolan betalar för sin lunch.",
+    "correct": false,
+    "explanationSv": "Eleverna betalar inte för böcker eller lunch.",
+    "explanationJa": "{基礎学校|きそがっこう}の{生徒|せいと}は、{本|ほん}にも{昼食|ちゅうしょく}にもお{金|かね}を{払|はら}いません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "inference",
-    "promptSv": "Var går Kenji i skolan nu?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Årskurs 7–9 kallas …",
     "options": [
-     "På lågstadiet",
-     "På högstadiet",
-     "På gymnasiet",
-     "På mellanstadiet"
+     "högstadiet",
+     "lågstadiet",
+     "mellanstadiet",
+     "förskoleklassen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Yuis bror Kenji är tio år och går i årskurs 4.",
-    "explanationJa": "4{年生|ねんせい}なので{中学年|ちゅうがくねん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Högstadiet är årskurs 7–9, och där har eleverna en lärare i varje ämne.",
+    "explanationJa": "7〜9{年生|ねんせい}は「högstadiet（{高学年|こうがくねん}）」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Höstterminen slutar i juni.",
+    "focus": "inference",
+    "statementSv": "En friskola får ta betalt av eleverna om den vill.",
     "correct": false,
-    "explanationSv": "Höstterminen börjar i augusti och slutar före jul.",
-    "explanationJa": "{秋学期|あきがっき}はクリスマスの{前|まえ}に{終|お}わります。"
+    "explanationSv": "En friskola drivs till exempel av ett företag eller en förening, men den får pengar från kommunen för varje elev och får inte ta betalt.",
+    "explanationJa": "{独立系|どくりつけい}の{学校|がっこう}は{市|し}から{生徒|せいと}{一人|ひとり}ごとにお{金|かね}をもらうので、{生徒|せいと}からお{金|かね}を{取|と}ってはいけません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Yui går till fritidshemmet för att föräldrarna arbetar till fem.",
-    "correct": true,
-    "explanationSv": "Föräldrarna arbetar till fem, så efter skolan går Yui till fritidshemmet.",
-    "explanationJa": "{親|おや}が5{時|じ}まで{働|はたら}いているからです。"
+    "focus": "inference",
+    "promptSv": "Vad är en skillnad mellan lågstadiet och högstadiet?",
+    "options": [
+     "På lågstadiet får barnen betyg",
+     "Högstadiet kostar pengar",
+     "Lågstadiet är inte obligatoriskt",
+     "På lågstadiet har barnen oftast en klasslärare"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Där har barnen oftast en klasslärare.",
+    "explanationJa": "{低学年|ていがくねん}ではたいてい{担任|たんにん}の{先生|せんせい}が{一人|ひとり}ですが、{高学年|こうがくねん}では{教科|きょうか}ごとに{先生|せんせい}がいます。"
    }
   ],
   "factSources": [
    {
-    "text": "Skolplikten börjar höstterminen det år barnet fyller sex år och omfattar förskoleklass och grundskola; förskoleklassen är obligatorisk sedan hösten 2018.",
-    "source": "Skollagen (2010:800) 7 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Från hösten 2028 ersätts förskoleklassen av en ny årskurs 1, och grundskolan får tio årskurser.",
-    "source": "Prop. 2024/25:143 En tioårig grundskola, beslutad av riksdagen 18 juni 2025 (regeringen.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Grundskolan har årskurs 1–9: lågstadiet är årskurs 1–3, mellanstadiet 4–6 och högstadiet 7–9.",
-    "source": "Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fritidshem erbjuds från förskoleklass till och med vårterminen det år eleven fyller 13 år, när vårdnadshavarna arbetar eller studerar.",
-    "source": "Skollagen (2010:800) 14 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vårdnadshavare kan önska skola; kommunen placerar eleven och tar hänsyn till närhet till hemmet.",
-    "source": "Skollagen (2010:800) 9 och 10 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fristående skolor (friskolor) finansieras med skolpeng från kommunen och får inte ta ut avgifter; skolmåltiderna är kostnadsfria.",
-    "source": "Skollagen (2010:800) 10 kap.; Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
+    "text": "Kommunen ska erbjuda förskoleplats inom fyra månader efter ansökan",
+    "source": "Skollagen (2010:800) 8 kap. 14 §",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
@@ -176,8 +148,8 @@
   "discussionPoints": [
    "Hur gammal var du när du började skolan?",
    "Hur långt var sommarlovet där du gick i skolan?",
-   "Vad tycker du om att föräldrar får göra ett skolval?",
-   "Vad pratar man om på ett föräldramöte?"
+   "Vad tycker du om att det finns friskolor som drivs av företag?",
+   "Vilket stadium i skolan tyckte du bäst om? Varför?"
   ]
  },
  "standard": 2
