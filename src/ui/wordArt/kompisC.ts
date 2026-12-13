@@ -337,6 +337,22 @@ export const KOMPISC: Record<string, string> = {
   'kmc.tentasal.1': all(rect(4, 8, 112, 104, '#eae4d8', 4, C.ink, 2), circle(60, 22, 9, C.white, C.ink, 1.6), line('M60 22 L60 15 M60 22 L65 22', C.ink, 1.4),
     ...[[22, 52, 0.55], [60, 52, 0.55], [98, 52, 0.55], [16, 80, 0.7], [60, 80, 0.7], [104, 80, 0.7]].map(([x, y, s], i) => all(mini(x!, y!, [C.orange, C.green, C.sky, C.purple, C.navy, RED][i]!, 'flat', s!, i % 2 === 1), rect(x! - 12 * s! - 4, y! + 10 * s! + 2, 24 * s! + 8, 4, C.tan, 1, C.ink, 1), rect(x! - 6 * s!, y! + 10 * s!, 12 * s!, 3, C.white, 0, C.ink, 0.6))),
     line('M8 106 L112 106', C.grey2, 1.4)),
+  // ── k42 Fikabröd och kakor ──
+  // fikabröd: a plate full of things for fika – a cinnamon bun, cookies, a piece of cake and a small tart – next to the coffee.
+  'kmc.fikabröd.1': g('translate(-4 -16) scale(1.1)', ellipse(56, 88, 48, 14, C.white, C.ink, 1.8), ellipse(56, 86, 40, 10, '#f3f1ec', null), bun(38, 78, 1.4),
+    ...[[60, 84], [72, 80], [66, 74]].map(([x, y]) => all(circle(x!, y!, 7, '#e8b868', C.ink, 1.2), circle(x! - 2, y! - 1, 1, '#8a5a2b', null), circle(x! + 2, y! + 2, 1, '#8a5a2b', null))),
+    path('M80 84 L96 84 L94 70 L82 70 Z', '#5b3420', C.ink, 1.2), rect(80, 66, 16, 5, '#f3f1ec', 1, C.ink, 1), mug(98, 58, C.white, true), mug(24, 58, RED, true)),
+  // havremjölk: a carton with oats on it pours into the coffee; the coffee turns light.
+  'kmc.havremjölk.1': all(ground, g('translate(40 54) rotate(-28)', rect(-16, -30, 32, 56, '#f2e6c4', 2, C.ink, 1.8), path('M-16 -30 L0 -42 L16 -30 Z', '#e8d6a0', C.ink, 1.6),
+      line('M0 6 L0 -18', '#b08a3a', 1.6), ...[-14, -8, -2].map((y) => all(ellipse(-4, y, 3, 1.6, '#d8b15a', C.ink, 0.6), ellipse(4, y - 2, 3, 1.6, '#d8b15a', C.ink, 0.6))), path('M-12 16 C-4 12 4 20 12 16 L12 22 L-12 22 Z', C.white, null)),
+    waIn('kmc-havremjolk', -6, -8, path('M66 46 C70 56 72 64 74 74', 'none', '#f6efd8', 4)), path('M60 78 L92 78 L88 106 C88 110 64 110 64 106 Z', C.white, C.ink, 1.8), path('M92 84 C102 84 102 98 89 98', 'none', C.ink, 1.8), ellipse(76, 80, 15, 3, '#c9a27a', C.ink, 1)),
+  // chokladboll: round brown balls rolled in white coconut, on a little plate.
+  'kmc.chokladboll.1': all(ellipse(60, 92, 50, 14, C.white, C.ink, 1.8), ...[[38, 78], [60, 82], [82, 78], [50, 64], [72, 64]].map(([x, y]) => all(circle(x!, y!, 12, '#5b3420', C.ink, 1.6),
+    ...[[-5, -4], [3, -6], [6, 2], [-2, 4], [-7, 3], [1, -1], [8, -3]].map(([dx, dy]) => rect(x! + dx! - 1.2, y! + dy! - 0.6, 2.4, 1.2, C.white, 0.5, null))))),
+  // mazarin: small tarts with white icing on top; one is cut so the yellow almond filling shows.
+  'kmc.mazarin.1': g('translate(-6 -22) scale(1.1)', ellipse(60, 96, 50, 12, C.white, C.ink, 1.8),
+    ...[[34, 70], [86, 70]].map(([x, y]) => all(path(`M${x! - 16} ${y} L${x! - 12} ${y! + 18} L${x! + 12} ${y! + 18} L${x! + 16} ${y} Z`, '#d9a35a', C.ink, 1.6), ...[-10, -4, 2, 8].map((dx) => line(`M${x! + dx} ${y! + 2} L${x! + dx * 0.8} ${y! + 16}`, '#b8823a', 1)), ellipse(x!, y!, 16, 4, C.white, C.ink, 1.4))),
+    path('M50 84 L54 100 L74 100 L70 84 Z', '#d9a35a', C.ink, 1.4), path('M51 86 L54 98 L72 98 L69 86 Z', '#f2d27a', null), path('M50 84 L70 84', C.white, C.ink, 2.4)),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
