@@ -1,0 +1,148 @@
+{
+ "id": "m.hjalpa-en-van-att-flytta",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hjälpa en vän att flytta",
+ "titleJa": "{友|とも}だちの{引|ひ}っ{越|こ}しを{手伝|てつだ}う",
+ "descriptionSv": "Lär dig be om en tjänst, säga ja till att hjälpa någon och tacka för hjälpen.",
+ "descriptionJa": "お{願|ねが}いをしたり、{手伝|てつだ}いを{引|ひ}き{受|う}けたり、{手伝|てつだ}ってもらったお{礼|れい}を{言|い}ったりできるようになります。",
+ "categoryId": "R01-A04-T06",
+ "tags": [
+  "vardag",
+  "hjälp"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.vad-ar-klockan"
+ ],
+ "related": [],
+ "recommendedOrder": 400.048,
+ "words": [
+  {
+   "senseId": "s.be-om-hjälp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hjälpa-till.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hjälpas-åt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ställa-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hugga-i.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tjänst-favor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.be-om-en-tjänst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.erbjuda-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hjälpsam.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tacksam.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Flyttdagen",
+  "paragraphs": [
+   "Aikos kollega Sara ska flytta på lördag. – Får jag be om en tjänst? frågar hon. Kan du hjälpa till med flytten?",
+   "Aiko ställer upp direkt, och Erik erbjuder sig också att komma. – Vi hjälps åt, så går det fort, säger han.",
+   "Sara har en tung soffa. De försöker bära den alla tre, men den är för tung för trappan. Sara går till grannen och ber om hjälp. Han kommer direkt, och alla hugger i.",
+   "Grannen är mycket hjälpsam. Efter soffan kommer han också med vatten och kaffe. – Jag vill inte vara till besvär, säger Sara. – Ingen orsak, säger grannen.",
+   "På kvällen är allt klart. – Jag är så tacksam! säger Sara. Nästa gång är det jag som hjälper er.",
+   "Dagen efter ringer hon för att tacka för hjälpen igen. – Det var så lite, säger Aiko."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför behöver Sara hjälp?",
+    "options": [
+     "Hon är sjuk.",
+     "Hon ska flytta.",
+     "Hon ska baka.",
+     "Hon har tappat nycklarna."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Aikos kollega Sara ska flytta på lördag.",
+    "explanationJa": "サラは{土曜日|どようび}に{引|ひ}っ{越|こ}しをするからです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Erik ”erbjuder sig” att komma. Vad betyder det?",
+    "options": [
+     "Sara frågar honom om han kan komma.",
+     "Han säger själv att han vill hjälpa till.",
+     "Han säger nej.",
+     "Han kommer för sent."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Aiko ställer upp direkt, och Erik erbjuder sig också att komma.",
+    "explanationJa": "エリックは{頼|たの}まれる{前|まえ}に、{自分|じぶん}から{手伝|てつだ}うと{申|もう}し{出|で}ました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Aiko, Erik och Sara bär soffan utan hjälp.",
+    "correct": false,
+    "explanationSv": "De försöker bära den alla tre, men den är för tung för trappan.",
+    "explanationJa": "3{人|にん}では{重|おも}すぎて、{隣|となり}の{人|ひと}に{助|たす}けを{求|もと}めました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad gör grannen efter soffan?",
+    "options": [
+     "Han kör bilen.",
+     "Han kommer med vatten och kaffe.",
+     "Han ringer Sara.",
+     "Han går hem."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Efter soffan kommer han också med vatten och kaffe.",
+    "explanationJa": "ソファのあと、{水|みず}とコーヒーも{持|も}ってきてくれます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Sara vill hjälpa Aiko och Erik en annan gång.",
+    "correct": true,
+    "explanationSv": "Nästa gång är det jag som hjälper er.",
+    "explanationJa": "{次|つぎ}は{自分|じぶん}が{手伝|てつだ}うと{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att be om hjälp och hjälpa andra: när ni ber om hjälp, när ni ställer upp och vad man säger när någon tackar.",
+  "discussionPoints": [
+   "Är det lätt eller svårt för dig att be om hjälp?",
+   "När ställde du upp för någon senast?",
+   "Vad säger du när någon tackar för hjälpen?",
+   "Vill man helst klara sig själv i Japan, eller ber man gärna om hjälp?"
+  ]
+ },
+ "standard": 2
+}
