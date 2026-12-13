@@ -1,20 +1,20 @@
 {
- "standard": 2,
  "id": "m.mor-och-farforaldrar",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Mor- och farföräldrar",
  "titleJa": "{祖父母|そふぼ}",
- "descriptionSv": "Lär dig prata om mor- och farföräldrar och de äldre i släkten, om att gå i pension och om vad generationerna kan lära sig av varandra.",
- "descriptionJa": "{祖父母|そふぼ}や{親戚|しんせき}のお{年寄|としよ}り、{定年退職|ていねんたいしょく}、そして{世代|せだい}どうしがお{互|たが}いに{何|なに}を{学|まな}べるかについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om mor- och farföräldrar, flera generationer i släkten och vad äldre och yngre gör tillsammans.",
+ "descriptionJa": "{祖父母|そふぼ}や{親戚|しんせき}の{何世代|なんせだい}もの{人|ひと}たちについて、またお{年寄|としよ}りと{若|わか}い{人|ひと}がいっしょにすることについて{話|はな}せるようになります。",
  "categoryId": "R02-A04-T01",
  "tags": [
   "familj",
-  "mor- och farföräldrar",
-  "generationer"
+  "släkt"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.horas-och-halla-kontakten"
+ ],
  "related": [],
  "recommendedOrder": 1000.029,
  "words": [
@@ -62,11 +62,11 @@
  "reading": {
   "titleSv": "Fyra generationer",
   "paragraphs": [
-   "Saras farföräldrar bor i Skåne, och hennes morföräldrar bor i Dalarna. Hon har många kusiner, så både farmor och morfar har massor av barnbarn.",
-   "Morfar är ofta barnvakt åt Saras barn. Han skämmer bort dem med glass och sagor. Mormor säger att det är morfars uppgift.",
-   "På mormors åttioårsdag samlades fyra generationer. Där fanns till och med gammelmormor, som är 98 år. Gammelfarfar dog för länge sedan, men alla barnbarnsbarnen har hört berättelser om honom.",
-   "Morfar gick i pension för tio år sedan. Han säger att pensionen är den bästa tiden i livet, och att han vill ha en aktiv ålderdom. Farmors syster är änka, och farmors bror är änkling, så de hälsar ofta på varandra.",
-   "De äldre har mycket livserfarenhet. Morfars gamla klocka är ett arv från hans pappa. Varje sommar träffas släkten på släktgården. Där märks ibland en generationsklyfta, till exempel när barnen bara vill titta på mobilen och morfar vill spela kort."
+   "Sara har bara en av sina farföräldrar kvar: farmor, som bor i Skåne. Hennes morföräldrar bor i Dalarna. Sara har många kusiner, så både farmor och morfar har massor av barnbarn.",
+   "Morfar har haft pension i många år, och han har mycket tid. Han är ofta barnvakt åt Saras barn när de hälsar på. Han skämmer bort dem med glass och sagor. – Det är morfars uppgift, säger mormor och skrattar.",
+   "När mormor fyllde åttio samlades fyra generationer: mormor, Saras mamma, Sara och Saras barn. För barnen är mormor en gammelmormor, och de är hennes barnbarnsbarn.",
+   "Saras man Per har också berättat om sin släkt. Hans farfar, alltså barnens gammelfarfar, var fiskare. Han dog för länge sedan, men barnen tycker om att höra berättelser om honom och titta på gamla foton.",
+   "På kvällen satt alla tillsammans vid ett långt bord. De yngsta ville titta på mobilen, och de äldsta ville spela kort. Till sist spelade alla kort."
   ],
   "questions": [
    {
@@ -81,66 +81,67 @@
      "I Norge"
     ],
     "correctIndex": 2,
-    "explanationSv": "… hennes morföräldrar bor i Dalarna.",
-    "explanationJa": "ダーラナです。"
+    "explanationSv": "Hennes morföräldrar bor i Dalarna.",
+    "explanationJa": "サラの{母方|ははかた}の{祖父母|そふぼ}はダーラナに{住|す}んでいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur brukar morfar skämma bort barnen?",
+    "promptSv": "Vad ger morfar barnen när han skämmer bort dem?",
     "options": [
-     "Med glass och sagor",
-     "Med pengar",
-     "Med nya kläder",
-     "Med dataspel"
+     "Pengar",
+     "Glass och sagor",
+     "Nya kläder",
+     "Spel"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanationSv": "Han skämmer bort dem med glass och sagor.",
-    "explanationJa": "アイスとお{話|はなし}で{甘|あま}やかします。"
+    "explanationJa": "おじいさんはアイスやお{話|はなし}で{子|こ}どもたちを{甘|あま}やかします。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Fyra generationer samlades på mormors åttioårsdag.",
+    "focus": "usage",
+    "statementSv": "Saras barn är mormors barnbarnsbarn.",
     "correct": true,
-    "explanationSv": "På mormors åttioårsdag samlades fyra generationer.",
-    "explanationJa": "4{世代|せだい}が{集|あつ}まりました。"
+    "explanationSv": "För barnen är mormor en gammelmormor, och de är hennes barnbarnsbarn.",
+    "explanationJa": "サラの{子|こ}どもたちにとっておばあさんは「gammelmormor（{曽祖母|そうそぼ}）」で、{子|こ}どもたちはおばあさんの「barnbarnsbarn（ひ{孫|まご}）」です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad är morfars klocka?",
+    "promptSv": "Vad arbetade barnens gammelfarfar med?",
     "options": [
-     "En present från Sara",
-     "Något han har köpt",
-     "Ett arv från hans pappa",
-     "Ett lån från farmor"
+     "Han var lärare",
+     "Han var barnvakt",
+     "Han var fiskare",
+     "Han var läkare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Morfars gamla klocka är ett arv från hans pappa.",
-    "explanationJa": "{父親|ちちおや}から{受|う}け{継|つ}いだものです。"
+    "explanationSv": "Hans farfar, alltså barnens gammelfarfar, var fiskare.",
+    "explanationJa": "{子|こ}どもたちの{曽祖父|そうそふ}は{漁師|りょうし}でした。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Barnen och morfar vill alltid göra samma saker.",
-    "correct": false,
-    "explanationSv": "… när barnen bara vill titta på mobilen och morfar vill spela kort.",
-    "explanationJa": "したいことがちがうので、{世代|せだい}のギャップがあります。"
+    "statementSv": "De yngsta och de äldsta ville göra olika saker på kvällen.",
+    "correct": true,
+    "explanationSv": "De yngsta ville titta på mobilen, och de äldsta ville spela kort.",
+    "explanationJa": "いちばん{若|わか}い{人|ひと}たちは{携帯電話|けいたいでんわ}を{見|み}たがり、いちばん{年上|としうえ}の{人|ひと}たちはトランプをしたがりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om mor- och farföräldrar.",
+  "scenarioSv": "Ni pratar om mor- och farföräldrar och om släkten.",
   "discussionPoints": [
    "Var bor dina mor- och farföräldrar?",
    "Vad gjorde du med dem när du var barn?",
-   "Har du något arv från din släkt?",
-   "Finns det en generationsklyfta i din familj? När märks den?"
+   "Skämde de bort dig? Hur?",
+   "Vet du något om dina gammelfarföräldrar?"
   ]
- }
+ },
+ "standard": 2
 }
