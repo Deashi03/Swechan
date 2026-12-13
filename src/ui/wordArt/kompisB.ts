@@ -26,6 +26,34 @@ const family = (who: 'dad' | 'mum' | 'bro' | 'sis') => {
   const sis = who === 'sis' ? fig(72, C.orange, 'laugh', 0.66, { hairStyle: 'long' }) : grey(72, 0.66, { hairStyle: 'long' });
   return all(ground, dad, mum, bro, sis);
 };
+/** A thick limb: ink outline with a coloured core. */
+const limb = (d: string, col: string, w = 5) => line(d, C.ink, w + 2) + line(d, col, w);
+/** A small face at (x, y), radius r; mood: smile, flat, sad, laugh, closed. */
+const face = (x: number, y: number, r: number, mood: 'smile' | 'flat' | 'sad' | 'laugh' | 'closed' = 'smile', hairCol: string = C.hair, long = false) => all(
+  long ? path(`M${x - r * 1.1} ${y} C${x - r * 1.3} ${y + r * 1.6} ${x + r * 1.3} ${y + r * 1.6} ${x + r * 1.1} ${y} Z`, hairCol, C.ink, 1.2) : '',
+  circle(x, y, r, C.skin, C.ink, 1.5), path(`M${x - r} ${y - r * 0.2} C${x - r} ${y - r * 1.4} ${x + r} ${y - r * 1.4} ${x + r} ${y - r * 0.2} C${x + r * 0.5} ${y - r * 0.7} ${x - r * 0.5} ${y - r * 0.7} ${x - r} ${y - r * 0.2} Z`, hairCol, C.ink, 1.2),
+  mood === 'closed' || mood === 'laugh' ? path(`M${x - r * 0.55} ${y + r * 0.05} q${r * 0.2} ${-r * 0.25} ${r * 0.4} 0 M${x + r * 0.15} ${y + r * 0.05} q${r * 0.2} ${-r * 0.25} ${r * 0.4} 0`, 'none', C.ink, 1.1)
+    : all(circle(x - r * 0.35, y + r * 0.05, r * 0.12, C.ink, null), circle(x + r * 0.35, y + r * 0.05, r * 0.12, C.ink, null)),
+  mood === 'smile' || mood === 'closed' ? path(`M${x - r * 0.3} ${y + r * 0.45} Q${x} ${y + r * 0.7} ${x + r * 0.3} ${y + r * 0.45}`, 'none', C.ink, 1.1)
+    : mood === 'laugh' ? path(`M${x - r * 0.35} ${y + r * 0.35} Q${x} ${y + r * 0.95} ${x + r * 0.35} ${y + r * 0.35} Z`, '#c84a4a', C.ink, 1)
+    : mood === 'sad' ? path(`M${x - r * 0.3} ${y + r * 0.6} Q${x} ${y + r * 0.35} ${x + r * 0.3} ${y + r * 0.6}`, 'none', C.ink, 1.1)
+    : line(`M${x - r * 0.3} ${y + r * 0.5} L${x + r * 0.3} ${y + r * 0.5}`, C.ink, 1.1));
+/** A person sitting on a seat at height `seat` (feet on y = 112), knees towards `dir`. */
+const sitter = (x: number, seat: number, top: string, mood: 'smile' | 'flat' | 'sad' | 'laugh' | 'closed' = 'smile', dir: 1 | -1 = 1, more: { long?: boolean; lean?: number; bottom?: string } = {}) => {
+  const lean = more.lean ?? 0, bot = more.bottom ?? C.navy;
+  return all(limb(`M${x} ${seat} L${x + dir * 18} ${seat} L${x + dir * 20} 110`, bot, 7), path(`M${x + dir * 18} 108 l${dir * 8} 0 l0 4 l${-dir * 9} 0 Z`, C.black, C.ink, 1.2),
+    g(`rotate(${lean} ${x} ${seat})`, path(`M${x - 9} ${seat + 2} L${x - 8} ${seat - 24} C${x - 6} ${seat - 30} ${x + 6} ${seat - 30} ${x + 8} ${seat - 24} L${x + 9} ${seat + 2} Z`, top, C.ink, 1.8),
+      face(x, seat - 36, 8.5, mood, C.hair, more.long)));
+};
+/** A person walking (side view, facing `dir`), feet on y = 112. */
+const walker = (x: number, top: string, dir: 1 | -1 = 1, mood: 'smile' | 'flat' | 'sad' | 'laugh' | 'closed' = 'smile', run = false) => {
+  const st = run ? 14 : 9;
+  return all(limb(`M${x} 80 L${x - dir * st} 110`, C.navy, 6), limb(`M${x} 80 L${x + dir * st} ${run ? 104 : 110}`, C.navy, 6),
+    limb(`M${x} 54 L${x - dir * (run ? 12 : 8)} ${run ? 66 : 74}`, top, 4.4),
+    path(`M${x - 8} 82 L${x - 7} 52 C${x - 5} 46 ${x + 5} 46 ${x + 7} 52 L${x + 8} 82 Z`, top, C.ink, 1.8),
+    limb(`M${x} 54 L${x + dir * (run ? 14 : 8)} ${run ? 62 : 74}`, top, 4.4),
+    g(`rotate(${run ? dir * 8 : 0} ${x} 46)`, face(x + dir * 1, 38, 8.5, mood)));
+};
 /** A banknote (x, y = top left). */
 const note = (x: number, y: number, rot = 0, col = '#9fd3a8') => g(`translate(${x} ${y}) rotate(${rot})`, rect(0, 0, 34, 18, col, 2, C.ink, 1.4), circle(17, 9, 5, 'none', '#4f9d69', 1.4), rect(3, 3, 28, 12, 'none', 1, '#4f9d69', 0.8));
 const coin = (x: number, y: number, r = 5) => all(circle(x, y, r, C.gold, C.ink, 1.2), circle(x, y, r * 0.55, 'none', '#b88a20', 1));
@@ -91,5 +119,51 @@ export const KOMPISB: Record<string, Svg> = {
   /** A sack of money with coins spilling out. */
   'kmb.deg.2': all(ground, path('M36 110 C20 110 22 72 44 60 L40 48 L80 48 L76 60 C98 72 100 110 84 110 Z', C.beige, C.ink, 2), path('M42 52 L78 52', 'none', '#a0673d', 3),
     circle(60, 86, 12, C.gold, C.ink, 1.6), circle(60, 86, 7, 'none', '#b88a20', 1.4), coin(98, 106, 6), coin(106, 98, 5), coin(16, 106, 6), note(70, 32, 20), note(28, 34, -14, '#b7dfa0')),
+  // ── Plugga, softa och dra ──
+  /** A student at a desk with an open book and a lamp; the pen writes. */
+  'kmb.plugga': all(sitter(44, 88, C.sky, 'flat', 1, { lean: 8 }), rect(4, 84, 112, 6, C.tan, 2, C.ink, 1.8), line('M100 90 L100 112', C.brown, 3),
+    g('translate(78 82)', path('M0 -6 C-6 -9 -12 -9 -16 -7 L-16 0 C-12 -2 -6 -2 0 1 C6 -2 12 -2 16 0 L16 -7 C12 -9 6 -9 0 -6 Z', C.white, C.ink, 1.3), line('M0 -6 L0 1', C.ink, 1)),
+    ...[0, 1, 2].map((i) => rect(10, 78 - i * 6, 24, 6, [C.red, C.green, C.denim][i]!, 1, C.ink, 1.2)),
+    line('M104 84 L104 54 L92 46', C.ink, 2.2), path('M84 42 L98 42 L94 52 L88 52 Z', C.yellow, C.ink, 1.4),
+    limb('M50 62 L70 76', C.sky, 4.4),
+    moving('kmb-plugga', '0%,100%{transform:translate(0,0)}25%{transform:translate(3px,-1px)}50%{transform:translate(6px,0)}75%{transform:translate(3px,1px)}', { dur: 1.2 },
+      line('M70 76 L78 66', C.navy, 2.4), circle(70, 76, 2.8, C.skin, C.ink, 1.1))),
+  /** Two friends lounging on a blanket in the park, music in their ears, notes floating up. */
+  'kmb.softa': all(rect(4, 92, 112, 20, '#bfe3a6', 0, null), path('M14 100 L106 100 L112 110 L8 110 Z', '#e86a5c', C.ink, 1.6),
+    sitter(36, 98, C.orange, 'closed', 1, { long: true, lean: -16 }), sitter(78, 98, C.green, 'closed', 1, { lean: -16 }),
+    waBob('kmb-softa', 4, ...[[50, 36], [64, 26], [92, 34]].map(([x, y]) => g(`translate(${x} ${y})`, path('M0 6 L0 -8 L7 -10 L7 4', 'none', C.navy, 1.8), ellipse(-2, 6, 2.8, 2.2, C.navy, null), ellipse(5, 4, 2.8, 2.2, C.navy, null)))),
+    circle(104, 18, 8, C.yellow, C.ink, 1.4)),
+  /** Someone waves goodbye and walks out of the door. */
+  'kmb.dra.2': all(ground, rect(82, 30, 30, 82, '#8a6a4c', 1, C.ink, 1.8), path('M82 30 L70 36 L70 112 L82 112 Z', '#b89070', C.ink, 1.6), rect(86, 34, 22, 78, '#2f2f38', 0, null),
+    grey(22, 0.86), limb('M30 52 L38 36', C.grey, 4.4),
+    moving('kmb-dra', '0%{transform:translate(-26px,0)}70%,100%{transform:translate(0,0)}', { dur: 2.6 },
+      walker(90, C.sky, 1, 'smile'), limb('M90 54 L82 38', C.sky, 4.4), circle(82, 36, 3.2, C.skin, C.ink, 1.2))),
+  /** Someone hurries off: speed lines and a puff of dust behind. */
+  'kmb.sticka.3': all(ground,
+    moving('kmb-sticka', '0%{transform:translate(-40px,0)}60%,100%{transform:translate(0,0)}', { dur: 1.8 },
+      walker(76, C.orange, 1, 'smile', true), line('M22 50 L50 50 M14 64 L48 64 M26 78 L52 78', C.grey, 2.4),
+      path('M40 110 C34 104 40 98 46 102 C48 96 58 98 56 106 C60 106 60 112 54 112 L42 112 Z', C.grey2, C.ink, 1.2))),
+  /** Two friends chatting: the speech bubbles come and go. */
+  'kmb.snacka': all(ground, fig(32, C.orange, 'laugh', 0.9, { hairStyle: 'long' }), fig(88, C.green, 'smile', 0.92),
+    waPulse('kmb-snacka-a', bubble(40, 18, 30, path('M30 16 q3 -3 6 0 q3 3 6 0 q3 -3 6 0', 'none', C.navy, 1.4))),
+    moving('kmb-snacka-b', '0%,100%{opacity:.25}50%{opacity:1}', { dur: 1.6 }, bubble(80, 24, 30, path('M70 22 q3 -3 6 0 q3 3 6 0 q3 -3 6 0', 'none', C.navy, 1.4), false))),
+  /** One friend shows another something on a phone: the phone comes forward and its screen shines. */
+  'kmb.kolla-in': all(ground, fig(30, C.green, 'smile', 0.92), fig(90, C.orange, 'shock', 0.9, { hairStyle: 'long' }),
+    limb('M42 52 L56 50', C.green, 4.4),
+    waIn('kmb-kolla', -10, 6, g('translate(62 46)', rect(-7, -12, 14, 24, C.dark, 3, C.ink, 1.4), rect(-5, -9, 10, 17, '#bfe3f5', 1, null), path('M0 -6 L1.6 -2 L5 -2 L2.2 0.6 L3.4 4.6 L0 2.2 L-3.4 4.6 L-2.2 0.6 L-5 -2 L-1.6 -2 Z', C.yellow, C.ink, 0.8)),
+      line('M72 36 L78 33 M72 46 L80 46 M72 56 L78 59', HL, 1.6))),
+  /** Slumped in an armchair in front of a pile of books and a gym bag: shakes the head, no energy. */
+  'kmb.palla': all(rect(8, 70, 46, 30, C.purple, 6, C.ink, 1.8), rect(4, 78, 12, 26, C.purple, 4, C.ink, 1.6), rect(46, 78, 12, 26, C.purple, 4, C.ink, 1.6),
+    sitter(30, 92, C.grey, 'sad', 1, { lean: -12 }),
+    ...[0, 1, 2, 3].map((i) => rect(78, 104 - i * 7, 26, 7, [C.red, C.green, C.denim, C.yellow][i]!, 1, C.ink, 1.2)),
+    ellipse(72, 30, 24, 16, C.white, C.ink, 1.5), circle(50, 50, 3, C.white, C.ink, 1.1), circle(42, 58, 2, C.white, C.ink, 1),
+    ...[0, 1, 2].map((i) => rect(62, 34 - i * 6, 20, 6, [C.red, C.green, C.denim][i]!, 1, C.ink, 1)),
+    waShake('kmb-palla', line('M58 16 L86 42 M86 16 L58 42', '#e8302c', 3)),
+    line('M8 112 L112 112', C.grey2, 2)),
+  /** Facing a pile of dirty dishes with an empty battery: no energy for it. */
+  'kmb.orka.2': all(ground, rect(62, 78, 52, 34, C.white, 2, C.ink, 1.6),
+    ...[0, 1, 2, 3].map((i) => ellipse(86 + (i % 2) * 4, 74 - i * 6, 16, 4, i % 2 ? '#e6e9ec' : C.white, C.ink, 1.3)), path('M78 52 L80 40 M96 54 L100 44', 'none', '#b5793f', 1.6),
+    fig(32, C.sky, 'frown', 0.92),
+    moving('kmb-orka', '0%,100%{opacity:1}50%{opacity:.2}', { dur: 1.4 }, rect(20, 4, 26, 12, C.white, 2, C.ink, 1.6), rect(46, 7, 3, 6, C.ink, 1, null), rect(22, 6, 4, 8, '#e8302c', 1, null))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
