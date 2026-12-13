@@ -157,6 +157,26 @@ export const KOMPISC: Record<string, string> = {
     rect(46, 22, 8, 12, C.white, 1, C.ink, 1), ellipse(66, 30, 7, 4, C.orange, C.ink, 1), rect(48, 46, 10, 10, '#f2d8a0', 1, C.ink, 1), rect(72, 64, 8, 14, BLUE, 1, C.ink, 1),
     waIn('kmc-kylskapshylla', -10, 0, g('translate(6 0)', rect(24, 76, 66, 4, HI, 1, C.ink, 1.4), rect(28, 70, 12, 6, GOLD, 1, C.ink, 0.8), circle(50, 72, 4, C.red, C.ink, 1), rect(60, 64, 8, 12, C.white, 1, C.ink, 1), ellipse(78, 73, 6, 3, '#f2c14e', C.ink, 1))),
     mini(108, 100, C.purple, 'smile', 0.6, true)),
+  // ── k35 Fika och lunchlåda ──
+  // micra: the lunch box turns round on the glass plate inside the microwave, the light is on and the steam rises.
+  'kmc.micra': all(rect(8, 28, 104, 70, C.silver, 6, C.ink, 2), rect(14, 34, 68, 58, '#fff1b8', 3, C.ink, 1.6), rect(86, 34, 20, 58, C.grey2, 2, C.ink, 1.4), rect(90, 40, 12, 7, C.dark, 1, C.ink, 1), T(96, 46, '4:00', 5.5, '#7cf07c'), ...[0, 1, 2, 3, 4, 5].map((i) => circle(92 + (i % 2) * 8, 56 + Math.floor(i / 2) * 7, 2, C.white, C.ink, 0.8)), circle(96, 84, 3, C.dark, null),
+    ellipse(48, 84, 26, 5, 'rgba(220,240,252,0.8)', C.ink, 1.2), moving('kmc-micra', '0%{transform:scaleX(1)}25%{transform:scaleX(.35)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.35)}100%{transform:scaleX(1)}', { dur: 2.4, spin: true }, rect(32, 66, 32, 16, C.white, 3, C.ink, 1.4), rect(33, 72, 13, 9, C.orange, 1, null), rect(48, 72, 15, 9, '#e8d6a0', 1, null)),
+    waPulse('kmc-micra-anga', line('M40 60 C37 54 43 50 40 44 M48 60 C45 54 51 50 48 44 M56 60 C53 54 59 50 56 44', C.grey, 1.6)), line('M14 104 L106 104', C.grey2, 2)),
+  // fikarum: the room for breaks at work – a round table with cups and buns, the coffee machine and the fridge, two people talking.
+  'kmc.fikarum.1': all(rect(4, 8, 112, 104, '#f4ece0', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.4), win(60, 28, 26, 22), rect(92, 30, 20, 56, C.white, 2, C.ink, 1.4), line('M92 52 L112 52', C.ink, 1.2), rect(108, 36, 2, 10, C.grey, 1, null), rect(108, 58, 2, 14, C.grey, 1, null),
+    rect(10, 56, 24, 30, C.tan, 1, C.ink, 1.4), rect(12, 40, 18, 16, C.dark, 2, C.ink, 1.2), rect(15, 48, 10, 8, 'rgba(220,240,252,0.8)', 1, C.ink, 0.8), rect(16, 52, 8, 4, '#6b3e1f', 0, null),
+    ellipse(62, 82, 26, 6, C.tan, C.ink, 1.6), line('M62 88 L62 108 M52 108 L72 108', C.brown, 3), mug(52, 74, C.white, true), mug(72, 74, RED, true), bun(62, 77, 0.6),
+    mini(38, 76, C.orange, 'smile', 0.85, true), mini(86, 76, C.navy, 'smile', 0.85)),
+  // fikapaus: the work stops – the laptop is closed, the clock says three, and the two colleagues sit with coffee and a cinnamon bun.
+  'kmc.fikapaus.1': all(ground, circle(96, 24, 15, C.white, C.ink, 1.8), line('M96 24 L96 13 M96 24 L105 24', C.ink, 2), circle(96, 24, 1.6, C.ink, null),
+    rect(6, 82, 108, 6, C.tan, 2, C.ink, 1.6), line('M14 88 L14 112 M106 88 L106 112', C.brown, 3), path('M14 82 L40 82 L38 78 L16 78 Z', C.dark, C.ink, 1.2), greyed(sheet(18, 60, 18, 18, 3)),
+    mini(42, 68, C.green, 'smile', 0.95, true), mini(84, 68, C.orange, 'smile', 0.95), mug(54, 74, C.white, true), mug(72, 74, C.sky, true), bun(63, 79, 0.7),
+    waBob('kmc-fikapaus', 2, path('M30 30 C34 24 40 24 42 30 M48 26 C52 20 58 20 60 26', 'none', C.grey, 1.4))),
+  // kaffekassa: a box with a slot next to the coffee pot – coins drop into it, one for each cup.
+  'kmc.kaffekassa.1': all(ground, rect(64, 60, 44, 52, C.tan, 2, C.ink, 1.8), rect(78, 58, 16, 4, C.ink, 1, null), rect(70, 74, 32, 22, C.white, 2, C.ink, 1.2), mug(86, 86, C.white, false),
+    waIn('kmc-kaffekassa', 0, -26, circle(86, 50, 5, C.gold, C.ink, 1.2), circle(86, 50, 2.6, 'none', '#b88a20', 1)),
+    rect(14, 66, 32, 46, C.dark, 3, C.ink, 1.6), rect(18, 52, 24, 16, C.dark, 2, C.ink, 1.4), path('M20 84 L40 84 L38 104 L22 104 Z', 'rgba(220,240,252,0.7)', C.ink, 1.2), rect(23, 92, 14, 11, '#6b3e1f', 0, null), mug(56, 104, RED, true),
+    ...[[106, 106], [112, 108], [72, 108]].map(([x, y]) => all(circle(x!, y!, 3.4, C.gold, C.ink, 0.9)))),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
