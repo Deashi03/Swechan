@@ -1,0 +1,147 @@
+{
+ "id": "m.lamna-tillbaka-en-vara",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Lämna tillbaka en vara",
+ "titleJa": "{商品|しょうひん}を{返|かえ}す",
+ "descriptionSv": "Lär dig handla mat i en butik och säga vad du vill när en vara är dålig och du lämnar tillbaka den.",
+ "descriptionJa": "スーパーで{買|か}い{物|もの}をし、{商品|しょうひん}が{悪|わる}くて{返|かえ}すときに、どうしてほしいかを{伝|つた}えられるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "handla",
+  "mat"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.nar-malaren-gjorde-fel"
+ ],
+ "related": [],
+ "recommendedOrder": 500.066,
+ "words": [
+  {
+   "senseId": "s.slå-till.1",
+   "active": true
+  },
+  {
+   "senseId": "s.passa-på.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ta-tillbaka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pengarna-tillbaka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.butikschef.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kontakta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.färskvara.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kylvara.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kundvagn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kassör.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Köttet som luktade illa",
+  "paragraphs": [
+   "Hiroshi handlar på lördag. Han tar en kundvagn och går först till kaffet. Det är på extrapris, så han slår till och tar fyra. – Man måste passa på, tänker han.",
+   "Sedan går han till färskvarorna och tar kött och fisk. Till sist tar han kylvarorna: mjölk, ost och smör. I kassan säger kassören hej och frågar hur han har det.",
+   "Hemma lägger Hiroshi kylvarorna i kylen direkt. Men när han öppnar köttet luktar det illa, fast datumet är bra.",
+   "Han åker tillbaka till butiken med köttet. Kassören tittar på det och ringer efter butikschefen.",
+   "– Det är klart att vi tar tillbaka det, säger butikschefen. Vill du ha nytt kött eller pengarna tillbaka? Hiroshi vill ha pengarna tillbaka. – Vi ska kontakta företaget som säljer köttet till oss, säger hon."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför tar Hiroshi fyra kaffe?",
+    "options": [
+     "Han dricker mycket kaffe.",
+     "Det är på extrapris.",
+     "Han ska ha fest.",
+     "Kassören säger det."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det är på extrapris, så han slår till och tar fyra.",
+    "explanationJa": "コーヒーが{特売|とくばい}{中|ちゅう}なので、すぐに{決|き}めて4つ{買|か}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Hiroshi tänker att man måste passa på. Vad menar han?",
+    "options": [
+     "Han ska vänta till nästa vecka.",
+     "Han ska fråga kassören.",
+     "Han ska lämna tillbaka kaffet.",
+     "Han ska köpa nu, när det är billigt."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man måste passa på, tänker han.",
+    "explanationJa": "{安|やす}いうちに、この{機会|きかい}に{買|か}っておこうと{思|おも}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Hiroshi lägger kylvarorna i kylen direkt.",
+    "correct": true,
+    "explanationSv": "Hemma lägger Hiroshi kylvarorna i kylen direkt.",
+    "explanationJa": "{家|いえ}に{着|つ}くと、すぐに{要冷蔵|ようれいぞう}{食品|しょくひん}を{冷蔵庫|れいぞうこ}に{入|い}れます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad väljer Hiroshi i butiken?",
+    "options": [
+     "Nytt kött",
+     "Pengarna tillbaka",
+     "Fisk i stället",
+     "Mer kaffe"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hiroshi vill ha pengarna tillbaka.",
+    "explanationJa": "ヒロシは{返金|へんきん}を{選|えら}びます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Butikschefen tycker att det var Hiroshis fel att köttet luktade illa.",
+    "correct": false,
+    "explanationSv": "Vi ska kontakta företaget som säljer köttet till oss, säger hon.",
+    "explanationJa": "{店長|てんちょう}はすぐに{肉|にく}を{引|ひ}き{取|と}り、{肉|にく}を{売|う}る{会社|かいしゃ}に{連絡|れんらく}すると{言|い}っているので、ヒロシのせいだとは{思|おも}っていません。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att handla mat och om vad man gör när en vara inte är bra.",
+  "discussionPoints": [
+   "Köper du mer av en vara när den är billig?",
+   "Har du lämnat tillbaka en vara i en butik? Vad hände?",
+   "Vill du hellre ha pengarna tillbaka eller en ny vara?",
+   "Hur är det att lämna tillbaka saker i Japan?"
+  ]
+ },
+ "standard": 2
+}
