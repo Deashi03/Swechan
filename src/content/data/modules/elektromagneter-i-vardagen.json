@@ -1,0 +1,147 @@
+{
+ "id": "m.elektromagneter-i-vardagen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Elektromagneter i vardagen",
+ "titleJa": "{身|み}の{回|まわ}りの{電磁石|でんじしゃく}",
+ "descriptionSv": "Lär dig förklara hur en magnet kan styras med ström, och hur samma idé finns i lås, kranar och laddning utan sladd.",
+ "descriptionJa": "{電流|でんりゅう}で{磁石|じしゃく}を{制御|せいぎょ}するしくみと、その{考|かんが}え{方|かた}が{鍵|かぎ}やクレーン、ワイヤレス{充電|じゅうでん}にどう{使|つか}われているかを{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A03-T01",
+ "tags": [
+  "el",
+  "fysik",
+  "teknik"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.spolar"
+ ],
+ "related": [],
+ "recommendedOrder": 3910.203,
+ "words": [
+  {
+   "senseId": "s.magnetfält.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elektromagnet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.relä.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klicka.2",
+   "active": true
+  },
+  {
+   "senseId": "s.magnetlås.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lyftmagnet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.metalldetektor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hörslinga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.trådlös-laddning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.induktion.2",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Magneter som går på ström",
+  "paragraphs": [
+   "När det går ström genom en tråd bildas ett magnetfält runt tråden. Om man lindar tråden i många varv runt en bit järn får man en elektromagnet. Den är bara magnetisk när strömmen är på. Därför kan man slå på och stänga av den, och det gör den användbar.",
+   "Många dörrar har ett magnetlås. En elektromagnet håller dörren stängd. När man håller sin tagg mot låset bryts strömmen en kort stund, och dörren går att öppna. En lyftmagnet fungerar på samma sätt, fast i jättestorlek: kranen lyfter gamla bilar så länge strömmen är på och släpper dem när strömmen bryts.",
+   "I ett relä styr en liten ström en större ström. Strömmen i en spole drar till sig en liten arm av metall, och då sluts kontakterna. Det är därför det klickar i en tvättmaskin när den börjar.",
+   "Det fungerar också åt andra hållet. Om magnetfältet runt en spole ändras, börjar det gå en ström i spolen. Det kallas induktion. Vid trådlös laddning finns det en spole både i plattan och i mobilen. En hörslinga i en kyrka eller på en teater skickar ljud till en liten spole i hörapparaten. Och en metalldetektor märker metall under marken med hjälp av ett magnetfält som ändras hela tiden."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "När är en elektromagnet magnetisk?",
+    "options": [
+     "Alltid",
+     "När strömmen är på",
+     "När den är kall",
+     "När den saknar järn"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den är bara magnetisk när strömmen är på.",
+    "explanationJa": "{電磁石|でんじしゃく}は、{電流|でんりゅう}が{流|なが}れているときだけ{磁石|じしゃく}になります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Lyftmagneten släpper bilarna när strömmen slås på.",
+    "correct": false,
+    "explanationSv": "En lyftmagnet fungerar på samma sätt, fast i jättestorlek: kranen lyfter gamla bilar så länge strömmen är på och släpper dem när strömmen bryts.",
+    "explanationJa": "リフティングマグネットは、{電気|でんき}が{切|き}れたときに{車|くるま}を{離|はな}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag hör hur reläet … när tvättmaskinen börjar.”",
+    "options": [
+     "klickar",
+     "glöder",
+     "flimrar",
+     "lindar"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det är därför det klickar i en tvättmaskin när den börjar.",
+    "explanationJa": "リレーの{接点|せってん}がつながるとき、カチッと{鳴|な}ります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Om strömmen till ett magnetlås bryts kan dörren öppnas.",
+    "correct": true,
+    "explanationSv": "När man håller sin tagg mot låset bryts strömmen en kort stund, och dörren går att öppna.",
+    "explanationJa": "{電磁|でんじ}ロックは{電気|でんき}の{力|ちから}で{閉|し}まっているので、{電気|でんき}が{切|き}れると{開|ひら}けられます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad har trådlös laddning och en hörslinga gemensamt?",
+    "options": [
+     "Båda behöver en lyftmagnet",
+     "Båda har ett magnetlås",
+     "Båda fungerar utan magnetfält",
+     "Båda använder induktion"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Vid trådlös laddning finns det en spole både i plattan och i mobilen.",
+    "explanationJa": "ワイヤレス{充電|じゅうでん}も{磁気|じき}ループも、{磁場|じば}の{変化|へんか}でコイルに{電流|でんりゅう}を{生|う}む{電磁誘導|でんじゆうどう}を{使|つか}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om magneter och teknik som ni använder varje dag.",
+  "discussionPoints": [
+   "Har din port eller ditt jobb ett magnetlås? Hur öppnar du det?",
+   "Använder du trådlös laddning? Vad tycker du om den?",
+   "Har du sett en hörslinga eller en skylt med ett öra? Var?",
+   "Skulle du vilja leta efter gamla saker med en metalldetektor? Var?"
+  ]
+ },
+ "standard": 2
+}
