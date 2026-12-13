@@ -1,0 +1,147 @@
+{
+ "id": "m.vad-ar-klockan",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Vad är klockan?",
+ "titleJa": "{今|いま}、{何時|なんじ}？",
+ "descriptionSv": "Lär dig fråga och säga vad klockan är på svenskt sätt, med kvart, halv och fem i och över.",
+ "descriptionJa": "スウェーデン{語|ご}の{言|い}い{方|かた}で、「15{分|ふん}」「{半|はん}」「5{分前|ふんまえ}・5{分過|ふんす}ぎ」などを{使|つか}って{時刻|じこく}を{聞|き}いたり{言|い}ったりできるようになります。",
+ "categoryId": "R01-A04-T01",
+ "tags": [
+  "tid",
+  "vardag"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.komma-igang-och-ta-paus"
+ ],
+ "related": [],
+ "recommendedOrder": 400.026,
+ "words": [
+  {
+   "senseId": "s.klockan-är.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klockslag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tidpunkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kvart-över.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kvart-i.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fem-över.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fem-i.1",
+   "active": true
+  },
+  {
+   "senseId": "s.halv-tre.1",
+   "active": true
+  },
+  {
+   "senseId": "s.midnatt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.midnattssol.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En lång dag i Kiruna",
+  "paragraphs": [
+   "Johan och hans dotter Elsa ska resa till Kiruna i juni. De vill se midnattssolen. Tåget från Stockholm går fem i sex på kvällen, så de måste vara där i tid.",
+   "– Vad är klockan? frågar Elsa på morgonen innan de åker. – Klockan är kvart över tio, säger Johan. Vi har gott om tid.",
+   "Men på eftermiddagen blir det bråttom. Johan tittar på klockan. – Nu är den kvart i fem! Vi måste gå. De kommer fram till tåget fem över halv sex och hinner precis.",
+   "Nästa dag kommer de fram till Kiruna. Där är det ljust hela tiden. Elsa vill äta lunch, men hon vet inte vilken tidpunkt det är. – Är det morgon eller kväll? skrattar hon. – Det är halv tre, säger Johan.",
+   "På kvällen går de ut. Vid midnatt står solen fortfarande på himlen. – Här betyder klockslag inte så mycket på sommaren, säger Johan. Elsa somnar först klockan två."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "När går tåget från Stockholm?",
+    "options": [
+     "Fem i sex",
+     "Fem över sex",
+     "Kvart i fem",
+     "Halv sex"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Tåget från Stockholm går fem i sex på kvällen, så de måste vara där i tid.",
+    "explanationJa": "{列車|れっしゃ}は{夕方|ゆうがた}の5{時|じ}55{分|ふん}に{出|で}ます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "På morgonen har Johan och Elsa bråttom.",
+    "correct": false,
+    "explanationSv": "– Klockan är kvart över tio, säger Johan. Vi har gott om tid.",
+    "explanationJa": "{朝|あさ}はまだ10{時|じ}15{分|ふん}で、{時間|じかん}は{十分|じゅうぶん}にあります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Johan säger ”halv tre”. Vilken tid är det?",
+    "options": [
+     "15.30",
+     "13.30",
+     "14.15",
+     "14.30"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Det är halv tre, säger Johan.",
+    "explanationJa": "「halv tre」は2{時半|じはん}、つまり14{時|じ}30{分|ぷん}です。「halv」のあとに{次|つぎ}の{時|じ}を{言|い}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför vet Elsa inte om det är morgon eller kväll?",
+    "options": [
+     "Hon har ingen klocka.",
+     "Hon har sovit länge.",
+     "Det är ljust hela tiden.",
+     "Det är mörkt ute."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där är det ljust hela tiden.",
+    "explanationJa": "キルナは{一日中|いちにちじゅう}{明|あか}るいので、{朝|あさ}か{夜|よる}かわからなくなります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Vid midnatt kan de se solen.",
+    "correct": true,
+    "explanationSv": "Vid midnatt står solen fortfarande på himlen.",
+    "explanationJa": "{夜|よる}の12{時|じ}でも、{太陽|たいよう}はまだ{空|そら}にあります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om tider och klockslag: när du gör saker under en vanlig dag, och om ljusa och mörka tider på året.",
+  "discussionPoints": [
+   "När går du upp och när lägger du dig en vanlig dag?",
+   "Säger man tider på samma sätt i Japan, till exempel ”halv tre”?",
+   "Skulle du vilja se midnattssolen? Varför?",
+   "Vilken tidpunkt på dagen tycker du bäst om?"
+  ]
+ },
+ "standard": 2
+}
