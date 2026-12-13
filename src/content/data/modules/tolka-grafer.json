@@ -1,15 +1,15 @@
 {
  "id": "m.tolka-grafer",
  "contentVersion": 11,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "titleSv": "Tolka grafer",
  "titleJa": "グラフを{読|よ}み{取|と}る",
- "descriptionSv": "Lär dig läsa en graf som visar hur något förändras över tid, hitta det högsta och det lägsta värdet och dra slutsatser av kurvans form.",
- "descriptionJa": "{時間|じかん}による{変化|へんか}を{表|あらわ}すグラフの{読|よ}み{方|かた}、{最大値|さいだいち}と{最小値|さいしょうち}の{見|み}つけ{方|かた}、{曲線|きょくせん}の{形|かたち}から{結論|けつろん}を{出|だ}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig läsa en graf över tid, hitta högsta och lägsta värde och beskriva hur något har utvecklats.",
+ "descriptionJa": "{時間|じかん}の{変化|へんか}を{表|あらわ}すグラフを{読|よ}み、{最大値|さいだいち}と{最小値|さいしょうち}を{見|み}つけ、{物事|ものごと}がどのように{変|か}わってきたかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
-  "funktioner"
+  "grafer"
  ],
  "level": "B1",
  "prerequisites": [
@@ -60,95 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "Yukis feberkurva",
+  "titleSv": "Att läsa en graf",
   "paragraphs": [
-   "Yuki, sex år, blir sjuk på en måndag. Hennes pappa Kenta mäter hennes feber morgon och kväll och skriver upp varje mätvärde. På onsdagen ringer han vården. Sköterskan ber honom rita en feberkurva.",
-   "Kenta ritar en tidsaxel med dagarna och en axel med grader. Sedan prickar han in punkterna och drar en kurva mellan dem. Nu kan han se hela förloppet på en gång.",
-   "Han försöker tolka grafen. På måndagen ökar febern snabbt. Det högsta värdet är 39,5 grader på tisdagskvällen. Sedan minskar febern, och på torsdagen börjar kurvan plana ut. Det lägsta värdet, 36,8 grader, har hon på fredagen.",
-   "På torsdagskvällen går febern upp lite igen, men bara tillfälligt. Trenden över tid är tydlig: febern går ner. Sköterskan säger att man kan dra slutsatser av kurvan: Yuki håller på att bli frisk.",
-   "Kenta tycker om grafer. Han berättar för sköterskan att han också har sparat Yukis tillväxtkurva från BVC. – Där ser man att hon har vuxit fint, säger han. – Ja, svarar sköterskan, en bra graf säger mer än många ord."
+   "En graf kan visa hur något ändras över tid. Då står tiden på tidsaxeln, som oftast är x-axeln. Man läser grafen från vänster till höger, som en berättelse: vad hände först, och vad hände sedan?",
+   "När Karin var sjuk, mätte hon temperaturen morgon och kväll i fyra dagar. Hon förde in varje mätvärde i en tabell och ritade sedan en feberkurva. Det lägsta värdet var 37,0 grader den första morgonen. Det högsta värdet var 39,2 grader den andra kvällen. Sedan gick febern ner, och de sista dagarna började kurvan plana ut på ungefär 37 grader.",
+   "Grafen visar alltså sjukdomens förlopp. Man ser snabbt när febern var som högst och när den började gå ner. I en tabell är det svårare att se.",
+   "En graf kan också visa hur ett pris ändras. En taxameter räknar ut vad en resa kostar. Den visar först en startavgift, och sedan ökar priset för varje kilometer. Grafen för priset är därför stigande. Om bilen står still i en kö, ökar priset ofta ändå lite, eftersom även tiden kostar pengar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem ber Kenta att rita en feberkurva?",
+    "promptSv": "Vilken axel är oftast tidsaxeln?",
     "options": [
-     "Sköterskan",
-     "Yukis lärare",
-     "Hans fru",
-     "En granne"
+     "y-axeln",
+     "Båda axlarna",
+     "Ingen av axlarna",
+     "x-axeln"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sköterskan ber honom rita en feberkurva.",
-    "explanationJa": "{看護師|かんごし}が{頼|たの}みました。"
+    "correctIndex": 3,
+    "explanationSv": "Då står tiden på tidsaxeln, som oftast är x-axeln.",
+    "explanationJa": "{時間軸|じかんじく}はたいていx{軸|じく}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När har Yuki sitt högsta värde?",
+    "promptSv": "Vilket var det högsta värdet i Karins feberkurva?",
     "options": [
-     "På måndagsmorgonen",
-     "På tisdagskvällen",
-     "På torsdagen",
-     "På fredagen"
+     "37,0 grader",
+     "37 grader",
+     "38 grader",
+     "39,2 grader"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det högsta värdet är 39,5 grader på tisdagskvällen.",
-    "explanationJa": "{火曜日|かようび}の{夜|よる}です。"
+    "correctIndex": 3,
+    "explanationSv": "Det högsta värdet var 39,2 grader den andra kvällen.",
+    "explanationJa": "{最大値|さいだいち}は2{日目|にちめ}の{夜|よる}の39,2{度|ど}でした。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att kurvan börjar plana ut på torsdagen?",
+    "promptSv": "Vilket ord passar? ”Efter några dagar började kurvan … på 37 grader.”",
     "options": [
-     "Febern ökar snabbt",
-     "Febern ändras inte längre så mycket",
-     "Kenta slutar mäta",
-     "Kurvan försvinner"
+     "föra in",
+     "pricka in",
+     "plana ut",
+     "skriva om"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… på torsdagen börjar kurvan plana ut.",
-    "explanationJa": "{熱|ねつ}があまり{変|か}わらなくなるという{意味|いみ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Sedan gick febern ner, och de sista dagarna började kurvan plana ut på ungefär 37 grader.",
+    "explanationJa": "{線|せん}がほとんど{水平|すいへい}になることを「plana ut」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Febern på torsdagskvällen är början på en ny, lång ökning.",
+    "focus": "inference",
+    "statementSv": "Det är lättare att se när febern var som högst i en tabell än i en graf.",
     "correct": false,
-    "explanationSv": "På torsdagskvällen går febern upp lite igen, men bara tillfälligt.",
-    "explanationJa": "{一時的|いちじてき}に{上|あ}がっただけです。"
+    "explanationSv": "I en tabell är det svårare att se.",
+    "explanationJa": "グラフのほうが、{熱|ねつ}がいつ{最|もっと}も{高|たか}かったかがすぐにわかります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Grafen visar att Yuki blir friskare under veckan.",
-    "correct": true,
-    "explanationSv": "Trenden över tid är tydlig: febern går ner.",
-    "explanationJa": "{全体|ぜんたい}として{熱|ねつ}は{下|さ}がっています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Barnavårdscentralen (BVC) följer barns längd och vikt med tillväxtkurvor.",
-    "source": "Rikshandboken i barnhälsovård (Region Stockholm/1177 för vårdpersonal)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför ökar priset på taxametern även när bilen står still?",
+    "options": [
+     "Eftersom startavgiften ökar",
+     "Eftersom bilen kör fort",
+     "Eftersom även tiden kostar pengar",
+     "Eftersom kurvan planar ut"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om bilen står still i en kö, ökar priset ofta ändå lite, eftersom även tiden kostar pengar.",
+    "explanationJa": "{時間|じかん}にもお{金|かね}がかかるので、{止|と}まっていても{料金|りょうきん}が{少|すこ}し{上|あ}がります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om grafer i vardagen och om hur man läser dem.",
+  "scenarioSv": "Ni pratar om grafer som ni har sett i vardagen, i vården och i nyheterna.",
   "discussionPoints": [
-   "Vilka grafer har du sett den senaste veckan, till exempel i en app, i tidningen eller hos läkaren?",
-   "Hur brukar du tolka en graf: tittar du först på axlarna eller på kurvan?",
-   "Kan du ge ett exempel på något som ökar snabbt och sedan planar ut?",
-   "Har du någon gång dragit fel slutsats av en graf?"
+   "Har du någon gång ritat eller läst en feberkurva? När?",
+   "Vilka grafer över tid ser du i nyheterna, till exempel om priser eller väder?",
+   "Vad tycker du är lättast att läsa, en tabell eller en graf? Varför?",
+   "Vilka saker i ditt liv har ändrats mycket över tid och sedan planat ut?"
   ]
  },
  "standard": 2
