@@ -1,18 +1,20 @@
 {
  "id": "m.varme-och-kyla",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Värme och kyla",
  "titleJa": "{暑|あつ}さと{寒|さむ}さ",
- "descriptionSv": "Lär dig att prata om temperatur och om hur värme och kyla känns, från kvav sommarhetta till råkalla och isande vinterdagar, och om skillnaden mellan norra och södra Sverige.",
- "descriptionJa": "{蒸|む}し{暑|あつ}い{夏|なつ}から、じめじめと{冷|つめ}たい{日|ひ}や{凍|こご}えるような{冬|ふゆ}の{日|ひ}まで、{気温|きおん}と{暑|あつ}さ・{寒|さむ}さの{感|かん}じ{方|かた}を{表|あらわ}す{言葉|ことば}と、スウェーデンの{北|きた}と{南|みなみ}の{違|ちが}いを{学|まな}びます。",
+ "descriptionSv": "Lär dig att prata om temperatur och om hur värme och kyla känns, från kvav sommarhetta till råkalla vinterdagar, och om skillnaden mellan norra och södra Sverige.",
+ "descriptionJa": "{蒸|む}し{暑|あつ}い{夏|なつ}から、じめじめと{冷|つめ}たい{冬|ふゆ}の{日|ひ}まで、{気温|きおん}と{暑|あつ}さ・{寒|さむ}さの{感|かん}じ{方|かた}を{表|あらわ}す{言葉|ことば}と、スウェーデンの{北|きた}と{南|みなみ}の{違|ちが}いを{学|まな}びます。",
  "categoryId": "R05-A02-T01",
  "tags": [
   "natur",
   "väder"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.beskriva-dagens-vader"
+ ],
  "related": [],
  "recommendedOrder": 2599.269,
  "words": [
@@ -63,7 +65,6 @@
    "Lena bor i Kiruna, men hennes syster Maja bor i Malmö. De ringer varandra varje söndag och pratar om vädret. Sverige är ett långt land, så temperaturen kan vara väldigt olika i norr och i söder.",
    "I juli var det stekhett i Malmö. Termometern visade trettiotvå plusgrader. – Jag svettas hela tiden, sa Maja. Det är så kvavt att jag inte kan sova. Hon väntade på kvällens svalka. I Kiruna var det tjugo grader och skönt.",
    "I januari var det tvärtom. I Malmö var det mild vinter med fyra plusgrader, men det var råkallt och blåsigt. I Kiruna kom en köldknäpp med trettio minusgrader. – Det är hundkallt, sa Lena. Jag fryser så fort jag går ut, och vinden är isande.",
-   "Lena berättade att den lägsta temperaturen i Sverige är 52,6 minusgrader. Den mätte man i Lappland 1966. Den högsta är 38 grader, i Målilla i Småland 1947.",
    "– Jag tycker ändå att kyla är bättre än hetta, sa Lena. Man kan alltid ta på sig mer kläder. – Inte jag, svarade Maja. Jag älskar värme, bara det inte är för kvavt. Men en kylig vind tycker jag inte alls om!"
   ],
   "questions": [
@@ -80,22 +81,22 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Termometern visade trettiotvå plusgrader.",
-    "explanationJa": "32{度|ど}でした。"
+    "explanationJa": "{温度計|おんどけい}は32{度|ど}を{示|しめ}していました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kunde Maja inte sova?",
     "options": [
      "Det var för kallt",
      "Det blåste för mycket",
      "Det var så kvavt",
-     "Grannarna var högljudda"
+     "Hon väntade på Lena"
     ],
     "correctIndex": 2,
     "explanationSv": "Det är så kvavt att jag inte kan sova.",
-    "explanationJa": "{蒸|む}し{暑|あつ}かったからです。"
+    "explanationJa": "{蒸|む}し{暑|あつ}くて、{眠|ねむ}れなかったからです。"
    },
    {
     "kind": "choice",
@@ -110,16 +111,16 @@
     ],
     "correctIndex": 1,
     "explanationSv": "I Kiruna kom en köldknäpp med trettio minusgrader.",
-    "explanationJa": "{急|きゅう}にとても{寒|さむ}くなる{短|みじか}い{期間|きかん}です。"
+    "explanationJa": "「köldknäpp」は{急|きゅう}にとても{寒|さむ}くなる{短|みじか}い{期間|きかん}です。キルナではマイナス30{度|ど}になりました。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Den lägsta temperaturen i Sverige mätte man i Småland.",
+    "statementSv": "I januari var det minusgrader i Malmö.",
     "correct": false,
-    "explanationSv": "Den mätte man i Lappland 1966. Den högsta är 38 grader, i Målilla i Småland 1947.",
-    "explanationJa": "{最低気温|さいていきおん}はラップランドで、スモーランドは{最高気温|さいこうきおん}です。"
+    "explanationSv": "I Malmö var det mild vinter med fyra plusgrader, men det var råkallt och blåsigt.",
+    "explanationJa": "マルメはプラス4{度|ど}の{暖|あたた}かい{冬|ふゆ}でしたが、じめじめと{冷|つめ}たく、{風|かぜ}が{強|つよ}かったです。"
    },
    {
     "kind": "truefalse",
@@ -129,20 +130,6 @@
     "correct": true,
     "explanationSv": "– Jag tycker ändå att kyla är bättre än hetta, sa Lena.",
     "explanationJa": "レーナは{暑|あつ}さより{寒|さむ}さのほうがいいと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges lägsta uppmätta temperatur är −52,6 °C, i Vuoggatjålme i Lappland den 2 februari 1966. Den högsta är 38 °C, i Målilla i Småland den 29 juni 1947 och i Ultuna utanför Uppsala den 9 juli 1933.",
-    "source": "SMHI, ”Svenska temperaturrekord”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sverige är ett långt land. I januari är medeltemperaturen 1–2 plusgrader på många håll vid Götalands kuster men omkring −15 °C i de kallaste dalgångarna i inre Lappland (normalperioden 1991–2020).",
-    "source": "SMHI, ”Sveriges klimat”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },
