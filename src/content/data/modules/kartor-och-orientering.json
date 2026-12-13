@@ -1,19 +1,20 @@
 {
  "id": "m.kartor-och-orientering",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Kartor och orientering",
- "titleJa": "{地図|ちず}と{方角|ほうがく}",
- "descriptionSv": "Lär dig läsa en karta, använda väderstreck och landmärken och hitta rätt med hjälp av en kartapp i mobilen.",
- "descriptionJa": "{地図|ちず}を{読|よ}み、{方角|ほうがく}や{目印|めじるし}を{使|つか}い、{携帯|けいたい}の{地図|ちず}アプリで{目的地|もくてきち}を{見|み}つけられるようになります。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hitta rätt i en ny stad",
+ "titleJa": "{知|し}らない{町|まち}で{道|みち}を{見|み}つける",
+ "descriptionSv": "Lär dig följa en vägbeskrivning, säga var något ligger på kartan och planera hur du kommer hem sent på kvällen.",
+ "descriptionJa": "{道順|みちじゅん}の{説明|せつめい}に{従|したが}い、{地図|ちず}で{場所|ばしょ}がどこにあるかを{言|い}い、{夜遅|よるおそ}くに{帰|かえ}る{方法|ほうほう}を{考|かんが}えられるようになります。",
  "categoryId": "R01-A06-T02",
  "tags": [
   "resor",
-  "vägbeskrivning",
-  "karta"
+  "kollektivtrafik"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.ga-sakert-till-skolan"
+ ],
  "related": [],
  "recommendedOrder": 600.069,
  "words": [
@@ -59,88 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vilse i Kyoto?",
+  "titleSv": "Ett besök i Malmö",
   "paragraphs": [
-   "Erik är i Kyoto för första gången. Det är svårt att orientera sig, för han kan inte läsa skyltarna.",
-   "Vid stationen finns en stor karta. En röd prick visar: ”Du är här.” Han tittar i teckenförklaringen för att se vad symbolerna betyder.",
-   "Hans hotell ligger i norra delen av staden, norr om en stor park. Templet han vill se ligger i östra Kyoto, söder om en flod.",
-   "Erik öppnar kartappen i mobilen och zoomar in. Där får han en vägbeskrivning.",
-   "Han lär sig att använda landmärken: ett högt torn i södra delen och berg i västra delen. Då vet han alltid väderstrecken, även utan kompass.",
-   "På kvällen hittar Erik tillbaka till hotellet helt själv."
+   "Takeshi ska hälsa på sin vän Nils i Malmö. Nils bor i södra delen av stan. Han skickar en vägbeskrivning: ”Ta buss 5 från centrum och gå av vid parken.”",
+   "Takeshi kommer fram till en hållplats. På en stor karta står det ”Du är här”. Han ser att parken ligger söder om hållplatsen. Han öppnar också kartappen i mobilen.",
+   "På kvällen går de till en fest i norra Malmö. Festen är hos en kompis till Nils. Hon bor norr om centrum, nära havet.",
+   "Klockan är mycket när de ska åka hem. – Sista bussen har redan gått, säger Nils. Men det är lördag, och då går det nattbussar.",
+   "De tittar i appen. På helgen är det helgtrafik, och nattbussen går en gång i timmen. De får vänta i fyrtio minuter, men till sist kommer de hem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är det svårt för Erik att orientera sig?",
+    "focus": "detail",
+    "promptSv": "Var bor Nils?",
     "options": [
-     "Det är mörkt",
-     "Han har ingen mobil",
-     "Han kan inte läsa skyltarna",
-     "Kartan är fel"
+     "I södra delen av Malmö",
+     "I norra Malmö",
+     "Mitt i centrum",
+     "Nära havet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… för han kan inte läsa skyltarna.",
-    "explanationJa": "{看板|かんばん}が{読|よ}めないからです。"
+    "correctIndex": 0,
+    "explanationSv": "Nils bor i södra delen av stan.",
+    "explanationJa": "ニルスはマルメの{南部|なんぶ}に{住|す}んでいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var ligger hotellet?",
+    "focus": "usage",
+    "promptSv": "Vad visar ”Du är här” på kartan?",
     "options": [
-     "I södra delen",
-     "I östra Kyoto",
-     "I norra delen, norr om en park",
-     "Vid stationen"
+     "Var bussen går",
+     "Var Nils bor",
+     "Var man står just nu",
+     "Var festen är"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hans hotell ligger i norra delen av staden, norr om en stor park.",
-    "explanationJa": "{北部|ほくぶ}の{公園|こうえん}の{北|きた}です。"
+    "explanationSv": "På en stor karta står det ”Du är här”.",
+    "explanationJa": "「Du är här（{現在地|げんざいち}）」は、{地図|ちず}の{上|うえ}で{今|いま}{自分|じぶん}がいる{場所|ばしょ}を{示|しめ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik får en vägbeskrivning i kartappen.",
-    "correct": true,
-    "explanationSv": "Där får han en vägbeskrivning.",
-    "explanationJa": "もらえます。"
+    "statementSv": "Festen är söder om centrum.",
+    "correct": false,
+    "explanationSv": "Hon bor norr om centrum, nära havet.",
+    "explanationJa": "パーティーは{中心部|ちゅうしんぶ}の{北|きた}、{海|うみ}の{近|ちか}くです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad finns i västra delen av staden?",
+    "promptSv": "Varför kan de inte ta en vanlig buss hem?",
     "options": [
-     "Ett högt torn",
-     "Ett tempel",
-     "En flod",
-     "Berg"
+     "Det regnar.",
+     "Sista bussen har redan gått.",
+     "Bussen är full.",
+     "De har inga pengar."
     ],
-    "correctIndex": 3,
-    "explanationSv": "… berg i västra delen.",
-    "explanationJa": "{山|やま}があります。"
+    "correctIndex": 1,
+    "explanationSv": "Sista bussen har redan gått, säger Nils.",
+    "explanationJa": "{終|しゅう}バスがもう{出|で}てしまったからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik behövde hjälp för att hitta hem på kvällen.",
-    "correct": false,
-    "explanationSv": "På kvällen hittar Erik tillbaka till hotellet helt själv.",
-    "explanationJa": "{一人|ひとり}で{帰|かえ}れました。"
+    "statementSv": "Nils menar att det inte går nattbussar alla dagar.",
+    "correct": true,
+    "explanationSv": "Men det är lördag, och då går det nattbussar.",
+    "explanationJa": "「{土曜日|どようび}だから{深夜|しんや}バスがある」と{言|い}っているので、{毎日|まいにち}{走|はし}っているわけではないと{考|かんが}えられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kartor och om hur ni hittar i en ny stad.",
+  "scenarioSv": "Ni pratar om att hitta rätt i en stad som man inte känner och om att åka hem sent på kvällen.",
   "discussionPoints": [
-   "Använder du kartappen eller en vanlig karta?",
-   "Vilket landmärke finns där du bor?",
-   "Kan du alltid säga var norr är?",
-   "Har du gått vilse i en ny stad?"
+   "Använder du kartappen eller frågar du någon om vägen?",
+   "Har du gått vilse i en ny stad? Vad hände?",
+   "Hur kommer man hem sent på natten där du bor?",
+   "Ge en vägbeskrivning från ditt hem till en affär."
   ]
  },
  "standard": 2
