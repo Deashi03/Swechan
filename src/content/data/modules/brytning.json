@@ -2,17 +2,20 @@
  "id": "m.brytning",
  "contentVersion": 15,
  "updatedAt": "2026-12-13",
- "titleSv": "Brytning",
- "titleJa": "{屈折|くっせつ}",
- "descriptionSv": "Lär dig varför ljus bryts när det går från ett ämne till ett annat, hur infallsvinkel och brytningsvinkel hänger ihop, och hur brytning och totalreflektion förklarar knäckta sugrör, optisk fiber och luftspeglingar.",
- "descriptionJa": "{光|ひかり}がある{物質|ぶっしつ}から{別|べつ}の{物質|ぶっしつ}に{進|すす}むときになぜ{屈折|くっせつ}するのか、{入射角|にゅうしゃかく}と{屈折角|くっせつかく}がどう{関係|かんけい}するのか、そして{屈折|くっせつ}と{全反射|ぜんはんしゃ}で、{折|お}れて{見|み}えるストロー、{光|ひかり}ファイバー、{蜃気楼|しんきろう}がどう{説明|せつめい}できるかを{学|まな}びます。",
+ "titleSv": "Ljus som bryts",
+ "titleJa": "{屈折|くっせつ}する{光|ひかり}",
+ "descriptionSv": "Lär dig förklara varför ljuset byter riktning när det går från luft till vatten och hur det påverkar det vi ser i vardagen.",
+ "descriptionJa": "{光|ひかり}が{空気|くうき}から{水|みず}に{入|はい}るとなぜ{方向|ほうこう}を{変|か}えるのか、そしてそれがふだん{見|み}えるものにどう{影響|えいきょう}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T03",
  "tags": [
+  "natur",
   "fysik",
-  "optik"
+  "ljus"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.blankt-matt-och-genomskinligt"
+ ],
  "related": [],
  "recommendedOrder": 3310.5116,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Sugröret som såg trasigt ut",
+  "titleSv": "När ljuset byter riktning",
   "paragraphs": [
-   "Kenji och hans dotter Yuki sitter i köket. Yuki dricker saft med ett sugrör. – Titta, pappa, sugröret är trasigt! säger hon. Men sugröret är helt. Det ser bara knäckt ut i glaset. Det beror på brytning.",
-   "Kenji förklarar att ljuset inte går lika snabbt i vatten som i luft. Ljushastigheten är högst i vakuum, nästan 300 000 kilometer i sekunden. När ljuset kommer till gränsytan mellan vatten och luft byter det riktning. Ju större vinkel ljuset kommer in med, desto större blir brytningsvinkeln. Bara om ljuset kommer lodrätt mot ytan går det rakt igenom.",
-   "I vardagsrummet har familjen ett akvarium. Yuki vill ta på en fisk genom glaset, men fisken är inte där hon tror. Bilden av fisken är lite förvrängd. Vattnet ser också grundare ut än det är. – Akvariet är djupare än man tror, säger Kenji.",
-   "I somras var de vid en sjö. Solen glittrade på vattnet. Yuki dök ner och tittade upp mot ytan. Långt bort såg ytan ut som en spegel. Det var totalreflektion: ljuset kom för snett mot ytan och kastades tillbaka ner i vattnet.",
-   "Totalreflektion används också i en optisk fiber. Ljuset studsar fram inne i den tunna tråden, och så kommer internet hem till familjen. På väg hem från sjön såg Yuki vatten på den varma vägen långt fram. – Det är en luftspegling, sa Kenji. Där finns inget vatten."
+   "Ljus går rakt fram genom luften. Om det träffar ett ogenomskinligt ämne, som trä, kommer det inte igenom alls. Men när ljuset går in i ett genomskinligt ämne, som vatten eller glas, kan det byta riktning vid gränsytan. Det kallas brytning.",
+   "Brytningen beror på att ljushastigheten är olika i olika ämnen. I vatten och glas går ljuset långsammare än i luft. Man mäter infallsvinkeln och brytningsvinkeln mot en linje som står vinkelrätt mot ytan. När ljuset går från luft till vatten blir brytningsvinkeln mindre än infallsvinkeln.",
+   "Brytning ser man ofta i vardagen. Ett sugrör i ett glas vatten ser ut att vara knäckt precis vid ytan. Fiskarna i ett akvarium ser ut att vara på ett annat ställe än där de faktiskt är.",
+   "Brytningen gör också att vatten ser grundare ut än det är. En sjö som ser grund ut kan alltså vara ganska djup. Därför ska man vara försiktig innan man hoppar i.",
+   "Även luften bryter ljuset lite. Vid solnedgången kan vi därför se solen en kort stund efter att den egentligen redan har gått ner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför ser sugröret knäckt ut?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när ljuset byter riktning vid gränsytan mellan två ämnen?",
     "options": [
-     "För att det är trasigt",
-     "På grund av brytning",
-     "För att glaset är smutsigt",
-     "För att Yuki har bitit i det"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det ser bara knäckt ut i glaset. Det beror på brytning.",
-    "explanationJa": "{屈折|くっせつ}のためです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var är ljushastigheten högst?",
-    "options": [
-     "I vatten",
-     "I glas",
-     "I saft",
-     "I vakuum"
+     "Reflektion",
+     "Ljushastighet",
+     "Solnedgång",
+     "Brytning"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ljushastigheten är högst i vakuum …",
-    "explanationJa": "{真空|しんくう}の{中|なか}です。"
+    "explanationSv": "Men när ljuset går in i ett genomskinligt ämne, som vatten eller glas, kan det byta riktning vid gränsytan. Det kallas brytning.",
+    "explanationJa": "{境界面|きょうかいめん}で{光|ひかり}の{方向|ほうこう}が{変|か}わることを「brytning（{屈折|くっせつ}）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ljuset går snabbare i vatten än i luft.",
+    "correct": false,
+    "explanationSv": "I vatten och glas går ljuset långsammare än i luft.",
+    "explanationJa": "{水|みず}やガラスの{中|なか}では、{光|ひかり}は{空気中|くうきちゅう}より{遅|おそ}くなります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "När går ljuset rakt igenom gränsytan?",
+    "promptSv": "Hur ser ett sugrör i ett glas vatten ut?",
     "options": [
-     "När det kommer mycket snett",
-     "När vattnet är varmt",
-     "När det kommer lodrätt mot ytan",
-     "När det är mörkt"
+     "Längre än vanligt",
+     "Knäckt vid ytan",
+     "Mycket kortare",
+     "Ogenomskinligt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Bara om ljuset kommer lodrätt mot ytan går det rakt igenom.",
-    "explanationJa": "{面|めん}に{垂直|すいちょく}に{入|はい}るときだけです。"
+    "correctIndex": 1,
+    "explanationSv": "Ett sugrör i ett glas vatten ser ut att vara knäckt precis vid ytan.",
+    "explanationJa": "{水|みず}の{入|はい}ったコップの{中|なか}のストローは、{水面|すいめん}のところで{折|お}れて{見|み}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Vattnet i akvariet är grundare än det ser ut.",
-    "correct": false,
-    "explanationSv": "Vattnet ser också grundare ut än det är. – Akvariet är djupare än man tror …",
-    "explanationJa": "{実際|じっさい}は{見|み}た{目|め}より{深|ふか}いです。"
+    "promptSv": "Varför ska man vara försiktig innan man hoppar i en sjö?",
+    "options": [
+     "Den kan vara djupare än den ser ut",
+     "Ljuset kan blända",
+     "Vattnet är ogenomskinligt",
+     "Fiskarna syns inte"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En sjö som ser grund ut kan alltså vara ganska djup.",
+    "explanationJa": "{屈折|くっせつ}のせいで{水|みず}は{実際|じっさい}より{浅|あさ}く{見|み}えるので、{思|おも}ったより{深|ふか}いことがあるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "I en optisk fiber studsar ljuset fram inne i tråden.",
+    "focus": "inference",
+    "statementSv": "Vid solnedgången kan vi se solen fast den redan har gått ner.",
     "correct": true,
-    "explanationSv": "Ljuset studsar fram inne i den tunna tråden …",
-    "explanationJa": "{光|ひかり}は{細|ほそ}い{糸|いと}の{中|なか}をはね{返|かえ}りながら{進|すす}みます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ljushastigheten i vakuum är exakt 299 792 458 m/s (nästan 300 000 km/s); i vatten och glas är den lägre, och därför bryts ljuset vid gränsytan.",
-    "source": "BIPM, SI-broschyren (definitionen av metern)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ljus som går från luft till vatten bryts mot normalen (brytningsvinkeln blir mindre än infallsvinkeln); ljus som kommer lodrätt mot ytan går rakt igenom.",
-    "source": "Nationalencyklopedin, uppslaget ”brytning”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Totalreflektion kan ske när ljus går från vatten eller glas mot luft och träffar ytan snettare än gränsvinkeln; den används i optiska fibrer.",
-    "source": "Nationalencyklopedin, uppslaget ”totalreflexion”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Vid solnedgången kan vi därför se solen en kort stund efter att den egentligen redan har gått ner.",
+    "explanationJa": "{空気|くうき}が{光|ひかり}を{少|すこ}し{屈折|くっせつ}させるので、{沈|しず}んだあともしばらく{太陽|たいよう}が{見|み}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om brytning och om saker som ser konstiga ut i vatten och i luften.",
+  "scenarioSv": "Ni pratar om ljus och vatten i vardagen.",
   "discussionPoints": [
-   "Har du sett ett sugrör eller en sked som ser knäckt ut i ett glas?",
-   "Har du någon gång trott att vatten var grundare än det var?",
-   "Har du sett en luftspegling på en varm väg?",
-   "Har du fiber hemma, och vet du hur det fungerar?"
+   "Har du sett att något i vatten ser ut att vara på fel ställe? När?",
+   "Har du ett akvarium, eller har du haft det?",
+   "Var har du sett den vackraste solnedgången?",
+   "Hur vet man om en sjö är djup eller grund innan man badar?"
   ]
  },
  "standard": 2
