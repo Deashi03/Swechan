@@ -1,0 +1,153 @@
+{
+ "id": "m.smaka-beskriva-och-ge-betyg",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Smaka, beskriva och ge betyg",
+ "titleJa": "{味|あじ}わい、{説明|せつめい}し、{評価|ひょうか}する",
+ "descriptionSv": "Lär dig beskriva hur mat smakar, säga vad en smak påminner om och skriva en kort recension med betyg.",
+ "descriptionJa": "{料理|りょうり}の{味|あじ}を{説明|せつめい}し、その{味|あじ}が{何|なに}に{似|に}ているかを{言|い}い、{評価|ひょうか}をつけた{短|みじか}いレビューを{書|か}けるようになります。",
+ "categoryId": "R01-A02-T04",
+ "tags": [
+  "mat",
+  "smak"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.faglar-pa-garden-och-tallriken"
+ ],
+ "related": [],
+ "recommendedOrder": 5.059,
+ "words": [
+  {
+   "senseId": "s.nypa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vinäger.1",
+   "active": true
+  },
+  {
+   "senseId": "s.senap.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kombinera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.påminna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gelé.1",
+   "active": true
+  },
+  {
+   "senseId": "s.recension.1",
+   "active": true
+  },
+  {
+   "senseId": "s.betyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.beskriva.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kombination.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Yuki läser en recension",
+  "paragraphs": [
+   "Yuki läser en recension av en ny restaurang i tidningen. Där får restaurangen betyget fem av fem. ”Kocken kombinerar svenska och japanska smaker”, står det.",
+   "På fredag går Yuki dit med sin vän Johan. Först får de fisk med en sås av senap och lite vinäger. – Det är en bra kombination, säger Johan. Det är starkt och surt på samma gång.",
+   "Sedan kommer en gryta. Yuki försöker beskriva smaken. – Den påminner om en gryta som min mormor lagade i Japan, säger hon. Kocken har bara en nypa salt i den, men den smakar mycket.",
+   "Till efterrätt får de en grön gelé med te. Johan tycker inte om den. – Den skakar ju! säger han och skrattar. Men Yuki tycker att den är god.",
+   "Hemma skriver Yuki en egen recension på internet. Hon ger maten betyget fyra av fem. ”Bra smaker, men gelén är inte för alla”, skriver hon."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilket betyg får restaurangen i tidningen?",
+    "options": [
+     "Fyra av fem",
+     "Fem av fem",
+     "Tre av fem",
+     "Två av fem"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Där får restaurangen betyget fem av fem.",
+    "explanationJa": "{新聞|しんぶん}では、レストランは5{点中|てんちゅう}5{点|てん}の{評価|ひょうか}をもらっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vad är det i såsen till fisken?",
+    "options": [
+     "Socker och salt",
+     "Senap och lite vinäger",
+     "Grönt te",
+     "Mjölk och smör"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Först får de fisk med en sås av senap och lite vinäger.",
+    "explanationJa": "{魚|さかな}にはマスタードと{少|すこ}しの{酢|す}のソースがかかっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Grytan påminner om mormors gryta. Vad betyder det?",
+    "options": [
+     "Mormor har lagat den.",
+     "Yuki måste ringa sin mormor.",
+     "Yuki tycker inte om den.",
+     "Den smakar som mormors gryta."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den påminner om en gryta som min mormor lagade i Japan, säger hon.",
+    "explanationJa": "その{味|あじ}が、{祖母|そぼ}が{日本|にほん}で{作|つく}っていたシチューに{似|に}ているということです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Kocken har mycket salt i grytan.",
+    "correct": false,
+    "explanationSv": "Kocken har bara en nypa salt i den, men den smakar mycket.",
+    "explanationJa": "{塩|しお}はひとつまみだけですが、{味|あじ}はしっかりしています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför skriver Yuki att gelén ”inte är för alla”?",
+    "options": [
+     "Johan tyckte inte om den.",
+     "Den var för söt.",
+     "Den kostade mycket.",
+     "Den var för liten."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Johan tycker inte om den.",
+    "explanationJa": "ヨハンがゼリーを{気|き}に{入|い}らなかったので、{好|す}きな{人|ひと}も{嫌|きら}いな{人|ひと}もいると{考|かんが}えたのです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att beskriva mat och om recensioner av restauranger.",
+  "discussionPoints": [
+   "Läser du recensioner innan du går till en ny restaurang?",
+   "Beskriv smaken av en rätt som du tycker mycket om.",
+   "Vilken kombination av smaker tycker du om?",
+   "Vilket betyg skulle du ge den senaste restaurangen du var på?"
+  ]
+ },
+ "standard": 2
+}
