@@ -1,15 +1,16 @@
 {
  "id": "m.rattssubjekt",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Rättssubjekt",
  "titleJa": "{権利主体|けんりしゅたい}",
- "descriptionSv": "Du lär dig vem som kan ha rättigheter och skyldigheter enligt lagen: människor, företag och stiftelser, och vem som får företräda barn och vuxna som behöver hjälp.",
- "descriptionJa": "{法律|ほうりつ}の{上|うえ}で{権利|けんり}と{義務|ぎむ}をもてるのはだれか（{人間|にんげん}、{会社|かいしゃ}、{財団|ざいだん}）、そして{子|こ}どもや{助|たす}けが{必要|ひつよう}な{大人|おとな}のために、だれが{代|か}わりに{行動|こうどう}できるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vem som kan ha rättigheter och skyldigheter enligt lagen, och hur lagen skyddar människors rättigheter.",
+ "descriptionJa": "{法律|ほうりつ}の{上|うえ}で{誰|だれ}が{権利|けんり}と{義務|ぎむ}を{持|も}てるのか、そして{法律|ほうりつ}が{人|ひと}の{権利|けんり}をどう{守|まも}るのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T01",
  "tags": [
   "juridik",
-  "rättssubjekt"
+  "lag",
+  "rättigheter"
  ],
  "level": "B2",
  "prerequisites": [
@@ -60,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vem kan ha rättigheter?",
+  "titleSv": "Vem har rättigheter enligt lagen?",
   "paragraphs": [
-   "– Vem kan ha rättigheter och skyldigheter? frågar Anders. Svaret är: ett rättssubjekt. Det finns två sorter. Fysiska personer är vi människor. Juridiska personer är till exempel företag, föreningar, stiftelser och kommuner.",
-   "– Alla fysiska personer har rättskapacitet från den dag de föds, säger Anders. I Sverige har alla som bor här också ett personnummer. Men alla får inte göra rättshandlingar på egen hand, till exempel köpa en bil eller skriva under ett avtal.",
-   "– Den som är under 18 år är omyndig. Barnets förmyndare, oftast föräldrarna, tar hand om barnets pengar. Föräldrarna är också barnets vårdnadshavare. När man fyller 18 blir man myndig och kan själv vara part i ett avtal.",
-   "– Ibland behöver också en vuxen hjälp, till exempel efter en svår sjukdom. Då kan en domstol utse en god man. Den person som får hjälp kallas huvudman, och hen får fortfarande bestämma själv.",
-   "Aiko undrar vem som skriver under för ett företag. – Ett företag har en företrädare som får göra det, säger Anders. Och en stiftelse har inga ägare alls, men den är ändå ett rättssubjekt."
+   "Enligt lagen kallas den som kan ha rättigheter och skyldigheter ett rättssubjekt. Ett rättssubjekt kan äga saker, ha skulder, skriva avtal och gå till domstol. Ett djur kan däremot inte äga något, eftersom det inte är ett rättssubjekt.",
+   "Det finns två sorters rättssubjekt. En fysisk person är en levande människa. Alla som bor i Sverige har ett personnummer, som visar vem man är. En juridisk person är en organisation, till exempel ett företag, en förening eller en kommun. Den har ett organisationsnummer i stället för ett personnummer.",
+   "Rättssubjekt har skyldigheter. En myndighet eller en domstol kan ålägga ett företag att betala en avgift eller att rätta till ett fel. Företaget måste då fullgöra det som det har blivit ålagt. Om ett företag åsidosätter reglerna, till exempel om säkerhet, kan det få betala mycket pengar.",
+   "Men varje människa har också rättigheter. Mänskliga rättigheter gäller alla, bara för att de är människor. Det är till exempel rätten att leva och att säga vad man tycker. När någon tar ifrån en människa sådana rättigheter, kallas det en kränkning.",
+   "Därför behöver alla ett starkt rättsskydd. Det betyder att lagen skyddar människor, och att man kan få hjälp av en domstol när någon har behandlat en orättvist."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken av dessa är en juridisk person?",
+    "promptSv": "Vad är en juridisk person?",
     "options": [
-     "En lärare",
-     "En kommun",
-     "Ett barn",
-     "En god man"
+     "En levande människa",
+     "En organisation, till exempel ett företag eller en kommun",
+     "En person som arbetar på en domstol",
+     "Ett djur som har en ägare"
     ],
     "correctIndex": 1,
-    "explanationSv": "Juridiska personer är till exempel företag, föreningar, stiftelser och kommuner.",
-    "explanationJa": "{自治体|じちたい}は{法人|ほうじん}です。"
+    "explanationSv": "En juridisk person är en organisation, till exempel ett företag, en förening eller en kommun.",
+    "explanationJa": "{法人|ほうじん}とは、{会社|かいしゃ}、{団体|だんたい}、{自治体|じちたい}などの{組織|そしき}のことです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När får en människa rättskapacitet?",
-    "options": [
-     "När hon fyller 18 år",
-     "Den dag hon föds",
-     "När hon får ett jobb",
-     "När hon flyttar hemifrån"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Alla fysiska personer har rättskapacitet från den dag de föds.",
-    "explanationJa": "{人|ひと}は{生|う}まれた{日|ひ}から{権利能力|けんりのうりょく}をもっています。"
+    "statementSv": "Ett djur kan äga saker, eftersom det är ett rättssubjekt.",
+    "correct": false,
+    "explanationSv": "Ett djur kan däremot inte äga något, eftersom det inte är ett rättssubjekt.",
+    "explanationJa": "{動物|どうぶつ}は{権利主体|けんりしゅたい}ではないので、{何|なに}も{所有|しょゆう}できません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vem är huvudman i texten?",
+    "promptSv": "Vad betyder det att en myndighet ålägger ett företag att betala en avgift?",
     "options": [
-     "Chefen för ett företag",
-     "Barnets förmyndare",
-     "Den som får hjälp av en god man",
-     "Domaren"
+     "Myndigheten betalar avgiften åt företaget",
+     "Företaget får välja om det vill betala",
+     "Företaget har redan betalat",
+     "Myndigheten bestämmer att företaget måste betala"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den person som får hjälp kallas huvudman …",
-    "explanationJa": "{補佐人|ほさにん}に{助|たす}けてもらう{人|ひと}を「huvudman」と{言|い}います。"
+    "correctIndex": 3,
+    "explanationSv": "En myndighet eller en domstol kan ålägga ett företag att betala en avgift eller att rätta till ett fel.",
+    "explanationJa": "「ålägga」は、{役所|やくしょ}や{裁判所|さいばんしょ}が、{会社|かいしゃ}に{料金|りょうきん}を{払|はら}うよう{命|めい}じることです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ett barn på 15 år kan själv skriva under ett avtal om att köpa en bil.",
-    "correct": false,
-    "explanationSv": "Den som är under 18 år är omyndig … När man fyller 18 … kan själv vara part i ett avtal.",
-    "explanationJa": "18{歳|さい}{未満|みまん}の{人|ひと}は{一人|ひとり}で{契約|けいやく}を{結|むす}べません。"
+    "promptSv": "Vad har en juridisk person i stället för ett personnummer?",
+    "options": [
+     "Ett telefonnummer",
+     "Ett avtal",
+     "Ett organisationsnummer",
+     "En domstol"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den har ett organisationsnummer i stället för ett personnummer.",
+    "explanationJa": "{法人|ほうじん}には、{個人番号|こじんばんごう}の{代|か}わりに{法人番号|ほうじんばんごう}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En stiftelse kan vara ett rättssubjekt fast den inte har några ägare.",
-    "correct": true,
-    "explanationSv": "… en stiftelse har inga ägare alls, men den är ändå ett rättssubjekt.",
-    "explanationJa": "{所有者|しょゆうしゃ}がいなくても、{財団|ざいだん}は{権利主体|けんりしゅたい}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som inte har fyllt 18 år är omyndig och får inte själv råda över sin egendom eller åta sig förbindelser, om inte annat är särskilt föreskrivet. Den som har fyllt 16 år får själv råda över det som hen har tjänat genom eget arbete.",
-    "source": "Föräldrabalken 9 kap. 1 och 3 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Föräldrar som har vårdnaden om ett barn är normalt också barnets förmyndare.",
-    "source": "Föräldrabalken 10 kap. 2 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tingsrätten kan besluta om godmanskap för den som på grund av sjukdom, psykisk störning, försvagat hälsotillstånd eller liknande behöver hjälp. Godmanskap kräver i regel den enskildes samtycke, och den som får hjälp behåller sin rättshandlingsförmåga.",
-    "source": "Föräldrabalken 11 kap. 4–5 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En stiftelse bildas genom att egendom avskiljs för att varaktigt förvaltas som en självständig förmögenhet för ett bestämt ändamål.",
-    "source": "Stiftelselagen (1994:1220) 1 kap. 2 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Mänskliga rättigheter gäller bara människor som är medborgare i ett land.",
+    "correct": false,
+    "explanationSv": "Mänskliga rättigheter gäller alla, bara för att de är människor.",
+    "explanationJa": "{人権|じんけん}は、{人間|にんげん}であるというだけで、すべての{人|ひと}にあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vem som får bestämma vad i lagens ögon.",
+  "scenarioSv": "Ni pratar om rättigheter och skyldigheter för människor och företag.",
   "discussionPoints": [
-   "Vid vilken ålder blir man myndig i Japan?",
-   "Vad var det första avtalet som du skrev under själv?",
-   "Är det bra att barn inte får skriva under avtal? Varför?",
-   "Känner du till någon stiftelse eller förening som gör något viktigt?"
+   "Vilka mänskliga rättigheter tycker du är viktigast?",
+   "Vad är skillnaden mellan en fysisk och en juridisk person i Japan?",
+   "Borde djur ha fler rättigheter enligt lagen? Varför eller varför inte?",
+   "Vad kan man göra om ett företag åsidosätter reglerna?"
   ]
  },
  "standard": 2
