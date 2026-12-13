@@ -28047,21 +28047,19 @@
    "bodyFile": "beskriva-smarta-och-obehag.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-036",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Förebyggande hälsa, fortsättning 3 (utkast)",
-   "titleJa": "{医療機関|いりょうきかん}に{症状|しょうじょう}を{説明|せつめい}する",
-   "descriptionSv": "Lär dig beskriva dina symtom när du ringer vården: när de började, hur de har ändrats och hur ont det gör.",
-   "descriptionJa": "{医療機関|いりょうきかん}に{電話|でんわ}するときに、{症状|しょうじょう}がいつ{始|はじ}まったか、どう{変|か}わったか、どのくらい{痛|いた}いかを{説明|せつめい}できるようになります。",
+   "id": "m.beskriva-symtom-i-telefon",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Beskriva symtom i telefon",
+   "titleJa": "{電話|でんわ}で{症状|しょうじょう}を{説明|せつめい}する",
+   "descriptionSv": "Lär dig beskriva när besvären började, hur de ändras och var det gör ont, när du ringer vården.",
+   "descriptionJa": "{医療機関|いりょうきかん}に{電話|でんわ}するとき、{症状|しょうじょう}がいつ{始|はじ}まり、どう{変|か}わり、どこが{痛|いた}いかを{説明|せつめい}できるようになります。",
    "categoryId": "R02-A02-T06",
    "tags": [
     "hälsa",
-    "symtom",
-    "vård"
+    "vården"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 800.036,
@@ -28107,7 +28105,8 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-036.json"
+   "standard": 2,
+   "bodyFile": "beskriva-symtom-i-telefon.json"
   },
   {
    "standard": 2,
@@ -36183,22 +36182,22 @@
    "bodyFile": "horas-och-halla-kontakten.json"
   },
   {
-   "standard": 2,
    "id": "m.mor-och-farforaldrar",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-13",
    "titleSv": "Mor- och farföräldrar",
    "titleJa": "{祖父母|そふぼ}",
-   "descriptionSv": "Lär dig prata om mor- och farföräldrar och de äldre i släkten, om att gå i pension och om vad generationerna kan lära sig av varandra.",
-   "descriptionJa": "{祖父母|そふぼ}や{親戚|しんせき}のお{年寄|としよ}り、{定年退職|ていねんたいしょく}、そして{世代|せだい}どうしがお{互|たが}いに{何|なに}を{学|まな}べるかについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om mor- och farföräldrar, flera generationer i släkten och vad äldre och yngre gör tillsammans.",
+   "descriptionJa": "{祖父母|そふぼ}や{親戚|しんせき}の{何世代|なんせだい}もの{人|ひと}たちについて、またお{年寄|としよ}りと{若|わか}い{人|ひと}がいっしょにすることについて{話|はな}せるようになります。",
    "categoryId": "R02-A04-T01",
    "tags": [
     "familj",
-    "mor- och farföräldrar",
-    "generationer"
+    "släkt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.horas-och-halla-kontakten"
+   ],
    "related": [],
    "recommendedOrder": 1000.029,
    "words": [
@@ -36243,6 +36242,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "mor-och-farforaldrar.json"
   },
   {
