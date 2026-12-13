@@ -372,5 +372,50 @@ export const KOMPISB: Record<string, Svg> = {
     waPulse('kmb-superviktig', circle(52, 57, 8, 'none', HL, 2.6)), T(98, 64, '!', 40, HL),
     waShake('kmb-superviktig2', g('translate(96 92)', circle(0, 0, 12, C.yellow, C.ink, 1.6), circle(-9, -10, 4, C.yellow, C.ink, 1.2), circle(9, -10, 4, C.yellow, C.ink, 1.2), line('M0 0 L0 -7 M0 0 L5 3', C.ink, 1.6))),
     line('M80 80 l-6 -4 M80 96 l-6 4', C.ink, 1.4)),
+  // ── Episkt och klockrent ──
+  /** A figure on a mountain top with arms raised, a huge sun with rays behind: an epic moment. */
+  'kmb.episk.2': all(waSpin('kmb-episk', 24, ...[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((a) => g(`rotate(${a} 60 44)`, path('M58 6 L62 6 L60 20 Z', C.gold, null)))),
+    circle(60, 44, 18, C.yellow, C.ink, 1.6), path('M4 112 L40 64 L52 74 L60 60 L74 76 L116 112 Z', '#8a8fa3', C.ink, 1.8), path('M52 74 L60 60 L68 70 L62 68 Z', C.white, C.ink, 1),
+    g('translate(30 4) scale(0.5)', stander(60, C.red, 'laugh', 1, { armL: [-14, -26], armR: [14, -26] })), sparkle(16, 20, 6), sparkle(104, 18, 6)),
+  /** A cyclist flies high over a ramp with speed lines; the crowd below cheers. */
+  'kmb.brutal.2': all(ground, path('M8 112 L40 112 L40 90 Z', C.tan, C.ink, 1.6),
+    g('translate(70 40) rotate(-18)', circle(-14, 8, 9, 'none', C.ink, 2.2), circle(14, 8, 9, 'none', C.ink, 2.2), path('M-14 8 L-2 -2 L10 -2 L14 8 M-2 -2 L2 8 L-14 8', 'none', C.red, 2.4),
+      limb('M2 -6 L-2 -22', C.orange, 5), face(-2, -28, 6, 'laugh'), limb('M-1 -18 L10 -6', C.orange, 3), limb('M0 -8 L4 2', C.navy, 4)),
+    line('M30 28 L46 32 M26 40 L42 42 M30 52 L44 50', HL, 2),
+    ...[74, 90, 106].map((x, i) => all(face(x, 102, 6, 'laugh'), limb(`M${x - 4} 96 L${x - 8} 86 M${x + 4} 96 L${x + 8} 86`, [C.sky, C.green, C.yellow][i]!, 3))), T(98, 20, '!!', 14, HL)),
+  /** A statue of a famous figure on a pedestal with a star; small people take photos of it. */
+  'kmb.legendarisk': all(ground, rect(36, 74, 48, 30, C.grey2, 2, C.ink, 1.8), rect(30, 102, 60, 10, C.grey2, 2, C.ink, 1.6), star(60, 89, 8),
+    g('translate(15 -12) scale(0.75)', stander(60, '#b9a98a', 'smile', 0.9, { armR: [16, -20], bottom: '#b9a98a' })),
+    g('translate(16 92)', face(0, 0, 6, 'smile'), rect(-4, 6, 8, 14, C.green, 2, C.ink, 1.2), rect(2, -6, 6, 9, C.dark, 1, C.ink, 1)),
+    g('translate(104 92)', face(0, 0, 6, 'smile', C.hair, true), rect(-4, 6, 8, 14, C.sky, 2, C.ink, 1.2), rect(-8, -6, 6, 9, C.dark, 1, C.ink, 1)),
+    sparkle(18, 30, 5), sparkle(102, 28, 5), sparkle(86, 54, 4)),
+  /** A ball drops perfectly through the middle of the hoop along a dotted arc; a big tick. */
+  'kmb.klockren': all(rect(66, 10, 44, 30, C.white, 2, C.ink, 1.8), rect(80, 20, 16, 12, 'none', 1, C.red, 1.6), line('M88 40 L88 112', C.grey, 3),
+    ellipse(88, 46, 12, 3, 'none', C.red, 2.4), path('M77 46 L81 62 L95 62 L99 46 M81 54 L95 54 M84 46 L86 62 M92 46 L90 62', 'none', C.ink, 1),
+    path('M14 96 C24 30 70 10 88 40', 'none', C.grey2, 2, ), circle(88, 54, 6, C.orange, C.ink, 1.4), line('M82 54 L94 54 M88 48 L88 60', C.ink, 0.9),
+    tick(28, 40, 2.2), ground),
+  /** One runner breaks the finish tape far ahead; grey runners are far behind. */
+  'kmb.suverän': all(ground, line('M96 60 L96 112', C.grey, 2), line('M70 60 L96 60', HL, 2), rect(92, 52, 8, 8, C.black, 0, null),
+    walker(72, C.green, 1, 'laugh', true), greyed(g('translate(6 30) scale(0.7)', walker(20, C.grey, 1, 'sad', true), walker(48, C.grey, 1, 'sad', true))),
+    line('M48 60 L36 60 M50 72 L38 72', C.grey2, 2), star(100, 26, 7), sparkle(80, 22, 5)),
+  /** A tiny person looks up at a huge snowy mountain and a waterfall. */
+  'kmb.mäktig.2': all(rect(4, 4, 112, 108, '#dceffa', 16, null), path('M4 112 L38 20 L60 50 L80 8 L116 112 Z', '#7d86a0', C.ink, 1.8),
+    path('M30 42 L38 20 L46 32 L40 30 Z', C.white, C.ink, 1), path('M70 32 L80 8 L90 30 L82 26 Z', C.white, C.ink, 1),
+    waBob('kmb-maktig', 1.5, path('M66 56 L72 56 L74 112 L64 112 Z', '#8cc7e8', C.ink, 1.2), line('M68 62 L68 104 M71 66 L71 108', C.white, 1.2)),
+    rect(4, 104, 112, 8, '#6fae5a', 0, null), g('translate(26 73) scale(0.28)', stander(0, C.red, 'smile', 1, { armL: [-6, 20], armR: [6, 20] })), sparkle(104, 18, 5)),
+  /** Someone proudly stands next to a very tall tower of blocks; a grey friend claps, surprised. */
+  'kmb.imponerande': all(ground, ...[0, 1, 2, 3, 4, 5, 6, 7].map((i) => rect(52 + (i % 2) * 3, 100 - i * 11, 22, 11, [C.red, C.yellow, C.green, C.denim, C.orange, C.purple, C.sky, C.red][i]!, 1, C.ink, 1.2)),
+    star(64, 6, 6), stander(26, C.orange, 'laugh', 0.9, { armR: [16, -14] }), stander(96, C.green, 'smile', 0.85, { armL: [-8, 4], armR: [-4, 4] }),
+    waShake('kmb-imponerande', T(98, 34, '!', 16, HL)), sparkle(40, 20, 4)),
+  /** A champion on the top step lifts a trophy over the head; grey runners-up stand beside. */
+  'kmb.oslagbar': all(ground, greyed(g('translate(0 -16)', stander(25, C.grey, 'sad', 0.55, { grey: true })), g('translate(0 -20)', stander(95, C.grey, 'sad', 0.55, { grey: true }))),
+    rect(42, 84, 36, 28, C.white, 2, C.ink, 1.6), T(60, 104, '1', 16), rect(8, 96, 34, 16, C.white, 2, C.ink, 1.4), rect(78, 92, 34, 20, C.white, 2, C.ink, 1.4),
+    g('translate(0 -28) scale(1)', stander(60, C.red, 'laugh', 0.6, { armL: [-8, -20], armR: [8, -20] })),
+    g('translate(60 5)', path('M-8 0 L8 0 L5 11 L-5 11 Z', C.gold, C.ink, 1.3), rect(-4, 11, 8, 5, C.gold, 1, C.ink, 1)), sparkle(38, 18, 5), sparkle(84, 18, 5)),
+  /** One sparkling gem among plain grey stones: nothing else is like it. */
+  'kmb.makalös': all(ground, ...[[16, 100, 10], [36, 104, 8], [86, 102, 9], [104, 104, 7], [26, 88, 7], [96, 88, 6]].map(([x, y, r]) => greyed(ellipse(x!, y!, r!, r! * 0.7, C.grey2, C.ink, 1.2))),
+    ellipse(60, 108, 24, 4, '#e6e1d4', null),
+    waPulse('kmb-makalos', sparkle(38, 46, 7), sparkle(84, 40, 6), sparkle(72, 18, 5)),
+    path('M42 62 L52 50 L68 50 L78 62 L60 100 Z', '#8cc7e8', C.ink, 1.8), path('M42 62 L78 62 M52 50 L56 62 L60 100 L64 62 L68 50', 'none', C.ink, 1), path('M54 54 L58 60', C.white, null)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
