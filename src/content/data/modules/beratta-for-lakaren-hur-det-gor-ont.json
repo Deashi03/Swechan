@@ -1,0 +1,148 @@
+{
+ "id": "m.beratta-for-lakaren-hur-det-gor-ont",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Berätta för läkaren hur det gör ont",
+ "titleJa": "{医者|いしゃ}に{痛|いた}み{方|かた}を{伝|つた}える",
+ "descriptionSv": "Lär dig beskriva var och hur det gör ont, så att en läkare förstår om smärtan är skarp, het eller håller på länge.",
+ "descriptionJa": "どこがどのように{痛|いた}いのかを、{鋭|するど}い{痛|いた}みか、{焼|や}けるような{痛|いた}みか、{長|なが}く{続|つづ}く{痛|いた}みかが{医者|いしゃ}に{伝|つた}わるように{説明|せつめい}できるようになります。",
+ "categoryId": "R02-A01-T06",
+ "tags": [
+  "hälsa",
+  "smärta",
+  "vård"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.nar-horseln-blir-samre"
+ ],
+ "related": [],
+ "recommendedOrder": 700.173,
+ "words": [
+  {
+   "senseId": "s.smärta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.göra-ont.1",
+   "active": true
+  },
+  {
+   "senseId": "s.öm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kramp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lindrig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stickande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brännande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.molande.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Anders hos läkaren",
+  "paragraphs": [
+   "Anders har haft ont i ryggen i tre veckor. Till slut ringer han vårdcentralen och får en tid hos en läkare. Läkaren heter Sofia, och hon vill veta exakt hur det känns.",
+   "– Var gör det ont? frågar hon. – Längst ner i ryggen, säger Anders. Det är en molande värk som finns där hela dagen. Den är inte så stark, men den går aldrig över.",
+   "– Blir smärtan någon gång stickande? frågar Sofia. – Ja, när jag böjer mig fram. Då känns det som små stick. Och på morgonen värker det mer än på kvällen.",
+   "Sofia trycker försiktigt på hans rygg. – Är det ömt här? – Ja, mycket! säger Anders. Han berättar också att han ofta får kramp i benen på natten. Ibland har han en brännande känsla i halsen efter maten, men det är nog något annat.",
+   "Sofia tror att det är ett lindrigt problem med musklerna. Hon ger honom några övningar som han ska göra varje dag. – Rör dig mycket, säger hon. Om det fortfarande gör ont om en månad ska du komma tillbaka."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur länge har Anders haft ont i ryggen?",
+    "options": [
+     "Tre dagar",
+     "Ett år",
+     "Tre veckor",
+     "En natt"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Anders har haft ont i ryggen i tre veckor.",
+    "explanationJa": "アンデシュは3{週間|しゅうかん}、{背中|せなか}が{痛|いた}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Anders har en ”molande” värk. Hur känns den?",
+    "options": [
+     "Den är kort och skarp",
+     "Den känns het som eld",
+     "Den är inte så stark, men den går inte över",
+     "Den kommer bara på natten"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den är inte så stark, men den går aldrig över.",
+    "explanationJa": "「molande」は、{強|つよ}くはないけれど、ずっと{続|つづ}く{鈍|にぶ}い{痛|いた}みです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Smärtan blir stickande när Anders böjer sig fram.",
+    "correct": true,
+    "explanationSv": "Då känns det som små stick.",
+    "explanationJa": "{前|まえ}かがみになると、{小|ちい}さく{刺|さ}されるような{痛|いた}みを{感|かん}じます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Anders får ofta kramp i armarna.",
+    "correct": false,
+    "explanationSv": "Han berättar också att han ofta får kramp i benen på natten.",
+    "explanationJa": "アンデシュがよくけいれんを{起|お}こすのは、{夜|よる}の{脚|あし}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad tror läkaren om Anders rygg?",
+    "options": [
+     "Att han måste stanna på sjukhuset",
+     "Att han måste sluta jobba",
+     "Att det är något med halsen",
+     "Att problemet inte är så allvarligt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Sofia tror att det är ett lindrigt problem med musklerna.",
+    "explanationJa": "ソフィアは、{筋肉|きんにく}の{軽|かる}い{問題|もんだい}だと{考|かんが}えています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att beskriva smärta för en läkare.",
+  "discussionPoints": [
+   "Hur beskriver du smärta på japanska? Vilka ord använder du?",
+   "Vad är skillnaden mellan stickande och molande smärta?",
+   "Vad gör du när du får kramp?",
+   "Är det svårt att förklara för en läkare hur det gör ont på ett annat språk?"
+  ]
+ },
+ "standard": 2
+}
