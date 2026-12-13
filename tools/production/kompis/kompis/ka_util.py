@@ -20,3 +20,13 @@ def vplan(text=(), anim=(), symbol=(), image=()):
         json.dumps(k, ensure_ascii=False) + ':' + json.dumps(d['plan'][k], ensure_ascii=False, separators=(',', ':')) for k in keys) + '}}'
     if raw.endswith('\n'): out += '\n'
     open(P, 'w').write(out)
+
+
+def rekey(e, key):
+    """Give an entry made with a()/n()/v() its own key (homograph with another part of speech)."""
+    old = e['id'][2:]
+    e['id'] = 'e.' + key
+    for sn in e['senses']: sn['id'] = sn['id'].replace(f's.{old}.', f's.{key}.', 1)
+    inv = e.get('senseInventory') or {}
+    if inv.get('coreSense'): inv['coreSense'] = inv['coreSense'].replace(f's.{old}.', f's.{key}.', 1)
+    return e
