@@ -1,17 +1,20 @@
 {
  "id": "m.fiskarter-och-skaldjur",
  "contentVersion": 2,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-13",
  "titleSv": "Fiskarter och skaldjur",
  "titleJa": "{魚|さかな}の{種類|しゅるい}と{魚介類|ぎょかいるい}",
- "descriptionSv": "Vanliga fiskar och skaldjur i Sverige, och hur man lagar och lägger in dem.",
- "descriptionJa": "スウェーデンでよく{食|た}べる{魚|さかな}と{魚介類|ぎょかいるい}、そしてその{料理|りょうり}や{保存|ほぞん}の{仕方|しかた}。",
+ "descriptionSv": "Lär dig känna igen vanliga fiskar och skaldjur i Sverige och prata om var de kommer ifrån och hur man äter dem.",
+ "descriptionJa": "スウェーデンでよく{食|た}べる{魚|さかな}や{魚介類|ぎょかいるい}がわかり、どこでとれるか、どう{食|た}べるかを{話|はな}せるようになります。",
  "categoryId": "R01-A02-T02",
  "tags": [
-  "mat"
+  "mat",
+  "fisk"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.valja-kott-till-grillen"
+ ],
  "related": [],
  "recommendedOrder": 5.104,
  "words": [
@@ -59,27 +62,26 @@
  "reading": {
   "titleSv": "Fisk från hav och sjö",
   "paragraphs": [
-   "Sverige har lång kust och många sjöar. Därför äter svenskar mycket fisk. Lax och torsk kommer från havet. I sjöarna kan man fiska abborre.",
-   "Aiko och Erik åker till västkusten. I hamnen säljer man skaldjur: räkor, musslor och hummer. ”Hummer är för dyrt”, säger Erik. De köper ett kilo räkor och skalar dem på en sten i solen.",
-   "Längre norrut vid Östersjön äter man strömming. Den är en sorts sill, men mindre. ”Stekt strömming är min mormors bästa mat”, säger Erik.",
-   "På kvällen äter de ute. Där finns rökt lax, gravad lax och inlagd sill. Aiko väljer makrill som de har grillat.",
-   "”I Japan äter vi mycket rå fisk”, säger Aiko. ”Här lägger man fisken i salt eller rök i stället.” Erik berättar om kräftor, som man äter i augusti.",
-   "Hemma igen har de inte tid att laga mat. ”Fiskpinnar!” säger Erik. ”Det äter alla svenska barn.”"
+   "Sverige har en lång kust och många sjöar. Därför äter svenskar mycket fisk. Lax och torsk kommer från havet. I sjöarna kan man fiska abborre.",
+   "Aiko och Erik åker till västkusten. I hamnen säljer man skaldjur: räkor, musslor och hummer. – Hummer är för dyrt, säger Erik. De köper ett kilo räkor och skalar dem på en sten i solen.",
+   "På ostkusten vid Östersjön äter man strömming. Den är en sorts sill, men mindre. – Stekt strömming är min mormors bästa mat, säger Erik.",
+   "På kvällen äter de ute. Där finns rökt lax, gravad lax och inlagd sill. Aiko väljer makrill som har grillats. – I Japan äter vi mycket rå fisk, säger hon. Erik berättar om kräftor, som svenskar äter i augusti.",
+   "Hemma igen har de inte tid att laga mat. – Fiskpinnar! säger Erik. Det tycker nästan alla svenska barn om."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför äter svenskar mycket fisk?",
+    "focus": "detail",
+    "promptSv": "Varför äter svenskar mycket fisk, enligt texten?",
     "options": [
-     "Sverige har lång kust och många sjöar.",
      "Fisk är billigare än bröd.",
      "Det finns inget kött.",
-     "Det är en ny vana."
+     "Det är en ny vana.",
+     "Sverige har en lång kust och många sjöar."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Texten säger att Sverige har lång kust och många sjöar.",
+    "correctIndex": 3,
+    "explanationSv": "Sverige har en lång kust och många sjöar.",
     "explanationJa": "スウェーデンには{長|なが}い{海岸|かいがん}と{多|おお}くの{湖|みずうみ}があるからです。"
    },
    {
@@ -94,32 +96,32 @@
      "Lax"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hummer är för dyrt, så de köper räkor.",
-    "explanationJa": "ロブスターは{高|たか}すぎるので、エビを{買|か}います。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Strömming är en sorts sill.",
-    "correct": true,
-    "explanationSv": "I texten står det att strömming är en sorts sill, men mindre.",
-    "explanationJa": "バルトニシンはニシンの{一種|いっしゅ}です。"
+    "explanationSv": "De köper ett kilo räkor och skalar dem på en sten i solen.",
+    "explanationJa": "エビを1キロ{買|か}って、{日|ひ}なたの{石|いし}の{上|うえ}で{殻|から}をむきます。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket av de här djuren är ett skaldjur?",
+    "options": [
+     "Torsk",
+     "Hummer",
+     "Abborre",
+     "Makrill"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I hamnen säljer man skaldjur: räkor, musslor och hummer.",
+    "explanationJa": "ロブスターは{殻|から}のある{甲殻類|こうかくるい}です。タラ、パーチ、サバは{魚|さかな}です。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "promptSv": "Vad är skillnaden som Aiko ser mellan Japan och Sverige?",
-    "options": [
-     "I Japan äter man rå fisk, i Sverige lägger man den ofta i salt eller rök.",
-     "I Sverige äter man mer rå fisk.",
-     "I Japan äter man ingen fisk.",
-     "I Sverige finns det inga skaldjur."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko säger att man i Japan äter rå fisk, men i Sverige saltar eller röker fisken.",
-    "explanationJa": "{日本|にほん}は{生|なま}で、スウェーデンは{塩|しお}や{燻製|くんせい}が{多|おお}いと{言|い}っています。"
+    "statementSv": "Erik tycker att hummer kostar för mycket.",
+    "correct": true,
+    "explanationSv": "– Hummer är för dyrt, säger Erik.",
+    "explanationJa": "エリックはロブスターは{高|たか}すぎると{言|い}っています。"
    },
    {
     "kind": "truefalse",
@@ -127,27 +129,13 @@
     "focus": "detail",
     "statementSv": "De lagar en stor fiskmiddag när de kommer hem.",
     "correct": false,
-    "explanationSv": "De har inte tid, så de äter fiskpinnar.",
-    "explanationJa": "{時間|じかん}がないので、フィッシュスティックを{食|た}べます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Strömming är sill som fångas i Östersjön norr om Kalmarsund.",
-    "source": "Nationalencyklopedin: strömming",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kräftskivor hålls av tradition i augusti, då kräftfisket förr fick börja.",
-    "source": "Nordiska museet: Kräftskiva",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
+    "explanationSv": "Hemma igen har de inte tid att laga mat.",
+    "explanationJa": "{家|いえ}に{帰|かえ}ると{料理|りょうり}をする{時間|じかん}がないので、フィッシュスティックを{食|た}べます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fisk och skaldjur: vilka arter som är vanliga i Japan och i Sverige, hur man tillagar dem, och svenska traditioner som sill och kräftor.",
+  "scenarioSv": "Ni pratar om fisk och skaldjur: vilka arter som är vanliga i Japan och i Sverige, hur man lagar dem, och svenska traditioner som sill och kräftor.",
   "discussionPoints": [
    "Vilken fisk äter du oftast?",
    "Vad tycker du om svensk sill eller gravad lax?",
