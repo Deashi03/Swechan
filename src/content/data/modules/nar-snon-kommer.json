@@ -1,18 +1,20 @@
 {
- "id": "m.vd-123",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Snö och slask (utkast)",
- "titleJa": "{雪|ゆき}とぬかるみ",
- "descriptionSv": "Lär dig orden för snö i olika former, från nysnö och kramsnö till slask och is, och hur man pratar om halka och snöröjning på vintern.",
- "descriptionJa": "{新雪|しんせつ}やしっとりした{雪|ゆき}から、ぬかるんだ{雪|ゆき}や{氷|こおり}まで、いろいろな{雪|ゆき}を{表|あらわ}す{言葉|ことば}と、{冬|ふゆ}の{路面|ろめん}の{凍結|とうけつ}や{除雪|じょせつ}について{話|はな}す{言|い}い{方|かた}を{学|まな}びます。",
+ "id": "m.nar-snon-kommer",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "När snön kommer",
+ "titleJa": "{雪|ゆき}が{降|ふ}ると",
+ "descriptionSv": "Lär dig att prata om snö i olika former, om vad man gör när det har snöat och om vad som händer när det blir varmare igen.",
+ "descriptionJa": "いろいろな{雪|ゆき}の{言|い}い{方|かた}、{雪|ゆき}が{降|ふ}ったあとにすること、そしてまた{暖|あたた}かくなったときに{起|お}こることについて{話|はな}せるようになります。",
  "categoryId": "R05-A02-T01",
  "tags": [
   "natur",
   "väder"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.varme-och-kyla"
+ ],
  "related": [],
  "recommendedOrder": 2599.274,
  "words": [
@@ -63,8 +65,8 @@
    "I november vaknar Yuki i Uppsala och ser att det har snöat. Hela gården är vit av nysnö. Det är hennes första vinter i Sverige, och hon springer ut för att känna snöflingorna i ansiktet.",
    "Grannen Per skottar snö framför huset. – Det här är riktig kramsnö, säger han. Bygg en snögubbe! Yuki och Pers barn bygger en stor snögubbe med en morot som näsa.",
    "Vid vägen har vinden gjort höga snödrivor. Snöplogen kör förbi och tar bort snön från gatan. – Nu är det vinterväder på riktigt, säger Per.",
-   "Men två dagar senare blir det varmare. Det töar, och snön börjar smälta. Gatorna blir fulla av slask, och på eftermiddagen faller snöslask från en grå himmel. Snögubben ser trött ut.",
-   "På natten blir det kallt igen. Slasket fryser, och på morgonen är trottoarerna isiga. – Akta dig, det är halt! ropar Per. Yuki går mycket långsamt. Hon har lärt sig att halka är en stor del av den svenska vintern."
+   "Men två dagar senare blir det varmare. Det töar, och snön börjar smälta. Gatorna blir blöta och grå, och på eftermiddagen faller regn från en grå himmel. Snögubben ser trött ut.",
+   "På natten blir det kallt igen. Vattnet på gatorna fryser till is. – Akta dig, det är halt! ropar Per på morgonen. Yuki går mycket långsamt. Hon har lärt sig att is på gatorna är en stor del av den svenska vintern."
   ],
   "questions": [
    {
@@ -73,7 +75,7 @@
     "focus": "detail",
     "promptSv": "Hur såg gården ut när Yuki vaknade?",
     "options": [
-     "Den var full av slask",
+     "Den var blöt och grå",
      "Den var grön",
      "Den var vit av nysnö",
      "Den var full av vattenpölar"
@@ -85,7 +87,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför var det lätt att bygga en snögubbe?",
     "options": [
      "Det var kramsnö",
@@ -94,8 +96,8 @@
      "Det var halt"
     ],
     "correctIndex": 0,
-    "explanationSv": "– Det här är riktig kramsnö, säger han. Bygg en snögubbe!",
-    "explanationJa": "{丸|まる}めやすい{雪|ゆき}だったからです。"
+    "explanationSv": "– Det här är riktig kramsnö, säger han.",
+    "explanationJa": "{丸|まる}めやすい、しっとりした{雪|ゆき}だったからです。"
    },
    {
     "kind": "choice",
@@ -110,35 +112,35 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Det töar, och snön börjar smälta.",
-    "explanationJa": "{雪|ゆき}や{氷|こおり}が{解|と}け{始|はじ}めます。"
+    "explanationJa": "{気温|きおん}が{上|あ}がって、{雪|ゆき}や{氷|こおり}が{解|と}け{始|はじ}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Det föll snöslask på eftermiddagen.",
+    "statementSv": "Det regnade på eftermiddagen.",
     "correct": true,
-    "explanationSv": "… på eftermiddagen faller snöslask från en grå himmel.",
-    "explanationJa": "{午後|ごご}、{灰色|はいいろ}の{空|そら}からみぞれが{降|ふ}りました。"
+    "explanationSv": "Gatorna blir blöta och grå, och på eftermiddagen faller regn från en grå himmel.",
+    "explanationJa": "{午後|ごご}、{灰色|はいいろ}の{空|そら}から{雨|あめ}が{降|ふ}りました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Trottoarerna var halta eftersom slasket hade frusit.",
+    "statementSv": "Det var halt eftersom vattnet på gatorna hade frusit.",
     "correct": true,
-    "explanationSv": "På natten blir det kallt igen. Slasket fryser, och på morgonen är trottoarerna isiga.",
-    "explanationJa": "ぬかるんだ{雪|ゆき}が{夜|よる}に{凍|こお}ったからです。"
+    "explanationSv": "Vattnet på gatorna fryser till is.",
+    "explanationJa": "{道|みち}の{水|みず}が{夜|よる}に{凍|こお}って{氷|こおり}になったので、すべりやすくなりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om snö, slask och halka.",
+  "scenarioSv": "Ni pratar om snö och om vintern.",
   "discussionPoints": [
    "Vad tycker du om snö?",
    "Har du byggt en snögubbe någon gång?",
-   "Vad är värst: slask, snöslask eller halka?",
-   "Hur gör man för att inte halka när det är halt?"
+   "Har du någon gång skottat snö? Hur var det?",
+   "Hur gör man för att inte ramla när det är halt?"
   ]
  },
  "standard": 2
