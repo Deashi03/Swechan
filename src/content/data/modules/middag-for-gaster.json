@@ -1,0 +1,148 @@
+{
+ "id": "m.middag-for-gaster",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Middag för gäster",
+ "titleJa": "お{客|きゃく}さんを{招|まね}いての{夕食|ゆうしょく}",
+ "descriptionSv": "Lär dig berätta hur du förbereder, lagar och serverar mat när du har gäster hemma.",
+ "descriptionJa": "お{客|きゃく}さんを{家|いえ}に{招|まね}いたときに、{料理|りょうり}をどう{準備|じゅんび}し、{作|つく}り、{出|だ}すかを{話|はな}せるようになります。",
+ "categoryId": "R01-A02-T03",
+ "tags": [
+  "mat",
+  "hemmet"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.ata-ute-pa-restaurang"
+ ],
+ "related": [],
+ "recommendedOrder": 5.03,
+ "words": [
+  {
+   "senseId": "s.kock.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tillaga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förbereda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fat.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lägga-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.garnera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.servera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gäst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.buffé.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bulle.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Middag för åtta",
+  "paragraphs": [
+   "Aiko och Erik har bjudit åtta gäster på middag på lördag. Erik är ingen kock, men han tycker om att laga mat för många människor.",
+   "På förmiddagen förbereder de allt. Erik skär grönsaker och gör en sås. Fisken ska de tillaga i ugnen precis innan gästerna kommer. Mia bakar bullar till kaffet.",
+   "Klockan sju kommer gästerna. Fisken är klar, och Aiko lägger upp den på ett stort fat. Hon garnerar med lite grönt. – Så vackert! säger en gäst.",
+   "De serverar inte maten vid bordet. I stället blir det buffé i köket. – Varsågoda! säger Erik. Alla tar själva det de vill ha och sätter sig sedan i vardagsrummet.",
+   "Soppan har hunnit bli kall, så Aiko värmer den igen. Gästerna äter länge och pratar mycket.",
+   "Till sist kommer kaffet och Mias bullar. De räcker inte riktigt till alla, så några delar på en bulle. – Nästa gång bakar jag mer, säger Mia och skrattar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var ska de tillaga fisken?",
+    "options": [
+     "I en stekpanna",
+     "I ugnen",
+     "I en kastrull",
+     "Ute på balkongen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Fisken ska de tillaga i ugnen precis innan gästerna kommer.",
+    "explanationJa": "{魚|さかな}はお{客|きゃく}さんが{来|く}る{直前|ちょくぜん}にオーブンで{調理|ちょうり}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Aiko garnerar fisken. Vad gör hon?",
+    "options": [
+     "Hon lägger något vackert på maten.",
+     "Hon värmer maten igen.",
+     "Hon skär maten i bitar.",
+     "Hon ger maten till gästerna."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon garnerar med lite grönt.",
+    "explanationJa": "garnera は、{料理|りょうり}の{見|み}た{目|め}がよくなるように、きれいなものをのせることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Erik och Aiko serverar maten vid bordet.",
+    "correct": false,
+    "explanationSv": "I stället blir det buffé i köket.",
+    "explanationJa": "{台所|だいどころ}でビュッフェにして、お{客|きゃく}さんが{自分|じぶん}で{取|と}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Varför värmer Aiko soppan igen?",
+    "options": [
+     "Den är för tjock.",
+     "En gäst vill ha mer.",
+     "Erik har glömt den.",
+     "Den har blivit kall."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Soppan har hunnit bli kall, så Aiko värmer den igen.",
+    "explanationJa": "スープが{冷|さ}めてしまったので、もう{一度|いちど}{温|あたた}めます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Mia bakade för få bullar.",
+    "correct": true,
+    "explanationSv": "De räcker inte riktigt till alla, så några delar på en bulle.",
+    "explanationJa": "{全員|ぜんいん}には{足|た}りなかったので、{何人|なんにん}かで{一|ひと}つを{分|わ}けました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du har bjudit några vänner på middag. Ni pratar om hur man förbereder och serverar mat för många.",
+  "discussionPoints": [
+   "Vad lagar du när du har gäster?",
+   "Tycker du om buffé, eller vill du hellre sitta vid bordet och bli serverad?",
+   "Hur viktigt är det att maten ser fin ut på tallriken?",
+   "Vad serverar man till kaffet i Japan?"
+  ]
+ },
+ "standard": 2
+}
