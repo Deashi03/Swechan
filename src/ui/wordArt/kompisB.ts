@@ -340,5 +340,37 @@ export const KOMPISB: Record<string, Svg> = {
     waSpin('kmb-fanig', 0.8, ellipse(60, 6, 10, 2.4, C.green, C.ink, 1)),
     circle(56, 26, 3, 'none', C.ink, 1.2), circle(64, 26, 3, 'none', C.ink, 1.2), ellipse(60, 30, 3, 4, '#f0b090', C.ink, 1),
     greyed(stander(20, C.grey, 'flat', 0.8)), T(24, 22, '?', 12, C.navy)),
+  // ── Dödstrött och pyttelite ──
+  /** A slumped student at a desk, chin on the hand, in front of a board full of text; the wall clock creeps on. */
+  'kmb.urtråkig': all(rect(8, 10, 58, 40, '#3c5a4a', 2, C.ink, 1.8), ...[0, 1, 2, 3, 4].map((i) => line(`M14 ${18 + i * 7} L${58 - (i % 3) * 8} ${18 + i * 7}`, C.white, 1.4)),
+    circle(94, 24, 13, C.white, C.ink, 1.8), line('M94 24 L94 15', C.ink, 2), waSpin('kmb-urtrakig', 6, line('M94 24 L101 28', C.red, 1.8)),
+    sitter(52, 92, C.sky, 'flat', 1, { lean: 10 }), rect(66, 88, 50, 6, C.tan, 2, C.ink, 1.8), line('M110 94 L110 112', C.brown, 3),
+    limb('M58 66 L68 86', C.sky, 4.4), circle(66, 84, 3, C.skin, C.ink, 1.1)),
+  /** A big slice of cake on a plate; a smiling face with stars; a grey plain bread roll beside. */
+  'kmb.jättegod': all(tableTop(92), greyed(ellipse(22, 86, 10, 6, '#d9b27a', C.ink, 1.4)),
+    ellipse(66, 88, 30, 7, C.white, C.ink, 1.6), path('M42 84 L90 84 L90 60 L42 70 Z', '#f6e7c8', C.ink, 1.6), path('M42 70 L90 60 L90 66 L42 76 Z', '#f2a7b8', null), path('M40 70 L92 58 L90 54 L42 64 Z', C.white, C.ink, 1.4),
+    circle(80, 52, 5, C.red, C.ink, 1.2), line('M80 47 q2 -4 5 -4', '#4f9d69', 1.4), face(64, 30, 11, 'laugh'), heartAt(88, 22, 0.8), sparkle(40, 22, 6), sparkle(104, 40, 5)),
+  /** A grand villa behind a gate with a sports car and stacks of gold; a grey small house far behind. */
+  'kmb.stenrik': all(ground, greyed(rect(6, 84, 16, 18, C.white, 1, C.ink, 1.2), path('M4 85 L14 76 L24 85 Z', C.grey, C.ink, 1.2)),
+    rect(36, 42, 66, 50, C.white, 2, C.ink, 1.8), path('M30 44 L69 20 L108 44 Z', C.red, C.ink, 1.8), ...[0, 1, 2].map((i) => all(rect(42 + i * 20, 52, 10, 12, '#8cc7e8', 1, C.ink, 1.1), rect(42 + i * 20, 72, 10, 12, '#8cc7e8', 1, C.ink, 1.1))),
+    rect(64, 70, 10, 22, C.brown, 1, C.ink, 1.2), ...[0, 1, 2, 3].map((i) => coin(16 + (i % 2) * 6, 108 - Math.floor(i / 2) * 6 - i, 5)),
+    g('translate(80 104)', path('M-20 4 L-18 -4 L-8 -8 L8 -8 L16 -2 L20 4 Z', C.yellow, C.ink, 1.4), circle(-12, 5, 3.4, C.dark, C.ink, 1), circle(12, 5, 3.4, C.dark, C.ink, 1)),
+    sparkle(22, 16, 6), sparkle(110, 14, 5), sparklePair(16, 60)),
+  /** A shocked shopper reads a price tag far longer than the receipt; the grey cheap tag beside. */
+  'kmb.svindyr': all(ground, stander(30, C.green, 'sad', 0.92, { armR: [14, -8] }),
+    g('translate(78 50) rotate(8)', path('M-26 -16 L16 -16 L30 0 L16 16 L-26 16 Z', C.white, C.ink, 1.8), circle(20, 0, 3, C.paper, C.ink, 1.2), T(-6, 6, '9999', 15, C.red)),
+    greyed(g('translate(90 92) rotate(-6)', path('M-14 -8 L8 -8 L16 0 L8 8 L-14 8 Z', C.white, C.ink, 1.2), T(-4, 4, '9', 10, C.ink))),
+    waShake('kmb-svindyr', T(54, 26, '!!', 14, HL))),
+  /** A pupil with a sweaty brow in front of a huge pile of books and an exam full of red crosses. */
+  'kmb.skitsvår': all(tableTop(86), sitter(26, 82, C.orange, 'sad', 1, { lean: 4 }), drop(18, 44, 0.9), drop(40, 42, 0.8),
+    rect(50, 66, 36, 18, C.white, 2, C.ink, 1.4), ...[0, 1].map((i) => line(`M${56 + i * 16} ${71} l6 6 M${62 + i * 16} ${71} l-6 6`, C.red, 1.8)),
+    ...[0, 1, 2, 3, 4, 5].map((i) => rect(88 + (i % 2) * 2, 76 - i * 9, 24, 9, [C.red, C.green, C.denim, C.yellow, C.purple, C.orange][i]!, 1, C.ink, 1.2)),
+    waShake('kmb-skitsvar', T(56, 40, '?!', 16, HL))),
+  /** A calendar with one date circled in red and a big exclamation mark; an alarm clock rings beside it. */
+  'kmb.superviktig': all(rect(14, 22, 62, 72, C.white, 3, C.ink, 1.8), rect(14, 22, 62, 14, C.red, 3, C.ink, 1.8),
+    ...[0, 1, 2, 3].map((r) => all(...[0, 1, 2, 3].map((c) => rect(20 + c * 14, 42 + r * 12, 8, 7, C.grey2, 1, null)))),
+    waPulse('kmb-superviktig', circle(52, 57, 8, 'none', HL, 2.6)), T(98, 64, '!', 40, HL),
+    waShake('kmb-superviktig2', g('translate(96 92)', circle(0, 0, 12, C.yellow, C.ink, 1.6), circle(-9, -10, 4, C.yellow, C.ink, 1.2), circle(9, -10, 4, C.yellow, C.ink, 1.2), line('M0 0 L0 -7 M0 0 L5 3', C.ink, 1.6))),
+    line('M80 80 l-6 -4 M80 96 l-6 4', C.ink, 1.4)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
