@@ -1,0 +1,141 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kb_plan import vplan, vis
+
+INF = 'informal'
+# befintliga betydelser som flyttas fram
+set_sense('s.sticka.3', explanation={
+  'sv': 'Sticka betyder här att gå därifrån, ofta lite snabbt: Nu sticker jag! Det är vardagligt och betyder ungefär samma sak som dra. Sticka härifrån! kan också låta argt.',
+  'ja': 'ここでの「sticka」は、その{場|ば}を{去|さ}ること、しばしば{少|すこ}し{急|いそ}いで{行|い}くことです：「Nu sticker jag!（もう{行|い}くね！）」。くだけた{言|い}い{方|かた}で、「dra」とほぼ{同|おな}じ{意味|いみ}です。「Sticka härifrån!（ここから{出|で}て{行|い}け！）」は{怒|おこ}っているように{聞|き}こえることもあります。'})
+set_sense('s.orka.2', explanation={
+  'sv': 'Orka betyder här att ha lust eller energi att göra något, ofta med inte: Jag orkar inte diska nu. Man säger det när något känns tråkigt eller jobbigt, inte bara när man är trött i kroppen.',
+  'ja': 'ここでの「orka」は、{何|なに}かをする{気力|きりょく}ややる{気|き}があることで、よく「inte」と{一緒|いっしょ}に{使|つか}います：「Jag orkar inte diska nu（{今|いま}は{皿洗|さらあら}いする{気|き}になれない）」。{体|からだ}が{疲|つか}れているときだけでなく、{何|なに}かが{面倒|めんどう}に{感|かん}じるときにも{言|い}います。'})
+set_sense('s.sticka.1', defSv='Göra ett litet hål i något, eller göra ont, till exempel med en nål.')
+set_sense('s.sticka.4', defSv='Göra kläder, till exempel tröjor, med två långa pinnar.')
+set_sense('s.slöa.1', defSv='Vila och inte göra något särskilt, ofta lite för länge.', usageNote={
+  'sv': 'Slöa är vardagligt. Det låter lite mer negativt än slappa och softa.',
+  'ja': '「slöa」はくだけた{言葉|ことば}です。「slappa」や「softa」より{少|すこ}し{否定的|ひていてき}に{聞|き}こえます。'}, explanation={
+  'sv': 'Slöa betyder att inte göra något alls, ofta utan att tänka på något särskilt. Man slöar framför tv:n eller i soffan. Slappa betyder nästan samma sak men låter mer positivt.',
+  'ja': '「slöa」は、{特|とく}に{何|なに}も{考|かんが}えずに、{何|なに}もしないでだらだらすることです。テレビの{前|まえ}やソファで「slöa」します。「slappa」もほぼ{同|おな}じ{意味|いみ}ですが、もっと{前向|まえむ}きな{響|ひび}きがあります。'})
+set_sense('s.slappa.1', explanation={
+  'sv': 'Slappa betyder att vila och ta det lugnt, till exempel på stranden eller i soffan. Man sover inte, men man gör inget särskilt. Det låter skönt, och det är inte samma sak som att sova.',
+  'ja': '「slappa」は、たとえばビーチやソファで、のんびり{休|やす}むことです。{起|お}きてはいますが、{特|とく}に{何|なに}もしません。{気持|きも}ちのいい{響|ひび}きがあり、「sova（{眠|ねむ}る）」とは{違|ちが}います。'})
+E = [
+v('plugga', '1 pluggar pluggade pluggat plugga', 'A2',
+  s('{勉強|べんきょう}する', 'Studera, läsa till ett prov (vardagligt).', '{勉強|べんきょう}する、{試験|しけん}のために{勉強|べんきょう}する（くだけた{言|い}い{方|かた}）。',
+    'Jag måste plugga till provet i helgen.', '{週末|しゅうまつ}は{試験|しけん}のために{勉強|べんきょう}しなきゃ。',
+    lab='studera', reg=INF, order=1, frame='någon|något',
+    expl=('Plugga är det vanliga ordet för att studera när man pratar: plugga till ett prov, plugga svenska, plugga på universitetet. Studera låter mer formellt. Man kan också säga plugga om att gå i skolan: Han pluggar fortfarande.',
+          '「plugga」は、{話|はな}すときに「{勉強|べんきょう}する」を{意味|いみ}するふつうの{言葉|ことば}です：「plugga till ett prov（{試験|しけん}{勉強|べんきょう}をする）」「plugga svenska（スウェーデン{語|ご}を{勉強|べんきょう}する）」「plugga på universitetet（{大学|だいがく}で{学|まな}ぶ）」。「studera」はもっとかたい{響|ひび}きです。「Han pluggar fortfarande（{彼|かれ}はまだ{学生|がくせい}だ）」のように、{学校|がっこう}に{通|かよ}っているという{意味|いみ}でも{使|つか}います。'),
+    note=('Plugga passar nästan överallt när man pratar. I en ansökan skriver man studera.',
+          '「plugga」は{話|はな}し{言葉|ことば}ならほとんどどこでも{使|つか}えます。{申込書|もうしこみしょ}などでは「studera」と{書|か}きます。'),
+    ex2=('Hon pluggade två år i Lund.', '{彼女|かのじょ}はルンドで2{年間|ねんかん}{勉強|べんきょう}した。')),
+  s('（{穴|あな}を）ふさぐ', 'Stänga ett hål med en plugg.', '{栓|せん}などで{穴|あな}をふさぐ。',
+    'Han pluggade igen hålet i väggen.', '{彼|かれ}は{壁|かべ}の{穴|あな}をふさいだ。',
+    lab='stänga ett hål', order=2, lv='B2',
+    expl=('I den här betydelsen handlar plugga om ett hål: man sätter något i hålet så att det blir stängt. Man säger oftast plugga igen.',
+          'この{意味|いみ}の「plugga」は{穴|あな}に{関係|かんけい}があり、{穴|あな}に{何|なに}かを{入|い}れてふさぐことです。たいてい「plugga igen」と{言|い}います。')),
+  inv=('SO', 1)),
+v('softa', '1 softar softade softat softa', 'B1',
+  s('まったりする、くつろぐ', 'Ta det lugnt och ha det skönt, ofta med vänner (slang).', '{友|とも}だちなどと、のんびりくつろぐ（スラング）。',
+    'Kom hit och softa lite!', 'こっちに{来|き}て、ちょっとまったりしなよ！',
+    lab='slang', reg=INF,
+    expl=('Softa betyder att ta det lugnt och ha det skönt, ofta tillsammans med andra: softa i parken, softa hemma. Det låter positivt, mer än slöa. Ordet kommer från engelskans soft.',
+          '「softa」は、{公園|こうえん}や{家|いえ}で、たいてい{誰|だれ}かと{一緒|いっしょ}にのんびり{気持|きも}ちよく{過|す}ごすことです：「softa i parken」「softa hemma」。「slöa」よりも{前向|まえむ}きな{響|ひび}きです。{英語|えいご}の「soft」から{来|き}た{言葉|ことば}です。'),
+    note=('Säg softa bara med vänner. Det passar inte i ett mejl till en lärare.',
+          '「softa」は{友|とも}だちとの{会話|かいわ}だけで{使|つか}います。{先生|せんせい}へのメールには{合|あ}いません。')),
+  inv='SO'),
+v('dra', '4 drar drog dragit dra pp=dragen', 'A2',
+  s('{引|ひ}く、{引|ひ}っ{張|ぱ}る', 'Ta tag i något och få det att komma mot sig.', '{何|なに}かをつかんで、{自分|じぶん}のほうへ{動|うご}かす。',
+    'Dra i dörren, inte tryck!', 'ドアは{押|お}すんじゃなくて{引|ひ}いて！',
+    lab='mot sig', order=1, frame='någon|i något',
+    expl=('Dra är motsatsen till trycka: man drar en dörr mot sig, drar en väska efter sig eller drar i ett rep.',
+          '「dra」は「trycka（{押|お}す）」の{反対|はんたい}です。ドアを{手前|てまえ}に{引|ひ}く、かばんを{引|ひ}いて{歩|ある}く、ロープを{引|ひ}っ{張|ぱ}る、などに{使|つか}います。'),
+    ex2=('Hon drog väskan efter sig till bussen.', '{彼女|かのじょ}はかばんを{引|ひ}いてバスまで{行|い}った。')),
+  s('{行|い}く、{帰|かえ}る、{出|で}る', 'Gå därifrån (vardagligt).', 'その{場|ば}を{去|さ}る、{出|で}かける（くだけた{言|い}い{方|かた}）。',
+    'Nu drar jag. Vi ses i morgon!', 'じゃあ{行|い}くね。また{明日|あした}！',
+    lab='gå därifrån', reg=INF, order=2, lv='B1',
+    expl=('Dra betyder här att gå, ofta hem eller vidare till något annat: Nu drar jag. Ska vi dra? Man kan också säga vart man drar: Vi drar till stan. Sticka betyder nästan samma sak, men dra är vanligare.',
+          'ここでの「dra」は、{家|いえ}や{次|つぎ}の{場所|ばしょ}へ「{行|い}く」ことです：「Nu drar jag（もう{行|い}くね）」「Ska vi dra?（そろそろ{行|い}こうか）」。「Vi drar till stan（{町|まち}に{行|い}こう）」のように{行|い}き{先|さき}も{言|い}えます。「sticka」もほぼ{同|おな}じ{意味|いみ}ですが、「dra」のほうがよく{使|つか}われます。'),
+    note=('Dra om att gå passar med vänner och kollegor man känner. På ett möte säger man hellre: Jag måste gå nu.',
+          '「{行|い}く」の{意味|いみ}の「dra」は、{友|とも}だちや{親|した}しい{同僚|どうりょう}との{会話|かいわ}で{使|つか}います。{会議|かいぎ}では「Jag måste gå nu」と{言|い}うほうがよいです。')),
+  s('（{人|ひと}を）{引|ひ}きつける', 'Få många människor att komma.', '{多|おお}くの{人|ひと}を{集|あつ}める。',
+    'Konserten drog mycket folk.', 'そのコンサートにはたくさんの{人|ひと}が{集|あつ}まった。',
+    lab='locka', order=3, lv='B1',
+    expl=('Om något drar folk kommer många människor dit, till exempel en konsert, en film eller en fest.',
+          '「dra folk」は、コンサートや{映画|えいが}、パーティーなどにたくさんの{人|ひと}が{来|く}ることです。')),
+  s('（{冗談|じょうだん}などを）{言|い}う', 'Berätta en rolig historia eller ett skämt.', 'おもしろい{話|はなし}や{冗談|じょうだん}を{言|い}う。',
+    'Pappa drog ett skämt vid middagen.', 'お{父|とう}さんは{夕食|ゆうしょく}のときに{冗談|じょうだん}を{言|い}った。',
+    lab='berätta', order=4, lv='B1', reg=INF,
+    expl=('Man drar ett skämt eller en historia när man berättar den för andra, ofta för att få dem att skratta.',
+          '「dra ett skämt（{冗談|じょうだん}を{言|い}う）」「dra en historia（{話|はなし}をする）」は、たいてい{人|ひと}を{笑|わら}わせるために{話|はな}すことです。')),
+  inv=('SO', 1)),
+v('snacka', '1 snackar snackade snackat snacka', 'B1',
+  s('しゃべる', 'Prata (vardagligt).', '{話|はな}す、おしゃべりする（くだけた{言|い}い{方|かた}）。',
+    'Vi satt i parken och snackade hela kvällen.', '{私|わたし}たちは{一晩中|ひとばんじゅう}{公園|こうえん}に{座|すわ}っておしゃべりした。',
+    lab='prata', reg=INF, order=1, frame='någon|med någon om något',
+    expl=('Snacka betyder prata och används mycket bland vänner: snacka med någon, snacka om något. Vi snackas! betyder att man ska prata igen senare. Prata passar överallt, snacka mest när man pratar fritt.',
+          '「snacka」は「prata（{話|はな}す）」のことで、{友|とも}だちの{間|あいだ}でよく{使|つか}います：「snacka med någon（{誰|だれ}かとしゃべる）」「snacka om något（{何|なに}かについてしゃべる）」。「Vi snackas!」は「またあとで{話|はな}そう」という{意味|いみ}です。「prata」はどこでも{使|つか}えますが、「snacka」はおもにくだけた{会話|かいわ}で{使|つか}います。'),
+    note=('Snacka passar med vänner och kollegor man känner, inte i en formell text.',
+          '「snacka」は{友|とも}だちや{親|した}しい{同僚|どうりょう}との{会話|かいわ}で{使|つか}い、かたい{文章|ぶんしょう}では{使|つか}いません。')),
+  s('なんて〜だ！', 'Snacka om …! säger man när något är väldigt mycket så.', '{何|なに}かが{本当|ほんとう}にそうだと{強|つよ}く{感嘆|かんたん}して{言|い}う。',
+    'Snacka om tur!', 'なんてラッキーなんだ！',
+    lab='snacka om!', reg=INF, order=2, lv='B1',
+    note=('Betydelsen finns i uttrycket Snacka om …!, till exempel Snacka om tur!', 'この{意味|いみ}は「Snacka om …!」の{形|かたち}で{使|つか}います：「Snacka om tur!（なんてラッキー！）」。'),
+    expl=('Snacka om och ett ord visar att man tycker att något är väldigt tydligt: Snacka om tur! betyder ungefär vilken tur!',
+          '「Snacka om ＋{言葉|ことば}」は、{何|なに}かが{本当|ほんとう}にそうだと{強|つよ}く{感|かん}じていることを{表|あらわ}します。「Snacka om tur!」は「なんてラッキー！」という{意味|いみ}です。')),
+  inv='SO'),
+v('kolla in', '1 kollar_in kollade_in kollat_in kolla_in', 'B1',
+  s('ちょっと{見|み}る、チェックする', 'Titta på något intressant (vardagligt).', 'おもしろいものを{見|み}る（くだけた{言|い}い{方|かた}）。',
+    'Kolla in den här filmen!', 'この{動画|どうが}、{見|み}てみて！',
+    reg=INF, lab='vardagligt', frame='någon|något',
+    expl=('Kolla in betyder att titta på något för att det är intressant, roligt eller nytt: kolla in en film, kolla in en ny affär. Kolla utan in betyder oftare att man kontrollerar något.',
+          '「kolla in」は、おもしろいもの、{楽|たの}しいもの、{新|あたら}しいものを{見|み}ることです：「kolla in en film（{動画|どうが}を{見|み}る）」「kolla in en ny affär（{新|あたら}しい{店|みせ}をのぞく）」。「in」のない「kolla」は、{何|なに}かを{確|たし}かめるという{意味|いみ}のことが{多|おお}いです。'),
+    note=('Kolla in passar med vänner. I en text skriver man titta på.',
+          '「kolla in」は{友|とも}だちとの{会話|かいわ}で{使|つか}います。{文章|ぶんしょう}では「titta på」と{書|か}きます。')),
+  inv='SO'),
+v('palla', '1 pallar pallade pallat palla', 'B1',
+  s('（〜する）{気力|きりょく}がある', 'Orka eller ha lust att göra något, oftast med inte (slang).', '{何|なに}かをする{気力|きりょく}ややる{気|き}がある。たいてい{否定|ひてい}で{使|つか}う（スラング）。',
+    'Jag pallar inte plugga mer i dag.', '{今日|きょう}はもう{勉強|べんきょう}する{気力|きりょく}がない。',
+    lab='orka', reg=INF, order=1,
+    expl=('Palla betyder ungefär samma sak som orka, men det är slang: Jag pallar inte! betyder att man inte har lust eller energi. Man använder det nästan bara med inte eller i frågor: Pallar du?',
+          '「palla」は「orka（{気力|きりょく}がある）」とほぼ{同|おな}じ{意味|いみ}ですが、スラングです。「Jag pallar inte!」は「やる{気|き}が{出|で}ない、もう{無理|むり}」という{意味|いみ}です。ほとんど「inte」と{一緒|いっしょ}か、「Pallar du?（いける？）」のような{質問|しつもん}で{使|つか}います。'),
+    note=('Säg palla bara med vänner. Till en lärare säger man orka.',
+          '「palla」は{友|とも}だちとの{会話|かいわ}だけで{使|つか}います。{先生|せんせい}には「orka」と{言|い}います。')),
+  s('（{果物|くだもの}を）こっそり{取|と}る', 'Ta frukt från någon annans träd utan lov.', '{他人|たにん}の{木|き}から{無断|むだん}で{果物|くだもの}を{取|と}る。',
+    'När vi var små pallade vi äpplen hos grannen.', '{小|ちい}さいころ、{隣|となり}の{家|いえ}のりんごをこっそり{取|と}ったものだ。',
+    lab='ta frukt', reg=INF, order=2, lv='B2',
+    expl=('Att palla äpplen är något som barn gör: de tar äpplen från grannens träd utan att fråga. Man säger nästan alltid palla äpplen eller palla päron.',
+          '「palla äpplen」は{子|こ}どもがすることで、{聞|き}かずに{隣|となり}の{家|いえ}の{木|き}からりんごを{取|と}ることです。ほとんどいつも「palla äpplen」や「palla päron」と{言|い}います。')),
+  inv='SO'),
+]
+words = ['s.plugga.1', 's.softa.1', 's.dra.2', 's.sticka.3', 's.snacka.1', 's.slappa.1', 's.slöa.1', 's.kolla-in.1', 's.palla.1', 's.orka.2']
+reading = ('Plugga eller softa?', [
+  'Det är lördag, och Yuki har ett prov på måndag. Hon sitter i köket och pluggar. Då ringer Johan. – Hej! Vi sitter i parken och snackar. Kom hit och softa lite!',
+  '– Jag pallar inte i dag, säger Yuki. Jag måste plugga. – Okej, säger Johan. Men du kan inte plugga hela dagen.',
+  'Efter två timmar orkar Yuki inte läsa mer. Hon går till parken. Johan och Sara ligger på en filt och slappar i solen. Sara tittar upp mot himlen och gör ingenting alls. – Hon slöar bara, säger Johan.',
+  '– Kolla in den här, säger Johan och visar en film på mobilen. Det är en katt som spelar piano. Alla skrattar.',
+  'Klockan fem säger Yuki: – Nu drar jag. Jag har mer att plugga. – Vi sticker också, säger Sara. Det börjar bli kallt.'],
+  [ch('q1', 'detail', 'Varför stannar Yuki hemma först?', ['Hon har ett prov på måndag', 'Hon är sjuk', 'Det regnar', 'Johan ringer inte'],
+      'Det är lördag, och Yuki har ett prov på måndag.', 'ユキは{月曜日|げつようび}に{試験|しけん}があります。'),
+   ch('q2', 'usage', 'Vad menar Yuki med ”Jag pallar inte i dag”?', ['Hon orkar inte gå till parken', 'Hon vill gärna komma', 'Hon har ingen mobil', 'Hon är i parken'],
+      '– Jag pallar inte i dag, säger Yuki.', '「pallar inte」は「{気力|きりょく}がない」という{意味|いみ}です。'),
+   ch('q3', 'detail', 'Vad gör Johan och Sara i parken?', ['De vilar i solen', 'De spelar fotboll', 'De pluggar', 'De lagar mat'],
+      'Johan och Sara ligger på en filt och slappar i solen.', 'ふたりは{日|ひ}なたでのんびりしています。'),
+   ch('q4', 'usage', 'Vad vill Johan när han säger ”kolla in den här”?', ['Att de tittar på en film', 'Att de går hem', 'Att de pluggar', 'Att de ringer Yuki'],
+      '– Kolla in den här, säger Johan och visar en film på mobilen.', '「kolla in」は「{見|み}てみて」という{意味|いみ}です。'),
+   tf('q5', 'inference', 'Yuki stannar i parken hela kvällen.', False,
+      '– Nu drar jag.', 'ユキは5{時|じ}に{帰|かえ}ります。')])
+conv = ('Ni pratar om helgen: vad ni har pluggat och hur ni har softat.',
+        ['Var pluggar du helst, och hur länge orkar du plugga?', 'Var brukar du softa med dina kompisar?',
+         'Vad pallar du inte göra på en söndag?', 'Vad säger du när du vill dra hem från en fest?'])
+kmod('plugga-softa-och-dra', '{勉強|べんきょう}する・まったりする・{帰|かえ}る',
+     'Hur man på vardaglig svenska säger att man pluggar, tar det lugnt, pratar, inte orkar eller vill gå därifrån, så som vänner pratar.',
+     '{勉強|べんきょう}する、のんびりする、おしゃべりする、やる{気|き}がない、そろそろ{帰|かえ}りたい、ということを、{友|とも}だちどうしのくだけたスウェーデン{語|ご}で{言|い}う{方法|ほうほう}を{学|まな}びます。',
+     'B1', words, reading, conv, E)
+vplan(animation=['s.plugga.1', 's.softa.1', 's.dra.2', 's.sticka.3', 's.snacka.1', 's.kolla-in.1', 's.palla.1', 's.orka.2'])
+vis([('plugga', 'plugga', 'qa'), ('softa', 'vila', 'a', {'confusableWith': ['s.slappa.1', 's.slöa.1']}),
+     ('dra.2', 'ga', 'a', {'confusableWith': ['s.sticka.3']}), ('sticka.3', 'ga', 'a', {'confusableWith': ['s.dra.2']}),
+     ('snacka', 'prata', 'qa'), ('kolla-in', 'titta', 'qa'),
+     ('palla', 'orka', 'a', {'confusableWith': ['s.orka.2']}), ('orka.2', 'orka', 'a', {'confusableWith': ['s.palla.1']})])
