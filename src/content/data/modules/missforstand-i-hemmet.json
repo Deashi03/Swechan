@@ -1,19 +1,21 @@
 {
  "id": "m.missforstand-i-hemmet",
  "contentVersion": 2,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-13",
  "titleSv": "Missförstånd i hemmet",
  "titleJa": "{家|いえ}での{誤解|ごかい}",
- "descriptionSv": "Lär dig prata om missförstånd hemma: när man hör eller förstår fel, och hur man frågar och förklarar så att alla förstår.",
- "descriptionJa": "{家|いえ}での{誤解|ごかい}について{話|はな}せるようになります。{聞|き}き{間違|まちが}いや{勘違|かんちが}いをしたとき、みんなが{分|わ}かるようにどう{聞|き}いてどう{説明|せつめい}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta om när du har hört eller förstått fel, och be om och ge en tydligare förklaring så att alla förstår.",
+ "descriptionJa": "{聞|き}き{間違|まちが}えたり{誤解|ごかい}したりしたことを{話|はな}し、みんながわかるように、もっとはっきりした{説明|せつめい}を{頼|たの}んだりしたりできるようになります。",
  "categoryId": "R01-A04-T06",
  "tags": [
   "vardag",
   "problem",
   "kommunikation"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.hjalpa-en-van-att-flytta"
+ ],
  "related": [],
  "recommendedOrder": 400.076,
  "words": [
@@ -61,12 +63,12 @@
  "reading": {
   "titleSv": "Mjölk eller mjöl?",
   "paragraphs": [
-   "Aiko ringer Erik från jobbet. ”Kan du köpa mjöl?” Erik uppfattar inte riktigt vad hon säger. Han hör fel och köper mjölk.",
-   "När Aiko kommer hem blir det ett missförstånd. ”Varför köpte du mjölk?” – ”Du sa ju mjölk!” – ”Nej, du missförstod mig.”",
-   "De pratar förbi varandra en stund. Erik tror att Aiko syftar på mjölken i kylen, men hon menar kakan som hon ska baka.",
-   "”Kan du upprepa vad du sa i telefon?” frågar Erik. ”Får jag förtydliga? Mjöl, inte mjölk”, säger Aiko. Nu kan de reda ut saken.",
-   "Samma kväll är det Leo som tar fel på väskorna. Han förväxlar sin väska med Mias. Han blandar ihop allt i den. Vems böcker är vems? Det är oklart.",
-   "”Du lyssnar aldrig”, säger Aiko till Erik – men bara på skämt. ”Menar du det på allvar?” – ”Nej då!” Och de skrattar."
+   "Aiko ringer Erik från jobbet. – Kan du köpa mjöl i affären? Det är mycket ljud på bussen, och Erik hör fel. Han köper mjölk.",
+   "När Aiko kommer hem ser hon mjölken på bordet. – Varför köpte du mjölk? – Du sa ju mjölk! – Nej, du missförstod mig.",
+   "De pratar förbi varandra en stund. Erik tror att Aiko syftar på mjölken i kylen, men hon menar kakan som hon ska baka. Det är oklart för dem båda vad den andra menar.",
+   "– Får jag förtydliga? säger Aiko. Jag ska baka en kaka, och då behöver jag mjöl, inte mjölk. Nu kan de reda ut saken.",
+   "Samma kväll blir det fel igen. Leo tar fel på väskorna och lägger sina böcker i Mias väska. Barnen har likadana väskor, och Leo blandar ihop dem hela tiden.",
+   "– Du lyssnar aldrig, säger Aiko till Erik, men bara på skämt. Han skrattar och lovar att köpa mjöl i morgon."
   ],
   "questions": [
    {
@@ -77,70 +79,64 @@
     "options": [
      "Mjölk",
      "Bröd",
-     "Ägg",
+     "Socker",
      "Mjöl"
     ],
     "correctIndex": 3,
-    "explanationSv": "”Kan du köpa mjöl?”",
-    "explanationJa": "{小麦粉|こむぎこ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad köpte Erik?",
-    "options": [
-     "Mjöl",
-     "Mjölk",
-     "En kaka",
-     "Socker"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han hör fel och köper mjölk.",
-    "explanationJa": "{牛乳|ぎゅうにゅう}を{買|か}いました。"
+    "explanationSv": "Jag ska baka en kaka, och då behöver jag mjöl, inte mjölk.",
+    "explanationJa": "ケーキを{焼|や}くので、{牛乳|ぎゅうにゅう}ではなく{小麦粉|こむぎこ}が{必要|ひつよう}でした。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik och Aiko reder ut saken.",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Erik köpte mjölk eftersom han inte hörde riktigt vad Aiko sa.",
     "correct": true,
-    "explanationSv": "Nu kan de reda ut saken.",
-    "explanationJa": "{誤解|ごかい}は{解|と}けました。"
+    "explanationSv": "Det är mycket ljud på bussen, och Erik hör fel.",
+    "explanationJa": "バスの{中|なか}がうるさくて、エリックは{聞|き}き{間違|まちが}えました。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Aiko frågar: ”Får jag förtydliga?” Vad gör hon sedan?",
+    "options": [
+     "Hon pratar om något helt annat.",
+     "Hon slutar prata med Erik.",
+     "Hon säger samma sak igen på ett tydligare sätt.",
+     "Hon säger något bara på skämt."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Jag ska baka en kaka, och då behöver jag mjöl, inte mjölk.",
+    "explanationJa": "「förtydliga」は、わかりやすく{言|い}い{直|なお}すことです。アイコは{何|なに}が{必要|ひつよう}なのかをはっきり{説明|せつめい}します。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Leo?",
-    "options": [
-     "Förväxlar väskorna",
-     "Köper mjöl",
-     "Bakar en kaka",
-     "Ringer Aiko"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Han förväxlar sin väska med Mias.",
-    "explanationJa": "かばんを{取|と}り{違|ちが}えます。"
+    "statementSv": "Leo lägger sina böcker i sin egen väska.",
+    "correct": false,
+    "explanationSv": "Leo tar fel på väskorna och lägger sina böcker i Mias väska.",
+    "explanationJa": "レオはかばんを{間違|まちが}えて、ミアのかばんに{本|ほん}を{入|い}れました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko är riktigt arg på Erik i slutet.",
+    "statementSv": "Aiko är arg på Erik på riktigt i slutet.",
     "correct": false,
-    "explanationSv": "Hon säger det bara på skämt, och de skrattar.",
-    "explanationJa": "{冗談|じょうだん}で{言|い}っただけで、{二人|ふたり}は{笑|わら}います。"
+    "explanationSv": "– Du lyssnar aldrig, säger Aiko till Erik, men bara på skämt.",
+    "explanationJa": "アイコは{冗談|じょうだん}で{言|い}っているだけで、{本気|ほんき}で{怒|おこ}ってはいません。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om missförstånd: när ni har hört fel, missförstått någon eller pratat förbi varandra, och hur ni redde ut det.",
   "discussionPoints": [
-   "Har du hört fel på ett svenskt ord någon gång?",
+   "Har du hört fel på ett svenskt ord någon gång? Vad hände?",
    "Vilka svenska ord blandar du ihop?",
-   "Vad säger du när du inte uppfattar vad någon säger?",
-   "Är det lätt att se om någon menar något på skämt eller på allvar?"
+   "Vad säger du när du inte förstår vad någon syftar på?",
+   "Är det lätt att höra om någon säger något på skämt på svenska?"
   ]
  },
  "standard": 2
