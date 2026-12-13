@@ -3,16 +3,17 @@
  "contentVersion": 13,
  "updatedAt": "2026-12-13",
  "titleSv": "Att tolka en lagtext",
- "titleJa": "{条文|じょうぶん}を{解釈|かいしゃく}する",
- "descriptionSv": "Du lär dig hitta rätt ställe i en lag och förstå hur den är uppbyggd, och hur jurister resonerar när ordalydelsen inte räcker: huvudregler och undantag, lagens syfte och tolkning genom analogi eller motsatsvis.",
- "descriptionJa": "{法律|ほうりつ}の{中|なか}で{正|ただ}しい{箇所|かしょ}を{見|み}つけ、その{構成|こうせい}を{理解|りかい}することを{学|まな}びます。また、{文言|もんごん}だけではわからないときに{法律家|ほうりつか}がどう{考|かんが}えるか（{原則|げんそく}と{例外|れいがい}、{法律|ほうりつ}の{目的|もくてき}、{類推|るいすい}や{反対解釈|はんたいかいしゃく}）も{学|まな}びます。",
+ "titleJa": "{法律|ほうりつ}の{条文|じょうぶん}を{解釈|かいしゃく}する",
+ "descriptionSv": "Lär dig läsa och tolka en lagtext: hitta rätt ställe, förstå vilken sorts regel det är och vad den leder till.",
+ "descriptionJa": "{法律|ほうりつ}の{条文|じょうぶん}を{読|よ}んで{解釈|かいしゃく}し、{正|ただ}しい{箇所|かしょ}を{見|み}つけ、どんな{種類|しゅるい}の{規定|きてい}で、どんな{結果|けっか}をもたらすかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T01",
  "tags": [
-  "juridik",
-  "lagtolkning"
+  "juridik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.juridiska-begrepp"
+ ],
  "related": [],
  "recommendedOrder": 1400.5057,
  "words": [
@@ -58,107 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Får katten följa med?",
+  "titleSv": "Hur man läser en lag",
   "paragraphs": [
-   "Den här kvällen får deltagarna öva på att tolka en lagtext. Anders visar en påhittad regel från en kommun: ”Det är förbjudet att ta med hundar in i parken.” Regeln står i andra kapitlet, paragraf 4, första stycket.",
-   "– Först läser vi ordalydelsen, säger Anders. Vad står det exakt? Ibland definierar lagen själv vad ett ord betyder, men här gör den inte det.",
-   "– Sedan frågar vi efter syftet. Varför finns regeln? Kanske för att barn ska kunna leka utan att bli rädda. Huvudregeln är alltså att hundar inte får vara i parken. Men i andra stycket finns ett undantag för hundar som arbetar, till exempel hos polisen.",
-   "– Får man ta med en katt då? frågar Aiko. – Det är ett gränsfall, svarar Anders. Motsatsvis kan man säga att regeln bara gäller hundar, så katter är tillåtna. Men genom analogi kan man också säga att regeln bör gälla alla djur som kan skrämma barn. Lagtexten är alltså tvetydig.",
-   "– En domstol måste tolka lagen och sedan tillämpa den, och den väljer den tolkning som passar syftet bäst. Men man får aldrig använda analogi för att straffa någon. Och kom ihåg: hitta alltid rätt lagrum först! säger Anders och ler."
+   "En lag består av paragrafer. Varje paragraf har ett nummer och skrivs med §, till exempel 4 §. När en jurist vill visa var en regel står, talar hon om vilket lagrum det gäller. När en myndighet fattar ett beslut ska den ofta skriva vilket lagrum beslutet bygger på.",
+   "När man tolkar en lag börjar man med ordalydelsen, alltså exakt vilka ord som står i texten. Om orden är tydliga är det oftast de som gäller. Men ibland är ordalydelsen oklar. Då måste man fundera på vad lagen vill uppnå.",
+   "Det är också viktigt att veta vilken sorts regel det är. En tvingande regel gäller även om parterna har kommit överens om något annat i ett avtal. Många lagar som skyddar konsumenter är tvingande. En dispositiv regel gäller bara om avtalet inte säger något annat. Parterna kan alltså själva välja bort den.",
+   "Ett avtal har rättsverkan, det vill säga att det leder till rättigheter och skyldigheter enligt lagen. Lagen skyddar ofta den som har handlat i god tro, alltså utan att veta att något var fel. Om du köper en cykel i god tro och senare får veta att någon hade tagit den från en annan person, kan du inte straffas, men du kan ändå behöva lämna tillbaka cykeln.",
+   "Tiden spelar också roll. Många skulder preskriberas efter tio år, om den som har lånat ut pengarna inte har krävt tillbaka dem. Det finns också presumtioner. Den mest kända är att den som anklagas för ett brott räknas som om hon inte har gjort det, tills en domstol har kommit fram till något annat. Allt detta finns för att domstolarna ska kunna döma enligt lag och rätt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var står regeln om hundar?",
+    "promptSv": "Var börjar man när man tolkar en lag?",
     "options": [
-     "I första kapitlet, paragraf 2",
-     "I andra kapitlet, paragraf 4",
-     "I en lagkommentar",
-     "I EU-rätten"
+     "Med ordalydelsen",
+     "Med lagar i andra länder",
+     "Med det man själv tycker",
+     "Med det sista stycket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Regeln står i andra kapitlet, paragraf 4, första stycket.",
-    "explanationJa": "{規則|きそく}は{第|だい}2{章|しょう}{第|だい}4{条|じょう}{第|だい}1{項|こう}にあります。"
+    "correctIndex": 0,
+    "explanationSv": "När man tolkar en lag börjar man med ordalydelsen, alltså exakt vilka ord som står i texten.",
+    "explanationJa": "{法律|ほうりつ}を{解釈|かいしゃく}するときは、まず{文言|もんごん}、つまり{書|か}かれているそのままの{言葉|ことば}から{始|はじ}めます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder ordalydelse?",
-    "options": [
-     "Varför regeln finns",
-     "Hur gammal lagen är",
-     "Exakt vilka ord som står i texten",
-     "Vem som har skrivit lagen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Först läser vi ordalydelsen … Vad står det exakt?",
-    "explanationJa": "「ordalydelse」は{書|か}かれたとおりの{言葉|ことば}です。"
+    "focus": "detail",
+    "statementSv": "En dispositiv regel gäller även om avtalet säger något annat.",
+    "correct": false,
+    "explanationSv": "En dispositiv regel gäller bara om avtalet inte säger något annat.",
+    "explanationJa": "{任意規定|にんいきてい}は、{契約|けいやく}に{別|べつ}のことが{書|か}かれていない{場合|ばあい}だけ{適用|てきよう}されます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan regeln finnas, enligt Anders?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Läs … 5 i lagen.",
     "options": [
-     "För att hundar ska få mer plats",
-     "För att barn ska kunna leka utan att bli rädda",
-     "För att kommunen vill få in pengar",
-     "För att katter inte tycker om hundar"
+     "paragraf",
+     "ordalydelse",
+     "presumtion",
+     "rättsverkan"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Kanske för att barn ska kunna leka utan att bli rädda.",
-    "explanationJa": "{子|こ}どもが{怖|こわ}がらずに{遊|あそ}べるようにするためかもしれません。"
+    "correctIndex": 0,
+    "explanationSv": "Varje paragraf har ett nummer och skrivs med §, till exempel 4 §.",
+    "explanationJa": "{番号|ばんごう}のついた{法律|ほうりつ}の{部分|ぶぶん}は「paragraf（{条|じょう}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Enligt en motsatsvis tolkning är katter förbjudna i parken.",
-    "correct": false,
-    "explanationSv": "Motsatsvis kan man säga att regeln bara gäller hundar, så katter är tillåtna.",
-    "explanationJa": "{反対解釈|はんたいかいしゃく}では、ねこは{許|ゆる}されます。"
+    "focus": "inference",
+    "statementSv": "Ett avtal kan inte ta bort en regel som skyddar konsumenter.",
+    "correct": true,
+    "explanationSv": "Många lagar som skyddar konsumenter är tvingande.",
+    "explanationJa": "{消費者|しょうひしゃ}を{守|まも}る{法律|ほうりつ}の{多|おお}くは{強行規定|きょうこうきてい}なので、{契約|けいやく}でなくすことはできません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Anders menar att samma lagtext kan tolkas på mer än ett sätt.",
-    "correct": true,
-    "explanationSv": "Lagtexten är alltså tvetydig.",
-    "explanationJa": "{同|おな}じ{条文|じょうぶん}でも{解釈|かいしゃく}が{分|わ}かれることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Svenska lagar delas in i kapitel, paragrafer och stycken, och man hänvisar till exempel till ”2 kap. 4 § första stycket”.",
-    "source": "Riksdagen (riksdagen.se), Svensk författningssamling",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid lagtolkning används bland annat ordalydelsen, förarbetena och lagens syfte, samt analogisk och motsatsvis tolkning.",
-    "source": "Nationalencyklopedin, uppslagsordet ”lagtolkning”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enligt legalitetsprincipen får straffbestämmelser inte tillämpas analogt till nackdel för den misstänkte.",
-    "source": "Brottsbalken 1 kap. 1 §; regeringsformen 2 kap. 10 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Vad händer med den som i god tro köper en cykel som någon har tagit från en annan person?",
+    "options": [
+     "Hon straffas inte, men kan behöva lämna tillbaka cykeln",
+     "Hon straffas lika hårt som den som tog cykeln",
+     "Hon får alltid behålla cykeln",
+     "Hon får pengar av polisen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om du köper en cykel i god tro och senare får veta att någon hade tagit den från en annan person, kan du inte straffas, men du kan ändå behöva lämna tillbaka cykeln.",
+    "explanationJa": "{盗品|とうひん}だと{知|し}らずに{買|か}った{人|ひと}は{罰|ばっ}せられませんが、{自転車|じてんしゃ}を{返|かえ}さなければならないことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni övar på att tolka regler och diskuterar svåra fall.",
+  "scenarioSv": "Ni läser en kort lagtext tillsammans och försöker förstå den.",
   "discussionPoints": [
-   "Får man ta med en katt in i parken, tycker du? Varför?",
-   "Kan du komma på en regel i vardagen som är tvetydig?",
-   "Vad är viktigast när man tolkar en regel: ordalydelsen eller syftet?",
-   "Har du varit med om ett gränsfall, till exempel på jobbet eller i skolan?"
+   "Har du läst en lagtext någon gång? Var den lätt eller svår att förstå?",
+   "Varför tror du att lagar som skyddar konsumenter är tvingande?",
+   "Är det rättvist att skulder och brott kan preskriberas? Varför eller varför inte?",
+   "Hur skriver man en paragraf i en japansk lag?"
   ]
  },
  "standard": 2
