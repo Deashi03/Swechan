@@ -1,19 +1,18 @@
 {
  "id": "m.hemnatverkets-sakerhet",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Hemnätverkets säkerhet",
- "titleJa": "{家庭|かてい}ネットワークのセキュリティ",
- "descriptionSv": "Du lär dig att skydda nätverket hemma: varför du ska byta lösenord på routern, hur gäster och barn kan använda nätet på ett säkert sätt och hur du skyddar dina uppgifter när du sitter på ett kafé eller ett tåg.",
- "descriptionJa": "{家|いえ}のネットワークを{守|まも}る{方法|ほうほう}を{学|まな}びます。ルーターのパスワードを{変|か}えるべき{理由|りゆう}、お{客|きゃく}さんや{子|こ}どもが{安全|あんぜん}にネットを{使|つか}う{方法|ほうほう}、カフェや{電車|でんしゃ}で{自分|じぶん}の{情報|じょうほう}を{守|まも}る{方法|ほうほう}がわかるようになります。",
+ "titleJa": "{家庭|かてい}のネットワークの{安全|あんぜん}",
+ "descriptionSv": "Lär dig förklara hur man skyddar nätverket hemma mot obehöriga och vad man gör när man får hjälp av kundtjänst.",
+ "descriptionJa": "{家|いえ}のネットワークを{権限|けんげん}のない{人|ひと}からどう{守|まも}るか、そしてカスタマーサービスに{助|たす}けてもらうときにどうするかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
-  "datorer",
-  "internet",
   "nätverk",
-  "säkerhet"
+  "säkerhet",
+  "teknik"
  ],
- "level": "B2",
+ "level": "B1",
  "prerequisites": [
   "m.natverksproblem"
  ],
@@ -62,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vem använder vårt wifi?",
+  "titleSv": "Teknikern kommer hem",
   "paragraphs": [
-   "Naoko och Oskar bor med sina två barn i en lägenhet i Göteborg. En kväll tittar Oskar i routerns app. Där står det att tolv enheter är uppkopplade, men familjen har bara sju.",
-   "Det visar sig att de aldrig har bytt routerns standardlösenord. Det står på en lapp under routern och är lätt att gissa. Kanske snyltar en granne på deras wifi? Eller är det något värre, en hackare som har gjort ett dataintrång?",
-   "Oskar byter lösenordet direkt. Han uppdaterar också routerns programvara och kontrollerar att brandväggen är på. Nu kan inga obehöriga personer komma in. Han märker också att familjens övervakningskamera vid dörren fortfarande har ett enkelt lösenord, så han byter det också.",
-   "När vänner kommer på besök får de använda gästnätverket. Då kommer de ut på internet, men inte åt familjens andra enheter. På barnens surfplattor slår Naoko på föräldrakontroll, så att barnen inte kan se vad som helst.",
-   "Naoko reser mycket i jobbet och använder ofta offentligt wifi på tåg och kaféer. – Där kan någon ibland avlyssna det du skickar, säger Oskar. Därför använder Naoko nu ett VPN som krypterar allt. Så kan hon skydda sina uppgifter även när hon inte är hemma."
+   "Alis internet har varit långsamt i flera veckor. Han ringer kundtjänst och får ett ärendenummer, så att han kan följa sitt ärende. Två dagar senare kommer en tekniker hem till honom.",
+   "Teknikern ställer tillbaka routern till fabriksinställningarna. Sedan frågar hon om Ali har bytt lösenordet. Det har han inte. Han använder fortfarande standardlösenordet som står på lappen under routern. – Det är farligt, säger teknikern. Sådana lösenord kan vara lätta att gissa, och då kan obehöriga komma in i ditt nätverk.",
+   "En hackare som kommer in i nätverket kan se allt som ligger på det. Det gäller också Alis övervakningskamera vid dörren. Att ta sig in i någon annans dator eller nätverk utan lov kallas dataintrång, och det är ett brott. Kameran har också ett eget standardlösenord, och Ali byter det samma kväll.",
+   "Teknikern visar också att routern har en brandvägg. Den stoppar trafik från internet som ser farlig ut. Ali ska se till att den alltid är på.",
+   "Till sist gör de ett gästnätverk. När Alis kompisar kommer på besök kan de använda internet, men de kommer inte åt hans dator eller kameran."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många enheter är uppkopplade enligt appen?",
+    "promptSv": "Vad får Ali när han ringer kundtjänst?",
     "options": [
-     "Sju",
-     "Tolv",
-     "Två",
-     "Fem"
+     "Ett nytt lösenord",
+     "Ett ärendenummer",
+     "En ny router",
+     "En övervakningskamera"
     ],
     "correctIndex": 1,
-    "explanationSv": "Där står det att tolv enheter är uppkopplade, men familjen har bara sju.",
-    "explanationJa": "アプリには{十二台|じゅうにだい}と{表示|ひょうじ}されています。"
+    "explanationSv": "Han ringer kundtjänst och får ett ärendenummer, så att han kan följa sitt ärende.",
+    "explanationJa": "カスタマーサービスに{電話|でんわ}すると、{問|と}い{合|あ}わせ{番号|ばんごう}がもらえます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var det lätt för andra att komma in i nätverket?",
-    "options": [
-     "Routern var trasig",
-     "De hade aldrig bytt standardlösenordet",
-     "Grannen hade fått lösenordet av dem",
-     "Brandväggen var för gammal"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det visar sig att de aldrig har bytt routerns standardlösenord.",
-    "explanationJa": "ルーターの{初期|しょき}パスワードを{一度|いちど}も{変|か}えていなかったからです。"
+    "focus": "detail",
+    "statementSv": "Ali har bytt routerns lösenord.",
+    "correct": false,
+    "explanationSv": "Han använder fortfarande standardlösenordet som står på lappen under routern.",
+    "explanationJa": "アリはまだ、ルーターの{下|した}のシールに{書|か}かれた{初期|しょき}パスワードを{使|つか}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad kan vänner göra på gästnätverket?",
+    "promptSv": "Vilket ord passar? ”Mina gäster får använda … så att de inte kommer åt min dator.”",
     "options": [
-     "Ändra routerns lösenord",
-     "Titta på familjens övervakningskamera",
-     "Komma ut på internet, men inte åt familjens enheter",
-     "Slå av föräldrakontrollen"
+     "brandväggen",
+     "ärendenumret",
+     "standardlösenordet",
+     "gästnätverket"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Då kommer de ut på internet, men inte åt familjens andra enheter.",
-    "explanationJa": "インターネットは{使|つか}えますが、{家族|かぞく}のほかの{機器|きき}にはアクセスできません。"
+    "correctIndex": 3,
+    "explanationSv": "När Alis kompisar kommer på besök kan de använda internet, men de kommer inte åt hans dator eller kameran.",
+    "explanationJa": "ゲストネットワークを{使|つか}えば、{友達|ともだち}はインターネットは{使|つか}えますが、アリのパソコンには{入|はい}れません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Oskar stänger av brandväggen.",
-    "correct": false,
-    "explanationSv": "… och kontrollerar att brandväggen är på.",
-    "explanationJa": "ファイアウォールがオンになっているか{確認|かくにん}しました。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Naoko använder ett VPN när hon sitter på offentligt wifi.",
+    "focus": "inference",
+    "statementSv": "En hackare som kommer in i nätverket kan kanske se bilder från Alis kamera.",
     "correct": true,
-    "explanationSv": "Därför använder Naoko nu ett VPN som krypterar allt.",
-    "explanationJa": "{公衆|こうしゅう}Wi-Fiを{使|つか}うときは、VPNを{使|つか}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vanliga råd för hemnätverket är att byta routerns standardlösenord, uppdatera routern och låta besökare använda ett gästnätverk.",
-    "source": "Myndigheten för samhällsskydd och beredskap (MSB), Tänk säkert",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "explanationSv": "Det gäller också Alis övervakningskamera vid dörren.",
+    "explanationJa": "ネットワークに{入|はい}ったハッカーは、{監視|かんし}カメラの{映像|えいぞう}も{見|み}られるかもしれません。"
    },
    {
-    "text": "På offentligt wifi ger ett VPN extra skydd, även om de flesta webbplatser i dag använder kryptering.",
-    "source": "Internetstiftelsen, Internetkunskap",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är det farligt att behålla ett standardlösenord?",
+    "options": [
+     "Det gör internet långsamt",
+     "Det stänger av brandväggen",
+     "Det kan vara lätt att gissa",
+     "Det tar bort gästnätverket"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Sådana lösenord kan vara lätta att gissa, och då kan obehöriga komma in i ditt nätverk.",
+    "explanationJa": "{初期|しょき}パスワードは{推測|すいそく}されやすく、{権限|けんげん}のない{人|ひと}がネットワークに{入|はい}れてしまうおそれがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet i hemnätverket och på offentligt wifi.",
+  "scenarioSv": "Ni pratar om internet och säkerhet hemma.",
   "discussionPoints": [
-   "Har du bytt standardlösenordet på din router?",
-   "Har ni ett gästnätverk hemma?",
-   "Använder du offentligt wifi? Var?",
-   "Vad tycker du om föräldrakontroll?"
+   "Har du bytt lösenordet till din router? Varför eller varför inte?",
+   "Har du ett gästnätverk hemma? Vem använder det?",
+   "Vad tycker du om övervakningskameror i hem och i affärer?",
+   "Har du ringt kundtjänst om ett problem med internet? Hur gick det?"
   ]
  },
  "standard": 2
