@@ -73,6 +73,22 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.kanon-adj': all(rect(4, 6, 112, 100, '#2f3b63', 6, null), ground,
     waGrow('kma-kanon1', burst(30, 26, 15, C.yellow)), waGrow('kma-kanon2', burst(88, 20, 13, C.pink)), waGrow('kma-kanon3', burst(62, 40, 9, '#8fe0b0')),
     g('translate(0 -6)', fig(60, C.orange, 'laugh'), reach(60, 1, -1, 40, 46), reach(60, 1, 1, 80, 46)), line('M50 110 l-4 -3 M70 110 l4 -3', C.white, 1.4)),
+
+  // ── k3 Hänga med och hitta på ────────────────────────────────────
+  // hänga (umgås): three friends lounge on a sofa with snacks and chat in turns, no plan at all.
+  'kma.hänga.3': all(ground, rect(10, 54, 100, 34, '#c98a5a', 10, C.ink, 1.8), rect(8, 80, 104, 12, '#d9a06e', 5, C.ink, 1.6), rect(10, 92, 100, 12, '#b5784a', 3, C.ink, 1.6),
+    sit(30, C.orange, 'laugh', 0.72, { hairStyle: 'long' }, 111), sit(60, C.green, 'smile', 0.72, {}, 111), sit(90, C.purple, 'laugh', 0.72, {}, 111),
+    reach(60, 0.72, 1, 70, 78), rect(66, 72, 8, 12, C.dark, 2, C.ink, 1),
+    waPulse('kma-hang1', say(18, 18, 18, 14, 26, 32, face(18, 18, 4, 'grin'))), moving('kma-hang2', '0%,45%{opacity:.15}60%,100%{opacity:1}', { dur: 3.2 }, say(102, 18, 18, 14, 94, 32, face(102, 18, 4, 'grin')))),
+  // gå ut (på kvällen): two friends walk off in the evening towards a restaurant with warm, lit windows.
+  'kma.gå-ut.3': all(rect(4, 6, 112, 106, '#34406b', 6, null), circle(20, 22, 7, '#f6e7a8', null), circle(23, 20, 6, '#34406b', null), star(44, 16, 2, C.yellow), star(60, 26, 1.6, C.yellow),
+    rect(68, 30, 46, 82, '#8a6b56', 2, C.ink, 1.6), path('M64 32 L91 16 L118 32 Z', C.red, C.ink, 1.4), rect(74, 44, 14, 14, '#ffd27a', 2, C.ink, 1.2), rect(94, 44, 14, 14, '#ffd27a', 2, C.ink, 1.2),
+    rect(84, 76, 14, 36, '#5a3a2a', 2, C.ink, 1.4), circle(91, 68, 5, C.white, C.ink, 1), line('M89 65 L89 71 M93 65 L93 71', C.ink, 0.8), line('M4 112 L116 112', C.grey, 2),
+    waIn('kma-gaut', -22, 0, fig(36, C.orange, 'laugh', { hairStyle: 'long', h: 0.82 }), fig(58, C.green, 'laugh', { h: 0.86 }))),
+  // pigg på: one friend suggests the cinema; the other lights up and wants to go at once. The grey one is not keen.
+  'kma.pigg.2': all(ground, fig(26, C.green, 'smile', { h: 0.9 }), sb(26, 0.9, 1, 26, 20, (x, y) => all(rect(x - 8, y - 5, 16, 11, C.dark, 2, C.ink, 1), path(`M${x - 2} ${y - 3} L${x + 4} ${y} L${x - 2} ${y + 3} Z`, C.white, null))),
+    fig(78, C.yellow, 'laugh', { hairStyle: 'long' }), reach(78, 1, -1, 60, 18), reach(78, 1, 1, 96, 18), sparkle(56, 34, 4), sparkle(104, 10, 4), sparkle(100, 30, 3),
+    greyed(fig(108, C.grey, 'sleepy', { h: 0.7 }))),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
