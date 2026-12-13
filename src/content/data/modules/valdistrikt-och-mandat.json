@@ -1,18 +1,20 @@
 {
  "id": "m.valdistrikt-och-mandat",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Valdistrikt och mandat",
  "titleJa": "{投票区|とうひょうく}と{議席|ぎせき}",
- "descriptionSv": "Du lär dig hur ett svenskt val är uppbyggt, med tre val på samma dag, och hur landet delas in i valkretsar och valdistrikt så att rösterna kan bli mandat i riksdagen.",
- "descriptionJa": "スウェーデンの{選挙|せんきょ}の{仕組|しく}みを{学|まな}びます。{同|おな}じ{日|ひ}に{三|みっ}つの{選挙|せんきょ}が{行|おこな}われること、そして{票|ひょう}が{議会|ぎかい}の{議席|ぎせき}になるように、{国|くに}が{選挙区|せんきょく}と{投票区|とうひょうく}にどう{分|わ}けられているかが{分|わ}かります。",
+ "descriptionSv": "Lär dig förklara de tre valen i Sverige, hur landet delas in i valdistrikt och valkretsar och hur partierna får sina platser.",
+ "descriptionJa": "スウェーデンの{三|みっ}つの{選挙|せんきょ}、{国|くに}が{投票区|とうひょうく}と{選挙区|せんきょく}に{分|わ}けられる{仕組|しく}み、そして{政党|せいとう}が{議席|ぎせき}を{得|え}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T03",
  "tags": [
-  "politik",
+  "samhälle",
   "val"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.valresultatet-raknas-fram"
+ ],
  "related": [],
  "recommendedOrder": 1300.5014,
  "words": [
@@ -58,112 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från vallokal till mandat",
+  "titleSv": "Tre val samma dag",
   "paragraphs": [
-   "Vart fjärde år, på andra söndagen i september, är det val i Sverige. Samma dag är det riksdagsval, regionval och kommunval. Man röstar med tre olika valsedlar: gula för riksdagsvalet, blå för regionvalet och vita för kommunvalet.",
-   "I landet finns det flera tusen valdistrikt. Alla som bor i samma valdistrikt röstar i samma vallokal. Valdistrikten hör i sin tur till större valkretsar. I riksdagsvalet finns det 29 valkretsar.",
-   "I riksdagsvalet väljer man 349 personer, och de får varsitt mandat. 310 av dem är valkretsmandat. Man fördelar dem mellan valkretsarna efter hur många som får rösta där. De sista 39 är utjämningsmandat. De gör att mandatfördelningen i hela landet blir så lik rösterna som möjligt.",
-   "Alla som får rösta i riksdagsvalet är också valbara. De som blir invalda är folkvalda, och de har sitt uppdrag under en mandatperiod på fyra år. Om någon slutar eller blir sjuk tar en ersättare över platsen."
+   "I Sverige är det tre val samma dag, vart fjärde år. I riksdagsvalet väljer man de personer som beslutar om landets lagar. I regionvalet väljer man politiker som bestämmer om bland annat sjukvården. I kommunvalet väljer man dem som bestämmer om till exempel skolor och gator där man bor. Tiden mellan två val kallas mandatperiod.",
+   "För att valet ska bli lätt att ordna delar man in landet i små och stora delar. Ett valdistrikt är ett litet område där alla röstar i samma vallokal. Sverige har flera tusen valdistrikt. En valkrets är mycket större och består av många valdistrikt. I riksdagsvalet finns det 29 valkretsar.",
+   "Ett mandat är en plats som ett parti har vunnit i valet. Riksdagen har 349 mandat. Varje valkrets får ett visst antal mandat efter hur många som får rösta där. Inom valkretsen får partierna sedan mandat efter hur många röster de har fått. Ju fler röster, desto fler mandat.",
+   "Vem kan då få ett mandat? Alla som får rösta i riksdagsvalet är också valbara. Det betyder att de har rätt att kandidera och få en plats. Partierna gör listor med de personer som de vill se i riksdagen, och väljarna röstar på en lista.",
+   "Före valet gör tidningar och forskare prognoser om hur valet ska gå. En prognos är det man tror kommer att hända, men den kan vara fel. Ibland går något fel med själva rösterna, till exempel om många röster har kommit bort. Då kan en särskild myndighet bestämma att det ska bli omval. Det händer mycket sällan i Sverige."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken färg har valsedlarna i riksdagsvalet?",
+    "promptSv": "Vad bestämmer man om i kommunvalet, enligt texten?",
     "options": [
-     "Blå",
-     "Vit",
-     "Röd",
-     "Gul"
+     "Landets lagar",
+     "Skolor och gator där man bor",
+     "Hur många valkretsar det finns",
+     "Hur många mandat riksdagen har"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… gula för riksdagsvalet, blå för regionvalet och vita för kommunvalet.",
-    "explanationJa": "スウェーデン{議会|ぎかい}の{選挙|せんきょ}の{用紙|ようし}は{黄色|きいろ}です。"
+    "correctIndex": 1,
+    "explanationSv": "I kommunvalet väljer man dem som bestämmer om till exempel skolor och gator där man bor.",
+    "explanationJa": "{市町村|しちょうそん}の{選挙|せんきょ}では、{住|す}んでいる{所|ところ}の{学校|がっこう}や{道路|どうろ}などについて{決|き}める{人|ひと}を{選|えら}びます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför finns det utjämningsmandat?",
-    "options": [
-     "För att mandatfördelningen ska bli så lik rösterna som möjligt",
-     "För att stora valkretsar ska få fler mandat",
-     "För att ersättare ska få en plats",
-     "För att rösterna ska räknas snabbare"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "De gör att mandatfördelningen i hela landet blir så lik rösterna som möjligt.",
-    "explanationJa": "{議席|ぎせき}の{配分|はいぶん}を{得票|とくひょう}にできるだけ{近|ちか}づけるためです。"
+    "focus": "detail",
+    "statementSv": "Ett valdistrikt är större än en valkrets.",
+    "correct": false,
+    "explanationSv": "En valkrets är mycket större och består av många valdistrikt.",
+    "explanationJa": "{選挙区|せんきょく}のほうがずっと{大|おお}きく、たくさんの{投票区|とうひょうく}からできています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur lång är en mandatperiod?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Partiet förlorade tre … i valet.",
     "options": [
-     "Ett år",
-     "Fyra år",
-     "Tre år",
-     "Fem år"
+     "mandat",
+     "valkretsar",
+     "prognoser",
+     "mandatperioder"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… under en mandatperiod på fyra år.",
-    "explanationJa": "{任期|にんき}は4{年|ねん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Ett mandat är en plats som ett parti har vunnit i valet.",
+    "explanationJa": "「mandat」は{政党|せいとう}が{選挙|せんきょ}で{得|え}た{議席|ぎせき}なので、「{議席|ぎせき}を{失|うしな}う」と{言|い}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla som bor i samma valdistrikt röstar i samma vallokal.",
+    "focus": "inference",
+    "statementSv": "Ett parti med många röster i en valkrets får fler mandat där än ett parti med få röster.",
     "correct": true,
-    "explanationSv": "Alla som bor i samma valdistrikt röstar i samma vallokal.",
-    "explanationJa": "{同|おな}じ{投票区|とうひょうく}の{人|ひと}は{同|おな}じ{投票所|とうひょうじょ}で{投票|とうひょう}します。"
+    "explanationSv": "Ju fler röster, desto fler mandat.",
+    "explanationJa": "{票|ひょう}が{多|おお}いほど、{多|おお}くの{議席|ぎせき}を{得|え}ます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Det finns 349 valkretsar i riksdagsvalet.",
-    "correct": false,
-    "explanationSv": "I riksdagsvalet finns det 29 valkretsar.",
-    "explanationJa": "{選挙区|せんきょく}は29で、349は{議席|ぎせき}の{数|かず}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Riksdagsval, regionval och kommunval hålls samma dag, andra söndagen i september vart fjärde år. Mandatperioden är fyra år.",
-    "source": "Regeringsformen 3 kap. 3 §; Vallag (2005:837); val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Valsedlarna är gula i riksdagsvalet, blå i regionvalet och vita i kommunvalet.",
-    "source": "val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Riksdagen har 349 mandat: 310 fasta valkretsmandat och 39 utjämningsmandat. Landet är indelat i 29 valkretsar och flera tusen valdistrikt.",
-    "source": "Regeringsformen 3 kap. 1 och 6 §§; val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rösträtt och valbarhet till riksdagen har svenska medborgare som har fyllt 18 år. I kommunval och regionval får även vissa utländska medborgare som är folkbokförda i Sverige rösta.",
-    "source": "Regeringsformen 3 kap. 4 och 10 §§; Kommunallag (2017:725) 4 kap.; val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "inference",
+    "promptSv": "Varför kan det bli omval?",
+    "options": [
+     "För att något har gått fel med rösterna",
+     "För att en prognos var fel",
+     "För att mandatperioden är slut",
+     "För att ett parti har förlorat mandat"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ibland går något fel med själva rösterna, till exempel om många röster har kommit bort.",
+    "explanationJa": "{票|ひょう}が{大量|たいりょう}になくなるなど、{票|ひょう}そのものに{問題|もんだい}があると、{再選挙|さいせんきょ}になることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför hur val är ordnade i Sverige och i Japan.",
+  "scenarioSv": "Ni jämför valen i Sverige och i Japan.",
   "discussionPoints": [
-   "Vilka val har man i Japan, och hur ofta?",
-   "Vad tycker du om att ha tre val på samma dag?",
-   "Hur lång borde en mandatperiod vara?",
-   "Vad tycker du om att en ersättare kan ta någons plats?"
+   "Hur många olika val finns det i Japan, och är de samma dag?",
+   "Hur lång är en mandatperiod i Japans parlament?",
+   "Är det bra att alla tre valen i Sverige är samma dag? Varför?",
+   "Vad tycker du om prognoser före ett val – hjälper de väljarna eller inte?"
   ]
  },
  "standard": 2
