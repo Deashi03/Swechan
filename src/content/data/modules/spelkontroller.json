@@ -1,7 +1,7 @@
 {
  "id": "m.spelkontroller",
  "contentVersion": 4,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Spelkontroller",
  "titleJa": "ゲームのコントローラー",
  "descriptionSv": "Du lär dig att förklara hur man styr ett datorspel: vad delarna på en handkontroll heter, hur du säger åt någon vilken knapp hen ska trycka på och vad som skiljer en konsol under tv:n från en bärbar.",
@@ -13,7 +13,9 @@
   "fritid"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.att-gora-ett-eget-spel"
+ ],
  "related": [],
  "recommendedOrder": 4710.077,
  "words": [
@@ -63,25 +65,25 @@
   "paragraphs": [
    "Kenji har köpt en gammal konsol på nätet. Den fungerar bra, men det följde bara med en handkontroll. På fredag kommer hans kollega Johan för att spela, så Kenji köper en spelkontroll till.",
    "Den gamla handkontrollen har sladd, men den nya har ingen. Först måste konsolen hitta den nya kontrollen. Kenji trycker på en liten knapp på konsolen och väntar tills en lampa lyser grönt.",
-   "Johan har inte spelat på länge. – Vilken knapp ska jag trycka på för att hoppa? frågar han. Kenji visar: – Du går med vänster spak och tittar runt med höger. Ha tummarna på spakarna hela tiden. I menyn använder du styrkorset. Och när du vill springa håller du in en axelknapp med ett annat finger.",
-   "När Johans figur ramlar ner i ett hål skakar handkontrollen i händerna på honom. – Oj, det känns ju på riktigt! skrattar han. Kenji pausar spelet och öppnar inställningarna. Där kan man stänga av det, men Johan vill ha det kvar.",
+   "Johan har inte spelat på länge. – Vilken knapp ska jag trycka på för att hoppa? frågar han. Kenji visar: – Du går med vänster spak och tittar runt med höger. Ha tummarna på spakarna hela tiden. I menyn använder du styrkorset. Med en axelknapp byter du vapen, och med den andra springer du.",
+   "När Johans figur ramlar ner i ett hål skakar handkontrollen i händerna på honom. – Oj, det känns ju på riktigt! skrattar han.",
    "Kenji berättar att han också har en bärbar konsol som han spelar på i tåget. – Och min bror har en rörelsekontroll. Då styr man med hela kroppen. – Det får bli nästa gång, säger Johan. Nu vill jag vinna över dig i det här spelet först."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför köper Kenji en spelkontroll till?",
     "options": [
-     "Den gamla handkontrollen är trasig",
+     "Den gamla är trasig",
      "Johan har bett honom",
-     "Den nya konsolen behöver två",
-     "Det följde bara med en handkontroll"
+     "Konsolen fungerar inte",
+     "Så att de kan spela två"
     ],
     "correctIndex": 3,
-    "explanationSv": "Den fungerar bra, men det följde bara med en handkontroll.",
-    "explanationJa": "ゲーム{機|き}にコントローラーが{一|ひと}つしか{付|つ}いていなかったからです。"
+    "explanationSv": "På fredag kommer hans kollega Johan för att spela, så Kenji köper en spelkontroll till.",
+    "explanationJa": "{金曜日|きんようび}に{同僚|どうりょう}のヨハンが{遊|あそ}びに{来|く}るので、{二人|ふたり}で{遊|あそ}べるようにコントローラーをもう{一|ひと}つ{買|か}います。"
    },
    {
     "kind": "choice",
@@ -102,16 +104,16 @@
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "När skakar handkontrollen?",
+    "promptSv": "Vad gör man med en av axelknapparna?",
     "options": [
-     "När Johan trycker på fel knapp",
-     "När Kenji pausar spelet",
-     "När lampan lyser grönt",
-     "När figuren ramlar ner i ett hål"
+     "Hoppar",
+     "Byter vapen",
+     "Går framåt",
+     "Tittar runt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "När Johans figur ramlar ner i ett hål skakar handkontrollen i händerna på honom.",
-    "explanationJa": "キャラクターが{穴|あな}に{落|お}ちたとき、コントローラーが{手|て}の{中|なか}で{震|ふる}えます。"
+    "correctIndex": 1,
+    "explanationSv": "Med en axelknapp byter du vapen, och med den andra springer du.",
+    "explanationJa": "{一方|いっぽう}のショルダーボタンで{武器|ぶき}を{替|か}え、もう{一方|いっぽう}で{走|はし}ります。"
    },
    {
     "kind": "truefalse",
@@ -123,13 +125,19 @@
     "explanationJa": "{古|ふる}いコントローラーにはコードがありますが、{新|あたら}しいほうにはありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Det är Kenji som har en rörelsekontroll.",
-    "correct": false,
-    "explanationSv": "Och min bror har en rörelsekontroll.",
-    "explanationJa": "モーションコントローラーを{持|も}っているのはケンジの{兄弟|きょうだい}です。"
+    "focus": "usage",
+    "promptSv": "Vad gör man med en rörelsekontroll?",
+    "options": [
+     "Byter vapen",
+     "Spelar på tåget",
+     "Styr spelet med kroppen",
+     "Pausar spelet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Då styr man med hela kroppen.",
+    "explanationJa": "モーションコントローラーでは、{体|からだ}{全体|ぜんたい}を{動|うご}かしてゲームを{操作|そうさ}します。"
    }
   ]
  },
