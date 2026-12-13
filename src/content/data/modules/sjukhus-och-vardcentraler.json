@@ -1,19 +1,21 @@
 {
  "id": "m.sjukhus-och-vardcentraler",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Sjukhus och vårdcentraler",
- "titleJa": "{病院|びょういん}と{診療所|しんりょうじょ}",
- "descriptionSv": "Du lär dig hitta rätt på ett sjukhus, berätta om en tid som inlagd och förstå skillnaden mellan sjukhusets avdelningar och vårdcentralen.",
- "descriptionJa": "{病院|びょういん}の{中|なか}で{目的|もくてき}の{場所|ばしょ}を{見|み}つけ、{入院|にゅういん}していたときのことを{話|はな}し、{病院|びょういん}の{病棟|びょうとう}と{診療所|しんりょうじょ}の{違|ちが}いがわかるようになります。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sjukhusets avdelningar",
+ "titleJa": "{病院|びょういん}の{病棟|びょうとう}",
+ "descriptionSv": "Lär dig hitta och berätta om olika delar av ett stort sjukhus och vad som händer där, och fråga om besökstider när du hälsar på någon.",
+ "descriptionJa": "{大|おお}きな{病院|びょういん}のいろいろな{場所|ばしょ}とそこで{何|なに}をするかを{話|はな}せるようになり、お{見舞|みま}いに{行|い}くときに{面会時間|めんかいじかん}をたずねられるようになります。",
  "categoryId": "R03-A05-T02",
  "tags": [
   "samhälle",
   "vård",
-  "offentliga byggnader"
+  "sjukhus"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.bostadskvarter"
+ ],
  "related": [],
  "recommendedOrder": 1700.133,
  "words": [
@@ -59,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Morfar på sjukhuset",
+  "titleSv": "Två besök på samma sjukhus",
   "paragraphs": [
-   "Lenas morfar halkade på isen och slog sig illa. Han åkte till akutmottagningen på universitetssjukhuset, det största sjukhuset i staden. Där tog de en röntgen. Bilden visade att höften var bruten.",
-   "Samma kväll blev morfar opererad i en operationssal. Efter operationen låg han en natt på intensivvården. Sedan fick han flytta till en vanlig vårdavdelning. Han var inlagd där i en vecka.",
-   "Lena hälsade på honom under besökstiden. Hon gick genom en lång korridor och hittade honom i en sjukhussäng vid fönstret. En sjuksköterska kom med medicin, och en undersköterska hjälpte honom att sätta sig upp.",
-   "– Det är fullt på avdelningen, sa sjuksköterskan. Vi har för få vårdplatser, så din morfar får åka hem på fredag. Lena gick sedan en våning upp till förlossningsavdelningen. Där hade hennes syster just fått en liten flicka.",
-   "Efter två veckor hemma gick morfar till sin vårdcentral. Läkaren på mottagningen skrev en remiss till en sjukgymnast. – Nu ska du träna, så att du kan gå bra igen, sa hon."
+   "Johans pappa Anders har blivit opererad på universitetssjukhuset. Han låg fyra timmar i operationssalen. Efter operationen fick han ligga en natt på intensivvården, där personalen kontrollerade honom hela tiden.",
+   "Nu ligger Anders på en vårdavdelning på femte våningen. Besökstiden är på eftermiddagen, så Johan kommer klockan tre. Han går genom en lång korridor och hittar pappa i en sjukhussäng vid fönstret.",
+   "– Hur mår du? frågar Johan. – Bättre, svarar Anders. Men jag vill hem. Maten här är inte som hemma. En sjuksköterska kommer in. – Det går bra för din pappa, säger hon. Vi har för få vårdplatser, så om allt ser bra ut får han åka hem på fredag.",
+   "Johan har ett besök till på sjukhuset. I natt fick hans syster Ida en liten dotter. Han tar hissen en våning upp till förlossningsavdelningen. Där sitter Ida i sängen med barnet i famnen.",
+   "– Hon är så liten! säger Johan. – Hur mår morfar? frågar Ida. – Han mår bra och vill åka hem, svarar Johan. Han tar en bild på Ida och barnet och visar den för pappa på vägen ut."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visade röntgenbilden?",
+    "promptSv": "Hur länge låg Anders i operationssalen?",
     "options": [
-     "Att höften var bruten",
-     "Att armen var bruten",
-     "Att han hade feber",
-     "Att allt var bra"
+     "En natt",
+     "Två dagar",
+     "Fyra timmar",
+     "En vecka"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Bilden visade att höften var bruten.",
-    "explanationJa": "{腰|こし}の{骨|ほね}が{折|お}れていることがわかりました。"
+    "correctIndex": 2,
+    "explanationSv": "Han låg fyra timmar i operationssalen.",
+    "explanationJa": "アンデシュは4{時間|じかん}{手術室|しゅじゅつしつ}にいました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var låg morfar natten efter operationen?",
+    "promptSv": "Var ligger Anders nu?",
     "options": [
+     "På intensivvården",
      "På förlossningsavdelningen",
      "Hemma",
-     "På intensivvården",
-     "På vårdcentralen"
+     "På en vårdavdelning på femte våningen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Efter operationen låg han en natt på intensivvården.",
-    "explanationJa": "{手術|しゅじゅつ}の{後|あと}、{一晩|ひとばん}{集中治療室|しゅうちゅうちりょうしつ}にいました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får morfar åka hem på fredag?",
-    "options": [
-     "Han vill inte vara kvar",
-     "Det finns för få vårdplatser",
-     "Besökstiden är slut",
-     "Han ska till förlossningsavdelningen"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Vi har för få vårdplatser, så din morfar får åka hem på fredag.",
-    "explanationJa": "{病床|びょうしょう}が{足|た}りないからです。"
+    "correctIndex": 3,
+    "explanationSv": "Nu ligger Anders på en vårdavdelning på femte våningen.",
+    "explanationJa": "{今|いま}は5{階|かい}の{病棟|びょうとう}にいます。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lenas syster fick barn på samma sjukhus.",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Johan kommer till sjukhuset när man får hälsa på patienterna.",
     "correct": true,
-    "explanationSv": "Lena gick sedan en våning upp till förlossningsavdelningen. Där hade hennes syster just fått en liten flicka.",
-    "explanationJa": "{同|おな}じ{病院|びょういん}の{産科病棟|さんかびょうとう}で{女|おんな}の{子|こ}が{生|う}まれました。"
+    "explanationSv": "Besökstiden är på eftermiddagen, så Johan kommer klockan tre.",
+    "explanationJa": "{面会時間|めんかいじかん}は{午後|ごご}なので、ヨハンは3{時|じ}に{来|き}ます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför får Anders kanske åka hem redan på fredag?",
+    "options": [
+     "Han tycker inte om maten",
+     "Sjukhuset har för få vårdplatser",
+     "Ida vill träffa honom",
+     "Operationen gick dåligt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vi har för få vårdplatser, så om allt ser bra ut får han åka hem på fredag.",
+    "explanationJa": "{病床|びょうしょう}が{足|た}りないので、{問題|もんだい}がなければ{金曜日|きんようび}に{退院|たいいん}できます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Läkaren på vårdcentralen skrev en remiss till sjukhuset.",
-    "correct": false,
-    "explanationSv": "Läkaren på mottagningen skrev en remiss till en sjukgymnast.",
-    "explanationJa": "{紹介状|しょうかいじょう}は{理学療法士|りがくりょうほうし}{宛|あ}てでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "När man behöver vård som inte är akut vänder man sig i första hand till vårdcentralen; vid allvarliga skador, som ett benbrott, söker man akutmottagningen.",
-    "source": "1177 Vårdguiden",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "inference",
+    "statementSv": "Anders har blivit morfar.",
+    "correct": true,
+    "explanationSv": "I natt fick hans syster Ida en liten dotter.",
+    "explanationJa": "アンデシュの{娘|むすめ}イーダに{女|おんな}の{子|こ}が{生|う}まれたので、アンデシュはおじいさんになりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om sjukhus och vårdcentraler.",
+  "scenarioSv": "Ni pratar om sjukhus i Sverige och i Japan.",
   "discussionPoints": [
-   "Har du varit inlagd på sjukhus någon gång?",
-   "Vad är skillnaden mellan en vårdcentral och ett sjukhus?",
-   "Vad tar du med när du hälsar på någon på sjukhuset?",
-   "Hur är sjukhusen där du kommer ifrån?"
+   "Har du någon gång legat på sjukhus eller hälsat på någon där?",
+   "Hur ser en vårdavdelning ut? Vad finns i rummet?",
+   "Vilka besökstider är vanliga på sjukhus i Japan?",
+   "Vad tycker du att man ska ta med när man hälsar på någon på sjukhuset?"
   ]
  },
  "standard": 2

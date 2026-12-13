@@ -1,0 +1,148 @@
+{
+ "id": "m.visa-staden-for-en-gast",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Visa staden för en gäst",
+ "titleJa": "お{客|きゃく}さんに{町|まち}を{案内|あんない}する",
+ "descriptionSv": "Lär dig berätta om kända platser i en stad, bestämma var ni ska ses och visa en gäst runt.",
+ "descriptionJa": "{町|まち}の{有名|ゆうめい}な{場所|ばしょ}について{話|はな}し、{待|ま}ち{合|あ}わせ{場所|ばしょ}を{決|き}め、お{客|きゃく}さんを{案内|あんない}できるようになります。",
+ "categoryId": "R03-A05-T01",
+ "tags": [
+  "samhälle",
+  "stad",
+  "turism"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.var-nya-stadsdel"
+ ],
+ "related": [],
+ "recommendedOrder": 1700.187,
+ "words": [
+  {
+   "senseId": "s.landmärke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sevärdhet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.turistattraktion.1",
+   "active": true
+  },
+  {
+   "senseId": "s.guide.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stadsvandring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klocktorn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bro.1",
+   "active": true
+  },
+  {
+   "senseId": "s.monument.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utsiktsplats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.välkänd.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Takeshi hälsar på",
+  "paragraphs": [
+   "Takeshi är på besök hos sin vän Nils, som bor i en gammal stad vid en flod. De bestämmer att de ska ses under klocktornet på torget. – Du hittar det lätt, säger Nils. Det är stadens mest välkända landmärke.",
+   "Klockan elva börjar en stadsvandring vid klocktornet. En guide visar gruppen runt i två timmar. Hon berättar att klocktornet är över trehundra år gammalt och att klockorna fortfarande ringer varje timme.",
+   "Sedan går de över den gamla bron. Den är byggd av sten och är en populär turistattraktion. Många tar bilder där. På andra sidan floden står ett monument över de människor som byggde bron.",
+   "Efter lunch vill Nils visa en sevärdhet som inte många turister känner till. De går upp för en lång trappa till en utsiktsplats på ett berg. Därifrån ser de hela staden: floden, bron och klocktornet.",
+   "– Det här är den plats i staden som jag tycker mest om, säger Nils. Takeshi tar en bild och skickar den till sin familj i Japan. ”Jag förstår varför Nils tycker om sin stad”, skriver han."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var ska Takeshi och Nils ses?",
+    "options": [
+     "Under klocktornet på torget",
+     "På den gamla bron",
+     "Vid monumentet",
+     "På utsiktsplatsen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De bestämmer att de ska ses under klocktornet på torget.",
+    "explanationJa": "{広場|ひろば}の{時計塔|とけいとう}の{下|した}で{会|あ}うことにします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Klocktornet är svårt att hitta.",
+    "correct": false,
+    "explanationSv": "Det är stadens mest välkända landmärke.",
+    "explanationJa": "{時計塔|とけいとう}は{町|まち}でいちばんよく{知|し}られた{目印|めじるし}なので、すぐ{見|み}つかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Hur länge håller stadsvandringen på?",
+    "options": [
+     "En timme",
+     "Två timmar",
+     "Trehundra minuter",
+     "Hela dagen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En guide visar gruppen runt i två timmar.",
+    "explanationJa": "ガイドが2{時間|じかん}グループを{案内|あんない}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Varför står det ett monument på andra sidan floden?",
+    "options": [
+     "För att visa vägen till klocktornet",
+     "För att turister ska kunna sitta där",
+     "För att visa tiden",
+     "För att minnas dem som byggde bron"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "På andra sidan floden står ett monument över de människor som byggde bron.",
+    "explanationJa": "{橋|はし}を{造|つく}った{人|ひと}たちを{記念|きねん}するための{記念碑|きねんひ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Utsiktsplatsen är en plats där det brukar finnas många turister.",
+    "correct": false,
+    "explanationSv": "Efter lunch vill Nils visa en sevärdhet som inte många turister känner till.",
+    "explanationJa": "ニルスが{案内|あんない}したのは、{観光客|かんこうきゃく}があまり{知|し}らない{名所|めいしょ}です。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "En vän kommer och hälsar på, och du vill visa din stad.",
+  "discussionPoints": [
+   "Vilket är det mest välkända landmärket i din stad?",
+   "Vilka sevärdheter skulle du visa en gäst?",
+   "Har du gått på en stadsvandring med guide? Var?",
+   "Finns det en utsiktsplats nära där du bor? Vad ser man därifrån?"
+  ]
+ },
+ "standard": 2
+}

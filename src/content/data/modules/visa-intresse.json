@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.visa-intresse",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Visa intresse",
  "titleJa": "{興味|きょうみ}を{示|しめ}す",
- "descriptionSv": "Lär dig visa att du är intresserad när någon berättar något, och reagera på goda och dåliga nyheter.",
- "descriptionJa": "{誰|だれ}かが{話|はな}しているときに{興味|きょうみ}を{示|しめ}したり、よい{知|し}らせや{悪|わる}い{知|し}らせに{反応|はんのう}したりできるようになります。",
+ "descriptionSv": "Lär dig visa att du lyssnar och vill veta mer när någon berättar något, och reagera med korta ord när du blir förvånad eller glad.",
+ "descriptionJa": "{誰|だれ}かが{話|はな}しているときに、{聞|き}いていてもっと{知|し}りたいことを{示|しめ}し、{驚|おどろ}いたときやうれしいときに{短|みじか}い{言葉|ことば}で{反応|はんのう}できるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
-  "kommunikation",
-  "intresse"
+  "lyssna",
+  "reaktioner"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.motivera-ett-pastaende"
+ ],
  "related": [],
  "recommendedOrder": 1100.099,
  "words": [
@@ -65,8 +66,8 @@
    "Aiko har varit i Kiruna i en vecka. På måndagen berättar hon om resan för Sara och Johan. Sara är alltid nyfiken och intresserad av andra. Hon vill visa intresse och ställer många frågor.",
    "– Jaså? Du skulle ju sova på ett hotell av is. Hur gick det? frågar Sara. – Det var ungefär minus fem grader i rummet, säger Aiko. – På riktigt? Nämen, vad spännande!",
    "Aiko berättar att hon sov ganska bra. – Vad roligt att höra! säger Sara. Hon är engagerad och uppriktig: hon vill verkligen veta. Hon intresserar sig för allt som Aiko gör.",
-   "Aiko berättar också att hennes telefon gick sönder i kylan. – Vad tråkigt att höra, säger Sara. Johan spetsar öronen när Aiko berättar om en natt då hela himlen var grön. Det låter fascinerande.",
-   "Förut såg Johan ointresserad ut. Han tittade på sin telefon och sa bara mm. Han brukar låtsas lyssna. Men nu vill han också åka till Kiruna."
+   "Aiko berättar också att hennes telefon gick sönder i kylan. – Vad tråkigt att höra, säger Sara. Johan har sett ointresserad ut. Han har tittat på sin telefon och bara sagt mm. Han brukar låtsas lyssna.",
+   "Men när Aiko berättar om en natt då hela himlen var grön, spetsar Johan öronen. Det låter fascinerande. Nu vill han också åka till Kiruna."
   ],
   "questions": [
    {
@@ -82,7 +83,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Du skulle ju sova på ett hotell av is.",
-    "explanationJa": "{氷|こおり}のホテルです。"
+    "explanationJa": "{氷|こおり}のホテルに{泊|と}まりました。"
    },
    {
     "kind": "choice",
@@ -96,8 +97,8 @@
      "Aikos telefon gick sönder"
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko berättar att hennes telefon gick sönder i kylan. Man säger ”Vad tråkigt att höra” om något dåligt.",
-    "explanationJa": "{悪|わる}い{知|し}らせ（スマホが{壊|こわ}れた）を{聞|き}いたからです。"
+    "explanationSv": "Aiko berättar också att hennes telefon gick sönder i kylan.",
+    "explanationJa": "スマホが{壊|こわ}れたという{悪|わる}い{知|し}らせを{聞|き}いたからです。"
    },
    {
     "kind": "truefalse",
@@ -105,23 +106,23 @@
     "focus": "detail",
     "statementSv": "Sara låtsas lyssna på Aiko.",
     "correct": false,
-    "explanationSv": "Sara är uppriktig: hon vill verkligen veta. Det är Johan som brukar låtsas lyssna.",
-    "explanationJa": "サラは{本当|ほんとう}に{知|し}りたいと{思|おも}っています。ふりをするのはヨハンです。"
+    "explanationSv": "Hon är engagerad och uppriktig: hon vill verkligen veta.",
+    "explanationJa": "サラは{本当|ほんとう}に{知|し}りたいと{思|おも}っています。{聞|き}くふりをするのはヨハンです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför spetsar Johan öronen?",
+    "focus": "usage",
+    "promptSv": "Vad säger Sara när hon hör att det var minus fem grader i rummet?",
     "options": [
-     "Någon säger hans namn",
-     "Hans telefon ringer",
-     "Sara ställer en fråga till honom",
-     "Aiko berättar om en natt då himlen var grön"
+     "Vad tråkigt att höra",
+     "På riktigt?",
+     "Mm",
+     "Hur gick det?"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Johan spetsar öronen när Aiko berättar om en natt då hela himlen var grön.",
-    "explanationJa": "{空|そら}が{緑色|みどりいろ}になった{夜|よる}の{話|はなし}を{聞|き}いたからです。"
+    "correctIndex": 1,
+    "explanationSv": "– På riktigt? Nämen, vad spännande!",
+    "explanationJa": "「{本当|ほんとう}に？まあ、わくわくするね！」と{言|い}います。"
    },
    {
     "kind": "truefalse",
@@ -129,26 +130,19 @@
     "focus": "inference",
     "statementSv": "Till slut blir Johan intresserad av Kiruna.",
     "correct": true,
-    "explanationSv": "Men nu vill han också åka till Kiruna.",
-    "explanationJa": "{最後|さいご}には{自分|じぶん}もキルナに{行|い}きたくなっています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ishotellet i Jukkasjärvi nära Kiruna byggs av is och snö, och i de kalla rummen är det ungefär minus fem grader.",
-    "source": "Icehotel, Jukkasjärvi (icehotel.com)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Nu vill han också åka till Kiruna.",
+    "explanationJa": "ヨハンも{今|いま}はキルナに{行|い}きたいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Någon berättar om sin helg, och ni visar intresse.",
+  "scenarioSv": "En vän berättar om en resa eller något nytt i sitt liv. Visa att du är intresserad.",
   "discussionPoints": [
-   "Hur visar du att du är intresserad när någon berättar något?",
-   "Vad säger man på japanska när man hör något spännande?",
-   "Märker du när någon bara låtsas lyssna?",
-   "Vad får dig att spetsa öronen?"
+   "Vad säger du när du hör något nytt och spännande?",
+   "Hur visar du med kroppen att du lyssnar?",
+   "Vad intresserar du dig för? Hur blev du intresserad?",
+   "Är det lätt att höra om någon låtsas lyssna? Hur märker man det?"
   ]
- }
+ },
+ "standard": 2
 }

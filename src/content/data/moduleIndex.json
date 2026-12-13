@@ -42269,22 +42269,23 @@
    "bodyFile": "motivera-ett-pastaende.json"
   },
   {
-   "standard": 2,
    "id": "m.visa-intresse",
    "contentVersion": 5,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-13",
    "titleSv": "Visa intresse",
    "titleJa": "{興味|きょうみ}を{示|しめ}す",
-   "descriptionSv": "Lär dig visa att du är intresserad när någon berättar något, och reagera på goda och dåliga nyheter.",
-   "descriptionJa": "{誰|だれ}かが{話|はな}しているときに{興味|きょうみ}を{示|しめ}したり、よい{知|し}らせや{悪|わる}い{知|し}らせに{反応|はんのう}したりできるようになります。",
+   "descriptionSv": "Lär dig visa att du lyssnar och vill veta mer när någon berättar något, och reagera med korta ord när du blir förvånad eller glad.",
+   "descriptionJa": "{誰|だれ}かが{話|はな}しているときに、{聞|き}いていてもっと{知|し}りたいことを{示|しめ}し、{驚|おどろ}いたときやうれしいときに{短|みじか}い{言葉|ことば}で{反応|はんのう}できるようになります。",
    "categoryId": "R02-A05-T01",
    "tags": [
     "samtal",
-    "kommunikation",
-    "intresse"
+    "lyssna",
+    "reaktioner"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.motivera-ett-pastaende"
+   ],
    "related": [],
    "recommendedOrder": 1100.099,
    "words": [
@@ -42329,25 +42330,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "visa-intresse.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-103",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Samtalets grunder, fortsättning 3 (utkast)",
-   "titleJa": "{確認|かくにん}と{同意|どうい}",
-   "descriptionSv": "Lär dig visa att du lyssnar, hålla med och kontrollera att du har förstått rätt i ett samtal.",
-   "descriptionJa": "{会話|かいわ}の{中|なか}で、{聞|き}いていることを{示|しめ}したり、{賛成|さんせい}したり、{正|ただ}しく{理解|りかい}したかを{確|たし}かめたりできるようになります。",
+   "id": "m.halla-med-och-saga-hej-da",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Hålla med och säga hej då",
+   "titleJa": "{同意|どうい}して{別|わか}れのあいさつをする",
+   "descriptionSv": "Lär dig säga att du tycker eller känner samma sak som någon, kontrollera att du har förstått rätt och säga hej då på olika sätt.",
+   "descriptionJa": "{相手|あいて}と{同|おな}じように{思|おも}う、{感|かん}じると{伝|つた}え、{正|ただ}しく{理解|りかい}したか{確|たし}かめ、いろいろな{言|い}い{方|かた}で{別|わか}れのあいさつができるようになります。",
    "categoryId": "R02-A05-T01",
    "tags": [
     "samtal",
-    "kommunikation",
-    "hålla med"
+    "hålla med",
+    "hälsningar"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.visa-intresse"
+   ],
    "related": [],
    "recommendedOrder": 1100.103,
    "words": [
@@ -42392,24 +42395,26 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-103.json"
+   "standard": 2,
+   "bodyFile": "halla-med-och-saga-hej-da.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-120",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Telefonsamtal (utkast)",
-   "titleJa": "{電話|でんわ}で{話|はな}す",
-   "descriptionSv": "Lär dig ringa och svara i telefon på svenska: hälsa, fråga vem du pratar med, vänta i kö och ringa tillbaka efter ett missat samtal.",
-   "descriptionJa": "スウェーデン{語|ご}で{電話|でんわ}をかけたり{受|う}けたりできるようになります。あいさつ、{相手|あいて}の{確認|かくにん}、{電話|でんわ}の{順番待|じゅんばんま}ち、{不在着信|ふざいちゃくしん}への{折|お}り{返|かえ}しを{学|まな}びます。",
+   "id": "m.ringa-och-svara-i-telefon",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Ringa och svara i telefon",
+   "titleJa": "{電話|でんわ}をかける・{電話|でんわ}に{出|で}る",
+   "descriptionSv": "Lär dig ringa ett samtal, fråga vem du pratar med, säga att du har ringt fel och be någon ringa tillbaka.",
+   "descriptionJa": "{電話|でんわ}をかけ、{相手|あいて}が{誰|だれ}かをたずね、{間違|まちが}い{電話|でんわ}だったと{伝|つた}え、かけ{直|なお}してもらうよう{頼|たの}めるようになります。",
    "categoryId": "R02-A05-T06",
    "tags": [
-    "kommunikation",
+    "samtal",
     "telefon"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "A2",
+   "prerequisites": [
+    "m.halla-med-och-saga-hej-da"
+   ],
    "related": [],
    "recommendedOrder": 1100.12,
    "words": [
@@ -42454,24 +42459,27 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-120.json"
+   "standard": 2,
+   "bodyFile": "ringa-och-svara-i-telefon.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-143",
-   "contentVersion": 6,
+   "id": "m.problem-i-videomotet",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Videosamtal (utkast)",
-   "titleJa": "ビデオ{通話|つうわ}",
-   "descriptionSv": "Lär dig klara ett videomöte: koppla upp dig, få ljud och bild att fungera och säga till när tekniken krånglar.",
-   "descriptionJa": "ビデオ{会議|かいぎ}に{参加|さんか}できるようになります。{接続|せつぞく}のしかた、{音|おと}と{映像|えいぞう}の{調整|ちょうせい}、{機械|きかい}の{調子|ちょうし}が{悪|わる}いときの{伝|つた}え{方|かた}を{学|まな}びます。",
+   "titleSv": "Problem i videomötet",
+   "titleJa": "ビデオ{会議|かいぎ}のトラブル",
+   "descriptionSv": "Lär dig säga till när ljud eller bild inte fungerar i ett videomöte, och be andra göra något åt det.",
+   "descriptionJa": "ビデオ{会議|かいぎ}で{音|おと}や{画像|がぞう}がうまくいかないときにそれを{伝|つた}え、{相手|あいて}に{対処|たいしょ}を{頼|たの}めるようになります。",
    "categoryId": "R02-A05-T06",
    "tags": [
-    "kommunikation",
-    "videosamtal"
+    "samtal",
+    "teknik",
+    "arbete"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.ringa-och-svara-i-telefon"
+   ],
    "related": [],
    "recommendedOrder": 1100.143,
    "words": [
@@ -42516,24 +42524,27 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-143.json"
+   "standard": 2,
+   "bodyFile": "problem-i-videomotet.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-152",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Samtal på distans, fortsättning 1 (utkast)",
-   "titleJa": "ボイスメッセージ",
-   "descriptionSv": "Lär dig lämna ett tydligt röstmeddelande och förstå de meddelanden och automatiska röster som du hör i telefonen.",
-   "descriptionJa": "わかりやすい{留守電|るすでん}メッセージを{残|のこ}し、{電話|でんわ}で{聞|き}くメッセージや{自動音声|じどうおんせい}を{理解|りかい}できるようになります。",
+   "id": "m.svara-pa-sms-och-rostmeddelanden",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Svara på sms och röstmeddelanden",
+   "titleJa": "SMSや{留守電|るすでん}に{返事|へんじ}をする",
+   "descriptionSv": "Lär dig förstå röstmeddelanden och sms, svara på dem och rätta något som blev fel när du skrev.",
+   "descriptionJa": "{留守電|るすでん}やSMSの{内容|ないよう}を{理解|りかい}して{返事|へんじ}をし、{書|か}き{間違|まちが}えたときに{訂正|ていせい}できるようになります。",
    "categoryId": "R02-A05-T06",
    "tags": [
-    "kommunikation",
-    "telefon"
+    "samtal",
+    "telefon",
+    "meddelanden"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.problem-i-videomotet"
+   ],
    "related": [],
    "recommendedOrder": 1100.152,
    "words": [
@@ -42578,25 +42589,26 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-152.json"
+   "standard": 2,
+   "bodyFile": "svara-pa-sms-och-rostmeddelanden.json"
   },
   {
-   "standard": 2,
    "id": "m.fraga-och-svara",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-13",
    "titleSv": "Fråga och svara",
    "titleJa": "{質問|しつもん}と{答|こた}え",
-   "descriptionSv": "Lär dig ställa frågor och svara på dem, också när du inte vet svaret eller inte vill svara rakt.",
-   "descriptionJa": "{質問|しつもん}をしたり{答|こた}えたりする{方法|ほうほう}を{学|まな}びます。{答|こた}えがわからないときや、はっきり{答|こた}えたくないときの{言|い}い{方|かた}も{学|まな}びます。",
+   "descriptionSv": "Lär dig ställa frågor och följdfrågor, och svara på olika sätt när du inte vet, inte är säker eller när svaret kan bli olika.",
+   "descriptionJa": "{質問|しつもん}や{追加|ついか}の{質問|しつもん}をし、わからないとき、{自信|じしん}がないとき、{場合|ばあい}によって{答|こた}えが{変|か}わるときに、いろいろな{言|い}い{方|かた}で{答|こた}えられるようになります。",
    "categoryId": "R02-A05-T01",
    "tags": [
     "samtal",
-    "kommunikation",
     "frågor"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.svara-pa-sms-och-rostmeddelanden"
+   ],
    "related": [],
    "recommendedOrder": 1100.156,
    "words": [
@@ -42641,23 +42653,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "fraga-och-svara.json"
   },
   {
-   "id": "m.vd-174",
-   "contentVersion": 11,
+   "id": "m.ge-och-ta-kritik",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Kritisera sakligt (utkast)",
-   "titleJa": "{客観的|きゃっかんてき}に{批判|ひはん}する",
-   "descriptionSv": "Lär dig ge och ta emot kritik på ett sakligt och konstruktivt sätt, och känna igen kritik som blir osaklig eller personlig.",
-   "descriptionJa": "{客観的|きゃっかんてき}で{建設的|けんせつてき}なやり{方|かた}で{批判|ひはん}をしたり{受|う}け{止|と}めたりする{方法|ほうほう}と、{的外|まとはず}れな{批判|ひはん}や{個人|こじん}{攻撃|こうげき}に{気|き}づく{方法|ほうほう}を{学|まな}びます。",
+   "titleSv": "Ge och ta kritik",
+   "titleJa": "{批判|ひはん}をする・{受|う}け{止|と}める",
+   "descriptionSv": "Lär dig ge kritik på ett sakligt och vänligt sätt, ta emot kritik och föra tillbaka ett samtal till ämnet.",
+   "descriptionJa": "{客観的|きゃっかんてき}で{感|かん}じのよい{批判|ひはん}をし、{批判|ひはん}を{受|う}け{止|と}め、{話|はなし}を{本題|ほんだい}に{戻|もど}せるようになります。",
    "categoryId": "R02-A05-T04",
    "tags": [
-    "konflikt",
-    "kommunikation"
+    "samtal",
+    "arbete",
+    "kritik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.fraga-och-svara"
+   ],
    "related": [],
    "recommendedOrder": 1100.174,
    "words": [
@@ -42703,7 +42719,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-174.json"
+   "bodyFile": "ge-och-ta-kritik.json"
   },
   {
    "standard": 2,
@@ -58532,20 +58548,23 @@
    "bodyFile": "semester-och-lediga-dagar.json"
   },
   {
-   "id": "m.vd-144",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-12",
-   "titleSv": "CV och personligt brev (utkast)",
-   "titleJa": "{履歴書|りれきしょ}とカバーレター",
-   "descriptionSv": "Lär dig läsa en platsannons och skriva ett CV och ett personligt brev, och hur man beskriver sina erfarenheter och egenskaper när man söker jobb.",
-   "descriptionJa": "{求人広告|きゅうじんこうこく}の{読|よ}み{方|かた}、{履歴書|りれきしょ}とカバーレターの{書|か}き{方|かた}、そして{仕事|しごと}に{応募|おうぼ}するときに{自分|じぶん}の{経験|けいけん}や{長所|ちょうしょ}を{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。",
+   "id": "m.soka-jobb-med-cv-och-brev",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Söka jobb med CV och brev",
+   "titleJa": "{履歴書|りれきしょ}と{手紙|てがみ}で{仕事|しごと}に{応募|おうぼ}する",
+   "descriptionSv": "Lär dig läsa en platsannons och berätta om din utbildning, dina jobb och dina styrkor när du söker jobb i Sverige.",
+   "descriptionJa": "{求人広告|きゅうじんこうこく}を{読|よ}み、スウェーデンで{仕事|しごと}に{応募|おうぼ}するときに、{自分|じぶん}の{学歴|がくれき}や{職歴|しょくれき}、{強|つよ}みについて{伝|つた}えられるようになります。",
    "categoryId": "R03-A03-T03",
    "tags": [
+    "samhälle",
     "arbete",
-    "jobbsökande"
+    "ansökan"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.semester-och-lediga-dagar"
+   ],
    "related": [],
    "recommendedOrder": 1499.156,
    "words": [
@@ -58591,23 +58610,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-144.json"
+   "bodyFile": "soka-jobb-med-cv-och-brev.json"
   },
   {
-   "id": "m.vd-153",
-   "contentVersion": 6,
+   "id": "m.planera-hushallets-pengar",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Budget och sparande (utkast)",
-   "titleJa": "{予算|よさん}と{貯蓄|ちょちく}",
-   "descriptionSv": "Här lär du dig att planera dina pengar med en budget. Du kan berätta om ett överskott eller ett underskott, om hur du sparar till något och om vad som händer när en månad blir dyrare än planerat.",
-   "descriptionJa": "{予算|よさん}を{立|た}ててお{金|かね}を{計画的|けいかくてき}に{使|つか}う{言|い}い{方|かた}を{学|まな}びます。{黒字|くろじ}や{赤字|あかじ}、{何|なに}かのためにお{金|かね}を{貯|た}めること、{予定|よてい}より{高|たか}くついた{月|つき}のことを{話|はな}せるようになります。",
+   "titleSv": "Planera hushållets pengar",
+   "titleJa": "{家計|かけい}のやりくりを{計画|けいかく}する",
+   "descriptionSv": "Lär dig prata om hur du planerar dina pengar för månaden, vad du sparar till och vad du gör när något kostar mer än du trodde.",
+   "descriptionJa": "{一|いっ}か{月|げつ}のお{金|かね}の{使|つか}い{方|かた}の{計画|けいかく}、{何|なん}のために{貯金|ちょきん}しているか、{思|おも}ったよりお{金|かね}がかかったときにどうするかを{話|はな}せるようになります。",
    "categoryId": "R03-A03-T01",
    "tags": [
+    "samhälle",
     "ekonomi",
-    "privatekonomi"
+    "pengar"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.soka-jobb-med-cv-och-brev"
+   ],
    "related": [],
    "recommendedOrder": 1499.165,
    "words": [
@@ -58653,23 +58675,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-153.json"
+   "bodyFile": "planera-hushallets-pengar.json"
   },
   {
-   "id": "m.vd-158",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Ekonomiska prioriteringar (utkast)",
-   "titleJa": "{経済的|けいざいてき}な{優先順位|ゆうせんじゅんい}",
-   "descriptionSv": "Här lär du dig att tala om val när pengarna inte räcker till allt. Du kan skilja på behov och lyx, förklara varför du avstår från något eller köper begagnat och diskutera vad ekonomisk trygghet betyder för dig.",
-   "descriptionJa": "お{金|かね}がすべてには{足|た}りないときの{選|えら}び{方|かた}について{話|はな}せるようになります。{必要|ひつよう}なものと{贅沢|ぜいたく}を{区別|くべつ}し、{何|なに}かをあきらめたり{中古品|ちゅうこひん}を{買|か}ったりする{理由|りゆう}を{説明|せつめい}し、{経済的|けいざいてき}な{安心|あんしん}について{話|はな}し{合|あ}えます。",
+   "id": "m.ett-ar-utan-nya-saker",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Ett år utan nya saker",
+   "titleJa": "{新|あたら}しい{物|もの}を{買|か}わない{一年|いちねん}",
+   "descriptionSv": "Lär dig prata om vad du verkligen behöver, hur du väljer när pengarna inte räcker till allt och hur du kan köpa mindre.",
+   "descriptionJa": "{本当|ほんとう}に{必要|ひつよう}なものは{何|なに}か、お{金|かね}が{全部|ぜんぶ}には{足|た}りないときにどう{選|えら}ぶか、どうすれば{買|か}う{量|りょう}を{減|へ}らせるかを{話|はな}せるようになります。",
    "categoryId": "R03-A03-T01",
    "tags": [
+    "samhälle",
     "ekonomi",
-    "privatekonomi"
+    "konsumtion"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.planera-hushallets-pengar"
+   ],
    "related": [],
    "recommendedOrder": 1499.1699999999998,
    "words": [
@@ -58715,7 +58740,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-158.json"
+   "bodyFile": "ett-ar-utan-nya-saker.json"
   },
   {
    "id": "m.starta-foretag",
@@ -66987,19 +67012,21 @@
   {
    "id": "m.sjukhus-och-vardcentraler",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Sjukhus och vårdcentraler",
-   "titleJa": "{病院|びょういん}と{診療所|しんりょうじょ}",
-   "descriptionSv": "Du lär dig hitta rätt på ett sjukhus, berätta om en tid som inlagd och förstå skillnaden mellan sjukhusets avdelningar och vårdcentralen.",
-   "descriptionJa": "{病院|びょういん}の{中|なか}で{目的|もくてき}の{場所|ばしょ}を{見|み}つけ、{入院|にゅういん}していたときのことを{話|はな}し、{病院|びょういん}の{病棟|びょうとう}と{診療所|しんりょうじょ}の{違|ちが}いがわかるようになります。",
+   "updatedAt": "2026-12-13",
+   "titleSv": "Sjukhusets avdelningar",
+   "titleJa": "{病院|びょういん}の{病棟|びょうとう}",
+   "descriptionSv": "Lär dig hitta och berätta om olika delar av ett stort sjukhus och vad som händer där, och fråga om besökstider när du hälsar på någon.",
+   "descriptionJa": "{大|おお}きな{病院|びょういん}のいろいろな{場所|ばしょ}とそこで{何|なに}をするかを{話|はな}せるようになり、お{見舞|みま}いに{行|い}くときに{面会時間|めんかいじかん}をたずねられるようになります。",
    "categoryId": "R03-A05-T02",
    "tags": [
     "samhälle",
     "vård",
-    "offentliga byggnader"
+    "sjukhus"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.bostadskvarter"
+   ],
    "related": [],
    "recommendedOrder": 1700.133,
    "words": [
@@ -67048,20 +67075,23 @@
    "bodyFile": "sjukhus-och-vardcentraler.json"
   },
   {
-   "id": "m.vd-154",
-   "contentVersion": 11,
+   "id": "m.en-dag-i-parken",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Parker och lekplatser (utkast)",
-   "titleJa": "{公園|こうえん}と{遊|あそ}び{場|ば}",
-   "descriptionSv": "Du lär dig berätta om en dag i parken, om vad man gör på gräsmattan och på lekplatsen, vad barnen leker med och vilka regler som gäller för hundar.",
-   "descriptionJa": "{公園|こうえん}で{過|す}ごす{一日|いちにち}について{話|はな}せるようになります。{芝生|しばふ}や{遊|あそ}び{場|ば}ですること、{子|こ}どもたちの{遊|あそ}び{道具|どうぐ}、{犬|いぬ}についてのルールを{学|まな}びます。",
+   "titleSv": "En dag i parken",
+   "titleJa": "{公園|こうえん}で{過|す}ごす{一日|いちにち}",
+   "descriptionSv": "Lär dig berätta vad som finns i en park och på en lekplats, och vad du och barnen gör där en ledig dag.",
+   "descriptionJa": "{公園|こうえん}や{遊|あそ}び{場|ば}に{何|なに}があるか、{休|やす}みの{日|ひ}に{子|こ}どもとそこで{何|なに}をするかを{話|はな}せるようになります。",
    "categoryId": "R03-A05-T01",
    "tags": [
+    "samhälle",
     "stad",
     "fritid"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.sjukhus-och-vardcentraler"
+   ],
    "related": [],
    "recommendedOrder": 1700.154,
    "words": [
@@ -67107,25 +67137,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-154.json"
+   "bodyFile": "en-dag-i-parken.json"
   },
   {
-   "id": "m.vd-172",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Skolor och bibliotek (utkast)",
-   "titleJa": "{学校|がっこう}と{図書館|としょかん}",
-   "descriptionSv": "Du lär dig berätta om rummen och personalen på en skola, låna böcker på skolbiblioteket och folkbiblioteket och förklara vilka sorters böcker som finns.",
-   "descriptionJa": "{学校|がっこう}の{部屋|へや}や{職員|しょくいん}について{話|はな}し、{学校図書館|がっこうとしょかん}や{公共図書館|こうきょうとしょかん}で{本|ほん}を{借|か}り、どんな{種類|しゅるい}の{本|ほん}があるかを{説明|せつめい}できるようになります。",
+   "id": "m.en-morgon-pa-skolan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "En morgon på skolan",
+   "titleJa": "{学校|がっこう}の{朝|あさ}",
+   "descriptionSv": "Lär dig berätta om rummen och platserna i en skola, vem som arbetar där och hur böckerna står i skolbiblioteket.",
+   "descriptionJa": "{学校|がっこう}の{部屋|へや}や{場所|ばしょ}、そこで{働|はたら}く{人|ひと}、{学校図書館|がっこうとしょかん}での{本|ほん}の{並|なら}べ{方|かた}について{話|はな}せるようになります。",
    "categoryId": "R03-A05-T02",
    "tags": [
     "samhälle",
     "skola",
-    "bibliotek",
-    "offentliga byggnader"
+    "böcker"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.en-dag-i-parken"
+   ],
    "related": [],
    "recommendedOrder": 1700.172,
    "words": [
@@ -67171,23 +67202,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-172.json"
+   "bodyFile": "en-morgon-pa-skolan.json"
   },
   {
-   "id": "m.vd-180",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Beskriva en stadsdel (utkast)",
-   "titleJa": "{地区|ちく}を{描写|びょうしゃ}する",
-   "descriptionSv": "Du lär dig beskriva hur det är att bo i en stadsdel, säga vad som är bra och dåligt med ett område och förklara varför du skulle vilja bo där.",
-   "descriptionJa": "ある{地区|ちく}に{住|す}むのがどんな{感|かん}じかを{説明|せつめい}し、その{地域|ちいき}のよいところと{悪|わる}いところを{言|い}い、なぜそこに{住|す}みたいかを{説明|せつめい}できるようになります。",
+   "id": "m.var-nya-stadsdel",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Vår nya stadsdel",
+   "titleJa": "{新|あたら}しく{住|す}み{始|はじ}めた{地区|ちく}",
+   "descriptionSv": "Lär dig beskriva hur det är att bo i en stadsdel: om den är lugn eller livlig, hur husen ser ut och vad som finns nära.",
+   "descriptionJa": "{住|す}んでいる{地区|ちく}が{静|しず}かかにぎやかか、{建物|たてもの}の{様子|ようす}、{近|ちか}くに{何|なに}があるかなど、{地区|ちく}での{暮|く}らしを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T01",
    "tags": [
+    "samhälle",
     "stad",
-    "beskriva"
+    "boende"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.en-morgon-pa-skolan"
+   ],
    "related": [],
    "recommendedOrder": 1700.18,
    "words": [
@@ -67233,23 +67267,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-180.json"
+   "bodyFile": "var-nya-stadsdel.json"
   },
   {
-   "id": "m.vd-187",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Landmärken och mötesplatser (utkast)",
-   "titleJa": "ランドマークと{待|ま}ち{合|あ}わせ{場所|ばしょ}",
-   "descriptionSv": "Du lär dig visa en vän runt i en stad, bestämma var ni ska träffas och berätta om kända byggnader och platser som turister vill se.",
-   "descriptionJa": "{友達|ともだち}に{町|まち}を{案内|あんない}し、どこで{会|あ}うかを{決|き}め、{観光客|かんこうきゃく}が{見|み}たがる{有名|ゆうめい}な{建物|たてもの}や{場所|ばしょ}について{話|はな}せるようになります。",
+   "id": "m.visa-staden-for-en-gast",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Visa staden för en gäst",
+   "titleJa": "お{客|きゃく}さんに{町|まち}を{案内|あんない}する",
+   "descriptionSv": "Lär dig berätta om kända platser i en stad, bestämma var ni ska ses och visa en gäst runt.",
+   "descriptionJa": "{町|まち}の{有名|ゆうめい}な{場所|ばしょ}について{話|はな}し、{待|ま}ち{合|あ}わせ{場所|ばしょ}を{決|き}め、お{客|きゃく}さんを{案内|あんない}できるようになります。",
    "categoryId": "R03-A05-T01",
    "tags": [
+    "samhälle",
     "stad",
-    "fritid"
+    "turism"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.var-nya-stadsdel"
+   ],
    "related": [],
    "recommendedOrder": 1700.187,
    "words": [
@@ -67295,7 +67332,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-187.json"
+   "bodyFile": "visa-staden-for-en-gast.json"
   },
   {
    "id": "m.torg-och-gagator",
@@ -144719,21 +144756,23 @@
    "bodyFile": "grafikkort.json"
   },
   {
-   "id": "m.vd-194",
-   "contentVersion": 10,
+   "id": "m.ga-med-i-ett-mote-pa-natet",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Videosamtalsprogram (utkast)",
-   "titleJa": "ビデオ{通話|つうわ}ソフト",
-   "descriptionSv": "Du lär dig att vara med i ett möte eller en lektion med video: hur du kommer in i mötet, sköter ljud och bild, visar din skärm för andra, ber om ordet och lämnar mötet.",
-   "descriptionJa": "ビデオを{使|つか}った{会議|かいぎ}や{授業|じゅぎょう}に{参加|さんか}する{方法|ほうほう}を{学|まな}びます。{会議|かいぎ}への{入|はい}り{方|かた}、{音声|おんせい}と{映像|えいぞう}の{扱|あつか}い{方|かた}、ほかの{人|ひと}への{画面|がめん}の{見|み}せ{方|かた}、{発言|はつげん}の{求|もと}め{方|かた}、{会議|かいぎ}からの{出|で}{方|かた}がわかるようになります。",
+   "titleSv": "Gå med i ett möte på nätet",
+   "titleJa": "オンライン{会議|かいぎ}に{参加|さんか}する",
+   "descriptionSv": "Lär dig gå med i ett möte på nätet, berätta vad som händer i programmet och lösa enkla problem med länken och bilden.",
+   "descriptionJa": "オンライン{会議|かいぎ}に{参加|さんか}し、{画面|がめん}で{何|なに}が{起|お}きているかを{説明|せつめい}し、リンクや{画像|がぞう}の{簡単|かんたん}なトラブルを{解決|かいけつ}できるようになります。",
    "categoryId": "R07-A01-T06",
    "tags": [
-    "datorer",
-    "internet",
-    "videosamtal"
+    "samhälle",
+    "digitalt",
+    "förening"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.grafikkort"
+   ],
    "related": [],
    "recommendedOrder": 3709.205,
    "words": [
@@ -144779,7 +144818,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-194.json"
+   "bodyFile": "ga-med-i-ett-mote-pa-natet.json"
   },
   {
    "id": "m.wi-fi-och-router",
