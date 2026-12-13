@@ -7,7 +7,7 @@
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { type Build } from './figures';
-import { HL, T, arm, cloud, crossedArms, cup, dog, drops, heart, note, sun } from './people';
+import { HL, T, arm, balloon, cloud, crossedArms, cup, dog, drops, heart, note, sun } from './people';
 import { P as F, type Mood, coin, drop, greyed } from './blindFix';
 import { checkIcon } from './labelIcons';
 
@@ -196,6 +196,16 @@ export const KOMPISA: Record<string, Svg> = {
     ellipse(58, 80, 12, 3.6, C.dark, C.ink, 1.4), line('M70 80 L82 74', C.dark, 3), ellipse(58, 78, 8, 2, '#3a2a22', null),
     waBob('kma-hopp', 2, path('M54 70 q-4 -6 0 -12 q4 -6 0 -12 M62 70 q-4 -6 0 -12 q4 -6 0 -12', 'none', C.grey, 2)),
     fig(96, C.red, 'blush', { h: 0.94 }), reach(96, 0.94, -1, 82, 74), (() => { const q = geo(96, 0.94); return all(arm(q.sr, q.sy, x0(q, 1, 96), q.hy - 4), hnd(x0(q, 1, 96), q.hy - 4)); })(), T(110, 14, '?', 10, C.navy)),
+
+  // ── k19 Sak samma och slappna av ─────────────────────────────────
+  // bry sig (om): a friend sits sad on a bench; the other comes over, puts a hand on the shoulder and a heart shows up.
+  'kma.bry-sig': all(ground, fig(34, C.purple, 'frown', { h: 0.88, hairStyle: 'long' }), drop(46, 36, 0.5),
+    waIn('kma-bry', 30, 0, fig(76, C.orange, 'smile'), reach(76, 1, -1, 44, 56), heart(58, 22, 0.6))),
+  // hänga upp sig på: someone studies a tiny spot on the shirt through a magnifier, while the friend waits with balloons for the party.
+  'kma.hänga-upp-sig-på': all(ground, fig(40, C.white, 'frown'), circle(44, 70, 1.6, '#8a5a3a', null), reach(40, 1, -1, 30, 66),
+    waBob('kma-hupp', 2, reach(40, 1, 1, 56, 62), circle(48, 66, 7, 'rgba(220,240,255,0.5)', C.ink, 1.8), line('M53 71 L58 78', C.ink, 3)),
+    g('translate(18 14)', path('M-16 -10 L16 -10 L16 8 L-4 8 L-8 14 L-8 8 L-16 8 Z', C.white, C.ink, 1.4), circle(0, -1, 2.6, '#8a5a3a', null), path('M8 -4 l3 -3 M-8 -4 l-3 -3', 'none', HL, 1.2)),
+    fig(88, C.green, 'sleepy', { h: 0.9 }), reach(88, 0.9, 1, 102, 54), balloon(100, 18, C.red), balloon(108, 26, C.yellow), T(76, 24, '…', 10, C.grey)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
