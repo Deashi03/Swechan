@@ -28299,22 +28299,23 @@
    "bodyFile": "forkyld-med-ont-i-halsen.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-129",
-   "contentVersion": 6,
+   "id": "m.ringa-vardcentralen",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Boka läkartid (utkast)",
-   "titleJa": "{診察|しんさつ}の{予約|よやく}をとる",
-   "descriptionSv": "Lär dig boka, ändra och avboka en tid i vården, på telefon eller i en app, och förstå meddelanden om din tid.",
-   "descriptionJa": "{電話|でんわ}やアプリで{医療機関|いりょうきかん}の{予約|よやく}をとったり、{変|か}えたり、キャンセルしたりでき、{予約|よやく}についての{通知|つうち}がわかるようになります。",
+   "titleSv": "Ringa vårdcentralen för en tid",
+   "titleJa": "{診療所|しんりょうじょ}に{電話|でんわ}して{予約|よやく}する",
+   "descriptionSv": "Lär dig boka en tid i vården på telefon eller på nätet, förstå vad rösten i telefonen säger och veta vart du vänder dig om du inte är nöjd.",
+   "descriptionJa": "{電話|でんわ}やネットで{医療機関|いりょうきかん}の{予約|よやく}をとり、{電話|でんわ}の{音声案内|おんせいあんない}を{理解|りかい}し、{医療|いりょう}に{満足|まんぞく}できないときにどこに{相談|そうだん}すればよいかがわかるようになります。",
    "categoryId": "R02-A02-T02",
    "tags": [
     "hälsa",
     "vård",
     "vårdbesök"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.forkyld-med-ont-i-halsen"
+   ],
    "related": [],
    "recommendedOrder": 800.129,
    "words": [
@@ -28359,7 +28360,8 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-129.json"
+   "standard": 2,
+   "bodyFile": "ringa-vardcentralen.json"
   },
   {
    "standard": 2,
@@ -32233,10 +32235,9 @@
    "bodyFile": "nar-det-inte-blir-som-man-tankt.json"
   },
   {
-   "standard": 2,
    "id": "m.sorg-och-saknad",
    "contentVersion": 2,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-13",
    "titleSv": "Sorg och saknad",
    "titleJa": "{悲|かな}しみと{寂|さび}しさ",
    "descriptionSv": "Lär dig prata om sorg och saknad, trösta någon som har förlorat en närstående och veta vad man säger på en begravning.",
@@ -32247,7 +32248,9 @@
     "sorg"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nar-det-inte-blir-som-man-tankt"
+   ],
    "related": [],
    "recommendedOrder": 900.102,
    "words": [
@@ -32292,24 +32295,26 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "sorg-och-saknad.json"
   },
   {
-   "standard": 2,
    "id": "m.avund-och-svartsjuka",
    "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-13",
    "titleSv": "Avund och svartsjuka",
    "titleJa": "ねたみと{嫉妬|しっと}",
-   "descriptionSv": "Lär dig prata om avund och svartsjuka, säga att du unnar någon något och förstå ord om kärlek och trohet.",
-   "descriptionJa": "ねたみややきもちについて{話|はな}し、{人|ひと}の{幸運|こううん}を{喜|よろこ}ぶ{気持|きも}ちを{伝|つた}え、{恋愛|れんあい}や{誠実|せいじつ}さに{関|かん}する{言葉|ことば}がわかるようになります。",
+   "descriptionSv": "Lär dig prata om avund och svartsjuka, säga att du unnar någon något och beskriva känslor i ett förhållande.",
+   "descriptionJa": "ねたみややきもちについて{話|はな}し、{人|ひと}の{幸運|こううん}を{喜|よろこ}ぶ{気持|きも}ちを{伝|つた}え、{恋愛|れんあい}の{気持|きも}ちを{説明|せつめい}できるようになります。",
    "categoryId": "R02-A03-T02",
    "tags": [
     "känslor",
     "avund"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.sorg-och-saknad"
+   ],
    "related": [],
    "recommendedOrder": 900.106,
    "words": [
@@ -32354,22 +32359,25 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "avund-och-svartsjuka.json"
   },
   {
-   "id": "m.vd-111",
-   "contentVersion": 7,
+   "id": "m.vaga-eller-ta-det-sakra",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Modig och försiktig (utkast)",
-   "titleJa": "{勇敢|ゆうかん}と{慎重|しんちょう}",
-   "descriptionSv": "Lär dig prata om mod och försiktighet: att våga prova något nytt, att ta eller undvika risker och att vara rädd men göra det ändå.",
-   "descriptionJa": "{勇気|ゆうき}と{慎重|しんちょう}さについて{話|はな}せるようになります。{新|あたら}しいことに{挑戦|ちょうせん}すること、リスクをとることや{避|さ}けること、{怖|こわ}くてもやってみることを{学|まな}びます。",
+   "titleSv": "Våga eller ta det säkra",
+   "titleJa": "{挑戦|ちょうせん}するか、{安全|あんぜん}をとるか",
+   "descriptionSv": "Lär dig prata om att våga prova något nytt, att ta eller undvika risker och att vara lugn när man bestämmer sig.",
+   "descriptionJa": "{新|あたら}しいことに{挑戦|ちょうせん}すること、リスクをとることや{避|さ}けること、{落|お}ち{着|つ}いて{決|き}めることについて{話|はな}せるようになります。",
    "categoryId": "R02-A03-T04",
    "tags": [
     "personlighet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.avund-och-svartsjuka"
+   ],
    "related": [],
    "recommendedOrder": 900.111,
    "words": [
@@ -32415,24 +32423,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-111.json"
+   "bodyFile": "vaga-eller-ta-det-sakra.json"
   },
   {
-   "standard": 2,
    "id": "m.hopp-och-forvantan",
    "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-13",
    "titleSv": "Hopp och förväntan",
    "titleJa": "{希望|きぼう}と{期待|きたい}",
-   "descriptionSv": "Lär dig prata om hopp och oro inför framtiden, uppmuntra någon som väntar på besked och tänka på det bästa och det värsta som kan hända.",
-   "descriptionJa": "{将来|しょうらい}への{希望|きぼう}や{不安|ふあん}について{話|はな}し、{知|し}らせを{待|ま}っている{人|ひと}を{励|はげ}まし、{起|お}こりうる{最善|さいぜん}と{最悪|さいあく}のことを{考|かんが}えられるようになります。",
+   "descriptionSv": "Lär dig prata om hopp och oro inför framtiden, uppmuntra någon som väntar på ett svar och tänka på det bästa och det värsta som kan hända.",
+   "descriptionJa": "{将来|しょうらい}への{希望|きぼう}や{不安|ふあん}について{話|はな}し、{返事|へんじ}を{待|ま}っている{人|ひと}を{励|はげ}まし、{起|お}こりうる{最善|さいぜん}と{最悪|さいあく}のことを{考|かんが}えられるようになります。",
    "categoryId": "R02-A03-T02",
    "tags": [
     "känslor",
     "hopp"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vaga-eller-ta-det-sakra"
+   ],
    "related": [],
    "recommendedOrder": 900.124,
    "words": [
@@ -32477,6 +32486,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "hopp-och-forvantan.json"
   },
   {
@@ -36375,22 +36385,22 @@
    "bodyFile": "vanner-langt-bort.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-090",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Begravning och sorg (utkast)",
-   "titleJa": "{葬儀|そうぎ}と{喪|も}",
-   "descriptionSv": "Lär dig vad som händer när någon dör i Sverige: från dödsannons och begravning till grav eller minneslund, och vad man säger till de anhöriga.",
-   "descriptionJa": "スウェーデンで{誰|だれ}かが{亡|な}くなったときに{何|なに}があるかがわかるようになります。{死亡広告|しぼうこうこく}や{葬式|そうしき}から{墓|はか}や{共同|きょうどう}の{散骨場|さんこつじょう}まで、そして{遺族|いぞく}にかける{言葉|ことば}を{学|まな}びます。",
+   "id": "m.nar-nagon-gar-bort",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "När någon går bort",
+   "titleJa": "{誰|だれ}かが{亡|な}くなったとき",
+   "descriptionSv": "Lär dig prata om döden på ett lugnt och snällt sätt och berätta vad familjen gör när någon har dött.",
+   "descriptionJa": "{死|し}についておだやかに、やさしく{話|はな}し、{誰|だれ}かが{亡|な}くなったときに{家族|かぞく}が{何|なに}をするかを{説明|せつめい}できるようになります。",
    "categoryId": "R02-A04-T05",
    "tags": [
-    "familj",
-    "sorg",
-    "begravning"
+    "döden",
+    "familj"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vanner-langt-bort"
+   ],
    "related": [],
    "recommendedOrder": 1000.09,
    "words": [
@@ -36435,25 +36445,26 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-090.json"
+   "standard": 2,
+   "bodyFile": "nar-nagon-gar-bort.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-094",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Födelsedagar (utkast)",
-   "titleJa": "{誕生日|たんじょうび}",
-   "descriptionSv": "Lär dig prata om hur man firar en födelsedag i Sverige: att bjuda till kalas, önska sig presenter och sjunga och hurra för den som fyller år.",
-   "descriptionJa": "スウェーデンでの{誕生日|たんじょうび}の{祝|いわ}い{方|かた}について{話|はな}せるようになります。パーティーに{招待|しょうたい}すること、ほしいプレゼントを{伝|つた}えること、{誕生日|たんじょうび}の{人|ひと}のために{歌|うた}って{万歳|ばんざい}することを{学|まな}びます。",
+   "id": "m.fira-en-fodelsedag",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Fira en födelsedag",
+   "titleJa": "{誕生日|たんじょうび}を{祝|いわ}う",
+   "descriptionSv": "Lär dig berätta hur man firar en födelsedag i Sverige, från presenter och inbjudningar till sång och tårta.",
+   "descriptionJa": "プレゼントや{招待|しょうたい}から、{歌|うた}やケーキまで、スウェーデンでの{誕生日|たんじょうび}の{祝|いわ}い{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R02-A04-T05",
    "tags": [
     "familj",
-    "högtider",
     "fest"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nar-nagon-gar-bort"
+   ],
    "related": [],
    "recommendedOrder": 1000.094,
    "words": [
@@ -36498,25 +36509,26 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-094.json"
+   "standard": 2,
+   "bodyFile": "fira-en-fodelsedag.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-100",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Konflikter i parrelationer (utkast)",
-   "titleJa": "カップルの{対立|たいりつ}",
-   "descriptionSv": "Lär dig prata om bråk i en relation, säga hur du känner utan att anklaga och berätta om ett uppbrott.",
-   "descriptionJa": "カップルのけんかについて{話|はな}し、{相手|あいて}を{責|せ}めずに{自分|じぶん}の{気持|きも}ちを{伝|つた}え、{別|わか}れについて{話|はな}せるようになります。",
+   "id": "m.nar-ett-par-brakar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "När ett par bråkar",
+   "titleJa": "カップルがけんかするとき",
+   "descriptionSv": "Lär dig berätta om ett bråk mellan två som bor ihop: vem som säger vad, hur det blir värre och hur man blir sams igen.",
+   "descriptionJa": "{一緒|いっしょ}に{住|す}む{二人|ふたり}のけんかについて、{誰|だれ}が{何|なに}を{言|い}うか、どのようにひどくなるか、どうやって{仲直|なかなお}りするかを{話|はな}せるようになります。",
    "categoryId": "R02-A04-T03",
    "tags": [
-    "kärlek",
-    "konflikt",
-    "relationer"
+    "relationer",
+    "konflikt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.fira-en-fodelsedag"
+   ],
    "related": [],
    "recommendedOrder": 1000.1,
    "words": [
@@ -36561,15 +36573,15 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-100.json"
+   "standard": 2,
+   "bodyFile": "nar-ett-par-brakar.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-113",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Ge råd och stöd (utkast)",
-   "titleJa": "アドバイスと{支|ささ}え",
+   "id": "m.stotta-nagon-som-har-det-svart",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Stötta någon som har det svårt",
+   "titleJa": "つらい{人|ひと}を{支|ささ}える",
    "descriptionSv": "Lär dig ge råd och stöd till någon som har det svårt: när man ska ge tips, när man ska lyssna och hur man visar att man förstår.",
    "descriptionJa": "つらい{思|おも}いをしている{人|ひと}に{助言|じょげん}や{支|ささ}えを{与|あた}えることを{学|まな}びます。いつアドバイスをし、いつ{話|はなし}を{聞|き}くか、そして{理解|りかい}していることをどう{示|しめ}すかがわかるようになります。",
    "categoryId": "R02-A04-T06",
@@ -36579,7 +36591,9 @@
     "stöd"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nar-ett-par-brakar"
+   ],
    "related": [],
    "recommendedOrder": 1000.113,
    "words": [
@@ -36624,25 +36638,26 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-113.json"
+   "standard": 2,
+   "bodyFile": "stotta-nagon-som-har-det-svart.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-114",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Kärlek & partnerskap, fortsättning 1 (utkast)",
-   "titleJa": "{同棲|どうせい}と{結婚|けっこん}",
-   "descriptionSv": "Lär dig berätta hur ett förhållande går vidare, från att flytta ihop till frieri och bröllop, och vad som gäller för sambor.",
-   "descriptionJa": "{同棲|どうせい}を{始|はじ}めることからプロポーズや{結婚式|けっこんしき}まで、{関係|かんけい}がどう{進|すす}んでいくかを{話|はな}し、{同棲|どうせい}カップルのきまりについても{分|わ}かるようになります。",
+   "id": "m.brollop-i-familjen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Bröllop i familjen",
+   "titleJa": "{家族|かぞく}の{結婚式|けっこんしき}",
+   "descriptionSv": "Lär dig berätta om ett bröllop, från vigseln till talet på festen, och prata om kärlek och äktenskap.",
+   "descriptionJa": "{結婚|けっこん}の{儀式|ぎしき}からパーティーのスピーチまで、{結婚式|けっこんしき}について{話|はな}し、{恋愛|れんあい}や{結婚|けっこん}について{話|はな}せるようになります。",
    "categoryId": "R02-A04-T03",
    "tags": [
-    "kärlek",
-    "sambo",
-    "äktenskap"
+    "relationer",
+    "bröllop"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.stotta-nagon-som-har-det-svart"
+   ],
    "related": [],
    "recommendedOrder": 1000.114,
    "words": [
@@ -36687,15 +36702,15 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-114.json"
+   "standard": 2,
+   "bodyFile": "brollop-i-familjen.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-119",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Dejting och uppvaktning (utkast)",
-   "titleJa": "デートとアプローチ",
+   "id": "m.traffa-nagon-via-en-app",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Träffa någon via en app",
+   "titleJa": "アプリで{出会|であ}う",
    "descriptionSv": "Lär dig prata om att träffa någon ny, från appen och den första dejten till hur man visar att man är intresserad.",
    "descriptionJa": "{新|あたら}しい{人|ひと}との{出会|であ}いについて、アプリや{初|はじ}めてのデートから、{相手|あいて}に{気持|きも}ちを{伝|つた}える{方法|ほうほう}まで{話|はな}せるようになります。",
    "categoryId": "R02-A04-T03",
@@ -36705,7 +36720,9 @@
     "relationer"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.brollop-i-familjen"
+   ],
    "related": [],
    "recommendedOrder": 1000.119,
    "words": [
@@ -36750,15 +36767,15 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-119.json"
+   "standard": 2,
+   "bodyFile": "traffa-nagon-via-en-app.json"
   },
   {
-   "standard": 2,
-   "id": "m.vd-130",
-   "contentVersion": 2,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Bekanta och vänner (utkast)",
-   "titleJa": "{知|し}り{合|あ}いと{友人|ゆうじん}",
+   "id": "m.nara-vanner-och-bekanta",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Nära vänner och bekanta",
+   "titleJa": "{親|した}しい{友人|ゆうじん}と{知|し}り{合|あ}い",
    "descriptionSv": "Lär dig beskriva olika sorters vänner och bekanta, från din bästa vän till dem du bara hälsar på, och berätta hur nära ni står varandra.",
    "descriptionJa": "{親友|しんゆう}から、あいさつするだけの{知|し}り{合|あ}いまで、いろいろな{友人|ゆうじん}や{知|し}り{合|あ}いについて{説明|せつめい}し、どのくらい{親|した}しいかを{話|はな}せるようになります。",
    "categoryId": "R02-A04-T02",
@@ -36768,7 +36785,9 @@
     "bekanta"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.traffa-nagon-via-en-app"
+   ],
    "related": [],
    "recommendedOrder": 1000.13,
    "words": [
@@ -36813,7 +36832,8 @@
      "active": true
     }
    ],
-   "bodyFile": "vd-130.json"
+   "standard": 2,
+   "bodyFile": "nara-vanner-och-bekanta.json"
   },
   {
    "standard": 2,
@@ -45893,20 +45913,22 @@
    "bodyFile": "forsta-dagarna-pa-jobbet.json"
   },
   {
-   "id": "m.vd-091",
-   "contentVersion": 6,
+   "id": "m.mentor-pa-nya-jobbet",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Mentorskap (utkast)",
-   "titleJa": "メンター{制度|せいど}",
-   "descriptionSv": "Lär dig prata om hur man lär sig av någon som är mer erfaren, och om hur man själv kan stötta, handleda och vägleda andra.",
-   "descriptionJa": "{経験|けいけん}のある{人|ひと}から{学|まな}ぶこと、そして{自分|じぶん}がほかの{人|ひと}を{支|ささ}え、{指導|しどう}し、{導|みちび}く{方法|ほうほう}について{話|はな}せるようになります。",
+   "titleSv": "En mentor på nya jobbet",
+   "titleJa": "{新|あたら}しい{職場|しょくば}のメンター",
+   "descriptionSv": "Lär dig prata om att få stöd av någon med mer erfarenhet och om att själv lära andra det du kan.",
+   "descriptionJa": "{経験|けいけん}のある{人|ひと}に{支|ささ}えてもらうことや、{自分|じぶん}ができることをほかの{人|ひと}に{教|おし}えることについて{話|はな}せるようになります。",
    "categoryId": "R02-A06-T04",
    "tags": [
-    "lärande",
-    "mentorskap"
+    "arbete",
+    "lärande"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.forsta-dagarna-pa-jobbet"
+   ],
    "related": [],
    "recommendedOrder": 1200.091,
    "words": [
@@ -45952,14 +45974,14 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-091.json"
+   "bodyFile": "mentor-pa-nya-jobbet.json"
   },
   {
-   "id": "m.vd-115",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Göra misstag (utkast)",
-   "titleJa": "{間違|まちが}いをする",
+   "id": "m.en-dag-full-av-misstag",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "En dag full av misstag",
+   "titleJa": "{間違|まちが}いだらけの{一日|いちにち}",
    "descriptionSv": "Lär dig prata om stora och små misstag, om att rätta dem och om att ta det lugnt när något går fel.",
    "descriptionJa": "{大|おお}きな{間違|まちが}いや{小|ちい}さな{間違|まちが}い、それを{直|なお}すこと、そして{何|なに}かがうまくいかなかったときに{落|お}ち{着|つ}いて{受|う}け{止|と}めることについて{話|はな}せるようになります。",
    "categoryId": "R02-A06-T04",
@@ -45968,7 +45990,9 @@
     "misstag"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.mentor-pa-nya-jobbet"
+   ],
    "related": [],
    "recommendedOrder": 1200.115,
    "words": [
@@ -46014,7 +46038,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-115.json"
+   "bodyFile": "en-dag-full-av-misstag.json"
   },
   {
    "id": "m.vd-150",
