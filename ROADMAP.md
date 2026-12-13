@@ -269,8 +269,11 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.11 – Kurser, inriktning och belöningar (klar)
 - Etapp 8 i `docs/TRACKS_PLAN.md`: kurser i båda systemen, översikten under Kurser, inriktningen, kapitel med kistor och Uraras nya stunder, talövningen vid kistan och pokaler.
 
-## Nästa: två system, etapp 9–10 (`docs/TRACKS_PLAN.md`)
-- Blandmoduler och resten av kurserna (och ett omsorgspass för den inriktning som väljs).
+## v1.12 – Blandmoduler (klar)
+- Etapp 9 i `docs/TRACKS_PLAN.md`: 211 genomlästa blandmoduler i Universitetsord med krav i det andra ämnesspåret, lås utanför vägen, bricka i två färger och ett ark med kraven.
+
+## Nästa: två system, etapp 10 (`docs/TRACKS_PLAN.md`)
+- Resten av kurserna (och ett omsorgspass för den inriktning som väljs). Blandmodulerna räknas om när Fördjupningen skärs om.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).

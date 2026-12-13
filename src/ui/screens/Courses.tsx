@@ -4,6 +4,7 @@
  * with the next module, and Universitetsord also the inriktning. A track lists its modules in the order they
  * come, a page at a time. Every screen keeps to at most eight choices.
  */
+import { isUnlockAll } from '../../dev/devTools';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { loadTrackPath } from '../../content/trackPathRuntime';
@@ -251,15 +252,18 @@ export function TrackScreen({ system, track }: { system: SystemId; track: string
           const m = repo.getModule(id)!;
           const course = path.courseOf(id);
           const isNext = p * TRACK_PAGE + i === nextIndex;
+          // 1.12 (etapp 9): a blandmodul that is not open yet (started ones stay open).
+          const pr = progress.get(id);
+          const lockedRow = !isUnlockAll() && path.isMixed(id) && !done.has(id) && !(pr && (pr.steps.learn !== 'not_started' || pr.steps.read !== 'not_started')) && path.isLocked(id, done);
           return (
             <li key={id}>
               <a className={`list-item ${isNext ? 'track-next' : ''}`} href={href({ name: 'module', id })}>
                 <Art id={id} size={40} />
                 <span className="grow">
                   <strong>{m.titleSv}</strong>{isNext && <span className="badge focus" style={{ marginLeft: 6 }}>Nästa</span>}<br />
-                  <span className="xsmall muted">{course ? `${course.titleSv} · ` : ''}{moduleStatusLabel(progress.get(id))}</span>
+                  <span className="xsmall muted">{course ? `${course.titleSv} · ` : ''}{path.isMixed(id) ? 'Blandmodul · ' : ''}{lockedRow ? 'Låst' : moduleStatusLabel(progress.get(id))}</span>
                 </span>
-                {done.has(id) ? <span className="ok-dot"><Icon name="check" size={14} /></span> : <Icon name="chevron" size={18} />}
+                {done.has(id) ? <span className="ok-dot"><Icon name="check" size={14} /></span> : lockedRow ? <Icon name="lock" size={18} /> : <Icon name="chevron" size={18} />}
               </a>
             </li>
           );

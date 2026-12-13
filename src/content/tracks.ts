@@ -105,6 +105,29 @@ export const TrackOrderFile = z.object({
 });
 export type TrackOrderFile = z.infer<typeof TrackOrderFile>;
 
+/**
+ * Etapp 9: blandmoduler. A university module whose texts build on at least six words that another ämnesspår
+ * teaches opens when the learner has reached that step there (`step`: modules done in the track). The list is
+ * reviewed by hand from the candidates of `npm run tracks:mixed`; `rejected` keeps the false hits with the reason.
+ */
+export const MixedRequirement = z.object({
+  track: z.string().regex(/^[a-z]+$/),
+  step: z.number().int().positive(),
+  /** The senses from that track that the texts build on (shown in the sheet). */
+  words: z.array(z.string()).min(1),
+});
+export type MixedRequirement = z.infer<typeof MixedRequirement>;
+
+export const MixedFile = z.object({
+  _comment: z.string().optional(),
+  modules: z.array(z.object({ moduleId: z.string(), requires: z.array(MixedRequirement).min(1), note: z.string().optional() })),
+  rejected: z.array(z.object({ moduleId: z.string(), reason: z.string() })),
+});
+export type MixedFile = z.infer<typeof MixedFile>;
+
+/** A requirement that is not met yet: `reached` modules of the track are done. */
+export type UnmetRequirement = MixedRequirement & { reached: number };
+
 export type TopicPlace = { system: TrackSystem; track: Track; area: TrackArea };
 
 /** Where a catalogue topic ("R03-A03-T04") belongs. Every topic belongs to exactly one track (`configProblems`). */
@@ -185,8 +208,13 @@ export class TrackPath {
   readonly focus: string | null;
   private readonly spans: Record<SystemId, CourseSpan[]>;
 
-  constructor(config: TrackConfig, order: TrackOrderFile, focus?: { trackId: string; isLead: (moduleId: string) => boolean } | null) {
+  /** Etapp 9: the requirements of the blandmoduler. */
+  private readonly mixed = new Map<string, MixedRequirement[]>();
+  private readonly trackLists = new Map<string, string[]>();
+
+  constructor(config: TrackConfig, order: TrackOrderFile, focus?: { trackId: string; isLead: (moduleId: string) => boolean } | null, mixed?: MixedFile | null) {
     this.systems = config.systems;
+    for (const m of mixed?.modules ?? []) this.mixed.set(m.moduleId, m.requires);
     this.lists = { vardag: [], universitet: [] };
     const uni = config.systems.find((s) => s.id === 'universitet');
     this.focus = focus && uni?.tracks.some((t) => t.id === focus.trackId) ? focus.trackId : null;
@@ -200,6 +228,49 @@ export class TrackPath {
     }
     this.spans = { vardag: [], universitet: [] };
     for (const system of config.systems) this.spans[system.id] = courseSpans(system, this.lists[system.id].length);
+    for (const system of config.systems) for (const t of system.tracks) this.trackLists.set(`${system.id}/${t.id}`, this.lists[system.id].filter((id) => this.places.get(id)?.trackId === t.id));
+  }
+
+  /** Etapp 9: the requirements of a blandmodul (empty for other modules). */
+  requirementsOf(moduleId: string): readonly MixedRequirement[] { return this.mixed.get(moduleId) ?? []; }
+
+  isMixed(moduleId: string): boolean { return this.mixed.has(moduleId); }
+
+  /** The blandmoduler in the order of Universitetsord. */
+  mixedModules(): string[] { return this.lists.universitet.filter((id) => this.mixed.has(id)); }
+
+  /** The step reached in a track of Universitetsord: how many of its modules are done. */
+  stepReached(trackId: string, done: ReadonlySet<string>): number {
+    return (this.trackLists.get(`universitet/${trackId}`) ?? []).filter((id) => done.has(id)).length;
+  }
+
+  /** How many modules a track of Universitetsord has. */
+  trackLength(trackId: string): number { return this.trackLists.get(`universitet/${trackId}`)?.length ?? 0; }
+
+  /** The requirements of a blandmodul that are not met with `done`. Empty: the module is open. */
+  unmetRequirements(moduleId: string, done: ReadonlySet<string>): UnmetRequirement[] {
+    const req = this.mixed.get(moduleId);
+    if (!req) return [];
+    return req.map((r) => ({ ...r, reached: this.stepReached(r.track, done) })).filter((r) => r.reached < r.step);
+  }
+
+  isLocked(moduleId: string, done: ReadonlySet<string>): boolean { return this.unmetRequirements(moduleId, done).length > 0; }
+
+  /**
+   * About how many modules on the recommended path until a locked blandmodul opens (0 when it is open), if every
+   * recommendation is followed; undefined when it does not open within `limit` modules.
+   */
+  modulesUntilOpen(moduleId: string, done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, limit = 1500): number | undefined {
+    const seen = new Set(done);
+    let last = lastCompleted;
+    for (let n = 0; n <= limit; n++) {
+      if (!this.isLocked(moduleId, seen)) return n;
+      const next = this.recommend(seen, last, exists);
+      if (!next) return undefined;
+      seen.add(next);
+      last = next;
+    }
+    return undefined;
   }
 
   /** Etapp 8: the courses of a system with their places in the order. */
@@ -231,9 +302,10 @@ export class TrackPath {
 
   placeOf(moduleId: string): ModulePlace | undefined { return this.places.get(moduleId); }
 
-  /** The first module of a system that is not done (and that `exists`). */
+  /** The first module of a system that is not done, that `exists` and that is not a locked blandmodul. */
   nextIn(systemId: SystemId, done: ReadonlySet<string>, exists: (id: string) => boolean = () => true): string | undefined {
-    return this.lists[systemId].find((id) => !done.has(id) && exists(id));
+    // Etapp 9: a locked blandmodul waits (only with an inriktning; on the path without one it is always open).
+    return this.lists[systemId].find((id) => !done.has(id) && exists(id) && !(this.mixed.has(id) && this.isLocked(id, done)));
   }
 
   /**

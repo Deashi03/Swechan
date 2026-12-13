@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
-import { completeStep, getModuleProgress, learnPartWaiting, saveLearnState, startOrResumeLearn } from '../../modules/moduleService';
+import { completeStep, getModuleProgress, learnPartWaiting, moduleLock, saveLearnState, startOrResumeLearn } from '../../modules/moduleService';
 import type { LearnSessionState } from '../../storage/types';
 import { navigate } from '../app/router';
 import { useToday } from '../app/hooks';
@@ -11,12 +11,22 @@ export function ModuleLearnScreen({ id }: { id: string }) {
   const m = getContent().getModule(id);
   const today = useToday();
   const [state, setState] = useState<LearnSessionState | null>(null);
-  const loaded = useLiveQuery(async () => ({ p: await getModuleProgress(id) }), [id]);
+  const loaded = useLiveQuery(async () => ({ p: await getModuleProgress(id), locked: (await moduleLock(id)).locked }), [id]);
   const progress = loaded?.p;
   // 1.6 (etapp 2): the next day part waits until tomorrow when a part was done today.
   const waiting = !!loaded && !!today && learnPartWaiting(progress, today);
-  useEffect(() => { if (m && loaded && today && !waiting && !state) startOrResumeLearn(id).then(setState); }, [id, m, loaded, today, waiting, state]);
+  // 1.12 (etapp 9): a locked blandmodul is not started (a link straight to the step leads here).
+  const locked = !!loaded?.locked && !state;
+  useEffect(() => { if (m && loaded && !loaded.locked && today && !waiting && !state) startOrResumeLearn(id).then(setState); }, [id, m, loaded, today, waiting, state]);
   if (!m) return <p>Modulen finns inte.</p>;
+  if (locked) {
+    return (
+      <div className="stack">
+        <p>Det här är en blandmodul. Den öppnas när du har kommit tillräckligt långt i ämnesspåret som texten bygger på.</p>
+        <button className="btn block" onClick={() => navigate({ name: 'module', id })}>Se vad som krävs</button>
+      </div>
+    );
+  }
   if (waiting) {
     return (
       <div className="stack">

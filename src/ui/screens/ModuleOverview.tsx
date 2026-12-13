@@ -27,6 +27,7 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { PageHeader } from '../components/PageHeader';
 import { toast } from '../components/Toast';
 import { addToModuleQueue, getModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
+import { MixedPanel, useMixedState } from '../home/MixedPanel';
 
 /** 1.6 (etapp 2): two steps; the conversation is an optional link under them. */
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
@@ -77,6 +78,8 @@ export function ModuleOverview({ id }: { id: string }) {
   useEffect(() => { modulePlace(id).then(setPlace).catch(() => setPlace(null)); }, [id]);
   const today = useToday();
   const dict = useDictionarySheet();
+  const mixed = useMixedState(id);
+  const locked = !!mixed?.locked;
   const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
   useEffect(() => { loadCatalog().then(setCatalog).catch(() => setCatalog(null)); }, []);
   if (!m) return <p>Modulen finns inte.</p>;
@@ -99,14 +102,15 @@ export function ModuleOverview({ id }: { id: string }) {
           {isModuleOffline(m.id) && <span className="badge" title="Lektionen är sparad på enheten och fungerar utan internet">Sparad offline</span>}
           {m.tags.map((t) => <span key={t} className="badge">#{t}</span>)}
         </div>
-        {progress?.status !== 'completed' && <QueueButton id={m.id} />}
+        {progress?.status !== 'completed' && !locked && <QueueButton id={m.id} />}
       </header>
+      {mixed && <MixedPanel moduleId={m.id} state={mixed} />}
       {missingPrereq.length > 0 && (
         <div className="xsmall muted">Texterna använder också ord från {missingPrereq.map((p, i) => <span key={p}>{i > 0 && ', '}<a href={href({ name: 'module', id: p })}>{repo.getModule(p)?.titleSv}</a></span>)}. Slå upp ett ord genom att trycka på det.</div>
       )}
       {STEPS.map((s, i) => {
         const status = progress?.steps[s.id] ?? 'not_started';
-        const unlocked = isStepUnlocked(progress, s.id);
+        const unlocked = !locked && isStepUnlocked(progress, s.id);
         return (
           <div key={s.id} className={`card ${s.tint} row`} style={{ opacity: unlocked ? 1 : 0.6 }}>
             <span className={`step-num ${status === 'completed' ? 'done' : ''}`}>{status === 'completed' ? <Icon name="check" size={18} /> : i + 1}</span>
@@ -127,7 +131,8 @@ export function ModuleOverview({ id }: { id: string }) {
           </div>
         );
       })}
-      {!isStepUnlocked(progress, 'read') && <p className="xsmall faint">Stegen låses upp i tur och ordning. Modulen är klar när texten är läst.</p>}
+      {locked && <p className="xsmall faint">En blandmodul går att göra när kraven ovan är nådda. Modulens ord kan du titta på redan nu.</p>}
+      {!locked && !isStepUnlocked(progress, 'read') && <p className="xsmall faint">Stegen låses upp i tur och ordning. Modulen är klar när texten är läst.</p>}
       <a className="small" href={href({ name: 'converse', id: m.id })} style={{ textAlign: 'center' }}>Prata om orden – frivilligt samtal{progress?.steps.converse === 'completed' ? ' (gjort)' : ''}</a>
       <details>
         <summary>Modulens ord ({m.words.length})</summary>

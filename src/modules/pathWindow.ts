@@ -53,7 +53,8 @@ export function pathWindow(path: TrackPath, input: PathWindowInput): PathStep[] 
   };
   for (const id of input.queue) {
     if (steps.length - 1 - Math.min(before, done.length) >= after) break;
-    if (!seen.has(id) && input.exists(id)) push(id);
+    // 1.12 (etapp 9): a locked blandmodul in the queue waits, as in recommendedModule().
+    if (!seen.has(id) && input.exists(id) && !path.isLocked(id, seen)) push(id);
   }
   while (steps.length - 1 - Math.min(before, done.length) < after) {
     const next = path.recommend(seen, last, input.exists);
