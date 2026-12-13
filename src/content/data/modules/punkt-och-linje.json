@@ -1,11 +1,11 @@
 {
  "id": "m.punkt-och-linje",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Punkt och linje",
  "titleJa": "{点|てん}と{線|せん}",
- "descriptionSv": "Lär dig de första orden i geometrin: hur punkter, sträckor, strålar och linjer skiljer sig åt, och hur linjer kan ligga i förhållande till varandra.",
- "descriptionJa": "{幾何学|きかがく}の{最初|さいしょ}の{言葉|ことば}を{学|まな}びます。{点|てん}、{線分|せんぶん}、{半直線|はんちょくせん}、{直線|ちょくせん}の{違|ちが}いや、{線|せん}どうしの{位置|いち}の{関係|かんけい}です。",
+ "descriptionSv": "Lär dig skilja mellan olika sorters linjer och beskriva hur två linjer kan ligga i förhållande till varandra.",
+ "descriptionJa": "いろいろな{種類|しゅるい}の{線|せん}を{区別|くべつ}し、{二本|にほん}の{線|せん}がおたがいにどのような{位置|いち}にあるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -60,95 +60,93 @@
   }
  ],
  "reading": {
-  "titleSv": "Läxhjälp vid köksbordet",
+  "titleSv": "Punkter, linjer och strålar",
   "paragraphs": [
-   "Aiko sitter vid köksbordet med sin son Leo, som har läxa i matte. Han ska rita med linjal och förklara alla ord på svenska. – En punkt är bara en liten prick, säger Leo. Om man drar en rak linje mellan två punkter, får man en sträcka.",
-   "En sträcka har två ändpunkter, och mitt på sträckan ligger mittpunkten. Om man förlänger sträckan åt båda hållen utan slut får man en rät linje. En stråle börjar i en punkt och fortsätter bara åt ett håll, ungefär som ljuset från en lampa.",
-   "– Och en kurva är en linje som inte är rak, säger Leo och ritar en böjd linje. Sedan ritar han två räta linjer som skär varandra. Linjerna möts i en enda punkt.",
-   "Två linjer som aldrig möts, hur långt man än förlänger dem, är parallella. Om två linjer möts så att det blir ett hörn som på ett papper, är de vinkelräta mot varandra.",
-   "– Titta här i köket, säger Aiko. Golvet är vågrätt och väggen är lodrät. Leo nickar och visar en sida i boken. Där finns en streckad linje. – Den visar en linje som man inte kan se på riktigt, förklarar han."
+   "En punkt är en plats som inte har någon storlek. På papperet ritar man den som en liten prick och ger den en stor bokstav, till exempel A. En linje kan vara rak eller böjd. En böjd linje kallas kurva. En kurva i ett diagram kan visa hur något ändras, till exempel temperaturen under en dag.",
+   "Det finns tre sorters raka linjer. En rät linje fortsätter utan slut åt båda hållen. En sträcka har en början och ett slut. De två punkterna där den slutar kallas ändpunkter. En stråle börjar i en punkt och fortsätter utan slut åt ett håll, ungefär som ljuset från en lampa.",
+   "Mittpunkten på en sträcka ligger precis i mitten, lika långt från båda ändpunkterna. Om en sträcka går från A till B och är 10 centimeter lång, ligger mittpunkten 5 centimeter från A och 5 centimeter från B.",
+   "Man kan förlänga en sträcka åt ena eller båda hållen. Då ser man ibland att den skär en annan linje, alltså går över den i en punkt. Två räta linjer som aldrig skär varandra, hur långt man än förlänger dem, är parallella. De vita linjerna på en rak väg är ett exempel.",
+   "Om två linjer skär varandra så att det blir fyra hörn som på ett papper, är linjerna vinkelräta. En vägg står vinkelrätt mot golvet. Även två gator som skär varandra kan vara vinkelräta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad får man om man drar en linje mellan två punkter?",
+    "promptSv": "Vad kallas en böjd linje?",
     "options": [
      "En kurva",
      "En stråle",
-     "En vinkel",
-     "En sträcka"
+     "En sträcka",
+     "En rät linje"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Om man drar en rak linje mellan två punkter, får man en sträcka.",
-    "explanationJa": "{二|ふた}つの{点|てん}の{間|あいだ}に{線|せん}を{引|ひ}くと、{線分|せんぶん}になります。"
+    "correctIndex": 0,
+    "explanationSv": "En böjd linje kallas kurva.",
+    "explanationJa": "{曲|ま}がった{線|せん}は「kurva（{曲線|きょくせん}）」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur är en stråle?",
+    "promptSv": "Vilken linje har en början men inget slut?",
     "options": [
-     "Den har två ändpunkter",
-     "Den är böjd",
-     "Den fortsätter utan slut åt båda hållen",
-     "Den börjar i en punkt och fortsätter åt ett håll"
+     "En stråle",
+     "En sträcka",
+     "En rät linje",
+     "En kurva"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En stråle börjar i en punkt och fortsätter bara åt ett håll …",
-    "explanationJa": "{半直線|はんちょくせん}は{一|ひと}つの{点|てん}から{始|はじ}まり、{一方向|いっぽうこう}にだけ{続|つづ}きます。"
+    "correctIndex": 0,
+    "explanationSv": "En stråle börjar i en punkt och fortsätter utan slut åt ett håll, ungefär som ljuset från en lampa.",
+    "explanationJa": "{半直線|はんちょくせん}は{一|ひと}つの{点|てん}から{始|はじ}まり、{一方向|いっぽうこう}に{終|お}わりなく{続|つづ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör två linjer som går över varandra?",
+    "focus": "inference",
+    "promptSv": "En sträcka går från C till D och är 8 centimeter lång. Hur långt från C ligger mittpunkten?",
     "options": [
-     "De är parallella",
-     "De förlänger varandra",
-     "De skär varandra",
-     "De är vågräta"
+     "4 centimeter",
+     "8 centimeter",
+     "2 centimeter",
+     "16 centimeter"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Sedan ritar han två räta linjer som skär varandra.",
-    "explanationJa": "{互|たが}いに{交差|こうさ}する{線|せん}は「skär varandra（{交|まじ}わる）」と{言|い}います。"
+    "correctIndex": 0,
+    "explanationSv": "Mittpunkten på en sträcka ligger precis i mitten, lika långt från båda ändpunkterna.",
+    "explanationJa": "{中点|ちゅうてん}は{両端|りょうはし}から{同|おな}じ{距離|きょり}なので、8の{半分|はんぶん}の4センチです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Parallella linjer möts till slut om man förlänger dem tillräckligt mycket.",
+    "focus": "inference",
+    "statementSv": "Två parallella linjer skär varandra om man förlänger dem mycket långt.",
     "correct": false,
-    "explanationSv": "Två linjer som aldrig möts, hur långt man än förlänger dem, är parallella.",
-    "explanationJa": "{平行|へいこう}な{線|せん}は、どこまで{延長|えんちょう}しても{交|まじ}わりません。"
+    "explanationSv": "Två räta linjer som aldrig skär varandra, hur långt man än förlänger dem, är parallella.",
+    "explanationJa": "{平行|へいこう}な{直線|ちょくせん}は、どこまで{延長|えんちょう}しても{交|まじ}わりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Golvet i köket är lodrätt.",
-    "correct": false,
-    "explanationSv": "Golvet är vågrätt och väggen är lodrät.",
-    "explanationJa": "{床|ゆか}は{水平|すいへい}で、{壁|かべ}が{垂直|すいちょく}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En sträcka har två ändpunkter, en stråle börjar i en punkt och fortsätter åt ett håll, och parallella linjer möts aldrig.",
-    "source": "Euklidisk geometri, som i Skolverkets kursplan i matematik (geometriska objekt)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Väggen står … mot golvet.”",
+    "options": [
+     "parallellt",
+     "vinkelrätt",
+     "böjt",
+     "utan slut"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En vägg står vinkelrätt mot golvet.",
+    "explanationJa": "{壁|かべ}と{床|ゆか}は{垂直|すいちょく}に{交|まじ}わるので「vinkelrätt」です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om linjer och former som ni ser omkring er.",
+  "scenarioSv": "Ni tittar på er omgivning och letar efter punkter och linjer.",
   "discussionPoints": [
-   "Vilka parallella linjer kan du se i rummet där du är nu?",
-   "Hur säger man punkt, linje och sträcka på japanska?",
-   "Ritar du hellre raka linjer eller kurvor?",
-   "Vad är svårast med att lära sig matteord på ett nytt språk?"
+   "Vilka parallella linjer kan du se i rummet just nu?",
+   "Var i staden ser du linjer som är vinkelräta mot varandra?",
+   "Vilka kurvor har du sett i diagram, till exempel i nyheterna?",
+   "Hur skulle du förklara skillnaden mellan en sträcka och en stråle för en vän?"
   ]
  },
  "standard": 2
