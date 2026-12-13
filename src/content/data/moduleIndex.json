@@ -55383,8 +55383,8 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Lektioner och raster",
    "titleJa": "{授業|じゅぎょう}と{休|やす}み{時間|じかん}",
-   "descriptionSv": "Du lär dig följa och berätta om en vanlig skoldag i Sverige: lektioner och raster, närvaro och frånvaro, läxförhör och håltimmar, och ämnen som slöjd och hemkunskap som inte finns i alla länder.",
-   "descriptionJa": "スウェーデンのふつうの{学校|がっこう}の{一日|いちにち}について、{理解|りかい}し{話|はな}せるようになります。{授業|じゅぎょう}と{休|やす}み{時間|じかん}、{出席|しゅっせき}と{欠席|けっせき}、{宿題|しゅくだい}の{小|しょう}テストや{空|あ}き{時間|じかん}、そしてどの{国|くに}にもあるわけではない{手工|しゅこう}や{家庭科|かていか}などの{教科|きょうか}を{学|まな}びます。",
+   "descriptionSv": "Lär dig följa och berätta om en vanlig skoldag i Sverige och jämföra den med en skoldag i Japan.",
+   "descriptionJa": "スウェーデンのふつうの{学校|がっこう}の{一日|いちにち}について{理解|りかい}して{話|はな}し、{日本|にほん}の{学校|がっこう}の{一日|いちにち}と{比|くら}べられるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
@@ -55392,7 +55392,9 @@
     "vardag"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.gymnasiets-uppbyggnad"
+   ],
    "related": [],
    "recommendedOrder": 1600.5064,
    "words": [
@@ -55446,16 +55448,18 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Lärare och skolpersonal",
    "titleJa": "{教員|きょういん}と{学校|がっこう}の{職員|しょくいん}",
-   "descriptionSv": "Du lär dig berätta om de vuxna som arbetar på en svensk skola och vad var och en har för uppgift. Du får också veta hur man blir lärare och vilka steg i karriären som finns.",
-   "descriptionJa": "スウェーデンの{学校|がっこう}で{働|はたら}く{大人|おとな}たちと、それぞれの{役割|やくわり}について{話|はな}せるようになります。また、どうすれば{教員|きょういん}になれるか、どんなキャリアの{段階|だんかい}があるかもわかります。",
+   "descriptionSv": "Lär dig berätta om de vuxna som arbetar på en svensk skola, vad var och en har för uppgift och hur skolan leds.",
+   "descriptionJa": "スウェーデンの{学校|がっこう}で{働|はたら}く{大人|おとな}たちと、それぞれの{役割|やくわり}、そして{学校|がっこう}がどのように{運営|うんえい}されているかについて{話|はな}せるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
     "utbildning",
     "arbete"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.lektioner-och-raster"
+   ],
    "related": [],
    "recommendedOrder": 1600.5066,
    "words": [
@@ -55507,18 +55511,20 @@
    "id": "m.betyg-och-bedomning",
    "contentVersion": 6,
    "updatedAt": "2026-12-13",
-   "titleSv": "Betyg och bedömning",
-   "titleJa": "{成績|せいせき}と{評価|ひょうか}",
-   "descriptionSv": "Du lär dig hur betyg och bedömning fungerar i den svenska skolan: betygsskalan från A till F, när eleverna får betyg och vad som gäller i de lägre årskurserna, nationella prov och omprov, och hur ett utvecklingssamtal går till.",
-   "descriptionJa": "スウェーデンの{学校|がっこう}の{成績|せいせき}と{評価|ひょうか}のしくみを{学|まな}びます。AからFまでの{成績|せいせき}の{段階|だんかい}、いつ{成績|せいせき}がつくのか、{低学年|ていがくねん}ではどうなっているのか、{全国学力|ぜんこくがくりょく}テストと{再試験|さいしけん}、そして{三者面談|さんしゃめんだん}の{進|すす}め{方|かた}がわかるようになります。",
+   "titleSv": "Lärarnas arbete och elevernas betyg",
+   "titleJa": "{教員|きょういん}の{仕事|しごと}と{生徒|せいと}の{成績|せいせき}",
+   "descriptionSv": "Lär dig förstå hur lärare samarbetar på en svensk skola och hur de bedömer eleverna och sätter betyg.",
+   "descriptionJa": "スウェーデンの{学校|がっこう}で{先生|せんせい}たちがどのように{協力|きょうりょく}し、{生徒|せいと}を{評価|ひょうか}して{成績|せいせき}をつけるかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
     "utbildning",
-    "bedömning"
+    "betyg"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.larare-och-skolpersonal"
+   ],
    "related": [],
    "recommendedOrder": 1600.5071,
    "words": [
@@ -55567,21 +55573,23 @@
    "bodyFile": "betyg-och-bedomning.json"
   },
   {
-   "id": "m.fo-077",
-   "contentVersion": 6,
+   "id": "m.bedomning-i-skolan",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Svensk skola, fortsättning 2 (utkast)",
-   "titleJa": "{成績|せいせき}と{評価|ひょうか}",
-   "descriptionSv": "Du lär dig hur betyg och bedömning fungerar i den svenska skolan: betygsskalan från A till F, när eleverna får betyg och vad som gäller i de lägre årskurserna, nationella prov och omprov, och hur ett utvecklingssamtal går till.",
-   "descriptionJa": "スウェーデンの{学校|がっこう}の{成績|せいせき}と{評価|ひょうか}のしくみを{学|まな}びます。AからFまでの{成績|せいせき}の{段階|だんかい}、いつ{成績|せいせき}がつくのか、{低学年|ていがくねん}ではどうなっているのか、{全国学力|ぜんこくがくりょく}テストと{再試験|さいしけん}、そして{三者面談|さんしゃめんだん}の{進|すす}め{方|かた}がわかるようになります。",
+   "titleSv": "Bedömning i skolan",
+   "titleJa": "{学校|がっこう}での{評価|ひょうか}",
+   "descriptionSv": "Lär dig förstå hur svenska elever bedöms, från skriftliga omdömen till betyg och nationella prov, och vad man pratar om på ett utvecklingssamtal.",
+   "descriptionJa": "スウェーデンの{生徒|せいと}が、{文章|ぶんしょう}による{評価|ひょうか}から{成績|せいせき}や{全国学力|ぜんこくがくりょく}テストまで、どのように{評価|ひょうか}されるか、そして{三者面談|さんしゃめんだん}で{何|なに}を{話|はな}すかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
     "utbildning",
-    "bedömning"
+    "betyg"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.betyg-och-bedomning"
+   ],
    "related": [],
    "recommendedOrder": 1600.5077,
    "words": [
@@ -55627,7 +55635,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-077.json"
+   "bodyFile": "bedomning-i-skolan.json"
   },
   {
    "id": "m.stodinsatser-och-elevhalsa",
