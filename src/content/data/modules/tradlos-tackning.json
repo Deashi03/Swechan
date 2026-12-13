@@ -1,34 +1,26 @@
 {
  "id": "m.tradlos-tackning",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
  "titleSv": "Trådlös täckning",
  "titleJa": "{無線|むせん}の{電波|でんぱ}が{届|とど}く{範囲|はんい}",
- "descriptionSv": "Du lär dig att förklara varför wifit eller mobilen fungerar dåligt på vissa platser, hur långt en signal når och vad som står i vägen för den, och vad man kan göra för att få bättre signal i hela hemmet.",
- "descriptionJa": "Wi-Fiやスマホが{場所|ばしょ}によってうまく{使|つか}えない{理由|りゆう}、{電波|でんぱ}がどこまで{届|とど}き、{何|なに}がそれをさえぎるのか、{家|いえ}じゅうで{電波|でんぱ}を{良|よ}くするために{何|なに}ができるかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig förklara hur långt en trådlös signal når, vad som gör den svagare och hur man kan förbättra wifi och mobiltäckning.",
+ "descriptionJa": "{無線|むせん}の{信号|しんごう}がどこまで{届|とど}くか、{何|なに}が{信号|しんごう}を{弱|よわ}くするか、そしてWi-Fiや{携帯|けいたい}の{電波|でんぱ}をどう{良|よ}くできるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
-  "datorer",
   "internet",
-  "nätverk"
+  "nätverk",
+  "mobil"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.bandbredd-och-svarstid"
+  "m.svarstid-och-fordrojning"
  ],
  "related": [],
- "recommendedOrder": 3745,
+ "recommendedOrder": 3710.06,
  "words": [
   {
-   "senseId": "s.trådlös.1",
-   "active": true
-  },
-  {
-   "senseId": "s.wifi.1",
-   "active": true
-  },
-  {
-   "senseId": "s.router.1",
+   "senseId": "s.flaskhals.1",
    "active": true
   },
   {
@@ -37,14 +29,10 @@
   },
   {
    "senseId": "s.radiovåg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hinder.1",
    "active": true
   },
   {
-   "senseId": "s.våning.1",
+   "senseId": "s.hinder.1",
    "active": true
   },
   {
@@ -70,116 +58,90 @@
   {
    "senseId": "s.mobilmast.1",
    "active": true
-  },
-  {
-   "senseId": "s.källare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tunnel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.glesbygd.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Ett streck i källaren",
+  "titleSv": "Var når signalen?",
   "paragraphs": [
-   "Ingrid och Johan har köpt ett gammalt hus med tre våningar i Dalarna. Routern står i hallen på bottenvåningen. Där fungerar wifit bra, men på övervåningen kan man knappt titta på en film. Routerns räckvidd räcker inte till hela huset.",
-   "Deras granne Lars jobbar med datorer, och han kommer över och tittar. – Wifi skickas med radiovågor, förklarar han. Tjocka väggar av sten är ett stort hinder. Ni ska placera routern mitt i huset och högt upp, inte bakom tv:n.",
-   "Ingrid och Johan flyttar routern och köper en förstärkare till övervåningen. Lars ser också att mikrovågsugnen står precis bredvid routern. – Den kan ge störningar, säger han. Efter en timme har de bra trådlöst nät i hela huset, utom i källaren.",
-   "Mobilen är ett annat problem. Huset ligger i glesbygd, och täckningen är dålig. I källaren har Ingrid bara ett streck, eller inget alls. Den närmaste mobilmasten står fem kilometer bort.",
-   "Johan pendlar till Falun med tåg. När tåget åker genom en tunnel försvinner täckningen, och hans samtal bryts. – Nästa år ska det byggas en ny mobilmast nära byn, säger Lars. Då blir det bättre."
+   "Mobiler och routrar skickar information med radiovågor. Radiovågor är samma sorts vågor som ljus, men vi kan inte se dem. De går genom luften och även genom väggar. Men varje vägg och varje golv gör signalen lite svagare. Allt som står i vägen för signalen är ett hinder.",
+   "Hur långt signalen når kallas räckvidd. En vanlig router räcker ofta för en lägenhet, men inte alltid för ett stort hus med tjocka väggar. Därför är det viktigt var man placerar routern. Den bör stå högt och mitt i bostaden, inte i ett skåp. Om det ändå inte räcker kan man sätta en förstärkare längre bort. Den tar emot den svaga signalen och skickar den vidare starkare.",
+   "Ibland är problemet en störning. Andra saker som skickar ut radiovågor kan blanda sig med signalen, till exempel en mikrovågsugn eller grannarnas nätverk. Då blir wifi sämre fast inget står i vägen.",
+   "För mobilen talar man om täckning. Man har täckning när signalen från en mobilmast når fram till mobilen. På mobilen visar små streck hur bra täckningen är. I städerna är täckningen oftast bra, men ute på landet och under marken kan den vara dålig.",
+   "Även när signalen är stark kan något annat göra internet långsamt. Den del av vägen som är långsammast kallas en flaskhals. Om routern är ny men uppkopplingen till huset är långsam, är det uppkopplingen som är flaskhalsen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var i huset fungerar wifit bra från början?",
+    "promptSv": "Var bör man placera routern, enligt texten?",
     "options": [
-     "På övervåningen",
-     "I källaren",
-     "På bottenvåningen",
-     "Överallt i huset"
+     "I ett skåp",
+     "Nära mikrovågsugnen",
+     "Högt och mitt i bostaden",
+     "Längst bort i ett hörn"
     ],
     "correctIndex": 2,
-    "explanationSv": "Routern står i hallen på bottenvåningen. Där fungerar wifit bra …",
-    "explanationJa": "ルーターのある{一階|いっかい}では、Wi-Fiがよく{使|つか}えます。"
+    "explanationSv": "Den bör stå högt och mitt i bostaden, inte i ett skåp.",
+    "explanationJa": "ルーターは{家|いえ}の{真|ま}ん{中|なか}の{高|たか}いところに{置|お}くのがよく、{戸棚|とだな}の{中|なか}はよくありません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var ska de placera routern enligt Lars?",
-    "options": [
-     "Bakom tv:n",
-     "Mitt i huset och högt upp",
-     "I källaren",
-     "I köket nära mikrovågsugnen"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Ni ska placera routern mitt i huset och högt upp, inte bakom tv:n.",
-    "explanationJa": "{家|いえ}の{真|ま}ん{中|なか}の{高|たか}いところに{置|お}くように{言|い}っています。"
+    "statementSv": "Radiovågor kan gå genom väggar.",
+    "correct": true,
+    "explanationSv": "De går genom luften och även genom väggar.",
+    "explanationJa": "{電波|でんぱ}は{空気|くうき}{中|ちゅう}だけでなく、{壁|かべ}も{通|とお}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är mikrovågsugnen ett problem?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag har bara ett … på mobilen, så täckningen är dålig.”",
     "options": [
-     "Den drar för mycket el",
-     "Den är för varm",
-     "Den kan ge störningar",
-     "Den står i vägen för dörren"
+     "streck",
+     "hinder",
+     "mobilmast",
+     "flaskhals"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Den kan ge störningar, säger han.",
-    "explanationJa": "{電子|でんし}レンジはWi-Fiの{電波|でんぱ}を{妨害|ぼうがい}することがあるからです。"
+    "correctIndex": 0,
+    "explanationSv": "På mobilen visar små streck hur bra täckningen är.",
+    "explanationJa": "スマホのアンテナ{表示|ひょうじ}（streck）の{数|かず}で{電波|でんぱ}の{強|つよ}さがわかります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ingrid har bra täckning i källaren.",
-    "correct": false,
-    "explanationSv": "I källaren har Ingrid bara ett streck, eller inget alls.",
-    "explanationJa": "{地下室|ちかしつ}ではアンテナが{一本|いっぽん}か、{圏外|けんがい}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Johans samtal bryts när tåget åker genom en tunnel.",
+    "focus": "inference",
+    "statementSv": "Wifi kan bli sämre även om ingen vägg står i vägen.",
     "correct": true,
-    "explanationSv": "När tåget åker genom en tunnel försvinner täckningen, och hans samtal bryts.",
-    "explanationJa": "トンネルの{中|なか}では{電波|でんぱ}がなくなり、{通話|つうわ}が{切|き}れます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Väggar, golv och mikrovågsugnar kan försämra wifi, och var routern står påverkar hur långt signalen når.",
-    "source": "Post- och telestyrelsen (PTS), råd om wifi i hemmet",
-    "checked": "2026-11-19",
-    "recheck": "aldrig"
+    "explanationSv": "Då blir wifi sämre fast inget står i vägen.",
+    "explanationJa": "ほかの{機械|きかい}の{電波|でんぱ}による{干渉|かんしょう}があると、{障害物|しょうがいぶつ}がなくてもWi-Fiが{悪|わる}くなります。"
    },
    {
-    "text": "Mobiltäckningen är ofta sämre i glesbygd, i källare och i tunnlar.",
-    "source": "Post- och telestyrelsen (PTS), mobiltäckning och bredbandskartläggning",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "En familj har en ny router, men internet är ändå långsamt. Vad kan vara flaskhalsen?",
+    "options": [
+     "Strecken på mobilen",
+     "Mobilmasten i staden",
+     "Radiovågornas färg",
+     "Uppkopplingen till huset"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om routern är ny men uppkopplingen till huset är långsam, är det uppkopplingen som är flaskhalsen.",
+    "explanationJa": "ルーターが{新|あたら}しくても、{家|いえ}までの{回線|かいせん}が{遅|おそ}ければ、そこがボトルネックです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om täckning och trådlöst nät.",
+  "scenarioSv": "Ni pratar om var wifi och mobil fungerar bra eller dåligt där ni bor och reser.",
   "discussionPoints": [
-   "Var i ditt hem är wifit sämst?",
-   "Finns det någon plats där du ofta har dålig täckning?",
-   "Har du en förstärkare eller flera routrar hemma?",
-   "Hur många streck har du på mobilen just nu?"
+   "Var hemma hos dig är wifi sämst? Vad tror du att det beror på?",
+   "Var har du haft dålig täckning, i Sverige eller i Japan?",
+   "Var står routern hemma hos dig? Skulle du kunna placera den bättre?",
+   "Vad är en flaskhals i din vardag, till exempel på väg till skolan eller jobbet?"
   ]
  },
  "standard": 2

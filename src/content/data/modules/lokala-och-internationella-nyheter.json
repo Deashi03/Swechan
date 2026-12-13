@@ -1,47 +1,24 @@
 {
  "id": "m.lokala-och-internationella-nyheter",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Lokala och internationella nyheter",
- "titleJa": "{地元|じもと}と{国際|こくさい}のニュース",
- "descriptionSv": "Lär dig skillnaden mellan lokala, rikstäckande och internationella nyheter, och hur nyheter från andra länder når en svensk tidning eller tv-kanal.",
- "descriptionJa": "{地元|じもと}のニュース、{全国|ぜんこく}のニュース、{国際|こくさい}ニュースの{違|ちが}いと、{外国|がいこく}のニュースがスウェーデンの{新聞|しんぶん}やテレビ{局|きょく}に{届|とど}くまでを{学|まな}びます。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Nyheter från omvärlden",
+ "titleJa": "{世界|せかい}からのニュース",
+ "descriptionSv": "Lär dig hur nyheter från andra länder kommer till tidningar, radio och tv, och varför det är viktigt att veta vem som står bakom en nyhet.",
+ "descriptionJa": "{海外|かいがい}のニュースがどのように{新聞|しんぶん}やラジオ、テレビに{届|とど}くのかを{学|まな}び、ニュースの{発信者|はっしんしゃ}を{知|し}ることがなぜ{大切|たいせつ}なのかがわかるようになります。",
  "categoryId": "R03-A06-T01",
  "tags": [
   "medier",
-  "nyheter"
+  "nyheter",
+  "omvärld"
  ],
  "level": "B1",
  "prerequisites": [
   "m.publicering-och-rattelse"
  ],
  "related": [],
- "recommendedOrder": 1807,
+ "recommendedOrder": 1800.211,
  "words": [
-  {
-   "senseId": "s.lokal.2",
-   "active": true
-  },
-  {
-   "senseId": "s.lokaltidning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lokalnyhet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.regional.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rikstäckande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.inrikesnyhet.1",
-   "active": true
-  },
   {
    "senseId": "s.utrikesnyhet.1",
    "active": true
@@ -60,14 +37,10 @@
   },
   {
    "senseId": "s.nyhetsbyrå.1",
-   "active": false
-  },
-  {
-   "senseId": "s.korrespondent.1",
    "active": true
   },
   {
-   "senseId": "s.på-plats.1",
+   "senseId": "s.korrespondent.1",
    "active": true
   },
   {
@@ -81,104 +54,94 @@
   {
    "senseId": "s.direktsändning.1",
    "active": true
+  },
+  {
+   "senseId": "s.avsändare.2",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Från byn till världen",
+  "titleSv": "Nyheter från hela världen",
   "paragraphs": [
-   "Karin bor i en liten ort i Värmland. Varje morgon läser hon lokaltidningen. Där står det om skolan, om nya affärer och om föreningarna. – Lokala nyheter är viktiga, säger hon. Annars vet ingen vad som händer här.",
-   "I radion hör hon regionala nyheter, med lokalnyheter varje timme. Men hon läser också en rikstäckande morgontidning på nätet. Där finns både inrikesnyheter och utrikesnyheter.",
-   "Karins son Emil arbetar som korrespondent för en svensk tidning i Japan. Han bor i Tokyo och skriver om både Japan och andra länder i Asien. Många tidningar har inte råd med egna korrespondenter. De köper i stället texter från en nyhetsbyrå.",
-   "En dag är det en stor tågolycka i Japan. Emil åker dit direkt. I kvällens nyhetssändning rapporterar han på plats, i direktsändning. Karin sitter framför tv:n och är både stolt och orolig.",
-   "– Allt hänger ihop i dag, säger Karin efteråt. En internationell kris kan påverka priserna i affären här hemma. Därför vill jag veta vad som händer i omvärlden. Klimatet är en global fråga, men jag läser också gärna om vår lilla skola."
+   "När något stort händer i ett annat land vill många veta mer. Utrikesnyheter berättar om det som händer i omvärlden: val, olyckor, bränder och möten mellan ledare.",
+   "Men hur kommer nyheterna till oss? Många texter kommer från en nyhetsbyrå. En stor nyhetsbyrå har journalister i nästan alla länder. Den skriver korta texter och säljer dem till tidningar, radio och tv. Därför kan samma text stå i många tidningar samtidigt.",
+   "Större redaktioner har också en egen korrespondent i några länder. Korrespondenten Hiroshi bor i Berlin och rapporterar om Tyskland för japansk tv. Han kan språket och känner landet, så han kan förklara varför något händer, inte bara vad som händer.",
+   "Ibland är Hiroshi med i kvällens nyhetssändning. När något mycket viktigt händer blir det en direktsändning: tittarna ser honom på tv samtidigt som han berättar vad som händer i staden just nu.",
+   "Många frågor i dag är internationella eller till och med globala, till exempel klimatet. Därför är det bra att läsa nyheter från flera länder. Men tänk alltid på vem avsändaren är. En nyhetssajt som ägs av en stat kanske bara visar det som staten vill att världen ska se."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad läser Karin om i lokaltidningen?",
+    "focus": "usage",
+    "promptSv": "Vad handlar utrikesnyheter om?",
     "options": [
-     "Kriget i ett annat land",
-     "Valet i Japan",
-     "Priserna i hela världen",
-     "Skolan, nya affärer och föreningarna"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Där står det om skolan, om nya affärer och om föreningarna.",
-    "explanationJa": "{学校|がっこう}、{新|あたら}しい{店|みせ}、{地元|じもと}の{団体|だんたい}について{読|よ}みます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför köper många tidningar texter från en nyhetsbyrå?",
-    "options": [
-     "De vill inte ha utrikesnyheter",
-     "De har inte råd med egna korrespondenter",
-     "Nyhetsbyrån är gratis",
-     "Deras journalister kan inte skriva"
+     "Det som händer i den egna staden",
+     "Det som händer i andra länder",
+     "Bara sport",
+     "Vädret i morgon"
     ],
     "correctIndex": 1,
-    "explanationSv": "Många tidningar har inte råd med egna korrespondenter. De köper i stället texter från en nyhetsbyrå.",
-    "explanationJa": "{自分|じぶん}の{特派員|とくはいん}を{置|お}くお{金|かね}がないからです。"
+    "explanationSv": "Utrikesnyheter berättar om det som händer i omvärlden: val, olyckor, bränder och möten mellan ledare.",
+    "explanationJa": "{海外|かいがい}ニュースは、{選挙|せんきょ}や{事故|じこ}、{火事|かじ}、{指導者|しどうしゃ}どうしの{会談|かいだん}など、{世界|せかい}で{起|お}きていることを{伝|つた}えます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En nyhetsbyrå säljer sina texter till tidningar, radio och tv.",
+    "correct": true,
+    "explanationSv": "Den skriver korta texter och säljer dem till tidningar, radio och tv.",
+    "explanationJa": "{通信社|つうしんしゃ}は{短|みじか}い{記事|きじ}を{書|か}いて、{新聞|しんぶん}やラジオ、テレビに{売|う}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att Emil rapporterar i direktsändning?",
+    "focus": "inference",
+    "promptSv": "Varför kan samma text stå i många tidningar?",
     "options": [
-     "Han skriver en lång text",
-     "Han skickar ett brev hem",
-     "Han spelar in ett program till nästa vecka",
-     "Man ser honom på tv samtidigt som han pratar"
+     "Journalisterna skriver av varandra",
+     "Den kommer från samma nyhetsbyrå",
+     "Läsarna skickar in den",
+     "Korrespondenten skriver alla texter"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I kvällens nyhetssändning rapporterar han på plats, i direktsändning.",
-    "explanationJa": "{生放送|なまほうそう}なので、{同時|どうじ}に{見|み}ることができます。"
+    "correctIndex": 1,
+    "explanationSv": "Därför kan samma text stå i många tidningar samtidigt.",
+    "explanationJa": "{多|おお}くの{新聞|しんぶん}が{同|おな}じ{通信社|つうしんしゃ}から{記事|きじ}を{買|か}うので、{同|おな}じ{文章|ぶんしょう}が{同時|どうじ}に{載|の}ることがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Emil bor i Tokyo.",
-    "correct": true,
-    "explanationSv": "Han bor i Tokyo och skriver om både Japan och andra länder i Asien.",
-    "explanationJa": "エミルは{東京|とうきょう}に{住|す}んでいます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Karin är bara intresserad av nyheter från sin egen ort.",
+    "statementSv": "Hiroshi bor i Tokyo och rapporterar om Japan.",
     "correct": false,
-    "explanationSv": "Därför vill jag veta vad som händer i omvärlden.",
-    "explanationJa": "カリンは{世界|せかい}のニュースにも{関心|かんしん}があります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "TT Nyhetsbyrån (Tidningarnas Telegrambyrå) är Sveriges största nyhetsbyrå och säljer nyheter till tidningar, radio och tv.",
-    "source": "TT Nyhetsbyrån; Nationalencyklopedin, uppslagsordet TT",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Korrespondenten Hiroshi bor i Berlin och rapporterar om Tyskland för japansk tv.",
+    "explanationJa": "ヒロシはベルリンに{住|す}んで、{日本|にほん}のテレビのためにドイツのことを{伝|つた}えています。"
    },
    {
-    "text": "Sveriges Radios P4 har lokala kanaler i hela landet, med regionala nyheter flera gånger om dagen.",
-    "source": "Sveriges Radio",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad är en direktsändning?",
+    "options": [
+     "Tittarna ser något samtidigt som det händer",
+     "En nyhet från en nyhetsbyrå",
+     "En kort text på nätet",
+     "En gammal film"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När något mycket viktigt händer blir det en direktsändning: tittarna ser honom på tv samtidigt som han berättar vad som händer i staden just nu.",
+    "explanationJa": "{生放送|なまほうそう}では、{視聴者|しちょうしゃ}は{出来事|できごと}と{同時|どうじ}にテレビで{見|み}ることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför lokala, nationella och internationella nyheter.",
+  "scenarioSv": "Ni pratar om hur ni följer nyheter från andra länder.",
   "discussionPoints": [
-   "Läser du mest lokalnyheter, inrikesnyheter eller utrikesnyheter?",
-   "Finns det en lokaltidning där du bor? Vad skriver den om?",
-   "Vilken internationell nyhet har påverkat ditt liv?",
-   "Hur skrivs det om Sverige i ditt hemlands nyheter?"
+   "Läser du utrikesnyheter? Från vilka länder?",
+   "Vilka globala frågor tycker du är viktigast just nu?",
+   "Skulle du vilja arbeta som korrespondent? I vilket land?",
+   "Hur tar du reda på vem avsändaren av en nyhet är?"
   ]
  },
  "standard": 2

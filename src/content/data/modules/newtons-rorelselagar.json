@@ -1,11 +1,11 @@
 {
  "id": "m.newtons-rorelselagar",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
- "titleSv": "Newtons rörelselagar",
- "titleJa": "ニュートンの{運動|うんどう}の{法則|ほうそく}",
- "descriptionSv": "Lär dig Newtons tre rörelselagar och känn igen dem i vardagen: varför man fortsätter framåt när bussen tvärbromsar, varför en full kundvagn är svår att knuffa och hur en raket kommer framåt.",
- "descriptionJa": "ニュートンの{三|みっ}つの{運動|うんどう}の{法則|ほうそく}を{学|まな}び、{日常|にちじょう}の{中|なか}で{見|み}つけられるようになります。バスが{急|きゅう}ブレーキをかけると{体|からだ}が{前|まえ}に{進|すす}む{理由|りゆう}、いっぱいのショッピングカートが{押|お}しにくい{理由|りゆう}、ロケットが{前|まえ}に{進|すす}むしくみがわかります。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Newtons lagar i vardagen",
+ "titleJa": "ニュートンの{法則|ほうそく}と{日常|にちじょう}",
+ "descriptionSv": "Lär dig hur Newtons lagar förklarar rörelse i vardagen, hur man mäter kraft och varför krafter ibland tar ut varandra.",
+ "descriptionJa": "ニュートンの{法則|ほうそく}が{日常|にちじょう}の{動|うご}きをどう{説明|せつめい}するか、{力|ちから}をどう{測|はか}るか、そして{力|ちから}がつり{合|あ}うのはどんなときかを{学|まな}びます。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
@@ -16,149 +16,121 @@
   "m.kraft-och-massa"
  ],
  "related": [],
- "recommendedOrder": 3314,
+ "recommendedOrder": 3310.127,
  "words": [
   {
-   "senseId": "s.kraft.1",
+   "senseId": "s.resulterande-kraft.1",
    "active": true
   },
   {
-   "senseId": "s.massa.1",
+   "senseId": "s.fjäder.2",
    "active": true
   },
   {
-   "senseId": "s.acceleration.1",
+   "senseId": "s.dynamometer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.våg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.halka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fallskärm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tyngdlöshet.1",
    "active": true
   },
   {
    "senseId": "s.proportionell.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.naturlag.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tröghet.1",
    "active": true
-  },
-  {
-   "senseId": "s.i-vila.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbli.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rakt-fram.1",
-   "active": true
-  },
-  {
-   "senseId": "s.glida.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säkerhetsbälte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvärbromsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motkraft.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trycka-ifrån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.raket.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knuffa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämvikt.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Newton på bussen",
+  "titleSv": "Krafter som vi kan känna",
   "paragraphs": [
-   "Isaac Newton var en engelsk fysiker som levde för mer än 300 år sedan. År 1687 beskrev han tre naturlagar för hur föremål rör sig. De kallas Newtons lagar, och vi kan se dem varje dag, till exempel på bussen.",
-   "Den första lagen handlar om tröghet. Ett föremål i vila förblir i vila, och ett föremål i rörelse fortsätter rakt fram med samma fart, om ingen kraft påverkar det. När bussen tvärbromsar fortsätter passagerarna framåt. Därför ska man ha säkerhetsbälte i bilen.",
-   "Den andra lagen säger att accelerationen är proportionell mot kraften: dubbelt så stor kraft ger dubbelt så stor acceleration. Men ju större massa, desto mindre acceleration. Därför är det lättare att knuffa en tom kundvagn än en full. Man skriver lagen som F = m · a.",
-   "Den tredje lagen handlar om kraft och motkraft. Om du står på isen och trycker ifrån mot en vägg, glider du åt andra hållet. En raket fungerar på samma sätt: den trycker ut gas bakåt, och gasen trycker raketen framåt.",
-   "Om alla krafter på ett föremål tar ut varandra är det i jämvikt. Då står det still eller rör sig med konstant hastighet. Det låter enkelt, men Newtons lagar förklarar allt från fotboll till flygplan."
+   "Isaac Newton var en engelsk forskare som levde för mer än 300 år sedan. Han beskrev tre naturlagar för hur föremål rör sig, och vi kan se dem varje dag.",
+   "Den första lagen handlar om tröghet. Ett föremål som ligger still ligger kvar, och ett föremål som rör sig fortsätter rakt fram med samma fart, om ingen kraft påverkar det. När bussen bromsar plötsligt, fortsätter kroppen framåt. På is är friktionen mot marken liten, så man halkar lätt.",
+   "Den andra lagen handlar om den resulterande kraften, alltså summan av alla krafter på ett föremål. Accelerationen är proportionell mot den resulterande kraften: dubbelt så stor kraft ger dubbelt så stor acceleration. Men ju större massa, desto mindre acceleration. Man skriver lagen som F = m · a.",
+   "Kraft mäter man i newton med en dynamometer. Den har en fjäder som blir längre när man drar i den. Många vågar fungerar på liknande sätt. De mäter hur hårt du trycker mot golvet, men visar resultatet i kilogram.",
+   "En fallskärm visar hur krafter kan ta ut varandra. Tyngdkraften drar personen nedåt, och luften bromsar. Efter en stund är krafterna lika stora, och den resulterande kraften är noll. Då faller man med samma fart resten av vägen. I en station som kretsar runt jorden finns det fortfarande tyngdkraft, men stationen och allt i den faller tillsammans. Därför känner man ingen tyngd, och det kallas tyngdlöshet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När beskrev Newton sina tre lagar?",
+    "promptSv": "Vad finns inuti en dynamometer?",
     "options": [
-     "År 1887",
-     "År 1687",
-     "För 30 år sedan",
-     "År 1587"
+     "En våg",
+     "En liten fallskärm",
+     "En fjäder",
+     "Ett batteri"
     ],
-    "correctIndex": 1,
-    "explanationSv": "År 1687 beskrev han tre naturlagar för hur föremål rör sig.",
-    "explanationJa": "1687{年|ねん}です。"
+    "correctIndex": 2,
+    "explanationSv": "Den har en fjäder som blir längre när man drar i den.",
+    "explanationJa": "ばねばかりの{中|なか}にはばねがあり、{引|ひ}くと{長|なが}く{伸|の}びます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför fortsätter passagerarna framåt när bussen tvärbromsar?",
-    "options": [
-     "På grund av friktionen",
-     "För att bussen accelererar framåt",
-     "För att de knuffar varandra",
-     "På grund av trögheten"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Den första lagen handlar om tröghet.",
-    "explanationJa": "{慣性|かんせい}のためです。"
+    "focus": "inference",
+    "statementSv": "Med fallskärm faller man fortare och fortare hela vägen ner.",
+    "correct": false,
+    "explanationSv": "Då faller man med samma fart resten av vägen.",
+    "explanationJa": "{力|ちから}がつり{合|あ}うと、そのあとは{同|おな}じ{速|はや}さで{落|お}ちていきます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad händer enligt den andra lagen om kraften blir dubbelt så stor?",
+    "promptSv": "Vilket ord passar? ”Dubbelt så stor kraft ger dubbelt så stor acceleration. Accelerationen är … mot kraften.”",
     "options": [
-     "Massan blir dubbelt så stor",
-     "Accelerationen blir hälften så stor",
-     "Ingenting händer",
-     "Accelerationen blir dubbelt så stor"
+     "konstant",
+     "snabb",
+     "proportionell",
+     "tom"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… dubbelt så stor kraft ger dubbelt så stor acceleration.",
-    "explanationJa": "{力|ちから}が2{倍|ばい}になると、{加速度|かそくど}も2{倍|ばい}になります。"
+    "correctIndex": 2,
+    "explanationSv": "Accelerationen är proportionell mot den resulterande kraften: dubbelt så stor kraft ger dubbelt så stor acceleration.",
+    "explanationJa": "{力|ちから}が2{倍|ばい}になると{加速度|かそくど}も2{倍|ばい}になるので、「proportionell mot（〜に{比例|ひれい}する）」を{使|つか}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "En raket trycker ut gas bakåt och rör sig framåt.",
-    "correct": true,
-    "explanationSv": "… den trycker ut gas bakåt, och gasen trycker raketen framåt.",
-    "explanationJa": "ガスを{後|うし}ろに{押|お}し{出|だ}し、その{反作用|はんさよう}で{前|まえ}に{進|すす}みます。"
+    "promptSv": "Varför halkar man lätt på is?",
+    "options": [
+     "Tyngdkraften är stor",
+     "Friktionen är liten",
+     "Kroppen har ingen tröghet",
+     "Luften bromsar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "På is är friktionen mot marken liten, så man halkar lätt.",
+    "explanationJa": "{氷|こおり}の{上|うえ}では{摩擦|まさつ}が{小|ちい}さいので、{滑|すべ}りやすいです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ett föremål i jämvikt måste alltid stå helt still.",
+    "statementSv": "I en station som kretsar runt jorden finns det ingen tyngdkraft.",
     "correct": false,
-    "explanationSv": "Då står det still eller rör sig med konstant hastighet.",
-    "explanationJa": "つり{合|あ}っていても、{一定|いってい}の{速度|そくど}で{動|うご}いていることがあります。"
+    "explanationSv": "I en station som kretsar runt jorden finns det fortfarande tyngdkraft, men stationen och allt i den faller tillsammans.",
+    "explanationJa": "{重力|じゅうりょく}はありますが、ステーションも{中|なか}のものもいっしょに{落|お}ちているので、{重|おも}さを{感|かん}じません。"
    }
   ],
   "factSources": [
@@ -173,16 +145,22 @@
     "source": "Nationalencyklopedin, uppslaget ”Newtons rörelselagar”",
     "checked": "2026-12-02",
     "recheck": "aldrig"
+   },
+   {
+    "text": "Vid fallskärmshopp ökar luftmotståndet med farten tills det är lika stort som tyngdkraften; då är farten konstant (gränshastighet). Tyngdlöshet i en rymdstation beror på att stationen är i fritt fall runt jorden, inte på att tyngdkraften saknas.",
+    "source": "Nationalencyklopedin, uppslagen ”fritt fall” och ”tyngdlöshet”",
+    "checked": "2026-12-12",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om Newtons lagar i vardagen.",
+  "scenarioSv": "Ni pratar om krafter som ni känner i vardagen.",
   "discussionPoints": [
    "När har du märkt trögheten på en buss eller ett tåg?",
-   "Varför ska man alltid ha säkerhetsbälte?",
-   "Vad är svårast att knuffa: en cykel eller en bil? Varför?",
-   "Kan du ge ett eget exempel på kraft och motkraft?"
+   "Har du halkat på is någon gång? Vad hände?",
+   "Skulle du vilja hoppa med fallskärm? Varför eller varför inte?",
+   "Hur tror du att det känns att leva i tyngdlöshet i flera månader?"
   ]
  },
  "standard": 2

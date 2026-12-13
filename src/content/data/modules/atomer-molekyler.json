@@ -1,24 +1,23 @@
 {
  "id": "m.atomer-molekyler",
- "contentVersion": 11,
- "standard": 2,
- "updatedAt": "2026-12-09",
- "titleSv": "Atomer och molekyler",
- "titleJa": "{原子|げんし}と{分子|ぶんし}",
- "descriptionSv": "Du lär dig förklara på enkel svenska hur en atom är byggd, hur atomer sitter ihop till molekyler och vad som händer vid en kemisk reaktion.",
- "descriptionJa": "{原子|げんし}のしくみ、{原子|げんし}がどのように{結|むす}びついて{分子|ぶんし}になるか、{化学反応|かがくはんのう}で{何|なに}が{起|お}こるかを、やさしいスウェーデン{語|ご}で{説明|せつめい}できるようになります。",
- "categoryId": "c.stem.fysik.partiklar",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Atomen och grundämnen",
+ "titleJa": "{原子|げんし}と{元素|げんそ}",
+ "descriptionSv": "Lär dig beskriva hur en atom är byggd, vilken laddning dess delar har och vad som gör en atom till ett visst grundämne.",
+ "descriptionJa": "{原子|げんし}がどのようにできているか、その{部分|ぶぶん}がどんな{電荷|でんか}を{持|も}つか、そして{何|なに}が{原子|げんし}の{元素|げんそ}を{決|き}めるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R06-A04-T02",
  "tags": [
   "kemi",
   "fysik",
   "naturvetenskap"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.material-amnen"
+  "m.material-varme-och-blandningar"
  ],
  "related": [],
- "recommendedOrder": 3,
+ "recommendedOrder": 3410.015,
  "words": [
   {
    "senseId": "s.partikel.1",
@@ -30,7 +29,7 @@
   },
   {
    "senseId": "s.atomkärna.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.laddning.1",
@@ -38,15 +37,15 @@
   },
   {
    "senseId": "s.proton.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.elektron.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.neutron.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.neutral.1",
@@ -54,163 +53,96 @@
   },
   {
    "senseId": "s.massa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.grundämne.1",
    "active": true
-  },
-  {
-   "senseId": "s.väte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.syre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kol.1",
-   "active": false
-  },
-  {
-   "senseId": "s.binda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bindning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.molekyl.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reaktion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kemisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förening.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reagera.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Allt består av atomer",
+  "titleSv": "Vad finns inne i en atom?",
   "paragraphs": [
-   "Allt omkring oss består av mycket små partiklar som heter atomer. En atom är så liten att man inte kan se den, inte ens i ett vanligt mikroskop.",
-   "I mitten av atomen finns atomkärnan. Den består av protoner och neutroner. Protonerna har positiv laddning, och neutronerna har ingen laddning. Runt kärnan finns elektroner. De har negativ laddning. I en enkel modell rör sig elektronerna runt kärnan, ungefär som planeter runt solen. I verkligheten är det svårare än så. Nästan hela atomens massa finns i kärnan.",
-   "En atom har lika många elektroner som protoner. Den positiva och den negativa laddningen är därför lika stora, och atomen är neutral.",
-   "Antalet protoner bestämmer vilket grundämne atomen är. Alla atomer med en proton är väte, och alla atomer med åtta protoner är syre. I dag känner man till 118 grundämnen.",
-   "Atomer kan binda till varandra. När två eller flera atomer sitter ihop med kemiska bindningar, blir de en molekyl. I vatten sitter två atomer väte ihop med en atom syre. Därför skriver man vatten som H₂O.",
-   "Ett ämne med atomer från minst två olika grundämnen heter en kemisk förening. Vatten är alltså en förening. Kol kan bilda väldigt många olika föreningar, och det finns kol i allt som lever.",
-   "När ämnen reagerar med varandra, går några bindningar sönder, och nya bindningar bildas. Atomerna försvinner inte, men de byter plats. Vid en kemisk reaktion blir det alltså nya ämnen."
+   "Allt omkring oss består av atomer. En atom är en mycket liten partikel. Den är så liten att man inte kan se den med ögonen. I en enda droppe vatten finns det fler atomer än det finns människor på jorden.",
+   "I mitten av atomen finns atomkärnan. Den är mycket mindre än hela atomen, men nästan all massa finns där. I kärnan finns två sorters partiklar: protoner och neutroner. De väger ungefär lika mycket.",
+   "Runt kärnan rör sig elektroner. En elektron är mycket lättare än en proton. Protoner och elektroner har laddning. En proton har positiv laddning, och en elektron har negativ laddning. En neutron har ingen laddning alls. Partiklar med olika laddning dras till varandra. Därför stannar elektronerna nära kärnan.",
+   "En atom har oftast lika många elektroner som protoner. Då är den positiva och den negativa laddningen lika stora, och atomen är neutral. Om atomen får en elektron till, blir den negativ.",
+   "Antalet protoner bestämmer vilken sorts atom det är. Alla atomer med åtta protoner är syre, och alla atomer med 26 protoner är järn. Ett ämne som bara har en sorts atomer kallas ett grundämne. Guld, järn och syre är grundämnen. Vatten är inget grundämne, eftersom det har två sorters atomer."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka partiklar finns i atomkärnan?",
+    "promptSv": "Var finns nästan all massa i en atom?",
     "options": [
-     "Protoner och neutroner",
-     "Elektroner och protoner",
-     "Bara elektroner",
-     "Molekyler"
+     "I atomkärnan",
+     "I elektronerna",
+     "Runt kärnan",
+     "Mellan atomerna"
     ],
     "correctIndex": 0,
-    "explanationSv": "Atomkärnan består av protoner och neutroner. Elektronerna finns runt kärnan.",
-    "explanationJa": "{原子核|げんしかく}は{陽子|ようし}と{中性子|ちゅうせいし}でできています。"
+    "explanationSv": "Den är mycket mindre än hela atomen, men nästan all massa finns där.",
+    "explanationJa": "{原子核|げんしかく}は{原子|げんし}{全体|ぜんたい}よりずっと{小|ちい}さいですが、{質量|しつりょう}のほとんどがそこにあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är en atom neutral?",
-    "options": [
-     "Den har lika många elektroner som protoner.",
-     "Den har inga elektroner.",
-     "Neutronerna tar bort all laddning.",
-     "Den är för liten för att ha laddning."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den positiva och den negativa laddningen är lika stora.",
-    "explanationJa": "プラスとマイナスの{電荷|でんか}が{同|おな}じ{大|おお}きさだからです。"
+    "focus": "detail",
+    "statementSv": "En neutron har negativ laddning.",
+    "correct": false,
+    "explanationSv": "En neutron har ingen laddning alls.",
+    "explanationJa": "{中性子|ちゅうせいし}には{電荷|でんか}がまったくありません。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Det är antalet neutroner som bestämmer vilket grundämne en atom är.",
-    "correct": false,
-    "explanationSv": "Det är antalet protoner som bestämmer grundämnet.",
-    "explanationJa": "{元素|げんそ}を{決|き}めるのは{陽子|ようし}の{数|かず}です。"
+    "focus": "inference",
+    "statementSv": "En atom med åtta protoner och åtta elektroner är neutral.",
+    "correct": true,
+    "explanationSv": "Då är den positiva och den negativa laddningen lika stora, och atomen är neutral.",
+    "explanationJa": "{陽子|ようし}と{電子|でんし}の{数|かず}が{同|おな}じなら、プラスとマイナスの{電荷|でんか}が{同|おな}じ{大|おお}きさなので、{原子|げんし}は{中性|ちゅうせい}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Texten säger att vatten är en ”förening”. Vad betyder ordet här?",
+    "promptSv": "Vilket ord passar? ”Guld är ett …, eftersom det bara har en sorts atomer.”",
     "options": [
-     "Ett ämne med atomer från minst två olika grundämnen",
-     "En grupp människor som har samma intresse",
-     "En enda atom",
-     "En blandning av vatten och luft"
+     "elektron",
+     "laddning",
+     "grundämne",
+     "neutron"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Här är förening ett kemiskt ord. Betydelsen ”grupp människor” passar inte.",
-    "explanationJa": "ここでは「{化合物|かごうぶつ}」の{意味|いみ}です。「グループ」の{意味|いみ}ではありません。"
+    "correctIndex": 2,
+    "explanationSv": "Ett ämne som bara har en sorts atomer kallas ett grundämne.",
+    "explanationJa": "1{種類|しゅるい}の{原子|げんし}だけでできている{物質|ぶっしつ}を「grundämne（{元素|げんそ}）」と{呼|よ}びます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vid en kemisk reaktion försvinner några atomer.",
-    "correct": false,
-    "explanationSv": "Atomerna försvinner inte. De byter plats.",
-    "explanationJa": "{原子|げんし}は{消|き}えません。{並|なら}び{方|かた}が{変|か}わるだけです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En atom är för liten för att synas i ett vanligt ljusmikroskop. Den har en kärna av protoner (positiv laddning) och neutroner (ingen laddning), och runt kärnan finns elektroner (negativ laddning). Nästan hela massan finns i kärnan, och en neutral atom har lika många elektroner som protoner.",
-    "source": "Nationalencyklopedin, uppslaget ”atom”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Antalet protoner (atomnumret) bestämmer grundämnet: väte har 1 proton och syre 8.",
-    "source": "Nationalencyklopedin, uppslaget ”grundämne”; IUPAC, periodiska systemet",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Man känner till 118 grundämnen.",
-    "source": "IUPAC, periodiska systemet (iupac.org)",
-    "checked": "2026-12-10",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En vattenmolekyl (H₂O) består av två väteatomer och en syreatom. Kol bildar väldigt många föreningar och finns i alla levande organismer.",
-    "source": "Nationalencyklopedin, uppslagen ”vatten” och ”kol”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
+    "promptSv": "Varför stannar elektronerna nära kärnan?",
+    "options": [
+     "Elektroner har ingen laddning",
+     "Elektroner är tyngre än protoner",
+     "Kärnan har inga protoner",
+     "Elektroner och protoner har olika laddning"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Partiklar med olika laddning dras till varandra.",
+    "explanationJa": "{違|ちが}う{電荷|でんか}を{持|も}つ{粒子|りゅうし}は{引|ひ}き{合|あ}います。{電子|でんし}はマイナス、{原子核|げんしかく}の{陽子|ようし}はプラスなので、{電子|でんし}は{原子核|げんしかく}の{近|ちか}くにとどまります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad saker består av – från vatten och luft till människokroppen – och om hur kemi syns i vardagen, till exempel i matlagning, rost och eld.",
+  "scenarioSv": "Ni pratar om atomer: hur små de är, vad de består av och vilka grundämnen ni känner till.",
   "discussionPoints": [
-   "Förklara med egna ord vad skillnaden mellan en atom och en molekyl är.",
-   "Exempel på kemiska reaktioner i vardagen (matlagning, rost, eld).",
-   "Vad består vatten och luft av?",
-   "Vad tyckte du om kemi i skolan i Japan?"
+   "Hur skulle du förklara för ett barn vad en atom är?",
+   "Vilka grundämnen känner du till från vardagen?",
+   "Varför tror du att man inte kan se en atom?",
+   "Vad heter proton, neutron och elektron på japanska, och hur lärde du dig orden?"
   ]
- }
+ },
+ "standard": 2
 }

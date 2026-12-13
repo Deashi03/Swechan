@@ -1,22 +1,20 @@
 {
  "id": "m.jagar-och-samlarsamhallen",
- "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-13",
  "titleSv": "Jägar- och samlarsamhällen",
  "titleJa": "{狩猟採集|しゅりょうさいしゅう}{社会|しゃかい}",
- "descriptionSv": "Lär dig hur människor levde innan jordbruket fanns: hur de jagade, fiskade och samlade mat i naturen, och vad de behövde för att överleva under istiden.",
- "descriptionJa": "{農業|のうぎょう}が{始|はじ}まる{前|まえ}に、{人々|ひとびと}がどのように{狩|か}りや{漁|りょう}をし、{自然|しぜん}の{中|なか}で{食|た}べ{物|もの}を{集|あつ}めて{暮|く}らしていたか、そして{氷河期|ひょうがき}を{生|い}き{延|の}びるために{何|なに}が{必要|ひつよう}だったかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur människor levde innan de började odla: hur de jagade och samlade mat i naturen, hur de flyttade och vad de behövde för att överleva.",
+ "descriptionJa": "{人々|ひとびと}が{農業|のうぎょう}を{始|はじ}める{前|まえ}にどのように{暮|く}らしていたか、つまり{自然|しぜん}の{中|なか}でどう{狩|か}りをして{食|た}べ{物|もの}を{集|あつ}め、どう{移動|いどう}し、{生|い}き{延|の}びるために{何|なに}が{必要|ひつよう}だったかを{学|まな}びます。",
  "categoryId": "R04-A01-T01",
  "tags": [
   "historia",
   "förhistoria"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.granser-for-publicering"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1901,
+ "recommendedOrder": 1900.003,
  "words": [
   {
    "senseId": "s.jägare.1",
@@ -32,11 +30,11 @@
   },
   {
    "senseId": "s.bytesdjur.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.spår.3",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.spjut.1",
@@ -57,48 +55,16 @@
   {
    "senseId": "s.bär.1",
    "active": true
-  },
-  {
-   "senseId": "s.nöt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samlare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ätlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skinn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fiska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.istid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mammut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överleva.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Livet som jägare och samlare",
   "paragraphs": [
    "Under största delen av människans historia levde alla som jägare och samlare. De odlade ingen mat och hade inga djur hemma. I stället hämtade de allt de behövde i naturen.",
-   "Under istiden var det kallt i stora delar av Europa. Där jagade människorna mammut, ren och andra stora bytesdjur med spjut. Jägarna följde djurens spår i snön. En bra jakt gav kött för många dagar, och av skinnet gjorde man kläder och tält.",
-   "Samlarna letade efter bär, nötter, rötter och svamp. De måste veta vilka växter som var ätliga och vilka som var farliga. Vid sjöar och floder kunde man också fiska.",
-   "De flesta grupper var nomader. De flyttade efter årstiderna och efter djuren. Ibland bodde de i en grotta, men oftare i enkla tält. Elden var viktig: den gav värme och ljus, skyddade mot vilda djur och gjorde det möjligt att laga mat.",
-   "För att överleva måste alla i gruppen hjälpa till, och man delade maten med varandra. Grupperna var troligen ganska små, kanske bara några tiotal personer."
+   "En jägare dödar vilda djur för att få mat. Människorna jagade ofta tillsammans i grupper, eftersom stora djur var svåra att fånga. De använde spjut, som de kastade eller stack med. Före en jakt letade jägarna efter spår. Spåren i snön eller i marken visade vart djuren hade gått.",
+   "Ett bytesdjur är ett djur som blir jagat. I kalla delar av Europa var stora djur viktiga bytesdjur. En bra jakt gav kött för många dagar, och av djuret kunde man också göra kläder.",
+   "Samlarna letade efter bär, rötter och svamp. De måste veta vilka växter man kunde äta och vilka som var farliga. Vid sjöar och floder kunde man också fiska. Att samla mat var lika viktigt som att jaga, eftersom man inte alltid hittade några djur.",
+   "De flesta grupper var nomader. De flyttade när det blev kallare eller varmare, och de följde djuren. Ibland bodde de i en grotta, men oftare i enkla tält. Elden var viktig: den gav värme och ljus, skyddade mot vilda djur och gjorde det möjligt att laga mat."
   ],
   "questions": [
    {
@@ -107,8 +73,8 @@
     "focus": "detail",
     "promptSv": "Hur fick jägare och samlare sin mat?",
     "options": [
-     "De odlade den på åkrar",
      "De köpte den av andra grupper",
+     "De odlade den",
      "De hade djur hemma",
      "De hämtade den i naturen"
     ],
@@ -119,17 +85,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gjorde man av skinnet från djuren?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Stora djur var viktiga … för jägarna.”",
     "options": [
-     "Kläder och tält",
-     "Spjut",
-     "Mat för många dagar",
-     "Eld"
+     "bytesdjur",
+     "spår",
+     "spjut",
+     "nomad"
     ],
     "correctIndex": 0,
-    "explanationSv": "… och av skinnet gjorde man kläder och tält.",
-    "explanationJa": "{毛皮|けがわ}から{服|ふく}やテントを{作|つく}りました。"
+    "explanationSv": "I kalla delar av Europa var stora djur viktiga bytesdjur.",
+    "explanationJa": "{狩|か}られる{動物|どうぶつ}は「bytesdjur（{獲物|えもの}）」です。{大|おお}きな{動物|どうぶつ}は{大切|たいせつ}な{獲物|えもの}でした。"
    },
    {
     "kind": "truefalse",
@@ -137,51 +103,45 @@
     "focus": "detail",
     "statementSv": "Samlarna kunde äta alla växter som de hittade.",
     "correct": false,
-    "explanationSv": "De måste veta vilka växter som var ätliga och vilka som var farliga.",
+    "explanationSv": "De måste veta vilka växter man kunde äta och vilka som var farliga.",
     "explanationJa": "{食|た}べられる{植物|しょくぶつ}と{危険|きけん}な{植物|しょくぶつ}を{見分|みわ}ける{必要|ひつよう}がありました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför flyttade grupperna ofta?",
+    "focus": "inference",
+    "promptSv": "Varför letade jägarna efter spår före en jakt?",
     "options": [
-     "De ville se nya länder",
-     "De var rädda för elden",
-     "De hade inga tält",
-     "De följde årstiderna och djuren"
+     "För att hitta bär och svamp",
+     "För att hitta en grotta att bo i",
+     "För att veta vart djuren hade gått",
+     "För att göra eld"
     ],
-    "correctIndex": 3,
-    "explanationSv": "De flyttade efter årstiderna och efter djuren.",
-    "explanationJa": "{季節|きせつ}と{動物|どうぶつ}に{合|あ}わせて{移動|いどう}していたからです。"
+    "correctIndex": 2,
+    "explanationSv": "Spåren i snön eller i marken visade vart djuren hade gått.",
+    "explanationJa": "{雪|ゆき}や{地面|じめん}の{跡|あと}を{見|み}れば、{動物|どうぶつ}がどこへ{行|い}ったかがわかったからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Alla i gruppen behövde hjälpa till.",
-    "correct": true,
-    "explanationSv": "För att överleva måste alla i gruppen hjälpa till …",
-    "explanationJa": "{生|い}き{延|の}びるために、グループの{全員|ぜんいん}が{協力|きょうりょく}する{必要|ひつよう}がありました。"
+    "statementSv": "Nomaderna bodde hela året på samma plats.",
+    "correct": false,
+    "explanationSv": "De flyttade när det blev kallare eller varmare, och de följde djuren.",
+    "explanationJa": "{寒|さむ}くなったり{暖|あたた}かくなったりすると{移動|いどう}し、{動物|どうぶつ}を{追|お}いかけていました。"
    }
   ],
   "factSources": [
    {
-    "text": "Människor har levt som jägare och samlare under största delen av sin historia. Jordbruket började för omkring 11 000 år sedan i Mellanöstern.",
+    "text": "Människor har levt som jägare och samlare under största delen av sin historia.",
     "source": "Nationalencyklopedin, ”jordbruk”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    },
    {
-    "text": "Under den senaste istiden jagade människor i Europa bland annat ren och mammut. Mammuten dog ut i större delen av sitt utbredningsområde för omkring 10 000 år sedan.",
-    "source": "Naturhistoriska riksmuseet, ”Mammut”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Jägar- och samlargrupper var oftast små, troligen några tiotal personer, och flyttade efter årstiderna.",
+    "text": "Under den senaste istiden jagade människor i Europa bland annat ren.",
     "source": "Statens historiska museer (historiska.se), ”Stenåldern”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    }
   ]
@@ -190,9 +150,9 @@
   "scenarioSv": "Ni pratar om hur människor levde som jägare och samlare.",
   "discussionPoints": [
    "Skulle du klara att leva som jägare och samlare? Varför eller varför inte?",
-   "Vilka ätliga bär och växter känner du till?",
-   "Vad var det svåraste med att leva under istiden, tror du?",
-   "Vad kan vi lära oss av jägare och samlare i dag?"
+   "Vilka bär och växter i naturen kan man äta i ditt land?",
+   "Varför var elden så viktig för människor förr, tror du?",
+   "Finns det nomader i dag? Vad vet du om hur de lever?"
   ]
  },
  "standard": 2

@@ -99,8 +99,8 @@
     {
      "id": "s.jämförpris.1",
      "ja": "{単位|たんい}{価格|かかく}（{比較|ひかく}{用|よう}の{値段|ねだん}）",
-     "defSv": "Priset per kilo, liter eller styck, så att man kan jämföra varor.",
-     "defJa": "{商品|しょうひん}を{比|くら}べられるように、キロ・リットル・{個|こ}あたりにした{値段|ねだん}。",
+     "defSv": "Priset per kilo eller liter, så att man kan jämföra varor.",
+     "defJa": "{商品|しょうひん}を{比|くら}べられるように、キロあたりやリットルあたりにした{値段|ねだん}。",
      "concept": false,
      "examples": [
       {
@@ -108,8 +108,8 @@
        "ja": "{値段|ねだん}だけでなく{単位|たんい}{価格|かかく}を{見|み}て。"
       },
       {
-       "sv": "Jämförpriset för det stora paketet är lägre.",
-       "ja": "{大|おお}きいパックのほうが{単位価格|たんいかかく}が{安|やす}いです。"
+       "sv": "Jämförpriset är ofta lägre för en stor vara än för en liten.",
+       "ja": "{大|おお}きい{商品|しょうひん}のほうが、{小|ちい}さい{商品|しょうひん}より{単位価格|たんいかかく}が{安|やす}いことがよくあります。"
       }
      ],
      "usageNote": {
@@ -125,8 +125,8 @@
       "status": "ai-draft"
      },
      "explanation": {
-      "sv": "Jämförpris är priset för en viss mängd, till exempel per kilo eller per liter. Det gör det lätt att se vilken förpackning som är billigast, även om de är olika stora. I Sverige måste butiker visa jämförpris.",
-      "ja": "「jämförpris」は、キロあたり・リットルあたりなど、{決|き}まった{量|りょう}あたりの{値段|ねだん}です。{大|おお}きさが{違|ちが}っても、どれがいちばん{安|やす}いかすぐわかります。スウェーデンでは{店|みせ}は{単位|たんい}{価格|かかく}を{表示|ひょうじ}しなければなりません。"
+      "sv": "Jämförpris är priset för en viss mängd, till exempel per kilo eller per liter. Det gör det lätt att se vilken vara som är billigast, även om varorna är olika stora. I Sverige måste butiker visa jämförpris.",
+      "ja": "「jämförpris」は、キロあたり・リットルあたりなど、{決|き}まった{量|りょう}あたりの{値段|ねだん}です。{商品|しょうひん}の{大|おお}きさが{違|ちが}っても、どれがいちばん{安|やす}いかすぐわかります。スウェーデンでは{店|みせ}は{単位|たんい}{価格|かかく}を{表示|ひょうじ}しなければなりません。"
      }
     }
    ],
@@ -341,9 +341,15 @@
       "momsen på mat"
      ],
      "usageNote": {
-      "sv": "På prislappar står det ofta ”inklusive moms” eller ”exklusive moms”. Inklusive betyder att momsen redan finns i priset, exklusive betyder att den kommer till. Moms är namnet på pengarna som går till staten, och exklusive säger bara att de inte är med i priset.",
-      "ja": "{値札|ねふだ}にはよく「inklusive moms（{税込|ぜいこ}み）」や「exklusive moms（{税抜|ぜいぬ}き）」と{書|か}いてあります。「inklusive」は{税金|ぜいきん}がすでに{値段|ねだん}に{入|はい}っていること、「exklusive」はあとから{加|くわ}わることを{表|あらわ}します。「moms」は{国|くに}に{納|おさ}めるお{金|かね}の{名前|なまえ}で、「exklusive」はそれが{値段|ねだん}に{含|ふく}まれていないことを{言|い}うだけです。"
-     }
+      "sv": "På prislappar står det ofta ”inklusive moms”. Det betyder att momsen redan finns i priset. Moms är namnet på pengarna som går till staten.",
+      "ja": "{値札|ねふだ}にはよく「inklusive moms（{税込|ぜいこ}み）」と{書|か}いてあります。{税金|ぜいきん}がもう{値段|ねだん}に{含|ふく}まれているという{意味|いみ}です。「moms」は{国|くに}に{納|おさ}めるお{金|かね}の{名前|なまえ}です。"
+     },
+     "synonyms": [
+      {
+       "senseId": "s.exklusive.1",
+       "relation": "related"
+      }
+     ]
     }
    ],
    "senseInventory": {

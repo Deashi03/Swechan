@@ -1,22 +1,20 @@
 {
  "id": "m.heltal-och-naturliga-tal",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
  "titleSv": "Heltal och naturliga tal",
  "titleJa": "{整数|せいすう}と{自然数|しぜんすう}",
- "descriptionSv": "Lär dig skilja på heltal och naturliga tal, läsa ett tal efter ental, tiotal, hundratal och tusental och förstå varför vårt sätt att skriva tal är ett positionssystem, till skillnad från romerska siffror.",
- "descriptionJa": "{整数|せいすう}と{自然数|しぜんすう}の{違|ちが}いを{学|まな}び、{数|かず}を{一|いち}・{十|じゅう}・{百|ひゃく}・{千|せん}の{位|くらい}に{分|わ}けて{読|よ}めるようになります。また、ローマ{数字|すうじ}とちがって、{私|わたし}たちの{数|かず}の{書|か}き{方|かた}がなぜ{位取|くらいど}り{記数法|きすうほう}なのかを{理解|りかい}します。",
+ "descriptionSv": "Lär dig beskriva hur ett tal är byggt och vad varje siffra betyder på sin plats, och skilja mellan tal som visar hur många och tal som visar ordningen.",
+ "descriptionJa": "{数|かず}がどのようにできているか、それぞれの{位置|いち}の{数字|すうじ}が{何|なに}を{表|あらわ}すかを{説明|せつめい}し、「いくつ」を{表|あらわ}す{数|かず}と{順番|じゅんばん}を{表|あらわ}す{数|かず}を{区別|くべつ}できるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
   "tal"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.varldshavens-geografi"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3101,
+ "recommendedOrder": 3100.005,
  "words": [
   {
    "senseId": "s.tal.1",
@@ -57,132 +55,89 @@
   {
    "senseId": "s.tusental.2",
    "active": true
-  },
-  {
-   "senseId": "s.positionssystem.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ensiffrig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvåsiffrig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talföljd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.oändlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.romersk-siffra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-baklänges.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Tal överallt",
+  "titleSv": "Hur ett tal är byggt",
   "paragraphs": [
-   "Kenta kommer från Japan och läser matematik på svenska i en kurs för vuxna. Den första lektionen handlar om tal. Läraren Sara skriver 0, 1, 2, 3 och 4 på tavlan. – Det här är naturliga tal, säger hon. De fortsätter hur långt som helst. Talföljden är oändlig.",
-   "Kenta blir förvånad. När han gick i skolan i Japan började de naturliga talen på 1. Men i svensk skola räknas också nollan som ett naturligt tal. Sedan skriver Sara −3 och −1 på tavlan. – Nu har vi heltal. Alla naturliga tal är heltal, men alla heltal är inte naturliga tal.",
-   "Sedan pratar de om vårt positionssystem. Sara skriver 4 352. – Hur många tusental, hundratal, tiotal och ental finns det? Kenta svarar: – Fyra tusental, tre hundratal, fem tiotal och två ental. Det är lätt att se när ett tal är ensiffrigt eller tvåsiffrigt, men svårare när talet är långt.",
-   "Sara visar också en bild av en gammal klocka med romerska siffror. – Romerska siffror är inget positionssystem, säger hon. Där betyder V alltid fem, och X betyder alltid tio. Det finns ingen nolla.",
-   "Till sist lär sig klassen skillnaden mellan grundtal och ordningstal: tre är ett grundtal, men tredje är ett ordningstal. När lektionen är slut ska alla räkna baklänges från tio till noll. – Noll! säger Kenta. Nu har vi rast."
+   "I matematik är ett tal ett sätt att visa hur många något är. Talen 0, 1, 2, 3 och så vidare kallas naturliga tal. Man använder dem när man räknar saker, till exempel böcker i ett rum eller studenter i en grupp. De naturliga talen tar aldrig slut.",
+   "Ett heltal är ett tal utan komma, till exempel 7, 0 eller 100. Även tal under noll, som −3, är heltal. Men 2,5 är inte ett heltal, eftersom det ligger mellan två och tre.",
+   "Varje siffra i ett heltal har en egen plats. Titta på talet 4 352. Siffran 2 längst till höger visar ental. Siffran 5 visar tiotal, alltså grupper på tio. Siffran 3 visar hundratal, och siffran 4 visar tusental. Om en plats är tom skriver man en nolla, som i 408. Där finns inga tiotal.",
+   "I språket finns det också två sorters tal. Ett grundtal svarar på frågan hur många: en, två, tre. Ett ordningstal svarar på frågan vilken i ordningen: första, andra, tredje. När vi säger att Anna kom på andra plats, använder vi alltså ett ordningstal."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka tal kallar Sara naturliga tal?",
+    "promptSv": "Vad visar siffran 5 i talet 4 352?",
     "options": [
-     "−3, −2 och −1",
-     "Bara talen från 1 till 10",
-     "Bara romerska siffror",
-     "0, 1, 2, 3 och så vidare"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Läraren Sara skriver 0, 1, 2, 3 och 4 på tavlan. – Det här är naturliga tal.",
-    "explanationJa": "0、1、2、3…が{自然数|しぜんすう}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir Kenta förvånad?",
-    "options": [
-     "Han kan inte räkna till tio",
-     "I Japan började de naturliga talen på 1",
-     "Sara talar japanska",
-     "Det finns inga heltal i Japan"
+     "Ental",
+     "Tiotal",
+     "Hundratal",
+     "Tusental"
     ],
     "correctIndex": 1,
-    "explanationSv": "När han gick i skolan i Japan började de naturliga talen på 1.",
-    "explanationJa": "{日本|にほん}の{学校|がっこう}では{自然数|しぜんすう}は1から{始|はじ}まったからです。"
+    "explanationSv": "Siffran 5 visar tiotal, alltså grupper på tio.",
+    "explanationJa": "5は{十|じゅう}の{位|くらい}、つまり10のまとまりを{表|あらわ}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Talet 2,5 är ett heltal.",
+    "correct": false,
+    "explanationSv": "Men 2,5 är inte ett heltal, eftersom det ligger mellan två och tre.",
+    "explanationJa": "2,5は2と3の{間|あいだ}にあるので、{整数|せいすう}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många hundratal finns det i 4 352?",
+    "focus": "usage",
+    "promptSv": "Vilket ord är ett ordningstal?",
     "options": [
-     "Fyra",
-     "Fem",
-     "Två",
-     "Tre"
+     "Tre",
+     "Tusen",
+     "Noll",
+     "Tredje"
     ],
     "correctIndex": 3,
-    "explanationSv": "Fyra tusental, tre hundratal, fem tiotal och två ental.",
-    "explanationJa": "4352の{百|ひゃく}の{位|くらい}は3です。"
+    "explanationSv": "Ett ordningstal svarar på frågan vilken i ordningen: första, andra, tredje.",
+    "explanationJa": "{序数|じょすう}は「{何番目|なんばんめ}か」に{答|こた}えます。「tredje（3{番目|ばんめ}）」がそうです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla naturliga tal är heltal.",
-    "correct": true,
-    "explanationSv": "Alla naturliga tal är heltal, men alla heltal är inte naturliga tal.",
-    "explanationJa": "{自然数|しぜんすう}はすべて{整数|せいすう}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Enligt Sara är romerska siffror ett positionssystem.",
-    "correct": false,
-    "explanationSv": "– Romerska siffror är inget positionssystem, säger hon.",
-    "explanationJa": "ローマ{数字|すうじ}は{位取|くらいど}り{記数法|きすうほう}ではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I svensk skola räknas 0 till de naturliga talen; i japansk skola börjar de naturliga talen (shizensū) på 1.",
-    "source": "Svensk standard SS-ISO 80000-2 (ℕ = {0, 1, 2, …}); Skolverket, kommentarmaterial till kursplanen i matematik; Japans utbildningsministerium (MEXT), läroplanen i matematik",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "I talet 408 finns det inga tiotal.",
+    "correct": true,
+    "explanationSv": "Om en plats är tom skriver man en nolla, som i 408. Där finns inga tiotal.",
+    "explanationJa": "408の{十|じゅう}の{位|くらい}は0なので、{十|じゅう}のまとまりはありません。"
    },
    {
-    "text": "Romerska siffror har inget tecken för noll och är inte ett positionssystem.",
-    "source": "Nationalencyklopedin, uppslaget ”romerska siffror”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "När använder man naturliga tal, enligt texten?",
+    "options": [
+     "När man mäter tid",
+     "När man räknar saker",
+     "När man skriver datum",
+     "När man delar mat"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Man använder dem när man räknar saker, till exempel böcker i ett rum eller studenter i en grupp.",
+    "explanationJa": "ものを{数|かぞ}えるときに{使|つか}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tal och siffror och om hur ni lärde er räkna i skolan.",
+  "scenarioSv": "Ni pratar om tal i vardagen och i matematik.",
   "discussionPoints": [
-   "Lärde du dig att noll är ett naturligt tal?",
-   "Var ser du romerska siffror i vardagen?",
-   "Hur säger man stora tal på japanska och på svenska?",
-   "När räknar man baklänges?"
+   "Vilka ordningstal använder du när du säger ett datum?",
+   "Hur många tusental, hundratal, tiotal och ental finns det i ditt födelseår?",
+   "Vilka tal skriver man på ett annat sätt på japanska än på svenska?",
+   "Är noll ett naturligt tal, tycker du? Varför?"
   ]
  },
  "standard": 2

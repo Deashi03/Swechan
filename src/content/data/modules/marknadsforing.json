@@ -1,24 +1,32 @@
 {
  "id": "m.marknadsforing",
- "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-13",
  "titleSv": "Marknadsföring",
  "titleJa": "マーケティング",
- "descriptionSv": "Lär dig hur ett företag gör sig känt med reklam, annonser, sociala medier och mässor, och varför ett gott rykte är viktigt.",
- "descriptionJa": "{会社|かいしゃ}が{広告|こうこく}、ソーシャルメディア、{見本市|みほんいち}などを{使|つか}ってどう{知|し}られるようになるのか、そしてなぜよい{評判|ひょうばん}が{大切|たいせつ}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur ett litet företag gör sig känt med varumärke, annonser och sociala medier, och varför det kan vara avgörande för att klara sig.",
+ "descriptionJa": "{小|ちい}さな{会社|かいしゃ}がブランド、{広告|こうこく}、SNSを{使|つか}ってどのように{知|し}られるようになるのか、そしてそれがなぜ{会社|かいしゃ}が{生|い}き{残|のこ}るために{大切|たいせつ}なのかを{学|まな}びます。",
  "categoryId": "R03-A03-T04",
  "tags": [
   "ekonomi",
   "företagande",
-  "marknadsföring"
+  "reklam"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.vinst-och-forlust"
+  "m.lonsamhet-och-bokslut"
  ],
  "related": [],
- "recommendedOrder": 1536,
+ "recommendedOrder": 1500.123,
  "words": [
+  {
+   "senseId": "s.konkurs.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-i-konkurs.1",
+   "active": true
+  },
   {
    "senseId": "s.marknadsföring.1",
    "active": true
@@ -50,52 +58,16 @@
   {
    "senseId": "s.logotyp.1",
    "active": true
-  },
-  {
-   "senseId": "s.slogan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.synas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nå-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flygblad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mässa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.erbjudande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rabatt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.recension.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rykte.2",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Hur ska folk hitta Majas smycken?",
   "paragraphs": [
-   "Maja gör smycken och säljer dem på nätet. Hennes smycken är fina, men få känner till dem. – Du måste satsa mer på marknadsföring, säger hennes vän Markus, som arbetar med reklam.",
-   "Först gör de en logotyp och en slogan, så att varumärket blir lätt att känna igen. Sedan börjar Maja marknadsföra smyckena på sociala medier. Hon visar nya bilder varje dag och svarar på frågor.",
+   "Maja gör smycken och säljer dem på nätet. Hennes smycken är fina, men få känner till dem. Förra året sålde hon så lite att hon var rädd att gå i konkurs. – Du måste satsa mer på marknadsföring, säger hennes vän Markus, som arbetar med reklam.",
+   "Först gör de en logotyp, så att varumärket blir lätt att känna igen. Sedan börjar Maja marknadsföra smyckena på sociala medier. Hon visar nya bilder varje dag och svarar på frågor.",
    "För att nå ut till äldre kunder annonserar hon också. Hon sätter in en annons i en lokal tidning. En lördag delar hon ut flygblad utanför en stor butik i stan.",
    "I november gör de en reklamkampanj. Under en vecka får alla nya kunder 20 procent rabatt. Erbjudandet syns överallt på nätet, och Maja säljer mer än någonsin.",
-   "På våren har Maja ett bord på en mässa i Stockholm för saker som man gör för hand. Där träffar hon butiker som vill sälja hennes smycken. Flera kunder skriver positiva recensioner på nätet. – Ett gott rykte är den bästa reklamen, säger Markus."
+   "På våren träffar Maja några butiker som vill sälja hennes smycken. Flera kunder skriver positiva recensioner på nätet. Nu går det bättre, och Maja behöver inte längre vara rädd för konkurs. – Ett gott rykte är den bästa reklamen, säger Markus."
   ],
   "questions": [
    {
@@ -105,18 +77,18 @@
     "promptSv": "Vad gör Maja och Markus först?",
     "options": [
      "En reklamkampanj",
-     "En mässa",
-     "En logotyp och en slogan",
+     "En logotyp",
+     "En annons",
      "Flygblad"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Först gör de en logotyp och en slogan …",
-    "explanationJa": "まずロゴとキャッチフレーズを{作|つく}ります。"
+    "correctIndex": 1,
+    "explanationSv": "Först gör de en logotyp, så att varumärket blir lätt att känna igen.",
+    "explanationJa": "まずロゴを{作|つく}って、ブランドを{覚|おぼ}えてもらいやすくします。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför sätter Maja in en annons i en lokal tidning?",
     "options": [
      "För att det är gratis",
@@ -137,20 +109,26 @@
      "Ett gratis smycke",
      "En present",
      "20 procent rabatt",
-     "Gratis frakt"
+     "Gratis kaffe"
     ],
     "correctIndex": 2,
     "explanationSv": "Under en vecka får alla nya kunder 20 procent rabatt.",
     "explanationJa": "20パーセントの{割引|わりびき}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Maja träffar butiker på mässan i Stockholm.",
-    "correct": true,
-    "explanationSv": "Där träffar hon butiker som vill sälja hennes smycken.",
-    "explanationJa": "{見本市|みほんいち}で、{彼女|かのじょ}のアクセサリーを{売|う}りたい{店|みせ}に{会|あ}います。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att gå i konkurs?",
+    "options": [
+     "Att ett företag växer snabbt",
+     "Att ett företag inte kan betala och måste sluta",
+     "Att ett företag flyttar",
+     "Att ett företag gör reklam"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Förra året sålde hon så lite att hon var rädd att gå i konkurs.",
+    "explanationJa": "「gå i konkurs」は、{会社|かいしゃ}が{支払|しはら}いができなくなってやめなければならないこと、つまり{倒産|とうさん}することです。"
    },
    {
     "kind": "truefalse",
@@ -158,18 +136,26 @@
     "focus": "inference",
     "statementSv": "Markus tycker att det som kunderna säger om Maja är viktigare än annonser.",
     "correct": true,
-    "explanationSv": "Ett gott rykte är den bästa reklamen …",
-    "explanationJa": "よい{評判|ひょうばん}が{一番|いちばん}の{広告|こうこく}だと{考|かんが}えています。"
+    "explanationSv": "Ett gott rykte är den bästa reklamen, säger Markus.",
+    "explanationJa": "マルクスは、よい{評判|ひょうばん}が{一番|いちばん}の{広告|こうこく}だと{考|かんが}えています。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Det är tingsrätten som beslutar om konkurs, och anställda kan få lön genom den statliga lönegarantin.",
+    "source": "Konkurslagen (1987:672) och lönegarantilagen (1992:497) (riksdagen.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om reklam och marknadsföring.",
+  "scenarioSv": "Ni pratar om reklam och om hur ett litet företag kan bli känt.",
   "discussionPoints": [
-   "Vilken reklam kommer du ihåg? Varför?",
-   "Har du köpt något efter att ha sett det på sociala medier?",
-   "Läser du recensioner innan du köper något?",
-   "Hur skulle du marknadsföra ett nytt litet företag?"
+   "Vilken reklam kommer du ihåg? Varför tror du att du minns den?",
+   "Följer du något företag på sociala medier?",
+   "Vilken logotyp känner alla igen, tror du?",
+   "Litar du mer på en annons eller på vad andra kunder skriver?"
   ]
  },
  "standard": 2

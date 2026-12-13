@@ -1,7 +1,7 @@
 {
  "id": "m.hantera-studiesvarigheter",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
  "titleSv": "Hantera studiesvårigheter",
  "titleJa": "{勉強|べんきょう}のつまずきに{対処|たいしょ}する",
  "descriptionSv": "Lär dig prata om problem med studierna, till exempel stress, dyslexi och svårt att koncentrera sig, och om vilken hjälp som finns.",
@@ -14,14 +14,18 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.forbereda-ett-prov"
+  "m.plugga-pugga-och-provangest"
  ],
  "related": [],
- "recommendedOrder": 1627,
+ "recommendedOrder": 1600.155,
  "words": [
   {
+   "senseId": "s.redo.1",
+   "active": true
+  },
+  {
    "senseId": "s.studiesvårighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.ligga-efter.1",
@@ -44,15 +48,7 @@
    "active": true
   },
   {
-   "senseId": "s.överväldigad.1",
-   "active": false
-  },
-  {
    "senseId": "s.självförtroende.1",
-   "active": true
-  },
-  {
-   "senseId": "s.be-om-hjälp.1",
    "active": true
   },
   {
@@ -61,41 +57,17 @@
   },
   {
    "senseId": "s.koncentrationssvårighet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ljudbok.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talsyntes.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-hjälp-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sänka-kraven.1",
-   "active": true
-  },
-  {
-   "senseId": "s.steg-för-steg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.komma-ikapp.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Johan får hjälp",
   "paragraphs": [
-   "Johan läser på komvux. I november började han ligga efter. Han körde fast i matten och tappade motivationen. I stället för att plugga prokrastinerade han och tittade på film.",
-   "Studiestressen blev stor. När han såg alla böcker kände han sig överväldigad, och hans självförtroende blev sämre. Till slut bestämde han sig för att be om hjälp.",
-   "Hans lärare Ingrid lyssnade. Hon tror att Johan kanske har dyslexi. Hon säger att många har studiesvårigheter av olika slag: vissa har svårt att läsa, andra har koncentrationssvårigheter. – Det finns hjälp att få, säger hon.",
-   "Nu lyssnar Johan på böckerna i kursen som ljudböcker, och han använder talsyntes när han läser på datorn. Han tar hjälp av en studiekamrat i matten.",
-   "Johan har också sänkt kraven lite. Han tar en sak i taget, steg för steg. Efter jul har han kommit ikapp, och han tror på sig själv igen."
+   "Johan läser på universitetet. I november började han ligga efter. Han körde fast i en svår kurs och tappade motivationen. I stället för att plugga prokrastinerade han och tittade på film.",
+   "Studiestressen blev stor. När han såg alla böcker visste han inte var han skulle börja, och hans självförtroende blev sämre. Till slut bestämde han sig för att be om hjälp.",
+   "Han pratade med en studievägledare. Hon lyssnade och sa att många har studiesvårigheter av olika slag. Vissa har dyslexi och läser långsamt. Andra har koncentrationssvårigheter och kan inte sitta länge med samma uppgift. – Det finns hjälp att få, sa hon.",
+   "Johan fick träffa en person som testade hur han läser och skriver. Det visade sig att han har dyslexi. Nu lyssnar han på kursböckerna som ljudböcker, och han kan få mer tid på proven.",
+   "Johan tar nu en sak i taget, steg för steg. Efter jul har han gjort allt som han låg efter med. Han tror på sig själv igen och känner sig redo för nästa kurs."
   ],
   "questions": [
    {
@@ -104,80 +76,72 @@
     "focus": "detail",
     "promptSv": "Vad gjorde Johan i stället för att plugga?",
     "options": [
-     "Han tränade",
+     "Han sov",
      "Han tittade på film",
-     "Han jobbade extra",
-     "Han sov"
+     "Han arbetade",
+     "Han läste en bok"
     ],
     "correctIndex": 1,
     "explanationSv": "I stället för att plugga prokrastinerade han och tittade på film.",
-    "explanationJa": "{勉強|べんきょう}する{代|か}わりに{映画|えいが}を{見|み}ていました。"
+    "explanationJa": "{勉強|べんきょう}を{先延|さきの}ばしにして、{映画|えいが}を{見|み}ていました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kände Johan sig överväldigad?",
-    "options": [
-     "Han hade fått ett nytt jobb",
-     "Han skulle flytta",
-     "Han hade så mycket att plugga",
-     "Han hade vunnit pengar"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "När han såg alla böcker kände han sig överväldigad …",
-    "explanationJa": "{勉強|べんきょう}することが{多|おお}すぎたからです。"
+    "focus": "inference",
+    "statementSv": "Johan bad om hjälp direkt när han började ligga efter.",
+    "correct": false,
+    "explanationSv": "Till slut bestämde han sig för att be om hjälp.",
+    "explanationJa": "ヨハンは、しばらくしてから、やっと{助|たす}けを{求|もと}めることにしました。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad använder Johan talsyntes till?",
+    "promptSv": "Vad har den som har koncentrationssvårigheter svårt med, enligt texten?",
     "options": [
-     "Att skriva brev",
-     "Att räkna matte",
-     "Att ringa Ingrid",
-     "Att lyssna på text på datorn"
+     "Att sitta länge med samma uppgift",
+     "Att läsa bokstäver",
+     "Att träffa människor",
+     "Att sova"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… han använder talsyntes när han läser på datorn.",
-    "explanationJa": "パソコンの{文章|ぶんしょう}を{聞|き}くために{使|つか}います。"
+    "correctIndex": 0,
+    "explanationSv": "Andra har koncentrationssvårigheter och kan inte sitta länge med samma uppgift.",
+    "explanationJa": "{集中|しゅうちゅう}しにくい{人|ひと}は、{同|おな}じ{課題|かだい}に{長|なが}く{取|と}り{組|く}むことができません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ingrid säger att få personer har studiesvårigheter.",
-    "correct": false,
-    "explanationSv": "Hon säger att många har studiesvårigheter av olika slag …",
-    "explanationJa": "{多|おお}くの{人|ひと}に{学習|がくしゅう}の{困難|こんなん}があると{言|い}っています。"
+    "statementSv": "Johan lyssnar nu på kursböckerna.",
+    "correct": true,
+    "explanationSv": "Nu lyssnar han på kursböckerna som ljudböcker, och han kan få mer tid på proven.",
+    "explanationJa": "{今|いま}は{教科書|きょうかしょ}をオーディオブックで{聞|き}いています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Johan mår bättre efter jul.",
-    "correct": true,
-    "explanationSv": "Efter jul har han kommit ikapp, och han tror på sig själv igen.",
-    "explanationJa": "{遅|おく}れを{取|と}り{戻|もど}して、また{自信|じしん}を{持|も}てるようになりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Dyslexi är en funktionsnedsättning som gör det svårt att läsa och skriva. Den beror inte på att man har svårt att tänka.",
-    "source": "1177, ”Dyslexi”; Svenska Dyslexiföreningen",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "usage",
+    "promptSv": "Hur känner sig Johan inför nästa kurs?",
+    "options": [
+     "Trött",
+     "Redo",
+     "Rädd",
+     "Arg"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han tror på sig själv igen och känner sig redo för nästa kurs.",
+    "explanationJa": "また{自分|じぶん}を{信|しん}じられるようになり、{次|つぎ}の{講座|こうざ}の{準備|じゅんび}ができたと{感|かん}じています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad man kan göra när det är svårt att plugga.",
+  "scenarioSv": "Ni pratar om problem med studierna och var man kan få hjälp.",
   "discussionPoints": [
-   "Har du kört fast i något ämne? Vad gjorde du då?",
-   "Vad gör du när du tappar motivationen?",
-   "Är det lätt eller svårt för dig att be om hjälp?",
-   "Vilka hjälpmedel kan göra det lättare att studera?"
+   "Har du någon gång kört fast i en kurs? Vad gjorde du då?",
+   "Vad prokrastinerar du helst med?",
+   "Vad kan man göra när man har tappat motivationen?",
+   "Vilken hjälp får studenter med dyslexi i Japan?"
   ]
  },
  "standard": 2

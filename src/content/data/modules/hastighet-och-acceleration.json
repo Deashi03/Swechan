@@ -1,23 +1,47 @@
 {
  "id": "m.hastighet-och-acceleration",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Hastighet och acceleration",
- "titleJa": "{速度|そくど}と{加速度|かそくど}",
- "descriptionSv": "Lär dig beskriva hur fort något rör sig och hur hastigheten ändras när man ökar farten eller bromsar. Du räknar ut medelhastigheten för en resa och förstår varför bromssträckan blir längre när det är halt.",
- "descriptionJa": "{物|もの}がどのくらいの{速|はや}さで{動|うご}くか、スピードを{上|あ}げたりブレーキをかけたりすると{速度|そくど}がどう{変|か}わるかを{説明|せつめい}できるようになります。{移動|いどう}の{平均速度|へいきんそくど}を{計算|けいさん}し、{滑|すべ}りやすいときに{制動距離|せいどうきょり}が{長|なが}くなる{理由|りゆう}もわかります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Mäta rörelse och hastighet",
+ "titleJa": "{運動|うんどう}と{速度|そくど}をはかる",
+ "descriptionSv": "Lär dig beskriva en rörelse från en referenspunkt och skilja mellan hastigheten i ett visst ögonblick och medelhastigheten på en hel sträcka.",
+ "descriptionJa": "{基準点|きじゅんてん}から{動|うご}きを{説明|せつめい}し、ある{瞬間|しゅんかん}の{速度|そくど}と{区間|くかん}{全体|ぜんたい}の{平均速度|へいきんそくど}を{区別|くべつ}できるようになります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
   "mekanik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.stracka-och-forflyttning"
  ],
  "related": [],
- "recommendedOrder": 3312,
+ "recommendedOrder": 3310.04,
  "words": [
+  {
+   "senseId": "s.skalär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.referenspunkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tillryggalägga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rätlinjig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stegräknare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.koordinatsystem.1",
+   "active": true
+  },
   {
    "senseId": "s.hastighet.1",
    "active": true
@@ -28,69 +52,21 @@
   },
   {
    "senseId": "s.momentanhastighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.hastighetsmätare.1",
    "active": true
-  },
-  {
-   "senseId": "s.kilometer-i-timmen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.meter-per-sekund.1",
-   "active": true
-  },
-  {
-   "senseId": "s.konstant-hastighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.acceleration.1",
-   "active": true
-  },
-  {
-   "senseId": "s.retardation.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bromsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bromssträcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sakta-ner.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hastighetsgräns.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fartkamera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fritt-fall.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stoppur.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Johans cykeltur",
+  "titleSv": "Johan cyklar till jobbet",
   "paragraphs": [
-   "Johan cyklar till jobbet varje morgon. Han har en liten hastighetsmätare på cykeln. När han startar vid huset står den på noll. Sedan trampar han hårt och får en stor acceleration.",
-   "På den långa raka vägen längs ån håller han konstant hastighet: 20 kilometer i timmen. Det är ungefär 5,6 meter per sekund. Hastighetsmätaren visar hans momentanhastighet, alltså hur fort han cyklar just nu.",
-   "Vid skolan är hastighetsgränsen 30 kilometer i timmen för bilar, och där står en fartkamera. Johan saktar ner ändå, eftersom det finns många barn där. När han bromsar har cykeln en retardation.",
-   "Plötsligt springer en katt ut på vägen. Johan bromsar hårt. Bromssträckan blir bara tre meter, och katten klarar sig. Johan tänker: om det hade regnat hade bromssträckan blivit längre.",
-   "På jobbet tittar han på sitt stoppur. Han cyklade fem kilometer på 20 minuter, så hans medelhastighet var 15 kilometer i timmen. På lunchen ser han en film om människor som hoppar från ett flygplan. De första sekunderna är de nästan i fritt fall. När de öppnar fallskärmen minskar hastigheten snabbt."
+   "För att beskriva en rörelse behöver man först en referenspunkt, alltså ett fast ställe som man mäter från. Det kan vara ett hus, en busshållplats eller en stor sten. Med ett koordinatsystem kan man sedan visa exakt var något är med hjälp av tal.",
+   "Johan cyklar till jobbet varje morgon. Han har en hastighetsmätare på cykeln och en stegräknare i telefonen. Hastighetsmätaren visar hans hastighet just nu. Det kallas momentanhastighet. Den är noll när han står still vid huset, och den blir högre när han cyklar fortare.",
+   "En lång del av vägen är rätlinjig. Där håller Johan samma hastighet, ungefär 20 kilometer i timmen. Sedan kommer han in i staden. Där måste han ofta stanna, och momentanhastigheten går upp och ner.",
+   "När han kommer fram, har han tillryggalagt fem kilometer på 20 minuter. Hans medelhastighet var alltså 15 kilometer i timmen. Medelhastigheten är hela sträckan delat med hela tiden. Den är lägre än 20, eftersom han stannade många gånger.",
+   "Sträckan och tiden är skalärer. De är bara tal och har ingen riktning. Stegräknaren visar också bara ett tal: hur många steg Johan har gått, men inte åt vilket håll."
   ],
   "questions": [
    {
@@ -99,92 +75,72 @@
     "focus": "detail",
     "promptSv": "Vad visar hastighetsmätaren på Johans cykel?",
     "options": [
-     "Hur långt han har cyklat",
-     "Hur lång tid resan tar",
-     "Vilken väg han ska ta",
-     "Hur fort han cyklar just nu"
+     "Hans medelhastighet",
+     "Hur många steg han går",
+     "Var han är i ett koordinatsystem",
+     "Hans hastighet just nu"
     ],
     "correctIndex": 3,
-    "explanationSv": "Hastighetsmätaren visar hans momentanhastighet, alltså hur fort han cyklar just nu.",
-    "explanationJa": "{今|いま}どのくらいの{速|はや}さで{走|はし}っているか（{瞬間速度|しゅんかんそくど}）を{示|しめ}します。"
+    "explanationSv": "Hastighetsmätaren visar hans hastighet just nu.",
+    "explanationJa": "スピードメーターは、{今|いま}の{速|はや}さ（{瞬間速度|しゅんかんそくど}）を{示|しめ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur fort cyklar Johan längs ån?",
-    "options": [
-     "30 kilometer i timmen",
-     "20 kilometer i timmen",
-     "15 kilometer i timmen",
-     "5 kilometer i timmen"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "På den långa raka vägen längs ån håller han konstant hastighet: 20 kilometer i timmen.",
-    "explanationJa": "{川|かわ}{沿|ぞ}いでは{時速|じそく}20キロの{一定|いってい}の{速度|そくど}です。"
+    "statementSv": "Johans medelhastighet var 20 kilometer i timmen.",
+    "correct": false,
+    "explanationSv": "Hans medelhastighet var alltså 15 kilometer i timmen.",
+    "explanationJa": "{平均速度|へいきんそくど}は{時速|じそく}15キロでした。5キロを20{分|ぷん}で{進|すす}んだからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför saktar Johan ner vid skolan?",
+    "focus": "inference",
+    "promptSv": "Varför var medelhastigheten lägre än 20 kilometer i timmen?",
     "options": [
-     "Det finns många barn där",
-     "Han har ont i benen",
-     "Cykeln är trasig",
-     "Han är framme vid jobbet"
+     "Johan stannade många gånger",
+     "Vägen var rätlinjig",
+     "Hastighetsmätaren visade fel",
+     "Han gick i stället för att cykla"
     ],
     "correctIndex": 0,
-    "explanationSv": "Johan saktar ner ändå, eftersom det finns många barn där.",
-    "explanationJa": "{子|こ}どもがたくさんいるからです。"
+    "explanationSv": "Den är lägre än 20, eftersom han stannade många gånger.",
+    "explanationJa": "{何度|なんど}も{止|と}まったので、{平均速度|へいきんそくど}は{時速|じそく}20キロより{低|ひく}くなりました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Bromssträckan blev tre meter när katten sprang ut.",
-    "correct": true,
-    "explanationSv": "Bromssträckan blir bara tre meter, och katten klarar sig.",
-    "explanationJa": "{制動距離|せいどうきょり}はたった3メートルでした。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vi mäter avståndet från busshållplatsen. Den är vår …”",
+    "options": [
+     "skalär",
+     "hastighet",
+     "referenspunkt",
+     "stegräknare"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "För att beskriva en rörelse behöver man först en referenspunkt, alltså ett fast ställe som man mäter från.",
+    "explanationJa": "{動|うご}きを{説明|せつめい}するには、まず{基準点|きじゅんてん}、つまり{測|はか}り{始|はじ}める{動|うご}かない{場所|ばしょ}が{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Johans medelhastighet var högre än hastigheten längs ån.",
+    "statementSv": "Johans momentanhastighet var hela tiden 15 kilometer i timmen.",
     "correct": false,
-    "explanationSv": "… så hans medelhastighet var 15 kilometer i timmen.",
-    "explanationJa": "{平均速度|へいきんそくど}は{時速|じそく}15キロで、{川|かわ}{沿|ぞ}いの20キロより{遅|おそ}いです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I fritt fall nära jordytan ökar hastigheten med ungefär 9,8 meter per sekund varje sekund. Tyngdaccelerationen är omkring 9,82 m/s² i Sverige.",
-    "source": "Nationalencyklopedin, uppslaget ”tyngdacceleration”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "1 m/s är 3,6 km/h, så 20 km/h är ungefär 5,6 m/s. Fem kilometer på 20 minuter ger medelhastigheten 15 km/h.",
-    "source": "SI-enheter (Bureau International des Poids et Mesures); egen räkning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hastighetsgränsen vid skolor i svenska tätorter är ofta 30 km/h, men den bestäms av kommunen. Scenen i texten är påhittad.",
-    "source": "Transportstyrelsen, hastighetsgränser i tätort",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Där måste han ofta stanna, och momentanhastigheten går upp och ner.",
+    "explanationJa": "{町|まち}の{中|なか}ではよく{止|と}まるので、{瞬間速度|しゅんかんそくど}は{上|あ}がったり{下|さ}がったりします。15キロは{平均|へいきん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fart och trafik.",
+  "scenarioSv": "Ni pratar om hur ni tar er till skolan eller jobbet och hur fort det går.",
   "discussionPoints": [
-   "Hur fort brukar du cykla eller gå?",
-   "Vad tycker du om fartkameror?",
-   "Varför blir bromssträckan längre när det är halt?",
-   "Har du åkt något med stor acceleration, till exempel ett flygplan som lyfter?"
+   "Hur långt har du till skolan eller jobbet, och hur tar du dig dit?",
+   "Vad tror du att din medelhastighet är på vägen?",
+   "Använder du en stegräknare? Hur många steg går du en vanlig dag?",
+   "Vad skulle du välja som referenspunkt för att beskriva var du bor?"
   ]
  },
  "standard": 2

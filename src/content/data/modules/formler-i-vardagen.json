@@ -1,57 +1,41 @@
 {
  "id": "m.formler-i-vardagen",
- "contentVersion": 14,
- "updatedAt": "2026-12-12",
- "titleSv": "Formler i vardagen",
- "titleJa": "{日常|にちじょう}の{公式|こうしき}",
- "descriptionSv": "Lär dig hur formler hjälper dig i vardagen, till exempel när du vill veta hur lång tid en bilresa tar, vad en vara kostar per kilo eller hur varmt det är i en annan enhet.",
- "descriptionJa": "{車|くるま}の{旅|たび}にかかる{時間|じかん}、{品物|しなもの}の1キロあたりの{値段|ねだん}、{別|べつ}の{単位|たんい}での{気温|きおん}など、{日常|にちじょう}で{公式|こうしき}がどのように{役|やく}に{立|た}つかを{学|まな}びます。",
+ "contentVersion": 15,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Gränser och mått i vardagen",
+ "titleJa": "{日常|にちじょう}の{限度|げんど}と{量|りょう}",
+ "descriptionSv": "Lär dig tala om gränser i regler, räkna med storheter som tid, sträcka och pris, och förstå tal som jämförpris och BMI.",
+ "descriptionJa": "きまりの{中|なか}の{限度|げんど}について{話|はな}し、{時間|じかん}・{距離|きょり}・{値段|ねだん}などの{量|りょう}で{計算|けいさん}し、{単位価格|たんいかかく}やBMIのような{数|かず}を{理解|りかい}できるようになります。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
-  "algebra"
+  "vardag"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.olikheter"
  ],
  "related": [],
- "recommendedOrder": 3127,
+ "recommendedOrder": 3100.152,
  "words": [
   {
-   "senseId": "s.formel.1",
+   "senseId": "s.högst.1",
    "active": true
   },
   {
-   "senseId": "s.sträcka.1",
+   "senseId": "s.åldersgräns.1",
    "active": true
   },
   {
-   "senseId": "s.hastighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medelhastighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.enhet.1",
+   "senseId": "s.gränsvärde.1",
    "active": true
   },
   {
    "senseId": "s.storhet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.lösa-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ange.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppskatta.1",
    "active": true
   },
   {
@@ -59,132 +43,110 @@
    "active": true
   },
   {
-   "senseId": "s.kilopris.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbrukning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.grad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.omvandla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ränta.1",
-   "active": true
-  },
-  {
    "senseId": "s.BMI.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.punkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.linje.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jämnt-fördelad.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Formler på resan",
+  "titleSv": "Gränser, storheter och priser",
   "paragraphs": [
-   "Kenji och hans fru ska åka bil från Stockholm till Göteborg. Sträckan är ungefär 470 kilometer. Kenji vill räkna ut hur lång tid resan tar. Då kan han använda en formel: s = v · t. Där är s sträckan, v hastigheten och t tiden.",
-   "Varje bokstav står för en storhet, och varje storhet har en enhet. Sträckan mäts i kilometer, tiden i timmar och hastigheten i kilometer i timmen. Det är viktigt att ange rätt enhet i svaret.",
-   "Kenji vill veta tiden, så han löser ut t ur formeln: t = s / v. Om bilens medelhastighet blir 90 kilometer i timmen, blir tiden 470 / 90, alltså drygt fem timmar. Han uppskattar att de behöver ungefär sex timmar med pauser.",
-   "Formler finns också i affären. Jämförpriset visar vad varan kostar per kilo eller liter. Om ett paket kaffe på 0,5 kilo kostar 60 kronor, blir kilopriset 60 / 0,5 = 120 kronor. Bilens förbrukning kan man också räkna ut: 30 liter bensin på 470 kilometer är ungefär 0,64 liter per mil.",
-   "I både Japan och Sverige mäter man temperatur i grader Celsius, men i USA använder man oftast en annan skala. Man kan omvandla grader Celsius till den amerikanska skalan med formeln F = 1,8 · C + 32. Andra formler i vardagen räknar ut ränta på ett lån eller BMI."
+   "Matematik finns överallt i vardagen, till exempel i regler med gränser. En hiss kan ta högst åtta personer, och många filmer har en åldersgräns. För luft och vatten finns det gränsvärden. De visar hur mycket av ett farligt ämne som får finnas. Om luften i en stad är över gränsvärdet, måste staden göra något.",
+   "En storhet är något som man kan mäta, till exempel tid, sträcka eller vikt. Man anger den med ett tal och en enhet, som 3 timmar eller 240 kilometer. Ofta får varje storhet en bokstav: s för sträcka, v för hastighet och t för tid. Då gäller s = v · t.",
+   "Sara ska köra 240 kilometer, och hon kör 80 kilometer i timmen. För att få veta tiden kan hon lösa ut t: t = s / v. Det ger t = 240 / 80 = 3. Resan tar alltså tre timmar.",
+   "Jämförpriset i affären visar vad en vara kostar per kilo eller liter. Om 0,5 kilo kaffe kostar 60 kronor, blir jämförpriset 60 / 0,5 = 120 kronor per kilo. Ett annat kaffe kanske kostar 110 kronor för ett kilo. Då är det billigare, fast priset är högre.",
+   "BMI är ett tal som visar om ens vikt passar ens längd. Man delar vikten i kilo med längden i meter gånger längden. Om man väger 64 kilo och är 1,6 meter lång, blir BMI 64 / (1,6 · 1,6) = 25. Om man ritar längd och vikt för många personer som punkter, ligger punkterna ofta nära en linje som går uppåt. De är ganska jämnt fördelade på båda sidor om linjen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång är sträckan från Stockholm till Göteborg i texten?",
+    "promptSv": "Vad visar ett gränsvärde för luft och vatten?",
     "options": [
-     "Ungefär 90 kilometer",
-     "Ungefär 120 kilometer",
-     "Ungefär 470 kilometer",
-     "Ungefär 30 kilometer"
+     "Hur mycket av ett farligt ämne som får finnas",
+     "Hur gammal man måste vara",
+     "Vad en vara kostar per kilo",
+     "Hur lång tid en resa tar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Sträckan är ungefär 470 kilometer.",
-    "explanationJa": "{約|やく}470キロメートルです。"
+    "correctIndex": 0,
+    "explanationSv": "De visar hur mycket av ett farligt ämne som får finnas.",
+    "explanationJa": "{危険|きけん}な{物質|ぶっしつ}がどれだけあってよいかを{示|しめ}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad står bokstaven t för i formeln s = v · t?",
+    "focus": "inference",
+    "promptSv": "Hur lång tid tar det att köra 150 kilometer i 50 kilometer i timmen?",
     "options": [
-     "Sträckan",
-     "Hastigheten",
-     "Temperaturen",
-     "Tiden"
+     "2 timmar",
+     "100 timmar",
+     "3 timmar",
+     "200 timmar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där är s sträckan, v hastigheten och t tiden.",
-    "explanationJa": "tは{時間|じかん}です。"
+    "correctIndex": 2,
+    "explanationSv": "För att få veta tiden kan hon lösa ut t: t = s / v.",
+    "explanationJa": "t = s / vなので、150 ÷ 50 = 3{時間|じかん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Den vara som har högst pris är alltid dyrast per kilo.",
+    "correct": false,
+    "explanationSv": "Då är det billigare, fast priset är högre.",
+    "explanationJa": "{値段|ねだん}が{高|たか}くても、キロあたりでは{安|やす}いことがあります。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför löser Kenji ut t ur formeln?",
-    "options": [
-     "Han vill veta hur lång tid resan tar",
-     "Han vill veta hur långt det är",
-     "Han vill köpa billigt kaffe",
-     "Han vill omvandla grader"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Kenji vill veta tiden, så han löser ut t ur formeln.",
-    "explanationJa": "{時間|じかん}を{知|し}りたいからです。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kilopriset för kaffet är 120 kronor.",
-    "correct": true,
-    "explanationSv": "Om ett paket kaffe på 0,5 kilo kostar 60 kronor, blir kilopriset 60 / 0,5 = 120 kronor.",
-    "explanationJa": "60 ÷ 0.5 = 120クローナです。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Tid, sträcka och vikt är olika …”",
+    "options": [
+     "gränsvärden",
+     "storheter",
+     "jämförpriser",
+     "åldersgränser"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En storhet är något som man kan mäta, till exempel tid, sträcka eller vikt.",
+    "explanationJa": "{時間|じかん}、{距離|きょり}、{重|おも}さは{測|はか}れる{量|りょう}なので「storheter」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Kenji tror att resan tar mindre än fem timmar.",
-    "correct": false,
-    "explanationSv": "Han uppskattar att de behöver ungefär sex timmar med pauser.",
-    "explanationJa": "{休憩|きゅうけい}を{入|い}れて{約|やく}6{時間|じかん}と{見積|みつ}もっています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bilvägen mellan Stockholm och Göteborg är ungefär 470 kilometer.",
-    "source": "Trafikverket och vanliga ruttplanerare (vägen via E4 och riksväg 40 eller via E20)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "F = 1,8 · C + 32. Sverige och Japan mäter temperatur i grader Celsius, USA använder grader Fahrenheit i vardagen.",
-    "source": "NIST (National Institute of Standards and Technology), SI Units – Temperature",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Räkneexemplen är kontrollerade: 470 / 90 ≈ 5,2; 60 / 0,5 = 120; 30 / 47 ≈ 0,64.",
-    "source": "Kontrollräkning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Hur räknar man ut BMI enligt texten?",
+    "options": [
+     "Man delar längden med vikten",
+     "Man tar vikten gånger längden",
+     "Man tar vikten minus längden",
+     "Man delar vikten med längden gånger längden"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man delar vikten i kilo med längden i meter gånger längden.",
+    "explanationJa": "{体重|たいじゅう}（キロ）を、{身長|しんちょう}（メートル）×{身長|しんちょう}で{割|わ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om formler och beräkningar som man använder i vardagen.",
+  "scenarioSv": "Ni pratar om siffror och gränser som ni möter i vardagen.",
   "discussionPoints": [
-   "Vilka formler använder du i vardagen, utan att tänka på det?",
-   "Brukar du titta på jämförpriset när du handlar?",
-   "Hur lång tid tar en resa som du ofta gör, och vilken medelhastighet blir det?",
-   "Vilka enheter är olika i Japan och i Sverige?"
+   "Vilka åldersgränser finns det i Japan som inte finns i Sverige, eller tvärtom?",
+   "Brukar du titta på jämförpriset när du handlar? Varför?",
+   "Hur räknar du ut hur lång tid en resa tar?",
+   "Vad tycker du om att mäta hälsa med ett tal som BMI?"
   ]
  },
  "standard": 2

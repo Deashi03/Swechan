@@ -1,24 +1,40 @@
 {
  "id": "m.listor-och-objekt",
- "contentVersion": 12,
- "updatedAt": "2026-12-09",
- "titleSv": "Listor och objekt",
- "titleJa": "リストとオブジェクト",
- "descriptionSv": "Hur man beskriver hur ett program håller ordning på data: hur en lista fungerar och hur man hittar saker i den, och hur klasser och objekt beskriver saker med egna egenskaper.",
- "descriptionJa": "プログラムがデータをどのように{整理|せいり}するかを{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。リストのしくみと、その{中|なか}からものを{見|み}つける{方法|ほうほう}、そしてクラスとオブジェクトが{自分|じぶん}の{属性|ぞくせい}を{持|も}つものをどう{表|あらわ}すかを{学|まな}びます。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Listor och index",
+ "titleJa": "リストとインデックス",
+ "descriptionSv": "Lär dig förklara hur koden sparar många värden i en lista, hur man hittar ett värde med dess nummer och vad en funktion ger tillbaka när den är klar.",
+ "descriptionJa": "コードがリストにたくさんの{値|あたい}をどう{保存|ほぞん}するか、{番号|ばんごう}を{使|つか}って{値|あたい}をどう{見|み}つけるか、そして{関数|かんすう}が{終|お}わったときに{何|なに}を{返|かえ}すかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
   "teknik",
   "datorer"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.funktioner-och-parametrar"
  ],
  "related": [],
- "recommendedOrder": 3815,
+ "recommendedOrder": 3810.091,
  "words": [
+  {
+   "senseId": "s.returnera.2",
+   "active": true
+  },
+  {
+   "senseId": "s.utdata.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återanvända.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inbyggd.2",
+   "active": true
+  },
   {
    "senseId": "s.lista.2",
    "active": true
@@ -32,10 +48,6 @@
    "active": true
   },
   {
-   "senseId": "s.ta-bort.1",
-   "active": true
-  },
-  {
    "senseId": "s.element.4",
    "active": true
   },
@@ -45,127 +57,91 @@
   },
   {
    "senseId": "s.position.1",
-   "active": false
-  },
-  {
-   "senseId": "s.samling.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sortera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kategori.1",
-   "active": false
-  },
-  {
-   "senseId": "s.objekt.4",
-   "active": true
-  },
-  {
-   "senseId": "s.egenskap.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mall.1",
-   "active": true
-  },
-  {
-   "senseId": "s.klass.4",
-   "active": true
-  },
-  {
-   "senseId": "s.nyckel.3",
-   "active": true
-  },
-  {
-   "senseId": "s.värde.3",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Biblioteket i appen",
+  "titleSv": "Listor i koden",
   "paragraphs": [
-   "Nu ska Kenji och Omar skriva en app för ett litet bibliotek. Biblioteket har en samling på tusen böcker, och appen ska hålla reda på dem. – Vi börjar med en lista, säger Sara.",
-   "När programmet startar är listan tom. Sedan kan man lägga till en bok i taget, och varje bok blir ett element i listan. Om en bok försvinner, måste man ta bort den. Varje element har ett index som visar dess position i listan. – Glöm inte att det första elementet har index 0, säger Sara.",
-   "Men en bok är mer än ett namn. Den har också en författare, ett år och en kategori, till exempel kokbok eller barnbok. – Då skriver vi en klass, säger Sara. Klassen Bok är som en mall. Den säger vilka egenskaper alla böcker har.",
-   "Varje bok i appen blir ett objekt av klassen Bok. Ett objekt kan till exempel ha egenskapen år med värdet 1945. Omar sparar också alla bibliotekskort med en nyckel och ett värde: nyckeln är kortets nummer, och värdet är namnet på den som lånar.",
-   "Till sist kan appen sortera böckerna efter år eller kategori. Anna, som arbetar på biblioteket, testar appen och blir glad. – Nu hittar jag allt på några sekunder, säger hon."
+   "Ofta behöver koden spara många värden av samma sort, till exempel namnen på alla elever i en klass. Då använder man en lista. En lista är flera värden i en viss ordning, sparade under ett och samma namn. Varje värde i listan kallas ett element.",
+   "Varje element har en position i listan. Positionen visas med ett nummer som kallas index. I de flesta programmeringsspråk börjar man räkna på noll. Det första elementet har alltså index 0, det andra har index 1 och så vidare.",
+   "En lista kan vara tom från början. Sedan kan koden lägga till ett element i taget, till exempel varje gång en ny elev börjar.",
+   "Många programmeringsspråk har inbyggda funktioner för listor. Det finns till exempel en som räknar hur många element listan har, och en som sorterar elementen. De funktionerna har någon annan redan skrivit, så man kan återanvända dem i stället för att skriva allt själv.",
+   "När en funktion är klar returnerar den ofta ett värde. En funktion som letar efter det största talet i en lista returnerar just det talet. Det som kommer ut ur koden kallas utdata. Det kan visas på skärmen eller användas av en annan del av koden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ser listan ut när programmet startar?",
+    "promptSv": "Vilket index har det första elementet i de flesta programmeringsspråk?",
     "options": [
-     "Den är tom",
-     "Den har tusen böcker",
-     "Den har ett element",
-     "Den är sorterad efter år"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "När programmet startar är listan tom.",
-    "explanationJa": "プログラムが{始|はじ}まるとき、リストは{空|から}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket index har det första elementet?",
-    "options": [
-     "0",
      "1",
+     "0",
      "2",
      "10"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Glöm inte att det första elementet har index 0, säger Sara.",
-    "explanationJa": "{最初|さいしょ}の{要素|ようそ}のインデックスは0です。"
+    "correctIndex": 1,
+    "explanationSv": "Det första elementet har alltså index 0, det andra har index 1 och så vidare.",
+    "explanationJa": "ほとんどのプログラミング{言語|げんご}では、{最初|さいしょ}の{要素|ようそ}のインデックスは0です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En lista måste ha minst ett element från början.",
+    "correct": false,
+    "explanationSv": "En lista kan vara tom från början.",
+    "explanationJa": "リストは{最初|さいしょ}は{空|から}でもかまいません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att klassen Bok är som en mall?",
+    "promptSv": "Vilket ord passar? ”Funktionen finns redan i språket. Den är …”",
     "options": [
-     "Den bestämmer vilka egenskaper alla böcker har",
-     "Den är en lista med alla böcker",
-     "Den tar bort gamla böcker",
-     "Den är ett rum i biblioteket"
+     "inbyggd",
+     "tom",
+     "lång",
+     "falsk"
     ],
     "correctIndex": 0,
-    "explanationSv": "Klassen Bok är som en mall. Den säger vilka egenskaper alla böcker har.",
-    "explanationJa": "すべての{本|ほん}がどんな{属性|ぞくせい}を{持|も}つかを{決|き}めるという{意味|いみ}です。"
+    "explanationSv": "Många programmeringsspråk har inbyggda funktioner för listor.",
+    "explanationJa": "{言語|げんご}に{最初|さいしょ}から{入|はい}っている{関数|かんすう}は「inbyggd（{組|く}み{込|こ}みの）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Varje bok i appen är ett objekt.",
+    "focus": "inference",
+    "statementSv": "I en lista med fem element har det sista elementet index 4.",
     "correct": true,
-    "explanationSv": "Varje bok i appen blir ett objekt av klassen Bok.",
-    "explanationJa": "アプリの{中|なか}の{本|ほん}は、どれもクラス「Bok」のオブジェクトです。"
+    "explanationSv": "Det första elementet har alltså index 0, det andra har index 1 och så vidare.",
+    "explanationJa": "0から{数|かぞ}えるので、5{番目|ばんめ}の{要素|ようそ}のインデックスは4です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Anna tycker att det är svårare att hitta böcker med appen.",
-    "correct": false,
-    "explanationSv": "– Nu hittar jag allt på några sekunder, säger hon.",
-    "explanationJa": "アンナは{数秒|すうびょう}で{何|なん}でも{見|み}つけられると{言|い}っています。"
+    "promptSv": "Varför är det bra att använda inbyggda funktioner?",
+    "options": [
+     "De gör listan tom",
+     "Man behöver inte skriva allt själv",
+     "De har inget index",
+     "De returnerar aldrig något"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "De funktionerna har någon annan redan skrivit, så man kan återanvända dem i stället för att skriva allt själv.",
+    "explanationJa": "すでにだれかが{書|か}いた{関数|かんすう}なので、{全部|ぜんぶ}{自分|じぶん}で{書|か}かずに{再利用|さいりよう}できます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om listor och om hur man håller ordning på saker.",
+  "scenarioSv": "Ni pratar om listor i vardagen och i koden.",
   "discussionPoints": [
-   "Vilka listor skriver du i vardagen?",
-   "Har du en samling av något hemma? Hur håller du ordning på den?",
-   "Vilka egenskaper skulle ett objekt för en kund i en butik ha?",
-   "Vilken app använder du för att lägga till och ta bort saker på en lista?"
+   "Vilka listor använder du i vardagen, på papper eller i mobilen?",
+   "Varför tror du att många programmeringsspråk börjar räkna på noll?",
+   "Vad återanvänder du hemma i stället för att slänga?",
+   "Om du skulle skriva en app med en lista, vad skulle listan innehålla?"
   ]
  },
  "standard": 2

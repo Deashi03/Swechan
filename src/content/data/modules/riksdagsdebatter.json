@@ -1,24 +1,55 @@
 {
  "id": "m.riksdagsdebatter",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Riksdagsdebatter",
- "titleJa": "{国会|こっかい}での{討論|とうろん}",
- "descriptionSv": "Lär dig hur en debatt i riksdagen går till, från talarstolen och replikerna till voteringen, och hur du själv kan följa debatterna.",
- "descriptionJa": "{国会|こっかい}での{討論|とうろん}がどのように{進|すす}むのか、{演壇|えんだん}での{発言|はつげん}や{反論|はんろん}から{採決|さいけつ}まで、そして{自分|じぶん}でどうやって{討論|とうろん}を{見|み}ることができるのかを{学|まな}びます。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Betänkanden och debatter",
+ "titleJa": "{報告書|ほうこくしょ}と{討論|とうろん}",
+ "descriptionSv": "Lär dig förklara hur ett utskott skriver fram ett förslag, hur riksdagen debatterar det och hur riksdagen granskar ministrarna.",
+ "descriptionJa": "{委員会|いいんかい}がどのように{提案|ていあん}をまとめ、{国会|こっかい}がそれをどう{討論|とうろん}するのか、そして{国会|こっかい}が{大臣|だいじん}たちをどう{審査|しんさ}するのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T02",
  "tags": [
   "politik",
-  "riksdag",
-  "debatt"
+  "riksdag"
  ],
  "level": "B2",
  "prerequisites": [
   "m.utskott-och-beredning"
  ],
  "related": [],
- "recommendedOrder": 1316,
+ "recommendedOrder": 1300.204,
  "words": [
+  {
+   "senseId": "s.utfrågning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.protokoll.1",
+   "active": true
+  },
+  {
+   "senseId": "s.betänkande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reservation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.enig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.finansutskott.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konstitutionsutskott.1",
+   "active": true
+  },
+  {
+   "senseId": "s.granskning.1",
+   "active": true
+  },
   {
    "senseId": "s.debatt.1",
    "active": true
@@ -26,172 +57,110 @@
   {
    "senseId": "s.debattera.1",
    "active": true
-  },
-  {
-   "senseId": "s.opposition.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talarstol.1",
-   "active": true
-  },
-  {
-   "senseId": "s.anförande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.begära-ordet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.replik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talartid.1",
-   "active": false
-  },
-  {
-   "senseId": "s.argumentera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.saklig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kritisera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.interpellation.1",
-   "active": false
-  },
-  {
-   "senseId": "s.frågestund.1",
-   "active": true
-  },
-  {
-   "senseId": "s.partiledardebatt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.votering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rösta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läktare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åhörare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.direktsända.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "På läktaren",
+  "titleSv": "Från utskott till debatt",
   "paragraphs": [
-   "Hiro är på besök i Stockholm och vill se hur riksdagen arbetar. Han sätter sig på läktaren tillsammans med andra åhörare. I dag ska kammaren debattera ett förslag om nya regler för tåg och bussar.",
-   "Talmannen öppnar mötet, och den första ledamoten går upp i talarstolen. Hon kommer från oppositionen och kritiserar regeringens förslag. Hennes anförande är sakligt, och hon argumenterar med fakta och siffror. Talartiden är kort, så hon talar snabbt.",
-   "Sedan vill en ledamot från ett regeringsparti svara. Han begär ordet för en replik och säger att förslaget är bra och att det kommer att hjälpa många. De två byter repliker några gånger. Hiro märker att de är artiga mot varandra, även när de inte håller med.",
-   "Efter debatten är det votering. Ledamöterna röstar genom att trycka på knappar, och resultatet syns direkt på en stor skärm. Förslaget får stöd av mer än hälften av ledamöterna.",
-   "På kvällen berättar Hiro för sin svenska vän Emma om dagen. Emma säger att riksdagen direktsänder alla debatter på nätet. – Titta på en frågestund eller en interpellation någon gång, säger hon. Eller en partiledardebatt, den är mest spännande!"
+   "När ett utskott har berett ett ärende, skriver det ett betänkande. I betänkandet står vad utskottet har kommit fram till och vad det föreslår att riksdagen ska besluta. Ibland håller utskottet först en utfrågning, där det ställer frågor till experter eller ministrar.",
+   "Ledamöterna i ett utskott är inte alltid eniga. Då bestämmer de flesta vad som ska stå i betänkandet. De som inte håller med kan skriva en reservation, där de förklarar vad de tycker i stället. Allt som sägs och bestäms skrivs ner i ett protokoll.",
+   "Sedan debatterar riksdagen betänkandet i kammaren. I en debatt försöker ledamöter från olika partier visa att deras förslag är bäst. Efter debatten röstar riksdagen, och om det finns en reservation får kammaren välja mellan förslagen.",
+   "Två utskott har särskilt viktiga uppgifter. Finansutskottet arbetar med statsbudgeten och bestämmer hur mycket pengar varje område ska få. Konstitutionsutskottet arbetar med grundlagarna. Det gör också varje år en granskning av hur ministrarna har gjort sitt arbete.",
+   "Granskningen kan sluta med kritik mot en minister, men också med att allt var i ordning. Debatten om granskningen brukar få mycket plats i tidningarna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad handlar debatten om?",
+    "focus": "usage",
+    "promptSv": "Vad är ett betänkande?",
     "options": [
-     "Skatterna",
-     "Skolan",
-     "Vården",
-     "Nya regler för tåg och bussar"
+     "Ett möte med experter",
+     "En text där utskottet skriver vad det föreslår",
+     "En debatt i kammaren",
+     "En lag som redan gäller"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I dag ska kammaren debattera ett förslag om nya regler för tåg och bussar.",
-    "explanationJa": "{電車|でんしゃ}とバスの{新|あたら}しい{規則|きそく}についてです。"
+    "correctIndex": 1,
+    "explanationSv": "I betänkandet står vad utskottet har kommit fram till och vad det föreslår att riksdagen ska besluta.",
+    "explanationJa": "{報告書|ほうこくしょ}には、{委員会|いいんかい}の{結論|けつろん}と、{国会|こっかい}に{何|なに}を{決|き}めてほしいかが{書|か}かれています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur argumenterar den första ledamoten?",
+    "promptSv": "Vad kan de ledamöter göra som inte håller med de andra i utskottet?",
     "options": [
-     "Med fakta och siffror",
-     "Med skämt",
-     "Med höga röster",
-     "Med frågor till åhörarna"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… hon argumenterar med fakta och siffror.",
-    "explanationJa": "{事実|じじつ}と{数字|すうじ}を{使|つか}って{論|ろん}じます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör ledamoten från regeringspartiet?",
-    "options": [
-     "Han lämnar kammaren",
-     "Han begär ordet för en replik",
-     "Han leder mötet",
-     "Han skriver en interpellation"
+     "Hålla en utfrågning",
+     "Skriva en reservation",
+     "Skriva protokollet",
+     "Granska ministrarna"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han begär ordet för en replik …",
-    "explanationJa": "{反論|はんろん}のために{発言|はつげん}を{求|もと}めます。"
+    "explanationSv": "De som inte håller med kan skriva en reservation, där de förklarar vad de tycker i stället.",
+    "explanationJa": "{賛成|さんせい}しない{委員|いいん}は、{自分|じぶん}の{考|かんが}えを{説明|せつめい}する{少数意見|しょうすういけん}を{書|か}くことができます。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Kammaren debatterar betänkandet innan den röstar.",
+    "correct": true,
+    "explanationSv": "Efter debatten röstar riksdagen, och om det finns en reservation får kammaren välja mellan förslagen.",
+    "explanationJa": "{討論|とうろん}のあとで{国会|こっかい}は{投票|とうひょう}します。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ledamöterna röstar genom att räcka upp handen.",
-    "correct": false,
-    "explanationSv": "Ledamöterna röstar genom att trycka på knappar …",
-    "explanationJa": "ボタンを{押|お}して{投票|とうひょう}します。"
+    "promptSv": "Vilket utskott granskar hur ministrarna har gjort sitt arbete?",
+    "options": [
+     "Finansutskottet",
+     "Utskottet för trafik",
+     "Konstitutionsutskottet",
+     "Inget utskott"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det gör också varje år en granskning av hur ministrarna har gjort sitt arbete.",
+    "explanationJa": "{憲法委員会|けんぽういいんかい}は{毎年|まいとし}、{大臣|だいじん}たちが{仕事|しごと}をどう{行|おこな}ったかを{審査|しんさ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Emma tycker att partiledardebatter är roliga att titta på.",
-    "correct": true,
-    "explanationSv": "Eller en partiledardebatt, den är mest spännande!",
-    "explanationJa": "エマは{党首討論|とうしゅとうろん}がいちばんおもしろいと{言|い}っています。"
+    "statementSv": "En granskning slutar alltid med kritik.",
+    "correct": false,
+    "explanationSv": "Granskningen kan sluta med kritik mot en minister, men också med att allt var i ordning.",
+    "explanationJa": "{審査|しんさ}は{批判|ひはん}で{終|お}わることもありますが、{問題|もんだい}がなかったとわかることもあります。"
    }
   ],
   "factSources": [
    {
-    "text": "Ledamöterna talar från talarstolen i kammaren, och talmannen leder debatterna. Ledamöter kan begära replik på ett anförande, ställa interpellationer och frågor till statsråden och delta i frågestunder och partiledardebatter.",
-    "source": "Riksdagen (riksdagen.se); riksdagsordningen 6 och 8 kap.",
-    "checked": "2026-12-02",
+    "text": "Ledamöter som inte håller med utskottets förslag kan anmäla reservation i betänkandet.",
+    "source": "Riksdagsordningen 10 kap. (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Voteringar i kammaren sker elektroniskt med knapparna ja, nej och avstår, och resultatet visas på tavlor i kammaren. Kammarens debatter direktsänds på riksdagens webb-tv, och allmänheten kan följa dem från läktaren.",
-    "source": "Riksdagen (riksdagen.se)",
-    "checked": "2026-12-02",
+    "text": "Konstitutionsutskottet granskar statsrådens tjänsteutövning och lämnar minst en gång om året ett betänkande om granskningen.",
+    "source": "Regeringsformen 13 kap. 1 § (riksdagen.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Riksdagen har 15 utskott.",
+    "source": "Riksdagen: Riksdagens utskott (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om politiska debatter i riksdagen och på tv.",
+  "scenarioSv": "Ni pratar om debatter och om hur politiker granskas.",
   "discussionPoints": [
-   "Har du sett en politisk debatt? Vad tyckte du?",
-   "Vad är viktigt för att en debatt ska vara saklig?",
-   "Skulle du vilja sitta på läktaren i riksdagen som åhörare?",
-   "Hur skiljer sig debatterna i Japans parlament från debatterna i riksdagen?"
+   "Har du sett en debatt i ett parlament? Vad tyckte du?",
+   "Är det bra att ledamöter kan skriva en reservation? Varför?",
+   "Vem granskar ministrarna i Japan?",
+   "Vilken fråga skulle du vilja debattera med en politiker?"
   ]
  },
  "standard": 2

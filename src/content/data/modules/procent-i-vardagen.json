@@ -1,11 +1,11 @@
 {
  "id": "m.procent-i-vardagen",
- "contentVersion": 12,
- "updatedAt": "2026-12-03",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-13",
  "titleSv": "Procent i vardagen",
- "titleJa": "{日常|にちじょう}のパーセント",
- "descriptionSv": "Lär dig räkna med procent när du handlar, betalar skatt och sparar pengar, och lär dig säga hur stor del av en grupp något gäller, till exempel var tredje eller en majoritet.",
- "descriptionJa": "{買|か}い{物|もの}、{税金|ぜいきん}、{貯金|ちょきん}などでパーセントを{使|つか}って{計算|けいさん}できるようになります。また、「3{人|にん}に1{人|にん}」や「{過半数|かはんすう}」のように、グループのどのくらいの{割合|わりあい}にあてはまるかを{言|い}えるようになります。",
+ "titleJa": "{日常|にちじょう}の{中|なか}のパーセント",
+ "descriptionSv": "Lär dig vad procent betyder, skriva samma tal i procentform och känna igen procent i priser, i mat och när man betalar.",
+ "descriptionJa": "パーセントの{意味|いみ}を{学|まな}び、{同|おな}じ{数|かず}をパーセントで{書|か}き、{値段|ねだん}や{食品|しょくひん}、{支払|しはら}いの{中|なか}のパーセントに{気|き}づけるようになります。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -16,30 +16,30 @@
   "m.avrundning"
  ],
  "related": [],
- "recommendedOrder": 3116,
+ "recommendedOrder": 3100.103,
  "words": [
+  {
+   "senseId": "s.öresavrundning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jämna-pengar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värdesiffra.1",
+   "active": true
+  },
   {
    "senseId": "s.procent.1",
    "active": true
   },
   {
    "senseId": "s.procentform.1",
-   "active": false
-  },
-  {
-   "senseId": "s.andel.2",
    "active": true
   },
   {
    "senseId": "s.hundra-procent.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rabatt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.halva-priset.1",
    "active": true
   },
   {
@@ -51,146 +51,110 @@
    "active": true
   },
   {
-   "senseId": "s.dricks.1",
-   "active": true
-  },
-  {
-   "senseId": "s.varannan.1",
-   "active": true
-  },
-  {
    "senseId": "s.var-tredje.1",
    "active": true
   },
   {
-   "senseId": "s.majoritet.1",
+   "senseId": "s.frekvenstabell.1",
    "active": true
-  },
-  {
-   "senseId": "s.minoritet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ränta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skattesats.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sannolikhet.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Procent överallt",
+  "titleSv": "Procent i vardagen",
   "paragraphs": [
-   "Hiro har bott i Sverige i ett halvår. Överallt ser han procent. På en skylt i en affär står det 30 % rabatt. En procent är en hundradel, så 30 procent är 30 av 100. På en annan skylt står det halva priset, alltså 50 procent. I skolan lärde han sig att skriva 1/4 i procentform: 25 %.",
-   "Hiro köper mjölk. Vanlig mjölk har en fetthalt på 3 procent och lättmjölk på 0,5 procent. På kvittot ser han också momsen. På de flesta varor är momsen 25 procent, men på mat är den lägre.",
-   "Varannan fredag äter Hiro på restaurang med sina kollegor. – Hur mycket dricks ger man här? frågar han. – Det är frivilligt, men många ger ungefär tio procent, säger Lina.",
-   "På deras jobb tränar var tredje person på lunchen. – Då är andelen ungefär 33 procent, säger Hiro. – Ja, det är en minoritet, inte en majoritet, svarar Lina.",
-   "På kvällen tittar Hiro på sin bank. Räntan på sparkontot är 2 procent. Skattesatsen i hans kommun är ungefär 32 procent. Till sist kollar han vädret: sannolikheten för regn i morgon är 90 procent. – Då är jag hundra procent säker på att jag behöver ett paraply, skrattar han."
+   "En procent är en hundradel. Man skriver det med tecknet %. Om man har en helhet, är hela helheten hundra procent. Hälften är femtio procent, och en fjärdedel är 25 procent.",
+   "Samma tal kan skrivas på olika sätt. 1/4 är 0,25 i decimalform och 25 % i procentform. För att få procentform tar man talet i decimalform gånger hundra: 0,25 × 100 = 25.",
+   "Procent finns överallt i vardagen. På mjölk står det vilken fetthalt den har, till exempel 3 %. Det betyder att tre hundradelar av mjölken är fett. I priset på det man köper finns också moms, en skatt som går till staten. Och om var tredje person i en klass cyklar till skolan, är det ungefär 33 procent.",
+   "När man betalar kontant i Sverige blir det öresavrundning, eftersom det inte finns några mynt för öre. Om priset är 47,60 kronor, betalar man 48 kronor. Om man har jämna pengar, alltså precis 48 kronor, behöver man inte få några pengar tillbaka.",
+   "I naturvetenskap skriver man ofta svar med ett visst antal värdesiffror. Talet 3,1 har två värdesiffror, och 3,14 har tre. Och när man frågar många personer om något, till exempel hur de tar sig till skolan, kan man göra en frekvenstabell. Den visar hur många som har gett varje svar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
-    "promptSv": "Vad betyder 30 procent?",
+    "focus": "detail",
+    "promptSv": "Hur mycket är en fjärdedel i procent?",
     "options": [
-     "30 av 10",
-     "3 av 100",
-     "30 av 100",
-     "30 av 1000"
+     "25 %",
+     "4 %",
+     "40 %",
+     "75 %"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En procent är en hundradel, så 30 procent är 30 av 100.",
-    "explanationJa": "30パーセントは100のうち30です。"
+    "correctIndex": 0,
+    "explanationSv": "Hälften är femtio procent, och en fjärdedel är 25 procent.",
+    "explanationJa": "4{分|ぶん}の1は25パーセントです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur hög är fetthalten i lättmjölk enligt texten?",
+    "focus": "inference",
+    "promptSv": "Vad är 0,4 i procentform?",
     "options": [
-     "3 procent",
-     "1,5 procent",
-     "0,5 procent",
-     "5 procent"
+     "4 %",
+     "0,4 %",
+     "400 %",
+     "40 %"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Vanlig mjölk har en fetthalt på 3 procent och lättmjölk på 0,5 procent.",
-    "explanationJa": "{低脂肪乳|ていしぼうにゅう}の{脂肪分|しぼうぶん}は0.5パーセントです。"
+    "correctIndex": 3,
+    "explanationSv": "För att få procentform tar man talet i decimalform gånger hundra: 0,25 × 100 = 25.",
+    "explanationJa": "0,4 × 100 = 40なので、40パーセントです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Om mjölken har fetthalten 3 %, är tre hundradelar av den fett.",
+    "correct": true,
+    "explanationSv": "Det betyder att tre hundradelar av mjölken är fett.",
+    "explanationJa": "{脂肪分|しぼうぶん}3パーセントとは、{牛乳|ぎゅうにゅう}の100{分|ぶん}の3が{脂肪|しぼう}だという{意味|いみ}です。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur mycket dricks ger många enligt Lina?",
-    "options": [
-     "Ungefär 25 procent",
-     "Ungefär tio procent",
-     "Hälften av priset",
-     "Ingen dricks alls"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det är frivilligt, men många ger ungefär tio procent.",
-    "explanationJa": "{多|おお}くの{人|ひと}は{約|やく}10パーセントのチップを{渡|わた}します。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "De som tränar på lunchen är en majoritet.",
-    "correct": false,
-    "explanationSv": "Ja, det är en minoritet, inte en majoritet.",
-    "explanationJa": "3{人|にん}に1{人|にん}は{少数派|しょうすうは}です。"
+    "promptSv": "Man betalar kontant för något som kostar 31,20 kronor. Hur mycket betalar man?",
+    "options": [
+     "32 kronor",
+     "31,20 kronor",
+     "31 kronor",
+     "30 kronor"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "När man betalar kontant i Sverige blir det öresavrundning, eftersom det inte finns några mynt för öre.",
+    "explanationJa": "20エーレは50エーレより{少|すく}ないので{切|き}り{捨|す}てて、31クローナを{払|はら}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Hiro tror att det kommer att regna.",
-    "correct": true,
-    "explanationSv": "Sannolikheten för regn i morgon är 90 procent. – Då är jag hundra procent säker på att jag behöver ett paraply.",
-    "explanationJa": "{雨|あめ}の{確率|かくりつ}が90パーセントなので、{傘|かさ}が{必要|ひつよう}だと{思|おも}っています。"
+    "focus": "usage",
+    "promptSv": "Vilket uttryck passar? ”Ungefär 33 procent cyklar, alltså … person.”",
+    "options": [
+     "hundra procent",
+     "jämna pengar",
+     "var sin",
+     "var tredje"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Och om var tredje person i en klass cyklar till skolan, är det ungefär 33 procent.",
+    "explanationJa": "33パーセントはだいたい3{人|にん}に1{人|にん}なので、「var tredje」です。"
    }
   ],
   "factSources": [
    {
-    "text": "Momsen är 25 procent på de flesta varor och tjänster i Sverige; på livsmedel är den lägre.",
-    "source": "Skatteverket",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Standardmjölk har 3 procent fett och lättmjölk 0,5 procent.",
-    "source": "Arla Foods och andra svenska mejerier, produktinformation",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Dricks är frivilligt i Sverige; omkring tio procent på restaurang är en vanlig tumregel.",
-    "source": "Visit Sweden (visitsweden.com), information om dricks",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den genomsnittliga kommunala skattesatsen (kommun och region) i Sverige är omkring 32 procent.",
-    "source": "Statistiska centralbyrån (SCB), kommunalskatter 2026",
-    "checked": "2026-12-02",
+    "text": "I Sverige finns det inga mynt för öre, och när man betalar kontant avrundas priset till hela kronor.",
+    "source": "Sveriges riksbank (riksbank.se), ”Öresavrundning”",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om procent som ni ser i vardagen: rabatter, priser, ränta och väder.",
+  "scenarioSv": "Ni pratar om var man ser procent i vardagen, i affären, på banken och i nyheterna.",
   "discussionPoints": [
-   "Var ser du procent varje dag?",
-   "Ger man dricks i Japan? Hur mycket ger du i Sverige?",
-   "När skulle du köpa något på rea: vid 20 procent eller 50 procent rabatt?",
-   "Är du hundra procent säker på något i dag?"
+   "Var har du sett procent den senaste veckan?",
+   "Hur mycket är skatten på det man köper i Japan, och hur skriver man det på en prislapp?",
+   "Betalar du ofta kontant, eller med kort och mobil?",
+   "Kan du säga hundra procent säker om något du vet? Vad?"
   ]
  },
  "standard": 2

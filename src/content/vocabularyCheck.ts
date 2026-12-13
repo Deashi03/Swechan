@@ -97,7 +97,11 @@ export class VocabularyChecker {
   unknownWords(text: string, extra: KnownSet): string[] {
     const words = tokenize(text).filter((t) => t.isWord).map((t) => t.text);
     const out: string[] = [];
-    for (let i = 0; i < words.length; i++) {
+    outer: for (let i = 0; i < words.length; i++) {
+      // Long idioms ("sitta med skägget i brevlådan"): a known form of 4–7 words covers all its tokens.
+      for (let n = Math.min(7, words.length - i); n >= 4; n--) {
+        if (extra.has(words.slice(i, i + n).join(' ').toLowerCase())) { i += n - 1; continue outer; }
+      }
       const triple = i + 2 < words.length ? `${words[i]} ${words[i + 1]} ${words[i + 2]}`.toLowerCase() : '';
       if (triple && extra.has(triple)) { i += 2; continue; } // "pytt i panna", "tack för maten"
       const pair = i + 1 < words.length ? `${words[i]} ${words[i + 1]}`.toLowerCase() : '';
@@ -173,7 +177,14 @@ export function forEachModuleText(repo: ContentRepository, m: Module, base: Know
   }
 }
 
-export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): VocabIssue[] {
+/**
+ * What the learner knows before a module when following the recommended path (two systems, etapp 6):
+ * the new rule of the vocabulary check is "core + the module's own words + everything earlier on the path",
+ * in addition to the prerequisites. Built by `pathKnowledge` in tools/trackOrder.ts.
+ */
+export type PathKnowledge = { before(moduleId: string): KnownSet | undefined };
+
+export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary, path?: PathKnowledge): VocabIssue[] {
   const checker = new VocabularyChecker(core);
   const issues: VocabIssue[] = [];
   const check = (where: string, text: string | undefined, known: KnownSet) => {
@@ -187,7 +198,9 @@ export function checkVocabulary(repo: ContentRepository, core: CoreVocabulary): 
   for (const meta of repo.modules) {
     const m: Module | undefined = repo.getLoadedModuleBody(meta.id);
     if (!m) { issues.push({ where: meta.id, unknown: [], text: 'Lektionskroppen är inte laddad (använd toolingRepository())' }); continue; }
-    const base = formsOfSenses(repo, prerequisiteClosure(repo, m).flatMap((p) => p.words.map((w) => w.senseId)));
+    const prereq = formsOfSenses(repo, prerequisiteClosure(repo, m).flatMap((p) => p.words.map((w) => w.senseId)));
+    const onPath = path?.before(m.id);
+    const base = onPath ? layered(prereq, onPath) : prereq;
     for (const w of m.words) if (repo.getSense(w.senseId) && !moduleOfSense.has(w.senseId)) moduleOfSense.set(w.senseId, meta);
     forEachModuleText(repo, m, base, check);
   }

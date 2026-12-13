@@ -1,29 +1,49 @@
 {
  "id": "m.heliga-texter",
- "contentVersion": 9,
- "updatedAt": "2026-12-12",
- "titleSv": "Heliga texter",
- "titleJa": "{聖典|せいてん}",
- "descriptionSv": "Lär dig hur heliga texter har kommit till, hur de är uppbyggda och varför människor kan tolka samma text på olika sätt.",
- "descriptionJa": "{聖典|せいてん}がどのように{生|う}まれたか、どのような{構成|こうせい}になっているか、そしてなぜ{同|おな}じ{文章|ぶんしょう}が{人|ひと}によって{違|ちが}って{解釈|かいしゃく}されるのかを{学|まな}びます。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Tro, tvivel och heliga skrifter",
+ "titleJa": "{信仰|しんこう}・{疑|うたが}い・{聖典|せいてん}",
+ "descriptionSv": "Lär dig tala om hur människor tror och tvivlar, vad religioner lär om döden och hur heliga skrifter enligt de troende har kommit till och förts vidare.",
+ "descriptionJa": "{人々|ひとびと}がどのように{信|しん}じ、また{疑|うたが}うか、{宗教|しゅうきょう}が{死|し}について{何|なに}を{教|おし}えるか、そして{信者|しんじゃ}によれば{聖典|せいてん}がどのように{生|う}まれ、{受|う}け{継|つ}がれてきたかについて{話|はな}せるようになります。",
  "categoryId": "R04-A03-T01",
  "tags": [
-  "historia",
-  "religion"
+  "religion",
+  "heliga texter"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.tro-och-overtygelse"
  ],
  "related": [],
- "recommendedOrder": 2102,
+ "recommendedOrder": 2100.15,
  "words": [
   {
-   "senseId": "s.helig-skrift.1",
+   "senseId": "s.liv-efter-döden.1",
    "active": true
   },
   {
-   "senseId": "s.helig.1",
+   "senseId": "s.övertygelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bekänna-sig-till.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konvertera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.from.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvivel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.helig-skrift.1",
    "active": true
   },
   {
@@ -31,160 +51,110 @@
    "active": true
   },
   {
-   "senseId": "s.budskap.1",
-   "active": true
-  },
-  {
    "senseId": "s.uppenbarelse.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.muntlig-tradition.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skriva-ner.1",
    "active": true
-  },
-  {
-   "senseId": "s.kapitel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vers.1",
-   "active": true
-  },
-  {
-   "senseId": "s.översättning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.urtext.1",
-   "active": false
-  },
-  {
-   "senseId": "s.legend.1",
-   "active": true
-  },
-  {
-   "senseId": "s.liknelse.2",
-   "active": true
-  },
-  {
-   "senseId": "s.tolka.2",
-   "active": true
-  },
-  {
-   "senseId": "s.tolkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bokstavligt.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Texter som är heliga",
+  "titleSv": "Tro, tvivel och heliga skrifter",
   "paragraphs": [
-   "Nästan alla stora religioner har heliga skrifter. Judendomen har Tora och kristendomen har Bibeln. Också islam och många andra religioner har texter som är heliga för de troende.",
-   "Många troende menar att de heliga texterna bygger på uppenbarelser. Enligt traditionen fick profeter ett budskap från Gud, och sedan berättade de det för andra människor.",
-   "Ofta levde berättelserna först länge i en muntlig tradition. Människor lärde sig texterna utantill och berättade dem för sina barn. Först senare började man skriva ner dem.",
-   "En helig skrift har ofta kapitel och verser, så att det är lätt att hitta en viss mening. Texterna innehåller till exempel regler, sånger, legender och liknelser.",
-   "De flesta läser de heliga texterna i en översättning, och forskare jämför ofta översättningen med urtexten. Människor tolkar också texterna på olika sätt. En del läser allt bokstavligt, medan andra ser mycket som bilder. Därför kan samma text få olika tolkningar."
+   "Människor som bekänner sig till en religion har ofta en stark övertygelse. De är säkra på att det religionen lär är sant. En from människa ber ofta och försöker leva som religionen lär. Men många troende har också tvivel ibland. De undrar om det de tror på verkligen är sant.",
+   "En viktig fråga i många religioner är vad som händer när vi dör. En del religioner lär att det finns ett liv efter döden, till exempel i en himmel. Andra lär att man föds på nytt som en ny människa eller som ett djur.",
+   "Nästan alla stora religioner har heliga skrifter. Judendomen har Tora, och kristendomen har Bibeln. Många troende menar att deras heliga skrifter bygger på uppenbarelser, alltså att en gudom har visat något för människorna. Enligt traditionen fick en profet ett meddelande från gudomen och berättade det för andra.",
+   "Många texter fanns länge i en muntlig tradition innan någon skrev ner dem. Människor lärde sig berättelserna utantill och berättade dem för sina barn. Först senare skrevs de ner på papper.",
+   "Ibland konverterar en människa, alltså byter religion. Det kan hända när man gifter sig eller när man har läst och tänkt länge. I Sverige har alla rätt att byta religion eller att inte ha någon religion alls."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken helig skrift har kristendomen enligt texten?",
+    "promptSv": "Vad gör en from människa, enligt texten?",
     "options": [
-     "Tora",
-     "En legend",
-     "Bibeln",
-     "En urtext"
+     "Byter religion",
+     "Skriver heliga skrifter",
+     "Tror inte på något",
+     "Ber ofta och försöker leva som religionen lär"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… kristendomen har Bibeln.",
-    "explanationJa": "キリスト{教|きょう}の{聖典|せいてん}は{聖書|せいしょ}です。"
+    "correctIndex": 3,
+    "explanationSv": "En from människa ber ofta och försöker leva som religionen lär.",
+    "explanationJa": "{信心深|しんじんぶか}い{人|ひと}はよく{祈|いの}り、{宗教|しゅうきょう}の{教|おし}えのとおりに{生|い}きようとします。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur levde berättelserna innan man skrev ner dem?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Han … till islam när han var trettio år.”",
     "options": [
-     "I en svensk översättning",
-     "I kapitel och verser",
-     "I en muntlig tradition",
-     "I en urtext"
+     "flyttade",
+     "tvivlade",
+     "berättade",
+     "konverterade"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Ofta levde berättelserna först länge i en muntlig tradition.",
-    "explanationJa": "{書|か}き{留|と}められる{前|まえ}は、{口|くち}{伝|づた}えで{受|う}け{継|つ}がれていました。"
+    "correctIndex": 3,
+    "explanationSv": "Ibland konverterar en människa, alltså byter religion.",
+    "explanationJa": "{宗教|しゅうきょう}を{変|か}えることは「konvertera（{改宗|かいしゅう}する）」です。「konvertera till islam」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har en helig skrift ofta kapitel och verser?",
-    "options": [
-     "För att det ska vara lätt att hitta en viss mening",
-     "För att texten ska bli kortare",
-     "För att man ska kunna sjunga den",
-     "För att den ska bli lättare att översätta"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… så att det är lätt att hitta en viss mening.",
-    "explanationJa": "{特定|とくてい}の{文|ぶん}を{見|み}つけやすくするためです。"
+    "focus": "detail",
+    "statementSv": "Alla religioner lär att man kommer till en himmel efter döden.",
+    "correct": false,
+    "explanationSv": "Andra lär att man föds på nytt som en ny människa eller som ett djur.",
+    "explanationJa": "{人間|にんげん}や{動物|どうぶつ}として{生|う}まれ{変|か}わると{教|おし}える{宗教|しゅうきょう}もあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Den som läser en text bokstavligt ser den mest som bilder.",
-    "correct": false,
-    "explanationSv": "En del läser allt bokstavligt, medan andra ser mycket som bilder.",
-    "explanationJa": "{文字通|もじどお}りに{読|よ}む{人|ひと}は、たとえとしてではなく{書|か}いてあるとおりに{読|よ}みます。"
+    "focus": "inference",
+    "statementSv": "Även troende människor kan ibland vara osäkra på sin tro.",
+    "correct": true,
+    "explanationSv": "Men många troende har också tvivel ibland.",
+    "explanationJa": "{信者|しんじゃ}であっても、ときには{疑|うたが}いを{持|も}つことがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Samma heliga text kan förstås på olika sätt.",
-    "correct": true,
-    "explanationSv": "Därför kan samma text få olika tolkningar.",
-    "explanationJa": "{同|おな}じ{文章|ぶんしょう}でも、さまざまな{解釈|かいしゃく}が{生|う}まれます。"
+    "promptSv": "Hur fördes många texter vidare innan någon skrev ner dem?",
+    "options": [
+     "Människor berättade dem för sina barn",
+     "Profeterna skrev dem på datorn",
+     "De fanns bara i en bok",
+     "De glömdes bort"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Människor lärde sig berättelserna utantill och berättade dem för sina barn.",
+    "explanationJa": "{人々|ひとびと}は{物語|ものがたり}を{暗記|あんき}し、{子|こ}どもたちに{語|かた}り{伝|つた}えました。"
    }
   ],
   "factSources": [
    {
-    "text": "Tora och Bibeln är judendomens och kristendomens heliga skrifter.",
-    "source": "Nationalencyklopedin, helig skrift",
-    "checked": "2026-12-03",
+    "text": "Tora är judendomens heliga skrift; Bibeln är kristendomens.",
+    "source": "Nationalencyklopedin, ”Tora”, ”Bibeln”",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    },
    {
-    "text": "Många heliga texter fördes länge vidare muntligt innan de skrevs ner.",
-    "source": "Nationalencyklopedin, muntlig tradition",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bibeln och Koranen är indelade i kapitel (suror) och verser.",
-    "source": "Nationalencyklopedin, Bibeln och Koranen",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "text": "I Sverige är religionsfriheten skyddad i grundlagen (regeringsformen).",
+    "source": "Regeringsformen 2 kap. 1 §",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om heliga texter och om hur man kan läsa dem.",
+  "scenarioSv": "Ni pratar om tro, tvivel och religiösa texter i Sverige och i Japan.",
   "discussionPoints": [
-   "Vilka heliga skrifter har du hört talas om?",
-   "Varför tror du att människor förr lärde sig långa texter utantill?",
-   "Vad kan bli fel när man översätter en mycket gammal text?",
-   "Känner du till någon legend eller liknelse från ditt hemland?"
+   "Vilka religiösa texter eller berättelser känner du till från Japan?",
+   "Tror du att det är vanligt att troende har tvivel? Varför?",
+   "Vilka berättelser har du hört i en muntlig tradition, till exempel från din familj?",
+   "Varför tror du att en del människor konverterar?"
   ]
  },
  "standard": 2

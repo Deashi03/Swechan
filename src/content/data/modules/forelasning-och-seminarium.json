@@ -1,11 +1,11 @@
 {
  "id": "m.forelasning-och-seminarium",
- "contentVersion": 5,
- "updatedAt": "2026-12-12",
- "titleSv": "Föreläsning och seminarium",
- "titleJa": "{講義|こうぎ}とゼミ",
- "descriptionSv": "Du lär dig hur undervisningen på ett svenskt universitet går till, med stora föreläsningar och små seminarier, och vad som förväntas av dig: att läsa före, delta i diskussionen och redovisa ditt arbete.",
- "descriptionJa": "スウェーデンの{大学|だいがく}での{授業|じゅぎょう}の{進|すす}め{方|かた}を、{大|おお}きな{講義|こうぎ}と{少人数|しょうにんずう}のゼミについて{学|まな}びます。{事前|じぜん}に{読|よ}むこと、{議論|ぎろん}に{参加|さんか}すること、{自分|じぶん}の{成果|せいか}を{発表|はっぴょう}することなど、{学生|がくせい}に{何|なに}が{期待|きたい}されているかがわかるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Föreläsningar och distanskurser",
+ "titleJa": "{講義|こうぎ}と{通信講座|つうしんこうざ}",
+ "descriptionSv": "Lär dig hur undervisningen på ett universitet kan gå till, i en föreläsningssal eller på nätet, och hur studenterna säger vad de tycker om en kurs.",
+ "descriptionJa": "{大学|だいがく}の{授業|じゅぎょう}が、{講義室|こうぎしつ}やインターネットでどのように{行|おこな}われるか、そして{学生|がくせい}が{科目|かもく}についての{意見|いけん}をどう{伝|つた}えるかを{学|まな}びます。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
@@ -13,13 +13,25 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.kurser-och-program"
+  "m.poang-och-studietakt"
  ],
  "related": [],
- "recommendedOrder": 1613,
+ "recommendedOrder": 1600.025,
  "words": [
   {
-   "senseId": "s.föreläsning.1",
+   "senseId": "s.distanskurs.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kursträff.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sommarkurs.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kursutvärdering.1",
    "active": true
   },
   {
@@ -36,139 +48,99 @@
   },
   {
    "senseId": "s.gästföreläsare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bildspel.1",
    "active": true
   },
   {
-   "senseId": "s.inspelad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.seminarium.1",
-   "active": true
-  },
-  {
-   "senseId": "s.seminariegrupp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läsanvisning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förbereda-sig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ventilera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.redovisa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.redovisning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lärarledd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.laboration.1",
+   "senseId": "s.hänvisning.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En vecka med föreläsningar och seminarier",
+  "titleSv": "Olika sätt att lära sig",
   "paragraphs": [
-   "Kenji kommer från Osaka och läser ett år i Göteborg. På måndagen har han sin första föreläsning. Föreläsningssalen är stor, och det sitter över hundra studenter där. Föreläsaren är en professor som föreläser om svensk politik med hjälp av ett bildspel.",
-   "Kenji blir förvånad. Studenterna ställer frågor mitt i föreläsningen, och några säger till och med att de inte håller med. I Japan lyssnar man oftast tyst. Föreläsningen är också inspelad, så han kan titta på den igen hemma.",
-   "På onsdagen har han seminarium. Han är med i en seminariegrupp med tolv studenter. Läraren har skickat en läsanvisning, och alla ska förbereda sig genom att läsa en artikel. Kenji har läst artikeln två gånger, men han är nervös för att delta i diskussionen.",
-   "På seminariet ventilerar de artikeln. Sedan ska varje grupp redovisa vad de har kommit fram till. Kenji håller sin redovisning på svenska. Han pratar långsamt, men läraren säger att den var mycket bra.",
-   "På fredagen har Kenji ingen lärarledd undervisning, så han läser i biblioteket. Hans vän Simon läser kemi och har en laboration hela dagen. Nästa vecka kommer en gästföreläsare från Japan, och Kenji har lovat att visa henne campus."
+   "På universitetet lär man ofta ut genom att en lärare talar inför många studenter. En föreläsare står framför studenterna och talar om ett ämne. Det sker ofta i en stor föreläsningssal med plats för mer än hundra studenter. Många föreläsare visar ett bildspel med text och bilder medan de talar.",
+   "Ibland kommer en gästföreläsare. Det är en person som inte arbetar på universitetet, till exempel en läkare eller en polis. Gästföreläsaren föreläser om något som hon kan mycket om från sitt arbete. Det ger studenterna en bild av hur ämnet används utanför universitetet.",
+   "En bra föreläsare säger var uppgifterna kommer ifrån. Också i en text på universitetet ska man skriva en hänvisning efter det som man har tagit från en bok eller en artikel. Då kan läsaren själv kontrollera uppgiften.",
+   "Alla kan inte komma till campus varje vecka. Då kan man läsa en distanskurs på nätet. Många distanskurser har ändå några kursträffar, när studenterna reser till universitetet och träffar läraren och varandra. På sommaren, när det inte är termin, kan man också läsa en sommarkurs.",
+   "När en kurs är slut fyller studenterna i en kursutvärdering. Där skriver de vad de tyckte om kursen, till exempel om föreläsarna eller kurslitteraturen. Läraren läser svaren och försöker göra kursen bättre till nästa gång."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använder professorn när han föreläser?",
+    "promptSv": "Vad är en gästföreläsare?",
     "options": [
-     "En inspelad film",
-     "Ett bildspel",
-     "En läsanvisning",
-     "En seminariegrupp"
+     "En person som inte arbetar på universitetet",
+     "En student som visar ett bildspel",
+     "En lärare på en distanskurs",
+     "En person som läser kursutvärderingar"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det är en person som inte arbetar på universitetet, till exempel en läkare eller en polis.",
+    "explanationJa": "ゲスト{講師|こうし}は、その{大学|だいがく}で{働|はたら}いていない{人|ひと}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Studenter på en distanskurs träffas aldrig.",
+    "correct": false,
+    "explanationSv": "Många distanskurser har ändå några kursträffar, när studenterna reser till universitetet och träffar läraren och varandra.",
+    "explanationJa": "{多|おお}くの{通信講座|つうしんこうざ}には、{大学|だいがく}で{会|あ}うスクーリングがあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Kursutvärderingen kan göra kursen bättre för nästa grupp studenter.",
+    "correct": true,
+    "explanationSv": "Läraren läser svaren och försöker göra kursen bättre till nästa gång.",
+    "explanationJa": "{先生|せんせい}は{答|こた}えを{読|よ}んで{授業|じゅぎょう}をよくしようとするので、{次|つぎ}の{学生|がくせい}のためになります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Efter citatet står en … till boken.”",
+    "options": [
+     "hänvisning",
+     "kursträff",
+     "sommarkurs",
+     "föreläsningssal"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Också i en text på universitetet ska man skriva en hänvisning efter det som man har tagit från en bok eller en artikel.",
+    "explanationJa": "{本|ほん}から{取|と}った{部分|ぶぶん}のあとには、{出典|しゅってん}の{表示|ひょうじ}（hänvisning）を{書|か}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad gör en föreläsare?",
+    "options": [
+     "Skriver hänvisningar åt studenterna",
+     "Talar om ett ämne inför studenterna",
+     "Läser alla kurser på sommaren",
+     "Reser till varje kursträff"
     ],
     "correctIndex": 1,
-    "explanationSv": "… som föreläser om svensk politik med hjälp av ett bildspel.",
-    "explanationJa": "スライドショーを{使|つか}って{講義|こうぎ}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir Kenji förvånad på föreläsningen?",
-    "options": [
-     "Det sitter bara tolv studenter där",
-     "Föreläsaren talar japanska",
-     "Studenterna ställer frågor och säger emot",
-     "Föreläsningen är inställd"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Studenterna ställer frågor mitt i föreläsningen, och några säger till och med att de inte håller med.",
-    "explanationJa": "{学生|がくせい}が{講義|こうぎ}の{途中|とちゅう}で{質問|しつもん}したり、{反対|はんたい}{意見|いけん}を{言|い}ったりするからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Hur ska studenterna förbereda sig för seminariet?",
-    "options": [
-     "Genom att göra en laboration",
-     "Genom att titta på ett bildspel",
-     "Genom att läsa en artikel",
-     "Genom att skriva en kursutvärdering"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… alla ska förbereda sig genom att läsa en artikel.",
-    "explanationJa": "{論文|ろんぶん}を{読|よ}んで{準備|じゅんび}します。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji håller sin redovisning på engelska.",
-    "correct": false,
-    "explanationSv": "Kenji håller sin redovisning på svenska.",
-    "explanationJa": "スウェーデン{語|ご}で{発表|はっぴょう}します。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Kenji har ingen föreläsning på fredagen.",
-    "correct": true,
-    "explanationSv": "På fredagen har Kenji ingen lärarledd undervisning …",
-    "explanationJa": "{金曜日|きんようび}には{教員|きょういん}による{授業|じゅぎょう}がありません。"
+    "explanationSv": "En föreläsare står framför studenterna och talar om ett ämne.",
+    "explanationJa": "{講師|こうし}は{学生|がくせい}の{前|まえ}に{立|た}って、あるテーマについて{話|はな}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför föreläsningar och seminarier i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om föreläsningar och om att studera på distans.",
   "discussionPoints": [
-   "Vad tycker du om att ställa frågor mitt i en föreläsning?",
-   "Hur förbereder du dig för ett seminarium?",
-   "Är det svårt att delta i en diskussion på svenska? Varför?",
-   "Vill du hellre titta på inspelade föreläsningar eller gå till föreläsningssalen?"
+   "Lär du dig bäst på en föreläsning, på nätet eller ensam med en bok?",
+   "Har du läst en distanskurs eller en sommarkurs? Hur var det?",
+   "Vad gör en föreläsning bra eller dålig?",
+   "Vad skulle du skriva i en kursutvärdering?"
   ]
  },
  "standard": 2

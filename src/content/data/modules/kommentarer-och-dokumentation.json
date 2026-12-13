@@ -1,34 +1,34 @@
 {
  "id": "m.kommentarer-och-dokumentation",
- "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-13",
  "titleSv": "Kommentarer och dokumentation",
  "titleJa": "コメントとドキュメント",
- "descriptionSv": "Hur man pratar om att förklara kod för andra människor: varför kommentarer och dokumentation behövs, vad som gör kod läsbar och hur man tar över, granskar och sköter någon annans program.",
- "descriptionJa": "コードをほかの{人|ひと}に{説明|せつめい}することについて{話|はな}す{方法|ほうほう}を{学|まな}びます。なぜコメントやドキュメントが{必要|ひつよう}なのか、{何|なに}がコードを{読|よ}みやすくするのか、そしてほかの{人|ひと}のプログラムをどう{引|ひ}き{継|つ}ぎ、{確認|かくにん}し、{維持|いじ}するのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur man gör kod lätt att förstå för andra, vad dokumentation är till för och varför en tydlig arbetsfördelning hjälper en grupp.",
+ "descriptionJa": "ほかの{人|ひと}にとってわかりやすいコードの{書|か}き{方|かた}、ドキュメントの{役割|やくわり}、そしてはっきりした{仕事|しごと}の{分担|ぶんたん}がグループの{助|たす}けになる{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
   "teknik",
   "arbete"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.fel-och-undantag"
+  "m.fel-undantag-och-felsokning"
  ],
  "related": [],
- "recommendedOrder": 3817,
+ "recommendedOrder": 3810.11,
  "words": [
+  {
+   "senseId": "s.åtgärda.1",
+   "active": true
+  },
   {
    "senseId": "s.kommentar.3",
    "active": true
   },
   {
    "senseId": "s.förklara.1",
-   "active": true
-  },
-  {
-   "senseId": "s.beskriva.1",
    "active": true
   },
   {
@@ -45,10 +45,6 @@
   },
   {
    "senseId": "s.bruksanvisning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nybörjare.1",
    "active": true
   },
   {
@@ -56,116 +52,95 @@
    "active": true
   },
   {
-   "senseId": "s.överskådlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.struktur.1",
-   "active": false
-  },
-  {
    "senseId": "s.ta-över.1",
    "active": true
   },
   {
-   "senseId": "s.underhålla.2",
-   "active": true
-  },
-  {
-   "senseId": "s.uppdatera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.granska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kodgranskning.1",
+   "senseId": "s.arbetsfördelning.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Koden som ingen förstod",
+  "titleSv": "Kod som andra kan förstå",
   "paragraphs": [
-   "Efter kursen får Kenji ett jobb som programmerare på ett litet företag i Malmö. Hans första uppgift är att ta över en app som kollegan Lisa har skrivit. Lisa ska snart sluta.",
-   "Kenji öppnar koden och blir förvånad. Det finns inga kommentarer, och variablerna heter bara a, b och x. Koden är inte alls läsbar. – Jag är ju nybörjare, och jag förstår ingenting, tänker han.",
-   "Lisa förklarar hur appen fungerar. – Jag borde ha dokumenterat bättre, säger hon. Tillsammans skriver de dokumentation: en text som beskriver vad varje del gör, och instruktioner för hur man startar appen. De ger också variablerna tydliga namn.",
-   "Sedan gör de koden mer överskådlig. De delar upp den i funktioner och ger den en tydlig struktur. Kenji skriver en kort kommentar ovanför varje funktion. – Nu blir appen mycket lättare att underhålla, säger Lisa.",
-   "Innan Kenji får uppdatera appen, gör hans chef Daniel en kodgranskning. Daniel granskar varje ändring och skriver några frågor. – Bra jobbat, säger han till sist. Bra dokumentation är som en bruksanvisning för nästa programmerare."
+   "Kod skrivs för datorn, men den läses också av människor. Om koden ska vara lätt att förstå behöver den vara läsbar: den har tydliga namn och en enkel ordning. En annan hjälp är kommentarer. En kommentar är en kort text i koden som förklarar vad koden gör eller varför den ser ut som den gör. Datorn bryr sig inte om kommentarerna.",
+   "Ofta behövs också dokumentation. Det är texter som förklarar hur en app fungerar och hur man använder den. Dokumentationen ligger oftast utanför koden. En del är skriven för andra programmerare, en annan del för dem som använder appen. Den senare delen liknar en bruksanvisning: den ger instruktioner, steg för steg, om hur man gör.",
+   "Varför ska man dokumentera sin kod? En dag kommer någon annan att ta över arbetet. Kanske byter programmeraren jobb, eller så blir gruppen större. Utan dokumentation kan det ta veckor att förstå hur allt hänger ihop.",
+   "I en grupp behöver man också en tydlig arbetsfördelning. Alla ska veta vem som gör vad. Om någon hittar en bugg ska det vara klart vem som ska åtgärda den. Annars kan samma fel bli kvar länge, eftersom alla tror att någon annan tar hand om det."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är Kenjis första uppgift på jobbet?",
+    "promptSv": "Vem är en kommentar i koden skriven för?",
     "options": [
-     "Att skriva en helt ny app",
-     "Att gå en kurs till",
-     "Att ta över Lisas app",
-     "Att anställa en programmerare"
+     "För datorn",
+     "För webbhotellet",
+     "För routern",
+     "För människor som läser koden"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hans första uppgift är att ta över en app som kollegan Lisa har skrivit.",
-    "explanationJa": "{最初|さいしょ}の{仕事|しごと}は、{同僚|どうりょう}のリサが{書|か}いたアプリを{引|ひ}き{継|つ}ぐことです。"
+    "correctIndex": 3,
+    "explanationSv": "Datorn bryr sig inte om kommentarerna.",
+    "explanationJa": "コンピューターはコメントを{無視|むし}します。コメントはコードを{読|よ}む{人|ひと}のためのものです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är koden svår att förstå?",
-    "options": [
-     "Den är skriven på japanska",
-     "Datorn är för gammal",
-     "Den har inga kommentarer, och variablerna har dåliga namn",
-     "Lisa har tagit bort koden"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det finns inga kommentarer, och variablerna heter bara a, b och x.",
-    "explanationJa": "コメントがなく、{変数|へんすう}の{名前|なまえ}がa、b、xだけだからです。"
+    "focus": "detail",
+    "statementSv": "Dokumentationen ligger oftast inne i själva koden.",
+    "correct": false,
+    "explanationSv": "Dokumentationen ligger oftast utanför koden.",
+    "explanationJa": "ドキュメントはたいていコードの{外|そと}にあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem gör kodgranskningen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Koden har tydliga namn och en enkel ordning. Den är …”",
     "options": [
-     "Lisa",
-     "Daniel",
-     "Kenji",
-     "Sara"
+     "oväntad",
+     "ogiltig",
+     "tom",
+     "läsbar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Innan Kenji får uppdatera appen, gör hans chef Daniel en kodgranskning.",
-    "explanationJa": "{上司|じょうし}のダニエルです。"
+    "correctIndex": 3,
+    "explanationSv": "Om koden ska vara lätt att förstå behöver den vara läsbar: den har tydliga namn och en enkel ordning.",
+    "explanationJa": "わかりやすい{名前|なまえ}とシンプルな{順序|じゅんじょ}のコードは「läsbar（{読|よ}みやすい）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lisa tycker att hon har dokumenterat koden bra.",
-    "correct": false,
-    "explanationSv": "– Jag borde ha dokumenterat bättre, säger hon.",
-    "explanationJa": "リサは、もっとよく{記録|きろく}しておくべきだったと{言|い}っています。"
+    "focus": "inference",
+    "statementSv": "Bra dokumentation gör det lättare för en ny person att börja arbeta med koden.",
+    "correct": true,
+    "explanationSv": "Utan dokumentation kan det ta veckor att förstå hur allt hänger ihop.",
+    "explanationJa": "ドキュメントがないと{全体|ぜんたい}を{理解|りかい}するのに{何週間|なんしゅうかん}もかかることがあるので、よいドキュメントは{新|あたら}しい{人|ひと}の{助|たす}けになります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Efter ändringarna blir det lättare för nästa programmerare att förstå appen.",
-    "correct": true,
-    "explanationSv": "Bra dokumentation är som en bruksanvisning för nästa programmerare.",
-    "explanationJa": "よいドキュメントは、{次|つぎ}のプログラマーにとって{説明書|せつめいしょ}のようなものです。"
+    "promptSv": "Vad kan hända om arbetsfördelningen i gruppen är otydlig?",
+    "options": [
+     "Ett fel kan bli kvar länge",
+     "Koden blir mer läsbar",
+     "Datorn läser kommentarerna",
+     "Alla får mindre att göra"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Annars kan samma fel bli kvar länge, eftersom alla tror att någon annan tar hand om det.",
+    "explanationJa": "{誰|だれ}もがほかの{人|ひと}が{対処|たいしょ}すると{思|おも}うので、{同|おな}じエラーが{長|なが}く{残|のこ}ることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om instruktioner och dokumentation och om att ta över någon annans arbete.",
+  "scenarioSv": "Ni pratar om instruktioner, bruksanvisningar och hur man lämnar över ett arbete till någon annan.",
   "discussionPoints": [
-   "Läser du bruksanvisningen innan du börjar använda något nytt?",
-   "Har du någon gång tagit över en uppgift från en kollega? Hur gick det?",
-   "Vad gör en text läsbar och överskådlig, tycker du?",
-   "Varför tror du att många programmerare inte skriver kommentarer?"
+   "Läser du bruksanvisningen innan du börjar använda något nytt? Varför eller varför inte?",
+   "Har du tagit över ett arbete efter någon annan? Vad hade du behövt veta?",
+   "Hur fungerar arbetsfördelningen hemma hos dig eller i en grupp som du är med i?",
+   "Vad gör en instruktion lätt eller svår att följa?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.majoritet-och-minoritet",
- "contentVersion": 8,
- "updatedAt": "2026-12-12",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
  "titleSv": "Majoritet och minoritet",
  "titleJa": "{多数派|たすうは}と{少数派|しょうすうは}",
- "descriptionSv": "Lär dig hur beslut fattas genom omröstning och varför en demokrati också måste skydda minoriteter.",
- "descriptionJa": "{投票|とうひょう}でどのように{物事|ものごと}が{決|き}まるのか、そして{民主主義|みんしゅしゅぎ}がなぜ{少数派|しょうすうは}も{守|まも}らなければならないのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur en grupp fattar beslut genom att rösta, och varför majoriteten i en demokrati också måste skydda minoriteten.",
+ "descriptionJa": "グループが{投票|とうひょう}でどのように{決定|けってい}するか、そして{民主主義|みんしゅしゅぎ}ではなぜ{多数派|たすうは}が{少数派|しょうすうは}を{守|まも}らなければならないかを{学|まな}びます。",
  "categoryId": "R03-A01-T01",
  "tags": [
   "politik",
@@ -13,11 +13,19 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.medborgare-och-rostratt"
+  "m.att-vara-valjare-i-sverige"
  ],
  "related": [],
- "recommendedOrder": 1303,
+ "recommendedOrder": 1300.037,
  "words": [
+  {
+   "senseId": "s.inflytande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.engagera-sig.1",
+   "active": true
+  },
   {
    "senseId": "s.omröstning.1",
    "active": true
@@ -36,7 +44,7 @@
   },
   {
    "senseId": "s.enkel-majoritet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.rösta-ned.1",
@@ -44,53 +52,21 @@
   },
   {
    "senseId": "s.lägga-ned-sin-röst.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.enhällig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kompromiss.1",
    "active": true
-  },
-  {
-   "senseId": "s.respektera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hänsyn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.diskriminera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skydda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nationell-minoritet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minoritetsspråk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.urfolk.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Vart ska klassen åka?",
   "paragraphs": [
    "Klass 9B ska bestämma vart de ska åka på klassresa. Läraren håller en omröstning. 17 elever vill åka till Göteborg, och åtta vill åka till Kiruna. Två elever lägger ned sin röst. Göteborg vinner med enkel majoritet.",
-   "Men en minoritet i klassen är ledsen. Maja kan kanske inte följa med om resan blir för dyr. Klassen pratar igen och hittar en kompromiss: resan blir en dag kortare och billigare. När de röstar en gång till är beslutet enhälligt.",
-   "Läraren förklarar att det är likadant i samhället. I en demokrati bestämmer majoriteten, men den måste respektera minoriteten och visa hänsyn. Majoriteten får inte rösta ned minoritetens rättigheter eller diskriminera människor som är annorlunda.",
-   "Därför har Sverige lagar som ska skydda minoriteter. Sverige har fem nationella minoriteter och fem minoritetsspråk, till exempel finska. Samerna är också ett urfolk. De har levt i norra delen av Sverige, Norge och Finland i mycket lång tid.",
-   "Maja tänker på sin mormor, som pratar finska hemma. – Det är bra att även små grupper har rättigheter, säger hon. Hälften av klassen håller med henne direkt."
+   "Men en minoritet i klassen är ledsen. Maja kan kanske inte följa med om resan blir för dyr. Klassen pratar igen. De röstar ned ett förslag om att bo på ett dyrt hotell, och resan blir en dag kortare och billigare. När de röstar en gång till är beslutet enhälligt.",
+   "Läraren förklarar att det är likadant i samhället. I en demokrati bestämmer majoriteten, men den måste respektera minoriteten och lyssna på den. Majoriteten får till exempel inte bestämma att en liten grupp inte ska få rösta eller tala sitt eget språk.",
+   "Därför har Sverige lagar som ska skydda minoriteter. Fem minoritetsspråk har ett särskilt skydd i lagen, till exempel finska och samernas språk. Samerna har levt i norra delen av Sverige, Norge och Finland i mycket lång tid.",
+   "Maja tänker på sin mormor, som pratar finska hemma. Mormor har länge engagerat sig i en förening för finska i Sverige. – Det är bra att även små grupper har inflytande, säger Maja. Hälften av klassen håller med henne direkt."
   ],
   "questions": [
    {
@@ -111,7 +87,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför är Maja ledsen?",
     "options": [
      "Resan kan bli för dyr för henne",
@@ -136,61 +112,55 @@
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Vad måste majoriteten göra i en demokrati, enligt läraren?",
+    "promptSv": "Vilket ord passar? ”Mormor lägger mycket tid och kraft på föreningen. Hon … i den.”",
     "options": [
-     "Alltid göra som minoriteten vill",
-     "Rösta ned alla förslag",
-     "Respektera minoriteten och visa hänsyn",
-     "Bestämma utan omröstning"
+     "röstar ned",
+     "lägger ned sin röst",
+     "har majoritet",
+     "engagerar sig"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… men den måste respektera minoriteten och visa hänsyn.",
-    "explanationJa": "{多数派|たすうは}は{少数派|しょうすうは}を{尊重|そんちょう}し、{配慮|はいりょ}しなければなりません。"
+    "correctIndex": 3,
+    "explanationSv": "Mormor har länge engagerat sig i en förening för finska i Sverige.",
+    "explanationJa": "{大切|たいせつ}だと{思|おも}うことに{時間|じかん}と{力|ちから}を{使|つか}うことを「engagera sig」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Sverige har tre nationella minoriteter.",
+    "statementSv": "Sverige har tre minoritetsspråk som har ett särskilt skydd i lagen.",
     "correct": false,
-    "explanationSv": "Sverige har fem nationella minoriteter och fem minoritetsspråk …",
-    "explanationJa": "スウェーデンには{少数民族|しょうすうみんぞく}が{五|いつ}つあります。"
+    "explanationSv": "Fem minoritetsspråk har ett särskilt skydd i lagen, till exempel finska och samernas språk.",
+    "explanationJa": "{法律|ほうりつ}で{特別|とくべつ}に{守|まも}られている{少数言語|しょうすうげんご}は{五|いつ}つあります。"
    }
   ],
   "factSources": [
    {
-    "text": "Sveriges nationella minoriteter är judar, romer, samer, sverigefinnar och tornedalingar, och de nationella minoritetsspråken är finska, jiddisch, meänkieli, romani chib och samiska.",
+    "text": "De nationella minoritetsspråken i Sverige är finska, jiddisch, meänkieli, romani chib och samiska.",
     "source": "Lag (2009:724) om nationella minoriteter och minoritetsspråk (riksdagen.se, minoritet.se)",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Samerna är Sveriges urfolk; riksdagen erkände det 1977, och regeringsformen nämner det samiska folket särskilt.",
-    "source": "Regeringsformen 1 kap. 2 § (riksdagen.se); Sametinget (sametinget.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "text": "Samerna är Sveriges urfolk och har levt i norra Sverige, Norge, Finland och på Kolahalvön sedan mycket lång tid.",
+    "source": "Sametinget (sametinget.se)",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
    },
    {
     "text": "Riksdagens beslut fattas normalt med mer än hälften av de röstandes röster.",
     "source": "Regeringsformen 4 kap. 7 § (riksdagen.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Diskriminering är förbjuden enligt diskrimineringslagen.",
-    "source": "Diskrimineringslagen (2008:567) (riksdagen.se, do.se)",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man fattar beslut i en grupp och om minoriteters rättigheter.",
+  "scenarioSv": "Ni pratar om hur man fattar beslut i en grupp och om hur små grupper kan få inflytande.",
   "discussionPoints": [
    "Har du varit med i en omröstning där du var i minoritet? Hur kändes det?",
-   "När är det bättre att hitta en kompromiss än att rösta?",
-   "Finns det nationella minoriteter eller urfolk i Japan?",
-   "Hur kan ett samhälle skydda minoritetsspråk?"
+   "När är det bättre att prata tills alla är överens än att rösta?",
+   "Finns det minoriteter med egna språk i Japan?",
+   "Hur kan ett samhälle skydda små språk?"
   ]
  },
  "standard": 2

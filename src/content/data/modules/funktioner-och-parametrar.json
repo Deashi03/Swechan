@@ -1,35 +1,31 @@
 {
  "id": "m.funktioner-och-parametrar",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
  "titleSv": "Funktioner och parametrar",
  "titleJa": "{関数|かんすう}とパラメーター",
- "descriptionSv": "Hur man pratar om funktioner när man programmerar: hur ett stort problem delas upp i mindre delar, hur man ger en funktion det den behöver och hur den lämnar tillbaka ett svar.",
- "descriptionJa": "プログラミングで{関数|かんすう}について{話|はな}す{方法|ほうほう}を{学|まな}びます。{大|おお}きな{問題|もんだい}をどう{小|ちい}さな{部分|ぶぶん}に{分|わ}けるか、{関数|かんすう}に{必要|ひつよう}なものをどう{渡|わた}すか、そして{関数|かんすう}がどのように{答|こた}えを{返|かえ}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad en funktion är, hur man ger den värden att arbeta med och varför det hjälper att dela upp ett stort problem i mindre delar.",
+ "descriptionJa": "{関数|かんすう}とは{何|なに}か、{関数|かんすう}に{処理|しょり}する{値|あたい}をどう{渡|わた}すか、そして{大|おお}きな{問題|もんだい}を{小|ちい}さく{分|わ}けるとなぜ{役|やく}に{立|た}つかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
   "teknik",
   "datorer"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.loopar-och-iteration"
+  "m.att-automatisera-med-loopar"
  ],
  "related": [],
- "recommendedOrder": 3814,
+ "recommendedOrder": 3810.085,
  "words": [
   {
    "senseId": "s.funktion.3",
    "active": true
   },
   {
-   "senseId": "s.dela-upp.1",
-   "active": true
-  },
-  {
    "senseId": "s.delproblem.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.steg-för-steg.1",
@@ -57,111 +53,95 @@
   },
   {
    "senseId": "s.indata.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.beräkna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.returnera.2",
-   "active": true
-  },
-  {
-   "senseId": "s.utdata.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återanvända.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inbyggd.2",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En funktion för pizzan",
+  "titleSv": "Kod som man kan använda igen",
   "paragraphs": [
-   "Kenjis program har blivit långt. Samma tio kodrader finns på fem olika ställen. – Då är det dags för funktioner, säger Sara. En funktion är en del av koden som har ett eget namn och gör en viss uppgift.",
-   "– Det är bra att dela upp ett stort problem i delproblem, säger hon. Varje delproblem kan bli en funktion, och man löser problemet steg för steg. Sedan namnger man funktionen så att alla förstår vad den gör.",
-   "Kenji skriver en funktion som beräknar priset på en beställning av pizzor. Funktionen har två parametrar: antalet pizzor och priset för en pizza. När Kenji anropar funktionen, måste han skicka med två värden. Funktionen tar emot dem som indata.",
-   "Funktionen räknar och returnerar sedan det totala priset. Programmet visar svaret på skärmen som utdata. – Nu kan du återanvända funktionen överallt, säger Sara. Du behöver bara skriva koden en gång.",
-   "Omar undrar om man måste skriva alla funktioner själv. – Nej, svarar Sara. Varje programmeringsspråk har många inbyggda funktioner, till exempel en som räknar hur många tecken en text har."
+   "När koden blir lång finns ofta samma rader på flera ställen. Då är det dags för en funktion. En funktion är en del av koden med ett eget namn. Den gör en viss uppgift, och man kan använda den många gånger. Först måste man namnge funktionen. Namnet bör säga vad funktionen gör, till exempel räknaPris.",
+   "Ett stort problem är ofta lättare om man delar upp det i delproblem. Varje delproblem kan bli en egen funktion. Sedan löser man dem steg för steg, ett i taget.",
+   "De flesta funktioner behöver något att arbeta med. Det man ger funktionen kallas parameter. En funktion som ska beräkna ett pris kan till exempel ha två parametrar: priset för en vara och antalet varor.",
+   "När man vill använda funktionen anropar man den. Man skriver funktionens namn och skickar med de värden som den behöver. Funktionen tar emot värdena, räknar och ger tillbaka svaret.",
+   "Det som går in i en funktion kallas indata. Det kan vara tal, text eller bilder. Det som kommer ut kallas resultat. Om indatan är 50 kronor och 3 varor, blir resultatet 150 kronor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför behöver Kenji funktioner?",
+    "focus": "detail",
+    "promptSv": "När är det dags att skriva en funktion, enligt texten?",
     "options": [
-     "Hans dator är för långsam",
-     "Sara vill äta pizza",
-     "Programmet har inga variabler",
-     "Samma kodrader finns på flera ställen"
+     "När koden är mycket kort",
+     "När samma rader finns på flera ställen",
+     "När datorn är för långsam",
+     "När man har glömt ett tecken"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Samma tio kodrader finns på fem olika ställen.",
-    "explanationJa": "{同|おな}じ10{行|ぎょう}のコードが5か{所|しょ}にあるからです。"
+    "correctIndex": 1,
+    "explanationSv": "När koden blir lång finns ofta samma rader på flera ställen. Då är det dags för en funktion.",
+    "explanationJa": "{同|おな}じ{行|ぎょう}がいくつもの{場所|ばしょ}にあるときは、{関数|かんすう}を{作|つく}るときです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilka parametrar har Kenjis funktion?",
-    "options": [
-     "Kundens namn och ålder",
-     "Bredd och höjd",
-     "Adress och telefonnummer",
-     "Antalet pizzor och priset för en pizza"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Funktionen har två parametrar: antalet pizzor och priset för en pizza.",
-    "explanationJa": "ピザの{枚数|まいすう}と{一枚|いちまい}の{値段|ねだん}です。"
+    "statementSv": "Namnet på en funktion bör säga vad funktionen gör.",
+    "correct": true,
+    "explanationSv": "Namnet bör säga vad funktionen gör, till exempel räknaPris.",
+    "explanationJa": "{関数|かんすう}の{名前|なまえ}は、その{関数|かんすう}が{何|なに}をするかを{表|あらわ}すのがよいです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad returnerar funktionen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag skriver funktionens namn och … den med två värden.”",
     "options": [
-     "Antalet pizzor",
-     "Ett felmeddelande",
-     "Namnet på pizzan",
-     "Det totala priset"
+     "anropar",
+     "namnger",
+     "beräknar",
+     "tar emot"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Funktionen räknar och returnerar sedan det totala priset.",
-    "explanationJa": "{合計|ごうけい}{金額|きんがく}を{返|かえ}します。"
+    "correctIndex": 0,
+    "explanationSv": "När man vill använda funktionen anropar man den.",
+    "explanationJa": "{関数|かんすう}を{使|つか}いたいときは、それを「anropa（{呼|よ}び{出|だ}す）」します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Enligt Sara måste man skriva alla funktioner själv.",
+    "focus": "inference",
+    "statementSv": "När man räknar ut priset för 3 varor à 50 kronor är indatan 150 kronor.",
     "correct": false,
-    "explanationSv": "Varje programmeringsspråk har många inbyggda funktioner, till exempel en som räknar hur många tecken en text har.",
-    "explanationJa": "プログラミング{言語|げんご}には{組|く}み{込|こ}み{関数|かんすう}がたくさんあります。"
+    "explanationSv": "Om indatan är 50 kronor och 3 varor, blir resultatet 150 kronor.",
+    "explanationJa": "{入力|にゅうりょく}データは50クローナと3{個|こ}で、150クローナは{結果|けっか}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Med funktionen blir Kenjis program kortare.",
-    "correct": true,
-    "explanationSv": "Du behöver bara skriva koden en gång.",
-    "explanationJa": "コードを{一度|いちど}{書|か}くだけでよいので、プログラムが{短|みじか}くなります。"
+    "promptSv": "Varför delar man upp ett stort problem i delproblem?",
+    "options": [
+     "Datorn måste alltid ha det så",
+     "Koden blir längre",
+     "Man behöver inga parametrar då",
+     "Det blir lättare att lösa"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Ett stort problem är ofta lättare om man delar upp det i delproblem.",
+    "explanationJa": "{大|おお}きな{問題|もんだい}は、{部分問題|ぶぶんもんだい}に{分|わ}けると{解|と}きやすくなることが{多|おお}いからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att dela upp stora uppgifter och om funktioner i appar.",
+  "scenarioSv": "Ni pratar om hur man delar upp ett stort arbete i mindre delar, i kod och i livet.",
   "discussionPoints": [
-   "Hur brukar du dela upp en stor uppgift i mindre delar?",
-   "Vilka inbyggda funktioner i din mobil använder du varje dag?",
-   "Vilka saker återanvänder du hemma?",
-   "Vilken funktion skulle du vilja skriva för att göra din vardag enklare?"
+   "Tänk på ett stort arbete du har gjort. Hur delade du upp det i delproblem?",
+   "Vilka saker gör du steg för steg varje morgon?",
+   "Om du skulle skriva en funktion för något i vardagen, vad skulle den göra och vilka parametrar skulle den ha?",
+   "Hur namnger du filer och mappar på din dator? Är det lätt att hitta dem sedan?"
   ]
  },
  "standard": 2

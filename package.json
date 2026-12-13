@@ -1,7 +1,7 @@
 {
   "name": "swechan",
   "private": true,
-  "version": "1.8",
+  "version": "1.9",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -15,6 +15,7 @@
     "e2e:wordcards": "node scripts/e2e-wordcards.mjs",
     "catalog:validate": "vite-node scripts/cli/catalog-validate.ts",
     "tracks:order": "vite-node scripts/cli/tracks-order.ts --",
+    "path:check": "vite-node scripts/cli/path-check.ts --",
     "content:index": "node scripts/build-module-index.mjs",
     "content:version": "node scripts/content-version.mjs",
     "audit:content": "node scripts/audit-content.mjs",

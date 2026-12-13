@@ -7,6 +7,7 @@ import type { CatalogIndex } from '../catalog/catalogIndex';
 import { validateCatalog } from '../catalog/validateCatalog';
 import type { ContentRepository } from '../repository';
 import { validateContent } from '../validateContent';
+import { recommendedPathKnowledge } from './recommendedPath';
 import { checkVocabulary, type CoreVocabulary } from '../vocabularyCheck';
 
 export type ModuleCheck = { moduleId: string; errors: string[] };
@@ -18,7 +19,7 @@ export function checkModule(moduleId: string, repo: ContentRepository, core: Cor
 /** Validates several modules; the repository-wide checks run only once. */
 export function checkModules(moduleIds: string[], repo: ContentRepository, core: CoreVocabulary, catalog: CatalogIndex): ModuleCheck[] {
   const content = validateContent(repo);
-  const vocab = checkVocabulary(repo, core);
+  const vocab = checkVocabulary(repo, core, recommendedPathKnowledge(repo));
   const cat = validateCatalog(catalog, repo.modules.map((m) => m.id));
   return moduleIds.map((moduleId) => {
     const errors: string[] = [];

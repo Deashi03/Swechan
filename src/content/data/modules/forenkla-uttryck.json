@@ -1,23 +1,51 @@
 {
  "id": "m.forenkla-uttryck",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Förenkla uttryck",
- "titleJa": "{式|しき}の{簡略化|かんりゃくか}",
- "descriptionSv": "Lär dig att göra ett krångligt uttryck enklare: ta bort parenteser, slå ihop termer av samma slag, bryta ut en gemensam faktor och kontrollera svaret.",
- "descriptionJa": "かっこを{外|はず}す、{同類項|どうるいこう}をまとめる、{共通因数|きょうつういんすう}をくくり{出|だ}す、{答|こた}えを{確|たし}かめるなど、ややこしい{式|しき}を{簡単|かんたん}にする{方法|ほうほう}を{学|まな}びます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Räkna i rätt ordning och förenkla",
+ "titleJa": "{正|ただ}しい{順序|じゅんじょ}での{計算|けいさん}と{式|しき}の{簡略化|かんりゃくか}",
+ "descriptionSv": "Lär dig i vilken ordning man räknar när ett uttryck har flera räknesätt, hur potenser fungerar och hur man skriver ett uttryck kortare utan att värdet ändras.",
+ "descriptionJa": "{式|しき}にいくつもの{計算|けいさん}があるときにどの{順序|じゅんじょ}で{計算|けいさん}するか、{累乗|るいじょう}のしくみ、そして{値|あたい}を{変|か}えずに{式|しき}を{短|みじか}く{書|か}く{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
   "algebra"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.parenteser-och-prioriteringsregler"
  ],
  "related": [],
- "recommendedOrder": 3124,
+ "recommendedOrder": 3100.134,
  "words": [
+  {
+   "senseId": "s.exponent.1",
+   "active": true
+  },
+  {
+   "senseId": "s.prioriteringsregel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-före.2",
+   "active": true
+  },
+  {
+   "senseId": "s.från-vänster-till-höger.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-kvadrat.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uträkning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.beräkning.1",
+   "active": true
+  },
   {
    "senseId": "s.förenkla.2",
    "active": true
@@ -29,150 +57,90 @@
   {
    "senseId": "s.skriva-om.1",
    "active": true
-  },
-  {
-   "senseId": "s.slå-ihop.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-bort.1",
-   "active": true
-  },
-  {
-   "senseId": "s.multiplicera-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.byta-tecken.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-ut-varandra.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bryta-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gemensam-faktor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.i-enklaste-form.1",
-   "active": true
-  },
-  {
-   "senseId": "s.likvärdig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.överskådlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.utföra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrollera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämföra.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett krångligt uttryck",
+  "titleSv": "Räkna i rätt ordning",
   "paragraphs": [
-   "Ali går en kurs i matematik för vuxna. I läxan står det: Förenkla uttrycket 3(x + 4) − (x − 2) + 2x. Först tycker Ali att uttrycket ser väldigt krångligt ut.",
-   "Läraren har sagt att man ska ta bort parenteserna först. Ali utför ett steg i taget. Han multiplicerar in 3 i den första parentesen: 3(x + 4) blir 3x + 12. Framför den andra parentesen står ett minus. Då måste termerna inom parentesen byta tecken: −(x − 2) blir −x + 2.",
-   "Nu kan han skriva om uttrycket så här: 3x + 12 − x + 2 + 2x. Sedan ska han slå ihop termer av samma slag: 3x − x + 2x = 4x och 12 + 2 = 14. Svaret i enklaste form är 4x + 14. Det nya uttrycket är kortare och mer överskådligt.",
-   "Ali ser också att både 4x och 14 kan delas med 2. Talet 2 är alltså en gemensam faktor. Om man bryter ut 2, kan svaret skrivas som 2(2x + 7). Båda svaren är likvärdiga.",
-   "För att kontrollera svaret sätter Ali in x = 1 i det första och det sista uttrycket och jämför dem. Båda blir 18. – I nästa uppgift kommer 5x och −5x att ta ut varandra, säger läraren. Då blir det ännu enklare!"
+   "När ett uttryck har flera räknesätt, måste alla räkna i samma ordning. Annars kan två personer få olika svar på samma uppgift. Därför finns det prioriteringsregler. De säger att det som står inom parentes går före allt annat. Sedan kommer potenser, därefter gånger och delat med, och sist plus och minus.",
+   "En potens består av ett tal och en exponent. Exponenten är det lilla talet uppe till höger. I 5³ är exponenten 3, och 5³ = 5 · 5 · 5 = 125. När exponenten är 2, säger man att talet står i kvadrat. Sju i kvadrat är alltså 7 · 7 = 49.",
+   "Om två räknesätt har samma plats i reglerna, räknar man från vänster till höger. Titta på 12 − 4 + 3. Först räknar man 12 − 4 = 8, och sedan 8 + 3 = 11. Den som börjar med 4 + 3 får 12 − 7 = 5, och det är fel.",
+   "Ett långt uttryck kan se krångligt ut. Då kan man förenkla det, alltså skriva om det kortare utan att värdet ändras. Uttrycket 3x + 2 + 4x − 1 kan man skriva om till 7x + 1. Då blir varje beräkning lättare. Om x = 2, blir värdet 7 · 2 + 1 = 15.",
+   "På ett prov vill läraren se hela uträkningen, inte bara svaret. Om man skriver ett steg på varje rad, är det lätt att hitta ett fel. Läraren kan också se att man har följt prioriteringsreglerna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad blir 3(x + 4) när man multiplicerar in 3?",
+    "promptSv": "Vad går före allt annat enligt prioriteringsreglerna?",
     "options": [
-     "3x + 12",
-     "3x + 4",
-     "x + 12",
-     "7x"
+     "Det som står inom parentes",
+     "Potenser",
+     "Gånger och delat med",
+     "Plus och minus"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han multiplicerar in 3 i den första parentesen: 3(x + 4) blir 3x + 12.",
-    "explanationJa": "3x + 12になります。"
+    "explanationSv": "De säger att det som står inom parentes går före allt annat.",
+    "explanationJa": "かっこの{中|なか}の{計算|けいさん}が{何|なに}よりも{先|さき}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför byter termerna i −(x − 2) tecken?",
+    "focus": "inference",
+    "promptSv": "Vad blir fyra i kvadrat?",
     "options": [
-     "Termerna är av samma slag",
-     "Talet 2 är en gemensam faktor",
-     "Det står ett minus framför parentesen",
-     "Uttrycket är i enklaste form"
+     "8",
+     "6",
+     "16",
+     "44"
     ],
     "correctIndex": 2,
-    "explanationSv": "Framför den andra parentesen står ett minus. Då måste termerna inom parentesen byta tecken.",
-    "explanationJa": "かっこの{前|まえ}にマイナスがあるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är svaret i enklaste form?",
-    "options": [
-     "2x + 14",
-     "4x + 10",
-     "6x + 14",
-     "4x + 14"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Svaret i enklaste form är 4x + 14.",
-    "explanationJa": "4x + 14です。"
+    "explanationSv": "Sju i kvadrat är alltså 7 · 7 = 49.",
+    "explanationJa": "{同|おな}じように、4の2{乗|じょう}は4 × 4 = 16です。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "I 12 − 4 + 3 ska man först räkna ut 4 + 3.",
+    "correct": false,
+    "explanationSv": "Först räknar man 12 − 4 = 8, och sedan 8 + 3 = 11.",
+    "explanationJa": "{左|ひだり}から{右|みぎ}へ{計算|けいさん}するので、まず12 − 4をします。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "statementSv": "Talet 2 är en gemensam faktor i 4x + 14.",
-    "correct": true,
-    "explanationSv": "Ali ser också att både 4x och 14 kan delas med 2. Talet 2 är alltså en gemensam faktor.",
-    "explanationJa": "4xも14も2で{割|わ}れます。"
+    "promptSv": "Vilket ord passar? ”Läraren vill se hela …, inte bara svaret.”",
+    "options": [
+     "exponenten",
+     "potensen",
+     "uträkningen",
+     "parentesen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På ett prov vill läraren se hela uträkningen, inte bara svaret.",
+    "explanationJa": "{答|こた}えだけでなく、{計算|けいさん}の{途中|とちゅう}を{全部|ぜんぶ}{見|み}たいので「uträkningen」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Svaren 4x + 14 och 2(2x + 7) får olika värden när x = 1.",
+    "statementSv": "När man förenklar ett uttryck, ändras dess värde.",
     "correct": false,
-    "explanationSv": "Båda svaren är likvärdiga.",
-    "explanationJa": "{二|ふた}つの{答|こた}えは{同|おな}じ{値|あたい}になります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "3(x + 4) − (x − 2) + 2x = 4x + 14 = 2(2x + 7). När x = 1 blir både det första och det sista uttrycket 18.",
-    "source": "Kontrollräkning med algebrans räkneregler",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Då kan man förenkla det, alltså skriva om det kortare utan att värdet ändras.",
+    "explanationJa": "{式|しき}を{簡単|かんたん}にしても、{値|あたい}は{変|か}わりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att göra krångliga saker enklare, i matematik och i vardagen.",
+  "scenarioSv": "Ni pratar om hur man räknar och skriver när man löser uppgifter.",
   "discussionPoints": [
-   "Vad i vardagen tycker du är krångligt?",
-   "Hur brukar du göra för att förenkla något svårt?",
-   "Tycker du om att kontrollera dina svar, eller litar du på dig själv?",
-   "Var det lätt eller svårt att förenkla uttryck i skolan?"
+   "Vilken ordning lärde du dig för räknesätten i skolan i Japan?",
+   "Skriver du hela uträkningen, eller räknar du mest i huvudet? Varför?",
+   "Vad tycker du är krångligt i matematik? Hur brukar du göra det enklare?",
+   "Vilka saker går före allt annat för dig när du studerar?"
   ]
  },
  "standard": 2

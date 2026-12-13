@@ -1,50 +1,30 @@
 {
  "id": "m.grundamnen",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Grundämnen",
  "titleJa": "{元素|げんそ}",
- "descriptionSv": "Lär dig vad ett grundämne är och känn igen vanliga grundämnen i vardagen: i luften, i köket, i simhallen och i mobilen.",
- "descriptionJa": "{元素|げんそ}とは{何|なに}かを{学|まな}び、{空気|くうき}、{台所|だいどころ}、プール、{携帯電話|けいたいでんわ}など、{身|み}のまわりにあるよく{知|し}られた{元素|げんそ}を{覚|おぼ}えます。",
+ "descriptionSv": "Lär dig känna igen vanliga grundämnen i luften, i maten och i saker hemma, och berätta vad man använder dem till.",
+ "descriptionJa": "{空気|くうき}や{食|た}べ{物|もの}、{家|いえ}の{中|なか}のものに{含|ふく}まれる{身近|みぢか}な{元素|げんそ}を{知|し}り、それが{何|なに}に{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T01",
  "tags": [
   "kemi",
-  "atomer"
+  "grundämnen"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.atomens-grunddelar"
  ],
  "related": [],
- "recommendedOrder": 3412,
+ "recommendedOrder": 3410.096,
  "words": [
-  {
-   "senseId": "s.grundämne.1",
-   "active": true
-  },
-  {
-   "senseId": "s.syre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.helium.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kol.1",
-   "active": true
-  },
   {
    "senseId": "s.kväve.1",
    "active": true
   },
   {
    "senseId": "s.svavel.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.klor.1",
@@ -56,10 +36,6 @@
   },
   {
    "senseId": "s.kisel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.järn.1",
    "active": true
   },
   {
@@ -84,115 +60,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Grundämnen i vardagen",
+  "titleSv": "Grundämnen hemma",
   "paragraphs": [
-   "Maja går i åttonde klass och har prov i kemi på fredag. Hennes mamma Yuki hjälper henne. – Ett grundämne är ett ämne som bara har en sorts atomer, läser Maja. Man känner till 118 grundämnen, och ungefär 90 av dem finns i naturen.",
-   "– Luften är full av grundämnen, säger Yuki. Mest är det kväve, och sedan syre, som vi andas in. Väte är det lättaste grundämnet. Vatten består av väte och syre. Och ballongerna på ditt kalas var fyllda med helium.",
-   "I köket hittar de fler grundämnen. Stekpannan är av järn, den gamla kastrullen har en botten av koppar, och i lådan ligger folie av aluminium. Mjölken i kylskåpet innehåller kalcium, som gör ben och tänder starka. – Kol finns i nästan all mat, säger Yuki, för allt som lever innehåller kol.",
-   "Yuki berättar om de varma källorna i Japan. Där luktar det som ruttna ägg, och på stenarna ligger gult svavel. – Det luktar starkt i simhallen också, säger Maja. Det är klor, som gör vattnet rent. I Sverige finns det också jod i det vanliga saltet.",
-   "Till sist tittar de på Majas mobil. Inne i den finns kisel, men också lite guld och silver. – Det finns alltså guld i min mobil? frågar Maja. – Ja, men bara lite, säger Yuki och skrattar. Du kan inte sälja den för att bli rik."
+   "Maja går i åttonde klass och har prov i kemi på fredag. Hennes mamma Yuki hjälper henne. – Ett grundämne är ett ämne som man inte kan dela i andra ämnen, läser Maja. Man känner till lite mer än hundra grundämnen.",
+   "– Luften är full av grundämnen, säger Yuki. Den största delen av luften är kväve, och sedan kommer syre. Kväve är en gas utan färg och lukt.",
+   "I köket hittar de fler grundämnen. Stekpannan är av järn, och den gamla kastrullen har en botten av koppar. Majas cykel är gjord av aluminium. Mjölken i kylskåpet innehåller kalcium, och i saltet finns det jod. – I Sverige har man jod i saltet, eftersom många annars får för lite, säger Yuki.",
+   "Yuki berättar om de varma källorna i Japan. Där luktar det starkt, och på stenarna ligger gult svavel. – Det luktar starkt i simhallen också, säger Maja. – Det kommer från klor, säger Yuki. Man har lite klor i vattnet för att döda bakterier.",
+   "Till sist tittar Maja på sin telefon. – Den innehåller kisel, säger Yuki. Kisel finns i sand, men man använder det också i datorer och telefoner. Mormors ring är av guld, och hennes gamla skedar är av silver. Guld och silver är metaller som människor har använt i flera tusen år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många grundämnen finns det ungefär i naturen?",
+    "promptSv": "Vilket grundämne finns det mest av i luften?",
     "options": [
-     "Ungefär 90",
-     "Ungefär 20",
-     "118",
-     "Över 1 000"
+     "Syre",
+     "Klor",
+     "Jod",
+     "Kväve"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Man känner till 118 grundämnen, och ungefär 90 av dem finns i naturen.",
-    "explanationJa": "{知|し}られている{元素|げんそ}は118で、{自然界|しぜんかい}にあるのはおよそ90です。"
+    "correctIndex": 3,
+    "explanationSv": "Den största delen av luften är kväve, och sedan kommer syre.",
+    "explanationJa": "{空気|くうき}のいちばん{多|おお}くの{部分|ぶぶん}は{窒素|ちっそ}で、その{次|つぎ}が{酸素|さんそ}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket grundämne finns det mest av i luften?",
+    "promptSv": "Varför har man jod i saltet i Sverige?",
     "options": [
-     "Syre",
-     "Helium",
-     "Kväve",
-     "Väte"
+     "Många får annars för lite jod",
+     "Saltet blir vitare",
+     "Saltet smakar bättre",
+     "Jod dödar bakterier i maten"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Mest är det kväve, och sedan syre …",
-    "explanationJa": "{空気|くうき}で{一番|いちばん}{多|おお}いのは{窒素|ちっそ}です。"
+    "correctIndex": 0,
+    "explanationSv": "– I Sverige har man jod i saltet, eftersom många annars får för lite, säger Yuki.",
+    "explanationJa": "スウェーデンでは、そうしないとヨウ{素|そ}が{足|た}りない{人|ひと}が{多|おお}いので、{塩|しお}にヨウ{素|そ}を{入|い}れています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför använder man klor i simhallen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Mjölk och ost innehåller mycket …, som gör ben starka.”",
     "options": [
-     "För att vattnet ska bli varmt",
-     "För att det luktar gott",
-     "För att göra vattnet rent",
-     "För att vattnet ska bli lätt"
+     "kalcium",
+     "klor",
+     "kisel",
+     "svavel"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det är klor, som gör vattnet rent.",
-    "explanationJa": "{塩素|えんそ}は{水|みず}をきれいにするために{使|つか}われます。"
+    "correctIndex": 0,
+    "explanationSv": "Mjölken i kylskåpet innehåller kalcium, och i saltet finns det jod.",
+    "explanationJa": "{牛乳|ぎゅうにゅう}にはカルシウムが{含|ふく}まれていて、{骨|ほね}を{丈夫|じょうぶ}にします。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det luktar som ruttna ägg vid de varma källorna i Japan.",
+    "focus": "inference",
+    "statementSv": "Man kan hitta kisel på en strand.",
     "correct": true,
-    "explanationSv": "Där luktar det som ruttna ägg, och på stenarna ligger gult svavel.",
-    "explanationJa": "{温泉|おんせん}では{腐|くさ}った{卵|たまご}のようなにおいがします。"
+    "explanationSv": "Kisel finns i sand, men man använder det också i datorer och telefoner.",
+    "explanationJa": "ケイ{素|そ}は{砂|すな}に{含|ふく}まれているので、{浜辺|はまべ}にもあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Maja kan bli rik om hon säljer guldet i sin mobil.",
+    "statementSv": "Man har klor i vattnet i simhallen för att ge vattnet en god lukt.",
     "correct": false,
-    "explanationSv": "– Ja, men bara lite … Du kan inte sälja den för att bli rik.",
-    "explanationJa": "{携帯電話|けいたいでんわ}の{金|きん}はごく{少|すこ}しなので、{売|う}ってもお{金持|かねも}ちにはなれません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Man känner till 118 grundämnen, och ungefär 90 av dem förekommer naturligt på jorden.",
-    "source": "IUPAC, periodiska systemet; Nationalencyklopedin, uppslaget ”grundämne”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Torr luft består av ungefär 78 procent kväve och 21 procent syre.",
-    "source": "Nationalencyklopedin, uppslaget ”luft”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Lukten vid varma källor kommer från svavelväte, och gult svavel avsätts ofta runt vulkaniska källor.",
-    "source": "Nationalencyklopedin, uppslagen ”svavel” och ”svavelväte”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Klor används för att döda bakterier i vattnet i simhallar och i dricksvatten.",
-    "source": "Nationalencyklopedin, uppslaget ”klor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige är vanligt hushållssalt i regel berikat med jod.",
-    "source": "Livsmedelsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Mobiltelefoner innehåller kisel i kretsarna och små mängder guld och silver.",
-    "source": "Naturvårdsverket, om elavfall och återvinning",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Man har lite klor i vattnet för att döda bakterier.",
+    "explanationJa": "{塩素|えんそ}は、においのためではなく、{細菌|さいきん}を{殺|ころ}すために{入|い}れます。"
    }
   ]
  },

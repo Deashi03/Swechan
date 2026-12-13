@@ -1,11 +1,11 @@
 {
  "id": "m.lutning-och-skarning",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
  "titleSv": "Lutning och skärning",
  "titleJa": "{傾|かたむ}きと{交点|こうてん}",
- "descriptionSv": "Lär dig räkna ut hur brant en linje lutar, se skillnad på stigande och fallande linjer och lösa en uppgift grafiskt med hjälp av två linjers skärningspunkt.",
- "descriptionJa": "{直線|ちょくせん}の{傾|かたむ}きの{求|もと}め{方|かた}、{右上|みぎあ}がりと{右下|みぎさ}がりの{違|ちが}い、そして{二|に}{本|ほん}の{直線|ちょくせん}の{交点|こうてん}を{使|つか}ってグラフで{問題|もんだい}を{解|と}く{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur brant en linje är, skilja mellan stigande och fallande linjer och jämföra två samband genom att hitta var deras grafer möts.",
+ "descriptionJa": "{直線|ちょくせん}の{傾|かたむ}きを{説明|せつめい}し、{右上|みぎあ}がりと{右下|みぎさ}がりの{直線|ちょくせん}を{区別|くべつ}し、2つのグラフが{交|まじ}わる{点|てん}を{見|み}つけて{関係|かんけい}を{比|くら}べられるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
@@ -16,39 +16,15 @@
   "m.rata-linjens-ekvation"
  ],
  "related": [],
- "recommendedOrder": 3144,
+ "recommendedOrder": 3100.233,
  "words": [
   {
-   "senseId": "s.jämföra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nolla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skillnad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ökning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minskning.1",
-   "active": true
-  },
-  {
    "senseId": "s.i-y-led.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.i-x-led.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.lutning.2",
@@ -63,108 +39,113 @@
    "active": true
   },
   {
-   "senseId": "s.vågrät.1",
-   "active": true
-  },
-  {
-   "senseId": "s.k-värde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skära.2",
-   "active": true
-  },
-  {
    "senseId": "s.skärningspunkt.1",
    "active": true
   },
   {
    "senseId": "s.grafiskt.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.timlön.1",
+   "active": true
+  },
+  {
+   "senseId": "s.per.1",
+   "active": true
+  },
+  {
+   "senseId": "s.intervall.2",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Två ljus som brinner",
+  "titleSv": "Lutning och skärningspunkt",
   "paragraphs": [
-   "Fatima tänder två ljus på kvällen. Det långa ljuset är 20 centimeter och det korta 12 centimeter. Hon märker att det långa ljuset brinner snabbare. Hennes dotter Sara frågar när de två ljusen blir lika långa.",
-   "De bestämmer sig för att mäta varje timme. Det långa ljuset blir 2 centimeter kortare varje timme, och det korta 1 centimeter kortare. Det är alltså en minskning och ingen ökning. Sara ritar ett koordinatsystem med timmar på x-axeln och centimeter på y-axeln.",
-   "Båda linjerna blir fallande, eftersom ljusen blir kortare. Det långa ljuset har lutningen −2: ett steg i x-led ger två steg ner i y-led, och kvoten mellan dem är −2. Det korta ljuset har lutningen −1, så den linjen är inte lika brant. Om man jämför linjerna ser man att skillnaden mellan dem blir mindre och mindre.",
-   "Sara drar linjerna längre. Efter åtta timmar skär linjerna varandra. I skärningspunkten (8, 4) är båda ljusen 4 centimeter långa. – Vi har löst uppgiften grafiskt, säger Fatima.",
-   "Sara funderar vidare. – Om ett ljus inte brann alls skulle linjen vara vågrät, med en nolla som k-värde. Och om det växte i stället skulle linjen vara stigande. Fatima skrattar: – Ett ljus som växer har jag aldrig sett!"
+   "Lutningen visar hur brant en linje är. Man går ett steg åt höger i x-led och ser hur många steg linjen går upp eller ner i y-led. Om linjen går upp tre steg i y-led för varje steg i x-led, är lutningen 3. I räta linjens ekvation är lutningen samma sak som k-värdet.",
+   "En linje som går uppåt när man läser från vänster till höger är stigande. Den har en positiv lutning. En linje som går nedåt är fallande och har en negativ lutning. En vågrät linje har lutningen noll.",
+   "Sara har ett sommarjobb i en affär. Hennes timlön är 150 kronor, alltså 150 kronor per timme. Om hon arbetar x timmar, får hon y = 150x kronor. Grafen är en stigande linje som går genom origo. Ali har ett annat jobb. Han får 300 kronor för att komma dit och sedan 100 kronor per timme: y = 100x + 300.",
+   "När får de lika mycket? Man kan lösa uppgiften grafiskt. Då ritar man båda linjerna i samma koordinatsystem och letar upp skärningspunkten. Linjerna skär varandra i punkten (6, 900). Efter 6 timmar har båda alltså fått 900 kronor. I intervallet 0–6 timmar får Ali mest, men om de arbetar mer än 6 timmar får Sara mest."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur långt är det korta ljuset från början?",
+    "focus": "inference",
+    "promptSv": "En linje går upp två steg i y-led för varje steg i x-led. Vilken lutning har den?",
     "options": [
-     "20 centimeter",
-     "12 centimeter",
-     "8 centimeter",
-     "4 centimeter"
+     "2",
+     "1",
+     "−2",
+     "0"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det långa ljuset är 20 centimeter och det korta 12 centimeter.",
-    "explanationJa": "{短|みじか}いろうそくは 12 センチです。"
+    "correctIndex": 0,
+    "explanationSv": "Om linjen går upp tre steg i y-led för varje steg i x-led, är lutningen 3.",
+    "explanationJa": "x{方向|ほうこう}に1{進|すす}むごとにy{方向|ほうこう}に2{上|あ}がるので、{傾|かたむ}きは2です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir båda linjerna fallande?",
-    "options": [
-     "Ljusen blir längre",
-     "Ljusen blir kortare",
-     "Sara ritar fel",
-     "Klockan går fel"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Båda linjerna blir fallande, eftersom ljusen blir kortare.",
-    "explanationJa": "ろうそくが{短|みじか}くなるので、{右下|みぎさ}がりになります。"
+    "focus": "detail",
+    "statementSv": "En fallande linje har en positiv lutning.",
+    "correct": false,
+    "explanationSv": "En linje som går nedåt är fallande och har en negativ lutning.",
+    "explanationJa": "{右下|みぎさ}がりの{直線|ちょくせん}の{傾|かたむ}きは{負|ふ}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder lutningen −2 för det långa ljuset?",
+    "focus": "detail",
+    "promptSv": "Hur mycket får Sara per timme?",
     "options": [
-     "Det brinner i 2 timmar",
-     "Det är 2 centimeter långt",
-     "Det blir 2 centimeter längre varje timme",
-     "Det blir 2 centimeter kortare varje timme"
+     "100 kronor",
+     "300 kronor",
+     "900 kronor",
+     "150 kronor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Det långa ljuset blir 2 centimeter kortare varje timme …",
-    "explanationJa": "1{時間|じかん}ごとに 2 センチ{短|みじか}くなるという{意味|いみ}です。"
+    "explanationSv": "Hennes timlön är 150 kronor, alltså 150 kronor per timme.",
+    "explanationJa": "サラの{時給|じきゅう}は150クローナです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I skärningspunkten är båda ljusen lika långa.",
-    "correct": true,
-    "explanationSv": "I skärningspunkten (8, 4) är båda ljusen 4 centimeter långa.",
-    "explanationJa": "{交点|こうてん}では{両方|りょうほう}とも 4 センチです。"
+    "focus": "inference",
+    "promptSv": "Vem får mest om båda arbetar 10 timmar?",
+    "options": [
+     "Ali",
+     "De får lika mycket",
+     "Det går inte att veta",
+     "Sara"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I intervallet 0–6 timmar får Ali mest, men om de arbetar mer än 6 timmar får Sara mest.",
+    "explanationJa": "10{時間|じかん}は6{時間|じかん}より{長|なが}いので、サラのほうが{多|おお}くもらえます（1 500クローナと1 300クローナ）。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Ett ljus som inte brinner skulle ge en stigande linje.",
-    "correct": false,
-    "explanationSv": "Om ett ljus inte brann alls skulle linjen vara vågrät …",
-    "explanationJa": "{燃|も}えなければ、{線|せん}は{水平|すいへい}になります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vi ritar två linjer och löser uppgiften …”",
+    "options": [
+     "stigande",
+     "grafiskt",
+     "fallande",
+     "per"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Man kan lösa uppgiften grafiskt.",
+    "explanationJa": "グラフをかいて{解|と}くので「grafiskt（グラフで）」です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker som ökar eller minskar lika mycket hela tiden.",
+  "scenarioSv": "Ni pratar om lön och om hur man kan jämföra två jobb med grafer.",
   "discussionPoints": [
-   "Kan du ge ett exempel på något i vardagen som minskar lika mycket varje dag?",
-   "Är det lättare för dig att räkna ut svaret eller att lösa en uppgift grafiskt?",
-   "Vad säger man på japanska för lutning och skärningspunkt?",
-   "Vilka grafer ser du i nyheterna, och är de oftast stigande eller fallande?"
+   "Har du haft ett jobb med timlön? Hur mycket fick man per timme?",
+   "Vilket jobb skulle du välja, Saras eller Alis? Varför?",
+   "Vilka saker i vardagen är stigande eller fallande, till exempel priser?",
+   "Tycker du att det är lättare att lösa en uppgift grafiskt eller att räkna? Varför?"
   ]
  },
  "standard": 2

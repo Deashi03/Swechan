@@ -1,0 +1,148 @@
+{
+ "id": "m.svarstid-och-fordrojning",
+ "contentVersion": 2,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Svarstid och fördröjning",
+ "titleJa": "{応答時間|おうとうじかん}と{遅延|ちえん}",
+ "descriptionSv": "Lär dig förklara varför film, samtal och spel på nätet ibland stannar eller hackar, och vad skillnaden är mellan hur mycket data som får plats och hur snabbt den kommer fram.",
+ "descriptionJa": "ネットの{映画|えいが}や{通話|つうわ}、ゲームがときどき{止|と}まったり{途切|とぎ}れたりする{理由|りゆう}と、データがどれだけ{通|とお}れるかとどれだけ{速|はや}く{届|とど}くかの{違|ちが}いを{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A01-T04",
+ "tags": [
+  "internet",
+  "nätverk",
+  "datorer"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.bandbredd-och-svarstid"
+ ],
+ "related": [],
+ "recommendedOrder": 3710.048,
+ "words": [
+  {
+   "senseId": "s.överbelastad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svarstid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.millisekund.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fördröjning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.realtid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.videosamtal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.streama.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hacka.2",
+   "active": true
+  },
+  {
+   "senseId": "s.buffra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.datorspel.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "När det hackar på nätet",
+  "paragraphs": [
+   "Bandbredd säger hur mycket data som får plats i uppkopplingen. Men för många saker är något annat lika viktigt: svarstiden. Svarstiden är den tid det tar för data att gå från din dator till en annan dator och tillbaka. Den mäts i millisekunder. En millisekund är en tusendels sekund.",
+   "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar data lite i förväg. Men om uppkopplingen är för långsam räcker det inte. Då buffrar filmen: bilden stannar, och filmen hämtar mer data innan den kan fortsätta.",
+   "I ett videosamtal är det annorlunda. Där måste ljud och bild komma fram i realtid, alltså nästan i samma stund som någon pratar. Om datapaket försvinner på vägen hackar bilden, och man hör bara vartannat ord. Om svarstiden är lång blir det en fördröjning. Då är det lätt att två personer börjar prata samtidigt.",
+   "Många datorspel behöver också kort svarstid. Om du trycker på en knapp och det tar en stund innan något händer, kan du förlora. Därför vill många spelare ha en svarstid på bara några tiotal millisekunder.",
+   "Ibland ligger problemet inte hemma. En tjänst på nätet kan vara överbelastad när för många använder den samtidigt, till exempel när en stor match visas på nätet. Då blir det segt för alla, hur bra uppkoppling man än har hemma."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad är en millisekund?",
+    "options": [
+     "En tiondels sekund",
+     "En tusendels sekund",
+     "Tusen sekunder",
+     "En minut"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En millisekund är en tusendels sekund.",
+    "explanationJa": "1ミリ{秒|びょう}は1{秒|びょう}の{千分|せんぶん}の1です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "När man streamar en film är svarstiden det viktigaste.",
+    "correct": false,
+    "explanationSv": "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar data lite i förväg.",
+    "explanationJa": "{映画|えいが}は{少|すこ}し{先|さき}にデータを{読|よ}み{込|こ}むので、ストリーミングでは{応答時間|おうとうじかん}はそれほど{重要|じゅうよう}ではありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Bilden stannar, och filmen hämtar mer data. Filmen …”",
+    "options": [
+     "streamar",
+     "mäter",
+     "buffrar",
+     "svarar"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Då buffrar filmen: bilden stannar, och filmen hämtar mer data innan den kan fortsätta.",
+    "explanationJa": "{画面|がめん}が{止|と}まってデータを{読|よ}み{込|こ}むことを「buffra」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Med en lång svarstid kan två personer i ett videosamtal lätt börja prata samtidigt.",
+    "correct": true,
+    "explanationSv": "Om svarstiden är lång blir det en fördröjning. Då är det lätt att två personer börjar prata samtidigt.",
+    "explanationJa": "{応答時間|おうとうじかん}が{長|なが}いと{遅延|ちえん}が{起|お}き、{二人|ふたり}が{同時|どうじ}に{話|はな}し{始|はじ}めやすくなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför kan internet bli segt under en stor match, enligt texten?",
+    "options": [
+     "Svarstiden blir alltid kortare",
+     "Datorspel stänger av nätet",
+     "Filmen hämtar för lite data",
+     "Tjänsten kan bli överbelastad"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En tjänst på nätet kan vara överbelastad när för många använder den samtidigt, till exempel när en stor match visas på nätet.",
+    "explanationJa": "{大|おお}きな{試合|しあい}のときなど、{大勢|おおぜい}が{同時|どうじ}に{使|つか}うと、サービスに{負担|ふたん}がかかりすぎることがあります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om problem med film, samtal och spel på nätet, och vad ni gör när det hackar.",
+  "discussionPoints": [
+   "När har du senast haft ett videosamtal som hackade? Vad gjorde ni?",
+   "Vad är värst för dig: att filmen buffrar eller att ljudet kommer med fördröjning?",
+   "Spelar du datorspel på nätet? Märker du skillnad på svarstiden?",
+   "Vilka saker följer du i realtid, till exempel bussar eller matcher?"
+  ]
+ },
+ "standard": 2
+}

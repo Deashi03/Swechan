@@ -1,24 +1,31 @@
 {
  "id": "m.studievagledning",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Studievägledning",
- "titleJa": "{履修相談|りしゅうそうだん}",
- "descriptionSv": "Du lär dig hur man söker till universitetet i Sverige och vilken hjälp man kan få på vägen: vad behörighet och urval betyder, när och hur man söker, hur antagningen fungerar och hur man kan få tillgodoräkna studier från ett annat land.",
- "descriptionJa": "スウェーデンの{大学|だいがく}への{出願|しゅつがん}のしかたと、そのときに{受|う}けられる{支援|しえん}について{学|まな}びます。{入学資格|にゅうがくしかく}や{選抜|せんばつ}の{意味|いみ}、いつどうやって{出願|しゅつがん}するか、{合否|ごうひ}がどう{決|き}まるか、そして{外国|がいこく}での{学習|がくしゅう}をどうすれば{単位|たんい}として{認|みと}めてもらえるかがわかるようになります。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Studievägledning och behörighet",
+ "titleJa": "{履修相談|りしゅうそうだん}と{入学資格|にゅうがくしかく}",
+ "descriptionSv": "Lär dig var man kan få hjälp när man ska välja utbildning, vad man behöver för att få söka till universitetet och vilka frågor studenter ofta har.",
+ "descriptionJa": "{教育課程|きょういくかてい}を{選|えら}ぶときにどこで{助|たす}けてもらえるか、{大学|だいがく}に{出願|しゅつがん}するために{何|なに}が{必要|ひつよう}か、そして{学生|がくせい}がよく{持|も}つ{疑問|ぎもん}について{学|まな}びます。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
-  "universitet",
-  "ansökan"
+  "universitet"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.examensarbete"
+  "m.handledning-och-slutseminarium"
  ],
  "related": [],
- "recommendedOrder": 1617,
+ "recommendedOrder": 1600.093,
  "words": [
+  {
+   "senseId": "s.opposition.2",
+   "active": true
+  },
+  {
+   "senseId": "s.uppdragsgivare.1",
+   "active": true
+  },
   {
    "senseId": "s.studievägledning.1",
    "active": true
@@ -33,7 +40,7 @@
   },
   {
    "senseId": "s.vägledningssamtal.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.studieval.1",
@@ -50,156 +57,90 @@
   {
    "senseId": "s.särskild-behörighet.1",
    "active": true
-  },
-  {
-   "senseId": "s.ansökan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sista-ansökningsdag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.högskoleprov.1",
-   "active": true
-  },
-  {
-   "senseId": "s.urval.2",
-   "active": true
-  },
-  {
-   "senseId": "s.antagning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.antagningsbesked.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bli-antagen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reservplats.1",
-   "active": true
-  },
-  {
-   "senseId": "s.studieuppehåll.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillgodoräkna.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hos studievägledaren",
+  "titleSv": "Att välja rätt",
   "paragraphs": [
-   "Yuki kommer från Kyoto och har bott i Sverige i tre år. Hon har läst svenska och vill nu börja på universitetet. Men hon vet inte vilken utbildning hon ska välja. Studievalet känns svårt, så hon bokar ett vägledningssamtal hos en studievägledare. Studievägledning kostar inget.",
-   "Studievägledaren heter Per. Han frågar vad Yuki är intresserad av. – Jag vill jobba med människor, kanske som psykolog, säger hon. Per förklarar att psykologprogrammet är populärt och att det är svårt att komma in. Först måste man ha grundläggande behörighet. Programmet kräver också särskild behörighet, bland annat i matte.",
-   "Yuki har studerat två år på ett universitet i Japan. Per säger att hon kan ansöka om att få tillgodoräkna några av kurserna. Sedan visar han hur man gör en ansökan på nätet. Sista ansökningsdag för hösten är den 15 april.",
-   "Om det är många sökande görs ett urval. Det är lättare att bli antagen med höga betyg eller ett bra resultat på högskoleprovet. Per tycker att Yuki ska skriva provet nu i vår. Hon kan också söka några andra utbildningar, om hon inte kommer in på psykologprogrammet.",
-   "I juli, efter antagningen, kommer antagningsbeskedet. Yuki har fått en reservplats på psykologprogrammet, men hon har blivit antagen till ett program i socialt arbete. Hon bestämmer sig för att börja där. Per har sagt att man kan ta studieuppehåll om man behöver en paus senare. – Det var bra att Per vägledde mig, tänker hon."
+   "Många studenter vet inte vad de ska läsa. Då kan de få studievägledning. Alla svenska universitet har studievägledare, som vet mycket om kurser, utbildningar och regler. Studievägledaren bestämmer inte åt studenten, utan vägleder och hjälper studenten att tänka själv.",
+   "Man kan boka ett vägledningssamtal, ofta på nätet. Ett sådant samtal tar ungefär en timme. Studievägledaren frågar vad man är intresserad av och vad man vill bli. Det är bra att skriva ner sina frågor innan, så att man får hjälp med sitt studieval.",
+   "En vanlig fråga gäller behörighet. För att alls få söka till universitetet behöver man grundläggande behörighet, oftast godkända betyg från gymnasiet. Många utbildningar vill också att man har särskild behörighet, alltså vissa extra kurser. Den som vill läsa medicin måste till exempel ha läst mer kemi och biologi.",
+   "Studievägledaren kan också svara på frågor om examensarbetet. Vissa studenter gör sitt arbete åt en uppdragsgivare, till exempel ett företag eller en kommun. Det kan leda till ett jobb efter examen.",
+   "Andra vill veta hur ett slutseminarium går till. Där har varje uppsats en opposition: en annan student har läst texten noga och ställer frågor om den inför gruppen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför bokar Yuki tid hos en studievägledare?",
+    "focus": "detail",
+    "promptSv": "Vad gör en studievägledare?",
     "options": [
-     "Hon vet inte vilken utbildning hon ska välja",
-     "Hon vill ta studieuppehåll",
-     "Hon har blivit underkänd",
-     "Hon vill byta universitet i Japan"
+     "Bestämmer vad studenten ska läsa",
+     "Skriver studentens uppsats",
+     "Hjälper studenten att tänka själv",
+     "Ger betyg på kurser"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Men hon vet inte vilken utbildning hon ska välja …",
-    "explanationJa": "どの{課程|かてい}を{選|えら}べばよいかわからないからです。"
+    "correctIndex": 2,
+    "explanationSv": "Studievägledaren bestämmer inte åt studenten, utan vägleder och hjälper studenten att tänka själv.",
+    "explanationJa": "アドバイザーは{学生|がくせい}の{代|か}わりに{決|き}めず、{学生|がくせい}が{自分|じぶん}で{考|かんが}えられるよう{手助|てだす}けします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken särskild behörighet kräver psykologprogrammet?",
-    "options": [
-     "Bara japanska",
-     "Ingen alls",
-     "Bara kemi och biologi",
-     "Bland annat matte"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Programmet kräver också särskild behörighet, bland annat i matte.",
-    "explanationJa": "{数学|すうがく}などの{特別入学資格|とくべつにゅうがくしかく}が{必要|ひつよう}です。"
+    "statementSv": "Ett vägledningssamtal tar ungefär en timme.",
+    "correct": true,
+    "explanationSv": "Ett sådant samtal tar ungefär en timme.",
+    "explanationJa": "{相談|そうだん}の{面談|めんだん}はだいたい1{時間|じかん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad kan Yuki göra med kurserna från Japan?",
+    "promptSv": "Vad behöver alla för att få söka till universitetet?",
     "options": [
-     "Skriva dem på högskoleprovet",
-     "Byta dem mot en reservplats",
-     "Sälja dem till andra studenter",
-     "Ansöka om att tillgodoräkna dem"
+     "Särskild behörighet",
+     "Grundläggande behörighet",
+     "En uppdragsgivare",
+     "En opposition"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Per säger att hon kan ansöka om att få tillgodoräkna några av kurserna.",
-    "explanationJa": "いくつかの{科目|かもく}を{認定|にんてい}してもらうよう{申請|しんせい}できます。"
+    "correctIndex": 1,
+    "explanationSv": "För att alls få söka till universitetet behöver man grundläggande behörighet, oftast godkända betyg från gymnasiet.",
+    "explanationJa": "{大学|だいがく}に{出願|しゅつがん}するには、まず{基礎入学資格|きそにゅうがくしかく}が{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sista ansökningsdag för hösten är den 15 april.",
-    "correct": true,
-    "explanationSv": "Sista ansökningsdag för hösten är den 15 april.",
-    "explanationJa": "{秋学期|あきがっき}の{締|し}め{切|き}りは4{月|がつ}15{日|にち}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Yuki börjar på psykologprogrammet i höst.",
-    "correct": false,
-    "explanationSv": "Hon har fått en reservplats på psykologprogrammet, men hon har blivit antagen till ett program i socialt arbete. Hon bestämmer sig för att börja där.",
-    "explanationJa": "{心理学|しんりがく}の{課程|かてい}は{補欠|ほけつ}で、ソーシャルワークの{課程|かてい}に{進|すす}むことにしました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Anmälan till högskoleutbildning görs via antagning.se (Universitets- och högskolerådet); sista anmälningsdag till höstterminen är den 15 april och till vårterminen den 15 oktober.",
-    "source": "Universitets- och högskolerådet (antagning.se, studera.nu)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "Den som inte har läst mer kemi och biologi kan inte börja läsa medicin direkt.",
+    "correct": true,
+    "explanationSv": "Den som vill läsa medicin måste till exempel ha läst mer kemi och biologi.",
+    "explanationJa": "{医学|いがく}には{化学|かがく}と{生物|せいぶつ}の{特別入学資格|とくべつにゅうがくしかく}が{必要|ひつよう}なので、それがないとすぐには{始|はじ}められません。"
    },
    {
-    "text": "Högskoleprovet ges en gång på våren och en gång på hösten. Resultatet gäller i åtta år, provet kan skrivas obegränsat antal gånger och det bästa resultatet räknas.",
-    "source": "Uppsala universitet (uu.se), sidan om högskoleprovet; Stockholms universitet (su.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Regler om behörighet och urval finns i högskoleförordningen 7 kap., och regler om tillgodoräknande i 6 kap. 6–8 §§.",
-    "source": "Högskoleförordningen (1993:100)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Psykologprogrammet kräver särskild behörighet, bland annat i matematik och samhällskunskap; kraven kan variera mellan lärosätena.",
-    "source": "Universitets- och högskolerådet (antagning.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Företaget är … för hennes exjobb.”",
+    "options": [
+     "studievägledare",
+     "uppdragsgivare",
+     "opposition",
+     "behörighet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vissa studenter gör sitt arbete åt en uppdragsgivare, till exempel ett företag eller en kommun.",
+    "explanationJa": "{卒業研究|そつぎょうけんきゅう}を{頼|たの}む{会社|かいしゃ}は「uppdragsgivare（{依頼主|いらいぬし}）」です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att välja och söka utbildning.",
+  "scenarioSv": "Ni pratar om hur man väljer utbildning.",
   "discussionPoints": [
-   "Har du någon gång fått hjälp av en studievägledare eller liknande?",
-   "Vad är svårast med ett studieval?",
-   "Vad tycker du om att man kan komma in på universitetet med högskoleprovet?",
-   "Hur går antagningen till universitetet till i Japan?"
+   "Vem hjälpte dig när du valde utbildning?",
+   "Skulle du vilja boka ett vägledningssamtal? Vad skulle du fråga om?",
+   "Finns det något som liknar behörighet för att komma in på universitetet i Japan?",
+   "Vad är viktigast för dig när du gör ett studieval?"
   ]
  },
  "standard": 2

@@ -1,0 +1,148 @@
+{
+ "id": "m.att-automatisera-med-loopar",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Att automatisera med loopar",
+ "titleJa": "ループによる{自動化|じどうか}",
+ "descriptionSv": "Lär dig förklara hur en loop låter datorn göra samma arbete många gånger, hur en räknare styr loopen och hur man hoppar över eller stoppar ett steg.",
+ "descriptionJa": "ループでコンピューターに{同|おな}じ{作業|さぎょう}を{何度|なんど}もさせるしくみ、カウンターがループをどう{制御|せいぎょ}するか、そして{手順|てじゅん}をとばしたり{止|と}めたりする{方法|ほうほう}を{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A02-T01",
+ "tags": [
+  "programmering",
+  "teknik",
+  "datorer"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.loopar-och-iteration"
+ ],
+ "related": [],
+ "recommendedOrder": 3810.079,
+ "words": [
+  {
+   "senseId": "s.köra.3",
+   "active": true
+  },
+  {
+   "senseId": "s.räknare.2",
+   "active": true
+  },
+  {
+   "senseId": "s.öka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.minska.1",
+   "active": true
+  },
+  {
+   "senseId": "s.så-länge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avbryta.2",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-igenom.2",
+   "active": true
+  },
+  {
+   "senseId": "s.hoppa-över.1",
+   "active": true
+  },
+  {
+   "senseId": "s.repetitiv.1",
+   "active": true
+  },
+  {
+   "senseId": "s.automatisera.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Låt datorn göra jobbet",
+  "paragraphs": [
+   "Många uppgifter är repetitiva. Man gör samma sak om och om igen, till exempel skickar samma mejl till hundra kunder. Sådana uppgifter är tråkiga för människor men lätta för en dator. Med en loop kan man automatisera dem, alltså låta datorn göra arbetet.",
+   "En loop fortsätter så länge ett villkor är sant. Ofta använder man en räknare, en variabel som håller reda på hur många gånger loopen har gått runt. Räknaren börjar på noll och ökar med ett varje gång. När räknaren når hundra blir villkoret falskt, och loopen slutar.",
+   "En räknare kan också minska. Tänk dig en klocka som räknar ner från tio till noll. Då börjar räknaren på tio och minskar med ett varje sekund.",
+   "Ibland vill man inte göra samma sak för alla. Om en kund inte har beställt något kan loopen hoppa över den kunden och gå vidare till nästa. Och om något går fel kan koden avbryta arbetet innan det är klart.",
+   "Innan man kör koden är det klokt att gå igenom den rad för rad. Ett litet fel kan göra att loopen aldrig slutar. Då fortsätter datorn tills någon stoppar den."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad gör en räknare i en loop?",
+    "options": [
+     "Håller reda på hur många gånger loopen har gått runt",
+     "Skickar mejl till kunderna",
+     "Stänger av datorn",
+     "Skriver ny kod"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ofta använder man en räknare, en variabel som håller reda på hur många gånger loopen har gått runt.",
+    "explanationJa": "カウンターは、ループが{何回|なんかい}{回|まわ}ったかを{記録|きろく}する{変数|へんすう}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En räknare kan bara öka.",
+    "correct": false,
+    "explanationSv": "En räknare kan också minska.",
+    "explanationJa": "カウンターは{減|へ}ることもあります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Kunden har inte beställt något, så loopen … den kunden.”",
+    "options": [
+     "kör",
+     "hoppar över",
+     "ökar",
+     "går igenom"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om en kund inte har beställt något kan loopen hoppa över den kunden och gå vidare till nästa.",
+    "explanationJa": "{何|なに}も{注文|ちゅうもん}していない{客|きゃく}は「hoppa över（とばす）」して、{次|つぎ}に{進|すす}みます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Om villkoret är ”räknaren är mindre än hundra”, slutar loopen när räknaren når hundra.",
+    "correct": true,
+    "explanationSv": "När räknaren når hundra blir villkoret falskt, och loopen slutar.",
+    "explanationJa": "カウンターが100になると{条件|じょうけん}が{偽|ぎ}になり、ループは{終|お}わります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är det klokt att gå igenom koden innan man kör den?",
+    "options": [
+     "Datorn kan inte läsa kod annars",
+     "Ett litet fel kan göra att loopen aldrig slutar",
+     "Räknaren måste börja på tio",
+     "Loopen blir annars för snabb"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Ett litet fel kan göra att loopen aldrig slutar.",
+    "explanationJa": "{小|ちい}さな{間違|まちが}いのせいで、ループが{終|お}わらなくなることがあるからです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om tråkiga och repetitiva uppgifter och om vad datorer kan göra åt oss.",
+  "discussionPoints": [
+   "Vilka repetitiva uppgifter gör du varje vecka?",
+   "Vilka av dem skulle du vilja automatisera?",
+   "Vilka yrken tror du att datorer kommer att ta över? Vilka kommer de aldrig att ta över?",
+   "Hoppar du ibland över saker som du borde göra? Vilka?"
+  ]
+ },
+ "standard": 2
+}

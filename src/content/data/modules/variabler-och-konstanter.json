@@ -1,23 +1,52 @@
 {
  "id": "m.variabler-och-konstanter",
- "contentVersion": 12,
- "updatedAt": "2026-12-12",
- "titleSv": "Variabler och konstanter",
- "titleJa": "{変数|へんすう}と{定数|ていすう}",
- "descriptionSv": "Lär dig hur man använder bokstäver i stället för tal, vad som skiljer en variabel från en konstant och hur man räknar ut värdet av ett uttryck, till exempel en mobilräkning.",
- "descriptionJa": "{数|かず}の{代|か}わりに{文字|もじ}を{使|つか}う{方法|ほうほう}、{変数|へんすう}と{定数|ていすう}の{違|ちが}い、そして{携帯電話|けいたいでんわ}の{料金|りょうきん}のような{式|しき}の{値|あたい}の{計算|けいさん}のしかたを{学|まな}びます。",
- "categoryId": "R06-A01-T03",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Priser, värde och algebra",
+ "titleJa": "{値段|ねだん}、{価値|かち}、{代数|だいすう}",
+ "descriptionSv": "Lär dig beskriva hur priser och värden ändras, förklara hur ränta på ränta fungerar och skriva en sådan förändring med en bokstav.",
+ "descriptionJa": "{値段|ねだん}や{価値|かち}がどう{変|か}わるかを{説明|せつめい}し、{複利|ふくり}のしくみを{理解|りかい}して、その{変化|へんか}を{文字|もじ}を{使|つか}って{書|か}けるようになります。",
+ "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
+  "procent",
   "algebra"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.procentuell-forandring"
  ],
  "related": [],
- "recommendedOrder": 3121,
+ "recommendedOrder": 3100.115,
  "words": [
+  {
+   "senseId": "s.jämfört-med.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ordinarie-pris.1",
+   "active": true
+  },
+  {
+   "senseId": "s.prissänkning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.prisökning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värdeökning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värdeminskning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ränta-på-ränta.1",
+   "active": true
+  },
   {
    "senseId": "s.algebra.1",
    "active": true
@@ -29,146 +58,90 @@
   {
    "senseId": "s.värde.2",
    "active": true
-  },
-  {
-   "senseId": "s.variabel.2",
-   "active": true
-  },
-  {
-   "senseId": "s.konstant.1",
-   "active": true
-  },
-  {
-   "senseId": "s.algebraiskt-uttryck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.beteckna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.utelämna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.variera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bero-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sätta-in.2",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.valfri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kostnad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fast-avgift.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rörlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.abstrakt.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Algebra i mobilen",
+  "titleSv": "Priser, värde och algebra",
   "paragraphs": [
-   "Lina har börjat läsa matematik på komvux. Den här veckan handlar det om algebra. Läraren säger att algebra kan kännas abstrakt i början, men att man använder den i vardagen hela tiden.",
-   "Ett exempel är Linas mobil. Hon betalar en fast avgift på 99 kronor i månaden. Dessutom betalar hon 5 kronor för varje minut som hon ringer till Japan. Den delen av kostnaden är rörlig, eftersom den varierar från månad till månad.",
-   "I algebra använder man en bokstav för det som kan ändras. Lina betecknar antalet minuter med x. Då kan hela kostnaden skrivas som det algebraiska uttrycket 99 + 5x. Mellan 5 och x står inget tecken för gånger. Man brukar utelämna det, så 5x betyder 5 · x.",
-   "I uttrycket är x en variabel, eftersom värdet kan variera. Talet 99 är en konstant: det är alltid detsamma. Hur mycket Lina betalar beror på x.",
-   "För att räkna ut kostnaden kan man sätta in ett värde för x. En månad ringde Lina 20 minuter. Då blev kostnaden 99 + 5 · 20 = 199 kronor. – Prova nu själv med ett valfritt tal, säger läraren."
+   "I affären står det ofta ett ordinarie pris och ett nytt pris. Om en jacka har ordinarie pris 800 kronor och nu kostar 600 kronor, är prissänkningen 200 kronor. Jämfört med ordinarie pris är det 25 procent billigare.",
+   "Motsatsen är en prisökning. Om kaffet går upp från 50 till 55 kronor, är prisökningen 5 kronor, alltså 10 procent.",
+   "Även saker som man äger kan ändra värde. En lägenhet kan få en värdeökning, så att den är mer värd i dag än när man köpte den. En ny bil får i stället en värdeminskning, eftersom den blir äldre.",
+   "När man sparar pengar på banken får man ränta. Det blir ränta på ränta: nästa år får man ränta även på den ränta som man redan har fått. Om man sparar 1 000 kronor med 10 procents ränta, har man 1 100 kronor efter ett år och 1 210 kronor efter två år.",
+   "I algebra räknar man med bokstäver i stället för bara siffror. Om man inte vet ett pris, kan man kalla det x. Om x har värdet 50, blir 2x lika med 100. En prisökning med 10 procent kan man skriva som 1,1x, och det gäller för alla priser."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur stor är den fasta avgiften?",
+    "promptSv": "Hur stor är prissänkningen på jackan?",
     "options": [
-     "5 kronor i månaden",
-     "119 kronor i månaden",
-     "99 kronor i månaden",
-     "4 kronor i månaden"
+     "200 kronor",
+     "600 kronor",
+     "800 kronor",
+     "25 kronor"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hon betalar en fast avgift på 99 kronor i månaden.",
-    "explanationJa": "{基本料金|きほんりょうきん}は{月|つき}99クローナです。"
+    "correctIndex": 0,
+    "explanationSv": "Om en jacka har ordinarie pris 800 kronor och nu kostar 600 kronor, är prissänkningen 200 kronor.",
+    "explanationJa": "800クローナから600クローナになったので、{値下|ねさ}げは200クローナです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför är x en variabel i uttrycket 99 + 5x?",
-    "options": [
-     "Värdet är alltid 99",
-     "Det är ett tecken för gånger",
-     "Värdet kan variera",
-     "Det är priset för en månad"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "I uttrycket är x en variabel, eftersom värdet kan variera.",
-    "explanationJa": "xの{値|あたい}は{変|か}わることができるからです。"
+    "focus": "inference",
+    "statementSv": "En ny bil är oftast mer värd efter några år.",
+    "correct": false,
+    "explanationSv": "En ny bil får i stället en värdeminskning, eftersom den blir äldre.",
+    "explanationJa": "{新|あたら}しい{車|くるま}は{古|ふる}くなるので、{価値|かち}が{下|さ}がります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kostade mobilen den månad då Lina ringde 20 minuter?",
+    "focus": "inference",
+    "promptSv": "Hur mycket har man efter ett år, om man sparar 2 000 kronor med 10 procents ränta?",
     "options": [
-     "99 kronor",
-     "199 kronor",
-     "104 kronor",
-     "100 kronor"
+     "2 010 kronor",
+     "2 100 kronor",
+     "2 420 kronor",
+     "2 200 kronor"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Då blev kostnaden 99 + 5 · 20 = 199 kronor.",
-    "explanationJa": "99 + 5 × 20 = 199クローナです。"
+    "correctIndex": 3,
+    "explanationSv": "Om man sparar 1 000 kronor med 10 procents ränta, har man 1 100 kronor efter ett år och 1 210 kronor efter två år.",
+    "explanationJa": "2000クローナの10パーセントは200クローナなので、1{年後|ねんご}は2200クローナです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "statementSv": "I uttrycket 99 + 5x är 99 en konstant.",
-    "correct": true,
-    "explanationSv": "Talet 99 är en konstant: det är alltid detsamma.",
-    "explanationJa": "99はいつも{同|おな}じなので{定数|ていすう}です。"
+    "promptSv": "Vilket ord passar? ”Om x har … 4, blir 3x lika med 12.”",
+    "options": [
+     "bokstaven",
+     "algebran",
+     "priset",
+     "värdet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om x har värdet 50, blir 2x lika med 100.",
+    "explanationJa": "{文字|もじ}が{表|あらわ}す{数|かず}は「värde（{値|あたい}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Lina betalar lika mycket för mobilen varje månad.",
+    "focus": "detail",
+    "statementSv": "I algebra räknar man bara med siffror.",
     "correct": false,
-    "explanationSv": "Den delen av kostnaden är rörlig, eftersom den varierar från månad till månad.",
-    "explanationJa": "{使|つか}った{量|りょう}によって{料金|りょうきん}の{一部|いちぶ}が{変|か}わります。"
+    "explanationSv": "I algebra räknar man med bokstäver i stället för bara siffror.",
+    "explanationJa": "{代数学|だいすうがく}では、{数字|すうじ}だけでなく{文字|もじ}も{使|つか}って{計算|けいさん}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att räkna med bokstäver och om fasta och rörliga kostnader i vardagen.",
+  "scenarioSv": "Ni pratar om priser som ändras och om att spara pengar.",
   "discussionPoints": [
-   "Vilka av dina kostnader är fasta, och vilka är rörliga?",
-   "Tycker du att algebra känns abstrakt?",
-   "Hur skulle du skriva din egen mobilkostnad som ett algebraiskt uttryck?",
-   "Läste du algebra i skolan i Japan? Hur var det?"
+   "Brukar du vänta på en prissänkning innan du köper något dyrt?",
+   "Vilka prisökningar har du märkt under det senaste året?",
+   "Vad tror du är bäst: att spara pengar på banken eller att köpa något som kan få en värdeökning?",
+   "Tyckte du om algebra i skolan? Varför eller varför inte?"
   ]
  },
  "standard": 2

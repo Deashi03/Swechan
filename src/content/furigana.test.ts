@@ -27,11 +27,11 @@ describe('content validator catches real problems', () => {
     const base = loadBundledContent();
     const raw = { ...base, moduleIndex: undefined, loadBody: undefined, modules: structuredClone(loadAllModuleBodiesEager()), dictionaries: structuredClone(base.dictionaries) };
     const mod = (raw.modules as { id: string; reading: { paragraphs: string[] } }[]).find((x) => x.id === 'm.atomer-molekyler')!;
-    mod.reading.paragraphs = mod.reading.paragraphs.map((p) => p.replace(/molekyl\w*/g, 'sak'));
+    mod.reading.paragraphs = mod.reading.paragraphs.map((p) => p.replace(/neutron\w*/gi, 'sak'));
     const dict = (raw.dictionaries as { entries: { senses: { defJa: string }[] }[] }[])[0]!;
     dict.entries[0]!.senses[0]!.defJa = '漢字だけ';
     const issues = validateContent(new ContentRepository(raw));
-    expect(issues.some((i) => i.message.includes('"molekyl" saknas'))).toBe(true);
+    expect(issues.some((i) => i.message.includes('"neutron" saknas'))).toBe(true);
     expect(issues.some((i) => i.message.includes('Kanji utan furigana'))).toBe(true);
   });
 

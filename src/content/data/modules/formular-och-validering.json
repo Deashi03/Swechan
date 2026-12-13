@@ -1,23 +1,56 @@
 {
  "id": "m.formular-och-validering",
- "contentVersion": 7,
- "updatedAt": "2026-12-12",
- "titleSv": "Formulär och validering",
- "titleJa": "フォームと{入力|にゅうりょく}チェック",
- "descriptionSv": "Du lär dig att tala om formulär på webben: hur man väljer och skriver in uppgifter, vad som måste fyllas i och vad som händer när datorn kontrollerar att allt är rätt.",
- "descriptionJa": "ウェブのフォームについて{話|はな}す{言葉|ことば}を{学|まな}びます。{情報|じょうほう}の{選|えら}び{方|かた}や{入力|にゅうりょく}のしかた、{必|かなら}ず{記入|きにゅう}する{欄|らん}、そしてコンピューターが{入力|にゅうりょく}{内容|ないよう}をチェックするときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Webbsidor i mobilen",
+ "titleJa": "スマホで{見|み}るウェブページ",
+ "descriptionSv": "Lär dig beskriva vad som händer med en webbsida när den visas i mobilen, och vad som gör ett formulär lätt eller svårt att använda.",
+ "descriptionJa": "ウェブページがスマホで{表示|ひょうじ}されるときに{何|なに}が{起|お}こるか、そしてフォームが{使|つか}いやすいか{使|つか}いにくいかを{決|き}めるものは{何|なに}かを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
-  "programmering",
-  "webb"
+  "webb",
+  "design",
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
   "m.responsiv-design"
  ],
  "related": [],
- "recommendedOrder": 3825,
+ "recommendedOrder": 3810.147,
  "words": [
+  {
+   "senseId": "s.bredd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brytpunkt.2",
+   "active": true
+  },
+  {
+   "senseId": "s.stående-läge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.liggande-läge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hamburgermeny.1",
+   "active": true
+  },
+  {
+   "senseId": "s.radbrytning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.zooma.1",
+   "active": true
+  },
+  {
+   "senseId": "s.användarupplevelse.1",
+   "active": true
+  },
   {
    "senseId": "s.formulär.1",
    "active": true
@@ -25,150 +58,90 @@
   {
    "senseId": "s.fält.2",
    "active": true
-  },
-  {
-   "senseId": "s.fylla-i.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inmatning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.platshållartext.1",
-   "active": false
-  },
-  {
-   "senseId": "s.obligatorisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.asterisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kryssruta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.alternativknapp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rullgardinsmeny.1",
-   "active": true
-  },
-  {
-   "senseId": "s.e-postadress.1",
-   "active": true
-  },
-  {
-   "senseId": "s.validering.2",
-   "active": true
-  },
-  {
-   "senseId": "s.ogiltig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felmeddelande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rätta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skicka-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bekräftelse.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Ett formulär för bokningar",
+  "titleSv": "Ett formulär i mobilen",
   "paragraphs": [
-   "Elin vill att kunderna ska kunna boka bord på webbplatsen. Saki bygger ett formulär med fält för namn, e-postadress och telefonnummer. I varje tomt fält står en grå platshållartext, till exempel ”Skriv ditt namn här”.",
-   "Namn och e-postadress är obligatoriska, och bredvid dem står en asterisk. Antal personer väljer man i en rullgardinsmeny, och tiden väljer man med alternativknappar: lunch eller middag. Längst ner finns en kryssruta för den som vill ha Elins nyhetsbrev.",
-   "Lars påminner om validering. Webbläsaren kan kontrollera att e-postadressen har ett @, men servern måste också kontrollera all inmatning. Annars kan någon skicka in fel uppgifter eller farlig kod.",
-   "Saki testar formuläret. Hon skriver ett telefonnummer med bokstäver. Ett felmeddelande visar att numret är ogiltigt. Hon rättar numret och fyller i resten av formuläret.",
-   "När hon skickar in formuläret kommer en bekräftelse: ”Tack! Ditt bord är bokat.” Samtidigt får Elin ett mejl om bokningen. – Äntligen behöver jag inte svara i telefon hela dagen, säger hon."
+   "En restaurang vill att kunderna ska kunna boka bord på webbplatsen. Sara bygger sidan. Hon gör ett formulär med fyra fält: namn, telefonnummer, dag och tid. I datorn ser formuläret bra ut. Men de flesta kunder kommer att boka i mobilen, så Sara måste testa där också.",
+   "En mobil har mycket mindre bredd än en dator. Därför sätter Sara en brytpunkt. När sidan är smalare än brytpunkten byts layouten: de två kolumnerna läggs under varandra, och menyn göms bakom en hamburgermeny med tre korta streck.",
+   "Sedan håller hon mobilen i stående läge. Rubriken är så lång att radbrytningen hamnar mitt i ett namn, och det ser konstigt ut. Hon gör rubriken kortare. När hon vrider mobilen till liggande läge blir sidan bredare, men nu täcker tangentbordet nästan hela formuläret när hon skriver.",
+   "Till sist ber Sara en kollega att boka ett bord. Kollegan märker att texten i fälten är så liten att hon måste zooma in för att läsa den. Det är ett tecken på dålig användarupplevelse. En kund som måste zooma, leta efter knappar eller skriva samma sak två gånger lämnar ofta sidan utan att boka.",
+   "Sara gör texten större och testar igen. Nu går det att boka ett bord på en halv minut, både i datorn och i mobilen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står i de tomma fälten?",
+    "promptSv": "Hur många fält har formuläret?",
     "options": [
-     "Ett felmeddelande",
-     "En asterisk",
-     "En grå platshållartext",
-     "En länk"
+     "Två",
+     "Fyra",
+     "Tre",
+     "Fem"
     ],
-    "correctIndex": 2,
-    "explanationSv": "I varje tomt fält står en grå platshållartext …",
-    "explanationJa": "{空|から}の{入力欄|にゅうりょくらん}には、{薄|うす}いプレースホルダーが{表示|ひょうじ}されています。"
+    "correctIndex": 1,
+    "explanationSv": "Hon gör ett formulär med fyra fält: namn, telefonnummer, dag och tid.",
+    "explanationJa": "フォームには、{名前|なまえ}、{電話番号|でんわばんごう}、{日|ひ}、{時間|じかん}の{四|よっ}つの{入力欄|にゅうりょくらん}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur väljer man antal personer?",
-    "options": [
-     "I en rullgardinsmeny",
-     "Med en kryssruta",
-     "Med alternativknappar",
-     "I ett popupfönster"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Antal personer väljer man i en rullgardinsmeny …",
-    "explanationJa": "{人数|にんずう}はドロップダウンメニューで{選|えら}びます。"
+    "statementSv": "När sidan är smalare än brytpunkten göms menyn bakom en hamburgermeny.",
+    "correct": true,
+    "explanationSv": "När sidan är smalare än brytpunkten byts layouten: de två kolumnerna läggs under varandra, och menyn göms bakom en hamburgermeny med tre korta streck.",
+    "explanationJa": "ブレークポイントより{狭|せま}いと、メニューはハンバーガーメニューの{中|なか}に{隠|かく}れます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste servern också kontrollera inmatningen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag håller mobilen i … när jag läser, så att den är högre än den är bred.”",
     "options": [
-     "Annars kan någon skicka in fel uppgifter eller farlig kod",
-     "Webbläsaren är för långsam",
-     "Elin vill läsa allt först",
-     "Formuläret är för långt"
+     "liggande läge",
+     "brytpunkt",
+     "radbrytning",
+     "stående läge"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Annars kan någon skicka in fel uppgifter eller farlig kod.",
-    "explanationJa": "サーバーでもチェックしないと、{間違|まちが}ったデータや{危険|きけん}なコードが{送|おく}られてしまうおそれがあるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Sedan håller hon mobilen i stående läge.",
+    "explanationJa": "{縦|たて}が{横|よこ}より{長|なが}い{向|む}きは「stående läge（{縦向|たてむ}き）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Saki skriver ett telefonnummer med bokstäver.",
-    "correct": true,
-    "explanationSv": "Hon skriver ett telefonnummer med bokstäver.",
-    "explanationJa": "サキはわざと{文字|もじ}の{入|はい}った{電話番号|でんわばんごう}を{入力|にゅうりょく}しました。"
+    "focus": "inference",
+    "statementSv": "Att kunden måste zooma in för att läsa är ett gott tecken.",
+    "correct": false,
+    "explanationSv": "Det är ett tecken på dålig användarupplevelse.",
+    "explanationJa": "ズームしないと{読|よ}めないのは、ユーザー{体験|たいけん}が{悪|わる}いしるしです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Elin behöver svara i telefon lika mycket som förut.",
-    "correct": false,
-    "explanationSv": "– Äntligen behöver jag inte svara i telefon hela dagen, säger hon.",
-    "explanationJa": "エリンは、もう{一日中|いちにちじゅう}{電話|でんわ}に{出|で}なくてもよくなりました。"
+    "promptSv": "Varför testar Sara formuläret i mobilen?",
+    "options": [
+     "Datorn är trasig",
+     "Kollegan har ingen dator",
+     "Formuläret fungerar inte i datorn",
+     "De flesta kunder kommer att boka i mobilen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Men de flesta kunder kommer att boka i mobilen, så Sara måste testa där också.",
+    "explanationJa": "ほとんどのお{客|きゃく}さんはスマホで{予約|よやく}するので、スマホでも{確|たし}かめる{必要|ひつよう}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om formulär på nätet.",
+  "scenarioSv": "Ni pratar om att boka och beställa saker i mobilen.",
   "discussionPoints": [
-   "Vilka formulär fyller du i på nätet?",
-   "Vad gör du när ett formulär visar ett felmeddelande?",
-   "Brukar du klicka i kryssrutan för nyhetsbrev?",
-   "Vad gör ett formulär lätt eller svårt att fylla i?"
+   "Vad bokar eller beställer du oftast i mobilen?",
+   "Håller du mobilen i stående eller liggande läge när du läser? Och när du tittar på film?",
+   "Vad gör ett formulär lätt eller svårt att fylla i, tycker du?",
+   "Har du lämnat en sida för att den gav en dålig användarupplevelse? Vad hände?"
   ]
  },
  "standard": 2

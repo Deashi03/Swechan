@@ -1,24 +1,52 @@
 {
  "id": "m.motstand",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Motstånd",
- "titleJa": "{抵抗器|ていこうき}",
- "descriptionSv": "Motstånd som komponent och i vardagen: hur man läser värdet på ett motstånd och mäter det, varför ett motstånd behövs för att skydda en lysdiod, hur en ratt kan ändra resistansen och hur man känner igen farlig värme i uttag och sladdar.",
- "descriptionJa": "{部品|ぶひん}としての{抵抗器|ていこうき}と{日常|にちじょう}の{抵抗|ていこう}：{抵抗器|ていこうき}の{値|あたい}の{読|よ}み{方|かた}と{測|はか}り{方|かた}、LEDを{守|まも}るのになぜ{抵抗器|ていこうき}が{必要|ひつよう}か、つまみで{抵抗|ていこう}をどう{変|か}えられるか、そしてコンセントやコードの{危険|きけん}な{発熱|はつねつ}にどう{気|き}づくかを{学|まな}びます。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Elsäkerhet hemma",
+ "titleJa": "{家庭|かてい}の{電気|でんき}の{安全|あんぜん}",
+ "descriptionSv": "Lär dig förklara hur elen i en bostad skyddar människor, hur man hittar ett fel och vad man får göra själv.",
+ "descriptionJa": "{住|す}まいの{電気|でんき}が{人|ひと}をどのように{守|まも}るか、{故障|こしょう}をどう{見|み}つけるか、そして{自分|じぶん}でしてよいことは{何|なに}かを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T01",
  "tags": [
   "el",
-  "teknik",
-  "elektronik"
+  "säkerhet",
+  "teknik"
  ],
  "level": "B2",
  "prerequisites": [
   "m.spanning-och-strom"
  ],
  "related": [],
- "recommendedOrder": 3912,
+ "recommendedOrder": 3910.178,
  "words": [
+  {
+   "senseId": "s.elcentral.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jordfelsbrytare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lösa-ut.2",
+   "active": true
+  },
+  {
+   "senseId": "s.skarvsladd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elinstallation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.behörig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elektriker.1",
+   "active": true
+  },
   {
    "senseId": "s.motstånd.2",
    "active": true
@@ -30,166 +58,98 @@
   {
    "senseId": "s.multimeter.1",
    "active": true
-  },
-  {
-   "senseId": "s.mäta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ohm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.Ohms-lag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.färgkod.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reglage.1",
-   "active": true
-  },
-  {
-   "senseId": "s.potentiometer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skruva-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.begränsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värmeutveckling.1",
-   "active": false
-  },
-  {
-   "senseId": "s.glödtråd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.glöda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.element.1",
-   "active": true
-  },
-  {
-   "senseId": "s.glappkontakt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.varmgång.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Johan och motståndet",
+  "titleSv": "När strömmen går",
   "paragraphs": [
-   "Johan går en kurs om el på kvällarna. Den här veckan handlar det om motstånd. Läraren Karin visar en liten del med färgade ringar. – Färgkoden visar hur stor resistansen är, säger hon. Det här motståndet är på 220 ohm.",
-   "Johan ska koppla en lysdiod till ett batteri. Utan motstånd går det för mycket ström, och lysdioden går sönder. Motståndet begränsar strömmen. Med Ohms lag räknar Johan ut hur stort motstånd han behöver.",
-   "Sedan mäter han motståndet med en multimeter. Den visar 218 ohm, nästan exakt rätt. Karin visar också en potentiometer: när man vrider på den ändras resistansen, och lysdioden lyser svagare eller starkare. – Så fungerar många gamla volymrattar, säger hon. Man skruvar upp ljudet genom att ändra ett motstånd.",
-   "Motstånd ger alltid värmeutveckling. I en brödrost glöder tunna trådar, och elementet hemma blir varmt av samma skäl. I en gammal glödlampa blir glödtråden så varm att den lyser.",
-   "Hemma tittar Johan på sin mormors gamla bordslampa. Reglaget på sladden är brunt, och det luktar bränt. – Det är varmgång, säger Karin när han visar en bild. Troligen finns det en glappkontakt. Använd inte lampan förrän en elektriker har tittat på den."
+   "En kväll blir det plötsligt mörkt i Alis lägenhet. Han går ut i hallen och öppnar elcentralen. Säkringarna ser hela ut, men jordfelsbrytaren har löst ut. Den slår av strömmen på en bråkdel av en sekund om ström går åt fel håll, till exempel genom en människa.",
+   "Ali slår på jordfelsbrytaren igen, men efter en minut löser den ut en gång till. Han drar ut stickkontakten till en gammal skarvsladd på balkongen, och nu håller strömmen. Felet finns alltså i sladden eller i det som sitter i den.",
+   "Nästa dag kommer en elektriker. Hon tar fram en multimeter, en liten mätare som kan mäta spänning, ström och resistans. Resistans är hur svårt det är för strömmen att gå genom något. Mellan de två trådarna i en sladd ska resistansen vara mycket hög, eftersom ström inte ska kunna gå mellan dem. I den gamla skarvsladden är den låg. Sladden har blivit blöt och skadad.",
+   "Ali frågar om han själv kan sätta in ett nytt uttag på balkongen. – Nej, det är en elinstallation, säger elektrikern. Den ska göras av en behörig elektriker. Man får göra enkla saker själv, som att byta en säkring.",
+   "Till sist berättar hon att ordet motstånd har två betydelser. Det kan betyda samma sak som resistans. Men ett motstånd är också en liten del i till exempel en radio, som gör det svårare för strömmen att gå."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar färgkoden på ett motstånd?",
+    "promptSv": "Vad har löst ut i Alis elcentral?",
     "options": [
-     "Hur gammalt motståndet är",
-     "Vilken färg lampan får",
-     "Hur mycket motståndet kostar",
-     "Hur stor resistansen är"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "– Färgkoden visar hur stor resistansen är, säger hon.",
-    "explanationJa": "{色|いろ}の{帯|おび}は{抵抗|ていこう}の{大|おお}きさを{示|しめ}しています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför behöver lysdioden ett motstånd?",
-    "options": [
-     "Annars går det för mycket ström",
-     "Annars blir lysdioden för kall",
-     "Annars lyser den rött",
-     "Annars går batteriet inte att ladda"
+     "Jordfelsbrytaren",
+     "Alla säkringar",
+     "Multimetern",
+     "Uttaget"
     ],
     "correctIndex": 0,
-    "explanationSv": "Utan motstånd går det för mycket ström, och lysdioden går sönder.",
-    "explanationJa": "{抵抗器|ていこうき}がないと{電流|でんりゅう}が{流|なが}れすぎて、LEDが{壊|こわ}れてしまいます。"
+    "explanationSv": "Säkringarna ser hela ut, men jordfelsbrytaren har löst ut.",
+    "explanationJa": "ヒューズは{大丈夫|だいじょうぶ}そうでしたが、{漏電遮断器|ろうでんしゃだんき}が{落|お}ちていました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En multimeter kan bara mäta spänning.",
+    "correct": false,
+    "explanationSv": "Hon tar fram en multimeter, en liten mätare som kan mäta spänning, ström och resistans.",
+    "explanationJa": "マルチメーターは{電圧|でんあつ}、{電流|でんりゅう}、{抵抗|ていこう}を{測|はか}ることができます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer när man vrider på potentiometern?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Får jag sätta in uttaget själv?” ”Nej, det måste en … elektriker göra.”",
     "options": [
-     "Batteriet laddas",
-     "Resistansen ändras",
-     "Lysdioden byter färg",
-     "Multimetern stängs av"
+     "behörig",
+     "strömförande",
+     "jordad",
+     "skadad"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Karin visar också en potentiometer: när man vrider på den ändras resistansen, och lysdioden lyser svagare eller starkare.",
-    "explanationJa": "ポテンショメーターを{回|まわ}すと{抵抗|ていこう}が{変|か}わります。"
+    "correctIndex": 0,
+    "explanationSv": "Den ska göras av en behörig elektriker.",
+    "explanationJa": "{新|あたら}しいコンセントの{設置|せっち}は、{資格|しかく}のある{電気工事士|でんきこうじし}がしなければなりません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Multimetern visar att motståndet är helt fel.",
-    "correct": false,
-    "explanationSv": "Den visar 218 ohm, nästan exakt rätt.",
-    "explanationJa": "マルチメーターは218オームで、ほぼ{正|ただ}しい{値|あたい}でした。"
+    "focus": "inference",
+    "statementSv": "Strömmen håller när den gamla skarvsladden inte sitter i uttaget.",
+    "correct": true,
+    "explanationSv": "Han drar ut stickkontakten till en gammal skarvsladd på balkongen, och nu håller strömmen.",
+    "explanationJa": "{延長|えんちょう}コードのプラグを{抜|ぬ}くと、{電気|でんき}は{消|き}えなくなりました。{原因|げんいん}はコードにあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Johan borde inte använda mormors lampa just nu.",
-    "correct": true,
-    "explanationSv": "Använd inte lampan förrän en elektriker har tittat på den.",
-    "explanationJa": "{電気工事士|でんきこうじし}が{見|み}るまで、ランプを{使|つか}ってはいけません。"
+    "promptSv": "Vad visar den låga resistansen mellan trådarna?",
+    "options": [
+     "Att sladden är ny",
+     "Att uttaget är jordat",
+     "Att sladden är skadad",
+     "Att säkringen är för stor"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Mellan de två trådarna i en sladd ska resistansen vara mycket hög, eftersom ström inte ska kunna gå mellan dem.",
+    "explanationJa": "{二本|にほん}の{線|せん}の{間|あいだ}の{抵抗|ていこう}は{本来|ほんらい}とても{大|おお}きいはずなので、{低|ひく}いのはコードが{傷|いた}んでいるしるしです。"
    }
   ],
   "factSources": [
    {
-    "text": "Ohms lag säger att spänningen är resistansen gånger strömmen (U = R · I).",
-    "source": "Nationalencyklopedin, uppslagsordet Ohms lag",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Resistans mäts i enheten ohm (Ω), som har fått sitt namn efter Georg Simon Ohm.",
-    "source": "Nationalencyklopedin, uppslagsordet ohm",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Varma eller bruna uttag och stickkontakter är tecken på fel som kan leda till brand.",
-    "source": "Elsäkerhetsverket, råd om elsäkerhet hemma",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "text": "I Sverige får man själv göra enkla saker, som att byta en säkring, men nya uttag och annan elinstallation ska göras av ett registrerat elinstallationsföretag.",
+    "source": "Elsäkerhetsverket (elsakerhetsverket.se), ”Vad får jag göra själv?”",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om värme och motstånd i vardagens apparater.",
+  "scenarioSv": "Ni pratar om el hemma och om vad man får göra själv.",
   "discussionPoints": [
-   "Vilka apparater hemma blir varma när de är på?",
-   "Har du någon gång märkt att en laddare eller en sladd blev varm? Vad gjorde du?",
-   "Har du använt en multimeter eller något annat mätinstrument?",
-   "Vilka saker hemma har ett reglage eller en ratt?"
+   "Vet du var elcentralen sitter där du bor? Hur ser den ut?",
+   "Har strömmen gått hemma hos dig? Vad hade hänt?",
+   "Vad gör man själv och vad ber man en hantverkare om i Japan?",
+   "Använder du skarvsladdar hemma? Var och till vad?"
   ]
  },
  "standard": 2

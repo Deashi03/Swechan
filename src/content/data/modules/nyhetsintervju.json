@@ -1,45 +1,34 @@
 {
  "id": "m.nyhetsintervju",
- "contentVersion": 5,
- "updatedAt": "2026-12-12",
- "titleSv": "Nyhetsintervju",
- "titleJa": "ニュースのインタビュー",
- "descriptionSv": "Lär dig hur en nyhetsintervju går till, vad som händer på en presskonferens, och hur du känner igen ett svar som undviker frågan.",
- "descriptionJa": "ニュースのインタビューの{進|すす}め{方|かた}、{記者会見|きしゃかいけん}で{何|なに}が{起|お}こるか、そして{質問|しつもん}をはぐらかす{答|こた}えの{見分|みわ}け{方|かた}を{学|まな}びます。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Intervjuer och uttalanden",
+ "titleJa": "インタビューと{声明|せいめい}",
+ "descriptionSv": "Lär dig hur journalister får information från människor, företag och myndigheter, och varför de inte bara kan lita på det som de får.",
+ "descriptionJa": "{記者|きしゃ}が{人|ひと}や{会社|かいしゃ}、{役所|やくしょ}からどのように{情報|じょうほう}を{得|え}るのか、そしてなぜ{受|う}け{取|と}った{情報|じょうほう}をそのまま{信|しん}じてはいけないのかを{学|まな}びます。",
  "categoryId": "R03-A06-T01",
  "tags": [
   "medier",
-  "nyheter"
+  "nyheter",
+  "journalistik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.nyhetsvardering"
+  "m.vad-blir-en-toppnyhet"
  ],
  "related": [],
- "recommendedOrder": 1805,
+ "recommendedOrder": 1800.186,
  "words": [
+  {
+   "senseId": "s.slå-upp.2",
+   "active": true
+  },
   {
    "senseId": "s.intervju.1",
    "active": true
   },
   {
-   "senseId": "s.intervjua.1",
-   "active": true
-  },
-  {
    "senseId": "s.intervjuperson.1",
-   "active": false
-  },
-  {
-   "senseId": "s.följdfråga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mikrofon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spela-in.1",
    "active": true
   },
   {
@@ -55,124 +44,104 @@
    "active": true
   },
   {
-   "senseId": "s.citera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.presskonferens.1",
-   "active": true
-  },
-  {
    "senseId": "s.pressmeddelande.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.presstalesperson.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ögonvittne.1",
    "active": true
   },
   {
-   "senseId": "s.anonym.1",
+   "senseId": "s.publicering.1",
    "active": true
   },
   {
-   "senseId": "s.undvikande.1",
+   "senseId": "s.faktafel.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Frågor efter olyckan",
+  "titleSv": "Fabriken stänger",
   "paragraphs": [
-   "I går kväll gick en tågvagn av spåret nära Sundsvall. Ingen dog, men tio personer blev skadade. Reportern Sara Berg får uppdraget att göra en intervju med några av dem som var där.",
-   "Först träffar hon en man som var ett ögonvittne. Han stod vid vägen och såg allt. Sara spelar in samtalet i mobilen och håller fram en liten mikrofon. – Jag hörde ett högt ljud, säger han. Sara ställer en följdfråga: – Vad gjorde du sedan? Senare i texten vill hon citera honom exakt.",
-   "En kvinna som satt på tåget vill gärna berätta, men hon vill vara anonym. Sara lovar att inte skriva hennes namn. Det är viktigt att en intervjuperson kan lita på journalisten.",
-   "På eftermiddagen håller tågföretaget en presskonferens. Före den har företaget skickat ut ett pressmeddelande. Där står bara att företaget beklagar olyckan. Företagets presstalesperson läser upp ett kort uttalande.",
-   "Sedan får journalisterna ställa frågor. Sara vill intervjua chefen om varför tåget gick av spåret. Men chefen är undvikande och vill inte uttala sig om orsaken. – Ingen kommentar, säger han till slut. Sara skriver ner det också. Det är också ett svar."
+   "En tisdag får redaktionen ett pressmeddelande från ett stort företag. Företaget skriver att det ska stänga sin fabrik i staden. Tvåhundra personer förlorar sina jobb.",
+   "Reportern Anna ringer till företaget. Hon får prata med en presstalesperson, men han vill inte uttala sig om mer än det som står i pressmeddelandet. – Ingen kommentar, säger han när Anna frågar om chefen har vetat om det länge.",
+   "Anna åker till fabriken. Där gör hon en intervju med en kvinna som har arbetat där i tjugo år. Intervjupersonen är arg och ledsen. – Vi fick veta det i dag, samtidigt som ni, säger hon.",
+   "Senare på dagen kommer kommunen med ett uttalande. Kommunen lovar att hjälpa dem som förlorar sina jobb. Nu har Anna flera sidor av saken, och tidningen slår upp nyheten på förstasidan.",
+   "Före publiceringen läser redaktören texten noga. Hon hittar ett faktafel: Anna har skrivit att trehundra personer förlorar jobbet, men i pressmeddelandet står det tvåhundra. Anna rättar texten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför spelar Sara in samtalet med ögonvittnet?",
+    "promptSv": "Hur får redaktionen veta att fabriken ska stänga?",
     "options": [
-     "Hon vill lägga ut det på nätet",
-     "Polisen har bett om det",
-     "Hon vill kunna citera honom exakt",
-     "Hon kan inte skriva"
+     "Genom ett pressmeddelande",
+     "Genom en intervju",
+     "Genom ett nyhetstips",
+     "Genom en löpsedel"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Senare i texten vill hon citera honom exakt.",
-    "explanationJa": "{後|あと}で{正確|せいかく}に{引用|いんよう}したいからです。"
+    "correctIndex": 0,
+    "explanationSv": "En tisdag får redaktionen ett pressmeddelande från ett stort företag.",
+    "explanationJa": "{会社|かいしゃ}からのプレスリリースで{知|し}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför skriver Sara inte kvinnans namn?",
+    "focus": "usage",
+    "promptSv": "Vad menar presstalespersonen när han säger ”Ingen kommentar”?",
     "options": [
-     "Sara har glömt namnet",
-     "Kvinnan vill vara anonym",
-     "Kvinnan var inte på tåget",
-     "Chefen sa nej"
+     "Att han inte förstår frågan",
+     "Att han håller med Anna",
+     "Att han ska ringa senare",
+     "Att han inte vill svara på frågan"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… men hon vill vara anonym. Sara lovar att inte skriva hennes namn.",
-    "explanationJa": "その{女性|じょせい}が{匿名|とくめい}を{希望|きぼう}したからです。"
+    "correctIndex": 3,
+    "explanationSv": "– Ingen kommentar, säger han när Anna frågar om chefen har vetat om det länge.",
+    "explanationJa": "「ノーコメント」は、その{質問|しつもん}には{答|こた}えたくないという{意味|いみ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att chefen är undvikande?",
-    "options": [
-     "Han svarar mycket tydligt",
-     "Han går hem tidigt",
-     "Han försöker att inte svara på frågorna",
-     "Han är arg på journalisterna"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Men chefen är undvikande och vill inte uttala sig om orsaken.",
-    "explanationJa": "{質問|しつもん}をはぐらかそうとしています。"
+    "focus": "detail",
+    "statementSv": "Intervjupersonen fick veta om fabriken före journalisterna.",
+    "correct": false,
+    "explanationSv": "– Vi fick veta det i dag, samtidigt som ni, säger hon.",
+    "explanationJa": "{彼女|かのじょ}たちも{記者|きしゃ}と{同|おな}じ{日|ひ}に{知|し}りました。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I pressmeddelandet står det varför tåget gick av spåret.",
-    "correct": false,
-    "explanationSv": "Där står bara att företaget beklagar olyckan.",
-    "explanationJa": "プレスリリースには、{会社|かいしゃ}が{事故|じこ}を{残念|ざんねん}に{思|おも}うとしか{書|か}かれていません。"
+    "focus": "inference",
+    "statementSv": "Tidningen tycker att nyheten är viktig.",
+    "correct": true,
+    "explanationSv": "Nu har Anna flera sidor av saken, och tidningen slår upp nyheten på förstasidan.",
+    "explanationJa": "{新聞|しんぶん}はそのニュースを{一面|いちめん}で{大|おお}きく{取|と}り{上|あ}げるので、{大事|だいじ}だと{考|かんが}えています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Sara tycker att även ingen kommentar säger något.",
-    "correct": true,
-    "explanationSv": "Sara skriver ner det också. Det är också ett svar.",
-    "explanationJa": "「ノーコメント」も{一|ひと}つの{答|こた}えだと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som lämnar uppgifter till en tidning, radio eller tv för publicering har rätt att vara anonym, och journalisten får inte avslöja källans namn utan lov.",
-    "source": "Tryckfrihetsförordningen 3 kap. och yttrandefrihetsgrundlagen 2 kap. (rätt till anonymitet)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "usage",
+    "promptSv": "Vilket faktafel hittar redaktören?",
+    "options": [
+     "Fel namn på företaget",
+     "Fel antal personer",
+     "Fel dag",
+     "Fel stad"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon hittar ett faktafel: Anna har skrivit att trehundra personer förlorar jobbet, men i pressmeddelandet står det tvåhundra.",
+    "explanationJa": "{仕事|しごと}を{失|うしな}う{人|ひと}の{数|かず}が{間違|まちが}っていました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om intervjuer i nyheterna.",
+  "scenarioSv": "Ni pratar om intervjuer och om hur företag och myndigheter talar med medierna.",
   "discussionPoints": [
-   "Har en tidning eller någon annan intervjuat dig någon gång?",
-   "Varför vill vissa vara anonyma när de pratar med en journalist?",
-   "Vad tänker du när någon säger ingen kommentar?",
-   "Vilken fråga skulle du vilja ställa till en känd person?"
+   "Har du någon gång blivit intervjuad? Hur kändes det?",
+   "Varför säger människor ”ingen kommentar” till journalister?",
+   "Vad är skillnaden mellan ett pressmeddelande och en nyhetsartikel?",
+   "Vad ska en tidning göra när den har publicerat ett faktafel?"
   ]
  },
  "standard": 2

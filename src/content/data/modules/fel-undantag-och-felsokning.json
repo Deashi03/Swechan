@@ -1,0 +1,148 @@
+{
+ "id": "m.fel-undantag-och-felsokning",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Fel, undantag och felsökning",
+ "titleJa": "エラー、{例外|れいがい}、トラブルシューティング",
+ "descriptionSv": "Lär dig skilja mellan olika sorters fel i kod, förklara vad som händer när en app slutar fungera och beskriva hur man letar efter felet.",
+ "descriptionJa": "コードのいろいろな{種類|しゅるい}のエラーを{区別|くべつ}し、アプリが{動|うご}かなくなったときに{何|なに}が{起|お}こるかを{説明|せつめい}して、エラーの{探|さが}し{方|かた}を{話|はな}せるようになります。",
+ "categoryId": "R07-A02-T01",
+ "tags": [
+  "programmering",
+  "teknik",
+  "datorer"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.fel-och-undantag"
+ ],
+ "related": [],
+ "recommendedOrder": 3810.104,
+ "words": [
+  {
+   "senseId": "s.krascha.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hänga-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.felsöka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.loggfil.1",
+   "active": true
+  },
+  {
+   "senseId": "s.undantag.2",
+   "active": true
+  },
+  {
+   "senseId": "s.ogiltig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oväntad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.syntaxfel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.logiskt-fel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.webbhotell.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "När koden inte gör som man tänkt",
+  "paragraphs": [
+   "Det finns flera sorters fel i kod. Ett syntaxfel betyder att koden inte följer språkets regler, till exempel att en parentes saknas. Datorn hittar oftast syntaxfel direkt och säger till.",
+   "Ett logiskt fel är svårare. Koden följer reglerna och går att köra, men resultatet blir fel. En app kan till exempel räkna ut fel pris. Datorn säger inget, eftersom den bara gör det som står i koden.",
+   "Ibland händer något oväntat medan koden körs. Någon skriver till exempel ett ogiltigt kortnummer, med bokstäver i stället för siffror. Ett sådant problem kallas ett undantag. Om koden inte tar hand om det kan appen krascha och plötsligt sluta fungera helt. Den kan också hänga sig, så att ingenting händer när man trycker på skärmen.",
+   "För att hitta felet måste man felsöka. Ett bra ställe att börja är loggfilen. Där skriver appen ner vad som händer och när. Om man läser raderna precis innan felet, ser man ofta vad som gick snett.",
+   "Fel kan också ligga utanför koden. Många webbplatser ligger hos ett webbhotell, ett företag som har webbplatsen på sina datorer. Om webbhotellet har problem slutar webbplatsen fungera, även om koden är rätt."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad är ett exempel på ett syntaxfel?",
+    "options": [
+     "Ett fel pris",
+     "Ett ogiltigt kortnummer",
+     "Ett problem hos webbhotellet",
+     "En parentes som saknas"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Ett syntaxfel betyder att koden inte följer språkets regler, till exempel att en parentes saknas.",
+    "explanationJa": "かっこが{足|た}りないなど、コードが{言語|げんご}の{規則|きそく}に{従|したが}っていないのが{構文|こうぶん}エラーです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Vid ett logiskt fel säger datorn alltid till.",
+    "correct": false,
+    "explanationSv": "Datorn säger inget, eftersom den bara gör det som står i koden.",
+    "explanationJa": "コンピューターはコードに{書|か}かれたとおりに{動|うご}くだけなので、{論理|ろんり}エラーについては{何|なに}も{言|い}いません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Ingenting händer när jag trycker på skärmen. Mobilen har …”",
+    "options": [
+     "hängt sig",
+     "felsökt",
+     "sorterat",
+     "returnerat"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Den kan också hänga sig, så att ingenting händer när man trycker på skärmen.",
+    "explanationJa": "{画面|がめん}を{押|お}しても{何|なに}も{起|お}こらないときは、「hänga sig（フリーズする）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "En webbplats kan sluta fungera även om koden inte har något fel.",
+    "correct": true,
+    "explanationSv": "Om webbhotellet har problem slutar webbplatsen fungera, även om koden är rätt.",
+    "explanationJa": "レンタルサーバーの{会社|かいしゃ}に{問題|もんだい}があれば、コードが{正|ただ}しくてもサイトは{動|うご}かなくなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är loggfilen ett bra ställe att börja felsöka?",
+    "options": [
+     "Där står vad som hände och när",
+     "Där finns inga fel",
+     "Den rättar felet själv",
+     "Den visar priset"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Där skriver appen ner vad som händer och när.",
+    "explanationJa": "ログファイルには、{何|なに}がいつ{起|お}こったかが{書|か}かれているからです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om när datorer och appar slutar fungera och om hur man hittar felet.",
+  "discussionPoints": [
+   "När kraschade en dator eller app för dig senast? Vad gjorde du?",
+   "Hur brukar du felsöka när något inte fungerar, med teknik eller i vardagen?",
+   "Varför tror du att logiska fel är svårare att hitta än syntaxfel?",
+   "Vad skulle du vilja att ett bra felmeddelande säger?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,11 +1,11 @@
 {
  "id": "m.wi-fi-och-router",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Wi-Fi och router",
  "titleJa": "Wi-Fiとルーター",
- "descriptionSv": "Du lär dig att skaffa internet hemma och koppla upp dig: hur routern tar emot bredbandet och skickar det vidare, vad som skiljer en trådlös uppkoppling från en med kabel och hur du hittar lösenordet till nätverket.",
- "descriptionJa": "{家|いえ}でインターネットを{始|はじ}めて{接続|せつぞく}する{方法|ほうほう}を{学|まな}びます。ルーターがブロードバンドを{受|う}け{取|と}ってほかの{機器|きき}に{送|おく}るしくみ、{無線|むせん}の{接続|せつぞく}とケーブルを{使|つか}う{接続|せつぞく}の{違|ちが}い、ネットワークのパスワードの{見|み}つけ{方|かた}がわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur internet kommer in i en bostad, vad en router gör och vad skillnaden är mellan ett trådlöst och ett trådbundet nätverk.",
+ "descriptionJa": "インターネットがどのように{家|いえ}に{届|とど}くか、ルーターが{何|なに}をするか、そして{無線|むせん}と{有線|ゆうせん}のネットワークの{違|ちが}いを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
   "datorer",
@@ -13,11 +13,9 @@
   "nätverk"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.felmeddelanden-pa-webben"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3741,
+ "recommendedOrder": 3710.011,
  "words": [
   {
    "senseId": "s.wifi.1",
@@ -37,7 +35,7 @@
   },
   {
    "senseId": "s.internetleverantör.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.nätverk.2",
@@ -58,128 +56,90 @@
   {
    "senseId": "s.koppla-in.1",
    "active": true
-  },
-  {
-   "senseId": "s.antenn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.blinka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppkopplad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.koppla-upp-sig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lösenord.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppkoppling.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Internet i den nya lägenheten",
+  "titleSv": "Så kommer internet in i bostaden",
   "paragraphs": [
-   "Yuki har just flyttat till en lägenhet i Västerås. Huset har fiber, men hon har inget bredband ännu. Hon jämför priserna och väljer en internetleverantör som hennes kollegor tycker är bra.",
-   "Efter tre dagar kommer ett paket med en router. Yuki kopplar in den i uttaget för fiber och i ett vanligt eluttag. Routern har två små antenner. Först blinkar en lampa, sedan lyser den grönt.",
-   "Under routern står namnet på nätverket och ett lösenord. Yuki tar fram mobilen och kopplar upp sig på det nya wifit. Det går fort, och snart är mobilen uppkopplad.",
-   "Men den gamla datorn i arbetsrummet kan inte använda trådlöst nätverk. Därför köper Yuki en lång nätverkskabel och drar den från routern till datorn. En trådbunden uppkoppling är dessutom ofta stabilare.",
-   "På kvällen ringer Yuki ett videosamtal till sin mamma i Osaka. Bilden är skarp och ljudet är bra. – Din uppkoppling är bättre än min! skrattar mamman."
+   "För att få internet hem behöver man först en internetleverantör. Det är ett företag som man betalar varje månad. Företaget ger bostaden bredband, alltså snabbt internet.",
+   "Det finns flera sorters bredband. I många svenska städer är fiber vanligt. Då går internet in i huset genom tunna kablar av glas. Ljus bär informationen genom glaset, och därför går det mycket snabbt. Fiber är alltså en sorts bredband, inte ett annat ord för det.",
+   "Inne i bostaden finns en router. Den tar emot internet och skickar det vidare till datorer, mobiler och tv. Alla maskiner som är kopplade till routern bildar tillsammans ett nätverk. I ett nätverk kan till exempel datorn skicka en bild till skrivaren.",
+   "De flesta använder wifi. Med wifi går signalen genom luften, så man behöver ingen kabel och kan röra sig fritt i bostaden. Wifi är alltså ett trådlöst nätverk. Men tjocka väggar kan göra wifi långsamt, och det blir sämre ju längre bort från routern man är.",
+   "Om datorn står nära routern kan man koppla in den med en nätverkskabel. Ett sådant trådbundet nätverk är ofta snabbare än wifi och fungerar bättre. Därför kopplar många in tv:n eller datorn med kabel, men använder wifi för mobilen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hade Yuki inte när hon flyttade in?",
+    "promptSv": "Vad bär informationen genom fiber?",
     "options": [
-     "Fiber i huset",
-     "En mobil",
-     "Bredband",
-     "Ett arbetsrum"
+     "El",
+     "Ljus",
+     "Vatten",
+     "Luft"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Huset har fiber, men hon har inget bredband ännu.",
-    "explanationJa": "{家|いえ}に{光回線|ひかりかいせん}はありましたが、ブロードバンドの{契約|けいやく}はまだありませんでした。"
+    "correctIndex": 1,
+    "explanationSv": "Ljus bär informationen genom glaset, och därför går det mycket snabbt.",
+    "explanationJa": "ガラスの{中|なか}を{光|ひかり}が{情報|じょうほう}を{運|はこ}ぶので、とても{速|はや}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör lampan på routern först?",
-    "options": [
-     "Den lyser rött",
-     "Den lyser grönt",
-     "Den blinkar",
-     "Den lyser inte alls"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Först blinkar en lampa, sedan lyser den grönt.",
-    "explanationJa": "{最初|さいしょ}はランプが{点滅|てんめつ}して、それから{緑|みどり}に{光|ひか}ります。"
+    "statementSv": "Fiber och bredband betyder exakt samma sak.",
+    "correct": false,
+    "explanationSv": "Fiber är alltså en sorts bredband, inte ett annat ord för det.",
+    "explanationJa": "{光回線|ひかりかいせん}はブロードバンドの{一種|いっしゅ}で、ブロードバンドの{別|べつ}の{言|い}い{方|かた}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var hittar Yuki lösenordet till wifit?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Wifi är ett … nätverk.”",
     "options": [
-     "I ett mejl",
-     "Hos en kollega",
-     "På fakturan",
-     "Under routern"
+     "trådlöst",
+     "trådbundet",
+     "tjockt",
+     "långsamt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Under routern står namnet på nätverket och ett lösenord.",
-    "explanationJa": "ルーターの{底|そこ}に、ネットワークの{名前|なまえ}とパスワードが{書|か}いてあります。"
+    "correctIndex": 0,
+    "explanationSv": "Wifi är alltså ett trådlöst nätverk.",
+    "explanationJa": "Wi-Fiはケーブルを{使|つか}わない{無線|むせん}のネットワークです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den gamla datorn kan koppla upp sig trådlöst.",
-    "correct": false,
-    "explanationSv": "Men den gamla datorn i arbetsrummet kan inte använda trådlöst nätverk.",
-    "explanationJa": "{古|ふる}いパソコンは{無線|むせん}のネットワークを{使|つか}えないので、ケーブルでつなぎます。"
+    "focus": "inference",
+    "statementSv": "Om datorn står långt från routern kan wifi bli långsamt.",
+    "correct": true,
+    "explanationSv": "Men tjocka väggar kan göra wifi långsamt, och det blir sämre ju längre bort från routern man är.",
+    "explanationJa": "ルーターから{遠|とお}くなるほどWi-Fiは{悪|わる}くなるので、{遅|おそ}くなることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yukis mamma tycker att Yuki har en bra uppkoppling.",
-    "correct": true,
-    "explanationSv": "– Din uppkoppling är bättre än min! skrattar mamman.",
-    "explanationJa": "お{母|かあ}さんは、ユキの{接続|せつぞく}のほうが{自分|じぶん}のより{良|よ}いと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En trådbunden uppkoppling är ofta stabilare och snabbare än wifi.",
-    "source": "Post- och telestyrelsen (PTS), råd om bredband hemma",
-    "checked": "2026-11-19",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I många flerbostadshus med fiber kan man välja mellan flera internetleverantörer (öppna stadsnät).",
-    "source": "Post- och telestyrelsen (PTS), bredbandskartläggning",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "promptSv": "Varför kopplar många in tv:n med en nätverkskabel?",
+    "options": [
+     "Tv:n kan inte använda el annars",
+     "Det är ofta snabbare än wifi",
+     "Det är billigare än bredband",
+     "Routern behöver en tv"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Ett sådant trådbundet nätverk är ofta snabbare än wifi och fungerar bättre.",
+    "explanationJa": "{有線|ゆうせん}のネットワークは、たいていWi-Fiより{速|はや}くて{調子|ちょうし}がよいからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om internet hemma.",
+  "scenarioSv": "Ni pratar om internet hemma: vilken sorts uppkoppling ni har och vad ni gör när den inte fungerar.",
   "discussionPoints": [
-   "Har du fiber hemma, eller använder du bara mobilen?",
-   "Var står routern hemma hos dig?",
-   "Använder du någon gång en nätverkskabel? Varför?",
-   "Vad gör du när wifit inte fungerar?"
+   "Var står routern hemma hos dig, och fungerar wifi bra i alla rum?",
+   "Har du någon gång kopplat in en dator med kabel? Varför?",
+   "Hur väljer man internetleverantör i Japan och i Sverige?",
+   "Vad gör du först när internet slutar fungera?"
   ]
  },
  "standard": 2

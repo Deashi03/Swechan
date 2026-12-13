@@ -1,25 +1,25 @@
 {
  "id": "m.rimlighetsbedomning",
- "contentVersion": 10,
- "updatedAt": "2026-12-12",
- "titleSv": "Rimlighetsbedömning",
- "titleJa": "{答|こた}えの{妥当性|だとうせい}の{判断|はんだん}",
- "descriptionSv": "Lär dig bedöma om ett svar är rimligt genom att göra ett överslag, jämföra med en uppskattning och tänka på enheten, och lär dig hitta slarvfel med hjälp av sunt förnuft.",
- "descriptionJa": "{概算|がいさん}したり、{見積|みつ}もりと{比|くら}べたり、{単位|たんい}に{気|き}をつけたりして、{答|こた}えが{妥当|だとう}かどうかを{判断|はんだん}できるようになります。また、{常識|じょうしき}を{使|つか}ってケアレスミスを{見|み}つける{方法|ほうほう}も{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Överslag och rimliga svar",
+ "titleJa": "{概算|がいさん}と{妥当|だとう}な{答|こた}え",
+ "descriptionSv": "Lär dig kontrollera om ett svar kan stämma genom att räkna med runda tal, uppskatta mängder och priser och tänka på enheten.",
+ "descriptionJa": "きりのいい{数|かず}で{計算|けいさん}したり、{量|りょう}や{値段|ねだん}を{見積|みつ}もったり、{単位|たんい}に{気|き}をつけたりして、{答|こた}えが{正|ただ}しそうかどうかを{確|たし}かめられるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
-  "tal"
+  "räkning"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.multiplikation-och-division"
+  "m.ganger-och-delat-med"
  ],
  "related": [],
- "recommendedOrder": 3107,
+ "recommendedOrder": 3100.059,
  "words": [
   {
-   "senseId": "s.rimlig.1",
+   "senseId": "s.liggande-stolen.1",
    "active": true
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "senseId": "s.rimlighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.uppskatta.1",
@@ -40,7 +40,7 @@
   },
   {
    "senseId": "s.överslag.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.ungefärlig.1",
@@ -55,124 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.miniräknare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-fel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slarvfel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrollera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dubbelkolla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.korrekt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sunt-förnuft.1",
+   "senseId": "s.streck.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Är svaret rimligt?",
+  "titleSv": "Överslag och rimliga svar",
   "paragraphs": [
-   "Sofia läser matematik på en kurs för vuxna och har ett prov i dag. Läraren säger: – Innan ni lämnar in, tänk alltid på rimligheten. Är svaret rimligt eller orimligt?",
-   "Den första uppgiften lyder: En liter mjölk kostar 19 kronor. Vad kostar sex liter? Sofia gör först ett överslag: 20 gånger 6 är 120. Svaret bör alltså vara ungefär 120 kronor. Med miniräknaren får hon 114 kronor. Det är ungefär lika med hennes uppskattning, så svaret verkar korrekt.",
-   "I nästa uppgift ska hon räkna ut hur lång en buss är. Hon får svaret 120 meter. – Det är ju orimligt, tänker hon. Ingen buss är så lång! Hon har räknat fel. Det var ett slarvfel: hon tryckte på fel knapp på miniräknaren. Rätt svar är 12 meter.",
-   "Sedan ska Sofia uppskatta hur mycket en vuxen människa väger. Hon skriver 70. – Glöm inte enheten, säger läraren. 70 gram är inte rimligt, men 70 kilo är det. Ibland räcker det med ett ungefärligt svar.",
-   "Till sist dubbelkollar Sofia alla svar och kontrollerar att de stämmer med verkligheten. – Matematik handlar inte bara om att räkna, säger läraren. Man behöver också sunt förnuft."
+   "När man har räknat ut något, ska man alltid tänka på rimligheten i svaret. Kan svaret stämma? Om man räknar ut att en lärare är 300 år gammal, är svaret orimligt. Då har man gjort fel någonstans.",
+   "Ett bra sätt att se om ett svar kan stämma är att göra ett överslag. Man räknar snabbt med runda tal. Ska man räkna 49 × 21, kan man först räkna 50 × 20 = 1 000. Svaret ska alltså vara ungefär 1 000. Det rätta svaret är 1 029, och det är ungefär lika stort som överslaget.",
+   "Man kan också uppskatta hur mycket något är utan att räkna exakt. Karin ska handla och uppskattar att maten kostar 300 kronor. Hennes uppskattning är ett ungefärligt tal, men det hjälper henne att veta om pengarna räcker.",
+   "Glöm inte enheten. En enhet är till exempel kilo, meter eller kronor. Utan enhet säger talet 70 ingenting: 70 gram och 70 kilo är mycket olika. Att en människa väger 70 kilo är rimligt, men att hon väger 70 gram är orimligt.",
+   "I svensk skola räknar man ofta division på papper med liggande stolen. Talet som ska delas står under ett streck, och talet som man delar med står till höger om ett annat streck. Strecken ser ut som en stol som ligger ner. Även här är det bra att göra ett överslag först."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket överslag gör Sofia i den första uppgiften?",
+    "promptSv": "Vilket överslag gör man för 49 × 21 i texten?",
     "options": [
-     "20 gånger 6",
-     "19 gånger 10",
-     "10 gånger 6",
-     "20 plus 6"
+     "50 × 20 = 1 000",
+     "49 × 21 = 1 029",
+     "40 × 20 = 800",
+     "50 × 30 = 1 500"
     ],
     "correctIndex": 0,
-    "explanationSv": "Sofia gör först ett överslag: 20 gånger 6 är 120.",
-    "explanationJa": "20 × 6で{概算|がいさん}しました。"
+    "explanationSv": "Ska man räkna 49 × 21, kan man först räkna 50 × 20 = 1 000.",
+    "explanationJa": "49 × 21の{前|まえ}に、まず50 × 20 = 1000と{計算|けいさん}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför tycker Sofia att 120 meter är orimligt?",
-    "options": [
-     "Ingen buss är så lång",
-     "Miniräknaren är trasig",
-     "Läraren säger det",
-     "Svaret saknar enhet"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "– Det är ju orimligt, tänker hon. Ingen buss är så lång!",
-    "explanationJa": "そんなに{長|なが}いバスはないからです。"
+    "focus": "inference",
+    "statementSv": "Om ett svar är orimligt, har man troligen räknat fel.",
+    "correct": true,
+    "explanationSv": "Då har man gjort fel någonstans.",
+    "explanationJa": "{答|こた}えがありえないなら、どこかで{間違|まちが}えています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad var Sofias slarvfel?",
+    "promptSv": "Vilket ord passar? ”Kilo, meter och kronor är exempel på …”",
     "options": [
-     "Hon glömde enheten",
-     "Hon tryckte på fel knapp",
-     "Hon gjorde inget överslag",
-     "Hon läste fel i facit"
+     "enheter",
+     "streck",
+     "överslag",
+     "uppskattningar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det var ett slarvfel: hon tryckte på fel knapp på miniräknaren.",
-    "explanationJa": "{電卓|でんたく}で{違|ちが}うボタンを{押|お}してしまいました。"
+    "correctIndex": 0,
+    "explanationSv": "En enhet är till exempel kilo, meter eller kronor.",
+    "explanationJa": "キロ、メートル、クローナは{単位|たんい}（enheter）の{例|れい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sofias uppskattning i den första uppgiften var ungefär 120 kronor.",
-    "correct": true,
-    "explanationSv": "Svaret bör alltså vara ungefär 120 kronor.",
-    "explanationJa": "だいたい120クローナと{見積|みつ}もりました。"
+    "statementSv": "Karin vet exakt hur mycket maten kostar.",
+    "correct": false,
+    "explanationSv": "Hennes uppskattning är ett ungefärligt tal, men det hjälper henne att veta om pengarna räcker.",
+    "explanationJa": "カリンの{見積|みつ}もりはおおよその{数|かず}で、{正確|せいかく}な{値段|ねだん}ではありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "70 gram är en rimlig vikt för en vuxen människa.",
-    "correct": false,
-    "explanationSv": "70 gram är inte rimligt, men 70 kilo är det.",
-    "explanationJa": "70グラムはありえません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En vanlig stadsbuss är omkring 12 meter lång och en ledbuss omkring 18 meter, långt från 120 meter.",
-    "source": "EU:s direktiv 96/53/EG om största tillåtna mått för fordon (högst 15 m för buss utan led, 18,75 m för ledbuss); Transportstyrelsen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Vilket överslag passar bäst för 31 × 19?",
+    "options": [
+     "30 × 10 = 300",
+     "40 × 20 = 800",
+     "31 × 20 = 6 200",
+     "30 × 20 = 600"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man räknar snabbt med runda tal.",
+    "explanationJa": "31はだいたい30、19はだいたい20なので、30 × 20 = 600がいちばんよい{概算|がいさん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att uppskatta och kontrollera svar i vardagen.",
+  "scenarioSv": "Ni pratar om att uppskatta och göra överslag i vardagen.",
   "discussionPoints": [
-   "Gör du överslag när du handlar?",
-   "Har du någon gång fått ett orimligt svar på miniräknaren?",
-   "När använder du sunt förnuft i matematik?",
-   "Vilka enheter är svåra för dig i Sverige?"
+   "När gör du en uppskattning i vardagen, till exempel i affären eller när du planerar en resa?",
+   "Hur kontrollerar du att ett svar är rimligt?",
+   "Hur ställer man upp en division på papper i Japan?",
+   "Har du någon gång fått ett orimligt svar på en miniräknare? Vad hade hänt?"
   ]
  },
  "standard": 2

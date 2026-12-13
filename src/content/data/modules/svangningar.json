@@ -1,24 +1,48 @@
 {
  "id": "m.svangningar",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Svängningar",
- "titleJa": "{振動|しんどう}",
- "descriptionSv": "Lär dig beskriva saker som svänger fram och tillbaka, som en gunga eller en pendel, och förklara varför svängningen till slut stannar. Du lär dig också verb för olika slags rörelser, från träd som svajar till en pudding som dallrar.",
- "descriptionJa": "ブランコや{振|ふ}り{子|こ}のように{行|い}ったり{来|き}たりするものを{説明|せつめい}し、{揺|ゆ}れがやがて{止|と}まる{理由|りゆう}を{学|まな}びます。{風|かぜ}で{揺|ゆ}れる{木|き}から、ぷるぷる{揺|ゆ}れるプリンまで、いろいろな{揺|ゆ}れ{方|かた}を{表|あらわ}す{動詞|どうし}も{覚|おぼ}えます。",
- "categoryId": "R06-A03-T02",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Fysik på lekplatsen",
+ "titleJa": "{公園|こうえん}の{遊具|ゆうぐ}と{物理|ぶつり}",
+ "descriptionSv": "Lär dig hur balans, tyngdpunkt, krafter i en cirkelrörelse och svängningar fungerar, med exempel från en lekplats.",
+ "descriptionJa": "バランス、{重心|じゅうしん}、{円運動|えんうんどう}の{力|ちから}、{振動|しんどう}のしくみを、{公園|こうえん}の{遊具|ゆうぐ}を{例|れい}にして{学|まな}びます。",
+ "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
-  "vågor",
+  "mekanik",
   "svängningar"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.rotation-och-vridmoment"
+  "m.vridmoment-och-havstanger"
  ],
  "related": [],
- "recommendedOrder": 3321,
+ "recommendedOrder": 3310.17,
  "words": [
+  {
+   "senseId": "s.gungbräda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.balans.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tyngdpunkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.karusell.1",
+   "active": true
+  },
+  {
+   "senseId": "s.centrifugalkraft.1",
+   "active": true
+  },
+  {
+   "senseId": "s.centripetalkraft.1",
+   "active": true
+  },
   {
    "senseId": "s.pendel.1",
    "active": true
@@ -29,133 +53,85 @@
   },
   {
    "senseId": "s.jämviktsläge.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.utslag.2",
-   "active": true
-  },
-  {
-   "senseId": "s.fram-och-tillbaka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fjäder.2",
-   "active": true
-  },
-  {
-   "senseId": "s.gunga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knuffa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vagga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vibration.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vibrera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.darra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dallra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svaja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dämpning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stötdämpare.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "En eftermiddag på lekplatsen",
   "paragraphs": [
-   "Aiko och hennes son Leo är på lekplatsen. Leo sitter på gungan och vill åka högt. Aiko knuffar honom, och gungan gör långa svängningar fram och tillbaka.",
-   "Gungan fungerar som en pendel. När den hänger rakt ner är den i sitt jämviktsläge. Ju hårdare Aiko knuffar, desto större blir utslaget. När hon slutar knuffa blir svängningarna mindre och mindre. Det beror på dämpning: lite av energin blir hela tiden till värme.",
-   "På vägen hem cyklar de över en grusväg. Leos cykel har fjädrar under sadeln och en stötdämpare på framgaffeln, så han känner nästan inte gropar i vägen. Där man bygger en ny väg står en arbetare med en stor borr. Vibrationerna känns ända ut på trottoaren, och Leo säger att det darrar i magen.",
-   "Det blåser upp, och de höga träden längs vägen börjar svaja. Utanför porten står grannen med sitt lilla barn i armarna och vaggar det försiktigt fram och tillbaka.",
-   "Till efterrätt finns det pudding. När Aiko ställer fram fatet dallrar puddingen. Leo skrattar: – Titta, den gör också svängningar! Då vibrerar Aikos mobil på bordet. Det är mormor i Osaka som ringer."
+   "Kenji och hans dotter Saki är på lekplatsen. Först sitter de på gungbrädan. Kenji är mycket tyngre, så han sitter nära mitten, och Saki sitter längst ut. Då blir det balans. Det är samma regel som för en hävstång.",
+   "Sedan står Saki på ett ben på en låg sten. – Håll tyngdpunkten över foten! säger Kenji. Om tyngdpunkten hamnar utanför foten, ramlar man.",
+   "Till sist åker de karusell. – Det känns som om jag ska flyga ut! ropar Saki. – Det kallas centrifugalkraft, säger Kenji. Men egentligen vill kroppen bara fortsätta rakt fram. Det är centripetalkraften från karusellen som håller dig kvar och drar dig in mot mitten.",
+   "En gunga fungerar som en pendel. När den hänger rakt ner, är den i sitt jämviktsläge. Kenji knuffar Saki, och gungan gör långa svängningar fram och tillbaka. Ju hårdare han knuffar, desto större blir utslaget.",
+   "När Kenji slutar knuffa, blir svängningarna mindre och mindre. Det beror på att friktionen och luften hela tiden tar lite av energin. Men tiden för en hel svängning ändras nästan inte. Därför använde man förr pendlar i klockor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med gungan när Aiko knuffar hårdare?",
+    "promptSv": "Var sitter Kenji på gungbrädan?",
     "options": [
-     "Gungan stannar",
-     "Gungan hänger rakt ner",
-     "Utslaget blir större",
-     "Svängningarna blir kortare"
+     "Längst ut",
+     "På marken bredvid",
+     "Nära mitten",
+     "I samma ände som Saki"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ju hårdare Aiko knuffar, desto större blir utslaget.",
-    "explanationJa": "{強|つよ}く{押|お}すほど、{振|ふ}れが{大|おお}きくなります。"
+    "explanationSv": "Kenji är mycket tyngre, så han sitter nära mitten, och Saki sitter längst ut.",
+    "explanationJa": "ケンジはずっと{重|おも}いので、{真|ま}ん{中|なか}の{近|ちか}くに{座|すわ}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir svängningarna mindre när Aiko slutar knuffa?",
-    "options": [
-     "Eftersom gungan är trasig",
-     "Eftersom det börjar blåsa",
-     "På grund av dämpning",
-     "Eftersom Leo hoppar av"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det beror på dämpning: lite av energin blir hela tiden till värme.",
-    "explanationJa": "{減衰|げんすい}によって、エネルギーが{少|すこ}しずつ{熱|ねつ}に{変|か}わるからです。"
+    "focus": "inference",
+    "statementSv": "Saki är lättare än Kenji.",
+    "correct": true,
+    "explanationSv": "Kenji är mycket tyngre, så han sitter nära mitten, och Saki sitter längst ut.",
+    "explanationJa": "ケンジのほうがずっと{重|おも}いので、サキのほうが{軽|かる}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör att Leo nästan inte känner gropar i vägen?",
+    "promptSv": "Vad håller Saki kvar i karusellen, enligt Kenji?",
     "options": [
-     "Att han cyklar mycket långsamt",
-     "Fjädrar och en stötdämpare på cykeln",
-     "Att vägen är ny och slät",
-     "Att Aiko håller i cykeln"
+     "Centrifugalkraften",
+     "Centripetalkraften från karusellen",
+     "Tyngdpunkten",
+     "Utslaget"
     ],
     "correctIndex": 1,
-    "explanationSv": "Leos cykel har fjädrar under sadeln och en stötdämpare på framgaffeln, så han känner nästan inte gropar i vägen.",
-    "explanationJa": "ばねとショックアブソーバーがあるからです。"
+    "explanationSv": "Det är centripetalkraften från karusellen som håller dig kvar och drar dig in mot mitten.",
+    "explanationJa": "サキを{中心|ちゅうしん}に{向|む}かって{引|ひ}き、{落|お}ちないようにしているのは、メリーゴーラウンドからの{向心力|こうしんりょく}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Träden började svaja när det blåste upp.",
-    "correct": true,
-    "explanationSv": "Det blåser upp, och de höga träden längs vägen börjar svaja.",
-    "explanationJa": "{風|かぜ}が{強|つよ}くなって、{木|き}が{揺|ゆ}れ{始|はじ}めました。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Gungan hänger rakt ner och står still. Den är i sitt …”",
+    "options": [
+     "utslag",
+     "balans",
+     "karusell",
+     "jämviktsläge"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När den hänger rakt ner, är den i sitt jämviktsläge.",
+    "explanationJa": "まっすぐ{下|した}にぶら{下|さ}がって{止|と}まっている{位置|いち}が「jämviktsläge（{平衡|へいこう}{位置|いち}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Puddingen låg helt stilla på fatet.",
-    "correct": false,
-    "explanationSv": "När Aiko ställer fram fatet dallrar puddingen.",
-    "explanationJa": "プリンはぷるぷる{揺|ゆ}れていました。"
+    "statementSv": "En pendel passar i en klocka, eftersom en hel svängning tar nästan lika lång tid hela tiden.",
+    "correct": true,
+    "explanationSv": "Men tiden för en hel svängning ändras nästan inte.",
+    "explanationJa": "{振|ふ}れが{小|ちい}さくなっても、{一往復|いちおうふく}の{時間|じかん}はほとんど{変|か}わらないので、{時計|とけい}に{使|つか}えます。"
    }
   ],
   "factSources": [
@@ -164,16 +140,28 @@
     "source": "Nationalencyklopedin, uppslaget ”dämpning”",
     "checked": "2026-12-02",
     "recheck": "aldrig"
+   },
+   {
+    "text": "För små utslag är en pendels svängningstid nästan oberoende av utslaget (isokronism), vilket gjorde pendeln användbar i klockor.",
+    "source": "Nationalencyklopedin, uppslaget ”pendel”",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Centrifugalkraften är en skenbar kraft; det är centripetalkraften som håller en kropp i cirkelrörelse. En gungbräda är i jämvikt när vridmomenten på båda sidor är lika stora.",
+    "source": "Nationalencyklopedin, uppslagen ”centrifugalkraft” och ”hävstång”",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker i vardagen som svänger, gungar och vibrerar.",
+  "scenarioSv": "Ni pratar om lekplatser och om fysik i lek och vardag.",
   "discussionPoints": [
-   "Vilka saker i ditt hem eller på din väg till jobbet svänger eller vibrerar?",
-   "Varför stannar en gunga till slut, tror du?",
-   "Har du någon gång känt vibrationer från tåg, byggen eller jordbävningar?",
-   "Vad har en cykel eller en bil för att det inte ska skaka så mycket?"
+   "Vad tyckte du mest om att göra på lekplatsen när du var barn?",
+   "Har du åkt en karusell som snurrade mycket fort? Hur kändes det?",
+   "Var i vardagen behöver man hålla balansen?",
+   "Har du sett en gammal klocka med pendel?"
   ]
  },
  "standard": 2

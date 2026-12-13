@@ -8,7 +8,7 @@
  * definitionsmängd/värdemängd, öka/minska, högsta/lägsta värde) share one layout where only the marked
  * part differs. Digits, maths signs and the variable names x and y only; no words, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, type Svg } from './kit';
 import { HL, T, mini } from './people';
 import { greyed } from './blindFix';
 import { clock } from './time';
@@ -125,8 +125,8 @@ export const FUNCTION_MOTIFS: Record<string, Svg> = {
   'funk.y-koordinat': all(q1(), line(`M${P(5, 4)[0]} ${P(5, 4)[1]} L${O[0]} ${P(5, 4)[1]}`, HL, 2, '3 3'), greyed(line(`M${P(5, 4)[0]} ${P(5, 4)[1]} L${P(5, 0)[0]} ${O[1]}`, C.grey, 1.4, '3 3')), dot(P(5, 4)[0], P(5, 4)[1], C.ink, 4), ring(O[0], P(5, 4)[1], 7), T(12, P(5, 4)[1] + 4, '4', 11, HL), label(70, 26, 46, 20), pair(70, 31, '5', '4', 14, C.grey, HL)),
   'funk.talpar': all(rect(14, 12, 92, 42, 'rgba(228,87,46,0.10)', 6, HL, 2.6), pair(60, 44, '3', '5', 28, HL, HL, HL),
     grid(40, 66, 100, 108, 7), arrow(40, 106, 104, 106, C.ink, 1.6), arrow(42, 110, 42, 64, C.ink, 1.6), line('M63 106 L63 71 L42 71', HL, 1.2, '2 2'), dot(63, 71, HL, 3.4), arrow(60, 56, 62, 66, HL, 2)),
-  'funk.pricka-in': all(q1(), greyed(line(`M${P(3, 5)[0]} ${O[1]} L${P(3, 5)[0]} ${P(3, 5)[1]} L${O[0]} ${P(3, 5)[1]}`, C.grey, 1.4, '3 3')), dot(P(3, 5)[0], P(3, 5)[1], HL, 4.4),
-    line(`M${P(3, 5)[0] - 10} ${P(3, 5)[1] - 8} l-4 -3 M${P(3, 5)[0] - 12} ${P(3, 5)[1] + 2} l-5 0 M${P(3, 5)[0] - 6} ${P(3, 5)[1] - 12} l-2 -4`, HL, 1.6), pen(P(3, 5)[0], P(3, 5)[1], 30, 1.1)),
+  'funk.pricka-in': all(q1(), greyed(line(`M${P(3, 5)[0]} ${O[1]} L${P(3, 5)[0]} ${P(3, 5)[1]} L${O[0]} ${P(3, 5)[1]}`, C.grey, 1.4, '3 3')), moving('funk-pricka-in-dot', '0%,40%{transform:scale(0);opacity:0}52%,100%{transform:scale(1);opacity:1}', { dur: 3.2, spin: true }, dot(P(3, 5)[0], P(3, 5)[1], HL, 4.4),
+    line(`M${P(3, 5)[0] - 10} ${P(3, 5)[1] - 8} l-4 -3 M${P(3, 5)[0] - 12} ${P(3, 5)[1] + 2} l-5 0 M${P(3, 5)[0] - 6} ${P(3, 5)[1] - 12} l-2 -4`, HL, 1.6)), moving('funk-pricka-in-pen', '0%{transform:translate(26px,-26px)}40%,100%{transform:translate(0,0)}', { dur: 3.2 }, pen(P(3, 5)[0], P(3, 5)[1], 30, 1.1))),
   'funk.mittpunkt': all(line('M18 86 L102 34', C.grey, 2.4), dot(18, 86), dot(102, 34), dot(60, 60, HL, 5), ring(60, 60, 10),
     line('M36 70 L42 79 M40 68 L46 77', C.ink, 1.6), line('M75 46 L81 55 M79 44 L85 53', C.ink, 1.6)),
   'funk.spegla': all(arrow(60, 110, 60, 8, C.ink, 2), line('M60 14 L60 106', C.grey, 1, '3 3'),
@@ -135,7 +135,7 @@ export const FUNCTION_MOTIFS: Record<string, Svg> = {
     path('M88 30 C80 12 40 12 32 30', 'none', HL, 2.4), path('M32 30 l-1 -8 l7 4 Z', HL, HL, 1)),
   // ── 3143 Räta linjens ekvation ───────────────────────────────────
   'funk.rak': all(line('M12 40 L108 40', HL, 5), ok(104, 22, 8), greyed(path('M12 86 C24 70 34 102 48 86 S72 70 84 86 S100 100 108 86', 'none', C.grey, 4)), cross(108, 104, 6)),
-  'funk.dra-en-linje': all(g('rotate(-33.7 60 60)', ruler(10, 63, 100)), line('M24 84 L70 53.3', HL, 3.4), line('M70 53.3 L96 36', C.grey, 1.6, '3 4'), dot(24, 84), dot(96, 36), pen(70, 53.3, 20)),
+  'funk.dra-en-linje': all(g('rotate(-33.7 60 60)', ruler(10, 63, 100)), moving('funk-dra-en-linje', '0%,10%{transform:translate(24px,84px) scale(.02) translate(-24px,-84px)}70%,100%{transform:translate(24px,84px) scale(1) translate(-24px,-84px)}', { dur: 3.4 }, line('M24 84 L70 53.3', HL, 3.4)), line('M70 53.3 L96 36', C.grey, 1.6, '3 4'), dot(24, 84), dot(96, 36), moving('funk-dra-en-linje-penna', '0%,10%{transform:translate(-46px,30.7px)}70%,100%{transform:translate(0,0)}', { dur: 3.4 }, pen(70, 53.3, 20))),
   'funk.graf': all(q1(), line(poly([P(0, 1), P(1, 3), P(2, 3.5), P(3, 5), P(4, 4.5), P(5, 6), P(6, 6.5)]), HL, 3), ...[[0, 1], [1, 3], [2, 3.5], [3, 5], [4, 4.5], [5, 6], [6, 6.5]].map(([i, j]) => dot(P(i!, j!)[0], P(i!, j!)[1], HL, 2.8))),
   'funk.linjär.2': all(rect(8, 8, 104, 40, C.white, 3, C.ink, 1.6), line('M8 28 L112 28 M28 8 L28 48', C.ink, 1.4), line('M49 8 L49 48 M70 8 L70 48 M91 8 L91 48', C.grey, 1),
     T(18, 23, 'x', 12, C.ink, 700), T(18, 43, 'y', 12, C.ink, 700), ...[0, 1, 2, 3].map((i) => all(T(38 + i * 21, 23, String(i), 12), T(38 + i * 21, 43, String(1 + 3 * i), 12, HL))),

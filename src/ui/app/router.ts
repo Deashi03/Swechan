@@ -2,6 +2,7 @@
  * Minimal hash router (works on GitHub Pages and any static host, no server rewrites).
  */
 import { useSyncExternalStore } from 'react';
+import { resolveModuleAlias } from '../../content/moduleAliases';
 
 export type Route =
   | { name: 'home' }
@@ -30,8 +31,9 @@ export function parseHash(hash: string): Route {
     case 'explore': return b ? { name: 'explore', categoryId: b } : { name: 'explore' };
     case 'module':
       if (!b) return { name: 'explore' };
-      if (c === 'learn' || c === 'read' || c === 'converse') return { name: c, id: b };
-      return { name: 'module', id: b };
+      // 1.9: an old module ID (etapp 6) opens the module that teaches its words now
+      if (c === 'learn' || c === 'read' || c === 'converse') return { name: c, id: resolveModuleAlias(b) };
+      return { name: 'module', id: resolveModuleAlias(b) };
     case 'review':
       if (b === 'session') return { name: 'reviewSession', mode: c === 'extra' ? 'extra' : 'daily' };
       if (b === 'personal') return { name: 'personalLearn' };

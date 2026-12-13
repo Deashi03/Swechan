@@ -1,25 +1,25 @@
 {
  "id": "m.bonder-och-gods",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
  "titleSv": "Bönder och gods",
  "titleJa": "{農民|のうみん}と{荘園|しょうえん}",
- "descriptionSv": "Lär dig hur bönderna levde och arbetade på landet under medeltiden, vem som ägde jorden och vad som hände när skörden slog fel.",
- "descriptionJa": "{中世|ちゅうせい}の{農民|のうみん}が{田舎|いなか}でどのように{暮|く}らし{働|はたら}いていたか、{土地|とち}は{誰|だれ}のものだったか、{凶作|きょうさく}のときに{何|なに}が{起|お}きたかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur bönderna levde och arbetade på landet i det medeltida Sverige, vem som ägde jorden och hur det skilde sig från andra länder i Europa.",
+ "descriptionJa": "{中世|ちゅうせい}スウェーデンの{農民|のうみん}が{田舎|いなか}でどのように{暮|く}らし{働|はたら}いていたか、{土地|とち}は{誰|だれ}のものだったか、そしてヨーロッパの{他|ほか}の{国|くに}とどう{違|ちが}っていたかを{学|まな}びます。",
  "categoryId": "R04-A01-T03",
  "tags": [
   "historia",
   "medeltiden"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.feodalism-och-vasaller"
+  "m.adel-riddare-och-fralse"
  ],
  "related": [],
- "recommendedOrder": 1922,
+ "recommendedOrder": 1900.181,
  "words": [
   {
-   "senseId": "s.bonde.1",
+   "senseId": "s.undersåte.1",
    "active": true
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "senseId": "s.godsägare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.arrende.1",
@@ -51,46 +51,22 @@
    "active": true
   },
   {
-   "senseId": "s.skatt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åker.1",
-   "active": true
-  },
-  {
    "senseId": "s.allmänning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dräng.1",
    "active": true
-  },
-  {
-   "senseId": "s.piga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.husbonde.1",
-   "active": false
-  },
-  {
-   "senseId": "s.missväxt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nödår.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Bönderna i det medeltida Sverige",
   "paragraphs": [
-   "Under medeltiden bodde nästan alla människor i Sverige på landet, och de flesta var bönder. En del bönder ägde sin egen gård. De kallades skattebönder, eftersom de betalade skatt till kungen. Skatten betalades oftast med smör, spannmål eller järn, inte med pengar.",
+   "Under medeltiden bodde nästan alla människor i Sverige på landet, och de flesta var bönder. Alla var kungens undersåtar. En del bönder ägde sin egen gård. De kallades skattebönder, eftersom de betalade skatt till kungen. Skatten betalades oftast med smör, spannmål eller järn, inte med pengar.",
    "Andra bönder bodde på jord som någon annan ägde. Det kunde vara en adelsman, kyrkan eller kungen. Sådana bönder kallades landbor. De betalade arrende till godsägaren och måste också göra dagsverken på godset, till exempel när det var mycket arbete på åkrarna.",
-   "På ett stort gods arbetade också drängar och pigor. De var ofta unga och bodde på gården. Husbonden bestämde över dem, och de fick mat och en plats att sova i stället för en hög lön.",
-   "I många andra länder i Europa var bönderna livegna. De fick inte lämna godset och tillhörde nästan sin herre. I Sverige var bönderna aldrig livegna. De var fria att flytta, och många ägde sin egen jord.",
-   "Livet var hårt. Byns djur gick på allmänningen, och alla hjälptes åt med det stora arbetet. Men ett kallt och blött år kunde ge missväxt. Då blev det nödår, och många människor dog av hunger."
+   "På ett stort gods arbetade också drängar. En dräng var ofta en ung man som bodde på gården. Han fick mat och en plats att sova i stället för en hög lön.",
+   "I många andra länder i Europa var bönderna livegna. De fick inte lämna godset och tillhörde nästan sin herre. I Sverige var bönderna aldrig livegna, och många ägde sin egen jord.",
+   "Livet på landet var hårt, och alla i byn hjälptes åt med det stora arbetet. Byns djur gick på allmänningen, och där hämtade man också trä. Ingen enskild person ägde den marken."
   ],
   "questions": [
    {
@@ -112,31 +88,31 @@
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad är en landbo?",
+    "promptSv": "Vilket ord passar? ”Bonden ägde inte sin gård, utan hyrde den. Han var …”",
     "options": [
-     "En bonde som äger ett gods",
-     "En dräng i staden",
-     "En kung på landet",
-     "En bonde som bor på någon annans jord"
+     "godsägare",
+     "skattebonde",
+     "länsherre",
+     "landbo"
     ],
     "correctIndex": 3,
-    "explanationSv": "Andra bönder bodde på jord som någon annan ägde … Sådana bönder kallades landbor.",
-    "explanationJa": "{他人|たにん}の{土地|とち}に{住|す}む{農民|のうみん}です。"
+    "explanationSv": "Sådana bönder kallades landbor.",
+    "explanationJa": "{他人|たにん}の{土地|とち}に{住|す}む{農民|のうみん}は「landbo（{小作農|こさくのう}）」と{呼|よ}ばれました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kunde det bli nödår?",
+    "focus": "detail",
+    "promptSv": "Vad gjorde landborna på godset, förutom att betala arrende?",
     "options": [
-     "Ett kallt och blött år kunde ge missväxt",
-     "Bönderna flyttade till staden",
-     "Godsägaren tog alla djur",
-     "Allmänningen var för stor"
+     "De gjorde dagsverken",
+     "De tog emot skatt",
+     "De köpte godset",
+     "De bestämde över drängarna"
     ],
     "correctIndex": 0,
-    "explanationSv": "Men ett kallt och blött år kunde ge missväxt. Då blev det nödår …",
-    "explanationJa": "{寒|さむ}くて{雨|あめ}の{多|おお}い{年|とし}は{凶作|きょうさく}になったからです。"
+    "explanationSv": "De betalade arrende till godsägaren och måste också göra dagsverken på godset, till exempel när det var mycket arbete på åkrarna.",
+    "explanationJa": "{小作料|こさくりょう}を{払|はら}うだけでなく、{荘園|しょうえん}で{賦役|ふえき}もしなければなりませんでした。"
    },
    {
     "kind": "truefalse",
@@ -144,36 +120,30 @@
     "focus": "detail",
     "statementSv": "Bönderna i Sverige var livegna under medeltiden.",
     "correct": false,
-    "explanationSv": "I Sverige var bönderna aldrig livegna.",
+    "explanationSv": "I Sverige var bönderna aldrig livegna, och många ägde sin egen jord.",
     "explanationJa": "スウェーデンの{農民|のうみん}は{一度|いちど}も{農奴|のうど}ではありませんでした。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Drängar och pigor bodde ofta på gården där de arbetade.",
-    "correct": true,
-    "explanationSv": "De var ofta unga och bodde på gården.",
-    "explanationJa": "{彼|かれ}らはたいてい{働|はたら}く{農場|のうじょう}に{住|す}んでいました。"
+    "statementSv": "Allmänningen ägdes av en godsägare.",
+    "correct": false,
+    "explanationSv": "Ingen enskild person ägde den marken.",
+    "explanationJa": "{入会地|いりあいち}は{個人|こじん}のものではなく、{村|むら}のみんなで{使|つか}う{土地|とち}でした。"
    }
   ],
   "factSources": [
    {
     "text": "I det medeltida Sverige fanns skattebönder, som ägde sin jord och betalade skatt till kronan, och landbor, som brukade jord som ägdes av frälset, kyrkan eller kronan. Skatter och avgifter betalades mest in natura (till exempel smör, spannmål och järn), och landbor gjorde dagsverken.",
     "source": "Nationalencyklopedin, artiklarna skattebonde och landbo",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    },
    {
     "text": "Livegenskap var vanlig i stora delar av Europa, men svenska bönder var aldrig livegna.",
     "source": "Nationalencyklopedin, artikeln livegenskap",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De sista stora nödåren i Sverige var 1867–1869, efter missväxt särskilt i Norrland.",
-    "source": "Nationalencyklopedin, artikeln nödår; Riksarkivet, nödåren 1867–1869",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    }
   ]
@@ -183,7 +153,7 @@
   "discussionPoints": [
    "Skulle du hellre vara skattebonde eller landbo? Varför?",
    "Hur levde bönderna i ditt hemland förr?",
-   "Vad betyder en missväxt för ett land i dag?",
+   "Varför tror du att bönderna i Sverige aldrig blev livegna?",
    "Finns det något i dag som liknar en allmänning?"
   ]
  },

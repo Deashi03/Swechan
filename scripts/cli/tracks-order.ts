@@ -3,6 +3,8 @@
  * npm run tracks:order -- --check      kontrollerar den inlagda ordningen: alla moduler med, trapporna hela,
  *                                      och antalet okända ordformer längs vägen inte högre än quality/track-path.json
  * npm run tracks:order -- --allow-worse "<skäl>"   godtar en avsiktlig försämring av måttet
+ * npm run tracks:order -- --save-baseline   sparar måttet för den inlagda ordningen utan att räkna om den (etapp 6:
+ *                                      ordningen är fryst medan texterna skrivs om; en ny ordning flyttar vad som är känt)
  *
  * Arbetslistan (ett fall per rad: modul, text, okända ord) skrivs till quality/backlog/forhandsord.json.
  */
@@ -21,6 +23,7 @@ const WORKLIST = 'quality/backlog/forhandsord.json';
 
 const a = args();
 const check = a.includes('--check');
+const keepOrder = a.includes('--save-baseline');
 const allowWorse = a.includes('--allow-worse') ? a[a.indexOf('--allow-worse') + 1] : undefined;
 
 const { repo, core } = loadAll();
@@ -38,7 +41,7 @@ const serialise = (o: TrackOrderFile) => {
 };
 
 let order: TrackOrderFile;
-if (check) {
+if (check || keepOrder) {
   if (!fs.existsSync(ORDER)) { console.error(`${ORDER} saknas – kör \`npm run tracks:order\`.`); process.exit(1); }
   order = TrackOrderFile.parse(JSON.parse(fs.readFileSync(ORDER, 'utf8')));
 } else {
@@ -71,7 +74,7 @@ if (baseline && summary.unknownForms > baseline.unknownForms && !allowWorse) {
   console.error(`Den nya ordningen ger fler okända ordformer än den inlagda (${baseline.unknownForms} → ${summary.unknownForms}). Inget skrevs. Ange --allow-worse "<skäl>" om det är avsiktligt.`);
   process.exit(1);
 }
-fs.writeFileSync(ORDER, serialise(order));
+if (!keepOrder) fs.writeFileSync(ORDER, serialise(order));
 const allowed = [...(baseline?.allowed ?? []), ...(baseline && allowWorse && summary.unknownForms > baseline.unknownForms ? [{ from: baseline.unknownForms, to: summary.unknownForms, reason: allowWorse }] : [])];
 const next: Baseline = {
   _comment: 'Kvalitetsmått för den rekommenderade vägen (två system, 1.6): ordformer i modulernas texter som varken är grundord eller inlärda tidigare på vägen. unknownForms får inte öka (`npm run tracks:order -- --check`). Skrivs av `npm run tracks:order`.',
@@ -81,4 +84,4 @@ const next: Baseline = {
 fs.writeFileSync(BASELINE, JSON.stringify(next, null, 1) + '\n');
 fs.mkdirSync(path.dirname(WORKLIST), { recursive: true });
 fs.writeFileSync(WORKLIST, JSON.stringify(walked.filter((m) => m.cases.length).map((m) => ({ moduleId: m.moduleId, system: m.system, unknown: m.unknown, cases: m.cases })), null, 1) + '\n');
-console.log(`Skrev ${ORDER}, ${BASELINE} och arbetslistan ${WORKLIST}.`);
+console.log(`Skrev ${keepOrder ? '' : `${ORDER}, `}${BASELINE} och arbetslistan ${WORKLIST}.`);
