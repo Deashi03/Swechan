@@ -1,7 +1,7 @@
 {
  "id": "m.filosofisk-diskussion",
  "contentVersion": 11,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "titleSv": "Filosofisk diskussion",
  "titleJa": "{哲学的|てつがくてき}な{議論|ぎろん}",
  "descriptionSv": "Lär dig hur ett filosofiskt samtal går till, från Sokrates i Aten till ett sokratiskt samtal i klassrummet, och hur man lyssnar, ställer följdfrågor och prövar sina egna tankar.",
@@ -13,7 +13,9 @@
   "samtal"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hypotetiska-fragor"
+ ],
  "related": [],
  "recommendedOrder": 2200.5041,
  "words": [
@@ -63,9 +65,9 @@
   "paragraphs": [
    "För mer än två tusen år sedan gick Sokrates runt på torget i Aten och filosoferade med alla som ville prata. Han sa att han inte visste svaren själv. I stället ställde han frågor och ifrågasatte det som andra tyckte var självklart. Platon skrev senare att filosofin börjar med förundran.",
    "I dag har Karins klass ett sokratiskt samtal. De sitter i en ring, och Karin är samtalsledare. Hon börjar med en öppen fråga: ”Vad är en vän?” Ingen får bara säga ja eller nej. Alla ska förklara sin tankegång.",
-   "Erik tar ställning direkt: – En vän är någon som alltid håller med en. Karin ställer en följdfråga: – Kan en vän aldrig säga emot? Sara säger att det är ett svartvitt sätt att tänka. – Ibland är den bästa vännen den som säger något du inte vill höra. Erik omprövar sin ståndpunkt och nyanserar den: en vän håller inte alltid med, men vill en väl.",
-   "Det finns meningsskiljaktigheter i gruppen, men samtalet blir ändå en riktig dialog. Karin påminner dem om att hålla isär personen och åsikten. Man kan tycka att en tanke är fel och ändå respektera den som säger den.",
-   "När lektionen är slut har klassen inget enda svar. – Men det är inte målet, säger Karin. I en filosofisk diskussion vill vi vara fördomsfria, lyssna på varandra och förstå frågan bättre än när vi började."
+   "Johan svarar direkt: – En vän är någon som alltid håller med en. Det är hans utgångsläge. Karin ställer en följdfråga: – Kan en vän aldrig säga emot? Sara illustrerar med ett exempel: – Om min vän säger att jag sjunger fint fast jag sjunger fel, så hjälper det mig inte. Johan ändrar sin åsikt lite: en vän håller inte alltid med, men vill en väl.",
+   "Sedan prövar gruppen ett gränsfall. Är en person som man bara pratar med på nätet en vän? Här tycker de olika. Kenji drar en analogi: – Förr skrev människor brev till varandra i många år utan att träffas, och de kallade sig ändå vänner. Karin påminner gruppen om att lyssna på varandra, även när man inte håller med.",
+   "När lektionen är slut har klassen inget enda svar. – Men det är inte målet, säger Karin. I en filosofisk diskussion vill vi lyssna på varandra och förstå frågan bättre än när vi började."
   ],
   "questions": [
    {
@@ -101,26 +103,32 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför säger Sara att Eriks tanke är svartvit?",
+    "focus": "inference",
+    "promptSv": "Vad vill Sara visa med sitt exempel?",
     "options": [
-     "Han har ingen vän",
-     "Han vill inte svara",
-     "Han talar för länge",
-     "Han tror att en vän alltid håller med"
+     "Att hon sjunger fint",
+     "Att en vän ibland måste säga emot",
+     "Att Johan har rätt",
+     "Att vänner inte ska prata om musik"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En vän är någon som alltid håller med en.",
-    "explanationJa": "{友|とも}だちは「いつも{賛成|さんせい}するか、しないか」の{二|ふた}つしか{考|かんが}えていないからです。"
+    "correctIndex": 1,
+    "explanationSv": "Om min vän säger att jag sjunger fint fast jag sjunger fel, så hjälper det mig inte.",
+    "explanationJa": "{本当|ほんとう}の{友|とも}だちは、ときには{反対|はんたい}のことも{言|い}うべきだと{示|しめ}しています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Erik ändrar sin åsikt lite under samtalet.",
-    "correct": true,
-    "explanationSv": "Erik omprövar sin ståndpunkt och nyanserar den.",
-    "explanationJa": "エリックは{自分|じぶん}の{立場|たちば}を{見直|みなお}し、より{細|こま}かく{言|い}い{直|なお}しました。"
+    "focus": "usage",
+    "promptSv": "Vad gör Kenji när han talar om människor som skrev brev till varandra?",
+    "options": [
+     "Han ställer en öppen fråga",
+     "Han leder samtalet",
+     "Han drar en analogi",
+     "Han ändrar sin åsikt"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Kenji drar en analogi: – Förr skrev människor brev till varandra i många år utan att träffas, och de kallade sig ändå vänner.",
+    "explanationJa": "ケンジは、{手紙|てがみ}だけでつながっていた{昔|むかし}の{友|とも}だちと{比|くら}べて{類推|るいすい}しています。"
    },
    {
     "kind": "truefalse",
@@ -131,33 +139,13 @@
     "explanationSv": "När lektionen är slut har klassen inget enda svar. – Men det är inte målet, säger Karin.",
     "explanationJa": "{目的|もくてき}は{一|ひと}つの{正解|せいかい}を{見|み}つけることではありませんでした。"
    }
-  ],
-  "factSources": [
-   {
-    "text": "Sokrates (omkring 470–399 f.Kr.) samtalade med människor på torget i Aten och skrev själv inget. Vi känner honom främst genom Platons dialoger.",
-    "source": "Nationalencyklopedin, ”Sokrates”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Platon (Theaitetos 155d) och Aristoteles (Metafysiken, bok I) skriver att filosofin börjar med förundran.",
-    "source": "Platon, Theaitetos 155d; Aristoteles, Metafysiken I",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sokratiska samtal används i dag i skolan som metod för filosofiska samtal.",
-    "source": "Nationalencyklopedin, ”sokratisk metod”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni har ett eget sokratiskt samtal om en filosofisk fråga.",
   "discussionPoints": [
    "Vad är en vän? Förklara din tankegång.",
-   "Vilken följdfråga skulle du vilja ställa till Erik?",
+   "Vilken följdfråga skulle du vilja ställa till Johan?",
    "När har du omprövat en ståndpunkt efter ett samtal?",
    "Hur kan man hålla isär personen och åsikten när man är oense?"
   ]
