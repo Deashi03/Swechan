@@ -1667,17 +1667,21 @@
   {
    "id": "m.att-valja-ravaror",
    "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-13",
    "titleSv": "Att välja råvaror",
-   "titleJa": "{食材|しょくざい}の{選|えら}び{方|かた}",
-   "descriptionSv": "Du lär dig jämföra varor i en matbutik och förklara varför du väljer en vara: var den kommer ifrån, hur den är odlad och vad den kostar.",
-   "descriptionJa": "{食料品店|しょくりょうひんてん}で{商品|しょうひん}を{比|くら}べ、どこから{来|き}たか、どう{育|そだ}てられたか、いくらかなど、その{商品|しょうひん}を{選|えら}ぶ{理由|りゆう}を{説明|せつめい}できるようになります。",
+   "titleJa": "{食材|しょくざい}を{選|えら}ぶ",
+   "descriptionSv": "Lär dig jämföra varor i affären och säga varför du väljer en vara: efter pris, kvalitet, säsong eller var den kommer från.",
+   "descriptionJa": "お{店|みせ}で{商品|しょうひん}を{比|くら}べ、{値段|ねだん}・{品質|ひんしつ}・{旬|しゅん}・{産地|さんち}などから、なぜそれを{選|えら}ぶのかを{言|い}えるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "mat",
+    "handla",
+    "affär"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.torrvaror-och-konserver"
+   ],
    "related": [],
    "recommendedOrder": 5.185,
    "words": [
@@ -13298,17 +13302,20 @@
    "id": "m.satta-pa-och-stanga-av",
    "contentVersion": 8,
    "updatedAt": "2026-12-13",
-   "titleSv": "Sätta på och stänga av",
-   "titleJa": "つけることと{消|け}すこと",
-   "descriptionSv": "Lär dig prata om el och apparater hemma, hur du startar och stänger av dem, gör ljudet högre eller lägre och laddar mobilen.",
-   "descriptionJa": "{家|いえ}の{電気|でんき}や{家電|かでん}について、つけたり{消|け}したり、{音|おと}を{大|おお}きくしたり{小|ちい}さくしたり、{携帯|けいたい}を{充電|じゅうでん}したりする{話|はな}し{方|かた}を{学|まな}びます。",
+   "titleSv": "Knappar, ljud och kontakter",
+   "titleJa": "ボタン・{音|おと}・プラグ",
+   "descriptionSv": "Lär dig prata om att sätta på apparater och ändra ljudet, och säga när en plan tar längre tid eller inte blir av.",
+   "descriptionJa": "{家電|かでん}をつけたり{音|おと}を{調整|ちょうせい}したりすることについて{話|はな}し、{予定|よてい}が{長引|ながび}いたり{中止|ちゅうし}になったりするときに{伝|つた}えられるようになります。",
    "categoryId": "R01-A04-T04",
    "tags": [
-    "vardag",
-    "verb"
+    "hem",
+    "teknik",
+    "apparater"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.antal-och-ordningstal"
+   ],
    "related": [],
    "recommendedOrder": 400.178,
    "words": [
@@ -20944,21 +20951,23 @@
    "bodyFile": "nara-eller-langt-bort.json"
   },
   {
-   "id": "m.vd-198",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Vägbeskrivningar, fortsättning 1 (utkast)",
-   "titleJa": "{遅延|ちえん}と{運行|うんこう}{障害|しょうがい}",
-   "descriptionSv": "Lär dig förstå trafikinformation när tåg och bussar är försenade, hitta andra sätt att resa och få pengar tillbaka efter en lång försening.",
-   "descriptionJa": "{電車|でんしゃ}やバスが{遅|おく}れたときに{運行情報|うんこうじょうほう}を{理解|りかい}し、ほかの{移動手段|いどうしゅだん}を{見|み}つけ、{長|なが}い{遅延|ちえん}のあとでお{金|かね}を{返|かえ}してもらう{方法|ほうほう}を{学|まな}びます。",
+   "id": "m.sent-tag-och-taxi",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Sent tåg och taxi",
+   "titleJa": "{遅|おく}れた{電車|でんしゃ}とタクシー",
+   "descriptionSv": "Lär dig förstå meddelanden om förseningar, berätta vad du har rätt till och beskriva vägen för en förare.",
+   "descriptionJa": "{遅延|ちえん}のお{知|し}らせを{理解|りかい}し、どんな{補償|ほしょう}が{受|う}けられるかを{話|はな}し、{運転手|うんてんしゅ}に{道|みち}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A06-T02",
    "tags": [
+    "trafik",
     "resor",
-    "kollektivtrafik",
-    "problem"
+    "vägbeskrivning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.nara-eller-langt-bort"
+   ],
    "related": [],
    "recommendedOrder": 600.198,
    "words": [
@@ -21004,7 +21013,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-198.json"
+   "bodyFile": "sent-tag-och-taxi.json"
   },
   {
    "id": "m.buss-och-hallplats",
