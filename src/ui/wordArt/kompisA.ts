@@ -7,8 +7,8 @@
  */
 import { C, all, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { type Build } from './figures';
-import { HL, T, arm, cup, heart, sun } from './people';
-import { P as F, type Mood, greyed } from './blindFix';
+import { HL, T, arm, cloud, cup, dog, drops, heart, sun } from './people';
+import { P as F, type Mood, drop, greyed } from './blindFix';
 import { checkIcon } from './labelIcons';
 
 // ── Geometry and figures ─────────────────────────────────────────────
@@ -89,6 +89,30 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.pigg.2': all(ground, fig(26, C.green, 'smile', { h: 0.9 }), sb(26, 0.9, 1, 26, 20, (x, y) => all(rect(x - 8, y - 5, 16, 11, C.dark, 2, C.ink, 1), path(`M${x - 2} ${y - 3} L${x + 4} ${y} L${x - 2} ${y + 3} Z`, C.white, null))),
     fig(78, C.yellow, 'laugh', { hairStyle: 'long' }), reach(78, 1, -1, 60, 18), reach(78, 1, 1, 96, 18), sparkle(56, 34, 4), sparkle(104, 10, 4), sparkle(100, 30, 3),
     greyed(fig(108, C.grey, 'sleepy', { h: 0.7 }))),
+
+  // ── k5 Vad jobbigt och vad synd ──────────────────────────────────
+  // jobbig: someone drags a heavy box up the stairs, sweating and frowning.
+  'kma.jobbig': all(ground, path('M4 112 L4 100 L28 100 L28 88 L52 88 L52 76 L76 76 L76 64 L116 64 L116 112 Z', C.grey2, C.ink, 1.6),
+    g('translate(0 -24)', fig(40, C.red, 'frown', { h: 0.76 }), rect(48, 60, 26, 22, C.tan, 2, C.ink, 1.6), line('M48 66 L74 66', '#a0673d', 1.2), reach(40, 0.76, 1, 50, 72)),
+    drop(28, 22, 0.8), drop(52, 20, 0.7), path('M80 40 q4 -4 8 0 M82 34 q3 -3 6 0', 'none', C.grey, 1.4)),
+  // tråkig: a slow lesson – grey lines on the board, a clock that hardly moves, a student who yawns and props up the head.
+  'kma.tråkig': all(ground, rect(10, 10, 62, 40, '#2f5d4e', 3, C.ink, 1.8), line('M18 22 L62 22 M18 30 L58 30 M18 38 L50 38', '#9fb8ae', 1.8), circle(96, 24, 11, C.white, C.ink, 1.6), line('M96 24 L96 16 M96 24 L101 27', C.ink, 1.6),
+    sit(60, C.sky, 'sleepy', 0.82, {}, 111), rect(22, 84, 76, 6, C.tan, 2, C.ink, 1.6), line('M28 90 L28 112 M92 90 L92 112', C.brown, 3), reach(60, 0.82, 1, 66, 66),
+    T(80, 56, 'z', 9, C.navy), T(87, 49, 'z', 11, C.navy)),
+  // trist: a grey, rainy day behind the window; the person inside just stares out without any joy.
+  'kma.trist': all(rect(14, 10, 92, 62, '#aab4bf', 3, C.ink, 1.8), cloud(40, 26, 1.1, C.grey), cloud(78, 22, 1.2, '#8a939d'), drops(38, 40), drops(66, 48), drops(88, 38), drops(52, 58), line('M60 10 L60 72 M14 41 L106 41', C.ink, 1.4),
+    ground, rect(10, 70, 100, 6, '#b8bec5', 2, C.ink, 1.4), greyed(fig(60, C.sky, 'frown', { h: 0.8 }))),
+  // sorglig: two friends watch a sad film (a broken heart in the rain on the screen) and one of them cries.
+  'kma.sorglig': all(ground, rect(28, 8, 64, 42, C.dark, 3, C.ink, 1.8), rect(32, 12, 56, 34, '#8fa3b8', 2, null), g('translate(60 30) scale(1.1)', path('M-1 8 C-12 0 -10 -10 -4 -10 C-1 -10 -1 -8 -1 -6 L-3 -2 L0 2 Z', C.red, C.ink, 1.2), path('M2 9 C13 1 11 -10 5 -10 C2 -10 1 -8 1 -6 L-1 -2 L2 2 Z', C.red, C.ink, 1.2)), line('M40 16 l-2 4 M80 16 l-2 4 M46 36 l-2 4', C.white, 1.2),
+    fig(36, C.purple, 'frown', { h: 0.82, hairStyle: 'long' }), drop(31, 70, 0.7), drop(41, 72, 0.6), fig(84, C.orange, 'frown', { h: 0.84 }), drop(79, 70, 0.6)),
+  // stackare: someone stands in the rain with a dropped ice cream at the feet; a friend comes with an umbrella and a kind face.
+  'kma.stackare': all(ground, cloud(36, 14, 1.2, C.grey), drops(30, 28), drops(42, 40), drops(24, 52), fig(36, C.sky, 'frown', { h: 0.86 }), drop(31, 52, 0.7), drop(41, 54, 0.6),
+    path('M16 110 C18 104 26 104 28 110 Z', C.pink, C.ink, 1.2), path('M22 104 L26 96 L30 104', C.tan, C.ink, 1),
+    fig(88, C.green, 'smile', { h: 0.9 }), reach(88, 0.9, -1, 66, 40), path('M50 34 C50 18 82 18 82 34 C78 31 74 31 70 34 C66 31 62 31 58 34 C55 31 52 31 50 34 Z', C.purple, C.ink, 1.4), line('M66 34 L66 40', C.ink, 1.4)),
+  // stackars: a small wet dog shivers in the rain; a person bends over it with a worried face.
+  'kma.stackars': all(ground, cloud(30, 14, 1.1, C.grey), cloud(92, 18, 1, C.grey), drops(28, 28), drops(56, 34), drops(30, 50), drops(92, 32),
+    waShake('kma-stackars', dog(44, 112, 1.2), drop(40, 78, 0.6), line('M26 88 q-4 4 0 8 M62 86 q4 4 0 8', C.sky, 1.4)),
+    fig(92, C.orange, 'frown', { h: 0.95, hairStyle: 'long' }), reach(92, 0.95, -1, 66, 76)),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
