@@ -1,11 +1,11 @@
 {
  "id": "m.spelvarldar-och-uppdrag",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Spelvärldar och uppdrag",
  "titleJa": "ゲームの{世界|せかい}とクエスト",
- "descriptionSv": "Du lär dig att berätta vad som händer i ett spel: hur spelvärlden ser ut, vilka uppdrag man får, vad som väntar i slutet av en bana och hur man sparar det man har gjort.",
- "descriptionJa": "ゲームの{中|なか}で{起|お}こることを{話|はな}せるようになります。ゲームの{世界|せかい}のようす、{与|あた}えられるクエスト、ステージの{最後|さいご}に{待|ま}っているもの、{進|すす}めた{内容|ないよう}のセーブのしかたを{学|まな}びます。",
+ "descriptionSv": "Du lär dig att berätta vad som händer i ett spel: hur spelvärlden ser ut, vilka uppdrag man får och vad som väntar i slutet av en bana.",
+ "descriptionJa": "ゲームの{中|なか}で{起|お}こることを{話|はな}せるようになります。ゲームの{世界|せかい}のようす、{与|あた}えられるクエスト、ステージの{最後|さいご}に{待|ま}っているものについて{話|はな}します。",
  "categoryId": "R08-A05-T02",
  "tags": [
   "spel",
@@ -61,10 +61,10 @@
  "reading": {
   "titleSv": "Bara ett uppdrag till",
   "paragraphs": [
-   "Yuki har köpt ett nytt äventyrsspel. Det har en öppen värld, så hon kan gå vart hon vill. Den första kvällen gör hon inga uppdrag alls. Hon bara utforskar spelvärlden med sin spelfigur: skogar, berg och små byar.",
-   "I en by får hon sitt första uppdrag. Ett barn har försvunnit i skogen. Det är ett huvuduppdrag och hör till spelets berättelse. Men på vägen dit träffar hon en gammal man som har tappat sin hund. Det är ett sidouppdrag, och belöningen är en karta.",
-   "Kartan är en ledtråd. Den visar var en skatt ligger gömd i en grotta. Yuki går dit, men grottan är full av fiender, och längst in väntar en boss. Hon förlorar tre gånger.",
-   "Som tur är finns det en sparpunkt precis utanför grottan. Varje gång hon förlorar börjar hon om därifrån och kan försöka igen. Fjärde gången klarar hon bossen och tar skatten.",
+   "Yuki har köpt ett nytt spel till datorn. Det har en öppen värld, så hon kan gå vart hon vill. Den första kvällen gör hon inga uppdrag alls. Hon går bara runt i spelvärlden med sin spelfigur och tittar på skogar, berg och små byar.",
+   "I en by får hon sitt första uppdrag. Ett barn har försvunnit i skogen. Det är ett huvuduppdrag och hör till spelets berättelse. Men på vägen dit träffar hon en gammal man som har tappat sin hund. Det är ett sidouppdrag, och när hon hittar hunden får hon en karta av mannen.",
+   "Kartan visar var en låda med guld ligger gömd i en grotta. Yuki går dit, men grottan är full av fiender, och längst in väntar en boss. Hon förlorar tre gånger.",
+   "Som tur är kan man spara precis utanför grottan. Varje gång hon förlorar börjar hon om därifrån och kan försöka igen. Fjärde gången klarar hon bossen och tar guldet.",
    "Klockan är två på natten. Yuki sparar och stänger av. I gamla spel gick man från bana till bana, tänker hon. Här finns det alltid något mer att göra. Barnet i skogen får vänta till i morgon."
   ],
   "questions": [
@@ -75,18 +75,18 @@
     "promptSv": "Vad gör Yuki den första kvällen?",
     "options": [
      "Hon gör alla huvuduppdrag",
-     "Hon letar efter en skatt",
+     "Hon letar efter guld",
      "Hon spelar mot en boss",
-     "Hon utforskar spelvärlden"
+     "Hon går runt i spelvärlden"
     ],
     "correctIndex": 3,
-    "explanationSv": "Hon bara utforskar spelvärlden med sin spelfigur: skogar, berg och små byar.",
-    "explanationJa": "{最初|さいしょ}の{夜|よる}は、キャラクターでゲームの{世界|せかい}を{探検|たんけん}するだけでした。"
+    "explanationSv": "Hon går bara runt i spelvärlden med sin spelfigur och tittar på skogar, berg och små byar.",
+    "explanationJa": "{最初|さいしょ}の{夜|よる}は、キャラクターでゲームの{世界|せかい}を{歩|ある}き{回|まわ}って、{森|もり}や{山|やま}や{小|ちい}さな{村|むら}を{見|み}るだけでした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
+    "focus": "usage",
     "promptSv": "Vilket uppdrag är ett sidouppdrag?",
     "options": [
      "Att hitta mannens hund",
@@ -95,23 +95,23 @@
      "Att spara spelet"
     ],
     "correctIndex": 0,
-    "explanationSv": "Men på vägen dit träffar hon en gammal man som har tappat sin hund. Det är ett sidouppdrag, och belöningen är en karta.",
-    "explanationJa": "{犬|いぬ}を{探|さが}すのがサブクエストで、{報酬|ほうしゅう}は{地図|ちず}です。"
+    "explanationSv": "Det är ett sidouppdrag, och när hon hittar hunden får hon en karta av mannen.",
+    "explanationJa": "{犬|いぬ}を{探|さが}すのはやってもやらなくてもいいサブクエストで、{見|み}つけると{地図|ちず}がもらえます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kan Yuki försöka igen så snabbt?",
     "options": [
-     "Det finns en sparpunkt utanför grottan",
+     "Man kan spara utanför grottan",
      "Bossen blir svagare varje gång",
      "Hon har en karta",
      "Hon börjar om från byn"
     ],
     "correctIndex": 0,
-    "explanationSv": "Som tur är finns det en sparpunkt precis utanför grottan.",
-    "explanationJa": "{洞窟|どうくつ}のすぐ{外|そと}にセーブポイントがあるからです。"
+    "explanationSv": "Som tur är kan man spara precis utanför grottan.",
+    "explanationJa": "{洞窟|どうくつ}のすぐ{外|そと}でセーブできるので、そこからすぐにやり{直|なお}せます。"
    },
    {
     "kind": "truefalse",
@@ -136,7 +136,7 @@
  "conversation": {
   "scenarioSv": "Ni berättar för varandra om ett spel, en film eller en bok med en spännande värld.",
   "discussionPoints": [
-   "Tycker du om spel där man får utforska fritt, eller vill du ha tydliga uppdrag?",
+   "Tycker du om spel där man får gå vart man vill, eller vill du ha tydliga uppdrag?",
    "Gör du alla sidouppdrag eller bara huvuduppdragen?",
    "Har du någon gång fastnat på en svår boss eller en svår bana?",
    "Hur länge kan du spela innan du måste sluta?"
