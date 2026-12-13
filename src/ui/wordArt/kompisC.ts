@@ -265,6 +265,39 @@ export const KOMPISC: Record<string, string> = {
     ...[18, 40, 80, 102].map((x) => path(`M${x - 7} 78 L${x} 74 L${x + 7} 78 L${x + 7} 81 L${x} 77 L${x - 7} 81 Z`, C.white, C.ink, 0.9)),
     rect(4, 82, 112, 30, C.white, 1, C.ink, 1.6), ...[34, 60, 86].map((x) => all(rect(x - 1.4, 68, 2.8, 14, C.white, 1, C.ink, 0.8), path(`M${x} 63 q2 3 0 5 q-2 -2 0 -5 Z`, GOLD, null))), wine(24, 96, '#a3243b', 0.8), wine(96, 96, '#a3243b', 0.8),
     waBob('kmc-gasque', 3, music(60, 48, 0.8, GOLD))),
+  // ── k39 Studentlägenhet och bostadskö ──
+  // studentlägenhet: a small flat of her own seen in section – bed, her own little kitchen (stove, fridge) and her own bathroom door; she cooks.
+  'kmc.studentlägenhet.1': all(rect(4, 14, 112, 98, '#f2e9da', 2, C.ink, 2), path('M6 16 L60 5 L114 16', 'none', C.ink, 2), line('M78 14 L78 112', C.ink, 1.6), line('M4 96 L116 96', C.ink, 1),
+    bed(40, 108, 0.7, C.purple), win(30, 40, 20, 18),
+    rect(84, 26, 26, 52, '#dfe9ee', 1, C.ink, 1.2), circle(104, 52, 1.6, C.ink, null), rect(90, 34, 14, 10, C.white, 2, C.ink, 1), path('M92 64 C92 58 102 58 102 64', 'none', C.sky, 1.6),
+    rect(42, 70, 34, 26, C.white, 1, C.ink, 1.4), rect(42, 66, 34, 4, C.grey2, 1, C.ink, 1.2), circle(50, 66, 2.6, C.dark, null), circle(60, 66, 2.6, C.dark, null), rect(66, 50, 10, 46, C.white, 1, C.ink, 1.2), line('M66 62 L76 62', C.ink, 1),
+    path('M45 64 L55 64 L54 58 L46 58 Z', C.silver, C.ink, 1), line('M48 56 C46 52 50 50 48 46', C.grey2, 1.2), mini(28, 76, C.orange, 'smile', 0.8, true)),
+  // köpoäng: the housing queue – each person has a bar of points that grows every day; the one with the tallest bar (gold) gets the key to the flat.
+  'kmc.köpoäng.1': all(ground, block(100, 112, 28, 4, '#e6d3b3', 2), rect(96, 96, 8, 16, C.brown, 1, C.ink, 1.1),
+    ...[[18, 14, C.grey], [38, 24, C.grey], [58, 36, C.grey], [78, 50, GOLD]].map(([x, h, c]) => all(rect((x as number) - 5, 68 - (h as number), 10, h as number, c as string, 1.5, C.ink, 1.1))),
+    greyed(mini(18, 92, C.grey, 'smile', 0.8), mini(38, 92, C.grey, 'smile', 0.8, true), mini(58, 92, C.grey, 'smile', 0.8)), mini(78, 92, C.green, 'smile', 0.85, true),
+    cal(4, 8, 30, 20, [0, 1, 2, 3, 4, 5, 6], C.green, 7, 1), arrow(36, 18, 48, 18, C.green, 1.8),
+    waGrow('kmc-kopoang', g('translate(88 8)', circle(-8, 0, 5, 'none', C.gold, 2.4), line('M-3 0 L8 0 M5 0 L5 4 M8 0 L8 3', C.gold, 2.4)))),
+  // möblerad: a room with everything already in it – bed, table and chair, lamp, rug; the grey room next to it is empty.
+  'kmc.möblerad.1': all(greyed(rect(4, 30, 40, 60, C.white, 2, C.ink, 1.4), win(24, 50, 14, 12)),
+    rect(50, 14, 66, 96, '#f2e9da', 3, C.ink, 2), line('M50 86 L116 86', C.ink, 1.2), win(96, 34, 16, 14), bed(72, 104, 0.55, BLUE), ellipse(84, 104, 22, 3, '#d98c6a', null),
+    rect(92, 70, 20, 3, C.tan, 1, C.ink, 1.1), line('M95 73 L95 86 M109 73 L109 86', C.brown, 1.8), line('M90 64 L90 86 M86 76 L90 76', C.brown, 1.6), line('M106 70 L106 58', C.ink, 1), path('M101 58 L111 58 L108 52 L104 52 Z', GOLD, C.ink, 1),
+    rect(54, 24, 14, 10, C.white, 1, C.ink, 1), rect(56, 26, 10, 6, '#bfe3f5', 0, null), ok(112, 20, 6)),
+  // hyra ut: the owner gives her key to the new tenant, and the money goes back the other way – the flat behind them.
+  'kmc.hyra-ut.1': all(ground, block(60, 48, 30, 2, '#e6d3b3', 2), rect(56, 36, 8, 12, C.brown, 1, C.ink, 1),
+    fig(18, C.purple, 'smile', { h: 0.62, hairStyle: 'long' }, undefined, [[28, 84], [36, 80]]), fig(102, C.green, 'smile', { h: 0.62 }, [[92, 84], [84, 80]]),
+    waIn('kmc-hyra-ut', -22, 0, g('translate(52 80)', circle(-5, 0, 4, 'none', C.gold, 2.2), line('M-1 0 L7 0 M4 0 L4 3', C.gold, 2.2))),
+    waIn('kmc-hyra-ut-pengar', 24, 0, circle(66, 66, 4.6, C.gold, C.ink, 1.1), circle(74, 62, 4.6, C.gold, C.ink, 1.1)),
+    arrow(38, 92, 74, 92, HL, 2), arrow(82, 54, 46, 54, C.gold, 2)),
+  // flytta in: with a moving box in her arms she walks in through the open door of the new flat; more boxes wait on the floor.
+  'kmc.flytta-in.1': all(ground, rect(56, 20, 60, 92, '#f2e9da', 2, C.ink, 2), rect(66, 44, 24, 68, '#fff3b0', 1, C.ink, 1.4), path('M66 44 L56 50 L56 112 L66 112 Z', C.brown, C.ink, 1.4),
+    ...[[98, 100], [104, 88], [108, 100]].map(([x, y]) => rect(x! - 7, y! - 6, 14, 12, C.tan, 1, C.ink, 1.1)), rect(92, 30, 18, 14, C.white, 1, C.ink, 1), circle(101, 37, 3, GOLD, null),
+    waIn('kmc-flytta-in', -30, 0, fig(56, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }, [[48, 82], [52, 78]], [[64, 82], [60, 78]]), rect(46, 68, 20, 14, C.tan, 1, C.ink, 1.3), line('M46 72 L66 72', C.brown, 1))),
+  // korridorsrum: one of the doors along the corridor is hers – it stands open on a small room with a bed; the shared kitchen is at the end.
+  'kmc.korridorsrum.1': all(rect(4, 8, 112, 104, '#e9e1d2', 4, C.ink, 2), path('M40 36 L80 36 L80 76 L40 76 Z', '#f8efd8', C.ink, 1.4), path('M4 112 L40 76 L80 76 L116 112 Z', '#cdbfa6', C.ink, 1.4), line('M4 8 L40 36 M116 8 L80 36', C.ink, 1.4),
+    rect(50, 44, 20, 24, C.white, 1, C.ink, 1), path('M54 52 L66 52 L66 60 L54 60 Z', C.silver, C.ink, 1), line('M57 50 C55 47 59 46 57 43 M63 50 C61 47 65 46 63 43', C.grey2, 1),
+    path('M88 44 L104 30 L104 100 L88 84 Z', C.white, C.ink, 1.2), path('M16 30 L32 44 L32 84 L16 100 Z', '#fff3b0', C.ink, 1.4), path('M16 30 L4 26 L4 104 L16 100 Z', C.brown, C.ink, 1.2),
+    path('M18 82 L30 74 L30 80 L18 90 Z', BLUE, C.ink, 1), path('M18 80 L22 77 L22 81 L18 84 Z', C.white, C.ink, 0.8), mini(24, 62, C.orange, 'smile', 0.6, true)),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
