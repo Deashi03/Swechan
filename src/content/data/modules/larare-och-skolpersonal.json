@@ -4,16 +4,18 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Lärare och skolpersonal",
  "titleJa": "{教員|きょういん}と{学校|がっこう}の{職員|しょくいん}",
- "descriptionSv": "Du lär dig berätta om de vuxna som arbetar på en svensk skola och vad var och en har för uppgift. Du får också veta hur man blir lärare och vilka steg i karriären som finns.",
- "descriptionJa": "スウェーデンの{学校|がっこう}で{働|はたら}く{大人|おとな}たちと、それぞれの{役割|やくわり}について{話|はな}せるようになります。また、どうすれば{教員|きょういん}になれるか、どんなキャリアの{段階|だんかい}があるかもわかります。",
+ "descriptionSv": "Lär dig berätta om de vuxna som arbetar på en svensk skola, vad var och en har för uppgift och hur skolan leds.",
+ "descriptionJa": "スウェーデンの{学校|がっこう}で{働|はたら}く{大人|おとな}たちと、それぞれの{役割|やくわり}、そして{学校|がっこう}がどのように{運営|うんえい}されているかについて{話|はな}せるようになります。",
  "categoryId": "R03-A04-T01",
  "tags": [
   "skola",
   "utbildning",
   "arbete"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.lektioner-och-raster"
+ ],
  "related": [],
  "recommendedOrder": 1600.5066,
  "words": [
@@ -59,103 +61,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Ny på jobbet",
+  "titleSv": "Vem arbetar på en skola?",
   "paragraphs": [
-   "Sara är ämneslärare i matematik och engelska. Hon har lärarlegitimation, så hon är behörig att ha lektioner och sätta betyg på högstadiet. I augusti börjar hon på en ny skola. Hon ska också bli mentor för klass 8A.",
-   "Den första dagen har hela kollegiet möte. Rektorn och biträdande rektor hälsar alla välkomna. Skolledningen berättar om planerna för läsåret. Sedan träffar Sara sitt arbetslag: fem lärare som har lektioner i samma årskurs.",
-   "I lärarrummet dricker Sara kaffe med Johan. Han är förstelärare och ska hjälpa de nya lärarna. – Om du blir sjuk kontaktar du skolan, så ordnar de en vikarie, säger han.",
-   "I klass 8A finns en elevassistent som hjälper två elever. På lågstadiet har barnen en klasslärare som har nästan alla lektioner. Efter skolan tar en fritidspedagog hand om de yngsta barnen på fritids. Skolans förskoleklass har en förskollärare.",
-   "Många vuxna arbetar på skolan. Bibliotekarien hjälper eleverna att hitta böcker, och vaktmästaren lagar det som går sönder. På fredag är det studiedag. Då planerar lärarna tillsammans, och eleverna är lediga."
+   "På en svensk skola arbetar många vuxna. De flesta är lärare. För att få arbeta som lärare och sätta betyg behöver man i regel en lärarlegitimation från staten. I den står det vilka ämnen och årskurser man får undervisa i.",
+   "På lågstadiet har barnen oftast en klasslärare, som har nästan alla lektioner med klassen. På högstadiet och gymnasiet har eleverna i stället en ämneslärare i varje ämne, till exempel i matematik, engelska eller hemkunskap, där de lär sig laga mat och ta hand om ett hem. Varje klass har dessutom en mentor, en lärare som har kontakt med eleverna och deras föräldrar.",
+   "En del erfarna lärare är förstelärare. De har lektioner som vanligt, men de har också i uppdrag att utveckla undervisningen och hjälpa kollegor. Om en lärare är sjuk, tar en vikarie hand om lektionerna.",
+   "Skolan leds av en rektor. På stora skolor finns det också en eller flera biträdande rektorer, som har ansvar för en del av skolan, till exempel lågstadiet. Tillsammans bildar de skolledningen, som bestämmer hur pengarna ska användas och vilka regler som gäller.",
+   "Alla lärare på en skola kallas med ett gemensamt ord för kollegiet. Kollegiet träffas ofta efter skoltid för att planera tillsammans. I Japan byter lärare på kommunala skolor ofta skola efter några år. I Sverige söker lärare själva en ny tjänst när de vill byta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka ämnen har Sara lektioner i?",
+    "promptSv": "Vad behöver man i regel för att få sätta betyg?",
     "options": [
-     "Matematik och engelska",
-     "Svenska och historia",
-     "Slöjd och hemkunskap",
-     "Alla ämnen"
+     "En mentor",
+     "En vikarie",
+     "En lärarlegitimation",
+     "Ett eget kollegium"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sara är ämneslärare i matematik och engelska.",
-    "explanationJa": "{数学|すうがく}と{英語|えいご}です。"
+    "correctIndex": 2,
+    "explanationSv": "För att få arbeta som lärare och sätta betyg behöver man i regel en lärarlegitimation från staten.",
+    "explanationJa": "{教員|きょういん}として{働|はたら}き、{成績|せいせき}をつけるには、ふつう{国|くに}の{教員免許|きょういんめんきょ}が{必要|ひつよう}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem hälsar alla välkomna den första dagen?",
-    "options": [
-     "Rektorn och biträdande rektor",
-     "Vaktmästaren",
-     "Johan",
-     "Bibliotekarien"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Rektorn och biträdande rektor hälsar alla välkomna.",
-    "explanationJa": "{校長|こうちょう}と{副校長|ふくこうちょう}です。"
+    "statementSv": "På lågstadiet har barnen en ämneslärare i varje ämne.",
+    "correct": false,
+    "explanationSv": "På lågstadiet har barnen oftast en klasslärare, som har nästan alla lektioner med klassen.",
+    "explanationJa": "{低学年|ていがくねん}では、たいてい{学級担任|がっきゅうたんにん}がほとんどの{授業|じゅぎょう}をします。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ska Johan hjälpa de nya lärarna?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Den som har lektionerna när den vanliga läraren är sjuk är en …",
     "options": [
-     "Han är förstelärare",
-     "Han är vaktmästare",
-     "Han är vikarie",
-     "Han är rektor"
+     "mentor",
+     "förstelärare",
+     "rektor",
+     "vikarie"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han är förstelärare och ska hjälpa de nya lärarna.",
-    "explanationJa": "{主任教諭|しゅにんきょうゆ}だからです。"
+    "correctIndex": 3,
+    "explanationSv": "Om en lärare är sjuk, tar en vikarie hand om lektionerna.",
+    "explanationJa": "{先生|せんせい}が{病気|びょうき}のときに{授業|じゅぎょう}をするのは「vikarie（{代用教員|だいようきょういん}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "På lågstadiet har barnen många olika ämneslärare.",
+    "focus": "inference",
+    "statementSv": "På alla skolor leder rektorn skolan helt ensam.",
     "correct": false,
-    "explanationSv": "På lågstadiet har barnen en klasslärare som har nästan alla lektioner.",
-    "explanationJa": "{低学年|ていがくねん}では{学級担任|がっきゅうたんにん}がほとんどの{教科|きょうか}を{教|おし}えます。"
+    "explanationSv": "På stora skolor finns det också en eller flera biträdande rektorer, som har ansvar för en del av skolan, till exempel lågstadiet.",
+    "explanationJa": "{大|おお}きな{学校|がっこう}には{副校長|ふくこうちょう}もいて、{学校|がっこう}の{一部|いちぶ}に{責任|せきにん}を{持|も}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Eleverna är inte i skolan på fredag.",
-    "correct": true,
-    "explanationSv": "På fredag är det studiedag. Då planerar lärarna tillsammans, och eleverna är lediga.",
-    "explanationJa": "{研修日|けんしゅうび}なので{生徒|せいと}は{休|やす}みです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I regel får bara legitimerade och behöriga lärare undervisa och sätta betyg; lärarlegitimationen utfärdas av Skolverket.",
-    "source": "Skollagen (2010:800) 2 kap. 13 §; Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Karriärtjänsten förstelärare infördes 2013 med statsbidrag för högre lön.",
-    "source": "Förordning (2013:70) om statsbidrag till skolhuvudmän som inrättar karriärsteg för lärare",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rektorn leder skolan och har det yttersta ansvaret; rektorn kan uppdra åt en annan anställd att utföra vissa uppgifter.",
-    "source": "Skollagen (2010:800) 2 kap. 9–10 §§",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Lärare i fritidshem är dagens examen och yrkestitel; fritidspedagog är den äldre benämningen.",
-    "source": "Högskoleförordningen (1993:100) bilaga 2, grundlärarexamen med inriktning mot arbete i fritidshem; Skolverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Vem har troligen kontakt med föräldrarna om en elev har problem?",
+    "options": [
+     "En vikarie",
+     "En lärare på en annan skola",
+     "Läraren i hemkunskap",
+     "Elevens mentor"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Varje klass har dessutom en mentor, en lärare som har kontakt med eleverna och deras föräldrar.",
+    "explanationJa": "{各|かく}クラスには、{生徒|せいと}やその{親|おや}と{連絡|れんらく}をとる{担任|たんにん}の{先生|せんせい}がいます。"
    }
   ]
  },
@@ -163,8 +139,8 @@
   "scenarioSv": "Ni pratar om lärare och andra vuxna i skolan.",
   "discussionPoints": [
    "Vilken lärare minns du bäst från din skoltid? Varför?",
-   "Vad är skillnaden mellan en klasslärare och en ämneslärare?",
-   "Vilka vuxna fanns det på din skola förutom lärarna?",
+   "Vad är bäst för små barn, en klasslärare eller flera ämneslärare?",
+   "Vad tycker du om att lärare i Japan byter skola efter några år?",
    "Skulle du vilja arbeta som lärare? Varför eller varför inte?"
   ]
  },
