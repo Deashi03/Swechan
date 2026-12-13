@@ -1519,18 +1519,20 @@
    "bodyFile": "att-valja-ravaror.json"
   },
   {
-   "id": "m.v2-005",
-   "contentVersion": 6,
+   "id": "m.pannkakor-och-gryta-till-middag",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Matlagningens verb, fortsättning 2 (utkast)",
-   "titleJa": "{調理|ちょうり}と{盛|も}り{付|つ}け",
-   "descriptionSv": "Att tillaga, lägga upp och servera mat – och vad man säger när man bjuder gäster.",
-   "descriptionJa": "{料理|りょうり}を{仕上|しあ}げて、{盛|も}り{付|つ}けて、{出|だ}すこと。そしてお{客|きゃく}さんをもてなすときの{言葉|ことば}。",
+   "titleSv": "Pannkakor och gryta till middag",
+   "titleJa": "パンケーキと{煮込|にこ}み{料理|りょうり}の{夕食|ゆうしょく}",
+   "descriptionSv": "Lär dig berätta hur du gör en enkel middag hemma, säga hur varm maten är och vad man säger när man börjar äta.",
+   "descriptionJa": "{家|いえ}で{簡単|かんたん}な{夕食|ゆうしょく}を{作|つく}る{手順|てじゅん}を{話|はな}し、{料理|りょうり}の{温|あたた}かさや、{食|た}べ{始|はじ}めるときの{言葉|ことば}を{言|い}えるようになります。",
    "categoryId": "R01-A02-T03",
    "tags": [
-    "mat"
+    "vardag",
+    "mat",
+    "matlagning"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 5.5005,
@@ -1577,7 +1579,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-005.json"
+   "bodyFile": "pannkakor-och-gryta-till-middag.json"
   },
   {
    "id": "m.beskriva-en-matratt",
@@ -1585,14 +1587,16 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Beskriva en maträtt",
    "titleJa": "{料理|りょうり}を{言葉|ことば}で{表|あらわ}す",
-   "descriptionSv": "Hur man säger vad man tycker om en maträtt, både när den är god och när den inte är det, och hur smaker passar ihop.",
-   "descriptionJa": "{料理|りょうり}の{感想|かんそう}を、おいしいときもそうでないときも{言|い}えるようになります。{味|あじ}の{組|く}み{合|あ}わせの{表現|ひょうげん}も{学|まな}びます。",
+   "descriptionSv": "Lär dig säga hur en maträtt ser ut och smakar, hur den är lagad och vad som passar till den.",
+   "descriptionJa": "{料理|りょうり}の{見|み}た{目|め}や{味|あじ}、{作|つく}り{方|かた}、{何|なに}が{合|あ}うかを{言|い}えるようになります。",
    "categoryId": "R01-A02-T04",
    "tags": [
     "mat"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.pannkakor-och-gryta-till-middag"
+   ],
    "related": [],
    "recommendedOrder": 5.5011,
    "words": [
@@ -1646,14 +1650,16 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Hållbarhet och förvaring",
    "titleJa": "{食品|しょくひん}の{保存|ほぞん}と{日|ひ}もち",
-   "descriptionSv": "Hur man förvarar mat i kylskåp, frys och skafferi, vad bäst före betyder och hur man undviker att slänga mat.",
-   "descriptionJa": "{冷蔵庫|れいぞうこ}・{冷凍庫|れいとうこ}・パントリーでの{保存|ほぞん}、{賞味期限|しょうみきげん}の{意味|いみ}、{食品|しょくひん}ロスを{減|へ}らす{工夫|くふう}。",
+   "descriptionSv": "Lär dig berätta hur du förvarar mat i kylskåp och frys, förstå vad bäst före betyder och prata om hur man slänger mindre mat.",
+   "descriptionJa": "{冷蔵庫|れいぞうこ}や{冷凍庫|れいとうこ}での{食品|しょくひん}の{保存|ほぞん}を{説明|せつめい}し、{賞味期限|しょうみきげん}の{意味|いみ}を{理解|りかい}して、{食|た}べ{物|もの}を{捨|す}てずにすむ{工夫|くふう}について{話|はな}せるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
     "mat"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.beskriva-en-matratt"
+   ],
    "related": [],
    "recommendedOrder": 5.5018,
    "words": [
@@ -1702,19 +1708,23 @@
    "bodyFile": "hallbarhet-och-forvaring.json"
   },
   {
-   "id": "m.v2-028",
-   "contentVersion": 5,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Kött, fisk & vegetariskt, fortsättning 1 (utkast)",
-   "titleJa": "ナッツと{種|たね}",
-   "descriptionSv": "Du lär dig tala om nötter och frön som man äter i Sverige och om hur man gör dem i ordning och använder dem i maten.",
-   "descriptionJa": "スウェーデンで{食|た}べるナッツと{種|たね}について、また、その{下|した}ごしらえや{料理|りょうり}での{使|つか}い{方|かた}について{話|はな}せるようになります。",
+   "id": "m.baka-brod-och-laga-sondagsmiddag",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Baka bröd och laga söndagsmiddag",
+   "titleJa": "パン{作|づく}りと{日曜日|にちようび}の{夕食|ゆうしょく}",
+   "descriptionSv": "Lär dig berätta hur du bakar och lagar mat på helgen och hur du kan byta en sak mot en annan i en rätt.",
+   "descriptionJa": "{週末|しゅうまつ}にパンを{焼|や}いたり{料理|りょうり}をしたりする{様子|ようす}を{話|はな}し、{料理|りょうり}の{材料|ざいりょう}をほかのものに{替|か}える{言|い}い{方|かた}を{学|まな}びます。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "vardag",
+    "mat",
+    "matlagning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.hallbarhet-och-forvaring"
+   ],
    "related": [],
    "recommendedOrder": 5.5028,
    "words": [
@@ -1760,7 +1770,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-028.json"
+   "bodyFile": "baka-brod-och-laga-sondagsmiddag.json"
   },
   {
    "id": "m.sota-och-syrliga-smaker",
@@ -5120,18 +5130,20 @@
    "bodyFile": "i-badrummet-pa-morgonen.json"
   },
   {
-   "id": "m.v2-025",
-   "contentVersion": 5,
+   "id": "m.duka-till-middag-pa-balkongen",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Kök & hushållsredskap, fortsättning 1 (utkast)",
-   "titleJa": "{食卓|しょくたく}の{用意|ようい}",
-   "descriptionSv": "Hur man dukar ett bord inför en middag, var tallrikar, glas och bestick ska stå och hur man placerar gästerna och dukar av efteråt.",
-   "descriptionJa": "{夕食|ゆうしょく}の{前|まえ}の{食卓|しょくたく}の{整|ととの}え{方|かた}、{皿|さら}やグラス、カトラリーを{置|お}く{場所|ばしょ}、お{客|きゃく}さんの{席|せき}の{決|き}め{方|かた}、そして{食後|しょくご}の{片付|かたづ}けを{学|まな}びます。",
+   "titleSv": "Duka till middag på balkongen",
+   "titleJa": "ベランダでの{夕食|ゆうしょく}の{食卓|しょくたく}の{準備|じゅんび}",
+   "descriptionSv": "Lär dig berätta hur du dukar ett bord för gäster, säga var sakerna ska ligga och vad man gör för att det ska vara säkert.",
+   "descriptionJa": "お{客|きゃく}さんのために{食卓|しょくたく}を{整|ととの}える{手順|てじゅん}を{話|はな}し、{物|もの}をどこに{置|お}くか、{安全|あんぜん}のために{何|なに}をするかを{言|い}えるようになります。",
    "categoryId": "R01-A01-T03",
    "tags": [
-    "hemmet"
+    "vardag",
+    "hemmet",
+    "kök"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 200.5025,
@@ -5178,7 +5190,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-025.json"
+   "bodyFile": "duka-till-middag-pa-balkongen.json"
   },
   {
    "id": "m.v2-058",
@@ -7452,18 +7464,19 @@
    "bodyFile": "trojor-skjortor-och-blusar.json"
   },
   {
-   "id": "m.v2-008",
-   "contentVersion": 5,
+   "id": "m.klader-for-varma-och-kalla-dagar",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Vardagskläder, fortsättning 1 (utkast)",
-   "titleJa": "セーターとシャツ",
-   "descriptionSv": "Lär dig vad tröjor och skjortor heter och vilka delar de har, och hur du berättar att du tar på dig, tar av dig eller knäpper upp ett plagg.",
-   "descriptionJa": "セーターやシャツの{名前|なまえ}とそれぞれの{部分|ぶぶん}の{言|い}い{方|かた}、そして{服|ふく}を{着|き}る・{脱|ぬ}ぐ・ボタンを{外|はず}すといった{動作|どうさ}の{言|い}い{方|かた}を{学|まな}びます。",
+   "titleSv": "Kläder för varma och kalla dagar",
+   "titleJa": "{暑|あつ}い{日|ひ}と{寒|さむ}い{日|ひ}の{服|ふく}",
+   "descriptionSv": "Lär dig beskriva kläder och säga hur du klär dig när det blir varmare eller kallare under dagen.",
+   "descriptionJa": "{服|ふく}の{特徴|とくちょう}を{説明|せつめい}し、{一日|いちにち}の{中|なか}で{暑|あつ}くなったり{寒|さむ}くなったりしたときの{服|ふく}の{調整|ちょうせい}を{言|い}えるようになります。",
    "categoryId": "R01-A03-T01",
    "tags": [
+    "vardag",
     "kläder"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 300.5008,
@@ -7510,7 +7523,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-008.json"
+   "bodyFile": "klader-for-varma-och-kalla-dagar.json"
   },
   {
    "id": "m.v2-070",
@@ -10655,7 +10668,7 @@
   {
    "id": "m.planera-en-ledig-dag",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-13",
    "titleSv": "Planera en ledig dag",
    "titleJa": "{休|やす}みの{日|ひ}の{計画|けいかく}",
    "descriptionSv": "Lär dig prata om vad du vill göra på en ledig dag, ge förslag och säga om du vill ha en plan eller hellre bara vila.",
@@ -13123,20 +13136,20 @@
    "bodyFile": "halsningar-pa-kort-och-i-brev.json"
   },
   {
-   "id": "m.v2-021",
-   "contentVersion": 5,
+   "id": "m.handla-pa-torget-och-i-butiken",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Livsmedelsbutiken, fortsättning 2 (utkast)",
-   "titleJa": "{正|ただ}しい{商品|しょうひん}を{見|み}つける",
-   "descriptionSv": "Lär dig välja rätt vara bland många liknande: förstå vad som står på förpackningen, hitta det du tål och vill ha, och fråga personalen när något saknas.",
-   "descriptionJa": "よく{似|に}た{商品|しょうひん}の{中|なか}から{正|ただ}しいものを{選|えら}べるようになります。パッケージの{表示|ひょうじ}を{理解|りかい}し、{自分|じぶん}が{食|た}べられるもの・{欲|ほ}しいものを{見|み}つけ、{商品|しょうひん}がないときは{店員|てんいん}に{聞|き}けるようになります。",
+   "titleSv": "Handla på torget och i butiken",
+   "titleJa": "{青空市場|あおぞらいちば}とお{店|みせ}での{買|か}い{物|もの}",
+   "descriptionSv": "Lär dig handla mat på torget och i butiken: fråga efter en vara, läsa datumet på förpackningen och betala och packa i kassan.",
+   "descriptionJa": "{青空市場|あおぞらいちば}やお{店|みせ}で{食料品|しょくりょうひん}を{買|か}うときに、{商品|しょうひん}があるか{尋|たず}ね、{包装|ほうそう}の{日付|ひづけ}を{読|よ}み、レジで{払|はら}って{袋|ふくろ}に{詰|つ}められるようになります。",
    "categoryId": "R01-A05-T01",
    "tags": [
-    "handel",
-    "butik",
+    "vardag",
+    "handla",
     "mat"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 500.5021,
@@ -13183,7 +13196,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-021.json"
+   "bodyFile": "handla-pa-torget-och-i-butiken.json"
   },
   {
    "id": "m.v2-041",
@@ -16502,16 +16515,16 @@
    "bodyFile": "sent-tag-och-taxi.json"
   },
   {
-   "id": "m.v2-002",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Cykelns delar (utkast)",
-   "titleJa": "{自転車|じてんしゃ}の{部品|ぶひん}",
-   "descriptionSv": "Lär dig namnen på cykelns delar, så att du kan köpa en cykel, se vad som är trasigt och förklara det för någon annan.",
-   "descriptionJa": "{自転車|じてんしゃ}の{部品|ぶひん}の{名前|なまえ}を{覚|おぼ}えて、{自転車|じてんしゃ}を{買|か}ったり、どこが{壊|こわ}れているかを{見|み}て{人|ひと}に{説明|せつめい}したりできるようになります。",
+   "id": "m.cykelns-delar-och-tillbehor",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Cykelns delar och tillbehör",
+   "titleJa": "{自転車|じてんしゃ}の{部品|ぶひん}と{付属品|ふぞくひん}",
+   "descriptionSv": "Lär dig säga vad delarna på en cykel heter och fråga om de fungerar när du köper en gammal cykel.",
+   "descriptionJa": "{自転車|じてんしゃ}の{各部|かくぶ}の{名前|なまえ}を{言|い}い、{中古|ちゅうこ}の{自転車|じてんしゃ}を{買|か}うときに、ちゃんと{動|うご}くかどうかを{聞|き}けるようになります。",
    "categoryId": "R01-A06-T04",
    "tags": [
-    "resor",
+    "vardag",
     "cykel"
    ],
    "level": "A2",
@@ -16561,14 +16574,14 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-002.json"
+   "bodyFile": "cykelns-delar-och-tillbehor.json"
   },
   {
-   "id": "m.v2-014",
-   "contentVersion": 6,
+   "id": "m.tanka-bilen-och-ladda-elbilen",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Tankning och laddning (utkast)",
-   "titleJa": "{給油|きゅうゆ}と{充電|じゅうでん}",
+   "titleSv": "Tanka bilen och ladda elbilen",
+   "titleJa": "{車|くるま}の{給油|きゅうゆ}と{電気自動車|でんきじどうしゃ}の{充電|じゅうでん}",
    "descriptionSv": "Lär dig tanka en bil med bensin eller diesel och ladda en elbil, och prata om hur långt bilen kommer innan den behöver mer.",
    "descriptionJa": "ガソリンや{軽油|けいゆ}で{車|くるま}に{給油|きゅうゆ}したり、{電気自動車|でんきじどうしゃ}を{充電|じゅうでん}したりする{言葉|ことば}と、{次|つぎ}の{給油|きゅうゆ}や{充電|じゅうでん}までどのくらい{走|はし}れるかを{話|はな}す{言葉|ことば}を{学|まな}びます。",
    "categoryId": "R01-A06-T03",
@@ -16577,7 +16590,9 @@
     "bil"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.cykelns-delar-och-tillbehor"
+   ],
    "related": [],
    "recommendedOrder": 600.5014,
    "words": [
@@ -16623,14 +16638,14 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-014.json"
+   "bodyFile": "tanka-bilen-och-ladda-elbilen.json"
   },
   {
-   "id": "m.v2-034",
-   "contentVersion": 8,
+   "id": "m.vinterdack-och-hala-vagar",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Däck och väglag (utkast)",
-   "titleJa": "タイヤと{路面|ろめん}{状況|じょうきょう}",
+   "titleSv": "Vinterdäck och hala vägar",
+   "titleJa": "{冬|ふゆ}タイヤと{滑|すべ}りやすい{道|みち}",
    "descriptionSv": "Lär dig prata om bilens däck och om hur vägen är på vintern, till exempel när den är hal eller när snön har börjat smälta.",
    "descriptionJa": "{車|くるま}のタイヤのことや、{冬|ふゆ}の{道|みち}の{様子|ようす}、{例|たと}えば{滑|すべ}りやすいときや{雪|ゆき}が{解|と}け{始|はじ}めたときについて{話|はな}せるようになります。",
    "categoryId": "R01-A06-T03",
@@ -16639,8 +16654,10 @@
     "bil",
     "vinter"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.tanka-bilen-och-ladda-elbilen"
+   ],
    "related": [],
    "recommendedOrder": 600.5034,
    "words": [
@@ -16686,7 +16703,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-034.json"
+   "bodyFile": "vinterdack-och-hala-vagar.json"
   },
   {
    "id": "m.v2-097",
@@ -70750,7 +70767,7 @@
   {
    "id": "m.filosofisk-diskussion",
    "contentVersion": 11,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-13",
    "titleSv": "Filosofisk diskussion",
    "titleJa": "{哲学的|てつがくてき}な{議論|ぎろん}",
    "descriptionSv": "Lär dig hur ett filosofiskt samtal går till, från Sokrates i Aten till ett sokratiskt samtal i klassrummet, och hur man lyssnar, ställer följdfrågor och prövar sina egna tankar.",
@@ -70762,7 +70779,9 @@
     "samtal"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hypotetiska-fragor"
+   ],
    "related": [],
    "recommendedOrder": 2200.5041,
    "words": [
@@ -70814,17 +70833,20 @@
    "id": "m.att-veta-och-tro",
    "contentVersion": 8,
    "updatedAt": "2026-12-13",
-   "titleSv": "Att veta och tro",
-   "titleJa": "{知|し}ることと{信|しん}じること",
-   "descriptionSv": "Lär dig skillnaden mellan att tro och att veta, varför kunskap kräver att det man tror är sant och hur säker man egentligen kan vara på något.",
-   "descriptionJa": "{信|しん}じることと{知|し}ることの{違|ちが}い、なぜ{知識|ちしき}には{信|しん}じていることが{正|ただ}しいことが{必要|ひつよう}なのか、そして{私|わたし}たちは{本当|ほんとう}はどこまで{確|たし}かでいられるのかを{学|まな}びます。",
+   "titleSv": "Dialog och meningsskiljaktigheter",
+   "titleJa": "{対話|たいわ}と{意見|いけん}の{相違|そうい}",
+   "descriptionSv": "Lär dig diskutera en svår historisk fråga med andra, förklara hur du tänker och lyssna på dem som tycker annorlunda.",
+   "descriptionJa": "{難|むずか}しい{歴史|れきし}の{問|と}いについて{他|ほか}の{人|ひと}と{話|はな}し{合|あ}い、{自分|じぶん}の{考|かんが}えを{説明|せつめい}し、{違|ちが}う{意見|いけん}の{人|ひと}の{話|はなし}に{耳|みみ}を{傾|かたむ}けられるようになります。",
    "categoryId": "R04-A04-T01",
    "tags": [
     "filosofi",
-    "kunskapsteori"
+    "samtal",
+    "historia"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.filosofisk-diskussion"
+   ],
    "related": [],
    "recommendedOrder": 2200.5047,
    "words": [
@@ -70878,15 +70900,17 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Erfarenhet och förnuft",
    "titleJa": "{経験|けいけん}と{理性|りせい}",
-   "descriptionSv": "Lär dig hur filosofer har svarat på frågan om kunskap kommer från sinnena eller från förnuftet, från Locke och empirismen till rationalismen och Kant.",
-   "descriptionJa": "{知識|ちしき}は{感覚|かんかく}から{来|く}るのか、それとも{理性|りせい}から{来|く}るのかという{問|と}いに、ロックと{経験論|けいけんろん}から{合理論|ごうりろん}、そしてカントまで、{哲学者|てつがくしゃ}たちがどう{答|こた}えてきたかを{学|まな}びます。",
+   "descriptionSv": "Lär dig skilja mellan att tro och att veta, och förklara hur filosofer som Locke, Platon, Kant och Descartes har svarat på frågan om kunskap kommer från sinnena eller från förnuftet.",
+   "descriptionJa": "{信|しん}じることと{知|し}ることを{区別|くべつ}し、{知識|ちしき}は{感覚|かんかく}から{来|く}るのか{理性|りせい}から{来|く}るのかという{問|と}いに、ロック、プラトン、カント、デカルトなどの{哲学者|てつがくしゃ}がどう{答|こた}えてきたかを{説明|せつめい}できるようになります。",
    "categoryId": "R04-A04-T02",
    "tags": [
     "filosofi",
     "kunskapsteori"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.att-veta-och-tro"
+   ],
    "related": [],
    "recommendedOrder": 2200.5053,
    "words": [
@@ -70937,18 +70961,20 @@
   {
    "id": "m.skepticism",
    "contentVersion": 8,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Skepticism",
-   "titleJa": "{懐疑論|かいぎろん}",
-   "descriptionSv": "Lär dig vad skepticism är, hur Descartes tvivlade på allt för att hitta något säkert och hur en lagom dos tvivel hjälper dig att tänka kritiskt i vardagen.",
-   "descriptionJa": "{懐疑論|かいぎろん}とは{何|なに}か、デカルトが{確|たし}かなものを{見|み}つけるためにどのようにすべてを{疑|うたが}ったか、そしてほどよい{疑|うたが}いが{日常|にちじょう}で{批判的|ひはんてき}に{考|かんが}えるのにどう{役立|やくだ}つかを{学|まな}びます。",
+   "updatedAt": "2026-12-13",
+   "titleSv": "Empirism och rationalism",
+   "titleJa": "{経験論|けいけんろん}と{合理論|ごうりろん}",
+   "descriptionSv": "Lär dig förklara de två stora svaren på frågan varifrån kunskap kommer, och varför skeptikernas frågor fortfarande är viktiga.",
+   "descriptionJa": "{知識|ちしき}はどこから{来|く}るのかという{問|と}いへの{二|ふた}つの{大|おお}きな{答|こた}えと、{懐疑論者|かいぎろんしゃ}の{問|と}いがなぜ{今|いま}も{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
    "categoryId": "R04-A04-T02",
    "tags": [
     "filosofi",
     "kunskapsteori"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.erfarenhet-och-fornuft"
+   ],
    "related": [],
    "recommendedOrder": 2200.5059,
    "words": [

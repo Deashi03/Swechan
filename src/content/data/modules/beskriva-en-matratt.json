@@ -4,14 +4,16 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Beskriva en maträtt",
  "titleJa": "{料理|りょうり}を{言葉|ことば}で{表|あらわ}す",
- "descriptionSv": "Hur man säger vad man tycker om en maträtt, både när den är god och när den inte är det, och hur smaker passar ihop.",
- "descriptionJa": "{料理|りょうり}の{感想|かんそう}を、おいしいときもそうでないときも{言|い}えるようになります。{味|あじ}の{組|く}み{合|あ}わせの{表現|ひょうげん}も{学|まな}びます。",
+ "descriptionSv": "Lär dig säga hur en maträtt ser ut och smakar, hur den är lagad och vad som passar till den.",
+ "descriptionJa": "{料理|りょうり}の{見|み}た{目|め}や{味|あじ}、{作|つく}り{方|かた}、{何|なに}が{合|あ}うかを{言|い}えるようになります。",
  "categoryId": "R01-A02-T04",
  "tags": [
   "mat"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.pannkakor-och-gryta-till-middag"
+ ],
  "related": [],
  "recommendedOrder": 5.5011,
  "words": [
@@ -57,49 +59,63 @@
   }
  ],
  "reading": {
-  "titleSv": "Aiko skriver en recension",
+  "titleSv": "Aiko skriver om en restaurang",
   "paragraphs": [
-   "Aiko har börjat skriva om mat på internet. I dag ska hon beskriva en ny restaurang. Hon och Erik väljer tre rätter.",
-   "Den första rätten är en sallad med äpple och ost. ”Den ser aptitlig ut”, säger Erik. Kombinationen av sött och salt är mycket god.",
-   "Den andra rätten är en gryta. Den är mustig och mättande. ”Den påminner om min mammas gryta”, säger Erik. Aiko tycker att den är utsökt.",
-   "Den tredje rätten är fisk med en grön sås. Såsen passar inte riktigt till fisken. ”Den är lite äcklig”, säger Erik tyst. Aiko skriver att den inte är hennes favorit.",
-   "Kocken kombinerar svenska och japanska smaker. Till efterrätt får de en smaskig kaka med matcha. ”En enkel men välsmakande efterrätt”, skriver Aiko.",
-   "På kvällen skriver hon sin recension. Hon ger restaurangen betyget fyra av fem."
+   "Aiko har börjat skriva om mat på internet. I dag ska hon beskriva en ny restaurang. Hon och Erik beställer tre rätter.",
+   "Den första rätten är en sallad med ett kokt ägg. – Den ser aptitlig ut, säger Erik. Äggen kommer från restaurangens egna höns. – I våras kläckte hönorna tolv kycklingar, berättar kocken stolt.",
+   "Den andra rätten är kött som har legat i en marinad av olja, vitlök och citron. Sedan har det fått koka länge, så det är mört och lätt att skära. Såsen är gjord på spadet. Rätten är mättande, och Aiko tycker att den är utsökt.",
+   "Den tredje rätten är fisk med en grön sås. Såsen passar inte riktigt till fisken. – Den är för stark, säger Erik tyst.",
+   "Till efterrätt får de en kaka med matcha. ”En enkel men välsmakande efterrätt”, skriver Aiko. På kvällen ger hon restaurangen betyget fyra av fem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska Aiko göra på restaurangen?",
+    "promptSv": "Var kommer äggen i salladen ifrån?",
     "options": [
-     "Arbeta där",
-     "Beskriva den i en recension",
-     "Fira sin födelsedag",
-     "Lära sig laga mat"
+     "Från en affär",
+     "Från restaurangens egna höns",
+     "Från Japan",
+     "Från Eriks mamma"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon ska beskriva en ny restaurang.",
-    "explanationJa": "{新|あたら}しいレストランについて{書|か}くためです。"
+    "explanationSv": "Äggen kommer från restaurangens egna höns.",
+    "explanationJa": "{卵|たまご}はレストランが{飼|か}っているにわとりのものです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad påminner grytan Erik om?",
+    "focus": "usage",
+    "promptSv": "Varför är köttet ”mört”?",
     "options": [
-     "En japansk rätt",
-     "En gryta från en annan restaurang",
-     "Hans mammas gryta",
-     "Hans mormors kaka"
+     "Det är kallt.",
+     "Det har ingen sås.",
+     "Det har fått koka länge.",
+     "Det har stekts mycket snabbt."
     ],
     "correctIndex": 2,
-    "explanationSv": "Erik säger att grytan påminner om hans mammas gryta.",
-    "explanationJa": "お{母|かあ}さんの{煮込|にこ}み{料理|りょうり}を{思|おも}い{出|だ}します。"
+    "explanationSv": "Sedan har det fått koka länge, så det är mört och lätt att skära.",
+    "explanationJa": "{長|なが}く{煮|に}たので、{肉|にく}はやわらかく{切|き}りやすくなっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad har kocken gjort såsen på?",
+    "options": [
+     "Mjölk",
+     "Vatten och mjöl",
+     "Citron",
+     "Spadet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Såsen är gjord på spadet.",
+    "explanationJa": "ソースは{煮汁|にじる}で{作|つく}られています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q4",
     "focus": "detail",
     "statementSv": "Den gröna såsen passar bra till fisken.",
     "correct": false,
@@ -107,37 +123,22 @@
     "explanationJa": "ソースは{魚|さかな}にあまり{合|あ}っていません。"
    },
    {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "usage",
-    "promptSv": "Grytan är ”mättande”. Vad betyder det?",
-    "options": [
-     "Den är för salt.",
-     "Man blir mätt av den.",
-     "Den är kall.",
-     "Den är äcklig."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Mättande betyder att man blir mätt.",
-    "explanationJa": "mättande は「おなかがいっぱいになる」という{意味|いみ}です。"
-   },
-   {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
     "statementSv": "Aiko tycker att restaurangen är bra men inte perfekt.",
     "correct": true,
-    "explanationSv": "Hon ger betyget fyra av fem.",
-    "explanationJa": "5{点中|てんちゅう}4{点|てん}なので、よいけれど{完璧|かんぺき}ではありません。"
+    "explanationSv": "På kvällen ger hon restaurangen betyget fyra av fem.",
+    "explanationJa": "5{点中|てんちゅう}4{点|てん}なので、よいけれど{完璧|かんぺき}ではないと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man beskriver mat: ord för gott och äckligt, vad som passar ihop, och om du läser eller skriver recensioner av restauranger.",
+  "scenarioSv": "Ni pratar om hur man beskriver mat: ord för gott, vad som passar ihop och om du läser eller skriver om restauranger.",
   "discussionPoints": [
    "Beskriv din favoriträtt så att jag blir hungrig.",
    "Vilka smaker tycker du passar bra ihop?",
-   "Läser du recensioner innan du går på restaurang?",
+   "Läser du vad andra skriver om en restaurang innan du går dit?",
    "Vilken mat påminner dig om din barndom?"
   ]
  },

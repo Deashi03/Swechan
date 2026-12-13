@@ -1,0 +1,146 @@
+{
+ "id": "m.handla-pa-torget-och-i-butiken",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Handla på torget och i butiken",
+ "titleJa": "{青空市場|あおぞらいちば}とお{店|みせ}での{買|か}い{物|もの}",
+ "descriptionSv": "Lär dig handla mat på torget och i butiken: fråga efter en vara, läsa datumet på förpackningen och betala och packa i kassan.",
+ "descriptionJa": "{青空市場|あおぞらいちば}やお{店|みせ}で{食料品|しょくりょうひん}を{買|か}うときに、{商品|しょうひん}があるか{尋|たず}ね、{包装|ほうそう}の{日付|ひづけ}を{読|よ}み、レジで{払|はら}って{袋|ふくろ}に{詰|つ}められるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "vardag",
+  "handla",
+  "mat"
+ ],
+ "level": "B1",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 500.5021,
+ "words": [
+  {
+   "senseId": "s.sista-förbrukningsdag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slutsåld.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fråga-efter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.leta-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-säsong.1",
+   "active": true
+  },
+  {
+   "senseId": "s.torghandel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blippa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.packa-ner.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bärkasse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.papperspåse.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Sara handlar på lördag",
+  "paragraphs": [
+   "Det är lördag, och Sara ska handla mat för hela veckan. Först går hon till torget. På lördagar finns det torghandel där, med frukt, grönsaker och blommor.",
+   "Det är juli, och jordgubbarna är i säsong. Sara köper två lådor jordgubbar, för de är billiga och söta. Hon blippar mobilen för att betala, och säljaren lägger lådorna i en papperspåse.",
+   "Sedan går hon till affären. Hon vill köpa kyckling, men den är slutsåld. Hon frågar efter kyckling i kassan, och en man i personalen går och letar upp ett paket längst in i butiken.",
+   "Sara tittar noga på paketet. Sista förbrukningsdag är i morgon. – Det gör inget, jag ska laga den i kväll, säger hon.",
+   "I kassan märker hon att hon har glömt sin egen väska hemma. Hon köper en bärkasse och packar ner varorna. Den blir tung, men hon har inte långt hem."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad köper Sara på torget?",
+    "options": [
+     "Jordgubbar",
+     "Kyckling",
+     "Blommor",
+     "Bröd"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Sara köper två lådor jordgubbar, för de är billiga och söta.",
+    "explanationJa": "いちごが{安|やす}くて{甘|あま}いので、サラは2{箱|はこ}{買|か}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Hur betalar Sara på torget?",
+    "options": [
+     "Hon ger säljaren pengar i handen.",
+     "Hon blippar mobilen.",
+     "Hon skriver sitt namn.",
+     "Hon betalar nästa vecka."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon blippar mobilen för att betala, och säljaren lägger lådorna i en papperspåse.",
+    "explanationJa": "サラはスマホをかざして{払|はら}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Det fanns ingen kyckling framme i butiken.",
+    "correct": true,
+    "explanationSv": "Hon vill köpa kyckling, men den är slutsåld.",
+    "explanationJa": "{鶏肉|とりにく}は{売|う}り{切|き}れだったので、{売|う}り{場|ば}にはありませんでした。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Sara tar inte kycklingen, för att sista förbrukningsdag är i morgon.",
+    "correct": false,
+    "explanationSv": "Sista förbrukningsdag är i morgon.",
+    "explanationJa": "{消費期限|しょうひきげん}は{明日|あした}ですが、{今夜|こんや}{料理|りょうり}するので、サラは{鶏肉|とりにく}を{買|か}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad gör Sara med varorna i kassan?",
+    "options": [
+     "Hon lämnar dem i butiken.",
+     "Hon packar ner dem i en bärkasse.",
+     "Hon lägger dem i en papperspåse.",
+     "Hon letar upp dem."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon köper en bärkasse och packar ner varorna.",
+    "explanationJa": "サラは{買|か}い{物|もの}{袋|ぶくろ}を{買|か}って、{商品|しょうひん}を{詰|つ}めます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att handla mat: på torget, i butiken och hur ni betalar.",
+  "discussionPoints": [
+   "Handlar du hellre på ett torg eller i en stor butik? Varför?",
+   "Vilken frukt eller grönsak tycker du bäst om när den är i säsong?",
+   "Hur betalar du oftast: med kort, med mobilen eller med pengar?",
+   "Har du med dig en egen väska när du handlar?"
+  ]
+ },
+ "standard": 2
+}

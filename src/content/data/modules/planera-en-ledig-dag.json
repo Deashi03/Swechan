@@ -1,7 +1,7 @@
 {
  "id": "m.planera-en-ledig-dag",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-13",
  "titleSv": "Planera en ledig dag",
  "titleJa": "{休|やす}みの{日|ひ}の{計画|けいかく}",
  "descriptionSv": "Lär dig prata om vad du vill göra på en ledig dag, ge förslag och säga om du vill ha en plan eller hellre bara vila.",
@@ -61,17 +61,17 @@
   "titleSv": "En ledig fredag",
   "paragraphs": [
    "Aiko och Erik har tagit ledigt på fredag. Barnen är i skolan, så de har en hel ledig dag för sig själva.",
-   "”Vad ska vi hitta på?” frågar Erik. ”Har du något förslag?” Aiko vill ta det lugnt. Erik vill ha en aktivitet.",
-   "Erik föreslår en dagstur till skärgården. ”Det är ett populärt utflyktsmål”, säger han. Men Aiko vill hellre lata sig hemma eller gå till badplatsen.",
+   "– Vad ska vi hitta på? frågar Erik. Har du något förslag? Aiko vill ta det lugnt, men Erik vill ha en aktivitet.",
+   "Erik föreslår en dagstur till skärgården. – Det är ett populärt utflyktsmål, säger han. Men Aiko vill hellre lata sig hemma eller gå till badplatsen.",
    "Till slut gör de något spontant: de köper smörgåsar och har picknick i parken med en termos kaffe.",
-   "Sedan går de på bio mitt på dagen. ”Det känns som vardagslyx”, säger Aiko.",
-   "”En oplanerad dag kan bli den bästa”, säger Erik. ”Nästa ledighet ska vi inte planera alls.”"
+   "Sedan går de på bio mitt på dagen. När filmen är slut tittar Aiko på den stora urtavlan på torget. Klockan är redan tre.",
+   "Erik är nöjd. En oplanerad dag kan bli den bästa, tycker han. – Nästa gång ska vi inte planera något alls, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför har Aiko och Erik en dag för sig själva?",
     "options": [
      "Barnen är hos farmor.",
@@ -81,22 +81,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Barnen är i skolan, så de har en hel ledig dag för sig själva.",
-    "explanationJa": "{子|こ}どもたちが{学校|がっこう}にいるからです。"
+    "explanationJa": "{子|こ}どもたちが{学校|がっこう}にいるので、{二人|ふたり}だけで{過|す}ごせます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad vill Aiko göra?",
+    "focus": "usage",
+    "promptSv": "Aiko vill ”ta det lugnt”. Vad vill hon göra?",
     "options": [
-     "Göra en dagstur",
-     "Ta det lugnt",
-     "Träna",
-     "Städa"
+     "Åka långt bort",
+     "Träna mycket",
+     "Vila och inte ha bråttom",
+     "Städa hela huset"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Aiko vill ta det lugnt.",
-    "explanationJa": "のんびりしたいです。"
+    "correctIndex": 2,
+    "explanationSv": "Aiko vill ta det lugnt, men Erik vill ha en aktivitet.",
+    "explanationJa": "「ta det lugnt」は、{急|いそ}がずにのんびり{休|やす}むという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -104,23 +104,23 @@
     "focus": "detail",
     "statementSv": "De åker till skärgården.",
     "correct": false,
-    "explanationSv": "De har picknick i parken.",
-    "explanationJa": "{公園|こうえん}でピクニックをします。"
+    "explanationSv": "Till slut gör de något spontant: de köper smörgåsar och har picknick i parken med en termos kaffe.",
+    "explanationJa": "{群島|ぐんとう}には{行|い}かず、{公園|こうえん}でピクニックをします。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör de på eftermiddagen?",
+    "promptSv": "Vad gör de mitt på dagen?",
     "options": [
-     "Går på bio",
      "Åker hem",
+     "Går på bio",
      "Hämtar barnen",
      "Handlar"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanationSv": "Sedan går de på bio mitt på dagen.",
-    "explanationJa": "{映画|えいが}を{見|み}に{行|い}きます。"
+    "explanationJa": "お{昼|ひる}ごろ、{二人|ふたり}は{映画|えいが}を{見|み}に{行|い}きます。"
    },
    {
     "kind": "truefalse",
@@ -128,18 +128,18 @@
     "focus": "inference",
     "statementSv": "Erik tyckte om den oplanerade dagen.",
     "correct": true,
-    "explanationSv": "”En oplanerad dag kan bli den bästa.”",
-    "explanationJa": "{予定|よてい}のない{日|ひ}がよかったと{思|おも}っています。"
+    "explanationSv": "En oplanerad dag kan bli den bästa, tycker han.",
+    "explanationJa": "エリックは{満足|まんぞく}していて、{予定|よてい}のない{日|ひ}が{一番|いちばん}いい{日|ひ}になることもあると{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lediga dagar: om ni planerar eller är spontana, och vad som är vardagslyx för er.",
+  "scenarioSv": "Ni pratar om lediga dagar: om ni planerar eller gör saker spontant.",
   "discussionPoints": [
    "Vad gör du på en ledig dag?",
    "Planerar du dina lediga dagar eller är du spontan?",
    "Vilket utflyktsmål tycker du om?",
-   "Vad är vardagslyx för dig?"
+   "Tittar du på klockan när du är ledig?"
   ]
  },
  "standard": 2
