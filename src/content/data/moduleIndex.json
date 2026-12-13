@@ -116127,11 +116127,11 @@
   {
    "id": "m.fyrhorningar",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-13",
    "titleSv": "Fyrhörningar",
    "titleJa": "{四角形|しかくけい}",
-   "descriptionSv": "Lär dig att känna igen och beskriva olika fyrhörningar och andra månghörningar efter sidor, vinklar, diagonaler och symmetri.",
-   "descriptionJa": "{辺|へん}、{角|かく}、{対角線|たいかくせん}、{対称性|たいしょうせい}をもとに、いろいろな{四角形|しかくけい}やほかの{多角形|たかくけい}を{見分|みわ}けて{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig namnen på olika fyrhörningar, vad som skiljer dem åt och hur man hittar deras diagonaler och symmetrilinjer.",
+   "descriptionJa": "いろいろな{四角形|しかくけい}の{名前|なまえ}と、それらの{違|ちが}い、そして{対角線|たいかくせん}や{対称|たいしょう}の{軸|じく}の{見|み}つけ{方|かた}を{学|まな}びます。",
    "categoryId": "R06-A01-T04",
    "tags": [
     "matematik",
@@ -116191,11 +116191,11 @@
   {
    "id": "m.cirklar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Cirklar",
-   "titleJa": "{円|えん}",
-   "descriptionSv": "Lär dig att rita en cirkel med passare, att skilja på radie och diameter och att namnge delar av en cirkel, som cirkelbåge, cirkelsektor, korda och tangent. Du får också veta vad talet pi är.",
-   "descriptionJa": "コンパスで{円|えん}をかく{方法|ほうほう}、{半径|はんけい}と{直径|ちょっけい}の{違|ちが}い、{弧|こ}、{扇形|おうぎがた}、{弦|げん}、{接線|せっせん}など{円|えん}の{部分|ぶぶん}の{名前|なまえ}を{学|まな}びます。{円周率|えんしゅうりつ}についても{知|し}ることができます。",
+   "updatedAt": "2026-12-13",
+   "titleSv": "Månghörningar och cirklar",
+   "titleJa": "{多角形|たかくけい}と{円|えん}",
+   "descriptionSv": "Lär dig namnge figurer efter antalet hörn, förstå vad som gör en figur regelbunden och beskriva och rita en cirkel.",
+   "descriptionJa": "{角|かど}の{数|かず}によって{図形|ずけい}を{呼|よ}び{分|わ}け、{正多角形|せいたかくけい}とは{何|なに}かを{理解|りかい}し、{円|えん}を{説明|せつめい}したりかいたりできるようになります。",
    "categoryId": "R06-A01-T04",
    "tags": [
     "matematik",
@@ -116253,19 +116253,19 @@
    "bodyFile": "cirklar.json"
   },
   {
-   "id": "m.gk-196",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Geometrins grundformer, fortsättning 2",
-   "titleJa": "{円|えん}",
-   "descriptionSv": "Lär dig att rita en cirkel med passare, att skilja på radie och diameter och att namnge delar av en cirkel, som cirkelbåge, cirkelsektor, korda och tangent. Du får också veta vad talet pi är.",
-   "descriptionJa": "コンパスで{円|えん}をかく{方法|ほうほう}、{半径|はんけい}と{直径|ちょっけい}の{違|ちが}い、{弧|こ}、{扇形|おうぎがた}、{弦|げん}、{接線|せっせん}など{円|えん}の{部分|ぶぶん}の{名前|なまえ}を{学|まな}びます。{円周率|えんしゅうりつ}についても{知|し}ることができます。",
+   "id": "m.delar-av-en-cirkel",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Delar av en cirkel",
+   "titleJa": "{円|えん}の{部分|ぶぶん}",
+   "descriptionSv": "Lär dig namnen på de delar som man kan dela en cirkel i, och på de linjer som går genom eller rör vid den.",
+   "descriptionJa": "{円|えん}を{分|わ}けてできる{部分|ぶぶん}や、{円|えん}を{通|とお}ったり{円|えん}にふれたりする{線|せん}の{名前|なまえ}を{学|まな}びます。",
    "categoryId": "R06-A01-T04",
    "tags": [
     "matematik",
     "geometri"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [
     "m.cirklar"
    ],
@@ -116314,7 +116314,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "gk-196.json"
+   "bodyFile": "delar-av-en-cirkel.json"
   },
   {
    "id": "m.omkrets-och-area",
@@ -116331,7 +116331,7 @@
    ],
    "level": "B1",
    "prerequisites": [
-    "m.gk-196"
+    "m.delar-av-en-cirkel"
    ],
    "related": [],
    "recommendedOrder": 3100.202,
