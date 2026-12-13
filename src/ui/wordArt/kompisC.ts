@@ -298,6 +298,17 @@ export const KOMPISC: Record<string, string> = {
     rect(50, 44, 20, 24, C.white, 1, C.ink, 1), path('M54 52 L66 52 L66 60 L54 60 Z', C.silver, C.ink, 1), line('M57 50 C55 47 59 46 57 43 M63 50 C61 47 65 46 63 43', C.grey2, 1),
     path('M88 44 L104 30 L104 100 L88 84 Z', C.white, C.ink, 1.2), path('M16 30 L32 44 L32 84 L16 100 Z', '#fff3b0', C.ink, 1.4), path('M16 30 L4 26 L4 104 L16 100 Z', C.brown, C.ink, 1.2),
     path('M18 82 L30 74 L30 80 L18 90 Z', BLUE, C.ink, 1), path('M18 80 L22 77 L22 81 L18 84 Z', C.white, C.ink, 0.8), mini(24, 62, C.orange, 'smile', 0.6, true)),
+  // ── k40 Pank och studentrabatt ──
+  // extrajobb: evenings after the lectures she works a few hours at the till – the backpack with books is behind the counter, the moon outside.
+  'kmc.extrajobb.1': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), rect(70, 14, 40, 28, '#3b4366', 2, C.ink, 1.4), circle(98, 26, 6, '#f4ecb0', null), circle(101, 24, 5, '#3b4366', null),
+    ...[0, 1].map((i) => all(rect(8, 22 + i * 20, 54, 3, C.tan, 1, C.ink, 1), ...[0, 1, 2, 3, 4].map((j) => rect(12 + j * 10, 12 + i * 20, 7, 10, [RED, GOLD, C.green, BLUE, C.orange][(i + j) % 5]!, 1, C.ink, 0.8)))),
+    mini(46, 66, C.green, 'smile', 1.1, true), g('translate(46 62)', rect(-6, 4, 12, 8, C.white, 1, C.ink, 0.8)), rect(4, 78, 112, 34, C.tan, 1, C.ink, 1.6), rect(74, 64, 24, 14, C.dark, 2, C.ink, 1.2), rect(77, 67, 18, 8, '#9fe0a8', 1, null),
+    path('M14 78 L12 62 L26 60 L28 78 Z', C.navy, C.ink, 1.2), book(20, 64, RED, 0.4), mini(104, 96, C.orange, 'smile', 0.8)),
+  // knaper: the money jar is almost empty – only a few coins at the bottom, just above the red line; days are still left on the calendar.
+  'kmc.knaper.1': all(ground, path('M30 30 L78 30 L82 108 L26 108 Z', 'rgba(220,240,252,0.55)', C.ink, 2), rect(28, 24, 52, 8, C.grey2, 2, C.ink, 1.6),
+    line('M26 105.5 L82 105.5', RED, 1.6, '4 3'), ...[[38, 101], [50, 102], [62, 101], [44, 96], [56, 97], [70, 102]].map(([x, y]) => ellipse(x!, y!, 6, 2.6, C.gold, C.ink, 0.9)),
+    greyed(path('M88 50 L112 50 L114 108 L86 108 Z', C.grey2, C.ink, 1.4), rect(88, 52, 24, 54, C.grey, 1, null)),
+    cal(84, 8, 32, 26, [11, 12, 13], RED, 7, 2), mini(16, 100, C.sky, 'frown', 0.8)),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
