@@ -10,6 +10,9 @@ fix('s.ljusfest.1', examples=[
     explanation={'sv': 'Ljusfester finns i många religioner och kulturer, både i Asien och i Europa. Ljuset kan stå för att ljuset vinner över mörkret, eller för hopp om att solen ska komma tillbaka.',
                  'ja': '{光|ひかり}の{祭|まつ}りは、アジアにもヨーロッパにも、さまざまな{宗教|しゅうきょう}や{文化|ぶんか}にあります。{光|ひかり}は、{光|ひかり}が{闇|やみ}に{勝|か}つことや、{太陽|たいよう}が{戻|もど}ってくることへの{希望|きぼう}を{表|あらわ}すことがあります。'})
 
+fix('s.högtidlighålla.1', examples=[
+ {'sv': 'Dagen högtidlighålls med en ceremoni i templet.', 'ja': 'その{日|ひ}は、{寺院|じいん}での{式典|しきてん}によって{記念|きねん}されます。'},
+ {'sv': 'Skolan högtidlighöll att den hade funnits i hundra år.', 'ja': 'その{学校|がっこう}は、100{年|ねん}の{歴史|れきし}を{記念|きねん}して{式典|しきてん}を{行|おこな}いました。'}])
 reading = ('Högtider genom året', [
  'Alla religioner har högtider. Det är återkommande dagar när man firar eller minns något viktigt. I många länder är de största högtiderna också helgdagar, så att de flesta är lediga från jobb och skola.',
  'Högtiderna följer ofta en egen kalender. En del följer en månkalender, och därför kommer de på olika datum varje år. Andra kommer på samma tid varje år, som en skördefest på hösten eller en ljusfest mitt i den mörka vintern.',

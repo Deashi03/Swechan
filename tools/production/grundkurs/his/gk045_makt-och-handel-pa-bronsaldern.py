@@ -20,6 +20,8 @@ fix('s.gravhög.1', defSv='En stor hög av jord eller sten som man har byggt öv
     explanation={'sv': 'En gravhög byggde man över en viktig person som hade dött. Ju större hög, desto viktigare var personen troligen. I Sverige finns tusentals gravhögar från bronsåldern och järnåldern. Man ser dem ofta som stora, runda högar i landskapet.',
                  'ja': '「gravhög」は、{亡|な}くなった{重要|じゅうよう}な{人物|じんぶつ}の{上|うえ}に{作|つく}られました。{塚|つか}が{大|おお}きいほど、その{人|ひと}はおそらく{重要|じゅうよう}な{人|ひと}でした。スウェーデンには、{青銅器時代|せいどうきじだい}や{鉄器時代|てっきじだい}の{墳丘|ふんきゅう}が{何千|なんぜん}もあります。{風景|ふうけい}の{中|なか}に、{丸|まる}い{丘|おか}のように{見|み}えることがよくあります。'})
 
+fix('s.offra.1', examples=[
+ {'sv': 'Hon offrade sin fritid för jobbet.', 'ja': '{彼女|かのじょ}は{仕事|しごと}のために{自由|じゆう}な{時間|じかん}を{犠牲|ぎせい}にしました。'}])
 reading = ('Makt och handel på bronsåldern', [
  'På bronsåldern var brons en dyr metall. Den kom till Norden genom handel med andra delar av Europa. Människorna hade inga pengar, så det var en byteshandel: man gav en vara och fick en annan tillbaka. Från Norden kom bland annat bärnsten, ett gulbrunt och lätt material som man hittar vid havet.',
  'Av brons och guld gjorde man vackra smycken. Alla kunde inte äga sådana saker. En liten grupp familjer fick mer makt och rikedom än andra. Man tror att hövdingar bestämde över handeln och över stora områden.',

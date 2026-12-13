@@ -11,6 +11,8 @@ fix('s.krigare.1', usageNote={
     'sv': 'En soldat får ofta lön av staten för att vara med i krig. Ordet krigare används mest om historia och om folk där alla män skulle kunna slåss.',
     'ja': '「soldat（{兵士|へいし}）」はたいてい{国|くに}から{給料|きゅうりょう}をもらって{戦争|せんそう}に{参加|さんか}する{人|ひと}です。「krigare」は{主|おも}に{歴史|れきし}の{話|はなし}や、{男性|だんせい}{全員|ぜんいん}が{戦|たたか}えることになっていた{民族|みんぞく}について{使|つか}います。'})
 
+fix('s.disciplin.2', examples=[
+ {'sv': 'Maraton är en disciplin i friidrott.', 'ja': 'マラソンは{陸上競技|りくじょうきょうぎ}の{種目|しゅもく}の{一|ひと}つです。'}])
 reading = ('Medborgare, slavar och krigare', [
  'I Aten fick alla medborgare vara med i folkförsamlingen. En duktig talare kunde få många att rösta som han ville. Därför var det viktigt att kunna tala väl inför många människor.',
  'Många ämbeten i staden gav man inte till den som var mest känd eller rikast. I stället lottade man om dem bland medborgarna. Så fick alla samma chans att få ett ämbete.',

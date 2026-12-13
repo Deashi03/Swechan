@@ -6,7 +6,7 @@ fix('s.association.2', examples=[{'sv': 'Hon är med i en association för lära
                                    'ja': '{彼女|かのじょ}は{世界中|せかいじゅう}の{教師|きょうし}のための{協会|きょうかい}に{入|はい}っています。'}])
 # rim är ett ljudmönster, ingen process: definitionen börjar inte längre med ”När” (K10 räknade det som processord)
 fix('s.rim.1', defSv='Samma ljud i slutet av två ord, till exempel i sol och stol.')
-fix('s.minnesregel.1', usageNote={
+fix('s.minnesregel.1', synonyms=[{'senseId': 's.erinran.1', 'relation': 'related'}], usageNote={
  'sv': 'En minnesregel är ett knep för att komma ihåg något bestämt, till exempel en ordning eller en regel. Ett knep kan vara vilket bra sätt som helst att göra något lättare.',
  'ja': 'minnesregel は、{順番|じゅんばん}や{決|き}まりなど、{決|き}まったことを{覚|おぼ}えるための{工夫|くふう}です。knep は、{何|なに}かを{楽|らく}にするためのどんなよい{方法|ほうほう}でもかまいません。'})
 reading = ('Att minnas med rim och bilder', [

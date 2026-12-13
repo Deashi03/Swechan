@@ -10,6 +10,11 @@ fix('s.tull.1', examples=[
     {'sv': 'Mina böcker har fastnat i tullen.', 'ja': '{私|わたし}の{本|ほん}が{税関|ぜいかん}で{止|と}まっています。'},
     {'sv': 'Vi gick genom tullen på flygplatsen.', 'ja': '{空港|くうこう}で{税関|ぜいかん}を{通|とお}りました。'}])
 
+fix('s.örtagård.1', explanation={
+ 'sv': 'En örtagård är en trädgård med örter, alltså växter som luktar gott och som man kan använda som medicin eller krydda. Munkar och nunnor odlade många sådana växter och lärde sig hur de kunde användas mot sjukdomar.',
+ 'ja': '「örtagård」は、{香|かお}りがあって{薬|くすり}や{香辛料|こうしんりょう}に{使|つか}える{植物|しょくぶつ}、つまりハーブの{庭|にわ}です。{修道士|しゅうどうし}や{修道女|しゅうどうじょ}はそうした{植物|しょくぶつ}をたくさん{育|そだ}て、{病気|びょうき}にどう{使|つか}えるかを{学|まな}びました。'})
+fix('s.marknad.1', examples=[
+ {'sv': 'Marknaden för cyklar har vuxit snabbt.', 'ja': '{自転車|じてんしゃ}の{市場|しじょう}は{急速|きゅうそく}に{大|おお}きくなりました。'}])
 reading = ('Staden vid havet', [
  'Under medeltiden växte nya städer fram i Sverige. De flesta låg vid vatten, eftersom det var lättast att skicka varor med båt. Visby på Gotland blev en av de rikaste handelsstäderna i hela norra Europa.',
  'Visby var en hansestad. Det betydde att staden samarbetade med städer i Tyskland om handeln på havet. Köpmännen seglade med stora koggar. De köpte salt, tyg och vin och sålde bland annat järn och smör. Järn var Sveriges viktigaste export.',

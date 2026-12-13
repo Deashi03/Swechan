@@ -16,6 +16,15 @@ fix('s.tragedi.1', explanation={'sv': 'Tragedin är en form av teater som greker
 fix('s.arkitektur.2', defSv='Hur ett datorsystem eller en app är byggd: vilka delar den har och hur de hänger ihop.',
     defJa='コンピューターのシステムやアプリがどのように{作|つく}られているか。どんな{部分|ぶぶん}があり、それらがどうつながっているか。')
 
+fix('s.latin.1', usageNote={
+ 'sv': 'I dag talar ingen latin som modersmål, men språket lever kvar i spanska och många andra språk i Europa.',
+ 'ja': '{今|いま}ではラテン{語|ご}を{母語|ぼご}として{話|はな}す{人|ひと}はいませんが、スペイン{語|ご}などヨーロッパの{多|おお}くの{言語|げんご}の{中|なか}に{生|い}き{続|つづ}けています。'})
+fix('s.lånord.1', examples=[
+ {'sv': 'Ordet fönster är ett lånord från latin.', 'ja': '「fönster（{窓|まど}）」はラテン{語|ご}からの{外来語|がいらいご}です。'},
+ {'sv': 'Många lånord i svenskan kommer från engelska.', 'ja': 'スウェーデン{語|ご}の{外来語|がいらいご}の{多|おお}くは{英語|えいご}から{来|き}ています。'}])
+fix('s.lånord.1', explanation={
+ 'sv': 'Alla språk har lånord. Svenskan har lånat många ord från latin, engelska och flera andra språk. Japanska har också många lånord, till exempel från kinesiska och engelska. Ibland ändras uttalet eller hur man skriver ordet när det kommer in i det nya språket.',
+ 'ja': 'どの{言語|げんご}にも{外来語|がいらいご}があります。スウェーデン{語|ご}は、ラテン{語|ご}、{英語|えいご}をはじめ、{多|おお}くの{言語|げんご}から{多|おお}くの{言葉|ことば}を{借|か}りてきました。{日本語|にほんご}にも、{中国語|ちゅうごくご}や{英語|えいご}などから{来|き}た{言葉|ことば}がたくさんあります。{新|あたら}しい{言語|げんご}に{入|はい}るとき、{発音|はつおん}やつづりが{変|か}わることもあります。'})
 reading = ('Antiken i dagens språk och kultur', [
  'Antiken tog slut för länge sedan, men mycket från den finns kvar runt omkring oss. Vi möter den i matematiken, i teatern, i språket och i husen.',
  'Grekerna var duktiga på matematik. En grekisk matematiker skrev för mer än 2 000 år sedan en stor bok om geometri, alltså om linjer, vinklar och former. Hans regler lär man sig fortfarande i skolan.',

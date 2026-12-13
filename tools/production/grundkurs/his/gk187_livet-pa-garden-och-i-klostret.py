@@ -6,6 +6,8 @@ fix('s.piga.1', explanation={'sv': 'Drängar och pigor var vanliga i Sverige än
 fix('s.munk.2', defSv='En rund, söt bulle som man steker i fett och har socker på. En del munkar har ett hål i mitten.',
     defJa='{油|あぶら}で{揚|あ}げて{砂糖|さとう}をまぶした、{丸|まる}くて{甘|あま}いパン。{真|ま}ん{中|なか}に{穴|あな}のあいたものもある。')
 
+fix('s.munk.2', examples=[
+ {'sv': 'Vi köpte kaffe och munkar på kaféet.', 'ja': '{私|わたし}たちはカフェでコーヒーとドーナツを{買|か}いました。'}])
 reading = ('Livet på gården och i klostret', [
  'På en stor gård bestämde husbonden. Han styrde över sin familj och över drängar och pigor. En piga var en ung kvinna som arbetade med djuren och maten. Hon mjölkade korna, bakade bröd och tvättade.',
  'Livet på landet var hårt. Ett kallt och blött år kunde ge missväxt, och då fanns det inte mat till alla. Efter två eller tre år med missväxt kunde det bli nödår. Då dog många människor av hunger.',

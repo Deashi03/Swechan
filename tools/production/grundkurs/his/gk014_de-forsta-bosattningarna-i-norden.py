@@ -7,6 +7,9 @@ fix('s.boplats.1', explanation={
     'sv': 'Boplats är ett ord som man mest använder om stenåldern. En boplats är en plats där en grupp bodde en tid, till exempel varje sommar när det fanns mycket fisk. I dag hittar man spår av boplatser, som eldstäder och verktyg, i marken.',
     'ja': '「boplats」は、{主|おも}に{石器時代|せっきじだい}について{使|つか}う{言葉|ことば}です。たとえば{魚|さかな}がたくさんとれる{毎年|まいとし}の{夏|なつ}など、グループがしばらく{住|す}んでいた{場所|ばしょ}を{指|さ}します。{今|いま}でも{地面|じめん}から、たき{火|び}の{跡|あと}や{道具|どうぐ}など、{住|す}まいの{跡|あと}が{見|み}つかります。'})
 
+fix('s.bofast.1', explanation={
+ 'sv': 'Den som är bofast bor på samma plats hela tiden. Ordet används ofta som motsats till nomad. När människorna började odla blev de bofasta, eftersom de måste ta hand om det som de odlade. Man kan också säga att någon är bofast i en stad eller ett land.',
+ 'ja': '「bofast」は、ずっと{同|おな}じ{場所|ばしょ}に{住|す}んでいるという{意味|いみ}です。「nomad（{移動|いどう}しながら{暮|く}らす{人|ひと}）」の{反対|はんたい}として{使|つか}われることがよくあります。{人々|ひとびと}は{作物|さくもつ}を{育|そだ}て{始|はじ}めると、{育|そだ}てているものの{世話|せわ}をするために{定住|ていじゅう}するようになりました。ある{町|まち}や{国|くに}に{定住|ていじゅう}している、という{意味|いみ}でも{使|つか}えます。'})
 reading = ('De första bosättningarna i Norden', [
  'När inlandsisen försvann efter istiden kom de första människorna till Norden. De var jägare och samlare och följde djuren. I början var de nomader, men de hade ofta en boplats som de kom tillbaka till varje år. En boplats är en plats där en grupp bodde en tid, kanske bara en del av året.',
  'Man valde gärna en plats vid en vik eller vid en flod. Där fanns fisk, fåglar och dricksvatten, och man kunde resa med båt. I dag hittar man ofta spår av gamla boplatser nära vatten.',

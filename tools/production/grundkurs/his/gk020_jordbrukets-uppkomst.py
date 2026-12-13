@@ -4,6 +4,13 @@ fix('s.bördig.1', explanation={
     'sv': 'Bördig används om jord och mark där växter växer bra. Bördig jord innehåller mycket av det som växter behöver, och den har tillräckligt med vatten. Det område i Mellanöstern där jordbruket började kallas ofta Bördiga halvmånen.',
     'ja': '「bördig」は、{植物|しょくぶつ}がよく{育|そだ}つ{土|つち}や{土地|とち}について{使|つか}います。{肥沃|ひよく}な{土|つち}には{植物|しょくぶつ}に{必要|ひつよう}なものが{多|おお}く{含|ふく}まれ、{水|みず}も{十分|じゅうぶん}にあります。{農業|のうぎょう}が{始|はじ}まった{中東|ちゅうとう}の{地域|ちいき}は、よく「Bördiga halvmånen（{肥沃|ひよく}な{三日月地帯|みかづきちたい}）」と{呼|よ}ばれます。'})
 
+fix('s.jordbruk.1', defSv='Att odla jorden och ha djur för att göra mat.',
+    defJa='{土地|とち}を{耕|たがや}して{作物|さくもつ}を{育|そだ}てたり{家畜|かちく}を{飼|か}ったりして、{食料|しょくりょう}を{作|つく}ること。')
+fix('s.bonde.1', examples=[
+ {'sv': 'Bonden arbetar ute på sin gård.', 'ja': '{農家|のうか}の{人|ひと}が{自分|じぶん}の{農場|のうじょう}で{外|そと}の{仕事|しごと}をしています。'}])
+fix('s.säd.1', explanation={
+ 'sv': 'Säd är ett gammalt ord för spannmål, alltså vete, råg, korn och havre. Man kan mena både själva kornen och växterna som de sitter på. Ordet används mest i historiska texter och i uttryck som att så säd. I dag säger man oftare spannmål.',
+ 'ja': '「säd」は、{小麦|こむぎ}、ライ{麦|むぎ}、{大麦|おおむぎ}、オーツ{麦|むぎ}などの{穀物|こくもつ}を{表|あらわ}す{古|ふる}い{言葉|ことば}です。{粒|つぶ}そのものも、それがついている{植物|しょくぶつ}も{指|さ}します。{主|おも}に{歴史|れきし}の{文章|ぶんしょう}や「så säd（{種|たね}をまく）」のような{表現|ひょうげん}で{使|つか}います。{今|いま}は「spannmål」のほうがよく{使|つか}われます。'})
 reading = ('När jordbruket började', [
  'Länge levde alla människor som jägare och samlare. Sedan började man på några platser att odla växter och ha djur. Det kallas jordbruk. Det första jordbruket började i Mellanöstern för ungefär 11 000 år sedan.',
  'Där fanns det bördig jord nära stora floder. I bördig jord växer mycket, och därför var platsen bra för odling. Människorna sparade de största kornen och satte dem i jorden nästa år. På så sätt blev säden bättre och bättre.',

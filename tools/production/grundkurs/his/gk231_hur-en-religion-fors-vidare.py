@@ -19,6 +19,9 @@ fix('s.vördnad.1', defSv='Stor respekt, ofta blandad med lite rädsla, för nå
 fix('s.tradition.1', defSv='Något som människor har gjort på samma sätt länge, och som går vidare från föräldrar till barn.',
     defJa='{人々|ひとびと}が{長|なが}い{間|あいだ}{同|おな}じように{行|おこな}ってきて、{親|おや}から{子|こ}へと{受|う}け{継|つ}がれていくもの。')
 
+fix('s.lärjunge.1', examples=[
+ {'sv': 'Läraren och hans lärjungar gick från by till by.', 'ja': '{師|し}と{弟子|でし}たちは、{村|むら}から{村|むら}へと{歩|ある}いて{旅|たび}をしました。'},
+ {'sv': 'Lärjungarna skrev ner vad läraren sade.', 'ja': '{弟子|でし}たちは{師|し}の{言葉|ことば}を{書|か}き{留|と}めました。'}])
 reading = ('Hur en religion förs vidare', [
  'Många religioner har en grundare. Grundaren hade ofta en kallelse, alltså en stark känsla av att han skulle lära människor något nytt. Han samlade lärjungar omkring sig, och de följde honom och lärde sig av honom. Buddha och Jesus hade båda lärjungar.',
  'Efter grundarens död spred efterföljarna läran vidare. De berättade om hans liv och om hans visdom, och med tiden skrev de ner det. Många troende känner fortfarande stor vördnad för grundaren.',

@@ -25,6 +25,9 @@ fix('s.lotusställning.1', examples=[
     explanation={'sv': 'Lotusställningen har fått sitt namn efter en vacker blomma som växer i vatten. Den är vanlig när man mediterar, och många gamla bilder visar Buddha så. Den kan vara svår, och många sitter i stället helt enkelt med benen i kors.',
                  'ja': '{蓮華座|れんげざ}という{名前|なまえ}は、{水|みず}の{中|なか}に{咲|さ}く{美|うつく}しい{花|はな}、ハス（{蓮|はす}）から{来|き}ています。{瞑想|めいそう}のときによく{使|つか}われる{座|すわ}り{方|かた}で、{古|ふる}い{仏陀|ぶっだ}の{絵|え}や{像|ぞう}の{多|おお}くもこの{姿|すがた}です。{難|むずか}しいので、{代|か}わりにただあぐらをかいて{座|すわ}る{人|ひと}も{多|おお}くいます。'})
 
+fix('s.mantra.1', examples=[
+ {'sv': 'Han sa ett mantra om och om igen för att bli lugn.', 'ja': '{彼|かれ}は{落|お}ち{着|つ}くために、マントラをくり{返|かえ}し{唱|とな}えました。'},
+ {'sv': 'Hon sade sitt mantra tyst för sig själv.', 'ja': '{彼女|かのじょ}は{自分|じぶん}のマントラを{小声|こごえ}で{唱|とな}えました。'}])
 reading = ('Att be och att meditera', [
  'Bön finns i nästan alla religioner. När man ber talar man till en gudom, med ord eller bara i tankarna. Man kan be om hjälp, men en bön kan också handla om tacksamhet för allt man har.',
  'Människor ber på olika sätt. Många knäpper händerna eller knäböjer, och en del står upp eller lägger sig ner på golvet. Man kan be ensam eller tillsammans med andra. Den som tillber en gudom vill visa stor kärlek och respekt. I många kyrkor finns det en kort andakt mitt i veckan, med bön, en text och kanske en sång.',

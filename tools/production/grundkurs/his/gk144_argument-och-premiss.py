@@ -17,8 +17,8 @@ fix('s.halmgubbe.1', defSv='När man ändrar det den andra personen har sagt til
     defJa='{相手|あいて}の{言|い}ったことを{弱|よわ}いものに{作|つく}り{変|か}えてから、それに{反論|はんろん}すること。',
     examples=[{'sv': 'Du bygger en halmgubbe – det har jag aldrig sagt!', 'ja': 'それはわら{人形論法|にんぎょうろんぽう}だよ。そんなことは{一度|いちど}も{言|い}っていない！'},
               {'sv': 'Politikern argumenterade mot en halmgubbe i stället för mot det andra partiets verkliga förslag.', 'ja': 'その{政治家|せいじか}は、{相手|あいて}の{政党|せいとう}の{実際|じっさい}の{提案|ていあん}ではなく、わら{人形|にんぎょう}に{反論|はんろん}しました。'}],
-    explanation={'sv': 'En halmgubbe är egentligen en docka av torrt gräs som man kan slå på utan att den slår tillbaka. I en diskussion betyder det att man gör den andra personens åsikt enklare eller dummare än den är, så att den blir lätt att kritisera. Man säger att någon bygger en halmgubbe.',
-                 'ja': '「halmgubbe」はもともと、{叩|たた}いても{叩|たた}き{返|かえ}してこない、わらでできた{人形|にんぎょう}のことです。{議論|ぎろん}では、{相手|あいて}の{意見|いけん}を{実際|じっさい}より{単純|たんじゅん}に、またはばかげたものにして、{批判|ひはん}しやすくすることを{言|い}います。「bygga en halmgubbe（わら{人形|にんぎょう}を{作|つく}る）」と{言|い}います。'})
+    explanation={'sv': 'En halmgubbe är egentligen en docka av torrt gräs som man kan slå på utan att den slår tillbaka. I en diskussion betyder det att man gör den andra personens åsikt enklare eller dummare än den är, så att den blir lätt att argumentera mot. Man säger att någon bygger en halmgubbe.',
+                 'ja': '「halmgubbe」はもともと、{叩|たた}いても{叩|たた}き{返|かえ}してこない、わらでできた{人形|にんぎょう}のことです。{議論|ぎろん}では、{相手|あいて}の{意見|いけん}を{実際|じっさい}より{単純|たんじゅん}に、またはばかげたものにして、{反論|はんろん}しやすくすることを{言|い}います。「bygga en halmgubbe（わら{人形|にんぎょう}を{作|つく}る）」と{言|い}います。'})
 fix('s.cirkelresonemang.1', explanation={'sv': 'I ett cirkelresonemang går man runt, runt: man använder det man vill visa som skäl för samma sak. Därför kommer man ingenstans. Argumentet kan se bra ut, men det ger inga nya skäl att tro på slutsatsen.',
     'ja': '{循環論法|じゅんかんろんぽう}では、ぐるぐる{回|まわ}ります。{示|しめ}したいことそのものを、{同|おな}じことの{理由|りゆう}として{使|つか}うのです。そのため、どこにも{進|すす}みません。よい{論証|ろんしょう}に{見|み}えることもありますが、{結論|けつろん}を{信|しん}じる{新|あたら}しい{理由|りゆう}は{何|なに}も{与|あた}えません。'})
 

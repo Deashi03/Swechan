@@ -8,7 +8,7 @@ fix('s.läsa-mellan-raderna.1',
 fix('s.memorera.1', examples=[
  {'sv': 'Han memorerar sin kod till banken.', 'ja': '{彼|かれ}は{銀行|ぎんこう}の{暗証番号|あんしょうばんごう}を{暗記|あんき}します。'},
  {'sv': 'Har du memorerat koden till dörren?', 'ja': 'ドアの{暗証番号|あんしょうばんごう}は{暗記|あんき}しましたか。'}])
-fix('s.korttidsminne.1', usageNote={
+fix('s.korttidsminne.1', synonyms=[{'senseId': 's.långtidsminne.1', 'relation': 'related'}], usageNote={
  'sv': 'Korttidsminnet håller saker i några sekunder eller minuter. Andra minnen kan finnas kvar i många år eller hela livet.',
  'ja': '{短期記憶|たんききおく}は{数秒|すうびょう}から{数分|すうふん}だけ{覚|おぼ}えておく{記憶|きおく}です。ほかの{記憶|きおく}は{何年|なんねん}も、または{一生|いっしょう}{残|のこ}ることがあります。'})
 reading = ('Att lära sig nya ord', [

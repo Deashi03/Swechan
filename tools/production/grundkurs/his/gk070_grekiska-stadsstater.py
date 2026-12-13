@@ -9,8 +9,8 @@ fix('s.sjöfart.1', defSv='När människor och varor reser med fartyg på havet.
                  'ja': '「sjöfart」は、{交易|こうえき}や{旅行|りょこう}など、{海|うみ}の{上|うえ}の{船|ふね}の{行|い}き{来|き}すべてを{表|あらわ}します。{歴史|れきし}の{話|はなし}にも、「{海運|かいうん}は{環境|かんきょう}に{悪|わる}い」のような{現代|げんだい}の{話|はなし}にも{使|つか}います。{海運|かいうん}のさかんな{国|くに}には、たいてい{港|みなと}がたくさんあります。'})
 fix('s.styrelseskick.1', defSv='Det sätt som ett land eller en stat styrs på, till exempel med en kung eller som en demokrati.',
     defJa='{王|おう}がいる{国|くに}や{民主制|みんしゅせい}のような、{国|くに}の{治|おさ}め{方|かた}。',
-    explanation={'sv': 'Styrelseskick är ett formellt ord för hur makten i ett land är ordnad: vem som bestämmer och hur ledarna får sin makt. Exempel på styrelseskick är diktatur och demokrati, eller att en kung bestämmer. Ett annat ord med nästan samma betydelse är statsskick.',
-                 'ja': '「styrelseskick」は、{国|くに}の{権力|けんりょく}がどう{組|く}み{立|た}てられているか、つまり{誰|だれ}が{決|き}めるのか、{指導者|しどうしゃ}がどうやって{権力|けんりょく}を{得|え}るのかを{表|あらわ}すかたい{言葉|ことば}です。{独裁|どくさい}、{民主制|みんしゅせい}、{王|おう}が{決|き}める{体制|たいせい}などがその{例|れい}です。ほとんど{同|おな}じ{意味|いみ}の{言葉|ことば}に「statsskick」があります。'})
+    explanation={'sv': 'Styrelseskick är ett formellt ord för hur makten i ett land är ordnad: vem som bestämmer och hur ledarna får sin makt. Exempel på styrelseskick är diktatur och demokrati, eller att en kung bestämmer.',
+                 'ja': '「styrelseskick」は、{国|くに}の{権力|けんりょく}がどう{組|く}み{立|た}てられているか、つまり{誰|だれ}が{決|き}めるのか、{指導者|しどうしゃ}がどうやって{権力|けんりょく}を{得|え}るのかを{表|あらわ}すかたい{言葉|ことば}です。{独裁|どくさい}、{民主制|みんしゅせい}、{王|おう}が{決|き}める{体制|たいせい}などがその{例|れい}です。'})
 fix('s.monarki.1', explanation={
     'sv': 'I en monarki är kungen eller drottningen landets statschef. Sverige, Norge och Danmark är monarkier, men kungen eller drottningen bestämmer inte över landet.',
     'ja': '{君主制|くんしゅせい}では、{国王|こくおう}や{女王|じょおう}が{国家元首|こっかげんしゅ}です。スウェーデン、ノルウェー、デンマークは{君主国|くんしゅこく}ですが、{国王|こくおう}や{女王|じょおう}に{国|くに}を{治|おさ}める{権力|けんりょく}はありません。{日本|にほん}の{天皇|てんのう}も{政治的|せいじてき}な{権力|けんりょく}を{持|も}ちません。'})

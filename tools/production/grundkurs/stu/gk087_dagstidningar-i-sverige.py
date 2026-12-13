@@ -1,6 +1,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
 fix('s.prenumeration.1',
+ synonyms=[{'senseId': 's.prenumerera.1', 'relation': 'related'}, {'senseId': 's.teckna.1', 'relation': 'related'}],
  defSv='När man betalar varje månad eller varje år för att få en tidning eller en tjänst.',
  defJa='{新聞|しんぶん}やサービスを{受|う}けるために、{毎月|まいつき}や{毎年|まいとし}お{金|かね}を{払|はら}うこと。',
  explanation={'sv': 'En prenumeration är när man betalar, ofta varje månad, för att få något, till exempel en tidning eller en tjänst på nätet. Den fortsätter tills man säger upp den.',

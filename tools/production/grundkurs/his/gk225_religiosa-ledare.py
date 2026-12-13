@@ -10,6 +10,9 @@ fix('s.relik.1', defSv='En del av kroppen eller en sak som har tillhört en kän
                  'ja': '{聖遺物|せいいぶつ}は、キリスト{教|きょう}でもアジアの{宗教|しゅうきょう}でも{大切|たいせつ}にされています。{骨|ほね}、{髪|かみ}の{毛|け}、{布|ぬの}の{切|き}れ{端|はし}などがあります。たいてい{美|うつく}しい{小|ちい}さな{箱|はこ}に{納|おさ}められていて、{多|おお}くの{信者|しんじゃ}がそれを{見|み}るために{遠|とお}くから{訪|おとず}れます。'})
 fix('s.vigd.1', defSv='Som har fått en välsignelse i en ceremoni och därför ska behandlas med stor respekt.',
     defJa='{儀式|ぎしき}で{祝福|しゅくふく}を{受|う}け、そのため{深|ふか}い{敬意|けいい}をもって{扱|あつか}われるべき。')
+fix('s.vigd.1', explanation={
+ 'sv': 'Vigd är ett adjektiv. Man säger att en kyrka, ett tempel eller ett område är vigt när det har fått en religiös välsignelse. Ordet används också om bröllop: De blev vigda i kyrkan.',
+ 'ja': '「vigd」は{形容詞|けいようし}です。{教会|きょうかい}や{寺院|じいん}、{土地|とち}が{宗教的|しゅうきょうてき}な{祝福|しゅくふく}を{受|う}けたとき、「vigd」と{言|い}います。{結婚式|けっこんしき}にも{使|つか}います：De blev vigda i kyrkan.（{二人|ふたり}は{教会|きょうかい}で{結婚式|けっこんしき}を{挙|あ}げた）'})
 fix('s.vallfärdsort.1', defSv='En plats som är viktig i en religion och som troende reser till för att visa sin tro.',
     defJa='{宗教|しゅうきょう}で{大切|たいせつ}な{場所|ばしょ}で、{信者|しんじゃ}が{信仰|しんこう}を{示|しめ}すために{訪|おとず}れるところ。',
     examples=[{'sv': 'Staden har varit en vallfärdsort i över tusen år.', 'ja': 'その{町|まち}は、{千年|せんねん}{以上|いじょう}も{巡礼地|じゅんれいち}であり{続|つづ}けています。'},
