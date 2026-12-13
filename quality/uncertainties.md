@@ -666,3 +666,13 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - Fria japanska glosor: *kapitulera.2* 「（根負けして）折れる」 och *storma.3* 「（怒って）飛び出す、飛び込む」; *vapen.3* (heraldik) har nivå B2, kanske för lågt.
 - Exemplet för *makt.2* ("Sverige var en stor makt i Norden på 1600-talet") är ett faktapåstående utan källa. Faktakällan om medeltida kanoner är engelska Wikipedia och kan bytas mot NE "borg".
 - *torn* (schackpjäs) och *försvarare* (advokat) lades inte till: definitionerna klarade inte ordkontrollen i andra moduler.
+
+## Grundkursen i Universitetsord (1.9, 2026-12-13)
+
+- **Allt är AI-utkast.** 246 tiomoduler med texter, frågor och omskrivna förklaringar; ingen människa har läst dem. Faktapåståenden i lästexterna har `factSources` i modulen (99 moduler), men källorna är inte kontrollerade mot originalet.
+- **Förenklade förklaringar.** För att texterna ska gå att läsa på modulens plats har förklaringar och användningsnoter skrivits om med enklare ord. Där förväxlingsordet inte längre nämns finns en `related`-länk (28 fall, t.ex. *medborgarskap* ~ *visum*, *nationalitet*); granska gärna att noterna fortfarande skiljer orden åt.
+- **Lagrum** i Samhälle är allmännare än förut (t.ex. "9 kap." i stället för exakta paragrafer) i fem moduler om riksdagen och regeringsbildningen.
+- **Personer:** Aiko är utbytt mot Kenji i tre texter i Samhälle, för att samma person ska gå igen genom Universitetsord.
+- **Återanvända ID:n:** 175 tiomoduler bär ID:t från en äldre modul med andra ord och ofta en annan titel (t.ex. `m.cirklar` = *Månghörningar och cirklar*). Katalogposterna för dem är sammanslagna, men ID:t säger inte längre exakt vad modulen handlar om.
+- **Placering under Kurser:** 15 nya moduler ligger i en närliggande ämnesgrupp eftersom den egna var full (motiveringen står i `publishedMapping.json`), till exempel *Högtider genom året* under *Judendom & andra traditioner* och *Att fylla i ett formulär* under *Data & algoritmer*. Översikten under Kurser görs om i etapp 8.
+
