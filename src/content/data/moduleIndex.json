@@ -381,11 +381,11 @@
   {
    "id": "m.vanliga-gronsaker",
    "contentVersion": 4,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-13",
    "titleSv": "Vanliga grönsaker",
    "titleJa": "よく{食|た}べる{野菜|やさい}",
-   "descriptionSv": "Grönsaker man köper och äter i Sverige, och ord för att beskriva dem. Första delen i en kedja om matlagning.",
-   "descriptionJa": "スウェーデンでよく{買|か}って{食|た}べる{野菜|やさい}と、{野菜|やさい}を{説明|せつめい}する{言葉|ことば}。{料理|りょうり}のシリーズの1つ{目|め}です。",
+   "descriptionSv": "Lär dig säga vilka grönsaker du köper och äter, och beskriva hur de ser ut och smakar.",
+   "descriptionJa": "{買|か}ったり{食|た}べたりする{野菜|やさい}の{名前|なまえ}を{言|い}い、その{見|み}た{目|め}や{味|あじ}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
     "mat",
@@ -393,7 +393,9 @@
     "matlagning"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.fran-tradgarden-och-skogen"
+   ],
    "related": [],
    "recommendedOrder": 5.006,
    "words": [
@@ -4583,17 +4585,20 @@
   {
    "id": "m.hus-och-lagenheter",
    "contentVersion": 5,
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-13",
    "titleSv": "Hus och lägenheter",
    "titleJa": "{一戸建|いっこだ}てとアパート",
-   "descriptionSv": "Lär dig berätta vilken sorts bostad du bor i, i stan eller i en förort, och vad som finns runt huset.",
-   "descriptionJa": "{自分|じぶん}が{町|まち}や{郊外|こうがい}のどんな{住|す}まいに{住|す}んでいるか、{家|いえ}のまわりに{何|なに}があるかを{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig berätta vilken sorts bostad du bor i, i stan eller utanför, och vad som finns runt huset.",
+   "descriptionJa": "{自分|じぶん}が{町|まち}の{中|なか}や{郊外|こうがい}のどんな{住|す}まいに{住|す}んでいるか、{家|いえ}のまわりに{何|なに}があるかを{話|はな}せるようになります。",
    "categoryId": "R01-A01-T01",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "bostad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.rummen-hemma-och-stadning"
+   ],
    "related": [],
    "recommendedOrder": 200.005,
    "words": [
@@ -4642,19 +4647,23 @@
    "bodyFile": "hus-och-lagenheter.json"
   },
   {
-   "id": "m.vd-008",
-   "contentVersion": 3,
-   "updatedAt": "2026-11-26",
-   "titleSv": "Städning & underhåll, fortsättning 2 (utkast)",
-   "titleJa": "{家|いえ}でのちょっとした{修理|しゅうり}",
-   "descriptionSv": "Du lär dig att prata om enkla reparationer hemma och att förklara vilka verktyg du behöver när du ska laga något eller sätta ihop en möbel.",
-   "descriptionJa": "{家|いえ}での{簡単|かんたん}な{修理|しゅうり}について{話|はな}し、{何|なに}かを{直|なお}したり{家具|かぐ}を{組|く}み{立|た}てたりするときに、どんな{道具|どうぐ}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
+   "id": "m.laga-i-stallet-for-att-slanga",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Laga i stället för att slänga",
+   "titleJa": "{捨|す}てずに{直|なお}す",
+   "descriptionSv": "Lär dig berätta vad du gör när något går sönder: om du lagar det själv, reklamerar det eller köper nytt.",
+   "descriptionJa": "{物|もの}が{壊|こわ}れたときに、{自分|じぶん}で{直|なお}すか、{店|みせ}に{申|もう}し{出|で}るか、{新|あたら}しく{買|か}うかを{話|はな}せるようになります。",
    "categoryId": "R01-A01-T05",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "reparationer",
+    "hållbarhet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.hus-och-lagenheter"
+   ],
    "related": [],
    "recommendedOrder": 200.008,
    "words": [
@@ -4700,7 +4709,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-008.json"
+   "bodyFile": "laga-i-stallet-for-att-slanga.json"
   },
   {
    "id": "m.vd-012",
