@@ -1,11 +1,11 @@
 {
  "id": "m.fyrhorningar",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-13",
  "titleSv": "Fyrhörningar",
  "titleJa": "{四角形|しかくけい}",
- "descriptionSv": "Lär dig att känna igen och beskriva olika fyrhörningar och andra månghörningar efter sidor, vinklar, diagonaler och symmetri.",
- "descriptionJa": "{辺|へん}、{角|かく}、{対角線|たいかくせん}、{対称性|たいしょうせい}をもとに、いろいろな{四角形|しかくけい}やほかの{多角形|たかくけい}を{見分|みわ}けて{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig namnen på olika fyrhörningar, vad som skiljer dem åt och hur man hittar deras diagonaler och symmetrilinjer.",
+ "descriptionJa": "いろいろな{四角形|しかくけい}の{名前|なまえ}と、それらの{違|ちが}い、そして{対角線|たいかくせん}や{対称|たいしょう}の{軸|じく}の{見|み}つけ{方|かた}を{学|まな}びます。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
@@ -60,101 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "Nytt golv i hallen",
+  "titleSv": "Fyrhörningar",
   "paragraphs": [
-   "Mika och Johan ska lägga nytt golv i hallen. De är i en affär och tittar på plattor. De flesta plattorna är fyrhörningar, men det finns också andra former.",
-   "En kvadrat har fyra lika långa sidor och fyra räta vinklar. En rektangel har också fyra räta vinklar, och de motstående sidorna är lika långa. Johan tycker bäst om de rektangulära plattorna.",
-   "Några plattor ser ut som romber, med fyra lika långa sidor men utan räta vinklar. En romb är en sorts parallellogram, eftersom de motstående sidorna är parallella. En annan platta har bara två parallella sidor. – Den formen kallas parallelltrapets, säger mannen i affären.",
-   "Mika tar en platta som är en kvadrat och drar ett streck från ett hörn till det motstående hörnet. – Det här är en diagonal, säger hon. En kvadrat har två diagonaler och fyra symmetrilinjer. Den är väldigt symmetrisk.",
-   "Till sist hittar de några sexhörningar. Alla sidor är lika långa och alla vinklar lika stora, så de är regelbundna. – Vi tar dem, säger Johan. På vägen hem kör de förbi en stoppskylt. – Den är en åttahörning, säger Mika. Och ett hus med tak, som barn ofta ritar, är en femhörning. Alla är månghörningar!"
+   "En fyrhörning är en figur med fyra raka sidor och fyra hörn. Vinkelsumman i en fyrhörning är alltid 360 grader. Det ser man om man drar en diagonal, alltså en linje mellan två hörn som inte ligger bredvid varandra. Då delas fyrhörningen i två trianglar, och 180 + 180 = 360.",
+   "Fyrhörningar har olika namn beroende på sidorna. I en parallelltrapets är två av sidorna parallella. I en parallellogram är båda paren av motstående sidor parallella. De motstående sidorna är då också lika långa. En parallellogram ser ut som en rektangel som har lutat åt sidan.",
+   "En rektangel är en parallellogram med fyra räta vinklar. En dörr och ett papper är rektangulära. En romb har fyra lika långa sidor, men vinklarna behöver inte vara räta. En kvadrat är både en rektangel och en romb: den har fyra lika långa sidor och fyra räta vinklar.",
+   "En symmetrilinje delar en figur i två delar som är lika. Om man viker figuren längs linjen, hamnar delarna exakt på varandra. En rektangel har två symmetrilinjer. En kvadrat har fyra: två som går genom mitten av sidorna och två som är diagonaler. En parallellogram som inte är en rektangel eller en romb har ingen symmetrilinje alls."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har både en kvadrat och en rektangel?",
+    "promptSv": "Hur många grader är vinkelsumman i en fyrhörning?",
     "options": [
-     "Fyra räta vinklar",
-     "Fyra lika långa sidor",
-     "Bara två parallella sidor",
-     "Sex hörn"
+     "360 grader",
+     "180 grader",
+     "90 grader",
+     "540 grader"
     ],
     "correctIndex": 0,
-    "explanationSv": "En rektangel har också fyra räta vinklar …",
-    "explanationJa": "{正方形|せいほうけい}も{長方形|ちょうほうけい}も、4つの{角|かく}がすべて{直角|ちょっかく}です。"
+    "explanationSv": "Vinkelsumman i en fyrhörning är alltid 360 grader.",
+    "explanationJa": "{四角形|しかくけい}の{内角|ないかく}の{和|わ}はいつも360{度|ど}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad kallas en fyrhörning med bara två parallella sidor?",
+    "focus": "detail",
+    "promptSv": "I vilken fyrhörning är bara två av sidorna parallella?",
     "options": [
-     "En romb",
      "En parallelltrapets",
-     "En kvadrat",
-     "En parallellogram"
+     "En parallellogram",
+     "En rektangel",
+     "En kvadrat"
     ],
-    "correctIndex": 1,
-    "explanationSv": "En annan platta har bara två parallella sidor. – Den formen kallas parallelltrapets …",
-    "explanationJa": "{平行|へいこう}な{辺|へん}が{一組|ひとくみ}だけの{四角形|しかくけい}は{台形|だいけい}です。"
+    "correctIndex": 0,
+    "explanationSv": "I en parallelltrapets är två av sidorna parallella.",
+    "explanationJa": "{台形|だいけい}では、{平行|へいこう}な{辺|へん}は{一組|ひとくみ}だけです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "En kvadrat är också en romb.",
+    "correct": true,
+    "explanationSv": "En kvadrat är både en rektangel och en romb: den har fyra lika långa sidor och fyra räta vinklar.",
+    "explanationJa": "{正方形|せいほうけい}は4{本|ほん}の{辺|へん}が{等|ひと}しいので、ひし{形|がた}でもあります。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många symmetrilinjer har en kvadrat?",
-    "options": [
-     "Två",
-     "Fyra",
-     "En",
-     "Åtta"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En kvadrat har två diagonaler och fyra symmetrilinjer.",
-    "explanationJa": "{正方形|せいほうけい}には{対称|たいしょう}の{軸|じく}が4{本|ほん}あります。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En romb har alltid fyra räta vinklar.",
-    "correct": false,
-    "explanationSv": "Några plattor ser ut som romber, med fyra lika långa sidor men utan räta vinklar.",
-    "explanationJa": "ひし{形|がた}の{角|かく}は{直角|ちょっかく}とはかぎりません。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vi köpte ett … bord till köket.”",
+    "options": [
+     "rektangulärt",
+     "motstående",
+     "parallellt",
+     "vinkelrätt"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En dörr och ett papper är rektangulära.",
+    "explanationJa": "{長方形|ちょうほうけい}の{形|かたち}のテーブルなので「rektangulärt」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Stoppskylten har åtta hörn.",
-    "correct": true,
-    "explanationSv": "– Den är en åttahörning, säger Mika.",
-    "explanationJa": "{八角形|はっかくけい}なので、{角|かど}が8つあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Svenska läroböcker definierar parallelltrapets som en fyrhörning med (minst) ett par parallella sidor; definitionerna varierar något mellan läromedel.",
-    "source": "Svenska läroböcker i matematik för grundskolan",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vägmärket för stopplikt är en röd åttahörning.",
-    "source": "Transportstyrelsen, vägmärket B5 Stopplikt; vägmärkesförordningen (2007:90)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "detail",
+    "promptSv": "Vad händer om man viker en figur längs en symmetrilinje?",
+    "options": [
+     "Figuren blir en triangel",
+     "Sidorna blir parallella",
+     "Vinkelsumman blir 180 grader",
+     "Delarna hamnar exakt på varandra"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om man viker figuren längs linjen, hamnar delarna exakt på varandra.",
+    "explanationJa": "{対称|たいしょう}の{軸|じく}で{折|お}ると、{二|ふた}つの{部分|ぶぶん}がぴったり{重|かさ}なります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om former i hemmet och på stan.",
+  "scenarioSv": "Ni letar efter fyrhörningar runt omkring er.",
   "discussionPoints": [
-   "Vilka fyrhörningar ser du i rummet där du är nu?",
-   "Vad är skillnaden mellan en kvadrat och en romb?",
-   "Ser stoppskyltar likadana ut i Japan som i Sverige?",
-   "Vilken form på plattor eller kakel skulle du välja hemma?"
+   "Vilka rektangulära saker finns i rummet där du är nu?",
+   "Var har du sett romber eller andra mönster med fyrhörningar?",
+   "Varför tror du att de flesta dörrar och fönster är rektangulära?",
+   "Vilka bokstäver eller tecken har en symmetrilinje?"
   ]
  },
  "standard": 2
