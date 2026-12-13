@@ -1,20 +1,19 @@
 {
  "id": "m.utskott-och-beredning",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Utskott och beredning",
  "titleJa": "{委員会|いいんかい}と{審議|しんぎ}",
- "descriptionSv": "Lär dig hur riksdagens utskott förbereder besluten: hur ett ärende bereds, hur ledamöterna arbetar och hur riksdagen granskar regeringen.",
- "descriptionJa": "{国会|こっかい}の{委員会|いいんかい}がどのように{決定|けってい}の{準備|じゅんび}をするのか、つまり{案件|あんけん}がどう{審議|しんぎ}され、{議員|ぎいん}がどう{働|はたら}き、{国会|こっかい}がどう{政府|せいふ}をチェックするのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur riksdagens utskott arbetar med ett förslag innan hela riksdagen röstar, och när en ny regel börjar gälla.",
+ "descriptionJa": "{国会|こっかい}{全体|ぜんたい}が{投票|とうひょう}する{前|まえ}に、{国会|こっかい}の{委員会|いいんかい}が{案|あん}をどう{審議|しんぎ}するのか、そして{新|あたら}しい{規則|きそく}がいつから{効力|こうりょく}を{持|も}つのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T02",
  "tags": [
   "politik",
-  "riksdag",
-  "utskott"
+  "riksdag"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.gk-192"
+  "m.hur-en-lag-blir-till"
  ],
  "related": [],
  "recommendedOrder": 1300.198,
@@ -63,99 +62,93 @@
  "reading": {
   "titleSv": "En dag i utskottet",
   "paragraphs": [
-   "Sara är riksdagsledamot och sitter i utskottet för trafik. I dag har utskottet sammanträde klockan nio. Ordföranden hälsar alla ledamöter välkomna och läser upp vilka ärenden de ska ta upp.",
-   "Det viktigaste ärendet är ett förslag om nya regler för tåg. Utskottet har berett ärendet i flera veckor. Förra veckan höll de en utfrågning där experter från myndigheter och föreningar fick svara på ledamöternas frågor.",
-   "Under beredningen har utskottets tjänstemän hjälpt till. De har tagit reda på fakta och skrivit ett förslag till betänkande. Nu diskuterar ledamöterna förslaget. De flesta tycker att det är bra, men två partier vill ha andra regler. De skriver en reservation.",
-   "Utskottet är alltså inte enigt. Ordföranden ser till att allt skrivs i protokollet. Om några veckor ska hela kammaren rösta om betänkandet och reservationen.",
-   "Efter mötet äter Sara lunch med en vän som sitter i finansutskottet. Vännen berättar att konstitutionsutskottet har börjat sin granskning av regeringen. – Det blir mycket att läsa i vår, säger hon."
+   "Sara är riksdagsledamot. Hon är också ledamot i ett av riksdagens utskott, det som arbetar med trafik. Ett utskott är en mindre grupp riksdagsledamöter från olika partier. Alla förslag går till ett utskott innan hela riksdagen röstar om dem.",
+   "Varje tisdag och torsdag har utskottet sammanträde. I dag är det viktigaste ärendet ett förslag om nya regler för tåg. Utskottet har berett ärendet i flera veckor. Under beredningen har ledamöterna läst förslaget och tagit reda på fakta. De har också lyssnat på experter, som kan mycket om tåg.",
+   "Ordföranden öppnar mötet klockan nio. Hon ser till att alla får tala och att allt som bestäms skrivs ner. Ledamöterna från de flesta partier vill att riksdagen ska säga ja till förslaget. Men två partier tycker att riksdagen ska avslå det, eftersom de vill ha andra regler.",
+   "Till sist röstar utskottet, och de flesta säger ja. Om några veckor ska hela kammaren rösta om förslaget. Om riksdagen antar det, ska de nya reglerna träda i kraft den första juli nästa år. Då har företagen som kör tågen tid att förbereda sig.",
+   "Efter mötet tänker Sara på hur mycket arbete som görs innan ett beslut fattas. – Folk ser bara när vi röstar i kammaren, säger hon. Men det mesta arbetet sker i utskotten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket utskott sitter Sara i?",
+    "promptSv": "Hur ofta har utskottet sammanträde?",
     "options": [
-     "Utskottet för trafik",
-     "Finansutskottet",
-     "Konstitutionsutskottet",
-     "Utskottet för skola"
+     "Varje dag",
+     "En gång i månaden",
+     "Varje tisdag och torsdag",
+     "Bara på fredagar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sara är riksdagsledamot och sitter i utskottet för trafik.",
-    "explanationJa": "サラは{交通|こうつう}を{扱|あつか}う{委員会|いいんかい}にいます。"
+    "correctIndex": 2,
+    "explanationSv": "Varje tisdag och torsdag har utskottet sammanträde.",
+    "explanationJa": "{委員会|いいんかい}は{毎週|まいしゅう}{火曜日|かようび}と{木曜日|もくようび}に{会議|かいぎ}を{開|ひら}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka svarade på frågor vid utfrågningen?",
+    "focus": "usage",
+    "promptSv": "Vad gör utskottet under beredningen?",
     "options": [
-     "Ministrar från regeringen",
-     "Vanliga tågresenärer",
-     "Talmannen och ordföranden",
-     "Experter från myndigheter och föreningar"
+     "Röstar i kammaren",
+     "Väljer en ny statsminister",
+     "Läser förslaget och tar reda på fakta",
+     "Väljer en ny ordförande"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… experter från myndigheter och föreningar fick svara på ledamöternas frågor.",
-    "explanationJa": "{国|くに}の{機関|きかん}や{団体|だんたい}の{専門家|せんもんか}が{答|こた}えました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför skriver två partier en reservation?",
-    "options": [
-     "De har inte läst förslaget",
-     "De vill ha en ny ordförande",
-     "De tycker att utfrågningen var för kort",
-     "De vill ha andra regler"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… men två partier vill ha andra regler. De skriver en reservation.",
-    "explanationJa": "{別|べつ}の{規則|きそく}を{望|のぞ}んでいるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Under beredningen har ledamöterna läst förslaget och tagit reda på fakta.",
+    "explanationJa": "{審議|しんぎ}の{間|あいだ}、{委員|いいん}たちは{案|あん}を{読|よ}み、{事実|じじつ}を{調|しら}べました。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Utskottet bestämmer till slut själv om de nya reglerna.",
+    "statementSv": "Alla partier i utskottet vill att riksdagen ska säga ja till förslaget.",
     "correct": false,
-    "explanationSv": "Om några veckor ska hela kammaren rösta om betänkandet och reservationen.",
-    "explanationJa": "{最終的|さいしゅうてき}に{決|き}めるのは{本会議|ほんかいぎ}です。"
+    "explanationSv": "Men två partier tycker att riksdagen ska avslå det, eftersom de vill ha andra regler.",
+    "explanationJa": "{二|ふた}つの{政党|せいとう}は、{別|べつ}の{規則|きそく}を{望|のぞ}んでいるので、{案|あん}を{否決|ひけつ}すべきだと{考|かんが}えています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför ska reglerna inte träda i kraft direkt?",
+    "options": [
+     "Utskottet har inte röstat än",
+     "Ordföranden är inte klar",
+     "Företagen som kör tågen behöver tid att förbereda sig",
+     "Experterna har sagt nej"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Då har företagen som kör tågen tid att förbereda sig.",
+    "explanationJa": "{鉄道会社|てつどうがいしゃ}が{準備|じゅんび}する{時間|じかん}を{持|も}てるようにするためです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Konstitutionsutskottet granskar regeringen.",
-    "correct": true,
-    "explanationSv": "… konstitutionsutskottet har börjat sin granskning av regeringen.",
-    "explanationJa": "{憲法委員会|けんぽういいんかい}は{政府|せいふ}を{審査|しんさ}します。"
+    "statementSv": "Enligt Sara görs det mesta arbetet i kammaren.",
+    "correct": false,
+    "explanationSv": "Men det mesta arbetet sker i utskotten.",
+    "explanationJa": "サラによると、{仕事|しごと}のほとんどは{委員会|いいんかい}で{行|おこな}われます。"
    }
   ],
   "factSources": [
    {
-    "text": "Riksdagen har 15 utskott med 17 ledamöter i varje, och platserna fördelas efter partiernas storlek. Alla ärenden bereds i ett utskott, som lämnar ett betänkande till kammaren, och ledamöter som inte håller med kan skriva en reservation.",
-    "source": "Riksdagen (riksdagen.se); regeringsformen 4 kap. 8 §; riksdagsordningen 7 och 10 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Utskottens sammanträden är i regel inte offentliga, men utskotten kan hålla offentliga utfrågningar. Finansutskottet bereder statsbudgeten, och konstitutionsutskottet granskar statsrådens tjänsteutövning.",
-    "source": "Riksdagen (riksdagen.se); regeringsformen 13 kap. 1 §",
-    "checked": "2026-12-02",
+    "text": "Riksdagen har utskott med ledamöter från olika partier, och ärenden ska beredas i ett utskott innan kammaren fattar beslut.",
+    "source": "Riksdagsordningen 7 och 10 kap. (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur riksdagens utskott arbetar.",
+  "scenarioSv": "Ni pratar om hur beslut förbereds i grupper.",
   "discussionPoints": [
+   "Har du varit med i en grupp som har sammanträden? Hur gick de till?",
    "Vilket utskott skulle du vilja sitta i, och varför?",
-   "Varför tror du att utskottens sammanträden oftast är stängda?",
-   "Är det bra att man kan skriva en reservation?",
-   "Vem tycker du ska granska regeringen?"
+   "Varför är det bra att lyssna på experter innan man fattar beslut?",
+   "Vad gör en bra ordförande, tycker du?"
   ]
  },
  "standard": 2

@@ -1,17 +1,18 @@
 {
  "id": "m.valkampanjer",
  "contentVersion": 4,
- "updatedAt": "2026-12-09",
- "titleSv": "Valkampanjer",
- "titleJa": "{選挙運動|せんきょうんどう}",
- "descriptionSv": "Du lär dig orden för hur partier och kandidater försöker vinna röster före ett val i Sverige, från valstugor och flygblad till dörrknackning och valdebatter på tv, och hur du pratar om vallöften och valfrågor.",
- "descriptionJa": "スウェーデンの{選挙|せんきょ}の{前|まえ}に、{政党|せいとう}や{候補者|こうほしゃ}がどのように{票|ひょう}を{集|あつ}めようとするかを{表|あらわ}す{言葉|ことば}を{学|まな}びます。{選挙小屋|せんきょごや}やビラから{戸別訪問|こべつほうもん}、テレビの{討論会|とうろんかい}まで{取|と}り{上|あ}げ、{選挙公約|せんきょこうやく}や{争点|そうてん}についての{話|はな}し{方|かた}も{身|み}につけます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Från val till ny regering",
+ "titleJa": "{選挙|せんきょ}から{新|あたら}しい{政府|せいふ}へ",
+ "descriptionSv": "Lär dig förklara vad som händer i Sverige mellan ett val och den dag då en ny regering tillträder.",
+ "descriptionJa": "スウェーデンで、{選挙|せんきょ}から{新|あたら}しい{政府|せいふ}が{就任|しゅうにん}するまでの{間|あいだ}に{何|なに}が{起|お}こるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T02",
  "tags": [
   "politik",
-  "val"
+  "val",
+  "regering"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.regeringsbildning"
  ],
@@ -60,107 +61,107 @@
   }
  ],
  "reading": {
-  "titleSv": "Sara blir förstagångsväljare",
+  "titleSv": "Från val till ny regering",
   "paragraphs": [
-   "Sara fyllde 18 år i våras. I september ska hon rösta för första gången, och hon är en av många förstagångsväljare. Nu i augusti har valrörelsen börjat på riktigt.",
-   "På väg till skolan ser Sara valaffischer på varje gata. På torget står flera små valstugor i olika färger. Där delar partierna ut flygblad och pratar med väljare. Varje parti har ett kort budskap och flera vallöften.",
-   "Sara bor granne med Erik. Han kandiderar för första gången och är en av kandidaterna på sitt partis lista. Varje kväll kampanjar han. Han är ute på dörrknackning och frågar människor vad de tycker är viktigt.",
-   "Erik säger att skolan och vården är de stora valfrågorna i år. – Men det är svårt att övertyga människor som redan har bestämt sig, säger han.",
-   "På fredag ska Sara titta på en valdebatt på tv med sin pappa. Hon vill höra vad politikerna säger innan hon bestämmer sig. – En bra valkampanj handlar inte bara om fina ord, säger pappa. Den handlar också om att lyssna."
+   "Inför ett val kandiderar många personer. Varje parti har en lista med kandidater, och väljarna kan kryssa den kandidat som de helst vill ha i riksdagen.",
+   "Efter valet räknas rösterna. Om inget block har fått mer än hälften av platserna, kan ett litet parti bli vågmästare. Då kan det bestämma vilken sida som får makten. Under tiden fortsätter den sittande regeringen att arbeta som övergångsregering. Den gör det vanliga arbetet men fattar inga stora nya beslut.",
+   "Partierna förhandlar, och ofta skriver några av dem ett samarbetsavtal. I avtalet står vad de ska göra tillsammans de kommande åren. Ett parti som inte vill vara med i regeringen kan ändå släppa fram en statsminister. Det betyder att partiet inte röstar emot.",
+   "Sedan är det statsministeromröstning. Förslaget behöver inte få ja från mer än hälften. Riksdagen godkänner förslaget om inte mer än hälften av riksdagsledamöterna röstar nej. Om riksdagen säger nej fyra gånger, måste det bli ett nytt val.",
+   "När den nya regeringen har tillträtt, läser statsministern upp regeringsförklaringen i kammaren. Där berättar statsministern vad regeringen vill göra. En regeringsförklaring läses också upp varje höst, när riksdagen börjar arbeta efter sommaren."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad gör partierna i valstugorna?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att ett parti blir vågmästare?",
     "options": [
-     "De räknar röster",
-     "De säljer kläder",
-     "De har lektioner för barn",
-     "De delar ut flygblad och pratar med väljare"
+     "Det får flest röster i valet",
+     "Det kan bestämma vilken sida som får makten",
+     "Det får alla ministrar",
+     "Det kan inte vara med i riksdagen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där delar partierna ut flygblad och pratar med väljare.",
-    "explanationJa": "{政党|せいとう}は{選挙小屋|せんきょごや}でビラを{配|くば}り、{有権者|ゆうけんしゃ}と{話|はな}します。"
+    "correctIndex": 1,
+    "explanationSv": "Då kan det bestämma vilken sida som får makten.",
+    "explanationJa": "その{党|とう}は、どちらの{側|がわ}が{権力|けんりょく}を{得|え}るかを{決|き}めることができます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Erik varje kväll?",
+    "promptSv": "Vad gör en övergångsregering?",
     "options": [
-     "Han tittar på valdebatter",
-     "Han sätter upp valaffischer",
-     "Han skriver vallöften",
-     "Han är ute på dörrknackning"
+     "Skriver ett nytt samarbetsavtal",
+     "Väljer en ny talman",
+     "Ingenting alls",
+     "Det vanliga arbetet, men inga stora nya beslut"
     ],
     "correctIndex": 3,
-    "explanationSv": "Han är ute på dörrknackning och frågar människor vad de tycker är viktigt.",
-    "explanationJa": "{彼|かれ}は{毎晩|まいばん}{戸別訪問|こべつほうもん}をしています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "inference",
-    "promptSv": "Vad tycker Saras pappa är viktigt i en valkampanj?",
-    "options": [
-     "Fina ord",
-     "Många valaffischer",
-     "Ett kort budskap",
-     "Att lyssna på människor"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Den handlar också om att lyssna.",
-    "explanationJa": "{父親|ちちおや}は「{聞|き}くことも{大切|たいせつ}だ」と{言|い}っています。"
+    "explanationSv": "Den gör det vanliga arbetet men fattar inga stora nya beslut.",
+    "explanationJa": "{暫定政府|ざんていせいふ}はふだんの{仕事|しごと}をしますが、{大|おお}きな{新|あたら}しい{決定|けってい}はしません。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Sara har röstat i ett val tidigare.",
+    "statementSv": "För att bli statsminister måste man få ja från mer än hälften av riksdagsledamöterna.",
     "correct": false,
-    "explanationSv": "I september ska hon rösta för första gången …",
-    "explanationJa": "サラが{投票|とうひょう}するのは{今回|こんかい}が{初|はじ}めてです。"
+    "explanationSv": "Förslaget behöver inte få ja från mer än hälften.",
+    "explanationJa": "{首相|しゅしょう}{承認|しょうにん}には、{過半数|かはんすう}の{賛成|さんせい}は{必要|ひつよう}ありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Hur kan ett parti släppa fram en statsminister?",
+    "options": [
+     "Genom att bli minister",
+     "Genom att skriva regeringsförklaringen",
+     "Genom att kandidera i valet",
+     "Genom att inte rösta emot"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det betyder att partiet inte röstar emot.",
+    "explanationJa": "{反対|はんたい}{票|ひょう}を{入|い}れないことで、{首相|しゅしょう}を{通|とお}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik tycker att det är lätt att övertyga alla väljare.",
-    "correct": false,
-    "explanationSv": "– Men det är svårt att övertyga människor som redan har bestämt sig …",
-    "explanationJa": "もう{決|き}めている{人|ひと}を{説得|せっとく}するのは{難|むずか}しいと{言|い}っています。"
+    "focus": "detail",
+    "statementSv": "Statsministern läser upp en regeringsförklaring varje höst.",
+    "correct": true,
+    "explanationSv": "En regeringsförklaring läses också upp varje höst, när riksdagen börjar arbeta efter sommaren.",
+    "explanationJa": "{施政方針演説|しせいほうしんえんぜつ}は、{夏|なつ}の{後|あと}に{国会|こっかい}が{始|はじ}まる{毎年|まいとし}{秋|あき}にも{読|よ}み{上|あ}げられます。"
    }
   ],
   "factSources": [
    {
-    "text": "I Sverige är det allmänna val vart fjärde år i september, och man får rösta om man har fyllt 18 år senast på valdagen.",
-    "source": "Regeringsformen 3 kap. 3–4 §§; val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
+    "text": "Talmannens förslag till statsminister godkänns om inte mer än hälften av riksdagens ledamöter röstar nej; efter fyra nej ska extra val hållas inom tre månader.",
+    "source": "Regeringsformen 6 kap. 4–5 §§ (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Valstugor på torg och dörrknackning är vanliga sätt att kampanja i Sverige.",
-    "source": "val.se (Valmyndigheten); partiernas valrörelser",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "text": "En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.",
+    "source": "Regeringsformen 6 kap. (riksdagen.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    },
    {
-    "text": "I Japan är dörrknackning (戸別訪問) förbjuden i valkampanjer.",
-    "source": "公職選挙法 138条（総務省）",
-    "checked": "2026-12-02",
+    "text": "Statsministern lämnar en regeringsförklaring när riksmötet öppnar på hösten.",
+    "source": "Riksdagen: Riksmötets öppnande (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om valkampanjer i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om vad som händer efter ett val.",
   "discussionPoints": [
-   "Vad tycker du om valaffischer och valstugor?",
-   "Hur kampanjar politiker i Japan?",
-   "Vilka valfrågor är viktigast för dig?",
-   "Skulle du vilja kandidera i ett val? Varför eller varför inte?"
+   "Skulle du vilja kandidera i ett val? Till vad?",
+   "Är det bra eller dåligt att ett litet parti kan bli vågmästare?",
+   "Hur godkänns en ny regeringschef i Japan?",
+   "Vad skulle du vilja höra i en regeringsförklaring?"
   ]
  },
  "standard": 2
