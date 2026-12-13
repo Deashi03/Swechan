@@ -1,17 +1,21 @@
 {
  "id": "m.torrvaror-och-konserver",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Torrvaror och konserver",
  "titleJa": "{乾物|かんぶつ}と{缶詰|かんづめ}",
- "descriptionSv": "Mat som håller länge: torrvaror, konserver och förpackningar, och att ha ett förråd för en kris.",
- "descriptionJa": "{長|なが}くもつ{食|た}べ{物|もの}：{乾物|かんぶつ}、{缶詰|かんづめ}、{包装|ほうそう}、そして{非常時|ひじょうじ}のための{備蓄|びちく}。",
+ "descriptionSv": "Lär dig prata om mat som håller länge, om vad den ligger i och om hur du håller ordning på den hemma.",
+ "descriptionJa": "{長|なが}くもつ{食|た}べ{物|もの}や、それが{入|はい}っている{入|い}れ{物|もの}について{話|はな}し、{家|いえ}でどう{整理|せいり}しているかを{説明|せつめい}できるようになります。",
  "categoryId": "R01-A02-T01",
  "tags": [
-  "mat"
+  "hem",
+  "mat",
+  "kök"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.orter-och-mat-i-skapet"
+ ],
  "related": [],
  "recommendedOrder": 5.132,
  "words": [
@@ -57,96 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Mat för en kris",
+  "titleSv": "Ordning i skafferiet",
   "paragraphs": [
-   "I Sverige säger man att alla ska ha mat hemma för en vecka, om det blir kris. Aiko och Erik bestämmer sig för att titta i skafferiet.",
-   "Där finns torrvaror: ett paket pasta, två påsar ris, mjöl och havre. Det finns också honung, olja och några burkar med tonfisk och tomater.",
-   "”Konserver håller länge”, säger Erik. ”Men vi har ingen konservöppnare!” Aiko skrattar. ”De flesta burkar kan man öppna utan.”",
-   "Aiko läser etiketten på en burk. ”Här står alla ingredienser och hur länge den håller.” På en kartong med mjölk står ett datum. ”Mjölk håller inte så länge”, säger hon.",
-   "De köper fler konserver. Erik väljer burkar av plåt, och Aiko tar sylt i glas. ”Förpackningen spelar roll”, säger hon. ”Glas kan man se igenom.”",
-   "Nu har de ett litet förråd av mat. ”Om det blir kris, klarar vi oss en vecka”, säger Erik nöjd."
+   "Maria har bott i sin lägenhet i tre år. Hon har ett litet skafferi i köket, men nu går dörren knappt att stänga. I söndags bestämde hon sig för att städa där.",
+   "Först tog hon ut allt och lade det på köksbordet. Det fanns mycket torrvaror: fyra paket pasta, tre paket ris och två påsar mjöl. – Varför köper jag alltid mer pasta? tänkte hon.",
+   "Längst in hittade hon gamla konserver. En burk bönor var gjord av plåt och såg mycket gammal ut. På en annan förpackning kunde hon inte läsa datumet, för etiketten hade lossnat. Hon slängde båda.",
+   "Sedan ville hon öppna en burk tomater till middagen. Men var var konservöppnaren? Hon letade i alla lådor. Till slut låg den i en kartong med gamla saker från flytten.",
+   "Nu har Maria en lista på dörren till skafferiet. Där skriver hon vad som finns. – Nästa gång jag är i affären köper jag inte mer pasta, säger hon. I alla fall inte i år!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge ska man kunna klara sig på maten hemma, enligt texten?",
+    "promptSv": "Varför städade Maria skafferiet?",
     "options": [
-     "En dag",
-     "En månad",
-     "Ett år",
-     "En vecka"
+     "Hon skulle flytta.",
+     "Hon hade fått nya skåp.",
+     "Hennes vän kom på middag.",
+     "Dörren gick knappt att stänga."
     ],
     "correctIndex": 3,
-    "explanationSv": "Man ska ha mat för en vecka, säger texten.",
-    "explanationJa": "1{週間|しゅうかん}{分|ぶん}の{食|た}べ{物|もの}を{用意|ようい}するように{言|い}われています。"
+    "explanationSv": "Hon har ett litet skafferi i köket, men nu går dörren knappt att stänga.",
+    "explanationJa": "{物|もの}が{多|おお}すぎて、パントリーのドアがほとんど{閉|し}まらなかったからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad saknar de i köket?",
+    "focus": "usage",
+    "promptSv": "Pasta, ris och mjöl är mat som är torr och håller länge. Vad kallas den?",
     "options": [
-     "En konservöppnare",
-     "Olja",
-     "Honung",
-     "Pasta"
+     "Konserver",
+     "Förpackningar",
+     "Torrvaror",
+     "Etiketter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Erik säger: ”Men vi har ingen konservöppnare!”",
-    "explanationJa": "{缶切|かんき}りがありません。"
+    "correctIndex": 2,
+    "explanationSv": "Det fanns mycket torrvaror: fyra paket pasta, tre paket ris och två påsar mjöl.",
+    "explanationJa": "パスタ、{米|こめ}、{小麦粉|こむぎこ}のように{乾|かわ}いていて{長|なが}くもつ{食|た}べ{物|もの}は「torrvaror」です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "På etiketten står det vilka ingredienser som finns i burken.",
+    "statementSv": "Maria slängde en burk bönor.",
     "correct": true,
-    "explanationSv": "Aiko läser att alla ingredienser står på etiketten.",
-    "explanationJa": "ラベルには{材料|ざいりょう}がすべて{書|か}いてあります。"
+    "explanationSv": "Hon slängde båda.",
+    "explanationJa": "{古|ふる}そうな{豆|まめ}の{缶|かん}と、{日付|ひづけ}が{読|よ}めない{缶|かん}の{両方|りょうほう}を{捨|す}てました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför tar Aiko sylt i glas?",
+    "focus": "detail",
+    "promptSv": "Var hittade Maria konservöppnaren?",
     "options": [
-     "Man kan se igenom glas.",
-     "Glas är billigare.",
-     "Plåt är farligt.",
-     "Sylt finns inte i plåt."
+     "I en låda i köket",
+     "I skafferiet",
+     "I en kartong från flytten",
+     "På köksbordet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko säger: ”Glas kan man se igenom.”",
-    "explanationJa": "ガラスは{中|なか}が{見|み}えるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Till slut låg den i en kartong med gamla saker från flytten.",
+    "explanationJa": "{缶切|かんき}りは、{引|ひ}っ{越|こ}しのときの{古|ふる}い{物|もの}が{入|はい}ったボール{箱|ばこ}の{中|なか}にありました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mjölk är en bra mat att ha i ett förråd för en kris.",
-    "correct": false,
-    "explanationSv": "Aiko säger att mjölk inte håller så länge.",
-    "explanationJa": "{牛乳|ぎゅうにゅう}は{長|なが}くもたないと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Myndigheten för civilt försvar (före 2026 MSB) råder alla som kan att ha mat, vatten och annat hemma för att klara sig minst en vecka vid en kris.",
-    "source": "Myndigheten för civilt försvar: broschyren Om krisen eller kriget kommer och råden om hemberedskap",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "statementSv": "Maria har ofta köpt pasta som hon redan hade hemma.",
+    "correct": true,
+    "explanationSv": "– Varför köper jag alltid mer pasta? tänkte hon.",
+    "explanationJa": "パスタが4{袋|ふくろ}もあったので、{家|いえ}にあるのにまた{買|か}ってしまっていたことがわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om mat som håller länge: vad du har i ditt skafferi, vad man rekommenderar i Sverige och Japan för kriser, och om du läser etiketter.",
+  "scenarioSv": "Ni pratar om mat som håller länge: vad ni har hemma, var ni har det och hur ni håller ordning.",
   "discussionPoints": [
-   "Vad har du alltid hemma i skafferiet?",
-   "Hur förbereder man sig för en kris eller en jordbävning i Japan?",
-   "Läser du ingredienserna på förpackningen när du handlar?",
-   "Vilka konserver tycker du om?"
+   "Har du ett skafferi eller ett skåp för torrvaror? Vad finns där?",
+   "Vilka konserver brukar du köpa?",
+   "Läser du på förpackningen när du handlar? Vad tittar du efter?",
+   "Vad har man ofta hemma i Japan som håller länge?"
   ]
  },
  "standard": 2
