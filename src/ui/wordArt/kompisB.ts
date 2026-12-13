@@ -417,5 +417,11 @@ export const KOMPISB: Record<string, Svg> = {
     ellipse(60, 108, 24, 4, '#e6e1d4', null),
     waPulse('kmb-makalos', sparkle(38, 46, 7), sparkle(84, 40, 6), sparkle(72, 18, 5)),
     path('M42 62 L52 50 L68 50 L78 62 L60 100 Z', '#8cc7e8', C.ink, 1.8), path('M42 62 L78 62 M52 50 L56 62 L60 100 L64 62 L68 50', 'none', C.ink, 1), path('M54 54 L58 60', C.white, null)),
+  // ── Fula ord att känna igen ──
+  /** A surprised woman with hands on her cheeks sees how tall a boy has grown; old height marks on the door frame. */
+  'kmb.gud.2': all(ground, rect(90, 14, 26, 98, '#e8dcc4', 1, C.ink, 1.6), ...[0, 1, 2].map((i) => line(`M90 ${88 - i * 14} L100 ${88 - i * 14}`, C.red, 1.6)),
+    stander(84, C.green, 'smile', 1.08), line('M90 26 L100 26', HL, 2),
+    fig(32, C.purple, 'shock', 0.82, { hairStyle: 'long' }), limb('M23 56 L24 46 M41 56 L40 46', C.purple, 3.6), circle(25, 44, 2.8, C.skin, C.ink, 1.1), circle(39, 44, 2.8, C.skin, C.ink, 1.1),
+    waPulse('kmb-gud', bubble(30, 16, 22, T(30, 21, '!!', 14, HL)))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
