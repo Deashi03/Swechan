@@ -4,9 +4,9 @@
  * adjectives as small symbol scenes where the property dominates and a grey reference gives the
  * contrast. Swear words only as comic-strip signs (#@!) in a speech bubble. No letters that give the word away.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
-import { P, greyed, type Mood } from './blindFix';
-import { T, bubble, phone } from './people';
+import { C, all, arrow, sparkle, star, circle, ellipse, g, line, moving, path, rect, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
+import { P, drop, greyed, type Mood } from './blindFix';
+import { T, bubble, phone, flake } from './people';
 
 const HL = C.accent;
 const ground = line('M4 112 L116 112', C.grey2, 2);
@@ -38,6 +38,21 @@ const face = (x: number, y: number, r: number, mood: 'smile' | 'flat' | 'sad' | 
     : mood === 'laugh' ? path(`M${x - r * 0.35} ${y + r * 0.35} Q${x} ${y + r * 0.95} ${x + r * 0.35} ${y + r * 0.35} Z`, '#c84a4a', C.ink, 1)
     : mood === 'sad' ? path(`M${x - r * 0.3} ${y + r * 0.6} Q${x} ${y + r * 0.35} ${x + r * 0.3} ${y + r * 0.6}`, 'none', C.ink, 1.1)
     : line(`M${x - r * 0.3} ${y + r * 0.5} L${x + r * 0.3} ${y + r * 0.5}`, C.ink, 1.1));
+/** A standing person with free arms. Arm ends are given relative to the shoulder (in canvas units at h = 1). */
+type Arm = [number, number];
+const stander = (x: number, top: string, mood: 'smile' | 'flat' | 'sad' | 'laugh' | 'closed' = 'smile', h = 1,
+  o: { long?: boolean; armL?: Arm; armR?: Arm; bottom?: string; grey?: boolean } = {}) => {
+  const k = h, bot = o.grey ? C.grey : (o.bottom ?? C.navy), tp = o.grey ? C.grey : top;
+  const hip = 112 - 44 * k, sh = 112 - 76 * k, hy = 112 - 88 * k;
+  const aL = o.armL ?? [-6, 30], aR = o.armR ?? [6, 30];
+  const arm = (sx: number, [dx, dy]: Arm) => all(limb(`M${f1(sx)} ${f1(sh + 3 * k)} L${f1(sx + dx * k)} ${f1(sh + 3 * k + dy * k)}`, tp, 5 * k), circle(f1(sx + dx * k), f1(sh + 3 * k + dy * k), 3 * k, o.grey ? C.grey2 : C.skin, C.ink, 1.2));
+  return all(
+    limb(`M${f1(x - 5 * k)} ${f1(hip)} L${f1(x - 6 * k)} ${f1(110 - 2 * k)}`, bot, 7 * k), limb(`M${f1(x + 5 * k)} ${f1(hip)} L${f1(x + 6 * k)} ${f1(110 - 2 * k)}`, bot, 7 * k),
+    path(`M${f1(x - 11 * k)} 112 l${f1(9 * k)} 0 l0 ${f1(-4 * k)} l${f1(-7 * k)} 0 Z M${f1(x + 11 * k)} 112 l${f1(-9 * k)} 0 l0 ${f1(-4 * k)} l${f1(7 * k)} 0 Z`, C.black, C.ink, 1.2),
+    arm(x - 11 * k, aL), arm(x + 11 * k, aR),
+    path(`M${f1(x - 12 * k)} ${f1(hip + 2 * k)} L${f1(x - 11 * k)} ${f1(sh)} C${f1(x - 8 * k)} ${f1(sh - 4 * k)} ${f1(x + 8 * k)} ${f1(sh - 4 * k)} ${f1(x + 11 * k)} ${f1(sh)} L${f1(x + 12 * k)} ${f1(hip + 2 * k)} Z`, tp, C.ink, 1.8),
+    o.grey ? all(circle(x, hy, 9 * k, C.grey2, C.ink, 1.5)) : face(x, hy, 9 * k, mood, C.hair, o.long));
+};
 /** A person sitting on a seat at height `seat` (feet on y = 112), knees towards `dir`. */
 const sitter = (x: number, seat: number, top: string, mood: 'smile' | 'flat' | 'sad' | 'laugh' | 'closed' = 'smile', dir: 1 | -1 = 1, more: { long?: boolean; lean?: number; bottom?: string } = {}) => {
   const lean = more.lean ?? 0, bot = more.bottom ?? C.navy;
@@ -54,6 +69,7 @@ const walker = (x: number, top: string, dir: 1 | -1 = 1, mood: 'smile' | 'flat' 
     limb(`M${x} 54 L${x + dir * (run ? 14 : 8)} ${run ? 62 : 74}`, top, 4.4),
     g(`rotate(${run ? dir * 8 : 0} ${x} 46)`, face(x + dir * 1, 38, 8.5, mood)));
 };
+const tick = (x: number, y: number, k = 1, col: string = C.green) => line(`M${f1(x - 5 * k)} ${y} L${f1(x - 1.5 * k)} ${f1(y + 4 * k)} L${f1(x + 6 * k)} ${f1(y - 5 * k)}`, col, 2.4 * k);
 /** A banknote (x, y = top left). */
 const note = (x: number, y: number, rot = 0, col = '#9fd3a8') => g(`translate(${x} ${y}) rotate(${rot})`, rect(0, 0, 34, 18, col, 2, C.ink, 1.4), circle(17, 9, 5, 'none', '#4f9d69', 1.4), rect(3, 3, 28, 12, 'none', 1, '#4f9d69', 0.8));
 const coin = (x: number, y: number, r = 5) => all(circle(x, y, r, C.gold, C.ink, 1.2), circle(x, y, r * 0.55, 'none', '#b88a20', 1));
@@ -72,10 +88,8 @@ export const KOMPISB: Record<string, Svg> = {
   /** A young woman with long hair. */
   'kmb.tjej': all(ground, fig(60, C.orange, 'smile', 1, { hairStyle: 'long' })),
   /** Two friends laughing and giving each other a high five. */
-  'kmb.kompis': all(ground, fig(36, C.green, 'laugh'), fig(84, C.orange, 'laugh', 0.96, { hairStyle: 'long' }),
-    rect(49.4, 40, 8, 44, C.paper, 0, null), rect(63, 42, 8.2, 44, C.paper, 0, null),
-    line('M47 42 L57 20', C.ink, 6.4), line('M47 42 L57 20', C.green, 4.4), line('M73 43 L63 20', C.ink, 6.4), line('M73 43 L63 20', C.orange, 4.4),
-    circle(57.5, 18, 3.6, C.skin, C.ink, 1.4), circle(62.5, 18, 3.6, C.skin, C.ink, 1.4), line('M54 9 l-3 -4 M60 7 l0 -5 M66 9 l3 -4', HL, 2)),
+  'kmb.kompis': all(ground, stander(36, C.green, 'laugh', 1, { armR: [12, -28] }), stander(84, C.orange, 'laugh', 0.96, { long: true, armL: [-12, -28] }),
+    line('M54 6 l-3 -4 M60 4 l0 -4 M66 6 l3 -4', HL, 2)),
   /** An unknown guy with a cap at a bus stop; a grey onlooker wonders who he is. */
   'kmb.snubbe': all(ground, rect(98, 30, 4, 82, C.grey, 1, C.ink, 1.2), rect(90, 20, 20, 12, C.yellow, 2, C.ink, 1.4),
     fig(74, C.dark, 'calm', 1, { hairStyle: 'short' }), cap(74, 1, C.red), grey(26, 0.9), bubble(30, 14, 18, T(30, 19, '?', 14, C.navy))),
@@ -165,5 +179,34 @@ export const KOMPISB: Record<string, Svg> = {
     ...[0, 1, 2, 3].map((i) => ellipse(86 + (i % 2) * 4, 74 - i * 6, 16, 4, i % 2 ? '#e6e9ec' : C.white, C.ink, 1.3)), path('M78 52 L80 40 M96 54 L100 44', 'none', '#b5793f', 1.6),
     fig(32, C.sky, 'frown', 0.92),
     moving('kmb-orka', '0%,100%{opacity:1}50%{opacity:.2}', { dur: 1.4 }, rect(20, 4, 26, 12, C.white, 2, C.ink, 1.6), rect(46, 7, 3, 6, C.ink, 1, null), rect(22, 6, 4, 8, '#e8302c', 1, null))),
+  // ── Jätte, skit och as ──
+  /** A test paper with a huge green tick and stars; a grey paper with a small tick behind as reference. */
+  'kmb.jättebra': all(greyed(rect(10, 30, 34, 44, C.white, 2, C.ink, 1.4), tick(27, 54, 0.8)),
+    rect(46, 14, 62, 84, C.white, 3, C.ink, 1.8), ...[0, 1, 2, 3].map((i) => line(`M54 ${72 + i * 6} L${100 - (i % 2) * 10} ${72 + i * 6}`, C.grey2, 1.6)),
+    tick(76, 44, 2.6), star(52, 16, 7), star(104, 24, 6), star(102, 92, 5)),
+  /** Five big gold stars in a row (a top rating); below, a grey row with only three. */
+  'kmb.skitbra': all(rect(6, 26, 108, 34, C.white, 6, C.ink, 1.8), ...[0, 1, 2, 3, 4].map((i) => star(19 + i * 20.5, 43, 9)),
+    greyed(rect(24, 74, 72, 22, C.white, 5, C.ink, 1.4), ...[0, 1, 2, 3, 4].map((i) => star(34 + i * 13, 85, 5, i < 3 ? C.yellow : C.white))),
+    sparkle(108, 16, 5), sparkle(12, 18, 4)),
+  /** On a swing, laughing, with the hair flying; a grey reference only smiles. */
+  'kmb.jättekul': all(ground, line('M56 4 L104 4', C.brown, 4), greyed(fig(22, C.sky, 'smile', 0.8)),
+    waSway('kmb-jkul', 10, line('M70 4 L64 76 M92 4 L94 76', C.ink, 1.6), rect(58, 76, 42, 5, C.brown, 2, C.ink, 1.4),
+      sitter(80, 76, C.orange, 'laugh', 1, { long: true, lean: -6 }), sparkle(102, 30, 5), sparkle(62, 26, 4))),
+  /** A party: two friends dancing and laughing, confetti and music. */
+  'kmb.skitkul': all(ground, stander(36, C.green, 'laugh', 0.92, { armL: [-12, -22], armR: [10, -24] }), stander(84, C.orange, 'laugh', 0.92, { long: true, armL: [-10, -24], armR: [12, -22] }),
+    ...[[8, 30, C.red], [14, 12, C.yellow], [56, 8, C.sky], [104, 10, C.green], [110, 34, C.red], [60, 30, C.purple], [64, 52, C.yellow], [8, 54, C.green], [108, 56, C.sky]].map(([x, y, c]) => rect(x as number, y as number, 4, 6, c as string, 1, null))),
+  /** Very stylish: sunglasses, a smart jacket and sparkles; a grey plain figure as reference. */
+  'kmb.skitsnygg': all(ground, greyed(fig(24, C.sky, 'smile', 0.82)),
+    fig(76, C.dark, 'smile', 1), path('M66 46 L76 70 L86 46', 'none', C.white, 2), rect(64, 20, 9, 5, C.black, 2, C.ink, 1), rect(79, 20, 9, 5, C.black, 2, C.ink, 1), line('M73 22 L79 22', C.ink, 1.2),
+    sparkle(54, 18, 6), sparkle(100, 26, 5), sparkle(98, 64, 4)),
+  /** Laughing so hard that the whole body shakes, tears in the eyes, hand on the belly. */
+  'kmb.asgarva': all(ground, greyed(fig(22, C.sky, 'smile', 0.78)),
+    waShake('kmb-asgarva', g('rotate(8 74 112)', fig(74, C.orange, 'laugh', 1, { hairStyle: 'long' })), drop(62, 30, 1.1), drop(88, 32, 1.1), line('M54 14 l-5 -4 M98 16 l5 -4 M56 26 l-6 0 M96 28 l6 0', HL, 2))),
+  /** Bundled up and shivering in the snow, the thermometer far below zero. */
+  'kmb.svinkall': all(rect(4, 96, 112, 16, C.white, 0, null), ground,
+    waShake('kmb-svinkall', fig(52, C.denim, 'frown', 1), rect(41, 40, 22, 7, C.red, 3, C.ink, 1.2), path('M41 22 C41 6 63 6 63 22 Z', C.red, C.ink, 1.4), circle(52, 6, 3.4, C.white, C.ink, 1),
+      line('M38 26 l-4 0 M66 26 l4 0', '#5aa7d6', 1.8)),
+    rect(92, 20, 10, 70, C.white, 5, C.ink, 1.6), circle(97, 92, 8, '#5aa7d6', C.ink, 1.6), rect(95, 74, 4, 16, '#5aa7d6', 1, null),
+    ...[[14, 20], [26, 40], [12, 64], [82, 12], [78, 50], [110, 104]].map(([x, y]) => flake(x!, y!, 0.8))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
