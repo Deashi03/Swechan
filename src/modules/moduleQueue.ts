@@ -3,12 +3,14 @@
  * automatic choice, in the learner's order; a completed module leaves the queue by itself (it is skipped
  * and dropped from the list when the next one is added). A module that is already started is always continued first. Stored in meta (follows the backup).
  */
+import { resolveModuleAlias } from '../content/moduleAliases';
 import { getDb, getMeta, setMeta } from '../storage/db';
 
 export const QUEUE_MAX = 20;
 
+/** The stored queue, with old module IDs (1.9, etapp 6) read as the module they point to. */
 export async function getModuleQueue(): Promise<string[]> {
-  return (await getMeta<string[]>('moduleQueue')) ?? [];
+  return [...new Set(((await getMeta<string[]>('moduleQueue')) ?? []).map(resolveModuleAlias))];
 }
 
 export async function addToModuleQueue(moduleId: string): Promise<void> {
@@ -32,7 +34,10 @@ export async function moveInModuleQueue(moduleId: string, dir: -1 | 1): Promise<
   await setMeta('moduleQueue', q);
 }
 
-/** The queue without completed modules and ids that no longer exist. Read-only, so it is safe in live queries. */
+/**
+ * The queue without completed modules and ids that no longer exist. An old module ID (1.9, etapp 6) counts
+ * as the module it points to now. Read-only, so it is safe in live queries.
+ */
 export async function openModuleQueue(exists: (id: string) => boolean): Promise<string[]> {
   const q = await getModuleQueue();
   if (!q.length) return q;

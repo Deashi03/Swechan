@@ -50,6 +50,9 @@ export type CatalogFile = z.infer<typeof CatalogFile>;
  * - links: VERIFIED 1:1 equivalence catalogId ⇔ published moduleId (only after review).
  * - compatibilityPlacements: a published module (m.*) that does not equal one
  *   catalog entry is shown at a catalog category without claiming a catalogId.
+ * - mergedEntries: a catalog entry that will never get its own lesson, because the words it was planned
+ *   for are taught in another published module (etapp 6: the ten-word modules of the Grundkurs). It keeps
+ *   its ID but is not shown in the menus.
  */
 export const PublishedMapping = z.object({
   links: z.array(z.object({ catalogId: z.string(), moduleId: z.string(), verifiedBy: z.string(), note: z.string().optional() })),
@@ -60,5 +63,6 @@ export const PublishedMapping = z.object({
     overlapsCatalogIds: z.array(z.string()).default([]),
     reason: z.string(),
   })),
+  mergedEntries: z.array(z.object({ catalogId: z.string(), intoModuleId: z.string(), reason: z.string() })).default([]),
 });
 export type PublishedMapping = z.infer<typeof PublishedMapping>;
