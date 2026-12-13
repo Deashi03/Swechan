@@ -1,16 +1,16 @@
 {
  "id": "m.regeringsbildning",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Regeringsbildning",
  "titleJa": "{組閣|そかく}",
- "descriptionSv": "Lär dig hur Sverige får en ny regering efter ett val: hur talmannen leder arbetet, hur partier samarbetar och hur riksdagen röstar om statsministern.",
- "descriptionJa": "{選挙|せんきょ}のあと、スウェーデンでどのように{新|あたら}しい{政府|せいふ}ができるのか、{議長|ぎちょう}がどう{手続|てつづ}きを{進|すす}め、{政党|せいとう}がどう{協力|きょうりょく}し、{国会|こっかい}がどう{首相|しゅしょう}について{投票|とうひょう}するのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en ny regering bildas efter ett val i Sverige, och varför partierna ofta måste förhandla och samarbeta.",
+ "descriptionJa": "スウェーデンで{選挙|せんきょ}の{後|あと}に{新|あたら}しい{政府|せいふ}がどのようにつくられるのか、そしてなぜ{政党|せいとう}どうしが{交渉|こうしょう}し{協力|きょうりょく}しなければならないことが{多|おお}いのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T02",
  "tags": [
   "politik",
   "regering",
-  "regeringsbildning"
+  "riksdag"
  ],
  "level": "B2",
  "prerequisites": [
@@ -61,29 +61,29 @@
   }
  ],
  "reading": {
-  "titleSv": "Vem ska styra?",
+  "titleSv": "Vem ska styra landet?",
   "paragraphs": [
-   "Det har varit val i september, och resultatet är jämnt. Inget av de två blocken har fått mer än hälften av platserna i riksdagen. Ett litet parti i mitten har blivit vågmästare. Nu börjar en svår regeringsbildning.",
-   "Den sittande regeringen har avgått, men den fortsätter som övergångsregering tills en ny regering är klar. Talmannen gör en talmansrunda och träffar alla partiledare, en i taget.",
-   "Partierna förhandlar i flera veckor. Två partier vill bilda en koalition, men tillsammans har de inte tillräckligt många platser. En koalitionsregering med de två partierna skulle bli en minoritetsregering. De behöver ett stödparti.",
-   "Till slut skriver tre partier ett samarbetsavtal. Alla har fått ge upp något, och avtalet är en kompromiss. Vågmästaren vill inte vara med i regeringen, men lovar att släppa fram den nya statsministern.",
-   "I statsministeromröstningen röstar mindre än hälften av ledamöterna nej, och riksdagen har därför godkänt talmannens förslag. Några dagar senare läser den nya statsministern upp sin regeringsförklaring i kammaren."
+   "Det har varit val i september, och resultatet är jämnt. Inget av de två blocken har fått mer än hälften av platserna i riksdagen. Ett litet parti i mitten kan nu bestämma vilket block som får makten. Därför börjar en svår regeringsbildning.",
+   "Den gamla regeringen har avgått, men den fortsätter att styra tills en ny regering är klar. Talmannen gör en talmansrunda och träffar alla partiledare, en i taget, för att ta reda på vem som kan bilda regering.",
+   "Partierna förhandlar i flera veckor. Två partier vill bilda en koalition, men tillsammans har de inte tillräckligt många platser. En koalitionsregering med de två partierna skulle bli en minoritetsregering. De behöver ett stödparti, som röstar för regeringens viktigaste förslag utan att själv ha några ministrar.",
+   "Till slut skriver tre partier ett avtal. Alla har fått ge upp något. Det lilla partiet i mitten vill inte vara med i regeringen, men lovar att inte rösta emot den nya statsministern.",
+   "Dagen då riksdagen röstar om statsministern är läktaren full av åhörare. Tv och riksdagens webbplats direktsänder från kammaren. Mindre än hälften av riksdagsledamöterna röstar nej, och därför har riksdagen sagt ja till talmannens förslag. I Sverige räcker det alltså att en majoritet inte röstar emot."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför blir regeringsbildningen svår?",
     "options": [
      "Inget block har mer än hälften av platserna",
      "Talmannen är sjuk",
      "Riksdagen har inget hus",
-     "Alla partier vill vara i opposition"
+     "Alla partier vill bli stödpartier"
     ],
     "correctIndex": 0,
     "explanationSv": "Inget av de två blocken har fått mer än hälften av platserna i riksdagen.",
-    "explanationJa": "どちらの{陣営|じんえい}も{過半数|かはんすう}を{取|と}っていないからです。"
+    "explanationJa": "どちらの{陣営|じんえい}も{国会|こっかい}の{議席|ぎせき}の{半数|はんすう}を{超|こ}えていないからです。"
    },
    {
     "kind": "choice",
@@ -92,28 +92,28 @@
     "promptSv": "Vem styr landet medan partierna förhandlar?",
     "options": [
      "Talmannen",
-     "En övergångsregering",
-     "Vågmästaren",
-     "Riksdagens utskott"
+     "Den gamla regeringen",
+     "Det lilla partiet i mitten",
+     "Åhörarna"
     ],
     "correctIndex": 1,
-    "explanationSv": "… den fortsätter som övergångsregering tills en ny regering är klar.",
-    "explanationJa": "{暫定政府|ざんていせいふ}が{国|くに}を{治|おさ}めます。"
+    "explanationSv": "Den gamla regeringen har avgått, men den fortsätter att styra tills en ny regering är klar.",
+    "explanationJa": "{古|ふる}い{政府|せいふ}は{辞任|じにん}しましたが、{新|あたら}しい{政府|せいふ}ができるまで{国|くに}を{治|おさ}め{続|つづ}けます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör vågmästaren?",
+    "promptSv": "Vad gör ett stödparti?",
     "options": [
-     "Blir statsminister",
-     "Släpper fram den nya statsministern",
-     "Går med i regeringen",
-     "Röstar nej till alla förslag"
+     "Får flest ministrar i regeringen",
+     "Gör en talmansrunda",
+     "Direktsänder debatterna",
+     "Röstar för regeringens viktigaste förslag utan att ha ministrar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Vågmästaren vill inte vara med i regeringen, men lovar att släppa fram den nya statsministern.",
-    "explanationJa": "{政府|せいふ}には{入|はい}りませんが、{新|あたら}しい{首相|しゅしょう}を{容認|ようにん}します。"
+    "correctIndex": 3,
+    "explanationSv": "De behöver ett stödparti, som röstar för regeringens viktigaste förslag utan att själv ha några ministrar.",
+    "explanationJa": "{閣外協力|かくがいきょうりょく}する{政党|せいとう}は、{自分|じぶん}たちの{大臣|だいじん}を{持|も}たずに、{政府|せいふ}の{重要|じゅうよう}な{案|あん}に{賛成|さんせい}します。"
    },
    {
     "kind": "truefalse",
@@ -122,40 +122,46 @@
     "statementSv": "Den nya regeringen har mer än hälften av platserna i riksdagen.",
     "correct": false,
     "explanationSv": "En koalitionsregering med de två partierna skulle bli en minoritetsregering.",
-    "explanationJa": "{少数与党政権|しょうすうよとうせいけん}になります。"
+    "explanationJa": "{二|ふた}つの{政党|せいとう}の{連立政権|れんりつせいけん}は、{少数与党政権|しょうすうよとうせいけん}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "För att godkänna statsministern behövde inte mer än hälften av ledamöterna rösta ja.",
+    "statementSv": "För att godkänna statsministern behövde inte mer än hälften av riksdagsledamöterna rösta ja.",
     "correct": true,
-    "explanationSv": "I statsministeromröstningen röstar mindre än hälften av ledamöterna nej, och riksdagen har därför godkänt talmannens förslag.",
-    "explanationJa": "{反対|はんたい}が{半数|はんすう}を{超|こ}えなければ{承認|しょうにん}されます。"
+    "explanationSv": "I Sverige räcker det alltså att en majoritet inte röstar emot.",
+    "explanationJa": "スウェーデンでは、{過半数|かはんすう}が{反対|はんたい}しなければそれで{十分|じゅうぶん}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Efter ett val eller när regeringen har entledigats talar talmannen med partierna i riksdagen och lägger sedan fram ett förslag till statsminister. Förslaget godkänns om inte mer än hälften av riksdagens ledamöter röstar nej. Om riksdagen avslår talmannens förslag fyra gånger ska ett extra val hållas inom tre månader.",
+    "text": "Talmannen samråder med partiledarna och föreslår en statsminister; förslaget godkänns om inte mer än hälften av riksdagens ledamöter röstar nej.",
     "source": "Regeringsformen 6 kap. 4–5 §§ (riksdagen.se)",
-    "checked": "2026-12-02",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "En regering som har entledigats stannar kvar som övergångsregering tills en ny regering har tillträtt. Statsministern lämnar en regeringsförklaring när riksmötet öppnas.",
-    "source": "Regeringsformen 6 kap. 9 § (riksdagen.se); regeringen.se",
-    "checked": "2026-12-02",
+    "text": "En regering som har avgått fortsätter som övergångsregering tills en ny regering har tillträtt.",
+    "source": "Regeringsformen 6 kap. 10 § (riksdagen.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Debatter och voteringar i riksdagens kammare sänds direkt på riksdagens webbplats.",
+    "source": "Riksdagen: Webb-tv (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur en ny regering bildas i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om hur en ny regering bildas.",
   "discussionPoints": [
-   "Vad tycker du är bäst: en regering med ett parti eller en koalitionsregering?",
-   "Är det bra eller dåligt att ett litet parti kan bli vågmästare?",
-   "Hur bildas en ny regering i Japan?",
-   "När är det rätt att göra en kompromiss i politiken?"
+   "Hur bildas en ny regering i Japan? Vad är likt och olikt Sverige?",
+   "Vad är bra och dåligt med en koalitionsregering?",
+   "Skulle du vilja sitta som åhörare i riksdagen? Varför?",
+   "Varför ger partier upp något när de förhandlar, tror du?"
   ]
  },
  "standard": 2
