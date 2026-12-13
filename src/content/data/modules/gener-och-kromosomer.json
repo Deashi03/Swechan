@@ -2,17 +2,20 @@
  "id": "m.gener-och-kromosomer",
  "contentVersion": 12,
  "updatedAt": "2026-12-13",
- "titleSv": "Gener och kromosomer",
- "titleJa": "{遺伝子|いでんし}と{染色体|せんしょくたい}",
- "descriptionSv": "Lär dig vad gener och kromosomer är, hur barn ärver egenskaper från båda föräldrarna och hur barnets biologiska kön bestäms.",
- "descriptionJa": "{遺伝子|いでんし}と{染色体|せんしょくたい}とは{何|なに}か、{子|こ}どもが{両親|りょうしん}から{性質|せいしつ}をどう{受|う}け{継|つ}ぐか、{子|こ}どもの{生物学的|せいぶつがくてき}な{性別|せいべつ}がどう{決|き}まるかを{学|まな}びます。",
+ "titleSv": "Gener, baspar och DNA ur saliv",
+ "titleJa": "{遺伝子|いでんし}、{塩基対|えんきつい}、{唾液|だえき}から{取|と}り{出|だ}すDNA",
+ "descriptionSv": "Lär dig förklara hur informationen i DNA är byggd, hur cellen kopierar sitt DNA och hur man kan få fram DNA i ett enkelt experiment.",
+ "descriptionJa": "DNAの{情報|じょうほう}がどのようにできているか、{細胞|さいぼう}がDNAをどう{複製|ふくせい}するか、そして{簡単|かんたん}な{実験|じっけん}でDNAを{取|と}り{出|だ}す{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T02",
  "tags": [
+  "natur",
   "biologi",
-  "genetik"
+  "dna"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.dna-och-rna"
+ ],
  "related": [],
  "recommendedOrder": 3510.506,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Varför har jag blå ögon?",
+  "titleSv": "Hur DNA är byggt – och hur man kan se det",
   "paragraphs": [
-   "Johan och Maria ska få sitt andra barn i vår. Deras son Albin är sju år. En kväll tittar Albin på sig själv i spegeln och frågar: – Varför har jag blå ögon när ni båda har bruna?",
-   "Maria förklarar att det beror på generna. En gen är en liten del av DNA som styr en egenskap i kroppen, till exempel ögonfärg, hårfärg eller hudfärg. Människan har ungefär 20 000 gener. De sitter på långa trådar som heter kromosomer.",
-   "– Om man tittar i ett mikroskop när en cell ska dela sig, kan man se kromosomerna, säger Johan. De ser ut som små korvar. Nästan varje cell i kroppen har 46 kromosomer, i 23 par.",
-   "Albin har fått hälften av sina kromosomer från mamma och hälften från pappa. En äggcell och en spermie har bara 23 kromosomer var. Vid befruktningen blir de en enda cell med 46. Därför ärver barnet egenskaper från båda föräldrarna, och ibland kommer en egenskap tillbaka från en äldre generation. Ögonfärgen styrs dessutom av flera olika gener, så två föräldrar med bruna ögon kan få ett barn med blå.",
-   "– Blir bebisen en flicka eller en pojke? frågar Albin. – Det är könskromosomerna som bestämmer barnets kön, säger Maria. Vi vet att fostret i magen redan har sitt kön, men vi vill inte veta det i förväg. Det blir en överraskning!"
+   "En gen är en del av DNA:t som bestämmer en egenskap, till exempel färgen på ögonen. Informationen i en gen finns i fyra kvävebaser, som man skriver med bokstäverna A, T, C och G. Ordningen mellan baserna fungerar som bokstäverna i en text.",
+   "DNA har två kedjor. Baserna i de två kedjorna sitter mitt emot varandra och bildar baspar. A passar bara ihop med T, och C passar bara ihop med G. Basparen hålls ihop av vätebindningar. En vätebindning är ganska svag, men tillsammans håller miljontals bindningar ihop molekylen.",
+   "Innan en cell delar sig måste den kopiera sitt DNA. Då öppnas de två kedjorna som en dragkedja. Eftersom baserna bara passar ihop på ett sätt, kan cellen bygga en ny kedja till var och en av de gamla. Så blir det två likadana molekyler.",
+   "DNA är mycket litet, men man kan ändå se det med egna ögon. Man kan nämligen utvinna DNA ur sin egen saliv. Man blandar saliv med lite salt vatten och några droppar diskmedel i ett provrör. Diskmedlet löser upp cellerna, så att DNA:t kommer ut.",
+   "Till sist häller man försiktigt lite kall alkohol ovanpå. Efter några minuter syns vita trådar mellan vätskorna. Det är DNA från många tusen celler."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många kromosomer finns i nästan varje cell i kroppen?",
+    "promptSv": "Vilken bas passar ihop med C?",
     "options": [
-     "46",
-     "23",
-     "20 000",
-     "2"
+     "G",
+     "A",
+     "T",
+     "U"
     ],
     "correctIndex": 0,
-    "explanationSv": "Nästan varje cell i kroppen har 46 kromosomer, i 23 par.",
-    "explanationJa": "ほとんどの{細胞|さいぼう}に46{本|ほん}あります。"
+    "explanationSv": "A passar bara ihop med T, och C passar bara ihop med G.",
+    "explanationJa": "CはGとだけ{組|く}みます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kan Albin ha blå ögon fast föräldrarna har bruna?",
-    "options": [
-     "Ögonfärgen styrs av flera olika gener",
-     "Han har bara fått gener från mamma",
-     "Ögonen blir ljusare när man växer",
-     "Han har tittat för mycket i spegeln"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Ögonfärgen styrs dessutom av flera olika gener, så två föräldrar med bruna ögon kan få ett barn med blå.",
-    "explanationJa": "{目|め}の{色|いろ}はいくつもの{遺伝子|いでんし}で{決|き}まるからです。"
+    "focus": "detail",
+    "statementSv": "Basparen hålls ihop av vätebindningar.",
+    "correct": true,
+    "explanationSv": "Basparen hålls ihop av vätebindningar.",
+    "explanationJa": "{塩基対|えんきつい}は{水素結合|すいそけつごう}でつながっています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många kromosomer har en äggcell?",
+    "focus": "inference",
+    "promptSv": "Varför blir de två nya molekylerna likadana?",
     "options": [
-     "46",
-     "23",
-     "12",
-     "92"
+     "Cellen har två kopior av varje gen",
+     "Baserna passar bara ihop på ett sätt",
+     "Kedjorna är vridna",
+     "Vätebindningarna är svaga"
     ],
     "correctIndex": 1,
-    "explanationSv": "En äggcell och en spermie har bara 23 kromosomer var.",
-    "explanationJa": "{卵子|らんし}には23{本|ほん}しかありません。"
+    "explanationSv": "Eftersom baserna bara passar ihop på ett sätt, kan cellen bygga en ny kedja till var och en av de gamla.",
+    "explanationJa": "{塩基|えんき}の{組|く}み{合|あ}わせ{方|かた}が{一通|ひととお}りしかないので、{古|ふる}い{鎖|くさり}から{同|おな}じ{新|あたら}しい{鎖|くさり}がつくれます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man kan se kromosomerna i mikroskop när en cell ska dela sig.",
-    "correct": true,
-    "explanationSv": "Om man tittar i ett mikroskop när en cell ska dela sig, kan man se kromosomerna …",
-    "explanationJa": "{分裂|ぶんれつ}の{前|まえ}の{細胞|さいぼう}なら{顕微鏡|けんびきょう}で{見|み}えます。"
+    "focus": "usage",
+    "promptSv": "Varför har man diskmedel i provröret?",
+    "options": [
+     "Det gör DNA:t vitt",
+     "Det löser upp cellerna",
+     "Det gör saliven kall",
+     "Det kopierar DNA:t"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Diskmedlet löser upp cellerna, så att DNA:t kommer ut.",
+    "explanationJa": "{食器用洗剤|しょっきようせんざい}が{細胞|さいぼう}を{溶|と}かすので、DNAが{外|そと}に{出|で}てきます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Johan och Maria vet redan om de får en flicka eller en pojke.",
+    "statementSv": "De vita trådarna i provröret kommer från en enda cell.",
     "correct": false,
-    "explanationSv": "… men vi vill inte veta det i förväg.",
-    "explanationJa": "{二人|ふたり}は{前|まえ}もって{知|し}りたくないと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Människans celler har normalt 46 kromosomer i 23 par. Könscellerna (äggcell och spermie) har 23.",
-    "source": "Nationalencyklopedin, uppslaget ”kromosom”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Människan har ungefär 20 000 gener som kodar för proteiner. Uppskattningarna ligger mellan cirka 19 000 och 21 000.",
-    "source": "Nationalencyklopedin, uppslaget ”genom”; Ensembl/GENCODE",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ögonfärg påverkas av flera gener (bland annat OCA2 och HERC2), så föräldrar med bruna ögon kan få ett barn med blå ögon.",
-    "source": "MedlinePlus Genetics (U.S. National Library of Medicine), ”Is eye color determined by genetics?”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De flesta med könskromosomerna XX är kvinnor och de flesta med XY är män. Äggcellen har alltid ett X, och spermien avgör om barnet får X eller Y.",
-    "source": "Nationalencyklopedin, uppslaget ”könskromosomer”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Det är DNA från många tusen celler.",
+    "explanationJa": "{白|しろ}い{糸|いと}のようなものは、{何千|なんぜん}もの{細胞|さいぼう}のDNAです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om egenskaper som går i arv i en familj.",
+  "scenarioSv": "Ni pratar om DNA, gener och experiment.",
   "discussionPoints": [
-   "Vilken ögonfärg och hårfärg finns i din familj?",
-   "Vilka egenskaper har du ärvt från dina föräldrar?",
-   "Skulle du vilja veta ett barns kön innan det föds?",
-   "Vad tycker du är mest spännande med gener?"
+   "Vilka egenskaper tror du att du har fått från din mamma eller pappa?",
+   "Skulle du vilja göra experimentet med saliv? Varför?",
+   "Varför tror du att cellen måste kopiera sitt DNA nästan utan fel?",
+   "Vilka experiment gjorde du i skolan i Japan?"
   ]
  },
  "standard": 2
