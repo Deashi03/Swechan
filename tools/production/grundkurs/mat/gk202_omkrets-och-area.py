@@ -1,5 +1,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.rutat-papper.1', defSv='Papper med ett nät av tunna linjer som bildar små kvadrater, som man ritar och räknar på.',
+    defJa='{細|ほそ}い{線|せん}で{小|ちい}さな{正方形|せいほうけい}のマス{目|め}が{印刷|いんさつ}されていて、{図|ず}をかいたり{計算|けいさん}したりする{紙|かみ}。')
 # utan kartongen, maxmått, paket, frimärke
 fix('s.omkrets.1', examples=[
     {'sv': 'Längd plus omkrets får vara högst 300 centimeter.', 'ja': '{長|なが}さと{周囲|しゅうい}の{合計|ごうけい}は300センチまでです。'},
@@ -15,7 +17,7 @@ fix('s.kvadratcentimeter.1', examples=[
 reading = ('Runt och inuti en figur', [
  'Omkretsen är hur långt det är runt en figur. I en rektangel lägger man ihop alla fyra sidlängderna. En rektangel med sidorna 5 centimeter och 3 centimeter har omkretsen 5 + 3 + 5 + 3 = 16 centimeter. Omkrets mäter man i en längdenhet, till exempel centimeter eller meter.',
  'Omkretsen av en cirkel räknar man ut med talet pi, som är ungefär 3,14. Pi visar hur många gånger längre det är runt cirkeln än rakt igenom den. Om diametern är 10 centimeter, är omkretsen ungefär 3,14 · 10 = 31,4 centimeter.',
- 'Arean visar hur stor ytan inuti en figur är. Den mäter man i en areaenhet. En kvadratcentimeter är ytan av en kvadrat med sidan 1 centimeter. Rektangeln med sidorna 5 och 3 centimeter har arean 5 · 3 = 15 kvadratcentimeter. Det ser man tydligt om man ritar den på rutat papper med rutor som är 1 centimeter: man kan räkna 15 rutor.',
+ 'Arean visar hur stor ytan inuti en figur är. Den mäter man i en areaenhet. En kvadratcentimeter är ytan av en kvadrat med sidan 1 centimeter. Rektangeln med sidorna 5 och 3 centimeter har arean 5 · 3 = 15 kvadratcentimeter. Det ser man tydligt om man ritar den på rutat papper där varje liten kvadrat har sidan 1 centimeter: man kan räkna 15 kvadrater.',
  'En decimeter är 10 centimeter. En kvadratdecimeter är därför 10 · 10 = 100 kvadratcentimeter, och inte 10. För stora ytor av mark använder man hektar. En hektar är 10 000 kvadratmeter, till exempel en kvadrat med sidan 100 meter.'],
  [ch('q1', 'inference', 'En kvadrat har sidlängden 4 centimeter. Hur stor är omkretsen?', ['16 centimeter', '8 centimeter', '12 centimeter', '4 centimeter'],
      'I en rektangel lägger man ihop alla fyra sidlängderna.', '4つの{辺|へん}をたすので、4 + 4 + 4 + 4 = 16センチです。'),

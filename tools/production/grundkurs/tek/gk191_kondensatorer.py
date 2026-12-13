@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.farad.1', explanation={
+    'sv': 'En farad är ett mycket stort värde, så på vanliga kondensatorer står det mikrofarad (µF), alltså miljondelar av en farad. Enheten har fått sitt namn efter en känd fysiker. Man använder ordet nästan bara i fysik och teknik. Volt gäller spänningen, men farad visar hur mycket laddning kondensatorn kan lagra.',
+    'ja': '1ファラドはとても{大|おお}きな{値|あたい}なので、{普通|ふつう}のコンデンサーにはマイクロファラド（µF）、つまり1ファラドの100{万分|まんぶん}の1という{単位|たんい}で{書|か}かれています。この{単位|たんい}は、{有名|ゆうめい}な{物理学者|ぶつりがくしゃ}の{名前|なまえ}から{来|き}ています。{物理|ぶつり}や{技術|ぎじゅつ}の{分野|ぶんや}でしか、ほとんど{使|つか}いません。ボルトは{電圧|でんあつ}を、ファラドはコンデンサーがどれだけ{電荷|でんか}をためられるかを{表|あらわ}します。'})
 fix('s.glappkontakt.1', examples=[{'sv': 'Det är glappkontakt i kabeln, så lampan lyser bara ibland.', 'ja': 'ケーブルが{接触不良|せっしょくふりょう}なので、ランプがときどきしかつきません。'}])
 fix('s.varmgång.1', defSv='För mycket värme i ett uttag, en stickkontakt eller en sladd, ofta på grund av ett fel.',
     defJa='コンセント、プラグ、コードなどが、{多|おお}くは{故障|こしょう}のために{異常|いじょう}に{熱|あつ}くなること。',

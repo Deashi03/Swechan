@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.öre.1', usageNote={
+    'sv': 'Man kan inte längre betala med öre i kontanter, men priser skrivs fortfarande med öre, till exempel 14,90 kronor.',
+    'ja': '{今|いま}はエーレを{現金|げんきん}で{払|はら}うことはできませんが、{値段|ねだん}は 14,90 kr のように、まだエーレまで{書|か}かれます。'})
 # s.decimalkomma.1: utan punkt
 fix('s.decimalkomma.1',
     explanation={'sv': 'Decimalkommat skiljer heltalsdelen från decimalerna, som i 24,90. I Sverige skriver man komma, men i Japan och i många andra länder skriver man 24.90. Man läser 2,5 som två komma fem.',

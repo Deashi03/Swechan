@@ -1,5 +1,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.halt.2', defSv='Ett kort stopp under en resa eller en lång promenad.',
+    defJa='{旅|たび}や{長|なが}い{散歩|さんぽ}の{途中|とちゅう}の{短|みじか}い{休|やす}み。')
 fix('s.atmosfär.1', explanation={
     'sv': 'Atmosfären är all den luft som finns runt jorden. Den är tjockast nära marken och blir tunnare ju högre upp man kommer. Atmosfären ger oss den luft som vi behöver för att leva, skyddar oss mot farligt ljus från solen och håller kvar värme. Ordet används också om stämningen i ett rum: en trevlig atmosfär.',
     'ja': '「atmosfär」は{地球|ちきゅう}のまわりにある{空気|くうき}{全体|ぜんたい}のことです。{地面|じめん}の{近|ちか}くでいちばん{濃|こ}く、{高|たか}く{上|あ}がるほど{薄|うす}くなります。{大気|たいき}は{生|い}きるために{必要|ひつよう}な{空気|くうき}を{与|あた}え、{太陽|たいよう}の{有害|ゆうがい}な{光|ひかり}から{守|まも}り、{熱|ねつ}を{保|たも}ちます。{部屋|へや}の「{雰囲気|ふんいき}」という{意味|いみ}でも{使|つか}います：en trevlig atmosfär（{楽|たの}しい{雰囲気|ふんいき}）。'})

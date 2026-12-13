@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.arbetsfördelning.1', explanation={
+    'sv': 'Arbetsfördelning betyder hur man delar upp arbetet: vem som gör vad. En bra arbetsfördelning gör att ingen får för mycket att göra och att alla vet vad de har ansvar för. Om arbetsfördelningen är oklar kan det lätt bli fel och dålig stämning i en grupp.',
+    'ja': '「arbetsfördelning」は、{仕事|しごと}をどう{分|わ}けるか、つまり{誰|だれ}が{何|なに}をするかということです。よい{分担|ぶんたん}なら、{一人|ひとり}に{仕事|しごと}が{集|あつ}まりすぎず、みんなが{自分|じぶん}の{責任|せきにん}をわかっています。{分担|ぶんたん}がはっきりしないと、グループの{中|なか}で{間違|まちが}いやいらいらが{起|お}こりやすくなります。'})
 fix('s.åtgärda.1', explanation={
     'sv': 'Att åtgärda betyder att man gör något för att lösa ett problem eller laga ett fel. Ordet är formellt och används ofta av företag och kommuner: ”Vi åtgärdar felet så snart som möjligt.”',
     'ja': '「åtgärda」は、{問題|もんだい}を{解決|かいけつ}したり{不具合|ふぐあい}を{直|なお}したりするために{何|なに}かをすることです。{改|あらた}まった{言葉|ことば}で、{会社|かいしゃ}や{自治体|じちたい}がよく「できるだけ{早|はや}く{対処|たいしょ}します」と{使|つか}います。'})

@@ -10,8 +10,8 @@ fix('s.delbar.2',
 fix('s.undantag.1',
     examples=[{'sv': 'Jag dricker aldrig kaffe på kvällen, men i dag gör jag ett undantag.', 'ja': '{私|わたし}は{夜|よる}にコーヒーを{飲|の}みませんが、{今日|きょう}は{例外|れいがい}です。'},
               {'sv': 'Alla kom, med undantag av Sara.', 'ja': 'サラ{以外|いがい}はみんな{来|き}ました。'}],
-    explanation={'sv': 'Ett undantag är något som inte följer den vanliga regeln. Om man aldrig dricker kaffe på kvällen men gör det på en fest, är festen ett undantag. ”Undantaget bekräftar regeln” är ett vanligt uttryck.',
-                 'ja': '「undantag」は、ふつうの{決|き}まりに{当|あ}てはまらないことです。{夜|よる}にコーヒーを{飲|の}まない{人|ひと}がパーティーでだけ{飲|の}むなら、そのパーティーは{例外|れいがい}です。「{例外|れいがい}が{規則|きそく}を{証明|しょうめい}する」はよくある{言|い}い{回|まわ}しです。'})
+    explanation={'sv': 'Ett undantag är något som inte följer den vanliga regeln. Om man aldrig dricker kaffe på kvällen men gör det på en fest, är festen ett undantag. Man säger ofta att det finns ett undantag från en regel.',
+                 'ja': '「undantag」は、ふつうの{決|き}まりに{当|あ}てはまらないことです。{夜|よる}にコーヒーを{飲|の}まない{人|ひと}がパーティーでだけ{飲|の}むなら、そのパーティーは{例外|れいがい}です。「ett undantag från en regel（{規則|きそく}の{例外|れいがい}）」のようによく{言|い}います。'})
 fix('s.undantag.2', examples=[
     {'sv': 'Koden tar hand om undantaget, så att appen inte stängs.', 'ja': 'コードが{例外|れいがい}を{処理|しょり}するので、アプリは{閉|と}じません。'},
     {'sv': 'Ett undantag uppstod när appen inte hittade det som den letade efter.', 'ja': 'アプリが{探|さが}していたものを{見|み}つけられなかったため、{例外|れいがい}が{発生|はっせい}しました。'}])

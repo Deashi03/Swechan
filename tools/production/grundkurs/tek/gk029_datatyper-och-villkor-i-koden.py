@@ -18,8 +18,8 @@ fix('s.sträng-noun.1', defSv='En lång och tunn del av metall eller annat mater
 fix('s.tecken.3', defSv='En bokstav, en siffra, ett mellanslag eller något annat litet tecken som @ i en text.',
     defJa='テキストの{中|なか}の{一|ひと}つの{文字|もじ}、{数字|すうじ}、スペース、または「@」のようなほかの{小|ちい}さな{記号|きごう}。')
 fix('s.lagra.1', explanation={
-    'sv': 'Lagra betyder ungefär spara, men används mest om stora mängder eller om lång tid. Man lagrar uppgifter i en dator, varor i ett lager eller energi i ett batteri. Enligt lagen i EU får man inte lagra uppgifter om personer längre än man behöver dem.',
-    'ja': '「lagra」は「spara（{保存|ほぞん}する）」とほぼ{同|おな}じ{意味|いみ}ですが、おもに{大量|たいりょう}のものや{長|なが}い{期間|きかん}について{使|つか}います。コンピューターに{情報|じょうほう}を、{倉庫|そうこ}に{商品|しょうひん}を、{電池|でんち}にエネルギーを「lagra」します。EUの{法律|ほうりつ}では、{必要|ひつよう}な{期間|きかん}より{長|なが}く{個人|こじん}についての{情報|じょうほう}を{保存|ほぞん}してはいけません。'})
+    'sv': 'Lagra betyder ungefär spara, men används mest om stora mängder eller om lång tid. Man lagrar uppgifter i en dator, varor i ett lager eller mat i ett förråd. Enligt lagen i EU får man inte lagra uppgifter om personer längre än man behöver dem.',
+    'ja': '「lagra」は「spara（{保存|ほぞん}する）」とほぼ{同|おな}じ{意味|いみ}ですが、おもに{大量|たいりょう}のものや{長|なが}い{期間|きかん}について{使|つか}います。コンピューターに{情報|じょうほう}を、{倉庫|そうこ}に{商品|しょうひん}を、{貯蔵庫|ちょぞうこ}に{食|た}べ{物|もの}を「lagra」します。EUの{法律|ほうりつ}では、{必要|ひつよう}な{期間|きかん}より{長|なが}く{個人|こじん}についての{情報|じょうほう}を{保存|ほぞん}してはいけません。'})
 fix('s.villkorssats.1', defSv='En del av koden där datorn kontrollerar ett villkor och gör olika saker beroende på svaret.',
     defJa='コンピューターが{条件|じょうけん}を{確|たし}かめて、その{答|こた}えによって{違|ちが}うことをする、コードの{部分|ぶぶん}。',
     explanation={'sv': 'En villkorssats är som en fråga i koden: om något är sant, gör det här, annars gör det där. Med villkorssatser kan en app visa olika saker för olika användare. Ett villkor är bara själva frågan, medan villkorssatsen är hela delen av koden, med frågan och de olika svaren.',

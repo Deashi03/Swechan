@@ -6,10 +6,12 @@ fix('s.ljudhastighet.1', explanation={
 fix('s.vakuum.1',
     examples=[{'sv': 'Mellan stjärnorna är det nästan vakuum.', 'ja': '{星|ほし}と{星|ほし}の{間|あいだ}は、ほとんど{真空|しんくう}です。'},
               {'sv': 'Kaffet säljs i vakuum, så det håller länge.', 'ja': 'そのコーヒーは{真空|しんくう}パックで{売|う}られているので、{長持|ながも}ちします。'}],
-    explanation={'sv': 'Ett vakuum är ett utrymme där det inte finns någon luft eller något annat ämne. I rymden är det nästan vakuum. På jorden kan man göra ett vakuum genom att ta bort luften ur en låda med en maskin. Kaffe och kött säljs ofta i vakuum, alltså utan luft runt maten.',
-                 'ja': '「vakuum」は、{空気|くうき}もほかの{物質|ぶっしつ}もない{空間|くうかん}のことです。{宇宙|うちゅう}はほとんど{真空|しんくう}です。{地球|ちきゅう}では、{機械|きかい}で{箱|はこ}から{空気|くうき}を{抜|ぬ}くと{真空|しんくう}をつくれます。コーヒーや{肉|にく}はよく{真空|しんくう}パック、つまり{食品|しょくひん}のまわりに{空気|くうき}がない{状態|じょうたい}で{売|う}られています。'})
+    explanation={'sv': 'Ett vakuum är ett utrymme där det inte finns någon luft eller något annat ämne. Långt ute mellan stjärnorna är det nästan vakuum. På jorden kan man göra ett vakuum genom att ta bort luften ur en låda med en maskin. Kaffe och kött säljs ofta i vakuum, alltså utan luft runt maten.',
+                 'ja': '「vakuum」は、{空気|くうき}もほかの{物質|ぶっしつ}もない{空間|くうかん}のことです。{遠|とお}い{星|ほし}と{星|ほし}の{間|あいだ}は、ほとんど{真空|しんくう}です。{地球|ちきゅう}では、{機械|きかい}で{箱|はこ}から{空気|くうき}を{抜|ぬ}くと{真空|しんくう}をつくれます。コーヒーや{肉|にく}はよく{真空|しんくう}パック、つまり{食品|しょくひん}のまわりに{空気|くうき}がない{状態|じょうたい}で{売|う}られています。'})
 fix('s.akustik.1', defSv='Hur ljud låter i ett rum, till exempel om det ekar mycket eller lite.',
-    defJa='{部屋|へや}の{中|なか}で{音|おと}がどう{聞|き}こえるか。たとえば、よく{響|ひび}くか、あまり{響|ひび}かないか。')
+    defJa='{部屋|へや}の{中|なか}で{音|おと}がどう{聞|き}こえるか。たとえば、よく{響|ひび}くか、あまり{響|ひび}かないか。',
+    examples=[{'sv': 'Teatern har en fantastisk akustik.', 'ja': 'この{劇場|げきじょう}は、{音響|おんきょう}がすばらしいです。'},
+              {'sv': 'Klassrummet har dålig akustik, så det är svårt att höra läraren.', 'ja': 'その{教室|きょうしつ}は{音|おと}の{響|ひび}きが{悪|わる}いので、{先生|せんせい}の{声|こえ}が{聞|き}き{取|と}りにくいです。'}])
 fix('s.trumhinna.1', explanation={
     'sv': 'Trumhinnan är ett mycket tunt skinn som sitter längst in i hörselgången, mellan den yttre delen av örat och mellanörat. När ljud kommer in rör den sig fram och tillbaka, ungefär som skinnet på en trumma. Det är därför den heter så. Om trumhinnan går sönder, till exempel av ett mycket högt ljud, hör man sämre, men den kan ofta läka av sig själv.',
     'ja': '「trumhinna」は、{外耳|がいじ}と{中耳|ちゅうじ}の{間|あいだ}、{外耳道|がいじどう}のいちばん{奥|おく}にあるとても{薄|うす}い{膜|まく}です。{音|おと}が{入|はい}ってくると、{太鼓|たいこ}の{皮|かわ}のように{前後|ぜんご}に{震|ふる}えます。それでこの{名前|なまえ}がついています。とても{大|おお}きな{音|おと}などで{鼓膜|こまく}が{破|やぶ}れると{聞|き}こえが{悪|わる}くなりますが、{自然|しぜん}に{治|なお}ることも{多|おお}いです。'})
@@ -17,9 +19,9 @@ fix('s.tonhöjd.1', examples=[
     {'sv': 'När man spelar på pianot från vänster till höger, blir tonhöjden högre.', 'ja': 'ピアノを{左|ひだり}から{右|みぎ}へ{弾|ひ}いていくと、{音|おと}は{高|たか}くなります。'},
     {'sv': 'Barn har oftast högre tonhöjd på rösten än vuxna.', 'ja': '{子|こ}どもの{声|こえ}は、たいてい{大人|おとな}の{声|こえ}より{高|たか}いです。'}])
 reading = ('Från scenen till örat', [
- 'Yuki ska på konsert i det nya konserthuset. På vägen dit blir det åska. Hon ser en blixt och räknar sekunderna tills hon hör åskan. Det tar sex sekunder. Ljudhastigheten i luft är ungefär 340 meter per sekund, så blixten var ungefär två kilometer bort.',
- 'I konserthuset sitter hon bredvid sin kollega Anders, som är fysiklärare. – Allt som spelar på scenen är en ljudkälla, säger han. Pianot och trummorna har delar som svänger och knuffar på luften. Då bildas ljudvågor med förtätningar och förtunningar. I vakuum skulle vi inte höra något, eftersom det inte finns någon luft där.',
- 'Konserthuset har en fin akustik. Väggarna är byggda så att ljudet når alla platser, men utan att det blir ett störande eko. När ljudvågorna når Yukis öra, börjar trumhinnan svänga i samma takt.',
+ 'Yuki ska på konsert på den nya teatern. På vägen dit blir det åska. Hon ser en blixt och räknar sekunderna tills hon hör åskan. Det tar sex sekunder. Ljudhastigheten i luft är ungefär 340 meter per sekund, så blixten var ungefär två kilometer bort.',
+ 'På teatern sitter hon bredvid sin kollega Anders, som är fysiklärare. – Allt som spelar på scenen är en ljudkälla, säger han. Pianot och trummorna har delar som svänger och knuffar på luften. Då bildas ljudvågor med förtätningar och förtunningar. I vakuum skulle vi inte höra något, eftersom det inte finns någon luft där.',
+ 'Teatern har en fin akustik. Väggarna är byggda så att ljudet når alla platser, men utan att det blir ett störande eko. När ljudvågorna når Yukis öra, börjar trumhinnan svänga i samma takt.',
  'Först spelar pianot med hög tonhöjd, sedan en stor trumma med låg. Tonhöjden beror på frekvensen. Mot slutet är musiken så stark att ljudnivån når 100 decibel. – Hur starkt ett ljud är har inget att göra med tonhöjden, säger Anders.',
  'När Yuki kommer hem, är allt tyst. Men hon har fortfarande ljud i öronen. Hon förstår att man ska vara försiktig med höga ljudnivåer, eftersom de kan skada hörseln.'],
  [ch('q1', 'detail', 'Hur långt bort var blixten?', ['Ungefär två kilometer', 'Ungefär sex kilometer', 'Ungefär 340 meter', 'Ungefär en kilometer'],

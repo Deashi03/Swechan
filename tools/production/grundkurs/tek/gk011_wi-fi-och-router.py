@@ -23,7 +23,7 @@ fix('s.trådlös.1', defSv='Som fungerar utan kabel.', defJa='ケーブルなし
                  'ja': 'ワイヤレスのものにはケーブルがありません。そのかわりに、{音|おと}やインターネットを{空中|くうちゅう}を{通|とお}して{受|う}け{取|と}ります。'})
 fix('s.trådbunden.1',
     examples=[{'sv': 'Trådbundet internet är ofta snabbare än wifi.', 'ja': '{有線|ゆうせん}のインターネットは、たいていWi-Fiより{速|はや}いです。'},
-              {'sv': 'Jag köpte en trådbunden mus, för batteriet i den trådlösa tog alltid slut.', 'ja': 'ワイヤレスのマウスはいつも{電池|でんち}が{切|き}れてしまうので、{有線|ゆうせん}のマウスを{買|か}いました。'}],
+              {'sv': 'Jag köpte en trådbunden mus, för den trådlösa slutade ofta att fungera.', 'ja': 'ワイヤレスのマウスはよく{動|うご}かなくなったので、{有線|ゆうせん}のマウスを{買|か}いました。'}],
     explanation={'sv': 'Om datorn sitter ihop med routern med en nätverkskabel har du trådbundet internet. Det är ofta snabbare än wifi och fungerar bättre, och därför kopplar många in datorn eller tv:n med kabel när de kan. Motsatsen är trådlös, som betyder att signalen går genom luften utan kabel.',
                  'ja': 'パソコンがLANケーブルでルーターとつながっていれば、それは{有線|ゆうせん}のインターネットです。Wi-Fiより{速|はや}くて{調子|ちょうし}がよいことが{多|おお}いので、できるときはパソコンやテレビをケーブルでつなぐ{人|ひと}がたくさんいます。{反対|はんたい}の{言葉|ことば}は「trådlös（{無線|むせん}の）」で、ケーブルなしで{信号|しんごう}が{空中|くうちゅう}を{通|とお}ることです。'})
 fix('s.koppla-in.1', defSv='Sätta ihop en maskin med el eller vatten, så att den fungerar.')

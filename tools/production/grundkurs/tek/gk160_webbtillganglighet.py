@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.tillgänglighet.1', examples=[
+    {'sv': 'Regionen arbetar för bättre tillgänglighet på hållplatserna.', 'ja': 'レギオンは、{停留所|ていりゅうじょ}をもっと{利用|りよう}しやすくするために{取|と}り{組|く}んでいます。'},
+    {'sv': 'Det nya huset är byggt med tanke på tillgänglighet, med hissar och ramper.', 'ja': '{新|あたら}しい{建物|たてもの}は、エレベーターやスロープがあり、{利用|りよう}しやすさを{考|かんが}えて{作|つく}られています。'}])
 fix('s.tillgänglighet.1', explanation={
     'sv': 'Tillgänglighet är ett vanligt ord i samhället. Det handlar om att bussar, hus och webbplatser ska fungera för alla, till exempel med hissar, ljud vid hållplatserna och text som är lätt att läsa. Motsatsen är att något är svårt att nå eller använda för en del människor.',
     'ja': '「tillgänglighet」は{社会|しゃかい}でよく{使|つか}われる{言葉|ことば}です。バス、{建物|たてもの}、ウェブサイトが{誰|だれ}にとっても{使|つか}えるようにすることで、たとえばエレベーター、{停留所|ていりゅうじょ}での{音声案内|おんせいあんない}、{読|よ}みやすい{文|ぶん}などがあります。その{反対|はんたい}は、{一部|いちぶ}の{人|ひと}にとって{何|なに}かが{利用|りよう}しにくい{状態|じょうたい}です。'})
@@ -20,8 +23,8 @@ fix('s.hjälpmedel.1', defSv='En sak som gör det lättare för den som är gamm
     examples=[{'sv': 'I badrummet har hon flera hjälpmedel, till exempel en stol i duschen.', 'ja': 'バスルームには、シャワー{用|よう}のいすなど、いくつかの{福祉用具|ふくしようぐ}があります。'},
               {'sv': 'Kommunen lånade ut ett hjälpmedel så att han kunde sitta i duschen.', 'ja': '{市|し}はシャワーで{座|すわ}れるように{補助具|ほじょぐ}を{貸|か}してくれました。'}],
     explanation={
-    'sv': 'Hjälpmedel kan vara allt från en rullstol eller ett trygghetslarm till en sked med tjockt handtag eller en stol i duschen. Många hjälpmedel kan man låna från kommunen. De gör att människor kan klara mer själva och känna sig trygga hemma.',
-    'ja': '「hjälpmedel（{補助具|ほじょぐ}）」には、{車|くるま}いすや{緊急通報|きんきゅうつうほう}ボタンから、{柄|え}の{太|ふと}いスプーンやシャワー{用|よう}のいすまで、いろいろなものがあります。{多|おお}くは{市|し}から{借|か}りることができます。これによって、{自分|じぶん}でできることが{増|ふ}え、{家|いえ}でも{安全|あんぜん}に{過|す}ごせるようになります。'})
+    'sv': 'Hjälpmedel kan vara allt från en rullstol till en sked med tjockt handtag eller en stol i duschen. Många hjälpmedel kan man låna från kommunen. De gör att människor kan klara mer själva och känna sig trygga hemma.',
+    'ja': '「hjälpmedel（{補助具|ほじょぐ}）」には、{車|くるま}いすから、{柄|え}の{太|ふと}いスプーンやシャワー{用|よう}のいすまで、いろいろなものがあります。{多|おお}くは{市|し}から{借|か}りることができます。これによって、{自分|じぶん}でできることが{増|ふ}え、{家|いえ}でも{安全|あんぜん}に{過|す}ごせるようになります。'})
 fix('s.skärmläsare.1', defSv='En app som läser upp texten på skärmen, så att personer som inte ser kan använda datorn eller mobilen.',
     defJa='{画面|がめん}の{文字|もじ}を{読|よ}み{上|あ}げて、{目|め}の{見|み}えない{人|ひと}がパソコンやスマホを{使|つか}えるようにするアプリ。')
 fix('s.alternativtext.1', explanation={

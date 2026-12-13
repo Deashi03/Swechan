@@ -1,5 +1,6 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.hörn.1', examples=[{'sv': 'En triangel har tre hörn och tre vinklar.', 'ja': '{三角形|さんかくけい}には{頂点|ちょうてん}が3つと{角|かく}が3つあります。'}])
 # utan varv, snickaren
 fix('s.kvartsvarv.1', defSv='En fjärdedel av en full vinkel, alltså 90 grader.',
     defJa='{周角|しゅうかく}の4{分|ぶん}の1、つまり90{度|ど}。',
@@ -9,7 +10,7 @@ fix('s.vinkelhake.1', examples=[{'sv': 'Han kontrollerar hörnet på bordet med 
 reading = ('Vinklar och trianglar', [
  'När två räta linjer skär varandra, bildas fyra vinklar. De vinklar som ligger mitt emot varandra kallas vertikalvinklar, och de är alltid lika stora. Två vinklar som ligger bredvid varandra på samma linje kallas sidovinklar. De blir alltid 180 grader tillsammans, eftersom de bildar en rak vinkel.',
  'Om en av de fyra vinklarna är 50 grader, kan man räkna ut alla de andra. Vertikalvinkeln är också 50 grader. Sidovinklarna är 180 − 50 = 130 grader var.',
- 'Om linjerna är vinkelräta, blir alla fyra vinklarna räta vinklar. Varje vinkel är då ett kvartsvarv, alltså 90 grader. Man kan kontrollera en rät vinkel med en vinkelhake. Man lägger den i hörnet och ser om sidorna passar.',
+ 'Om linjerna är vinkelräta, blir alla fyra vinklarna räta vinklar. Var och en av vinklarna är då ett kvartsvarv, alltså 90 grader. Man kan kontrollera en rät vinkel med en vinkelhake. Man lägger den i hörnet och ser om sidorna passar.',
  'En triangel är en figur med tre sidor och tre hörn. Den sida som man räknar från kallas bas, och man ritar den oftast längst ner. Höjden mäter man från basen upp till hörnet mitt emot.',
  'Man kan dela in trianglar efter sidorna. I en liksidig triangel är alla tre sidor lika långa, och alla vinklar är 60 grader. I en likbent triangel är två sidor lika långa. Vinklarna vid basen är då lika stora. Många tak ser ut som en likbent triangel.'],
  [tf('q1', 'detail', 'Vertikalvinklar är alltid lika stora.', True,
@@ -21,7 +22,7 @@ reading = ('Vinklar och trianglar', [
   ch('q4', 'usage', 'Vilket ord passar? ”En triangel med tre lika långa sidor är …”', ['liksidig', 'likbent', 'vinkelrät', 'parallell'],
      'I en liksidig triangel är alla tre sidor lika långa, och alla vinklar är 60 grader.', '3{辺|へん}が{等|ひと}しい{三角形|さんかくけい}は「liksidig（{正三角形|せいさんかくけい}）」です。'),
   ch('q5', 'inference', 'Hur många grader är två kvartsvarv?', ['180 grader', '90 grader', '45 grader', '360 grader'],
-     'Varje vinkel är då ett kvartsvarv, alltså 90 grader.', '1つの4{分|ぶん}の1{回転|かいてん}が90{度|ど}なので、2つで180{度|ど}です。')])
+     'Var och en av vinklarna är då ett kvartsvarv, alltså 90 grader.', '1つの4{分|ぶん}の1{回転|かいてん}が90{度|ど}なので、2つで180{度|ど}です。')])
 conv = ('Ni letar efter trianglar och vinklar i vardagen.',
  ['Var ser du trianglar i staden eller i naturen?', 'Vilka saker hemma har räta vinklar? Hur vet du det?',
   'Har du använt en vinkelhake eller ett annat redskap för att rita? När?', 'Vilka former tycker du är vackra i hus och tak?'])

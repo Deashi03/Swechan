@@ -1,5 +1,11 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.jämfört-med.1', examples=[{'sv': 'Jämfört med förra året är det varmt i år.', 'ja': '{去年|きょねん}と{比|くら}べて、{今年|ことし}は{暖|あたた}かいです。'}],
+    explanation={'sv': 'Jämfört med använder man när man ställer två saker bredvid varandra för att se skillnaden: Jämfört med förra året är det varmt i år.',
+                 'ja': '「jämfört med」は、{違|ちが}いを{見|み}るために{二|ふた}つのものを{並|なら}べるときに{使|つか}います。「{去年|きょねん}と{比|くら}べて、{今年|ことし}は{暖|あたた}かい」のように。'})
+fix('s.värdeökning.1', explanation={
+    'sv': 'Värdeökning betyder att något blir mer värt än förut. Man talar om värdeökning på bostäder eller aktier. Om man säljer något som har ökat i värde kan man behöva betala skatt på skillnaden mellan det nya och det gamla priset.',
+    'ja': '「värdeökning」は、{何|なに}かが{前|まえ}より{価値|かち}が{高|たか}くなることです。{住宅|じゅうたく}や{株|かぶ}などについて{使|つか}います。{価値|かち}が{上|あ}がったものを{売|う}ると、{新|あたら}しい{値段|ねだん}と{古|ふる}い{値段|ねだん}の{差|さ}に{税金|ぜいきん}がかかることがあります。'})
 # s.prisökning.1 och s.värdeminskning.1: utan plånboken, inflationen, fonder
 fix('s.prisökning.1', examples=[{'sv': 'Prisökningen på kaffe märks när man handlar.', 'ja': 'コーヒーの{値上|ねあ}がりは、{買|か}い{物|もの}のときに{感|かん}じます。'}])
 fix('s.värdeminskning.1',

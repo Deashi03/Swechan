@@ -11,10 +11,10 @@ fix('s.surfzon.1', defSv='När man använder mobilen som en liten router och del
 reading = ('Mobilen hemma och på resa', [
  'För att en mobil ska fungera behöver den ett simkort. Simkortet ger mobilen ett telefonnummer och kopplar den till operatörens mobilnät. Många nya mobiler har ett simkort inuti som man inte kan ta ut.',
  'Det man använder när mobilen är på internet kallas i vardagen surf. När surfen är slut blir internet mycket långsamt eller slutar fungera. Vissa abonnemang har obegränsad surf. Då kan man använda internet hur mycket som helst. I operatörens app kan man se sin förbrukning, alltså hur mycket surf man har använt.',
- 'Mobilen kan dela sin surf med andra. Då slår man på surfzonen, och mobilen fungerar som en liten router. En dator kan sedan koppla upp sig genom mobilen, till exempel på ett tåg utan wifi. Surfzonen tar mycket batteri, så det är bra att slå av den när man är klar.',
+ 'Mobilen kan dela sin surf med andra. Då slår man på surfzonen, och mobilen fungerar som en liten router. En dator kan sedan koppla upp sig genom mobilen, till exempel på ett tåg utan wifi. Surfzonen tar mycket el, så det är bra att slå av den när man är klar.',
  'När man reser utomlands använder mobilen ofta ett annat lands mobilnät. Det kallas roaming. Inom EU kostar roaming oftast inget extra, men utanför EU kan surfen bli mycket dyr. Därför slår många av roaming innan de reser långt. När man flyger ska mobilen ofta stå på flygplansläge. Då har mobilen ingen kontakt med mobilnätet.',
  'Efter varje månad skickar operatören en faktura. Där står vad man ska betala och när. Om man har använt mycket surf utomlands kan fakturan bli högre än vanligt. Det är därför klokt att titta på sin förbrukning under resan.'],
- [ch('q1', 'detail', 'Vad ger simkortet mobilen?', ['Ett telefonnummer', 'Ett lösenord', 'Obegränsad surf', 'Ett nytt batteri'],
+ [ch('q1', 'detail', 'Vad ger simkortet mobilen?', ['Ett telefonnummer', 'Ett lösenord', 'Obegränsad surf', 'Mer el'],
      'Simkortet ger mobilen ett telefonnummer och kopplar den till operatörens mobilnät.', 'SIMカードによって、スマホに{電話番号|でんわばんごう}がつき、{通信会社|つうしんがいしゃ}の{回線|かいせん}につながります。'),
   ch('q2', 'usage', 'Vilket ord passar? ”Jag vill se hur mycket surf jag har använt, alltså min …”', ['förbrukning', 'faktura', 'surfzon', 'roaming'],
      'I operatörens app kan man se sin förbrukning, alltså hur mycket surf man har använt.', '{使|つか}ったデータの{量|りょう}は「förbrukning（{使用量|しようりょう}）」です。'),

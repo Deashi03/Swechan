@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+# s.växla.1 hör till m.vaxel-och-aterbetalning (Vardag) men visas på ordkortet för s.växla.2.
+fix('s.växla.1', defSv='Byta pengar mot andra pengar med samma värde, till exempel en hundralapp mot mindre pengar, eller mot pengar från ett annat land.',
+    defJa='お{金|かね}を{同|おな}じ{額|がく}のほかのお{金|かね}に{換|か}える。たとえば100クローナ{札|さつ}を{細|こま}かいお{金|かね}に、または{外国|がいこく}のお{金|かね}に{換|か}える。')
 # s.minnessiffra.1: utan summan
 fix('s.minnessiffra.1', defSv='En liten siffra som man skriver ovanför nästa kolumn när talen i en kolumn tillsammans blir tio eller mer.',
     explanation={'sv': 'När man lägger ihop tal under varandra kan svaret i en kolumn bli tio eller mer. I 38 + 45 blir 8 + 5 = 13. Då skriver man 3 under strecket och en liten etta, minnessiffran, ovanför tiotalen. Etta betyder här ett tiotal.',

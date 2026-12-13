@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.beräkning.1', explanation={
+    'sv': 'En beräkning är när man räknar ut något, till exempel ett pris eller en sträcka. Ordet är lite formellt; i vardagen säger man ofta att man räknar ut något. Enligt en beräkning betyder att någon har räknat fram en siffra, som inte alltid är helt säker.',
+    'ja': '「beräkning」は、{値段|ねだん}や{距離|きょり}などを{計算|けいさん}することです。{少|すこ}しかたい{言葉|ことば}で、ふだんは「räkna ut」をよく{使|つか}います。「enligt en beräkning（ある{試算|しさん}によると）」は、{誰|だれ}かが{計算|けいさん}して{出|だ}した{数字|すうじ}で、いつも{確実|かくじつ}とはかぎりません。'})
 # Orden hade inga okända ordformer längs vägen; bara texten skrivs om.
 reading = ('Räkna i rätt ordning', [
  'När ett uttryck har flera räknesätt, måste alla räkna i samma ordning. Annars kan två personer få olika svar på samma uppgift. Därför finns det prioriteringsregler. De säger att det som står inom parentes går före allt annat. Sedan kommer potenser, därefter gånger och delat med, och sist plus och minus.',

@@ -5,7 +5,8 @@ fix('s.förbli.1', explanation={
     'ja': '「förbli」は、{何|なに}かが{変|か}わらずに{同|おな}じ{状態|じょうたい}であり{続|つづ}けることです。{少|すこ}しかたい{言葉|ことば}で、ふだんは「fortsätta att vara」や「stanna」と{言|い}うことが{多|おお}いです。「en fråga förblir obesvarad（{問|と}いが{答|こた}えのないままである）」「någon förblir lugn（{誰|だれ}かが{落|お}ち{着|つ}いたままでいる）」のように{使|つか}います。'})
 fix('s.säkerhetsbälte.1', defSv='Ett band i bilen som håller fast en om det blir en olycka.',
     examples=[{'sv': 'Alla måste ha säkerhetsbälte, även de som sitter bak.', 'ja': '{後|うし}ろに{座|すわ}っている{人|ひと}も{全員|ぜんいん}、シートベルトをしなければなりません。'}])
-fix('s.tvärbromsa.1', frame={'subject': 'Hon'})
+fix('s.tvärbromsa.1', frame={'subject': 'Hon'},
+    examples=[{'sv': 'Hon tvärbromsade när ett barn sprang ut framför bilen.', 'ja': '{車|くるま}の{前|まえ}に{子|こ}どもが{飛|と}び{出|だ}してきたので、{彼女|かのじょ}は{急|きゅう}ブレーキをかけました。'}])
 fix('s.motkraft.1',
     examples=[{'sv': 'När du trycker på väggen trycker väggen tillbaka med en motkraft.', 'ja': '{壁|かべ}を{押|お}すと、{壁|かべ}も{同|おな}じ{大|おお}きさの{力|ちから}で{押|お}し{返|かえ}します。'},
               {'sv': 'När du hoppar från en liten båt, trycker du båten bakåt, och motkraften från båten skickar dig framåt.', 'ja': '{小|ちい}さなボートから{飛|と}び{降|お}りると、あなたはボートを{後|うし}ろに{押|お}し、ボートからの{反作用|はんさよう}があなたを{前|まえ}へ{押|お}し{出|だ}します。'}],

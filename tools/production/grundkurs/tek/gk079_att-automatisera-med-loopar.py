@@ -13,7 +13,7 @@ fix('s.repetitiv.1', examples=[{'sv': 'Arbetet i fabriken var repetitivt.', 'ja'
                                {'sv': 'Datorer är bra på repetitiva uppgifter.', 'ja': 'コンピューターは{繰|く}り{返|かえ}しの{多|おお}い{作業|さぎょう}が{得意|とくい}です。'}])
 fix('s.automatisera.1', defSv='Låta en maskin eller en dator göra ett arbete som människor gjorde förut.',
     defJa='{以前|いぜん}は{人|ひと}がしていた{仕事|しごと}を、{機械|きかい}やコンピューターにさせる。',
-    explanation={'sv': 'Att automatisera betyder att en dator eller en maskin tar över ett arbete, ofta ett arbete som är tråkigt och upprepas. Med en loop kan man till exempel automatisera att skicka samma mejl till hundra kunder. När man diskuterar datorer och jobb frågar många vilka yrken som kommer att automatiseras.',
+    explanation={'sv': 'Att automatisera betyder att en dator eller en maskin tar över ett arbete, ofta ett arbete som är tråkigt och som man gör om och om igen. Med en loop kan man till exempel automatisera att skicka samma mejl till hundra kunder. När man diskuterar datorer och jobb frågar många vilka yrken som kommer att automatiseras.',
                  'ja': '「automatisera」は、コンピューターや{機械|きかい}が{仕事|しごと}を{引|ひ}き{受|う}けることです。たいていは、{退屈|たいくつ}で{繰|く}り{返|かえ}しの{多|おお}い{仕事|しごと}です。たとえば、ループを{使|つか}えば、100{人|にん}の{客|きゃく}に{同|おな}じメールを{送|おく}る{作業|さぎょう}を{自動化|じどうか}できます。コンピューターと{仕事|しごと}について{話|はな}し{合|あ}うとき、どの{職業|しょくぎょう}が{自動化|じどうか}されるのかがよく{問|と}われます。'})
 
 reading = ('Låt datorn göra jobbet', [

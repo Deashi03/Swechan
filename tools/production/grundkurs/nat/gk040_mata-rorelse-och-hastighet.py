@@ -8,8 +8,10 @@ fix('s.skalär.1',
 fix('s.referenspunkt.1',
     defSv='Ett fast ställe som man mäter avstånd och läge från.',
     defJa='{距離|きょり}や{位置|いち}を{測|はか}るときのもとになる、{動|うご}かない{場所|ばしょ}。',
-    explanation={'sv': 'En referenspunkt är det ställe som man räknar från när man beskriver var något är eller hur långt det har rört sig. Det kan vara en busshållplats, ett hus eller en stor sten. Om man byter referenspunkt får man andra tal, men rörelsen är densamma.',
-                 'ja': '「referenspunkt」は、{物|もの}がどこにあるか、どれだけ{動|うご}いたかを{説明|せつめい}するときに、{数|かぞ}え{始|はじ}める{場所|ばしょ}です。バス{停|てい}や{家|いえ}、{大|おお}きな{石|いし}などがそうです。{基準点|きじゅんてん}を{変|か}えると{数字|すうじ}は{変|か}わりますが、{動|うご}きそのものは{同|おな}じです。'})
+    examples=[{'sv': 'Vi använder huset vid vägen som referenspunkt.', 'ja': '{道|みち}のそばの{家|いえ}を{基準点|きじゅんてん}にします。'},
+              {'sv': 'Om man väljer en annan referenspunkt får man andra tal.', 'ja': '{別|べつ}の{基準点|きじゅんてん}を{選|えら}ぶと、{違|ちが}う{数字|すうじ}になります。'}],
+    explanation={'sv': 'En referenspunkt är det ställe som man räknar från när man beskriver var något är eller hur långt det har rört sig. Det kan vara ett hus, ett träd eller en stor sten. Om man byter referenspunkt får man andra tal, men rörelsen är densamma.',
+                 'ja': '「referenspunkt」は、{物|もの}がどこにあるか、どれだけ{動|うご}いたかを{説明|せつめい}するときに、{数|かぞ}え{始|はじ}める{場所|ばしょ}です。{家|いえ}や{木|き}、{大|おお}きな{石|いし}などがそうです。{基準点|きじゅんてん}を{変|か}えると{数字|すうじ}は{変|か}わりますが、{動|うご}きそのものは{同|おな}じです。'})
 fix('s.rätlinjig.1',
     defSv='Som följer en rak linje och inte byter riktning.',
     defJa='まっすぐな{線|せん}に{沿|そ}って、{向|む}きを{変|か}えずに{進|すす}む。',
@@ -31,7 +33,7 @@ fix('s.momentanhastighet.1',
     explanation={'sv': 'Momentanhastigheten är hastigheten i ett visst ögonblick, till exempel det tal som bilen visar just nu. Medelhastigheten är i stället hela sträckan delat med hela tiden. En buss kan ha medelhastigheten 30 kilometer i timmen fast momentanhastigheten ibland är 60 och ibland noll.',
                  'ja': '「momentanhastighet」は、ある{瞬間|しゅんかん}の{速|はや}さです。{車|くるま}が{今|いま}{示|しめ}している{数字|すうじ}がそれにあたります。{一方|いっぽう}、{平均速度|へいきんそくど}は{全体|ぜんたい}の{道|みち}のりを{全体|ぜんたい}の{時間|じかん}で{割|わ}ったものです。バスの{平均速度|へいきんそくど}が{時速|じそく}30キロでも、{瞬間速度|しゅんかんそくど}は60のときもあれば、ゼロのときもあります。'})
 reading = ('Johan cyklar till jobbet', [
- 'För att beskriva en rörelse behöver man först en referenspunkt, alltså ett fast ställe som man mäter från. Det kan vara ett hus, en busshållplats eller en stor sten. Med ett koordinatsystem kan man sedan visa exakt var något är med hjälp av tal.',
+ 'För att beskriva en rörelse behöver man först en referenspunkt, alltså ett fast ställe som man mäter från. Det kan vara ett hus, ett träd eller en stor sten. Med ett koordinatsystem kan man sedan visa exakt var något är med hjälp av tal.',
  'Johan cyklar till jobbet varje morgon. Han har en hastighetsmätare på cykeln och en stegräknare i telefonen. Hastighetsmätaren visar hans hastighet just nu. Det kallas momentanhastighet. Den är noll när han står still vid huset, och den blir högre när han cyklar fortare.',
  'En lång del av vägen är rätlinjig. Där håller Johan samma hastighet, ungefär 20 kilometer i timmen. Sedan kommer han in i staden. Där måste han ofta stanna, och momentanhastigheten går upp och ner.',
  'När han kommer fram, har han tillryggalagt fem kilometer på 20 minuter. Hans medelhastighet var alltså 15 kilometer i timmen. Medelhastigheten är hela sträckan delat med hela tiden. Den är lägre än 20, eftersom han stannade många gånger.',
@@ -42,7 +44,7 @@ reading = ('Johan cyklar till jobbet', [
      'Hans medelhastighet var alltså 15 kilometer i timmen.', '{平均速度|へいきんそくど}は{時速|じそく}15キロでした。5キロを20{分|ぷん}で{進|すす}んだからです。'),
   ch('q3', 'inference', 'Varför var medelhastigheten lägre än 20 kilometer i timmen?', ['Johan stannade många gånger', 'Vägen var rätlinjig', 'Hastighetsmätaren visade fel', 'Han gick i stället för att cykla'],
      'Den är lägre än 20, eftersom han stannade många gånger.', '{何度|なんど}も{止|と}まったので、{平均速度|へいきんそくど}は{時速|じそく}20キロより{低|ひく}くなりました。'),
-  ch('q4', 'usage', 'Vilket ord passar? ”Vi mäter avståndet från busshållplatsen. Den är vår …”', ['referenspunkt', 'skalär', 'hastighet', 'stegräknare'],
+  ch('q4', 'usage', 'Vilket ord passar? ”Vi mäter avståndet från det gamla huset. Det är vår …”', ['referenspunkt', 'skalär', 'hastighet', 'stegräknare'],
      'För att beskriva en rörelse behöver man först en referenspunkt, alltså ett fast ställe som man mäter från.', '{動|うご}きを{説明|せつめい}するには、まず{基準点|きじゅんてん}、つまり{測|はか}り{始|はじ}める{動|うご}かない{場所|ばしょ}が{必要|ひつよう}です。'),
   tf('q5', 'inference', 'Johans momentanhastighet var hela tiden 15 kilometer i timmen.', False,
      'Där måste han ofta stanna, och momentanhastigheten går upp och ner.', '{町|まち}の{中|なか}ではよく{止|と}まるので、{瞬間速度|しゅんかんそくど}は{上|あ}がったり{下|さ}がったりします。15キロは{平均|へいきん}です。')])

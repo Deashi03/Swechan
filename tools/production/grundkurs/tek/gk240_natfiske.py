@@ -21,6 +21,10 @@ fix('s.nätfiske.1', defSv='När någon skickar falska mejl eller sms för att f
     usageNote={
     'sv': 'Samma ord betyder också fiske med nät. Men när man talar om mejl, sms och länkar handlar det alltid om falska meddelanden.',
     'ja': '{同|おな}じ{言葉|ことば}が「{網|あみ}でする{漁|りょう}」も{意味|いみ}します。でも、メールやSMS、リンクの{話|はなし}では、{必|かなら}ず{偽|にせ}のメッセージのこと（{英語|えいご}の「phishing」）です。'})
+fix('s.bedragare.1', defSv='En person som ljuger för andra för att få deras pengar.',
+    defJa='お{金|かね}を{取|と}るために{人|ひと}にうそをつく{人|ひと}。')
+fix('s.bluff-sms.1', defSv='Ett falskt sms som vill få en att till exempel trycka på en länk eller lämna ut en kod.',
+    defJa='リンクを{押|お}させたり、コードを{教|おし}えさせたりしようとする{偽|にせ}のSMS。')
 fix('s.bluff-sms.1', examples=[
     {'sv': 'Jag fick ett bluff-sms om att jag hade vunnit en ny mobil.', 'ja': '{新|あたら}しいスマートフォンが{当|あ}たったという{詐欺|さぎ}SMSが{届|とど}きました。'}])
 

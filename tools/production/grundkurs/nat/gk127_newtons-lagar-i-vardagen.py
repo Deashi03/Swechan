@@ -9,12 +9,12 @@ fix('s.dynamometer.1', explanation={
     'ja': '「dynamometer」は「kraftmätare」とも{呼|よ}ばれます。{目盛|めも}りのついた{筒|つつ}の{中|なか}にばねが{入|はい}っています。フックを{引|ひ}く{力|ちから}が{大|おお}きいほどばねが{長|なが}く{伸|の}び、{力|ちから}をニュートンで{読|よ}み{取|と}れます。{物理|ぶつり}の{授業|じゅぎょう}でよく{使|つか}われます。'})
 fix('s.fallskärm.1', examples=[{'sv': 'Han hoppade ut från flygplanet med fallskärm.', 'ja': '{彼|かれ}はパラシュートをつけて{飛行機|ひこうき}から{飛|と}び{降|お}りました。'}])
 fix('s.tyngdlöshet.1',
-    defSv='När man inte känner sin tyngd och flyter fritt i luften, till exempel i en station som kretsar runt jorden.',
-    defJa='{自分|じぶん}の{重|おも}さを{感|かん}じず、{空中|くうちゅう}にふわふわ{浮|う}いている{状態|じょうたい}。{地球|ちきゅう}のまわりを{回|まわ}るステーションなどで{起|お}こる。',
-    examples=[{'sv': 'I stationen som kretsar runt jorden lever man i tyngdlöshet i flera månader.', 'ja': '{地球|ちきゅう}のまわりを{回|まわ}るステーションでは、{何|なん}か{月|げつ}も{無重力|むじゅうりょく}{状態|じょうたい}で{暮|く}らします。'},
+    defSv='När man inte känner sin tyngd och flyter fritt i luften, till exempel i ett laboratorium som kretsar runt jorden.',
+    defJa='{自分|じぶん}の{重|おも}さを{感|かん}じず、{空中|くうちゅう}にふわふわ{浮|う}いている{状態|じょうたい}。{地球|ちきゅう}のまわりを{回|まわ}る{研究所|けんきゅうじょ}などで{起|お}こる。',
+    examples=[{'sv': 'I laboratoriet som kretsar runt jorden lever man i tyngdlöshet i flera månader.', 'ja': '{地球|ちきゅう}のまわりを{回|まわ}る{研究所|けんきゅうじょ}では、{何|なん}か{月|げつ}も{無重力|むじゅうりょく}{状態|じょうたい}で{暮|く}らします。'},
               {'sv': 'I tyngdlöshet flyter små droppar av vatten runt i luften.', 'ja': '{無重力|むじゅうりょく}{状態|じょうたい}では、{小|ちい}さな{水|みず}の{粒|つぶ}が{空中|くうちゅう}をふわふわ{漂|ただよ}います。'}],
-    explanation={'sv': 'Tyngdlöshet betyder att man inte känner någon tyngd. I en station som kretsar runt jorden finns det fortfarande tyngdkraft, men stationen och allt i den faller hela tiden runt jorden. Därför flyter människorna där fritt i luften. Man kan känna något liknande en kort stund när man hoppar från en hög sten ner i vattnet.',
-                 'ja': '「tyngdlöshet」は{重|おも}さを{感|かん}じない{状態|じょうたい}です。{地球|ちきゅう}のまわりを{回|まわ}るステーションにも{重力|じゅうりょく}はありますが、ステーションも{中|なか}のものも{地球|ちきゅう}のまわりを{落|お}ち{続|つづ}けているので、{中|なか}の{人|ひと}は{空中|くうちゅう}に{浮|う}いています。{高|たか}い{岩|いわ}から{水|みず}に{飛|と}び{込|こ}むときにも、{一瞬|いっしゅん}{似|に}たような{感覚|かんかく}を{味|あじ}わえます。'})
+    explanation={'sv': 'Tyngdlöshet betyder att man inte känner någon tyngd. I ett laboratorium som kretsar runt jorden finns det fortfarande tyngdkraft, men laboratoriet och allt i det faller hela tiden runt jorden. Därför flyter människorna där fritt i luften. Man kan känna något liknande en kort stund när man hoppar från en hög sten ner i vattnet.',
+                 'ja': '「tyngdlöshet」は{重|おも}さを{感|かん}じない{状態|じょうたい}です。{地球|ちきゅう}のまわりを{回|まわ}る{研究所|けんきゅうじょ}にも{重力|じゅうりょく}はありますが、{研究所|けんきゅうじょ}も{中|なか}のものも{地球|ちきゅう}のまわりを{落|お}ち{続|つづ}けているので、{中|なか}の{人|ひと}は{空中|くうちゅう}に{浮|う}いています。{高|たか}い{岩|いわ}から{水|みず}に{飛|と}び{込|こ}むときにも、{一瞬|いっしゅん}{似|に}たような{感覚|かんかく}を{味|あじ}わえます。'})
 fix('s.proportionell.2', examples=[
     {'sv': 'Priset är proportionellt mot vikten.', 'ja': '{値段|ねだん}は{重|おも}さに{比例|ひれい}しています。'},
     {'sv': 'Om farten är konstant, är sträckan proportionell mot tiden.', 'ja': '{速|はや}さが{一定|いってい}なら、{進|すす}む{距離|きょり}は{時間|じかん}に{比例|ひれい}します。'}])
@@ -31,8 +31,8 @@ reading = ('Krafter som vi kan känna', [
  'Den första lagen handlar om tröghet. Ett föremål som ligger still ligger kvar, och ett föremål som rör sig fortsätter rakt fram med samma fart, om ingen kraft påverkar det. När bussen bromsar plötsligt, fortsätter kroppen framåt. På is är friktionen mot marken liten, så man halkar lätt.',
  'Den andra lagen handlar om den resulterande kraften, alltså summan av alla krafter på ett föremål. Accelerationen är proportionell mot den resulterande kraften: dubbelt så stor kraft ger dubbelt så stor acceleration. Men ju större massa, desto mindre acceleration. Man skriver lagen som F = m · a.',
  'Kraft mäter man i newton med en dynamometer. Den har en fjäder som blir längre när man drar i den. Många vågar fungerar på liknande sätt. De mäter hur hårt du trycker mot golvet, men visar resultatet i kilogram.',
- 'En fallskärm visar hur krafter kan ta ut varandra. Tyngdkraften drar personen nedåt, och luften bromsar. Efter en stund är krafterna lika stora, och den resulterande kraften är noll. Då faller man med samma fart resten av vägen. I en station som kretsar runt jorden finns det fortfarande tyngdkraft, men stationen och allt i den faller tillsammans. Därför känner man ingen tyngd, och det kallas tyngdlöshet.'],
- [ch('q1', 'detail', 'Vad finns inuti en dynamometer?', ['En fjäder', 'En våg', 'En liten fallskärm', 'Ett batteri'],
+ 'En fallskärm visar hur krafter kan ta ut varandra. Tyngdkraften drar personen nedåt, och luften bromsar. Efter en stund är krafterna lika stora, och den resulterande kraften är noll. Då faller man med samma fart resten av vägen. I ett laboratorium som kretsar runt jorden finns det fortfarande tyngdkraft, men laboratoriet och allt i det faller tillsammans. Därför känner man ingen tyngd, och det kallas tyngdlöshet.'],
+ [ch('q1', 'detail', 'Vad finns inuti en dynamometer?', ['En fjäder', 'En våg', 'En liten fallskärm', 'En magnet'],
      'Den har en fjäder som blir längre när man drar i den.', 'ばねばかりの{中|なか}にはばねがあり、{引|ひ}くと{長|なが}く{伸|の}びます。'),
   tf('q2', 'inference', 'Med fallskärm faller man fortare och fortare hela vägen ner.', False,
      'Då faller man med samma fart resten av vägen.', '{力|ちから}がつり{合|あ}うと、そのあとは{同|おな}じ{速|はや}さで{落|お}ちていきます。'),
@@ -40,8 +40,8 @@ reading = ('Krafter som vi kan känna', [
      'Accelerationen är proportionell mot den resulterande kraften: dubbelt så stor kraft ger dubbelt så stor acceleration.', '{力|ちから}が2{倍|ばい}になると{加速度|かそくど}も2{倍|ばい}になるので、「proportionell mot（〜に{比例|ひれい}する）」を{使|つか}います。'),
   ch('q4', 'detail', 'Varför halkar man lätt på is?', ['Friktionen är liten', 'Tyngdkraften är stor', 'Kroppen har ingen tröghet', 'Luften bromsar'],
      'På is är friktionen mot marken liten, så man halkar lätt.', '{氷|こおり}の{上|うえ}では{摩擦|まさつ}が{小|ちい}さいので、{滑|すべ}りやすいです。'),
-  tf('q5', 'inference', 'I en station som kretsar runt jorden finns det ingen tyngdkraft.', False,
-     'I en station som kretsar runt jorden finns det fortfarande tyngdkraft, men stationen och allt i den faller tillsammans.', '{重力|じゅうりょく}はありますが、ステーションも{中|なか}のものもいっしょに{落|お}ちているので、{重|おも}さを{感|かん}じません。')])
+  tf('q5', 'inference', 'I ett laboratorium som kretsar runt jorden finns det ingen tyngdkraft.', False,
+     'I ett laboratorium som kretsar runt jorden finns det fortfarande tyngdkraft, men laboratoriet och allt i det faller tillsammans.', '{重力|じゅうりょく}はありますが、{研究所|けんきゅうじょ}も{中|なか}のものもいっしょに{落|お}ちているので、{重|おも}さを{感|かん}じません。')])
 conv = ('Ni pratar om krafter som ni känner i vardagen.',
  ['När har du märkt trögheten på en buss eller ett tåg?', 'Har du halkat på is någon gång? Vad hände?',
   'Skulle du vilja hoppa med fallskärm? Varför eller varför inte?', 'Hur tror du att det känns att leva i tyngdlöshet i flera månader?'])

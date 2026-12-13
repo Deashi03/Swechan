@@ -1,5 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
+fix('s.i-båda-leden.1', explanation={
+    'sv': 'Man löser en ekvation genom att göra samma sak i båda leden, alltså både till vänster och till höger om likhetstecknet. Om man tar bort 3 eller delar med 2 i båda leden, är vänsterledet och högerledet fortfarande lika mycket värda. Därför stämmer ekvationen hela tiden.',
+    'ja': '{方程式|ほうていしき}は、{両辺|りょうへん}つまり{等号|とうごう}の{左右|さゆう}で{同|おな}じことをして{解|と}きます。{両辺|りょうへん}から3をひいたり、{両辺|りょうへん}を2で{割|わ}ったりしても、{左辺|さへん}と{右辺|うへん}は{等|ひと}しいままです。だから{方程式|ほうていしき}はずっと{成|な}り{立|た}ちます。'})
 # s.lösning.2: utan pröva
 fix('s.lösning.2', explanation={
     'sv': 'Lösningen till en ekvation är det tal som gör att ekvationen stämmer. Lösningen till x + 3 = 7 är x = 4, eftersom 4 + 3 = 7. Man kan kontrollera lösningen genom att sätta in den.',
