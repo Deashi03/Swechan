@@ -13,6 +13,12 @@ fix('s.yttrandefrihet.1', explanation={
     'sv': 'Yttrandefrihet betyder att man får säga vad man tycker fritt, när man talar, när man skriver och på internet, också om makthavarna inte tycker om det. Den skyddas i Sveriges grundlag. Men det finns saker som lagen inte tillåter, till exempel att säga att man ska skada någon. Yttrandefrihet betyder inte heller att andra måste hålla med.',
     'ja': '「yttrandefrihet」は、{権力者|けんりょくしゃ}が{気|き}に{入|い}らなくても、{話|はな}すこと、{書|か}くこと、インターネットなどで{自由|じゆう}に{思|おも}ったことを{言|い}えることです。スウェーデンの{基本法|きほんほう}で{守|まも}られています。ただし、だれかを{傷|きず}つけると{言|い}うことなど、{法律|ほうりつ}が{許|ゆる}さないこともあります。また、ほかの{人|ひと}が{賛成|さんせい}しなければならないという{意味|いみ}でもありません。'})
 
+fix('s.maktmissbruk.1', examples=[
+ {'sv': 'Maktfördelning gör det svårare med maktmissbruk.', 'ja': '{権力分立|けんりょくぶんりつ}によって、{権力|けんりょく}の{乱用|らんよう}が{起|お}こりにくくなります。'},
+ {'sv': 'Ledaren fick hård kritik för maktmissbruk.', 'ja': 'その{指導者|しどうしゃ}は{権力|けんりょく}の{乱用|らんよう}で{厳|きび}しく{批判|ひはん}されました。'}])
+fix('s.yttrandefrihet.1', examples=[
+ {'sv': 'I en demokrati är yttrandefriheten mycket viktig.', 'ja': '{民主主義|みんしゅしゅぎ}では、{表現|ひょうげん}の{自由|じゆう}がとても{大切|たいせつ}です。'},
+ {'sv': 'Tack vare yttrandefriheten kan alla säga vad de tycker om makthavarna.', 'ja': '{表現|ひょうげん}の{自由|じゆう}があるので、だれでも{権力者|けんりょくしゃ}について{思|おも}ったことを{言|い}えます。'}])
 reading = ('Frihet och ansvar', [
  'I en demokrati har alla medborgare både rättigheter och skyldigheter. Man talar om medborgerliga rättigheter, till exempel rätten att rösta. De mest grundläggande rättigheterna står i grundlagen, så att de är svåra att ta bort.',
  'En sådan rättighet är yttrandefrihet: alla får säga och skriva vad de tycker, också om makthavarna inte tycker om det. En annan är tryckfrihet. Den betyder att man får ge ut tidningar och böcker utan censur. Sverige fick en lag om tryckfrihet redan 1766, och den räknas som den första i världen.',

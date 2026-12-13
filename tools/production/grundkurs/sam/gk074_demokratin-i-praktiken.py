@@ -9,7 +9,7 @@ fix('s.insändare.1', explanation={
     'sv': 'En insändare är kortare än en debattartikel och skrivs av vanliga läsare. Den handlar ofta om saker nära en själv, till exempel skolan, bussarna eller en park. Insändare finns särskilt i tidningar för en stad eller en kommun.',
     'ja': '「insändare」は{意見記事|いけんきじ}より{短|みじか}く、{一般|いっぱん}の{読者|どくしゃ}が{書|か}くものです。{学校|がっこう}、バス、{公園|こうえん}など、{身近|みぢか}なことについて{書|か}かれることが{多|おお}く、{特|とく}に{町|まち}や{市町村|しちょうそん}の{新聞|しんぶん}によく{載|の}っています。'})
 fix('s.intresseorganisation.1', examples=[
-    {'sv': 'Flera intresseorganisationer kritiserade förslaget.', 'ja': 'いくつもの{利益団体|りえきだんたい}がその{提案|ていあん}を{批判|ひはん}しました。'},
+    {'sv': 'Flera intresseorganisationer protesterade mot förslaget.', 'ja': 'いくつもの{利益団体|りえきだんたい}がその{提案|ていあん}に{抗議|こうぎ}しました。'},
     {'sv': 'Studenternas intresseorganisation vill ha billigare bostäder för studenter.', 'ja': '{学生|がくせい}の{利益団体|りえきだんたい}は、{学生|がくせい}のためにもっと{安|やす}い{住宅|じゅうたく}を{求|もと}めています。'}],
     explanation={'sv': 'Föreningar för arbetare, för äldre och för miljön är exempel på intresseorganisationer. De försöker påverka beslut, till exempel genom att skriva debattartiklar, träffa politiker och ordna demonstrationer.',
                  'ja': '{労働者|ろうどうしゃ}の{団体|だんたい}、お{年寄|としよ}りの{団体|だんたい}、{環境団体|かんきょうだんたい}などが「intresseorganisation」の{例|れい}です。{意見記事|いけんきじ}を{書|か}いたり、{政治家|せいじか}に{会|あ}ったり、デモを{開|ひら}いたりして、{決定|けってい}に{影響|えいきょう}を{与|あた}えようとします。'})

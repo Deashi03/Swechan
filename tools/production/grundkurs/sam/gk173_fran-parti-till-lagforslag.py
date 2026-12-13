@@ -4,6 +4,9 @@ fix('s.grunda.1', defSv='Skapa något nytt, till exempel ett parti, ett företag
     explanation={'sv': 'Den som grundar något skapar det från början, till exempel ett parti, ett företag eller en förening. Personen kallas grundare.',
                  'ja': 'grunda は、{政党|せいとう}や{会社|かいしゃ}、{団体|だんたい}などを{最初|さいしょ}から{作|つく}ることです。その{人|ひと}を grundare（{創設者|そうせつしゃ}）と{言|い}います。'})
 
+fix('s.partikongress.1', explanation={
+ 'sv': 'Partikongressen är det högsta beslutande mötet i ett parti. Där bestämmer man om partiprogrammet och väljer ofta partiledaren. Vissa partier kallar mötet partistämma i stället.',
+ 'ja': '「partikongress」は{政党|せいとう}の{最高決定機関|さいこうけっていきかん}となる{会議|かいぎ}です。そこで{党綱領|とうこうりょう}を{決|き}め、{多|おお}くの{場合|ばあい}{党首|とうしゅ}も{選|えら}びます。{党|とう}によっては「partistämma」と{呼|よ}ぶこともあります。'})
 reading = ('Från parti till lagförslag', [
  'Människor som tycker lika i viktiga frågor kan grunda ett parti. Några partier i Sverige grundades för mer än hundra år sedan, medan andra är ganska nya. Ett parti har medlemmar, men oftast många fler anhängare. En anhängare stöder partiet och röstar kanske på det, men behöver inte vara medlem.',
  'Det högsta mötet i ett parti är partikongressen. Där bestämmer personer som medlemmarna har valt vad partiet ska tycka, och ofta väljer de också partiledaren. Partier som har fått tillräckligt många röster i val får partistöd, alltså pengar från staten. Tanken är att partierna inte ska behöva vara beroende av pengar från några få rika personer.',

@@ -7,6 +7,8 @@ fix('s.budskap.1', explanation={
     'sv': 'Ett budskap är det man vill att andra ska förstå och komma ihåg. Det kan vara en kort mening i reklam eller tanken bakom en bok. Ett bra budskap är enkelt och tydligt.',
     'ja': '{他|ほか}の{人|ひと}に{分|わ}かってほしい、{覚|おぼ}えてほしいことです。{広告|こうこく}の{短|みじか}い{一文|いちぶん}のこともあれば、{本|ほん}に{込|こ}められた{考|かんが}えのこともあります。よいメッセージは{簡単|かんたん}で{分|わ}かりやすいものです。'})
 
+fix('s.flygblad.1', examples=[
+ {'sv': 'En kandidat gav mig ett flygblad på torget.', 'ja': '{広場|ひろば}で{候補者|こうほしゃ}がビラをくれました。'}])
 reading = ('Sara blir förstagångsväljare', [
  'Sara fyllde 18 år i våras. I september ska hon rösta för första gången, och hon är en av många förstagångsväljare. Nu i augusti har valrörelsen börjat på riktigt.',
  'På väg till skolan ser Sara valaffischer på varje gata. På torget står partierna vid små bord. Där delar de ut flygblad och pratar med väljare. Varje parti har ett kort budskap och flera vallöften.',

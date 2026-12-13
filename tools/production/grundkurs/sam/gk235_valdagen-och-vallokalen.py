@@ -8,6 +8,9 @@ fix('s.legitimation.1', explanation={
 fix('s.valkuvert.1', examples=[
     {'sv': 'Lägg valsedeln i valkuvertet.', 'ja': '{投票用紙|とうひょうようし}を{投票用|とうひょうよう}の{封筒|ふうとう}に{入|い}れてください。'}])
 
+fix('s.dörrknackning.1', examples=[
+ {'sv': 'Kandidaten är ute på dörrknackning i vårt område.', 'ja': 'その{候補者|こうほしゃ}は{私|わたし}たちの{地域|ちいき}で{戸別訪問|こべつほうもん}をしています。'},
+ {'sv': 'Partiet lägger mycket tid på dörrknackning i år.', 'ja': 'その{政党|せいとう}は{今年|ことし}、{戸別訪問|こべつほうもん}に{多|おお}くの{時間|じかん}をかけています。'}])
 reading = ('Valdagen', [
  'Det är september, och om en vecka är det val. Under de senaste veckorna har Anna och hennes vän Kenji från Japan sett politiker överallt. På torget står partiernas valstugor, där man kan få kaffe och ställa frågor. En kväll knackade en kandidat på deras dörr. – I Japan får man inte gå på dörrknackning före ett val, säger Kenji.',
  'På fredagen tittar de på den stora valdebatten på tv. Partiledarna diskuterar skolan, vården och skatterna.',

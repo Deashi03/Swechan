@@ -12,6 +12,12 @@ fix('s.debattera.1', explanation={
     'sv': 'Att debattera betyder att man diskuterar en fråga och att två eller flera sidor försöker få varandra, eller andra som lyssnar, att tycka som de själva. Man debatterar en fråga eller debatterar med någon. I riksdagen debatterar ledamöterna innan de röstar.',
     'ja': '「debattera」は、ある{問題|もんだい}について{議論|ぎろん}し、{二|ふた}つ{以上|いじょう}の{立場|たちば}が、お{互|たが}いや{聞|き}いている{人|ひと}に{自分|じぶん}と{同|おな}じ{考|かんが}えを{持|も}ってもらおうとすることです。「debattera en fråga（{問題|もんだい}を{討論|とうろん}する）」「debattera med någon（{誰|だれ}かと{討論|とうろん}する）」のように{使|つか}います。{国会|こっかい}では、{投票|とうひょう}の{前|まえ}に{議員|ぎいん}たちが{討論|とうろん}します。'})
 
+fix('s.reservation.1', explanation={
+ 'sv': 'Om ledamöterna i ett utskott inte tycker likadant, bestämmer de flesta vad som ska stå i betänkandet. De som inte håller med kan skriva en reservation, och då får kammaren rösta mellan förslagen. Ordet reservation kan också betyda att man inte är helt säker: Jag har en liten reservation.',
+ 'ja': '{委員会|いいんかい}で{意見|いけん}がまとまらないとき、{報告書|ほうこくしょ}の{内容|ないよう}は{多数|たすう}の{委員|いいん}が{決|き}めます。{賛成|さんせい}しない{委員|いいん}は{少数意見|しょうすういけん}を{書|か}くことができ、そのとき{本会議|ほんかいぎ}は{案|あん}の{間|あいだ}で{投票|とうひょう}します。「reservation」には、「{少|すこ}し{疑問|ぎもん}がある」という{意味|いみ}もあります。'})
+fix('s.konstitutionsutskott.1', explanation={
+ 'sv': 'Konstitutionsutskottet granskar varje år hur ministrarna har gjort sitt arbete och kan ge dem kritik. Det arbetar också med frågor om grundlagarna, till exempel rätten att säga vad man tycker. Alla riksdagsledamöter kan anmäla en minister till utskottet.',
+ 'ja': '「konstitutionsutskott」は{略|りゃく}して「KU」とも{呼|よ}ばれます。{毎年|まいとし}、{大臣|だいじん}たちが{仕事|しごと}をどう{行|おこな}ったかを{審査|しんさ}し、{批判|ひはん}することもできます。また、{表現|ひょうげん}の{自由|じゆう}など、{憲法|けんぽう}に{関|かん}する{問題|もんだい}も{扱|あつか}います。{国会議員|こっかいぎいん}は{誰|だれ}でも、{大臣|だいじん}を{憲法委員会|けんぽういいんかい}に{訴|うった}えることができます。'})
 reading = ('Från utskott till debatt', [
  'När ett utskott har berett ett ärende, skriver det ett betänkande. I betänkandet står vad utskottet har kommit fram till och vad det föreslår att riksdagen ska besluta. Ibland håller utskottet först en utfrågning, där det ställer frågor till experter eller ministrar.',
  'Ledamöterna i ett utskott är inte alltid eniga. Då bestämmer de flesta vad som ska stå i betänkandet. De som inte håller med kan skriva en reservation, där de förklarar vad de tycker i stället. Allt som sägs och bestäms skrivs ner i ett protokoll.',

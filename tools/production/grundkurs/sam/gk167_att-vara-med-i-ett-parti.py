@@ -9,6 +9,12 @@ fix('s.ungdomsförbund.1', explanation={
     'sv': 'De flesta svenska riksdagspartier har ett ungdomsförbund. Där kan unga människor, upp till ungefär 30 år, diskutera politik och lära sig hur ett parti fungerar. Ungdomsförbunden har egna ledare och tycker ibland annorlunda än partiet.',
     'ja': 'スウェーデンの{国会|こっかい}に{議席|ぎせき}を{持|も}つ{政党|せいとう}の{多|おお}くには、{青年組織|せいねんそしき}があります。だいたい30{歳|さい}までの{若|わか}い{人|ひと}たちが{政治|せいじ}を{議論|ぎろん}し、{政党|せいとう}の{仕組|しく}みを{学|まな}びます。{青年組織|せいねんそしき}には{独自|どくじ}のリーダーがいて、{党|とう}と{意見|いけん}が{違|ちが}うこともあります。'})
 
+fix('s.ungdomsförbund.1', examples=[
+ {'sv': 'Hon började i partiets ungdomsförbund när hon var femton.', 'ja': '{彼女|かのじょ}は15{歳|さい}のときにその{党|とう}の{青年組織|せいねんそしき}に{入|はい}りました。'},
+ {'sv': 'Ungdomsförbundet var emot partiets förslag.', 'ja': '{青年組織|せいねんそしき}は{党|とう}の{案|あん}に{反対|はんたい}しました。'}])
+fix('s.partiprogram.1', examples=[
+ {'sv': 'I partiprogrammet står det att partiet vill lägga mer pengar på skolan.', 'ja': '{党綱領|とうこうりょう}には、{党|とう}が{学校|がっこう}にもっとお{金|かね}を{使|つか}いたいと{書|か}いてあります。'},
+ {'sv': 'Partiet antog ett nytt partiprogram.', 'ja': 'その{党|とう}は{新|あたら}しい{党綱領|とうこうりょう}を{採択|さいたく}しました。'}])
 reading = ('Yuki går med i ett parti', [
  'Yuki har bott i Göteborg i sex år. Hon har alltid varit intresserad av politik, men hon har aldrig varit medlem i något parti. I våras bestämde hon sig för att engagera sig.',
  'Först läste hon partiprogrammen för flera riksdagspartier på nätet. Ett partiprogram är en text där partiet skriver vad det tycker och vad det vill göra. Till slut valde Yuki ett parti som tyckte som hon i de sakfrågor som var viktigast för henne: skolan och miljön.',

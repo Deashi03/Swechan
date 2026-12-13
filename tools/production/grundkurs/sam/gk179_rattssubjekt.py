@@ -9,9 +9,9 @@ fix('s.kränkning.1', defSv='När någon behandlar en annan människa illa eller
     'sv': 'En kränkning är när någon går över en annan människas gränser eller tar ifrån hen något som hen har rätt till. Man talar om kränkningar av mänskliga rättigheter, av privatlivet eller av en människas värde. Den som har blivit utsatt för en kränkning kan ibland få ersättning.',
     'ja': '「kränkning」は、だれかが{他人|たにん}の{境界|きょうかい}を{越|こ}えたり、その{人|ひと}がもつ{権利|けんり}を{奪|うば}ったりすることです。「{人権|じんけん}の{侵害|しんがい}」「プライバシーの{侵害|しんがい}」「{人|ひと}の{尊厳|そんげん}の{侵害|しんがい}」のように{使|つか}います。{侵害|しんがい}された{人|ひと}は、{補償|ほしょう}を{受|う}けられることもあります。'})
 fix('s.rättsskydd.1', explanation={
-    'sv': 'Rättsskydd betyder att lagen skyddar människor, till exempel genom att man kan överklaga ett beslut eller få hjälp av en domstol. Ordet används också om ett skydd som man köper för sitt hem: där betalar rättsskyddet en del av kostnaden om man hamnar i domstol mot någon och behöver juridisk hjälp.',
+    'sv': 'Rättsskydd betyder att lagen skyddar människor, till exempel genom att man kan överklaga ett beslut eller få hjälp av en domstol. Ordet används också om ett skydd som man köper för sitt hem: där betalar rättsskyddet en del av det som det kostar om man hamnar i domstol mot någon och behöver juridisk hjälp.',
     'ja': '「rättsskydd」は、{決定|けってい}に{不服|ふふく}を{申|もう}し{立|た}てたり、{裁判所|さいばんしょ}の{助|たす}けを{得|え}たりできるように、{法律|ほうりつ}が{人|ひと}を{守|まも}ることです。{家財保険|かざいほけん}にもこの{言葉|ことば}があり、{誰|だれ}かと{裁判|さいばん}になって{法律|ほうりつ}の{助|たす}けが{必要|ひつよう}なとき、{費用|ひよう}の{一部|いちぶ}を{払|はら}ってくれる{補償|ほしょう}を「rättsskydd」と{言|い}います。'})
-fix('s.rättsskydd.2', defSv='Ett skydd som man köper för sitt hem och som betalar en del av kostnaden för juridisk hjälp om man hamnar i domstol mot någon.',
+fix('s.rättsskydd.2', defSv='Ett skydd som man köper för sitt hem och som betalar en del av det som juridisk hjälp kostar om man hamnar i domstol mot någon.',
     defJa='{誰|だれ}かと{裁判|さいばん}になったとき、{法律|ほうりつ}の{専門家|せんもんか}の{費用|ひよう}の{一部|いちぶ}を{払|はら}ってくれる、{家財保険|かざいほけん}の{補償|ほしょう}。',
     examples=[{'sv': 'Vi fick hjälp av rättsskyddet när vi hamnade i domstol mot grannen.', 'ja': '{隣|となり}の{人|ひと}と{裁判|さいばん}になったとき、{保険|ほけん}の{法律費用補償|ほうりつひようほしょう}を{使|つか}いました。'}])
 fix('s.rättssubjekt.1', explanation={

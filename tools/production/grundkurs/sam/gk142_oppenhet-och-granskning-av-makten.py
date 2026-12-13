@@ -1,8 +1,8 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from gk import *
 fix('s.saklig.1', explanation={
-    'sv': 'Saklig betyder att man pratar om själva saken, alltså om fakta och om vad som har hänt, och inte låter känslor eller tankar om personen styra. Saklig kritik handlar om ett arbete eller om vad någon har gjort, inte om vem någon är. Man säger ofta att man ska kritisera sakligt eller hålla tonen saklig.',
-    'ja': 'saklig は、{気持|きも}ちやその{人|ひと}についての{考|かんが}えに{左右|さゆう}されず、{事実|じじつ}や{起|お}きたことなど、{物事|ものごと}そのものについて{話|はな}すことです。{客観的|きゃっかんてき}な{批判|ひはん}は、{仕事|しごと}やその{人|ひと}がしたことについてであり、その{人|ひと}がどんな{人|ひと}かについてではありません。「{客観的|きゃっかんてき}に{批判|ひはん}する」「{客観的|きゃっかんてき}な{口調|くちょう}を{保|たも}つ」とよく{言|い}います。'})
+    'sv': 'Saklig betyder att man pratar om själva saken, alltså om fakta och om vad som har hänt, och inte låter känslor eller tankar om personen styra. Saklig kritik handlar om ett arbete eller om vad någon har gjort, inte om vem någon är. Man säger ofta att man ska ge saklig kritik eller hålla tonen saklig.',
+    'ja': 'saklig は、{気持|きも}ちやその{人|ひと}についての{考|かんが}えに{左右|さゆう}されず、{事実|じじつ}や{起|お}きたことなど、{物事|ものごと}そのものについて{話|はな}すことです。{客観的|きゃっかんてき}な{批判|ひはん}は、{仕事|しごと}やその{人|ひと}がしたことについてであり、その{人|ひと}がどんな{人|ひと}かについてではありません。「{客観的|きゃっかんてき}な{批判|ひはん}をする」「{客観的|きゃっかんてき}な{口調|くちょう}を{保|たも}つ」とよく{言|い}います。'})
 fix('s.opartisk.1', explanation={
     'sv': 'Den som är opartisk tar inte parti för någon när två sidor inte tycker lika. En lärare som ska lösa ett bråk mellan två elever ska till exempel vara opartisk, och den som ska hjälpa två sidor att komma överens måste vara opartisk för att båda ska lita på hen. Om man är vän med den ena sidan kan det vara svårt att vara opartisk.',
     'ja': '「opartisk」な{人|ひと}は、{二|ふた}つの{側|がわ}の{意見|いけん}が{合|あ}わないとき、{誰|だれ}の{味方|みかた}もしません。たとえば{二人|ふたり}の{生徒|せいと}のけんかを{解決|かいけつ}する{先生|せんせい}は{公平|こうへい}でなければならず、{両方|りょうほう}の{合意|ごうい}を{助|たす}ける{人|ひと}も、{両方|りょうほう}から{信頼|しんらい}されるために{中立|ちゅうりつ}でなければなりません。{一方|いっぽう}と{友達|ともだち}だと、{中立|ちゅうりつ}でいるのは{難|むずか}しいことがあります。'})

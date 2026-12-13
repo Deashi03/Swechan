@@ -3,8 +3,11 @@ from gk import *
 fix('s.hantverkare.1', defSv='En person som arbetar med händerna, till exempel med att bygga eller laga hus.')
 fix('s.tjänsteföretag.1', examples=[{'sv': 'Ett företag som städar kontor är ett tjänsteföretag.', 'ja': 'オフィスを{掃除|そうじ}する{会社|かいしゃ}はサービス{業|ぎょう}の{会社|かいしゃ}です。'}])
 fix('s.intäkt.1', explanation={
-    'sv': 'Intäkter är alla pengar som kommer in till ett företag, till exempel från försäljning, men också från hyra eller pengar från staten. Motsatsen är kostnader. För en person säger man oftare inkomst, men i företag talar man om intäkter. Ordet används oftast i plural.',
-    'ja': '「intäkter」は、{会社|かいしゃ}に{入|はい}ってくるすべてのお{金|かね}です。{販売|はんばい}からだけでなく、{家賃|やちん}や{国|くに}から{入|はい}るお{金|かね}も{含|ふく}みます。{反対|はんたい}は「kostnader（{費用|ひよう}）」です。{個人|こじん}については「inkomst（{収入|しゅうにゅう}）」と{言|い}うことが{多|おお}いですが、{会社|かいしゃ}では「intäkter」と{言|い}います。たいてい{複数形|ふくすうけい}で{使|つか}います。'})
+    'sv': 'Intäkter är alla pengar som kommer in till ett företag, till exempel från försäljning, men också från hyra eller pengar från staten. Motsatsen är de pengar som företaget måste betala, till exempel för hyra och löner. För en person säger man oftare inkomst, men i företag talar man om intäkter. Ordet används oftast i plural.',
+    'ja': '「intäkter」は、{会社|かいしゃ}に{入|はい}ってくるすべてのお{金|かね}です。{販売|はんばい}からだけでなく、{家賃|やちん}や{国|くに}から{入|はい}るお{金|かね}も{含|ふく}みます。{反対|はんたい}は、{家賃|やちん}や{給料|きゅうりょう}など、{会社|かいしゃ}が{払|はら}わなければならないお{金|かね}です。{個人|こじん}については「inkomst（{収入|しゅうにゅう}）」と{言|い}うことが{多|おお}いですが、{会社|かいしゃ}では「intäkter」と{言|い}います。たいてい{複数形|ふくすうけい}で{使|つか}います。'})
+fix('s.intäkt.1', examples=[
+ {'sv': 'Restaurangens största intäkt kommer från lunchen.', 'ja': 'そのレストランの{最大|さいだい}の{収益|しゅうえき}はランチから{来|き}ています。'},
+ {'sv': 'Intäkterna räckte inte till allt som företaget måste betala.', 'ja': '{収益|しゅうえき}だけでは、{会社|かいしゃ}が{払|はら}わなければならないものすべてをまかなえませんでした。'}])
 fix('s.fast-kostnad.1', explanation={
     'sv': 'En fast kostnad är lika stor varje månad, hur mycket man än säljer, till exempel hyra och el. Därför måste man betala den även en månad när det går dåligt.',
     'ja': '{固定費|こていひ}は、どれだけ{売|う}れても{毎月|まいつき}{同|おな}じ{金額|きんがく}の{費用|ひよう}で、たとえば{家賃|やちん}や{電気代|でんきだい}です。そのため、{売|う}り{上|あ}げが{少|すく}ない{月|つき}でも{払|はら}わなければなりません。'})

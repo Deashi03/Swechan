@@ -5,7 +5,7 @@ fix('s.konkurs.1', explanation={
     'ja': '「konkurs」は、{会社|かいしゃ}や{個人|こじん}が{払|はら}うべきお{金|かね}を{払|はら}えず、これからも{払|はら}えない{状態|じょうたい}のことです。そのとき、{裁判所|さいばんしょ}が{破産|はさん}を{決定|けってい}することができます。{裁判所|さいばんしょ}が{選|えら}んだ{人|ひと}が{残|のこ}っているものを{売|う}り、お{金|かね}を{受|う}け{取|と}るべき{人|ひと}たちに{分|わ}けます。その{会社|かいしゃ}で{働|はたら}いていた{人|ひと}は、{国|くに}から{給料|きゅうりょう}を{受|う}け{取|と}ることができます。'})
 
 reading = ('Hur ska folk hitta Majas smycken?', [
- 'Maja gör smycken och säljer dem på nätet. Hennes smycken är fina, men få känner till dem. Förra året sålde hon så lite att hon var rädd att gå i konkurs. – Du måste satsa mer på marknadsföring, säger hennes vän Markus, som arbetar med reklam.',
+ 'Maja gör smycken och säljer dem på nätet. Hennes smycken är fina, men få känner till dem. Förra året sålde hon så lite att hon var rädd att gå i konkurs. – Du måste lägga mer tid och pengar på marknadsföring, säger hennes vän Markus, som arbetar med reklam.',
  'Först gör de en logotyp, så att varumärket blir lätt att känna igen. Sedan börjar Maja marknadsföra smyckena på sociala medier. Hon visar nya bilder varje dag och svarar på frågor.',
  'För att nå ut till äldre kunder annonserar hon också. Hon sätter in en annons i en lokal tidning. En lördag delar hon ut flygblad utanför en stor butik i stan.',
  'I november gör de en reklamkampanj. Under en vecka får alla nya kunder 20 procent rabatt. Erbjudandet syns överallt på nätet, och Maja säljer mer än någonsin.',

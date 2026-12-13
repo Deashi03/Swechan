@@ -16,6 +16,9 @@ fix('s.sedvänja.1', explanation={
     'sv': 'En sedvänja är ett sätt att göra något som har funnits under mycket lång tid. Ordet är lite gammaldags och formellt. I vardagen säger man oftare tradition. När det gäller lagar kan en sedvänja ibland vara lika viktig som en skriven regel.',
     'ja': '「sedvänja」は、とても{長|なが}い{間|あいだ}{続|つづ}いてきたやり{方|かた}です。{少|すこ}し{古風|こふう}でかたい{言葉|ことば}で、ふだんは「tradition（{伝統|でんとう}）」とよく{言|い}います。{法律|ほうりつ}の{世界|せかい}では、{慣習|かんしゅう}が{書|か}かれた{規則|きそく}と{同|おな}じくらい{重要|じゅうよう}になることがあります。'})
 
+fix('s.vägledande.1', examples=[
+ {'sv': 'De högsta domstolarnas beslut är vägledande för andra domstolar.', 'ja': '{最高|さいこう}の{裁判所|さいばんしょ}の{判断|はんだん}は、ほかの{裁判所|さいばんしょ}の{指針|ししん}になります。'},
+ {'sv': 'Utredningen fick en vägledande roll för hela arbetet.', 'ja': 'その{調査|ちょうさ}は、{仕事|しごと}{全体|ぜんたい}の{指針|ししん}となる{役割|やくわり}を{果|は}たしました。'}])
 reading = ('Var hittar domstolen svaret?', [
  'När en domstol ska fatta beslut, måste den veta vad som gäller. Det som domstolen letar i kallas rättskällor. De används i en viss ordning, och den viktigaste rättskällan är lagen.',
  'Men en lag kan vara otydlig. Då läser man lagens förarbeten, till exempel utredningar och propositioner. I förarbetena står det varför lagen behövs och vad den ska betyda.',
@@ -24,7 +27,7 @@ reading = ('Var hittar domstolen svaret?', [
  'Till sist finns det regler som inte står i någon lag. De gäller eftersom människor har följt dem under mycket lång tid. Sådana regler kallas sedvanerätt. Ett känt exempel är rätten att röra sig fritt i naturen, som bygger på en gammal sedvänja.'],
  [ch('q1', 'detail', 'Vilken är den viktigaste rättskällan?', ['Lagen', 'Doktrinen', 'Lagkommentaren', 'Sedvanerätten'],
      'De används i en viss ordning, och den viktigaste rättskällan är lagen.', 'もっとも{重要|じゅうよう}な{法源|ほうげん}は{法律|ほうりつ}です。'),
-  ch('q2', 'usage', 'Vad läser man när en lag är otydlig?', ['Lagens förarbeten', 'Tidningar', 'Partiprogram', 'Valsedlar'],
+  ch('q2', 'usage', 'Vad läser man när en lag är otydlig?', ['Lagens förarbeten', 'Tidningar', 'Partiprogram', 'Reklam'],
      'Då läser man lagens förarbeten, till exempel utredningar och propositioner.', '{法律|ほうりつ}がはっきりしないときは、{調査報告|ちょうさほうこく}や{政府案|せいふあん}などの{立法資料|りっぽうしりょう}を{読|よ}みます。'),
   tf('q3', 'inference', 'Andra domstolar måste enligt lag följa ett prejudikat.', False,
      'Andra domstolar måste inte följa det enligt lag, men det är vägledande, och de följer det nästan alltid.', 'ほかの{裁判所|さいばんしょ}に{法的|ほうてき}な{義務|ぎむ}はありませんが、{先例|せんれい}は{指針|ししん}となり、ほとんどいつも{従|したが}われます。'),

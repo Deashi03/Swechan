@@ -2,6 +2,11 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from gk import *
 # Orden hade inga okända ordformer längs vägen; bara texten skrivs om.
 
+fix('s.förhandla.1', examples=[
+ {'sv': 'De som arbetar på fabriken förhandlar om högre löner.', 'ja': '{工場|こうじょう}で{働|はたら}く{人|ひと}たちは{賃上|ちんあ}げについて{交渉|こうしょう}しています。'}])
+fix('s.stödparti.1', explanation={
+ 'sv': 'Ett stödparti har inga ministrar, men det röstar för regeringens viktigaste förslag, till exempel statsbudgeten. Som tack för det får stödpartiet ofta igenom några av sina egna frågor. Stödpartier är vanliga när det finns en minoritetsregering.',
+ 'ja': '「stödparti」には{大臣|だいじん}がいませんが、{予算|よさん}など{政府|せいふ}の{重要|じゅうよう}な{案|あん}に{賛成|さんせい}{票|ひょう}を{入|い}れます。その{代|か}わりに、{自分|じぶん}たちの{政策|せいさく}の{一部|いちぶ}を{実現|じつげん}させてもらうことがよくあります。{少数与党政権|しょうすうよとうせいけん}のときによく{見|み}られます。'})
 reading = ('Vem ska styra landet?', [
  'Det har varit val i september, och resultatet är jämnt. Inget av de två blocken har fått mer än hälften av platserna i riksdagen. Ett litet parti i mitten kan nu bestämma vilket block som får makten. Därför börjar en svår regeringsbildning.',
  'Den gamla regeringen har avgått, men den fortsätter att styra tills en ny regering är klar. Talmannen gör en talmansrunda och träffar alla partiledare, en i taget, för att ta reda på vem som kan bilda regering.',
