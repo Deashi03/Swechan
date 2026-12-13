@@ -3,16 +3,18 @@
  "contentVersion": 8,
  "updatedAt": "2026-12-13",
  "titleSv": "Hyresavtal och hyresvärd",
- "titleJa": "{賃貸借契約|ちんたいしゃくけいやく}と{大家|おおや}",
- "descriptionSv": "Du lär dig vad som står i ett hyresavtal och vad hyresgästen och hyresvärden måste tänka på när man hyr en bostad.",
- "descriptionJa": "{賃貸借契約|ちんたいしゃくけいやく}に{何|なに}が{書|か}かれているか、そして{住宅|じゅうたく}を{借|か}りるときに{借|か}り{主|ぬし}と{大家|おおや}が{気|き}をつけるべきことを{学|まな}びます。",
+ "titleJa": "{賃貸契約|ちんたいけいやく}と{大家|おおや}",
+ "descriptionSv": "Lär dig prata om att hyra en bostad, förstå vad som står i ett hyresavtal och berätta om att få ett eget kontrakt.",
+ "descriptionJa": "{住|す}まいを{借|か}りることについて{話|はな}し、{賃貸借契約|ちんたいしゃくけいやく}に{書|か}いてあることを{理解|りかい}し、{自分|じぶん}の{契約|けいやく}を{得|え}たことを{話|はな}せるようになります。",
  "categoryId": "R01-A01-T06",
  "tags": [
-  "hemmet",
-  "ekonomi"
+  "bostad",
+  "hyra"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.sma-reparationer-hemma"
+ ],
  "related": [],
  "recommendedOrder": 200.072,
  "words": [
@@ -58,87 +60,80 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett nytt kontrakt",
+  "titleSv": "Lena får ett eget kontrakt",
   "paragraphs": [
-   "Eriks syster ska hyra en ny lägenhet. Hon har stått i bostadskö i sju år och har äntligen fått ett förstahandskontrakt. Förut hyrde hon i andra hand.",
-   "Hyresvärden är ett stort företag. Systern läser hyresavtalet noga. Hyran är nio tusen kronor i månaden. Ett villkor är att man inte får röka i lägenheten.",
-   "Hon behöver inte betala någon deposition. ”Det är vanligt när man hyr i andra hand, men inte här”, säger Erik.",
-   "I hyresavtalet står det att uppsägningstiden är tre månader. ”Om du vill flytta måste du säga upp lägenheten i tid”, säger Erik.",
-   "Systern skriver under kontraktet. Hon får också ett brev om att det blir en liten hyreshöjning i januari, som för alla hyresgäster i huset.",
-   "Hennes förra kontrakt i andra hand kunde hon inte förlänga. ”Nu kan jag bo kvar så länge jag vill”, säger hon glatt."
+   "Lena har hyrt en lägenhet i andra hand i två år. Nu har ägaren sålt lägenheten, och köparen vill bo där själv. Lena måste flytta.",
+   "Hon har stått i kö länge och får till sist ett förstahandskontrakt. Hyresvärden är ett stort företag som har många hus i stan.",
+   "Lena läser hyresavtalet noga. Hyran är nio tusen kronor i månaden. Hon behöver inte betala någon deposition. – Det är vanligt när man hyr i andra hand, men inte här, säger hennes vän Johan.",
+   "Ett villkor i kontraktet är att man inte får röka i lägenheten. Det är inget problem för Lena. Hon skriver under och får nycklarna samma dag.",
+   "I huset bor många andra hyresgäster. En granne hälsar på henne i trappan. – Välkommen! Här är det lugnt, säger hon. Nu kan jag bo kvar så länge jag vill, tänker Lena glatt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge har systern stått i bostadskö?",
+    "promptSv": "Varför måste Lena flytta?",
     "options": [
-     "I sju månader",
-     "I ett år",
-     "I tre år",
-     "I sju år"
+     "Köparen vill bo i lägenheten själv.",
+     "Hyran är för hög.",
+     "Hon har fått ett nytt jobb.",
+     "Grannarna är inte trevliga."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon har stått i bostadskö i sju år.",
-    "explanationJa": "7{年間|ねんかん}{順番|じゅんばん}を{待|ま}っていました。"
+    "correctIndex": 0,
+    "explanationSv": "Nu har ägaren sålt lägenheten, och köparen vill bo där själv.",
+    "explanationJa": "{持|も}ち{主|ぬし}が{部屋|へや}を{売|う}り、{買|か}い{手|て}が{自分|じぶん}で{住|す}みたいからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket villkor finns i hyresavtalet?",
+    "focus": "usage",
+    "promptSv": "Lena får ett förstahandskontrakt. Vad betyder det?",
     "options": [
-     "Man måste ha en hund.",
-     "Man får inte ha gäster.",
-     "Man får inte röka i lägenheten.",
-     "Man måste betala deposition."
+     "Hon hyr direkt av hyresvärden.",
+     "Hon hyr av en annan hyresgäst.",
+     "Hon köper lägenheten.",
+     "Hon får bara bo där en månad."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Ett villkor är att man inte får röka i lägenheten.",
-    "explanationJa": "アパートでたばこを{吸|す}ってはいけません。"
+    "correctIndex": 0,
+    "explanationSv": "Hon har stått i kö länge och får till sist ett förstahandskontrakt.",
+    "explanationJa": "{大家|おおや}と{直接|ちょくせつ}{賃貸契約|ちんたいけいやく}を{結|むす}ぶということです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Uppsägningstiden är tre månader.",
-    "correct": true,
-    "explanationSv": "I hyresavtalet står det att uppsägningstiden är tre månader.",
-    "explanationJa": "{解約予告期間|かいやくよこくきかん}は3か{月|げつ}です。"
+    "statementSv": "Lena måste betala en deposition.",
+    "correct": false,
+    "explanationSv": "Hon behöver inte betala någon deposition.",
+    "explanationJa": "レーナは{敷金|しききん}を{払|はら}う{必要|ひつよう}がありません。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad händer i januari?",
+    "promptSv": "Vad får man inte göra i lägenheten?",
     "options": [
-     "Systern flyttar.",
-     "Det blir en liten hyreshöjning.",
-     "Kontraktet slutar.",
-     "Hyran blir lägre."
+     "Ha en hund",
+     "Spela musik",
+     "Ha fest",
+     "Röka"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det blir en liten hyreshöjning i januari.",
-    "explanationJa": "1{月|がつ}に{家賃|やちん}が{少|すこ}し{上|あ}がります。"
+    "correctIndex": 3,
+    "explanationSv": "Ett villkor i kontraktet är att man inte får röka i lägenheten.",
+    "explanationJa": "{契約|けいやく}の{条件|じょうけん}で、{部屋|へや}の{中|なか}でたばこを{吸|す}ってはいけません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Systern är glad över det nya kontraktet.",
+    "statementSv": "Lena känner sig tryggare nu än när hon hyrde i andra hand.",
     "correct": true,
-    "explanationSv": "Hon säger glatt att hon kan bo kvar så länge hon vill.",
-    "explanationJa": "ずっと{住|す}めるので{喜|よろこ}んでいます。"
+    "explanationSv": "Nu kan jag bo kvar så länge jag vill, tänker Lena glatt.",
+    "explanationJa": "{直接|ちょくせつ}の{契約|けいやく}なので、{好|す}きなだけ{住|す}み{続|つづ}けられると{喜|よろこ}んでいます。"
    }
   ],
   "factSources": [
-   {
-    "text": "En hyresgäst har normalt tre månaders uppsägningstid för en bostadslägenhet som hyrs tills vidare.",
-    "source": "Jordabalken 12 kap. 4 § (hyreslagen)",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
-   },
    {
     "text": "Deposition förekommer främst vid andrahandsuthyrning; vid förstahandskontrakt är det ovanligt.",
     "source": "Hyresgästföreningen, hyresgastforeningen.se",
@@ -148,12 +143,12 @@
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att hyra bostad: hyresavtal, hyresvärd, deposition och uppsägningstid, och hur det fungerar i Japan.",
+  "scenarioSv": "Ni pratar om att hyra en bostad: kontrakt, hyra och hyresvärdar i Sverige och i Japan.",
   "discussionPoints": [
-   "Hyr du din bostad? Hur hittade du den?",
-   "Vad ska man tänka på när man skriver under ett hyresavtal?",
-   "Hur fungerar deposition och nyckelpengar i Japan?",
-   "Har du haft problem med en hyresvärd?"
+   "Hyr du eller äger du din bostad?",
+   "Vad är viktigt att läsa i ett hyresavtal?",
+   "Måste man betala deposition eller nyckelpengar när man hyr i Japan?",
+   "Hur hittar man en lägenhet där du bor?"
   ]
  },
  "standard": 2
