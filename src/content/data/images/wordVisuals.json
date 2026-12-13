@@ -15166,7 +15166,10 @@
     "result": "pass",
     "round": "0.19.0",
     "hash": "5fe0402b"
-   }
+   },
+   "confusableWith": [
+    "s.vidrig.1"
+   ]
   },
   {
    "senseId": "s.utsökt.1",
@@ -214353,7 +214356,13 @@
    "motif": "kma.kul",
    "group": "kul",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "2b4d6691",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.skön.1",
@@ -214361,7 +214370,13 @@
    "motif": "kma.skön",
    "group": "skön",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "677ef256",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.härlig.1",
@@ -214369,7 +214384,18 @@
    "motif": "kma.härlig",
    "group": "härlig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.underbar.1",
+    "s.toppen.1",
+    "s.kanon-adj.1"
+   ],
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "ab240bf4",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.underbar.1",
@@ -214377,7 +214403,12 @@
    "motif": "kma.underbar",
    "group": "underbar",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.härlig.1",
+    "s.toppen.1",
+    "s.kanon-adj.1"
+   ]
   },
   {
    "senseId": "s.toppen.1",
@@ -214385,7 +214416,18 @@
    "motif": "kma.toppen",
    "group": "toppen",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.härlig.1",
+    "s.underbar.1",
+    "s.kanon-adj.1"
+   ],
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "f0094c4a",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.kanon-adj.1",
@@ -214393,7 +214435,12 @@
    "motif": "kma.kanon-adj",
    "group": "kanon",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.härlig.1",
+    "s.underbar.1",
+    "s.toppen.1"
+   ]
   },
   {
    "senseId": "s.hänga.3",
@@ -214425,7 +214472,13 @@
    "motif": "kma.jobbig",
    "group": "jobbig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "03464ed9",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.tråkig.1",
@@ -214433,7 +214486,13 @@
    "motif": "kma.tråkig",
    "group": "tråkig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "2afaf6a2",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.trist.1",
@@ -214449,7 +214508,13 @@
    "motif": "kma.sorglig",
    "group": "sorglig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "d8b4d21e",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.stackare.1",
@@ -214457,7 +214522,10 @@
    "motif": "kma.stackare",
    "group": "stackare",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.stackars.1"
+   ]
   },
   {
    "senseId": "s.stackars.1",
@@ -214465,7 +214533,10 @@
    "motif": "kma.stackars",
    "group": "stackars",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.stackare.1"
+   ]
   },
   {
    "senseId": "s.puss.1",
@@ -214519,7 +214590,11 @@
    "motif": "kma.najs",
    "group": "najs",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.gött.1",
+    "s.schysst.1"
+   ]
   },
   {
    "senseId": "s.gött.1",
@@ -214527,7 +214602,11 @@
    "motif": "kma.gött",
    "group": "gött",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.najs.1",
+    "s.schysst.1"
+   ]
   },
   {
    "senseId": "s.schysst.1",
@@ -214535,7 +214614,17 @@
    "motif": "kma.schysst",
    "group": "schysst",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.najs.1",
+    "s.gött.1"
+   ],
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "cd41ad91",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.gullig.1",
@@ -214543,7 +214632,13 @@
    "motif": "kma.gullig",
    "group": "gullig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "0c3660a3",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.ljuvlig.1",
@@ -214559,7 +214654,13 @@
    "motif": "kma.sur.3",
    "group": "sur",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "b1e96127",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.irriterande.1",
@@ -214575,7 +214676,13 @@
    "motif": "kma.störig",
    "group": "störig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "5445d136",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.deppa.1",
@@ -214647,7 +214754,16 @@
    "motif": "kma.vidrig",
    "group": "vidrig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.äcklig.1"
+   ],
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "c35ee062",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.överskattad.1",
@@ -214655,7 +214771,13 @@
    "motif": "kma.överskattad",
    "group": "överskattad",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "d80e6a06",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.kass.1",
@@ -214908,7 +215030,13 @@
    "confusableWith": [
     "s.skitkul.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "6b79d5c1",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.skitkul.1",
@@ -214927,7 +215055,13 @@
    "motif": "kmb.skitsnygg",
    "group": "kmb-snygg",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "18fbd52a",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.asgarva.1",
@@ -214943,7 +215077,13 @@
    "motif": "kmb.svinkall",
    "group": "kmb-kall",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "4d442396",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.grym.2",
@@ -214952,7 +215092,8 @@
    "group": "kmb-bra",
    "quiz": false,
    "confusableWith": [
-    "s.häftig.1"
+    "s.häftig.1",
+    "s.ball.1"
    ],
    "symbol": true
   },
@@ -214963,9 +215104,16 @@
    "group": "kmb-bra",
    "quiz": false,
    "confusableWith": [
-    "s.grym.2"
+    "s.grym.2",
+    "s.ball.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "b3916802",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.galen.1",
@@ -214976,7 +215124,13 @@
    "confusableWith": [
     "s.vansinnig.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "f1c74cff",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.vansinnig.1",
@@ -214987,7 +215141,13 @@
    "confusableWith": [
     "s.galen.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "f2e9b1dd",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.ball.1",
@@ -214996,9 +215156,17 @@
    "group": "kmb-ball",
    "quiz": false,
    "confusableWith": [
-    "s.cool.1"
+    "s.cool.1",
+    "s.grym.2",
+    "s.häftig.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "48c9d3e5",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.magisk.2",
@@ -215006,7 +215174,13 @@
    "motif": "kmb.magisk.2",
    "group": "kmb-magisk",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "f90829ec",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.otrolig.1",
@@ -215014,7 +215188,13 @@
    "motif": "kmb.otrolig",
    "group": "kmb-otrolig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "beae66ba",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.messa.1",
@@ -215092,7 +215272,13 @@
    "confusableWith": [
     "s.peppad.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "c5694304",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.skoja.1",
@@ -215130,7 +215316,13 @@
    "confusableWith": [
     "s.töntig.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "c57f9534",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.larvig.1",
@@ -215141,7 +215333,13 @@
    "confusableWith": [
     "s.fånig.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "65254db1",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.fånig.1",
@@ -215152,7 +215350,13 @@
    "confusableWith": [
     "s.larvig.1"
    ],
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "ab787c58",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.dryg.1",
@@ -215160,7 +215364,13 @@
    "motif": "kmb.dryg",
    "group": "kmb-dryg",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "caf4ba14",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.urtråkig.1",
@@ -215176,7 +215386,13 @@
    "motif": "kmb.jättegod",
    "group": "kmb-god",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "87ef57c1",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.stenrik.1",
@@ -215184,7 +215400,13 @@
    "motif": "kmb.stenrik",
    "group": "kmb-rik",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "e0682fe2",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.svindyr.1",
@@ -215192,7 +215414,13 @@
    "motif": "kmb.svindyr",
    "group": "kmb-dyr",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "f6580b10",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.skitsvår.1",
@@ -215200,7 +215428,13 @@
    "motif": "kmb.skitsvår",
    "group": "kmb-svar",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "94c35cdc",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.superviktig.1",
@@ -215208,7 +215442,13 @@
    "motif": "kmb.superviktig",
    "group": "kmb-viktig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "70fe0474",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.episk.2",
@@ -215216,7 +215456,10 @@
    "motif": "kmb.episk.2",
    "group": "kmb-episk",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.mäktig.2"
+   ]
   },
   {
    "senseId": "s.legendarisk.1",
@@ -215224,7 +215467,13 @@
    "motif": "kmb.legendarisk",
    "group": "kmb-legend",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "32d11d3e",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.brutal.2",
@@ -215240,7 +215489,13 @@
    "motif": "kmb.klockren",
    "group": "kmb-klockren",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "cf97d89f",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.suverän.1",
@@ -215248,7 +215503,10 @@
    "motif": "kmb.suverän",
    "group": "kmb-suveran",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.oslagbar.1"
+   ]
   },
   {
    "senseId": "s.mäktig.2",
@@ -215256,7 +215514,16 @@
    "motif": "kmb.mäktig.2",
    "group": "kmb-maktig",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.episk.2"
+   ],
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "3c4321a7",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.imponerande.1",
@@ -215264,7 +215531,13 @@
    "motif": "kmb.imponerande",
    "group": "kmb-imponerande",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "9916e57a",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.makalös.1",
@@ -215272,7 +215545,13 @@
    "motif": "kmb.makalös",
    "group": "kmb-makalos",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "e98ba661",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.oslagbar.1",
@@ -215280,7 +215559,16 @@
    "motif": "kmb.oslagbar",
    "group": "kmb-oslagbar",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.suverän.1"
+   ],
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "4b25b8d2",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.gud.2",
@@ -215304,7 +215592,17 @@
    "motif": "kmb.jäkla",
    "group": "kmb-svordom",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.fan.2",
+    "s.jävla.1"
+   ],
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "6d116d95",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.fan.2",
@@ -215312,7 +215610,17 @@
    "motif": "kmb.fan.2",
    "group": "kmb-svordom",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.jäkla.1",
+    "s.jävla.1"
+   ],
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "23cdbfea",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.jävla.1",
@@ -215320,7 +215628,11 @@
    "motif": "kmb.jävla",
    "group": "kmb-svordom",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.fan.2",
+    "s.jäkla.1"
+   ]
   },
   {
    "senseId": "s.nollning.1",
@@ -215601,7 +215913,13 @@
    "motif": "kmc.möblerad",
    "group": "kmc-möblerad",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "7e1b714e",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.hyra-ut.1",
@@ -215762,14 +216080,23 @@
    "motif": "kmc.packad",
    "group": "kmc-packad",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "6e2cc433",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.baksmälla.1",
    "kind": "illustration",
    "motif": "kmc.baksmälla",
    "group": "kmc-baksmälla",
-   "quiz": true
+   "quiz": true,
+   "confusableWith": [
+    "s.bakis.1"
+   ]
   },
   {
    "senseId": "s.bakis.1",
@@ -215777,7 +216104,16 @@
    "motif": "kmc.bakis",
    "group": "kmc-bakis",
    "quiz": false,
-   "symbol": true
+   "symbol": true,
+   "confusableWith": [
+    "s.baksmälla.1"
+   ],
+   "blindTest": {
+    "result": "synonym",
+    "round": "1.9",
+    "hash": "ecef79d8",
+    "method": "match"
+   }
   },
   {
    "senseId": "s.ångest.2",
@@ -215824,7 +216160,13 @@
    "group": "vana",
    "quiz": false,
    "animated": true,
-   "symbol": true
+   "symbol": true,
+   "blindTest": {
+    "result": "pass",
+    "round": "1.9",
+    "hash": "3b3ad024",
+    "method": "match"
+   }
   }
  ]
 }
