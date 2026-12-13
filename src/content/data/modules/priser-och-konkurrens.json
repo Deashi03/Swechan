@@ -1,18 +1,20 @@
 {
  "id": "m.priser-och-konkurrens",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-13",
  "titleSv": "Priser och konkurrens",
  "titleJa": "{価格|かかく}と{競争|きょうそう}",
- "descriptionSv": "Lär dig hur konkurrens påverkar priser och kvalitet, vad som händer när ett företag blir för stort och hur staten ser till att konkurrensen är rättvis.",
- "descriptionJa": "{競争|きょうそう}が{値段|ねだん}や{品質|ひんしつ}にどう{影響|えいきょう}するか、{会社|かいしゃ}が{大|おお}きくなりすぎると{何|なに}が{起|お}こるか、そして{国|くに}がどのように{公正|こうせい}な{競争|きょうそう}を{守|まも}っているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur konkurrens mellan företag påverkar priser och valfrihet, och vad som händer när staten bestämmer i stället.",
+ "descriptionJa": "{企業|きぎょう}どうしの{競争|きょうそう}が{値段|ねだん}や{選択|せんたく}の{自由|じゆう}にどう{影響|えいきょう}するか、そして{国|くに}が{代|か}わりに{決|き}めるとどうなるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
-  "marknadsekonomi"
+  "marknad"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.utbud-och-efterfragan"
+ ],
  "related": [],
  "recommendedOrder": 1500.5026,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Två kaféer på samma gata",
+  "titleSv": "När företag vill ha samma kunder",
   "paragraphs": [
-   "På Storgatan i en liten stad fanns det länge bara ett kafé. Det hade nästan monopol på kaffe i centrum, och priset var högt. En dag öppnade ett nytt kafé på andra sidan gatan. Nu hade det gamla kaféet fått en konkurrent.",
-   "De två kaféerna började konkurrera om kunderna. Det nya kaféet hade lågpris på kaffe hela dagen. Det gamla kaféet svarade med att sänka sina priser. Det blev ett litet priskrig, och konkurrensen pressade priserna. Kunderna gjorde en prisjämförelse och såg en stor prisskillnad mot förra året.",
-   "Men lågt pris är inte allt. Det gamla kaféet satsade på kvalitet och bakade sina bullar själv. Det nya kaféet hade snabb service. Konkurrensen gav kunderna valfrihet, och båda kaféerna måste tänka noga på sin prissättning för att vara konkurrenskraftiga.",
-   "Ibland vill företag hellre slippa konkurrensen. Om de i hemlighet bestämmer priserna tillsammans kallas det en kartell. Det är förbjudet, och Konkurrensverket kan kräva att företagen betalar böter. Myndigheten kontrollerar också att ett företag som dominerar en marknad inte använder sin makt på fel sätt.",
-   "I Sverige har det också gjorts flera avregleringar. Förr hade staten till exempel monopol på apotek. I dag kan många olika företag driva apotek, men staten har fortfarande monopol på att sälja alkohol i butik."
+   "När flera företag säljer samma sorts varor blir det konkurrens. Varje företag vill ha kunderna, och därför försöker det vara bättre eller billigare än sina konkurrenter. Tänk dig en liten stad med en enda matbutik. Butiken kan ta höga priser, eftersom kunderna inte har något annat ställe att handla på.",
+   "Om en ny butik öppnar bredvid börjar de två butikerna konkurrera. Den nya butiken kanske säljer mat till lågpris för att få kunder. Då måste den gamla butiken sänka sina priser eller erbjuda något annat, till exempel bättre kvalitet. Ett företag som klarar sig bra mot andra kallas konkurrenskraftigt.",
+   "För konsumenterna är konkurrens oftast bra. Den ger lägre priser och valfrihet, alltså möjlighet att själv välja var man handlar. Många gör en prisjämförelse på nätet innan de köper något dyrt. Ibland är prisskillnaden mellan två butiker flera hundra kronor för samma vara.",
+   "I en planekonomi fungerar det på ett annat sätt. Där bestämmer staten vad som ska tillverkas och vad det ska kosta, och företagen konkurrerar inte med varandra. Ett vanligt problem är att det blir brist på varor som många vill ha. Så var det till exempel i Sovjetunionen, där människor ofta fick stå i långa köer.",
+   "Brist kan också uppstå i en marknadsekonomi, om många blir rädda att en vara ska ta slut. Då börjar de hamstra, alltså köpa mycket mer än de behöver. Hyllorna blir tomma, fast det egentligen hade räckt till alla."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hände när det nya kaféet öppnade?",
+    "promptSv": "Varför kan en ensam butik i en liten stad ta höga priser?",
     "options": [
-     "Det gamla kaféet fick en konkurrent",
-     "Det gamla kaféet stängde",
-     "Priset på kaffe steg",
-     "Kaféerna bildade en kartell"
+     "Kunderna har inget annat ställe att handla på",
+     "Staten bestämmer priserna",
+     "Butiken säljer till lågpris",
+     "Kunderna hamstrar mat"
     ],
     "correctIndex": 0,
-    "explanationSv": "Nu hade det gamla kaféet fått en konkurrent.",
-    "explanationJa": "{古|ふる}いカフェに{競争相手|きょうそうあいて}ができました。"
+    "explanationSv": "Butiken kan ta höga priser, eftersom kunderna inte har något annat ställe att handla på.",
+    "explanationJa": "{客|きゃく}にはほかに{買|か}い{物|もの}をする{場所|ばしょ}がないので、{店|みせ}は{高|たか}い{値段|ねだん}をつけられます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sjönk priset på kaffe?",
-    "options": [
-     "Staten bestämde ett nytt pris",
-     "Kaffet blev sämre",
-     "Det blev brist på kaffe",
-     "Konkurrensen pressade priserna"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det blev ett litet priskrig, och konkurrensen pressade priserna.",
-    "explanationJa": "{競争|きょうそう}によって{値段|ねだん}が{押|お}し{下|さ}げられたからです。"
+    "focus": "detail",
+    "statementSv": "I en planekonomi konkurrerar företagen hårt med varandra.",
+    "correct": false,
+    "explanationSv": "Där bestämmer staten vad som ska tillverkas och vad det ska kosta, och företagen konkurrerar inte med varandra.",
+    "explanationJa": "{計画経済|けいかくけいざい}では{国|くに}が{生産|せいさん}と{値段|ねだん}を{決|き}めるので、{企業|きぎょう}どうしは{競争|きょうそう}しません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är en kartell?",
+    "promptSv": "Vilket ord passar? Innan jag köper en ny dator gör jag en …",
     "options": [
-     "Ett företag som har lågpris",
-     "En myndighet som kontrollerar priser",
-     "Ett kafé med god kvalitet",
-     "Företag som i hemlighet bestämmer priser tillsammans"
+     "prisjämförelse",
+     "planekonomi",
+     "konkurrent",
+     "valfrihet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Om de i hemlighet bestämmer priserna tillsammans kallas det en kartell.",
-    "explanationJa": "こっそり{一緒|いっしょ}に{値段|ねだん}を{決|き}める{会社|かいしゃ}のことです。"
+    "correctIndex": 0,
+    "explanationSv": "Många gör en prisjämförelse på nätet innan de köper något dyrt.",
+    "explanationJa": "{高|たか}いものを{買|か}う{前|まえ}には、「prisjämförelse（{価格比較|かかくひかく}）」をします。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Staten har fortfarande monopol på apotek i Sverige.",
-    "correct": false,
-    "explanationSv": "I dag kan många olika företag driva apotek …",
-    "explanationJa": "{今|いま}はいろいろな{会社|かいしゃ}が{薬局|やっきょく}を{経営|けいえい}できます。"
+    "focus": "inference",
+    "statementSv": "När människor hamstrar kan butiken bli tom, fast det finns nog för alla.",
+    "correct": true,
+    "explanationSv": "Hyllorna blir tomma, fast det egentligen hade räckt till alla.",
+    "explanationJa": "{本当|ほんとう}は{全員|ぜんいん}に{足|た}りる{量|りょう}があったのに、{買|か}いだめで{棚|たな}が{空|から}になります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Konkurrensen mellan kaféerna var bra för kunderna.",
-    "correct": true,
-    "explanationSv": "Konkurrensen gav kunderna valfrihet …",
-    "explanationJa": "{競争|きょうそう}のおかげで、{客|きゃく}は{選|えら}べるようになりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Konkurrenslagen förbjuder företag att samarbeta om priser och att missbruka en dominerande ställning på marknaden. Konkurrensverket ser till att lagen följs.",
-    "source": "Konkurrenslagen (2008:579) 2 kap. 1 och 7 §§; Konkurrensverket (konkurrensverket.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Systembolaget har ensamrätt att sälja spritdrycker, vin och starköl till konsumenter i butik i Sverige.",
-    "source": "Alkohollagen (2010:1622) 5 kap.; Systembolaget (systembolaget.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Statens monopol på apotek avskaffades 2009. Sedan dess får även privata företag driva apotek, och antalet apotek har ökat.",
-    "source": "Lagen (2009:366) om handel med läkemedel; Läkemedelsverket och Tandvårds- och läkemedelsförmånsverket",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Vad kan den gamla butiken göra när en konkurrent öppnar?",
+    "options": [
+     "Höja priserna",
+     "Be staten bestämma priset",
+     "Hamstra varor",
+     "Sänka priserna eller ge bättre kvalitet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då måste den gamla butiken sänka sina priser eller erbjuda något annat, till exempel bättre kvalitet.",
+    "explanationJa": "{古|ふる}い{店|みせ}は{値段|ねだん}を{下|さ}げるか、よりよい{品質|ひんしつ}など{別|べつ}のものを{提供|ていきょう}しなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om priser, konkurrens och om hur ni väljer var ni handlar.",
+  "scenarioSv": "Ni pratar om hur ni handlar och jämför priser.",
   "discussionPoints": [
-   "Brukar du göra en prisjämförelse innan du köper något dyrt?",
-   "Vad är viktigast för dig: lågt pris eller hög kvalitet?",
-   "Vilka för- och nackdelar har det att staten har monopol på något?",
-   "Var i samhället tycker du att det behövs mer konkurrens?"
+   "Brukar du göra en prisjämförelse innan du köper något? Hur gör du?",
+   "Finns det en vara där konkurrensen är hård i Japan? Vilken?",
+   "Är lågpris alltid bra för konsumenterna? Varför eller varför inte?",
+   "Har du sett människor hamstra något? Vad hände då?"
   ]
  },
  "standard": 2

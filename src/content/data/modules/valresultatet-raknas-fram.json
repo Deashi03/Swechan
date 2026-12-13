@@ -1,0 +1,147 @@
+{
+ "id": "m.valresultatet-raknas-fram",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Valresultatet räknas fram",
+ "titleJa": "{選挙結果|せんきょけっか}が{出|で}るまで",
+ "descriptionSv": "Lär dig följa ett valresultat från de första siffrorna till det slutliga resultatet och förstå vilka röster som räknas.",
+ "descriptionJa": "{最初|さいしょ}の{数字|すうじ}から{最終結果|さいしゅうけっか}まで{選挙結果|せんきょけっか}の{流|なが}れを{追|お}い、どの{票|ひょう}が{数|かぞ}えられるかを{理解|りかい}できるようになります。",
+ "categoryId": "R03-A01-T03",
+ "tags": [
+  "samhälle",
+  "val"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.rostrakning"
+ ],
+ "related": [],
+ "recommendedOrder": 1300.5008,
+ "words": [
+  {
+   "senseId": "s.slutlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.preliminär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sammanräkning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.valnämnd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ogiltig.2",
+   "active": true
+  },
+  {
+   "senseId": "s.blankröst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jämn.2",
+   "active": true
+  },
+  {
+   "senseId": "s.omräkning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.valdeltagande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vallokalundersökning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Från valnatt till slutligt resultat",
+  "paragraphs": [
+   "När vallokalerna stänger klockan åtta på valdagen visar tv direkt en vallokalundersökning. Där har man frågat människor som har röstat hur de röstade. Undersökningen ger en tidig bild av valet, men den är inte det riktiga resultatet.",
+   "Sedan börjar man räkna rösterna i varje vallokal. Under natten kommer det preliminära resultatet. Det gäller just nu men kan ändras senare, eftersom alla röster inte är räknade. Valnämnden har ansvar för valet i kommunen. Valnämnden räknar de röster som kommer in sent, på onsdagen efter valet.",
+   "Inte alla röster ger platser åt ett parti. En blankröst är en röst utan namn på något parti. Den räknas och syns i statistiken, men den påverkar inte hur platserna fördelas. En röst kan också vara ogiltig, till exempel om det ligger valsedlar för två olika partier i kuvertet. En ogiltig röst går inte till något parti.",
+   "Några dagar efter valet gör en myndighet i varje län den slutliga sammanräkningen. Då räknar man ihop alla röster i länet och kontrollerar dem en gång till. Det slutliga resultatet ändras inte mer. Om valet är mycket jämnt, så att det bara skiljer några få röster, kan det bli en omräkning.",
+   "Efter valet talar man också om valdeltagandet, alltså hur många av dem som får rösta som verkligen har röstat. I Sverige brukar valdeltagandet vara högt, ofta över 80 procent. I många andra länder är det lägre."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad visar tv direkt när vallokalerna stänger?",
+    "options": [
+     "En vallokalundersökning",
+     "Det slutliga resultatet",
+     "Valdeltagandet i varje län",
+     "En omräkning av rösterna"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När vallokalerna stänger klockan åtta på valdagen visar tv direkt en vallokalundersökning.",
+    "explanationJa": "{投票所|とうひょうじょ}が{閉|し}まると、テレビはすぐに{出口調査|でぐちちょうさ}の{結果|けっか}を{伝|つた}えます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Valnämnden räknar de röster som kommer in sent.",
+    "correct": true,
+    "explanationSv": "Valnämnden räknar de röster som kommer in sent, på onsdagen efter valet.",
+    "explanationJa": "{遅|おく}れて{届|とど}いた{票|ひょう}は、{選挙|せんきょ}の{後|あと}の{水曜日|すいようび}に{選挙管理委員会|せんきょかんりいいんかい}が{数|かぞ}えます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Resultatet på valnatten är …, eftersom alla röster inte är räknade.",
+    "options": [
+     "slutligt",
+     "ogiltigt",
+     "jämnt",
+     "preliminärt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det gäller just nu men kan ändras senare, eftersom alla röster inte är räknade.",
+    "explanationJa": "すべての{票|ひょう}がまだ{数|かぞ}えられていないので、{開票|かいひょう}の{夜|よる}の{結果|けっか}は{暫定的|ざんていてき}（preliminärt）です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "En blankröst kan hjälpa ett parti att få fler platser.",
+    "correct": false,
+    "explanationSv": "Den räknas och syns i statistiken, men den påverkar inte hur platserna fördelas.",
+    "explanationJa": "{白票|はくひょう}は{数|かぞ}えられますが、{議席|ぎせき}の{配分|はいぶん}には{影響|えいきょう}しないので、どの{党|とう}の{助|たす}けにもなりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "När kan det bli en omräkning?",
+    "options": [
+     "När det skiljer mycket lite mellan partierna",
+     "När valdeltagandet är högt",
+     "När tv visar en undersökning",
+     "När vallokalerna stänger"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om valet är mycket jämnt, så att det bara skiljer några få röster, kan det bli en omräkning.",
+    "explanationJa": "{差|さ}がほんの{数票|すうひょう}しかない{接戦|せっせん}のときに、{再集計|さいしゅうけい}が{行|おこな}われることがあります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni följer ett val och pratar om hur resultatet blir klart.",
+  "discussionPoints": [
+   "Hur får man veta resultatet av ett val i Japan, och hur snabbt?",
+   "Tycker du att tv ska visa vallokalundersökningar? Varför eller varför inte?",
+   "Varför tror du att valdeltagandet är högt i vissa länder och lågt i andra?",
+   "Vad skulle du göra för att fler unga ska rösta?"
+  ]
+ },
+ "standard": 2
+}

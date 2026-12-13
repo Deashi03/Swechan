@@ -4,15 +4,17 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Spärrar och valsystem",
  "titleJa": "{阻止条項|そしじょうこう}と{選挙制度|せんきょせいど}",
- "descriptionSv": "Du lär dig att jämföra valsystem och förklara varför Sverige har en spärr för små partier, hur personröster fungerar och vad det betyder att taktikrösta.",
- "descriptionJa": "{選挙制度|せんきょせいど}を{比|くら}べ、スウェーデンになぜ{小|ちい}さな{政党|せいとう}に{対|たい}する{阻止条項|そしじょうこう}があるのか、{個人票|こじんひょう}がどう{働|はたら}くのか、{戦略的|せんりゃくてき}に{投票|とうひょう}するとはどういうことかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig jämföra olika valsystem och förklara hur rösterna i Sverige blir platser i riksdagen.",
+ "descriptionJa": "さまざまな{選挙制度|せんきょせいど}を{比|くら}べ、スウェーデンで{票|ひょう}がどのように{議会|ぎかい}の{議席|ぎせき}になるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T03",
  "tags": [
-  "politik",
+  "samhälle",
   "val"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.valdistrikt-och-mandat"
+ ],
  "related": [],
  "recommendedOrder": 1300.5032,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Olika sätt att välja",
+  "titleSv": "Hur röster blir platser",
   "paragraphs": [
-   "Det finns många olika valsystem i världen. Sverige har ett proportionellt valsystem. Det betyder att ett parti som får 20 procent av rösterna ska få ungefär 20 procent av mandaten.",
-   "I andra länder har man majoritetsval i enmansvalkretsar. Där vinner en kandidat hela platsen, och de andra rösterna i valkretsen ger inga platser. Frankrike har ett sådant system. Japan har ett blandat system: en del platser väljs i enmansvalkretsar och en del proportionellt. Enmansvalkretsar gynnar ofta stora partier.",
-   "Men även Sverige har en spärr. Enligt fyraprocentsspärren måste ett parti få minst fyra procent av rösterna i hela landet för att få mandat i riksdagsvalet. Ett parti som får minst tolv procent i en valkrets kan ändå få mandat där. Spärren gör det svårare för småpartier.",
-   "Före valet talar man ofta om partier som ligger nära spärren. Om ett parti har 3,5 procent behöver det en halv procentenhet till för att klara spärren. Då kan en del väljare taktikrösta. De ger partiet en stödröst, eftersom de vill att det ska arbeta tillsammans med deras eget parti efter valet.",
-   "I Sverige finns det också personval. Väljarna kan ge en personröst genom att kryssa en kandidat. Om kandidaten får minst fem procent av partiets röster i valkretsen kan hon gå före andra på listan. Många tycker att ett proportionellt system är rättvist, eftersom det utjämnar skillnaden mellan röster och mandat."
+   "Ett valsystem är de regler som bestämmer hur rösterna blir till mandat. Sverige har ett proportionellt valsystem. Det betyder att ett parti som får 20 procent av rösterna också ska få ungefär 20 procent av platserna. Även små partier kan alltså få plats i riksdagen.",
+   "I andra länder, till exempel Storbritannien, har man majoritetsval i enmansvalkretsar. I varje valkrets finns det bara en plats, och den kandidat som får flest röster vinner den. De andra rösterna i valkretsen ger inga platser alls. Därför blir det ofta färre och större partier i sådana länder.",
+   "I Sverige fördelas först 310 valkretsmandat mellan partierna i varje valkrets. Men då blir mandatfördelningen i hela landet inte alltid helt rättvis. Därför finns det också 39 utjämningsmandat. De går till partier som har fått för få mandat jämfört med sina röster i hela landet.",
+   "Sverige har också en spärr. Ett parti måste få minst fyra procent av rösterna i hela landet för att få mandat i riksdagen, eller minst tolv procent i en valkrets. Spärren finns för att det inte ska bli alltför många små partier. Före varje val talar man därför mycket om partier som ligger nära fyra procent.",
+   "De personer som blir invalda har sitt uppdrag i fyra år. Men en politiker kan bli sjuk eller sluta. Då tar en ersättare från samma parti platsen. På så sätt har partiet alltid lika många personer i riksdagen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att Sverige har ett proportionellt valsystem?",
+    "focus": "detail",
+    "promptSv": "Hur många utjämningsmandat finns det i riksdagen?",
     "options": [
-     "Partierna får ungefär lika stor del av mandaten som av rösterna",
-     "Den som får flest röster vinner alla platser",
-     "Bara stora partier får mandat",
-     "Alla partier får lika många mandat"
+     "39",
+     "310",
+     "349",
+     "4"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det betyder att ett parti som får 20 procent av rösterna ska få ungefär 20 procent av mandaten.",
-    "explanationJa": "{得票率|とくひょうりつ}とほぼ{同|おな}じ{割合|わりあい}の{議席|ぎせき}を{得|え}るという{意味|いみ}です。"
+    "explanationSv": "Därför finns det också 39 utjämningsmandat.",
+    "explanationJa": "スウェーデン{議会|ぎかい}には39の{調整議席|ちょうせいぎせき}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur stor del av rösterna i hela landet måste ett parti få för att få mandat i riksdagsvalet?",
-    "options": [
-     "Minst tolv procent",
-     "Minst fem procent",
-     "Minst fyra procent",
-     "Minst tjugo procent"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… måste ett parti få minst fyra procent av rösterna i hela landet …",
-    "explanationJa": "{全国|ぜんこく}で{少|すく}なくとも4パーセントが{必要|ひつよう}です。"
+    "statementSv": "I en enmansvalkrets kan flera kandidater vinna en plats.",
+    "correct": false,
+    "explanationSv": "I varje valkrets finns det bara en plats, och den kandidat som får flest röster vinner den.",
+    "explanationJa": "{小選挙区|しょうせんきょく}には{議席|ぎせき}が{一|ひと}つしかなく、{最|もっと}も{多|おお}く{票|ひょう}を{得|え}た{一人|ひとり}だけが{当選|とうせん}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ger en del väljare ett annat parti en stödröst?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Partiet fick bara tre procent och hamnade under …",
     "options": [
-     "För att de vill rösta blankt",
-     "För att de inte får kryssa",
-     "För att få fler valsedlar",
-     "För att partiet ska klara spärren och arbeta tillsammans med deras eget parti"
+     "mandatfördelningen",
+     "spärren",
+     "valsystemet",
+     "ersättaren"
     ],
-    "correctIndex": 3,
-    "explanationSv": "De ger partiet en stödröst, eftersom de vill att det ska arbeta tillsammans med deras eget parti efter valet.",
-    "explanationJa": "{選挙後|せんきょご}に{自分|じぶん}の{党|とう}と{協力|きょうりょく}してほしいからです。"
+    "correctIndex": 1,
+    "explanationSv": "Ett parti måste få minst fyra procent av rösterna i hela landet för att få mandat i riksdagen, eller minst tolv procent i en valkrets.",
+    "explanationJa": "4パーセントに{届|とど}かない{党|とう}は「hamnar under spärren（{阻止条項|そしじょうこう}の{基準|きじゅん}を{下回|したまわ}る）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I Japan väljs alla platser proportionellt.",
-    "correct": false,
-    "explanationSv": "Japan har ett blandat system: en del platser väljs i enmansvalkretsar och en del proportionellt.",
-    "explanationJa": "{日本|にほん}は{小選挙区|しょうせんきょく}と{比例代表|ひれいだいひょう}の{混合|こんごう}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "En personröst ger man genom att kryssa en kandidat.",
+    "focus": "inference",
+    "statementSv": "Ett litet parti har lättare att få platser i Sverige än i Storbritannien.",
     "correct": true,
-    "explanationSv": "Väljarna kan ge en personröst genom att kryssa en kandidat.",
-    "explanationJa": "{候補者|こうほしゃ}に{印|しるし}をつけることで{個人票|こじんひょう}を{入|い}れます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sverige har ett proportionellt valsystem. I riksdagsvalet gäller en spärr på 4 procent i hela landet eller 12 procent i en valkrets.",
-    "source": "Regeringsformen 3 kap. 7 §; val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Även små partier kan alltså få plats i riksdagen.",
+    "explanationJa": "スウェーデンは{比例代表制|ひれいだいひょうせい}なので、{小選挙区|しょうせんきょく}のイギリスより{小|ちい}さな{党|とう}も{議席|ぎせき}を{得|え}やすいです。"
    },
    {
-    "text": "En kandidat som får personröster motsvarande minst 5 procent av partiets röster i valkretsen går före på listan i riksdagsvalet.",
-    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Frankrike väljer nationalförsamlingen i enmansvalkretsar. Japans underhus väljs med ett blandat system av enmansvalkretsar och proportionella val.",
-    "source": "総務省（衆議院議員選挙の仕組み）; Assemblée nationale",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad händer när en invald politiker slutar?",
+    "options": [
+     "Det blir ett nytt val",
+     "En ersättare från samma parti tar platsen",
+     "Partiet förlorar platsen",
+     "Ett annat parti får platsen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då tar en ersättare från samma parti platsen.",
+    "explanationJa": "{同|おな}じ{党|とう}の{代理|だいり}の{人|ひと}がその{席|せき}を{引|ひ}き{継|つ}ぐので、{党|とう}の{議席|ぎせき}の{数|かず}は{変|か}わりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför valsystemen i Sverige och i Japan.",
+  "scenarioSv": "Ni jämför valsystemet i Sverige med valsystemet i Japan.",
   "discussionPoints": [
-   "Vilka för- och nackdelar har ett proportionellt valsystem?",
-   "Vad tycker du om fyraprocentsspärren?",
-   "Skulle du kunna tänka dig att taktikrösta?",
-   "Är det viktigare att rösta på ett parti eller på en person?"
+   "Japan har både enmansvalkretsar och proportionella val. Hur fungerar det?",
+   "Vilka fördelar och nackdelar har en spärr på fyra procent?",
+   "Vilket valsystem tycker du är mest rättvist? Varför?",
+   "Skulle du rösta på ett litet parti som ligger nära spärren?"
   ]
  },
  "standard": 2
