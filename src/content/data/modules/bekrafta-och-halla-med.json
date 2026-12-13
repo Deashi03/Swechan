@@ -1,12 +1,11 @@
 {
- "standard": 2,
  "id": "m.bekrafta-och-halla-med",
  "contentVersion": 7,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "titleSv": "Bekräfta och hålla med",
  "titleJa": "{確認|かくにん}と{同意|どうい}",
- "descriptionSv": "Lär dig visa att du lyssnar, hålla med och kontrollera att du har förstått rätt i ett samtal.",
- "descriptionJa": "{会話|かいわ}の{中|なか}で、{聞|き}いていることを{示|しめ}したり、{賛成|さんせい}したり、{正|ただ}しく{理解|りかい}したかを{確|たし}かめたりできるようになります。",
+ "descriptionSv": "Lär dig visa att du lyssnar, säga att något stämmer, hålla med och svara ja på olika sätt.",
+ "descriptionJa": "{聞|き}いていることを{示|しめ}し、{何|なに}かが{合|あ}っていると{言|い}い、{賛成|さんせい}し、いろいろな{言|い}い{方|かた}で「はい」と{答|こた}えられるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
@@ -14,7 +13,9 @@
   "hålla med"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tacka-for-presenter-och-hjalp"
+ ],
  "related": [],
  "recommendedOrder": 1100.096,
  "words": [
@@ -60,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Vi planerar en fest",
+  "titleSv": "Erik ringer sin mamma",
   "paragraphs": [
-   "Aiko och hennes kollega Johan planerar en fest för jobbet. – Festen är på fredag klockan sex, eller hur? frågar Aiko. – Det stämmer, säger Johan. Han vill bekräfta tiden med chefen och skickar ett mejl. Aiko ska dubbelkolla att det finns plats för alla.",
-   "Medan Johan pratar säger Aiko mm och nickar. Hon har lärt sig att svenskar ofta säger mm, ja och jaha när någon annan pratar. – Vi kan ha musik, säger Johan. – Absolut! svarar Aiko.",
-   "– Om jag förstår dig rätt vill du ha mat från Japan? frågar Johan. – Helt rätt! säger Aiko. – Visst, det blir bra. Jag håller med, säger Johan och ger tummen upp.",
-   "– Jag är lite trött på pizza, säger Aiko. – Samma här! säger Johan. – Jag vill inte stanna för länge. – Inte jag heller! säger Aiko. – Men jag vill gärna dansa. – Jag med!",
-   "Till sist säger Johan: – Vi behöver hjälp med maten. – Du har rätt. Vi kan fråga Sara! säger Aiko. – Just det! säger Johan. Efter mötet tänker Aiko att det är lätt att hålla med Johan."
+   "Erik pratar i telefon med sin mamma. Hon pratar mycket, och Erik säger mest mm. Aiko sitter bredvid och hör allt.",
+   "– Ni kommer på söndag, eller hur? frågar mamma. – Ja, det stämmer, säger Erik. Vid tolv. – Och Mia fyller nio i maj? – Helt rätt!",
+   "Sedan berättar mamma att grannens hund har varit sjuk. – Jaha, säger Erik. Är den bättre nu? – Ja, nu mår den bra igen, svarar mamma.",
+   "– Kan ni ta med en kaka? frågar hon. – Visst! säger Erik. – Och Leo får väl spela på min dator? – Absolut, han blir jätteglad. Sedan säger mamma att Erik borde klippa sig. Erik byter ämne direkt: – Hur är vädret hos dig?",
+   "När samtalet är slut skrattar Aiko. – Din mamma har rätt, du borde klippa dig, säger hon. – Okej, jag håller med, säger Erik. Men säg inte det till henne! – Just det, vi måste ju köpa en kaka också, säger Aiko."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken dag är festen?",
+    "promptSv": "När ska familjen hälsa på Eriks mamma?",
     "options": [
-     "På fredag",
      "På lördag",
-     "På torsdag",
-     "På söndag"
+     "På söndag",
+     "I maj",
+     "I kväll"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Festen är på fredag klockan sex.",
-    "explanationJa": "{金曜日|きんようび}です。"
+    "correctIndex": 1,
+    "explanationSv": "– Ni kommer på söndag, eller hur? frågar mamma.",
+    "explanationJa": "お{母|かあ}さんは「{日曜日|にちようび}に{来|く}るのよね？」と{聞|き}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför skickar Johan ett mejl till chefen?",
-    "options": [
-     "Han vill bekräfta tiden",
-     "Han vill bjuda chefen på middag",
-     "Han är sjuk",
-     "Han vill ha mer pengar"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Han vill bekräfta tiden med chefen och skickar ett mejl.",
-    "explanationJa": "{時間|じかん}を{確認|かくにん}したいからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför säger Aiko mm medan Johan pratar?",
+    "promptSv": "Varför säger Erik mest ”mm” i telefonen?",
     "options": [
-     "Hon är trött",
-     "Hon visar att hon lyssnar",
-     "Hon tycker inte som Johan",
-     "Hon vill sluta prata"
+     "Han är arg",
+     "Han har inte förstått",
+     "Han visar att han lyssnar",
+     "Han vill sluta prata"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Svenskar säger ofta mm, ja och jaha för att visa att de lyssnar.",
-    "explanationJa": "{聞|き}いていることを{示|しめ}す{相槌|あいづち}です。"
+    "correctIndex": 2,
+    "explanationSv": "Hon pratar mycket, och Erik säger mest mm.",
+    "explanationJa": "お{母|かあ}さんがたくさん{話|はな}すので、エリックは{聞|き}いていることを{示|しめ}すために「mm（うん）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "usage",
-    "statementSv": "Aiko säger ”Jag med” när Johan inte vill stanna länge.",
-    "correct": false,
-    "explanationSv": "Efter en mening med inte säger man ”Inte jag heller”, och det säger Aiko.",
-    "explanationJa": "「inte」のある{文|ぶん}には「Inte jag heller」と{答|こた}えます。"
+    "statementSv": "När Erik säger ”Helt rätt!” stämmer det som mamma säger.",
+    "correct": true,
+    "explanationSv": "– Och Mia fyller nio i maj? – Helt rätt!",
+    "explanationJa": "ミアは5{月|がつ}に9{歳|さい}になります。お{母|かあ}さんの{言|い}うことは{合|あ}っています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför byter Erik ämne?",
+    "options": [
+     "Han vill veta hur hunden mår",
+     "Han måste gå",
+     "Han hörde inte vad mamma sa",
+     "Han vill inte prata om sitt hår"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Erik byter ämne direkt: – Hur är vädret hos dig?",
+    "explanationJa": "{髪|かみ}を{切|き}るべきだと{言|い}われて、エリックはすぐに{話題|わだい}を{変|か}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko och Johan vill ungefär samma saker på festen.",
+    "statementSv": "Aiko tycker också att Erik borde klippa sig.",
     "correct": true,
-    "explanationSv": "De håller med varandra om musik, mat och dans.",
-    "explanationJa": "{音楽|おんがく}・{食|た}べ{物|もの}・ダンスについて{意見|いけん}が{合|あ}っています。"
+    "explanationSv": "– Din mamma har rätt, du borde klippa dig, säger hon.",
+    "explanationJa": "アイコは「お{母|かあ}さんの{言|い}うとおり、{髪|かみ}を{切|き}ったほうがいいよ」と{言|い}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni planerar något tillsammans och visar att ni håller med varandra.",
+  "scenarioSv": "Du pratar i telefon med en släkting eller en vän som berättar mycket.",
   "discussionPoints": [
    "Vilka små ord säger man på japanska när någon pratar?",
-   "Hur visar du att du lyssnar utan att säga något?",
-   "När brukar du dubbelkolla saker?",
+   "När säger du visst, och när säger du absolut?",
+   "Hur byter du ämne när du inte vill prata om något?",
    "Är det lätt eller svårt för dig att säga att någon har rätt?"
   ]
- }
+ },
+ "standard": 2
 }

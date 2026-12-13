@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.halsa-och-presentera-sig",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Hälsa och presentera sig",
  "titleJa": "{挨拶|あいさつ}と{自己紹介|じこしょうかい}",
  "descriptionSv": "Lär dig hälsa på olika sätt, fråga hur någon mår och presentera dig när du träffar nya människor.",
@@ -62,10 +61,10 @@
  "reading": {
   "titleSv": "Första dagen på kontoret",
   "paragraphs": [
-   "Det är Kenjis första dag på ett kontor i Göteborg. – God morgon! säger han när han kommer in. – Hejsan! svarar kvinnan i receptionen. En ung kille vid fönstret säger bara: – Tjena!",
+   "Det är Kenjis första dag på ett kontor i Göteborg. – God morgon! säger han när han kommer in. – Hejsan! svarar en kvinna vid dörren. En ung kille vid fönstret säger bara: – Tjena!",
    "Chefen Maria kommer fram och skakar hand med honom. Kenji vill först buga, men han kommer ihåg att man inte gör så i Sverige. – Hur mår du? frågar Maria. – Bara bra, tack. Själv då? svarar Kenji.",
    "Maria presenterar Kenji för gruppen. Sedan får han presentera sig. – Jag heter Kenji Sato och jag kommer från Osaka. – Trevligt att träffas! säger alla. – Detsamma! svarar Kenji och ler.",
-   "En kollega frågar hur man ska uttala hans namn. Kenji säger det långsamt två gånger. Kollegan heter Anna, men alla på kontoret kallar henne Lillan, för hon är yngst. Det är hennes smeknamn.",
+   "En kollega frågar hur man ska säga hans namn. Kenji säger det långsamt två gånger. Kollegan heter Anna. Hon har bott i Japan ett år, så hon bugar lite och säger ”god morgon” på japanska.",
    "På eftermiddagen kommer killen från fönstret och frågar: – Hur är läget? På kvällen skriver Kenji ner alla nya hälsningsfraser i sin bok. Han tycker att det finns många sätt att säga hej på svenska."
   ],
   "questions": [
@@ -82,22 +81,16 @@
     ],
     "correctIndex": 2,
     "explanationSv": "En ung kille vid fönstret säger bara: – Tjena!",
-    "explanationJa": "「tjena（よう）」と{言|い}います。"
+    "explanationJa": "{窓|まど}のそばの{若|わか}い{男|おとこ}の{人|ひと}は「tjena（よう）」とだけ{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför bugar Kenji inte för Maria?",
-    "options": [
-     "Han kommer ihåg att man inte gör så i Sverige",
-     "Han har ont i ryggen",
-     "Maria säger att han inte ska göra det",
-     "Han har inte tid"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… men han kommer ihåg att man inte gör så i Sverige.",
-    "explanationJa": "スウェーデンではおじぎをしないことを{思|おも}い{出|だ}したからです。"
+    "focus": "detail",
+    "statementSv": "Kenji bugar för Maria.",
+    "correct": false,
+    "explanationSv": "Kenji vill först buga, men han kommer ihåg att man inte gör så i Sverige.",
+    "explanationJa": "ケンジは{最初|さいしょ}おじぎをしようとしますが、スウェーデンではそうしないことを{思|おも}い{出|だ}します。"
    },
    {
     "kind": "choice",
@@ -111,17 +104,23 @@
      "Han vill ställa samma fråga tillbaka"
     ],
     "correctIndex": 3,
-    "explanationSv": "”Själv då?” betyder att man ställer samma fråga tillbaka: Hur mår du själv?",
-    "explanationJa": "「そちらは？」と、{同|おな}じ{質問|しつもん}を{返|かえ}しています。"
+    "explanationSv": "– Bara bra, tack. Själv då? svarar Kenji.",
+    "explanationJa": "「Själv då?（そちらは？）」で、{同|おな}じ{質問|しつもん}をマリアに{返|かえ}しています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji kommer från Göteborg.",
-    "correct": false,
-    "explanationSv": "Han kommer från Osaka. Han jobbar i Göteborg.",
-    "explanationJa": "{大阪|おおさか}の{出身|しゅっしん}です。ヨーテボリは{職場|しょくば}のある{町|まち}です。"
+    "focus": "inference",
+    "promptSv": "Varför bugar Anna lite för Kenji?",
+    "options": [
+     "Hon är chef",
+     "Hon har bott i Japan",
+     "Hon har ont i ryggen",
+     "Hon är trött"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon har bott i Japan ett år, så hon bugar lite och säger ”god morgon” på japanska.",
+    "explanationJa": "アンナは{日本|にほん}に1{年|ねん}{住|す}んでいたので、{少|すこ}しおじぎをして{日本語|にほんご}で「おはよう」と{言|い}います。"
    },
    {
     "kind": "truefalse",
@@ -129,8 +128,8 @@
     "focus": "inference",
     "statementSv": "Kenji vill lära sig mer om hur svenskar hälsar.",
     "correct": true,
-    "explanationSv": "Han skriver ner alla nya hälsningsfraser i sin bok.",
-    "explanationJa": "{新|あたら}しい{挨拶|あいさつ}の{言葉|ことば}をノートに{書|か}き{留|と}めているからです。"
+    "explanationSv": "På kvällen skriver Kenji ner alla nya hälsningsfraser i sin bok.",
+    "explanationJa": "{夜|よる}、ケンジは{新|あたら}しい{挨拶|あいさつ}の{言葉|ことば}をすべてノートに{書|か}き{留|と}めます。"
    }
   ]
  },
@@ -139,8 +138,9 @@
   "discussionPoints": [
    "Hur hälsar man i ditt land?",
    "Skakar du hand, bugar du eller kramas du?",
-   "Har du ett smeknamn? Hur fick du det?",
+   "Vem säger du tjena till, och vem säger du god morgon till?",
    "Vilka svenska hälsningsfraser tycker du om?"
   ]
- }
+ },
+ "standard": 2
 }

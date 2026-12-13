@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.forklara-att-man-inte-forstar",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Förklara att man inte förstår",
  "titleJa": "わからないと{伝|つた}える",
- "descriptionSv": "Lär dig säga att du inte hörde eller inte förstod, och be någon säga om, förklara eller förenkla.",
- "descriptionJa": "{聞|き}こえなかったことや{理解|りかい}できなかったことを{伝|つた}え、もう{一度|いちど}{言|い}ってもらったり、{説明|せつめい}してもらったり、{簡単|かんたん}に{言|い}ってもらったりできるようになります。",
+ "descriptionSv": "Lär dig säga att du inte hörde eller inte förstod, och be någon säga om det eller förklara vad den menar.",
+ "descriptionJa": "{聞|き}こえなかったことや{理解|りかい}できなかったことを{伝|つた}え、もう{一度|いちど}{言|い}ってもらったり、{意味|いみ}を{説明|せつめい}してもらったりできるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
   "kommunikation",
   "förstå"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.lamna-ett-meddelande"
+ ],
  "related": [],
  "recommendedOrder": 1100.046,
  "words": [
@@ -60,93 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett svårt möte",
+  "titleSv": "Lunch hos Lisas morfar",
   "paragraphs": [
-   "Kenji är på sitt första stora möte på jobbet. Chefen Maria pratar snabbt, och en kollega längst bak mumlar. Kenji kan inte uppfatta allt. – Hursa? säger han tyst till Johan bredvid. – Va? svarar Johan, som inte heller hörde.",
-   "Kenji räcker upp handen. – Förlåt, kan du upprepa det sista? frågar han. Maria vill gärna säga om det, men hon använder många svåra ord. Det är förvirrande, och allt går över huvudet på honom.",
-   "Till slut har Kenji tappat bort sig helt. Han tittar på texten som Maria visar, men den är obegriplig för honom. – Jag fattar ingenting, viskar han till Johan.",
-   "När Maria säger att alla ska jobba på ett nytt sätt, frågar Kenji: – Hur menar du? Maria förstår att det har varit för svårt. Hon vill inte att någon ska missförstå planen. Därför vill hon förtydliga och förenkla.",
-   "– Med andra ord: vi ska ha färre möten och mer tid för kunderna, säger Maria. – Aha! säger Kenji. Nu förstår han. Efter mötet tackar han Maria för att hon tog det långsamt."
+   "Takeshi ska äta lunch hos Lisas morfar Lars för första gången. Lars är åttiofem år och pratar fort. Han mumlar också lite, så det är inte lätt att höra vad han säger.",
+   "– Hursa? säger Takeshi när Lars frågar något. Lars säger om det, lite högre: – Har du varit i Norrland förut? – Nej, aldrig, svarar Takeshi. – Va? säger Lars. Han hör inte så bra själv.",
+   "Efter maten berättar Lars en lång historia om när han var ung och jobbade i skogen. Takeshi tappar bort sig efter fem minuter. Sedan kommer ett skämt som går över huvudet på honom. Alla skrattar, men Takeshi fattar ingenting.",
+   "– Hur menar du? frågar han Lisa tyst. Lisa förklarar att skämtet handlar om ett ord som betyder två olika saker. – Det är förvirrande för alla som inte kommer från Norrland, säger hon.",
+   "På vägen hem säger Takeshi att Lars är snäll, men att han är nästan obegriplig. Lisa skrattar. – Mormor säger samma sak, och hon har varit gift med honom i sextio år!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför kan Kenji inte uppfatta allt i början?",
+    "focus": "detail",
+    "promptSv": "Varför är det svårt att höra vad Lars säger?",
     "options": [
-     "Maria pratar snabbt och en kollega mumlar",
-     "Han har ont i öronen",
-     "Det är musik i rummet",
-     "Han kom för sent"
+     "Han pratar japanska",
+     "Musiken är hög",
+     "Han sitter långt bort",
+     "Han pratar fort och mumlar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Chefen Maria pratar snabbt, och en kollega längst bak mumlar.",
-    "explanationJa": "マリアが{早口|はやくち}で、{後|うし}ろの{同僚|どうりょう}がもごもご{話|はな}すからです。"
+    "correctIndex": 3,
+    "explanationSv": "Han mumlar också lite, så det är inte lätt att höra vad han säger.",
+    "explanationJa": "ラーシュは{少|すこ}しもごもご{話|はな}すので、{言|い}っていることが{聞|き}き{取|と}りにくいです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder Kenjis ”Hursa?” här?",
-    "options": [
-     "Hej då!",
-     "Jag håller med.",
-     "Vad sa du?",
-     "Hur mår du?"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Hursa betyder att man vill att någon säger något en gång till.",
-    "explanationJa": "「{何|なん}て{言|い}ったの？」という{意味|いみ}です。"
+    "statementSv": "När Takeshi säger ”Hursa?” vill han att Lars ska säga samma sak en gång till.",
+    "correct": true,
+    "explanationSv": "Lars säger om det, lite högre: – Har du varit i Norrland förut?",
+    "explanationJa": "ラーシュは{少|すこ}し{大|おお}きな{声|こえ}でもう{一度|いちど}{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför går allt över huvudet på Kenji?",
+    "focus": "inference",
+    "promptSv": "Varför säger Lars ”Va?” till Takeshi?",
     "options": [
-     "Kenji är trött",
-     "Maria pratar japanska",
-     "Johan pratar hela tiden",
-     "Maria använder många svåra ord"
+     "Han är arg",
+     "Han förstår inte svenska",
+     "Han hör inte så bra",
+     "Han vill inte prata"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… men hon använder många svåra ord.",
-    "explanationJa": "マリアが{難|むずか}しい{言葉|ことば}をたくさん{使|つか}うからです。"
+    "correctIndex": 2,
+    "explanationSv": "Han hör inte så bra själv.",
+    "explanationJa": "ラーシュ{自身|じしん}も{耳|みみ}があまりよく{聞|き}こえないからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad säger Kenji när han till slut förstår?",
+    "promptSv": "När tappar Takeshi bort sig?",
     "options": [
-     "Hursa?",
-     "Va?",
-     "Aha!",
-     "Hur menar du?"
+     "När Lars berättar en lång historia",
+     "När han äter",
+     "När han kommer till Lars",
+     "På vägen hem"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Aha! säger Kenji. Nu förstår han.",
-    "explanationJa": "「Aha!（ああ、なるほど）」と{言|い}います。"
+    "correctIndex": 0,
+    "explanationSv": "Takeshi tappar bort sig efter fem minuter.",
+    "explanationJa": "ラーシュの{長|なが}い{話|はなし}が{始|はじ}まって5{分|ふん}で、タケシはわからなくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Maria vill att alla på mötet ska förstå planen.",
-    "correct": true,
-    "explanationSv": "Hon vill inte att någon ska missförstå planen, så hon förtydligar och förenklar.",
-    "explanationJa": "{誰|だれ}にも{誤解|ごかい}してほしくないので、わかりやすく{説明|せつめい}し{直|なお}しています。"
+    "focus": "usage",
+    "statementSv": "Takeshi förstod skämtet direkt.",
+    "correct": false,
+    "explanationSv": "Sedan kommer ett skämt som går över huvudet på honom.",
+    "explanationJa": "その{冗談|じょうだん}はタケシにはまったく{理解|りかい}できませんでした。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Du förstår inte vad någon säger och ber om hjälp.",
+  "scenarioSv": "Du pratar med någon som pratar fort, mumlar eller använder svåra ord.",
   "discussionPoints": [
    "Vad säger du när du inte hörde vad någon sa?",
-   "Vad är svårast att förstå på svenska?",
-   "Hur ber man någon att förenkla på ett artigt sätt?",
-   "Har något gått över huvudet på dig på ett möte eller en lektion?"
+   "Är det lättare att säga hursa eller hur menar du?",
+   "När tappar du bort dig i ett samtal på svenska?",
+   "Har ett skämt någon gång gått över huvudet på dig?"
   ]
- }
+ },
+ "standard": 2
 }
