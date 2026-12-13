@@ -1,0 +1,147 @@
+{
+ "id": "m.hitta-vagen-till-en-van",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hitta vägen till en vän",
+ "titleJa": "{友達|ともだち}の{家|いえ}への{道|みち}",
+ "descriptionSv": "Lär dig beskriva en väg steg för steg: vart man går, vad man passerar och var man kan ta en genväg.",
+ "descriptionJa": "{道順|みちじゅん}を{一|ひと}つずつ{説明|せつめい}し、どこへ{行|い}くか、{何|なに}の{前|まえ}を{通|とお}るか、どこで{近道|ちかみち}できるかを{言|い}えるようになります。",
+ "categoryId": "R01-A06-T02",
+ "tags": [
+  "vägbeskrivning",
+  "resor"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.kartor-och-orientering"
+ ],
+ "related": [],
+ "recommendedOrder": 600.116,
+ "words": [
+  {
+   "senseId": "s.färdväg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.genväg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.passera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.backe.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppför.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nedför.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allé.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gränd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-vägen.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett sms om vägen",
+  "paragraphs": [
+   "Naoko ska hälsa på sin vän Lars på lördag. Han bor i ett gammalt hus utanför stan. Lars skickar ett långt sms om färdvägen från bussen:",
+   "Gå av bussen vid torget. Gå först nedför backen och sedan längs en lång allé med höga träd. Du passerar en kyrka på vänster sida.",
+   "Efter kyrkan finns det en smal gränd mellan två röda hus. Det är en genväg, så ta den! Sedan kommer du till skogen.",
+   "I skogen följer du en stig i ungefär tio minuter. Till sist går du uppför en kort backe, och då ser du mitt gula hus. Om du vill kan du köpa bullar på vägen, i affären vid torget.",
+   "Naoko går precis som Lars har skrivit. Men i skogen blir hon osäker. Det finns två stigar! Hon ringer Lars. – Ta den till höger, säger han. Fem minuter senare står hon vid hans dörr med en påse bullar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var ska Naoko gå av bussen?",
+    "options": [
+     "Vid kyrkan",
+     "Vid skogen",
+     "Vid torget",
+     "Vid Lars hus"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Gå av bussen vid torget.",
+    "explanationJa": "{広場|ひろば}でバスを{降|お}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Lars skriver att gränden är en genväg. Vad betyder det?",
+    "options": [
+     "Den är farlig.",
+     "Den är kortare än den vanliga vägen.",
+     "Den går uppför en backe.",
+     "Den har träd på båda sidor."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det är en genväg, så ta den!",
+    "explanationJa": "「genväg」は{近道|ちかみち}、つまりふつうの{道|みち}より{短|みじか}い{道|みち}のことです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Kyrkan ligger på höger sida.",
+    "correct": false,
+    "explanationSv": "Du passerar en kyrka på vänster sida.",
+    "explanationJa": "{教会|きょうかい}は{左側|ひだりがわ}にあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Naoko köper bullar till Lars.",
+    "correct": true,
+    "explanationSv": "Fem minuter senare står hon vid hans dörr med en påse bullar.",
+    "explanationJa": "ナオコは{菓子|かし}パンの{袋|ふくろ}を{持|も}って{来|き}たので、{途中|とちゅう}で{買|か}ったとわかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Varför ringer Naoko till Lars?",
+    "options": [
+     "Bussen är sen.",
+     "Hon vet inte vilken stig hon ska ta.",
+     "Affären är stängd.",
+     "Hon hittar inte kyrkan."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det finns två stigar!",
+    "explanationJa": "{森|もり}の{中|なか}に{小道|こみち}が{二|ふた}つあって、どちらに{行|い}けばいいかわからなかったからです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni beskriver vägen hem till er för någon som aldrig har varit där.",
+  "discussionPoints": [
+   "Hur går man från närmaste buss eller tåg till där du bor?",
+   "Brukar du ta genvägar? Var?",
+   "Tycker du om att gå på stigar i skogen?",
+   "Vad köper du gärna på vägen när du hälsar på någon?"
+  ]
+ },
+ "standard": 2
+}
