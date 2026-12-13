@@ -180,7 +180,7 @@ describe('learning path (1.6: two systems on alternate days)', () => {
     // the order only depends on which modules are completed and in what order – write that directly
     for (let i = 0; i < 60; i++) { const m = (await recommendedModule())!; order.push(m.id); await markCompleted(m.id, i + 1); }
     expect(order).toEqual(path.sequence().slice(0, 60));
-    expect(order.slice(0, 2)).toEqual(['m.hemmet-vardag', 'm.ordklasser-och-satsdelar']);
+    expect(order.slice(0, 2)).toEqual(['m.hemmet-vardag', 'm.definiera-och-beskriva']); // Studiesvenska leads the university side (1.8)
   });
 });
 

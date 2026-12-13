@@ -22,6 +22,11 @@ export const TrackArea = z.object({
   start: z.number().min(0).max(1).optional(),
   /** Universitetsord: the order of the topics when it differs from the catalogue's. */
   topicOrder: z.array(TopicCode).optional(),
+  /**
+   * Universitetsord: the subject comes on fixed days instead of taking turns – its `first` university module and
+   * then every `every`-th, until its ladder is done (Studiesvenska, etapp 5: day 2 and every third university day).
+   */
+  lead: z.object({ first: z.number().int().positive(), every: z.number().int().positive() }).optional(),
 });
 export type TrackArea = z.infer<typeof TrackArea>;
 

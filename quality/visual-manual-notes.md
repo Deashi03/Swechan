@@ -331,3 +331,8 @@ Alla 39 symbolbilder godkändes i första omgången. Granskaren nämnde närligg
 - **Undantag (`waived`, produktägarens beslut 2026-11-29):** *fridfull* (↔ *spegelblank*), *berömd* (↔ befintliga *världsarv* med stjärna), *extrakostnad* (rätt men låg säkerhet; ↔ *dricks*), *försäkrad* (↔ *reseskydd*), *belevad* (↔ *uppföra sig*), *främmande* (↔ *fördom*/*vänja sig vid*), *fantastisk* (↔ *hisnande*/*upplevelse*).
 - **Godkända men nära andra bilder (bevakas):** *jämn.4* (vattenpass, läses som "vågrät"), *traditionell*, *ljum* (läses som "lagom").
 
+
+## Studiesvenska (1.8, 2026-12-12)
+- **Synonympar (`conf.py`):** *anledning* ↔ *skäl*, *koppling.2* ↔ *samband*, *tendens.2* ↔ *trend.2*, *syfta* ↔ *syfte*, *praktik.2* ↔ *praktisk.2* (utöver de som gruppernas specar redan hade: *allmän/generell*, *skilja/särskilja*, *utveckling/utvecklas*, *betona/framhålla*, *grad/utsträckning*).
+- **Manuella spåret, godkända i tredje omgången:** *innehåll.2*, *förhålla sig*.
+- **Undantag (`waived`, produktägarens beslut 2026-12-12):** *utifrån.2* (rätt bild men låg säkerhet; ↔ *utgångspunkt*, *perspektiv*).

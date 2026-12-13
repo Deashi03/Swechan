@@ -1,5 +1,5 @@
 /** Shared loading for the content CLI tools (run with vite-node via npm scripts). */
-import catalogFile from '../../planning/catalog/swechan-catalog.v1.json';
+import catalogFile from '../../planning/catalog/swechan-catalog.v2.json';
 import coreJson from '../../src/content/data/core/coreVocabulary.json';
 import mapping from '../../src/content/data/catalog/publishedMapping.json';
 import { CatalogIndex } from '../../src/content/catalog/catalogIndex';

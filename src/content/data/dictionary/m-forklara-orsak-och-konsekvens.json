@@ -23,8 +23,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Förseningen beror på snön.",
-       "ja": "{遅|おく}れは{雪|ゆき}のせいです。"
+       "sv": "Att tåget är sent beror på snön.",
+       "ja": "{電車|でんしゃ}が{遅|おく}れているのは{雪|ゆき}のせいです。"
       }
      ],
      "labelSv": "orsak",
@@ -52,8 +52,8 @@
      },
      "order": 1,
      "explanation": {
-      "sv": "Med bero på säger man vad orsaken är: Förseningen beror på snön. Man kan fråga: Vad beror det på?",
-      "ja": "「bero på」で、{原因|げんいん}が{何|なに}かを{言|い}います。「{遅|おく}れは{雪|ゆき}のせいです」のように。「それは{何|なに}が{原因|げんいん}なの？」と{聞|き}くこともできます。"
+      "sv": "Med bero på säger man vad orsaken är: Att tåget är sent beror på snön. Man kan fråga: Vad beror det på?",
+      "ja": "「bero på」で、{原因|げんいん}が{何|なに}かを{言|い}います。「{電車|でんしゃ}が{遅|おく}れているのは{雪|ゆき}のせいです」のように。「それは{何|なに}が{原因|げんいん}なの？」と{聞|き}くこともできます。"
      }
     },
     {
@@ -110,8 +110,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Stress kan leda till sömnproblem.",
-       "ja": "ストレスは{睡眠|すいみん}の{問題|もんだい}につながることがあります。"
+       "sv": "Stress kan leda till att man sover dåligt.",
+       "ja": "ストレスは、よく{眠|ねむ}れなくなることにつながる{場合|ばあい}があります。"
       }
      ],
      "frame": {
@@ -356,10 +356,16 @@
       "medföra att …"
      ],
      "usageNote": {
-      "sv": "Det som något medför kallas ofta en konsekvens eller en följd. Utlösa använder man när något plötsligt börjar.",
-      "ja": "{何|なに}かがもたらすものは、よく「konsekvens（{結果|けっか}）」や「följd（なりゆき）」と{呼|よ}ばれます。「utlösa（{誘発|ゆうはつ}する）」は、{何|なに}かが{突然|とつぜん}{始|はじ}まるときに{使|つか}います。"
+      "sv": "Det som något medför kallas ofta en konsekvens eller en följd. Medföra är mer formellt än leda till.",
+      "ja": "{何|なに}かがもたらすものは、よく「konsekvens（{結果|けっか}）」や「följd（なりゆき）」と{呼|よ}ばれます。「medföra」は「leda till」より{改|あらた}まった{言|い}い{方|かた}です。"
      },
-     "order": 1
+     "order": 1,
+     "synonyms": [
+      {
+       "senseId": "s.utlösa.1",
+       "relation": "related"
+      }
+     ]
     },
     {
      "id": "s.medföra.2",
@@ -485,8 +491,8 @@
       "ta konsekvenserna"
      ],
      "explanation": {
-      "sv": "En konsekvens är det som händer efter och på grund av något, ofta något som man själv har gjort. Ordet används mycket om saker som inte är så bra: Om du inte betalar räkningen får det konsekvenser. Verb som leda till, orsaka, medföra och utlösa beskriver hur en konsekvens kommer till.",
-      "ja": "「konsekvens」は、{何|なに}かのあとに、それが{原因|げんいん}で{起|お}こることで、{自分|じぶん}がしたことの{結果|けっか}であることが{多|おお}いです。あまりよくないことについてよく{使|つか}います。「{請求書|せいきゅうしょ}を{払|はら}わないと、{困|こま}ったことになる」のように。「leda till」「orsaka」「medföra」「utlösa」などの{動詞|どうし}は、{結果|けっか}がどのように{生|う}まれるかを{表|あらわ}します。"
+      "sv": "En konsekvens är det som händer efter och på grund av något, ofta något som man själv har gjort. Ordet används mycket om saker som inte är så bra: Om du inte betalar räkningen får det konsekvenser. Man säger också att man måste tänka på konsekvenserna.",
+      "ja": "「konsekvens」は、{何|なに}かのあとに、それが{原因|げんいん}で{起|お}こることで、{自分|じぶん}がしたことの{結果|けっか}であることが{多|おお}いです。あまりよくないことについてよく{使|つか}います。「{請求書|せいきゅうしょ}を{払|はら}わないと、{困|こま}ったことになる」のように。「tänka på konsekvenserna（{結果|けっか}をよく{考|かんが}える）」とも{言|い}います。"
      },
      "tags": [
       "samtal",
@@ -501,7 +507,29 @@
       "sv": "Följd betyder nästan samma sak, men följd kan lättare användas om sådant som ingen människa har gjort, till exempel vädret.",
       "ja": "「följd」もほぼ{同|おな}じ{意味|いみ}ですが、{天気|てんき}のように{人|ひと}がしたのではないことにも{使|つか}いやすい{言葉|ことば}です。"
      },
-     "order": 1
+     "order": 1,
+     "synonyms": [
+      {
+       "senseId": "s.följd.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.leda-till.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.orsaka.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.utlösa.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.medföra.1",
+       "relation": "related"
+      }
+     ]
     },
     {
      "id": "s.konsekvens.2",
@@ -554,18 +582,38 @@
        "ja": "{嵐|あらし}の{結果|けっか}、{道路|どうろ}は{通行止|つうこうど}めになりました。"
       },
       {
-       "sv": "Olyckan fick svåra följder.",
-       "ja": "その{事故|じこ}は{深刻|しんこく}な{結果|けっか}をもたらしました。"
+       "sv": "Felet fick svåra följder.",
+       "ja": "その{間違|まちが}いは{深刻|しんこく}な{結果|けっか}をもたらしました。"
       }
      ],
      "explanation": {
-      "sv": "En följd är det som kommer efter något och händer på grund av det. Man säger ofta som en följd av något, eller att något får följder. Följd och konsekvens betyder nästan samma sak, men följd kan lättare användas om sådant som ingen människa har gjort, till exempel vädret. En följd kan bero på något, och många saker kan leda till, orsaka, medföra eller utlösa följder.",
-      "ja": "「följd」は、{何|なに}かのあとに{来|き}て、それが{原因|げんいん}で{起|お}こることです。よく「som en följd av（〜の{結果|けっか}として）」や「få följder（{結果|けっか}をもたらす）」と{言|い}います。「följd」と「konsekvens」はほぼ{同|おな}じ{意味|いみ}ですが、「följd」は{天気|てんき}のように{人|ひと}がしたのではないことにも{使|つか}いやすいです。{結果|けっか}は{何|なに}かに「bero på（よる）」ことがあり、いろいろなことが「leda till」「orsaka」「medföra」「utlösa」によって{結果|けっか}を{生|う}みます。"
+      "sv": "En följd är det som kommer efter något och händer på grund av det. Man säger ofta som en följd av något, eller att något får följder. Ordet kan också användas om sådant som ingen människa har gjort, till exempel vädret: Regnet fick många följder. Orsaken kommer först, och följden kommer efter.",
+      "ja": "「följd」は、{何|なに}かのあとに{来|き}て、それが{原因|げんいん}で{起|お}こることです。よく「som en följd av（〜の{結果|けっか}として）」や「få följder（{結果|けっか}をもたらす）」と{言|い}います。{天気|てんき}のように{人|ひと}がしたのではないことにも{使|つか}えます：「{雨|あめ}はいろいろな{結果|けっか}をもたらした」。{原因|げんいん}（orsak）が{先|さき}に{来|き}て、{結果|けっか}（följd）があとに{来|き}ます。"
      },
      "synonyms": [
       {
        "senseId": "s.konsekvens.1",
        "relation": "near"
+      },
+      {
+       "senseId": "s.bero-på.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.leda-till.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.orsaka.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.utlösa.1",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.medföra.1",
+       "relation": "related"
       }
      ],
      "tags": [

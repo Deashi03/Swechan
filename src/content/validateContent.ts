@@ -7,7 +7,7 @@
 import { checkFurigana } from './furigana';
 import { entryOccursIn } from './morphology';
 import { allWordImages, imageFor } from './images';
-import { allPlannedVisuals, plannedVisual } from './visualPlan';
+import { allPlannedVisuals, plannedVisual, textWordProblem } from './visualPlan';
 import type { ContentRepository } from './repository';
 import { needsExplanation } from './schema';
 
@@ -144,6 +144,13 @@ export function validateContent(repo: ContentRepository): ContentIssue[] {
   for (const m of repo.modules) for (const wd of m.words) {
     const p = plannedVisual(wd.senseId);
     if (p?.kind === 'none') add(`${m.id} › ${wd.senseId}`, 'Planen säger "ingen bild" – ett modulord får aldrig sakna visualisering (sätt status "manual" om två omgångar underkänts)');
+    if (p?.kind === 'text') {
+      const ref = repo.getSense(wd.senseId);
+      const why = ref ? textWordProblem(ref.entry.pos, ref.sense) : undefined;
+      if (why) add(`${m.id} › ${wd.senseId}`, `Planen säger textord, men ${why}`);
+      if (imageFor(wd.senseId)) add(`${m.id} › ${wd.senseId}`, 'Ett textord har ingen bild – ta bort bilden eller ändra planen');
+      continue;
+    }
     if (imageFor(wd.senseId)) {
       if (p?.status === 'manual') add(`${m.id} › ${wd.senseId}`, 'Ordet har fått en bild – ta bort status "manual" i planen');
       continue;

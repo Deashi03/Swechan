@@ -1,4 +1,4 @@
-import catalogFile from '../../../planning/catalog/swechan-catalog.v1.json';
+import catalogFile from '../../../planning/catalog/swechan-catalog.v2.json';
 import coreJson from '../data/core/coreVocabulary.json';
 import mapping from '../data/catalog/publishedMapping.json';
 import { CatalogIndex } from '../catalog/catalogIndex';
@@ -56,7 +56,7 @@ describe('content:report', () => {
   it('summarises published/planned modules, review status and translations', () => {
     const r = buildContentReport(repo, core, catalog);
     expect(r.publishedModules).toBe(repo.modules.length);
-    expect(r.plannedModules).toBe(2016 - catalog.mapping.links.length);
+    expect(r.plannedModules).toBe(2044 - catalog.mapping.links.length);
     expect(r.sensesReviewed).toBe(0); // nothing is human-reviewed yet – and AI must not claim it
     expect(r.catalogTitlesJa.modules).toBe(0);
     expect(r.brokenReferences).toEqual([]);

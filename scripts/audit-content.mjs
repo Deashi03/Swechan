@@ -52,7 +52,7 @@ export function loadContent() {
   for (const i of images) { if (!vis.has(i.senseId)) vis.set(i.senseId, []); vis.get(i.senseId).push(i); }
   const plan = readJson(path.join(D, 'images/visualPlan.json')).plan;
   const faces = new Set(Object.keys(opt(path.join(D, 'faces/faces.json'), { faces: {} }).faces));
-  const catalog = readJson(path.join(root, 'planning/catalog/swechan-catalog.v1.json'));
+  const catalog = readJson(path.join(root, 'planning/catalog/swechan-catalog.v2.json'));
   const mapping = opt(path.join(D, 'catalog/publishedMapping.json'), { links: [], compatibilityPlacements: [] });
   return { index, modules, entries, senses, core, images, vis, plan, faces, catalog, mapping };
 }
@@ -333,7 +333,12 @@ export function checkContract(m, c, ctx) {
     const { entry: e, sense: s } = c.senses.get(sid);
     const lv = senseLevel(e, s);
     const p = c.plan[sid];
-    if (on('K1') && !hasVisual(c, sid)) err('K1', `${sid}: saknar bild (manuellt spår om två omgångar underkänts)`);
+    if (on('K1') && p?.kind === 'text') {
+      // textord (etapp 5): a function word whose card carries the meaning with explanation and examples
+      if (['noun', 'verb', 'adjective'].includes(e.pos)) err('K1', `${sid}: textord är bara för funktionsord och fasta uttryck, inte för ordklassen ${e.pos}`);
+      if (!s.explanation) err('K1', `${sid}: textord behöver en förklaring på svenska och japanska`);
+      if (s.examples.length < (R.K1.textMinExamples ?? 2)) err('K1', `${sid}: textord behöver minst ${R.K1.textMinExamples ?? 2} exempel`);
+    } else if (on('K1') && !hasVisual(c, sid)) err('K1', `${sid}: saknar bild (manuellt spår om två omgångar underkänts)`);
     if (on('K2') && p?.kind === 'animation' && !isAnimated(c, sid) && !p.waiver) err('K2', `${sid}: planen säger animation men ordet har ingen (eller ange waiver med skäl)`);
     if (on('K2') && p?.kind === 'none') err('K2', `${sid}: plan "none" är inte tillåten för modulord`);
     if (on('K3') && !e.senseInventory) err('K3', `${e.id}: saknar senseInventory (kör tools/production/senses.py)`);

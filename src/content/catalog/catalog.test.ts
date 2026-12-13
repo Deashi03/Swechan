@@ -1,4 +1,4 @@
-import realCatalog from '../../../planning/catalog/swechan-catalog.v1.json';
+import realCatalog from '../../../planning/catalog/swechan-catalog.v2.json';
 import mapping from '../data/catalog/publishedMapping.json';
 import { getContent } from '../repository';
 import { recommendedModule, startOrResumeLearn } from '../../modules/moduleService';
@@ -14,16 +14,16 @@ const index = new CatalogIndex(realCatalog, mapping, publishedIds);
 const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.filter((l) => !l.catalogId.startsWith(prefix)) });
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
-describe('real planning catalog (planning/catalog/swechan-catalog.v1.json)', () => {
-  it('has 344 categories (8 → 48 → 288) and 2 016 planned modules', () => {
-    expect(index.categories.length).toBe(344);
-    expect(index.modules.length).toBe(2016);
+describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
+  it('has 349 categories (8 → 49 → 292) and 2 044 planned modules', () => {
+    expect(index.categories.length).toBe(349);
+    expect(index.modules.length).toBe(2044);
     const roots = index.childCategories(null);
     expect(roots.length).toBe(8);
     const areas = roots.flatMap((r) => index.childCategories(r.catalogCategoryId));
-    expect(areas.length).toBe(48);
+    expect(areas.length).toBe(49);
     const topics = areas.flatMap((a) => index.childCategories(a.catalogCategoryId));
-    expect(topics.length).toBe(288);
+    expect(topics.length).toBe(292);
     for (const t of topics) expect(index.plannedModulesIn(t.catalogCategoryId).length).toBe(7);
   });
 
@@ -52,7 +52,7 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v1.json)', () 
       'Natur & geografi', 'Matematik & naturvetenskap', 'Teknik & digital värld', 'Kultur & fritid',
     ]);
     expect(index.getModule('SWC-HIS-02-03-07')?.titleSv).toBe('Kapitulation och undsättning');
-    expect(index.modules.every((m) => m.status === 'planned' && m.targetWordCount >= 15 && m.targetWordCount <= 20)).toBe(true);
+    expect(index.modules.every((m) => m.status === 'planned' && (m.targetWordCount === 10 || (m.targetWordCount >= 15 && m.targetWordCount <= 20)))).toBe(true);
     expect(index.translationStatus()).toEqual({ categoriesWithJa: 0, modulesWithJa: 0 });
   });
 
@@ -111,7 +111,7 @@ describe('planned modules cannot be started as lessons', () => {
   });
   it('the lazy loader returns the same validated index', async () => {
     const loaded = await loadCatalog();
-    expect(loaded.modules.length).toBe(2016);
+    expect(loaded.modules.length).toBe(2044);
     expect(await loadCatalog()).toBe(loaded); // cached
   });
 });
@@ -119,7 +119,7 @@ describe('planned modules cannot be started as lessons', () => {
 describe('validator catches structural problems (synthetic fixtures, tests only)', () => {
   const cat = (id: string, parent: string | null) => ({ catalogCategoryId: id, parentCatalogCategoryId: parent, titleSv: `Test ${id}`, titleJa: null });
   const mod = (id: string, c: string, extra: object = {}) => ({ catalogId: id, catalogCategoryId: c, titleSv: `Test ${id}`, titleJa: null, status: 'planned', targetWordCount: 18, ...extra });
-  const file = (categories: object[], modules: object[]) => ({ schemaVersion: '0.4-plan-index-v1', sourceTaxonomyVersion: 'test', categories, modules });
+  const file = (categories: object[], modules: object[]) => ({ schemaVersion: '0.5-plan-index-v2', sourceTaxonomyVersion: 'test', categories, modules });
   const empty = { links: [], compatibilityPlacements: [] };
   const v = (f: object, m: object = empty, pub: string[] = []) => validateCatalog(new CatalogIndex(f, m, pub), pub).map((i) => i.message);
 

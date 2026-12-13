@@ -281,8 +281,9 @@ export const Module = z.object({
   related: z.array(z.string()),
   /** Order hint for "Dagens modul" recommendations (lower first). */
   recommendedOrder: z.number(),
-  /** 15–20 words per module (shorter modules are less demoralising; decided in 0.3.1). */
-  words: z.array(ModuleWord).min(15).max(20),
+  /** 15–20 words per module (shorter modules are less demoralising; decided in 0.3.1). Ten-word modules (two systems,
+   *  docs/TRACKS_PLAN.md) have exactly 10: the new subjects from catalogue v2 are written that way from the start. */
+  words: z.array(ModuleWord).min(10).max(20).refine((w) => w.length === 10 || w.length >= 15, 'En modul har exakt 10 ord (tiomodul) eller 15–20 ord'),
   reading: ReadingText,
   conversation: ConversationConfig,
   /**
