@@ -7,7 +7,7 @@
  * picture and a grey copy stands beside it as contrast. Digits and the signs ? ! ≠ ∴ only; no words,
  * no letters and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bolt, cloud } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -180,7 +180,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
   'filg.tvärsäker': all(bg(), fig(44, C.purple, 'calm', { h: 0.92 }), crossArms(44, 0.92),
     say(86, 24, 30, 30, 58, 30, bang(86, 24, 22, HL)), card(92, 76, 30, 22, all(sunI(86, 76, 4), cross(100, 76, 0.6))), ground),
   /** Follows from: when the first tile (rain) falls, the second (wet street) must fall too. */
-  'filg.följa-av': all(bg(), g('rotate(22 40 104)', rect(16, 30, 24, 74, C.white, 3, C.ink, 1.6), rainI(28, 56, 1.1)), g('rotate(8 92 104)', rect(68, 30, 24, 74, C.white, 3, HL, 2), ellipse(80, 66, 9, 3, SEA, null), line('M72 74 L88 74', '#8d949c', 3)),
+  'filg.följa-av': all(bg(), moving('filg-folja-av-1', '0%,10%{transform:translate(40px,104px) rotate(-22deg) translate(-40px,-104px)}35%,100%{transform:translate(40px,104px) rotate(0deg) translate(-40px,-104px)}', { dur: 3.6 }, g('rotate(22 40 104)', rect(16, 30, 24, 74, C.white, 3, C.ink, 1.6), rainI(28, 56, 1.1))), moving('filg-folja-av-2', '0%,35%{transform:translate(92px,104px) rotate(-8deg) translate(-92px,-104px)}55%,100%{transform:translate(92px,104px) rotate(0deg) translate(-92px,-104px)}', { dur: 3.6 }, g('rotate(8 92 104)', rect(68, 30, 24, 74, C.white, 3, HL, 2), ellipse(80, 66, 9, 3, SEA, null), line('M72 74 L88 74', '#8d949c', 3))),
     line('M14 40 C16 26 26 18 38 18', HL, 2, '3 3'), line('M98 30 C104 34 108 42 108 50', HL, 2, '3 3'), arrow(102, 44, 108, 54, HL, 2), line('M10 104 L112 104', C.ink, 2), ground),
   /** Therefore: two cards, the sign ∴ and the conclusion below. */
   'filg.följaktligen': all(bg(), card(30, 22, 40, 22, dot(30, 22, 6, SEA)), card(90, 22, 40, 22, sq(90, 22, 6, C.yellow)), sign(60, 54, '∴', 30, HL),
@@ -195,7 +195,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
     greyed(path('M30 76 L60 54 L90 76', 'none', C.grey, 2), card(60, 34, 50, 26, all(dot(50, 34, 6, C.grey2), sq(70, 34, 6, C.grey2))))),
   /** Inference: the bold step (arrow) from the premise cards to the conclusion. */
   'filg.slutledning': all(bg(), greyed(card(30, 22, 40, 22, dot(30, 22, 6, C.grey2)), card(90, 22, 40, 22, sq(90, 22, 6, C.grey2)), card(60, 96, 58, 22, all(dot(50, 96, 5, C.grey2), sq(70, 96, 5, C.grey2)))),
-    path('M30 36 C30 56 60 48 60 62 M90 36 C90 56 60 48 60 62', 'none', HL, 3.4), arrow(60, 58, 60, 80, HL, 4.2), sparkle(80, 66, 5, GOLD), sparkle(40, 66, 3.5, GOLD)),
+    moving('filg-slutledning', '0%,10%{transform:translate(0,-16px);opacity:0}50%,100%{transform:translate(0,0);opacity:1}', { dur: 3.2 }, path('M30 36 C30 56 60 48 60 62 M90 36 C90 56 60 48 60 62', 'none', HL, 3.4), arrow(60, 58, 60, 80, HL, 4.2)), moving('filg-slutledning-glans', '0%,50%{opacity:0}65%,100%{opacity:1}', { dur: 3.2 }, sparkle(80, 66, 5, GOLD), sparkle(40, 66, 3.5, GOLD))),
   /** Deduction: from the general (many in a wide funnel) down to one single case. */
   'filg.deduktion': all(bg(), path('M14 14 L106 14 L70 66 L70 84 L50 84 L50 66 Z', '#e6f0fa', C.ink, 1.6), ...[[26, 24], [42, 22], [58, 26], [74, 22], [92, 24], [36, 38], [54, 40], [72, 38], [60, 54]].map(([x, y]) => bird(x!, y!, 0.6, C.white)),
     arrow(60, 86, 60, 96, HL, 3), bird(60, 104, 1, HL), ring(62, 102, 11)),
