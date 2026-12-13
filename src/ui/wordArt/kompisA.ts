@@ -47,6 +47,10 @@ const check = (x: number, y: number, s = 1, col: string = C.green) => checkIcon(
 const flower = (x: number, y: number, col: string = C.pink) => all(line(`M${x} ${y} L${x} ${y + 9}`, C.green, 1.4), ...[0, 72, 144, 216, 288].map((a) => circle(x + Math.cos((a * Math.PI) / 180) * 2.6, y + Math.sin((a * Math.PI) / 180) * 2.6, 2, col, C.ink, 0.6)), circle(x, y, 1.5, C.yellow, null));
 const paper = (x: number, y: number, rot = 0) => g(`translate(${x} ${y}) rotate(${rot})`, rect(-12, -15, 24, 30, C.white, 2, C.ink, 1.4), line('M-7 -6 L7 -6 M-7 -1 L7 -1 M-7 4 L3 4', C.grey2, 1.4));
 
+/** A thick wooden part (ink outline with a coloured core). */
+const limb3 = (d: string, col: string) => line(d, C.ink, 6) + line(d, col, 4);
+/** A small flying bolt. */
+const bolt = (x: number, y: number) => all(rect(x - 1.2, y, 2.4, 6, C.silver, 0.5, C.ink, 0.8), rect(x - 2.6, y - 2, 5.2, 2.4, C.silver, 0.5, C.ink, 0.8));
 export const KOMPISA: Record<string, Svg> = {
   // ── k2 Vad kul och vad skönt ─────────────────────────────────────
   // kul: two friends laugh together over a game of cards; a grey friend at the side only watches.
@@ -118,14 +122,20 @@ export const KOMPISA: Record<string, Svg> = {
     waShake('kma-stackare', fig(60, C.sky, 'frown', { h: 0.9 }), drop(54, 36, 0.6), drop(66, 34, 0.5),
       reach(60, 0.9, 1, 78, 62), line('M78 62 L84 40', C.ink, 1.6), path('M74 34 L84 40 L94 30 M80 26 L84 40 L88 24', 'none', '#5b7fb5', 2)),
     path('M38 110 C40 104 48 104 50 110 Z', C.pink, C.ink, 1.2), path('M44 104 L48 96 L52 104', C.tan, C.ink, 1)),
-  // stackars: close-up of the feeling – a friend tilts the head with soft, pitying eyes and a hand on the heart, looking at the one on crutches with a leg in plaster.
+  // stackars: the adjective before a noun, aimed at someone else – "stackars hund!". The pitying friend (big, tilted head, soft eyes, hand on the heart)
+  // looks down at a small dog with a vet cone and a bandaged paw; the speech bubble repeats the dog with a tear. The poor one is NOT a person
+  // (unlike stackare, the poor soul himself, alone in the rain): the word is the speaker's pity attached to whatever comes after it.
   'kma.stackars': all(ground, path('M2 112 C2 92 16 84 38 84 C60 84 72 92 72 112 Z', C.orange, C.ink, 1.8),
     g('rotate(-10 38 56)', circle(38, 56, 24, C.skin, C.ink, 1.8), path('M14 52 C12 24 64 24 62 52 C56 38 22 38 14 52 Z', C.hair, C.ink, 1.6),
-      path('M24 50 L34 47 M52 50 L42 47', 'none', C.ink, 1.6), circle(30, 56, 2.4, C.ink, null), circle(46, 56, 2.4, C.ink, null), circle(31, 55, 0.8, C.white, null), circle(47, 55, 0.8, C.white, null),
+      path('M24 50 L34 47 M52 50 L42 47', 'none', C.ink, 1.6), circle(31, 57, 2.4, C.ink, null), circle(47, 57, 2.4, C.ink, null), circle(32, 56, 0.8, C.white, null), circle(48, 56, 0.8, C.white, null),
       path('M32 68 Q38 64 44 68', 'none', C.ink, 1.6), ellipse(24, 63, 3, 1.8, '#f08aa0', null), ellipse(52, 63, 3, 1.8, '#f08aa0', null)),
     line('M30 104 L40 92', C.skin, 7), circle(41, 92, 4.6, C.skin, C.ink, 1.2), heart(40, 98, 0.45),
-    waBob('kma-stackars', 2, heart(68, 34, 0.5, '#f08aa0'), heart(76, 24, 0.35, '#f08aa0')),
-    fig(96, C.green, 'frown', { h: 0.82 }), rect(98, 84, 8, 22, C.white, 2, C.ink, 1.4), line('M84 48 L80 112 M110 48 L114 112', C.grey, 2.4), line('M82 48 L88 48 M108 48 L114 48', C.grey, 2.4)),
+    dog(92, 112, 1.3), path('M74 77 L77.5 75.4 M84 77 L80.5 75.4', 'none', C.ink, 1.1), drop(74.5, 86, 0.55),
+    line('M69 74 L89 69', C.ink, 5.4), line('M69 74 L89 69', C.white, 3.6), line('M86 70 L90 64 M87 70 L93 66', C.ink, 1),
+    rect(78.5, 101, 7, 10, C.white, 1.5, C.ink, 1), line('M78.5 104 L85.5 104 M78.5 107 L85.5 107', C.grey2, 0.8),
+    g('translate(97 98) rotate(30)', rect(-5, -2, 10, 4, '#f2d6b0', 1, C.ink, 0.9), rect(-2, -5, 4, 10, '#f2d6b0', 1, C.ink, 0.9)),
+    waBob('kma-stackars', 2, say(92, 24, 40, 26, 58, 34, all(circle(86, 25, 7, C.tan, C.ink, 1.2), path('M79 21 C76 27 78 31 81 29 Z M93 21 C96 27 94 31 91 29 Z', '#a0673d', C.ink, 1),
+      path('M82 22 q2 -2 3 0 M87 22 q2 -2 3 0', 'none', C.ink, 0.9), circle(83.5, 25, 0.9, C.ink, null), circle(88.5, 25, 0.9, C.ink, null), circle(86, 29, 1.3, C.ink, null), drop(103, 26, 0.6))))),
   // ── k6 Vi hörs ───────────────────────────────────────────────────
   // puss: a mum leans over and gives her child a quick kiss on the cheek; a small heart and a lip mark.
   'kma.puss': all(path('M4 112 C6 92 18 84 34 84 C48 84 56 92 58 112 Z', C.purple, C.ink, 1.8), path('M50 112 C54 96 62 92 76 92 C92 92 102 98 106 112 Z', C.yellow, C.ink, 1.8),
@@ -254,11 +264,19 @@ export const KOMPISA: Record<string, Svg> = {
   'kma.överskattad': all(ground, rect(8, 8, 56, 40, C.white, 3, C.ink, 1.6), star(15, 24, 4.6), star(26, 24, 4.6), star(37, 24, 4.6), star(48, 24, 4.6), star(59, 24, 4.6), line('M16 38 L56 38', C.grey2, 2),
     mini(14, 66, C.red), mini(30, 64, C.green, true), mini(46, 66, C.sky), path('M8 58 l-3 -6 M22 56 l-2 -6 M52 56 l3 -6', 'none', HL, 1.4), rect(4, 72, 52, 40, '#e9e4da', 3, null),
     fig(88, C.mint, 'frown', { h: 0.94 }), reach(88, 0.94, -1, 72, 70), cup(70, 72), T(104, 26, '…', 12, C.grey)),
-  // kass: the brand-new umbrella (the price tag still on) breaks at the first gust – spokes snapped, a piece flying off; the owner glares at it. Grey: a good umbrella that holds.
-  'kma.kass': all(cloud(30, 14, 1, C.grey), drops(22, 28), drops(90, 26), ground,
-    greyed(line('M14 112 L14 70', C.ink, 2), path('M0 70 C0 52 28 52 28 70 Z', '#5b7fb5', C.ink, 1.4)),
-    fig(54, C.red, 'angry'), reach(54, 1, 1, 78, 60), line('M78 60 L82 30', C.ink, 2),
-    waShake('kma-kass', path('M66 18 L82 30 L98 14 C94 22 88 24 82 24 L76 26 C72 24 68 22 66 18 Z', '#5b7fb5', C.ink, 1.6), path('M70 22 L64 10 M94 18 L102 8 M82 30 L80 18', 'none', C.ink, 1.4)),
-    line('M83 38 L92 46', C.ink, 1), g('translate(94 50) rotate(20)', rect(-5, -3, 10, 7, C.white, 1, C.ink, 1), circle(-3, 0.5, 1, C.ink, null)),
-    g('translate(104 34) rotate(40)', path('M-6 0 L6 0 L0 -7 Z', '#5b7fb5', C.ink, 1.2)), path('M100 26 l4 -2 M106 30 l4 0', 'none', C.grey, 1.2), path('M40 20 l-4 -4 M66 22 l3 -5', 'none', HL, 1.6)),
+  // kass: bad quality. The box promises a fine new chair (the picture on the box); the real one collapsed the first time it was sat on –
+  // the seat cracked, the legs splayed, the bolts fly off – and the owner, sitting in the wreck, holds up the snapped leg with the price tag still on.
+  // No smell, no taste, no disgust (äcklig/vidrig): the thing itself is junk.
+  'kma.kass': all(ground,
+    rect(6, 62, 40, 50, '#d9b27a', 2, C.ink, 1.6), path('M6 62 L14 54 L38 54 L46 62', 'none', C.ink, 1.4), rect(11, 68, 30, 28, C.white, 2, C.ink, 1.2),
+    rect(16, 80, 18, 3.4, '#c9894f', 1, C.ink, 1), rect(30, 70, 3.4, 12, '#c9894f', 1, C.ink, 1), line('M18 83 L18 92 M32 83 L32 92', '#c9894f', 2.2), sparkle(36, 74, 3),
+    line('M14 102 L38 102', '#b08a5a', 1.4),
+    fig(62, C.red, 'frown', { h: 0.86 }), reach(62, 0.86, 1, 80, 52),
+    limb3('M80 52 L90 24', '#c9894f'), path('M87 25 L88 19 L90 23 L92 17 L93 25', '#c9894f', C.ink, 1),
+    line('M88 32 L98 38', C.ink, 0.9), g('translate(100 42) rotate(20)', rect(-5, -3, 10, 7, C.white, 1, C.ink, 1), circle(-3, 0.5, 0.9, C.ink, null)),
+    g('rotate(-28 92 104)', rect(90, 76, 4.4, 28, '#c9894f', 1, C.ink, 1.2), rect(98, 76, 4.4, 28, '#c9894f', 1, C.ink, 1.2), rect(90, 80, 12, 4, '#c9894f', 1, C.ink, 1)),
+    limb3('M86 108 L80 98', '#c9894f'), limb3('M112 108 L116 96', '#c9894f'),
+    g('rotate(6 99 106)', rect(82, 103, 34, 6, '#c9894f', 1.5, C.ink, 1.4), path('M98 103 L100 106 L97 109', 'none', C.ink, 1.1)),
+    waShake('kma-kass', bolt(88, 88), bolt(110, 84), bolt(104, 72), path('M84 90 l-4 -2 M114 80 l3 -3 M106 66 l2 -4', 'none', C.grey, 1.2)),
+    path('M48 26 l-4 -4 M76 26 l4 -4', 'none', HL, 1.6)),
 };

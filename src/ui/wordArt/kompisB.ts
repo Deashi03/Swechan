@@ -219,12 +219,17 @@ export const KOMPISB: Record<string, Svg> = {
     rect(92, 20, 10, 70, C.white, 5, C.ink, 1.6), circle(97, 92, 8, '#5aa7d6', C.ink, 1.6), rect(95, 74, 4, 16, '#5aa7d6', 1, null),
     ...[[14, 20], [26, 40], [12, 64], [82, 12], [78, 50], [110, 104]].map(([x, y]) => flake(x!, y!, 0.8))),
   // ── Grymt, sjukt och galet ──
-  /** A friend kicks the ball straight into the top corner – the net bulges – and the other friend throws both fists up: very good! */
-  'kmb.grym.2': all(rect(4, 100, 112, 12, '#9fd48a', 0, null), ground,
-    path('M66 30 L114 30 L114 112 M66 30 L66 112', 'none', C.white, 4), path('M66 30 L114 30 L114 112 M66 30 L66 112', 'none', C.ink, 1.2),
-    ...[0, 1, 2, 3, 4, 5].map((i) => line(`M${70 + i * 8} 32 L${70 + i * 8} 110`, '#c9c9c9', 0.8)), ...[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => line(`M68 ${38 + i * 8} L112 ${38 + i * 8}`, '#c9c9c9', 0.8)),
-    line('M14 92 C30 40 70 24 104 36', C.grey2, 1.6, '3 3'), ball(104, 38, 6), path('M96 30 l-4 -4 M110 30 l4 -4 M112 44 l4 3', 'none', HL, 1.8), star(92, 18, 5),
-    walker(16, C.red, 1, 'laugh', true), stander(48, C.green, 'laugh', 0.82, { armL: [-6, -24], armR: [6, -24] }), line('M36 26 l-4 -4 M60 26 l4 -4', HL, 1.6)),
+  /** grym (slang): a friend's skill is top class. He plays a guitar solo; the two friends watching hold up score cards with the top mark, 10 and 10,
+   *  with big laughs – that is grymt! Not something hard to believe (otrolig) or a thrill (häftig): a verdict on how good someone is at something. */
+  'kmb.grym.2': all(ground,
+    stander(34, C.purple, 'laugh', 0.9, { armL: [-13, 11], armR: [-4, 33] }),
+    g('rotate(32 40 76)', limb('M34 76 L4 76', C.brown, 3), rect(0, 73, 7, 6, C.dark, 1.5, C.ink, 1), ellipse(46, 76, 9, 8, C.red, C.ink, 1.6), ellipse(36, 76, 7, 6.4, C.red, C.ink, 1.6), ellipse(41, 76, 9.5, 6, C.red, null),
+      circle(40, 76, 2.6, C.dark, null), line('M10 75 L50 75 M10 77 L50 77', C.white, 0.5)),
+    circle(14, 56, 2.8, C.skin, C.ink, 1.2), circle(39.6, 76, 2.8, C.skin, C.ink, 1.2),
+    waBob('kmb-grym', 4, mnote(10, 28, 0.9, C.purple), mnote(56, 20, 0.8, C.pink), sparkle(22, 12, 4), sparkle(58, 46, 3)),
+    stander(80, C.green, 'laugh', 0.74, { armL: [-2, -22], armR: [2, -22] }), rect(68, 20, 24, 19, C.white, 2, C.ink, 1.6), T(80, 35, '10', 14, C.red),
+    stander(106, C.orange, 'laugh', 0.68, { long: true, armL: [-2, -22], armR: [2, -22] }), rect(96, 28, 21, 17, C.white, 2, C.ink, 1.6), T(106.5, 41.5, '10', 12, C.red),
+    line('M66 14 l-4 -4 M94 14 l4 -4', HL, 1.6)),
   /** A roller coaster loop, the car at the top with arms in the air. */
   'kmb.häftig': all(ground, path('M4 104 C30 104 40 96 46 70 C52 34 92 34 92 64 C92 92 58 92 60 64 C62 40 96 30 116 52', 'none', C.red, 4),
     line('M20 104 L20 112 M40 92 L40 112 M70 90 L70 112 M100 44 L100 112', C.grey, 2),
@@ -459,11 +464,20 @@ export const KOMPISB: Record<string, Svg> = {
     path('M96 34 C96 28 104 28 104 34', 'none', C.ink, 1.2), rect(94, 34, 12, 12, '#dceffa', 2, C.ink, 1.1), circle(100, 40, 2.4, C.gold, C.ink, 0.9), line('M101 41 L106 45', C.gold, 1.4),
     fig(46, C.green, 'angry', 0.95), waShake('kmb-fan', circle(37, 80, 3, C.skin, C.ink, 1.1), circle(55, 80, 3, C.skin, C.ink, 1.1)),
     bubble(22, 16, 32, T(22, 21, '#@!', 13, HL), false)),
-  /** The strongest swear word: an adjective in front of a thing – the bubble shows the grawlix right in front of the smashed phone; the face is red, steam blows from the ears, and the anger meter is at the very top. */
-  'kmb.jävla': all(ground, g('translate(70 106) rotate(-80)', rect(-6, -10, 12, 20, C.dark, 3, C.ink, 1.4), rect(-4.4, -7.6, 8.8, 14, '#bfe3f5', 1, null), path('M-3 -5 L1 -1 L-2 2 L3 6 M1 -1 L4 -4', 'none', C.ink, 0.9)),
-    waShake('kmb-javla', fig(34, C.red, 'angry', 1), circle(34, 25, 7.4, 'rgba(232,48,44,0.35)', null), path('M20 22 q-6 -4 -2 -10 q-6 -2 -2 -8 M48 22 q6 -4 2 -10 q6 -2 2 -8', 'none', C.grey2, 2.2)),
-    bubble(80, 18, 60, all(T(68, 24, '#@!!', 12, C.red), g('translate(98 18)', rect(-5, -9, 10, 17, C.dark, 2, C.ink, 1.2), rect(-3.6, -7, 7.2, 12, '#bfe3f5', 0.5, null), path('M-2 -5 L1 -1 L-1 2 L2 4', 'none', C.ink, 0.8))), true),
-    g('translate(96 92)', path('M-16 0 A16 16 0 0 1 -8 -13.9 L-4 -6.9 A8 8 0 0 0 -8 0 Z', C.green, C.ink, 1), path('M-8 -13.9 A16 16 0 0 1 8 -13.9 L4 -6.9 A8 8 0 0 0 -4 -6.9 Z', C.yellow, C.ink, 1), path('M8 -13.9 A16 16 0 0 1 16 0 L8 0 A8 8 0 0 0 4 -6.9 Z', '#e8302c', C.ink, 1),
-      line('M0 0 L13 -6', C.ink, 2.2), circle(0, 0, 2.4, C.ink, null), rect(-18, 0, 36, 10, C.grey2, 2, C.ink, 1.2))),
+  /** jävla: the strongest swear word as an ADJECTIVE before a noun – "the damned phone!". Close-up: a hand holds up the smashed phone that will not work,
+   *  and the curse hangs ON the thing itself, a red tag with #@!! tied to it, flames behind it (the strongest word). The furious owner is only a small face in the
+   *  corner. The neighbours (fan, jäkla, svära) put the #@! in a speech bubble as an exclamation; here it is attached to the object. */
+  'kmb.jävla': all(
+    limb('M30 120 L50 94', C.red, 14), ellipse(50, 90, 9, 7, C.skin, C.ink, 1.6),
+    g('translate(64 62) rotate(-10)', rect(-21, -36, 42, 72, C.dark, 7, C.ink, 1.8), rect(-17, -29, 34, 56, '#bfe3f5', 2, null),
+      path('M4 -6 L-10 -22 L-16 -16 M4 -6 L14 -24 L17 -14 M4 -6 L-15 10 L-8 20 M4 -6 L16 6 M4 -6 L1 25 M-10 -22 L-17 -24 M16 6 L17 18', 'none', C.ink, 1.2),
+      circle(4, -6, 3, 'none', C.ink, 1), circle(0, 31, 2.4, C.grey, null), path('M-6 -10 L6 2 M6 -10 L-6 2', 'none', '#e8302c', 2.4)),
+    ellipse(44, 74, 5, 4, C.skin, C.ink, 1.3), ellipse(86, 74, 5, 3.4, C.skin, C.ink, 1.2), ellipse(86, 82, 5, 3.4, C.skin, C.ink, 1.2), ellipse(85, 90, 5, 3.4, C.skin, C.ink, 1.2),
+    line('M78 24 L85 32', C.ink, 1.4),
+    waShake('kmb-javla', g('translate(-6 15)', path('M92 18 C88 8 96 4 94 -2 C100 4 104 2 104 -4 C110 4 116 6 114 18 Z', '#f2a03a', null), path('M96 16 C94 10 100 8 99 4 C104 8 108 8 108 4 C112 10 112 14 110 16 Z', C.yellow, null)),
+      g('translate(97 35) rotate(12)', rect(-15, -9, 30, 18, '#e8302c', 3, C.ink, 1.6), circle(-11, 0, 1.6, C.white, C.ink, 0.8), T(2.5, 4, '#@!!', 9, C.white))),
+    g('translate(20 24)', circle(0, 0, 14, '#f4a3a0', C.ink, 1.6), path('M-14 -2 C-14 -18 14 -18 14 -2 C8 -9 -8 -9 -14 -2 Z', C.hair, C.ink, 1.2),
+      path('M-8 -3 L-2 0 M8 -3 L2 0', 'none', C.ink, 1.6), circle(-5, 3, 1.4, C.ink, null), circle(5, 3, 1.4, C.ink, null), rect(-5, 7, 10, 4, C.white, 1, C.ink, 1.1), line('M-1.6 7 L-1.6 11 M1.6 7 L1.6 11', C.ink, 0.6)),
+    path('M4 14 q-4 -4 -1 -8 M36 14 q4 -4 1 -8', 'none', C.grey2, 2), line('M34 32 L44 40', HL, 1.6)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
