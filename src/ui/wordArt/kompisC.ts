@@ -9,6 +9,7 @@ import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waBo
 import { type Build } from './figures';
 import { T } from './people';
 import { P, greyed, type Mood } from './blindFix';
+import { bed, block, door, win } from './homeKit';
 
 // ── Basics ───────────────────────────────────────────────────────────
 const HL = C.accent;
@@ -122,6 +123,40 @@ export const KOMPISC: Record<string, string> = {
   'kmc.studentförening.1': all(ground, rect(8, 8, 104, 58, '#c99a6a', 3, C.ink, 2),
     ...[[28, C.white, ball(28, 32, 9)], [60, '#e3f0fa', clap(60, 34, 1.1)], [92, '#fdeaea', flagJp(92, 32, 1.2)]].map(([x, col, inner]) => all(rect((x as number) - 14, 16, 28, 40, col as string, 2, C.ink, 1.3), circle(x as number, 18, 2, RED, C.ink, 0.8), inner as Svg, ...[0, 1, 2].map((i) => mini((x as number) - 8 + i * 8, 50, [C.orange, C.green, C.sky][i]!, 'smile', 0.32)))),
     fig(40, C.orange, 'smile', { h: 0.62, hairStyle: 'long' }), fig(78, C.green, 'smile', { h: 0.62 }, undefined, [[86, 86], [92, 70]])),
+  // ── k34 Korridor och studentrum ──
+  // korridor (studentboende): a long hall seen from above in section – six small rooms with a bed each along both sides, one big shared kitchen at the end.
+  'kmc.korridor.2': all(rect(6, 10, 108, 100, '#efe6d6', 3, C.ink, 2), rect(6, 50, 80, 20, '#d8cdb8', 0, C.ink, 1.2),
+    ...[0, 1, 2, 3].map((i) => all(rect(6 + i * 20, 10, 20, 40, C.white, 0, C.ink, 1.4), rect(9 + i * 20, 14, 8, 16, C.sky, 1, C.ink, 0.9), rect(9 + i * 20, 14, 8, 4, C.white, 1, C.ink, 0.8), rect(18 + i * 20, 38, 6, 8, C.tan, 1, C.ink, 0.8), line(`M${10 + i * 20} 50 L${20 + i * 20} 50`, '#d8cdb8', 2.4),
+      rect(6 + i * 20, 70, 20, 40, C.white, 0, C.ink, 1.4), rect(9 + i * 20, 90, 8, 16, C.pink, 1, C.ink, 0.9), rect(9 + i * 20, 102, 8, 4, C.white, 1, C.ink, 0.8), rect(18 + i * 20, 74, 6, 8, C.tan, 1, C.ink, 0.8), line(`M${10 + i * 20} 70 L${20 + i * 20} 70`, '#d8cdb8', 2.4))),
+    rect(86, 10, 28, 100, '#fdf3dc', 0, C.ink, 1.8), line('M86 52 L86 68', '#fdf3dc', 2.6), rect(90, 14, 20, 10, C.grey2, 1, C.ink, 1.1), circle(95, 19, 2.4, C.dark, null), circle(105, 19, 2.4, C.dark, null), rect(92, 46, 18, 28, C.tan, 2, C.ink, 1.2), ...[0, 1, 2].map((i) => circle(96 + (i % 2) * 10, 42 + i * 16, 2.6, C.brown, C.ink, 0.8)), rect(98, 84, 12, 22, C.white, 1, C.ink, 1.1),
+    mini(46, 60, C.orange, 'smile', 0.6), mini(70, 60, C.green, 'smile', 0.6, true)),
+  // studentrum: one small room – a bed, a desk with a laptop and books, a window; the student reads at the desk.
+  'kmc.studentrum.1': all(rect(4, 8, 112, 104, '#f2e9da', 4, C.ink, 2), path('M4 86 L116 86 L116 112 L4 112 Z', '#d9c3a0', C.ink, 1.6), win(86, 34, 30, 28), bed(36, 96, 0.9, BLUE),
+    rect(70, 70, 42, 4, C.tan, 1, C.ink, 1.4), line('M74 74 L74 100 M108 74 L108 100', C.brown, 2.4), rect(92, 60, 14, 10, C.dark, 1.5, C.ink, 1.2), path('M90 70 L108 70', 'none', C.ink, 1.6), ...[[72, RED], [76, C.green], [80, GOLD]].map(([x, c]) => rect(x as number, 56, 4, 14, c as string, 1, C.ink, 0.9)),
+    mini(84, 62, C.purple, 'smile', 0.75, true), rect(14, 20, 20, 14, C.white, 1, C.ink, 1.1), flagJp(24, 27, 0.8)),
+  // studentbostad: a block of homes just for students – students with backpacks and boxes on their way in; a grey ordinary family can't.
+  'kmc.studentbostad.1': all(ground, block(54, 104, 72, 5, '#e6d3b3', 4), rect(48, 86, 12, 18, C.brown, 1, C.ink, 1.2), g('translate(54 8)', path('M-12 0 L0 -6 L12 0 L0 6 Z', C.ink, C.ink, 1), line('M8 2 L8 8', C.ink, 1.2), circle(8, 9, 1.4, GOLD, null)), rect(36, 8, 36, 2, 'none', 0, null),
+    fig(100, C.orange, 'smile', { h: 0.62 }, undefined, [[106, 92], [108, 86]]), rect(103, 80, 12, 10, C.tan, 1, C.ink, 1.1), path('M93 74 L91 90 L97 90 Z', C.navy, C.ink, 1), fig(14, C.green, 'smile', { h: 0.62, hairStyle: 'long' }), path('M7 74 L5 90 L11 90 Z', RED, C.ink, 1)),
+  // gemensamt kök: one kitchen, three people – each cooks on their own part of the long stove, each has an own cupboard with a colour.
+  'kmc.gemensamt-kök.1': all(rect(4, 8, 112, 104, '#f2ede2', 4, C.ink, 2), ...[0, 1, 2, 3].map((i) => rect(10 + i * 26, 12, 22, 18, [RED, BLUE, C.green, GOLD][i]!, 2, C.ink, 1.3)), ...[0, 1, 2, 3].map((i) => circle(17 + i * 26, 21, 1.4, C.white, null)),
+    rect(6, 78, 108, 34, C.white, 1, C.ink, 1.6), rect(6, 74, 108, 6, C.grey2, 1, C.ink, 1.4), rect(42, 84, 36, 24, C.dark, 2, C.ink, 1.4), rect(46, 90, 28, 14, '#5a5560', 1, null), line('M46 87 L74 87', C.silver, 1.6), ...[16, 30, 90, 104].map((x) => line(`M${x} 84 L${x} 108`, C.grey2, 1)), ...[22, 98].map((x) => line(`M${x - 3} 88 L${x + 3} 88`, C.ink, 1.6)), ...[24, 60, 96].map((x) => all(ellipse(x, 72, 10, 3, C.dark, C.ink, 1.2), path(`M${x - 9} 72 L${x - 8} 64 L${x + 8} 64 L${x + 9} 72 Z`, C.silver, C.ink, 1.2))),
+    mini(24, 46, RED, 'smile', 0.8), mini(60, 46, BLUE, 'smile', 0.8, true), mini(96, 46, C.green, 'smile', 0.8)),
+  // korridorsfest: the hall of the corridor at night – doors open on both sides, people dance in the middle, music and balloons.
+  'kmc.korridorsfest.1': all(rect(4, 8, 112, 104, '#463e5e', 4, C.ink, 2), path('M30 40 L90 40 L116 112 L4 112 Z', '#6a5f86', null), line('M30 40 L4 112 M90 40 L116 112', C.ink, 1.4), rect(30, 14, 60, 26, '#5a5076', 0, C.ink, 1.4),
+    ...[[12, 50], [22, 46]].map(([x, y]) => rect(x!, y!, 8, 30, '#fff3b0', 0, C.ink, 1)), ...[[100, 50], [90, 46]].map(([x, y]) => rect(x!, y!, 8, 30, '#fff3b0', 0, C.ink, 1)),
+    g('translate(0 0)', fig(40, C.orange, 'laugh', { h: 0.62, bg: '#6a5f86' }, [[30, 74], [28, 62]], [[50, 74], [54, 62]]), fig(80, C.green, 'laugh', { h: 0.62, hairStyle: 'long', bg: '#6a5f86' }, [[70, 76], [66, 66]], [[90, 76], [94, 64]])),
+    fig(60, C.pink, 'smile', { h: 0.55, bg: '#6a5f86' }),
+    waBob('kmc-fest', 4, music(40, 26, 0.9, GOLD), music(80, 22, 0.9, C.pink)), ...[[16, 24, RED], [104, 22, BLUE]].map(([x, y, c]) => all(line(`M${x} ${(y as number) + 10} L${(x as number) + 2} ${(y as number) + 24}`, C.white, 0.8), ellipse(x as number, y as number, 6, 8, c as string, C.ink, 1.2)))),
+  // arg lapp: a note on the fridge – an angry face and many exclamation marks, pointing at the dirty dishes left in the sink below.
+  'kmc.arg-lapp.1': all(rect(10, 6, 56, 106, C.white, 4, C.ink, 2), line('M10 44 L66 44', C.ink, 1.6), rect(56, 22, 4, 12, C.grey, 1, C.ink, 1), rect(56, 54, 4, 16, C.grey, 1, C.ink, 1),
+    waShake('kmc-arg-lapp', g('translate(38 70) rotate(-4)', rect(-20, -16, 40, 34, '#fff59a', 1, C.ink, 1.4), circle(0, -26, 3, RED, C.ink, 1), circle(-10, -6, 7, C.white, C.ink, 1.2), line('M-14 -10 L-11 -8 M-6 -10 L-9 -8', C.ink, 1.2), path('M-13 -1 Q-10 -4 -7 -1', 'none', C.ink, 1.2), T(9, 0, '!!!', 14, RED), line('M-15 8 L15 8 M-15 13 L9 13', LN, 1.4))),
+    rect(70, 70, 46, 42, C.grey2, 1, C.ink, 1.6), rect(74, 66, 38, 8, C.silver, 2, C.ink, 1.4), ...[[80, 64], [90, 60], [100, 63]].map(([x, y]) => ellipse(x!, y!, 9, 3, C.white, C.ink, 1.2)), path('M84 56 L92 46 L96 50 L88 60 Z', C.white, C.ink, 1.1), ...[[82, 60], [96, 58], [104, 62]].map(([x, y]) => circle(x!, y!, 1.6, '#8a6a3a', null)), line('M108 54 L112 50 M110 58 L115 56', C.grey, 1.2)),
+  // kylskåpshylla: an open fridge with four shelves, each with a name tag in its own colour; one shelf (the student's own, yellow) is pulled out a little.
+  'kmc.kylskåpshylla.1': all(rect(20, 6, 74, 106, C.white, 4, C.ink, 2), rect(26, 12, 62, 94, '#e8f4fa', 2, C.ink, 1.2), path('M94 8 L114 16 L114 104 L94 110 Z', '#f3f6f8', C.ink, 1.6),
+    ...[0, 1, 2, 3].map((i) => all(line(`M26 ${34 + i * 22} L88 ${34 + i * 22}`, C.ink, 1.6), rect(28, 26 + i * 22, 12, 6, [RED, BLUE, GOLD, C.green][i]!, 1, C.ink, 0.8))),
+    rect(46, 22, 8, 12, C.white, 1, C.ink, 1), ellipse(66, 30, 7, 4, C.orange, C.ink, 1), rect(48, 46, 10, 10, '#f2d8a0', 1, C.ink, 1), rect(72, 64, 8, 14, BLUE, 1, C.ink, 1),
+    waIn('kmc-kylskapshylla', -10, 0, g('translate(6 0)', rect(24, 76, 66, 4, HI, 1, C.ink, 1.4), rect(28, 70, 12, 6, GOLD, 1, C.ink, 0.8), circle(50, 72, 4, C.red, C.ink, 1), rect(60, 64, 8, 12, C.white, 1, C.ink, 1), ellipse(78, 73, 6, 3, '#f2c14e', C.ink, 1))),
+    mini(108, 100, C.purple, 'smile', 0.6, true)),
 };
 // helpers for the later modules of the group (removed when all are used)
-void [moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
+void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
