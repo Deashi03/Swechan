@@ -309,6 +309,34 @@ export const KOMPISC: Record<string, string> = {
     line('M26 105.5 L82 105.5', RED, 1.6, '4 3'), ...[[38, 101], [50, 102], [62, 101], [44, 96], [56, 97], [70, 102]].map(([x, y]) => ellipse(x!, y!, 6, 2.6, C.gold, C.ink, 0.9)),
     greyed(path('M88 50 L112 50 L114 108 L86 108 Z', C.grey2, C.ink, 1.4), rect(88, 52, 24, 54, C.grey, 1, null)),
     cal(84, 8, 32, 26, [11, 12, 13], RED, 7, 2), mini(16, 100, C.sky, 'frown', 0.8)),
+  // ── k41 Labb och slutspurt ──
+  // labb: the lab room – a long bench with flasks and a rack of test tubes, a sink, and a student in a white coat and glasses.
+  'kmc.labb.1': all(rect(4, 8, 112, 104, '#e6eef0', 4, C.ink, 2), rect(4, 76, 112, 6, '#5a6b74', 1, C.ink, 1.6), rect(8, 82, 104, 30, C.white, 1, C.ink, 1.4), line('M60 82 L60 112', C.ink, 1),
+    ...[[14, 40], [36, 40], [86, 40], [108, 40]].map(([x, y]) => rect(x! - 8, y! - 26, 16, 22, '#cfe3f0', 1, C.ink, 1)),
+    path('M76 52 L84 52 L84 60 L94 74 L66 74 L76 60 Z', 'rgba(220,240,252,0.7)', C.ink, 1.4), path('M70 70 L90 70 L94 74 L66 74 Z', C.green, null), rect(96, 64, 16, 10, C.tan, 1, C.ink, 1), ...[99, 104, 109].map((x, i) => all(rect(x - 1.6, 54, 3.2, 16, 'rgba(220,240,252,0.8)', 1, C.ink, 0.8), rect(x - 1.6, 62, 3.2, 8, [RED, BLUE, GOLD][i]!, 0, null))),
+    F({ x: 34, top: C.white, bottom: C.navy, mood: 'smile', h: 0.62 }, undefined, [[44, 76], [52, 70]]), g('translate(34 72)', rect(-6.5, -17.6, 5.4, 3.4, 'none', 1, C.ink, 1), rect(1.1, -17.6, 5.4, 3.4, 'none', 1, C.ink, 1))),
+  // labba: two students at the bench – she pours from the test tube into the flask and the liquid bubbles and changes colour; he writes it down.
+  'kmc.labba.1': all(rect(4, 74, 112, 6, '#5a6b74', 1, C.ink, 1.6), line('M4 112 L116 112', C.grey2, 2), mini(28, 58, C.white, 'smile', 1.1, true), mini(96, 58, C.white, 'smile', 1.1), sheet(84, 62, 22, 14, 2),
+    path('M54 44 L64 44 L64 54 L76 72 L42 72 L54 54 Z', 'rgba(220,240,252,0.7)', C.ink, 1.6), path('M48 64 L70 64 L76 72 L42 72 Z', C.purple, null),
+    waSway('kmc-labba-ror', 10, g('translate(44 30) rotate(-40)', rect(-3, -16, 6, 22, 'rgba(220,240,252,0.8)', 2, C.ink, 1.1), rect(-3, -6, 6, 12, BLUE, 1, null))), line('M48 34 L36 46', C.ink, 4.6), line('M48 34 L36 46', C.white, 3),
+    waIn('kmc-labba', 0, 16, circle(54, 58, 2.2, 'none', C.purple, 1.2), circle(60, 50, 2.6, 'none', C.purple, 1.2), circle(64, 40, 2, 'none', C.purple, 1.2), circle(58, 34, 1.6, 'none', C.purple, 1.2))),
+  // kollegieblock: a big lined notebook with a metal spiral and punched holes along the edge; one page is half torn out.
+  'kmc.kollegieblock.1': all(rect(22, 10, 76, 100, '#2f6b8a', 3, C.ink, 2), rect(28, 14, 68, 94, C.white, 1, C.ink, 1.4), ...Array.from({ length: 11 }, (_, i) => line(`M34 ${30 + i * 7} L92 ${30 + i * 7}`, '#a9c9e6', 1)), line('M40 18 L40 106', '#e89a9a', 1),
+    ...Array.from({ length: 10 }, (_, i) => all(circle(28, 18 + i * 9.4, 2, '#f6f2ea', C.ink, 0.8), path(`M20 ${16 + i * 9.4} C16 ${18 + i * 9.4} 18 ${22 + i * 9.4} 28 ${20 + i * 9.4}`, 'none', C.silver, 2.2))),
+    line('M46 36 L84 36 M46 43 L78 43 M46 50 L82 50', C.navy, 1.4), g('translate(96 80) rotate(35)', rect(-3, -22, 6, 32, GOLD, 1, C.ink, 1.2), path('M-3 10 L0 16 L3 10 Z', C.beige, C.ink, 1))),
+  // slutspurt: the last days on the calendar – she runs as fast as she can with her books towards the finish line before the end.
+  'kmc.slutspurt.1': all(ground, cal(70, 6, 46, 30, [12, 13], RED), line('M104 112 L104 52', C.ink, 1.6), path('M104 52 L116 56 L104 60 Z', C.white, C.ink, 1), line('M96 70 L112 70', HL, 2, '3 2'),
+    waIn('kmc-slutspurt', -22, 0, g('rotate(12 54 112)', F({ x: 54, top: C.orange, mood: 'shock', h: 0.7, hairStyle: 'long' }, [[42, 66], [36, 74]], [[66, 60], [72, 52]]), book(72, 50, BLUE, 0.5)),
+      line('M22 50 L34 50 M18 60 L32 60 M22 70 L34 70', C.grey, 2))),
+  // läsa in: alone at home without a teacher (grey board) she works through the book chapter by chapter; ticks appear one by one.
+  'kmc.läsa-in.1': all(ground, greyed(rect(6, 10, 40, 26, '#2f5a46', 2, C.ink, 1.4), mini(26, 52, C.grey, 'smile', 0.7)), line('M8 8 L46 40', RED, 2.4),
+    rect(52, 10, 62, 54, C.white, 3, C.ink, 1.6), ...[0, 1, 2, 3].map((i) => all(rect(58, 16 + i * 12, 8, 8, '#f3f1ec', 1, C.ink, 1), line(`M70 ${20 + i * 12} L104 ${20 + i * 12}`, LN, 1.6))),
+    waIn('kmc-lasa-in', 0, -6, ...[0, 1, 2].map((i) => path(`M59 ${20 + i * 12} L61.5 ${22.5 + i * 12} L65.5 ${16.5 + i * 12}`, 'none', C.green, 2))),
+    rect(30, 86, 60, 4, C.tan, 1, C.ink, 1.4), mini(60, 74, C.purple, 'smile', 1, true), path('M46 86 L60 80 L74 86 L74 88 L60 83 L46 88 Z', BLUE, C.ink, 1.2), mug(86, 82, C.white, true)),
+  // tentasal: a big hall with rows of small single desks far apart – everyone writes in silence; the clock on the wall.
+  'kmc.tentasal.1': all(rect(4, 8, 112, 104, '#eae4d8', 4, C.ink, 2), circle(60, 22, 9, C.white, C.ink, 1.6), line('M60 22 L60 15 M60 22 L65 22', C.ink, 1.4),
+    ...[[22, 52, 0.55], [60, 52, 0.55], [98, 52, 0.55], [16, 80, 0.7], [60, 80, 0.7], [104, 80, 0.7]].map(([x, y, s], i) => all(mini(x!, y!, [C.orange, C.green, C.sky, C.purple, C.navy, RED][i]!, 'flat', s!, i % 2 === 1), rect(x! - 12 * s! - 4, y! + 10 * s! + 2, 24 * s! + 8, 4, C.tan, 1, C.ink, 1), rect(x! - 6 * s!, y! + 10 * s!, 12 * s!, 3, C.white, 0, C.ink, 0.6))),
+    line('M8 106 L112 106', C.grey2, 1.4)),
 };
 // helpers for the later modules of the group (removed when all are used)
 void [door, moving, waGrow, waShake, HI, think, ok, no, sheet, bun, wine, shot, book, music, uni, SOFT];
