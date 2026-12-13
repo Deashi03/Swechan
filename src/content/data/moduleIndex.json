@@ -59722,16 +59722,17 @@
    "id": "m.rostrakning",
    "contentVersion": 9,
    "updatedAt": "2026-12-13",
-   "titleSv": "Rösträkning",
-   "titleJa": "{開票|かいひょう}",
-   "descriptionSv": "Du lär dig vad som händer efter att vallokalerna har stängt, hur rösterna räknas på valnatten och de följande dagarna, och vilka ord som används när ett resultat är preliminärt, jämnt eller överklagas.",
-   "descriptionJa": "{投票所|とうひょうじょ}が{閉|し}まった{後|あと}に{何|なに}が{起|お}こるか、{開票|かいひょう}の{夜|よる}とその{後|あと}の{数日間|すうじつかん}に{票|ひょう}がどう{数|かぞ}えられるかを{学|まな}びます。{結果|けっか}が{暫定的|ざんていてき}なとき、{接戦|せっせん}のとき、{不服|ふふく}が{申|もう}し{立|た}てられたときに{使|つか}う{言葉|ことば}も{身|み}につけます。",
+   "titleSv": "Val, flyktingar och sanktioner",
+   "titleJa": "{選挙|せんきょ}、{難民|なんみん}、{制裁|せいさい}",
+   "descriptionSv": "Lär dig förklara hur ett val går till, från röstlängden till rösträkningen, och hur länder kan pressa ett annat land utan våld.",
+   "descriptionJa": "{選挙人名簿|せんきょにんめいぼ}から{開票|かいひょう}まで、{選挙|せんきょ}の{流|なが}れを{説明|せつめい}し、{国|くに}が{武力|ぶりょく}を{使|つか}わずにほかの{国|くに}に{圧力|あつりょく}をかける{方法|ほうほう}を{理解|りかい}できるようになります。",
    "categoryId": "R03-A01-T03",
    "tags": [
-    "politik",
-    "val"
+    "samhälle",
+    "val",
+    "internationell politik"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 1300.5001,
@@ -59781,20 +59782,22 @@
    "bodyFile": "rostrakning.json"
   },
   {
-   "id": "m.fo-008",
-   "contentVersion": 9,
+   "id": "m.valresultatet-raknas-fram",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Val & folkomröstningar, fortsättning 2 (utkast)",
-   "titleJa": "{開票|かいひょう}",
-   "descriptionSv": "Du lär dig vad som händer efter att vallokalerna har stängt, hur rösterna räknas på valnatten och de följande dagarna, och vilka ord som används när ett resultat är preliminärt, jämnt eller överklagas.",
-   "descriptionJa": "{投票所|とうひょうじょ}が{閉|し}まった{後|あと}に{何|なに}が{起|お}こるか、{開票|かいひょう}の{夜|よる}とその{後|あと}の{数日間|すうじつかん}に{票|ひょう}がどう{数|かぞ}えられるかを{学|まな}びます。{結果|けっか}が{暫定的|ざんていてき}なとき、{接戦|せっせん}のとき、{不服|ふふく}が{申|もう}し{立|た}てられたときに{使|つか}う{言葉|ことば}も{身|み}につけます。",
+   "titleSv": "Valresultatet räknas fram",
+   "titleJa": "{選挙結果|せんきょけっか}が{出|で}るまで",
+   "descriptionSv": "Lär dig följa ett valresultat från de första siffrorna till det slutliga resultatet och förstå vilka röster som räknas.",
+   "descriptionJa": "{最初|さいしょ}の{数字|すうじ}から{最終結果|さいしゅうけっか}まで{選挙結果|せんきょけっか}の{流|なが}れを{追|お}い、どの{票|ひょう}が{数|かぞ}えられるかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A01-T03",
    "tags": [
-    "politik",
+    "samhälle",
     "val"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.rostrakning"
+   ],
    "related": [],
    "recommendedOrder": 1300.5008,
    "words": [
@@ -59840,7 +59843,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-008.json"
+   "bodyFile": "valresultatet-raknas-fram.json"
   },
   {
    "id": "m.valdistrikt-och-mandat",
