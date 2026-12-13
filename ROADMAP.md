@@ -263,8 +263,11 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.9 – Grundkursen i Universitetsord (klar)
 - Etapp 6 i `docs/TRACKS_PLAN.md`: 246 tiomoduler med egna texter, noll okända ordformer under de första 275 universitetsdagarna, ordförrådskontrollen längs vägen, hänvisningar för gamla modul-ID:n och sammanslagna katalogposter.
 
-## Nästa: två system, etapp 7–10 (`docs/TRACKS_PLAN.md`)
-- Vardag 1, kurser och inriktning, blandmoduler och resten av kurserna.
+## v1.10 – Vardag 1 (klar)
+- Etapp 7 i `docs/TRACKS_PLAN.md`: 209 tiomoduler i Vardag 1, Kompissvenska och Småord & sambandsord, noll okända ordformer under de första 274 vardagsdagarna och i Grundkursen.
+
+## Nästa: två system, etapp 8–10 (`docs/TRACKS_PLAN.md`)
+- Kurser och inriktning, blandmoduler och resten av kurserna.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
