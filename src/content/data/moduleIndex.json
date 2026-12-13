@@ -55251,10 +55251,10 @@
    "id": "m.gymnasieskolans-program",
    "contentVersion": 5,
    "updatedAt": "2026-12-13",
-   "titleSv": "Gymnasieskolans program",
-   "titleJa": "{高校|こうこう}のプログラム",
-   "descriptionSv": "Du lär dig hur man väljer och söker till gymnasiet i Sverige: skillnaden mellan högskoleförberedande program och yrkesprogram, vad som krävs för att komma in och hur meritvärdet avgör, och vad man läser och gör under tre år fram till examen.",
-   "descriptionJa": "スウェーデンの{高校|こうこう}の{選|えら}び{方|かた}と{出願|しゅつがん}のしかたを{学|まな}びます。{大学進学準備|だいがくしんがくじゅんび}のプログラムと{職業|しょくぎょう}プログラムの{違|ちが}い、{入学|にゅうがく}に{必要|ひつよう}な{条件|じょうけん}と{内申点|ないしんてん}による{選考|せんこう}、そして{卒業|そつぎょう}までの3{年間|ねんかん}に{何|なに}を{学|まな}び、{何|なに}をするかがわかるようになります。",
+   "titleSv": "Från skolval till gymnasieval",
+   "titleJa": "{学校選択|がっこうせんたく}から{高校|こうこう}の{進路選択|しんろせんたく}まで",
+   "descriptionSv": "Lär dig förstå hur svenska familjer väljer skola, från den första skolan till gymnasiet, och vilka utbildningar gymnasiet har.",
+   "descriptionJa": "スウェーデンの{家族|かぞく}が、{最初|さいしょ}の{学校|がっこう}から{高校|こうこう}までどのように{学校|がっこう}を{選|えら}ぶか、そして{高校|こうこう}にどんな{課程|かてい}があるかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
@@ -55262,7 +55262,9 @@
     "gymnasiet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.forskola-och-grundskola"
+   ],
    "related": [],
    "recommendedOrder": 1600.5052,
    "words": [
@@ -55311,13 +55313,13 @@
    "bodyFile": "gymnasieskolans-program.json"
   },
   {
-   "id": "m.fo-058",
-   "contentVersion": 5,
+   "id": "m.gymnasiets-uppbyggnad",
+   "contentVersion": 1,
    "updatedAt": "2026-12-13",
-   "titleSv": "Svensk skola, fortsättning 1 (utkast)",
-   "titleJa": "{高校|こうこう}のプログラム",
-   "descriptionSv": "Du lär dig hur man väljer och söker till gymnasiet i Sverige: skillnaden mellan högskoleförberedande program och yrkesprogram, vad som krävs för att komma in och hur meritvärdet avgör, och vad man läser och gör under tre år fram till examen.",
-   "descriptionJa": "スウェーデンの{高校|こうこう}の{選|えら}び{方|かた}と{出願|しゅつがん}のしかたを{学|まな}びます。{大学進学準備|だいがくしんがくじゅんび}のプログラムと{職業|しょくぎょう}プログラムの{違|ちが}い、{入学|にゅうがく}に{必要|ひつよう}な{条件|じょうけん}と{内申点|ないしんてん}による{選考|せんこう}、そして{卒業|そつぎょう}までの3{年間|ねんかん}に{何|なに}を{学|まな}び、{何|なに}をするかがわかるようになります。",
+   "titleSv": "Gymnasiets uppbyggnad",
+   "titleJa": "{高校|こうこう}のしくみ",
+   "descriptionSv": "Lär dig förstå hur man kommer in på gymnasiet, vilka ämnen alla läser och vad som krävs för att få en gymnasieexamen.",
+   "descriptionJa": "{高校|こうこう}への{入|はい}り{方|かた}、すべての{生徒|せいと}が{学|まな}ぶ{科目|かもく}、そして{卒業資格|そつぎょうしかく}を{得|え}るために{必要|ひつよう}なことを{理解|りかい}できるようになります。",
    "categoryId": "R03-A04-T01",
    "tags": [
     "skola",
@@ -55325,7 +55327,9 @@
     "gymnasiet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.gymnasieskolans-program"
+   ],
    "related": [],
    "recommendedOrder": 1600.5058,
    "words": [
@@ -55371,7 +55375,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-058.json"
+   "bodyFile": "gymnasiets-uppbyggnad.json"
   },
   {
    "id": "m.lektioner-och-raster",
@@ -119186,19 +119190,20 @@
   {
    "id": "m.miljo-och-personbeskrivning",
    "contentVersion": 8,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-13",
    "titleSv": "Miljö- och personbeskrivning",
    "titleJa": "{舞台|ぶたい}と{人物|じんぶつ}の{描写|びょうしゃ}",
-   "descriptionSv": "Hur man beskriver platser och människor i en berättelse: miljön där handlingen utspelar sig, personernas utseende och personlighet, och hur detaljer och sinnen gör en text levande.",
-   "descriptionJa": "{物語|ものがたり}の{中|なか}で{場所|ばしょ}や{人|ひと}をどう{描写|びょうしゃ}するか：{出来事|できごと}が{起|お}こる{舞台|ぶたい}、{人物|じんぶつ}の{外見|がいけん}や{性格|せいかく}、そして{細部|さいぶ}や{五感|ごかん}が{文章|ぶんしょう}をどう{生|い}き{生|い}きとさせるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig tala om var en berättelse utspelar sig och hur en författare beskriver platser och människor, och prova att skriva en egen beskrivning.",
+   "descriptionJa": "{物語|ものがたり}の{舞台|ぶたい}や、{作者|さくしゃ}が{場所|ばしょ}と{人物|じんぶつ}をどのように{描写|びょうしゃ}するかについて{話|はな}し、{自分|じぶん}でも{描写|びょうしゃ}を{書|か}いてみられるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
-    "beskriva",
-    "texttyper"
+    "skrivande"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.spanning-och-slut-i-en-berattelse"
+   ],
    "related": [],
    "recommendedOrder": 4310.5033,
    "words": [
@@ -119252,16 +119257,18 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Dialog i text",
    "titleJa": "{文章|ぶんしょう}の{中|なか}の{会話|かいわ}",
-   "descriptionSv": "Hur samtal skrivs i böcker och manus: hur repliker markeras på svenska jämfört med japanska, hur man återger det någon säger direkt eller indirekt, och hur verb visar hur något sägs.",
-   "descriptionJa": "{本|ほん}や{台本|だいほん}で{会話|かいわ}がどう{書|か}かれるか：スウェーデン{語|ご}と{日本語|にほんご}での{台詞|せりふ}の{示|しめ}し{方|かた}の{違|ちが}い、{人|ひと}が{言|い}ったことを{直接|ちょくせつ}または{間接|かんせつ}に{伝|つた}える{方法|ほうほう}、そして{動詞|どうし}がどのように{話|はな}し{方|かた}を{表|あらわ}すかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förstå och skriva dialog på svenska: hur repliker skrivs, skillnaden mellan direkt och indirekt tal och vilka verb som visar hur något sägs.",
+   "descriptionJa": "スウェーデン{語|ご}の{会話文|かいわぶん}を{理解|りかい}して{書|か}けるようになります。{台詞|せりふ}の{書|か}き{方|かた}、{直接話法|ちょくせつわほう}と{間接話法|かんせつわほう}の{違|ちが}い、{言|い}い{方|かた}を{表|あらわ}す{動詞|どうし}を{学|まな}びます。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
     "dialog",
     "texttyper"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.miljo-och-personbeskrivning"
+   ],
    "related": [],
    "recommendedOrder": 4310.5035,
    "words": [
@@ -119313,10 +119320,10 @@
    "id": "m.sakprosa-och-reportage",
    "contentVersion": 8,
    "updatedAt": "2026-12-13",
-   "titleSv": "Sakprosa och reportage",
-   "titleJa": "ノンフィクションとルポ",
-   "descriptionSv": "Texter om verkligheten: hur sakprosa skiljer sig från skönlitteratur, vilka sorters fackböcker man hittar på biblioteket och hur en reporter arbetar för att skriva ett reportage.",
-   "descriptionJa": "{現実|げんじつ}についての{文章|ぶんしょう}：ノンフィクションと{文学作品|ぶんがくさくひん}の{違|ちが}い、{図書館|としょかん}にあるいろいろな{種類|しゅるい}のノンフィクションの{本|ほん}、そして{記者|きしゃ}がルポを{書|か}くためにどのように{取材|しゅざい}するかを{学|まな}びます。",
+   "titleSv": "Skönlitteratur och sakprosa",
+   "titleJa": "{文学|ぶんがく}とノンフィクション",
+   "descriptionSv": "Lär dig skilja mellan berättelser och texter om verkligheten och tala om olika former, från dialog och monolog till biografier och dokumentärer.",
+   "descriptionJa": "{作|つく}られた{物語|ものがたり}と{現実|げんじつ}についての{文章|ぶんしょう}を{区別|くべつ}し、{会話|かいわ}やモノローグから{伝記|でんき}やドキュメンタリーまで、いろいろな{形|かたち}について{話|はな}せるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
@@ -119324,7 +119331,9 @@
     "texttyper"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.dialog-i-text"
+   ],
    "related": [],
    "recommendedOrder": 4310.504,
    "words": [
@@ -119378,16 +119387,18 @@
    "updatedAt": "2026-12-13",
    "titleSv": "Krönikor och essäer",
    "titleJa": "コラムとエッセイ",
-   "descriptionSv": "Personliga texter i tidningar och böcker: hur en krönika eller en essä är uppbyggd, hur skribenten resonerar och tar ställning, och hur humor och självironi används i svenska krönikor.",
-   "descriptionJa": "{新聞|しんぶん}や{本|ほん}の{個人的|こじんてき}な{文章|ぶんしょう}：コラムやエッセイの{構成|こうせい}、{書|か}き{手|て}がどのように{論|ろん}じ、{立場|たちば}を{示|しめ}すか、そしてスウェーデンのコラムでユーモアや{自嘲|じちょう}がどう{使|つか}われるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig skilja mellan nyheter och personliga texter i tidningen och förstå hur en krönika och en essä är byggda.",
+   "descriptionJa": "{新聞|しんぶん}のニュースと{個人的|こじんてき}な{文章|ぶんしょう}を{区別|くべつ}し、コラムとエッセイがどのように{組|く}み{立|た}てられているかを{理解|りかい}できるようになります。",
    "categoryId": "R08-A01-T03",
    "tags": [
     "litteratur",
-    "krönika",
-    "texttyper"
+    "sakprosa",
+    "media"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.sakprosa-och-reportage"
+   ],
    "related": [],
    "recommendedOrder": 4310.5046,
    "words": [
