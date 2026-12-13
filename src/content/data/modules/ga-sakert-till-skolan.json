@@ -1,0 +1,155 @@
+{
+ "id": "m.ga-sakert-till-skolan",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Gå säkert till skolan",
+ "titleJa": "{安全|あんぜん}に{歩|ある}いて{学校|がっこう}へ",
+ "descriptionSv": "Lär dig prata om vägar för dem som går och cyklar och ge råd om hur man går över gatan säkert.",
+ "descriptionJa": "{歩行者|ほこうしゃ}や{自転車|じてんしゃ}のための{道|みち}について{話|はな}し、{安全|あんぜん}な{道|みち}の{渡|わた}り{方|かた}をアドバイスできるようになります。",
+ "categoryId": "R01-A06-T02",
+ "tags": [
+  "trafik",
+  "stan"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.sparvagn-bat-och-farja"
+ ],
+ "related": [],
+ "recommendedOrder": 600.065,
+ "words": [
+  {
+   "senseId": "s.gångväg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.cykelbana.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gågata.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fotgängare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gående.1",
+   "active": true
+  },
+  {
+   "senseId": "s.övergångsställe.1",
+   "active": true
+  },
+  {
+   "senseId": "s.korsa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-över-gatan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.titta-åt-båda-hållen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.se-sig-för.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Mia visar vägen",
+  "paragraphs": [
+   "Leo ska snart börja gå själv till skolan. I dag visar hans syster Mia honom vägen.",
+   "Först går de en gångväg genom parken. Där får inga bilar köra. Bredvid gångvägen finns en cykelbana. – Gå inte där, säger Mia. Cyklarna kommer fort.",
+   "Sedan måste de korsa en stor gata. – Man ska inte gå över gatan var som helst, säger Mia. Vi går till övergångsstället.",
+   "Vid övergångsstället stannar en bil för dem. – Här måste bilarna stanna för gående, säger Mia. Men du måste ändå se dig för. Titta åt båda hållen!",
+   "Till sist går de på gågatan nära skolan. Där finns det inga bilar, bara fotgängare och några hundar. – Här är det lätt, säger Leo. – Ja, men titta ändå, säger Mia."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vem visar Leo vägen till skolan?",
+    "options": [
+     "Hans pappa",
+     "En lärare",
+     "En kompis",
+     "Hans syster Mia"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I dag visar hans syster Mia honom vägen.",
+    "explanationJa": "{今日|きょう}は{姉|あね}のミアがレオに{道|みち}を{教|おし}えます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Varför ska Leo inte gå på cykelbanan?",
+    "options": [
+     "Den är stängd.",
+     "Den är för smal.",
+     "Den går inte till skolan.",
+     "Cyklarna kommer fort."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Cyklarna kommer fort.",
+    "explanationJa": "{自転車|じてんしゃ}{道|どう}は{自転車|じてんしゃ}のための{道|みち}で、{自転車|じてんしゃ}が{速|はや}く{走|はし}ってくるからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Mia och Leo går över den stora gatan var som helst.",
+    "correct": false,
+    "explanationSv": "Vi går till övergångsstället.",
+    "explanationJa": "{二人|ふたり}は{横断歩道|おうだんほどう}まで{行|い}って{渡|わた}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”titta åt båda hållen”?",
+    "options": [
+     "Titta upp och ner",
+     "Titta bakåt",
+     "Titta på en skylt",
+     "Titta till höger och till vänster"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Titta åt båda hållen!",
+    "explanationJa": "{渡|わた}る{前|まえ}に{右|みぎ}も{左|ひだり}も{見|み}る、という{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Mia tycker att man ska se sig för även där det inte finns bilar.",
+    "correct": true,
+    "explanationSv": "Ja, men titta ändå, säger Mia.",
+    "explanationJa": "{車|くるま}がいない{道|みち}でも、ミアは{周|まわ}りを{見|み}るように{言|い}っています。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Vid ett obevakat övergångsställe har förare väjningsplikt mot gående som har gått ut på eller just ska gå ut på övergångsstället.",
+    "source": "Trafikförordning (1998:1276), 3 kap. 61 § (riksdagen.se)",
+    "checked": "2026-12-02",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att gå och cykla säkert i trafiken, i Sverige och i Japan.",
+  "discussionPoints": [
+   "Hur kom du till skolan när du var barn?",
+   "Finns det många gågator och cykelbanor där du bor?",
+   "Stannar bilarna för gående vid övergångsställen i Japan?",
+   "Vad är viktigt att lära barn om trafiken?"
+  ]
+ },
+ "standard": 2
+}
