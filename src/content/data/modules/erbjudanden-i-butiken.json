@@ -1,0 +1,147 @@
+{
+ "id": "m.erbjudanden-i-butiken",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Erbjudanden i butiken",
+ "titleJa": "{店|みせ}のお{買|か}い{得|どく}{品|ひん}",
+ "descriptionSv": "Lär dig förstå erbjudanden och rabatter i en butik och berätta hur du handlar billigt.",
+ "descriptionJa": "{店|みせ}のお{買|か}い{得|どく}{品|ひん}や{割引|わりびき}を{理解|りかい}し、{安|やす}く{買|か}い{物|もの}をする{方法|ほうほう}を{話|はな}せるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "handla",
+  "pengar"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.hjalp-i-butiken"
+ ],
+ "related": [],
+ "recommendedOrder": 500.063,
+ "words": [
+  {
+   "senseId": "s.reklamblad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.erbjudande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kampanj.1",
+   "active": true
+  },
+  {
+   "senseId": "s.extrapris.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rabatt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nedsatt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.halva-priset.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tre-för-två.1",
+   "active": true
+  },
+  {
+   "senseId": "s.scanna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kassa.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Elin handlar billigt",
+  "paragraphs": [
+   "Elin är student och har inte mycket pengar. Därför läser hon alltid reklambladet från butiken. Där står veckans erbjudanden.",
+   "Den här veckan har butiken en kampanj på frukt. Äpplen och bananer är på extrapris. Det är också tre för två på ost.",
+   "I butiken hittar Elin bröd från i går. Det är nedsatt till halva priset. Hon tar två.",
+   "I den här butiken får studenter rabatt på måndagar. Därför handlar Elin alltid på måndag. Hon går till en kassa där man scannar varorna själv.",
+   "Men en ost scannar hon två gånger. – Oj, nu betalar jag för fyra ostar! säger hon. En kvinna som arbetar i butiken kommer och hjälper henne. Hemma räknar Elin. Hon har sparat nästan hundra kronor."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var läser Elin om veckans erbjudanden?",
+    "options": [
+     "I tidningen",
+     "I reklambladet",
+     "På internet",
+     "På en skylt i butiken"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Därför läser hon alltid reklambladet från butiken.",
+    "explanationJa": "エリンはいつも{店|みせ}のチラシを{読|よ}みます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Det är tre för två på ost. Hur många ostar betalar man för om man tar tre?",
+    "options": [
+     "Två",
+     "En",
+     "Tre",
+     "Fyra"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det är också tre för två på ost.",
+    "explanationJa": "「tre för två」は、{三|みっ}つ{取|と}っても{二|ふた}つ{分|ぶん}だけ{払|はら}うという{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Brödet från i går kostar hälften av det vanliga priset.",
+    "correct": true,
+    "explanationSv": "Det är nedsatt till halva priset.",
+    "explanationJa": "{昨日|きのう}のパンは{半額|はんがく}に{値下|ねさ}げされています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När får studenter rabatt i butiken?",
+    "options": [
+     "På söndagar",
+     "Varje dag",
+     "Aldrig",
+     "På måndagar"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I den här butiken får studenter rabatt på måndagar.",
+    "explanationJa": "この{店|みせ}では、{月曜日|げつようび}に{学生|がくせい}{割引|わりびき}があります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Först ser det ut som att Elin ska betala för en ost för mycket.",
+    "correct": true,
+    "explanationSv": "Men en ost scannar hon två gånger.",
+    "explanationJa": "チーズを1つ2{回|かい}スキャンしたので、{四|よっ}つ{分|ぶん}{払|はら}うことになりそうでした。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att handla billigt: reklamblad, erbjudanden och rabatter i Sverige och i Japan.",
+  "discussionPoints": [
+   "Läser du reklamblad eller tittar du efter erbjudanden?",
+   "Vilka varor köper du helst på extrapris?",
+   "Scannar du varorna själv när du handlar?",
+   "Finns det rabatter för studenter i Japan?"
+  ]
+ },
+ "standard": 2
+}
