@@ -208,5 +208,44 @@ export const KOMPISB: Record<string, Svg> = {
       line('M38 26 l-4 0 M66 26 l4 0', '#5aa7d6', 1.8)),
     rect(92, 20, 10, 70, C.white, 5, C.ink, 1.6), circle(97, 92, 8, '#5aa7d6', C.ink, 1.6), rect(95, 74, 4, 16, '#5aa7d6', 1, null),
     ...[[14, 20], [26, 40], [12, 64], [82, 12], [78, 50], [110, 104]].map(([x, y]) => flake(x!, y!, 0.8))),
+  // ── Grymt, sjukt och galet ──
+  /** A concert: a guitarist on stage, the crowd with raised arms, bursts of stars. */
+  'kmb.grym.2': all(rect(4, 76, 112, 8, '#6b4a8a', 1, C.ink, 1.6), g('translate(0 -36)', stander(60, C.red, 'laugh', 0.6, { armL: [-6, 14], armR: [10, 10] })),
+    g('translate(60 52) rotate(-25)', ellipse(0, 0, 8, 6, C.orange, C.ink, 1.2), rect(6, -1.5, 20, 3, C.brown, 1, C.ink, 0.8)),
+    ...[14, 34, 54, 74, 94].map((x, i) => all(limb(`M${x + 6} 100 L${x + (i % 2 ? 12 : 2)} 84`, [C.sky, C.green, C.orange, C.purple, C.yellow][i]!, 4), face(x + 6, 102, 7, 'laugh'))),
+    star(22, 20, 8), star(98, 22, 8), sparkle(40, 12, 5), sparkle(84, 10, 5), line('M28 40 L40 48 M92 40 L80 48', C.yellow, 3)),
+  /** A roller coaster loop, the car at the top with arms in the air. */
+  'kmb.häftig': all(ground, path('M4 104 C30 104 40 96 46 70 C52 34 92 34 92 64 C92 92 58 92 60 64 C62 40 96 30 116 52', 'none', C.red, 4),
+    line('M20 104 L20 112 M40 92 L40 112 M70 90 L70 112 M100 44 L100 112', C.grey, 2),
+    g('translate(72 42) rotate(4)', rect(-12, -4, 24, 10, C.yellow, 3, C.ink, 1.4), face(-5, -10, 5, 'laugh'), face(6, -10, 5, 'laugh', C.hair, true), limb('M-8 -14 L-12 -24', C.sky, 3), limb('M9 -14 L13 -24', C.orange, 3)),
+    sparkle(22, 30, 5), sparkle(108, 16, 5)),
+  /** In shorts and a T-shirt in the snow; a grey friend in a winter coat stares at him. */
+  'kmb.galen': all(rect(4, 98, 112, 14, C.white, 0, null), ground, ...[[14, 12], [50, 8], [104, 14], [88, 40], [10, 50]].map(([x, y]) => flake(x!, y!, 0.7)),
+    stander(36, C.grey, 'flat', 0.94, { grey: true }), path('M24 54 L48 54 L50 90 L22 90 Z', C.grey, C.ink, 1.4),
+    stander(84, C.yellow, 'laugh', 1, { bottom: C.skin, armL: [-10, -22], armR: [10, -22] }), rect(72, 66, 24, 18, C.red, 2, C.ink, 1.4),
+    T(48, 26, '!?', 14, HL)),
+  /** Walking a rope high between two buildings; a grey onlooker below holds his head. */
+  'kmb.vansinnig': all(ground, rect(4, 44, 22, 68, C.grey2, 1, C.ink, 1.6), rect(94, 44, 22, 68, C.grey2, 1, C.ink, 1.6),
+    ...[0, 1, 2].map((i) => all(rect(9, 52 + i * 18, 5, 8, C.white, 1, C.ink, 0.8), rect(17, 52 + i * 18, 5, 8, C.white, 1, C.ink, 0.8), rect(99, 52 + i * 18, 5, 8, C.white, 1, C.ink, 0.8), rect(107, 52 + i * 18, 5, 8, C.white, 1, C.ink, 0.8))),
+    line('M26 46 L94 46', C.ink, 1.4), g('translate(60 46)', limb('M-3 0 L-3 -14 M3 0 L3 -14', C.navy, 3), path('M-6 -14 L-6 -28 L6 -28 L6 -14 Z', C.orange, C.ink, 1.2), face(0, -34, 5, 'laugh'), limb('M-6 -26 L-18 -30 M6 -26 L18 -30', C.orange, 2.6)),
+    stander(60, C.grey, 'flat', 0.5, { grey: true, armL: [-4, -14], armR: [4, -14] }), drop(70, 70, 0.8)),
+  /** Cool things: a skateboard with flames and bright sneakers, with sparkles. */
+  'kmb.ball': all(ground, line('M12 70 L28 66 M10 82 L26 78', C.grey, 2), g('translate(64 56) rotate(-14)', rect(-40, -5, 80, 10, C.dark, 5, C.ink, 1.6), path('M-30 -2 C-24 -10 -20 0 -16 -6 C-12 0 -8 -10 -4 -2 Z', C.orange, null), path('M4 -2 C10 -10 14 0 18 -6 C22 0 26 -10 30 -2 Z', C.yellow, null),
+      circle(-26, 9, 5, C.white, C.ink, 1.3), circle(26, 9, 5, C.white, C.ink, 1.3)),
+    g('translate(34 100)', path('M-16 6 L-14 -10 L0 -10 C4 -4 14 -2 18 2 L18 8 L-16 8 Z', C.reflex, C.ink, 1.6), rect(-16, 6, 34, 4, C.white, 1, C.ink, 1.2), line('M-8 -6 L-2 -2 M-6 -10 L0 -6', C.ink, 1.2)),
+    g('translate(84 100)', path('M-16 6 L-14 -10 L0 -10 C4 -4 14 -2 18 2 L18 8 L-16 8 Z', C.reflex, C.ink, 1.6), rect(-16, 6, 34, 4, C.white, 1, C.ink, 1.2), line('M-8 -6 L-2 -2 M-6 -10 L0 -6', C.ink, 1.2)),
+    sparkle(16, 24, 6), sparkle(60, 18, 5), sparkle(106, 28, 6)),
+  /** The northern lights over dark mountains, a small figure looking up: like a dream. */
+  'kmb.magisk.2': all(rect(4, 4, 112, 108, '#1d2b4f', 4, null),
+    waPulse('kmb-magisk', path('M4 40 C30 20 50 50 72 30 C90 14 104 30 116 22 L116 44 C100 52 90 36 72 52 C50 70 30 40 4 62 Z', '#5fe0a0', null),
+      path('M4 54 C30 40 52 66 74 50 C92 38 104 50 116 44 L116 54 C104 62 92 50 74 62 C52 78 30 54 4 70 Z', '#9bf0c4', null)),
+    ...[[14, 14], [40, 10], [96, 10], [108, 70], [24, 80]].map(([x, y]) => circle(x!, y!, 1.4, C.white, null)),
+    path('M4 112 L4 92 L30 74 L52 92 L74 70 L116 96 L116 112 Z', '#2a3550', C.ink, 1.4), path('M24 78 L30 74 L36 79 Z M68 74 L74 70 L80 75 Z', C.white, null),
+    stander(60, C.red, 'smile', 0.3)),
+  /** A tiny person holding a huge fish; a grey normal-sized fish as reference. */
+  'kmb.otrolig': all(ground, rect(4, 104, 112, 8, '#8cc7e8', 0, null),
+    greyed(g('translate(18 96)', ellipse(0, 0, 9, 4, C.grey, C.ink, 1.2), path('M8 0 L14 -4 L14 4 Z', C.grey, C.ink, 1))),
+    g('translate(76 60) rotate(-62)', ellipse(0, 0, 38, 14, '#7fb0a0', C.ink, 2), path('M38 0 L52 -12 L52 12 Z', '#7fb0a0', C.ink, 1.8), circle(-28, -3, 2.4, C.ink, null), path('M-40 4 L-32 4', 'none', C.ink, 1.4), line('M-10 -12 L-6 12 M4 -13 L8 13', '#5d8f80', 1.4)),
+    stander(44, C.orange, 'laugh', 0.62, { armR: [14, -14] }), T(30, 40, '!!', 14, HL)),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
