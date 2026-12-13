@@ -15,12 +15,12 @@ fix('s.kremera.1', examples=[
 fix('s.kyrkogård.1', defSv='Ett område, ofta runt en kyrka, där man lägger de döda i jorden.',
     defJa='たいてい{教会|きょうかい}の{周|まわ}りにある、{亡|な}くなった{人|ひと}を{土|つち}に{埋|う}める{場所|ばしょ}。')
 reading = ('Farväl till farmor', [
- 'Saras farmor Inga gick bort i oktober. Hon var nittiotvå år och somnade in lugnt en natt. Sara och hennes pappa är de närmaste efterlevande.',
+ 'Saras farmor Elsa gick bort i oktober. Hon var nittiotvå år och somnade in lugnt en natt. Sara och hennes pappa är de närmaste efterlevande.',
  'Familjen satte in en dödsannons i tidningen. En begravningsbyrå hjälpte dem att planera allt. De valde en vit kista, eftersom farmor alltid hade tyckt om vitt.',
  'Alla tog farväl av farmor i den gamla kyrkan. Där var det mycket blommor och vacker musik. Efteråt blev farmor kremerad. Några veckor senare lade familjen hennes aska i jorden på kyrkogården, bredvid farfar.',
  'Efter mötet i kyrkan drack alla kaffe och åt smörgåsar. Saras pappa läste en text som han hade skrivit själv. Många kom fram till Sara och höll om henne.',
  'I början av november går många svenskar till kyrkogården. Då brukar Sara tända ett ljus för farmor och farfar. Hela kyrkogården lyser i mörkret.'],
- [ch('q1', 'detail', 'Hur gammal var farmor Inga?', ['Nittiotvå år', 'Åttio år', 'Sjuttio år', 'Hundra år'],
+ [ch('q1', 'detail', 'Hur gammal var farmor Elsa?', ['Nittiotvå år', 'Åttio år', 'Sjuttio år', 'Hundra år'],
      'Hon var nittiotvå år och somnade in lugnt en natt.', '92{歳|さい}でした。'),
   ch('q2', 'usage', 'Vad betyder det att farmor ”somnade in”?', ['Hon dog lugnt', 'Hon sov länge på morgonen', 'Hon blev sjuk', 'Hon flyttade'],
      'Hon var nittiotvå år och somnade in lugnt en natt.', '「somna in」は、{眠|ねむ}るように{静|しず}かに{亡|な}くなるという{意味|いみ}です。'),
