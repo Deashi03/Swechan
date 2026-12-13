@@ -893,19 +893,21 @@
    "bodyFile": "skara-i-bitar-och-koka-soppa.json"
   },
   {
-   "id": "m.vd-054",
-   "contentVersion": 2,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Råvaror & skafferi, fortsättning 2 (utkast)",
-   "titleJa": "{穀物|こくもつ}とひき{割|わ}り",
-   "descriptionSv": "Du lär dig hur spannmål går från åkern till frukostbordet: vad bonden odlar, hur kornen blir till mjöl och vilken mat man gör av dem.",
-   "descriptionJa": "{穀物|こくもつ}が{畑|はたけ}から{朝食|ちょうしょく}のテーブルに{届|とど}くまでを{学|まな}びます。{農家|のうか}が{何|なに}を{育|そだ}て、{粒|つぶ}がどのように{粉|こな}になり、そこからどんな{食|た}べ{物|もの}ができるかを{知|し}ります。",
+   "id": "m.bar-grot-och-knackebrod",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-13",
+   "titleSv": "Bär, gröt och knäckebröd",
+   "titleJa": "ベリー、おかゆ、クネッケ",
+   "descriptionSv": "Lär dig prata om bär från skogen, vad du äter till frukost och vad du har hemma i skafferiet.",
+   "descriptionJa": "{森|もり}のベリー、{朝|あさ}ごはんに{食|た}べるもの、{家|いえ}の{食料|しょくりょう}{棚|だな}にあるものについて{話|はな}せるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
     "mat"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skara-i-bitar-och-koka-soppa"
+   ],
    "related": [],
    "recommendedOrder": 5.054,
    "words": [
@@ -951,7 +953,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "vd-054.json"
+   "bodyFile": "bar-grot-och-knackebrod.json"
   },
   {
    "id": "m.frukter-och-bar",
@@ -5180,16 +5182,18 @@
    "contentVersion": 6,
    "updatedAt": "2026-12-13",
    "titleSv": "Avgifter och boendekostnader",
-   "titleJa": "{住居費|じゅうきょひ}と{各種料金|かくしゅりょうきん}",
-   "descriptionSv": "Du lär dig att räkna ut och jämföra vad det kostar att bo, och att förstå räkningarna för el, värme och bredband.",
-   "descriptionJa": "{住|す}むのにどれだけお{金|かね}がかかるかを{計算|けいさん}して{比|くら}べ、{電気|でんき}、{暖房|だんぼう}、インターネットの{請求書|せいきゅうしょ}を{理解|りかい}できるようになります。",
+   "titleJa": "{料金|りょうきん}と{住居費|じゅうきょひ}",
+   "descriptionSv": "Lär dig prata om vad det kostar att bo, läsa en elräkning och jämföra elavtal.",
+   "descriptionJa": "{住|す}むのにかかるお{金|かね}について{話|はな}し、{電気代|でんきだい}の{請求書|せいきゅうしょ}を{読|よ}んで、{電気|でんき}の{契約|けいやく}を{比|くら}べられるようになります。",
    "categoryId": "R01-A01-T06",
    "tags": [
     "hemmet",
     "ekonomi"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.duka-till-fest"
+   ],
    "related": [],
    "recommendedOrder": 200.05,
    "words": [
@@ -5240,17 +5244,20 @@
   {
    "id": "m.sma-reparationer-hemma",
    "contentVersion": 3,
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-13",
    "titleSv": "Små reparationer hemma",
-   "titleJa": "{家|いえ}でのちょっとした{修理|しゅうり}",
-   "descriptionSv": "Du lär dig att prata om enkla reparationer hemma och att förklara vilka verktyg du behöver när du ska laga något eller sätta ihop en möbel.",
-   "descriptionJa": "{家|いえ}での{簡単|かんたん}な{修理|しゅうり}について{話|はな}し、{何|なに}かを{直|なお}したり{家具|かぐ}を{組|く}み{立|た}てたりするときに、どんな{道具|どうぐ}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
+   "titleJa": "{家|いえ}での{小|ちい}さな{修理|しゅうり}",
+   "descriptionSv": "Lär dig prata om verktyg och berätta hur du lagar och sätter upp saker hemma.",
+   "descriptionJa": "{工具|こうぐ}について{話|はな}し、{家|いえ}で{物|もの}を{直|なお}したり{取|と}り{付|つ}けたりする{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A01-T05",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "verktyg"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.avgifter-och-boendekostnader"
+   ],
    "related": [],
    "recommendedOrder": 200.053,
    "words": [
