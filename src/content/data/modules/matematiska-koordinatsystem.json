@@ -1,15 +1,15 @@
 {
  "id": "m.matematiska-koordinatsystem",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Matematiska koordinatsystem",
- "titleJa": "{座標系|ざひょうけい}",
- "descriptionSv": "Lär dig hur ett koordinatsystem byggs upp av två tallinjer, vad dess delar heter och hur man graderar axlarna med en lämplig skala.",
- "descriptionJa": "{二|ふた}つの{数直線|すうちょくせん}から{座標系|ざひょうけい}がどうできているか、その{各部分|かくぶぶん}の{呼|よ}び{方|かた}、{合|あ}った{目盛|めも}りで{軸|じく}に{目盛|めも}りをつける{方法|ほうほう}を{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Ytor, volymenheter och axlar",
+ "titleJa": "{面|めん}・{体積|たいせき}の{単位|たんい}・{座標軸|ざひょうじく}",
+ "descriptionSv": "Lär dig namnen på ytorna i en kropp, räkna med olika enheter för volym och känna igen delarna i ett koordinatsystem.",
+ "descriptionJa": "{立体|りったい}の{面|めん}の{名前|なまえ}を{学|まな}び、いろいろな{体積|たいせき}の{単位|たんい}で{計算|けいさん}し、{座標系|ざひょうけい}の{各部分|かくぶぶん}がわかるようになります。",
  "categoryId": "R06-A01-T04",
  "tags": [
   "matematik",
-  "funktioner"
+  "geometri"
  ],
  "level": "B1",
  "prerequisites": [
@@ -60,87 +60,92 @@
   }
  ],
  "reading": {
-  "titleSv": "Två tallinjer blir ett koordinatsystem",
+  "titleSv": "Ytor, volym och axlar",
   "paragraphs": [
-   "På tisdag börjar Amina på en ny matematikkurs för vuxna. Läraren Jonas säger att de ska lära sig rita upp ett koordinatsystem. Alla får ett rutat papper och en linjal.",
-   "– Ni känner redan till tallinjen, säger Jonas. Till höger om nollan står de positiva talen och till vänster de negativa talen. Om vi ritar en vågrät tallinje får vi x-axeln.",
-   "Sedan ritar han en lodrät tallinje genom nollan. Det är y-axeln. Punkten där axlarna möts heter origo. Amina tycker att linjerna på hennes rutade papper ser ut som ett rutnät på en karta.",
-   "Nu måste de gradera axlarna. Jonas förklarar att man ska välja en skala: på Aminas papper är varje ruta ett steg, men man kan också låta en ruta vara fem eller tio.",
-   "– Axlarna delar systemet i fyra kvadranter, säger Jonas till sist. En tallinje har bara en riktning, men ett koordinatsystem är tvådimensionellt. Därför kan vi visa var en punkt ligger på ett plan."
+   "En geometrisk kropp har flera ytor. Den yta som kroppen står på kallas basyta. De ytor som står på sidorna kallas sidoytor. Ett prisma har två likadana månghörningar som botten och topp, och rektanglar som sidoytor. Ett prisma med trianglar i båda ändarna ser ut som ett tält.",
+   "Om man vill måla en låda, måste man veta begränsningsytan, alltså arean av alla ytor tillsammans. En kub med kanten 2 decimeter har sex ytor på 2 · 2 = 4 kvadratdecimeter. Begränsningsytan är alltså 6 · 4 = 24 kvadratdecimeter.",
+   "Volym mäter man till exempel i kubikcentimeter, kubikdecimeter eller kubikmeter. En kubikdecimeter är lika mycket som en liter, och den rymmer 1 000 kubikcentimeter, eftersom 10 · 10 · 10 = 1 000. En kubikmeter är en kub där varje kant är en meter. Den rymmer 1 000 liter.",
+   "I ett koordinatsystem finns det två tallinjer. X-axeln är vågrät och går från vänster till höger. Y-axeln är lodrät och går nerifrån och upp. Den punkt där axlarna skär varandra kallas origo. Där är båda talen noll, och man skriver punkten (0, 0)."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad får alla i klassen?",
+    "promptSv": "Vad kallas den yta som en kropp står på?",
     "options": [
-     "En dator",
-     "En karta",
-     "Ett rutat papper och en linjal",
-     "En bok om geometri"
+     "Sidoyta",
+     "Begränsningsyta",
+     "Origo",
+     "Basyta"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Alla får ett rutat papper och en linjal.",
-    "explanationJa": "{全員|ぜんいん}が{方眼紙|ほうがんし}と{定規|じょうぎ}をもらいます。"
+    "correctIndex": 3,
+    "explanationSv": "Den yta som kroppen står på kallas basyta.",
+    "explanationJa": "{立体|りったい}が{乗|の}っている{面|めん}は{底面|ていめん}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad blir en vågrät tallinje i koordinatsystemet?",
+    "focus": "inference",
+    "promptSv": "En kub har kanten 3 centimeter. Hur stor är begränsningsytan?",
     "options": [
-     "y-axeln",
-     "origo",
-     "x-axeln",
-     "en kvadrant"
+     "9 kvadratcentimeter",
+     "27 kvadratcentimeter",
+     "36 kvadratcentimeter",
+     "54 kvadratcentimeter"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Om vi ritar en vågrät tallinje får vi x-axeln.",
-    "explanationJa": "{横|よこ}の{数直線|すうちょくせん}が x{軸|じく}になります。"
+    "correctIndex": 3,
+    "explanationSv": "Om man vill måla en låda, måste man veta begränsningsytan, alltså arean av alla ytor tillsammans.",
+    "explanationJa": "1つの{面|めん}は3 × 3 = 9{平方|へいほう}センチで、{面|めん}が6つあるので9 × 6 = 54{平方|へいほう}センチです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är origo?",
+    "focus": "detail",
+    "promptSv": "Hur många kubikcentimeter är en kubikdecimeter?",
     "options": [
-     "Den största siffran på axeln",
-     "En ruta på ett papper",
-     "Punkten där axlarna möts",
-     "Den lodräta axeln"
+     "1 000",
+     "10",
+     "100",
+     "10 000"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Punkten där axlarna möts heter origo.",
-    "explanationJa": "{二|ふた}つの{軸|じく}が{交|まじ}わる{点|てん}です。"
+    "correctIndex": 0,
+    "explanationSv": "En kubikdecimeter är lika mycket som en liter, och den rymmer 1 000 kubikcentimeter, eftersom 10 · 10 · 10 = 1 000.",
+    "explanationJa": "10 × 10 × 10 = 1 000なので、1{立方|りっぽう}デシメートルは1 000{立方|りっぽう}センチメートルです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "På Aminas papper är varje ruta tio steg.",
+    "statementSv": "Y-axeln är vågrät.",
     "correct": false,
-    "explanationSv": "… på Aminas papper är varje ruta ett steg …",
-    "explanationJa": "アミナの{紙|かみ}では、{一|ひと}マスが{一目盛|ひとめも}りです。"
+    "explanationSv": "Y-axeln är lodrät och går nerifrån och upp.",
+    "explanationJa": "y{軸|じく}は{縦|たて}の{軸|じく}で、{下|した}から{上|うえ}へ{向|む}かいます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Ett koordinatsystem kan visa mer än en tallinje.",
-    "correct": true,
-    "explanationSv": "En tallinje har bara en riktning, men ett koordinatsystem är tvådimensionellt.",
-    "explanationJa": "{座標系|ざひょうけい}は{二|ふた}つの{方向|ほうこう}を{表|あらわ}せます。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Punkten (0, 0) kallas …”",
+    "options": [
+     "basyta",
+     "prisma",
+     "x-axeln",
+     "origo"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den punkt där axlarna skär varandra kallas origo.",
+    "explanationJa": "2つの{軸|じく}が{交|まじ}わる{点|てん} (0, 0) は{原点|げんてん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om koordinatsystem och om matematik i skolan.",
+  "scenarioSv": "Ni pratar om hur man mäter saker i tre dimensioner och om hur man ritar i ett koordinatsystem.",
   "discussionPoints": [
-   "Har du ritat koordinatsystem förut? Var och när?",
-   "Vad heter x-axel och y-axel på japanska?",
-   "Var i vardagen ser du rutnät eller axlar, till exempel på kartor eller i appar?",
-   "Tycker du om att rita med linjal på rutat papper?"
+   "Hur mycket färg tror du att man behöver för att måla väggarna i ditt rum? Hur skulle du räkna?",
+   "Vilka saker hemma rymmer ungefär en liter? Och en kubikmeter?",
+   "Var har du sett diagram med en x-axel och en y-axel?",
+   "Vilka saker har formen av ett prisma, till exempel ett tält?"
   ]
  },
  "standard": 2
