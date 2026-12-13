@@ -423,5 +423,29 @@ export const KOMPISB: Record<string, Svg> = {
     stander(84, C.green, 'smile', 1.08), line('M90 26 L100 26', HL, 2),
     fig(32, C.purple, 'shock', 0.82, { hairStyle: 'long' }), limb('M23 56 L24 46 M41 56 L40 46', C.purple, 3.6), circle(25, 44, 2.8, C.skin, C.ink, 1.1), circle(39, 44, 2.8, C.skin, C.ink, 1.1),
     waPulse('kmb-gud', bubble(30, 16, 22, T(30, 21, '!!', 14, HL)))),
+  // ── Fan, jävlar och helvete ──
+  /** Hitting his thumb with a hammer while building a shelf: the speech bubble fills with #@! signs; a grey child covers the ears. */
+  'kmb.svära': all(ground, rect(78, 40, 34, 72, '#d9b27a', 2, C.ink, 1.6), line('M78 64 L112 64 M78 88 L112 88', C.ink, 1.4),
+    fig(52, C.red, 'angry', 1), circle(72, 62, 3.4, C.skin, C.ink, 1.2), limb('M60 60 L72 62', C.red, 4.4),
+    moving('kmb-svara', '0%,40%,100%{transform:rotate(0)}20%{transform:rotate(-40deg)}', { dur: 1.4, spin: true },
+      line('M46 52 L70 60', C.brown, 3), rect(66, 54, 10, 8, C.grey, 1, C.ink, 1.2)),
+    line('M76 54 l4 -4 M78 60 l5 0', HL, 1.6),
+    waShake('kmb-svara-b', bubble(88, 16, 40, T(88, 21, '#@!%', 12, HL))),
+    greyed(g('translate(-6 0)', fig(18, C.sky, 'shock', 0.6)), circle(6, 60, 3, C.skin, C.ink, 1), circle(18, 60, 3, C.skin, C.ink, 1))),
+  /** Smoke rises from an old car that will not start; the driver beside it gets a small #@! bubble. */
+  'kmb.jäkla': all(ground, g('translate(70 92)', path('M-40 14 L-40 0 L-26 -2 L-16 -16 L16 -16 L26 -2 L40 0 L40 14 Z', C.sky, C.ink, 1.8), rect(-12, -13, 22, 10, '#dceffa', 1, C.ink, 1.1),
+      circle(-24, 15, 7, C.dark, C.ink, 1.4), circle(24, 15, 7, C.dark, C.ink, 1.4)),
+    waBob('kmb-jakla', 4, circle(104, 74, 6, C.grey2, null), circle(110, 62, 7, C.grey2, null), circle(104, 50, 5, C.grey2, null)),
+    stander(22, C.orange, 'sad', 0.82, { armR: [10, -16], armL: [-6, 10] }),
+    bubble(50, 16, 30, T(50, 21, '#@!', 12, HL))),
+  /** Patting the pockets in front of a locked door, keys left inside; a #@! bubble. */
+  'kmb.fan.2': all(ground, rect(70, 20, 40, 92, C.brown, 2, C.ink, 1.8), circle(78, 68, 3, C.gold, C.ink, 1.2), rect(76, 72, 4, 6, C.ink, 1, null),
+    path('M96 34 C96 28 104 28 104 34', 'none', C.ink, 1.2), rect(94, 34, 12, 12, '#dceffa', 2, C.ink, 1.1), circle(100, 40, 2.4, C.gold, C.ink, 0.9), line('M101 41 L106 45', C.gold, 1.4),
+    fig(46, C.green, 'angry', 0.95), waShake('kmb-fan', circle(37, 80, 3, C.skin, C.ink, 1.1), circle(55, 80, 3, C.skin, C.ink, 1.1)),
+    bubble(22, 16, 32, T(22, 21, '#@!', 13, HL), false)),
+  /** A phone with a smashed screen on the ground; a very angry figure with a big red #@!! bubble and a cloud of steam. */
+  'kmb.jävla': all(ground, g('translate(86 104) rotate(-70)', rect(-7, -12, 14, 24, C.dark, 3, C.ink, 1.6), rect(-5, -9, 10, 17, '#bfe3f5', 1, null), path('M-4 -6 L1 -1 L-2 2 L4 7 M1 -1 L5 -4', 'none', C.ink, 1)),
+    fig(40, C.purple, 'angry', 1), path('M28 22 q-4 -6 2 -8 M52 22 q4 -6 -2 -8', 'none', C.grey2, 2),
+    waShake('kmb-javla', bubble(84, 22, 46, T(84, 28, '#@!!', 15, C.red)))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
