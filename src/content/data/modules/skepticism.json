@@ -1,18 +1,20 @@
 {
  "id": "m.skepticism",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Skepticism",
- "titleJa": "{懐疑論|かいぎろん}",
- "descriptionSv": "Lär dig vad skepticism är, hur Descartes tvivlade på allt för att hitta något säkert och hur en lagom dos tvivel hjälper dig att tänka kritiskt i vardagen.",
- "descriptionJa": "{懐疑論|かいぎろん}とは{何|なに}か、デカルトが{確|たし}かなものを{見|み}つけるためにどのようにすべてを{疑|うたが}ったか、そしてほどよい{疑|うたが}いが{日常|にちじょう}で{批判的|ひはんてき}に{考|かんが}えるのにどう{役立|やくだ}つかを{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Empirism och rationalism",
+ "titleJa": "{経験論|けいけんろん}と{合理論|ごうりろん}",
+ "descriptionSv": "Lär dig förklara de två stora svaren på frågan varifrån kunskap kommer, och varför skeptikernas frågor fortfarande är viktiga.",
+ "descriptionJa": "{知識|ちしき}はどこから{来|く}るのかという{問|と}いへの{二|ふた}つの{大|おお}きな{答|こた}えと、{懐疑論者|かいぎろんしゃ}の{問|と}いがなぜ{今|いま}も{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A04-T02",
  "tags": [
   "filosofi",
   "kunskapsteori"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.erfarenhet-och-fornuft"
+ ],
  "related": [],
  "recommendedOrder": 2200.5059,
  "words": [
@@ -58,106 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kan vi tvivla på allt?",
+  "titleSv": "Varifrån kommer kunskapen?",
   "paragraphs": [
-   "I dag handlar lektionen om skepticism. Läraren Anna börjar med en bild: en rak pinne i ett glas vatten. Pinnen ser bruten ut. – Det är en sinnesvilla, säger hon. Våra sinnen kan bedra oss.",
-   "Redan i antikens Grekland fanns skeptiker. De menade att vi aldrig kan veta något säkert. Därför borde vi låta bli att döma. Anna förklarar att en skeptisk person inte är samma sak som en person som bara känner misstro mot allt.",
-   "Sedan berättar hon om Descartes. Han ville hitta en säker grund för kunskap. Därför använde han metodiskt tvivel: han tvivlade på allt som gick att ifrågasätta. Kanske drömmer jag? Kanske vill någon vilseleda mig? Till slut hittade han något ovedersägligt: Jag tänker, alltså är jag.",
-   "Yuki tycker att skepticismen är nyttig i vardagen. På nätet finns mycket som man bör ta med en nypa salt. Den som är lättlurad drar ofta förhastade slutsatser. Men Anna varnar också: Den som aldrig tvivlar kan fastna i en dogm. Kritiskt tänkande ligger någonstans mellan att tro på allt och att inte tro på något."
+   "Under 1600- och 1700-talet diskuterade filosofer i Europa en stor fråga: Varifrån kommer vårt vetande? Två riktningar i tänkandet stod mot varandra, empirismen och rationalismen.",
+   "Empirismen säger att all kunskap kommer från erfarenhet, alltså från det vi ser, hör och känner. En empirist litar mest på sina iakttagelser. Den engelske filosofen John Locke menade att barnet föds som en tabula rasa, ett tomt blad. Han trodde inte på medfödda idéer: allt skrivs på bladet senare, genom erfarenhet.",
+   "Rationalismen säger i stället att förnuftet ger mer säker kunskap än sinnena. En rationalist pekar gärna på matematiken. Att en triangel har tre hörn vet vi genom att tänka, inte genom att mäta. Descartes, en av de viktigaste rationalisterna, menade att vissa idéer är medfödda, till exempel idéer i matematiken.",
+   "Båda riktningarna fick svåra frågor från skeptikerna. En skeptiker tror inte på något förrän det finns goda skäl. Skeptikerna frågade: Hur vet vi att sinnena inte lurar oss? Och hur vet vi att förnuftet inte gör fel? Redan i det gamla Grekland fanns det filosofer som tvivlade på att människan kan veta något säkert alls.",
+   "Skeptikernas frågor kan låta negativa, men de är nyttiga. En viss misstro mot det man läser på nätet är klok. Den som aldrig tvivlar på något tror lätt på sådant som inte är sant."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar bilden med pinnen i vattnet?",
+    "promptSv": "Vad säger empirismen?",
     "options": [
-     "Att vatten är farligt",
-     "Att sinnena kan bedra oss",
-     "Att pinnar är svaga",
-     "Att Anna gillar att rita"
+     "All kunskap kommer från erfarenhet",
+     "Förnuftet ger mer säker kunskap",
+     "Vi kan aldrig veta något",
+     "Alla idéer är medfödda"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det är en sinnesvilla … Våra sinnen kan bedra oss.",
-    "explanationJa": "{感覚|かんかく}にだまされることがあると{示|しめ}しています。"
+    "correctIndex": 0,
+    "explanationSv": "Empirismen säger att all kunskap kommer från erfarenhet, alltså från det vi ser, hör och känner.",
+    "explanationJa": "{経験論|けいけんろん}は、すべての{知識|ちしき}は{経験|けいけん}から{来|く}ると{考|かんが}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför använde Descartes metodiskt tvivel?",
+    "focus": "usage",
+    "promptSv": "Vad menade Locke med att barnet föds som en tabula rasa?",
     "options": [
-     "För att hitta en säker grund för kunskap",
-     "För att han var lättlurad",
-     "För att han ville bli lärare",
-     "För att han inte gillade Grekland"
+     "Att barnet föds med många idéer",
+     "Att barnet inte kan lära sig",
+     "Att barnet föds utan kunskap",
+     "Att barnet tänker som en vuxen"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han ville hitta en säker grund för kunskap. Därför använde han metodiskt tvivel …",
-    "explanationJa": "{知識|ちしき}の{確|たし}かな{土台|どだい}を{見|み}つけるためでした。"
+    "correctIndex": 2,
+    "explanationSv": "Den engelske filosofen John Locke menade att barnet föds som en tabula rasa, ett tomt blad.",
+    "explanationJa": "「タブラ・ラサ」とは{白紙|はくし}のことで、{子|こ}どもは{知識|ちしき}のない{状態|じょうたい}で{生|う}まれるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Descartes hittade till slut något som han inte kunde tvivla på.",
-    "correct": true,
-    "explanationSv": "Till slut hittade han något ovedersägligt: Jag tänker, alltså är jag.",
-    "explanationJa": "「{我思|われおも}う、ゆえに{我|われ}あり」を{見|み}つけました。"
+    "statementSv": "Descartes trodde inte på medfödda idéer.",
+    "correct": false,
+    "explanationSv": "Descartes, en av de viktigaste rationalisterna, menade att vissa idéer är medfödda, till exempel idéer i matematiken.",
+    "explanationJa": "デカルトは、{数学|すうがく}の{考|かんが}えのように、{生|う}まれつきの{観念|かんねん}もあると{考|かんが}えました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att ta något med en nypa salt?",
+    "focus": "inference",
+    "promptSv": "Varför pekar en rationalist gärna på matematiken?",
     "options": [
-     "Att laga mat",
-     "Att glömma något",
-     "Att inte tro på allt direkt",
-     "Att tycka om något mycket"
+     "Den bygger på sinnesintryck",
+     "Där får man kunskap genom att tänka",
+     "Den är lätt",
+     "Den kommer från England"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På nätet finns mycket som man bör ta med en nypa salt.",
-    "explanationJa": "すぐには{全部|ぜんぶ}を{信|しん}じない、という{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Att en triangel har tre hörn vet vi genom att tänka, inte genom att mäta.",
+    "explanationJa": "{数学|すうがく}では、{測|はか}ることではなく{考|かんが}えることで{知|し}ることができるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Anna menar att det är bäst att tvivla på allt hela tiden.",
-    "correct": false,
-    "explanationSv": "Kritiskt tänkande ligger någonstans mellan att tro på allt och att inte tro på något.",
-    "explanationJa": "すべてを{信|しん}じることと、{何|なに}も{信|しん}じないことの{間|あいだ}がよいと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Antik skepticism grundades enligt traditionen av Pyrrhon från Elis (omkring 360–270 f.Kr.), som menade att man bör avstå från att döma eftersom säker kunskap inte går att nå.",
-    "source": "Nationalencyklopedin, ”skepticism”, ”Pyrrhon”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "René Descartes (1596–1650) använde ett metodiskt tvivel och nådde satsen ”Jag tänker, alltså är jag” (cogito ergo sum) i Discours de la méthode (1637) och Meditationes (1641). Han prövade bland annat tanken att han drömde eller att en ond ande bedrog honom.",
-    "source": "Nationalencyklopedin, ”Descartes”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En rak pinne som ser bruten ut i vatten är ett klassiskt exempel på en sinnesvilla som används i skeptiska argument.",
-    "source": "Nationalencyklopedin, ”sinnesvilla”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Enligt texten kan lite misstro mot det man läser på nätet vara bra.",
+    "correct": true,
+    "explanationSv": "En viss misstro mot det man läser på nätet är klok.",
+    "explanationJa": "ネットで{読|よ}むものを{少|すこ}し{疑|うたが}うことは{賢|かしこ}いことです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om när det är bra att vara skeptisk.",
+  "scenarioSv": "Ni diskuterar varifrån vi får vår kunskap.",
   "discussionPoints": [
-   "Är du en skeptiker, eller tror du lätt på saker?",
-   "Har du varit med om en sinnesvilla?",
-   "Vad tar du med en nypa salt?",
-   "Kan man tvivla för mycket?"
+   "Tror du att människan föds med några idéer?",
+   "Är du mest empirist eller rationalist i vardagen?",
+   "När är det klokt att vara skeptiker?",
+   "Vad tvivlar du på när du läser nyheter på nätet?"
   ]
  },
  "standard": 2

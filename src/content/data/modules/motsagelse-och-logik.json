@@ -1,11 +1,11 @@
 {
- "id": "m.fo-016",
- "contentVersion": 10,
+ "id": "m.motsagelse-och-logik",
+ "contentVersion": 1,
  "updatedAt": "2026-12-13",
- "titleSv": "Filosofins grundord, fortsättning 1 (utkast)",
- "titleJa": "{論理|ろんり}と{矛盾|むじゅん}",
- "descriptionSv": "Lär dig varför två påståenden som motsäger varandra inte båda kan vara sanna, vad en paradox är och hur logiskt och konsekvent tänkande hjälper dig att upptäcka tankefel.",
- "descriptionJa": "{互|たが}いに{矛盾|むじゅん}する{二|ふた}つの{主張|しゅちょう}がなぜ{両方|りょうほう}とも{正|ただ}しいことはありえないのか、パラドックスとは{何|なに}か、そして{論理的|ろんりてき}で{一貫|いっかん}した{考|かんが}え{方|かた}が{考|かんが}え{違|ちが}いに{気|き}づくのにどう{役立|やくだ}つかを{学|まな}びます。",
+ "titleSv": "Motsägelser och logik",
+ "titleJa": "{矛盾|むじゅん}と{論理|ろんり}",
+ "descriptionSv": "Lär dig varför två påståenden som motsäger varandra inte båda kan vara sanna, hur man hittar en självmotsägelse och hur logiskt och konsekvent tänkande hjälper dig att upptäcka tankefel.",
+ "descriptionJa": "{互|たが}いに{矛盾|むじゅん}する{二|ふた}つの{主張|しゅちょう}がなぜ{両方|りょうほう}とも{正|ただ}しいことはありえないのか、{自己矛盾|じこむじゅん}をどう{見|み}つけるか、そして{論理的|ろんりてき}で{一貫|いっかん}した{考|かんが}え{方|かた}が{考|かんが}え{違|ちが}いに{気|き}づくのにどう{役立|やくだ}つかを{学|まな}びます。",
  "categoryId": "R04-A04-T01",
  "tags": [
   "filosofi",
@@ -13,7 +13,9 @@
   "logik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.logik-och-motsagelse"
+ ],
  "related": [],
  "recommendedOrder": 2200.5016,
  "words": [
@@ -62,10 +64,10 @@
   "titleSv": "Kan något vara både sant och falskt?",
   "paragraphs": [
    "Logik är läran om hur man tänker rätt. En av de viktigaste reglerna kommer från Aristoteles: något kan inte både vara och inte vara på samma sätt och samtidigt. Två påståenden som motsäger varandra kan alltså inte båda vara sanna. Om en teori innehåller en motsägelse, måste något i den vara fel.",
-   "Karin ger ett exempel från vardagen. Erik säger att han aldrig äter kött, men på lunchen äter han korv. – Det är inkonsekvent, säger Sara. Att aldrig äta kött och att äta korv utesluter varandra. Erik skrattar och säger att korven var vegetarisk. Då är hans påståenden inte oförenliga längre, utan helt förenliga.",
-   "Sedan skriver Karin en mening på tavlan: ”Den här meningen är falsk.” Om meningen är sann, så är den falsk. Om den är falsk, så är den sann. Det är en känd paradox, och den är redan över två tusen år gammal. Den ser enkel ut, men filosofer har diskuterat den länge.",
+   "Karin ger ett exempel från vardagen. Johan säger att han aldrig äter kött, men på lunchen äter han korv. – Det är inkonsekvent, säger Sara. Att aldrig äta kött och att äta korv utesluter varandra. Johan skrattar och säger att korven inte innehöll något kött alls. Då är hans påståenden inte oförenliga längre, utan helt förenliga.",
+   "Sedan skriver Karin en mening på tavlan: ”Den här meningen är falsk.” Om meningen är sann, så är den falsk. Om den är falsk, så är den sann. Det är ett känt problem, och det är redan över två tusen år gammalt. Den ser enkel ut, men filosofer har diskuterat den länge.",
    "– Vissa påståenden är självmotsägelser, säger Karin. Om någon säger ”Jag kan inte säga ett enda ord på svenska” på perfekt svenska, så motsäger hen sig själv. Och en motsägelsefull berättelse, där olika delar säger olika saker, är sällan trovärdig.",
-   "Till sist talar klassen om tankefel. Om man följer en tanke som är ologisk, kan man komma fram till något absurt. Men om man tänker logiskt och konsekvent, blir slutsatserna oftast rimliga. – Logiken visar inte vad som är sant i världen, säger Karin, men den visar vad som hänger ihop."
+   "Till sist talar klassen om tankefel. Om man följer en tanke som är ologisk, kan man komma fram till något som inte alls är rimligt. Men om man tänker logiskt och konsekvent, blir slutsatserna oftast rimliga. – Logiken visar inte vad som är sant i världen, säger Karin, men den visar vad som hänger ihop."
   ],
   "questions": [
    {
@@ -75,7 +77,7 @@
     "promptSv": "Vilken regel kommer från Aristoteles enligt texten?",
     "options": [
      "Alla påståenden är både sanna och falska",
-     "En paradox är alltid falsk",
+     "Alla meningar på en tavla är falska",
      "Något kan inte både vara och inte vara på samma sätt och samtidigt",
      "Man ska aldrig äta kött"
     ],
@@ -86,26 +88,26 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var Eriks påståenden inte oförenliga till sist?",
+    "focus": "inference",
+    "promptSv": "Varför var Johans påståenden inte oförenliga till sist?",
     "options": [
-     "Korven var vegetarisk",
      "Han åt ingen lunch",
+     "Korven innehöll inget kött",
      "Sara hade fel om honom",
      "Han ändrade sin åsikt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Erik skrattar och säger att korven var vegetarisk.",
+    "correctIndex": 1,
+    "explanationSv": "Johan skrattar och säger att korven inte innehöll något kött alls.",
     "explanationJa": "ソーセージが{肉|にく}ではなかったので、{矛盾|むじゅん}がなくなりました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Paradoxen på tavlan är ny och kommer från Karin själv.",
+    "statementSv": "Meningen på tavlan är ny och kommer från Karin själv.",
     "correct": false,
-    "explanationSv": "Det är en känd paradox, och den är redan över två tusen år gammal.",
-    "explanationJa": "このパラドックスは2000{年|ねん}{以上|いじょう}{前|まえ}からあります。"
+    "explanationSv": "Det är ett känt problem, och det är redan över två tusen år gammalt.",
+    "explanationJa": "この{問題|もんだい}は2000{年|ねん}{以上|いじょう}{前|まえ}からあります。"
    },
    {
     "kind": "choice",
@@ -130,20 +132,6 @@
     "correct": true,
     "explanationSv": "Logiken visar inte vad som är sant i världen, säger Karin, men den visar vad som hänger ihop.",
     "explanationJa": "{論理|ろんり}が{示|しめ}すのは、{何|なに}がつじつまが{合|あ}うかということです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Motsägelselagen (att något inte både kan vara och inte vara på samma sätt och samtidigt) formulerades av Aristoteles i Metafysiken, bok IV.",
-    "source": "Nationalencyklopedin, ”motsägelselagen”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Lögnarparadoxen går tillbaka på den grekiska antiken, bland annat Eubulides på 300-talet f.Kr. Formuleringen ”Den här meningen är falsk” är en modern variant.",
-    "source": "Nationalencyklopedin, ”lögnarparadoxen”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },

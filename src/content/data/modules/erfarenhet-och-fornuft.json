@@ -4,15 +4,17 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Erfarenhet och förnuft",
  "titleJa": "{経験|けいけん}と{理性|りせい}",
- "descriptionSv": "Lär dig hur filosofer har svarat på frågan om kunskap kommer från sinnena eller från förnuftet, från Locke och empirismen till rationalismen och Kant.",
- "descriptionJa": "{知識|ちしき}は{感覚|かんかく}から{来|く}るのか、それとも{理性|りせい}から{来|く}るのかという{問|と}いに、ロックと{経験論|けいけんろん}から{合理論|ごうりろん}、そしてカントまで、{哲学者|てつがくしゃ}たちがどう{答|こた}えてきたかを{学|まな}びます。",
+ "descriptionSv": "Lär dig skilja mellan att tro och att veta, och förklara hur filosofer som Locke, Platon, Kant och Descartes har svarat på frågan om kunskap kommer från sinnena eller från förnuftet.",
+ "descriptionJa": "{信|しん}じることと{知|し}ることを{区別|くべつ}し、{知識|ちしき}は{感覚|かんかく}から{来|く}るのか{理性|りせい}から{来|く}るのかという{問|と}いに、ロック、プラトン、カント、デカルトなどの{哲学者|てつがくしゃ}がどう{答|こた}えてきたかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A04-T02",
  "tags": [
   "filosofi",
   "kunskapsteori"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.att-veta-och-tro"
+ ],
  "related": [],
  "recommendedOrder": 2200.5053,
  "words": [
@@ -60,104 +62,85 @@
  "reading": {
   "titleSv": "Sinnena eller förnuftet?",
   "paragraphs": [
-   "Hur får vi kunskap om världen? Yuki tänker på hur ett litet barn lär sig. Barnet tar i allt, smakar och lyssnar. Det får sinnesintryck med alla sina sinnen och prövar sig fram. Barnet lär sig av erfarenhet.",
-   "Den engelske filosofen John Locke menade att människan föds som en tabula rasa, ett tomt blad. Vi har inga medfödda idéer. Allt vi vet kommer från erfarenhet och iakttagelser. Den här tanken kallas empirism, och Locke var empirist. I dag är mycket av forskningen empirisk: man mäter och iakttar.",
-   "Men andra filosofer tänkte annorlunda. Redan Platon menade att sinnena ofta lurar oss. Rationalismen säger att förnuftet ger mer säker kunskap. En rationalist pekar på matematiken: att två plus två är fyra vet vi inte genom att titta, utan genom logik. Med rent tänkande kan man härleda nya sanningar.",
-   "Kant försökte förena de två sidorna. Han menade att all kunskap börjar med erfarenhet, men att förnuftet ordnar det vi upplever. Yuki tycker att båda sidorna har rätt. Ibland har man också en intuition som är svår att förklara."
+   "Kunskapsteori är den del av filosofin som frågar vad kunskap är och hur vi kan veta något. Är det skillnad på en gissning och ett vetande? Om jag förmodar att det regnar i Kiruna i dag, så tror jag det, men jag vet det inte. Ingen här kan med säkerhet säga hur det är där.",
+   "Hur får vi då kunskap om världen? Yuki tänker på hur ett litet barn lär sig. Barnet tar i allt, smakar och lyssnar. Det får sinnesintryck med alla sina sinnen och lär sig av erfarenhet. Den engelske filosofen John Locke menade att allt vi vet kommer från erfarenhet och iakttagelser. När vi föds har vi enligt honom inga idéer alls.",
+   "Andra filosofer tänkte annorlunda. Redan Platon menade att sinnena ofta lurar oss. Han trodde att förnuftet ger mer säker kunskap. Att två plus två är fyra vet vi inte genom att titta, utan genom logik. Där kan vi få full visshet.",
+   "Kant försökte förena de två sidorna. Han menade att all kunskap börjar med erfarenhet, men att förnuftet ordnar det vi upplever. Utan sinnena har förnuftet inget att arbeta med. Utan förnuftet är sinnesintrycken bara en massa intryck utan ordning.",
+   "Filosofen Descartes från Frankrike ville bara bygga på det som han kunde veta helt säkert. Han tänkte sig att en stark makt lurade alla hans sinnen hela tiden. Även då var han inte helt maktlös: han kunde fortfarande tänka. Därför skrev han: ”Jag tänker, alltså är jag.”"
   ],
   "questions": [
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur lär sig ett litet barn, enligt texten?",
-    "options": [
-     "Genom att läsa böcker",
-     "Genom erfarenhet och sinnena",
-     "Genom logik och matematik",
-     "Genom att lyssna på Platon"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Barnet lär sig av erfarenhet.",
-    "explanationJa": "{経験|けいけん}と{感覚|かんかく}によって{学|まな}びます。"
+    "focus": "usage",
+    "statementSv": "Den som förmodar något vet det helt säkert.",
+    "correct": false,
+    "explanationSv": "Om jag förmodar att det regnar i Kiruna i dag, så tror jag det, men jag vet det inte.",
+    "explanationJa": "「förmoda」は「たぶん〜だと{思|おも}う」という{意味|いみ}で、{確|たし}かに{知|し}っているわけではありません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att människan föds som en tabula rasa?",
+    "focus": "detail",
+    "promptSv": "Var kommer all kunskap ifrån enligt Locke?",
     "options": [
-     "Att vi inte har någon kunskap när vi föds",
-     "Att vi är födda med många idéer",
-     "Att vi föds med starka sinnen",
-     "Att vi föds utan förnuft"
+     "Från erfarenhet och iakttagelser",
+     "Från förnuftet",
+     "Från idéer vi föds med",
+     "Från matematiken"
     ],
     "correctIndex": 0,
-    "explanationSv": "Vi har inga medfödda idéer. Allt vi vet kommer från erfarenhet …",
-    "explanationJa": "{生|う}まれたときには{何|なに}の{知識|ちしき}もない、という{意味|いみ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Locke var rationalist.",
-    "correct": false,
-    "explanationSv": "Den här tanken kallas empirism, och Locke var empirist.",
-    "explanationJa": "ロックは{経験論者|けいけんろんしゃ}でした。"
+    "explanationSv": "Den engelske filosofen John Locke menade att allt vi vet kommer från erfarenhet och iakttagelser.",
+    "explanationJa": "ロックは、すべての{知識|ちしき}は{経験|けいけん}と{観察|かんさつ}から{来|く}ると{考|かんが}えました。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför pekar en rationalist på matematiken?",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Hur vet vi att två plus två är fyra, enligt texten?",
     "options": [
-     "Den är lätt att lära sig",
-     "Den kommer från England",
-     "Den bygger på sinnesintryck",
-     "Där vet vi saker genom logik, inte genom att titta"
+     "Genom logik",
+     "Genom att titta",
+     "Genom att gissa",
+     "Genom att lyssna"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanationSv": "Att två plus två är fyra vet vi inte genom att titta, utan genom logik.",
-    "explanationJa": "{見|み}ることではなく、{論理|ろんり}によってわかることがあるからです。"
+    "explanationJa": "{見|み}ることではなく、{論理|ろんり}によってわかります。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
     "statementSv": "Kant menade att både erfarenhet och förnuft behövs för kunskap.",
     "correct": true,
     "explanationSv": "Han menade att all kunskap börjar med erfarenhet, men att förnuftet ordnar det vi upplever.",
     "explanationJa": "カントは{経験|けいけん}と{理性|りせい}の{両方|りょうほう}が{必要|ひつよう}だと{考|かんが}えました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "John Locke (1632–1704) hävdade i An Essay Concerning Human Understanding (1690) att människan saknar medfödda idéer och att all kunskap kommer från erfarenhet. Bilden av själen som ett oskrivet blad (tabula rasa) förknippas med honom.",
-    "source": "Nationalencyklopedin, ”Locke”, ”empirism”, ”tabula rasa”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    },
    {
-    "text": "Rationalismen (bland andra Descartes och Leibniz) hävdar att förnuftet är den främsta kunskapskällan och tog matematiken som förebild. Platon menade att sinnena inte ger säker kunskap.",
-    "source": "Nationalencyklopedin, ”rationalism”, ”Platon”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Immanuel Kant (1724–1804) menade i Kritik der reinen Vernunft (1781) att all kunskap börjar med erfarenhet men att inte allt kommer från erfarenheten, eftersom förståndet ordnar det vi upplever.",
-    "source": "Nationalencyklopedin, ”Kant”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför var Descartes inte helt maktlös?",
+    "options": [
+     "Han kunde lita på sina sinnen",
+     "Han hade en stark makt",
+     "Han kunde fortfarande tänka",
+     "Han kunde matematik"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Även då var han inte helt maktlös: han kunde fortfarande tänka.",
+    "explanationJa": "すべての{感覚|かんかく}がだまされていても、{考|かんが}えることはまだできたからです。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni diskuterar om vi får kunskap genom erfarenhet eller genom förnuft.",
   "discussionPoints": [
-   "Vad har du lärt dig genom att pröva dig fram?",
+   "Vad vet du med säkerhet, och vad är bara en gissning?",
    "Kan man lita på sina sinnen?",
-   "Tror du att människan har medfödda idéer?",
-   "När följer du din intuition?"
+   "Tror du att människan föds med några idéer?",
+   "Har du någon gång känt dig maktlös inför något du inte kunde veta?"
   ]
  },
  "standard": 2
