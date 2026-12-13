@@ -285,9 +285,10 @@ try {
 
   // 5–15: day 1 – the first part of module A (1.6: at most ten new words a day) --------------------
   await click('Starta dagens modul');
-  await doModule('Hemmet', {
-    checks: true,
-    onPart: async () => {
+  // 1.10: the first module is a ten-word module (Vardag 1) and fits in one day; the day checks below run
+  // after the first day part of a longer module, or after the whole ten-word module
+  let partDone = false;
+  const dayOneAndTwo = async () => {
       // 18–19: a day part counts for the day
       await page.goto(BASE);
       assert(await visible(page.getByText('Dagen är klar')), 'day 1 is complete after the first part of the module');
@@ -309,9 +310,13 @@ try {
       assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
       assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
       // 1.6 (etapp 3): no earlier text yet, so no text review
-      assert(!(await page.getByLabel('Dagens textrepetition').isVisible().catch(() => false)), 'no text review before a text has been read');
-    },
-  });
+      if (partDone) assert(!(await page.getByLabel('Dagens textrepetition').isVisible().catch(() => false)), 'no text review before a text has been read');
+  };
+  await doModule('Hemmet', { checks: true, onPart: async () => { partDone = true; await dayOneAndTwo(); } });
+  if (!partDone) {
+    await page.goto(BASE);
+    await dayOneAndTwo();
+  }
   assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'finishing the module does not count the day twice');
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
@@ -352,7 +357,7 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.backupVersion === 4 && backup.data.cards.length > 25 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length === 1, 'export contains progress and the text review');
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 4 && backup.data.cards.length >= 20 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: two ten-word modules)`);
 
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);
@@ -391,7 +396,7 @@ try {
   await page.goto(`${BASE}#/settings`);
   const [dl2] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const backup2 = JSON.parse(fs.readFileSync(await dl2.path(), 'utf8'));
-  const newCards = backup2.data.cards.filter((c) => ['s.potatis.1', 's.morot.1', 's.skala.1'].includes(c.senseId));
+  const newCards = backup2.data.cards.filter((c) => ['s.potatis.1', 's.morot.1', 's.lök.1'].includes(c.senseId));
   assert(newCards.length >= 3, `words from the new module became review cards (${newCards.length})`);
   assert(backup2.data.reviewEvents.some((e) => e.date === isoDay()), 'the last day\'s review completed with events');
 
