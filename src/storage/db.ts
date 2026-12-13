@@ -9,11 +9,11 @@
 import { mergeCards, migrateDailyV3 } from './migrateV3';
 import Dexie, { type Table } from 'dexie';
 import type {
-  DailySessionRecord, MetaKey, ModuleProgressRecord, ReviewCardRecord, ReviewEventRecord, SavedWordRecord,
+  DailySessionRecord, MetaKey, ModuleProgressRecord, ReadTextRecord, ReviewCardRecord, ReviewEventRecord, SavedWordRecord, TextReviewRecord,
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 3;
+export const DATA_VERSION = 4;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -22,6 +22,8 @@ export class SwechanDB extends Dexie {
   moduleProgress!: Table<ModuleProgressRecord, string>;
   dailySessions!: Table<DailySessionRecord, string>;
   savedWords!: Table<SavedWordRecord, string>;
+  textReviews!: Table<TextReviewRecord, string>;
+  readTexts!: Table<ReadTextRecord, string>;
 
   constructor(name = DB_NAME) {
     super(name);
@@ -52,6 +54,10 @@ export class SwechanDB extends Dexie {
       const daily = await tx.table('dailySessions').toArray();
       await tx.table('dailySessions').bulkPut(daily.map((d) => migrateDailyV3(d)));
     });
+    // 1.6 (etapp 3): the daily text review (one record per study date) and the words of each read text.
+    // New tables only; nothing existing changes. Modules learned over several days (etapp 2) keep their
+    // parts in moduleProgress.learnParts, an optional field that older records simply lack.
+    this.version(4).stores({ textReviews: 'date, moduleId', readTexts: 'moduleId' }).upgrade(async () => {});
   }
 }
 
@@ -69,7 +75,7 @@ export async function resetDbForTests(): Promise<SwechanDB> {
   return db;
 }
 
-export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords'] as const;
+export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts'] as const;
 export type UserTable = (typeof USER_TABLES)[number];
 
 export async function getMeta<T>(key: MetaKey): Promise<T | undefined> {

@@ -1,0 +1,21 @@
+{
+ "_comment": "Kvalitetsmått för den rekommenderade vägen (två system, 1.6): ordformer i modulernas texter som varken är grundord eller inlärda tidigare på vägen. unknownForms får inte öka (`npm run tracks:order -- --check`). Skrivs av `npm run tracks:order`.",
+ "unknownForms": 6327,
+ "modules": 2021,
+ "bySystem": {
+  "vardag": {
+   "modules": 883,
+   "unknownForms": 1864,
+   "withoutUnknown": 275,
+   "firstModules": 150,
+   "firstUnknownForms": 492
+  },
+  "universitet": {
+   "modules": 1138,
+   "unknownForms": 4463,
+   "withoutUnknown": 413,
+   "firstModules": 150,
+   "firstUnknownForms": 1994
+  }
+ }
+}

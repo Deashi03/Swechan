@@ -49,9 +49,9 @@ describe('development tools', () => {
 
   it('unlock-all opens every module step', async () => {
     await setupTestEnv();
-    expect(isStepUnlocked(undefined, 'converse')).toBe(false);
+    expect(isStepUnlocked(undefined, 'read')).toBe(false);
     await updateDevState({ unlockAllSteps: true });
-    expect(isStepUnlocked(undefined, 'converse')).toBe(true);
+    expect(isStepUnlocked(undefined, 'read')).toBe(true);
   });
 
   it('shortcuts fill the review pool, make cards due and complete today\'s review', async () => {

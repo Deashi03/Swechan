@@ -41,13 +41,20 @@ const Progress = z.object({
   completedAt: z.number().optional(), completedDate: z.string().optional(),
   steps: z.object({ learn: StepStatus, read: StepStatus, converse: StepStatus }),
   learn: z.any().optional(), read: z.any().optional(),
+  learnParts: z.object({ parts: z.array(z.array(z.string())), index: z.number(), doneDates: z.array(z.string()) }).optional(),
 });
 const Daily = z.object({
   date: z.string(), reviewTarget: z.number(), reviewPlan: z.array(z.string()), reviewIndex: z.number(),
   reviewCompletedAt: z.number().optional(), noReviewMaterial: z.boolean(), modulesCompleted: z.array(z.string()),
   completedAt: z.number().optional(), extraReviewsDone: z.number(),
   retryPlan: z.array(z.string()), retryIndex: z.number(),
+  learnPartsDone: z.array(z.string()).optional(),
 });
+const TextReview = z.object({
+  date: z.string(), moduleId: z.string(), questionIds: z.array(z.string()), index: z.number(), answers: z.record(z.boolean()),
+  hardEntryIds: z.array(z.string()), chosenAt: z.number(), completedAt: z.number().optional(),
+});
+const ReadText = z.object({ moduleId: z.string(), entryIds: z.array(z.string()), contentVersion: z.number() });
 const Saved = z.object({ senseId: z.string(), savedAt: z.number(), queuedForLearning: z.boolean(), learnedAt: z.number().optional() });
 const Meta = z.object({ key: z.string(), value: z.unknown() });
 
@@ -63,17 +70,20 @@ export const BackupSchema = z.object({
     moduleProgress: z.array(Progress),
     dailySessions: z.array(Daily),
     savedWords: z.array(Saved),
+    textReviews: z.array(TextReview),
+    readTexts: z.array(ReadText),
   }),
 });
 export type Backup = z.infer<typeof BackupSchema>;
 
 async function snapshot(): Promise<Backup['data']> {
   const db = getDb();
-  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords] = await Promise.all([
+  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts] = await Promise.all([
     db.meta.toArray(), db.cards.toArray(), db.reviewEvents.toArray(), db.moduleProgress.toArray(), db.dailySessions.toArray(), db.savedWords.toArray(),
+    db.textReviews.toArray(), db.readTexts.toArray(),
   ]);
   // Never nest old restore points inside backups.
-  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords } as Backup['data'];
+  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts } as Backup['data'];
 }
 
 export async function exportBackup(at = new Date()): Promise<Backup> {
@@ -103,6 +113,12 @@ export function migrateBackup(raw: unknown): unknown {
     }
     b.backupVersion = 3;
   }
+  // v3 → v4 (1.6): the text review tables start empty.
+  if (b?.backupVersion === 3) {
+    const data = (raw as { data?: { textReviews?: unknown[]; readTexts?: unknown[] } }).data;
+    if (data) { data.textReviews ??= []; data.readTexts ??= []; }
+    b.backupVersion = 4;
+  }
   return raw;
 }
 
@@ -118,6 +134,8 @@ async function replaceAll(data: Backup['data'], restorePoint?: Backup['data']) {
     await db.moduleProgress.bulkPut(data.moduleProgress as never[]);
     await db.dailySessions.bulkPut(data.dailySessions);
     await db.savedWords.bulkPut(data.savedWords);
+    await db.textReviews.bulkPut(data.textReviews ?? []);
+    await db.readTexts.bulkPut(data.readTexts ?? []);
     if (restorePoint) await db.meta.put({ key: 'restorePoint', value: { createdAt: Date.now(), data: restorePoint } });
     // Restored/imported data has been migrated to this app version (migrateBackup). Mark it as
     // belonging to the running version, otherwise the development reset (applyVersionReset)

@@ -114,7 +114,7 @@ export async function recreateTodaysReview(): Promise<void> {
   const { ensureDailySession } = await import('../daily/dailySession');
   const fresh = await ensureDailySession(now());
   if (rec) {
-    const merged = { ...fresh, modulesCompleted: rec.modulesCompleted, extraReviewsDone: rec.extraReviewsDone };
+    const merged = { ...fresh, modulesCompleted: rec.modulesCompleted, extraReviewsDone: rec.extraReviewsDone, ...(rec.learnPartsDone ? { learnPartsDone: rec.learnPartsDone } : {}) };
     await db.dailySessions.put(merged);
   }
 }

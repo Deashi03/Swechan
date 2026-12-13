@@ -15,6 +15,7 @@ import { PlacementScreen, WelcomeScreen } from '../screens/Placement';
 import { ReadStep } from '../screens/ReadStep';
 import { ReviewHub } from '../screens/ReviewHub';
 import { ReviewSession } from '../screens/ReviewSession';
+import { TextReviewScreen } from '../screens/TextReview';
 import { SettingsScreen } from '../screens/Settings';
 import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
@@ -36,6 +37,7 @@ function Screen({ route }: { route: Route }) {
     case 'converse': return <ConverseStep id={route.id} />;
     case 'review': return <ReviewHub />;
     case 'reviewSession': return <ReviewSession key={route.mode} mode={route.mode} />;
+    case 'textReview': return <TextReviewScreen />;
     case 'personalLearn': return <PersonalLearnScreen />;
     case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;

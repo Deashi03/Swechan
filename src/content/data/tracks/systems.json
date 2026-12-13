@@ -1,0 +1,494 @@
+{
+ "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json.",
+ "version": 1,
+ "systems": [
+  {
+   "id": "vardag",
+   "titleSv": "Vardagssvenska",
+   "descriptionSv": "Språket för att bo, umgås och arbeta i Sverige.",
+   "tracks": [
+    {
+     "id": "hem",
+     "titleSv": "Hem & vardag",
+     "areas": [
+      {
+       "area": "R01-A01",
+       "priority": 3
+      },
+      {
+       "area": "R01-A02",
+       "priority": 3
+      },
+      {
+       "area": "R01-A03",
+       "priority": 2
+      },
+      {
+       "area": "R01-A04",
+       "priority": 3
+      },
+      {
+       "area": "R01-A05",
+       "priority": 3
+      },
+      {
+       "area": "R01-A06",
+       "priority": 3
+      }
+     ]
+    },
+    {
+     "id": "manniskan",
+     "titleSv": "Människan & hälsa",
+     "areas": [
+      {
+       "area": "R02-A01",
+       "priority": 2
+      },
+      {
+       "area": "R02-A02",
+       "priority": 4.5
+      },
+      {
+       "area": "R02-A03",
+       "priority": 3
+      },
+      {
+       "area": "R02-A04",
+       "priority": 3
+      },
+      {
+       "area": "R02-A06",
+       "priority": 2
+      }
+     ]
+    },
+    {
+     "id": "samtal",
+     "titleSv": "Samtal & umgänge",
+     "areas": [
+      {
+       "area": "R02-A05",
+       "priority": 3
+      },
+      {
+       "area": "R08-A01",
+       "priority": 2,
+       "topics": [
+        "T02"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samhalle",
+     "titleSv": "Samhälle & jobb",
+     "areas": [
+      {
+       "area": "R03-A03",
+       "priority": 4,
+       "topics": [
+        "T01",
+        "T02",
+        "T03"
+       ]
+      },
+      {
+       "area": "R03-A05",
+       "priority": 3,
+       "topics": [
+        "T01",
+        "T02",
+        "T03"
+       ]
+      },
+      {
+       "area": "R03-A06",
+       "priority": 2,
+       "topics": [
+        "T03"
+       ]
+      },
+      {
+       "area": "R07-A01",
+       "priority": 3,
+       "topics": [
+        "T01",
+        "T02",
+        "T03",
+        "T06"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fritid",
+     "titleSv": "Fritid, kultur & natur",
+     "areas": [
+      {
+       "area": "R08-A02",
+       "priority": 1
+      },
+      {
+       "area": "R08-A03",
+       "priority": 1
+      },
+      {
+       "area": "R08-A04",
+       "priority": 1
+      },
+      {
+       "area": "R08-A05",
+       "priority": 1
+      },
+      {
+       "area": "R08-A06",
+       "priority": 1
+      },
+      {
+       "area": "R05-A01",
+       "priority": 1,
+       "topics": [
+        "T01"
+       ]
+      },
+      {
+       "area": "R05-A02",
+       "priority": 2,
+       "topics": [
+        "T01"
+       ]
+      },
+      {
+       "area": "R05-A03",
+       "priority": 1,
+       "topics": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+       ]
+      },
+      {
+       "area": "R05-A04",
+       "priority": 1,
+       "topics": [
+        "T01",
+        "T02",
+        "T04",
+        "T06"
+       ]
+      },
+      {
+       "area": "R05-A06",
+       "priority": 2,
+       "topics": [
+        "T01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "universitet",
+   "titleSv": "Universitetsord",
+   "descriptionSv": "Orden som behövs för att läsa på universitetet, från grunderna i varje ämne.",
+   "tracks": [
+    {
+     "id": "studier",
+     "titleSv": "Studier & språk",
+     "weight": 1.2,
+     "areas": [
+      {
+       "area": "R03-A04",
+       "start": 0,
+       "topicOrder": [
+        "T02",
+        "T03",
+        "T05",
+        "T01",
+        "T04",
+        "T06"
+       ]
+      },
+      {
+       "area": "R08-A01",
+       "start": 0.2,
+       "topics": [
+        "T01",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+       ]
+      },
+      {
+       "area": "R03-A06",
+       "start": 0.4,
+       "topics": [
+        "T01",
+        "T02",
+        "T04",
+        "T05",
+        "T06"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "samhallsvetenskap",
+     "titleSv": "Samhällsvetenskap",
+     "areas": [
+      {
+       "area": "R03-A01",
+       "start": 0
+      },
+      {
+       "area": "R03-A03",
+       "start": 0.15,
+       "topics": [
+        "T04",
+        "T05",
+        "T06"
+       ]
+      },
+      {
+       "area": "R03-A02",
+       "start": 0.35
+      },
+      {
+       "area": "R03-A05",
+       "start": 0.5,
+       "topics": [
+        "T04",
+        "T05",
+        "T06"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "historia",
+     "titleSv": "Historia & filosofi",
+     "areas": [
+      {
+       "area": "R04-A01",
+       "start": 0
+      },
+      {
+       "area": "R04-A04",
+       "start": 0.3
+      },
+      {
+       "area": "R04-A03",
+       "start": 0.4
+      },
+      {
+       "area": "R04-A06",
+       "start": 0.8
+      },
+      {
+       "area": "R04-A05",
+       "start": 0.9
+      },
+      {
+       "area": "R04-A02",
+       "start": 1.0
+      }
+     ]
+    },
+    {
+     "id": "natur",
+     "titleSv": "Naturvetenskap",
+     "areas": [
+      {
+       "area": "R06-A04",
+       "start": 0
+      },
+      {
+       "area": "R06-A03",
+       "start": 0.05
+      },
+      {
+       "area": "R06-A05",
+       "start": 0.15
+      },
+      {
+       "area": "R05-A02",
+       "start": 0.5,
+       "topics": [
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+       ]
+      },
+      {
+       "area": "R05-A06",
+       "start": 0.5,
+       "topics": [
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+       ]
+      },
+      {
+       "area": "R05-A05",
+       "start": 0.5
+      },
+      {
+       "area": "R05-A01",
+       "start": 0.7,
+       "topics": [
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06"
+       ]
+      },
+      {
+       "area": "R06-A06",
+       "start": 0.7
+      },
+      {
+       "area": "R05-A04",
+       "start": 0.8,
+       "topics": [
+        "T03",
+        "T05"
+       ]
+      },
+      {
+       "area": "R05-A03",
+       "start": 0.85,
+       "topics": [
+        "T06"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "matematik",
+     "titleSv": "Matematik",
+     "areas": [
+      {
+       "area": "R06-A01",
+       "start": 0
+      },
+      {
+       "area": "R06-A02",
+       "start": 1.0
+      }
+     ]
+    },
+    {
+     "id": "teknik",
+     "titleSv": "Teknik & data",
+     "areas": [
+      {
+       "area": "R07-A01",
+       "start": 0,
+       "topics": [
+        "T04",
+        "T05"
+       ]
+      },
+      {
+       "area": "R07-A02",
+       "start": 0.1
+      },
+      {
+       "area": "R07-A03",
+       "start": 0.3
+      },
+      {
+       "area": "R07-A04",
+       "start": 0.5
+      },
+      {
+       "area": "R07-A05",
+       "start": 0.6
+      },
+      {
+       "area": "R07-A06",
+       "start": 0.7
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "order": {
+  "first": "m.hemmet-vardag",
+  "vardag": {
+   "_comment": "Lätt och nyttigt först. levelCaps: högsta snittnivå (A1=1 … C1=5) fram till en viss plats i systemet. trackWeights: spårens andel fram till en viss plats; därefter i förhållande till vad som återstår. maxUnmet: högst så många ord i modulens texter som ännu inte är inlärda. areaWindow: högst areaMax moduler ur samma ämne bland de senaste areaWindow. pull: hur starkt vardagsmoduler dras fram när universitetsmoduler snart behöver deras ord. unmetWeight, repeatAreaPenalty och priorityWeight väger ihop valet inom spåret: ord som saknas, samma ämne som nyss och ämnets prioritet.",
+   "levelCaps": [
+    [
+     15,
+     2.6
+    ],
+    [
+     45,
+     2.9
+    ],
+    [
+     110,
+     3.3
+    ],
+    [
+     210,
+     3.7
+    ]
+   ],
+   "trackWeights": [
+    [
+     45,
+     {
+      "hem": 45,
+      "manniskan": 25,
+      "samtal": 14,
+      "samhalle": 8,
+      "fritid": 8
+     }
+    ],
+    [
+     110,
+     {
+      "hem": 34,
+      "manniskan": 26,
+      "samtal": 10,
+      "samhalle": 12,
+      "fritid": 18
+     }
+    ]
+   ],
+   "maxUnmet": [
+    [
+     110,
+     6
+    ],
+    [
+     99999,
+     5
+    ]
+   ],
+   "areaWindow": 15,
+   "areaMax": 4,
+   "pull": 1.0,
+   "pullHorizon": 40,
+   "unmetWeight": 0.1,
+   "repeatAreaPenalty": 0.35,
+   "priorityWeight": 0.4
+  },
+  "universitet": {
+   "_comment": "Varje ämne är en trappa i katalogens ordning. Spåren turas om efter vikt, och ett ämne börjar när spåret har kommit till dess start (0 = först, 1 = sist). unmetWeight väger in hur många ord i modulens texter som ännu inte är inlärda.",
+   "unmetWeight": 0.04
+  }
+ }
+}

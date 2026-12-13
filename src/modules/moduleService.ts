@@ -1,5 +1,5 @@
 /**
- * Module progression (three steps: learn → read → converse).
+ * Module progression (two steps: learn → read; 1.6: the conversation is an optional link, not a step).
  * Progress is saved after every answered item so a module can be paused and
  * resumed at any point. 1.3: the words enter the review pool when step 1 is
  * done (S1); the module counts as completed (and counts for the day) when
@@ -9,9 +9,11 @@ import { openModuleQueue } from './moduleQueue';
 import { excludedSet } from '../learning/excluded';
 import { getContent } from '../content/repository';
 import type { ModuleMeta as Module } from '../content/schema';
-import { registerModuleCompletion } from '../daily/dailySession';
+import { registerLearnPart, registerModuleCompletion } from '../daily/dailySession';
 import { emit } from '../feedback/events';
-import { newLearnSession, wordsFromLearn } from '../learning/learnPlan';
+import { newLearnSession, planLearnParts, wordsFromLearn } from '../learning/learnPlan';
+import { learnConfig } from '../config/appConfig';
+import { loadTrackPath } from '../content/trackPathRuntime';
 import { levelIndex } from '../learning/placement';
 import { now as clockNow, todayStudyDate } from '../lib/clock';
 import { hashString } from '../lib/random';
@@ -20,6 +22,7 @@ import { getDb, getMeta } from '../storage/db';
 import { getSettings } from '../storage/settings';
 import { isUnlockAll } from '../dev/devTools';
 import type { LearnSessionState, ModuleProgressRecord, PlacementResult, StepId } from '../storage/types';
+import type { StudyDate } from '../lib/date';
 
 export async function getModuleProgress(moduleId: string): Promise<ModuleProgressRecord | undefined> {
   return getDb().moduleProgress.get(moduleId);
@@ -35,7 +38,10 @@ function freshProgress(m: Module, at: Date): ModuleProgressRecord {
   };
 }
 
-/** Start or resume step 1. Returns the persisted learn session. */
+/**
+ * Start or resume step 1. Returns the persisted learn session. 1.6 (etapp 2): a module with more than ten new
+ * words is learned in day parts (`learnParts`); the session holds the current part's words only.
+ */
 export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()): Promise<LearnSessionState> {
   const repo = getContent();
   const m = repo.getModule(moduleId);
@@ -49,11 +55,35 @@ export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()
   return db.transaction('rw', db.moduleProgress, async () => {
     const p = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
     if (p.learn) return p.learn;
-    const words = m.words.filter((w) => !excluded.has(w.senseId));
-    const learn = newLearnSession(words.length ? words : m.words, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
-    await db.moduleProgress.put({ ...p, learn, steps: { ...p.steps, learn: 'in_progress' } });
+    const kept = m.words.filter((w) => !excluded.has(w.senseId));
+    const words = kept.length ? kept : m.words;
+    let learnParts = p.learnParts;
+    if (!learnParts && p.steps.learn !== 'completed') {
+      const parts = planLearnParts(words, (id) => cards.has(id), learnConfig.maxNewWordsPerDay);
+      if (parts.length > 1) learnParts = { parts, index: 0, doneDates: [] };
+    }
+    const part = learnParts ? new Set(learnParts.parts[learnParts.index] ?? []) : null;
+    const sessionWords = part ? words.filter((w) => part.has(w.senseId)) : words;
+    const learn = newLearnSession(sessionWords, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
+    await db.moduleProgress.put({ ...p, learn, ...(learnParts ? { learnParts } : {}), steps: { ...p.steps, learn: 'in_progress' } });
     return learn;
   });
+}
+
+/**
+ * 1.6 (etapp 2): the next day part of step 1 waits until tomorrow when a part was already done today, so
+ * that no day brings more than ten new words from the module. Developer "unlock all" skips the wait.
+ */
+export function learnPartWaiting(p: ModuleProgressRecord | undefined, today: StudyDate): boolean {
+  if (!p?.learnParts || p.steps.learn === 'completed' || isUnlockAll()) return false;
+  const last = p.learnParts.doneDates[p.learnParts.doneDates.length - 1];
+  return !p.learn && last === today;
+}
+
+/** "Del 2 av 3" for a module learned in day parts, or null. */
+export function learnPartLabel(p: ModuleProgressRecord | undefined): { part: number; parts: number } | null {
+  if (!p?.learnParts) return null;
+  return { part: Math.min(p.learnParts.index + 1, p.learnParts.parts.length), parts: p.learnParts.parts.length };
 }
 
 export async function saveLearnState(moduleId: string, learn: LearnSessionState): Promise<void> {
@@ -74,11 +104,13 @@ export async function saveReadState(moduleId: string, read: NonNullable<ModulePr
   });
 }
 
-/** Is the step available? Steps unlock in order (pedagogical sequence), all are always visible. */
+/**
+ * Is the step available? Steps unlock in order (pedagogical sequence), all are always visible. 1.6: the
+ * conversation is an optional link that is always open.
+ */
 export function isStepUnlocked(p: ModuleProgressRecord | undefined, step: StepId): boolean {
-  if (step === 'learn' || isUnlockAll()) return true;
-  if (step === 'read') return p?.steps.learn === 'completed';
-  return p?.steps.read === 'completed';
+  if (step === 'learn' || step === 'converse' || isUnlockAll()) return true;
+  return p?.steps.learn === 'completed';
 }
 
 export async function completeStep(moduleId: string, step: StepId, at: Date = clockNow()): Promise<ModuleProgressRecord> {
@@ -87,18 +119,29 @@ export async function completeStep(moduleId: string, step: StepId, at: Date = cl
   if (!m) throw new Error(`Unknown module ${moduleId}`);
   const db = getDb();
   const today = await todayStudyDate(at);
-  const updated = await db.transaction('rw', db.moduleProgress, async () => {
-    const p = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
-    return { ...p, steps: { ...p.steps, [step]: 'completed' } } as ModuleProgressRecord;
-  });
-  emit({ type: 'module_step_completed', moduleId, step });
-  // S1: the words enter the review pool as soon as step 1 is done, with the ratings from step 1.
-  if (step === 'learn' && updated.learn) await addWordsToReview(wordsFromLearn(m.words, updated.learn, repo), 'module', at, today, (await getSettings()).timeZone);
-  const done = updated.steps.learn === 'completed' && updated.steps.read === 'completed';
-  if (!done || updated.status === 'completed') {
-    await db.moduleProgress.put(updated);
+  const before = (await db.moduleProgress.get(moduleId)) ?? freshProgress(m, at);
+  // 1.6 (etapp 2): a day part of step 1. Its words enter the review pool now; the step is done after the last part.
+  const lp = step === 'learn' ? before.learnParts : undefined;
+  const partWords = lp ? new Set(lp.parts[lp.index] ?? []) : null;
+  const lastPart = !lp || lp.index >= lp.parts.length - 1;
+  const updated: ModuleProgressRecord = lp && !lastPart
+    ? { ...before, learn: undefined, learnParts: { ...lp, index: lp.index + 1, doneDates: [...lp.doneDates, today] }, steps: { ...before.steps, learn: 'in_progress' } }
+    : { ...before, ...(lp ? { learnParts: { ...lp, doneDates: [...lp.doneDates, today] } } : {}), steps: { ...before.steps, [step]: 'completed' } };
+  await db.moduleProgress.put(updated);
+  if (lp && !lastPart) {
+    if (before.learn) await addWordsToReview(wordsFromLearn(m.words.filter((w) => partWords!.has(w.senseId)), before.learn, repo), 'module', at, today, (await getSettings()).timeZone);
+    emit({ type: 'module_step_completed', moduleId, step });
+    await registerLearnPart(moduleId, at);
     return updated;
   }
+  emit({ type: 'module_step_completed', moduleId, step });
+  // S1: the words enter the review pool as soon as step 1 is done, with the ratings from step 1.
+  if (step === 'learn' && updated.learn) {
+    const words = partWords ? m.words.filter((w) => partWords.has(w.senseId)) : m.words;
+    await addWordsToReview(wordsFromLearn(words, updated.learn, repo), 'module', at, today, (await getSettings()).timeZone);
+  }
+  const done = updated.steps.learn === 'completed' && updated.steps.read === 'completed';
+  if (!done || updated.status === 'completed') return updated;
   const completed: ModuleProgressRecord = { ...updated, status: 'completed', completedAt: at.getTime(), completedDate: today };
   await db.moduleProgress.put(completed);
   emit({ type: 'module_completed', moduleId });
@@ -107,28 +150,31 @@ export async function completeStep(moduleId: string, step: StepId, at: Date = cl
 }
 
 /**
- * "Dagens modul": a module in progress if there is one (most recently
- * started); otherwise the first uncompleted module whose recommended
- * prerequisites are done (modules build on each other), in recommended
- * order, preferring modules near the learner's estimated level.
- * Prerequisites are recommendations only – any module can still be opened.
+ * "Dagens modul": a module in progress if there is one (most recently started), then the learner's own
+ * queue, then (1.6, etapp 1) the next module on the recommended path: Vardagssvenska and Universitetsord
+ * take turns, the other system than the module completed most recently (docs/TRACKS_PLAN.md). Any module
+ * can still be opened. Modules outside the path (none today) fall back to the catalogue order.
  */
 export async function recommendedModule(): Promise<Module | undefined> {
   const repo = getContent();
   const progress = await getDb().moduleProgress.toArray();
-  const inProgress = progress.filter((p) => p.status === 'in_progress').sort((a, b) => b.startedAt - a.startedAt);
+  // 1.6: only the two steps make a module "in progress" – the optional conversation alone does not.
+  const inProgress = progress.filter((p) => p.status === 'in_progress' && (p.steps.learn !== 'not_started' || p.steps.read !== 'not_started')).sort((a, b) => b.startedAt - a.startedAt);
   for (const p of inProgress) { const m = repo.getModule(p.moduleId); if (m) return m; }
   // 1.5 (Q6): the learner's own queue comes before the automatic choice.
   const queued = await openModuleQueue((id) => !!repo.getModule(id));
   if (queued.length) return repo.getModule(queued[0]!);
-  const done = new Set(progress.filter((p) => p.status === 'completed').map((p) => p.moduleId));
+  const completed = progress.filter((p) => p.status === 'completed');
+  const done = new Set(completed.map((p) => p.moduleId));
+  const path = await loadTrackPath();
+  const last = completed.filter((p) => path.placeOf(p.moduleId)).sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0))[0]?.moduleId;
+  const next = path.recommend(done, last, (id) => !!repo.getModule(id));
+  if (next) return repo.getModule(next);
   const open = repo.modules.filter((m) => !done.has(m.id));
-  const ready = open.filter((m) => m.prerequisites.every((id) => done.has(id) || !repo.getModule(id)));
-  const candidates = ready.length ? ready : open;
   const placement = await getMeta<PlacementResult>('placement');
   const lvl = levelIndex(placement?.estimatedLevel);
-  if (lvl < 0) return candidates[0];
-  return [...candidates].sort((a, b) => Math.abs(levelIndex(a.level) - lvl) - Math.abs(levelIndex(b.level) - lvl) || a.recommendedOrder - b.recommendedOrder)[0];
+  if (lvl < 0) return open[0];
+  return [...open].sort((a, b) => Math.abs(levelIndex(a.level) - lvl) - Math.abs(levelIndex(b.level) - lvl) || a.recommendedOrder - b.recommendedOrder)[0];
 }
 
 /** Recommended prerequisites of a module that are not yet completed. */

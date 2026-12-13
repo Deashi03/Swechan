@@ -6,13 +6,13 @@
  */
 import { APP_VERSION } from '../config/appConfig';
 import { completeReviewItem, ensureDailySession, registerModuleCompletion } from '../daily/dailySession';
-import { advanceLearnSession, isLearnSessionDone } from '../learning/learnPlan';
+import { advanceLearnSession } from '../learning/learnPlan';
 import { completeStep, getModuleProgress, saveLearnState, startOrResumeLearn } from '../modules/moduleService';
 import { toggleSaved } from '../modules/savedWords';
 import { exportBackup, undoLastImport } from '../storage/backup';
 import { getDb, getMeta, setMeta } from '../storage/db';
 import { getSettings, updateSettings } from '../storage/settings';
-import { setupTestEnv } from '../test/helpers';
+import { finishLearnAllParts, setupTestEnv } from '../test/helpers';
 import { applyVersionResetWith } from './devTools';
 
 const userTables = (d: Awaited<ReturnType<typeof exportBackup>>['data']) => ({
@@ -27,9 +27,7 @@ async function seedFull031User() {
   // day 1: finish a whole module
   await ensureDailySession();
   const A = 'm.hemmet-vardag';
-  let s = await startOrResumeLearn(A);
-  while (!isLearnSessionDone(s)) s = advanceLearnSession(s, s.plan[s.index]!.kind === 'intro' ? 'seen' : 'first');
-  await saveLearnState(A, s);
+  await finishLearnAllParts(A); // 1.6: day parts
   for (const step of ['learn', 'read', 'converse'] as const) await completeStep(A, step);
   await registerModuleCompletion(A);
   // day 2: review a few cards, then leave the next module's step 1 half done

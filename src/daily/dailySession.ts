@@ -107,8 +107,8 @@ export async function ensureDailySession(at: Date = clockNow()): Promise<DailySe
  * 1.5 (Q3, produktägarens beslut 12 december): the day counts when the review OR a module is done. The other
  * part is optional for the rest of the day. A day without words to review needs the module.
  */
-export function dayIsDone(rec: Pick<DailySessionRecord, 'reviewCompletedAt' | 'noReviewMaterial' | 'modulesCompleted'>): boolean {
-  return rec.modulesCompleted.length > 0 || (!!rec.reviewCompletedAt && !rec.noReviewMaterial);
+export function dayIsDone(rec: Pick<DailySessionRecord, 'reviewCompletedAt' | 'noReviewMaterial' | 'modulesCompleted' | 'learnPartsDone'>): boolean {
+  return rec.modulesCompleted.length > 0 || (rec.learnPartsDone?.length ?? 0) > 0 || (!!rec.reviewCompletedAt && !rec.noReviewMaterial);
 }
 
 async function maybeCompleteDay(rec: DailySessionRecord, at: Date): Promise<DailySessionRecord> {
@@ -167,6 +167,18 @@ export async function completeRetryItem(date: string, cardIdValue: string, resul
 export async function registerModuleCompletion(moduleId: string, at: Date = clockNow()): Promise<DailySessionRecord> {
   const rec = await ensureDailySession(at);
   const next = rec.modulesCompleted.includes(moduleId) ? rec : { ...rec, modulesCompleted: [...rec.modulesCompleted, moduleId] };
+  await getDb().dailySessions.put(next);
+  return maybeCompleteDay(next, at);
+}
+
+/**
+ * 1.6 (etapp 2): a day's part of a module's step 1 (at most ten new words) is done. The module continues
+ * tomorrow, and the day counts as if a module was done.
+ */
+export async function registerLearnPart(moduleId: string, at: Date = clockNow()): Promise<DailySessionRecord> {
+  const rec = await ensureDailySession(at);
+  const parts = rec.learnPartsDone ?? [];
+  const next = parts.includes(moduleId) ? rec : { ...rec, learnPartsDone: [...parts, moduleId] };
   await getDb().dailySessions.put(next);
   return maybeCompleteDay(next, at);
 }

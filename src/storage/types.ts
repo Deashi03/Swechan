@@ -135,6 +135,13 @@ export type ModuleProgressRecord = {
   steps: Record<StepId, StepStatus>;
   learn?: LearnSessionState;
   read?: { answers: Record<string, boolean>; questionIndex: number; textRead: boolean };
+  /**
+   * 1.6 (etapp 2, docs/TRACKS_PLAN.md): a module with more than ten new words is learned over several days,
+   * at most ten new words a day. `parts` holds the senseIds of each day's part (fixed when step 1 starts),
+   * `index` the part in progress and `doneDates` the study date each finished part was done. The words of a
+   * part enter the review pool when the part is done. Missing = one part (all modules before 1.6).
+   */
+  learnParts?: { parts: string[][]; index: number; doneDates: StudyDate[] };
 };
 
 export type DailySessionRecord = {
@@ -156,6 +163,33 @@ export type DailySessionRecord = {
    */
   retryPlan: string[];
   retryIndex: number;
+  /** 1.6 (etapp 2): modules of which a day's part of step 1 (at most ten new words) was done on this date. Counts for the day like a module. */
+  learnPartsDone?: string[];
+};
+
+/**
+ * 1.6 (etapp 3, db v4): the day's text review – an earlier module's text with three of its questions, chosen
+ * when the day's word review is done and fixed for the rest of the day. One record per study date.
+ */
+export type TextReviewRecord = {
+  date: StudyDate;
+  moduleId: string;
+  /** The ids of the questions asked, in order (three of the text's five). */
+  questionIds: string[];
+  index: number;
+  /** question id → answered right */
+  answers: Record<string, boolean>;
+  /** Words of the text the learner had trouble with when it was chosen (entry ids; marked in the text). */
+  hardEntryIds: string[];
+  chosenAt: number;
+  completedAt?: number;
+};
+
+/** 1.6 (etapp 3, db v4): the dictionary entries a module's reading text uses, saved when the text is read. */
+export type ReadTextRecord = {
+  moduleId: string;
+  entryIds: string[];
+  contentVersion: number;
 };
 
 export type SavedWordRecord = {

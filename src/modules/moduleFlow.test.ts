@@ -4,17 +4,17 @@ import { subscribe, type LearningEvent } from '../feedback/events';
 import { advanceLearnSession, isLearnSessionDone } from '../learning/learnPlan';
 import { getDb, getMeta } from '../storage/db';
 import type { StreakState } from '../storage/types';
-import { setupTestEnv } from '../test/helpers';
+import { finishLearnAllParts, setupTestEnv } from '../test/helpers';
+import { TrackConfig, TrackOrderFile, TrackPath } from '../content/tracks';
+import configJson from '../content/data/tracks/systems.json';
+import orderJson from '../content/data/tracks/order.json';
 import { completeStep, getModuleProgress, isStepUnlocked, recommendedModule, saveLearnState, startOrResumeLearn } from './moduleService';
 import { finishPersonalLearn, pendingPersonalWords, queueForLearning, startOrResumePersonalLearn, toggleSaved } from './savedWords';
 
 const MOD = 'm.hemmet-vardag';
 
-async function finishLearn(moduleId: string) {
-  let s = await startOrResumeLearn(moduleId);
-  while (!isLearnSessionDone(s)) s = advanceLearnSession(s, s.plan[s.index]!.kind === 'intro' ? 'seen' : 'first');
-  await saveLearnState(moduleId, s);
-}
+/** 1.6: through all day parts of step 1; the last part is left for the caller to complete. */
+const finishLearn = finishLearnAllParts;
 
 describe('module flow and daily session', () => {
   it('starts, pauses and resumes step 1 without losing progress', async () => {
@@ -28,9 +28,19 @@ describe('module flow and daily session', () => {
     expect(resumed.plan).toEqual(s.plan);
   });
 
-  it('every target word is introduced and practised in step 1', async () => {
+  it('every target word is introduced and practised in step 1 (1.6: over its day parts)', async () => {
     await setupTestEnv();
-    const s = await startOrResumeLearn(MOD);
+    const plans = [];
+    for (;;) {
+      let s = await startOrResumeLearn(MOD);
+      plans.push(...s.plan);
+      while (!isLearnSessionDone(s)) s = advanceLearnSession(s, s.plan[s.index]!.kind === 'intro' ? 'seen' : 'first');
+      await saveLearnState(MOD, s);
+      const lp = (await getModuleProgress(MOD))?.learnParts;
+      if (!lp || lp.index >= lp.parts.length - 1) break;
+      await completeStep(MOD, 'learn');
+    }
+    const s = { plan: plans };
     const m = getContent().getModule(MOD)!;
     for (const w of m.words) {
       expect(s.plan.some((p) => p.kind === 'intro' && p.senseId === w.senseId)).toBe(true);
@@ -56,7 +66,7 @@ describe('module flow and daily session', () => {
     await finishLearn(MOD);
     let p = await completeStep(MOD, 'learn');
     expect(isStepUnlocked(p, 'read')).toBe(true);
-    expect(isStepUnlocked(p, 'converse')).toBe(false);
+    expect(isStepUnlocked(p, 'converse')).toBe(true); // 1.6: the conversation is an optional link
     const m = getContent().getModule(MOD)!;
     // 1.3 (S1): the words enter the review pool when step 1 is done – one card per sense
     expect(await getDb().cards.count()).toBe(new Set(m.words.map((w) => w.senseId)).size);
@@ -152,42 +162,25 @@ describe('module flow and daily session', () => {
   });
 });
 
-describe('learning path (modules build on each other)', () => {
-  async function markCompleted(id: string) {
+describe('learning path (1.6: two systems on alternate days)', () => {
+  async function markCompleted(id: string, at: number) {
     const m = getContent().getModule(id)!;
-    await getDb().moduleProgress.put({ moduleId: id, contentVersion: m.contentVersion, status: 'completed', startedAt: 0, completedAt: 0, steps: { learn: 'completed', read: 'completed', converse: 'completed' } });
+    await getDb().moduleProgress.put({ moduleId: id, contentVersion: m.contentVersion, status: 'completed', startedAt: 0, completedAt: at, steps: { learn: 'completed', read: 'completed', converse: 'not_started' } });
   }
-  async function complete(id: string) {
-    await finishLearn(id);
-    for (const st of ['learn', 'read', 'converse'] as const) await completeStep(id, st);
-  }
-  it('recommends a module only after its prerequisites, even for an advanced learner', async () => {
+  it('the placement level no longer reorders the path', async () => {
     await setupTestEnv();
     const { setMeta } = await import('../storage/db');
     await setMeta('placement', { takenAt: 0, skipped: false, estimatedLevel: 'B2', perLevel: {} });
-    // B2 learner: the B2 castle module must not be suggested before "Krig och försvar"
-    let rec = (await recommendedModule())!;
-    expect(rec.id).not.toBe('m.medeltida-borgar');
-    expect(rec.id).not.toBe('m.atomer-molekyler');
-    await complete('m.krig-forsvar');
-    rec = (await recommendedModule())!;
-    expect(rec.id).toBe('m.medeltida-borgar');
+    expect((await recommendedModule())!.id).toBe('m.hemmet-vardag');
   });
-  it('follows the recommended order for a beginner', async () => {
+  it('follows the recommended path for a beginner, alternating the systems', async () => {
     await setupTestEnv();
+    const path = new TrackPath(TrackConfig.parse(configJson), TrackOrderFile.parse(orderJson));
     const order: string[] = [];
-    const total = getContent().modules.length;
-    for (let i = 0; i < total; i++) {
-      const m = (await recommendedModule())!;
-      // a module is only recommended once all its prerequisites are done
-      for (const p of m.prerequisites) expect(order, `${m.id} före ${p}`).toContain(p);
-      // the order only depends on which modules are completed – write that directly instead of running
-      // every learn session (that took > 60 s on CI with ~400 modules)
-      order.push(m.id); await markCompleted(m.id);
-    }
-    expect(order.slice(0, 5)).toEqual(['m.hemmet-vardag', 'm.material-amnen', 'm.atomer-molekyler', 'm.krig-forsvar', 'm.medeltida-borgar']);
-    expect(new Set(order).size).toBe(total);
-    expect(await recommendedModule()).toBeUndefined();
+    // the order only depends on which modules are completed and in what order – write that directly
+    for (let i = 0; i < 60; i++) { const m = (await recommendedModule())!; order.push(m.id); await markCompleted(m.id, i + 1); }
+    expect(order).toEqual(path.sequence().slice(0, 60));
+    expect(order.slice(0, 2)).toEqual(['m.hemmet-vardag', 'm.ordklasser-och-satsdelar']);
   });
 });
 

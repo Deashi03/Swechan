@@ -67,16 +67,18 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 
 `catalogId` (planering) och `moduleId` (publicerad lektion) är olika identiteter. Användardata refererar alltid `moduleId`/`senseId`, aldrig `catalogId`.
 
-## Användardata (IndexedDB `swechan`, Dexie-version 3)
+## Användardata (IndexedDB `swechan`, Dexie-version 4)
 
 | Tabell | Nyckel | Innehåll |
 |---|---|---|
 | `meta` | `key` | `settings`, `streak` (StreakState), `placement`, `installDate`, `restorePoint`, `personalLearn`, `onboarded`, `pronunciations` (1.0: egna uttal, `{ skrivet ord i gemener: uttal }`), `acceptedAnswers` (1.1: svar godkända med "Jag hade rätt", `{ "<övningstyp>|<senseId>|<rätt form>": [svar] }`) |
 | `cards` | `id` = `senseId` | Från version 3 (1.3) **ett repetitionskort per betydelse**: `track` (`active` skrivs och böjs, `passive` förstås), `due`, `createdDate`, algoritmtillstånd `sched`, bevis per färdighet `skills` (`text`, `listen`, `write`, `inflect`, var och en `{ ok?, miss? }` = tid för senaste rätt/fel), de fem senaste betygen `recent`, antal riktiga repetitioner `reviews`, senaste övningstyp `lastType` och färdighet `lastSkill`. Index: `id, senseId, due, createdDate`. Före version 3: ett kort per betydelse och dimension (`senseId|dimension`) |
 | `reviewEvents` | auto-id | Varje svar: senseId, dimension, övningstyp, fas (`learn/review/extra`), korrekt, antal försök, betyg, tid, studiedatum, nästa förfallotid, ev. sammanblandad betydelse; från 1.0 även `ms` (svarstid i flervalsfrågor), `hinted` (ledtråd använd) och `retry` (omprov som inte ändrade schemat); från 1.1 även `implied` (betydelsekortet klarades genom en rätt stavning, räknas inte i statistiken; skrivs inte längre från 1.3); från 1.3 även mätpunkterna `skill` (färdigheten som testades), `predicted` (FSRS förutsagda sannolikhet att minnas), `stabilityBefore`, `difficultyBefore`, `elapsedDays` och `probe` (ordet fanns redan och prövades först i en ny modul) |
-| `moduleProgress` | `moduleId` | Status, stegstatus, steg-1-plan + position + resultat, läsningens svar. Planens övningar kan ha `retry` (kommer igen efter fel eller "Öva igen") och `partners` (övriga ord i dra-till-betydelse, 1.0) |
-| `dailySessions` | `date` | Dagens frysta repetitionsplan, index, klar-tider, avklarade moduler, extrarepetitioner; från version 2 även omprovskön `retryPlan` och `retryIndex` |
+| `moduleProgress` | `moduleId` | Status, stegstatus, steg-1-plan + position + resultat, läsningens svar. Planens övningar kan ha `retry` (kommer igen efter fel eller "Öva igen") och `partners` (övriga ord i dra-till-betydelse, 1.0). Från 1.6 valfritt `learnParts` = `{ parts: senseId[][], index, doneDates: studiedatum[] }` för en modul med fler än tio nya ord, som lärs in en del om dagen; saknas = en del. Samtalssteget sparas fortfarande men räknas inte för att modulen ska vara klar |
+| `dailySessions` | `date` | Dagens frysta repetitionsplan, index, klar-tider, avklarade moduler, extrarepetitioner; från version 2 även omprovskön `retryPlan` och `retryIndex`; från 1.6 valfritt `learnPartsDone` (moduler där en dagsdel av steg 1 blev klar, räknar dagen som en modul) |
 | `savedWords` | `senseId` | Sparade ord, kö för inlärning utanför modul, `learnedAt` |
+| `textReviews` | `date` (index `moduleId`) | Från version 4 (1.6): dagens textrepetition – `moduleId`, de tre frågorna `questionIds`, position `index`, svaren `answers`, de svåra orden i texten när den valdes `hardEntryIds`, `chosenAt`, `completedAt`. Ändrar aldrig repetitionsschemat |
+| `readTexts` | `moduleId` | Från version 4 (1.6): uppslagsorden (`entryIds`) i en modultext, sparade när texten läses, och `contentVersion`. Används för textrepetitionens vikter |
 
 Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen spårning).
 
@@ -104,6 +106,7 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
 - Version 3 (1.3): korten slås ihop till ett per betydelse (`storage/migrateV3.ts`, samma rena funktion i databasuppgraderingen och i `migrateBackup()`). Schemat tas från stavningskortet om det finns, annars betydelsekortet; förfallotiden är den tidigaste av de gamla korten; `track` är `active` om ordet hade ett stavnings- eller böjningskort; `skills`, `recent`, `reviews` och `lastType` byggs ur svarshistoriken (inlärningssvar och omprov räknas inte). Dagens plan och omprovskö får de nya id:na utan dubbletter, och positionen följer med. Indexet `dimension` tas bort. Säkerhetskopior från version 2 uppgraderas på samma sätt.
 - `localStorage` `swechan.offlineModules.<version>` (enhetsdata, ingen progression): vilka lektioner som har laddats på enheten. Från 1.2 skrivs den högst en gång per sekund.
 - Egna uttal (`pronunciations`) och godkända svar (`acceptedAnswers`, 1.1) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen. 1.1 kräver ingen ny databasversion: nyckeln och fältet är valfria.
+- Version 4 (1.6): nya tabeller `textReviews` och `readTexts`; inget befintligt ändras. Säkerhetskopior från version 3 får tomma tabeller i `migrateBackup()`. Förvalet för repetitionens tak är 250 (högst 250); ett sparat värde står kvar.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.
 - Import: hela filen valideras med Zod först; nuvarande data sparas som `restorePoint`; ersättning sker i en enda transaktion (allt eller inget).

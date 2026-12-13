@@ -9,7 +9,7 @@ import { getContent } from './content/repository';
 import { completeReviewItem, ensureDailySession, reviewLoad } from './daily/dailySession';
 import type { ExerciseResult } from './learning/exercises/types';
 import { advanceLearnSession, buildLearnPlan, markWordKnown, newLearnSession, wordsFromLearn } from './learning/learnPlan';
-import { completeStep, saveLearnState, startOrResumeLearn } from './modules/moduleService';
+import { completeStep, startOrResumeLearn } from './modules/moduleService';
 import { engineConfig, isProblem, pickExercise, pickSkill, retryExercise, ruledDue } from './repetition/engine';
 import { addWordsToReview, applyProbe } from './repetition/reviewService';
 import { meanOf, simulate } from './repetition/sim/simulate';
@@ -17,8 +17,7 @@ import { exportBackup, importBackup, migrateBackup } from './storage/backup';
 import { getDb, SwechanDB } from './storage/db';
 import { mergeCards, migrateDailyV3 } from './storage/migrateV3';
 import type { LearnSessionState, Rating, ReviewCardRecord } from './storage/types';
-import { setupTestEnv } from './test/helpers';
-import { isLearnSessionDone } from './learning/learnPlan';
+import { finishLearnAllParts, setupTestEnv } from './test/helpers';
 import { toStudyDate } from './lib/date';
 
 const repo = getContent();
@@ -104,9 +103,7 @@ describe('1.3 första betyget och S1', () => {
   it('S1: orden kommer in i repetitionen när steg 1 är klart, och dagen räknas efter steg 1 + 2 utan samtal', async () => {
     await setupTestEnv();
     const mod = repo.modules[0]!;
-    let s = await startOrResumeLearn(mod.id);
-    while (!isLearnSessionDone(s)) s = advanceLearnSession(s, s.plan[s.index]!.kind === 'intro' ? 'seen' : 'first');
-    await saveLearnState(mod.id, s);
+    await finishLearnAllParts(mod.id); // 1.6: a long module is learned in day parts
     await completeStep(mod.id, 'learn');
     expect(await getDb().cards.count()).toBe(new Set(mod.words.map((w) => w.senseId)).size);
     const p = await completeStep(mod.id, 'read');
@@ -195,7 +192,7 @@ describe('1.3 datamigrering till version 3', () => {
     await setupTestEnv();
     const backup = await exportBackup();
     const v2 = { ...backup, backupVersion: 2, data: { ...backup.data, cards: [old('meaning', 500, 9), old('spelling', 300, 2)], dailySessions: [] } };
-    expect((migrateBackup(JSON.parse(JSON.stringify(v2))) as { backupVersion: number }).backupVersion).toBe(3);
+    expect((migrateBackup(JSON.parse(JSON.stringify(v2))) as { backupVersion: number }).backupVersion).toBe(4);
     const r = await importBackup(JSON.stringify(v2));
     expect(r.ok).toBe(true);
     expect((await getDb().cards.toArray()).map((c) => c.id)).toEqual(['s.kök.1']);

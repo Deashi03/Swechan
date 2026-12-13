@@ -1,0 +1,123 @@
+/**
+ * 1.7 (etapp 4): the path on the home screen. Vardagssvenska runs on the left and Universitetsord on the right;
+ * since the systems take turns, the path zigzags between the sides. Completed modules lie below (green check),
+ * the recommended module is in the middle with Urara beside it, and the coming modules lie above. About twenty
+ * steps are drawn at a time. Tapping a coming module opens its sheet (ModuleSheet).
+ */
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { getContent } from '../../content/repository';
+import type { TrackPath } from '../../content/tracks';
+import type { PathStep } from '../../modules/pathWindow';
+import { navigate } from '../app/router';
+import { Avatar } from '../avatar/Avatar';
+import type { AvatarName } from '../avatar/moments';
+import { Art } from '../art/LazyArt';
+import { Icon } from '../components/Icon';
+import { ModuleSheet } from './ModuleSheet';
+
+const ROW = 112;
+/** Extra room around the recommended module: its label lies below it. */
+const CUR_ABOVE = 16;
+const CUR_BELOW = 64;
+const PAD_TOP = 92;
+const PAD_BOTTOM = 56;
+const SIDE_X = { vardag: 28, universitet: 72 } as const;
+
+export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
+
+export function PathView({ path, steps, newWordsOf, urara }: { path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string } }) {
+  const repo = getContent();
+  const scroller = useRef<HTMLDivElement>(null);
+  const [sheet, setSheet] = useState<PathStep | null>(null);
+  const n = steps.length;
+  // Bottom to top: the oldest completed module is lowest. The gap is larger next to the recommended module.
+  const { pts, height } = useMemo(() => {
+    const ys: number[] = [];
+    let y = PAD_TOP;
+    for (let i = n - 1; i >= 0; i--) {
+      ys[i] = y;
+      const below = steps[i - 1];
+      if (below) y += ROW + (steps[i]!.state === 'current' ? CUR_BELOW : below.state === 'current' ? CUR_ABOVE : 0);
+    }
+    return { pts: steps.map((s, i) => ({ x: s.systemId ? SIDE_X[s.systemId] : 50, y: ys[i]! })), height: y + PAD_BOTTOM };
+  }, [steps, n]);
+  const current = steps.findIndex((s) => s.state === 'current');
+
+  // The recommended module starts in the middle of the panel (no animation: instant scroll).
+  const currentId = current >= 0 ? steps[current]!.moduleId : undefined;
+  useLayoutEffect(() => {
+    const el = scroller.current;
+    if (!el || current < 0) return;
+    el.scrollTop = Math.max(0, pts[current]!.y - el.clientHeight / 2 - 20);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentId]);
+
+  const curve = (from: number, to: number) => {
+    let d = '';
+    for (let i = from; i <= to; i++) {
+      const p = pts[i]!;
+      if (i === from) { d += `M ${p.x} ${p.y}`; continue; }
+      const q = pts[i - 1]!;
+      const my = (p.y + q.y) / 2;
+      d += ` C ${q.x} ${my} ${p.x} ${my} ${p.x} ${p.y}`;
+    }
+    return d;
+  };
+  const whole = n > 1 ? curve(0, n - 1) : '';
+  const walked = current > 0 ? curve(0, current) : '';
+  const ahead = current >= 0 && current < n - 1 ? curve(current, n - 1) : '';
+
+  return (
+    <section className="path-panel" aria-label="Stigen">
+      <div className="path-scroll" ref={scroller}>
+        <div className="path-sides" aria-hidden>
+          <span className="path-side vardag">{path.systems.find((s) => s.id === 'vardag')?.titleSv ?? 'Vardagssvenska'}</span>
+          <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>
+        </div>
+        <div className="path-canvas" style={{ height }}>
+          <svg className="path-road" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" width="100%" height={height} aria-hidden>
+            {whole && <path d={whole} className="road" vectorEffect="non-scaling-stroke" />}
+            {walked && <path d={walked} className="walked" vectorEffect="non-scaling-stroke" />}
+            {ahead && <path d={ahead} className="ahead" vectorEffect="non-scaling-stroke" />}
+          </svg>
+          <ol className="path-steps">
+            {steps.map((s, i) => {
+              const m = repo.getModule(s.moduleId);
+              if (!m) return null;
+              const place = path.placeOf(s.moduleId);
+              const p = pts[i]!;
+              const isCur = s.state === 'current';
+              const labelLeft = p.x > 50;
+              const meta = s.state === 'done' ? 'Klar' : isCur ? `${newWordsOf(s.moduleId)} nya ord` : inDaysSv(s.inDays ?? 1);
+              const stateSv = s.state === 'done' ? 'klar' : isCur ? 'rekommenderad i dag' : (s.inDays ?? 1) <= 1 ? 'i morgon' : `om ${s.inDays} dagar`;
+              return (
+                <li key={s.moduleId} className={`path-step ${s.state} ${s.systemId ?? 'other'}`} style={{ top: p.y, left: `${p.x}%` }}>
+                  {isCur && (
+                    <span className={`path-urara ${labelLeft ? 'left' : 'right'}`} aria-hidden>
+                      <Avatar name={urara?.name ?? 'urara'} size={58} play={urara?.play ?? false} always label={urara?.label ?? 'Urara'} />
+                    </span>
+                  )}
+                  <button
+                    className="path-node"
+                    aria-label={`${m.titleSv}, ${place?.systemTitle ?? 'modul'}, ${stateSv}`}
+                    aria-current={isCur ? 'step' : undefined}
+                    onClick={() => (s.state === 'upcoming' ? setSheet(s) : navigate({ name: 'module', id: s.moduleId }))}
+                  >
+                    <Art id={m.id} size={isCur ? 54 : 40} />
+                    {s.state === 'done' && <span className="path-check" aria-hidden><Icon name="check" size={14} /></span>}
+                  </button>
+                  <span className={`path-label ${isCur ? 'below' : labelLeft ? 'left' : 'right'}`} aria-hidden>
+                    {isCur && <span className="path-rec">Rekommenderad i dag</span>}
+                    <strong>{m.titleSv}</strong>
+                    <span><span className="path-dot" />{place?.trackTitle ?? ''}{place?.trackTitle ? ' · ' : ''}{meta}</span>
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </div>
+      {sheet && <ModuleSheet step={sheet} path={path} newWords={newWordsOf(sheet.moduleId)} onClose={() => setSheet(null)} />}
+    </section>
+  );
+}
