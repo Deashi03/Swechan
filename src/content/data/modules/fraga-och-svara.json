@@ -1,20 +1,20 @@
 {
- "standard": 2,
  "id": "m.fraga-och-svara",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Fråga och svara",
  "titleJa": "{質問|しつもん}と{答|こた}え",
- "descriptionSv": "Lär dig ställa frågor och svara på dem, också när du inte vet svaret eller inte vill svara rakt.",
- "descriptionJa": "{質問|しつもん}をしたり{答|こた}えたりする{方法|ほうほう}を{学|まな}びます。{答|こた}えがわからないときや、はっきり{答|こた}えたくないときの{言|い}い{方|かた}も{学|まな}びます。",
+ "descriptionSv": "Lär dig ställa frågor och följdfrågor, och svara på olika sätt när du inte vet, inte är säker eller när svaret kan bli olika.",
+ "descriptionJa": "{質問|しつもん}や{追加|ついか}の{質問|しつもん}をし、わからないとき、{自信|じしん}がないとき、{場合|ばあい}によって{答|こた}えが{変|か}わるときに、いろいろな{言|い}い{方|かた}で{答|こた}えられるようになります。",
  "categoryId": "R02-A05-T01",
  "tags": [
   "samtal",
-  "kommunikation",
   "frågor"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.svara-pa-sms-och-rostmeddelanden"
+ ],
  "related": [],
  "recommendedOrder": 1100.156,
  "words": [
@@ -60,93 +60,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Frågor på kursen",
+  "titleSv": "Frågor till morfar",
   "paragraphs": [
-   "På svenskakursen ska Aikos grupp öva på att ställa frågor. Läraren Eva skriver frågeorden på tavlan: vem, vad, var, när, varför och hur. Alla ska besvara en fråga från en kamrat och sedan ställa en följdfråga.",
-   "Aiko frågar Jonas: – Vad gjorde du i helgen? Men Jonas svarar med en motfråga: – Vad gjorde du själv? Eva skrattar. – Det är inget svar, Jonas!",
-   "Sedan tränar gruppen på ordet jo. – Har du inte ätit frukost? frågar Eva. Aiko vill svara som på japanska, men hon säger: – Jo, jag har ätit. Eva frågar också om Aiko tycker om sill. – Nja, inte så mycket, säger Aiko.",
-   "Jonas får en svår fråga: – Varför lär du dig svenska? – Hur så? säger han först. Sedan säger han: – Bra fråga! Han måste tänka efter. – Det beror på dagen, säger han till slut. Eva vill ha ett rakt svar, men Jonas fortsätter att slingra sig.",
-   "Till sist frågar Eva hur många ord det finns i svenskan. – Ingen aning! säger alla. Aiko berättar om sin systerdotter, som är fem år och väldigt frågvis. – Hon vill fråga ut mig om allt, och ibland blir jag helt svarslös, säger Aiko."
+   "Ida går i nian. I skolan ska hon ställa frågor till en äldre person om hur livet var förr. Hon väljer sin morfar Lars. Hon skriver ner några frågeord för att komma ihåg: vem, vad, var, när, hur och varför.",
+   "– Var bodde du när du var barn? frågar Ida. – På en gård utanför Umeå, svarar Lars. Ida ställer en följdfråga: – Hur var det att bo där? – Kallt på vintern, säger Lars och skrattar. Men vi hade det bra.",
+   "– Hade ni inte tv? frågar Ida. – Jo, men den var liten och svartvit, säger Lars. – Var skolan svår? – Nja, inte så svår, men lärarna var stränga. Ida frågar hur många elever det fanns i hans klass. – Ingen aning! säger morfar. Kanske tjugo.",
+   "Sedan frågar Ida om livet var bättre förr. – Hur så? säger Lars. Vad tror du själv? – Morfar, det är jag som ska fråga! säger Ida. Du får inte svara med en motfråga. Lars tänker efter. – Det beror på vad man menar med bättre, säger han till slut.",
+   "Veckan efter ska alla i klassen berätta vad de har fått veta. Ida är lite nervös, men hon tar ordet först. Hon berättar om gården, kylan och de stränga lärarna. Alla lyssnar, och läraren säger att hon har ställt bra frågor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad skriver Eva på tavlan?",
+    "promptSv": "Var bodde Lars när han var barn?",
     "options": [
-     "Allas namn",
-     "Frågeorden",
-     "Svaren på frågorna",
-     "En lista med böcker"
+     "I centrala Stockholm",
+     "I en lägenhet i Umeå",
+     "Hos sin morfar",
+     "På en gård utanför Umeå"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Läraren Eva skriver frågeorden på tavlan: vem, vad, var, när, varför och hur.",
-    "explanationJa": "{疑問詞|ぎもんし}です。"
+    "correctIndex": 3,
+    "explanationSv": "– På en gård utanför Umeå, svarar Lars.",
+    "explanationJa": "ラーシュは{子|こ}どものころ、ウメオ{郊外|こうがい}の{農場|のうじょう}に{住|す}んでいました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gör Jonas när han svarar ”Vad gjorde du själv?”",
+    "promptSv": "Varför säger Lars ”jo” och inte ”ja”?",
     "options": [
-     "Han ger ett rakt svar",
-     "Han svarar med en ny fråga",
-     "Han säger ingen aning",
-     "Han besvarar frågan"
+     "Han är inte säker",
+     "Han vill inte svara",
+     "Han tycker inte om tv",
+     "Frågan har ordet inte i sig"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Jonas svarar med en motfråga, alltså en ny fråga i stället för ett svar.",
-    "explanationJa": "{質問|しつもん}に{答|こた}えず、{質問|しつもん}で{返|かえ}しています。"
+    "correctIndex": 3,
+    "explanationSv": "– Hade ni inte tv? frågar Ida. – Jo, men den var liten och svartvit, säger Lars.",
+    "explanationJa": "「inte」の{入|はい}った{質問|しつもん}に「ある」と{答|こた}えるので、「jo」を{使|つか}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Varför säger Aiko jo och inte ja?",
-    "options": [
-     "Hon vill inte svara",
-     "Hon förstår inte frågan",
-     "Frågan har ordet inte",
-     "Jo är artigare än ja"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Man säger jo när man svarar ja på en fråga med inte: Har du inte ätit frukost?",
-    "explanationJa": "「inte」のある{質問|しつもん}に{肯定|こうてい}で{答|こた}えるからです。"
+    "focus": "detail",
+    "statementSv": "Lars vet exakt hur många elever det fanns i hans klass.",
+    "correct": false,
+    "explanationSv": "– Ingen aning! säger morfar. Kanske tjugo.",
+    "explanationJa": "「ingen aning」と{言|い}っているので、{正確|せいかく}には{覚|おぼ}えていません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför säger Jonas ”Bra fråga!”?",
+    "focus": "usage",
+    "promptSv": "Vad gör Lars när Ida frågar om livet var bättre förr?",
     "options": [
-     "Han behöver tid att tänka efter",
-     "Han tycker att frågan är dum",
-     "Han har redan svarat",
-     "Han vill sluta prata"
+     "Han svarar ja direkt",
+     "Han svarar med en motfråga",
+     "Han ställer en följdfråga till läraren",
+     "Han säger att han inte vill prata"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han måste tänka efter. ”Bra fråga” ger honom tid att tänka.",
-    "explanationJa": "{考|かんが}える{時間|じかん}がほしいからです。"
+    "correctIndex": 1,
+    "explanationSv": "– Hur så? säger Lars. Vad tror du själv?",
+    "explanationJa": "ラーシュは{答|こた}える{代|か}わりに「どうして？{君|きみ}はどう{思|おも}う？」と{質問|しつもん}で{返|かえ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aikos systerdotter ställer få frågor.",
-    "correct": false,
-    "explanationSv": "Hon är väldigt frågvis och vill fråga ut Aiko om allt.",
-    "explanationJa": "{質問|しつもん}ばかりする{子|こ}なので、{逆|ぎゃく}です。"
+    "statementSv": "Ida väntar inte på att någon annan i klassen ska börja.",
+    "correct": true,
+    "explanationSv": "Ida är lite nervös, men hon tar ordet först.",
+    "explanationJa": "イーダは{緊張|きんちょう}していますが、{自分|じぶん}から{最初|さいしょ}に{話|はな}し{始|はじ}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni övar på att ställa frågor och svara på dem.",
+  "scenarioSv": "Du ska intervjua en vän eller en äldre släkting om hens liv.",
   "discussionPoints": [
-   "Vilka frågor brukar man ställa när man lär känna någon?",
-   "När är det svårt att ge ett rakt svar?",
-   "Hur svarar man på en fråga med inte på japanska?",
-   "Var du ett frågvist barn?"
+   "Vilka frågor vill du ställa? Vilka frågeord använder du?",
+   "Ge ett exempel på en bra följdfråga.",
+   "När svarar du nja eller det beror på?",
+   "Är det svårt för dig att ta ordet i en grupp? Varför?"
   ]
- }
+ },
+ "standard": 2
 }
