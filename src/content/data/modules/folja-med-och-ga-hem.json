@@ -1,18 +1,21 @@
 {
  "id": "m.folja-med-och-ga-hem",
  "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-13",
  "titleSv": "Följa med och gå hem",
- "titleJa": "いっしょに{行|い}くことと{帰|かえ}ること",
- "descriptionSv": "Lär dig säga att du följer med någon, går hem eller stannar kvar, och prata om att besöka andra och bjuda hem dem.",
- "descriptionJa": "{誰|だれ}かといっしょに{行|い}く、{家|いえ}に{帰|かえ}る、{残|のこ}ると{言|い}い、ほかの{人|ひと}を{訪|たず}ねたり{家|いえ}に{招|まね}いたりすることについて{話|はな}せるようになります。",
+ "titleJa": "{一緒|いっしょ}に{行|い}く・{家|いえ}に{帰|かえ}る",
+ "descriptionSv": "Lär dig fråga om någon vill följa med, säga att du går hem och berätta hur och när folk lämnar en fest.",
+ "descriptionJa": "{誰|だれ}かを{誘|さそ}ったり、{帰|かえ}ると{伝|つた}えたり、パーティーから{人|ひと}がいつどのように{帰|かえ}ったかを{説明|せつめい}したりできるようになります。",
  "categoryId": "R01-A04-T04",
  "tags": [
   "vardag",
-  "verb"
+  "rörelse",
+  "fest"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.vilja-langta-och-vara-tvungen"
+ ],
  "related": [],
  "recommendedOrder": 400.125,
  "words": [
@@ -58,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En lördag",
+  "titleSv": "En kväll som inte blev som vi trodde",
   "paragraphs": [
-   "På lördag ska familjen hälsa på farmor. ”Vill du följa med?” frågar Aiko Mia. ”Nej, jag ska hänga med Karin till stan”, säger Mia.",
-   "De ger sig av klockan tio. På vägen vill Erik gå förbi affären och köpa blommor.",
-   "Hos farmor brukar grannen titta in på en kopp kaffe. Leo smiter ut i trädgården när de vuxna pratar.",
-   "Efter lunch vill Leo gå hem, men Aiko vill stanna kvar en stund. Erik och Leo tar en promenad, men det börjar regna, så de vänder hem till farmor igen.",
-   "På kvällen vill farmor bjuda hem dem på middag nästa helg också. ”Kan Mia komma med då?” frågar hon.",
-   "När det är dags att dra iväg vill farmor följa hem dem till bilen. ”Det är bara tio meter”, skrattar Erik, men farmor går iväg med dem ändå."
+   "I fredags hade Lisa fest hemma. Kenji ringde sin vän Jonas. – Vill du följa med till Lisa i kväll? – Ja, jag kommer med, sa Jonas. Men jag kan inte stanna så länge.",
+   "Festen var trevlig. Vid tio sa Anna: – Vi drar iväg till en bar i stan. Häng med! Kenji ville gärna, men Jonas var trött. – Jag går hem nu, sa han. Han tog sin jacka och gick iväg.",
+   "Kenji, Anna och Per gav sig av mot stan. Men efter en stund började det regna mycket. Ingen av dem hade paraply, så de vände hem igen.",
+   "Anna bodde på andra sidan parken, och det var mörkt. Kenji följde hem henne. – Var är Per? frågade hon plötsligt. Ingen hade sett honom gå. – Han smet nog när vi stod under trädet, sa Kenji och skrattade.",
+   "På lördagen skickade Per ett meddelande: ”Förlåt att jag bara försvann! Jag var blöt och ville sova.”"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart ska familjen på lördag?",
+    "promptSv": "Varför stannade Jonas inte länge på festen?",
     "options": [
-     "Till stan",
-     "Till Karin",
-     "Till affären",
-     "Till farmor"
+     "Han var sjuk.",
+     "Han tyckte inte om Lisa.",
+     "Han var trött.",
+     "Han skulle till en bar."
     ],
-    "correctIndex": 3,
-    "explanationSv": "På lördag ska familjen hälsa på farmor.",
-    "explanationJa": "おばあちゃんの{家|いえ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Kenji ville gärna, men Jonas var trött.",
+    "explanationJa": "ジョナスは{疲|つか}れていたので、{早|はや}く{帰|かえ}りました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför vill Mia inte följa med?",
-    "options": [
-     "Hon är sjuk.",
-     "Hon ska till stan med Karin.",
-     "Hon ska träna.",
-     "Hon ska jobba."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "”Nej, jag ska hänga med Karin till stan.”",
-    "explanationJa": "カリンと{町|まち}に{行|い}くからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
     "focus": "detail",
-    "statementSv": "Leo är med när de vuxna pratar.",
+    "statementSv": "Kenji, Anna och Per kom fram till baren i stan.",
     "correct": false,
-    "explanationSv": "Leo smiter ut i trädgården när de vuxna pratar.",
-    "explanationJa": "こっそり{庭|にわ}に{出|で}ます。"
+    "explanationSv": "Ingen av dem hade paraply, så de vände hem igen.",
+    "explanationJa": "{雨|あめ}が{降|ふ}ってきて{傘|かさ}がなかったので、{途中|とちゅう}で{引|ひ}き{返|かえ}しました。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför vänder Erik och Leo hem?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Anna säger ”Häng med!”. Vad vill hon?",
     "options": [
-     "Leo är trött.",
-     "Farmor ringer.",
-     "De blir hungriga.",
-     "Det börjar regna."
+     "Att de andra ska gå hem.",
+     "Att de andra ska vänta på henne.",
+     "Att de andra ska följa med henne.",
+     "Att de andra ska ta av sig jackan."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det börjar regna, så de vänder hem till farmor igen.",
-    "explanationJa": "{雨|あめ}が{降|ふ}り{始|はじ}めたからです。"
+    "correctIndex": 2,
+    "explanationSv": "Vi drar iväg till en bar i stan. Häng med!",
+    "explanationJa": "「Häng med!」は「いっしょに{来|き}て！」というくだけた{言|い}い{方|かた}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Per sa hej då till de andra innan han gick.",
+    "correct": false,
+    "explanationSv": "Ingen hade sett honom gå.",
+    "explanationJa": "ペールが{帰|かえ}るところは{誰|だれ}も{見|み}ていません。こっそり{抜|ぬ}け{出|だ}したのです。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Farmor vill träffa familjen snart igen.",
-    "correct": true,
-    "explanationSv": "Farmor vill bjuda hem dem på middag nästa helg också.",
-    "explanationJa": "{来週|らいしゅう}も{招|まね}きたいです。"
+    "promptSv": "Varför följde Kenji hem Anna?",
+    "options": [
+     "Det var mörkt, och hon skulle gå genom parken.",
+     "Han bodde hos henne.",
+     "Hon hade glömt sin nyckel.",
+     "Han ville låna ett paraply."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Anna bodde på andra sidan parken, och det var mörkt.",
+    "explanationJa": "アンナは{公園|こうえん}の{向|む}こうに{住|す}んでいて、{外|そと}は{暗|くら}かったので、ケンジが{家|いえ}まで{送|おく}りました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att följa med, hälsa på och gå hem: vem ni hälsar på och hur ni brukar säga när ni går.",
+  "scenarioSv": "Ni pratar om fester och kvällar ute: när ni går hem, hur ni tar er hem och vad ni säger när ni går.",
   "discussionPoints": [
-   "Vem hälsar du på oftast?",
-   "Bjuder du ofta hem vänner?",
-   "Hur säger man att man vill gå hem på ett artigt sätt?",
-   "Följer man hem gäster till dörren i Japan?"
+   "Brukar du gå hem tidigt eller sent från en fest?",
+   "Har du någon gång smitit från en fest? Varför?",
+   "Följer du hem en vän när det är mörkt ute?",
+   "Vad säger man i Japan när man går från en fest före de andra?"
   ]
  },
  "standard": 2
