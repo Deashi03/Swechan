@@ -70,11 +70,16 @@ const walker = (x: number, top: string, dir: 1 | -1 = 1, mood: 'smile' | 'flat' 
     g(`rotate(${run ? dir * 8 : 0} ${x} 46)`, face(x + dir * 1, 38, 8.5, mood)));
 };
 const tick = (x: number, y: number, k = 1, col: string = C.green) => line(`M${f1(x - 5 * k)} ${y} L${f1(x - 1.5 * k)} ${f1(y + 4 * k)} L${f1(x + 6 * k)} ${f1(y - 5 * k)}`, col, 2.4 * k);
+/** A hand with the thumb up (or down). */
+const thumb = (x: number, y: number, k = 1, down = false, sleeve: string = C.navy) => g(`translate(${x} ${y}) scale(${k}) rotate(${down ? 180 : 0})`, rect(-9, -2, 6, 13, sleeve, 1, C.ink, 1.2), path('M-3 -2 L1 -2 L3 -11 C3.5 -14 8 -14 8 -10 L7 -3 L12 -3 C15 -3 15 1 13 2 C15 3 14 6 12 6 C13 7 12 10 10 10 L-3 10 Z', C.skin, C.ink, 1.3));
+const heartAt = (x: number, y: number, k = 1, fill: string = C.red) => g(`translate(${x} ${y}) scale(${k})`, path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', fill, C.ink, 1.4));
 /** A banknote (x, y = top left). */
 const note = (x: number, y: number, rot = 0, col = '#9fd3a8') => g(`translate(${x} ${y}) rotate(${rot})`, rect(0, 0, 34, 18, col, 2, C.ink, 1.4), circle(17, 9, 5, 'none', '#4f9d69', 1.4), rect(3, 3, 28, 12, 'none', 1, '#4f9d69', 0.8));
 const coin = (x: number, y: number, r = 5) => all(circle(x, y, r, C.gold, C.ink, 1.2), circle(x, y, r * 0.55, 'none', '#b88a20', 1));
 const tableTop = (y = 84) => all(rect(8, y, 104, 6, C.tan, 2, C.ink, 1.8), line(`M16 ${y + 6} L16 112 M104 ${y + 6} L104 112`, C.brown, 3));
 /** A plate of food: meatballs, potatoes and greens. */
+/** A plate of chips (French fries). */
+const plateFries = (x: number, y: number) => all(ellipse(x, y - 2, 18, 5, C.white, C.ink, 1.4), ...[-10, -6, -2, 2, 6, 10].map((dx, i) => g(`rotate(${(i % 3 - 1) * 14} ${x + dx} ${y - 6})`, rect(x + dx - 1.5, y - 14, 3, 12, C.yellow, 1, C.ink, 0.8))));
 const meal = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, ellipse(0, 0, 22, 7, C.white, C.ink, 1.6), ellipse(0, -1, 15, 4, '#eef0f2', null),
   ...[-9, -3, 3].map((dx, i) => circle(dx, -4 - (i % 2) * 2, 3.6, '#8a5a34', C.ink, 1)), ellipse(10, -4, 4.5, 3.4, '#f2d27a', C.ink, 1), ellipse(14, -3, 3.5, 2.6, '#f2d27a', C.ink, 1), path('M-14 -3 q3 -5 6 0', '#6fae5a', C.ink, 0.9));
 const fork = (x: number, y: number, rot = 0) => g(`translate(${x} ${y}) rotate(${rot})`, rect(-1, 0, 2, 16, C.silver, 1, C.ink, 0.8), path('M-3 0 L-3 -6 M-1 0 L-1 -6 M1 0 L1 -6 M3 0 L3 -6', 'none', C.ink, 0.9), rect(-3.4, -1, 6.8, 2.4, C.silver, 1, C.ink, 0.8));
@@ -262,5 +267,41 @@ export const KOMPISB: Record<string, Svg> = {
     waGrow('kmb-posta-h', g('translate(100 24) scale(0.6)', path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.4)),
       g('translate(20 40) scale(0.5)', path('M0 8 C-12 0 -10 -10 -4 -10 C-1 -10 0 -8 0 -6 C0 -8 1 -10 4 -10 C10 -10 12 0 0 8 Z', C.red, C.ink, 1.4))),
     arrow(108, 100, 108, 70, HL, 3)),
+  // ── Peppa, dissa och garva ──
+  /** Two friends laughing out loud at a joke; laughter marks bounce around them. */
+  'kmb.garva.2': all(ground, stander(36, C.green, 'laugh', 0.92, { armR: [6, 16] }), stander(84, C.orange, 'laugh', 0.92, { long: true, armL: [-6, 16] }),
+    waBob('kmb-garva', 4, line('M18 18 l-5 -4 M22 10 l-2 -6 M100 10 l2 -6 M104 18 l5 -4 M56 12 l0 -6 M64 12 l0 -6', HL, 2))),
+  /** A thumb taps the heart under a photo on a phone; the heart pops up red. */
+  'kmb.lajka': all(g('translate(56 60)', rect(-28, -48, 56, 96, C.dark, 7, C.ink, 2), rect(-24, -42, 48, 82, C.white, 2, null),
+      rect(-20, -36, 40, 40, '#bfe3f5', 2, C.ink, 1), circle(8, -26, 5, C.yellow, C.ink, 1), path('M-20 2 L-8 -12 L2 -2 L10 -8 L20 2 L20 4 L-20 4 Z', C.green, C.ink, 1),
+      heartAt(-12, 20, 0.8, C.white), line('M2 18 L18 18 M2 24 L12 24', C.grey2, 2)),
+    waGrow('kmb-lajka', heartAt(44, 80, 0.8), heartAt(96, 30, 1.2), heartAt(104, 54, 0.8)),
+    moving('kmb-lajka-t', '0%,100%{transform:translate(0,0)}40%{transform:translate(4px,-6px)}', { dur: 1.6 }, thumb(54, 96, 1.1, false, C.sky))),
+  /** One person sneers with a thumb down at another, who looks sad; the bubble comes again and again. */
+  'kmb.dissa': all(ground, stander(30, C.dark, 'flat', 0.95, { armR: [14, -4] }), thumb(52, 52, 0.9, true, C.dark),
+    stander(90, C.sky, 'sad', 0.86),
+    waIn('kmb-dissa', -14, 0, bubble(56, 18, 30, thumb(56, 18, 0.6, true, C.dark)), line('M74 30 L78 36 M70 34 L72 40', C.grey, 1.4))),
+  /** Furious: red face, fists, steam out of the head; shakes with anger. */
+  'kmb.lacka': all(ground, waShake('kmb-lacka', stander(60, C.green, 'flat', 1, { armL: [-12, 10], armR: [12, 10] }),
+      circle(60, 24, 9, '#f08a7a', C.ink, 1.5), path('M51 22 C51 10 69 10 69 22 C65 18 55 18 51 22 Z', C.hair, C.ink, 1.2),
+      line('M54 23 L58 25 M66 23 L62 25', C.ink, 1.4), line('M56 30 L64 30', C.ink, 1.4)),
+    moving('kmb-lacka-s', '0%{transform:translate(0,6px);opacity:.2}60%,100%{transform:translate(0,0);opacity:1}', { dur: 1.4 },
+      path('M40 18 C34 14 38 6 44 10 C46 4 54 8 50 14 Z', C.grey2, C.ink, 1.1), path('M80 18 C74 14 78 6 84 10 C86 4 94 8 90 14 Z', C.grey2, C.ink, 1.1)),
+    line('M36 30 l-8 -2 M84 30 l8 -2', HL, 2.2)),
+  /** A hand sneaks in and snatches a chip from a friend's plate. */
+  'kmb.sno': all(tableTop(86), stander(32, C.orange, 'flat', 0.9, { long: true }), plateFries(48, 84),
+    stander(92, C.green, 'smile', 0.9),
+    moving('kmb-sno', '0%{transform:translate(0,0)}40%{transform:translate(-24px,8px)}70%,100%{transform:translate(0,0)}', { dur: 2.4 },
+      limb('M82 50 L72 64', C.green, 4.4), circle(72, 64, 3.4, C.skin, C.ink, 1.2), rect(64, 58, 3, 12, C.yellow, 1, C.ink, 0.8)),
+    T(22, 22, '!', 14, HL)),
+  /** Holding two tickets, eyes shining, the day marked in the calendar: looking forward to it. */
+  'kmb.peppad': all(ground, stander(40, C.orange, 'laugh', 1, { long: true, armR: [14, -18] }),
+    g('translate(66 34) rotate(-12)', rect(-12, -7, 24, 14, C.yellow, 2, C.ink, 1.3), line('M4 -7 L4 7', C.ink, 1, ), circle(-4, 0, 2.5, HL, null)),
+    g('translate(94 70)', rect(-16, -16, 32, 30, C.white, 2, C.ink, 1.4), rect(-16, -16, 32, 8, C.red, 2, C.ink, 1.4), ...[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => rect(-12 + c * 7, -4 + r * 6, 4, 3, C.grey2, 0.5, null)).join('')), circle(-5, 4, 5, 'none', HL, 1.8)),
+    sparkle(18, 22, 5), sparkle(76, 12, 5), sparkle(110, 42, 4)),
+  /** Ready to go: sporty clothes and headband, fist up, energy lines. */
+  'kmb.taggad': all(ground, stander(56, C.red, 'flat', 1, { bottom: C.dark, armL: [-8, 26], armR: [12, -20] }),
+    rect(47, 18, 18, 4, C.yellow, 1, C.ink, 1), line('M50 22 L54 21 M62 21 L66 22', C.ink, 1.4), path('M53 31 Q56 29 59 31', 'none', C.ink, 1.2),
+    moving('kmb-taggad', '0%,100%{opacity:1}50%{opacity:.3}', { dur: 1.2 }, line('M80 10 L90 4 M82 22 L94 22 M80 34 L90 40 M32 10 L22 4 M30 22 L18 22 M32 34 L22 40', HL, 2.4))),
 };
 void arrow; void ellipse; void moving; void waBob; void waGrow; void waIn; void waPulse; void waShake; void waSway; void greyed; void phone;
