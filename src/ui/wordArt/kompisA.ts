@@ -126,6 +126,13 @@ export const KOMPISA: Record<string, Svg> = {
   // ta det lugnt (lugna sig): a stressed, angry friend shakes; the calm friend slowly lowers both hands – calm down.
   'kma.ta-det-lugnt.2': all(ground, waShake('kma-lugnt1', fig(32, C.red, 'angry'), path('M12 18 l4 6 M20 12 l2 7 M44 12 l-2 7 M52 18 l-4 6', 'none', HL, 1.8)),
     fig(88, C.mint, 'calm'), moving('kma-lugnt2', '0%{transform:translate(0,-12px)}60%,100%{transform:translate(0,0)}', { dur: 2.4 }, reach(88, 1, -1, 62, 62), ellipse(60, 62, 6, 2.4, C.skin, C.ink, 1.2), path('M60 70 l0 8 l-3 -3 M60 78 l3 -3', 'none', C.green, 1.8))),
+
+  // ── k8 Bli sen och ställa in ─────────────────────────────────────
+  // hinna (ha tid): the minute hand runs towards the red mark, but the friend finishes the breakfast and gets the tick first.
+  'kma.hinna.1': all(ground, circle(86, 34, 22, C.white, C.ink, 1.8), path('M86 34 L86 12 A22 22 0 0 1 97 15 Z', '#f6b8b0', null), circle(86, 34, 22, 'none', C.ink, 1.8), line('M86 34 L86 22', C.ink, 2),
+    moving('kma-hinna1', '0%{transform:rotate(-140deg)}80%,100%{transform:rotate(0)}', { dur: 3, spin: true }, line('M86 34 L80 17', HL, 2.2), line('M86 34 L92 51', 'rgba(0,0,0,0)', 2.2)), circle(86, 34, 2, C.ink, null),
+    rect(14, 84, 56, 5, C.tan, 2, C.ink, 1.6), line('M20 89 L20 112 M64 89 L64 112', C.brown, 3), fig(40, C.sky, 'smile', { h: 0.8 }), rect(14, 84, 56, 5, C.tan, 2, C.ink, 1.6), ellipse(50, 82, 9, 3, C.white, C.ink, 1.2),
+    reach(40, 0.8, 1, 48, 62), cup(26, 78), waGrow('kma-hinna2', circle(86, 78, 10, C.green, C.ink, 1.4), path('M80 78 L84 82 L92 73', 'none', C.white, 2.6))),
 };
 
 /** Shared helpers kept for the later modules of the group (pruned when the group is done). */
