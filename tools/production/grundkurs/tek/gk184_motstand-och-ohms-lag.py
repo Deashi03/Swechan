@@ -29,7 +29,7 @@ fix('s.glödtråd.1', defSv='Den mycket tunna tråden inne i en gammal sorts lam
 reading = ('Att bromsa strömmen', [
  'Resistans mäts i ohm. Ju fler ohm något har, desto mindre ström går igenom vid samma spänning. Sambandet kallas Ohms lag: spänningen är lika med resistansen gånger strömmen. Om spänningen är 10 volt och resistansen är 1 000 ohm, blir strömmen alltså 0,01 ampere.',
  'I till exempel en radio använder man små motstånd för att begränsa strömmen, så att andra delar inte får för mycket. Värdet står sällan i siffror på ett motstånd, eftersom det är så litet. I stället har det färgade ringar. Det är en färgkod där varje färg står för en siffra.',
- 'En potentiometer är ett motstånd med ett reglage. När man vrider eller skjuter på reglaget ändras resistansen. Många reglage för ljud fungerar så. När man skruvar upp musiken blir resistansen mindre, och mer ström går till högtalaren.',
+ 'En potentiometer är ett motstånd med ett reglage. När man vrider eller skjuter på reglaget ändras resistansen. Många reglage för ljud fungerar så. När man skruvar upp musiken ändrar man alltså en resistans, och ljudet blir högre.',
  'När ström går genom ett motstånd blir det alltid lite varmt. Den här värmeutvecklingen är ibland en förlust, till exempel i en dator eller en sladd. Men i ett element eller en brödrost är värmen just det man vill ha.',
  'I en gammal sorts lampa finns en mycket tunn tråd av metall, en glödtråd. Den har hög resistans. När strömmen går igenom blir den över 2 000 grader varm och börjar glöda. Det mesta av energin blir ändå värme och inte ljus.'],
  [ch('q1', 'detail', 'Vad säger Ohms lag?', ['Spänningen är lika med resistansen gånger strömmen', 'Strömmen är lika med spänningen gånger resistansen', 'Resistansen är alltid 1 000 ohm', 'Effekten är lika med strömmen'],
@@ -37,7 +37,7 @@ reading = ('Att bromsa strömmen', [
   tf('q2', 'detail', 'På ett litet motstånd står värdet oftast i siffror.', False,
      'Värdet står sällan i siffror på ett motstånd, eftersom det är så litet.', '{抵抗器|ていこうき}は{小|ちい}さいので、{値|あたい}は{数字|すうじ}ではなく{色|いろ}の{帯|おび}で{示|しめ}されます。'),
   ch('q3', 'usage', 'Vilket ord passar? ”Musiken är för tyst. Kan du … den?”', ['skruva upp', 'begränsa', 'glöda', 'mäta'],
-     'När man skruvar upp musiken blir resistansen mindre, och mer ström går till högtalaren.', '{音|おと}を{大|おお}きくするときは「skruva upp」と{言|い}います。'),
+     'När man skruvar upp musiken ändrar man alltså en resistans, och ljudet blir högre.', '{音|おと}を{大|おお}きくするときは「skruva upp」と{言|い}います。'),
   tf('q4', 'inference', 'Om man gör resistansen större vid samma spänning blir strömmen mindre.', True,
      'Ju fler ohm något har, desto mindre ström går igenom vid samma spänning.', '{電圧|でんあつ}が{同|おな}じなら、{抵抗|ていこう}が{大|おお}きいほど{電流|でんりゅう}は{小|ちい}さくなります。'),
   ch('q5', 'inference', 'Varför vill man inte ha mycket värmeutveckling i en dator?', ['Värmen är en förlust där', 'Datorn blir snabbare av värme', 'Värmen ger mer ljus', 'Värmen gör strömmen större'],
