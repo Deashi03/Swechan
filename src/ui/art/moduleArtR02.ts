@@ -13,6 +13,17 @@ const heart = (x: number, y: number, s: number, r: Role, hue?: number): Part => 
 const bubble = (x: number, y: number, w: number, h: number, r: Role): Part => p(`M${x + 4} ${y} H${x + w - 4} Q${x + w} ${y} ${x + w} ${y + 4} V${y + h - 4} Q${x + w} ${y + h} ${x + w - 4} ${y + h} H${x + 14} L${x + 6} ${y + h + 7} V${y + h} H${x + 4} Q${x} ${y + h} ${x} ${y + h - 4} V${y + 4} Q${x} ${y} ${x + 4} ${y} Z`, r);
 const star = (x: number, y: number, r: number, role: Role, hue?: number): Part => { const pts = Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / 5; const rr = i % 2 ? r * 0.45 : r; return `${(x + Math.cos(a) * rr).toFixed(1)} ${(y + Math.sin(a) * rr).toFixed(1)}`; }); return p(`M${pts.join(' L')} Z`, role, hue); };
 
+// etapp 7 helpers: comic symbols (no letters), phone, mug
+const hash = (x: number, y: number, s: number): Part => p(`M${x + 3 * s} ${y} L${x + 1 * s} ${y + 10 * s} M${x + 7 * s} ${y} L${x + 5 * s} ${y + 10 * s} M${x} ${y + 3.5 * s} H${x + 8.5 * s} M${x - 0.5 * s} ${y + 6.5 * s} H${x + 8 * s}`, 'line');
+const at = (x: number, y: number, s: number): Part[] => [c(x, y, 1.8 * s, 'line'), p(`M${x + 1.8 * s} ${y - 1.5 * s} V${y + 1.5 * s} C${x + 1.8 * s} ${y + 3.5 * s} ${x + 5 * s} ${y + 3 * s} ${x + 5 * s} ${y} C${x + 5 * s} ${y - 3 * s} ${x + 3 * s} ${y - 5 * s} ${x} ${y - 5 * s} C${x - 3 * s} ${y - 5 * s} ${x - 5 * s} ${y - 2.5 * s} ${x - 5 * s} ${y} C${x - 5 * s} ${y + 3 * s} ${x - 3 * s} ${y + 5 * s} ${x} ${y + 5 * s} H${x + 2.5 * s}`, 'line')];
+const bang = (x: number, y: number, s: number): Part[] => [p(`M${x} ${y} V${y + 6.5 * s}`, 'line'), c(x, y + 9.5 * s, 1 * s, 'line')];
+const grawlix = (x: number, y: number, s: number): Part[] => [hash(x, y, s), ...at(x + 16 * s, y + 5 * s, s), ...bang(x + 26 * s, y, s)];
+const qmark = (x: number, y: number, s: number): Part[] => [p(`M${x - 4 * s} ${y} C${x - 4 * s} ${y - 5 * s} ${x + 4 * s} ${y - 5 * s} ${x + 4 * s} ${y} C${x + 4 * s} ${y + 3 * s} ${x} ${y + 3 * s} ${x} ${y + 6 * s}`, 'line'), c(x, y + 9.5 * s, 0.9 * s, 'line')];
+const check = (x: number, y: number, s: number): Part => p(`M${x - 5 * s} ${y} L${x - 1.5 * s} ${y + 4 * s} L${x + 5 * s} ${y - 4 * s}`, 'line');
+const cross = (x: number, y: number, s: number): Part => p(`M${x - 4 * s} ${y - 4 * s} L${x + 4 * s} ${y + 4 * s} M${x + 4 * s} ${y - 4 * s} L${x - 4 * s} ${y + 4 * s}`, 'line');
+const phone = (x: number, y: number, w: number, h: number, r: Role): Part[] => [q(x, y, w, h, r, 5), q(x + 3, y + 5, w - 6, h - 10, 'light', 2)];
+const burst = (cx: number, cy: number, ro: number, ri: number, n: number, r: Role): Part => p(`M${Array.from({ length: n * 2 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / n; const rr = i % 2 ? ri : ro; return `${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`; }).join(' L')} Z`, r);
+
 export const R02_MODULE_MOTIFS: Record<string, Motif> = {
   // MAN-01-01 Kroppens yttre delar
   m2_headface: { parts: [...face(32, 30, 18, 'smile'), p('M14 26 C14 8 50 8 50 26 C44 18 20 18 14 26 Z', 'accent', G.brown), c(14, 32, 3, 'main'), c(50, 32, 3, 'main'), p('M26 50 V58 M38 50 V58', 'line')] },
@@ -302,6 +313,83 @@ export const R02_MODULE_MOTIFS: Record<string, Motif> = {
   m2_supportcrisis: { parts: [...fig(18, 42, 1.1, 'main'), ...fig(42, 42, 1.1, 'accent'), p('M24 32 C30 26 36 26 38 30', 'line'), p('M14 14 C10 14 10 8 14 8 C16 4 24 4 26 10 C30 8 32 14 28 14 Z', 'accent2')] },
   m2_bounceback: { parts: [p('M4 20 L18 44 C22 50 26 50 30 44 L42 22 L60 10', 'line'), c(30, 48, 5, 'main'), star(56, 12, 5, 'main', G.yellow)] },
   m2_newpaths: { parts: [p('M10 58 C10 40 22 34 32 30 C42 26 54 18 54 6', 'line'), p('M32 30 C20 24 14 16 12 6', 'line'), ...fig(10, 54, 0.4, 'main'), star(54, 8, 5, 'main', G.yellow), c(12, 6, 3, 'accent2')] },
+  // ── etapp 7: MAN-07 Kompissvenska ──
+  // MAN-07-01 Hälsa och hänga
+  kp_tjalaget: { parts: [...fig(18, 44, 1.2, 'main'), p('M25 39 L31 27', 'line'), c(32, 24, 3.5, 'main'), p('M24 20 C22 22 22 26 24 28', 'line'), bubble(36, 6, 24, 18, 'accent'), ...qmark(48, 12, 0.75)] },
+  kp_hangout: { parts: [...fig(20, 42, 1.1, 'main'), ...fig(42, 42, 1.1, 'accent'), c(31, 12, 6, 'main', G.yellow), q(28, 17, 6, 4, 'light', 1), p('M31 2 V3 M21 8 L23 9 M41 8 L39 9', 'line'), p('M16 58 H46 M42 55 L46 58 L42 61', 'line')] },
+  kp_yesnomaybe: { parts: [c(14, 24, 9, 'main', G.green), check(14, 24, 0.9), c(50, 24, 9, 'main', G.red), cross(50, 24, 0.8), c(32, 44, 9, 'accent'), p('M26 44 C28 41 30 41 32 44 C34 47 36 47 38 44', 'line')] },
+  kp_vihors: { parts: [...phone(6, 18, 18, 32, 'main'), ...phone(40, 18, 18, 32, 'accent'), q(11, 27, 8, 4, 'accent', 2), q(45, 33, 8, 4, 'main', 2), p('M16 12 C22 2 42 2 48 12', 'line'), c(26, 6, 1.4, 'line'), c(32, 5, 1.4, 'line'), c(38, 6, 1.4, 'line')] },
+  kp_latecancel: { parts: [c(26, 38, 16, 'main'), c(26, 38, 12, 'light'), p('M26 38 V30 M26 38 L33 42', 'line'), c(14, 22, 4, 'accent'), c(38, 22, 4, 'accent'), p('M4 32 H9 M3 40 H9', 'line'), q(44, 10, 14, 14, 'light', 2), q(44, 10, 14, 14, 'line', 2), cross(51, 17, 0.6)] },
+  kp_thanksletter: { parts: [q(8, 20, 40, 28, 'main', 2), p('M8 20 L28 36 L48 20', 'line'), heart(46, 20, 0.7, 'accent', G.red), p('M48 56 C38 60 26 60 16 56 M20 52 L16 56 L20 60', 'line')] },
+  kp_chill: { parts: [p('M8 18 V56 M56 18 V56', 'line'), p('M8 24 C16 48 48 48 56 24 C48 38 16 38 8 24 Z', 'main'), c(22, 30, 6, 'main', G.yellow), q(16.5, 27.5, 11, 3.5, 'accent2', 1.5), p('M19 33 Q22 35 25 33', 'line'), c(46, 9, 5, 'accent', G.yellow)] },
+  // MAN-07-02 Småord i samtalet
+  kp_liksom: { parts: [bubble(6, 8, 52, 30, 'main'), p('M12 23 C15 18 18 28 21 23 C24 18 27 28 30 23 M36 23 C39 18 42 28 45 23 C48 18 51 28 54 23', 'line'), ...face(46, 52, 8, 'flat', 'accent')] },
+  kp_juval: { parts: [...face(24, 34, 16, 'smile'), p('M48 10 V30 M44 14 L48 10 L52 14 M44 26 L48 30 L52 26', 'line'), c(48, 46, 8, 'accent', G.green), check(48, 46, 0.7)] },
+  kp_agreehesitate: { parts: [bubble(4, 6, 26, 18, 'main'), check(17, 15, 0.8), bubble(32, 28, 28, 18, 'accent'), ...qmark(46, 34, 0.6)] },
+  kp_quoteba: { parts: [bubble(4, 6, 50, 32, 'main'), bubble(14, 13, 28, 12, 'accent'), c(22, 19, 1.5, 'light'), c(28, 19, 1.5, 'light'), c(34, 19, 1.5, 'light'), ...face(50, 50, 9, 'smile', 'accent2')] },
+  kp_switchtopic: { parts: [bubble(4, 6, 24, 16, 'main'), c(16, 14, 3.5, 'light'), bubble(36, 32, 24, 16, 'accent'), q(42, 38, 12, 4, 'light', 2), p('M32 12 C44 12 50 16 50 26 M46 22 L50 26 L54 22', 'line'), p('M30 46 C20 46 14 42 14 34 M10 38 L14 34 L18 38', 'line')] },
+  kp_airquotes: { parts: [bubble(6, 10, 52, 30, 'main'), p('M13 17 L15 24 M18 17 L20 24 M44 17 L46 24 M49 17 L51 24', 'line'), q(24, 22, 16, 6, 'light', 3)] },
+  kp_aha: { parts: [c(20, 22, 11, 'main', G.yellow), q(15, 32, 10, 8, 'light', 2), p('M16 36 H24', 'line'), p('M20 4 V7 M5 20 H8 M8 9 L10 11 M32 9 L30 11', 'line'), ...face(46, 42, 11, 'o', 'accent')] },
+  // MAN-07-03 Reagera
+  kp_vadkul: { parts: [c(30, 34, 20, 'main', G.yellow), p('M20 28 Q23 24 26 28 M34 28 Q37 24 40 28', 'line'), p('M20 37 Q30 52 40 37 Z', 'accent', G.red), star(53, 11, 6, 'accent'), star(9, 50, 5, 'accent2')] },
+  kp_jobbigt: { parts: [...face(28, 36, 18, 'frown', 'main', G.blue), p('M17 25 L23 22 M39 25 L33 22', 'line'), p('M50 14 C54 20 56 24 52 26 C48 26 46 22 50 14 Z', 'accent', G.blue)] },
+  kp_lugnt: { parts: [c(24, 30, 14, 'main'), p('M17 28 Q19.5 30 22 28 M26 28 Q28.5 30 31 28', 'line'), p('M18 35 Q24 40 30 35', 'line'), c(48, 16, 8, 'accent2', G.green), check(48, 16, 0.7), p('M36 46 H56 C59 46 59 51 56 51 H36 Z', 'accent'), p('M38 56 C42 54 46 58 50 56 C52 55 54 56 56 56', 'line')] },
+  kp_najs: { parts: [q(12, 32, 9, 24, 'accent', 2), p('M22 32 L29 20 C30 12 38 12 38 20 L36 28 H48 C52 28 54 32 52 36 C54 38 54 42 51 44 C53 46 52 50 49 51 C50 54 48 56 45 56 H22 Z', 'main'), star(52, 12, 6, 'accent2'), star(12, 16, 5, 'accent')] },
+  kp_kampapa: { parts: [p('M14 22 C8 22 8 13 15 13 C17 7 27 5 31 11 C37 7 45 11 43 17 C49 17 49 24 43 24 H16 Z', 'main', G.grey), p('M18 29 L16 35 M28 29 L26 35 M38 29 L36 35', 'line'), ...face(34, 46, 11, 'flat', 'accent'), p('M27 40 L32 42 M41 40 L36 42', 'line'), p('M54 52 V34 M50 38 L54 34 L58 38', 'line')] },
+  kp_shrug: { parts: [c(32, 22, 8, 'main'), c(29, 20, 1, 'line'), c(35, 20, 1, 'line'), p('M28 26 H36 M27 14 L31 15 M33 15 L37 14', 'line'), p('M22 58 V40 C22 34 42 34 42 40 V58 Z', 'main'), p('M22 40 L12 38 L8 28 M42 40 L52 38 L56 28', 'line'), c(8, 26, 3, 'accent'), c(56, 26, 3, 'accent')] },
+  kp_likedislike: { parts: [heart(20, 28, 1.1, 'main', G.red), heart(45, 38, 1.1, 'accent', G.grey), p('M45 26 L42 32 L47 36 L43 42 L45 47', 'line')] },
+  // MAN-07-04 Förstärka och svära
+  kp_intensify: { parts: [q(8, 44, 12, 12, 'light', 2), q(24, 32, 12, 24, 'accent', 2), q(40, 18, 14, 38, 'main', 2), p('M10 36 C14 20 24 12 34 10 M30 6 L35 10 L30 14', 'line')] },
+  kp_stareyes: { parts: [c(30, 34, 18, 'main', G.yellow), star(23, 30, 5.5, 'accent'), star(37, 30, 5.5, 'accent'), p('M22 40 Q30 50 38 40 Z', 'accent2'), p('M50 10 L54 6 M53 18 H59 M44 6 L46 2', 'line')] },
+  kp_lowbattery: { parts: [q(8, 10, 36, 18, 'light', 3), q(8, 10, 36, 18, 'line', 3), q(44, 15, 4, 8, 'main', 1), q(11, 13, 6, 12, 'accent', 1, G.red), c(32, 46, 13, 'main'), p('M24 44 H30 M34 44 H40', 'line'), p('M28 51 Q32 53 36 51', 'line'), p('M50 34 L54 30 L50 30 L54 26', 'line')] },
+  kp_bellstar: { parts: [p('M32 12 C22 12 18 22 18 30 C18 38 14 42 12 44 H52 C50 42 46 38 46 30 C46 22 42 12 32 12 Z', 'main', G.yellow), c(32, 9, 3, 'main', G.yellow), c(32, 48, 4, 'accent'), p('M8 22 C6 28 6 34 8 38 M56 22 C58 28 58 34 56 38', 'line'), star(52, 10, 6, 'accent2')] },
+  kp_grawlix: { parts: [bubble(4, 8, 50, 26, 'main'), ...grawlix(10, 16, 1), c(42, 46, 7, 'light'), c(42, 46, 7, 'line'), p('M47 51 L52 56', 'line')] },
+  kp_swearburst: { parts: [burst(40, 22, 19, 13, 12, 'accent'), ...grawlix(29, 18, 0.8), ...face(18, 46, 12, 'frown', 'main', G.red), p('M10 39 L16 41 M26 39 L20 41', 'line')] },
+  // MAN-07-05 Slang och chatt
+  kp_polare: { parts: [...fig(14, 44, 1, 'main'), ...fig(50, 44, 1, 'accent2'), ...fig(32, 42, 1.1, 'accent'), p('M10 34 C20 30 44 30 54 34', 'line')] },
+  kp_grubbeercash: { parts: [q(8, 24, 18, 28, 'main', 2, G.yellow), p('M7 26 C7 18 13 20 15 20 C17 16 25 17 27 24 Z', 'light'), p('M7 26 C7 18 13 20 15 20 C17 16 25 17 27 24', 'line'), p('M26 30 C34 30 34 44 26 44', 'line'), c(42, 48, 8, 'main', G.yellow), c(50, 40, 8, 'accent', G.yellow), c(50, 40, 4.5, 'line'), p('M44 6 V20 M40 6 V14 Q40 18 44 18 Q48 18 48 14 V6 M44 18 V28', 'line')] },
+  kp_studysoft: { parts: [p('M4 26 C10 22 16 22 20 26 V44 C16 40 10 40 4 44 Z', 'main'), p('M20 26 C24 22 30 22 36 26 V44 C30 40 24 40 20 44 Z', 'accent'), p('M34 16 H58', 'line'), q(36, 16, 9, 6, 'accent2', 3), q(47, 16, 9, 6, 'accent2', 3), q(42, 30, 12, 22, 'light', 1), q(42, 30, 12, 22, 'line', 1), p('M34 50 H58 M54 46 L58 50 L54 54', 'line')] },
+  kp_shortened: { parts: [q(4, 24, 38, 14, 'main', 7), q(46, 20, 14, 14, 'accent', 6), p('M31 48 L40 14 M41 48 L32 14', 'line'), c(30, 52, 4, 'line'), c(42, 52, 4, 'line'), p('M44 10 L48 14 M52 8 V12', 'line')] },
+  kp_chatabbr: { parts: [...phone(18, 4, 28, 56, 'main'), q(22, 14, 12, 7, 'accent', 3.5), q(30, 25, 12, 7, 'accent2', 3.5), q(22, 36, 9, 7, 'accent', 3.5), p('M4 30 H12 M9 27 L12 30 L9 33 M60 30 H52 M55 27 L52 30 L55 33', 'line')] },
+  kp_garva: { parts: [c(26, 34, 18, 'main', G.yellow), p('M16 28 Q19 24 22 28 M30 28 Q33 24 36 28', 'line'), p('M16 38 Q26 50 36 38 Z', 'accent', G.red), p('M12 30 C8 34 8 38 11 38 C14 38 14 34 12 30 Z', 'accent2', G.blue), p('M46 30 L58 22 V46 L46 38 Z', 'accent'), q(42, 30, 5, 8, 'accent', 1)] },
+  kp_tease: { parts: [c(30, 32, 20, 'main', G.yellow), c(23, 27, 2.2, 'line'), p('M33 27 Q37 24 41 27', 'line'), p('M21 38 Q30 44 39 38', 'line'), p('M27 40 V46 C27 51 35 51 35 46 V40 Z', 'accent', G.red), p('M52 8 L56 12 M56 6 V9 M58 16 H61', 'line')] },
+  // MAN-07-06 Studentliv: kår, boende och plugg
+  kp_overalls: { parts: [p('M23 6 L25 20 M41 6 L39 20', 'line'), q(22, 18, 20, 14, 'main', 2), q(27, 21, 10, 7, 'accent', 1), p('M14 30 H50 L52 58 H37 L32 40 L27 58 H12 Z', 'main'), p('M14 33 H50', 'line'), c(20, 46, 3.5, 'accent2'), star(44, 48, 4, 'accent'), c(43, 38, 2.5, 'light')] },
+  kp_corridor: { parts: [q(6, 8, 52, 48, 'light', 2), q(6, 8, 52, 48, 'line', 2), q(24, 22, 16, 20, 'main', 1), p('M6 8 L24 22 M58 8 L40 22 M6 56 L24 42 M58 56 L40 42', 'line'), p('M10 20 L18 26 V46 L10 50 Z', 'accent'), p('M54 20 L46 26 V46 L54 50 Z', 'accent2')] },
+  kp_examstudy: { parts: [q(8, 8, 32, 46, 'light', 2), q(8, 8, 32, 46, 'line', 2), check(15, 18, 0.6), p('M21 18 H34', 'line'), check(15, 29, 0.6), p('M21 29 H34', 'line'), p('M13 40 H34', 'line'), p('M40 54 L52 28 L56 30 L44 56 L40 58 Z', 'accent'), c(50, 14, 8, 'main'), c(50, 14, 5, 'light'), p('M50 14 V10 M50 14 L53 15', 'line')] },
+  kp_exchange: { parts: [c(32, 38, 16, 'main', G.blue), p('M16 38 H48 M32 22 C24 30 24 46 32 54 C40 46 40 30 32 22', 'line'), p('M8 26 C10 10 44 4 52 16', 'line'), p('M50 10 L60 16 L50 20 L52 16 Z', 'accent'), c(10, 50, 4, 'accent'), c(54, 50, 4, 'accent2')] },
+  kp_housingqueue: { parts: [q(34, 10, 20, 46, 'main', 2), ...[0, 1, 2, 3, 4, 5].map((i) => q(38 + (i % 2) * 8, 15 + Math.floor(i / 2) * 9, 5, 5, 'light', 1)), q(41, 46, 6, 10, 'accent', 1), ...fig(10, 46, 0.6, 'accent'), ...fig(19, 46, 0.6, 'accent2'), ...fig(28, 46, 0.6, 'accent'), p('M6 56 H32', 'line')] },
+  kp_brokediscount: { parts: [q(8, 32, 30, 20, 'main', 3), q(28, 38, 10, 8, 'accent', 2), c(33, 42, 1.8, 'light'), p('M14 24 C16 20 20 20 20 24 M20 24 C20 20 24 20 26 24', 'line'), p('M40 10 H54 V26 L47 32 L40 26 Z', 'accent2'), c(44, 15, 1.6, 'line'), c(50, 23, 1.6, 'line'), p('M51 14 L43 24', 'line')] },
+  kp_labsprint: { parts: [p('M14 10 H24 V22 L32 44 Q34 50 28 50 H10 Q4 50 6 44 L14 22 Z', 'light'), p('M9 38 H29 L32 44 Q34 50 28 50 H10 Q4 50 6 44 Z', 'accent'), p('M14 10 H24 V22 L32 44 Q34 50 28 50 H10 Q4 50 6 44 L14 22 Z', 'line'), p('M44 14 V56', 'line'), q(44, 14, 12, 10, 'main', 0), ...[0, 1, 2, 3].map((i) => q(44 + i * 3, i % 2 ? 19 : 14, 3, 5, 'light', 0)), p('M36 54 H52', 'line')] },
+  // MAN-07-07 Studentliv: fika, fest och dagen efter
+  kp_fikalunch: { parts: [q(8, 30, 18, 20, 'main', 3), p('M26 34 C32 34 32 44 26 44', 'line'), p('M13 24 C11 20 15 18 13 14 M21 24 C19 20 23 18 21 14', 'line'), q(36, 34, 20, 16, 'accent', 3), q(34, 30, 24, 6, 'accent2', 2), q(43, 28, 6, 3, 'accent2', 1)] },
+  kp_sittning: { parts: [q(4, 40, 56, 6, 'main', 2), p('M10 46 V56 M54 46 V56', 'line'), p('M12 26 H22 L20 33 H14 Z', 'light'), p('M12 26 H22 L20 33 H14 Z M17 33 V40', 'line'), p('M38 26 H48 L46 33 H40 Z', 'light'), p('M38 26 H48 L46 33 H40 Z M43 33 V40', 'line'), q(28, 24, 5, 16, 'light', 1), p('M30.5 14 C33.5 18 33 22 30.5 22 C28 22 27.5 18 30.5 14 Z', 'accent', G.orange), c(52, 20, 3, 'accent2'), p('M55 20 V8 L60 10', 'line')] },
+  kp_bunscookie: { parts: [c(22, 38, 16, 'main', G.brown), p('M22 38 C22 34 28 34 28 38 C28 44 17 44 16 38 C15 30 30 28 32 36', 'line'), c(16, 30, 1.3, 'light'), c(27, 46, 1.3, 'light'), c(31, 30, 1.3, 'light'), c(12, 42, 1.3, 'light'), c(46, 22, 11, 'accent', G.yellow), c(42, 19, 1.8, 'line'), c(50, 25, 1.8, 'line'), c(49, 17, 1.6, 'line'), c(43, 27, 1.4, 'line')] },
+  kp_prepostparty: { parts: [p('M8 30 L24 16 L40 30 V54 H8 Z', 'main'), q(13, 34, 8, 8, 'accent', 1, G.yellow), q(27, 34, 8, 8, 'accent', 1, G.yellow), q(19, 44, 8, 10, 'light', 1), p('M50 6 A9 9 0 1 0 57 20 A7 7 0 1 1 50 6 Z', 'accent', G.yellow), c(48, 44, 3, 'accent2'), p('M51 44 V32 L57 34', 'line'), c(56, 50, 2.5, 'accent2'), p('M58.5 50 V40', 'line')] },
+  kp_dayafter: { parts: [c(30, 36, 18, 'main'), p('M19 31 L25 33 L19 35 M41 31 L35 33 L41 35', 'line'), p('M21 44 C24 41 27 47 30 44 C33 41 36 47 39 44', 'line'), q(17, 13, 24, 10, 'accent2', 4, G.blue), c(52, 12, 6, 'accent', G.yellow), p('M43 20 L46 18 M48 24 L50 21', 'line'), p('M10 26 C6 32 6 36 9 36 C12 36 12 32 10 26 Z', 'accent2', G.blue)] },
+  kp_waterpillkebab: { parts: [q(6, 32, 16, 20, 'accent2', 2, G.blue), q(6, 20, 16, 32, 'line', 2), q(24, 44, 14, 7, 'main', 3.5), q(31, 44, 7, 7, 'light', 3.5), q(24, 44, 14, 7, 'line', 3.5), p('M38 20 C40 14 54 14 58 20 L46 56 C45 58 43 58 42 56 Z', 'main', G.yellow), p('M37 21 C40 14 44 18 47 13 C50 18 54 14 58 21 Z', 'accent', G.leaf), c(46, 21, 2.5, 'accent', G.red)] },
+  // ── etapp 7: MAN-08 Småord & sambandsord ──
+  // MAN-08-01 Binda ihop
+  sb_domino: { parts: [p('M6 52 L22 26 L28 30 L12 56 Z', 'main'), p('M28 54 L36 26 L43 28 L35 56 Z', 'accent'), q(46, 24, 8, 32, 'accent2', 2), p('M14 39 L20 43 M32 41 L39 43 M46 40 H54', 'line'), c(18, 34, 1.6, 'light'), c(38, 36, 1.6, 'light'), c(50, 32, 1.6, 'light'), c(50, 46, 1.6, 'light'), c(14, 47, 1.6, 'light'), c(34, 49, 1.6, 'light'), p('M8 20 C12 14 18 14 22 18', 'line')] },
+  sb_despite: { parts: [q(10, 36, 44, 18, 'main', 2, G.grey), p('M32 36 L29 43 L34 48 L31 54', 'line'), p('M32 36 V14', 'line'), p('M32 24 C24 24 20 18 20 14 C26 14 32 18 32 24 Z', 'accent', G.leaf), p('M32 20 C38 20 44 16 44 10 C38 10 32 14 32 20 Z', 'accent', G.green)] },
+  sb_moreexample: { parts: [q(8, 8, 32, 44, 'light', 2), q(8, 8, 32, 44, 'line', 2), c(14, 18, 2, 'accent'), p('M19 18 H34', 'line'), c(14, 28, 2, 'accent'), p('M19 28 H34', 'line'), c(14, 38, 2, 'accent'), p('M19 38 H28', 'line'), c(46, 46, 10, 'main'), p('M46 40 V52 M40 46 H52', 'line')] },
+  sb_ifelse: { parts: [p('M32 58 V46 M27 35 L16 20 M37 35 L48 20', 'line'), p('M32 26 L40 36 L32 46 L24 36 Z', 'accent2'), c(14, 14, 7, 'main', G.green), check(14, 14, 0.6), c(50, 14, 7, 'main', G.red), cross(50, 14, 0.5)] },
+  sb_purpose: { parts: [c(38, 30, 18, 'light'), c(38, 30, 18, 'line'), c(38, 30, 12, 'main'), c(38, 30, 6, 'light'), c(38, 30, 2.5, 'accent'), p('M8 54 L36 32 M8 54 L6 48 M8 54 L14 56', 'line')] },
+  sb_instead: { parts: [q(6, 10, 22, 16, 'main', 3), cross(17, 18, 0.8), p('M18 30 C18 42 24 46 32 46 M28 42 L32 46 L28 50', 'line'), q(36, 36, 20, 16, 'accent', 3), check(46, 44, 0.7)] },
+  // MAN-08-02 Nyansera
+  sb_frequency: { parts: [...[0, 1, 2].flatMap((row) => [0, 1, 2, 3, 4].map((i) => c(12 + i * 10, 18 + row * 14, 3.5, i < [5, 3, 1][row]! ? (row === 0 ? 'main' : row === 1 ? 'accent' : 'accent2') : 'line')))] },
+  sb_gauge: { parts: [p('M32 44 L8 44 A24 24 0 0 1 20 23.2 Z', 'light'), p('M32 44 L20 23.2 A24 24 0 0 1 44 23.2 Z', 'accent'), p('M32 44 L44 23.2 A24 24 0 0 1 56 44 Z', 'main'), p('M8 44 A24 24 0 0 1 56 44 Z', 'line'), p('M32 44 L46 30', 'line'), c(32, 44, 3.5, 'accent2'), q(14, 50, 36, 5, 'main', 2.5)] },
+  sb_certainty: { parts: [q(6, 22, 52, 14, 'light', 7), q(6, 22, 36, 14, 'accent', 7), q(6, 22, 52, 14, 'line', 7), c(42, 29, 6, 'main'), ...qmark(12, 46, 0.7), check(50, 50, 0.8)] },
+  sb_hourglass: { parts: [p('M20 54 H44 C44 42 36 36 32 32 C28 36 20 42 20 54 Z', 'light'), p('M20 10 H44 C44 22 36 28 32 32 C28 28 20 22 20 10 Z', 'light'), p('M26 20 H38 C36 24 34 26 32 28 C30 26 28 24 26 20 Z', 'accent', G.yellow), p('M21 54 C22 46 28 42 32 42 C36 42 42 46 43 54 Z', 'accent', G.yellow), p('M20 10 H44 C44 22 36 28 32 32 C36 36 44 42 44 54 H20 C20 42 28 36 32 32 C28 28 20 22 20 10 Z', 'line'), p('M16 8 H48 M16 56 H48', 'line'), c(52, 16, 7, 'main', G.green), check(52, 16, 0.6)] },
+  sb_onlyalso: { parts: [q(6, 24, 16, 16, 'main', 3), c(14, 32, 13, 'line'), p('M28 32 H36 M32 28 V36', 'line'), q(40, 14, 16, 14, 'accent', 3), q(40, 34, 16, 14, 'accent2', 3)] },
+  sb_actually: { parts: [...face(20, 34, 14, 'frown', 'main', G.blue), p('M12 46 C10 50 10 52 12 52 C14 52 14 50 12 46 Z', 'accent2', G.blue), q(44, 10, 6, 22, 'accent', 3), q(40, 28, 16, 22, 'accent', 5), p('M40 36 H50 M40 42 H50', 'line'), ...bang(56, 10, 0.7)] },
+  sb_always: { parts: [c(32, 32, 14, 'main'), c(32, 32, 10, 'light'), p('M32 32 V25 M32 32 L37 35', 'line'), p('M32 10 A22 22 0 1 1 13 21', 'line'), p('M8 16 L13 21 L19 17', 'line')] },
+  // MAN-08-03 Tid och formell text
+  sb_whileuntil: { parts: [q(10, 16, 36, 8, 'main', 4), q(18, 30, 34, 8, 'accent', 4), p('M6 46 H56 M52 42 L56 46 L52 50', 'line'), p('M46 10 V52', 'line'), c(46, 46, 3, 'accent2')] },
+  sb_steps: { parts: [q(10, 42, 13, 12, 'main', 1), q(23, 30, 14, 24, 'accent', 1), q(37, 18, 15, 36, 'main', 1), c(16.5, 48, 2, 'light'), c(27, 36, 2, 'light'), c(33, 36, 2, 'light'), c(40.5, 24, 2, 'light'), c(44.5, 24, 2, 'light'), c(48.5, 24, 2, 'light'), p('M44 18 V4', 'line'), p('M44 4 L54 7 L44 10 Z', 'accent2')] },
+  sb_provided: { parts: [q(8, 30, 24, 22, 'main', 3), p('M13 30 V20 C13 12 27 12 27 20 V22', 'line'), c(20, 39, 2.5, 'light'), q(19, 40, 2, 6, 'light', 1), c(44, 22, 7, 'accent'), c(44, 22, 3, 'light'), p('M44 29 V54 M44 44 H50 M44 50 H49', 'line')] },
+  sb_formallink: { parts: [q(8, 6, 34, 48, 'light', 2), q(8, 6, 34, 48, 'line', 2), p('M14 16 H36 M14 22 H36 M14 28 H32', 'line'), q(14, 36, 12, 8, 'line', 4), q(22, 36, 12, 8, 'line', 4), p('M52 10 L58 13 L52 40 L48 48 L46 38 Z', 'accent2'), p('M50 26 L54 27', 'line')] },
+  sb_therefore: { parts: [q(12, 12, 40, 38, 'light', 1), q(12, 12, 40, 38, 'line', 1), q(10, 8, 44, 6, 'main', 3), q(10, 48, 44, 6, 'main', 3), c(32, 23, 3.4, 'accent'), c(24, 37, 3.4, 'accent'), c(40, 37, 3.4, 'accent')] },
 };
 
 function ellipse0(cx: number, cy: number, r: Role, hue?: number): Part { return p(`M${cx - 14} ${cy} C${cx - 14} ${cy - 10} ${cx + 14} ${cy - 10} ${cx + 14} ${cy} C${cx + 14} ${cy + 10} ${cx - 14} ${cy + 10} ${cx - 14} ${cy} Z`, r, hue); }
@@ -560,4 +648,70 @@ export const R02_MODULE_MOTIF: Record<string, string> = {
   'SWC-MAN-06-06-05': 'm2_supportcrisis',
   'SWC-MAN-06-06-06': 'm2_bounceback',
   'SWC-MAN-06-06-07': 'm2_newpaths',
+  // etapp 7: MAN-07 Kompissvenska, MAN-08 Småord & sambandsord
+  'SWC-MAN-07-01-01': 'kp_tjalaget',
+  'SWC-MAN-07-01-02': 'kp_hangout',
+  'SWC-MAN-07-01-03': 'kp_yesnomaybe',
+  'SWC-MAN-07-01-04': 'kp_vihors',
+  'SWC-MAN-07-01-05': 'kp_latecancel',
+  'SWC-MAN-07-01-06': 'kp_thanksletter',
+  'SWC-MAN-07-01-07': 'kp_chill',
+  'SWC-MAN-07-02-01': 'kp_liksom',
+  'SWC-MAN-07-02-02': 'kp_juval',
+  'SWC-MAN-07-02-03': 'kp_agreehesitate',
+  'SWC-MAN-07-02-04': 'kp_quoteba',
+  'SWC-MAN-07-02-05': 'kp_switchtopic',
+  'SWC-MAN-07-02-06': 'kp_airquotes',
+  'SWC-MAN-07-02-07': 'kp_aha',
+  'SWC-MAN-07-03-01': 'kp_vadkul',
+  'SWC-MAN-07-03-02': 'kp_jobbigt',
+  'SWC-MAN-07-03-03': 'kp_lugnt',
+  'SWC-MAN-07-03-04': 'kp_najs',
+  'SWC-MAN-07-03-05': 'kp_kampapa',
+  'SWC-MAN-07-03-06': 'kp_shrug',
+  'SWC-MAN-07-03-07': 'kp_likedislike',
+  'SWC-MAN-07-04-01': 'kp_intensify',
+  'SWC-MAN-07-04-02': 'kp_stareyes',
+  'SWC-MAN-07-04-03': 'kp_lowbattery',
+  'SWC-MAN-07-04-04': 'kp_bellstar',
+  'SWC-MAN-07-04-05': 'kp_grawlix',
+  'SWC-MAN-07-04-06': 'kp_swearburst',
+  'SWC-MAN-07-05-01': 'kp_polare',
+  'SWC-MAN-07-05-02': 'kp_grubbeercash',
+  'SWC-MAN-07-05-03': 'kp_studysoft',
+  'SWC-MAN-07-05-04': 'kp_shortened',
+  'SWC-MAN-07-05-05': 'kp_chatabbr',
+  'SWC-MAN-07-05-06': 'kp_garva',
+  'SWC-MAN-07-05-07': 'kp_tease',
+  'SWC-MAN-07-06-01': 'kp_overalls',
+  'SWC-MAN-07-06-02': 'kp_corridor',
+  'SWC-MAN-07-06-03': 'kp_examstudy',
+  'SWC-MAN-07-06-04': 'kp_exchange',
+  'SWC-MAN-07-06-05': 'kp_housingqueue',
+  'SWC-MAN-07-06-06': 'kp_brokediscount',
+  'SWC-MAN-07-06-07': 'kp_labsprint',
+  'SWC-MAN-07-07-01': 'kp_fikalunch',
+  'SWC-MAN-07-07-02': 'kp_sittning',
+  'SWC-MAN-07-07-03': 'kp_bunscookie',
+  'SWC-MAN-07-07-04': 'kp_prepostparty',
+  'SWC-MAN-07-07-05': 'kp_dayafter',
+  'SWC-MAN-07-07-06': 'kp_waterpillkebab',
+  'SWC-MAN-08-01-01': 'sb_domino',
+  'SWC-MAN-08-01-02': 'sb_despite',
+  'SWC-MAN-08-01-03': 'sb_moreexample',
+  'SWC-MAN-08-01-04': 'sb_ifelse',
+  'SWC-MAN-08-01-05': 'sb_purpose',
+  'SWC-MAN-08-01-06': 'sb_instead',
+  'SWC-MAN-08-02-01': 'sb_frequency',
+  'SWC-MAN-08-02-02': 'sb_gauge',
+  'SWC-MAN-08-02-03': 'sb_certainty',
+  'SWC-MAN-08-02-04': 'sb_hourglass',
+  'SWC-MAN-08-02-05': 'sb_onlyalso',
+  'SWC-MAN-08-02-06': 'sb_actually',
+  'SWC-MAN-08-02-07': 'sb_always',
+  'SWC-MAN-08-03-01': 'sb_whileuntil',
+  'SWC-MAN-08-03-02': 'sb_steps',
+  'SWC-MAN-08-03-03': 'sb_provided',
+  'SWC-MAN-08-03-04': 'sb_formallink',
+  'SWC-MAN-08-03-05': 'sb_therefore',
 };

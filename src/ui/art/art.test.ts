@@ -13,7 +13,7 @@ describe('illustrations (0.5)', () => {
   it('every sub-area (överämne) in the catalog has its own picture, distinct from roots and modules', () => {
     const catalog = JSON.parse(fs.readFileSync('planning/catalog/swechan-catalog.v2.json', 'utf8')) as { categories: { catalogCategoryId: string }[] };
     const areas = catalog.categories.map((c) => c.catalogCategoryId).filter((id) => id.length === 7);
-    expect(areas.length).toBe(49);
+    expect(areas.length).toBe(51);
     const motifs = areas.map((id) => { const a = artFor(id); expect(a, id).not.toBeNull(); return a!.motif; });
     expect(new Set(motifs).size).toBe(areas.length);
     const others = new Set([...Object.values(ROOT_MOTIF), ...Object.values(MODULE_MOTIF)]);
@@ -23,17 +23,17 @@ describe('illustrations (0.5)', () => {
   it('every topic group (ämnesgrupp) in the catalog has its own picture, distinct from roots, areas and modules', () => {
     const catalog = JSON.parse(fs.readFileSync('planning/catalog/swechan-catalog.v2.json', 'utf8')) as { categories: { catalogCategoryId: string }[] };
     const groups = catalog.categories.map((c) => c.catalogCategoryId).filter((id) => id.length === 11);
-    expect(groups.length).toBe(298);
+    expect(groups.length).toBe(329);
     const motifs = groups.map((id) => { const a = artFor(id); expect(a, id).not.toBeNull(); return a!.motif; });
     expect(new Set(motifs).size).toBe(groups.length);
     const others = new Set([...Object.values(ROOT_MOTIF), ...Object.values(AREA_MOTIF), ...Object.values(MODULE_MOTIF)]);
     for (const m of motifs) expect(others.has(m), m).toBe(false);
     for (const k of Object.values(GROUP_MOTIF)) expect(MOTIFS[k], k).toBeDefined();
   });
-  it('every one of the 2 044 catalog modules has a picture', () => {
+  it('every one of the 2 109 catalog modules has a picture', () => {
     const catalog = JSON.parse(fs.readFileSync('planning/catalog/swechan-catalog.v2.json', 'utf8')) as { modules: { catalogId: string }[] };
     const done = catalog.modules.filter((m) => /^SWC-(VAR|MAN|SAM|HIS|NAT|VET|TEK|KUL)-/.test(m.catalogId));
-    expect(done.length).toBe(2044);
+    expect(done.length).toBe(2109);
     for (const m of done) { expect(artFor(m.catalogId), m.catalogId).not.toBeNull(); expect(MOTIFS[MODULE_MOTIF[m.catalogId]!], m.catalogId).toBeDefined(); }
   });
   it('catalog modules with a picture never share a motif with each other or with categories', () => {
