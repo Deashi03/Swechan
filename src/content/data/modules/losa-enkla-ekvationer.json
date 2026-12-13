@@ -1,17 +1,17 @@
 {
  "id": "m.losa-enkla-ekvationer",
  "contentVersion": 9,
- "updatedAt": "2026-12-12",
- "titleSv": "Lösa enkla ekvationer",
- "titleJa": "{簡単|かんたん}な{方程式|ほうていしき}を{解|と}く",
- "descriptionSv": "Lär dig att ställa upp och lösa en enkel ekvation genom att göra samma sak i båda leden, och att pröva om lösningen stämmer.",
- "descriptionJa": "{簡単|かんたん}な{方程式|ほうていしき}を{立|た}て、{両辺|りょうへん}に{同|おな}じ{計算|けいさん}をして{解|と}く{方法|ほうほう}と、{解|かい}が{正|ただ}しいかを{確|たし}かめる{方法|ほうほう}を{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Från uttryck till ekvation",
+ "titleJa": "{式|しき}から{方程式|ほうていしき}へ",
+ "descriptionSv": "Lär dig göra uttryck enklare med parenteser och gemensamma faktorer, och använd det för att lösa och kontrollera en enkel ekvation.",
+ "descriptionJa": "かっこや{共通因数|きょうつういんすう}を{使|つか}って{式|しき}を{簡単|かんたん}にし、それを{使|つか}って{簡単|かんたん}な{方程式|ほうていしき}を{解|と}き、{答|こた}えを{確|たし}かめられるようになります。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
   "algebra"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.forenkla-uttryck"
  ],
@@ -60,95 +60,93 @@
   }
  ],
  "reading": {
-  "titleSv": "Vad kostade en biljett?",
+  "titleSv": "Från uttryck till ekvation",
   "paragraphs": [
-   "Maria har varit på bio med sina barn. Hon köpte fyra biljetter och en stor påse popcorn för 30 kronor. Sammanlagt betalade hon 470 kronor. Men vad kostade en biljett? Det kan man räkna ut med en ekvation.",
-   "Priset för en biljett är den obekanta, och den kallar vi x. Då blir ekvationen 4x + 30 = 470. Det som står till vänster om likhetstecknet kallas vänsterled, och det som står till höger kallas högerled. Summan i vänsterledet är lika stor som talet i högerledet.",
-   "Man kan tänka på en ekvation som en våg i jämvikt. Om man tar bort lika mycket i båda leden, är vågen fortfarande i jämvikt. Målet är att isolera x, alltså få x att stå ensamt.",
-   "Först tar Maria bort 30 i båda leden: 4x = 440. Man kan också säga att hon flyttar över 30 till högerledet, där det blir −30. Sedan delar hon båda leden med 4: x = 110. Lösningen är x = 110, så en biljett kostade 110 kronor.",
-   "Hon prövar svaret: 4 · 110 + 30 = 470. Det stämmer! Hennes son ville hellre pröva sig fram med olika tal, men Maria tycker att hennes metod går snabbare. Det är som att lösa en gåta, säger hon. I boken finns också ett facit, och där står det att svaret är rätt."
+   "Innan man kan lösa en ekvation, måste man ofta göra uttrycken enklare. Det första steget är att slå ihop termer av samma slag. I 5x + 3 + 2x kan man slå ihop 5x och 2x, så att uttrycket blir 7x + 3. Det kan också hända att två termer tar ut varandra. I 4y + 6 − 4y blir 4y − 4y = 0, och kvar blir bara 6.",
+   "Om det står ett tal framför en parentes, kan man multiplicera in det. Då räknar man talet gånger varje term inom parentesen: 2(x + 5) = 2x + 10. Om det står minus framför parentesen, måste alla termer byta tecken: −(x − 3) = −x + 3.",
+   "Att bryta ut är motsatsen. Då letar man efter en gemensam faktor, alltså något som alla termer kan delas med. I 6x + 9 är 3 en gemensam faktor, eftersom 6x = 3 · 2x och 9 = 3 · 3. Därför är 6x + 9 = 3(2x + 3). Om man multiplicerar in 3 igen, kommer man tillbaka till 6x + 9.",
+   "En ekvation har ett likhetstecken. Det som står till vänster kallas vänsterled, och det som står till höger kallas högerled. De två leden är alltid lika mycket värda. Titta på ekvationen 2(x + 5) = 26. Först ska man multiplicera in 2, så att man får 2x + 10 = 26. Sedan tar man bort 10 på båda sidor om likhetstecknet: 2x = 16. Till sist delar man båda sidor med 2: x = 8.",
+   "Man kan alltid kontrollera svaret. Sätt in x = 8 i vänsterledet: 2(8 + 5) = 2 · 13 = 26. Det är samma tal som i högerledet, så ekvationen är rätt löst."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur mycket betalade Maria sammanlagt?",
+    "focus": "inference",
+    "promptSv": "Vad blir 3x + 4 + 5x när man slår ihop termerna?",
     "options": [
-     "470 kronor",
-     "440 kronor",
-     "110 kronor",
-     "30 kronor"
+     "12x",
+     "8x",
+     "3x + 9",
+     "8x + 4"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sammanlagt betalade hon 470 kronor.",
-    "explanationJa": "{合計|ごうけい}470クローナ{払|はら}いました。"
+    "correctIndex": 3,
+    "explanationSv": "I 5x + 3 + 2x kan man slå ihop 5x och 2x, så att uttrycket blir 7x + 3.",
+    "explanationJa": "3xと5xをまとめると8xになり、4はそのまま{残|のこ}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad står i vänsterledet i ekvationen 4x + 30 = 470?",
-    "options": [
-     "470",
-     "4x + 30",
-     "x",
-     "110"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det som står till vänster om likhetstecknet kallas vänsterled.",
-    "explanationJa": "{等号|とうごう}の{左|ひだり}にある4x + 30が{左辺|さへん}です。"
+    "focus": "detail",
+    "statementSv": "Om det står minus framför en parentes, byter bara den första termen tecken.",
+    "correct": false,
+    "explanationSv": "Om det står minus framför parentesen, måste alla termer byta tecken: −(x − 3) = −x + 3.",
+    "explanationJa": "かっこの{前|まえ}にマイナスがあると、{中|なか}のすべての{項|こう}の{符号|ふごう}が{変|か}わります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför tar Maria bort 30 i båda leden?",
-    "options": [
-     "För att popcornen var gratis",
-     "För att få en större summa",
-     "För att vågen ska bli tyngre",
-     "För att isolera x"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Målet är att isolera x, alltså få x att stå ensamt.",
-    "explanationJa": "xだけを{残|のこ}すためです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "En biljett kostade 110 kronor.",
-    "correct": true,
-    "explanationSv": "Lösningen är x = 110, så en biljett kostade 110 kronor.",
-    "explanationJa": "1{枚|まい}110クローナでした。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Marias son ville helst räkna på samma sätt som Maria.",
-    "correct": false,
-    "explanationSv": "Hennes son ville hellre pröva sig fram med olika tal.",
-    "explanationJa": "{息子|むすこ}はいろいろな{数|かず}で{試|ため}したがりました。"
-   }
-  ],
-  "factSources": [
+    "promptSv": "Vilken gemensam faktor kan man bryta ut ur 5x + 15?",
+    "options": [
+     "5",
+     "15",
+     "x",
+     "3"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då letar man efter en gemensam faktor, alltså något som alla termer kan delas med.",
+    "explanationJa": "5xも15も5で{割|わ}れるので、5をくくり{出|だ}せます：5(x + 3)。"
+   },
    {
-    "text": "4x + 30 = 470 ger 4x = 440 och x = 110. Prövning: 4 · 110 + 30 = 470.",
-    "source": "Kontrollräkning med ekvationslösning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”I ekvationen x + 2 = 9 är 9 …”",
+    "options": [
+     "vänsterledet",
+     "den gemensamma faktorn",
+     "högerledet",
+     "parentesen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det som står till vänster kallas vänsterled, och det som står till höger kallas högerled.",
+    "explanationJa": "9は{等号|とうごう}の{右|みぎ}にあるので{右辺|うへん}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Hur kontrollerar man svaret x = 8 i texten?",
+    "options": [
+     "Man bryter ut en faktor",
+     "Man byter tecken på alla termer",
+     "Man sätter in 8 i vänsterledet",
+     "Man slår ihop de två leden"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Sätt in x = 8 i vänsterledet: 2(8 + 5) = 2 · 13 = 26.",
+    "explanationJa": "{左辺|さへん}にx = 8を{代入|だいにゅう}して、{右辺|うへん}と{同|おな}じ26になるかを{確|たし}かめます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att lösa problem, med ekvationer och på andra sätt.",
+  "scenarioSv": "Ni pratar om hur man löser uppgifter steg för steg.",
   "discussionPoints": [
-   "Brukar du pröva dig fram, eller vill du ha en metod?",
-   "Kan du hitta på en ekvation om något som du har köpt?",
-   "Tycker du att det är bra att böcker har facit?",
-   "Vilket problem i ditt liv skulle du vilja lösa med en ekvation?"
+   "Hur kontrollerar du att ett svar är rätt, i matematik eller i andra ämnen?",
+   "Vilket fel gör du oftast när du räknar med parenteser?",
+   "Vilka saker i vardagen tar ut varandra, till exempel något gott och något dåligt?",
+   "Tycker du om att lösa ekvationer? Varför eller varför inte?"
   ]
  },
  "standard": 2
