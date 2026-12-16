@@ -1,18 +1,20 @@
 {
  "id": "m.forsok-och-medverkan",
  "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Försök och medverkan",
- "titleJa": "{未遂|みすい}と{共犯|きょうはん}",
- "descriptionSv": "Du lär dig tala om brott som inte blev fullbordade och om brott som flera har gjort tillsammans: förberedelse, försök, anstiftan och medhjälp, och vad som händer om man ångrar sig i tid.",
- "descriptionJa": "{完成|かんせい}しなかった{犯罪|はんざい}や、{何人|なんにん}かでいっしょにした{犯罪|はんざい}について{話|はな}せるようになります。{予備|よび}、{未遂|みすい}、{教唆|きょうさ}、{幇助|ほうじょ}、そして{間|ま}に{合|あ}ううちに{思|おも}いとどまったらどうなるかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Oaktsamhet och försök till brott",
+ "titleJa": "{過失|かしつ}と{犯罪|はんざい}の{未遂|みすい}",
+ "descriptionSv": "Lär dig förklara när man kan få straff utan att ha velat något och vilka steg ett brott har innan det är klart.",
+ "descriptionJa": "{望|のぞ}んでいなくても{罰|ばつ}を{受|う}ける{場合|ばあい}と、{犯罪|はんざい}が{完成|かんせい}するまでの{段階|だんかい}を{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T02",
  "tags": [
   "juridik",
   "brott"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.uppsat-och-oaktsamhet"
+ ],
  "related": [],
  "recommendedOrder": 1400.5113,
  "words": [
@@ -58,106 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Fyra roller i ett brott",
+  "titleSv": "Utan att vilja och innan det är klart",
   "paragraphs": [
-   "Jonas har stora skulder. En kväll övertalar han sina vänner Maja och Markus att ta pengarna från kassan i en kiosk. Han uppmanar dem att göra det på natten, när kiosken är stängd. Själv vill han inte vara med på plats.",
-   "Maja och Markus planerar allt noga. De köper ett verktyg för att bryta upp dörren. Det kan räknas som förberedelse. Att flera personer bestämmer sig för att begå ett brott tillsammans kallas stämpling. För vissa allvarliga brott är redan förberedelse och stämpling straffbara.",
-   "På natten står Markus vid hörnet och håller utkik. Maja börjar bryta upp dörren, men larmet går och hon springer därifrån. Brottet blev alltså inte fullbordat, men det var ett försök. Om Maja själv hade ångrat sig och avstått innan larmet gick, hade hon inte kunnat dömas för försöket.",
-   "Vem kan få straff? Maja har gjort försöket själv. Markus har gjort sig skyldig till medhjälp, eftersom han hjälpte henne genom att hålla utkik. Jonas har anstiftat brottet; han har aldrig rört dörren, men han fick de andra att göra det. Anstiftan och medhjälp är två former av medverkan. Alla tre har alltså medverkat, och var och en blir medbrottsling till de andra."
+   "De flesta brott kräver uppsåt. Men vissa gärningar är brott även när de görs av oaktsamhet. Den som är oaktsam vill inte att något dåligt ska hända, men borde ha förstått risken. Om oaktsamheten är mycket stor talar lagen om grov oaktsamhet.",
+   "Ett vanligt exempel kommer från trafiken. En förare som kör vårdslöst, till exempel för fort förbi en skola, vill inte skada någon. Om ett barn ändå skadas kan föraren dömas för vållande till kroppsskada. Om ingen har gjort något fel och ingen kunde förutse det som hände, är det i stället en olyckshändelse. Då har inget brott begåtts.",
+   "Ett brott kan också vara straffbart innan det är klart. Lagen skiljer mellan flera steg. Det första är förberedelse, till exempel när någon köper verktyg för att bryta upp en dörr. Om flera personer tillsammans bestämmer sig för att begå brottet kallas det stämpling.",
+   "Nästa steg är försök. Då har någon börjat begå brottet, men det blev inte klart, kanske för att polisen kom i tid. Brottet är fullbordat först när allt som lagen kräver har hänt.",
+   "Förberedelse och stämpling är bara straffbara för vissa allvarliga brott. Försök är straffbart för fler brott, men straffet blir ofta lägre än för ett fullbordat brott."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gjorde Jonas?",
+    "promptSv": "Vad gäller för den som är oaktsam?",
     "options": [
-     "Han övertalade sina vänner att ta pengarna",
-     "Han bröt upp dörren",
-     "Han höll utkik vid hörnet",
-     "Han ringde polisen"
+     "Hon ville att något skulle hända",
+     "Hon borde ha förstått risken",
+     "Hon har alltid begått ett brott",
+     "Hon kunde inte förutse något"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En kväll övertalar han sina vänner Maja och Markus att ta pengarna …",
-    "explanationJa": "{彼|かれ}は{友人|ゆうじん}たちを{説得|せっとく}しました。"
+    "correctIndex": 1,
+    "explanationSv": "Den som är oaktsam vill inte att något dåligt ska hända, men borde ha förstått risken.",
+    "explanationJa": "{過失|かしつ}のある{人|ひと}は、{悪|わる}いことを{望|のぞ}んではいませんが、{危険|きけん}に{気|き}づくべきでした。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad kallas det när flera bestämmer sig för att begå ett brott tillsammans?",
-    "options": [
-     "Stämpling",
-     "Medhjälp",
-     "Försök",
-     "Nödvärn"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Att flera personer bestämmer sig för att begå ett brott tillsammans kallas stämpling.",
-    "explanationJa": "{一緒|いっしょ}に{犯罪|はんざい}をすると{決|き}めることは「{共謀|きょうぼう}」です。"
+    "focus": "detail",
+    "statementSv": "Vid en olyckshändelse har någon begått ett brott.",
+    "correct": false,
+    "explanationSv": "Då har inget brott begåtts.",
+    "explanationJa": "{不慮|ふりょ}の{事故|じこ}では、{誰|だれ}も{犯罪|はんざい}を{犯|おか}していません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blev brottet inte fullbordat?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när flera personer tillsammans bestämmer sig för att begå ett brott?",
     "options": [
-     "Jonas ändrade sig",
-     "Larmet gick och Maja sprang därifrån",
-     "Markus ringde polisen",
-     "De hittade inga pengar"
+     "Stämpling",
+     "Försök",
+     "Vållande",
+     "Förberedelse"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Maja börjar bryta upp dörren, men larmet går och hon springer därifrån.",
-    "explanationJa": "{警報|けいほう}が{鳴|な}って、マヤは{逃|に}げたからです。"
+    "correctIndex": 0,
+    "explanationSv": "Om flera personer tillsammans bestämmer sig för att begå brottet kallas det stämpling.",
+    "explanationJa": "{何人|なんにん}かで{犯罪|はんざい}をすると{決|き}めることを「stämpling（{共謀|きょうぼう}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Om Maja hade avstått av egen vilja innan larmet gick, hade hon inte kunnat dömas för försöket.",
+    "statementSv": "Den som började bryta upp en dörr men stoppades av polisen har gjort ett försök.",
     "correct": true,
-    "explanationSv": "Om Maja själv hade ångrat sig och avstått innan larmet gick, hade hon inte kunnat dömas för försöket.",
-    "explanationJa": "{自分|じぶん}の{意思|いし}でやめていれば、{未遂|みすい}で{罰|ばっ}せられませんでした。"
+    "explanationSv": "Då har någon börjat begå brottet, men det blev inte klart, kanske för att polisen kom i tid.",
+    "explanationJa": "{犯罪|はんざい}を{始|はじ}めたが{完成|かんせい}しなかったので、{未遂|みすい}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Jonas kan inte få straff eftersom han inte var på plats.",
-    "correct": false,
-    "explanationSv": "Jonas har anstiftat brottet; han har aldrig rört dörren, men han fick de andra att göra det.",
-    "explanationJa": "ヨナスは{教唆|きょうさ}をしたので、{罰|ばっ}せられることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Försök, förberedelse och stämpling till brott är straffbara bara när det särskilt anges för brottet.",
-    "source": "Brottsbalken 23 kap. 1–2 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som frivilligt avbryter ett försök eller förhindrar att brottet fullbordas går fri från ansvar för försöket.",
-    "source": "Brottsbalken 23 kap. 3 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Straff för brott ska drabba inte bara den som utfört gärningen utan också annan som främjat den med råd eller dåd; den som förmått annan till utförandet döms för anstiftan och annars för medhjälp.",
-    "source": "Brottsbalken 23 kap. 4 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "inference",
+    "promptSv": "Vilket steg kommer först?",
+    "options": [
+     "Förberedelse",
+     "Försök",
+     "Fullbordat brott",
+     "Straff"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det första är förberedelse, till exempel när någon köper verktyg för att bryta upp en dörr.",
+    "explanationJa": "{最初|さいしょ}の{段階|だんかい}は{予備|よび}で、たとえば{道具|どうぐ}を{買|か}うことです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vem som har ansvar när flera personer är med i ett brott.",
+  "scenarioSv": "Ni diskuterar en trafikolycka och om föraren borde få straff.",
   "discussionPoints": [
-   "Ska den som anstiftar ett brott få lika strängt straff som den som utför det?",
-   "Är det rätt att straffa ett försök, fast inget hände?",
-   "Vad skulle du göra om en vän uppmanade dig att göra något olagligt?",
-   "Varför är det bra att man kan ångra sig och avstå?"
+   "Var går gränsen mellan en olyckshändelse och oaktsamhet?",
+   "Ska ett försök ge lika högt straff som ett fullbordat brott? Varför?",
+   "Ska det vara straffbart att bara planera ett brott?",
+   "Hur kan man minska vårdslös körning i trafiken?"
   ]
  },
  "standard": 2
