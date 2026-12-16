@@ -1,18 +1,20 @@
 {
  "id": "m.forundersokningens-gang",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Förundersökningens gång",
- "titleJa": "{捜査|そうさ}の{流|なが}れ",
- "descriptionSv": "Här lär du dig hur en förundersökning går till från början till slut. Du får veta vem som leder den, vilka regler polisen måste följa och vad som händer när utredningen är klar eller läggs ner.",
- "descriptionJa": "ここでは、{予備捜査|よびそうさ}が{始|はじ}めから{終|お}わりまでどのように{進|すす}むかを{学|まな}びます。{誰|だれ}が{指揮|しき}するのか、{警察|けいさつ}が{守|まも}らなければならない{決|き}まり、そして{捜査|そうさ}が{終|お}わったときや{打|う}ち{切|き}られたときに{何|なに}が{起|お}きるかがわかります。",
+ "titleJa": "{予備捜査|よびそうさ}の{流|なが}れ",
+ "descriptionSv": "Lär dig förklara hur en förundersökning inleds och leds, hur polisen samlar bevis och varför en förundersökning ibland läggs ner.",
+ "descriptionJa": "{予備捜査|よびそうさ}がどのように{始|はじ}まり{指揮|しき}されるか、{警察|けいさつ}がどうやって{証拠|しょうこ}を{集|あつ}めるか、そしてなぜ{捜査|そうさ}が{打|う}ち{切|き}られることがあるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T03",
  "tags": [
   "juridik",
   "polis"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.husrannsakan-och-beslag"
+ ],
  "related": [],
  "recommendedOrder": 1400.6071,
  "words": [
@@ -58,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från anmälan till beslut",
+  "titleSv": "Hur en förundersökning går till",
   "paragraphs": [
-   "Vad händer efter en polisanmälan? Om det finns skäl att tro att något olagligt har hänt, ska polisen inleda en förundersökning. Den leds av en förundersökningsledare. I enkla fall är det en polis.",
-   "Under utredningen ska polisen utreda vem som kan misstänkas och om bevisen räcker för att saken ska tas upp i domstol. Arbetet ska vara skyndsamt, särskilt om någon är häktad. Polisen ska också vara objektiv: man ska ta fram både det som talar för och det som talar emot att den misstänkte har gjort det.",
-   "Allt som har betydelse skrivs in i ett protokoll, till exempel förhör, spår och beslag. När utredningen är nästan klar ska polisen delge den misstänkte förundersökningen. Hen får ta del av allt material och kan be polisen komplettera utredningen, till exempel med ett förhör till.",
-   "Sedan blir protokollet underlag för beslutet om saken ska tas upp i domstol.",
-   "Men alla förundersökningar leder inte så långt. Ibland måste polisen lägga ner förundersökningen, till exempel när man inte hittar någon misstänkt. Då är saken ouppklarad. Om det senare kommer nya tips eller nya spår, kan polisen öppna utredningen igen och kanske klara upp den."
+   "När polisen får veta att ett brott kan ha skett ska de inleda en förundersökning. Det är den utredning som ska ta reda på vad som har hänt, vem som kan misstänkas och om bevisen räcker för att saken ska tas upp i domstol. Polisen ska leta efter både det som talar för och det som talar emot att en person har gjort det.",
+   "Förundersökningen leds av en förundersökningsledare. I enkla fall är det en polis, men i svårare fall leder en jurist arbetet. Förundersökningsledaren fattar de viktiga besluten, till exempel om husrannsakan.",
+   "Under utredningen har polisen flera sätt att samla bevis. Vid en kroppsvisitation undersöker polisen en persons kläder, fickor och väskor. En kroppsbesiktning är allvarligare, eftersom man då undersöker själva kroppen, till exempel genom ett blodprov.",
+   "Polisen kan också ta i beslag saker som kan bli bevis, till exempel en dator eller en telefon. Ofta handlar det om stöldgods, alltså saker som någon har tagit från andra. Varje beslag skrivs in i ett protokoll, så att man vet var och när saken hittades.",
+   "Ibland får polisen hjälp av en polishund. Hunden kan leta efter personer i skogen eller hitta saker som någon har gömt. Men alla förundersökningar leder inte till domstol. Om polisen inte hittar någon som kan misstänkas, eller om bevisen inte räcker, kan förundersökningen läggas ner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När ska polisen inleda en förundersökning?",
+    "promptSv": "Vem fattar de viktiga besluten i en förundersökning?",
     "options": [
-     "Bara när någon har erkänt",
-     "När det finns skäl att tro att något olagligt har hänt",
-     "Bara när det finns ett vittne",
-     "När en domstol säger det"
+     "Polishunden",
+     "Den misstänkta personen",
+     "Vittnena",
+     "Förundersökningsledaren"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Om det finns skäl att tro att något olagligt har hänt, ska polisen inleda en förundersökning.",
-    "explanationJa": "{違法|いほう}なことが{起|お}きたと{考|かんが}える{理由|りゆう}があるときです。"
+    "correctIndex": 3,
+    "explanationSv": "Förundersökningsledaren fattar de viktiga besluten, till exempel om husrannsakan.",
+    "explanationJa": "{重要|じゅうよう}な{決定|けってい}をするのは{捜査指揮官|そうさしきかん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Polisen ska bara leta efter bevis mot den misstänkta personen.",
+    "correct": false,
+    "explanationSv": "Polisen ska leta efter både det som talar för och det som talar emot att en person har gjort det.",
+    "explanationJa": "{警察|けいさつ}は、その{人|ひと}がやったことを{示|しめ}すものと、やっていないことを{示|しめ}すものの{両方|りょうほう}を{探|さが}さなければなりません。"
    },
    {
     "kind": "choice",
-    "id": "q2",
+    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att polisen ska vara objektiv?",
+    "promptSv": "Vilket ord passar? Polisen tar ett blodprov från en person. Det är en …",
     "options": [
-     "Polisen ska ta fram både det som talar för och emot",
-     "Polisen ska bara leta efter bevis mot den misstänkte",
-     "Polisen ska arbeta snabbt",
-     "Polisen ska skriva ett protokoll"
+     "kroppsbesiktning",
+     "kroppsvisitation",
+     "förundersökning",
+     "utredning"
     ],
     "correctIndex": 0,
-    "explanationSv": "... man ska ta fram både det som talar för och det som talar emot att den misstänkte har gjort det.",
-    "explanationJa": "{有利|ゆうり}な{点|てん}も{不利|ふり}な{点|てん}も{集|あつ}めることです。"
+    "explanationSv": "En kroppsbesiktning är allvarligare, eftersom man då undersöker själva kroppen, till exempel genom ett blodprov.",
+    "explanationJa": "{血液|けつえき}を{採|と}るなど{体|からだ}そのものを{調|しら}べることを「kroppsbesiktning（{身体検査|しんたいけんさ}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q4",
     "focus": "detail",
-    "statementSv": "Den misstänkte kan be polisen komplettera utredningen.",
+    "statementSv": "Varje beslag skrivs in i ett protokoll.",
     "correct": true,
-    "explanationSv": "Hen får ta del av allt material och kan be polisen komplettera utredningen ...",
-    "explanationJa": "{容疑者|ようぎしゃ}は{捜査|そうさ}の{補充|ほじゅう}を{求|もと}めることができます。"
+    "explanationSv": "Varje beslag skrivs in i ett protokoll, så att man vet var och när saken hittades.",
+    "explanationJa": "{押収品|おうしゅうひん}はすべて{記録|きろく}に{書|か}かれ、いつどこで{見|み}つかったかがわかるようにします。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad blir protokollet underlag för?",
-    "options": [
-     "Polisens lön",
-     "En ny polisanmälan",
-     "Beslutet om saken ska tas upp i domstol",
-     "En husrannsakan"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Sedan blir protokollet underlag för beslutet om saken ska tas upp i domstol.",
-    "explanationJa": "{裁判所|さいばんしょ}で{審理|しんり}するかどうかの{決定|けってい}です。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En ouppklarad sak kan aldrig utredas igen.",
-    "correct": false,
-    "explanationSv": "Om det senare kommer nya tips eller nya spår, kan polisen öppna utredningen igen ...",
-    "explanationJa": "{新|あたら}しい{情報|じょうほう}があれば{再開|さいかい}できます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En förundersökning inleds när det finns anledning att anta att ett brott har begåtts. Den ska utreda vem som skäligen kan misstänkas och om det finns tillräckliga skäl för åtal. Den inleds av polisen eller åklagaren, och åklagaren tar över ledningen när saken inte är av enkel beskaffenhet och någon är skäligen misstänkt.",
-    "source": "Rättegångsbalken 23 kap. 1–3 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Omständigheter som talar både för och emot den misstänkte ska beaktas. Förundersökningen ska bedrivas skyndsamt och läggas ner när det inte längre finns anledning att fortsätta den.",
-    "source": "Rättegångsbalken 23 kap. 4 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den misstänkte ska delges misstanke vid förhör och få tillfälle att ta del av utredningen och begära komplettering innan åtal beslutas.",
-    "source": "Rättegångsbalken 23 kap. 18 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Protokoll ska föras över det som har betydelse för utredningen.",
-    "source": "Rättegångsbalken 23 kap. 21 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Vad kan hända om bevisen inte räcker?",
+    "options": [
+     "Förundersökningen kan läggas ner",
+     "Saken går direkt till domstol",
+     "Polisen måste ta en polishund",
+     "Den misstänkta personen döms ändå"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om polisen inte hittar någon som kan misstänkas, eller om bevisen inte räcker, kan förundersökningen läggas ner.",
+    "explanationJa": "{証拠|しょうこ}が{足|た}りなければ、{予備捜査|よびそうさ}は{打|う}ち{切|き}られることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur en förundersökning går till och om varför vissa saker förblir ouppklarade.",
+  "scenarioSv": "Ni pratar om hur polisen arbetar för att lösa ett brott.",
   "discussionPoints": [
-   "Varför är det viktigt att polisen är objektiv?",
-   "Varför tror du att lagen säger att en förundersökning ska vara skyndsam?",
-   "Hur skulle du känna dig om din polisanmälan lades ner?",
-   "Känner du till någon sak som var ouppklarad i många år?"
+   "Vad tror du är det svåraste i en förundersökning?",
+   "Varför ska polisen leta efter bevis både för och emot den misstänkta personen?",
+   "Vad tycker du om att polisen får ta saker i beslag?",
+   "Har du sett en polishund arbeta? Vad gjorde den?"
   ]
  },
  "standard": 2
