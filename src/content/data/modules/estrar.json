@@ -1,18 +1,20 @@
 {
  "id": "m.estrar",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Estrar",
- "titleJa": "エステル",
- "descriptionSv": "Lär dig hur en ester bildas av en syra och en alkohol, varför många estrar doftar frukt och hur de används som smak i godis, i luftfräschare och som lösningsmedel.",
- "descriptionJa": "エステルが{酸|さん}とアルコールからどのようにできるのか、なぜ{多|おお}くのエステルが{果物|くだもの}の{香|かお}りがするのか、そしてお{菓子|かし}の{香料|こうりょう}や{芳香剤|ほうこうざい}、{溶剤|ようざい}としてどう{使|つか}われるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Estrar och socker",
+ "titleJa": "エステルと{糖|とう}",
+ "descriptionSv": "Lär dig förklara hur estrar bildas och var de finns, och varför frukt både doftar gott och smakar sött.",
+ "descriptionJa": "エステルがどのようにでき、どこにあるかを{説明|せつめい}し、{果物|くだもの}がいい{香|かお}りと{甘|あま}い{味|あじ}をもつ{理由|りゆう}を{理解|りかい}できるようになります。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
   "organisk kemi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.karboxylsyror"
+ ],
  "related": [],
  "recommendedOrder": 3410.6196999999997,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Doften av päron",
+  "titleSv": "Doft och sötma",
   "paragraphs": [
-   "Oskar jobbar på en fabrik som gör godis. – Vet du varför det här godiset doftar päron? frågar han. Det finns inget päron i det. Doften kommer från en ester.",
-   "Estrar är ämnen som bildas av en karboxylsyra och en alkohol. Många små estrar är flyktiga, så de blir lätt till gas och når vår näsa. Det är därför de doftar så tydligt. I naturen ger estrar arom åt till exempel bananer, päron och jordgubbar.",
-   "På fabriken gör man förestring i stora tankar. Man blandar syran och alkoholen, värmer och tillsätter en katalysator. Då bildas estern och vatten. Den syntetiska estern är samma ämne som det i frukten.",
-   "Smakämnen av estrar finns inte bara i godis utan också i läsk. Doftljus och luftfräschare innehåller också estrar. Vax från bin är också en ester, men en mycket stor, och därför doftar det inte lika mycket.",
-   "Vissa estrar är bra lösningsmedel. Oskars dotter tar bort nagellack med ett medel som innehåller en ester. – Det luktar lite som godis, säger hon. – Ja, det är kemi, svarar Oskar."
+   "När man äter en mogen banan känner man både doft och söt smak. Det kommer från två olika sorters ämnen. Doften kommer från estrar, och den söta smaken kommer från socker.",
+   "En ester bildas vid en förestring, när en karboxylsyra och en alkohol reagerar med varandra. Samtidigt bildas vatten. Många små estrar blir lätt till gas och når därför vår näsa. Det är estrar som ger päron, bananer och många blommor deras doft.",
+   "Estrar kan också tillverkas i fabrik. Syntetiska estrar används som smakämnen i godis och läsk. De finns i luftfräschare och i många doftljus, och i nagellack finns estrar som gör att färgen torkar snabbt. Det är därför nagellack luktar så starkt.",
+   "Alla estrar är inte små. Vax från bin är en ester av en lång karboxylsyra och en lång alkohol. Det är fast, släpper inte in vatten och blir mjukt när det blir varmt. Därför kan man göra ljus av det. Det finns också ett tunt lager vax på många frukter, till exempel äpplen.",
+   "Den söta smaken i frukt kommer mest från fruktsocker och druvsocker. Fruktsocker är det sötaste naturliga sockret. Druvsocker går snabbt ut i blodet, och därför äter vissa idrottare det under en lång tävling. Vanligt socker består av en molekyl druvsocker och en molekyl fruktsocker som sitter ihop. I Sverige görs det mesta av sockret av sockerbetor från Skåne."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varifrån kommer doften av päron i godiset?",
+    "promptSv": "Varifrån kommer doften av en banan?",
     "options": [
-     "Från riktiga päron",
-     "Från en ester",
-     "Från socker",
+     "Från fruktsocker",
+     "Från druvsocker",
+     "Från estrar",
      "Från vax"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det finns inget päron i det. Doften kommer från en ester.",
-    "explanationJa": "エステルから{来|き}ています。"
+    "correctIndex": 2,
+    "explanationSv": "Doften kommer från estrar, och den söta smaken kommer från socker.",
+    "explanationJa": "バナナの{香|かお}りはエステルから、{甘|あま}い{味|あじ}は{糖|とう}から{来|き}ます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför doftar små estrar så tydligt?",
-    "options": [
-     "De är tunga",
-     "De är röda",
-     "De är flyktiga och når näsan",
-     "De innehåller salt"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Många små estrar är flyktiga, så de blir lätt till gas och når vår näsa.",
-    "explanationJa": "{揮発|きはつ}しやすく、{鼻|はな}に{届|とど}くからです。"
+    "focus": "detail",
+    "statementSv": "Vid en förestring bildas det också vatten.",
+    "correct": true,
+    "explanationSv": "Samtidigt bildas vatten.",
+    "explanationJa": "エステル{化|か}では、{同時|どうじ}に{水|みず}もできます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad bildas vid förestringen?",
+    "promptSv": "Varför luktar nagellack starkt?",
     "options": [
-     "En alkohol och socker",
-     "En ester och vatten",
-     "Koldioxid och vatten",
-     "Vax och salt"
+     "Det innehåller estrar",
+     "Det innehåller socker",
+     "Det innehåller vax",
+     "Det har en stark färg"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Då bildas estern och vatten.",
-    "explanationJa": "エステルと{水|みず}ができます。"
+    "correctIndex": 0,
+    "explanationSv": "Det är därför nagellack luktar så starkt.",
+    "explanationJa": "マニキュアには、{色|いろ}を{早|はや}く{乾|かわ}かすエステルが{入|はい}っているので、においが{強|つよ}いです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "inference",
-    "statementSv": "Den syntetiska estern är ett annat ämne än estern i frukten.",
-    "correct": false,
-    "explanationSv": "Den syntetiska estern är samma ämne som det i frukten.",
-    "explanationJa": "{合成|ごうせい}したエステルは{果物|くだもの}のものと{同|おな}じ{物質|ぶっしつ}です。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Hon tände ett … som doftade kanel.”",
+    "options": [
+     "vax",
+     "smakämne",
+     "nagellack",
+     "doftljus"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "De finns i luftfräschare och i många doftljus, och i nagellack finns estrar som gör att färgen torkar snabbt.",
+    "explanationJa": "{燃|も}えると{香|かお}りがするろうそくは「doftljus（アロマキャンドル）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Vax från bin är en ester.",
+    "focus": "inference",
+    "statementSv": "Vanligt socker innehåller både druvsocker och fruktsocker.",
     "correct": true,
-    "explanationSv": "Vax från bin är också en ester, men en mycket stor.",
-    "explanationJa": "ミツバチのろうもエステルです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En ester bildas av en karboxylsyra och en alkohol, och samtidigt bildas vatten (förestring). Ofta används svavelsyra som katalysator.",
-    "source": "Nationalencyklopedin, uppslagen ”estrar” och ”förestring”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Många fruktdofter beror på estrar, till exempel isoamylacetat i banan och propylacetat och hexylacetat i päron. Syntetiskt framställda estrar är kemiskt identiska med de naturliga.",
-    "source": "Nationalencyklopedin, uppslaget ”estrar”; Livsmedelsverket, om aromer",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bivax består till stor del av estrar av långa fettsyror och långa alkoholer. Etylacetat är en ester som används som lösningsmedel, bland annat i vissa medel för att ta bort nagellack. Personerna i texten är påhittade.",
-    "source": "Nationalencyklopedin, uppslagen ”vax” och ”etylacetat”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Vanligt socker består av en molekyl druvsocker och en molekyl fruktsocker som sitter ihop.",
+    "explanationJa": "ふつうの{砂糖|さとう}は、ブドウ{糖|とう}と{果糖|かとう}が{一|ひと}つずつつながってできています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om dofter och smaker i vardagen.",
+  "scenarioSv": "Ni pratar om dofter och söta smaker.",
   "discussionPoints": [
-   "Vilken doft tycker du bäst om?",
-   "Spelar det någon roll för dig om ett smakämne är naturligt eller syntetiskt?",
-   "Har du luftfräschare eller doftljus hemma?",
-   "Vilken frukt doftar mest, tycker du?"
+   "Vilken doft tycker du mest om?",
+   "Använder du doftljus eller luftfräschare hemma? Varför?",
+   "Föredrar du naturliga eller syntetiska smakämnen? Spelar det någon roll?",
+   "Vilken frukt tycker du är sötast?"
   ]
  },
  "standard": 2
