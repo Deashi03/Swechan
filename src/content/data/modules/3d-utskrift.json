@@ -1,19 +1,20 @@
 {
  "id": "m.3d-utskrift",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "3D-utskrift",
- "titleJa": "3Dプリント",
- "descriptionSv": "Hur en 3D-skrivare fungerar och hur man använder den i vardagen, till exempel på biblioteket: hur ett föremål byggs lager för lager, vad som kan gå fel och hur additiv tillverkning skiljer sig från att fräsa eller gjuta.",
- "descriptionJa": "3Dプリンターのしくみと、{図書館|としょかん}などでの{日常|にちじょう}の{使|つか}い{方|かた}：{物|もの}が{一層|いっそう}ずつ{作|つく}られる{様子|ようす}、{失敗|しっぱい}しやすい{点|てん}、そして{積層造形|せきそうぞうけい}がフライス{加工|かこう}や{鋳造|ちゅうぞう}とどう{違|ちが}うかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "3D-utskrift och montering",
+ "titleJa": "3Dプリントと{組|く}み{立|た}て",
+ "descriptionSv": "Lär dig förklara hur en 3D-skrivare bygger föremål och hur produkter sätts ihop i fabriken och hemma.",
+ "descriptionJa": "3Dプリンターがどのように{物|もの}を{作|つく}るか、そして{製品|せいひん}が{工場|こうじょう}や{家|いえ}でどのように{組|く}み{立|た}てられるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T04",
  "tags": [
   "teknik",
-  "tillverkning",
-  "3d-utskrift"
+  "industri"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.formsprutning"
+ ],
  "related": [],
  "recommendedOrder": 4010.6291,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "3D-skrivaren på biblioteket",
+  "titleSv": "Att bygga upp och sätta ihop",
   "paragraphs": [
-   "Det är lördag, och Yuki går till stadsbiblioteket. Där finns en 3D-skrivare som alla får använda gratis. En liten del av plast i Yukis diskmaskin är trasig. Det finns ingen reservdel att köpa, så hon vill skriva ut en ny del själv.",
-   "Hemma har hon laddat ner en fil med en modell av delen. Per, som arbetar på biblioteket, hjälper henne att föra över filen till skrivaren. Sedan väljer de filament av vit plast.",
-   "Skrivaren värmer munstycket, och plasten smälter. Munstycket rör sig fram och tillbaka och lägger plasten på byggplattan, lager för lager. – Delen har en kant som hänger i luften, säger Per. Därför bygger skrivaren stödmaterial under den.",
-   "3D-utskriften tar två timmar. Första gången misslyckas den, eftersom delen lossnar från byggplattan. Andra gången går det bra. Per förklarar att det här kallas additiv tillverkning: man lägger till material i stället för att fräsa bort det.",
-   "– Företag använder 3D-skrivare för att göra en prototyp innan de börjar massproducera, säger Per. Inom vården kan man skräddarsy hjälpmedel för en viss patient. Hemma sätter Yuki in den nya delen i diskmaskinen. Den passar perfekt."
+   "Det finns två sätt att ge material en form. Man kan ta bort material från ett större stycke, som när man fräser eller svarvar. Eller så kan man lägga till material, lager för lager. Det kallas additiv tillverkning, och den mest kända metoden är 3D-utskrift.",
+   "En 3D-skrivare bygger föremålet på en byggplatta. Skrivaren smälter en tråd av plast och lägger ut den som en tunn sträng, ett lager i taget. En 3D-utskrift av en liten figur kan ta flera timmar. Skrivaren kan inte lägga plast på tomma luften, och därför bygger den stödmaterial under delar som sticker ut. Efteråt bryter man bort stödet.",
+   "Det stora värdet med 3D-utskrift är att man kan skräddarsy saker. Ett sjukhus kan till exempel skriva ut ett handtag som passar exakt för en viss patients hand. Man behöver ingen dyr form, så det lönar sig även om man bara vill ha en enda sak.",
+   "De flesta produkter består ändå av många delar som måste sättas ihop. Montering är ofta det sista steget i en fabrik. I bilfabriker rör sig bilarna på ett löpande band, och vid varje plats gör en person eller en robot en liten del av arbetet.",
+   "Ibland gör kunden själv monteringen. Många möbler säljs i platta paket, som är lätta att få in i bilen och billiga att transportera. Hemma får man sätta ihop möbeln efter en ritning. Den som inte vill det kan ofta betala lite mer och få möbeln färdigmonterad."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför vill Yuki skriva ut en del?",
-    "options": [
-     "Hon vill göra en present",
-     "Det finns ingen reservdel att köpa",
-     "Hon ska sälja delar",
-     "Hennes lärare har sagt det"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det finns ingen reservdel att köpa, så hon vill skriva ut en ny del själv.",
-    "explanationJa": "{買|か}える{交換|こうかん}{部品|ぶひん}がないからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad lägger munstycket plasten på?",
+    "promptSv": "Vad är additiv tillverkning?",
     "options": [
-     "Bordet",
-     "Filamentet",
-     "Diskmaskinen",
-     "Byggplattan"
+     "Att ta bort material från ett stort stycke",
+     "Att sätta ihop möbler",
+     "Att packa möbler i platta paket",
+     "Att lägga till material lager för lager"
     ],
     "correctIndex": 3,
-    "explanationSv": "Munstycket rör sig fram och tillbaka och lägger plasten på byggplattan, lager för lager.",
-    "explanationJa": "ノズルはプラスチックをビルドプレートの{上|うえ}に{重|かさ}ねていきます。"
+    "explanationSv": "Eller så kan man lägga till material, lager för lager.",
+    "explanationJa": "あるいは、{材料|ざいりょう}を{一層|いっそう}ずつ{加|くわ}えていくこともできます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Stödmaterialet blir en del av den färdiga figuren.",
+    "correct": false,
+    "explanationSv": "Efteråt bryter man bort stödet.",
+    "explanationJa": "{後|あと}でサポート{材|ざい}を{折|お}って{取|と}り{除|のぞ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför bygger skrivaren stödmaterial?",
+    "promptSv": "Var byggs föremålet upp i en 3D-skrivare?",
     "options": [
-     "Plasten är för varm",
-     "Filamentet är vitt",
-     "Delen har en kant som hänger i luften",
-     "Delen är för liten"
+     "På det löpande bandet",
+     "I ett platt paket",
+     "På byggplattan",
+     "I stödmaterialet"
     ],
     "correctIndex": 2,
-    "explanationSv": "Delen har en kant som hänger i luften … Därför bygger skrivaren stödmaterial under den.",
-    "explanationJa": "{宙|ちゅう}に{浮|う}いた{部分|ぶぶん}があるからです。"
+    "explanationSv": "En 3D-skrivare bygger föremålet på en byggplatta.",
+    "explanationJa": "3Dプリンターは、ビルドプレートの{上|うえ}に{物|もの}を{作|つく}っていきます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "3D-utskriften lyckas första gången.",
-    "correct": false,
-    "explanationSv": "Första gången misslyckas den, eftersom delen lossnar från byggplattan.",
-    "explanationJa": "{一回目|いっかいめ}は{部品|ぶひん}がプレートからはがれて{失敗|しっぱい}しました。"
+    "focus": "inference",
+    "promptSv": "Varför passar 3D-utskrift för ett handtag till en viss patient?",
+    "options": [
+     "Det går snabbare än montering",
+     "Det kräver ett löpande band",
+     "Det kommer i ett platt paket",
+     "Man kan skräddarsy det utan en dyr form"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man behöver ingen dyr form, så det lönar sig även om man bara vill ha en enda sak.",
+    "explanationJa": "{高|たか}い{型|かた}が{要|い}らないので、{一|ひと}つだけ{欲|ほ}しい{場合|ばあい}でも{割|わり}に{合|あ}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den nya delen fungerar i diskmaskinen.",
+    "statementSv": "Möbler i platta paket är ofta billigare att transportera.",
     "correct": true,
-    "explanationSv": "Hemma sätter Yuki in den nya delen i diskmaskinen. Den passar perfekt.",
-    "explanationJa": "{新|あたら}しい{部品|ぶひん}はぴったり{合|あ}いました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "3D-skrivare används inom vården, till exempel för att tillverka hjälpmedel som är anpassade efter en viss patient.",
-    "source": "Nationalencyklopedin, uppslagsordet 3D-skrivare; regionernas verksamhet för medicinsk teknik",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "Många möbler säljs i platta paket, som är lätta att få in i bilen och billiga att transportera.",
+    "explanationJa": "{多|おお}くの{家具|かぐ}はフラットパックで{売|う}られていて、{車|くるま}に{積|つ}みやすく、{運|はこ}ぶのも{安|やす}いです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om 3D-skrivare och om att laga eller tillverka saker själv.",
+  "scenarioSv": "Ni pratar om att tillverka och sätta ihop saker.",
   "discussionPoints": [
-   "Har du sett en 3D-skrivare? Var?",
+   "Har du satt ihop en möbel från ett platt paket? Hur gick det?",
    "Vad skulle du vilja skriva ut med en 3D-skrivare?",
-   "Lagar du hellre en sak eller köper du en ny? Varför?",
-   "Vilka saker skulle det vara bra att skräddarsy?"
+   "Skulle du betala mer för att få en möbel färdigmonterad?",
+   "Vilka saker tycker du borde skräddarsys för varje person?"
   ]
  },
  "standard": 2
