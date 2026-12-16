@@ -45562,7 +45562,7 @@
   {
    "id": "m.regioners-ansvar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Regioners ansvar",
    "titleJa": "{広域|こういき}{自治体|じちたい}の{責任|せきにん}",
    "descriptionSv": "Du lär dig vad en region är och vad den ansvarar för, framför allt sjukvården, och hur regionens politiker väljs och styr.",
@@ -45574,7 +45574,9 @@
     "vård"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kommunstyrelse-och-namnder"
+   ],
    "related": [],
    "recommendedOrder": 1300.5204,
    "words": [
@@ -57551,20 +57553,20 @@
   {
    "id": "m.gronomraden",
    "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Grönområden",
-   "titleJa": "{緑地|りょくち}",
-   "descriptionSv": "Lär dig prata om parker, natur och odling i och nära staden, och om varför grönområden är viktiga för både människor, djur och växter.",
-   "descriptionJa": "{町|まち}の{中|なか}や{近|ちか}くにある{公園|こうえん}、{自然|しぜん}、{菜園|さいえん}について、そしてなぜ{緑地|りょくち}が{人|ひと}にも{動物|どうぶつ}にも{植物|しょくぶつ}にも{大切|たいせつ}なのかについて{話|はな}せるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Stadens kvarter och grönytor",
+   "titleJa": "{町|まち}の{街区|がいく}と{緑地|りょくち}",
+   "descriptionSv": "Lär dig beskriva hur en stadsdel planeras, från kvarteren och gatorna till grönytorna.",
+   "descriptionJa": "{街区|がいく}や{通|とお}りから{緑地|りょくち}まで、{町|まち}の{地区|ちく}がどう{計画|けいかく}されるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "natur"
+    "kommun",
+    "stad"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.gator-och-kvarter"
+   ],
    "related": [],
    "recommendedOrder": 1700.5199,
    "words": [
@@ -57613,22 +57615,23 @@
    "bodyFile": "gronomraden.json"
   },
   {
-   "id": "m.fo-209",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Bostads- & stadsplanering, fortsättning 1 (utkast)",
-   "titleJa": "{緑地|りょくち}",
-   "descriptionSv": "Lär dig prata om parker, natur och odling i och nära staden, och om varför grönområden är viktiga för både människor, djur och växter.",
-   "descriptionJa": "{町|まち}の{中|なか}や{近|ちか}くにある{公園|こうえん}、{自然|しぜん}、{菜園|さいえん}について、そしてなぜ{緑地|りょくち}が{人|ひと}にも{動物|どうぶつ}にも{植物|しょくぶつ}にも{大切|たいせつ}なのかについて{話|はな}せるようになります。",
+   "id": "m.natur-och-odling-i-staden",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Natur och odling i staden",
+   "titleJa": "{町|まち}の{自然|しぜん}と{菜園|さいえん}",
+   "descriptionSv": "Lär dig beskriva hur städer skyddar och skapar natur och diskutera hur man väger bostäder mot grönt.",
+   "descriptionJa": "{町|まち}がどのように{自然|しぜん}を{守|まも}り、{作|つく}っているかを{説明|せつめい}し、{住宅|じゅうたく}と{緑|みどり}のどちらを{優先|ゆうせん}するかを{話|はな}し{合|あ}えるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
+    "kommun",
     "stad",
-    "stadsplanering",
     "natur"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.gronomraden"
+   ],
    "related": [],
    "recommendedOrder": 1700.5209,
    "words": [
@@ -57674,7 +57677,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-209.json"
+   "bodyFile": "natur-och-odling-i-staden.json"
   },
   {
    "id": "m.trafikplanering",
