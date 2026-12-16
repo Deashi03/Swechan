@@ -1,19 +1,20 @@
 {
  "id": "m.bjalklag",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Bjälklag",
  "titleJa": "{床組|ゆかぐ}み",
- "descriptionSv": "Vad som finns mellan två våningar: hur golv och tak är uppbyggda, varför golv kan knarra och svikta och hur man dämpar ljud mellan våningarna.",
- "descriptionJa": "{上下|じょうげ}の{階|かい}の{間|あいだ}にあるもの：{床|ゆか}と{天井|てんじょう}がどのように{作|つく}られているか、なぜ{床|ゆか}がきしんだりたわんだりするのか、そして{階|かい}の{間|あいだ}の{音|おと}をどう{和|やわ}らげるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur golvet mellan två våningar är byggt, hur tyngden förs vidare genom huset och varför man stöttar upp det under ett bygge.",
+ "descriptionJa": "{二|ふた}つの{階|かい}の{間|あいだ}の{床|ゆか}がどのように{作|つく}られているか、{重|おも}さが{家|いえ}の{中|なか}をどう{伝|つた}わるか、そして{工事|こうじ}{中|ちゅう}になぜ{床|ゆか}を{支|ささ}えるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T01",
  "tags": [
-  "bygg",
-  "hus",
-  "teknik"
+  "byggteknik",
+  "hus"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.barande-vaggar"
+ ],
  "related": [],
  "recommendedOrder": 4110.6007,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Det knarrar på övervåningen",
+  "titleSv": "Mellan två våningar",
   "paragraphs": [
-   "Sofia och Omar har köpt ett gammalt hus i Västerås. Huset har två våningsplan, och bjälklaget mellan dem är av trä. När barnen springer på övervåningen hörs det tydligt i köket.",
-   "Golvet på övervåningen knarrar, och i ett rum sviktar det när man går. Omar lyfter upp den gamla parketten. Under den ligger ett undergolv av brädor, och under brädorna ser han bjälkarna. – Två bjälkar har blivit fuktiga och svaga, säger han.",
-   "En snickare kommer och byter de dåliga bjälkarna. Han lägger också ett nytt undergolv av skivor som klarar mer tyngd. Mellan bjälkarna lägger han ljudisolering för att dämpa stegljuden.",
-   "Sofia vill ha golvvärme i badrummet på övervåningen. Snickaren säger att det går bra, men att golvet blir lite högre. – Takhöjden blir några centimeter lägre, men det märks inte, säger han.",
-   "Till sist vill de göra trappan bredare. Då måste trapphålet bli större, och snickaren sätter in en extra bjälke runt hålet. Han sätter också upp ett nytt innertak i köket. Nu är det tyst i huset, även när barnen leker."
+   "I ett hus med flera våningar måste något skilja våningarna åt. Den delen kallas bjälklag. Bjälklaget är golv för våningen ovanför och innertak för våningen under. Det är en viktig del av husets bärande konstruktion, eftersom det tar emot lasten från människor, möbler och väggar och för den vidare till väggarna och pelarna.",
+   "I äldre trähus består bjälklaget av bjälkar, alltså långa och tjocka bitar trä som går från vägg till vägg. Ovanpå bjälkarna ligger ett undergolv av brädor eller skivor, och på det lägger man det golv som man ser, till exempel parkett. Under bjälkarna sitter innertaket i rummet nedanför. I nya hus med många lägenheter är bjälklaget i stället ofta en tjock platta av betong.",
+   "Ibland räcker inte bjälkarna till. Om ett rum ska bli större och en vägg ska bort, kan man behöva en balk av stål eller trä som bär lasten över den nya öppningen. En balk ligger ner och bär det som finns ovanför, medan en pelare står upp.",
+   "Hur stor balken måste vara beror på materialets hållfasthet, alltså hur mycket kraft det klarar innan det går sönder. Stål har hög hållfasthet, så en balk av stål kan vara smalare än en balk av trä som bär samma last. Den som räknar på detta måste också tänka på att ett bjälklag inte får röra sig för mycket när man går på det.",
+   "Under ett bygge stöttar man ofta bjälklaget med tillfälliga pelare. Då kan man ta bort en vägg eller byta en bjälke utan att golvet ovanför sjunker. Pelarna får inte tas bort förrän den nya balken sitter på plats."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är bjälklaget i Sofia och Omars hus gjort av?",
+    "promptSv": "Vad ligger ovanpå bjälkarna i ett äldre trähus?",
     "options": [
-     "Trä",
-     "Betong",
-     "Stål",
-     "Tegel"
+     "Ett innertak",
+     "En platta av betong",
+     "Ett undergolv",
+     "En balk av stål"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Huset har två våningsplan, och bjälklaget mellan dem är av trä.",
-    "explanationJa": "{二|ふた}つの{階|かい}の{間|あいだ}の{床組|ゆかぐ}みは{木|き}でできています。"
+    "correctIndex": 2,
+    "explanationSv": "Ovanpå bjälkarna ligger ett undergolv av brädor eller skivor, och på det lägger man det golv som man ser, till exempel parkett.",
+    "explanationJa": "{梁|はり}の{上|うえ}には{板|いた}などの{床下地|ゆかしたじ}があり、その{上|うえ}にフローリングなどの{見|み}える{床|ゆか}を{張|は}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sviktar golvet i ett av rummen?",
-    "options": [
-     "Två bjälkar har blivit fuktiga och svaga",
-     "Parketten är för tjock",
-     "Barnen har sprungit för mycket",
-     "Golvvärmen är trasig"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "– Två bjälkar har blivit fuktiga och svaga, säger han.",
-    "explanationJa": "{梁|はり}が{二本|にほん}、{湿気|しっけ}で{弱|よわ}くなっているからです。"
+    "focus": "detail",
+    "statementSv": "I nya hus med många lägenheter är bjälklaget ofta en platta av betong.",
+    "correct": true,
+    "explanationSv": "I nya hus med många lägenheter är bjälklaget i stället ofta en tjock platta av betong.",
+    "explanationJa": "{新|あたら}しい{集合|しゅうごう}{住宅|じゅうたく}では、{床組|ゆかぐ}みはたいてい{厚|あつ}いコンクリートの{板|いた}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför lägger snickaren ljudisolering mellan bjälkarna?",
+    "promptSv": "Vilket ord passar? Under bygget … man bjälklaget med tillfälliga pelare.",
     "options": [
-     "För att dämpa stegljuden",
-     "För att golvet ska bli varmare",
-     "För att bjälkarna ska bli starkare",
-     "För att takhöjden ska bli högre"
+     "river",
+     "stöttar",
+     "lägger",
+     "målar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Mellan bjälkarna lägger han ljudisolering för att dämpa stegljuden.",
-    "explanationJa": "{足音|あしおと}を{和|やわ}らげるためです。"
+    "correctIndex": 1,
+    "explanationSv": "Under ett bygge stöttar man ofta bjälklaget med tillfälliga pelare.",
+    "explanationJa": "「stötta」は、{落|お}ちないように{一時的|いちじてき}に{支|ささ}えることです。{工事|こうじ}{中|ちゅう}は{仮|かり}の{柱|はしら}で{床組|ゆかぐ}みを{支|ささ}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Med golvvärme blir takhöjden i badrummet lite lägre.",
-    "correct": true,
-    "explanationSv": "– Takhöjden blir några centimeter lägre, men det märks inte, säger han.",
-    "explanationJa": "{天井|てんじょう}の{高|たか}さが{数|すう}センチ{低|ひく}くなります。"
+    "focus": "inference",
+    "statementSv": "En balk av trä kan vara smalare än en balk av stål som bär samma last.",
+    "correct": false,
+    "explanationSv": "Stål har hög hållfasthet, så en balk av stål kan vara smalare än en balk av trä som bär samma last.",
+    "explanationJa": "{鋼|はがね}のほうが{強度|きょうど}が{高|たか}いので、{細|ほそ}くてよいのは{鋼|はがね}の{梁|はり}のほうです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Trapphålet blir mindre när trappan blir bredare.",
-    "correct": false,
-    "explanationSv": "Då måste trapphålet bli större, och snickaren sätter in en extra bjälke runt hålet.",
-    "explanationJa": "{階段|かいだん}の{開口部|かいこうぶ}は{大|おお}きくなります。"
+    "promptSv": "Varför stöttar man bjälklaget innan man byter en bjälke?",
+    "options": [
+     "Annars blir parketten smutsig",
+     "Annars blir innertaket mörkt",
+     "Annars blir balken för tung",
+     "Annars kan golvet ovanför sjunka"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då kan man ta bort en vägg eller byta en bjälke utan att golvet ovanför sjunker.",
+    "explanationJa": "{仮|かり}の{柱|はしら}で{支|ささ}えておけば、{上|うえ}の{床|ゆか}が{下|さ}がらずに{壁|かべ}を{取|と}り{除|のぞ}いたり{梁|はり}を{替|か}えたりできます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ljud och golv i hus och lägenheter.",
+  "scenarioSv": "Ni pratar om golv, tak och ljud mellan våningar där ni bor.",
   "discussionPoints": [
-   "Hör du stegljud från grannar där du bor?",
-   "Vad kan man göra för att dämpa ljud i en lägenhet?",
-   "Vill du hellre ha golvvärme eller element?",
-   "Vilket golv tycker du bäst om: parkett, klinker eller något annat?"
+   "Hör du grannarna på våningen ovanför? Vad tror du att det beror på?",
+   "Vilket golv tycker du bäst om: parkett, klinker eller något annat?",
+   "Har du sett bjälkar i taket i ett gammalt hus? Var?",
+   "Vad skulle du vilja ändra i din bostad om du fick bygga om?"
   ]
  },
  "standard": 2
