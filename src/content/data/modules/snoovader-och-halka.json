@@ -1,19 +1,20 @@
 {
  "id": "m.snoovader-och-halka",
  "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Snöoväder och halka",
- "titleJa": "{大雪|おおゆき}と{路面凍結|ろめんとうけつ}",
- "descriptionSv": "Lär dig berätta om snöoväder och snökaos, förstå hur blixthalka uppstår och prata om hur man tar sig fram säkert på vintern.",
- "descriptionJa": "{大雪|おおゆき}の{悪天候|あくてんこう}や{大混乱|だいこんらん}について{話|はな}せるようになり、{急|きゅう}な{路面凍結|ろめんとうけつ}がどうして{起|お}こるのかを{理解|りかい}し、{冬|ふゆ}に{安全|あんぜん}に{移動|いどう}する{方法|ほうほう}について{話|はな}せるようになります。",
+ "titleJa": "{吹雪|ふぶき}と{凍結|とうけつ}",
+ "descriptionSv": "Lär dig ord för farligt väder, vädervarningar och vad som händer när ett snöoväder eller en torka slår till.",
+ "descriptionJa": "{危険|きけん}な{天気|てんき}や{気象警報|きしょうけいほう}、{吹雪|ふぶき}や{干|かん}ばつのときに{起|お}こることを{表|あらわ}す{言葉|ことば}を{学|まな}びます。",
  "categoryId": "R05-A02-T04",
  "tags": [
-  "natur",
   "väder",
-  "extremväder"
+  "samhälle"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.varmeboljor"
+ ],
  "related": [],
  "recommendedOrder": 2600.6463,
  "words": [
@@ -59,113 +60,101 @@
   }
  ],
  "reading": {
-  "titleSv": "Snö, vind och is",
+  "titleSv": "När vädret blir farligt",
   "paragraphs": [
-   "Snö hör till vintern i Sverige, men ibland kommer det så mycket på en gång att det blir ett snöoväder. Det blåser hårt, det är snöyra, och vinden bygger höga snödrivor längs vägarna.",
-   "Ett känt exempel är Gävle i december 1998. På några dagar föll det så mycket snö att staden nästan stod stilla. Det blev snökaos: bussar och tåg blev inställda, bilar körde fast på gatorna, och många var insnöade i sina hus. Det tog flera dagar innan framkomligheten blev normal igen.",
-   "Under ett snöoväder arbetar plogbilar dag och natt. Snöröjningen börjar med de stora vägarna och gatorna där bussarna går. Många måste också skotta själva, till exempel framför garaget och på trappan.",
-   "Nästan lika farlig som snön är halkan. Blixthalka kommer när det regnar på mark som är kallare än noll grader. Då fryser vattnet direkt, och vägar och trottoarer blir som is. Varje vinter skadar sig många i halkolyckor, särskilt äldre.",
-   "Kommunen sandar och saltar gator och trottoarer. Den som går ute kan ha broddar på skorna. I Japan finns det också mycket snö, särskilt på västra sidan av landet, och där talar man om liknande problem på vintern."
+   "En kväll i januari går SMHI ut med en vädervarning för hela kusten. Ett snöoväder är på väg från havet, med mycket snö och hård vind. Varningen är gul, men redan nästa morgon höjs varningsnivån till orange.",
+   "Sedan 2021 har SMHI tre färger för sina varningar: gul, orange och röd. Färgen säger inte bara hur mycket snö det kommer, utan hur stora problem vädret kan ge för människor och samhälle. En förvarning några dagar innan gör att kommuner och företag hinner förbereda sig.",
+   "Ändå blir det snökaos. Bussar står still, tåg blir inställda och många bilar kör fast i backarna. På landet är en del familjer insnöade i sina hus i flera dagar, tills plogbilen kommer. I radion säger man att var och en bör hålla sig uppdaterad om vädret och inte köra bil i onödan.",
+   "Farligt väder kan också komma på sommaren. Om det inte regnar på flera veckor blir skogen och gräset torra, och det är lätt att det börjar brinna. Då kan kommunen besluta om grillförbud, och man får inte grilla i skogen eller på stranden.",
+   "Förr var bränder ett ännu större problem, eftersom många städer var byggda av trä. När en stad hade brunnit ner, byggde man ofta breda gator och brandgator, så att elden inte skulle kunna sprida sig lika lätt nästa gång."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad bygger vinden längs vägarna under ett snöoväder?",
+    "promptSv": "Vilken varningsnivå hade SMHI nästa morgon?",
     "options": [
-     "Snögubbar",
-     "Is på sjön",
-     "Vattenpölar",
-     "Snödrivor"
+     "Gul",
+     "Röd",
+     "Orange",
+     "Grön"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… vinden bygger höga snödrivor längs vägarna.",
-    "explanationJa": "{風|かぜ}が{道路|どうろ}{沿|ぞ}いに{高|たか}い{吹|ふ}きだまりを{作|つく}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Varningen är gul, men redan nästa morgon höjs varningsnivån till orange.",
+    "explanationJa": "{翌朝|よくあさ}、{警報|けいほう}レベルはオレンジに{引|ひ}き{上|あ}げられました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad hände i Gävle i december 1998?",
-    "options": [
-     "Det blev snökaos",
-     "Det blev en värmebölja",
-     "Det blev en översvämning",
-     "Det kom en tromb"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det blev snökaos: bussar och tåg blev inställda …",
-    "explanationJa": "{大雪|おおゆき}で{大混乱|だいこんらん}になりました。"
+    "statementSv": "Färgen på en varning säger bara hur mycket snö som kommer.",
+    "correct": false,
+    "explanationSv": "Färgen säger inte bara hur mycket snö det kommer, utan hur stora problem vädret kan ge för människor och samhälle.",
+    "explanationJa": "{色|いろ}は、{雪|ゆき}の{量|りょう}だけでなく、{人|ひと}や{社会|しゃかい}にどのくらい{大|おお}きな{問題|もんだい}が{出|で}るかを{示|しめ}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "När kommer blixthalka?",
+    "focus": "usage",
+    "promptSv": "Varför är en förvarning några dagar innan bra?",
     "options": [
-     "När solen skiner på snön",
-     "När det blåser varm vind",
-     "När det är torrt och kallt",
-     "När det regnar på mark som är kallare än noll grader"
+     "Snön kommer inte alls.",
+     "Bussarna går snabbare.",
+     "Man får grilla i skogen.",
+     "Kommuner och företag hinner förbereda sig."
     ],
     "correctIndex": 3,
-    "explanationSv": "Blixthalka kommer när det regnar på mark som är kallare än noll grader.",
-    "explanationJa": "0{度|ど}より{冷|つめ}たい{地面|じめん}に{雨|あめ}が{降|ふ}ると{起|お}こります。"
+    "explanationSv": "En förvarning några dagar innan gör att kommuner och företag hinner förbereda sig.",
+    "explanationJa": "{数日前|すうじつまえ}に{予告|よこく}があれば、{自治体|じちたい}や{会社|かいしゃ}は{準備|じゅんび}する{時間|じかん}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Snöröjningen börjar med små gator där inga bussar går.",
-    "correct": false,
-    "explanationSv": "Snöröjningen börjar med de stora vägarna och gatorna där bussarna går.",
-    "explanationJa": "{除雪|じょせつ}は{大|おお}きな{道路|どうろ}やバスの{通|とお}る{通|とお}りから{始|はじ}まります。"
+    "focus": "inference",
+    "statementSv": "Familjerna på landet kunde inte åka någonstans förrän plogbilen hade kommit.",
+    "correct": true,
+    "explanationSv": "På landet är en del familjer insnöade i sina hus i flera dagar, tills plogbilen kommer.",
+    "explanationJa": "{除雪車|じょせつしゃ}が{来|く}るまで、{家族|かぞく}は{雪|ゆき}で{家|いえ}に{閉|と}じ{込|こ}められていました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Broddar kan minska risken för halkolyckor.",
-    "correct": true,
-    "explanationSv": "Den som går ute kan ha broddar på skorna.",
-    "explanationJa": "{靴|くつ}の{滑|すべ}り{止|ど}めスパイクで、{転倒|てんとう}の{危険|きけん}を{減|へ}らせます。"
+    "focus": "detail",
+    "promptSv": "Varför byggde man brandgator i gamla städer?",
+    "options": [
+     "Så att snön skulle smälta",
+     "Så att bussarna skulle få plats",
+     "Så att man kunde grilla där",
+     "Så att elden inte skulle sprida sig lika lätt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När en stad hade brunnit ner, byggde man ofta breda gator och brandgator, så att elden inte skulle kunna sprida sig lika lätt nästa gång.",
+    "explanationJa": "{火|ひ}が{燃|も}え{広|ひろ}がりにくくするために、{防火帯|ぼうかたい}が{作|つく}られました。"
    }
   ],
   "factSources": [
    {
-    "text": "I början av december 1998 föll mycket stora snömängder i Gävle på några dagar, och trafiken stod nästan stilla.",
-    "source": "SMHI, ”Snöovädret i Gävle 1998”",
-    "checked": "2026-12-02",
+    "text": "SMHI införde i oktober 2021 ett nytt varningssystem med gula, orange och röda varningar som bygger på vilka konsekvenser vädret väntas få.",
+    "source": "SMHI, ”Varningar och meddelanden”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Blixthalka uppstår när regn eller underkylt regn faller på mark som har minusgrader och fryser direkt.",
-    "source": "SMHI Kunskapsbanken, ”Halka”; Trafikverket, ”Halka”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Snöröjningen börjar med huvudvägar och gator med busstrafik. Fallolyckor i halka drabbar särskilt äldre, och broddar minskar risken.",
-    "source": "Trafikverket, ”Vinterväghållning”; MSB, ”Fallolyckor”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Japans västra sida mot Japanska havet (bland annat Hokuriku och Tohoku) får stora snömängder på vintern.",
-    "source": "Japan Meteorological Agency, ”日本海側の大雪”",
-    "checked": "2026-12-02",
+    "text": "Kommuner (räddningstjänsten) och länsstyrelser kan besluta om eldningsförbud, som ofta även gäller grillning, när brandrisken är hög.",
+    "source": "MSB, ”Eldningsförbud”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om snöoväder, snökaos och halka.",
+  "scenarioSv": "Ni pratar om farligt väder och varningar.",
   "discussionPoints": [
-   "Har du varit med om ett snöoväder? Vad hände?",
-   "Har du någon gång varit insnöad eller kört fast i snön?",
-   "Hur gör du för att inte halka på vintern?",
-   "Vem tycker du ska skotta och sanda framför ett hus?"
+   "Har du varit med om ett snöoväder eller snökaos? Vad hände?",
+   "Hur håller du dig uppdaterad om vädret?",
+   "Vilka vädervarningar är vanliga i Japan?",
+   "Tycker du att grillförbud är bra? Varför?"
   ]
  },
  "standard": 2
