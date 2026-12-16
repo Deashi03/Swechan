@@ -5525,17 +5525,21 @@
   {
    "id": "m.felanmalan-och-service",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Felanmälan och service",
-   "titleJa": "{修理依頼|しゅうりいらい}とサービス",
-   "descriptionSv": "Du lär dig att anmäla fel i bostaden, beskriva vad som är trasigt och förstå vem som kommer och lagar det.",
-   "descriptionJa": "{住|す}まいの{故障|こしょう}を{届|とど}け{出|で}て、{何|なに}が{壊|こわ}れているかを{説明|せつめい}し、だれが{修理|しゅうり}に{来|く}るのかを{理解|りかい}できるようになります。",
+   "titleJa": "{故障|こしょう}の{届|とど}け{出|で}とサービス",
+   "descriptionSv": "Lär dig avgöra vad som är akut, ringa rätt person när något går sönder hemma och göra en felanmälan.",
+   "descriptionJa": "{何|なに}が{緊急|きんきゅう}かを{判断|はんだん}し、{家|いえ}で{何|なに}かが{壊|こわ}れたときに{正|ただ}しい{相手|あいて}に{電話|でんわ}し、{修理|しゅうり}を{依頼|いらい}できるようになります。",
    "categoryId": "R01-A01-T06",
    "tags": [
-    "hemmet"
+    "hem",
+    "boende",
+    "hyresrätt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.mobler-i-vardagsrum-och-sovrum"
+   ],
    "related": [],
    "recommendedOrder": 200.5247,
    "words": [
@@ -12000,19 +12004,23 @@
    "bodyFile": "att-gora-listor.json"
   },
   {
-   "id": "m.v2-250",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Morgon & kväll, fortsättning 1 (utkast)",
-   "titleJa": "{期間|きかん}と{長|なが}さ",
-   "descriptionSv": "Lär dig säga hur länge något håller på, från en kort stund till ett helt liv, och om något är tillfälligt eller för alltid.",
-   "descriptionJa": "{何|なに}かがどのくらい{続|つづ}くのか、{短|みじか}い{時間|じかん}から{一生|いっしょう}まで{言|い}えるようになります。また、{一時的|いちじてき}なのか、ずっと{続|つづ}くのかも{言|い}えるようになります。",
+   "id": "m.tid-pa-dygnet-och-aret",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tid på dygnet och året",
+   "titleJa": "{一日|いちにち}と{一年|いちねん}の{時間|じかん}",
+   "descriptionSv": "Lär dig prata om när saker händer och hur länge de håller på, och berätta om hur ljuset ändras under året.",
+   "descriptionJa": "いつ{何|なに}が{起|お}きて、どのくらい{続|つづ}くかを{話|はな}し、{一年|いちねん}の{間|あいだ}に{光|ひかり}がどう{変|か}わるかを{説明|せつめい}できるようになります。",
    "categoryId": "R01-A04-T02",
    "tags": [
-    "tid"
+    "tid",
+    "årstider",
+    "vardag"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.att-gora-listor"
+   ],
    "related": [],
    "recommendedOrder": 400.525,
    "words": [
@@ -12058,7 +12066,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-250.json"
+   "bodyFile": "tid-pa-dygnet-och-aret.json"
   },
   {
    "id": "m.prioritera-uppgifter",
