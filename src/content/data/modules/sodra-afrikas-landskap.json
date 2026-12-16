@@ -1,7 +1,7 @@
 {
  "id": "m.sodra-afrikas-landskap",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Södra Afrikas landskap",
  "titleJa": "アフリカ{南部|なんぶ}の{風景|ふうけい}",
  "descriptionSv": "Lär dig om de olika landskapen i södra Afrika, från kustöknen Namib och Kalahari till inlandsdeltat i Botswana, Victoriafallen och bergen runt Kapstaden, och varför de ser ut som de gör.",
@@ -13,7 +13,9 @@
   "afrika"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.ostafrikas-hogland"
+ ],
  "related": [],
  "recommendedOrder": 3000.6435,
  "words": [
@@ -62,7 +64,7 @@
   "titleSv": "Från Kalahari till Kapstaden",
   "paragraphs": [
    "Längs kusten mot Atlanten i Namibia ligger Namib, en kustöken med några av världens högsta sanddyner. En kall havsström går längs kusten. Därför regnar det nästan aldrig, men på morgonen kommer ofta dimma från havet. Många fartyg har gått på grund här, och man kan se gamla skeppsvrak på stranden. Delen av kusten kallas därför Skelettkusten.",
-   "Längre in i landet ligger Kalahari. Det är mest halvöken med gräs och buskar. I norra Namibia finns Etosha, en stor saltpanna som är vit och platt. Efter regn samlas vatten där, och då kommer djuren.",
+   "Längre in i landet ligger Kalahari. Det är mest halvöken med gräs och buskar. I norra Namibia finns Etosha, en stor saltpanna som är vit och platt. Efter regn samlas vatten där, och då kommer djuren. Etosha är också en nationalpark, och många turister åker på safari där för att se vilda djur.",
    "I Botswana rinner floden Okavango inte ut i havet. Den sprider sig i stället över ett inlandsdelta mitt i Kalahari. Där blir det en stor våtmark med kanaler, öar och mycket djurliv.",
    "Floden Zambezi har ett av världens mest kända vattenfall, Victoriafallen, mellan Zambia och Zimbabwe. I Namibia finns också en stor kanjon. I bergskedjan Drakensberg kan man se gamla hällmålningar.",
    "Ovanför Kapstaden står Taffelberget, ett platåberg med en platt topp. Söder om staden ligger udden Godahoppsudden. Runt Kapstaden finns många vingårdar, och i Kimberley kan man se en gammal diamantgruva, ett stort och djupt hål i marken."
@@ -71,7 +73,7 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kommer det ofta dimma i Namib?",
     "options": [
      "En kall havsström går längs kusten",
@@ -80,38 +82,38 @@
      "Det ligger högt upp i bergen"
     ],
     "correctIndex": 0,
-    "explanationSv": "En kall havsström går längs kusten. Därför regnar det nästan aldrig, men på morgonen kommer ofta dimma.",
-    "explanationJa": "{冷|つめ}たい{海流|かいりゅう}が{海岸|かいがん}に{沿|そ}って{流|なが}れているからです。"
+    "explanationSv": "Därför regnar det nästan aldrig, men på morgonen kommer ofta dimma från havet.",
+    "explanationJa": "{冷|つめ}たい{海流|かいりゅう}が{海岸|かいがん}に{沿|そ}って{流|なが}れているので、{雨|あめ}はほとんど{降|ふ}りませんが、{霧|きり}がよく{出|で}ます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är Etosha?",
+    "promptSv": "Vad gör många turister i Etosha?",
     "options": [
-     "En stor saltpanna",
-     "En hög bergstopp",
-     "En stad vid kusten",
-     "En regnskog"
+     "De badar i havet",
+     "De gräver efter diamanter",
+     "De åker på safari",
+     "De åker skidor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I norra Namibia finns Etosha, en stor saltpanna som är vit och platt.",
-    "explanationJa": "エトーシャは{大|おお}きな{塩類平原|えんるいへいげん}です。"
+    "correctIndex": 2,
+    "explanationSv": "Etosha är också en nationalpark, och många turister åker på safari där för att se vilda djur.",
+    "explanationJa": "エトーシャは{国立公園|こくりつこうえん}で、{多|おお}くの{観光客|かんこうきゃく}がサファリに{行|い}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var rinner floden Okavango ut?",
+    "focus": "usage",
+    "promptSv": "Vad kallas ett delta där en flod sprider sig inne i landet i stället för i havet?",
     "options": [
-     "I Atlanten",
-     "I Indiska oceanen",
-     "I Victoriafallen",
-     "I ett inlandsdelta i Kalahari"
+     "En saltpanna",
+     "En kustöken",
+     "Ett inlandsdelta",
+     "Ett platåberg"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Den sprider sig i stället över ett inlandsdelta mitt i Kalahari.",
-    "explanationJa": "オカバンゴ{川|がわ}はカラハリの{内陸|ないりく}デルタに{広|ひろ}がります。"
+    "explanationJa": "{海|うみ}ではなく{内陸|ないりく}に{広|ひろ}がるデルタを「inlandsdelta（{内陸|ないりく}デルタ）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
@@ -136,43 +138,43 @@
    {
     "text": "Namib är en kustöken längs Atlanten i Namibia med några av världens högsta sanddyner; den kalla Benguelaströmmen ger lite regn men ofta dimma.",
     "source": "Encyclopaedia Britannica, ”Namib”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Skelettkusten i norra Namibia är känd för sina skeppsvrak.",
     "source": "Encyclopaedia Britannica, ”Skeleton Coast”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Kalahari är till största delen halvöken med gräs och buskar. Etosha är en stor saltpanna i norra Namibia.",
+    "text": "Kalahari är till största delen halvöken med gräs och buskar. Etosha är en stor saltpanna i norra Namibia och ligger i Etosha nationalpark.",
     "source": "Encyclopaedia Britannica, ”Kalahari”, ”Etosha Pan”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Okavango mynnar i ett inlandsdelta i Botswana och når inte havet; deltat är världsarv sedan 2014.",
+    "text": "Okavango mynnar i ett inlandsdelta i Botswana och når inte havet.",
     "source": "UNESCO, ”Okavango Delta”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Victoriafallen ligger på Zambezi vid gränsen mellan Zambia och Zimbabwe. I södra Namibia finns Fish River Canyon, en av Afrikas största kanjoner.",
     "source": "Encyclopaedia Britannica, ”Victoria Falls”, ”Namibia: Relief”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "I Drakensberg finns många hällmålningar som san-folket har gjort.",
     "source": "UNESCO, ”Maloti-Drakensberg Park”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Taffelberget ovanför Kapstaden är ett platåberg; Godahoppsudden ligger söder om Kapstaden. ”Big Hole” i Kimberley är en gammal diamantgruva.",
     "source": "Encyclopaedia Britannica, ”Table Mountain”, ”Cape of Good Hope”, ”Kimberley”",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -182,7 +184,7 @@
   "discussionPoints": [
    "Vilket av landskapen i texten skulle du helst vilja se? Varför?",
    "Har du sett ett stort vattenfall eller en kanjon?",
-   "Varför tror du att det finns så många djur i en våtmark?",
+   "Skulle du vilja åka på safari? Vilka djur skulle du helst vilja se?",
    "Vad tänker du på när du hör ordet diamantgruva?"
   ]
  },
