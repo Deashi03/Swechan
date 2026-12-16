@@ -2,18 +2,20 @@
  "id": "m.dopplereffekten",
  "contentVersion": 10,
  "updatedAt": "2026-12-13",
- "titleSv": "Dopplereffekten",
- "titleJa": "ドップラー{効果|こうか}",
- "descriptionSv": "Lär dig varför en siren låter ljusare när ambulansen kommer och mörkare när den åker iväg, och hur samma effekt används i radar, i sjukvården och av astronomer.",
- "descriptionJa": "{救急車|きゅうきゅうしゃ}が{近|ちか}づくときはサイレンが{高|たか}く、{遠|とお}ざかるときは{低|ひく}く{聞|き}こえる{理由|りゆう}を{学|まな}びます。{同|おな}じ{効果|こうか}がレーダー、{医療|いりょう}、{天文学|てんもんがく}でどのように{使|つか}われているかもわかります。",
+ "titleSv": "Stående vågor och sirener",
+ "titleJa": "{定常波|ていじょうは}とサイレン",
+ "descriptionSv": "Lär dig förklara hur en stående våg ser ut, varför saker kan svänga sönder och varför en siren ändrar ton när bilen åker förbi.",
+ "descriptionJa": "{定常波|ていじょうは}がどんな{形|かたち}をしているか、なぜものが{揺|ゆ}れて{壊|こわ}れることがあるのか、そしてなぜ{車|くるま}が{通|とお}り{過|す}ぎるとサイレンの{音|おと}が{変|か}わるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T02",
  "tags": [
+  "natur",
   "fysik",
-  "vågor",
-  "ljud"
+  "vågor"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.resonans"
+ ],
  "related": [],
  "recommendedOrder": 3310.5023,
  "words": [
@@ -59,119 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Sirenen som bytte ton",
+  "titleSv": "Vågor som står still och toner som ändras",
   "paragraphs": [
-   "Yuki står på perrongen och väntar på pendeltåget. Plötsligt hör hon en siren. En ambulans närmar sig på gatan bakom stationen, och sedan kommer en brandbil. Bilarna kör åt sidan för utryckningsfordonen.",
-   "När ambulansen passerar och sedan avlägsnar sig, hör Yuki att sirenen byter ton. Först låter den ljusare, sedan plötsligt mörkare. Strax efter susar ett godståg förbi utan att stanna, och samma sak händer med ljudet från tåget.",
-   "Det här kallas dopplereffekten. När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden blir högre. När den åker bort blir våglängden längre, och tonhöjden blir lägre. Ju högre hastighet, desto större blir skillnaden.",
-   "Dopplereffekten används i många apparater. Polisen använder radar vid fartkontroller, och väderradarn visar hur regnet rör sig. På sjukhuset använder man ultraljud för att se hur fort blodet strömmar. Astronomer ser rödförskjutning i ljuset från stjärnor som rör sig bort från oss.",
-   "Om ett flygplan flyger lika fort som ljudet, hinner ljudvågorna inte komma bort från planet. När planet flyger ännu fortare har det brutit ljudvallen, och på marken hör man en överljudsknall när planet passerar. Därför får vanliga plan inte flyga fortare än ljudet över land."
+   "När man stämmer ett piano drar man åt eller släpper på strängarna tills varje ton låter rätt. När en sträng börjar svänga, studsar vågen fram och tillbaka mellan strängens ändar. Då bildas en stående våg. Den ser ut att stå still, men den svänger upp och ner på samma ställen.",
+   "I en stående våg finns det punkter som inte rör sig alls. De kallas noder. Mitt emellan två noder finns en buk, där strängen svänger som mest. Man kan se det tydligt om man skakar ett långt rep i rätt takt.",
+   "Allt som kan svänga har en egenfrekvens. Om man sjunger exakt samma ton som ett tunt vinglas, kan glaset börja svänga av sig själv. Om tonen är mycket stark kan glaset till och med gå sönder. Det är resonans.",
+   "Även stora saker kan svänga. År 1940 fick vinden en ny hängbro i USA att svänga mer och mer. Till slut rasade bron ner i vattnet. Sedan dess testar man nya broar noga.",
+   "Ljud kan också ändra ton. När ett utryckningsfordon, till exempel en ambulans, kommer mot oss, trycks ljudvågorna från sirenen ihop, och tonen blir högre. När bilen har åkt förbi blir vågorna längre, och tonen blir plötsligt lägre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka bilar ser Yuki?",
+    "promptSv": "Vad kallas punkterna i en stående våg som inte rör sig alls?",
     "options": [
-     "En ambulans och en brandbil",
-     "Två polisbilar",
-     "En buss och en taxi",
-     "Ett godståg och en polisbil"
+     "Bukar",
+     "Strängar",
+     "Toner",
+     "Noder"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En ambulans närmar sig på gatan bakom stationen, och sedan kommer en brandbil.",
-    "explanationJa": "{救急車|きゅうきゅうしゃ}と{消防車|しょうぼうしゃ}です。"
+    "correctIndex": 3,
+    "explanationSv": "De kallas noder.",
+    "explanationJa": "{定常波|ていじょうは}の{中|なか}でまったく{動|うご}かない{点|てん}は「nod（{節|ふし}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Hur låter sirenen när ambulansen avlägsnar sig?",
-    "options": [
-     "Ljusare",
-     "Mörkare",
-     "Exakt likadant",
-     "Den slutar höras direkt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Först låter den ljusare, sedan plötsligt mörkare.",
-    "explanationJa": "{遠|とお}ざかるとき、サイレンは{低|ひく}く{聞|き}こえます。"
+    "focus": "detail",
+    "statementSv": "Vid en buk svänger strängen som mest.",
+    "correct": true,
+    "explanationSv": "Mitt emellan två noder finns en buk, där strängen svänger som mest.",
+    "explanationJa": "{腹|はら}は、{弦|げん}がいちばん{大|おお}きく{振動|しんどう}する{点|てん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir tonhöjden högre när ljudkällan kommer närmare?",
+    "focus": "inference",
+    "promptSv": "Varför kan ett vinglas gå sönder när någon sjunger?",
     "options": [
-     "Ljudet blir starkare",
-     "Ljudkällan blir större",
-     "Luften blir varmare",
-     "Ljudvågorna trycks ihop"
+     "Tonen är samma som glasets egenfrekvens",
+     "Glaset blir för varmt",
+     "Tonen är för låg",
+     "Glaset är för tjockt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "När ljudkällan kommer närmare trycks ljudvågorna ihop, och tonhöjden blir högre.",
-    "explanationJa": "{音波|おんぱ}が{押|お}し{縮|ちぢ}められるからです。"
+    "correctIndex": 0,
+    "explanationSv": "Om man sjunger exakt samma ton som ett tunt vinglas, kan glaset börja svänga av sig själv.",
+    "explanationJa": "{声|こえ}がグラスの{固有振動数|こゆうしんどうすう}と{同|おな}じなので、{共振|きょうしん}が{起|お}こり、グラスが{大|おお}きく{揺|ゆ}れるからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Polisen använder dopplereffekten vid fartkontroller.",
-    "correct": true,
-    "explanationSv": "Polisen använder radar vid fartkontroller …",
-    "explanationJa": "{警察|けいさつ}はレーダーでドップラー{効果|こうか}を{使|つか}っています。"
+    "focus": "usage",
+    "promptSv": "Vad hände med hängbron till slut?",
+    "options": [
+     "Den stämdes",
+     "Den rasade",
+     "Den blev en nod",
+     "Den slutade svänga"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Till slut rasade bron ner i vattnet.",
+    "explanationJa": "{吊|つ}り{橋|ばし}は{最後|さいご}に{崩|くず}れ{落|お}ちました（rasade）。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vanliga plan får flyga fortare än ljudet över land.",
+    "statementSv": "Sirenen låter högre i tonen när ambulansen åker bort från oss.",
     "correct": false,
-    "explanationSv": "Därför får vanliga plan inte flyga fortare än ljudet över land.",
-    "explanationJa": "{陸|りく}の{上空|じょうくう}では{禁止|きんし}されています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Dopplereffekten är uppkallad efter den österrikiske fysikern Christian Doppler, som beskrev den år 1842.",
-    "source": "Nationalencyklopedin, uppslaget ”dopplereffekt”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett flygplan bröt ljudvallen för första gången år 1947. Det var det amerikanska försöksplanet Bell X-1.",
-    "source": "Nationalencyklopedin, uppslaget ”ljudvallen”; NASA, ”Bell X-1”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Civila plan får inte flyga fortare än ljudet över land i bland annat USA och EU, på grund av överljudsknallarna.",
-    "source": "Federal Aviation Administration (14 CFR 91.817); Transportstyrelsen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Nästan alla avlägsna galaxer har rödförskjutning, och det visar att universum utvidgar sig.",
-    "source": "Nationalencyklopedin, uppslaget ”rödförskjutning”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Utryckningsfordon i Sverige har blåa varningsljus; i Japan är de röda.",
-    "source": "Transportstyrelsen, om utryckningsfordon; 道路運送車両の保安基準 (Japan)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "När bilen har åkt förbi blir vågorna längre, och tonen blir plötsligt lägre.",
+    "explanationJa": "{遠|とお}ざかるときは{波|なみ}が{長|なが}くなり、{音|おと}は{低|ひく}くなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om dopplereffekten och om ljud från saker som rör sig.",
+  "scenarioSv": "Ni pratar om vågor och ljud som ni har sett och hört.",
   "discussionPoints": [
-   "Har du märkt att en siren byter ton när den åker förbi?",
-   "Hur låter ett tåg som susar förbi en perrong?",
-   "Var i vardagen används radar och ultraljud?",
-   "Vad tycker du om att vanliga plan inte får flyga fortare än ljudet över land?"
+   "Har du hört att en siren ändrar ton när bilen åker förbi?",
+   "Har du sett ett piano stämmas, eller stämt ett instrument själv?",
+   "Finns det kända hängbroar i Japan som du har gått eller åkt över?",
+   "Tror du att man verkligen kan sjunga sönder ett vinglas? Varför?"
   ]
  },
  "standard": 2

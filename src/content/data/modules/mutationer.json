@@ -1,18 +1,21 @@
 {
  "id": "m.mutationer",
  "contentVersion": 11,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "titleSv": "Mutationer",
  "titleJa": "{突然変異|とつぜんへんい}",
- "descriptionSv": "Lär dig hur mutationer uppstår, varför solens UV-strålning kan ge hudcancer och varför de flesta mutationer är ofarliga.",
- "descriptionJa": "{突然変異|とつぜんへんい}がどのように{生|しょう}じるか、{太陽|たいよう}の{紫外線|しがいせん}がなぜ{皮膚|ひふ}がんの{原因|げんいん}になるのか、なぜほとんどの{突然変異|とつぜんへんい}は{無害|むがい}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur mutationer uppstår, varför de kan vara skadliga eller gynnsamma och hur huden skyddar sig mot solen.",
+ "descriptionJa": "{突然変異|とつぜんへんい}がどのように{起|お}こるか、なぜ{有害|ゆうがい}にも{有利|ゆうり}にもなりうるのか、そして{肌|はだ}がどのように{太陽|たいよう}から{身|み}を{守|まも}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T02",
  "tags": [
+  "natur",
   "biologi",
   "genetik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.genotyp-fenotyp-och-arv"
+ ],
  "related": [],
  "recommendedOrder": 3510.5079,
  "words": [
@@ -58,119 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Solen, huden och generna",
+  "titleSv": "När generna ändras",
   "paragraphs": [
-   "Jonas kommer hem från en semester i Thailand med svår solbränna. Några veckor senare upptäcker han en leverfläck på ryggen som har blivit större. Han blir orolig och går till vårdcentralen.",
-   "Läkaren undersöker fläcken. – Den ser ofarlig ut, säger hon. Men det var bra att du kom. UV-strålning från solen kan skada DNA:t i hudens celler. Då kan det uppstå mutationer, och i värsta fall hudcancer. Hudcancer blir allt vanligare i Sverige.",
-   "Hon förklarar att mutationer också uppstår helt av sig själva. Varje gång en cell delar sig kopierar den sitt DNA, och ibland blir det ett kopieringsfel. Felen är slumpmässiga. Cellen lagar de flesta, men inte alla. Även röntgen, tobaksrök och vissa miljögifter är cancerframkallande, eftersom de kan skada DNA:t. Om många mutationer samlas i en cell kan den börja dela sig hela tiden, och då kan det bli en tumör.",
-   "– Är alla mutationer skadliga? frågar Jonas. – Nej, de flesta är ofarliga, och några är till och med gynnsamma. Utan mutationer skulle alla vara likadana. Och en mutation i huden går inte i arv. Bara mutationer i äggceller och spermier kan gå vidare till barnen.",
-   "Läkaren berättar också om pigment. Det bruna pigmentet i huden skyddar mot solen. Vissa djur har en mutation som gör att de inte kan bilda pigment alls. En sådan albino är helt vit och har ofta röda ögon. På vägen hem köper Jonas solkräm med hög skyddsfaktor."
+   "En mutation är en förändring i en gen. Många mutationer uppstår av kopieringsfel. Varje gång en cell delar sig kopierar den sitt DNA, och ibland hamnar fel bas på fel plats. Felen är slumpmässiga och kan hamna var som helst i arvsmassan. Cellen lagar de flesta fel, men några blir kvar.",
+   "De flesta mutationer märks inte alls. Några är skadliga, till exempel om de gör att en cell börjar dela sig utan att stoppa. Det kan leda till cancer. Några få mutationer är i stället gynnsamma.",
+   "Mutationer kan också uppstå av UV-strålning från solen, som kan skada DNA:t i hudens celler. Därför är det viktigt att inte få solbränna. Man kan skydda sig med kläder, en stund i skuggan och solkräm.",
+   "Huden har också ett eget skydd. När den får sol bildar den mer brunt pigment. Pigmentet tar upp en del av UV-strålningen, så att den inte når lika långt in i huden.",
+   "I naturen kan en gynnsam mutation bli vanligare med tiden. Om en hare får en mutation som ger en bättre skyddsfärg, blir den svårare att se. Då kan den leva längre och få fler ungar, och de ärver den nya färgen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför gick Jonas till vårdcentralen?",
+    "promptSv": "Hur uppstår många mutationer?",
     "options": [
-     "En leverfläck hade blivit större",
-     "Han hade ont i magen",
-     "Han behövde ett vaccin",
-     "Han ville köpa solkräm"
+     "Genom kopieringsfel när cellen kopierar sitt DNA",
+     "Genom att man äter fel mat",
+     "Genom att huden blir brun",
+     "Genom att man använder solkräm"
     ],
     "correctIndex": 0,
-    "explanationSv": "Några veckor senare upptäcker han en leverfläck på ryggen som har blivit större.",
-    "explanationJa": "ほくろが{大|おお}きくなったからです。"
+    "explanationSv": "Många mutationer uppstår av kopieringsfel.",
+    "explanationJa": "{多|おお}くの{突然変異|とつぜんへんい}は、DNAを{複製|ふくせい}するときの{誤|あやま}りから{生|う}まれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Hur kan UV-strålning leda till hudcancer?",
-    "options": [
-     "Den gör huden torr",
-     "Den tar bort allt pigment",
-     "Den gör att man blir trött",
-     "Den skadar DNA:t i hudens celler"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "UV-strålning från solen kan skada DNA:t i hudens celler.",
-    "explanationJa": "{紫外線|しがいせん}が{皮膚|ひふ}の{細胞|さいぼう}のDNAを{傷|きず}つけるからです。"
+    "focus": "detail",
+    "statementSv": "De flesta mutationer är skadliga.",
+    "correct": false,
+    "explanationSv": "De flesta mutationer märks inte alls.",
+    "explanationJa": "ほとんどの{突然変異|とつぜんへんい}はまったく{目立|めだ}ちません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att felen är slumpmässiga?",
+    "promptSv": "Vad gör det bruna pigmentet i huden?",
     "options": [
-     "De händer bara i solen",
-     "De händer varje morgon",
-     "De är alltid farliga",
-     "Ingen kan veta var de kommer att hända"
+     "Det lagar kopieringsfel",
+     "Det tar upp en del av UV-strålningen",
+     "Det ger solbränna",
+     "Det gör huden vit"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Felen är slumpmässiga. Cellen lagar de flesta, men inte alla.",
-    "explanationJa": "どこで{起|お}こるか{誰|だれ}にもわからない、という{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Pigmentet tar upp en del av UV-strålningen, så att den inte når lika långt in i huden.",
+    "explanationJa": "{茶色|ちゃいろ}い{色素|しきそ}は{紫外線|しがいせん}の{一部|いちぶ}を{吸収|きゅうしゅう}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "De flesta mutationer är skadliga.",
-    "correct": false,
-    "explanationSv": "Nej, de flesta är ofarliga, och några är till och med gynnsamma.",
-    "explanationJa": "ほとんどの{突然変異|とつぜんへんい}は{無害|むがい}です。"
+    "promptSv": "Hur kan man skydda sig mot UV-strålning, enligt texten?",
+    "options": [
+     "Med mer pigment i maten",
+     "Genom att sola mer",
+     "Genom att dricka vatten",
+     "Med kläder, skugga och solkräm"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man kan skydda sig med kläder, en stund i skuggan och solkräm.",
+    "explanationJa": "{服|ふく}、{日陰|ひかげ}、{日焼|ひや}け{止|ど}めで{守|まも}ることができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jonas barn kan ärva en mutation som solen har orsakat i hans hud.",
-    "correct": false,
-    "explanationSv": "Och en mutation i huden går inte i arv.",
-    "explanationJa": "{皮膚|ひふ}の{突然変異|とつぜんへんい}は{遺伝|いでん}しません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "UV-strålning kan skada DNA i hudens celler och är den viktigaste orsaken till hudcancer. Antalet fall av hudcancer, bland annat malignt melanom, har ökat i Sverige under flera decennier.",
-    "source": "Cancerfonden; Socialstyrelsen, Cancerregistret",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Mutationer kan uppstå genom kopieringsfel när DNA kopieras. Cellen har reparationssystem som rättar de flesta felen.",
-    "source": "Nationalencyklopedin, uppslaget ”mutation”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Röntgenstrålning, tobaksrök och vissa kemikalier kan skada DNA och är cancerframkallande.",
-    "source": "Cancerfonden; Strålsäkerhetsmyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mutationer i kroppens vanliga celler, till exempel i huden, ärvs inte. Bara mutationer i könsceller kan gå vidare till barnen.",
-    "source": "Nationalencyklopedin, uppslaget ”mutation”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Albinism beror på mutationer i gener som behövs för att bilda pigmentet melanin. Djur med albinism har ofta röda eller rosa ögon.",
-    "source": "Nationalencyklopedin, uppslaget ”albinism”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "En gynnsam mutation kan bli vanligare i en grupp djur.",
+    "correct": true,
+    "explanationSv": "I naturen kan en gynnsam mutation bli vanligare med tiden.",
+    "explanationJa": "{有利|ゆうり}な{突然変異|とつぜんへんい}を{持|も}つ{動物|どうぶつ}は{子|こ}を{多|おお}く{残|のこ}すので、その{性質|せいしつ}が{広|ひろ}がっていきます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om solen, huden och om mutationer.",
+  "scenarioSv": "Ni pratar om solen, huden och förändringar i generna.",
   "discussionPoints": [
    "Hur skyddar du dig mot solen på sommaren?",
-   "Är det vanligt att man solar mycket i Japan?",
-   "Har du sett ett djur som är albino?",
-   "Varför tror du att mutationer är viktiga för livet på jorden?"
+   "Har du någon gång fått svår solbränna? Vad hände?",
+   "Varför tror du att man i Japan ofta använder parasoll mot solen?",
+   "Känner du till något djur med en bra skyddsfärg?"
   ]
  },
  "standard": 2

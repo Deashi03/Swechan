@@ -1,18 +1,21 @@
 {
  "id": "m.cellsignalering",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-13",
  "titleSv": "Cellsignalering",
  "titleJa": "{細胞|さいぼう}の{情報伝達|じょうほうでんたつ}",
- "descriptionSv": "Lär dig hur celler skickar signaler till varandra med ämnen och receptorer, och hur allergi, kaffe, lukt och hormoner hänger ihop med cellsignalering.",
- "descriptionJa": "{細胞|さいぼう}が{物質|ぶっしつ}と{受容体|じゅようたい}を{使|つか}ってどのようにシグナルを{送|おく}り{合|あ}うか、アレルギー、コーヒー、におい、ホルモンが{細胞|さいぼう}の{情報伝達|じょうほうでんたつ}とどう{関係|かんけい}しているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur celler skickar meddelanden till varandra med signalmolekyler och receptorer, till exempel när blodsockret ändras och när vi känner lukt.",
+ "descriptionJa": "{細胞|さいぼう}がシグナル{分子|ぶんし}と{受容体|じゅようたい}を{使|つか}ってどのように{情報|じょうほう}を{伝|つた}え{合|あ}うかを、{血糖値|けっとうち}が{変|か}わるときやにおいを{感|かん}じるときを{例|れい}に{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T01",
  "tags": [
+  "natur",
   "biologi",
-  "cellbiologi"
+  "celler"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.nar-celler-delar-sig"
+ ],
  "related": [],
  "recommendedOrder": 3510.5048,
  "words": [
@@ -58,119 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag full av signaler",
+  "titleSv": "Hur celler skickar meddelanden",
   "paragraphs": [
-   "Det är maj, och Takeshi vaknar med rinnande näsa. Han har allergi mot pollen från björkarna. När pollen kommer in i näsan släpper vissa celler ut histamin. Histaminet är en signalmolekyl som gör att näsan kliar och att han nyser.",
-   "Takeshi tar en allergitablett. Läkemedlet blockerar receptorerna för histamin, så att signalen inte når fram. Sedan dricker han en kopp kaffe. Även koffein blockerar receptorer, men i hjärnan, och därför känner han sig mindre trött.",
-   "På lunchen äter han misosoppa. Doftämnen från soppan binder till receptorer i näsan, och smaklökarna på tungan känner smaken. Både luktsinnet och smaken bygger på cellsignalering: celler tar emot ämnen och skickar signaler vidare till hjärnan.",
-   "Efter maten stiger blodsockret. Då skickar kroppen ut insulin. Insulinet passar i receptorer på målcellerna, till exempel i musklerna, och då tar cellerna upp socker från blodet.",
-   "På kvällen cyklar Takeshi hem. Plötsligt kör en bil ut framför honom. Han blir rädd, och kroppen släpper ut adrenalin. Hjärtat slår snabbare på en sekund. – Mina celler har haft en lång dag, tänker han."
+   "Kroppen består av miljarder celler, och de måste hela tiden arbeta tillsammans. För att det ska fungera skickar cellerna meddelanden till varandra. Det kallas cellsignalering.",
+   "Ett meddelande är ofta ett ämne, en signalmolekyl, som en cell skickar ut. Molekylen kan gå till cellen bredvid eller följa med blodet långt bort i kroppen. Men den påverkar bara celler som har en receptor som passar, ungefär som en nyckel i ett lås. De cellerna kallas målceller.",
+   "Ett känt exempel är insulin. När man har ätit blir blodsockret högre. Då skickar kroppen ut insulin, och målcellerna i till exempel musklerna tar upp socker från blodet. Så blir blodsockret lägre igen.",
+   "Ett annat exempel är adrenalin. Om man blir rädd kommer det snabbt ut adrenalin i blodet. Hjärtat slår fortare, och kroppen blir redo att fly eller slåss.",
+   "Även våra sinnen bygger på receptorer. När doftämnen från mat eller blommor kommer in i näsan, binder de till receptorer där. Det är grunden för luktsinnet. På tungan finns smaklökar med receptorer för smak."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför kliar Takeshis näsa?",
+    "focus": "detail",
+    "promptSv": "Vilka celler påverkas av en signalmolekyl?",
     "options": [
-     "Han har druckit för mycket kaffe",
-     "Insulinet binder till näsan",
-     "Cellerna släpper ut histamin när pollen kommer in",
-     "Han har ätit misosoppa"
+     "Alla celler i kroppen",
+     "Celler som har en receptor som passar",
+     "Bara celler i blodet",
+     "Bara celler i näsan"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När pollen kommer in i näsan släpper vissa celler ut histamin.",
-    "explanationJa": "{花粉|かふん}が{鼻|はな}に{入|はい}ると、{細胞|さいぼう}がヒスタミンを{出|だ}すからです。"
+    "correctIndex": 1,
+    "explanationSv": "Men den påverkar bara celler som har en receptor som passar, ungefär som en nyckel i ett lås.",
+    "explanationJa": "シグナル{分子|ぶんし}は、{合|あ}う{受容体|じゅようたい}をもつ{細胞|さいぼう}にだけ{作用|さよう}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur fungerar allergitabletten?",
+    "focus": "inference",
+    "promptSv": "Vad händer med blodsockret när insulinet har verkat?",
     "options": [
-     "Den blockerar receptorerna för histamin",
-     "Den tar bort allt pollen",
-     "Den gör mer histamin",
-     "Den sänker blodsockret"
+     "Det blir högre",
+     "Det blir som adrenalin",
+     "Det blir lägre",
+     "Det försvinner helt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Läkemedlet blockerar receptorerna för histamin, så att signalen inte når fram.",
-    "explanationJa": "ヒスタミンの{受容体|じゅようたい}をふさぎます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör insulinet?",
-    "options": [
-     "Det gör att man nyser",
-     "Det gör att hjärtat slår snabbare",
-     "Det ger maten smak",
-     "Det får målcellerna att ta upp socker från blodet"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Insulinet passar i receptorer på målcellerna … och då tar cellerna upp socker från blodet.",
-    "explanationJa": "{標的細胞|ひょうてきさいぼう}に{血液中|けつえきちゅう}の{糖|とう}を{取|と}り{込|こ}ませます。"
+    "correctIndex": 2,
+    "explanationSv": "Så blir blodsockret lägre igen.",
+    "explanationJa": "インスリンの{働|はたら}きで{細胞|さいぼう}が{糖|とう}を{取|と}り{込|こ}むので、{血糖値|けっとうち}は{下|さ}がります。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Doftämnen binder till receptorer i näsan.",
-    "correct": true,
-    "explanationSv": "Doftämnen från soppan binder till receptorer i näsan.",
-    "explanationJa": "におい{物質|ぶっしつ}は{鼻|はな}の{受容体|じゅようたい}に{結合|けつごう}します。"
+    "statementSv": "Adrenalin gör att hjärtat slår långsammare.",
+    "correct": false,
+    "explanationSv": "Hjärtat slår fortare, och kroppen blir redo att fly eller slåss.",
+    "explanationJa": "アドレナリンが{出|で}ると、{心臓|しんぞう}は{速|はや}く{打|う}ちます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad kallas ett ämne som man känner med näsan?",
+    "options": [
+     "En smaklök",
+     "Ett doftämne",
+     "En receptor",
+     "En målcell"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När doftämnen från mat eller blommor kommer in i näsan, binder de till receptorer där.",
+    "explanationJa": "{鼻|はな}で{感|かん}じる{物質|ぶっしつ}は「doftämne（におい{物質|ぶっしつ}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Adrenalinet gör att Takeshis hjärta slår långsammare.",
-    "correct": false,
-    "explanationSv": "Hjärtat slår snabbare på en sekund.",
-    "explanationJa": "アドレナリンで{心臓|しんぞう}はより{速|はや}く{打|う}ちます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Signalmolekyler, till exempel hormoner och signalsubstanser, binder till särskilda receptorer på eller i målcellerna. Bindningen ändrar receptorns form och startar en reaktion i cellen.",
-    "source": "Nationalencyklopedin, uppslagen ”receptor” och ”hormoner”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Insulin binder till receptorer bland annat på muskel-, fett- och leverceller och ökar upptaget av glukos från blodet.",
-    "source": "Nationalencyklopedin, uppslaget ”insulin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid pollenallergi släpper vissa celler i immunförsvaret ut histamin, och antihistaminer blockerar histaminets receptorer. Koffein blockerar adenosinreceptorer i hjärnan och minskar känslan av trötthet.",
-    "source": "1177, ”Pollenallergi”; Nationalencyklopedin, uppslaget ”koffein”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Doftämnen binder till luktreceptorer i näsans slemhinna. Människan har omkring 400 olika sorters luktreceptorer.",
-    "source": "Nationalencyklopedin, uppslaget ”lukt”; Nobelstiftelsen, Nobelpriset i fysiologi eller medicin 2004",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid skräck släpper binjurarna ut adrenalin, som får hjärtat att slå snabbare.",
-    "source": "Nationalencyklopedin, uppslaget ”adrenalin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Luktsinnet är ett exempel på cellsignalering.",
+    "correct": true,
+    "explanationSv": "Även våra sinnen bygger på receptorer.",
+    "explanationJa": "{嗅覚|きゅうかく}も、におい{物質|ぶっしつ}が{受容体|じゅようたい}に{結合|けつごう}するしくみで{働|はたら}いています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur celler skickar signaler i vardagen.",
+  "scenarioSv": "Ni pratar om hur kroppen reagerar på mat, lukter och rädsla.",
   "discussionPoints": [
-   "Har du någon allergi? Vad gör du åt den?",
-   "Hur påverkar kaffe eller te dig?",
-   "Vilken lukt eller smak tycker du bäst om?",
-   "Kan du ge ett eget exempel på en signal i kroppen?"
+   "Vilken lukt tycker du mest om? Vilken tycker du inte om?",
+   "När har du känt att adrenalinet kom?",
+   "Varför tror du att maten smakar mindre när man är förkyld?",
+   "Vad gör du för att ha ett jämnt blodsocker under dagen?"
   ]
  },
  "standard": 2

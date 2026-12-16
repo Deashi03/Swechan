@@ -4,15 +4,18 @@
  "updatedAt": "2026-12-13",
  "titleSv": "Isotoper",
  "titleJa": "{同位体|どういたい}",
- "descriptionSv": "Lär dig vad isotoper är, varför vissa atomkärnor är radioaktiva och hur isotoper används i sjukvården, i kärnkraften och för att bestämma åldern på gamla föremål.",
- "descriptionJa": "{同位体|どういたい}とは{何|なに}か、なぜ{一部|いちぶ}の{原子核|げんしかく}は{放射性|ほうしゃせい}なのか、そして{同位体|どういたい}が{医療|いりょう}、{原子力|げんしりょく}、{古|ふる}いものの{年代|ねんだい}{測定|そくてい}にどう{使|つか}われるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad isotoper är, varför vissa kärnor går sönder och hur man kan använda det för att ta reda på hur gammalt något är.",
+ "descriptionJa": "{同位体|どういたい}とは{何|なに}か、なぜ{壊|こわ}れる{原子核|げんしかく}があるのか、そしてそれを{使|つか}ってものの{古|ふる}さをどう{調|しら}べるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T01",
  "tags": [
+  "natur",
   "kemi",
   "atomer"
  ],
  "level": "C1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.metaller-i-vardagen"
+ ],
  "related": [],
  "recommendedOrder": 3410.5135,
  "words": [
@@ -58,44 +61,38 @@
   }
  ],
  "reading": {
-  "titleSv": "Samma ämne, olika vikt",
+  "titleSv": "Samma ämne, olika kärnor",
   "paragraphs": [
-   "Elin är sjuksköterska. I dag ska en patient undersökas med en särskild kamera. Först får patienten ett spårämne i blodet. Det är en radioaktiv isotop, och kameran ser var i kroppen den samlas. Isotopen har en halveringstid på under två timmar, så stråldosen blir låg.",
-   "På kvällen frågar Elins son Oskar vad en isotop är. – Atomer av samma grundämne har alltid lika många protoner, säger Elin. Men antalet neutroner kan vara olika. Då får de olika masstal, och de väger lite olika mycket. Varje sådan variant är en isotop.",
-   "Väte har tre isotoper i naturen. Den vanligaste har bara en proton. Deuterium har en proton och en neutron. Vatten med deuterium kallas tungt vatten. – En isbit av tungt vatten sjunker i vanligt vatten, säger Elin. Oskar tror inte på det först.",
-   "De flesta isotoper är stabila, men en del har en instabil kärna. Den går sönder efter en tid och sänder ut strålning. Det kallas sönderfall, och man säger att ämnet har radioaktivitet. På museet har Oskar lärt sig att man kan bestämma åldern på gamla ben med radiokolmetoden. Kol-14 är instabilt, och efter ungefär 5 700 år har hälften av det sönderfallit.",
-   "Till sist berättar Elin om uran. I kärnkraften använder man isotopen uran-235, eftersom dess kärnor lätt går att klyva. – Så isotoper finns både på sjukhuset, på museet och i kärnkraftverket, säger Oskar. – Precis, säger Elin. Och i varje glas vatten du dricker."
+   "Alla atomer av ett grundämne har lika många protoner i kärnan. Men antalet neutroner kan vara olika. Atomer av samma grundämne med olika många neutroner kallas isotoper. De fungerar nästan likadant kemiskt, men de väger olika mycket.",
+   "Väte har tre isotoper i naturen. Den vanligaste har bara en proton i kärnan. Deuterium har en proton och en neutron. Vatten där väteatomerna är deuterium kallas tungt vatten. Det väger ungefär tio procent mer än vanligt vatten.",
+   "De flesta isotoper är stabila. Men en del har en instabil kärna, som går sönder efter en tid och sänder ut små partiklar och energi. Det kallas sönderfall, och förmågan att göra så kallas radioaktivitet. Tiden det tar innan hälften av kärnorna har gått sönder kallas halveringstid.",
+   "Det kan forskare använda. Växter och djur tar upp kol medan de lever, och en liten del är isotopen kol 14. När de dör minskar kol 14 långsamt, och halveringstiden är ungefär 5 700 år. Med radiokolmetoden kan man därför räkna ut hur gammalt till exempel ett ben eller en bit trä är.",
+   "Uran är ett tungt grundämne där alla isotoper är radioaktiva. Kärnor av isotopen uran-235 går lätt att dela, och då frigörs mycket energi. Därför används uran som bränsle i kärnkraften."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför blir stråldosen låg för patienten?",
-    "options": [
-     "Isotopen har kort halveringstid",
-     "Kameran tar bort strålningen",
-     "Patienten dricker tungt vatten",
-     "Isotopen är stabil"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Isotopen har en halveringstid på under två timmar, så stråldosen blir låg.",
-    "explanationJa": "{半減期|はんげんき}が2{時間|じかん}{未満|みまん}なので、{被曝線量|ひばくせんりょう}が{少|すく}なくなります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad skiljer isotoper av samma grundämne från varandra?",
+    "promptSv": "Vad skiljer olika isotoper av samma grundämne åt?",
     "options": [
      "Antalet neutroner",
      "Antalet protoner",
-     "Namnet på grundämnet",
-     "Färgen"
+     "Färgen",
+     "Hur de fungerar kemiskt"
     ],
     "correctIndex": 0,
-    "explanationSv": "Atomer av samma grundämne har alltid lika många protoner … Men antalet neutroner kan vara olika.",
-    "explanationJa": "{同位体|どういたい}は{中性子|ちゅうせいし}の{数|かず}が{違|ちが}います。"
+    "explanationSv": "Atomer av samma grundämne med olika många neutroner kallas isotoper.",
+    "explanationJa": "{同位体|どういたい}どうしは、{中性子|ちゅうせいし}の{数|かず}が{違|ちが}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Tungt vatten väger mer än vanligt vatten.",
+    "correct": true,
+    "explanationSv": "Det väger ungefär tio procent mer än vanligt vatten.",
+    "explanationJa": "{重水|じゅうすい}はふつうの{水|みず}より{約|やく}10パーセント{重|おも}いです。"
    },
    {
     "kind": "choice",
@@ -103,74 +100,48 @@
     "focus": "usage",
     "promptSv": "Vad händer med en instabil kärna?",
     "options": [
-     "Den blir tyngre och tyngre",
-     "Den sjunker i vatten",
-     "Den går sönder och sänder ut strålning",
-     "Den får fler protoner av sig själv"
+     "Den blir tyngre",
+     "Den blir till vatten",
+     "Den går sönder efter en tid",
+     "Den ändras aldrig"
     ],
     "correctIndex": 2,
-    "explanationSv": "… en del har en instabil kärna. Den går sönder efter en tid och sänder ut strålning.",
-    "explanationJa": "{不安定|ふあんてい}な{原子核|げんしかく}は{崩壊|ほうかい}して{放射線|ほうしゃせん}を{出|だ}します。"
+    "explanationSv": "Men en del har en instabil kärna, som går sönder efter en tid och sänder ut små partiklar och energi.",
+    "explanationJa": "{不安定|ふあんてい}な{原子核|げんしかく}は、しばらくすると{壊|こわ}れます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Deuterium har två neutroner i kärnan.",
-    "correct": false,
-    "explanationSv": "Deuterium har en proton och en neutron.",
-    "explanationJa": "{重水素|じゅうすいそ}の{中性子|ちゅうせいし}は{一|ひと}つです。"
+    "focus": "inference",
+    "promptSv": "Varför kan man inte datera en sten med radiokolmetoden?",
+    "options": [
+     "Stenen är för tung",
+     "Stenen är radioaktiv",
+     "Stenen har ingen kärna",
+     "Stenen har aldrig levt och tagit upp kol"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Växter och djur tar upp kol medan de lever, och en liten del är isotopen kol 14.",
+    "explanationJa": "この{方法|ほうほう}は、{生|い}きている{間|あいだ}に{炭素|たんそ}を{取|と}り{込|こ}んだ{生物|せいぶつ}にしか{使|つか}えません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det finns lite deuterium i vanligt dricksvatten.",
-    "correct": true,
-    "explanationSv": "– Precis, säger Elin. Och i varje glas vatten du dricker.",
-    "explanationJa": "ふつうの{水|みず}にも、ごくわずかに{重水素|じゅうすいそ}が{含|ふく}まれています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Isotoper av samma grundämne har lika många protoner men olika antal neutroner. Väte har tre naturliga isotoper: vanligt väte (protium), deuterium med en neutron och tritium med två neutroner.",
-    "source": "Nationalencyklopedin, uppslaget ”isotop”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tungt vatten (D₂O) har densiteten ungefär 1,11 g/cm³, så is av tungt vatten sjunker i vanligt vatten.",
-    "source": "Nationalencyklopedin, uppslaget ”tungt vatten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid PET-undersökningar används ofta fluor-18, som har en halveringstid på ungefär 110 minuter.",
-    "source": "Strålsäkerhetsmyndigheten; Nationalencyklopedin, uppslaget ”positronemissionstomografi”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kol-14 har en halveringstid på ungefär 5 730 år och används vid radiokoldatering.",
-    "source": "Nationalencyklopedin, uppslaget ”kol-14-metoden”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Alla isotoper av uran är radioaktiva, och kärnkraftverk använder uran-235 som klyvbart bränsle.",
-    "source": "Strålsäkerhetsmyndigheten; Nationalencyklopedin, uppslaget ”uran”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Uran har en isotop som inte är radioaktiv.",
+    "correct": false,
+    "explanationSv": "Uran är ett tungt grundämne där alla isotoper är radioaktiva.",
+    "explanationJa": "ウランの{同位体|どういたい}はすべて{放射性|ほうしゃせい}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om isotoper och om strålning i sjukvården och i samhället.",
+  "scenarioSv": "Ni pratar om isotoper, radioaktivitet och hur man tar reda på hur gammalt något är.",
   "discussionPoints": [
-   "Har du blivit undersökt med röntgen eller en annan kamera på sjukhus? Hur kändes det?",
-   "Tycker du att det är bra att man använder radioaktiva ämnen inom sjukvården? Varför?",
-   "Vad tycker du om kärnkraft?",
-   "Vilket gammalt föremål skulle du vilja veta åldern på?"
+   "Vad skulle du vilja datera med radiokolmetoden, om du fick välja?",
+   "Vad tycker du om kärnkraft? Varför?",
+   "Vad vet du om hur man mäter radioaktivitet i maten i Japan?",
+   "Varför tror du att många är rädda för radioaktivitet?"
   ]
  },
  "standard": 2
