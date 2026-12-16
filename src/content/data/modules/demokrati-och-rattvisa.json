@@ -1,7 +1,7 @@
 {
  "id": "m.demokrati-och-rattvisa",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Demokrati och rättvisa",
  "titleJa": "{民主主義|みんしゅしゅぎ}と{正義|せいぎ}",
  "descriptionSv": "Lär dig hur demokrati och rättvisa hänger ihop, varför majoritetsstyre behöver minoritetsskydd och hur man kan tala om rättvis fördelning.",
@@ -13,7 +13,9 @@
   "demokrati"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.socialt-kontrakt"
+ ],
  "related": [],
  "recommendedOrder": 2200.6112,
  "words": [
@@ -65,6 +67,7 @@
    "Ett enkelt sätt att fatta beslut är majoritetsstyre: det som flest vill blir beslutet. Men Alexis de Tocqueville och John Stuart Mill varnade för majoritetens tyranni. Om femtio procent plus en person kan bestämma allt, kan en minoritet förlora sina rättigheter. Därför behöver en demokrati minoritetsskydd och likhet inför lagen.",
    "Men är ett demokratiskt beslut också rättvist? Rättvisa handlar inte bara om hur beslut fattas, utan också om fördelning: vem får vad? Det kallas fördelningsrättvisa. Vissa vill ha mer jämlikhet och omfördelning genom skatter. Andra menar att lika möjligheter räcker, och att det är rättvist att den som arbetar mer också får mer.",
    "John Rawls föreslog 1971 skillnadsprincipen: viss ojämlikhet kan vara rättvis, men bara om den också gör det bättre för dem som har det sämst. Om en läkare har högre lön och därför fler blir friska, kan skillnaden accepteras.",
+   "En annan svår fråga är vem som ska räknas. Ett djur har inte rösträtt, men det har ett medvetande och kan ha förnimmelser av smärta och rädsla. En människa som ligger medvetslös efter en olycka kan inte delta i något beslut, men hon har ändå alla sina rättigheter. Och eftersom alla människor åldras, kommer de flesta av oss någon gång att behöva hjälp av andra.",
    "I Sverige har välfärden byggts upp med idéer om både demokrati och rättvisa. Men frågan om vad ett rättvist samhälle är kommer aldrig att få ett slutgiltigt svar. Det är just därför vi behöver demokrati: för att kunna diskutera och ändra oss."
   ],
   "questions": [
@@ -86,7 +89,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför behöver en demokrati minoritetsskydd?",
     "options": [
      "För att minoriteten ska bestämma allt",
@@ -95,7 +98,7 @@
      "För att majoriteten är för liten"
     ],
     "correctIndex": 2,
-    "explanationSv": "… kan en minoritet förlora sina rättigheter. Därför behöver en demokrati minoritetsskydd …",
+    "explanationSv": "Därför behöver en demokrati minoritetsskydd och likhet inför lagen.",
     "explanationJa": "そうしないと、{少数派|しょうすうは}が{権利|けんり}を{失|うしな}うおそれがあるからです。"
    },
    {
@@ -110,7 +113,7 @@
      "När den gör det bättre för dem som har det sämst"
     ],
     "correctIndex": 3,
-    "explanationSv": "… viss ojämlikhet kan vara rättvis, men bara om den också gör det bättre för dem som har det sämst.",
+    "explanationSv": "John Rawls föreslog 1971 skillnadsprincipen: viss ojämlikhet kan vara rättvis, men bara om den också gör det bättre för dem som har det sämst.",
     "explanationJa": "もっとも{恵|めぐ}まれない{人々|ひとびと}の{暮|く}らしもよくなるときです。"
    },
    {
@@ -128,34 +131,8 @@
     "focus": "detail",
     "statementSv": "Texten säger att frågan om det rättvisa samhället aldrig får ett slutgiltigt svar.",
     "correct": true,
-    "explanationSv": "… frågan om vad ett rättvist samhälle är kommer aldrig att få ett slutgiltigt svar.",
+    "explanationSv": "Men frågan om vad ett rättvist samhälle är kommer aldrig att få ett slutgiltigt svar.",
     "explanationJa": "{最終的|さいしゅうてき}な{答|こた}えは{出|で}ない、と{書|か}かれています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Regeringsformen 1 kap. 1 § inleds: ”All offentlig makt i Sverige utgår från folket”.",
-    "source": "Sveriges riksdag, Regeringsformen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Alexis de Tocqueville skrev om ”majoritetens tyranni” i Om demokratin i Amerika (1835–40), och John Stuart Mill tog upp begreppet i Om friheten (1859).",
-    "source": "Nationalencyklopedin, ”Tocqueville, Alexis de”; ”Mill, John Stuart”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "John Rawls formulerade skillnadsprincipen i A Theory of Justice (1971): sociala och ekonomiska ojämlikheter ska vara till största möjliga nytta för de sämst ställda.",
-    "source": "Nationalencyklopedin, ”Rawls, John”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Aristoteles skilde i Nikomachiska etiken mellan distributiv (fördelande) och korrektiv rättvisa.",
-    "source": "Nationalencyklopedin, ”rättvisa”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },

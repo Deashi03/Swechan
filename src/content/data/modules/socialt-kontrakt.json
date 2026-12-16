@@ -1,7 +1,7 @@
 {
  "id": "m.socialt-kontrakt",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Socialt kontrakt",
  "titleJa": "{社会契約|しゃかいけいやく}",
  "descriptionSv": "Lär dig hur Hobbes, Locke och Rousseau förklarade varför människor lever i en stat, och vad ett socialt kontrakt är.",
@@ -13,7 +13,9 @@
   "socialt kontrakt"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.rattigheter"
+ ],
  "related": [],
  "recommendedOrder": 2200.6104,
  "words": [
@@ -62,10 +64,10 @@
   "titleSv": "Ett kontrakt som ingen har skrivit under",
   "paragraphs": [
    "Varför ska vi lyda överheten? Förr sa man att kungen hade fått sin makt från Gud. Men på 1600-talet kom en ny idé: staten bygger på en överenskommelse mellan människorna, ett socialt kontrakt eller samhällskontrakt.",
-   "Thomas Hobbes bad oss tänka oss ett naturtillstånd utan stat. Där råder laglöshet, och självbevarelsedriften gör att alla är rädda för alla. Livet blir, skrev han i Leviathan 1651, ensamt, fattigt, hårt och kort. För att få trygghet avstår människorna från en del av sin frihet och överlåter makten till en stark härskare. Hobbes försvarade därför enväldet.",
-   "John Locke var mer positiv. För honom bygger staten på folkets samtycke, och kontraktet är ömsesidigt: medborgarna har en förpliktelse att följa lagen, men staten har också en förpliktelse att skydda deras rättigheter. Om staten bryter kontraktet får folket göra uppror.",
-   "Jean-Jacques Rousseau skrev 1762 att lagarna ska följa allmänviljan, det som är bäst för alla som helhet. Då är man fri, eftersom man följer lagar som man själv har varit med om att stifta.",
-   "Ingen av oss har skrivit under något kontrakt. Därför ser många filosofer det sociala kontraktet som hypotetiskt: vilka regler skulle kloka människor välja? År 1971 föreslog John Rawls att vi ska välja bakom okunnighetens slöja, utan att veta vem vi själva kommer att bli."
+   "Thomas Hobbes bad oss tänka oss ett naturtillstånd utan stat. Där råder laglöshet, och självbevarelsedriften gör att alla är rädda för alla. Livet blir, skrev han i Leviathan 1651, ensamt, fattigt, hårt och kort. För att få trygghet avstår människorna från en del av sin frihet och överlåter makten till en stark ledare. Därför ansåg Hobbes att enväldet var den bästa formen av stat.",
+   "John Locke var mer positiv. För honom bygger staten på folkets samtycke, och kontraktet är ömsesidigt: medborgarna har en förpliktelse att följa lagen, men staten har också en förpliktelse att skydda deras rättigheter. Medborgarna åtnjuter rättigheter som de kan åberopa mot staten, och om staten bryter kontraktet får folket göra uppror.",
+   "Jean-Jacques Rousseau skrev 1762 att lagarna ska följa allmänviljan, det som är bäst för alla som helhet. Då är man fri, eftersom man följer lagar som man själv har varit med om att stifta. Ur sådana tankar kom idén om folksuveränitet: den högsta makten ligger hos folket. Den svenska grundlagen börjar fortfarande med att all offentlig makt utgår från folket.",
+   "Ingen av oss har skrivit under något kontrakt. Därför ser många filosofer det sociala kontraktet som hypotetiskt: vilka regler skulle kloka människor välja? År 1971 föreslog John Rawls att vi ska välja bakom okunnighetens slöja, utan att veta vem vi själva kommer att bli. Ett rättvist anspråk är då ett krav som alla skulle kunna godta."
   ],
   "questions": [
    {
@@ -86,7 +88,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför avstår människorna från en del av sin frihet enligt Hobbes?",
     "options": [
      "För att få trygghet",
@@ -95,7 +97,7 @@
      "För att de är lata"
     ],
     "correctIndex": 0,
-    "explanationSv": "För att få trygghet avstår människorna från en del av sin frihet …",
+    "explanationSv": "För att få trygghet avstår människorna från en del av sin frihet och överlåter makten till en stark ledare.",
     "explanationJa": "{安全|あんぜん}を{得|え}るためです。"
    },
    {
@@ -110,7 +112,7 @@
      "Välja en ny kung själva"
     ],
     "correctIndex": 2,
-    "explanationSv": "Om staten bryter kontraktet får folket göra uppror.",
+    "explanationSv": "Medborgarna åtnjuter rättigheter som de kan åberopa mot staten, och om staten bryter kontraktet får folket göra uppror.",
     "explanationJa": "{反乱|はんらん}を{起|お}こしてもよいとされました。"
    },
    {
@@ -119,8 +121,8 @@
     "focus": "inference",
     "statementSv": "Hobbes och Locke hade samma syn på enväldet.",
     "correct": false,
-    "explanationSv": "Hobbes försvarade därför enväldet. John Locke var mer positiv.",
-    "explanationJa": "ホッブズは{専制|せんせい}を{支持|しじ}しましたが、ロックの{考|かんが}えは{違|ちが}いました。"
+    "explanationSv": "Därför ansåg Hobbes att enväldet var den bästa formen av stat.",
+    "explanationJa": "ホッブズは{専制君主制|せんせいくんしゅせい}が{最|もっと}もよい{国家|こっか}の{形|かたち}だと{考|かんが}えましたが、ロックの{考|かんが}えは{違|ちが}いました。"
    },
    {
     "kind": "truefalse",
@@ -130,32 +132,6 @@
     "correct": false,
     "explanationSv": "Ingen av oss har skrivit under något kontrakt.",
     "explanationJa": "{本当|ほんとう}に{署名|しょめい}した{人|ひと}は{誰|だれ}もいません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Thomas Hobbes beskrev i Leviathan (1651) naturtillståndet som ett krig av alla mot alla, där livet är ”solitary, poor, nasty, brutish, and short”, och försvarade en stark, enväldig suverän.",
-    "source": "Nationalencyklopedin, ”Hobbes, Thomas”; ”samhällsfördrag”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "John Locke grundade i Two Treatises of Government (1690) statens makt på de styrdas samtycke och menade att folket får göra motstånd mot en makt som kränker deras naturliga rättigheter.",
-    "source": "Nationalencyklopedin, ”Locke, John”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Jean-Jacques Rousseau publicerade Du contrat social (sv. Om samhällsfördraget) 1762 med begreppet allmänviljan (la volonté générale).",
-    "source": "Nationalencyklopedin, ”Rousseau, Jean-Jacques”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "John Rawls lade i A Theory of Justice (1971) fram tanken att rättviseprinciper väljs i en ursprungsposition bakom okunnighetens slöja.",
-    "source": "Nationalencyklopedin, ”Rawls, John”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },

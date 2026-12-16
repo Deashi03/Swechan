@@ -1,7 +1,7 @@
 {
  "id": "m.dokumentation-i-falt",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Dokumentation i fält",
  "titleJa": "{現場|げんば}での{記録|きろく}",
  "descriptionSv": "Lär dig varför allt måste dokumenteras när man gräver, och hur det går till. Du får veta hur arkeologer fotograferar, ritar och mäter in fynd, varför kontexten är viktig och hur allt sparas i en databas.",
@@ -13,7 +13,9 @@
   "dokumentation"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.datering-av-foremal"
+ ],
  "related": [],
  "recommendedOrder": 2300.616,
  "words": [
@@ -62,16 +64,16 @@
   "titleSv": "Allt måste skrivas ner",
   "paragraphs": [
    "En utgrävning förstör det som man gräver. När jorden är borta kan ingen lägga tillbaka den. Därför säger Karin alltid samma sak till nya arkeologer: – Det vi inte dokumenterar finns inte längre. Dokumentationen är platsens minne.",
-   "Varje morgon lägger Yuki ut ett rutnät med snören över ytan. Varje ruta är två meter på varje sida. När hon hittar något skriver hon en anteckning om fyndet och om lagret det låg i. Allt detta är fyndets kontext.",
+   "Varje morgon lägger Yuki ut ett rutnät med snören över ytan. Varje ruta är två meter på varje sida. När hon hittar något skriver hon en anteckning om fyndet och om lagret det låg i. Allt detta är fyndets kontext. Jorden från rutan bär hon bort i en hink.",
    "Sedan fotograferar hon fyndet där det ligger, med en skalstock bredvid. På så sätt ser man hur stort föremålet är. Profilerna ritar hon på millimeterpapper, med måttband och linjal som hjälp. En sektionsritning visar alla lager från sidan.",
    "Till sist kommer Ali med totalstationen. Han mäter in fyndet, och apparaten ger tre koordinater: två för platsen och en för höjden. Först då får Yuki lägga fyndet i en fyndpåse med ett nummer.",
-   "På kvällen registrerar Ali allt i en databas på datorn: nummer, koordinater, lager och foton. – Om hundra år kan någon fortfarande se exakt var varje skärva låg, säger han. Det är därför vi har så mycket papper."
+   "Under det första årtusendet efter Kristus låg det en by på platsen. På kvällen registrerar Ali allt i en databas på datorn: nummer, koordinater, lager och foton. – Om hundra år kan någon fortfarande se exakt var varje skärva låg, säger han. Det är därför vi har så mycket papper."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför är dokumentationen så viktig?",
     "options": [
      "Länsstyrelsen vill ha många foton",
@@ -95,7 +97,7 @@
      "För att skydda fyndet mot solen"
     ],
     "correctIndex": 1,
-    "explanationSv": "… med en skalstock bredvid. På så sätt ser man hur stort föremålet är.",
+    "explanationSv": "På så sätt ser man hur stort föremålet är.",
     "explanationJa": "{物|もの}の{大|おお}きさがわかるようにするためです。"
    },
    {
@@ -110,7 +112,7 @@
      "Han daterar fyndet"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han mäter in fyndet, och apparaten ger tre koordinater …",
+    "explanationSv": "Han mäter in fyndet, och apparaten ger tre koordinater: två för platsen och en för höjden.",
     "explanationJa": "トータルステーションで{遺物|いぶつ}の{位置|いち}を{測量|そくりょう}します。"
    },
    {
@@ -128,22 +130,8 @@
     "focus": "inference",
     "statementSv": "Även efter utgrävningen kan man veta var fynden låg.",
     "correct": true,
-    "explanationSv": "Om hundra år kan någon fortfarande se exakt var varje skärva låg …",
+    "explanationSv": "– Om hundra år kan någon fortfarande se exakt var varje skärva låg, säger han.",
     "explanationJa": "データベースに{記録|きろく}があるので、{後|あと}からでも{位置|いち}がわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid svenska arkeologiska undersökningar mäts fynd och anläggningar normalt in med totalstation eller GPS och registreras digitalt.",
-    "source": "Riksantikvarieämbetet, ”Dokumentation och rapportering”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Resultaten från en arkeologisk undersökning redovisas i en rapport till länsstyrelsen.",
-    "source": "Riksantikvarieämbetet, ”Dokumentation och rapportering”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
    }
   ]
  },

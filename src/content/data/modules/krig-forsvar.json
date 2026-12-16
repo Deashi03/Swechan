@@ -1,19 +1,18 @@
 {
  "id": "m.krig-forsvar",
  "contentVersion": 7,
- "standard": 2,
- "updatedAt": "2026-12-09",
- "titleSv": "Krig och försvar",
- "titleJa": "{戦争|せんそう}と{防衛|ぼうえい}",
- "descriptionSv": "Lär dig berätta om krig och försvar i historien: vem som anfaller och vem som försvarar sig, hur en strid går till och hur den slutar. Modulen är en grund för modulen om medeltida borgar.",
- "descriptionJa": "{歴史|れきし}の{中|なか}の{戦争|せんそう}と{防衛|ぼうえい}について{話|はな}せるようになります。だれが{攻|せ}めてだれが{守|まも}るのか、{戦|たたか}いがどう{進|すす}み、どう{終|お}わるのかを{学|まな}びます。「{中世|ちゅうせい}の{城|しろ}」の{準備|じゅんび}になるモジュールです。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Att anfalla och försvara en borg",
+ "titleJa": "{城|しろ}を{攻|せ}めることと{守|まも}ること",
+ "descriptionSv": "Lär dig förklara hur borgar och fästningar byggdes för att försvara ett land och hur arméer försökte ta dem, genom anfall eller genom en lång belägring.",
+ "descriptionJa": "{国|くに}を{守|まも}るために{城|しろ}や{要塞|ようさい}がどのように{造|つく}られたか、そして{軍隊|ぐんたい}が{攻撃|こうげき}や{長|なが}い{包囲戦|ほういせん}によって、どのようにそれを{奪|うば}おうとしたかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
-  "militärhistoria",
-  "krig"
+  "krig",
+  "medeltiden"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 2000.6116,
@@ -60,88 +59,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Staden bakom muren",
+  "titleSv": "Muren, bron och tiden",
   "paragraphs": [
-   "För länge sedan fanns det en liten stad vid havet. Runt staden fanns en hög mur av sten. Muren skulle skydda människorna mot fiender.",
-   "En sommar kom en stor armé till staden. Det var fienden. Soldaterna hade många vapen: svärd, sköldar och pilar. Några av dem hade rustning.",
-   "Armén omringade staden, så att ingen kunde komma in eller ut. Fiendens kung hotade: ”Om ni inte ger upp, kommer vi att anfalla!”",
-   "Men människorna i staden ville inte ge upp. De ville försvara sin stad. På natten kom anfallet. Fienden sköt pilar över muren, och soldaterna i staden kämpade hårt.",
-   "Striden var lång. Till slut förstod fiendens kung att han inte kunde besegra staden. Muren var för stark. Armén åkte hem igen.",
-   "Kungen hade stor makt, men han förlorade ändå. Ibland är en bra mur viktigare än många vapen."
+   "Under medeltiden byggde kungar och stormän borgar och fästningar för att kunna försvara sitt land. En fästning hade tjocka murar av sten och höga torn. Runt muren fanns ofta en vallgrav med vatten, och över den gick en vindbrygga. När fienden kom drog man upp vindbryggan, och då fanns det ingen väg in.",
+   "Det var svårt att ta en sådan plats. Den som ville anfalla en borg kunde försöka klättra över muren, men soldaterna på muren kämpade emot och sköt pilar och kastade stenar. Ett anfall rakt mot muren kostade ofta många liv.",
+   "Därför valde många arméer ett annat sätt: de belägrade borgen. Soldaterna omringade den, så att ingen kunde komma in eller ut. Sedan väntade de. Inne i borgen blev det till slut ont om mat och vatten, och människorna där måste välja mellan att dö av hunger och att ge upp.",
+   "En belägring kunde pågå i veckor eller månader. Den var inte bara svår för dem som satt inne i borgen. Även armén utanför behövde mat, och sjukdomar spreds lätt i lägret. Ofta hotade ledaren för armén dem som var inne i borgen: om de inte gav upp skulle de straffas hårt när borgen föll.",
+   "Kalmar slott är ett exempel. Det har belägrats många gånger, eftersom den som hade Kalmar kunde styra handeln i södra Östersjön. Med tiden kom kanoner som kunde skjuta sönder murarna, och då förlorade de gamla borgarna mycket av sin betydelse."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad fanns runt staden?",
+    "promptSv": "Vad gjorde man med vindbryggan när fienden kom?",
     "options": [
-     "En hög mur av sten",
-     "Ett stort hav",
-     "En armé",
-     "Många pilar"
+     "Man brände den",
+     "Man byggde en ny",
+     "Man drog upp den",
+     "Man öppnade den för fienden"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Runt staden fanns en hög mur av sten.",
-    "explanationJa": "{町|まち}の{周|まわ}りには{石|いし}の{高|たか}い{城壁|じょうへき}がありました。"
+    "correctIndex": 2,
+    "explanationSv": "När fienden kom drog man upp vindbryggan, och då fanns det ingen väg in.",
+    "explanationJa": "{敵|てき}が{来|く}るとはね{橋|ばし}を{引|ひ}き{上|あ}げ、{中|なか}に{入|はい}る{道|みち}はなくなりました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kunde fienden inte besegra staden?",
+    "focus": "inference",
+    "promptSv": "Varför valde många arméer att belägra en borg i stället för att anfalla den direkt?",
     "options": [
-     "Muren var för stark.",
-     "Fienden hade inga vapen.",
-     "Kungen ville inte anfalla.",
-     "Det regnade hela natten."
+     "De hade inga soldater",
+     "Ett anfall rakt mot muren kostade många liv",
+     "Borgen hade ingen mur",
+     "De ville bo i lägret"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I texten står det: ”Muren var för stark.”",
-    "explanationJa": "{城壁|じょうへき}が{強|つよ}すぎたからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Människorna i staden gav upp.",
-    "correct": false,
-    "explanationSv": "De ville inte ge upp. De försvarade sin stad.",
-    "explanationJa": "{町|まち}の{人|ひと}たちは{降参|こうさん}しませんでした。"
+    "correctIndex": 1,
+    "explanationSv": "Ett anfall rakt mot muren kostade ofta många liv.",
+    "explanationJa": "{城壁|じょうへき}に{正面|しょうめん}から{攻撃|こうげき}すると、{多|おお}くの{命|いのち}が{失|うしな}われることがよくありました。"
    },
    {
     "kind": "choice",
-    "id": "q4",
+    "id": "q3",
     "focus": "usage",
-    "promptSv": "”Armén omringade staden.” Vad betyder det?",
+    "promptSv": "Vilket ord passar? Soldaterna stod runt borgen på alla sidor. De hade … den.",
     "options": [
-     "Soldaterna var runt staden på alla sidor.",
-     "Soldaterna byggde en ny mur.",
-     "Soldaterna åkte hem.",
-     "Soldaterna sjöng runt en eld."
+     "försvarat",
+     "omringat",
+     "hotat",
+     "kämpat"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Omringa betyder att vara runt något på alla sidor.",
-    "explanationJa": "omringa は「{周|まわ}りをすべて{囲|かこ}む」という{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Soldaterna omringade den, så att ingen kunde komma in eller ut.",
+    "explanationJa": "{兵士|へいし}たちは{城|しろ}を{取|と}り{囲|かこ}み、{誰|だれ}も{出入|でい}りできないようにしました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "En belägring var bara svår för människorna inne i borgen.",
+    "correct": false,
+    "explanationSv": "Den var inte bara svår för dem som satt inne i borgen.",
+    "explanationJa": "{包囲戦|ほういせん}は、{城|しろ}の{中|なか}にいる{人々|ひとびと}にとってだけ{厳|きび}しいものではありませんでした。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den kung som har mest makt vinner alltid.",
-    "correct": false,
-    "explanationSv": "Kungen hade stor makt, men han förlorade ändå.",
-    "explanationJa": "{王|おう}は{大|おお}きな{権力|けんりょく}をもっていましたが、それでも{負|ま}けました。"
+    "statementSv": "Kanonerna gjorde de gamla borgarna mindre viktiga.",
+    "correct": true,
+    "explanationSv": "Med tiden kom kanoner som kunde skjuta sönder murarna, och då förlorade de gamla borgarna mycket av sin betydelse.",
+    "explanationJa": "やがて{城壁|じょうへき}を{壊|こわ}せる{大砲|たいほう}が{現|あらわ}れ、{古|ふる}い{城|しろ}はその{重要性|じゅうようせい}を{大|おお}きく{失|うしな}いました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om krig och försvar i historien på ett lugnt och sakligt sätt: hur städer skyddade sig förr, vapen och rustningar, och varför människor gav upp eller fortsatte kämpa.",
+  "scenarioSv": "Ni pratar om borgar, fästningar och krig förr i tiden.",
   "discussionPoints": [
-   "Hur skyddade sig städer förr i tiden?",
-   "Vilka vapen och rustningar känner du till från europeisk och japansk historia?",
-   "Varför kan en liten stad ibland försvara sig mot en stor armé?",
-   "Vad betyder makt för dig – i historien och i dag?"
+   "Har du besökt en borg eller en fästning? Hur var den?",
+   "Hur skiljer sig japanska borgar från borgarna i Europa?",
+   "Vad tror du var svårast under en belägring, inne i borgen eller utanför?",
+   "Varför tror du att så många gamla fästningar i dag är museer?"
   ]
- }
+ },
+ "standard": 2
 }
