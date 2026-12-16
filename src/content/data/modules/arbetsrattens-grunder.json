@@ -1,18 +1,20 @@
 {
  "id": "m.arbetsrattens-grunder",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Arbetsrättens grunder",
- "titleJa": "{労働法|ろうどうほう}の{基礎|きそ}",
- "descriptionSv": "Lär dig vilka former av anställning som finns, när en arbetsgivare får säga upp någon och vilket skydd lagen och kollektivavtalen ger.",
- "descriptionJa": "どんな{雇用|こよう}の{形|かたち}があるか、{雇用主|こようぬし}がどんなときに{解雇|かいこ}できるか、{法律|ほうりつ}と{労働協約|ろうどうきょうやく}がどう{労働者|ろうどうしゃ}を{守|まも}るかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Arv, arbetsrätt och tvistemål",
+ "titleJa": "{相続|そうぞく}、{労働法|ろうどうほう}、{民事訴訟|みんじそしょう}",
+ "descriptionSv": "Lär dig förstå vad lagen säger om arv och om att förlora sitt arbete, och hur en tvist mellan två parter kan prövas i domstol.",
+ "descriptionJa": "{相続|そうぞく}や{仕事|しごと}を{失|うしな}うことについて{法律|ほうりつ}が{何|なに}を{定|さだ}めているか、そして{二|ふた}つの{当事者|とうじしゃ}の{争|あらそ}いが{裁判所|さいばんしょ}でどう{扱|あつか}われるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T05",
  "tags": [
-  "juridik",
-  "arbete"
+  "samhälle",
+  "juridik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.aktenskap-barn-och-arv"
+ ],
  "related": [],
  "recommendedOrder": 1400.6207,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Tre personer på samma fabrik",
+  "titleSv": "Juridik i livets stora händelser",
   "paragraphs": [
-   "Arbetsrätt handlar om förhållandet mellan arbetsgivare och arbetstagare. Den viktigaste lagen är lagen om anställningsskydd, som ofta kallas LAS. På en fabrik i Gävle arbetar Nils, Maria och Olle. De har olika sorters anställningsavtal.",
-   "Nils har arbetat på fabriken i tolv år och har en tillsvidareanställning. Maria har en visstidsanställning som slutar i december. Olle började för fyra månader sedan på en provanställning. Fabriken har kollektivavtal, så alla har samma lön för samma arbete.",
-   "I höstas fick fabriken färre beställningar. Det blev arbetsbrist, och två personer måste sägas upp. Arbetsbrist räknas som sakliga skäl. Arbetsgivaren följde turordningen: den som har arbetat kortast tid sägs upp först. Nils, som har arbetat längst, fick behålla sitt jobb. En kollega fick sin uppsägning och har nu företrädesrätt om fabriken behöver fler arbetstagare igen.",
-   "Nils har alltså ett starkt anställningsskydd. Men ingen får göra vad som helst. En annan arbetstagare blev avskedad efter att ha tagit verktyg från fabriken och sålt dem. Ett avsked betyder att anställningen slutar direkt, utan uppsägningstid.",
-   "Mannen tyckte att avskedet var fel och tog saken till Arbetsdomstolen. Där bestämde man att arbetsgivaren hade gjort rätt."
+   "Juridik handlar inte bara om brott. Många viktiga regler gäller vardagen: vad som händer när någon dör, eller när man förlorar sitt arbete. Den här texten tar upp två sådana områden.",
+   "När någon dör måste de anhöriga först göra en bouppteckning. Det är en lista över allt som personen ägde och var skyldig. Den ska göras inom tre månader och sedan skickas till Skatteverket. Först efter det kan arvet delas. Den som vill bestämma själv vem som ska få vad kan skriva ett testamente. Det måste vara skriftligt och skrivas under med två vittnen som är där samtidigt. Men barn har alltid rätt till sin laglott, alltså hälften av det som de skulle ha fått utan testamente.",
+   "Arbetsrätt handlar om förhållandet mellan arbetsgivare och de som arbetar för dem. Den viktigaste lagen är LAS, lagen om anställningsskydd. Enligt LAS måste en arbetsgivare ha sakliga skäl för att säga upp någon. Det kan vara arbetsbrist, alltså att det inte finns arbete för alla, eller att personen inte gör sitt arbete trots varningar.",
+   "Ett avsked är mycket hårdare än en uppsägning. Då slutar anställningen samma dag, utan uppsägningstid. Det får bara ske om personen har gjort något mycket allvarligt, till exempel tagit pengar från kassan.",
+   "Om arbetsgivaren och arbetstagaren inte är överens kan det bli ett tvistemål, alltså ett mål som inte handlar om brott, utan om att två parter är oense. Den som vänder sig till domstolen med ett krav kallas käranden. Tvister om till exempel avsked eller kollektivavtal kan prövas av Arbetsdomstolen i Stockholm. Ett beslut från Arbetsdomstolen går inte att överklaga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem har en tillsvidareanställning?",
+    "promptSv": "Inom hur lång tid ska en bouppteckning göras?",
     "options": [
-     "Maria",
-     "Nils",
-     "Olle",
-     "Ingen av dem"
+     "Inom tre månader",
+     "Inom en vecka",
+     "Inom ett år",
+     "Inom sex månader"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Nils har arbetat på fabriken i tolv år och har en tillsvidareanställning.",
-    "explanationJa": "ニルスです。"
+    "correctIndex": 0,
+    "explanationSv": "Den ska göras inom tre månader och sedan skickas till Skatteverket.",
+    "explanationJa": "{遺産目録|いさんもくろく}は3か{月|げつ}{以内|いない}に{作成|さくせい}して、{税務署|ぜいむしょ}に{送|おく}らなければなりません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför måste två personer sägas upp?",
-    "options": [
-     "De hade gjort fel",
-     "De hade visstidsanställningar",
-     "Det blev arbetsbrist",
-     "De ville sluta"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det blev arbetsbrist, och två personer måste sägas upp.",
-    "explanationJa": "{仕事|しごと}が{不足|ふそく}したからです。"
+    "focus": "detail",
+    "statementSv": "Ett beslut från Arbetsdomstolen kan överklagas till hovrätten.",
+    "correct": false,
+    "explanationSv": "Ett beslut från Arbetsdomstolen går inte att överklaga.",
+    "explanationJa": "{労働裁判所|ろうどうさいばんしょ}の{決定|けってい}には{不服|ふふく}を{申|もう}し{立|た}てられません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder turordningen här?",
+    "promptSv": "En anställd tog pengar från kassan och fick sluta samma dag. Vad fick han?",
     "options": [
-     "Den som är äldst sägs upp först",
-     "Arbetsgivaren väljer fritt",
-     "Den som har arbetat kortast tid sägs upp först",
-     "Alla får gå ner i lön"
+     "Laglott",
+     "Testamente",
+     "Bouppteckning",
+     "Avsked"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… den som har arbetat kortast tid sägs upp först.",
-    "explanationJa": "{勤続期間|きんぞくきかん}がいちばん{短|みじか}い{人|ひと}が{先|さき}に{解雇|かいこ}されます。"
+    "correctIndex": 3,
+    "explanationSv": "Det får bara ske om personen har gjort något mycket allvarligt, till exempel tagit pengar från kassan.",
+    "explanationJa": "レジからお{金|かね}を{取|と}るような{重大|じゅうだい}なことをすると、その{日|ひ}のうちに{懲戒解雇|ちょうかいかいこ}（avsked）になることがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den som blir avskedad får lön under en uppsägningstid.",
-    "correct": false,
-    "explanationSv": "Ett avsked betyder att anställningen slutar direkt, utan uppsägningstid.",
-    "explanationJa": "{懲戒解雇|ちょうかいかいこ}には{予告期間|よこくきかん}がありません。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Arbetsdomstolen tyckte att arbetsgivaren hade gjort rätt.",
+    "focus": "inference",
+    "statementSv": "En förälder kan inte genom ett testamente ta ifrån sitt barn hela arvet.",
     "correct": true,
-    "explanationSv": "Där bestämde man att arbetsgivaren hade gjort rätt.",
-    "explanationJa": "{労働裁判所|ろうどうさいばんしょ}は{雇用主|こようぬし}が{正|ただ}しいと{判断|はんだん}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Efter reformen den 30 juni 2022 gäller: ett anställningsavtal gäller tills vidare om inte annat avtalats (4 §); tidsbegränsad anställning kan avtalas bland annat som särskild visstidsanställning, vikariat och säsongsanställning (5 §); provanställning får avtalas för högst sex månader (6 §). Arbetsgivaren ska lämna skriftlig information om anställningsvillkoren senast sju dagar efter att anställningen påbörjats (6 c §).",
-    "source": "Lagen (1982:80) om anställningsskydd (LAS)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Men barn har alltid rätt till sin laglott, alltså hälften av det som de skulle ha fått utan testamente.",
+    "explanationJa": "{子|こ}どもには、{遺言|ゆいごん}がなかった{場合|ばあい}にもらえた{分|ぶん}の{半分|はんぶん}を{受|う}け{取|と}る{権利|けんり}が、いつもあります。"
    },
    {
-    "text": "Uppsägning från arbetsgivarens sida ska vara sakligt grundad på arbetsbrist eller personliga skäl (”sakliga skäl”, 7 §; före 2022 ”saklig grund”) och ska vara skriftlig (8 §). Avskedande får ske om arbetstagaren grovt har åsidosatt sina åligganden mot arbetsgivaren (18 §).",
-    "source": "Lagen (1982:80) om anställningsskydd (LAS)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid uppsägning på grund av arbetsbrist gäller turordning efter anställningstid (22 §); arbetsgivaren får före turordningen undanta högst tre arbetstagare. Den som sagts upp på grund av arbetsbrist har företrädesrätt till återanställning i nio månader om hen varit anställd mer än tolv månader de senaste tre åren och har tillräckliga kvalifikationer (25 §). Avvikelser från lagen kan göras i kollektivavtal (2 §).",
-    "source": "Lagen (1982:80) om anställningsskydd (LAS)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sverige saknar lagstadgad minimilön; löner regleras i kollektivavtal mellan arbetsmarknadens parter.",
-    "source": "Medlingsinstitutet, mi.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Arbetsdomstolen är högsta instans i arbetstvister, och dess domar kan inte överklagas.",
-    "source": "Lagen (1974:371) om rättegången i arbetstvister, 4 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "En anställd stämmer sin arbetsgivare och kräver lön. Vad kallas den anställda i målet?",
+    "options": [
+     "Arvingen",
+     "Käranden",
+     "Vittnet",
+     "Den tilltalade"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den som vänder sig till domstolen med ett krav kallas käranden.",
+    "explanationJa": "{要求|ようきゅう}をもって{裁判所|さいばんしょ}に{訴|うった}える{側|がわ}は「kärande（{原告|げんこく}）」と{呼|よ}ばれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om anställning och arbetsrätt.",
+  "scenarioSv": "Ni pratar om arv och om regler i arbetslivet.",
   "discussionPoints": [
-   "Vilka sorters anställningar har du eller dina vänner haft?",
-   "Är det rättvist att den som har arbetat kortast tid sägs upp först?",
-   "Hur skyddas arbetstagare i ditt land?",
-   "Vad är bra och dåligt med kollektivavtal i stället för en lag om minimilön?"
+   "Tycker du att man ska kunna bestämma helt fritt i sitt testamente?",
+   "Vad är skillnaden mellan reglerna om arv i Sverige och i Japan?",
+   "Är det rätt att det ska vara svårt att säga upp någon? Varför?",
+   "Vad skulle du göra om du blev uppsagd utan sakliga skäl?"
   ]
  },
  "standard": 2
