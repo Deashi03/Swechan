@@ -1,18 +1,20 @@
 {
  "id": "m.hjartats-funktion",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hjärtats funktion",
- "titleJa": "{心臓|しんぞう}の{働|はたら}き",
- "descriptionSv": "Lär dig hur hjärtat pumpar runt blodet i kroppen. Du får veta vad hjärtats fyra rum och klaffar gör, hur blodet går i stora och lilla kretsloppet och hur man mäter sin puls.",
- "descriptionJa": "{心臓|しんぞう}がどのように{血液|けつえき}を{全身|ぜんしん}に{送|おく}り{出|だ}すかを{学|まな}びます。{心臓|しんぞう}の{四|よっ}つの{部屋|へや}と{弁|べん}の{働|はたら}き、{体循環|たいじゅんかん}と{肺循環|はいじゅんかん}での{血液|けつえき}の{流|なが}れ、そして{脈|みゃく}の{測|はか}り{方|かた}がわかるようになります。",
+ "titleJa": "{心臓|しんぞう}のはたらき",
+ "descriptionSv": "Lär dig beskriva hur hjärtat är byggt och hur blodet går genom hjärtat, lungorna och resten av kroppen.",
+ "descriptionJa": "{心臓|しんぞう}のつくりと、{血液|けつえき}が{心臓|しんぞう}、{肺|はい}、{体|からだ}のほかの{部分|ぶぶん}をどのように{流|なが}れるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T05",
  "tags": [
   "biologi",
-  "fysiologi"
+  "kroppen"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.mikroorganismer-i-ekosystem"
+ ],
  "related": [],
  "recommendedOrder": 3510.6373,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett hjärta som aldrig vilar",
+  "titleSv": "En pump som aldrig vilar",
   "paragraphs": [
-   "Yuki går på en hälsokontroll på vårdcentralen. Sjuksköterskan lyssnar på hennes hjärta med ett stetoskop. – Jag hör tydliga hjärtslag, säger hon. Din puls är 64 slag i minuten. Det är bra.",
-   "Yuki undrar hur hjärtat egentligen fungerar. Sjuksköterskan visar en bild. – Hjärtat är en stor muskel, hjärtmuskeln. Det har fyra rum: två förmak upptill och två kammare nedtill. Mellan dem sitter hjärtklaffar som gör att blodet bara går åt ett håll.",
-   "– Från vänster kammare pumpas syrerikt blod ut i aortan, den största pulsådern. Det är början på stora kretsloppet. Blodet går ut i hela kroppen och till sist in i kapillärer, mycket tunna blodkärl. Där lämnar blodet syre till cellerna.",
-   "– Sedan går det syrefattiga blodet tillbaka till hjärtat i venerna. Från höger kammare går det till lungorna. Det kallas lilla kretsloppet. I lungorna tar blodet upp nytt syre, och så börjar allt om igen.",
-   "Till sist berättar sjuksköterskan om kranskärlen. – Hjärtmuskeln behöver också syre. Det får den från kranskärlen, som ligger på hjärtats yta. Motion och rökfrihet håller dem friska. Yuki bestämmer sig för att promenera mer."
+   "Hjärtat är ungefär lika stort som en knuten hand, och det slår omkring 100 000 gånger varje dygn. Det är byggt av hjärtmuskeln, en stark muskel som arbetar av sig själv. Vi kan inte bestämma att den ska slå, och den blir inte trött på samma sätt som musklerna i armar och ben.",
+   "Inuti är hjärtat delat i fyra rum. Högst upp finns två förmak, dit blodet först kommer. Under dem finns två kammare, som pumpar ut blodet. Mellan rummen sitter hjärtklaffar, små luckor som gör att blodet bara kan gå åt ett håll. Det ljud man hör när hjärtat slår kommer från klaffarna när de stänger sig.",
+   "Blodet går i två kretslopp. Från vänster kammare pumpas syrerikt blod ut i aortan, kroppens största pulsåder. Från aortan går mindre pulsådror ut till hela kroppen. Längst ut blir blodkärlen så tunna att de kallas kapillärer. Genom kapillärernas tunna väggar går syre och näring ut till cellerna, och koldioxid kommer in i blodet.",
+   "Sedan går blodet tillbaka till hjärtat i venerna. Det kommer in i höger förmak och går vidare till höger kammare. Därifrån pumpas det till lungorna, där det lämnar koldioxid och tar upp nytt syre. Det syrerika blodet går sedan tillbaka till vänster förmak, och allt börjar om igen.",
+   "Vänster kammare har den tjockaste väggen, eftersom den måste pumpa blodet ut i hela kroppen. Varje gång den drar ihop sig, trycks blodet ut med kraft. Därför kan man känna pulsen där en pulsåder går nära huden, till exempel på handleden eller på halsen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använder sjuksköterskan för att lyssna på hjärtat?",
+    "promptSv": "Hur många gånger slår hjärtat ungefär varje dygn?",
     "options": [
-     "En blodtrycksmätare",
-     "Ett stetoskop",
-     "En pacemaker",
-     "En termometer"
+     "Omkring 100 000 gånger",
+     "Omkring 1 000 gånger",
+     "Omkring 10 000 gånger",
+     "Omkring en miljon gånger"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Sjuksköterskan lyssnar på hennes hjärta med ett stetoskop.",
-    "explanationJa": "{聴診器|ちょうしんき}を{使|つか}います。"
+    "correctIndex": 0,
+    "explanationSv": "Hjärtat är ungefär lika stort som en knuten hand, och det slår omkring 100 000 gånger varje dygn.",
+    "explanationJa": "{心臓|しんぞう}は1{日|にち}に{約|やく}10{万回|まんかい}{打|う}ちます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
+    "focus": "usage",
     "promptSv": "Vad gör hjärtklaffarna?",
     "options": [
-     "De gör blodet syrerikt",
+     "De pumpar ut blodet",
      "De gör att blodet bara går åt ett håll",
-     "De ger hjärtmuskeln syre",
-     "De mäter pulsen"
+     "De ger blodet syre",
+     "De bestämmer när hjärtat ska slå"
     ],
     "correctIndex": 1,
-    "explanationSv": "Mellan dem sitter hjärtklaffar som gör att blodet bara går åt ett håll.",
-    "explanationJa": "{血液|けつえき}が{一方向|いちほうこう}にだけ{流|なが}れるようにします。"
+    "explanationSv": "Mellan rummen sitter hjärtklaffar, små luckor som gör att blodet bara kan gå åt ett håll.",
+    "explanationJa": "{心臓弁|しんぞうべん}は、{血|ち}が{一方向|いっぽうこう}にだけ{流|なが}れるようにする{小|ちい}さなふたです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Var lämnar blodet syre till cellerna?",
-    "options": [
-     "I aortan",
-     "I förmaken",
-     "I kapillärerna",
-     "I hjärtklaffarna"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Blodet går ut i hela kroppen och till sist in i kapillärer, mycket tunna blodkärl. Där lämnar blodet syre till cellerna.",
-    "explanationJa": "{毛細血管|もうさいけっかん}で{酸素|さんそ}を{渡|わた}します。"
+    "focus": "detail",
+    "statementSv": "Syre och näring går ut till cellerna genom aortans vägg.",
+    "correct": false,
+    "explanationSv": "Genom kapillärernas tunna väggar går syre och näring ut till cellerna, och koldioxid kommer in i blodet.",
+    "explanationJa": "{酸素|さんそ}と{栄養|えいよう}は、{毛細血管|もうさいけっかん}の{薄|うす}い{壁|かべ}を{通|とお}って{細胞|さいぼう}に{届|とど}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "I lilla kretsloppet går blodet från hjärtat till lungorna.",
+    "statementSv": "Från höger kammare pumpas blodet till lungorna.",
     "correct": true,
-    "explanationSv": "Från höger kammare går det till lungorna. Det kallas lilla kretsloppet.",
-    "explanationJa": "{肺循環|はいじゅんかん}では、{血液|けつえき}は{心臓|しんぞう}から{肺|はい}へ{行|い}きます。"
+    "explanationSv": "Därifrån pumpas det till lungorna, där det lämnar koldioxid och tar upp nytt syre.",
+    "explanationJa": "{右心室|うしんしつ}から{血|ち}は{肺|はい}へ{送|おく}られます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Hjärtmuskeln får sitt syre direkt från blodet inne i kamrarna.",
-    "correct": false,
-    "explanationSv": "Det får den från kranskärlen, som ligger på hjärtats yta.",
-    "explanationJa": "{心筋|しんきん}は、{心臓|しんぞう}の{外側|そとがわ}にある{冠動脈|かんどうみゃく}から{酸素|さんそ}をもらいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hjärtat har två förmak och två kammare. Hjärtklaffarna gör att blodet bara flyter åt ett håll.",
-    "source": "1177 Vårdguiden, ”Hjärtat och blodomloppet”; Nationalencyklopedin, uppslaget ”hjärta”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stora kretsloppet börjar i vänster kammare och går via aortan ut i kroppen; lilla kretsloppet börjar i höger kammare och går till lungorna.",
-    "source": "Nationalencyklopedin, uppslaget ”blodomlopp”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kapillärerna är tunnare än ett hårstrå. Där byts syre, näring och koldioxid mellan blodet och cellerna.",
-    "source": "Nationalencyklopedin, uppslaget ”kapillär”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hjärtmuskeln får sitt blod genom kranskärlen, som ligger på hjärtats yta.",
-    "source": "1177 Vårdguiden, ”Kärlkramp”; Hjärt-Lungfonden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hos vuxna ligger vilopulsen oftast mellan 60 och 100 slag i minuten. Vältränade personer kan ha lägre puls.",
-    "source": "1177 Vårdguiden; Hjärt-Lungfonden",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför har vänster kammare den tjockaste väggen?",
+    "options": [
+     "Den tar emot blodet från venerna",
+     "Den skickar blodet till lungorna",
+     "Den har flest hjärtklaffar",
+     "Den måste pumpa blodet ut i hela kroppen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Vänster kammare har den tjockaste väggen, eftersom den måste pumpa blodet ut i hela kroppen.",
+    "explanationJa": "{左心室|さしんしつ}は{血|ち}を{全身|ぜんしん}に{送|おく}らなければならないので、{壁|かべ}がいちばん{厚|あつ}いのです。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om hjärtat och om hur man håller det friskt.",
   "discussionPoints": [
-   "Har du någon gång mätt din puls? Hur hög var den?",
-   "Hur skulle du förklara skillnaden mellan stora och lilla kretsloppet?",
-   "Varför tror du att hjärtat behöver fyra rum?",
-   "Vad gör du för att hålla ditt hjärta friskt?"
+   "Hur brukar du känna efter din puls?",
+   "Vad gör du för att hålla hjärtat friskt?",
+   "Varför tror du att hjärtat har blivit en symbol för kärlek i många kulturer?",
+   "Har du lyssnat på någons hjärta? Hur lät det?"
   ]
  },
  "standard": 2
