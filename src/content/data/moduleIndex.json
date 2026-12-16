@@ -92821,17 +92821,17 @@
   {
    "id": "m.frekvens-och-fordelning",
    "contentVersion": 14,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Frekvens och fördelning",
-   "titleJa": "{度数|どすう}と{分布|ぶんぷ}",
-   "descriptionSv": "Lär dig räkna hur ofta något förekommer, göra en frekvenstabell med streck, räkna ut relativ frekvens i procent och gruppera värden i intervall.",
-   "descriptionJa": "{何|なに}かが{出|で}てくる{回数|かいすう}の{数|かぞ}え{方|かた}、{線|せん}を{使|つか}った{度数分布表|どすうぶんぷひょう}の{作|つく}り{方|かた}、パーセントで{表|あらわ}す{相対度数|そうたいどすう}、{値|あたい}を{区間|くかん}に{分|わ}ける{方法|ほうほう}を{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Statistik, urval och modeller",
+   "titleJa": "{統計|とうけい}、{標本|ひょうほん}、モデル",
+   "descriptionSv": "Lär dig förklara hur slump och urval påverkar statistik, varför siffror kan ge en felaktig bild och hur matematiska modeller används i samhället.",
+   "descriptionJa": "{偶然|ぐうぜん}や{標本|ひょうほん}の{選|えら}び{方|かた}が{統計|とうけい}にどう{影響|えいきょう}するか、なぜ{数字|すうじ}が{誤|あやま}ったイメージを{与|あた}えることがあるか、{数学|すうがく}のモデルが{社会|しゃかい}でどう{使|つか}われるかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A01-T06",
    "tags": [
     "matematik",
     "statistik"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 3100.5012,
@@ -92883,18 +92883,20 @@
   {
    "id": "m.medelvarde-och-median",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Medelvärde och median",
    "titleJa": "{平均値|へいきんち}と{中央値|ちゅうおうち}",
-   "descriptionSv": "Lär dig räkna ut medelvärde och median, förstå varför ett extremvärde kan ge en missvisande bild och välja det lägesmått som passar bäst.",
-   "descriptionJa": "{平均値|へいきんち}と{中央値|ちゅうおうち}の{求|もと}め{方|かた}、{外|はず}れ{値|ち}があると{誤|あやま}った{印象|いんしょう}を{与|あた}える{理由|りゆう}、{場面|ばめん}に{合|あ}った{代表値|だいひょうち}の{選|えら}び{方|かた}を{学|まな}びます。",
+   "descriptionSv": "Lär dig räkna ut och jämföra olika lägesmått och förklara varför ett enda mycket högt värde kan ge en missvisande bild av vad som är typiskt.",
+   "descriptionJa": "いろいろな{代表値|だいひょうち}を{計算|けいさん}して{比|くら}べ、とても{高|たか}い{値|あたい}が{一|ひと}つあるだけで{典型的|てんけいてき}な{値|あたい}のイメージがゆがむ{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A01-T06",
    "tags": [
     "matematik",
     "statistik"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.frekvens-och-fordelning"
+   ],
    "related": [],
    "recommendedOrder": 3100.5018,
    "words": [
@@ -92945,18 +92947,20 @@
   {
    "id": "m.diagramtyper",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Diagramtyper",
-   "titleJa": "グラフの{種類|しゅるい}",
-   "descriptionSv": "Lär dig vilket diagram som passar bäst för det du vill visa, till exempel en jämförelse mellan grupper, en andel av helheten eller en förändring över tid.",
-   "descriptionJa": "グループどうしの{比較|ひかく}、{全体|ぜんたい}に{占|し}める{割合|わりあい}、{時間|じかん}による{変化|へんか}など、{示|しめ}したいことに{合|あ}ったグラフの{選|えら}び{方|かた}を{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Diagram och spridning",
+   "titleJa": "グラフとばらつき",
+   "descriptionSv": "Lär dig välja ett diagram som passar det du vill visa och beskriva hur mycket resultat i en datamängd skiljer sig från varandra.",
+   "descriptionJa": "{示|しめ}したい{内容|ないよう}に{合|あ}ったグラフを{選|えら}び、データの{結果|けっか}がどのくらいばらついているかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A01-T06",
    "tags": [
     "matematik",
     "statistik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.medelvarde-och-median"
+   ],
    "related": [],
    "recommendedOrder": 3100.5024,
    "words": [
@@ -93007,18 +93011,20 @@
   {
    "id": "m.vilseledande-statistik",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Vilseledande statistik",
    "titleJa": "{誤解|ごかい}を{招|まね}く{統計|とうけい}",
-   "descriptionSv": "Lär dig känna igen när ett diagram eller en siffra ger en falsk bild, och varför ett samband mellan två saker inte behöver betyda att den ena orsakar den andra.",
-   "descriptionJa": "グラフや{数字|すうじ}が{誤|あやま}った{印象|いんしょう}を{与|あた}えるときの{見分|みわ}け{方|かた}と、{二|ふた}つのものに{関係|かんけい}があっても{一方|いっぽう}が{他方|たほう}の{原因|げんいん}とは{限|かぎ}らない{理由|りゆう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur undersökningar görs och varför ett resultat kan vara osäkert, och känna igen vanliga sätt att få siffror och diagram att lura läsaren.",
+   "descriptionJa": "{調査|ちょうさ}がどのように{行|おこな}われ、なぜ{結果|けっか}が{不確|ふたし}かなことがあるのかを{説明|せつめい}し、{数字|すうじ}やグラフで{読|よ}む{人|ひと}をだますよくある{方法|ほうほう}に{気|き}づけるようになります。",
    "categoryId": "R06-A01-T06",
    "tags": [
     "matematik",
     "statistik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.diagramtyper"
+   ],
    "related": [],
    "recommendedOrder": 3100.5037,
    "words": [
@@ -93069,17 +93075,17 @@
   {
    "id": "m.gransvarden",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Gränsvärden",
-   "titleJa": "{極限|きょくげん}",
-   "descriptionSv": "Lär dig vad ett gränsvärde är, hur en talföljd kan konvergera eller divergera och hur en graf närmar sig en asymptot, med exempel från en studsande boll och en kopp te som svalnar.",
-   "descriptionJa": "{極限|きょくげん}とは{何|なに}か、{数列|すうれつ}が{収束|しゅうそく}したり{発散|はっさん}したりするとはどういうことか、グラフが{漸近線|ぜんきんせん}に{近|ちか}づくようすを、{跳|は}ねるボールや{冷|さ}めていくお{茶|ちゃ}の{例|れい}で{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Gränsvärden och grafer",
+   "titleJa": "{極限|きょくげん}とグラフ",
+   "descriptionSv": "Lär dig förklara när en talföljd närmar sig ett tal och när den inte gör det, och beskriva hur en graf beter sig nära en linje, ett hopp eller ett tal där den saknar värde.",
+   "descriptionJa": "{数列|すうれつ}がある{数|かず}に{近|ちか}づくときとそうでないときを{説明|せつめい}し、グラフが{直線|ちょくせん}や{跳|と}び、{値|あたい}のない{点|てん}の{近|ちか}くでどうなるかを{述|の}べられるようになります。",
    "categoryId": "R06-A02-T01",
    "tags": [
     "matematik",
     "analys"
    ],
-   "level": "B2",
+   "level": "C1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 3210.5006,
@@ -93131,18 +93137,20 @@
   {
    "id": "m.deriveringsregler",
    "contentVersion": 7,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Deriveringsregler",
-   "titleJa": "{微分|びぶん}の{公式|こうしき}",
-   "descriptionSv": "Lär dig derivera potenser, exponentialfunktioner, sinus och cosinus, och när man ska använda produktregeln, kvotregeln och kedjeregeln.",
-   "descriptionJa": "{累乗|るいじょう}、{指数関数|しすうかんすう}、サイン、コサインの{微分|びぶん}のしかたと、{積|せき}の{微分法|びぶんほう}、{商|しょう}の{微分法|びぶんほう}、{合成関数|ごうせいかんすう}の{微分法|びぶんほう}をいつ{使|つか}うかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Derivata och deriveringsregler",
+   "titleJa": "{微分係数|びぶんけいすう}と{微分|びぶん}の{規則|きそく}",
+   "descriptionSv": "Lär dig förklara vad derivatan säger om hur snabbt en funktion ändras och använda några vanliga regler för att räkna ut den.",
+   "descriptionJa": "{導関数|どうかんすう}が{関数|かんすう}の{変化|へんか}の{速|はや}さについて{何|なに}を{示|しめ}すかを{説明|せつめい}し、よく{使|つか}う{規則|きそく}で{導関数|どうかんすう}を{計算|けいさん}できるようになります。",
    "categoryId": "R06-A02-T01",
    "tags": [
     "matematik",
     "analys"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.gransvarden"
+   ],
    "related": [],
    "recommendedOrder": 3210.503,
    "words": [
@@ -93193,18 +93201,20 @@
   {
    "id": "m.extremvarden",
    "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Extremvärden",
-   "titleJa": "{極値|きょくち}",
-   "descriptionSv": "Lär dig hitta en funktions högsta och lägsta värden med derivatan, skilja på maximipunkt, minimipunkt och terrasspunkt med en teckentabell och komma ihåg intervallets ändpunkter.",
-   "descriptionJa": "{微分|びぶん}を{使|つか}って{関数|かんすう}の{最大値|さいだいち}と{最小値|さいしょうち}を{求|もと}め、{増減表|ぞうげんひょう}で{極大点|きょくだいてん}・{極小点|きょくしょうてん}・{接線|せっせん}が{水平|すいへい}な{変曲点|へんきょくてん}を{見分|みわ}けること、そして{区間|くかん}の{端点|たんてん}も{調|しら}べることを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tangenter och extremvärden",
+   "titleJa": "{接線|せっせん}と{極値|きょくち}",
+   "descriptionSv": "Lär dig använda derivatan för att hitta tangenter och normaler och för att bestämma var en funktion har sitt högsta eller lägsta värde.",
+   "descriptionJa": "{導関数|どうかんすう}を{使|つか}って{接線|せっせん}や{法線|ほうせん}を{求|もと}め、{関数|かんすう}がどこで{最大|さいだい}・{最小|さいしょう}になるかを{調|しら}べられるようになります。",
    "categoryId": "R06-A02-T01",
    "tags": [
     "matematik",
     "analys"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.deriveringsregler"
+   ],
    "related": [],
    "recommendedOrder": 3210.5043,
    "words": [
@@ -93255,18 +93265,20 @@
   {
    "id": "m.primitiva-funktioner",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Primitiva funktioner",
-   "titleJa": "{原始関数|げんしかんすう}",
-   "descriptionSv": "Lär dig hitta en primitiv funktion genom att gå baklänges från derivatan, varför man lägger till en integrationskonstant och hur man integrerar ett polynom och kontrollerar svaret.",
-   "descriptionJa": "{微分|びぶん}を{逆|ぎゃく}にたどって{原始関数|げんしかんすう}を{求|もと}める{方法|ほうほう}、{積分定数|せきぶんていすう}をつける{理由|りゆう}、{多項式|たこうしき}の{積分|せきぶん}のしかたと{答|こた}えの{確|たし}かめ{方|かた}を{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Optimering och primitiva funktioner",
+   "titleJa": "{最適化|さいてきか}と{原始関数|げんしかんすう}",
+   "descriptionSv": "Lär dig undersöka var en funktion ökar och minskar, använda det för att hitta den bästa lösningen på ett problem och räkna baklänges från en derivata.",
+   "descriptionJa": "{関数|かんすう}が{増|ふ}えるところと{減|へ}るところを{調|しら}べ、それを{使|つか}って{問題|もんだい}のいちばんよい{答|こた}えを{見|み}つけ、{導関数|どうかんすう}からもとの{関数|かんすう}を{求|もと}められるようになります。",
    "categoryId": "R06-A02-T01",
    "tags": [
     "matematik",
-    "integraler"
+    "analys"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.extremvarden"
+   ],
    "related": [],
    "recommendedOrder": 3210.5049,
    "words": [
@@ -93317,18 +93329,20 @@
   {
    "id": "m.bestamd-integral",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Bestämd integral",
    "titleJa": "{定積分|ていせきぶん}",
-   "descriptionSv": "Lär dig beräkna en bestämd integral mellan en undre och en övre gräns och använda den för att räkna ut till exempel en tillryggalagd sträcka eller en förbrukning.",
-   "descriptionJa": "{下端|かたん}から{上端|じょうたん}までの{定積分|ていせきぶん}を{計算|けいさん}し、それを{使|つか}って{移動距離|いどうきょり}や{使用量|しようりょう}などを{求|もと}める{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig räkna ut en integral mellan två gränser, förklara hur den hänger ihop med arean under en kurva och använda den för att räkna ut en sträcka.",
+   "descriptionJa": "2つの{端|はし}の{間|あいだ}の{積分|せきぶん}を{計算|けいさん}し、それが{曲線|きょくせん}の{下|した}の{面積|めんせき}とどう{関係|かんけい}するかを{説明|せつめい}し、{距離|きょり}の{計算|けいさん}に{使|つか}えるようになります。",
    "categoryId": "R06-A02-T02",
    "tags": [
     "matematik",
-    "integraler"
+    "analys"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.primitiva-funktioner"
+   ],
    "related": [],
    "recommendedOrder": 3210.5055,
    "words": [
@@ -93379,18 +93393,20 @@
   {
    "id": "m.differentialekvationer",
    "contentVersion": 14,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Differentialekvationer",
    "titleJa": "{微分方程式|びぶんほうていしき}",
-   "descriptionSv": "Lär dig vad en differentialekvation är, hur ett riktningsfält visar lösningarna och skillnaden mellan allmän och partikulär lösning, med ett exempel om kaffe som svalnar.",
-   "descriptionJa": "{微分方程式|びぶんほうていしき}とは{何|なに}か、{方向場|ほうこうば}が{解|かい}のようすをどう{示|しめ}すか、{一般解|いっぱんかい}と{特殊解|とくしゅかい}の{違|ちが}いを、{冷|さ}めていくコーヒーの{例|れい}で{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara vad en differentialekvation är, hur man väljer en enda lösning med ett känt startvärde och hur sådana ekvationer används för att beskriva tillväxt.",
+   "descriptionJa": "{微分方程式|びぶんほうていしき}とは{何|なに}か、わかっている{最初|さいしょ}の{値|あたい}を{使|つか}ってどう{解|かい}を1つに{決|き}めるか、そうした{方程式|ほうていしき}が{増加|ぞうか}を{表|あらわ}すのにどう{使|つか}われるかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T02",
    "tags": [
     "matematik",
-    "differentialekvationer"
+    "analys"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.bestamd-integral"
+   ],
    "related": [],
    "recommendedOrder": 3210.5061,
    "words": [
@@ -93441,18 +93457,20 @@
   {
    "id": "m.vektorer",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Vektorer",
    "titleJa": "ベクトル",
-   "descriptionSv": "Lär dig vad en vektor är, hur man beskriver den med riktning, belopp och komponenter, och hur man adderar vektorer, till exempel när vind påverkar hur något rör sig.",
-   "descriptionJa": "ベクトルとは{何|なに}か、{向|む}き・{大|おお}きさ・{成分|せいぶん}でどう{表|あらわ}すか、そして{風|かぜ}がものの{動|うご}きに{影響|えいきょう}するときのように、ベクトルをどう{足|た}すかを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva storheter som har både storlek och riktning, räkna med dem och använda dem för att beskriva hur något flyttas.",
+   "descriptionJa": "{大|おお}きさと{向|む}きをもつ{量|りょう}を{説明|せつめい}し、それを{使|つか}って{計算|けいさん}したり、ものの{移動|いどう}を{表|あらわ}したりできるようになります。",
    "categoryId": "R06-A02-T03",
    "tags": [
     "matematik",
-    "linjär algebra"
+    "geometri"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.differentialekvationer"
+   ],
    "related": [],
    "recommendedOrder": 3210.5068,
    "words": [
@@ -93503,18 +93521,20 @@
   {
    "id": "m.matriser",
    "contentVersion": 13,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Matriser",
    "titleJa": "{行列|ぎょうれつ}",
-   "descriptionSv": "Lär dig vad en matris är, hur man läser rader, kolumner och element med index, och känna igen kvadratiska matriser, enhetsmatrisen och nollmatrisen i tabeller, bilder och kalkylark.",
-   "descriptionJa": "{行列|ぎょうれつ}とは{何|なに}か、{行|ぎょう}・{列|れつ}・{成分|せいぶん}を{添|そ}え{字|じ}でどう{読|よ}むかを{学|まな}び、{表|ひょう}や{画像|がぞう}、{表計算|ひょうけいさん}シートの{中|なか}で{正方行列|せいほうぎょうれつ}・{単位行列|たんいぎょうれつ}・{零行列|れいぎょうれつ}を{見分|みわ}けられるようになります。",
+   "descriptionSv": "Lär dig läsa och beskriva en matris, känna igen några viktiga sorters matriser och förklara hur man adderar och multiplicerar dem.",
+   "descriptionJa": "{行列|ぎょうれつ}を{読|よ}んで{説明|せつめい}し、{大切|たいせつ}な{種類|しゅるい}の{行列|ぎょうれつ}がわかり、{行列|ぎょうれつ}の{足|た}し{算|ざん}と{掛|か}け{算|ざん}の{仕方|しかた}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T03",
    "tags": [
     "matematik",
-    "linjär algebra"
+    "algebra"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vektorer"
+   ],
    "related": [],
    "recommendedOrder": 3210.5074,
    "words": [
@@ -93565,18 +93585,20 @@
   {
    "id": "m.linjara-ekvationssystem",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Linjära ekvationssystem",
    "titleJa": "{連立一次方程式|れんりついちじほうていしき}",
-   "descriptionSv": "Lär dig ställa upp och lösa ekvationssystem med två obekanta med substitutionsmetoden, additionsmetoden och grafiskt, pröva lösningen och förstå när ett system saknar lösning eller har oändligt många.",
-   "descriptionJa": "{未知数|みちすう}が{二|ふた}つの{連立方程式|れんりつほうていしき}を{立|た}て、{代入法|だいにゅうほう}・{加減法|かげんほう}・グラフで{解|と}く{方法|ほうほう}を{学|まな}びます。{解|かい}を{確|たし}かめ、{解|かい}がない{場合|ばあい}や{無数|むすう}にある{場合|ばあい}も{理解|りかい}します。",
+   "descriptionSv": "Lär dig lösa ekvationssystem med två obekanta på olika sätt, förklara när ett system saknar lösning och hur man kan skriva större system med matriser.",
+   "descriptionJa": "2つの{未知数|みちすう}をもつ{連立方程式|れんりつほうていしき}をいろいろな{方法|ほうほう}で{解|と}き、{解|かい}がない{場合|ばあい}や、{大|おお}きな{連立方程式|れんりつほうていしき}を{行列|ぎょうれつ}で{書|か}く{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T03",
    "tags": [
     "matematik",
-    "linjär algebra"
+    "algebra"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.matriser"
+   ],
    "related": [],
    "recommendedOrder": 3210.508,
    "words": [
@@ -93627,18 +93649,20 @@
   {
    "id": "m.determinanter",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Determinanter",
-   "titleJa": "{行列式|ぎょうれつしき}",
-   "descriptionSv": "Lär dig räkna ut determinanten av en 2 × 2-matris och förstå vad den visar: hur mycket en yta förstoras, när en bild blir spegelvänd och varför en matris med determinanten 0 saknar invers.",
-   "descriptionJa": "2×2{行列|ぎょうれつ}の{行列式|ぎょうれつしき}の{計算|けいさん}を{学|まな}び、それが{何|なに}を{表|あらわ}すかを{理解|りかい}します。{面積|めんせき}が{何倍|なんばい}になるか、{画像|がぞう}がいつ{左右反転|さゆうはんてん}するか、そして{行列式|ぎょうれつしき}が0の{行列|ぎょうれつ}に{逆行列|ぎゃくぎょうれつ}がない{理由|りゆう}です。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Determinanter och egenvärden",
+   "titleJa": "{行列式|ぎょうれつしき}と{固有値|こゆうち}",
+   "descriptionSv": "Lär dig räkna ut och tolka determinanten för en matris och förklara vad egenvektorer och egenvärden säger om hur en matris ändrar planet.",
+   "descriptionJa": "{行列|ぎょうれつ}の{行列式|ぎょうれつしき}を{計算|けいさん}して{解釈|かいしゃく}し、{固有|こゆう}ベクトルと{固有値|こゆうち}が、{行列|ぎょうれつ}による{平面|へいめん}の{変化|へんか}について{何|なに}を{示|しめ}すかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T03",
    "tags": [
     "matematik",
-    "linjär algebra"
+    "algebra"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.linjara-ekvationssystem"
+   ],
    "related": [],
    "recommendedOrder": 3210.5086,
    "words": [
@@ -93689,18 +93713,21 @@
   {
    "id": "m.linjara-transformationer",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Linjära transformationer",
-   "titleJa": "{線形変換|せんけいへんかん}",
-   "descriptionSv": "Lär dig hur linjära transformationer som rotation, spegling, förstoring, skjuvning och projektion flyttar punkter i planet, hur de skrivs som matriser och varför de är viktiga i datorgrafik.",
-   "descriptionJa": "{回転|かいてん}・{対称移動|たいしょういどう}・{拡大|かくだい}・せん{断|だん}・{射影|しゃえい}などの{線形変換|せんけいへんかん}が{平面|へいめん}の{点|てん}をどう{動|うご}かすか、{行列|ぎょうれつ}でどう{表|あらわ}すか、そしてコンピューターグラフィックスでなぜ{大切|たいせつ}かを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Matematik i dataspel",
+   "titleJa": "ゲームの{中|なか}の{数学|すうがく}",
+   "descriptionSv": "Lär dig beskriva hur figurer vrids, lutas och får skugga med hjälp av matematik, och förklara vad ett slumpförsök och dess möjliga utfall är.",
+   "descriptionJa": "{数学|すうがく}を{使|つか}って{図形|ずけい}を{回|まわ}したり、{傾|かたむ}けたり、{影|かげ}をつけたりする{方法|ほうほう}を{説明|せつめい}し、{確率|かくりつ}の{試行|しこう}とその{結果|けっか}とは{何|なに}かを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T03",
    "tags": [
     "matematik",
-    "linjär algebra"
+    "geometri",
+    "sannolikhet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.determinanter"
+   ],
    "related": [],
    "recommendedOrder": 3210.5092,
    "words": [
@@ -93751,18 +93778,20 @@
   {
    "id": "m.handelser-och-sannolikheter",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Händelser och sannolikheter",
    "titleJa": "{事象|じしょう}と{確率|かくりつ}",
-   "descriptionSv": "Lär dig vad en händelse och dess komplementhändelse är, hur man skriver sannolikheter i bråkform, decimalform och procent, och hur de stora talens lag förklarar relativ frekvens.",
-   "descriptionJa": "{事象|じしょう}と{余事象|よじしょう}とは{何|なに}か、{確率|かくりつ}を{分数|ぶんすう}・{小数|しょうすう}・パーセントでどう{書|か}くかを{学|まな}び、{大数|たいすう}の{法則|ほうそく}で{相対度数|そうたいどすう}のしくみを{理解|りかい}します。",
+   "descriptionSv": "Lär dig räkna ut sannolikheten för en händelse och för motsatsen till den, och förklara hur ny information och många försök påverkar det man kan säga om chansen.",
+   "descriptionJa": "ある{事象|じしょう}とその{余事象|よじしょう}の{確率|かくりつ}を{計算|けいさん}し、{新|あたら}しい{情報|じょうほう}や{多|おお}くの{試行|しこう}が{確率|かくりつ}についての{判断|はんだん}にどう{影響|えいきょう}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T04",
    "tags": [
     "matematik",
     "sannolikhet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.linjara-transformationer"
+   ],
    "related": [],
    "recommendedOrder": 3210.5099,
    "words": [
@@ -93813,18 +93842,20 @@
   {
    "id": "m.oberoende-handelser",
    "contentVersion": 13,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Oberoende händelser",
    "titleJa": "{独立|どくりつ}な{事象|じしょう}",
-   "descriptionSv": "Lär dig när händelser är oberoende, hur man räknar ut sannolikheten att två oberoende händelser båda inträffar och varför sannolikheten ändras när man drar utan återläggning.",
-   "descriptionJa": "{事象|じしょう}が{独立|どくりつ}なのはどんなときか、{独立|どくりつ}な2つの{事象|じしょう}が{両方|りょうほう}{起|お}こる{確率|かくりつ}をどう{計算|けいさん}するか、そして{取|と}り{出|だ}したものを{戻|もど}さないと{確率|かくりつ}が{変|か}わる{理由|りゆう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig avgöra om händelser påverkar varandra, räkna ut sannolikheten att två saker händer och räkna på hur många sätt man kan ställa saker i ordning.",
+   "descriptionJa": "{事象|じしょう}が{互|たが}いに{影響|えいきょう}し{合|あ}うかどうかを{判断|はんだん}し、2つのことが{起|お}こる{確率|かくりつ}や、ものを{並|なら}べる{方法|ほうほう}が{何通|なんとお}りあるかを{計算|けいさん}できるようになります。",
    "categoryId": "R06-A02-T04",
    "tags": [
     "matematik",
     "sannolikhet"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.handelser-och-sannolikheter"
+   ],
    "related": [],
    "recommendedOrder": 3210.5105,
    "words": [
@@ -93875,18 +93906,20 @@
   {
    "id": "m.vantevarde-och-varians",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Väntevärde och varians",
    "titleJa": "{期待値|きたいち}と{分散|ぶんさん}",
-   "descriptionSv": "Lär dig räkna ut väntevärdet för ett spel eller en försäkring, förstå varför ett negativt väntevärde betyder förlust i längden och hur varians och standardavvikelse mäter spridning.",
-   "descriptionJa": "ゲームや{保険|ほけん}の{期待値|きたいち}の{計算|けいさん}を{学|まな}び、{期待値|きたいち}がマイナスだと{長|なが}い{目|め}で{見|み}て{損|そん}をする{理由|りゆう}と、{分散|ぶんさん}と{標準偏差|ひょうじゅんへんさ}でばらつきをどう{測|はか}るかを{理解|りかい}します。",
+   "descriptionSv": "Lär dig räkna ut vad man i genomsnitt kan vänta sig av ett spel om pengar och förklara varför två spel med samma genomsnitt kan vara olika riskabla.",
+   "descriptionJa": "お{金|かね}を{賭|か}けるゲームで{平均|へいきん}してどれだけ{期待|きたい}できるかを{計算|けいさん}し、{平均|へいきん}が{同|おな}じ2つのゲームでもリスクが{違|ちが}うことがある{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T04",
    "tags": [
     "matematik",
     "sannolikhet"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.oberoende-handelser"
+   ],
    "related": [],
    "recommendedOrder": 3210.5111,
    "words": [
@@ -93937,18 +93970,20 @@
   {
    "id": "m.mangder-och-relationer",
    "contentVersion": 13,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Mängder och relationer",
    "titleJa": "{集合|しゅうごう}と{関係|かんけい}",
-   "descriptionSv": "Lär dig hur man skriver mängder med klammerparenteser, hur man hittar snittet, unionen och komplementet av två mängder och vad relationer och ordnade par är.",
-   "descriptionJa": "{集合|しゅうごう}を{波|なみ}かっこで{書|か}く{方法|ほうほう}、{二|ふた}つの{集合|しゅうごう}の{共通部分|きょうつうぶぶん}・{和集合|わしゅうごう}・{補集合|ほしゅうごう}の{求|もと}め{方|かた}、そして{関係|かんけい}と{順序対|じゅんじょつい}とは{何|なに}かを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva grupper som mängder, räkna ut vad två mängder har gemensamt och vad de har tillsammans, och förklara vad en relation mellan element är.",
+   "descriptionJa": "グループを{集合|しゅうごう}として{表|あらわ}し、2つの{集合|しゅうごう}の{共通部分|きょうつうぶぶん}や{和集合|わしゅうごう}を{求|もと}め、{要素|ようそ}どうしの{関係|かんけい}とは{何|なに}かを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T05",
    "tags": [
     "matematik",
-    "diskret matematik"
+    "logik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.vantevarde-och-varians"
+   ],
    "related": [],
    "recommendedOrder": 3210.5117,
    "words": [
@@ -93999,18 +94034,20 @@
   {
    "id": "m.logiska-operatorer",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Logiska operatorer",
    "titleJa": "{論理演算子|ろんりえんざんし}",
-   "descriptionSv": "Lär dig hur och, eller, inte och om … så fungerar i logik, hur man gör en sanningstabell och vad skillnaden är mellan ett tillräckligt och ett nödvändigt villkor.",
-   "descriptionJa": "{論理|ろんり}での「かつ」「または」「でない」「ならば」のはたらき、{真理値表|しんりちひょう}の{作|つく}り{方|かた}、そして{十分条件|じゅうぶんじょうけん}と{必要条件|ひつようじょうけん}の{違|ちが}いを{学|まな}びます。",
+   "descriptionSv": "Lär dig koppla ihop påståenden med logiska ord, avgöra när de är sanna och förklara varför en sann regel inte alltid gäller åt andra hållet.",
+   "descriptionJa": "{論理|ろんり}の{言葉|ことば}で{命題|めいだい}を{結|むす}びつけ、それがいつ{真|しん}になるかを{判断|はんだん}し、{正|ただ}しい{規則|きそく}でも{逆|ぎゃく}が{成|な}り{立|た}つとはかぎらない{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T05",
    "tags": [
     "matematik",
-    "diskret matematik"
+    "logik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.mangder-och-relationer"
+   ],
    "related": [],
    "recommendedOrder": 3210.5123,
    "words": [
@@ -94061,18 +94098,20 @@
   {
    "id": "m.bevismetoder",
    "contentVersion": 14,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Bevismetoder",
    "titleJa": "{証明|しょうめい}の{方法|ほうほう}",
-   "descriptionSv": "Lär dig hur matematiker visar att något alltid stämmer, med direkt bevis, motsägelsebevis och induktionsbevis, och varför ett enda motexempel räcker för att fälla ett påstående.",
-   "descriptionJa": "{数学者|すうがくしゃ}が、あることがいつも{正|ただ}しいと{示|しめ}す{方法|ほうほう}（{直接証明|ちょくせつしょうめい}、{背理法|はいりほう}、{帰納法|きのうほう}による{証明|しょうめい}）と、{反例|はんれい}が{一|ひと}つあれば{主張|しゅちょう}をくつがえせる{理由|りゆう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur man bevisar något i matematiken på några olika sätt, och beskriva grafer och träd med punkter och kanter.",
+   "descriptionJa": "{数学|すうがく}で{何|なに}かを{証明|しょうめい}するいくつかの{方法|ほうほう}を{説明|せつめい}し、{点|てん}と{辺|へん}を{使|つか}ってグラフや{木|き}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T05",
    "tags": [
     "matematik",
-    "diskret matematik"
+    "logik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.logiska-operatorer"
+   ],
    "related": [],
    "recommendedOrder": 3210.513,
    "words": [
@@ -94123,18 +94162,20 @@
   {
    "id": "m.rekursion",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Rekursion",
    "titleJa": "{再帰|さいき}",
-   "descriptionSv": "Lär dig vad rekursion är, varför varje rekursion behöver ett basfall och hur talföljder, ränta på ränta och fraktaler kan beskrivas med hjälp av sig själva.",
-   "descriptionJa": "{再帰|さいき}とは{何|なに}か、なぜ{再帰|さいき}にはいつも{基底|きてい}ケースが{必要|ひつよう}なのか、そして{数列|すうれつ}・{複利|ふくり}・フラクタルを、それ{自身|じしん}を{使|つか}って{表|あらわ}す{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara olika sätt att söka i en lista och hur man kan lösa ett problem genom att först lösa en mindre del av samma problem.",
+   "descriptionJa": "リストの{中|なか}を{探|さが}すいろいろな{方法|ほうほう}と、{同|おな}じ{問題|もんだい}のより{小|ちい}さな{部分|ぶぶん}を{先|さき}に{解|と}くことで{問題|もんだい}を{解|と}く{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T05",
    "tags": [
     "matematik",
-    "diskret matematik"
+    "datavetenskap"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.bevismetoder"
+   ],
    "related": [],
    "recommendedOrder": 3210.5136,
    "words": [
@@ -94185,18 +94226,20 @@
   {
    "id": "m.talteori",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Talteori",
    "titleJa": "{整数論|せいすうろん}",
-   "descriptionSv": "Lär dig vad delare, multipler och primtal är, hur man hittar största gemensamma delare och minsta gemensamma multipel i vardagen och hur klockaritmetik fungerar.",
-   "descriptionJa": "{約数|やくすう}・{倍数|ばいすう}・{素数|そすう}とは{何|なに}か、{日常|にちじょう}の{場面|ばめん}で{最大公約数|さいだいこうやくすう}と{最小公倍数|さいしょうこうばいすう}を{求|もと}める{方法|ほうほう}、そして{時計|とけい}の{算術|さんじゅつ}のしくみを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva hur heltal är byggda av primtal, använda några enkla knep och regler om delare och förklara några kända frågor i matematiken.",
+   "descriptionJa": "{整数|せいすう}が{素数|そすう}からどのようにできているかを{説明|せつめい}し、{約数|やくすう}についての{簡単|かんたん}な{方法|ほうほう}や{規則|きそく}を{使|つか}い、{数学|すうがく}の{有名|ゆうめい}な{問題|もんだい}をいくつか{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T06",
    "tags": [
     "matematik",
     "talteori"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.rekursion"
+   ],
    "related": [],
    "recommendedOrder": 3210.5142,
    "words": [
@@ -94247,18 +94290,21 @@
   {
    "id": "m.komplexa-tal",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Komplexa tal",
-   "titleJa": "{複素数|ふくそすう}",
-   "descriptionSv": "Lär dig varför matematiker behövde den imaginära enheten i, hur man ritar komplexa tal i talplanet och hur ingenjörer använder dem för att räkna på växelström.",
-   "descriptionJa": "{数学者|すうがくしゃ}が{虚数単位|きょすうたんい}iを{必要|ひつよう}とした{理由|りゆう}、{複素数|ふくそすう}を{複素数平面|ふくそすうへいめん}に{表|あらわ}す{方法|ほうほう}、そしてエンジニアが{交流|こうりゅう}の{計算|けいさん}に{複素数|ふくそすう}を{使|つか}うしくみを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Komplexa tal och topologi",
+   "titleJa": "{複素数|ふくそすう}と{位相幾何学|いそうきかがく}",
+   "descriptionSv": "Lär dig förklara varför man behöver komplexa tal för att lösa vissa ekvationer, och beskriva hur man i topologi jämför former efter antalet hål.",
+   "descriptionJa": "ある{方程式|ほうていしき}を{解|と}くのになぜ{複素数|ふくそすう}が{必要|ひつよう}なのかを{説明|せつめい}し、{位相幾何学|いそうきかがく}で{穴|あな}の{数|かず}によって{形|かたち}を{比|くら}べる{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T06",
    "tags": [
     "matematik",
-    "komplexa tal"
+    "algebra",
+    "geometri"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.talteori"
+   ],
    "related": [],
    "recommendedOrder": 3210.5148,
    "words": [
@@ -94309,18 +94355,20 @@
   {
    "id": "m.numeriska-metoder",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Numeriska metoder",
-   "titleJa": "{数値計算法|すうちけいさんほう}",
-   "descriptionSv": "Lär dig hur datorer räknar fram närmevärden steg för steg, varför avrundningsfel uppstår och hur metoder som iteration och intervallhalvering används i väderprognoser.",
-   "descriptionJa": "コンピューターが{一歩|いっぽ}ずつ{近似値|きんじち}を{求|もと}めるしくみ、{丸|まる}め{誤差|ごさ}が{生|しょう}じる{理由|りゆう}、そして{反復|はんぷく}や{二分法|にぶんほう}などの{方法|ほうほう}が{天気予報|てんきよほう}にどう{使|つか}われているかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Talplanet och numeriska metoder",
+   "titleJa": "{複素数平面|ふくそすうへいめん}と{数値計算|すうちけいさん}",
+   "descriptionSv": "Lär dig visa komplexa tal som punkter i ett plan och förklara hur en dator kan räkna fram ett närmevärde i många små steg.",
+   "descriptionJa": "{複素数|ふくそすう}を{平面|へいめん}{上|じょう}の{点|てん}として{表|あらわ}し、コンピューターがたくさんの{小|ちい}さな{段階|だんかい}で{近似値|きんじち}を{求|もと}める{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T06",
    "tags": [
     "matematik",
-    "numeriska metoder"
+    "numerik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.komplexa-tal"
+   ],
    "related": [],
    "recommendedOrder": 3210.5154,
    "words": [
@@ -94371,18 +94419,20 @@
   {
    "id": "m.kryptografisk-matematik",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Kryptografisk matematik",
-   "titleJa": "{暗号|あんごう}の{数学|すうがく}",
-   "descriptionSv": "Lär dig hur hemliga meddelanden skyddas med matematik, varför kryptering med öppen nyckel bygger på primtal och hur en kontrollsiffra hittar fel i ett nummer.",
-   "descriptionJa": "{秘密|ひみつ}のメッセージが{数学|すうがく}でどう{守|まも}られているか、なぜ{公開鍵|こうかいかぎ}による{暗号化|あんごうか}が{素数|そすう}に{基|もと}づいているのか、そしてチェックディジットがどのように{番号|ばんごう}の{間違|まちが}いを{見|み}つけるのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Kryptografi och optimering",
+   "titleJa": "{暗号|あんごう}と{最適化|さいてきか}",
+   "descriptionSv": "Lär dig förklara hur matematik gör meddelanden hemliga och hittar fel i nummer, och hur man med modeller och krav kan planera på bästa sätt.",
+   "descriptionJa": "{数学|すうがく}がどのようにメッセージを{秘密|ひみつ}にし、{番号|ばんごう}の{間違|まちが}いを{見|み}つけるのかを{説明|せつめい}し、モデルと{条件|じょうけん}を{使|つか}ってもっともよい{計画|けいかく}を{立|た}てる{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A02-T06",
    "tags": [
     "matematik",
-    "kryptografi"
+    "tillämpad matematik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.numeriska-metoder"
+   ],
    "related": [],
    "recommendedOrder": 3210.5161,
    "words": [
