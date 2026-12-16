@@ -1,16 +1,15 @@
 {
  "id": "m.detaljplan-och-bygglov",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Detaljplan och bygglov",
- "titleJa": "{地区詳細計画|ちくしょうさいけいかく}と{建築許可|けんちくきょか}",
- "descriptionSv": "Lär dig hur det går till när man vill bygga till eller bygga nytt: vad detaljplanen säger, hur man söker bygglov och vilka beslut kommunen fattar på vägen.",
- "descriptionJa": "{増築|ぞうちく}や{新築|しんちく}をしたいときの{流|なが}れを{学|まな}びます。{地区計画|ちくけいかく}に{何|なに}が{書|か}かれているか、{建築許可|けんちくきょか}をどう{申請|しんせい}するか、そして{途中|とちゅう}で{市|し}がどんな{決定|けってい}をするのかがわかるようになります。",
+ "titleJa": "{地区|ちく}{詳細|しょうさい}{計画|けいかく}と{建築|けんちく}{許可|きょか}",
+ "descriptionSv": "Lär dig förklara hur kommunen planerar marken och vad som krävs för att få bygga.",
+ "descriptionJa": "{自治体|じちたい}が{土地|とち}の{使|つか}い{方|かた}をどう{計画|けいかく}し、{建物|たてもの}を{建|た}てるには{何|なに}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
-  "samhälle",
-  "stad",
-  "stadsplanering"
+  "kommun",
+  "boende"
  ],
  "level": "B2",
  "prerequisites": [],
@@ -59,119 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett större hus",
+  "titleSv": "Från plan till bygglov",
   "paragraphs": [
-   "Lena och Kalle bor med sina tre barn i ett litet hus med en stor tomt. Huset har blivit för litet, och de vill göra en tillbyggnad med två nya rum. Först läser de detaljplanen på kommunens webbplats. Översiktsplanen visar hur hela kommunen ska växa, men för en enskild tomt är det detaljplanen som gäller.",
-   "En tillbyggnad kräver bygglov. Kalle gör en ritning och skickar den till stadsbyggnadskontoret. Tillbyggnaden blir en halv meter högre än den byggnadshöjd som detaljplanen tillåter. Därför blir det ett grannehörande: kommunen skickar ritningen till grannarna och frågar vad de tycker.",
-   "Efter två månader säger byggnadsnämnden ja. Grannen Göran är inte nöjd och överklagar beslutet, men det står fast. Göran minns att det var ett samråd när detaljplanen gjordes. – Då borde jag ha sagt något, säger han.",
-   "Innan bygget börjar måste familjen få ett startbesked. När allt är klart kommer en person från kommunen och kontrollerar huset, och familjen får slutbesked. Nu får de använda de nya rummen. Lena tänker på en man i området som byggde ett garage utan lov. Hans svartbygge blev dyrt: han fick betala en avgift och riva garaget.",
-   "I trädgården har familjen redan en friggebod för cyklarna. Nu drömmer Kalle om ett attefallshus till sin mamma. Så säger många fortfarande, fast orden inte längre står i lagen: sedan december 2025 får man bygga små hus på högst 30 kvadratmeter på tomten utan bygglov. Familjen har också en sommarstuga vid en sjö, men där kan de inte bygga något mer. Stugan ligger bara 30 meter från vattnet, och där gäller strandskyddet."
+   "I Sverige är det kommunen som bestämmer hur marken får användas. Varje kommun har en översiktsplan som visar hur hela kommunen ska växa, till exempel var det ska finnas bostäder, vägar och natur. Översiktsplanen ger riktningen, men den är inte bindande.",
+   "För ett mindre område gör kommunen en detaljplan. Den visar var hus, gator och parker får ligga, och ofta också den högsta tillåtna byggnadshöjden. Innan planen antas har kommunen ett samråd, där invånare och andra som berörs kan lämna synpunkter.",
+   "Den som vill bygga ett nytt hus eller göra en tillbyggnad behöver oftast bygglov. Man skickar en ansökan med ritningar till stadsbyggnadskontoret. Där kontrollerar tjänstemän att bygget följer detaljplanen. Enkla ärenden beslutar tjänstemännen själva, men svåra frågor går till byggnadsnämnden.",
+   "Om en tillbyggnad blir högre än planen tillåter kan det ändå bli ett ja, men då måste grannarna först få säga vad de tycker. Den som inte är nöjd med beslutet kan överklaga det.",
+   "Vissa små hus får man bygga utan bygglov. Länge talade man om friggebodar, som fick vara högst 15 kvadratmeter, och sedan 2014 om attefallshus, som får vara större. Båda orden kommer från namnen på de ministrar som skrev reglerna. Orden står inte längre i lagen, men många använder dem fortfarande."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför behöver familjen ett grannehörande?",
+    "promptSv": "Vad gäller för översiktsplanen?",
     "options": [
-     "Grannen vill också bygga",
-     "Tillbyggnaden blir högre än detaljplanen tillåter",
-     "Tomten är för liten",
-     "De har inte gjort någon ritning"
+     "Den gäller bara en tomt",
+     "Den måste följas exakt",
+     "Den är inte bindande",
+     "Den görs av staten"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Tillbyggnaden blir en halv meter högre än den byggnadshöjd som detaljplanen tillåter. Därför blir det ett grannehörande.",
-    "explanationJa": "{増築部分|ぞうちくぶぶん}が{計画|けいかく}で{許|ゆる}される{高|たか}さより{高|たか}いからです。"
+    "correctIndex": 2,
+    "explanationSv": "Översiktsplanen ger riktningen, men den är inte bindande.",
+    "explanationJa": "{総合|そうごう}{計画|けいかく}は{方向|ほうこう}を{示|しめ}すだけで、{拘束力|こうそくりょく}はありません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Göran när byggnadsnämnden har sagt ja?",
-    "options": [
-     "Han överklagar beslutet",
-     "Han flyttar",
-     "Han bygger ett garage",
-     "Han går till ett samråd"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Grannen Göran är inte nöjd och överklagar beslutet, men det står fast.",
-    "explanationJa": "{決定|けってい}に{不服|ふふく}を{申|もう}し{立|た}てます。"
+    "statementSv": "Invånarna kan lämna synpunkter på en detaljplan innan den antas.",
+    "correct": true,
+    "explanationSv": "Innan planen antas har kommunen ett samråd, där invånare och andra som berörs kan lämna synpunkter.",
+    "explanationJa": "{計画|けいかく}が{決|き}まる{前|まえ}に{説明会|せつめいかい}があり、{住民|じゅうみん}は{意見|いけん}を{出|だ}せます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att familjen får slutbesked?",
+    "promptSv": "Vart skickar man en ansökan om bygglov med ritningar?",
     "options": [
-     "Att de får börja bygga",
-     "Att de får börja använda de nya rummen",
-     "Att de måste riva tillbyggnaden",
-     "Att de måste skicka en ny ritning"
+     "Till riksdagen",
+     "Till grannarna",
+     "Till stadsbyggnadskontoret",
+     "Till översiktsplanen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "När allt är klart kommer en person från kommunen och kontrollerar huset, och familjen får slutbesked. Nu får de använda de nya rummen.",
-    "explanationJa": "{完成|かんせい}した{部屋|へや}を{使|つか}い{始|はじ}めてよいという{意味|いみ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Man skickar en ansökan med ritningar till stadsbyggnadskontoret.",
+    "explanationJa": "{建築許可|けんちくきょか}の{申請|しんせい}は{都市計画局|としけいかくきょく}に{送|おく}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Mannen som byggde ett garage utan lov fick behålla garaget.",
+    "focus": "inference",
+    "statementSv": "Byggnadsnämnden tar ställning till alla ansökningar om bygglov.",
     "correct": false,
-    "explanationSv": "Hans svartbygge blev dyrt: han fick betala en avgift och riva garaget.",
-    "explanationJa": "{料金|りょうきん}を{払|はら}い、ガレージを{取|と}り{壊|こわ}さなければなりませんでした。"
+    "explanationSv": "Enkla ärenden beslutar tjänstemännen själva, men svåra frågor går till byggnadsnämnden.",
+    "explanationJa": "{簡単|かんたん}な{案件|あんけん}は{職員|しょくいん}が{決|き}めるので、すべてが{委員会|いいんかい}に{行|い}くわけではありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Familjen kan inte bygga mer vid sommarstugan, eftersom den ligger nära vattnet.",
-    "correct": true,
-    "explanationSv": "Stugan ligger bara 30 meter från vattnet, och där gäller strandskyddet.",
-    "explanationJa": "{水|みず}から30メートルしか{離|はな}れていないので、{水辺|みずべ}の{保護規制|ほごきせい}があります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den 1 december 2025 ändrades plan- och bygglagen: reglerna om friggebodar och attefallshus ersattes av nya regler för bygglovsbefriade byggnader, och man får bygga små hus på högst 30 kvadratmeter utan bygglov. Orden friggebod och attefallshus lever kvar i vardagsspråket.",
-    "source": "Boverket, Lista med PBL-ändringar som trädde i kraft den 1 december 2025",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Man får inte börja bygga förrän byggnadsnämnden har gett startbesked, och man får inte ta en ny byggnad i bruk förrän man har fått slutbesked.",
-    "source": "Plan- och bygglagen (2010:900) 10 kap.; Boverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Om en åtgärd avviker från detaljplanen eller ska göras utanför detaljplan ska kommunen ge grannar som berörs möjlighet att yttra sig.",
-    "source": "Plan- och bygglagen (2010:900) 9 kap. 25 §; Boverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Strandskyddet gäller i regel 100 meter från stranden vid hav, sjöar och vattendrag och kan utvidgas till 300 meter.",
-    "source": "Miljöbalken 7 kap.; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som bygger utan lov eller börjar utan startbesked kan få betala en byggsanktionsavgift.",
-    "source": "Plan- och bygglagen (2010:900) 11 kap.; Boverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "inference",
+    "promptSv": "Varför heter de små husen friggebod och attefallshus?",
+    "options": [
+     "Orden kommer från namnen på ministrar",
+     "Orden kommer från två städer",
+     "Det är namnen på två byggföretag",
+     "Lagen kallar dem så i dag"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Båda orden kommer från namnen på de ministrar som skrev reglerna.",
+    "explanationJa": "どちらの{言葉|ことば}も、{規則|きそく}を{作|つく}った{大臣|だいじん}の{名前|なまえ}から{来|き}ています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att bygga och om reglerna för det.",
+  "scenarioSv": "Din vän vill bygga ett litet hus i trädgården och frågar dig hur man gör.",
   "discussionPoints": [
-   "Har du eller någon du känner byggt något? Behövdes det bygglov?",
-   "Varför tror du att det finns regler för hur högt man får bygga?",
-   "Tycker du att grannarna ska få säga sitt om ett bygge?",
-   "Finns det liknande regler för strandskydd i ditt hemland?"
+   "Vad ska vännen göra först?",
+   "Är det bra att grannarna får säga vad de tycker om ett bygge? Varför?",
+   "Hur bestäms det i ditt land vad man får bygga?",
+   "Skulle du vilja bo i ett litet hus på 30 kvadratmeter?"
   ]
  },
  "standard": 2
