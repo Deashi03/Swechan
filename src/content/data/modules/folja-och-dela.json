@@ -1,11 +1,11 @@
 {
  "id": "m.folja-och-dela",
  "contentVersion": 15,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Följa och dela",
  "titleJa": "フォローとシェア",
- "descriptionSv": "Lär dig orden för att få kontakter på nätet: följa andra, svara på vänförfrågningar, dela inlägg och bestämma vad du vill berätta för vem.",
- "descriptionJa": "ネットで{人|ひと}とつながるための{言葉|ことば}を{学|まな}びます。{人|ひと}をフォローする、{友達|ともだち}リクエストに{答|こた}える、{投稿|とうこう}をシェアする、そして{何|なに}を{誰|だれ}に{伝|つた}えるかを{決|き}める、といった{表現|ひょうげん}です。",
+ "descriptionSv": "Lär dig berätta hur du använder sociala medier och bestämmer vem som får se det du lägger ut.",
+ "descriptionJa": "SNSの{使|つか}い{方|かた}や、{投稿|とうこう}を{見|み}られる{人|ひと}をどう{決|き}めているかを{話|はな}せるようになります。",
  "categoryId": "R03-A06-T03",
  "tags": [
   "sociala medier",
@@ -13,7 +13,9 @@
   "internet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hashtaggar-och-trender"
+ ],
  "related": [],
  "recommendedOrder": 1800.5261,
  "words": [
@@ -61,85 +63,85 @@
  "reading": {
   "titleSv": "Nya vänner på nätet",
   "paragraphs": [
-   "Markus har flyttat till Umeå för att plugga. Han känner nästan ingen i staden, så han vill bygga ett nytt nätverk.",
-   "Först byter han profilbild och skriver lite om sig själv på sin profil. Sedan börjar han följa en klubb i Umeå som spelar fotboll. Klubben följer honom tillbaka, så nu följer de varandra. Det är ömsesidigt.",
-   "En dag får Markus en vänförfrågan från en tjej i hans klass. Han accepterar den direkt. Han får också en vänförfrågan från en person som han inte känner alls. Den ignorerar han. Han lägger till två killar från klubben i stället.",
-   "Klubben delar ofta bilder från sina träningar. Markus får en notis varje gång. Han delar en bild från en match och skickar vidare ett inlägg om nästa match till sin bror. Hans bror skriver tillbaka i ett privatmeddelande: ”Ska vi gå dit?”",
-   "Markus har nu fyrtio följare. Han tycker om att hålla koll på vad hans nya vänner gör. Men han vill inte dela med sig av allt. Vissa saker vill han bara berätta för sin familj."
+   "Markus har flyttat till Umeå för att plugga. Han känner nästan ingen i staden, så han vill hitta nya vänner.",
+   "Först byter han bild och skriver lite om sig själv på sin profil. Sedan börjar han följa en klubb i Umeå som spelar fotboll. Klubben följer honom tillbaka. Snart får han också en vänförfrågan från en tjej i hans klass, och han säger ja direkt.",
+   "Klubben delar ofta bilder från sina träningar, och Markus delar en bild från en match. Efter en månad har han fyrtio följare. Men han vill inte att alla ska se allt. Han går in i appens inställningar och ändrar sina sekretessinställningar. Nu är hans bilder bara synliga för vänner.",
+   "Alla i klassen pratar om en ny app där man lägger ut en bild varje dag vid samma tid. Markus prövar den också. – Det är nog bara en fluga, säger hans bror. Om ett år använder ingen den.",
+   "Markus är ibland ensam på kvällarna. Men han tror att det är övergående. Han har redan fått några nya vänner, och på lördag ska han se en match med killarna från klubben."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför vill Markus bygga ett nytt nätverk?",
+    "focus": "inference",
+    "promptSv": "Varför vill Markus hitta nya vänner?",
     "options": [
-     "Han vill börja jobba på en klubb",
-     "Hans familj har flyttat",
-     "Han har tappat sin mobil",
-     "Han känner nästan ingen i Umeå"
+     "Han vill börja jobba på en klubb.",
+     "Hans familj har flyttat.",
+     "Han har tappat sin mobil.",
+     "Han känner nästan ingen i Umeå."
     ],
     "correctIndex": 3,
-    "explanationSv": "Han känner nästan ingen i staden, så han vill bygga ett nytt nätverk.",
-    "explanationJa": "ウーメオにほとんど{知|し}り{合|あ}いがいないからです。"
+    "explanationSv": "Han känner nästan ingen i staden, så han vill hitta nya vänner.",
+    "explanationJa": "マルクスは{町|まち}にほとんど{知|し}り{合|あ}いがいないので、{新|あたら}しい{友達|ともだち}を{作|つく}りたいのです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att Markus och klubben följer varandra ömsesidigt?",
-    "options": [
-     "Bara klubben följer Markus",
-     "Bara Markus följer klubben",
-     "De följer båda varandra",
-     "De har slutat följa varandra"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Klubben följer honom tillbaka, så nu följer de varandra. Det är ömsesidigt.",
-    "explanationJa": "お{互|たが}いにフォローし{合|あ}っているという{意味|いみ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
     "focus": "detail",
-    "statementSv": "Markus accepterade vänförfrågan från personen som han inte kände.",
-    "correct": false,
-    "explanationSv": "Han får också en vänförfrågan från en person som han inte känner alls. Den ignorerar han.",
-    "explanationJa": "{知|し}らない{人|ひと}からのリクエストは{無視|むし}しました。"
+    "promptSv": "Vem kan se Markus bilder efter att han har ändrat sina sekretessinställningar?",
+    "options": [
+     "Bara hans vänner",
+     "Alla",
+     "Ingen",
+     "Bara klubben"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Nu är hans bilder bara synliga för vänner.",
+    "explanationJa": "{今|いま}は、{写真|しゃしん}を{見|み}られるのは{友達|ともだち}だけです。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad menar Markus bror med att den nya appen bara är en fluga?",
+    "options": [
+     "Den handlar om insekter.",
+     "Den är farlig.",
+     "Den är populär bara en kort tid.",
+     "Den är dyr."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Det är nog bara en fluga, säger hans bror.",
+    "explanationJa": "「fluga」は、{短|みじか}い{間|あいだ}だけ{流行|はや}ってすぐ{消|き}えるもの、という{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Markus med inlägget om nästa match?",
-    "options": [
-     "Han raderar det",
-     "Han skickar vidare det till sin bror",
-     "Han skriver ut det",
-     "Han gillar det inte"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… skickar vidare ett inlägg om nästa match till sin bror.",
-    "explanationJa": "{弟|おとうと}（{兄|あに}）に{転送|てんそう}します。"
+    "statementSv": "Markus säger nej till vänförfrågan från tjejen i klassen.",
+    "correct": false,
+    "explanationSv": "Snart får han också en vänförfrågan från en tjej i hans klass, och han säger ja direkt.",
+    "explanationJa": "クラスの{女|おんな}の{子|こ}からの{友達|ともだち}リクエストに、マルクスはすぐに「はい」と{答|こた}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Markus vill inte visa allt om sitt liv på nätet.",
+    "statementSv": "Markus tror att han inte kommer att vara ensam länge.",
     "correct": true,
-    "explanationSv": "Men han vill inte dela med sig av allt.",
-    "explanationJa": "すべてをネットで{見|み}せたいわけではありません。"
+    "explanationSv": "Men han tror att det är övergående.",
+    "explanationJa": "マルクスは、さびしさは{一時的|いちじてき}なものだと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vem ni följer och vad ni delar på nätet.",
+  "scenarioSv": "Ni pratar om hur ni använder sociala medier.",
   "discussionPoints": [
-   "Vilka följer du på sociala medier?",
-   "Accepterar du vänförfrågningar från personer som du inte känner?",
-   "Vad delar du gärna med dig av, och vad delar du aldrig?",
-   "Hur håller du koll på vad dina vänner gör?"
+   "Vilka konton följer du? Varför?",
+   "Vad gör du när du får en vänförfrågan från någon du inte känner?",
+   "Har du kollat dina sekretessinställningar? Vem kan se det du lägger ut?",
+   "Vilken app tror du bara är en fluga?"
   ]
  },
  "standard": 2
