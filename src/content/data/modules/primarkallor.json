@@ -1,19 +1,21 @@
 {
  "id": "m.primarkallor",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Primärkällor",
  "titleJa": "{一次史料|いちじしりょう}",
- "descriptionSv": "Lär dig skilja mellan olika slags historiska källor, som kvarlevor och berättande källor, och varför en förstahandsuppgift ofta är mer värd än en andrahandsuppgift.",
- "descriptionJa": "{遺物|いぶつ}と{叙述史料|じょじゅつしりょう}のようなさまざまな{史料|しりょう}を{区別|くべつ}し、{直接|ちょくせつ}の{情報|じょうほう}が{又聞|またぎ}きの{情報|じょうほう}よりも{価値|かち}が{高|たか}いことが{多|おお}い{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vilka sorters källor historiker använder och hur man prövar om en källa är att lita på. Du kan också beskriva vad muntlig historia kan berätta som skrivna källor inte gör.",
+ "descriptionJa": "{歴史家|れきしか}がどんな{種類|しゅるい}の{史料|しりょう}を{使|つか}い、{史料|しりょう}が{信頼|しんらい}できるかをどう{確|たし}かめるかを{説明|せつめい}できるようになります。また、オーラルヒストリーが{書|か}かれた{史料|しりょう}にはないことを{伝|つた}えられる{点|てん}も{説明|せつめい}できます。",
  "categoryId": "R04-A05-T06",
  "tags": [
   "historia",
-  "forskning",
-  "källor"
+  "källor",
+  "metod"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.arkiv-och-handlingar"
+ ],
  "related": [],
  "recommendedOrder": 2300.6462,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Brev från Amerika",
+  "titleSv": "Spår och berättelser från det förflutna",
   "paragraphs": [
-   "Forskare delar ofta in källorna i två grupper. En kvarleva är något som finns kvar från en tid, till exempel ett kvitto, ett verktyg eller en biljett. En berättande källa är en text där någon berättar om något som har hänt.",
-   "Kenji skriver en uppsats om de svenskar som reste till Amerika på 1800-talet. Mellan 1850 och 1930 lämnade över en miljon människor Sverige. Han vill använda primärkällor, alltså källor från samtida människor som själva var med.",
-   "I ett arkiv hittar han en brevväxling mellan en ung kvinna i Amerika och hennes mamma i Småland. Breven är förstahandsuppgifter: kvinnan berättar om sitt eget liv i den nya staden. Ett fotografi av kvinnan och hennes man är också bevarat. Bilden är en kvarleva.",
-   "Kenji läser också en självbiografi som en präst skrev när han var gammal. Prästen återger vad andra har berättat om resan över havet. Det är bara andrahandsuppgifter, och upphovsmannen skrev boken femtio år senare.",
-   "Hans lärare tipsar om en dagbok som ett ögonvittne skrev på båten. – Det är en handskrift, så den är svår att läsa, säger hon. Men den är bättre än en sekundärkälla eller en krönika som skrevs långt senare."
+   "Den som forskar i historia kan inte resa tillbaka i tiden. Hon måste i stället bygga sin bild av det förflutna på källor, alltså allt som har kommit till oss från den tid hon undersöker. Källor från själva tiden kallas primärkällor.",
+   "Man brukar dela in källorna i två grupper. En kvarleva är något som finns kvar från en äldre tid, till exempel ett verktyg, en byggnad eller ett kvitto. Den berättar inte om något, men den visar hur något var. En berättande källa är i stället en text där någon berättar om något som har hänt, till exempel en krönika eller ett brev. Samma sak kan vara båda: ett brev är en kvarleva av ett samtal, men det berättar också om händelser.",
+   "Vid en berättande källa frågar man först vem upphovsmannen är, alltså den som skrev den. Var hon själv med, eller hade hon bara hört andra tala om det? Man kan ofta lita mer på en förstahandsuppgift än på det som har gått genom många led. En brevväxling mellan två personer kan visa hur de tänkte just då, utan att de visste hur det skulle gå.",
+   "Från 1800-talet finns också fotografier. Men även en bild kan vara ordnad: fotografen bestämde vad som skulle vara med. Många gamla tidningar och kyrkböcker kan man i dag läsa på mikrofilm, små bilder av sidorna som man förstorar i en särskild apparat, eller som skannade bilder på en dator.",
+   "Vanliga människor skrev sällan om sina liv. Därför arbetar forskare också med muntlig historia. De intervjuar äldre personer och låter dem berätta sin livsberättelse. Berättaren minns kanske inte alla år rätt, men hon kan berätta hur det kändes att leva då, något som inga papper visar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad är en kvarleva enligt texten?",
+    "focus": "usage",
+    "promptSv": "Vad är en kvarleva, enligt texten?",
     "options": [
-     "Något som finns kvar från en tid, till exempel ett kvitto",
-     "En text där någon berättar om en resa",
-     "En bok om någons liv",
-     "En lärare som tipsar om källor"
+     "En text som berättar om en händelse",
+     "Något som finns kvar från en äldre tid",
+     "En intervju med en äldre person",
+     "En bild på mikrofilm"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En kvarleva är något som finns kvar från en tid, till exempel ett kvitto, ett verktyg eller en biljett.",
-    "explanationJa": "レシートのように、ある{時代|じだい}から{残|のこ}っているものです。"
+    "correctIndex": 1,
+    "explanationSv": "En kvarleva är något som finns kvar från en äldre tid, till exempel ett verktyg, en byggnad eller ett kvitto.",
+    "explanationJa": "「kvarleva」とは、{道具|どうぐ}や{建物|たてもの}、{領収書|りょうしゅうしょ}など、{昔|むかし}から{残|のこ}っているもののことです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka skrev breven som Kenji hittar?",
-    "options": [
-     "En präst och hans son",
-     "Kenji och hans lärare",
-     "En ung kvinna i Amerika och hennes mamma",
-     "Två soldater på en båt"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "I ett arkiv hittar han en brevväxling mellan en ung kvinna i Amerika och hennes mamma i Småland.",
-    "explanationJa": "アメリカの{若|わか}い{女性|じょせい}とスモーランドの{母親|ははおや}です。"
+    "focus": "inference",
+    "statementSv": "Ett brev kan vara både en kvarleva och en berättande källa.",
+    "correct": true,
+    "explanationSv": "Samma sak kan vara båda: ett brev är en kvarleva av ett samtal, men det berättar också om händelser.",
+    "explanationJa": "{同|おな}じものが{両方|りょうほう}になることがあります。{手紙|てがみ}はやり{取|と}りの{遺物|いぶつ}ですが、{出来事|できごと}についても{語|かた}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ger prästens bok bara andrahandsuppgifter om resan?",
+    "focus": "detail",
+    "promptSv": "Vad frågar man först vid en berättande källa?",
     "options": [
-     "Han skrev boken på båten",
-     "Boken är en handskrift",
-     "Han reste aldrig själv",
-     "Han återger vad andra har berättat"
+     "Hur gammal källan är",
+     "Var källan ligger i dag",
+     "Vem upphovsmannen är",
+     "Hur lång texten är"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Prästen återger vad andra har berättat om resan över havet.",
-    "explanationJa": "{牧師|ぼくし}はほかの{人|ひと}から{聞|き}いた{話|はなし}を{伝|つた}えているからです。"
+    "correctIndex": 2,
+    "explanationSv": "Vid en berättande källa frågar man först vem upphovsmannen är, alltså den som skrev den.",
+    "explanationJa": "{叙述史料|じょじゅつしりょう}では、まず{作成者|さくせいしゃ}、つまりそれを{書|か}いた{人|ひと}が{誰|だれ}かを{問|と}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Fotografiet av kvinnan och hennes man har försvunnit.",
+    "statementSv": "Ett fotografi visar alltid allt precis som det var.",
     "correct": false,
-    "explanationSv": "Ett fotografi av kvinnan och hennes man är också bevarat.",
-    "explanationJa": "{写真|しゃしん}は{残|のこ}っています。"
+    "explanationSv": "Men även en bild kan vara ordnad: fotografen bestämde vad som skulle vara med.",
+    "explanationJa": "{写真|しゃしん}も{作|つく}られたものであることがあります。{何|なに}を{写|うつ}すかは{写真家|しゃしんか}が{決|き}めたからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Dagboken från båten är lätt att läsa.",
-    "correct": false,
-    "explanationSv": "Det är en handskrift, så den är svår att läsa.",
-    "explanationJa": "{手書|てが}きなので{読|よ}みにくいです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Omkring 1,2–1,3 miljoner svenskar utvandrade till Nordamerika mellan ungefär 1850 och 1930.",
-    "source": "Nationalencyklopedin, uppslagsord emigration; SCB, Emigrationsutredningen",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Indelningen av historiska källor i kvarlevor och berättande källor är standard i svensk källkritisk metod.",
-    "source": "Torsten Thurén, Källkritik (Liber)",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Personerna i texten (Kenji, kvinnan i Amerika, prästen) är påhittade exempel.",
-    "source": "Påhittad scen i lästexten",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "promptSv": "Vad kan muntlig historia ge som inga papper visar?",
+    "options": [
+     "Exakta årtal",
+     "Hur det kändes att leva då",
+     "Namnen på alla kungar",
+     "Bilder av gamla tidningar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Berättaren minns kanske inte alla år rätt, men hon kan berätta hur det kändes att leva då, något som inga papper visar.",
+    "explanationJa": "{語|かた}り{手|て}は{年|とし}を{正確|せいかく}に{覚|おぼ}えていないかもしれませんが、{当時|とうじ}の{暮|く}らしがどんな{気持|きも}ちだったかを{話|はな}せます。それはどんな{書類|しょるい}にも{表|あらわ}れないことです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om primärkällor och om vad gamla brev och bilder kan berätta.",
+  "scenarioSv": "Ni pratar om källor till historien och om era egna familjers berättelser.",
   "discussionPoints": [
-   "Finns det gamla brev eller fotografier i din familj?",
-   "Skulle du vilja skriva en självbiografi? Varför eller varför inte?",
-   "Vad kan ett kvitto eller en biljett berätta om en tid?",
-   "Kan man alltid lita på ett ögonvittne?"
+   "Vilken sorts källa tycker du är mest intressant att läsa? Varför?",
+   "Har du sparat brev eller fotografier från din familj?",
+   "Vad skulle du vilja fråga en äldre person om hennes eller hans liv?",
+   "Varför kan det vara svårt att lita på en enda källa?"
   ]
  },
  "standard": 2
