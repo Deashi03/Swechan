@@ -1,0 +1,149 @@
+{
+ "id": "m.shoppa-klader-i-stan",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Shoppa kläder i stan",
+ "titleJa": "{街|まち}で{服|ふく}を{買|か}う",
+ "descriptionSv": "Lär dig prata om att gå i affärer och köpa kläder, och berätta vad du ser i butikerna.",
+ "descriptionJa": "{店|みせ}を{回|まわ}って{服|ふく}を{買|か}うことについて{話|はな}し、{店|みせ}で{見|み}たものを{説明|せつめい}できるようになります。",
+ "categoryId": "R01-A05-T03",
+ "tags": [
+  "handla",
+  "kläder",
+  "köpcentrum"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.adresser-och-post"
+ ],
+ "related": [],
+ "recommendedOrder": 500.5236,
+ "words": [
+  {
+   "senseId": "s.köpcentrum.1",
+   "active": true
+  },
+  {
+   "senseId": "s.shoppa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-i-affärer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fönstershoppa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klädbutik.1",
+   "active": true
+  },
+  {
+   "senseId": "s.butikskedja.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skyltfönster.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skyltdocka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kollektion.1",
+   "active": true
+  },
+  {
+   "senseId": "s.damavdelning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En lördag i centrum",
+  "paragraphs": [
+   "Sara och Maja ska gå i affärer på lördag. De tar bussen in till centrum, där det finns ett stort köpcentrum med över tjugo klädbutiker.",
+   "– Jag har inte så mycket pengar den här månaden, säger Maja. Jag tänker mest fönstershoppa. – Det gör inget, svarar Sara. Det är roligt att titta också.",
+   "Många butiker hör till stora butikskedjor som finns i hela Sverige, och några finns i Japan också. Men det finns också en liten butik som bara säljer kläder från svenska märken.",
+   "I ett skyltfönster står tre skyltdockor i ljusa kläder. – Nu har vårens nya kollektion kommit, säger Sara. Hon vill se mer, så de går in.",
+   "Damavdelningen ligger på övervåningen. Sara provar en grön jacka och en vit tröja. Jackan passar perfekt, och hon köper den.",
+   "Maja köper ingenting, men hon har haft en rolig dag. – Det är skönt att shoppa utan att köpa, säger hon och skrattar. Då blir man inte fattig."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur många klädbutiker finns det i köpcentrumet?",
+    "options": [
+     "Tre",
+     "Tio",
+     "Över tjugo",
+     "En"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "De tar bussen in till centrum, där det finns ett stort köpcentrum med över tjugo klädbutiker.",
+    "explanationJa": "ショッピングセンターには{洋服店|ようふくてん}が20{軒|けん}{以上|いじょう}あります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Maja ska fönstershoppa?",
+    "options": [
+     "Hon köper fönster.",
+     "Hon tittar men köper inget.",
+     "Hon handlar på nätet.",
+     "Hon köper mycket."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Jag har inte så mycket pengar den här månaden, säger Maja.",
+    "explanationJa": "お{金|かね}があまりないので、マヤは{買|か}わずに{見|み}るだけにするつもりです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad ser de i skyltfönstret?",
+    "options": [
+     "Tre skyltdockor i ljusa kläder",
+     "En stor skylt med priser",
+     "En gammal jacka",
+     "Många skor"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I ett skyltfönster står tre skyltdockor i ljusa kläder.",
+    "explanationJa": "ショーウィンドウには、{明|あか}るい{色|いろ}の{服|ふく}を{着|き}たマネキンが3{体|たい}{立|た}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Damavdelningen ligger längst ner i huset.",
+    "correct": false,
+    "explanationSv": "Damavdelningen ligger på övervåningen.",
+    "explanationJa": "{婦人服|ふじんふく}{売|う}り{場|ば}は{上|うえ}の{階|かい}にあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Maja är glad fast hon inte köper något.",
+    "correct": true,
+    "explanationSv": "Maja köper ingenting, men hon har haft en rolig dag.",
+    "explanationJa": "マヤは{何|なに}も{買|か}いませんでしたが、{楽|たの}しい{一日|いちにち}を{過|す}ごしました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni ska gå och shoppa kläder tillsammans.",
+  "discussionPoints": [
+   "Var brukar du köpa kläder?",
+   "Tycker du om att fönstershoppa?",
+   "Handlar du hellre i stora butikskedjor eller i små butiker?",
+   "Vilka butikskedjor finns både i Sverige och i Japan?"
+  ]
+ },
+ "standard": 2
+}
