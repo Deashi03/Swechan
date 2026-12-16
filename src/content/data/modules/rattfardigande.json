@@ -1,18 +1,21 @@
 {
  "id": "m.rattfardigande",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Rättfärdigande",
- "titleJa": "{正当化|せいとうか}",
- "descriptionSv": "Lär dig varför kunskap kräver goda skäl och inte bara en sann tro, hur man underbygger en slutsats och varför exemplet med klockan som stod still är så känt.",
- "descriptionJa": "なぜ{知識|ちしき}には{正|ただ}しい{信念|しんねん}だけでなく{十分|じゅうぶん}な{理由|りゆう}が{必要|ひつよう}なのか、{結論|けつろん}をどう{裏付|うらづ}けるか、そして{止|と}まった{時計|とけい}の{例|れい}がなぜ{有名|ゆうめい}なのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Evidens och belägg",
+ "titleJa": "エビデンスと{根拠|こんきょ}",
+ "descriptionSv": "Lär dig förklara skillnaden mellan starka och svaga belägg och resonera om vad som talar för och emot ett påstående.",
+ "descriptionJa": "{強|つよ}い{根拠|こんきょ}と{弱|よわ}い{根拠|こんきょ}の{違|ちが}いを{説明|せつめい}し、ある{主張|しゅちょう}に{賛成|さんせい}する{根拠|こんきょ}と{反対|はんたい}する{根拠|こんきょ}について{論|ろん}じられるようになります。",
  "categoryId": "R04-A04-T02",
  "tags": [
+  "historia",
   "filosofi",
   "kunskapsteori"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.evidens-och-belagg"
+ ],
  "related": [],
  "recommendedOrder": 2200.5191,
  "words": [
@@ -58,106 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Klockan som stod still",
+  "titleSv": "Hur vet vi att något stämmer?",
   "paragraphs": [
-   "Anna börjar lektionen med en gammal tanke: kunskap är en sann tro som man kan rättfärdiga. Det räcker alltså inte att tron är sann. Man måste också ha skäl. Ett ogrundat påstående är inte kunskap, även om det råkar stämma.",
-   "Yuki frågar vad ett bra rättfärdigande är. – Du behöver argument som underbygger din slutsats, säger Anna. Skälen ska vara övertygande och resonemanget ska hålla. Ett cirkelresonemang räcker inte: Jag vet att jag har rätt, eftersom jag aldrig har fel.",
-   "Sedan berättar hon om en känd filosof som gav ett exempel. En man tittar på en klocka som visar tre. Han tror på goda grunder att klockan är tre, och det är den. Men klockan har stått still sedan i går. Hans tro är sann och verkar välgrundad. Ändå vet han inte vad klockan är, han hade bara tur.",
-   "År 1963 skrev en filosof från USA en kort text med liknande exempel. Sedan dess har filosofer letat efter ett bättre kriterium för kunskap. Anna avslutar: – Det vi håller för sant måste vara försvarbart. När någon gör ett kunskapsanspråk, fråga alltid: Hur vet du det?"
+   "Både forskare och domstolar måste ofta fråga sig om ett påstående stämmer. De letar efter det som talar för och det som talar emot. Inom forskning och vård kallas sådana belägg ofta evidens. I domstolen talar man i stället om bevisning.",
+   "Alla belägg är inte lika starka. Om en person berättar något som hon bara har hört från andra, är det hörsägen. Det är svagt som belägg, eftersom den som berättar inte själv var med. En forskare som läser en gammal text frågar därför om den som skrev texten själv såg det som hände.",
+   "Anekdotiska belägg är också svaga. Om några personer säger att en dryck hjälpte mot huvudvärk, kan det vara sant, men det kan också finnas andra orsaker. För att belägga att något fungerar behöver man pröva det på många personer och jämföra.",
+   "Därför vill vården vara evidensbaserad. Det betyder att metoderna ska bygga på resultat från forskning, inte bara på vana eller tro.",
+   "Ibland räcker ett enda motbevis. Om en teori säger att alla svanar är vita, räcker det att hitta en svart svan för att visa att teorin är fel. Den som vill rättfärdiga en åsikt bör alltså inte bara leta efter det som talar för den, utan också ärligt titta på det som talar emot."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad räcker inte för kunskap, enligt den gamla tanken?",
+    "promptSv": "Vad kallas belägg i domstolen?",
     "options": [
-     "Att tron är sann",
-     "Att man har skäl",
-     "Att man kan rättfärdiga tron",
-     "Att resonemanget håller"
+     "Evidens",
+     "Bevisning",
+     "Hörsägen",
+     "Motbevis"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det räcker alltså inte att tron är sann. Man måste också ha skäl.",
-    "explanationJa": "{信念|しんねん}が{正|ただ}しいだけでは{足|た}りません。"
+    "correctIndex": 1,
+    "explanationSv": "I domstolen talar man i stället om bevisning.",
+    "explanationJa": "{裁判所|さいばんしょ}では、{証拠|しょうこ}のことを「bevisning」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför är ”Jag vet att jag har rätt, eftersom jag aldrig har fel” ett cirkelresonemang?",
+    "promptSv": "Vad betyder hörsägen?",
     "options": [
-     "Det är för långt",
-     "Skälet förutsätter det som ska visas",
-     "Det handlar om en klocka",
-     "Det är en fråga"
+     "Något man har sett själv",
+     "Ett resultat från forskning",
+     "Ett papper i domstolen",
+     "Något man bara har hört från andra"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett cirkelresonemang räcker inte: Jag vet att jag har rätt, eftersom jag aldrig har fel.",
-    "explanationJa": "{証明|しょうめい}すべきことを、すでに{理由|りゆう}として{使|つか}っているからです。"
+    "correctIndex": 3,
+    "explanationSv": "Om en person berättar något som hon bara har hört från andra, är det hörsägen.",
+    "explanationJa": "「hörsägen」は、{自分|じぶん}で{見|み}たのではなく、ほかの{人|ひと}から{聞|き}いただけのことです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Klockan som mannen tittar på fungerade som vanligt.",
+    "statementSv": "Anekdotiska belägg är starka belägg.",
     "correct": false,
-    "explanationSv": "Men klockan har stått still sedan i går.",
-    "explanationJa": "{時計|とけい}は{昨日|きのう}から{止|と}まっていました。"
+    "explanationSv": "Anekdotiska belägg är också svaga.",
+    "explanationJa": "{個人|こじん}の{体験談|たいけんだん}に{基|もと}づく{根拠|こんきょ}は{弱|よわ}いものです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför vet mannen inte vad klockan är, fast hans tro är sann?",
+    "focus": "inference",
+    "promptSv": "Varför kan ett enda motbevis räcka?",
     "options": [
-     "Han kan inte läsa en klocka",
-     "Han hade bara tur",
-     "Han har ingen klocka",
-     "Han tror inte på klockan"
+     "Det är alltid ett vittnesmål",
+     "Domstolen bestämmer det",
+     "Det kommer alltid från vården",
+     "Det kan visa att en teori är fel"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ändå vet han inte vad klockan är, han hade bara tur.",
-    "explanationJa": "{運|うん}がよかっただけだからです。"
+    "correctIndex": 3,
+    "explanationSv": "Om en teori säger att alla svanar är vita, räcker det att hitta en svart svan för att visa att teorin är fel.",
+    "explanationJa": "「すべての{白鳥|はくちょう}は{白|しろ}い」という{理論|りろん}は、{黒|くろ}い{白鳥|はくちょう}が{一羽|いちわ}{見|み}つかるだけで{誤|あやま}りだとわかります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Filosofer är fortfarande inte helt överens om vad kunskap är.",
-    "correct": true,
-    "explanationSv": "Sedan dess har filosofer letat efter ett bättre kriterium för kunskap.",
-    "explanationJa": "1963{年|ねん}{以来|いらい}、よりよい{基準|きじゅん}が{探|さが}され{続|つづ}けています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den klassiska analysen av kunskap som sann, rättfärdigad (välgrundad) tro går tillbaka på Platons dialog Theaitetos.",
-    "source": "Nationalencyklopedin, ”kunskap”, ”kunskapsteori”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bertrand Russell gav i Human Knowledge (1948) exemplet med en klocka som har stannat men som råkar visa rätt tid.",
-    "source": "Bertrand Russell, Human Knowledge: Its Scope and Limits (1948)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Edmund Gettier, en amerikansk filosof, visade 1963 i artikeln ”Is Justified True Belief Knowledge?” att sann rättfärdigad tro inte räcker för kunskap.",
-    "source": "Nationalencyklopedin, ”Gettierproblemet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Den som vill rättfärdiga en åsikt ska bara leta efter det som talar för den.",
+    "correct": false,
+    "explanationSv": "Den som vill rättfärdiga en åsikt bör alltså inte bara leta efter det som talar för den, utan också ärligt titta på det som talar emot.",
+    "explanationJa": "{自分|じぶん}の{意見|いけん}を{正当化|せいとうか}するには、{反対|はんたい}の{根拠|こんきょ}にも{正直|しょうじき}に{目|め}を{向|む}けるべきです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som krävs för att man ska veta något.",
+  "scenarioSv": "Ni pratar om hur man vet om något är sant.",
   "discussionPoints": [
-   "Hur kan du rättfärdiga en åsikt som du har?",
-   "Ge ett exempel på en ogrundad oro.",
-   "Har du hört ett cirkelresonemang?",
-   "Vilka kriterier har du när du ska lita på en nyhet?"
+   "Har du hört något som visade sig bara vara hörsägen?",
+   "Varför tror många människor på anekdotiska belägg?",
+   "Hur kan du ta reda på om ett råd om hälsa är evidensbaserat?",
+   "Hur skulle du rättfärdiga en åsikt som du har?"
   ]
  },
  "standard": 2
