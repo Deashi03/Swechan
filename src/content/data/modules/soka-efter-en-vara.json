@@ -1,7 +1,7 @@
 {
  "id": "m.soka-efter-en-vara",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Söka efter en vara",
  "titleJa": "{商品|しょうひん}を{検索|けんさく}する",
  "descriptionSv": "Lär dig söka efter en vara i en nätbutik, filtrera och sortera sökresultaten och välja rätt storlek.",
@@ -11,8 +11,10 @@
   "handel",
   "internet"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.kopa-frukt-och-gronsaker"
+ ],
  "related": [],
  "recommendedOrder": 500.6043,
  "words": [
@@ -60,12 +62,12 @@
  "reading": {
   "titleSv": "En ny vinterjacka",
   "paragraphs": [
-   "Leo behöver en ny vinterjacka. Han vill gärna handla på nätet, så han letar online. E-handeln är stor i Sverige, och många butiker har en nätbutik.",
-   "Han skriver ”vinterjacka” i sökfältet. Det blir 2 000 sökresultat! Han provar ett annat sökord: ”vinterjacka barn”.",
+   "Leo behöver en ny vinterjacka. Familjen vill gärna handla på nätet, så Leo och Erik letar online. E-handeln är stor i Sverige, och många butiker har en nätbutik.",
+   "Leo skriver ”vinterjacka” i sökfältet. Det blir 2 000 sökresultat! Han provar ett annat sökord: ”vinterjacka barn”.",
    "Sedan klickar han på kategorin ”Barn”. Där kan han filtrera på storlek och färg. Han vill ha en blå jacka i storlek 146.",
    "Han sorterar efter pris och väljer ”lägsta pris först”. En jacka kostar bara 399 kronor. Men på produktbilden ser den mer grå ut än blå.",
-   "Han tittar i storleksguiden. Jackan är liten i storleken, så han behöver 152.",
-   "Leo kan inte bestämma sig. Han lägger jackan på sin önskelista och visar den för Aiko."
+   "Erik tittar i storleksguiden. – Den här jackan är liten i storleken, säger han. Du behöver nog 152.",
+   "Medan Leo tänker klickar Erik in på herravdelningen. Han behöver också en ny jacka. Till slut beställer de två jackor, en blå och en svart."
   ],
   "questions": [
    {
@@ -80,23 +82,23 @@
      "Storlek 146"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han skriver ”vinterjacka” i sökfältet.",
-    "explanationJa": "「{冬|ふゆ}のジャケット」です。"
+    "explanationSv": "Leo skriver ”vinterjacka” i sökfältet.",
+    "explanationJa": "レオは{最初|さいしょ}に、{検索欄|けんさくらん}に「{冬|ふゆ}のジャケット」と{入力|にゅうりょく}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur många sökresultat blir det först?",
+    "focus": "usage",
+    "promptSv": "Varför filtrerar Leo på storlek och färg?",
     "options": [
-     "500",
-     "146",
-     "399",
-     "2 000"
+     "För att få lägsta pris",
+     "För att se fler sökresultat",
+     "För att se jackor för män",
+     "För att bara se de jackor som passar honom"
     ],
     "correctIndex": 3,
-    "explanationSv": "Det blir 2 000 sökresultat!",
-    "explanationJa": "2000{件|けん}です。"
+    "explanationSv": "Där kan han filtrera på storlek och färg.",
+    "explanationJa": "サイズと{色|いろ}で{絞|しぼ}り{込|こ}むと、{合|あ}わないジャケットが{表示|ひょうじ}されなくなります。"
    },
    {
     "kind": "choice",
@@ -111,25 +113,25 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Han sorterar efter pris och väljer ”lägsta pris först”.",
-    "explanationJa": "{値段|ねだん}{順|じゅん}です。"
+    "explanationJa": "レオは{値段|ねだん}{順|じゅん}に{並|なら}べ、{安|やす}い{順|じゅん}を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "inference",
     "statementSv": "Leo behöver en större storlek än han trodde.",
     "correct": true,
-    "explanationSv": "Jackan är liten i storleken, så han behöver 152.",
-    "explanationJa": "{大|おお}きいサイズが{必要|ひつよう}です。"
+    "explanationSv": "Du behöver nog 152.",
+    "explanationJa": "ジャケットが{小|ちい}さめなので、146ではなく152が{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Leo köper jackan direkt.",
+    "focus": "detail",
+    "statementSv": "Erik köper ingenting till sig själv.",
     "correct": false,
-    "explanationSv": "Leo kan inte bestämma sig. Han lägger jackan på sin önskelista.",
-    "explanationJa": "まだ{買|か}いません。"
+    "explanationSv": "Han behöver också en ny jacka.",
+    "explanationJa": "エリックも{新|あたら}しいジャケットが{必要|ひつよう}で、{黒|くろ}いジャケットを{注文|ちゅうもん}します。"
    }
   ],
   "factSources": [
