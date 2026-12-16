@@ -1,19 +1,20 @@
 {
  "id": "m.arbetsmoment-och-etapper",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Arbetsmoment och etapper",
- "titleJa": "{工事|こうじ}の{作業|さぎょう}と{段階|だんかい}",
- "descriptionSv": "Du lär dig att följa ett bygge från början till slut: vad som händer i varje etapp, hur en tidsplan läses och hur man talar om att arbetet går enligt plan eller ligger efter.",
- "descriptionJa": "{工事|こうじ}を{始|はじ}めから{終|お}わりまでたどれるようになります。それぞれの{段階|だんかい}で{何|なに}が{行|おこな}われるか、{工程表|こうていひょう}の{読|よ}み{方|かた}、そして{作業|さぎょう}が{予定|よてい}どおりに{進|すす}んでいるか、{遅|おく}れているかの{言|い}い{方|かた}を{学|まな}びます。",
+ "titleJa": "{作業工程|さぎょうこうてい}と{段階|だんかい}",
+ "descriptionSv": "Lär dig beskriva i vilken ordning ett hus byggs, vilka mål som finns i tidsplanen och hur man skyddar sig mot risker under arbetet.",
+ "descriptionJa": "{家|いえ}がどの{順番|じゅんばん}で{建|た}てられるか、{工程表|こうていひょう}にどんな{目標|もくひょう}があるか、そして{作業中|さぎょうちゅう}の{危険|きけん}からどう{身|み}を{守|まも}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T02",
  "tags": [
-  "bygg",
-  "arbete",
-  "planering"
+  "byggteknik",
+  "byggprocess"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.byggsakerhet"
+ ],
  "related": [],
  "recommendedOrder": 4110.6102,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett hus i tio etapper",
+  "titleSv": "Ett bygge steg för steg",
   "paragraphs": [
-   "Sara och Johan har köpt ett radhus som ska byggas i Örebro. Entreprenören skickar en tidsplan med tio etapper. Byggstarten är i mars, och inflyttningen ska vara i december. Byggtiden blir alltså nio månader.",
-   "I mars tar kommunens politiker det första spadtaget. Sedan börjar markarbetena. Maskinerna schaktar för grunden och rören, och de spränger bort en stor sten. I april gjuter man grunden.",
-   "I maj börjar stomresningen. Kranen lyfter upp färdiga väggar av trä, och på tre veckor står husen där. I juni har bygget tätt hus, och byggherren bjuder på taklagsfest med smörgåstårta.",
-   "Efter sommaren kommer installationerna: el, vatten och värme. Men det regnar mycket i september, och arbetet ligger efter. – Vi har två veckors försening, säger platschefen. Sara blir orolig.",
-   "I oktober och november gör hantverkarna ytskikten: golv, kakel och färg. Platschefen tar in fler målare, och till slut färdigställer de husen bara några dagar för sent. Inflyttningen blir den femtonde december."
+   "Ett stort bygge görs i flera etapper, och varje etapp måste vara klar innan nästa kan börja. Platschefen gör en tidsplan som visar när varje del ska vara färdig. Redan innan byggstarten måste det finnas en arbetsmiljöplan. Den visar vilka risker som finns på bygget och hur man ska arbeta säkert.",
+   "Det första som händer på bygget är markarbeten. Man tar bort träd och stenar, gräver för grunden och för rören och lägger grus så att marken blir stabil. Sedan gör man grunden. När den är klar börjar stomresningen: en kran lyfter upp väggar och bjälklag av trä eller betong, och huset växer snabbt på höjden.",
+   "Under stomresningen är fallande föremål en stor risk. En skruv eller ett verktyg som faller från en hög våning kan skada någon allvarligt. Därför bär alla hjälm, och ingen får gå under kranen när den lyfter något.",
+   "Ett viktigt mål i tidsplanen är tätt hus. Då har huset tak, väggar och fönster, så att regn och snö inte kommer in. När taket är på plats har man ofta en taklagsfest. Det är en gammal svensk tradition där den som har beställt huset bjuder alla som arbetar där på mat.",
+   "Efter tätt hus kan arbetet fortsätta inne, även när det är kallt ute. Nu kommer installationerna: el, vatten, avlopp och värme. Sist kommer golv, kakel och färg. Takhöjden i nya lägenheter är ofta ungefär två och en halv meter, men i gamla hus kan den vara mycket högre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång är byggtiden?",
+    "promptSv": "Vad måste finnas innan byggstarten?",
     "options": [
-     "Ett år",
-     "Nio månader",
-     "Tio veckor",
-     "Sex månader"
+     "En taklagsfest",
+     "Tätt hus",
+     "En arbetsmiljöplan",
+     "Alla installationer"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Byggtiden blir alltså nio månader.",
-    "explanationJa": "{工期|こうき}は9か{月|げつ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Redan innan byggstarten måste det finnas en arbetsmiljöplan.",
+    "explanationJa": "{着工|ちゃっこう}の{前|まえ}に、{労働安全衛生計画|ろうどうあんぜんえいせいけいかく}ができていなければなりません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad händer efter att grunden har gjutits?",
-    "options": [
-     "Man tar det första spadtaget",
-     "Hantverkarna gör ytskikten",
-     "Man schaktar för rören",
-     "Stomresningen börjar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I maj börjar stomresningen.",
-    "explanationJa": "{基礎|きそ}のあと、5{月|がつ}に{躯体|くたい}の{組|く}み{立|た}てが{始|はじ}まります。"
+    "statementSv": "Markarbetena kommer efter stomresningen.",
+    "correct": false,
+    "explanationSv": "Det första som händer på bygget är markarbeten.",
+    "explanationJa": "{土工事|どこうじ}は{工事|こうじ}でいちばん{最初|さいしょ}に{行|おこな}われます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ligger arbetet efter i september?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att man har tätt hus?",
     "options": [
-     "Det kommer ingen kran",
-     "Det regnar mycket",
-     "Sara ändrar sig",
-     "Elen är fel"
+     "Alla installationer är klara",
+     "Grunden är gjord",
+     "Huset har tak, väggar och fönster",
+     "Huset har fått golv och kakel"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Men det regnar mycket i september, och arbetet ligger efter.",
-    "explanationJa": "9{月|がつ}に{雨|あめ}がたくさん{降|ふ}ったからです。"
+    "correctIndex": 2,
+    "explanationSv": "Då har huset tak, väggar och fönster, så att regn och snö inte kommer in.",
+    "explanationJa": "「tätt hus」は、{屋根|やね}と{壁|かべ}と{窓|まど}がついて、{雨|あめ}や{雪|ゆき}が{入|はい}らなくなった{状態|じょうたい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Taklagsfesten är i juni.",
-    "correct": true,
-    "explanationSv": "I juni har bygget tätt hus, och byggherren bjuder på taklagsfest med smörgåstårta.",
-    "explanationJa": "6{月|がつ}に{雨仕舞|あまじまい}が{終|お}わり、{上棟式|じょうとうしき}が{開|ひら}かれます。"
+    "focus": "inference",
+    "statementSv": "Elektrikerna gör sitt arbete innan huset har fått tak.",
+    "correct": false,
+    "explanationSv": "Nu kommer installationerna: el, vatten, avlopp och värme.",
+    "explanationJa": "{電気|でんき}などの{設備工事|せつびこうじ}は、{家|いえ}に{雨|あめ}が{入|はい}らなくなってから{行|おこな}われます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Förseningen blev till slut två veckor.",
-    "correct": false,
-    "explanationSv": "… till slut färdigställer de husen bara några dagar för sent.",
-    "explanationJa": "{最後|さいご}には、{遅|おく}れは{数日|すうじつ}だけになりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Taklagsfest, när taket är på plats, är en gammal tradition på svenska byggen.",
-    "source": "Nordiska museet; Nationalencyklopedin, taklagsfest",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "promptSv": "Varför får ingen gå under kranen när den lyfter något?",
+    "options": [
+     "Kranen kan köra iväg",
+     "Något kan falla ner",
+     "Det är för kallt där",
+     "Där görs installationer"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En skruv eller ett verktyg som faller från en hög våning kan skada någon allvarligt.",
+    "explanationJa": "{高|たか}い{階|かい}からねじや{道具|どうぐ}が{落|お}ちると、{人|ひと}に{大|おお}けがをさせることがあるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stora projekt som tar lång tid och om att följa en tidsplan.",
+  "scenarioSv": "Ni pratar om hur ett hus byggs och om traditioner på bygget.",
   "discussionPoints": [
-   "Har du varit med om att ett bygge eller en renovering låg efter?",
-   "Vad gör man om ett projekt får en försening?",
-   "Finns det något som liknar taklagsfest i Japan?",
-   "Vilken etapp i ett bygge tycker du verkar svårast?"
+   "Har du följt ett bygge nära där du bor? Vad såg du?",
+   "Finns det en fest som liknar taklagsfest i Japan?",
+   "Vilken etapp i ett bygge tror du är svårast?",
+   "Vilken takhöjd tycker du om i ett hem?"
   ]
  },
  "standard": 2
