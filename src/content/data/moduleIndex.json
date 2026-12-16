@@ -2357,17 +2357,21 @@
   {
    "id": "m.mejeriprodukter-och-alternativ",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Mejeriprodukter och alternativ",
-   "titleJa": "{乳製品|にゅうせいひん}とその{代替品|だいたいひん}",
-   "descriptionSv": "Du lär dig hitta rätt i mjölkhyllan: vad de olika sorterna av mjölk heter, vad man gör av mjölk och vad den som inte tål laktos kan välja i stället.",
-   "descriptionJa": "{乳製品|にゅうせいひん}の{売|う}り{場|ば}で{迷|まよ}わなくなります。{牛乳|ぎゅうにゅう}の{種類|しゅるい}の{名前|なまえ}、{牛乳|ぎゅうにゅう}から{作|つく}るもの、そして{乳糖|にゅうとう}が{合|あ}わない{人|ひと}が{代|か}わりに{選|えら}べるものを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Mjölk, grädde och fil",
+   "titleJa": "{牛乳|ぎゅうにゅう}、{生|なま}クリーム、フィール",
+   "descriptionSv": "Lär dig vad olika sorter av mjölk, grädde och ost heter i Sverige och prata om var de kommer ifrån och när man äter dem.",
+   "descriptionJa": "スウェーデンでのいろいろな{牛乳|ぎゅうにゅう}、クリーム、チーズの{名前|なまえ}を{覚|おぼ}え、それがどこから{来|く}るのか、いつ{食|た}べるのかについて{話|はな}せるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "mat",
+    "mejeri",
+    "handla"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.portioner-och-tillbehor-till-maten"
+   ],
    "related": [],
    "recommendedOrder": 5.5118,
    "words": [
@@ -2418,17 +2422,20 @@
   {
    "id": "m.bonor-och-linser",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Bönor och linser",
    "titleJa": "{豆|まめ}とレンズ{豆|まめ}",
-   "descriptionSv": "Bönor, linser och andra baljväxter: hur man förbereder dem och varför de är nyttiga.",
-   "descriptionJa": "{豆|まめ}、レンズ{豆|まめ}などの{豆類|まめるい}：{下|した}ごしらえの{仕方|しかた}と、{体|からだ}にいい{理由|りゆう}。",
+   "descriptionSv": "Lär dig prata om bönor och linser och förklara hur man gör när man lagar mat av dem, från torra bönor till färdig mat.",
+   "descriptionJa": "{豆|まめ}やレンズ{豆|まめ}について{話|はな}し、{乾燥|かんそう}した{豆|まめ}からできあがった{料理|りょうり}まで、どうやって{作|つく}るかを{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
-    "mat"
+    "mat",
+    "vegetariskt"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.mejeriprodukter-och-alternativ"
+   ],
    "related": [],
    "recommendedOrder": 5.5124,
    "words": [
@@ -11298,18 +11305,21 @@
   {
    "id": "m.hamta-och-lamna",
    "contentVersion": 3,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Hämta och lämna",
-   "titleJa": "{迎|むか}えと{送|おく}り",
-   "descriptionSv": "Lär dig prata om att köra, hämta och lämna barn och saker, och om hur familjen delar på det som ska göras.",
-   "descriptionJa": "{子|こ}どもや{物|もの}を{車|くるま}で{送|おく}ったり、{迎|むか}えに{行|い}ったり、{届|とど}けたりすることや、{家族|かぞく}でするべきことをどう{分|わ}けるかについて{話|はな}せるようになります。",
+   "titleJa": "{送|おく}り{迎|むか}え",
+   "descriptionSv": "Lär dig prata om att lämna och hämta barn, ge och be om skjuts och dela upp sysslorna i familjen.",
+   "descriptionJa": "{子|こ}どもの{送|おく}り{迎|むか}えや、{車|くるま}で{送|おく}ってもらうこと・{送|おく}ってあげること、{家族|かぞく}での{用事|ようじ}の{分担|ぶんたん}について{話|はな}せるようになります。",
    "categoryId": "R01-A04-T04",
    "tags": [
+    "familj",
     "vardag",
-    "verb"
+    "barn"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.storlek-fart-och-kyla"
+   ],
    "related": [],
    "recommendedOrder": 400.5121,
    "words": [
@@ -13469,21 +13479,22 @@
    "bodyFile": "service-i-butiken.json"
   },
   {
-   "id": "m.v2-131",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Hitta rätt produkt (utkast)",
-   "titleJa": "{正|ただ}しい{商品|しょうひん}を{見|み}つける",
-   "descriptionSv": "Lär dig välja rätt vara bland många liknande: förstå vad som står på förpackningen, hitta det du tål och vill ha, och fråga personalen när något saknas.",
-   "descriptionJa": "よく{似|に}た{商品|しょうひん}の{中|なか}から{正|ただ}しいものを{選|えら}べるようになります。パッケージの{表示|ひょうじ}を{理解|りかい}し、{自分|じぶん}が{食|た}べられるもの・{欲|ほ}しいものを{見|み}つけ、{商品|しょうひん}がないときは{店員|てんいん}に{聞|き}けるようになります。",
+   "id": "m.lasa-pa-forpackningen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Läsa på förpackningen",
+   "titleJa": "パッケージの{表示|ひょうじ}を{読|よ}む",
+   "descriptionSv": "Lär dig välja mellan olika varor i affären och förstå vad som står på förpackningen, till exempel om socker och nötter.",
+   "descriptionJa": "お{店|みせ}でいろいろな{商品|しょうひん}から{選|えら}び、{砂糖|さとう}やナッツのことなど、パッケージに{書|か}いてあることを{理解|りかい}できるようになります。",
    "categoryId": "R01-A05-T01",
    "tags": [
-    "handel",
-    "butik",
+    "handla",
     "mat"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.service-i-butiken"
+   ],
    "related": [],
    "recommendedOrder": 500.5131,
    "words": [
@@ -13529,7 +13540,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-131.json"
+   "bodyFile": "lasa-pa-forpackningen.json"
   },
   {
    "id": "m.provrum-och-koer",
@@ -16857,18 +16868,21 @@
   {
    "id": "m.tunnelbana-och-pendeltag",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tunnelbana och pendeltåg",
    "titleJa": "{地下鉄|ちかてつ}と{通勤|つうきん}{電車|でんしゃ}",
-   "descriptionSv": "Lär dig resa med tunnelbana och pendeltåg i en stor stad, hitta rätt station på kartan och klara dig i trängseln när det är rusningstid.",
-   "descriptionJa": "{大|おお}きな{町|まち}で{地下鉄|ちかてつ}や{通勤電車|つうきんでんしゃ}に{乗|の}り、{路線図|ろせんず}で{正|ただ}しい{駅|えき}を{見|み}つけ、ラッシュアワーの{混雑|こんざつ}の{中|なか}でも{困|こま}らないようになります。",
+   "descriptionSv": "Lär dig prata om att pendla med tåg och tunnelbana, hitta rätt på stationen och förstå de oskrivna reglerna i rulltrappan.",
+   "descriptionJa": "{電車|でんしゃ}や{地下鉄|ちかてつ}での{通勤|つうきん}について{話|はな}し、{駅|えき}で{迷|まよ}わずに{移動|いどう}して、エスカレーターでの{暗黙|あんもく}のきまりを{理解|りかい}できるようになります。",
    "categoryId": "R01-A06-T01",
    "tags": [
     "resor",
-    "kollektivtrafik"
+    "kollektivtrafik",
+    "stad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.tunnelbana-buss-och-farja"
+   ],
    "related": [],
    "recommendedOrder": 600.5127,
    "words": [

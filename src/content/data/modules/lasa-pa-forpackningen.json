@@ -1,0 +1,148 @@
+{
+ "id": "m.lasa-pa-forpackningen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Läsa på förpackningen",
+ "titleJa": "パッケージの{表示|ひょうじ}を{読|よ}む",
+ "descriptionSv": "Lär dig välja mellan olika varor i affären och förstå vad som står på förpackningen, till exempel om socker och nötter.",
+ "descriptionJa": "お{店|みせ}でいろいろな{商品|しょうひん}から{選|えら}び、{砂糖|さとう}やナッツのことなど、パッケージに{書|か}いてあることを{理解|りかい}できるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "handla",
+  "mat"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.service-i-butiken"
+ ],
+ "related": [],
+ "recommendedOrder": 500.5131,
+ "words": [
+  {
+   "senseId": "s.märke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eget-märke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.variant.1",
+   "active": true
+  },
+  {
+   "senseId": "s.storpack.1",
+   "active": true
+  },
+  {
+   "senseId": "s.smaksatt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.naturell.1",
+   "active": true
+  },
+  {
+   "senseId": "s.osötad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.innehållsförteckning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tillsats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spår-av.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Framför hyllan med yoghurt",
+  "paragraphs": [
+   "Omar står i mataffären med en lång inköpslista. Hans fru har bett honom köpa yoghurt, flingor och kakor till barnens kalas.",
+   "Framför hyllan med yoghurt blir han förvirrad. Det finns så många varianter: smaksatt med jordgubbar, smaksatt med vanilj, naturell, mager och fet. Han väljer en stor naturell yoghurt. Den kan barnen själva äta med sylt.",
+   "Sedan går han till flingorna. Det dyra märket finns i en liten förpackning. Butikens eget märke finns i storpack och kostar mindre per kilo. – Det tar jag, tänker Omar.",
+   "Hans dotter vill inte ha för mycket socker, så han letar efter osötade flingor. Han läser innehållsförteckningen. Där står det havre, råg och salt, men inget socker och inga tillsatser.",
+   "Det svåraste är kakorna. Ett av barnen som kommer på kalaset blir sjuk av nötter. Omar vänder på paketet. ”Kan innehålla spår av nötter”, står det med små bokstäver.",
+   "Han ställer tillbaka paketet och hittar andra kakor, som inte har gjorts nära nötter. Nu är han nöjd."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilken yoghurt väljer Omar?",
+    "options": [
+     "Smaksatt med jordgubbar",
+     "Smaksatt med vanilj",
+     "Naturell",
+     "Ingen alls"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han väljer en stor naturell yoghurt.",
+    "explanationJa": "オマルは{大|おお}きなプレーンヨーグルトを{選|えら}びます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Butikens eget märke är dyrare per kilo.",
+    "correct": false,
+    "explanationSv": "Butikens eget märke finns i storpack och kostar mindre per kilo.",
+    "explanationJa": "プライベートブランドは{大容量|だいようりょう}パックで、キロあたりが{安|やす}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför läser Omar innehållsförteckningen?",
+    "options": [
+     "För att se priset",
+     "För att se vilket märke det är",
+     "För att se vad som finns i flingorna",
+     "För att se när affären stänger"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han läser innehållsförteckningen.",
+    "explanationJa": "{原材料|げんざいりょう}{表示|ひょうじ}を{読|よ}んで、シリアルに{何|なに}が{入|はい}っているかを{確|たし}かめます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Flingorna har inga tillsatser.",
+    "correct": true,
+    "explanationSv": "Där står det havre, råg och salt, men inget socker och inga tillsatser.",
+    "explanationJa": "シリアルには{砂糖|さとう}も{添加物|てんかぶつ}も{入|はい}っていません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför ställer Omar tillbaka kakorna?",
+    "options": [
+     "De kan innehålla lite nötter.",
+     "De är för dyra.",
+     "De är för söta.",
+     "De är för små."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "”Kan innehålla spår av nötter”, står det med små bokstäver.",
+    "explanationJa": "ナッツが{微量|びりょう}に{含|ふく}まれているかもしれないので、ナッツで{具合|ぐあい}が{悪|わる}くなる{子|こ}のために{棚|たな}に{戻|もど}します。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att välja varor i mataffären.",
+  "discussionPoints": [
+   "Brukar du köpa butikens eget märke eller kända märken?",
+   "Läser du innehållsförteckningen när du handlar?",
+   "Tycker du om smaksatt eller naturell yoghurt?",
+   "Vad skiljer en mataffär i Japan från en i Sverige?"
+  ]
+ },
+ "standard": 2
+}
