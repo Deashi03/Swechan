@@ -1,19 +1,20 @@
 {
  "id": "m.vattenfororeningar",
  "contentVersion": 10,
- "updatedAt": "2026-12-09",
- "titleSv": "Vattenföroreningar",
- "titleJa": "{水質汚染|すいしつおせん}",
- "descriptionSv": "Du lär dig förklara hur övergödning, algblomning och syrebrist hänger ihop i Östersjön och beskriva andra sätt som sjöar och hav förorenas på.",
- "descriptionJa": "バルト{海|かい}で{富栄養化|ふえいようか}、{藻類|そうるい}の{大量発生|たいりょうはっせい}、{酸素不足|さんそぶそく}がどうつながっているかを{説明|せつめい}し、{湖|みずうみ}や{海|うみ}が{汚染|おせん}されるほかの{原因|げんいん}を{述|の}べられるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Föroreningar i vatten och mark",
+ "titleJa": "{水|みず}と{土|つち}の{汚染|おせん}",
+ "descriptionSv": "Lär dig förklara hur föroreningar sprids mellan luft, vatten och mark, och vilka följder de får för människor och djur.",
+ "descriptionJa": "{汚染|おせん}が{空気|くうき}、{水|みず}、{土|つち}の{間|あいだ}でどう{広|ひろ}がるか、そして{人|ひと}や{動物|どうぶつ}にどんな{影響|えいきょう}があるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
-  "natur",
   "miljö",
   "föroreningar"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.luftfororeningar"
+ ],
  "related": [],
  "recommendedOrder": 2900.649,
  "words": [
@@ -59,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Sommar vid Östersjön",
+  "titleSv": "Gifter i vatten och mark",
   "paragraphs": [
-   "Familjen Tanaka hyr en stuga vid Östersjön i juli. En varm dag vill barnen bada, men vattnet är grönt och luktar illa. Vid stranden står en skylt: badförbud på grund av algblomning.",
-   "Grannen Birgit förklarar. Östersjön är ett hav där vattnet byts ut mycket långsamt. Från jordbruket rinner gödsel och konstgödsel med regnet ut i havet, och från städerna kommer avloppsvatten. Näringsämnena gör att algerna växer för mycket. Det kallas övergödning.",
-   "När algerna dör sjunker de till botten. Där bryter bakterier ner dem, och då går det åt mycket syre. Det blir syrebrist, och på stora områden finns döda bottnar där inga fiskar kan leva.",
-   "Men det finns också andra vattenföroreningar. Dagvatten från gatorna kan ta med sig olja och metaller till sjöar och hav. Från gamla avlopp kan smutsigt vatten läcka ut i grundvattnet. Ibland händer det ett oljeutsläpp från ett fartyg, och då blir fåglar och stränder förorenade.",
-   "I dag renas avloppsvattnet i reningsverk, och många bönder sprider mindre gödsel nära vattnet. Birgit tror att havet kan bli friskare. – Men det tar lång tid, kanske många år, säger hon. Två dagar senare är badförbudet borta, och barnen springer ner till vattnet."
+   "Föroreningar stannar sällan på ett ställe. Det som släpps ut i luften faller ner med regnet, och det som finns i jorden kan rinna vidare till sjöar och hav. Därför hänger föroreningar i luft, vatten och mark ihop.",
+   "Dålig luft påverkar först och främst människors hälsa. Människor med astma eller andra sjukdomar i lungorna får lättare andningsbesvär när det finns mycket avgaser och partiklar i luften. Barn och äldre är särskilt känsliga.",
+   "Vattenföroreningar kan komma från städer, industrier och jordbruk. När för mycket näring från åkrar och avlopp når Östersjön, växer alger mycket snabbt. När algerna dör och bryts ner, går syret i vattnet åt. Då kan det bli död botten, där fiskar och andra djur inte kan leva. Ett oljeutsläpp från ett fartyg kan också göra stor skada, särskilt för fåglar.",
+   "På sommaren kan det bli badförbud på vissa stränder. Det kan bero på att bakterier från avloppet har kommit ut i vattnet efter mycket regn, eller på att det finns giftiga alger. Kommunen tar prover på vattnet och sätter upp skyltar om det är farligt att bada.",
+   "I Sverige finns det tiotusentals platser med markföroreningar. Många kommer från gamla fabriker, sågverk och bensinstationer. Ett gift i marken kan ligga kvar i hundratals år och långsamt läcka ut i grundvattnet. Därför måste förorenad mark ofta grävas bort innan man bygger hus där."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför fick barnen inte bada?",
+    "promptSv": "Vilka får lättare andningsbesvär när luften är dålig?",
     "options": [
-     "Det var badförbud på grund av algblomning",
-     "Vattnet var för kallt",
-     "Det fanns för många båtar",
-     "Det blåste för mycket"
+     "Människor med astma",
+     "Människor som badar",
+     "Fiskar i Östersjön",
+     "Människor som bor på landet"
     ],
     "correctIndex": 0,
-    "explanationSv": "Vid stranden står en skylt: badförbud på grund av algblomning.",
-    "explanationJa": "{藻類|そうるい}の{大量発生|たいりょうはっせい}で{遊泳禁止|ゆうえいきんし}だったからです。"
+    "explanationSv": "Människor med astma eller andra sjukdomar i lungorna får lättare andningsbesvär när det finns mycket avgaser och partiklar i luften.",
+    "explanationJa": "{喘息|ぜんそく}など{肺|はい}の{病気|びょうき}がある{人|ひと}は、{排気|はいき}ガスや{粒子|りゅうし}が{多|おお}いと{息苦|いきぐる}しくなりやすいです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad leder till övergödning?",
+    "focus": "inference",
+    "promptSv": "Varför blir det död botten?",
     "options": [
-     "För lite regn",
-     "För mycket näringsämnen i vattnet",
-     "För många fiskar",
-     "För kallt vatten"
+     "Olja flyter på ytan",
+     "Syret i vattnet går åt när döda alger bryts ner",
+     "Vattnet blir för kallt",
+     "Det kommer för lite näring"
     ],
     "correctIndex": 1,
-    "explanationSv": "Näringsämnena gör att algerna växer för mycket. Det kallas övergödning.",
-    "explanationJa": "{水|みず}の{中|なか}の{栄養素|えいようそ}が{多|おお}すぎることが{原因|げんいん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer när algerna bryts ner på botten?",
-    "options": [
-     "Det går åt mycket syre",
-     "Vattnet blir varmare",
-     "Det blir mer fisk",
-     "Vattnet blir saltare"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Där bryter bakterier ner dem, och då går det åt mycket syre.",
-    "explanationJa": "たくさんの{酸素|さんそ}が{使|つか}われます。"
+    "explanationSv": "När algerna dör och bryts ner, går syret i vattnet åt.",
+    "explanationJa": "{藻|も}が{死|し}んで{分解|ぶんかい}されるとき、{水|みず}の{中|なか}の{酸素|さんそ}が{使|つか}われてなくなります。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Ett oljeutsläpp kan förorena fåglar och stränder.",
+    "statementSv": "Badförbud kan bero på bakterier från avloppet.",
     "correct": true,
-    "explanationSv": "… och då blir fåglar och stränder förorenade.",
-    "explanationJa": "{鳥|とり}や{海岸|かいがん}が{汚染|おせん}されます。"
+    "explanationSv": "Det kan bero på att bakterier från avloppet har kommit ut i vattnet efter mycket regn, eller på att det finns giftiga alger.",
+    "explanationJa": "{大雨|おおあめ}のあとに{下水|げすい}の{細菌|さいきん}が{水|みず}に{出|で}たことが{原因|げんいん}の{場合|ばあい}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad kan ett gift i marken göra under lång tid?",
+    "options": [
+     "Försvinna på några dagar",
+     "Bli till syre",
+     "Läcka ut i grundvattnet",
+     "Göra luften renare"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett gift i marken kan ligga kvar i hundratals år och långsamt läcka ut i grundvattnet.",
+    "explanationJa": "{土|つち}の{中|なか}の{毒|どく}は{何百年|なんびゃくねん}も{残|のこ}り、ゆっくりと{地下水|ちかすい}に{漏|も}れ{出|だ}すことがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Birgit tror att havet blir friskt på ett år.",
+    "focus": "detail",
+    "statementSv": "I Sverige finns det bara några få platser med förorenad mark.",
     "correct": false,
-    "explanationSv": "– Men det tar lång tid, kanske många år, säger hon.",
-    "explanationJa": "{何年|なんねん}もかかるかもしれないと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Östersjön är ett innanhav där vattnet byts ut långsamt; det tar flera decennier.",
-    "source": "Havs- och vattenmyndigheten; SMHI",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Övergödningen i Östersjön beror främst på kväve och fosfor från jordbruk och avlopp; den ger algblomning och syrefria bottnar.",
-    "source": "Havs- och vattenmyndigheten; SMHI",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Östersjön har några av världens största syrefria eller syrefattiga bottnar.",
-    "source": "SMHI, ”Syrgas i Östersjön”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Algblomning av cyanobakterier är vanlig i Östersjön på sommaren, och vissa arter är giftiga för människor och djur.",
-    "source": "SMHI; Folkhälsomyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Dagvatten från gator kan föra med sig bland annat olja, metaller och partiklar till sjöar och vattendrag.",
-    "source": "Havs- och vattenmyndigheten; Svenskt Vatten, ”Dagvatten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "I Sverige finns det tiotusentals platser med markföroreningar.",
+    "explanationJa": "スウェーデンには{土壌汚染|どじょうおせん}のある{場所|ばしょ}が{何万|なんまん}もあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om rent och smutsigt vatten i sjöar och hav.",
+  "scenarioSv": "Ni pratar om föroreningar i naturen och i staden.",
   "discussionPoints": [
-   "Har du varit med om badförbud någon gång?",
-   "Varför tror du att Östersjön är extra känslig?",
-   "Vad kan man göra hemma för att avloppsvattnet ska bli renare?",
-   "Hur är vattnet i sjöar och hav där du kommer ifrån?"
+   "Har du varit på en strand där det var badförbud?",
+   "Vilka föroreningar är det största problemet där du bor?",
+   "Vem ska betala för att sanera gammal förorenad mark, tycker du?",
+   "Vad kan man själv göra för att Östersjön ska må bättre?"
   ]
  },
  "standard": 2
