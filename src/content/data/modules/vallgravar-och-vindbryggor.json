@@ -1,19 +1,21 @@
 {
  "id": "m.vallgravar-och-vindbryggor",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Vallgravar och vindbryggor",
  "titleJa": "{堀|ほり}とはね{橋|ばし}",
- "descriptionSv": "Lär dig hur vallgravar, vallar och vindbryggor gjorde det svårt för en fiende att nå en borgs mur och port, och hur porten skyddades med porttorn, fällgaller och barbakan.",
- "descriptionJa": "{堀|ほり}や{土塁|どるい}、はね{橋|ばし}がどのように{敵|てき}を{城|しろ}の{壁|かべ}や{門|もん}に{近|ちか}づきにくくしたか、そして{門|もん}が{門塔|もんとう}、{落|お}とし{格子|ごうし}、{馬出|うまだ}しによってどのように{守|まも}られたのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur man skyddade porten till en medeltida borg och vad som fanns innanför muren. Du kan också förklara på svenska hur människorna i borgen klarade sig under en belägring.",
+ "descriptionJa": "{中世|ちゅうせい}の{城|しろ}の{門|もん}がどのように{守|まも}られていたか、{城壁|じょうへき}の{内側|うちがわ}に{何|なに}があったかを{説明|せつめい}できるようになります。また、{包囲|ほうい}の{間|あいだ}{城|しろ}の{人々|ひとびと}がどう{持|も}ちこたえたかを、スウェーデン{語|ご}で{話|はな}せるようになります。",
  "categoryId": "R04-A02-T02",
  "tags": [
   "historia",
-  "medeltiden",
-  "byggnader"
+  "medeltid",
+  "borgar"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.ringmurar-och-torn"
+ ],
  "related": [],
  "recommendedOrder": 2000.6287,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Över vallgraven",
+  "titleSv": "Vägen in i borgen",
   "paragraphs": [
-   "Runt många medeltida borgar fanns en vallgrav. Det var ett brett och djupt dike som man hade grävt runt borgen. Ofta var vallgraven vattenfylld. När man grävde graven lade man jorden i en hög bredvid, och så blev det också en jordvall. En sådan vall gjorde det ännu svårare att nå muren.",
-   "Vallgraven var ett bra skydd. En fiende som ville nå muren måste först ta sig över vattnet. Det var svårt att simma i rustning, och den som försökte klättra upp på andra sidan var ett lätt mål för försvararna.",
-   "För att komma in i borgen gick man över en vindbrygga. Det var en bro som man kunde dra upp. På kvällen och när fienden kom hissade soldaterna upp bryggan med en vinsch och en tung kedja. Då spärrade bryggan vägen in, och ingen kunde komma över graven.",
-   "Porten skyddades av ett porttorn. Där uppe satt soldaterna och såg vem som kom. Innanför bryggan fanns ett fällgaller, en tung grind som man snabbt kunde fälla ner. På morgonen fällde man ner vindbryggan igen, så att bönder och köpmän fick tillträde till borgen.",
-   "De största borgarna hade ännu mer skydd. Framför porten kunde det finnas en barbakan. Fienden måste då först gå in i ett smalt område, där försvararna kunde skjuta mot dem från flera sidor, innan de kom fram till porten."
+   "Porten var den svagaste delen av en borg, eftersom det måste finnas en öppning där människor kunde komma in. Därför byggde man många hinder framför den. Den som ville in i borgen måste först ta sig över vallgraven, som ofta var full av vatten.",
+   "Över vallgraven låg en vindbrygga. På dagen kunde man fälla ner den, så att människor, vagnar och djur kunde komma in. Om fienden kom drog man upp den med en vinsch, ett stort hjul med kedjor. På så sätt kunde man spärra vägen in. Bakom vindbryggan hängde ett fällgaller av trä eller järn, som man snabbt kunde släppa ner om fienden redan var nära.",
+   "Vid stora borgar fanns det också en barbakan framför porten. Det var ett extra försvar, ett smalt område med murar på båda sidor. Om fienden tog sig in där kunde försvararna skjuta mot den från flera håll, innan den ens kom fram till själva porten. Bara den som fick tillträde av vakterna kom in.",
+   "Innanför muren låg borggården, den öppna platsen mitt i borgen. Runt den stod husen, och här fanns ofta en brunn. Om borgen inte hade någon brunn samlade man regnvatten från taken i en cistern under marken. Under en belägring kunde det vattnet avgöra om man klarade sig.",
+   "Borgens starkaste torn var kärntornet. Om fienden ändå tog sig in genom porten kunde borgens folk dra sig tillbaka dit och försvara sig. I en del borgar bodde borgens herre och hans familj i ett bostadstorn, där rummen låg på flera våningar ovanpå varandra. Tornet var på så sätt både ett hem och ett skydd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad var en vallgrav?",
+    "promptSv": "Hur drog man upp vindbryggan?",
     "options": [
-     "Ett torn vid porten",
-     "En bro av trä",
-     "En hög mur av sten",
-     "Ett brett och djupt dike runt borgen"
+     "Med en vinsch",
+     "Med händerna",
+     "Med hästar",
+     "Med ett fällgaller"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det var ett brett och djupt dike som man hade grävt runt borgen.",
-    "explanationJa": "{城|しろ}のまわりに{掘|ほ}った{広|ひろ}くて{深|ふか}い{溝|みぞ}でした。"
+    "correctIndex": 0,
+    "explanationSv": "Om fienden kom drog man upp den med en vinsch, ett stort hjul med kedjor.",
+    "explanationJa": "{敵|てき}が{来|く}ると、くさりのついた{大|おお}きな{車輪|しゃりん}、つまりウインチではね{橋|ばし}を{引|ひ}き{上|あ}げました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var en vattenfylld vallgrav ett bra skydd?",
+    "focus": "usage",
+    "promptSv": "Vad var en barbakan?",
     "options": [
-     "Vattnet var kallt",
-     "Fisken i graven varnade soldaterna",
-     "Fienden blev törstig",
-     "Fienden måste först ta sig över vattnet"
+     "Ett torn där familjen bodde",
+     "En plats för regnvatten",
+     "Ett extra försvar framför porten",
+     "En grind av järn"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En fiende som ville nå muren måste först ta sig över vattnet.",
-    "explanationJa": "{敵|てき}はまず{水|みず}を{越|こ}えなければならなかったからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur hissade soldaterna upp vindbryggan?",
-    "options": [
-     "Med en vinsch och en tung kedja",
-     "Med händerna",
-     "Med en häst",
-     "Med en stege"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "På kvällen och när fienden kom hissade soldaterna upp bryggan med en vinsch och en tung kedja.",
-    "explanationJa": "ウインチと{重|おも}いくさりで{引|ひ}き{上|あ}げました。"
+    "correctIndex": 2,
+    "explanationSv": "Det var ett extra försvar, ett smalt område med murar på båda sidor.",
+    "explanationJa": "{馬出|うまだ}しは、{両側|りょうがわ}に{壁|かべ}のある{狭|せま}い{場所|ばしょ}で、{門|もん}の{前|まえ}の{追加|ついか}の{守|まも}りでした。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "När vindbryggan var uppe var vägen in stängd.",
-    "correct": true,
-    "explanationSv": "Då spärrade bryggan vägen in, och ingen kunde komma över graven.",
-    "explanationJa": "はね{橋|ばし}が{上|あ}がっているとき、{中|なか}への{道|みち}は{閉|と}じられていました。"
+    "statementSv": "Alla som kom till porten fick komma in i borgen.",
+    "correct": false,
+    "explanationSv": "Bara den som fick tillträde av vakterna kom in.",
+    "explanationJa": "{見張|みは}りに{入|はい}ることを{許|ゆる}された{人|ひと}だけが{中|なか}に{入|はい}れました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför var en cistern viktig under en belägring?",
+    "options": [
+     "Människorna i borgen behövde vatten",
+     "Den skyddade porten",
+     "Man kunde gömma sig i den",
+     "Den gjorde vallgraven djupare"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Under en belägring kunde det vattnet avgöra om man klarade sig.",
+    "explanationJa": "{包囲|ほうい}の{間|あいだ}、その{水|みず}が{生|い}き{延|の}びられるかどうかを{決|き}めることもありました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "En barbakan gjorde det lättare för fienden att ta sig in.",
-    "correct": false,
-    "explanationSv": "Fienden måste då först gå in i ett smalt område, där försvararna kunde skjuta mot dem från flera sidor.",
-    "explanationJa": "{馬出|うまだ}しは{敵|てき}の{侵入|しんにゅう}を{難|むずか}しくしました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vallgrav, jordvall, vindbrygga, porttorn, fällgaller och barbakan var vanliga delar av försvaret vid medeltida borgar.",
-    "source": "Nationalencyklopedin, ”borg”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tidiga nordiska borgar kunde ha jordvall och vallgrav i stället för stenmurar. Jorden från graven bildade vallen.",
-    "source": "Nationalencyklopedin, ”vallgrav”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En barbakan var ett framskjutet försvar framför porten vid stora borgar och stadsportar.",
-    "source": "Nationalencyklopedin, ”barbakan”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Kärntornet var borgens starkaste torn.",
+    "correct": true,
+    "explanationSv": "Borgens starkaste torn var kärntornet.",
+    "explanationJa": "{城|しろ}でいちばん{頑丈|がんじょう}な{塔|とう}は{主塔|しゅとう}でした。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man skyddade sig förr och hur man skyddar byggnader i dag.",
+  "scenarioSv": "Ni pratar om hur man skyddade ingången till en borg.",
   "discussionPoints": [
-   "Hur tror du att det kändes att bo i en borg med vallgrav och mur?",
-   "Vad använder man i dag i stället för vallgravar och murar för att skydda viktiga platser?",
-   "Vem ska ha tillträde till en skola, ett sjukhus eller ett slott, tycker du?",
-   "Om du byggde en borg, vilket skydd skulle du välja först? Varför?"
+   "Vilket av hindren vid porten tycker du var smartast? Varför?",
+   "Finns det något som liknar en vallgrav eller en barbakan vid japanska slott?",
+   "Hur skulle det vara att bo i ett bostadstorn?",
+   "Hur skyddar man ingången till viktiga byggnader i dag?"
   ]
  },
  "standard": 2
