@@ -1,18 +1,20 @@
 {
  "id": "m.manens-faser",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Månens faser",
  "titleJa": "{月|つき}の{満|み}ち{欠|か}け",
- "descriptionSv": "Lär dig förklara varför månen ändrar form under månaden, beskriva månfaserna och berätta hur månen påverkar tidvattnet.",
- "descriptionJa": "{月|つき}の{形|かたち}がひと{月|つき}の{間|あいだ}に{変|か}わる{理由|りゆう}を{説明|せつめい}し、{月|つき}の{満|み}ち{欠|か}けを{言|い}い{表|あらわ}せるようになります。{月|つき}が{潮|しお}の{満|み}ち{引|ひ}きにどう{影響|えいきょう}するかも{話|はな}せます。",
+ "descriptionSv": "Lär dig förklara varför månen ser olika ut under en månad, känna igen månens faser och beskriva hur månen syns under olika delar av året.",
+ "descriptionJa": "{月|つき}が1か{月|げつ}の{間|あいだ}にどうして{違|ちが}って{見|み}えるかを{説明|せつめい}し、{月|つき}の{満|み}ち{欠|か}けを{見分|みわ}け、{一年|いちねん}のいろいろな{時期|じき}に{月|つき}がどう{見|み}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "månen"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.dygn-och-arstider"
+ ],
  "related": [],
  "recommendedOrder": 3610.6279999999997,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Fullmåne på balkongen",
+  "titleSv": "Varför månen ändrar form",
   "paragraphs": [
-   "Månen lyser inte själv. Solen lyser alltid på halva månen, och vi ser det solljus som månen reflekterar. Månen kretsar runt jorden, och därför ser vi olika mycket av den belysta halvan. Månens olika former kallas månfaser. Från en nymåne till nästa tar det ungefär 29,5 dagar.",
-   "Vid nymåne syns månen inte alls. Några dagar senare ser man en smal månskära på kvällshimlen. Månen är tilltagande, och efter ungefär en vecka är det halvmåne. Ungefär två veckor efter nymånen är det fullmåne. Sedan blir månen avtagande, tills den försvinner igen.",
-   "Aiko kommer från Kyoto och bor med sin man Erik i Göteborg. En kväll i september är det fullmåne, och hon ställer fram te och små runda kakor på balkongen. – I Japan har vi en gammal tradition att titta på fullmånen på hösten, förklarar hon. Erik ser månuppgången över taken. Månskenet är så starkt att de kan se varandras ansikten.",
-   "Erik undrar varför man alltid ser samma mönster på månen. – Vi ser alltid samma sida, säger Aiko. Månen snurrar ett varv runt sig själv på samma tid som den går ett varv runt jorden. Därför kan vi aldrig se månens baksida härifrån.",
-   "Månen påverkar också haven. Den drar i vattnet, och därför får vi tidvatten, med ebb och flod ungefär två gånger per dygn. På Sveriges västkust märks tidvattnet knappt, men på vissa platser i Japan kan skillnaden mellan ebb och flod vara flera meter."
+   "Månen lyser inte själv. Det ljus som vi ser är solljus som månen speglar tillbaka. Solen lyser alltid på halva månen, så halva månen är alltid belyst. Men eftersom månen går runt jorden, ser vi olika mycket av den belysta halvan. Det är därför månen ser ut att ändra form.",
+   "Hur månen ser ut en viss dag kallas månfas. En hel cykel av månfaser tar ungefär 29,5 dagar. Vid nymåne ligger månen mellan jorden och solen. Den belysta sidan är då vänd bort från oss, och vi ser ingenting. Några dagar senare syns en smal månskära på kvällshimlen.",
+   "Under de två veckorna efter nymåne är månen tilltagande. Den lysande delen växer för varje dag. Efter ungefär en vecka ser vi en halvmåne, och efter två veckor är det fullmåne. Då ligger jorden mellan solen och månen, och hela den sida som är vänd mot oss lyser. Vid fullmåne sker månuppgången ungefär samtidigt som solen går ner, och månen syns hela natten.",
+   "Sedan blir månen avtagande. Den lysande delen krymper, tills det åter är nymåne. Ett enkelt sätt att komma ihåg skillnaden i Sverige är att se vilken sida som lyser. Om den högra sidan lyser, är månen tilltagande. Om den vänstra sidan lyser, är den avtagande.",
+   "Hur högt månen står på himlen beror också på årstiden. Under vinterhalvåret står fullmånen högt och lyser upp de långa nätterna. Under sommarhalvåret står fullmånen i stället lågt, och i norra Sverige syns den knappt alls i juni."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför ser vi olika mycket av månen under en månad?",
+    "focus": "detail",
+    "promptSv": "Varför lyser månen?",
     "options": [
-     "Jordens skugga täcker en del av månen",
-     "Månen blir mindre och sedan större igen",
-     "Månen kretsar runt jorden, och vi ser olika mycket av den belysta halvan",
-     "Moln skymmer en del av månen"
+     "Den gör sitt eget ljus",
+     "Den speglar ljus från jorden",
+     "Den speglar solljus",
+     "Den brinner"
     ],
     "correctIndex": 2,
-    "explanationSv": "Månen kretsar runt jorden, och därför ser vi olika mycket av den belysta halvan.",
-    "explanationJa": "{月|つき}が{地球|ちきゅう}の{周|まわ}りを{回|まわ}るので、{照|て}らされた{半分|はんぶん}の{見|み}える{量|りょう}が{変|か}わります。"
+    "explanationSv": "Det ljus som vi ser är solljus som månen speglar tillbaka.",
+    "explanationJa": "わたしたちが{見|み}ている{月|つき}の{光|ひかり}は、{月|つき}がはね{返|かえ}した{太陽|たいよう}の{光|ひかり}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad ser man några dagar efter nymåne?",
-    "options": [
-     "En fullmåne",
-     "En halvmåne på morgonen",
-     "Ingenting alls",
-     "En smal månskära"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Några dagar senare ser man en smal månskära på kvällshimlen.",
-    "explanationJa": "{数日後|すうじつご}には、{夕方|ゆうがた}の{空|そら}に{細|ほそ}い{三日月|みかづき}が{見|み}えます。"
+    "statementSv": "Vid nymåne kan vi inte se månen.",
+    "correct": true,
+    "explanationSv": "Den belysta sidan är då vänd bort från oss, och vi ser ingenting.",
+    "explanationJa": "{新月|しんげつ}のときは{光|ひかり}が{当|あ}たっている{面|めん}が{反対|はんたい}を{向|む}いているので、{何|なに}も{見|み}えません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur lång tid tar det ungefär från nymåne till fullmåne?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att månen är tilltagande?",
     "options": [
-     "Ungefär två veckor",
-     "Ungefär en vecka",
-     "Ungefär ett dygn",
-     "Ungefär 29,5 dagar"
+     "Den lysande delen krymper",
+     "Månen står högt på himlen",
+     "Den lysande delen växer för varje dag",
+     "Det är fullmåne"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Ungefär två veckor efter nymånen är det fullmåne.",
-    "explanationJa": "{新月|しんげつ}から{約|やく}2{週間|しゅうかん}で{満月|まんげつ}になります。"
+    "correctIndex": 2,
+    "explanationSv": "Under de två veckorna efter nymåne är månen tilltagande. Den lysande delen växer för varje dag.",
+    "explanationJa": "「tilltagande」は、{光|ひか}る{部分|ぶぶん}が{日|ひ}ごとに{大|おお}きくなることです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vid fullmåne kan man se månens baksida från jorden.",
-    "correct": false,
-    "explanationSv": "Därför kan vi aldrig se månens baksida härifrån.",
-    "explanationJa": "{地球|ちきゅう}から{月|つき}の{裏側|うらがわ}を{見|み}ることは{決|けっ}してできません。"
+    "focus": "inference",
+    "promptSv": "Du ser i Sverige en måne där den vänstra sidan lyser. Vad är det för måne?",
+    "options": [
+     "En tilltagande måne",
+     "En fullmåne",
+     "En avtagande måne",
+     "En nymåne"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om den vänstra sidan lyser, är den avtagande.",
+    "explanationJa": "{左側|ひだりがわ}が{光|ひか}っていれば、{欠|か}けていく{月|つき}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Tidvattnet är större på vissa platser i Japan än på Sveriges västkust.",
-    "correct": true,
-    "explanationSv": "På Sveriges västkust märks tidvattnet knappt, men på vissa platser i Japan kan skillnaden mellan ebb och flod vara flera meter.",
-    "explanationJa": "{日本|にっぽん}の{一部|いちぶ}の{場所|ばしょ}では、{潮|しお}の{差|さ}が{数|すう}メートルにもなります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Månens faser upprepas med en synodisk månad på i genomsnitt ungefär 29,5 dagar, och fullmåne inträffar ungefär två veckor efter nymåne.",
-    "source": "NASA, ”Moon Phases”; Nationalencyklopedin, uppslaget ”månfaser”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Månen har bunden rotation: den roterar ett varv kring sin axel på samma tid som den går ett varv runt jorden (ungefär 27,3 dygn i förhållande till stjärnorna) och visar därför alltid samma sida mot jorden.",
-    "source": "NASA, ”Moon: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sett från norra halvklotet lyser den högra sidan av en tilltagande måne och den vänstra sidan av en avtagande måne.",
-    "source": "NASA, ”Moon Phases”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tidvattnet har på de flesta platser två högvatten på ungefär 24 timmar och 50 minuter. På Sveriges västkust är skillnaden mellan ebb och flod bara några decimeter, men på vissa platser i Japan (till exempel i Ariakehavet på Kyushu) är den flera meter.",
-    "source": "SMHI, kunskapsbanken ”Tidvatten”; Japans meteorologiska myndighet (JMA), tidvattentabeller",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tsukimi, att titta på fullmånen på hösten, är en gammal japansk tradition.",
-    "source": "Nihon Daihyakka Zensho (Nipponica), uppslaget ”tsukimi”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Fullmånen står högt på himlen under sommarhalvåret.",
+    "correct": false,
+    "explanationSv": "Under sommarhalvåret står fullmånen i stället lågt, och i norra Sverige syns den knappt alls i juni.",
+    "explanationJa": "{夏|なつ}の{半年|はんとし}は、{満月|まんげつ}は{空|そら}の{低|ひく}いところにあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om månen och om traditioner kring den.",
+  "scenarioSv": "Ni pratar om månen och om hur man ser på den i olika kulturer.",
   "discussionPoints": [
+   "Hur firar man fullmånen i Japan, till exempel vid otsukimi?",
    "Brukar du lägga märke till vilken månfas det är?",
-   "Finns det fester eller traditioner kring fullmånen där du kommer ifrån?",
-   "Har du någon gång promenerat i månsken? Hur kändes det?",
-   "Har du sett tidvatten vid havet? Var?"
+   "Vad ser du på månen: en kanin, ett ansikte eller något annat?",
+   "Tycker du bäst om sommarhalvåret eller vinterhalvåret i Sverige? Varför?"
   ]
  },
  "standard": 2
