@@ -1,20 +1,20 @@
 {
  "id": "m.miljogifter",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Miljögifter",
- "titleJa": "{有害化学物質|ゆうがいかがくぶっしつ}",
- "descriptionSv": "Du lär dig förklara varför vissa gifter stannar kvar i naturen och samlas i näringskedjan, och vad kostråd och förbud gör för att skydda människor och djur.",
- "descriptionJa": "{一部|いちぶ}の{毒|どく}がなぜ{自然|しぜん}の{中|なか}に{残|のこ}り、{食物連鎖|しょくもつれんさ}の{中|なか}でたまっていくのか、{食事|しょくじ}のアドバイスや{禁止|きんし}が{人|ひと}や{動物|どうぶつ}をどう{守|まも}るのかを{説明|せつめい}できるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Miljögifter och ändliga resurser",
+ "titleJa": "{有害化学物質|ゆうがいかがくぶっしつ}と{限|かぎ}りある{資源|しげん}",
+ "descriptionSv": "Lär dig förklara hur miljögifter sprids och skadar djur och människor, vad samhället gör mot dem och hur man skiljer mellan resurser som tar slut och resurser som inte gör det.",
+ "descriptionJa": "{有害化学物質|ゆうがいかがくぶっしつ}がどのように{広|ひろ}がって{動物|どうぶつ}や{人間|にんげん}に{害|がい}を{与|あた}えるか、{社会|しゃかい}がどう{対策|たいさく}をとっているかを{説明|せつめい}し、なくなる{資源|しげん}となくならない{資源|しげん}を{区別|くべつ}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
-  "natur",
   "miljö",
-  "föroreningar",
   "miljögifter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kallsortering-och-atervinning"
+ ],
  "related": [],
  "recommendedOrder": 2900.6509,
  "words": [
@@ -62,117 +62,85 @@
  "reading": {
   "titleSv": "Gifter som stannar kvar",
   "paragraphs": [
-   "Sara väntar sitt första barn. Hos barnmorskan får hon kostråd. – Ät gärna fisk, men inte strömming och vild lax från Östersjön mer än två eller tre gånger om året, säger barnmorskan.",
-   "Anledningen är miljögifter som PCB. De är långlivade: de bryts inte ner i naturen utan stannar kvar i många år. Gifterna ansamlas i fettvävnad hos fiskar, och strömming är en fet fisk.",
-   "En liten fisk får i sig lite gift. En större fisk äter många små fiskar, och en säl eller en havsörn äter många stora fiskar. Därför är halterna högst hos djuren längst upp i näringskedjan.",
-   "Förr använde man DDT mot insekter. Havsörnens äggskal blev så tunna att de gick sönder. Efter ett förbud mot DDT och PCB på 1970-talet har örnarna kommit tillbaka.",
-   "Men det finns nya miljögifter. PFAS finns i stekpannor, regnkläder och skum som man släcker bränder med. Vissa ämnen kan vara cancerframkallande eller hormonstörande. På några platser i Sverige har man hittat PFAS i dricksvattnet, och blodprov har visat höga halter hos människorna där. Sara bestämmer sig för att välja giftfria saker till barnet när hon kan."
+   "Ett miljögift är ett ämne som skadar djur och människor och som stannar länge i naturen. Många miljögifter bryts ner mycket långsamt. De följer med vattnet ut i havet och samlas i djuren. Ju högre upp i näringskedjan ett djur lever, desto mer gift får det i sig.",
+   "Ett känt exempel är DDT, ett medel mot insekter som man förr sprutade på åkrarna. På 1970-talet blev det förbjudet i Sverige. Då hade DDT och andra gifter redan skadat många djur i Östersjön. Sälarna fick svårt att få ungar, och det fanns bara några tusen kvar. När gifterna i havet minskade blev sälarna fler igen.",
+   "I dag talar man mycket om PFAS. Det är en stor grupp ämnen som stöter bort vatten och fett. De finns till exempel i regnkläder, stekpannor och skum som man släcker bränder med. På några platser i Sverige har PFAS kommit ner i dricksvattnet. Vissa ämnen i plast och kosmetika är dessutom hormonstörande. De ger kroppen falska signaler och kan påverka hur barn växer.",
+   "Därför ger Livsmedelsverket kostråd. Barn och unga kvinnor bör inte äta fet fisk från Östersjön för ofta, eftersom den kan innehålla miljögifter. Sverige har också ett mål om en giftfri miljö, där farliga ämnen inte ska skada människor eller natur.",
+   "Frågor om miljön handlar också om resurser. Olja och kol är ändliga: en dag kommer de att ta slut. Solens energi är däremot nästan outtömlig. Ved ligger någonstans mittemellan. Den försvinner när man eldar, men ny skog kan växa upp om man inte tar mer än det som växer till."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka kostråd får Sara?",
+    "promptSv": "Vad hände med sälarna i Östersjön när det fanns mycket gift i havet?",
     "options": [
-     "Att äta mer kött",
-     "Att sluta dricka vatten",
-     "Att inte äta strömming från Östersjön för ofta",
-     "Att äta mindre grönsaker"
+     "De simmade till andra hav",
+     "De blev större",
+     "De slutade äta fisk",
+     "De fick svårt att få ungar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Ät gärna fisk, men inte strömming och vild lax från Östersjön mer än två eller tre gånger om året …",
-    "explanationJa": "バルト{海|かい}のニシンを{食|た}べすぎないようにというアドバイスです。"
+    "correctIndex": 3,
+    "explanationSv": "Sälarna fick svårt att få ungar, och det fanns bara några tusen kvar.",
+    "explanationJa": "アザラシは{子|こ}どもを{産|う}むのが{難|むずか}しくなり、{数千頭|すうせんとう}しか{残|のこ}りませんでした。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att ett miljögift är långlivat?",
-    "options": [
-     "Att det får djur att leva länge",
-     "Att det stannar kvar i naturen länge",
-     "Att det försvinner snabbt",
-     "Att det inte är farligt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "De är långlivade: de bryts inte ner i naturen utan stannar kvar i många år.",
-    "explanationJa": "{自然|しぜん}の{中|なか}に{長|なが}く{残|のこ}るという{意味|いみ}です。"
+    "focus": "detail",
+    "statementSv": "DDT är fortfarande tillåtet i Sverige.",
+    "correct": false,
+    "explanationSv": "På 1970-talet blev det förbjudet i Sverige.",
+    "explanationJa": "DDTはスウェーデンでは1970{年代|ねんだい}に{禁止|きんし}されました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har en havsörn högre halter av gift än en liten fisk?",
+    "focus": "usage",
+    "promptSv": "Vilket ord beskriver en resurs som nästan aldrig tar slut?",
     "options": [
-     "Den simmar i smutsigt vatten",
-     "Den är längst upp i näringskedjan",
-     "Den äter växter",
-     "Den dricker mycket vatten"
+     "Ändlig",
+     "Giftfri",
+     "Hormonstörande",
+     "Outtömlig"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Därför är halterna högst hos djuren längst upp i näringskedjan.",
-    "explanationJa": "{食物連鎖|しょくもつれんさ}のいちばん{上|うえ}にいるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Solens energi är däremot nästan outtömlig.",
+    "explanationJa": "{太陽|たいよう}のエネルギーは、ほとんど{尽|つ}きることがない（outtömlig）と{書|か}かれています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Havsörnen har kommit tillbaka efter förbudet mot DDT och PCB.",
+    "focus": "inference",
+    "statementSv": "Kostråden om fet fisk från Östersjön finns för att skydda människors hälsa.",
     "correct": true,
-    "explanationSv": "Efter ett förbud mot DDT och PCB på 1970-talet har örnarna kommit tillbaka.",
-    "explanationJa": "{禁止|きんし}のあと、ワシは{戻|もど}ってきました。"
+    "explanationSv": "Barn och unga kvinnor bör inte äta fet fisk från Östersjön för ofta, eftersom den kan innehålla miljögifter.",
+    "explanationJa": "バルト{海|かい}の{脂|あぶら}の{多|おお}い{魚|さかな}には{有害化学物質|ゆうがいかがくぶっしつ}が{含|ふく}まれることがあるので、{健康|けんこう}を{守|まも}るためのアドバイスです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "PFAS finns bara i gamla saker som ingen använder längre.",
-    "correct": false,
-    "explanationSv": "PFAS finns i stekpannor, regnkläder och skum som man släcker bränder med.",
-    "explanationJa": "PFASは{今|いま}も{使|つか}われているものに{含|ふく}まれています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Livsmedelsverket råder barn, unga och kvinnor i barnafödande ålder att inte äta strömming, vildfångad lax och öring från Östersjön oftare än två till tre gånger per år, på grund av dioxiner och PCB.",
-    "source": "Livsmedelsverket, ”Råd om fisk”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "PCB och DDT är långlivade, fettlösliga miljögifter som anrikas uppåt i näringskedjan.",
-    "source": "Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "DDT gav tunna äggskal hos havsörn; DDT och PCB förbjöds i Sverige under 1970-talet, och havsörnen har sedan återhämtat sig.",
-    "source": "Naturvårdsverket; Naturhistoriska riksmuseet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "PFAS är en grupp av tusentals ämnen som används i bland annat brandsläckningsskum, stekpannor och regnkläder; flera är mycket långlivade och några är hälsoskadliga.",
-    "source": "Kemikalieinspektionen, ”PFAS”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "På några orter i Sverige, till exempel i Ronneby, har PFAS från brandskum förorenat dricksvattnet och gett höga halter i blodet hos invånarna.",
-    "source": "Livsmedelsverket; Lunds universitet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "När kan man säga att ved inte tar slut?",
+    "options": [
+     "När man eldar mycket",
+     "När man använder mer olja",
+     "När lika mycket skog växer upp som man tar",
+     "När veden är torr"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den försvinner när man eldar, men ny skog kan växa upp om man inte tar mer än det som växer till.",
+    "explanationJa": "{燃|も}やせば{薪|まき}はなくなりますが、{育|そだ}つ{分|ぶん}より{多|おお}く{取|と}らなければ、{新|あたら}しい{森|もり}が{育|そだ}ちます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om miljögifter i mat, i saker och i naturen.",
+  "scenarioSv": "Ni pratar om miljögifter i vardagen och om resurser som kan ta slut.",
   "discussionPoints": [
-   "Har du hört talas om kostråd om fisk tidigare?",
-   "Tänker du på miljögifter när du handlar mat eller saker?",
-   "Vilka saker hemma tror du kan innehålla PFAS?",
-   "Vad tycker du att myndigheterna ska göra mot nya miljögifter?"
+   "Tänker du på miljögifter när du köper kläder, leksaker eller kosmetika?",
+   "Finns det kostråd om fisk i Japan också?",
+   "Vilka resurser tror du tar slut först?",
+   "Är det bra att elda med ved, tycker du? Varför?"
   ]
  },
  "standard": 2
