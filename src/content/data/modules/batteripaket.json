@@ -1,19 +1,20 @@
 {
  "id": "m.batteripaket",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "Batteripaket",
- "titleJa": "バッテリーパック",
- "descriptionSv": "Elbilens stora batteri och hur man talar om det när man köper en begagnad bil: hur batteriet är uppbyggt, hur man förstår siffror om laddning och batteriets skick, och vad garanti, åldrande och andrahandsvärde betyder för köparen.",
- "descriptionJa": "{電気自動車|でんきじどうしゃ}の{大|おお}きなバッテリーと、{中古車|ちゅうこしゃ}を{買|か}うときのその{話|はな}し{方|かた}：バッテリーがどのようにできているか、{充電|じゅうでん}やバッテリーの{状態|じょうたい}を{示|しめ}す{数字|すうじ}をどう{読|よ}むか、そして{保証|ほしょう}、{劣化|れっか}、{中古価格|ちゅうこかかく}が{買|か}う{人|ひと}にとって{何|なに}を{意味|いみ}するかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Att köpa en begagnad elbil",
+ "titleJa": "{中古|ちゅうこ}の{電気自動車|でんきじどうしゃ}を{買|か}う",
+ "descriptionSv": "Lär dig fråga och förklara vad man ska kontrollera när man köper en begagnad elbil, särskilt batteriets skick, och berätta vad batterierna innehåller.",
+ "descriptionJa": "{中古|ちゅうこ}の{電気自動車|でんきじどうしゃ}を{買|か}うときに、とくにバッテリーの{状態|じょうたい}について{何|なに}を{確|たし}かめるべきかを{質問|しつもん}・{説明|せつめい}し、バッテリーに{何|なに}が{入|はい}っているかを{話|はな}せるようになります。",
  "categoryId": "R07-A06-T02",
  "tags": [
-  "elbilar",
   "fordon",
-  "batterier"
+  "energi"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.elmotorer"
+ ],
  "related": [],
  "recommendedOrder": 4210.6138,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Naoko köper en begagnad elbil",
+  "titleSv": "Att köpa en begagnad elbil",
   "paragraphs": [
-   "Naoko arbetar som sjuksköterska i Örebro. Hon vill köpa en elbil, men en ny är för dyr. Därför tittar hon på begagnade bilar tillsammans med sin vän Lars, som är mekaniker.",
-   "Hos bilhandlaren hittar de en fem år gammal elbil. Mätarställningen är 6 000 mil. – Det viktigaste i en elbil är batteripaketet, säger Lars. Det sitter i underredet och består av tusentals små celler. Batteriet väger nästan 500 kilo, så det är en stor del av bilens vikt.",
-   "När bilen var ny kunde batteriet lagra 64 kilowattimmar. Men ett batteri försämras med tiden, och kapaciteten blir mindre. Lars ber verkstaden testa batterihälsan. Resultatet är 92 procent. – Det är bra för en bil i den åldern, säger han. Batteriet har också kylning med vätska. God kylning ger batteriet längre livslängd.",
-   "Naoko frågar om garantin. Säljaren förklarar att batteriet har åtta års garanti. Om batteriet går sönder före det, betalar tillverkaren för ett batteribyte. Laddnivån på skärmen visar 80 procent, så Naoko kan provköra bilen direkt.",
-   "Lars säger att elbilar med god batterihälsa har ett högt andrahandsvärde. Han berättar också att gamla batterier inte bara slängs. De kan användas för att lagra el från solceller, och till slut kan man återvinna metallerna i dem. Naoko bestämmer sig för att köpa bilen."
+   "Allt fler elbilar säljs begagnade. För köparen är det viktigaste att ta reda på hur bra batteriet är, eftersom batteriet är den dyraste delen av bilen. Ett batteribyte kan kosta lika mycket som en stor del av bilens pris.",
+   "Ett batteri i en elbil försämras lite varje år och kan inte lagra lika mycket el som när det var nytt. Hur bra batteriet är jämfört med när det var nytt kallas batterihälsa och visas oftast i procent. Batterihälsan ska inte blandas ihop med laddnivån, som bara visar hur mycket el som finns i batteriet just nu. En verkstad kan testa batterihälsan innan man köper bilen.",
+   "Man bör också titta på mätarställningen, alltså hur många mil bilen har gått. En bil som har gått långt har ofta ett mer slitet batteri, men det beror också på hur bilen har laddats. Batteripaketet sitter oftast i underredet, under golvet. Därför är det bra att titta under bilen och se att skyddet runt batteriet inte är skadat.",
+   "Batteriet påverkar andrahandsvärdet mycket. En bil med god batterihälsa kan säljas för mer pengar, medan en bil med ett slitet batteri blir svår att sälja.",
+   "Batterierna innehåller flera metaller och ämnen. Många har grafit, nickel och kobolt. En stor del av världens kobolt kommer från Kongo-Kinshasa, där arbetsvillkoren i vissa gruvor är dåliga. Därför försöker tillverkarna använda mindre kobolt, och vissa batterityper har ingen kobolt alls."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför tittar Naoko på begagnade bilar?",
-    "options": [
-     "Hon vill ha en gammal bensinbil",
-     "Lars säljer sin bil",
-     "En ny elbil är för dyr",
-     "Hon har inget körkort"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Hon vill köpa en elbil, men en ny är för dyr.",
-    "explanationJa": "{新車|しんしゃ}の{電気自動車|でんきじどうしゃ}は{高|たか}すぎるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Var sitter batteripaketet?",
+    "promptSv": "Var sitter batteripaketet oftast?",
     "options": [
-     "I underredet",
-     "Under motorhuven",
-     "I bagageluckan",
+     "I underredet, under golvet",
+     "Bak i bagageutrymmet",
+     "Under sätet bredvid föraren",
      "På taket"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det sitter i underredet och består av tusentals små celler.",
-    "explanationJa": "バッテリーパックは{車台|しゃだい}にあります。"
+    "explanationSv": "Batteripaketet sitter oftast i underredet, under golvet.",
+    "explanationJa": "バッテリーパックはたいてい{床|ゆか}の{下|した}の{車台|しゃだい}にあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Laddnivån visar hur bra batteriet är jämfört med när det var nytt.",
+    "correct": false,
+    "explanationSv": "Batterihälsan ska inte blandas ihop med laddnivån, som bara visar hur mycket el som finns i batteriet just nu.",
+    "explanationJa": "{充電|じゅうでん}レベルは、いまバッテリーにどれだけ{電気|でんき}があるかを{示|しめ}すだけです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad visar batterihälsan på 92 procent?",
+    "promptSv": "Vad visar mätarställningen i en bil?",
     "options": [
-     "Hur mycket el som finns i batteriet just nu",
-     "Hur många mil bilen har kört",
-     "Hur gammal bilen är",
-     "Hur mycket av den första kapaciteten som finns kvar"
+     "Hur mycket el som finns i batteriet",
+     "Hur många mil bilen har gått",
+     "Hur mycket bilen kostar",
+     "Hur gammalt batteriet är"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Men ett batteri försämras med tiden, och kapaciteten blir mindre. Lars ber verkstaden testa batterihälsan. Resultatet är 92 procent.",
-    "explanationJa": "{最初|さいしょ}の{容量|ようりょう}のうち、どれだけ{残|のこ}っているかを{表|あらわ}します。"
+    "correctIndex": 1,
+    "explanationSv": "Man bör också titta på mätarställningen, alltså hur många mil bilen har gått.",
+    "explanationJa": "メーターの{数値|すうち}とは、{車|くるま}がどれだけの{距離|きょり}を{走|はし}ったかということです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Om batteriet går sönder inom åtta år betalar Naoko själv för ett nytt.",
-    "correct": false,
-    "explanationSv": "Om batteriet går sönder före det, betalar tillverkaren för ett batteribyte.",
-    "explanationJa": "{保証期間|ほしょうきかん}{中|ちゅう}は、メーカーが{交換|こうかん}の{費用|ひよう}を{払|はら}います。"
+    "focus": "inference",
+    "promptSv": "Varför är batterihälsan så viktig för köparen?",
+    "options": [
+     "För att batteriet bestämmer bilens färg",
+     "För att man inte får ladda en gammal bil",
+     "För att batteriet är den dyraste delen av bilen",
+     "För att batteriet aldrig försämras"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "För köparen är det viktigaste att ta reda på hur bra batteriet är, eftersom batteriet är den dyraste delen av bilen.",
+    "explanationJa": "バッテリーは{車|くるま}でいちばん{高|たか}い{部品|ぶひん}なので、{買|か}う{人|ひと}にとって{状態|じょうたい}がとても{大切|たいせつ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Gamla batterier kan vara till nytta även efter att de har suttit i en bil.",
-    "correct": true,
-    "explanationSv": "De kan användas för att lagra el från solceller, och till slut kan man återvinna metallerna i dem.",
-    "explanationJa": "{太陽光|たいようこう}の{電気|でんき}をためたり、{金属|きんぞく}をリサイクルしたりできます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Biltillverkare ger ofta åtta års garanti (eller garanti upp till en viss körsträcka) på elbilens batteri.",
-    "source": "Konsumentverket, Hallå konsument: köpa elbil; tillverkarnas garantivillkor",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ett elbilsbatteri tappar kapacitet med tiden, och uttjänta batterier kan användas för att lagra el eller återvinnas.",
-    "source": "Energimyndigheten, information om elbilar och batterier",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "statementSv": "Alla batterier i elbilar behöver kobolt.",
+    "correct": false,
+    "explanationSv": "Därför försöker tillverkarna använda mindre kobolt, och vissa batterityper har ingen kobolt alls.",
+    "explanationJa": "コバルトをまったく{使|つか}わない{電池|でんち}もあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att köpa en begagnad bil, och om vad man ska tänka på med en elbil.",
+  "scenarioSv": "Ni pratar om att köpa en begagnad bil eller en annan begagnad sak.",
   "discussionPoints": [
-   "Vad skulle du kontrollera om du köpte en begagnad elbil?",
-   "Är andrahandsvärdet viktigt för dig när du köper något dyrt?",
-   "Hur tänker du om en bil med hög mätarställning?",
-   "Vad tycker du att man ska göra med gamla batterier?"
+   "Har du köpt något begagnat? Vad kontrollerade du först?",
+   "Vad skulle du fråga säljaren om du köpte en begagnad elbil?",
+   "Tycker du att man ska tänka på var metallerna i en produkt kommer ifrån? Varför?",
+   "Köper folk ofta begagnade bilar där du kommer ifrån?"
   ]
  },
  "standard": 2
