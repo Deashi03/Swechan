@@ -78827,16 +78827,16 @@
   {
    "id": "m.lufttryck",
    "contentVersion": 16,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Lufttryck",
-   "titleJa": "{気圧|きあつ}",
-   "descriptionSv": "Lär dig varför luften har en vikt, hur man mäter lufttrycket och hur högtryck och lågtryck påverkar vädret.",
-   "descriptionJa": "{空気|くうき}になぜ{重|おも}さがあるのか、{気圧|きあつ}をどうやってはかるのか、そして{高気圧|こうきあつ}と{低気圧|ていきあつ}が{天気|てんき}にどう{影響|えいきょう}するのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Lufttryck och luftfuktighet",
+   "titleJa": "{気圧|きあつ}と{湿度|しつど}",
+   "descriptionSv": "Lär dig förklara hur lufttryck och vatten i luften påverkar vädret och läsa enkla uppgifter på en väderkarta.",
+   "descriptionJa": "{気圧|きあつ}と{空気中|くうきちゅう}の{水分|すいぶん}が{天気|てんき}にどう{影響|えいきょう}するかを{説明|せつめい}し、{天気図|てんきず}の{簡単|かんたん}な{情報|じょうほう}を{読|よ}めるようになります。",
    "categoryId": "R05-A02-T02",
    "tags": [
     "natur",
-    "väder",
-    "atmosfären"
+    "meteorologi",
+    "väder"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -78890,19 +78890,21 @@
   {
    "id": "m.luftfuktighet",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Luftfuktighet",
-   "titleJa": "{湿度|しつど}",
-   "descriptionSv": "Lär dig hur temperaturen avgör hur mycket vatten luften kan hålla, hur man mäter och beskriver fukten i luften och varför glasögon och fönster ibland blir vita.",
-   "descriptionJa": "{気温|きおん}によって{空気|くうき}がふくめる{水|みず}の{量|りょう}がどう{変|か}わるか、{空気|くうき}の{湿|しめ}り{気|け}をどうはかって{表|あらわ}すか、そしてめがねや{窓|まど}がなぜときどき{白|しろ}くくもるのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Daggpunkt och värmeöverföring",
+   "titleJa": "{露点|ろてん}と{熱|ねつ}の{移動|いどう}",
+   "descriptionSv": "Lär dig förklara varför det blir droppar på kalla ytor och hur värme flyttar sig mellan varma och kalla saker.",
+   "descriptionJa": "なぜ{冷|つめ}たい{表面|ひょうめん}に{水滴|すいてき}がつくのか、そして{熱|ねつ}が{温|あたた}かいものと{冷|つめ}たいものの{間|あいだ}をどう{移動|いどう}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R05-A02-T02",
    "tags": [
     "natur",
-    "väder",
-    "atmosfären"
+    "meteorologi",
+    "värme"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.lufttryck"
+   ],
    "related": [],
    "recommendedOrder": 2600.5213,
    "words": [
@@ -78951,21 +78953,23 @@
    "bodyFile": "luftfuktighet.json"
   },
   {
-   "id": "m.fo-218",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Vindens uppkomst (utkast)",
-   "titleJa": "{風|かぜ}が{吹|ふ}くしくみ",
-   "descriptionSv": "Lär dig varför det blåser: hur skillnader i lufttryck uppstår, hur sjöbris och passadvindar fungerar och varför jordens rotation får vinden att böja av.",
-   "descriptionJa": "なぜ{風|かぜ}が{吹|ふ}くのか、つまり{気圧|きあつ}の{差|さ}がどうして{生|う}まれるのか、{海風|うみかぜ}や{貿易風|ぼうえきふう}のしくみ、そして{地球|ちきゅう}の{自転|じてん}がなぜ{風|かぜ}の{向|む}きを{曲|ま}げるのかを{学|まな}びます。",
+   "id": "m.hur-vind-uppstar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Hur vind uppstår",
+   "titleJa": "{風|かぜ}が{生|う}まれるしくみ",
+   "descriptionSv": "Lär dig förklara varför det blåser och varför vinden vid en kust byter håll mellan dag och natt.",
+   "descriptionJa": "なぜ{風|かぜ}が{吹|ふ}くのか、そしてなぜ{海岸|かいがん}では{昼|ひる}と{夜|よる}で{風|かぜ}の{向|む}きが{変|か}わるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R05-A02-T02",
    "tags": [
     "natur",
-    "väder",
-    "atmosfären"
+    "meteorologi",
+    "vind"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.luftfuktighet"
+   ],
    "related": [],
    "recommendedOrder": 2600.5218,
    "words": [
@@ -79011,7 +79015,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-218.json"
+   "bodyFile": "hur-vind-uppstar.json"
   },
   {
    "id": "m.dimma-och-dis",
@@ -98504,18 +98508,21 @@
   {
    "id": "m.reaktanter-och-produkter",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Reaktanter och produkter",
    "titleJa": "{反応物|はんのうぶつ}と{生成物|せいせいぶつ}",
-   "descriptionSv": "Lär dig skilja på kemiska och fysikaliska förändringar, vad reaktanter och produkter är och varför vissa reaktioner ger ifrån sig värme medan andra tar upp värme – med exempel från bakning och köket.",
-   "descriptionJa": "{化学変化|かがくへんか}と{物理変化|ぶつりへんか}の{違|ちが}い、{反応物|はんのうぶつ}と{生成物|せいせいぶつ}とは{何|なに}か、そして{熱|ねつ}を{出|だ}す{反応|はんのう}と{熱|ねつ}を{吸収|きゅうしゅう}する{反応|はんのう}があるのはなぜかを、お{菓子|かし}{作|づく}りや{台所|だいどころ}の{例|れい}で{学|まな}びます。",
+   "descriptionSv": "Lär dig skilja mellan kemiska och fysikaliska förändringar och beskriva vad som händer i en reaktion.",
+   "descriptionJa": "{化学変化|かがくへんか}と{物理変化|ぶつりへんか}を{区別|くべつ}し、{反応|はんのう}で{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
    "categoryId": "R06-A04-T03",
    "tags": [
+    "natur",
     "kemi",
-    "kemiska reaktioner"
+    "reaktioner"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.molekylkrafter-i-vardagen"
+   ],
    "related": [],
    "recommendedOrder": 3410.5192,
    "words": [
@@ -98566,18 +98573,21 @@
   {
    "id": "m.balansera-reaktioner",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Balansera reaktioner",
    "titleJa": "{化学反応式|かがくはんのうしき}の{係数|けいすう}を{合|あ}わせる",
-   "descriptionSv": "Lär dig balansera en reaktionsformel steg för steg genom att räkna atomer och ändra koefficienter, och förstå varför massan är densamma före och efter en reaktion.",
-   "descriptionJa": "{原子|げんし}を{数|かぞ}えて{係数|けいすう}を{変|か}え、{化学反応式|かがくはんのうしき}を{一歩|いっぽ}ずつつり{合|あ}わせる{方法|ほうほう}と、{反応|はんのう}の{前|まえ}と{後|あと}で{質量|しつりょう}が{変|か}わらない{理由|りゆう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig läsa en reaktionsformel och balansera den så att det finns lika många atomer på båda sidor om pilen.",
+   "descriptionJa": "{化学反応式|かがくはんのうしき}を{読|よ}み、{矢印|やじるし}の{両側|りょうがわ}で{原子|げんし}の{数|かず}が{同|おな}じになるように{係数|けいすう}を{合|あ}わせられるようになります。",
    "categoryId": "R06-A04-T03",
    "tags": [
+    "natur",
     "kemi",
-    "kemiska reaktioner"
+    "reaktioner"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.reaktanter-och-produkter"
+   ],
    "related": [],
    "recommendedOrder": 3410.5197,
    "words": [
@@ -98628,18 +98638,21 @@
   {
    "id": "m.forbranning",
    "contentVersion": 15,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Förbränning",
    "titleJa": "{燃焼|ねんしょう}",
-   "descriptionSv": "Lär dig vad som händer när något brinner, vad en eld behöver enligt brandtriangeln, hur man släcker en brand säkert och varför ofullständig förbränning kan ge farlig kolmonoxid.",
-   "descriptionJa": "{物|もの}が{燃|も}えるときに{何|なに}が{起|お}こるか、{燃焼|ねんしょう}の{三要素|さんようそ}から{見|み}た{火|ひ}に{必要|ひつよう}なもの、{安全|あんぜん}な{火|ひ}の{消|け}し{方|かた}、そして{不完全燃焼|ふかんぜんねんしょう}で{危険|きけん}な{一酸化炭素|いっさんかたんそ}ができる{理由|りゆう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara vad som händer när något brinner, vad en eld behöver och hur man släcker den säkert.",
+   "descriptionJa": "ものが{燃|も}えるときに{何|なに}が{起|お}こるか、{火|ひ}に{何|なに}が{必要|ひつよう}か、そして{安全|あんぜん}な{消|け}し{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R06-A04-T03",
    "tags": [
+    "natur",
     "kemi",
-    "kemiska reaktioner"
+    "förbränning"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.balansera-reaktioner"
+   ],
    "related": [],
    "recommendedOrder": 3410.5202,
    "words": [
