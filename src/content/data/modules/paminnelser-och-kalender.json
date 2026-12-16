@@ -1,18 +1,21 @@
 {
  "id": "m.paminnelser-och-kalender",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Påminnelser och kalender",
- "titleJa": "リマインダーとカレンダー",
- "descriptionSv": "Lär dig hålla ordning på tider med kalender och påminnelser, och säga ja eller nej till en inbjudan när två tider krockar.",
- "descriptionJa": "カレンダーやリマインダーで{予定|よてい}を{管理|かんり}し、{予定|よてい}が{重|かさ}なったときに{招待|しょうたい}を{受|う}けたり{断|ことわ}ったりする{言|い}い{方|かた}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Planera veckan och hinna i tid",
+ "titleJa": "{一週間|いっしゅうかん}の{予定|よてい}を{立|た}てて{間|ま}に{合|あ}わせる",
+ "descriptionSv": "Lär dig prata om hur du planerar dina tider, vad du gör när två saker krockar och hur en morgon med bråttom ser ut.",
+ "descriptionJa": "{予定|よてい}の{立|た}て{方|かた}や、{二|ふた}つの{予定|よてい}が{重|かさ}なったときにどうするか、{急|いそ}いでいる{朝|あさ}の{様子|ようす}について{話|はな}せるようになります。",
  "categoryId": "R01-A04-T03",
  "tags": [
   "vardag",
-  "planering"
+  "tid",
+  "familj"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.lana-och-betala-tillbaka"
+ ],
  "related": [],
  "recommendedOrder": 400.508,
  "words": [
@@ -58,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Familjekalendern",
+  "titleSv": "En morgon med för många tider",
   "paragraphs": [
-   "I köket hänger familjekalendern. Där markerar alla sina tider med olika färger. Leos träning i fotboll är återkommande varje tisdag.",
-   "Erik och Aiko synkar också sina kalendrar i mobilen. När Erik lägger in en tid får Aiko en notis.",
-   "Farmor använder inte mobilen. Hon bläddrar i sin gamla almanacka och skriver med penna.",
-   "I dag får Aiko en påminnelse: ”Tandläkaren klockan 15.” Men det krockar med ett möte! Hon är dubbelbokad.",
-   "Samtidigt kommer en inbjudan till en fest på lördag. Aiko vill tacka ja, men Erik har en kurs som är en heldag. ”Då får vi tacka nej”, säger han.",
-   "”Bra planering är allt”, säger Aiko trött."
+   "Klockan är sju på måndag morgon. Aiko står i badrummet och tvättar ansiktet när hon hör Eriks röst från köket: – Frukostdags!",
+   "Vid frukosten tittar Erik i sin almanacka. Han tycker om att skriva för hand. Aiko har sin kalender i mobilen. – Du borde synka din kalender med min, säger hon. Då ser vi varandras tider.",
+   "Erik skrattar och tittar i almanackan igen. – Oj, säger han sedan. Jag är dubbelbokad i kväll. Jag har ett möte på skolan klockan sex, och jag har lovat att köra Leo till fotbollen samtidigt.",
+   "– Det här händer varje vecka, säger Aiko. Vi behöver bättre planering. Hon tar fram en stor kalender och hänger den i köket. Där får alla markera sina tider med olika färger.",
+   "Aiko kollar sin mobil. – Jag kan köra Leo i dag, säger hon. Men nästa gång vill jag inte få veta det i sista stund.",
+   "– Vi har bråttom nu! säger Aiko. Mia letar efter sina skor, Leo tar sin väska, och Erik springer till bussen med almanackan i handen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var hänger familjekalendern?",
+    "promptSv": "Var har Aiko sin kalender?",
     "options": [
-     "I hallen",
-     "I sovrummet",
-     "På jobbet",
-     "I köket"
+     "I en almanacka",
+     "I mobilen",
+     "På väggen i köket",
+     "På jobbet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I köket hänger familjekalendern.",
-    "explanationJa": "{台所|だいどころ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Aiko har sin kalender i mobilen.",
+    "explanationJa": "アイコは{携帯|けいたい}でカレンダーを{使|つか}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer när Erik lägger in en tid?",
+    "focus": "usage",
+    "promptSv": "Varför är Erik dubbelbokad?",
     "options": [
-     "Farmor ringer.",
-     "Leo får en påminnelse.",
-     "Ingenting.",
-     "Aiko får en notis."
+     "Han har inget att göra i kväll.",
+     "Han har två saker samtidigt i kväll.",
+     "Han har glömt sin almanacka.",
+     "Han har bokat ett bord på restaurang."
     ],
-    "correctIndex": 3,
-    "explanationSv": "När Erik lägger in en tid får Aiko en notis.",
-    "explanationJa": "アイコに{通知|つうち}が{届|とど}きます。"
+    "correctIndex": 1,
+    "explanationSv": "Jag har ett möte på skolan klockan sex, och jag har lovat att köra Leo till fotbollen samtidigt.",
+    "explanationJa": "エリックは、{同|おな}じ{時間|じかん}に{学校|がっこう}での{会議|かいぎ}とレオの{送|おく}りという{二|ふた}つの{予定|よてい}を{入|い}れてしまいました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Farmor har kalendern i mobilen.",
+    "statementSv": "I den nya kalendern ska alla markera sina tider med samma färg.",
     "correct": false,
-    "explanationSv": "Hon bläddrar i sin gamla almanacka och skriver med penna.",
-    "explanationJa": "{手帳|てちょう}を{使|つか}います。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad krockar tandläkaren med?",
-    "options": [
-     "Ett möte",
-     "En fest",
-     "Leos träning",
-     "En kurs"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Men det krockar med ett möte!",
-    "explanationJa": "{会議|かいぎ}と{重|かさ}なっています。"
+    "explanationSv": "Där får alla markera sina tider med olika färger.",
+    "explanationJa": "みんな{違|ちが}う{色|いろ}で{予定|よてい}に{印|しるし}をつけます。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Aiko kör Leo till fotbollen i dag.",
+    "correct": true,
+    "explanationSv": "– Jag kan köra Leo i dag, säger hon.",
+    "explanationJa": "アイコが{今日|きょう}レオをサッカーに{送|おく}ります。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Familjen går på festen på lördag.",
-    "correct": false,
-    "explanationSv": "”Då får vi tacka nej”, säger han.",
-    "explanationJa": "{断|ことわ}ります。"
+    "promptSv": "Vad vill Aiko inte?",
+    "options": [
+     "Ha en kalender i köket",
+     "Köra Leo till fotbollen",
+     "Få veta saker precis innan det är för sent",
+     "Äta frukost"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men nästa gång vill jag inte få veta det i sista stund.",
+    "explanationJa": "アイコは、{次|つぎ}はぎりぎりになって{知|し}らされたくないと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kalendrar och påminnelser: hur ni håller koll på tider, i mobilen eller på papper.",
+  "scenarioSv": "Ni pratar om hur ni planerar veckan och kommer ihåg tider.",
   "discussionPoints": [
-   "Använder du kalender i mobilen eller på papper?",
-   "Har du varit dubbelbokad någon gång?",
-   "Hur många påminnelser får du per dag?",
-   "När tackar du nej till en inbjudan?"
+   "Har du en almanacka av papper eller en kalender i mobilen?",
+   "Har du varit dubbelbokad någon gång? Vad gjorde du?",
+   "Gör du saker i god tid eller i sista stund?",
+   "Hur ser en vanlig morgon ut hemma hos dig?"
   ]
  },
  "standard": 2
