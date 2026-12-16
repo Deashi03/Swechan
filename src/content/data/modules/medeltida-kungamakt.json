@@ -1,19 +1,21 @@
 {
  "id": "m.medeltida-kungamakt",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Medeltida kungamakt",
  "titleJa": "{中世|ちゅうせい}の{王権|おうけん}",
- "descriptionSv": "Lär dig hur kungar valdes och styrde i det medeltida Sverige, vem som delade makten med dem och hur Kalmarunionen bildades.",
- "descriptionJa": "{中世|ちゅうせい}のスウェーデンで{王|おう}がどのように{選|えら}ばれ、{国|くに}を{治|おさ}めたか、{誰|だれ}と{権力|けんりょく}を{分|わ}け{合|あ}ったか、カルマル{同盟|どうめい}がどのように{生|う}まれたかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en kung blev vald och styrde Sverige under medeltiden, och hur pesten påverkade makten och ekonomin.",
+ "descriptionJa": "{中世|ちゅうせい}のスウェーデンで{王|おう}がどのように{選|えら}ばれ、{国|くに}を{治|おさ}めたのか、そしてペストが{権力|けんりょく}と{経済|けいざい}にどう{影響|えいきょう}したのかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A01-T03",
  "tags": [
   "historia",
   "medeltiden",
   "makt"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.smitta-och-dod-under-pesten"
+ ],
  "related": [],
  "recommendedOrder": 1900.5078,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Kungen och stormännen",
   "paragraphs": [
-   "Under medeltiden var Sverige ett valrike. En kung fick inte tronen bara för att hans far hade varit kung. I stället valde stormännen en ny kung, ofta från samma ätt. Valet hölls nära Uppsala.",
-   "Efter valet red den nya kungen eriksgata genom landskapen. Där lovade han att följa landskapslagarna, och folket svor trohet mot honom. Senare kunde en biskop kröna kungen i en domkyrka. Omkring år 1350 fick Sverige en gemensam lag för hela landet.",
-   "Kungen kunde inte regera ensam. Han behövde stöd från riksrådet, där stormän och biskopar satt. Ute i landet hade kungen fogdar som tog in skatt och bodde på borgar med tjocka murar. Den som hade borgarna hade också makten.",
-   "Det var ofta maktkamp mellan kungen och stormännen. Om stormännen inte var nöjda kunde de avsätta kungen. Det hände till exempel år 1364. Ibland var det oklart vem som var tronföljare, och då kunde det bli krig mellan bröder och kusiner.",
-   "År 1397 bildade Danmark, Norge och Sverige en union i Kalmar med en gemensam kung. Men många svenskar var missnöjda med fogdarna från andra länder. På 1430-talet gjorde många bönder uppror. Unionen höll, med avbrott, till år 1523."
+   "Under medeltiden var Sverige ett valrike. En kung fick inte tronen bara för att hans far hade varit kung. I stället valde stormännen en ny kung, ofta från samma familj. Det var därför inte alltid klart vem som var tronföljare, och ibland blev det krig mellan bröder och kusiner.",
+   "Efter valet reste den nya kungen runt i landet. I varje landskap lovade han att följa landskapslagarna. Senare kunde en biskop kröna kungen i en domkyrka. Omkring år 1350 fick Sverige en gemensam lag för hela landet.",
+   "Kungen kunde inte regera ensam. Han behövde stöd från riksrådet, där stormän och biskopar satt. Om stormännen inte var nöjda kunde de välja en annan kung. Det hände till exempel år 1364, när kung Magnus Eriksson förlorade makten.",
+   "Det var under Magnus Erikssons tid som digerdöden kom till Sverige, år 1350. Ingen visste hur man skulle skydda sig. Karantän, alltså att människor från smittade ställen måste hålla sig borta från andra en tid, började man med först senare, i städer i södra Europa.",
+   "Efter pesten blev många gårdar ödegårdar. Det var brist på arbetskraft, och när färre bönder brukade jorden fick kungen och stormännen in mindre skatt. Därför blev de ofta oense om pengar och makt."
   ],
   "questions": [
    {
@@ -80,82 +82,76 @@
      "Den gamla kungen"
     ],
     "correctIndex": 1,
-    "explanationSv": "I stället valde stormännen en ny kung, ofta från samma ätt.",
-    "explanationJa": "{有力者|ゆうりょくしゃ}たちが{新|あたら}しい{王|おう}を{選|えら}びました。"
+    "explanationSv": "I stället valde stormännen en ny kung, ofta från samma familj.",
+    "explanationJa": "{中世|ちゅうせい}には、{有力者|ゆうりょくしゃ}たちが{新|あたら}しい{王|おう}を{選|えら}びました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gjorde kungen när han red eriksgata?",
+    "promptSv": "Vad betyder det att en biskop kunde kröna kungen?",
     "options": [
-     "Han seglade till Danmark",
-     "Han byggde en borg",
-     "Han reste genom landskapen och lovade att följa lagarna",
-     "Han besökte alla kloster"
+     "Han valde en ny kung",
+     "Han skrev en ny lag",
+     "Han tog makten från kungen",
+     "Han satte kronan på kungens huvud"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Efter valet red den nya kungen eriksgata genom landskapen. Där lovade han att följa landskapslagarna …",
-    "explanationJa": "{各地方|かくちほう}を{回|まわ}り、{法律|ほうりつ}を{守|まも}ると{約束|やくそく}しました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför gjorde många bönder uppror på 1430-talet?",
-    "options": [
-     "De ville bli adelsmän",
-     "De var missnöjda med fogdarna",
-     "Kungen hade dött",
-     "De fick inte komma till marknaden"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Men många svenskar var missnöjda med fogdarna från andra länder.",
-    "explanationJa": "{外国|がいこく}から{来|き}た{代官|だいかん}に{不満|ふまん}を{持|も}っていたからです。"
+    "correctIndex": 3,
+    "explanationSv": "Senare kunde en biskop kröna kungen i en domkyrka.",
+    "explanationJa": "「kröna」は、{儀式|ぎしき}で{王|おう}の{頭|あたま}に{王冠|おうかん}をのせることです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Kungens son blev alltid kung efter honom.",
+    "statementSv": "Kungen kunde bestämma allt själv.",
     "correct": false,
-    "explanationSv": "En kung fick inte tronen bara för att hans far hade varit kung.",
-    "explanationJa": "{父|ちち}が{王|おう}だったというだけでは{王位|おうい}を{継|つ}げませんでした。"
+    "explanationSv": "Kungen kunde inte regera ensam.",
+    "explanationJa": "{王|おう}は{王国参事会|おうこくさんじかい}の{支|ささ}えを{必要|ひつよう}としていました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför kunde det bli krig om tronen?",
+    "options": [
+     "Det var inte alltid klart vem som skulle bli kung",
+     "Kungen ville ha mer jord",
+     "Bönderna ville välja kung",
+     "Lagarna var olika i landskapen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det var därför inte alltid klart vem som var tronföljare, och ibland blev det krig mellan bröder och kusiner.",
+    "explanationJa": "{王|おう}は{選|えら}ばれたので、{誰|だれ}が{王位継承者|おういけいしょうしゃ}なのかがはっきりしないことがあり、{争|あらそ}いになりました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den som hade borgarna hade stor makt.",
-    "correct": true,
-    "explanationSv": "Den som hade borgarna hade också makten.",
-    "explanationJa": "{城|しろ}を{持|も}つ{者|もの}が{権力|けんりょく}も{握|にぎ}っていました。"
+    "statementSv": "Efter pesten fick kungen in mer skatt än förut.",
+    "correct": false,
+    "explanationSv": "Det var brist på arbetskraft, och när färre bönder brukade jorden fick kungen och stormännen in mindre skatt.",
+    "explanationJa": "{働|はたら}き{手|て}が{足|た}りず、{畑|はたけ}を{耕|たがや}す{農民|のうみん}が{減|へ}ったので、{税|ぜい}は{少|すく}なくなりました。"
    }
   ],
   "factSources": [
    {
-    "text": "Sverige var ett valrike under medeltiden. Kungen valdes vid Mora stenar nära Uppsala och red sedan eriksgata genom landskapen. Riksdagen i Västerås 1544 gjorde Sverige till ett arvrike.",
+    "text": "Sverige var ett valrike under medeltiden; kungen valdes vid Mora stenar nära Uppsala och reste sedan runt i landskapen (eriksgata). Västerås riksdag 1544 gjorde Sverige till ett arvrike.",
     "source": "Nationalencyklopedin, artiklarna valrike, Mora stenar och eriksgata",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Landskapslagarna skrevs ner under 1200- och 1300-talen. Magnus Erikssons landslag från omkring 1350 gällde för hela landsbygden. Magnus Eriksson avsattes 1364.",
+    "text": "Landskapslagarna skrevs ner under 1200- och 1300-talen; Magnus Erikssons landslag från omkring 1350 gällde för hela landsbygden. Magnus Eriksson avsattes 1364.",
     "source": "Nationalencyklopedin, artiklarna landskapslagar, landslag och Magnus Eriksson",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Kalmarunionen mellan Danmark, Norge och Sverige bildades 1397 och upphörde för Sveriges del 1523. Engelbrektsupproret på 1430-talet riktade sig mot unionskungens fogdar.",
-    "source": "Nationalencyklopedin, artiklarna Kalmarunionen och Engelbrekt Engelbrektsson",
-    "checked": "2026-12-02",
+    "text": "Digerdöden nådde Sverige 1350. Karantän infördes först 1377 i Ragusa (Dubrovnik). Efter pesten blev många gårdar ödegårdar, och adelns och kronans inkomster av jorden minskade.",
+    "source": "Nationalencyklopedin, artiklarna digerdöden, karantän och ödegård",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Oscar II var den siste kung som kröntes i Sverige (1873). Sedan 1980 ärver kungens äldsta barn tronen oavsett kön.",
-    "source": "Sveriges kungahus (kungahuset.se); successionsordningen (SFS 1810:0926)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },
@@ -165,7 +161,7 @@
    "Är det bättre att välja en kung eller att tronen går i arv? Varför?",
    "Varför tror du att kungen behövde stöd från stormännen?",
    "Finns det en kung eller en drottning i ditt hemland? Vilken makt har den?",
-   "Vad kan ett folk göra om det är missnöjt med dem som styr?"
+   "Hur kan en stor epidemi förändra vem som har makten?"
   ]
  },
  "standard": 2
