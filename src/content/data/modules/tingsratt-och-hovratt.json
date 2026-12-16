@@ -1,18 +1,20 @@
 {
  "id": "m.tingsratt-och-hovratt",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Tingsrätt och hovrätt",
- "titleJa": "{地方裁判所|ちほうさいばんしょ}と{高等裁判所|こうとうさいばんしょ}",
- "descriptionSv": "Här lär du dig hur de svenska domstolarna är ordnade, från tingsrätten till Högsta domstolen. Du får också veta vilka som dömer i ett mål och varför en domare måste vara opartisk.",
- "descriptionJa": "ここでは、{地方裁判所|ちほうさいばんしょ}から{最高裁判所|さいこうさいばんしょ}まで、スウェーデンの{裁判所|さいばんしょ}がどのような{仕組|しく}みになっているかを{学|まな}びます。また、{事件|じけん}を{誰|だれ}が{裁|さば}くのか、そしてなぜ{裁判官|さいばんかん}は{公正|こうせい}でなければならないのかがわかります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Från utredning till rättegång",
+ "titleJa": "{捜査|そうさ}から{裁判|さいばん}まで",
+ "descriptionSv": "Lär dig förklara vilka rättigheter en misstänkt person har under utredningen, varför vissa brott aldrig klaras upp och hur en rättegång går till.",
+ "descriptionJa": "{捜査中|そうさちゅう}に{容疑者|ようぎしゃ}にどんな{権利|けんり}があるか、なぜ{解決|かいけつ}しない{事件|じけん}があるのか、そして{裁判|さいばん}がどのように{進|すす}むかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T03",
  "tags": [
   "juridik",
   "domstol"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.forundersokningens-gang"
+ ],
  "related": [],
  "recommendedOrder": 1400.6082999999999,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag i tingsrätten",
+  "titleSv": "När utredningen är klar",
   "paragraphs": [
-   "Mina läser juridik och ska skriva om svenska domstolar. En morgon går hon till tingsrätten för att se en rättegång. Huvudförhandlingar är oftast offentliga, så vem som helst får sitta och lyssna i rättssalen.",
-   "I rättssalen sitter en domare och tre nämndemän framme vid ett långt bord. – Nämndemännen är lekmän, viskar en äldre man bredvid henne. De är inte jurister, men de röstar precis som domaren. – Rätten består alltså av fyra personer, tänker Mina.",
-   "Målet är ett brottmål: en man ska ha slagit en annan man på en fest. Innan rättegången börjar frågar domaren om någon i rätten är jävig. Ingen är det. Det är viktigt att domstolen är oberoende och att domarna är opartiska.",
-   "Efter rättegången pratar Mina med domaren. – Tingsrätten är första instans, förklarar domaren. Den som inte är nöjd med vår dom kan oftast överklaga till hovrätten. Där kan domarna pröva målet en gång till.",
-   "– Och Högsta domstolen då? frågar Mina. – Den tar bara upp mål som är viktiga för hur lagen ska användas i framtiden, svarar domaren. Tingsrätt, hovrätt och Högsta domstolen kallas tillsammans för de allmänna domstolarna."
+   "En förundersökning ska vara skyndsam. Polisen ska utreda saken utan att vänta i onödan, särskilt om den som är misstänkt sitter häktad. Allt som har betydelse skrivs in i ett protokoll, till exempel förhör, spår och beslag.",
+   "Den som är misstänkt har rättigheter under utredningen. Redan i det första förhöret ska polisen delge personen misstanken, så att hen formellt får veta vad hen är misstänkt för. När utredningen är nästan klar får hen ta del av allt material och be polisen att göra fler förhör eller undersöka mer.",
+   "Polisen kan inte klara upp alla brott. Om polisen inte hittar någon som kan misstänkas, eller om bevisen inte räcker, måste man lägga ner förundersökningen. Saken är då ouppklarad. Men den kan öppnas igen om polisen får nya tips eller nya spår, och ibland händer det att polisen kan klara upp ett brott efter många år.",
+   "Om bevisen räcker går saken vidare till domstol, och det blir en rättegång. Rättegången hålls i en rättssal. De som dömer sitter framme vid ett bord, och de två sidorna sitter på var sin sida. Den som vill lyssna sitter längst bak, eftersom de flesta rättegångar är öppna för alla.",
+   "Under rättegången får båda sidor berätta, och vittnen kan få vittna. Man får inte ta bilder eller filma i rättssalen. Efter rättegången kommer domstolen fram till en dom."
   ],
   "questions": [
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka sitter framme vid bordet i rättssalen?",
-    "options": [
-     "Tre domare och en polis",
-     "Fyra jurister",
-     "Bara en domare",
-     "En domare och tre nämndemän"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I rättssalen sitter en domare och tre nämndemän framme vid ett långt bord.",
-    "explanationJa": "{裁判官|さいばんかん}{一人|ひとり}と{参審員|さんしんいん}{三人|さんにん}です。"
+    "statementSv": "Den misstänkta personen ska få veta vad hen är misstänkt för.",
+    "correct": true,
+    "explanationSv": "Redan i det första förhöret ska polisen delge personen misstanken, så att hen formellt får veta vad hen är misstänkt för.",
+    "explanationJa": "{最初|さいしょ}の{取|と}り{調|しら}べで、{何|なに}の{容疑|ようぎ}なのかを{正式|せいしき}に{告知|こくち}されます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför kallas nämndemännen lekmän?",
+    "promptSv": "Vilket ord passar? Polisen har inte hittat vem som gjorde det, så saken är …",
     "options": [
-     "De är inte jurister",
-     "De är mycket gamla",
-     "De arbetar på polisen",
-     "De får inte rösta"
+     "skyndsam",
+     "häktad",
+     "ouppklarad",
+     "öppen för alla"
     ],
-    "correctIndex": 0,
-    "explanationSv": "De är inte jurister, men de röstar precis som domaren.",
-    "explanationJa": "{法律家|ほうりつか}ではないからです。"
+    "correctIndex": 2,
+    "explanationSv": "Saken är då ouppklarad.",
+    "explanationJa": "{犯人|はんにん}がわからない{事件|じけん}は「ouppklarad（{未解決|みかいけつ}）」です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "En ouppklarad sak kan aldrig öppnas igen.",
+    "correct": false,
+    "explanationSv": "Men den kan öppnas igen om polisen får nya tips eller nya spår, och ibland händer det att polisen kan klara upp ett brott efter många år.",
+    "explanationJa": "{新|あたら}しい{情報|じょうほう}や{痕跡|こんせき}があれば、{捜査|そうさ}は{再開|さいかい}されることがあります。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför frågar domaren om någon är jävig?",
-    "options": [
-     "Rättssalen är för liten",
-     "Domstolen ska vara opartisk",
-     "Den tilltalade vill ha en ny domare",
-     "Åhörarna måste gå hem"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det är viktigt att domstolen är oberoende och att domarna är opartiska.",
-    "explanationJa": "{裁判所|さいばんしょ}が{公平|こうへい}であるためです。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Den som inte är nöjd med tingsrättens dom kan oftast överklaga till hovrätten.",
-    "correct": true,
-    "explanationSv": "Den som inte är nöjd med vår dom kan oftast överklaga till hovrätten.",
-    "explanationJa": "たいてい{高等裁判所|こうとうさいばんしょ}に{控訴|こうそ}できます。"
+    "promptSv": "Var sitter de som vill lyssna på en rättegång?",
+    "options": [
+     "Framme vid bordet",
+     "Bredvid den som dömer",
+     "Längst bak",
+     "Utanför rättssalen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den som vill lyssna sitter längst bak, eftersom de flesta rättegångar är öppna för alla.",
+    "explanationJa": "{傍聴|ぼうちょう}する{人|ひと}はいちばん{後|うし}ろに{座|すわ}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Högsta domstolen prövar alla mål som har varit i hovrätten.",
-    "correct": false,
-    "explanationSv": "Den tar bara upp mål som är viktiga för hur lagen ska användas i framtiden …",
-    "explanationJa": "{最高裁判所|さいこうさいばんしょ}が{扱|あつか}うのは{一部|いちぶ}の{事件|じけん}だけです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De allmänna domstolarna är tingsrätterna, hovrätterna och Högsta domstolen. Det finns sex hovrätter.",
-    "source": "Rättegångsbalken 1–3 kap.; domstol.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I brottmål i tingsrätten består rätten normalt av en lagfaren domare och tre nämndemän. Nämndemän väljs av kommunfullmäktige för tingsrätten och av regionfullmäktige för hovrätten.",
-    "source": "Rättegångsbalken 1 kap. 3 b § och 4 kap. 7 §; domstol.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En domare får inte handlägga ett mål om hen är jävig, till exempel om hen är släkt med en part eller har ett eget intresse i saken.",
-    "source": "Rättegångsbalken 4 kap. 13 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Högsta domstolen prövar i huvudsak mål som är viktiga för rättstillämpningen (prejudikat), och det krävs prövningstillstånd.",
-    "source": "Rättegångsbalken 54 kap. 9–10 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Domstolsförhandlingar är som huvudregel offentliga, och det är förbjudet att fotografera under en förhandling.",
-    "source": "Rättegångsbalken 5 kap. 1 och 9 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "När blir det en rättegång?",
+    "options": [
+     "När förundersökningen läggs ner",
+     "När bevisen räcker",
+     "När saken är ouppklarad",
+     "När polisen inte hittar någon misstänkt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om bevisen räcker går saken vidare till domstol, och det blir en rättegång.",
+    "explanationJa": "{証拠|しょうこ}が{十分|じゅうぶん}あれば、{事件|じけん}は{裁判所|さいばんしょ}に{送|おく}られ、{裁判|さいばん}が{開|ひら}かれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om domstolar i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om vad som händer när polisens utredning är klar.",
   "discussionPoints": [
-   "Har du varit i en rättssal någon gång, i verkligheten eller på film?",
-   "Vad tycker du om att vanliga människor dömer tillsammans med domare?",
-   "Varför är det viktigt att domstolar är oberoende?",
-   "Skulle du vilja vara nämndeman? Varför eller varför inte?"
+   "Varför tror du att lagen säger att en förundersökning ska vara skyndsam?",
+   "Varför är det viktigt att den misstänkta personen får ta del av utredningen?",
+   "Känner du till ett brott som har varit ouppklarat länge?",
+   "Skulle du vilja lyssna på en rättegång? Varför eller varför inte?"
   ]
  },
  "standard": 2
