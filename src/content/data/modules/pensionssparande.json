@@ -1,19 +1,20 @@
 {
  "id": "m.pensionssparande",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Pensionssparande",
- "titleJa": "{年金|ねんきん}のための{貯蓄|ちょちく}",
- "descriptionSv": "Lär dig hur det svenska pensionssystemet är uppbyggt, hur pensionen räknas ut och vad du själv kan göra för att få en bättre pension.",
- "descriptionJa": "スウェーデンの{年金制度|ねんきんせいど}のしくみ、{年金|ねんきん}の{計算|けいさん}のされ{方|かた}、そしてよりよい{年金|ねんきん}を{受|う}け{取|と}るために{自分|じぶん}で{何|なに}ができるかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Börsens aktörer och pensionen",
+ "titleJa": "{株式市場|かぶしきしじょう}の{参加者|さんかしゃ}と{年金|ねんきん}",
+ "descriptionSv": "Lär dig förstå vilka som köper och säljer aktier på börsen, vilka regler som gäller och hur din egen pension hänger ihop med börsen.",
+ "descriptionJa": "{株式市場|かぶしきしじょう}で{誰|だれ}が{株|かぶ}を{売|う}り{買|か}いしているか、どんなルールがあるか、そして{自分|じぶん}の{年金|ねんきん}が{株式市場|かぶしきしじょう}とどうつながっているかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
-  "pension",
-  "sparande"
+  "pension"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.borsens-aktorer"
+ ],
  "related": [],
  "recommendedOrder": 1500.6191,
  "words": [
@@ -59,119 +60,95 @@
   }
  ],
  "reading": {
-  "titleSv": "Tre delar av pensionen",
+  "titleSv": "Vem äger aktierna?",
   "paragraphs": [
-   "Maria är 40 år och har just fått sitt pensionsbesked. – Jag förstår inte hur pensionssystemet fungerar, säger hon till sin kollega Per. – Det har tre delar, svarar han.",
-   "– Den första delen är den allmänna pensionen. Varje månad betalas en pensionsavgift på 18,5 procent av din lön. Det mesta går till inkomstpensionen. En liten del går till premiepensionen, som placeras i fonder som du kan välja själv. Den som har haft låg eller ingen inkomst kan få garantipension.",
-   "– Den andra delen är tjänstepensionen från arbetsgivaren. Den tredje delen är privat pensionssparande, alltså det som du sparar själv. Många pensionssparar i fonder. Med ränta på ränta kan pensionskapitalet bli stort om man börjar tidigt.",
-   "Maria gör en pensionsprognos på nätet. Hon ser att hon får mer om hon arbetar längre än till 67, som är riktåldern i dag. – Ju senare man tar ut pension, desto mer får man varje månad, säger Per. Och den allmänna pensionen är livsvarig, så den räcker hela livet.",
-   "Maria har två barn. Hon bestämmer sig för att välja efterlevandeskydd i sin tjänstepension. Om hon dör innan hon går i pension får barnen pengarna."
+   "På börsen möts många olika investerare. En del är småsparare, alltså vanliga människor som sparar ganska små summor i aktier och fonder. Det finns många småsparare i Sverige, men de äger ändå bara en liten del av aktierna.",
+   "De största ägarna är institutionella investerare, till exempel pensionsfonder och försäkringsbolag. De investerar andra människors pengar och köper och säljer mycket stora summor. När de säljer kan kurserna gå ner mycket.",
+   "I en fond arbetar en fondförvaltare som bestämmer vilka aktier fonden ska köpa och sälja. Fondförvaltaren läser rapporter från analytiker. En analytiker undersöker ett företags ekonomi och framtid och skriver om aktien ska köpas eller säljas. Men även analytiker kan ha fel. Ingen vet säkert hur kurserna kommer att gå, till exempel efter en börsintroduktion, när ett nytt företag börjar sälja sina aktier på börsen.",
+   "För att handeln ska vara rättvis finns det regler. Insiderhandel är förbjudet: den som vet något hemligt om ett företag får inte köpa eller sälja aktier i det innan nyheten är känd för alla. Det kan ge fängelse.",
+   "Många småsparare äger aktier utan att tänka på det, nämligen genom sin pension. Det svenska pensionssystemet har tre delar: den allmänna pensionen från staten, pensionen från arbetsgivaren och det egna sparandet. Varje månad betalas en pensionsavgift på 18,5 procent av lönen in till den allmänna pensionen. Av den går 16 procent till inkomstpensionen, som är den största delen. Ju mer man har arbetat och ju högre lön man har haft, desto högre inkomstpension får man."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många delar har pensionssystemet enligt Per?",
+    "promptSv": "Vilka är de största ägarna på börsen?",
     "options": [
-     "Två",
-     "Fyra",
-     "En",
-     "Tre"
+     "Institutionella investerare",
+     "Småsparare",
+     "Analytiker",
+     "Fondförvaltare"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Det har tre delar, svarar han.",
-    "explanationJa": "{三|みっ}つの{部分|ぶぶん}があります。"
+    "correctIndex": 0,
+    "explanationSv": "De största ägarna är institutionella investerare, till exempel pensionsfonder och försäkringsbolag.",
+    "explanationJa": "いちばん{大|おお}きな{株主|かぶぬし}は、{年金基金|ねんきんききん}や{保険会社|ほけんがいしゃ}などの{機関投資家|きかんとうしか}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vart går de pengar som placeras i fonder som man kan välja själv?",
-    "options": [
-     "Till inkomstpensionen",
-     "Till garantipensionen",
-     "Till tjänstepensionen",
-     "Till premiepensionen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "En liten del går till premiepensionen, som placeras i fonder som du kan välja själv.",
-    "explanationJa": "{積立年金|つみたてねんきん}に{回|まわ}ります。"
+    "statementSv": "Pensionsavgiften är 18,5 procent av lönen.",
+    "correct": true,
+    "explanationSv": "Varje månad betalas en pensionsavgift på 18,5 procent av lönen in till den allmänna pensionen.",
+    "explanationJa": "{毎月|まいつき}、{給料|きゅうりょう}の18.5パーセントが{年金保険料|ねんきんほけんりょう}として{公的年金|こうてきねんきん}に{払|はら}い{込|こ}まれます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför väljer Maria efterlevandeskydd?",
+    "focus": "usage",
+    "promptSv": "En anställd vet att hennes företag snart ska få dåliga nyheter och säljer sina aktier. Vad kallas det?",
     "options": [
-     "Hon vill få högre pension",
-     "Hon vill gå i pension tidigare",
-     "Hon vill byta fonder",
-     "Hon vill att barnen ska få pengarna om hon dör"
+     "Börsintroduktion",
+     "Inkomstpension",
+     "Pensionsavgift",
+     "Insiderhandel"
     ],
     "correctIndex": 3,
-    "explanationSv": "Om hon dör innan hon går i pension får barnen pengarna.",
-    "explanationJa": "{自分|じぶん}が{亡|な}くなったら{子|こ}どもたちにお{金|かね}が{渡|わた}るようにしたいからです。"
+    "explanationSv": "Insiderhandel är förbjudet: den som vet något hemligt om ett företag får inte köpa eller sälja aktier i det innan nyheten är känd för alla.",
+    "explanationJa": "{秘密|ひみつ}の{情報|じょうほう}を{使|つか}って{株|かぶ}を{売|う}り{買|か}いすることは、インサイダー{取引|とりひき}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man får lika mycket pension varje månad oavsett när man börjar ta ut den.",
+    "focus": "inference",
+    "statementSv": "En analytiker kan säkert säga hur en aktie kommer att gå.",
     "correct": false,
-    "explanationSv": "Ju senare man tar ut pension, desto mer får man varje månad.",
-    "explanationJa": "{遅|おそ}く{受|う}け{取|と}り{始|はじ}めるほど、{毎月|まいつき}の{額|がく}が{多|おお}くなります。"
+    "explanationSv": "Men även analytiker kan ha fel.",
+    "explanationJa": "アナリストも{間違|まちが}えることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det lönar sig att börja pensionsspara tidigt.",
-    "correct": true,
-    "explanationSv": "Med ränta på ränta kan pensionskapitalet bli stort om man börjar tidigt.",
-    "explanationJa": "{早|はや}く{始|はじ}めると{複利|ふくり}で{大|おお}きく{増|ふ}えます。"
+    "promptSv": "Hur kan en småsparare äga aktier utan att tänka på det?",
+    "options": [
+     "Genom insiderhandel",
+     "Genom att vara analytiker",
+     "Genom sin pension",
+     "Genom en börsintroduktion"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Många småsparare äger aktier utan att tänka på det, nämligen genom sin pension.",
+    "explanationJa": "{多|おお}くの{個人|こじん}は、{年金|ねんきん}を{通|つう}じて、{意識|いしき}せずに{株|かぶ}を{持|も}っています。"
    }
   ],
   "factSources": [
    {
-    "text": "Pensionsavgiften är 18,5 procent av den pensionsgrundande inkomsten. 16 procent går till inkomstpensionen och 2,5 procent till premiepensionen.",
-    "source": "Pensionsmyndigheten (pensionsmyndigheten.se); socialförsäkringsbalken 62 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Riktåldern för pension är 67 år 2026. Andra åldersgränser i pensionssystemet följer riktåldern.",
-    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som inte själv väljer fonder i premiepensionen får pengarna i ett statligt förvalsalternativ.",
-    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rätten att dra av privat pensionssparande i deklarationen togs bort för de flesta från 2016.",
-    "source": "Skatteverket (skatteverket.se)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den allmänna pensionen betalas ut så länge man lever. Efterlevandeskydd kan väljas i premiepensionen och ofta i tjänstepensionen.",
-    "source": "Pensionsmyndigheten (pensionsmyndigheten.se)",
-    "checked": "2026-12-02",
+    "text": "Pensionsavgiften är 18,5 procent, varav 16 procent till inkomstpensionen",
+    "source": "Pensionsmyndigheten",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om pension och om att spara till framtiden.",
+  "scenarioSv": "Ni pratar om börsen och om pensioner.",
   "discussionPoints": [
-   "Har du tittat på ditt pensionsbesked eller gjort en pensionsprognos?",
-   "Sparar du privat till din pension? Varför eller varför inte?",
-   "Vid vilken ålder vill du gå i pension?",
-   "Hur fungerar pensionssystemet i ditt hemland jämfört med Sverige?"
+   "Skulle du hellre spara i en fond med en fondförvaltare eller köpa aktier själv?",
+   "Varför tror du att insiderhandel är förbjudet?",
+   "Hur fungerar pensionssystemet i Japan, jämfört med i Sverige?",
+   "När tycker du att man bör börja tänka på sin pension?"
   ]
  },
  "standard": 2

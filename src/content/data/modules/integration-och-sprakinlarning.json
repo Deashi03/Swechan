@@ -1,19 +1,20 @@
 {
  "id": "m.integration-och-sprakinlarning",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Integration och språkinlärning",
- "titleJa": "{社会統合|しゃかいとうごう}と{言語学習|げんごがくしゅう}",
- "descriptionSv": "Här lär du dig att prata om de första åren i ett nytt land: att lära sig svenska, gå kurser för nyanlända, få sina kunskaper godkända och hitta jobb och vänner.",
- "descriptionJa": "{新|あたら}しい{国|くに}での{最初|さいしょ}の{数年|すうねん}について{話|はな}せるようになります。スウェーデン{語|ご}を{学|まな}ぶこと、{来|き}たばかりの{人|ひと}のための{講座|こうざ}、{自分|じぶん}の{能力|のうりょく}を{認|みと}めてもらうこと、{仕事|しごと}や{友達|ともだち}を{見|み}つけることを{学|まな}びます。",
+ "titleJa": "{社会|しゃかい}への{統合|とうごう}と{言語学習|げんごがくしゅう}",
+ "descriptionSv": "Lär dig förstå vilket stöd nyanlända kan få de första åren i Sverige och diskutera vad integration betyder för både individen och samhället.",
+ "descriptionJa": "スウェーデンに{来|き}たばかりの{人|ひと}が{最初|さいしょ}の{数年|すうねん}にどんな{支援|しえん}を{受|う}けられるかを{理解|りかい}し、{社会|しゃかい}への{統合|とうごう}が{個人|こじん}と{社会|しゃかい}の{両方|りょうほう}にとって{何|なに}を{意味|いみ}するかを{話|はな}し{合|あ}えるようになります。",
  "categoryId": "R03-A05-T05",
  "tags": [
   "samhälle",
-  "migration",
-  "språk"
+  "migration"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.invandring-och-utvandring"
+ ],
  "related": [],
  "recommendedOrder": 1700.6179,
  "words": [
@@ -59,107 +60,95 @@
   }
  ],
  "reading": {
-  "titleSv": "Svenska på riktigt",
+  "titleSv": "De första åren i ett nytt land",
   "paragraphs": [
-   "Maria kom till Sverige för två år sedan. Som nyanländ fick hon en plats i ett etableringsprogram. Där läste hon sfi och gick en kurs i samhällsorientering. Kursen gick på hennes modersmål, så hon förstod allt.",
-   "Svenska är Marias andraspråk. Att böja orden var inte så svårt, men uttalet var svårt, särskilt i ord som sju och kyrka. Ibland kändes språkbarriären stor. När hon var på vårdcentralen behövde hon en tolk.",
-   "Varje torsdag gick Maria till ett språkcafé på biblioteket. Där fick hon också en språkvän, Ingrid, som är pensionär. De fikar och pratar om allt från mat till politik.",
-   "Maria var elektriker i sitt hemland. Genom en validering kunde hon visa vad hon kan, och sedan fick hon praktik på ett företag. Hennes språkkunskaper blev snabbt bättre när hon pratade svenska varje dag på jobbet.",
-   "I dag har Maria fast jobb. – Integration handlar om att få vara med, säger hon. Utan jobb och vänner är det lätt att hamna i utanförskap. Hennes döttrar är redan tvåspråkiga och rättar ibland hennes svenska."
+   "Den som får uppehållstillstånd i Sverige får också ett uppehållstillståndskort från Migrationsverket. Kortet har ett foto och visar hur länge tillståndet gäller och om man får arbeta. Det är varken ett pass eller ett id-kort. Ofta är tillståndet tidsbegränsat. Senare kan man söka permanent uppehållstillstånd, som inte har något slutdatum. Den som får avslag kan i stället få ett beslut om utvisning och måste då lämna landet.",
+   "Integration betyder att nya invånare blir en del av samhället. Det handlar om arbete, språk och kontakt med andra människor, men också om att samhället är öppet för dem som är nya. Både den som kommer och de som redan bor här har alltså en roll.",
+   "Många nyanlända vuxna deltar i ett etableringsprogram hos Arbetsförmedlingen. Det varar oftast i högst två år. Under den tiden läser man svenska, gör praktik och går samhällsorientering. Samhällsorienteringen är en kurs om livet i Sverige: lagar, rättigheter och skyldigheter, skola, vård och arbete. Den ges ofta på deltagarnas eget språk.",
+   "Den som redan har ett yrke från ett annat land behöver inte alltid gå hela utbildningen igen. Vid en validering får man visa vad man redan kan, till exempel som snickare eller kock. Då kan man snabbare börja arbeta i sitt gamla yrke.",
+   "Svenska blir för de flesta ett andraspråk. Ett andraspråk lär man sig i det land där man bor, i vardagen och på kurser. Att prata mycket är viktigt, men det kan vara svårt att hitta någon att prata med. Därför ordnar till exempel bibliotek och föreningar träffar där man kan få en språkvän. Man ses en gång i veckan, fikar och pratar svenska."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför förstod Maria allt i kursen om samhället?",
+    "promptSv": "Hur länge varar etableringsprogrammet oftast?",
     "options": [
-     "Hon kunde redan svenska",
-     "Hon hade en språkvän",
-     "Hon hade en tolk",
-     "Den gick på hennes modersmål"
+     "I högst två år",
+     "I högst sex månader",
+     "I fyra år",
+     "Tills man får jobb"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Kursen gick på hennes modersmål, så hon förstod allt.",
-    "explanationJa": "{講座|こうざ}が{母語|ぼご}で{行|おこな}われたからです。"
+    "correctIndex": 0,
+    "explanationSv": "Det varar oftast i högst två år.",
+    "explanationJa": "たいてい{最長|さいちょう}2{年間|ねんかん}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad var svårast för Maria i svenskan?",
-    "options": [
-     "Att böja orden",
-     "Att läsa",
-     "Att skriva",
-     "Uttalet"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Att böja orden var inte så svårt, men uttalet var svårt …",
-    "explanationJa": "{発音|はつおん}が{難|むずか}しかったです。"
+    "statementSv": "Ett uppehållstillståndskort kan användas som pass.",
+    "correct": false,
+    "explanationSv": "Det är varken ett pass eller ett id-kort.",
+    "explanationJa": "{在留|ざいりゅう}カードはパスポートでも{身分証明書|みぶんしょうめいしょ}でもありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gjorde valideringen möjligt för Maria?",
+    "promptSv": "Omar var kock i sitt hemland och får visa vad han kan i ett kök. Vad gör han?",
     "options": [
-     "Att få ett svenskt pass",
-     "Att börja på sfi",
-     "Att få en språkvän",
-     "Att visa vad hon kan som elektriker"
+     "En utvisning",
+     "En samhällsorientering",
+     "En validering",
+     "En språkvän"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Genom en validering kunde hon visa vad hon kan, och sedan fick hon praktik på ett företag.",
-    "explanationJa": "{電気技師|でんきぎし}としての{能力|のうりょく}を{示|しめ}すことができました。"
+    "correctIndex": 2,
+    "explanationSv": "Vid en validering får man visa vad man redan kan, till exempel som snickare eller kock.",
+    "explanationJa": "{能力|のうりょく}の{認定|にんてい}では、すでにできることを{実際|じっさい}に{見|み}せます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ingrid är Marias lärare på sfi.",
-    "correct": false,
-    "explanationSv": "Där fick hon också en språkvän, Ingrid, som är pensionär.",
-    "explanationJa": "イングリッドは{年金生活者|ねんきんせいかつしゃ}で、{言語|げんご}パートナーです。"
+    "focus": "inference",
+    "statementSv": "Enligt texten är integration inte bara de nyanländas ansvar.",
+    "correct": true,
+    "explanationSv": "Både den som kommer och de som redan bor här har alltså en roll.",
+    "explanationJa": "{新|あたら}しく{来|き}た{人|ひと}も、もともと{住|す}んでいる{人|ひと}も、{役割|やくわり}を{持|も}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Marias döttrar kan två språk.",
-    "correct": true,
-    "explanationSv": "Hennes döttrar är redan tvåspråkiga …",
-    "explanationJa": "{娘|むすめ}たちはバイリンガルです。"
+    "promptSv": "Varför kan en språkvän vara till hjälp?",
+    "options": [
+     "Man får permanent uppehållstillstånd",
+     "Man slipper gå på kurs",
+     "Man får någon att prata svenska med",
+     "Man får ett uppehållstillståndskort"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Att prata mycket är viktigt, men det kan vara svårt att hitta någon att prata med.",
+    "explanationJa": "たくさん{話|はな}すことが{大切|たいせつ}ですが、{話|はな}す{相手|あいて}を{見|み}つけるのは{難|むずか}しいことがあります。"
    }
   ],
   "factSources": [
    {
-    "text": "Etableringsprogrammet för nyanlända varar oftast högst två år.",
+    "text": "Etableringsprogrammet varar oftast i högst två år",
     "source": "Arbetsförmedlingen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunerna ger sfi och samhällsorientering, ofta på deltagarnas modersmål.",
-    "source": "Informationsverige.se, kommunerna",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En elev räknas som nyanländ de första fyra åren i Sverige.",
-    "source": "Skolverket, skollagen (2010:800)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att lära sig ett nytt språk och komma in i ett nytt samhälle.",
+  "scenarioSv": "Ni pratar om att börja ett nytt liv i ett annat land.",
   "discussionPoints": [
-   "Vad är svårast med svenskt uttal för dig?",
-   "Har du haft en språkvän eller varit på ett språkcafé?",
-   "Vad är viktigast för integration: språk, jobb eller vänner?",
-   "Vad kan man göra för att ingen ska hamna i utanförskap?"
+   "Vad är svårast när man flyttar till ett nytt land, tror du?",
+   "Har du haft en språkvän? Hur var det?",
+   "Vad skulle du vilja lära dig i en samhällsorientering om Japan?",
+   "Vad kan samhället göra för att integrationen ska bli bättre?"
   ]
  },
  "standard": 2

@@ -1,18 +1,20 @@
 {
  "id": "m.huvudforhandling",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Huvudförhandling",
  "titleJa": "{公判|こうはん}",
- "descriptionSv": "Här lär du dig hur en huvudförhandling går till i rättssalen, steg för steg. Du får veta hur vittnen förhörs, vilka som får säga något och när en förhandling hålls inför stängda dörrar.",
- "descriptionJa": "ここでは、{法廷|ほうてい}での{公判|こうはん}がどのように{進|すす}むかを{一歩|いっぽ}ずつ{学|まな}びます。{証人|しょうにん}がどのように{尋問|じんもん}されるか、{誰|だれ}が{発言|はつげん}できるか、そしてどんなときに{非公開|ひこうかい}で{審理|しんり}が{行|おこな}われるかがわかります。",
+ "descriptionSv": "Lär dig följa en rättegång från stämningen till huvudförhandlingen och förstå vad som händer när parter och vittnen hörs.",
+ "descriptionJa": "{召喚状|しょうかんじょう}から{公判|こうはん}までの{裁判|さいばん}の{流|なが}れを{追|お}い、{当事者|とうじしゃ}や{証人|しょうにん}が{話|はなし}を{聞|き}かれるときに{何|なに}が{起|お}きるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T04",
  "tags": [
-  "juridik",
-  "domstol"
+  "samhälle",
+  "rättsväsende"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.atal-och-stamning"
+ ],
  "related": [],
  "recommendedOrder": 1400.6146999999999,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Huvudförhandlingen",
+  "titleSv": "En dag i tingsrätten",
   "paragraphs": [
-   "Klockan nio börjar huvudförhandlingen i rättssal 3. Bredvid domaren sitter tre nämndemän och en protokollförare. Längst bak sitter några åhörare, bland annat två studenter och en journalist.",
-   "Först håller åklagaren sin sakframställning. Hon berättar att den tilltalade ska ha slagit en man utanför en restaurang. Försvarsadvokaten säger att hans klient förnekar brott. Den tilltalade får sedan yttra sig. Han talar inte svenska, så en tolk översätter allt han säger.",
-   "Sedan hörs ett vittne, en kvinna som arbetar på restaurangen. Hon avlägger ed och lovar att säga hur det verkligen var. I huvudförhöret får hon berätta fritt om vad hon såg. I motförhöret frågar försvarsadvokaten hur mörkt det var. – Försök att inte ställa ledande frågor, säger domaren när han frågar: ”Det var väl för mörkt för att se något?”",
-   "Målsäganden är bara 16 år. När han ska höras sker det inför stängda dörrar, och åhörarna får gå ut. Efter hans vittnesmål är det dags för lunch.",
-   "På eftermiddagen håller åklagaren och försvarsadvokaten sina slutanföranden. Ett vittne som skulle ha vittnat om en film från en kamera är sjukt, men domaren bestämmer att de inte behöver skjuta upp målet. Domen kommer om en vecka."
+   "Inte alla brott leder till en rättegång. För ett enklare brott, som en liten stöld, kan åklagaren skicka ett strafföreläggande, oftast böter. Om personen godkänner det gäller det som en dom. Annars väcker åklagaren åtal, och tingsrätten skickar en stämning till den tilltalade.",
+   "I stämningen står vad åtalet gäller. Den tilltalade får också en frist, till exempel två veckor, för att svara skriftligt. Hon eller han kan erkänna eller förneka brottet. Om åtalet även gäller ett krav på pengar till målsäganden, kan den tilltalade bestrida kravet.",
+   "Den viktigaste delen av rättegången är huvudförhandlingen. Den börjar med att åklagaren håller en sakframställning. Där berättar åklagaren vad som har hänt och vilka bevis som ska läggas fram. Sedan får försvaret säga hur den tilltalade ser på saken. Sakframställningen är inte själv ett bevis, utan en sorts karta över målet.",
+   "Därefter hörs vittnena. Varje vittne måste först avlägga ed, alltså lova att säga hur det verkligen var. Först kommer huvudförhöret, där den part som har kallat vittnet ställer frågor och vittnet berättar med egna ord. Sedan kommer motförhöret, där den andra parten frågar. Syftet är ofta att se om berättelsen håller.",
+   "De flesta rättegångar i Sverige är öppna, och vem som helst får sitta och lyssna. Men om känsliga uppgifter om till exempel ett barn ska tas upp, kan delar av förhandlingen hållas inför stängda dörrar. Domstolen får bara grunda sin dom på det som har kommit fram under huvudförhandlingen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem sitter bredvid domaren och nämndemännen?",
+    "promptSv": "Vem håller den första sakframställningen?",
     "options": [
-     "En journalist",
-     "Ett vittne",
+     "Åklagaren",
      "Den tilltalade",
-     "En protokollförare"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Bredvid domaren sitter tre nämndemän och en protokollförare.",
-    "explanationJa": "{書記官|しょきかん}が{座|すわ}っています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför behövs en tolk?",
-    "options": [
-     "Den tilltalade talar inte svenska",
-     "Vittnet hör dåligt",
-     "Domaren talar engelska",
-     "Åhörarna vill förstå bättre"
+     "Ett vittne",
+     "Målsäganden"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han talar inte svenska, så en tolk översätter allt han säger.",
-    "explanationJa": "{被告人|ひこくにん}がスウェーデン{語|ご}を{話|はな}さないからです。"
+    "explanationSv": "Den börjar med att åklagaren håller en sakframställning.",
+    "explanationJa": "{公判|こうはん}は{検察官|けんさつかん}の{冒頭陳述|ぼうとうちんじゅつ}から{始|はじ}まります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ett vittne ska avlägga ed innan det hörs.",
+    "correct": true,
+    "explanationSv": "Varje vittne måste först avlägga ed, alltså lova att säga hur det verkligen var.",
+    "explanationJa": "{証人|しょうにん}はまず、{本当|ほんとう}にあったとおりに{話|はな}すと{宣誓|せんせい}しなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får åhörarna gå ut?",
+    "focus": "usage",
+    "promptSv": "Den tilltalade säger att hon inte ska betala de pengar som målsäganden kräver. Vad gör hon med kravet?",
     "options": [
-     "Det är dags för lunch",
-     "De pratar för högt",
-     "Rättegången är slut",
-     "Målsäganden hörs inför stängda dörrar"
+     "Godkänner det",
+     "Åtalar det",
+     "Ger det en frist",
+     "Bestrider det"
     ],
     "correctIndex": 3,
-    "explanationSv": "När han ska höras sker det inför stängda dörrar, och åhörarna får gå ut.",
-    "explanationJa": "{被害者|ひがいしゃ}の{尋問|じんもん}は{非公開|ひこうかい}だからです。"
+    "explanationSv": "Om åtalet även gäller ett krav på pengar till målsäganden, kan den tilltalade bestrida kravet.",
+    "explanationJa": "お{金|かね}の{請求|せいきゅう}に{同意|どうい}しないことを「bestrida kravet」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det är åklagaren som håller motförhöret med kvinnan från restaurangen.",
-    "correct": false,
-    "explanationSv": "I motförhöret frågar försvarsadvokaten hur mörkt det var.",
-    "explanationJa": "{反対尋問|はんたいじんもん}をしたのは{弁護人|べんごにん}です。"
+    "focus": "inference",
+    "statementSv": "Den som godkänner ett strafföreläggande behöver inte gå till rättegång.",
+    "correct": true,
+    "explanationSv": "Om personen godkänner det gäller det som en dom.",
+    "explanationJa": "{略式命令|りゃくしきめいれい}を{受|う}け{入|い}れると{判決|はんけつ}と{同|おな}じになるので、{裁判|さいばん}は{必要|ひつよう}ありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Domaren tyckte inte om försvarsadvokatens fråga om mörkret.",
-    "correct": true,
-    "explanationSv": "– Försök att inte ställa ledande frågor, säger domaren …",
-    "explanationJa": "{裁判官|さいばんかん}は{誘導尋問|ゆうどうじんもん}をしないよう{注意|ちゅうい}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid huvudförhandling i brottmål framställer åklagaren sitt yrkande och sin sakframställning, den tilltalade får yttra sig, bevisning tas upp och parterna håller slutanföranden.",
-    "source": "Rättegångsbalken 46 kap. 6 och 9 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Förhandlingar är som huvudregel offentliga men kan hållas inom stängda dörrar, till exempel när uppgifter omfattas av sekretess.",
-    "source": "Rättegångsbalken 5 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vittnen avlägger ed innan de hörs, men vittnen under 15 år avlägger inte ed. Den part som har åberopat vittnet förhör det först, och ledande frågor får bara ställas om det finns särskilda skäl.",
-    "source": "Rättegångsbalken 36 kap. 11, 13 och 17 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som lämnar osann uppgift under ed kan dömas för mened.",
-    "source": "Brottsbalken 15 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rätten ska anlita tolk när en part eller ett vittne inte behärskar svenska. Förhör vid huvudförhandling dokumenteras normalt med ljud och bild.",
-    "source": "Rättegångsbalken 5 kap. 6 § och 6 kap. 6 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför kan en del av förhandlingen hållas inför stängda dörrar?",
+    "options": [
+     "För att rättegången ska gå snabbare",
+     "För att vittnena inte har avlagt ed",
+     "För att skydda känsliga uppgifter",
+     "För att åklagaren vill det"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men om känsliga uppgifter om till exempel ett barn ska tas upp, kan delar av förhandlingen hållas inför stängda dörrar.",
+    "explanationJa": "{子|こ}どもなどについての{繊細|せんさい}な{情報|じょうほう}を{扱|あつか}うときは、{審理|しんり}の{一部|いちぶ}を{非公開|ひこうかい}にできます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som händer under en huvudförhandling.",
+  "scenarioSv": "Ni pratar om hur en rättegång går till.",
   "discussionPoints": [
-   "Skulle du vilja sitta som åhörare i en rättegång? Varför?",
-   "Är det rätt att vissa delar hålls inför stängda dörrar?",
-   "Vad tror du är svårt för ett vittne under motförhöret?",
-   "Varför är det viktigt med tolk i domstolen?"
+   "Har du någon gång sett en rättegång, i verkligheten eller på film? Hur gick den till?",
+   "Varför tror du att vittnen måste avlägga ed?",
+   "Är det bra att de flesta rättegångar är öppna för alla? Varför?",
+   "Vad är svårast för ett vittne: huvudförhöret eller motförhöret?"
   ]
  },
  "standard": 2
