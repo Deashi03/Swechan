@@ -1,19 +1,20 @@
 {
  "id": "m.snabbladdning",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
- "titleSv": "Snabbladdning",
- "titleJa": "{急速充電|きゅうそくじゅうでん}",
- "descriptionSv": "Hur man laddar en elbil snabbt på en lång resa: skillnaden mellan att ladda hemma och vid vägen, hur man hittar, startar och betalar laddningen, och varför laddningen går långsammare när batteriet blir fullt.",
- "descriptionJa": "{長距離|ちょうきょり}の{旅行|りょこう}で{電気自動車|でんきじどうしゃ}を{速|はや}く{充電|じゅうでん}する{方法|ほうほう}：{家|いえ}での{充電|じゅうでん}と{道路|どうろ}{沿|ぞ}いでの{充電|じゅうでん}の{違|ちが}い、{充電|じゅうでん}の{探|さが}し{方|かた}・{始|はじ}め{方|かた}・{払|はら}い{方|かた}、そしてバッテリーが{満|み}たされてくると{充電|じゅうでん}が{遅|おそ}くなる{理由|りゆう}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Ladda hemma och på vägen",
+ "titleJa": "{家|いえ}と{道中|どうちゅう}での{充電|じゅうでん}",
+ "descriptionSv": "Lär dig förklara olika sätt att ladda en elbil, vad som avgör hur snabbt det går och vilka regler som gäller vid laddplatser.",
+ "descriptionJa": "{電気自動車|でんきじどうしゃ}のいろいろな{充電|じゅうでん}の{方法|ほうほう}や、{充電|じゅうでん}の{速|はや}さを{決|き}めるもの、{充電|じゅうでん}スペースでのルールを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T02",
  "tags": [
-  "elbilar",
-  "laddning",
-  "resor"
+  "fordon",
+  "energi"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.batterikemi"
+ ],
  "related": [],
  "recommendedOrder": 4210.615000000001,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Med elbil till Göteborg",
+  "titleSv": "Var laddar man elbilen?",
   "paragraphs": [
-   "Saki och Oskar ska köra från Stockholm till Göteborg för att hälsa på Oskars föräldrar. Det är nästan 50 mil. Hemma laddar de bilen med normalladdning över natten, så batteriet är fullt när de åker.",
-   "Efter tre timmar är laddnivån 20 procent. De stannar vid en laddstation vid motorvägen. Där finns åtta snabbladdare under ett stort tak. Det är första gången Saki provar snabbladdning. Snabbladdarna ger likström direkt till batteriet. Hemma laddar bilen med växelström, och det går mycket långsammare.",
-   "Alla laddplatser är upptagna, så det blir kö. Efter fem minuter blir en plats ledig. Oskar öppnar laddappen i mobilen och startar laddningen. Saki har också ett laddkort i plånboken, om appen inte skulle fungera.",
-   "Laddaren klarar 300 kilowatt, men bilens högsta laddeffekt är 150. På skärmen ser de laddkurvan: först går det mycket snabbt, men efter 80 procent går det långsammare. – Det är bäst att snabbladda till 80 procent och sedan köra vidare, säger Oskar. Laddtiden blir då bara 25 minuter, och de hinner dricka kaffe.",
-   "I bilen lyssnar de på nyheterna. En politiker säger att laddinfrastrukturen i Sverige måste bli bättre, särskilt i norr, där avståndet mellan laddstolparna kan vara långt. Saki tänker att resan gick bra, men att kön vid laddstationen var lite irriterande."
+   "De flesta som har elbil laddar den hemma. Det vanligaste är normalladdning, alltså att bilen laddas långsamt i flera timmar, ofta över natten. Många sätter upp en laddbox i garaget eller på väggen vid parkeringen. En laddbox är mer säker och snabbare än ett vanligt uttag, och den måste installeras av en elektriker.",
+   "På längre resor behöver man snabbladdning. Då stannar man vid en laddstation, en plats med många laddare, ofta vid en stor väg. Där kan man ladda på ungefär tjugo till fyrtio minuter, medan man äter eller dricker kaffe. Snabbladdning kostar mer än att ladda hemma.",
+   "Hur snabbt det går beror på laddeffekten, som mäts i kilowatt. Laddaren kan ge en viss effekt, men bilen kan också ta emot en viss effekt. Den lägsta av dem bestämmer. När det är kallt ute, eller när batteriet nästan är fullt, sjunker laddeffekten.",
+   "För att alla bilar ska kunna ladda överallt finns det en standard för laddkontakten. I Europa har nästan alla nya elbilar samma sorts kontakt, men i Japan används ofta en annan. Har man en äldre bil med en annan kontakt kan man ibland använda en adapter.",
+   "Det finns också regler för hur man beter sig. En laddplats är bara till för bilar som laddar, så man ska inte ställa en bensinbil där. När bilen är färdigladdad ska man koppla ur kabeln och flytta bilen, särskilt om det står en kö av bilar som väntar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur laddar Saki och Oskar bilen hemma?",
+    "promptSv": "Var laddar de flesta elbilsägare sin bil?",
     "options": [
-     "Med snabbladdning varje morgon",
-     "Med normalladdning över natten",
+     "Hemma",
+     "På en laddstation vid en stor väg",
      "På jobbet",
-     "De laddar aldrig hemma"
+     "Hos en elektriker"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hemma laddar de bilen med normalladdning över natten, så batteriet är fullt när de åker.",
-    "explanationJa": "{家|いえ}では{夜|よる}の{間|あいだ}に{普通充電|ふつうじゅうでん}をしています。"
+    "correctIndex": 0,
+    "explanationSv": "De flesta som har elbil laddar den hemma.",
+    "explanationJa": "{電気自動車|でんきじどうしゃ}を{持|も}っている{人|ひと}のほとんどは、{家|いえ}で{充電|じゅうでん}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir det kö vid laddstationen?",
-    "options": [
-     "Snabbladdarna är trasiga",
-     "Oskar har glömt laddkortet",
-     "Det är stängt",
-     "Alla laddplatser är upptagna"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Alla laddplatser är upptagna, så det blir kö.",
-    "explanationJa": "{充電|じゅうでん}スペースが{全部|ぜんぶ}ふさがっているからです。"
+    "focus": "detail",
+    "statementSv": "Snabbladdning är billigare än att ladda hemma.",
+    "correct": false,
+    "explanationSv": "Snabbladdning kostar mer än att ladda hemma.",
+    "explanationJa": "{急速充電|きゅうそくじゅうでん}は{家|いえ}での{充電|じゅうでん}より{高|たか}くつきます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför laddar bilen bara med 150 kilowatt?",
+    "promptSv": "Vad använder man om kontakten inte passar i laddaren?",
     "options": [
-     "Laddaren är gammal",
-     "Batteriet är fullt",
-     "Det är för kallt",
-     "Bilens högsta laddeffekt är 150"
+     "En laddplats",
+     "En kö",
+     "En adapter",
+     "En laddbox"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Laddaren klarar 300 kilowatt, men bilens högsta laddeffekt är 150.",
-    "explanationJa": "{車|くるま}の{最大充電出力|さいだいじゅうでんしゅつりょく}が１５０キロワットだからです。"
+    "correctIndex": 2,
+    "explanationSv": "Har man en äldre bil med en annan kontakt kan man ibland använda en adapter.",
+    "explanationJa": "{古|ふる}い{車|くるま}でプラグの{形|かたち}が{違|ちが}う{場合|ばあい}は、アダプターを{使|つか}えることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Laddningen går lika snabbt hela tiden.",
-    "correct": false,
-    "explanationSv": "På skärmen ser de laddkurvan: först går det mycket snabbt, men efter 80 procent går det långsammare.",
-    "explanationJa": "８０パーセントを{過|す}ぎると{遅|おそ}くなります。"
+    "focus": "inference",
+    "promptSv": "En laddare ger 300 kilowatt, men bilen klarar bara 100 kilowatt. Vad blir laddeffekten?",
+    "options": [
+     "300 kilowatt",
+     "200 kilowatt",
+     "400 kilowatt",
+     "100 kilowatt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den lägsta av dem bestämmer.",
+    "explanationJa": "{充電器|じゅうでんき}と{車|くるま}のうち、{低|ひく}いほうで{決|き}まります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det kan vara svårare att hitta en laddare i norra Sverige.",
-    "correct": true,
-    "explanationSv": "En politiker säger att laddinfrastrukturen i Sverige måste bli bättre, särskilt i norr, där avståndet mellan laddstolparna kan vara långt.",
-    "explanationJa": "{北部|ほくぶ}では{充電器|じゅうでんき}の{間|あいだ}の{距離|きょり}が{長|なが}いことがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Snabbladdare ger likström direkt till batteriet, medan normalladdning sker med växelström; laddeffekten sjunker oftast när batteriet närmar sig fullt.",
-    "source": "Energimyndigheten, Ladda elbilen",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "statementSv": "Det är okej att låta bilen stå kvar vid snabbladdaren länge efter att den är färdigladdad.",
+    "correct": false,
+    "explanationSv": "När bilen är färdigladdad ska man koppla ur kabeln och flytta bilen, särskilt om det står en kö av bilar som väntar.",
+    "explanationJa": "{充電|じゅうでん}が{終|お}わったらケーブルを{抜|ぬ}いて、{車|くるま}を{移動|いどう}させなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om långa bilresor och om att ladda på vägen.",
+  "scenarioSv": "Ni pratar om att ladda elbilar och andra saker.",
   "discussionPoints": [
-   "Vad gör du medan du väntar, till exempel vid en laddstation eller på en flygplats?",
-   "Tycker du att det är irriterande att stå i kö? När händer det dig?",
-   "Vilka appar använder du när du reser?",
-   "Finns det många laddstolpar där du bor?"
+   "Finns det laddplatser där du bor? Används de?",
+   "Skulle du vilja stå och vänta tjugo minuter medan bilen laddas? Vad skulle du göra?",
+   "Hur ofta laddar du din mobil? Var brukar du göra det?",
+   "Tycker du att alla länder borde ha samma standard för kontakter? Varför?"
   ]
  },
  "standard": 2
