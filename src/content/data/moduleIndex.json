@@ -109917,20 +109917,18 @@
    "bodyFile": "modellutvardering.json"
   },
   {
-   "id": "m.fd-142",
-   "contentVersion": 11,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Språkmodeller (utkast)",
-   "titleJa": "モビリティサービス",
-   "descriptionSv": "Du lär dig tala om hur man reser i vardagen utan egen bil: att hyra och dela fordon via appar, vad det kostar, vilka problem det kan bli i staden och vilka lösningar som finns på landsbygden.",
-   "descriptionJa": "{自分|じぶん}の{車|くるま}を{持|も}たずに{日常|にちじょう}を{移動|いどう}することについて{話|はな}せるようになります。アプリで{乗|の}り{物|もの}を{借|か}りたり{共有|きょうゆう}したりすること、その{料金|りょうきん}、{町|まち}で{起|お}きる{問題|もんだい}、そして{田舎|いなか}にどんな{方法|ほうほう}があるかを{学|まな}びます。",
+   "id": "m.att-resa-och-transportera-smart",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Att resa och transportera smart",
+   "titleJa": "{賢|かしこ}く{移動|いどう}し、{運|はこ}ぶ",
+   "descriptionSv": "Lär dig berätta om nya sätt att resa i staden och på landet, diskutera problem med hyrda elsparkcyklar och förklara hur man kan minska transporterna.",
+   "descriptionJa": "{町|まち}や{田舎|いなか}での{新|あたら}しい{移動|いどう}の{方法|ほうほう}について{話|はな}し、レンタルの{電動|でんどう}キックボードの{問題|もんだい}を{話|はな}し{合|あ}い、{輸送|ゆそう}を{減|へ}らす{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T06",
    "tags": [
-    "resor",
-    "vardag",
-    "stad"
+    "transport"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 3810.6142,
@@ -109977,7 +109975,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fd-142.json"
+   "bodyFile": "att-resa-och-transportera-smart.json"
   },
   {
    "id": "m.bildgenerering",
@@ -117479,19 +117477,19 @@
   {
    "id": "m.felsoka-bilens-funktioner",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Felsöka bilens funktioner",
-   "titleJa": "{車|くるま}の{故障|こしょう}の{原因|げんいん}を{調|しら}べる",
-   "descriptionSv": "Du lär dig beskriva ljud, lampor och lukter som visar att något är fel på bilen, förstå hur verkstaden felsöker och vad som händer vid besiktningen, och du kan hantera ett underkänt besiktningsprotokoll.",
-   "descriptionJa": "{車|くるま}の{不具合|ふぐあい}を{示|しめ}す{音|おと}、ランプ、においを{説明|せつめい}し、{整備工場|せいびこうじょう}がどのように{原因|げんいん}を{調|しら}べるか、{車検|しゃけん}で{何|なに}が{行|おこな}われるかを{学|まな}びます。{不合格|ふごうかく}になった{検査記録|けんさきろく}に{対応|たいおう}できるようになります。",
+   "titleJa": "{車|くるま}の{故障|こしょう}を{探|さが}す",
+   "descriptionSv": "Lär dig beskriva ljud och tecken på fel i en bil, berätta hur man hittar orsaken och förklara hur besiktning och körförbud fungerar i Sverige.",
+   "descriptionJa": "{車|くるま}の{音|おと}や{故障|こしょう}のしるしを{説明|せつめい}し、{原因|げんいん}の{見|み}つけ{方|かた}を{話|はな}し、スウェーデンの{車検|しゃけん}と{運行禁止|うんこうきんし}のしくみを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
-    "teknik",
     "fordon"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.bilens-avgaser-och-miljon"
+   ],
    "related": [],
    "recommendedOrder": 4210.613,
    "words": [
@@ -117542,19 +117540,20 @@
   {
    "id": "m.elmotorer",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Elmotorer",
-   "titleJa": "{電動|でんどう}モーター",
-   "descriptionSv": "Hur elbilens motor fungerar och hur man talar om den: vad som snurrar och vad som sitter still i en elmotor, hur man anger en bils effekt, och vad olika sorters drift betyder när man provkör och jämför elbilar.",
-   "descriptionJa": "{電気自動車|でんきじどうしゃ}のモーターのしくみと、その{話|はな}し{方|かた}：{電動|でんどう}モーターの{中|なか}で{何|なに}が{回|まわ}り{何|なに}が{止|と}まっているか、{車|くるま}の{出力|しゅつりょく}をどう{表|あらわ}すか、そして{電気自動車|でんきじどうしゃ}に{試乗|しじょう}したり{比|くら}べたりするときに、いろいろな{駆動方式|くどうほうしき}が{何|なに}を{意味|いみ}するかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Elbilens motor",
+   "titleJa": "{電気自動車|でんきじどうしゃ}のモーター",
+   "descriptionSv": "Lär dig förklara hur motorn och batteriet i en elbil fungerar och hur kraften går ut till hjulen, och jämföra elbilar med bensinbilar.",
+   "descriptionJa": "{電気自動車|でんきじどうしゃ}のモーターとバッテリーのしくみや、{力|ちから}が{車輪|しゃりん}に{伝|つた}わるしくみを{説明|せつめい}し、ガソリン{車|しゃ}と{比|くら}べられるようになります。",
    "categoryId": "R07-A06-T02",
    "tags": [
-    "elbilar",
     "fordon",
-    "teknik"
+    "energi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.felsoka-bilens-funktioner"
+   ],
    "related": [],
    "recommendedOrder": 4210.6134,
    "words": [
@@ -117605,19 +117604,20 @@
   {
    "id": "m.batteripaket",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Batteripaket",
-   "titleJa": "バッテリーパック",
-   "descriptionSv": "Elbilens stora batteri och hur man talar om det när man köper en begagnad bil: hur batteriet är uppbyggt, hur man förstår siffror om laddning och batteriets skick, och vad garanti, åldrande och andrahandsvärde betyder för köparen.",
-   "descriptionJa": "{電気自動車|でんきじどうしゃ}の{大|おお}きなバッテリーと、{中古車|ちゅうこしゃ}を{買|か}うときのその{話|はな}し{方|かた}：バッテリーがどのようにできているか、{充電|じゅうでん}やバッテリーの{状態|じょうたい}を{示|しめ}す{数字|すうじ}をどう{読|よ}むか、そして{保証|ほしょう}、{劣化|れっか}、{中古価格|ちゅうこかかく}が{買|か}う{人|ひと}にとって{何|なに}を{意味|いみ}するかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Att köpa en begagnad elbil",
+   "titleJa": "{中古|ちゅうこ}の{電気自動車|でんきじどうしゃ}を{買|か}う",
+   "descriptionSv": "Lär dig fråga och förklara vad man ska kontrollera när man köper en begagnad elbil, särskilt batteriets skick, och berätta vad batterierna innehåller.",
+   "descriptionJa": "{中古|ちゅうこ}の{電気自動車|でんきじどうしゃ}を{買|か}うときに、とくにバッテリーの{状態|じょうたい}について{何|なに}を{確|たし}かめるべきかを{質問|しつもん}・{説明|せつめい}し、バッテリーに{何|なに}が{入|はい}っているかを{話|はな}せるようになります。",
    "categoryId": "R07-A06-T02",
    "tags": [
-    "elbilar",
     "fordon",
-    "batterier"
+    "energi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.elmotorer"
+   ],
    "related": [],
    "recommendedOrder": 4210.6138,
    "words": [
@@ -119445,7 +119445,7 @@
    ],
    "level": "B2",
    "prerequisites": [
-    "m.fd-142"
+    "m.att-resa-och-transportera-smart"
    ],
    "related": [],
    "recommendedOrder": 4267,
