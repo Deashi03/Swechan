@@ -1,19 +1,21 @@
 {
  "id": "m.biljetter-och-periodkort",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Biljetter och periodkort",
  "titleJa": "{切符|きっぷ}と{定期券|ていきけん}",
- "descriptionSv": "Lär dig vilka biljetter som finns i kollektivtrafiken, hur du väljer mellan enkelbiljett och periodkort och vad som händer vid en biljettkontroll.",
- "descriptionJa": "{公共交通機関|こうきょうこうつうきかん}にどんな{切符|きっぷ}があるか、{片道切符|かたみちきっぷ}と{定期券|ていきけん}のどちらを{選|えら}ぶか、{検札|けんさつ}のときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig välja rätt biljett i kollektivtrafiken, förstå hur länge den gäller och vad den kostar, och berätta om en resa med buss och färja.",
+ "descriptionJa": "{公共交通|こうきょうこうつう}で{合|あ}う{切符|きっぷ}を{選|えら}び、{有効期間|ゆうこうきかん}や{料金|りょうきん}を{理解|りかい}して、バスやフェリーでの{旅|たび}について{話|はな}せるようになります。",
  "categoryId": "R01-A06-T01",
  "tags": [
+  "vardag",
   "resor",
-  "kollektivtrafik",
-  "pengar"
+  "kollektivtrafik"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.enkla-bilproblem"
+ ],
  "related": [],
  "recommendedOrder": 600.6129,
  "words": [
@@ -59,102 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Rätt biljett",
+  "titleSv": "Kenji och Gunnar åker till ön",
   "paragraphs": [
-   "Aikos mamma ska åka buss i Stockholm. ”Hur köper man biljett?” frågar hon. Man kan köpa en enkelbiljett i reseappen. Den har en giltighetstid på 75 minuter.",
-   "Aiko och Erik har resekort. Erik har ett periodkort, eftersom han reser varje dag. Aiko har reskassa på sitt kort, eftersom hon ofta cyklar.",
-   "I vissa städer finns det zoner, och biljetten kostar mer om man åker långt. Mamma ska bara åka några hållplatser.",
-   "Farmor är pensionär och reser till reducerat pris. Eriks kusin är student och har studentrabatt.",
-   "En dag är det biljettkontroll på tunnelbanan. En kontrollant vill se Leos biljett. Leo har glömt att ladda kortet.",
-   "Han får betala en tilläggsavgift, som är mycket dyrare än en biljett. ”Jag tänkte inte planka!” säger han. Men det hjälper inte."
+   "Kenji bor och jobbar i stan och åker buss varje dag. Han har ett periodkort i reseappen som gäller i 30 dagar. Då kan han resa hur mycket han vill utan att tänka på biljetter.",
+   "I helgen ska han åka med sin vän Annas morfar Gunnar till en ö i skärgården, där Gunnar har ett litet hus. Gunnar är pensionär och har inget periodkort. Han reser inte så ofta, så han har ett resekort med reskassa i stället.",
+   "– Varje gång jag blippar kortet dras pengar för en enkelbiljett, förklarar Gunnar. Och eftersom jag är pensionär betalar jag reducerat pris.",
+   "På lördagsmorgonen åker de buss till hamnen. Hamnen ligger utanför stan, i en annan zon, så Gunnars resa kostar lite mer. Kenji tittar i reseappen. – Mitt periodkort gäller inte där, säger han, och köper en enkelbiljett. – Titta på giltighetstiden, säger Gunnar. Du kan byta buss utan att betala igen.",
+   "Sedan tar de färjan. Överfarten till ön tar en dryg timme. Det blåser lite, men Gunnar sover gott i stolen. Kenji sitter vid fönstret och tittar ut över havet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge gäller en enkelbiljett?",
+    "promptSv": "Vad för slags biljett har Kenji i reseappen?",
     "options": [
-     "75 minuter",
-     "30 dagar",
-     "En timme",
-     "En dag"
+     "En enkelbiljett",
+     "Reskassa",
+     "En biljett till färjan",
+     "Ett periodkort för 30 dagar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Den har en giltighetstid på 75 minuter.",
-    "explanationJa": "75{分|ふん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Han har ett periodkort i reseappen som gäller i 30 dagar.",
+    "explanationJa": "ケンジはアプリに30{日間|にちかん}{有効|ゆうこう}の{定期券|ていきけん}を{持|も}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har Erik periodkort?",
+    "focus": "inference",
+    "promptSv": "Varför har Gunnar reskassa i stället för periodkort?",
     "options": [
-     "Han är student",
-     "Han reser varje dag",
-     "Han är pensionär",
-     "Han cyklar ofta"
+     "Han reser varje dag.",
+     "Han har ingen mobil.",
+     "Han reser inte så ofta.",
+     "Periodkort är för dyra för pensionärer."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Erik har ett periodkort, eftersom han reser varje dag.",
-    "explanationJa": "{毎日|まいにち}{乗|の}るからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Mamma ska åka långt.",
-    "correct": false,
-    "explanationSv": "Mamma ska bara åka några hållplatser.",
-    "explanationJa": "お{母|かあ}さんは{停留所|ていりゅうじょ}をいくつか{乗|の}るだけです。"
+    "correctIndex": 2,
+    "explanationSv": "Han reser inte så ofta, så han har ett resekort med reskassa i stället.",
+    "explanationJa": "グンナルはあまり{乗|の}らないので、{定期券|ていきけん}ではなくチャージ{式|しき}のカードを{使|つか}っています。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”reducerat pris” i texten?",
+    "options": [
+     "Ett pris för en hel månad",
+     "Ett pris som bara gäller i en zon",
+     "Ett högre pris på helgen",
+     "Ett lägre pris för vissa grupper"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Och eftersom jag är pensionär betalar jag reducerat pris.",
+    "explanationJa": "「reducerat pris」は、{年金生活者|ねんきんせいかつしゃ}などのための{安|やす}い{料金|りょうきん}です。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vem reser till reducerat pris?",
-    "options": [
-     "Erik",
-     "Aiko",
-     "Farmor",
-     "Leo"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Farmor är pensionär och reser till reducerat pris.",
-    "explanationJa": "おばあちゃんです。"
+    "statementSv": "Kenjis periodkort gäller ända till hamnen.",
+    "correct": false,
+    "explanationSv": "– Mitt periodkort gäller inte där, säger han, och köper en enkelbiljett.",
+    "explanationJa": "ケンジの{定期券|ていきけん}は{港|みなと}のゾーンでは{使|つか}えません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo ville åka utan att betala.",
+    "statementSv": "Gunnar tycker att överfarten är jobbig.",
     "correct": false,
-    "explanationSv": "”Jag tänkte inte planka!” Han har glömt att ladda kortet.",
-    "explanationJa": "{払|はら}うつもりでしたが、チャージを{忘|わす}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En enkelbiljett i SL-trafiken i Stockholm gäller i 75 minuter.",
-    "source": "SL, ”Enkelbiljett 75 minuter” (sl.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Pensionärer reser till rabatterat pris i SL-trafiken från den dag de fyller 65 år.",
-    "source": "SL, ”Tickets for senior citizens” (sl.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Det blåser lite, men Gunnar sover gott i stolen.",
+    "explanationJa": "{少|すこ}し{風|かぜ}がありますが、グンナルはいすでぐっすり{眠|ねむ}っているので、つらくはありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om biljetter: vilka biljetter ni köper, om ni har periodkort och hur biljettsystemet fungerar i Sverige och Japan.",
+  "scenarioSv": "Ni pratar om biljetter och om att resa med buss, tåg och båt.",
   "discussionPoints": [
-   "Köper du biljetter i en app eller med ett kort?",
-   "Lönar sig ett periodkort för dig?",
+   "Hur betalar du för resor i din stad?",
+   "Lönar det sig för dig att ha periodkort? Varför?",
    "Vilka grupper reser till reducerat pris i Japan?",
-   "Vad händer om man plankar i Japan?"
+   "Har du åkt färja någon gång? Hur var överfarten?"
   ]
  },
  "standard": 2
