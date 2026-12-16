@@ -1,17 +1,21 @@
 {
  "id": "m.att-moblera-ett-rum",
  "contentVersion": 3,
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-12-16",
  "titleSv": "Att möblera ett rum",
- "titleJa": "{部屋|へや}に{家具|かぐ}を{置|お}く",
- "descriptionSv": "Lär dig planera ett rum: var möblerna ska stå och hur man gör rummet personligt med saker på golv, väggar och fönster.",
- "descriptionJa": "{家具|かぐ}をどこに{置|お}くか、{床|ゆか}や{壁|かべ}、{窓|まど}に{物|もの}を{飾|かざ}って{部屋|へや}を{自分|じぶん}らしくする{方法|ほうほう}を{考|かんが}えられるようになります。",
+ "titleJa": "{部屋|へや}の{家具|かぐ}の{配置|はいち}",
+ "descriptionSv": "Lär dig berätta hur du ställer möbler och saker i ett rum, föreslå ändringar och visa en gäst runt i ditt hem.",
+ "descriptionJa": "{部屋|へや}に{家具|かぐ}や{物|もの}をどう{置|お}くかを{話|はな}し、{変更|へんこう}を{提案|ていあん}して、お{客|きゃく}さんに{家|いえ}の{中|なか}を{案内|あんない}できるようになります。",
  "categoryId": "R01-A01-T02",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "inredning"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nya-farger-i-det-gamla-huset"
+ ],
  "related": [],
  "recommendedOrder": 200.6172,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Att möblera vardagsrummet",
+  "titleSv": "Maria möblerar om",
   "paragraphs": [
-   "Nu har Aiko och Erik alla möbler. Men hur ska de möblera vardagsrummet?",
-   "Först placerar de soffan mot väggen och bordet framför. ”Då får vi mycket golvyta”, säger Erik. De lägger en stor matta under bordet.",
-   "Vid fönstret hänger de långa gardiner, och i sovrummet sätter de upp en rullgardin. På fönsterbrädan ställer Aiko krukväxter.",
-   "Över soffan hänger de en tavla, och i hallen en stor spegel. På bokhyllan ställer de några prydnadssaker från Japan. Bokhyllan blir också en rumsavdelare mellan vardagsrummet och matplatsen.",
-   "Erik vill att allt ska vara symmetriskt, med två lika lampor på var sida om soffan. Aiko tycker att det är tråkigt.",
-   "Efter en månad ommöblerar de. ”Det är roligt att dekorera”, säger Aiko. ”Ett hem blir aldrig helt färdigt.”"
+   "Maria har bott i sin tvåa i tre år. Hennes kompis Elin ska bo hos henne i två månader och behöver ett eget hörn. Därför bestämmer Maria sig för att ommöblera vardagsrummet.",
+   "Först flyttar hon soffan närmare väggen, så att det blir mer golvyta mitt i rummet. Sedan ställer hon en hög bokhylla mitt i rummet. Den blir en rumsavdelare, och bakom den får Elin sin säng.",
+   "Elin vill kunna sova när solen går upp tidigt på sommaren. Maria sätter upp en rullgardin vid fönstret på Elins sida. Hon lägger också en mjuk matta på golvet bredvid sängen.",
+   "Till sist tar Maria bort en del prydnadssaker från hyllorna. – Jag har alldeles för många, säger hon och skrattar. I stället ställer hon tre stora krukväxter vid fönstret. Nu känns rummet både grönare och lugnare.",
+   "På kvällen kommer Elin med sina väskor. – Vad fint du har möblerat! säger hon. Maria visar henne lägenheten. – Badrummet ligger här, och vid hallen har vi en liten gästtoalett. Den är gammal, så man måste trycka länge på knappen när man spolar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var placerar de soffan?",
+    "promptSv": "Varför ommöblerar Maria vardagsrummet?",
     "options": [
-     "Mitt i rummet",
-     "Vid fönstret",
-     "Mot väggen",
-     "I hallen"
+     "Hon har köpt en ny soffa.",
+     "Elin ska bo hos henne och behöver ett eget hörn.",
+     "Hon ska sälja lägenheten.",
+     "Rummet är för mörkt."
     ],
-    "correctIndex": 2,
-    "explanationSv": "De placerar soffan mot väggen.",
-    "explanationJa": "ソファを{壁|かべ}ぎわに{置|お}きます。"
+    "correctIndex": 1,
+    "explanationSv": "Hennes kompis Elin ska bo hos henne i två månader och behöver ett eget hörn.",
+    "explanationJa": "{友達|ともだち}のエリンが2か{月|げつ}{住|す}むので、{自分|じぶん}だけのスペースが{必要|ひつよう}だからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ställer Aiko på fönsterbrädan?",
+    "focus": "usage",
+    "promptSv": "Vad använder Maria som rumsavdelare?",
     "options": [
-     "Krukväxter",
-     "Prydnadssaker",
-     "En spegel",
-     "En lampa"
+     "Soffan",
+     "En rullgardin",
+     "En hög bokhylla",
+     "En matta"
     ],
-    "correctIndex": 0,
-    "explanationSv": "På fönsterbrädan ställer Aiko krukväxter.",
-    "explanationJa": "{窓台|まどだい}に{鉢植|はちう}えを{置|お}きます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Bokhyllan blir en rumsavdelare.",
-    "correct": true,
-    "explanationSv": "Bokhyllan blir en rumsavdelare mellan vardagsrummet och matplatsen.",
-    "explanationJa": "{本棚|ほんだな}が{間仕切|まじき}りになります。"
+    "correctIndex": 2,
+    "explanationSv": "Den blir en rumsavdelare, och bakom den får Elin sin säng.",
+    "explanationJa": "{高|たか}い{本棚|ほんだな}を{間仕切|まじき}りにして、{部屋|へや}を2つに{分|わ}けます。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför sätter Maria upp en rullgardin?",
+    "options": [
+     "Så att rummet blir varmare.",
+     "Så att krukväxterna får mer sol.",
+     "Så att grannarna inte ser in i köket.",
+     "Så att solen inte väcker Elin på morgonen."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Elin vill kunna sova när solen går upp tidigt på sommaren.",
+    "explanationJa": "{夏|なつ}は{日|ひ}の{出|で}が{早|はや}いので、エリンが{眠|ねむ}れるようにロールスクリーンをつけます。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad vill Erik att allt ska vara?",
-    "options": [
-     "Symmetriskt",
-     "Mönstrat",
-     "Lila",
-     "Lantligt"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Erik vill att allt ska vara symmetriskt.",
-    "explanationJa": "エリックは{何|なに}でも{左右対称|さゆうたいしょう}にしたいと{思|おも}っています。"
+    "statementSv": "Maria köper fler prydnadssaker till hyllorna.",
+    "correct": false,
+    "explanationSv": "Till sist tar Maria bort en del prydnadssaker från hyllorna.",
+    "explanationJa": "マリアは{棚|たな}から{置|お}き{物|もの}をいくつか{片付|かたづ}けます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att man kan fortsätta att ändra i ett hem.",
+    "statementSv": "Det är lite svårt att spola på gästtoaletten.",
     "correct": true,
-    "explanationSv": "Hon säger att ett hem aldrig blir helt färdigt.",
-    "explanationJa": "{家|いえ}は{完全|かんぜん}には{完成|かんせい}しないと{言|い}っています。"
+    "explanationSv": "Den är gammal, så man måste trycka länge på knappen när man spolar.",
+    "explanationJa": "{古|ふる}いので、{水|みず}を{流|なが}すときはボタンを{長|なが}く{押|お}さなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att möblera och inreda: var möblerna ska stå, gardiner, mattor och växter, och hur ofta man ommöblerar.",
+  "scenarioSv": "Ni pratar om hur man möblerar ett hem.",
   "discussionPoints": [
-   "Hur har du möblerat ditt vardagsrum?",
-   "Ommöblerar du ofta?",
-   "Vilka saker gör ett rum mysigt, tycker du?",
-   "Har du prydnadssaker från ett annat land hemma?"
+   "Hur har du möblerat ditt rum eller din lägenhet?",
+   "Brukar du ommöblera ibland? Varför?",
+   "Har du många prydnadssaker eller krukväxter hemma?",
+   "Hur gör man ett litet rum större, tycker du?"
   ]
  },
  "standard": 2
