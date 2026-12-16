@@ -1,19 +1,20 @@
 {
  "id": "m.ventilation",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Ventilation",
- "titleJa": "{換気|かんき}",
- "descriptionSv": "Hur luften byts i en bostad, varför ventilationen är viktig för hälsan och för huset, och hur man pratar med hyresvärden när luften inte är bra.",
- "descriptionJa": "{住|す}まいの{空気|くうき}がどのように{入|い}れ{替|か}わるか、{換気|かんき}が{健康|けんこう}や{家|いえ}にとってなぜ{大切|たいせつ}か、そして{空気|くうき}がよくないときに{大家|おおや}さんとどう{話|はな}すかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Frisk luft och smart elmätare",
+ "titleJa": "{新鮮|しんせん}な{空気|くうき}とスマートメーター",
+ "descriptionSv": "Lär dig förklara hur ett hus får ny luft och hur elen kommer till bostaden, mäts och betalas.",
+ "descriptionJa": "{家|いえ}に{新|あたら}しい{空気|くうき}が{入|はい}るしくみと、{電気|でんき}が{住|す}まいにどう{届|とど}き、{測|はか}られ、{支払|しはら}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T05",
  "tags": [
-  "energi",
-  "boende",
-  "hälsa"
+  "teknik",
+  "bostad"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.fjarrvarme"
+ ],
  "related": [],
  "recommendedOrder": 3910.6198,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kvav luft i lägenheten",
+  "titleSv": "Luften och elen i en bostad",
   "paragraphs": [
-   "Ali och Maja hyr en lägenhet i ett hus från 1950-talet i Malmö. På vintern är luften kvav i sovrummet, och det luktar ofta matos i hela lägenheten. I badrummet har det börjat växa mögel i taket.",
-   "Ali ringer hyresvärden, och en tekniker, Sofia, kommer på besök. – Ventilationen här är gammal. Huset har självdrag, förklarar hon. Den varma luften stiger upp genom luftkanaler och går ut över taket. Ny luft ska komma in genom ventilerna ovanför fönstren. Men ni har stängt alla ventiler!",
-   "– Det drog så kallt, säger Maja. – Jag förstår, men utan ny luft blir luftfuktigheten för hög, och då trivs mögel, säger Sofia. Hon tittar också på spisfläkten. Filtret är fullt av fett, så fläkten kan inte suga ut matoset. – Diska filtret varje månad, säger hon.",
-   "Sofia berättar att huset ska renoveras nästa år. Då får det fläktar och värmeåtervinning, så att den varma luften som går ut värmer den kalla luften som kommer in. Hon mäter också radon i källaren, eftersom radon kan göra luftkvaliteten farlig utan att man märker det.",
-   "På kvällen öppnar Maja fönstren i båda ändarna av lägenheten och vädrar med korsdrag i fem minuter. – Kort och effektivt, säger Ali. Men från och med nu får ventilerna stå öppna."
+   "Ett hus behöver ny luft hela tiden. Människor andas, lagar mat och duschar, och då blir luften fuktig och smutsig. Om den gamla luften inte kommer ut, kan det bli mögel och dålig luft. Därför har alla hus någon form av ventilation.",
+   "Många äldre hus har självdrag. Då finns det ingen fläkt. Varm luft är lättare än kall, så den stiger och går ut genom kanaler i taket, medan ny luft kommer in genom en ventil i väggen eller vid fönstret. Självdrag fungerar bra på vintern men sämre på sommaren, när det är lika varmt ute som inne. Den som vill byta luft snabbt kan öppna fönster på två sidor och skapa korsdrag i några minuter.",
+   "I nya hus finns oftast fläktar som suger ut luften från kök och badrum. Luften går i luftkanaler genom huset. Om huset har värmeåtervinning går den varma luften som ska ut förbi den kalla luften som kommer in, och värmer den. Då behöver man inte värma upp den nya luften lika mycket.",
+   "Elen kommer till bostaden genom ledningar som ägs av ett elnätsföretag. Det finns bara ett sådant företag i varje område, så man kan inte välja. Själva elen köper man däremot av ett elbolag som man kan byta. Till elnätsföretaget betalar man en nätavgift, och den står ofta på en egen räkning.",
+   "Hur mycket el en bostad använder mäts av en elmätare. I dag är nästan alla elmätare i Sverige smarta. De skickar mätvärden till elnätsföretaget varje timme eller oftare, och man kan se sin förbrukning i en app. På så sätt kan man till exempel se hur mycket el fläktarna drar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är problemet i badrummet?",
+    "promptSv": "När fungerar självdrag sämst?",
     "options": [
-     "Det växer mögel i taket",
-     "Fläkten bullrar",
-     "Det är för kallt",
-     "Vattnet är smutsigt"
+     "På sommaren",
+     "På vintern",
+     "På natten",
+     "När det blåser"
     ],
     "correctIndex": 0,
-    "explanationSv": "I badrummet har det börjat växa mögel i taket.",
-    "explanationJa": "{浴室|よくしつ}の{天井|てんじょう}にカビが{生|は}えてきました。"
+    "explanationSv": "Självdrag fungerar bra på vintern men sämre på sommaren, när det är lika varmt ute som inne.",
+    "explanationJa": "{自然換気|しぜんかんき}は{冬|ふゆ}にはよく{働|はたら}きますが、{外|そと}と{中|なか}が{同|おな}じくらい{暖|あたた}かい{夏|なつ}にはあまり{働|はたら}きません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kommer det inte in någon ny luft?",
-    "options": [
-     "Fönstren är trasiga",
-     "Fläkten är för stark",
-     "Ventilerna är stängda",
-     "Huset har ingen vind"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "– Men ni har stängt alla ventiler!",
-    "explanationJa": "{換気口|かんきこう}が{全部|ぜんぶ}{閉|し}まっているからです。"
+    "focus": "detail",
+    "statementSv": "Man kan själv välja vilket elnätsföretag man vill ha.",
+    "correct": false,
+    "explanationSv": "Det finns bara ett sådant företag i varje område, så man kan inte välja.",
+    "explanationJa": "そのような{会社|かいしゃ}は{各地域|かくちいき}に{一社|いっしゃ}しかないので、{選|えら}ぶことはできません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan spisfläkten inte suga ut matoset?",
+    "focus": "usage",
+    "promptSv": "Vad gör fläktarna i köket och badrummet i ett nytt hus?",
     "options": [
-     "Fläkten är avstängd",
-     "Filtret är fullt av fett",
-     "Ventilerna är för små",
-     "Spisen är ny"
+     "De suger ut luften",
+     "De mäter elen",
+     "De skapar korsdrag",
+     "De skickar räkningen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Filtret är fullt av fett, så fläkten kan inte suga ut matoset.",
-    "explanationJa": "フィルターが{油|あぶら}でいっぱいだからです。"
+    "correctIndex": 0,
+    "explanationSv": "I nya hus finns oftast fläktar som suger ut luften från kök och badrum.",
+    "explanationJa": "{新|あたら}しい{家|いえ}には、たいてい{台所|だいどころ}や{浴室|よくしつ}から{空気|くうき}を{吸|す}い{出|だ}すファンがついています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Efter renoveringen ska huset få värmeåtervinning.",
-    "correct": true,
-    "explanationSv": "Då får det fläktar och värmeåtervinning …",
-    "explanationJa": "{改修|かいしゅう}のあと、{熱回収|ねつかいしゅう}がつきます。"
+    "focus": "inference",
+    "promptSv": "Vad sparar man på med värmeåtervinning?",
+    "options": [
+     "Nätavgiften",
+     "Antalet ventiler",
+     "Luftkanaler",
+     "Energi för att värma den nya luften"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då behöver man inte värma upp den nya luften lika mycket.",
+    "explanationJa": "そのため、{新|あたら}しい{空気|くうき}をそれほど{温|あたた}める{必要|ひつよう}がありません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Maja har fönstren öppna hela kvällen.",
-    "correct": false,
-    "explanationSv": "På kvällen öppnar Maja fönstren i båda ändarna av lägenheten och vädrar med korsdrag i fem minuter.",
-    "explanationJa": "{窓|まど}を{開|あ}けるのは5{分間|ふんかん}だけです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Radon är en radioaktiv gas utan lukt och färg som kan komma från marken. Referensnivån för radon i bostäder är 200 becquerel per kubikmeter luft.",
-    "source": "Strålsäkerhetsmyndigheten, Radon i bostäder",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I ett hus med självdrag ventileras bostaden utan fläktar: varm luft stiger och går ut genom kanaler, och ny luft kommer in genom ventiler.",
-    "source": "Boverket, Ventilation",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "statementSv": "Med en smart elmätare kan man följa sin förbrukning av el nästan direkt.",
+    "correct": true,
+    "explanationSv": "De skickar mätvärden till elnätsföretaget varje timme eller oftare, och man kan se sin förbrukning i en app.",
+    "explanationJa": "スマートメーターは1{時間|じかん}ごとか、それより{頻繁|ひんぱん}に{測定値|そくていち}を{送配電事業者|そうはいでんじぎょうしゃ}に{送|おく}り、{使用量|しようりょう}をアプリで{見|み}ることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om luften inomhus och om hur man vädrar och ventilerar en bostad.",
+  "scenarioSv": "Ni pratar om luften inomhus och om hur elen kommer till bostaden.",
   "discussionPoints": [
-   "Hur ofta vädrar du hemma? Hur gör du?",
-   "Har du haft problem med fukt, mögel eller matos?",
-   "Hur ventilerar man bostäder i Japan?",
-   "Vad tycker du är viktigast för att luften inomhus ska vara bra?"
+   "Hur vädrar du hemma? Använder du korsdrag?",
+   "Har du märkt dålig luft i en bostad? Vad berodde det på?",
+   "Följer du din elförbrukning i en app? Varför eller varför inte?",
+   "Vad är skillnaden mellan elbolag och elnätsföretag där du kommer ifrån?"
   ]
  },
  "standard": 2
