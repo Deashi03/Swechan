@@ -1,11 +1,11 @@
 {
  "id": "m.grundsmaker-och-dofter",
  "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Grundsmaker och dofter",
  "titleJa": "{基本|きほん}の{味|あじ}と{香|かお}り",
- "descriptionSv": "Hur man beskriver vad tungan och näsan känner när man äter, med ord för de fem grundsmakerna och för goda och dåliga lukter.",
- "descriptionJa": "{食|た}べるときに{舌|した}と{鼻|はな}が{感|かん}じることを、5つの{基本味|きほんみ}と、よいにおい・いやなにおいを{表|あらわ}す{言葉|ことば}で{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig beskriva vad tungan och näsan känner när man äter, med ord för de fem grundsmakerna, starka kryddor och goda och dåliga lukter.",
+ "descriptionJa": "{食|た}べるときに{舌|した}と{鼻|はな}が{感|かん}じることを、5つの{基本味|きほんみ}、{辛|から}い{薬味|やくみ}、よいにおい・いやなにおいを{表|あらわ}す{言葉|ことば}で{説明|せつめい}できるようになります。",
  "categoryId": "R01-A02-T04",
  "tags": [
   "mat"
@@ -60,11 +60,11 @@
   "titleSv": "Fem smaker",
   "paragraphs": [
    "Aiko och Erik går på en kurs om smak. Läraren säger att tungan känner fem grundsmaker: sött, surt, salt, beskt och umami.",
-   "”Umami är ett japanskt ord”, säger läraren. Aiko blir glad. ”Umami finns i buljong, soja och ost”, säger hon.",
-   "De får smaka på olika saker. Honung har mycket sötma. Citron har mycket syra. Ost har sälta. Mörk choklad och kaffe är beska. ”Kaffet är bittert”, säger Erik och tar socker.",
-   "Sedan blundar de och luktar. ”Mycket av det vi tror är smak är egentligen lukt”, säger läraren. Kaffe har en stark arom. Kanel har en söt doft, och färskt bröd doftar gott.",
-   "Till sist får de lukta på en gammal ost. ”Den stinker!” säger Erik. Men när han smakar på den är den god.",
-   "”Smaklökarna sitter på tungan”, säger läraren. ”Men vi känner smaken med hela munnen och näsan.”"
+   "– Umami är ett japanskt ord, säger läraren. Aiko blir glad. – Umami finns i buljong, soja och ost, säger hon.",
+   "De får smaka på olika saker. Honung har mycket sötma. Citron har mycket syra. Ost har sälta. Mörk choklad och kaffe är beska. – Kaffet är bittert, säger Erik och tar socker.",
+   "Efter det blundar de och luktar. – Mycket av det vi tror är smak är egentligen lukt, säger läraren. Kanel har en söt lukt, och färskt bröd luktar gott.",
+   "Sedan får de smaka på wasabi och pepparrot. Båda är starka och känns i näsan. – Pepparrot liknar wasabi, säger Aiko, men den är vit och inte grön.",
+   "Till sist får de lukta på en gammal ost. – Usch, vilken lukt! säger Erik. Men när han smakar på den är den god."
   ],
   "questions": [
    {
@@ -79,23 +79,17 @@
      "Fem"
     ],
     "correctIndex": 3,
-    "explanationSv": "Läraren säger att tungan känner fem grundsmaker.",
-    "explanationJa": "{舌|した}は5つの{基本味|きほんみ}を{感|かん}じます。"
+    "explanationSv": "Läraren säger att tungan känner fem grundsmaker: sött, surt, salt, beskt och umami.",
+    "explanationJa": "{先生|せんせい}によると、{舌|した}は5つの{基本味|きほんみ}を{感|かん}じます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir Aiko glad?",
-    "options": [
-     "Umami är ett japanskt ord.",
-     "Hon tycker om ost.",
-     "Läraren är japansk.",
-     "Kursen är gratis."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Läraren säger att umami är ett japanskt ord.",
-    "explanationJa": "umami は{日本語|にほんご}だからです。"
+    "focus": "inference",
+    "statementSv": "Aiko blir glad för att ett ord från hennes eget språk används i kursen.",
+    "correct": true,
+    "explanationSv": "– Umami är ett japanskt ord, säger läraren.",
+    "explanationJa": "umami は{日本語|にほんご}から{来|き}た{言葉|ことば}なので、アイコはうれしくなります。"
    },
    {
     "kind": "truefalse",
@@ -103,32 +97,38 @@
     "focus": "detail",
     "statementSv": "Citron har mycket sötma.",
     "correct": false,
-    "explanationSv": "Honung har mycket sötma. Citron har mycket syra.",
+    "explanationSv": "Citron har mycket syra.",
     "explanationJa": "{甘|あま}いのははちみつで、レモンは{酸味|さんみ}が{強|つよ}いです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Erik säger att osten ”stinker”. Vad menar han?",
+    "promptSv": "Varför säger Erik att kaffet är bittert?",
     "options": [
-     "Den doftar gott.",
-     "Den smakar sött.",
-     "Den luktar mycket illa.",
-     "Den är gammal och torr."
+     "Det smakar beskt på ett sätt som han inte tycker om.",
+     "Det är för sött.",
+     "Det är för salt.",
+     "Det har för mycket umami."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Att stinka betyder att lukta mycket illa.",
-    "explanationJa": "stinka はひどくにおうという{意味|いみ}です。"
+    "correctIndex": 0,
+    "explanationSv": "– Kaffet är bittert, säger Erik och tar socker.",
+    "explanationJa": "「bitter」は、いやな{感|かん}じに{苦|にが}いという{意味|いみ}です。だからエリックは{砂糖|さとう}を{入|い}れます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Något kan lukta illa men ändå smaka gott.",
-    "correct": true,
-    "explanationSv": "Osten stinker, men när Erik smakar är den god.",
-    "explanationJa": "チーズはひどいにおいでしたが、{食|た}べるとおいしかったです。"
+    "focus": "detail",
+    "promptSv": "Hur är pepparrot olik wasabi, enligt Aiko?",
+    "options": [
+     "Den är söt.",
+     "Den är vit och inte grön.",
+     "Den känns inte i näsan.",
+     "Den har ingen smak."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "– Pepparrot liknar wasabi, säger Aiko, men den är vit och inte grön.",
+    "explanationJa": "アイコによると、ホースラディッシュはわさびに{似|に}ていますが、{緑|みどり}ではなく{白|しろ}です。"
    }
   ],
   "factSources": [
@@ -141,12 +141,12 @@
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om smak och lukt: de fem grundsmakerna, umami i japansk mat, och vilka smaker och dofter du tycker om eller inte tål.",
+  "scenarioSv": "Ni pratar om smak och lukt: de fem grundsmakerna, umami i japansk mat, och vilka smaker och lukter du tycker om eller inte tål.",
   "discussionPoints": [
    "Vilken grundsmak tycker du mest om?",
    "Vilka japanska livsmedel har mycket umami?",
    "Finns det någon mat som luktar illa men smakar gott?",
-   "Vilken doft påminner dig om barndomen?"
+   "Har du ätit pepparrot? Vad tyckte du?"
   ]
  },
  "standard": 2
