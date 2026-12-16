@@ -1,15 +1,15 @@
 {
  "id": "m.solen",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Solen",
  "titleJa": "{太陽|たいよう}",
- "descriptionSv": "Lär dig berätta vad solen är och hur den påverkar livet på jorden, till exempel genom norrsken och solstormar, och hur vi kan använda solens ljus och värme som energi.",
- "descriptionJa": "{太陽|たいよう}とは{何|なに}か、そしてオーロラや{太陽嵐|たいようあらし}など、{太陽|たいよう}が{地球|ちきゅう}の{生活|せいかつ}にどう{影響|えいきょう}するかを{話|はな}せるようになります。{太陽|たいよう}の{光|ひかり}と{熱|ねつ}をエネルギーとして{使|つか}う{方法|ほうほう}についても{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara varifrån solen får sin energi, vad som händer på solens yta och hur de inre planeterna skiljer sig från varandra.",
+ "descriptionJa": "{太陽|たいよう}がどこからエネルギーを{得|え}ているか、{太陽|たいよう}の{表面|ひょうめん}で{何|なに}が{起|お}きているか、そして{内側|うちがわ}の{惑星|わくせい}がどう{違|ちが}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T01",
  "tags": [
   "astronomi",
-  "solsystemet"
+  "solen"
  ],
  "level": "B2",
  "prerequisites": [],
@@ -58,113 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vår egen stjärna",
+  "titleSv": "Solen och de inre planeterna",
   "paragraphs": [
-   "Kenji bor i Kiruna med sin dotter Emma, som är tio år. En kväll i mars ser de grönt norrsken över huset. – Varför finns det norrsken? frågar Emma. – Det har med solen att göra, säger Kenji. Kom, så läser vi om det.",
-   "Solen är en stjärna, precis som de andra stjärnorna på himlen. Den ser bara större och ljusare ut, eftersom den ligger mycket närmare oss. Jorden och de andra planeterna kretsar kring solen. Tillsammans med månar och andra himlakroppar är de vårt solsystem.",
-   "Inne i solen pågår kärnfusion. Där blir väte till helium, och det ger väldigt mycket energi. Solljuset behöver ungefär åtta minuter för att komma fram till jorden.",
-   "På solens yta finns ibland mörka solfläckar. När det finns många fläckar kommer det oftare solstormar. Då skickar solen ut extra mycket partiklar, och solvinden blir starkare. När partiklarna når jorden ser vi mer norrsken. En kraftig solstorm kan också störa GPS:en i mobilen och i värsta fall elnätet.",
-   "Emma vill titta på solen nästa dag, men Kenji säger nej. – Den bländar och kan skada ögonen. Och glöm inte att UV-strålningen kan bränna huden på sommaren. Emma tänker en stund. – Så solen ger oss ljus, värme, norrsken och el från solcellerna på taket. Solenergi är ju bra!"
+   "Solen är en stjärna, en stor boll av het gas som lyser av sig själv. Den är den himlakropp som betyder mest för oss. Solen är så stor att mer än en miljon jordklot skulle få plats i den. Ljuset från solen tar ungefär åtta minuter till jorden.",
+   "Inne i solen är det omkring 15 miljoner grader varmt. Där sker kärnfusion: lätta kärnor av väte slås ihop till helium, och då frigörs mycket energi. Den energin kommer till oss som ljus och värme.",
+   "Solens yta är inte lika överallt. Där det är lite kallare syns mörka solfläckar. Antalet solfläckar går upp och ner under ungefär elva år. När det finns många, blir det oftare en solstorm. Då kastar solen ut mängder av partiklar i rymden. När de når jorden kan man se norrsken långt söderut, men de kan också störa radio och GPS.",
+   "Närmast solen ligger de fyra inre planeterna: Merkurius, Venus, jorden och Mars. Alla är stenplaneter med en fast yta. Merkurius har nästan ingen atmosfär och är full av kratrar, ungefär som månen. Eftersom det inte finns något väder där, kan kratrarna finnas kvar i miljarder år.",
+   "Venus ligger längre från solen än Merkurius, men den är ändå den varmaste planeten. Den har en tjock atmosfär av koldioxid, och växthuseffekten gör att det är över 400 grader vid ytan. På jorden är växthuseffekten svagare. Den gör att det är lagom varmt för liv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ser Kenji och Emma en kväll i mars?",
+    "promptSv": "Vad händer inne i solen?",
     "options": [
-     "En solstorm",
-     "Mörka solfläckar",
-     "Grönt norrsken",
-     "Åtta planeter"
+     "Tunga kärnor delas",
+     "Vatten kokar",
+     "Sten blir till gas",
+     "Lätta kärnor slås ihop och ger energi"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En kväll i mars ser de grönt norrsken över huset.",
-    "explanationJa": "{家|いえ}の{上|うえ}に{緑色|みどりいろ}のオーロラが{見|み}えました。"
+    "correctIndex": 3,
+    "explanationSv": "Där sker kärnfusion: lätta kärnor av väte slås ihop till helium, och då frigörs mycket energi.",
+    "explanationJa": "{太陽|たいよう}の{中|なか}では{核融合|かくゆうごう}が{起|お}き、{水素|すいそ}の{原子核|げんしかく}がくっついてヘリウムになり、{大|おお}きなエネルギーが{出|で}ます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ser solen större ut än de andra stjärnorna?",
-    "options": [
-     "Den ligger mycket närmare oss",
-     "Den är den största stjärnan av alla",
-     "Den är egentligen en planet",
-     "Den lyser bara på dagen"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den ser bara större och ljusare ut, eftersom den ligger mycket närmare oss.",
-    "explanationJa": "{太陽|たいよう}は{私|わたし}たちにずっと{近|ちか}いからです。"
+    "focus": "detail",
+    "statementSv": "Solfläckar är varmare än resten av solens yta.",
+    "correct": false,
+    "explanationSv": "Där det är lite kallare syns mörka solfläckar.",
+    "explanationJa": "{黒点|こくてん}は、まわりより{少|すこ}し{温度|おんど}が{低|ひく}いところです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad pågår inne i solen?",
+    "focus": "inference",
+    "promptSv": "Varför är Venus varmare än Merkurius?",
     "options": [
-     "Kärnfusion",
-     "En solstorm",
-     "Norrsken",
-     "Solfläckar"
+     "Den ligger närmare solen",
+     "Den har fler kratrar",
+     "Den har en tjock atmosfär som håller kvar värmen",
+     "Den är större än solen"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Inne i solen pågår kärnfusion.",
-    "explanationJa": "{太陽|たいよう}の{中|なか}では{核融合|かくゆうごう}が{起|お}きています。"
+    "correctIndex": 2,
+    "explanationSv": "Den har en tjock atmosfär av koldioxid, och växthuseffekten gör att det är över 400 grader vid ytan.",
+    "explanationJa": "{金星|きんせい}には{二酸化炭素|にさんかたんそ}の{厚|あつ}い{大気|たいき}があり、{温室効果|おんしつこうか}で{表面|ひょうめん}は400{度|ど}を{超|こ}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Solljuset behöver ungefär åtta minuter för att komma fram till jorden.",
-    "correct": true,
-    "explanationSv": "Solljuset behöver ungefär åtta minuter för att komma fram till jorden.",
-    "explanationJa": "{日光|にっこう}は{約|やく}8{分|ふん}で{地球|ちきゅう}に{届|とど}きます。"
+    "focus": "usage",
+    "promptSv": "Vilket ord kan man använda om både solen, månen och jorden?",
+    "options": [
+     "Stenplanet",
+     "Inre planet",
+     "Stjärna",
+     "Himlakropp"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den är den himlakropp som betyder mest för oss.",
+    "explanationJa": "「himlakropp（{天体|てんたい}）」は、{太陽|たいよう}、{月|つき}、{地球|ちきゅう}など{宇宙|うちゅう}にある{大|おお}きなものすべてに{使|つか}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji tycker att Emma kan titta rakt på solen om hon bara gör det en kort stund.",
-    "correct": false,
-    "explanationSv": "– Den bländar och kan skada ögonen.",
-    "explanationJa": "ケンジは、{太陽|たいよう}は{目|め}を{傷|いた}めると{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Solen är en stjärna som består mest av väte och helium. I kärnan pågår kärnfusion där väte blir helium.",
-    "source": "Nationalencyklopedin, uppslaget ”solen”; NASA, ”Sun: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ljuset från solen når jorden på ungefär åtta minuter.",
-    "source": "NASA, ”Sun: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Solfläckar är kallare områden på solens yta, och antalet varierar i en cykel på ungefär elva år.",
-    "source": "NASA, ”Solar Cycle”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kraftiga solstormar kan ge norrsken längre söderut än vanligt och störa satelliter, GPS och elnät.",
-    "source": "Institutet för rymdfysik (IRF), ”Rymdväder”; NOAA Space Weather Prediction Center",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Under en solstorm kan GPS:en i mobilen visa fel.",
+    "correct": true,
+    "explanationSv": "När de når jorden kan man se norrsken långt söderut, men de kan också störa radio och GPS.",
+    "explanationJa": "{太陽嵐|たいようあらし}の{粒子|りゅうし}はGPSを{乱|みだ}すことがあるので、{携帯電話|けいたいでんわ}の{位置|いち}がずれることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om solen, norrsken och vad solen betyder i vardagen.",
+  "scenarioSv": "Ni pratar om solen och planeterna närmast den.",
   "discussionPoints": [
    "Har du sett norrsken? Var och när?",
-   "Hur skyddar du dig mot solen på sommaren?",
-   "Har du solceller hemma, eller skulle du vilja ha det?",
-   "Vad tycker du är mest spännande med solen?"
+   "Vilken av de inre planeterna skulle du helst besöka, och varför?",
+   "Vad tycker du om forskningen på kärnfusion som energikälla?",
+   "Hur märker du växthuseffekten där du bor?"
   ]
  },
  "standard": 2
