@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.motion-och-aterhamtning",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "Motion och återhämtning",
- "titleJa": "{運動|うんどう}と{回復|かいふく}",
- "descriptionSv": "Lär dig prata om motion och träning i vardagen: hur mycket man bör röra sig, olika sätt att träna och varför kroppen behöver vila.",
- "descriptionJa": "{日常|にちじょう}の{運動|うんどう}やトレーニングについて{話|はな}せるようになります。どれくらい{体|からだ}を{動|うご}かすべきか、いろいろなトレーニングの{方法|ほうほう}、そして{体|からだ}に{休|やす}みが{必要|ひつよう}な{理由|りゆう}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Motion i vardagen och på gymmet",
+ "titleJa": "{日常|にちじょう}とジムでの{運動|うんどう}",
+ "descriptionSv": "Lär dig prata om hur mycket du rör på dig, vilka sätt att träna du tycker om och vad träningen ger kroppen.",
+ "descriptionJa": "どのくらい{体|からだ}を{動|うご}かしているか、どんなトレーニングが{好|す}きか、トレーニングが{体|からだ}にどんな{効果|こうか}があるかを{話|はな}せるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
+  "vardag",
   "hälsa",
-  "förebyggande",
-  "motion"
+  "träning"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.snuva-och-vila-hemma"
+ ],
  "related": [],
  "recommendedOrder": 800.5035,
  "words": [
@@ -60,95 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Mer motion i vardagen",
+  "titleSv": "Per börjar träna",
   "paragraphs": [
-   "Aiko sitter vid datorn hela dagen på jobbet. Läkaren på vårdcentralen säger att hon behöver mer motion. – Vuxna bör ha minst 150 minuter fysisk aktivitet i veckan, säger läkaren.",
-   "Det behöver inte vara svårt. Vardagsmotion är också bra: att gå till jobbet, ta trappan eller cykla till affären. Motionen ska helst vara pulshöjande, så att man blir lite andfådd.",
-   "Aiko börjar med gruppträning på ett gym. Varje träningspass är en timme. Hon testar olika träningsformer: styrketräning för att öka sin muskelstyrka och konditionsträning för hjärtat.",
-   "Efter några veckor är Aiko en riktig motionär. Men hon tränar varje dag och blir trött och får ont i kroppen. – Det kan vara överträning, säger ledaren på gymmet. Kroppen behöver tid att återhämta sig. Ta en vilodag mellan passen.",
-   "Nu har Aiko två vilodagar i veckan. Efter ett jobbigt pass sätter hon sig ner en stund och pustar ut. Hon sover bättre och är gladare."
+   "Per är sextio år och arbetar på ett kontor. Han sitter stilla nästan hela dagen. Hos läkaren får han höra att han behöver mer fysisk aktivitet.",
+   "– Du behöver inte springa maraton, säger läkaren. Vardagsmotion räknas också. Ta trappan i stället för hissen och gå till jobbet om du kan. Men försök också få lite pulshöjande motion, som en snabb promenad.",
+   "Per vet inte vilken träningsform han ska välja. Hans dotter Lena tar med honom på gruppträning på gymmet. Där tränar många motionärer i hans ålder, och ledaren visar hur man gör.",
+   "Lena tycker också att han ska börja med styrketräning. – Muskelstyrkan blir sämre när man blir äldre, säger hon. Men den kan bli bättre igen om man tränar.",
+   "Efter tre månader har Per två träningspass i veckan på gymmet, och han går till jobbet varje dag. Han sover bättre och har mer energi. – Motion är det bästa jag har gjort på länge, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad säger läkaren att Aiko behöver?",
+    "promptSv": "Vad säger läkaren att Per behöver?",
     "options": [
-     "Mer sömn",
-     "Mindre mat",
-     "Mer motion",
-     "En ny medicin"
+     "Mer mat",
+     "Mer fysisk aktivitet",
+     "En ny medicin",
+     "Mer vila"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Läkaren på vårdcentralen säger att hon behöver mer motion.",
-    "explanationJa": "もっと{運動|うんどう}が{必要|ひつよう}だと{言|い}います。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Att gå till jobbet är inte bra motion.",
-    "correct": false,
-    "explanationSv": "Vardagsmotion är också bra: att gå till jobbet …",
-    "explanationJa": "{歩|ある}いて{通勤|つうきん}するのもよい{運動|うんどう}です。"
+    "correctIndex": 1,
+    "explanationSv": "Hos läkaren får han höra att han behöver mer fysisk aktivitet.",
+    "explanationJa": "{医者|いしゃ}は、ペールにはもっと{体|からだ}を{動|うご}かすことが{必要|ひつよう}だと{言|い}います。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vilket exempel på vardagsmotion ger läkaren?",
+    "options": [
+     "Att springa maraton",
+     "Att lyfta tunga vikter",
+     "Att ta trappan i stället för hissen",
+     "Att simma varje morgon"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ta trappan i stället för hissen och gå till jobbet om du kan.",
+    "explanationJa": "{医者|いしゃ}は、エレベーターの{代|か}わりに{階段|かいだん}を{使|つか}うように{言|い}っています。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör Aiko för att öka sin muskelstyrka?",
-    "options": [
-     "Konditionsträning",
-     "Promenader",
-     "Stretching",
-     "Styrketräning"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… styrketräning för att öka sin muskelstyrka …",
-    "explanationJa": "{筋力|きんりょく}トレーニングです。"
+    "statementSv": "På gruppträningen är Per den enda i sin ålder.",
+    "correct": false,
+    "explanationSv": "Där tränar många motionärer i hans ålder, och ledaren visar hur man gör.",
+    "explanationJa": "そこではペールと{同|おな}じ{年代|ねんだい}の{人|ひと}がたくさん{運動|うんどう}しています。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "inference",
-    "promptSv": "Varför får Aiko ont i kroppen?",
+    "promptSv": "Varför vill Lena att pappa ska göra styrketräning?",
     "options": [
-     "Hon är förkyld",
-     "Hon sitter för mycket",
-     "Hon tränar för mycket",
-     "Hon äter för lite"
+     "Så att han kan vinna ett lopp.",
+     "Så att han blir längre.",
+     "Så att hans muskler blir starkare igen.",
+     "Så att han slipper gå till jobbet."
     ],
     "correctIndex": 2,
-    "explanationSv": "Men hon tränar varje dag och blir trött och får ont i kroppen.",
-    "explanationJa": "{毎日|まいにち}トレーニングしすぎているからです。"
+    "explanationSv": "Men den kan bli bättre igen om man tränar.",
+    "explanationJa": "{筋力|きんりょく}はトレーニングをすればまた{強|つよ}くなるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Aiko har nu två vilodagar i veckan.",
+    "statementSv": "Efter tre månader tränar Per två gånger i veckan på gymmet.",
     "correct": true,
-    "explanationSv": "Nu har Aiko två vilodagar i veckan.",
-    "explanationJa": "{週|しゅう}に2{日|にち}{休養日|きゅうようび}があります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vuxna rekommenderas minst 150 minuter fysisk aktivitet på måttlig intensitet i veckan, gärna mer, och muskelstärkande träning minst två dagar i veckan.",
-    "source": "Folkhälsomyndigheten: Riktlinjer för fysisk aktivitet och stillasittande",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Efter tre månader har Per två träningspass i veckan på gymmet, och han går till jobbet varje dag.",
+    "explanationJa": "3か{月後|げつご}、ペールは{週|しゅう}に2{回|かい}ジムでトレーニングをしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om motion och vila.",
+  "scenarioSv": "Ni pratar om motion och om hur ni rör på er i vardagen.",
   "discussionPoints": [
-   "Hur mycket motion får du varje vecka?",
+   "Hur mycket rör du på dig en vanlig dag?",
    "Vilken träningsform tycker du bäst om?",
-   "Får du mycket vardagsmotion?",
-   "Hur gör du för att återhämta dig efter en jobbig dag?"
+   "Tränar du hellre ensam eller i grupp? Varför?",
+   "Hur får man in mer vardagsmotion när man arbetar på kontor?"
   ]
- }
+ },
+ "standard": 2
 }
