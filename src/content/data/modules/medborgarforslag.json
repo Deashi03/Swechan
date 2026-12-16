@@ -1,18 +1,20 @@
 {
  "id": "m.medborgarforslag",
  "contentVersion": 9,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-16",
  "titleSv": "Medborgarförslag",
- "titleJa": "{住民|じゅうみん}{提案|ていあん}",
- "descriptionSv": "Du lär dig hur du som invånare kan påverka kommunen mellan valen, genom att lämna ett förslag, motivera det och samla stöd, och vad som händer när politikerna svarar.",
- "descriptionJa": "{住民|じゅうみん}として、{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に{提案|ていあん}を{出|だ}し、その{理由|りゆう}を{説明|せつめい}し、{支持|しじ}を{集|あつ}めることで{市町村|しちょうそん}にどう{働|はたら}きかけられるか、そして{政治家|せいじか}が{回答|かいとう}するとどうなるかを{学|まな}びます。",
+ "titleJa": "{住民提案|じゅうみんていあん}",
+ "descriptionSv": "Lär dig berätta hur ett medborgarförslag går till, från motivering och underskrifter till besked från kommunen.",
+ "descriptionJa": "{住民提案|じゅうみんていあん}が、{理由|りゆう}の{説明|せつめい}や{署名|しょめい}から{自治体|じちたい}の{返事|へんじ}まで、どのように{進|すす}むかを{話|はな}せるようになります。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
   "kommun"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.lokala-beslut"
+ ],
  "related": [],
  "recommendedOrder": 1300.5241,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Lenas förslag",
+  "titleSv": "Ett förslag om ett farthinder",
   "paragraphs": [
-   "Lena bor nära en skola där bilarna ofta kör för fort. En dag ser hon att ett barn nästan blir påkört. Hon bestämmer sig för att göra något och lämnar ett medborgarförslag till kommunen.",
-   "I Lenas kommun får alla som är folkbokförda i kommunen lämna medborgarförslag, även barn och personer som inte är svenska medborgare. Det är kommunfullmäktige i varje kommun som bestämmer om möjligheten ska finnas, och därför finns den inte överallt. I en del kommuner kan man också skriva e-förslag på webbplatsen, som andra invånare kan stödja.",
-   "Lena föreslår ett farthinder och ett nytt övergångsställe vid skolan. Hon motiverar förslaget med att många barn går till skolan där. Till sin motivering lägger hon 150 underskrifter från grannar och föräldrar. Sedan går hon till kommunhuset och lämnar in förslaget.",
-   "Förslaget bereds av tjänstemän, och efter några månader besvarar kommunen det. Lena får besked i ett brev till förslagsställaren: kommunen bifaller förslaget om ett övergångsställe, men avslår förslaget om ett farthinder, eftersom bussarna kör på gatan.",
-   "Lena är ändå nöjd. Kommunen bjuder också in henne till en medborgardialog om trafiken i området. – Jag trodde inte att en vanlig invånare kunde få så mycket inflytande, säger hon."
+   "Den kommunala självstyrelsen betyder att kommunen själv bestämmer över många lokala frågor. Hur kommunen ska vara ordnad står i kommunallagen. Där står också att kommunfullmäktige kan låta invånarna lämna egna förslag.",
+   "En kvinna bor vid en gata där bilarna kör fort, och hon är orolig för barnen som går till skolan. Hon vill att kommunen bygger ett farthinder. Därför skriver hon ett e-förslag på kommunens webbplats. Hon skriver en kort motivering: många barn går över gatan varje morgon.",
+   "Under fyra veckor kan andra invånare stödja förslaget på internet. Hennes granne samlar också in en underskrift från varje familj i huset. Efter en månad har förslaget fått stöd av över hundra personer.",
+   "Innan politikerna bestämmer sig ordnar kommunen en medborgardialog. Tjänstemän och politiker går längs gatan tillsammans med dem som bor där och lyssnar på vad de tycker.",
+   "Till slut får förslagsställaren ett besked i ett brev. Nämnden har valt att bifalla förslaget, och farthindret ska byggas till hösten. Kvinnan är glad att hennes idé har blivit verklighet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför lämnar Lena ett medborgarförslag?",
+    "focus": "detail",
+    "promptSv": "Var står det hur kommunen ska vara ordnad?",
     "options": [
-     "Hon vill ha en ny park",
-     "Bussen är ofta sen",
-     "Hon vill bli politiker",
-     "Bilarna kör för fort vid skolan"
+     "I ett e-förslag",
+     "I kommunallagen",
+     "I ett brev från nämnden",
+     "På kommunens webbplats"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Lena bor nära en skola där bilarna ofta kör för fort.",
-    "explanationJa": "{学校|がっこう}の{近|ちか}くで{車|くるま}がスピードを{出|だ}しすぎるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Hur kommunen ska vara ordnad står i kommunallagen.",
+    "explanationJa": "{自治体|じちたい}の{組織|そしき}のしかたは{地方自治法|ちほうじちほう}に{書|か}かれています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem bestämmer om invånarna får lämna medborgarförslag?",
+    "promptSv": "Vad skriver kvinnan i sin motivering?",
     "options": [
-     "Kommunfullmäktige i varje kommun",
-     "Regeringen",
-     "Skolan",
-     "Förvaltningsrätten"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det är kommunfullmäktige i varje kommun som bestämmer om möjligheten ska finnas …",
-    "explanationJa": "{各|かく}{自治体|じちたい}の{市町村議会|しちょうそんぎかい}が{決|き}めます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad bifaller kommunen?",
-    "options": [
-     "Ett farthinder",
-     "En ny busslinje",
-     "En ny skola",
-     "Ett nytt övergångsställe"
+     "Att hon vill flytta",
+     "Att bilarna är för dyra",
+     "Att grannen har samlat underskrifter",
+     "Att många barn går över gatan varje morgon"
     ],
     "correctIndex": 3,
-    "explanationSv": "… kommunen bifaller förslaget om ett övergångsställe …",
-    "explanationJa": "{横断歩道|おうだんほどう}の{提案|ていあん}を{承認|しょうにん}します。"
+    "explanationSv": "Hon skriver en kort motivering: många barn går över gatan varje morgon.",
+    "explanationJa": "{理由|りゆう}は、{毎朝|まいあさ}たくさんの{子|こ}どもが{道|みち}を{渡|わた}ることです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Man måste vara svensk medborgare för att lämna ett medborgarförslag.",
-    "correct": false,
-    "explanationSv": "… även barn och personer som inte är svenska medborgare.",
-    "explanationJa": "スウェーデン{国籍|こくせき}がなくても{出|だ}せます。"
+    "statementSv": "Politikerna lyssnar på invånarna innan de bestämmer sig.",
+    "correct": true,
+    "explanationSv": "Innan politikerna bestämmer sig ordnar kommunen en medborgardialog.",
+    "explanationJa": "{政治家|せいじか}は{決|き}める{前|まえ}に{住民対話|じゅうみんたいわ}を{開|ひら}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att nämnden väljer att bifalla förslaget?",
+    "options": [
+     "Nämnden säger nej till förslaget",
+     "Nämnden säger ja till förslaget",
+     "Nämnden skjuter upp förslaget",
+     "Nämnden skickar förslaget till domstolen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Nämnden har valt att bifalla förslaget, och farthindret ska byggas till hösten.",
+    "explanationJa": "「bifalla」は{提案|ていあん}に「はい」と{言|い}うことなので、{減速帯|げんそくたい}が{作|つく}られます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lena är glad trots att hon inte fick allt hon föreslog.",
-    "correct": true,
-    "explanationSv": "Lena är ändå nöjd.",
-    "explanationJa": "すべてが{認|みと}められたわけではありませんが、{満足|まんぞく}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Fullmäktige får besluta att de som är folkbokförda i kommunen eller regionen får väcka ärenden genom medborgarförslag. Folkbokföringen avgör, inte medborgarskap eller ålder.",
-    "source": "Kommunallag (2017:725) 8 kap.; skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Medborgarförslag och e-förslag finns därför bara i en del kommuner, och reglerna för e-förslag är olika.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Medborgardialog är ett sätt för kommuner och regioner att låta invånarna påverka tidigt.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Kvinnan får aldrig veta vad som händer med förslaget.",
+    "correct": false,
+    "explanationSv": "Till slut får förslagsställaren ett besked i ett brev.",
+    "explanationJa": "{最後|さいご}に、{提案者|ていあんしゃ}は{手紙|てがみ}で{知|し}らせを{受|う}け{取|と}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur invånare kan påverka kommunen.",
+  "scenarioSv": "Du vill att kommunen ska göra något i ditt område, och du pratar med en granne om att lämna ett förslag.",
   "discussionPoints": [
-   "Vilket medborgarförslag skulle du vilja lämna där du bor?",
-   "Är det bra att även barn kan lämna förslag?",
-   "Har du skrivit under ett förslag eller en namninsamling?",
-   "Kan invånare lämna förslag till kommunen i Japan?"
+   "Vad skulle du vilja föreslå för ditt område?",
+   "Hur skulle du motivera förslaget?",
+   "Skulle du hellre skriva ett e-förslag eller samla underskrifter? Varför?",
+   "Tycker du att invånarna har tillräckligt inflytande i kommunen?"
   ]
  },
  "standard": 2
