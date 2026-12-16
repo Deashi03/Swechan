@@ -1,19 +1,20 @@
 {
  "id": "m.kontinentalt-klimat",
  "contentVersion": 12,
- "updatedAt": "2026-12-03",
- "titleSv": "Kontinentalt klimat",
- "titleJa": "{大陸性気候|たいりくせいきこう}",
- "descriptionSv": "Du lär dig varför klimatet blir hårdare långt från havet, med sträng kyla på vintern och värme på sommaren, och jämför rekorden i Sibirien med Sveriges.",
- "descriptionJa": "{海|うみ}から{遠|とお}いところで{気候|きこう}が{厳|きび}しくなり、{冬|ふゆ}はとても{寒|さむ}く{夏|なつ}は{暑|あつ}くなる{理由|りゆう}を{学|まな}び、シベリアとスウェーデンの{記録|きろく}を{比|くら}べます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Kontinentalt klimat och polarklimat",
+ "titleJa": "{大陸性気候|たいりくせいきこう}と{寒帯気候|かんたいきこう}",
+ "descriptionSv": "Lär dig förklara varför klimatet blir extremt långt från havet och nära polerna, och hur växter och djur klarar sig där.",
+ "descriptionJa": "{海|うみ}から{遠|とお}い{場所|ばしょ}や{極|きょく}に{近|ちか}い{場所|ばしょ}で{気候|きこう}が{厳|きび}しくなる{理由|りゆう}と、そこで{植物|しょくぶつ}や{動物|どうぶつ}がどう{生|い}きているかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T05",
  "tags": [
-  "natur",
   "klimat",
-  "klimatzoner"
+  "geografi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tempererat-klimat"
+ ],
  "related": [],
  "recommendedOrder": 2600.6495,
  "words": [
@@ -59,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kallare än i frysen",
+  "titleSv": "Kalla klimat i norr och söder",
   "paragraphs": [
-   "– Ju längre från havet man kommer, desto större blir skillnaderna, säger Erik. Mitt inne i en stor kontinent har man kontinentalt klimat. Där är vintern sträng och sommaren varm. I Sverige kallar man ett sådant klimat i inlandet för inlandsklimat.",
-   "Han visar en bild från staden Jakutsk i Sibirien. I januari är medeltemperaturen nästan 40 minusgrader, men i juli är den omkring 20 plusgrader. Temperaturskillnaden mellan vinter och sommar är alltså nästan 60 grader. – Det är en av de mest extrema skillnaderna på jorden, säger Erik.",
-   "Längre bort i östra Sibirien ligger byn Ojmjakon, som brukar kallas norra halvklotets köldpol. Där har man mätt nästan 68 minusgrader. Men på sommaren kan hettan i samma by bli över 30 grader.",
-   "Vintern är torr och kall, och marken fryser djupt. På många ställen finns tjäle långt in på våren, och ett tjockt snötäcke ligger kvar i flera månader. Den stora barrskogen i norr kallas tajga. Där klarar sig träden trots den hårda kylan. Längre söderut, där det är torrare, finns stäpp.",
-   "Yuki berättar att Hokkaido i norra Japan också har kall vinter och varm sommar, fast ön ligger nära havet. – Ja, kalla vindar från Sibirien gör att vintern blir kall där, säger Erik. Sedan jämför klassen med Sverige: köldrekordet är 52,6 minusgrader från 1966, och värmerekordet är 38 grader. – Över 90 grader mellan det högsta och det lägsta, säger Yuki. Det är också ganska mycket!"
+   "Långt från havet blir klimatet kontinentalt. Marken blir snabbt varm på sommaren och snabbt kall på vintern, eftersom det inte finns något hav som jämnar ut temperaturen. Därför är sommaren varm men kort och vintern sträng. Skillnaden mellan sommar och vinter kan vara över sextio grader.",
+   "Den kallaste platsen på norra halvklotet, köldpolen, ligger i östra Sibirien. Där har man mätt nästan minus sjuttio grader. Sveriges köldrekord är minus 52,6 grader och mättes i Lappland 1966. Världens köldrekord, nästan minus nittio grader, mättes på Antarktis.",
+   "I det kontinentala klimatet i norr växer tajgan, världens största skog. Den går som ett brett band genom Sibirien, Skandinavien och Kanada. De flesta träd är barrträd, eftersom växtsäsongen är kort och barren kan sitta kvar hela vintern. Längre söderut, där sommaren är längre, växer också lövfällande träd som tappar sina löv på hösten.",
+   "Längst i norr och söder ligger polarområdena. Där är det polarklimat: inte ens den varmaste månaden har en medeltemperatur över tio grader. Det växer inga träd, och på Antarktis ligger nästan all mark under tjock is. Djur som lever där, som isbjörnen i Arktis, har anpassat sig till den polara kylan.",
+   "På vintern fryser stora delar av havet runt Nordpolen och Sydpolen, och det bildas havsis. Under de senaste trettio åren har det blivit mycket mindre havsis i Arktis på sommaren, eftersom klimatet där blir varmare snabbare än på resten av jorden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Var finns kontinentalt klimat?",
+    "focus": "inference",
+    "promptSv": "Varför blir vintern sträng i ett kontinentalt klimat?",
     "options": [
-     "Nära kusten",
-     "Mitt inne i en stor kontinent, långt från havet",
-     "Bara runt ekvatorn",
-     "Bara högt uppe i bergen"
+     "Det finns inget hav som jämnar ut temperaturen",
+     "Det regnar mycket",
+     "Solen syns aldrig",
+     "Det ligger nära ekvatorn"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Mitt inne i en stor kontinent har man kontinentalt klimat.",
-    "explanationJa": "{大|おお}きな{大陸|たいりく}の{内部|ないぶ}、{海|うみ}から{遠|とお}いところです。"
+    "correctIndex": 0,
+    "explanationSv": "Marken blir snabbt varm på sommaren och snabbt kall på vintern, eftersom det inte finns något hav som jämnar ut temperaturen.",
+    "explanationJa": "{気温|きおん}をならす{海|うみ}がないので、{陸地|りくち}は{夏|なつ}にすぐ{暖|あたた}まり、{冬|ふゆ}にすぐ{冷|ひ}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur stor är temperaturskillnaden mellan januari och juli i Jakutsk?",
+    "promptSv": "Var ligger köldpolen på norra halvklotet?",
     "options": [
-     "Ungefär 10 grader",
-     "Nästan 60 grader",
-     "Ungefär 20 grader",
-     "Över 100 grader"
+     "I Lappland",
+     "På Antarktis",
+     "I Kanada",
+     "I östra Sibirien"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Temperaturskillnaden mellan vinter och sommar är alltså nästan 60 grader.",
-    "explanationJa": "{冬|ふゆ}と{夏|なつ}の{温度差|おんどさ}は60{度|ど}{近|ちか}くあります。"
+    "correctIndex": 3,
+    "explanationSv": "Den kallaste platsen på norra halvklotet, köldpolen, ligger i östra Sibirien.",
+    "explanationJa": "{北半球|きたはんきゅう}でもっとも{寒|さむ}い{場所|ばしょ}、{寒極|かんきょく}は{東|ひがし}シベリアにあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kallas den stora barrskogen i norr?",
+    "focus": "usage",
+    "promptSv": "Varför är de flesta träden i tajgan barrträd?",
     "options": [
-     "Tajga",
-     "Stäpp",
-     "Savann",
-     "Regnskog"
+     "Det finns mycket havsis",
+     "Det är för varmt",
+     "Växtsäsongen är kort",
+     "Det regnar för lite"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Den stora barrskogen i norr kallas tajga.",
-    "explanationJa": "{北|きた}の{大|おお}きな{針葉樹林|しんようじゅりん}は「タイガ」と{呼|よ}ばれます。"
+    "correctIndex": 2,
+    "explanationSv": "De flesta träd är barrträd, eftersom växtsäsongen är kort och barren kan sitta kvar hela vintern.",
+    "explanationJa": "{生育期間|せいいくきかん}が{短|みじか}く、{針葉|しんよう}は{冬|ふゆ}の{間|あいだ}も{枝|えだ}についていられるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sveriges köldrekord är 52,6 minusgrader.",
+    "statementSv": "I ett polarklimat är medeltemperaturen under tio grader även i den varmaste månaden.",
     "correct": true,
-    "explanationSv": "Köldrekordet är 52,6 minusgrader från 1966.",
-    "explanationJa": "1966{年|ねん}の{氷点下|ひょうてんか}52.6{度|ど}が{記録|きろく}です。"
+    "explanationSv": "Där är det polarklimat: inte ens den varmaste månaden har en medeltemperatur över tio grader.",
+    "explanationJa": "{寒帯気候|かんたいきこう}では、もっとも{暖|あたた}かい{月|つき}でも{平均気温|へいきんきおん}が10{度|ど}を{超|こ}えません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "På Hokkaido är vintern mild, eftersom ön ligger nära havet.",
+    "focus": "detail",
+    "statementSv": "Det har blivit mer havsis i Arktis på sommaren.",
     "correct": false,
-    "explanationSv": "Kalla vindar från Sibirien gör att vintern blir kall där.",
-    "explanationJa": "シベリアからの{冷|つめ}たい{風|かぜ}のため、{冬|ふゆ}は{寒|さむ}くなります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Köppens grupp D (kontinentalt klimat eller snöklimat): den kallaste månaden har en medeltemperatur under −3 °C (i vissa versioner 0 °C) och den varmaste över 10 °C; klimatet finns långt från havet på de stora kontinenterna på norra halvklotet.",
-    "source": "Nationalencyklopedin (Köppens klimatklassifikation); Beck m.fl., Scientific Data 5 (2018)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Jakutsk i Sibirien har en medeltemperatur på omkring −38 °C i januari och omkring +19–20 °C i juli, en skillnad på nästan 60 grader (normalvärden 1991–2020).",
-    "source": "WMO, klimatnormaler 1991–2020 (Jakutsk)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ojmjakon och Verchojansk i östra Sibirien brukar kallas norra halvklotets köldpol, med cirka −67,7 °C och −67,8 °C; båda orterna har också haft sommartemperaturer över +30 °C. (Den lägsta temperatur som WMO har godkänt på norra halvklotet är −69,6 °C på Grönlandsisen 1991.)",
-    "source": "WMO Weather and Climate Extremes Archive; Nationalencyklopedin (köldpol)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sveriges köldrekord är −52,6 °C (Vuoggatjålme, 2 februari 1966) och värmerekordet +38,0 °C (Ultuna 1933 och Målilla 1947).",
-    "source": "SMHI (temperaturrekord i Sverige)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Hokkaido har fuktigt kontinentalt klimat (Dfa/Dfb), eftersom kalla nordvästliga vintervindar (vintermonsunen) blåser från Sibirien.",
-    "source": "Japan Meteorological Agency; Nationalencyklopedin (Hokkaido)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Under de senaste trettio åren har det blivit mycket mindre havsis i Arktis på sommaren, eftersom klimatet där blir varmare snabbare än på resten av jorden.",
+    "explanationJa": "この30{年|ねん}で、{夏|なつ}の{北極|ほっきょく}の{海氷|かいひょう}はずっと{少|すく}なくなりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om sträng kyla och stora skillnader i temperatur.",
+  "scenarioSv": "Ni pratar om kyla, vinter och klimatet långt i norr.",
   "discussionPoints": [
-   "Vilken är den kallaste temperatur du har varit med om? Hur kändes det?",
-   "Skulle du kunna bo i en stad där det är 40 minusgrader på vintern? Varför eller varför inte?",
-   "Vad är bäst: inlandsklimat med kall vinter och varm sommar, eller havsklimat?",
-   "Hur klär man sig och hur bygger man hus där kylan är extrem?"
+   "Vilken är den kallaste temperatur du har upplevt?",
+   "Skulle du vilja bo i ett land med stränga vintrar?",
+   "Vilka delar av Japan har det kallaste klimatet?",
+   "Vad tror du händer med djuren i Arktis när havsisen blir mindre?"
   ]
  },
  "standard": 2

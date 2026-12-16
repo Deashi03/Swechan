@@ -1,19 +1,20 @@
 {
  "id": "m.naturvard",
  "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Naturvård",
  "titleJa": "{自然保護|しぜんほご}",
- "descriptionSv": "Du lär dig beskriva praktisk naturvård, som slåtter, röjning och övervakning av arter, och förklara hur skogsbruket ska ta hänsyn till naturen.",
- "descriptionJa": "{草刈|くさか}り、{低木|ていぼく}の{切|き}り{払|はら}い、{種|しゅ}の{監視|かんし}などの{実際|じっさい}の{自然保護|しぜんほご}を{説明|せつめい}し、{林業|りんぎょう}が{自然|しぜん}にどう{配慮|はいりょ}すべきかを{述|の}べられるようになります。",
+ "descriptionSv": "Lär dig förklara hur man hittar och skyddar värdefull natur, varför den behöver skötsel och hur man kan laga natur som har skadats.",
+ "descriptionJa": "{価値|かち}のある{自然|しぜん}をどう{見|み}つけて{守|まも}るか、なぜ{手入|てい}れが{必要|ひつよう}なのか、そして{傷|きず}ついた{自然|しぜん}をどう{再生|さいせい}できるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T03",
  "tags": [
-  "natur",
-  "miljö",
-  "biologisk mångfald"
+  "naturvård",
+  "ekologi"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.naturreservat"
+ ],
  "related": [],
  "recommendedOrder": 2900.6486,
  "words": [
@@ -59,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En lördag för naturen",
+  "titleSv": "Att vårda och laga naturen",
   "paragraphs": [
-   "Yusuf är med i en ideell förening som arbetar med naturvård. En lördag i augusti träffas föreningen vid en gammal äng utanför byn. Tolv volontärer har kommit, och alla har med sig handskar och kaffe.",
-   "Ängen har höga naturvärden. Där växer många blommor som har blivit ovanliga. Men utan skötsel skulle ängen växa igen på några år. Därför gör föreningen slåtter varje sommar. Efter slåttern kommer en bondes får och betar. Yusuf och några andra röjer bort små björkar och buskar i kanten av ängen.",
-   "Vid lunch sätter de upp nya fågelholkar och ett stort insektshotell. Sedan går några av dem längs en slinga och räknar fjärilar. – Vi övervakar fjärilarna varje år, förklarar Lena, som leder föreningen. Då ser vi om skötseln fungerar och om arterna blir fler eller färre.",
-   "Lena berättar också om annan naturvård. I ett reservat i närheten gjorde länsstyrelsen en naturvårdsbränning förra året. Många skalbaggar och svampar behöver bränd skog, och nu har några sällsynta arter kommit tillbaka.",
-   "Även skogsbolag måste ta naturhänsyn när de hugger skog. De ska lämna kvar gamla träd och död ved, och längs bäckar och sjöar ska det finnas en kantzon med träd. – Allt det här hjälper oss att bevara mångfalden, säger Lena. Och det är roligt att jobba tillsammans!"
+   "Naturvård är arbete för att skydda naturen och ta hand om den, så att djur och växter kan leva kvar. Det första steget är att veta var naturvärdena finns. Forskare och länsstyrelser letar efter platser med gamla träd, död ved, sällsynta arter eller ovanliga miljöer. En plats med höga naturvärden kan bedömas som skyddsvärd, och då kan den bli ett naturreservat.",
+   "Men det räcker inte alltid att skydda ett område. Många miljöer behöver skötsel. En gammal äng växer igen med buskar och träd om ingen slår gräset eller låter djur beta där. Då försvinner blommorna och insekterna som behöver ängen.",
+   "Vissa arter behöver till och med brand. Förr brann skogen ofta efter blixtnedslag, och många skalbaggar och svampar lever bara i bränd skog. I dag släcks bränderna snabbt. Därför gör man ibland en naturvårdsbränning: man bränner en del av skogen med flit och under kontroll.",
+   "Också i skogsbruket ska man ta naturhänsyn. När man hugger skog ska man lämna kvar gamla träd och död ved. Längs sjöar och bäckar ska det finnas en kantzon med träd och buskar. Den ger skugga åt vattnet och stoppar jord och näring från att rinna ut i det.",
+   "När naturen redan är skadad, kan man försöka laga den. Det kallas restaurering. Förr grävde man diken för att göra våtmarker torra. Nu kan man fylla igen dikena, så att marken blir blöt igen. I många åar har dammar byggts. En damm är ett vandringshinder för fiskar som laxen, som måste simma uppströms för att lägga sina ägg. Om man river dammen eller bygger en väg förbi den, kan fisken komma tillbaka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför gör föreningen slåtter varje sommar?",
+    "promptSv": "Vad händer med en gammal äng utan skötsel?",
     "options": [
-     "För att sälja hö",
-     "För att bonden vill det",
-     "Annars skulle ängen växa igen",
-     "För att det är förbjudet att låta gräset växa"
+     "Den blir en våtmark",
+     "Den växer igen med buskar och träd",
+     "Den får fler blommor",
+     "Den brinner"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Men utan skötsel skulle ängen växa igen på några år. Därför gör föreningen slåtter varje sommar.",
-    "explanationJa": "{手入|てい}れをしないと、{草地|くさち}は{数年|すうねん}で{草木|くさき}に{覆|おお}われてしまうからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Volontärerna får lön för sitt arbete.",
-    "correct": false,
-    "explanationSv": "Yusuf är med i en ideell förening som arbetar med naturvård.",
-    "explanationJa": "ボランティア{団体|だんたい}なので、{給料|きゅうりょう}はもらいません。"
+    "correctIndex": 1,
+    "explanationSv": "En gammal äng växer igen med buskar och träd om ingen slår gräset eller låter djur beta där.",
+    "explanationJa": "{誰|だれ}も{草|くさ}を{刈|か}ったり{家畜|かちく}に{草|くさ}を{食|た}べさせたりしないと、{古|ふる}い{草地|くさち}は{低木|ていぼく}や{木|き}に{覆|おお}われてしまいます。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför räknar föreningen fjärilar varje år?",
+    "id": "q2",
+    "focus": "inference",
+    "promptSv": "Varför gör man naturvårdsbränningar?",
     "options": [
-     "För att se om skötseln fungerar",
-     "För att fånga dem",
-     "För att sälja dem",
-     "För att visa barnen"
+     "Man vill få bort gamla träd",
+     "Skogen ska bli en äng",
+     "Vissa arter lever bara i bränd skog",
+     "Det ger mer virke"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Då ser vi om skötseln fungerar och om arterna blir fler eller färre.",
-    "explanationJa": "{手入|てい}れがうまくいっているかを{確|たし}かめるためです。"
+    "correctIndex": 2,
+    "explanationSv": "Förr brann skogen ofta efter blixtnedslag, och många skalbaggar och svampar lever bara i bränd skog.",
+    "explanationJa": "{多|おお}くの{甲虫|こうちゅう}やキノコは{焼|や}けた{森|もり}にしかすめないからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "En kantzon ger skugga åt vattnet.",
+    "correct": true,
+    "explanationSv": "Den ger skugga åt vattnet och stoppar jord och näring från att rinna ut i det.",
+    "explanationJa": "{緩衝帯|かんしょうたい}は{水|みず}に{日陰|ひかげ}をつくり、{土|つち}や{養分|ようぶん}が{水|みず}に{流|なが}れ{込|こ}むのを{防|ふせ}ぎます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad hände efter naturvårdsbränningen?",
+    "focus": "usage",
+    "promptSv": "Vad gör man med dikena när man restaurerar en våtmark?",
     "options": [
-     "Hela reservatet brann ner",
-     "Sällsynta arter kom tillbaka",
-     "Föreningen fick ett pris",
-     "Träden växte snabbare"
+     "Man gräver fler",
+     "Man bygger dammar i dem",
+     "Man fyller igen dem",
+     "Man bränner dem"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Många skalbaggar och svampar behöver bränd skog, och nu har några sällsynta arter kommit tillbaka.",
-    "explanationJa": "めずらしい{種|しゅ}が{戻|もど}ってきました。"
+    "correctIndex": 2,
+    "explanationSv": "Nu kan man fylla igen dikena, så att marken blir blöt igen.",
+    "explanationJa": "{溝|みぞ}を{埋|う}めると、{土地|とち}はまたぬれた{状態|じょうたい}に{戻|もど}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Längs bäckar och sjöar ska skogsbolagen spara en kantzon med träd.",
-    "correct": true,
-    "explanationSv": "Längs bäckar och sjöar ska det finnas en kantzon med träd.",
-    "explanationJa": "{小川|おがわ}や{湖|みずうみ}に{沿|そ}って、{木|き}の{緩衝帯|かんしょうたい}を{残|のこ}さなければなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Naturvårdsbränning används av bland andra länsstyrelser och skogsbolag för att gynna arter som behöver brand, till exempel vissa skalbaggar och svampar.",
-    "source": "Naturvårdsverket; Skogsstyrelsen, ”Naturvårdsbränning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enligt skogsvårdslagen (30 §) ska den som brukar skog ta hänsyn till naturvårdens intressen, till exempel genom att spara äldre träd, död ved och skyddszoner (kantzoner) mot vattendrag.",
-    "source": "Skogsstyrelsen, ”Miljöhänsyn”; skogsvårdslagen 30 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Frivilliga räknar dagfjärilar i hela Sverige inom Svensk dagfjärilsövervakning.",
-    "source": "Lunds universitet; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "En damm hjälper laxen att simma uppströms.",
+    "correct": false,
+    "explanationSv": "En damm är ett vandringshinder för fiskar som laxen, som måste simma uppströms för att lägga sina ägg.",
+    "explanationJa": "ダムは、{産卵|さんらん}のために{上流|じょうりゅう}へ{泳|およ}ぐサケなどの{魚|さかな}の{移動|いどう}を{妨|さまた}げます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om naturvård och om att arbeta ideellt för naturen.",
+  "scenarioSv": "Ni pratar om hur man kan skydda och laga naturen.",
   "discussionPoints": [
-   "Skulle du vilja vara volontär i naturvård? Vad skulle du helst göra?",
-   "Varför tror du att ängar behöver skötsel?",
-   "Vad tycker du om att man bränner skog med flit?",
-   "Vilken plats nära dig har höga naturvärden?"
+   "Vilka platser nära dig tycker du är skyddsvärda?",
+   "Vad tycker du om att man bränner skog med flit för att hjälpa arter?",
+   "Ska man riva gamla dammar för att hjälpa fiskarna, även om de ger el?",
+   "Har du själv varit med och arbetat med naturvård?"
   ]
  },
  "standard": 2

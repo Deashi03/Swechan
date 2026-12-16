@@ -1,19 +1,20 @@
 {
  "id": "m.stjarnors-fodelse",
  "contentVersion": 15,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Stjärnors födelse",
  "titleJa": "{星|ほし}の{誕生|たんじょう}",
- "descriptionSv": "Lär dig berätta hur en stjärna föds: hur ett kallt moln av gas och stoft drar ihop sig, börjar rotera och glöda, och hur planeter kan bildas runt den nya stjärnan.",
- "descriptionJa": "{星|ほし}がどのように{生|う}まれるかを{説明|せつめい}できるようになります。{冷|つめ}たいガスと{塵|ちり}の{雲|くも}が{縮|ちぢ}み、{回転|かいてん}して{光|ひか}りはじめるようすと、{新|あたら}しい{星|ほし}のまわりで{惑星|わくせい}ができるしくみを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en stjärna och ett planetsystem bildas ur gas och stoft, och hur människor har använt stjärnorna för att hitta rätt och mäta tiden.",
+ "descriptionJa": "ガスと{塵|ちり}から{星|ほし}や{惑星系|わくせいけい}がどのようにできるか、また{人|ひと}が{方角|ほうがく}を{知|し}ったり{時間|じかん}を{測|はか}ったりするために{星|ほし}をどう{使|つか}ってきたかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T03",
  "tags": [
   "astronomi",
-  "rymden",
   "stjärnor"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tidmatning-med-himlakroppar"
+ ],
  "related": [],
  "recommendedOrder": 3610.6468999999997,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur en stjärna föds",
+  "titleSv": "Från gasmoln till planetsystem",
   "paragraphs": [
-   "Sara jobbar på ett museum för vetenskap i Göteborg. I kväll visar hon en film om hur stjärnor föds. – Allt börjar i ett stort gasmoln långt ute i rymden, säger hon. Molnet består av gas och stoft, och det kan vara flera ljusår stort.",
-   "Molnet är mycket kallt och tunt. Men om en del av det blir tätare, drar tyngdkraften gasen in mot mitten, och molnet börjar dra ihop sig. Det börjar virvla och rotera allt snabbare.",
-   "I mitten uppstår en protostjärna. Den blir varmare och varmare och börjar glöda. Runt den roterar en platt ring av gas och stoft. Av materia i ringen kan det senare bli planeter, och så uppstår ett nytt planetsystem.",
-   "Det är svårt att se en protostjärna, eftersom stoftet döljer den. Men med teleskop som fångar infraröd strålning kan forskarna se in i molnet.",
-   "Allt detta tar flera miljoner år. – Vår egen sol föddes på samma sätt för ungefär 4,6 miljarder år sedan, säger Sara. En pojke frågar om det föds stjärnor i dag också. – Ja, nya stjärnor föds hela tiden, svarar hon."
+   "Mellan stjärnorna finns stora gasmoln. De består mest av väte, men de innehåller också stoft, alltså mycket små bitar av sten, kol och is. Ett sådant moln kan vara många ljusår stort och ändå vara tunnare än luften på jorden.",
+   "Om en del av molnet blir tätare, börjar tyngdkraften dra ihop gasen. Gasen faller in mot mitten och blir varmare. Så bildas en protostjärna. Den lyser svagt, men den är ännu inte en riktig stjärna, och den är ofta gömd bakom stoft.",
+   "När temperaturen i protostjärnans kärna blir över tio miljoner grader börjar kärnfusion. Väte blir till helium, och det frigörs mycket energi. Nu är stjärnan född. Forskare försöker göra samma sak på jorden i en fusionsreaktor, men det är mycket svårt att hålla en så het gas på plats.",
+   "Stjärnor får olika färg efter sin temperatur. De hetaste lyser blåvitt, medan svalare stjärnor är gula eller röda. Runt många unga stjärnor roterar en platt skiva av gas och stoft, och där kan planeter bildas. Så uppstod också vårt eget planetsystem.",
+   "Människor har länge använt stjärnorna. Polstjärnan står nästan rakt i norr, och sjömän har hittat rätt med hjälp av den. Med en sextant mätte de vinkeln mellan en stjärna eller solen och horisonten och kunde räkna ut var de var. I dag mäter vi tiden med atomur, men ibland lägger man ändå till en skottsekund, eftersom jorden roterar lite ojämnt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad består gasmolnet av?",
+    "promptSv": "Vad innehåller gasmolnen mellan stjärnorna förutom väte?",
     "options": [
-     "Vatten och is",
-     "Bara stora stenar",
-     "Ljus och värme",
-     "Gas och stoft"
+     "Vatten",
+     "Luft",
+     "Metall",
+     "Stoft"
     ],
     "correctIndex": 3,
-    "explanationSv": "Molnet består av gas och stoft.",
-    "explanationJa": "{雲|くも}はガスと{塵|ちり}でできています。"
+    "explanationSv": "De består mest av väte, men de innehåller också stoft, alltså mycket små bitar av sten, kol och is.",
+    "explanationJa": "{星|ほし}の{間|あいだ}のガス{雲|うん}は、おもに{水素|すいそ}でできていますが、{塵|ちり}も{含|ふく}んでいます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad gör att molnet börjar dra ihop sig?",
-    "options": [
-     "Vinden",
-     "Tyngdkraften",
-     "Ljuset från solen",
-     "Kylan"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… drar tyngdkraften gasen in mot mitten, och molnet börjar dra ihop sig.",
-    "explanationJa": "{重力|じゅうりょく}が{雲|くも}を{縮|ちぢ}めます。"
+    "focus": "detail",
+    "statementSv": "En protostjärna är redan en riktig stjärna.",
+    "correct": false,
+    "explanationSv": "Den lyser svagt, men den är ännu inte en riktig stjärna, och den är ofta gömd bakom stoft.",
+    "explanationJa": "{原始星|げんしせい}は{弱|よわ}く{光|ひか}りますが、まだ{本当|ほんとう}の{星|ほし}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Varför använder forskarna teleskop som fångar infraröd strålning?",
+    "focus": "inference",
+    "promptSv": "Vilken stjärna är hetast?",
     "options": [
-     "För att värma molnet",
-     "För att mäta tiden",
-     "För att se in i molnet",
-     "För att se planeter på dagen"
+     "En gul stjärna",
+     "En röd stjärna",
+     "En blåvit stjärna",
+     "En stjärna utan färg"
     ],
     "correctIndex": 2,
-    "explanationSv": "… med teleskop som fångar infraröd strålning kan forskarna se in i molnet.",
-    "explanationJa": "{赤外線|せきがいせん}をとらえる{望遠鏡|ぼうえんきょう}なら、{雲|くも}の{中|なか}が{見|み}えるからです。"
+    "explanationSv": "De hetaste lyser blåvitt, medan svalare stjärnor är gula eller röda.",
+    "explanationJa": "もっとも{熱|あつ}い{星|ほし}は{青白|あおじろ}く{光|ひか}り、{温度|おんど}の{低|ひく}い{星|ほし}は{黄色|きいろ}や{赤|あか}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Planeter kan bli till av materia runt en protostjärna.",
+    "focus": "usage",
+    "statementSv": "Med en sextant kunde sjömän räkna ut var de var.",
     "correct": true,
-    "explanationSv": "Av materia i ringen kan det senare bli planeter …",
-    "explanationJa": "{原始星|げんしせい}のまわりの{物質|ぶっしつ}から{惑星|わくせい}ができます。"
+    "explanationSv": "Med en sextant mätte de vinkeln mellan en stjärna eller solen och horisonten och kunde räkna ut var de var.",
+    "explanationJa": "{船乗|ふなの}りは{六分儀|ろくぶんぎ}で{星|ほし}や{太陽|たいよう}と{水平線|すいへいせん}の{角度|かくど}を{測|はか}り、{自分|じぶん}の{位置|いち}を{計算|けいさん}しました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "En stjärna föds på några dagar.",
-    "correct": false,
-    "explanationSv": "Allt detta tar flera miljoner år.",
-    "explanationJa": "{何百万年|なんびゃくまんねん}もかかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Stjärnor bildas när tyngdkraften drar ihop täta delar av moln av gas och stoft. Det tar flera miljoner år.",
-    "source": "NASA, ”Star Basics”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Solen bildades för ungefär 4,6 miljarder år sedan.",
-    "source": "NASA, ”Sun: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Teleskop som fångar infraröd strålning kan se igenom stoftet och visa unga stjärnor inne i molnen.",
-    "source": "NASA och ESA, James Webb-teleskopet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Man känner till flera tusen planetsystem utanför solsystemet.",
-    "source": "NASA Exoplanet Archive",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "usage",
+    "promptSv": "Varför lägger man ibland till en skottsekund?",
+    "options": [
+     "Jorden roterar lite ojämnt",
+     "Atomur går fel",
+     "Solen blir varmare",
+     "Polstjärnan flyttar sig"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I dag mäter vi tiden med atomur, men ibland lägger man ändå till en skottsekund, eftersom jorden roterar lite ojämnt.",
+    "explanationJa": "{地球|ちきゅう}の{自転|じてん}が{少|すこ}し{不規則|ふきそく}なので、ときどきうるう{秒|びょう}を{加|くわ}えます。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om stjärnhimlen och om hur stjärnor föds.",
   "discussionPoints": [
-   "När såg du senast många stjärnor på himlen?",
-   "Visste du att det föds nya stjärnor i dag också?",
-   "Har du tittat på himlen genom ett teleskop?",
-   "Vad tycker du är mest spännande med rymden?"
+   "Har du sett Polstjärnan? Hur hittar man den?",
+   "Tror du att vi en dag får energi från en fusionsreaktor?",
+   "Vad tycker du om tanken att vi själva består av stjärnstoft?",
+   "Skulle du vilja lära dig att navigera med stjärnorna?"
   ]
  },
  "standard": 2

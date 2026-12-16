@@ -1,18 +1,20 @@
 {
  "id": "m.organismers-livscykler",
  "contentVersion": 13,
- "updatedAt": "2026-12-03",
- "titleSv": "Organismers livscykler",
- "titleJa": "{生物|せいぶつ}の{生活環|せいかつかん}",
- "descriptionSv": "Lär dig hur djur och växter föds, växer, förökar sig och dör. Du får följa grodor, fjärilar och laxar genom deras liv och se skillnaden mellan ettåriga och fleråriga växter.",
- "descriptionJa": "{動物|どうぶつ}や{植物|しょくぶつ}がどのように{生|う}まれ、{育|そだ}ち、{増|ふ}え、{死|し}んでいくかを{学|まな}びます。カエル、チョウ、サケの{一生|いっしょう}をたどり、{一年生|いちねんせい}と{多年生|たねんせい}の{植物|しょくぶつ}のちがいがわかるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Livscykler och näringens kretslopp",
+ "titleJa": "{生活環|せいかつかん}と{養分|ようぶん}の{循環|じゅんかん}",
+ "descriptionSv": "Lär dig beskriva hur djur och växter går från ägg eller frö till vuxna, och hur näring och kol går runt i naturen.",
+ "descriptionJa": "{動物|どうぶつ}や{植物|しょくぶつ}が{卵|たまご}や{種|たね}から{大人|おとな}になるまでの{過程|かてい}と、{養分|ようぶん}や{炭素|たんそ}が{自然|しぜん}の{中|なか}をどう{循環|じゅんかん}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T06",
  "tags": [
   "biologi",
   "ekologi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.symbios-och-parasitism"
+ ],
  "related": [],
  "recommendedOrder": 3510.6473,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från ägg till vuxen",
+  "titleSv": "Livscykler och näringens kretslopp",
   "paragraphs": [
-   "Leo och hans farfar Nils har en liten damm i trädgården. På våren ser de grodrom i vattnet. Efter några veckor simmar små grodyngel omkring. – Allt levande har en livscykel, säger farfar.",
-   "Grodynglet går igenom flera stadier. Först har det svans och lever bara i vattnet, sedan får det ben, och till sist blir det en liten groda. En sådan förvandling kallas metamorfos. Grodan blir könsmogen efter några år och kan då själv få ungar.",
-   "På kålplantorna hittar Leo gröna larver. Fjärilarnas äggläggning skedde i juni. Larverna äter, växer och ömsar skinn flera gånger. Sedan blir de puppor, och ur pupporna kommer nya fjärilar. I fågelholken har blåmesen redan kläckt sina ägg.",
-   "Farfar visar sina växter. Solrosorna är ettåriga: de gror, blommar och dör samma år. Rabarbern är flerårig och kommer tillbaka varje vår. Under granarna växer ormbunkar. De har inga blommor och inga frön, utan sprider sig med sporer.",
-   "– Vilken livslängd har en lax? frågar Leo. – Oftast bara några år, svarar farfar. Laxen föds i en älv och simmar sedan ut i havet. När den är vuxen gör den en lekvandring tillbaka till samma älv för att lägga ägg."
+   "Alla djur och växter har en livscykel. Den börjar med ett ägg eller ett frö och slutar med en vuxen organism som själv får ungar eller frön. Sedan börjar cykeln om igen. Hos många djur ser ungarna ut som små vuxna, men hos andra ändrar kroppen form helt. Det kallas metamorfos.",
+   "Grodan är ett bra exempel. På våren lägger grodhonan sin grodrom i vattnet. Äggläggningen sker ofta på samma plats år efter år. Ur äggen kommer små djur som simmar som fiskar och andas i vattnet. Efter några veckor får de ben och lungor och kan gå upp på land.",
+   "Fjärilen går igenom fyra stadier. Ur ägget kommer en larv som äter blad och växer snabbt. Sedan blir larven en puppa. Puppan ligger stilla i ett hårt skal, men inne i den byggs kroppen om. Till slut kommer en vuxen fjäril ut.",
+   "När djur och växter dör, bryts de ner, och deras ämnen går tillbaka till naturen. Kolets kretslopp är ett exempel: växter tar koldioxid från luften, djur äter växterna, och när de andas eller bryts ner, går kolet tillbaka till luften.",
+   "På en gård ger man växterna växtnäring, till exempel stallgödsel från kor och hästar. Men om det regnar mycket kan vattnet skölja bort näringen ur jorden. Det kallas urlakning. Då hamnar näringen i sjöar och vattendrag i stället för i växterna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad såg Leo och farfar i dammen på våren?",
+    "promptSv": "Var lägger grodhonan sin grodrom?",
     "options": [
-     "Grodrom",
-     "Larver",
-     "Puppor",
-     "Sporer"
+     "I vattnet",
+     "På land",
+     "I ett träd",
+     "Under en sten i skogen"
     ],
     "correctIndex": 0,
-    "explanationSv": "På våren ser de grodrom i vattnet.",
-    "explanationJa": "{春|はる}に{池|いけ}でカエルの{卵|たまご}を{見|み}ました。"
+    "explanationSv": "På våren lägger grodhonan sin grodrom i vattnet.",
+    "explanationJa": "{春|はる}になると、カエルの{雌|めす}は{水|みず}の{中|なか}に{卵|たまご}を{産|う}みます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad kallas förvandlingen från grodyngel till groda?",
-    "options": [
-     "Äggläggning",
-     "Metamorfos",
-     "Lekvandring",
-     "Fotosyntes"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En sådan förvandling kallas metamorfos.",
-    "explanationJa": "この{変化|へんか}を「metamorfos（{変態|へんたい}）」と{言|い}います。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur sprider sig ormbunkar?",
+    "promptSv": "Vad händer inne i puppan?",
     "options": [
-     "Med frön",
-     "Med blommor",
-     "Med larver",
-     "Med sporer"
+     "Larven äter blad",
+     "Fjärilen lägger ägg",
+     "Kolet går tillbaka till luften",
+     "Kroppen byggs om"
     ],
     "correctIndex": 3,
-    "explanationSv": "De har inga blommor och inga frön, utan sprider sig med sporer.",
-    "explanationJa": "シダは{胞子|ほうし}で{増|ふ}えます。"
+    "explanationSv": "Puppan ligger stilla i ett hårt skal, men inne i den byggs kroppen om.",
+    "explanationJa": "さなぎは{固|かた}い{殻|から}の{中|なか}でじっとしていますが、{中|なか}では{体|からだ}が{作|つく}り{変|か}えられています。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "inference",
-    "statementSv": "Rabarbern dör på hösten och kommer aldrig tillbaka.",
-    "correct": false,
-    "explanationSv": "Rabarbern är flerårig och kommer tillbaka varje vår.",
-    "explanationJa": "ルバーブは{多年生|たねんせい}で、{毎年|まいとし}{春|はる}にまた{出|で}てきます。"
+    "statementSv": "En fjäril går igenom en metamorfos.",
+    "correct": true,
+    "explanationSv": "Hos många djur ser ungarna ut som små vuxna, men hos andra ändrar kroppen form helt.",
+    "explanationJa": "チョウは{卵|たまご}、{幼虫|ようちゅう}、さなぎを{経|へ}て{姿|すがた}をすっかり{変|か}えるので、{変態|へんたい}をする{動物|どうぶつ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när regnvatten sköljer bort näring ur jorden?",
+    "options": [
+     "Urlakning",
+     "Äggläggning",
+     "Stallgödsel",
+     "Livscykel"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Men om det regnar mycket kan vattnet skölja bort näringen ur jorden. Det kallas urlakning.",
+    "explanationJa": "{雨|あめ}の{水|みず}が{土|つち}から{養分|ようぶん}を{洗|あら}い{流|なが}すことを「urlakning（{溶脱|ようだつ}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Laxen vandrar tillbaka till den älv där den föddes.",
-    "correct": true,
-    "explanationSv": "När den är vuxen gör den en lekvandring tillbaka till samma älv …",
-    "explanationJa": "{大人|おとな}になると、{生|う}まれた{川|かわ}に{戻|もど}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Grodor genomgår metamorfos från grodyngel till vuxen groda. Fjärilar har fullständig förvandling med ägg, larv, puppa och vuxen insekt.",
-    "source": "Nationalencyklopedin, uppslaget ”metamorfos”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ormbunkar saknar blommor och frön och sprider sig med sporer.",
-    "source": "Nationalencyklopedin, uppslaget ”ormbunkar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Laxen föds i rinnande vatten, växer upp i havet och vandrar oftast tillbaka till sin hemälv för att leka. De flesta laxar lever bara några få år.",
-    "source": "SLU Aqua; Havs- och vattenmyndigheten, ”Lax”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "I kolets kretslopp går kolet aldrig tillbaka till luften.",
+    "correct": false,
+    "explanationSv": "Kolets kretslopp är ett exempel: växter tar koldioxid från luften, djur äter växterna, och när de andas eller bryts ner, går kolet tillbaka till luften.",
+    "explanationJa": "{動物|どうぶつ}が{呼吸|こきゅう}したり、{分解|ぶんかい}されたりすると、{炭素|たんそ}は{空気|くうき}に{戻|もど}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur djur och växter föds, växer och dör.",
+  "scenarioSv": "Ni pratar om djurs och växters liv och om näringen i naturen.",
   "discussionPoints": [
-   "Har du sett grodyngel eller larver förvandlas? Berätta.",
-   "Vilka ettåriga och fleråriga växter känner du till?",
-   "Vilket djur har en livscykel som du tycker är speciell?",
-   "Vad vet du om laxens eller ålens livscykel?"
+   "Har du sett grodrom eller en puppa i naturen?",
+   "Vilket djur tycker du har den mest spännande livscykeln?",
+   "Är det bra eller dåligt att använda stallgödsel på åkrarna? Varför?",
+   "Hur kan man göra så att mindre näring rinner ut i sjöarna?"
   ]
  },
  "standard": 2
