@@ -1,18 +1,20 @@
 {
  "id": "m.deriveringsregler",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Deriveringsregler",
- "titleJa": "{微分|びぶん}の{公式|こうしき}",
- "descriptionSv": "Lär dig derivera potenser, exponentialfunktioner, sinus och cosinus, och när man ska använda produktregeln, kvotregeln och kedjeregeln.",
- "descriptionJa": "{累乗|るいじょう}、{指数関数|しすうかんすう}、サイン、コサインの{微分|びぶん}のしかたと、{積|せき}の{微分法|びぶんほう}、{商|しょう}の{微分法|びぶんほう}、{合成関数|ごうせいかんすう}の{微分法|びぶんほう}をいつ{使|つか}うかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Derivata och deriveringsregler",
+ "titleJa": "{微分係数|びぶんけいすう}と{微分|びぶん}の{規則|きそく}",
+ "descriptionSv": "Lär dig förklara vad derivatan säger om hur snabbt en funktion ändras och använda några vanliga regler för att räkna ut den.",
+ "descriptionJa": "{導関数|どうかんすう}が{関数|かんすう}の{変化|へんか}の{速|はや}さについて{何|なに}を{示|しめ}すかを{説明|せつめい}し、よく{使|つか}う{規則|きそく}で{導関数|どうかんすう}を{計算|けいさん}できるようになります。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
   "analys"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.gransvarden"
+ ],
  "related": [],
  "recommendedOrder": 3210.503,
  "words": [
@@ -58,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kvällen före provet",
+  "titleSv": "Hur snabbt ändras en funktion?",
   "paragraphs": [
-   "Nora ska skriva ett prov i matematik i morgon. Hon sitter vid köksbordet med sin formelsamling och ett papper med tjugo uppgifter. Alla handlar om att derivera.",
-   "Hon börjar med de enkla reglerna. När man deriverar en potens som x³, flyttar man ner exponenten framför x och gör exponenten ett mindre: derivatan blir 3x². Derivatan av en konstant är noll, så i 4x³ + 7 försvinner termen 7. Koefficienten 4 är kvar, och derivatan blir 12x².",
-   "Sedan kommer exponentialfunktionen eˣ. Den är speciell, för derivatan är samma funktion igen. Nora vet också att derivatan av sinus är cosinus. – De reglerna kan jag utantill, säger hon till sin pappa.",
-   "Svårare är produktregeln och kvotregeln, som man använder när en funktion är en produkt eller en kvot av två funktioner. Där tittar Nora i formelsamlingen. Kedjeregeln är svårast: när man deriverar (3x + 1)⁵, måste man också ta svaret gånger derivatan av det som står inuti parentesen, alltså gånger 3.",
-   "– Det är inte svårt att hitta reglerna, säger pappan. Det svåra är att veta när man ska tillämpa vilken regel. Efter två timmar har Nora gjort alla uppgifterna. Hon förenklar det sista svaret och går och lägger sig."
+   "Derivatan är ett av de viktigaste verktygen i matematiken. Den visar hur snabbt en funktion ändras i en viss punkt, alltså funktionens förändringshastighet i ett visst ögonblick. Om en funktion visar hur långt en bil har kört, är derivatan bilens hastighet just då.",
+   "Man kan förstå derivatan med hjälp av en sekant. En sekant är en rät linje genom två punkter på grafen. Dess lutning visar hur mycket funktionen ändras i genomsnitt mellan punkterna. Om man flyttar punkterna närmare och närmare varandra, närmar sig sekanten tangenten. Tangentens lutning är derivatan.",
+   "I praktiken deriverar man med regler. Derivatan av x³ är 3x², och derivatan av ett tal utan x är noll. Exponentialfunktionen eˣ är speciell, eftersom derivatan är samma funktion igen. Derivatan av sinus är cosinus, och derivatan av cosinus är minus sinus.",
+   "När en funktion är en produkt av två funktioner, till exempel x · sin x, använder man produktregeln. Man deriverar en faktor i taget och lägger ihop: derivatan blir sin x plus x gånger cosinus för x. Ett vanligt fel är att bara ta de två derivatorna gånger varandra.",
+   "Man måste också veta var en funktion kan deriveras. Ofta talar man om en funktion i ett öppet intervall, till exempel 0 < x < 1. Där är ändpunkterna inte med, och varje punkt har andra punkter nära sig på båda sidor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad handlar uppgifterna på Noras papper om?",
+    "promptSv": "Vad är derivatan om funktionen visar hur långt en bil har kört?",
     "options": [
-     "Att rita trianglar",
-     "Att räkna procent",
-     "Att derivera",
-     "Att läsa diagram"
+     "Hur långt bilen har kört",
+     "Hur lång tid resan tar",
+     "Bilens hastighet just då",
+     "Bilens hastighet i genomsnitt"
     ],
     "correctIndex": 2,
-    "explanationSv": "Alla handlar om att derivera.",
-    "explanationJa": "すべて{微分|びぶん}の{問題|もんだい}です。"
+    "explanationSv": "Om en funktion visar hur långt en bil har kört, är derivatan bilens hastighet just då.",
+    "explanationJa": "{走|はし}った{距離|きょり}を{表|あらわ}す{関数|かんすう}なら、{導関数|どうかんすう}はその{瞬間|しゅんかん}の{車|くるま}の{速|はや}さです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad blir derivatan av 4x³ + 7?",
-    "options": [
-     "12x²",
-     "4x²",
-     "12x² + 7",
-     "3x²"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Koefficienten 4 är kvar, och derivatan blir 12x².",
-    "explanationJa": "{導関数|どうかんすう}は 12x² です。"
+    "statementSv": "En sekant går genom två punkter på grafen.",
+    "correct": true,
+    "explanationSv": "En sekant är en rät linje genom två punkter på grafen.",
+    "explanationJa": "{割線|かっせん}はグラフ{上|じょう}の{二|ふた}つの{点|てん}を{通|とお}る{直線|ちょくせん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vilken regel använder Nora när hon deriverar (3x + 1)⁵?",
+    "promptSv": "Vilken funktion har sig själv som derivata?",
     "options": [
-     "Kedjeregeln",
-     "Kvotregeln",
-     "Produktregeln",
-     "Ingen regel"
+     "eˣ",
+     "x³",
+     "sin x",
+     "2x"
     ],
     "correctIndex": 0,
-    "explanationSv": "Kedjeregeln är svårast: när man deriverar (3x + 1)⁵ …",
-    "explanationJa": "{合成関数|ごうせいかんすう}の{微分法|びぶんほう}を{使|つか}います。"
+    "explanationSv": "Exponentialfunktionen eˣ är speciell, eftersom derivatan är samma funktion igen.",
+    "explanationJa": "eˣ は{微分|びぶん}しても{同|おな}じ{関数|かんすう}になります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Nora kan reglerna för eˣ och sinus utantill.",
-    "correct": true,
-    "explanationSv": "– De reglerna kan jag utantill, säger hon till sin pappa.",
-    "explanationJa": "eˣ とサインの{規則|きそく}は{暗記|あんき}しています。"
+    "focus": "usage",
+    "promptSv": "Vilken regel använder man för att derivera x · sin x?",
+    "options": [
+     "Ingen regel behövs",
+     "Produktregeln",
+     "Man tar derivatorna gånger varandra",
+     "Man deriverar bara sin x"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När en funktion är en produkt av två funktioner, till exempel x · sin x, använder man produktregeln.",
+    "explanationJa": "x · sin x は{二|ふた}つの{関数|かんすう}の{積|せき}なので、{積|せき}の{微分法|びぶんほう}を{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Enligt pappan är det svåraste att hitta reglerna i formelsamlingen.",
+    "statementSv": "Talet 1 finns med i intervallet 0 < x < 1.",
     "correct": false,
-    "explanationSv": "Det svåra är att veta när man ska tillämpa vilken regel.",
-    "explanationJa": "{難|むずか}しいのは、どの{規則|きそく}をいつ{使|つか}うかを{判断|はんだん}することです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Derivatan av xⁿ är nxⁿ⁻¹, derivatan av eˣ är eˣ, derivatan av sin x är cos x och derivatan av cos x är −sin x.",
-    "source": "Nationalencyklopedin, uppslaget ”derivata”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Produktregeln: (fg)′ = f′g + fg′. Kvotregeln: (f/g)′ = (f′g − fg′)/g². Kedjeregeln: derivatan av f(g(x)) är f′(g(x)) · g′(x).",
-    "source": "Nationalencyklopedin, uppslaget ”derivata”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Där är ändpunkterna inte med, och varje punkt har andra punkter nära sig på båda sidor.",
+    "explanationJa": "{開区間|かいくかん}なので、{端|はし}の 0 と 1 は{含|ふく}まれません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att lära sig regler i matematik och om prov.",
+  "scenarioSv": "Ni pratar om förändring och hastighet i vardagen och i matematiken.",
   "discussionPoints": [
-   "Vilka regler i matematik kan du fortfarande utantill?",
-   "Fick du använda en formelsamling på prov i skolan?",
-   "Vad tycker du är svårast: att komma ihåg en regel eller att veta när man ska tillämpa den?",
-   "Hur säger man sinus och cosinus på japanska?"
+   "Vad ändras snabbt och vad ändras långsamt i din vardag?",
+   "Hur skulle du förklara skillnaden mellan medelhastighet och hastighet i ett visst ögonblick?",
+   "Vilka deriveringsregler tycker du är lättast att komma ihåg?",
+   "Var i naturen ser man saker som går upp och ner som en sinuskurva?"
   ]
  },
  "standard": 2
