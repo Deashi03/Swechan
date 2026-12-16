@@ -1,11 +1,11 @@
 {
  "id": "m.revir-och-territorium",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Revir och territorium",
  "titleJa": "{縄張|なわば}り",
- "descriptionSv": "Du lär dig vad ett revir är och hur fåglar och däggdjur visar och försvarar sina gränser med sång, trumning, lukt och hot.",
- "descriptionJa": "{縄張|なわば}りとは{何|なに}か、そして{鳥|とり}や{哺乳類|ほにゅうるい}がさえずり、ドラミング、におい、{威嚇|いかく}によって{境界|きょうかい}を{示|しめ}し、{守|まも}る{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig hur djur visar och försvarar sina revir med sång, lukt och märken, och hur de försvarar sig mot fiender.",
+ "descriptionJa": "{動物|どうぶつ}が、さえずりやにおい、{跡|あと}で{縄張|なわば}りを{示|しめ}して{守|まも}る{方法|ほうほう}や、{敵|てき}から{身|み}を{守|まも}る{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R05-A03-T06",
  "tags": [
   "natur",
@@ -13,7 +13,9 @@
   "beteende"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.jakt-och-fodosok"
+ ],
  "related": [],
  "recommendedOrder": 2700.6465,
  "words": [
@@ -62,9 +64,10 @@
   "titleSv": "Här bor jag!",
   "paragraphs": [
    "Det är en morgon i april. Johan och hans dotter Maja går en promenad i skogen. Överallt sjunger fåglar. – Det är revirsång, säger Johan. Hanen sjunger för att visa att det här är hans revir. Ett revir har en gräns, och den försvarar han mot andra hanar.",
-   "Från ett dött träd hörs ett snabbt ljud. Det är en hackspett. – Trumningen är hackspettens sätt att markera revir, säger Johan. Vid stigen sitter en koltrast. När en annan hane landar i närheten blir koltrasten hotfull och jagar bort inkräktaren.",
-   "Däggdjur använder ofta lukt i stället för ljud. Vid en stor sten ser Maja spillning. – Utter och räv lämnar spillning och urin på stenar, säger Johan. Vargar och lodjur doftmärker längs gränsen till reviret. På ett träd ser de djupa märken. – Här har en björn klöst, säger Johan.",
-   "– Är hela skogen björnens revir? frågar Maja. – Nej, svarar Johan. Björnens hemområde är mycket stort, och det delar den med andra björnar. Men vissa djur är mycket revirhävdande. En liten rödhake kan slåss för sitt lilla revir."
+   "Från ett dött träd hörs ett snabbt ljud. Det är en hackspett. – Trumningen är hackspettens sätt att markera revir, säger Johan. Vid stigen sitter en koltrast. När en annan hane landar i närheten blir koltrasten hotfull och jagar bort den andra hanen.",
+   "Däggdjur använder ofta lukt i stället för ljud. Vid en stor sten ser Maja spillning. – Utter och räv lämnar spillning på stenar, säger Johan. Vargar och lodjur doftmärker längs gränsen till reviret. På ett träd ser de djupa märken. – Här har en björn klöst, säger Johan.",
+   "– Är hela skogen björnens revir? frågar Maja. – Nej, svarar Johan. Björnens hemområde är mycket stort, och det delar den med andra björnar. Men vissa djur är mycket revirhävdande. En liten rödhake kan slåss för sitt lilla revir.",
+   "På vägen hem hittar Maja en igelkott i gräset. Igelkotten rullar ihop sig till en boll av taggar när hon kommer nära. – Så brukar den försvara sig mot rävar och hundar, säger Johan. Andra djur gör sig större i stället. En padda kan blåsa upp sig med luft, så att den blir svårare för en orm att svälja."
   ],
   "questions": [
    {
@@ -94,7 +97,7 @@
      "Den spelar död"
     ],
     "correctIndex": 2,
-    "explanationSv": "… koltrasten blir hotfull och jagar bort inkräktaren.",
+    "explanationSv": "När en annan hane landar i närheten blir koltrasten hotfull och jagar bort den andra hanen.",
     "explanationJa": "ほかのオスを{追|お}い{払|はら}います。"
    },
    {
@@ -129,48 +132,63 @@
     "correct": false,
     "explanationSv": "Björnens hemområde är mycket stort, och det delar den med andra björnar.",
     "explanationJa": "クマの{行動圏|こうどうけん}はほかのクマと{共有|きょうゆう}されています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q6",
+    "focus": "inference",
+    "statementSv": "En uppblåst padda är svårare för en orm att äta.",
+    "correct": true,
+    "explanationSv": "En padda kan blåsa upp sig med luft, så att den blir svårare för en orm att svälja.",
+    "explanationJa": "{体|からだ}をふくらませたヒキガエルは、ヘビが{飲|の}み{込|こ}みにくくなります。"
    }
   ],
   "factSources": [
    {
     "text": "Hos många tättingar sjunger hanen på våren för att hävda revir och locka till sig en hona.",
     "source": "Naturhistoriska riksmuseet (fågelsång)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Större hackspetten trummar med snabba slag på torra grenar för att markera revir och för att kommunicera med en partner.",
     "source": "Artdatabanken, SLU (större hackspett)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Uttrar och rävar lämnar spillning och urin på framträdande platser, vilket tolkas som doftmarkering. Vargar och lodjur doftmarkerar längs sina revir.",
     "source": "Svenska Jägareförbundet (viltfakta); Skandinaviska vargforskningsprojektet (SKANDULV)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Björnar klöser, biter och gnider sig mot träd, vilket forskare tolkar som ett sätt att lämna doftsignaler till andra björnar. Björnars hemområden är stora och går in i varandra.",
     "source": "Skandinaviska björnprojektet; Svenska Jägareförbundet (viltfakta) (björn)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Rödhaken försvarar sitt revir kraftigt mot andra rödhakar.",
     "source": "Artdatabanken, SLU (rödhake)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Igelkotten rullar ihop sig till en taggig boll när den känner sig hotad. Paddor kan blåsa upp kroppen med luft för att se större ut och bli svårare att svälja för ormar.",
+    "source": "Naturhistoriska riksmuseet (igelkott); Encyclopaedia Britannica, ”toad”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om revir hos djur och människor.",
+  "scenarioSv": "Ni pratar om djur, revir och försvar.",
   "discussionPoints": [
-   "Vilket sätt att markera revir tycker du är mest intressant?",
-   "Har du hört revirsång eller trumning i naturen?",
-   "Kan människor också vara revirhävdande? Ge ett exempel.",
-   "Har du något eget ”revir” hemma eller på jobbet?"
+   "Vilka fåglar hör du sjunga på våren där du bor?",
+   "Har du sett en igelkott rulla ihop sig?",
+   "Känner du till ett djur i Japan som är revirhävdande?",
+   "Finns det människor som markerar revir? Hur gör de?"
   ]
  },
  "standard": 2
