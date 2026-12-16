@@ -1,19 +1,21 @@
 {
  "id": "m.felsoka-en-apparat",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Felsöka en apparat",
- "titleJa": "{機器|きき}の{故障|こしょう}を{調|しら}べる",
- "descriptionSv": "Hur man tar reda på varför en apparat inte fungerar och berättar om det: vad som händer i elcentralen, hur man felsöker steg för steg, när man ska kontakta en elektriker eller en reparatör och vad garantin innebär.",
- "descriptionJa": "{機器|きき}が{動|うご}かない{理由|りゆう}の{調|しら}べ{方|かた}とその{説明|せつめい}のしかた：{分電盤|ぶんでんばん}で{何|なに}が{起|お}きるか、{一歩|いっぽ}ずつ{原因|げんいん}を{調|しら}べる{方法|ほうほう}、{電気工事士|でんきこうじし}や{修理工|しゅうりこう}に{連絡|れんらく}すべきとき、そして{保証|ほしょう}の{意味|いみ}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Från vattenkraft till felsökning",
+ "titleJa": "{水力発電|すいりょくはつでん}から{故障|こしょう}の{原因探|げんいんさが}しまで",
+ "descriptionSv": "Lär dig förklara hur el görs i ett vattenkraftverk och hur man letar efter felet när en apparat hemma inte fungerar.",
+ "descriptionJa": "{水力発電所|すいりょくはつでんしょ}でどう{電気|でんき}が{作|つく}られるか、そして{家|いえ}の{機器|きき}が{動|うご}かないときにどう{原因|げんいん}を{探|さが}すかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T02",
  "tags": [
-  "elektronik",
   "teknik",
-  "reparationer"
+  "el",
+  "energi"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.fjarrkontroller"
+ ],
  "related": [],
  "recommendedOrder": 3910.525,
  "words": [
@@ -59,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "När elen går",
+  "titleSv": "Elen från älven och felen i köket",
   "paragraphs": [
-   "En söndagsmorgon sätter Omar på kaffebryggaren. Plötsligt slocknar alla lampor i köket. Jordfelsbrytaren i elcentralen har löst ut. Omar fäller upp den igen, men efter några sekunder löser den ut på nytt.",
-   "Omar börjar felsöka. Han drar ur alla sladdar i köket och fäller upp jordfelsbrytaren. Nu fungerar strömmen. Sedan sätter han i en apparat i taget. När han sätter i kaffebryggaren går strömmen igen. Då kan han utesluta de andra apparaterna. Och det luktar bränt från kaffebryggaren.",
-   "Omars syster Lena läser till elektriker. Hon kommer över med en multimeter och mäter på kaffebryggaren. – Det är en kortslutning inne i bryggaren, säger hon. Den ska du inte använda mer. Hon kontrollerar också säkringarna, och alla är hela.",
-   "Samma dag krånglar Omars tvättmaskin. Displayen visar en felkod som han slår upp i bruksanvisningen. Han provar att starta om maskinen, och när det inte hjälper återställer han den till fabriksinställningarna. Efter det fungerar maskinen som vanligt.",
-   "Kaffebryggaren är bara ett år gammal, så den har fortfarande garanti. Omar lämnar in den i butiken där han köpte den. Butiken skickar den till en reparatör, som ska avgöra om den kan lagas eller om Omar får en ny."
+   "En stor del av elen i Sverige kommer från vattenkraft. De flesta stora vattenkraftverk ligger i norra Sverige, vid de långa älvarna som rinner från fjällen ner till havet.",
+   "I älven bygger man en damm, en hög och stark vägg som stänger av vattnet. Bakom dammen blir det en stor sjö, ett vattenmagasin. På våren fylls sjön med vatten från snön som smälter. På vintern, när man behöver mest el, släpper man ut vattnet genom kraftverket, och då blir det el.",
+   "Elen går sedan genom ledningar hela vägen till våra hem. En kall morgon kan man använda fjärrstart i mobilen för att sätta på värmaren i bilen redan vid frukosten. Men ibland går något fel. Om en apparat luktar bränt, ska man dra ur kontakten direkt. Om alla lampor i köket slocknar, kan det bero på en kortslutning i en sladd.",
+   "Att hitta felet kallas att felsöka. Man drar ur alla sladdar och sätter sedan i en apparat i taget. På så sätt kan man utesluta de apparater som fungerar, tills bara en är kvar.",
+   "Många moderna apparater visar en felkod på displayen när något är fel. I bruksanvisningen står det vad koden betyder. Om man inte kan lösa problemet själv, får man ringa en reparatör."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer när Omar sätter på kaffebryggaren?",
+    "promptSv": "Var ligger de flesta stora vattenkraftverk i Sverige?",
     "options": [
-     "Alla lampor i köket slocknar",
-     "Kaffet blir kallt",
-     "Tvättmaskinen startar",
-     "Brandvarnaren piper"
+     "I norra Sverige, vid älvarna",
+     "I städerna",
+     "Vid havet i söder",
+     "Under jorden i Stockholm"
     ],
     "correctIndex": 0,
-    "explanationSv": "Plötsligt slocknar alla lampor i köket.",
-    "explanationJa": "{台所|だいどころ}の{電気|でんき}が{全部|ぜんぶ}{消|き}えます。"
+    "explanationSv": "De flesta stora vattenkraftverk ligger i norra Sverige, vid de långa älvarna som rinner från fjällen ner till havet.",
+    "explanationJa": "{大|おお}きな{水力発電所|すいりょくはつでんしょ}の{多|おお}くは、スウェーデン{北部|ほくぶ}の{大|おお}きな{川|かわ}のそばにあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Hur kan Omar utesluta de andra apparaterna?",
-    "options": [
-     "Lena säger det till honom",
-     "Strömmen går bara när han sätter i kaffebryggaren",
-     "De andra apparaterna är nya",
-     "De andra apparaterna har garanti"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "När han sätter i kaffebryggaren går strömmen igen. Då kan han utesluta de andra apparaterna.",
-    "explanationJa": "コーヒーメーカーを{差|さ}し{込|こ}んだときだけ{電気|でんき}が{落|お}ちるので、ほかの{機器|きき}は{原因|げんいん}ではないとわかります。"
+    "focus": "detail",
+    "statementSv": "Man släpper ut mest vatten genom kraftverket på sommaren.",
+    "correct": false,
+    "explanationSv": "På vintern, när man behöver mest el, släpper man ut vattnet genom kraftverket, och då blir det el.",
+    "explanationJa": "{電気|でんき}が{一番|いちばん}{必要|ひつよう}な{冬|ふゆ}に、{水|みず}を{流|なが}して{発電|はつでん}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad hittar Lena med multimetern?",
+    "focus": "usage",
+    "promptSv": "Vad ska man göra om en apparat luktar bränt?",
     "options": [
-     "En trasig säkring",
-     "En kortslutning i bryggaren",
-     "Ett fel i elcentralen",
-     "En lös lampa"
+     "Sätta på den igen",
+     "Dra ur kontakten direkt",
+     "Använda fjärrstart",
+     "Bygga en damm"
     ],
     "correctIndex": 1,
-    "explanationSv": "– Det är en kortslutning inne i bryggaren, säger hon.",
-    "explanationJa": "コーヒーメーカーの{中|なか}のショートを{見|み}つけました。"
+    "explanationSv": "Om en apparat luktar bränt, ska man dra ur kontakten direkt.",
+    "explanationJa": "{焦|こ}げ{臭|くさ}いときは、すぐにプラグを{抜|ぬ}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Tvättmaskinen fungerar efter att Omar har återställt den.",
+    "focus": "inference",
+    "statementSv": "När man felsöker kan man hitta felet genom att prova en apparat i taget.",
     "correct": true,
-    "explanationSv": "Efter det fungerar maskinen som vanligt.",
-    "explanationJa": "{初期設定|しょきせってい}に{戻|もど}したあと、{洗濯機|せんたくき}はいつものように{動|うご}きます。"
+    "explanationSv": "På så sätt kan man utesluta de apparater som fungerar, tills bara en är kvar.",
+    "explanationJa": "{一台|いちだい}ずつ{試|ため}すと、{問題|もんだい}のない{機器|きき}を{除外|じょがい}できます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Omar måste själv betala för att få kaffebryggaren lagad.",
-    "correct": false,
-    "explanationSv": "Kaffebryggaren är bara ett år gammal, så den har fortfarande garanti.",
-    "explanationJa": "まだ{保証期間|ほしょうきかん}{中|ちゅう}なので、{自分|じぶん}で{払|はら}う{必要|ひつよう}はありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En jordfelsbrytare bryter strömmen om ström läcker ut, och den bör provas regelbundet med testknappen.",
-    "source": "Elsäkerhetsverket, sidan om jordfelsbrytare",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "promptSv": "Varför är en felkod bra?",
+    "options": [
+     "Den gör el av vatten",
+     "Den stänger av strömmen",
+     "Den ringer en reparatör",
+     "Den visar vilket fel det är"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I bruksanvisningen står det vad koden betyder.",
+    "explanationJa": "エラーコードの{意味|いみ}が{説明書|せつめいしょ}に{書|か}いてあるので、どんなエラーかがわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om apparater som har gått sönder och om hur man tar reda på vad som är fel.",
+  "scenarioSv": "Ni pratar om var elen kommer ifrån och vad ni gör när något går sönder.",
   "discussionPoints": [
-   "Har säkringen eller jordfelsbrytaren löst ut hemma hos dig? Vad gjorde du?",
-   "Vad gör du först när en apparat inte fungerar?",
-   "Lagar du hellre saker själv eller lämnar du dem till en reparatör?",
-   "Har du använt garantin någon gång? Hur gick det?"
+   "Var kommer elen ifrån i ditt land?",
+   "Har du varit med om en kortslutning eller ett strömavbrott? Vad hände?",
+   "Försöker du laga saker själv, eller ringer du en reparatör?",
+   "Vad tycker du om att bygga dammar i stora älvar?"
   ]
  },
  "standard": 2

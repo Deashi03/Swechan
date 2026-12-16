@@ -1,19 +1,21 @@
 {
  "id": "m.batterier-och-laddare",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Batterier och laddare",
  "titleJa": "{電池|でんち}と{充電器|じゅうでんき}",
- "descriptionSv": "Batterier i vardagen: hur man pratar om olika sorters batterier, hur man laddar och byter dem, hur man förstår vad säljaren säger i butiken och var man lämnar gamla batterier.",
- "descriptionJa": "{日常|にちじょう}の{電池|でんち}：いろいろな{種類|しゅるい}の{電池|でんち}の{言|い}い{方|かた}、{充電|じゅうでん}や{交換|こうかん}のしかた、{店|みせ}で{店員|てんいん}の{話|はなし}を{理解|りかい}するための{言葉|ことば}、そして{古|ふる}い{電池|でんち}をどこに{出|だ}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara skillnaden mellan olika sorters batterier, hur man laddar dem och hur man hanterar dem säkert.",
+ "descriptionJa": "いろいろな{電池|でんち}の{違|ちが}い、{充電|じゅうでん}のしかた、そして{電池|でんち}を{安全|あんぜん}に{扱|あつか}う{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T02",
  "tags": [
-  "elektronik",
   "teknik",
+  "el",
   "batterier"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.koppla-skala-och-loda"
+ ],
  "related": [],
  "recommendedOrder": 3910.5219,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Naoko och batterierna",
+  "titleSv": "Olika sorters batterier",
   "paragraphs": [
-   "Naoko jobbar som sjuksköterska och har långa dagar. På kvällen är mobilen nästan urladdad. Batteritiden har blivit kortare, och nu måste hon ladda den varje dag. Hon sätter den i laddaren på köksbänken.",
-   "– Batteriet har nog tappat kapacitet, säger hennes kollega Oskar dagen efter. Det är ett litiumjonbatteri, och efter några år rymmer det inte lika mycket ström. Du kan köpa en powerbank, eller en laddare som kan snabbladda. Då blir mobilen nästan fulladdad på en halvtimme.",
-   "På lördagen går Naoko till en elektronikbutik. Hon köper en ny laddare och en platta för trådlös laddning, så att hon bara behöver lägga mobilen på nattduksbordet. I samma butik köper hon batterier till fjärrkontrollen och en knappcell till sin klocka.",
-   "Säljaren frågar om hon vill ha engångsbatterier eller uppladdningsbara batterier. – Uppladdningsbara kostar mer, men du kan ladda dem många gånger, säger han. Naoko väljer uppladdningsbara.",
-   "Hemma öppnar hon batterifacket på fjärrkontrollen och tar ut de gamla batterierna. Hon lägger dem i en påse tillsammans med den gamla knappcellen. På måndagen lämnar hon påsen i batteriholken vid mataffären. Batterier ska återvinnas och får inte slängas bland vanliga sopor."
+   "Batterier finns i nästan allt vi använder: mobiler, klockor, leksaker och bilar. Men alla batterier är inte likadana. Den största skillnaden är om man kan ladda dem eller inte.",
+   "Ett engångsbatteri använder man tills det är slut, och sedan måste man byta det. Sådana batterier sitter ofta i fjärrkontroller och små lampor. Man öppnar batterifacket, tar ut de gamla batterierna och sätter i nya. Ett litet, runt och platt batteri, till exempel i en klocka eller en bilnyckel, kallas knappcell. Knappceller är farliga för små barn, som kan svälja dem.",
+   "Ett uppladdningsbart batteri kan man ladda hundratals gånger. Det kostar mer än ett engångsbatteri, men det blir billigare i längden. I mobiler, datorer och elbilar sitter ett litiumjonbatteri. Det är lätt och rymmer mycket energi, men det tål inte värme och slag så bra.",
+   "När ett batteri inte har någon ström kvar är det urladdat. När det är laddat så mycket det går är det fulladdat. Med en särskild laddare kan man snabbladda många mobiler på en halvtimme. Men om man alltid snabbladdar, kan batteriet tappa kraft snabbare med åren.",
+   "Den som bygger något själv med batterier, till exempel en byggsats till en liten radio, måste vända batterierna åt rätt håll. En felkoppling kan göra att apparaten inte fungerar eller att något går sönder. Gamla batterier ska inte slängas bland vanliga sopor, utan lämnas i en särskild låda, som ofta finns i butiker som säljer batterier."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför måste Naoko ladda mobilen varje dag?",
+    "promptSv": "Vad kallas ett litet, runt och platt batteri?",
     "options": [
-     "Hon har köpt en ny mobil",
-     "Hon jobbar på natten",
-     "Batteritiden har blivit kortare",
-     "Laddaren är trasig"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Batteritiden har blivit kortare, och nu måste hon ladda den varje dag.",
-    "explanationJa": "バッテリーの{持|も}ち{時間|じかん}が{短|みじか}くなったからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad säger Oskar om litiumjonbatteriet?",
-    "options": [
-     "Efter några år rymmer det inte lika mycket ström",
-     "Det går aldrig sönder",
-     "Det kan inte laddas",
-     "Det är billigt att byta"
+     "Knappcell",
+     "Engångsbatteri",
+     "Litiumjonbatteri",
+     "Batterifack"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det är ett litiumjonbatteri, och efter några år rymmer det inte lika mycket ström.",
-    "explanationJa": "{数年|すうねん}たつと、{前|まえ}ほど{電気|でんき}をためられなくなると{言|い}っています。"
+    "explanationSv": "Ett litet, runt och platt batteri, till exempel i en klocka eller en bilnyckel, kallas knappcell.",
+    "explanationJa": "{小|ちい}さくて{丸|まる}く{平|たい}らな{電池|でんち}は「knappcell（ボタン{電池|でんち}）」です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ett uppladdningsbart batteri blir dyrare i längden än ett engångsbatteri.",
+    "correct": false,
+    "explanationSv": "Det kostar mer än ett engångsbatteri, men det blir billigare i längden.",
+    "explanationJa": "{充電式|じゅうでんしき}の{電池|でんち}は{最初|さいしょ}は{高|たか}いですが、{長|なが}い{目|め}で{見|み}ると{安|やす}くなります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att en laddare kan snabbladda?",
+    "promptSv": "Vad säger man om en mobil som inte har någon ström kvar?",
     "options": [
-     "Den laddar utan sladd",
-     "Den laddar flera mobiler samtidigt",
-     "Den fungerar utan ström",
-     "Den laddar mycket snabbare än vanligt"
+     "Den är fulladdad",
+     "Den är urladdad",
+     "Den är uppladdningsbar",
+     "Den har en felkoppling"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Då blir mobilen nästan fulladdad på en halvtimme.",
-    "explanationJa": "{三十分|さんじゅっぷん}でほぼ{満充電|まんじゅうでん}になる、つまりふつうよりずっと{速|はや}く{充電|じゅうでん}できるということです。"
+    "correctIndex": 1,
+    "explanationSv": "När ett batteri inte har någon ström kvar är det urladdat.",
+    "explanationJa": "{電気|でんき}が{残|のこ}っていない{電池|でんち}は「urladdad（{充電|じゅうでん}が{切|き}れた）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Naoko köper engångsbatterier till fjärrkontrollen.",
-    "correct": false,
-    "explanationSv": "Naoko väljer uppladdningsbara.",
-    "explanationJa": "ナオコは{充電式|じゅうでんしき}の{電池|でんち}を{選|えら}びました。"
+    "focus": "inference",
+    "statementSv": "Det kan vara bättre för batteriet att inte alltid snabbladda.",
+    "correct": true,
+    "explanationSv": "Men om man alltid snabbladdar, kan batteriet tappa kraft snabbare med åren.",
+    "explanationJa": "いつも{急速充電|きゅうそくじゅうでん}すると、{電池|でんち}が{早|はや}く{弱|よわ}くなることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Naoko slänger inte de gamla batterierna i soporna.",
-    "correct": true,
-    "explanationSv": "På måndagen lämnar hon påsen i batteriholken vid mataffären.",
-    "explanationJa": "{古|ふる}い{電池|でんち}はスーパーの{回収|かいしゅう}ボックスに{入|い}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Förbrukade batterier ska lämnas till insamling, till exempel i en batteriholk eller på en återvinningscentral, och får inte slängas bland hushållssoporna.",
-    "source": "Naturvårdsverket, sidorna om batterier och insamling",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Mobiler och bärbara datorer har oftast litiumjonbatterier, som kan laddas många gånger.",
-    "source": "Nationalencyklopedin, uppslaget ”litiumjonbatteri”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Vad kan hända om man vänder batterierna åt fel håll i en byggsats?",
+    "options": [
+     "Batterierna blir fulladdade",
+     "Apparaten fungerar inte eller går sönder",
+     "Apparaten snabbladdar",
+     "Batterierna blir uppladdningsbara"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En felkoppling kan göra att apparaten inte fungerar eller att något går sönder.",
+    "explanationJa": "{誤配線|ごはいせん}があると、{機器|きき}が{動|うご}かなかったり{壊|こわ}れたりします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om batterier och laddare i vardagen.",
+  "scenarioSv": "Ni pratar om batterier och laddning i vardagen.",
   "discussionPoints": [
-   "Hur länge räcker batteriet i din mobil?",
-   "Använder du engångsbatterier eller uppladdningsbara batterier?",
-   "Var lämnar du gamla batterier där du bor?",
-   "Har du en powerbank? När använder du den?"
+   "Hur ofta laddar du din mobil? Brukar den bli urladdad?",
+   "Använder du uppladdningsbara batterier hemma?",
+   "Vad gör du med gamla batterier?",
+   "Har du byggt något själv med en byggsats? Vad var det?"
   ]
  },
  "standard": 2

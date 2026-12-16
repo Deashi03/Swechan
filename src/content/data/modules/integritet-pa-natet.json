@@ -1,19 +1,21 @@
 {
  "id": "m.integritet-pa-natet",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Integritet på nätet",
  "titleJa": "ネット{上|じょう}のプライバシー",
- "descriptionSv": "Du lär dig att tala om vilka spår du lämnar på nätet, hur du bestämmer vem som ser dina uppgifter och vilka rättigheter du har till dina personuppgifter.",
- "descriptionJa": "ネット{上|じょう}にどんな{跡|あと}を{残|のこ}しているか、{自分|じぶん}の{情報|じょうほう}を{誰|だれ}に{見|み}せるかをどう{決|き}めるか、{個人情報|こじんじょうほう}についてどんな{権利|けんり}があるかを{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara vilka spår man lämnar på nätet, hur information kan skyddas och vilka rättigheter man har till uppgifter om sig själv.",
+ "descriptionJa": "ネット{上|じょう}にどんな{跡|あと}を{残|のこ}すのか、{情報|じょうほう}をどう{守|まも}れるのか、そして{自分|じぶん}についての{情報|じょうほう}にどんな{権利|けんり}があるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T05",
  "tags": [
-  "datorer",
   "teknik",
-  "digital säkerhet"
+  "integritet",
+  "internet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.skadlig-programvara"
+ ],
  "related": [],
  "recommendedOrder": 3710.5167,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vad vet nätet om dig?",
+  "titleSv": "Ditt liv på nätet",
   "paragraphs": [
-   "Kenji ska söka jobb i Stockholm. Hans svenska vän Anna säger: – Sök på ditt eget namn först. Många arbetsgivare gör det. Kenji hittar bilder från en fest som han lade ut för tio år sedan. Det är en del av hans digitala fotavtryck.",
-   "Anna hjälper honom att gå igenom sekretessinställningarna. Nu är hans profil inte synlig för alla, bara för hans vänner. Han raderar också gamla inlägg. – Det du lägger ut kan finnas kvar länge, säger hon.",
-   "Sedan tittar de på mobilen. Flera appar spårar var Kenji är, och han delar sin position med alla i en träningsapp. Han har också en röstassistent som alltid har mikrofonen på. Uppgifterna används bland annat till riktad reklam. Det står i användarvillkoren, men Kenji har aldrig läst dem. Anna visar hur han kan neka cookies och när det kan vara bra att använda inkognitoläge.",
-   "Anna berättar att hennes pappa blev utsatt för en id-kapning. Någon använde hans namn och personnummer för att låna pengar på nätet. Han märkte det först när han fick ett brev om en kreditupplysning som han inte hade bett om. – Var försiktig med dina personuppgifter, säger Anna.",
-   "Enligt dataskyddsförordningen har alla rätt att få veta vilka uppgifter ett företag har om dem. Kenji ber ett företag om ett registerutdrag och blir förvånad över hur mycket det vet om honom. Nu tänker han mer på sin integritet på nätet."
+   "Allt vi gör på nätet lämnar spår. Bilder, kommentarer, sökningar och köp blir tillsammans vårt digitala fotavtryck. En del spår lämnar vi själva, men många lämnar vi utan att märka det.",
+   "Mobilen samlar mycket information. Många appar vill att man ska dela sin position, till exempel för att visa vädret där man är. En röstassistent lyssnar efter sitt namn hela tiden, och det man säger kan sparas. Det är bra att då och då kontrollera vad apparna får veta.",
+   "Information kan skyddas med kryptering. Då görs texten om med en hemlig nyckel, så att bara den som har rätt nyckel kan läsa den. Motsatsen är klartext. Ett lösenord som skickas i klartext kan läsas av vem som helst som får tag på det. Därför bör man också kryptera hårddisken i en dator som man bär med sig. En digital signatur bygger på samma idé: den visar vem som har skickat en fil och att ingen har ändrat den.",
+   "Om någon får tag på ens namn och personnummer kan det leda till id-kapning. Ett tecken på det kan vara en räkning för något som man aldrig har köpt.",
+   "I hela EU finns dataskyddsförordningen. Den säger hur företag och myndigheter får samla in och använda uppgifter om människor. Enligt den har man rätt att få veta vilka uppgifter som finns om en själv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hittar Kenji när han söker på sitt namn?",
+    "promptSv": "Vad gör kryptering med en text?",
     "options": [
-     "Ett nytt jobb",
-     "Annas profil",
-     "Ett brev från banken",
-     "Bilder från en fest"
+     "Gör den kortare",
+     "Skickar den till alla",
+     "Gör om den så att bara den med rätt nyckel kan läsa den",
+     "Sparar den på hårddisken"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Kenji hittar bilder från en fest som han lade ut för tio år sedan.",
-    "explanationJa": "{十年前|じゅうねんまえ}に{投稿|とうこう}したパーティーの{写真|しゃしん}を{見|み}つけます。"
+    "correctIndex": 2,
+    "explanationSv": "Då görs texten om med en hemlig nyckel, så att bara den som har rätt nyckel kan läsa den.",
+    "explanationJa": "{暗号化|あんごうか}は{秘密|ひみつ}の{鍵|かぎ}で{文章|ぶんしょう}を{変換|へんかん}し、{正|ただ}しい{鍵|かぎ}を{持|も}つ{人|ひと}だけが{読|よ}めるようにします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem kan se Kenjis profil efter ändringen?",
-    "options": [
-     "Alla",
-     "Bara arbetsgivare",
-     "Ingen",
-     "Bara hans vänner"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Nu är hans profil inte synlig för alla, bara för hans vänner.",
-    "explanationJa": "{友達|ともだち}だけが{見|み}られるようになりました。"
+    "statementSv": "Vi vet alltid om de spår som vi lämnar på nätet.",
+    "correct": false,
+    "explanationSv": "En del spår lämnar vi själva, men många lämnar vi utan att märka det.",
+    "explanationJa": "{多|おお}くの{跡|あと}は、{気|き}づかないうちに{残|のこ}しています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Hur märkte Annas pappa att något var fel?",
+    "focus": "usage",
+    "promptSv": "Vad kan vara ett tecken på id-kapning?",
     "options": [
-     "Banken ringde honom",
-     "Han såg det i tidningen",
-     "Han fick ett brev om en kreditupplysning",
-     "Hans mobil slutade fungera"
+     "Ett lösenord i klartext",
+     "En röstassistent",
+     "En krypterad hårddisk",
+     "En räkning för något man aldrig har köpt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han märkte det först när han fick ett brev om en kreditupplysning som han inte hade bett om.",
-    "explanationJa": "{頼|たの}んでいない{信用調査|しんようちょうさ}についての{手紙|てがみ}が{届|とど}いたからです。"
+    "correctIndex": 3,
+    "explanationSv": "Ett tecken på det kan vara en räkning för något som man aldrig har köpt.",
+    "explanationJa": "{買|か}ったことのない{物|もの}の{請求書|せいきゅうしょ}は、なりすましのサインかもしれません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji har läst alla användarvillkor noga.",
-    "correct": false,
-    "explanationSv": "Det står i användarvillkoren, men Kenji har aldrig läst dem. Anna visar hur han kan neka cookies och när det kan vara bra att använda inkognitoläge.",
-    "explanationJa": "ケンジは{利用規約|りようきやく}を{一度|いちど}も{読|よ}んだことがありません。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji får veta mer om vad ett företag vet om honom.",
+    "statementSv": "Det är en risk att skicka sitt lösenord i ett vanligt mejl utan kryptering.",
     "correct": true,
-    "explanationSv": "Kenji ber ett företag om ett registerutdrag och blir förvånad över hur mycket det vet om honom.",
-    "explanationJa": "{登録情報|とうろくじょうほう}の{開示|かいじ}を{求|もと}めて、{会社|かいしゃ}が{知|し}っていることを{知|し}りました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Enligt dataskyddsförordningen har man rätt att få veta vilka personuppgifter ett företag behandlar om en (registerutdrag).",
-    "source": "Dataskyddsförordningen, artikel 15; Integritetsskyddsmyndigheten (imy.se)",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "explanationSv": "Ett lösenord som skickas i klartext kan läsas av vem som helst som får tag på det.",
+    "explanationJa": "{暗号化|あんごうか}されていないパスワードは、{手|て}に{入|い}れた{人|ひと}なら{誰|だれ}でも{読|よ}めます。"
    },
    {
-    "text": "Den som blir kreditprövad får en kopia av kreditupplysningen, och en okänd kreditupplysning kan vara ett tecken på id-kapning.",
-    "source": "Kreditupplysningslagen; Polisen (polisen.se)",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad har man rätt till enligt dataskyddsförordningen?",
+    "options": [
+     "Att läsa andras mejl",
+     "Att slippa betala räkningar",
+     "Att stänga av andras appar",
+     "Att få veta vilka uppgifter som finns om en själv"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Enligt den har man rätt att få veta vilka uppgifter som finns om en själv.",
+    "explanationJa": "{自分|じぶん}についてどんな{情報|じょうほう}があるかを{知|し}る{権利|けんり}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om integritet och om vad man delar på nätet.",
+  "scenarioSv": "Ni pratar om vad ni delar på nätet och hur ni skyddar er.",
   "discussionPoints": [
-   "Har du någon gång sökt på ditt eget namn? Vad hittade du?",
-   "Delar du din position med någon? När och varför?",
-   "Har du en röstassistent hemma? Känns det tryggt?",
-   "Vad tänker du på innan du lägger ut en bild?"
+   "Delar du din position med någon? Varför eller varför inte?",
+   "Använder du en röstassistent? Vad tycker du om det?",
+   "Hur stort tror du att ditt digitala fotavtryck är?",
+   "Vad gör du för att skydda dina lösenord?"
   ]
  },
  "standard": 2

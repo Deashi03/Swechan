@@ -106152,19 +106152,21 @@
   {
    "id": "m.integritet-pa-natet",
    "contentVersion": 7,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-16",
    "titleSv": "Integritet på nätet",
    "titleJa": "ネット{上|じょう}のプライバシー",
-   "descriptionSv": "Du lär dig att tala om vilka spår du lämnar på nätet, hur du bestämmer vem som ser dina uppgifter och vilka rättigheter du har till dina personuppgifter.",
-   "descriptionJa": "ネット{上|じょう}にどんな{跡|あと}を{残|のこ}しているか、{自分|じぶん}の{情報|じょうほう}を{誰|だれ}に{見|み}せるかをどう{決|き}めるか、{個人情報|こじんじょうほう}についてどんな{権利|けんり}があるかを{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig förklara vilka spår man lämnar på nätet, hur information kan skyddas och vilka rättigheter man har till uppgifter om sig själv.",
+   "descriptionJa": "ネット{上|じょう}にどんな{跡|あと}を{残|のこ}すのか、{情報|じょうほう}をどう{守|まも}れるのか、そして{自分|じぶん}についての{情報|じょうほう}にどんな{権利|けんり}があるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A01-T05",
    "tags": [
-    "datorer",
     "teknik",
-    "digital säkerhet"
+    "integritet",
+    "internet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skadlig-programvara"
+   ],
    "related": [],
    "recommendedOrder": 3710.5167,
    "words": [
@@ -108468,19 +108470,20 @@
   {
    "id": "m.algoritmer",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Algoritmer",
    "titleJa": "アルゴリズム",
-   "descriptionSv": "Hur man beskriver hur en algoritm fungerar, från regler och instruktioner till flödesscheman och pseudokod, och hur man diskuterar automatiserade beslut och insyn i nyheter och samhälle.",
-   "descriptionJa": "アルゴリズムのしくみを{説明|せつめい}する{方法|ほうほう}を、ルールや{命令|めいれい}からフローチャートや{擬似|ぎじ}コードまで{学|まな}びます。また、ニュースや{社会|しゃかい}で{話題|わだい}になる{自動化|じどうか}された{決定|けってい}と{透明性|とうめいせい}について{話|はな}す{方法|ほうほう}も{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara vad en algoritm är, hur man planerar den steg för steg och varför man vill göra den snabbare.",
+   "descriptionJa": "アルゴリズムとは{何|なに}か、それを{一歩|いっぽ}ずつどう{計画|けいかく}するか、そしてなぜもっと{速|はや}くしたいのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "datorer"
+    "programmering"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.sokning-och-sortering"
+   ],
    "related": [],
    "recommendedOrder": 3810.5162,
    "words": [
@@ -108531,19 +108534,21 @@
   {
    "id": "m.tidskomplexitet",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tidskomplexitet",
    "titleJa": "{時間計算量|じかんけいさんりょう}",
-   "descriptionSv": "Hur man talar om hur snabbt ett program är och varför det blir långsamt: hur tiden växer när datamängden växer, hur man mäter och jämför algoritmer, och hur ett system görs större.",
-   "descriptionJa": "プログラムの{速|はや}さと、{遅|おそ}くなる{理由|りゆう}について{話|はな}す{方法|ほうほう}を{学|まな}びます。データが{増|ふ}えると{時間|じかん}がどう{増|ふ}えるか、アルゴリズムをどう{計|はか}って{比|くら}べるか、そしてシステムをどう{大|おお}きくするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva hur snabb en algoritm är när datamängden växer, och jämföra olika sätt som tiden kan växa på.",
+   "descriptionJa": "データが{増|ふ}えたときにアルゴリズムがどのくらい{速|はや}いかを{説明|せつめい}し、{時間|じかん}の{増|ふ}え{方|かた}のいろいろな{種類|しゅるい}を{比|くら}べられるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "datorer"
+    "programmering",
+    "algoritmer"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.algoritmer"
+   ],
    "related": [],
    "recommendedOrder": 3810.5172,
    "words": [
@@ -108594,19 +108599,20 @@
   {
    "id": "m.datakvalitet",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Datakvalitet",
    "titleJa": "データ{品質|ひんしつ}",
-   "descriptionSv": "Hur man beskriver fel och brister i data, till exempel uppgifter som saknas, är gamla eller skrivna på olika sätt, och hur man talar om att rensa och rätta data så att den går att lita på.",
-   "descriptionJa": "データの{誤|あやま}りや{欠陥|けっかん}を{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。たとえば、{抜|ぬ}けている{情報|じょうほう}、{古|ふる}くなった{情報|じょうほう}、ばらばらな{書|か}き{方|かた}の{情報|じょうほう}などです。また、データを{信頼|しんらい}できるものにするために、{整理|せいり}して{直|なお}すことについて{話|はな}す{方法|ほうほう}も{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara vad som gör data bra eller dålig, hur fel kommer in i uppgifter och hur man kontrollerar data innan man räknar med den.",
+   "descriptionJa": "データのよし{悪|あ}しを{決|き}めるもの、{情報|じょうほう}に{間違|まちが}いが{入|はい}る{理由|りゆう}、そして{計算|けいさん}する{前|まえ}にデータをどう{確認|かくにん}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "statistik"
+    "data"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.tidskomplexitet"
+   ],
    "related": [],
    "recommendedOrder": 3810.5177,
    "words": [
@@ -108657,19 +108663,20 @@
   {
    "id": "m.databearbetning",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Databearbetning",
    "titleJa": "データ{処理|しょり}",
-   "descriptionSv": "Hur man beskriver arbetet med data från insamling till resultat: att föra in, byta format, räkna ihop och skydda uppgifter, och hur man talar om data som delas öppet eller visas i samma stund som den skapas.",
-   "descriptionJa": "{収集|しゅうしゅう}から{結果|けっか}まで、データを{扱|あつか}う{作業|さぎょう}を{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。データの{取|と}り{込|こ}み、{形式|けいしき}の{変換|へんかん}、{合計|ごうけい}、{情報|じょうほう}の{保護|ほご}、そして{公開|こうかい}されるデータや、{作|つく}られたその{瞬間|しゅんかん}に{表示|ひょうじ}されるデータについて{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva stegen när man bearbetar data, från att ta in den till att visa resultatet, och vad man måste tänka på när datan handlar om människor.",
+   "descriptionJa": "データを{取|と}り{込|こ}んでから{結果|けっか}を{示|しめ}すまでの{処理|しょり}の{手順|てじゅん}と、{人|ひと}についてのデータを{扱|あつか}うときに{気|き}をつけることを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "statistik"
+    "data"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.datakvalitet"
+   ],
    "related": [],
    "recommendedOrder": 3810.5182,
    "words": [
@@ -108720,19 +108727,21 @@
   {
    "id": "m.visualisering-av-data",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Visualisering av data",
    "titleJa": "データの{可視化|かしか}",
-   "descriptionSv": "Hur man talar om att visa data i bilder: hur man ser trender och mönster, hur färger och diagram gör siffror tydliga, och hur man känner igen ett missvisande diagram och presenterar resultat för andra.",
-   "descriptionJa": "データを{図|ず}で{示|しめ}すことについて{話|はな}す{方法|ほうほう}を{学|まな}びます。{傾向|けいこう}やパターンの{見|み}つけ{方|かた}、{色|いろ}やグラフで{数字|すうじ}をわかりやすくする{方法|ほうほう}、そして{誤解|ごかい}を{招|まね}くグラフの{見分|みわ}け{方|かた}と、{結果|けっか}をほかの{人|ひと}に{発表|はっぴょう}する{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva olika sätt att visa data som bilder och välja ett sätt som passar det man vill visa.",
+   "descriptionJa": "データを{図|ず}で{表|あらわ}すいろいろな{方法|ほうほう}を{説明|せつめい}し、{示|しめ}したい{内容|ないよう}に{合|あ}った{方法|ほうほう}を{選|えら}べるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "statistik"
+    "data",
+    "diagram"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.databearbetning"
+   ],
    "related": [],
    "recommendedOrder": 3810.5188,
    "words": [
@@ -108783,19 +108792,21 @@
   {
    "id": "m.traningsdata",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Träningsdata",
    "titleJa": "{訓練|くんれん}データ",
-   "descriptionSv": "Hur en dator lär sig av exempel: varifrån träningsdata kommer, varför man märker data med rätt svar och vad som händer när data är för få, skeva eller innehåller personuppgifter.",
-   "descriptionJa": "コンピューターが{例|れい}から{学|まな}ぶしくみ：{訓練|くんれん}データはどこから{来|く}るのか、なぜデータに{正|ただ}しい{答|こた}えのラベルをつけるのか、そしてデータが{少|すく}なすぎたり{偏|かたよ}っていたり{個人情報|こじんじょうほう}を{含|ふく}んでいたりすると{何|なに}が{起|お}こるのかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en dator lär sig av exempel, varför datan måste vara bra och vad som händer när en text blir för lång för en språkmodell.",
+   "descriptionJa": "コンピューターが{例|れい}からどう{学|まな}ぶのか、なぜデータの{質|しつ}が{大切|たいせつ}なのか、そして{文章|ぶんしょう}が{言語|げんご}モデルにとって{長|なが}すぎるとどうなるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T05",
    "tags": [
-    "programmering",
-    "AI",
-    "maskininlärning"
+    "teknik",
+    "ai",
+    "data"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.visualisering-av-data"
+   ],
    "related": [],
    "recommendedOrder": 3810.5193,
    "words": [
@@ -108846,19 +108857,20 @@
   {
    "id": "m.modeller-och-parametrar",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Modeller och parametrar",
    "titleJa": "モデルとパラメーター",
-   "descriptionSv": "Vad en AI-modell är: hur den tar emot indata och ger utdata, hur den hittar samband och hur dess parametrar justeras, så att du kan förstå och förklara hur en modell gör förutsägelser.",
-   "descriptionJa": "AIモデルとは{何|なに}か：{入力|にゅうりょく}データを{受|う}け{取|と}って{出力|しゅつりょく}データを{出|だ}すしくみ、{関係|かんけい}を{見|み}つけるしくみ、パラメーターが{調整|ちょうせい}されるしくみを{学|まな}び、モデルがどのように{予測|よそく}するのかを{理解|りかい}して{説明|せつめい}できるようになります。",
+   "descriptionSv": "Lär dig förklara vad en AI-modell är, hur den tränas och vilka sorters uppgifter den kan lösa.",
+   "descriptionJa": "AIモデルとは{何|なに}か、どう{訓練|くんれん}されるのか、そしてどんな{種類|しゅるい}の{課題|かだい}を{解|と}けるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T05",
    "tags": [
-    "programmering",
-    "AI",
-    "maskininlärning"
+    "teknik",
+    "ai"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.traningsdata"
+   ],
    "related": [],
    "recommendedOrder": 3810.5198,
    "words": [
@@ -108909,19 +108921,20 @@
   {
    "id": "m.traning-och-validering",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Träning och validering",
    "titleJa": "{訓練|くんれん}と{検証|けんしょう}",
-   "descriptionSv": "Hur man tränar en modell steg för steg: hur data delas upp, vad som händer under träningen och hur man med validering och testdata kontrollerar att modellen verkligen har lärt sig.",
-   "descriptionJa": "モデルを{一歩|いっぽ}ずつ{訓練|くんれん}する{方法|ほうほう}：データをどう{分|わ}けるか、{訓練|くんれん}の{間|あいだ}に{何|なに}が{起|お}こるか、そして{検証|けんしょう}とテストデータでモデルが{本当|ほんとう}に{学|まな}んだかをどう{確|たし}かめるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en modell tränas och kontrolleras, och varför en modell som är bra på sina exempel ändå kan vara dålig på nya.",
+   "descriptionJa": "モデルをどう{訓練|くんれん}し{検証|けんしょう}するのか、そしてなぜ{学習|がくしゅう}した{例|れい}には{強|つよ}いモデルが{新|あたら}しい{例|れい}には{弱|よわ}いことがあるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T05",
    "tags": [
-    "programmering",
-    "AI",
-    "maskininlärning"
+    "teknik",
+    "ai"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.modeller-och-parametrar"
+   ],
    "related": [],
    "recommendedOrder": 3810.5203,
    "words": [
@@ -108972,19 +108985,20 @@
   {
    "id": "m.neurala-natverk",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Neurala nätverk",
    "titleJa": "ニューラルネットワーク",
-   "descriptionSv": "Hur ett neuralt nätverk är uppbyggt och hur det skiljer sig från hjärnan: hur neuroner i lager skickar tal till varandra, vad vikterna gör och varför stora nätverk kan vara svåra att förstå.",
-   "descriptionJa": "ニューラルネットワークのしくみと{脳|のう}との{違|ちが}い：{層|そう}になったニューロンがどのように{数|かず}を{送|おく}り{合|あ}うか、{重|おも}みは{何|なに}をするのか、そしてなぜ{大|おお}きなネットワークは{理解|りかい}しにくいのかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur ett neuralt nätverk är byggt, hur signaler går genom det och varför det kan lära sig fel saker.",
+   "descriptionJa": "ニューラルネットワークのしくみ、{信号|しんごう}がどう{伝|つた}わるか、そしてなぜ{間違|まちが}ったことを{学|まな}んでしまうことがあるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T05",
    "tags": [
-    "programmering",
-    "AI",
-    "maskininlärning"
+    "teknik",
+    "ai"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.traning-och-validering"
+   ],
    "related": [],
    "recommendedOrder": 3810.5208,
    "words": [
@@ -109035,19 +109049,20 @@
   {
    "id": "m.modellutvardering",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Modellutvärdering",
    "titleJa": "モデルの{評価|ひょうか}",
-   "descriptionSv": "Hur man utvärderar en modell och pratar om resultatet: vad olika mått visar, varför falsklarm och fel som modellen missar spelar roll, och hur man diskuterar om en modell är rättvis, förklarbar och tillförlitlig.",
-   "descriptionJa": "モデルを{評価|ひょうか}し、その{結果|けっか}について{話|はな}す{方法|ほうほう}：さまざまな{指標|しひょう}が{何|なに}を{示|しめ}すか、{誤報|ごほう}やモデルの{見落|みお}としがなぜ{問題|もんだい}になるか、そしてモデルが{公平|こうへい}で{説明可能|せつめいかのう}で{信頼|しんらい}できるかをどう{話|はな}し{合|あ}うかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur man mäter hur bra en AI-modell är, varför ett enda mått kan lura och varför det är viktigt att kunna förklara modellens beslut.",
+   "descriptionJa": "AIモデルのよさをどう{測|はか}るか、なぜ{一|ひと}つの{指標|しひょう}だけでは{誤解|ごかい}することがあるのか、そしてなぜモデルの{判断|はんだん}を{説明|せつめい}できることが{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T05",
    "tags": [
-    "programmering",
-    "AI",
-    "maskininlärning"
+    "teknik",
+    "ai"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.neurala-natverk"
+   ],
    "related": [],
    "recommendedOrder": 3810.5255,
    "words": [
@@ -109930,18 +109945,17 @@
    "bodyFile": "transistorer-och-kopplingsscheman.json"
   },
   {
-   "id": "m.fo-214",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Elektriska grundkomponenter, fortsättning 3 (utkast)",
-   "titleJa": "{回路図|かいろず}",
-   "descriptionSv": "Hur man läser ett kopplingsschema och bygger efter det: vad symbolerna betyder, hur man provar en krets innan man löder, vad färgerna på ledningarna visar och varför man alltid kontrollerar kopplingen mot schemat innan strömmen slås på.",
-   "descriptionJa": "{回路図|かいろず}の{読|よ}み{方|かた}と、それに{従|したが}った{組|く}み{立|た}て{方|かた}：{記号|きごう}の{意味|いみ}、はんだ{付|づ}けの{前|まえ}に{回路|かいろ}を{試|ため}す{方法|ほうほう}、{電線|でんせん}の{色|いろ}が{示|しめ}すこと、そして{電気|でんき}を{入|い}れる{前|まえ}に{必|かなら}ず{回路図|かいろず}と{見比|みくら}べる{理由|りゆう}を{学|まな}びます。",
+   "id": "m.koppla-skala-och-loda",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Koppla, skala och löda",
+   "titleJa": "つなぐ、むく、はんだ{付|づ}けする",
+   "descriptionSv": "Lär dig förklara hur man kopplar ihop en enkel krets, vilka verktyg man använder och varför elen i ett hus kräver en elektriker.",
+   "descriptionJa": "{簡単|かんたん}な{回路|かいろ}をどうつなぐか、どんな{道具|どうぐ}を{使|つか}うか、そしてなぜ{家|いえ}の{電気|でんき}には{電気工事士|でんきこうじし}が{必要|ひつよう}なのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T01",
    "tags": [
-    "el",
     "teknik",
-    "utbildning"
+    "el"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -109990,24 +110004,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-214.json"
+   "bodyFile": "koppla-skala-och-loda.json"
   },
   {
    "id": "m.batterier-och-laddare",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Batterier och laddare",
    "titleJa": "{電池|でんち}と{充電器|じゅうでんき}",
-   "descriptionSv": "Batterier i vardagen: hur man pratar om olika sorters batterier, hur man laddar och byter dem, hur man förstår vad säljaren säger i butiken och var man lämnar gamla batterier.",
-   "descriptionJa": "{日常|にちじょう}の{電池|でんち}：いろいろな{種類|しゅるい}の{電池|でんち}の{言|い}い{方|かた}、{充電|じゅうでん}や{交換|こうかん}のしかた、{店|みせ}で{店員|てんいん}の{話|はなし}を{理解|りかい}するための{言葉|ことば}、そして{古|ふる}い{電池|でんち}をどこに{出|だ}すかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara skillnaden mellan olika sorters batterier, hur man laddar dem och hur man hanterar dem säkert.",
+   "descriptionJa": "いろいろな{電池|でんち}の{違|ちが}い、{充電|じゅうでん}のしかた、そして{電池|でんち}を{安全|あんぜん}に{扱|あつか}う{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
+    "el",
     "batterier"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.koppla-skala-och-loda"
+   ],
    "related": [],
    "recommendedOrder": 3910.5219,
    "words": [
@@ -110058,19 +110074,20 @@
   {
    "id": "m.strombrytare-och-sensorer",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Strömbrytare och sensorer",
    "titleJa": "スイッチとセンサー",
-   "descriptionSv": "Hur man pratar om knappar, strömbrytare och sensorer: hur man sätter på och stänger av saker hemma, vad olika knappar och lägen betyder och hur sensorer och skydd fungerar i en bostad och på en arbetsplats.",
-   "descriptionJa": "ボタン、スイッチ、センサーの{話|はな}し{方|かた}：{家|いえ}で{電源|でんげん}を{入|い}れたり{切|き}ったりする{言|い}い{方|かた}、いろいろなボタンやモードの{意味|いみ}、そして{住|す}まいや{職場|しょくば}でセンサーや{安全装置|あんぜんそうち}がどう{働|はたら}くかを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva olika sätt att sätta på, stänga av och styra apparater och lampor, både med handen och automatiskt.",
+   "descriptionJa": "{手|て}で、または{自動|じどう}で、{機器|きき}や{照明|しょうめい}をつけたり{切|き}ったり{操作|そうさ}したりするいろいろな{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
-    "vardag"
+    "el"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.batterier-och-laddare"
+   ],
    "related": [],
    "recommendedOrder": 3910.5224,
    "words": [
@@ -110121,19 +110138,20 @@
   {
    "id": "m.kretskort",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Kretskort",
    "titleJa": "{回路基板|かいろきばん}",
-   "descriptionSv": "Vad som finns inuti en apparat och hur man pratar om att bygga och laga elektronik: delarna på ett kretskort, verktygen och arbetet vid en arbetsbänk, säkerhet vid arbetet och vad som händer med gammal elektronik.",
-   "descriptionJa": "{機器|きき}の{中|なか}に{何|なに}があるか、そして{電子機器|でんしきき}を{作|つく}ったり{直|なお}したりすることについての{話|はな}し{方|かた}：{回路基板|かいろきばん}の{部品|ぶひん}、{作業台|さぎょうだい}での{道具|どうぐ}と{作業|さぎょう}、{作業|さぎょう}の{安全|あんぜん}、{古|ふる}い{電子機器|でんしきき}がどうなるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva hur ett kretskort är byggt, hur man monterar komponenter på det och hur man skyddar både komponenterna och sig själv.",
+   "descriptionJa": "{回路基板|かいろきばん}のつくり、{部品|ぶひん}の{取|と}り{付|つ}け{方|かた}、そして{部品|ぶひん}と{自分|じぶん}{自身|じしん}をどう{守|まも}るかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
-    "arbete"
+    "elektronik"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.strombrytare-och-sensorer"
+   ],
    "related": [],
    "recommendedOrder": 3910.5229,
    "words": [
@@ -110184,19 +110202,20 @@
   {
    "id": "m.skarmar-och-indikatorer",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Skärmar och indikatorer",
-   "titleJa": "{画面|がめん}と{表示灯|ひょうじとう}",
-   "descriptionSv": "Hur man förstår och beskriver det som apparater visar: skärmar och displayer, lampor som lyser eller blinkar, symboler och mätare, och hur man tar reda på vad en lampa eller en symbol betyder.",
-   "descriptionJa": "{機器|きき}が{表示|ひょうじ}するものの{理解|りかい}と{説明|せつめい}：{画面|がめん}やディスプレイ、{光|ひか}ったり{点滅|てんめつ}したりするランプ、{記号|きごう}やメーター、そしてランプや{記号|きごう}の{意味|いみ}の{調|しら}べ{方|かた}を{学|まな}びます。",
+   "titleJa": "{画面|がめん}とインジケーター",
+   "descriptionSv": "Lär dig förstå och förklara vad lampor, displayer och symboler på apparater betyder, och vad man kan göra när något visar fel.",
+   "descriptionJa": "{機器|きき}のランプ、ディスプレイ、{記号|きごう}が{何|なに}を{意味|いみ}するかを{理解|りかい}して{説明|せつめい}し、{何|なに}かがおかしいときにどうすればよいかがわかるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
-    "vardag"
+    "elektronik"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kretskort"
+   ],
    "related": [],
    "recommendedOrder": 3910.5234,
    "words": [
@@ -110247,19 +110266,20 @@
   {
    "id": "m.hogtalare-och-mikrofoner",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Högtalare och mikrofoner",
    "titleJa": "スピーカーとマイク",
-   "descriptionSv": "Hur man pratar om ljudutrustning: högtalare, mikrofoner och hörlurar, vanliga ljudproblem och hur man löser dem, och vad en ljudtekniker gör på en konferens eller en konsert.",
-   "descriptionJa": "{音響機器|おんきょうきき}についての{話|はな}し{方|かた}：スピーカー、マイク、イヤホン・ヘッドホン、よくある{音|おと}のトラブルとその{直|なお}し{方|かた}、そして{会議|かいぎ}やコンサートで{音響|おんきょう}エンジニアが{何|なに}をするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur ljud går från en mikrofon till en högtalare, vad som kan gå fel och hur man löser det.",
+   "descriptionJa": "{音|おと}がマイクからスピーカーまでどう{伝|つた}わるか、どんな{問題|もんだい}が{起|お}こりうるか、そしてそれをどう{解決|かいけつ}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
-    "ljud",
-    "teknik"
+    "teknik",
+    "ljud"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skarmar-och-indikatorer"
+   ],
    "related": [],
    "recommendedOrder": 3910.524,
    "words": [
@@ -110310,19 +110330,20 @@
   {
    "id": "m.fjarrkontroller",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Fjärrkontroller",
    "titleJa": "リモコン",
-   "descriptionSv": "Hur man pratar om att styra apparater på avstånd: fjärrkontroller och deras knappar, tv-tittande hemma, vad man gör när fjärrkontrollen inte fungerar och andra saker som man styr med en kontroll eller en app.",
-   "descriptionJa": "{離|はな}れたところから{機器|きき}を{操作|そうさ}することについての{話|はな}し{方|かた}：リモコンとそのボタン、{家|いえ}でのテレビの{見方|みかた}、リモコンが{動|うご}かないときにすること、そしてコントローラーやアプリで{操作|そうさ}するほかの{物|もの}について{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva hur man styr tv och andra apparater på avstånd, och förklara varför en fjärrkontroll ibland inte fungerar.",
+   "descriptionJa": "テレビやほかの{機器|きき}を{離|はな}れたところからどう{操作|そうさ}するかを{説明|せつめい}し、リモコンが{動|うご}かないことがある{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
-    "hemma"
+    "vardag"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hogtalare-och-mikrofoner"
+   ],
    "related": [],
    "recommendedOrder": 3910.5245,
    "words": [
@@ -110373,19 +110394,21 @@
   {
    "id": "m.felsoka-en-apparat",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Felsöka en apparat",
-   "titleJa": "{機器|きき}の{故障|こしょう}を{調|しら}べる",
-   "descriptionSv": "Hur man tar reda på varför en apparat inte fungerar och berättar om det: vad som händer i elcentralen, hur man felsöker steg för steg, när man ska kontakta en elektriker eller en reparatör och vad garantin innebär.",
-   "descriptionJa": "{機器|きき}が{動|うご}かない{理由|りゆう}の{調|しら}べ{方|かた}とその{説明|せつめい}のしかた：{分電盤|ぶんでんばん}で{何|なに}が{起|お}きるか、{一歩|いっぽ}ずつ{原因|げんいん}を{調|しら}べる{方法|ほうほう}、{電気工事士|でんきこうじし}や{修理工|しゅうりこう}に{連絡|れんらく}すべきとき、そして{保証|ほしょう}の{意味|いみ}を{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från vattenkraft till felsökning",
+   "titleJa": "{水力発電|すいりょくはつでん}から{故障|こしょう}の{原因探|げんいんさが}しまで",
+   "descriptionSv": "Lär dig förklara hur el görs i ett vattenkraftverk och hur man letar efter felet när en apparat hemma inte fungerar.",
+   "descriptionJa": "{水力発電所|すいりょくはつでんしょ}でどう{電気|でんき}が{作|つく}られるか、そして{家|いえ}の{機器|きき}が{動|うご}かないときにどう{原因|げんいん}を{探|さが}すかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A03-T02",
    "tags": [
-    "elektronik",
     "teknik",
-    "reparationer"
+    "el",
+    "energi"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.fjarrkontroller"
+   ],
    "related": [],
    "recommendedOrder": 3910.525,
    "words": [
@@ -112276,19 +112299,20 @@
   {
    "id": "m.elverktyg",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Elverktyg",
    "titleJa": "{電動工具|でんどうこうぐ}",
-   "descriptionSv": "Hur man talar om elverktyg när man köper, hyr och använder dem: vad maskinerna och deras delar heter, hur de får ström och hur man följer enkla säkerhetsregler.",
-   "descriptionJa": "{電動工具|でんどうこうぐ}を{買|か}ったり、{借|か}りたり、{使|つか}ったりするときの{話|はな}し{方|かた}を{学|まな}びます。{機械|きかい}とその{部品|ぶひん}の{名前|なまえ}、{電気|でんき}のとり{方|かた}、そして{簡単|かんたん}な{安全|あんぜん}のルールを{守|まも}る{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en borrmaskin och en skruvdragare är byggda och används, och vad man behöver för att arbeta säkert och noga i verkstaden.",
+   "descriptionJa": "{電動|でんどう}ドリルや{電動|でんどう}ドライバーのしくみと{使|つか}い{方|かた}、そして{作業場|さぎょうば}で{安全|あんぜん}に{正確|せいかく}に{作業|さぎょう}するために{必要|ひつよう}なものを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
-    "verktyg",
-    "verkstad",
-    "teknik"
+    "teknik",
+    "verktyg"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.fo-149"
+   ],
    "related": [],
    "recommendedOrder": 4010.5155,
    "words": [
@@ -112339,19 +112363,20 @@
   {
    "id": "m.matverktyg",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Mätverktyg",
    "titleJa": "{測定工具|そくていこうぐ}",
-   "descriptionSv": "Hur man mäter och kontrollerar mått i verkstaden och på bygget: vad de vanliga mätverktygen heter, hur man läser av dem och hur man talar om exakta mått och raka linjer.",
-   "descriptionJa": "{作業場|さぎょうば}や{建築現場|けんちくげんば}で{寸法|すんぽう}を{測|はか}り、{確|たし}かめる{方法|ほうほう}を{学|まな}びます。よく{使|つか}う{測定工具|そくていこうぐ}の{名前|なまえ}、{目盛|めも}りの{読|よ}み{方|かた}、{正確|せいかく}な{寸法|すんぽう}やまっすぐな{線|せん}についての{話|はな}し{方|かた}を{学|まな}びます。",
+   "descriptionSv": "Lär dig välja rätt verktyg för att mäta och markera när du bygger något, och förklara varför man ska mäta noggrant.",
+   "descriptionJa": "ものを{作|つく}るときに{測|はか}ったり{印|しるし}をつけたりするための{正|ただ}しい{道具|どうぐ}を{選|えら}び、なぜ{正確|せいかく}に{測|はか}るべきなのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
-    "verktyg",
-    "verkstad",
-    "mätning"
+    "teknik",
+    "verktyg"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.elverktyg"
+   ],
    "related": [],
    "recommendedOrder": 4010.5266,
    "words": [
@@ -112400,21 +112425,23 @@
    "bodyFile": "matverktyg.json"
   },
   {
-   "id": "m.fo-271",
-   "contentVersion": 2,
-   "updatedAt": "2026-11-25",
-   "titleSv": "Borrning och sågning (utkast)",
+   "id": "m.borra-och-saga",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Borrning och sågning",
    "titleJa": "{穴|あな}あけと{切断|せつだん}",
-   "descriptionSv": "Hur man berättar om att borra och såga: vilka sågar som passar för trä och metall, hur man gör hål som skruven sitter bra i och hur man håller fast arbetet medan man arbetar.",
-   "descriptionJa": "{穴|あな}をあけたり、のこぎりで{切|き}ったりすることについて{話|はな}す{方法|ほうほう}を{学|まな}びます。{木|き}や{金属|きんぞく}に{合|あ}うのこぎりの{種類|しゅるい}、ねじがしっかり{留|と}まる{穴|あな}のあけ{方|かた}、{作業中|さぎょうちゅう}に{材料|ざいりょう}を{固定|こてい}する{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig välja rätt såg för olika arbeten och förklara hur man borrar och skruvar i trä utan att det spricker.",
+   "descriptionJa": "いろいろな{作業|さぎょう}に{合|あ}ったのこぎりを{選|えら}び、{木|き}を{割|わ}らずに{穴|あな}をあけたりねじを{締|し}めたりする{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
+    "teknik",
     "verktyg",
-    "verkstad",
     "trä"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.matverktyg"
+   ],
    "related": [],
    "recommendedOrder": 4010.5271,
    "words": [
@@ -112460,7 +112487,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-271.json"
+   "bodyFile": "borra-och-saga.json"
   },
   {
    "id": "m.slipning-och-polering",
@@ -113849,18 +113876,17 @@
    "bodyFile": "konstruktionsandringar.json"
   },
   {
-   "id": "m.fo-260",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Grund och fundament (utkast)",
+   "id": "m.husgrund-och-fundament",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Grund och fundament",
    "titleJa": "{基礎|きそ}と{土台|どだい}",
-   "descriptionSv": "Vad ett hus står på: olika sorters grund, hur marken förbereds innan man bygger och vilka problem med fukt och mark som en besiktning kan hitta.",
-   "descriptionJa": "{家|いえ}が{何|なに}の{上|うえ}に{建|た}っているか：いろいろな{基礎|きそ}の{種類|しゅるい}、{建|た}てる{前|まえ}の{地面|じめん}の{準備|じゅんび}、そして{住宅|じゅうたく}{検査|けんさ}で{見|み}つかる{湿気|しっけ}や{地盤|じばん}の{問題|もんだい}について{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva olika sorters husgrunder, hur man bygger en grund och varför marken under huset spelar roll.",
+   "descriptionJa": "いろいろな{家|いえ}の{基礎|きそ}の{種類|しゅるい}、{基礎|きそ}の{作|つく}り{方|かた}、そして{家|いえ}の{下|した}の{地面|じめん}がなぜ{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A05-T01",
    "tags": [
-    "bygg",
-    "hus",
-    "teknik"
+    "teknik",
+    "bygg"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -113909,7 +113935,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-260.json"
+   "bodyFile": "husgrund-och-fundament.json"
   },
   {
    "id": "m.barande-vaggar",

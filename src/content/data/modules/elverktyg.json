@@ -1,19 +1,20 @@
 {
  "id": "m.elverktyg",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Elverktyg",
  "titleJa": "{電動工具|でんどうこうぐ}",
- "descriptionSv": "Hur man talar om elverktyg när man köper, hyr och använder dem: vad maskinerna och deras delar heter, hur de får ström och hur man följer enkla säkerhetsregler.",
- "descriptionJa": "{電動工具|でんどうこうぐ}を{買|か}ったり、{借|か}りたり、{使|つか}ったりするときの{話|はな}し{方|かた}を{学|まな}びます。{機械|きかい}とその{部品|ぶひん}の{名前|なまえ}、{電気|でんき}のとり{方|かた}、そして{簡単|かんたん}な{安全|あんぜん}のルールを{守|まも}る{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en borrmaskin och en skruvdragare är byggda och används, och vad man behöver för att arbeta säkert och noga i verkstaden.",
+ "descriptionJa": "{電動|でんどう}ドリルや{電動|でんどう}ドライバーのしくみと{使|つか}い{方|かた}、そして{作業場|さぎょうば}で{安全|あんぜん}に{正確|せいかく}に{作業|さぎょう}するために{必要|ひつよう}なものを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T02",
  "tags": [
-  "verktyg",
-  "verkstad",
-  "teknik"
+  "teknik",
+  "verktyg"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.fo-149"
+ ],
  "related": [],
  "recommendedOrder": 4010.5155,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kenji köper sitt första elverktyg",
+  "titleSv": "Elverktyg i verkstaden",
   "paragraphs": [
-   "Kenji och Saki har flyttat till en lägenhet i Göteborg. De ska sätta upp hyllor och lampor, och Kenji vill köpa sitt första elverktyg. I byggvaruhuset frågar han en säljare om råd.",
-   "– Vill du ha en borrmaskin eller en skruvdragare? frågar säljaren. Med borrmaskinen gör du hål i väggen, och med skruvdragaren skruvar du i skruvarna. Kenji väljer en sladdlös modell som går på batteri. Batteriet är uppladdningsbart, och laddaren följer med.",
-   "Säljaren visar hur man öppnar chucken och sätter i en borr. Sedan visar hon en ask med bits för olika skruvar. – Tryck lätt på avtryckaren först, säger hon. Då är varvtalet lågt och borren glider inte.",
-   "Saki vill göra golvet i hallen fint, men en maskin för golv är dyr. – Den kan ni hyra här för en dag, säger säljaren. Maskinen har en sladd och hög effekt, så ni behöver nog också en förlängningssladd.",
-   "Hemma läser Kenji säkerhetsinstruktionerna. ”Ta ut batteriet eller dra ur sladden innan du byter borr”, står det. Efter en timme sitter hyllorna uppe, och Saki är glad."
+   "Ett elverktyg är ett verktyg som drivs av el, antingen från ett batteri eller via en sladd från ett eluttag. Elverktyg gör arbetet snabbare än verktyg som man bara använder med handen, men de kräver också mer kunskap om säkerhet.",
+   "De två vanligaste elverktygen i ett hem är borrmaskinen och skruvdragaren. Med borrmaskinen gör man hål, till exempel i en vägg. Med skruvdragaren skruvar man i och skruvar ur skruvar. Längst fram på båda maskinerna sitter en chuck. Den håller fast borren eller ett bits. Ett bits är en kort spets som passar skruvens huvud.",
+   "Man startar maskinen med avtryckaren, som sitter under motorn där pekfingret ligger. Ju mer man trycker, desto snabbare går maskinen. När man släpper avtryckaren stannar den. Det är en viktig säkerhetsfunktion.",
+   "Om maskinen har sladd och uttaget sitter långt bort, behöver man en förlängningssladd. Den ska inte ligga där någon kan gå på den.",
+   "Elverktygen räcker inte ensamma. En sak som man ska borra i måste sitta stilla, och därför spänner man ofta fast den i ett skruvstycke. Man vrider på ett handtag tills saken sitter fast. Innan man börjar behöver man också mätverktyg, till exempel en linjal och ett vattenpass, så att hålet hamnar på rätt plats."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör man med skruvdragaren enligt säljaren?",
+    "promptSv": "Vad gör chucken på en borrmaskin?",
     "options": [
-     "Gör hål i väggen",
-     "Skruvar i skruvarna",
-     "Slipar golvet",
-     "Laddar batteriet"
+     "Den håller fast borren",
+     "Den startar motorn",
+     "Den mäter hålet",
+     "Den laddar batteriet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Med borrmaskinen gör du hål i väggen, och med skruvdragaren skruvar du i skruvarna.",
-    "explanationJa": "{電動|でんどう}ドライバーでねじを{締|し}めます。"
+    "correctIndex": 0,
+    "explanationSv": "Den håller fast borren eller ett bits.",
+    "explanationJa": "チャックはドリルの{刃|は}やビットを{固定|こてい}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken sorts modell väljer Kenji?",
-    "options": [
-     "En modell med lång sladd",
-     "En gammal modell utan motor",
-     "En modell som man hyr",
-     "En sladdlös modell med batteri"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Kenji väljer en sladdlös modell som går på batteri.",
-    "explanationJa": "バッテリーで{動|うご}くコードレスのモデルです。"
+    "statementSv": "Maskinen stannar när man släpper avtryckaren.",
+    "correct": true,
+    "explanationSv": "När man släpper avtryckaren stannar den.",
+    "explanationJa": "トリガーを{離|はな}すと{機械|きかい}は{止|と}まります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ska man först trycka lätt på avtryckaren?",
+    "focus": "usage",
+    "promptSv": "Vad behöver man om uttaget sitter långt bort?",
     "options": [
-     "Då laddas batteriet",
-     "Då är varvtalet lågt och borren glider inte",
-     "Då öppnas chucken",
-     "Då blir maskinen tystare för grannarna"
+     "Ett skruvstycke",
+     "Ett bits",
+     "En förlängningssladd",
+     "Ett vattenpass"
     ],
-    "correctIndex": 1,
-    "explanationSv": "– Tryck lätt på avtryckaren först, säger hon. Då är varvtalet lågt och borren glider inte.",
-    "explanationJa": "{回転数|かいてんすう}が{低|ひく}く、ドリルが{滑|すべ}らないからです。"
+    "correctIndex": 2,
+    "explanationSv": "Om maskinen har sladd och uttaget sitter långt bort, behöver man en förlängningssladd.",
+    "explanationJa": "コンセントが{遠|とお}いときは{延長|えんちょう}コードが{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Saki och Kenji köper maskinen för golvet.",
-    "correct": false,
-    "explanationSv": "– Den kan ni hyra här för en dag, säger säljaren.",
-    "explanationJa": "{床用|ゆかよう}の{研磨機|けんまき}は{買|か}わずに、{一日|いちにち}{借|か}りることができます。"
+    "focus": "inference",
+    "statementSv": "Ett skruvstycke gör att man kan arbeta med båda händerna.",
+    "correct": true,
+    "explanationSv": "En sak som man ska borra i måste sitta stilla, och därför spänner man ofta fast den i ett skruvstycke.",
+    "explanationJa": "{万力|まんりき}が{材料|ざいりょう}を{押|お}さえるので、{手|て}で{持|も}たなくてもよくなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Maskinen för golvet behöver ström från ett eluttag.",
-    "correct": true,
-    "explanationSv": "Maskinen har en sladd och hög effekt, så ni behöver nog också en förlängningssladd.",
-    "explanationJa": "コードがあるので、コンセントの{電気|でんき}が{必要|ひつよう}です。"
+    "promptSv": "Varför använder man mätverktyg innan man borrar?",
+    "options": [
+     "För att maskinen ska gå snabbare",
+     "För att batteriet ska räcka längre",
+     "För att borren ska sitta fast",
+     "För att hålet ska hamna på rätt plats"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Innan man börjar behöver man också mätverktyg, till exempel en linjal och ett vattenpass, så att hålet hamnar på rätt plats.",
+    "explanationJa": "{穴|あな}を{正|ただ}しい{位置|いち}にあけるために、{先|さき}に{測|はか}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om elverktyg hemma och på jobbet.",
+  "scenarioSv": "Ni pratar om verktyg och om att göra saker själv hemma.",
   "discussionPoints": [
-   "Har du något elverktyg hemma? Vad använder du det till?",
-   "Föredrar du verktyg med sladd eller med batteri? Varför?",
-   "Har du någon gång hyrt ett verktyg eller en maskin?",
-   "Vilka säkerhetsregler tycker du är viktigast när man använder elverktyg?"
+   "Vilka elverktyg har du använt?",
+   "Vad skulle du vilja bygga eller laga själv?",
+   "Vad är viktigt för säkerheten när man använder elverktyg?",
+   "Gör man mycket själv hemma i Japan, eller ringer man hellre någon?"
   ]
  },
  "standard": 2

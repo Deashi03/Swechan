@@ -1,19 +1,21 @@
 {
  "id": "m.tidskomplexitet",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Tidskomplexitet",
  "titleJa": "{時間計算量|じかんけいさんりょう}",
- "descriptionSv": "Hur man talar om hur snabbt ett program är och varför det blir långsamt: hur tiden växer när datamängden växer, hur man mäter och jämför algoritmer, och hur ett system görs större.",
- "descriptionJa": "プログラムの{速|はや}さと、{遅|おそ}くなる{理由|りゆう}について{話|はな}す{方法|ほうほう}を{学|まな}びます。データが{増|ふ}えると{時間|じかん}がどう{増|ふ}えるか、アルゴリズムをどう{計|はか}って{比|くら}べるか、そしてシステムをどう{大|おお}きくするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur snabb en algoritm är när datamängden växer, och jämföra olika sätt som tiden kan växa på.",
+ "descriptionJa": "データが{増|ふ}えたときにアルゴリズムがどのくらい{速|はや}いかを{説明|せつめい}し、{時間|じかん}の{増|ふ}え{方|かた}のいろいろな{種類|しゅるい}を{比|くら}べられるようになります。",
  "categoryId": "R07-A02-T04",
  "tags": [
-  "programmering",
   "teknik",
-  "datorer"
+  "programmering",
+  "algoritmer"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.algoritmer"
+ ],
  "related": [],
  "recommendedOrder": 3810.5172,
  "words": [
@@ -59,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "När appen blev seg",
+  "titleSv": "Hur snabb är en algoritm?",
   "paragraphs": [
-   "Hiroshi arbetar med en app där man bokar tvättstugan i sitt hus. När appen bara fanns i ett hus med trettio lägenheter fungerade allt. Nu använder tvåhundra hus appen, och den har blivit seg. Ibland tar det tio sekunder att visa en lista, och appens prestanda är dålig.",
-   "Hiroshi och hans kollega Ida tar tid på olika delar av programmet. Körtiden för att hämta en bokning är konstant: den tar lika lång tid oavsett hur många hus det finns. Men det tar mycket längre tid att visa alla lediga tider.",
-   "– Vi måste titta på tidskomplexiteten, säger Ida. Komplexitet handlar om hur arbetet växer. Hon ser att programmet jämför varje bokning med alla andra bokningar. – Det är kvadratiskt. Om antalet bokningar blir dubbelt så stort, tar det fyra gånger så lång tid. Det är vår flaskhals. Med en bättre algoritm blir tiden linjär i stället. – Tur att den inte är exponentiell, då hade appen aldrig blivit klar, skrattar Hiroshi.",
-   "De pratar också om sökningen. I bästa fall hittar programmet rätt bokning direkt, men i värsta fall måste det gå igenom hela listan. Om listan är sorterad kan programmet använda binär sökning, som är logaritmisk. Då behövs bara några få steg, även med en miljon bokningar. Det är mycket effektivt.",
-   "Till sist kontrollerar de minnesanvändningen. Den är låg, så de behöver inte köpa nya servrar ännu. – Men om fler hus börjar använda appen måste vi skala upp, säger Ida. Efter en vecka är appen snabb igen, och Hiroshi får en present av chefen: en ny kaffekopp."
+   "När man vill veta hur snabb en algoritm är, kan man ta tid på den. Man får då algoritmens körtid, alltså hur många sekunder den behöver. Men körtiden beror också på datorn och på hur mycket data som finns. Därför talar man om tidskomplexitet: hur mycket längre tid algoritmen behöver när indata blir större.",
+   "Den bästa sorten är konstant tid. Att hämta det första elementet i en lista tar lika lång tid, oavsett om listan har tio eller tio miljoner element.",
+   "Om man letar efter ett namn genom att gå igenom en lista från början, är tiden linjär. När listan blir dubbelt så lång, tar det ungefär dubbelt så lång tid. En algoritm som jämför varje namn med alla andra namn är kvadratisk. Om listan blir dubbelt så lång, tar det fyra gånger så lång tid.",
+   "En logaritmisk algoritm halverar problemet i varje steg, som när man öppnar en ordbok på mitten och sedan bara letar i den ena halvan. Med en miljon ord behövs bara ungefär tjugo steg. Värst är exponentiell tid, där tiden fördubblas för varje ny sak. Sådana algoritmer klarar bara mycket små problem.",
+   "Komplexitet gäller inte bara tid. Minnesanvändning, alltså hur mycket av datorns minne algoritmen behöver, kan också växa när indata blir större."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför blev appen seg?",
+    "promptSv": "Varför räcker det inte att ta tid på en algoritm?",
     "options": [
-     "Servrarna gick sönder",
-     "Fler hus började använda den",
-     "Hiroshi skrev fel kod",
-     "Tvättstugan var stängd"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Nu använder tvåhundra hus appen, och den har blivit seg.",
-    "explanationJa": "{利用|りよう}する{建物|たてもの}が200{棟|とう}に{増|ふ}えたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att körtiden för att hämta en bokning är konstant?",
-    "options": [
-     "Den tar lika lång tid oavsett hur många hus det finns",
-     "Den blir längre för varje nytt hus",
-     "Den tar alltid tio sekunder",
-     "Den går inte att mäta"
+     "Körtiden beror också på datorn och mängden data",
+     "Det tar för lång tid",
+     "Datorn kan inte mäta tid",
+     "Algoritmen ändras varje gång"
     ],
     "correctIndex": 0,
-    "explanationSv": "Körtiden för att hämta en bokning är konstant: den tar lika lång tid oavsett hur många hus det finns.",
-    "explanationJa": "{建物|たてもの}の{数|かず}に{関係|かんけい}なく{同|おな}じ{時間|じかん}がかかるという{意味|いみ}です。"
+    "explanationSv": "Men körtiden beror också på datorn och på hur mycket data som finns.",
+    "explanationJa": "{実行時間|じっこうじかん}はコンピューターやデータの{量|りょう}にも{左右|さゆう}されるからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Att hämta det första elementet tar längre tid i en lång lista.",
+    "correct": false,
+    "explanationSv": "Att hämta det första elementet i en lista tar lika lång tid, oavsett om listan har tio eller tio miljoner element.",
+    "explanationJa": "{最初|さいしょ}の{要素|ようそ}を{取|と}り{出|だ}す{時間|じかん}は、リストの{長|なが}さに{関係|かんけい}なく{同|おな}じです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför var programmet kvadratiskt?",
+    "focus": "usage",
+    "promptSv": "Hur växer tiden för en kvadratisk algoritm när listan blir dubbelt så lång?",
     "options": [
-     "Det använde binär sökning",
-     "Det hade för lite minne",
-     "Det tog tid på allt",
-     "Det jämförde varje bokning med alla andra bokningar"
+     "Den blir fyra gånger så lång",
+     "Den blir dubbelt så lång",
+     "Den är lika lång",
+     "Den ökar med ett steg"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon ser att programmet jämför varje bokning med alla andra bokningar. – Det är kvadratiskt.",
-    "explanationJa": "それぞれの{予約|よやく}をほかのすべての{予約|よやく}と{比|くら}べていたからです。"
+    "correctIndex": 0,
+    "explanationSv": "Om listan blir dubbelt så lång, tar det fyra gånger så lång tid.",
+    "explanationJa": "{二乗|にじょう}のアルゴリズムでは、リストが2{倍|ばい}になると{時間|じかん}は4{倍|ばい}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Binär sökning behöver bara några få steg, även med en miljon bokningar.",
+    "focus": "inference",
+    "statementSv": "En logaritmisk algoritm passar bra för mycket stora datamängder.",
     "correct": true,
-    "explanationSv": "Då behövs bara några få steg, även med en miljon bokningar. Det är mycket effektivt.",
-    "explanationJa": "100{万件|まんけん}の{予約|よやく}でも、ほんの{数|すう}ステップで{済|す}みます。"
+    "explanationSv": "Med en miljon ord behövs bara ungefär tjugo steg.",
+    "explanationJa": "100{万語|まんご}でも{約|やく}20ステップで{済|す}むので、{大量|たいりょう}のデータに{向|む}いています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "De måste köpa nya servrar direkt.",
-    "correct": false,
-    "explanationSv": "Den är låg, så de behöver inte köpa nya servrar ännu.",
-    "explanationJa": "メモリ{使用量|しようりょう}が{少|すく}ないので、まだ{新|あたら}しいサーバーは{必要|ひつよう}ありません。"
+    "promptSv": "Vilken sorts algoritm klarar sämst ett stort problem?",
+    "options": [
+     "En exponentiell",
+     "En logaritmisk",
+     "En linjär",
+     "En med konstant tid"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Sådana algoritmer klarar bara mycket små problem.",
+    "explanationJa": "{指数関数的|しすうかんすうてき}なアルゴリズムは、とても{小|ちい}さな{問題|もんだい}しか{扱|あつか}えません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om när datorer, appar och system blir långsamma.",
+  "scenarioSv": "Ni pratar om hur man letar och sorterar, i datorer och i vardagen.",
   "discussionPoints": [
-   "Vilken app eller webbsida tycker du är seg? Vad händer då?",
-   "Har du någon gång tagit tid på något? Vad mätte du?",
-   "Vad är en flaskhals på din arbetsplats eller i din vardag?",
-   "Vad måste ett företag tänka på när det vill skala upp?"
+   "Hur letar du efter ett ord i en ordbok?",
+   "Har du märkt att en app blir långsammare med tiden? Vad tror du att det beror på?",
+   "Vad i vardagen växer i samma takt, och vad växer mycket snabbare?",
+   "Är det viktigare att en app är snabb eller att den använder lite minne?"
   ]
  },
  "standard": 2
