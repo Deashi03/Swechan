@@ -1,16 +1,15 @@
 {
  "id": "m.elektriska-system-i-bilen",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Elektriska system i bilen",
- "titleJa": "{車|くるま}の{電気系統|でんきけいとう}",
- "descriptionSv": "Du lär dig vad bilens elektriska delar heter och vad de gör, från batteri och startmotor till säkringar, sensorer och lampor, och du kan beskriva ett elfel en kall vintermorgon.",
- "descriptionJa": "バッテリーやスターターからヒューズ、センサー、ライトまで、{車|くるま}の{電気|でんき}の{部品|ぶひん}の{名前|なまえ}と{働|はたら}きを{学|まな}びます。{寒|さむ}い{冬|ふゆ}の{朝|あさ}に{起|お}きた{電気|でんき}の{故障|こしょう}を{説明|せつめい}できるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Bilens el och väghållning",
+ "titleJa": "{車|くるま}の{電気系統|でんきけいとう}と{走行安定性|そうこうあんていせい}",
+ "descriptionSv": "Lär dig förklara hur bilens el fungerar när man startar och vad som händer när något slutar fungera, och beskriva hur en bil beter sig på vägen.",
+ "descriptionJa": "エンジンをかけるときに{車|くるま}の{電気|でんき}がどう{働|はたら}くか、{何|なに}かが{動|うご}かなくなったときに{何|なに}が{起|お}きているかを{説明|せつめい}し、{道路|どうろ}での{車|くるま}の{挙動|きょどう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T01",
  "tags": [
-  "bilar",
-  "teknik",
-  "el"
+  "fordon",
+  "bil"
  ],
  "level": "B2",
  "prerequisites": [],
@@ -59,107 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En kall morgon i januari",
+  "titleSv": "El i bilen och bilen på vägen",
   "paragraphs": [
-   "Det är minus 22 grader i Luleå. Ida ska köra till jobbet, men när hon vrider om nyckeln klickar det bara. Bilen startar inte. Hon har glömt att sätta på motorvärmaren i går kväll.",
-   "Grannen Nils kommer ut med en startkabel. – Bilbatteriet är nog urladdat, säger han. Kylan tar mycket kraft från batteriet. De kopplar ihop bilarna, och efter några minuter startar motorn. – Startmotorn fungerar i alla fall, säger Nils.",
-   "På vägen märker Ida att fönsterhissen på förarsidan inte fungerar och att sätesvärmen inte blir varm. Efter jobbet åker hon till en verkstad. Elektrikern Simon slår på tändningen och tittar på lamporna. Sedan öppnar han säkringsdosan. – En säkring har gått, säger han.",
-   "– Det kan ha varit en liten kortslutning, fortsätter Simon. Han kontrollerar kablaget och ser att en kabel är skadad. Han läser också av bilens styrenhet. En sensor visar att generatorn inte laddar batteriet ordentligt. – Bilens elsystem behöver en översyn, säger han.",
-   "När Ida kör hem är det mörkt. På den tomma vägen kör hon med helljus. Varje gång en bil kommer emot är hon noga med att blända av. Hemma låser hon bilen med centrallåset och sätter direkt på motorvärmaren. I morgon ska bilen starta."
+   "En modern bil är full av el. Bilens elsystem består av bilbatteriet, kablar, säkringar, lampor och många små datorer. Alla kablar i bilen kallas tillsammans kablaget. De är ofta samlade i tjocka knippen med plast runt och går genom hela bilen.",
+   "När man startar bilen slår man först på tändningen med nyckeln eller en knapp. Då får lamporna och instrumenten ström. Sedan får startmotorn, en liten motor som går på el, den stora motorn att börja gå. Startmotorn tar mycket ström från bilbatteriet. När det är mycket kallt ger batteriet mindre ström, och därför kan det vara svårt att starta bilen en vinterdag.",
+   "Om något elektriskt slutar fungera, till exempel lamporna eller radion, kan en säkring ha gått. Alla säkringar sitter i en säkringsdosa, ofta under ratten eller framme vid motorn. En säkring går när det blir för mycket ström, och den skyddar då kablaget mot att bli för varmt.",
+   "Bilens väghållning, alltså hur bra den håller sig kvar på vägen och går dit föraren styr, beror bland annat på däcken, stötdämparna och bilens form. Höga bilar kränger mer i kurvor än låga, och det kan kännas obehagligt för den som sitter i bilen. Ett antisladdsystem hjälper föraren: om bilen börjar glida åt sidan bromsar systemet ett eller flera hjul på egen hand. Alla nya bilar i EU har ett sådant system.",
+   "När man jämför bilar kan man också titta på svängradien. Den säger hur liten cirkel bilen kan köra runt i när ratten är vriden så långt det går. En liten bil med kort svängradie är lätt att vända och parkera på en smal gata."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför startar inte bilen?",
+    "focus": "detail",
+    "promptSv": "Var sitter bilens säkringar?",
     "options": [
-     "Det finns ingen bensin",
-     "Bilbatteriet är urladdat",
-     "Däcken har ingen luft",
-     "Ida har tappat nyckeln"
+     "I startmotorn",
+     "I bilbatteriet",
+     "I tändningen",
+     "I en säkringsdosa"
     ],
-    "correctIndex": 1,
-    "explanationSv": "– Bilbatteriet är nog urladdat, säger han.",
-    "explanationJa": "バッテリーが{上|あ}がっているからです。"
+    "correctIndex": 3,
+    "explanationSv": "Alla säkringar sitter i en säkringsdosa, ofta under ratten eller framme vid motorn.",
+    "explanationJa": "ヒューズはすべてヒューズボックスに{入|はい}っていて、ハンドルの{下|した}かエンジンのそばにあることが{多|おお}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad har Ida glömt att göra?",
-    "options": [
-     "Låsa bilen",
-     "Sätta på motorvärmaren",
-     "Tanka bilen",
-     "Blända av"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Hon har glömt att sätta på motorvärmaren i går kväll.",
-    "explanationJa": "{昨夜|さくや}エンジンヒーターを{入|い}れるのを{忘|わす}れました。"
+    "statementSv": "Höga bilar kränger mindre i kurvor än låga.",
+    "correct": false,
+    "explanationSv": "Höga bilar kränger mer i kurvor än låga, och det kan kännas obehagligt för den som sitter i bilen.",
+    "explanationJa": "{背|せ}の{高|たか}い{車|くるま}は、{低|ひく}い{車|くるま}よりカーブで{大|おお}きく{傾|かたむ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad hittar Simon i säkringsdosan?",
+    "focus": "usage",
+    "promptSv": "Vad slår man på först när man ska starta bilen?",
     "options": [
-     "En mus",
-     "En ny startmotor",
-     "En säkring som har gått",
-     "Ingenting"
+     "Tändningen",
+     "Antisladdsystemet",
+     "Säkringsdosan",
+     "Kablaget"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– En säkring har gått, säger han.",
-    "explanationJa": "ヒューズが{一|ひと}つ{切|き}れていました。"
+    "correctIndex": 0,
+    "explanationSv": "När man startar bilen slår man först på tändningen med nyckeln eller en knapp.",
+    "explanationJa": "エンジンをかけるときは、まずキーやボタンでイグニッションを{入|い}れます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Generatorn laddar batteriet som den ska.",
-    "correct": false,
-    "explanationSv": "En sensor visar att generatorn inte laddar batteriet ordentligt.",
-    "explanationJa": "オルタネーターはバッテリーをきちんと{充電|じゅうでん}していません。"
+    "focus": "inference",
+    "statementSv": "Det kan vara svårare att starta bilen en kall vinterdag.",
+    "correct": true,
+    "explanationSv": "När det är mycket kallt ger batteriet mindre ström, och därför kan det vara svårt att starta bilen en vinterdag.",
+    "explanationJa": "とても{寒|さむ}いとバッテリーの{電気|でんき}が{弱|よわ}くなるので、{冬|ふゆ}はエンジンがかかりにくいことがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ida tänker inte glömma motorvärmaren igen.",
-    "correct": true,
-    "explanationSv": "Hemma låser hon bilen med centrallåset och sätter direkt på motorvärmaren.",
-    "explanationJa": "{家|いえ}に{着|つ}くとすぐにエンジンヒーターを{入|い}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En vanlig personbil har ett elsystem på 12 volt med ett startbatteri som laddas av generatorn när motorn går.",
-    "source": "Nationalencyklopedin, uppslagen ”bilbatteri” och ”generator”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Helljus får inte användas vid möte med andra fordon eller när det kan blända andra trafikanter.",
-    "source": "Trafikförordningen (1998:1276), 3 kap. om användning av belysning",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Motorvärmare minskar bränsleförbrukningen, slitaget och utsläppen vid kallstart.",
-    "source": "Energimyndigheten, råd om motorvärmare",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "promptSv": "Vilken bil är lättast att parkera på en smal gata?",
+    "options": [
+     "En hög bil som kränger mycket",
+     "En liten bil med kort svängradie",
+     "En bil med ett stort bilbatteri",
+     "En stor bil med lång svängradie"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En liten bil med kort svängradie är lätt att vända och parkera på en smal gata.",
+    "explanationJa": "{最小回転半径|さいしょうかいてんはんけい}の{小|ちい}さい{小型車|こがたしゃ}は、{狭|せま}い{道|みち}でも{向|む}きを{変|か}えたり{駐車|ちゅうしゃ}したりしやすいです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilar och el när det är kallt och mörkt.",
+  "scenarioSv": "Ni pratar om bilar och om att köra på vintern.",
   "discussionPoints": [
-   "Har du varit med om att bilbatteriet var urladdat? Vad gjorde du?",
-   "Använder man motorvärmare i Japan?",
-   "Vilken av bilens elektriska funktioner skulle du sakna mest?",
-   "Kör du med helljus på landet? När är det svårt att komma ihåg att blända av?"
+   "Har du kört bil i snö eller på is? Hur kändes det?",
+   "Vad gör du om bilen inte startar?",
+   "Vad tittar du på när du jämför bilar?",
+   "Tycker du att alla nya bilar ska ha mycket teknik? Varför?"
   ]
  },
  "standard": 2
