@@ -1,19 +1,21 @@
 {
  "id": "m.elektrifiering-av-kollektivtrafik",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Elektrifiering av kollektivtrafik",
  "titleJa": "{公共交通|こうきょうこうつう}の{電化|でんか}",
- "descriptionSv": "Du lär dig tala om hur bussar, spårvägar och färjor går över från diesel till el: hur fordonen laddas, vad det betyder för miljön och för dem som kör och åker, och hur ämnet beskrivs i nyheter om kollektivtrafik.",
- "descriptionJa": "バスや{路面電車|ろめんでんしゃ}、フェリーがディーゼルから{電気|でんき}へ{切|き}り{替|か}わることについて{話|はな}せるようになります。{車両|しゃりょう}をどう{充電|じゅうでん}するか、それが{環境|かんきょう}や{運転手|うんてんしゅ}・{乗客|じょうきゃく}にとって{何|なに}を{意味|いみ}するか、そして{公共交通|こうきょうこうつう}のニュースでこの{話題|わだい}がどう{伝|つた}えられるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur bussar och färjor går över till el, vad det betyder för staden och varför vätgas kan vara ett alternativ.",
+ "descriptionJa": "バスやフェリーがどのように{電気|でんき}に{切|き}り{替|か}わっているか、それが{町|まち}にとって{何|なに}を{意味|いみ}するか、そしてなぜ{水素|すいそ}がもう{一|ひと}つの{選択肢|せんたくし}になりうるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T06",
  "tags": [
   "kollektivtrafik",
-  "teknik",
+  "el",
   "miljö"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.forarstodssystem"
+ ],
  "related": [],
  "recommendedOrder": 4210.641100000001,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Den sista dieselbussen",
+  "titleSv": "Bussar, båtar och tåg utan avgaser",
   "paragraphs": [
-   "Maja kör buss i en mellanstor stad. När hon började för femton år sedan körde hon en dieselbuss som lät och luktade mycket. Nu vill regionen elektrifiera hela kollektivtrafiken.",
-   "Vid den senaste upphandlingen fick trafikföretaget kravet att alla nya bussar ska vara eldrivna. Trafikföretaget ska fasa ut de sista dieselbussarna nästa år. Målet är att busstrafiken ska vara både fossilfri och utsläppsfri inne i staden.",
-   "Majas elbuss är tystgående. – Det bästa är att jag kan prata med dem som åker med utan att höja rösten, säger hon. Men hon måste se upp för fotgängare som inte hör bussen komma.",
-   "Bussarna på de korta linjerna klarar sig med depåladdning på natten. Majas busslinje är lång, så hennes buss snabbladdar vid ändhållplatsen. En strömavtagare går ner från en stolpe och laddar batteriet i sex minuter medan Maja tar en kort rast.",
-   "Maja har läst att det finns en trådbuss i Landskrona och elfärjor mellan Sverige och Danmark. – Elektrifieringen gäller inte bara bussar, säger hon. Snart kanske hela resan till jobbet går på el."
+   "Kollektivtrafiken i Sverige håller på att förändras. Man började elektrifiera järnvägen för mer än hundra år sedan, och nu är det bussarnas och båtarnas tur. I många städer har regionen bestämt att alla nya bussar ska vara eldrivna. De gamla dieselbussarna byts ut lite i taget.",
+   "En eldriven buss är utsläppsfri på gatan, alltså släpper den inte ut några avgaser där den kör. Luften i staden blir renare. Bussarna är också tystgående, och det tycker både resenärer och förare om. Men det finns en risk: fotgängare som inte hör bussen kan gå ut framför den. Därför har nya bussar ofta ett svagt ljud när de kör långsamt.",
+   "Bussarna kan laddas på olika sätt. Vid depåladdning laddas de länge och långsamt i depån, oftast på natten. Bussar på långa linjer laddar också några minuter vid ändhållplatsen. Det finns också trådbussar, som får ström från två ledningar som hänger ovanför gatan. I Sverige finns de bara i Landskrona.",
+   "Även till sjöss blir det mer el. Några färjor, till exempel mellan Sverige och Danmark över Öresund, är elfärjor. De drivs med stora batterier som laddas varje gång färjan ligger i hamnen.",
+   "Batterier är tunga, och för långa resor eller tunga fordon kan vätgas vara ett alternativ. I en bränslecell möts vätgas och syre från luften, och då blir det el och vatten. Elen driver en elmotor. En vätgasbil tankar alltså vätgas i stället för att laddas, och det enda som kommer ut är vatten. Ännu finns det dock få vätgasbilar och få ställen där man kan tanka dem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad vill regionen göra?",
+    "promptSv": "Vad har många regioner bestämt om nya bussar?",
     "options": [
-     "Köpa fler dieselbussar",
-     "Lägga ner busslinjerna",
-     "Elektrifiera hela kollektivtrafiken",
-     "Bygga en ny motorväg"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Nu vill regionen elektrifiera hela kollektivtrafiken.",
-    "explanationJa": "{公共交通|こうきょうこうつう}をすべて{電化|でんか}したいと{考|かんが}えています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad krävdes vid den senaste upphandlingen?",
-    "options": [
-     "Att alla nya bussar ska vara eldrivna",
-     "Att bussarna ska vara gröna",
-     "Att biljetterna ska bli billigare",
-     "Att förarna ska jobba på natten"
+     "De ska vara eldrivna",
+     "De ska gå på diesel",
+     "De ska vara trådbussar",
+     "De ska gå på vätgas"
     ],
     "correctIndex": 0,
-    "explanationSv": "Vid den senaste upphandlingen fick trafikföretaget kravet att alla nya bussar ska vara eldrivna.",
-    "explanationJa": "{新|あたら}しいバスはすべて{電気|でんき}で{動|うご}くものにすることが{求|もと}められました。"
+    "explanationSv": "I många städer har regionen bestämt att alla nya bussar ska vara eldrivna.",
+    "explanationJa": "{多|おお}くの{地域|ちいき}では、{新|あたら}しいバスはすべて{電気|でんき}で{走|はし}るものにすると{決|き}めています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Att bussarna är tystgående kan vara farligt för fotgängare.",
+    "correct": true,
+    "explanationSv": "Men det finns en risk: fotgängare som inte hör bussen kan gå ut framför den.",
+    "explanationJa": "バスの{音|おと}が{聞|き}こえない{歩行者|ほこうしゃ}が、バスの{前|まえ}に{出|で}てしまうことがあるからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste Maja se upp för fotgängare?",
+    "focus": "usage",
+    "promptSv": "Vad betyder depåladdning?",
     "options": [
-     "Bussen har dåliga bromsar",
-     "De hör inte den tysta bussen",
-     "Hon ser dåligt",
-     "Bussen kör för fort"
+     "Att bussarna laddas vid hållplatsen",
+     "Att bussarna tankar vätgas",
+     "Att bussarna laddas i depån",
+     "Att bussarna får ström från ledningar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Men hon måste se upp för fotgängare som inte hör bussen komma.",
-    "explanationJa": "{静|しず}かなバスの{音|おと}が{歩行者|ほこうしゃ}に{聞|き}こえないからです。"
+    "correctIndex": 2,
+    "explanationSv": "Vid depåladdning laddas de länge och långsamt i depån, oftast på natten.",
+    "explanationJa": "{車庫|しゃこ}での{充電|じゅうでん}とは、{夜|よる}に{車庫|しゃこ}でゆっくり{充電|じゅうでん}することです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Majas buss laddas bara på natten i depån.",
+    "statementSv": "En elfärja laddas bara en gång i veckan.",
     "correct": false,
-    "explanationSv": "Majas busslinje är lång, så hennes buss snabbladdar vid ändhållplatsen.",
-    "explanationJa": "マヤのバスは{終点|しゅうてん}でも{急速|きゅうそく}{充電|じゅうでん}をします。"
+    "explanationSv": "De drivs med stora batterier som laddas varje gång färjan ligger i hamnen.",
+    "explanationJa": "{電気|でんき}フェリーは、{港|みなと}に{着|つ}くたびに{充電|じゅうでん}されます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Maja tror att fler sorters fordon kommer att gå på el.",
-    "correct": true,
-    "explanationSv": "– Elektrifieringen gäller inte bara bussar, säger hon.",
-    "explanationJa": "{電化|でんか}はバスだけではないと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Landskrona finns en trådbusslinje som öppnade 2003 och går mellan järnvägsstationen och centrum.",
-    "source": "Landskrona stad; Skånetrafiken",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Färjorna Tycho Brahe och Aurora mellan Helsingborg och Helsingör byggdes om till batteridrift 2018.",
-    "source": "Rederiet ForSea; Sjöfartsverket",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Vad kommer ut ur en vätgasbil?",
+    "options": [
+     "Avgaser",
+     "Bara vatten",
+     "Vätgas",
+     "Olja"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En vätgasbil tankar alltså vätgas i stället för att laddas, och det enda som kommer ut är vatten.",
+    "explanationJa": "{水素|すいそ}{自動車|じどうしゃ}から{出|で}るのは{水|みず}だけです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bussar, tåg och färjor som går på el.",
+  "scenarioSv": "Ni pratar om kollektivtrafik och om fordon utan avgaser.",
   "discussionPoints": [
-   "Har du åkt med en elbuss? Märkte du någon skillnad?",
-   "Vad är viktigast för dig i kollektivtrafiken: pris, tid eller miljö?",
-   "Borde städer förbjuda dieselbussar?",
-   "Vilka fordon tror du att det är svårast att elektrifiera?"
+   "Har du åkt med en eldriven buss eller färja? Märkte du någon skillnad?",
+   "Vad tycker du är bäst: batterier eller vätgas? Varför?",
+   "Vem ska betala för att kollektivtrafiken blir eldriven?",
+   "Hur ser kollektivtrafiken ut i din hemstad i Japan?"
   ]
  },
  "standard": 2

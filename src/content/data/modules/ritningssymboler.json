@@ -1,19 +1,20 @@
 {
  "id": "m.ritningssymboler",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Ritningssymboler",
- "titleJa": "{製図|せいず}の{記号|きごう}",
- "descriptionSv": "Hur man läser en teknisk ritning: vad olika linjer och symboler betyder, var man hittar uppgifter om skala och ritare, och varför ritningar följer en gemensam standard.",
- "descriptionJa": "{技術的|ぎじゅつてき}な{図面|ずめん}の{読|よ}み{方|かた}：いろいろな{線|せん}や{記号|きごう}が{何|なに}を{意味|いみ}するか、{縮尺|しゅくしゃく}やかいた{人|ひと}の{情報|じょうほう}がどこにあるか、そしてなぜ{図面|ずめん}が{共通|きょうつう}の{規格|きかく}に{従|したが}うのかを{学|まな}びます。",
+ "titleJa": "{図面|ずめん}の{記号|きごう}",
+ "descriptionSv": "Lär dig läsa en teknisk ritning: hitta uppgifterna i ritningshuvudet, förstå skalan och tolka de viktigaste linjerna.",
+ "descriptionJa": "{技術図面|ぎじゅつずめん}を{読|よ}めるようになります。{表題欄|ひょうだいらん}の{情報|じょうほう}を{見|み}つけ、{縮尺|しゅくしゃく}を{理解|りかい}し、{大切|たいせつ}な{線|せん}の{意味|いみ}がわかるようになります。",
  "categoryId": "R07-A04-T06",
  "tags": [
-  "teknik",
-  "tillverkning",
-  "ritning"
+  "ritning",
+  "teknik"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.arbetsmiljorisker"
+ ],
  "related": [],
  "recommendedOrder": 4010.6348,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ritningen är ett språk",
+  "titleSv": "Att läsa en ritning",
   "paragraphs": [
-   "Kenji går en yrkesutbildning till industritekniker. I dag ska klassen lära sig att läsa en ritning. Läraren Karin delar ut en ritning av en enkel metallplatta med två hål. Plattan är ritad på ett företag som tillverkar delar till lastbilar.",
-   "– En ritning är som ett språk, säger Karin. Den som har ritat plattan använder symboler och linjer som följer en internationell standard. Därför kan en arbetare i Japan läsa samma ritning som en arbetare i Sverige. Om en symbol är ovanlig finns det ibland en teckenförklaring på ritningen.",
-   "Först tittar de på linjerna. Plattans kanter är ritade med heldragna linjer. Streckade linjer visar kanter som man inte kan se, till exempel på baksidan. Genom varje hål går en mittlinje. Vid hålen står ett tecken för diameter: hålen har en diameter på 10 millimeter. Plattans hörn är rundade med en radie på 5 millimeter.",
-   "Sedan tittar Kenji i ritningshuvudet i nedre högra hörnet. Där står ritningens nummer, datum, namnet på den som har ritat och skalan 1:2. Det betyder att ritningen är förminskad: plattan är dubbelt så stor i verkligheten. – Är ritningen skalenlig? frågar Kenji. – Ja, men mät aldrig på ritningen, säger Karin. Använd måtten som står där.",
-   "Till sist får de en ritning av en liten skruv. Den är ritad i naturlig storlek, så Kenji kan lägga skruven på papperet. Varje del på ritningen har en beteckning, och i en lista står vad delarna heter. – Nu förstår jag varför du säger att ritningen är ett språk, säger Kenji."
+   "Innan en maskin, en bro eller en liten del kan tillverkas måste någon rita den. En ritning är en noggrann bild med mått som visar exakt hur saken ska se ut. Den som tillverkar delen ska inte behöva fråga den som har ritat, eftersom allt står på ritningen. Därför följer alla ritningar samma regler.",
+   "Man börjar ofta med att läsa ritningshuvudet, rutan i nedre högra hörnet. Där står vad ritningen visar, vem som har ritat den, när den gjordes och vilken skala den har. Varje del har också en egen beteckning, till exempel A1 eller B2, så att man vet vilken del det gäller.",
+   "De flesta ritningar är skalenliga. Det betyder att allt är förminskat eller förstorat lika mycket, så att delarna har rätt storlek i förhållande till varandra. En stor maskin ritas kanske i skala 1:10, där en centimeter på papperet är tio centimeter i verkligheten. En liten skruv kan i stället ritas i naturlig storlek, alltså i skala 1:1.",
+   "På ritningen finns det olika sorters linjer. En mittlinje, med långa och korta streck om vartannat, visar mitten av ett hål eller en axel. Från den mäter man ofta avstånd. När delen sedan tillverkas, kan man ta mått från mittlinjen för att se att varje hål hamnar på rätt plats.",
+   "I dag ritar man nästan bara på dator, men reglerna är samma som förr. Den gröna omställningen ger ingenjörerna mycket att göra. Nya fabriker för batterier och fossilfritt stål, och nya vindkraftverk, behöver tusentals ritningar innan de kan byggas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar ritningen som Karin delar ut?",
+    "promptSv": "Var på ritningen ligger ritningshuvudet?",
     "options": [
-     "En lastbil",
-     "En skruv i naturlig storlek",
-     "En metallplatta med två hål",
-     "Ett hus i skala 1:2"
+     "Högst upp till vänster",
+     "Mitt på ritningen",
+     "På baksidan",
+     "I nedre högra hörnet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Läraren Karin delar ut en ritning av en enkel metallplatta med två hål.",
-    "explanationJa": "{二|ふた}つの{穴|あな}がある{金属|きんぞく}の{板|いた}の{図面|ずめん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Man börjar ofta med att läsa ritningshuvudet, rutan i nedre högra hörnet.",
+    "explanationJa": "{表題欄|ひょうだいらん}は{図面|ずめん}の{右下|みぎした}の{角|かど}にあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kan en arbetare i Japan läsa samma ritning som en arbetare i Sverige?",
-    "options": [
-     "Alla ritningar har en teckenförklaring på japanska",
-     "Arbetarna lär sig svenska",
-     "Symbolerna och linjerna följer en internationell standard",
-     "Ritningen är skalenlig"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Den som har ritat plattan använder symboler och linjer som följer en internationell standard.",
-    "explanationJa": "{記号|きごう}と{線|せん}が{国際|こくさい}{規格|きかく}に{従|したが}っているからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad visar de streckade linjerna på ritningen?",
+    "promptSv": "I vilken skala ritar man något i naturlig storlek?",
     "options": [
-     "Hålens mitt",
-     "Plattans radie",
-     "Kanter som man inte kan se",
-     "Skalan"
+     "1:1",
+     "1:10",
+     "1:100",
+     "10:1"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Streckade linjer visar kanter som man inte kan se, till exempel på baksidan.",
-    "explanationJa": "{見|み}えない{縁|ふち}を{示|しめ}します。"
+    "correctIndex": 0,
+    "explanationSv": "En liten skruv kan i stället ritas i naturlig storlek, alltså i skala 1:1.",
+    "explanationJa": "{実物大|じつぶつだい}は{縮尺|しゅくしゃく}1:1です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "inference",
-    "statementSv": "Plattan är mindre i verkligheten än på ritningen.",
-    "correct": false,
-    "explanationSv": "Det betyder att ritningen är förminskad: plattan är dubbelt så stor i verkligheten.",
-    "explanationJa": "{縮尺|しゅくしゃく}は1:2なので、{実際|じっさい}の{板|いた}は{図面|ずめん}の2{倍|ばい}の{大|おお}きさです。"
+    "statementSv": "I skala 1:10 är en del på ritningen tio gånger mindre än i verkligheten.",
+    "correct": true,
+    "explanationSv": "En stor maskin ritas kanske i skala 1:10, där en centimeter på papperet är tio centimeter i verkligheten.",
+    "explanationJa": "1:10の{縮尺|しゅくしゃく}では、{紙|かみ}の{上|うえ}の1センチが{実際|じっさい}の10センチになります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad visar en mittlinje?",
+    "options": [
+     "Vem som har ritat",
+     "Vilken skala ritningen har",
+     "Vilket material delen har",
+     "Mitten av ett hål eller en axel"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En mittlinje, med långa och korta streck om vartannat, visar mitten av ett hål eller en axel.",
+    "explanationJa": "{中心線|ちゅうしんせん}は、{穴|あな}や{軸|じく}の{中心|ちゅうしん}を{示|しめ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Kenji kan lägga skruven på ritningen, eftersom den är ritad i naturlig storlek.",
-    "correct": true,
-    "explanationSv": "Den är ritad i naturlig storlek, så Kenji kan lägga skruven på papperet.",
-    "explanationJa": "ねじは{実物大|じつぶつだい}でかかれているので、{紙|かみ}の{上|うえ}に{置|お}けます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Skalan 1:2 betyder att ritningen är hälften så stor som föremålet i verkligheten.",
-    "source": "Nationalencyklopedin, uppslagsordet ”skala”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tekniska ritningar följer internationella standarder från ISO, som i Sverige ges ut av Svenska institutet för standarder (SIS).",
-    "source": "SIS, Svenska institutet för standarder",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Den som tillverkar en del måste ofta ringa den som har ritat för att få veta måtten.",
+    "correct": false,
+    "explanationSv": "Den som tillverkar delen ska inte behöva fråga den som har ritat, eftersom allt står på ritningen.",
+    "explanationJa": "{図面|ずめん}にすべて{書|か}いてあるので、{作|つく}る{人|ひと}は{描|か}いた{人|ひと}に{聞|き}く{必要|ひつよう}がありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ritningar, symboler och kartor som ni har läst i skolan, på jobbet eller hemma.",
+  "scenarioSv": "Ni pratar om ritningar och om att planera något innan man bygger det.",
   "discussionPoints": [
-   "Har du någon gång läst en ritning? Vad visade den?",
-   "Vilka symboler förstår alla, oavsett vilket språk de talar?",
-   "Varför är det viktigt att alla följer samma standard?",
-   "Har du ritat något själv, till exempel ett rum eller en möbel?"
+   "Har du någon gång ritat något som du sedan har byggt eller gjort?",
+   "Brukar du ta mått innan du köper möbler eller gardiner?",
+   "Vad tror du är svårast att förstå på en ritning?",
+   "Vilka jobb tror du att den gröna omställningen kommer att skapa?"
   ]
  },
  "standard": 2

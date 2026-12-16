@@ -1,19 +1,20 @@
 {
  "id": "m.depaer-och-underhall",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Depåer och underhåll",
- "titleJa": "{車両基地|しゃりょうきち}と{保守|ほしゅ}",
- "descriptionSv": "Du lär dig att berätta vad som händer med tåg och spår när trafiken har slutat för dagen, och att förstå debatten om eftersatt underhåll av järnvägen.",
- "descriptionJa": "{一日|いちにち}の{運行|うんこう}が{終|お}わったあと、{列車|れっしゃ}や{線路|せんろ}に{何|なに}が{行|おこな}われるかを{話|はな}せるようになります。また、{鉄道|てつどう}の{保守|ほしゅ}の{遅|おく}れについての{議論|ぎろん}がわかるようになります。",
+ "titleJa": "{車両基地|しゃりょうきち}と{整備|せいび}",
+ "descriptionSv": "Lär dig förklara hur en station hjälper resenärerna och vad som händer med tågen i depån och på bangården när de inte kör.",
+ "descriptionJa": "{駅|えき}が{利用者|りようしゃ}をどう{助|たす}けるか、そして{列車|れっしゃ}が{走|はし}っていないときに{車両基地|しゃりょうきち}や{操車場|そうしゃじょう}で{何|なに}が{行|おこな}われているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T05",
  "tags": [
   "järnväg",
-  "underhåll",
-  "arbete"
+  "underhåll"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kontaktledning"
+ ],
  "related": [],
  "recommendedOrder": 4110.6381,
  "words": [
@@ -59,88 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En natt i depån",
+  "titleSv": "Det man inte ser av tågtrafiken",
   "paragraphs": [
-   "Jonas har fått ett jobb i en depå för tåg. Han arbetar på natten, när tågen inte kör.",
-   "Efter den sista turen kommer tågen in till depån. Först kör de genom tvätthallen. Där tar man också bort klotter från tågen.",
-   "Sedan står tågen i verkstaden. Jonas och hans kollegor ser över hjul och boggier. – På hösten har vi mycket lövhalka, säger kollegan Maja. Då glider tågen på rälsen, och hjulen kan få skador. Ibland måste vi sätta in en reservdel.",
-   "Ute på bangården rangerar man tåg. Ett litet diesellok drar delar av tåg mellan spåren, och personalen kopplar ihop dem till nya tåg.",
-   "Längre bort på linjen pågår spårarbete. Banarbetare byter sliprar och slipar rälsen, så att den blir slät igen.",
-   "På morgonen läser Jonas i tidningen att järnvägen har en stor underhållsskuld. – Vi gör vad vi kan, säger Maja. Men mycket är gammalt, och underhåll kostar pengar."
+   "För resenären börjar resan på stationen. En stor station är ofta en bytespunkt, där många byter mellan tåg, bussar och tunnelbana. Där ska det vara lätt för alla att hitta. Ledstråk, rader av plattor med streck eller prickar i marken, visar vägen för den som inte ser. Över perrongerna finns skärmtak, som skyddar mot regn och snö.",
+   "Men det mesta av arbetet med tågen sker där resenärerna aldrig kommer. Efter den sista turen kör tågen till en depå, ett område med hallar och spår där de står på natten. Först kör de långsamt genom en tvätthall, där stora borstar och vatten gör dem rena. Sedan ser man över dem i verkstaden.",
+   "En del som man ofta ser över är boggin. Det är delen under tåget med fyra hjul, som bär tåget och kan vrida sig när tåget kör i en böj. Hjulen och boggierna används mycket och måste kontrolleras regelbundet.",
+   "Nära depån finns ofta en bangård, ett stort område med många spår och växlar bredvid varandra. Där rangerar man tågen, alltså flyttar delar av tåg mellan olika spår och sätter ihop dem på ett nytt sätt. På natten arbetar också banarbetarna, som bygger och ser över själva järnvägen, när det går färre tåg.",
+   "Tunnelbanan fungerar lite annorlunda. Där finns oftast ingen kontaktledning ovanför tåget. I stället får tåget ström från en strömskena, en extra räls vid sidan av spåret. Den har ström hela tiden och är livsfarlig att röra. Därför får man aldrig gå ner på spåret, även om man har tappat något."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "När arbetar Jonas?",
+    "focus": "usage",
+    "promptSv": "Vad är en bytespunkt?",
     "options": [
-     "På morgonen",
-     "På natten",
-     "På helgen",
-     "På lunchen"
+     "En plats där man byter mellan tåg, bussar och tunnelbana",
+     "En plats där man tvättar tåg",
+     "En del under tåget",
+     "Ett tak över perrongen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Han arbetar på natten, när tågen inte kör.",
-    "explanationJa": "ヨナスは{列車|れっしゃ}が{走|はし}っていない{夜|よる}に{働|はたら}きます。"
+    "correctIndex": 0,
+    "explanationSv": "En stor station är ofta en bytespunkt, där många byter mellan tåg, bussar och tunnelbana.",
+    "explanationJa": "{乗|の}り{換|か}え{拠点|きょてん}とは、{列車|れっしゃ}、バス、{地下鉄|ちかてつ}の{間|あいだ}で{乗|の}り{換|か}える{場所|ばしょ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var tar man bort klotter från tågen?",
-    "options": [
-     "I verkstaden",
-     "På bangården",
-     "I tvätthallen",
-     "På spåret"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Först kör de genom tvätthallen. Där tar man också bort klotter från tågen.",
-    "explanationJa": "{洗車場|せんしゃじょう}で{落書|らくが}きも{消|け}します。"
+    "statementSv": "Ledstråk är till för människor som inte ser.",
+    "correct": true,
+    "explanationSv": "Ledstråk, rader av plattor med streck eller prickar i marken, visar vägen för den som inte ser.",
+    "explanationJa": "{点字|てんじ}ブロックは、{目|め}の{見|み}えない{人|ひと}に{道|みち}を{示|しめ}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör ett litet diesellok på bangården?",
+    "promptSv": "Vad händer först med tåget när det kommer till depån?",
     "options": [
-     "Det tvättar tågen",
-     "Det slipar rälsen",
-     "Det drar delar av tåg mellan spåren",
-     "Det kör till staden"
+     "Det rangeras",
+     "Det får en ny boggi",
+     "Det tvättas",
+     "Det säljs"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ett litet diesellok drar delar av tåg mellan spåren …",
-    "explanationJa": "{小|ちい}さなディーゼル{機関車|きかんしゃ}が{線路|せんろ}の{間|あいだ}で{車両|しゃりょう}を{動|うご}かします。"
+    "explanationSv": "Först kör de långsamt genom en tvätthall, där stora borstar och vatten gör dem rena.",
+    "explanationJa": "{車両基地|しゃりょうきち}に{着|つ}くと、まず{洗車場|せんしゃじょう}を{通|とお}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Banarbetarna slipar rälsen så att den blir slät.",
-    "correct": true,
-    "explanationSv": "Banarbetare byter sliprar och slipar rälsen, så att den blir slät igen.",
-    "explanationJa": "{作業員|さぎょういん}はレールを{削|けず}って{滑|なめ}らかにします。"
+    "focus": "inference",
+    "promptSv": "Varför arbetar banarbetarna ofta på natten?",
+    "options": [
+     "Då är det varmare",
+     "Då är depån stängd",
+     "Då har strömskenan ingen ström",
+     "Då går det färre tåg"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "På natten arbetar också banarbetarna, som bygger och ser över själva järnvägen, när det går färre tåg.",
+    "explanationJa": "{夜|よる}は{列車|れっしゃ}が{少|すく}ないので、{作業|さぎょう}がしやすいからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Enligt tidningen har järnvägen ingen underhållsskuld.",
+    "focus": "inference",
+    "statementSv": "Man kan gå ner på tunnelbanans spår när tåget har gått.",
     "correct": false,
-    "explanationSv": "På morgonen läser Jonas i tidningen att järnvägen har en stor underhållsskuld.",
-    "explanationJa": "{新聞|しんぶん}によると、{鉄道|てつどう}には{保守|ほしゅ}の{遅|おく}れがたくさんたまっています。"
+    "explanationSv": "Den har ström hela tiden och är livsfarlig att röra.",
+    "explanationJa": "{第三軌条|だいさんきじょう}にはいつも{電気|でんき}が{流|なが}れているので、{線路|せんろ}に{降|お}りるのはとても{危険|きけん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om arbete i en depå och om hur man tar hand om tåg och spår.",
+  "scenarioSv": "Ni pratar om stationer och om arbetet bakom tågtrafiken.",
   "discussionPoints": [
-   "Skulle du vilja arbeta på natten i en depå? Varför eller varför inte?",
-   "Vad tror du är det svåraste med att ta hand om tåg på vintern och hösten?",
-   "Har du läst om underhållsskuld på järnväg, vägar eller skolor?",
-   "Vem ska betala för underhåll av järnvägen, tycker du?"
+   "Vilken station tycker du är lättast att hitta på? Varför?",
+   "Hur ser ledstråken ut på stationerna i Japan jämfört med i Sverige?",
+   "Skulle du vilja jobba i en depå eller som banarbetare? Varför?",
+   "Vad tycker du är viktigast på en bra bytespunkt?"
   ]
  },
  "standard": 2

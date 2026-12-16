@@ -1,19 +1,21 @@
 {
  "id": "m.sjalvkorande-fordon",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Självkörande fordon",
- "titleJa": "{自動運転|じどううんてん}の{車両|しゃりょう}",
- "descriptionSv": "Du lär dig tala om fordon som kör själva: hur de känner av omgivningen, vad människorna runt omkring gör när något händer och varför frågan om ansvar diskuteras i nyheterna.",
- "descriptionJa": "{自分|じぶん}で{走|はし}る{車両|しゃりょう}について{話|はな}せるようになります。{車両|しゃりょう}がどのようにまわりの{様子|ようす}をとらえるか、{何|なに}かが{起|お}きたときにまわりの{人|ひと}が{何|なに}をするか、そしてなぜ{責任|せきにん}の{問題|もんだい}がニュースで{議論|ぎろん}されるのかを{学|まな}びます。",
+ "titleJa": "{自動運転車|じどううんてんしゃ}",
+ "descriptionSv": "Lär dig förklara hur självkörande fordon ser sin omgivning, vad automationsnivåerna betyder och vilka svåra frågor tekniken väcker.",
+ "descriptionJa": "{自動運転車|じどううんてんしゃ}がどのように{周|まわ}りを{見|み}ているか、{自動化|じどうか}レベルが{何|なに}を{意味|いみ}するか、そしてこの{技術|ぎじゅつ}がどんな{難|むずか}しい{問題|もんだい}を{生|う}むかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T06",
  "tags": [
   "fordon",
-  "teknik",
-  "framtid"
+  "automation",
+  "trafik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.sjosakerhet"
+ ],
  "related": [],
  "recommendedOrder": 4210.6405,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Bussen utan förare",
+  "titleSv": "Fordon utan förare",
   "paragraphs": [
-   "Kenji går en utbildning om trafik och gör praktik på ett trafikföretag. Just nu testar företaget en självkörande buss i ett nytt bostadsområde. Bussen är ett litet fordon med plats för tolv personer.",
-   "På taket sitter en lidar som snurrar, och runt bussen finns radar, kameror och andra sensorer. – Bussen kör på automationsnivå 4 här inne i området, förklarar Kenjis handledare Lena. Den är förarlös, men vi har ändå en säkerhetsförare i bussen under försöket.",
-   "Säkerhetsföraren heter Omar. Han sitter längst fram och kan ta över direkt om något händer. Det behöver han inte ofta. När en fotgängare plötsligt går ut på vägen reagerar bussen snabbt och stannar. Programmet försöker förutse vad människor och cyklister ska göra.",
-   "En lastbil som står på gatan blir ett problem. Bussen ser ett hinder och står still. I kontrollrummet fjärrövervakar Sara alla bussar på skärmar. Hon ser bilden från bussens kameror och ger den lov att köra runt lastbilen.",
-   "På kvällen läser Kenji om robottaxi i USA och Kina. Han tänker på ansvarsfrågan: vem har ansvaret om ett autonomt fordon krockar? – Det får politikerna bestämma, säger Lena. För att få testa en buss som vår behövs tillstånd från Transportstyrelsen."
+   "I dag provar man på många platser fordon som kör själva. För att kunna göra det måste fordonet se allt runt omkring sig. Det har kameror, radar och ofta en lidar, en sensor som skickar ut laserljus och mäter hur lång tid det tar innan ljuset kommer tillbaka. På så sätt får datorn en noggrann bild av bilar, cyklar och människor.",
+   "Hur mycket ett fordon klarar själv beskrivs med automationsnivåer från 0 till 5. På nivå 0 gör föraren allt. På nivå 2, som många nya bilar har, hjälper bilen till att styra och bromsa, men föraren måste hela tiden hålla koll på vägen. Först på nivå 4 och 5 kan fordonet köra utan att någon människa behöver ingripa.",
+   "Under försök med självkörande bussar sitter det oftast en säkerhetsförare i bussen. Hen kör inte själv, men kan bromsa eller styra om något går fel. Målet är att bussarna en dag ska kunna köra helt utan förare. Då fjärrövervakar personal bussarna från ett kontrollrum, där de ser bilder och data på skärmar. I några städer i USA och Kina kan man redan åka robottaxi, en taxi utan förare som man beställer med en app.",
+   "Det svåra är inte att köra rakt fram, utan att reagera rätt när något oväntat händer, till exempel när ett barn springer ut på vägen. En annan svår fråga är ansvarsfrågan. Om en självkörande bil krockar, vem ska då betala: ägaren, tillverkaren eller den som skrev programmet?",
+   "Även till sjöss provar man fartyg som kör själva. Men när någon är i fara på havet är det fortfarande människor som rycker ut. I Sverige gör sjöräddningen och Kustbevakningen det arbetet, och många av sjöräddningens båtar körs av frivilliga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var testar företaget den självkörande bussen?",
+    "promptSv": "Vad gör en lidar?",
     "options": [
-     "I ett nytt bostadsområde",
-     "På en motorväg",
-     "På en flygplats",
-     "I en tunnel"
+     "Mäter avstånd med laserljus",
+     "Styr bussen",
+     "Beställer en taxi",
+     "Bromsar bilen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Just nu testar företaget en självkörande buss i ett nytt bostadsområde.",
-    "explanationJa": "{新|あたら}しい{住宅地|じゅうたくち}でテストしています。"
+    "explanationSv": "Det har kameror, radar och ofta en lidar, en sensor som skickar ut laserljus och mäter hur lång tid det tar innan ljuset kommer tillbaka.",
+    "explanationJa": "ライダーはレーザー{光|こう}を{出|だ}して、{戻|もど}ってくるまでの{時間|じかん}を{測|はか}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör säkerhetsföraren?",
-    "options": [
-     "Han säljer biljetter",
-     "Han kör bussen hela tiden",
-     "Han lagar lidarn",
-     "Han kan ta över direkt om något händer"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Han sitter längst fram och kan ta över direkt om något händer.",
-    "explanationJa": "{何|なに}かあればすぐに{運転|うんてん}を{代|か}われるよう{準備|じゅんび}しています。"
+    "focus": "inference",
+    "statementSv": "På automationsnivå 2 kan föraren läsa en bok medan bilen kör.",
+    "correct": false,
+    "explanationSv": "På nivå 2, som många nya bilar har, hjälper bilen till att styra och bromsa, men föraren måste hela tiden hålla koll på vägen.",
+    "explanationJa": "レベル2では、{運転者|うんてんしゃ}はいつも{道路|どうろ}に{注意|ちゅうい}していなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför står bussen still vid lastbilen?",
+    "focus": "usage",
+    "promptSv": "Vad gör en säkerhetsförare?",
     "options": [
-     "Den ser ett hinder",
-     "Batteriet är slut",
-     "Säkerhetsföraren har rast",
-     "Det är rött ljus"
+     "Kan ta över om något går fel",
+     "Kör bussen hela tiden",
+     "Säljer biljetter",
+     "Lagar lidarn"
     ],
     "correctIndex": 0,
-    "explanationSv": "Bussen ser ett hinder och står still.",
-    "explanationJa": "{障害物|しょうがいぶつ}を{見|み}つけたからです。"
+    "explanationSv": "Hen kör inte själv, men kan bromsa eller styra om något går fel.",
+    "explanationJa": "{保安|ほあん}{運転手|うんてんしゅ}は{自分|じぶん}では{運転|うんてん}しませんが、{問題|もんだい}があればすぐに{代|か}われます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sara sitter i bussen och kör den.",
-    "correct": false,
-    "explanationSv": "I kontrollrummet fjärrövervakar Sara alla bussar på skärmar.",
-    "explanationJa": "サラは{管制室|かんせいしつ}で、{画面|がめん}を{見|み}てバスを{監視|かんし}しています。"
+    "promptSv": "Vad är svårt för ett självkörande fordon, enligt texten?",
+    "options": [
+     "Att reagera rätt när något oväntat händer",
+     "Att köra rakt fram",
+     "Att hitta en app",
+     "Att se på natten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det svåra är inte att köra rakt fram, utan att reagera rätt när något oväntat händer, till exempel när ett barn springer ut på vägen.",
+    "explanationJa": "{難|むずか}しいのは、{予想外|よそうがい}のことが{起|お}きたときに{正|ただ}しく{反応|はんのう}することです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är ännu inte bestämt vem som har ansvaret om ett autonomt fordon krockar.",
+    "statementSv": "Det är inte klart vem som ska betala när en självkörande bil krockar.",
     "correct": true,
-    "explanationSv": "– Det får politikerna bestämma, säger Lena.",
-    "explanationJa": "{責任|せきにん}の{問題|もんだい}は、まだ{政治家|せいじか}が{決|き}めなければならないことです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Automationsnivåerna för fordon brukar delas in i sex steg, från 0 (ingen automation) till 5 (full automation).",
-    "source": "SAE International, standarden J3016",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Försök med självkörande fordon på allmän väg i Sverige kräver tillstånd från Transportstyrelsen.",
-    "source": "Förordning (2017:309) om försöksverksamhet med automatiserade fordon; Transportstyrelsen",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Robottaxi utan förare finns i kommersiell trafik i några städer i USA och Kina.",
-    "source": "Nyhetsrapportering, till exempel Sveriges Radio Ekot (2024–2025)",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "explanationSv": "Om en självkörande bil krockar, vem ska då betala: ägaren, tillverkaren eller den som skrev programmet?",
+    "explanationJa": "{自動運転車|じどううんてんしゃ}が{事故|じこ}を{起|お}こしたとき、{誰|だれ}が{責任|せきにん}を{負|お}うかはまだはっきりしていません。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om självkörande fordon och om framtidens trafik.",
   "discussionPoints": [
-   "Skulle du våga åka med en buss utan förare?",
-   "Vilka fördelar och nackdelar ser du med självkörande fordon?",
+   "Skulle du våga åka i en robottaxi? Varför eller varför inte?",
    "Vem tycker du ska ha ansvaret om en självkörande bil krockar?",
-   "Har du sett självkörande tåg eller bussar någonstans?"
+   "Vilka jobb tror du försvinner om fordonen kör själva?",
+   "Tror du att självkörande bussar passar bättre i Sverige eller i Japan?"
   ]
  },
  "standard": 2

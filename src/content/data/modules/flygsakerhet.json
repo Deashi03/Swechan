@@ -1,19 +1,20 @@
 {
  "id": "m.flygsakerhet",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Flygsäkerhet",
- "titleJa": "{航空|こうくう}の{安全|あんぜん}",
- "descriptionSv": "Du lär dig tala om vad som görs för att flyget ska vara säkert, från avisning och inspektioner till utredningar efter olyckor, och kan förstå nyheter om nödlandningar och tillbud.",
- "descriptionJa": "{除氷|じょひょう}や{点検|てんけん}から{事故|じこ}の{後|あと}の{調査|ちょうさ}まで、{飛行機|ひこうき}を{安全|あんぜん}にするために{何|なに}が{行|おこな}われているかを{話|はな}せるようになります。{緊急着陸|きんきゅうちゃくりく}やヒヤリハットについてのニュースが{理解|りかい}できるようになります。",
+ "titleJa": "{航空安全|こうくうあんぜん}",
+ "descriptionSv": "Lär dig förklara hur flygtrafiken styrs, hur piloter och flygledare talar med varandra och vad som gör flyget säkert.",
+ "descriptionJa": "{航空交通|こうくうこうつう}がどのように{管理|かんり}されているか、パイロットと{管制官|かんせいかん}がどう{連絡|れんらく}を{取|と}り{合|あ}うか、そして{何|なに}が{飛行機|ひこうき}の{旅|たび}を{安全|あんぜん}にしているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
   "flyg",
-  "säkerhet",
-  "fordon"
+  "säkerhet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.navigationssystem"
+ ],
  "related": [],
  "recommendedOrder": 4210.633000000001,
  "words": [
@@ -59,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vinter på Arlanda",
+  "titleSv": "Vem styr trafiken i luften?",
   "paragraphs": [
-   "Det är januari, och Kenji gör sin sista vecka på praktiken. Det är tjugo grader kallt på Arlanda. – På vintern är isbildning en av de största riskerna, säger Ingrid. Is på vingarna kan göra att planet inte får tillräckligt med lyftkraft.",
-   "Före starten avisar man planen. En bil sprutar varm, orange vätska över vingarna och flygkroppen. Kenji får hjälpa till med inspektionen efteråt. Han följer en checklista och kontrollerar att ingen is finns kvar.",
-   "Ingrid berättar att flygsäkerheten har blivit mycket bättre. – Flygolyckor är i dag mycket ovanliga, säger hon. Ett plan klarar till och med ett blixtnedslag. Men varje tillbud rapporteras, även små fel. Om något allvarligt händer utreder Statens haverikommission det, och då letar man först efter den svarta lådan.",
-   "På kvällen läser Kenji en nyhet. Ett plan i Norge fick en fågelkollision vid starten och sedan motorhaveri i den ena motorn. Piloterna nödlandade på samma flygplats, och personalen kunde evakuera alla passagerare utan skador.",
-   "Nästa dag flyger Kenji hem till Japan för att hälsa på sin familj. Han lyssnar noga på säkerhetsgenomgången, fast han har hört den många gånger. Över havet blir det lite turbulens, men Kenji är lugn. Han vet hur mycket arbete som ligger bakom varje resa."
+   "Varje dag flyger tusentals plan över Europa. För att de inte ska komma för nära varandra måste flygtrafiken styras, ungefär som trafiken på marken styrs med vägar och ljus. Det är flygledarnas jobb. De ger piloterna lov att starta och landa och säger vilken höjd och kurs planen ska hålla.",
+   "Luften över ett land kallas landets luftrum. Landet bestämmer över sitt luftrum, precis som det bestämmer över sin mark. Luftrummet är delat i områden, och i varje område är det en grupp flygledare som har ansvaret. När ett plan flyger från ett område till ett annat lämnas det över till nästa grupp.",
+   "Nära flygplatsen sitter flygledarna i kontrolltornet. Därifrån ser de ut över banorna. Före start och landning anropar piloten tornet via radio, och flygledaren svarar. Under anflygningen, när planet sjunker mot banan, får piloten de sista instruktionerna. Är det tjock dimma eller snö på banan kan flygledaren omdirigera planet till en annan flygplats.",
+   "För att se planen använder flygledarna radar. Men radarn visar bara att det finns något i luften. Det är transpondern i planet som svarar och berättar vilket plan det är och på vilken höjd det flyger. Varje plan får en egen kod med fyra siffror. Förr hittade piloterna vägen med hjälp av radiofyrar, sändare på marken som skickar ut radiosignaler. I dag används satelliter mest, men radiofyrarna finns kvar som extra hjälp.",
+   "Allt detta är en del av flygsäkerheten, alltså allt som görs för att det inte ska bli olyckor. Det handlar om hur planen byggs och lagas, hur piloterna tränar och hur flygledarna arbetar. Tack vare det arbetet är olyckor med flygplan i dag mycket ovanliga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en av de största riskerna på vintern, enligt Ingrid?",
+    "promptSv": "Var sitter flygledarna nära flygplatsen?",
     "options": [
-     "Turbulens",
-     "Värme",
-     "Isbildning",
-     "Dimma"
+     "I planet",
+     "Vid radiofyren",
+     "I terminalen",
+     "I kontrolltornet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– På vintern är isbildning en av de största riskerna, säger Ingrid.",
-    "explanationJa": "{冬|ふゆ}は{着氷|ちゃくひょう}が{大|おお}きなリスクの{一|ひと}つです。"
+    "correctIndex": 3,
+    "explanationSv": "Nära flygplatsen sitter flygledarna i kontrolltornet.",
+    "explanationJa": "{空港|くうこう}の{近|ちか}くでは、{管制官|かんせいかん}は{管制塔|かんせいとう}にいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur avisar man planen?",
+    "focus": "usage",
+    "promptSv": "Vad gör en pilot som anropar tornet?",
     "options": [
-     "En bil sprutar varm vätska över planet",
-     "Man väntar tills isen smälter",
-     "Man ställer planet i solen",
-     "Man flyger högt upp"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En bil sprutar varm, orange vätska över vingarna och flygkroppen.",
-    "explanationJa": "{車|くるま}が{温|あたた}かい{液体|えきたい}を{飛行機|ひこうき}に{吹|ふ}きかけます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem utreder allvarliga olyckor i Sverige?",
-    "options": [
-     "Flygbolaget",
-     "Ingrid och Kenji",
-     "Statens haverikommission",
-     "Kabinpersonalen"
+     "Landar planet",
+     "Byter kod på transpondern",
+     "Tar kontakt via radio",
+     "Ändrar kurs"
     ],
     "correctIndex": 2,
-    "explanationSv": "Om något allvarligt händer utreder Statens haverikommission det …",
-    "explanationJa": "{国家事故調査委員会|こっかじこちょうさいいんかい}が{調査|ちょうさ}します。"
+    "explanationSv": "Före start och landning anropar piloten tornet via radio, och flygledaren svarar.",
+    "explanationJa": "「anropa」とは、{無線|むせん}で{呼|よ}びかけて{連絡|れんらく}を{取|と}ることです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Många passagerare skadades i Norge.",
+    "statementSv": "Radarn visar själv vilket plan det är och på vilken höjd det flyger.",
     "correct": false,
-    "explanationSv": "… personalen kunde evakuera alla passagerare utan skador.",
-    "explanationJa": "{乗客|じょうきゃく}は{全員|ぜんいん}、けがなく{避難|ひなん}できました。"
+    "explanationSv": "Det är transpondern i planet som svarar och berättar vilket plan det är och på vilken höjd det flyger.",
+    "explanationJa": "どの{飛行機|ひこうき}か、どの{高度|こうど}かを{伝|つた}えるのは、レーダーではなくトランスポンダーです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför kan flygledaren omdirigera ett plan?",
+    "options": [
+     "Planet har för många passagerare",
+     "Piloten vill flyga längre",
+     "Transpondern har en ny kod",
+     "Det är dåligt väder vid flygplatsen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Är det tjock dimma eller snö på banan kan flygledaren omdirigera planet till en annan flygplats.",
+    "explanationJa": "{霧|きり}や{雪|ゆき}で{着陸|ちゃくりく}できないと、{別|べつ}の{空港|くうこう}へ{行|い}き{先|さき}が{変|か}えられることがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji känner sig trygg på planet hem.",
-    "correct": true,
-    "explanationSv": "Över havet blir det lite turbulens, men Kenji är lugn.",
-    "explanationJa": "{揺|ゆ}れても{落|お}ち{着|つ}いているので、{安心|あんしん}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Statens haverikommission utreder olyckor och allvarliga tillbud inom bland annat luftfart, sjöfart och spårtrafik.",
-    "source": "Statens haverikommission (SHK)",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Flygplan avisas före start med en uppvärmd vätska när det finns is, snö eller frost på planet.",
-    "source": "Swedavia, ”Avisning”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Trafikflygplan är byggda för att klara blixtnedslag.",
-    "source": "Nationalencyklopedin, uppslaget ”blixt”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "statementSv": "Radiofyrar används inte alls längre.",
+    "correct": false,
+    "explanationSv": "I dag används satelliter mest, men radiofyrarna finns kvar som extra hjälp.",
+    "explanationJa": "{今|いま}はおもに{衛星|えいせい}が{使|つか}われますが、{無線標識|むせんひょうしき}も{予備|よび}として{残|のこ}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet när man flyger.",
+  "scenarioSv": "Ni pratar om att flyga och om säkerheten i luften.",
   "discussionPoints": [
-   "Brukar du lyssna på säkerhetsgenomgången när du flyger?",
-   "Är du rädd för att flyga? Vad hjälper dig att känna dig lugn?",
-   "Har du suttit i ett plan som fick vänta på att bli avisat?",
-   "Varför tror du att flyget är så säkert jämfört med andra sätt att resa?"
+   "Känner du dig trygg när du flyger? Varför eller varför inte?",
+   "Skulle du vilja arbeta som flygledare? Vad tror du är svårast?",
+   "Har ditt plan någon gång fått landa på en annan flygplats än du hade tänkt?",
+   "Varför tror du att flyget har blivit så mycket säkrare?"
   ]
  },
  "standard": 2

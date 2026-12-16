@@ -1,19 +1,20 @@
 {
  "id": "m.asfalt-och-belaggning",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Asfalt och beläggning",
  "titleJa": "アスファルトと{舗装|ほそう}",
- "descriptionSv": "Du lär dig att prata om vad som ligger överst på gator och vägar: hur ny asfalt görs och läggs, vilka andra beläggningar som finns för vägar och uppfarter och hur man beskriver en väg som har blivit sliten.",
- "descriptionJa": "{通|とお}りや{道路|どうろ}のいちばん{上|うえ}にあるものについて{話|はな}せるようになります。{新|あたら}しいアスファルトがどのようにつくられて{敷|し}かれるのか、{道路|どうろ}や{車|くるま}の{乗|の}り{入|い}れ{口|ぐち}にはほかにどんな{舗装|ほそう}があるのか、すり{減|へ}った{道路|どうろ}をどう{説明|せつめい}するのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur asfalt tillverkas och läggs, varför vägar slits och vilka andra sorters vägar som finns.",
+ "descriptionJa": "アスファルトがどう{作|つく}られ{敷|し}かれるか、なぜ{道路|どうろ}がすり{減|へ}るか、そしてほかにどんな{種類|しゅるい}の{道|みち}があるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T04",
  "tags": [
-  "vägar",
-  "byggande",
-  "infrastruktur"
+  "väg",
+  "byggteknik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vagens-lager"
+ ],
  "related": [],
  "recommendedOrder": 4110.6342,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ny asfalt på gatan",
+  "titleSv": "Ytan som vi kör på",
   "paragraphs": [
-   "Sara och Johan har köpt ett gammalt hus i Örebro. Uppfarten är en grusväg full av gropar, och på våren blir den lerig. De vill göra något åt den.",
-   "Ett företag ger dem två förslag: att asfaltera uppfarten eller att lägga marksten. Asfalt är billigare, men marksten är lättare att laga och ser trevligare ut. – Gatan där jag växte upp hade kullersten, säger Johan. Men det är alldeles för dyrt.",
-   "Samtidigt får gatan utanför en ny beläggning. En morgon kommer en lastbil från asfaltverket med varm asfalt. Den häller asfalten i en asfaltläggare, som lägger ut ett jämnt svart lager. Efter maskinen kör en tung vält fram och tillbaka.",
-   "Den gamla asfalten var ojämn och hade djupa hjulspår efter dubbdäcken. – Nu blir det tyst och slätt, säger grannen Ingrid. Men vid hennes uppfart syns en tydlig skarv mellan den nya och den gamla asfalten.",
-   "Dagen efter målar en bil ny vägmarkering på gatan. Sara och Johan bestämmer sig för marksten, men kanten mot gatan får vara kvar i gatsten. Vägen till deras sommarstuga har bara oljegrus, och den får vara som den är."
+   "Det översta lagret på en väg kallas beläggning. Det kan vara asfalt, betong eller sten, men i Sverige är de flesta större vägar asfalterade. Asfalt består av sten och grus som har blandats med ett svart och klibbigt ämne som kommer från olja.",
+   "Asfalten tillverkas på ett asfaltverk, där man värmer upp sten och grus och blandar dem med det svarta ämnet. Asfalten måste vara varm när den läggs, så lastbilarna kör den snabbt till vägen. Där häller de den i en asfaltläggare, en stor maskin som går långsamt framåt och lämnar efter sig ett jämnt svart lager. Efter den kommer en tung maskin som packar asfalten. Sist målar man vägmarkeringen, till exempel mittlinjen och linjerna vid kanten.",
+   "Med tiden slits beläggningen. Tunga lastbilar och dubbdäck nöter ner asfalten där hjulen kör, och det bildas hjulspår. När det regnar blir vatten stående i spåren, och bilarna kan få sämre grepp. Ett annat problem är skarvar, de ställen där ny asfalt möter gammal. Där kan vatten komma in, och vägen går lättare sönder.",
+   "Alla vägar har inte asfalt. På små vägar med lite trafik lägger man ofta oljegrus, en billigare beläggning av grus som har blandats med olja. Ute på landet finns det också många grusvägar, där inget håller ihop gruset. Där dammar det när bilarna kör.",
+   "En viktig fråga för alla vägar är bärigheten, alltså hur tunga bilar och lastbilar vägen klarar. På våren, när tjälen går ur marken, blir många grusvägar mjuka. Då kan kommunen sätta upp skyltar om att bärigheten är sänkt, och tunga lastbilar får inte köra där förrän vägen har torkat."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ser uppfarten ut när Sara och Johan flyttar in?",
+    "promptSv": "Var tillverkas asfalten?",
     "options": [
-     "Den har ny asfalt",
-     "Den har kullersten",
-     "Det är en grusväg full av gropar",
-     "Den har marksten"
+     "På vägen",
+     "I en asfaltläggare",
+     "På en grusväg",
+     "På ett asfaltverk"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Uppfarten är en grusväg full av gropar, och på våren blir den lerig.",
-    "explanationJa": "{乗|の}り{入|い}れ{口|ぐち}は、{穴|あな}だらけの{砂利道|じゃりみち}です。"
+    "correctIndex": 3,
+    "explanationSv": "Asfalten tillverkas på ett asfaltverk, där man värmer upp sten och grus och blandar dem med det svarta ämnet.",
+    "explanationJa": "アスファルトはアスファルトプラントで{作|つく}られます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör välten?",
+    "focus": "usage",
+    "promptSv": "Vad gör en asfaltläggare?",
     "options": [
-     "Den häller asfalt i maskinen",
-     "Den kör fram och tillbaka efter asfaltläggaren",
-     "Den målar vägmarkeringen",
-     "Den gör hjulspår i asfalten"
+     "Målar linjer på vägen",
+     "Värmer upp sten och grus",
+     "Tar bort gammal asfalt",
+     "Lägger ut ett jämnt lager asfalt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Efter maskinen kör en tung vält fram och tillbaka.",
-    "explanationJa": "フィニッシャーの{後|あと}を、{重|おも}いローラーが{行|い}ったり{来|き}たりします。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför fick gatan en ny beläggning?",
-    "options": [
-     "Den gamla asfalten var ojämn och hade hjulspår",
-     "Det fanns ingen vägmarkering",
-     "Grannen ville ha kullersten",
-     "Bussarna skulle börja köra där"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den gamla asfalten var ojämn och hade djupa hjulspår efter dubbdäcken.",
-    "explanationJa": "{古|ふる}いアスファルトはでこぼこで、{深|ふか}いわだちがあったからです。"
+    "correctIndex": 3,
+    "explanationSv": "Där häller de den i en asfaltläggare, en stor maskin som går långsamt framåt och lämnar efter sig ett jämnt svart lager.",
+    "explanationJa": "フィニッシャーは、ゆっくり{進|すす}みながらアスファルトを{平|たい}らに{敷|し}く{機械|きかい}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Vid Ingrids uppfart syns det inte var den nya asfalten börjar.",
-    "correct": false,
-    "explanationSv": "Men vid hennes uppfart syns en tydlig skarv mellan den nya och den gamla asfalten.",
-    "explanationJa": "{新|あたら}しいアスファルトと{古|ふる}いアスファルトの{間|あいだ}に、はっきりした{継|つ}ぎ{目|め}が{見|み}えます。"
+    "statementSv": "Hjulspår bildas där hjulen nöter ner asfalten.",
+    "correct": true,
+    "explanationSv": "Tunga lastbilar och dubbdäck nöter ner asfalten där hjulen kör, och det bildas hjulspår.",
+    "explanationJa": "{重|おも}いトラックやスパイクタイヤがアスファルトをすり{減|へ}らすと、わだちができます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför är en skarv en svag punkt i vägen?",
+    "options": [
+     "Den är målad vit",
+     "Vatten kan komma in där",
+     "Den är gjord av grus",
+     "Den är för varm"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Där kan vatten komma in, och vägen går lättare sönder.",
+    "explanationJa": "{継|つ}ぎ{目|め}からは{水|みず}が{入|はい}り{込|こ}むので、{道路|どうろ}が{傷|いた}みやすくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sara och Johan väljer det som är lättast att laga.",
-    "correct": true,
-    "explanationSv": "Asfalt är billigare, men marksten är lättare att laga och ser trevligare ut.",
-    "explanationJa": "{二人|ふたり}は{修理|しゅうり}しやすい{敷石|しきいし}を{選|えら}びました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Asfalt består till största delen av sten och grus som hålls ihop av bitumen.",
-    "source": "Nationalencyklopedin, uppslagsordet asfalt",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Dubbdäck nöter på vägbeläggningen och ger hjulspår och partiklar i luften.",
-    "source": "VTI (Statens väg- och transportforskningsinstitut), om dubbdäckens slitage",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "statementSv": "Tunga lastbilar kan få köra på mjuka grusvägar hela våren.",
+    "correct": false,
+    "explanationSv": "Då kan kommunen sätta upp skyltar om att bärigheten är sänkt, och tunga lastbilar får inte köra där förrän vägen har torkat.",
+    "explanationJa": "{春|はる}に{道|みち}がやわらかくなると、{乾|かわ}くまで{重|おも}いトラックは{通|とお}れないことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gator, uppfarter och asfalt.",
+  "scenarioSv": "Ni pratar om vägarna där ni bor och om att resa på landet.",
   "discussionPoints": [
-   "Vilken beläggning har gatan där du bor?",
-   "Skulle du välja asfalt eller marksten på en uppfart? Varför?",
-   "Har du sett en asfaltläggare och en vält arbeta?",
-   "Finns det många grusvägar i Japan?"
+   "Har du kört eller cyklat på en grusväg? Hur var det?",
+   "Har du sett när en väg asfalteras? Hur luktade det?",
+   "Varför tror du att många vägar på landet inte är asfalterade?",
+   "Hur är vägarna i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2
