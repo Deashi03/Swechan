@@ -112284,19 +112284,20 @@
   {
    "id": "m.matverktyg",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Mätverktyg",
    "titleJa": "{測定工具|そくていこうぐ}",
-   "descriptionSv": "Hur man mäter och kontrollerar mått i verkstaden och på bygget: vad de vanliga mätverktygen heter, hur man läser av dem och hur man talar om exakta mått och raka linjer.",
-   "descriptionJa": "{作業場|さぎょうば}や{建築現場|けんちくげんば}で{寸法|すんぽう}を{測|はか}り、{確|たし}かめる{方法|ほうほう}を{学|まな}びます。よく{使|つか}う{測定工具|そくていこうぐ}の{名前|なまえ}、{目盛|めも}りの{読|よ}み{方|かた}、{正確|せいかく}な{寸法|すんぽう}やまっすぐな{線|せん}についての{話|はな}し{方|かた}を{学|まな}びます。",
+   "descriptionSv": "Lär dig välja rätt verktyg för att mäta och markera när du bygger något, och förklara varför man ska mäta noggrant.",
+   "descriptionJa": "ものを{作|つく}るときに{測|はか}ったり{印|しるし}をつけたりするための{正|ただ}しい{道具|どうぐ}を{選|えら}び、なぜ{正確|せいかく}に{測|はか}るべきなのかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
-    "verktyg",
-    "verkstad",
-    "mätning"
+    "teknik",
+    "verktyg"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.elverktyg"
+   ],
    "related": [],
    "recommendedOrder": 4010.5266,
    "words": [
@@ -112345,21 +112346,23 @@
    "bodyFile": "matverktyg.json"
   },
   {
-   "id": "m.fo-271",
-   "contentVersion": 2,
-   "updatedAt": "2026-11-25",
-   "titleSv": "Borrning och sågning (utkast)",
+   "id": "m.borra-och-saga",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Borrning och sågning",
    "titleJa": "{穴|あな}あけと{切断|せつだん}",
-   "descriptionSv": "Hur man berättar om att borra och såga: vilka sågar som passar för trä och metall, hur man gör hål som skruven sitter bra i och hur man håller fast arbetet medan man arbetar.",
-   "descriptionJa": "{穴|あな}をあけたり、のこぎりで{切|き}ったりすることについて{話|はな}す{方法|ほうほう}を{学|まな}びます。{木|き}や{金属|きんぞく}に{合|あ}うのこぎりの{種類|しゅるい}、ねじがしっかり{留|と}まる{穴|あな}のあけ{方|かた}、{作業中|さぎょうちゅう}に{材料|ざいりょう}を{固定|こてい}する{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig välja rätt såg för olika arbeten och förklara hur man borrar och skruvar i trä utan att det spricker.",
+   "descriptionJa": "いろいろな{作業|さぎょう}に{合|あ}ったのこぎりを{選|えら}び、{木|き}を{割|わ}らずに{穴|あな}をあけたりねじを{締|し}めたりする{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
+    "teknik",
     "verktyg",
-    "verkstad",
     "trä"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.matverktyg"
+   ],
    "related": [],
    "recommendedOrder": 4010.5271,
    "words": [
@@ -112405,7 +112408,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-271.json"
+   "bodyFile": "borra-och-saga.json"
   },
   {
    "id": "m.slipning-och-polering",
