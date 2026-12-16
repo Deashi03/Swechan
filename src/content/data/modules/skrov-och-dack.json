@@ -1,19 +1,20 @@
 {
  "id": "m.skrov-och-dack",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Skrov och däck",
  "titleJa": "{船体|せんたい}と{甲板|かんぱん}",
- "descriptionSv": "Du lär dig att beskriva hur ett fartyg är byggt, vad de viktigaste delarna heter från botten till masten och hur man anger riktningar ombord, till exempel när du besöker ett varv eller åker färja.",
- "descriptionJa": "{船|ふね}がどのように{造|つく}られているか、{船底|せんてい}からマストまでのおもな{部分|ぶぶん}の{名前|なまえ}、{船|ふね}の{上|うえ}での{方向|ほうこう}の{言|い}い{方|かた}を{学|まな}びます。{造船所|ぞうせんじょ}を{訪|おとず}れたり、フェリーに{乗|の}ったりするときに{役立|やくだ}ちます。",
+ "descriptionSv": "Lär dig beskriva hur ett fartyg är byggt och säga var saker finns på fartyget med sjöfartens egna ord.",
+ "descriptionJa": "{船|ふね}がどのように{造|つく}られているかを{説明|せつめい}し、{航海|こうかい}で{使|つか}う{言葉|ことば}で、{船|ふね}のどこに{何|なに}があるかを{言|い}えるようになります。",
  "categoryId": "R07-A06-T05",
  "tags": [
   "sjöfart",
-  "fordon",
   "teknik"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.olyckor-och-risker-i-luften"
+ ],
  "related": [],
  "recommendedOrder": 4210.6336,
  "words": [
@@ -59,87 +60,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Praktik på ett varv",
+  "titleSv": "Ett fartygs delar",
   "paragraphs": [
-   "Yuki läser till sjöingenjör och gör praktik på ett varv på västkusten. Där bygger man ett nytt fartyg, en färja som ska gå mellan fastlandet och en ö.",
-   "Första dagen visar arbetsledaren Lars henne runt. Skrovet är av stål och står fortfarande på land. Längst ner går kölen som en ryggrad från fören till aktern.",
-   "En målare håller på att måla en rand runt hela skrovet. – Det är vattenlinjen, förklarar Lars. Allt under den kommer att vara under vatten när färjan flyter.",
-   "Sedan går de uppför landgången och ut på däck. Längs kanten sitter en hög reling. Högst upp, framför masten, ligger bryggan, där kaptenen ska styra fartyget. Lars visar också hytterna, där passagerarna kan sova ombord under resan.",
-   "– Kom ihåg att babord är vänster och styrbord är höger när man tittar mot fören, säger Lars. Om två veckor ska varvet sjösätta färjan. Yuki ser fram emot dagen när det nya fartyget glider ner i vattnet för första gången."
+   "Ett fartyg är ett stort skepp som går på havet eller på stora sjöar. Fartyg finns i många sorter, från färjor till isbrytare, men de är byggda på ungefär samma sätt. För att kunna tala om dem behöver man några särskilda ord.",
+   "Själva kroppen på fartyget kallas skrovet. Det är det skal som håller fartyget flytande. Längst ner i skrovet går kölen, en lång och stark del från fören till aktern. Kölen fungerar som fartygets ryggrad, och resten av skrovet byggs upp från den. Fören är den del som är längst fram.",
+   "Den linje på skrovet där vattenytan når upp kallas vattenlinjen. Den visar hur djupt fartyget ligger. När fartyget har mycket last sjunker det djupare, och vattenlinjen hamnar högre upp på skrovet. Ett hål under vattenlinjen är farligt, eftersom vatten då strömmar in.",
+   "Till sjöss säger man inte vänster och höger. Babord är vänster sida och styrbord höger sida, när man tittar framåt mot fören. Orden gäller alltid på samma sätt, oavsett åt vilket håll man själv står. Därför blir det inga missförstånd när någon ropar att det finns en båt om styrbord.",
+   "Fartyget styrs från bryggan, en plats högt upp där man ser ut över havet åt alla håll. Där finns ratten, radarn och skärmarna med sjökort. Runt kanten på däcket går relingen, ett räcke som skyddar mot att man faller i vattnet.",
+   "Fartyg är också viktiga när något går fel i luften. Om ett flygplan måste nödlanda på havet, kan det närmaste fartyget få i uppdrag att snabbt åka dit och hjälpa till."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var gör Yuki sin praktik?",
+    "promptSv": "Vad kallas den del av fartyget som går från fören till aktern längst ner?",
     "options": [
-     "På ett varv på västkusten",
-     "På en flygplats",
-     "På en färja till Gotland",
-     "I en hamn i Stockholm"
+     "Kölen",
+     "Relingen",
+     "Bryggan",
+     "Vattenlinjen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Yuki läser till sjöingenjör och gör praktik på ett varv på västkusten.",
-    "explanationJa": "ユキは{西海岸|にしかいがん}の{造船所|ぞうせんじょ}で{実習|じっしゅう}をしています。"
+    "explanationSv": "Längst ner i skrovet går kölen, en lång och stark del från fören till aktern.",
+    "explanationJa": "{船体|せんたい}のいちばん{下|した}を、{船首|せんしゅ}から{船尾|せんび}まで{竜骨|りゅうこつ}が{通|とお}っています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var går kölen?",
-    "options": [
-     "Längst ner, från fören till aktern",
-     "Runt hela däcket",
-     "Högst upp på masten",
-     "Mellan hytterna"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Längst ner går kölen som en ryggrad från fören till aktern.",
-    "explanationJa": "{竜骨|りゅうこつ}は{一番下|いちばんした}を{船首|せんしゅ}から{船尾|せんび}まで{通|とお}っています。"
+    "focus": "inference",
+    "statementSv": "När ett fartyg lastas mer, hamnar vattenlinjen högre upp på skrovet.",
+    "correct": true,
+    "explanationSv": "När fartyget har mycket last sjunker det djupare, och vattenlinjen hamnar högre upp på skrovet.",
+    "explanationJa": "{荷物|にもつ}が{多|おお}いと{船|ふね}は{深|ふか}く{沈|しず}み、{喫水線|きっすいせん}は{船体|せんたい}の{上|うえ}のほうになります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad visar randen som målaren målar runt skrovet?",
+    "promptSv": "En båt syns på höger sida när du tittar mot fören. Var syns den?",
     "options": [
-     "Var bryggan ligger",
-     "Vattenlinjen",
-     "Var passagerarna sover",
-     "Hur gammalt fartyget är"
+     "Om babord",
+     "Om styrbord",
+     "I fören",
+     "På bryggan"
     ],
     "correctIndex": 1,
-    "explanationSv": "Det är vattenlinjen, förklarar Lars.",
-    "explanationJa": "{線|せん}は{喫水線|きっすいせん}を{示|しめ}しています。"
+    "explanationSv": "Babord är vänster sida och styrbord höger sida, när man tittar framåt mot fören.",
+    "explanationJa": "{船首|せんしゅ}に{向|む}かって{右側|みぎがわ}は「styrbord（{右舷|うげん}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Bryggan ligger längst ner i fartyget.",
-    "correct": false,
-    "explanationSv": "Högst upp, framför masten, ligger bryggan, där kaptenen ska styra fartyget.",
-    "explanationJa": "ブリッジは{一番上|いちばんうえ}にあります。"
+    "promptSv": "Var styr man fartyget från?",
+    "options": [
+     "Från kölen",
+     "Från relingen",
+     "Från skrovet",
+     "Från bryggan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Fartyget styrs från bryggan, en plats högt upp där man ser ut över havet åt alla håll.",
+    "explanationJa": "{船|ふね}は、{高|たか}いところにあるブリッジから{操縦|そうじゅう}されます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Färjan har inte varit i vattnet ännu.",
-    "correct": true,
-    "explanationSv": "Skrovet … står fortfarande på land. Om två veckor ska varvet sjösätta färjan.",
-    "explanationJa": "フェリーはまだ{陸|りく}の{上|うえ}にあり、{二週間後|にしゅうかんご}に{進水|しんすい}します。"
+    "statementSv": "Ett hål ovanför vattenlinjen är lika farligt som ett hål under den.",
+    "correct": false,
+    "explanationSv": "Ett hål under vattenlinjen är farligt, eftersom vatten då strömmar in.",
+    "explanationJa": "{危険|きけん}なのは{喫水線|きっすいせん}より{下|した}の{穴|あな}です。そこから{水|みず}が{入|はい}ってくるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fartyg och om resor med båt.",
+  "scenarioSv": "Ni pratar om fartyg och om att resa på havet.",
   "discussionPoints": [
-   "Har du åkt med en stor färja eller ett kryssningsfartyg? Hur var det?",
-   "Vilken del av ett fartyg skulle du helst vilja se: bryggan, hytterna eller däcket?",
-   "Hur kan man komma ihåg vad som är babord och vad som är styrbord?",
-   "Skulle du vilja arbeta på ett varv eller ombord på ett fartyg? Varför?"
+   "Har du rest med en stor färja eller ett annat fartyg? Hur var det?",
+   "Varför tror du att man säger babord och styrbord i stället för vänster och höger?",
+   "Skulle du vilja arbeta på ett fartyg? Vilket jobb i så fall?",
+   "Vilka ord för båtar och havet finns på japanska som är svåra att översätta?"
   ]
  },
  "standard": 2
