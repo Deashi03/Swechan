@@ -1,19 +1,20 @@
 {
  "id": "m.jetmotorer",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Jetmotorer",
- "titleJa": "ジェットエンジン",
- "descriptionSv": "Du lär dig förklara steg för steg hur en jetmotor fungerar, från luften som sugs in till gaserna som blåser ut, och kan samtala om flygbuller och flygets utsläpp.",
- "descriptionJa": "ジェットエンジンが、{空気|くうき}を{吸|す}い{込|こ}んでからガスを{吹|ふ}き{出|だ}すまで、どのように{動|うご}くのかを{順|じゅん}を{追|お}って{説明|せつめい}できるようになります。また、{飛行機|ひこうき}の{騒音|そうおん}や{排出|はいしゅつ}について{話|はな}し{合|あ}えるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Jetmotorn från start till landning",
+ "titleJa": "ジェットエンジン：{離陸|りりく}から{着陸|ちゃくりく}まで",
+ "descriptionSv": "Lär dig förklara hur en jetmotor fungerar och vad motorerna gör när ett flygplan lyfter, flyger och landar.",
+ "descriptionJa": "ジェットエンジンのしくみと、{飛行機|ひこうき}が{離陸|りりく}し、{飛|と}び、{着陸|ちゃくりく}するときにエンジンが{何|なに}をしているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
-  "flyg",
   "teknik",
-  "fordon"
+  "transport"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.lyftkraft-och-vingprofiler"
+ ],
  "related": [],
  "recommendedOrder": 4210.6306,
  "words": [
@@ -59,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Motorerna under vingen",
+  "titleSv": "Jetmotorn från start till landning",
   "paragraphs": [
-   "Kenjis andra vecka på praktiken handlar om jetmotorer. Ingrid öppnar en av motorerna under vingen på ett jetplan. – Nu ska du få se hur den fungerar inuti, säger hon.",
-   "Längst fram sitter luftintaget och en stor fläkt. Fläkten suger in luften. En del av luften går in i kompressorn, som trycker ihop den. Sedan kommer brännkammaren, där flygbränslet sprutas in och brinner. Flygbränsle är ett slags fotogen.",
-   "De heta gaserna får turbinen att snurra, och turbinen driver i sin tur kompressorn och fläkten. Längst bak blåser gaserna ut som en het avgasstråle. Den ger planet dragkraft. – Därför får ingen stå bakom motorerna när de går, säger Ingrid.",
-   "På eftermiddagen provkör de en motor. Kenji har hörselskydd, men det dånar ändå. På skärmen ser han hur varvtalet stiger. – Bullret är ett problem för dem som bor nära flygplatsen, säger Ingrid. Och utsläppen av koldioxid är ett problem för hela världen.",
-   "På kvällen ser Kenji ett program om flygvapnet. Ett svenskt stridsflygplan startar med efterbrännaren påslagen, och en lång eld syns bakom planet. Det kan flyga i överljudsfart. Kenji bestämmer sig för att någon gång åka till Flygvapenmuseum i Linköping."
+   "Nästan alla stora passagerarplan i dag är jetplan. Under varje vinge hänger en jetmotor, och den arbetar på samma sätt under hela resan: luft in fram, eld i mitten och heta gaser ut bak.",
+   "Längst fram sitter luftintaget, en stor rund öppning med en fläkt. Den suger in enorma mängder luft varje sekund. Luften trycks ihop och leds in i brännkammaren. Där sprutas bränsle in, och blandningen brinner hela tiden vid en temperatur på över tusen grader.",
+   "De heta gaserna rusar sedan ut bakåt som en kraftig avgasstråle. Det är den som ger dragkraften. Därför får ingen stå bakom ett jetplan när motorerna går. Vid starten ger motorerna nästan full dragkraft, och när farten är tillräckligt hög lyfter planet. Sedan fortsätter det att stiga tills det når sin höjd.",
+   "Inför landningen drar piloten ner motorerna nästan helt. Planet kan då glidflyga en lång sträcka mot flygplatsen, eftersom vingarna fortfarande ger lyftkraft. Det sparar mycket bränsle. Det har till och med hänt att stora jetplan har fått slut på bränsle och ändå kunnat glidflyga ända fram till en bana.",
+   "Stridsflygplan har ofta en efterbrännare längst bak i motorn. Där sprutas extra bränsle in i avgasstrålen, och en lång eld syns bakom planet. Dragkraften ökar kraftigt, men bränslet tar slut fort. Därför används efterbrännaren bara korta stunder, till exempel vid en snabb start."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör kompressorn?",
+    "promptSv": "Var brinner bränslet i en jetmotor?",
     "options": [
-     "Den tänder bränslet",
-     "Den kyler motorn",
-     "Den bromsar planet",
-     "Den trycker ihop luften"
+     "I luftintaget",
+     "I vingen",
+     "I brännkammaren",
+     "I avgasstrålen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En del av luften går in i kompressorn, som trycker ihop den.",
-    "explanationJa": "コンプレッサーは{空気|くうき}を{圧縮|あっしゅく}します。"
+    "correctIndex": 2,
+    "explanationSv": "Luften trycks ihop och leds in i brännkammaren.",
+    "explanationJa": "{空気|くうき}は{圧縮|あっしゅく}されて、{燃焼室|ねんしょうしつ}に{送|おく}られます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad för slags bränsle använder jetplan?",
-    "options": [
-     "Vanlig bensin",
-     "Ett slags fotogen",
-     "Diesel",
-     "El från batterier"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Flygbränsle är ett slags fotogen.",
-    "explanationJa": "ジェット{機|き}の{燃料|ねんりょう}は{灯油|とうゆ}の{一種|いっしゅ}です。"
+    "statementSv": "Det är farligt att stå bakom ett jetplan när motorerna går.",
+    "correct": true,
+    "explanationSv": "Därför får ingen stå bakom ett jetplan när motorerna går.",
+    "explanationJa": "そのため、エンジンが{動|うご}いているときは、だれもジェット{機|き}の{後|うし}ろに{立|た}ってはいけません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får ingen stå bakom motorerna när de går?",
+    "focus": "usage",
+    "promptSv": "Vad gör planet efter att det har lyft?",
     "options": [
-     "Det är för mörkt där",
-     "Avgasstrålen är het och stark",
-     "Fläkten sitter där",
-     "Det är för kallt där"
+     "Det glidflyger mot marken",
+     "Det stänger av motorerna",
+     "Det slår på efterbrännaren",
+     "Det stiger tills det når sin höjd"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Längst bak blåser gaserna ut som en het avgasstråle. … – Därför får ingen stå bakom motorerna när de går, säger Ingrid.",
-    "explanationJa": "{後|うし}ろからは{熱|あつ}くて{強|つよ}い{噴流|ふんりゅう}が{出|で}るからです。"
+    "correctIndex": 3,
+    "explanationSv": "Sedan fortsätter det att stiga tills det når sin höjd.",
+    "explanationJa": "その{後|あと}、{予定|よてい}の{高度|こうど}に{達|たっ}するまで{上昇|じょうしょう}を{続|つづ}けます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det var tyst när de provkörde motorn.",
-    "correct": false,
-    "explanationSv": "Kenji har hörselskydd, men det dånar ändå.",
-    "explanationJa": "{耳|みみ}あてをしていても、ごうごうと{大|おお}きな{音|おと}がしました。"
+    "focus": "inference",
+    "promptSv": "Varför kan ett plan glidflyga utan full dragkraft?",
+    "options": [
+     "Avgasstrålen blir starkare",
+     "Luftintaget stängs",
+     "Vingarna ger fortfarande lyftkraft",
+     "Brännkammaren blir varmare"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Planet kan då glidflyga en lång sträcka mot flygplatsen, eftersom vingarna fortfarande ger lyftkraft.",
+    "explanationJa": "{翼|つばさ}がまだ{揚力|ようりょく}を{生|う}んでいるので、{飛行機|ひこうき}は{空港|くうこう}に{向|む}かって{長|なが}い{距離|きょり}を{滑空|かっくう}できます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Stridsflygplanet kan flyga fortare än ljudet.",
-    "correct": true,
-    "explanationSv": "Det kan flyga i överljudsfart.",
-    "explanationJa": "{超音速|ちょうおんそく}で{飛|と}べるので、{音|おと}より{速|はや}く{飛|と}べます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en jetmotor trycks luften ihop i en kompressor, blandas med bränsle som brinner i en brännkammare och driver en turbin innan gaserna strömmar ut bakåt.",
-    "source": "Nationalencyklopedin, uppslaget ”jetmotor”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bränslet till jetmotorer är ett slags fotogen.",
-    "source": "Nationalencyklopedin, uppslaget ”jetbränsle”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ljudets hastighet i luft nära marken är ungefär 340 meter per sekund, drygt 1 200 kilometer i timmen.",
-    "source": "Nationalencyklopedin, uppslaget ”ljudhastighet”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I dag flyger inga passagerarplan i överljudsfart; Concorde, det senaste, slutade flyga 2003.",
-    "source": "Nationalencyklopedin, uppslaget ”Concorde”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det svenska stridsflygplanet JAS 39 Gripen har en motor med efterbrännare och kan flyga i överljudsfart.",
-    "source": "Försvarsmakten, ”JAS 39 Gripen”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Flygvapenmuseum ligger i Linköping.",
-    "source": "Statens försvarshistoriska museer",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "statementSv": "En efterbrännare används oftast under hela resan.",
+    "correct": false,
+    "explanationSv": "Därför används efterbrännaren bara korta stunder, till exempel vid en snabb start.",
+    "explanationJa": "そのため、アフターバーナーはたとえば{急|いそ}いで{離陸|りりく}するときなど、{短|みじか}い{間|あいだ}しか{使|つか}われません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om jetmotorer, flygbuller och flygets utsläpp.",
+  "scenarioSv": "Ni sitter vid fönstret på ett jetplan som just ska starta.",
   "discussionPoints": [
-   "Bor du eller har du bott nära en flygplats? Störde bullret dig?",
-   "Vad tycker du om flygets utsläpp? Flyger du mindre i dag än förut?",
-   "Skulle du vilja flyga i överljudsfart om det gick? Varför?",
-   "Vilka andra maskiner känner du till som har en turbin eller en fläkt?"
+   "Vad tycker du är mest spännande med en flygresa: när planet lyfter eller när det landar?",
+   "Märker du när motorerna ger mer dragkraft?",
+   "Har du sett ett stridsflygplan flyga, till exempel på en flyguppvisning?",
+   "Tycker du att vi borde flyga mindre för miljöns skull?"
   ]
  },
  "standard": 2
