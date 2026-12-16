@@ -57738,11 +57738,11 @@
   {
    "id": "m.polisstation-och-brandstation",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Polisstation och brandstation",
    "titleJa": "{警察署|けいさつしょ}と{消防署|しょうぼうしょ}",
-   "descriptionSv": "Du lär dig vad man gör på en polisstation, till exempel att anmäla något eller ansöka om pass, och vad brandkåren gör på brandstationen och vid ett larm.",
-   "descriptionJa": "{警察署|けいさつしょ}ですること（{届|とど}け{出|で}やパスポートの{申請|しんせい}など）と、{消防署|しょうぼうしょ}や{出動|しゅつどう}のときに{消防隊|しょうぼうたい}がすることを{学|まな}びます。",
+   "descriptionSv": "Lär dig berätta vad du gör hos polisen när du har förlorat något och förstå vad som händer på en brandstation.",
+   "descriptionJa": "{物|もの}をなくしたときに{警察|けいさつ}ですることを{話|はな}し、{消防署|しょうぼうしょ}で{何|なに}が{行|おこな}われているかがわかるようになります。",
    "categoryId": "R03-A05-T02",
    "tags": [
     "samhälle",
@@ -106255,11 +106255,11 @@
   {
    "id": "m.felsoka-hardvara",
    "contentVersion": 17,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Felsöka hårdvara",
    "titleJa": "ハードウェアのトラブルを{調|しら}べる",
-   "descriptionSv": "Vad man gör när datorn krånglar: hur man beskriver vanliga fel, vad man själv kan prova först och hur det går till när man lämnar in en dator på garanti.",
-   "descriptionJa": "パソコンの{調子|ちょうし}が{悪|わる}いときにどうするか：よくあるトラブルの{説明|せつめい}のしかた、まず{自分|じぶん}で{試|ため}せること、そして{保証|ほしょう}でパソコンを{修理|しゅうり}に{出|だ}すときの{流|なが}れを{学|まな}びます。",
+   "descriptionSv": "Lär dig beskriva vanliga fel på en dator, vad du själv kan prova först och hur det går till när du lämnar in en dator på garanti.",
+   "descriptionJa": "パソコンのよくあるトラブルを{説明|せつめい}し、まず{自分|じぶん}で{試|ため}せることや、{保証|ほしょう}でパソコンを{修理|しゅうり}に{出|だ}すときの{流|なが}れがわかるようになります。",
    "categoryId": "R07-A01-T01",
    "tags": [
     "datorer",
@@ -106379,20 +106379,22 @@
    "bodyFile": "skadlig-programvara.json"
   },
   {
-   "id": "m.v2-037",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Mappar och filtyper (utkast)",
+   "id": "m.mappar-och-filtyper-i-datorn",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Mappar och filtyper",
    "titleJa": "フォルダーとファイルの{種類|しゅるい}",
-   "descriptionSv": "Hur man håller ordning på filerna i datorn: sortera dem i mappar, flytta och byta namn på dem, hitta dem igen och få tillbaka något som man har tagit bort av misstag.",
-   "descriptionJa": "パソコンのファイルを{整理|せいり}する{方法|ほうほう}を{学|まな}びます。フォルダーに{分|わ}ける、{移動|いどう}する、{名前|なまえ}を{変|か}える、もう{一度|いちど}{見|み}つける、そしてうっかり{消|け}したものを{元|もと}に{戻|もど}す{方法|ほうほう}です。",
+   "descriptionSv": "Lär dig berätta hur du sparar, flyttar och hittar filer i datorn och förstå när någon förklarar det för dig.",
+   "descriptionJa": "パソコンでファイルを{保存|ほぞん}したり、{移動|いどう}したり、{探|さが}したりする{方法|ほうほう}を{話|はな}し、{人|ひと}の{説明|せつめい}がわかるようになります。",
    "categoryId": "R07-A01-T02",
    "tags": [
     "teknik",
     "datorer"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.felsoka-hardvara"
+   ],
    "related": [],
    "recommendedOrder": 3710.5037,
    "words": [
@@ -106438,7 +106440,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-037.json"
+   "bodyFile": "mappar-och-filtyper-i-datorn.json"
   },
   {
    "id": "m.e-post-och-inkorg",
