@@ -1,12 +1,11 @@
 {
  "id": "m.opinionsundersokningar",
  "contentVersion": 7,
- "standard": 2,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Opinionsundersökningar",
  "titleJa": "{世論調査|よろんちょうさ}",
- "descriptionSv": "Du lär dig att läsa och förstå opinionsmätningar. Du får veta hur ett opinionsinstitut frågar väljarna, vad felmarginal och svarsfrekvens betyder och när en förändring är statistiskt säkerställd.",
- "descriptionJa": "{世論|よろん}{調査|ちょうさ}の{読|よ}み{方|かた}と{理解|りかい}のしかたを{学|まな}びます。{世論|よろん}{調査|ちょうさ}{機関|きかん}が{有権者|ゆうけんしゃ}にどう{質問|しつもん}するのか、{誤差|ごさ}や{回答率|かいとうりつ}が{何|なに}を{意味|いみ}するのか、そしていつ{変化|へんか}が{統計的|とうけいてき}に{有意|ゆうい}と{言|い}えるのかがわかります。",
+ "descriptionSv": "Lär dig läsa och kritiskt förstå en opinionsmätning och följa hur politikerna diskuterar resultatet.",
+ "descriptionJa": "{世論調査|よろんちょうさ}を{読|よ}んで{批判的|ひはんてき}に{理解|りかい}し、{政治家|せいじか}がその{結果|けっか}についてどう{議論|ぎろん}するかを{追|お}えるようになります。",
  "categoryId": "R03-A06-T05",
  "tags": [
   "debatt",
@@ -14,7 +13,9 @@
   "statistik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.debattartikel-och-insandare"
+ ],
  "related": [],
  "recommendedOrder": 1800.6025,
  "words": [
@@ -66,6 +67,7 @@
    "Opinionsundersökningen är gjord av ett opinionsinstitut åt tidningen. Opinionsinstitutet har tillfrågat 1 000 personer i kommunen på telefon. Urvalet är slumpmässigt, och opinionsinstitutet skriver att det är representativt för alla vuxna i kommunen.",
    "Men Johan ser också att svarsfrekvensen bara var 35 procent. De flesta som opinionsinstitutet ringde till ville alltså inte svara. Han undrar om respondenterna verkligen tycker som alla andra.",
    "Längst ner i artikeln står det att felmarginalen är ungefär 2 procentenheter. Att partiet har ökat är alltså inte statistiskt säkerställt. Det röda partiet backar med en procentenhet, men inte heller det är säkert.",
+   "På kvällen är det debatt på tv. Debattledaren frågar politikerna vad de tycker om mätningen. Det röda partiets ledare går till angrepp mot Gröna partiet och säger att deras senaste utspel om gratis bussar är alldeles för dyrt. Gröna partiets ledare tillbakavisar kritiken.",
    "Johan visar artikeln för sin pappa. – Väljarstödet har nog inte ändrats så mycket, säger Johan. Vi får vänta på nästa väljarbarometer. Opinionen kan ändras snabbt, men en enda mätning säger inte allt."
   ],
   "questions": [
@@ -82,7 +84,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Opinionsinstitutet har tillfrågat 1 000 personer i kommunen på telefon.",
-    "explanationJa": "1,000{人|にん}です。"
+    "explanationJa": "{電話|でんわ}で1,000{人|にん}に{質問|しつもん}しました。"
    },
    {
     "kind": "choice",
@@ -102,7 +104,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför är det inte statistiskt säkerställt att partiet har ökat?",
     "options": [
      "Opinionsinstitutet frågade för många",
@@ -111,17 +113,23 @@
      "Mätningen gjordes på nätet"
     ],
     "correctIndex": 1,
-    "explanationSv": "… felmarginalen är ungefär 2 procentenheter. Att partiet har ökat är alltså inte statistiskt säkerställt.",
+    "explanationSv": "Att partiet har ökat är alltså inte statistiskt säkerställt.",
     "explanationJa": "{増加|ぞうか}が{誤差|ごさ}の{範囲内|はんいない}だからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Urvalet var slumpmässigt.",
-    "correct": true,
-    "explanationSv": "Urvalet är slumpmässigt …",
-    "explanationJa": "そのとおりです。"
+    "focus": "usage",
+    "promptSv": "Vad gör Gröna partiets ledare när hen tillbakavisar kritiken?",
+    "options": [
+     "Håller med om kritiken",
+     "Säger bestämt att kritiken inte stämmer",
+     "Ber om mer tid att svara",
+     "Lämnar debatten"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Gröna partiets ledare tillbakavisar kritiken.",
+    "explanationJa": "{批判|ひはん}は{正|ただ}しくないと、きっぱり{言|い}い{返|かえ}します。"
    },
    {
     "kind": "truefalse",
@@ -131,14 +139,6 @@
     "correct": false,
     "explanationSv": "– Väljarstödet har nog inte ändrats så mycket, säger Johan.",
     "explanationJa": "ヨハンは{支持|しじ}はあまり{変|か}わっていないだろうと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om man frågar 1 000 slumpmässigt utvalda personer är felmarginalen ungefär ±2 procentenheter för ett parti som har 10–20 procent (med 95 procents säkerhet).",
-    "source": "Standardformeln för felmarginalen för en andel, 1,96 · √(p(1 − p)/n); Statistiska centralbyrån, Partisympatiundersökningen (scb.se)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },
@@ -150,5 +150,6 @@
    "Hur gör man ett urval som är representativt?",
    "Kan opinionsmätningar påverka hur människor röstar?"
   ]
- }
+ },
+ "standard": 2
 }

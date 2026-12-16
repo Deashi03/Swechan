@@ -1,11 +1,11 @@
 {
- "id": "m.v2-265",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
- "titleSv": "Resebudget (utkast)",
+ "id": "m.resebudget-och-reseskydd",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Resebudget",
  "titleJa": "{旅行|りょこう}の{予算|よさん}",
- "descriptionSv": "Hur man gör en budget för en resa och sedan håller den. Du lär dig tala om vad en resa kostar, varför priserna skiljer sig mellan säsonger och länder, och hur man sparar pengar till oväntade utgifter.",
- "descriptionJa": "{旅行|りょこう}の{予算|よさん}を{立|た}てて、それを{守|まも}るための{言葉|ことば}を{学|まな}びます。{旅行|りょこう}にかかる{費用|ひよう}、{季節|きせつ}や{国|くに}による{値段|ねだん}の{違|ちが}い、{思|おも}いがけない{出費|しゅっぴ}のためにお{金|かね}をとっておくことについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig planera vad en resa får kosta, förklara varför priserna skiljer sig mellan säsonger och kontrollera vad försäkringen betalar.",
+ "descriptionJa": "{旅行|りょこう}にいくら{使|つか}えるかを{計画|けいかく}し、{季節|きせつ}によって{値段|ねだん}がちがう{理由|りゆう}を{説明|せつめい}し、{保険|ほけん}が{何|なに}を{払|はら}ってくれるかを{確|たし}かめられるようになります。",
  "categoryId": "R08-A06-T04",
  "tags": [
   "resor",
@@ -13,7 +13,9 @@
   "ekonomi"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vandring-utsikt-och-museum"
+ ],
  "related": [],
  "recommendedOrder": 4810.5265,
  "words": [
@@ -64,14 +66,14 @@
    "Sara och Kenji vill resa med tåg genom Europa i två veckor i sommar. Innan de bokar något gör de en resebudget. – Utan en budget är det lätt att använda för mycket pengar, säger Sara. De skriver upp alla stora kostnader: biljetter, hotell, mat och försäkring.",
    "– Vi måste räkna med att allt är dyrare i juli, säger Kenji. Det är högsäsong, och då kostar både tåg och hotell mer. Under lågsäsong hade resan varit billigare, men de kan bara ta semester på sommaren.",
    "Sara jämför prisnivån i länderna som de ska besöka. I vissa länder är maten billig, i andra är den dyr. De bestämmer en dagsbudget på 700 kronor per person för mat, lokala resor och museer. De letar också efter prisvärda hotell nära stationerna.",
-   "Kenji kollar växelkursen och funderar på om han ska växla pengar före resan. – Det är lättast att betala med kort och ha lite kontanter, säger Sara. Hon tar reda på vad banken tar för avgift när man betalar med kort utomlands.",
+   "Sara kollar också försäkringen. Båda har hemförsäkring, och i den finns ett reseskydd. I deras försäkring gäller det de första 45 dagarna av en resa, så de är försäkrade under hela resan. – Täcker det om man blir sjuk? frågar Kenji. – Ja, det täcker vården och resan hem, svarar Sara.",
    "Till sist sparar de en buffert på 3 000 kronor. Den är till extrakostnader, till exempel en taxi om tåget är försenat eller dricks på en restaurang. – Om vi håller budgeten kan vi använda bufferten till något roligt sista dagen, säger Kenji. – Och om vi spräcker budgeten får vi äta smörgåsar i en vecka, skrattar Sara."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför blir resan dyrare i juli?",
     "options": [
      "Tågen går mer sällan",
@@ -117,10 +119,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sara och Kenji kan ta semester när de vill.",
+    "statementSv": "Om Kenji blir sjuk på resan måste han själv betala för vården.",
     "correct": false,
-    "explanationSv": "Under lågsäsong hade resan varit billigare, men de kan bara ta semester på sommaren.",
-    "explanationJa": "{二人|ふたり}は{夏|なつ}にしか{休暇|きゅうか}を{取|と}れません。"
+    "explanationSv": "– Ja, det täcker vården och resan hem, svarar Sara.",
+    "explanationJa": "{家財保険|かざいほけん}の{旅行|りょこう}{補償|ほしょう}が、{治療|ちりょう}と{帰|かえ}りの{旅費|りょひ}を{払|はら}ってくれます。"
    },
    {
     "kind": "truefalse",
@@ -128,7 +130,7 @@
     "focus": "inference",
     "statementSv": "Om de håller budgeten blir det pengar över till något roligt.",
     "correct": true,
-    "explanationSv": "Om vi håller budgeten kan vi använda bufferten till något roligt sista dagen",
+    "explanationSv": "– Om vi håller budgeten kan vi använda bufferten till något roligt sista dagen, säger Kenji.",
     "explanationJa": "{予算|よさん}{内|ない}に{収|おさ}まれば、{最終日|さいしゅうび}に{予備|よび}のお{金|かね}を{楽|たの}しいことに{使|つか}えます。"
    }
   ]

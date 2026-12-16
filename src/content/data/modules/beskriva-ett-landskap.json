@@ -1,11 +1,11 @@
 {
  "id": "m.beskriva-ett-landskap",
  "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Beskriva ett landskap",
  "titleJa": "{風景|ふうけい}を{描写|びょうしゃ}する",
- "descriptionSv": "Lär dig beskriva ett landskap på ett foto: vad som finns i förgrunden och bakgrunden, hur terrängen ser ut och vad som präglar platsen.",
- "descriptionJa": "{写真|しゃしん}の{風景|ふうけい}を{描写|びょうしゃ}する{方法|ほうほう}を{学|まな}びます。{手前|てまえ}と{奥|おく}に{何|なに}があるか、{地形|ちけい}がどうなっているか、その{場所|ばしょ}の{特徴|とくちょう}は{何|なに}かを{言|い}えるようになります。",
+ "descriptionSv": "Lär dig beskriva ett landskap på ett foto: vad som finns i förgrunden och bakgrunden, hur marken ser ut och vad som gör platsen speciell.",
+ "descriptionJa": "{写真|しゃしん}の{風景|ふうけい}を{描写|びょうしゃ}し、{手前|てまえ}と{奥|おく}に{何|なに}があるか、{土地|とち}がどうなっているか、その{場所|ばしょ}の{特別|とくべつ}なところは{何|なに}かを{言|い}えるようになります。",
  "categoryId": "R05-A01-T01",
  "tags": [
   "natur",
@@ -13,7 +13,9 @@
   "landskap"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.skanes-kust-och-slatt"
+ ],
  "related": [],
  "recommendedOrder": 2500.5135,
  "words": [
@@ -61,9 +63,9 @@
  "reading": {
   "titleSv": "Beskriv bilden!",
   "paragraphs": [
-   "Mei går i skolan i Sverige. Läraren har gett klassen en uppgift: Ta med ett foto och beskriv landskapet på bilden. Mei har valt ett foto från Sarek i Lappland, som hennes morbror tog när han vandrade där.",
-   "– I förgrunden ser man en frodig dal med gröna växter och en liten å, börjar Mei. – Terrängen är kuperad, så stigen går upp och ner hela tiden. I bakgrunden höjer sig höga fjäll med snö på topparna.",
-   "– Sarek är en vildmark, fortsätter hon. – Där finns inga vägar och nästan inga hus, så naturen är orörd. Längst upp är fjällen kala och nästan ödsliga. Morbror sa att man kan gå i flera dagar utan att träffa en enda människa.",
+   "Mei går i skolan i Sverige. Läraren har gett klassen en uppgift: Ta med ett foto och beskriv landskapet på bilden. Mei har valt ett foto från Sarek i Lappland, som hennes morbror tog när han var där i somras.",
+   "– I förgrunden ser man en frodig dal med gröna växter och en liten å, börjar Mei. – Marken är kuperad, så stigen går upp och ner hela tiden. I bakgrunden höjer sig höga fjäll med snö på topparna.",
+   "– Sarek är en vildmark, fortsätter hon. – Där finns inga vägar och nästan inga hus, så naturen ser ut som den alltid har gjort. Längst upp är fjällen kala och nästan tomma. Morbror sa att man kan gå i flera dagar utan att träffa en enda människa.",
    "– Det är en kontrast mellan den gröna dalen och de grå bergen. På avstånd ser man siluetten av en ren mot himlen. Utsikten är storslagen.",
    "Läraren frågar vad som präglar landskapet. – Fjällen och vattnet, svarar Mei. – Landskapet är omväxlande och naturskönt, men jag tror att det kan vara farligt att vandra där ensam."
   ],
@@ -80,23 +82,23 @@
      "En väg och några hus"
     ],
     "correctIndex": 1,
-    "explanationSv": "– I förgrunden ser man en frodig dal med gröna växter och en liten å …",
+    "explanationSv": "– I förgrunden ser man en frodig dal med gröna växter och en liten å, börjar Mei.",
     "explanationJa": "{手前|てまえ}には、{緑|みどり}の{植物|しょくぶつ}と{小|ちい}さな{川|かわ}のある{谷|たに}が{見|み}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är naturen i Sarek orörd?",
+    "focus": "inference",
+    "promptSv": "Varför kallar Mei Sarek för en vildmark?",
     "options": [
      "Där regnar det aldrig",
      "Där bor många människor",
      "Där finns inga vägar och nästan inga hus",
-     "Där är terrängen flack"
+     "Där är marken flack"
     ],
     "correctIndex": 2,
-    "explanationSv": "Där finns inga vägar och nästan inga hus, så naturen är orörd.",
-    "explanationJa": "{道|みち}も{家|いえ}もほとんどないので、{自然|しぜん}が{手|て}つかずのまま{残|のこ}っています。"
+    "explanationSv": "– Där finns inga vägar och nästan inga hus, så naturen ser ut som den alltid har gjort.",
+    "explanationJa": "{道|みち}も{家|いえ}もほとんどなく、{自然|しぜん}が{昔|むかし}のまま{残|のこ}っているからです。"
    },
    {
     "kind": "choice",
@@ -117,9 +119,9 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Terrängen på bilden är kuperad.",
+    "statementSv": "Marken på bilden är kuperad.",
     "correct": true,
-    "explanationSv": "– Terrängen är kuperad, så stigen går upp och ner hela tiden.",
+    "explanationSv": "– Marken är kuperad, så stigen går upp och ner hela tiden.",
     "explanationJa": "{起伏|きふく}が{多|おお}く、{道|みち}は{上|のぼ}ったり{下|くだ}ったりしています。"
    },
    {
@@ -128,16 +130,8 @@
     "focus": "inference",
     "statementSv": "Mei tycker att det är helt säkert att vandra ensam i Sarek.",
     "correct": false,
-    "explanationSv": "… men jag tror att det kan vara farligt att vandra där ensam.",
+    "explanationSv": "– Landskapet är omväxlande och naturskönt, men jag tror att det kan vara farligt att vandra där ensam.",
     "explanationJa": "{一人|ひとり}で{歩|ある}くのは{危|あぶ}ないかもしれないと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sarek i Lappland blev nationalpark 1909, samma år som Sverige inrättade Europas första nationalparker. Parken har höga fjäll, djupa dalar och inga vägar och är ett av Sveriges största orörda vildmarksområden.",
-    "source": "Naturvårdsverket, Sveriges nationalparker, ”Sarek”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },

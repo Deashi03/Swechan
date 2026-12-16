@@ -1,20 +1,21 @@
 {
  "id": "m.offentlig-diskussion",
  "contentVersion": 7,
- "standard": 2,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Offentlig diskussion",
  "titleJa": "{公共|こうきょう}の{議論|ぎろん}",
- "descriptionSv": "Du lär dig att tala om hur ett samhälle diskuterar viktiga frågor. Du får ord för samtalsklimat, dialog och åsiktsmångfald och för hur vanliga människor kan komma till tals och få inflytande.",
- "descriptionJa": "{社会|しゃかい}が{大切|たいせつ}な{問題|もんだい}をどのように{話|はな}し{合|あ}うのかについて{話|はな}す{方法|ほうほう}を{学|まな}びます。{議論|ぎろん}の{雰囲気|ふんいき}、{対話|たいわ}、{意見|いけん}の{多様性|たようせい}を{表|あらわ}す{言葉|ことば}や、{普通|ふつう}の{人々|ひとびと}が{発言|はつげん}し、{影響力|えいきょうりょく}を{持|も}つ{方法|ほうほう}を{表|あらわ}す{言葉|ことば}がわかります。",
+ "descriptionSv": "Lär dig tala om hur ett samhälle diskuterar viktiga frågor och hur vanliga människor kan komma till tals.",
+ "descriptionJa": "{社会|しゃかい}が{大切|たいせつ}な{問題|もんだい}をどのように{話|はな}し{合|あ}うのか、そして{普通|ふつう}の{人々|ひとびと}がどうすれば{発言|はつげん}できるのかについて{話|はな}せるようになります。",
  "categoryId": "R03-A06-T05",
  "tags": [
   "debatt",
   "samhälle",
   "demokrati"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.polarisering"
+ ],
  "related": [],
  "recommendedOrder": 1800.6046,
  "words": [
@@ -62,10 +63,10 @@
  "reading": {
   "titleSv": "En kväll om att samtala",
   "paragraphs": [
-   "Varje höst ordnar biblioteket i Gävle en kväll om en viktig samhällsfråga. I år handlar den om samtalsklimatet: Varför är det så svårt att diskutera i dag?",
-   "Kvällen börjar med ett panelsamtal. På scenen sitter en journalist, en politiker och Maja, 17 år. Journalisten säger att samhällsdebatten har blivit hårdare. Många vågar inte längre uttala sig i offentligheten, eftersom de är rädda för elaka ord.",
+   "Varje höst ordnar biblioteket i en mellanstor svensk stad en kväll om en viktig samhällsfråga. I år handlar den om samtalsklimatet: Varför är det så svårt att diskutera i dag?",
+   "Kvällen börjar med ett panelsamtal. På scenen sitter en journalist, en politiker och Maja, 17 år. Journalisten säger att samhällsdebatten har blivit hårdare. Många vågar inte längre uttala sig i offentligheten, eftersom de är rädda för elaka ord. – Yttrandefrihetsgrundlagen skyddar det som sägs i radio och tv, men ingen lag kan göra människor modiga, säger hon.",
    "Maja håller inte med om allt. – Unga vill ta plats, men vi får sällan komma till tals, säger hon. Förra året startade hon en namninsamling för fler bussar, och nu har hon börjat engagera sig i en förening för unga.",
-   "Politikern berättar att kommunen har börjat med medborgardialog. Alla som bor i Gävle kan delta och få inflytande över hur pengarna används. – Vi behöver mer dialog och lite mindre debatt, säger hon.",
+   "Politikern berättar att kommunen har börjat med medborgardialog. Alla som bor i kommunen kan delta och få inflytande över hur pengarna används. – Vi behöver mer dialog och lite mindre debatt, säger hon. Om man först lyssnar på varandra är det ofta lättare att mötas på mitten.",
    "Till sist säger journalisten att ett land behöver åsiktsmångfald, och att man inte måste vara opinionsbildare för att säga vad man tycker. – Bibliotek och folkbildning är viktiga, säger hon. Här kan alla träffas och lära sig att diskutera."
   ],
   "questions": [
@@ -76,18 +77,18 @@
     "promptSv": "Vad handlar kvällen om i år?",
     "options": [
      "Nya böcker",
-     "Bussar i Gävle",
+     "Bussar i staden",
      "Klimatet och vädret",
      "Samtalsklimatet"
     ],
     "correctIndex": 3,
-    "explanationSv": "I år handlar den om samtalsklimatet …",
+    "explanationSv": "I år handlar den om samtalsklimatet: Varför är det så svårt att diskutera i dag?",
     "explanationJa": "{議論|ぎろん}の{雰囲気|ふんいき}についてです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför vågar många inte uttala sig i offentligheten, enligt journalisten?",
     "options": [
      "De har inga åsikter",
@@ -111,17 +112,17 @@
      "En tidning"
     ],
     "correctIndex": 2,
-    "explanationSv": "Förra året startade hon en namninsamling för fler bussar …",
+    "explanationSv": "Förra året startade hon en namninsamling för fler bussar, och nu har hon börjat engagera sig i en förening för unga.",
     "explanationJa": "バスを{増|ふ}やすための{署名|しょめい}{活動|かつどう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Politikern vill ha mer dialog.",
+    "focus": "usage",
+    "statementSv": "Medborgardialog betyder att de som bor i kommunen kan vara med och påverka.",
     "correct": true,
-    "explanationSv": "– Vi behöver mer dialog och lite mindre debatt, säger hon.",
-    "explanationJa": "そのとおりです。"
+    "explanationSv": "Alla som bor i kommunen kan delta och få inflytande över hur pengarna används.",
+    "explanationJa": "{市民|しみん}との{対話|たいわ}では、{住民|じゅうみん}{誰|だれ}もが{参加|さんか}して、お{金|かね}の{使|つか}い{方|かた}に{影響|えいきょう}を{与|あた}えることができます。"
    },
    {
     "kind": "truefalse",
@@ -129,16 +130,8 @@
     "focus": "inference",
     "statementSv": "Journalisten tycker att bara opinionsbildare ska säga vad de tycker.",
     "correct": false,
-    "explanationSv": "… man inte måste vara opinionsbildare för att säga vad man tycker.",
+    "explanationSv": "Till sist säger journalisten att ett land behöver åsiktsmångfald, och att man inte måste vara opinionsbildare för att säga vad man tycker.",
     "explanationJa": "{誰|だれ}でも{意見|いけん}を{言|い}ってよいと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De första folkhögskolorna i Sverige startade 1868.",
-    "source": "Folkbildningsrådet (folkbildning.se)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },
@@ -150,5 +143,6 @@
    "Har du deltagit i ett panelsamtal, ett möte eller en medborgardialog?",
    "Vilka samhällsfrågor diskuterar man mest i ditt land just nu?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,11 +1,11 @@
 {
- "id": "m.v2-139",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
- "titleSv": "Kaffebryggning (utkast)",
+ "id": "m.kaffebryggning-hemma",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Kaffebryggning",
  "titleJa": "コーヒーのいれ{方|かた}",
- "descriptionSv": "Hur man talar om kaffe som hobby: från bönor och kvarn till filter och färdig kopp. Du lär dig beskriva hur du brygger kaffe hemma och beställa det du vill ha på ett kafé.",
- "descriptionJa": "{趣味|しゅみ}としてのコーヒーについて{話|はな}すしかたを{学|まな}びます。{豆|まめ}とミルから、フィルター、できあがった{一杯|いっぱい}まで。{家|いえ}でのコーヒーのいれ{方|かた}を{説明|せつめい}したり、カフェで{好|す}きなものを{注文|ちゅうもん}したりできるようになります。",
+ "descriptionSv": "Lär dig beskriva hur du brygger kaffe hemma, från bönor till färdig kopp, och beställa det du vill ha på ett kafé.",
+ "descriptionJa": "{豆|まめ}からできあがった{一杯|いっぱい}まで、{家|いえ}でのコーヒーのいれ{方|かた}を{説明|せつめい}し、カフェで{好|す}きなものを{注文|ちゅうもん}できるようになります。",
  "categoryId": "R08-A05-T05",
  "tags": [
   "mat",
@@ -13,7 +13,9 @@
   "kaffe"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.spel-och-origami-i-foreningen"
+ ],
  "related": [],
  "recommendedOrder": 4710.5139,
  "words": [
@@ -61,42 +63,43 @@
  "reading": {
   "titleSv": "Kenji brygger för hand",
   "paragraphs": [
-   "Det är lördag morgon, och Kenji brygger kaffe för hand. Det är hans nya hobby. Förut drack han bara bryggkaffe från kaffebryggaren på jobbet. Nu vill han lära sig hur kaffet blir så gott som möjligt.",
-   "Först väger han kaffebönorna. Butiken rostar dem själv varje vecka. De är mörkrostade och doftar starkt. Sedan mal han dem i en liten kaffekvarn. Malningsgraden är viktig: om kaffet är för fint malet blir det lätt beskt.",
-   "Kenji sätter ett kaffefilter i tratten och häller lite varmt vatten över kaffet. Han väntar en halv minut. Sedan häller han resten av vattnet långsamt. Kaffet droppar ner i kannan.",
+   "Det är lördag morgon, och Kenji brygger kaffe för hand. Det är något nytt som han tycker om att göra på fritiden. Förut drack han bara bryggkaffe från kaffebryggaren på jobbet. Nu vill han lära sig hur kaffet blir så gott som möjligt.",
+   "Först väger han kaffebönorna. Butiken rostar dem själv varje vecka. De är mörkrostade och luktar starkt. Sedan mal han dem i en liten kaffekvarn. Malningsgraden är viktig: om kaffet är för fint malet smakar det lätt för starkt.",
+   "Kenji ställer en hållare med ett kaffefilter över en stor kopp och häller lite varmt vatten över kaffet. Han väntar en halv minut. Sedan häller han resten av vattnet långsamt. Kaffet droppar ner i koppen.",
    "Hans sambo Sara tycker bättre om sin pressobryggare. Där får kaffet och vattnet stå i fyra minuter innan man trycker ner filtret. – Det är enklare, och man behöver inga filter av papper, säger hon.",
-   "På eftermiddagen går de till ett kafé. Baristan gör en espresso till Kenji och en kaffe med mycket mjölkskum till Sara. – På mitt favoritkafé i Osaka brygger de också för hand, berättar Kenji. Hemma igen slänger han kaffesumpen och sköljer kannan. – Vill du ha påtår i kväll? frågar Sara. – Ja tack, men då brygger jag!"
+   "På eftermiddagen går de till ett kafé. Där får Kenji en espresso, och Sara får en kaffe med mycket mjölkskum. – På mitt favoritkafé i Osaka brygger de också för hand, berättar Kenji.",
+   "Hemma igen slänger han det gamla kaffet och diskar koppen. – Vill du ha påtår i kväll? frågar Sara. – Ja tack, men då brygger jag!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är Kenjis nya hobby?",
+    "promptSv": "Vad gör Kenji gärna på fritiden nu?",
     "options": [
-     "Att baka bröd",
-     "Att jobba på kafé",
-     "Att samla kaffekoppar",
-     "Att brygga kaffe för hand"
+     "Han bakar bröd",
+     "Han jobbar på kafé",
+     "Han brygger kaffe för hand",
+     "Han samlar kaffekoppar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det är lördag morgon, och Kenji brygger kaffe för hand. Det är hans nya hobby.",
-    "explanationJa": "ケンジの{新|あたら}しい{趣味|しゅみ}は、{手|て}でコーヒーをいれることです。"
+    "correctIndex": 2,
+    "explanationSv": "Det är lördag morgon, och Kenji brygger kaffe för hand.",
+    "explanationJa": "ケンジは{最近|さいきん}、{自由|じゆう}な{時間|じかん}に{手|て}でコーヒーをいれるのが{好|す}きです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför är malningsgraden viktig?",
     "options": [
      "Grovt kaffe är dyrare",
      "Kvarnen kan gå sönder",
-     "För fint malet kaffe blir lätt beskt",
+     "För fint malet kaffe smakar lätt för starkt",
      "Bönorna blir mörkare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Malningsgraden är viktig: om kaffet är för fint malet blir det lätt beskt.",
-    "explanationJa": "{粉|こな}が{細|こま}かすぎると、コーヒーが{苦|にが}くなりやすいからです。"
+    "explanationSv": "Malningsgraden är viktig: om kaffet är för fint malet smakar det lätt för starkt.",
+    "explanationJa": "{粉|こな}が{細|こま}かすぎると、コーヒーの{味|あじ}が{強|つよ}くなりすぎやすいからです。"
    },
    {
     "kind": "choice",
@@ -116,11 +119,11 @@
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "usage",
     "statementSv": "Sara behöver filter av papper till sin pressobryggare.",
     "correct": false,
     "explanationSv": "– Det är enklare, och man behöver inga filter av papper, säger hon.",
-    "explanationJa": "フレンチプレスには{紙|かみ}のフィルターはいりません。"
+    "explanationJa": "フレンチプレスには{金属|きんぞく}のフィルターがあるので、{紙|かみ}のフィルターはいりません。"
    },
    {
     "kind": "truefalse",

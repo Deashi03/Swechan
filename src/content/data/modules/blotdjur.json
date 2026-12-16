@@ -1,11 +1,11 @@
 {
  "id": "m.blotdjur",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Blötdjur",
  "titleJa": "{軟体動物|なんたいどうぶつ}",
- "descriptionSv": "Lär dig vad som är typiskt för blötdjur som musslor, snäckor och bläckfiskar, hur de äter och skyddar sig, och varför flodpärlmusslan är fridlyst.",
- "descriptionJa": "{貝|かい}や{巻貝|まきがい}、タコやイカなどの{軟体動物|なんたいどうぶつ}の{特徴|とくちょう}、{食|た}べ{方|かた}や{身|み}の{守|まも}り{方|かた}を{学|まな}び、カワシンジュガイがなぜ{保護|ほご}されているのかを{理解|りかい}します。",
+ "descriptionSv": "Lär dig berätta om musslor, snäckor och bläckfiskar: hur de lever, äter och skyddar sig, och varför vissa måste skyddas.",
+ "descriptionJa": "{貝|かい}や{巻貝|まきがい}、タコやイカについて、どのように{生|い}き、{食|た}べ、{身|み}を{守|まも}るのか、またなぜ{保護|ほご}が{必要|ひつよう}なものがあるのかを{話|はな}せるようになります。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -13,7 +13,9 @@
   "fiskar"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.flyttfaglar-i-falsterbo"
+ ],
  "related": [],
  "recommendedOrder": 2700.5272,
  "words": [
@@ -62,9 +64,9 @@
   "titleSv": "Mjuka djur",
   "paragraphs": [
    "Blötdjur är ryggradslösa djur med en mjuk kropp. Det finns tiotusentals sorters blötdjur. Många av dem, till exempel musslor och snäckor, har ett hårt skal som skyddar den mjuka kroppen.",
-   "Längs Sveriges kuster är blåmusslan mycket vanlig. Den sitter fast på stenar och filtrerar vattnet för att få mat. En enda blåmussla kan filtrera flera liter vatten i timmen. På västkusten finns också ostron. Kammusslan kan simma genom att öppna och stänga sitt skal snabbt.",
-   "I rena och kalla åar i Sverige lever flodpärlmusslan. Den kan bli mer än hundra år gammal. Förr letade man efter pärlor i musslorna, men i dag är flodpärlmusslan utrotningshotad, och det är förbjudet att plocka den.",
-   "Bläckfiskar är också blötdjur, fast de inte har något hårt skal. Vissa bläckfiskar har åtta armar med sugkoppar. Kalmaren har tio armar, och två av dem är långa tentakler. När en bläckfisk blir rädd kan den spruta ut bläck och simma iväg.",
+   "Längs Sveriges kuster är blåmusslan mycket vanlig. Den sitter fast på stenar och suger in vatten för att ta maten ur det. En enda blåmussla kan rena flera liter vatten i timmen. På västkusten finns också ostron. Kammusslan kan simma genom att öppna och stänga sitt skal snabbt.",
+   "I rena och kalla floder i Sverige lever flodpärlmusslan. Den kan bli mer än hundra år gammal. Förr letade man efter pärlor i musslorna, men i dag finns det inte många kvar, och det är förbjudet att plocka dem.",
+   "Bläckfiskar är också blötdjur, fast de inte har något hårt skal. Vissa bläckfiskar har åtta armar med sugkoppar, som de håller fast i stenar och mat med. Kalmaren har tio armar, och två av dem är långa tentakler. När en bläckfisk blir rädd kan den spruta ut bläck och simma iväg.",
    "Bläckfiskar kan lära sig saker och lösa enkla problem. De kan också ändra färg för att gömma sig. Bläckfiskar med åtta armar har dessutom tre hjärtan och blått blod."
   ],
   "questions": [
@@ -80,7 +82,7 @@
      "Vassa tänder"
     ],
     "correctIndex": 1,
-    "explanationSv": "… har ett hårt skal som skyddar den mjuka kroppen.",
+    "explanationSv": "Många av dem, till exempel musslor och snäckor, har ett hårt skal som skyddar den mjuka kroppen.",
     "explanationJa": "{多|おお}くの{軟体動物|なんたいどうぶつ}には、{体|からだ}を{守|まも}る{硬|かた}い{殻|から}があります。"
    },
    {
@@ -90,22 +92,22 @@
     "promptSv": "Hur får blåmusslan sin mat?",
     "options": [
      "Den jagar små fiskar",
-     "Den filtrerar vattnet",
+     "Den tar maten ur vattnet",
      "Den äter växter på land",
      "Den sprutar bläck"
     ],
     "correctIndex": 1,
-    "explanationSv": "Den sitter fast på stenar och filtrerar vattnet för att få mat.",
-    "explanationJa": "ムール{貝|がい}は{水|みず}を{濾過|ろか}して{食|た}べ{物|もの}を{得|え}ます。"
+    "explanationSv": "Den sitter fast på stenar och suger in vatten för att ta maten ur det.",
+    "explanationJa": "ムール{貝|がい}は{水|みず}を{吸|す}いこんで、その{中|なか}から{食|た}べ{物|もの}をとります。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Man får plocka flodpärlmusslor om man letar efter pärlor.",
-    "correct": false,
-    "explanationSv": "… i dag är flodpärlmusslan utrotningshotad, och det är förbjudet att plocka den.",
-    "explanationJa": "カワシンジュガイを{採|と}ることは{禁止|きんし}されています。"
+    "focus": "inference",
+    "statementSv": "Det fanns fler flodpärlmusslor i Sverige förr än i dag.",
+    "correct": true,
+    "explanationSv": "Förr letade man efter pärlor i musslorna, men i dag finns det inte många kvar, och det är förbjudet att plocka dem.",
+    "explanationJa": "{今|いま}はもうあまり{残|のこ}っておらず、{採|と}ることは{禁止|きんし}されています。"
    },
    {
     "kind": "choice",
@@ -120,60 +122,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Kalmaren har tio armar, och två av dem är långa tentakler.",
-    "explanationJa": "イカの{腕|うで}は{十本|じっぽん}です。"
+    "explanationJa": "ヤリイカの{仲間|なかま}の{腕|うで}は{十本|じっぽん}です。"
    },
    {
     "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "promptSv": "Vad gör en bläckfisk när den blir rädd?",
+    "focus": "usage",
+    "promptSv": "Vad använder en bläckfisk sina sugkoppar till?",
     "options": [
-     "Den stänger sitt skal",
-     "Den sätter sig fast på en sten",
-     "Den sprutar ut bläck och simmar iväg",
-     "Den filtrerar vattnet"
+     "Att spruta bläck",
+     "Att hålla fast i saker",
+     "Att simma snabbt",
+     "Att ändra färg"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När en bläckfisk blir rädd kan den spruta ut bläck och simma iväg.",
-    "explanationJa": "{墨|すみ}を{吐|は}いて{泳|およ}いで{逃|に}げます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Blötdjuren (Mollusca) är ryggradslösa djur med mjuk kropp; många har skal, och det finns tiotusentals beskrivna arter.",
-    "source": "Nationalencyklopedin, ”blötdjur”; Encyclopaedia Britannica, ”mollusk”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Blåmusslan är vanlig längs svenska kuster och lever av att filtrera plankton ur vattnet; en mussla kan filtrera flera liter vatten per timme. Blåmusselbankarna har minskat, och arten bedömdes som nära hotad (NT) i Sveriges rödlista 2025.",
-    "source": "SLU Artdatabanken; Göteborgs universitet, ”Vanlig men minskar – blåmusslan rödlistas”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det europeiska ostronet förekommer vid den svenska västkusten. Kammusslor kan simma genom att snabbt öppna och stänga skalhalvorna.",
-    "source": "SLU Artdatabanken, ”ostron”; Encyclopaedia Britannica, ”scallop”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flodpärlmusslan lever i rena, kalla vattendrag, kan bli över 100 år gammal och är fridlyst i Sverige sedan 1994.",
-    "source": "Naturvårdsverket, ”Flodpärlmussla”; SLU Artdatabanken",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Åttaarmade bläckfiskar har åtta armar med sugkoppar; kalmarer har åtta armar och två längre tentakler. Många bläckfiskar kan spruta ut bläck och ändra färg.",
-    "source": "Encyclopaedia Britannica, ”cephalopod”, ”squid”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den åttaarmade bläckfisken har tre hjärtan och blått blod och har visat sig kunna lösa enkla problem.",
-    "source": "Encyclopaedia Britannica, ”octopus”; Smithsonian Ocean, ”Octopuses”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "correctIndex": 1,
+    "explanationSv": "Vissa bläckfiskar har åtta armar med sugkoppar, som de håller fast i stenar och mat med.",
+    "explanationJa": "タコは{吸盤|きゅうばん}で{岩|いわ}や{食|た}べ{物|もの}にくっつきます。"
    }
   ]
  },

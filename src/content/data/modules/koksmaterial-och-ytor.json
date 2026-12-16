@@ -1,17 +1,19 @@
 {
  "id": "m.koksmaterial-och-ytor",
  "contentVersion": 4,
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-12-16",
  "titleSv": "Köksmaterial och ytor",
  "titleJa": "{台所|だいどころ}の{素材|そざい}と{表面|ひょうめん}",
- "descriptionSv": "Vilka material ett kök är byggt av, hur man beskriver ytor som är repiga eller fläckiga och vilka material som är lätta att sköta.",
- "descriptionJa": "{台所|だいどころ}がどんな{素材|そざい}でできているか、{傷|きず}や{汚|よご}れのある{表面|ひょうめん}をどう{説明|せつめい}するか、そしてどの{素材|そざい}が{手入|てい}れしやすいかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva material och ytor i ett kök, säga när något är repigt eller fläckigt och jämföra vad som är lätt att sköta.",
+ "descriptionJa": "{台所|だいどころ}の{素材|そざい}や{表面|ひょうめん}を{説明|せつめい}し、{傷|きず}やしみについて{話|はな}し、どれが{手入|てい}れしやすいかを{比|くら}べられるようになります。",
  "categoryId": "R01-A01-T03",
  "tags": [
   "hemmet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.laga-ett-trasigt-badrum"
+ ],
  "related": [],
  "recommendedOrder": 200.5259,
  "words": [
@@ -60,11 +62,11 @@
   "titleSv": "Ett nytt kök?",
   "paragraphs": [
    "Köket i radhuset är gammalt. Bänkskivan av laminat är repig och fläckig. Aiko och Erik funderar på att bygga om.",
-   "De går till en köksaffär. Där finns bänkskivor av trä, marmor och granit. ”Marmor är vackert, men det blir lätt fläckar”, säger säljaren. ”Granit är mycket hårt och värmetåligt.”",
-   "Erik tycker om trä. ”Men trä måste man olja ofta”, säger säljaren. ”Laminat är billigt och lättskött, men man får lätt repor.”",
-   "Diskbänken ska vara av rostfritt stål, med en stor diskho. Bakom spisen vill Aiko ha vitt kakel. ”Det är lätt att torka av”, säger hon.",
+   "De går till en köksaffär. Där finns bänkskivor av trä, marmor och annan sten. – Marmor är vackert, men det blir lätt fläckar, säger säljaren. Andra sorters sten är mycket hårda och värmetåliga.",
+   "Erik tycker om trä. – Men trä måste man olja ofta, säger säljaren. Laminat är billigt och lättskött, men man får lätt repor.",
+   "Diskbänken ska vara av rostfritt stål, med en stor diskho. Bakom spisen vill Aiko ha vitt kakel. – Det är lätt att torka av, säger hon.",
    "De räknar på priset. Ett helt nytt kök är dyrt. Till slut bestämmer de sig för att bara byta bänkskivan och kaklet.",
-   "”Resten får vänta”, säger Erik. ”Köket fungerar ju.”"
+   "– Resten får vänta, säger Erik. Köket fungerar ju."
   ],
   "questions": [
    {
@@ -75,7 +77,7 @@
     "options": [
      "Ny och fin",
      "Av marmor",
-     "Av granit",
+     "Av sten",
      "Repig och fläckig"
     ],
     "correctIndex": 3,
@@ -86,16 +88,16 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad säger säljaren om granit?",
+    "promptSv": "Vad är problemet med marmor, enligt säljaren?",
     "options": [
-     "Det får lätt fläckar.",
+     "Det är inte vackert.",
      "Man måste olja det ofta.",
-     "Det är billigt.",
-     "Det är mycket hårt och värmetåligt."
+     "Det tål inte värme.",
+     "Det blir lätt fläckar."
     ],
     "correctIndex": 3,
-    "explanationSv": "Säljaren säger att granit är mycket hårt och värmetåligt.",
-    "explanationJa": "{御影石|みかげいし}はとても{固|かた}くて{熱|ねつ}に{強|つよ}いと{言|い}っています。"
+    "explanationSv": "– Marmor är vackert, men det blir lätt fläckar, säger säljaren.",
+    "explanationJa": "{大理石|だいりせき}はきれいですが、しみがつきやすいと{言|い}っています。"
    },
    {
     "kind": "truefalse",
@@ -103,23 +105,23 @@
     "focus": "detail",
     "statementSv": "Diskbänken ska vara av trä.",
     "correct": false,
-    "explanationSv": "Diskbänken ska vara av rostfritt stål.",
+    "explanationSv": "Diskbänken ska vara av rostfritt stål, med en stor diskho.",
     "explanationJa": "{流|なが}し{台|だい}はステンレスにします。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför vill Aiko ha kakel bakom spisen?",
     "options": [
      "Det är billigt.",
      "Det är varmt.",
      "Det är mjukt.",
-     "Det är lätt att torka av."
+     "Det är lätt att göra rent."
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko säger att kakel är lätt att torka av.",
-    "explanationJa": "ふき{取|と}りやすいからです。"
+    "explanationSv": "– Det är lätt att torka av, säger hon.",
+    "explanationJa": "タイルはふき{取|と}りやすいからです。"
    },
    {
     "kind": "truefalse",
@@ -127,7 +129,7 @@
     "focus": "inference",
     "statementSv": "De bygger ett helt nytt kök.",
     "correct": false,
-    "explanationSv": "Ett helt nytt kök är dyrt, så de byter bara bänkskivan och kaklet.",
+    "explanationSv": "Till slut bestämmer de sig för att bara byta bänkskivan och kaklet.",
     "explanationJa": "{全部|ぜんぶ}{新|あたら}しくするのは{高|たか}いので、{作業台|さぎょうだい}とタイルだけ{替|か}えます。"
    }
   ]

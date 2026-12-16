@@ -1,11 +1,11 @@
 {
  "id": "m.traningspass-och-set",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Träningspass och set",
  "titleJa": "トレーニングとセット",
- "descriptionSv": "Hur ett träningspass är upplagt: att följa ett träningsprogram med övningar, set och repetitioner, att dela upp träningen på olika dagar och att träna i grupp med en instruktör eller med en personlig tränare.",
- "descriptionJa": "トレーニングの{組|く}み{立|た}て{方|かた}を{学|まな}びます。{種目|しゅもく}、セット{数|すう}、{回数|かいすう}が{書|か}かれたメニューに{沿|そ}って{行|おこな}うこと、{日|ひ}によって{鍛|きた}える{部分|ぶぶん}を{分|わ}けること、インストラクターやパーソナルトレーナーと{一緒|いっしょ}にグループや{個人|こじん}でトレーニングすることについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förstå ett träningsprogram och berätta hur ett pass på gymmet eller i en grupp går till.",
+ "descriptionJa": "トレーニングメニューを{理解|りかい}し、ジムやグループでのトレーニングがどのように{進|すす}むかを{話|はな}せるようになります。",
  "categoryId": "R08-A04-T01",
  "tags": [
   "sport",
@@ -13,7 +13,9 @@
   "hälsa"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.ishockey"
+ ],
  "related": [],
  "recommendedOrder": 4610.513,
  "words": [
@@ -59,11 +61,12 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett program för Kenji",
+  "titleSv": "Kenjis nya träningsprogram",
   "paragraphs": [
-   "Efter fyra månader får Kenji ett eget träningsprogram av Sara, som nu är hans personliga tränare. Programmet har två pass i veckan: på måndagar tränar han överkroppen och på torsdagar underkroppen. Varje träningspass tar ungefär en timme.",
+   "Efter fyra månader på gymmet får Kenji ett eget träningsprogram av Sara, som nu är hans personliga tränare. Det har två pass i veckan: på måndagar tränar han överkroppen och på torsdagar underkroppen. Varje pass tar ungefär en timme.",
    "Varje övning står på en egen rad. Bredvid står hur många set och hur många repetitioner han ska göra, till exempel bänkpress: tre set med åtta till tolv repetitioner. Mellan seten vilar han en eller två minuter.",
-   "På måndagskvällen visar Kenji sitt gymkort i receptionen och går till omklädningsrummet. Han byter om till träningskläder och tar fram programmet i mobilen. – Om du klarar tolv repetitioner i alla tre seten kan du öka vikten nästa gång, har Sara sagt.",
+   "På måndagskvällen visar Kenji sitt gymkort och går till omklädningsrummet. Han byter om till träningskläder och tar fram träningsprogrammet i mobilen. – Om du klarar tolv repetitioner i alla tre seten kan du öka vikten nästa gång, har Sara sagt.",
+   "På torsdagen gör han utfallssteg för första gången. Sara står bredvid och tittar på hans teknik. – Ta ett längre steg och håll ryggen rak, säger hon. Med rätt teknik blir övningen lättare, och risken att skada knäna blir mindre.",
    "På lördagar går han på gruppträning. Instruktören Johan leder cirkelträning med tio stationer. Vid varje station gör man en övning i fyrtio sekunder, och sedan går man vidare till nästa.",
    "Kenji tycker om att träna i grupp. – Det är som i skolan i Japan, säger han. Alla gör samma sak samtidigt, och man vill inte vara den som slutar först."
   ],
@@ -80,7 +83,7 @@
      "Rörlighet"
     ],
     "correctIndex": 1,
-    "explanationSv": "… på måndagar tränar han överkroppen och på torsdagar underkroppen.",
+    "explanationSv": "Det har två pass i veckan: på måndagar tränar han överkroppen och på torsdagar underkroppen.",
     "explanationJa": "{木曜日|もくようび}は{下半身|かはんしん}を{鍛|きた}えます。"
    },
    {
@@ -95,7 +98,7 @@
      "Man gör tio olika övningar tre gånger i veckan"
     ],
     "correctIndex": 0,
-    "explanationSv": "… till exempel bänkpress: tre set med åtta till tolv repetitioner. Mellan seten vilar han en eller två minuter.",
+    "explanationSv": "Mellan seten vilar han en eller två minuter.",
     "explanationJa": "8〜12{回|かい}の{動作|どうさ}を1セットとして、{休|やす}みをはさんで3セット{行|おこな}うという{意味|いみ}です。"
    },
    {
@@ -114,13 +117,19 @@
     "explanationJa": "3セットすべてで12{回|かい}できたら、{次|つぎ}は{重|おも}さを{増|ふ}やせます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Johan leder cirkelträningen på lördagar.",
-    "correct": true,
-    "explanationSv": "På lördagar går han på gruppträning. Instruktören Johan leder cirkelträning med tio stationer.",
-    "explanationJa": "{土曜日|どようび}のサーキットトレーニングはヨハンが{指導|しどう}しています。"
+    "focus": "usage",
+    "promptSv": "Vad tittar Sara på när Kenji gör utfallssteg?",
+    "options": [
+     "Hur mycket han väger",
+     "Hur han gör rörelsen",
+     "Vilka kläder han har",
+     "Hur länge han vilar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Sara står bredvid och tittar på hans teknik.",
+    "explanationJa": "サラはケンジのフォーム、つまり{動作|どうさ}のやり{方|かた}を{見|み}ています。"
    },
    {
     "kind": "truefalse",
