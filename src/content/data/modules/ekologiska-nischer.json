@@ -1,18 +1,20 @@
 {
  "id": "m.ekologiska-nischer",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Ekologiska nischer",
- "titleJa": "{生態的地位|せいたいてきちい}（ニッチ）",
- "descriptionSv": "Lär dig vad en arts roll i ekosystemet är, hur arter delar på mat och plats, till exempel genom att vara aktiva vid olika tider, och hur arter kan leva tillsammans i symbios eller som parasit och värd.",
- "descriptionJa": "{生態系|せいたいけい}の{中|なか}での{種|しゅ}の{役割|やくわり}とは{何|なに}か、{種|しゅ}どうしが{活動|かつどう}する{時間|じかん}をずらすなどして{食|た}べ{物|もの}や{場所|ばしょ}をどう{分|わ}け{合|あ}うのか、そして{共生|きょうせい}や{寄生|きせい}のように{種|しゅ}がいっしょに{生|い}きる{方法|ほうほう}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Nedbrytarnas roll i kretsloppet",
+ "titleJa": "{循環|じゅんかん}の{中|なか}の{分解者|ぶんかいしゃ}の{役割|やくわり}",
+ "descriptionSv": "Lär dig förklara vad som händer med döda växter och djur i naturen och hur olika arter hjälper till att föra näringen tillbaka till jorden.",
+ "descriptionJa": "{自然|しぜん}の{中|なか}で{死|し}んだ{植物|しょくぶつ}や{動物|どうぶつ}がどうなるか、そしていろいろな{種|しゅ}が{栄養|えいよう}を{土|つち}に{戻|もど}すのをどう{助|たす}けているかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T01",
  "tags": [
-  "natur",
+  "biologi",
   "ekologi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nedbrytare"
+ ],
  "related": [],
  "recommendedOrder": 2900.6213,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Plats för alla",
+  "titleSv": "Vad händer med det som dör?",
   "paragraphs": [
-   "Varje art har en ekologisk nisch. Nischen är artens roll i ekosystemet: vad den äter, var och när den letar efter mat och vilka andra arter den påverkar.",
-   "Två arter som använder exakt samma resurser kan inte leva länge på samma plats. De konkurrerar om maten, och till slut tar den ena över. Men om nischerna bara överlappar lite, kan arterna samexistera.",
-   "Ormvråken och kattugglan äter båda möss. Men ormvråken är dagaktiv, och kattugglan är nattaktiv. De födosöker alltså vid olika tider och kan dela på samma skog.",
-   "Räven är en generalist. Den äter möss, fåglar, insekter, bär och till och med matrester. Igelkotten är en insektsätare, men den äter också sniglar och maskar. Vissa fjärilar är i stället specialister: deras larver kan bara äta en enda sorts växt. Specialister har svårare än generalister när miljön förändras.",
-   "Arter kan också leva tillsammans på andra sätt. I en symbios hjälper två arter varandra, till exempel svampar och träd. En parasit lever däremot på en annan art, sin värd, och tar mat från den. Fästingen är en parasit, och rådjuret kan vara dess värd."
+   "Varje år dör miljontals växter och djur i en svensk skog. Ändå ligger skogen inte full av döda löv och djur. Det beror på att andra arter tar hand om det som har dött. Varje art har en ekologisk nisch, alltså en roll i ekosystemet, och många arter har som roll att städa.",
+   "När ett större djur dör blir kadavret snabbt mat åt andra. Korpar, örnar och rävar är asätare, som äter av döda djur som de inte själva har dödat. Sedan kommer flugor och skalbaggar. Till slut finns det bara ben kvar.",
+   "Även spillning från djur tas om hand. En dyngbagge lever av bajs från kor, hästar och andra djur. Den gräver ner det i marken eller lägger sina ägg i det. På så sätt hamnar näringen i jorden i stället för att ligga kvar ovanpå.",
+   "Det mesta arbetet görs ändå av mycket små nedbrytare: maskar, svampar och bakterier. Nedbrytningen går snabbt när det är varmt och fuktigt och långsamt när det är kallt och torrt. Av löv, rötter och döda djur blir till slut humus, den mörka delen av jorden.",
+   "Nedbrytarna återför alltså näringsämnen till jorden, så att nya växter kan använda dem. Det kallas naturens kretslopp. Utan nedbrytare skulle näringen bli kvar i döda växter och djur, och till slut skulle det inte finnas något kvar för nya växter att leva av."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
-    "promptSv": "Vad är en arts ekologiska nisch?",
+    "focus": "detail",
+    "promptSv": "Vad gör en asätare?",
     "options": [
-     "Ett hål i ett träd",
-     "En sorts mat",
-     "Ett namn på en art",
-     "Artens roll i ekosystemet"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Nischen är artens roll i ekosystemet: vad den äter, var och när den letar efter mat och vilka andra arter den påverkar.",
-    "explanationJa": "{生態系|せいたいけい}の{中|なか}での{種|しゅ}の{役割|やくわり}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Hur kan ormvråken och kattugglan dela på samma skog?",
-    "options": [
-     "De äter olika saker",
-     "De lever i olika länder",
-     "De letar mat vid olika tider",
-     "Kattugglan äter bara bär"
+     "Äter bara växter",
+     "Gräver ner bajs i marken",
+     "Äter döda djur som den inte själv har dödat",
+     "Gör humus av löv"
     ],
     "correctIndex": 2,
-    "explanationSv": "Men ormvråken är dagaktiv, och kattugglan är nattaktiv.",
-    "explanationJa": "ノスリは{昼|ひる}に、モリフクロウは{夜|よる}に{餌|えさ}を{探|さが}すからです。"
+    "explanationSv": "Korpar, örnar och rävar är asätare, som äter av döda djur som de inte själva har dödat.",
+    "explanationJa": "{腐肉食|ふにくしょく}の{動物|どうぶつ}は、{自分|じぶん}で{殺|ころ}したのではない{死|し}んだ{動物|どうぶつ}を{食|た}べます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Räven är en specialist som bara äter möss.",
+    "statementSv": "Nedbrytningen går snabbast när det är kallt och torrt.",
     "correct": false,
-    "explanationSv": "Räven är en generalist. Den äter möss, fåglar, insekter, bär och till och med matrester.",
-    "explanationJa": "キツネはいろいろなものを{食|た}べるジェネラリストです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "inference",
-    "statementSv": "En generalist klarar sig ofta bättre än en specialist när miljön förändras.",
-    "correct": true,
-    "explanationSv": "Specialister har svårare än generalister när miljön förändras.",
-    "explanationJa": "{環境|かんきょう}が{変|か}わると、スペシャリストのほうが{困|こま}ります。"
+    "explanationSv": "Nedbrytningen går snabbt när det är varmt och fuktigt och långsamt när det är kallt och torrt.",
+    "explanationJa": "{分解|ぶんかい}は{暖|あたた}かく{湿|しめ}っていると{速|はや}く、{寒|さむ}く{乾|かわ}いていると{遅|おそ}く{進|すす}みます。"
    },
    {
     "kind": "choice",
-    "id": "q5",
-    "focus": "detail",
-    "promptSv": "Vad är rådjurets roll när en fästing lever på det?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Svamparna … näringen till jorden.”",
     "options": [
-     "Parasit",
-     "Värd",
-     "Rovdjur",
-     "Nedbrytare"
+     "äter",
+     "dödar",
+     "gräver",
+     "återför"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Nedbrytarna återför alltså näringsämnen till jorden, så att nya växter kan använda dem.",
+    "explanationJa": "{分解者|ぶんかいしゃ}は{栄養素|えいようそ}を{土|つち}に{戻|もど}します。これを「återföra」と{言|い}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad är humus?",
+    "options": [
+     "En sorts svamp",
+     "Den mörka delen av jorden",
+     "Spillning från kor",
+     "Ett dött djur"
     ],
     "correctIndex": 1,
-    "explanationSv": "Fästingen är en parasit, och rådjuret kan vara dess värd.",
-    "explanationJa": "ノロジカはダニの{宿主|しゅくしゅ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Två arter med exakt samma nisch kan inte leva länge på samma plats (konkurrensuteslutningsprincipen).",
-    "source": "Nationalencyklopedin, ”ekologisk nisch”, ”konkurrens”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Av löv, rötter och döda djur blir till slut humus, den mörka delen av jorden.",
+    "explanationJa": "{落|お}ち{葉|ば}や{根|ね}、{死|し}んだ{動物|どうぶつ}から、{最後|さいご}に{土|つち}の{黒|くろ}っぽい{部分|ぶぶん}である{腐植|ふしょく}ができます。"
    },
    {
-    "text": "Ormvråken jagar på dagen och kattugglan på natten. Båda tar gärna sorkar och möss.",
-    "source": "SLU Artdatabanken, ”Ormvråk”, ”Kattuggla”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Räven äter smådjur, fåglar, insekter, bär och matavfall. Igelkotten äter främst insekter men också sniglar och maskar.",
-    "source": "Nationalencyklopedin, ”räv”, ”igelkott”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Larverna hos vissa fjärilar kan bara äta en enda växtart.",
-    "source": "SLU Artdatabanken",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Många träd lever i symbios med svampar (mykorrhiza). Fästingar suger blod från bland annat rådjur.",
-    "source": "Nationalencyklopedin, ”mykorrhiza”, ”fästingar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Utan nedbrytare skulle nya växter få svårt att växa.",
+    "correct": true,
+    "explanationSv": "Utan nedbrytare skulle näringen bli kvar i döda växter och djur, och till slut skulle det inte finnas något kvar för nya växter att leva av.",
+    "explanationJa": "{分解者|ぶんかいしゃ}がいなければ、{栄養|えいよう}は{死|し}んだ{生|い}き{物|もの}の{中|なか}に{残|のこ}ったままになり、{新|あたら}しい{植物|しょくぶつ}が{育|そだ}ちにくくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur olika arter delar på naturen, och om människor som delar på saker.",
+  "scenarioSv": "Ni pratar om döden och nedbrytningen i naturen.",
   "discussionPoints": [
-   "Är du mer dagaktiv eller nattaktiv?",
-   "Är du en generalist eller en specialist när det gäller mat?",
-   "Kan du ge ett exempel på två arter som samexisterar?",
-   "Vilka resurser konkurrerar människor om i en stad?"
+   "Har du sett ett dött djur i naturen? Vad hände med det?",
+   "Gör du kompost hemma eller på jobbet?",
+   "Vilka djur tycker du gör mest nytta i naturen?",
+   "Hur kan vi människor få fler saker att gå i kretslopp?"
   ]
  },
  "standard": 2
