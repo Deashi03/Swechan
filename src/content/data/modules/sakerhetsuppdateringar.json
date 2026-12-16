@@ -1,18 +1,17 @@
 {
  "id": "m.sakerhetsuppdateringar",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Säkerhetsuppdateringar",
- "titleJa": "セキュリティ{更新|こうしん}",
- "descriptionSv": "Du lär dig att förklara varför man ska uppdatera datorer, mobiler och andra enheter, vad en sårbarhet är och vad som kan hända om man skjuter upp uppdateringarna.",
- "descriptionJa": "パソコンやスマートフォンなどの{機器|きき}をなぜ{更新|こうしん}するべきか、{脆弱性|ぜいじゃくせい}とは{何|なに}か、{更新|こうしん}を{後回|あとまわ}しにするとどうなるかを{説明|せつめい}できるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Nya tjänster och digital säkerhet",
+ "titleJa": "{新|あたら}しいサービスとデジタルセキュリティ",
+ "descriptionSv": "Lär dig förklara hur nya digitala tjänster samlar information, hur angrepp mot datorer går till och vad man kan göra för att skydda sig och sina uppgifter.",
+ "descriptionJa": "{新|あたら}しいデジタルサービスがどのように{情報|じょうほう}を{集|あつ}めるか、コンピューターへの{攻撃|こうげき}がどのように{行|おこな}われるか、そして{自分|じぶん}と{自分|じぶん}の{情報|じょうほう}を{守|まも}るために{何|なに}ができるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T05",
  "tags": [
-  "datorer",
-  "teknik",
-  "digital säkerhet"
+  "it-säkerhet",
+  "digitala tjänster"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 3710.6054,
@@ -59,95 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Uppdatera nu eller senare?",
+  "titleSv": "Nya tjänster och deras risker",
   "paragraphs": [
-   "Varje gång Ali sätter på sin dator kommer en påminnelse: ”En säkerhetsuppdatering väntar.” Varje gång klickar han på ”Senare”. Han skjuter upp den i flera veckor, eftersom datorn måste starta om.",
-   "En dag läser han i tidningen om en stor cyberattack. Cyberattacken drabbade tusentals datorer, mest sådana som inte hade uppdaterats. Angriparna använde en sårbarhet i ett vanligt program. Tillverkaren hade redan en månad tidigare släppt en uppdatering som täppte till hålet.",
-   "Ali frågar sin kollega Jonas. – En sårbarhet är som ett öppet fönster i ett hus, förklarar Jonas. Säkerhetsuppdateringar åtgärdar sådana problem. Därför ska man uppdatera så snart man kan.",
-   "– Och det gäller alla dina enheter, fortsätter Jonas. Inte bara datorn, utan också mobilen, surfplattan och tv:n. En gammal mobil som inte får uppdateringar längre är en säkerhetsrisk. Den är föråldrad, även om den fortfarande fungerar.",
-   "Samma kväll uppdaterar Ali datorn och startar om den. Det tar bara tio minuter. Nu har han också valt automatiska uppdateringar, så att datorn kan skydda sig själv på natten."
+   "Allt fler tjänster i vardagen använder man genom en app. Med en mobilitetstjänst kan man hyra en cykel eller en bil och köpa en biljett till bussen i samma app. I vissa städer prövar man också drönarleverans: en drönare flyger ut ett paket och landar på en landningsplats nära den som ska ha det. Tjänsterna gör livet enklare, men de samlar också in mycket information om oss.",
+   "Information om var vi är, vad vi köper och hur vi reser är värdefull. Därför kan den locka en angripare, alltså någon som försöker ta sig in i ett system utan lov. En cyberattack är ett angrepp genom datorer och nätverk. Den kan stoppa en tjänst eller göra att uppgifter om tusentals människor hamnar hos fel person.",
+   "De flesta angrepp börjar med en sårbarhet, alltså ett fel eller ett svagt ställe i ett program. När företaget som har gjort programmet hittar felet skickar det ut en säkerhetsuppdatering. Uppdateringen täpper till hålet, så att ingen kan använda det. Därför är det viktigt att uppdatera sina appar och sin mobil så snart det går.",
+   "En säkerhetsrisk behöver inte vara ett fel i programmet. Det kan också vara ett enkelt lösenord, en gammal mobil som inte längre får uppdateringar eller en lapp med lösenordet på skärmen. Ofta är människan den svagaste delen i systemet.",
+   "Den som vill veta vilka uppgifter ett företag har sparat om en kan begära ett registerutdrag. Enligt EU:s regler om dataskydd har alla rätt att få en sådan lista, och svaret ska som huvudregel komma inom en månad. Då kan man se vad företaget vet och be det ta bort uppgifter som det inte behöver."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför skjuter Ali upp uppdateringen?",
+    "promptSv": "Vad gör en säkerhetsuppdatering?",
     "options": [
-     "Datorn måste starta om",
-     "Uppdateringen kostar pengar",
-     "Han har ingen internetuppkoppling",
-     "Jonas säger att han ska vänta"
+     "Den gör appen snabbare",
+     "Den skickar ett registerutdrag",
+     "Den tar bort alla lösenord",
+     "Den täpper till ett hål i programmet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han skjuter upp den i flera veckor, eftersom datorn måste starta om.",
-    "explanationJa": "パソコンを{再起動|さいきどう}しなければならないからです。"
+    "correctIndex": 3,
+    "explanationSv": "Uppdateringen täpper till hålet, så att ingen kan använda det.",
+    "explanationJa": "セキュリティ{更新|こうしん}は、{誰|だれ}にも{使|つか}われないようにプログラムの{穴|あな}をふさぎます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilka datorer drabbades mest av cyberattacken?",
-    "options": [
-     "Datorer som inte hade uppdaterats",
-     "Nya datorer",
-     "Datorer på skolor",
-     "Alis dator"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Cyberattacken drabbade tusentals datorer, mest sådana som inte hade uppdaterats.",
-    "explanationJa": "{更新|こうしん}されていなかったパソコンが{多|おお}く{被害|ひがい}にあいました。"
+    "statementSv": "Svaret på en begäran om registerutdrag ska som huvudregel komma inom en månad.",
+    "correct": true,
+    "explanationSv": "Enligt EU:s regler om dataskydd har alla rätt att få en sådan lista, och svaret ska som huvudregel komma inom en månad.",
+    "explanationJa": "EUのデータ{保護|ほご}の{規則|きそく}では、{原則|げんそく}として1か{月|げつ}{以内|いない}に{回答|かいとう}しなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad menar Jonas när han jämför en sårbarhet med ett öppet fönster?",
+    "promptSv": "Vilket ord passar? En … är ett fel eller ett svagt ställe i ett program.",
     "options": [
-     "Det är bra att ha frisk luft",
-     "Datorn blir varm",
-     "Huset är för gammalt",
-     "Det är en svag punkt där någon kan ta sig in"
+     "landningsplats",
+     "sårbarhet",
+     "mobilitetstjänst",
+     "drönarleverans"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– En sårbarhet är som ett öppet fönster i ett hus …",
-    "explanationJa": "{誰|だれ}かが{入|はい}りこめる{弱|よわ}い{所|ところ}だという{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "De flesta angrepp börjar med en sårbarhet, alltså ett fel eller ett svagt ställe i ett program.",
+    "explanationJa": "「sårbarhet（{脆弱性|ぜいじゃくせい}）」は、プログラムの{欠陥|けっかん}や{弱|よわ}い{部分|ぶぶん}のことです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Jonas säger att bara datorn behöver uppdateras.",
+    "focus": "inference",
+    "statementSv": "Om programmet inte har några fel är man helt skyddad.",
     "correct": false,
-    "explanationSv": "Inte bara datorn, utan också mobilen, surfplattan och tv:n.",
-    "explanationJa": "パソコンだけでなく、スマートフォンやタブレット、テレビも{更新|こうしん}が{必要|ひつよう}です。"
+    "explanationSv": "Ofta är människan den svagaste delen i systemet.",
+    "explanationJa": "{簡単|かんたん}なパスワードや{画面|がめん}に{貼|は}ったメモなど、{人間|にんげん}の{行動|こうどう}もリスクになるので、プログラムに{欠陥|けっかん}がなくても{安全|あんぜん}とは{限|かぎ}りません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ali behöver inte längre klicka på ”Senare” varje kväll.",
-    "correct": true,
-    "explanationSv": "Nu har han också valt automatiska uppdateringar …",
-    "explanationJa": "{自動|じどう}{更新|こうしん}を{選|えら}んだので、もう「{後|あと}で」を{押|お}す{必要|ひつよう}はありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Säkerhetsuppdateringar täpper till kända sårbarheter, och många attacker drabbar enheter som inte har uppdaterats. Därför rekommenderas automatiska uppdateringar.",
-    "source": "MSB och CERT-SE (cert.se)",
-    "checked": "2026-11-19",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan nya tjänster i appar locka angripare?",
+    "options": [
+     "De är gratis",
+     "De har få användare",
+     "De fungerar utan internet",
+     "De samlar in mycket information om människor"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Tjänsterna gör livet enklare, men de samlar också in mycket information om oss.",
+    "explanationJa": "これらのサービスは{私|わたし}たちについての{情報|じょうほう}をたくさん{集|あつ}めるので、その{情報|じょうほう}を{狙|ねら}う{人|ひと}がいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om uppdateringar av datorer, mobiler och andra enheter.",
+  "scenarioSv": "Ni pratar om appar, nya tjänster och hur man skyddar sina uppgifter.",
   "discussionPoints": [
-   "Uppdaterar du din mobil och dator direkt, eller skjuter du upp det?",
-   "Hur många enheter har du hemma som är anslutna till internet?",
-   "Har du en gammal mobil eller dator som inte får uppdateringar längre? Vad gör du med den?",
-   "Tycker du att automatiska uppdateringar är bra? Varför eller varför inte?"
+   "Vilka appar använder du för att resa eller handla?",
+   "Uppdaterar du din mobil så snart det kommer en uppdatering? Varför?",
+   "Skulle du vilja få paket med drönare? Varför eller varför inte?",
+   "Vilka uppgifter om dig tror du att företag har sparat?"
   ]
  },
  "standard": 2
