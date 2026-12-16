@@ -1,19 +1,20 @@
 {
  "id": "m.medborgarnas-miljoval",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Medborgarnas miljöval",
  "titleJa": "{市民|しみん}の{環境|かんきょう}にやさしい{選択|せんたく}",
- "descriptionSv": "Du lär dig prata om vad man själv kan göra för miljön i vardagen, hur man känner igen miljömärkning och grönmålning, och hur man kan påverka politiken.",
- "descriptionJa": "{日常生活|にちじょうせいかつ}で{自分|じぶん}が{環境|かんきょう}のためにできること、{環境|かんきょう}ラベルとグリーンウォッシングの{見分|みわ}け{方|かた}、そして{政治|せいじ}に{働|はたら}きかける{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig diskutera hur en enskild person kan påverka miljön genom mat, resor och inköp, och hur man känner igen tomma löften om miljön.",
+ "descriptionJa": "{一人|ひとり}ひとりが{食|た}べ{物|もの}や{移動|いどう}、{買|か}い{物|もの}を{通|とお}して{環境|かんきょう}にどう{影響|えいきょう}できるかを{話|はな}し{合|あ}い、{中身|なかみ}のない{環境|かんきょう}の{約束|やくそく}を{見分|みわ}けられるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
-  "natur",
   "miljö",
-  "miljöpolitik"
+  "konsumtion"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.miljokonsekvensbedomning"
+ ],
  "related": [],
  "recommendedOrder": 2900.6528,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Små val och stora frågor",
+  "titleSv": "Vad kan en enskild person göra?",
   "paragraphs": [
-   "Kan en vanlig människa göra något för miljön? Lina, 34, tycker det. För några år sedan blev hon mer medveten om hur hennes livsstil påverkar klimatet. Hon räknade ut sitt klimatavtryck på nätet och blev förvånad över hur stort det var.",
-   "Nu handlar hon på ett annat sätt. Hon väljer miljömärkta varor och litar på miljömärkningen, men hon är skeptisk till reklam med gröna löv och vaga ord. – Mycket är grönmålning, säger hon. Hon köper gärna ekologiska grönsaker och närproducerad mat när det går.",
-   "Den största förändringen gäller maten. Familjen har minskat sin köttkonsumtion och äter växtbaserad mat flera dagar i veckan. Hemma har de bytt till lampor och maskiner med låg energiåtgång. – Det energisnåla kylskåpet var dyrt, men elräkningen blev lägre, säger Lina.",
-   "Lina tror ändå inte att individens val räcker. Hon bojkottar företag som hon tycker sköter sig dåligt, och för två år sedan började hon engagera sig i en lokal miljöförening. Hennes dotter Emma, 15, är klimataktivist och har deltagit i en klimatstrejk utanför kommunhuset.",
-   "Förra våren samlade föreningen in tusentals namn i en namninsamling för fler cykelvägar i kommunen. Politikerna lyssnade, och nu byggs en ny cykelväg till skolan. – Våra egna val är viktiga, säger Emma. Men de stora besluten tas av politikerna, och då måste vi också säga vad vi tycker."
+   "Många vill leva mer miljövänligt men vet inte var de ska börja. Forskare brukar peka på tre områden där en vanlig person påverkar mest: maten, resorna och sakerna man köper.",
+   "När det gäller maten har köttkonsumtionen stor betydelse. Särskilt nötkött ger stora utsläpp, eftersom korna släpper ut metan och behöver mycket mark. Man behöver inte sluta äta kött helt. En varierad kost med mer bönor, grönsaker och fisk är bra både för klimatet och för hälsan.",
+   "Transporterna står för en stor del av Sveriges utsläpp. En del bilar och bussar kör redan på biodrivmedel, som görs av växter eller avfall, till exempel biogas från matrester. Även godstransporter, som för varor med lastbil, tåg och båt, kan bli renare. Men det bästa är ofta att resa och frakta mindre.",
+   "Den som handlar kan titta efter miljömärkning. Ett märke som Svanen visar att varan uppfyller vissa krav för miljön. Man bör dock se upp för grönmålning, när ett företag får sina varor att verka mer miljövänliga än de är, till exempel med gröna färger och ord som ”naturlig” utan att något har kontrollerats.",
+   "Allt som slängs ska helst återvinnas eller bli energi. I dag går mycket lite av hushållens sopor till en deponi. Många engagerar sig också på andra sätt. Somliga arbetar som volontär i en förening för naturen och hjälper till att rensa stränder från skräp. En klimataktivist protesterar för att politiker ska göra mer. En svensk skolelev blev känd i hela världen när hon som femtonåring började en klimatstrejk utanför riksdagen i Stockholm. Snart strejkade unga i hela världen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad räknade Lina ut på nätet?",
+    "promptSv": "Varför ger nötkött stora utsläpp?",
     "options": [
-     "Sitt klimatavtryck",
-     "Sin elräkning",
-     "Hur mycket kött hon äter",
-     "Hur långt det är till skolan"
+     "Korna släpper ut metan och behöver mycket mark",
+     "Det transporteras med flyg",
+     "Det säljs i plast",
+     "Det lagas med mycket el"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon räknade ut sitt klimatavtryck på nätet …",
-    "explanationJa": "{自分|じぶん}のカーボンフットプリントを{計算|けいさん}しました。"
+    "explanationSv": "Särskilt nötkött ger stora utsläpp, eftersom korna släpper ut metan och behöver mycket mark.",
+    "explanationJa": "{牛|うし}はメタンを{出|だ}し、{広|ひろ}い{土地|とち}を{必要|ひつよう}とするので、{牛肉|ぎゅうにく}は{特|とく}に{排出|はいしゅつ}が{多|おお}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför är Lina skeptisk till reklam med gröna löv och vaga ord?",
-    "options": [
-     "Hon tycker inte om färgen grön",
-     "Hon tror att mycket av den är grönmålning",
-     "Hon köper aldrig något som har reklam",
-     "Hon tror att reklamen är för dyr"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Mycket är grönmålning, säger hon.",
-    "explanationJa": "{見|み}せかけの{環境配慮|かんきょうはいりょ}が{多|おお}いと{思|おも}っているからです。"
+    "focus": "detail",
+    "statementSv": "Biogas kan göras av matrester.",
+    "correct": true,
+    "explanationSv": "En del bilar och bussar kör redan på biodrivmedel, som görs av växter eller avfall, till exempel biogas från matrester.",
+    "explanationJa": "バイオ{燃料|ねんりょう}は{植物|しょくぶつ}や{廃棄物|はいきぶつ}から{作|つく}られ、たとえば{生|なま}ごみからバイオガスができます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad har familjen gjort med maten?",
+    "focus": "usage",
+    "promptSv": "Vad är grönmålning?",
     "options": [
-     "Slutat äta grönsaker",
-     "Börjat odla allt själva",
-     "Minskat sin köttkonsumtion",
-     "Slutat handla i affärer"
+     "När ett företag får varor att verka mer miljövänliga än de är",
+     "När man målar ett hus grönt",
+     "När en vara har kontrollerats för miljön",
+     "När man återvinner färg"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Familjen har minskat sin köttkonsumtion och äter växtbaserad mat flera dagar i veckan.",
-    "explanationJa": "{肉|にく}を{食|た}べる{量|りょう}を{減|へ}らしました。"
+    "correctIndex": 0,
+    "explanationSv": "Man bör dock se upp för grönmålning, när ett företag får sina varor att verka mer miljövänliga än de är, till exempel med gröna färger och ord som ”naturlig” utan att något har kontrollerats.",
+    "explanationJa": "グリーンウォッシュとは、{企業|きぎょう}が{商品|しょうひん}を{実際|じっさい}より{環境|かんきょう}にやさしく{見|み}せることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Namninsamlingen ledde till att en ny cykelväg byggs.",
-    "correct": true,
-    "explanationSv": "Politikerna lyssnade, och nu byggs en ny cykelväg till skolan.",
-    "explanationJa": "{正|ただ}しいです。"
+    "statementSv": "Mycket av hushållens sopor i Sverige läggs i en deponi.",
+    "correct": false,
+    "explanationSv": "I dag går mycket lite av hushållens sopor till en deponi.",
+    "explanationJa": "{今|いま}では、{家庭|かてい}のごみのうち{埋立地|うめたてち}に{行|い}くのはごくわずかです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Emma tycker att det räcker att varje människa gör bra val när hon handlar.",
-    "correct": false,
-    "explanationSv": "– Våra egna val är viktiga, säger Emma. Men de stora besluten tas av politikerna …",
-    "explanationJa": "{大|おお}きな{決定|けってい}は{政治家|せいじか}がするので、{意見|いけん}を{言|い}うことも{必要|ひつよう}だと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Miljömärkningar som det nordiska Svanenmärket (sedan 1989) och EU-miljömärket (sedan 1992) ställer krav som kontrolleras av en oberoende part.",
-    "source": "Miljömärkning Sverige; Europeiska kommissionen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "EU har beslutat om regler mot grönmålning: direktiv (EU) 2024/825 förbjuder bland annat allmänna miljöpåståenden som inte kan styrkas, och reglerna tillämpas sedan den 27 september 2026. Språkrådet rekommenderar grönmålning som svensk motsvarighet till greenwashing.",
-    "source": "Europeiska unionens officiella tidning, direktiv (EU) 2024/825; Konsumentverket; Språkrådet",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Produktion av kött, särskilt nötkött, ger betydligt större utsläpp av växthusgaser per kilo än de flesta vegetabiliska livsmedel.",
-    "source": "Livsmedelsverket, Hållbara matvanor; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Skolstrejken för klimatet började utanför riksdagen i Stockholm i augusti 2018 och spreds sedan internationellt som Fridays for Future.",
-    "source": "Nationalencyklopedin (Fridays for Future)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Vad hände efter att en svensk skolelev började en klimatstrejk utanför riksdagen?",
+    "options": [
+     "Unga i hela världen började strejka",
+     "Riksdagen stängdes",
+     "Hon slutade skolan",
+     "Alla bilar fick köra på biogas"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Snart strejkade unga i hela världen.",
+    "explanationJa": "まもなく{世界中|せかいじゅう}の{若者|わかもの}がストライキをしました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad man själv kan göra för miljön och om vad politiken måste göra.",
+  "scenarioSv": "Ni pratar om vad var och en kan göra för miljön och klimatet.",
   "discussionPoints": [
    "Vilka miljöval gör du i vardagen?",
-   "Litar du på miljömärkningar? Har du sett exempel på grönmålning?",
-   "Är det viktigare att ändra sin egen livsstil eller att påverka politiker?",
-   "Vad tycker du om klimatstrejker och klimataktivister?"
+   "Har du sett exempel på grönmålning i reklam?",
+   "Tycker du att klimatstrejker är ett bra sätt att påverka? Varför?",
+   "Har du arbetat som volontär? Med vad?"
   ]
  },
  "standard": 2
