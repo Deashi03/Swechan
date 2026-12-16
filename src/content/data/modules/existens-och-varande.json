@@ -1,18 +1,21 @@
 {
  "id": "m.existens-och-varande",
  "contentVersion": 7,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-16",
  "titleSv": "Existens och varande",
- "titleJa": "{存在|そんざい}と{有|う}",
- "descriptionSv": "Lär dig att tala om några av filosofins största frågor: vad det betyder att något existerar, vad ting består av och vad som gör något till det det är.",
- "descriptionJa": "{何|なに}かが{存在|そんざい}するとはどういうことか、{物|もの}は{何|なに}からできているか、そして{何|なに}が{物|もの}をそのものにしているのかという、{哲学|てつがく}の{大|おお}きな{問|と}いについて{話|はな}せるようになります。",
+ "titleJa": "{存在|そんざい}とあること",
+ "descriptionSv": "Lär dig tala om filosofins frågor om vad som finns och vad det betyder att existera. Du kan också diskutera på svenska om en maskin kan tänka eller känna, och vad turingtestet visar.",
+ "descriptionJa": "{何|なに}が{存在|そんざい}するのか、{存在|そんざい}するとはどういうことかという{哲学|てつがく}の{問|と}いについて{話|はな}せるようになります。また、{機械|きかい}が{考|かんが}えたり{感|かん}じたりできるか、チューリングテストが{何|なに}を{示|しめ}すかを、スウェーデン{語|ご}で{議論|ぎろん}できるようになります。",
  "categoryId": "R04-A04-T06",
  "tags": [
+  "historia",
   "filosofi",
-  "metafysik"
+  "teknik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.tid-och-sjalvuppfattning"
+ ],
  "related": [],
  "recommendedOrder": 2200.6255,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Varför finns det något alls?",
+  "titleSv": "Vad finns, och vem kan känna?",
   "paragraphs": [
-   "Yuki läser filosofi på en folkhögskola i Uppsala. En dag skriver läraren en fråga på tavlan: ”Varför finns det något och inte bara ingenting?” Frågan kommer från Leibniz, en filosof från Tyskland. Han skrev den för mer än 300 år sedan.",
-   "Läraren förklarar att frågor om vad som existerar hör till metafysiken. Ordet kommer från grekiskan. Böckerna där Aristoteles skrev om sådana frågor kom efter hans böcker om naturen, ”efter fysiken”. Den del som frågar vilka sorters ting som finns kallas ontologi.",
-   "Redan de gamla grekerna var oense. Parmenides menade att ingenting kan uppstå ur intet och att det som finns till aldrig kan upphöra. Demokritos trodde att allt består av mycket små beståndsdelar som inte går att dela. Det är en tidig form av materialism: allt är materia.",
-   "Andra filosofer frågade efter tingens väsen. Ett bord kan ha många egenskaper, till exempel färg och storlek, men vad är det som gör det till ett bord? Och är en människa bara sina delar, eller är helheten något mer?",
-   "Efter lektionen går Yuki hem genom parken. Hon tänker på sin egen existens. Hennes tillvaro i Sverige är ny, men frågan om varandet känns lika stor här som i Japan. – Kanske har ingen ett svar, tänker hon, men det är spännande att fråga."
+   "Den kanske äldsta frågan i filosofin är enkel att ställa men svår att svara på: Vad finns? Den del av filosofin som arbetar med sådana frågor kallas metafysik. Ordet kommer från grekiska. Böckerna där Aristoteles skrev om de här frågorna låg efter hans böcker om fysik, och därför fick de namnet ”efter fysiken”.",
+   "I metafysiken skiljer man mellan att något existerar och vad det är. Drakar finns i sagor, men de existerar inte på riktigt. En sten och ett träd finns till, men de är olika ting. Filosofer talar också om varandet, alltså det att något över huvud taget är. Varför finns det något i stället för ingenting?",
+   "Frågan om existens handlar inte bara om saker. Den handlar också om människans tillvaro. Vi vet att vi ska dö, och vi måste själva bestämma vad vårt liv ska betyda. Många filosofer på 1900-talet menade att det är just detta som skiljer människan från tingen.",
+   "I dag ställer tekniken nya frågor. Det finns autonoma bilar och robotar som fattar beslut utan människor. År 1950 beskrev en engelsk matematiker ett test: en människa skriver med en dator och med en annan människa och ska gissa vem som är datorn. Om hon inte kan säga det säkert, klarar datorn turingtestet.",
+   "Men att klara turingtestet är inte samma sak som att vara kännande. En dator kan svara som en människa utan att känna smärta eller glädje. Kan en maskin någon gång få en egen inre tillvaro? Det är en gammal fråga från metafysiken i en ny form."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem ställde först frågan om varför det finns något och inte ingenting?",
+    "promptSv": "Varför fick metafysiken sitt namn?",
     "options": [
-     "Yuki",
-     "Leibniz",
-     "Demokritos",
-     "Aristoteles"
+     "Den är svårare än fysik",
+     "Böckerna låg efter Aristoteles böcker om fysik",
+     "Den kommer före fysiken",
+     "Aristoteles var fysiker"
     ],
     "correctIndex": 1,
-    "explanationSv": "Frågan kommer från Leibniz, en filosof från Tyskland.",
-    "explanationJa": "ドイツの{哲学者|てつがくしゃ}ライプニッツの{問|と}いです。"
+    "explanationSv": "Böckerna där Aristoteles skrev om de här frågorna låg efter hans böcker om fysik, och därför fick de namnet ”efter fysiken”.",
+    "explanationJa": "アリストテレスのその{本|ほん}が{自然学|しぜんがく}の{本|ほん}の{後|あと}に{置|お}かれていたので、「{自然学|しぜんがく}の{後|あと}」と{呼|よ}ばれるようになりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder ordet metafysik ungefär på grekiska?",
-    "options": [
-     "Före naturen",
-     "Läran om människan",
-     "Efter fysiken",
-     "Stora frågor"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Böckerna kom efter hans böcker om naturen, ”efter fysiken”.",
-    "explanationJa": "「{自然学|しぜんがく}の{後|あと}」という{意味|いみ}です。"
+    "statementSv": "Enligt texten existerar drakar på riktigt.",
+    "correct": false,
+    "explanationSv": "Drakar finns i sagor, men de existerar inte på riktigt.",
+    "explanationJa": "{竜|りゅう}はおとぎ{話|ばなし}には{出|で}てきますが、{本当|ほんとう}には{存在|そんざい}しません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad trodde Demokritos att allt består av?",
+    "promptSv": "Vad ska människan gissa i turingtestet?",
     "options": [
-     "Tankar och idéer",
-     "Vatten och eld",
-     "Mycket små beståndsdelar",
-     "Ingenting"
+     "Vem som är datorn",
+     "Vad datorn känner",
+     "Hur gammal datorn är",
+     "Vem som skrev testet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Demokritos trodde att allt består av mycket små beståndsdelar som inte går att dela.",
-    "explanationJa": "デモクリトスは、すべては{原子|げんし}という{小|ちい}さな{要素|ようそ}からできていると{考|かんが}えました。"
+    "correctIndex": 0,
+    "explanationSv": "År 1950 beskrev en engelsk matematiker ett test: en människa skriver med en dator och med en annan människa och ska gissa vem som är datorn.",
+    "explanationJa": "{人間|にんげん}がコンピューターともう{一人|ひとり}の{人間|にんげん}と{文字|もじ}でやりとりし、どちらがコンピューターかを{当|あ}てます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Parmenides menade att något kan uppstå ur intet.",
-    "correct": false,
-    "explanationSv": "Parmenides menade att ingenting kan uppstå ur intet.",
-    "explanationJa": "パルメニデスは、{無|む}からは{何|なに}も{生|う}まれないと{考|かんが}えました。"
+    "focus": "usage",
+    "promptSv": "Vilket ord betyder att man kan känna smärta och glädje?",
+    "options": [
+     "Autonom",
+     "Varande",
+     "Ting",
+     "Kännande"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En dator kan svara som en människa utan att känna smärta eller glädje.",
+    "explanationJa": "「kännande」は、{痛|いた}みや{喜|よろこ}びを{感|かん}じることができるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yuki tycker att frågan är intressant fast ingen kanske kan svara på den.",
+    "statementSv": "En dator som klarar turingtestet behöver inte kunna känna något.",
     "correct": true,
-    "explanationSv": "Kanske har ingen ett svar, tänker hon, men det är spännande att fråga.",
-    "explanationJa": "{答|こた}えがなくても、{問|と}うことはおもしろいと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gottfried Wilhelm Leibniz ställde frågan ”varför finns det något snarare än ingenting?” i Principes de la nature et de la grâce (1714), § 7.",
-    "source": "Nationalencyklopedin, Leibniz",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Namnet metafysik kommer av grekiska ta meta ta physika, ”det som kommer efter fysiken”: Aristoteles skrifter om de första principerna placerades efter hans naturfilosofiska skrifter.",
-    "source": "Nationalencyklopedin, metafysik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Parmenides (verksam omkring 500 f.Kr.) hävdade att det som är inte kan ha uppstått ur intet eller förgås; Demokritos (omkring 460–370 f.Kr.) lärde att allt består av odelbara atomer.",
-    "source": "Nationalencyklopedin, Parmenides, atomism",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Men att klara turingtestet är inte samma sak som att vara kännande.",
+    "explanationJa": "チューリングテストに{合格|ごうかく}することと、{感覚|かんかく}を{持|も}つことは{同|おな}じではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om de största frågorna: vad som finns och varför.",
+  "scenarioSv": "Ni pratar om vad som finns och om maskiner som tänker.",
   "discussionPoints": [
-   "Varför tror du att det finns något och inte ingenting?",
-   "Finns tankar och siffror på riktigt, eller bara ting?",
-   "Är helheten mer än delarna? Ge ett exempel.",
-   "Har du funderat över din egen existens? När då?"
+   "Har du någon gång funderat över varför något över huvud taget finns?",
+   "Tror du att en dator kan bli kännande? Varför eller varför inte?",
+   "Skulle du åka i en autonom bil? Varför?",
+   "Vad tycker du gör en människas tillvaro meningsfull?"
   ]
  },
  "standard": 2
