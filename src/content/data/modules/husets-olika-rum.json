@@ -1,17 +1,21 @@
 {
  "id": "m.husets-olika-rum",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Husets olika rum",
- "titleJa": "{家|いえ}の{部屋|へや}",
- "descriptionSv": "Lär dig namnen på rummen i ett svenskt hus och säga var rummen ligger, uppe, nere eller under taket.",
- "descriptionJa": "スウェーデンの{家|いえ}の{部屋|へや}の{名前|なまえ}と、{部屋|へや}が{上|うえ}、{下|した}、{屋根|やね}の{下|した}のどこにあるかを{言|い}えるようになります。",
+ "titleJa": "{家|いえ}のいろいろな{部屋|へや}",
+ "descriptionSv": "Lär dig visa någon runt i ett hus, berätta vad de olika rummen heter och säga vad man brukar göra i varje rum.",
+ "descriptionJa": "{家|いえ}の{中|なか}を{案内|あんない}し、いろいろな{部屋|へや}の{名前|なまえ}と、それぞれの{部屋|へや}でふだん{何|なに}をするかを{話|はな}せるようになります。",
  "categoryId": "R01-A01-T01",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "rum"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.sortera-och-slanga-sopor"
+ ],
  "related": [],
  "recommendedOrder": 200.6123,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vi tittar på radhuset",
+  "titleSv": "Yuki får se huset",
   "paragraphs": [
-   "Aiko och Erik tittar på radhuset de vill köpa. En kvinna som säljer hus visar dem runt.",
-   "De kommer in genom entrén till en stor hall. ”Här tar man av sig skorna, som i Japan”, säger Aiko. Bredvid hallen finns ett grovkök med tvättmaskin.",
-   "På bottenvåningen finns köket med en matplats och ett ljust vardagsrum. Från vardagsrummet går man ut på en veranda.",
-   "På övervåningen ligger tre sovrum. Ett kan bli barnrum och ett gästrum. Det finns också en liten klädkammare. ”Och det sista rummet kan bli mitt arbetsrum”, säger Erik.",
-   "Under huset finns en källare med ett allrum. Högst upp finns en vind. ”Där kan vi ha gamla saker”, säger Aiko.",
-   "När de går ut blåser det en kall vind. ”Det här huset vill jag ha”, säger Aiko."
+   "Yuki ska bo några veckor hos Johans familj i ett stort hus utanför Umeå. Johan möter henne vid entrén. – Välkommen! Kom in, säger han.",
+   "Först kommer de in i hallen. Där tar Yuki av sig skorna, precis som hemma i Japan. Till vänster ligger ett grovkök med tvättmaskin. – Där har vi smutsiga skor och kläder efter skogen, säger Johan.",
+   "Sedan visar han köket. Vid fönstret finns en matplats med ett stort bord för åtta personer. Bredvid köket ligger vardagsrummet med soffa och öppen spis. – Här sitter vi på kvällarna och pratar, säger Johan.",
+   "På övervåningen finns två barnrum och ett allrum där barnen spelar spel och tittar på film. Föräldrarnas sovrum har en egen klädkammare. – Den är nästan lika stor som min lägenhet i Tokyo, skrattar Yuki.",
+   "Till sist kommer de till gästrummet. Det blir Yukis rum. På bordet står en skål med kakor och en liten påse med kaffe. Påsen är stängd med en påsklämma. – Ta så mycket du vill, säger Johan."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör man i hallen, enligt Aiko?",
+    "promptSv": "Var tar Yuki av sig skorna?",
     "options": [
-     "Man lagar mat.",
-     "Man tar av sig skorna.",
-     "Man sover.",
-     "Man tvättar."
+     "I grovköket",
+     "I allrummet",
+     "I hallen",
+     "I gästrummet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Aiko säger att man tar av sig skorna i hallen.",
-    "explanationJa": "{玄関|げんかん}で{靴|くつ}を{脱|ぬ}ぐと{言|い}っています。"
+    "correctIndex": 2,
+    "explanationSv": "Där tar Yuki av sig skorna, precis som hemma i Japan.",
+    "explanationJa": "ユキは{玄関|げんかん}ホールで{靴|くつ}を{脱|ぬ}ぎます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var ligger sovrummen?",
+    "focus": "usage",
+    "promptSv": "Vad har familjen i grovköket?",
     "options": [
-     "På bottenvåningen",
-     "I källaren",
-     "På vinden",
-     "På övervåningen"
+     "Ett stort bord",
+     "Soffa och öppen spis",
+     "Spel och filmer",
+     "En tvättmaskin och smutsiga skor och kläder"
     ],
     "correctIndex": 3,
-    "explanationSv": "På övervåningen ligger tre sovrum.",
-    "explanationJa": "{寝室|しんしつ}は2{階|かい}にあります。"
+    "explanationSv": "Till vänster ligger ett grovkök med tvättmaskin.",
+    "explanationJa": "{家事室|かじしつ}には{洗濯機|せんたくき}があり、{汚|よご}れた{靴|くつ}や{服|ふく}を{置|お}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Allrummet finns i källaren.",
+    "statementSv": "Allrummet ligger på övervåningen.",
     "correct": true,
-    "explanationSv": "Under huset finns en källare med ett allrum.",
-    "explanationJa": "{地下室|ちかしつ}に{団|だん}らん{室|しつ}があります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "usage",
-    "promptSv": "”Högst upp finns en vind.” Vad betyder ”vind” här?",
-    "options": [
-     "Kall luft ute",
-     "Ett fönster",
-     "Utrymmet under taket",
-     "En trappa"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Här betyder vind utrymmet högst upp i huset.",
-    "explanationJa": "ここでの vind は{屋根裏|やねうら}のことです。"
+    "explanationSv": "På övervåningen finns två barnrum och ett allrum där barnen spelar spel och tittar på film.",
+    "explanationJa": "2{階|かい}には{子|こ}ども{部屋|べや}が2つと{団|だん}らん{室|しつ}があります。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Yukis lägenhet i Tokyo är mycket stor.",
+    "correct": false,
+    "explanationSv": "– Den är nästan lika stor som min lägenhet i Tokyo, skrattar Yuki.",
+    "explanationJa": "ウォークインクローゼットと{同|おな}じくらいの{大|おお}きさなので、ユキの{部屋|へや}は{小|ちい}さいと{分|わ}かります。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik vill arbeta hemma ibland.",
-    "correct": true,
-    "explanationSv": "Han säger att ett rum kan bli hans arbetsrum.",
-    "explanationJa": "1{部屋|へや}を{自分|じぶん}の{書斎|しょさい}にしたいと{言|い}っています。"
+    "promptSv": "Varför ligger det kakor och kaffe i gästrummet?",
+    "options": [
+     "Johan har glömt dem där.",
+     "Barnen leker där.",
+     "Familjen vill att Yuki ska känna sig välkommen.",
+     "Det är familjens matplats."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Ta så mycket du vill, säger Johan.",
+    "explanationJa": "ヨハンはユキを{歓迎|かんげい}して、{好|す}きなだけ{食|た}べていいと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om rummen i en bostad: vilka rum du har, hur japanska och svenska hem är indelade, och vilket rum du tycker mest om.",
+  "scenarioSv": "Ni pratar om rummen i ett hem och om hur man använder dem.",
   "discussionPoints": [
-   "Vilka rum finns i din bostad?",
-   "Vilket rum tillbringar du mest tid i?",
-   "Hur skiljer sig japanska hem från svenska, till exempel genkan och hall?",
-   "Om du fick ett extra rum, vad skulle du använda det till?"
+   "Vilka rum finns i ditt hem? Vilket använder du mest?",
+   "Har du ett gästrum? Var sover gäster hos dig?",
+   "Vilka rum är vanliga i Sverige men inte i Japan, eller tvärtom?",
+   "Hur skulle ditt drömhus se ut?"
   ]
  },
  "standard": 2
