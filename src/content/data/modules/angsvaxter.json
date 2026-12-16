@@ -1,17 +1,17 @@
 {
  "id": "m.angsvaxter",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Ängsväxter",
  "titleJa": "{草地|くさち}の{植物|しょくぶつ}",
- "descriptionSv": "Lär dig om ängar och betesmarker, hur slåtter gick till förr och varför ängarna behöver människor och djur för att inte växa igen.",
- "descriptionJa": "{草地|くさち}や{放牧地|ほうぼくち}について、{昔|むかし}の{草刈|くさか}りの{方法|ほうほう}や、{草地|くさち}が{荒|あ}れないためになぜ{人|ひと}と{家畜|かちく}が{必要|ひつよう}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig känna igen några vanliga gräs och blommor på en äng och förklara hur slåtter förr gav hö och varför ängarna behöver människor.",
+ "descriptionJa": "{草地|くさち}によく{見|み}られる{草|くさ}や{花|はな}を{見分|みわ}け、{昔|むかし}の{草刈|くさか}りがどのように{干|ほ}し{草|くさ}を{生|う}み、なぜ{草地|くさち}には{人|ひと}の{手|て}が{必要|ひつよう}なのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T03",
  "tags": [
-  "växter",
-  "natur"
+  "biologi",
+  "växter"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 2800.631,
@@ -58,107 +58,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Slåtter på Lisas äng",
+  "titleSv": "Ängen förr och nu",
   "paragraphs": [
-   "Varje år i juli bjuder Lisa in grannar och vänner till slåtter. Hon har en gammal slåtteräng bakom sitt hus i Småland. Jorden på ängen är fattig, och därför är den mycket artrik. Lisa har räknat till över femtio olika ängsväxter.",
-   "I juni är ängen full av färger. Rödklöver och vitklöver blommar, och humlorna flyger från blomma till blomma. I det korta gräset lyser käringtand och gulmåra gula. Gulmåran luktar honung. Ängsvädden blommar inte förrän i augusti.",
-   "När fröna är mogna börjar slåttern. Lisas morfar visar hur man slår gräs med lie. Det ska gå lugnt, inte fort. Barnen hjälper till att hänga gräset på en hässja, där det torkar till hö. När det blåser hör man ängsskallran. Dess torra frön låter som små skallror.",
-   "Bredvid ängen ligger en hagmark med stora ekar. Där går grannens får och betar. Både ängen och betesmarken behöver människor och djur. Om ingen gör slåtter och inga djur betar, kommer marken att växa igen. Först kommer högt gräs, sedan små träd och till sist skog.",
-   "På kvällen äter alla tillsammans vid ett långt bord på gården. – Det är tungt arbete, säger Lisas granne, men det är det roligaste jag gör på hela sommaren."
+   "En äng är en öppen mark där gräs och blommor växer. Förr var ängen en viktig del av bondens år. På sommaren gjorde man slåtter: man slog gräset med en lie och hängde upp det på en hässja, där det fick torka i solen. Höet blev mat åt korna under den långa vintern.",
+   "På en gammal äng kan det växa väldigt många olika arter på en liten yta. Många ängsväxter är gräs. Vårbrodd blommar tidigt på våren, och när den torkar luktar den gott av hö. Ängsgröe växer både på ängar och i gräsmattor. På blöt mark bildar tuvtåteln stora, höga tuvor med vassa blad.",
+   "Klöver är också vanliga ängsväxter. Rödklöver har rosaröda blommor som humlor tycker om, och vitklöver växer ofta lågt i gräsmattan. Klöver är bra för jorden, eftersom bakterier i rötterna tar kväve från luften och gör det till näring.",
+   "Alla gräs är inte välkomna. Kvickrot är ett svårt ogräs i trädgårdar och på åkrar. Den har vita utlöpare under jorden, och om man gräver upp den kan en liten bit som blir kvar bli en ny växt.",
+   "I dag är gamla ängar sällsynta. När ingen gör slåtter längre växer buskar och träd upp, och de små blommorna försvinner. Därför hjälper många föreningar till att slå ängarna på det gamla sättet, ofta med lie."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är Lisas äng så artrik?",
+    "focus": "detail",
+    "promptSv": "Vad gjorde man med gräset vid slåttern förr?",
     "options": [
-     "Den ligger vid havet",
-     "Jorden på ängen är fattig",
-     "Lisa sår nya blommor varje år",
-     "Den ligger i en stad"
+     "Man brände det på ängen",
+     "Man sålde det i staden",
+     "Man lät det ligga kvar på marken",
+     "Man hängde det på en hässja så att det torkade"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Jorden på ängen är fattig, och därför är den mycket artrik.",
-    "explanationJa": "{土|つち}がやせているからです。"
+    "correctIndex": 3,
+    "explanationSv": "På sommaren gjorde man slåtter: man slog gräset med en lie och hängde upp det på en hässja, där det fick torka i solen.",
+    "explanationJa": "{夏|なつ}には{大鎌|おおがま}で{草|くさ}を{刈|か}り、{稲架|はさ}にかけて{日|ひ}に{当|あ}てて{乾|かわ}かしました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör barnen under slåttern?",
-    "options": [
-     "De hänger gräset på en hässja",
-     "De slår gräs med lie",
-     "De plockar rödklöver",
-     "De lagar mat"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Barnen hjälper till att hänga gräset på en hässja, där det torkar till hö.",
-    "explanationJa": "{子|こ}どもたちは{草|くさ}をはさにかける{手伝|てつだ}いをします。"
+    "statementSv": "Vårbrodd luktar som hö när den torkar.",
+    "correct": true,
+    "explanationSv": "Vårbrodd blommar tidigt på våren, och när den torkar luktar den gott av hö.",
+    "explanationJa": "ハルガヤは{春|はる}の{早|はや}い{時期|じき}に{花|はな}を{咲|さ}かせ、{乾|かわ}くと{干|ほ}し{草|くさ}のいい{香|かお}りがします。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilken växt hör man när det blåser?",
+    "focus": "inference",
+    "promptSv": "Varför är klöver bra för jorden?",
     "options": [
-     "Ängsskallran",
-     "Gulmåran",
-     "Vitklövern",
-     "Ängsvädden"
+     "Humlorna gör jorden bättre",
+     "Bakterier i rötterna gör kväve från luften till näring",
+     "Den har vita utlöpare under jorden",
+     "Den torkar snabbt i solen"
     ],
-    "correctIndex": 0,
-    "explanationSv": "När det blåser hör man ängsskallran.",
-    "explanationJa": "{風|かぜ}が{吹|ふ}くと、ガラガラの{音|おと}が{聞|き}こえます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ängsvädden blommar redan i juni.",
-    "correct": false,
-    "explanationSv": "Ängsvädden blommar inte förrän i augusti.",
-    "explanationJa": "スクキサは8{月|がつ}になるまで{咲|さ}きません。"
+    "correctIndex": 1,
+    "explanationSv": "Klöver är bra för jorden, eftersom bakterier i rötterna tar kväve från luften och gör det till näring.",
+    "explanationJa": "クローバーの{根|ね}にいる{細菌|さいきん}が{空気|くうき}{中|ちゅう}の{窒素|ちっそ}を{取|と}り{込|こ}み、{栄養|えいよう}に{変|か}えるからです。"
    },
    {
     "kind": "choice",
-    "id": "q5",
-    "focus": "inference",
-    "promptSv": "Vad händer om ingen gör slåtter och inga djur betar?",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Varför är det svårt att ta bort kvickrot?",
     "options": [
-     "Ängen blir mer artrik",
-     "Det blir fler humlor",
-     "Gräset slutar växa",
-     "Marken växer igen och blir skog"
+     "Den har vassa blad",
+     "En liten bit som blir kvar kan bli en ny växt",
+     "Den växer bara på blöt mark",
+     "Den blommar tidigt på våren"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Om ingen gör slåtter och inga djur betar, kommer marken att växa igen.",
-    "explanationJa": "{土地|とち}が{荒|あ}れて、やがて{森|もり}になります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ogödslade slåtterängar som slås sent hör till de artrikaste markerna i Sverige, med upp till 40–50 kärlväxtarter per kvadratmeter; ängs- och hagmarkerna har minskat mycket sedan 1800-talet och bara en liten del finns kvar.",
-    "source": "Jordbruksverket, ”Ängs- och betesmarker”; Naturvårdsverket, ”Ängs- och betesmarker”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "correctIndex": 1,
+    "explanationSv": "Den har vita utlöpare under jorden, och om man gräver upp den kan en liten bit som blir kvar bli en ny växt.",
+    "explanationJa": "シバムギには{地下|ちか}に{白|しろ}いほふく{茎|けい}があり、{掘|ほ}り{出|だ}しても{残|のこ}った{小|ちい}さなかけらから{新|あたら}しい{株|かぶ}が{育|そだ}ちます。"
    },
    {
-    "text": "Ängsskallra (Rhinanthus) är halvparasit på gräsrötter och dämpar gräsens tillväxt; de mogna fröna skallrar i de torra fodren. Gulmåra (Galium verum) doftar honung och användes förr vid ystning. Ängsvädd (Succisa pratensis) blommar i augusti–september.",
-    "source": "Den virtuella floran, Naturhistoriska riksmuseet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Om ingen gör slåtter får ängen fler små blommor.",
+    "correct": false,
+    "explanationSv": "När ingen gör slåtter längre växer buskar och träd upp, och de små blommorna försvinner.",
+    "explanationJa": "{草刈|くさか}りをしなくなると{低木|ていぼく}や{木|き}が{育|そだ}ち、{小|ちい}さな{花|はな}は{消|き}えてしまいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ängar, blommor och gamla sätt att arbeta på landet.",
+  "scenarioSv": "Ni pratar om ängar, blommor och gräs.",
   "discussionPoints": [
-   "Vilka ängsväxter känner du igen?",
-   "Har du slagit gräs med lie eller sett någon göra det?",
-   "Finns det något som liknar en hässja i Japan?",
-   "Varför tror du att många ängar har vuxit igen?"
+   "Vilka blommor känner du igen på en svensk äng?",
+   "Har du prövat att slå gräs med en lie?",
+   "Har du kvickrot eller andra ogräs i en trädgård eller på en balkong? Vad gör du åt det?",
+   "Varför tror du att människor vill rädda gamla ängar?"
   ]
  },
  "standard": 2
