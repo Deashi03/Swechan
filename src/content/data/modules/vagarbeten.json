@@ -1,19 +1,21 @@
 {
  "id": "m.vagarbeten",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Vägarbeten",
  "titleJa": "{道路工事|どうろこうじ}",
- "descriptionSv": "Du lär dig att förstå trafikinformation och skyltar vid vägarbeten, hur man kör förbi ett vägarbete och vad man gör när en väg är avstängd och trafiken leds en annan väg.",
- "descriptionJa": "{道路工事|どうろこうじ}についての{交通情報|こうつうじょうほう}や{標識|ひょうしき}がわかるようになります。{工事区間|こうじくかん}をどう{通|とお}り{抜|ぬ}けるのか、{道路|どうろ}が{通行止|つうこうど}めで{交通|こうつう}が{別|べつ}の{道|みち}に{迂回|うかい}させられるときにどうするのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur tunnlar byggs med maskiner och hur trafiken styrs förbi ett vägarbete.",
+ "descriptionJa": "トンネルが{機械|きかい}でどう{作|つく}られるか、そして{道路工事|どうろこうじ}のそばで{交通|こうつう}がどう{誘導|ゆうどう}されるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T04",
  "tags": [
-  "vägar",
+  "väg",
   "trafik",
-  "infrastruktur"
+  "tunnel"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.tunnlar"
+ ],
  "related": [],
  "recommendedOrder": 4110.636,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En sommar med vägarbeten",
+  "titleSv": "När vägen byggs om",
   "paragraphs": [
-   "Karin kör till jobbet i Västerås varje morgon. I måndags hörde hon på radion: – Vägarbete på väg 56. Räkna med köbildning i båda riktningarna under hela sommaren.",
-   "Redan efter några kilometer ser hon de första trafikkonerna. Ett körfält är avstängt, och det gäller en tillfällig hastighetsgräns på 50. Vägarbetare i orange varselväst står bredvid stora maskiner.",
-   "Längre fram står en flaggvakt med en skylt. Den ena sidan är röd, och den andra är grön. Karin får vänta i fem minuter. Sedan kommer en lotsbil med en gul lampa på taket, och alla bilar kör efter den förbi vägarbetet.",
-   "På fredagen har man stängt av en bro på vägen. En vägbom och en avspärrning stoppar bilarna, och man leder om trafiken via en mindre väg. Omledningen är en omväg på tolv kilometer, men skyltarna visar vägen tydligt.",
-   "Inne i stan har man grävt upp gatan för nya fjärrvärmerör. Över hålet ligger stora körplåtar som låter högt när bilarna kör över. – Varför gör de alla vägarbeten på sommaren? frågar Karin sin kollega Ali. – För att asfalten måste läggas när det är varmt, svarar han."
+   "Alla tunnlar byggs inte med sprängning. I städer används ofta en tunnelborrmaskin, en mycket stor och rund maskin som borrar sig fram genom berg eller jord och samtidigt sätter upp tunnelns väggar. Den skakar inte husen ovanför lika mycket som sprängningar gör. Under vatten, där botten är för mjuk för att borra i, kan man bygga en sänktunnel. Den görs i stora delar av betong på land, och sedan flyter delarna ut och sänks ner på botten, där de sätts ihop.",
+   "Långa tunnlar byggs ofta från båda hållen samtidigt. Den stora dagen kommer när de två delarna möts och tunneln går hela vägen igenom. Det kallas genomslag, och det brukar firas med en ceremoni.",
+   "Det är inte bara nya vägar som byggs. Gamla vägar måste också lagas, och då blir det vägarbete. För dem som kör bil betyder det ofta köbildning, särskilt på sommaren, när många vägarbeten pågår samtidigt. Längs vägen står trafikkoner, orange koner av plast som visar var bilarna inte får köra.",
+   "När bara ett körfält är öppet styrs trafiken av en flaggvakt, som står vid vägen med en skylt som är röd på ena sidan och grön på den andra. Vid större vägarbeten kör en lotsbil först i kön och visar vägen förbi maskinerna. De andra bilarna ska köra efter den och får inte köra om.",
+   "Ibland måste man stänga av vägen helt. Då sätter man upp en vägbom och skyltar som visar en annan väg. Allt detta görs för att skydda vägarbetarna. De arbetar bara några meter från trafiken, och varje år skadas vägarbetare av bilar som kör för fort. Därför är det viktigt att sänka farten och följa skyltarna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad sa radion om vägarbetet?",
+    "promptSv": "Varför används tunnelborrmaskiner ofta i städer?",
     "options": [
-     "Att vägen är stängd i en vecka",
-     "Att man inte får köra bil",
-     "Att vägarbetet är klart",
-     "Att man ska räkna med köbildning"
+     "De är billigare än allt annat",
+     "De bygger sänktunnlar",
+     "Det behövs inga arbetare",
+     "De skakar inte husen lika mycket"
     ],
     "correctIndex": 3,
-    "explanationSv": "Räkna med köbildning i båda riktningarna under hela sommaren.",
-    "explanationJa": "{夏|なつ}の{間|あいだ}ずっと、{両方向|りょうほうこう}で{渋滞|じゅうたい}が{予想|よそう}されると{言|い}っていました。"
+    "explanationSv": "Den skakar inte husen ovanför lika mycket som sprängningar gör.",
+    "explanationJa": "トンネルボーリングマシンは、{爆破|ばくは}ほど{上|うえ}の{建物|たてもの}を{揺|ゆ}らさないからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör lotsbilen?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att det blir genomslag i en tunnel?",
     "options": [
-     "Den kör före bilarna förbi vägarbetet",
-     "Den stänger av vägen",
-     "Den lagar asfalten",
-     "Den hämtar vägarbetarna"
+     "Tunneln stängs av",
+     "Tunneln går hela vägen igenom",
+     "Tunneln fylls med vatten",
+     "Det blir kö i tunneln"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sedan kommer en lotsbil med en gul lampa på taket, och alla bilar kör efter den förbi vägarbetet.",
-    "explanationJa": "{先導車|せんどうしゃ}が{先頭|せんとう}を{走|はし}り、ほかの{車|くるま}はその{後|うし}ろについていきます。"
+    "correctIndex": 1,
+    "explanationSv": "Det kallas genomslag, och det brukar firas med en ceremoni.",
+    "explanationJa": "「genomslag」とは、{両側|りょうがわ}から{掘|ほ}ったトンネルがつながって{貫通|かんつう}することです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur lång är omvägen när bron är avstängd?",
-    "options": [
-     "Fem kilometer",
-     "Femtio kilometer",
-     "Tolv kilometer",
-     "Två kilometer"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Omledningen är en omväg på tolv kilometer, men skyltarna visar vägen tydligt.",
-    "explanationJa": "{迂回路|うかいろ}は12キロの{回|まわ}り{道|みち}です。"
+    "statementSv": "En sänktunnel görs i stora delar av betong på land.",
+    "correct": true,
+    "explanationSv": "Den görs i stora delar av betong på land, och sedan flyter delarna ut och sänks ner på botten, där de sätts ihop.",
+    "explanationJa": "{沈埋|ちんまい}トンネルは、{陸|りく}の{上|うえ}で{大|おお}きなコンクリートの{部分|ぶぶん}として{作|つく}られます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Flaggvakten använder en skylt med två färger.",
-    "correct": true,
-    "explanationSv": "Den ena sidan är röd, och den andra är grön.",
-    "explanationJa": "{標識|ひょうしき}の{片面|かためん}は{赤|あか}、もう{片面|かためん}は{緑|みどり}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "cause",
-    "statementSv": "Enligt Ali gör man vägarbeten på sommaren för att det är mindre trafik då.",
+    "focus": "inference",
+    "statementSv": "Man får köra om lotsbilen om man har bråttom.",
     "correct": false,
-    "explanationSv": "– För att asfalten måste läggas när det är varmt, svarar han.",
-    "explanationJa": "アリは、アスファルトは{暖|あたた}かいときに{敷|し}かなければならないからだと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid vägarbeten gäller ofta en tillfällig lägre hastighetsgräns som visas med vägmärken.",
-    "source": "Transportstyrelsen, vägmärkesförordningen (2007:90)",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "De andra bilarna ska köra efter den och får inte köra om.",
+    "explanationJa": "{先導車|せんどうしゃ}の{後|うし}ろについて{走|はし}り、{追|お}い{越|こ}してはいけません。"
    },
    {
-    "text": "Asfalt läggs helst när det är varmt och torrt, och därför görs många beläggningsarbeten på sommaren.",
-    "source": "Trafikverket, om vägarbeten under sommarhalvåret",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför ska man sänka farten vid ett vägarbete, enligt texten?",
+    "options": [
+     "Vägarbetarna arbetar nära trafiken",
+     "Vägen är alltid avstängd",
+     "Lotsbilen kör fort",
+     "Trafikkonerna är dyra"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De arbetar bara några meter från trafiken, och varje år skadas vägarbetare av bilar som kör för fort.",
+    "explanationJa": "{作業員|さぎょういん}は{車|くるま}からわずか{数|すう}メートルのところで{働|はたら}いているからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vägarbeten och omvägar.",
+  "scenarioSv": "Ni pratar om vägarbeten och om att stå i kö.",
   "discussionPoints": [
-   "Finns det något vägarbete nära dig just nu? Vad gör man där?",
-   "Hur brukar du få veta att en väg är avstängd?",
-   "Har du någon gång fått köra efter en lotsbil?",
-   "Hur ser vägarbeten ut i Japan, jämfört med i Sverige?"
+   "Har du stått i kö vid ett vägarbete? Hur länge?",
+   "Varför tror du att det är så många vägarbeten på sommaren?",
+   "Skulle du vilja jobba som flaggvakt en sommar? Varför eller varför inte?",
+   "Hur meddelar man vägarbeten och avstängda vägar i Japan?"
   ]
  },
  "standard": 2
