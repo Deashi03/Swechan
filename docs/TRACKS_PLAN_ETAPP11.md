@@ -8,7 +8,7 @@ Underlag: rapporten "Två separata spår: Vardagssvenska och Universitetssvenska
 
 - **Vardagssvenska är en stig**, som i dag.
 - **Universitetssvenska är flera grova stigar.** Ett tryck på universitetskortet visar stigarna att välja mellan: **STEM**, **Humaniora** och **Samhälle**. Studiesvenska är en egen kort stig utanför dem.
-- **Den rekommenderade modulen och en modul om dagen finns kvar.** Vardag och universitet turas om varannan, som i dag.
+- **Varje dag är en modul (med läsning) och repetitionerna.** Den rekommenderade modulen finns kvar. Vardag och universitet turas om varannan, som i dag.
 - **Fokus gäller bara universitetet.** Hon kan välja en stig i fokus. Två av tre universitetsmoduler är då nästa modul i fokusstigen, och den tredje är den modul som rekommenderas naturligt, alltså nästa modul som inte är gjord i dagens ordning utan fokus. Utan fokus är vägen exakt dagens.
 - **Studiesvenska är kort och tät.** Modulerna har ungefär fem ord, fler exempel och fler repetitioner. Stigen kommer var tredje universitetsdag oavsett fokus och tar slut när orden är inlärda.
 - **Fri studie är tillåten.** Hon kan göra vilken modul som helst. Appen visar när ordningen bryts och vilka ord i modulen hon inte har övat.
@@ -103,7 +103,7 @@ Två åtgärder, som produktägaren beslutade:
 
 - **Startsidan:** Vardagssvenskans stig, rak och utan växling mellan sidorna. Överst står de två korten som i dag. Det blå kortet öppnar universitetsvyn.
 - **Universitetsvyn:** Studiesvenska, STEM, Humaniora och Samhälle som kort med framsteg, nästa modul och kurs. En stjärna markerar fokus, och fokus väljs eller tas bort där. Ett tryck på en stig visar den stigen, rak och i stigens färg.
-- **Dagens pass** under stigen är detsamma: repetitionen, dagens text och dagens rekommenderade modul, vilken stig den än kommer från, med en knapp som säger vart den leder.
+- **Dagens pass** under stigen är detsamma: en modul (orden och läsningen) och repetitionerna (orden och en tidigare text), i valfri ordning. Modulen är dagens rekommenderade, vilken stig den än kommer från, och knappen säger vart den leder.
 - **Kurser:** systemen överst som i dag. Under Universitetssvenska står stigarna, med ämnena och kurserna i varje stig.
 
 ## 8. Data och tester
