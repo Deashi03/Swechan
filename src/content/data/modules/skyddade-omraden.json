@@ -1,19 +1,20 @@
 {
  "id": "m.skyddade-omraden",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Skyddade områden",
- "titleJa": "{保護地域|ほごちいき}",
- "descriptionSv": "Du lär dig prata om olika sätt att skydda naturen i Sverige, från nationalparker till enskilda träd, och om vilka regler som gäller när man besöker skyddad natur.",
- "descriptionJa": "{国立公園|こくりつこうえん}から{一本|いっぽん}の{木|き}まで、スウェーデンで{自然|しぜん}を{守|まも}るさまざまな{方法|ほうほう}と、{保護|ほご}された{自然|しぜん}を{訪|おとず}れるときの{決|き}まりについて{話|はな}せるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Miljöbrott och skyddad natur",
+ "titleJa": "{環境犯罪|かんきょうはんざい}と{自然保護|しぜんほご}",
+ "descriptionSv": "Lär dig förklara skillnaden mellan ett miljöbrott och en avgift för ett mindre fel, och beskriva hur och varför natur skyddas i Sverige.",
+ "descriptionJa": "{環境犯罪|かんきょうはんざい}と{小|ちい}さな{違反|いはん}への{課徴金|かちょうきん}の{違|ちが}いを{説明|せつめい}し、スウェーデンで{自然|しぜん}がどのように、なぜ{保護|ほご}されているかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
-  "natur",
   "miljö",
-  "miljöpolitik"
+  "naturskydd"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.miljolagstiftning"
+ ],
  "related": [],
  "recommendedOrder": 2900.6515999999997,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag i en nationalpark",
+  "titleSv": "När naturen behöver skydd",
   "paragraphs": [
-   "Ungefär en sjundedel av Sveriges yta är skyddade områden. Det finns olika former av skydd. Den starkaste formen är nationalpark. Sverige var först i Europa med nationalparker: år 1909 inrättade man nio parker på en gång. I dag finns det ett trettiotal.",
-   "Det finns också flera tusen naturreservat, och några områden är världsarv. Mindre platser kan ha biotopskydd, till exempel en gammal stenmur eller en allé. Ett naturminne är ofta ett enda träd eller en stor sten.",
-   "Kenji och hans dotter Maja besöker en nationalpark vid kusten en dag i maj. På en ö i viken ser de många fåglar. Ön är ett fågelskyddsområde, och en skylt visar att det är tillträdesförbud fram till augusti. Längs stranden gäller strandskydd, så där får man inte bygga. I skogen växer en orkidé som är fridlyst.",
-   "Maja undrar vem som tar hand om parken. – Skötseln står i en skötselplan, säger en guide. På vissa ställen betar kor, så att ängarna inte växer igen. Andra delar ska vara orörda, och där får döda träd ligga kvar.",
-   "Allemansrätten gäller i de flesta skyddade områden, men varje område har egna regler. I en nationalpark får man till exempel ofta inte elda eller ha hunden lös. På naturumet vid entrén kan besökare läsa om reglerna och se en utställning om djuren i parken. Maja bestämmer sig för att hon vill bli guide."
+   "En miljöskada är en skada på mark, vatten, luft, djur eller växter. Den kan hända av misstag, men ibland är den ett brott. Den som med flit eller av slarv släpper ut olja i en sjö eller gräver ner farligt avfall kan dömas för miljöbrott. Då blir det en sak för polisen och domstolen, och straffet kan bli böter eller fängelse.",
+   "Mindre fel hanteras på ett annat sätt. Om ett företag till exempel glömmer att lämna en rapport i tid, kan det få betala en miljösanktionsavgift. Avgiften måste betalas även om ingen ville göra fel. Det ska löna sig att följa reglerna.",
+   "Ett annat sätt att skydda miljön är att skydda platser. Sverige var först i Europa med att inrätta nationalparker, redan för mer än hundra år sedan. I dag finns det många sorters skyddade områden, till exempel nationalparker, naturreservat och fågelskyddsområden.",
+   "Skyddet kan också gälla något mycket litet. Stenmurar och alléer i jordbrukslandskapet har biotopskydd, eftersom många växter och insekter lever där. Ett naturminne är ett enda föremål, till exempel ett flera hundra år gammalt träd eller ett stort stenblock. Många mycket gamla ekar i Sverige är naturminnen.",
+   "Varje område har sina egna regler. I ett fågelskyddsområde är det ofta tillträdesförbud på våren och sommaren, när fåglarna lägger ägg och har ungar. Till varje naturreservat finns också en skötselplan. Den säger hur naturen ska tas om hand, till exempel om man ska låta kor beta eller låta skogen vara i fred."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många nationalparker inrättade Sverige år 1909?",
+    "promptSv": "Vad kan straffet bli för ett miljöbrott?",
     "options": [
-     "Tre",
-     "Trettio",
-     "Nio",
-     "Ingen"
+     "Bara en varning",
+     "En skötselplan",
+     "Ett tillträdesförbud",
+     "Böter eller fängelse"
     ],
-    "correctIndex": 2,
-    "explanationSv": "År 1909 inrättade man nio parker på en gång.",
-    "explanationJa": "1909{年|ねん}に{九|ここの}つの{国立公園|こくりつこうえん}が{一度|いちど}に{設|もう}けられました。"
+    "correctIndex": 3,
+    "explanationSv": "Då blir det en sak för polisen och domstolen, och straffet kan bli böter eller fängelse.",
+    "explanationJa": "{警察|けいさつ}と{裁判所|さいばんしょ}の{問題|もんだい}になり、{罰|ばつ}は{罰金|ばっきん}か{懲役|ちょうえき}になることがあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är ett naturminne enligt texten?",
-    "options": [
-     "Ett stort område med fjäll",
-     "En bok om naturen",
-     "Ofta ett enda träd eller en stor sten",
-     "En utställning på ett museum"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Ett naturminne är ofta ett enda träd eller en stor sten.",
-    "explanationJa": "たいてい{一本|いっぽん}の{木|き}や{大|おお}きな{石|いし}です。"
+    "focus": "detail",
+    "statementSv": "Ett företag måste bara betala en miljösanktionsavgift om det ville göra fel.",
+    "correct": false,
+    "explanationSv": "Avgiften måste betalas även om ingen ville göra fel.",
+    "explanationJa": "だれも{違反|いはん}するつもりがなくても、{課徴金|かちょうきん}は{払|はら}わなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får Kenji och Maja inte gå ut på ön?",
+    "focus": "usage",
+    "promptSv": "Vilket är ett exempel på ett naturminne?",
     "options": [
-     "Ön är ett fågelskyddsområde med tillträdesförbud",
-     "Det finns ingen båt",
-     "Ön är privat mark",
-     "Det är för kallt i maj"
+     "En stor nationalpark",
+     "Ett mycket gammalt träd",
+     "En lång stenmur",
+     "Ett fågelskyddsområde"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Ön är ett fågelskyddsområde, och en skylt visar att det är tillträdesförbud fram till augusti.",
-    "explanationJa": "{鳥類保護区|ちょうるいほごく}で{立入禁止|たちいりきんし}だからです。"
+    "correctIndex": 1,
+    "explanationSv": "Ett naturminne är ett enda föremål, till exempel ett flera hundra år gammalt träd eller ett stort stenblock.",
+    "explanationJa": "{天然記念物|てんねんきねんぶつ}は、{何百年|なんびゃくねん}も{生|い}きた{木|き}や{大|おお}きな{岩|いわ}など、{一|ひと}つのものです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I vissa delar av parken får döda träd ligga kvar.",
-    "correct": true,
-    "explanationSv": "Andra delar ska vara orörda, och där får döda träd ligga kvar.",
-    "explanationJa": "{正|ただ}しいです。{手|て}つかずの{部分|ぶぶん}では{枯|か}れ{木|き}が{残|のこ}されます。"
+    "focus": "inference",
+    "statementSv": "Man får alltid gå in i ett fågelskyddsområde.",
+    "correct": false,
+    "explanationSv": "I ett fågelskyddsområde är det ofta tillträdesförbud på våren och sommaren, när fåglarna lägger ägg och har ungar.",
+    "explanationJa": "{鳥獣保護区|ちょうじゅうほごく}では、{春|はる}と{夏|なつ}は{立入禁止|たちいりきんし}になることがよくあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I en nationalpark gäller alltid exakt samma regler som i vanlig skog.",
-    "correct": false,
-    "explanationSv": "… men varje område har egna regler. I en nationalpark får man till exempel ofta inte elda …",
-    "explanationJa": "{保護地域|ほごちいき}にはそれぞれ{独自|どくじ}の{規則|きそく}があります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sverige inrättade 1909 nio nationalparker, de första i Europa; i dag finns 31 nationalparker. Nationalparker bildas på mark som staten äger, efter beslut av riksdagen och regeringen.",
-    "source": "Naturvårdsverket, Nationalparker; miljöbalken 7 kap. 2 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det finns flera tusen naturreservat i Sverige. I slutet av 2025 var 15,7 procent av Sveriges totala areal, inklusive havet, formellt skyddad.",
-    "source": "SCB och Naturvårdsverket, Skyddad natur 2025-12-31",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Biotopskydd, naturminne, strandskydd och djur- och växtskyddsområden, där det kan råda tillträdesförbud under en del av året, regleras i miljöbalken 7 kap. Strandskyddet gäller normalt 100 meter från strandlinjen. Alla vilda orkidéer är fridlysta i Sverige.",
-    "source": "Miljöbalken 7 kap.; artskyddsförordningen (2007:845)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Naturum är besökscentrum vid nationalparker, naturreservat och världsarv, och de flesta är gratis att besöka.",
-    "source": "Naturvårdsverket, Naturum",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför har stenmurar och alléer biotopskydd?",
+    "options": [
+     "De är mycket gamla byggnader",
+     "Bönderna vill ha dem",
+     "De skyddar mot vind",
+     "Många växter och insekter lever där"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Stenmurar och alléer i jordbrukslandskapet har biotopskydd, eftersom många växter och insekter lever där.",
+    "explanationJa": "{石垣|いしがき}や{並木|なみき}には{多|おお}くの{植物|しょくぶつ}や{昆虫|こんちゅう}がすんでいるので、{保護|ほご}されています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om nationalparker och andra skyddade områden.",
+  "scenarioSv": "Ni pratar om naturskydd och om vad som händer när någon skadar miljön.",
   "discussionPoints": [
-   "Har du besökt en nationalpark i Sverige eller i Japan?",
-   "Vilken natur tycker du att det är viktigast att skydda?",
-   "Är det rimligt med tillträdesförbud i naturen? När?",
-   "Vad skulle du vilja se på ett naturum?"
+   "Har du besökt en nationalpark eller ett naturreservat? Vad fanns där?",
+   "Finns det träd eller stenar i Japan som är skyddade?",
+   "Hur hårt ska man straffa miljöbrott, tycker du?",
+   "Är det rätt att man inte får gå in i vissa områden? Varför?"
   ]
  },
  "standard": 2

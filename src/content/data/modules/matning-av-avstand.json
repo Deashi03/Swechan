@@ -1,19 +1,20 @@
 {
  "id": "m.matning-av-avstand",
  "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Mätning av avstånd",
  "titleJa": "{距離|きょり}の{測定|そくてい}",
- "descriptionSv": "Lär dig hur astronomer mäter avstånd i rymden: med laser och radar i solsystemet, med parallax till de närmaste stjärnorna och med ljusstyrkan längre bort. Du prövar också parallax själv med din egen tumme.",
- "descriptionJa": "{天文学者|てんもんがくしゃ}が{宇宙|うちゅう}での{距離|きょり}をどのように{測|はか}るのかを{学|まな}びます。{太陽系|たいようけい}の{中|なか}ではレーザーやレーダー、{近|ちか}くの{恒星|こうせい}までは{視差|しさ}、もっと{遠|とお}くは{星|ほし}の{明|あか}るさを{使|つか}います。{自分|じぶん}の{親指|おやゆび}で{視差|しさ}を{確|たし}かめることもします。",
+ "descriptionSv": "Lär dig förklara hur astronomer mäter avstånd i rymden med parallax och vad rymdteleskop kan berätta om stjärnor och planeter.",
+ "descriptionJa": "{天文学者|てんもんがくしゃ}が{視差|しさ}を{使|つか}って{宇宙|うちゅう}の{距離|きょり}をどう{測|はか}るか、そして{宇宙望遠鏡|うちゅうぼうえんきょう}が{星|ほし}や{惑星|わくせい}について{何|なに}を{教|おし}えてくれるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T06",
  "tags": [
   "astronomi",
-  "rymden",
-  "astronomins metoder"
+  "mätning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.framtida-rymdmissioner"
+ ],
  "related": [],
  "recommendedOrder": 3610.6540999999997,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur långt bort är det?",
+  "titleSv": "Hur långt bort är stjärnorna?",
   "paragraphs": [
-   "Hur vet man hur långt det är till månen? År 1969 lämnade astronauterna speglar på månen. I dag skickar forskare en stark laser från jorden mot speglarna. Speglarna reflekterar ljuset, och det kommer tillbaka efter ungefär 2,5 sekunder. Eftersom man vet ljushastigheten, kan man räkna ut avståndet: ungefär 384 000 kilometer.",
-   "Det fungerar ungefär som ett eko. På samma sätt mäter man avståndet till planeter och asteroider som är nära jorden med radar: radiovågor studsar mot dem och kommer tillbaka.",
-   "Avståndet mellan jorden och solen kallas en astronomisk enhet. Det är ungefär 150 miljoner kilometer. Ljuset från solen behöver drygt åtta minuter för att nå oss.",
-   "Till stjärnorna är det mycket längre. Där använder man parallax. Prova själv: håll upp tummen framför ansiktet och blunda med ett öga i taget. Tummen ser ut att hoppa fram och tillbaka mot bakgrunden. På samma sätt ser en nära stjärna ut att flytta sig lite, när jorden är på olika sidor om solen. Med vinkeln och en triangel kan man räkna ut avståndet. Den första sådana mätningen gjordes år 1838.",
-   "Den närmaste stjärnan efter solen ligger drygt fyra ljusår bort. För stjärnor som ligger ännu längre bort uppskattar man avståndet med hjälp av ljusstyrkan. Om man vet hur starkt en stjärna egentligen lyser, kan man räkna ut hur långt bort den är av hur svag den ser ut."
+   "Avstånden i rymden är så stora att kilometer inte räcker. Inom solsystemet använder astronomerna ofta astronomisk enhet. En astronomisk enhet är avståndet mellan jorden och solen, ungefär 150 miljoner kilometer. Jupiter ligger ungefär fem astronomiska enheter från solen.",
+   "Men hur kan man mäta avståndet till en stjärna? Pröva själv. Håll upp ett finger framför ansiktet, och blunda först med det ena ögat och sedan med det andra. Fingret verkar hoppa åt sidan mot bakgrunden. Det kallas parallax. Ju närmare fingret är, desto större blir hoppet.",
+   "Astronomerna gör likadant, men i stället för två ögon använder de jordens bana runt solen. De mäter en stjärnas plats på himlen två gånger med ett halvt års mellanrum, när jorden är på var sin sida om solen. Av hur mycket stjärnan har flyttat sig kan de räkna ut avståndet. Ett rymdteleskop ovanför atmosfären har kartlagt avståndet till mer än en miljard stjärnor på det sättet. Mätningarna visar att stjärnorna i vår del av Vintergatan ligger mycket glest. Till den närmaste stjärnan är det mer än 250 000 astronomiska enheter.",
+   "Ljuset berättar också vad stjärnorna består av. Om man delar upp ljuset i ett spektrum, syns mörka linjer som ser ut ungefär som en streckkod. Varje ämne har sin egen kod. Med samma metod har man också hittat många exoplaneter, planeter som kretsar runt andra stjärnor än solen.",
+   "Ett av de största rymdteleskopen har en solsköld som är ungefär lika stor som en tennisplan. I raketen var solskölden vikt så att den tog liten plats. Ute i rymden fick teleskopet veckla ut den, steg för steg, under flera dagar. Den gör att teleskopet förblir mycket kallt och kan se svagt värmeljus från planeter och galaxer långt borta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad skickar forskarna mot speglarna på månen?",
+    "promptSv": "Hur långt är en astronomisk enhet?",
     "options": [
-     "En stark laser",
-     "Radiovågor från en mobil",
-     "En raket",
-     "Ljud"
+     "Ungefär 150 000 kilometer",
+     "Ungefär 150 miljoner kilometer",
+     "Avståndet till den närmaste stjärnan",
+     "Avståndet mellan jorden och månen"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I dag skickar forskare en stark laser från jorden mot speglarna.",
-    "explanationJa": "{強|つよ}いレーザーを{送|おく}ります。"
+    "correctIndex": 1,
+    "explanationSv": "En astronomisk enhet är avståndet mellan jorden och solen, ungefär 150 miljoner kilometer.",
+    "explanationJa": "{天文単位|てんもんたんい}は{地球|ちきゅう}と{太陽|たいよう}の{距離|きょり}で、およそ1{億|おく}5000{万|まん}キロメートルです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur långt är det till månen?",
-    "options": [
-     "Ungefär 150 miljoner kilometer",
-     "Ungefär fyra ljusår",
-     "Ungefär 384 000 kilometer",
-     "Ungefär 2,5 kilometer"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… kan man räkna ut avståndet: ungefär 384 000 kilometer.",
-    "explanationJa": "{月|つき}までは{約|やく}38{万|まん}4000キロメートルです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är en astronomisk enhet?",
+    "promptSv": "Vad visar experimentet med fingret?",
     "options": [
-     "Avståndet till den närmaste stjärnan",
-     "Avståndet mellan jorden och solen",
-     "Hur snabbt ljuset går",
-     "Hur stark en stjärna lyser"
+     "Hur långt det är till solen",
+     "Vad parallax är",
+     "Hur en streckkod fungerar",
+     "Varför man ska blunda"
     ],
     "correctIndex": 1,
-    "explanationSv": "Avståndet mellan jorden och solen kallas en astronomisk enhet.",
-    "explanationJa": "{地球|ちきゅう}と{太陽|たいよう}の{間|あいだ}の{距離|きょり}です。"
+    "explanationSv": "Fingret verkar hoppa åt sidan mot bakgrunden.",
+    "explanationJa": "{指|ゆび}が{背景|はいけい}に{対|たい}して{横|よこ}に{跳|と}んだように{見|み}えます。これが{視差|しさ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Astronomerna mäter en stjärnas plats två gånger med ett halvt års mellanrum.",
+    "correct": true,
+    "explanationSv": "De mäter en stjärnas plats på himlen två gånger med ett halvt års mellanrum, när jorden är på var sin sida om solen.",
+    "explanationJa": "{地球|ちきゅう}が{太陽|たいよう}の{反対側|はんたいがわ}にある{半年|はんとし}ごとに、{星|ほし}の{位置|いち}を2{回|かい}{測|はか}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "När man blundar med ett öga i taget ser tummen ut att flytta sig.",
-    "correct": true,
-    "explanationSv": "Tummen ser ut att hoppa fram och tillbaka mot bakgrunden.",
-    "explanationJa": "{親指|おやゆび}が{背景|はいけい}に{対|たい}して{動|うご}いて{見|み}えます。"
+    "focus": "inference",
+    "statementSv": "Stjärnorna i vår del av Vintergatan ligger tätt intill varandra.",
+    "correct": false,
+    "explanationSv": "Mätningarna visar att stjärnorna i vår del av Vintergatan ligger mycket glest.",
+    "explanationJa": "{測定|そくてい}によると、{天|あま}の{川|がわ}{銀河|ぎんが}のこのあたりの{星|ほし}はとてもまばらです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En stjärna som ser svag ut ligger alltid längre bort än en som ser stark ut.",
-    "correct": false,
-    "explanationSv": "Om man vet hur starkt en stjärna egentligen lyser, kan man räkna ut hur långt bort den är av hur svag den ser ut.",
-    "explanationJa": "{本当|ほんとう}の{明|あか}るさは{星|ほし}ごとに{違|ちが}うので、{暗|くら}く{見|み}える{星|ほし}がいつも{遠|とお}いとは{限|かぎ}りません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Apollo 11 lämnade 1969 reflektorer (speglar) på månen. Laserljus tar ungefär 2,5 sekunder fram och tillbaka, och medelavståndet till månen är cirka 384 400 km.",
-    "source": "NASA, ”Lunar Laser Ranging” och ”Moon Fact Sheet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En astronomisk enhet är exakt 149 597 870,7 km, och ljuset från solen når jorden på ungefär 8 minuter och 20 sekunder.",
-    "source": "Internationella astronomiska unionen (IAU), resolution B2 2012",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den första parallaxmätningen till en stjärna (61 Cygni) gjordes av Friedrich Bessel 1838.",
-    "source": "Nationalencyklopedin, uppslaget ”parallax”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den närmaste stjärnan efter solen, Proxima Centauri, ligger cirka 4,2 ljusår bort.",
-    "source": "NASA, ”Proxima Centauri”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför behöver rymdteleskopet en solsköld?",
+    "options": [
+     "För att det ska synas från jorden",
+     "För att hålla teleskopet kallt",
+     "För att skydda astronauterna",
+     "För att få el från solen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den gör att teleskopet förblir mycket kallt och kan se svagt värmeljus från planeter och galaxer långt borta.",
+    "explanationJa": "サンシールドのおかげで{望遠鏡|ぼうえんきょう}はとても{冷|つめ}たく{保|たも}たれ、{遠|とお}くの{惑星|わくせい}や{銀河|ぎんが}からの{弱|よわ}い{熱|ねつ}の{光|ひかり}を{見|み}ることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om avstånd i vardagen och i rymden.",
+  "scenarioSv": "Ni pratar om avstånd i rymden och om hur man kan mäta dem.",
   "discussionPoints": [
-   "Hur långt är det från ditt hem till Japan, ungefär? Hur kan man ta reda på det?",
-   "Prova att blunda med ett öga i taget och titta på tummen. Vad händer?",
-   "Vilket avstånd i rymden tycker du är svårast att föreställa sig?",
-   "Skulle du vilja resa till månen om det bara tog några dagar?"
+   "Pröva fingret och blunda med ett öga i taget. Hur stort blir hoppet?",
+   "Hur kan man förklara hur stora avstånden i rymden är för ett barn?",
+   "Tror du att det finns liv på någon exoplanet? Varför?",
+   "Vad skulle du vilja att ett nytt rymdteleskop tog reda på?"
   ]
  },
  "standard": 2

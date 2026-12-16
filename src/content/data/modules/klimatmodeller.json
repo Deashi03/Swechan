@@ -1,19 +1,20 @@
 {
  "id": "m.klimatmodeller",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Klimatmodeller",
  "titleJa": "{気候|きこう}モデル",
- "descriptionSv": "Du lär dig hur en klimatmodell räknar ut framtidens klimat, hur forskarna testar modellerna och varför svaren ges som scenarier och sannolikheter.",
- "descriptionJa": "{気候|きこう}モデルが{将来|しょうらい}の{気候|きこう}をどう{計算|けいさん}するか、{研究者|けんきゅうしゃ}がモデルをどう{確|たし}かめるか、そして{答|こた}えがシナリオや{確率|かくりつ}で{示|しめ}される{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur forskare räknar ut framtidens klimat, varför resultaten är osäkra men ändå pålitliga, och varför havet stiger.",
+ "descriptionJa": "{研究者|けんきゅうしゃ}が{将来|しょうらい}の{気候|きこう}をどう{計算|けいさん}するか、{結果|けっか}が{不確|ふたし}かでも{信頼|しんらい}できる{理由|りゆう}、そして{海面|かいめん}が{上|あ}がる{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T06",
  "tags": [
-  "natur",
   "klimat",
   "modeller"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.global-uppvarmning"
+ ],
  "related": [],
  "recommendedOrder": 2600.6522999999997,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Klimatet i en dator",
+  "titleSv": "Att räkna på framtidens klimat",
   "paragraphs": [
-   "Lena visar Yuki en film på en stor skärm. Jorden är täckt av ett rutnät av små rutor. – Det här är en klimatmodell, säger Lena. Modellen delar upp atmosfären, haven och marken i rutor. I varje ruta beräknar den temperatur, vind, fukt och mycket mer.",
-   "– Beräkningarna bygger på fysikens lagar, fortsätter hon. För att räkna ut klimatet för hundra år behövs väldigt många beräkningar. Därför använder vi en superdator. En enda simulering kan ta flera veckor.",
-   "– Men hur vet man att modellerna är tillförlitliga? frågar Yuki. – Vi testar dem, säger Lena. Vi låter modellen simulera klimatet för de senaste hundra åren och jämför med mätningarna. Om resultaten stämmer bra kan vi lita mer på modellens prognoser.",
-   "– Ingen kan förutsäga exakt hur mycket människor kommer att släppa ut i framtiden, säger Lena. Därför räknar vi på flera scenarier: ett med stora utsläpp, ett med små och några mitt emellan. Varje scenario ger ett eget resultat, och vi tittar på medelvärdet från många modeller.",
-   "– Det finns alltid en osäkerhet, förklarar Lena. Moln är svårast att beräkna. Man måste också tänka på återkoppling. När isen smälter blir ytan mörkare och absorberar mer solstrålning, så att det blir ännu varmare. Det är en självförstärkande effekt. Därför uppskattar forskarna resultaten med en sannolikhet, till exempel att något är mycket sannolikt. – Som en väderprognos, fast för hundra år! säger Yuki. – Nja, säger Lena och skrattar. Vi säger inte hur vädret blir en viss dag, utan hur klimatet blir i genomsnitt."
+   "Klimatet har alltid ändrat sig. En del av förändringarna är naturlig variation, som sker av sig själv. Solaktiviteten ändrar sig till exempel lite i perioder på ungefär elva år, och stora vulkanutbrott kan göra jorden kallare under några år. Men den uppvärmning vi ser i dag går mycket snabbare, och den kan inte förklaras med sådana naturliga orsaker.",
+   "För att förstå människans påverkan på klimatet använder forskarna klimatmodeller. En klimatmodell är ett datorprogram som delar in jorden, haven och atmosfären i miljontals små rutor. För varje ruta räknar programmet ut temperatur, vind och fukt med hjälp av fysikens lagar. Det kräver så många beräkningar att man måste använda en superdator. I Sverige arbetar SMHI i Norrköping med klimatmodeller.",
+   "Resultaten har alltid en viss osäkerhet. Ingen vet exakt hur mycket koldioxid världen kommer att släppa ut, och vissa processer är svåra att räkna på. Ändå är resultaten från olika forskargrupper samstämmiga: jorden blir varmare så länge vi släpper ut mer växthusgaser.",
+   "Vissa förändringar är självförstärkande. När isen i Arktis smälter, blir det mer mörkt hav som tar upp solens värme. Då blir det ännu varmare, och mer is smälter.",
+   "Havet stiger av två skäl. Is på land smälter och rinner ut i havet, och vattnet tar mer plats när det blir varmare. Den här värmeutvidgningen förklarar en stor del av hur mycket havet har stigit hittills. Med hjälp av modellerna gör kommunerna kartor över riskområden för översvämning, så att man inte bygger nya hus där."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör klimatmodellen i varje ruta?",
+    "promptSv": "Hur långa är solaktivitetens perioder ungefär?",
     "options": [
-     "Den tar bilder av molnen",
-     "Den mäter koldioxid på Hawaii",
-     "Den visar vädret för i morgon",
-     "Den beräknar temperatur, vind och fukt"
+     "Ett år",
+     "Elva år",
+     "Hundra år",
+     "Tusen år"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I varje ruta beräknar den temperatur, vind, fukt och mycket mer.",
-    "explanationJa": "{各|かく}マスで{気温|きおん}、{風|かぜ}、{湿気|しっけ}などを{計算|けいさん}します。"
+    "correctIndex": 1,
+    "explanationSv": "Solaktiviteten ändrar sig till exempel lite i perioder på ungefär elva år, och stora vulkanutbrott kan göra jorden kallare under några år.",
+    "explanationJa": "{太陽活動|たいようかつどう}は、およそ11{年|ねん}の{周期|しゅうき}で{少|すこ}し{変化|へんか}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför behövs en superdator?",
+    "focus": "usage",
+    "promptSv": "Varför behöver man en superdator för en klimatmodell?",
     "options": [
-     "Klimatforskarna har inga andra datorer",
-     "En superdator är billigare",
-     "Det behövs väldigt många beräkningar",
-     "Mätstationerna ligger för långt bort"
+     "Den kan mäta temperaturen ute",
+     "Den är billigare än vanliga datorer",
+     "Den kan se in i framtiden",
+     "Det krävs väldigt många beräkningar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "För att räkna ut klimatet för hundra år behövs väldigt många beräkningar.",
-    "explanationJa": "とても{多|おお}くの{計算|けいさん}が{必要|ひつよう}だからです。"
+    "correctIndex": 3,
+    "explanationSv": "Det kräver så många beräkningar att man måste använda en superdator.",
+    "explanationJa": "{計算|けいさん}の{量|りょう}がとても{多|おお}いので、スーパーコンピューターを{使|つか}わなければなりません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur testar man en klimatmodell?",
-    "options": [
-     "Man simulerar de senaste hundra åren och jämför med mätningarna",
-     "Man frågar meteorologer vad de tror",
-     "Man väntar i hundra år",
-     "Man räknar bara på ett scenario"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Vi låter modellen simulera klimatet för de senaste hundra åren och jämför med mätningarna.",
-    "explanationJa": "{過去|かこ}100{年|ねん}をシミュレーションして{観測|かんそく}と{比|くら}べます。"
+    "statementSv": "Olika forskargrupper kommer fram till helt olika resultat.",
+    "correct": false,
+    "explanationSv": "Ändå är resultaten från olika forskargrupper samstämmiga: jorden blir varmare så länge vi släpper ut mer växthusgaser.",
+    "explanationJa": "それでも、さまざまな{研究|けんきゅう}グループの{結果|けっか}は{一致|いっち}しています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det finns ingen osäkerhet i klimatmodellerna.",
-    "correct": false,
-    "explanationSv": "Det finns alltid en osäkerhet. Moln är svårast att beräkna.",
-    "explanationJa": "いつも{不確実性|ふかくじつせい}があります。"
+    "focus": "inference",
+    "statementSv": "När isen i Arktis smälter, blir uppvärmningen ännu starkare.",
+    "correct": true,
+    "explanationSv": "Då blir det ännu varmare, och mer is smälter.",
+    "explanationJa": "{氷|こおり}がとけると{暗|くら}い{海|うみ}が{太陽|たいよう}の{熱|ねつ}を{吸収|きゅうしゅう}し、さらに{暖|あたた}かくなって、もっと{氷|こおり}がとけます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En klimatmodell kan säga vilket väder det blir en viss dag om femtio år.",
-    "correct": false,
-    "explanationSv": "Vi säger inte hur vädret blir en viss dag, utan hur klimatet blir i genomsnitt.",
-    "explanationJa": "{特定|とくてい}の{日|ひ}の{天気|てんき}ではなく、{平均的|へいきんてき}な{気候|きこう}を{示|しめ}します。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Globala klimatmodeller delar in atmosfär, hav och land i ett tredimensionellt rutnät och löser fysikens ekvationer i varje ruta (ofta rutor på omkring 100 km). SMHI:s Rossbycentrum utvecklar klimatmodeller, och beräkningarna körs på superdatorer vid Nationellt superdatorcentrum (NSC) i Linköping.",
-    "source": "SMHI Rossbycentrum; Nationellt superdatorcentrum (NSC)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Modellerna utvärderas bland annat genom att simulera det historiska klimatet och jämföras med observationer; framtidsberäkningar görs för olika utsläppsscenarier, och man använder ofta medelvärdet av många modeller.",
-    "source": "IPCC AR6 WG1 (2021)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Moln är den största osäkerhetskällan i klimatkänsligheten; is–albedo-återkopplingen (mindre is → mörkare yta → mer absorberad solstrålning) är en förstärkande återkoppling.",
-    "source": "IPCC AR6 WG1 (2021)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "IPCC använder bestämda ord för sannolikhet, till exempel ”mycket sannolikt” = 90–100 %.",
-    "source": "IPCC AR6 WG1 (2021) (kalibrerat språk)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Vad är värmeutvidgning, enligt texten?",
+    "options": [
+     "Att isen på land smälter",
+     "Att vattnet tar mer plats när det blir varmare",
+     "Att solen ger mer värme",
+     "Att luften blir fuktigare"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Is på land smälter och rinner ut i havet, och vattnet tar mer plats när det blir varmare.",
+    "explanationJa": "{陸|りく}の{氷|こおり}がとけて{海|うみ}に{流|なが}れこみ、また{水|みず}は{暖|あたた}かくなると{体積|たいせき}が{増|ふ}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om klimatmodeller och om hur man kan säga något om framtiden.",
+  "scenarioSv": "Ni pratar om hur man kan veta något om framtidens klimat.",
   "discussionPoints": [
-   "Hur kan man lita på något som handlar om framtiden?",
-   "Vilka andra prognoser använder du i vardagen?",
-   "Varför räknar forskarna på flera olika scenarier?",
-   "Kan du ge ett exempel på något självförstärkande i vardagen?"
+   "Litar du på klimatmodeller? Varför eller varför inte?",
+   "Vilka riskområden finns det där du bor?",
+   "Hur märks klimatförändringarna i Japan?",
+   "Vad borde man göra med hus som redan ligger i ett riskområde?"
   ]
  },
  "standard": 2
