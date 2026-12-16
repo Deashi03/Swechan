@@ -1,11 +1,11 @@
 {
  "id": "m.svenska-lovtrad",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Svenska lövträd",
- "titleJa": "スウェーデンの{広葉樹|こうようじゅ}",
- "descriptionSv": "Lär dig känna igen de vanligaste svenska lövträden på löven och frukterna, och följ hur träden förändras från lövsprickningen på våren till höstfärgerna och de fallna löven.",
- "descriptionJa": "スウェーデンでよく{見|み}られる{広葉樹|こうようじゅ}を{葉|は}や{実|み}で{見分|みわ}ける{方法|ほうほう}を{学|まな}び、{春|はる}の{芽吹|めぶ}きから{秋|あき}の{紅葉|こうよう}、{落葉|らくよう}まで、{木|き}が{一年|いちねん}でどう{変|か}わるかをたどります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Skogen om hösten",
+ "titleJa": "{秋|あき}の{森|もり}",
+ "descriptionSv": "Lär dig tala om olika sorters skog i Sverige och beskriva hur träden och löven förändras på hösten.",
+ "descriptionJa": "スウェーデンのいろいろな{森|もり}について{話|はな}し、{秋|あき}に{木|き}や{葉|は}がどう{変|か}わるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T01",
  "tags": [
   "natur",
@@ -59,123 +59,105 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett år med lövträden",
+  "titleSv": "En promenad i skogen",
   "paragraphs": [
-   "Yuki bor i Uppsala och tar ofta en promenad i parken nära sitt hus. Hennes granne Lars vet mycket om träd. En dag i maj går de dit tillsammans. – Nu är det lövsprickning, säger Lars. Titta, björkarna har fått små nya löv.",
-   "Lars visar Yuki olika lövträd. Lönnen har stora löv med flera spetsar, och linden har löv som ser ut som hjärtan. Asken får sina löv sent, och på aspen rör sig löven så fort det blåser lite. – Den stora almen där borta är sjuk, säger Lars. Många almar i Sverige har dött av en sjukdom.",
-   "Längst bort i parken står en gammal ek. Under den ligger förra årets ollon. Vid stigen växer en hassel, och Lars berättar att man kan plocka nötter från den i augusti.",
-   "I september går de samma väg igen. Björkarnas löv har börjat gulna, och lönnarna har fått röda och orange höstfärger. Rönnen är full av röda rönnbär. – Fåglarna äter dem på vintern, säger Lars.",
-   "I november har nästan alla träd fällt sina löv. Parken ser grå ut, men nu vet Yuki vad träden heter. – Nästa vår ska jag känna igen alla träd själv, säger hon."
+   "Yuki bor i Uppsala. En söndag i september tar hennes granne Lars med henne ut i skogen. – Ungefär två tredjedelar av Sverige är skogsmark, säger Lars. Men skog är inte bara skog. Det finns många trädslag.",
+   "Först går de genom en granskog. Där är det mörkt och fuktigt, och marken är mjuk. Sedan kommer de till en tallskog uppe på en höjd. Den är ljus och torr, och det är lätt att gå mellan träden.",
+   "Längre ner vid sjön är det blandskog. Där växer granar, björkar, ekar och lönnar tillsammans. Björkarnas löv har börjat gulna, och lönnarna har fått röda höstfärger.",
+   "Under en stor ek ligger massor av ollon. Yuki tar några i handen. – Det är ekens frukt, säger Lars. Många djur i skogen äter dem.",
+   "I november går Yuki samma väg igen. Nu har björkarna och ekarna fällt sina löv, och blandskogen ser grå ut. Men granskogen är lika grön som förut. – Granarna är gröna hela året, tänker Yuki."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med träden när Yuki och Lars går i parken i maj?",
+    "promptSv": "Hur stor del av Sverige är skogsmark enligt Lars?",
     "options": [
-     "Träden fäller sina löv",
-     "Löven börjar gulna",
-     "Det är lövsprickning",
-     "Rönnen får röda bär"
+     "Ungefär två tredjedelar",
+     "Ungefär hälften",
+     "Ungefär en tredjedel",
+     "Nästan allt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Nu är det lövsprickning, säger Lars.",
-    "explanationJa": "5{月|がつ}は{芽吹|めぶ}きの{時期|じき}です。"
+    "correctIndex": 0,
+    "explanationSv": "– Ungefär två tredjedelar av Sverige är skogsmark, säger Lars.",
+    "explanationJa": "スウェーデンの{約|やく}3{分|ぶん}の2が{森林地|しんりんち}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur ser lindens löv ut?",
+    "promptSv": "Hur är det i granskogen?",
     "options": [
-     "De har flera spetsar",
-     "De ser ut som hjärtan",
-     "De är små och sitter på en vit stam",
-     "De är långa och smala"
+     "Ljust och torrt",
+     "Varmt och soligt",
+     "Mörkt och fuktigt",
+     "Grått och kallt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Linden har löv som ser ut som hjärtan.",
-    "explanationJa": "シナノキの{葉|は}はハートの{形|かたち}をしています。"
+    "correctIndex": 2,
+    "explanationSv": "Där är det mörkt och fuktigt, och marken är mjuk.",
+    "explanationJa": "トウヒの{森|もり}は{暗|くら}くてじめじめしています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför finns det färre almar i Sverige nu?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att det är blandskog vid sjön?",
     "options": [
-     "Fåglarna äter deras löv",
-     "De växer bara i parker",
-     "Det har varit för kallt",
-     "Många har dött av en sjukdom"
+     "Det växer bara granar där",
+     "Det växer inga träd där",
+     "Skogen är helt ny",
+     "Det växer flera olika trädslag där"
     ],
     "correctIndex": 3,
-    "explanationSv": "Många almar i Sverige har dött av en sjukdom.",
-    "explanationJa": "{多|おお}くのニレが{病気|びょうき}で{枯|か}れたからです。"
+    "explanationSv": "Där växer granar, björkar, ekar och lönnar tillsammans.",
+    "explanationJa": "{混交林|こんこうりん}には、いろいろな{種類|しゅるい}の{木|き}がいっしょに{生|は}えています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "I september är rönnen full av röda bär.",
-    "correct": true,
-    "explanationSv": "Rönnen är full av röda rönnbär.",
-    "explanationJa": "9{月|がつ}、ナナカマドには{赤|あか}い{実|み}がたくさんなっています。"
+    "statementSv": "Lönnarna har fått gula höstfärger.",
+    "correct": false,
+    "explanationSv": "Björkarnas löv har börjat gulna, och lönnarna har fått röda höstfärger.",
+    "explanationJa": "{黄色|きいろ}くなっているのはシラカバで、カエデは{赤|あか}く{色|いろ}づいています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I november har de flesta träd i parken fortfarande gröna löv.",
-    "correct": false,
-    "explanationSv": "I november har nästan alla träd fällt sina löv.",
-    "explanationJa": "11{月|がつ}には、ほとんどの{木|き}が{葉|は}を{落|お}としています。"
+    "statementSv": "Granskogen ser ungefär likadan ut i november som i september.",
+    "correct": true,
+    "explanationSv": "Men granskogen är lika grön som förut.",
+    "explanationJa": "トウヒは{一年中|いちねんじゅう}{緑|みどり}なので、11{月|がつ}もトウヒの{森|もり}は{前|まえ}と{同|おな}じように{緑|みどり}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Björk är det vanligaste lövträdet i Sverige.",
-    "source": "SLU Riksskogstaxeringen, ”Skogsdata 2025”",
-    "checked": "2026-12-02",
+    "text": "Ungefär två tredjedelar av Sveriges landyta är skogsmark.",
+    "source": "SLU Riksskogstaxeringen, Skogsdata",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Almsjukan orsakas av en svamp och har dödat en stor del av almarna i Sverige. Almen är rödlistad som akut hotad.",
-    "source": "SOU 2024:35 ”En framtid för alm och ask”; SLU Artdatabanken, Rödlistan",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Lindens blad är hjärtformade och blommorna doftar. Aspens löv darrar i minsta vind. Asken slår ut sent på våren.",
-    "source": "Nationalencyklopedin, ”lind”, ”asp”, ”ask”",
-    "checked": "2026-12-02",
+    "text": "Gran och tall är Sveriges vanligaste trädslag; granskog är skuggig och fuktig, tallskog växer ofta på torr och mager mark.",
+    "source": "Nationalencyklopedin, ”gran”, ”tall”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Lövsprickningen sker i södra Sverige oftast i april–maj och senare längre norrut.",
-    "source": "Svenska fenologinätverket, Naturens kalender; SMHI, ”Vegetationsperiod”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rönnbär äts bland annat av trastar och sidensvansar på hösten och vintern.",
-    "source": "Nationalencyklopedin, ”rönn”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hasselnötter mognar i augusti–september.",
-    "source": "Nationalencyklopedin, ”hassel”",
-    "checked": "2026-12-02",
+    "text": "Ekollon äts av bland annat nötskrika, ekorre, rådjur och vildsvin.",
+    "source": "Nationalencyklopedin, ”ek”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lövträd där ni bor.",
+  "scenarioSv": "Ni pratar om skogar och träd där ni bor.",
   "discussionPoints": [
-   "Vilka lövträd växer nära ditt hem?",
-   "Vilket lövträd tycker du är vackrast?",
+   "Finns det skog nära ditt hem? Vilka träd växer där?",
+   "Tycker du mest om granskog, tallskog eller blandskog? Varför?",
    "Hur ser höstfärgerna ut i ditt hemland?",
    "Finns det träd i Japan som också växer i Sverige?"
   ]
