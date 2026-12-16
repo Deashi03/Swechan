@@ -1,11 +1,11 @@
 {
  "id": "m.asiens-stora-stader",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Asiens stora städer",
  "titleJa": "アジアの{大都市|だいとし}",
- "descriptionSv": "Lär dig om livet i Asiens stora städer: varför de växer så snabbt, hur människor tar sig till jobbet och vad som händer på gatorna när det blir kväll.",
- "descriptionJa": "アジアの{大都市|だいとし}での{暮|く}らしについて{学|まな}びます。{都市|とし}がなぜこれほど{速|はや}く{大|おお}きくなるのか、{人々|ひとびと}がどうやって{通勤|つうきん}するのか、そして{夜|よる}になると{通|とお}りで{何|なに}が{起|お}こるのかがわかります。",
+ "descriptionSv": "Lär dig beskriva livet i Asiens stora städer och förklara vilka möjligheter och problem som följer när städer växer snabbt.",
+ "descriptionJa": "アジアの{大都市|だいとし}の{暮|く}らしを{説明|せつめい}し、{都市|とし}が{急|きゅう}に{大|おお}きくなるとどんな{可能性|かのうせい}や{問題|もんだい}が{生|う}まれるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A06-T03",
  "tags": [
   "geografi",
@@ -13,7 +13,9 @@
   "städer"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.asiens-lander-och-huvudstader"
+ ],
  "related": [],
  "recommendedOrder": 3000.6360999999997,
  "words": [
@@ -61,123 +63,85 @@
  "reading": {
   "titleSv": "Städer som aldrig sover",
   "paragraphs": [
-   "Asien har många av världens megastäder. Jakarta, Dhaka och Tokyo hör till de största, med över 30 miljoner invånare var. Urbaniseringen har gått mycket fort, och miljoner människor har flyttat från landsbygden in till städerna. Många som kommer till staden har inte råd med en lägenhet och bor först i en slum.",
-   "I Shanghai och Singapore står skyskrapor tätt intill varandra. Båda städerna är viktiga finanscentrum. De är också hamnstäder med några av världens största containerhamnar.",
-   "Varje morgon åker miljoner pendlare in till centrum. Tunnelbanan i Tokyo är full under rusningstrafiken, och på vissa stationer hjälper personal till att trycka in folk i vagnarna. Trängseln är stor även på gatorna. I vissa städer, som Delhi, ligger smog över staden på vintern.",
-   "I städer som Dhaka och Delhi tar många en riksha när de ska åka en kort sträcka. När det blir mörkt tänds neonskyltarna, och staden fylls av ljus.",
-   "Då öppnar nattmarknaderna, till exempel i Taipei och Bangkok. Vid matstånden kan man köpa billig och god mat, och gatuförsäljare går omkring och säljer frukt och dricka."
+   "Mer än hälften av världens människor bor i dag i städer, och många av de största städerna ligger i Asien. En stad med över tio miljoner invånare kallas megastad. År 1950 fanns det bara två megastäder i världen, New York och Tokyo. I dag finns det över 30, och mer än hälften av dem ligger i Asien.",
+   "I städer som Shanghai, Singapore och Tokyo reser sig skyskrapor som är flera hundra meter höga. Där finns banker och stora företag, och städerna är viktiga finanscentrum. Shanghai har också världens största containerhamn. Därifrån går fartyg med varor till hela världen.",
+   "När en stad växer så snabbt, uppstår också problem. Bilar, fabriker och kolkraftverk ger avgaser och rök. När det inte blåser, kan en grå smog ligga kvar över staden i flera dagar. Då uppmanas människor att stanna inne, och många bär munskydd ute.",
+   "Trafiken är ett annat problem. I många städer i Indien och Bangladesh tar folk sig fram i en riksha, en liten vagn som dras av en cykel eller har en liten motor. En riksha kan ofta ta sig fram snabbare än en bil på de trånga gatorna.",
+   "På kvällen tänds neonskyltarna, och gatorna fylls av ljus i alla färger. Då öppnar nattmarknaderna, till exempel i Taipei och Bangkok. Där kan man köpa billig och god mat och träffa vänner sent på kvällen. På marknaden hörs många språk. Där kan man möta en indier som säljer kryddor, en korean på semester och turister från hela världen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var bor många som just har flyttat till staden?",
+    "promptSv": "Hur många megastäder fanns det i världen år 1950?",
     "options": [
-     "I en skyskrapa",
-     "Vid en containerhamn",
-     "I en slum",
-     "På en nattmarknad"
+     "Två",
+     "Tio",
+     "Över 30",
+     "Ingen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Många som kommer till staden har inte råd med en lägenhet och bor först i en slum.",
-    "explanationJa": "{多|おお}くの{人|ひと}はまずスラムに{住|す}みます。"
+    "correctIndex": 0,
+    "explanationSv": "År 1950 fanns det bara två megastäder i världen, New York och Tokyo.",
+    "explanationJa": "1950{年|ねん}には、メガシティはニューヨークと{東京|とうきょう}の{二|ふた}つだけでした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad har Shanghai och Singapore gemensamt?",
+    "focus": "usage",
+    "promptSv": "Vad är ett finanscentrum?",
     "options": [
-     "Båda saknar tunnelbana",
-     "Båda ligger i Indien",
-     "Båda är små byar",
-     "Båda är finanscentrum och hamnstäder"
+     "En stor hamn",
+     "En marknad på kvällen",
+     "Ett mycket högt hus",
+     "En stad med många banker och stora företag"
     ],
     "correctIndex": 3,
-    "explanationSv": "Båda städerna är viktiga finanscentrum. De är också hamnstäder …",
-    "explanationJa": "どちらも{金融|きんゆう}センターで、{港町|みなとまち}でもあります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är tunnelbanan i Tokyo så full på morgonen?",
-    "options": [
-     "Det är nattmarknad då",
-     "Tågen går bara en gång om dagen",
-     "Alla ska till containerhamnen",
-     "Många pendlare åker in till centrum samtidigt"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Varje morgon åker miljoner pendlare in till centrum.",
-    "explanationJa": "{何百万人|なんびゃくまんにん}もの{通勤者|つうきんしゃ}が{同|おな}じ{時間|じかん}に{都心|としん}へ{向|む}かうからです。"
+    "explanationSv": "Där finns banker och stora företag, och städerna är viktiga finanscentrum.",
+    "explanationJa": "{銀行|ぎんこう}や{大企業|だいきぎょう}が{集|あつ}まる{都市|とし}は、{金融|きんゆう}センターと{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Nattmarknaderna öppnar på morgonen.",
+    "statementSv": "Smog bildas oftast när det blåser mycket.",
     "correct": false,
-    "explanationSv": "När det blir mörkt … Då öppnar nattmarknaderna.",
-    "explanationJa": "{夜市|よいち}は{暗|くら}くなってから{開|ひら}きます。"
+    "explanationSv": "När det inte blåser, kan en grå smog ligga kvar över staden i flera dagar.",
+    "explanationJa": "スモッグは、{風|かぜ}が{吹|ふ}かないときに{町|まち}の{上|うえ}にたまります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför tar många en riksha i stället för en bil?",
+    "options": [
+     "Den tar sig fram snabbare på trånga gator",
+     "Den är större än en bil",
+     "Den ger ingen smog alls",
+     "Den kan köra på natten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En riksha kan ofta ta sig fram snabbare än en bil på de trånga gatorna.",
+    "explanationJa": "リキシャは、{狭|せま}い{道|みち}では{車|くるま}より{速|はや}く{進|すす}めることが{多|おお}いからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "I Dhaka kan man ta en riksha en kort sträcka.",
+    "statementSv": "Nattmarknaderna öppnar när neonskyltarna tänds.",
     "correct": true,
-    "explanationSv": "I städer som Dhaka och Delhi tar många en riksha när de ska åka en kort sträcka.",
-    "explanationJa": "ダッカでは{短|みじか}い{距離|きょり}をリキシャで{移動|いどう}できます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Jakarta (omkring 42 miljoner), Dhaka (omkring 37 miljoner) och Tokyo (omkring 33 miljoner) är världens största städer. Siffrorna beror mycket på hur man avgränsar en stad.",
-    "source": "FN, World Urbanization Prospects 2025",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Shanghai har världens största containerhamn och Singapore den näst största, mätt i hanterade containrar.",
-    "source": "Lloyd's List, ”One Hundred Ports”",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tokyo, Singapore och Shanghai räknas till Asiens största finanscentrum.",
-    "source": "Global Financial Centres Index (GFCI)",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "På några stationer i Tokyo har personal (oshiya) i rusningstrafiken hjälpt till att få in passagerare i vagnarna.",
-    "source": "Britannica; japanska järnvägsbolag",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Delhi har ofta svår smog under vintern.",
-    "source": "WHO; Central Pollution Control Board, Indien",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Nattmarknader är vanliga i bland annat Taipei och Bangkok.",
-    "source": "Encyclopaedia Britannica, ”Taipei”, ”Bangkok”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "explanationSv": "På kvällen tänds neonskyltarna, och gatorna fylls av ljus i alla färger. Då öppnar nattmarknaderna, till exempel i Taipei och Bangkok.",
+    "explanationJa": "ネオンサインがつく{夜|よる}になると、{夜市|よいち}が{開|ひら}きます。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om livet i Asiens stora städer.",
   "discussionPoints": [
-   "Vilken är den största stad du har varit i? Hur var det?",
-   "Skulle du vilja bo i en megastad? Varför eller varför inte?",
-   "Har du ätit på en nattmarknad eller vid ett matstånd?",
-   "Hur tar du dig till jobbet eller skolan, och är det trångt?"
+   "Vilken stor stad i Asien tycker du bäst om? Varför?",
+   "Har du varit på en nattmarknad? Vad åt du där?",
+   "Skulle du vilja bo högt upp i en skyskrapa?",
+   "Vad är bra och dåligt med att bo i en megastad som Tokyo?"
   ]
  },
  "standard": 2
