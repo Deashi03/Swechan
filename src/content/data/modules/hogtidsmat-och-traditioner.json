@@ -1,17 +1,19 @@
 {
  "id": "m.hogtidsmat-och-traditioner",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Högtidsmat och traditioner",
  "titleJa": "{祝祭日|しゅくさいじつ}の{料理|りょうり}と{伝統|でんとう}",
- "descriptionSv": "Du lär dig vad svenskar äter och dricker vid årets högtider, från lucia och jul till midsommar och kräftskiva i augusti.",
- "descriptionJa": "スウェーデンの{一年|いちねん}の{祝祭日|しゅくさいじつ}に{何|なに}を{食|た}べ、{何|なに}を{飲|の}むかを{学|まな}びます。ルシア{祭|さい}やクリスマスから、{夏至祭|げしさい}、8{月|がつ}のザリガニパーティーまでです。",
+ "descriptionSv": "Du lär dig vad svenskar äter och dricker vid årets högtider, från lucia och jul till påsk, midsommar och studenten.",
+ "descriptionJa": "スウェーデンの{一年|いちねん}の{祝祭日|しゅくさいじつ}に{何|なに}を{食|た}べ、{何|なに}を{飲|の}むかを{学|まな}びます。ルシア{祭|さい}やクリスマスから、イースター、{夏至祭|げしさい}、{高校|こうこう}の{卒業祝|そつぎょういわ}いまでです。",
  "categoryId": "R01-A02-T06",
  "tags": [
   "mat"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.grundsmaker-och-dofter"
+ ],
  "related": [],
  "recommendedOrder": 5.6072999999999995,
  "words": [
@@ -59,12 +61,12 @@
  "reading": {
   "titleSv": "Ett år av högtider",
   "paragraphs": [
-   "Aiko har bott i Sverige i ett år. Hon har varit med om alla stora högtider, och varje firande har sin egen mat.",
-   "I december var det lucia. Tidigt på morgonen kom barn med ljus och sjöng, och alla åt lussekatter med saffran och drack glögg. Barnen bakade pepparkakor.",
-   "På julafton åt hon julbord hos Eriks familj: skinka, sill, köttbullar och mycket mer. Till efterrätt fanns julgröt. Aiko hittade mandeln och fick önska något.",
-   "På påsk fick barnen påskägg med godis. På midsommarafton åt de sill och färskpotatis med dill, och jordgubbar till efterrätt. De vuxna drack snaps och sjöng.",
-   "I augusti var de på kräftskiva, och när Eriks kusin tog studenten fanns det smörgåstårta.",
-   "”Svenska högtider är inte så högtidliga”, säger Aiko. ”Det handlar mest om god mat och att vara tillsammans.”"
+   "Yuki har bott i Sverige i ett år. Hon har firat alla stora högtider med sin kollega Karin och hennes familj, och varje högtid har sin egen mat.",
+   "I december var det lucia. Tidigt på morgonen kom barn med ljus och sjöng, och alla åt lussekatter och drack glögg. Barnen bakade pepparkakor.",
+   "På julafton åt Yuki julbord hos Karins familj: skinka, sill, köttbullar och mycket mer. Till efterrätt fanns julgröt. Yuki hittade mandeln och fick önska något.",
+   "På påsk fick barnen påskägg med godis. På midsommarafton åt de sill och färskpotatis med dill, och jordgubbar till efterrätt.",
+   "När Karins son tog studenten firade de på en restaurang. Servitören bar in en stor smörgåstårta, och alla klappade händerna.",
+   "– Svenska högtider är inte så högtidliga, säger Yuki. Det handlar mest om god mat och att vara tillsammans."
   ],
   "questions": [
    {
@@ -74,19 +76,19 @@
     "promptSv": "Vad åt man på lucia?",
     "options": [
      "Julgröt",
-     "Kräftor",
+     "Smörgåstårta",
      "Påskägg",
      "Lussekatter"
     ],
     "correctIndex": 3,
-    "explanationSv": "På lucia åt alla lussekatter med saffran.",
-    "explanationJa": "ルシア{祭|さい}にはサフランパンを{食|た}べました。"
+    "explanationSv": "Tidigt på morgonen kom barn med ljus och sjöng, och alla åt lussekatter och drack glögg.",
+    "explanationJa": "ルシア{祭|さい}には、みんなでサフランパンを{食|た}べ、グロッグを{飲|の}みました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför fick Aiko önska något på julafton?",
+    "focus": "inference",
+    "promptSv": "Varför fick Yuki önska något på julafton?",
     "options": [
      "Hon bakade pepparkakor.",
      "Hon var Lucia.",
@@ -94,8 +96,8 @@
      "Hon hittade mandeln i julgröten."
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko hittade mandeln och fick önska något.",
-    "explanationJa": "おかゆのアーモンドを{見|み}つけたからです。"
+    "explanationSv": "Yuki hittade mandeln och fick önska något.",
+    "explanationJa": "クリスマスのおかゆに{隠|かく}されたアーモンドを{見|み}つけた{人|ひと}は、{願|ねが}い{事|ごと}ができるからです。"
    },
    {
     "kind": "truefalse",
@@ -103,32 +105,32 @@
     "focus": "detail",
     "statementSv": "På midsommarafton åt de färskpotatis med dill.",
     "correct": true,
-    "explanationSv": "På midsommarafton åt de sill och färskpotatis med dill.",
-    "explanationJa": "{夏至祭|げしさい}イブには{新|しん}じゃがのディル{添|ぞ}えを{食|た}べました。"
+    "explanationSv": "På midsommarafton åt de sill och färskpotatis med dill, och jordgubbar till efterrätt.",
+    "explanationJa": "{夏至祭|げしさい}イブには、ニシンと{新|しん}じゃがのディル{添|ぞ}えを{食|た}べました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "När var de på kräftskiva?",
+    "focus": "usage",
+    "promptSv": "Vad gör en servitör?",
     "options": [
-     "I december",
-     "I augusti",
-     "På påsk",
-     "I juni"
+     "Serverar mat på en restaurang",
+     "Bakar pepparkakor hemma",
+     "Sjunger på lucia",
+     "Lagar julbord hemma"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I augusti var de på kräftskiva.",
-    "explanationJa": "ザリガニパーティーは8{月|がつ}でした。"
+    "correctIndex": 0,
+    "explanationSv": "Servitören bar in en stor smörgåstårta, och alla klappade händerna.",
+    "explanationJa": "ウェイターはレストランで{注文|ちゅうもん}を{受|う}けて、{料理|りょうり}を{運|はこ}ぶ{人|ひと}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att svenska högtider mest handlar om allvarliga ceremonier.",
+    "statementSv": "Yuki tycker att svenska högtider mest handlar om allvarliga ceremonier.",
     "correct": false,
-    "explanationSv": "Hon säger att de inte är så högtidliga och mest handlar om mat och att vara tillsammans.",
-    "explanationJa": "{厳|おごそ}かではなく、{食|た}べ{物|もの}といっしょにいることが{中心|ちゅうしん}だと{言|い}っています。"
+    "explanationSv": "Det handlar mest om god mat och att vara tillsammans.",
+    "explanationJa": "ユキは、スウェーデンの{祝祭日|しゅくさいじつ}はおいしい{食|た}べ{物|もの}とみんなでいることが{中心|ちゅうしん}だと{言|い}っています。"
    }
   ],
   "factSources": [
@@ -143,17 +145,11 @@
     "source": "Lag (1989:253) om allmänna helgdagar (midsommardagen är lördagen mellan den 20 och den 26 juni)",
     "checked": "2026-11-28",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Kräftskivor hålls traditionellt i augusti, eftersom kräftfisket förr fick börja först då.",
-    "source": "Nordiska museet, ”Kräftskiva”",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om högtider och traditionell mat: svensk jul, lucia, påsk, midsommar och kräftskiva, och japanska högtider som nyår och vad man äter då.",
+  "scenarioSv": "Ni pratar om högtider och traditionell mat: svensk jul, lucia, påsk och midsommar, och japanska högtider som nyår och vad man äter då.",
   "discussionPoints": [
    "Vilken svensk högtid vill du helst fira? Varför?",
    "Vad äter man på nyår i Japan?",
