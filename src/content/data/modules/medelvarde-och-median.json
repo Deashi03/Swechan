@@ -1,18 +1,20 @@
 {
  "id": "m.medelvarde-och-median",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Medelvärde och median",
  "titleJa": "{平均値|へいきんち}と{中央値|ちゅうおうち}",
- "descriptionSv": "Lär dig räkna ut medelvärde och median, förstå varför ett extremvärde kan ge en missvisande bild och välja det lägesmått som passar bäst.",
- "descriptionJa": "{平均値|へいきんち}と{中央値|ちゅうおうち}の{求|もと}め{方|かた}、{外|はず}れ{値|ち}があると{誤|あやま}った{印象|いんしょう}を{与|あた}える{理由|りゆう}、{場面|ばめん}に{合|あ}った{代表値|だいひょうち}の{選|えら}び{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig räkna ut och jämföra olika lägesmått och förklara varför ett enda mycket högt värde kan ge en missvisande bild av vad som är typiskt.",
+ "descriptionJa": "いろいろな{代表値|だいひょうち}を{計算|けいさん}して{比|くら}べ、とても{高|たか}い{値|あたい}が{一|ひと}つあるだけで{典型的|てんけいてき}な{値|あたい}のイメージがゆがむ{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
   "statistik"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.frekvens-och-fordelning"
+ ],
  "related": [],
  "recommendedOrder": 3100.5018,
  "words": [
@@ -60,93 +62,85 @@
  "reading": {
   "titleSv": "Hur hög är lönen egentligen?",
   "paragraphs": [
-   "På ett litet företag arbetar fem personer. Fyra av dem har 30 000, 32 000, 33 000 och 35 000 kronor i lön i månaden. Chefen har 120 000 kronor. Hur hög är lönen i genomsnitt på företaget?",
-   "För att räkna ut medelvärdet lägger man ihop alla löner och delar summan med antalet personer. Det är en division. Summan är 250 000 kronor. Om man delar med fem blir medellönen 50 000 kronor. Men fyra av fem personer får mycket mindre än så!",
-   "Medianen ger en annan bild. Man ställer lönerna i stigande ordning och tar det mittersta värdet: 30 000, 32 000, 33 000, 35 000, 120 000. Fem är ett udda tal, så det finns ett mittersta värde. Medianen är alltså 33 000 kronor. Om antalet värden är jämnt tar man talet mittemellan de två mittersta.",
-   "Chefens lön är ett extremvärde. Ett extremvärde drar upp medelvärdet mycket, men medianen påverkas nästan inte alls. Därför använder man ofta medianen när man talar om löner. Både medelvärde och median är lägesmått.",
-   "Samma sak gäller vädret. Om en vecka har en enda mycket varm dag kan medeltemperaturen hamna över genomsnittet för årstiden, fast de flesta dagarna låg under genomsnittet. Därför är det bra att titta på flera lägesmått innan man drar slutsatser."
+   "På ett litet företag arbetar fem personer. Fyra av dem har 30 000, 32 000, 33 000 och 35 000 kronor i lön i månaden. Chefen har 120 000 kronor. För att räkna ut medelvärdet lägger man ihop alla löner och delar summan med antalet personer. Summan är 250 000 kronor, så medellönen blir 50 000 kronor. Men fyra av fem personer får mycket mindre än så.",
+   "Medianen ger en annan bild. Man ställer lönerna i storleksordning och tar det mittersta värdet: 30 000, 32 000, 33 000, 35 000, 120 000. Medianen är alltså 33 000 kronor. Chefens höga lön drar upp medelvärdet mycket, men medianen påverkas nästan inte alls. Därför använder man ofta medianen när man talar om löner.",
+   "Ett tredje lägesmått är typvärdet, alltså det värde som förekommer flest gånger. Om tio studenter svarar hur många syskon de har, och svaret ett kommer fyra gånger, är typvärdet ett. Om två svar förekommer lika ofta finns det två typvärden.",
+   "Lägesmåtten säger inget om hur olika värdena är. Därför räknar man ofta också ut variationsbredden, skillnaden mellan det största och det minsta värdet. På företaget är den 120 000 − 30 000 = 90 000 kronor.",
+   "Samma sak gäller vädret. Om en vecka har en enda mycket varm dag kan medeltemperaturen hamna över genomsnittet, fast de flesta dagarna låg under genomsnittet. Det är alltså bra att titta på flera mått innan man drar slutsatser."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur hög lön har chefen i månaden?",
+    "promptSv": "Hur hög är medellönen på företaget?",
     "options": [
+     "33 000 kronor",
      "120 000 kronor",
      "50 000 kronor",
-     "33 000 kronor",
-     "35 000 kronor"
+     "90 000 kronor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Chefen har 120 000 kronor.",
-    "explanationJa": "{社長|しゃちょう}は{月|つき}12{万|まん}クローナです。"
+    "correctIndex": 2,
+    "explanationSv": "Summan är 250 000 kronor, så medellönen blir 50 000 kronor.",
+    "explanationJa": "{合計|ごうけい}は25{万|まん}クローナなので、{平均給与|へいきんきゅうよ}は5{万|まん}クローナです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är medellönen på företaget?",
-    "options": [
-     "33 000 kronor",
-     "50 000 kronor",
-     "30 000 kronor",
-     "250 000 kronor"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Om man delar med fem blir medellönen 50 000 kronor.",
-    "explanationJa": "25{万|まん}を5で{割|わ}ると5{万|まん}クローナです。"
+    "focus": "inference",
+    "statementSv": "Medianen visar bättre än medelvärdet vad de flesta på företaget får i lön.",
+    "correct": true,
+    "explanationSv": "Därför använder man ofta medianen när man talar om löner.",
+    "explanationJa": "{社長|しゃちょう}の{高|たか}い{給料|きゅうりょう}は{中央値|ちゅうおうち}にほとんど{影響|えいきょう}しないので、{多|おお}くの{人|ひと}の{給料|きゅうりょう}に{近|ちか}い{値|あたい}になります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför använder man ofta medianen när man talar om löner?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det värde som förekommer flest gånger?",
     "options": [
-     "Den är alltid högre än medelvärdet",
-     "Den är lättare att räkna ut i huvudet",
-     "Extremvärden påverkar den nästan inte",
-     "Den visar summan av alla löner"
+     "Median",
+     "Medelvärde",
+     "Typvärde",
+     "Variationsbredd"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ett extremvärde drar upp medelvärdet mycket, men medianen påverkas nästan inte alls.",
-    "explanationJa": "{中央値|ちゅうおうち}は{外|はず}れ{値|ち}の{影響|えいきょう}をほとんど{受|う}けないからです。"
+    "explanationSv": "Ett tredje lägesmått är typvärdet, alltså det värde som förekommer flest gånger.",
+    "explanationJa": "いちばん{多|おお}く{出|で}てくる{値|あたい}は{最頻値|さいひんち}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Medianen är det mittersta värdet när värdena står i storleksordning.",
-    "correct": true,
-    "explanationSv": "Man ställer lönerna i stigande ordning och tar det mittersta värdet …",
-    "explanationJa": "{小|ちい}さい{順|じゅん}に{並|なら}べて{真|ま}ん{中|なか}の{値|あたい}を{取|と}ります。"
+    "focus": "detail",
+    "promptSv": "Hur stor är variationsbredden för lönerna?",
+    "options": [
+     "50 000 kronor",
+     "33 000 kronor",
+     "90 000 kronor",
+     "120 000 kronor"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På företaget är den 120 000 − 30 000 = 90 000 kronor.",
+    "explanationJa": "{最大値|さいだいち}12{万|まん}から{最小値|さいしょうち}3{万|まん}を{引|ひ}いて9{万|まん}クローナです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "De flesta på företaget har högre lön än medellönen.",
-    "correct": false,
-    "explanationSv": "Men fyra av fem personer får mycket mindre än så!",
-    "explanationJa": "5{人中|にんちゅう}4{人|にん}は{平均|へいきん}よりずっと{少|すく}ないです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "SCB redovisar lönestatistik både som medellön och som medianlön; medianen påverkas mindre av ett fåtal mycket höga löner. Lönerna i texten är påhittade.",
-    "source": "Statistiska centralbyrån (SCB), lönestatistik",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "En enda varm dag kan göra att medeltemperaturen hamnar över genomsnittet.",
+    "correct": true,
+    "explanationSv": "Om en vecka har en enda mycket varm dag kan medeltemperaturen hamna över genomsnittet, fast de flesta dagarna låg under genomsnittet.",
+    "explanationJa": "とても{暑|あつ}い{日|ひ}が{一日|いちにち}あるだけで、{平均気温|へいきんきおん}が{平年|へいねん}より{高|たか}くなることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om medelvärde och median i vardagen.",
+  "scenarioSv": "Ni pratar om medelvärden och medianer i nyheter och i vardagen.",
   "discussionPoints": [
-   "Hur lång tid tar din resa till jobbet eller skolan i genomsnitt?",
-   "När tycker du att medianen är bättre än medelvärdet?",
-   "Kan du ge ett exempel på ett extremvärde?",
-   "Var det varmare eller kallare än genomsnittet förra månaden?"
+   "Har du sett en medellön eller en medianlön i en nyhet? Vilken tycker du säger mest?",
+   "Vilket lägesmått skulle du använda för att beskriva priset på lägenheter? Varför?",
+   "Hur skulle du räkna ut typvärdet för klassens favoritmat?",
+   "Var det en varm eller kall månad, under eller över genomsnittet, där du bor senast?"
   ]
  },
  "standard": 2
