@@ -1,19 +1,21 @@
 {
- "standard": 2,
  "id": "m.att-uppmuntra-andra",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Att uppmuntra andra",
  "titleJa": "{人|ひと}を{励|はげ}ます",
- "descriptionSv": "Lär dig uppmuntra, peppa och berömma andra, och ge återkoppling på ett vänligt sätt.",
- "descriptionJa": "ほかの{人|ひと}を{励|はげ}ましたり、{元気|げんき}づけたり、ほめたりすること、また{親切|しんせつ}なフィードバックの{仕方|しかた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig ge andra mod och beröm, heja på någon och berätta vad som ger dig inspiration.",
+ "descriptionJa": "ほかの{人|ひと}を{励|はげ}ましたりほめたり{応援|おうえん}したりし、{何|なに}が{自分|じぶん}にやる{気|き}を{与|あた}えるかを{話|はな}せるようになります。",
  "categoryId": "R02-A03-T06",
  "tags": [
-  "motivation",
-  "uppmuntran"
+  "vardag",
+  "relationer",
+  "idrott"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.spontan-och-planerad"
+ ],
  "related": [],
  "recommendedOrder": 900.5112,
  "words": [
@@ -59,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "En ny kollega",
+  "titleSv": "Idas första lopp",
   "paragraphs": [
-   "En ny kollega, Yuki, har just kommit från Japan. Hon är nervös och tycker att svenskan är svår. Aiko minns hur det var och vill uppmuntra henne.",
-   "Varje dag ger hon Yuki lite uppmuntran. – Du klarar det, säger hon. När Yuki skriver ett mejl på svenska säger Aiko: – Bra jobbat! Hon ger henne ofta en komplimang för hennes framsteg.",
-   "Aiko är också en förebild för Yuki. Hon visar att det går att lära sig svenska. – Du är en inspiration för mig, säger Yuki. Din historia är inspirerande.",
-   "Före Yukis första möte på svenska peppar Aiko henne. Hela gruppen hejar på henne och blir som en hejarklack. Efteråt kommer chefen fram för att ge tummen upp.",
-   "Chefen ger också uppmuntrande återkoppling: hon säger vad som var bra och vad Yuki kan öva mer på. Aiko gratulerar Yuki. Det är fint att få uppmuntra andra, tänker Aiko. Man får lika mycket tillbaka."
+   "Ida är trettio år och har aldrig tränat. I våras såg hon sin kollega Maria springa ett långt lopp. Det var mycket inspirerande, och Ida fick inspiration att börja springa själv.",
+   "Hon började långsamt, två gånger i veckan. Ibland ville hon sluta, men Maria skickade meddelanden: ”Du klarar det!” Den uppmuntran betydde mycket för Ida.",
+   "I september var det dags för hennes första lopp, fem kilometer i parken. Hela familjen kom för att heja på henne. De var en riktig hejarklack, med flaggor och skyltar.",
+   "Efter tre kilometer gjorde det ont i benen. Men då såg hon sin pappa vid vägen. Han gav tummen upp och ropade hennes namn. Ida sprang hela vägen i mål.",
+   "Efteråt var hon mycket lättad och glad. Hennes bror gav henne en komplimang: – Du sprang fortare än jag trodde! Ida är nu så förtjust i att springa att hon vill göra ett längre lopp nästa år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varifrån kommer Yuki?",
+    "promptSv": "Vem gav Ida inspiration att börja springa?",
     "options": [
-     "Från Japan",
-     "Från Norge",
-     "Från Kina",
-     "Från Italien"
+     "Hennes pappa",
+     "Hennes kollega Maria",
+     "Hennes bror",
+     "En läkare"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En ny kollega, Yuki, har just kommit från Japan.",
-    "explanationJa": "{日本|にほん}からです。"
+    "correctIndex": 1,
+    "explanationSv": "I våras såg hon sin kollega Maria springa ett långt lopp.",
+    "explanationJa": "イーダは{同僚|どうりょう}のマリアが{長|なが}いレースを{走|はし}るのを{見|み}て、{走|はし}りたくなりました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad säger Aiko när Yuki skriver ett mejl på svenska?",
+    "focus": "usage",
+    "promptSv": "Varför skickade Maria meddelandet ”Du klarar det!”?",
     "options": [
-     "Försök igen",
-     "Det är fel",
-     "Bra jobbat!",
-     "Skriv på engelska"
+     "För att Ida var sen",
+     "För att uppmuntra Ida",
+     "För att Maria var arg",
+     "För att bjuda Ida på fika"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Bra jobbat!",
-    "explanationJa": "「よくできたね！」と{言|い}います。"
+    "correctIndex": 1,
+    "explanationSv": "Den uppmuntran betydde mycket för Ida.",
+    "explanationJa": "マリアはイーダを{励|はげ}ますためにメッセージを{送|おく}りました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Yuki tycker att Aiko är en inspiration.",
-    "correct": true,
-    "explanationSv": "– Du är en inspiration för mig, säger Yuki.",
-    "explanationJa": "{刺激|しげき}を{受|う}けています。"
+    "statementSv": "Familjen kom inte till loppet.",
+    "correct": false,
+    "explanationSv": "Hela familjen kom för att heja på henne.",
+    "explanationJa": "{家族|かぞく}みんなが{応援|おうえん}に{来|き}ました。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör hela gruppen före Yukis första möte?",
+    "promptSv": "Vad gjorde pappa vid vägen?",
     "options": [
-     "De hejar på henne",
-     "De går hem",
-     "De äter lunch",
-     "De har en fest"
+     "Han sprang bredvid henne.",
+     "Han gav henne vatten.",
+     "Han tog bilder.",
+     "Han gav tummen upp och ropade hennes namn."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hela gruppen hejar på henne …",
-    "explanationJa": "{彼女|かのじょ}を{応援|おうえん}します。"
+    "correctIndex": 3,
+    "explanationSv": "Han gav tummen upp och ropade hennes namn.",
+    "explanationJa": "お{父|とう}さんは{親指|おやゆび}を{立|た}てて、イーダの{名前|なまえ}を{呼|よ}びました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att det är jobbigt att uppmuntra andra.",
-    "correct": false,
-    "explanationSv": "Det är fint att få uppmuntra andra, tänker Aiko.",
-    "explanationJa": "{人|ひと}を{励|はげ}ますのはすてきだと{思|おも}っています。"
+    "statementSv": "Ida vill fortsätta springa.",
+    "correct": true,
+    "explanationSv": "Ida är nu så förtjust i att springa att hon vill göra ett längre lopp nästa år.",
+    "explanationJa": "イーダは{走|はし}ることが{大好|だいす}きになり、{来年|らいねん}はもっと{長|なが}いレースに{出|で}たいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att uppmuntra andra.",
+  "scenarioSv": "Ni pratar om att uppmuntra andra och om att få uppmuntran.",
   "discussionPoints": [
-   "Vem är din största förebild?",
-   "Hur brukar du uppmuntra en vän?",
-   "När fick du senast en komplimang?",
-   "Vad är bra återkoppling, tycker du?"
+   "Vem har gett dig mycket uppmuntran i livet?",
+   "Hur reagerar du när någon ger dig en komplimang?",
+   "Vad eller vem ger dig inspiration?",
+   "Hur hejar man på någon i Japan och i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }
