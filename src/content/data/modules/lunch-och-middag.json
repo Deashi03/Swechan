@@ -1,17 +1,21 @@
 {
  "id": "m.lunch-och-middag",
  "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Lunch och middag",
  "titleJa": "{昼食|ちゅうしょく}と{夕食|ゆうしょく}",
- "descriptionSv": "Du lär dig prata om lunch och middag i Sverige: var man äter på jobbet och i skolan, och vad man gör när man inte lagar maten själv.",
- "descriptionJa": "スウェーデンの{昼食|ちゅうしょく}と{夕食|ゆうしょく}について{話|はな}せるようになります。{職場|しょくば}や{学校|がっこう}でどこで{食|た}べるか、{自分|じぶん}で{料理|りょうり}しないときにどうするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta var och hur du äter lunch och middag, i skolan, på jobbet och hemma.",
+ "descriptionJa": "{学校|がっこう}や{職場|しょくば}、{家|いえ}で、どこでどのように{昼食|ちゅうしょく}や{夕食|ゆうしょく}を{食|た}べるかを{話|はな}せるようになります。",
  "categoryId": "R01-A02-T05",
  "tags": [
-  "mat"
+  "vardag",
+  "mat",
+  "måltider"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.krispigt-och-knaprigt"
+ ],
  "related": [],
  "recommendedOrder": 5.6185,
  "words": [
@@ -57,96 +61,95 @@
   }
  ],
  "reading": {
-  "titleSv": "Lunch på jobbet, middag hemma",
+  "titleSv": "En dag med tre måltider",
   "paragraphs": [
-   "I Sverige är lunchen en varm måltid. På lunchrasten äter många dagens rätt på en restaurang nära jobbet.",
-   "Erik tar ofta med matlåda. Han mikrar den i mikrovågsugnen i personalrummet. ”Det står alltid kö till mikron klockan tolv”, säger han.",
-   "Aikos systerson går i skolan. Där är skolmaten gratis. Barnen äter i en stor matsal, och det är självservering.",
-   "Svenskar äter kvällsmat tidigt, ofta klockan sex. ”I Japan äter vi senare”, säger Aiko.",
-   "På fredag kväll har de fredagsmys. De äter tacos framför tv:n. Ibland tar de hämtmat, till exempel pizza.",
-   "På lördag ska de äta ute med vänner. ”Mat smakar bäst i sällskap”, säger Aiko."
+   "Karin arbetar på en skola i Uppsala. Varje dag klockan elva går barnen till matsalen. Skolmaten är gratis för alla barn, och det är självservering: barnen tar själva mat, sallad och bröd.",
+   "– Ta lite av varje, säger Karin till en pojke som bara vill ha pasta. En balanserad måltid har både grönsaker och något som mättar.",
+   "Själv äter Karin i personalrummet. Där står två mikrovågsugnar, och vid tolv är det ofta kö. Hon mikrar sin matlåda och sätter sig med Kenji, som också arbetar på skolan.",
+   "Ibland går de i stället till en restaurang i närheten och äter dagens rätt. I dag är det fisk med potatis. Många svenskar äter lunch på det sättet.",
+   "På kvällen äter Karin kvällsmat hemma, redan klockan sex, som många i Sverige. Kenji berättar om sin mamma i Kyoto, som visar teceremoni för turister. – Hos oss kan en kopp te ta en hel timme, skrattar han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad äter många svenskar på lunchrasten?",
+    "promptSv": "Vad kostar skolmaten för barnen?",
     "options": [
-     "Bara kaffe",
-     "Pizza hemma",
-     "Dagens rätt på en restaurang",
+     "Lite varje dag",
+     "Mer än en restaurang",
+     "Det står inte i texten",
      "Ingenting"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Många äter dagens rätt på en restaurang nära jobbet.",
-    "explanationJa": "{職場|しょくば}の{近|ちか}くのレストランで{日替|ひが}わりを{食|た}べます。"
+    "correctIndex": 3,
+    "explanationSv": "Skolmaten är gratis för alla barn, och det är självservering: barnen tar själva mat, sallad och bröd.",
+    "explanationJa": "{給食|きゅうしょく}はすべての{子|こ}どもにとって{無料|むりょう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var mikrar Erik sin matlåda?",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”självservering” i texten?",
     "options": [
-     "I matsalen",
-     "Hemma",
-     "I personalrummet",
-     "På restaurangen"
+     "Barnen tar maten själva.",
+     "Karin lagar maten.",
+     "Maten kommer till bordet.",
+     "Barnen tar med mat hemifrån."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han mikrar den i mikrovågsugnen i personalrummet.",
-    "explanationJa": "{休憩室|きゅうけいしつ}の{電子|でんし}レンジで{温|あたた}めます。"
+    "correctIndex": 0,
+    "explanationSv": "Skolmaten är gratis för alla barn, och det är självservering: barnen tar själva mat, sallad och bröd.",
+    "explanationJa": "「självservering」は、{子|こ}どもたちが{自分|じぶん}で{料理|りょうり}を{取|と}るという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Barnen måste betala för skolmaten.",
-    "correct": false,
-    "explanationSv": "Skolmaten är gratis.",
-    "explanationJa": "{給食|きゅうしょく}は{無料|むりょう}です。"
+    "focus": "inference",
+    "statementSv": "Många vill värma mat i personalrummet samtidigt.",
+    "correct": true,
+    "explanationSv": "Där står två mikrovågsugnar, och vid tolv är det ofta kö.",
+    "explanationJa": "12{時|じ}ごろには{電子|でんし}レンジの{前|まえ}によく{列|れつ}ができるので、{同|おな}じ{時間|じかん}に{温|あたた}めたい{人|ひと}が{多|おお}いとわかります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad är fredagsmys?",
+    "focus": "detail",
+    "promptSv": "Vad är dagens rätt i dag?",
     "options": [
-     "Att äta ute på fredag",
-     "Att laga mat till hela veckan",
-     "Att äta något gott och ha det skönt hemma på fredag kväll",
-     "En fest på jobbet"
+     "Pasta med sallad",
+     "Fisk med potatis",
+     "Soppa och bröd",
+     "Kött och ris"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På fredagsmys äter man något gott, till exempel tacos, hemma.",
-    "explanationJa": "{金曜日|きんようび}の{夜|よる}に{家|いえ}でおいしいものを{食|た}べてくつろぐことです。"
+    "correctIndex": 1,
+    "explanationSv": "I dag är det fisk med potatis.",
+    "explanationJa": "{今日|きょう}の{日替|ひが}わりは{魚|さかな}とじゃがいもです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko tycker om att äta tillsammans med andra.",
+    "focus": "detail",
+    "statementSv": "Kenjis mamma visar teceremoni för turister.",
     "correct": true,
-    "explanationSv": "Hon säger att mat smakar bäst i sällskap.",
-    "explanationJa": "{誰|だれ}かといっしょに{食|た}べるのがいちばんおいしいと{言|い}っています。"
+    "explanationSv": "Kenji berättar om sin mamma i Kyoto, som visar teceremoni för turister.",
+    "explanationJa": "ケンジのお{母|かあ}さんは{京都|きょうと}で{観光客|かんこうきゃく}に{茶道|さどう}を{見|み}せています。"
    }
   ],
   "factSources": [
    {
-    "text": "Elever i grundskolan ska erbjudas näringsriktiga skolmåltider utan kostnad.",
-    "source": "Skollagen (2010:800), 10 kap. 10 §",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "text": "Skolmaten är gratis för barn i grundskolan i Sverige.",
+    "source": "Skollagen 10 kap. 10 §",
+    "checked": "2026-12-16",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lunch och middag: vad man äter på jobbet och i skolan, när man äter middag i Sverige och i Japan, och svenska vanor som fredagsmys.",
+  "scenarioSv": "Ni pratar om var och när ni äter era måltider.",
   "discussionPoints": [
-   "Vad äter du till lunch en vanlig dag?",
-   "Hur fungerar skolmat i Japan jämfört med Sverige?",
-   "När äter du middag, och med vem?",
-   "Vad tycker du om idén med fredagsmys?"
+   "Var äter du lunch på vardagarna?",
+   "Hur var skolmaten när du var barn?",
+   "Vad tycker du är en balanserad måltid?",
+   "När äter man kvällsmat i Japan och i Sverige?"
   ]
  },
  "standard": 2
