@@ -1,18 +1,20 @@
 {
  "id": "m.differentialekvationer",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Differentialekvationer",
  "titleJa": "{微分方程式|びぶんほうていしき}",
- "descriptionSv": "Lär dig vad en differentialekvation är, hur ett riktningsfält visar lösningarna och skillnaden mellan allmän och partikulär lösning, med ett exempel om kaffe som svalnar.",
- "descriptionJa": "{微分方程式|びぶんほうていしき}とは{何|なに}か、{方向場|ほうこうば}が{解|かい}のようすをどう{示|しめ}すか、{一般解|いっぱんかい}と{特殊解|とくしゅかい}の{違|ちが}いを、{冷|さ}めていくコーヒーの{例|れい}で{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad en differentialekvation är, hur man väljer en enda lösning med ett känt startvärde och hur sådana ekvationer används för att beskriva tillväxt.",
+ "descriptionJa": "{微分方程式|びぶんほうていしき}とは{何|なに}か、わかっている{最初|さいしょ}の{値|あたい}を{使|つか}ってどう{解|かい}を1つに{決|き}めるか、そうした{方程式|ほうていしき}が{増加|ぞうか}を{表|あらわ}すのにどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T02",
  "tags": [
   "matematik",
-  "differentialekvationer"
+  "analys"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.bestamd-integral"
+ ],
  "related": [],
  "recommendedOrder": 3210.5061,
  "words": [
@@ -58,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "När kaffet svalnar",
+  "titleSv": "Ekvationer som beskriver förändring",
   "paragraphs": [
-   "Hiroshi och Elin gör ett projekt i matematik. De ska undersöka hur kaffe svalnar. Elin häller upp en kopp kaffe som är 80 grader, och Hiroshi sätter en termometer i koppen. Rumstemperaturen är 20 grader.",
-   "Var femte minut skriver de upp temperaturen. I början sjunker den snabbt, men sedan avtar förändringen. När kaffet är 60 grader varmare än rummet svalnar det mycket snabbare än när det bara är 10 grader varmare.",
-   "Läraren förklarar sambandet: hur snabbt kaffet svalnar är proportionellt mot skillnaden mellan kaffets och rummets temperatur. I varje ögonblick gäller alltså T′ = −k(T − 20). Det är en differentialekvation, eftersom den innehåller derivatan T′, alltså hur snabbt temperaturen ändras.",
-   "Med datorn ritar de ett riktningsfält. Strecken visar att alla kurvor närmar sig 20 grader i takt med att tiden går. Den allmänna lösningen innehåller en konstant C, så den ger en hel familj av kurvor.",
-   "Hiroshi och Elin vill ha den partikulära lösningen som passar just deras kaffe, alltså kurvan som börjar på 80 grader. De kontrollerar att funktionen uppfyller ekvationen och jämför lösningen med sina mätningar. – Bakterier som växer kan man beskriva på ett liknande sätt, säger läraren. Men då blir de fler och fler i stället för att närma sig ett värde."
+   "Innan man kan lösa differentialekvationer behöver man några metoder för att integrera. Med substitution byter man ut en del av uttrycket mot en ny variabel, till exempel u, så att uppgiften blir enklare. Partiell integration använder man när man ska integrera en produkt, till exempel x gånger sinus x.",
+   "En differentialekvation är en ekvation där lösningen är en funktion och där derivatan finns med. Ekvationen y′ = 2 säger att lutningen alltid är 2. Den allmänna lösningen är y = 2x + C. Den beskriver en hel familj av räta linjer, en för varje värde på C.",
+   "Ofta kan man inte lösa ekvationen exakt. Då kan en dator rita ett riktningsfält, med små streck som visar lutningen i varje punkt. Om man följer strecken ser man hur lösningarna går.",
+   "För att välja en enda lösning behöver man ett begynnelsevillkor, alltså ett värde som man känner till från början. Om y(0) = 3, blir den partikulära lösningen y = 2x + 3. I ett försök nollställer man därför klockan när man börjar mäta, så att starten blir t = 0.",
+   "Differentialekvationer används för att modellera förändring. En befolkning som växer med 2 procent per år kan beskrivas med y′ = 0,02y. Lösningen är en exponentialfunktion, och fördubblingstiden blir ungefär 35 år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vilken temperatur har rummet?",
+    "focus": "usage",
+    "promptSv": "Vilken metod använder man för att integrera x gånger sinus x?",
     "options": [
-     "20 grader",
-     "80 grader",
-     "60 grader",
-     "10 grader"
+     "Partiell integration",
+     "Substitution",
+     "Ett riktningsfält",
+     "Ett begynnelsevillkor"
     ],
     "correctIndex": 0,
-    "explanationSv": "Rumstemperaturen är 20 grader.",
-    "explanationJa": "{室温|しつおん}は 20{度|ど}です。"
+    "explanationSv": "Partiell integration använder man när man ska integrera en produkt, till exempel x gånger sinus x.",
+    "explanationJa": "x × sin x のような{積|せき}を{積分|せきぶん}するときは{部分積分|ぶぶんせきぶん}を{使|つか}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur ändras temperaturen efter en stund?",
+    "promptSv": "Vad är den allmänna lösningen till y′ = 2?",
     "options": [
-     "Den sjunker snabbare och snabbare",
-     "Förändringen avtar",
-     "Den börjar stiga",
-     "Den är samma hela tiden"
+     "y = 2x + C",
+     "y = 2x + 3",
+     "y = 2",
+     "y = 0,02y"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I början sjunker den snabbt, men sedan avtar förändringen.",
-    "explanationJa": "しばらくすると、{温度|おんど}の{変化|へんか}がゆっくりになります。"
+    "correctIndex": 0,
+    "explanationSv": "Den allmänna lösningen är y = 2x + C.",
+    "explanationJa": "y′ = 2 の{一般解|いっぱんかい}は y = 2x + C です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är T′ = −k(T − 20) en differentialekvation?",
-    "options": [
-     "Den har två lösningar",
-     "Den handlar om kaffe",
-     "Den har ett minustecken",
-     "Den innehåller derivatan, alltså hur snabbt temperaturen ändras"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… eftersom den innehåller derivatan T′, alltså hur snabbt temperaturen ändras.",
-    "explanationJa": "{温度|おんど}の{変化|へんか}の{速|はや}さを{表|あらわ}す{導関数|どうかんすう} T′ を{含|ふく}むからです。"
+    "focus": "detail",
+    "statementSv": "Ett riktningsfält visar lutningen i många punkter.",
+    "correct": true,
+    "explanationSv": "Då kan en dator rita ett riktningsfält, med små streck som visar lutningen i varje punkt.",
+    "explanationJa": "{方向場|ほうこうば}の{短|みじか}い{線|せん}は、それぞれの{点|てん}での{傾|かたむ}きを{示|しめ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den allmänna lösningen ger bara en enda kurva.",
-    "correct": false,
-    "explanationSv": "Den allmänna lösningen innehåller en konstant C, så den ger en hel familj av kurvor.",
-    "explanationJa": "{一般解|いっぱんかい}は{曲線|きょくせん}の{家族|かぞく}{全体|ぜんたい}を{表|あらわ}します。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Hiroshi och Elin söker den kurva som börjar på 80 grader.",
-    "correct": true,
-    "explanationSv": "… alltså kurvan som börjar på 80 grader.",
-    "explanationJa": "80{度|ど}から{始|はじ}まる{曲線|きょくせん}を{探|さが}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett föremål svalnar ungefär i proportion till temperaturskillnaden mot omgivningen: T′ = −k(T − T₀) (Newtons avsvalningslag).",
-    "source": "Encyclopaedia Britannica, uppslaget ”Newton’s law of cooling”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Utan ett begynnelsevillkor kan man välja en enda lösning.",
+    "correct": false,
+    "explanationSv": "För att välja en enda lösning behöver man ett begynnelsevillkor, alltså ett värde som man känner till från början.",
+    "explanationJa": "{解|かい}を1つに{決|き}めるには{初期条件|しょきじょうけん}が{必要|ひつよう}です。"
    },
    {
-    "text": "En differentialekvation innehåller en okänd funktion och dess derivator; den allmänna lösningen innehåller en godtycklig konstant.",
-    "source": "Nationalencyklopedin, uppslaget ”differentialekvation”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Hur lång är fördubblingstiden för en befolkning som växer med 2 procent per år?",
+    "options": [
+     "Ungefär 2 år",
+     "Ungefär 10 år",
+     "Ungefär 35 år",
+     "Ungefär 70 år"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Lösningen är en exponentialfunktion, och fördubblingstiden blir ungefär 35 år.",
+    "explanationJa": "{倍増時間|ばいぞうじかん}はおよそ35{年|ねん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker i vardagen som ändras snabbt i början och sedan långsammare.",
+  "scenarioSv": "Ni pratar om förändringar som man kan beskriva med matematik.",
   "discussionPoints": [
-   "Hur lång tid tar det innan ditt kaffe eller te har svalnat?",
-   "Kan du komma på något annat som avtar med tiden?",
-   "Vad kan man använda differentialekvationer till i samhället?",
-   "Tycker du att det är lättare att förstå en formel eller en bild, till exempel ett riktningsfält?"
+   "Vilka saker i samhället växer eller minskar med ungefär lika många procent varje år?",
+   "Hur skulle du modellera hur snabbt ett rykte sprids i en skola?",
+   "Varför tror du att man nollställer klockan innan man börjar ett försök?",
+   "Vilket av orden i dag var svårast att förstå? Hur skulle du förklara det?"
   ]
  },
  "standard": 2
