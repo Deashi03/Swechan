@@ -1,18 +1,21 @@
 {
  "id": "m.sol-och-manformorkelse",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sol- och månförmörkelse",
  "titleJa": "{日食|にっしょく}と{月食|げっしょく}",
- "descriptionSv": "Lär dig förklara hur sol- och månförmörkelser uppstår, skilja mellan totala, partiella och ringformiga förmörkelser och berätta hur man tittar på dem utan att skada ögonen.",
- "descriptionJa": "{日食|にっしょく}と{月食|げっしょく}が{起|お}こるしくみを{説明|せつめい}し、{皆既|かいき}・{部分|ぶぶん}・{金環|きんかん}の{違|ちが}いがわかるようになります。{目|め}を{傷|いた}めずに{観察|かんさつ}する{方法|ほうほう}についても{話|はな}せます。",
+ "descriptionSv": "Lär dig förklara hur sol- och månförmörkelser uppstår och beskriva skillnaden mellan olika slags solförmörkelser.",
+ "descriptionJa": "{日食|にっしょく}と{月食|げっしょく}がどのように{起|お}こるかを{説明|せつめい}し、いろいろな{種類|しゅるい}の{日食|にっしょく}の{違|ちが}いを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "månen",
+  "solen"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.manens-faser"
+ ],
  "related": [],
  "recommendedOrder": 3610.6349,
  "words": [
@@ -58,119 +61,93 @@
   }
  ],
  "reading": {
-  "titleSv": "När solen blir svart",
+  "titleSv": "När skuggor möts i rymden",
   "paragraphs": [
-   "En solförmörkelse inträffar när månen hamnar precis mellan solen och jorden. Månen skymmer då solskivan, och månens skugga faller på jorden. Det kan bara hända vid nymåne. En månförmörkelse inträffar i stället när jorden hamnar mellan solen och månen, så att jordens skugga faller på månen. Det kan bara hända vid fullmåne.",
-   "Skuggan från månen eller jorden har två delar. I den mörka kärnskuggan når inget direkt solljus fram. Runt den finns halvskuggan, där en del av solen fortfarande syns. Den som står i månens kärnskugga ser en total solförmörkelse. Den som står i halvskuggan ser bara en partiell solförmörkelse, där månen täcker en del av solen.",
-   "Under en total solförmörkelse mörknar himlen mitt på dagen, och man kan se solens korona som ett vitt sken runt den svarta månen. Om månen är lite längre bort från jorden än vanligt räcker den inte till för att täcka hela solen. Då blir solförmörkelsen ringformig, och en tunn ring av solljus lyser runt månen.",
-   "Kenji bodde i Tokyo 2012. – En morgon i maj såg vi en ringformig solförmörkelse, berättar han. Alla hade förmörkelseglasögon. Man får aldrig titta direkt på solen, inte ens när det mesta av den är täckt. I Sverige har Kenji sett en total månförmörkelse. Månen blev mörkt röd – en blodmåne.",
-   "Astronomer kan förutsäga både solförmörkelser och månförmörkelser många år i förväg. En månförmörkelse kan man se från hela nattsidan av jorden, men en total solförmörkelse syns bara i ett smalt område på jorden. På en och samma plats är den därför mycket sällsynt. I Japan väntas nästa totala solförmörkelse 2035."
+   "Månen snurrar ett varv runt sig själv på samma tid som den går ett varv runt jorden. Därför ser vi alltid samma sida av månen. Den andra sidan kallas månens baksida, och den kunde ingen människa se förrän en farkost flög runt månen 1959.",
+   "Ibland hamnar solen, månen och jorden på en rak linje. Om månen kommer mellan solen och jorden, blir det en solförmörkelse. Om jorden i stället kommer mellan solen och månen, faller jordens skugga på månen, och då blir det en månförmörkelse.",
+   "Eftersom solen är så stor, får skuggan två delar. I mitten finns kärnskuggan, dit inget solljus når fram. Runt den finns halvskuggan, där bara en del av ljuset kommer fram. Den som står i månens kärnskugga ser en total solförmörkelse. Då täcker månen hela solskivan, och himlen blir mörk mitt på dagen. Bara då kan man se solens korona, den del av solens atmosfär som ligger längst ut, som ett vitt sken runt den svarta månen.",
+   "Kärnskuggan är bara något hundratal kilometer bred. De flesta som ser en solförmörkelse står därför i halvskuggan och ser en partiell solförmörkelse, där månen bara täcker en del av solen. Ibland är månen lite längre bort än vanligt och ser mindre ut. Då kan den inte täcka hela solen, och solförmörkelsen blir ringformig. En lysande ring av solljus syns då runt månen. En sådan solförmörkelse kunde man se i Tokyo en morgon i maj 2012.",
+   "Under en solförmörkelse får man aldrig titta direkt på solen utan särskilda glasögon. Ögonen kan skadas för alltid. En månförmörkelse är däremot ofarlig att titta på. Månen blir då ofta mörkt röd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När kan en solförmörkelse inträffa?",
+    "promptSv": "Varför ser vi alltid samma sida av månen?",
     "options": [
-     "Vid fullmåne",
-     "Vid halvmåne",
-     "Vid nymåne",
-     "När som helst under månaden"
+     "Månen snurrar ett varv på samma tid som den går runt jorden",
+     "Månens baksida är alltid mörk",
+     "Jorden står stilla",
+     "Månen snurrar inte alls"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det kan bara hända vid nymåne.",
-    "explanationJa": "{日食|にっしょく}は{新月|しんげつ}のときにしか{起|お}こりません。"
+    "correctIndex": 0,
+    "explanationSv": "Månen snurrar ett varv runt sig själv på samma tid som den går ett varv runt jorden.",
+    "explanationJa": "{月|つき}は、{地球|ちきゅう}のまわりを{一周|いっしゅう}するのと{同|おな}じ{時間|じかん}で{一回|いっかい}{自転|じてん}するからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad ser den som står i månens halvskugga?",
+    "promptSv": "Vad händer vid en månförmörkelse?",
     "options": [
-     "En total solförmörkelse",
-     "En blodmåne",
-     "Solens korona",
-     "En partiell solförmörkelse"
+     "Månen kommer mellan solen och jorden",
+     "Månen täcker solskivan",
+     "Solens korona syns",
+     "Jordens skugga faller på månen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Den som står i halvskuggan ser bara en partiell solförmörkelse, där månen täcker en del av solen.",
-    "explanationJa": "{半影|はんえい}の{中|なか}にいる{人|ひと}には、{部分日食|ぶぶんにっしょく}だけが{見|み}えます。"
+    "explanationSv": "Om jorden i stället kommer mellan solen och månen, faller jordens skugga på månen, och då blir det en månförmörkelse.",
+    "explanationJa": "{月食|げっしょく}では、{地球|ちきゅう}の{影|かげ}が{月|つき}にかかります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Man kan se solens korona vid en partiell solförmörkelse.",
+    "correct": false,
+    "explanationSv": "Bara då kan man se solens korona, den del av solens atmosfär som ligger längst ut, som ett vitt sken runt den svarta månen.",
+    "explanationJa": "コロナが{見|み}えるのは、{月|つき}が{太陽|たいよう}を{完全|かんぜん}に{隠|かく}す{皆既日食|かいきにっしょく}のときだけです。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir en solförmörkelse ibland ringformig?",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför ser de flesta bara en partiell solförmörkelse?",
     "options": [
-     "Solen är större på sommaren",
-     "Månen är lite längre bort från jorden än vanligt",
-     "Jordens skugga faller på solen",
-     "Moln täcker mitten av solen"
+     "Månen är för liten",
+     "Kärnskuggan är smal, så de flesta står i halvskuggan",
+     "Solförmörkelser sker bara på natten",
+     "Halvskuggan är mörkare än kärnskuggan"
     ],
     "correctIndex": 1,
-    "explanationSv": "Om månen är lite längre bort från jorden än vanligt räcker den inte till för att täcka hela solen.",
-    "explanationJa": "{月|つき}がいつもより{少|すこ}し{遠|とお}いと、{太陽|たいよう}を{全部|ぜんぶ}{隠|かく}すことができないからです。"
+    "explanationSv": "De flesta som ser en solförmörkelse står därför i halvskuggan och ser en partiell solförmörkelse, där månen bara täcker en del av solen.",
+    "explanationJa": "{本影|ほんえい}はとても{狭|せま}いので、ほとんどの{人|ひと}は{半影|はんえい}の{中|なか}にいて{部分日食|ぶぶんにっしょく}を{見|み}ます。"
    },
    {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man kan titta direkt på solen när det mesta av den är täckt.",
-    "correct": false,
-    "explanationSv": "Man får aldrig titta direkt på solen, inte ens när det mesta av den är täckt.",
-    "explanationJa": "{太陽|たいよう}の{大部分|だいぶぶん}が{隠|かく}れていても、{直接|ちょくせつ}{見|み}てはいけません。"
-   },
-   {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Fler människor kan se en total månförmörkelse än en total solförmörkelse.",
-    "correct": true,
-    "explanationSv": "En månförmörkelse kan man se från hela nattsidan av jorden, men en total solförmörkelse syns bara i ett smalt område på jorden.",
-    "explanationJa": "{月食|げっしょく}は{地球|ちきゅう}の{夜|よる}の{側|がわ}{全体|ぜんたい}から{見|み}えますが、{皆既日食|かいきにっしょく}は{狭|せま}い{地域|ちいき}でしか{見|み}えません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En solförmörkelse kan bara inträffa vid nymåne och en månförmörkelse bara vid fullmåne, när solen, jorden och månen står nästan i linje.",
-    "source": "NASA, ”Eclipses”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid en ringformig solförmörkelse är månen så långt från jorden att den ser mindre ut än solskivan. Månens kärnskugga på jordytan är vid totala förmörkelser som regel högst några hundra kilometer bred.",
-    "source": "NASA, ”Eclipses”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En ringformig solförmörkelse syntes bland annat i Tokyo på morgonen den 21 maj 2012.",
-    "source": "Japans nationella astronomiska observatorium (NAOJ)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Nästa totala solförmörkelse som syns från Japans huvudöar väntas den 2 september 2035.",
-    "source": "Japans nationella astronomiska observatorium (NAOJ); NASA, ”Five Millennium Canon of Solar Eclipses”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Under en total månförmörkelse blir månen ofta mörkt röd, eftersom solljus bryts och färgas rött i jordens atmosfär. Koronan har en temperatur på över en miljon grader.",
-    "source": "NASA, ”Lunar Eclipses” och ”Sun: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "usage",
+    "promptSv": "Hur ser en ringformig solförmörkelse ut?",
+    "options": [
+     "Hela solen är svart",
+     "Månen blir röd",
+     "Solen ser ut som en halvmåne",
+     "En lysande ring av solljus syns runt månen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En lysande ring av solljus syns då runt månen.",
+    "explanationJa": "{金環日食|きんかんにっしょく}では、{月|つき}の{周|まわ}りに{太陽|たいよう}の{光|ひかり}の{輪|わ}が{見|み}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om förmörkelser och om ovanliga saker man har sett på himlen.",
+  "scenarioSv": "Ni pratar om sol- och månförmörkelser.",
   "discussionPoints": [
-   "Har du sett en sol- eller månförmörkelse? Var och när?",
-   "Skulle du resa långt för att se en total solförmörkelse?",
-   "Finns det gamla berättelser om förmörkelser där du kommer ifrån?",
-   "Vad är det mest sällsynta du har sett på himlen?"
+   "Har du sett en solförmörkelse eller en månförmörkelse? Var var du då?",
+   "Varför tror du att människor förr blev rädda för förmörkelser?",
+   "Skulle du resa långt för att se en total solförmörkelse? Varför?",
+   "Finns det gamla berättelser om förmörkelser i Japan?"
   ]
  },
  "standard": 2
