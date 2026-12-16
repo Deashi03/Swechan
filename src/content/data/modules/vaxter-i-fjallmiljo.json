@@ -1,18 +1,20 @@
 {
  "id": "m.vaxter-i-fjallmiljo",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Växter i fjällmiljö",
- "titleJa": "{高山|こうざん}の{植物|しょくぶつ}",
- "descriptionSv": "Lär dig hur växterna förändras när man går uppför ett fjäll, och hur fjällväxter klarar kyla, vind och en kort sommar.",
- "descriptionJa": "{北欧|ほくおう}の{山|やま}を{登|のぼ}るにつれて{植物|しょくぶつ}がどう{変|か}わるか、そして{高山植物|こうざんしょくぶつ}が{寒|さむ}さや{風|かぜ}、{短|みじか}い{夏|なつ}にどう{耐|た}えているかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Växter på fjäll och myrar",
+ "titleJa": "{高山|こうざん}と{湿原|しつげん}の{植物|しょくぶつ}",
+ "descriptionSv": "Lär dig beskriva hur växter har anpassat sig till kylan på fjället och till den blöta, näringsfattiga marken på myren.",
+ "descriptionJa": "{植物|しょくぶつ}が{高山|こうざん}の{寒|さむ}さや、{湿原|しつげん}のぬれた{養分|ようぶん}の{少|すく}ない{土地|とち}にどう{適応|てきおう}してきたかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T03",
  "tags": [
-  "växter",
-  "natur"
+  "botanik",
+  "fjäll"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.myrvegetation"
+ ],
  "related": [],
  "recommendedOrder": 2800.6481,
  "words": [
@@ -58,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Uppför fjället",
+  "titleSv": "Att överleva på fjället och på myren",
   "paragraphs": [
-   "Kenji kommer från Japan och har klättrat i de japanska bergen sedan han var barn. Nu vandrar han i fjällen i Sverige med sin svenska vän Anna. De börjar nere i dalen, där det växer skog.",
-   "Snart blir träden lägre. Det är fjällbjörkar, krokiga av vinden och snön. – Här går trädgränsen, säger Anna. I många andra berg i världen är det barrträd vid trädgränsen, men i Sverige är det björk. Ovanför trädgränsen kommer de ut på kalfjället. Där finns inga träd alls.",
-   "På kalfjället är alla växter lågväxta. Anna förklarar att fjällväxterna måste vara härdiga. Växtsäsongen är kort, det blåser mycket, och det kan bli frost mitt i juli. Nära marken är det lite varmare och mindre vind. Fjällheden är full av kråkbär och dvärgbjörk. Längs en bäck växer vide med silvergrå blad.",
-   "På en sluttning ligger det fortfarande snö fast det är juli. – Det är en snölega, säger Anna. Där smälter snön så sent att växterna bara har några veckor på sig. Lite längre bort lyser stora vita blommor. Det är fjällsippor. Kenji känner igen dem, för de växer också på berg i Japan.",
-   "Högst uppe bland stenarna, nästan vid toppen, hittar de en isranunkel. – Den växer högre upp än alla andra blommor i Sverige, säger Anna. Kenji tar ett foto. – Så liten, men så stark, säger han."
+   "Fjällen och myrarna är två av de svåraste miljöerna för växter i Sverige. På fjället är det kallt och blåsigt, och sommaren är kort. På myren är marken blöt och sur, och där finns lite näring. Ändå växer det många arter på båda ställena, eftersom de har anpassat sig.",
+   "En fjällväxt måste vara härdig. De flesta är låga och växer tätt mot marken, där vinden inte är så stark. Kråkbär är en av de vanligaste växterna på kalfjället. Den har små, hårda blad som liknar barr, och de svarta bären äts av fåglar. Vid bäckarna växer vide, som är låga buskar med smala blad.",
+   "Vissa fjällväxter har vackra blommor. Fjällsippan har stora vita blommor med en gul mitt, men den växer bara där marken är rik på kalk. Isranunkeln växer högre upp än nästan alla andra växter i Sverige, ända uppe vid snön. Dess vita blommor blir rosa när de blir gamla.",
+   "På myren är det brist på näring, särskilt på kväve. Sileshåret har löst problemet på ett ovanligt sätt: det är en köttätande växt. Bladen har röda hår med klibbiga droppar. När en liten insekt fastnar, böjer sig håren över den, och växten tar näring från insekten.",
+   "Två andra myrväxter känner man igen på lukten. Skvattram har vita blommor som luktar mycket starkt, och hela växten är giftig. Pors växer på blöt mark nära kusten, och dess blad luktar gott när man gnider dem. Förr använde man pors när man gjorde öl."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket träd växer vid trädgränsen i Sverige?",
+    "promptSv": "Varför växer de flesta fjällväxter tätt mot marken?",
     "options": [
-     "Barrträd",
-     "Vide",
-     "Ek",
-     "Fjällbjörk"
+     "Där finns mer kalk",
+     "Där är det blötare",
+     "Där är vinden inte så stark",
+     "Där kan de fånga insekter"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I många andra berg i världen är det barrträd vid trädgränsen, men i Sverige är det björk.",
-    "explanationJa": "スウェーデンではヤマカンバです。"
+    "correctIndex": 2,
+    "explanationSv": "De flesta är låga och växer tätt mot marken, där vinden inte är så stark.",
+    "explanationJa": "{高山植物|こうざんしょくぶつ}の{多|おお}くは{背|せ}が{低|ひく}く、{風|かぜ}があまり{強|つよ}くない{地面|じめん}の{近|ちか}くに{生|は}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är fjällväxterna lågväxta?",
-    "options": [
-     "De har för lite vatten",
-     "Renarna äter toppen",
-     "De vill gömma sig för människor",
-     "Nära marken är det varmare och mindre vind"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Nära marken är det lite varmare och mindre vind.",
-    "explanationJa": "{地面|じめん}の{近|ちか}くは{少|すこ}し{暖|あたた}かく、{風|かぜ}が{弱|よわ}いからです。"
+    "focus": "detail",
+    "statementSv": "Fjällsippan växer på all slags mark i fjällen.",
+    "correct": false,
+    "explanationSv": "Fjällsippan har stora vita blommor med en gul mitt, men den växer bara där marken är rik på kalk.",
+    "explanationJa": "チョウノスケソウは{石灰|せっかい}の{多|おお}い{土地|とち}にしか{生|は}えません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är en snölega?",
+    "focus": "inference",
+    "promptSv": "Varför fångar sileshåret insekter?",
     "options": [
-     "En sorts blomma",
-     "En bäck med vide",
-     "En väg uppför fjället",
-     "En plats där snön ligger kvar länge"
+     "Insekterna äter dess blad",
+     "Det vill skydda sina blommor",
+     "Det är för kallt på myren",
+     "Det är brist på näring på myren"
     ],
     "correctIndex": 3,
-    "explanationSv": "På en sluttning ligger det fortfarande snö fast det är juli. – Det är en snölega.",
-    "explanationJa": "7{月|がつ}になっても{雪|ゆき}が{残|のこ}っている{場所|ばしょ}です。"
+    "explanationSv": "På myren är det brist på näring, särskilt på kväve.",
+    "explanationJa": "{湿原|しつげん}には{養分|ようぶん}、とくに{窒素|ちっそ}が{足|た}りないので、{虫|むし}から{養分|ようぶん}を{取|と}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji har aldrig sett fjällsippor förut.",
-    "correct": false,
-    "explanationSv": "Kenji känner igen dem, för de växer också på berg i Japan.",
-    "explanationJa": "{日本|にほん}の{山|やま}にも{生|は}えているので、ケンジは{知|し}っていました。"
+    "focus": "usage",
+    "promptSv": "Vilken växt är giftig?",
+    "options": [
+     "Pors",
+     "Kråkbär",
+     "Skvattram",
+     "Vide"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Skvattram har vita blommor som luktar mycket starkt, och hela växten är giftig.",
+    "explanationJa": "イソツツジの{仲間|なかま}は{強|つよ}いにおいの{白|しろ}い{花|はな}を{咲|さ}かせ、{植物|しょくぶつ}{全体|ぜんたい}に{毒|どく}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Isranunkeln är en mycket härdig växt.",
+    "focus": "detail",
+    "statementSv": "Isranunkeln växer mycket högt upp på fjället.",
     "correct": true,
-    "explanationSv": "Den växer högre upp än alla andra blommor i Sverige … – Så liten, men så stark.",
-    "explanationJa": "もっとも{高|たか}いところに{生|は}えるので、とても{寒|さむ}さに{強|つよ}い{植物|しょくぶつ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I de svenska fjällen bildas trädgränsen av fjällbjörk (Betula pubescens ssp. czerepanovii), medan den i de flesta andra bergsområden, till exempel Alperna, bildas av barrträd; ovanför trädgränsen ligger kalfjället med fjällhedar av kråkbär, dvärgbjörk och lavar; i snölegor kan växtsäsongen vara bara några veckor.",
-    "source": "Naturvårdsverket, ”Fjäll”; Nationalencyklopedin, ”fjällvegetation”, ”trädgräns”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Isranunkel (Ranunculus glacialis) är den kärlväxt som växer högst upp i Sverige, nära Kebnekaises topp; fjällsippa (Dryas octopetala) har åtta kronblad, följer solen, växer på kalkrik mark och är Lapplands landskapsblomma; samma art (チョウノスケソウ) växer i Japans högfjäll.",
-    "source": "Den virtuella floran, Naturhistoriska riksmuseet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Isranunkeln växer högre upp än nästan alla andra växter i Sverige, ända uppe vid snön.",
+    "explanationJa": "{氷河|ひょうが}キンポウゲは、スウェーデンのほとんどどの{植物|しょくぶつ}よりも{高|たか}い{所|ところ}、{雪|ゆき}のすぐそばに{生|は}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fjäll, berg och växter som lever högt upp.",
+  "scenarioSv": "Ni pratar om växter i fjällen och på myrarna.",
   "discussionPoints": [
-   "Har du vandrat i fjällen i Sverige eller i bergen i Japan?",
-   "Vilka fjällväxter eller japanska 高山植物 känner du till?",
-   "Varför tror du att fjällväxter ofta har stora blommor?",
-   "Skulle du vilja se en snölega mitt i sommaren?"
+   "Har du vandrat i fjällen eller på en myr? Vilka växter såg du?",
+   "Vilka fjällväxter finns det i de japanska bergen?",
+   "Vad tycker du om köttätande växter?",
+   "Hur tror du att ett varmare klimat påverkar fjällväxterna?"
   ]
  },
  "standard": 2
