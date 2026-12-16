@@ -1,0 +1,155 @@
+{
+ "id": "m.frukost-med-specialkost",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Frukost med specialkost",
+ "titleJa": "{特別食|とくべつしょく}のある{朝食|ちょうしょく}",
+ "descriptionSv": "Lär dig fråga gäster om specialkost och allergier, läsa vad som står på förpackningar och prata om hur pigg du är på morgonen.",
+ "descriptionJa": "お{客|きゃく}さんに{特別食|とくべつしょく}やアレルギーについて{聞|き}き、{包装|ほうそう}の{表示|ひょうじ}を{読|よ}み、{朝|あさ}どのくらい{元気|げんき}かを{話|はな}せるようになります。",
+ "categoryId": "R01-A02-T03",
+ "tags": [
+  "mat"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.hogtidsmat-och-traditioner"
+ ],
+ "related": [],
+ "recommendedOrder": 5.608,
+ "words": [
+  {
+   "senseId": "s.skämta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.morgonpigg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.morgontrött.1",
+   "active": true
+  },
+  {
+   "senseId": "s.specialkost.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allergisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nötallergi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allergen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reaktion.2",
+   "active": true
+  },
+  {
+   "senseId": "s.gluten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.glutenfri.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Söndagsfrukost för alla",
+  "paragraphs": [
+   "Aiko och Erik har bjudit vänner på en sen frukost på söndag. Aiko är morgonpigg och står i köket redan klockan sju. Erik är morgontrött och kommer ut först vid nio, med håret åt alla håll.",
+   "Aiko har frågat gästerna om specialkost. Eriks syster Lisa tål inte gluten, så Aiko köper glutenfritt bröd och bakar en kaka med ris i stället för vete.",
+   "Kenji är allergisk mot nötter. Hans nötallergi är farlig, och han kan få en stark reaktion av bara lite nötter. Därför läser Aiko alla förpackningar noga. Allergener står med fet stil, så de är lätta att se.",
+   "På en påse med müsli står det att den kan innehålla nötter. – Den tar vi inte fram i dag, säger Aiko.",
+   "När gästerna kommer skämtar Erik: – Jag har varit vaken i en hel timme. Det är rekord på en söndag! Alla skrattar.",
+   "Bredvid varje rätt har Aiko skrivit en lapp om vad som finns i maten. Alla kan äta, och ingen behöver vara orolig."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vem är morgonpigg?",
+    "options": [
+     "Erik",
+     "Aiko",
+     "Lisa",
+     "Kenji"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Aiko är morgonpigg och står i köket redan klockan sju.",
+    "explanationJa": "アイコは{朝型|あさがた}で、7{時|じ}にはもう{台所|だいどころ}にいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Varför köper Aiko glutenfritt bröd?",
+    "options": [
+     "Kenji är allergisk mot nötter.",
+     "Lisa tål inte gluten.",
+     "Erik är morgontrött.",
+     "Det är billigare."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Eriks syster Lisa tål inte gluten, så Aiko köper glutenfritt bröd och bakar en kaka med ris i stället för vete.",
+    "explanationJa": "エリックの{妹|いもうと}のリサはグルテンを{受|う}けつけないので、アイコはグルテンフリーのパンを{買|か}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför står allergener med fet stil på förpackningar?",
+    "options": [
+     "För att de är billiga",
+     "För att de är glutenfria",
+     "Så att man lätt ser dem",
+     "För att de smakar gott"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Allergener står med fet stil, så de är lätta att se.",
+    "explanationJa": "アレルゲンは{太字|ふとじ}で{書|か}かれているので、すぐに{見|み}つけられます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Erik menar inte på allvar att en timme är rekord.",
+    "correct": true,
+    "explanationSv": "När gästerna kommer skämtar Erik: – Jag har varit vaken i en hel timme.",
+    "explanationJa": "エリックは{冗談|じょうだん}を{言|い}っているので、{本気|ほんき}ではありません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Aiko ställer fram müslin till Kenji.",
+    "correct": false,
+    "explanationSv": "– Den tar vi inte fram i dag, säger Aiko.",
+    "explanationJa": "ナッツが{入|はい}っているかもしれないので、アイコは{今日|きょう}はミューズリーを{出|だ}しません。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "De 14 allergener som anges i EU:s regler ska framhävas i ingrediensförteckningen, till exempel med fet stil.",
+    "source": "Förordning (EU) nr 1169/2011 om livsmedelsinformation, artikel 21 och bilaga II; Livsmedelsverket",
+    "checked": "2026-11-28",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om specialkost och allergier: vad man inte kan eller vill äta, hur man läser förpackningar, och om ni är morgonpigga eller morgontrötta.",
+  "discussionPoints": [
+   "Har du eller någon du känner en allergi?",
+   "Hur märker man allergener på förpackningar i Japan?",
+   "Vad tänker du på när du lagar mat till gäster?",
+   "Är du morgonpigg eller morgontrött?"
+  ]
+ },
+ "standard": 2
+}
