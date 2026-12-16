@@ -1,18 +1,20 @@
 {
  "id": "m.kop-och-konsumentskydd",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Köp och konsumentskydd",
- "titleJa": "{売買|ばいばい}と{消費者保護|しょうひしゃほご}",
- "descriptionSv": "Lär dig vilka rättigheter du har när en vara är felaktig, hur du reklamerar och vad du kan kräva av den som har sålt varan.",
- "descriptionJa": "{買|か}った{物|もの}に{欠陥|けっかん}があるときの{権利|けんり}、クレームの{申|もう}し{立|た}て{方|かた}、{売|う}り{手|て}に{何|なに}を{求|もと}められるかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Avtalsvillkor och konsumentskydd",
+ "titleJa": "{契約条件|けいやくじょうけん}と{消費者保護|しょうひしゃほご}",
+ "descriptionSv": "Lär dig förstå vad som gäller när ett avtal inte följs eller är orättvist, och vilket skydd du har när du köper något av ett företag.",
+ "descriptionJa": "{契約|けいやく}が{守|まも}られないときや{不公平|ふこうへい}なときにどうなるか、そして{会社|かいしゃ}から{物|もの}を{買|か}うときにどんな{保護|ほご}があるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T05",
  "tags": [
-  "juridik",
-  "köp"
+  "samhälle",
+  "juridik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.avtal-och-avtalsvillkor"
+ ],
  "related": [],
  "recommendedOrder": 1400.6171,
  "words": [
@@ -58,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Diskmaskinen som slutade fungera",
+  "titleSv": "Den svagare parten",
   "paragraphs": [
-   "Johan köpte en ny diskmaskin i en affär. Efter fjorton månader slutade den att fungera. Affären sa: – Tyvärr, garantin gällde bara ett år. Men Johan visste att Sverige har ett starkt konsumentskydd. När en konsument köper en vara av en näringsidkare gäller konsumentköplagen, och den ger reklamationsrätt i tre år.",
-   "Johan reklamerade diskmaskinen direkt. Eftersom felet visade sig inom två år räknas det som ett ursprungligt fel, om inte affären kan visa att Johan själv har förstört maskinen. Garantin är bara ett extra löfte från affären, och den tar inte bort det som lagen säger.",
-   "Affären måste nu avhjälpa felet, alltså laga diskmaskinen, eller göra en omleverans och ge Johan en ny maskin. Om affären inte gör något av det kan Johan få ett prisavdrag. Om felet är stort kan han till och med häva köpet och få tillbaka alla pengarna.",
-   "Johans syster Sara köpte en begagnad cykel av en privatperson på nätet. I annonsen stod det att cykeln såldes i befintligt skick. Då gäller inte konsumentköplagen, och Sara kan inte klaga på saker som hon borde ha sett. Men säljaren hade gömt ett dolt fel: ramen var trasig under färgen. För ett sådant fel kan säljaren ändå behöva betala.",
-   "Företag får inte heller använda vilseledande reklam. Konsumentverket kontrollerar att företagen följer lagen. Om en konsument och ett företag inte kommer överens kan konsumenten vända sig till ARN, som säger vad den tycker är rätt. Det kostar ingenting."
+   "Den som köper ett mobilabonnemang, tecknar en försäkring eller tar ett lån får nästan alltid ett standardavtal. Företaget har skrivit avtalet i förväg, och alla kunder får samma avtalsvillkor. Kunden kan inte ändra villkoren, utan bara säga ja eller nej. Därför är det viktigt att läsa dem innan man skriver under.",
+   "Om en part inte gör det som står i avtalet, till exempel inte betalar eller inte levererar i tid, är det ett avtalsbrott. Trots namnet är det inget som polisen arbetar med. Den andra parten kan i stället kräva ersättning eller avsluta avtalet.",
+   "Avtalslagen är en gammal svensk lag från 1915 som fortfarande gäller. Den beskriver hur avtal blir till och när ett avtal är ogiltigt, till exempel om någon har skrivit under på grund av en lögn. En viktig regel gäller villkor som är oskäliga, alltså så orättvisa mot den ena parten att de inte är rimliga. Då kan en domstol jämka villkoret, till exempel sänka en avgift, eller bestämma att det inte ska gälla alls.",
+   "En konsument som köper av en näringsidkare, alltså ett företag eller en person som säljer som sitt arbete, har dessutom ett särskilt starkt skydd. Tanken med konsumentskyddet är att konsumenten ofta vet mindre än företaget. Ett företag får därför inte ge konsumenten sämre villkor än lagen säger.",
+   "Konsumentköplagen säger vad som gäller när en vara är trasig eller kommer för sent. Om en ny diskmaskin går sönder kan köparen kräva att affären lagar den eller ger henne en ny. Men lagen gäller bara när man köper av en näringsidkare. Den som köper en begagnad cykel av en privatperson har ett mycket svagare skydd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge har Johan reklamationsrätt?",
+    "promptSv": "När kom avtalslagen?",
     "options": [
-     "I tre år",
-     "I ett år",
-     "I fjorton månader",
-     "I två månader"
+     "1975",
+     "1815",
+     "2015",
+     "1915"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… och den ger reklamationsrätt i tre år.",
-    "explanationJa": "3{年間|ねんかん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Avtalslagen är en gammal svensk lag från 1915 som fortfarande gäller.",
+    "explanationJa": "{契約法|けいやくほう}は1915{年|ねん}の{古|ふる}い{法律|ほうりつ}で、{今|いま}も{有効|ゆうこう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
-    "focus": "inference",
-    "statementSv": "Johan kan inte reklamera, eftersom garantin har gått ut.",
+    "focus": "detail",
+    "statementSv": "Polisen utreder avtalsbrott.",
     "correct": false,
-    "explanationSv": "Garantin är bara ett extra löfte från affären, och den tar inte bort det som lagen säger.",
-    "explanationJa": "{保証|ほしょう}が{切|き}れても、{法律|ほうりつ}による{権利|けんり}は{残|のこ}ります。"
+    "explanationSv": "Trots namnet är det inget som polisen arbetar med.",
+    "explanationJa": "{名前|なまえ}に「brott（{犯罪|はんざい}）」とありますが、{警察|けいさつ}が{扱|あつか}うものではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att affären gör en omleverans?",
+    "promptSv": "En domstol sänker en orimligt hög avgift i ett avtal. Vad gör domstolen med villkoret?",
     "options": [
-     "Affären lagar maskinen",
-     "Johan får betala mindre",
-     "Johan får tillbaka alla pengarna",
-     "Johan får en ny maskin"
+     "Levererar det",
+     "Bryter det",
+     "Skriver under det",
+     "Jämkar det"
     ],
     "correctIndex": 3,
-    "explanationSv": "… eller göra en omleverans och ge Johan en ny maskin.",
-    "explanationJa": "{新|あたら}しい{品物|しなもの}と{交換|こうかん}することです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför gäller inte konsumentköplagen när Sara köpte cykeln?",
-    "options": [
-     "Cykeln var för dyr",
-     "Hon köpte den på nätet",
-     "Cykeln hade ingen garanti",
-     "Hon köpte av en privatperson"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Johans syster Sara köpte en begagnad cykel av en privatperson på nätet.",
-    "explanationJa": "{個人|こじん}から{買|か}ったからです。"
+    "explanationSv": "Då kan en domstol jämka villkoret, till exempel sänka en avgift, eller bestämma att det inte ska gälla alls.",
+    "explanationJa": "{裁判所|さいばんしょ}が{条件|じょうけん}を{妥当|だとう}なものに{変|か}えることを「jämka」と{言|い}います。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Det kostar pengar att vända sig till ARN.",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Den som köper en cykel av sin granne har samma skydd som den som köper i en butik.",
     "correct": false,
-    "explanationSv": "Det kostar ingenting.",
-    "explanationJa": "ARNへの{申|もう}し{立|た}ては{無料|むりょう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Konsumentköplagen gäller köp av varor som en näringsidkare säljer till en konsument; avtalsvillkor som är sämre för konsumenten än lagen är utan verkan.",
-    "source": "Konsumentköplagen (2022:260)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Den som köper en begagnad cykel av en privatperson har ett mycket svagare skydd.",
+    "explanationJa": "{個人|こじん}から{中古|ちゅうこ}の{自転車|じてんしゃ}を{買|か}った{人|ひと}は、ずっと{弱|よわ}い{保護|ほご}しか{受|う}けられません。"
    },
    {
-    "text": "Konsumenten ska reklamera inom skälig tid efter att ha märkt felet; reklamation inom två månader är alltid i rätt tid. Reklamation senare än tre år efter att varan togs emot får inte åberopas. Ett fel som visar sig inom två år från leveransen antas ha funnits vid leveransen, om inte annat visas.",
-    "source": "Konsumentköplagen (2022:260); Konsumentverket, konsumentverket.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid fel kan konsumenten kräva avhjälpande eller omleverans, prisavdrag eller hävning (om felet är av väsentlig betydelse) samt skadestånd. En garanti från säljaren eller tillverkaren är ett frivilligt åtagande utöver lagens regler.",
-    "source": "Konsumentköplagen (2022:260)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid köp mellan privatpersoner gäller köplagen. Har varan sålts i befintligt skick är den ändå felaktig bland annat om säljaren har lämnat felaktiga uppgifter eller förtigit fel som han måste ha känt till (19 §).",
-    "source": "Köplagen (1990:931)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vilseledande marknadsföring är förbjuden (8–10 §§), och Konsumentverket utövar tillsyn.",
-    "source": "Marknadsföringslagen (2008:486)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Allmänna reklamationsnämnden (ARN) prövar avgiftsfritt tvister mellan konsumenter och näringsidkare och lämnar rekommendationer som inte är bindande.",
-    "source": "Allmänna reklamationsnämnden, arn.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är det viktigt att läsa ett standardavtal innan man skriver under?",
+    "options": [
+     "Man kan inte ändra villkoren",
+     "Det är alltid ogiltigt",
+     "Det gäller bara näringsidkare",
+     "Polisen kontrollerar det"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Kunden kan inte ändra villkoren, utan bara säga ja eller nej.",
+    "explanationJa": "{客|きゃく}は{条件|じょうけん}を{変|か}えられず、{受|う}け{入|い}れるか{断|ことわ}るかしかできません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att köpa saker och om dina rättigheter som konsument.",
+  "scenarioSv": "Ni pratar om avtal och om att handla som konsument.",
   "discussionPoints": [
-   "Har du någon gång reklamerat en vara? Vad hände?",
-   "Vilket är bäst när en vara är trasig: att få den lagad, att få en ny eller att få pengarna tillbaka?",
-   "Köper du begagnade saker av privatpersoner?",
-   "Har du sett reklam som du tycker är vilseledande?"
+   "Brukar du läsa avtalsvillkoren innan du säger ja? Varför eller varför inte?",
+   "Har du köpt något som gick sönder? Vad gjorde du då?",
+   "Är det rätt att konsumenter har ett starkare skydd än företag?",
+   "Hur skyddas konsumenter i Japan, tror du?"
   ]
  },
  "standard": 2
