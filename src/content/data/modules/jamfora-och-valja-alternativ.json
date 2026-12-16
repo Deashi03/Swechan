@@ -1,0 +1,148 @@
+{
+ "id": "m.jamfora-och-valja-alternativ",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Jämföra alternativ",
+ "titleJa": "{選択肢|せんたくし}を{比|くら}べる",
+ "descriptionSv": "Lär dig jämföra olika alternativ, säga vad som spelar roll för dig och förklara varför du väljer som du gör.",
+ "descriptionJa": "いくつかの{選択肢|せんたくし}を{比|くら}べ、{何|なに}が{大切|たいせつ}かを{言|い}い、なぜそれを{選|えら}ぶのかを{説明|せつめい}できるようになります。",
+ "categoryId": "R02-A05-T02",
+ "tags": [
+  "samtal",
+  "åsikter",
+  "val"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.tilltala-personer"
+ ],
+ "related": [],
+ "recommendedOrder": 1100.5186,
+ "words": [
+  {
+   "senseId": "s.valmöjlighet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.väga.2",
+   "active": true
+  },
+  {
+   "senseId": "s.väga-upp.2",
+   "active": true
+  },
+  {
+   "senseId": "s.lika-bra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mellanting.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spela-roll.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reservplan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.chansa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.trångsynt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vidsynt.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Till Göteborg",
+  "paragraphs": [
+   "Yuki och Jonas ska hälsa på en vän i Göteborg. De har flera valmöjligheter: tåg, buss, bil eller flyg. De vill väga alternativen mot varandra.",
+   "Jämfört med bussen är tåget dyrare, men det går snabbare. Flyget verkar snabbast, men det tar lång tid att åka till flygplatsen och vänta där. Med den tiden är flyget inte snabbare. – Då kan vi lika bra ta tåget, säger Jonas.",
+   "Bilen är ett mellanting: den är snabbare än bussen men billigare än flyget. Men då måste någon köra hela vägen. Jonas pappa tycker att bara bilen är bra. – Han är lite trångsynt, skrattar Jonas. Mamma är mer vidsynt och tar gärna tåget.",
+   "Fördelarna med tåget väger upp nackdelarna, tycker de. Priset spelar roll för Yuki, men inte för Jonas. – Huvudsaken är att vi kommer fram, säger han.",
+   "Till sist väljer de tåget. Om tåget inte går, tar de bussen. Det är deras reservplan. – Vi chansar inte, säger Yuki. Vi bokar biljetterna i dag."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilka valmöjligheter har Yuki och Jonas?",
+    "options": [
+     "Bara tåg och buss",
+     "Bil eller cykel",
+     "Bara flyg",
+     "Tåg, buss, bil eller flyg"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "De har flera valmöjligheter: tåg, buss, bil eller flyg.",
+    "explanationJa": "{電車|でんしゃ}、バス、{車|くるま}、{飛行機|ひこうき}という{選択肢|せんたくし}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "inference",
+    "promptSv": "Varför är flyget inte snabbare än tåget?",
+    "options": [
+     "Flyget är alltid sent.",
+     "Det finns inget flyg till Göteborg.",
+     "Det tar lång tid att åka till flygplatsen och vänta där.",
+     "Flyget är för dyrt."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Flyget verkar snabbast, men det tar lång tid att åka till flygplatsen och vänta där.",
+    "explanationJa": "{空港|くうこう}まで{行|い}って{待|ま}つのに{時間|じかん}がかかるので、{飛行機|ひこうき}は{速|はや}くありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför säger Jonas att hans pappa är trångsynt?",
+    "options": [
+     "Pappan tycker att bara bilen är bra.",
+     "Pappan ser dåligt.",
+     "Pappan tar gärna tåget.",
+     "Pappan vill flyga."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Jonas pappa tycker att bara bilen är bra.",
+    "explanationJa": "お{父|とう}さんは{車|くるま}だけがいいと{思|おも}っていて、ほかの{考|かんが}えを{受|う}け{入|い}れないからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Om tåget inte går, tar de bussen.",
+    "correct": true,
+    "explanationSv": "Om tåget inte går, tar de bussen.",
+    "explanationJa": "{電車|でんしゃ}が{走|はし}らなければ、バスに{乗|の}ります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Yuki vill vänta med att boka biljetterna.",
+    "correct": false,
+    "explanationSv": "– Vi chansar inte, säger Yuki.",
+    "explanationJa": "ユキは{危|あぶ}ない{橋|はし}を{渡|わた}りたくないので、{今日|きょう}{切符|きっぷ}を{予約|よやく}します。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur ni väljer mellan olika alternativ.",
+  "discussionPoints": [
+   "Hur reser du helst inom Sverige eller Japan? Varför?",
+   "Vad spelar störst roll för dig när du väljer: priset eller tiden?",
+   "Har du alltid en reservplan, eller chansar du ibland?",
+   "Hur kan man bli mer vidsynt?"
+  ]
+ },
+ "standard": 2
+}
