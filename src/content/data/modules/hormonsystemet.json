@@ -1,18 +1,20 @@
 {
  "id": "m.hormonsystemet",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hormonsystemet",
- "titleJa": "ホルモン{系|けい}",
- "descriptionSv": "Lär dig hur hormonerna styr kroppen. Du får veta vilka körtlar som gör hormoner, hur blodsockret hålls jämnt och hur hormoner påverkar stress, pubertet och sömn.",
- "descriptionJa": "ホルモンがどのように{体|からだ}を{調節|ちょうせつ}しているかを{学|まな}びます。どの{腺|せん}がホルモンをつくるか、{血糖|けっとう}がどのように{一定|いってい}に{保|たも}たれるか、そしてホルモンがストレスや{思春期|ししゅんき}、{睡眠|すいみん}にどう{影響|えいきょう}するかがわかるようになります。",
+ "titleJa": "{内分泌系|ないぶんぴつけい}",
+ "descriptionSv": "Lär dig förklara hur kroppen skickar signaler med nerver och hormoner, och vad några viktiga körtlar gör.",
+ "descriptionJa": "{体|からだ}が{神経|しんけい}とホルモンでどのように{信号|しんごう}を{送|おく}るか、そしていくつかの{大切|たいせつ}な{腺|せん}が{何|なに}をしているかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T05",
  "tags": [
   "biologi",
-  "fysiologi"
+  "kroppen"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nervimpulser"
+ ],
  "related": [],
  "recommendedOrder": 3510.6427,
  "words": [
@@ -58,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kroppens budbärare",
+  "titleSv": "Kroppens två signalsystem",
   "paragraphs": [
-   "Jonas läser biologi på komvux. I dag handlar lektionen om hormonsystemet. – Hormoner är kroppens budbärare, säger läraren. De utsöndras av körtlar och går med blodet till hela kroppen. Där påverkar de bara vissa celler.",
-   "Under hjärnan sitter hypofysen, en liten körtel som styr många andra körtlar. Den gör också tillväxthormon, som får barn att växa. På halsen sitter sköldkörteln. Dess hormoner styr ämnesomsättningen, alltså hur snabbt kroppen använder energi.",
-   "Ovanpå njurarna sitter binjurarna. När vi blir rädda eller stressade utsöndrar de adrenalin. Då slår hjärtat snabbare och vi blir redo att springa. – Det känner ni igen inför ett prov, säger läraren och skrattar.",
-   "Bukspottkörteln gör två hormoner som styr blodsockret. Efter en måltid utsöndras insulin, som sänker blodsockret. När man inte har ätit på länge utsöndras glukagon, som höjer det igen.",
-   "I puberteten börjar kroppen göra mer könshormoner, och då förändras den. Ett annat hormon, melatonin, gör oss sömniga när det blir mörkt och hjälper till att styra dygnsrytmen. – Starkt ljus från mobilen kan minska melatoninet. Därför är det bra att inte titta på mobilen sent på kvällen, säger läraren."
+   "Kroppen har två system för att skicka signaler. Nervsystemet är snabbt. Nervimpulser går från ögon, öron och hud till hjärnan och vidare ut till musklerna på en bråkdel av en sekund. Tiden från att man ser något till att man reagerar kallas reaktionstid. Hos en vuxen är den oftast ungefär en kvarts sekund, men den blir längre om man är trött. Om man sitter konstigt länge kan nerverna i benet få för lite blod, och då kan benet domna bort en stund.",
+   "Det andra systemet är hormonsystemet. Det består av körtlar, små organ som gör hormoner. Körtlarna utsöndrar hormonerna i blodet, och blodet för dem till hela kroppen. Därför verkar hormoner långsammare än nervimpulser, men effekten varar ofta längre.",
+   "Under hjärnan sitter hypofysen, som inte är större än en ärta. Den kallas ibland hormonsystemets chef, eftersom den skickar ut hormoner som säger åt andra körtlar vad de ska göra. Hypofysen gör också tillväxthormon, som får barn att växa. Det mesta görs på natten, när man sover djupt.",
+   "Sköldkörteln sitter framtill på halsen. Den bestämmer hur snabbt kroppen arbetar. Om den gör för lite hormon blir man trött och frusen. Ovanpå njurarna sitter två binjurar. De gör adrenalin, som gör kroppen redo att springa eller slåss när man blir rädd: hjärtat slår snabbare och man andas fortare.",
+   "Två hormoner från bukspottkörteln håller blodsockret jämnt. Insulin sänker blodsockret efter en måltid. Glukagon gör tvärtom: när man inte har ätit på länge, får det levern att släppa ut socker i blodet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur kommer hormonerna ut i kroppen?",
+    "promptSv": "Hur lång är reaktionstiden oftast hos en vuxen?",
     "options": [
-     "Längs nerverna",
-     "Genom luften",
-     "Med blodet",
-     "Med maten"
+     "Ungefär en sekund",
+     "Flera sekunder",
+     "Ungefär en kvarts sekund",
+     "En minut"
     ],
     "correctIndex": 2,
-    "explanationSv": "De utsöndras av körtlar och går med blodet till hela kroppen.",
-    "explanationJa": "{血液|けつえき}によって{運|はこ}ばれます。"
+    "explanationSv": "Hos en vuxen är den oftast ungefär en kvarts sekund, men den blir längre om man är trött.",
+    "explanationJa": "{大人|おとな}の{反応時間|はんのうじかん}はたいてい{約|やく}0.25{秒|びょう}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad styr sköldkörtelns hormoner?",
-    "options": [
-     "Dygnsrytmen",
-     "Blodsockret",
-     "Ämnesomsättningen",
-     "Puberteten"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Dess hormoner styr ämnesomsättningen, alltså hur snabbt kroppen använder energi.",
-    "explanationJa": "{代謝|たいしゃ}を{調節|ちょうせつ}します。"
+    "focus": "inference",
+    "statementSv": "Hormoner verkar snabbare än nervimpulser.",
+    "correct": false,
+    "explanationSv": "Därför verkar hormoner långsammare än nervimpulser, men effekten varar ofta längre.",
+    "explanationJa": "ホルモンは{血液|けつえき}で{運|はこ}ばれるので、{神経|しんけい}インパルスより{働|はたら}きがゆっくりです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad händer när binjurarna utsöndrar adrenalin?",
+    "focus": "detail",
+    "promptSv": "Var sitter binjurarna?",
     "options": [
-     "Vi blir sömniga",
-     "Blodsockret sjunker",
-     "Kroppen växer",
-     "Hjärtat slår snabbare"
+     "Framtill på halsen",
+     "Under hjärnan",
+     "Bredvid hjärtat",
+     "Ovanpå njurarna"
     ],
     "correctIndex": 3,
-    "explanationSv": "Då slår hjärtat snabbare och vi blir redo att springa.",
-    "explanationJa": "{心臓|しんぞう}の{鼓動|こどう}が{速|はや}くなります。"
+    "explanationSv": "Ovanpå njurarna sitter två binjurar.",
+    "explanationJa": "{副腎|ふくじん}は{腎臓|じんぞう}の{上|うえ}にあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Glukagon sänker blodsockret efter en måltid.",
-    "correct": false,
-    "explanationSv": "Efter en måltid utsöndras insulin, som sänker blodsockret. ... glukagon, som höjer det igen.",
-    "explanationJa": "{食後|しょくご}に{血糖|けっとう}を{下|さ}げるのはインスリンで、グルカゴンは{血糖|けっとう}を{上|あ}げます。"
+    "focus": "usage",
+    "promptSv": "Vilket hormon höjer blodsockret?",
+    "options": [
+     "Glukagon",
+     "Insulin",
+     "Adrenalin",
+     "Tillväxthormon"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Glukagon gör tvärtom: när man inte har ätit på länge, får det levern att släppa ut socker i blodet.",
+    "explanationJa": "グルカゴンは、{肝臓|かんぞう}から{血液|けつえき}に{糖|とう}を{出|だ}させて{血糖|けっとう}を{上|あ}げます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Starkt ljus från mobilen sent på kvällen kan störa sömnen.",
+    "focus": "detail",
+    "statementSv": "Det mesta tillväxthormonet görs på natten.",
     "correct": true,
-    "explanationSv": "Starkt ljus från mobilen kan minska melatoninet. Därför är det bra att inte titta på mobilen sent på kvällen.",
-    "explanationJa": "スマートフォンの{強|つよ}い{光|ひかり}はメラトニンを{減|へ}らすことがあるので、{夜|よる}{遅|おそ}くに{見|み}ないほうがいいのです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hormoner utsöndras av körtlar till blodet och verkar på de celler som har passande mottagare (receptorer).",
-    "source": "Nationalencyklopedin, uppslaget ”hormon”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hypofysen sitter under hjärnan, styr flera andra körtlar och gör tillväxthormon.",
-    "source": "Nationalencyklopedin, uppslaget ”hypofys”; 1177 Vårdguiden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sköldkörtelns hormoner styr ämnesomsättningen. Binjurarna utsöndrar adrenalin vid stress.",
-    "source": "1177 Vårdguiden, ”Sköldkörteln”; Nationalencyklopedin, uppslaget ”adrenalin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bukspottkörteln utsöndrar insulin, som sänker blodsockret, och glukagon, som höjer det, bland annat genom att få levern att släppa ut glukos.",
-    "source": "Nationalencyklopedin, uppslagen ”insulin” och ”glukagon”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Östrogen bildas främst i äggstockarna och testosteron främst i testiklarna. Båda finns hos alla människor.",
-    "source": "Nationalencyklopedin, uppslaget ”könshormoner”; 1177 Vårdguiden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Melatonin utsöndras när det blir mörkt. Starkt ljus på kvällen, också från skärmar, kan minska utsöndringen.",
-    "source": "1177 Vårdguiden, ”Sömn”; Nationalencyklopedin, uppslaget ”melatonin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Det mesta görs på natten, när man sover djupt.",
+    "explanationJa": "{成長|せいちょう}ホルモンのほとんどは、{夜|よる}の{深|ふか}い{眠|ねむ}りの{間|あいだ}につくられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hormoner och hur de påverkar oss i vardagen.",
+  "scenarioSv": "Ni pratar om kroppen och hur den reagerar.",
   "discussionPoints": [
-   "När har du känt adrenalinet i kroppen?",
-   "Hur skulle du förklara skillnaden mellan hormonsystemet och nervsystemet?",
-   "Vad gör du för att hålla en bra dygnsrytm?",
-   "Varför tror du att tonåringar ofta vill sova länge på morgonen?"
+   "När har du märkt att kroppen gör adrenalin, till exempel när du var rädd eller nervös?",
+   "Vad gör du när benet har domnat bort?",
+   "Varför tror du att reaktionstiden blir längre när man är trött?",
+   "Finns det ett japanskt ordspråk om att barn växer när de sover?"
   ]
  },
  "standard": 2
