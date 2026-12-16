@@ -1,19 +1,21 @@
 {
  "id": "m.fn-och-internationella-organisationer",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "FN och internationella organisationer",
- "titleJa": "{国連|こくれん}と{国際機関|こくさいきかん}",
- "descriptionSv": "Lär dig hur FN och andra internationella organisationer arbetar för fred, mänskliga rättigheter och hjälp till människor i nöd.",
- "descriptionJa": "{国連|こくれん}やほかの{国際機関|こくさいきかん}が、{平和|へいわ}、{人権|じんけん}、{困|こま}っている{人|ひと}たちへの{援助|えんじょ}のためにどのように{活動|かつどう}しているかを{学|まな}びます。",
+ "titleJa": "{国連|こくれん}と{国際機関|こっさいきかん}",
+ "descriptionSv": "Lär dig förklara hur FN är uppbyggt, vad generalförsamlingen och säkerhetsrådet gör och hur FN arbetar för fred och hjälp.",
+ "descriptionJa": "{国連|こくれん}のしくみ、{総会|そうかい}と{安全保障理事会|あんぜんほしょうりじかい}の{役割|やくわり}、そして{平和|へいわ}と{援助|えんじょ}のための{活動|かつどう}を{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T05",
  "tags": [
   "politik",
   "internationellt",
   "FN"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.sa-beslutar-eu"
+ ],
  "related": [],
  "recommendedOrder": 1300.5267,
  "words": [
@@ -59,125 +61,101 @@
   }
  ],
  "reading": {
-  "titleSv": "En organisation för hela världen",
+  "titleSv": "FN och världen",
   "paragraphs": [
-   "FN bildades 1945, efter andra världskriget. Tanken var att länderna skulle lösa sina konflikter genom samtal i stället för krig. I dag har FN 193 medlemsländer, och Sverige har varit med sedan 1946.",
-   "I generalförsamlingen har varje medlemsland en röst, oavsett om landet är stort eller litet. Säkerhetsrådet har ansvar för fred och säkerhet i världen. Det har 15 medlemmar, och fem av dem är permanenta. De fem är stormakter, bland andra USA, Kina och Frankrike, och de har vetorätt. Det betyder att ett enda av dem kan stoppa en resolution. FN:s arbete leds av en generalsekreterare.",
-   "FN har fredsbevarande personal i områden där det har varit krig. FN arbetar också för mänskliga rättigheter. År 1948 antog generalförsamlingen en förklaring om mänskliga rättigheter, som många länder sedan har byggt sina lagar på.",
-   "Många länder ger bistånd till fattiga länder, både direkt och genom FN. FN och olika hjälporganisationer hjälper också flyktingar som har lämnat sina hem.",
-   "Det finns många andra internationella organisationer, till exempel för handel, hälsa och arbete. De finns för att många problem är globala och inte kan lösas av ett land ensamt."
+   "FN bildades 1945, efter andra världskriget, för att länderna skulle kunna lösa sina konflikter utan krig. Sverige har varit medlem sedan 1946, och i dag är 193 länder medlemmar.",
+   "I generalförsamlingen möts alla medlemsländer, och varje land har en röst. Där antar länderna varje år många resolutioner om de stora frågorna i världen. De flesta av dem är inte bindande, men de visar vad världens länder tycker.",
+   "Säkerhetsrådet har ansvar för fred och säkerhet. Det har 15 medlemmar, och fem av dem är permanenta. Varje stormakt bland dem kan stoppa ett beslut. Säkerhetsrådet kan till exempel bestämma att länderna ska frysa tillgångar som en regering som har startat ett krig har utomlands.",
+   "FN:s generalsekreterare leder arbetet på FN:s kontor och talar för FN i världen. En svensk hade uppdraget på 1950-talet.",
+   "FN är inte överstatligt på samma sätt som EU, men det gör mycket praktiskt arbete. FN har fredsbevarande uppdrag i områden där det har varit krig, och FN ger bistånd till människor som har drabbats av katastrofer eller fattigdom."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför bildades FN?",
+    "promptSv": "När blev Sverige medlem i FN?",
     "options": [
-     "För att länderna skulle ha samma pengar",
-     "För att hjälpa Sverige",
-     "För att länderna skulle lösa konflikter utan krig",
-     "För att välja en ny regering"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Tanken var att länderna skulle lösa sina konflikter genom samtal i stället för krig.",
-    "explanationJa": "{国|くに}どうしが{戦争|せんそう}ではなく{話|はな}し{合|あ}いで{対立|たいりつ}を{解決|かいけつ}するためです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur många röster har varje land i generalförsamlingen?",
-    "options": [
-     "En",
-     "Två",
-     "Fem",
-     "Det beror på hur stort landet är"
+     "1946",
+     "1945",
+     "1950",
+     "1995"
     ],
     "correctIndex": 0,
-    "explanationSv": "I generalförsamlingen har varje medlemsland en röst …",
-    "explanationJa": "{各国|かっこく}が{一票|いっぴょう}ずつ{持|も}っています。"
+    "explanationSv": "Sverige har varit medlem sedan 1946, och i dag är 193 länder medlemmar.",
+    "explanationJa": "スウェーデンは1946{年|ねん}から{国連|こくれん}に{加盟|かめい}しています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Generalförsamlingens resolutioner är för det mesta bindande.",
+    "correct": false,
+    "explanationSv": "De flesta av dem är inte bindande, men de visar vad världens länder tycker.",
+    "explanationJa": "{総会|そうかい}の{決議|けつぎ}のほとんどは{拘束力|こうそくりょく}を{持|も}ちません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att de permanenta medlemmarna har vetorätt?",
+    "focus": "detail",
+    "promptSv": "Hur många av medlemmarna i säkerhetsrådet är permanenta?",
     "options": [
-     "Ett av dem kan ensamt stoppa ett beslut",
-     "De får alltid sitta i säkerhetsrådet",
-     "De betalar mest till FN",
-     "De väljer generalsekreteraren ensamma"
+     "Femton",
+     "Fem",
+     "Tio",
+     "Alla"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det betyder att ett enda av dem kan stoppa en resolution.",
-    "explanationJa": "{一国|いっこく}だけで{決議|けつぎ}を{止|と}めることができます。"
+    "correctIndex": 1,
+    "explanationSv": "Det har 15 medlemmar, och fem av dem är permanenta.",
+    "explanationJa": "15か{国|こく}のうち5か{国|こく}が{常任理事国|じょうにんりじこく}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sverige blev medlem i FN 1995.",
-    "correct": false,
-    "explanationSv": "… och Sverige har varit med sedan 1946.",
-    "explanationJa": "スウェーデンは1946{年|ねん}から{加盟|かめい}しています。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att frysa tillgångar?",
+    "options": [
+     "Att pengarna ges som bistånd",
+     "Att pengarna inte får användas eller flyttas",
+     "Att pengarna delas ut till folket",
+     "Att pengarna flyttas till FN"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Säkerhetsrådet kan till exempel bestämma att länderna ska frysa tillgångar som en regering som har startat ett krig har utomlands.",
+    "explanationJa": "{資産|しさん}を{凍結|とうけつ}すると、そのお{金|かね}は{使|つか}ったり{動|うご}かしたりできなくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Enligt texten behövs internationella organisationer eftersom många problem gäller hela världen.",
+    "statementSv": "FN arbetar både med fred och med hjälp till människor som behöver det.",
     "correct": true,
-    "explanationSv": "De finns för att många problem är globala och inte kan lösas av ett land ensamt.",
-    "explanationJa": "{多|おお}くの{問題|もんだい}が{地球規模|ちきゅうきぼ}だからです。"
+    "explanationSv": "FN har fredsbevarande uppdrag i områden där det har varit krig, och FN ger bistånd till människor som har drabbats av katastrofer eller fattigdom.",
+    "explanationJa": "{国連|こくれん}は{平和維持|へいわいじ}の{任務|にんむ}を{行|おこな}い、{困|こま}っている{人|ひと}に{援助|えんじょ}もしています。"
    }
   ],
   "factSources": [
    {
-    "text": "FN bildades 1945 och har 193 medlemsländer; Sverige blev medlem 1946.",
-    "source": "fn.se (Svenska FN-förbundet); regeringen.se",
-    "checked": "2026-12-02",
+    "text": "FN har 193 medlemsländer; Sverige medlem sedan 1946",
+    "source": "Förenta nationerna (un.org) / Svenska FN-förbundet",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    },
    {
-    "text": "I generalförsamlingen har varje medlemsland en röst; säkerhetsrådet har 15 medlemmar, varav fem permanenta med vetorätt (USA, Kina, Frankrike, Ryssland och Storbritannien).",
-    "source": "FN-stadgan, artikel 18, 23 och 27; fn.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Generalsekreteraren utses av generalförsamlingen på rekommendation av säkerhetsrådet; Dag Hammarskjöld var generalsekreterare 1953–1961.",
-    "source": "FN-stadgan, artikel 97; fn.se",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Generalförsamlingen antog den allmänna förklaringen om de mänskliga rättigheterna 1948.",
-    "source": "fn.se; regeringen.se",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige har deltagit i FN:s fredsbevarande insatser sedan 1950-talet.",
-    "source": "forsvarsmakten.se; fn.se",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige var invald medlem i FN:s säkerhetsråd 2017–2018.",
-    "source": "regeringen.se",
-    "checked": "2026-12-02",
+    "text": "Dag Hammarskjöld var FN:s generalsekreterare 1953–1961",
+    "source": "Förenta nationerna (un.org)",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om FN och om andra internationella organisationer.",
+  "scenarioSv": "Du och en vän diskuterar en nyhet om att säkerhetsrådet inte kunde komma överens.",
   "discussionPoints": [
-   "Vad vet du om FN sedan tidigare?",
-   "Är det rättvist att bara fem länder har vetorätt?",
-   "Ska rika länder ge mer bistånd? Varför?",
-   "Vilket globalt problem tycker du är viktigast att lösa?"
+   "Är det rättvist att fem länder kan stoppa ett beslut i säkerhetsrådet?",
+   "Borde FN ha mer makt över länderna? Varför eller varför inte?",
+   "Vilket arbete i FN tycker du är viktigast?",
+   "Ska rika länder ge mer bistånd till fattiga länder?"
   ]
  },
  "standard": 2
