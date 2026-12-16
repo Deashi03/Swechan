@@ -1,19 +1,21 @@
 {
  "id": "m.laboratorieanalyser",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Laboratorieanalyser",
- "titleJa": "{研究所|けんきゅうじょ}での{分析|ぶんせき}",
- "descriptionSv": "Lär dig vad som händer med fynd och prover efter utgrävningen. Du får veta vad en osteolog ser i ett skelett, vad DNA- och isotopanalyser kan berätta om en människa och hur frön och pollen visar vad man odlade.",
- "descriptionJa": "{発掘|はっくつ}の{後|あと}、{遺物|いぶつ}やサンプルがどうなるかを{学|まな}びます。{骨|ほね}の{専門家|せんもんか}が{骨格|こっかく}から{何|なに}を{読|よ}み{取|と}るか、DNA{分析|ぶんせき}や{同位体|どういたい}{分析|ぶんせき}で{人|ひと}について{何|なに}がわかるか、そして{種|たね}や{花粉|かふん}から{何|なに}が{育|そだ}てられていたかがどうわかるのかを{学|まな}びます。",
+ "titleJa": "{研究室|けんきゅうしつ}での{分析|ぶんせき}",
+ "descriptionSv": "Lär dig hur arkeologer använder laboratoriet för att förstå människor som levde förr. Du kan förklara vad olika analyser av ben, jord och växter kan visa, och hur fynd tillsammans ger en bild av livet för länge sedan.",
+ "descriptionJa": "{考古学者|こうこがくしゃ}が{研究室|けんきゅうしつ}を{使|つか}って、{昔|むかし}の{人々|ひとびと}をどのように{理解|りかい}するかを{学|まな}びます。{骨|ほね}、{土|つち}、{植物|しょくぶつ}のさまざまな{分析|ぶんせき}で{何|なに}がわかるか、そして{発見物|はっけんぶつ}を{合|あ}わせると{昔|むかし}の{暮|く}らしがどう{見|み}えてくるかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A05-T01",
  "tags": [
   "arkeologi",
-  "kulturarv",
-  "laboratorium"
+  "metod",
+  "naturvetenskap"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.dokumentation-i-falt"
+ ],
  "related": [],
  "recommendedOrder": 2300.6204,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "I laboratoriet",
   "paragraphs": [
-   "När fältarbetet är slut börjar nästa del av arbetet. Prover och fynd skickas till ett laboratorium för analys. – Mycket av det vi vet om tiden innan människor kunde skriva kommer faktiskt härifrån, säger osteologen Maria.",
-   "Maria undersöker skelettet från gården. Hon ser att det var en kvinna på omkring fyrtio år. Röntgen visar att hon bröt armen som barn. Sedan tar Maria ett prov från en tand för DNA-analys. Hon har handskar och mask, eftersom man lätt kan kontaminera provet.",
-   "Laboratoriet gör också en isotopanalys av tanden. Den visar sammansättningen av olika ämnen och kan säga något om kvinnans kost och ursprung. Svaret är spännande: hon växte troligen upp långt från gården.",
-   "I ett annat rum analyserar Johan jord. Vid provtagningen tog arkeologerna jord från varje lager. Johan letar efter förkolnade frön och andra makrofossil. Han hittar mest korn, och det visar vad människorna på gården odlade.",
-   "I jorden från den gamla sjön finns också pollen. En pollenanalys visar vilka växter som fanns runt gården. När pollen från träd minskar och pollen från gräs och korn ökar, vet man att människorna har börjat odla mer."
+   "När fältarbetet är slut börjar nästa del av arbetet. Arkeologerna har grävt ut lämningarna av en gård från järnåldern: spår av ett långhus, en grav och en gammal sjö. Prover och fynd skickas till ett laboratorium. – Mycket av det vi vet om tiden innan människor kunde skriva kommer faktiskt härifrån, säger osteologen Maria.",
+   "Maria undersöker skelettet från graven. Hon ser att det var en kvinna på omkring fyrtio år. Röntgen visar att hon bröt armen som barn. Sedan tar Maria ett prov från en tand för DNA-analys. Hon har handskar och mask, eftersom man lätt kan kontaminera provet med sitt eget DNA.",
+   "Laboratoriet gör också en isotopanalys av tanden. Den kan säga något om vad kvinnan åt och var hon växte upp. Svaret är spännande: hon växte troligen upp långt från gården. Kanske gifte hon sig och flyttade dit som ung.",
+   "I ett annat rum analyserar Johan jord. Arkeologerna tog jord från varje lager när de grävde. Johan letar efter förkolnade frön och andra makrofossil. Han hittar mest korn, och det visar vad människorna på gården odlade. I jorden från den gamla sjön finns också pollen. En pollenanalys visar vilka växter som fanns runt gården. När pollen från träd minskar och pollen från gräs och korn ökar, vet man att människorna har börjat odla mer.",
+   "Till sist ser forskarna på den materiella kulturen: krukor, redskap och smycken från gården. Ett smycke av glas från södra Europa vittnar om att familjen hade kontakt med andra länder. Tillsammans ger fynden och analyserna en bild av livet på gården för länge sedan."
   ],
   "questions": [
    {
@@ -86,7 +88,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför har Maria handskar och mask?",
     "options": [
      "För att det är kallt i rummet",
@@ -95,8 +97,8 @@
      "För att hon är förkyld"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon har handskar och mask, eftersom man lätt kan kontaminera provet.",
-    "explanationJa": "サンプルを{汚染|おせん}しないためです。"
+    "explanationSv": "Hon har handskar och mask, eftersom man lätt kan kontaminera provet med sitt eget DNA.",
+    "explanationJa": "{自分|じぶん}のDNAでサンプルを{汚染|おせん}しないためです。"
    },
    {
     "kind": "choice",
@@ -107,11 +109,11 @@
      "Vad kvinnan hette",
      "Vilken färg hennes kläder hade",
      "Hur gammalt huset var",
-     "Kost och ursprung"
+     "Vad kvinnan åt och var hon växte upp"
     ],
     "correctIndex": 3,
-    "explanationSv": "Den visar sammansättningen av olika ämnen och kan säga något om kvinnans kost och ursprung.",
-    "explanationJa": "{食生活|しょくせいかつ}や{出身|しゅっしん}についてわかります。"
+    "explanationSv": "Den kan säga något om vad kvinnan åt och var hon växte upp.",
+    "explanationJa": "{何|なに}を{食|た}べていたか、どこで{育|そだ}ったかがわかります。"
    },
    {
     "kind": "truefalse",
@@ -120,40 +122,26 @@
     "statementSv": "Johan letar efter förkolnade frön i jorden.",
     "correct": true,
     "explanationSv": "Johan letar efter förkolnade frön och andra makrofossil.",
-    "explanationJa": "ヨハンは{炭化|たんか}した{種|たね}を{探|さが}しています。"
+    "explanationJa": "ヨハンは{炭化|たんか}した{種|たね}などを{探|さが}しています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kvinnan växte troligen upp på samma gård där hennes grav finns.",
+    "statementSv": "Glassmycket visar att familjen bara hade kontakt med sina grannar.",
     "correct": false,
-    "explanationSv": "Svaret är spännande: hon växte troligen upp långt från gården.",
-    "explanationJa": "{彼女|かのじょ}はおそらく{農場|のうじょう}から{遠|とお}く{離|はな}れた{場所|ばしょ}で{育|そだ}ちました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Strontium- och syreisotoper i tandemaljen speglar miljön där en person växte upp, och kol- och kväveisotoper i ben speglar kosten.",
-    "source": "Nationalencyklopedin, ”isotopanalys”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Pollen bevaras väl i syrefattig miljö som sjösediment och torv. Pollenanalys används för att följa hur landskap och odling har förändrats.",
-    "source": "Nationalencyklopedin, ”pollenanalys”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Ett smycke av glas från södra Europa vittnar om att familjen hade kontakt med andra länder.",
+    "explanationJa": "{南|みなみ}ヨーロッパのガラスの{装飾品|そうしょくひん}は、{家族|かぞく}が{外国|がいこく}と{交流|こうりゅう}していたことを{物語|ものがた}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad forskare kan ta reda på i ett laboratorium.",
+  "scenarioSv": "Ni pratar om hur forskare i ett laboratorium kan berätta om människor som levde för länge sedan.",
   "discussionPoints": [
-   "Vilken analys tycker du är mest spännande, och varför?",
-   "Vad skulle en isotopanalys av dina tänder kunna visa?",
-   "Är det rätt att göra DNA-analyser av människor som dog för länge sedan?",
-   "Vad tror du att framtidens arkeologer kan lära sig av vår mat?"
+   "Vilken av analyserna i texten tycker du är mest spännande? Varför?",
+   "Vad skulle du vilja veta om en människa som levde för tusen år sedan?",
+   "Vad tror du att din egen materiella kultur kommer att vittna om i framtiden?",
+   "Är det rätt att undersöka skelett från gamla gravar? Varför eller varför inte?"
   ]
  },
  "standard": 2
