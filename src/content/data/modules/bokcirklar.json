@@ -1,19 +1,21 @@
 {
  "id": "m.bokcirklar",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Bokcirklar",
- "titleJa": "{読書会|どくしょかい}",
- "descriptionSv": "Hur man är med i en bokcirkel: att berätta hur man har läst boken, att diskutera handlingen och olika tolkningar, och att tipsa andra om böcker. Du lär dig också tala om att bjuda in en författare.",
- "descriptionJa": "{読書会|どくしょかい}に{参加|さんか}するための{言葉|ことば}を{学|まな}びます。どのように{本|ほん}を{読|よ}んだかを{伝|つた}え、{筋|すじ}やさまざまな{解釈|かいしゃく}について{話|はな}し{合|あ}い、{人|ひと}に{本|ほん}をすすめられるようになります。また、{作家|さっか}を{招|まね}くことについても{話|はな}せるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Bokcirkel och workshop på biblioteket",
+ "titleJa": "{図書館|としょかん}の{読書会|どくしょかい}とワークショップ",
+ "descriptionSv": "Lär dig prata om en bok som du har läst, tipsa andra om böcker och förstå information om kurser och sista anmälningsdag.",
+ "descriptionJa": "{読|よ}んだ{本|ほん}について{話|はな}し、ほかの{人|ひと}に{本|ほん}をすすめ、{講座|こうざ}や{申込締切日|もうしこみしめきりび}についての{案内|あんない}がわかるようになります。",
  "categoryId": "R08-A05-T06",
  "tags": [
-  "hobby",
   "fritid",
-  "läsa"
+  "böcker",
+  "kurser"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.strategi-i-datorspel"
+ ],
  "related": [],
  "recommendedOrder": 4710.5089,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Bokcirkeln på fredagar",
   "paragraphs": [
-   "Aiko är med i en bokcirkel med fem vänner. De träffas den första fredagen i varje månad, och varje gång är det någon annans tur att välja bok. Den här gången har Yuki valt en japansk roman som har kommit ut på svenska.",
-   "Alla har läst boken på olika sätt. Karin har lånat den på biblioteket och läst ett kapitel varje kväll. Sara har lyssnat på den som ljudbok i bilen. Aiko har sträckläst den på en söndag. Bara Lars har inte läst ut den. – Jag har femtio sidor kvar, säger han. Berätta inte hur den slutar!",
-   "Yuki är samtalsledare den här kvällen. Först vill hon läsa högt en sida som hon tycker mycket om. Sedan diskuterar de handlingen och huvudpersonen. Karin och Aiko har helt olika tolkning av slutet. – Hon är lycklig till slut, säger Karin. – Nej, hon är ensam, säger Aiko. Alla har haft en stark läsupplevelse, men inte samma.",
-   "Efter en timme går de över till fika och boktips. Sara rekommenderar en svensk deckare, och Aiko tipsar om en japansk författare som skriver korta noveller. – Hon kommer faktiskt till Sverige i april, säger Yuki.",
-   "Då får Lars en idé: – Vi kan ordna en författarkväll tillsammans med biblioteket! Alla tycker att det är en bra idé. Yuki lovar att skriva till förlaget, och Karin ska prata med bibliotekarien. Planeringen fortsätter nästa fredag."
+   "Aiko är med i en bokcirkel med fem vänner. De träffas den första fredagen i varje månad, och varje gång är det någon annans tur att välja bok. Den här gången har Yuki valt en japansk bok som har kommit ut på svenska.",
+   "Alla har läst boken på olika sätt. Karin har lånat den på biblioteket och läst ett kapitel varje kväll. Sara har lyssnat på den som ljudbok i bilen. Bara Lars har inte läst ut den. – Jag har femtio sidor kvar, säger han. Berätta inte hur den slutar!",
+   "Karin och Aiko tycker helt olika om slutet. Först tar Karin övertaget i diskussionen, för hon har skrivit ner många bra exempel. Men sedan läser Aiko högt en sida på japanska och förklarar vad orden egentligen betyder, och då håller flera med henne.",
+   "Efter en timme går de över till fika och boktips. Aiko tipsar om en japansk författare som kommer till Sverige i april. Lars får en idé: – Vi kan ordna en författarkväll tillsammans med biblioteket!",
+   "Karin har också läst på bibliotekets hemsida. Där finns en helgkurs i att skriva, och på lördagen är det en workshop en halvdag, från tio till ett. Man arbetar i smågrupper och får hjälp av en författare. Sista anmälningsdag är på måndag, så Aiko och Yuki anmäler sig redan samma kväll."
   ],
   "questions": [
    {
@@ -75,13 +77,13 @@
     "promptSv": "Hur har Sara läst boken?",
     "options": [
      "Hon har lånat den på biblioteket",
-     "Hon har sträckläst den",
+     "Hon har läst den på japanska",
      "Hon har inte läst den",
      "Hon har lyssnat på den som ljudbok"
     ],
     "correctIndex": 3,
     "explanationSv": "Sara har lyssnat på den som ljudbok i bilen.",
-    "explanationJa": "オーディオブックで{聞|き}きました。"
+    "explanationJa": "サラは{車|くるま}の{中|なか}でオーディオブックとして{聞|き}きました。"
    },
    {
     "kind": "choice",
@@ -89,57 +91,57 @@
     "focus": "detail",
     "promptSv": "Vad har Lars inte gjort?",
     "options": [
-     "Köpt boken",
      "Valt bok",
+     "Fikat",
      "Läst ut boken",
-     "Fikat"
+     "Lånat boken"
     ],
     "correctIndex": 2,
     "explanationSv": "Bara Lars har inte läst ut den.",
-    "explanationJa": "まだ{本|ほん}を{読|よ}み{終|お}えていません。"
+    "explanationJa": "ラーシュだけがまだ{本|ほん}を{読|よ}み{終|お}えていません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är Karin och Aiko oense om?",
+    "focus": "usage",
+    "promptSv": "Varför tar Karin övertaget i diskussionen först?",
     "options": [
-     "Hur man ska tolka slutet",
-     "Vem som ska välja nästa bok",
-     "Vilken dag de ska träffas",
-     "Om boken är för lång"
+     "Hon pratar högst",
+     "Hon har skrivit ner många bra exempel",
+     "Hon har valt boken",
+     "Hon kan japanska"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Karin och Aiko har helt olika tolkning av slutet.",
-    "explanationJa": "{結末|けつまつ}の{解釈|かいしゃく}がまったく{違|ちが}います。"
+    "correctIndex": 1,
+    "explanationSv": "Först tar Karin övertaget i diskussionen, för hon har skrivit ner många bra exempel.",
+    "explanationJa": "カリンはいい{例|れい}をたくさん{書|か}き{出|だ}していたので、{最初|さいしょ}は{議論|ぎろん}で{優位|ゆうい}に{立|た}ちます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Aiko tipsar om en svensk deckare.",
+    "statementSv": "På workshopen arbetar man ensam hela tiden.",
     "correct": false,
-    "explanationSv": "Sara rekommenderar en svensk deckare, och Aiko tipsar om en japansk författare som skriver korta noveller.",
-    "explanationJa": "スウェーデンの{推理小説|すいりしょうせつ}をすすめたのはサラです。"
+    "explanationSv": "Man arbetar i smågrupper och får hjälp av en författare.",
+    "explanationJa": "ワークショップでは{少人数|しょうにんずう}のグループで{作業|さぎょう}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Bokcirkeln vill samarbeta med biblioteket.",
+    "statementSv": "Aiko och Yuki anmäler sig i tid.",
     "correct": true,
-    "explanationSv": "– Vi kan ordna en författarkväll tillsammans med biblioteket!",
-    "explanationJa": "{図書館|としょかん}といっしょに{作家|さっか}の{夜|よる}を{開|ひら}こうとしています。"
+    "explanationSv": "Sista anmälningsdag är på måndag, så Aiko och Yuki anmäler sig redan samma kväll.",
+    "explanationJa": "{締|し}め{切|き}りは{月曜日|げつようび}ですが、アイコとユキはその{日|ひ}の{夜|よる}のうちに{申|もう}し{込|こ}みます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att läsa böcker och träffas i en bokcirkel.",
+  "scenarioSv": "Ni pratar om att läsa böcker och gå på kurser på fritiden.",
   "discussionPoints": [
    "Har du varit med i en bokcirkel? Hur gick det till?",
-   "Läser du hellre en bok, lånar en på biblioteket eller lyssnar på en ljudbok?",
-   "Har du sträckläst en bok? Vilken?",
-   "Vilken japansk författare skulle du vilja tipsa svenska läsare om?"
+   "Kan du tipsa om en bra bok från Japan eller Sverige?",
+   "Vilken workshop eller helgkurs skulle du vilja gå?",
+   "Lånar du böcker på biblioteket eller köper du dem?"
   ]
  },
  "standard": 2
