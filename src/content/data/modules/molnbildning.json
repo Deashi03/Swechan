@@ -1,16 +1,16 @@
 {
  "id": "m.molnbildning",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Molnbildning",
- "titleJa": "{雲|くも}のでき{方|かた}",
- "descriptionSv": "Lär dig hur ett moln blir till: vad som får luften att stiga, varför den svalnar och hur vattenångan blir till droppar och iskristaller.",
- "descriptionJa": "{雲|くも}がどのようにできるか、つまり{何|なに}が{空気|くうき}を{上|あ}げるのか、{空気|くうき}がなぜ{冷|ひ}えるのか、そして{水蒸気|すいじょうき}がどのように{水滴|すいてき}や{氷|こおり}の{結晶|けっしょう}になるのかを{学|まな}びます。",
+ "titleJa": "{雲|くも}の{発生|はっせい}",
+ "descriptionSv": "Lär dig förklara hur luften cirkulerar runt jorden, varför vinden böjer av och hur moln bildas av droppar och iskristaller.",
+ "descriptionJa": "{地球|ちきゅう}のまわりで{空気|くうき}がどのように{循環|じゅんかん}するか、なぜ{風|かぜ}がそれるのか、そして{雲|くも}が{水滴|すいてき}や{氷晶|ひょうしょう}からどのようにできるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T02",
  "tags": [
-  "natur",
-  "väder",
-  "atmosfären"
+  "meteorologi",
+  "moln",
+  "vind"
  ],
  "level": "B2",
  "prerequisites": [],
@@ -59,113 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur ett moln blir till",
+  "titleSv": "Hur luften rör sig och moln bildas",
   "paragraphs": [
-   "Ett moln ser ut som något mjukt och tjockt, men det är bara vatten. Hur går molnbildningen till? Allt börjar med vattenånga, som finns i luften även när himlen är klar.",
-   "När luft stiger uppåt, blir lufttrycket runt den lägre. Luften utvidgar sig och svalnar, ungefär en grad för varje hundra meter. Till slut har den svalnat så mycket att den blir mättad. Då börjar vattenångan att kondensera.",
-   "Men vattenångan kan inte bli till droppar hur som helst. Den behöver små partiklar att samlas på, till exempel damm, sot eller salt från havet. De kallas kondensationskärnor. Runt varje kärna växer en liten molndroppe. Den är så liten och lätt att den kan sväva i luften. Högt uppe, där det är mycket kallt, blir det iskristaller i stället.",
-   "Vad får då luften att stiga? Det kan vara en uppvind när vinden blåser mot en sluttning och luften måste upp över berget. Det kan också vara termik: solen värmer marken, och varm luft stiger som stora bubblor. Fåglar och segelflygplan använder termiken för att komma högre upp.",
-   "Molnbasen, alltså molnets undre del, är ofta platt. Det beror på att luften blir mättad ungefär på samma höjd. Om luften blir mättad redan nere vid marken, blir det inte ett moln på himlen, utan dimma."
+   "Solen värmer jorden olika mycket. Vid ekvatorn är det varmt, och där stiger luften. Längre norrut och söderut sjunker den igen. På så sätt cirkulerar luften i stora hjul på båda halvkloten.",
+   "Nära marken strömmar luft in mot ekvatorn i stället för den luft som har stigit. Det är passadvindarna. De blåser nästan hela året åt samma håll, och förr seglade skeppen med dem över Atlanten.",
+   "Men vinden blåser inte rakt. Eftersom jorden snurrar, böjer vinden av åt höger på norra halvklotet och åt vänster på södra. Det kallas corioliseffekten. Därför kommer passadvinden från nordost på norra halvklotet. Corioliseffekten gör också att luften rör sig i en stor virvel runt ett lågtryck.",
+   "När luft stiger blir den kallare. Kall luft kan inte hålla lika mycket vattenånga som varm luft, så en del av ångan blir till vatten. Men vattenånga har svårt att bli droppar i helt ren luft. Den behöver en kondensationskärna, till exempel ett litet korn av damm, sot eller salt från havet. Så börjar molnbildningen.",
+   "Ett moln består av miljarder molndroppar. En molndroppe är så liten och lätt att den kan sväva i luften. Högt uppe, där det är mycket kallt, består molnen i stället av iskristaller. Först när många droppar eller kristaller slår sig ihop blir de så tunga att de faller som regn eller snö."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad måste det finnas i luften för att det ska kunna bildas moln?",
+    "promptSv": "Var stiger den varma luften?",
     "options": [
-     "Kväve",
-     "Koldioxid",
-     "Argon",
-     "Vattenånga"
+     "Längst norrut",
+     "Över Atlanten",
+     "Över bergen",
+     "Vid ekvatorn"
     ],
     "correctIndex": 3,
-    "explanationSv": "Allt börjar med vattenånga, som finns i luften även när himlen är klar.",
-    "explanationJa": "{水蒸気|すいじょうき}が{必要|ひつよう}です。"
+    "explanationSv": "Vid ekvatorn är det varmt, och där stiger luften.",
+    "explanationJa": "{赤道|せきどう}は{暖|あたた}かいので、そこで{空気|くうき}が{上|のぼ}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför svalnar luften när den stiger?",
+    "focus": "detail",
+    "promptSv": "Varifrån kommer passadvinden på norra halvklotet?",
     "options": [
-     "Solen värmer den",
-     "Den blandas med havsvatten",
-     "Den blir mättad",
-     "Lufttrycket blir lägre och luften utvidgar sig"
+     "Från sydost",
+     "Från väster",
+     "Från söder",
+     "Från nordost"
     ],
     "correctIndex": 3,
-    "explanationSv": "När luft stiger uppåt, blir lufttrycket runt den lägre. Luften utvidgar sig och svalnar …",
-    "explanationJa": "{気圧|きあつ}が{下|さ}がって{空気|くうき}が{膨張|ぼうちょう}するからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är en kondensationskärna?",
-    "options": [
-     "En stor regndroppe",
-     "Mitten av ett moln",
-     "En liten partikel som vattenånga samlas på",
-     "En sorts vind"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Den behöver små partiklar att samlas på … De kallas kondensationskärnor.",
-    "explanationJa": "{水蒸気|すいじょうき}が{集|あつ}まる{小|ちい}さな{粒子|りゅうし}です。"
+    "explanationSv": "Därför kommer passadvinden från nordost på norra halvklotet.",
+    "explanationJa": "{北半球|きたはんきゅう}では、{貿易風|ぼうえきふう}は{北東|ほくとう}から{吹|ふ}きます。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Högt uppe, där det är mycket kallt, kan moln bestå av iskristaller.",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Om jorden inte snurrade skulle vinden blåsa mer rakt.",
     "correct": true,
-    "explanationSv": "Högt uppe, där det är mycket kallt, blir det iskristaller i stället.",
-    "explanationJa": "{寒|さむ}い{高|たか}いところでは{氷晶|ひょうしょう}になります。"
+    "explanationSv": "Eftersom jorden snurrar, böjer vinden av åt höger på norra halvklotet och åt vänster på södra.",
+    "explanationJa": "{風|かぜ}がそれるのは{地球|ちきゅう}が{回|まわ}っているからです。{回|まわ}っていなければ、{風|かぜ}はもっとまっすぐ{吹|ふ}くはずです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad kallas den lilla partikel som en molndroppe börjar växa på?",
+    "options": [
+     "Iskristall",
+     "Virvel",
+     "Halvklot",
+     "Kondensationskärna"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den behöver en kondensationskärna, till exempel ett litet korn av damm, sot eller salt från havet.",
+    "explanationJa": "{雲粒|くもつぶ}ができ{始|はじ}める{小|ちい}さな{粒子|りゅうし}を「kondensationskärna（{凝結核|ぎょうけつかく}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Dimma är ett slags moln nere vid marken.",
-    "correct": true,
-    "explanationSv": "Om luften blir mättad redan nere vid marken, blir det … dimma.",
-    "explanationJa": "{地面|じめん}の{近|ちか}くで{飽和|ほうわ}すると{霧|きり}になります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Stigande luft utvidgar sig och kyls av, omkring 1 °C per 100 m så länge den inte är mättad. När daggpunkten nås kondenserar vattenångan på kondensationskärnor som salt, damm och sot.",
-    "source": "SMHI Kunskapsbanken, ”Moln”; NOAA National Weather Service, ”JetStream: Clouds”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En molndroppe är omkring 0,01–0,02 mm i diameter, ungefär hundra gånger mindre än en vanlig regndroppe (1–2 mm).",
-    "source": "Encyclopaedia Britannica, ”cloud”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Moln på hög höjd, där temperaturen är långt under noll, består av iskristaller.",
-    "source": "SMHI Kunskapsbanken, ”Moln”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Luft lyfts bland annat genom termik, när solen värmer marken, och när vinden tvingar luften upp längs ett berg. Dimma är moln som bildas vid marken.",
-    "source": "SMHI Kunskapsbanken, ”Olika sorters dimma”; Encyclopaedia Britannica, ”fog”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "En molndroppe är så tung att den faller direkt som regn.",
+    "correct": false,
+    "explanationSv": "En molndroppe är så liten och lätt att den kan sväva i luften.",
+    "explanationJa": "{雲粒|くもつぶ}はとても{小|ちい}さくて{軽|かる}いので、{空中|くうちゅう}に{浮|う}かんでいられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om moln och om hur de bildas.",
+  "scenarioSv": "Ni pratar om vind, moln och väder.",
   "discussionPoints": [
-   "Brukar du titta på molnen? Vad ser du då?",
-   "Har du sett moln bildas över ett berg?",
-   "Skulle du vilja flyga ett segelflygplan?",
-   "Har du gått i dimma? Hur kändes det?"
+   "Vilka sorters moln brukar du se där du bor?",
+   "Hur märker man att det blir molnbildning en varm sommardag?",
+   "Har du varit på södra halvklotet? Vad var annorlunda?",
+   "Varför tror du att passadvindarna var viktiga förr?"
   ]
  },
  "standard": 2
