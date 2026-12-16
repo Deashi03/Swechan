@@ -1,19 +1,21 @@
 {
  "id": "m.handboll",
  "contentVersion": 2,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Handboll",
  "titleJa": "ハンドボール",
- "descriptionSv": "Att följa och tala om en handbollsmatch: hur spelarna rör sig med bollen, hur man lurar försvaret och tar sig till mål, vad målvakten gör och vilka regler som gäller när någon bryter mot dem.",
- "descriptionJa": "ハンドボールについて{話|はな}す：ボールの{投|な}げ{方|かた}、{捕|と}り{方|かた}、パスのしかた、ゴールキーパーの{役割|やくわり}、フェイントや{速攻|そっこう}とは{何|なに}か、そして{歩数|ほすう}、ゴールエリア、{退場|たいじょう}についてのルールを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta om en handbollsmatch och förklara de viktigaste reglerna.",
+ "descriptionJa": "ハンドボールの{試合|しあい}について{話|はな}し、{大切|たいせつ}なルールを{説明|せつめい}できるようになります。",
  "categoryId": "R08-A04-T03",
  "tags": [
+  "fritid",
   "sport",
-  "bollsport",
-  "fritid"
+  "lagsport"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.karate"
+ ],
  "related": [],
  "recommendedOrder": 4610.5126,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Handboll med Karin",
   "paragraphs": [
-   "Yuki har bott i Göteborg i ett år. Hennes kollega Karin spelar handboll i en klubb, och en söndag går Yuki till idrottshallen för att se henne spela. Läktaren är full av publik, och många har med sig barn.",
-   "Handboll går fort. Spelarna springer, passar och fångar bollen hela tiden. Karin förklarar en regel i pausen: man får bara ta tre steg med bollen och hålla den i tre sekunder. Sedan måste man dribbla den, passa eller skjuta. Karin visar också linjen runt målgården. Där får bara målvakten vara.",
+   "Yuki har bott i Göteborg i ett år. Hennes kollega Karin spelar handboll i en klubb, och en söndag går Yuki till idrottshallen för att se henne spela. Läktaren är full av människor, och många har med sig barn.",
+   "Handboll går fort. Spelarna springer, passar och fångar bollen hela tiden. Karin förklarar en regel i pausen: man får bara ta tre steg med bollen och hålla den i tre sekunder. Sedan måste man studsa den, passa eller skjuta. Karin visar också linjen runt målgården. Där får bara målvakten vara.",
    "Karin gör två mål. Det första är ett hoppskott högt över försvaret. Det andra kommer efter en fint, när målvakten tror att hon ska passa. Men det andra lagets målvakt är också bra och gör flera räddningar. En gång tar Karin fyra steg med bollen, och domaren ger det andra laget frikast.",
-   "I andra halvlek får en spelare i Karins lag två minuters utvisning. Laget spelar med en spelare mindre, men de klarar sig. Strax efter tar de bollen och går i kontring. Karin får en lång passning och kastar in bollen i mål.",
-   "Efter matchen säger Yuki att det påminner om handboll i Japan, fast publiken här är större. – Kom och träna med oss, säger Karin. Vi har en grupp för vuxna som vill börja."
+   "I andra halvlek får en spelare i Karins lag två minuters utvisning. Laget spelar med en spelare mindre, men de klarar sig. Strax efter tar de bollen och springer snabbt mot det andra målet. Karin får en lång passning och kastar in bollen i mål.",
+   "Efter matchen säger Yuki att det påminner om handboll i skolan i Japan, fast här kommer fler och tittar. – Kom och träna med oss, säger Karin. Vi har en grupp för vuxna som vill börja."
   ],
   "questions": [
    {
@@ -80,8 +82,8 @@
      "Utomhus vid havet"
     ],
     "correctIndex": 2,
-    "explanationSv": "… en söndag går Yuki till idrottshallen för att se henne spela.",
-    "explanationJa": "{体育館|たいいくかん}で{試合|しあい}をします。"
+    "explanationSv": "Hennes kollega Karin spelar handboll i en klubb, och en söndag går Yuki till idrottshallen för att se henne spela.",
+    "explanationJa": "カリンの{試合|しあい}は{体育館|たいいくかん}で{行|おこな}われます。"
    },
    {
     "kind": "choice",
@@ -95,8 +97,8 @@
      "Tre"
     ],
     "correctIndex": 3,
-    "explanationSv": "… man får bara ta tre steg med bollen …",
-    "explanationJa": "{三歩|さんぽ}までです。"
+    "explanationSv": "Karin förklarar en regel i pausen: man får bara ta tre steg med bollen och hålla den i tre sekunder.",
+    "explanationJa": "ボールを{持|も}って{歩|ある}けるのは3{歩|ほ}までです。"
    },
    {
     "kind": "choice",
@@ -111,61 +113,35 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Det andra kommer efter en fint, när målvakten tror att hon ska passa.",
-    "explanationJa": "ゴールキーパーがだまされて、カリンがゴールを{決|き}めます。"
+    "explanationJa": "キーパーがフェイントに{引|ひ}っかかり、カリンはゴールを{決|き}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "inference",
     "statementSv": "Laget spelar med en spelare mindre i två minuter.",
     "correct": true,
-    "explanationSv": "… får en spelare i Karins lag två minuters utvisning. Laget spelar med en spelare mindre …",
-    "explanationJa": "{二分間|にふんかん}の{退場|たいじょう}で、{一人|ひとり}{少|すく}なくなります。"
+    "explanationSv": "Laget spelar med en spelare mindre, men de klarar sig.",
+    "explanationJa": "{退場|たいじょう}の2{分間|ふんかん}、チームは{一人|ひとり}{少|すく}ない{人数|にんずう}でプレーします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
+    "focus": "detail",
     "statementSv": "Karins klubb har bara lag för barn.",
     "correct": false,
     "explanationSv": "Vi har en grupp för vuxna som vill börja.",
-    "explanationJa": "{大人|おとな}の{初心者|しょしんしゃ}のグループもあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En spelare med bollen får ta högst tre steg och hålla bollen i högst tre sekunder.",
-    "source": "Svenska Handbollförbundet, Handbollens spelregler (regel 7)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En utvisning i handboll gäller två minuter, och laget spelar då med en spelare mindre.",
-    "source": "Svenska Handbollförbundet, Handbollens spelregler (regel 16)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Bara målvakten får vara i målgården, området innanför målgårdslinjen sex meter från målet.",
-    "source": "Svenska Handbollförbundet, Handbollens spelregler (regel 1 och 6)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ett handbollslag har sju spelare på planen, och vuxna spelar två halvlekar på 30 minuter.",
-    "source": "Svenska Handbollförbundet, Handbollens spelregler (regel 2 och 4)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
+    "explanationJa": "クラブには、これから{始|はじ}めたい{大人|おとな}のためのグループもあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om handboll och om att titta på en match i en hall.",
+  "scenarioSv": "Ni pratar om handboll och andra lagsporter.",
   "discussionPoints": [
-   "Har du spelat handboll? Är det en stor sport i Japan?",
-   "Vad är svårast i handboll, tycker du: att kasta, att fånga eller att stå i mål?",
-   "Varför tror du att det finns en regel om tre steg och tre sekunder?",
-   "Vill du hellre titta på sport hemma eller på läktaren? Varför?"
+   "Har du spelat handboll eller sett en match?",
+   "Vilka lagsporter är populära i Japan och i Sverige?",
+   "Vad tycker du om reglerna i handboll?",
+   "Skulle du vilja börja spela i en grupp för vuxna?"
   ]
  },
  "standard": 2
