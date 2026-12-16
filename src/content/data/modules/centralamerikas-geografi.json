@@ -1,11 +1,11 @@
 {
  "id": "m.centralamerikas-geografi",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Centralamerikas geografi",
  "titleJa": "{中央|ちゅうおう}アメリカの{地理|ちり}",
- "descriptionSv": "Du lär dig hur Centralamerikas natur ser ut, med vulkaner, molnskog och korallrev, varför det ofta kommer jordbävningar där och hur Panamakanalen fungerar.",
- "descriptionJa": "{火山|かざん}、{雲霧林|うんむりん}、サンゴ{礁|しょう}など{中央|ちゅうおう}アメリカの{自然|しぜん}について{学|まな}び、なぜ{地震|じしん}が{多|おお}いのか、パナマ{運河|うんが}がどう{働|はたら}くのかがわかるようになります。",
+ "descriptionSv": "Lär dig om naturen i Centralamerika, från vulkaner och molnskog till Panamakanalen, och om Anderna längre söderut.",
+ "descriptionJa": "{火山|かざん}や{雲霧林|うんむりん}からパナマ{運河|うんが}まで、{中央|ちゅうおう}アメリカの{自然|しぜん}と、さらに{南|みなみ}のアンデス{山脈|さんみゃく}について{学|まな}びます。",
  "categoryId": "R05-A06-T05",
  "tags": [
   "geografi",
@@ -13,7 +13,9 @@
   "Centralamerika"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nordamerikas-naturregioner"
+ ],
  "related": [],
  "recommendedOrder": 3000.6467,
  "words": [
@@ -59,48 +61,33 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett smalt land mellan två hav",
+  "titleSv": "Mellan två hav",
   "paragraphs": [
    "Centralamerika är den smala delen av Amerika mellan Mexiko och Colombia. Hela området är ett långt näs mellan Nordamerika och Sydamerika. På ena sidan ligger Stilla havet och på den andra Atlanten.",
-   "Längs kusten mot Stilla havet finns en lång rad vulkaner. Centralamerika ligger i Eldringen, och därför kommer det ofta jordbävningar. Jorden runt vulkanerna är bra att odla i, och i bergen finns många kaffeodlingar.",
-   "Högt uppe i bergen växer molnskog. Där är luften sval och fuktig, och molnen ligger ofta mellan träden. I skogarna lever färgglada fåglar, till exempel tukaner. Längre ner, på kustslätterna, är det tropiskt och varmt. På många platser är det regntid ungefär från maj till oktober och torrtid resten av året.",
-   "I norr ligger Yucatanhalvön. Den är platt och har nästan inga floder. Vattnet rinner i stället under marken, och på många ställen har marken rasat ner så att det har blivit slukhål. Längs kusten finns mangroveskogar, och utanför Belize ligger ett av världens största korallrev.",
-   "Det smalaste stället är i Panama. Där byggde man Panamakanalen, som öppnade 1914. I kanalen finns slussar. De lyfter fartygen ungefär 26 meter upp till en sjö och sänker dem sedan igen på andra sidan. Så slipper fartygen åka runt hela Sydamerika."
+   "Längs kusten mot Stilla havet finns en lång rad vulkaner. Jorden runt vulkanerna är bra att odla i, och i bergen finns många kaffeodlingar. Högt uppe i bergen växer molnskog. Där är luften sval och fuktig, och molnen ligger ofta mellan träden. I skogarna lever färgglada fåglar, till exempel tukaner.",
+   "I norr ligger Yucatanhalvön. Den är platt och har nästan inga floder. Vattnet rinner i stället under marken, och på många ställen har marken rasat ner så att det har blivit slukhål.",
+   "Det smalaste stället är i Panama. Där byggde man Panamakanalen, som öppnade 1914. I kanalen finns slussar. De lyfter fartygen ungefär 26 meter upp till en sjö och sänker dem sedan igen på andra sidan. Så slipper fartygen åka runt hela Sydamerika.",
+   "Söder om Panama börjar Sydamerika, och längs hela västkusten går Anderna. Det är världens längsta bergskedja på land, ungefär 7 000 kilometer lång. Det högsta berget är Aconcagua i Argentina, nästan 7 000 meter högt. Högt uppe mellan Peru och Bolivia ligger Titicacasjön, cirka 3 800 meter över havet. Den som reser dit direkt från kusten kan lätt få höjdsjuka, eftersom luften har mindre syre så högt upp."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför kommer det ofta jordbävningar i Centralamerika?",
-    "options": [
-     "Det regnar mycket",
-     "Området ligger i Eldringen",
-     "Det finns många kaffeodlingar",
-     "Landet är platt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Centralamerika ligger i Eldringen, och därför kommer det ofta jordbävningar.",
-    "explanationJa": "{環太平洋火山帯|かんたいへいようかざんたい}にあるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Var växer molnskog?",
+    "promptSv": "Vad finns det många av i bergen i Centralamerika?",
     "options": [
-     "På kustslätterna",
-     "Högt uppe i bergen",
-     "På Yucatanhalvön",
-     "Under marken"
+     "Kaffeodlingar",
+     "Slukhål",
+     "Slussar",
+     "Korallrev"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Högt uppe i bergen växer molnskog.",
-    "explanationJa": "{山|やま}の{高|たか}いところに{育|そだ}ちます。"
+    "correctIndex": 0,
+    "explanationSv": "Jorden runt vulkanerna är bra att odla i, och i bergen finns många kaffeodlingar.",
+    "explanationJa": "{山|やま}にはコーヒー{農園|のうえん}がたくさんあります。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
     "statementSv": "Det finns många stora floder på Yucatanhalvön.",
     "correct": false,
@@ -109,69 +96,72 @@
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför behövs slussar i Panamakanalen?",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför är Panamakanalen viktig för fartygen?",
     "options": [
-     "Vattnet är för salt",
-     "Det finns korallrev i kanalen",
-     "Fartygen måste upp till en sjö som ligger högre än havet",
-     "Det kommer ofta jordbävningar"
+     "De kan åka upp på vulkanerna.",
+     "De slipper åka runt hela Sydamerika.",
+     "De kan se tukaner i molnskogen.",
+     "De kan åka till Titicacasjön."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Så slipper fartygen åka runt hela Sydamerika.",
+    "explanationJa": "{船|ふね}は{南|みなみ}アメリカをぐるっと{回|まわ}らなくてもよくなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad gör slussarna i Panamakanalen?",
+    "options": [
+     "De stoppar vattnet från havet för alltid.",
+     "De gör kanalen bredare.",
+     "De lyfter fartygen upp till en sjö och sänker dem igen.",
+     "De ger fartygen el."
     ],
     "correctIndex": 2,
-    "explanationSv": "De lyfter fartygen ungefär 26 meter upp till en sjö …",
-    "explanationJa": "{船|ふね}を{海|うみ}より{高|たか}い{湖|みずうみ}まで{持|も}ち{上|あ}げる{必要|ひつよう}があるからです。"
+    "explanationSv": "De lyfter fartygen ungefär 26 meter upp till en sjö och sänker dem sedan igen på andra sidan.",
+    "explanationJa": "{閘門|こうもん}は{船|ふね}を{湖|みずうみ}まで{持|も}ち{上|あ}げ、{反対側|はんたいがわ}でまた{下|さ}げます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Utan Panamakanalen måste fartyg åka runt Sydamerika för att komma från Atlanten till Stilla havet.",
+    "statementSv": "Man kan få höjdsjuka vid Titicacasjön.",
     "correct": true,
-    "explanationSv": "Så slipper fartygen åka runt hela Sydamerika.",
-    "explanationJa": "{運河|うんが}がなければ、{南|みなみ}アメリカを{回|まわ}らなければなりません。"
+    "explanationSv": "Den som reser dit direkt från kusten kan lätt få höjdsjuka, eftersom luften har mindre syre så högt upp.",
+    "explanationJa": "{海岸|かいがん}からすぐにチチカカ{湖|こ}へ{行|い}くと、{高山病|こうざんびょう}になりやすいです。"
    }
   ],
   "factSources": [
    {
-    "text": "Centralamerika räknas här som länderna från Guatemala och Belize till Panama, mellan Mexiko och Colombia.",
-    "source": "Encyclopaedia Britannica, ”Central America”",
-    "checked": "2026-12-09",
+    "text": "Panamakanalen öppnade 1914. Slussarna lyfter fartygen omkring 26 meter upp till Gatúnsjön.",
+    "source": "Panama Canal Authority; Encyclopaedia Britannica, ”Panama Canal”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Längs Stillahavssidan finns en kedja av vulkaner, och området ligger vid gränsen mellan flera kontinentalplattor där jordbävningar är vanliga.",
-    "source": "Encyclopaedia Britannica, ”Central America”; USGS",
-    "checked": "2026-12-09",
+    "text": "Yucatanhalvön består av kalksten och har nästan inga ytvattendrag; vattnet rinner under jord, och ras i kalkstenen bildar cenoter (slukhål).",
+    "source": "Encyclopaedia Britannica, ”Yucatán Peninsula”, ”cenote”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Molnskog finns bland annat i Monteverde i Costa Rica. På Stillahavssidan är regntiden på många platser ungefär maj–oktober eller november.",
-    "source": "Encyclopaedia Britannica, ”Central America: Climate”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Yucatanhalvön består av kalksten och har nästan inga floder ovan jord; vattenfyllda slukhål kallas cenoter. Barriärrevet utanför Belize är ett av världens största.",
-    "source": "Encyclopaedia Britannica, ”Yucatán Peninsula”; Unesco, ”Belize Barrier Reef Reserve System”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Panamakanalen öppnade 1914. Slussarna lyfter fartygen till Gatúnsjön, omkring 26 meter över havet; en passage tar normalt 8–10 timmar.",
-    "source": "Panama Canal Authority (Autoridad del Canal de Panamá)",
-    "checked": "2026-12-09",
+    "text": "Anderna är omkring 7 000 km lång. Aconcagua i Argentina är 6 961 m hög. Titicacasjön ligger omkring 3 810 m över havet.",
+    "source": "Encyclopaedia Britannica, ”Andes Mountains”, ”Aconcagua”, ”Lake Titicaca”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om en resa till Centralamerika.",
+  "scenarioSv": "Ni pratar om Central- och Sydamerika.",
   "discussionPoints": [
-   "Vad vill du helst se i Centralamerika: vulkaner, molnskog eller korallrev?",
-   "Finns det också vulkaner och jordbävningar där du kommer ifrån?",
-   "Skulle du resa dit under regntiden eller under torrtiden?",
-   "Har du druckit kaffe från Centralamerika?"
+   "Vilket ställe i texten skulle du helst vilja besöka? Varför?",
+   "Har du druckit kaffe från Centralamerika?",
+   "Har du varit högt uppe på ett berg, till exempel Fuji? Hur mådde du?",
+   "Vilka likheter finns det mellan Centralamerika och Japan?"
   ]
  },
  "standard": 2
