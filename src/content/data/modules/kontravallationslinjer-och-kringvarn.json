@@ -1,19 +1,21 @@
 {
  "id": "m.kontravallationslinjer-och-kringvarn",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Kontravallationslinjer och kringvärn",
  "titleJa": "{対城線|たいじょうせん}と{環状防御|かんじょうぼうぎょ}",
  "descriptionSv": "Lär dig hur angriparna byggde vallar, gravar och skansar runt en stad, både mot staden och mot hjälp som kom utifrån.",
- "descriptionJa": "{攻|せ}める{側|がわ}が{町|まち}の{周|まわ}りに、{町|まち}に{向|む}けても{外|そと}からの{援軍|えんぐん}に{向|む}けても、{土塁|どるい}や{溝|みぞ}や{砦|とりで}をどのように{作|つく}ったかを{学|まな}びます。",
+ "descriptionJa": "{攻|せ}める{側|がわ}が、{町|まち}に{向|む}けても{外|そと}からの{援軍|えんぐん}に{向|む}けても、{町|まち}の{周|まわ}りに{土塁|どるい}や{溝|みぞ}、{砦|とりで}をどのように{作|つく}ったかを{学|まな}びます。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
   "krig",
-  "medeltiden"
+  "belägring"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.belagringens-mal"
+ ],
  "related": [],
  "recommendedOrder": 2000.6353,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Ringarna runt staden",
   "paragraphs": [
-   "När en stor armé skulle belägra en stad räckte det inte att ställa upp soldaterna runt murarna. Angriparna byggde ofta en hel befästning runt staden, så att ingen kunde ta sig in eller ut.",
+   "När en stor armé skulle belägra en stad räckte det inte att ställa upp soldaterna runt murarna. På natten kunde fiskare och bönder smuggla in mat till staden. Därför byggde angriparna ofta en hel befästning runt staden, så att ingen kunde ta sig in eller ut.",
    "Först grävde soldaterna en djup vallgrav. Jorden från graven använde de till en hög jordvall. På vallen satte de ofta en palissad av pålar. De grävde också löpgravar, där de kunde gå nära muren utan att synas.",
    "Denna inre ring, som vände mot staden, kallas kontravallation. Den gjorde det svårt för dem i staden att göra utfall. Men angriparna hade också en fiende i ryggen: en annan armé kunde komma utifrån för att rädda staden.",
    "Därför byggde man ibland en andra ring längre ut, en cirkumvallation, som vände utåt. Nu hade armén ett kringvärn åt alla håll. Den kunde förskansa sig mellan sina två försvarslinjer och slåss åt båda hållen. På viktiga punkter byggde de små skansar.",
-   "En känd ledare från Rom byggde en gång sådana två ringar runt en stad. Hans vallar omslöt staden helt. Den som var inne kunde inte komma ut, och den som kom utifrån kunde inte komma in. Det var ett mycket stort arbete, men det hjälpte honom att vinna kriget."
+   "En känd ledare från Rom byggde en gång sådana två ringar runt en stad. Hans vallar gick runt hela staden. Den som var inne kunde inte komma ut, och den som kom utifrån kunde inte komma in. Det var ett mycket stort arbete, men det hjälpte honom att vinna kriget."
   ],
   "questions": [
    {
@@ -101,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför byggde man ibland en cirkumvallation som vände utåt?",
     "options": [
      "För att stoppa en armé som kom för att rädda staden",
@@ -110,40 +112,26 @@
      "För att fiska i graven"
     ],
     "correctIndex": 0,
-    "explanationSv": "… en annan armé kunde komma utifrån för att rädda staden … en cirkumvallation, som vände utåt.",
-    "explanationJa": "{町|まち}を{助|たす}けに{外|そと}から{来|く}る{軍|ぐん}を{止|と}めるためです。"
+    "explanationSv": "Men angriparna hade också en fiende i ryggen: en annan armé kunde komma utifrån för att rädda staden.",
+    "explanationJa": "{町|まち}を{助|たす}けるために、{別|べつ}の{軍|ぐん}が{外|そと}から{来|く}るかもしれなかったからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ledarens vallar omslöt staden helt.",
+    "focus": "inference",
+    "statementSv": "En ring runt staden gjorde det svårare att smuggla in mat.",
     "correct": true,
-    "explanationSv": "Hans vallar omslöt staden helt.",
-    "explanationJa": "その{指導者|しどうしゃ}の{土塁|どるい}は{町|まち}を{完全|かんぜん}に{取|と}り{囲|かこ}みました。"
+    "explanationSv": "Därför byggde angriparna ofta en hel befästning runt staden, så att ingen kunde ta sig in eller ut.",
+    "explanationJa": "{攻|せ}める{側|がわ}は、{誰|だれ}も{出入|でい}りできないように、{町|まち}の{周|まわ}りに{防御施設|ぼうぎょしせつ}を{作|つく}りました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
+    "focus": "detail",
     "statementSv": "Att bygga två ringar runt en stad var ett litet och enkelt arbete.",
     "correct": false,
-    "explanationSv": "Det var ett mycket stort arbete …",
-    "explanationJa": "それは{非常|ひじょう}に{大|おお}きな{仕事|しごと}でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kontravallation är en linje vänd mot den belägrade staden och cirkumvallation en yttre linje mot en armé som kommer för att undsätta staden.",
-    "source": "Nationalencyklopedin, artikeln belägring",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Julius Caesar lät bygga dubbla linjer av vallar och gravar runt Alesia år 52 f.Kr., och segern där avgjorde kriget i Gallien.",
-    "source": "Nationalencyklopedin, artiklarna Alesia och Caesar",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Det var ett mycket stort arbete, men det hjälpte honom att vinna kriget.",
+    "explanationJa": "それはとても{大|おお}きな{仕事|しごと}でしたが、{戦争|せんそう}に{勝|か}つ{助|たす}けになりました。"
    }
   ]
  },
