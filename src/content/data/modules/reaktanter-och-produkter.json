@@ -1,18 +1,21 @@
 {
  "id": "m.reaktanter-och-produkter",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Reaktanter och produkter",
  "titleJa": "{反応物|はんのうぶつ}と{生成物|せいせいぶつ}",
- "descriptionSv": "Lär dig skilja på kemiska och fysikaliska förändringar, vad reaktanter och produkter är och varför vissa reaktioner ger ifrån sig värme medan andra tar upp värme – med exempel från bakning och köket.",
- "descriptionJa": "{化学変化|かがくへんか}と{物理変化|ぶつりへんか}の{違|ちが}い、{反応物|はんのうぶつ}と{生成物|せいせいぶつ}とは{何|なに}か、そして{熱|ねつ}を{出|だ}す{反応|はんのう}と{熱|ねつ}を{吸収|きゅうしゅう}する{反応|はんのう}があるのはなぜかを、お{菓子|かし}{作|づく}りや{台所|だいどころ}の{例|れい}で{学|まな}びます。",
+ "descriptionSv": "Lär dig skilja mellan kemiska och fysikaliska förändringar och beskriva vad som händer i en reaktion.",
+ "descriptionJa": "{化学変化|かがくへんか}と{物理変化|ぶつりへんか}を{区別|くべつ}し、{反応|はんのう}で{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T03",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska reaktioner"
+  "reaktioner"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.molekylkrafter-i-vardagen"
+ ],
  "related": [],
  "recommendedOrder": 3410.5192,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kemi i köket",
+  "titleSv": "Vad händer i en kemisk reaktion?",
   "paragraphs": [
-   "Karin är kemilärare. En lördag bakar hon muffins med sin dotter Emma. – Att baka är kemi, säger Karin. När två ämnen reagerar med varandra blir det en kemisk reaktion. Ämnena som finns i början kallas reaktanter, och de nya ämnena som bildas kallas produkter.",
-   "Emma rör ner bakpulver i smeten. – I ugnen bildas det koldioxid av bakpulvret, säger Karin. Gasen gör att muffinsen blir stora och luftiga. Det är en kemisk förändring: man kan inte göra om en färdig muffins till mjöl, ägg och socker igen.",
-   "Sedan smälter Emma lite smör i en kastrull. – Det där är bara en fysikalisk förändring, säger Karin. Smöret blir flytande, men det är fortfarande samma ämne. När det blir kallt blir det fast igen. Men om smöret får stå kvar på plattan och byta färg till brunt, då har det börjat hända något kemiskt.",
-   "En kemisk reaktion kan omvandla ämnen till något med helt andra egenskaper. En blandning av salt och peppar kan man sortera igen, men efter en reaktion finns det nya ämnen. När Emma lägger en brustablett i ett glas vatten bubblar det. Också det är en reaktion.",
-   "På kvällen visar Karin två påsar. Den ena är en värmepåse som blir varm när järnet inuti reagerar med syret i luften – en exoterm reaktion. Den andra är en kylpåse som blir kall när man trycker på den, eftersom processen inuti är endoterm. – Allt omkring oss är kemikalier, säger Karin och skrattar. Till och med vattnet i glaset."
+   "Allt som händer med ett ämne är inte kemi. Vid en fysikalisk förändring blir ämnet kvar som det är och byter bara form eller aggregationstillstånd. När smör smälter i en kastrull blir det flytande, men det är fortfarande smör. När det blir kallt blir det fast igen.",
+   "Vid en kemisk förändring bildas nya ämnen med andra egenskaper. Ämnena som finns i början kallas reaktanter, och de nya ämnena kallas produkter. I en reaktionsformel står reaktanterna till vänster om pilen och produkterna till höger. När kol brinner är kol och syre reaktanter, och koldioxid är produkten.",
+   "Hur ser man att det har hänt en kemisk reaktion? Ofta bildas det en gas, så att det bubblar. Det händer när man lägger en brustablett i vatten. Bakpulver ger också gasbubblor av koldioxid, och därför blir en kaka stor i ugnen. Ett ämne kan också byta färg, som när smör blir brunt i en varm stekpanna.",
+   "Många reaktioner ger ifrån sig värme. De kallas exoterma. Allt som brinner är exotermt, och en värmepåse blir varm av en exoterm reaktion. Andra reaktioner tar i stället upp värme. De kallas endoterma, och det blir kallare runt omkring. En kylpåse som man lägger på en skadad fot blir kall av en endoterm process.",
+   "En kemisk förändring går oftast inte att göra om. En färdig kaka kan man inte göra om till mjöl, ägg och socker igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kallas de nya ämnena som bildas i en reaktion?",
+    "promptSv": "Vad kallas de ämnen som finns i början av en reaktion?",
     "options": [
-     "Reaktanter",
      "Produkter",
-     "Blandningar",
-     "Egenskaper"
+     "Reaktanter",
+     "Gaser",
+     "Bubblor"
     ],
     "correctIndex": 1,
-    "explanationSv": "Ämnena som finns i början kallas reaktanter, och de nya ämnena som bildas kallas produkter.",
-    "explanationJa": "{新|あたら}しくできる{物質|ぶっしつ}は「produkter（{生成物|せいせいぶつ}）」と{呼|よ}ばれます。"
+    "explanationSv": "Ämnena som finns i början kallas reaktanter, och de nya ämnena kallas produkter.",
+    "explanationJa": "{反応|はんのう}の{始|はじ}めにある{物質|ぶっしつ}は{反応物|はんのうぶつ}と{呼|よ}ばれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir muffinsen stora och luftiga?",
-    "options": [
-     "Smöret smälter i ugnen",
-     "Emma rör länge i smeten",
-     "Det bildas koldioxid av bakpulvret",
-     "Ugnen är kall"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "I ugnen bildas det koldioxid av bakpulvret … Gasen gör att muffinsen blir stora och luftiga.",
-    "explanationJa": "ベーキングパウダーから{二酸化炭素|にさんかたんそ}ができるからです。"
+    "focus": "usage",
+    "statementSv": "När smör smälter är det en kemisk förändring.",
+    "correct": false,
+    "explanationSv": "När smör smälter i en kastrull blir det flytande, men det är fortfarande smör.",
+    "explanationJa": "バターが{溶|と}けても、バターのままなので{物理変化|ぶつりへんか}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Varför är smält smör bara en fysikalisk förändring?",
+    "focus": "detail",
+    "promptSv": "Varför blir en kaka stor i ugnen?",
     "options": [
-     "Det är fortfarande samma ämne",
-     "Det bildas ett nytt ämne",
-     "Det bildas koldioxid",
-     "Det blir mycket kallt"
+     "Smöret smälter",
+     "Ugnen gör degen exoterm",
+     "Bakpulver ger gasbubblor av koldioxid",
+     "Mjölet byter färg"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Smöret blir flytande, men det är fortfarande samma ämne.",
-    "explanationJa": "{溶|と}けても{同|おな}じ{物質|ぶっしつ}のままだからです。"
+    "correctIndex": 2,
+    "explanationSv": "Bakpulver ger också gasbubblor av koldioxid, och därför blir en kaka stor i ugnen.",
+    "explanationJa": "ベーキングパウダーから{二酸化炭素|にさんかたんそ}の{泡|あわ}ができるので、ケーキがふくらみます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Värmepåsen blir varm av en exoterm reaktion.",
-    "correct": true,
-    "explanationSv": "Den ena är en värmepåse som blir varm när järnet inuti reagerar med syret i luften – en exoterm reaktion.",
-    "explanationJa": "カイロは{発熱反応|はつねつはんのう}で{温|あたた}かくなります。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan lätt göra om en färdig muffins till mjöl, ägg och socker.",
-    "correct": false,
-    "explanationSv": "… man kan inte göra om en färdig muffins till mjöl, ägg och socker igen.",
-    "explanationJa": "{焼|や}けたマフィンは、もとの{材料|ざいりょう}には{戻|もど}せません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bakpulver innehåller natriumvätekarbonat och ett surt ämne. När det blir fuktigt och varmt bildas koldioxid, som gör degen luftig.",
-    "source": "Nationalencyklopedin, uppslaget ”bakpulver”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "När trä brinner i en öppen spis är det en exoterm reaktion.",
+    "correct": true,
+    "explanationSv": "Allt som brinner är exotermt, och en värmepåse blir varm av en exoterm reaktion.",
+    "explanationJa": "{燃|も}えるものはすべて{発熱反応|はつねつはんのう}です。"
    },
    {
-    "text": "Engångsvärmepåsar innehåller järnpulver som reagerar med syret i luften i en exoterm reaktion. Snabbkylpåsar blir kalla när ett salt, till exempel ammoniumnitrat eller urea, löses i vatten, vilket är en endoterm process.",
-    "source": "Nationalencyklopedin, uppslaget ”exoterm” och ”endoterm”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "När smör bryns och blir brunt sker kemiska förändringar, bland annat Maillardreaktioner.",
-    "source": "Nationalencyklopedin, uppslaget ”Maillardreaktion”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad händer runt en endoterm reaktion?",
+    "options": [
+     "Det blir kallare",
+     "Det blir varmare",
+     "Det börjar brinna",
+     "Det bildas salt"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De kallas endoterma, och det blir kallare runt omkring.",
+    "explanationJa": "{吸熱反応|きゅうねつはんのう}では{周|まわ}りの{熱|ねつ}が{取|と}られるので、{冷|つめ}たくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kemiska reaktioner som man ser i vardagen.",
+  "scenarioSv": "Ni pratar om kemi i köket och i vardagen.",
   "discussionPoints": [
-   "Vilka kemiska förändringar ser du i ditt kök?",
-   "Hur skulle du förklara skillnaden mellan en kemisk och en fysikalisk förändring?",
+   "Vilka kemiska förändringar ser du när du lagar mat?",
    "Har du använt en värmepåse eller en kylpåse? När?",
-   "Vilka kemikalier har du hemma, och var förvarar du dem?"
+   "Vad bakar du helst, och använder du bakpulver?",
+   "Vilka förändringar i naturen är fysikaliska, tror du?"
   ]
  },
  "standard": 2
