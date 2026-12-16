@@ -1,18 +1,21 @@
 {
  "id": "m.linjara-transformationer",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Linjära transformationer",
- "titleJa": "{線形変換|せんけいへんかん}",
- "descriptionSv": "Lär dig hur linjära transformationer som rotation, spegling, förstoring, skjuvning och projektion flyttar punkter i planet, hur de skrivs som matriser och varför de är viktiga i datorgrafik.",
- "descriptionJa": "{回転|かいてん}・{対称移動|たいしょういどう}・{拡大|かくだい}・せん{断|だん}・{射影|しゃえい}などの{線形変換|せんけいへんかん}が{平面|へいめん}の{点|てん}をどう{動|うご}かすか、{行列|ぎょうれつ}でどう{表|あらわ}すか、そしてコンピューターグラフィックスでなぜ{大切|たいせつ}かを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Matematik i dataspel",
+ "titleJa": "ゲームの{中|なか}の{数学|すうがく}",
+ "descriptionSv": "Lär dig beskriva hur figurer vrids, lutas och får skugga med hjälp av matematik, och förklara vad ett slumpförsök och dess möjliga utfall är.",
+ "descriptionJa": "{数学|すうがく}を{使|つか}って{図形|ずけい}を{回|まわ}したり、{傾|かたむ}けたり、{影|かげ}をつけたりする{方法|ほうほう}を{説明|せつめい}し、{確率|かくりつ}の{試行|しこう}とその{結果|けっか}とは{何|なに}かを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
-  "linjär algebra"
+  "geometri",
+  "sannolikhet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.determinanter"
+ ],
  "related": [],
  "recommendedOrder": 3210.5092,
  "words": [
@@ -58,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Matriser i spelvärlden",
+  "titleSv": "Matematik i dataspel",
   "paragraphs": [
-   "Yuki arbetar med datorgrafik på ett spelföretag i Stockholm. I hennes spel springer en liten katt runt i en stad. Varje gång katten vrider sig, hoppar eller blir större räknar datorn med en matris.",
-   "En linjär transformation flyttar alla punkter enligt samma regel. Origo stannar på samma plats, och rutnätet förblir jämnt: raka linjer blir inte böjda. Därför kan varje sådan transformation skrivas som en matris som verkar på en vektor.",
-   "När katten svänger gör datorn en rotation. Vinkeln mäts i grader, och i matematik vrider man oftast moturs. Om katten ska vända tillbaka vrider datorn lika många grader medurs. Det är matrisens invers.",
-   "Ibland vill Yuki spegla katten, så att den springer åt andra hållet. Då blir katten sin egen spegelbild. Hon kan också förstora katten när den äter en stor fisk. En skjuvning gör att katten lutar framåt när den springer snabbt.",
-   "Kattens skugga på marken räknas fram med en projektion. Den har ingen invers, eftersom man inte kan se hur hög katten är bara genom att titta på skuggan. – Jag trodde aldrig att jag skulle använda linjär algebra varje dag, säger Yuki och skrattar."
+   "Datorgrafik i spel bygger på matematik. När en figur i ett spel vrider sig, flyttas eller blir större, räknar datorn med matriser. Varje sådan ändring är en transformation som flyttar alla punkter enligt samma regel.",
+   "När figuren svänger gör datorn en rotation. I matematik vrider man oftast moturs, och en rotation på 90 grader moturs gör att en pil som pekar åt höger i stället pekar uppåt. Om figuren ska vända tillbaka vrider datorn lika många grader medurs.",
+   "En skjuvning gör att figuren lutar, till exempel när den springer snabbt. En kvadrat blir då en parallellogram, men arean ändras inte. Figurens skugga på marken räknas fram med en projektion. Man kan inte gå tillbaka från skuggan till figuren, eftersom skuggan inte visar hur hög figuren är.",
+   "Många spel innehåller också sådant som ingen kan veta i förväg. Varje gång spelaren snurrar ett lyckohjul eller gör ett tärningskast i spelet är det ett slumpförsök: resultatet kan bli olika varje gång. Alla möjliga utfall tillsammans kallas utfallsrummet. För en vanlig tärning är det talen 1 till 6.",
+   "Ett enkelt exempel är krona eller klave, där utfallsrummet bara har två utfall. Datorn kan inte kasta ett riktigt mynt, så den räknar fram tal som är svåra att gissa."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad räknar datorn med när katten vrider sig eller blir större?",
+    "promptSv": "Vad räknar datorn med när en figur vrider sig eller blir större?",
     "options": [
-     "En karta",
-     "En matris",
-     "En klocka",
-     "En tabell med priser"
+     "Tärningar",
+     "Lyckohjul",
+     "Skuggor",
+     "Matriser"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Varje gång katten vrider sig, hoppar eller blir större räknar datorn med en matris.",
-    "explanationJa": "{行列|ぎょうれつ}で{計算|けいさん}します。"
+    "correctIndex": 3,
+    "explanationSv": "När en figur i ett spel vrider sig, flyttas eller blir större, räknar datorn med matriser.",
+    "explanationJa": "キャラクターが{回|まわ}ったり{大|おお}きくなったりするとき、コンピューターは{行列|ぎょうれつ}で{計算|けいさん}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad händer med origo vid en linjär transformation?",
+    "promptSv": "Åt vilket håll vrider datorn figuren för att vända tillbaka efter en rotation moturs?",
     "options": [
-     "Det stannar på samma plats",
-     "Det flyttas till höger",
-     "Det försvinner",
-     "Det blir en linje"
+     "Moturs",
+     "Uppåt",
+     "Den vrider den inte alls",
+     "Medurs"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Origo stannar på samma plats …",
-    "explanationJa": "{原点|げんてん}は{動|うご}きません。"
+    "correctIndex": 3,
+    "explanationSv": "Om figuren ska vända tillbaka vrider datorn lika många grader medurs.",
+    "explanationJa": "{元|もと}に{戻|もど}すには、{同|おな}じ{角度|かくど}だけ{時計回|とけいまわ}りに{回|まわ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur vänder katten tillbaka efter en rotation moturs?",
-    "options": [
-     "Datorn speglar katten",
-     "Datorn vrider lika många grader medurs",
-     "Datorn förstorar katten",
-     "Datorn gör en projektion"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Om katten ska vända tillbaka vrider datorn lika många grader medurs.",
-    "explanationJa": "{同|おな}じ{角度|かくど}だけ{時計回|とけいまわ}りに{回|まわ}します。"
+    "statementSv": "En skjuvning ändrar arean på en kvadrat.",
+    "correct": false,
+    "explanationSv": "En kvadrat blir då en parallellogram, men arean ändras inte.",
+    "explanationJa": "せん{断|だん}{変換|へんかん}では{形|かたち}は{変|か}わりますが、{面積|めんせき}は{変|か}わりません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En skjuvning gör att katten lutar framåt.",
-    "correct": true,
-    "explanationSv": "En skjuvning gör att katten lutar framåt när den springer snabbt …",
-    "explanationJa": "せん{断|だん}{変換|へんかん}で{猫|ねこ}が{前|まえ}に{傾|かたむ}きます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan räkna ut hur hög katten är bara genom att titta på skuggan.",
-    "correct": false,
-    "explanationSv": "… man inte kan se hur hög katten är bara genom att titta på skuggan.",
-    "explanationJa": "{影|かげ}だけでは{猫|ねこ}の{高|たか}さはわかりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Rotation, spegling, förstoring och skjuvning är inverterbara linjära avbildningar, medan en projektion har determinanten 0 och saknar invers.",
-    "source": "Nationalencyklopedin, uppslaget ”linjär avbildning”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Man kan inte se hur hög figuren är bara från dess skugga.",
+    "correct": true,
+    "explanationSv": "Man kan inte gå tillbaka från skuggan till figuren, eftersom skuggan inte visar hur hög figuren är.",
+    "explanationJa": "{影|かげ}には{高|たか}さの{情報|じょうほう}がないので、{影|かげ}から{元|もと}の{形|かたち}に{戻|もど}すことはできません。"
    },
    {
-    "text": "I matematik räknas vinklar och rotationer positivt moturs.",
-    "source": "Nationalencyklopedin, uppslaget ”vinkel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Hur många utfall har utfallsrummet för krona eller klave?",
+    "options": [
+     "Två",
+     "Ett",
+     "Sex",
+     "Fyra"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ett enkelt exempel är krona eller klave, där utfallsrummet bara har två utfall.",
+    "explanationJa": "コインの{表|おもて}か{裏|うら}かでは、{結果|けっか}は2つだけです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om spel, bilder och hur saker rör sig på en skärm.",
+  "scenarioSv": "Ni pratar om spel och om matematiken bakom dem.",
   "discussionPoints": [
-   "Spelar du spel med datorgrafik? Vilka?",
-   "Vad i vardagen vrider man medurs, och vad vrider man moturs?",
-   "Var ser du spegelbilder och skuggor i vardagen?",
-   "Varför tror du att datorer behöver räkna så snabbt i spel?"
+   "Vilka spel tycker du om, och vad i dem bygger på slump?",
+   "Har du någon gång bestämt något med krona eller klave?",
+   "Hur skulle du förklara skillnaden mellan medurs och moturs för ett barn?",
+   "Tycker du att datorgrafiken i spel har blivit bättre de senaste åren? På vilket sätt?"
   ]
  },
  "standard": 2
