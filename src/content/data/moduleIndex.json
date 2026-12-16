@@ -107835,19 +107835,20 @@
   {
    "id": "m.api-er-och-granssnitt",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "API:er och gränssnitt",
-   "titleJa": "APIとインターフェース",
-   "descriptionSv": "Hur program talar med varandra: hur en app hämtar information från en annan tjänst, vad som skiljer det som användaren ser från det som sker bakom skärmen och vad man ska tänka på när man kopplar ihop tjänster.",
-   "descriptionJa": "プログラムどうしがどうやりとりするか：アプリがほかのサービスから{情報|じょうほう}をどう{取|と}ってくるか、{利用者|りようしゃ}に{見|み}える{部分|ぶぶん}と{画面|がめん}の{裏|うら}で{起|お}きていることの{違|ちが}い、そしてサービスどうしをつなぐときに{何|なに}に{気|き}をつけるべきかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Paket, licenser och API:er",
+   "titleJa": "パッケージ、ライセンス、API",
+   "descriptionSv": "Lär dig förklara hur appar byggs med färdig kod från andra, vilka regler och risker som följer med, och hur system talar med varandra.",
+   "descriptionJa": "アプリがほかの{人|ひと}の{既製|きせい}のコードでどう{作|つく}られるか、それにともなう{決|き}まりやリスク、システムどうしがどうやりとりするかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "mjukvara"
+    "programmering"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.moduler-och-beroenden"
+   ],
    "related": [],
    "recommendedOrder": 3810.5062,
    "words": [
@@ -107898,19 +107899,21 @@
   {
    "id": "m.databaser",
    "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Databaser",
-   "titleJa": "データベース",
-   "descriptionSv": "Hur en databas fungerar: hur uppgifterna ordnas i tabeller, hur man lägger in och hittar information och vilka regler som gäller när ett företag sparar uppgifter om människor.",
-   "descriptionJa": "データベースのしくみ：データが{表|ひょう}にどう{整理|せいり}されるか、{情報|じょうほう}をどう{入|い}れて{探|さが}すか、そして{会社|かいしゃ}が{人|ひと}についての{情報|じょうほう}を{保存|ほぞん}するときにどんな{規則|きそく}があるかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Hur system talar med varandra",
+   "titleJa": "システムどうしのやりとり",
+   "descriptionSv": "Lär dig förklara vad som händer bakom skärmen när en app hämtar och skickar uppgifter, och vilka regler som gäller när data delas.",
+   "descriptionJa": "アプリが{情報|じょうほう}を{取|と}ってきたり{送|おく}ったりするとき{画面|がめん}の{裏|うら}で{何|なに}が{起|お}きているか、データを{共有|きょうゆう}するときにどんな{決|き}まりがあるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "data"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.api-er-och-granssnitt"
+   ],
    "related": [],
    "recommendedOrder": 3810.5069,
    "words": [
@@ -107959,21 +107962,23 @@
    "bodyFile": "databaser.json"
   },
   {
-   "id": "m.fo-075",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Mjukvaruarkitektur, fortsättning 1 (utkast)",
-   "titleJa": "データベース",
-   "descriptionSv": "Hur en databas fungerar: hur uppgifterna ordnas i tabeller, hur man lägger in och hittar information och vilka regler som gäller när ett företag sparar uppgifter om människor.",
-   "descriptionJa": "データベースのしくみ：データが{表|ひょう}にどう{整理|せいり}されるか、{情報|じょうほう}をどう{入|い}れて{探|さが}すか、そして{会社|かいしゃ}が{人|ひと}についての{情報|じょうほう}を{保存|ほぞん}するときにどんな{規則|きそく}があるかを{学|まな}びます。",
+   "id": "m.databaser-och-register",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Databaser och register",
+   "titleJa": "データベースと{登録簿|とうろくぼ}",
+   "descriptionSv": "Lär dig förklara hur en databas med tabeller är byggd, hur man hittar uppgifter i den och hur man tar hand om och skyddar uppgifterna.",
+   "descriptionJa": "{表|ひょう}でできたデータベースの{仕組|しく}み、そこから{情報|じょうほう}を{探|さが}す{方法|ほうほう}、{情報|じょうほう}を{管理|かんり}して{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "data"
+    "data",
+    "databaser"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.databaser"
+   ],
    "related": [],
    "recommendedOrder": 3810.5075,
    "words": [
@@ -108019,7 +108024,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-075.json"
+   "bodyFile": "databaser-och-register.json"
   },
   {
    "id": "m.autentisering-och-auktorisering",
@@ -111952,19 +111957,20 @@
   {
    "id": "m.hydraulik",
    "contentVersion": 7,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-16",
    "titleSv": "Hydraulik",
    "titleJa": "{油圧|ゆあつ}",
-   "descriptionSv": "Hur hydraulik fungerar i grävmaskiner, domkrafter och pressar, och hur man på en verkstad beskriver delarna, letar efter en läcka och pratar om säkerhet när det finns högt tryck i en maskin.",
-   "descriptionJa": "ショベルカーやジャッキ、プレス{機|き}の{中|なか}で{油圧|ゆあつ}がどのように{働|はたら}くか、そして{整備工場|せいびこうじょう}で{部品|ぶひん}を{説明|せつめい}したり、もれを{探|さが}したり、{機械|きかい}に{高|たか}い{圧力|あつりょく}がかかっているときの{安全|あんぜん}について{話|はな}したりする{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en maskin med hydraulik kan lyfta tunga saker med en liten kraft, och vad man måste tänka på när man tar hand om den.",
+   "descriptionJa": "{油圧|ゆあつ}{機械|きかい}がどのように{小|ちい}さな{力|ちから}で{重|おも}いものを{持|も}ち{上|あ}げるか、また{整備|せいび}するときに{何|なに}に{気|き}をつけるべきかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "industri"
+    "maskiner"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skruvar-bultar-och-muttrar"
+   ],
    "related": [],
    "recommendedOrder": 4010.505,
    "words": [
@@ -112015,19 +112021,20 @@
   {
    "id": "m.pneumatik",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Pneumatik",
-   "titleJa": "{空気圧|くうきあつ}",
-   "descriptionSv": "Hur pneumatik och tryckluft driver verktyg, robotar, bromsar och fjädring, och hur man pratar om tryck, läckor och säkerhet på en fabrik och om lufttrycket i däcken hemma.",
-   "descriptionJa": "{空気圧|くうきあつ}と{圧縮空気|あっしゅくくうき}が{工具|こうぐ}、ロボット、ブレーキ、サスペンションをどのように{動|うご}かすか、そして{工場|こうじょう}での{圧力|あつりょく}やもれ、{安全|あんぜん}について、また{家|いえ}でのタイヤの{空気圧|くうきあつ}についてどう{話|はな}すかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tryck i olja och luft",
+   "titleJa": "オイルと{空気|くうき}の{圧力|あつりょく}",
+   "descriptionSv": "Lär dig jämföra maskiner som arbetar med olja och med tryckluft, och förklara varför en maskin läcker och vad man gör då.",
+   "descriptionJa": "オイルで{動|うご}く{機械|きかい}と{圧縮空気|あっしゅくくうき}で{動|うご}く{機械|きかい}を{比|くら}べ、{機械|きかい}がもれる{理由|りゆう}とそのときの{対処|たいしょ}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "industri"
+    "maskiner"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hydraulik"
+   ],
    "related": [],
    "recommendedOrder": 4010.5056,
    "words": [
