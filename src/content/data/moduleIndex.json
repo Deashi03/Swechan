@@ -57682,20 +57682,20 @@
   {
    "id": "m.trafikplanering",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Trafikplanering",
-   "titleJa": "{交通計画|こうつうけいかく}",
-   "descriptionSv": "Lär dig hur en kommun planerar trafiken så att människor kan ta sig fram säkert och smidigt, med bil, buss, cykel och till fots.",
-   "descriptionJa": "{車|くるま}、バス、{自転車|じてんしゃ}、{徒歩|とほ}で{人|ひと}が{安全|あんぜん}にスムーズに{移動|いどう}できるように、{市|し}がどのように{交通|こうつう}を{計画|けいかく}しているのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Trafikplanering och stadens natur",
+   "titleJa": "{交通計画|こうつうけいかく}と{町|まち}の{自然|しぜん}",
+   "descriptionSv": "Lär dig förklara hur en stad planerar trafiken och samtidigt försöker ge plats åt naturen.",
+   "descriptionJa": "{町|まち}がどのように{交通|こうつう}を{計画|けいかく}し、{同時|どうじ}に{自然|しぜん}の{場所|ばしょ}を{守|まも}ろうとしているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
+    "kommun",
     "trafik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.natur-och-odling-i-staden"
+   ],
    "related": [],
    "recommendedOrder": 1700.5215,
    "words": [
@@ -57746,20 +57746,21 @@
   {
    "id": "m.nybyggnation",
    "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Nybyggnation",
-   "titleJa": "{新築|しんちく}",
-   "descriptionSv": "Lär dig följa ett nytt bostadsområde från idé till inflyttning: vem som bygger, hur ett bygge går till och hur man tittar på en ny bostad.",
-   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}ができるまでを、{計画|けいかく}から{入居|にゅうきょ}まで{追|お}えるようになります。だれが{建|た}てるのか、{工事|こうじ}がどのように{進|すす}むのか、{新|あたら}しい{住|す}まいをどう{見|み}に{行|い}くのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Nya bostäder och trygg trafik",
+   "titleJa": "{新|あたら}しい{住宅|じゅうたく}と{安全|あんぜん}な{交通|こうつう}",
+   "descriptionSv": "Lär dig beskriva hur en ny stadsdel byggs och hur kommunen planerar trafiken där.",
+   "descriptionJa": "{新|あたら}しい{地区|ちく}がどのように{作|つく}られ、{自治体|じちたい}がそこの{交通|こうつう}をどう{計画|けいかく}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "boende"
+    "kommun",
+    "boende",
+    "trafik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.trafikplanering"
+   ],
    "related": [],
    "recommendedOrder": 1700.522,
    "words": [
@@ -57808,22 +57809,22 @@
    "bodyFile": "nybyggnation.json"
   },
   {
-   "id": "m.fo-225",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Renovering av stadsdelar (utkast)",
-   "titleJa": "{新築|しんちく}",
-   "descriptionSv": "Lär dig följa ett nytt bostadsområde från idé till inflyttning: vem som bygger, hur ett bygge går till och hur man tittar på en ny bostad.",
-   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}ができるまでを、{計画|けいかく}から{入居|にゅうきょ}まで{追|お}えるようになります。だれが{建|た}てるのか、{工事|こうじ}がどのように{進|すす}むのか、{新|あたら}しい{住|す}まいをどう{見|み}に{行|い}くのかを{学|まな}びます。",
+   "id": "m.fran-spadtag-till-inflyttning",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från spadtag till inflyttning",
+   "titleJa": "{起工|きこう}から{入居|にゅうきょ}まで",
+   "descriptionSv": "Lär dig beskriva hur ett nytt bostadsområde byggs och vad som händer när ett gammalt område rustas upp.",
+   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}がどう{建|た}てられるか、また{古|ふる}い{地区|ちく}を{改修|かいしゅう}するときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "boende"
+    "boende",
+    "stad"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nybyggnation"
+   ],
    "related": [],
    "recommendedOrder": 1700.5225,
    "words": [
@@ -57869,7 +57870,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-225.json"
+   "bodyFile": "fran-spadtag-till-inflyttning.json"
   },
   {
    "id": "m.v2-273",
