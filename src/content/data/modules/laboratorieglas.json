@@ -1,18 +1,21 @@
 {
  "id": "m.laboratorieglas",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
- "titleSv": "Laboratorieglas",
- "titleJa": "{実験器具|じっけんきぐ}（ガラス{器具|きぐ}）",
- "descriptionSv": "Lär dig känna igen och använda glas och redskap i skolans laboratorium, till exempel provrör, bägare och kolvar, och hur man hanterar dem säkert.",
- "descriptionJa": "{試験管|しけんかん}、ビーカー、フラスコなど、{学校|がっこう}の{実験室|じっけんしつ}にあるガラス{器具|きぐ}や{道具|どうぐ}を{見分|みわ}けて{使|つか}い、{安全|あんぜん}に{扱|あつか}う{方法|ほうほう}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Plaster och laboratoriet",
+ "titleJa": "プラスチックと{実験室|じっけんしつ}",
+ "descriptionSv": "Lär dig förklara skillnaden mellan olika sorters plast, varför plast är ett problem i naturen och hur man undersöker plast med enkla redskap i ett laboratorium.",
+ "descriptionJa": "いろいろな{種類|しゅるい}のプラスチックの{違|ちが}い、なぜプラスチックが{自然|しぜん}の{中|なか}で{問題|もんだい}になるのか、そして{実験室|じっけんしつ}の{簡単|かんたん}な{道具|どうぐ}でプラスチックをどう{調|しら}べるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
-  "laboratoriekemi"
+  "material",
+  "laboratorium"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.polymerer-och-plaster"
+ ],
  "related": [],
  "recommendedOrder": 3410.6315999999997,
  "words": [
@@ -58,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Första lektionen i laboratoriet",
+  "titleSv": "Plast i naturen och i laboratoriet",
   "paragraphs": [
-   "Det är måndag morgon, och klass 8B har sin första lektion i skolans laboratorium. Läraren Anna visar ett bord med glas i olika former.",
-   "– Det här är ett provrör, säger hon. Vi har små mängder av ett ämne i det. Provrören står i ett provrörsställ. När ni värmer ett provrör håller ni det med en provrörshållare, aldrig med handen.",
-   "Sedan visar hon en bägare och en erlenmeyerkolv. – Bägaren är bra när ni ska hälla och blanda. Kolven är smal upptill, så att ingenting skvätter ut när ni skakar den. Rundkolven använder vi när vi värmer länge, och mätkolven när volymen måste vara exakt.",
-   "Eleverna får lösa lite socker i vatten. De tar sockret med en spatel och rör om med en glasstav. Yuki lägger några korn på ett urglas för att titta på dem. Bredvid står en petriskål med lock. Med en pipett tar hon upp några droppar vatten.",
-   "Till sist ska alla diska. Anna sätter tillbaka en gummipropp på en flaska och räcker fram en spolflaska. – Var försiktiga, säger hon. Glaset är skört och går lätt sönder."
+   "Plast är ett material av mycket långa molekyler. Det finns två huvudgrupper. En termoplast blir mjuk när man värmer den och hård igen när den blir kall. Därför kan den smältas och formas många gånger, och den går ofta att återvinna. En härdplast har däremot fått sin form en gång för alla. Den blir inte mjuk när man värmer den, och därför används den till exempel i handtag till kastruller.",
+   "Silikon är ett material som liknar plast, men det är mjukt och tål både värme och vatten. Därför gör man till exempel bakformar av det.",
+   "Plast är praktiskt, men det är ett problem i naturen. Den mesta plasten är inte nedbrytbar: bakterier och svampar kan inte bryta ner den. I stället går den sönder i mindre och mindre bitar. Bitar som är mindre än fem millimeter kallas mikroplast, och de finns i dag i hav, sjöar och jord. Bioplast görs av växter, till exempel majs eller sockerrör, i stället för av olja. Men all bioplast är inte nedbrytbar, så man måste läsa noga vad det står på förpackningen.",
+   "Hur kan man undersöka plast? I ett laboratorium kan man göra ett enkelt försök. Man lägger små bitar av olika plaster i en bägare med vatten och ser vilka som flyter. Sedan värmer man vatten i ett provrör och lägger ner en bit plast. Ett varmt provrör håller man med en provrörshållare, aldrig med fingrarna, och när man är klar ställer man det i ett provrörsställ.",
+   "Vissa termoplaster blir mjuka redan i hett vatten, men en härdplast förändras inte. På så sätt kan man ta reda på vilken grupp en plast hör till."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska eleverna använda när de värmer ett provrör?",
+    "promptSv": "Vad händer med en termoplast när man värmer den?",
     "options": [
-     "Handen",
-     "En petriskål",
-     "En provrörshållare",
-     "En gummipropp"
+     "Den blir hårdare",
+     "Den blir till jord",
+     "Den förändras inte alls",
+     "Den blir mjuk"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När ni värmer ett provrör håller ni det med en provrörshållare, aldrig med handen.",
-    "explanationJa": "{試験管|しけんかん}ばさみを{使|つか}います。{手|て}で{持|も}ってはいけません。"
+    "correctIndex": 3,
+    "explanationSv": "En termoplast blir mjuk när man värmer den och hård igen när den blir kall.",
+    "explanationJa": "{熱可塑性|ねつかそせい}プラスチックは、{温|あたた}めるとやわらかくなり、{冷|つめ}たくなるとまた{固|かた}くなります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är kolven smal upptill?",
-    "options": [
-     "Så att ingenting skvätter ut",
-     "Så att den blir billigare",
-     "Så att den står stadigt i stället",
-     "Så att den blir varm snabbare"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Kolven är smal upptill, så att ingenting skvätter ut när ni skakar den.",
-    "explanationJa": "{振|ふ}っても{中身|なかみ}が{飛|と}び{出|で}ないようにするためです。"
+    "focus": "inference",
+    "statementSv": "All bioplast är nedbrytbar.",
+    "correct": false,
+    "explanationSv": "Men all bioplast är inte nedbrytbar, så man måste läsa noga vad det står på förpackningen.",
+    "explanationJa": "バイオプラスチックがすべて{分解|ぶんかい}できるわけではないので、{包装|ほうそう}の{表示|ひょうじ}をよく{読|よ}む{必要|ひつよう}があります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "När använder man en mätkolv enligt läraren?",
+    "promptSv": "Vad använder man en provrörshållare till?",
     "options": [
-     "När volymen måste vara exakt",
-     "När man ska värma länge",
-     "När man ska titta på bakterier",
-     "När man ska diska"
+     "Att blanda vätskor",
+     "Att ställa provrören i",
+     "Att hålla ett varmt provrör",
+     "Att mäta hur varmt vattnet är"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… och mätkolven när volymen måste vara exakt.",
-    "explanationJa": "{体積|たいせき}を{正確|せいかく}にしたいときです。"
+    "correctIndex": 2,
+    "explanationSv": "Ett varmt provrör håller man med en provrörshållare, aldrig med fingrarna, och när man är klar ställer man det i ett provrörsställ.",
+    "explanationJa": "{熱|あつ}い{試験管|しけんかん}は{指|ゆび}ではなく{試験管|しけんかん}ばさみで{持|も}ち、{終|お}わったら{試験管立|しけんかんた}てに{立|た}てます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Yuki lägger några sockerkorn på ett urglas.",
-    "correct": true,
-    "explanationSv": "Yuki lägger några korn på ett urglas för att titta på dem.",
-    "explanationJa": "ユキは{粒|つぶ}を{時計皿|とけいざら}にのせて{観察|かんさつ}します。"
+    "promptSv": "Vad kallas plastbitar som är mindre än fem millimeter?",
+    "options": [
+     "Bioplast",
+     "Silikon",
+     "Mikroplast",
+     "Härdplast"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Bitar som är mindre än fem millimeter kallas mikroplast, och de finns i dag i hav, sjöar och jord.",
+    "explanationJa": "5ミリより{小|ちい}さいかけらはマイクロプラスチックと{呼|よ}ばれ、{今|いま}では{海|うみ}や{湖|みずうみ}、{土|つち}の{中|なか}にあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Läraren tycker att glaset är så starkt att man inte behöver vara försiktig.",
-    "correct": false,
-    "explanationSv": "Var försiktiga … Glaset är skört och går lätt sönder.",
-    "explanationJa": "ガラスは{割|わ}れやすいので、{気|き}をつけるように{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Erlenmeyerkolven är smal upptill och kallas ofta E-kolv i svenska skolor. Rundkolvar tål långvarig uppvärmning, och en mätkolv har ett streck för en bestämd volym. Personerna i texten är påhittade.",
-    "source": "Nationalencyklopedin, uppslaget ”erlenmeyerkolv”; Kemilärarnas resurscentrum (KRC), om laboratorieutrustning",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Ett handtag på en kastrull görs gärna av härdplast.",
+    "correct": true,
+    "explanationSv": "Den blir inte mjuk när man värmer den, och därför används den till exempel i handtag till kastruller.",
+    "explanationJa": "{熱硬化性|ねつこうかせい}プラスチックは{温|あたた}めてもやわらかくならないので、{鍋|なべ}の{取|と}っ{手|て}などに{使|つか}われます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om laboratorieglas och om glas och redskap i köket.",
+  "scenarioSv": "Ni pratar om plast i vardagen och om försök i skolan.",
   "discussionPoints": [
-   "Vilka saker i ditt kök liknar en bägare, en pipett eller en spatel?",
-   "Har du varit i ett laboratorium? Vad gjorde du där?",
-   "Varför är många saker i ett laboratorium gjorda av glas?",
-   "Vad gör du om ett glas går sönder?"
+   "Vilka saker av plast använder du varje dag?",
+   "Vad gör du för att använda mindre plast?",
+   "Gjorde du försök i ett laboratorium i skolan? Vad minns du?",
+   "Tror du att bioplast kan lösa problemet med plast i naturen? Varför?"
   ]
  },
  "standard": 2
