@@ -1,19 +1,21 @@
 {
  "id": "m.automatiserad-testning",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Automatiserad testning",
  "titleJa": "{自動|じどう}テスト",
- "descriptionSv": "Hur man kontrollerar att ett program fungerar: skillnaden mellan att testa för hand och att låta datorn göra det, hur ett bra test är byggt och vad man gör när något inte fungerar.",
- "descriptionJa": "プログラムが{正|ただ}しく{動|うご}くかをどう{確|たし}かめるか：{手作業|てさぎょう}でテストすることとコンピューターに{任|まか}せることの{違|ちが}い、よいテストの{作|つく}り{方|かた}、そして{何|なに}かがうまく{動|うご}かないときにどうするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur man låter datorn kontrollera att koden fungerar, hur ett bra test är byggt och vad man gör när ett test inte går igenom.",
+ "descriptionJa": "コンピューターにコードが{正|ただ}しく{動|うご}くかを{確認|かくにん}させる{方法|ほうほう}、よいテストの{作|つく}り{方|かた}、テストが{通|とお}らないときにどうするかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T03",
  "tags": [
-  "programmering",
   "teknik",
+  "programmering",
   "kvalitet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.versionshantering-med-git"
+ ],
  "related": [],
  "recommendedOrder": 3810.5093,
  "words": [
@@ -59,77 +61,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Testerna som körs varje natt",
+  "titleSv": "Tester som körs av sig själva",
   "paragraphs": [
-   "Hiroshi jobbar på ett företag som gör en app för bussbiljetter. Förut testade de appen manuellt. Två personer gick igenom alla sidor före varje ny version. Det tog tre dagar, och ändå hittade användarna buggar.",
-   "Nu är testerna automatiserade. För varje funktion skriver de enhetstester. Ett enhetstest kontrollerar en liten del av koden, till exempel att priset blir rätt. Varje test har flera testfall: en vuxen, ett barn och en pensionär. Det förväntade priset för ett barn är 20 kronor.",
-   "Testerna körs automatiskt varje natt och varje gång någon laddar upp ny kod. Datorn upprepar samma kontroller hundratals gånger utan att bli trött. Om ett test fallerar får hela gruppen ett meddelande på morgonen. Ingen ny kod blir godkänd förrän alla tester går igenom.",
-   "I går fallerade ett test. Priset för barn blev 0 kronor i stället för 20. Hiroshi började felsöka och hittade buggen på tio minuter. – Utan testet hade vi inte märkt något förrän kunderna klagade, säger han. Kanske hade appen till och med kraschat.",
-   "Företaget mäter också testtäckningen. Just nu körs 82 procent av koden när testerna körs. – Hundra procent är inte målet, säger chefen Anna. Tester kan aldrig visa att det inte finns några buggar, men de ger oss bättre kvalitet och lugnare nätter."
+   "Innan en ny version av en app släpps måste man testa att allt fungerar. Förr gjorde människor det för hand: de klickade igenom alla sidor och letade efter fel. Det tog lång tid, och ändå missade de saker. I dag är testerna oftast automatiserade, alltså gjorda så att datorn kör dem själv.",
+   "Det vanligaste är enhetstest. Ett enhetstest kontrollerar en enda liten del av koden, till exempel en funktion som räknar ut priset på en bussbiljett. Testet består av flera testfall. Varje testfall säger vad man ger funktionen och vilket svar man väntar sig, till exempel att en vuxen ska betala mer än ett barn. Om svaret inte blir det förväntade, fallerar testet.",
+   "Testerna körs ofta på servrar i molnet, varje gång någon laddar upp ny kod. Om något test fallerar får gruppen ett meddelande, och den nya koden blir inte godkänd. Ibland är felet så stort att man måste återställa koden till den senaste versionen som fungerade.",
+   "Tester hjälper också när två personer har ändrat samma rad i koden. Då uppstår en konflikt i versionshanteringen, och en människa måste bestämma vilken ändring som ska vara kvar. När konflikten är löst kör man testerna igen för att se att inget har gått sönder.",
+   "Man mäter ofta testtäckningen, alltså hur stor del av koden som körs när testerna körs. En hög siffra är bra, men den betyder inte att appen är felfri. Ett test kan köra koden utan att kontrollera svaret. Därför behöver man fortfarande testa för hand ibland, på samma sätt som en användare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur testade företaget appen förut?",
+    "promptSv": "Vad kontrollerar ett enhetstest?",
     "options": [
-     "Datorn körde tester varje natt",
-     "Två personer gick igenom alla sidor för hand",
-     "Kunderna testade appen",
-     "De testade den inte alls"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Förut testade de appen manuellt. Två personer gick igenom alla sidor före varje ny version.",
-    "explanationJa": "{以前|いぜん}は{二人|ふたり}が{手作業|てさぎょう}ですべてのページを{確認|かくにん}していました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket är det förväntade priset för ett barn?",
-    "options": [
-     "0 kronor",
-     "82 kronor",
-     "10 kronor",
-     "20 kronor"
+     "Hela appen på en gång",
+     "Hur många som använder appen",
+     "Vem som har skrivit koden",
+     "En enda liten del av koden"
     ],
     "correctIndex": 3,
-    "explanationSv": "Det förväntade priset för ett barn är 20 kronor.",
-    "explanationJa": "{子|こ}どもの{期待|きたい}される{値段|ねだん}は20クローナです。"
+    "explanationSv": "Ett enhetstest kontrollerar en enda liten del av koden, till exempel en funktion som räknar ut priset på en bussbiljett.",
+    "explanationJa": "{単体|たんたい}テストは、コードの{小|ちい}さな{一部分|いちぶぶん}だけを{確認|かくにん}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Om svaret blir det förväntade, fallerar testet.",
+    "correct": false,
+    "explanationSv": "Om svaret inte blir det förväntade, fallerar testet.",
+    "explanationJa": "{答|こた}えが{期待|きたい}どおりでないときに、テストは{失敗|しっぱい}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får hela gruppen ett meddelande på morgonen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Den nya koden förstörde appen, så vi måste ___ den till förra veckans version.”",
     "options": [
-     "Ett test har fallerat under natten",
-     "Det är dags för möte",
-     "En ny kund har köpt en biljett",
-     "Testtäckningen har blivit 100 procent"
+     "återställa",
+     "fallera",
+     "ladda upp",
+     "lansera"
     ],
     "correctIndex": 0,
-    "explanationSv": "Om ett test fallerar får hela gruppen ett meddelande på morgonen.",
-    "explanationJa": "テストが{失敗|しっぱい}すると、{朝|あさ}にメッセージが{届|とど}きます。"
+    "explanationSv": "Ibland är felet så stort att man måste återställa koden till den senaste versionen som fungerade.",
+    "explanationJa": "{前|まえ}の{状態|じょうたい}に{戻|もど}すことを「återställa」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hiroshi behövde flera dagar för att hitta buggen.",
-    "correct": false,
-    "explanationSv": "Hiroshi började felsöka och hittade buggen på tio minuter.",
-    "explanationJa": "{十分|じゅっぷん}でバグを{見|み}つけました。"
+    "focus": "inference",
+    "statementSv": "Hög testtäckning betyder inte att appen saknar fel.",
+    "correct": true,
+    "explanationSv": "En hög siffra är bra, men den betyder inte att appen är felfri.",
+    "explanationJa": "カバレッジが{高|たか}くても、アプリにバグがないとは{限|かぎ}りません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Anna tror att testerna kan visa att appen inte har några buggar alls.",
-    "correct": false,
-    "explanationSv": "Tester kan aldrig visa att det inte finns några buggar",
-    "explanationJa": "テストでは、バグがまったくないことは{証明|しょうめい}できないと{言|い}っています。"
+    "focus": "detail",
+    "promptSv": "Vad händer när två personer har ändrat samma rad i koden?",
+    "options": [
+     "Det uppstår en konflikt",
+     "Testtäckningen ökar",
+     "Koden laddas upp till molnet",
+     "Appen lanseras"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då uppstår en konflikt i versionshanteringen, och en människa måste bestämma vilken ändring som ska vara kvar.",
+    "explanationJa": "バージョン{管理|かんり}でコンフリクトが{起|お}こり、{人|ひと}がどちらの{変更|へんこう}を{残|のこ}すか{決|き}めなければなりません。"
    }
   ]
  },
@@ -137,9 +139,9 @@
   "scenarioSv": "Ni pratar om att kontrollera arbete och om att låta datorer göra det som upprepas.",
   "discussionPoints": [
    "Vilka uppgifter på ditt jobb eller i din vardag skulle du vilja automatisera?",
-   "Har du hittat en bugg i en app eller på en webbplats? Vad hände?",
+   "Har du hittat ett fel i en app eller på en webbplats? Vad hände?",
    "Hur kontrollerar du att ditt eget arbete är rätt innan du lämnar det?",
-   "Vad är bra och dåligt med att maskiner gör manuellt arbete?"
+   "Sparar du dina bilder i molnet? Varför eller varför inte?"
   ]
  },
  "standard": 2
