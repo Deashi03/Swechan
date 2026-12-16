@@ -108029,19 +108029,21 @@
   {
    "id": "m.autentisering-och-auktorisering",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Autentisering och auktorisering",
    "titleJa": "{認証|にんしょう}と{認可|にんか}",
-   "descriptionSv": "Hur ett system skyddar sina uppgifter: hur det kontrollerar vem som loggar in, hur det bestämmer vad varje användare får göra och hur man förhindrar att obehöriga tar sig in.",
-   "descriptionJa": "システムがデータをどう{守|まも}るか：ログインするのがだれかをどう{確|たし}かめるか、それぞれの{利用者|りようしゃ}が{何|なに}をしてよいかをどう{決|き}めるか、そして{権限|けんげん}のない{人|ひと}の{侵入|しんにゅう}をどう{防|ふせ}ぐかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara skillnaden mellan att visa vem man är och att få göra något i ett system, och hur man skyddar sitt konto.",
+   "descriptionJa": "システムで{本人|ほんにん}であることを{示|しめ}すことと、{何|なに}かをする{許可|きょか}を{得|え}ることの{違|ちが}い、そして{自分|じぶん}のアカウントを{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "säkerhet"
+    "säkerhet",
+    "it"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.databaser-och-register"
+   ],
    "related": [],
    "recommendedOrder": 3810.5081,
    "words": [
@@ -108092,19 +108094,20 @@
   {
    "id": "m.versionshantering-med-git",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Versionshantering med Git",
    "titleJa": "Gitによるバージョン{管理|かんり}",
-   "descriptionSv": "Hur programmerare arbetar tillsammans i samma kod: hur varje ändring sparas och följs upp, hur man arbetar på egen hand utan att störa andra och hur man gör när två ändringar krockar.",
-   "descriptionJa": "プログラマーが{同|おな}じコードでどう{協力|きょうりょく}するか：{変更|へんこう}を{一|ひと}つずつどう{保存|ほぞん}して{追跡|ついせき}するか、ほかの{人|ひと}のじゃまをせずにどう{一人|ひとり}で{作業|さぎょう}するか、そして{二|ふた}つの{変更|へんこう}がぶつかったときにどうするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur många personer kan skriva i samma kod samtidigt, hur ändringar sparas och hur nya ändringar granskas innan de blir en del av appen.",
+   "descriptionJa": "{大勢|おおぜい}が{同時|どうじ}に{同|おな}じコードを{書|か}く{方法|ほうほう}、{変更|へんこう}がどう{保存|ほぞん}されるか、{新|あたら}しい{変更|へんこう}がアプリに{入|はい}る{前|まえ}にどう{確認|かくにん}されるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "samarbete"
+    "programmering"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.autentisering-och-auktorisering"
+   ],
    "related": [],
    "recommendedOrder": 3810.5087,
    "words": [
@@ -108155,19 +108158,21 @@
   {
    "id": "m.automatiserad-testning",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Automatiserad testning",
    "titleJa": "{自動|じどう}テスト",
-   "descriptionSv": "Hur man kontrollerar att ett program fungerar: skillnaden mellan att testa för hand och att låta datorn göra det, hur ett bra test är byggt och vad man gör när något inte fungerar.",
-   "descriptionJa": "プログラムが{正|ただ}しく{動|うご}くかをどう{確|たし}かめるか：{手作業|てさぎょう}でテストすることとコンピューターに{任|まか}せることの{違|ちが}い、よいテストの{作|つく}り{方|かた}、そして{何|なに}かがうまく{動|うご}かないときにどうするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur man låter datorn kontrollera att koden fungerar, hur ett bra test är byggt och vad man gör när ett test inte går igenom.",
+   "descriptionJa": "コンピューターにコードが{正|ただ}しく{動|うご}くかを{確認|かくにん}させる{方法|ほうほう}、よいテストの{作|つく}り{方|かた}、テストが{通|とお}らないときにどうするかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "kvalitet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.versionshantering-med-git"
+   ],
    "related": [],
    "recommendedOrder": 3810.5093,
    "words": [
@@ -108218,19 +108223,21 @@
   {
    "id": "m.distribution-och-driftsattning",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Distribution och driftsättning",
    "titleJa": "{配布|はいふ}とデプロイ",
-   "descriptionSv": "Hur ett program når användarna: hur en ny version provas och sätts i drift, hur man håller ett system igång när många använder det och vad som händer när något går fel.",
-   "descriptionJa": "プログラムがどう{利用者|りようしゃ}に{届|とど}くか：{新|あたら}しいバージョンをどう{試|ため}して{本番|ほんばん}に{導入|どうにゅう}するか、{大勢|おおぜい}が{使|つか}うときにシステムをどう{動|うご}かし{続|つづ}けるか、そして{何|なに}かがうまくいかないときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur ny kod går från test till de riktiga användarna, hur man ser till att ett system fortsätter att fungera och vad som händer när det inte gör det.",
+   "descriptionJa": "{新|あたら}しいコードがテストから{本当|ほんとう}の{利用者|りようしゃ}に{届|とど}くまでの{流|なが}れ、システムを{動|うご}かし{続|つづ}ける{方法|ほうほう}、うまく{動|うご}かないときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "drift"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.automatiserad-testning"
+   ],
    "related": [],
    "recommendedOrder": 3810.51,
    "words": [
@@ -116117,16 +116124,16 @@
   {
    "id": "m.forbranningsmotorer",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Förbränningsmotorer",
    "titleJa": "{内燃機関|ないねんきかん}",
-   "descriptionSv": "Du lär dig hur en bilmotor fungerar inuti och vad mekanikern menar när hon talar om motorns delar, olja och kylning, och du kan beskriva när en motor låter eller går fel.",
-   "descriptionJa": "{車|くるま}のエンジンが{中|なか}でどのように{動|うご}くか、そして{整備士|せいびし}がエンジンの{部品|ぶひん}やオイル、{冷却|れいきゃく}について{話|はな}すときに{何|なに}を{言|い}っているのかを{学|まな}びます。エンジンの{音|おと}や{調子|ちょうし}がおかしいときに、それを{説明|せつめい}できるようになります。",
+   "descriptionSv": "Lär dig förklara hur en förbränningsmotor gör bränsle till rörelse, vad som skiljer en bensinmotor från en dieselmotor och hur man tar hand om motorn.",
+   "descriptionJa": "{内燃機関|ないねんきかん}が{燃料|ねんりょう}をどう{動|うご}きに{変|か}えるか、ガソリンエンジンとディーゼルエンジンの{違|ちが}い、エンジンの{手入|てい}れの{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
-    "fordon"
+    "fordon",
+    "motorer"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -116178,21 +116185,23 @@
    "bodyFile": "forbranningsmotorer.json"
   },
   {
-   "id": "m.fo-112",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Växellåda och transmission (utkast)",
-   "titleJa": "ギアボックスと{動力伝達装置|どうりょくでんたつそうち}",
-   "descriptionSv": "Du lär dig hur kraften går från motorn till hjulen och vad man säger när man kör en bil med koppling och växelspak, och du kan förstå mekanikerns förklaring när något låter fel i växellådan eller drivningen.",
-   "descriptionJa": "エンジンの{力|ちから}がどのように{車輪|しゃりん}まで{伝|つた}わるか、そしてクラッチとシフトレバーのある{車|くるま}を{運転|うんてん}するときに{何|なに}と{言|い}うかを{学|まな}びます。ギアボックスや{駆動系|くどうけい}から{変|へん}な{音|おと}がするとき、{整備士|せいびし}の{説明|せつめい}がわかるようになります。",
+   "id": "m.att-kora-bil-med-manuell-vaxellada",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Att köra bil med manuell växellåda",
+   "titleJa": "マニュアル{車|しゃ}の{運転|うんてん}",
+   "descriptionSv": "Lär dig förklara hur kraften går från motorn till hjulen och beskriva steg för steg hur man växlar och kör iväg med en manuell växellåda.",
+   "descriptionJa": "エンジンの{力|ちから}が{車輪|しゃりん}にどう{伝|つた}わるかを{説明|せつめい}し、マニュアル{車|しゃ}でギアを{変|か}えて{発進|はっしん}する{手順|てじゅん}を{一|ひと}つずつ{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
-    "fordon"
+    "fordon",
+    "körkort"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.forbranningsmotorer"
+   ],
    "related": [],
    "recommendedOrder": 4210.5112,
    "words": [
@@ -116238,7 +116247,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-112.json"
+   "bodyFile": "att-kora-bil-med-manuell-vaxellada.json"
   },
   {
    "id": "m.bromssystem",
