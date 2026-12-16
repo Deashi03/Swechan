@@ -1,19 +1,20 @@
 {
  "id": "m.karnkraftverk",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Kärnkraftverk",
  "titleJa": "{原子力発電所|げんしりょくはつでんしょ}",
- "descriptionSv": "Hur ett kärnkraftverk gör el av värmen från kärnbränsle, hur man arbetar med säkerhet och strålning och varför kärnavfall och kärnkraftens framtid väcker debatt i Sverige.",
- "descriptionJa": "{原子力発電所|げんしりょくはつでんしょ}が{核燃料|かくねんりょう}の{熱|ねつ}からどうやって{電気|でんき}をつくるか、{安全|あんぜん}と{放射線|ほうしゃせん}にどう{取|と}り{組|く}んでいるか、そしてなぜ{核廃棄物|かくはいきぶつ}や{原子力|げんしりょく}の{将来|しょうらい}がスウェーデンで{議論|ぎろん}になるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ett kärnkraftverk gör el, vilka risker det finns och hur man skyddar människor och tar hand om det använda bränslet.",
+ "descriptionJa": "{原子力発電所|げんしりょくはつでんしょ}がどのように{電気|でんき}を{作|つく}るか、どんな{危険|きけん}があるか、そして{人々|ひとびと}を{守|まも}り{使用済|しようず}み{燃料|ねんりょう}をどう{扱|あつか}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T03",
  "tags": [
   "energi",
-  "teknik",
-  "elproduktion"
+  "kärnkraft"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.solceller"
+ ],
  "related": [],
  "recommendedOrder": 3910.609,
  "words": [
@@ -59,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett besök på ett kärnkraftverk",
+  "titleSv": "El från atomkärnor",
   "paragraphs": [
-   "Hiroshi läser till ingenjör i Uppsala. En dag åker hans klass på besök till ett kärnkraftverk vid havet. Där finns tre kärnreaktorer, och de gör en stor del av elen i Sverige.",
-   "En guide förklarar hur kraftverket fungerar. I kärnreaktorn finns kärnbränsle av uran. Det blir mycket varmt, och värmen gör vatten till ånga. Ångan får en turbin att gå runt, och generatorn gör el. Kylvattnet tar man från havet.",
-   "Säkerheten är mycket viktig. Alla besökare får bära en liten mätare som visar hur mycket strålning de får. Genom ett fönster ser de kontrollrummet, där personalen sitter vid skärmarna dygnet runt.",
-   "Hiroshi kommer från Japan och minns olyckan 2011, när det blev härdsmälta i tre kärnreaktorer. Guiden berättar att de som bor nära kraftverket här har fått jodtabletter hemskickade. – Men de ska bara tas om myndigheterna säger det, säger hon.",
-   "Till sist pratar de om kärnavfallet. Det ska ligga i ett slutförvar djupt nere i berget i 100 000 år. År 1980 röstade svenskarna i en folkomröstning om att avveckla kärnkraften. I dag vill många i stället öka kärnreaktorernas livslängd. Hiroshi vet inte riktigt vad han själv tycker."
+   "Ett kärnkraftverk gör el på ungefär samma sätt som många andra kraftverk: värme kokar vatten, och ångan driver en turbin som är kopplad till en generator. Skillnaden är var värmen kommer ifrån. I ett kärnkraftverk bildas den i en kärnreaktor, där atomkärnor delas.",
+   "Kärnbränslet består av små hårda bitar av uran som ligger i långa rör av metall. Bränslet brinner inte, utan värmen kommer från att atomkärnor delas. Man styr kärnreaktorn med stavar som kan bromsa den. Allt följs noga från ett kontrollrum, där personalen sitter vid skärmar hela tiden.",
+   "Ett kärnkraftverk behöver mycket kylvatten. De svenska kärnkraftverken ligger vid havet och tar sitt kylvatten därifrån. Vattnet blir några grader varmare och släpps sedan tillbaka ut i havet. Om man inte kan kyla kärnreaktorn kan bränslet bli så varmt att det smälter. Det kallas härdsmälta och är den farligaste olyckan som kan hända. Det hände till exempel i Japan 2011, efter den stora tsunamin.",
+   "Vid en sådan olycka kan radioaktiva ämnen komma ut i luften, och då kan människor få farlig strålning. Därför har kärnreaktorn tjocka väggar av stål och betong. De som bor nära ett svenskt kärnkraftverk har fått jodtabletter hemskickade. De ska bara ta dem om myndigheterna säger det.",
+   "När bränslet är använt blir det kärnavfall, som är farligt i ungefär 100 000 år. I Sverige ska det läggas i ett slutförvar ungefär 500 meter ner i berget vid kusten norr om Stockholm. Där ska det ligga i kapslar av koppar, med lera runt omkring."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var ligger kärnkraftverket som klassen besöker?",
+    "promptSv": "Var bildas värmen i ett kärnkraftverk?",
     "options": [
-     "I fjällen",
-     "Mitt i Uppsala",
-     "Vid havet",
-     "Vid en älv i norr"
+     "I turbinen",
+     "I kärnreaktorn",
+     "I kontrollrummet",
+     "I kylvattnet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En dag åker hans klass på besök till ett kärnkraftverk vid havet.",
-    "explanationJa": "{海|うみ}のそばにあります。"
+    "correctIndex": 1,
+    "explanationSv": "I ett kärnkraftverk bildas den i en kärnreaktor, där atomkärnor delas.",
+    "explanationJa": "{原子力発電所|げんしりょくはつでんしょ}では、{原子核|げんしかく}が{分裂|ぶんれつ}する{原子炉|げんしろ}で{熱|ねつ}が{生|う}まれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad gör ångan i kraftverket?",
-    "options": [
-     "Den kyler ner kärnreaktorn",
-     "Den blir till kärnavfall",
-     "Den får en turbin att gå runt",
-     "Den skyddar mot strålning"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Ångan får en turbin att gå runt, och generatorn gör el.",
-    "explanationJa": "{蒸気|じょうき}がタービンを{回|まわ}します。"
+    "focus": "detail",
+    "statementSv": "De svenska kärnkraftverken tar sitt kylvatten från havet.",
+    "correct": true,
+    "explanationSv": "De svenska kärnkraftverken ligger vid havet och tar sitt kylvatten därifrån.",
+    "explanationJa": "スウェーデンの{原子力発電所|げんしりょくはつでんしょ}は{海|うみ}のそばにあり、{冷却水|れいきゃくすい}を{海|うみ}から{取|と}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "När ska man ta jodtabletterna?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när bränslet i kärnreaktorn blir så varmt att det smälter?",
     "options": [
-     "Varje morgon",
-     "När man besöker kraftverket",
-     "Om man känner sig sjuk",
-     "När myndigheterna säger det"
+     "Slutförvar",
+     "Kärnavfall",
+     "Härdsmälta",
+     "Kylvatten"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Men de ska bara tas om myndigheterna säger det, säger hon.",
-    "explanationJa": "{当局|とうきょく}が{指示|しじ}したときだけ{飲|の}みます。"
+    "correctIndex": 2,
+    "explanationSv": "Det kallas härdsmälta och är den farligaste olyckan som kan hända.",
+    "explanationJa": "{燃料|ねんりょう}が{溶|と}けることを「härdsmälta（メルトダウン）」と{言|い}い、いちばん{危険|きけん}な{事故|じこ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kärnavfallet ska ligga i slutförvaret i ungefär hundra år.",
+    "focus": "inference",
+    "statementSv": "Man ska ta jodtabletterna så fort man har fått dem hemskickade.",
     "correct": false,
-    "explanationSv": "Det ska ligga i ett slutförvar djupt nere i berget i 100 000 år.",
-    "explanationJa": "{百年|ひゃくねん}ではなく、10{万年|まんねん}です。"
+    "explanationSv": "De ska bara ta dem om myndigheterna säger det.",
+    "explanationJa": "ヨウ{素剤|そざい}は、{当局|とうきょく}から{指示|しじ}があったときだけ{飲|の}みます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Alla i Sverige tycker likadant om kärnkraft.",
-    "correct": false,
-    "explanationSv": "År 1980 röstade svenskarna i en folkomröstning om att avveckla kärnkraften. I dag vill många i stället öka kärnreaktorernas livslängd.",
-    "explanationJa": "{原子力|げんしりょく}についての{意見|いけん}は{人|ひと}によって{違|ちが}い、{時代|じだい}によっても{変|か}わってきました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Forsmarks kärnkraftverk vid Östersjön, norr om Stockholm, har tre reaktorer i drift.",
-    "source": "Strålsäkerhetsmyndigheten, ”Kärnkraftverk i Sverige”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "De svenska kärnkraftverken ligger vid havet och använder havsvatten som kylvatten.",
-    "source": "Strålsäkerhetsmyndigheten, ”Så fungerar ett kärnkraftverk”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Efter jordbävningen och tsunamin i mars 2011 blev det härdsmälta i tre reaktorer i Fukushima Daiichi.",
-    "source": "IAEA, ”The Fukushima Daiichi Accident” (2015)",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hushåll nära de svenska kärnkraftverken får jodtabletter, som bara ska tas när myndigheterna uppmanar till det.",
-    "source": "Strålsäkerhetsmyndigheten, ”Jodtabletter”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det använda kärnbränslet ska slutförvaras i berget i Forsmark och isoleras i omkring 100 000 år.",
-    "source": "Svensk Kärnbränslehantering (SKB), ”Slutförvaret för använt kärnbränsle”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Folkomröstningen om kärnkraft hölls den 23 mars 1980.",
-    "source": "Nationalencyklopedin, uppslaget ”kärnkraftsomröstningen”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Varför läggs kärnavfallet djupt ner i berget?",
+    "options": [
+     "Det är farligt under mycket lång tid",
+     "Det ska användas som kylvatten",
+     "Det ska användas igen snart",
+     "Det är för tungt att flytta"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När bränslet är använt blir det kärnavfall, som är farligt i ungefär 100 000 år.",
+    "explanationJa": "{核廃棄物|かくはいきぶつ}は{約|やく}10{万年|まんねん}も{危険|きけん}なので、{岩盤|がんばん}の{深|ふか}いところに{置|お}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kärnkraft och om säkerhet.",
+  "scenarioSv": "Ni pratar om kärnkraft i Sverige och i Japan.",
   "discussionPoints": [
-   "Finns det kärnkraftverk i ditt hemland?",
-   "Skulle du vilja bo nära ett kärnkraftverk?",
+   "Vad vet du om kärnkraft i Japan?",
+   "Skulle du vilja bo nära ett kärnkraftverk? Varför eller varför inte?",
    "Vad tycker du att man ska göra med kärnavfallet?",
-   "Ska Sverige bygga nya reaktorer? Varför eller varför inte?"
+   "Behöver världen mer eller mindre kärnkraft, tycker du?"
   ]
  },
  "standard": 2
