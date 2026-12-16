@@ -1,19 +1,21 @@
 {
  "id": "m.krokodildjur",
  "contentVersion": 10,
- "updatedAt": "2026-12-03",
- "titleSv": "Krokodildjur",
- "titleJa": "ワニ{類|るい}",
- "descriptionSv": "Du lär dig skilja krokodiler, alligatorer, kajmaner och gavialer åt och förstå hur krokodildjuren jagar, svalkar sig och tar hand om sina ungar.",
- "descriptionJa": "クロコダイル、アリゲーター、カイマン、ガビアルの{見分|みわ}け{方|かた}と、ワニ{類|るい}がどのように{狩|か}りをし、{体|からだ}を{冷|ひ}やし、{子|こ}どもの{世話|せわ}をするかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Krokodiler, ormar och valar",
+ "titleJa": "ワニ、ヘビ、クジラ",
+ "descriptionSv": "Lär dig berätta om krokodiler och några andra djur: hur de ser ut, var de lever och vad de gör, till exempel när du tittar på ett naturprogram.",
+ "descriptionJa": "ワニやほかのいくつかの{動物|どうぶつ}について、{姿|すがた}、すむ{場所|ばしょ}、{行動|こうどう}を、たとえば{自然|しぜん}{番組|ばんぐみ}を{見|み}ながら{話|はな}せるようになります。",
  "categoryId": "R05-A03-T05",
  "tags": [
-  "natur",
+  "fritid",
   "djur",
-  "kräldjur"
+  "natur"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.rovdjur-och-bytesdjur"
+ ],
  "related": [],
  "recommendedOrder": 2700.6193,
  "words": [
@@ -59,119 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Krokodil eller alligator?",
+  "titleSv": "Ett naturprogram om krokodiler",
   "paragraphs": [
-   "Ida och hennes pappa Johan tittar på ett naturprogram om krokodildjur. Krokodiler, alligatorer, kajmaner och gavialer lever i floder, sjöar och träsk, de flesta i tropiska länder. De har ett hårt pansar på ryggen och starka käkar.",
-   "– Hur ser man skillnad på en krokodil och en alligator? frågar Ida. Programmet visar det. Alligatorn har en bred och rund nos. Krokodilen har en smalare nos, och när den stänger munnen syns tänderna i underkäken. Gavialen har den smalaste nosen av alla. Den har många små vassa tänder och fångar mest fisk.",
-   "Krokodildjur är rovdjur. En krokodil kan ligga på lur i vattnet i flera timmar. Bara ögonen och näsan syns över vattnet. När ett byte kommer för att dricka, anfaller den mycket snabbt.",
-   "Sedan visar programmet en krokodil som ligger på stranden och gapar. – Är den arg? frågar Ida. – Nej, säger Johan. Den gapar för att svalka sig. Krokodiler har inte svettkörtlar som vi.",
-   "Till sist visar programmet en krokodilhona som vaktar sitt bo. När ungarna kommer ut ur äggen, bär hon dem försiktigt i munnen ner till vattnet. – Krokodildjurens släktingar levde redan på dinosauriernas tid, säger rösten i programmet. Ida tycker att krokodilerna ser ut som små dinosaurier."
+   "Ida och hennes pappa Johan tittar på ett naturprogram om krokodildjur. Krokodiler, kajmaner och gavialer hör alla till den gruppen. De flesta lever i floder och sjöar i varma länder.",
+   "Först visar programmet en krokodil i Afrika. Den ligger stilla i vattnet, och bara ögonen och nosen syns. – Den väntar på att ett djur ska komma och dricka, säger Johan. Krokodilens rygg är täckt av ett hårt pansar.",
+   "Sedan kommer en kajman i Sydamerika. Den är mindre än krokodilen. En hona vaktar sitt bo på stranden, och ingen får komma nära. Efter det visar programmet en gavial i Indien. Den har en lång och smal nos och fångar fisk med den.",
+   "– Finns det krokodiler i Sverige? frågar Ida. – Nej, det är för kallt här, säger Johan. Men vi har ormar. De kan ringla sig på en varm sten i solen. Och kopparödlan ser ut som en orm, men den är en benlös ödla.",
+   "Till sist visar programmet havet. En blåval simmar förbi. – Den är världens största djur, säger Johan. Den är mycket större än alla krokodiler! Ida skrattar. Hon vill se programmet en gång till."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ser alligatorns nos ut?",
+    "promptSv": "Vad syns av krokodilen när den ligger i vattnet?",
     "options": [
-     "Lång och smal",
-     "Spetsig och vit",
-     "Bred och rund",
-     "Kort och gul"
+     "Hela kroppen",
+     "Bara svansen",
+     "Bara ryggen",
+     "Bara ögonen och nosen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Alligatorn har en bred och rund nos.",
-    "explanationJa": "アリゲーターの{鼻先|はなさき}は{広|ひろ}くて{丸|まる}いです。"
+    "correctIndex": 3,
+    "explanationSv": "Den ligger stilla i vattnet, och bara ögonen och nosen syns.",
+    "explanationJa": "ワニは{水|みず}の{中|なか}でじっとしていて、{目|め}と{鼻先|はなさき}だけが{見|み}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad äter gavialen mest?",
-    "options": [
-     "Gräs",
-     "Fisk",
-     "Frukt",
-     "Fåglar"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den har många små vassa tänder och fångar mest fisk.",
-    "explanationJa": "ガビアルはおもに{魚|さかな}を{捕|と}ります。"
+    "statementSv": "Kajmanen är större än krokodilen.",
+    "correct": false,
+    "explanationSv": "Den är mindre än krokodilen.",
+    "explanationJa": "カイマンはクロコダイルより{小|ちい}さいです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför gapar krokodilen på stranden?",
+    "focus": "usage",
+    "promptSv": "Vad gör honan när hon vaktar sitt bo?",
     "options": [
-     "För att den är arg",
-     "För att svalka sig",
-     "För att den är hungrig",
-     "För att den ska sova"
+     "Hon bygger ett nytt bo.",
+     "Hon lämnar boet en stund.",
+     "Hon stannar nära och ser till att ingen kommer fram.",
+     "Hon letar efter mat i floden."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den gapar för att svalka sig.",
-    "explanationJa": "{体|からだ}を{冷|ひ}やすために{口|くち}を{開|あ}けています。"
+    "correctIndex": 2,
+    "explanationSv": "En hona vaktar sitt bo på stranden, och ingen får komma nära.",
+    "explanationJa": "「vakta」は、そばにいて{誰|だれ}も{近|ちか}づかないように{守|まも}ることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "När krokodilen ligger på lur syns hela kroppen över vattnet.",
-    "correct": false,
-    "explanationSv": "Bara ögonen och näsan syns över vattnet.",
-    "explanationJa": "{水|みず}の{上|うえ}に{見|み}えるのは{目|め}と{鼻|はな}だけです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Krokodilhonan bär ungarna i munnen ner till vattnet.",
+    "focus": "inference",
+    "statementSv": "Det lever inga krokodiler i naturen i Sverige.",
     "correct": true,
-    "explanationSv": "När ungarna kommer ut ur äggen, bär hon dem försiktigt i munnen ner till vattnet.",
-    "explanationJa": "メスは{子|こ}どもを{口|くち}に{入|い}れて{水|みず}まで{運|はこ}びます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Till krokodildjuren hör krokodiler, alligatorer, kajmaner och gavialer, knappt 30 nu levande arter. De flesta lever i tropiska områden; de två alligatorarterna lever i USA och Kina.",
-    "source": "Store norske leksikon (krokodiller); Nationalencyklopedin (krokodildjur)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Nej, det är för kallt här, säger Johan.",
+    "explanationJa": "ヨハンによると、スウェーデンは{寒|さむ}すぎるのでワニはいません。"
    },
    {
-    "text": "Alligatorer har en bredare, U-formad nos. Hos krokodiler syns tänder i underkäken när munnen är stängd. Gavialen har en mycket smal nos, äter främst fisk, lever i Indien och Nepal och är akut hotad.",
-    "source": "Store norske leksikon (krokodiller); IUCN:s rödlista",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Krokodildjur jagar ofta genom att ligga stilla i vattnet med bara ögon och näsborrar över ytan. De gapar ofta på land, vilket anses hjälpa dem att reglera kroppstemperaturen.",
-    "source": "Store norske leksikon (krokodiller)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hos många krokodildjur vaktar honan boet och bär de nykläckta ungarna i munnen ner till vattnet.",
-    "source": "Store norske leksikon (krokodiller)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Krokodildjurens släktingar levde redan under dinosauriernas tid.",
-    "source": "Naturhistoriska riksmuseet (dinosaurier och kräldjur)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är kopparödlan inte en orm?",
+    "options": [
+     "Den har fyra långa ben.",
+     "Den är en ödla, fast den inte har några ben.",
+     "Den lever i havet.",
+     "Den är större än en orm."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Och kopparödlan ser ut som en orm, men den är en benlös ödla.",
+    "explanationJa": "ヒメアシナシトカゲはヘビのように{見|み}えますが、{脚|あし}のないトカゲです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om krokodildjur och andra stora djur.",
+  "scenarioSv": "Ni pratar om djur som ni har sett i naturen, på zoo eller på tv.",
   "discussionPoints": [
-   "Har du sett en krokodil eller en alligator? Var?",
-   "Vilket djur tycker du är farligast i naturen?",
-   "Varför tror du att många människor är rädda för krokodiler?",
-   "Vad vet du om dinosaurierna?"
+   "Vilket djur skulle du helst vilja se i verkligheten?",
+   "Är du rädd för något djur? Vilket?",
+   "Vilka djur kan man se i naturen i Japan som inte finns i Sverige?",
+   "Tittar du på naturprogram? Vad tycker du om dem?"
   ]
  },
  "standard": 2
