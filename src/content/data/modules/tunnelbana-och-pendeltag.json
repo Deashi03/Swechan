@@ -1,18 +1,21 @@
 {
  "id": "m.tunnelbana-och-pendeltag",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Tunnelbana och pendeltåg",
  "titleJa": "{地下鉄|ちかてつ}と{通勤|つうきん}{電車|でんしゃ}",
- "descriptionSv": "Lär dig resa med tunnelbana och pendeltåg i en stor stad, hitta rätt station på kartan och klara dig i trängseln när det är rusningstid.",
- "descriptionJa": "{大|おお}きな{町|まち}で{地下鉄|ちかてつ}や{通勤電車|つうきんでんしゃ}に{乗|の}り、{路線図|ろせんず}で{正|ただ}しい{駅|えき}を{見|み}つけ、ラッシュアワーの{混雑|こんざつ}の{中|なか}でも{困|こま}らないようになります。",
+ "descriptionSv": "Lär dig prata om att pendla med tåg och tunnelbana, hitta rätt på stationen och förstå de oskrivna reglerna i rulltrappan.",
+ "descriptionJa": "{電車|でんしゃ}や{地下鉄|ちかてつ}での{通勤|つうきん}について{話|はな}し、{駅|えき}で{迷|まよ}わずに{移動|いどう}して、エスカレーターでの{暗黙|あんもく}のきまりを{理解|りかい}できるようになります。",
  "categoryId": "R01-A06-T01",
  "tags": [
   "resor",
-  "kollektivtrafik"
+  "kollektivtrafik",
+  "stad"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.tunnelbana-buss-och-farja"
+ ],
  "related": [],
  "recommendedOrder": 600.5127,
  "words": [
@@ -58,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Under jorden",
+  "titleSv": "Till jobbet och ut i skärgården",
   "paragraphs": [
-   "Erik bor i en förort och jobbar i innerstaden. Varje morgon tar han pendeltåget och sedan tunnelbanan. Det är snabbast att ta tunnelbanan i stan.",
-   "Nedgången till tunnelbanan ligger vid torget. Erik blippar sitt kort vid spärren och åker ner i en lång rulltrappa. Erik vet att man ska stå till höger, så att andra kan gå förbi.",
-   "På tunnelbanekartan ser han att han ska åka fem stationer. ”Dörrarna stängs”, säger rösten, och tåget kör in i en tunnel.",
-   "Det är rusningstid, och alla trängs i vagnarna. Den första vagnen brukar vara lite tommare, så Erik går dit.",
-   "En dag var han så trött att han somnade. Han åkte förbi sin station och kom fram tre stationer för långt.",
-   "Nu sätter han alltid en påminnelse i mobilen."
+   "Johan bor i en förort söder om Stockholm och jobbar i innerstaden. Varje morgon tar han pendeltåget in till stan och byter sedan till tunnelbanan.",
+   "Klockan halv åtta är det mycket folk. På pendeltåget får han nästan aldrig sitta, och alla trängs vid dörrarna.",
+   "På stationen i stan går han mot nedgången till tunnelbanan. Han blippar sitt kort vid spärren och tar rulltrappan ner. Den är lång, och här ska man stå till höger, så att de som har bråttom kan gå förbi till vänster.",
+   "En gång stod en turist till vänster och tittade på sin karta. – Ursäkta, sa en man bakom honom. Turisten förstod direkt och flyttade sig.",
+   "På helgerna är det lugnare. En lördag i juni tar Johan och hans flickvän Sofia tunnelbanan till stan och sedan en båt ut i skärgården.",
+   "Efter en timme får de gå i land på en liten ö. Där finns inga bilar, ingen tunnelbana och inga människor som trängs. – Här kunde jag bo, säger Johan."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var jobbar Erik?",
+    "promptSv": "Hur kommer Johan in till stan på morgonen?",
     "options": [
-     "I en förort",
-     "Hemma",
-     "På stationen",
-     "I innerstaden"
+     "Med båt",
+     "Med pendeltåg",
+     "Med bil",
+     "Med cykel"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Erik bor i en förort och jobbar i innerstaden.",
-    "explanationJa": "{都心|としん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Varje morgon tar han pendeltåget in till stan och byter sedan till tunnelbanan.",
+    "explanationJa": "{毎朝|まいあさ}、{通勤|つうきん}{電車|でんしゃ}で{町|まち}へ{行|い}き、{地下鉄|ちかてつ}に{乗|の}り{換|か}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var står Erik i rulltrappan?",
-    "options": [
-     "Till höger",
-     "Till vänster",
-     "I mitten",
-     "Var som helst"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Erik vet att man ska stå till höger, så att andra kan gå förbi.",
-    "explanationJa": "{他|ほか}の{人|ひと}が{通|とお}れるように、{右側|みぎがわ}に{立|た}っています。"
+    "statementSv": "Johan får alltid sitta på pendeltåget.",
+    "correct": false,
+    "explanationSv": "På pendeltåget får han nästan aldrig sitta, och alla trängs vid dörrarna.",
+    "explanationJa": "{通勤|つうきん}{電車|でんしゃ}ではほとんど{座|すわ}れません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många stationer ska Erik åka?",
+    "focus": "usage",
+    "promptSv": "Varför står Johan till höger i rulltrappan?",
     "options": [
-     "Tre",
-     "Två",
-     "Fem",
-     "Tio"
+     "Så att de som har bråttom kan gå förbi",
+     "För att han är trött",
+     "För att han ska gå av till höger",
+     "För att det är förbjudet att gå"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han ska åka fem stationer.",
-    "explanationJa": "5{駅|えき}です。"
+    "correctIndex": 0,
+    "explanationSv": "Den är lång, och här ska man stå till höger, så att de som har bråttom kan gå förbi till vänster.",
+    "explanationJa": "{急|いそ}いでいる{人|ひと}が{左側|ひだりがわ}を{通|とお}れるように、{右側|みぎがわ}に{立|た}ちます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Den första vagnen är oftast fullast.",
-    "correct": false,
-    "explanationSv": "Den första vagnen brukar vara lite tommare.",
-    "explanationJa": "{先頭|せんとう}は{少|すこ}し{空|す}いています。"
+    "promptSv": "Var blippar Johan sitt kort?",
+    "options": [
+     "Vid spärren",
+     "I rulltrappan",
+     "På pendeltåget",
+     "På båten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Han blippar sitt kort vid spärren och tar rulltrappan ner.",
+    "explanationJa": "{改札|かいさつ}でカードをかざします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik har somnat på tunnelbanan någon gång.",
+    "statementSv": "Johan tycker om att det är lugnt på ön.",
     "correct": true,
-    "explanationSv": "En dag var han så trött att han somnade.",
-    "explanationJa": "{一度|いちど}{寝|ね}てしまいました。"
+    "explanationSv": "– Här kunde jag bo, säger Johan.",
+    "explanationJa": "{車|くるま}も{人|ひと}ごみもない{島|しま}が{気|き}に{入|い}って、「ここに{住|す}みたい」と{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tunnelbana och pendeltåg: hur man reser under jorden, rusningstid och skillnader mellan Stockholm och Tokyo.",
+  "scenarioSv": "Ni pratar om att åka till jobbet eller skolan med tåg och tunnelbana.",
   "discussionPoints": [
-   "Finns det tunnelbana där du bor?",
+   "Hur åker du till jobbet eller skolan?",
    "Står man till höger eller till vänster i rulltrappan i Japan?",
-   "Har du åkt förbi din station någon gång?",
-   "Hur känns det att trängas på tåget i rusningstid?"
+   "Hur känns det att trängas på ett fullt tåg?",
+   "Har du varit i skärgården? Vad gjorde du där?"
   ]
  },
  "standard": 2
