@@ -1,19 +1,21 @@
 {
  "id": "m.trafikledning",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Trafikledning",
- "titleJa": "{運行管理|うんこうかんり}",
- "descriptionSv": "Du lär dig att förklara hur tågtrafiken styrs och vad som händer när ett fel sprider sig till andra tåg, och att förstå trafikinformation och nyheter om punktlighet.",
- "descriptionJa": "{列車|れっしゃ}の{運行|うんこう}がどのように{管理|かんり}されているか、また{一|ひと}つのトラブルがほかの{列車|れっしゃ}にどう{広|ひろ}がるかを{説明|せつめい}できるようになります。{運行情報|うんこうじょうほう}や{定時性|ていじせい}についてのニュースもわかるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Trafikledning och gatubelysning",
+ "titleJa": "{運行管理|うんこうかんり}と{街灯|がいとう}",
+ "descriptionSv": "Lär dig förklara hur tågtrafiken styrs, varför förseningar sprider sig och hur ny teknik gör stationer och gator säkrare.",
+ "descriptionJa": "{列車|れっしゃ}の{運行|うんこう}がどう{管理|かんり}されているか、なぜ{遅|おく}れが{広|ひろ}がるのか、そして{新|あたら}しい{技術|ぎじゅつ}が{駅|えき}や{通|とお}りをどう{安全|あんぜん}にしているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T05",
  "tags": [
   "järnväg",
   "trafik",
-  "arbete"
+  "belysning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.depaer-och-underhall"
+ ],
  "related": [],
  "recommendedOrder": 4110.638400000001,
  "words": [
@@ -59,96 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En morgon på trafikledningen",
+  "titleSv": "Tåg i tid och ljus på gatan",
   "paragraphs": [
-   "Kenji är trafikledare och arbetar på trafikledningen i Göteborg. Framför honom finns många datorer, där han kan övervaka alla tåg i realtid.",
-   "Klockan sju är det mycket trafik. Linjen mot kusten är enkelspår, och två företag trafikerar den med både persontåg och tåg med saker. Ett persontåg är fem minuter sent, så ett annat tåg måste invänta det vid ett tågmöte.",
-   "Plötsligt blir det signalfel norr om staden. Kenji måste prioritera: snabba persontåg får köra först, och de andra får vänta på sidospår.",
-   "Spåren in till Göteborg är en flaskhals. Där finns det inte tillräckligt med kapacitet, så ett enda fel ger snabbt följdförseningar för många tåg. Kenji bestämmer att man ska leda om några tåg på en annan linje. Omledningen gör resan längre, men tågen kommer i alla fall fram.",
-   "Information om trafikstörningen går ut till alla som reser. Efter två timmar är felet borta, och tågen går enligt tidtabellen igen.",
-   "På kvällen läser Kenji att punktligheten var dålig i dag. – Det är en del av jobbet, säger han. Vi gör allt för att tågen ska komma fram i tid."
+   "Bakom varje tågresa finns trafikledningen. Där följer personalen hela järnvägen på datorer och bestämmer vilka tåg som ska köra först, så att det blir säkert och tågen kommer fram i tid. När flera företag trafikerar samma linje med många tåg, blir det ett svårt arbete.",
+   "Ett mått på hur bra det fungerar är punktligheten, alltså hur ofta tågen kommer i tid. I Sverige räknas ett tåg som i tid om det kommer fram högst fem minuter sent. Ett problem är följdförseningar. Om ett tåg är sent måste andra tåg ofta vänta på det, och då blir också de sena. Ett enda fel kan på så sätt ge förseningar för hundratals tåg.",
+   "Ibland stannar tågen för att det finns människor i spårområdet, där bara personal med lov får vara. Nya tunnelbanor har därför ofta plattformsdörrar, en vägg med dörrar längs perrongen som bara öppnas när tåget står still. Då kan ingen ramla ner på spåret. Plattformsdörrar gör det också möjligt att låta tågen vara förarlösa, alltså köra utan förare, med hjälp av datorer. Sådana tunnelbanor finns till exempel i Danmark och i flera städer i Japan.",
+   "Även på gatorna behövs teknik för att människor ska kunna ta sig fram säkert. När det blir mörkt tänds lamporna i lyktstolparna. Högst upp på stolpen sitter armaturen, den del som håller lampan och riktar ljuset ner mot gatan.",
+   "Många kommuner byter nu ut gamla armaturer mot nya med LED. De drar mindre el och lyser bara ner mot marken, inte upp mot himlen. Lamporna kan också kopplas till ett system som visar om de fungerar. Om en lampa slocknar får kommunen veta det direkt och kan skicka någon som lagar den."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur kan Kenji följa alla tåg?",
+    "promptSv": "När räknas ett tåg som i tid i Sverige?",
     "options": [
-     "På datorer, i realtid",
-     "Genom att åka med tågen",
-     "Genom att ringa stationerna",
-     "På en karta av papper"
+     "Om det är högst en timme sent",
+     "Bara om det kommer exakt i tid",
+     "Om det är högst fem minuter sent",
+     "Om det är högst femton minuter sent"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Framför honom finns många datorer, där han kan övervaka alla tåg i realtid.",
-    "explanationJa": "ケンジはコンピューターで、すべての{列車|れっしゃ}をリアルタイムで{監視|かんし}しています。"
+    "correctIndex": 2,
+    "explanationSv": "I Sverige räknas ett tåg som i tid om det kommer fram högst fem minuter sent.",
+    "explanationJa": "スウェーデンでは、5{分|ふん}{以内|いない}の{遅|おく}れなら{定刻|ていこく}とみなされます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför måste ett tåg invänta ett annat tåg?",
+    "focus": "usage",
+    "promptSv": "Vad är en följdförsening?",
     "options": [
-     "Det är dubbelspår",
-     "Det är enkelspår och ett tåg är sent",
-     "Det finns inga stationer",
-     "Det är rusningstrafik i tunnelbanan"
+     "En försening som beror på snö",
+     "Ett tåg som kommer för tidigt",
+     "Ett tåg som är förarlöst",
+     "En försening som kommer av att ett annat tåg är sent"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Linjen mot kusten är enkelspår … Ett persontåg är fem minuter sent, så ett annat tåg måste invänta det vid ett tågmöte.",
-    "explanationJa": "{単線|たんせん}で、{旅客列車|りょかくれっしゃ}が5{分|ふん}{遅|おく}れているからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilka tåg får köra först när det blir signalfel?",
-    "options": [
-     "Tåg med saker",
-     "Snabba persontåg",
-     "Gamla tåg",
-     "Tåg som är tomma"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Kenji måste prioritera: snabba persontåg får köra först …",
-    "explanationJa": "{速|はや}い{旅客列車|りょかくれっしゃ}が{優先|ゆうせん}されます。"
+    "correctIndex": 3,
+    "explanationSv": "Om ett tåg är sent måste andra tåg ofta vänta på det, och då blir också de sena.",
+    "explanationJa": "ほかの{列車|れっしゃ}の{遅|おく}れを{待|ま}つために{起|お}きる{遅|おく}れのことです。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Plattformsdörrar gör det lättare att ha förarlösa tåg.",
+    "correct": true,
+    "explanationSv": "Plattformsdörrar gör det också möjligt att låta tågen vara förarlösa, alltså köra utan förare, med hjälp av datorer.",
+    "explanationJa": "ホームドアがあると、{無人運転|むじんうんてん}の{列車|れっしゃ}を{走|はし}らせることができます。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Spåren in till Göteborg har mycket kapacitet.",
-    "correct": false,
-    "explanationSv": "Spåren in till Göteborg är en flaskhals. Där finns det inte tillräckligt med kapacitet …",
-    "explanationJa": "ヨーテボリへの{線路|せんろ}はボトルネックで、{容量|ようりょう}が{足|た}りません。"
+    "promptSv": "Var sitter armaturen på en lyktstolpe?",
+    "options": [
+     "Längst ner",
+     "I marken",
+     "Högst upp",
+     "Mitt på stolpen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Högst upp på stolpen sitter armaturen, den del som håller lampan och riktar ljuset ner mot gatan.",
+    "explanationJa": "{照明器具|しょうめいきぐ}は{柱|はしら}のいちばん{上|うえ}にあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Omledningen gör resan längre.",
-    "correct": true,
-    "explanationSv": "Omledningen gör resan längre, men tågen kommer i alla fall fram.",
-    "explanationJa": "{迂回|うかい}で{移動|いどう}{時間|じかん}は{長|なが}くなりますが、{列車|れっしゃ}は{目的地|もくてきち}に{着|つ}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Trafikverket räknar ett tåg som punktligt om det ankommer till slutstationen högst fem minuter efter tidtabellen.",
-    "source": "Trafikverket, Punktlighet på järnväg (officiell statistik)",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "focus": "inference",
+    "statementSv": "Med de nya systemen måste kommunen vänta på att någon ringer när en lampa slocknar.",
+    "correct": false,
+    "explanationSv": "Om en lampa slocknar får kommunen veta det direkt och kan skicka någon som lagar den.",
+    "explanationJa": "{明|あか}かりが{消|き}えると、{市|し}はすぐにそれを{知|し}ることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur tågtrafiken styrs och om vad man gör när tågen blir sena.",
+  "scenarioSv": "Ni pratar om kollektivtrafik och om att röra sig i staden.",
   "discussionPoints": [
-   "Skulle du vilja arbeta som trafikledare? Varför eller varför inte?",
-   "Vilka tåg tycker du ska prioriteras när det är fel på spåret?",
-   "Hur bra är punktligheten där du bor, tycker du?",
-   "Har du varit med om en lång omledning eller många följdförseningar?"
+   "Brukar dina tåg och bussar komma i tid? Hur känns det när de är sena?",
+   "Skulle du känna dig trygg på ett förarlöst tåg? Varför eller varför inte?",
+   "Vad tycker du om plattformsdörrar? Borde alla stationer ha dem?",
+   "Är gatorna där du bor tillräckligt ljusa på kvällen?"
   ]
  },
  "standard": 2
