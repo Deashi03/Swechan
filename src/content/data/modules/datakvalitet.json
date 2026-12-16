@@ -1,19 +1,20 @@
 {
  "id": "m.datakvalitet",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Datakvalitet",
  "titleJa": "データ{品質|ひんしつ}",
- "descriptionSv": "Hur man beskriver fel och brister i data, till exempel uppgifter som saknas, är gamla eller skrivna på olika sätt, och hur man talar om att rensa och rätta data så att den går att lita på.",
- "descriptionJa": "データの{誤|あやま}りや{欠陥|けっかん}を{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。たとえば、{抜|ぬ}けている{情報|じょうほう}、{古|ふる}くなった{情報|じょうほう}、ばらばらな{書|か}き{方|かた}の{情報|じょうほう}などです。また、データを{信頼|しんらい}できるものにするために、{整理|せいり}して{直|なお}すことについて{話|はな}す{方法|ほうほう}も{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad som gör data bra eller dålig, hur fel kommer in i uppgifter och hur man kontrollerar data innan man räknar med den.",
+ "descriptionJa": "データのよし{悪|あ}しを{決|き}めるもの、{情報|じょうほう}に{間違|まちが}いが{入|はい}る{理由|りゆう}、そして{計算|けいさん}する{前|まえ}にデータをどう{確認|かくにん}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T04",
  "tags": [
-  "programmering",
   "teknik",
-  "statistik"
+  "data"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tidskomplexitet"
+ ],
  "related": [],
  "recommendedOrder": 3810.5177,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Fel adress på bussen",
+  "titleSv": "Bra data och dålig data",
   "paragraphs": [
-   "Elin arbetar på kommunen med skolskjutsar. Varje höst får hon en lista från ett register med alla barn som ska åka buss till skolan. I år blev det fel: en buss stannade vid ett hus där ingen bodde längre, och ett barn fick ingen plats alls.",
-   "Elin och hennes kollega Nils börjar kontrollera listan. De hittar många problem. Några adresser är inaktuella, eftersom familjerna har flyttat. Vissa uppgifter är ofullständiga: det saknas telefonnummer till föräldrarna. Ett barn finns med två gånger, och en sådan dubblett tar en plats i bussen i onödan.",
-   "Det finns också stavfel i gatunamnen, och datumen är skrivna i olika format. En person har skrivit 2026-08-17 och en annan 17/8. – Det är inkonsekvent, säger Nils. Programmet förstår inte att det är samma dag. Ett barn har födelseåret 1926. – Det är ett extremvärde, skrattar Elin. Det måste finnas en felkälla. Kanske har någon skrivit fel, ungefär som ett mätfel när man väger något på en våg som visar fel.",
-   "De rensar listan och korrigerar alla felaktiga uppgifter. Sedan ringer de några familjer för att kontrollera att adresserna är korrekta. Det tar en hel vecka. – Nu är listan tillförlitlig, säger Elin.",
-   "Chefen vill köpa ett nytt program som planerar bussarna. – Det hjälper inte om datakvaliteten är dålig, säger Nils. Först måste någon mata in rätt uppgifter. Kommunen bestämmer att alla som skriver i registret ska följa samma regler i fortsättningen."
+   "Många tror att en snabb dator alltid ger bra resultat. Men en dators prestanda hjälper inte om uppgifterna som den räknar med är fel. Därför talar man om datakvalitet: hur bra data är.",
+   "Data har hög kvalitet när uppgifterna är rätt, hela, nya och skrivna på samma sätt. Ofta brister det i något av detta. Ett register är ofullständigt om det saknas telefonnummer för en del personer. Det är inaktuellt om många har flyttat men den gamla adressen står kvar.",
+   "Fel kan också komma in när man samlar in data. När en person ska mata in hundratals uppgifter för hand blir det lätt några fel. I ett försök kan ett mätfel bero på att någon läste av snett. Det kallas en felkälla: något som kan ha gjort att resultatet blev fel.",
+   "Den data som man har samlat in, men ännu inte har kontrollerat, kallas rådata. Innan man räknar med rådata brukar man gå igenom den. Man letar till exempel efter extremvärden, alltså värden som är mycket större eller mindre än de andra. Ett sådant värde kan vara riktigt, men det kan också vara ett fel.",
+   "Till sist får man rensa i datan och ta bort det som är fel eller inte behövs. Det tar tid, men utan det arbetet blir resultaten inte att lita på."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gick fel med skolskjutsen i år?",
+    "promptSv": "När är ett register ofullständigt?",
     "options": [
-     "Bussen var för liten",
-     "Föraren var sjuk",
-     "En buss stannade vid ett hus där ingen bodde längre",
-     "Skolan hade flyttat"
+     "När adresserna är gamla",
+     "När det saknas uppgifter i det",
+     "När datorn är långsam",
+     "När det har för många namn"
     ],
-    "correctIndex": 2,
-    "explanationSv": "I år blev det fel: en buss stannade vid ett hus där ingen bodde längre, och ett barn fick ingen plats alls.",
-    "explanationJa": "バスが、もう{誰|だれ}も{住|す}んでいない{家|いえ}の{前|まえ}に{止|と}まりました。"
+    "correctIndex": 1,
+    "explanationSv": "Ett register är ofullständigt om det saknas telefonnummer för en del personer.",
+    "explanationJa": "{情報|じょうほう}が{欠|か}けているとき、{登録簿|とうろくぼ}は{不完全|ふかんぜん}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var några adresser inaktuella?",
-    "options": [
-     "Det fanns stavfel",
-     "Telefonnumret saknades",
-     "Barnet fanns med två gånger",
-     "Familjerna hade flyttat"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Några adresser är inaktuella, eftersom familjerna har flyttat.",
-    "explanationJa": "{家族|かぞく}が{引|ひ}っ{越|こ}していたからです。"
+    "focus": "detail",
+    "statementSv": "En snabb dator ger alltid bra resultat.",
+    "correct": false,
+    "explanationSv": "Men en dators prestanda hjälper inte om uppgifterna som den räknar med är fel.",
+    "explanationJa": "データが{間違|まちが}っていれば、コンピューターの{性能|せいのう}が{高|たか}くても{役|やく}に{立|た}ちません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad menar Nils med att datumen är inkonsekventa?",
+    "promptSv": "Vad kallas något som kan ha gjort att ett resultat blev fel?",
     "options": [
-     "De är för gamla",
-     "De är skrivna på olika sätt",
-     "De saknas helt",
-     "De är samma dag"
+     "Rådata",
+     "En felkälla",
+     "Datakvalitet",
+     "Prestanda"
     ],
     "correctIndex": 1,
-    "explanationSv": "Det finns också stavfel i gatunamnen, och datumen är skrivna i olika format.",
-    "explanationJa": "{日付|ひづけ}がいろいろな{形式|けいしき}で{書|か}かれているという{意味|いみ}です。"
+    "explanationSv": "Det kallas en felkälla: något som kan ha gjort att resultatet blev fel.",
+    "explanationJa": "{結果|けっか}が{間違|まちが}った{原因|げんいん}になりうるものを「felkälla（{誤差|ごさ}の{原因|げんいん}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det tog en hel vecka att rensa och korrigera listan.",
+    "focus": "inference",
+    "statementSv": "Ett extremvärde behöver inte vara ett fel.",
     "correct": true,
-    "explanationSv": "Det tar en hel vecka.",
-    "explanationJa": "まる1{週間|しゅうかん}かかりました。"
+    "explanationSv": "Ett sådant värde kan vara riktigt, men det kan också vara ett fel.",
+    "explanationJa": "{外|はず}れ{値|ち}は{正|ただ}しい{値|あたい}のこともあれば、{間違|まちが}いのこともあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Nils tror att ett nytt program löser alla problem.",
-    "correct": false,
-    "explanationSv": "– Det hjälper inte om datakvaliteten är dålig, säger Nils.",
-    "explanationJa": "ニルスは、データの{品質|ひんしつ}が{悪|わる}ければ{新|あたら}しいプログラムも{役|やく}に{立|た}たないと{考|かんが}えています。"
+    "promptSv": "Varför blir det lätt fel när man matar in uppgifter för hand?",
+    "options": [
+     "Det är många uppgifter och lätt att skriva fel",
+     "Datorn har för lite minne",
+     "Uppgifterna är alltid gamla",
+     "Man får inte rensa"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När en person ska mata in hundratals uppgifter för hand blir det lätt några fel.",
+    "explanationJa": "{何百|なんびゃく}もの{情報|じょうほう}を{手|て}で{入力|にゅうりょく}すると、{間違|まちが}いが{出|で}やすくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fel i uppgifter och register, och hur man rättar dem.",
+  "scenarioSv": "Ni pratar om fel i uppgifter och listor som ni har varit med om.",
   "discussionPoints": [
-   "Har du någon gång fått ett brev där dina uppgifter var felaktiga eller inaktuella?",
-   "Vilka uppgifter om dig finns i olika register? Hur kontrollerar du att de är korrekta?",
-   "Hur skriver man datum i Japan och i Sverige? Vilket format tycker du är tydligast?",
-   "Har du någon gång fått mata in samma uppgifter flera gånger? Var?"
+   "Har du fått ett brev med fel namn eller fel adress? Vad hände?",
+   "Hur kontrollerar du att du har skrivit rätt när du matar in något viktigt?",
+   "Varför är det viktigt att forskare sparar sin rådata?",
+   "Rensar du ofta i mobilen eller datorn? Vad tar du bort?"
   ]
  },
  "standard": 2
