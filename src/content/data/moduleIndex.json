@@ -6356,18 +6356,21 @@
   {
    "id": "m.sortera-och-slanga-sopor",
    "contentVersion": 6,
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-16",
    "titleSv": "Sortera och slänga sopor",
-   "titleJa": "ごみの{分別|ぶんべつ}と{処分|しょぶん}",
-   "descriptionSv": "Du lär dig hur man sorterar sopor i Sverige, vart olika sorters avfall ska och hur det fungerar med pant på burkar och flaskor.",
-   "descriptionJa": "スウェーデンでのごみの{分別|ぶんべつ}のしかた、いろいろなごみをどこに{出|だ}すか、そして{缶|かん}やボトルのデポジットの{仕組|しく}みを{学|まな}びます。",
+   "titleJa": "ごみの{分別|ぶんべつ}と{捨|す}て{方|かた}",
+   "descriptionSv": "Lär dig förstå hur man sorterar sopor i ett svenskt flerbostadshus, var olika saker ska lämnas och hur man pantar burkar och flaskor.",
+   "descriptionJa": "スウェーデンの{集合住宅|しゅうごうじゅうたく}でのごみの{分別|ぶんべつ}の{仕方|しかた}や、いろいろな{物|もの}をどこに{出|だ}すか、{缶|かん}やボトルの{返却|へんきゃく}の{仕方|しかた}が{分|わ}かるようになります。",
    "categoryId": "R01-A01-T05",
    "tags": [
+    "vardag",
     "hemmet",
-    "miljö"
+    "återvinning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.sangar-och-sovrumsmobler"
+   ],
    "related": [],
    "recommendedOrder": 200.6119,
    "words": [
@@ -6418,17 +6421,21 @@
   {
    "id": "m.husets-olika-rum",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Husets olika rum",
-   "titleJa": "{家|いえ}の{部屋|へや}",
-   "descriptionSv": "Lär dig namnen på rummen i ett svenskt hus och säga var rummen ligger, uppe, nere eller under taket.",
-   "descriptionJa": "スウェーデンの{家|いえ}の{部屋|へや}の{名前|なまえ}と、{部屋|へや}が{上|うえ}、{下|した}、{屋根|やね}の{下|した}のどこにあるかを{言|い}えるようになります。",
+   "titleJa": "{家|いえ}のいろいろな{部屋|へや}",
+   "descriptionSv": "Lär dig visa någon runt i ett hus, berätta vad de olika rummen heter och säga vad man brukar göra i varje rum.",
+   "descriptionJa": "{家|いえ}の{中|なか}を{案内|あんない}し、いろいろな{部屋|へや}の{名前|なまえ}と、それぞれの{部屋|へや}でふだん{何|なに}をするかを{話|はな}せるようになります。",
    "categoryId": "R01-A01-T01",
    "tags": [
-    "hemmet"
+    "vardag",
+    "hemmet",
+    "rum"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.sortera-och-slanga-sopor"
+   ],
    "related": [],
    "recommendedOrder": 200.6123,
    "words": [
@@ -6479,17 +6486,21 @@
   {
    "id": "m.tvattstuga-och-tvattmaskiner",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tvättstuga och tvättmaskiner",
-   "titleJa": "{洗濯室|せんたくしつ}と{洗濯機|せんたくき}",
-   "descriptionSv": "Hur man bokar en tvättid, sorterar tvätten och väljer rätt program, och vad som händer om man tvättar fel.",
-   "descriptionJa": "{洗濯室|せんたくしつ}の{予約|よやく}の{仕方|しかた}、{洗濯物|せんたくもの}の{仕分|しわ}け{方|かた}と{正|ただ}しいコースの{選|えら}び{方|かた}、そして{洗|あら}い{方|かた}を{間違|まちが}えるとどうなるかを{学|まな}びます。",
+   "titleJa": "{共同洗濯室|きょうどうせんたくしつ}と{洗濯機|せんたくき}",
+   "descriptionSv": "Lär dig använda en svensk tvättstuga, sortera tvätten och välja rätt tvättprogram, och be en granne om hjälp när du inte vet hur man gör.",
+   "descriptionJa": "スウェーデンの{共同洗濯室|きょうどうせんたくしつ}を{使|つか}い、{洗濯物|せんたくもの}を{分|わ}けて{合|あ}うコースを{選|えら}び、やり{方|かた}が{分|わ}からないときに{近所|きんじょ}の{人|ひと}に{助|たす}けを{頼|たの}めるようになります。",
    "categoryId": "R01-A01-T04",
    "tags": [
-    "hemmet"
+    "vardag",
+    "hemmet",
+    "tvätt"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.husets-olika-rum"
+   ],
    "related": [],
    "recommendedOrder": 200.6132,
    "words": [
@@ -14628,19 +14639,21 @@
   {
    "id": "m.apotek-och-hygienbutiker",
    "contentVersion": 3,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Apotek och hygienbutiker",
    "titleJa": "{薬局|やっきょく}とドラッグストア",
-   "descriptionSv": "Lär dig handla medicin utan recept, plåster och vardagliga hygienartiklar på apoteket och i hygienbutiken.",
-   "descriptionJa": "{薬局|やっきょく}やドラッグストアで、{市販|しはん}の{薬|くすり}やばんそうこう、{日用|にちよう}の{衛生|えいせい}{用品|ようひん}を{買|か}えるようになります。",
+   "descriptionSv": "Lär dig handla hygienartiklar och enkel medicin, fråga efter det du behöver och be om ett kvitto som visar vad varje sak kostar.",
+   "descriptionJa": "{衛生|えいせい}{用品|ようひん}や{簡単|かんたん}な{薬|くすり}を{買|か}い、{必要|ひつよう}なものを{尋|たず}ねて、{一|ひと}つ{一|ひと}つの{値段|ねだん}が{分|わ}かるレシートを{頼|たの}めるようになります。",
    "categoryId": "R01-A05-T03",
    "tags": [
-    "handel",
-    "butik",
+    "vardag",
+    "handla",
     "hygien"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.bankkort-och-kontanter"
+   ],
    "related": [],
    "recommendedOrder": 500.6125,
    "words": [
@@ -14691,19 +14704,21 @@
   {
    "id": "m.kassa-och-betalning",
    "contentVersion": 3,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Kassa och betalning",
    "titleJa": "レジと{支払|しはら}い",
-   "descriptionSv": "Lär dig vad som händer i kassan i en svensk butik, från det att du ställer dig i kö eller scannar själv tills du har betalat och har varorna i påsen.",
-   "descriptionJa": "スウェーデンの{店|みせ}のレジで{何|なに}が{起|お}きるかを{学|まな}びます。{列|れつ}に{並|なら}ぶか{自分|じぶん}でスキャンするところから、{支払|しはら}いを{済|す}ませて{商品|しょうひん}を{袋|ふくろ}に{入|い}れるまでです。",
+   "descriptionSv": "Lär dig betala i en svensk mataffär, använda självscanning och snabbkassa, och betala räkningar som kommer på nätet eller med posten.",
+   "descriptionJa": "スウェーデンのスーパーで{支払|しはら}いをし、セルフスキャンや{少量|しょうりょう}{専用|せんよう}レジを{使|つか}い、ネットや{郵便|ゆうびん}で{届|とど}く{請求書|せいきゅうしょ}を{支払|しはら}えるようになります。",
    "categoryId": "R01-A05-T01",
    "tags": [
-    "handel",
-    "butik",
-    "pengar"
+    "vardag",
+    "handla",
+    "betalning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.apotek-och-hygienbutiker"
+   ],
    "related": [],
    "recommendedOrder": 500.61350000000004,
    "words": [
@@ -17858,19 +17873,21 @@
   {
    "id": "m.biljetter-och-periodkort",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-16",
    "titleSv": "Biljetter och periodkort",
    "titleJa": "{切符|きっぷ}と{定期券|ていきけん}",
-   "descriptionSv": "Lär dig vilka biljetter som finns i kollektivtrafiken, hur du väljer mellan enkelbiljett och periodkort och vad som händer vid en biljettkontroll.",
-   "descriptionJa": "{公共交通機関|こうきょうこうつうきかん}にどんな{切符|きっぷ}があるか、{片道切符|かたみちきっぷ}と{定期券|ていきけん}のどちらを{選|えら}ぶか、{検札|けんさつ}のときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig välja rätt biljett i kollektivtrafiken, förstå hur länge den gäller och vad den kostar, och berätta om en resa med buss och färja.",
+   "descriptionJa": "{公共交通|こうきょうこうつう}で{合|あ}う{切符|きっぷ}を{選|えら}び、{有効期間|ゆうこうきかん}や{料金|りょうきん}を{理解|りかい}して、バスやフェリーでの{旅|たび}について{話|はな}せるようになります。",
    "categoryId": "R01-A06-T01",
    "tags": [
+    "vardag",
     "resor",
-    "kollektivtrafik",
-    "pengar"
+    "kollektivtrafik"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.enkla-bilproblem"
+   ],
    "related": [],
    "recommendedOrder": 600.6129,
    "words": [
@@ -17919,21 +17936,23 @@
    "bodyFile": "biljetter-och-periodkort.json"
   },
   {
-   "id": "m.v3-139",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Cykel & gång, fortsättning 1 (utkast)",
-   "titleJa": "{身近|みぢか}な{交通|こうつう}{標識|ひょうしき}",
-   "descriptionSv": "Lär dig förstå vad de vanligaste trafikskyltarna i Sverige betyder och vad du måste göra när du ser dem.",
-   "descriptionJa": "スウェーデンのよくある{交通|こうつう}{標識|ひょうしき}が{何|なに}を{意味|いみ}するか、それを{見|み}たら{何|なに}をしなければならないかがわかるようになります。",
+   "id": "m.cykeltur-bland-backar-och-skyltar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Cykeltur bland backar och skyltar",
+   "titleJa": "{坂|さか}と{標識|ひょうしき}のサイクリング",
+   "descriptionSv": "Lär dig förstå vanliga trafikregler för cyklister i Sverige, läsa skyltar längs vägen och berätta om en cykeltur.",
+   "descriptionJa": "スウェーデンの{自転車|じてんしゃ}のよくある{交通|こうつう}ルールを{理解|りかい}し、{道|みち}の{標識|ひょうしき}を{読|よ}んで、サイクリングについて{話|はな}せるようになります。",
    "categoryId": "R01-A06-T04",
    "tags": [
-    "resor",
-    "bil",
+    "vardag",
+    "cykel",
     "trafik"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.biljetter-och-periodkort"
+   ],
    "related": [],
    "recommendedOrder": 600.6139000000001,
    "words": [
@@ -17979,7 +17998,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v3-139.json"
+   "bodyFile": "cykeltur-bland-backar-och-skyltar.json"
   },
   {
    "id": "m.v3-146",
