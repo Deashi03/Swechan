@@ -1,19 +1,20 @@
 {
  "id": "m.korsningar-och-trafikplatser",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Korsningar och trafikplatser",
  "titleJa": "{交差点|こうさてん}とインターチェンジ",
- "descriptionSv": "Du lär dig att beskriva hur vägar möts och hur trafiken leds förbi varandra: i vanliga korsningar i stan, på motorvägens trafikplatser och på mötesfria vägar, och hur man kör in i trafiken när två körfält blir ett.",
- "descriptionJa": "{道路|どうろ}がどのように{交|まじ}わり、{交通|こうつう}がどのように{分|わ}けられているかを{説明|せつめい}できるようになります。{町|まち}の{普通|ふつう}の{交差点|こうさてん}、{高速道路|こうそくどうろ}のインターチェンジ、{対向車|たいこうしゃ}と{分離|ぶんり}された{道路|どうろ}、そして{二|ふた}つの{車線|しゃせん}が{一|ひと}つになるときの{合流|ごうりゅう}のしかたを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur trafiken styrs där vägar möts, från en vanlig korsning till en trafikplats vid motorvägen.",
+ "descriptionJa": "{普通|ふつう}の{交差点|こうさてん}から{高速道路|こうそくどうろ}のインターチェンジまで、{道路|どうろ}が{交|まじ}わる{場所|ばしょ}で{交通|こうつう}がどう{整理|せいり}されているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T04",
  "tags": [
-  "vägar",
-  "trafik",
-  "infrastruktur"
+  "väg",
+  "trafik"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.asfalt-och-belaggning"
+ ],
  "related": [],
  "recommendedOrder": 4110.6345,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Första gången på motorvägen",
+  "titleSv": "Där vägar möts",
   "paragraphs": [
-   "Hiroshi tar körkort i Linköping. I dag ska han för första gången köra på motorvägen med sin lärare Anders.",
-   "Först kör de genom stan. I korsningen vid stationen väntar Hiroshi vid stopplinjen tills det blir grönt. Han ställer sig i svängfältet för att göra en vänstersväng och kör sedan runt en cirkulationsplats med en stor trafikö i mitten.",
-   "Vid trafikplatsen utanför stan kör de upp på påfarten. – Titta i backspegeln och anpassa farten, säger Anders. Alla korsningar med motorvägen är planskilda, så här finns inga trafikljus.",
-   "Efter en stund blir två körfält till ett, eftersom det är vägarbete. – Nu gäller blixtlåsprincipen, säger Anders. Kör fram till slutet av körfältet och turas om med bilarna i det andra körfältet.",
-   "De tar avfarten mot Norrköping och kör hem på en mötesfri väg med mitträcke. – Bra, säger Anders. Men kom ihåg att du aldrig får köra mot körriktningen på en avfart, inte ens om du har kört fel."
+   "Varje bilresa börjar och slutar någonstans, ofta på en uppfart, den korta vägen från gatan fram till ett hus eller ett garage. Många uppfarter har marksten, stenar av betong som ligger tätt intill varandra på ett lager av sand och makadam. Fördelen är att man kan ta upp stenarna och lägga tillbaka dem när något under ska lagas.",
+   "Ute på gatorna möts vägarna i korsningar. Där måste trafiken styras, annars blir det olyckor. Vid ett trafikljus eller en stoppskylt finns en stopplinje, en bred vit linje över körfältet där man ska stanna. Före större korsningar finns ofta ett svängfält, ett extra körfält för den som ska svänga. Då kan de andra bilarna köra rakt fram utan att vänta. Pilar på vägen visar körriktningen i varje körfält.",
+   "Mitt i en korsning eller på en bred gata ligger ofta en trafikö, en liten upphöjd yta som skiljer körfälten åt. Den gör det också lättare för gående att korsa gatan, eftersom man bara behöver gå över ett körfält i taget.",
+   "På motorvägar finns inga vanliga korsningar. Alla korsningar är planskilda, vilket betyder att den ena vägen går över eller under den andra, med en bro eller en tunnel. En sådan plats kallas en trafikplats. Där kan man köra av och på motorvägen utan att stanna. På påfarten ska man öka farten, så att man kan köra in bland bilarna på motorvägen.",
+   "När två körfält blir ett, till exempel vid ett vägarbete, gäller blixtlåsprincipen. Man kör fram till slutet av det körfält som tar slut, och sedan turas bilarna om att köra in, en från varje körfält. Många tycker att det känns fult att köra förbi kön, men på det sättet blir kön kortare och trafiken flyter jämnare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var väntar Hiroshi tills det blir grönt?",
+    "promptSv": "Varför är marksten praktiskt på en uppfart?",
     "options": [
-     "På trafikön",
-     "På påfarten",
-     "I cirkulationsplatsen",
-     "Vid stopplinjen"
+     "Det behövs ingen sand under",
+     "Den är alltid billigare än asfalt",
+     "Man kan ta upp stenarna och lägga tillbaka dem",
+     "Den visar körriktningen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I korsningen vid stationen väntar Hiroshi vid stopplinjen tills det blir grönt.",
-    "explanationJa": "ヒロシは{停止線|ていしせん}で{青信号|あおしんごう}になるのを{待|ま}ちます。"
+    "correctIndex": 2,
+    "explanationSv": "Fördelen är att man kan ta upp stenarna och lägga tillbaka dem när något under ska lagas.",
+    "explanationJa": "{敷石|しきいし}は、{下|した}を{直|なお}すときに{取|と}り{外|はず}して、また{戻|もど}すことができます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför finns det inga trafikljus på motorvägen?",
-    "options": [
-     "Det är för mycket trafik",
-     "Alla korsningar med motorvägen är planskilda",
-     "Motorvägen är avstängd",
-     "Det finns bara ett körfält"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Alla korsningar med motorvägen är planskilda, så här finns inga trafikljus.",
-    "explanationJa": "{高速道路|こうそくどうろ}との{交差|こうさ}はすべて{立体交差|りったいこうさ}だからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad ska man göra enligt blixtlåsprincipen?",
+    "promptSv": "Var ska man stanna vid en stoppskylt?",
     "options": [
-     "Köra så fort som möjligt",
-     "Byta körfält så tidigt som möjligt",
-     "Stanna vid stopplinjen",
-     "Turas om att köra in, en bil från varje körfält"
+     "På trafikön",
+     "I svängfältet",
+     "På påfarten",
+     "Vid stopplinjen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Kör fram till slutet av körfältet och turas om med bilarna i det andra körfältet.",
-    "explanationJa": "{車線|しゃせん}の{終|お}わりまで{走|はし}って、{交互|こうご}に{合流|ごうりゅう}します。"
+    "explanationSv": "Vid ett trafikljus eller en stoppskylt finns en stopplinje, en bred vit linje över körfältet där man ska stanna.",
+    "explanationJa": "{停止線|ていしせん}は、{止|と}まらなければならない{場所|ばしょ}を{示|しめ}す{白|しろ}い{線|せん}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "De kör hem på en väg med ett räcke i mitten.",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "En trafikö gör det lättare att gå över en bred gata.",
     "correct": true,
-    "explanationSv": "De tar avfarten mot Norrköping och kör hem på en mötesfri väg med mitträcke.",
-    "explanationJa": "{中央分離柵|ちゅうおうぶんりさく}のある{道路|どうろ}を{通|とお}って{帰|かえ}ります。"
+    "explanationSv": "Den gör det också lättare för gående att korsa gatan, eftersom man bara behöver gå över ett körfält i taget.",
+    "explanationJa": "{交通島|こうつうとう}があれば、{一度|いちど}に{一|ひと}つの{車線|しゃせん}だけを{渡|わた}ればよいので、{歩行者|ほこうしゃ}にとって{楽|らく}になります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför behöver man inte stanna vid en trafikplats?",
+    "options": [
+     "Det finns ett trafikljus där",
+     "Alla bilar kör långsamt",
+     "Vägarna möts på olika höjd",
+     "Det finns en stopplinje där"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Alla korsningar är planskilda, vilket betyder att den ena vägen går över eller under den andra, med en bro eller en tunnel.",
+    "explanationJa": "インターチェンジは{立体交差|りったいこうさ}なので、{道路|どうろ}が{違|ちが}う{高|たか}さで{交|まじ}わり、{止|と}まる{必要|ひつよう}がありません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Man får vända på en avfart om man har kört fel.",
+    "focus": "detail",
+    "statementSv": "Enligt blixtlåsprincipen ska man byta körfält så tidigt som möjligt.",
     "correct": false,
-    "explanationSv": "Men kom ihåg att du aldrig får köra mot körriktningen på en avfart, inte ens om du har kört fel.",
-    "explanationJa": "{間違|まちが}えても、{出口|でぐち}で{逆走|ぎゃくそう}してはいけません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Transportstyrelsen rekommenderar blixtlåsprincipen när två körfält blir ett.",
-    "source": "Transportstyrelsen, råd om körning när körfält upphör",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Mötesfria vägar med mitträcke har byggts i Sverige sedan slutet av 1990-talet och har minskat antalet dödsolyckor.",
-    "source": "Trafikverket, om mötesfria vägar",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "explanationSv": "Man kör fram till slutet av det körfält som tar slut, och sedan turas bilarna om att köra in, en från varje körfält.",
+    "explanationJa": "ファスナー{合流|ごうりゅう}では、なくなる{車線|しゃせん}の{終|お}わりまで{進|すす}んでから、{交互|こうご}に{合流|ごうりゅう}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om korsningar och om att köra på stora vägar.",
+  "scenarioSv": "Ni pratar om trafik och om att köra bil i olika länder.",
   "discussionPoints": [
-   "Vilken korsning nära dig tycker du är svår eller farlig?",
-   "Kör du hellre genom en cirkulationsplats eller en korsning med trafikljus?",
-   "Följer bilisterna blixtlåsprincipen i Japan?",
-   "Hur skiljer sig motorvägarna i Sverige från dem i Japan?"
+   "Har du kört bil i Sverige? Vad var annorlunda jämfört med Japan?",
+   "Vad tycker du om blixtlåsprincipen? Följer folk den där du bor?",
+   "Vilken sorts korsning tycker du är svårast att köra i?",
+   "Hur kan man göra korsningar säkrare för gående och cyklister?"
   ]
  },
  "standard": 2
