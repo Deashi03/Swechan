@@ -1,16 +1,16 @@
 {
  "id": "m.forbranningsmotorer",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Förbränningsmotorer",
  "titleJa": "{内燃機関|ないねんきかん}",
- "descriptionSv": "Du lär dig hur en bilmotor fungerar inuti och vad mekanikern menar när hon talar om motorns delar, olja och kylning, och du kan beskriva när en motor låter eller går fel.",
- "descriptionJa": "{車|くるま}のエンジンが{中|なか}でどのように{動|うご}くか、そして{整備士|せいびし}がエンジンの{部品|ぶひん}やオイル、{冷却|れいきゃく}について{話|はな}すときに{何|なに}を{言|い}っているのかを{学|まな}びます。エンジンの{音|おと}や{調子|ちょうし}がおかしいときに、それを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig förklara hur en förbränningsmotor gör bränsle till rörelse, vad som skiljer en bensinmotor från en dieselmotor och hur man tar hand om motorn.",
+ "descriptionJa": "{内燃機関|ないねんきかん}が{燃料|ねんりょう}をどう{動|うご}きに{変|か}えるか、ガソリンエンジンとディーゼルエンジンの{違|ちが}い、エンジンの{手入|てい}れの{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T01",
  "tags": [
-  "bilar",
   "teknik",
-  "fordon"
+  "fordon",
+  "motorer"
  ],
  "level": "B2",
  "prerequisites": [],
@@ -59,101 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Första veckan på verkstaden",
+  "titleSv": "Så fungerar en förbränningsmotor",
   "paragraphs": [
-   "Hiroshi är 24 år och vill bli mekaniker. Nu gör han praktik på en bilverkstad i Västerås. Hans handledare heter Anders och har lagat bilar i trettio år.",
-   "Den första kunden har en gammal bil med bensinmotor. – Det här är en förbränningsmotor med fyra cylindrar, säger Anders och öppnar motorhuven. I varje cylinder finns en kolv. Ett tändstift gör en gnista, och förbränningen trycker ner kolven. Kolvarna får vevaxeln att gå runt.",
-   "– En dieselmotor har inga tändstift, fortsätter Anders. Där blir luften så varm när den trycks ihop att dieseln börjar brinna av sig själv. Han pekar på kamremmen. – Den här måste bytas snart. Går den av kan hela motorn bli förstörd.",
-   "Sedan visar han Hiroshi hur man kontrollerar motoroljan. Hiroshi drar upp oljestickan, torkar av den och sticker ner den igen. Det är för lite olja. De kontrollerar också kylaren, så att motorn inte blir för varm.",
-   "På eftermiddagen kommer en kund med en ny liten bil. Den har en turbo och 130 hästkrafter, och den har bra vridmoment redan vid låga varvtal. – Den går ojämnt på tomgång, och ibland rusar motorn, säger kunden. Anders lyssnar noga. – Vi provkör den i morgon, säger han."
+   "De flesta bilar har länge haft en förbränningsmotor. I en sådan motor brinner bränslet inne i motorn, i små rör som kallas cylindrar. När bränslet brinner blir gasen het och trycker ner en kolv. Kolvarna sitter fast i vevaxeln, som gör om rörelsen upp och ner till en rörelse i en cirkel. Den rörelsen får till slut hjulen att snurra.",
+   "Det finns två vanliga sorter. I en bensinmotor tänds bränslet av ett tändstift, en liten del som gör en gnista. En dieselmotor har inga tändstift. Där trycks luften ihop så hårt att den blir mycket varm, och då börjar dieseln brinna av sig själv.",
+   "Ventilerna i cylindrarna måste öppnas och stängas i exakt rätt ögonblick. Därför finns det en kamrem, en rem med kuggar som får delarna att gå i samma takt. Om kamremmen går av kan kolvarna slå i ventilerna, och då kan hela motorn gå sönder. Kamremmen byts därför efter ett visst antal mil.",
+   "En motor blir både varm och sliten om man inte tar hand om den. Motoroljan smörjer delarna, så att metall inte gnider mot metall. Man kontrollerar oljan med oljestickan, en lång pinne som man drar upp ur motorn och torkar av. Kylaren längst fram i bilen ser till att motorn inte blir för varm.",
+   "Många mindre motorer har i dag en turbo. Den använder den heta gasen som kommer ut ur motorn för att trycka in mer luft i cylindrarna. Med mer luft kan motorn bränna mer bränsle, och en liten motor kan bli lika stark som en större."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var gör Hiroshi praktik?",
+    "promptSv": "Vad gör vevaxeln?",
     "options": [
-     "På en bensinstation",
-     "På en bilfabrik i Göteborg",
-     "På en bussdepå",
-     "På en bilverkstad i Västerås"
+     "Gör om rörelsen upp och ner till en rörelse i en cirkel",
+     "Gör en gnista",
+     "Kyler motorn",
+     "Visar hur mycket olja det finns"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Nu gör han praktik på en bilverkstad i Västerås.",
-    "explanationJa": "ヴェステロースの{自動車整備工場|じどうしゃせいびこうじょう}で{実習|じっしゅう}をしています。"
+    "correctIndex": 0,
+    "explanationSv": "Kolvarna sitter fast i vevaxeln, som gör om rörelsen upp och ner till en rörelse i en cirkel.",
+    "explanationJa": "クランクシャフトは、ピストンの{上下|じょうげ}の{動|うご}きを{回|まわ}る{動|うご}きに{変|か}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör tändstiftet?",
-    "options": [
-     "Det smörjer motorn",
-     "Det kyler motorn",
-     "Det gör en gnista",
-     "Det mäter oljan"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Ett tändstift gör en gnista, och förbränningen trycker ner kolven.",
-    "explanationJa": "{点火|てんか}プラグは{火花|ひばな}を{出|だ}します。"
+    "statementSv": "En dieselmotor har tändstift.",
+    "correct": false,
+    "explanationSv": "En dieselmotor har inga tändstift.",
+    "explanationJa": "ディーゼルエンジンには{点火|てんか}プラグがありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste kamremmen bytas snart?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Dra upp ___ och se hur mycket olja det finns.”",
     "options": [
-     "Om den går av kan motorn bli förstörd",
-     "Den låter för mycket",
-     "Den är fel färg",
-     "Kunden vill ha en turbo"
+     "kamremmen",
+     "kylaren",
+     "turbon",
+     "oljestickan"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Går den av kan hela motorn bli förstörd.",
-    "explanationJa": "{切|き}れるとエンジン{全体|ぜんたい}が{壊|こわ}れるおそれがあるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Man kontrollerar oljan med oljestickan, en lång pinne som man drar upp ur motorn och torkar av.",
+    "explanationJa": "オイルの{量|りょう}は、オイルレベルゲージを{引|ひ}き{抜|ぬ}いて{確|たし}かめます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det fanns tillräckligt med motorolja i den gamla bilen.",
-    "correct": false,
-    "explanationSv": "Det är för lite olja.",
-    "explanationJa": "オイルが{足|た}りませんでした。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Anders vill köra den nya bilen innan han bestämmer vad som är fel.",
+    "statementSv": "Det kan bli mycket dyrt om kamremmen går av.",
     "correct": true,
-    "explanationSv": "– Vi provkör den i morgon, säger han.",
-    "explanationJa": "アンデシュは、まず{試運転|しうんてん}をしてから{原因|げんいん}を{調|しら}べるつもりです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en bensinmotor tänds bränslet av en gnista från ett tändstift; i en dieselmotor tänds det av att luften blir mycket varm när den trycks ihop.",
-    "source": "Nationalencyklopedin, uppslagen ”förbränningsmotor”, ”bensinmotor” och ”dieselmotor”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "explanationSv": "Om kamremmen går av kan kolvarna slå i ventilerna, och då kan hela motorn gå sönder.",
+    "explanationJa": "タイミングベルトが{切|き}れるとエンジン{全体|ぜんたい}が{壊|こわ}れることがあるので、{修理|しゅうり}はとても{高|たか}くなります。"
    },
    {
-    "text": "Kolvarnas rörelse upp och ner överförs till vevaxeln, som roterar.",
-    "source": "Nationalencyklopedin, uppslaget ”vevaxel”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Hur kan en liten motor med turbo bli stark?",
+    "options": [
+     "Turbon kyler motorn",
+     "Turbon gör en gnista",
+     "Turbon trycker in mer luft, så att motorn kan bränna mer bränsle",
+     "Turbon smörjer kolvarna"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Med mer luft kan motorn bränna mer bränsle, och en liten motor kan bli lika stark som en större.",
+    "explanationJa": "{空気|くうき}が{多|おお}いと{燃料|ねんりょう}を{多|おお}く{燃|も}やせるので、{小|ちい}さなエンジンでも{強|つよ}くなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilmotorer och om att ta hand om en bil.",
+  "scenarioSv": "Ni pratar om bilar och om att ta hand om en bil.",
   "discussionPoints": [
-   "Har du eller din familj en bil med bensinmotor eller dieselmotor?",
-   "Har du någon gång kontrollerat motoroljan själv?",
-   "Hur viktigt är det för dig hur många hästkrafter en bil har?",
-   "Tror du att det kommer att finnas bilar med förbränningsmotor om trettio år?"
+   "Har du kört en bil med bensinmotor, dieselmotor eller el? Vad var skillnaden?",
+   "Har du kontrollerat oljan i en bil själv?",
+   "Tror du att bilar med förbränningsmotor kommer att försvinna? Varför eller varför inte?",
+   "Vad tycker du är viktigast när man väljer en bil?"
   ]
  },
  "standard": 2

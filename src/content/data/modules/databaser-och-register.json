@@ -1,0 +1,148 @@
+{
+ "id": "m.databaser-och-register",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Databaser och register",
+ "titleJa": "データベースと{登録簿|とうろくぼ}",
+ "descriptionSv": "Lär dig förklara hur en databas med tabeller är byggd, hur man hittar uppgifter i den och hur man tar hand om och skyddar uppgifterna.",
+ "descriptionJa": "{表|ひょう}でできたデータベースの{仕組|しく}み、そこから{情報|じょうほう}を{探|さが}す{方法|ほうほう}、{情報|じょうほう}を{管理|かんり}して{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A02-T03",
+ "tags": [
+  "teknik",
+  "data",
+  "databaser"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.databaser"
+ ],
+ "related": [],
+ "recommendedOrder": 3810.5075,
+ "words": [
+  {
+   "senseId": "s.rad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.relationsdatabas.1",
+   "active": true
+  },
+  {
+   "senseId": "s.primärnyckel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lagring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.databasfråga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.register.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dubblett.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gallra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.säkerhetskopia.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dataläcka.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Hur en databas är byggd",
+  "paragraphs": [
+   "Ett register är en samling uppgifter som är ordnade så att man lätt kan hitta dem, till exempel en lista över alla medlemmar i en förening. I dag ligger nästan alla register i en databas i en dator. Det vanligaste är en relationsdatabas, där uppgifterna ligger i flera tabeller som hänger ihop.",
+   "En tabell liknar ett papper med rutor. Varje rad handlar om en sak, till exempel en medlem, och varje kolumn visar en sorts uppgift, som namn eller adress. För att datorn ska kunna skilja raderna åt har varje rad en primärnyckel, till exempel ett medlemsnummer. Namn fungerar dåligt, eftersom två personer kan heta samma sak.",
+   "Tabellerna kopplas ihop med hjälp av primärnycklarna. I en tabell över betalningar står bara medlemsnumret, inte hela namnet och adressen. Då behöver man bara skriva varje adress en gång. När man vill veta vem som har betalat skriver man en databasfråga, och databasen letar i båda tabellerna och visar svaret.",
+   "Den som har ansvar för en databas måste ta hand om den. Ibland kommer samma person in två gånger, och då måste man ta bort dubbletten. Uppgifter som inte längre behövs ska man gallra, särskilt om det är personuppgifter. Lagringen av personuppgifter får inte pågå längre än det behövs.",
+   "Varje dag bör man också göra en säkerhetskopia av databasen, så att man kan hämta tillbaka allt om något går sönder. Det allvarligaste som kan hända är ändå en dataläcka, när hemliga uppgifter kommer ut så att obehöriga kan se dem. Därför måste databasen skyddas med lösenord och regler för vem som får läsa vad."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad visar varje rad i en tabell?",
+    "options": [
+     "En sorts uppgift, som namn",
+     "Alla betalningar",
+     "En databasfråga",
+     "En sak, till exempel en medlem"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Varje rad handlar om en sak, till exempel en medlem, och varje kolumn visar en sorts uppgift, som namn eller adress.",
+    "explanationJa": "{表|ひょう}の{一行|いちぎょう}は、たとえば{会員|かいいん}{一人|ひとり}のように、{一|ひと}つのものについての{情報|じょうほう}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Namn är en bra primärnyckel.",
+    "correct": false,
+    "explanationSv": "Namn fungerar dåligt, eftersom två personer kan heta samma sak.",
+    "explanationJa": "{同|おな}じ{名前|なまえ}の{人|ひと}がいるので、{名前|なまえ}は{主|しゅ}キーに{向|む}きません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Samma kund finns med två gånger. Vi måste ta bort ___.”",
+    "options": [
+     "dubbletten",
+     "säkerhetskopian",
+     "dataläckan",
+     "lagringen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ibland kommer samma person in två gånger, och då måste man ta bort dubbletten.",
+    "explanationJa": "{同|おな}じものが{二|ふた}つあるときの{余分|よぶん}なほうを「dubblett」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "I en relationsdatabas behöver man inte skriva samma adress i flera tabeller.",
+    "correct": true,
+    "explanationSv": "Då behöver man bara skriva varje adress en gång.",
+    "explanationJa": "{表|ひょう}どうしが{番号|ばんごう}でつながっているので、{住所|じゅうしょ}は{一度|いちど}{書|か}くだけで{済|す}みます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Varför gör man en säkerhetskopia?",
+    "options": [
+     "För att kunna hämta tillbaka allt om något går sönder",
+     "För att hitta dubbletter",
+     "För att gallra gamla uppgifter",
+     "För att skriva databasfrågor"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Varje dag bör man också göra en säkerhetskopia av databasen, så att man kan hämta tillbaka allt om något går sönder.",
+    "explanationJa": "{何|なに}かが{壊|こわ}れてもすべてを{取|と}り{戻|もど}せるように、バックアップを{取|と}ります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om register och om uppgifter som sparas om er.",
+  "discussionPoints": [
+   "I vilka register tror du att ditt namn finns?",
+   "Gör du säkerhetskopior av dina bilder och dokument? Hur?",
+   "Har du fått veta att dina uppgifter har kommit ut i en dataläcka? Vad gjorde du?",
+   "Hur länge tycker du att ett företag får spara uppgifter om dig?"
+  ]
+ },
+ "standard": 2
+}

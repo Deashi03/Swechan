@@ -1,19 +1,21 @@
 {
  "id": "m.distribution-och-driftsattning",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Distribution och driftsättning",
  "titleJa": "{配布|はいふ}とデプロイ",
- "descriptionSv": "Hur ett program når användarna: hur en ny version provas och sätts i drift, hur man håller ett system igång när många använder det och vad som händer när något går fel.",
- "descriptionJa": "プログラムがどう{利用者|りようしゃ}に{届|とど}くか：{新|あたら}しいバージョンをどう{試|ため}して{本番|ほんばん}に{導入|どうにゅう}するか、{大勢|おおぜい}が{使|つか}うときにシステムをどう{動|うご}かし{続|つづ}けるか、そして{何|なに}かがうまくいかないときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ny kod går från test till de riktiga användarna, hur man ser till att ett system fortsätter att fungera och vad som händer när det inte gör det.",
+ "descriptionJa": "{新|あたら}しいコードがテストから{本当|ほんとう}の{利用者|りようしゃ}に{届|とど}くまでの{流|なが}れ、システムを{動|うご}かし{続|つづ}ける{方法|ほうほう}、うまく{動|うご}かないときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T03",
  "tags": [
-  "programmering",
   "teknik",
+  "programmering",
   "drift"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.automatiserad-testning"
+ ],
  "related": [],
  "recommendedOrder": 3810.51,
  "words": [
@@ -59,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Natten före biljettsläppet",
+  "titleSv": "Från testmiljö till användare",
   "paragraphs": [
-   "I morgon ska Takeshis företag lansera en ny version av sin webbplats för konsertbiljetter. Den nya koden har redan provats i en testmiljö, en kopia av systemet där inga riktiga kunder finns. Där kan man göra fel utan att någon märker det.",
-   "På kvällen är det dags för driftsättningen. Den nya versionen installeras på servrarna i produktionsmiljön, alltså det system som kunderna använder. Företaget har inga egna datorer i källaren längre. Allt körs på virtuella servrar i molnet.",
-   "Lena, som har ansvar för driften, övervakar systemet hela natten. På en stor skärm ser hon hur många användare som är inne och hur stor belastningen är. Allt som händer skrivs i en logg, så att man kan se vad som har gått fel om det blir problem.",
-   "Klockan nio på morgonen släpps biljetterna till en populär konsert. På en minut kommer hundratusen användare. Systemet börjar gå långsamt. Lena skalar upp och startar tio nya servrar på några sekunder.",
-   "Ändå blir det en kort driftstörning, och vissa kunder får ett felmeddelande. Efter en kvart fungerar allt igen. Nästa vecka börjar distributionen av den nya mobilappen. – Då gör vi som vanligt, säger Takeshi. Först får en liten grupp användare den nya appen, sedan alla."
+   "När ny kod är klar kan användarna ännu inte använda den. Först måste den testas, och sedan måste den komma ut till de servrar där appen körs. Det sista steget kallas driftsättning.",
+   "Ny kod provas alltid först i en testmiljö. Det är en kopia av systemet där uppgifterna är påhittade och inga riktiga kunder finns. Ofta består testmiljön av virtuella servrar, alltså servrar som bara finns som mjukvara inne i en större dator. Då kan man snabbt starta en ny kopia när man behöver den.",
+   "När allt fungerar flyttas koden till produktionsmiljön, det riktiga system som användarna använder varje dag. Många företag gör det på natten, när få använder tjänsten. Om något går fel kan man då återställa den gamla versionen innan morgonen.",
+   "Sedan börjar driften, arbetet med att se till att systemet fungerar. De som arbetar med drift övervakar servrarna dag och natt. Varje system skriver en logg, en lista över allt som händer, till exempel när någon loggar in och när något blir fel. Om många fel plötsligt syns i loggen vet man att något är på väg att gå sönder.",
+   "Ibland kommer det plötsligt många fler användare, till exempel när biljetterna till en populär konsert börjar säljas. Då måste systemet skala upp och starta fler servrar. Om det inte går tillräckligt snabbt blir det en driftstörning: sidan blir långsam eller fungerar inte alls. En bra arkitektur gör att systemet kan växa utan att stanna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var har den nya koden provats?",
+    "promptSv": "Vad är en testmiljö?",
     "options": [
-     "Hos de första kunderna",
-     "I en testmiljö utan riktiga kunder",
-     "På Lenas telefon",
-     "I produktionsmiljön"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den nya koden har redan provats i en testmiljö, en kopia av systemet där inga riktiga kunder finns.",
-    "explanationJa": "{本当|ほんとう}の{顧客|こきゃく}がいないテスト{環境|かんきょう}で{試|ため}されました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var finns företagets servrar?",
-    "options": [
-     "I källaren",
-     "På kontoret",
-     "Hos Lena hemma",
-     "I molnet"
+     "Det system som kunderna använder",
+     "En lista över allt som händer",
+     "En server som är trasig",
+     "En kopia av systemet med påhittade uppgifter"
     ],
     "correctIndex": 3,
-    "explanationSv": "Allt körs på virtuella servrar i molnet.",
-    "explanationJa": "すべてクラウドの{仮想|かそう}サーバーで{動|うご}いています。"
+    "explanationSv": "Det är en kopia av systemet där uppgifterna är påhittade och inga riktiga kunder finns.",
+    "explanationJa": "テスト{環境|かんきょう}は、データが{作|つく}りもので{本当|ほんとう}の{顧客|こきゃく}がいない、システムのコピーです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Många företag flyttar ny kod till produktionsmiljön mitt på dagen.",
+    "correct": false,
+    "explanationSv": "Många företag gör det på natten, när få använder tjänsten.",
+    "explanationJa": "{多|おお}くの{会社|かいしゃ}は、{使|つか}う{人|ひと}が{少|すく}ない{夜|よる}に{行|おこな}います。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför skalar Lena upp systemet?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vi läste ___ för att se exakt när felet började.”",
     "options": [
-     "En server har gått sönder",
-     "Hundratusen användare kommer på en minut",
-     "Takeshi ber henne om det",
-     "Testerna har fallerat"
+     "driften",
+     "testmiljön",
+     "loggen",
+     "användaren"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På en minut kommer hundratusen användare. Systemet börjar gå långsamt.",
-    "explanationJa": "{一分|いっぷん}で{十万人|じゅうまんにん}の{利用者|りようしゃ}が{来|き}て、システムが{遅|おそ}くなったからです。"
+    "correctIndex": 2,
+    "explanationSv": "Varje system skriver en logg, en lista över allt som händer, till exempel när någon loggar in och när något blir fel.",
+    "explanationJa": "{起|お}きたことを{記録|きろく}した{一覧|いちらん}が「logg（ログ）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla kunder kunde köpa biljetter utan problem.",
-    "correct": false,
-    "explanationSv": "Ändå blir det en kort driftstörning, och vissa kunder får ett felmeddelande.",
-    "explanationJa": "{短|みじか}い{障害|しょうがい}があり、エラーメッセージが{出|で}た{顧客|こきゃく}もいました。"
+    "focus": "inference",
+    "statementSv": "Om systemet inte kan skala upp i tid kan användarna få problem.",
+    "correct": true,
+    "explanationSv": "Om det inte går tillräckligt snabbt blir det en driftstörning: sidan blir långsam eller fungerar inte alls.",
+    "explanationJa": "スケールアップが{間|ま}に{合|あ}わないと{障害|しょうがい}が{起|お}き、ページが{遅|おそ}くなったり{使|つか}えなくなったりします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Den nya mobilappen skickas inte ut till alla användare samtidigt.",
-    "correct": true,
-    "explanationSv": "Först får en liten grupp användare den nya appen, sedan alla.",
-    "explanationJa": "まず{少人数|しょうにんずう}のグループに{配布|はいふ}し、それから{全員|ぜんいん}に{届|とど}けます。"
+    "focus": "detail",
+    "promptSv": "Vad gör de som arbetar med drift?",
+    "options": [
+     "De övervakar servrarna dag och natt",
+     "De skriver all ny kod",
+     "De säljer biljetter",
+     "De gör påhittade uppgifter"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De som arbetar med drift övervakar servrarna dag och natt.",
+    "explanationJa": "{運用|うんよう}{担当|たんとう}は、サーバーを{昼|ひる}も{夜|よる}も{監視|かんし}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om webbplatser och appar som slutar fungera, och om arbetet bakom dem.",
+  "scenarioSv": "Ni pratar om när appar och webbplatser slutar fungera.",
   "discussionPoints": [
-   "Har du varit med om att en webbplats slutade fungera när många ville köpa något samtidigt?",
-   "Vilka tjänster skulle det vara svårast för dig att vara utan om de fick en driftstörning?",
-   "Skulle du vilja ha ett jobb där du övervakar system på natten? Varför eller varför inte?",
-   "Tycker du att företag ska berätta öppet om driftstörningar och fel?"
+   "Har du råkat ut för en driftstörning, till exempel på banken eller när du skulle köpa biljetter?",
+   "Vad gör du när en webbplats inte fungerar?",
+   "Varför tror du att många företag uppdaterar sina system på natten?",
+   "Skulle du vilja arbeta med drift och vara redo att hjälpa till mitt i natten?"
   ]
  },
  "standard": 2

@@ -1,19 +1,21 @@
 {
  "id": "m.handverktyg",
  "contentVersion": 2,
- "updatedAt": "2026-12-02",
- "titleSv": "Handverktyg",
- "titleJa": "{手工具|てこうぐ}",
- "descriptionSv": "Vad vanliga handverktyg heter på svenska och vad man gör med dem, så att du kan fråga efter rätt verktyg i butiken, förstå instruktioner och laga saker hemma eller i slöjden.",
- "descriptionJa": "よく{使|つか}う{手工具|てこうぐ}のスウェーデン{語|ご}での{名前|なまえ}と{使|つか}い{方|かた}を{学|まな}び、{店|みせ}で{正|ただ}しい{道具|どうぐ}を{頼|たの}んだり、{説明|せつめい}を{理解|りかい}したり、{家|いえ}や{工作|こうさく}の{授業|じゅぎょう}で{物|もの}を{直|なお}したりできるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Tryckluft i bussar och verktyg",
+ "titleJa": "{空気圧|くうきあつ}で{動|うご}くバスと{工具|こうぐ}",
+ "descriptionSv": "Lär dig förklara hur tryckluft används i bussar, i verktyg och när man pumpar däck.",
+ "descriptionJa": "バスや{工具|こうぐ}、タイヤに{空気|くうき}を{入|い}れるときに、{圧縮空気|あっしゅくくうき}がどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T01",
  "tags": [
-  "verktyg",
-  "verkstad",
-  "teknik"
+  "teknik",
+  "tryckluft",
+  "verktyg"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.pneumatik"
+ ],
  "related": [],
  "recommendedOrder": 4010.5143,
  "words": [
@@ -59,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Verktyg till det gamla huset",
+  "titleSv": "Tryckluft i bussar och verktyg",
   "paragraphs": [
-   "Naoko har köpt ett gammalt hus utanför Västerås. Det finns mycket att laga, men hon har nästan inga verktyg. En lördag åker hon till byggvaruhuset med sin granne Lars, som är snickare.",
-   "– Börja med några bra handverktyg, säger Lars. En hammare och en skruvmejsel behöver alla. En gummiklubba är bra när man inte vill göra märken i träet. En slägga behöver du bara om du ska riva en vägg.",
-   "Vid hyllan med nycklar visar han en skiftnyckel, som passar många storlekar av muttrar, och en blocknyckel, som bara passar en storlek men sitter stadigt. – Insexnycklar får du ofta på köpet när du köper möbler, skrattar han. Naoko tar också en avbitartång för att klippa av ståltråd.",
-   "Naoko vill göra i ordning en gammal byrå. Lars visar en fil för metall, en hyvel som tar bort tunna skivor av trä och ett stämjärn för små hål och spår. – Med ett skruvstycke på bänken sitter träbiten fast medan du arbetar, säger han.",
-   "Till sist köper Naoko en kofot och en mattkniv. Lars känner på verktygen. – Välj ett handtag som ligger bra i handen, säger han. Hemma berättar Naoko om köpen för sin son. Han har slöjd i skolan och kan redan använda en hyvel. – Det lär sig alla barn i Sverige, säger han."
+   "Luft kan pressas ihop. Då får man tryckluft, som kan användas för att få saker att röra sig. Tekniken kallas pneumatik. En kompressor pressar ihop luften, och sedan går luften genom slangar till cylindrar och verktyg. På kompressorn sitter en tryckmätare som visar hur högt trycket är.",
+   "Många har mött pneumatik utan att tänka på det. När en buss stannar vid en hållplats hör man ofta att det pyser. Ljudet kommer från luftbromsarna. Bussar och tåg är tunga, och tryckluft ger bromsarna den stora kraft som behövs.",
+   "Många bussar har också luftfjädring. Då sitter det påsar av gummi med luft i stället för fjädrar av metall. Föraren kan släppa ut lite luft, så att bussen sänker sig och det blir lättare att gå på med barnvagn.",
+   "På byggen används tryckluft till verktyg. Med en spikpistol åker spiken in i träet på en gång. Fabriker använder robotar med sugkoppar som håller i och flyttar saker, till exempel glas.",
+   "Även hemma behöver man ibland tryckluft. I ett byggvaruhus kan man köpa en liten kompressor eller en pump. Man sätter den på ventilen och pumpar tills lufttrycket i däcket är rätt. Om däcket ändå blir mjukt efter några dagar har det troligen ett litet hål. Ibland kan man höra att luften pyser ut. Då ska man laga eller byta däcket."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem följer med Naoko till byggvaruhuset?",
+    "promptSv": "Vad visar tryckmätaren?",
     "options": [
-     "Hennes son",
-     "En säljare från butiken",
-     "En kollega från jobbet",
-     "Hennes granne, som är snickare"
+     "Hur varmt det är",
+     "Hur fort bussen kör",
+     "Hur högt trycket är",
+     "Hur många spikar som finns kvar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En lördag åker hon till byggvaruhuset med sin granne Lars, som är snickare.",
-    "explanationJa": "となりに{住|す}む{大工|だいく}のラーシュです。"
+    "correctIndex": 2,
+    "explanationSv": "På kompressorn sitter en tryckmätare som visar hur högt trycket är.",
+    "explanationJa": "{圧力計|あつりょくけい}は{圧力|あつりょく}がどのくらい{高|たか}いかを{示|しめ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "När är en gummiklubba bra enligt Lars?",
-    "options": [
-     "När man inte vill göra märken i träet",
-     "När man ska riva en vägg",
-     "När man ska klippa ståltråd",
-     "När man ska dra ut en spik"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En gummiklubba är bra när man inte vill göra märken i träet.",
-    "explanationJa": "{木|き}に{傷|きず}をつけたくないときです。"
+    "focus": "detail",
+    "statementSv": "Ljudet när en buss stannar kommer från luftbromsarna.",
+    "correct": true,
+    "explanationSv": "Ljudet kommer från luftbromsarna.",
+    "explanationJa": "その{音|おと}はエアブレーキから{出|で}ています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är skillnaden mellan skiftnyckeln och blocknyckeln?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Det finns ett litet hål i däcket, så luften ___ ut.”",
     "options": [
-     "Skiftnyckeln passar många storlekar, blocknyckeln bara en",
-     "Blocknyckeln är gjord av gummi",
-     "Skiftnyckeln används bara till möbler",
-     "Det finns ingen skillnad"
+     "pumpar",
+     "pyser",
+     "sänker",
+     "flyttar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han visar en skiftnyckel, som passar många storlekar av muttrar, och en blocknyckel, som bara passar en storlek men sitter stadigt.",
-    "explanationJa": "モンキーレンチはいろいろなサイズに{合|あ}い、コンビネーションレンチは{一|ひと}つのサイズだけに{合|あ}います。"
+    "correctIndex": 1,
+    "explanationSv": "Ibland kan man höra att luften pyser ut.",
+    "explanationJa": "{空気|くうき}が{音|おと}を{立|た}てて{抜|ぬ}けることを「pysa」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ett skruvstycke håller fast det man arbetar med.",
+    "focus": "inference",
+    "statementSv": "Luftfjädringen gör det lättare för en person med barnvagn att ta bussen.",
     "correct": true,
-    "explanationSv": "Med ett skruvstycke på bänken sitter träbiten fast medan du arbetar.",
-    "explanationJa": "{万力|まんりき}で{材料|ざいりょう}が{固定|こてい}されます。"
+    "explanationSv": "Föraren kan släppa ut lite luft, så att bussen sänker sig och det blir lättare att gå på med barnvagn.",
+    "explanationJa": "バスが{低|ひく}くなるので、ベビーカーでも{乗|の}りやすくなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Naokos son har aldrig använt en hyvel.",
-    "correct": false,
-    "explanationSv": "Han har slöjd i skolan och kan redan använda en hyvel.",
-    "explanationJa": "{息子|むすこ}は{学校|がっこう}の{工作|こうさく}の{授業|じゅぎょう}で、もうかんなを{使|つか}えます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Slöjd är ett obligatoriskt ämne i den svenska grundskolan, och eleverna arbetar med verktyg för trä, metall och textil.",
-    "source": "Skolverket, Läroplan för grundskolan (Lgr22), kursplanen i slöjd",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "promptSv": "Vad betyder det troligen om däcket blir mjukt igen efter några dagar?",
+    "options": [
+     "Att det har ett litet hål",
+     "Att lufttrycket är för högt",
+     "Att ventilen är ny",
+     "Att pumpen är för stor"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om däcket ändå blir mjukt efter några dagar har det troligen ett litet hål.",
+    "explanationJa": "{数日|すうじつ}でまたやわらかくなるなら、たぶん{小|ちい}さな{穴|あな}があいています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om verktyg och om att laga och bygga saker själv.",
+  "scenarioSv": "Ni pratar om tryckluft och om verktyg som ni har använt.",
   "discussionPoints": [
-   "Vilka handverktyg har du hemma?",
-   "Vad har du lagat eller byggt själv?",
-   "Hade du slöjd eller teknik i skolan? Vad gjorde ni där?",
-   "Köper du hellre billiga eller dyra verktyg? Varför?"
+   "Har du lagt märke till att det pyser när en buss stannar?",
+   "Hur ofta kollar du lufttrycket i däcken på din bil eller cykel?",
+   "Vilka verktyg har du köpt i ett byggvaruhus?",
+   "Har du använt en spikpistol eller ett annat verktyg med tryckluft?"
   ]
  },
  "standard": 2

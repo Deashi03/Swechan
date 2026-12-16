@@ -105651,18 +105651,18 @@
   {
    "id": "m.skadlig-programvara",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Skadlig programvara",
-   "titleJa": "マルウェア（{有害|ゆうがい}なソフトウェア）",
-   "descriptionSv": "Du lär dig att tala om olika sorters skadeprogram, hur de kommer in i en dator, vilka tecken man ska se upp med och hur man skyddar sig.",
-   "descriptionJa": "いろいろな{種類|しゅるい}のマルウェア、それがどうやってパソコンに{入|はい}るか、どんな{兆候|ちょうこう}に{気|き}をつけるか、どう{身|み}を{守|まも}るかを{話|はな}せるようになります。",
+   "titleJa": "{悪意|あくい}のあるソフトウェア",
+   "descriptionSv": "Lär dig förklara hur olika sorters skadeprogram fungerar och sprider sig, och ge råd om hur man skyddar sig och vad man gör om man drabbas.",
+   "descriptionJa": "いろいろなマルウェアがどのように{働|はたら}き、{広|ひろ}がるのかを{説明|せつめい}し、{身|み}を{守|まも}る{方法|ほうほう}や{被害|ひがい}にあったときにすることを{助言|じょげん}できるようになります。",
    "categoryId": "R07-A01-T05",
    "tags": [
-    "datorer",
     "teknik",
-    "digital säkerhet"
+    "säkerhet",
+    "it"
    ],
-   "level": "B2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 3710.5013,
@@ -107822,16 +107822,16 @@
   {
    "id": "m.moduler-och-beroenden",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Moduler och beroenden",
-   "titleJa": "モジュールと{依存関係|いぞんかんけい}",
-   "descriptionSv": "Hur program byggs av mindre delar: varför man delar upp koden, hur man använder färdig kod som andra har skrivit och vad man måste tänka på när ett program ska fungera i många år.",
-   "descriptionJa": "プログラムが{小|ちい}さな{部分|ぶぶん}からどう{作|つく}られるか：なぜコードを{分|わ}けるのか、ほかの{人|ひと}が{書|か}いた{既製|きせい}のコードをどう{使|つか}うのか、そしてプログラムを{何年|なんねん}も{動|うご}かし{続|つづ}けるために{何|なに}に{気|き}をつけるべきかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Moduler, bibliotek och AI-verktyg",
+   "titleJa": "モジュール、ライブラリ、AIツール",
+   "descriptionSv": "Lär dig förklara hur en app byggs av mindre delar och färdig kod, och hur utvecklare tar hjälp av AI när de skriver.",
+   "descriptionJa": "アプリが{小|ちい}さな{部分|ぶぶん}と{既製|きせい}のコードからどう{作|つく}られるか、{開発者|かいはつしゃ}が{書|か}くときにAIをどう{使|つか}うかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T02",
    "tags": [
-    "programmering",
     "teknik",
-    "mjukvara"
+    "programmering",
+    "AI"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -107885,19 +107885,20 @@
   {
    "id": "m.api-er-och-granssnitt",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "API:er och gränssnitt",
-   "titleJa": "APIとインターフェース",
-   "descriptionSv": "Hur program talar med varandra: hur en app hämtar information från en annan tjänst, vad som skiljer det som användaren ser från det som sker bakom skärmen och vad man ska tänka på när man kopplar ihop tjänster.",
-   "descriptionJa": "プログラムどうしがどうやりとりするか：アプリがほかのサービスから{情報|じょうほう}をどう{取|と}ってくるか、{利用者|りようしゃ}に{見|み}える{部分|ぶぶん}と{画面|がめん}の{裏|うら}で{起|お}きていることの{違|ちが}い、そしてサービスどうしをつなぐときに{何|なに}に{気|き}をつけるべきかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Paket, licenser och API:er",
+   "titleJa": "パッケージ、ライセンス、API",
+   "descriptionSv": "Lär dig förklara hur appar byggs med färdig kod från andra, vilka regler och risker som följer med, och hur system talar med varandra.",
+   "descriptionJa": "アプリがほかの{人|ひと}の{既製|きせい}のコードでどう{作|つく}られるか、それにともなう{決|き}まりやリスク、システムどうしがどうやりとりするかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "mjukvara"
+    "programmering"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.moduler-och-beroenden"
+   ],
    "related": [],
    "recommendedOrder": 3810.5062,
    "words": [
@@ -107948,19 +107949,21 @@
   {
    "id": "m.databaser",
    "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Databaser",
-   "titleJa": "データベース",
-   "descriptionSv": "Hur en databas fungerar: hur uppgifterna ordnas i tabeller, hur man lägger in och hittar information och vilka regler som gäller när ett företag sparar uppgifter om människor.",
-   "descriptionJa": "データベースのしくみ：データが{表|ひょう}にどう{整理|せいり}されるか、{情報|じょうほう}をどう{入|い}れて{探|さが}すか、そして{会社|かいしゃ}が{人|ひと}についての{情報|じょうほう}を{保存|ほぞん}するときにどんな{規則|きそく}があるかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Hur system talar med varandra",
+   "titleJa": "システムどうしのやりとり",
+   "descriptionSv": "Lär dig förklara vad som händer bakom skärmen när en app hämtar och skickar uppgifter, och vilka regler som gäller när data delas.",
+   "descriptionJa": "アプリが{情報|じょうほう}を{取|と}ってきたり{送|おく}ったりするとき{画面|がめん}の{裏|うら}で{何|なに}が{起|お}きているか、データを{共有|きょうゆう}するときにどんな{決|き}まりがあるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "data"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.api-er-och-granssnitt"
+   ],
    "related": [],
    "recommendedOrder": 3810.5069,
    "words": [
@@ -108009,21 +108012,23 @@
    "bodyFile": "databaser.json"
   },
   {
-   "id": "m.fo-075",
-   "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Mjukvaruarkitektur, fortsättning 1 (utkast)",
-   "titleJa": "データベース",
-   "descriptionSv": "Hur en databas fungerar: hur uppgifterna ordnas i tabeller, hur man lägger in och hittar information och vilka regler som gäller när ett företag sparar uppgifter om människor.",
-   "descriptionJa": "データベースのしくみ：データが{表|ひょう}にどう{整理|せいり}されるか、{情報|じょうほう}をどう{入|い}れて{探|さが}すか、そして{会社|かいしゃ}が{人|ひと}についての{情報|じょうほう}を{保存|ほぞん}するときにどんな{規則|きそく}があるかを{学|まな}びます。",
+   "id": "m.databaser-och-register",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Databaser och register",
+   "titleJa": "データベースと{登録簿|とうろくぼ}",
+   "descriptionSv": "Lär dig förklara hur en databas med tabeller är byggd, hur man hittar uppgifter i den och hur man tar hand om och skyddar uppgifterna.",
+   "descriptionJa": "{表|ひょう}でできたデータベースの{仕組|しく}み、そこから{情報|じょうほう}を{探|さが}す{方法|ほうほう}、{情報|じょうほう}を{管理|かんり}して{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "data"
+    "data",
+    "databaser"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.databaser"
+   ],
    "related": [],
    "recommendedOrder": 3810.5075,
    "words": [
@@ -108069,24 +108074,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-075.json"
+   "bodyFile": "databaser-och-register.json"
   },
   {
    "id": "m.autentisering-och-auktorisering",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Autentisering och auktorisering",
    "titleJa": "{認証|にんしょう}と{認可|にんか}",
-   "descriptionSv": "Hur ett system skyddar sina uppgifter: hur det kontrollerar vem som loggar in, hur det bestämmer vad varje användare får göra och hur man förhindrar att obehöriga tar sig in.",
-   "descriptionJa": "システムがデータをどう{守|まも}るか：ログインするのがだれかをどう{確|たし}かめるか、それぞれの{利用者|りようしゃ}が{何|なに}をしてよいかをどう{決|き}めるか、そして{権限|けんげん}のない{人|ひと}の{侵入|しんにゅう}をどう{防|ふせ}ぐかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara skillnaden mellan att visa vem man är och att få göra något i ett system, och hur man skyddar sitt konto.",
+   "descriptionJa": "システムで{本人|ほんにん}であることを{示|しめ}すことと、{何|なに}かをする{許可|きょか}を{得|え}ることの{違|ちが}い、そして{自分|じぶん}のアカウントを{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "säkerhet"
+    "säkerhet",
+    "it"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.databaser-och-register"
+   ],
    "related": [],
    "recommendedOrder": 3810.5081,
    "words": [
@@ -108137,19 +108144,20 @@
   {
    "id": "m.versionshantering-med-git",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Versionshantering med Git",
    "titleJa": "Gitによるバージョン{管理|かんり}",
-   "descriptionSv": "Hur programmerare arbetar tillsammans i samma kod: hur varje ändring sparas och följs upp, hur man arbetar på egen hand utan att störa andra och hur man gör när två ändringar krockar.",
-   "descriptionJa": "プログラマーが{同|おな}じコードでどう{協力|きょうりょく}するか：{変更|へんこう}を{一|ひと}つずつどう{保存|ほぞん}して{追跡|ついせき}するか、ほかの{人|ひと}のじゃまをせずにどう{一人|ひとり}で{作業|さぎょう}するか、そして{二|ふた}つの{変更|へんこう}がぶつかったときにどうするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur många personer kan skriva i samma kod samtidigt, hur ändringar sparas och hur nya ändringar granskas innan de blir en del av appen.",
+   "descriptionJa": "{大勢|おおぜい}が{同時|どうじ}に{同|おな}じコードを{書|か}く{方法|ほうほう}、{変更|へんこう}がどう{保存|ほぞん}されるか、{新|あたら}しい{変更|へんこう}がアプリに{入|はい}る{前|まえ}にどう{確認|かくにん}されるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
-    "samarbete"
+    "programmering"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.autentisering-och-auktorisering"
+   ],
    "related": [],
    "recommendedOrder": 3810.5087,
    "words": [
@@ -108200,19 +108208,21 @@
   {
    "id": "m.automatiserad-testning",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Automatiserad testning",
    "titleJa": "{自動|じどう}テスト",
-   "descriptionSv": "Hur man kontrollerar att ett program fungerar: skillnaden mellan att testa för hand och att låta datorn göra det, hur ett bra test är byggt och vad man gör när något inte fungerar.",
-   "descriptionJa": "プログラムが{正|ただ}しく{動|うご}くかをどう{確|たし}かめるか：{手作業|てさぎょう}でテストすることとコンピューターに{任|まか}せることの{違|ちが}い、よいテストの{作|つく}り{方|かた}、そして{何|なに}かがうまく{動|うご}かないときにどうするかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur man låter datorn kontrollera att koden fungerar, hur ett bra test är byggt och vad man gör när ett test inte går igenom.",
+   "descriptionJa": "コンピューターにコードが{正|ただ}しく{動|うご}くかを{確認|かくにん}させる{方法|ほうほう}、よいテストの{作|つく}り{方|かた}、テストが{通|とお}らないときにどうするかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "kvalitet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.versionshantering-med-git"
+   ],
    "related": [],
    "recommendedOrder": 3810.5093,
    "words": [
@@ -108263,19 +108273,21 @@
   {
    "id": "m.distribution-och-driftsattning",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Distribution och driftsättning",
    "titleJa": "{配布|はいふ}とデプロイ",
-   "descriptionSv": "Hur ett program når användarna: hur en ny version provas och sätts i drift, hur man håller ett system igång när många använder det och vad som händer när något går fel.",
-   "descriptionJa": "プログラムがどう{利用者|りようしゃ}に{届|とど}くか：{新|あたら}しいバージョンをどう{試|ため}して{本番|ほんばん}に{導入|どうにゅう}するか、{大勢|おおぜい}が{使|つか}うときにシステムをどう{動|うご}かし{続|つづ}けるか、そして{何|なに}かがうまくいかないときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur ny kod går från test till de riktiga användarna, hur man ser till att ett system fortsätter att fungera och vad som händer när det inte gör det.",
+   "descriptionJa": "{新|あたら}しいコードがテストから{本当|ほんとう}の{利用者|りようしゃ}に{届|とど}くまでの{流|なが}れ、システムを{動|うご}かし{続|つづ}ける{方法|ほうほう}、うまく{動|うご}かないときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T03",
    "tags": [
-    "programmering",
     "teknik",
+    "programmering",
     "drift"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.automatiserad-testning"
+   ],
    "related": [],
    "recommendedOrder": 3810.51,
    "words": [
@@ -108326,19 +108338,21 @@
   {
    "id": "m.datastrukturer",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Datastrukturer",
    "titleJa": "データ{構造|こうぞう}",
-   "descriptionSv": "Hur man beskriver hur ett program ordnar och sparar data: köer och stackar, träd med nivåer och noder, och hur uppgifter länkas och struktureras så att man hittar dem.",
-   "descriptionJa": "プログラムがデータをどのように{並|なら}べて{保存|ほぞん}するかを{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。キューとスタック、{段|だん}とノードのあるツリー、そして{情報|じょうほう}を{見|み}つけやすくするためにどうつなぎ、どう{整理|せいり}するかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara enkla datastrukturer som kö, stack och träd, och hur en app når ut till användarna.",
+   "descriptionJa": "キュー、スタック、ツリーのような{簡単|かんたん}なデータ{構造|こうぞう}と、アプリが{利用者|りようしゃ}に{届|とど}くしくみを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "datorer"
+    "it",
+    "programmering"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.distribution-och-driftsattning"
+   ],
    "related": [],
    "recommendedOrder": 3810.5131,
    "words": [
@@ -108389,19 +108403,21 @@
   {
    "id": "m.sokning-och-sortering",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Sökning och sortering",
    "titleJa": "{検索|けんさく}と{並|なら}べ{替|か}え",
-   "descriptionSv": "Hur man söker och sorterar i appar och program: hur man får fram rätt träffar, hur resultat ordnas efter relevans, pris eller datum, och hur man berättar var något hamnar i en lista.",
-   "descriptionJa": "アプリやプログラムで{検索|けんさく}したり{並|なら}べ{替|か}えたりする{方法|ほうほう}を{学|まな}びます。{正|ただ}しい{検索結果|けんさくけっか}の{出|だ}し{方|かた}、{結果|けっか}を{関連度|かんれんど}、{値段|ねだん}、{日付|ひづけ}で{並|なら}べる{方法|ほうほう}、そしてリストのどこに{何|なに}が{来|く}るかの{言|い}い{方|かた}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en sökning fungerar: hur uppgifter blir sökbara, hur träffar sorteras och vad en sökhistorik är.",
+   "descriptionJa": "{検索|けんさく}のしくみを{説明|せつめい}できるようになります。{情報|じょうほう}がどう{検索|けんさく}できるようになるか、{検索結果|けんさくけっか}がどう{並|なら}べられるか、{検索履歴|けんさくりれき}とは{何|なに}かを{学|まな}びます。",
    "categoryId": "R07-A02-T04",
    "tags": [
-    "programmering",
     "teknik",
-    "datorer"
+    "it",
+    "programmering"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.datastrukturer"
+   ],
    "related": [],
    "recommendedOrder": 3810.5137,
    "words": [
@@ -111680,16 +111696,16 @@
   {
    "id": "m.axlar-och-lager",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Axlar och lager",
-   "titleJa": "{軸|じく}とベアリング",
-   "descriptionSv": "Hur hjul, axlar och lager fungerar tillsammans, varför delar som snurrar behöver smörjas och hur man beskriver ljud och rörelser som visar att något är slitet, på en fabrik och när man lagar sin cykel.",
-   "descriptionJa": "{車輪|しゃりん}、{軸|じく}、ベアリングがどのように{一緒|いっしょ}に{働|はたら}くか、{回|まわ}る{部品|ぶひん}にはなぜ{潤滑|じゅんかつ}が{必要|ひつよう}か、そして{工場|こうじょう}や{自転車|じてんしゃ}の{修理|しゅうり}で、すり{減|へ}ったことを{示|しめ}す{音|おと}や{動|うご}きをどう{表現|ひょうげん}するかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Hjul, lager och växlar",
+   "titleJa": "{車輪|しゃりん}、ベアリング、ギア",
+   "descriptionSv": "Lär dig förklara hur ett hjul sitter på sin axel, varför lager behöver smörjas och hur man växlar i en bil.",
+   "descriptionJa": "{車輪|しゃりん}が{軸|じく}にどうついているか、ベアリングになぜ{油|あぶら}が{必要|ひつよう}か、{車|くるま}でどうギアを{変|か}えるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
     "maskiner",
-    "reparation"
+    "fordon"
    ],
    "level": "B1",
    "prerequisites": [],
@@ -111743,19 +111759,20 @@
   {
    "id": "m.remmar-och-kedjor",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Remmar och kedjor",
-   "titleJa": "ベルトとチェーン",
-   "descriptionSv": "Hur remmar och kedjor överför rörelse i cyklar, bilar och maskiner, hur man beskriver en kedja som är slak eller sliten och hur man pratar med en mekaniker om att spänna, smörja och byta delar.",
-   "descriptionJa": "ベルトとチェーンが{自転車|じてんしゃ}、{車|くるま}、{機械|きかい}の{中|なか}でどのように{動|うご}きを{伝|つた}えるか、たるんだりすり{減|へ}ったりしたチェーンをどう{表現|ひょうげん}するか、そして{部品|ぶひん}を{張|は}る、{油|あぶら}をさす、{交換|こうかん}することについて{整備士|せいびし}とどう{話|はな}すかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Remmar, kedjor och smörjning",
+   "titleJa": "ベルト、チェーン、{潤滑|じゅんかつ}",
+   "descriptionSv": "Lär dig förklara hur en rem eller en kedja för kraften vidare i en maskin, och beskriva ljud och tecken på att något behöver smörjas eller bytas.",
+   "descriptionJa": "ベルトやチェーンが{機械|きかい}の{中|なか}でどのように{力|ちから}を{伝|つた}えるかを{説明|せつめい}し、{油|あぶら}をさしたり{交換|こうかん}したりする{必要|ひつよう}があるときの{音|おと}やしるしを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "cykel"
+    "maskiner"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.axlar-och-lager"
+   ],
    "related": [],
    "recommendedOrder": 4010.5025,
    "words": [
@@ -111804,13 +111821,13 @@
    "bodyFile": "remmar-och-kedjor.json"
   },
   {
-   "id": "m.fo-031",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Mekanikens maskindelar, fortsättning 1 (utkast)",
-   "titleJa": "ベルトとチェーン",
-   "descriptionSv": "Hur remmar och kedjor överför rörelse i cyklar, bilar och maskiner, hur man beskriver en kedja som är slak eller sliten och hur man pratar med en mekaniker om att spänna, smörja och byta delar.",
-   "descriptionJa": "ベルトとチェーンが{自転車|じてんしゃ}、{車|くるま}、{機械|きかい}の{中|なか}でどのように{動|うご}きを{伝|つた}えるか、たるんだりすり{減|へ}ったりしたチェーンをどう{表現|ひょうげん}するか、そして{部品|ぶひん}を{張|は}る、{油|あぶら}をさす、{交換|こうかん}することについて{整備士|せいびし}とどう{話|はな}すかを{学|まな}びます。",
+   "id": "m.kedjan-pa-cykeln",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Kedjan på cykeln",
+   "titleJa": "{自転車|じてんしゃ}のチェーン",
+   "descriptionSv": "Lär dig förklara hur kedjan på en cykel för kraften till bakhjulet, och beskriva vad som händer när den är slak eller sliten.",
+   "descriptionJa": "{自転車|じてんしゃ}のチェーンがどのように{後輪|こうりん}に{力|ちから}を{伝|つた}えるかを{説明|せつめい}し、たるんだりすり{減|へ}ったりしたときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
@@ -111818,7 +111835,9 @@
     "cykel"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.remmar-och-kedjor"
+   ],
    "related": [],
    "recommendedOrder": 4010.5031,
    "words": [
@@ -111864,16 +111883,16 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-031.json"
+   "bodyFile": "kedjan-pa-cykeln.json"
   },
   {
    "id": "m.fjadrar-och-dampare",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Fjädrar och dämpare",
    "titleJa": "ばねとダンパー",
-   "descriptionSv": "Hur fjädrar och dämpare tar emot stötar och vibrationer i cyklar, bilar och vardagliga saker hemma, och hur man beskriver en skumpig resa på en gropig väg eller en cykel med bra fjädring.",
-   "descriptionJa": "ばねとダンパーが{自転車|じてんしゃ}や{車|くるま}、{家|いえ}の{身近|みぢか}な{物|もの}の{中|なか}でどのように{衝撃|しょうげき}や{振動|しんどう}を{受|う}け{止|と}めるか、そしてでこぼこ{道|みち}でがたがた{揺|ゆ}れる{移動|いどう}や、サスペンションのよい{自転車|じてんしゃ}をどう{表現|ひょうげん}するかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en fjäder fungerar, var fjädrar finns i vardagen och hur fjädring och stötdämpare gör en resa skönare.",
+   "descriptionJa": "ばねがどのように{働|はたら}くか、{日常|にちじょう}のどこにばねがあるか、サスペンションとショックアブソーバーが{乗|の}り{心地|ごこち}をどうよくするかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
@@ -111881,7 +111900,9 @@
     "fordon"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kedjan-pa-cykeln"
+   ],
    "related": [],
    "recommendedOrder": 4010.5038,
    "words": [
@@ -111930,21 +111951,23 @@
    "bodyFile": "fjadrar-och-dampare.json"
   },
   {
-   "id": "m.fo-044",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Skruvar och muttrar (utkast)",
-   "titleJa": "ねじとナット",
-   "descriptionSv": "Hur skruvar, bultar, muttrar och andra fästdelar håller ihop saker, och hur man frågar efter rätt delar i affären och beskriver arbetet när man sätter upp något på väggen eller lagar en cykel.",
-   "descriptionJa": "ねじ、ボルト、ナットなどの{留|と}め{具|ぐ}がどのように{物|もの}をつなぎとめるか、そして{店|みせ}で{正|ただ}しい{部品|ぶひん}をどう{頼|たの}むか、{壁|かべ}に{何|なに}かを{取|と}り{付|つ}けたり{自転車|じてんしゃ}を{修理|しゅうり}したりするときの{作業|さぎょう}をどう{説明|せつめい}するかを{学|まな}びます。",
+   "id": "m.skruvar-bultar-och-muttrar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Skruvar, bultar och muttrar",
+   "titleJa": "ねじ、ボルト、ナット",
+   "descriptionSv": "Lär dig förklara hur man sätter ihop och tar isär delar med skruvar, bultar och muttrar, och vilket verktyg och vilken del som behövs när.",
+   "descriptionJa": "ねじ、ボルト、ナットで{部品|ぶひん}を{組|く}み{立|た}てたり{分解|ぶんかい}したりする{方法|ほうほう}と、いつどの{道具|どうぐ}や{部品|ぶひん}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "reparation"
+    "verktyg",
+    "montering"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.fjadrar-och-dampare"
+   ],
    "related": [],
    "recommendedOrder": 4010.5044,
    "words": [
@@ -111990,24 +112013,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-044.json"
+   "bodyFile": "skruvar-bultar-och-muttrar.json"
   },
   {
    "id": "m.hydraulik",
    "contentVersion": 7,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-16",
    "titleSv": "Hydraulik",
    "titleJa": "{油圧|ゆあつ}",
-   "descriptionSv": "Hur hydraulik fungerar i grävmaskiner, domkrafter och pressar, och hur man på en verkstad beskriver delarna, letar efter en läcka och pratar om säkerhet när det finns högt tryck i en maskin.",
-   "descriptionJa": "ショベルカーやジャッキ、プレス{機|き}の{中|なか}で{油圧|ゆあつ}がどのように{働|はたら}くか、そして{整備工場|せいびこうじょう}で{部品|ぶひん}を{説明|せつめい}したり、もれを{探|さが}したり、{機械|きかい}に{高|たか}い{圧力|あつりょく}がかかっているときの{安全|あんぜん}について{話|はな}したりする{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en maskin med hydraulik kan lyfta tunga saker med en liten kraft, och vad man måste tänka på när man tar hand om den.",
+   "descriptionJa": "{油圧|ゆあつ}{機械|きかい}がどのように{小|ちい}さな{力|ちから}で{重|おも}いものを{持|も}ち{上|あ}げるか、また{整備|せいび}するときに{何|なに}に{気|き}をつけるべきかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "industri"
+    "maskiner"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skruvar-bultar-och-muttrar"
+   ],
    "related": [],
    "recommendedOrder": 4010.505,
    "words": [
@@ -112058,19 +112082,20 @@
   {
    "id": "m.pneumatik",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Pneumatik",
-   "titleJa": "{空気圧|くうきあつ}",
-   "descriptionSv": "Hur pneumatik och tryckluft driver verktyg, robotar, bromsar och fjädring, och hur man pratar om tryck, läckor och säkerhet på en fabrik och om lufttrycket i däcken hemma.",
-   "descriptionJa": "{空気圧|くうきあつ}と{圧縮空気|あっしゅくくうき}が{工具|こうぐ}、ロボット、ブレーキ、サスペンションをどのように{動|うご}かすか、そして{工場|こうじょう}での{圧力|あつりょく}やもれ、{安全|あんぜん}について、また{家|いえ}でのタイヤの{空気圧|くうきあつ}についてどう{話|はな}すかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tryck i olja och luft",
+   "titleJa": "オイルと{空気|くうき}の{圧力|あつりょく}",
+   "descriptionSv": "Lär dig jämföra maskiner som arbetar med olja och med tryckluft, och förklara varför en maskin läcker och vad man gör då.",
+   "descriptionJa": "オイルで{動|うご}く{機械|きかい}と{圧縮空気|あっしゅくくうき}で{動|うご}く{機械|きかい}を{比|くら}べ、{機械|きかい}がもれる{理由|りゆう}とそのときの{対処|たいしょ}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
     "teknik",
-    "maskiner",
-    "industri"
+    "maskiner"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hydraulik"
+   ],
    "related": [],
    "recommendedOrder": 4010.5056,
    "words": [
@@ -112121,19 +112146,21 @@
   {
    "id": "m.handverktyg",
    "contentVersion": 2,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Handverktyg",
-   "titleJa": "{手工具|てこうぐ}",
-   "descriptionSv": "Vad vanliga handverktyg heter på svenska och vad man gör med dem, så att du kan fråga efter rätt verktyg i butiken, förstå instruktioner och laga saker hemma eller i slöjden.",
-   "descriptionJa": "よく{使|つか}う{手工具|てこうぐ}のスウェーデン{語|ご}での{名前|なまえ}と{使|つか}い{方|かた}を{学|まな}び、{店|みせ}で{正|ただ}しい{道具|どうぐ}を{頼|たの}んだり、{説明|せつめい}を{理解|りかい}したり、{家|いえ}や{工作|こうさく}の{授業|じゅぎょう}で{物|もの}を{直|なお}したりできるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tryckluft i bussar och verktyg",
+   "titleJa": "{空気圧|くうきあつ}で{動|うご}くバスと{工具|こうぐ}",
+   "descriptionSv": "Lär dig förklara hur tryckluft används i bussar, i verktyg och när man pumpar däck.",
+   "descriptionJa": "バスや{工具|こうぐ}、タイヤに{空気|くうき}を{入|い}れるときに、{圧縮空気|あっしゅくくうき}がどう{使|つか}われるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T01",
    "tags": [
-    "verktyg",
-    "verkstad",
-    "teknik"
+    "teknik",
+    "tryckluft",
+    "verktyg"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.pneumatik"
+   ],
    "related": [],
    "recommendedOrder": 4010.5143,
    "words": [
@@ -112182,21 +112209,23 @@
    "bodyFile": "handverktyg.json"
   },
   {
-   "id": "m.fo-149",
-   "contentVersion": 2,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Verktyg & verkstad, fortsättning 1 (utkast)",
-   "titleJa": "{手工具|てこうぐ}",
-   "descriptionSv": "Vad vanliga handverktyg heter på svenska och vad man gör med dem, så att du kan fråga efter rätt verktyg i butiken, förstå instruktioner och laga saker hemma eller i slöjden.",
-   "descriptionJa": "よく{使|つか}う{手工具|てこうぐ}のスウェーデン{語|ご}での{名前|なまえ}と{使|つか}い{方|かた}を{学|まな}び、{店|みせ}で{正|ただ}しい{道具|どうぐ}を{頼|たの}んだり、{説明|せつめい}を{理解|りかい}したり、{家|いえ}や{工作|こうさく}の{授業|じゅぎょう}で{物|もの}を{直|なお}したりできるようになります。",
+   "id": "m.handverktyg-for-hemmet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Handverktyg för hemmet",
+   "titleJa": "{家庭|かてい}で{使|つか}う{手工具|てこうぐ}",
+   "descriptionSv": "Lär dig namnen på vanliga handverktyg och förklara vad man använder dem till.",
+   "descriptionJa": "よく{使|つか}う{手工具|てこうぐ}の{名前|なまえ}を{覚|おぼ}え、それぞれ{何|なに}に{使|つか}うかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A04-T02",
    "tags": [
+    "teknik",
     "verktyg",
-    "verkstad",
-    "teknik"
+    "hem"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.handverktyg"
+   ],
    "related": [],
    "recommendedOrder": 4010.5149,
    "words": [
@@ -112242,7 +112271,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-149.json"
+   "bodyFile": "handverktyg-for-hemmet.json"
   },
   {
    "id": "m.elverktyg",
@@ -116153,16 +116182,16 @@
   {
    "id": "m.forbranningsmotorer",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Förbränningsmotorer",
    "titleJa": "{内燃機関|ないねんきかん}",
-   "descriptionSv": "Du lär dig hur en bilmotor fungerar inuti och vad mekanikern menar när hon talar om motorns delar, olja och kylning, och du kan beskriva när en motor låter eller går fel.",
-   "descriptionJa": "{車|くるま}のエンジンが{中|なか}でどのように{動|うご}くか、そして{整備士|せいびし}がエンジンの{部品|ぶひん}やオイル、{冷却|れいきゃく}について{話|はな}すときに{何|なに}を{言|い}っているのかを{学|まな}びます。エンジンの{音|おと}や{調子|ちょうし}がおかしいときに、それを{説明|せつめい}できるようになります。",
+   "descriptionSv": "Lär dig förklara hur en förbränningsmotor gör bränsle till rörelse, vad som skiljer en bensinmotor från en dieselmotor och hur man tar hand om motorn.",
+   "descriptionJa": "{内燃機関|ないねんきかん}が{燃料|ねんりょう}をどう{動|うご}きに{変|か}えるか、ガソリンエンジンとディーゼルエンジンの{違|ちが}い、エンジンの{手入|てい}れの{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
-    "fordon"
+    "fordon",
+    "motorer"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -116214,21 +116243,23 @@
    "bodyFile": "forbranningsmotorer.json"
   },
   {
-   "id": "m.fo-112",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Växellåda och transmission (utkast)",
-   "titleJa": "ギアボックスと{動力伝達装置|どうりょくでんたつそうち}",
-   "descriptionSv": "Du lär dig hur kraften går från motorn till hjulen och vad man säger när man kör en bil med koppling och växelspak, och du kan förstå mekanikerns förklaring när något låter fel i växellådan eller drivningen.",
-   "descriptionJa": "エンジンの{力|ちから}がどのように{車輪|しゃりん}まで{伝|つた}わるか、そしてクラッチとシフトレバーのある{車|くるま}を{運転|うんてん}するときに{何|なに}と{言|い}うかを{学|まな}びます。ギアボックスや{駆動系|くどうけい}から{変|へん}な{音|おと}がするとき、{整備士|せいびし}の{説明|せつめい}がわかるようになります。",
+   "id": "m.att-kora-bil-med-manuell-vaxellada",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Att köra bil med manuell växellåda",
+   "titleJa": "マニュアル{車|しゃ}の{運転|うんてん}",
+   "descriptionSv": "Lär dig förklara hur kraften går från motorn till hjulen och beskriva steg för steg hur man växlar och kör iväg med en manuell växellåda.",
+   "descriptionJa": "エンジンの{力|ちから}が{車輪|しゃりん}にどう{伝|つた}わるかを{説明|せつめい}し、マニュアル{車|しゃ}でギアを{変|か}えて{発進|はっしん}する{手順|てじゅん}を{一|ひと}つずつ{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
-    "fordon"
+    "fordon",
+    "körkort"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.forbranningsmotorer"
+   ],
    "related": [],
    "recommendedOrder": 4210.5112,
    "words": [
@@ -116274,24 +116305,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-112.json"
+   "bodyFile": "att-kora-bil-med-manuell-vaxellada.json"
   },
   {
    "id": "m.bromssystem",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Bromssystem",
-   "titleJa": "ブレーキシステム",
-   "descriptionSv": "Du lär dig vad bromsarnas delar heter och hur de samverkar när bilen stannar, och du kan berätta för verkstaden vad som känns eller låter fel när du bromsar.",
-   "descriptionJa": "ブレーキの{部品|ぶひん}の{名前|なまえ}と、{車|くるま}が{止|と}まるときにそれらがどのように{働|はたら}くかを{学|まな}びます。ブレーキをかけたときにおかしな{感|かん}じや{音|おと}がしたら、それを{整備工場|せいびこうじょう}に{伝|つた}えられるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Drivning och bromsar",
+   "titleJa": "{駆動|くどう}とブレーキ",
+   "descriptionSv": "Lär dig förklara hur kraften kommer ut till hjulen, varför en bil kan svänga mjukt och hur bromsarna gör att bilen stannar.",
+   "descriptionJa": "{力|ちから}が{車輪|しゃりん}にどう{伝|つた}わるか、{車|くるま}がなぜなめらかに{曲|ま}がれるか、ブレーキがどう{車|くるま}を{止|と}めるかを{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
     "fordon"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.att-kora-bil-med-manuell-vaxellada"
+   ],
    "related": [],
    "recommendedOrder": 4210.5118,
    "words": [
@@ -116340,21 +116372,23 @@
    "bodyFile": "bromssystem.json"
   },
   {
-   "id": "m.fo-124",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Styrning och hjulupphängning (utkast)",
-   "titleJa": "ステアリングとサスペンション",
-   "descriptionSv": "Du lär dig hur bilen styrs och hur hjulen hålls på plats, och du kan beskriva hur bilen beter sig på dåliga vägar och i kurvor och förstå vad verkstaden föreslår.",
-   "descriptionJa": "{車|くるま}がどのように{操縦|そうじゅう}され、{車輪|しゃりん}がどのように{支|ささ}えられているかを{学|まな}びます。{悪|わる}い{道|みち}やカーブで{車|くるま}がどう{動|うご}くかを{説明|せつめい}し、{整備工場|せいびこうじょう}の{提案|ていあん}を{理解|りかい}できるようになります。",
+   "id": "m.att-styra-och-bromsa-sakert",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Att styra och bromsa säkert",
+   "titleJa": "{安全|あんぜん}なハンドル{操作|そうさ}とブレーキ",
+   "descriptionSv": "Lär dig förklara hur man styr en bil, vad som händer när hjulen låser sig och hur man bromsar säkert i olika situationer.",
+   "descriptionJa": "{車|くるま}をどう{操縦|そうじゅう}するか、{車輪|しゃりん}がロックすると{何|なに}が{起|お}きるか、いろいろな{場面|ばめん}で{安全|あんぜん}にブレーキをかける{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A06-T01",
    "tags": [
-    "bilar",
     "teknik",
-    "fordon"
+    "fordon",
+    "trafik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.bromssystem"
+   ],
    "related": [],
    "recommendedOrder": 4210.5124,
    "words": [
@@ -116400,7 +116434,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-124.json"
+   "bodyFile": "att-styra-och-bromsa-sakert.json"
   },
   {
    "id": "m.elektriska-system-i-bilen",
