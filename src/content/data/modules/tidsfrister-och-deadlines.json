@@ -1,17 +1,21 @@
 {
  "id": "m.tidsfrister-och-deadlines",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Tidsfrister och deadlines",
  "titleJa": "{期限|きげん}と{締|し}め{切|き}り",
- "descriptionSv": "Lär dig förstå och prata om tidsfrister: när något måste vara klart, vad som händer om man är sen och hur man ber om mer tid.",
- "descriptionJa": "{期限|きげん}について{理解|りかい}し、{話|はな}せるようになります。いつまでに{終|お}わらせるのか、{遅|おく}れたらどうなるのか、どうやって{時間|じかん}の{延長|えんちょう}を{頼|たの}むのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå och säga när något måste vara klart, vad som händer om man är för sen och hur man ber om mer tid.",
+ "descriptionJa": "いつまでに{何|なに}かを{済|す}ませなければならないか、{遅|おく}れるとどうなるか、どうやって{期限|きげん}の{延長|えんちょう}を{頼|たの}むかを{理解|りかい}し、{言|い}えるようになります。",
  "categoryId": "R01-A04-T01",
  "tags": [
-  "tid"
+  "vardag",
+  "tid",
+  "papper"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.losa-vardagliga-konflikter"
+ ],
  "related": [],
  "recommendedOrder": 400.5044,
  "words": [
@@ -57,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Allt på en gång",
+  "titleSv": "En vecka full av datum",
   "paragraphs": [
-   "Den här veckan är stressig för hela familjen. Mia har en deadline i skolan: hon måste lämna in ett skolarbete senast fredag.",
-   "Hon har inte ens påbörjat det. ”Kan jag få anstånd?” frågar hon läraren. ”Nej, tidsfristen går ut på fredag”, svarar läraren. ”Inlämning sker på internet.”",
-   "Erik måste skicka in ett papper till Skatteverket. I dag är sista dag. ”Det är brådskande!” säger han.",
-   "Aiko har glömt att betala en räkning. Nu kommer det en förseningsavgift.",
-   "Leos busskort är bara giltigt till söndag. Han måste köpa ett nytt i tid.",
-   "På fredag kväll är allt klart. ”Nästa gång börjar vi i tid”, säger Aiko. Alla skrattar, för de gör allt i sista stund varje gång."
+   "Karin sitter vid köksbordet med en kopp kaffe och sin kalender. Den här veckan finns det många saker som måste göras i tid.",
+   "Först ser hon att två böcker från biblioteket skulle ha lämnats tillbaka i förrgår. Biblioteket i hennes stad tar en förseningsavgift för varje dag. Hon lägger böckerna i väskan direkt.",
+   "Sedan kommer hon på att hennes busskort går ut på söndag. Efter det är det inte giltigt längre, så hon måste ladda det senast lördag.",
+   "Det svåraste är en ansökan till en kurs i svenska. Sista dag att skicka in den är på fredag, men hon har inte skrivit klart sin text. Hon mejlar skolan och frågar om hon kan få anstånd.",
+   "Svaret kommer på eftermiddagen: – Tyvärr kan vi inte ändra tidsfristen. Men du kan skicka in texten en vecka senare, om själva ansökan kommer in i tid.",
+   "Karin skickar ansökan samma kväll. Sedan stryker hon tre saker i kalendern och tar en ny kopp kaffe."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När måste Mia lämna in skolarbetet?",
+    "promptSv": "När skulle böckerna ha lämnats tillbaka?",
     "options": [
-     "Senast måndag",
+     "I går",
      "I dag",
-     "Senast fredag",
-     "I morgon"
+     "På söndag",
+     "I förrgår"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hon måste lämna in ett skolarbete senast fredag.",
-    "explanationJa": "{遅|おそ}くとも{金曜日|きんようび}です。"
+    "correctIndex": 3,
+    "explanationSv": "Först ser hon att två böcker från biblioteket skulle ha lämnats tillbaka i förrgår.",
+    "explanationJa": "{図書館|としょかん}の{本|ほん}はおととい{返|かえ}すはずでした。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Mia får anstånd.",
+    "statementSv": "Busskortet är giltigt efter söndag.",
     "correct": false,
-    "explanationSv": "”Nej, tidsfristen går ut på fredag”, svarar läraren.",
-    "explanationJa": "{延長|えんちょう}はもらえません。"
+    "explanationSv": "Efter det är det inte giltigt längre, så hon måste ladda det senast lördag.",
+    "explanationJa": "バスカードは{日曜日|にちようび}で{期限|きげん}が{切|き}れ、そのあとはもう{有効|ゆうこう}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste Aiko betala en förseningsavgift?",
+    "focus": "usage",
+    "promptSv": "Vad ber Karin skolan om när hon frågar om anstånd?",
     "options": [
-     "Hon kom för sent till jobbet.",
-     "Hon tappade busskortet.",
-     "Hon har glömt att betala en räkning.",
-     "Hon lämnade in för sent."
+     "Mer pengar",
+     "En ny kurs",
+     "En ny lärare",
+     "Mer tid"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Aiko har glömt att betala en räkning.",
-    "explanationJa": "{請求書|せいきゅうしょ}の{支払|しはら}いを{忘|わす}れたからです。"
+    "correctIndex": 3,
+    "explanationSv": "Hon mejlar skolan och frågar om hon kan få anstånd.",
+    "explanationJa": "「anstånd」は{期限|きげん}の{延長|えんちょう}、つまりもっと{時間|じかん}をもらうことです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Till när är Leos busskort giltigt?",
+    "promptSv": "Vad måste Karin skicka in på fredag?",
     "options": [
-     "Till fredag",
-     "I en månad",
-     "Till söndag",
-     "Till måndag"
+     "Själva ansökan",
+     "Hela texten",
+     "Böckerna",
+     "Busskortet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Leos busskort är bara giltigt till söndag.",
-    "explanationJa": "{日曜日|にちようび}までです。"
+    "correctIndex": 0,
+    "explanationSv": "Men du kan skicka in texten en vecka senare, om själva ansökan kommer in i tid.",
+    "explanationJa": "{文章|ぶんしょう}は1{週間|しゅうかん}{遅|おく}れてもいいですが、{申込書|もうしこみしょ}そのものは{期限内|きげんない}に{出|だ}す{必要|ひつよう}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Familjen brukar göra saker i sista stund.",
+    "statementSv": "Karin hinner med det viktigaste den här veckan.",
     "correct": true,
-    "explanationSv": "De gör allt i sista stund varje gång.",
-    "explanationJa": "いつもぎりぎりになります。"
+    "explanationSv": "Karin skickar ansökan samma kväll.",
+    "explanationJa": "カリンはその{日|ひ}の{夜|よる}に{申込書|もうしこみしょ}を{送|おく}り、{大事|だいじ}なことを{期限内|きげんない}に{済|す}ませました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tidsfrister och deadlines: hur ni planerar och vad som händer om man är för sen.",
+  "scenarioSv": "Ni pratar om datum och tider som man måste komma ihåg i vardagen.",
   "discussionPoints": [
-   "Brukar du göra saker i tid eller i sista stund?",
-   "Har du betalat en förseningsavgift någon gång?",
-   "Hur gör du när du har många deadlines samtidigt?",
-   "Är det vanligt att få anstånd i Japan?"
+   "Hur kommer du ihåg viktiga datum: i en app, i en kalender eller på något annat sätt?",
+   "Har du någon gång fått betala en förseningsavgift?",
+   "Vad gör du om du inte hinner klart i tid?",
+   "Är man noga med tidsfrister i Japan? Och i Sverige?"
   ]
  },
  "standard": 2
