@@ -2163,17 +2163,21 @@
   {
    "id": "m.styckningsdelar-och-kottsorter",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Styckningsdelar och köttsorter",
    "titleJa": "{肉|にく}の{部位|ぶい}と{種類|しゅるい}",
-   "descriptionSv": "Du lär dig tala om olika sorters kött och delar av djuret, så att du kan fråga efter rätt bit hos slaktaren eller i affären.",
-   "descriptionJa": "いろいろな{肉|にく}の{種類|しゅるい}と{部位|ぶい}について{話|はな}し、{肉屋|にくや}や{店|みせ}でほしい{部位|ぶい}を{注文|ちゅうもん}できるようになります。",
+   "descriptionSv": "Lär dig handla kött hos en slaktare, säga vilken sorts kött du vill ha och prata om vad du ska laga av det.",
+   "descriptionJa": "{肉屋|にくや}で{肉|にく}を{買|か}い、どんな{種類|しゅるい}の{肉|にく}がほしいかを{言|い}って、それで{何|なに}を{作|つく}るかを{話|はな}せるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "mat",
+    "kött",
+    "handla"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.mat-fran-olika-varldsdelar"
+   ],
    "related": [],
    "recommendedOrder": 5.5093,
    "words": [
@@ -16764,20 +16768,23 @@
    "bodyFile": "vinterdack-och-hala-vagar.json"
   },
   {
-   "id": "m.v2-097",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Kollektivtrafik, fortsättning 1 (utkast)",
-   "titleJa": "{地下鉄|ちかてつ}と{通勤|つうきん}{電車|でんしゃ}",
-   "descriptionSv": "Lär dig resa med tunnelbana och pendeltåg i en stor stad, hitta rätt station på kartan och klara dig i trängseln när det är rusningstid.",
-   "descriptionJa": "{大|おお}きな{町|まち}で{地下鉄|ちかてつ}や{通勤電車|つうきんでんしゃ}に{乗|の}り、{路線図|ろせんず}で{正|ただ}しい{駅|えき}を{見|み}つけ、ラッシュアワーの{混雑|こんざつ}の{中|なか}でも{困|こま}らないようになります。",
+   "id": "m.tunnelbana-buss-och-farja",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tunnelbana, buss och färja",
+   "titleJa": "{地下鉄|ちかてつ}、バス、フェリー",
+   "descriptionSv": "Lär dig åka kollektivt i en svensk stad: hitta rätt på kartan, förstå vad som sägs på tåget och vad du gör när du har åkt fel.",
+   "descriptionJa": "スウェーデンの{町|まち}で{公共交通|こうきょうこうつう}を{使|つか}えるようになります。{路線図|ろせんず}で{行|い}き{方|かた}を{調|しら}べ、{車内|しゃない}のアナウンスを{理解|りかい}し、{乗|の}り{間違|まちが}えたときにどうするかがわかります。",
    "categoryId": "R01-A06-T01",
    "tags": [
     "resor",
-    "kollektivtrafik"
+    "kollektivtrafik",
+    "stad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.vinterdack-och-hala-vagar"
+   ],
    "related": [],
    "recommendedOrder": 600.5097,
    "words": [
@@ -16823,7 +16830,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-097.json"
+   "bodyFile": "tunnelbana-buss-och-farja.json"
   },
   {
    "id": "m.tunnelbana-och-pendeltag",
