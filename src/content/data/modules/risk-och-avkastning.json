@@ -1,7 +1,7 @@
 {
  "id": "m.risk-och-avkastning",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Risk och avkastning",
  "titleJa": "リスクとリターン",
  "descriptionSv": "Lär dig hur risk och avkastning hänger ihop, varför kurser går upp och ner och hur länge man tänker spara påverkar hur stor risk man kan ta.",
@@ -13,7 +13,9 @@
   "aktier"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.att-valja-och-spara-i-fonder"
+ ],
  "related": [],
  "recommendedOrder": 1500.6130999999998,
  "words": [
@@ -62,10 +64,11 @@
   "titleSv": "Hög avkastning, hög risk",
   "paragraphs": [
    "Sara är 25 år och vill börja spara. Hennes morfar Nils har sparat i aktier i fyrtio år. – Det finns ingen avkastning utan risk, säger han. Den som vill ha högre avkastning måste ta risker.",
-   "– Ett sparkonto är nästan riskfritt, men räntan är låg. Aktier är mer riskfyllda. På kort sikt kan kurserna svänga mycket. Efter en lång kursuppgång kan det komma ett stort kursfall, som under pandemin år 2020.",
+   "– Ett sparkonto är nästan riskfritt, men räntan är låg. Aktier är mer riskfyllda. På kort sikt kan kurserna svänga mycket. Efter en lång kursuppgång kan det komma ett stort kursfall, som våren 2020.",
    "– Men på lång sikt har aktier gett bättre avkastning än sparkonton, fortsätter Nils. Mina aktier har haft en stor värdeökning sedan jag köpte dem. I dag är värdet tio gånger så högt. Fast några år har jag haft en värdeminskning på trettio procent.",
    "Sara tittar på olika fonder. Varje fond har en risknivå mellan 1 och 7. En fond med många små företag har risknivå 6. – Den är väldigt volatil, säger Nils. Den passar bara om du har en lång sparhorisont.",
-   "Till sist varnar Nils för en sak. – Om någon lovar dig en garanterad avkastning på tjugo procent om året, så ska du säga nej. Det är nästan alltid ett bedrägeri."
+   "Nils tycker att Sara ska ha sina fonder på ett investeringssparkonto. Där betalar man inte skatt när man säljer med vinst. I stället betalar man varje år en liten skatt som räknas på hur mycket pengar som finns på kontot.",
+   "Till sist varnar Nils för en sak. – Om någon lovar dig en säker avkastning på tjugo procent om året, så ska du säga nej. Det är nästan alltid ett bedrägeri."
   ],
   "questions": [
    {
@@ -86,7 +89,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför passar den volatila fonden bara den som har en lång sparhorisont?",
     "options": [
      "Den har ingen avgift",
@@ -111,16 +114,16 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Varje fond har en risknivå mellan 1 och 7.",
-    "explanationJa": "リスクが{高|たか}いという{意味|いみ}です。"
+    "explanationJa": "1から7の{間|あいだ}で6なので、リスクが{高|たか}いという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Nils aktier har aldrig gått ner i värde.",
+    "statementSv": "På ett investeringssparkonto betalar man skatt när man säljer med vinst.",
     "correct": false,
-    "explanationSv": "Fast några år har jag haft en värdeminskning på trettio procent.",
-    "explanationJa": "{価値|かち}が30パーセント{下|さ}がった{年|とし}もありました。"
+    "explanationSv": "Där betalar man inte skatt när man säljer med vinst.",
+    "explanationJa": "{利益|りえき}が{出|で}て{売|う}っても、そのときは{税金|ぜいきん}を{払|はら}いません。"
    },
    {
     "kind": "truefalse",
@@ -128,33 +131,21 @@
     "focus": "inference",
     "statementSv": "Nils tycker att man ska vara försiktig när någon lovar hög avkastning.",
     "correct": true,
-    "explanationSv": "Om någon lovar dig en garanterad avkastning på tjugo procent om året, så ska du säga nej.",
-    "explanationJa": "{高|たか}い{利回|りまわ}りを{保証|ほしょう}されたら{断|ことわ}るように{言|い}っています。"
+    "explanationSv": "Om någon lovar dig en säker avkastning på tjugo procent om året, så ska du säga nej.",
+    "explanationJa": "{高|たか}い{利回|りまわ}りを{約束|やくそく}されたら{断|ことわ}るように{言|い}っています。"
    }
   ],
   "factSources": [
    {
-    "text": "Faktabladet för en fond visar en riskindikator på en skala från 1 till 7.",
-    "source": "EU:s Priip-förordning (1286/2014); Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Historisk avkastning är ingen garanti för framtida avkastning, och högre förväntad avkastning innebär högre risk.",
-    "source": "Finansinspektionen (fi.se); Konsumenternas Bank- och finansbyrå (konsumenternas.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Börskurserna föll kraftigt när pandemin bröt ut våren 2020 och steg sedan igen under samma år.",
-    "source": "Nasdaq Stockholm, kursutvecklingen för OMXS30 under 2020",
-    "checked": "2026-12-02",
+    "text": "Fonder får en risknivå på en skala från 1 till 7 i sitt faktablad.",
+    "source": "Finansinspektionen, fi.se",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Polisen och Konsumentverket varnar för investeringsbedrägerier som lovar hög och garanterad avkastning.",
-    "source": "Polisen (polisen.se); Konsumentverket (hallakonsument.se)",
-    "checked": "2026-12-02",
+    "text": "På ett investeringssparkonto betalar man en årlig schablonskatt i stället för skatt vid försäljning.",
+    "source": "Skatteverket, skatteverket.se",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
@@ -165,7 +156,7 @@
    "Tycker du om att ta risker med pengar, eller vill du hellre ha det tryggt?",
    "Vad är din sparhorisont? Sparar du till något särskilt?",
    "Vad skulle du göra om dina fonder gick ner trettio procent?",
-   "Har du hört talas om bedrägerier med garanterad avkastning?"
+   "Har du hört talas om bedrägerier där någon lovar hög avkastning?"
   ]
  },
  "standard": 2
