@@ -1,19 +1,21 @@
 {
  "id": "m.tunnlar",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Tunnlar",
- "titleJa": "トンネル",
- "descriptionSv": "Du lär dig att förstå nyheter och samtal om tunnelbyggen: hur man tar sig igenom berget, hur man gör tunneln säker och varför vattnet kan bli ett problem, och vilka delar en färdig tunnel har.",
- "descriptionJa": "トンネル{工事|こうじ}についてのニュースや{会話|かいわ}がわかるようになります。どのように{岩|いわ}を{掘|ほ}り{進|すす}むのか、トンネルをどう{安全|あんぜん}にするのか、なぜ{水|みず}が{問題|もんだい}になるのか、そして{完成|かんせい}したトンネルにはどんな{部分|ぶぶん}があるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Broar, viadukter och tunnlar",
+ "titleJa": "{橋|はし}、{高架橋|こうかきょう}、トンネル",
+ "descriptionSv": "Lär dig förklara hur man låter båtar passera en bro, vad en viadukt är och hur en tunnel byggs genom berget.",
+ "descriptionJa": "{船|ふね}が{橋|はし}を{通|とお}れるようにする{方法|ほうほう}、{高架橋|こうかきょう}とは{何|なに}か、そしてトンネルが{岩|いわ}の{中|なか}にどう{作|つく}られるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T04",
  "tags": [
-  "vägar",
-  "tunnlar",
-  "infrastruktur"
+  "bro",
+  "tunnel",
+  "byggteknik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.brotyper"
+ ],
  "related": [],
  "recommendedOrder": 4110.635700000001,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Genom berget under staden",
+  "titleSv": "Över vattnet och genom berget",
   "paragraphs": [
-   "Omar går en utbildning för att arbeta med vägar och gör praktik där man bygger en stor tunnel. En ny väg ska gå i en bergtunnel under staden, med ett tunnelrör för varje körriktning.",
-   "Varje natt borrar en maskin hål i bergväggen. Hålen fylls med sprängämne, och sedan kommer sprängningen. – Vi spränger fem meter i taget, förklarar hans handledare Elin. Efter varje sprängning kör lastbilarna bort stenen.",
-   "Sedan måste berget säkras. Arbetarna borrar in långa bergbultar i taket, och en maskin sprutar på sprutbetong. Vid tunnelmynningen står en stor fläkt, för ventilationen är viktig när det finns damm och avgaser.",
-   "Ett problem är vattnet. Om för mycket vatten läcker in kan grundvattnet sjunka, och då kan husen ovanför få skador. Därför tätar man berget noga. På andra platser använder man en tunnelborrmaskin i stället för att spränga, och under vatten bygger man ibland en sänktunnel.",
-   "En dag i maj blir det genomslag: de två tunnlarna möts mitt under staden. Alla firar med tårta. – När tunneln är klar kommer det att finnas många nödutgångar, säger Elin. Och för cyklister och gående bygger vi en gångtunnel vid stationen."
+   "När en väg ska korsa vatten måste man tänka på båtarna. Varje bro har en segelfri höjd, alltså hur hög en båt högst får vara för att kunna åka under. Den står på sjökort och på skyltar vid bron. Ska stora fartyg kunna åka förbi, måste bron vara mycket hög, och då blir den dyr.",
+   "En lösning är en klaffbro, där en eller två delar kan fällas upp. När en hög båt kommer får bilar och gående vänta några minuter medan bron är öppen. Klaffbroar är vanliga i städer med kanaler och hamnar. Där vattnet är djupt och lugnt kan man i stället bygga en pontonbro, som flyter på stora tomma lådor eller tankar. Den står inte på pelare, och den gungar lite när det blåser.",
+   "Alla broar går inte över vatten. En viadukt är en lång bro som går över en dal, en väg eller en järnväg, ofta på många höga pelare. I städer används viadukter för att låta tåg och bilar köra över varandra.",
+   "Ibland är det bättre att gå under än över. I Sverige går många vägar och järnvägar i bergtunnlar, tunnlar genom berg. Stora vägtunnlar har ofta två tunnelrör, ett för varje körriktning. Vid en brand kan man då gå över till det andra röret. Vid tunnelmynningen, där man kör in och ut, ändras ljuset snabbt, och ögonen behöver tid att vänja sig.",
+   "En bergtunnel byggs med sprängning. Man borrar hål i berget, fyller dem med sprängämne och spränger bort några meter i taget. Efter varje sprängning gör man berget säkert. Arbetarna borrar in bergbultar, långa stålstänger som håller fast lösa stenar i tak och väggar. Sedan sprutar de sprutbetong på väggarna, så att små stenar inte lossnar. Därför är väggarna i många tunnlar grå och lite ojämna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många tunnelrör får den nya tunneln?",
+    "promptSv": "Vad visar den segelfria höjden?",
     "options": [
-     "Ett",
-     "Tre",
-     "Fyra",
-     "Två, ett för varje körriktning"
+     "Hur lång bron är",
+     "Hur djupt vattnet är",
+     "Hur hög en båt högst får vara",
+     "Hur många bilar bron klarar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En ny väg ska gå i en bergtunnel under staden, med ett tunnelrör för varje körriktning.",
-    "explanationJa": "{進行方向|しんこうほうこう}ごとに{一本|いっぽん}ずつ、{二本|にほん}です。"
+    "correctIndex": 2,
+    "explanationSv": "Varje bro har en segelfri höjd, alltså hur hög en båt högst får vara för att kunna åka under.",
+    "explanationJa": "{桁下高|けたしただか}は、{橋|はし}の{下|した}を{通|とお}れる{船|ふね}の{最大|さいだい}の{高|たか}さです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör arbetarna för att säkra berget?",
+    "focus": "usage",
+    "promptSv": "Vilken bro flyter på vattnet?",
     "options": [
-     "De bygger en sänktunnel",
-     "De borrar in bergbultar och sprutar på betong",
-     "De sätter upp en fläkt",
-     "De spränger mer"
+     "En klaffbro",
+     "En viadukt",
+     "En bergtunnel",
+     "En pontonbro"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Arbetarna borrar in långa bergbultar i taket, och en maskin sprutar på sprutbetong.",
-    "explanationJa": "ロックボルトを{入|い}れて、コンクリートを{吹|ふ}き{付|つ}けます。"
+    "correctIndex": 3,
+    "explanationSv": "Där vattnet är djupt och lugnt kan man i stället bygga en pontonbro, som flyter på stora tomma lådor eller tankar.",
+    "explanationJa": "{浮橋|うきはし}は、{空|から}の{大|おお}きな{箱|はこ}やタンクの{上|うえ}に{浮|う}いています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är det farligt om mycket vatten läcker in?",
-    "options": [
-     "Tunneln blir för kall",
-     "Bilarna kan halka",
-     "Grundvattnet kan sjunka och husen ovanför få skador",
-     "Maskinerna går sönder"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Om för mycket vatten läcker in kan grundvattnet sjunka, och då kan husen ovanför få skador.",
-    "explanationJa": "{地下水|ちかすい}が{下|さ}がり、{上|うえ}の{家|いえ}が{傷|いた}むことがあるからです。"
+    "focus": "detail",
+    "statementSv": "En viadukt går alltid över vatten.",
+    "correct": false,
+    "explanationSv": "En viadukt är en lång bro som går över en dal, en väg eller en järnväg, ofta på många höga pelare.",
+    "explanationJa": "{高架橋|こうかきょう}は{水|みず}の{上|うえ}ではなく、{谷|たに}や{道路|どうろ}、{線路|せんろ}の{上|うえ}にかかる{橋|はし}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Genomslaget betyder att de två tunnlarna möts.",
+    "focus": "inference",
+    "statementSv": "Två tunnelrör gör det lättare att komma ut vid en brand.",
     "correct": true,
-    "explanationSv": "En dag i maj blir det genomslag: de två tunnlarna möts mitt under staden.",
-    "explanationJa": "{貫通|かんつう}とは、{二|ふた}つのトンネルがつながることです。"
+    "explanationSv": "Vid en brand kan man då gå över till det andra röret.",
+    "explanationJa": "{火事|かじ}のときは、もう{一本|いっぽん}のトンネルに{逃|に}げることができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Man spränger tjugo meter åt gången.",
-    "correct": false,
-    "explanationSv": "– Vi spränger fem meter i taget, förklarar hans handledare Elin.",
-    "explanationJa": "{一回|いっかい}に{爆破|ばくは}するのは5メートルです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I bergtunnlar förstärker man ofta berget med bergbultar och sprutbetong.",
-    "source": "Trafikverket, TRVK Tunnel (tekniska krav för tunnlar)",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Om grundvatten läcker in i en tunnel kan grundvattennivån sjunka och ge sättningar i marken ovanför.",
-    "source": "SGU (Sveriges geologiska undersökning), om grundvatten och byggande under mark",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tunneln under Öresund (Drogdentunneln) är en sänktunnel.",
-    "source": "Øresundsbro Konsortiet, fakta om förbindelsen",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "promptSv": "Varför sätter man bergbultar efter varje sprängning?",
+    "options": [
+     "För att göra väggarna släta",
+     "För att tunneln ska bli ljus",
+     "För att spränga mer berg",
+     "För att lösa stenar inte ska falla ner"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Arbetarna borrar in bergbultar, långa stålstänger som håller fast lösa stenar i tak och väggar.",
+    "explanationJa": "ロックボルトは、{天井|てんじょう}や{壁|かべ}の{緩|ゆる}んだ{石|いし}を{固定|こてい}するためのものです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tunnlar och tunnelbyggen.",
+  "scenarioSv": "Ni pratar om broar och tunnlar ni har åkt genom eller över.",
   "discussionPoints": [
-   "Tycker du om att köra eller åka genom långa tunnlar?",
-   "Vilken är den längsta tunneln du har åkt igenom?",
-   "Vad är bäst i en stad: en tunnel eller en bro? Varför?",
-   "Japan har många tunnlar. Varför, tror du?"
+   "Har du väntat vid en klaffbro som var öppen? Hur länge?",
+   "Känner du dig lugn eller orolig när du kör genom en lång tunnel?",
+   "Vilken är den längsta tunnel du har åkt genom?",
+   "Tycker du att det är bättre att bygga broar eller tunnlar? Varför?"
   ]
  },
  "standard": 2
