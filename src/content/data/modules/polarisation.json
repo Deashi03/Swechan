@@ -1,18 +1,20 @@
 {
  "id": "m.polarisation",
  "contentVersion": 16,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Polarisation",
  "titleJa": "{偏光|へんこう}",
- "descriptionSv": "Lär dig vad polarisation av ljus är, varför vissa solglasögon dämpar blänk från vatten, och hur filter, skärmar och 3D-glasögon använder polarisation.",
- "descriptionJa": "{光|ひかり}の{偏光|へんこう}とは{何|なに}か、なぜ{一部|いちぶ}のサングラスが{水面|すいめん}のぎらつきを{弱|よわ}めるのか、そしてフィルター、{画面|がめん}、3Dメガネが{偏光|へんこう}をどう{使|つか}っているのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur linser, filter och strålning används för att se och ta bilder, och varför vissa solglasögon tar bort blänk från vatten.",
+ "descriptionJa": "レンズ、フィルター、{放射線|ほうしゃせん}が{物|もの}を{見|み}たり{写真|しゃしん}を{撮|と}ったりするのにどう{使|つか}われるか、そして{一部|いちぶ}のサングラスがなぜ{水面|すいめん}のぎらつきを{消|け}すのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
   "optik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.elektromagnetiska-vagor"
+ ],
  "related": [],
  "recommendedOrder": 3310.6058,
  "words": [
@@ -58,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Solglasögon vid sjön",
+  "titleSv": "Ljus, linser och strålning",
   "paragraphs": [
-   "Johan ska fiska med sin dotter Ida. Solen står lågt, och det är mycket blänk på vattnet. Det bländar dem. Johan tar på sig sina solglasögon. Plötsligt kan han se fiskarna under vattnet.",
-   "Johan förklarar att ljus är en våg som svänger åt alla håll. Men när ljuset reflekteras mot vatten svänger det mest vågrätt. Det kallas polarisation. Solglasögonen har ett filter som bara släpper igenom ljus som svänger lodrätt. Därför dämpar de blänket från vattnet.",
-   "Hemma visar Johan ett försök. Han håller två filter framför en lampa. När filtren är parallella går ljuset igenom. Sedan roterar han det ena filtret långsamt. När filtren står vinkelrätt mot varandra blir det nästan mörkt. Vissa kristaller kan också ge ljuset polarisation.",
-   "Ida tittar på skärmen på sin dator med solglasögonen på. När hon vrider på huvudet ändras ljusstyrkan. I en viss riktning blir skärmen nästan svart. Ljusets intensitet blir lägre, eftersom skärmen också använder polarisation.",
-   "På helgen går de på bio och ser en film i 3D med särskilda glasögon. Glasögonen har olika filter för höger och vänster öga, så att bilden ser ut att ha djup. – Bin kan se polarisation på himlen och använder den för att hitta hem, säger Johan. Ida tycker att ljus är mer spännande än hon trodde."
+   "Optik är vetenskapen om ljus och om hur vi ser. Redan omkring år 1000 visade forskaren Ibn al-Haytham i Kairo att vi ser för att ljuset kommer in i ögat. I dag används optik i allt från glasögon till kameror och mikroskop.",
+   "Många instrument bygger på linser. En lupp är en enkel lins som gör att små saker ser större ut. I en kamera eller ett mikroskop är objektivet den lins som är närmast det man tittar på. Den tar emot ljuset och gör en bild av det.",
+   "Ljus är en våg som oftast svänger åt alla håll. När ljus reflekteras mot vatten svänger det mest vågrätt. Det kallas polarisation. Därför kan det bli starkt blänk på en sjö en solig dag. Solglasögon med ett särskilt filter släpper bara igenom ljus som svänger lodrätt, och då försvinner det mesta av blänket. Ljusstyrkan blir lägre, och man kan se ner i vattnet.",
+   "Vi människor märker inte polarisationen, men ett bi kan se den på himlen. Bina använder den för att hitta rätt, även när solen är bakom moln.",
+   "Även strålning som vi inte kan se kan ge bilder. Röntgenstrålning går lätt genom huden men stoppas mer av skelettet. Därför syns skelettet tydligt på en röntgenbild. För mycket röntgenstrålning är farligt, så personalen går ut ur rummet när bilden tas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför tar Johan på sig solglasögonen?",
+    "focus": "detail",
+    "promptSv": "Vad visade Ibn al-Haytham?",
     "options": [
-     "Det regnar",
-     "Blänket på vattnet bländar dem",
-     "Han vill se ut som en filmstjärna",
-     "Han har glömt sina vanliga glasögon"
+     "Att ögat skickar ut ljus",
+     "Att vi ser för att ljuset kommer in i ögat",
+     "Att ljus svänger åt alla håll",
+     "Att bin kan se polarisation"
     ],
     "correctIndex": 1,
-    "explanationSv": "Solen står lågt, och det är mycket blänk på vattnet. Det bländar dem.",
-    "explanationJa": "{水面|すいめん}のぎらつきがまぶしいからです。"
+    "explanationSv": "Redan omkring år 1000 visade forskaren Ibn al-Haytham i Kairo att vi ser för att ljuset kommer in i ögat.",
+    "explanationJa": "イブン・アル＝ハイサムは、{光|ひかり}が{目|め}に{入|はい}ってくるから{物|もの}が{見|み}えるのだと{示|しめ}しました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur svänger ljuset som reflekteras mot vatten?",
+    "focus": "usage",
+    "promptSv": "Vilken del av kameran är närmast det man fotograferar?",
     "options": [
-     "Mest vågrätt",
-     "Mest lodrätt",
-     "Inte alls",
-     "Åt alla håll lika mycket"
+     "Objektivet",
+     "Luppen",
+     "Filtret",
+     "Skärmen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Men när ljuset reflekteras mot vatten svänger det mest vågrätt.",
-    "explanationJa": "おもに{横|よこ}{向|む}きに{振動|しんどう}します。"
+    "explanationSv": "I en kamera eller ett mikroskop är objektivet den lins som är närmast det man tittar på.",
+    "explanationJa": "{撮|と}るものにいちばん{近|ちか}いレンズを「objektiv（{対物|たいぶつ}レンズ）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer när filtren står vinkelrätt mot varandra?",
-    "options": [
-     "Ljuset blir starkare",
-     "Det blir nästan mörkt",
-     "Ljuset blir rött",
-     "Ingenting händer"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "När filtren står vinkelrätt mot varandra blir det nästan mörkt.",
-    "explanationJa": "ほとんど{暗|くら}くなります。"
+    "focus": "inference",
+    "statementSv": "Med rätt solglasögon kan man lättare se fiskar i en sjö.",
+    "correct": true,
+    "explanationSv": "Ljusstyrkan blir lägre, och man kan se ner i vattnet.",
+    "explanationJa": "{偏光|へんこう}フィルターのサングラスでぎらつきが{消|き}えると、{水|みず}の{中|なか}が{見|み}えるようになります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Bin kan använda polarisation på himlen för att hitta hem.",
-    "correct": true,
-    "explanationSv": "– Bin kan se polarisation på himlen och använder den för att hitta hem …",
-    "explanationJa": "ミツバチは{空|そら}の{偏光|へんこう}を{使|つか}って{巣|す}に{帰|かえ}ります。"
+    "statementSv": "Bin kan bara hitta rätt när solen syns.",
+    "correct": false,
+    "explanationSv": "Bina använder den för att hitta rätt, även när solen är bakom moln.",
+    "explanationJa": "ミツバチは{空|そら}の{偏光|へんこう}を{使|つか}って、{太陽|たいよう}が{雲|くも}に{隠|かく}れていても{道|みち}を{見|み}つけます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Solglasögonen släpper mest igenom ljus som svänger vågrätt.",
-    "correct": false,
-    "explanationSv": "Solglasögonen har ett filter som bara släpper igenom ljus som svänger lodrätt.",
-    "explanationJa": "サングラスは{縦|たて}{向|む}きに{振動|しんどう}する{光|ひかり}だけを{通|とお}します。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ljus som reflekteras mot vatten blir delvis polariserat i vågrät riktning; polariserande solglasögon släpper främst igenom lodrätt svängande ljus och dämpar därför blänk.",
-    "source": "Nationalencyklopedin, uppslaget ”polarisation”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Två polarisationsfilter som står vinkelrätt mot varandra släpper nästan inte igenom något ljus; vissa kristaller (t.ex. kalkspat, turmalin) påverkar ljusets polarisation.",
-    "source": "Nationalencyklopedin, uppslagen ”polarisation” och ”kalkspat”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "LCD-skärmar använder polarisationsfilter; många 3D-biografer använder glasögon med polarisationsfilter.",
-    "source": "Nationalencyklopedin, uppslagen ”flytande kristaller” och ”tredimensionell film”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bin kan uppfatta himlens polarisationsmönster och använder det för att orientera sig.",
-    "source": "Nationalencyklopedin, uppslaget ”bin”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Varför syns skelettet på en röntgenbild?",
+    "options": [
+     "Skelettet lyser av sig självt",
+     "Huden stoppar all strålning",
+     "Strålningen svänger bara lodrätt",
+     "Skelettet stoppar mer av strålningen än huden"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Röntgenstrålning går lätt genom huden men stoppas mer av skelettet.",
+    "explanationJa": "X{線|せん}は{皮膚|ひふ}は{通|とお}りぬけやすいですが、{骨|ほね}ではより{多|おお}く{止|と}められるので、{骨|ほね}がはっきり{写|うつ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om solglasögon, skärmar och ljus som svänger åt olika håll.",
+  "scenarioSv": "Ni pratar om ljus, linser och bilder.",
   "discussionPoints": [
-   "När använder du solglasögon?",
-   "Var har du sett mycket blänk, och vad gjorde du då?",
-   "Hur ändrar du ljusstyrkan på din mobil, och när gör du det?",
-   "Vad tror du att man kan använda polarisation till?"
+   "Har du solglasögon som tar bort blänk? När använder du dem?",
+   "Vad skulle du vilja titta på med en lupp eller ett mikroskop?",
+   "Har du tagit en röntgenbild någon gång? Varför?",
+   "Vad tycker du är mest spännande med ljus?"
   ]
  },
  "standard": 2
