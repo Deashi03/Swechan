@@ -1,19 +1,20 @@
 {
  "id": "m.evolutionara-trad",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Evolutionära träd",
  "titleJa": "{系統樹|けいとうじゅ}",
- "descriptionSv": "Lär dig läsa ett stamträd och förstå hur djuren delas in i grupper, till exempel varför valen och fladdermusen är däggdjur och varför fåglar är närmare släkt med krokodiler än med ödlor.",
- "descriptionJa": "{系統樹|けいとうじゅ}の{読|よ}み{方|かた}と、{動物|どうぶつ}のグループ{分|わ}けを{学|まな}びます。たとえば、なぜクジラやコウモリが{哺乳類|ほにゅうるい}なのか、なぜ{鳥|とり}はトカゲよりワニに{近|ちか}いのかを{理解|りかい}します。",
+ "descriptionSv": "Lär dig förklara hur man delar in allt levande i grupper och hur fossil och skelett visar hur arter är besläktade i ett stamträd.",
+ "descriptionJa": "{生|い}き{物|もの}をどのようにグループに{分|わ}けるか、そして{化石|かせき}や{骨格|こっかく}から{種|しゅ}どうしの{関係|かんけい}が{系統樹|けいとうじゅ}の{中|なか}でどうわかるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T03",
  "tags": [
   "biologi",
-  "evolution",
-  "naturvetenskap"
+  "evolution"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.fossil-och-slaktskap"
+ ],
  "related": [],
  "recommendedOrder": 3510.6105,
  "words": [
@@ -59,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Livets stamträd",
+  "titleSv": "Livets träd",
   "paragraphs": [
-   "På en biologilektion ritar läraren Sara ett stort stamträd på tavlan. – Alla arter som lever i dag härstammar från samma första liv, säger hon. Trädet förgrenar sig gång på gång, och varje gren är en grupp med en gemensam förfader.",
-   "Förr klassificerade man djur efter hur de såg ut. Den indelningen var ofta bra, men ibland fel. I dag jämför forskarna också arvsmassan. Djuren hör till ett eget rike, och en stor del av dem är ryggradslösa, som insekter och maskar.",
-   "Ryggradsdjuren är en gren i trädet. Där finns fiskar, groddjur, kräldjur, fåglar och däggdjur. Däggdjuren har hår eller päls, och ungarna diar sin mamma. Kräldjur och groddjur är växelvarma: kroppen får ungefär samma temperatur som omgivningen.",
-   "– Är valen en fisk? frågar Omar. – Nej, valen är ett däggdjur, svarar Sara. Den andas med lungor och ungen diar. Valens närmaste släktingar på land är flodhästarna. Fladdermusen är också ett däggdjur, fast den kan flyga.",
-   "Sara visar att fåglarna sitter på samma gren som krokodilerna. – De har en gemensam förfader som var närmare i tiden än den förfader som fåglar och ödlor har gemensamt, säger hon. Stamträdet visar alltså släktskap, inte vem som är mest utvecklad."
+   "Allt som lever delas in i stora grupper. Den största gruppen kallas rike. Djur hör till djurriket och växter till växtriket. Svampar räknas i dag som ett eget rike.",
+   "Inom djurriket skiljer man mellan ryggradsdjur och ryggradslösa djur. Fiskar, fåglar och människor har en ryggrad. Insekter, maskar och snäckor har ingen. De flesta djurarter på jorden är faktiskt ryggradslösa.",
+   "Hur vet man att arter är besläktade? En paleontolog studerar fossil och jämför dem med arter som lever i dag. Ett viktigt tecken är benbyggnaden. Människans arm, fågelns vinge och valens fena ser olika ut, men de har samma ben i samma ordning. Det visar att djuren har en gemensam förfader.",
+   "Släktskapen mellan arter kan man rita som ett stamträd. Längst ner, vid roten, finns den äldsta förfadern. Sedan förgrenar sig trädet gång på gång, och ute i grenarna finns de arter som lever i dag. Arter som sitter på samma gren är nära släkt.",
+   "Ett stamträd är aldrig helt färdigt. När forskarna hittar nya fossil måste de ibland rita om det. I dag vet man till exempel att fåglarna hör till samma gren som dinosaurierna. Människan härstammar inte från de apor som lever i dag, men vi har gemensamma förfäder med dem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en gren i stamträdet enligt Sara?",
+    "promptSv": "Vilket rike hör svamparna till i dag?",
     "options": [
-     "En art som har dött ut",
-     "Ett djur som kan flyga",
-     "En lärobok om djur",
-     "En grupp med en gemensam förfader"
+     "Ett eget rike",
+     "Växtriket",
+     "Djurriket",
+     "Inget rike alls"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… varje gren är en grupp med en gemensam förfader.",
-    "explanationJa": "{同|おな}じ{祖先|そせん}をもつグループです。"
+    "correctIndex": 0,
+    "explanationSv": "Svampar räknas i dag som ett eget rike.",
+    "explanationJa": "{今|いま}では、{菌類|きんるい}は{独自|どくじ}の{界|かい}とされています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur klassificerade man djur förr?",
-    "options": [
-     "Efter arvsmassan",
-     "Efter var de bodde",
-     "Efter hur gamla de blev",
-     "Efter hur de såg ut"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Förr klassificerade man djur efter hur de såg ut.",
-    "explanationJa": "{昔|むかし}は{見|み}た{目|め}で{分類|ぶんるい}していました。"
+    "statementSv": "De flesta djurarter på jorden har en ryggrad.",
+    "correct": false,
+    "explanationSv": "De flesta djurarter på jorden är faktiskt ryggradslösa.",
+    "explanationJa": "{地球|ちきゅう}の{動物|どうぶつ}の{種|しゅ}の{大部分|だいぶぶん}は、{実|じつ}は{背骨|せぼね}をもっていません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är valen inte en fisk?",
+    "focus": "inference",
+    "promptSv": "Vad visar det att människans arm och valens fena har samma ben?",
     "options": [
-     "Den lever i havet",
-     "Den är mycket stor",
-     "Den andas med lungor och ungen diar",
-     "Den har fenor"
+     "Att djuren är besläktade",
+     "Att de används på samma sätt",
+     "Att valen är en fisk",
+     "Att människan kan simma"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den andas med lungor och ungen diar.",
-    "explanationJa": "{肺|はい}で{呼吸|こきゅう}し、{子|こ}が{乳|ちち}を{飲|の}むからです。"
+    "correctIndex": 0,
+    "explanationSv": "Det visar att djuren har en gemensam förfader.",
+    "explanationJa": "{同|おな}じ{骨|ほね}が{同|おな}じ{順|じゅん}に{並|なら}んでいるのは、{共通|きょうつう}の{祖先|そせん}がいるしるしです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kräldjur och groddjur är växelvarma.",
-    "correct": true,
-    "explanationSv": "Kräldjur och groddjur är växelvarma …",
-    "explanationJa": "{爬虫類|はちゅうるい}と{両生類|りょうせいるい}は{変温動物|へんおんどうぶつ}です。"
+    "focus": "usage",
+    "promptSv": "Vad kallas en forskare som studerar fossil?",
+    "options": [
+     "Läkare",
+     "Meteorolog",
+     "Lärare",
+     "Paleontolog"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En paleontolog studerar fossil och jämför dem med arter som lever i dag.",
+    "explanationJa": "{化石|かせき}を{研究|けんきゅう}する{人|ひと}は「paleontolog（{古生物学者|こせいぶつがくしゃ}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Stamträdet visar att vissa arter är mer utvecklade än andra.",
-    "correct": false,
-    "explanationSv": "Stamträdet visar alltså släktskap, inte vem som är mest utvecklad.",
-    "explanationJa": "{系統樹|けいとうじゅ}が{示|しめ}すのは{類縁関係|るいえんかんけい}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Valarnas närmaste nu levande släktingar är flodhästarna.",
-    "source": "Nationalencyklopedin, uppslagsordet ”valar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Fåglar och krokodiler är närmare släkt med varandra än med ödlor och ormar; båda hör till arkosaurierna.",
-    "source": "Nationalencyklopedin, uppslagsordet ”kräldjur”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kräldjur och groddjur är växelvarma; däggdjur och fåglar håller själva en jämn kroppstemperatur.",
-    "source": "Nationalencyklopedin, uppslagsordet ”växelvarma djur”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Ett stamträd kan ändras när forskarna hittar nya fossil.",
+    "correct": true,
+    "explanationSv": "När forskarna hittar nya fossil måste de ibland rita om det.",
+    "explanationJa": "{新|あたら}しい{化石|かせき}が{見|み}つかると、{系統樹|けいとうじゅ}を{描|か}き{直|なお}すことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man ordnar djuren i ett stamträd.",
+  "scenarioSv": "Ni pratar om hur arter är släkt med varandra.",
   "discussionPoints": [
-   "Vilket djur trodde du förr hörde till en annan grupp?",
-   "Varför tror du att valen ser ut som en fisk?",
-   "Är det lätt eller svårt att klassificera djur efter utseendet?",
-   "Vilket djur skulle du vilja veta mer om släktskapen för?"
+   "Vilket djur tror du att människan är närmast släkt med?",
+   "Visste du att fåglarna är släkt med dinosaurierna? Vad tycker du om det?",
+   "Vilka ryggradslösa djur ser du ofta?",
+   "Har du ritat ett stamträd över din egen släkt? Hur långt bakåt kommer du?"
   ]
  },
  "standard": 2
