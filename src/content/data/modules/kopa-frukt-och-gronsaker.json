@@ -1,7 +1,7 @@
 {
  "id": "m.kopa-frukt-och-gronsaker",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Köpa frukt och grönsaker",
  "titleJa": "{果物|くだもの}と{野菜|やさい}を{買|か}う",
  "descriptionSv": "Lär dig handla frukt och grönsaker: väga själv, välja mogna och fina varor, säga hur mycket du vill ha och prata om varifrån maten kommer.",
@@ -12,8 +12,10 @@
   "butik",
   "mat"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.paket-och-sparning"
+ ],
  "related": [],
  "recommendedOrder": 500.60380000000004,
  "words": [
@@ -65,8 +67,8 @@
    "I den här butiken väger man själv. Aiko lägger påsen på vågen och trycker på bilden av en potatis. Sedan sätter hon etiketten på påsen.",
    "Bananerna köper hon i en klase. Hon tar också ett knippe dill och en ask jordgubbar. Jordgubbarna är billiga nu när de är i säsong.",
    "Mango säljs styckvis. Aiko känner på dem för att se om de är mogna. Ett äpple är stött, och några bananer är bruna och mosiga. Dem tar hon inte.",
-   "Hon väljer gärna närodlade grönsaker, men gurkan kommer från Spanien.",
-   "På lördag ska hon gå till torghandeln i stan. Där finns det ofta billig frukt."
+   "Hon väljer gärna närodlade grönsaker, men gurkan kommer från Spanien. Potatisen kommer däremot från en gård bara några mil bort.",
+   "I kassan betalar Aiko med kort. Hon och grannen Karin ska laga mat ihop i helgen och dela på kostnaden, så Aiko sparar en kopia av kvittot i mobilen."
   ],
   "questions": [
    {
@@ -82,37 +84,31 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Potatis och lök säljs i lösvikt.",
-    "explanationJa": "{量|はか}り{売|う}りです。"
+    "explanationJa": "じゃがいもと{玉|たま}ねぎは{量|はか}り{売|う}りです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vem väger potatisen?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att mango säljs styckvis?",
     "options": [
-     "Personalen",
-     "Erik",
-     "Aiko själv",
-     "Ingen"
+     "Man betalar efter vikt.",
+     "Man måste köpa en hel ask.",
+     "Mangon är gratis.",
+     "Man betalar för varje frukt."
     ],
-    "correctIndex": 2,
-    "explanationSv": "I den här butiken väger man själv.",
-    "explanationJa": "アイコが{自分|じぶん}で{量|はか}ります。"
+    "correctIndex": 3,
+    "explanationSv": "Mango säljs styckvis.",
+    "explanationJa": "「styckvis」は、{重|おも}さではなく{一個|いっこ}ごとに{払|はら}うという{意味|いみ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är jordgubbarna billiga?",
-    "options": [
-     "De är i säsong",
-     "De är mosiga",
-     "De är stötta",
-     "De är från Spanien"
-    ],
-    "correctIndex": 0,
+    "focus": "inference",
+    "statementSv": "Jordgubbarna är billiga för att det är rätt tid på året för dem.",
+    "correct": true,
     "explanationSv": "Jordgubbarna är billiga nu när de är i säsong.",
-    "explanationJa": "{旬|しゅん}だからです。"
+    "explanationJa": "いちごは{今|いま}が{旬|しゅん}なので{安|やす}いです。"
    },
    {
     "kind": "truefalse",
@@ -120,17 +116,23 @@
     "focus": "detail",
     "statementSv": "Aiko köper de mosiga bananerna.",
     "correct": false,
-    "explanationSv": "Några bananer är bruna och mosiga. Dem tar hon inte.",
-    "explanationJa": "{買|か}いません。"
+    "explanationSv": "Dem tar hon inte.",
+    "explanationJa": "アイコは{茶色|ちゃいろ}くてぐにゃぐにゃのバナナを{買|か}いません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Gurkan är inte närodlad.",
-    "correct": true,
-    "explanationSv": "Gurkan kommer från Spanien.",
-    "explanationJa": "スペイン{産|さん}です。"
+    "focus": "detail",
+    "promptSv": "Varför sparar Aiko en kopia av kvittot?",
+    "options": [
+     "Hon vill lämna tillbaka gurkan.",
+     "Butiken kräver det.",
+     "Hon och Karin ska dela på kostnaden.",
+     "Hon har betalat för mycket."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Hon och grannen Karin ska laga mat ihop i helgen och dela på kostnaden, så Aiko sparar en kopia av kvittot i mobilen.",
+    "explanationJa": "アイコは{週末|しゅうまつ}に{近所|きんじょ}のカリンと{料理|りょうり}をして{費用|ひよう}を{分|わ}けるので、レシートの{控|ひか}えを{携帯|けいたい}に{保存|ほぞん}します。"
    }
   ]
  },
@@ -140,7 +142,7 @@
    "Hur ser du om en avokado är mogen?",
    "Köper du frukt i lösvikt eller i förpackning?",
    "Vilka frukter är i säsong just nu?",
-   "Finns det torghandel där du bor?"
+   "Köper du gärna närodlade grönsaker?"
   ]
  },
  "standard": 2
