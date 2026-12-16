@@ -1,18 +1,20 @@
 {
  "id": "m.tidmatning-med-himlakroppar",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Tidmätning med himlakroppar",
- "titleJa": "{天体|てんたい}による{時間|じかん}の{測定|そくてい}",
- "descriptionSv": "Lär dig förklara hur människor har mätt tiden med solen, månen och stjärnorna, från solur och kalendrar till tidszoner, och hur man har hittat rätt på havet förr och i dag.",
- "descriptionJa": "{人々|ひとびと}が{太陽|たいよう}や{月|つき}、{星|ほし}を{使|つか}ってどのように{時間|じかん}を{測|はか}ってきたかを、{日時計|ひどけい}や{暦|こよみ}からタイムゾーンまで{説明|せつめい}できるようになります。{昔|むかし}と{今|いま}の{海|うみ}の{上|うえ}での{位置|いち}の{知|し}り{方|かた}についても{話|はな}せます。",
+ "titleJa": "{天体|てんたい}による{時間|じかん}の{測|はか}り{方|かた}",
+ "descriptionSv": "Lär dig förklara hur människor har mätt tid, plats och årets gång med hjälp av solen och stjärnorna.",
+ "descriptionJa": "{人々|ひとびと}が{太陽|たいよう}や{星|ほし}を{使|つか}って、{時間|じかん}、{場所|ばしょ}、{一年|いちねん}の{流|なが}れをどのように{測|はか}ってきたかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "tid"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.ekliptikan"
+ ],
  "related": [],
  "recommendedOrder": 3610.6459,
  "words": [
@@ -58,119 +60,101 @@
   }
  ],
  "reading": {
-  "titleSv": "Tiden kommer från himlen",
+  "titleSv": "Solen som klocka och kalender",
   "paragraphs": [
-   "Långt innan det fanns klockor mätte människor tiden med hjälp av himlen. Ett dygn följer solen, en månad följer månfaserna, och ett solår är den tid det tar för jorden att gå ett varv runt solen: ungefär 365 dagar och nästan sex timmar.",
-   "Med ett solur kan man se vad klockan är med hjälp av en skugga. Soluret visar soltid: när solen står som högst är klockan tolv. Men soltiden är olika på olika platser. I Göteborg står solen som högst ungefär 24 minuter senare än i Stockholm. Därför delade man in jorden i tidszoner, räknade från nollmeridianen i London. I Sverige har vi samma tid i hela landet, och på sommaren har vi sommartid.",
-   "En kalender kan följa månen eller solen. En månkalender, som den som används inom islam, har tolv månader men bara ungefär 354 dagar. Därför flyttar sig högtiderna genom årstiderna. Den gregorianska kalendern följer solåret och har ett skottår vart fjärde år, med några undantag. Sverige började använda den 1753 och Japan 1873. Före 1873 följde den japanska kalendern både månen och solen. I dag använder nästan hela världen samma tideräkning.",
-   "Takeshi lär sig segla på västkusten. Läraren visar en gammal sextant. – Med den mätte sjömännen vinkeln mellan solen och horisonten mitt på dagen, förklarar hon. Då kunde de räkna ut sin latitud och navigera långt ute på havet.",
-   "I dag använder Takeshi GPS i mobilen. Men också GPS bygger på tid: i satelliterna finns atomur, och mobilen räknar ut var den är med hjälp av hur lång tid signalerna tar. Atomuren går jämnare än jorden snurrar, och därför har man ibland lagt till en skottsekund, så att klockorna följer jordens rotation. Skottsekunderna ska tas bort senast 2035."
+   "Långt innan det fanns klockor mätte människor tiden med hjälp av himlen. En mycket enkel klocka är ett solur, där skuggan från en pinne visar vad klockan är. Ett solur visar soltid: klockan är tolv när solen står som högst på himlen, rakt i söder.",
+   "Soltiden är inte densamma överallt. Solen står högst lite tidigare på platser längre österut, ungefär fyra minuter för varje grad. Förr hade därför varje stad sin egen tid. När järnvägen kom blev det för krångligt, och man införde tidszoner. Man räknar dem från nollmeridianen, linjen för noll grader som går genom London.",
+   "Solen visar också hur långt norrut man är. Ju längre norrut man kommer, desto lägre står solen mitt på dagen. Förr mätte sjömännen vinkeln mellan solen och horisonten och kunde på så sätt räkna ut sin latitud, alltså hur långt norr om ekvatorn de var.",
+   "Kalendern bygger på solåret, tiden det tar för jorden att gå ett varv runt solen, ungefär 365 dagar och nästan sex timmar. För att kalendern ska följa årstiderna lägger man till en extra dag vart fjärde år. I dag använder nästan hela världen den gregorianska kalendern. Sverige bytte till den år 1753, och Japan år 1873.",
+   "Under året ser solen ut att vandra genom tolv stjärnbilder längs ekliptikan. Det bandet kallas djurkretsen. Vid vårdagjämningen står solen i vårpunkten, där ekliptikan korsar himmelsekvatorn. Solens rörelse bland stjärnorna är skenbar. Det är jorden som rör sig, inte solen. I astrologin har varje del av djurkretsen ett stjärntecken, men det säger inget om hur en människa är."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång tid är ett solår ungefär?",
+    "promptSv": "Vad visar ett solur?",
     "options": [
-     "354 dagar",
-     "365 dagar och nästan sex timmar",
-     "360 dagar",
-     "365 dagar och nästan tolv timmar"
+     "Tiden i London",
+     "Tiden i mobilen",
+     "Vilken månad det är",
+     "Soltid"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett solår är den tid det tar för jorden att gå ett varv runt solen: ungefär 365 dagar och nästan sex timmar.",
-    "explanationJa": "{太陽年|たいようねん}は{約|やく}365{日|にち}と6{時間|じかん}{弱|じゃく}です。"
+    "correctIndex": 3,
+    "explanationSv": "Ett solur visar soltid: klockan är tolv när solen står som högst på himlen, rakt i söder.",
+    "explanationJa": "{日時計|ひどけい}は{太陽時|たいようじ}を{示|しめ}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken tid visar ett solur?",
+    "focus": "inference",
+    "promptSv": "Varför införde man tidszoner?",
     "options": [
-     "Sommartid",
-     "Soltid",
-     "Samma tid som en GPS",
-     "Tiden i London"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Soluret visar soltid: när solen står som högst är klockan tolv.",
-    "explanationJa": "{日時計|ひどけい}が{示|しめ}すのは{太陽時|たいようじ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad mätte sjömännen med sextanten?",
-    "options": [
-     "Hur djupt vattnet var",
-     "Hur fort båten gick",
-     "Hur mycket klockan var i London",
-     "Vinkeln mellan solen och horisonten"
+     "Soluren gick sönder",
+     "Solen stod högst samtidigt överallt",
+     "Man flyttade nollmeridianen",
+     "Varje stad hade sin egen tid, och det blev krångligt med järnvägen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Med den mätte sjömännen vinkeln mellan solen och horisonten mitt på dagen.",
-    "explanationJa": "{船乗|ふなの}りは、{昼|ひる}の{太陽|たいよう}と{水平線|すいへいせん}の{間|あいだ}の{角度|かくど}を{測|はか}りました。"
+    "explanationSv": "När järnvägen kom blev det för krångligt, och man införde tidszoner.",
+    "explanationJa": "{町|まち}ごとに{時刻|じこく}が{違|ちが}うと{鉄道|てつどう}に{不便|ふべん}だったので、タイムゾーンができました。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Ju längre norrut man kommer, desto högre står solen mitt på dagen.",
+    "correct": false,
+    "explanationSv": "Ju längre norrut man kommer, desto lägre står solen mitt på dagen.",
+    "explanationJa": "{北|きた}へ{行|い}くほど、{昼|ひる}の{太陽|たいよう}は{低|ひく}くなります。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ett år i en månkalender har lika många dagar som ett solår.",
-    "correct": false,
-    "explanationSv": "En månkalender, som den som används inom islam, har tolv månader men bara ungefär 354 dagar.",
-    "explanationJa": "{太陰暦|たいいんれき}の1{年|ねん}は{約|やく}354{日|にち}で、{太陽年|たいようねん}より{短|みじか}いです。"
+    "promptSv": "När bytte Sverige till den gregorianska kalendern?",
+    "options": [
+     "1873",
+     "1582",
+     "1753",
+     "1884"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Sverige bytte till den år 1753, och Japan år 1873.",
+    "explanationJa": "スウェーデンは1753{年|ねん}にグレゴリオ{暦|れき}に{切|き}り{替|か}えました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Sverige började använda den gregorianska kalendern före Japan.",
+    "focus": "usage",
+    "statementSv": "Solens rörelse genom djurkretsen är skenbar.",
     "correct": true,
-    "explanationSv": "Sverige började använda den 1753 och Japan 1873.",
-    "explanationJa": "スウェーデンは1753{年|ねん}、{日本|にっぽん}は1873{年|ねん}に{使|つか}い{始|はじ}めました。"
+    "explanationSv": "Solens rörelse bland stjärnorna är skenbar.",
+    "explanationJa": "{太陽|たいよう}が{星|ほし}の{間|あいだ}を{動|うご}くのは{見|み}かけだけで、{実際|じっさい}に{動|うご}いているのは{地球|ちきゅう}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Ett tropiskt år (solår) är ungefär 365 dygn, 5 timmar och 49 minuter. Ett islamiskt månår har 354 eller 355 dagar.",
-    "source": "Nationalencyklopedin, uppslagen ”år” och ”islamiska kalendern”",
-    "checked": "2026-12-03",
+    "text": "Sverige övergick till den gregorianska kalendern 1753 och Japan 1873.",
+    "source": "Nationalencyklopedin, ”gregorianska kalendern”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Soltiden ändras med 4 minuter per längdgrad. Göteborg (cirka 12,0° O) och Stockholm (cirka 18,1° O) skiljer sig ungefär 6 längdgrader, alltså omkring 24 minuter i soltid.",
-    "source": "Nationalencyklopedin, uppslaget ”soltid”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den gregorianska kalendern infördes 1582 av påven Gregorius XIII. Sverige gick över 1753 (den 17 februari följdes av den 1 mars), och Japan gick över den 1 januari 1873 (Meiji 6) från en kalender som följde både månen och solen.",
-    "source": "Nationalencyklopedin, uppslaget ”gregorianska kalendern”; Japans nationella astronomiska observatorium (NAOJ)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sedan 1972 har 27 skottsekunder lagts in, den senaste vid årsskiftet 2016/2017. Generalkonferensen för mått och vikt beslutade 2022 att skottsekunderna ska avskaffas senast 2035.",
-    "source": "BIPM, CGPM 2022, resolution 4; IERS",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "GPS-satelliterna har atomur ombord, och mottagaren räknar ut sin position ur hur lång tid signalerna tar.",
-    "source": "GPS.gov, ”GPS: The Global Positioning System”",
-    "checked": "2026-12-03",
+    "text": "Ett tropiskt år (solår) är cirka 365 dagar, 5 timmar och 49 minuter.",
+    "source": "Encyclopaedia Britannica, ”tropical year”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tid, kalendrar och om att hitta rätt.",
+  "scenarioSv": "Ni pratar om tid, kalendrar och stjärntecken.",
   "discussionPoints": [
-   "Vilka kalendrar använder man där du kommer ifrån, och till vad?",
-   "Vad tycker du om att ställa om klockan till sommartid?",
-   "Har du någon gång sett ett solur? Fungerade det?",
-   "Skulle du klara dig utan GPS i en främmande stad?"
+   "Vilket stjärntecken är du? Tror du att det säger något om dig?",
+   "Har du sett ett solur någonstans? Var?",
+   "Använder man någon annan kalender i Japan än den gregorianska, till exempel för år?",
+   "Hur skulle livet vara om varje stad hade sin egen tid?"
   ]
  },
  "standard": 2
