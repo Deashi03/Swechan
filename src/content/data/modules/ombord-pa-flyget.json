@@ -1,18 +1,20 @@
 {
  "id": "m.ombord-pa-flyget",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Ombord på flyget",
  "titleJa": "{機内|きない}で",
- "descriptionSv": "Lär dig förstå personalen och säkerhetsinformationen ombord, göra det bekvämt på din plats och prata om tidsskillnad och jetlag.",
- "descriptionJa": "{機内|きない}で{乗務員|じょうむいん}の{言|い}うことや{安全|あんぜん}の{案内|あんない}が{分|わ}かり、{自分|じぶん}の{席|せき}で{快適|かいてき}に{過|す}ごせるようになります。{時差|じさ}や{時差|じさ}ぼけについても{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förstå personalen och säkerhetsinformationen ombord, göra det bekvämt på din plats och prata om tidsskillnaden efter resan.",
+ "descriptionJa": "{機内|きない}で{乗務員|じょうむいん}の{言|い}うことや{安全|あんぜん}の{案内|あんない}が{分|わ}かり、{自分|じぶん}の{席|せき}で{快適|かいてき}に{過|す}ごせるようになります。{旅行後|りょこうご}の{時差|じさ}についても{話|はな}せるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
   "resor",
   "flyg"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.hitta-en-adress"
+ ],
  "related": [],
  "recommendedOrder": 600.6047,
  "words": [
@@ -60,28 +62,28 @@
  "reading": {
   "titleSv": "Tretton timmar i luften",
   "paragraphs": [
-   "Yui sitter vid fönstret på flyget till Tokyo. Bredvid henne, vid mittgången, sitter en äldre man.",
-   "Före start visar kabinpersonalen var nödutgångarna är, hur flytvästen fungerar och vad man gör med syrgasmasken. Alla ska sätta mobilen i flygläge.",
+   "Yuki sitter vid fönstret på flyget till Tokyo. Bredvid henne, vid mittgången, sitter en äldre man.",
+   "Före start visar kabinpersonalen hur flytvästen fungerar och vad man gör med syrgasmasken. Alla ska sätta mobilen i flygläge.",
    "Kaptenen säger hej i högtalaren. Han och den andra piloten ska flyga i tretton timmar.",
-   "Efter en timme blir det turbulens, och planet skakar. Yui håller hårt i stolen. Sedan blir det lugnt. Hon tar ner fällbordet och äter middag. Sedan tar hon fram sin nackkudde och sover en stund.",
-   "Mannen frågar om han får fälla tillbaka stolen. – Visst, säger Yui.",
-   "Före landningen räknar Yui på tidsskillnaden. Det är sommar, så klockan är sju timmar mer i Japan. – I morgon kommer jag att ha jetlag, tänker hon."
+   "Efter en timme blir det turbulens, och planet skakar. Yuki håller hårt i stolen. Sedan blir det lugnt. Hon tar ner fällbordet och äter middag. Efter maten tar hon fram sin nackkudde och sover en stund.",
+   "Mannen frågar om han får fälla tillbaka stolen. – Visst, säger Yuki. Själv låter hon stolen stå rakt, för hon vill läsa.",
+   "Före landningen räknar Yuki på tidsskillnaden. Det är sommar, så klockan är sju timmar mer i Japan. – I morgon kommer jag att vara trött mitt på dagen, tänker hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var sitter Yui?",
+    "promptSv": "Var sitter Yuki?",
     "options": [
      "Vid mittgången",
-     "Vid nödutgången",
-     "Vid fönstret",
-     "Längst bak"
+     "Längst bak",
+     "Bredvid piloten",
+     "Vid fönstret"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Yui sitter vid fönstret.",
-    "explanationJa": "{窓側|まどがわ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Yuki sitter vid fönstret på flyget till Tokyo.",
+    "explanationJa": "ユキは{窓側|まどがわ}の{席|せき}に{座|すわ}っています。"
    },
    {
     "kind": "choice",
@@ -92,44 +94,50 @@
      "En film",
      "Maten",
      "Tidsskillnaden",
-     "Nödutgångar, flytväst och syrgasmask"
+     "Hur flytvästen och syrgasmasken fungerar"
     ],
     "correctIndex": 3,
-    "explanationSv": "… visar kabinpersonalen var nödutgångarna är, hur flytvästen fungerar och vad man gör med syrgasmasken.",
-    "explanationJa": "{非常口|ひじょうぐち}・{救命胴衣|きゅうめいどうい}・{酸素|さんそ}マスクです。"
+    "explanationSv": "Före start visar kabinpersonalen hur flytvästen fungerar och vad man gör med syrgasmasken.",
+    "explanationJa": "{離陸前|りりくまえ}に、{客室乗務員|きゃくしつじょうむいん}が{救命胴衣|きゅうめいどうい}と{酸素|さんそ}マスクの{使|つか}い{方|かた}を{見|み}せます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Det blir turbulens under resan.",
-    "correct": true,
-    "explanationSv": "Efter en timme blir det turbulens.",
-    "explanationJa": "あります。"
+    "focus": "usage",
+    "promptSv": "Varför skakar planet efter en timme?",
+    "options": [
+     "Det är landning.",
+     "Det är turbulens.",
+     "Mannen fäller tillbaka stolen.",
+     "Piloten säger hej."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Efter en timme blir det turbulens, och planet skakar.",
+    "explanationJa": "「turbulens」は{空気|くうき}が{乱|みだ}れて{動|うご}くことで、そのとき{飛行機|ひこうき}が{揺|ゆ}れます。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Yui efter middagen?",
+    "promptSv": "Vad gör Yuki efter middagen?",
     "options": [
+     "Sover med nackkudden",
      "Ser en film",
-     "Läser en bok",
-     "Pratar med mannen",
-     "Sover med nackkudden"
+     "Pratar med piloten",
+     "Fäller tillbaka stolen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Sedan tar hon fram sin nackkudde och sover en stund.",
-    "explanationJa": "ネックピローで{眠|ねむ}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Efter maten tar hon fram sin nackkudde och sover en stund.",
+    "explanationJa": "{食事|しょくじ}のあと、ユキはネックピローを{出|だ}して{少|すこ}し{眠|ねむ}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yui tror att hon kommer att må bra dagen efter.",
+    "statementSv": "Yuki tror att hon kommer att må som vanligt dagen efter.",
     "correct": false,
-    "explanationSv": "I morgon kommer jag att ha jetlag.",
-    "explanationJa": "{時差|じさ}ぼけになると{思|おも}っています。"
+    "explanationSv": "– I morgon kommer jag att vara trött mitt på dagen, tänker hon.",
+    "explanationJa": "{時差|じさ}が7{時間|じかん}あるので、ユキは{明日|あした}、{昼間|ひるま}に{眠|ねむ}くなるだろうと{思|おも}っています。"
    }
   ],
   "factSources": [
@@ -147,7 +155,7 @@
    "Vad gör du på en lång flygresa?",
    "Är du rädd för turbulens?",
    "Fäller du tillbaka stolen?",
-   "Hur blir du av med jetlag?"
+   "Hur gör du när du är trött efter en lång resa till ett annat land?"
   ]
  },
  "standard": 2
