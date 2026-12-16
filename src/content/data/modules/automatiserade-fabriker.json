@@ -1,19 +1,20 @@
 {
  "id": "m.automatiserade-fabriker",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Automatiserade fabriker",
  "titleJa": "{自動化|じどうか}された{工場|こうじょう}",
- "descriptionSv": "Hur robotar, sensorer och uppkopplade maskiner förändrar arbetet i en fabrik: vad människor gör när maskinerna går dygnet runt, och hur man talar om automatisering, nya arbetsuppgifter och att lära om, på jobbet och i debatten om framtidens jobb.",
- "descriptionJa": "ロボット、センサー、ネットにつながった{機械|きかい}が{工場|こうじょう}の{仕事|しごと}をどう{変|か}えるか：{機械|きかい}が24{時間|じかん}{動|うご}いているとき{人|ひと}は{何|なに}をするのか、そして{職場|しょくば}やこれからの{仕事|しごと}についての{議論|ぎろん}で、{自動化|じどうか}、{新|あたら}しい{仕事|しごと}、{学|まな}び{直|なお}しについてどう{話|はな}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur fabriker arbetar för att minska slöseri, hur robotar och uppkopplade maskiner används och vad det betyder för jobben.",
+ "descriptionJa": "{工場|こうじょう}が{無駄|むだ}を{減|へ}らすためにどう{取|と}り{組|く}んでいるか、ロボットやネットにつながった{機械|きかい}がどう{使|つか}われているか、そしてそれが{仕事|しごと}にとって{何|なに}を{意味|いみ}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T05",
  "tags": [
-  "teknik",
   "industri",
   "automation"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.underhall-och-service"
+ ],
  "related": [],
  "recommendedOrder": 4010.6324,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Tjugo år i fabriken",
+  "titleSv": "Fabriken som styr sig själv",
   "paragraphs": [
-   "Lisa har jobbat på en fabrik i Gävle i tjugo år. Hon har sett hur fabriken har förändrats. När hon började gjorde människor nästan allt för hand. I dag är det mesta automatiserat. Automatisering och digitalisering har förändrat nästan allt.",
-   "Nu svetsar och lyfter industrirobotar de tunga delarna. Varje robotarm gör samma rörelse många tusen gånger om dagen, med stor precision. Självkörande vagnar kör delarna mellan maskinerna, och sensorer ser till att ingen blir skadad. Vid ett bord arbetar en kollaborativ robot tillsammans med människorna.",
-   "Alla maskiner är uppkopplade. Fabriken kallas en smart fabrik, eftersom maskinerna hela tiden skickar data till varandra. Ingenjörerna har också byggt en digital tvilling: en kopia av hela fabriken i datorn, där de kan testa nya idéer innan de gör ändringar på riktigt.",
-   "Lisa sitter nu i kontrollrummet och övervakar produktionen på stora skärmar. På natten är fabriken nästan obemannad, men maskinerna går dygnet runt. Om något händer får Lisa ett larm i mobilen.",
-   "Många är oroliga för att robotarna ska ersätta människor. Det har försvunnit arbetstillfällen, men det har också kommit nya. Lisa fick omskola sig till operatör, och hon har lärt sig programmera robotarna. – Man måste hela tiden få ny kompetens, säger hon."
+   "Industrin har länge försökt göra arbetet billigare och bättre. En viktig tanke är att undvika överproduktion, alltså att tillverka mer än kunderna vill köpa. Varor som ingen har beställt tar plats i lagret och kostar pengar. Därför försöker man bara tillverka det som kunderna faktiskt har beställt.",
+   "Ett annat sätt är att standardisera arbetet. Man bestämmer det bästa sättet att göra varje moment och skriver ner det, så att alla gör likadant. Sedan arbetar man med ständiga förbättringar: alla som arbetar på golvet letar hela tiden efter små sätt att göra arbetet bättre. Tanken kommer från japansk bilindustri. Många små förändringar kan tillsammans ge stora besparingar.",
+   "I dag gör robotar en stor del av arbetet. En robotarm kan lyfta, svetsa och måla, och den blir aldrig trött. Mellan maskinerna kör självkörande vagnar, som hittar vägen med hjälp av sensorer eller en linje på golvet.",
+   "I en smart fabrik är alla maskiner uppkopplade och skickar data till varandra. Datorer använder dessa data för att planera arbetet, och maskinerna kan själva säga till när de behöver service. Många smarta fabriker har också en digital tvilling, en kopia av hela fabriken i datorn. Där kan man testa en ny produktionslinje utan risk, innan man bygger den på riktigt.",
+   "Vissa fabriker kan till och med gå obemannade på natten, utan att någon människa är där. Det väcker en svår fråga: vad händer med arbetstillfällena? Vissa jobb försvinner när robotar tar över. Samtidigt skapas nya jobb, till exempel för dem som bygger, programmerar och servar robotarna. De nya jobben kräver ofta en annan utbildning än de gamla."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur arbetade man när Lisa började på fabriken?",
+    "promptSv": "Varför vill man undvika överproduktion?",
     "options": [
-     "Robotar gjorde allt",
-     "Människor gjorde nästan allt för hand",
-     "Man jobbade bara på natten",
-     "Fabriken var nästan tom"
+     "Robotarna blir trötta",
+     "Kunderna vill ha fler varor",
+     "Varorna tar plats och kostar pengar",
+     "Fabriken blir obemannad"
     ],
-    "correctIndex": 1,
-    "explanationSv": "När hon började gjorde människor nästan allt för hand.",
-    "explanationJa": "{当時|とうじ}は、ほとんど{全部|ぜんぶ}を{人|ひと}の{手|て}でしていました。"
+    "correctIndex": 2,
+    "explanationSv": "Varor som ingen har beställt tar plats i lagret och kostar pengar.",
+    "explanationJa": "{注文|ちゅうもん}されていない{商品|しょうひん}は{倉庫|そうこ}の{場所|ばしょ}を{取|と}り、お{金|かね}がかかるからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad är en digital tvilling enligt texten?",
+    "promptSv": "Vad gör man när man standardiserar ett arbete?",
     "options": [
-     "Två robotar som ser likadana ut",
-     "En ny fabrik bredvid den gamla",
-     "Ett program för att skicka mejl",
-     "En kopia av hela fabriken i datorn"
+     "Bestämmer ett gemensamt sätt att göra det",
+     "Låter var och en göra som den vill",
+     "Flyttar arbetet till en robot",
+     "Slutar göra arbetet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ingenjörerna har också byggt en digital tvilling: en kopia av hela fabriken i datorn, där de kan testa nya idéer innan de gör ändringar på riktigt.",
-    "explanationJa": "コンピューターの{中|なか}にある、{工場|こうじょう}{全体|ぜんたい}のコピーです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var arbetar Lisa nu?",
-    "options": [
-     "På lastkajen",
-     "I kontrollrummet",
-     "I fabrikens kök",
-     "Hemma vid datorn"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Lisa sitter nu i kontrollrummet och övervakar produktionen på stora skärmar.",
-    "explanationJa": "{今|いま}は{制御室|せいぎょしつ}で{生産|せいさん}を{監視|かんし}しています。"
+    "correctIndex": 0,
+    "explanationSv": "Man bestämmer det bästa sättet att göra varje moment och skriver ner det, så att alla gör likadant.",
+    "explanationJa": "{標準化|ひょうじゅんか}とは、いちばんよいやり{方|かた}を{決|き}めて{書|か}き{留|と}め、{全員|ぜんいん}が{同|おな}じようにすることです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "På natten arbetar många människor i fabriken.",
-    "correct": false,
-    "explanationSv": "På natten är fabriken nästan obemannad, men maskinerna går dygnet runt.",
-    "explanationJa": "{夜|よる}の{工場|こうじょう}はほとんど{無人|むじん}です。"
+    "statementSv": "Tanken med ständiga förbättringar kommer från japansk bilindustri.",
+    "correct": true,
+    "explanationSv": "Tanken kommer från japansk bilindustri.",
+    "explanationJa": "{継続的改善|けいぞくてきかいぜん}の{考|かんが}え{方|かた}は、{日本|にほん}の{自動車産業|じどうしゃさんぎょう}から{来|き}ています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad är fördelen med en digital tvilling?",
+    "options": [
+     "Man kan testa förändringar utan risk",
+     "Den gör fabriken obemannad",
+     "Den ersätter alla robotar",
+     "Den tillverkar varor på natten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Där kan man testa en ny produktionslinje utan risk, innan man bygger den på riktigt.",
+    "explanationJa": "デジタルツインの{中|なか}なら、{実際|じっさい}に{作|つく}る{前|まえ}に、{危険|きけん}なく{新|あたら}しいラインを{試|ため}せます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lisa har fått lära sig nya saker på jobbet.",
-    "correct": true,
-    "explanationSv": "Lisa fick omskola sig till operatör, och hon har lärt sig programmera robotarna.",
-    "explanationJa": "オペレーターになるために{学|まな}び{直|なお}し、ロボットのプログラミングも{覚|おぼ}えました。"
+    "statementSv": "Enligt texten försvinner alla jobb när fabrikerna blir smarta.",
+    "correct": false,
+    "explanationSv": "Samtidigt skapas nya jobb, till exempel för dem som bygger, programmerar och servar robotarna.",
+    "explanationJa": "なくなる{仕事|しごと}もありますが、ロボットを{作|つく}ったり{整備|せいび}したりする{新|あたら}しい{仕事|しごと}も{生|う}まれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om robotar, automatisering och framtidens jobb.",
+  "scenarioSv": "Ni pratar om robotar och automatisering i arbetslivet.",
   "discussionPoints": [
-   "Vilka maskiner i din vardag gör saker automatiskt?",
-   "Skulle du vilja jobba i en fabrik där robotar gör det mesta?",
-   "Vilka jobb tror du att robotar kommer att ersätta, och vilka inte?",
-   "Har du behövt omskola dig eller lära dig något helt nytt för ett jobb?"
+   "Vilka jobb tror du att robotar kommer att ta över de närmaste åren?",
+   "Vilka jobb tror du att en robot aldrig kan göra?",
+   "Skulle du vilja arbeta i en smart fabrik? Varför eller varför inte?",
+   "Hur kan ett samhälle hjälpa dem som förlorar sitt jobb till en robot?"
   ]
  },
  "standard": 2
