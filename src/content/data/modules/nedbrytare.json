@@ -1,18 +1,20 @@
 {
  "id": "m.nedbrytare",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Nedbrytare",
  "titleJa": "{分解者|ぶんかいしゃ}",
- "descriptionSv": "Lär dig vad som händer med döda växter och djur i naturen: vilka organismer som bryter ner dem och hur näringen kommer tillbaka till jorden.",
- "descriptionJa": "{自然|しぜん}の{中|なか}で{死|し}んだ{植物|しょくぶつ}や{動物|どうぶつ}がどうなるのか、つまり{何|なに}がそれを{分解|ぶんかい}し、{栄養|えいよう}がどうやって{土|つち}に{戻|もど}るのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur energin minskar för varje steg i en näringskedja och hur svampar, maskar och bakterier gör döda växter och djur till ny näring.",
+ "descriptionJa": "{食物連鎖|しょくもつれんさ}の{段階|だんかい}ごとにエネルギーがどう{減|へ}るか、そしてきのこやミミズ、{細菌|さいきん}が{死|し}んだ{植物|しょくぶつ}や{動物|どうぶつ}をどのように{新|あたら}しい{養分|ようぶん}に{変|か}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T01",
  "tags": [
-  "natur",
+  "biologi",
   "ekologi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.producenter-och-konsumenter"
+ ],
  "related": [],
  "recommendedOrder": 2900.6093,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Allt som dör blir jord",
+  "titleSv": "Allt som dör blir ny näring",
   "paragraphs": [
-   "Om det inte fanns några nedbrytare, skulle skogen vara full av döda löv, döda träd och döda djur. Nedbrytarna bryter ner allt som har dött, och de arbetar hela tiden.",
-   "De viktigaste nedbrytarna är så små att man inte kan se dem: bakterier och andra mikroorganismer. Svamparna är också mycket viktiga. Deras mycel växer som ett nät av tunna trådar i förnan och i död ved.",
-   "Det finns också större nedbrytare. Daggmaskar drar ner löv i jorden, och gråsuggor äter döda växtdelar under stenar. Dyngbaggar lever av spillning från andra djur.",
-   "När ett rådjur dör kommer först asätare, till exempel korpar och rävar, och äter av kadavret. Sedan tar insekter, bakterier och svampar hand om resten. Efter en tid är bara benen kvar.",
-   "Nedbrytningen frigör näringsämnen, och det bildas humus. På så sätt återför nedbrytarna näringen till jorden, där växterna kan ta upp den igen. Det är naturens eget kretslopp."
+   "En näringskedja kan delas upp i steg. Varje steg kallas en näringsnivå. Producenterna är på den första nivån, växtätarna på den andra och de djur som äter växtätare på den tredje. Ett djur kan också höra till flera nivåer. Björnen är en allätare: den äter både bär och kött.",
+   "På varje näringsnivå försvinner en stor del av energin. Därför är biomassan oftast störst hos producenterna. Allt gräs på en äng väger mycket mer än alla harar som äter det, och hararna väger mer än rävarna.",
+   "Men vad händer med allt som dör? Här kommer nedbrytarna in. Det är små organismer som lever av döda växter och djur. De bryter ner det döda till mycket små delar, så att näringen kommer tillbaka till jorden och kan tas upp av nya växter.",
+   "I skogen ligger det ett lager av döda löv, barr och små grenar på marken. Det kallas förna. Daggmaskar drar ner löv i jorden och äter dem. Under stenar och i fuktiga högar av löv lever gråsuggor, som också äter döda växter.",
+   "De viktigaste nedbrytarna kan man ofta inte se. Det är mikroorganismer, till exempel bakterier, och svampar. En svamp består mest av ett mycel, tunna trådar som växer i jorden eller inne i trä. Det vi plockar i skogen är bara en liten del av svampen. Utan nedbrytare skulle skogen snart vara full av döda löv och träd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka är de viktigaste nedbrytarna enligt texten?",
+    "promptSv": "Varför kallas björnen en allätare?",
     "options": [
-     "Bakterier och andra mikroorganismer",
-     "Korpar och rävar",
-     "Daggmaskar",
-     "Rådjur"
+     "Den äter bara kött",
+     "Den äter både bär och kött",
+     "Den äter döda löv",
+     "Den gör sin egen mat"
     ],
-    "correctIndex": 0,
-    "explanationSv": "De viktigaste nedbrytarna är så små att man inte kan se dem: bakterier och andra mikroorganismer.",
-    "explanationJa": "{細菌|さいきん}などの{微生物|びせいぶつ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Björnen är en allätare: den äter både bär och kött.",
+    "explanationJa": "クマはベリーも{肉|にく}も{食|た}べるので、{雑食動物|ざっしょくどうぶつ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Svamparnas mycel växer i förnan och i död ved.",
-    "correct": true,
-    "explanationSv": "Deras mycel växer som ett nät av tunna trådar i förnan och i död ved.",
-    "explanationJa": "{菌糸体|きんしたい}は{落葉落枝|らくようらくし}や{枯|か}れ{木|き}の{中|なか}に{広|ひろ}がります。"
+    "statementSv": "Rävarna på en äng väger mer än gräset.",
+    "correct": false,
+    "explanationSv": "Allt gräs på en äng väger mycket mer än alla harar som äter det, och hararna väger mer än rävarna.",
+    "explanationJa": "{草原|そうげん}の{草|くさ}はノウサギよりずっと{重|おも}く、ノウサギはキツネより{重|おも}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad lever dyngbaggar av?",
+    "focus": "usage",
+    "promptSv": "Vad kallas lagret av döda löv och barr på marken i skogen?",
     "options": [
-     "Levande växter",
-     "Spillning från andra djur",
-     "Små fiskar",
-     "Bär och svamp"
+     "Mycel",
+     "Biomassa",
+     "Näringsnivå",
+     "Förna"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Dyngbaggar lever av spillning från andra djur.",
-    "explanationJa": "ほかの{動物|どうぶつ}のふんを{食|た}べて{生|い}きています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Asätarna kommer sist till kadavret.",
-    "correct": false,
-    "explanationSv": "När ett rådjur dör kommer först asätare, till exempel korpar och rävar.",
-    "explanationJa": "{腐肉食|ふにくしょく}の{動物|どうぶつ}は{最初|さいしょ}にやって{来|き}ます。"
+    "correctIndex": 3,
+    "explanationSv": "Det kallas förna.",
+    "explanationJa": "{森|もり}の{地面|じめん}に{積|つ}もった{落|お}ち{葉|ば}や{針葉|しんよう}の{層|そう}を「förna」と{言|い}います。"
    },
    {
     "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad skulle hända om det inte fanns några nedbrytare?",
+    "options": [
+     "Döda löv och träd skulle samlas i skogen",
+     "Det skulle bli fler björnar",
+     "Gräset skulle växa snabbare",
+     "Svamparna skulle bli större"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Utan nedbrytare skulle skogen snart vara full av döda löv och träd.",
+    "explanationJa": "{分解者|ぶんかいしゃ}がいなければ、{森|もり}はすぐに{枯|か}れ{葉|は}や{枯|か}れ{木|き}でいっぱいになるでしょう。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "promptSv": "Varför är nedbrytarna viktiga för växterna?",
-    "options": [
-     "De äter upp alla skadedjur",
-     "De ger växterna solljus",
-     "De återför näring som växterna kan ta upp",
-     "De gör jorden torr"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "På så sätt återför nedbrytarna näringen till jorden, där växterna kan ta upp den igen.",
-    "explanationJa": "{栄養|えいよう}を{土|つち}に{戻|もど}し、{植物|しょくぶつ}がまた{使|つか}えるようにするからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bakterier och svampar är de viktigaste nedbrytarna. Daggmaskar drar ner löv i jorden, och gråsuggor äter döda växtdelar.",
-    "source": "Nationalencyklopedin, ”nedbrytare”, ”daggmaskar”, ”gråsuggor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svamparnas mycel är ett nät av tunna trådar som växer i förna, jord och död ved.",
-    "source": "Nationalencyklopedin, ”mycel”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Dyngbaggar lever av spillning från andra djur.",
-    "source": "Nationalencyklopedin, ”dyngbaggar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett kadaver i naturen besöks först av asätare och insekter. Hur snabbt det bryts ner beror på temperatur och fukt.",
-    "source": "Nationalencyklopedin, ”asätare”, ”nedbrytning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Nedbrytningen frigör näringsämnen som kväve och fosfor, som växterna kan ta upp igen, och det bildas humus.",
-    "source": "Nationalencyklopedin, ”humus”, ”nedbrytning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Det mesta av en svamp syns inte ovanför marken.",
+    "correct": true,
+    "explanationSv": "Det vi plockar i skogen är bara en liten del av svampen.",
+    "explanationJa": "{森|もり}で{採|と}るきのこは、{菌類|きんるい}のほんの{一部|いちぶ}にすぎません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som händer med det som dör i naturen och med ert eget avfall.",
+  "scenarioSv": "Ni pratar om vad som händer med det som dör i naturen.",
   "discussionPoints": [
-   "Har du sett en gråsugga eller en daggmask nyligen? Var?",
-   "Har du en kompost, eller sorterar du matavfall hemma?",
-   "Vad skulle hända om det inte fanns några nedbrytare?",
-   "Varför går nedbrytningen långsammare på vintern?"
+   "Har du en kompost hemma eller har du sett en? Vad händer där?",
+   "Vilka djur hittar man under en sten i trädgården?",
+   "Plockar du svamp? Var och vilka sorter?",
+   "Är människan en allätare? Hur äter du själv?"
   ]
  },
  "standard": 2
