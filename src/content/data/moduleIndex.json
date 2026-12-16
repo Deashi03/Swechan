@@ -2228,17 +2228,21 @@
   {
    "id": "m.notter-och-fron",
    "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-16",
    "titleSv": "Nötter och frön",
    "titleJa": "ナッツと{種|たね}",
-   "descriptionSv": "Du lär dig tala om nötter och frön som man äter i Sverige och om hur man gör dem i ordning och använder dem i maten.",
-   "descriptionJa": "スウェーデンで{食|た}べるナッツと{種|たね}について、また、その{下|した}ごしらえや{料理|りょうり}での{使|つか}い{方|かた}について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig säga vad olika nötter och frön heter, berätta hur man tar hand om dem i köket och prata om att vissa blir sjuka av nötter.",
+   "descriptionJa": "いろいろなナッツや{種|たね}の{名前|なまえ}を{言|い}い、{台所|だいどころ}でどう{扱|あつか}うかを{説明|せつめい}して、ナッツが{食|た}べられないことについても{話|はな}せるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
-    "mat"
+    "mat",
+    "natur",
+    "hösten"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.styckningsdelar-och-kottsorter"
+   ],
    "related": [],
    "recommendedOrder": 5.5106,
    "words": [
@@ -2287,19 +2291,22 @@
    "bodyFile": "notter-och-fron.json"
   },
   {
-   "id": "m.v2-113",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Portioner och tillbehör (utkast)",
-   "titleJa": "{量|りょう}とつけ{合|あ}わせ",
-   "descriptionSv": "Portioner och tillbehör: stora och små portioner, potatis, såser och att ta om.",
-   "descriptionJa": "{料理|りょうり}の{量|りょう}とつけ{合|あ}わせ：{大盛|おおも}りと{少|すく}なめ、じゃがいも、ソース、おかわり。",
+   "id": "m.portioner-och-tillbehor-till-maten",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Portioner och tillbehör",
+   "titleJa": "{料理|りょうり}の{量|りょう}とつけ{合|あ}わせ",
+   "descriptionSv": "Lär dig beställa mat med rätt tillbehör, säga hur mycket du vill ha och fråga om du får ta mer.",
+   "descriptionJa": "つけ{合|あ}わせを{選|えら}んで{料理|りょうり}を{注文|ちゅうもん}し、どれくらいの{量|りょう}がほしいかを{言|い}って、おかわりしてもいいか{聞|き}けるようになります。",
    "categoryId": "R01-A02-T05",
    "tags": [
-    "mat"
+    "mat",
+    "restaurang"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.notter-och-fron"
+   ],
    "related": [],
    "recommendedOrder": 5.5113,
    "words": [
@@ -2345,7 +2352,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-113.json"
+   "bodyFile": "portioner-och-tillbehor-till-maten.json"
   },
   {
    "id": "m.mejeriprodukter-och-alternativ",
@@ -7638,7 +7645,7 @@
     "fest",
     "bröllop"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [
     "m.smycken-och-armbandsur"
    ],
@@ -11097,17 +11104,21 @@
   {
    "id": "m.veckodagar-och-manader",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Veckodagar och månader",
-   "titleJa": "{曜日|ようび}と{月|つき}",
-   "descriptionSv": "Lär dig prata om dagar, veckor och helger i Sverige, till exempel röda dagar och klämdagar, och säga om något hände förra veckan eller händer nästa vecka.",
-   "descriptionJa": "スウェーデンの{曜日|ようび}や{週|しゅう}、{祝日|しゅくじつ}や{飛|と}び{石|いし}の{平日|へいじつ}について{話|はな}し、{何|なに}かが{先週|せんしゅう}あったのか{来週|らいしゅう}あるのかを{言|い}えるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Röda dagar och klämdagar",
+   "titleJa": "{祝日|しゅくじつ}と{飛|と}び{石|いし}の{平日|へいじつ}",
+   "descriptionSv": "Lär dig prata om helgdagar och lediga dagar i Sverige, och säga när något hände eller ska hända under veckan.",
+   "descriptionJa": "スウェーデンの{祝日|しゅくじつ}や{休|やす}みの{日|ひ}について{話|はな}し、{一週間|いっしゅうかん}のうちいつ{何|なに}があったか、{何|なに}があるかを{言|い}えるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "tid",
+    "helgdagar",
+    "vardag"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.sista-dagen-fore-sommarlovet"
+   ],
    "related": [],
    "recommendedOrder": 400.5103,
    "words": [
@@ -11158,17 +11169,20 @@
   {
    "id": "m.tidsspann-och-varaktighet",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tidsspann och varaktighet",
    "titleJa": "{期間|きかん}と{長|なが}さ",
-   "descriptionSv": "Lär dig säga hur länge något håller på, från en kort stund till ett helt liv, och om något är tillfälligt eller för alltid.",
-   "descriptionJa": "{何|なに}かがどのくらい{続|つづ}くのか、{短|みじか}い{時間|じかん}から{一生|いっしょう}まで{言|い}えるようになります。また、{一時的|いちじてき}なのか、ずっと{続|つづ}くのかも{言|い}えるようになります。",
+   "descriptionSv": "Lär dig säga hur länge något håller på, hur lång tid det tar innan något händer och prata om att vänta.",
+   "descriptionJa": "{何|なに}かがどれくらい{続|つづ}くか、{何|なに}かが{起|お}こるまでにどれくらいかかるかを{言|い}い、{待|ま}つことについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "tid",
+    "vardag"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.veckodagar-och-manader"
+   ],
    "related": [],
    "recommendedOrder": 400.5109,
    "words": [
