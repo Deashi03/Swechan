@@ -1,18 +1,20 @@
 {
  "id": "m.konservatism",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Konservatism",
  "titleJa": "{保守主義|ほしゅしゅぎ}",
- "descriptionSv": "Lär dig hur konservatismen ser på samhället: varför traditioner, gemenskap och stabilitet är viktiga och varför förändringar bör ske gradvis.",
- "descriptionJa": "{保守主義|ほしゅしゅぎ}が{社会|しゃかい}をどう{見|み}るかを{学|まな}びます。なぜ{伝統|でんとう}、{共同体|きょうどうたい}、{安定|あんてい}が{大切|たいせつ}で、なぜ{変化|へんか}は{少|すこ}しずつ{進|すす}めるべきだと{考|かんが}えるのかがわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur konservatismen ser på samhället, varför traditioner och stabilitet är viktiga och hur den skiljer sig från liberalismen.",
+ "descriptionJa": "{保守主義|ほしゅしゅぎ}が{社会|しゃかい}をどう{見|み}るか、なぜ{伝統|でんとう}と{安定|あんてい}が{大切|たいせつ}なのか、そして{自由主義|じゆうしゅぎ}とどう{違|ちが}うのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T06",
  "tags": [
   "politik",
   "ideologi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.liberalism"
+ ],
  "related": [],
  "recommendedOrder": 1300.606,
  "words": [
@@ -61,10 +63,10 @@
   "titleSv": "Att bevara det som fungerar",
   "paragraphs": [
    "Konservatism är en ideologi som vill bevara det som fungerar i samhället. Den växte fram i slutet av 1700-talet. Många konservativa var då oroliga, eftersom det gamla samhället i Frankrike förändrades mycket snabbt och med våld.",
-   "En konservativ menar att man inte kan bygga ett nytt samhälle från grunden på en gång. Det som är beprövat har ofta visat sig vara bra. Därför vill konservativa slå vakt om traditioner, familjen och gemenskapen mellan människor.",
-   "Kulturarvet är viktigt i konservatismen. Det är ett arv från dem som levde före oss, och vi ska ta hand om det och lämna det vidare till våra barn.",
+   "En konservativ menar att man inte kan bygga ett nytt samhälle från grunden på en gång. Det som är beprövat har ofta visat sig vara bra. Därför vill konservativa slå vakt om traditioner, familjen och gemenskapen mellan människor. Kulturarvet är också viktigt: det är ett arv från dem som levde före oss, och vi ska ta hand om det och lämna det vidare till våra barn.",
    "Konservativa vill inte stoppa all förändring. Men förändringar ska ske gradvis, så att det finns kontinuitet och stabilitet. Institutioner som domstolarna, kyrkan och monarkin ger samhället en fast ordning. Sverige är en monarki, men kungen har ingen politisk makt.",
-   "Konservatismen talar också om auktoritet och samhällsordning: man ska respektera lagar och regler. Många konservativa tycker att pliktkänsla är viktig. Man har inte bara rättigheter, utan också ansvar för andra."
+   "Konservatismen talar också om samhällsordning: man ska respektera lagar och regler. Många konservativa tycker att man inte bara har rättigheter, utan också ansvar för andra.",
+   "Det är intressant att jämföra med liberalismen. Liberala partier sätter individens frihet först, till exempel tankefrihet och rätten att välja själv, och de vill ofta privatisera sådant som staten äger. Många konservativa håller med om en del av detta, men de menar att friheten behöver en fast grund i familjen, traditionerna och samhällsordningen."
   ],
   "questions": [
    {
@@ -85,7 +87,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför vill konservativa slå vakt om traditioner?",
     "options": [
      "Traditioner är alltid nya",
@@ -101,16 +103,16 @@
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Hur ska förändringar ske enligt konservatismen?",
+    "promptSv": "Vilket ord passar? Liberala partier vill ofta … sådant som staten äger.",
     "options": [
-     "Gradvis",
-     "Snabbt och med våld",
-     "Aldrig",
-     "Bara på natten"
+     "privatisera",
+     "bevara",
+     "slå vakt om",
+     "respektera"
     ],
     "correctIndex": 0,
-    "explanationSv": "Men förändringar ska ske gradvis, så att det finns kontinuitet och stabilitet.",
-    "explanationJa": "{少|すこ}しずつ{変|か}わるべきだとされます。"
+    "explanationSv": "Liberala partier sätter individens frihet först, till exempel tankefrihet och rätten att välja själv, och de vill ofta privatisera sådant som staten äger.",
+    "explanationJa": "{国|くに}が{持|も}っているものを{民間|みんかん}に{移|うつ}すことを「privatisera（{民営化|みんえいか}する）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
@@ -128,27 +130,7 @@
     "statementSv": "Konservativa vill stoppa all förändring.",
     "correct": false,
     "explanationSv": "Konservativa vill inte stoppa all förändring.",
-    "explanationJa": "すべての{変化|へんか}を{止|と}めたいわけではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Konservatismen växte fram i slutet av 1700-talet, bland annat som en reaktion på den franska revolutionen 1789.",
-    "source": "Nationalencyklopedin (ne.se), uppslagsordet konservatism",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige är en monarki där kungen är statschef men saknar politisk makt.",
-    "source": "Regeringsformen (1974); kungahuset.se; riksdagen.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Japan, Norge och Danmark är konstitutionella monarkier där statschefen inte har politisk makt.",
-    "source": "Respektive lands grundlag (Japans konstitution 1947, Norges grundlov, Danmarks grundlov)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationJa": "{保守主義者|ほしゅしゅぎしゃ}は、すべての{変化|へんか}を{止|と}めたいわけではありません。{変化|へんか}は{少|すこ}しずつ{進|すす}めるべきだと{考|かんが}えます。"
    }
   ]
  },
@@ -158,7 +140,7 @@
    "Vilken tradition vill du bevara?",
    "Vad är en viktig del av kulturarvet i Japan?",
    "Är det bäst att förändra samhället gradvis eller snabbt?",
-   "Vem har auktoritet i ditt liv?"
+   "Vad tycker du att staten ska äga, och vad kan privata företag sköta?"
   ]
  },
  "standard": 2
