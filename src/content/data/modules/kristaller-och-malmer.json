@@ -1,19 +1,20 @@
 {
  "id": "m.kristaller-och-malmer",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Kristaller och malmer",
  "titleJa": "{結晶|けっしょう}と{鉱石|こうせき}",
- "descriptionSv": "Lär dig hur kristaller växer, vad som skiljer ädelstenar från vanlig malm och varför järnmalmen från Kiruna är viktig för Sverige.",
- "descriptionJa": "{結晶|けっしょう}がどのように{育|そだ}つか、{宝石|ほうせき}とふつうの{鉱石|こうせき}の{違|ちが}い、キルナの{鉄鉱石|てっこうせき}がスウェーデンにとってなぜ{大切|たいせつ}かを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva vackra och värdefulla stenar, förklara vad en malm är och berätta hur järn tas fram ur berget i Sverige.",
+ "descriptionJa": "{美|うつく}しく{価値|かち}のある{石|いし}を{描写|びょうしゃ}し、{鉱石|こうせき}とは{何|なに}かを{説明|せつめい}し、スウェーデンで{岩|いわ}からどのように{鉄|てつ}が{取|と}り{出|だ}されるかを{話|はな}せるようになります。",
  "categoryId": "R05-A01-T02",
  "tags": [
-  "natur",
   "geologi",
   "mineral"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.mineralens-egenskaper"
+ ],
  "related": [],
  "recommendedOrder": 2500.6221,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Elins stenar",
+  "titleSv": "Värdefulla stenar",
   "paragraphs": [
-   "Elin samlar på stenar. Hennes finaste sten är en bergkristall, klar som is. – Den är sexkantig, precis som en snöflinga, säger hennes moster Sara. Alla kristaller har en bestämd form, eftersom de små delarna i dem ligger i ordning.",
-   "– Kristaller växer långsamt, ofta i sprickor i berget där det finns varmt vatten, fortsätter Sara. Ametist är också en sorts kvarts, men den är lila. Ädelstenar är sällsynta och vackra kristaller, som man slipar så att de glittrar.",
-   "Elin tar fram en gul och blank sten med små fyrkantiga kristaller. – Är det guld? frågar hon. – Nej, det är pyrit, svarar Sara och skrattar. Den lurar många. Men i Sverige finns det malm av många slag, och i vissa malmer finns det ädelmetaller som guld och silver.",
-   "Sara arbetar i Kiruna. Där finns en av världens största fyndigheter av järnmalm. Malmen består mest av magnetit, och halten järn är hög, ofta över sextio procent. Sverige utvinner mer järnmalm än något annat land i EU.",
-   "– Malmen är en viktig råvara, säger Sara. I många gamla gruvor smälte man förr malmen i en masugn nära gruvan. Malmen från Kiruna gör man i stället till små kulor, som man skickar med tåg till hamnarna i Narvik och Luleå. Sedan åker de med båt ut i världen."
+   "Berget består av mineral, och många mineral bildar kristaller. Vissa kristaller är så vackra och sällsynta att människor har samlat dem i tusentals år. En ädelsten, till exempel en diamant, är hård, glittrar i ljuset och kostar mycket pengar. Andra stenar är vanligare och billigare. Ametist är en lila sorts kvarts som ofta växer som många små kristaller inne i ett hål i en sten.",
+   "Alla stenar som glittrar är inte värdefulla. Pyrit är ett gult och blankt mineral som har lurat många att tro att de har hittat guld. Men pyrit innehåller järn och svavel, inte guld, och det bildar ofta små kristaller med raka sidor.",
+   "För industrin är andra stenar viktigare. En malm är sten med så mycket metall i att det lönar sig att ta upp den. Ett ställe där det finns mycket malm kallas en fyndighet. Sverige har gott om malm, och den viktigaste är järnmalm. I Kiruna finns en av världens största fyndigheter av järnmalm. Den består mest av magnetit, ett svart och tungt mineral som en magnet fastnar på.",
+   "Järnmalm är en råvara. Den måste göras om innan man kan använda den. Förr gjorde man det i en masugn, en hög ugn där man fyllde i malm, kol och kalk. Längst ner blev det så varmt att järnet smälte och kunde rinna ut. I Bergslagen finns fortfarande många gamla masugnar av sten.",
+   "I dag körs malmen från Kiruna med tåg till hamnen i Narvik i Norge och till Luleå. En stor del säljs till andra länder, där den blir stål till bilar, broar och hus."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför har alla kristaller en bestämd form?",
+    "promptSv": "Vad är ametist?",
     "options": [
-     "Människor slipar dem",
-     "De är gjorda av is",
-     "De små delarna i dem ligger i ordning",
-     "De växer mycket snabbt"
+     "En sorts guld",
+     "Ett svart mineral",
+     "En lila sorts kvarts",
+     "En gul sten med järn"
     ],
     "correctIndex": 2,
-    "explanationSv": "Alla kristaller har en bestämd form, eftersom de små delarna i dem ligger i ordning.",
-    "explanationJa": "{中|なか}の{小|ちい}さな{部分|ぶぶん}が{規則正|きそくただ}しく{並|なら}んでいるからです。"
+    "explanationSv": "Ametist är en lila sorts kvarts som ofta växer som många små kristaller inne i ett hål i en sten.",
+    "explanationJa": "アメジストは{紫色|むらさきいろ}の{石英|せきえい}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken färg har ametist?",
-    "options": [
-     "Gul",
-     "Klar som is",
-     "Lila",
-     "Svart"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Ametist är också en sorts kvarts, men den är lila.",
-    "explanationJa": "{紫色|むらさきいろ}です。"
+    "statementSv": "Pyrit innehåller mycket guld.",
+    "correct": false,
+    "explanationSv": "Men pyrit innehåller järn och svavel, inte guld, och det bildar ofta små kristaller med raka sidor.",
+    "explanationJa": "{黄鉄鉱|おうてっこう}は{金|きん}ではなく、{鉄|てつ}と{硫黄|いおう}でできています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "inference",
-    "promptSv": "Varför skrattar Sara när Elin frågar om stenen är guld?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Företaget har hittat en ny … av koppar.”",
     "options": [
-     "Stenen är pyrit, som bara liknar guld",
-     "Guld finns inte i Sverige",
-     "Elin har köpt stenen i en affär",
-     "Stenen är en ädelsten"
+     "ädelsten",
+     "fyndighet",
+     "masugn",
+     "ametist"
     ],
-    "correctIndex": 0,
-    "explanationSv": "– Nej, det är pyrit, svarar Sara och skrattar. Den lurar många.",
-    "explanationJa": "{黄鉄鉱|おうてっこう}で、{金|きん}に{似|に}ているだけだからです。"
+    "correctIndex": 1,
+    "explanationSv": "Ett ställe där det finns mycket malm kallas en fyndighet.",
+    "explanationJa": "{鉱石|こうせき}がたくさんある{場所|ばしょ}は「fyndighet（{鉱床|こうしょう}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Malmen i Kiruna består mest av magnetit.",
-    "correct": true,
-    "explanationSv": "Malmen består mest av magnetit …",
-    "explanationJa": "キルナの{鉱石|こうせき}はおもに{磁鉄鉱|じてっこう}です。"
+    "promptSv": "Vad består järnmalmen i Kiruna mest av?",
+    "options": [
+     "Pyrit",
+     "Kvarts",
+     "Kalk",
+     "Magnetit"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den består mest av magnetit, ett svart och tungt mineral som en magnet fastnar på.",
+    "explanationJa": "キルナの{鉄鉱石|てっこうせき}は、おもに{磁鉄鉱|じてっこう}でできています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Malmen från Kiruna smälts i en masugn vid gruvan.",
-    "correct": false,
-    "explanationSv": "Malmen från Kiruna gör man i stället till små kulor, som man skickar med tåg till hamnarna i Narvik och Luleå.",
-    "explanationJa": "キルナの{鉱石|こうせき}は{小|ちい}さな{球|たま}にして、{列車|れっしゃ}で{港|みなと}へ{送|おく}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bergkristall är klar kvarts med sexkantiga kristaller; ametist är lila kvarts; pyrit (svavelkis) bildar ofta kubiska kristaller.",
-    "source": "Nationalencyklopedin, ”bergkristall”, ”ametist”, ”svavelkis”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kiirunavaara i Kiruna är en av världens största järnmalmsfyndigheter; malmen är till största delen magnetit, med en järnhalt på ungefär 60–68 procent.",
-    "source": "LKAB; SGU",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige står för den största delen, omkring 80–90 procent, av järnmalmsbrytningen i EU.",
-    "source": "SGU, Bergverksstatistik",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Förr smältes malmen ofta i masugnar nära gruvorna, till exempel i Bergslagen. Järnmalmen från Kiruna förädlas till pellets och fraktas med Malmbanan till hamnarna i Narvik och Luleå.",
-    "source": "Nationalencyklopedin, ”masugn”; LKAB",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "inference",
+    "statementSv": "Man kan inte använda järnmalm direkt som den kommer ur gruvan.",
+    "correct": true,
+    "explanationSv": "Den måste göras om innan man kan använda den.",
+    "explanationJa": "{鉄鉱石|てっこうせき}は{原料|げんりょう}なので、{使|つか}う{前|まえ}に{加工|かこう}しなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kristaller, ädelstenar och malm.",
+  "scenarioSv": "Ni pratar om stenar, smycken och gruvor.",
   "discussionPoints": [
-   "Har du någon sten eller kristall som du tycker särskilt mycket om?",
-   "Vilken ädelsten tycker du är vackrast?",
-   "Vad tror du att järnet från Kiruna blir till?",
-   "Vilka råvaror är viktiga i ditt hemland?"
+   "Har du något smycke med en ädelsten? Vad betyder det för dig?",
+   "Samlade du på stenar när du var barn?",
+   "Vilka råvaror har Japan och Sverige, och vilka måste de köpa från andra länder?",
+   "Vad är bra och dåligt med gruvor?"
   ]
  },
  "standard": 2
