@@ -1,11 +1,11 @@
 {
  "id": "m.inflyttning-och-utflyttning",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Inflyttning och utflyttning",
  "titleJa": "{転入|てんにゅう}と{転出|てんしゅつ}",
- "descriptionSv": "Här lär du dig att prata om varför människor flyttar inom ett land: från landsbygd till stad, hemifrån för att studera eller tillbaka till hembygden, och vad det betyder för små orter och storstäder.",
- "descriptionJa": "{国内|こくない}で{人|ひと}がなぜ{引|ひ}っ{越|こ}すのかについて{話|はな}せるようになります。{田舎|いなか}から{都会|とかい}へ、{勉強|べんきょう}のために{実家|じっか}を{出|で}る、{故郷|こきょう}に{戻|もど}るなどの{動|うご}きと、それが{小|ちい}さな{町|まち}や{大都市|だいとし}にとって{何|なに}を{意味|いみ}するかを{学|まな}びます。",
+ "descriptionSv": "Här lär du dig att prata om varför människor flyttar, inom ett land och mellan länder: från landsbygd till stad, tillbaka till hembygden eller till ett nytt land, och vad det betyder för små orter och storstäder.",
+ "descriptionJa": "{人|ひと}がなぜ{国内|こくない}や{国|くに}と{国|くに}の{間|あいだ}で{引|ひ}っ{越|こ}すのかについて{話|はな}せるようになります。{田舎|いなか}から{都会|とかい}へ、{故郷|こきょう}へ{戻|もど}る、{新|あたら}しい{国|くに}へ{移|うつ}るなどの{動|うご}きと、それが{小|ちい}さな{町|まち}や{大都市|だいとし}にとって{何|なに}を{意味|いみ}するかを{学|まな}びます。",
  "categoryId": "R03-A05-T05",
  "tags": [
   "samhälle",
@@ -13,7 +13,9 @@
   "flytta"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.befolkningsstatistik"
+ ],
  "related": [],
  "recommendedOrder": 1700.6135,
  "words": [
@@ -61,10 +63,11 @@
  "reading": {
   "titleSv": "Tillbaka till byn",
   "paragraphs": [
-   "Sara växte upp i en liten by i Norrland. Byn ligger i glesbygd, och nästan alla hennes klasskamrater flyttade hemifrån direkt efter gymnasiet. De flesta flyttade söderut, till Stockholm, Göteborg eller Umeå.",
-   "Det är ett vanligt mönster. Urbaniseringen har pågått i mer än hundra år. Utflyttningen från landsbygden är stor, och i många kommuner i Norrland långt från kusten pågår en avfolkning. Där är flyttnettot negativt: fler flyttar ut än in.",
-   "Storstadsregionerna har i stället en stor inflyttning. Där finns en större arbetsmarknad och fler utbildningar. Inflyttarna kommer både från utlandet och från andra delar av Sverige. De inrikes inflyttarna är ofta unga.",
-   "Sara bodde i Stockholm i tio år. Sedan fick hon och hennes sambo barn, och de längtade efter natur och lugn. De flyttade tillbaka till hennes hembygd och blev återflyttare. Sambon arbetar hemifrån, och Sara pendlar två dagar i veckan till staden.",
+   "Sara växte upp i en liten by i Norrland. Nästan alla hennes klasskamrater flyttade hemifrån direkt efter gymnasiet. De flesta flyttade söderut, till Stockholm, Göteborg eller Umeå.",
+   "Det är ett vanligt mönster. Utflyttningen från landsbygden är stor, och i många kommuner i Norrland långt från kusten pågår en avfolkning. Där är flyttnettot negativt: fler flyttar ut än in.",
+   "Storstadsregionerna har i stället en stor inflyttning. Där finns en större arbetsmarknad och fler utbildningar. Inflyttarna kommer både från andra delar av Sverige och från utlandet. Utan invandringen skulle befolkningen i många kommuner minska ännu snabbare. I dag är ungefär var femte person i Sverige utrikes född.",
+   "Migration är alltså en stor del av Sveriges historia, både förr och nu. Saras sambo Kenji är själv invandrare. Hans ursprungsland är Japan, men han har bott i Sverige i femton år.",
+   "Sara och Kenji bodde i Stockholm i tio år. Sedan fick de barn och längtade efter natur och lugn. De flyttade till hennes hembygd, och Sara blev återflyttare. Kenji arbetar hemifrån, och Sara pendlar två dagar i veckan till staden.",
    "Kommunen vill gärna locka fler att flytta dit. Den försöker göra byn attraktiv med billiga tomter, en bra skola och snabbt internet. – Förut flyttade alla härifrån, säger Sara. Nu kommer allt fler tillbaka."
   ],
   "questions": [
@@ -101,26 +104,26 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför flyttar många till storstadsregionerna?",
+    "focus": "inference",
+    "promptSv": "Vad skulle hända i många kommuner om ingen invandring fanns?",
     "options": [
-     "Där är bostäderna billigare",
-     "Där finns mer natur",
-     "Där är det lugnare",
-     "Där finns fler jobb och utbildningar"
+     "Befolkningen skulle öka snabbare",
+     "Befolkningen skulle minska snabbare",
+     "Fler skulle flytta till Norrland",
+     "Ingenting skulle hända"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där finns en större arbetsmarknad och fler utbildningar.",
-    "explanationJa": "{仕事|しごと}や{教育|きょういく}の{機会|きかい}が{多|おお}いからです。"
+    "correctIndex": 1,
+    "explanationSv": "Utan invandringen skulle befolkningen i många kommuner minska ännu snabbare.",
+    "explanationJa": "{移民|いみん}がいなければ、{人口|じんこう}はもっと{速|はや}く{減|へ}るでしょう。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sara flyttade tillbaka till byn där hon växte upp.",
+    "statementSv": "Kenji kommer ursprungligen från Japan.",
     "correct": true,
-    "explanationSv": "De flyttade tillbaka till hennes hembygd och blev återflyttare.",
-    "explanationJa": "{彼女|かのじょ}は{育|そだ}った{村|むら}に{戻|もど}りました。"
+    "explanationSv": "Hans ursprungsland är Japan, men han har bott i Sverige i femton år.",
+    "explanationJa": "ケンジの{出身国|しゅっしんこく}は{日本|にほん}です。"
    },
    {
     "kind": "truefalse",
@@ -134,27 +137,15 @@
   ],
   "factSources": [
    {
-    "text": "Nästan nio av tio i Sverige bor i tätorter.",
-    "source": "SCB",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sverige har tre storstadsregioner: Stockholm, Göteborg och Malmö.",
-    "source": "SCB",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Många kommuner i Norrlands inland har en långvarig befolkningsminskning.",
-    "source": "SCB",
-    "checked": "2026-12-03",
+    "text": "Ungefär var femte person i Sverige är född utomlands.",
+    "source": "SCB, scb.se",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att flytta mellan stad och landsbygd.",
+  "scenarioSv": "Ni pratar om att flytta mellan stad och landsbygd och mellan länder.",
   "discussionPoints": [
    "Har du flyttat hemifrån? Var bodde du då?",
    "Skulle du hellre bo i en storstadsregion eller på landsbygden?",
