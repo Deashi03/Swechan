@@ -1,19 +1,20 @@
 {
  "id": "m.varmeboljor",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Värmeböljor",
  "titleJa": "{熱波|ねっぱ}",
- "descriptionSv": "Lär dig beskriva en värmebölja, förstå varför stark hetta kan vara farlig och prata om hur man håller sig sval, med exempel från Sverige och Japan.",
- "descriptionJa": "{熱波|ねっぱ}について{説明|せつめい}できるようになり、{強|つよ}い{暑|あつ}さがなぜ{危険|きけん}なのかを{理解|りかい}し、スウェーデンと{日本|にほん}の{例|れい}を{使|つか}って{涼|すず}しく{過|す}ごす{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig beskriva vad som händer under en värmebölja, hur man skyddar sig mot hettan och vad man gör när kraftigt regn översvämmar en källare.",
+ "descriptionJa": "{熱波|ねっぱ}のときに{何|なに}が{起|お}こるか、{暑|あつ}さからどう{身|み}を{守|まも}るか、そして{大雨|おおあめ}で{地下室|ちかしつ}が{浸水|しんすい}したときに{何|なに}をするかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T04",
  "tags": [
-  "natur",
-  "väder",
-  "extremväder"
+  "geografi",
+  "väder"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.oversvamningar"
+ ],
  "related": [],
  "recommendedOrder": 2600.6449,
  "words": [
@@ -59,119 +60,107 @@
   }
  ],
  "reading": {
-  "titleSv": "Sommaren när värmen inte tog slut",
+  "titleSv": "När sommaren blir för varm",
   "paragraphs": [
-   "När är det en värmebölja? Enligt SMHI är det en värmebölja när maxtemperaturen är minst 25 grader fem dagar i sträck. En natt när temperaturen inte går under 20 grader kallas tropisk natt.",
-   "Sommaren 2018 var ovanligt varm i Sverige. Ett högtryck låg kvar över Skandinavien i flera veckor, och solen sken nästan varje dag. Maj blev den varmaste maj som har mätts i Sverige, och i juli kom en lång värmebölja. Många städer fick flera tropiska nätter, och luften i lägenheterna var kvav.",
-   "Det svenska värmerekordet är 38 grader. Det mättes i Ultuna 1933 och i Målilla 1947. I Japan är det ofta mycket varmare. I juli 2018 mättes 41,1 grader i Kumagaya, vilket då var ett nytt värmerekord för hela landet.",
-   "Hetta kan vara farlig. Kroppen blir överhettad, och man kan få uttorkning eller värmeslag. Äldre människor, små barn och personer med vissa sjukdomar är riskgrupper. Därför är det viktigt att dricka mycket vatten och att hjälpa grannar som bor ensamma.",
-   "Det finns mycket man kan göra för att få svalka. Man kan stanna i skuggan mitt på dagen, svalka sig i vatten och dra för gardinerna. En fläkt hjälper lite, men i många hem i Japan finns luftkonditionering i nästan varje rum."
+   "Sommaren i Sverige är oftast mild, men ibland blir den mycket varm. SMHI talar om en värmebölja när maxtemperaturen är minst 25 grader fem dagar i sträck. Det högsta värmerekordet i Sverige är 38 grader, men vanligare är att det blir 30–33 grader under en värmebölja.",
+   "Under en värmebölja blir det också varmt på natten. En natt när temperaturen inte går under 20 grader kallas tropisk natt. I Japan är tropiska nätter vanliga på sommaren, men i Sverige är de ovanliga. De flesta svenska hus är byggda för att hålla värmen inne på vintern, och få har luftkonditionering. Därför kan det bli mycket varmt inomhus.",
+   "Värmen kan vara farlig för hälsan. Om man svettas mycket och dricker för lite, kan man få uttorkning. Man blir trött, får huvudvärk och kissar mindre. Små barn och äldre människor är mest känsliga, och därför ska man se till att de dricker ofta.",
+   "En lång värmebölja ger ofta torka. Gräset slutar växa, och bönderna kan inte göra tillräckligt med hö till vintern. Den varma och torra sommaren 2018 blev det foderbrist på många gårdar, och en del bönder fick sälja djur.",
+   "Efter värmen kommer ibland kraftiga skurar med åska. Den torra marken tar inte upp vattnet så snabbt, och på kort tid kan källare och gator översvämmas. Då kan man lägga sandsäckar framför dörrarna för att stoppa vattnet. Har vattnet redan kommit in, får man länsa källaren med en pump eller en hink."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge måste maxtemperaturen vara minst 25 grader för att det ska kallas värmebölja i Sverige?",
+    "promptSv": "När talar SMHI om en värmebölja?",
     "options": [
-     "Fem dagar i sträck",
-     "En dag",
-     "Två veckor",
-     "En hel månad"
+     "När det är 20 grader på natten",
+     "När det inte regnar på en vecka",
+     "När det blir 38 grader en dag",
+     "När maxtemperaturen är minst 25 grader fem dagar i sträck"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… när maxtemperaturen är minst 25 grader fem dagar i sträck.",
-    "explanationJa": "{最高気温|さいこうきおん}25{度|ど}{以上|いじょう}が{五日|いつか}{連続|れんぞく}することです。"
+    "correctIndex": 3,
+    "explanationSv": "SMHI talar om en värmebölja när maxtemperaturen är minst 25 grader fem dagar i sträck.",
+    "explanationJa": "SMHIは、{最高気温|さいこうきおん}25{度|ど}{以上|いじょう}の{日|ひ}が{五日|いつか}{続|つづ}くと「{熱波|ねっぱ}」と{呼|よ}びます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var sommaren 2018 så varm?",
+    "focus": "usage",
+    "promptSv": "Vad kallas en natt när det är minst 20 grader hela tiden?",
     "options": [
-     "Det regnade varje dag",
-     "Det blåste storm",
-     "Det kom många tromber",
-     "Ett högtryck låg kvar i flera veckor"
+     "En värmebölja",
+     "Ett värmerekord",
+     "En maxtemperatur",
+     "En tropisk natt"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ett högtryck låg kvar över Skandinavien i flera veckor …",
-    "explanationJa": "{高気圧|こうきあつ}が{何週間|なんしゅうかん}もとどまっていたからです。"
+    "explanationSv": "En natt när temperaturen inte går under 20 grader kallas tropisk natt.",
+    "explanationJa": "{気温|きおん}が20{度|ど}より{下|さ}がらない{夜|よる}は「tropisk natt（{熱帯夜|ねったいや}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilka är riskgrupper när det är mycket varmt?",
-    "options": [
-     "Bara idrottare",
-     "Bara turister",
-     "Äldre, små barn och personer med vissa sjukdomar",
-     "Bara personer som bor i Japan"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Äldre människor, små barn och personer med vissa sjukdomar är riskgrupper.",
-    "explanationJa": "お{年寄|としよ}り、{小|ちい}さな{子|こ}ども、ある{種|しゅ}の{病気|びょうき}のある{人|ひと}です。"
+    "focus": "inference",
+    "statementSv": "Många svenska hus blir varma inomhus under en värmebölja.",
+    "correct": true,
+    "explanationSv": "De flesta svenska hus är byggda för att hålla värmen inne på vintern, och få har luftkonditionering.",
+    "explanationJa": "スウェーデンの{家|いえ}の{多|おお}くは{冬|ふゆ}に{暖|あたた}かさを{保|たも}つように{作|つく}られ、エアコンがある{家|いえ}は{少|すく}ないからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Det svenska värmerekordet är högre än 41 grader.",
+    "statementSv": "Uttorkning gör att man kissar mer än vanligt.",
     "correct": false,
-    "explanationSv": "Det svenska värmerekordet är 38 grader.",
-    "explanationJa": "スウェーデンの{最高気温|さいこうきおん}の{記録|きろく}は38{度|ど}です。"
+    "explanationSv": "Man blir trött, får huvudvärk och kissar mindre.",
+    "explanationJa": "{脱水症状|だっすいしょうじょう}になると、{尿|にょう}の{量|りょう}は{少|すく}なくなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är bra att stanna i skuggan mitt på dagen när det är varmt.",
-    "correct": true,
-    "explanationSv": "Man kan stanna i skuggan mitt på dagen …",
-    "explanationJa": "{昼間|ひるま}は{日陰|ひかげ}にいるのがよいです。"
+    "promptSv": "Varför blev det foderbrist på många gårdar 2018?",
+    "options": [
+     "Det regnade för mycket",
+     "Bönderna hade för få djur",
+     "Det var en kall vinter",
+     "Gräset växte inte i torkan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Gräset slutar växa, och bönderna kan inte göra tillräckligt med hö till vintern.",
+    "explanationJa": "{干|かん}ばつで{草|くさ}が{育|そだ}たず、{冬|ふゆ}のための{干|ほ}し{草|くさ}を{十分|じゅうぶん}につくれなかったからです。"
    }
   ],
   "factSources": [
    {
-    "text": "SMHI definierar värmebölja som en period med minst fem dagar i följd då maxtemperaturen är minst 25 °C; en tropisk natt är en natt då temperaturen inte sjunker under 20 °C.",
-    "source": "SMHI Kunskapsbanken, ”Värmebölja”, ”Tropiska nätter”",
-    "checked": "2026-12-02",
+    "text": "SMHI definierar en värmebölja som en period med minst fem dagar i följd då dygnets högsta temperatur är minst 25 grader; tropisk natt är en natt då temperaturen inte går under 20 grader.",
+    "source": "SMHI, ”Värmebölja” och ”Tropiska nätter”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Sommaren 2018 dominerades av ett ihållande högtryck; maj 2018 var den varmaste maj som har uppmätts i Sverige, och i juli kom en lång värmebölja med många tropiska nätter.",
-    "source": "SMHI, ”Sommaren 2018 – extremt varm och solig”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sveriges värmerekord är 38,0 °C, uppmätt i Ultuna 1933 och i Målilla 1947.",
+    "text": "Det högsta uppmätta värdet i Sverige är 38,0 grader (Ultuna 1933 och Målilla 1947).",
     "source": "SMHI, ”Temperaturrekord”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    },
    {
-    "text": "Den 23 juli 2018 uppmättes 41,1 °C i Kumagaya, då nytt nationellt värmerekord i Japan.",
-    "source": "Japan Meteorological Agency, ”歴代全国ランキング”",
-    "checked": "2026-12-02",
+    "text": "Torkan sommaren 2018 gav stor foderbrist i svenskt lantbruk.",
+    "source": "Jordbruksverket, ”Torkan 2018”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Äldre, små barn och personer med vissa sjukdomar är särskilt känsliga för värme; råd om att dricka vatten, vara i skuggan och svalka sig.",
-    "source": "Folkhälsomyndigheten, ”Råd vid värmebölja”; 1177, ”Värmeslag”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om värmeböljor och om hur man håller sig sval.",
+  "scenarioSv": "Ni pratar om varmt väder i Sverige och i Japan.",
   "discussionPoints": [
-   "Hur varmt brukar det bli där du kommer ifrån?",
-   "Hur sover du under en tropisk natt?",
-   "Vad gör du för att få svalka en het dag?",
-   "Vem i din närhet behöver extra hjälp när det är mycket varmt?"
+   "Hur brukar du göra för att sova när det är en tropisk natt?",
+   "Har du luftkonditionering hemma? Vad tycker du om den?",
+   "Hur varm tycker du att en perfekt sommardag är?",
+   "Vad borde man göra för att hjälpa äldre människor under en värmebölja?"
   ]
  },
  "standard": 2
