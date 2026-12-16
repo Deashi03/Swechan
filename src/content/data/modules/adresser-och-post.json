@@ -1,0 +1,149 @@
+{
+ "id": "m.adresser-och-post",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Adresser och post",
+ "titleJa": "{住所|じゅうしょ}と{郵便|ゆうびん}",
+ "descriptionSv": "Lär dig berätta din adress på svenska, förstå lägenhetsnummer och skilja mellan ett företags olika adresser.",
+ "descriptionJa": "スウェーデン{語|ご}で{住所|じゅうしょ}を{伝|つた}え、{部屋|へや}{番号|ばんごう}を{理解|りかい}し、{会社|かいしゃ}のいろいろな{住所|じゅうしょ}を{区別|くべつ}できるようになります。",
+ "categoryId": "R01-A05-T05",
+ "tags": [
+  "post",
+  "adress",
+  "flytt"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.hitta-ratt-i-mataffaren"
+ ],
+ "related": [],
+ "recommendedOrder": 500.5213,
+ "words": [
+  {
+   "senseId": "s.gatuadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppgång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lägenhetsnummer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.postnummer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.postbox.1",
+   "active": true
+  },
+  {
+   "senseId": "s.postadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.besöksadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hemadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.adressera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lösvikt.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Yuki har flyttat",
+  "paragraphs": [
+   "Yuki har flyttat till en ny lägenhet i Uppsala. Nu måste hon ändra sin hemadress hos banken, på jobbet och hos alla vänner.",
+   "Hon skickar ett meddelande till sin kompis Sofia: ”Min nya gatuadress är Kungsgatan 12. Huset har två uppgångar, och jag bor i uppgång B. Mitt lägenhetsnummer är 1302, alltså tre trappor upp.”",
+   "Sofia svarar: ”Vad har du för postnummer? Jag vill skicka ett kort till dig.” Yuki skriver numret med fem siffror och lägger till ett hjärta.",
+   "Samma kväll vill Yuki köpa te. Hon tycker om en liten affär i stan, där man kan köpa te i lösvikt och välja själv hur mycket man vill ha. På affärens hemsida står det två adresser.",
+   "Besöksadressen är en gata i centrum, där man kan gå in och handla. Postadressen är en postbox, för dit kommer alla brev till företaget. Yuki beställer te och skriver sin nya adress.",
+   "En vecka senare kommer ett paket. Det är rätt adresserat, med uppgång B och lägenhetsnummer. – Vad bra, tänker Yuki. Nu hittar posten mig."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilken uppgång bor Yuki i?",
+    "options": [
+     "Uppgång A",
+     "Uppgång B",
+     "Uppgång C",
+     "Uppgång 12"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Huset har två uppgångar, och jag bor i uppgång B.",
+    "explanationJa": "ユキはB{棟|とう}の{入|い}り{口|ぐち}の{方|ほう}に{住|す}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "inference",
+    "promptSv": "Vad visar lägenhetsnumret 1302?",
+    "options": [
+     "Att hon bor längst ner",
+     "Att hon bor tre trappor upp",
+     "Hennes postnummer",
+     "Hur många rum hon har"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Mitt lägenhetsnummer är 1302, alltså tre trappor upp.",
+    "explanationJa": "{部屋|へや}{番号|ばんごう}の{最初|さいしょ}の{二|ふた}つの{数字|すうじ}が{階|かい}を{示|しめ}し、13は「{三階|さんがい}{上|うえ}」という{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "I affären köper man alltid färdiga paket med te.",
+    "correct": false,
+    "explanationSv": "Hon tycker om en liten affär i stan, där man kan köpa te i lösvikt och välja själv hur mycket man vill ha.",
+    "explanationJa": "その{店|みせ}では、お{茶|ちゃ}を{量|はか}り{売|う}りで{買|か}えて、{量|りょう}を{自分|じぶん}で{選|えら}べます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vart ska man skicka brev till affären?",
+    "options": [
+     "Till besöksadressen",
+     "Till Yukis adress",
+     "Till postboxen",
+     "Till banken"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Postadressen är en postbox, för dit kommer alla brev till företaget.",
+    "explanationJa": "{会社|かいしゃ}への{手紙|てがみ}はすべて{私書箱|ししょばこ}に{届|とど}きます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Paketet kommer till fel adress.",
+    "correct": false,
+    "explanationSv": "Det är rätt adresserat, med uppgång B och lägenhetsnummer.",
+    "explanationJa": "{荷物|にもつ}の{宛名|あてな}は{正|ただ}しく{書|か}かれていました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du har flyttat och ska berätta din nya adress.",
+  "discussionPoints": [
+   "Hur skriver man en adress i Sverige?",
+   "Vem måste du berätta för när du flyttar?",
+   "Brukar du handla något i lösvikt?",
+   "Hur skiljer sig adresser i Japan och i Sverige?"
+  ]
+ },
+ "standard": 2
+}
