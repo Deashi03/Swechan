@@ -1,19 +1,20 @@
 {
  "id": "m.stjalkar-och-blad",
  "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Stjälkar och blad",
  "titleJa": "{茎|くき}と{葉|は}",
- "descriptionSv": "Du lär dig beskriva hur stjälkar och blad är byggda, hur bladen sitter på stjälken och hur växter med svaga stjälkar klättrar.",
- "descriptionJa": "{茎|くき}と{葉|は}のつくり、{葉|は}の{茎|くき}へのつき{方|かた}、そして{茎|くき}の{弱|よわ}い{植物|しょくぶつ}がどのようによじ{登|のぼ}るかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig beskriva en växts stjälk och blad med rätt ord, så att du kan jämföra växter och ta reda på vad de heter.",
+ "descriptionJa": "{植物|しょくぶつ}の{茎|くき}と{葉|は}を{正|ただ}しい{言葉|ことば}で{説明|せつめい}し、{植物|しょくぶつ}を{比|くら}べたり{名前|なまえ}を{調|しら}べたりできるようになります。",
  "categoryId": "R05-A04-T05",
  "tags": [
-  "natur",
-  "växter",
-  "växters liv"
+  "biologi",
+  "växter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.rotter-och-naringsupptag"
+ ],
  "related": [],
  "recommendedOrder": 2800.6521,
  "words": [
@@ -59,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En promenad med lupp",
+  "titleSv": "Att beskriva en växt",
   "paragraphs": [
-   "Naoko går en kurs i biologi. En dag i juni tar läraren Elin med gruppen ut i parken. Alla får en lupp. – I dag tittar vi på stjälkar och blad, säger Elin.",
-   "Först stannar de vid en ros. Den har vedartade stjälkar som finns kvar hela vintern. På stjälken sitter knoppar och nya skott. Bredvid växer mynta, som är en örtartad växt med mjuk, fyrkantig stjälk. Mynta har motsatt bladställning: bladen sitter två och två mitt emot varandra. Maskrosen har nästan ingen stjälk alls. Dess blad ligger i en bladrosett mot marken, och stjälken som bär blomman är ihålig.",
-   "Naoko plockar ett blad från en lönn. Hon ser bladskaftet och den breda bladskivan. När hon håller bladet mot solen ser hon bladnerverna. – Nerverna för vatten ut i bladet, säger Elin. Under bladet finns flera miljoner klyvöppningar, men dem kan vi inte se ens med lupp.",
-   "Sedan jämför de olika blad. Rönnen har sammansatta blad med många små delar. Björken har en tandad bladkant.",
-   "Till sist kommer de till en grönsaksodling. Ärtorna har svaga stjälkar, men de klättrar upp i ett nät med hjälp av sina klängen. – Solrosen behöver inget nät, säger Elin. Dess stjälk är tjock och styv."
+   "När man vill ta reda på vad en växt heter, börjar man ofta med stjälken och bladen. En flora, en bok om växter, frågar till exempel om stjälken är örtartad eller vedartad. En örtartad stjälk är mjuk och grön, som hos en maskros eller en solros. Den dör ofta på hösten. En vedartad stjälk är hård som trä och lever kvar år efter år, som hos träd och buskar.",
+   "Ett vanligt blad har två delar. Bladskaftet är den smala delen som håller fast bladet vid stjälken. Bladskivan är den breda, platta delen som tar emot ljuset. I bladskivan går bladnerverna, som för vatten och näring. Hos gräs går bladnerverna parallellt, medan de hos björken bildar ett nät.",
+   "Bladkanten säger också mycket. Den kan vara hel och slät, eller ha små tänder som en såg. Lika viktig är bladställningen, alltså hur bladen sitter på stjälken. De kan sitta ett och ett på olika höjd, två och två mitt emot varandra eller flera i en ring runt stjälken.",
+   "Vissa växter har ett sammansatt blad. Det består av flera små blad på samma bladskaft. Rönnen och klövern är två exempel. Många växter, som maskrosen, har en bladrosett: bladen sitter i en ring tätt mot marken och ser ut som en platt blomma. På så sätt får de mycket ljus och tar plats från andra växter.",
+   "Hos ärtor har en del av bladet blivit ett klänge, och vindruvor har också klängen. Ett klänge är en tunn tråd som snurrar sig runt en pinne eller en annan växt. Med hjälp av klängena kan växten klättra uppåt mot ljuset utan att ha en stark stjälk."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad får alla i gruppen?",
+    "promptSv": "Vad händer ofta med en örtartad stjälk på hösten?",
     "options": [
-     "En bok",
-     "En kruka",
-     "En lupp",
-     "En sax"
+     "Den dör",
+     "Den blir hård som trä",
+     "Den växer snabbare",
+     "Den får nya blad"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Alla får en lupp.",
-    "explanationJa": "{全員|ぜんいん}がルーペをもらいます。"
+    "correctIndex": 0,
+    "explanationSv": "Den dör ofta på hösten.",
+    "explanationJa": "{草本|そうほん}の{茎|くき}は、{秋|あき}になると{枯|か}れることが{多|おお}いです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder det att mynta har motsatt bladställning?",
+    "promptSv": "Vilken del av bladet håller fast det vid stjälken?",
     "options": [
-     "Bladen ligger platt mot marken",
-     "Bladen har inget bladskaft",
-     "Bladen sitter två och två mitt emot varandra",
-     "Bladen är hårda som trä"
+     "Bladskaftet",
+     "Bladskivan",
+     "Bladnerven",
+     "Bladkanten"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Bladen sitter två och två mitt emot varandra.",
-    "explanationJa": "{葉|は}が{二枚|にまい}ずつ{向|む}かい{合|あ}ってついているということです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad ser Naoko när hon håller lönnbladet mot solen?",
-    "options": [
-     "Klyvöppningarna",
-     "Klängena",
-     "Knopparna",
-     "Bladnerverna"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "När hon håller bladet mot solen ser hon bladnerverna.",
-    "explanationJa": "{葉脈|ようみゃく}が{見|み}えます。"
+    "correctIndex": 0,
+    "explanationSv": "Bladskaftet är den smala delen som håller fast bladet vid stjälken.",
+    "explanationJa": "{葉柄|ようへい}は、{葉|は}を{茎|くき}につなぐ{細|ほそ}い{部分|ぶぶん}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Man kan se klyvöppningarna med lupp.",
+    "statementSv": "Hos gräs bildar bladnerverna ett nät.",
     "correct": false,
-    "explanationSv": "… men dem kan vi inte se ens med lupp.",
-    "explanationJa": "ルーペでも{気孔|きこう}は{見|み}えません。"
+    "explanationSv": "Hos gräs går bladnerverna parallellt, medan de hos björken bildar ett nät.",
+    "explanationJa": "イネ{科|か}の{草|くさ}では{葉脈|ようみゃく}が{平行|へいこう}に{走|はし}り、シラカバでは{網|あみ}の{目|め}のようになります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vilken växt har ett sammansatt blad, enligt texten?",
+    "options": [
+     "Björken",
+     "Solrosen",
+     "Ärtan",
+     "Rönnen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Rönnen och klövern är två exempel.",
+    "explanationJa": "ナナカマドとクローバーが{複葉|ふくよう}の{例|れい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ärtorna skulle ha svårt att stå upp utan nätet.",
+    "statementSv": "En växt med klängen behöver inte en stark stjälk för att komma upp mot ljuset.",
     "correct": true,
-    "explanationSv": "Ärtorna har svaga stjälkar, men de klättrar upp i ett nät med hjälp av sina klängen.",
-    "explanationJa": "エンドウの{茎|くき}は{弱|よわ}いので、ネットがないと{立|た}っていられません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Mynta hör till de kransblommiga växterna, som har fyrkantig stjälk och motsatta blad.",
-    "source": "Nationalencyklopedin (kransblommiga)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Maskrosen har bladen i en bladrosett vid marken, och blomstjälken är ihålig.",
-    "source": "Nationalencyklopedin (maskros)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rönnen har sammansatta blad med många småblad. Vårtbjörkens blad har dubbelt sågad bladkant.",
-    "source": "Nationalencyklopedin (rönn, vårtbjörk); Den virtuella floran",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Klyvöppningar är mikroskopiska och sitter hos de flesta landväxter mest på bladens undersida. Ett lövträdsblad har ofta flera hundra klyvöppningar på varje kvadratmillimeter.",
-    "source": "Nationalencyklopedin (klyvöppning)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ärtor klättrar med klängen, som är omvandlade delar av bladet.",
-    "source": "Nationalencyklopedin (ärt)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Med hjälp av klängena kan växten klättra uppåt mot ljuset utan att ha en stark stjälk.",
+    "explanationJa": "{巻|ま}きひげのおかげで、{強|つよ}い{茎|くき}がなくても{光|ひかり}に{向|む}かって{上|うえ}へのぼれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stjälkar och blad hos växter ni känner.",
+  "scenarioSv": "Ni pratar om växter som ni har hemma eller ser ute.",
   "discussionPoints": [
-   "Vilka blad tycker du är vackrast?",
-   "Vilka växter med klängen känner du till?",
-   "Äter du bladskaft eller stjälkar, till exempel rabarber eller selleri?",
-   "Vilka blad använder man i japansk mat?"
+   "Vilka växter har du hemma? Hur ser deras blad ut?",
+   "Kan du några namn på växter på både svenska och japanska?",
+   "Har du använt en flora eller en app för att ta reda på vad en växt heter?",
+   "Vilken växt tycker du har de vackraste bladen?"
   ]
  },
  "standard": 2
