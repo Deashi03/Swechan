@@ -1,19 +1,20 @@
 {
  "id": "m.aktier-och-fonder",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Aktier och fonder",
  "titleJa": "{株|かぶ}と{投資信託|とうししんたく}",
- "descriptionSv": "Lär dig vad det betyder att äga aktier och spara i fonder, hur olika fonder skiljer sig åt och varför avgifterna spelar roll.",
- "descriptionJa": "{株|かぶ}を{持|も}つことやファンドで{貯蓄|ちょちく}することが{何|なに}を{意味|いみ}するのか、ファンドの{種類|しゅるい}によって{何|なに}が{違|ちが}うのか、そしてなぜ{手数料|てすうりょう}が{大切|たいせつ}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur aktier, fonder och räntepapper fungerar, hur inflationen påverkar räntan och varför risken skiljer sig mellan olika placeringar.",
+ "descriptionJa": "{株|かぶ}、{投資信託|とうししんたく}、{債券|さいけん}のしくみ、インフレが{金利|きんり}にどう{影響|えいきょう}するか、そしてなぜ{運用先|うんようさき}によってリスクが{違|ちが}うのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
-  "sparande",
-  "aktier"
+  "bank"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.rantor-och-obligationer"
+ ],
  "related": [],
  "recommendedOrder": 1500.6107,
  "words": [
@@ -59,113 +60,86 @@
   }
  ],
  "reading": {
-  "titleSv": "Jonas börjar spara i fonder",
+  "titleSv": "Att spara i aktier, fonder och räntepapper",
   "paragraphs": [
-   "Jonas är 30 år och har aldrig investerat några pengar. Hans syster Lina har sparat i flera år. – Varför inte köpa aktier? frågar Jonas.",
-   "– En aktie är en liten del av ett företag, förklarar Lina. Som aktieägare kan du få utdelning om det går bra för företaget. Men aktiekursen kan också gå ner, och om du bara har en aktie kan du förlora mycket.",
-   "– Därför sparar de flesta i fonder, fortsätter hon. I en fond läggs pengarna från många sparare ihop. Du köper fondandelar, och fonden äger aktier i många olika företag. En aktiefond köper aktier, en räntefond köper räntepapper och en blandfond köper båda. Aktier, obligationer och fondandelar kallas med ett gemensamt ord för värdepapper.",
-   "Lina själv har en indexfond. – Den följer ett index och har en låg förvaltningsavgift. Avgiften kanske bara är några tiondels procent, men efter trettio år blir det stor skillnad.",
-   "Jonas bestämmer sig för att fondspara. Han öppnar ett investeringssparkonto, där han betalar en liten skatt varje år i stället för skatt när han säljer. Sedan månadssparar han 500 kronor i en indexfond. – Det är min första investering, säger han glatt."
+   "Den som vill spara kan välja mellan olika sorters placeringar. Räntepapper, till exempel obligationer, är räntebärande: man lånar ut pengar och får ränta. Hur hög räntan blir beror bland annat på kreditvärdigheten hos den som lånar. En stat med hög kreditvärdighet kan låna billigt, medan ett osäkert företag måste betala mer.",
+   "När man jämför räntor måste man tänka på inflationen. Den nominella räntan är den ränta som står i avtalet. Om den är tre procent och inflationen är två procent, är realräntan bara ungefär en procent. Det är realräntan som visar hur mycket mer man faktiskt kan köpa för pengarna.",
+   "En aktie är en liten del av ett företag. Den som köper aktier blir aktieägare och äger alltså en del av företaget. Om det går bra kan företaget ge en utdelning, alltså betala ut en del av överskottet till aktieägarna. Aktiekursen ändras hela tiden, beroende på hur många som vill köpa och sälja.",
+   "Aktier kan ge mer pengar än räntepapper, men risken är större. Om det går dåligt för företaget kan aktien förlora mycket i värde. Därför sparar många i fonder i stället. I en fond läggs pengarna från många sparare ihop, och fonden köper aktier eller räntepapper i många olika företag. Om ett företag går dåligt påverkar det därför inte hela fonden så mycket."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kan en aktieägare få om det går bra för företaget?",
+    "promptSv": "Vad är realräntan om den nominella räntan är tre procent och inflationen två procent?",
     "options": [
-     "Lägre skatt",
-     "Utdelning",
-     "Ett lån",
-     "En ny fond"
+     "Ungefär en procent",
+     "Fem procent",
+     "Tre procent",
+     "Två procent"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Som aktieägare kan du få utdelning om det går bra för företaget.",
-    "explanationJa": "{会社|かいしゃ}がうまくいけば{配当|はいとう}をもらえます。"
+    "correctIndex": 0,
+    "explanationSv": "Om den är tre procent och inflationen är två procent, är realräntan bara ungefär en procent.",
+    "explanationJa": "{名目金利|めいもくきんり}3パーセントからインフレ2パーセントを{引|ひ}くと、{実質金利|じっしつきんり}はおよそ1パーセントです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sparar de flesta i fonder i stället för i en enda aktie?",
-    "options": [
-     "Fonder har ingen avgift",
-     "Fonden äger aktier i många olika företag",
-     "Fonder går alltid upp",
-     "Man får ränta varje månad"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Fonden äger aktier i många olika företag.",
-    "explanationJa": "ファンドはたくさんの{会社|かいしゃ}の{株|かぶ}を{持|も}っているからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad köper en blandfond?",
+    "promptSv": "Vilket ord passar? Pengar som ett företag betalar ut till sina aktieägare kallas …",
     "options": [
-     "Både aktier och räntepapper",
-     "Bara aktier",
-     "Bara räntepapper",
-     "Bostäder"
+     "utdelning",
+     "aktiekurs",
+     "realränta",
+     "kreditvärdighet"
     ],
     "correctIndex": 0,
-    "explanationSv": "En aktiefond köper aktier, en räntefond köper räntepapper och en blandfond köper båda.",
-    "explanationJa": "{株|かぶ}と{債券|さいけん}などの{両方|りょうほう}を{買|か}います。"
+    "explanationSv": "Om det går bra kan företaget ge en utdelning, alltså betala ut en del av överskottet till aktieägarna.",
+    "explanationJa": "{会社|かいしゃ}が{株主|かぶぬし}に{払|はら}うお{金|かね}を「utdelning（{配当|はいとう}）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "En stat med hög kreditvärdighet måste betala hög ränta när den lånar.",
+    "correct": false,
+    "explanationSv": "En stat med hög kreditvärdighet kan låna billigt, medan ett osäkert företag måste betala mer.",
+    "explanationJa": "{信用力|しんようりょく}の{高|たか}い{国|くに}は、{低|ひく}い{金利|きんり}でお{金|かね}を{借|か}りられます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Lina tycker att förvaltningsavgiften inte spelar någon roll.",
-    "correct": false,
-    "explanationSv": "Avgiften kanske bara är några tiondels procent, men efter trettio år blir det stor skillnad.",
-    "explanationJa": "{長|なが}い{目|め}で{見|み}ると{大|おお}きな{違|ちが}いになると{言|い}っています。"
+    "statementSv": "Den som köper aktier äger en del av företaget.",
+    "correct": true,
+    "explanationSv": "Den som köper aktier blir aktieägare och äger alltså en del av företaget.",
+    "explanationJa": "{株|かぶ}を{買|か}った{人|ひと}は{株主|かぶぬし}になり、{会社|かいしゃ}の{一部|いちぶ}を{持|も}つことになります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jonas sparar samma summa varje månad.",
-    "correct": true,
-    "explanationSv": "Sedan månadssparar han 500 kronor i en indexfond.",
-    "explanationJa": "{毎月|まいつき}500クローナを{積|つ}み{立|た}てています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En fond består av många spararas gemensamma pengar och förvaltas av ett fondbolag.",
-    "source": "Lagen (2004:46) om värdepappersfonder; Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det är bolagsstämman som beslutar om utdelning till aktieägarna.",
-    "source": "Aktiebolagslagen (2005:551) 18 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "På ett investeringssparkonto (ISK) betalar man en årlig schablonskatt i stället för skatt på vinsten när man säljer, och en del av sparandet är skattefri.",
-    "source": "Skatteverket (skatteverket.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det lönar sig att jämföra fondernas avgifter, eftersom små skillnader i avgift blir stora skillnader i pengar efter lång tid.",
-    "source": "Konsumenternas Bank- och finansbyrå (konsumenternas.se); Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför är risken ofta mindre i en fond än i en enda aktie?",
+    "options": [
+     "Fonden betalar alltid hög ränta",
+     "Fonden äger delar av många olika företag",
+     "Fonder har ingen aktiekurs",
+     "Staten betalar tillbaka allt i en fond"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I en fond läggs pengarna från många sparare ihop, och fonden köper aktier eller räntepapper i många olika företag.",
+    "explanationJa": "{投資信託|とうししんたく}は{多|おお}くの{会社|かいしゃ}の{株|かぶ}や{債券|さいけん}を{持|も}っているので、リスクが{分散|ぶんさん}されます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att spara i aktier och fonder.",
+  "scenarioSv": "Ni pratar om att spara och om risker med olika placeringar.",
   "discussionPoints": [
-   "Har du någon gång ägt aktier eller sparat i en fond?",
-   "Skulle du hellre köpa en aktie eller spara i en indexfond? Varför?",
-   "Är det vanligt att spara i aktier och fonder i ditt hemland?",
-   "Hur mycket tycker du att en fond får kosta i avgift?"
+   "Skulle du hellre spara i aktier, fonder eller på ett sparkonto? Varför?",
+   "Varför tror du att aktiekurser kan ändras så snabbt?",
+   "Hur vanligt är det att spara i fonder i Japan?",
+   "Vad tycker du är en rimlig risk när man sparar pengar?"
   ]
  },
  "standard": 2
