@@ -1,19 +1,20 @@
 {
  "id": "m.varmepumpar",
  "contentVersion": 9,
- "updatedAt": "2026-12-09",
- "titleSv": "Värmepumpar",
- "titleJa": "ヒートポンプ",
- "descriptionSv": "Hur en värmepump fungerar och vilka sorter som finns, vad man behöver tänka på när man väljer och installerar en, och hur man räknar ut om den lönar sig.",
- "descriptionJa": "ヒートポンプのしくみと{種類|しゅるい}、{選|えら}ぶときや{設置|せっち}するときに{気|き}をつけること、そして{元|もと}が{取|と}れるかどうかの{計算|けいさん}のしかたを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Värmepump eller fjärrvärme",
+ "titleJa": "ヒートポンプか{地域暖房|ちいきだんぼう}か",
+ "descriptionSv": "Lär dig förklara hur en värmepump fungerar, vad fjärrvärme är och vad man själv kan göra för att få bättre värme hemma.",
+ "descriptionJa": "ヒートポンプのしくみ、{地域暖房|ちいきだんぼう}とは{何|なに}か、そして{家|いえ}の{暖房|だんぼう}をよくするために{自分|じぶん}でできることを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T05",
  "tags": [
-  "energi",
-  "boende",
-  "teknik"
+  "teknik",
+  "uppvärmning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.uppvarmningssystem"
+ ],
  "related": [],
  "recommendedOrder": 3910.6189999999997,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Värmepump eller inte?",
+  "titleSv": "Två sätt att värma ett hus",
   "paragraphs": [
-   "Lena och Hiroshi bor i en villa utanför Umeå. Huset har elvärme, och förra vintern var elräkningen nästan 4 000 kronor i månaden. Nu vill de köpa en värmepump. En värmepump tar värme från luften, marken eller vattnet och pumpar in den i huset.",
-   "De bjuder hem Omar, som installerar värmepumpar, och han förklarar skillnaden. – En luftvärmepump är billigast. Den har en innedel på väggen och en utedel utanför huset. Inne i pumpen finns ett köldmedium som går runt i rören, och en kompressor som trycker ihop det.",
-   "– Bergvärme kostar mer, eftersom vi måste borra ett djupt borrhål på tomten. Men då kan pumpen utvinna värme ur berget hela vintern, även när det är 25 minusgrader ute. Den har en hög värmefaktor: den ger ungefär tre gånger så mycket värme som den använder el.",
-   "Hiroshi är orolig för ljudet. – Bullrar utedelen? Grannarna har ju sitt sovrum åt det hållet. – De nya modellerna är ganska tysta, säger Omar. Vi kan installera den på husets baksida. Men med bergvärme har ni ingen utedel alls.",
-   "Lena räknar på kostnaderna. Investeringen blir lägre med ROT-avdraget, eftersom staten betalar en del av arbetskostnaden. Om elräkningen blir hälften så stor, blir återbetalningstiden ungefär sex år. – Då väljer vi bergvärme, säger hon."
+   "Att värma upp ett hus i Sverige kräver mycket energi. Många vill ha en inomhustemperatur på runt 21 grader, även när det är tjugo grader kallt ute. Två vanliga lösningar är värmepump och fjärrvärme.",
+   "En värmepump flyttar värme från ett kallt ställe till ett varmt. Det kan låta konstigt, men det är samma sak som ett kylskåp gör, fast tvärtom. I rören går ett köldmedium som kokar redan vid mycket låga temperaturer. När det blir gas tar det upp värme utifrån, och när det trycks ihop lämnar det värmen inne i huset.",
+   "En vanlig sort är en luftvärmepump. Den har en innedel på väggen i huset och en utedel med en fläkt utanför. Hur bra pumpen är visar värmefaktorn. En värmefaktor på tre betyder att pumpen ger tre gånger så mycket värme som den el den använder. När det är mycket kallt ute blir värmefaktorn lägre. En gammal utedel kan också bullra, och därför ska man tänka på var den ska stå, så att grannarna inte hör den för mycket.",
+   "I städerna har många hus i stället fjärrvärme. Då värms vatten i ett stort värmeverk och skickas i rör under gatorna till husen. Värmeverken eldar ofta med flis, alltså små bitar av grenar och toppar från skogen. En annan viktig källa är avfallsförbränning, där sopor som inte kan återvinnas blir till värme.",
+   "Oavsett system kan man själv hjälpa till. Om ett element är kallt längst upp har det ofta samlats luft i det. Då ska man lufta elementet, så att vattnet kan fylla det igen. Det tar bara några minuter och kan göra stor skillnad."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken uppvärmning har huset i dag?",
+    "promptSv": "Vad gör köldmediet när det blir gas?",
     "options": [
-     "Fjärrvärme",
-     "Bergvärme",
-     "Elvärme",
-     "En kamin"
+     "Det lämnar värmen inne i huset",
+     "Det fryser till is",
+     "Det går ut genom fläkten",
+     "Det tar upp värme utifrån"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Huset har elvärme, och förra vintern var elräkningen nästan 4 000 kronor i månaden.",
-    "explanationJa": "{今|いま}は{電気暖房|でんきだんぼう}です。"
+    "correctIndex": 3,
+    "explanationSv": "När det blir gas tar det upp värme utifrån, och när det trycks ihop lämnar det värmen inne i huset.",
+    "explanationJa": "ガスになるときに{外|そと}から{熱|ねつ}を{吸収|きゅうしゅう}し、{圧縮|あっしゅく}されると{家|いえ}の{中|なか}で{熱|ねつ}を{放出|ほうしゅつ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var sitter luftvärmepumpens utedel?",
-    "options": [
-     "I källaren",
-     "Utanför huset",
-     "Under golvet",
-     "På vinden"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den har en innedel på väggen och en utedel utanför huset.",
-    "explanationJa": "{室外機|しつがいき}は{家|いえ}の{外|そと}にあります。"
+    "statementSv": "En värmefaktor på tre betyder att pumpen använder tre gånger så mycket el som den ger värme.",
+    "correct": false,
+    "explanationSv": "En värmefaktor på tre betyder att pumpen ger tre gånger så mycket värme som den el den använder.",
+    "explanationJa": "{成績係数|せいせきけいすう}が3というのは、{使|つか}う{電気|でんき}の3{倍|ばい}の{熱|ねつ}を{出|だ}すということです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kostar bergvärme mer än en luftvärmepump?",
+    "focus": "usage",
+    "promptSv": "Vad ska man göra om ett element är kallt längst upp?",
     "options": [
-     "Pumpen är större",
-     "Man måste borra ett djupt hål",
-     "Den bullrar mer",
-     "Den använder mer el"
+     "Värma upp det med en kamin",
+     "Lufta det",
+     "Byta köldmedium",
+     "Stänga av fläkten"
     ],
     "correctIndex": 1,
-    "explanationSv": "– Bergvärme kostar mer, eftersom vi måste borra ett djupt borrhål på tomten.",
-    "explanationJa": "{土地|とち}に{深|ふか}い{穴|あな}を{掘|ほ}らなければならないからです。"
+    "explanationSv": "Då ska man lufta elementet, så att vattnet kan fylla det igen.",
+    "explanationJa": "そのときはラジエーターの{空気|くうき}を{抜|ぬ}いて、{水|みず}がまた{中|なか}を{満|み}たせるようにします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hiroshi är rädd att utedelen ska störa grannarna.",
-    "correct": true,
-    "explanationSv": "– Bullrar utedelen? Grannarna har ju sitt sovrum åt det hållet.",
-    "explanationJa": "ヒロシは{室外機|しつがいき}の{音|おと}が{隣|となり}の{人|ひと}の{迷惑|めいわく}になると{心配|しんぱい}しています。"
+    "focus": "inference",
+    "promptSv": "Varför ska man tänka på var utedelen placeras?",
+    "options": [
+     "Den måste stå nära värmeverket",
+     "Den behöver flis",
+     "Den kan störa grannarna med sitt ljud",
+     "Den fungerar bara i källaren"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En gammal utedel kan också bullra, och därför ska man tänka på var den ska stå, så att grannarna inte hör den för mycket.",
+    "explanationJa": "{古|ふる}い{室外機|しつがいき}はうるさいことがあるので、{近所|きんじょ}の{人|ひと}の{迷惑|めいわく}にならないよう{置|お}き{場所|ばしょ}を{考|かんが}えるべきです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Tack vare ROT-avdraget blir värmepumpen gratis.",
-    "correct": false,
-    "explanationSv": "Investeringen blir lägre med ROT-avdraget, eftersom staten betalar en del av arbetskostnaden.",
-    "explanationJa": "{国|くに}が{払|はら}うのは{工事費|こうじひ}の{一部|いちぶ}だけです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En värmepump hämtar värme från luft, mark eller vatten och ger flera gånger mer värme än den el som den använder.",
-    "source": "Energimyndigheten, Värmepumpar",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "ROT-avdraget gäller arbetskostnaden när man installerar en värmepump, inte själva pumpen.",
-    "source": "Skatteverket, Rot och rut",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "statementSv": "Fjärrvärme kan bygga på sådant som annars skulle vara rester eller sopor.",
+    "correct": true,
+    "explanationSv": "Värmeverken eldar ofta med flis, alltså små bitar av grenar och toppar från skogen.",
+    "explanationJa": "{熱供給|ねつきょうきゅう}プラントでは、{森|もり}の{枝|えだ}や{木|き}の{先|さき}を{細|こま}かくした{木|き}くずをよく{燃|も}やします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om värmepumpar och andra sätt att värma upp ett hus billigt.",
+  "scenarioSv": "Ni pratar om hur man värmer hus och vilka val man har.",
   "discussionPoints": [
-   "Finns det värmepumpar där du bor? Hur ser de ut?",
-   "Vad skulle du välja: en luftvärmepump eller bergvärme? Varför?",
-   "Har du blivit störd av något som bullrar hemma eller hos grannen?",
-   "Hur lång återbetalningstid tycker du är rimlig för en stor investering i ett hus?"
+   "Vilken inomhustemperatur tycker du är skön?",
+   "Har du sett en värmepump eller ett värmeverk? Var?",
+   "Vad tycker du om att man bränner sopor för att få värme?",
+   "Hur värms bostäder där du kommer ifrån?"
   ]
  },
  "standard": 2
