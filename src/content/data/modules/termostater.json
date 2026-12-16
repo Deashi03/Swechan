@@ -1,19 +1,20 @@
 {
  "id": "m.termostater",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Termostater",
  "titleJa": "サーモスタット",
- "descriptionSv": "Du lär dig att prata om värmen hemma: hur man väljer och ändrar temperaturen, hur värmen kan sänkas på natten och anpassas efter vädret och hur en termostat skyddar både huset och apparaterna.",
- "descriptionJa": "{家|いえ}の{暖房|だんぼう}について{話|はな}せるようになります。{温度|おんど}の{選|えら}び{方|かた}と{変|か}え{方|かた}、{夜|よる}に{温度|おんど}を{下|さ}げたり{天気|てんき}に{合|あ}わせたりするしくみ、そしてサーモスタットが{家|いえ}と{機械|きかい}をどう{守|まも}るかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en termostat fungerar och hur man kan ställa in värmen för att spara energi.",
+ "descriptionJa": "サーモスタットのしくみと、エネルギーを{節約|せつやく}するために{暖房|だんぼう}をどう{設定|せってい}できるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T06",
  "tags": [
-  "el",
   "teknik",
-  "automation"
+  "styrning"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.reglerkretsar"
+ ],
  "related": [],
  "recommendedOrder": 3910.6267,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En kall januari",
+  "titleSv": "Den lilla apparaten som håller värmen",
   "paragraphs": [
-   "Aiko och Erik bor i ett hus från 1970-talet utanför Uppsala. I december kom en elräkning som var mycket högre än vanligt. – Vi måste göra något, säger Aiko. Hon tittar på termostaten i hallen. Den står på 23 grader.",
-   "De ringer en elektriker, Lars, som kommer och tittar på värmen. – En vanlig rumstemperatur är 20 eller 21 grader, säger han. Om ni sänker med en grad sparar ni ungefär fem procent av energin till värmen.",
-   "Lars visar hur man ställer in termostaterna på elementen. Han sätter också upp en utegivare på norra sidan av huset. – Nu vet värmen hur kallt det är ute och kan börja värma innan det blir kallt inne. Sedan ställer han in nattsänkning: mellan klockan 23 och 6 blir det två grader svalare.",
-   "I badrummet har de golvvärme. – Golvvärme är trög, säger Lars. Det tar flera timmar innan golvet blir varmt, så nattsänkning passar inte så bra där. Han kontrollerar också varmvattenberedaren. Den har en egen termostat och ett skydd mot överhettning.",
-   "Mia undrar hur en termostat egentligen fungerar. Lars tar fram ett gammalt strykjärn. – Här inne sitter en bimetall. När den blir varm böjer den sig och bryter strömmen. När den svalnar kommer strömmen tillbaka. Innan Lars åker säger han: – Glöm inte att ställa termostaten i sommarstugan på frostskydd i vinter!"
+   "En termostat är en apparat som håller temperaturen jämn. Den finns i element, kylskåp, strykjärn och i hela uppvärmningssystem. Principen är alltid densamma: termostaten mäter temperaturen och jämför den med det värde man har ställt in.",
+   "I äldre termostater sitter en bimetall. Den består av två tunna bitar av olika metaller som sitter ihop. När det blir varmt växer den ena metallen mer än den andra, och hela biten böjer sig. På så sätt kan den bryta strömmen när det blir för varmt och släppa på den igen när det har svalnat. Därför hör man ibland hur ett kylskåp slår till och sedan stängs av en stund senare. Samma princip skyddar många apparater mot överhettning.",
+   "Moderna hus har ofta ett styrsystem med en liten dator. Då kan man ställa in olika temperaturer för olika tider. Med nattsänkning blir det till exempel två grader kallare på natten, och varmt igen innan familjen vaknar. En programmerbar termostat kan också sänka värmen när ingen är hemma.",
+   "Många villor har en utegivare på husets norra sida. Den mäter temperaturen ute, så att värmen kan öka redan innan det blir kallt inne. Det är viktigt eftersom ett hus är trögt: det tar lång tid innan en ändring ute märks inne, och lika lång tid innan värmen hinner ikapp.",
+   "Den som åker bort länge på vintern kan ställa termostaten på frostskydd. Då hålls bara några få grader värme i huset, men tillräckligt för att rören inte ska frysa sönder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför vill Aiko göra något åt värmen?",
+    "promptSv": "Vad händer med en bimetall när den blir varm?",
     "options": [
-     "Huset var för kallt",
-     "Elräkningen var mycket högre än vanligt",
-     "Termostaten hade gått sönder",
-     "Lars hade sagt att de måste"
+     "Den böjer sig",
+     "Den smälter",
+     "Den blir kallare",
+     "Den mäter utetemperaturen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I december kom en elräkning som var mycket högre än vanligt.",
-    "explanationJa": "12{月|がつ}の{電気代|でんきだい}の{請求書|せいきゅうしょ}が、いつもよりずっと{高|たか}かったからです。"
+    "correctIndex": 0,
+    "explanationSv": "När det blir varmt växer den ena metallen mer än den andra, och hela biten böjer sig.",
+    "explanationJa": "{温|あたた}まると{一方|いっぽう}の{金属|きんぞく}がもう{一方|いっぽう}より{大|おお}きく{伸|の}びるので、{全体|ぜんたい}が{曲|ま}がります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör utegivaren möjligt?",
-    "options": [
-     "Att golvet blir varmt snabbare",
-     "Att värmen kan börja innan det blir kallt inne",
-     "Att elräkningen kommer varje vecka",
-     "Att det blir svalare på natten"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Nu vet värmen hur kallt det är ute och kan börja värma innan det blir kallt inne.",
-    "explanationJa": "{外|そと}の{寒|さむ}さがわかるので、{家|いえ}の{中|なか}が{寒|さむ}くなる{前|まえ}に{暖|あたた}め{始|はじ}められます。"
+    "statementSv": "Utegivaren sitter ofta på husets norra sida.",
+    "correct": true,
+    "explanationSv": "Många villor har en utegivare på husets norra sida.",
+    "explanationJa": "{多|おお}くの{一戸建|いっこだ}てでは、{家|いえ}の{北側|きたがわ}に{屋外|おくがい}{温度|おんど}センサーが{付|つ}いています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför passar nattsänkning inte så bra med golvvärme?",
+    "focus": "usage",
+    "promptSv": "Vilket läge ska man välja när man åker bort länge på vintern?",
     "options": [
-     "Golvvärme använder ingen el",
-     "Golvvärme finns bara i badrummet",
-     "Golvvärme tar lång tid att bli varm",
-     "Golvvärme har ingen termostat"
+     "Nattsänkning",
+     "Överhettning",
+     "Frostskydd",
+     "Utegivare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Golvvärme är trög, säger Lars. Det tar flera timmar innan golvet blir varmt …",
-    "explanationJa": "{床暖房|ゆかだんぼう}は{反応|はんのう}が{遅|おそ}く、{床|ゆか}が{暖|あたた}まるまで{何時間|なんじかん}もかかるからです。"
+    "explanationSv": "Den som åker bort länge på vintern kan ställa termostaten på frostskydd.",
+    "explanationJa": "{冬|ふゆ}に{長|なが}く{家|いえ}を{空|あ}けるときは、サーモスタットを{凍結|とうけつ}{防止|ぼうし}に{設定|せってい}できます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Enligt Lars sparar man ungefär fem procent av energin till värmen för varje grad man sänker.",
-    "correct": true,
-    "explanationSv": "Om ni sänker med en grad sparar ni ungefär fem procent av energin till värmen.",
-    "explanationJa": "1{度|ど}{下|さ}げると、{暖房|だんぼう}のエネルギーが{約|やく}5パーセント{節約|せつやく}できます。"
+    "focus": "inference",
+    "promptSv": "Varför är det bra att värmen ökar redan innan det blir kallt inne?",
+    "options": [
+     "Termostaten går annars sönder",
+     "Bimetallen behöver vila",
+     "Ett hus tar lång tid att värma upp",
+     "Elen är billigare på natten"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det är viktigt eftersom ett hus är trögt: det tar lång tid innan en ändring ute märks inne, och lika lång tid innan värmen hinner ikapp.",
+    "explanationJa": "{家|いえ}は{反応|はんのう}が{遅|おそ}いので、これは{大切|たいせつ}です。{外|そと}の{変化|へんか}が{中|なか}に{伝|つた}わるまでに{長|なが}い{時間|じかん}がかかり、{暖房|だんぼう}が{追|お}いつくまでにも{同|おな}じくらいかかります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Bimetallen i strykjärnet böjer sig när den blir kall.",
+    "statementSv": "Med frostskydd blir det ungefär lika varmt som vanligt i huset.",
     "correct": false,
-    "explanationSv": "När den blir varm böjer den sig och bryter strömmen.",
-    "explanationJa": "バイメタルは{温|あたた}まると{曲|ま}がります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om man sänker temperaturen inomhus med en grad minskar energin till uppvärmningen med ungefär fem procent.",
-    "source": "Energimyndigheten, råd om uppvärmning och inomhustemperatur",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "explanationSv": "Då hålls bara några få grader värme i huset, men tillräckligt för att rören inte ska frysa sönder.",
+    "explanationJa": "そのとき{家|いえ}の{中|なか}は{数度|すうど}の{暖|あたた}かさしか{保|たも}たれませんが、{管|かん}が{凍|こお}って{壊|こわ}れない{程度|ていど}には{十分|じゅうぶん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om temperaturen hemma och om hur ni styr värmen.",
+  "scenarioSv": "Ni pratar om värme och temperatur hemma.",
   "discussionPoints": [
-   "Vilken temperatur tycker du är lagom inomhus, på dagen och på natten?",
-   "Har ni termostater på elementen där du bor? Brukar du ändra dem?",
-   "Hur värmer man hus i Japan, och hur skiljer det sig från Sverige?",
-   "Vad gör du för att elräkningen inte ska bli för hög på vintern?"
+   "Vilken temperatur har du hemma på natten?",
+   "Har du en termostat som du kan styra med mobilen?",
+   "Skulle du vilja ha nattsänkning? Varför eller varför inte?",
+   "Vad gör man med värmen i ett hus i Japan när man åker bort på vintern?"
   ]
  },
  "standard": 2

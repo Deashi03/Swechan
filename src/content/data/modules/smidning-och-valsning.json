@@ -1,19 +1,20 @@
 {
  "id": "m.smidning-och-valsning",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Smidning och valsning",
  "titleJa": "{鍛造|たんぞう}と{圧延|あつえん}",
- "descriptionSv": "Hur fast metall formas när den är varm: hur en smed arbetar vid ässjan och städet, hur ett stålverk valsar göt till plåt och balkar, och hur man talar om skillnaden mellan hantverk och industri.",
- "descriptionJa": "{熱|あつ}くした{固体|こたい}の{金属|きんぞく}の{形|かたち}を{変|か}える{方法|ほうほう}：{火床|ほど}と{金床|かなとこ}での{鍛冶屋|かじや}の{仕事|しごと}、{製鋼所|せいこうじょ}でインゴットを{板|いた}や{梁|はり}に{圧延|あつえん}するしくみ、そして{手仕事|てしごと}と{工業|こうぎょう}の{違|ちが}いの{話|はな}し{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur man formar metall genom smidning och valsning, och hur det skiljer sig från gjutning.",
+ "descriptionJa": "{鍛造|たんぞう}と{圧延|あつえん}で{金属|きんぞく}の{形|かたち}をどう{作|つく}るか、そしてそれが{鋳造|ちゅうぞう}とどう{違|ちが}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T04",
  "tags": [
   "teknik",
-  "tillverkning",
-  "metall"
+  "material"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.materialprovning"
+ ],
  "related": [],
  "recommendedOrder": 4010.6254,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från smedjan till valsverket",
+  "titleSv": "Att forma metall utan att smälta den",
   "paragraphs": [
-   "Omar gör sin praktik hos en smed i Dalarna. Smedjan ligger i en gammal lada vid en sjö. Där tillverkar smeden grindar och staket av smidesjärn.",
-   "Varje morgon tänder Omar eld i ässjan. Han lägger en stång av järn i elden tills den blir glödhet. Sedan lägger smeden stången på städet och slår med hammaren. Smidning kräver både styrka och tålamod. – Järn är formbart när det är varmt, säger smeden. Men man måste smida snabbt, innan det svalnar.",
-   "En dag åker de till ett stort stålverk i Dalarna. Där är allt mycket större. Stora göt av stål värms upp och körs genom valsverket. Mellan tunga cylindrar valsar man stålet tunnare och tunnare, tills det blir plåt. I en annan hall smider en stor press heta delar till lastbilar.",
-   "– Plåten blir till bilar, kylskåp och tak, säger guiden. I andra valsverk gör man balkar till hus och broar.",
-   "På tåget hem tänker Omar på skillnaden. – I smedjan gör vi en grind i taget, säger han. Här gör de flera tusen ton plåt varje dag. Smeden skrattar: – Men min grind håller i hundra år."
+   "Det finns två huvudsakliga sätt att ge metall en form. Det ena är att smälta den och hälla den i en form. Det andra är att forma metallen när den är fast men varm. Det kallas smidning, och det är ett av människans äldsta hantverk.",
+   "I en gammal smedja värms metallen i ässjan, en öppen eld där smeden blåser in luft så att kolen blir mycket heta. När en stång av järn har blivit röd och mjuk lägger smeden den på städet, ett tungt block av järn. Sedan slår han på den med hammaren tills den får rätt form. Så har smeder i tusentals år smitt yxor, knivar och spikar. I dag smider många hantverkare grindar, staket och ljusstakar av smidesjärn.",
+   "Smidning gör metallen starkare än gjutning, eftersom slagen pressar ihop materialet. Därför smids många delar som måste tåla stora krafter, till exempel delar till bilar och verktyg. I industrin görs smidningen nästan alltid av stora maskiner som pressar metallen.",
+   "Ett annat sätt att forma fast metall är att valsa den. Då går metallen mellan två tunga cylindrar som snurrar, ungefär som när man kavlar ut en deg. För varje gång blir metallen tunnare och längre.",
+   "I ett stålverk gjuter man först stora block av stål. Ett sådant göt värms upp och skickas sedan in i ett valsverk. Valsverket kan vara hundratals meter långt, och det glödheta stålet åker genom flera par av cylindrar. Det som kommer ut i andra änden kan vara plåt till bilar, stänger till byggen eller spår till järnvägen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var gör Omar sin praktik?",
+    "promptSv": "Var värms metallen i en gammal smedja?",
     "options": [
-     "Hos en smed i Dalarna",
-     "På ett stålverk",
-     "På en bilfabrik",
-     "I en affär för verktyg"
+     "I valsverket",
+     "I ässjan",
+     "På städet",
+     "I göten"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Omar gör sin praktik hos en smed i Dalarna.",
-    "explanationJa": "オマルはダーラナ{地方|ちほう}の{鍛冶屋|かじや}で{実習|じっしゅう}をしています。"
+    "correctIndex": 1,
+    "explanationSv": "I en gammal smedja värms metallen i ässjan, en öppen eld där smeden blåser in luft så att kolen blir mycket heta.",
+    "explanationJa": "{古|ふる}い{鍛冶場|かじば}では、{金属|きんぞく}は{火床|ほど}で{熱|ねっ}せられます。{火床|ほど}は{開|ひら}いた{火|ひ}で、{鍛冶屋|かじや}が{空気|くうき}を{送|おく}り{込|こ}んで{炭|すみ}をとても{熱|あつ}くします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var lägger Omar järnet för att värma det?",
-    "options": [
-     "I vattnet",
-     "På städet",
-     "I valsverket",
-     "I ässjan"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Han lägger en stång av järn i elden tills den blir glödhet.",
-    "explanationJa": "{鉄|てつ}の{棒|ぼう}を{火床|ほど}の{火|ひ}に{入|い}れて{熱|ねっ}します。"
+    "statementSv": "Vid smidning smälter man metallen först.",
+    "correct": false,
+    "explanationSv": "Det andra är att forma metallen när den är fast men varm.",
+    "explanationJa": "もう{一|ひと}つは、{金属|きんぞく}を{固体|こたい}のまま{熱|あつ}くして{形|かたち}を{作|つく}る{方法|ほうほう}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste man smida snabbt?",
+    "focus": "usage",
+    "promptSv": "Vad gör man när man valsar metall?",
     "options": [
-     "Smeden har ont om tid",
-     "Hammaren blir varm",
-     "Kunderna väntar",
-     "Järnet blir svårt att forma när det svalnar"
+     "Slår på den med en hammare",
+     "Häller den i en form",
+     "Lägger den i ässjan",
+     "Låter den gå mellan två cylindrar som snurrar"
     ],
     "correctIndex": 3,
-    "explanationSv": "Järn är formbart när det är varmt … Men man måste smida snabbt, innan det svalnar.",
-    "explanationJa": "{冷|さ}めると{鉄|てつ}の{形|かたち}を{変|か}えにくくなるからです。"
+    "explanationSv": "Då går metallen mellan två tunga cylindrar som snurrar, ungefär som när man kavlar ut en deg.",
+    "explanationJa": "そのとき{金属|きんぞく}は、{回転|かいてん}する{二本|にほん}の{重|おも}いロールの{間|あいだ}を{通|とお}ります。ちょうどめん{棒|ぼう}で{生地|きじ}をのばすようなものです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I valsverket blir stålet tjockare och tjockare.",
-    "correct": false,
-    "explanationSv": "Mellan tunga cylindrar valsar man stålet tunnare och tunnare, tills det blir plåt. I en annan hall smider en stor press heta delar till lastbilar.",
-    "explanationJa": "{鋼|はがね}はだんだん{薄|うす}くなり、{板|いた}になります。"
+    "focus": "inference",
+    "promptSv": "Varför smids många delar till bilar?",
+    "options": [
+     "Smidning gör metallen starkare",
+     "Smidning är det billigaste sättet",
+     "Bilar får inte ha delar av gjutjärn",
+     "Smidningen görs alltid för hand"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Smidning gör metallen starkare än gjutning, eftersom slagen pressar ihop materialet.",
+    "explanationJa": "たたくことで{材料|ざいりょう}が{押|お}し{固|かた}められるので、{鍛造|たんぞう}は{鋳造|ちゅうぞう}よりも{金属|きんぞく}を{強|つよ}くします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Smeden tycker att hans grindar är bättre än plåten från stålverket eftersom de håller länge.",
+    "statementSv": "Ett göt är ett mellansteg innan stålet blir plåt eller stänger.",
     "correct": true,
-    "explanationSv": "Smeden skrattar: – Men min grind håller i hundra år.",
-    "explanationJa": "{鍛冶屋|かじや}は、{自分|じぶん}の{門|もん}が{長|なが}もちすることを{誇|ほこ}りに{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Dalarna finns stålverk som valsar stål till plåt (SSAB i Borlänge).",
-    "source": "SSAB, information om produktionsorterna",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "Ett sådant göt värms upp och skickas sedan in i ett valsverk.",
+    "explanationJa": "そのようなインゴットは{加熱|かねつ}されてから、{圧延|あつえん}{工場|こうじょう}に{送|おく}られます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hantverk och industri, och om saker som är gjorda av järn och stål.",
+  "scenarioSv": "Ni pratar om hantverk och industri med metall.",
   "discussionPoints": [
-   "Har du sett en smed arbeta? Hur såg det ut?",
-   "Vilka saker av plåt eller stål använder du varje dag?",
-   "Vad tycker du är bäst: en sak som är gjord för hand eller en sak från en fabrik?",
-   "Skulle du vilja göra praktik i en smedja eller på ett stålverk?"
+   "Har du sett en smed arbeta? Var?",
+   "Vilka saker av metall har du hemma som kanske är smidda?",
+   "Skulle du vilja lära dig ett gammalt hantverk? Vilket?",
+   "Vilka kända hantverk med metall finns i Japan?"
   ]
  },
  "standard": 2

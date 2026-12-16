@@ -1,19 +1,20 @@
 {
  "id": "m.formsprutning",
  "contentVersion": 9,
- "updatedAt": "2026-12-03",
- "titleSv": "Formsprutning",
- "titleJa": "{射出成形|しゃしゅつせいけい}",
- "descriptionSv": "Hur plastsaker tillverkas: hur granulat smälts och trycks in i en form, varför formen måste göras med stor precision, hur en kort cykeltid gör massproduktion möjlig och hur man diskuterar plast, engångsartiklar och återvinning.",
- "descriptionJa": "プラスチック{製品|せいひん}の{作|つく}り{方|かた}：ペレットを{溶|と}かして{型|かた}に{押|お}しこむしくみ、{型|かた}に{高|たか}い{精度|せいど}が{必要|ひつよう}な{理由|りゆう}、{短|みじか}いサイクルタイムで{大量生産|たいりょうせいさん}ができること、そしてプラスチック、{使|つか}い{捨|す}て{用品|ようひん}、リサイクルについての{話|はな}し{方|かた}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Formsprutning och 3D-skrivare",
+ "titleJa": "{射出成形|しゃしゅつせいけい}と3Dプリンター",
+ "descriptionSv": "Lär dig förklara hur saker av plast tillverkas i stora mängder och när en 3D-skrivare passar bättre.",
+ "descriptionJa": "プラスチック{製品|せいひん}がどのように{大量|たいりょう}に{作|つく}られるか、そして3Dプリンターのほうが{向|む}いているのはどんなときかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T04",
  "tags": [
   "teknik",
-  "tillverkning",
-  "plast"
+  "industri"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.frasning-och-svarvning"
+ ],
  "related": [],
  "recommendedOrder": 4010.627,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag på plastfabriken",
+  "titleSv": "Hur plastsaker blir till",
   "paragraphs": [
-   "Lena arbetar som verktygsmakare på en plastfabrik i Småland. En dag får hennes son Albin, som är tio år, följa med till jobbet.",
-   "Först visar Lena en säck med granulat. – Det här är plast, säger hon. Kornen smälter i maskinen, och sedan trycks plasten in i en form genom ett munstycke, med mycket högt tryck. Det kallas formsprutning.",
-   "Formen är gjord av stål och har två halvor. Inuti finns ett hålrum som har samma form som den färdiga saken. – Det är jag som gör formarna, säger Lena stolt. När plasten har svalnat öppnas formen, och en färdig sak faller ut. Plasten krymper lite när den svalnar, så hålrummet måste vara lite större.",
-   "Maskinen gör ett lock till en flaska på tolv sekunder. Med den cykeltiden kan fabriken massproducera flera miljoner lock varje år. – Det här är massproduktion, och det är därför plast är så billig, säger Lena.",
-   "Albin tittar på en låda med byggklossar. – Är de också gjorda så här? frågar han. – Ja, svarar Lena. Byggklossar och lock är gjorda av termoplast, som går att smälta igen. Härdplast går inte att smälta om. I dag är flera engångsartiklar av plast förbjudna, och fler kunder vill ha saker som går att återvinna."
+   "Nästan alla saker av plast omkring oss har gjorts på samma sätt: genom formsprutning. Lock till flaskor, leksaker och många delar i bilar tillverkas så.",
+   "Plasten kommer till fabriken som granulat, alltså små korn som är lätta att hälla och väga. I maskinen smälts kornen och trycks med högt tryck in i en form av stål. Inne i formen finns ett hålrum som har exakt samma form som den färdiga saken. Plasten svalnar, formen öppnas och saken faller ut. Sedan börjar allt om.",
+   "Tiden för ett helt varv kallas cykeltid. För ett enkelt lock kan den vara bara några sekunder. Därför passar formsprutning när man vill massproducera, alltså tillverka mycket stora mängder likadana saker. En byggkloss för barn kan tillverkas i miljontals exemplar som passar exakt ihop.",
+   "Formen är däremot dyr. Den görs av en verktygsmakare, som fräser och slipar stålet med mycket hög precision. En liten miss i formen syns på varje sak som maskinen tillverkar. Därför lönar det sig bara att göra en form när man ska tillverka många saker.",
+   "Den som bara behöver en enda sak kan i stället använda en 3D-skrivare. Den smälter ett filament, en lång tråd av plast, och bygger saken lager för lager. Det tar mycket längre tid, men man behöver ingen dyr form. Billig massproduktion har också en baksida. Många engångsartiklar av plast, som sugrör och muggar, används bara en gång och blir sedan sopor. Därför har EU förbjudit flera av dem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad arbetar Lena som?",
+    "promptSv": "I vilken form kommer plasten till fabriken?",
     "options": [
-     "Verktygsmakare",
-     "Lärare",
-     "Försäljare",
-     "Kock"
+     "Som filament",
+     "Som byggklossar",
+     "Som granulat",
+     "Som färdiga lock"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Lena arbetar som verktygsmakare på en plastfabrik i Småland.",
-    "explanationJa": "レーナはプラスチック{工場|こうじょう}で{金型|かながた}{職人|しょくにん}として{働|はたら}いています。"
+    "correctIndex": 2,
+    "explanationSv": "Plasten kommer till fabriken som granulat, alltså små korn som är lätta att hälla och väga.",
+    "explanationJa": "プラスチックは、{注|そそ}いだり{量|はか}ったりしやすい{小|ちい}さな{粒|つぶ}、つまりペレットとして{工場|こうじょう}に{届|とど}きます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad finns i säcken som Lena visar?",
-    "options": [
-     "Granulat av plast",
-     "Sand",
-     "Färdiga lock",
-     "Byggklossar"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Först visar Lena en säck med granulat. – Det här är plast, säger hon.",
-    "explanationJa": "{袋|ふくろ}にはプラスチックのペレットが{入|はい}っています。"
+    "statementSv": "Hålrummet i formen har samma form som den färdiga saken.",
+    "correct": true,
+    "explanationSv": "Inne i formen finns ett hålrum som har exakt samma form som den färdiga saken.",
+    "explanationJa": "{型|かた}の{中|なか}には、{完成品|かんせいひん}とまったく{同|おな}じ{形|かたち}の{空洞|くうどう}があります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste hålrummet vara lite större än den färdiga saken?",
+    "focus": "usage",
+    "promptSv": "Vad kallas tiden för ett helt varv i maskinen?",
     "options": [
-     "Maskinen är gammal",
-     "Kunden vill ha stora lock",
-     "Plasten krymper när den svalnar",
-     "Formen är gjord av stål"
+     "Hålrum",
+     "Formsprutning",
+     "Precision",
+     "Cykeltid"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Plasten krymper lite när den svalnar, så hålrummet måste vara lite större.",
-    "explanationJa": "プラスチックは{冷|さ}めると{少|すこ}し{縮|ちぢ}むからです。"
+    "correctIndex": 3,
+    "explanationSv": "Tiden för ett helt varv kallas cykeltid.",
+    "explanationJa": "ひと{回|まわ}りの{作業|さぎょう}にかかる{時間|じかん}をサイクルタイムと{言|い}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det tar tolv minuter att göra ett lock.",
-    "correct": false,
-    "explanationSv": "Maskinen gör ett lock till en flaska på tolv sekunder.",
-    "explanationJa": "12{分|ふん}ではなく、12{秒|びょう}です。"
+    "focus": "inference",
+    "promptSv": "När är en 3D-skrivare bättre än formsprutning?",
+    "options": [
+     "När man behöver miljontals saker",
+     "När cykeltiden ska vara kort",
+     "När man bara behöver en enda sak",
+     "När man vill göra engångsartiklar"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den som bara behöver en enda sak kan i stället använda en 3D-skrivare.",
+    "explanationJa": "{一|ひと}つだけ{必要|ひつよう}な{人|ひと}は、{代|か}わりに3Dプリンターを{使|つか}うことができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lena menar att termoplast är lättare att återvinna än härdplast.",
-    "correct": true,
-    "explanationSv": "Byggklossar och lock är gjorda av termoplast, som går att smälta igen. Härdplast går inte att smälta om.",
-    "explanationJa": "{熱可塑性|ねつかそせい}プラスチックはもう{一度|いちど}{溶|と}かせるので、リサイクルしやすいです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sedan 2021 är det förbjudet att sälja flera engångsartiklar av plast i EU, till exempel bestick, tallrikar och sugrör.",
-    "source": "EU:s direktiv om engångsplast (2019/904); Naturvårdsverket",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "statementSv": "Formsprutning har bara fördelar.",
+    "correct": false,
+    "explanationSv": "Billig massproduktion har också en baksida.",
+    "explanationJa": "{安|やす}い{大量生産|たいりょうせいさん}には{悪|わる}い{面|めん}もあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker av plast och om massproduktion.",
+  "scenarioSv": "Ni pratar om plast, tillverkning och miljö.",
   "discussionPoints": [
-   "Vilka saker av plast använder du varje dag?",
-   "Har du lekt med byggklossar? Vad byggde du?",
-   "Är det bra eller dåligt att saker är billiga för att de massproduceras?",
-   "Vilka engångsartiklar skulle du kunna sluta använda?"
+   "Hur många saker av plast har du omkring dig just nu?",
+   "Har du använt en 3D-skrivare? Vad gjorde du?",
+   "Vilka engångsartiklar använder du, och vilka kan du sluta med?",
+   "Är massproducerade saker sämre än saker gjorda för hand, tycker du?"
   ]
  },
  "standard": 2

@@ -1,19 +1,20 @@
 {
  "id": "m.signalsystem",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Signalsystem",
- "titleJa": "{信号|しんごう}システム",
- "descriptionSv": "Du lär dig att förklara hur signaler och ATC hjälper lokföraren att köra säkert, och att förstå nyheter om tillbud och fel i signalsystemet.",
- "descriptionJa": "{信号|しんごう}やATCが、{運転士|うんてんし}が{安全|あんぜん}に{運転|うんてん}するのをどのように{助|たす}けているかを{説明|せつめい}できるようになります。{信号|しんごう}システムの{故障|こしょう}や、{事故|じこ}になりかけた{出来事|できごと}についてのニュースもわかるようになります。",
+ "titleJa": "{鉄道|てつどう}の{信号|しんごう}システム",
+ "descriptionSv": "Lär dig förklara hur signaler och automatiska system hindrar tåg från att krocka.",
+ "descriptionJa": "{信号|しんごう}や{自動|じどう}システムが、{列車|れっしゃ}の{衝突|しょうとつ}をどのように{防|ふせ}いでいるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T03",
  "tags": [
-  "järnväg",
-  "fordon",
-  "säkerhet"
+  "teknik",
+  "järnväg"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tagbromsar"
+ ],
  "related": [],
  "recommendedOrder": 4210.626200000001,
  "words": [
@@ -59,13 +60,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Signaler längs spåret",
+  "titleSv": "Hur tågen håller avstånd",
   "paragraphs": [
-   "Lars är lokförare och har kört tåg i tjugo år. I dag berättar han för en grupp elever hur signalerna fungerar. – Spåret är delat i blocksträckor. På varje blocksträcka får det bara finnas ett tåg i taget, och mellan två blocksträckor står en signal.",
-   "– Grönt ljus betyder att jag får köra, och en stoppsignal betyder att jag måste stanna. Men ett tåg kan inte stanna snabbt. Därför finns det en försignal en bit före. Den visar vad nästa signal kommer att visa, så att jag hinner bromsa.",
-   "– Tåget har också ATC, som hela tiden övervakar hastigheten. Mellan rälsen sitter baliser, och när tåget passerar dem, får det information om signalerna. Om jag kör för fort, varnar ATC:n. Då måste jag kvittera varningen med en knapp. Annars tvångsbromsar ATC:n tåget.",
-   "– Ibland blir det signalfel. Då visar signalerna stopp, och jag får vänta tills trafikledaren ger mig lov att köra. Före en plankorsning signalerar jag med tyfonen, så att alla hör att tåget kommer.",
-   "Förra året läste Lars om ett tillbud: ett godståg körde förbi en stoppsignal, men ATC:n stoppade tåget innan något hände. – Därför är ATC så viktig, säger han. I framtiden ska den ersättas av ett nytt system som är gemensamt för hela Europa."
+   "Ett tåg kan inte stanna lika snabbt som en bil. Ett snabbt tåg kan behöva mer än en kilometer för att stanna helt. Därför räcker det inte att föraren tittar framåt. Järnvägen har ett eget signalsystem som håller tågen på säkert avstånd från varandra.",
+   "Spåret är uppdelat i blocksträckor. På varje blocksträcka får det bara finnas ett tåg i taget. När ett tåg kör in på en blocksträcka visar signalen före den en stoppsignal för nästa tåg. Först när det första tåget har lämnat blocksträckan blir signalen grön igen.",
+   "Eftersom bromssträckan är så lång står det en försignal en bit före huvudsignalen. Den visar i förväg vad nästa signal kommer att visa, så att föraren hinner bromsa i god tid.",
+   "Människor kan ändå göra misstag. Därför har svenska tåg ATC, ett system som hela tiden övervakar hastigheten. Mitt i spåret ligger baliser, små lådor som skickar information till tåget när det kör förbi. Om föraren får en varning måste hon kvittera den med en knapp. Om hon inte gör det, eller om tåget kör för fort mot en stoppsignal, kommer ATC att tvångsbromsa tåget.",
+   "Varje tåg har ett tågnummer, så att trafikledningen kan hålla ordning på alla tåg. Föraren kan också signalera till människor utanför tåget. Före en plankorsning eller när någon går nära spåret ger föraren en signal med tyfonen, tågets starka horn."
   ],
   "questions": [
    {
@@ -76,78 +77,70 @@
     "options": [
      "Två",
      "Tre",
-     "Så många som det får plats",
+     "Hur många som helst",
      "Ett"
     ],
     "correctIndex": 3,
-    "explanationSv": "Lars säger att det bara får finnas ett tåg i taget på varje blocksträcka.",
-    "explanationJa": "1つの{閉塞区間|へいそくくかん}には、{一度|いちど}に1{本|ぽん}の{列車|れっしゃ}しか{入|はい}れません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför finns det en försignal före stoppsignalen?",
-    "options": [
-     "Så att resenärerna vet var de ska gå av",
-     "Så att tåget kan byta spår",
-     "Så att trafikledaren ser tåget",
-     "Så att föraren hinner bromsa"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Ett tåg kan inte stanna snabbt, och försignalen visar vad nästa signal kommer att visa.",
-    "explanationJa": "{列車|れっしゃ}はすぐに{止|と}まれないので、{遠方信号機|えんぽうしんごうき}で{前|まえ}もって{知|し}らせます。"
+    "explanationSv": "På varje blocksträcka får det bara finnas ett tåg i taget.",
+    "explanationJa": "それぞれの{閉塞区間|へいそくくかん}には、{一度|いちど}に1{本|ぽん}の{列車|れっしゃ}しか{入|はい}れません。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Baliserna sitter mellan rälsen.",
-    "correct": true,
-    "explanationSv": "Texten säger att baliserna sitter mellan rälsen.",
-    "explanationJa": "{地上子|ちじょうし}はレールの{間|あいだ}にあります。"
+    "statementSv": "Föraren ska stanna vid försignalen.",
+    "correct": false,
+    "explanationSv": "Den visar i förväg vad nästa signal kommer att visa, så att föraren hinner bromsa i god tid.",
+    "explanationJa": "{遠方信号機|えんぽうしんごうき}は{次|つぎ}の{信号|しんごう}が{何|なに}を{示|しめ}すかを{前|まえ}もって{知|し}らせるので、{運転士|うんてんし}は{早|はや}めにブレーキをかけられます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad måste föraren göra när hon får en varning från ATC?",
+    "options": [
+     "Kvittera den med en knapp",
+     "Ge signal med tyfonen",
+     "Byta tågnummer",
+     "Stanna vid försignalen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om föraren får en varning måste hon kvittera den med en knapp.",
+    "explanationJa": "{運転士|うんてんし}は{警告|けいこく}を{受|う}けたら、ボタンで{確認|かくにん}しなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad händer om Lars inte kvitterar varningen?",
+    "focus": "inference",
+    "promptSv": "Varför behövs ATC, fast det finns signaler?",
     "options": [
-     "ATC:n tvångsbromsar tåget",
-     "Tåget kör vidare som vanligt",
-     "Trafikledaren ringer honom",
-     "Tyfonen börjar låta"
+     "Signalerna syns aldrig",
+     "Baliserna behöver ström",
+     "Tågen har inga bromsar",
+     "Människor kan göra misstag"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Lars säger att ATC:n tvångsbromsar tåget om han inte kvitterar.",
-    "explanationJa": "{確認|かくにん}しないと、ATCが{自動|じどう}でブレーキをかけます。"
+    "correctIndex": 3,
+    "explanationSv": "Människor kan ändå göra misstag.",
+    "explanationJa": "それでも、{人間|にんげん}は{間違|まちが}いをすることがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vid tillbudet krockade godståget med ett annat tåg.",
+    "statementSv": "Föraren kan se baliserna och läsa vad de säger.",
     "correct": false,
-    "explanationSv": "ATC:n stoppade tåget innan något hände.",
-    "explanationJa": "ATCが{列車|れっしゃ}を{止|と}めたので、{何|なに}も{起|お}こりませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "ATC (automatisk tågkontroll) övervakar tågets hastighet och bromsar tåget automatiskt om föraren inte gör det, och systemet ska på sikt ersättas av det europeiska signalsystemet ERTMS.",
-    "source": "Trafikverket, ”ATC” och ”ERTMS”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "explanationSv": "Mitt i spåret ligger baliser, små lådor som skickar information till tåget när det kör förbi.",
+    "explanationJa": "{線路|せんろ}の{真|ま}ん{中|なか}には{地上子|ちじょうし}があり、{列車|れっしゃ}が{通|とお}るときに{情報|じょうほう}を{列車|れっしゃ}に{送|おく}る{小|ちい}さな{箱|はこ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet på järnvägen och om hur signaler hjälper föraren.",
+  "scenarioSv": "Ni pratar om säkerhet i trafiken och på järnvägen.",
   "discussionPoints": [
-   "Vilka signaler ser du när du åker tåg eller kör bil?",
-   "Tycker du att det är bra att ett system kan bromsa tåget automatiskt? Varför?",
-   "Skulle du vilja arbeta som lokförare? Vad verkar svårt?",
-   "Har du läst om något tillbud i trafiken på sistone?"
+   "Känner du dig säker när du åker tåg? Varför?",
+   "Vad skulle du göra om du såg någon gå på spåret?",
+   "Tycker du att tåg borde köra helt utan förare i framtiden?",
+   "Hur skiljer sig signalerna i trafiken i Sverige och i Japan?"
   ]
  },
  "standard": 2

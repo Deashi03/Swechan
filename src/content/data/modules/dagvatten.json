@@ -1,19 +1,20 @@
 {
  "id": "m.dagvatten",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Dagvatten",
- "titleJa": "{雨水|あまみず}の{排水|はいすい}",
- "descriptionSv": "Du lär dig vart regnvattnet tar vägen i en stad, varför kraftigt regn kan ge översvämningar i källare och vad kommuner och husägare kan göra för att ta hand om vattnet.",
- "descriptionJa": "{町|まち}の{雨水|あまみず}がどこへ{流|なが}れていくのか、なぜ{激|はげ}しい{雨|あめ}で{地下室|ちかしつ}が{浸水|しんすい}することがあるのか、そして{市|し}や{家|いえ}の{持|も}ち{主|ぬし}が{水|みず}にどう{対処|たいしょ}できるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Dagvatten och slam",
+ "titleJa": "{雨水|あまみず}と{下水汚泥|げすいおでい}",
+ "descriptionSv": "Lär dig förklara vad som händer med slammet från reningsverket och hur en stad kan ta hand om regnvatten.",
+ "descriptionJa": "{下水処理場|げすいしょりじょう}の{汚泥|おでい}がどうなるか、そして{町|まち}が{雨水|あまみず}をどう{処理|しょり}できるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "vatten",
-  "klimat",
-  "infrastruktur"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.reningsverk"
+ ],
  "related": [],
  "recommendedOrder": 4110.6282,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Efter skyfallet",
+  "titleSv": "Vatten som staden måste ta hand om",
   "paragraphs": [
-   "En eftermiddag i augusti kom ett skyfall över staden. På en timme föll mer än 50 millimeter regn. Stora vattenmassor rann längs gatorna, och vattnet i rännstenen gick nästan upp till trottoaren.",
-   "Många fick källaröversvämning, bland annat Omar. Vattnet kom upp genom golvbrunnen. – Gatubrunnarna kunde inte ta emot allt vatten, förklarar Maria, som arbetar med dagvatten på kommunen.",
-   "Hon berättar att staden har många hårdgjorda ytor: gator, parkeringar och tak. Där blir avrinningen snabb. Från varje stuprör rinner vattnet rakt ner i ledningarna. I parker och på annan genomsläpplig mark kan regnet i stället infiltrera.",
-   "Nu bygger kommunen regnbäddar längs gatorna och gröna tak på skolorna. I utkanten av staden finns en ny dagvattendamm. Den fördröjer vattnet, så att ledningarna inte blir fulla så snabbt. Utanför staden tar diken hand om en stor del av vattnet.",
-   "Omar har låtit installera en backventil. – Om det blir ett skyfall igen kan vattnet inte komma in, säger han. Försäkringen betalade det mesta av skadorna, men han fick själv betala en del."
+   "En stad måste ta hand om två sorters vatten: avloppsvatten från hus och regnvatten från gator och tak. Båda kan ställa till problem om man inte tar hand om dem rätt.",
+   "I reningsverket blir det mycket slam kvar, en tjock och blöt massa av smuts och bakterier. Slammet pumpas till en rötkammare, en stor sluten behållare utan luft. Där bryter bakterier ner slammet, och det bildas biogas som kan användas som bränsle till bussar. Ett problem som reningsverken ännu inte har löst helt är läkemedelsrester. Små mängder av mediciner följer med vattnet ut i sjöar och hav, där de kan skada fiskar.",
+   "Regnvatten som rinner av gator och tak kallas dagvatten. I naturen sjunker det mesta av regnet ner i marken. I staden är marken till stor del hårdgjord, täckt av asfalt, sten och betong. Där kan vattnet inte infiltrera, utan det blir en snabb avrinning. Vattnet rinner längs rännstenen och ner i en gatubrunn, och därifrån vidare i ledningar.",
+   "Vid kraftiga regn hinner ledningarna inte ta emot allt vatten, och då kan vattnet stiga på gator och rinna in i källare. Ju mer av staden som är hårdgjord, desto större blir problemet.",
+   "Därför försöker många kommuner göra mer av marken genomsläpplig, så att vattnet kan sjunka ner där det faller. Ett sätt är att bygga regnbäddar. En regnbädd ser ut som ett vanligt ställe med blommor och buskar, men den ligger lite lägre än marken runt omkring. Där samlas regnet från gatan, och växterna och jorden tar hand om det."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket regn föll på en timme?",
+    "promptSv": "Vad bildas när bakterier bryter ner slam i rötkammaren?",
     "options": [
-     "Mer än 50 millimeter",
-     "Ungefär 5 millimeter",
-     "En hel meter",
-     "Lika mycket som på ett år"
+     "Dagvatten",
+     "Läkemedelsrester",
+     "Biogas",
+     "Asfalt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "På en timme föll mer än 50 millimeter regn.",
-    "explanationJa": "{一時間|いちじかん}に{五十|ごじゅう}ミリ{以上|いじょう}の{雨|あめ}が{降|ふ}りました。"
+    "correctIndex": 2,
+    "explanationSv": "Där bryter bakterier ner slammet, och det bildas biogas som kan användas som bränsle till bussar.",
+    "explanationJa": "そこで{細菌|さいきん}が{汚泥|おでい}を{分解|ぶんかい}し、バスの{燃料|ねんりょう}に{使|つか}えるバイオガスができます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur kom vattnet in i Omars källare?",
-    "options": [
-     "Genom fönstret",
-     "Upp genom golvbrunnen",
-     "Genom taket",
-     "Från stupröret"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Vattnet kom upp genom golvbrunnen.",
-    "explanationJa": "{床|ゆか}の{排水口|はいすいこう}から{上|あ}がってきました。"
+    "statementSv": "Reningsverken tar redan bort alla läkemedelsrester.",
+    "correct": false,
+    "explanationSv": "Ett problem som reningsverken ännu inte har löst helt är läkemedelsrester.",
+    "explanationJa": "{下水処理場|げすいしょりじょう}がまだ{完全|かんぜん}には{解決|かいけつ}できていない{問題|もんだい}は、{残留医薬品|ざんりゅういやくひん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir avrinningen snabb i staden?",
+    "focus": "usage",
+    "promptSv": "Var rinner regnvattnet ner på gatan?",
     "options": [
-     "Det finns många hårdgjorda ytor",
-     "Det finns många diken",
-     "Regnbäddarna är fulla",
-     "Det regnar oftare i staden"
+     "I en rötkammare",
+     "I en gatubrunn",
+     "I en regnbädd under asfalten",
+     "I reningsverkets slam"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon berättar att staden har många hårdgjorda ytor: gator, parkeringar och tak. Där blir avrinningen snabb.",
-    "explanationJa": "{舗装|ほそう}された{面|めん}が{多|おお}いからです。"
+    "correctIndex": 1,
+    "explanationSv": "Vattnet rinner längs rännstenen och ner i en gatubrunn, och därifrån vidare i ledningar.",
+    "explanationJa": "{水|みず}は{側溝|そっこう}を{流|なが}れて{雨水|あまみず}ますに{入|はい}り、そこからさらに{管|かん}を{通|とお}っていきます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Dagvattendammen gör att ledningarna blir fulla snabbare.",
-    "correct": false,
-    "explanationSv": "Den fördröjer vattnet, så att ledningarna inte blir fulla så snabbt.",
-    "explanationJa": "{雨水調整池|うすいちょうせいち}は{管|かん}がすぐにいっぱいにならないようにします。"
+    "focus": "inference",
+    "promptSv": "Varför blir det mer avrinning i en stad än i naturen?",
+    "options": [
+     "Det regnar mer i staden",
+     "Marken är till stor del hårdgjord",
+     "Det finns fler regnbäddar",
+     "Slammet stoppar vattnet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I staden är marken till stor del hårdgjord, täckt av asfalt, sten och betong.",
+    "explanationJa": "{町|まち}では、{地面|じめん}の{大部分|だいぶぶん}がアスファルトや{石|いし}、コンクリートで{舗装|ほそう}されています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Omar vill skydda källaren mot nästa skyfall.",
+    "statementSv": "Regnbäddar gör att mindre vatten rinner ner i ledningarna vid kraftiga regn.",
     "correct": true,
-    "explanationSv": "Om det blir ett skyfall igen kan vattnet inte komma in, säger han.",
-    "explanationJa": "{次|つぎ}の{集中豪雨|しゅうちゅうごうう}に{備|そな}えて{逆止弁|ぎゃくしべん}をつけました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "SMHI kallar regn skyfall när det faller minst 50 millimeter på en timme eller minst 1 millimeter på en minut.",
-    "source": "SMHI, ”Skyfall”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Dagvatten leds ofta direkt till sjöar och vattendrag och renas då inte i reningsverket.",
-    "source": "Svenskt Vatten, ”Dagvatten”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "explanationSv": "Där samlas regnet från gatan, och växterna och jorden tar hand om det.",
+    "explanationJa": "そこに{道路|どうろ}からの{雨|あめ}が{集|あつ}まり、{植物|しょくぶつ}と{土|つち}がそれを{受|う}け{止|と}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kraftigt regn och om hur staden kan ta hand om vattnet.",
+  "scenarioSv": "Ni pratar om vatten i staden och hur man kan ta hand om det bättre.",
   "discussionPoints": [
-   "Har du varit med om ett skyfall? Vad hände?",
-   "Finns det många hårdgjorda ytor där du bor?",
-   "Vad tycker du om regnbäddar och gröna tak i staden?",
-   "Hur skyddar man hus mot kraftigt regn i Japan?"
+   "Har du varit med om en översvämning efter ett kraftigt regn?",
+   "Hur gör du med gamla mediciner som du inte behöver?",
+   "Vad tycker du om att göra biogas av slam?",
+   "Vad kan man göra i din stad för att mer regn ska sjunka ner i marken?"
   ]
  },
  "standard": 2

@@ -1,19 +1,20 @@
 {
  "id": "m.flygplanets-delar",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
- "titleSv": "Flygplanets delar",
- "titleJa": "{飛行機|ひこうき}の{各部|かくぶ}",
- "descriptionSv": "Du lär dig vad flygplanets olika delar heter, från nosen till stjärten, och kan följa med när en flygtekniker går runt ett plan och kontrollerar det.",
- "descriptionJa": "{機首|きしゅ}から{尾部|びぶ}まで、{飛行機|ひこうき}のいろいろな{部分|ぶぶん}の{名前|なまえ}を{学|まな}びます。{航空整備士|こうくうせいびし}が{飛行機|ひこうき}の{周|まわ}りを{歩|ある}いて{点検|てんけん}するときの{話|はなし}についていけるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "En runda runt flygplanet",
+ "titleJa": "{飛行機|ひこうき}のまわりを{点検|てんけん}する",
+ "descriptionSv": "Följ en tekniker runt ett flygplan före start och lär dig vad de olika delarna heter och gör.",
+ "descriptionJa": "{出発前|しゅっぱつまえ}に{飛行機|ひこうき}のまわりを{点検|てんけん}する{整備士|せいびし}について{行|い}き、それぞれの{部分|ぶぶん}の{名前|なまえ}と{働|はたら}きを{学|まな}びます。",
  "categoryId": "R07-A06-T04",
  "tags": [
-  "flyg",
   "teknik",
-  "fordon"
+  "transport"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.hoghastighetstag"
+ ],
  "related": [],
  "recommendedOrder": 4210.63,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En runda runt planet",
+  "titleSv": "En runda runt flygplanet",
   "paragraphs": [
-   "Kenji är 26 år och kommer från Japan. Han läser till flygtekniker och gör nu praktik i en hangar på Arlanda. Hans handledare heter Ingrid.",
-   "I hangaren står ett flygplan, ett stort passagerarplan. – Vi börjar med en runda runt hela planet, säger Ingrid. Hon pekar på den spetsiga nosen. Bakom den finns cockpiten, där piloterna sitter. Sedan kommer den långa flygkroppen med kabinen, och under golvet finns lastrummet för väskor.",
-   "De går ut under vingen. – Det mesta av bränslet finns i bränsletankar inne i vingarna, säger Ingrid. Planet har ett vingspann på 36 meter. Kenji tittar på landningsstället och räknar hjulen.",
-   "Längst bak står stjärtfenan högt upp. Ingrid visar sidrodret, som får nosen att svänga åt sidan, och höjdrodret, som får nosen att gå upp eller ner. Kenji kontrollerar att de rör sig fritt.",
-   "På kvällen landar ett fraktplan med paket från Tyskland. – Fraktplan har inga fönster i kabinen, säger Ingrid. Kenji är trött men glad. Han har lärt sig mer på en dag än på en hel vecka i skolan."
+   "Innan ett flygplan lyfter går en pilot eller en tekniker en runda runt hela planet. Det kallas ofta en yttre kontroll, och den följer samma ordning varje gång. Här följer vi en sådan runda runt ett vanligt passagerarplan.",
+   "Rundan börjar vid nosen. Där bakom ligger cockpiten, där piloterna sitter. Under nosen sitter ett av landningsställen, och teknikern tittar på hjulen och kontrollerar att inget läcker. Längre bak finns huvudhjulen, som bär det mesta av planets vikt vid landningen.",
+   "Sedan går man längs vingen ut till spetsen. På ett mellanstort plan är vingspannet ofta mellan 30 och 40 meter. Många vet inte att vingarna också fungerar som bränsletankar. Därför kontrollerar man att det inte droppar bränsle från undersidan.",
+   "Längst bak står stjärtfenan rakt upp. På den sitter sidrodret, som får nosen att svänga åt sidan. På de små vingarna nedanför sitter höjdrodret, som får nosen att gå upp eller ner. Båda måste kunna röra sig fritt.",
+   "Till sist tittar man på luckorna till lastrummet. Där ligger resenärernas väskor, men ofta också post och varor. Ett fraktplan har inga säten alls, utan hela planet är ett enda stort utrymme för last. När rundan är klar och allt ser bra ut, kan resenärerna börja gå ombord."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var gör Kenji praktik?",
+    "promptSv": "Var börjar rundan runt planet?",
     "options": [
-     "På ett kontor i Japan",
-     "I en hangar på Arlanda",
-     "På en flygskola i Tyskland",
-     "I en affär på flygplatsen"
+     "Vid stjärtfenan",
+     "Vid nosen",
+     "Vid lastrummet",
+     "Vid vingspetsen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han läser till flygtekniker och gör nu praktik i en hangar på Arlanda.",
-    "explanationJa": "アーランダ{空港|くうこう}の{格納庫|かくのうこ}で{実習|じっしゅう}をしています。"
+    "explanationSv": "Rundan börjar vid nosen.",
+    "explanationJa": "{点検|てんけん}は{機首|きしゅ}から{始|はじ}まります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var finns det mesta av bränslet?",
-    "options": [
-     "I lastrummet",
-     "I cockpiten",
-     "I tankar inne i vingarna",
-     "I stjärtfenan"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det mesta av bränslet finns i bränsletankar inne i vingarna, säger Ingrid.",
-    "explanationJa": "{燃料|ねんりょう}のほとんどは{翼|つばさ}の{中|なか}のタンクにあります。"
+    "statementSv": "På ett passagerarplan ligger en del av bränslet i vingarna.",
+    "correct": true,
+    "explanationSv": "Många vet inte att vingarna också fungerar som bränsletankar.",
+    "explanationJa": "{翼|つばさ}が{燃料|ねんりょう}タンクの{役目|やくめ}もしていることは、あまり{知|し}られていません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör höjdrodret?",
+    "focus": "usage",
+    "promptSv": "Vilken del får nosen att svänga åt sidan?",
     "options": [
-     "Det får nosen att gå upp eller ner",
-     "Det får nosen att svänga åt sidan",
-     "Det bromsar planet på marken",
-     "Det håller väskorna på plats"
+     "Höjdrodret",
+     "Landningsstället",
+     "Sidrodret",
+     "Lastrummet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… höjdrodret, som får nosen att gå upp eller ner.",
-    "explanationJa": "{昇降舵|しょうこうだ}は{機首|きしゅ}を{上|あ}げたり{下|さ}げたりします。"
+    "correctIndex": 2,
+    "explanationSv": "På den sitter sidrodret, som får nosen att svänga åt sidan.",
+    "explanationJa": "そこには{方向舵|ほうこうだ}がついていて、{機首|きしゅ}を{横|よこ}に{向|む}けます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Fraktplanet har många fönster i kabinen.",
-    "correct": false,
-    "explanationSv": "– Fraktplan har inga fönster i kabinen, säger Ingrid.",
-    "explanationJa": "{貨物機|かもつき}の{客室|きゃくしつ}には{窓|まど}がありません。"
+    "focus": "inference",
+    "promptSv": "Vad är skillnaden mellan ett fraktplan och ett passagerarplan?",
+    "options": [
+     "Fraktplanet har ingen cockpit",
+     "Fraktplanet saknar landningsställ",
+     "Fraktplanet har inga säten utan bara plats för last",
+     "Fraktplanet har större vingspann"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett fraktplan har inga säten alls, utan hela planet är ett enda stort utrymme för last.",
+    "explanationJa": "{貨物機|かもつき}には{座席|ざせき}がまったくなく、{機体|きたい}{全体|ぜんたい}が{荷物|にもつ}のための{一|ひと}つの{大|おお}きな{空間|くうかん}になっています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji tycker att han lär sig mycket på praktiken.",
-    "correct": true,
-    "explanationSv": "Han har lärt sig mer på en dag än på en hel vecka i skolan.",
-    "explanationJa": "{一日|いちにち}で{学校|がっこう}の{一週間|いっしゅうかん}より{多|おお}くを{学|まな}んだので、{実習|じっしゅう}は{役|やく}に{立|た}つと{感|かん}じています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "På de flesta passagerarplan finns en stor del av bränslet i tankar inne i vingarna.",
-    "source": "Nationalencyklopedin, uppslaget ”flygplan”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sidrodret på stjärtfenan svänger planets nos åt sidan, och höjdrodret på stjärtens små vingar får nosen att gå upp eller ner.",
-    "source": "Nationalencyklopedin, uppslagen ”roder” och ”flygplan”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "statementSv": "Resenärerna kan gå ombord innan rundan runt planet är klar.",
+    "correct": false,
+    "explanationSv": "När rundan är klar och allt ser bra ut, kan resenärerna börja gå ombord.",
+    "explanationJa": "{点検|てんけん}が{終|お}わって{問題|もんだい}がなければ、{乗客|じょうきゃく}の{搭乗|とうじょう}が{始|はじ}まります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om flygplan och om att arbeta med flygplan.",
+  "scenarioSv": "Ni sitter vid gaten på en flygplats och tittar ut på planen.",
   "discussionPoints": [
-   "Var sitter du helst i ett flygplan, och varför?",
    "Har du någon gång fått titta in i en cockpit?",
-   "Skulle du vilja arbeta som flygtekniker? Varför eller varför inte?",
-   "Vad tror du är svårast med att laga ett stort passagerarplan?"
+   "Vilken del av ett flygplan tycker du ser mest intressant ut?",
+   "Brukar du ha väskan i lastrummet eller bara handbagage?",
+   "Skulle du vilja arbeta som tekniker på en flygplats? Varför eller varför inte?"
   ]
  },
  "standard": 2

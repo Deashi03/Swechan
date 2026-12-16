@@ -1,19 +1,20 @@
 {
  "id": "m.vattenledningar",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Vattenledningar",
  "titleJa": "{水道管|すいどうかん}",
- "descriptionSv": "Du lär dig hur vattnet kommer från gatan in i huset: hur ledningsnätet är byggt, vem som har ansvar för vilka ledningar, vad det kostar att ansluta ett hus och hur man skyddar rören mot kyla.",
- "descriptionJa": "{水|みず}が{道路|どうろ}から{家|いえ}の{中|なか}までどのように{届|とど}くかを{学|まな}びます。{水道網|すいどうもう}のしくみ、どの{管|かん}にだれが{責任|せきにん}を{持|も}つのか、{家|いえ}を{水道|すいどう}につなぐ{費用|ひよう}、そして{寒|さむ}さから{管|かん}を{守|まも}る{方法|ほうほう}がわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur dricksvattnet kommer från vattentäkten till kranen och vem som ansvarar för ledningarna.",
+ "descriptionJa": "{飲|の}み{水|みず}が{水源|すいげん}から{蛇口|じゃぐち}までどう{届|とど}くか、そして{水道管|すいどうかん}にだれが{責任|せきにん}を{持|も}つかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "vatten",
-  "infrastruktur",
-  "boende"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.vattenverk"
+ ],
  "related": [],
  "recommendedOrder": 4110.621,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett hus utanför staden",
+  "titleSv": "Vattnets väg till kranen",
   "paragraphs": [
-   "Naoko och Johan har köpt ett gammalt hus utanför staden. Huset har inte kommunalt vatten. I stället har det en egen brunn på tomten. – Vattnet är gott, men brunnen blir nästan tom på sommaren, säger Naoko.",
-   "Nu bygger kommunen ut ledningsnätet i området. Kommunen lägger en stor huvudledning under vägen, och alla husägare kan ansluta sina hus. Anslutningsavgiften är hög, men Johan tycker att det är tryggt med kommunalt vatten.",
-   "En grävmaskin gräver ett djupt dike till huset. Den nya servisledningen är ett plaströr. Den ligger så djupt att tjälen inte når den på vintern. Vid gränsen till tomten finns förbindelsepunkten. Där slutar kommunens ansvar och Johans ansvar börjar.",
-   "I källaren monterar en rörmokare en vattenmätare och en ny huvudkran. – Om något läcker stänger ni av vattnet med huvudkranen, säger han. Det finns också en ventil vid varmvattenberedaren. Nu är vattentrycket mycket bättre än förut.",
-   "Rörmokaren berättar att många gamla vattenledningar i staden är gjorda av gjutjärn. En del är nästan hundra år gamla. Den första vintern var det ett rör i garaget som frös sönder. – Nästa vinter ska vi isolera rören, säger Naoko."
+   "När man öppnar kranen kommer vattnet nästan alltid direkt. Bakom det finns ett långt system av ledningar, som de flesta aldrig tänker på.",
+   "Det börjar vid vattentäkten. Runt en sjö eller ett grundvatten som används till dricksvatten finns ofta ett vattenskyddsområde. Där finns särskilda regler, till exempel att man inte får tvätta bilen eller hälla ut kemikalier på marken. På så sätt skyddar man vattenkvaliteten redan innan vattnet når vattenverket.",
+   "Från vattenverket pumpas vattnet till ett vattentorn, som ofta står på en hög plats. Eftersom vattnet står högt i tornet får det tryck i ledningarna, och därför kan det komma upp även till de översta våningarna i ett hus. På natten, när vattenförbrukningen är låg, fylls tornet på. På morgonen, när många duschar samtidigt, ger tornet extra vatten.",
+   "Under gatan ligger en huvudledning som alla hus i området är kopplade till. Från den går en mindre servisledning in till varje hus. Nya ledningar görs i dag oftast av plaströr, som inte rostar. De läggs så djupt att de inte fryser på vintern.",
+   "Nära gränsen till tomten finns en förbindelsepunkt. Den visar var kommunens ansvar slutar och husägarens börjar. Om en ledning läcker på tomten, är det alltså ägaren som får betala. Den som bygger ett nytt hus och vill ha kommunalt vatten och avlopp betalar en anslutningsavgift en gång. För en villa kan den vara ganska hög. Sedan betalar man varje år för det vatten man använder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varifrån fick huset vatten innan det kopplades till kommunen?",
+    "promptSv": "Vad får man inte göra i ett vattenskyddsområde?",
     "options": [
-     "Från en egen brunn",
-     "Från en sjö",
-     "Från grannens hus",
-     "Från ett vattentorn"
+     "Dricka vatten ur kranen",
+     "Bygga en servisledning",
+     "Hälla ut kemikalier på marken",
+     "Betala en anslutningsavgift"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I stället har det en egen brunn på tomten.",
-    "explanationJa": "{敷地|しきち}にある{自分|じぶん}たちの{井戸|いど}からです。"
+    "correctIndex": 2,
+    "explanationSv": "Där finns särskilda regler, till exempel att man inte får tvätta bilen eller hälla ut kemikalier på marken.",
+    "explanationJa": "そこには{特別|とくべつ}なきまりがあり、たとえば{車|くるま}を{洗|あら}ったり、{化学薬品|かがくやくひん}を{地面|じめん}に{流|なが}したりしてはいけません。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är den nya servisledningen gjord av?",
+    "promptSv": "Varför kan vattnet komma upp till de översta våningarna?",
     "options": [
-     "Gjutjärn",
-     "Koppar",
-     "Plast",
-     "Betong"
+     "Varje hus har en egen pump",
+     "Plaströren är smala",
+     "Vattnet i tornet ger tryck i ledningarna",
+     "Vattnet är varmt"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den nya servisledningen är ett plaströr.",
-    "explanationJa": "{新|あたら}しい{引|ひ}き{込|こ}み{管|かん}はプラスチック{管|かん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad visar förbindelsepunkten?",
-    "options": [
-     "Var vattenmätaren sitter",
-     "Hur djupt tjälen går",
-     "Var kommunens ansvar slutar",
-     "Hur mycket vatten huset använder"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Där slutar kommunens ansvar och Johans ansvar börjar.",
-    "explanationJa": "{市|し}の{責任|せきにん}が{終|お}わり、{持|も}ち{主|ぬし}の{責任|せきにん}が{始|はじ}まる{場所|ばしょ}です。"
+    "explanationSv": "Eftersom vattnet står högt i tornet får det tryck i ledningarna, och därför kan det komma upp även till de översta våningarna i ett hus.",
+    "explanationJa": "{塔|とう}の{高|たか}いところに{水|みず}があるので、{水道管|すいどうかん}の{水|みず}に{圧力|あつりょく}がかかり、{建物|たてもの}のいちばん{上|うえ}の{階|かい}まで{水|みず}が{届|とど}きます。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Servisledningen är den stora ledningen under gatan som alla hus är kopplade till.",
+    "correct": false,
+    "explanationSv": "Från den går en mindre servisledning in till varje hus.",
+    "explanationJa": "そこから、それぞれの{家|いえ}へ{細|ほそ}い{引|ひ}き{込|こ}み{管|かん}が{通|とお}っています。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Huvudkranen används för att stänga av vattnet i hela huset.",
-    "correct": true,
-    "explanationSv": "Om något läcker stänger ni av vattnet med huvudkranen.",
-    "explanationJa": "{水|みず}もれのときは{元栓|もとせん}で{家|いえ}{全体|ぜんたい}の{水|みず}を{止|と}めます。"
+    "focus": "inference",
+    "promptSv": "När fylls vattentornet på?",
+    "options": [
+     "När många duschar",
+     "När en ledning läcker",
+     "När vattenförbrukningen är låg",
+     "När man betalar avgiften"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På natten, när vattenförbrukningen är låg, fylls tornet på.",
+    "explanationJa": "{水|みず}の{使用量|しようりょう}が{少|すく}ない{夜|よる}に、{塔|とう}に{水|みず}がためられます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Röret i garaget var isolerat den första vintern.",
-    "correct": false,
-    "explanationSv": "Den första vintern var det ett rör i garaget som frös sönder. – Nästa vinter ska vi isolera rören.",
-    "explanationJa": "{凍|こお}って{破裂|はれつ}したので、{断熱|だんねつ}されていなかったと{考|かんが}えられます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kommunen ansvarar för de allmänna ledningarna fram till förbindelsepunkten, och fastighetsägaren för ledningarna efter den.",
-    "source": "Lag (2006:412) om allmänna vattentjänster",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Anslutningsavgiften för en villa till kommunalt vatten och avlopp är i de flesta kommuner mer än 100 000 kronor.",
-    "source": "Svenskt Vatten, statistik över VA-taxor",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "statementSv": "Om en ledning läcker mellan förbindelsepunkten och huset, får husägaren betala.",
+    "correct": true,
+    "explanationSv": "Om en ledning läcker på tomten, är det alltså ägaren som får betala.",
+    "explanationJa": "{敷地|しきち}の{中|なか}で{管|かん}がもれた{場合|ばあい}は、{持|も}ち{主|ぬし}が{払|はら}うことになります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vatten i olika slags bostäder.",
+  "scenarioSv": "Ni pratar om dricksvatten och hur det kommer till husen.",
   "discussionPoints": [
-   "Har du bott i ett hus med egen brunn? Hur var det?",
-   "Vem tycker du ska betala när en vattenledning går sönder?",
-   "Har du varit med om att vattnet var avstängt? Vad gjorde du då?",
-   "Vad gör man i Japan för att rören inte ska frysa sönder?"
+   "Finns det ett vattentorn där du bor? Hur ser det ut?",
+   "Hur mycket vatten tror du att du använder varje dag?",
+   "Skulle du hellre ha kommunalt vatten eller en egen brunn? Varför?",
+   "Hur kan en stad skydda sitt dricksvatten?"
   ]
  },
  "standard": 2
