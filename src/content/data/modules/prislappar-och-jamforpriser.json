@@ -1,19 +1,21 @@
 {
  "id": "m.prislappar-och-jamforpriser",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Prislappar och jämförpriser",
  "titleJa": "{値札|ねふだ}と{単位|たんい}{価格|かかく}",
- "descriptionSv": "Lär dig läsa prisskyltar i butiken: jämföra varor med kilopris och styckpris, förstå vad moms betyder för priset och säga till när priset i kassan är fel.",
- "descriptionJa": "{店|みせ}の{値段|ねだん}の{表示|ひょうじ}が{読|よ}めるようになります。キロあたりや{一個|いっこ}あたりの{値段|ねだん}で{商品|しょうひん}を{比|くら}べ、{付加価値税|ふかかちぜい}が{値段|ねだん}にどう{関係|かんけい}するかを{理解|りかい}し、レジの{値段|ねだん}が{違|ちが}うときに{伝|つた}えられるようになります。",
+ "descriptionSv": "Lär dig läsa prisskyltar i butiken: jämföra varor med kilopris och styckpris, förstå erbjudanden och moms och säga till när priset i kassan är fel.",
+ "descriptionJa": "{店|みせ}の{値段|ねだん}の{表示|ひょうじ}が{読|よ}めるようになります。キロあたりや{一個|いっこ}あたりの{値段|ねだん}で{商品|しょうひん}を{比|くら}べ、{特売|とくばい}や{付加価値税|ふかかちぜい}を{理解|りかい}し、レジの{値段|ねだん}が{違|ちが}うときに{伝|つた}えられるようになります。",
  "categoryId": "R01-A05-T01",
  "tags": [
   "handel",
   "butik",
   "pengar"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.swish-och-digital-betalning"
+ ],
  "related": [],
  "recommendedOrder": 500.60240000000005,
  "words": [
@@ -61,12 +63,11 @@
  "reading": {
   "titleSv": "Vilket kaffe är billigast?",
   "paragraphs": [
-   "Erik står framför kaffet. Det finns många olika paket, och alla har en prislapp. Priserna står på en prisskylt på hyllkanten.",
-   "Ett stort paket kostar 89 kronor och ett litet 49 kronor. Men vilket är billigast? Erik tittar på jämförpriset. Det står som kilopris på skylten.",
-   "Det stora paketet är mer prisvärt. Bananerna kostar tre kronor per styck, men en hel klase har ett lägre styckpris.",
-   "På osten står det: ”Ordinarie pris 79 kronor.” Alla priser i butiken är inklusive moms. I en annan butik för företag står priserna exklusive moms.",
-   "När Erik betalar läser maskinen av streckkoden på osten. Men den kostar 89 kronor, inte 79! Det är ett prisfel.",
-   "Erik pratar med personalen och betalar det pris som stod på skylten. När man betalar kontant brukar butiken avrunda summan till hela kronor, eftersom man inte kan betala med ören längre."
+   "Erik står framför kaffet. Det finns många olika paket. Priserna står på en prisskylt på hyllkanten.",
+   "Ett stort paket kostar 89 kronor och ett litet 49 kronor. Men vilket är billigast? Erik tittar på jämförpriset, kilopriset, som står på skylten. Det stora paketet är mer prisvärt.",
+   "Bananerna kostar tre kronor per styck. På kryddhyllan finns ett erbjudande på kanel, men man får köpa högst två paket per hushåll.",
+   "Erik har en kupong i appen som ger tjugo kronor rabatt på ost. Han får också bonus varje gång han handlar i butiken. Alla priser i butiken är inklusive moms. I en butik som säljer till företag står priserna ofta exklusive moms.",
+   "När Erik betalar läser kassan av streckkoden på osten. Men den kostar 89 kronor, inte 79 som på skylten! Det är ett prisfel. Erik pratar med personalen, och han får betala det pris som stod på skylten."
   ],
   "questions": [
    {
@@ -82,31 +83,31 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Priserna står på en prisskylt på hyllkanten.",
-    "explanationJa": "{棚|たな}の{縁|ふち}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad tittar Erik på för att se vilket kaffe som är billigast?",
-    "options": [
-     "Färgen",
-     "Storleken",
-     "Jämförpriset",
-     "Namnet"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Erik tittar på jämförpriset.",
-    "explanationJa": "{単位|たんい}{価格|かかく}を{見|み}ます。"
+    "explanationJa": "{値段|ねだん}は{棚|たな}の{縁|ふち}にある{価格表示|かかくひょうじ}に{書|か}いてあります。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Det lilla paketet är mest prisvärt.",
+    "statementSv": "Det lilla kaffepaketet är mest prisvärt.",
     "correct": false,
     "explanationSv": "Det stora paketet är mer prisvärt.",
     "explanationJa": "{大|おお}きいパックのほうがお{買|か}い{得|どく}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”högst två paket per hushåll”?",
+    "options": [
+     "Man måste köpa två paket.",
+     "Två paket kostar lika mycket som ett.",
+     "Paketen räcker för två personer.",
+     "Varje familj får bara köpa två paket."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "På kryddhyllan finns ett erbjudande på kanel, men man får köpa högst två paket per hushåll.",
+    "explanationJa": "{一世帯|いっせたい}につき{二|ふた}つまでしか{買|か}えないという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -114,23 +115,23 @@
     "focus": "detail",
     "promptSv": "Vad är det för fel på osten?",
     "options": [
-     "Den kostar mer än på skylten",
-     "Den är för gammal",
-     "Den har ingen streckkod",
-     "Den är exklusive moms"
+     "Den kostar mer i kassan än på skylten.",
+     "Den är för gammal.",
+     "Den har ingen streckkod.",
+     "Den är exklusive moms."
     ],
     "correctIndex": 0,
-    "explanationSv": "Den kostar 89 kronor, inte 79! Det är ett prisfel.",
-    "explanationJa": "{表示|ひょうじ}より{高|たか}いです。"
+    "explanationSv": "Men den kostar 89 kronor, inte 79 som på skylten!",
+    "explanationJa": "レジでは、{表示|ひょうじ}より{高|たか}い89クローナになっていました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan inte betala med ören i Sverige i dag.",
+    "statementSv": "Erik betalar till slut 79 kronor för osten, före rabatten.",
     "correct": true,
-    "explanationSv": "När man betalar kontant brukar butiken avrunda summan till hela kronor, eftersom man inte kan betala med ören längre.",
-    "explanationJa": "オーレではもう{払|はら}えません。"
+    "explanationSv": "Erik pratar med personalen, och han får betala det pris som stod på skylten.",
+    "explanationJa": "{表示|ひょうじ}の{値段|ねだん}は79クローナだったので、エリックはその{値段|ねだん}を{払|はら}います。"
    }
   ],
   "factSources": [
@@ -145,21 +146,15 @@
     "source": "Prisinformationslag (2004:347), 1 § och 3 §",
     "checked": "2026-12-02",
     "recheck": "årligen"
-   },
-   {
-    "text": "Öre finns inte längre som mynt, och en summa med öre avrundas till närmaste hela krona (01–49 öre nedåt, 50–99 öre uppåt).",
-    "source": "Lag (1970:1029) om avrundning av vissa öresbelopp, 2 § i lydelse SFS 2009:283 (från 1 oktober 2010); Riksbanken, ”Öre avskaffas som myntenhet”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om priser i butiken: hur man läser en prisskylt, varför jämförpris är bra och hur det är med moms och priser i Japan.",
+  "scenarioSv": "Ni pratar om priser i butiken: hur man läser en prisskylt, varför jämförpris är bra och hur det är med moms och erbjudanden i Japan.",
   "discussionPoints": [
    "Tittar du på jämförpriset när du handlar?",
    "Har du någon gång hittat ett prisfel?",
-   "Står priserna i japanska butiker med eller utan moms?",
+   "Använder du kuponger eller bonus när du handlar?",
    "Vilken vara tycker du är mest prisvärd?"
   ]
  },
