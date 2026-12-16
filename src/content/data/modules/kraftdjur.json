@@ -1,19 +1,21 @@
 {
  "id": "m.kraftdjur",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Kräftdjur",
  "titleJa": "{甲殻類|こうかくるい}",
- "descriptionSv": "Lär dig beskriva kräftdjur och hur de växer genom att ömsa skal, och förstå historien bakom kräftpesten och den svenska kräftskivan.",
- "descriptionJa": "{甲殻類|こうかくるい}の{特徴|とくちょう}と、{脱皮|だっぴ}して{大|おお}きくなる{仕組|しく}みを{説明|せつめい}できるようになり、ザリガニペストとスウェーデンのザリガニパーティーの{歴史|れきし}を{理解|りかい}します。",
+ "descriptionSv": "Lär dig berätta om kräftor, krabbor och andra kräftdjur i Sverige, hur man fångar dem och varför flodkräftan har blivit ovanlig.",
+ "descriptionJa": "スウェーデンのザリガニやカニなどの{甲殻類|こうかくるい}について、{捕|と}り{方|かた}や、ヨーロッパザリガニが{少|すく}なくなった{理由|りゆう}を{話|はな}せるようになります。",
  "categoryId": "R05-A03-T03",
  "tags": [
+  "fritid",
   "natur",
-  "djur",
-  "fiskar"
+  "djur"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.myror-och-kolonier"
+ ],
  "related": [],
  "recommendedOrder": 2700.502,
  "words": [
@@ -61,18 +63,18 @@
  "reading": {
   "titleSv": "Djur med skal",
   "paragraphs": [
-   "Kräftor, krabbor, hummer och räkor är kräftdjur. De har ett hårt skal, många ben och två långa känselspröt. Många kräftdjur har också två stora klor. Skalet kan inte växa. Därför måste djuret ömsa skal när det blir större. Då är djuret mjukt och lätt för andra djur att äta, och därför gömmer det sig.",
-   "Den svenska flodkräftan har levt i sjöar och åar i tusentals år. Men 1907 kom kräftpesten till Sverige, och den dödade nästan alla flodkräftor. Senare tog man hit signalkräftor från Nordamerika. De dör oftast inte av kräftpesten, men de kan sprida den till flodkräftorna. I dag är flodkräftan utrotningshotad.",
+   "Kräftor, krabbor, hummer och räkor är kräftdjur. De har ett hårt skal, många ben och två långa känselspröt. Många kräftdjur har också två stora klor. Skalet kan inte växa. Därför måste djuret byta skal när det blir större. Då är djuret mjukt och lätt för andra djur att äta, och därför gömmer det sig.",
+   "Den svenska flodkräftan har levt i sjöar och floder i tusentals år. Men 1907 kom kräftpesten till Sverige, och den dödade nästan alla flodkräftor. Senare tog man hit signalkräftor från Nordamerika. De dör oftast inte av kräftpesten, men de kan sprida den till flodkräftorna. I dag är flodkräftan mycket ovanlig.",
    "Förr fick man bara fiska kräftor från augusti, och därför har svenskarna kräftskiva i augusti. Man lägger ut mjärdar med bete på kvällen och tar upp dem på morgonen. Kräftorna är mörka när de lever, men blir röda när man kokar dem. Det gäller också hummern.",
-   "På västkusten finns hummer, havskräfta och strandkrabba. Barn tycker om att fånga strandkrabbor med ett snöre och lite bete. Krabban går åt sidan. På stenarna nära stranden sitter havstulpaner. De ser ut som små musslor, men de är kräftdjur.",
-   "I de kalla haven runt Antarktis lever krill i enorma mängder. Krill är mycket små kräftdjur som liknar räkor. De är mat för fiskar, fåglar och stora valar."
+   "På västkusten finns hummer, havskräfta och strandkrabba. Barn tycker om att fånga strandkrabbor med ett snöre och lite bete. Krabban går åt sidan, och den håller hårt i betet med klorna.",
+   "I de kalla haven runt Antarktis lever krill i mycket stora mängder. Krill är mycket små kräftdjur som liknar räkor. De är mat för fiskar, fåglar och stora valar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste ett kräftdjur ömsa skal?",
+    "focus": "usage",
+    "promptSv": "Varför måste ett kräftdjur byta skal?",
     "options": [
      "För att skalet inte kan växa",
      "För att skalet blir rött",
@@ -80,8 +82,8 @@
      "För att det ska bli lättare att simma"
     ],
     "correctIndex": 0,
-    "explanationSv": "Skalet kan inte växa. Därför måste djuret ömsa skal när det blir större.",
-    "explanationJa": "{殻|から}は{大|おお}きくならないので、{脱皮|だっぴ}する{必要|ひつよう}があります。"
+    "explanationSv": "Skalet kan inte växa.",
+    "explanationJa": "{殻|から}は{大|おお}きくならないので、{体|からだ}が{大|おお}きくなると{殻|から}を{取|と}り{替|か}えなければなりません。"
    },
    {
     "kind": "choice",
@@ -96,94 +98,50 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Men 1907 kom kräftpesten till Sverige, och den dödade nästan alla flodkräftor.",
-    "explanationJa": "ザリガニペストで、ほとんどが{死|し}んでしまいました。"
+    "explanationJa": "1907{年|ねん}にザリガニペストがスウェーデンに{入|はい}り、ヨーロッパザリガニはほとんど{死|し}んでしまいました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Signalkräftan kan sprida kräftpest till flodkräftorna.",
+    "focus": "inference",
+    "statementSv": "Signalkräftan är en fara för flodkräftan.",
     "correct": true,
     "explanationSv": "De dör oftast inte av kräftpesten, men de kan sprida den till flodkräftorna.",
-    "explanationJa": "シグナルザリガニはザリガニペストを{広|ひろ}めることがあります。"
+    "explanationJa": "シグナルザリガニはザリガニペストで{死|し}なないことが{多|おお}いですが、ヨーロッパザリガニにうつすことがあります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför har svenskarna kräftskiva i augusti?",
     "options": [
      "Kräftorna är röda i augusti",
      "Det är varmast i augusti",
-     "Kräftorna ömsar skal i augusti",
+     "Kräftorna byter skal i augusti",
      "Förr fick man bara fiska kräftor från augusti"
     ],
     "correctIndex": 3,
     "explanationSv": "Förr fick man bara fiska kräftor från augusti, och därför har svenskarna kräftskiva i augusti.",
-    "explanationJa": "{昔|むかし}は8{月|がつ}からしかザリガニを{獲|と}ってはいけなかったからです。"
+    "explanationJa": "{昔|むかし}はザリガニ{漁|りょう}が8{月|がつ}からしか{許|ゆる}されていなかったので、8{月|がつ}にザリガニパーティーをします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Havstulpaner är små musslor.",
+    "statementSv": "Krill är stora kräftdjur som lever i varma hav.",
     "correct": false,
-    "explanationSv": "De ser ut som små musslor, men de är kräftdjur.",
-    "explanationJa": "フジツボは{貝|かい}に{見|み}えますが、{甲殻類|こうかくるい}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kräftdjur har ett yttre skal som inte växer; djuret måste ömsa skal för att växa och är mjukt och sårbart en tid efteråt.",
-    "source": "Nationalencyklopedin, ”kräftdjur”; Encyclopaedia Britannica, ”crustacean”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flodkräftan antas ha invandrat till Skandinavien för drygt 10 000 år sedan. Kräftpesten kom till Sverige 1907 med importerade kräftor, och signalkräftan från Nordamerika har sedan slutet av 1960-talet satts ut i många vatten i södra Sverige; den kan bära kräftpest utan att själv dö.",
-    "source": "Havs- och vattenmyndigheten, broschyren ”Flodkräftan”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flodkräftan är akut hotad (CR) i Sveriges rödlista.",
-    "source": "Havs- och vattenmyndigheten, ”Flodkräftan”; SLU Artdatabanken",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kräftfisket var länge reglerat så att det fick börja först i augusti, vilket gav upphov till kräftpremiären och kräftskivan i augusti.",
-    "source": "Nordiska museet, ”Kräftskiva”; Nationalencyklopedin, ”kräftskiva”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Levande kräftor och hummer är mörka och blir röda vid kokning, eftersom värmen frigör det röda färgämnet astaxantin.",
-    "source": "Encyclopaedia Britannica, ”lobster”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hummer, havskräfta och strandkrabba finns längs den svenska västkusten. Havstulpaner är kräftdjur som sitter fast på hårda ytor, trots att de liknar musslor.",
-    "source": "SLU Artdatabanken; Nationalencyklopedin, ”havstulpaner”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Antarktisk krill (Euphausia superba) finns i mycket stora mängder i Södra ishavet och är viktig föda för fiskar, sjöfåglar, sälar och bardvalar.",
-    "source": "Encyclopaedia Britannica, ”krill”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Krill är mycket små kräftdjur som liknar räkor.",
+    "explanationJa": "オキアミはエビに{似|に}たとても{小|ちい}さな{甲殻類|こうかくるい}で、{冷|つめ}たい{海|うみ}にすんでいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kräftdjur, om kräftskivor och om att fånga krabbor.",
+  "scenarioSv": "Ni pratar om kräftdjur och om att äta och fånga dem.",
   "discussionPoints": [
-   "Har du varit på en kräftskiva? Hur var det?",
-   "Äter man kräftdjur i ditt land? Vilka?",
-   "Har du fångat krabbor någon gång?",
-   "Vad tycker du om att man tog hit signalkräftor från Nordamerika?"
+   "Har du ätit kräftor, krabba eller räkor? Vad tyckte du?",
+   "Vilka kräftdjur äter man ofta i Japan?",
+   "Har du varit på en kräftskiva eller vill du gå på en?",
+   "Har du fångat krabbor eller andra djur vid havet?"
   ]
  },
  "standard": 2
