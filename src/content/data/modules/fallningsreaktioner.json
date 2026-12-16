@@ -1,18 +1,21 @@
 {
  "id": "m.fallningsreaktioner",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
- "titleSv": "Fällningsreaktioner",
- "titleJa": "{沈殿反応|ちんでんはんのう}",
- "descriptionSv": "Lär dig hur ett svårlösligt ämne bildas när två lösningar blandas, varför det blir kalk i vattenkokaren och hur fällningar används i naturen och på reningsverket.",
- "descriptionJa": "{二|ふた}つの{溶液|ようえき}を{混|ま}ぜると{溶|と}けにくい{物質|ぶっしつ}ができるしくみ、{電気|でんき}ケトルに{水垢|みずあか}がたまる{理由|りゆう}、そして{自然|しぜん}や{下水処理場|げすいしょりじょう}での{沈殿|ちんでん}の{利用|りよう}について{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Kalk och fällningar",
+ "titleJa": "{石灰|せっかい}と{沈殿|ちんでん}",
+ "descriptionSv": "Lär dig förklara varför det bildas kalk i vattenkokaren, hur man tar bort den och vad som händer i en fällningsreaktion.",
+ "descriptionJa": "なぜ{電気|でんき}ケトルに{水垢|みずあか}がつくのか、それをどう{取|と}るのか、そして{沈殿反応|ちんでんはんのう}で{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T03",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska reaktioner"
+  "reaktioner"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.oxidation-och-reduktion"
+ ],
  "related": [],
  "recommendedOrder": 3410.5254,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vitt i vattenkokaren",
+  "titleSv": "Kalk i vattnet",
   "paragraphs": [
-   "Naoko har flyttat till Visby på Gotland. Efter några veckor ser hon att det har bildats ett vitt lager i botten av vattenkokaren. – Vi har hårt vatten här, säger hennes kollega Jonas. Berggrunden på Gotland är kalksten, så vattnet innehåller mycket kalk.",
-   "– Hur kan kalken komma ut ur vattnet? frågar Naoko. Vattnet är ju klart. – Kalken finns i vattnet som joner, förklarar Jonas. När man värmer vattnet bildas det ett ämne som är svårlösligt. Det blir en fällning, alltså små fasta korn, som sjunker till botten och fastnar där.",
-   "Jonas visar hur man avkalkar vattenkokaren. Han häller i vatten och saft från två citroner och låter det stå en stund. Kalken löses upp av syran i citronerna, och efter en stund är vattenkokaren ren igen.",
-   "I skolan gör Naokos son Takeshi en fällningsreaktion. Han har två klara lösningar. När han droppar lite av den ena lösningen i den andra blir blandningen grumlig, och små vita korn sjunker långsamt. – Båda ämnena är lösliga var för sig, men tillsammans bildar de ett svårlösligt ämne, säger läraren.",
-   "Fällningar finns också i naturen. I grottor bildas droppstenar när vatten med kalk droppar från taket, och ibland växer det fram kristaller. På reningsverket tillsätter man ämnen som bildar fällningar med fosfor, så att fosforn inte hamnar i sjöarna."
+   "I vissa delar av Sverige, till exempel på Gotland och Öland, består berggrunden av kalksten. När regnvatten rinner genom marken, löser det upp lite av stenen. Vattnet får då mycket kalk, och man säger att det är hårt vatten.",
+   "Hårt vatten ser lika klart ut som annat vatten, eftersom kalken finns där som joner. Men när man värmer vattnet, bildas ett ämne som är svårlösligt. Det blir små fasta korn som sjunker till botten. Därför får man ett vitt lager i vattenkokaren, och tvättmedel fungerar sämre.",
+   "Man kan avkalka vattenkokaren med en syra, till exempel saft från citroner. Syran löser upp kalken, och efter en stund är vattenkokaren ren igen. Man ska däremot aldrig blanda syra med blekmedel, eftersom det kan bildas en giftig gas.",
+   "När ett svårlösligt ämne bildas i en vätska kallas det en fällning. I skolan kan man blanda två klara lösningar och se hur det plötsligt bildas små vita korn som långsamt sjunker. Båda ämnena löser sig i vatten var för sig, men tillsammans bildar de ett ämne som är svårlösligt.",
+   "Också i köket händer det kemi. Olja och nötter blir härskna när fettet reagerar med syre. Därför har man ofta antioxidanter i mat, till exempel vitamin C eller E, som gör att oxidationen går långsammare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är vattnet hårt på Gotland?",
+    "focus": "detail",
+    "promptSv": "Varför har man hårt vatten på Gotland?",
     "options": [
-     "Det regnar mycket",
-     "Berggrunden är kalksten",
-     "Havet är salt",
-     "Vattnet är varmt"
+     "Det regnar mycket där",
+     "Berggrunden består av kalksten",
+     "Havet ligger nära",
+     "Vattnet kommer från sjöar"
     ],
     "correctIndex": 1,
-    "explanationSv": "Berggrunden på Gotland är kalksten, så vattnet innehåller mycket kalk.",
-    "explanationJa": "ゴットランドの{岩盤|がんばん}が{石灰岩|せっかいがん}だからです。"
+    "explanationSv": "I vissa delar av Sverige, till exempel på Gotland och Öland, består berggrunden av kalksten.",
+    "explanationJa": "ゴットランド{島|とう}の{岩盤|がんばん}は{石灰岩|せっかいがん}でできているからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad använder Jonas för att avkalka vattenkokaren?",
-    "options": [
-     "Salt",
-     "Diskmedel",
-     "Citronsaft",
-     "Socker"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Han häller i vatten och saft från två citroner och låter det stå en stund.",
-    "explanationJa": "レモン{汁|じる}を{使|つか}います。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
     "promptSv": "Vad är en fällning?",
     "options": [
-     "Ett fast ämne som bildas i en vätska",
      "En vätska som är helt klar",
-     "En gas som bubblar",
-     "En sorts jon"
+     "Ett svårlösligt ämne som bildas i en vätska",
+     "En syra från citroner",
+     "Ett medel som tar bort färg"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det blir en fällning, alltså små fasta korn, som sjunker till botten och fastnar där.",
-    "explanationJa": "{液体|えきたい}の{中|なか}にできる{固体|こたい}です。"
+    "correctIndex": 1,
+    "explanationSv": "När ett svårlösligt ämne bildas i en vätska kallas det en fällning.",
+    "explanationJa": "{液体|えきたい}の{中|なか}に{溶|と}けにくい{物質|ぶっしつ}ができたものを{沈殿|ちんでん}と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Man kan avkalka en vattenkokare med saft från citroner.",
+    "correct": true,
+    "explanationSv": "Man kan avkalka vattenkokaren med en syra, till exempel saft från citroner.",
+    "explanationJa": "レモン{汁|じる}のような{酸|さん}で{電気|でんき}ケトルの{水垢|みずあか}を{取|と}ることができます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Blandningen blev grumlig när Takeshi blandade de två lösningarna.",
-    "correct": true,
-    "explanationSv": "… blir blandningen grumlig, och små vita korn sjunker långsamt.",
-    "explanationJa": "{混|ま}ぜると{濁|にご}りました。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Ämnena som Takeshi blandade var svårlösliga redan från början.",
+    "statementSv": "Det är en bra idé att blanda citronsaft med blekmedel när man städar.",
     "correct": false,
-    "explanationSv": "Båda ämnena är lösliga var för sig …",
-    "explanationJa": "{最初|さいしょ}の{物質|ぶっしつ}はどちらも{水|みず}に{溶|と}けるものでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gotlands berggrund består till stor del av kalksten, och vattnet där är ofta hårt, det vill säga kalkrikt.",
-    "source": "Sveriges geologiska undersökning (SGU)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Man ska däremot aldrig blanda syra med blekmedel, eftersom det kan bildas en giftig gas.",
+    "explanationJa": "{酸|さん}と{漂白剤|ひょうはくざい}を{混|ま}ぜると{有毒|ゆうどく}なガスが{出|で}ることがあるので、{混|ま}ぜてはいけません。"
    },
    {
-    "text": "När hårt vatten värms övergår lösta kalcium- och vätekarbonatjoner till svårlösligt kalciumkarbonat, som fälls ut som kalkavlagringar. Syror som ättika eller citronsyra löser upp kalken.",
-    "source": "Nationalencyklopedin, uppslaget ”vattnets hårdhet” och ”pannsten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Droppstenar bildas när kalkhaltigt vatten droppar i grottor och kalciumkarbonat fälls ut.",
-    "source": "Nationalencyklopedin, uppslaget ”droppsten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svenska reningsverk tar bort fosfor genom kemisk fällning, oftast med järn- eller aluminiumsalter.",
-    "source": "Svenskt Vatten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Varför har man antioxidanter i mat?",
+    "options": [
+     "Så att maten blir sötare",
+     "Så att vattnet blir hårt",
+     "Så att oxidationen går långsammare",
+     "Så att det bildas en fällning"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Därför har man ofta antioxidanter i mat, till exempel vitamin C eller E, som gör att oxidationen går långsammare.",
+    "explanationJa": "{抗酸化物質|こうさんかぶっしつ}は{酸化|さんか}を{遅|おそ}くするために{食品|しょくひん}に{入|い}れられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kalk, vatten och fällningar i vardagen.",
+  "scenarioSv": "Ni pratar om vatten, städning och mat som blir gammal.",
   "discussionPoints": [
-   "Har du hårt eller mjukt vatten där du bor?",
-   "Hur ofta avkalkar du vattenkokaren eller kaffebryggaren?",
-   "Har du varit i en grotta med droppstenar?",
-   "Vad tror du händer med vattnet från ditt kök när det har runnit ut i avloppet?"
+   "Är vattnet hårt där du bor? Hur märker du det?",
+   "Hur avkalkar du vattenkokaren eller kaffebryggaren?",
+   "Hur förvarar du nötter och olja så att de inte blir härskna?",
+   "Använder du blekmedel när du tvättar? Varför eller varför inte?"
   ]
  },
  "standard": 2
