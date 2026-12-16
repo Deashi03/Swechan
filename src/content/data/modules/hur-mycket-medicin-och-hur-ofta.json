@@ -1,0 +1,148 @@
+{
+ "id": "m.hur-mycket-medicin-och-hur-ofta",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Hur mycket medicin och hur ofta",
+ "titleJa": "{薬|くすり}の{量|りょう}と{回数|かいすう}",
+ "descriptionSv": "Lär dig förstå hur mycket medicin du ska ta och hur ofta, och vad du gör om du har glömt en gång.",
+ "descriptionJa": "{薬|くすり}をどれだけ、どのくらいの{間隔|かんかく}で{飲|の}むか、{飲|の}み{忘|わす}れたらどうするかを{理解|りかい}できるようになります。",
+ "categoryId": "R02-A02-T04",
+ "tags": [
+  "vardag",
+  "hälsa",
+  "medicin"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.myggbett-utslag-och-klada"
+ ],
+ "related": [],
+ "recommendedOrder": 800.5057,
+ "words": [
+  {
+   "senseId": "s.dos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.intervall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.var-åttonde-timme.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dygnsdos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.maxdos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.överdos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dubbel-dos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.glömma-en-dos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.milligram.1",
+   "active": true
+  },
+  {
+   "senseId": "s.egenvård.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Medicin i tio dagar",
+  "paragraphs": [
+   "Leo har haft ont i halsen och feber i flera dagar. Läkaren ger honom en medicin som han ska ta i tio dagar. – Det är viktigt att du tar alla tabletter, även om du mår bättre, säger hon.",
+   "På förpackningen står det: en tablett var åttonde timme. Varje tablett innehåller 500 milligram. Dygnsdosen blir alltså tre tabletter. Aiko skriver upp tiderna på en lapp på kylskåpet: sju, tre och elva.",
+   "Läkaren säger också att intervallet mellan doserna ska vara ungefär lika långt. Leo ska inte ta två tabletter nära varandra, och han får aldrig gå över maxdosen.",
+   "En dag råkar Leo glömma en dos. – Ska jag ta dubbel dos nästa gång? frågar han. – Nej, säger Erik. Det står på lappen från läkaren. Ta nästa tablett som vanligt. För mycket medicin kan bli en överdos.",
+   "Under tiden gör Leo också egenvård. Han vilar, dricker mycket te med honung och äter glass för halsen. Efter en vecka är han nästan frisk, men han tar ändå alla tabletter."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur många tabletter tar Leo på en dag?",
+    "options": [
+     "En",
+     "Tre",
+     "Två",
+     "Sex"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Dygnsdosen blir alltså tre tabletter.",
+    "explanationJa": "1{日量|にちりょう}は3{錠|じょう}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Varför skriver Aiko en lapp på kylskåpet?",
+    "options": [
+     "För att handla mat",
+     "För att skriva till läkaren",
+     "För att Leo ska göra läxor",
+     "För att komma ihåg tiderna för medicinen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Aiko skriver upp tiderna på en lapp på kylskåpet: sju, tre och elva.",
+    "explanationJa": "アイコは{薬|くすり}を{飲|の}む{時間|じかん}を{冷蔵庫|れいぞうこ}のメモに{書|か}きます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Leo ska ta dubbel dos om han har glömt en tablett.",
+    "correct": false,
+    "explanationSv": "Ta nästa tablett som vanligt.",
+    "explanationJa": "{飲|の}み{忘|わす}れても、{次|つぎ}はいつもどおり1{錠|じょう}だけ{飲|の}みます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad är Leos egenvård?",
+    "options": [
+     "Han går till läkaren varje dag.",
+     "Han vilar och dricker mycket.",
+     "Han tar fler tabletter.",
+     "Han går till skolan."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han vilar, dricker mycket te med honung och äter glass för halsen.",
+    "explanationJa": "レオは{休|やす}んで、はちみつ{入|い}りのお{茶|ちゃ}をたくさん{飲|の}み、のどのためにアイスを{食|た}べます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Leo slutar ta medicinen när han mår bättre.",
+    "correct": false,
+    "explanationSv": "Efter en vecka är han nästan frisk, men han tar ändå alla tabletter.",
+    "explanationJa": "レオは1{週間後|しゅうかんご}にはほとんど{治|なお}っていましたが、それでも{全部|ぜんぶ}の{錠剤|じょうざい}を{飲|の}みます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att ta medicin och om att ta hand om sig själv när man är sjuk.",
+  "discussionPoints": [
+   "Hur kommer du ihåg att ta medicin?",
+   "Läser du alltid vad som står på förpackningen?",
+   "Vad gör du för egenvård när du är förkyld?",
+   "Är det lätt eller svårt att köpa medicin i Japan och i Sverige?"
+  ]
+ },
+ "standard": 2
+}
