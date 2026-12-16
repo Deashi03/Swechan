@@ -1,19 +1,20 @@
 {
  "id": "m.fro-och-groning",
  "contentVersion": 10,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Frö och groning",
  "titleJa": "{種|たね}と{発芽|はつが}",
- "descriptionSv": "Du lär dig beskriva hur ett frö gror, vad fröet behöver för att börja växa och varför vissa frön väntar länge innan de gror.",
+ "descriptionSv": "Lär dig beskriva hur ett frö gror, vad fröet behöver för att börja växa och varför vissa frön väntar länge innan de gror.",
  "descriptionJa": "{種|たね}がどのように{発芽|はつが}するか、{育|そだ}ち{始|はじ}めるために{何|なに}が{必要|ひつよう}か、そしてなぜ{発芽|はつが}までに{長|なが}く{待|ま}つ{種|たね}があるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T05",
  "tags": [
-  "natur",
-  "växter",
-  "växters liv"
+  "botanik",
+  "växter"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vaxter-i-fjallmiljo"
+ ],
  "related": [],
  "recommendedOrder": 2800.6497,
  "words": [
@@ -59,97 +60,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Bönor i fönstret",
+  "titleSv": "Från frö till planta",
   "paragraphs": [
-   "Mia går i en svensk skola. I april får klassen en uppgift: alla ska lägga några bönor i en burk och se hur de gror. Läraren säger att groningen bara börjar om fröna får vatten och värme.",
-   "Mia lägger fyra torra bönor på lite fuktigt papper. Redan nästa dag har de svällt och blivit större. Efter två dagar spricker fröskalet på den första bönan, och en vit grodd tittar ut. Grodden växer nedåt och blir en liten rot.",
-   "Sedan kommer ett grönt skott. Det har två runda hjärtblad. – Fröet har ett eget näringsförråd, säger läraren. Det räcker tills groddplantan har fått riktiga blad och kan göra sin egen mat. Mia sår också några bönor direkt i en kruka med jord. Efter en vecka har små plantor kommit upp ovanför jorden.",
-   "Groningstiden är olika för olika växter. Vissa frön gror på tre dagar, men vissa frön från skogen gror först efter en lång kall vinter. Det kallas frövila. Frön kan också vara så gamla att de inte längre är grobara.",
-   "Hemma provar Mia med en kärna från ett äpple. Hon väntar i flera veckor, men ingenting händer. Läraren tror att kärnan har frövila och behöver en tid i kyla först. – Lägg den i kylskåpet en tid och försök igen, säger hon."
+   "Ett frö är en liten växt som väntar. Inne i fröet finns en mycket liten planta och ett näringsförråd, alltså mat som plantan kan använda när den börjar växa. Runt fröet sitter fröskalet, som skyddar fröet mot torka, kyla och djur.",
+   "För att ett frö ska gro behöver det vatten, värme och syre. Först tar fröet upp vatten och sväller. Sedan spricker fröskalet, och en vit grodd kommer ut. Grodden växer nedåt och blir den första roten. Strax efter växer ett skott uppåt mot ljuset. När skottet syns ovanför jorden, säger man att växten har kommit upp.",
+   "De första bladen kallas hjärtblad. Hos en böna är de tjocka och runda, och de ser helt annorlunda ut än de vanliga bladen som kommer senare. En ung växt som just har grott och bara har sina första små blad kallas groddplanta. Den lever på näringsförrådet tills den har fått riktiga blad och kan göra sin egen mat med hjälp av solljuset.",
+   "Groningstiden är olika för olika växter. Bönor och sallad kan gro på bara några dagar, medan vissa frön från träd och buskar gror först efter en lång och kall vinter. På det sättet gror de på våren och inte mitt i en kall höst. Därför kan man behöva lägga sådana frön i kylskåpet en tid innan man sår dem.",
+   "Ett frö kan vara grobart i många år, men inte för alltid. Gamla frön gror sämre, och därför står det på fröpåsen hur länge fröna kan sparas. Groningen hos ett frö kan man också testa själv: lägg tio frön på fuktigt papper och räkna hur många som gror. Groddar av till exempel bönor kan man också äta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad behöver fröna för att groningen ska börja?",
+    "promptSv": "Vad behöver ett frö för att gro?",
     "options": [
      "Ljus och sand",
-     "Vatten och värme",
      "Bara mörker",
-     "Kallt vatten"
+     "Kyla och torka",
+     "Vatten, värme och syre"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Läraren säger att groningen bara börjar om fröna får vatten och värme.",
-    "explanationJa": "{発芽|はつが}には{水|みず}と{暖|あたた}かさが{必要|ひつよう}です。"
+    "correctIndex": 3,
+    "explanationSv": "För att ett frö ska gro behöver det vatten, värme och syre.",
+    "explanationJa": "{種|たね}が{発芽|はつが}するには、{水|みず}と{暖|あたた}かさと{酸素|さんそ}が{必要|ひつよう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad händer med bönorna redan nästa dag?",
+    "promptSv": "Vad blir grodden till?",
     "options": [
-     "De har fått blad",
-     "De har svällt",
-     "De har fått blommor",
-     "De har blivit svarta"
+     "Den första roten",
+     "Det första bladet",
+     "Fröskalet",
+     "En blomma"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Redan nästa dag har de svällt och blivit större.",
-    "explanationJa": "{次|つぎ}の{日|ひ}にはもう{豆|まめ}がふくらんでいます。"
+    "correctIndex": 0,
+    "explanationSv": "Grodden växer nedåt och blir den första roten.",
+    "explanationJa": "{芽|め}は{下|した}に{向|む}かって{伸|の}び、{最初|さいしょ}の{根|ね}になります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför kan groddplantan växa fast den inte har riktiga blad?",
+    "promptSv": "Varför kan en groddplanta växa fast den inte har riktiga blad?",
     "options": [
-     "Den får mat från papperet",
-     "Fröet har ett eget näringsförråd",
-     "Läraren ger den socker",
-     "Den växer bara i mörker"
+     "Den får mat från fröskalet",
+     "Den växer bara i mörker",
+     "Den tar mat från andra växter",
+     "Den lever på näringsförrådet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Fröet har ett eget näringsförråd … Det räcker tills groddplantan har fått riktiga blad.",
-    "explanationJa": "{種|たね}に{自分|じぶん}の{養分|ようぶん}の{蓄|たくわ}えがあるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Den lever på näringsförrådet tills den har fått riktiga blad och kan göra sin egen mat med hjälp av solljuset.",
+    "explanationJa": "{本当|ほんとう}の{葉|は}ができて{自分|じぶん}で{養分|ようぶん}をつくれるようになるまで、{養分|ようぶん}の{蓄|たくわ}えで{生|い}きています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla frön har samma groningstid.",
-    "correct": false,
-    "explanationSv": "Groningstiden är olika för olika växter.",
-    "explanationJa": "{発芽|はつが}までの{日数|にっすう}は{植物|しょくぶつ}によって{違|ちが}います。"
+    "focus": "inference",
+    "statementSv": "Vissa frön från träd gror först efter en kall vinter för att inte gro mitt i en kall höst.",
+    "correct": true,
+    "explanationSv": "På det sättet gror de på våren och inte mitt i en kall höst.",
+    "explanationJa": "そうすることで、{寒|さむ}い{秋|あき}ではなく{春|はる}に{発芽|はつが}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Läraren tror att kärnan från äpplet behöver kyla innan den kan gro.",
-    "correct": true,
-    "explanationSv": "Läraren tror att kärnan har frövila och behöver en tid i kyla först.",
-    "explanationJa": "{先生|せんせい}は、{種|たね}が{休眠|きゅうみん}していて、まずしばらく{寒|さむ}さにあてる{必要|ひつよう}があると{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett frö behöver vatten, syre och lagom värme för att gro. Fröet sväller när det tar upp vatten, fröskalet spricker och roten kommer ut först.",
-    "source": "Nationalencyklopedin (groning)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Många frön har frövila och gror först efter en period av kyla. Äppelkärnor behöver ofta två till tre månader i kyla (kallbehandling).",
-    "source": "Nationalencyklopedin (frövila, stratifiering)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bönor och solrosor är tvåhjärtbladiga och får två hjärtblad; gräs är enhjärtbladiga och får ett.",
-    "source": "Nationalencyklopedin (hjärtblad)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Frön är grobara för alltid.",
+    "correct": false,
+    "explanationSv": "Ett frö kan vara grobart i många år, men inte för alltid.",
+    "explanationJa": "{種|たね}は{何年|なんねん}も{発芽|はつが}{能力|のうりょく}を{保|たも}てますが、いつまでもではありません。"
    }
   ]
  },
@@ -157,9 +138,9 @@
   "scenarioSv": "Ni pratar om frön och om att få dem att gro.",
   "discussionPoints": [
    "Har du någon gång fått ett frö att gro? Vilket?",
-   "Vad behöver ett frö för att gro?",
-   "Har du ätit groddar? Vilka?",
-   "Varför tror du att vissa frön har frövila?"
+   "Vilka groddar äter man i Japan?",
+   "Varför tror du att vissa frön väntar länge innan de gror?",
+   "Vad skulle du vilja odla, om du hade en egen trädgård?"
   ]
  },
  "standard": 2
