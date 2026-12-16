@@ -1,19 +1,20 @@
 {
  "id": "m.atmosfarens-lager",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Atmosfärens lager",
  "titleJa": "{大気|たいき}の{層|そう}",
- "descriptionSv": "Lär dig hur atmosfären är uppbyggd i lager från marken upp mot rymden, vad som händer i varje lager och varför ozonskiktet är viktigt.",
- "descriptionJa": "{大気|たいき}が{地面|じめん}から{宇宙|うちゅう}に{向|む}かってどのような{層|そう}になっているか、それぞれの{層|そう}で{何|なに}が{起|お}こっているか、そしてオゾン{層|そう}がなぜ{大切|たいせつ}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva atmosfärens lägsta skikt och förklara hur uppvindar, moln och starka vindar högt uppe hänger ihop med väder och flyg.",
+ "descriptionJa": "{大気|たいき}の{下|した}のほうの{層|そう}について{説明|せつめい}し、{上昇気流|じょうしょうきりゅう}や{雲|くも}、{上空|じょうくう}の{強|つよ}い{風|かぜ}が{天気|てんき}や{飛行|ひこう}とどう{関係|かんけい}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T02",
  "tags": [
-  "natur",
-  "väder",
-  "atmosfären"
+  "meteorologi",
+  "atmosfär"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.molnbildning"
+ ],
  "related": [],
  "recommendedOrder": 2600.6048,
  "words": [
@@ -59,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En resa uppåt genom atmosfären",
+  "titleSv": "Luften i skikt",
   "paragraphs": [
-   "Tänk dig att du följer med en väderballong upp genom atmosfären. Atmosfären har flera skikt, och tyngdkraften håller kvar dem runt jorden. Längst ned finns troposfären. Där bor vi, och där finns nästan allt väder. Ju högre upp ballongen kommer, desto kallare blir det, ungefär sex grader för varje kilometer.",
-   "Efter ungefär tolv kilometer tar troposfären slut. Där flyger de stora flygplanen, och där blåser jetströmmen, en mycket stark vind från väster. Ovanför börjar stratosfären. Här finns det nästan inga moln, och himlen ser mörkare ut.",
-   "I stratosfären, ungefär 15–35 kilometer upp, finns ozonskiktet. Ozonet tar upp det mesta av solens UV-strålning, som annars skulle vara farlig för allt liv. Därför blir det varmare här ju högre upp man kommer. På ungefär 30 kilometers höjd har luften blivit så tunn att väderballongen går sönder.",
-   "Om vi kunde fortsätta, skulle vi komma till mesosfären, 50–85 kilometer upp. Det är det kallaste stället i atmosfären, nästan minus 90 grader. Det är här som de flesta meteorer brinner upp. Ovanför ligger termosfären. Där syns norrsken, och där åker rymdstationen ISS och många satelliter runt jorden.",
-   "Det finns ingen skarp gräns mellan atmosfären och rymden. Luften blir bara tunnare och tunnare. Men nästan all luft finns i de lägsta skikten: ungefär 80 procent av atmosfären finns i troposfären."
+   "Atmosfären är luften runt jordklotet. Den består av flera skikt, som ligger över varandra ungefär som i en tårta. Varje skikt har sin egen temperatur och sitt eget namn.",
+   "Det lägsta skiktet heter troposfären. Den går från marken upp till ungefär 8 kilometer längst i norr och söder och 16–18 kilometer vid ekvatorn. Här finns nästan all vattenånga, och därför bildas nästan alla moln här. Ju högre upp man kommer i troposfären, desto kallare blir det.",
+   "När solen värmer marken stiger varm luft uppåt. En sådan uppvind kallas termik. Luften svalnar när den stiger, och på en viss höjd blir vattenångan till droppar. Där ligger molnbasen, molnets platta undersida. Ett segelflygplan har ingen motor, så piloten letar efter termik under molnen för att komma högre upp.",
+   "Högst upp i troposfären blåser jetströmmen, ett smalt band av mycket stark vind från väster mot öster. Flygplan som flyger mot öster med jetströmmen kommer fram snabbare. För att mäta vind och temperatur på olika höjder skickar man upp väderballonger. De stiger tills luften är så tunn att de går sönder.",
+   "Ovanför troposfären ligger stratosfären, ungefär 12–50 kilometer upp. Där finns nästan inga moln. I stratosfären finns också ozonskiktet, som tar upp det mesta av solens farliga UV-strålning. På 1980-talet blev det mycket tunt över Antarktis, men efter att länderna förbjöd vissa gaser blir det långsamt tjockare igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "I vilket skikt finns nästan allt väder?",
+    "promptSv": "Var bildas nästan alla moln?",
     "options": [
-     "Stratosfären",
-     "Mesosfären",
-     "Troposfären",
-     "Termosfären"
+     "I stratosfären",
+     "I ozonskiktet",
+     "Ovanför jetströmmen",
+     "I troposfären"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Längst ned finns troposfären. Där bor vi, och där finns nästan allt väder.",
-    "explanationJa": "{対流圏|たいりゅうけん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Här finns nästan all vattenånga, och därför bildas nästan alla moln här.",
+    "explanationJa": "{対流圏|たいりゅうけん}には{水蒸気|すいじょうき}のほとんどがあるので、{雲|くも}のほとんどはそこでできます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir det varmare högre upp i stratosfären?",
+    "focus": "usage",
+    "promptSv": "Vad kallas molnets platta undersida?",
     "options": [
-     "Där finns jetströmmen",
-     "Där finns många moln",
-     "Luften är tjockare där",
-     "Ozonet tar upp solens UV-strålning"
+     "Termik",
+     "Skikt",
+     "Molnbas",
+     "Uppvind"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ozonet tar upp det mesta av solens UV-strålning … Därför blir det varmare här …",
-    "explanationJa": "オゾンが{紫外線|しがいせん}を{吸収|きゅうしゅう}するからです。"
+    "correctIndex": 2,
+    "explanationSv": "Där ligger molnbasen, molnets platta undersida.",
+    "explanationJa": "{雲|くも}の{平|たい}らな{底|そこ}の{部分|ぶぶん}を「molnbas（{雲底|うんてい}）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var brinner de flesta meteorer upp?",
-    "options": [
-     "I mesosfären",
-     "I troposfären",
-     "I ozonskiktet",
-     "På marken"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det är här som de flesta meteorer brinner upp.",
-    "explanationJa": "{中間圏|ちゅうかんけん}で{燃|も}えつきます。"
+    "focus": "inference",
+    "statementSv": "Ett segelflygplan kan komma högre upp utan motor.",
+    "correct": true,
+    "explanationSv": "Ett segelflygplan har ingen motor, så piloten letar efter termik under molnen för att komma högre upp.",
+    "explanationJa": "グライダーにはエンジンがありませんが、サーマルに{乗|の}ればより{高|たか}く{上|あ}がれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Väderballongen går sönder eftersom luften blir för tjock.",
+    "statementSv": "Jetströmmen blåser från öster mot väster.",
     "correct": false,
-    "explanationSv": "På ungefär 30 kilometers höjd har luften blivit så tunn att väderballongen går sönder.",
-    "explanationJa": "{空気|くうき}が{薄|うす}くなるので{破裂|はれつ}します。"
+    "explanationSv": "Högst upp i troposfären blåser jetströmmen, ett smalt band av mycket stark vind från väster mot öster.",
+    "explanationJa": "ジェット{気流|きりゅう}は{西|にし}から{東|ひがし}へ{吹|ふ}きます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det mesta av luften i atmosfären finns nära marken.",
-    "correct": true,
-    "explanationSv": "Ungefär 80 procent av atmosfären finns i troposfären.",
-    "explanationJa": "{空気|くうき}の{約|やく}80パーセントは{対流圏|たいりゅうけん}にあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Troposfären når omkring 8 km höjd vid polerna och 16–18 km vid ekvatorn. Den innehåller ungefär 75–80 % av atmosfärens massa och nästan all vattenånga, och temperaturen sjunker i genomsnitt omkring 6,5 °C per km.",
-    "source": "NOAA National Weather Service, ”JetStream: Layers of the Atmosphere”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stratosfären sträcker sig upp till omkring 50 km. Ozonskiktet ligger ungefär 15–35 km upp och tar upp det mesta av solens UV-strålning, och därför stiger temperaturen med höjden där.",
-    "source": "NASA, ”Ozone Facts”; NOAA, ”Stratosphere”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mesosfären, omkring 50–85 km upp, är atmosfärens kallaste lager, ned till omkring −90 °C, och där brinner de flesta meteorer upp. I termosfären syns norrsken, omkring 100–300 km upp, och där kretsar rymdstationen ISS, omkring 400 km upp.",
-    "source": "NASA, ”Earth’s Atmosphere”; Encyclopaedia Britannica, ”mesosphere”, ”thermosphere”, ”aurora”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Jetströmmar blåser i ett smalt band omkring 9–12 km upp, ofta med över 100 m/s i mitten.",
-    "source": "NOAA National Weather Service, ”The Jet Stream”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Väderballonger med radiosonder stiger till omkring 30–35 km innan de spricker.",
-    "source": "SMHI, ”Radiosondering”; NOAA, ”Radiosonde Observations”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ozonhålet över Antarktis upptäcktes på 1980-talet. Genom Montrealprotokollet (1987) fasades freonerna ut, och ozonskiktet återhämtar sig långsamt.",
-    "source": "UNEP; WMO, ”Scientific Assessment of Ozone Depletion 2022”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "detail",
+    "promptSv": "Vad händer till sist med en väderballong?",
+    "options": [
+     "Den går sönder",
+     "Den landar i havet",
+     "Den stannar i ozonskiktet",
+     "Den kommer tillbaka till marken hel"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De stiger tills luften är så tunn att de går sönder.",
+    "explanationJa": "{空気|くうき}がとても{薄|うす}くなると、{気球|ききゅう}は{割|わ}れてしまいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om atmosfärens olika skikt och om vad som händer högt uppe.",
+  "scenarioSv": "Ni pratar om atmosfären och om att flyga.",
   "discussionPoints": [
-   "Har du sett norrsken eller en meteor? Var då?",
-   "Hur skyddar du dig mot UV-strålning på sommaren?",
-   "Skulle du vilja åka upp i stratosfären? Varför eller varför inte?",
-   "Vad tycker du är mest spännande med atmosfären?"
+   "Har du flugit genom moln? Hur kändes det?",
+   "Skulle du vilja prova att flyga segelflygplan? Varför eller varför inte?",
+   "Varför tror du att det är viktigt att skydda ozonskiktet?",
+   "Vad skulle du vilja mäta med en väderballong?"
   ]
  },
  "standard": 2

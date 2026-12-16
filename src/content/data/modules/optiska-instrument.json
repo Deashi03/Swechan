@@ -1,18 +1,20 @@
 {
  "id": "m.optiska-instrument",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Optiska instrument",
  "titleJa": "{光学機器|こうがくきき}",
- "descriptionSv": "Lär dig hur lupp, mikroskop, kikare, teleskop och kamera använder linser, vad objektiv, okular och bländare gör, och varför man aldrig ska titta in i en laser.",
- "descriptionJa": "ルーペ、{顕微鏡|けんびきょう}、{双眼鏡|そうがんきょう}、{望遠鏡|ぼうえんきょう}、カメラがどのようにレンズを{使|つか}うのか、{対物|たいぶつ}レンズ、{接眼|せつがん}レンズ、{絞|しぼ}りの{働|はたら}き、そしてレーザーを{決|けっ}してのぞきこんではいけない{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur mikroskop, kikare, teleskop och periskop fungerar och hur man får skarpa bilder när man fotograferar.",
+ "descriptionJa": "{顕微鏡|けんびきょう}、{双眼鏡|そうがんきょう}、{望遠鏡|ぼうえんきょう}、{潜望鏡|せんぼうきょう}のしくみと、{写真|しゃしん}を{撮|と}るときにはっきりした{画像|がぞう}を{得|え}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T03",
  "tags": [
   "fysik",
   "optik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.polarisation"
+ ],
  "related": [],
  "recommendedOrder": 3310.6137,
  "words": [
@@ -58,107 +60,88 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag på museet",
+  "titleSv": "Linser, speglar och skarpa bilder",
   "paragraphs": [
-   "Elins klass besöker ett museum om optik. Först får de titta i en lupp och sedan i ett mikroskop. Mikroskopet har två sorters linser: objektivet nere vid det man tittar på och okularet uppe vid ögat. Med 400 gångers förstoring ser Elin små djur i en droppe vatten.",
-   "Sedan tittar de på apparater som gör saker långt bort större. En kikare har två rör, ett för varje öga. Ett teleskop är ofta mycket större och står i ett observatorium. Med det kan man se stjärnor och planeter. I ett rum finns också ett periskop. Med det kan man se över en hög vägg.",
-   "Elin tycker om att fotografera. Guiden visar en stor kamera på ett stativ. – Om man zoomar in ser saker långt bort ut att komma närmare, säger guiden. Men då måste man fokusera noga, annars blir bilden suddig.",
-   "Kameran har också en bländare. När det är mörkt blir hålet större, så att mer ljus kommer in. När solen lyser blir hålet mindre. Det fungerar ungefär som det svarta hålet mitt i ögat.",
-   "Till sist visar guiden en film med en projektor. Efter filmen får Elin prova en laser. Den ger en smal, röd ljusstråle. – Titta aldrig in i en laser, säger guiden. Den kan skada ögat."
+   "Många instrument för att se bygger på samma idé: linser eller speglar samlar ljus och gör en bild. I ett mikroskop gör objektivet en bild av det man tittar på, och okularet förstorar den bilden ännu mer. Har objektivet 40 gångers förstoring och okularet 10 gångers, blir förstoringen totalt 400 gånger.",
+   "En kikare är som två små teleskop bredvid varandra, ett för varje öga. En vanlig kikare har kanske 8 eller 10 gångers förstoring. Det räcker för att se fåglar eller båtar långt bort. Ett teleskop för stjärnor samlar mycket mer ljus och kan visa planeter och avlägsna galaxer.",
+   "De största teleskopen står i ett observatorium. Ett observatorium ligger ofta högt uppe på ett berg, där luften är torr och där det inte finns ljus från städer. Då blir himlen mörkare och bilden klarare.",
+   "Ett periskop använder speglar i stället för linser. Det är ett långt rör med en spegel i varje ände. Ljuset går in i den ände som är högst upp, studsar mot båda speglarna och kommer ut där man tittar. Så kan man se över vattnet fast man själv är under ytan.",
+   "Den som vill fotografera stjärnor eller djur långt bort behöver ofta ställa kameran på ett stativ. Om man håller kameran i handen rör den sig lite, och då blir bilden suddig. Det är också viktigt att fokusera noga, så att bilden blir skarp.",
+   "På mobilen kan man zooma in med fingrarna. Men om mobilen bara gör bilden större på skärmen, blir det inte fler detaljer. En lins som verkligen förstorar ger en skarpare bild än en bild som bara har gjorts större."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken lins i mikroskopet är närmast ögat?",
+    "promptSv": "Hur stor blir förstoringen om objektivet förstorar 40 gånger och okularet 10 gånger?",
     "options": [
-     "Objektivet",
-     "Okularet",
-     "Luppen",
-     "Bländaren"
+     "50 gånger",
+     "30 gånger",
+     "4 gånger",
+     "400 gånger"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… objektivet nere vid det man tittar på och okularet uppe vid ögat.",
-    "explanationJa": "{目|め}に{近|ちか}いのは{接眼|せつがん}レンズです。"
+    "correctIndex": 3,
+    "explanationSv": "Har objektivet 40 gångers förstoring och okularet 10 gångers, blir förstoringen totalt 400 gånger.",
+    "explanationJa": "{対物|たいぶつ}レンズが40{倍|ばい}、{接眼|せつがん}レンズが10{倍|ばい}なら、{全体|ぜんたい}の{倍率|ばいりつ}は400{倍|ばい}になります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var står ofta ett stort teleskop?",
+    "focus": "inference",
+    "promptSv": "Varför byggs observatorier ofta högt uppe på berg?",
     "options": [
-     "På en båt",
-     "I ett klassrum",
-     "På taket på ett hus",
-     "I ett observatorium"
+     "Där är himlen mörkare och bilden klarare",
+     "Där är det varmare",
+     "Där finns det fler fåglar",
+     "Där behöver man inget stativ"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ett teleskop är ofta mycket större och står i ett observatorium.",
-    "explanationJa": "{天文台|てんもんだい}にあります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste man fokusera noga när man zoomar in?",
-    "options": [
-     "Annars går kameran sönder",
-     "Annars blir bilden mörk",
-     "Annars blir bilden suddig",
-     "Annars blir bilden för stor"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Men då måste man fokusera noga, annars blir bilden suddig.",
-    "explanationJa": "そうしないと{写真|しゃしん}がぼやけるからです。"
+    "correctIndex": 0,
+    "explanationSv": "Då blir himlen mörkare och bilden klarare.",
+    "explanationJa": "{山|やま}の{上|うえ}は{空気|くうき}が{乾|かわ}いていて{町|まち}の{光|ひかり}がないので、{空|そら}が{暗|くら}く、{像|ぞう}がはっきりします。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "När det är mörkt blir hålet i bländaren mindre.",
-    "correct": false,
-    "explanationSv": "När det är mörkt blir hålet större, så att mer ljus kommer in.",
-    "explanationJa": "{暗|くら}いときは{穴|あな}が{大|おお}きくなります。"
+    "statementSv": "Ett periskop har två speglar.",
+    "correct": true,
+    "explanationSv": "Det är ett långt rör med en spegel i varje ände.",
+    "explanationJa": "{潜望鏡|せんぼうきょう}は、{両端|りょうたん}に{鏡|かがみ}が{一枚|いちまい}ずつある{長|なが}い{管|くだ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad gör man för att bilden ska bli skarp?",
+    "options": [
+     "Man fotograferar",
+     "Man fokuserar",
+     "Man zoomar in",
+     "Man tar bort stativet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det är också viktigt att fokusera noga, så att bilden blir skarp.",
+    "explanationJa": "{像|ぞう}がはっきりするように、きちんとピントを{合|あ}わせることが{大切|たいせつ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Guiden säger att man aldrig ska titta in i en laser.",
-    "correct": true,
-    "explanationSv": "– Titta aldrig in i en laser, säger guiden.",
-    "explanationJa": "レーザーをのぞきこんではいけないと{言|い}いました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett ljusmikroskop har objektiv (nära föremålet) och okular (vid ögat); den totala förstoringen är produkten av objektivets och okularets förstoring (t.ex. 40 × 10 = 400 gånger).",
-    "source": "Nationalencyklopedin, uppslaget ”mikroskop”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kamerans bländare öppnas mer i svagt ljus och fungerar ungefär som ögats pupill.",
-    "source": "Nationalencyklopedin, uppslaget ”bländare”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Laserljus kan skada ögat även från små lasrar.",
-    "source": "Strålsäkerhetsmyndigheten, ”Laserpekare”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "När man zoomar in på mobilen blir det alltid fler detaljer i bilden.",
+    "correct": false,
+    "explanationSv": "Men om mobilen bara gör bilden större på skärmen, blir det inte fler detaljer.",
+    "explanationJa": "スマートフォンが{画面|がめん}の{画像|がぞう}を{大|おお}きくするだけなら、{細|こま}かいところは{増|ふ}えません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om optiska instrument som ni har använt.",
+  "scenarioSv": "Ni pratar om kameror, kikare och andra optiska instrument.",
   "discussionPoints": [
-   "Har du tittat i ett mikroskop eller ett teleskop? Vad såg du?",
-   "Vad tycker du om att fotografera?",
-   "När skulle du vilja ha en kikare?",
-   "Var har du sett en projektor eller en laser?"
+   "Har du tittat genom ett mikroskop eller ett teleskop? Vad såg du?",
+   "Vad tycker du om att fotografera? Använder du mobil eller kamera?",
+   "När skulle du vilja använda en kikare?",
+   "Skulle du vilja besöka ett observatorium? Vad skulle du vilja se?"
   ]
  },
  "standard": 2

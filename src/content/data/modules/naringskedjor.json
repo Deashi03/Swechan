@@ -1,17 +1,18 @@
 {
  "id": "m.naringskedjor",
  "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Näringskedjor",
  "titleJa": "{食物連鎖|しょくもつれんさ}",
- "descriptionSv": "Lär dig beskriva vem som äter vem i naturen, hur energin går vidare i en näringskedja och vad som kan hända när en art försvinner.",
- "descriptionJa": "{自然|しぜん}の{中|なか}で{誰|だれ}が{誰|だれ}を{食|た}べるのか、{食物連鎖|しょくもつれんさ}の{中|なか}でエネルギーがどう{移|うつ}っていくのか、そして{一|ひと}つの{種|しゅ}がいなくなると{何|なに}が{起|お}こりうるのかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig förklara hur växter och djur i skogen hänger ihop genom vad de äter, och varför gamla och döda träd är viktiga för många arter.",
+ "descriptionJa": "{森|もり}の{植物|しょくぶつ}と{動物|どうぶつ}が{食|た}べるものを{通|つう}じてどうつながっているか、そして{古|ふる}い{木|き}や{枯|か}れた{木|き}がなぜ{多|おお}くの{種|しゅ}にとって{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T01",
  "tags": [
-  "natur",
-  "ekologi"
+  "biologi",
+  "ekologi",
+  "skog"
  ],
- "level": "B2",
+ "level": "B1",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 2900.6077,
@@ -58,113 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vem äter vem på ängen?",
+  "titleSv": "Vem äter vem i skogen?",
   "paragraphs": [
-   "I en näringskedja äter varje djur det som kommer före i kedjan. På en äng kan det se ut så här: en gräshoppa äter gräs, gräshoppan blir byte för en groda, och grodan fångas av en hök.",
-   "Gräshoppan är en växtätare. Grodan och höken är köttätare. Båda är rovdjur, men grodan är också ett bytesdjur. Höken jagar mest fåglar och små däggdjur, men ibland tar den också en groda. Nästan inga djur jagar en vuxen hök, så den är ett topprovdjur.",
-   "När djuren äter växterna, överför växterna energi från solen till djuren. Men det mesta av energin försvinner på vägen. Därför finns det mycket färre rovdjur än växtätare.",
-   "I verkligheten äter de flesta djur mer än en sorts mat. Därför hänger alla kedjor ihop i en stor näringsväv. I havet börjar många kedjor med plankton.",
-   "Alla arter är beroende av varandra. I ett friskt ekosystem finns det en jämvikt mellan rovdjur och bytesdjur. Om en art försvinner kan det rubba jämvikten och starta en kedjereaktion. Om grodorna dör, blir det till exempel fler gräshoppor och mindre mat för höken."
+   "En näringskedja visar vem som äter vem i naturen. Den börjar nästan alltid med en växt, som får sin energi från solen. Sedan kommer en växtätare, till exempel en hare som äter gräs. Sist kommer en köttätare, till exempel en räv som äter haren. Gräs, hare och räv är alltså en enkel näringskedja.",
+   "I en skog med lövträd finns det många sådana kedjor. En gammal ek kan vara hem för hundratals arter. Insekter äter bladen, och fåglar äter insekterna. När eken blir mycket gammal blir den ofta ihålig, och då kan ugglor bo i hålet.",
+   "Även död ved är viktig. När ett träd dör får det helst ligga kvar i skogen. Svampar och små djur bryter ner den döda veden, och tusentals arter lever av den. En hackspett letar efter insekter i död ved och slår hål i trädet med näbben. Hålen blir senare hem för andra fåglar.",
+   "Död ved finns inte bara i träd som har fallit. En stubbe som står kvar efter att man har tagit ner ett träd blir också ett hem för insekter och svampar. När det är fuktigt bryts den döda veden ner snabbare, eftersom svampar trivs när det är blött.",
+   "I skogsbrynet, där skogen slutar och ängen börjar, finns ofta särskilt många arter. Där finns både ljus och skydd. Rådjur äter av buskarna på kvällen, och räven jagar möss i gräset. På så sätt hänger alla delar av skogen ihop."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad äter grodan i näringskedjan på ängen?",
+    "promptSv": "Med vad börjar nästan alla näringskedjor?",
     "options": [
-     "Gräshoppor",
-     "Gräs",
-     "Hökar",
-     "Plankton"
+     "Med en växt",
+     "Med en köttätare",
+     "Med en hackspett",
+     "Med död ved"
     ],
     "correctIndex": 0,
-    "explanationSv": "En gräshoppa äter gräs, gräshoppan blir byte för en groda.",
-    "explanationJa": "カエルはバッタを{食|た}べます。"
+    "explanationSv": "Den börjar nästan alltid med en växt, som får sin energi från solen.",
+    "explanationJa": "{食物連鎖|しょくもつれんさ}は、ほとんどいつも{太陽|たいよう}からエネルギーを{得|え}る{植物|しょくぶつ}から{始|はじ}まります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "statementSv": "Grodan är både ett rovdjur och ett bytesdjur.",
-    "correct": true,
-    "explanationSv": "Båda är rovdjur, men grodan är också ett bytesdjur.",
-    "explanationJa": "カエルは{獲物|えもの}を{狩|か}りますが、タカに{食|た}べられることもあります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför finns det färre rovdjur än växtätare?",
-    "options": [
-     "Rovdjuren äter inte varje dag",
-     "Det mesta av energin försvinner på vägen",
-     "Växtätarna jagar rovdjuren",
-     "Det finns för mycket gräs"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Men det mesta av energin försvinner på vägen. Därför finns det mycket färre rovdjur än växtätare.",
-    "explanationJa": "エネルギーの{大部分|だいぶぶん}が{途中|とちゅう}で{失|うしな}われるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
     "focus": "usage",
-    "promptSv": "Vad är en näringsväv?",
+    "promptSv": "Vad är haren i näringskedjan gräs, hare och räv?",
     "options": [
-     "Ett nät som fiskare använder",
-     "Många näringskedjor som hänger ihop",
-     "En sorts plankton",
-     "Ett bo för fåglar"
+     "En köttätare",
+     "En stubbe",
+     "En växtätare",
+     "En växt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Därför hänger alla kedjor ihop i en stor näringsväv.",
-    "explanationJa": "つながり{合|あ}った{多|おお}くの{食物連鎖|しょくもつれんさ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Sedan kommer en växtätare, till exempel en hare som äter gräs.",
+    "explanationJa": "{草|くさ}を{食|た}べるノウサギは「växtätare（{草食動物|そうしょくどうぶつ}）」です。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Hackspettens hål kan bli hem för andra fåglar.",
+    "correct": true,
+    "explanationSv": "Hålen blir senare hem för andra fåglar.",
+    "explanationJa": "キツツキのあけた{穴|あな}は、あとでほかの{鳥|とり}の{住|す}みかになります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Det är bäst för naturen att ta bort alla döda träd från skogen.",
+    "correct": false,
+    "explanationSv": "När ett träd dör får det helst ligga kvar i skogen.",
+    "explanationJa": "{枯|か}れた{木|き}は、できれば{森|もり}にそのまま{残|のこ}すほうがよいのです。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Om grodorna försvinner påverkar det bara grodorna.",
-    "correct": false,
-    "explanationSv": "Om grodorna dör, blir det till exempel fler gräshoppor och mindre mat för höken.",
-    "explanationJa": "バッタやタカにも{影響|えいきょう}が{出|で}ます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bara en liten del av energin, ofta omkring tio procent, går vidare från en näringsnivå till nästa. Resten används av djuren eller försvinner som värme.",
-    "source": "Nationalencyklopedin, ”näringskedja”, ”ekologisk pyramid”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Duvhök och sparvhök jagar främst fåglar. Duvhöken tar också däggdjur som ekorrar och harar och ibland andra smådjur.",
-    "source": "SLU Artdatabanken, ”Duvhök”, ”Sparvhök”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Grodor äter insekter och blir själva byte för bland annat ormar, fåglar och däggdjur.",
-    "source": "Nationalencyklopedin, ”grodor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I havet börjar många näringskedjor med plankton.",
-    "source": "Nationalencyklopedin, ”plankton”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför bryts död ved ner snabbare när det är fuktigt?",
+    "options": [
+     "Svampar trivs när det är blött",
+     "Insekterna flyttar därifrån",
+     "Hackspettar slår fler hål",
+     "Solen värmer den döda veden"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När det är fuktigt bryts den döda veden ner snabbare, eftersom svampar trivs när det är blött.",
+    "explanationJa": "キノコなどの{菌類|きんるい}はぬれたところを{好|この}むので、{湿|しめ}っていると{木|き}が{早|はや}く{分解|ぶんかい}されます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vem som äter vem i naturen.",
+  "scenarioSv": "Ni pratar om djur och växter i skogen.",
   "discussionPoints": [
-   "Kan du rita en näringskedja från en sjö eller ett hav?",
-   "Vilket djur är ett topprovdjur i Japan?",
-   "Vad kan hända om en art försvinner ur en näringsväv?",
-   "Var finns människan i näringskedjan?"
+   "Vilka djur har du sett i en skog i Sverige eller i Japan?",
+   "Kan du rita en näringskedja från en skog eller en sjö?",
+   "Varför tror du att många vill ta bort döda träd från skogen?",
+   "Har du hört en hackspett? Hur lät det?"
   ]
  },
  "standard": 2

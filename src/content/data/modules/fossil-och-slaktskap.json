@@ -1,19 +1,21 @@
 {
  "id": "m.fossil-och-slaktskap",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Fossil och släktskap",
  "titleJa": "{化石|かせき}と{類縁関係|るいえんかんけい}",
- "descriptionSv": "Lär dig hur fossil bildas och dateras, vad trilobiter, ammoniter och urfågeln berättar om livet förr, och hur benbyggnaden visar att arter är besläktade.",
- "descriptionJa": "{化石|かせき}がどのようにでき、どのように{年代|ねんだい}が{測定|そくてい}されるのかを{学|まな}びます。{三葉虫|さんようちゅう}やアンモナイト、{始祖鳥|しそちょう}が{昔|むかし}の{生命|せいめい}について{何|なに}を{教|おし}えてくれるのか、そして{骨格|こっかく}の{構造|こうぞう}から{種|しゅ}の{類縁関係|るいえんかんけい}がわかることを{理解|りかい}します。",
+ "descriptionSv": "Lär dig förklara hur fossil bildas och hur de visar vilka djur som levde förr och hur arter är släkt med varandra.",
+ "descriptionJa": "{化石|かせき}がどのようにできるか、そして{化石|かせき}から{昔|むかし}どんな{動物|どうぶつ}がいたか、{種|しゅ}どうしがどのように{近|ちか}い{関係|かんけい}にあるかがわかることを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T03",
  "tags": [
   "biologi",
   "evolution",
-  "naturvetenskap"
+  "fossil"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.artbildning"
+ ],
  "related": [],
  "recommendedOrder": 3510.6097,
  "words": [
@@ -59,119 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett fynd i kalkstenen",
+  "titleSv": "Spår av liv i stenen",
   "paragraphs": [
-   "Lina och hennes pappa går längs stranden på Öland. I en kalkstenshäll ser Lina något konstigt: ett avtryck av ett litet djur med skal i tre delar. – Det är en trilobit, säger pappa. Den levde i havet för över 450 miljoner år sedan.",
-   "Fossil bildas när döda djur eller växter hamnar i lera eller sand som blir till sten. Djupare jordlager är oftast äldre. Forskarna kan också datera stenen genom att mäta radioaktiva ämnen i den. Ett djurben eller en trädstam kan bli helt förstenad.",
-   "På museet i Stockholm ser de fler fossil: en rund ammonit, en insekt i bärnsten, en mammut från istiden och skelettet av en dinosaurie. En paleontolog berättar om urfågeln, som hade både fjädrar och tänder. – Fåglarna är besläktade med dinosaurierna, säger hon.",
-   "Hon visar också att människans arm, fladdermusens vinge och valens fena har samma benbyggnad. Det tyder på att djuren har samma förfader. Många arter är utdöda, men några har nästan inte förändrats alls. Dolksvansen kallas därför ett levande fossil.",
-   "På vägen hem frågar Lina om hon får behålla sin trilobit. – Ja, men på vissa platser är det förbjudet att plocka fossil, säger pappa. Kolla alltid reglerna först."
+   "Ett fossil är rester av ett djur eller en växt som levde för mycket länge sedan. Fossil bildas när döda djur eller växter hamnar i lera eller sand som långsamt blir till sten. Ibland blir ett ben eller en trädstam helt förstenad. Ofta finns bara ett avtryck kvar: djuret är borta, men formen syns i stenen.",
+   "I kalksten på Öland och Gotland är det vanligt att hitta trilobiter. De var små havsdjur med skal i tre delar, och de fanns i haven i mer än 250 miljoner år. Ammoniter är också vanliga fossil. De hade ett runt skal som snurrar inåt.",
+   "De mest kända fossilen kommer från dinosaurierna. De levde på jorden i mer än 150 miljoner år. För ungefär 66 miljoner år sedan dog de stora dinosaurierna ut, samtidigt som ammoniterna. Urfågeln, som hittades i Tyskland på 1860-talet, hade både fjädrar och tänder. Den visar att fåglarna är släkt med dinosaurierna.",
+   "De flesta arter som har levt på jorden är i dag utdöda. Men några arter har nästan inte förändrats på mycket lång tid. De kallas levande fossil. Även sköldpaddan har sett ungefär likadan ut i över 200 miljoner år.",
+   "Fossil hjälper forskarna att förstå hur arter är släkt med varandra. Djupare lager i marken är oftast äldre än lagren ovanför. Genom att jämföra fossil från olika lager kan man se hur livet har förändrats. På vissa platser är det förbjudet att plocka fossil, så det är bra att kolla reglerna först."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hittade Lina på stranden?",
+    "promptSv": "Hur bildas fossil?",
     "options": [
-     "Ett avtryck av en trilobit",
-     "En ammonit i bärnsten",
-     "Ett ben av en mammut",
-     "En förstenad trädstam"
+     "Djur äter sten och blir hårda",
+     "Döda djur och växter hamnar i lera eller sand som blir sten",
+     "Is fryser djuren i tusentals år",
+     "Människor gör dem av lera"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… ett avtryck av ett litet djur med skal i tre delar. – Det är en trilobit …",
-    "explanationJa": "{三葉虫|さんようちゅう}の{跡|あと}を{見|み}つけました。"
+    "correctIndex": 1,
+    "explanationSv": "Fossil bildas när döda djur eller växter hamnar i lera eller sand som långsamt blir till sten.",
+    "explanationJa": "{化石|かせき}は、{死|し}んだ{動物|どうぶつ}や{植物|しょくぶつ}が{泥|どろ}や{砂|すな}に{埋|う}まり、それがゆっくり{石|いし}になってできます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vilka jordlager är oftast äldst?",
+    "promptSv": "Vad kallas formen som blir kvar i stenen när djuret är borta?",
     "options": [
-     "De översta",
-     "De som ligger vid stranden",
-     "De djupaste",
-     "De som har bärnsten"
+     "En ammonit",
+     "Ett levande fossil",
+     "En urfågel",
+     "Ett avtryck"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Djupare jordlager är oftast äldre.",
-    "explanationJa": "{深|ふか}い{地層|ちそう}ほどふつう{古|ふる}いです。"
+    "correctIndex": 3,
+    "explanationSv": "Ofta finns bara ett avtryck kvar: djuret är borta, men formen syns i stenen.",
+    "explanationJa": "{動物|どうぶつ}がなくなっても{石|いし}に{残|のこ}った{形|かたち}を「avtryck（{跡|あと}）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför säger paleontologen att fåglarna är besläktade med dinosaurierna?",
-    "options": [
-     "Fåglar äter samma mat som dinosaurier",
-     "Urfågeln hade både fjädrar och tänder",
-     "Fåglar och dinosaurier är lika stora",
-     "Dinosaurierna kunde flyga"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En paleontolog berättar om urfågeln, som hade både fjädrar och tänder.",
-    "explanationJa": "{始祖鳥|しそちょう}に{羽|はね}と{歯|は}の{両方|りょうほう}があったからです。"
+    "focus": "detail",
+    "statementSv": "Urfågeln hade både fjädrar och tänder.",
+    "correct": true,
+    "explanationSv": "Urfågeln, som hittades i Tyskland på 1860-talet, hade både fjädrar och tänder.",
+    "explanationJa": "{始祖鳥|しそちょう}には{羽|はね}も{歯|は}もありました。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En människas arm och en vals fena har samma benbyggnad.",
-    "correct": true,
-    "explanationSv": "… människans arm, fladdermusens vinge och valens fena har samma benbyggnad.",
-    "explanationJa": "{骨|ほね}の{組|く}み{立|た}ては{同|おな}じです。"
+    "focus": "inference",
+    "statementSv": "Ett fossil som ligger djupare i marken är oftast yngre.",
+    "correct": false,
+    "explanationSv": "Djupare lager i marken är oftast äldre än lagren ovanför.",
+    "explanationJa": "{深|ふか}い{層|そう}ほどふつうは{古|ふる}いので、{深|ふか}いところの{化石|かせき}のほうが{古|ふる}いことが{多|おお}いです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ett levande fossil är ett djur som har förändrats mycket på kort tid.",
-    "correct": false,
-    "explanationSv": "… några har nästan inte förändrats alls. Dolksvansen kallas därför ett levande fossil.",
-    "explanationJa": "「{生|い}きた{化石|かせき}」はほとんど{変化|へんか}していない{種|しゅ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Trilobiter levde från kambrium till slutet av perm, cirka 521–252 miljoner år sedan. I Ölands kalksten finns trilobiter från ordovicium, cirka 485–444 miljoner år sedan.",
-    "source": "Nationalencyklopedin, uppslagsordet ”trilobiter”; Sveriges geologiska undersökning (SGU)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Urfågeln (Archaeopteryx) hittades i Solnhofen i Tyskland år 1861 och hade fjädrar, tänder och klor på vingarna.",
-    "source": "Nationalencyklopedin, uppslagsordet ”urfåglar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ammoniterna dog ut för omkring 66 miljoner år sedan, samtidigt som dinosaurierna.",
-    "source": "Nationalencyklopedin, uppslagsordet ”ammoniter”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Dolksvansar har förändrats mycket lite på hundratals miljoner år och kallas levande fossil.",
-    "source": "Nationalencyklopedin, uppslagsordet ”dolksvansar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Det kan vara förbjudet att samla fossil i naturreservat, till exempel på delar av Öland.",
-    "source": "Länsstyrelsen i Kalmar län, föreskrifter för naturreservat på Öland",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför är urfågeln viktig för forskarna?",
+    "options": [
+     "Den är ett levande fossil",
+     "Den levde i havet",
+     "Den hittades på Öland",
+     "Den visar att fåglarna är släkt med dinosaurierna"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den visar att fåglarna är släkt med dinosaurierna.",
+    "explanationJa": "{始祖鳥|しそちょう}は、{鳥|とり}が{恐竜|きょうりゅう}の{仲間|なかま}であることを{示|しめ}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fossil och om vad de berättar om livet förr.",
+  "scenarioSv": "Ni pratar om fossil och om djur som levde för länge sedan.",
   "discussionPoints": [
-   "Har du någon gång hittat ett fossil eller sett ett på museum?",
-   "Vilket utdött djur skulle du vilja se levande?",
-   "Varför tror du att fossil är viktiga för forskarna?",
-   "Vilket djur tror du att människan är närmast besläktad med?"
+   "Har du hittat ett fossil någon gång? Var?",
+   "Vilka fossil eller dinosaurier har du sett på museum?",
+   "Varför tror du att så många arter är utdöda i dag?",
+   "Tycker du att man ska få plocka fossil i naturen?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.sedimentara-bergarter",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sedimentära bergarter",
  "titleJa": "{堆積岩|たいせきがん}",
- "descriptionSv": "Lär dig hur lager av sand, lera och skal blir till sten, vad fossil berättar om gamla hav och vilka sedimentära bergarter som finns i Sverige.",
- "descriptionJa": "{砂|すな}や{泥|どろ}、{貝殻|かいがら}の{層|そう}がどのように{石|いし}になるか、{化石|かせき}が{昔|むかし}の{海|うみ}について{何|なに}を{教|おし}えてくれるか、スウェーデンにどんな{堆積岩|たいせきがん}があるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara skillnaden mellan bergarter som bildas av smält sten och bergarter som bildas av lager av sand och lera, och var man möter dem.",
+ "descriptionJa": "{溶|と}けた{石|いし}からできる{岩石|がんせき}と、{砂|すな}や{粘土|ねんど}の{層|そう}からできる{岩石|がんせき}の{違|ちが}い、そしてそれらにどこで{出会|であ}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A01-T02",
  "tags": [
   "natur",
@@ -13,7 +13,9 @@
   "bergarter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.magmatiska-bergarter"
+ ],
  "related": [],
  "recommendedOrder": 2500.6101,
  "words": [
@@ -59,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett hav av sten",
+  "titleSv": "Sten av eld och sten av lager",
   "paragraphs": [
-   "Jonas och hans klass är på Gotland med läraren Sara. De står vid en hög klippa vid vattnet. – Titta på berget, säger Sara. Ser ni alla lager? Varje lager är en gammal avlagring.",
-   "– För ungefär 430 miljoner år sedan låg Gotland i ett varmt hav, långt söder om där det ligger i dag, berättar Sara. På havsbotten levde koraller och många andra djur. När djuren dog sjönk deras skal till botten.",
-   "– Lager efter lager hamnade ovanpå varandra, och tyngden pressade ihop dem. Till slut blev de till sten. Så bildades kalkstenen här. Det är en sedimentär bergart. Just då hittar Jonas ett fossil i klippan: ett litet snäckskal av sten.",
-   "Sara tar fram en annan sten ur sin väska. – Det här är sandsten. Den består av korn av sand som har pressats ihop. Sandsten är porös, så vatten kan gå in i den. Förr gjorde man slipstenar av sandsten från Gotland och sålde dem till många länder.",
-   "– Det finns fler sedimentära bergarter, säger Sara. Lerskiffer är mörk och har bildats av lera. I ett konglomerat sitter runda stenar som vatten har nött. Och i Skåne har man tagit upp kol ur berggrunden. Kol har bildats av växter som levde för mycket länge sedan."
+   "Magmatiska bergarter bildas av het, smält sten. Hur de ser ut beror på hur snabbt stenen svalnar. Basalt är mörk och finkornig, eftersom den har svalnat snabbt vid ytan. Den är den vanligaste bergarten på jordens yta, och under de stora haven finns mest basalt.",
+   "Diabas har stelnat i sprickor i berget. Den är nästan svart och blir blank när man slipar den, och därför används den ofta till gravstenar. Porfyr har några stora korn i en massa av mycket små korn. Det visar att stenen först svalnade långsamt och sedan snabbt. Den röda porfyren från Älvdalen i Dalarna är känd för sin vackra färg.",
+   "Hårda magmatiska bergarter, särskilt granit, har länge använts till gatsten. Gatstenen i många gamla stadskärnor har legat där i hundratals år.",
+   "Sedimentära bergarter bildas på ett helt annat sätt. Floder för med sig sand och lera ut i sjöar och hav. Där sjunker de till botten och bildar avlagringar. Under mycket lång tid kommer nya lager ovanpå, och tyngden pressar ihop de gamla lagren till sten. Därför har sedimentära bergarter ofta tydliga lager.",
+   "Sand som har pressats ihop blir sandsten. Om man tar på den känner man kornen. Mycket fin lera som har sjunkit till havsbotten i stilla vatten blir lerskiffer, en mörk sten som delar sig i tunna lager. Det är i sådana bergarter som man oftast hittar fossil."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är varje lager i berget, enligt Sara?",
+    "promptSv": "Var finns det mest basalt?",
     "options": [
-     "En gammal avlagring",
-     "En spricka efter is",
-     "Ett spår efter människor",
-     "En sorts korall"
+     "I Älvdalen",
+     "Under de stora haven",
+     "I gamla stadskärnor",
+     "I sprickor i granit"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Varje lager är en gammal avlagring.",
-    "explanationJa": "{一|ひと}つ{一|ひと}つの{層|そう}は{古|ふる}い{堆積物|たいせきぶつ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Den är den vanligaste bergarten på jordens yta, och under de stora haven finns mest basalt.",
+    "explanationJa": "{大|おお}きな{海|うみ}の{底|そこ}には、おもに{玄武岩|げんぶがん}があります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Hur blev skalen på havsbotten till sten?",
+    "focus": "inference",
+    "promptSv": "Varför används diabas ofta till gravstenar?",
     "options": [
-     "De smälte i värmen",
-     "Människor byggde murar av dem",
-     "Tyngden pressade ihop lagren",
-     "Vinden tog dem till land"
+     "Den är mjuk och lätt",
+     "Den är svart och blir blank när man slipar den",
+     "Den är röd och har stora korn",
+     "Den delar sig i tunna lager"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… tyngden pressade ihop dem. Till slut blev de till sten.",
-    "explanationJa": "{重|おも}さで{層|そう}が{押|お}し{固|かた}められたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad hittar Jonas i klippan?",
-    "options": [
-     "Ett fossil av ett snäckskal",
-     "En bit kol",
-     "En slipsten",
-     "En korall som lever"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Just då hittar Jonas ett fossil i klippan: ett litet snäckskal av sten.",
-    "explanationJa": "{石|いし}になった{小|ちい}さな{貝殻|かいがら}の{化石|かせき}です。"
+    "correctIndex": 1,
+    "explanationSv": "Den är nästan svart och blir blank när man slipar den, och därför används den ofta till gravstenar.",
+    "explanationJa": "{輝緑岩|きりょくがん}はほとんど{黒|くろ}く、{磨|みが}くとつやが{出|で}るので、よく{墓石|ぼせき}に{使|つか}われます。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Porfyr har bara mycket små korn.",
+    "correct": false,
+    "explanationSv": "Porfyr har några stora korn i en massa av mycket små korn.",
+    "explanationJa": "{斑岩|はんがん}には、{細|こま}かい{粒|つぶ}の{中|なか}に{大|おお}きな{粒|つぶ}がいくつかあります。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "statementSv": "Vatten kan gå in i sandsten eftersom den är porös.",
-    "correct": true,
-    "explanationSv": "Sandsten är porös, så vatten kan gå in i den.",
-    "explanationJa": "{砂岩|さがん}は{多孔質|たこうしつ}なので、{水|みず}がしみこみます。"
+    "promptSv": "Vad kallas ett lager av sand eller lera som har sjunkit till botten?",
+    "options": [
+     "En avlagring",
+     "En gatsten",
+     "En porfyr",
+     "En havsbotten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Där sjunker de till botten och bildar avlagringar.",
+    "explanationJa": "{底|そこ}にたまった{砂|すな}や{粘土|ねんど}の{層|そう}を「avlagring（{堆積物|たいせきぶつ}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Gotland har alltid legat där det ligger i dag.",
-    "correct": false,
-    "explanationSv": "… låg Gotland i ett varmt hav, långt söder om där det ligger i dag …",
-    "explanationJa": "{昔|むかし}はずっと{南|みなみ}の{暖|あたた}かい{海|うみ}にありました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gotlands berggrund består av kalksten och märgelsten från silurtiden, omkring 440–420 miljoner år sedan. Den bildades i ett varmt och grunt hav med korallrev, när kontinenten låg långt söderut.",
-    "source": "SGU, ”Gotlands berggrund”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sandsten från Gotland har sedan medeltiden brutits till bland annat slipstenar, som såldes till många länder.",
-    "source": "Gotlands museum; SGU",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stenkol har brutits i nordvästra Skåne, till exempel vid Höganäs och Bjuv; kol har bildats av växtrester.",
-    "source": "SGU; Nationalencyklopedin, ”stenkol”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sedimentära bergarter som sandsten, kalksten, lerskiffer och konglomerat bildas av avlagringar som pressas ihop.",
-    "source": "Nationalencyklopedin, ”sedimentära bergarter”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Man hittar oftare fossil i lerskiffer än i basalt.",
+    "correct": true,
+    "explanationSv": "Det är i sådana bergarter som man oftast hittar fossil.",
+    "explanationJa": "{化石|かせき}は、{頁岩|けつがん}のような{堆積岩|たいせきがん}の{中|なか}でよく{見|み}つかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stenar med lager och om fossil.",
+  "scenarioSv": "Ni pratar om stenar som ni ser i naturen och i staden.",
   "discussionPoints": [
-   "Har du hittat ett fossil eller ett vackert snäckskal någon gång?",
-   "Vilka byggnader av sandsten eller kalksten känner du till?",
-   "Varför tror du att man hittar fossil i sedimentära bergarter?",
-   "Hur tror du att platsen där du bor såg ut för miljoner år sedan?"
+   "Har du sett gatsten i en gammal stad? Var?",
+   "Vilka bergarter tror du att det finns där du bor?",
+   "Har du varit på en plats med svart basalt, till exempel en vulkanö?",
+   "Varför tror du att man byggde många kyrkor av sandsten?"
   ]
  },
  "standard": 2
