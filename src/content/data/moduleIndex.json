@@ -1904,17 +1904,21 @@
   {
    "id": "m.matsvinn-och-rester",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Matsvinn och rester",
    "titleJa": "{食品|しょくひん}ロスと{残|のこ}り{物|もの}",
-   "descriptionSv": "Du lär dig prata om hur man slänger mindre mat: planera inköpen, använda det som blir över och sortera det som ändå måste slängas.",
-   "descriptionJa": "{食|た}べ{物|もの}を{捨|す}てる{量|りょう}を{減|へ}らす{方法|ほうほう}について{話|はな}せるようになります。{買|か}い{物|もの}の{計画|けいかく}、{残|のこ}り{物|もの}の{活用|かつよう}、どうしても{捨|す}てるものの{分別|ぶんべつ}です。",
+   "descriptionSv": "Lär dig prata om hur man kan slänga mindre mat: planera inköpen, använda rester och sortera det som inte går att äta.",
+   "descriptionJa": "{買|か}い{物|もの}を{計画|けいかく}したり、{残|のこ}り{物|もの}を{使|つか}ったり、{食|た}べられないものを{分別|ぶんべつ}したりして、{捨|す}てる{食|た}べ{物|もの}を{減|へ}らす{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "mat",
+    "miljö",
+    "hemmet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.stark-och-mild-mat"
+   ],
    "related": [],
    "recommendedOrder": 5.5061,
    "words": [
@@ -5265,19 +5269,23 @@
    "bodyFile": "fran-vind-till-bottenvaning.json"
   },
   {
-   "id": "m.v2-063",
-   "contentVersion": 6,
-   "updatedAt": "2026-11-27",
-   "titleSv": "Flytta till ny bostad (utkast)",
-   "titleJa": "{新|あたら}しい{住|す}まいへの{引|ひ}っ{越|こ}し",
-   "descriptionSv": "Lär dig prata om en flytt från början till slut: att packa, att flytta ut och att fira i det nya hemmet.",
-   "descriptionJa": "{荷造|にづく}りから{退去|たいきょ}、{新|あたら}しい{家|いえ}でのお{祝|いわ}いまで、{引|ひ}っ{越|こ}しについて{最初|さいしょ}から{最後|さいご}まで{話|はな}せるようになります。",
+   "id": "m.flytta-till-en-ny-bostad",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Flytta till ny bostad",
+   "titleJa": "{新|あたら}しい{住|す}まいに{引|ひ}っ{越|こ}す",
+   "descriptionSv": "Lär dig prata om att flytta: packa och märka lådor, skydda saker som lätt går sönder och packa upp i det nya hemmet.",
+   "descriptionJa": "{引|ひ}っ{越|こ}しについて{話|はな}せるようになります。{箱|はこ}に{詰|つ}めて{印|しるし}をつけること、{壊|こわ}れやすいものを{守|まも}ること、{新|あたら}しい{家|いえ}で{荷解|にほど}きすることなどです。",
    "categoryId": "R01-A01-T01",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "flytt",
+    "boende"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.fran-vind-till-bottenvaning"
+   ],
    "related": [],
    "recommendedOrder": 200.5063,
    "words": [
@@ -5323,7 +5331,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-063.json"
+   "bodyFile": "flytta-till-en-ny-bostad.json"
   },
   {
    "id": "m.v2-201",
