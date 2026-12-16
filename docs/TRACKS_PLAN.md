@@ -33,3 +33,7 @@ Produktägaren godkände planen 12 december 2026 ("Ämnesspår för modulerna �
 - **Kompissvenska och Småord & sambandsord** kom i 1.10 och ligger inne i Vardag 1. Studiesvenska kom i 1.8 och börjar Universitetsord.
 - **Textrepetitionens tyngd** räknar alla ord i texten för texter som lästs från 1.6 (orden sparas när texten läses). För texter som lästes före 1.6 räknas modulens egna ord tills texten har visats en gång.
 - **Inriktningen** (1.11) ändrar bara ordningen i appen. Texterna är skrivna för vägen utan inriktning, så ett valt ämne har okända ordformer i Grundkursen (725–1 593 beroende på ämne, `npm run tracks:order -- --focus`). Ämnet behöver ett eget omsorgspass när det är valt.
+
+## Etapp 11: universitetsstigar med fokus
+
+Produktägarens beslut 16 december 2026, efter etapp 10: Vardagssvenska är en stig, och Universitetssvenska delas i stigarna STEM, Humaniora och Samhälle, med Studiesvenska som en egen kort stig i femordsmoduler. Varannan modul och den rekommenderade modulen står kvar, och ett valt fokus får två av tre universitetsmoduler. Hela beskrivningen: `docs/TRACKS_PLAN_ETAPP11.md`.
