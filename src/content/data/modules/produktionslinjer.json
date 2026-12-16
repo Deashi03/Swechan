@@ -1,19 +1,20 @@
 {
  "id": "m.produktionslinjer",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Produktionslinjer",
  "titleJa": "{生産|せいさん}ライン",
- "descriptionSv": "Hur arbetet i en fabrik är organiserat: hur en produkt växer fram längs en produktionslinje, vad som händer vid varje arbetsstation och hur man talar om takt, skift och stopp när man gör praktik eller jobbar i industrin.",
- "descriptionJa": "{工場|こうじょう}の{仕事|しごと}のしくみ：{製品|せいひん}が{生産|せいさん}ラインに{沿|そ}ってどのようにできあがるか、{各|かく}{作業|さぎょう}ステーションで{何|なに}をするか、そして{実習|じっしゅう}や{工場|こうじょう}の{仕事|しごと}で、ペース、シフト、{停止|ていし}についてどう{話|はな}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur arbetet på en produktionslinje är uppdelat och hur en färdig vara kommer från fabriken till butiken.",
+ "descriptionJa": "{生産|せいさん}ラインでの{仕事|しごと}がどのように{分|わ}けられているか、そして{完成|かんせい}した{商品|しょうひん}が{工場|こうじょう}から{店|みせ}までどう{届|とど}くかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T05",
  "tags": [
-  "teknik",
   "industri",
-  "arbete"
+  "logistik"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.kvalitetskontroll"
+ ],
  "related": [],
  "recommendedOrder": 4010.6318,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Praktik vid linjen",
+  "titleSv": "Från fabrik till butik",
   "paragraphs": [
-   "Kenji läser till industritekniker på en yrkesutbildning. Nu gör han praktik på en fabrik som tillverkar diskmaskiner. Fabriken har två långa produktionslinjer, och på varje linje arbetar ungefär tjugo fabriksarbetare.",
-   "Första dagen visar arbetsledaren Lena honom runt. – Allt börjar med råvaror som plåt och plast, säger hon. Sedan kommer komponenter från andra fabriker, till exempel motorer och pumpar. Längst bort står slutprodukten: en färdig diskmaskin i en kartong.",
-   "Längs det löpande bandet finns tolv arbetsstationer. Vid varje station gör en operatör eller en robot ett arbetsmoment, till exempel att skruva fast en dörr eller testa en pump. Linjen går i en jämn takt: var tredje minut kommer en ny maskin.",
-   "Kenji jobbar skift. Hans skift börjar klockan sex och slutar halv tre. En dag blir det ett stopp, och linjen får stå still i en halvtimme. Station sju är en flaskhals, eftersom testet där tar längre tid än de andra arbetsmomenten. – Vi behöver en person till här, annars räcker inte kapaciteten, säger Lena.",
-   "Nästa vecka ska fabriken ställa om linjen till en ny modell. Det tar två dagar. – Det här är massproduktion, säger Lena. Vi tillverkar nästan tusen maskiner om dagen, så varje minut räknas. Kenji tycker att det är roligt att se hur allt hänger ihop."
+   "På en produktionslinje byggs en vara steg för steg. Linjen består av flera arbetsstationer, alltså platser där en person eller en maskin gör en bestämd del av arbetet. Vid varje station görs ett eller några arbetsmoment, till exempel att lyfta in en del, skruva fast den och kontrollera att den sitter rätt. I slutet av linjen kommer slutprodukten ut, den färdiga varan som kunden till slut köper.",
+   "Hela linjen arbetar i samma takt. Om en ny produkt ska komma fram var tredje minut, måste varje station klara sina moment på tre minuter. Är en station för långsam stannar hela linjen. Därför planerar man noga hur arbetet ska delas upp mellan stationerna.",
+   "Ibland ska fabriken tillverka en annan modell eller en helt ny produkt. Då måste man ställa om linjen: byta verktyg, ändra inställningar och lära personalen nya moment. Det tar tid, och under tiden kommer inga produkter ut. Moderna fabriker försöker därför göra det så snabbt som möjligt.",
+   "När slutprodukten är packad börjar logistiken, alltså planeringen av hur varorna ska komma fram till rätt plats i rätt tid. Ofta körs de först till en distributionscentral. Där tas varorna emot, sorteras och skickas vidare till butiker eller direkt till kunder.",
+   "På en distributionscentral står varorna på pallar i höga pallställ. Truckförare kör gaffeltruckar som lyfter pallarna upp och ner. I datorn finns lagersaldot för varje vara, alltså hur många som finns just nu. Saldot minskar när en vara skickas ut och ökar när en ny leverans kommer. Stämmer siffran inte med det som står på hyllorna, kan butikerna få fel varor."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tillverkar fabriken?",
+    "promptSv": "Vad händer om en arbetsstation är för långsam?",
     "options": [
-     "Bilar",
-     "Cyklar",
-     "Datorer",
-     "Diskmaskiner"
+     "Takten blir snabbare",
+     "Hela linjen stannar",
+     "Lagersaldot ökar",
+     "Slutprodukten blir billigare"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Nu gör han praktik på en fabrik som tillverkar diskmaskiner.",
-    "explanationJa": "{食器洗|しょっきあら}い{機|き}を{作|つく}る{工場|こうじょう}です。"
+    "correctIndex": 1,
+    "explanationSv": "Är en station för långsam stannar hela linjen.",
+    "explanationJa": "{一|ひと}つのステーションが{遅|おそ}いと、ライン{全体|ぜんたい}が{止|と}まってしまいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gör man vid en arbetsstation?",
+    "promptSv": "Vad betyder det att ställa om en produktionslinje?",
     "options": [
-     "Man äter lunch",
-     "Man säljer diskmaskiner",
-     "Man beställer råvaror",
-     "Ett arbetsmoment, till exempel att skruva fast en dörr"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Vid varje station gör en operatör eller en robot ett arbetsmoment, till exempel att skruva fast en dörr eller testa en pump.",
-    "explanationJa": "ステーションごとに、オペレーターかロボットが{一|ひと}つの{作業|さぎょう}をします。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är station sju en flaskhals?",
-    "options": [
-     "Testet där tar längre tid än de andra arbetsmomenten",
-     "Roboten där är trasig",
-     "Där arbetar för många",
-     "Där finns inga komponenter"
+     "Ändra den så att den kan göra något annat",
+     "Stänga den för alltid",
+     "Flytta den till ett annat land",
+     "Göra den längre"
     ],
     "correctIndex": 0,
-    "explanationSv": "Station sju är en flaskhals, eftersom testet där tar längre tid än de andra arbetsmomenten.",
-    "explanationJa": "そこの{検査|けんさ}がほかの{作業|さぎょう}より{時間|じかん}がかかるからです。"
+    "explanationSv": "Då måste man ställa om linjen: byta verktyg, ändra inställningar och lära personalen nya moment.",
+    "explanationJa": "「ställa om」は、{別|べつ}の{製品|せいひん}を{作|つく}れるように、{道具|どうぐ}や{設定|せってい}を{変|か}えることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Medan man ställer om linjen tillverkas det inga produkter.",
+    "correct": true,
+    "explanationSv": "Det tar tid, och under tiden kommer inga produkter ut.",
+    "explanationJa": "{切|き}り{替|か}えの{間|あいだ}は、{製品|せいひん}は{一|ひと}つもできあがりません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Det kommer en ny maskin var tredje minut.",
-    "correct": true,
-    "explanationSv": "Linjen går i en jämn takt: var tredje minut kommer en ny maskin.",
-    "explanationJa": "3{分|ぷん}ごとに{新|あたら}しい{機械|きかい}が{来|き}ます。"
+    "statementSv": "På en distributionscentral förvaras varorna i många år.",
+    "correct": false,
+    "explanationSv": "Där tas varorna emot, sorteras och skickas vidare till butiker eller direkt till kunder.",
+    "explanationJa": "{物流|ぶつりゅう}センターでは{商品|しょうひん}を{受|う}け{取|と}り、{仕分|しわ}けして、すぐに{送|おく}り{出|だ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det går mycket snabbt att ställa om linjen till en ny modell.",
-    "correct": false,
-    "explanationSv": "Det tar två dagar.",
-    "explanationJa": "{切|き}り{替|か}えには{二日|ふつか}かかります。"
+    "promptSv": "Vad händer med lagersaldot när en pall med varor skickas till en butik?",
+    "options": [
+     "Det ökar",
+     "Det blir noll",
+     "Det minskar",
+     "Det ändras inte"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Saldot minskar när en vara skickas ut och ökar när en ny leverans kommer.",
+    "explanationJa": "{商品|しょうひん}が{出|で}ていくと{在庫数|ざいこすう}は{減|へ}り、{届|とど}くと{増|ふ}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fabriker och om att arbeta vid en produktionslinje.",
+  "scenarioSv": "Ni pratar om hur varor tillverkas och hur de kommer fram till butikerna.",
   "discussionPoints": [
-   "Har du sett en produktionslinje, i verkligheten eller på film?",
-   "Skulle du vilja jobba skift? Varför eller varför inte?",
-   "Vilka saker i ditt hem är gjorda i massproduktion?",
-   "Vad är bäst: att göra samma arbetsmoment hela dagen eller att byta ofta?"
+   "Har du arbetat vid en produktionslinje eller på ett lager? Hur var det?",
+   "Vad är bra och dåligt med att alla arbetar i samma takt?",
+   "Vilka varor tror du att det är svårast att få fram i rätt tid?",
+   "Hur skulle du vilja att arbetet vid en linje delades upp?"
   ]
  },
  "standard": 2
