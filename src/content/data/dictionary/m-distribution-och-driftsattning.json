@@ -35,8 +35,8 @@
       "en egen testmiljö"
      ],
      "explanation": {
-      "sv": "En testmiljö är en plats där man kan göra fel utan att det spelar någon roll. Den liknar det riktiga systemet, men data är påhittade och inga riktiga kunder använder den. Skillnaden mot produktionsmiljön är just det: i produktionsmiljön är allt på riktigt.",
-      "ja": "「testmiljö（テスト{環境|かんきょう}）」は、まちがえても{問題|もんだい}にならない{場所|ばしょ}です。{本物|ほんもの}のシステムに{似|に}ていますが、データは{作|つく}りもので、{本当|ほんとう}の{顧客|こきゃく}は{使|つか}っていません。「produktionsmiljö（{本番環境|ほんばんかんきょう}）」との{違|ちが}いはまさにそこで、{本番環境|ほんばんかんきょう}ではすべてが{本物|ほんもの}です。"
+      "sv": "En testmiljö är en plats där man kan göra fel utan att det spelar någon roll. Den liknar det riktiga systemet, men data är påhittade och inga riktiga kunder använder den. Skillnaden mot det riktiga systemet är just det: där är allt på riktigt.",
+      "ja": "「testmiljö（テスト{環境|かんきょう}）」は、まちがえても{問題|もんだい}にならない{場所|ばしょ}です。{本物|ほんもの}のシステムに{似|に}ていますが、データは{作|つく}りもので、{本当|ほんとう}の{顧客|こきゃく}は{使|つか}っていません。{本物|ほんもの}のシステムとの{違|ちが}いはまさにそこで、そちらではすべてが{本物|ほんもの}です。"
      },
      "tags": [
       "programmering",
@@ -88,8 +88,8 @@
       "släppa ut i produktionsmiljön"
      ],
      "explanation": {
-      "sv": "Produktionsmiljön är det riktiga systemet, där kunderna handlar, betalar och loggar in. Allt som går fel där märks direkt. Därför provar man ny kod i en testmiljö först. Programmerare säger ofta bara produktion: Nu ligger den nya versionen i produktion.",
-      "ja": "「produktionsmiljö（{本番環境|ほんばんかんきょう}）」は{本物|ほんもの}のシステムで、{顧客|こきゃく}が{買|か}い{物|もの}をしたり、{支払|しはら}ったり、ログインしたりします。そこで{起|お}きたまちがいはすぐに{気|き}づかれます。そのため、{新|あたら}しいコードはまずテスト{環境|かんきょう}で{試|ため}します。プログラマーは「produktion」とだけ{言|い}うことも{多|おお}く、「Nu ligger den nya versionen i produktion（{新|あたら}しいバージョンが{本番|ほんばん}に{出|で}た）」のように{使|つか}います。"
+      "sv": "Produktionsmiljön är det riktiga systemet, där kunderna handlar, betalar och loggar in. Allt som går fel där märks direkt. Därför provar man ny kod i en testmiljö först. Man säger att den nya versionen ligger i produktionsmiljön när användarna har fått den.",
+      "ja": "「produktionsmiljö（{本番環境|ほんばんかんきょう}）」は{本物|ほんもの}のシステムで、{顧客|こきゃく}が{買|か}い{物|もの}をしたり、{支払|しはら}ったり、ログインしたりします。そこで{起|お}きたまちがいはすぐに{気|き}づかれます。そのため、{新|あたら}しいコードはまずテスト{環境|かんきょう}で{試|ため}します。{利用者|りようしゃ}に{新|あたら}しいバージョンが{届|とど}いたとき、「そのバージョンは{本番環境|ほんばんかんきょう}にある」と{言|い}います。"
      },
      "tags": [
       "programmering",
@@ -123,8 +123,8 @@
     {
      "id": "s.driftsättning.1",
      "ja": "デプロイ、{本番|ほんばん}への{導入|どうにゅう}",
-     "defSv": "När man installerar en ny version av ett program på de servrar där användarna använder det.",
-     "defJa": "{利用者|りようしゃ}が{使|つか}っているサーバーに、プログラムの{新|あたら}しいバージョンをインストールすること。",
+     "defSv": "När man lägger in en ny version av en app på de servrar där användarna använder den.",
+     "defJa": "{利用者|りようしゃ}が{使|つか}っているサーバーに、アプリの{新|あたら}しいバージョンを{入|い}れること。",
      "concept": false,
      "examples": [
       {
@@ -181,8 +181,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Den nya stationen tas i drift i december.",
-       "ja": "{新|あたら}しい{駅|えき}は12{月|がつ}に{運用|うんよう}が{始|はじ}まります。"
+       "sv": "Det nya sjukhuset tas i drift i december.",
+       "ja": "{新|あたら}しい{病院|びょういん}は12{月|がつ}に{運用|うんよう}が{始|はじ}まります。"
       },
       {
        "sv": "Hon har ansvar för driften av alla servrar.",
@@ -196,8 +196,8 @@
       "ansvara för driften"
      ],
      "explanation": {
-      "sv": "Drift betyder att något används och fungerar, och det arbete som krävs för att det ska fortsätta så. Man tar ett kraftverk eller ett datasystem i drift när det börjar användas. På ett företag som gör appar är det driften som ser till att servrarna fungerar dygnet runt, medan andra skriver ny kod. Ordet finns i många sammansättningar, till exempel driftstörning och driftkostnad.",
-      "ja": "「drift」は、{何|なに}かが{動|うご}いて{働|はたら}いていること、またそれを{続|つづ}けるために{必要|ひつよう}な{仕事|しごと}を{表|あらわ}します。{発電所|はつでんしょ}やコンピューターシステムを{使|つか}い{始|はじ}めるとき「ta i drift（{運用|うんよう}を{始|はじ}める）」と{言|い}います。アプリを{作|つく}る{会社|かいしゃ}では、ほかの{人|ひと}が{新|あたら}しいコードを{書|か}いている{間|あいだ}、{運用|うんよう}{担当|たんとう}がサーバーを{二十四時間|にじゅうよじかん}{動|うご}かし{続|つづ}けます。「driftstörning（{運用障害|うんようしょうがい}）」「driftkostnad（{運用費|うんようひ}）」など、たくさんの{複合語|ふくごうご}があります。"
+      "sv": "Drift betyder att något används och fungerar, och det arbete som krävs för att det ska fortsätta så. Man tar en fabrik eller ett datasystem i drift när det börjar användas. På ett företag som gör appar är det driften som ser till att servrarna fungerar hela tiden, dag och natt, medan andra skriver ny kod. Ordet finns i många sammansättningar, till exempel driftstörning och driftkostnad.",
+      "ja": "「drift」は、{何|なに}かが{動|うご}いて{働|はたら}いていること、またそれを{続|つづ}けるために{必要|ひつよう}な{仕事|しごと}を{表|あらわ}します。{工場|こうじょう}やコンピューターシステムを{使|つか}い{始|はじ}めるとき「ta i drift（{運用|うんよう}を{始|はじ}める）」と{言|い}います。アプリを{作|つく}る{会社|かいしゃ}では、ほかの{人|ひと}が{新|あたら}しいコードを{書|か}いている{間|あいだ}、{運用|うんよう}{担当|たんとう}がサーバーを{昼|ひる}も{夜|よる}も{動|うご}かし{続|つづ}けます。「driftstörning（{運用障害|うんようしょうがい}）」「driftkostnad（{運用費|うんようひ}）」など、たくさんの{複合語|ふくごうご}があります。"
      },
      "tags": [
       "programmering",
@@ -284,8 +284,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Kaptenen skrev om stormen i loggen.",
-       "ja": "{船長|せんちょう}は{嵐|あらし}のことを{航海日誌|こうかいにっし}に{書|か}きました。"
+       "sv": "På fartyget skrev man om stormen i loggen.",
+       "ja": "{船|ふね}では、{嵐|あらし}のことを{航海日誌|こうかいにっし}に{書|か}きました。"
       }
      ],
      "labelSv": "bok",
@@ -300,8 +300,8 @@
     {
      "id": "s.logg.2",
      "ja": "ログ",
-     "defSv": "En fil där ett program automatiskt skriver ner vad som händer, till exempel fel och när någon loggar in.",
-     "defJa": "エラーやログインなど、{起|お}きたことをプログラムが{自動的|じどうてき}に{書|か}き{込|こ}むファイル。",
+     "defSv": "En fil där en app eller ett system automatiskt skriver ner vad som händer, till exempel fel och när någon loggar in.",
+     "defJa": "エラーやログインなど、{起|お}きたことをアプリやシステムが{自動的|じどうてき}に{書|か}き{込|こ}むファイル。",
      "concept": false,
      "examples": [
       {
@@ -320,8 +320,8 @@
       "loggen visar …"
      ],
      "explanation": {
-      "sv": "En logg är en lång lista där ett program skriver en rad för varje sak som händer, med datum och klockslag: när någon loggar in, ett fel, en betalning. När något har gått fel läser man loggen för att förstå vad som hände. Ordet kommer från fartygens loggbok.",
-      "ja": "「logg（ログ）」は、ログイン、エラー、{支払|しはら}いなど、{起|お}きたことを{一|ひと}つずつ{日時|にちじ}といっしょにプログラムが{一行|いちぎょう}ずつ{書|か}いていく{長|なが}い{一覧|いちらん}です。{何|なに}か{問題|もんだい}が{起|お}きたとき、{何|なに}があったかを{知|し}るためにログを{読|よ}みます。もとは{船|ふね}の{航海日誌|こうかいにっし}から{来|き}た{言葉|ことば}です。"
+      "sv": "En logg är en lång lista där ett system skriver en rad för varje sak som händer, med datum och klockslag: när någon loggar in, ett fel, en betalning. När något har gått fel läser man loggen för att förstå vad som hände. Ordet kommer från fartygens loggbok.",
+      "ja": "「logg（ログ）」は、ログイン、エラー、{支払|しはら}いなど、{起|お}きたことを{一|ひと}つずつ{日時|にちじ}といっしょにシステムが{一行|いちぎょう}ずつ{書|か}いていく{長|なが}い{一覧|いちらん}です。{何|なに}か{問題|もんだい}が{起|お}きたとき、{何|なに}があったかを{知|し}るためにログを{読|よ}みます。もとは{船|ふね}の{航海日誌|こうかいにっし}から{来|き}た{言葉|ことば}です。"
      },
      "tags": [
       "programmering",
