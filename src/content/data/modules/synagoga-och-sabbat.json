@@ -1,11 +1,11 @@
 {
  "id": "m.synagoga-och-sabbat",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Synagoga och sabbat",
- "titleJa": "シナゴーグと{安息日|あんそくび}",
- "descriptionSv": "Lär dig vad som finns i en synagoga och hur en judisk familj firar sabbaten från fredag kväll till lördag kväll, med ljus, bröd och välsignelser.",
- "descriptionJa": "シナゴーグの{中|なか}に{何|なに}があるか、そしてユダヤ{人|じん}の{家族|かぞく}が{金曜日|きんようび}の{夜|よる}から{土曜日|どようび}の{夜|よる}まで、ろうそくやパンや{祝福|しゅくふく}の{言葉|ことば}とともに{安息日|あんそくび}をどう{過|す}ごすかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Sabbat och högtider i judendomen",
+ "titleJa": "ユダヤ{教|きょう}の{安息日|あんそくび}と{祝祭日|しゅくさいじつ}",
+ "descriptionSv": "Lär dig berätta hur judar firar sabbaten varje vecka och de stora högtiderna under året. Du kan också förklara på svenska vad högtiderna påminner om och hur de firas hemma och i synagogan.",
+ "descriptionJa": "ユダヤ{人|じん}が{毎週|まいしゅう}の{安息日|あんそくび}と{一年|いちねん}の{大|おお}きな{祝祭日|しゅくさいじつ}をどのように{祝|いわ}うかを{説明|せつめい}できるようになります。また、それぞれの{祭|まつ}りが{何|なに}を{思|おも}い{出|だ}させるのか、{家庭|かてい}やシナゴーグでどう{祝|いわ}われるのかを、スウェーデン{語|ご}で{話|はな}せるようになります。",
  "categoryId": "R04-A03-T05",
  "tags": [
   "historia",
@@ -13,7 +13,9 @@
   "judendom"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tora-och-talmud"
+ ],
  "related": [],
  "recommendedOrder": 2100.6302,
  "words": [
@@ -59,125 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Fredag kväll",
+  "titleSv": "Veckans vilodag och årets högtider",
   "paragraphs": [
-   "Miriam är tolv år och bor i Göteborg. Hennes familj går ofta till synagogan, där de träffar resten av församlingen. Synagogan är byggd så att toraskåpet står vid den vägg som är vänd mot Jerusalem. På väggen finns en menora och en stor davidsstjärna.",
-   "Rabbinen läser ur Toran, och kantorn sjunger. Miriams pappa och bror har kippa på huvudet. Alla har en bönbok med hebreiska och svenska, så att man kan följa med även om man inte förstår allt.",
-   "På fredagskvällen börjar sabbaten. Den är judarnas vilodag och slutar när det blir mörkt på lördagen. Innan solen går ner tänder Miriams mamma två ljus i ljusstakarna. Sedan välsignar pappan vinet och de två challorna, och hela familjen äter tillsammans.",
-   "Under sabbaten använder familjen inte telefonen och tittar inte på tv. – Först tyckte jag att det var tråkigt, säger Miriam. Men nu tycker jag om att vi har tid för varandra.",
-   "Alla judar firar inte sabbaten på samma sätt. Miriams kusin Jonatan har en sekulär familj. De går nästan aldrig till synagogan, men de äter ofta middag tillsammans på fredagskvällen och tänder ljus. Ortodoxa judar följer reglerna mycket noga, medan andra gör det på ett friare sätt."
+   "I judendomen har tiden en tydlig rytm. Varje vecka kommer sabbaten, och under året kommer flera stora högtider. Många av dem påminner om berättelser i Toran, och de flesta firas både i synagogan och hemma.",
+   "Sabbaten börjar när solen går ner på fredagen och slutar när det blir mörkt på lördagen. Enligt skapelseberättelsen vilade Gud den sjunde dagen, och därför är sabbaten en dag för vila, familj och bön. På fredagskvällen tänder man ljus, och på bordet ligger två challor, ett lite sött bröd som ser ut som ett tjockt rep. I synagogan har män en kippa på huvudet, och man läser och sjunger ur en bönbok, ofta på hebreiska.",
+   "Det judiska nyåret, rosh hashana, firas på hösten. Man äter äpple med honung och önskar varandra ett sött nytt år. Tio dagar senare kommer jom kippur, årets mest heliga dag. Då fastar vuxna i ungefär 25 timmar och ber både Gud och de människor de har gjort illa om förlåtelse.",
+   "Strax efter kommer sukkot. Då bygger man en lövhydda med tak av grenar och löv, så att man kan se stjärnorna genom taket. Den påminner om tiden då folket enligt Bibeln vandrade i öknen och bodde i enkla hyddor. På våren firas pesach, som handlar om hur folket lämnade Egypten, där de hade varit slavar. Högtiden handlar alltså om frihet.",
+   "Alla judar firar inte på samma sätt. En del följer alla regler, medan andra mest äter en god middag med familjen. En symbol som de flesta känner igen är davidsstjärnan, en stjärna med sex spetsar, som också finns på Israels flagga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var står toraskåpet i synagogan?",
+    "promptSv": "När börjar sabbaten?",
     "options": [
-     "Mitt i rummet",
-     "Utanför dörren",
-     "Under golvet",
-     "Vid den vägg som är vänd mot Jerusalem"
+     "På lördagsmorgonen",
+     "På söndagen",
+     "När det blir mörkt på lördagen",
+     "När solen går ner på fredagen"
     ],
     "correctIndex": 3,
-    "explanationSv": "… toraskåpet står vid den vägg som är vänd mot Jerusalem.",
-    "explanationJa": "エルサレムの{方|ほう}を{向|む}いた{壁|かべ}のところです。"
+    "explanationSv": "Sabbaten börjar när solen går ner på fredagen och slutar när det blir mörkt på lördagen.",
+    "explanationJa": "{安息日|あんそくび}は{金曜日|きんようび}の{日没|にちぼつ}に{始|はじ}まり、{土曜日|どようび}に{暗|くら}くなると{終|お}わります。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När börjar sabbaten?",
+    "promptSv": "Vad äter man på rosh hashana?",
     "options": [
-     "På lördagsmorgonen",
-     "På söndagen",
-     "På fredagskvällen",
-     "På torsdagskvällen"
+     "Challa med fisk",
+     "Ingenting",
+     "Bröd utan socker",
+     "Äpple med honung"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På fredagskvällen börjar sabbaten.",
-    "explanationJa": "{金曜日|きんようび}の{夜|よる}に{始|はじ}まります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad välsignar Miriams pappa?",
-    "options": [
-     "Toraskåpet",
-     "Vinet och de två challorna",
-     "Telefonen",
-     "Miriams kusin"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Sedan välsignar pappan vinet och de två challorna …",
-    "explanationJa": "ぶどう{酒|しゅ}と{二|ふた}つのハッラーです。"
+    "correctIndex": 3,
+    "explanationSv": "Man äter äpple med honung och önskar varandra ett sött nytt år.",
+    "explanationJa": "りんごにはちみつをつけて{食|た}べ、{甘|あま}い{新年|しんねん}になるよう{願|ねが}い{合|あ}います。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Miriams familj tittar på tv under sabbaten.",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "På jom kippur äter man en stor festmiddag.",
     "correct": false,
-    "explanationSv": "Under sabbaten använder familjen inte telefonen och tittar inte på tv.",
-    "explanationJa": "テレビは{見|み}ません。"
+    "explanationSv": "Då fastar vuxna i ungefär 25 timmar och ber både Gud och de människor de har gjort illa om förlåtelse.",
+    "explanationJa": "ヨム・キプールには、{大人|おとな}は{約|やく}25{時間|じかん}{断食|だんじき}して{許|ゆる}しを{求|もと}めます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför bygger man en lövhydda under sukkot?",
+    "options": [
+     "Den skyddar mot regnet",
+     "Man vill se solen",
+     "Den används för att baka challa",
+     "Den påminner om hyddorna i öknen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den påminner om tiden då folket enligt Bibeln vandrade i öknen och bodde i enkla hyddor.",
+    "explanationJa": "{聖書|せいしょ}によれば{人々|ひとびと}が{荒|あ}れ{野|の}を{旅|たび}して{簡素|かんそ}な{小屋|こや}に{住|す}んでいた{時代|じだい}を{思|おも}い{出|だ}させるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Alla judar firar sabbaten på samma sätt.",
-    "correct": false,
-    "explanationSv": "Alla judar firar inte sabbaten på samma sätt.",
-    "explanationJa": "{祝|いわ}い{方|かた}は{人|ひと}によって{違|ちが}います。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Synagogan vid Wahrendorffsgatan i Stockholm invigdes 1870.",
-    "source": "Judiska församlingen i Stockholm",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stora synagogan i Göteborg invigdes 1855.",
-    "source": "Judiska församlingen i Göteborg",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Toraskåpet (aron ha-kodesh) placeras normalt vid den vägg som vetter mot Jerusalem.",
-    "source": "Nationalencyklopedin, ”synagoga”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Menoran, den sjuarmade ljusstaken från templet, finns i staten Israels statsvapen; davidsstjärnan finns på Israels flagga.",
-    "source": "Nationalencyklopedin, ”menora”; ”Israel”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sabbaten varar från solnedgången på fredagen till mörkrets inbrott på lördagen. Man tänder två ljus, och välsignelsen över vin (kiddush) och två flätade bröd (challot) inleder måltiden.",
-    "source": "Nationalencyklopedin, ”sabbat”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De två bröden påminner om den dubbla portionen manna inför sabbaten.",
-    "source": "Andra Moseboken 16",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Pesach handlar om frihet.",
+    "correct": true,
+    "explanationSv": "Högtiden handlar alltså om frihet.",
+    "explanationJa": "ペサハは{自由|じゆう}についての{祭|まつ}りです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gudshus och om vilodagar.",
+  "scenarioSv": "Ni jämför judiska högtider med högtider i Japan och Sverige.",
   "discussionPoints": [
-   "Har du varit i en synagoga eller i ett annat gudshus? Hur såg det ut?",
-   "Har du en vilodag i veckan? Vad gör du då?",
-   "Vad tycker du om en dag helt utan telefon?",
-   "Finns det något särskilt som din familj äter på helgen?"
+   "Vilken japansk högtid liknar rosh hashana eller jom kippur på något sätt?",
+   "Har du en dag i veckan som du gärna vilar på? Vad gör du då?",
+   "Vilken av högtiderna i texten skulle du helst vilja vara med på? Varför?",
+   "Varför tror du att högtider ofta handlar om mat?"
   ]
  },
  "standard": 2
