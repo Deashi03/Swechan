@@ -1,18 +1,21 @@
 {
  "id": "m.ratt-och-fel",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Rätt och fel",
- "titleJa": "{正|ただ}しいことと{間違|まちが}ったこと",
- "descriptionSv": "Lär dig vad etik och moral är, hur filosofer diskuterar gott och ont och varför människor kan vara oense om vad som är rätt.",
- "descriptionJa": "{倫理|りんり}と{道徳|どうとく}とは{何|なに}か、{哲学者|てつがくしゃ}が{善|ぜん}と{悪|あく}をどのように{論|ろん}じるか、そしてなぜ{人|ひと}によって{何|なに}が{正|ただ}しいかの{考|かんが}えが{異|こと}なるのかを{学|まな}びます。",
+ "titleJa": "{善悪|ぜんあく}",
+ "descriptionSv": "Lär dig resonera om att alla kan ha fel, varför ödmjukhet är viktig för kunskap och hur filosofer har tänkt om gott och ont.",
+ "descriptionJa": "{誰|だれ}でも{間違|まちが}えること、{知識|ちしき}にとってなぜ{謙虚|けんきょ}さが{大切|たいせつ}なのか、そして{哲学者|てつがくしゃ}が{善|ぜん}と{悪|あく}についてどう{考|かんが}えてきたかを{論|ろん}じられるようになります。",
  "categoryId": "R04-A04-T03",
  "tags": [
+  "historia",
   "filosofi",
   "etik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kunskapens-granser"
+ ],
  "related": [],
  "recommendedOrder": 2200.5206,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vad är rätt och fel?",
+  "titleSv": "Att kunna ha fel",
   "paragraphs": [
-   "Varje dag gör vi val som handlar om rätt och fel. Ska jag säga sanningen? Ska jag hjälpa en person som behöver hjälp? Frågor om gott och ont är lika gamla som människan. Den del av filosofin som studerar sådana frågor kallas etik eller moralfilosofi.",
-   "Ordet moral används ofta om de regler som människor faktiskt lever efter. Etik betyder att man tänker och diskuterar kring dessa regler. En etisk fråga kan vara: Är det omoraliskt att äta kött? Har djur ett moraliskt värde?",
-   "Många tror att människan har ett samvete som säger när hon gör något fel. Men var kommer samvetet ifrån? En del menar att vi lär oss normer av familjen och samhället. Andra tror att känslan för godhet och ondska finns i oss redan när vi föds.",
-   "En viktig fråga i etiken är om moralen är allmängiltig. Relativism är tanken att det som är rätt i en kultur kan vara fel i en annan. De som är emot relativismen säger: Om allt beror på kulturen, kan vi aldrig fördöma en orätt, inte ens när någon behandlar andra mycket illa.",
-   "De flesta människor är ändå överens om en del saker. Att vara anständig mot andra, att inte ljuga och att inte ta det som är någon annans ses som gott i nästan alla kulturer. Filosofer har diskuterat rätt och fel i mer än två tusen år, och diskussionen fortsätter i dag."
+   "Alla människor är felbara. Även kloka forskare och läkare med lång erfarenhet kan ta fel. Inom kunskapsteorin menar många att ingen människa, ingen bok och ingen metod är ofelbar. Därför är det viktigt att vara öppen för nya belägg.",
+   "Det kräver ödmjukhet. Den som vet att hon kan ha fel lyssnar på andra och vill lära sig mer. Vissa svar ligger kanske för alltid utom räckhåll för oss, men vi kan ändå komma närmare sanningen.",
+   "Frågan om rätt och fel är lika gammal som filosofin. Moral handlar om hur vi ska behandla varandra, till exempel att man inte ska ljuga eller ta det som är andras. En moralisk fråga är en fråga där man måste välja mellan rätt och fel.",
+   "Många gamla sagor handlar om kampen mellan gott och ont. Där är det ofta lätt att se vem som är god och vem som är elak. I verkligheten är det sällan så enkelt.",
+   "Filosofer har länge diskuterat var ondska kommer ifrån. Föds vissa människor elaka, eller kan vanliga människor göra mycket elaka saker när de lyder order eller är rädda? På samma sätt kan man fråga om godhet är något man föds med eller något man lär sig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kallas den del av filosofin som studerar frågor om rätt och fel?",
+    "promptSv": "Vem kan ta fel enligt texten?",
     "options": [
-     "Relativism",
-     "Samvete",
-     "Normer",
-     "Etik eller moralfilosofi"
+     "Alla människor",
+     "Bara barn",
+     "Bara forskare",
+     "Ingen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Den del av filosofin som studerar sådana frågor kallas etik eller moralfilosofi.",
-    "explanationJa": "{倫理学|りんりがく}（etik / moralfilosofi）と{呼|よ}ばれます。"
+    "correctIndex": 0,
+    "explanationSv": "Alla människor är felbara.",
+    "explanationJa": "すべての{人間|にんげん}は{間違|まちが}えることがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är relativism?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att ett svar ligger utom räckhåll?",
     "options": [
-     "Tanken att det som är rätt i en kultur kan vara fel i en annan",
-     "Tanken att alla kulturer har samma moral",
-     "Tanken att människan inte har något samvete",
-     "Tanken att man aldrig får ljuga"
+     "Man kan inte nå det",
+     "Det är mycket nära",
+     "Det är förbjudet",
+     "Det är lätt att förstå"
     ],
     "correctIndex": 0,
-    "explanationSv": "Relativism är tanken att det som är rätt i en kultur kan vara fel i en annan.",
-    "explanationJa": "ある{文化|ぶんか}で{正|ただ}しいことが{別|べつ}の{文化|ぶんか}では{間違|まちが}いかもしれない、という{考|かんが}えです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är en del kritiska mot relativismen?",
-    "options": [
-     "För att man då aldrig kan fördöma en orätt",
-     "För att den säger att alla måste äta kött",
-     "För att den bara gäller djur",
-     "För att den är för ny"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Om allt beror på kulturen, kan vi aldrig fördöma en orätt …",
-    "explanationJa": "すべてが{文化|ぶんか}しだいなら、{不正|ふせい}を{非難|ひなん}できなくなるからです。"
+    "explanationSv": "Vissa svar ligger kanske för alltid utom räckhåll för oss, men vi kan ändå komma närmare sanningen.",
+    "explanationJa": "「utom räckhåll」は、{手|て}が{届|とど}かず、{得|え}ることができないという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Enligt texten är alla överens om var samvetet kommer ifrån.",
-    "correct": false,
-    "explanationSv": "En del menar att vi lär oss normer … Andra tror att känslan … finns i oss redan när vi föds.",
-    "explanationJa": "{良心|りょうしん}がどこから{来|く}るかについては、{意見|いけん}が{分|わ}かれています。"
+    "statementSv": "Moral handlar om hur vi ska behandla varandra.",
+    "correct": true,
+    "explanationSv": "Moral handlar om hur vi ska behandla varandra, till exempel att man inte ska ljuga eller ta det som är andras.",
+    "explanationJa": "{道徳|どうとく}とは、{人|ひと}がお{互|たが}いをどう{扱|あつか}うべきかということです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför behöver man ödmjukhet när man söker kunskap?",
+    "options": [
+     "Andra har alltid fel",
+     "Det är en lag",
+     "Forskare är ofelbara",
+     "Man kan själv ha fel"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den som vet att hon kan ha fel lyssnar på andra och vill lära sig mer.",
+    "explanationJa": "{自分|じぶん}も{間違|まちが}えることがあると{知|し}っている{人|ひと}は、{他人|たにん}の{意見|いけん}を{聞|き}き、さらに{学|まな}ぼうとします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Att vara anständig mot andra ses som gott i de flesta kulturer.",
-    "correct": true,
-    "explanationSv": "Att vara anständig mot andra … ses som gott i nästan alla kulturer.",
-    "explanationJa": "ほとんどすべての{文化|ぶんか}で、よいこととされています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Etik är den del av filosofin som studerar moralen, alltså frågor om rätt och fel, gott och ont. Ordet moralfilosofi används som synonym.",
-    "source": "Nationalencyklopedin, uppslagsordet etik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Relativism är uppfattningen att moraliska omdömen inte är allmängiltiga utan beror på kultur, samhälle eller tid.",
-    "source": "Nationalencyklopedin, uppslagsordet relativism",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Västerländsk moralfilosofi brukar räknas från Sokrates och Platon (400-talet f.Kr.), alltså mer än 2 000 år tillbaka.",
-    "source": "Nationalencyklopedin, uppslagsordet etik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "I verkligheten är det alltid lätt att se vem som är god.",
+    "correct": false,
+    "explanationSv": "I verkligheten är det sällan så enkelt.",
+    "explanationJa": "{昔話|むかしばなし}とは{違|ちが}って、{現実|げんじつ}では{誰|だれ}が{善|ぜん}で{誰|だれ}が{悪|あく}かを{見分|みわ}けるのは{簡単|かんたん}ではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om rätt och fel och om var moralen kommer ifrån.",
+  "scenarioSv": "Ni pratar om att ha fel och om rätt och fel.",
   "discussionPoints": [
-   "Finns det något som är fel i alla kulturer?",
-   "Lyssnar du på ditt samvete när du ska bestämma dig?",
-   "Tror du att moralen är allmängiltig, eller beror den på kulturen?",
-   "Kan man fördöma något som är normalt i en annan kultur?"
+   "När hade du senast fel om något viktigt? Vad hände?",
+   "Är ödmjukhet lika viktigt i ditt land som i Sverige?",
+   "Lär man sig vad som är rätt och fel, eller föds man med det?",
+   "Vilken saga om gott och ont minns du från din barndom?"
   ]
  },
  "standard": 2
