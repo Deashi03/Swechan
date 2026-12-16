@@ -1,0 +1,148 @@
+{
+ "id": "m.diabetes-och-blodsocker",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Diabetes och blodsocker",
+ "titleJa": "{糖尿病|とうにょうびょう}と{血糖|けっとう}",
+ "descriptionSv": "Lär dig prata om diabetes: hur man mäter blodsockret, tar insulin och vad man gör när blodsockret blir för lågt.",
+ "descriptionJa": "{血糖値|けっとうち}の{測|はか}り{方|かた}、インスリンの{打|う}ち{方|かた}、{血糖値|けっとうち}が{下|さ}がりすぎたときにどうするかなど、{糖尿病|とうにょうびょう}について{話|はな}せるようになります。",
+ "categoryId": "R02-A02-T03",
+ "tags": [
+  "hälsa",
+  "sjukdom",
+  "kroppen"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.ont-i-huvudet-och-yr"
+ ],
+ "related": [],
+ "recommendedOrder": 800.5231,
+ "words": [
+  {
+   "senseId": "s.diabetes.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diabetiker.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sockersjuka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vuxendiabetes.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mäta-blodsockret.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blodsockermätare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.insulinpenna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.högt-blodsocker.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lågt-blodsocker.1",
+   "active": true
+  },
+  {
+   "senseId": "s.känning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Emma har diabetes",
+  "paragraphs": [
+   "Emma i Elsas klass har diabetes. Hon fick den när hon var åtta år. Hennes farfar har också diabetes, men han säger att han har sockersjuka. Han har vuxendiabetes och behöver inget insulin.",
+   "Emma måste mäta blodsockret flera gånger om dagen. Förr använde hon en blodsockermätare och stack sig i fingret. Nu har hon en liten mätare på armen som skickar värdet till mobilen.",
+   "Före lunch tar hon insulin med en insulinpenna. Som diabetiker måste hon räkna hur mycket hon äter.",
+   "Högt blodsocker gör henne törstig och trött. Men lågt blodsocker blir farligt snabbare. En gång fick hon en känning på idrotten. Hon blev darrig och blek och åt snabbt druvsocker.",
+   "Läraren förklarar för klassen att kroppen gör om maten till socker i blodet, och att insulinet behövs för att sockret ska komma in i kroppens celler. – Om Emma blir blek och darrig ska ni säga till mig direkt, säger hon."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "usage",
+    "promptSv": "Vad kallar farfar sin diabetes?",
+    "options": [
+     "Känning",
+     "Insulin",
+     "Sockersjuka",
+     "Blodsocker"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Hennes farfar har också diabetes, men han säger att han har sockersjuka.",
+    "explanationJa": "おじいさんは、{糖尿病|とうにょうびょう}を{古|ふる}い{言|い}い{方|かた}で「sockersjuka」と{呼|よ}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Hur mäter Emma blodsockret nu?",
+    "options": [
+     "Med en liten mätare på armen",
+     "Med en termometer",
+     "Hos läkaren",
+     "Med ett blodprov på sjukhuset"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Nu har hon en liten mätare på armen som skickar värdet till mobilen.",
+    "explanationJa": "{今|いま}は{腕|うで}に{小|ちい}さな{測定器|そくていき}をつけていて、{値|あたい}がスマホに{送|おく}られます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Högt blodsocker blir farligt snabbare än lågt blodsocker.",
+    "correct": false,
+    "explanationSv": "Men lågt blodsocker blir farligt snabbare.",
+    "explanationJa": "{低血糖|ていけっとう}のほうが、{早|はや}く{危険|きけん}になります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad gör Emma när hon får en känning?",
+    "options": [
+     "Hon äter druvsocker",
+     "Hon tar insulin",
+     "Hon springer",
+     "Hon sover"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon blev darrig och blek och åt snabbt druvsocker.",
+    "explanationJa": "{震|ふる}えて{顔色|かおいろ}が{悪|わる}くなり、すぐにブドウ{糖|とう}を{食|た}べました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Emmas farfar har en annan sorts diabetes än Emma.",
+    "correct": true,
+    "explanationSv": "Han har vuxendiabetes och behöver inget insulin.",
+    "explanationJa": "おじいさんは2{型|がた}{糖尿病|とうにょうびょう}で、インスリンを{使|つか}っていません。エマはインスリンが{必要|ひつよう}です。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om diabetes och om hur man kan hjälpa någon som har det.",
+  "discussionPoints": [
+   "Känner du någon som har diabetes?",
+   "Vad ska man göra om någon får en känning?",
+   "Varför tror du att typ 2-diabetes blir vanligare?",
+   "Vad äter man för att hålla blodsockret jämnt?"
+  ]
+ },
+ "standard": 2
+}

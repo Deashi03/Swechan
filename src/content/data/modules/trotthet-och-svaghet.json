@@ -1,19 +1,21 @@
 {
- "standard": 2,
  "id": "m.trotthet-och-svaghet",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Trötthet och svaghet",
  "titleJa": "{疲|つか}れと{脱力感|だつりょくかん}",
- "descriptionSv": "Lär dig beskriva hur trött du är, från lite hängig till helt utmattad, och berätta för en läkare när tröttheten inte går över.",
- "descriptionJa": "{少|すこ}しだるい{状態|じょうたい}から{疲|つか}れ{果|は}てた{状態|じょうたい}まで、どのくらい{疲|つか}れているかを{説明|せつめい}し、{疲|つか}れが{取|と}れないときに{医者|いしゃ}に{伝|つた}えられるようになります。",
+ "descriptionSv": "Lär dig beskriva hur trött eller svag du känner dig, från lite hängig till helt utmattad, till exempel hos läkaren.",
+ "descriptionJa": "{少|すこ}しだるい{状態|じょうたい}からすっかり{疲|つか}れ{果|は}てた{状態|じょうたい}まで、どのくらい{疲|つか}れているか、{力|ちから}が{入|はい}らないかを、{例|たと}えば{医者|いしゃ}に{説明|せつめい}できるようになります。",
  "categoryId": "R02-A02-T01",
  "tags": [
   "hälsa",
-  "symtom"
+  "kroppen",
+  "trötthet"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.v2-133"
+ ],
  "related": [],
  "recommendedOrder": 800.5144,
  "words": [
@@ -65,8 +67,8 @@
    "Först tror hon att hon bara är hängig och håller på att bli förkyld. Men förkylningen kommer aldrig. Hon är loj och har ingen ork att träffa sina vänner.",
    "– Jag orkar med skolan, men inte träningen längre, säger hon till mamma. Benen känns kraftlösa när jag springer.",
    "Mamma tar henne till läkaren. Sara berättar att hon är orkeslös och har en svaghet i hela kroppen. Läkaren säger att det kan vara järnbrist, och att det är vanligt hos unga tjejer.",
-   "Mamma själv är också slutkörd. Hon jobbar på ett sjukhus där personalen går på knäna. Hennes kollega har varit hemma i flera månader för utmattning. – Jag får inte bli lika utmattad, säger mamma.",
-   "Sara får järntabletter och äter mer bönor och kött. Efter några veckor har hon piggnat till och kan träna igen."
+   "Mamma själv är också slutkörd. Hon jobbar på ett sjukhus där personalen går på knäna. Hennes kollega har varit hemma i flera månader för att hon blev utmattad. – Jag får inte bli lika utmattad, säger mamma.",
+   "Sara får järntabletter och äter mer bönor och kött. Efter några veckor har hon fått tillbaka orken och kan träna igen."
   ],
   "questions": [
    {
@@ -82,7 +84,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Först tror hon att hon bara är hängig och håller på att bli förkyld.",
-    "explanationJa": "{風邪|かぜ}をひきかけていると{思|おも}いました。"
+    "explanationJa": "{最初|さいしょ}は、ただだるくて{風邪|かぜ}をひきかけていると{思|おも}いました。"
    },
    {
     "kind": "choice",
@@ -93,11 +95,11 @@
      "Skolan",
      "Träningen",
      "Maten",
-     "Musiken"
+     "Sina vänner på telefon"
     ],
     "correctIndex": 1,
-    "explanationSv": "– Jag orkar med skolan, men inte träningen längre …",
-    "explanationJa": "{練習|れんしゅう}です。"
+    "explanationSv": "– Jag orkar med skolan, men inte träningen längre, säger hon till mamma.",
+    "explanationJa": "{学校|がっこう}はこなせますが、トレーニングはもう{無理|むり}です。"
    },
    {
     "kind": "truefalse",
@@ -105,23 +107,23 @@
     "focus": "detail",
     "statementSv": "Läkaren säger att järnbrist är ovanligt hos unga tjejer.",
     "correct": false,
-    "explanationSv": "… och att det är vanligt hos unga tjejer.",
-    "explanationJa": "よくあると{言|い}っています。"
+    "explanationSv": "Läkaren säger att det kan vara järnbrist, och att det är vanligt hos unga tjejer.",
+    "explanationJa": "{若|わか}い{女|おんな}の{子|こ}にはよくあると{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför är mamma slutkörd?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att personalen går på knäna?",
     "options": [
-     "Hon har järnbrist",
-     "Hon jobbar på ett sjukhus med för lite personal",
-     "Hon har flyttat",
-     "Hon tränar mycket"
+     "De är så trötta att de knappt orkar med jobbet",
+     "De har ont i knäna",
+     "De sitter på golvet",
+     "De har semester"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanationSv": "Hon jobbar på ett sjukhus där personalen går på knäna.",
-    "explanationJa": "{職場|しょくば}がとても{忙|いそが}しいからです。"
+    "explanationJa": "「gå på knäna」は、{疲|つか}れすぎて{仕事|しごと}をほとんどこなせない{状態|じょうたい}を{表|あらわ}します。"
    },
    {
     "kind": "truefalse",
@@ -129,26 +131,27 @@
     "focus": "inference",
     "statementSv": "Järntabletterna hjälper Sara.",
     "correct": true,
-    "explanationSv": "Efter några veckor har hon piggnat till och kan träna igen.",
-    "explanationJa": "{元気|げんき}になりました。"
+    "explanationSv": "Efter några veckor har hon fått tillbaka orken och kan träna igen.",
+    "explanationJa": "{数週間|すうしゅうかん}{後|ご}には{元気|げんき}が{戻|もど}り、またトレーニングができるようになりました。"
    }
   ],
   "factSources": [
    {
     "text": "Järnbrist är vanligt hos dem som har mens och kan göra att man blir trött och orkeslös. Den behandlas med järntabletter och mat med mycket järn.",
     "source": "1177.se: Järnbrist och blodbrist",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om trötthet och vad man kan göra åt den.",
+  "scenarioSv": "Ni pratar om trötthet och om vad man kan göra när man inte orkar.",
   "discussionPoints": [
-   "När är du som tröttast under veckan?",
-   "Vad gör du för att piggna till?",
-   "Har du känt dig orkeslös någon gång?",
-   "Är det vanligt att man jobbar tills man går på knäna i Japan?"
+   "När känner du dig mest trött under året?",
+   "Vad gör du när du känner dig hängig?",
+   "Vilka jobb tror du gör folk slutkörda?",
+   "Hur tar man hand om sig själv efter en stressig period?"
   ]
- }
+ },
+ "standard": 2
 }

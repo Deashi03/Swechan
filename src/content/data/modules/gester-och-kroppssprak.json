@@ -1,18 +1,21 @@
 {
  "id": "m.gester-och-kroppssprak",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Gester och kroppsspråk",
  "titleJa": "ジェスチャーとボディーランゲージ",
- "descriptionSv": "Lär dig beskriva vad vi säger med kroppen utan ord, och hur samma gest kan betyda olika saker i Sverige och Japan.",
- "descriptionJa": "{言葉|ことば}を{使|つか}わずに{体|からだ}で{何|なに}を{伝|つた}えるか、{同|おな}じ{身振|みぶ}りがスウェーデンと{日本|にほん}でどう{違|ちが}う{意味|いみ}になりうるかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig prata om hur man visar saker med kroppen och om gester som kan betyda olika saker i olika länder.",
+ "descriptionJa": "{体|からだ}で{気持|きも}ちを{表|あらわ}す{方法|ほうほう}や、{国|くに}によって{意味|いみ}が{違|ちが}うジェスチャーについて{話|はな}せるようになります。",
  "categoryId": "R02-A01-T06",
  "tags": [
-  "kropp",
-  "kroppsspråk"
+  "kommunikation",
+  "kultur",
+  "kropp"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.huvudet-och-ansiktet"
+ ],
  "related": [],
  "recommendedOrder": 700.527,
  "words": [
@@ -60,12 +63,11 @@
  "reading": {
   "titleSv": "Kroppsspråk i olika länder",
   "paragraphs": [
-   "Meis klass pratar om kroppsspråk. Läraren säger att samma gest kan betyda olika saker i olika länder.",
-   "Mei berättar att man ofta bugar i Japan när man träffar någon. I Sverige brukar man skaka hand i stället, och ett fast handslag är viktigt. Man ska också ha ögonkontakt när man pratar.",
-   "Leo visar hur man skakar på huvudet när man menar nej. Sedan visar han hur man rycker på axlarna. – Det betyder att jag inte vet, säger han.",
-   "När man säger hej då på långt avstånd kan man vinka. Om man vill att någon ska se en, kan man vifta med armarna. Läraren gestikulerar mycket när han pratar, och alla skrattar.",
-   "Om någon står och korsar armarna kan det betyda att personen inte vill lyssna. Men det kan också betyda att den bara fryser.",
-   "I morgon har klassen ett viktigt prov. – Jag håller tummarna för er, säger läraren och ger dem tummen upp. När lektionen är slut applåderar alla."
+   "I Yukis svenskklass pratar man om kroppsspråk. Läraren Lars säger att samma gest kan betyda olika saker i olika länder.",
+   "Yuki berättar att man ofta bugar i Japan när man träffar någon. I Sverige brukar man skaka hand i stället, och många tycker att ett fast handslag är viktigt. Man ska också ha ögonkontakt när man pratar, säger Lars.",
+   "Oskar visar hur man skakar på huvudet när man menar nej. Sedan visar han hur man rycker på axlarna. – Det betyder att jag inte vet, säger han.",
+   "När man säger hej då på långt avstånd kan man vinka. Om man vill att någon ska se en i en folkmassa, kan man vifta med armarna. Lars gestikulerar mycket när han förklarar, och alla skrattar när han nästan slår ner en kopp från bordet.",
+   "Till sist frågar Lars vad det betyder om någon står och korsar armarna. – Att personen inte vill lyssna, säger Yuki. – Kanske, svarar Lars, men det kan också betyda att den bara fryser."
   ],
   "questions": [
    {
@@ -80,66 +82,66 @@
      "Korsar armarna"
     ],
     "correctIndex": 2,
-    "explanationSv": "… man ofta bugar i Japan när man träffar någon.",
-    "explanationJa": "おじぎをします。"
+    "explanationSv": "Yuki berättar att man ofta bugar i Japan när man träffar någon.",
+    "explanationJa": "{日本|にほん}では{人|ひと}に{会|あ}うとき、よくお{辞儀|じぎ}をします。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad betyder det att rycka på axlarna?",
+    "focus": "usage",
+    "promptSv": "Vad vill Oskar visa när han rycker på axlarna?",
     "options": [
+     "Att han inte vet",
      "Att han säger nej",
      "Att han fryser",
-     "Att han är glad",
-     "Att han inte vet"
+     "Att han är glad"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanationSv": "– Det betyder att jag inte vet, säger han.",
-    "explanationJa": "わからないという{意味|いみ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Korsade armar betyder alltid att man inte vill lyssna.",
-    "correct": false,
-    "explanationSv": "Men det kan också betyda att den bara fryser.",
-    "explanationJa": "{寒|さむ}いだけのこともあります。"
+    "explanationJa": "{肩|かた}をすくめるのは「わからない」という{意味|いみ}です。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad kan man göra om man vill att någon ska se en i en folkmassa?",
+    "options": [
+     "Skaka på huvudet",
+     "Vifta med armarna",
+     "Korsa armarna",
+     "Rycka på axlarna"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om man vill att någon ska se en i en folkmassa, kan man vifta med armarna.",
+    "explanationJa": "{人混|ひとご}みで{気|き}づいてもらいたいときは、{腕|うで}を{振|ふ}ります。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Varför håller läraren tummarna?",
-    "options": [
-     "Han är nervös",
-     "Han har ont",
-     "Det är kallt",
-     "Klassen har ett prov i morgon"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I morgon har klassen ett viktigt prov.",
-    "explanationJa": "{明日|あした}{大切|たいせつ}な{試験|しけん}があるからです。"
+    "statementSv": "Lars använder nästan inte händerna när han pratar.",
+    "correct": false,
+    "explanationSv": "Lars gestikulerar mycket när han förklarar, och alla skrattar när han nästan slår ner en kopp från bordet.",
+    "explanationJa": "ラーシュは{説明|せつめい}するとき、{身振|みぶ}り{手振|てぶ}りが{大|おお}きいです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Eleverna tyckte om lektionen.",
+    "statementSv": "Enligt Lars kan korsade armar betyda olika saker.",
     "correct": true,
-    "explanationSv": "När lektionen är slut applåderar alla.",
-    "explanationJa": "{最後|さいご}にみんなが{拍手|はくしゅ}しました。"
+    "explanationSv": "– Kanske, svarar Lars, men det kan också betyda att den bara fryser.",
+    "explanationJa": "{腕|うで}を{組|く}むのは、{聞|き}きたくないという{意味|いみ}のこともあれば、ただ{寒|さむ}いだけのこともあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kroppsspråk i Sverige och Japan.",
+  "scenarioSv": "Ni pratar om kroppsspråk och gester i olika länder.",
   "discussionPoints": [
-   "Hur hälsar man i Japan och i Sverige?",
-   "Är det svårt att ha ögonkontakt när du pratar?",
-   "Vilken gest använder du ofta?",
-   "Gestikulerar du mycket när du pratar?"
+   "Hur hälsar man på någon i ditt land?",
+   "Gestikulerar du mycket när du pratar?",
+   "Vilka gester betyder olika saker i Sverige och i ditt land?",
+   "Är det svårt för dig att ha ögonkontakt med någon du inte känner?"
   ]
  },
  "standard": 2

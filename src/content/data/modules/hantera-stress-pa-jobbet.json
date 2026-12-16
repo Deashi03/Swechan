@@ -1,0 +1,148 @@
+{
+ "id": "m.hantera-stress-pa-jobbet",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Stresshantering",
+ "titleJa": "ストレスへの{対処|たいしょ}",
+ "descriptionSv": "Lär dig prata om stress på jobbet, känna igen varningssignaler och berätta vad man kan göra för att må bättre.",
+ "descriptionJa": "{職場|しょくば}のストレスについて{話|はな}し、{危険信号|きけんしんごう}に{気|き}づき、{気分|きぶん}をよくするために{何|なに}ができるかを{話|はな}せるようになります。",
+ "categoryId": "R02-A02-T06",
+ "tags": [
+  "hälsa",
+  "arbete",
+  "stress"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.diabetes-och-blodsocker"
+ ],
+ "related": [],
+ "recommendedOrder": 800.524,
+ "words": [
+  {
+   "senseId": "s.arbetsbelastning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pressad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.varningssignal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stressnivå.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-in-i-väggen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stresshantering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ta-en-paus.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avslappning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avslappningsövning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mindfulness.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "För mycket stress",
+  "paragraphs": [
+   "Anders arbetar på ett stort företag. Den senaste tiden har arbetsbelastningen varit hög. Han jobbar under tidspress, svarar på mejl på kvällen och känner sig pressad hela tiden.",
+   "Han sover dåligt, har ont i magen och glömmer saker. – Det är varningssignaler, säger hans chef. Din stressnivå är för hög. Om du inte gör något kan du bli sjuk.",
+   "Anders vet vad det betyder. Förra året var det en kollega som gick in i väggen och inte kunde arbeta på sex månader.",
+   "Anders går en kurs i stresshantering. Där lär han sig att säga nej när han har för mycket att göra, och att ta en paus varje timme.",
+   "Ledaren för kursen visar också en avslappningsövning och lite mindfulness. – Alla behöver avslappning och tid för sig själva, säger hon. Ingen är stresstålig hela tiden."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur känner sig Anders på jobbet?",
+    "options": [
+     "Glad",
+     "Ensam",
+     "Lugn",
+     "Pressad"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Han jobbar under tidspress, svarar på mejl på kvällen och känner sig pressad hela tiden.",
+    "explanationJa": "アンデシュはいつもプレッシャーを{感|かん}じています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Chefen tycker att Anders stressnivå är för hög.",
+    "correct": true,
+    "explanationSv": "Din stressnivå är för hög.",
+    "explanationJa": "{上司|じょうし}は、ストレスの{度合|どあ}いが{高|たか}すぎると{言|い}っています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att kollegan gick in i väggen?",
+    "options": [
+     "Kollegan gick in i en vägg på kontoret",
+     "Kollegan fick ett nytt jobb",
+     "Kollegan flyttade",
+     "Kollegan blev så utmattad av stress att hen inte kunde arbeta"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Förra året var det en kollega som gick in i väggen och inte kunde arbeta på sex månader.",
+    "explanationJa": "「gå in i väggen」は、ストレスで{燃|も}え{尽|つ}きて{働|はたら}けなくなるという{意味|いみ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad lär sig Anders på kursen?",
+    "options": [
+     "Att jobba snabbare",
+     "Att säga nej när han har för mycket att göra",
+     "Att svara på mejl på natten",
+     "Att sova mindre"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Där lär han sig att säga nej när han har för mycket att göra, och att ta en paus varje timme.",
+    "explanationJa": "{仕事|しごと}が{多|おお}すぎるときに{断|ことわ}ることと、{毎時間|まいじかん}{休憩|きゅうけい}することを{学|まな}びます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Ledaren för kursen tycker att man ska klara stress hela tiden.",
+    "correct": false,
+    "explanationSv": "Ingen är stresstålig hela tiden.",
+    "explanationJa": "いつもストレスに{強|つよ}い{人|ひと}はいない、と{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om stress och om hur man kan hantera den.",
+  "discussionPoints": [
+   "Vilka varningssignaler märker du när du är stressad?",
+   "Hur ofta tar du en paus när du arbetar eller pluggar?",
+   "Har du provat mindfulness eller en avslappningsövning?",
+   "Är det vanligt att gå in i väggen i Japan?"
+  ]
+ },
+ "standard": 2
+}
