@@ -1,18 +1,20 @@
 {
  "id": "m.befolkningsstatistik",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Befolkningsstatistik",
  "titleJa": "{人口統計|じんこうとうけい}",
- "descriptionSv": "Här lär du dig att läsa och prata om befolkningsstatistik: hur många som bor i ett land, hur befolkningen växer och åldras, och hur man jämför tätbefolkade och glesbefolkade områden.",
- "descriptionJa": "{人口統計|じんこうとうけい}を{読|よ}んで{話|はな}せるようになります。{国|くに}に{何人|なんにん}{住|す}んでいるか、{人口|じんこう}がどう{増|ふ}え、{高齢化|こうれいか}していくか、{人口|じんこう}の{多|おお}い{地域|ちいき}と{少|すく}ない{地域|ちいき}をどう{比|くら}べるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig läsa och förklara befolkningsstatistik: hur många som bor i ett land, hur befolkningen växer och åldras och varför människor flyttar mellan landsbygd och stad.",
+ "descriptionJa": "{人口統計|じんこうとうけい}を{読|よ}んで{説明|せつめい}できるようになります。{国|くに}に{何人|なんにん}{住|す}んでいるか、{人口|じんこう}がどう{増|ふ}え、{高齢化|こうれいか}していくか、そしてなぜ{人|ひと}が{地方|ちほう}と{都市|とし}の{間|あいだ}を{移動|いどう}するのかがわかります。",
  "categoryId": "R03-A05-T05",
  "tags": [
   "samhälle",
   "befolkning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.folkbokforing"
+ ],
  "related": [],
  "recommendedOrder": 1700.6123,
  "words": [
@@ -61,10 +63,10 @@
   "titleSv": "Hur många bor i Sverige?",
   "paragraphs": [
    "Sverige har haft befolkningsstatistik sedan år 1749. Då började prästerna i varje kyrka skriva upp hur många som föddes och hur många som dog. Det gör Sveriges statistik till en av de äldsta i världen.",
-   "Förr gjorde man också folkräkningar. Då fick alla familjer svara på frågor om sitt liv, sin bostad och sitt arbete. Den sista folkräkningen gjordes år 1990. I dag kommer siffrorna i stället direkt från folkbokföringen.",
+   "Förr gjorde man också folkräkningar. Då fick alla familjer svara på frågor om sitt liv, sin bostad och sitt arbete. Den sista folkräkningen gjordes år 1990. I dag kommer siffrorna i stället direkt från folkbokföringen. Där kan man också beställa ett personbevis, alltså ett papper med de uppgifter som finns om en själv.",
    "År 2017 passerade Sveriges folkmängd tio miljoner. Befolkningsökningen beror både på att människor lever längre och på att många har flyttat hit. Medellivslängden är i dag över 80 år.",
    "Födelsetalet har däremot minskat de senaste åren, medan dödstalet är ungefär detsamma. I genomsnitt får varje kvinna färre än två barn. Samtidigt ökar andelen äldre i befolkningen. Det syns tydligt i befolkningspyramiden, som i dag nästan är lika bred upptill som nertill.",
-   "Befolkningstätheten i Sverige är låg: i genomsnitt bor det ungefär 25 personer per kvadratkilometer. Södra Sverige och storstäderna är tätbefolkade, medan stora delar av Norrland är glesbefolkade. Enligt en prognos kommer invånarantalet att fortsätta öka, men långsammare än förut."
+   "Befolkningstätheten i Sverige är låg: i genomsnitt bor det ungefär 25 personer per kvadratkilometer. Södra Sverige och storstäderna är tätbefolkade, medan stora delar av Norrland är glesbefolkade. Många små orter har en stor utflyttning av unga, medan storstäderna har en stor inflyttning."
   ],
   "questions": [
    {
@@ -100,7 +102,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför har befolkningen ökat?",
     "options": [
      "Födelsetalet har ökat mycket",
@@ -122,44 +124,32 @@
     "explanationJa": "お{年寄|としよ}りの{割合|わりあい}は{増|ふ}えています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "usage",
-    "statementSv": "Stora delar av Norrland är glesbefolkade.",
-    "correct": true,
-    "explanationSv": "… medan stora delar av Norrland är glesbefolkade.",
-    "explanationJa": "ノールランドの{多|おお}くの{地域|ちいき}は{人口|じんこう}がまばらです。"
+    "promptSv": "Vilket ord passar? Många unga flyttar från små orter. Orterna har en stor …",
+    "options": [
+     "inflyttning",
+     "folkräkning",
+     "utflyttning",
+     "befolkningstäthet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Många små orter har en stor utflyttning av unga, medan storstäderna har en stor inflyttning.",
+    "explanationJa": "{人|ひと}が{出|で}ていくことを「utflyttning（{転出|てんしゅつ}）」と{言|い}います。"
    }
   ],
   "factSources": [
    {
-    "text": "Sverige har befolkningsstatistik sedan 1749 (Tabellverket).",
-    "source": "SCB",
-    "checked": "2026-12-03",
+    "text": "Sveriges folkmängd passerade tio miljoner år 2017.",
+    "source": "SCB, scb.se",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Den sista folkräkningen i Sverige gjordes 1990; i dag kommer uppgifterna från registren.",
-    "source": "SCB",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sveriges folkmängd passerade tio miljoner 2017.",
-    "source": "SCB",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Befolkningstätheten i Sverige är ungefär 25 invånare per km², och medellivslängden är över 80 år.",
-    "source": "SCB",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fruktsamheten i Sverige är under två barn per kvinna.",
-    "source": "SCB",
-    "checked": "2026-12-03",
+    "text": "Befolkningstätheten i Sverige är ungefär 25 personer per kvadratkilometer, och medellivslängden är över 80 år.",
+    "source": "SCB, scb.se",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
@@ -170,7 +160,7 @@
    "Är din hemstad tätbefolkad eller glesbefolkad?",
    "Varför tror du att födelsetalet har minskat i många länder?",
    "Vad händer i ett samhälle när andelen äldre ökar?",
-   "Vilken statistik om befolkningen tycker du är intressant?"
+   "Hur kan en liten ort minska utflyttningen av unga?"
   ]
  },
  "standard": 2
