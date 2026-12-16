@@ -1,7 +1,7 @@
 {
  "id": "m.prenumerationer",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Prenumerationer",
  "titleJa": "{定期|ていき}{購読|こうどく}",
  "descriptionSv": "Lär dig prata om prenumerationer: hur de börjar och fortsätter, vad de kostar varje månad och hur du säger upp en tjänst som du inte vill ha.",
@@ -11,7 +11,7 @@
   "handel",
   "pengar"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 500.6005,
@@ -60,12 +60,12 @@
  "reading": {
   "titleSv": "För många prenumerationer",
   "paragraphs": [
-   "Erik tittar på kontot och blir förvånad. Varje månad dras det pengar för många olika prenumerationer.",
-   "Familjen har tre streamingtjänster. Den första månaden var en kostnadsfri provperiod, men sedan kostade de 129 kronor per månad. Appen förnyar prenumerationen automatiskt.",
-   "De prenumererar också på en matkasse, och Erik har en e-tidning. Farfar vill hellre läsa papperstidningen.",
-   "Förra året tecknade Aiko en prenumeration på en tidning: tre månader för en krona. Det var ett lockerbjudande. Nu har månadskostnaden blivit mycket högre.",
-   "Erik bestämmer sig för att säga upp två streamingtjänster. Uppsägningen är lätt – han trycker på en knapp i appen. Men uppsägningstiden är en månad.",
-   "Han får också många nyhetsbrev från butiker. ”Dem läser jag aldrig”, säger han."
+   "Erik tittar på kontot och blir förvånad. Varje månad dras det pengar för många olika prenumerationer. Han sätter sig vid köksbordet och skriver en lista.",
+   "Familjen har tre streamingtjänster. Den första månaden var kostnadsfri, men sedan kostade de över hundra kronor per månad var. Appen förnyar prenumerationen automatiskt, så man märker inte när man betalar.",
+   "De prenumererar också på en matkasse, och Erik har en e-tidning som han läser på bussen. Farfar vill hellre läsa papperstidningen.",
+   "Förra året tecknade Aiko en prenumeration på en tidning: tre månader för en krona. Det var ett lockerbjudande. Nu har månadskostnaden blivit mycket högre, och Aiko läser nästan aldrig tidningen.",
+   "Erik bestämmer sig för att säga upp två streamingtjänster. Det är lätt – han trycker på en knapp i appen. Men uppsägningstiden är en månad.",
+   "Han får också många nyhetsbrev från butiker. – Dem läser jag aldrig, säger han och slutar prenumerera på dem också."
   ],
   "questions": [
    {
@@ -81,22 +81,16 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Familjen har tre streamingtjänster.",
-    "explanationJa": "{三|みっ}つです。"
+    "explanationJa": "{家族|かぞく}は{配信|はいしん}サービスを{三|みっ}つ{使|つか}っています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad kostade den första månaden?",
-    "options": [
-     "129 kronor",
-     "Ingenting",
-     "En krona",
-     "Tre kronor"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den första månaden var en kostnadsfri provperiod.",
-    "explanationJa": "{無料|むりょう}でした。"
+    "focus": "inference",
+    "statementSv": "Det är lätt att glömma hur mycket man betalar för streamingtjänsterna.",
+    "correct": true,
+    "explanationSv": "Appen förnyar prenumerationen automatiskt, så man märker inte när man betalar.",
+    "explanationJa": "アプリが{自動|じどう}で{更新|こうしん}するので、いつ{払|はら}っているか{気|き}づきにくいです。"
    },
    {
     "kind": "truefalse",
@@ -105,22 +99,22 @@
     "statementSv": "Farfar läser hellre en e-tidning.",
     "correct": false,
     "explanationSv": "Farfar vill hellre läsa papperstidningen.",
-    "explanationJa": "{紙|かみ}の{新聞|しんぶん}が{好|す}きです。"
+    "explanationJa": "おじいさんは{紙|かみ}の{新聞|しんぶん}を{読|よ}むほうが{好|す}きです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad var ”tre månader för en krona”?",
+    "focus": "usage",
+    "promptSv": "Varför kallas ”tre månader för en krona” ett lockerbjudande?",
     "options": [
-     "En provperiod",
-     "En uppsägning",
-     "Ett nyhetsbrev",
-     "Ett lockerbjudande"
+     "Det är billigt i början för att få nya kunder.",
+     "Det är alltid gratis.",
+     "Det kommer som ett nyhetsbrev.",
+     "Det kostar lika mycket hela tiden."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det var ett lockerbjudande.",
-    "explanationJa": "{客|きゃく}{寄|よ}せのオファーでした。"
+    "correctIndex": 0,
+    "explanationSv": "Nu har månadskostnaden blivit mycket högre, och Aiko läser nästan aldrig tidningen.",
+    "explanationJa": "{最初|さいしょ}だけとても{安|やす}くして{新|あたら}しいお{客|きゃく}を{集|あつ}め、そのあと{月額料金|げつがくりょうきん}が{高|たか}くなるからです。"
    },
    {
     "kind": "truefalse",
@@ -128,8 +122,8 @@
     "focus": "inference",
     "statementSv": "Erik slutar betala för de två tjänsterna direkt.",
     "correct": false,
-    "explanationSv": "Uppsägningstiden är en månad.",
-    "explanationJa": "{解約|かいやく}{予告|よこく}{期間|きかん}が1か{月|げつ}あります。"
+    "explanationSv": "Men uppsägningstiden är en månad.",
+    "explanationJa": "{解約|かいやく}してからも、1か{月|げつ}は{払|はら}い{続|つづ}けなければなりません。"
    }
   ]
  },
@@ -138,7 +132,7 @@
   "discussionPoints": [
    "Vilka prenumerationer har du?",
    "Läser du nyheter i en papperstidning eller en e-tidning?",
-   "Har du glömt att säga upp en provperiod någon gång?",
+   "Har du tecknat en prenumeration på grund av ett lockerbjudande?",
    "Finns det matkassar i Japan?"
   ]
  },
