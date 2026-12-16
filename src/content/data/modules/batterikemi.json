@@ -1,19 +1,20 @@
 {
  "id": "m.batterikemi",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Batterikemi",
- "titleJa": "{電池|でんち}の{化学|かがく}",
- "descriptionSv": "Vad som händer inne i ett elbilsbatteri och hur man förstår nyheter om det: batteriets delar och ämnen, vad som gör ett batteri bra eller farligt, nya sorters batterier och frågor om var metallerna kommer ifrån.",
- "descriptionJa": "{電気自動車|でんきじどうしゃ}のバッテリーの{中|なか}で{何|なに}が{起|お}きているか、そしてそれについてのニュースの{読|よ}み{方|かた}：{電池|でんち}の{部分|ぶぶん}と{物質|ぶっしつ}、よい{電池|でんち}や{危険|きけん}な{電池|でんち}を{分|わ}けるもの、{新|あたら}しい{種類|しゅるい}の{電池|でんち}、そして{金属|きんぞく}がどこから{来|く}るのかという{問題|もんだい}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Batteriet och laddningen",
+ "titleJa": "{電池|でんち}と{充電|じゅうでん}",
+ "descriptionSv": "Lär dig förklara hur ett batteri i en elbil fungerar inuti, jämföra olika sorters batterier och beskriva hur man laddar bilen säkert.",
+ "descriptionJa": "{電気自動車|でんきじどうしゃ}の{電池|でんち}の{中|なか}のしくみを{説明|せつめい}し、いろいろな{種類|しゅるい}の{電池|でんち}を{比|くら}べ、{安全|あんぜん}な{充電|じゅうでん}の{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T02",
  "tags": [
-  "elbilar",
-  "batterier",
-  "kemi"
+  "fordon",
+  "energi"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.batteripaket"
+ ],
  "related": [],
  "recommendedOrder": 4210.614600000001,
  "words": [
@@ -59,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Praktik på batterifabriken",
+  "titleSv": "Inne i batteriet",
   "paragraphs": [
-   "Hiroshi läser till ingenjör och gör praktik på en batterifabrik i norra Sverige. Fabriken tillverkar litiumjonbatterier till elbilar. Första dagen visar hans handledare Emma hur en cell är uppbyggd.",
-   "– Varje cell har två sidor, anoden och katoden, säger Emma. Anoden är gjord av grafit. Katoden innehåller litium, nickel och kobolt. Mellan dem finns elektrolyten. När man laddar batteriet flyttar sig joner av litium genom elektrolyten från katoden till anoden. När bilen kör går de tillbaka.",
-   "Hiroshi får också lära sig vad som gör ett bra batteri. Hög energitäthet betyder att bilen kan köra långt utan att batteriet blir för tungt. Batteriet ska också klara många laddcykler, så att det håller i många år. Emma förklarar att cellerna inte får överhettas. Därför testas varje cell noga, eftersom brandrisken är liten men allvarlig.",
-   "På lunchen pratar de om nyheter. Många forskar på natriumjonbatterier, som inte behöver litium eller kobolt. Natrium är billigt och finns i vanligt salt. – Men de är tyngre, så de passar bäst i små bilar, säger Emma.",
-   "Hiroshi frågar varifrån råvarorna kommer. Emma berättar att man utvinner metallerna i gruvor i många länder, och att det kan skada naturen. I gruvor där man bryter kobolt har arbetsvillkoren ibland varit dåliga. Därför vill fabriken veta mer om var metallerna kommer ifrån."
+   "Ett batteri i en elbil består av många celler. Varje cell har två sidor. Anoden är minuspolen och är ofta gjord av kol. Katoden är pluspolen och innehåller ofta metaller som nickel och kobolt. Mellan dem finns elektrolyten, som joner kan röra sig genom.",
+   "När man laddar bilen flyttar sig joner genom elektrolyten från katoden till anoden. När man kör går de tillbaka, och samtidigt går elektroner genom bilen och driver motorn. I vanliga batterier är elektrolyten en vätska som kan brinna. Därför försöker forskare ta fram batterier med fast elektrolyt.",
+   "Två egenskaper är extra viktiga. Energitäthet visar hur mycket energi ett batteri kan lagra i förhållande till hur mycket det väger. Med hög energitäthet kan bilen köra längre utan att bli tyngre. Antalet laddcykler visar hur många gånger batteriet kan laddas fullt och användas tills det är tomt innan det börjar bli sämre.",
+   "Litium och kobolt är dyra, och därför testar man andra material. Ett natriumjonbatteri använder natrium, samma ämne som finns i vanligt salt. Det är billigare och klarar kyla bra, men har lägre energitäthet. I Europa byggs nya batterifabriker, och de placeras gärna där det finns billig och förnybar el.",
+   "För föraren är laddningen enklare än kemin. Man öppnar laddluckan på bilen och sätter i laddkontakten. Om man laddar hemma i ett vanligt uttag ska uttaget vara jordat, så att strömmen inte går genom en människa om något blir fel. Gamla uttag utan jord ska man inte använda."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tillverkar fabriken?",
+    "promptSv": "Vad finns mellan anoden och katoden?",
     "options": [
-     "Elmotorer till bussar",
-     "Solceller till hus",
-     "Mobiltelefoner",
-     "Litiumjonbatterier till elbilar"
+     "Laddluckan",
+     "Laddkontakten",
+     "Ett jordat uttag",
+     "Elektrolyten"
     ],
     "correctIndex": 3,
-    "explanationSv": "Fabriken tillverkar litiumjonbatterier till elbilar.",
-    "explanationJa": "{電気自動車|でんきじどうしゃ}{用|よう}のリチウムイオン{電池|でんち}です。"
+    "explanationSv": "Mellan dem finns elektrolyten, som joner kan röra sig genom.",
+    "explanationJa": "その{間|あいだ}には、イオンが{通|とお}る{電解質|でんかいしつ}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är anoden gjord av?",
-    "options": [
-     "Kobolt",
-     "Grafit",
-     "Nickel",
-     "Natrium"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Anoden är gjord av grafit.",
-    "explanationJa": "アノードは{黒鉛|こくえん}でできています。"
+    "statementSv": "Natriumjonbatterier har högre energitäthet än vanliga batterier.",
+    "correct": false,
+    "explanationSv": "Det är billigare och klarar kyla bra, men har lägre energitäthet.",
+    "explanationJa": "ナトリウムイオン{電池|でんち}は{安|やす}くて{寒|さむ}さに{強|つよ}いですが、エネルギー{密度|みつど}は{低|ひく}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder hög energitäthet för bilen?",
+    "promptSv": "Vad visar antalet laddcykler?",
     "options": [
-     "Den kan köra långt utan att batteriet blir för tungt",
-     "Den laddar alltid snabbare",
-     "Den behöver ingen elektrolyt",
-     "Den kan inte överhettas"
+     "Hur mycket batteriet väger",
+     "Hur snabbt bilen kan köra",
+     "Hur många gånger batteriet kan laddas fullt och användas innan det blir sämre",
+     "Hur många celler batteriet har"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hög energitäthet betyder att bilen kan köra långt utan att batteriet blir för tungt.",
-    "explanationJa": "バッテリーを{重|おも}くしすぎずに{遠|とお}くまで{走|はし}れます。"
+    "correctIndex": 2,
+    "explanationSv": "Antalet laddcykler visar hur många gånger batteriet kan laddas fullt och användas tills det är tomt innan det börjar bli sämre.",
+    "explanationJa": "{充放電|じゅうほうでん}サイクルの{数|かず}は、{電池|でんち}が{劣化|れっか}し{始|はじ}めるまでに{何回|なんかい}{満|まん}タンにして{使|つか}い{切|き}れるかを{示|しめ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Natriumjonbatterier behöver mycket kobolt.",
-    "correct": false,
-    "explanationSv": "Många forskar på natriumjonbatterier, som inte behöver litium eller kobolt.",
-    "explanationJa": "ナトリウムイオン{電池|でんち}にはリチウムもコバルトも{要|い}りません。"
+    "focus": "inference",
+    "promptSv": "Varför vill forskarna ha batterier med fast elektrolyt?",
+    "options": [
+     "För att kobolt är för billigt",
+     "För att anoden är gjord av kol",
+     "För att laddluckan blir mindre",
+     "För att den vanliga vätskan kan brinna"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I vanliga batterier är elektrolyten en vätska som kan brinna.",
+    "explanationJa": "ふつうの{電池|でんち}では、{電解質|でんかいしつ}は{燃|も}えることのある{液体|えきたい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Emma tycker att det är viktigt att veta var metallerna kommer ifrån.",
-    "correct": true,
-    "explanationSv": "Därför vill fabriken veta mer om var metallerna kommer ifrån.",
-    "explanationJa": "{金属|きんぞく}がどこから{来|く}るのかをもっと{知|し}りたいと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I ett vanligt litiumjonbatteri är anoden av grafit och katoden innehåller ofta litium, nickel och kobolt; jonerna rör sig genom elektrolyten.",
-    "source": "Nationalencyklopedin, uppslagsordet litiumjonbatteri",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Natriumjonbatterier använder natrium i stället för litium och har lägre energitäthet än litiumjonbatterier.",
-    "source": "Nationalencyklopedin; Energimyndigheten, information om batteriteknik",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En stor del av världens kobolt bryts i Kongo-Kinshasa, där arbetsvillkoren i en del gruvor har kritiserats.",
-    "source": "Nationalencyklopedin, uppslagsordet kobolt; Utrikespolitiska institutet, Landguiden",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "statementSv": "Det spelar ingen roll vilket uttag man använder för att ladda bilen hemma.",
+    "correct": false,
+    "explanationSv": "Gamla uttag utan jord ska man inte använda.",
+    "explanationJa": "アースのない{古|ふる}いコンセントは{使|つか}ってはいけません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om batterier, om metallerna i dem och om var de kommer ifrån.",
+  "scenarioSv": "Ni pratar om batterier i bilar, mobiler och andra saker.",
   "discussionPoints": [
-   "Vilka saker hemma hos dig har ett litiumjonbatteri?",
-   "Tycker du att det är viktigt att veta var metallerna i en produkt kommer ifrån?",
-   "Har du någon gång haft ett batteri som blivit varmt? Vad gjorde du?",
-   "Vilka fördelar och nackdelar har elbilar, tycker du?"
+   "Hur länge håller batteriet i din mobil? Har det blivit sämre?",
+   "Vad tycker du är viktigast i ett batteri: pris, vikt eller hur länge det håller?",
+   "Finns det batterifabriker där du kommer ifrån?",
+   "Hur skulle du ladda en elbil om du inte har ett eget garage?"
   ]
  },
  "standard": 2
