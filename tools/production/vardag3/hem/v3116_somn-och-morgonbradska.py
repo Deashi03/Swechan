@@ -2,13 +2,13 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from v3 import *
 
 reading = ('En natt och en morgon hos familjen', [
- 'Mia sov över hos sin kompis Ella i fredags. Leo var ensam i rummet och var lite rädd. Han drömde att en stor hund sprang efter honom.',
+ 'Mia sov över hos sin kompis Ida i fredags. Leo var ensam i rummet och var lite rädd. Han drömde att en stor hund sprang efter honom.',
  'Mitt i natten vaknade Aiko. Erik snarkade högt bredvid henne. Hon gick upp, drack ett glas vatten och lade sig igen, men hon kunde inte somna om. Först vid fyra somnade hon till slut.',
  'På morgonen lyste morgonsolen in i sovrummet. Klockan var redan sju. – Nu har vi bråttom! sa Aiko. Erik skulle gå hemifrån halv åtta, och Leo skulle till skolan.',
  'Det blev ingen lugn frukost den dagen. Erik åt en smörgås på språng i hallen. Aiko gjorde en näringsrik smoothie med banan och havre till Leo. – Drick den i bilen, sa hon.',
  'Sedan packade hon två lunchlådor med ris och kyckling från middagen. – Glöm inte att ta med dig lunchlådan, sa hon till Erik. Han tog den, men han glömde nycklarna. Två minuter senare stod han i dörren igen.'],
- [ch('q1', 'detail', 'Var sov Mia i fredags?', ['Hos sin kompis Ella', 'I sitt eget rum', 'Hos mormor', 'I föräldrarnas säng'],
-     'Mia sov över hos sin kompis Ella i fredags.', 'ミアは{金曜日|きんようび}、{友達|ともだち}のエラの{家|いえ}に{泊|と}まりました。'),
+ [ch('q1', 'detail', 'Var sov Mia i fredags?', ['Hos sin kompis Ida', 'I sitt eget rum', 'Hos mormor', 'I föräldrarnas säng'],
+     'Mia sov över hos sin kompis Ida i fredags.', 'ミアは{金曜日|きんようび}、{友達|ともだち}のイーダの{家|いえ}に{泊|と}まりました。'),
   ch('q2', 'inference', 'Varför vaknade Aiko mitt i natten?', ['Erik snarkade högt.', 'Leo var sjuk.', 'Morgonsolen lyste in.', 'Hon var hungrig.'],
      'Erik snarkade högt bredvid henne.', '{隣|となり}でエリックが{大|おお}きないびきをかいていたからです。'),
   tf('q3', 'detail', 'Aiko somnade om direkt.', False,
