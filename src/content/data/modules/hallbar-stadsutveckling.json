@@ -1,11 +1,11 @@
 {
  "id": "m.hallbar-stadsutveckling",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hållbar stadsutveckling",
  "titleJa": "{持続可能|じぞくかのう}な{都市開発|としかいはつ}",
- "descriptionSv": "Lär dig prata om hur städer kan byggas för att ge mindre utsläpp och klara ett förändrat klimat, med tätare stadsdelar, energisnåla hus och nya sätt att resa.",
- "descriptionJa": "{排出|はいしゅつ}を{減|へ}らし、{変|か}わっていく{気候|きこう}に{対応|たいおう}できる{町|まち}をどう{作|つく}るかについて、{密度|みつど}の{高|たか}い{地区|ちく}、{省|しょう}エネの{家|いえ}、{新|あたら}しい{移動|いどう}の{方法|ほうほう}などを{通|とお}して{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara hur en ny stadsdel kan byggas för att ge mindre utsläpp och klara ett förändrat klimat, med tätare kvarter, energisnåla hus och nya sätt att resa.",
+ "descriptionJa": "{排出|はいしゅつ}を{減|へ}らし、{変|か}わっていく{気候|きこう}に{対応|たいおう}できる{新|あたら}しい{地区|ちく}をどう{作|つく}るかについて、{密度|みつど}の{高|たか}い{街区|がいく}、{省|しょう}エネの{家|いえ}、{新|あたら}しい{移動|いどう}の{方法|ほうほう}などを{通|とお}して{説明|せつめい}できるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
   "samhälle",
@@ -14,7 +14,9 @@
   "miljö"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nar-bostadsomraden-rustas-upp"
+ ],
  "related": [],
  "recommendedOrder": 1700.6115,
  "words": [
@@ -65,7 +67,7 @@
    "I den gamla hamnen fanns förr fabriker och lager. Nu ska området bli en ny stadsdel med 5 000 bostäder. Kommunen kallar det ett exempel på hållbar stadsutveckling. – Vi vill visa hur man kan bo klimatsmart, säger Karin, som leder projektet.",
    "Stadsdelen ska bli en blandstad. Det blir butiker, kaféer och kontor i bottenvåningarna och bostäder ovanför. Kommunen bygger här i stället för i skogen utanför staden, och den sortens förtätning gör att fler kan gå och cykla.",
    "Husen ska vara energieffektiva. Skolan byggs som ett passivhus, och på många tak sitter solpaneler. Bostäderna värms med fjärrvärme. Det blir få parkeringsplatser, men det finns laddstolpar för elbilar och en bilpool, så att inte alla behöver en egen bil. Den som pendlar till en annan stad kan samåka.",
-   "Klimatanpassning är också viktig, eftersom hamnen ligger nära havet. Husen byggs högre upp, och parkerna görs så att de kan ta emot vatten vid ett skyfall. Då ska det inte bli översvämning i källarna.",
+   "Klimatanpassning är också viktig, eftersom hamnen ligger nära havet. Husen byggs högre upp, och parkerna görs så att de kan ta emot vatten när det regnar mycket på kort tid. Då ska det inte bli översvämning i källarna.",
    "Målet är att stadsdelen ska vara klimatneutral år 2035. Det betyder att utsläppen ska bli så små som möjligt, och att det som blir kvar ska tas bort på andra sätt. – Det blir svårt, säger Karin. Men vi måste försöka."
   ],
   "questions": [
@@ -102,7 +104,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför byggs husen högre upp?",
     "options": [
      "Man vill ha bättre utsikt",
@@ -111,8 +113,8 @@
      "Solpanelerna behöver mer sol"
     ],
     "correctIndex": 2,
-    "explanationSv": "Klimatanpassning är också viktig, eftersom hamnen ligger nära havet. Husen byggs högre upp …",
-    "explanationJa": "{港|みなと}が{海|うみ}に{近|ちか}いからです。"
+    "explanationSv": "Klimatanpassning är också viktig, eftersom hamnen ligger nära havet.",
+    "explanationJa": "{港|みなと}が{海|うみ}に{近|ちか}いので、{気候変動|きこうへんどう}への{備|そな}えが{必要|ひつよう}だからです。"
    },
    {
     "kind": "truefalse",
@@ -120,8 +122,8 @@
     "focus": "detail",
     "statementSv": "Alla som bor i stadsdelen får en egen parkeringsplats.",
     "correct": false,
-    "explanationSv": "Det blir få parkeringsplatser, men det finns laddstolpar för elbilar och en bilpool …",
-    "explanationJa": "{駐車|ちゅうしゃ}スペースは{少|すく}ないです。"
+    "explanationSv": "Det blir få parkeringsplatser, men det finns laddstolpar för elbilar och en bilpool, så att inte alla behöver en egen bil.",
+    "explanationJa": "{駐車|ちゅうしゃ}スペースは{少|すく}なく、カーシェアリングがあります。"
    },
    {
     "kind": "truefalse",
@@ -129,22 +131,8 @@
     "focus": "inference",
     "statementSv": "Karin tror att det blir lätt att nå målet.",
     "correct": false,
-    "explanationSv": "– Det blir svårt, säger Karin. Men vi måste försöka.",
-    "explanationJa": "カリンは{難|むずか}しいと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges klimatmål är att senast år 2045 inte ha några nettoutsläpp av växthusgaser.",
-    "source": "Klimatlagen (2017:720) och det klimatpolitiska ramverket; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fjärrvärme är det vanligaste sättet att värma flerbostadshus i Sverige.",
-    "source": "Energiföretagen Sverige",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Det blir svårt, säger Karin.",
+    "explanationJa": "カリンは{目標|もくひょう}の{達成|たっせい}は{難|むずか}しいと{思|おも}っています。"
    }
   ]
  },
@@ -154,7 +142,7 @@
    "Vad kan man göra för att leva mer klimatsmart i en stad?",
    "Skulle du kunna leva utan egen bil och använda en bilpool?",
    "Vad tycker du om förtätning: ska man bygga inne i staden eller utanför?",
-   "Har du varit med om ett skyfall eller en översvämning?"
+   "Hur värmer man husen där du kommer ifrån?"
   ]
  },
  "standard": 2
