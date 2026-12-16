@@ -1,18 +1,20 @@
 {
  "id": "m.matriser",
  "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Matriser",
  "titleJa": "{行列|ぎょうれつ}",
- "descriptionSv": "Lär dig vad en matris är, hur man läser rader, kolumner och element med index, och känna igen kvadratiska matriser, enhetsmatrisen och nollmatrisen i tabeller, bilder och kalkylark.",
- "descriptionJa": "{行列|ぎょうれつ}とは{何|なに}か、{行|ぎょう}・{列|れつ}・{成分|せいぶん}を{添|そ}え{字|じ}でどう{読|よ}むかを{学|まな}び、{表|ひょう}や{画像|がぞう}、{表計算|ひょうけいさん}シートの{中|なか}で{正方行列|せいほうぎょうれつ}・{単位行列|たんいぎょうれつ}・{零行列|れいぎょうれつ}を{見分|みわ}けられるようになります。",
+ "descriptionSv": "Lär dig läsa och beskriva en matris, känna igen några viktiga sorters matriser och förklara hur man adderar och multiplicerar dem.",
+ "descriptionJa": "{行列|ぎょうれつ}を{読|よ}んで{説明|せつめい}し、{大切|たいせつ}な{種類|しゅるい}の{行列|ぎょうれつ}がわかり、{行列|ぎょうれつ}の{足|た}し{算|ざん}と{掛|か}け{算|ざん}の{仕方|しかた}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
-  "linjär algebra"
+  "algebra"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vektorer"
+ ],
  "related": [],
  "recommendedOrder": 3210.5074,
  "words": [
@@ -58,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Tabeller överallt",
+  "titleSv": "Tabeller av tal",
   "paragraphs": [
-   "Emma arbetar på ett företag som kör varor mellan olika städer. På hennes skärm finns en avståndstabell. Varje rad är en stad och varje kolumn är en stad. Där en rad och en kolumn möts står avståndet i kilometer.",
-   "Emma kör från Stockholm till Göteborg, ungefär 470 kilometer. Därifrån kör hon till Malmö, ungefär 270 kilometer. Tabellen har tre rader och tre kolumner, så den är kvadratisk. På huvuddiagonalen står bara nollor, eftersom det är noll kilometer från en stad till samma stad.",
-   "I matematik kallas en sådan tabell av tal för en matris. Man skriver den inom två stora hakparenteser. Varje tal är ett element, och två små index visar på vilken rad och i vilken kolumn elementet står.",
-   "Emmas bror Jonas arbetar med bilder. Han förklarar att en bild på en skärm är ett rutnät av pixlar. Datorn lagrar bilden som en matris: varje element säger vilken färg en pixel har. En helt svart bild kan därför sparas som en nollmatris.",
-   "På kvällen gör Emma en budget i ett kalkylark. Det är också rader och kolumner. – Jag trodde att matriser bara fanns i skolan, säger hon. – Nej, de finns överallt, svarar Jonas. Han visar henne också enhetsmatrisen, som har ettor på huvuddiagonalen och nollor på alla andra platser."
+   "En avståndstabell visar hur långt det är mellan olika städer. Varje rad är en stad och varje kolumn är en stad. Där en rad och en kolumn möts står avståndet i kilometer, till exempel ungefär 470 kilometer mellan Stockholm och Göteborg. En tabell med tre städer har tre rader och tre kolumner, så den är kvadratisk. På huvuddiagonalen står bara nollor, eftersom det är noll kilometer från en stad till samma stad.",
+   "I matematik kallas en sådan tabell av tal för en matris. Man skriver den inom två stora hakparenteser. Varje tal är ett element, och två små index visar på vilken rad och i vilken kolumn elementet står. Elementet a₂₃ står alltså på rad 2 och i kolumn 3.",
+   "Några matriser har egna namn. I en nollmatris är alla element noll. Enhetsmatrisen har ettor på huvuddiagonalen och nollor på alla andra platser. Den fungerar som talet 1: om man räknar en matris gånger enhetsmatrisen ändras ingenting.",
+   "Två matriser av samma storlek adderar man elementvis. Man lägger ihop de element som står på samma plats. Matrismultiplikation fungerar på ett annat sätt. Man tar en rad i den första matrisen och en kolumn i den andra, räknar talen gånger varandra parvis och lägger ihop. Därför måste den första matrisen ha lika många kolumner som den andra har rader.",
+   "Matriser finns överallt i datorer. En bild på en skärm sparas som en matris, där varje element visar färgen på en liten punkt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står där en rad och en kolumn möts i avståndstabellen?",
+    "promptSv": "Varför står det bara nollor på huvuddiagonalen i avståndstabellen?",
     "options": [
-     "Namnet på en stad",
-     "Avståndet i kilometer",
-     "Priset för en resa",
-     "Hur lång tid resan tar"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Där en rad och en kolumn möts står avståndet i kilometer.",
-    "explanationJa": "{行|ぎょう}と{列|れつ}が{交|まじ}わるところに、キロメートル{単位|たんい}の{距離|きょり}が{書|か}いてあります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför står det bara nollor på huvuddiagonalen?",
-    "options": [
-     "Emma har glömt att skriva talen",
+     "Tabellen är inte klar",
      "Det är noll kilometer från en stad till samma stad",
-     "Städerna ligger på samma gata",
-     "Tabellen är inte klar"
+     "Städerna ligger nära varandra",
+     "Matrisen är en nollmatris"
     ],
     "correctIndex": 1,
-    "explanationSv": "… eftersom det är noll kilometer från en stad till samma stad.",
+    "explanationSv": "På huvuddiagonalen står bara nollor, eftersom det är noll kilometer från en stad till samma stad.",
     "explanationJa": "{同|おな}じ{町|まち}から{同|おな}じ{町|まち}までの{距離|きょり}は0キロメートルだからです。"
    },
    {
     "kind": "choice",
-    "id": "q3",
+    "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad visar de två små indexen på ett element?",
+    "promptSv": "Var står elementet a₂₃?",
     "options": [
-     "Hur stort elementet är",
-     "På vilken rad och i vilken kolumn elementet står",
-     "Vilken färg elementet har",
-     "Hur många matriser det finns"
+     "På rad 3 och i kolumn 2",
+     "På rad 2 och i kolumn 3",
+     "På huvuddiagonalen",
+     "I den sista raden"
     ],
     "correctIndex": 1,
-    "explanationSv": "… två små index visar på vilken rad och i vilken kolumn elementet står.",
-    "explanationJa": "{添|そ}え{字|じ}は、その{成分|せいぶん}が{何行目|なんぎょうめ}・{何列目|なんれつめ}にあるかを{示|しめ}します。"
+    "explanationSv": "Elementet a₂₃ står alltså på rad 2 och i kolumn 3.",
+    "explanationJa": "a₂₃ は2{行目|ぎょうめ}の3{列目|れつめ}にある{成分|せいぶん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Om man räknar en matris gånger enhetsmatrisen ändras ingenting.",
+    "correct": true,
+    "explanationSv": "Den fungerar som talet 1: om man räknar en matris gånger enhetsmatrisen ändras ingenting.",
+    "explanationJa": "{単位行列|たんいぎょうれつ}を{掛|か}けても{行列|ぎょうれつ}は{変|か}わりません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En helt svart bild kan sparas som en nollmatris.",
-    "correct": true,
-    "explanationSv": "En helt svart bild kan därför sparas som en nollmatris.",
-    "explanationJa": "{真|ま}っ{黒|くろ}な{画像|がぞう}は{零行列|れいぎょうれつ}として{保存|ほぞん}できます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Emma visste redan från början att matriser finns överallt i vardagen.",
+    "statementSv": "Matrismultiplikation görs elementvis, precis som addition.",
     "correct": false,
-    "explanationSv": "– Jag trodde att matriser bara fanns i skolan, säger hon.",
-    "explanationJa": "エマは、{行列|ぎょうれつ}は{学校|がっこう}にしかないと{思|おも}っていました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vägavståndet Stockholm–Göteborg är cirka 470 km och Göteborg–Malmö cirka 270 km, avrundat och beroende på vald väg.",
-    "source": "Trafikverket, vägkartor och avståndsberäkning",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Matrismultiplikation fungerar på ett annat sätt.",
+    "explanationJa": "{行列|ぎょうれつ}の{掛|か}け{算|ざん}は、{行|ぎょう}と{列|れつ}を{組|く}み{合|あ}わせて{計算|けいさん}します。"
    },
    {
-    "text": "En digital bild kan lagras som en matris där varje element anger en pixels färg eller ljusstyrka.",
-    "source": "Nationalencyklopedin, uppslagen ”matris” och ”pixel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Hur sparas en bild på en skärm, enligt texten?",
+    "options": [
+     "Som en avståndstabell",
+     "Som en matris",
+     "Som en enda siffra",
+     "Som en nollmatris"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En bild på en skärm sparas som en matris, där varje element visar färgen på en liten punkt.",
+    "explanationJa": "{画面|がめん}の{画像|がぞう}は、{成分|せいぶん}が{色|いろ}を{表|あらわ}す{行列|ぎょうれつ}として{保存|ほぞん}されます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tabeller och matriser som man möter i vardagen.",
+  "scenarioSv": "Ni pratar om tabeller och matriser i vardagen.",
   "discussionPoints": [
-   "Var i vardagen ser du tabeller med rader och kolumner?",
-   "Använder du kalkylark? Till vad?",
-   "Varför är det praktiskt att ordna tal i en matris?",
-   "Hur många pixlar har skärmen på din telefon, tror du?"
+   "Var har du sett en avståndstabell eller en annan tabell med rader och kolumner?",
+   "Hur skulle du förklara skillnaden mellan rader och kolumner för en vän?",
+   "Varför tror du att datorer använder matriser för bilder?",
+   "Vad tycker du är svårast med matrismultiplikation?"
   ]
  },
  "standard": 2
