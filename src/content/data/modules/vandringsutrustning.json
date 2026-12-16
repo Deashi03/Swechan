@@ -1,11 +1,11 @@
 {
  "id": "m.vandringsutrustning",
  "contentVersion": 2,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-16",
  "titleSv": "Vandringsutrustning",
  "titleJa": "ハイキングの{装備|そうび}",
- "descriptionSv": "Vad man packar och har på sig inför en vandring på en eller flera dagar: hur man klär sig efter vädret, vad man sover i ute och vilka små saker som gör turen enklare. Du lär dig också vad ordet friluftsliv betyder för många svenskar.",
- "descriptionJa": "{一日|いちにち}または{数日|すうじつ}のハイキングの{前|まえ}に、{何|なに}を{荷物|にもつ}に{入|い}れ、{何|なに}を{着|き}るかを{学|まな}びます。{天気|てんき}に{合|あ}わせた{服|ふく}の{着方|きかた}、{外|そと}で{寝|ね}るときに{使|つか}う{物|もの}、{旅|たび}を{楽|らく}にする{小|ちい}さな{道具|どうぐ}について{話|はな}せるようになります。また、「friluftsliv」という{言葉|ことば}が{多|おお}くのスウェーデン{人|じん}にとって{何|なに}を{意味|いみ}するかも{学|まな}びます。",
+ "descriptionSv": "Lär dig tala om vad man packar och har på sig inför en vandring, hur man klär sig efter vädret och vad man gör för att det ska gå säkert.",
+ "descriptionJa": "ハイキングの{前|まえ}に{何|なに}を{荷物|にもつ}に{入|い}れ、{何|なに}を{着|き}るか、{天気|てんき}に{合|あ}わせた{服|ふく}の{着方|きかた}、{安全|あんぜん}に{歩|ある}くために{何|なに}をするかを{話|はな}せるようになります。",
  "categoryId": "R08-A06-T01",
  "tags": [
   "friluftsliv",
@@ -13,7 +13,9 @@
   "utrustning"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.traditionella-marknader"
+ ],
  "related": [],
  "recommendedOrder": 4810.605100000001,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Packa för en helg i skogen",
   "paragraphs": [
-   "Kenji har bott i Sverige i ett år. Hans kollega Karin älskar friluftsliv, och hon har bjudit med honom på en vandring i två dagar. De ska sova i tält vid en sjö.",
-   "Kenji har ingen vandringsutrustning, så Karin hjälper honom. – Det viktigaste är bra vandringskängor och en ryggsäck som sitter bra, säger hon. Hon lånar ut en sovsäck och ett liggunderlag till honom.",
-   "Karin berättar att vädret kan ändras snabbt. – Klä dig lager på lager. Närmast kroppen har du ett underställ av ull, sedan en tröja och över den en vindjacka. Regnställ ska alltid med, och det måste vara vattentätt.",
+   "Kenji har bott i Sverige i ett år. Hans kollega Karin älskar att vara ute i naturen, och hon har bjudit med honom på en vandring i två dagar. De ska sova i tält vid en sjö.",
+   "Kenji har ingen vandringsutrustning, så Karin hjälper honom. – Det viktigaste är bra skor och en ryggsäck som sitter bra, säger hon. Hon lånar ut en sovsäck och ett liggunderlag till honom.",
+   "Karin berättar att vädret kan ändras snabbt. – Klä dig lager på lager. Närmast kroppen har du ett underställ av ull, sedan en tröja och över den en vindjacka. Kläder för regn ska alltid med, och de måste vara vattentäta.",
    "Kvällen före packar Kenji ryggsäcken. Han lägger ner en pannlampa, en vattenflaska och myggmedel. Karin har gett honom en kåsa av trä, så att han kan dricka kaffe vid elden.",
-   "När Kenji väger ryggsäcken väger den tolv kilo. – Det är lagom, säger Karin. All utrustning ligger i ryggsäcken, och nu längtar Kenji till skogen."
+   "När Kenji väger ryggsäcken väger den tolv kilo. – Det är lagom, säger Karin. Innan de går skriver hon en färdplan med vägen och tiden när de ska vara hemma, och ger den till sin bror. – Om vi går vilse vet han var man ska leta, säger hon. Men vi har karta och kompass, så det går nog bra."
   ],
   "questions": [
    {
@@ -74,7 +76,7 @@
     "focus": "detail",
     "promptSv": "Vad har Karin bjudit med Kenji på?",
     "options": [
-     "En kurs i friluftsliv",
+     "En kurs om naturen",
      "En vandring i två dagar",
      "En resa till Japan",
      "En middag hemma hos henne"
@@ -91,11 +93,11 @@
     "options": [
      "En dyr pannlampa",
      "Mycket mat",
-     "Bra vandringskängor och en ryggsäck som sitter bra",
+     "Bra skor och en ryggsäck som sitter bra",
      "En ny vindjacka"
     ],
     "correctIndex": 2,
-    "explanationSv": "– Det viktigaste är bra vandringskängor och en ryggsäck som sitter bra, säger hon.",
+    "explanationSv": "– Det viktigaste är bra skor och en ryggsäck som sitter bra, säger hon.",
     "explanationJa": "いい{登山靴|とざんぐつ}と、{体|からだ}に{合|あ}うリュックサックです。"
    },
    {
@@ -114,13 +116,19 @@
     "explanationJa": "{薄|うす}い{服|ふく}を{何枚|なんまい}も{重|かさ}ねて{着|き}ることです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji lånar en sovsäck av Karin.",
-    "correct": true,
-    "explanationSv": "Hon lånar ut en sovsäck och ett liggunderlag till honom.",
-    "explanationJa": "カリンが{寝袋|ねぶくろ}とスリーピングマットを{貸|か}してくれます。"
+    "focus": "inference",
+    "promptSv": "Varför ger Karin färdplanen till sin bror?",
+    "options": [
+     "Så att han kan följa med",
+     "Så att han kan köpa mat",
+     "Så att han vet var man ska leta om de går vilse",
+     "Så att han kan låna tältet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Om vi går vilse vet han var man ska leta, säger hon.",
+    "explanationJa": "{道|みち}に{迷|まよ}ったときに、どこを{探|さが}せばいいかを{兄弟|きょうだい}がわかるようにするためです。"
    },
    {
     "kind": "truefalse",
@@ -139,7 +147,7 @@
    "Vad skulle du packa för en vandring på två dagar?",
    "Vilken utrustning är viktigast, tycker du?",
    "Hur klär man sig när vädret ändras snabbt?",
-   "Är friluftsliv vanligt i ditt land?"
+   "Brukar du berätta för någon vart du går när du ska ut i naturen?"
   ]
  },
  "standard": 2
