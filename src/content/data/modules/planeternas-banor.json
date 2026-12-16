@@ -1,18 +1,20 @@
 {
  "id": "m.planeternas-banor",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Planeternas banor",
- "titleJa": "{惑星|わくせい}の{軌道|きどう}",
- "descriptionSv": "Lär dig beskriva hur planeterna rör sig runt solen, varför avståndet och farten ändras och varför Mars ibland ser ut att gå baklänges.",
- "descriptionJa": "{惑星|わくせい}が{太陽|たいよう}のまわりをどのように{動|うご}くか、{距離|きょり}や{速|はや}さがなぜ{変|か}わるか、そして{火星|かせい}がときどき{後|うし}ろに{戻|もど}るように{見|み}える{理由|りゆう}を{説明|せつめい}できるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Stjärnskådning och planeternas banor",
+ "titleJa": "{星空観察|ほしぞらかんさつ}と{惑星|わくせい}の{軌道|きどう}",
+ "descriptionSv": "Lär dig berätta om att titta på stjärnhimlen och förklara hur planeterna rör sig runt solen.",
+ "descriptionJa": "{星空|ほしぞら}を{観察|かんさつ}することについて{話|はな}し、{惑星|わくせい}が{太陽|たいよう}のまわりをどのように{動|うご}くかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "planeter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.stjarnbilder"
+ ],
  "related": [],
  "recommendedOrder": 3610.6441,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Planeterna på väg runt solen",
+  "titleSv": "En kväll under stjärnorna",
   "paragraphs": [
-   "Alla planeter går runt solen i varsin omloppsbana. Det är solens tyngdkraft som håller kvar dem. Sett från ovanför jordens nordpol rör sig alla planeterna motsols. De går alltså inte medsols, som klockans visare.",
-   "Omloppsbanorna är inte helt runda utan lite elliptiska. Därför är avståndet till solen inte alltid detsamma. Jorden är närmast solen, i perihelium, i början av januari och längst bort, i aphelium, i början av juli. Kepler upptäckte på 1600-talet att en planet har högre banhastighet när den är nära solen.",
-   "Ju längre från solen en planet är, desto längre är dess omloppstid. Jorden behöver ett år för ett varv, Mars nästan två år och Jupiter nästan tolv år. Merkurius, Venus, jorden och Mars är inre planeter. Jupiter, Saturnus, Uranus och Neptunus är yttre planeter, och de har mycket lång omloppstid.",
-   "Venus omloppsbana ligger innanför jordens, och därför syns Venus aldrig mitt i natten. Antingen syns den som morgonstjärna på östra himlen före soluppgången, eller som aftonstjärna på västra himlen efter solnedgången. Venus är egentligen ingen stjärna, men den är ljusstarkare än alla stjärnor på natthimlen.",
-   "Ibland ser Mars ut att stanna och gå baklänges bland stjärnorna i några veckor. Det kallas retrograd rörelse. Det händer när jorden, som går snabbare, kör om Mars på insidan. Förr var det svårt att förklara med en geocentrisk modell, där allt gick runt jorden. Med en heliocentrisk modell, där planeterna går runt solen, blev det enkelt."
+   "För att se många stjärnor måste man ofta lämna staden. Där är ljusföroreningen så stor att himlen aldrig blir riktigt mörk, och man ser bara de mest ljusstarka stjärnorna. En klar kväll långt ute på landet kan stjärnskådning bli en stor upplevelse. Stjärnorna tindrar, eftersom luften i atmosfären hela tiden rör sig. Planeterna tindrar mindre, och därför kan man ofta skilja dem från stjärnorna.",
+   "Med en stjärnkarta i mobilen är det lätt att hitta både stjärnbilder och planeter. Den som inte vill frysa kan i stället gå till ett planetarium, där man visar bilder av himlen på ett runt tak.",
+   "Planeterna rör sig runt solen i omloppsbanor. På 1600-talet visade Johannes Kepler att banorna inte är perfekta cirklar utan elliptiska, alltså lite längre åt ena hållet. Solen ligger därför inte i mitten av banan, utan lite åt sidan.",
+   "Det betyder att avståndet till solen ändras under året. Punkten där en planet är närmast solen kallas perihelium, och punkten där den är längst bort kallas aphelium. Jorden är närmast solen i början av januari, mitt i vintern på norra halvklotet. Årstiderna beror alltså inte på avståndet till solen. Kepler visade också att en planet har högre banhastighet när den är nära solen.",
+   "Ibland ser Mars ut att stanna och gå baklänges bland stjärnorna i några veckor. Det kallas retrograd rörelse. Mars går inte baklänges på riktigt. Det är jorden, som går snabbare, som kör om Mars på insidan, ungefär som när man kör om en långsammare bil."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad håller kvar planeterna i deras omloppsbanor?",
+    "focus": "inference",
+    "promptSv": "Varför ser man få stjärnor i staden?",
     "options": [
-     "Månens tyngdkraft",
-     "Jordens rotation",
-     "Stjärnornas ljus",
-     "Solens tyngdkraft"
+     "Stjärnorna tindrar för mycket",
+     "Planeterna är i vägen",
+     "Det finns inget planetarium",
+     "Ljusföroreningen är stor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Det är solens tyngdkraft som håller kvar dem.",
-    "explanationJa": "{惑星|わくせい}を{軌道|きどう}にとどめているのは{太陽|たいよう}の{重力|じゅうりょく}です。"
+    "explanationSv": "Där är ljusföroreningen så stor att himlen aldrig blir riktigt mörk, och man ser bara de mest ljusstarka stjärnorna.",
+    "explanationJa": "{光害|こうがい}のせいで{空|そら}が{十分|じゅうぶん}に{暗|くら}くならないからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När är jorden närmast solen?",
-    "options": [
-     "I början av juli",
-     "Vid midsommar",
-     "I början av januari",
-     "Vid vårdagjämningen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Jorden är närmast solen, i perihelium, i början av januari.",
-    "explanationJa": "{地球|ちきゅう}が{太陽|たいよう}にいちばん{近|ちか}いのは1{月|がつ}の{初|はじ}めです。"
+    "statementSv": "Planeterna tindrar mer än stjärnorna.",
+    "correct": false,
+    "explanationSv": "Planeterna tindrar mindre, och därför kan man ofta skilja dem från stjärnorna.",
+    "explanationJa": "{惑星|わくせい}は{恒星|こうせい}ほどまたたきません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "inference",
-    "promptSv": "Vilken av de här planeterna har längst omloppstid?",
+    "focus": "usage",
+    "promptSv": "Vad kallas punkten där en planet är längst bort från solen?",
     "options": [
-     "Mars",
-     "Jorden",
-     "Venus",
-     "Jupiter"
+     "Aphelium",
+     "Perihelium",
+     "Planetarium",
+     "Retrograd rörelse"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ju längre från solen en planet är, desto längre är dess omloppstid. … Jupiter nästan tolv år.",
-    "explanationJa": "{木星|もくせい}がいちばん{遠|とお}いので、{公転周期|こうてんしゅうき}もいちばん{長|なが}く、{約|やく}12{年|ねん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Punkten där en planet är närmast solen kallas perihelium, och punkten där den är längst bort kallas aphelium.",
+    "explanationJa": "{太陽|たいよう}からいちばん{遠|とお}い{点|てん}は「aphelium（{遠日点|えんじつてん}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Venus kan synas mitt i natten.",
-    "correct": false,
-    "explanationSv": "Venus omloppsbana ligger innanför jordens, och därför syns Venus aldrig mitt i natten.",
-    "explanationJa": "{金星|きんせい}の{軌道|きどう}は{地球|ちきゅう}の{軌道|きどう}より{内側|うちがわ}にあるので、{真夜中|まよなか}には{見|み}えません。"
+    "promptSv": "När är jorden närmast solen?",
+    "options": [
+     "I början av januari",
+     "I början av juli",
+     "Mitt i sommaren",
+     "I september"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Jorden är närmast solen i början av januari, mitt i vintern på norra halvklotet.",
+    "explanationJa": "{地球|ちきゅう}が{太陽|たいよう}にいちばん{近|ちか}いのは1{月|がつ}の{初|はじ}めです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Under en retrograd rörelse går Mars baklänges på riktigt.",
+    "focus": "inference",
+    "statementSv": "Mars rör sig verkligen baklänges under en retrograd rörelse.",
     "correct": false,
-    "explanationSv": "Ibland ser Mars ut att stanna och gå baklänges … Det händer när jorden, som går snabbare, kör om Mars på insidan.",
-    "explanationJa": "{火星|かせい}は{後|うし}ろに{動|うご}いているように{見|み}えるだけで、{実際|じっさい}には{地球|ちきゅう}が{追|お}い{越|こ}しているのです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sett från norr (ovanför jordens nordpol) går alla planeter motsols runt solen.",
-    "source": "Nationalencyklopedin, uppslaget ”planet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Jorden passerar perihelium (ungefär 147 miljoner km från solen) omkring den 3 januari och aphelium (ungefär 152 miljoner km) omkring den 4 juli. Jordens medelbanhastighet är ungefär 30 km/s.",
-    "source": "NASA, ”Earth: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enligt Keplers andra lag (1609) rör sig en planet snabbare nära solen än långt från den. Omloppstider: jorden ungefär 365,25 dygn, Mars ungefär 687 dygn (1,88 år), Jupiter ungefär 11,9 år.",
-    "source": "Nationalencyklopedin, uppslaget ”Keplers lagar”; NASA, ”Planetary Fact Sheet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Merkurius och Venus har banor innanför jordens. Venus syns högst ungefär 47 grader från solen och därför bara på morgon- eller kvällshimlen. Den är det ljusstarkaste på natthimlen efter månen.",
-    "source": "NASA, ”Venus: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En yttre planets skenbara retrograda rörelse uppstår när jorden passerar den på insidan.",
-    "source": "Nationalencyklopedin, uppslaget ”retrograd rörelse”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Mars går inte baklänges på riktigt.",
+    "explanationJa": "{火星|かせい}は{本当|ほんとう}に{後|うし}ろへ{動|うご}いているのではなく、{地球|ちきゅう}が{追|お}い{越|こ}しているのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om planeterna och om hur man har förklarat deras rörelser.",
+  "scenarioSv": "Ni pratar om stjärnhimlen och om planeterna.",
   "discussionPoints": [
-   "Har du sett Venus som morgonstjärna eller aftonstjärna?",
-   "Vilken planet skulle du helst vilja besöka? Varför?",
-   "Varför tror du att människor länge trodde att allt gick runt jorden?",
-   "Hur många år skulle du vara om du räknade med Mars omloppstid?"
+   "Var har du sett flest stjärnor någon gång?",
+   "Har du varit på ett planetarium? Vad visade de?",
+   "Vad kan en stad göra för att minska ljusföroreningen?",
+   "Visste du att jorden är närmast solen på vintern? Vad tänker du om det?"
   ]
  },
  "standard": 2
