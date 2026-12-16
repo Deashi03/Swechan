@@ -1,18 +1,21 @@
 {
  "id": "m.reaktionshastighet",
  "contentVersion": 16,
- "updatedAt": "2026-12-13",
- "titleSv": "Reaktionshastighet",
- "titleJa": "{反応速度|はんのうそくど}",
- "descriptionSv": "Lär dig vad som gör att en kemisk reaktion går snabbt eller långsamt – temperatur, kontaktyta och katalysatorer – med exempel från köket och matförvaring.",
- "descriptionJa": "{温度|おんど}、{接触面積|せっしょくめんせき}、{触媒|しょくばい}など、{化学反応|かがくはんのう}を{速|はや}くしたり{遅|おそ}くしたりするものを、{台所|だいどころ}や{食品|しょくひん}の{保存|ほぞん}の{例|れい}で{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Snabba och långsamma reaktioner",
+ "titleJa": "{速|はや}い{反応|はんのう}と{遅|おそ}い{反応|はんのう}",
+ "descriptionSv": "Lär dig förklara vad reaktionshastighet är, varför mat ruttnar fortare i värme och hur ett reningsverk gör grumligt vatten klart.",
+ "descriptionJa": "{反応速度|はんのうそくど}とは{何|なに}か、なぜ{暖|あたた}かいと{食|た}べ{物|もの}が{早|はや}く{腐|くさ}るのか、そして{下水処理場|げすいしょりじょう}が{濁|にご}った{水|みず}をどう{澄|す}ませるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T03",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska reaktioner"
+  "reaktioner"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.fallningsreaktioner"
+ ],
  "related": [],
  "recommendedOrder": 3410.5265,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Snabbt och långsamt i köket",
+  "titleSv": "Snabba och långsamma reaktioner",
   "paragraphs": [
-   "Lars är kock på en restaurang i Malmö. Han tänker mycket på kemi, fast han inte alltid kallar det så. – I köket handlar mycket om reaktionshastighet, säger han. Vissa reaktioner vill jag ha snabba, och andra vill jag ha så långsamma som möjligt.",
-   "Temperaturen är viktigast. När det är varmt rör sig molekylerna med högre hastighet och kolliderar oftare med varandra. Därför ruttnar mat fortare på sommaren. I kylskåpet går processerna långsammare, och maten får längre hållbarhet. Ost och bröd möglar inte lika snabbt där heller.",
-   "Jäst innehåller enzymer, som är naturens egna katalysatorer. De gör att degen jäser. En katalysator gör en reaktion snabbare, men reaktionen förbrukar inte katalysatorn. Bilar har också en katalysator, som gör avgaserna mindre farliga.",
-   "Kontaktytan spelar också roll. Lars klyver veden till pizzaugnen i tunna pinnar när han ska tända. Små bitar har större kontaktyta än ett stort vedträ, så de börjar brinna snabbare. Men först behövs en tändsticka: den ger den aktiveringsenergi som behövs för att reaktionen ska komma igång.",
-   "Ibland kan det gå alldeles för snabbt. Fint mjöldamm i luften har så stor kontaktyta att det kan bli en explosion om det kommer en gnista. – Därför slänger jag aldrig mjöl över en öppen eld, säger Lars och skrattar."
+   "Kemiska reaktioner går olika fort. Hur fort ämnen reagerar med varandra kallas reaktionshastighet. Vissa reaktioner är klara på mindre än en sekund, medan andra tar tusentals år.",
+   "I en grotta kan man se en mycket långsam process. Vatten med kalk droppar från taket, och varje droppe lämnar lite kalk efter sig. På det sättet växer en droppsten, ofta bara någon millimeter på tio år.",
+   "Ett ämne som är lösligt försvinner när man rör ner det i vatten, som socker i te. Men om det bildas ett ämne som inte är lösligt, blir vätskan grumlig. Det använder man på ett reningsverk. Där tillsätter man ett ämne som gör att små korn av smuts fastnar i varandra och sjunker till botten. Då blir det grumliga vattnet klart igen.",
+   "Temperaturen påverkar reaktionshastigheten. När det är varmt rör sig molekylerna fortare och krockar oftare. Därför ruttnar frukt snabbare på köksbänken än i kylskåpet, och bröd möglar fortare på sommaren. Kyla gör att det går långsammare, men den stoppar inte reaktionerna helt.",
+   "En explosion är en reaktion som går extremt snabbt. Mycket gas och värme bildas på en gång, och gasen behöver plötsligt mycket mer plats. Till och med mjöl i luften kan ge en explosion om det kommer en gnista, eftersom de små kornen har en stor yta som kan reagera."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför ruttnar mat fortare på sommaren?",
+    "focus": "detail",
+    "promptSv": "Hur fort växer en droppsten enligt texten?",
     "options": [
-     "Det är ljusare",
-     "Luften är torrare",
-     "Det är varmare",
-     "Det finns mer syre"
+     "Flera centimeter varje år",
+     "Ofta bara någon millimeter på tio år",
+     "En meter på hundra år",
+     "Den växer inte alls"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När det är varmt rör sig molekylerna med högre hastighet och kolliderar oftare med varandra. Därför ruttnar mat fortare på sommaren.",
-    "explanationJa": "{夏|なつ}は{気温|きおん}が{高|たか}いからです。"
+    "correctIndex": 1,
+    "explanationSv": "På det sättet växer en droppsten, ofta bara någon millimeter på tio år.",
+    "explanationJa": "{鍾乳石|しょうにゅうせき}は、たいてい10{年|ねん}で{数|すう}ミリしか{育|そだ}ちません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad finns i jäst som gör att degen jäser?",
-    "options": [
-     "Avgaser",
-     "Mjöldamm",
-     "Kalk",
-     "Enzymer"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Jäst innehåller enzymer, som är naturens egna katalysatorer. De gör att degen jäser.",
-    "explanationJa": "イーストに{含|ふく}まれる{酵素|こうそ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är speciellt med en katalysator?",
+    "promptSv": "Vad gör man på ett reningsverk?",
     "options": [
-     "Den gör reaktionen långsammare",
-     "Den förbrukas inte själv",
-     "Den är alltid en gas",
-     "Den bildar rost"
+     "Man värmer vattnet tills det blir gas",
+     "Man tillsätter ett ämne så att smutsen sjunker till botten",
+     "Man gör vattnet grumligt för att det ska bli godare",
+     "Man låter vatten droppa i en grotta"
     ],
     "correctIndex": 1,
-    "explanationSv": "En katalysator gör en reaktion snabbare, men reaktionen förbrukar inte katalysatorn.",
-    "explanationJa": "{触媒|しょくばい}は{反応|はんのう}で{使|つか}われてなくなりません。"
+    "explanationSv": "Där tillsätter man ett ämne som gör att små korn av smuts fastnar i varandra och sjunker till botten.",
+    "explanationJa": "{下水処理場|げすいしょりじょう}では、ある{物質|ぶっしつ}を{加|くわ}えて、{汚|よご}れの{小|ちい}さな{粒|つぶ}をくっつけ、{底|そこ}に{沈|しず}めます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Bröd möglar fortare på sommaren.",
+    "correct": true,
+    "explanationSv": "Därför ruttnar frukt snabbare på köksbänken än i kylskåpet, och bröd möglar fortare på sommaren.",
+    "explanationJa": "{暖|あたた}かいと{反応|はんのう}が{速|はや}くなるので、パンは{夏|なつ}のほうが{早|はや}くカビが{生|は}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Små bitar ved har större kontaktyta än ett stort vedträ.",
-    "correct": true,
-    "explanationSv": "Små bitar har större kontaktyta än ett stort vedträ …",
-    "explanationJa": "{小|ちい}さな{薪|まき}のほうが{接触面積|せっしょくめんせき}が{大|おお}きいです。"
+    "focus": "inference",
+    "statementSv": "I kylskåpet stannar alla reaktioner helt.",
+    "correct": false,
+    "explanationSv": "Kyla gör att det går långsammare, men den stoppar inte reaktionerna helt.",
+    "explanationJa": "{寒|さむ}さは{反応|はんのう}を{遅|おそ}くしますが、{完全|かんぜん}には{止|と}めません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mjöldamm kan inte brinna.",
-    "correct": false,
-    "explanationSv": "Fint mjöldamm i luften … kan bli en explosion om det kommer en gnista.",
-    "explanationJa": "{小麦粉|こむぎこ}の{粉|こな}じんは{爆発|ばくはつ}することがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De flesta reaktioner går snabbare vid högre temperatur, eftersom partiklarna rör sig snabbare och krockar oftare och med mer energi. Kyla bromsar att mat bryts ner.",
-    "source": "Nationalencyklopedin, uppslaget ”reaktionshastighet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enzymer är biologiska katalysatorer. En katalysator sänker aktiveringsenergin och förbrukas inte i reaktionen. Bilars katalysatorer innehåller bland annat platina, palladium och rodium.",
-    "source": "Nationalencyklopedin, uppslaget ”katalysator” och ”enzym”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Finfördelat mjöldamm i luft kan ge en dammexplosion om det antänds, eftersom kontaktytan mot syret är mycket stor.",
-    "source": "Arbetsmiljöverket; Nationalencyklopedin, uppslaget ”dammexplosion”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan mjöl i luften ge en explosion?",
+    "options": [
+     "De små kornen har en stor yta som kan reagera",
+     "Mjöl är en vätska",
+     "Mjöl är lösligt i vatten",
+     "Det är kallt i luften"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Till och med mjöl i luften kan ge en explosion om det kommer en gnista, eftersom de små kornen har en stor yta som kan reagera.",
+    "explanationJa": "{小|ちい}さな{粒|つぶ}は{反応|はんのう}できる{表面|ひょうめん}が{大|おお}きいので、{空気中|くうきちゅう}の{小麦粉|こむぎこ}は{火花|ひばな}で{爆発|ばくはつ}することがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om varför vissa saker går snabbt och andra långsamt i köket.",
+  "scenarioSv": "Ni pratar om reaktioner som går snabbt eller långsamt i vardagen.",
   "discussionPoints": [
-   "Hur förvarar du mat så att den håller längre?",
-   "Vilka reaktioner i köket vill du ska gå snabbt?",
-   "Har du bakat bröd med jäst? Hur gick det?",
-   "Varför tror du att man ska vara försiktig med mjöldamm?"
+   "Hur gör du för att mat inte ska ruttna eller mögla så fort?",
+   "Har du varit i en grotta och sett droppstenar? Hur såg det ut?",
+   "Vilka saker i köket är lösliga i vatten?",
+   "Vet du var det närmaste reningsverket finns där du bor?"
   ]
  },
  "standard": 2

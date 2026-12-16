@@ -1,0 +1,148 @@
+{
+ "id": "m.hur-vind-uppstar",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Hur vind uppstår",
+ "titleJa": "{風|かぜ}が{生|う}まれるしくみ",
+ "descriptionSv": "Lär dig förklara varför det blåser och varför vinden vid en kust byter håll mellan dag och natt.",
+ "descriptionJa": "なぜ{風|かぜ}が{吹|ふ}くのか、そしてなぜ{海岸|かいがん}では{昼|ひる}と{夜|よる}で{風|かぜ}の{向|む}きが{変|か}わるのかを{説明|せつめい}できるようになります。",
+ "categoryId": "R05-A02-T02",
+ "tags": [
+  "natur",
+  "meteorologi",
+  "vind"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.luftfuktighet"
+ ],
+ "related": [],
+ "recommendedOrder": 2600.5218,
+ "words": [
+  {
+   "senseId": "s.utvidga-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dra-ihop-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avkylning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tryckskillnad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.luftström.1",
+   "active": true
+  },
+  {
+   "senseId": "s.strömma.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kust.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjöbris.1",
+   "active": true
+  },
+  {
+   "senseId": "s.landbris.1",
+   "active": true
+  },
+  {
+   "senseId": "s.monsun.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Varför blåser det?",
+  "paragraphs": [
+   "Vind är luft som rör sig. Men varför rör sig luften? Svaret är att solen inte värmer jorden lika mycket överallt. Varm luft utvidgar sig och blir lättare än kall luft. Den stiger, och lufttrycket vid marken blir lägre. Kall luft drar ihop sig och sjunker, och där blir trycket högre.",
+   "Mellan ett högtryck och ett lågtryck finns det en tryckskillnad. Luften strömmar då från det höga trycket mot det låga. Den luftströmmen är vind. Ju större tryckskillnaden är, desto hårdare blåser det.",
+   "Vid en kust kan man se detta i liten skala. En solig sommardag blir land varmt snabbare än havet. Luften över land stiger, och sval luft från havet strömmar in. Det kallas sjöbris, och därför är det ofta svalare vid stranden än inne i staden.",
+   "På natten händer det motsatta. Land har en snabbare avkylning än vatten, så luften över havet blir varmare än luften över land. Då vänder vinden och blåser från land ut mot havet. Det kallas landbris, och den är oftast svagare än sjöbrisen.",
+   "Monsunen i Sydasien fungerar på ett liknande sätt, men över ett helt år. På sommaren blir landet varmare än havet, och vinden blåser in från havet med mycket regn. På vintern blåser vinden i stället från land ut mot havet, och det blir torrt."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad händer med luft som blir varm?",
+    "options": [
+     "Den drar ihop sig och sjunker",
+     "Den utvidgar sig och stiger",
+     "Den blir tyngre",
+     "Den blir till vatten"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Varm luft utvidgar sig och blir lättare än kall luft.",
+    "explanationJa": "{空気|くうき}は{温|あたた}まると{膨張|ぼうちょう}し、{冷|つめ}たい{空気|くうき}より{軽|かる}くなって{上|あ}がります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Luften strömmar från lågt tryck mot högt tryck.",
+    "correct": false,
+    "explanationSv": "Luften strömmar då från det höga trycket mot det låga.",
+    "explanationJa": "{空気|くうき}は{気圧|きあつ}の{高|たか}いところから{低|ひく}いところへ{流|なが}れます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Varför kommer det sjöbris en solig dag?",
+    "options": [
+     "Land blir varmt snabbare än havet",
+     "Havet blir varmt snabbare än land",
+     "Monsunen kommer",
+     "Det blir natt"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En solig sommardag blir land varmt snabbare än havet.",
+    "explanationJa": "{晴|は}れた{夏|なつ}の{日|ひ}は、{陸|りく}が{海|うみ}より{早|はや}く{温|あたた}まるからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "En natt med landbris är luften över land kallare än luften över havet.",
+    "correct": true,
+    "explanationSv": "Land har en snabbare avkylning än vatten, så luften över havet blir varmare än luften över land.",
+    "explanationJa": "{夜|よる}は{陸|りく}が{海|うみ}より{早|はや}く{冷|ひ}えるので、{陸|りく}の{上|うえ}の{空気|くうき}のほうが{冷|つめ}たくなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "När ger monsunen mycket regn?",
+    "options": [
+     "På sommaren",
+     "På vintern",
+     "På natten",
+     "Hela året"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På sommaren blir landet varmare än havet, och vinden blåser in från havet med mycket regn.",
+    "explanationJa": "{夏|なつ}には{海|うみ}から{風|かぜ}が{吹|ふ}き{込|こ}み、たくさんの{雨|あめ}が{降|ふ}ります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om vind och väder där ni har bott.",
+  "discussionPoints": [
+   "Har du märkt sjöbris vid en strand eller en sjö? Hur kändes det?",
+   "Vilka vindar är vanliga i Japan under olika årstider?",
+   "Hur märker du att det blir en tryckskillnad, till exempel i ett flygplan?",
+   "Vilket väder tycker du bäst om vid kusten?"
+  ]
+ },
+ "standard": 2
+}

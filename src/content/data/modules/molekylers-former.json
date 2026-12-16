@@ -1,18 +1,21 @@
 {
  "id": "m.molekylers-former",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Molekylers former",
  "titleJa": "{分子|ぶんし}の{形|かたち}",
- "descriptionSv": "Lär dig varför molekyler har olika former i tre dimensioner, hur fria elektronpar påverkar bindningsvinklarna och hur man visar molekyler med olika modeller.",
- "descriptionJa": "{分子|ぶんし}が{立体的|りったいてき}にさまざまな{形|かたち}をもつ{理由|りゆう}、{非共有電子対|ひきょうゆうでんしつい}が{結合角|けつごうかく}にどう{影響|えいきょう}するか、そして{分子|ぶんし}をさまざまな{模型|もけい}で{表|あらわ}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara varför molekyler får olika former och beskriva vinklarna i några vanliga molekyler.",
+ "descriptionJa": "なぜ{分子|ぶんし}がさまざまな{形|かたち}になるのかを{説明|せつめい}し、よく{知|し}られた{分子|ぶんし}の{角度|かくど}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T02",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska bindningar"
+  "molekyler"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.metallbindning"
+ ],
  "related": [],
  "recommendedOrder": 3410.5171,
  "words": [
@@ -58,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Molekyler i tre dimensioner",
+  "titleSv": "Hur molekyler får sin form",
   "paragraphs": [
-   "I dag bygger kursen molekyler med kulor och stavar. – Molekyler är tredimensionella, säger Karin. De är inte platta som på tavlan.",
-   "Yuki bygger metan. Kolatomen är centralatom, och fyra väteatomer sitter runt den. Bindningarna repellerar varandra, så de hamnar så långt ifrån varandra som möjligt. Formen blir en tetraeder, och bindningsvinkeln är ungefär 109 grader.",
-   "Sedan bygger hon ammoniak. Kväveatomen har tre bindningar och ett fritt elektronpar. Elektronparet tar också plats, så molekylen blir som en låg pyramid. Det luktar starkt av ammoniak i en del rengöringsmedel.",
-   "Till sist bygger hon vatten. Syreatomen har två fria elektronpar som trycker ihop de två bindningarna. Därför är vattenmolekylen vinklad, med en vinkel på ungefär 105 grader. Koldioxid är däremot helt rak.",
-   "Karin visar också en kalottmodell av vatten, där kulorna går in i varandra. – Kulstavsmodellen visar vinklarna bäst, säger hon, men kalottmodellen visar hur molekylen ser ut. Elektronmolnen tar mycket plats."
+   "På tavlan ritar man ofta molekyler platta, men i verkligheten är de inte platta. De har en form, och formen beror på vad som finns runt centralatomen, alltså den atom i mitten som de andra atomerna är bundna till.",
+   "Elektronerna i en atom finns i ett elektronmoln runt kärnan. Elektronparen i molnet trycker bort varandra och hamnar så långt ifrån varandra som möjligt. Det gäller både elektronpar i bindningar och fria elektronpar, som bara hör till en atom.",
+   "Vinkeln mellan två bindningar från samma atom kallas bindningsvinkel och mäts i grader. I koldioxid sitter en syreatom på var sida om kolatomen. Bindningsvinkeln är 180 grader, och molekylen är helt rak.",
+   "I metan, CH₄, sitter fyra väteatomer runt en kolatom. Bindningarna pekar mot hörnen i en tetraeder, en kropp med fyra sidor som alla är trianglar. Bindningsvinkeln är ungefär 109 grader. Om en kväveatom har tre väteatomer och ett fritt elektronpar, blir molekylen i stället som en låg pyramid.",
+   "I vatten har syreatomen två bindningar och två fria elektronpar. De fria elektronparen trycker ihop bindningarna, och därför är vattenmolekylen vinklad, med en vinkel på ungefär 105 grader. Formen är viktig, eftersom den påverkar vattnets egenskaper."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken atom är centralatom i metan?",
+    "promptSv": "Hur stor är bindningsvinkeln i koldioxid?",
     "options": [
-     "Väteatomen",
-     "Syreatomen",
-     "Kolatomen",
-     "Kväveatomen"
+     "180 grader",
+     "105 grader",
+     "109 grader",
+     "90 grader"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Kolatomen är centralatom, och fyra väteatomer sitter runt den.",
-    "explanationJa": "メタンの{中心原子|ちゅうしんげんし}は{炭素原子|たんそげんし}です。"
+    "correctIndex": 0,
+    "explanationSv": "Bindningsvinkeln är 180 grader, och molekylen är helt rak.",
+    "explanationJa": "{二酸化炭素|にさんかたんそ}の{結合角|けつごうかく}は180{度|ど}で、{分子|ぶんし}はまっすぐです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför hamnar bindningarna i metan långt ifrån varandra?",
+    "focus": "usage",
+    "promptSv": "Vad är ett fritt elektronpar?",
     "options": [
-     "De attraherar varandra",
-     "De är av olika färg",
-     "De repellerar varandra",
-     "De är mycket korta"
+     "Ett elektronpar i en bindning",
+     "En elektron utan atom",
+     "Två atomer som sitter ihop",
+     "Ett elektronpar som bara hör till en atom"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Bindningarna repellerar varandra, så de hamnar så långt ifrån varandra som möjligt.",
-    "explanationJa": "{結合|けつごう}どうしが{反発|はんぱつ}し{合|あ}うからです。"
+    "correctIndex": 3,
+    "explanationSv": "Det gäller både elektronpar i bindningar och fria elektronpar, som bara hör till en atom.",
+    "explanationJa": "{非共有電子対|ひきょうゆうでんしつい}は、1つの{原子|げんし}だけに{属|ぞく}する{電子対|でんしつい}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vilken form får ammoniak?",
+    "focus": "detail",
+    "promptSv": "Vilken form har metan?",
     "options": [
-     "Som en rak linje",
-     "Som en platt ring",
-     "Som en låg pyramid",
-     "Som en kub"
+     "En rak linje",
+     "Ett V",
+     "En låg pyramid",
+     "En tetraeder"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… så molekylen blir som en låg pyramid.",
-    "explanationJa": "アンモニアは{低|ひく}いピラミッドのような{形|かたち}になります。"
+    "correctIndex": 3,
+    "explanationSv": "Bindningarna pekar mot hörnen i en tetraeder, en kropp med fyra sidor som alla är trianglar.",
+    "explanationJa": "メタンの{結合|けつごう}は{四面体|しめんたい}の{頂点|ちょうてん}の{方向|ほうこう}を{向|む}いています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vattenmolekylen är rak, precis som koldioxid.",
-    "correct": false,
-    "explanationSv": "Därför är vattenmolekylen vinklad … Koldioxid är däremot helt rak.",
-    "explanationJa": "{水分子|みずぶんし}は{折|お}れ{曲|ま}がっていて、{二酸化炭素|にさんかたんそ}はまっすぐです。"
+    "focus": "inference",
+    "statementSv": "Utan sina fria elektronpar skulle vattenmolekylen inte vara vinklad på samma sätt.",
+    "correct": true,
+    "explanationSv": "De fria elektronparen trycker ihop bindningarna, och därför är vattenmolekylen vinklad, med en vinkel på ungefär 105 grader.",
+    "explanationJa": "{水分子|みずぶんし}が{折|お}れ{曲|ま}がっているのは、{非共有電子対|ひきょうゆうでんしつい}が{結合|けつごう}を{押|お}し{縮|ちぢ}めるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "I en kalottmodell är det svårare att se vinklarna.",
-    "correct": true,
-    "explanationSv": "Kulstavsmodellen visar vinklarna bäst …",
-    "explanationJa": "{角度|かくど}がいちばんよくわかるのは{球棒|きゅうぼう}モデルなので、{空間充填|くうかんじゅうてん}モデルでは{見|み}えにくいとわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Enligt modellen med elektronparsrepulsion (VSEPR) är metan tetraedrisk (cirka 109,5°), ammoniak en trigonal pyramid (cirka 107°), vatten vinklat (cirka 104,5°) och koldioxid linjär (180°).",
-    "source": "Nationalencyklopedin, uppslagen ”molekyl” och ”VSEPR”; IUPAC",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ammoniak (NH₃) luktar stickande och finns löst i vatten i vissa rengöringsmedel. Lukten från kattlådor kommer bland annat från ammoniak.",
-    "source": "Kemikalieinspektionen; Nationalencyklopedin, uppslaget ”ammoniak”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Elektronparen runt en atom hamnar så nära varandra som möjligt.",
+    "correct": false,
+    "explanationSv": "Elektronparen i molnet trycker bort varandra och hamnar så långt ifrån varandra som möjligt.",
+    "explanationJa": "{電子対|でんしつい}はたがいに{押|お}しのけ{合|あ}い、できるだけ{離|はな}れた{位置|いち}に{来|き}ます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om molekylers former och modeller.",
+  "scenarioSv": "Ni pratar om former i kemi och i vardagen.",
   "discussionPoints": [
-   "Har du byggt något med kulor och stavar?",
-   "Vilken molekyl tycker du har den finaste formen?",
+   "Har du byggt modeller av molekyler någon gång?",
+   "Vilka saker i vardagen har formen av en pyramid eller en tetraeder?",
    "Varför tror du att det är viktigt att veta hur en molekyl ser ut?",
-   "Vilken sorts modell förstår du bäst?"
+   "Vad vet du om metan och klimatet?"
   ]
  },
  "standard": 2

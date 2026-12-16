@@ -1,18 +1,21 @@
 {
  "id": "m.forbranning",
  "contentVersion": 15,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Förbränning",
  "titleJa": "{燃焼|ねんしょう}",
- "descriptionSv": "Lär dig vad som händer när något brinner, vad en eld behöver enligt brandtriangeln, hur man släcker en brand säkert och varför ofullständig förbränning kan ge farlig kolmonoxid.",
- "descriptionJa": "{物|もの}が{燃|も}えるときに{何|なに}が{起|お}こるか、{燃焼|ねんしょう}の{三要素|さんようそ}から{見|み}た{火|ひ}に{必要|ひつよう}なもの、{安全|あんぜん}な{火|ひ}の{消|け}し{方|かた}、そして{不完全燃焼|ふかんぜんねんしょう}で{危険|きけん}な{一酸化炭素|いっさんかたんそ}ができる{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad som händer när något brinner, vad en eld behöver och hur man släcker den säkert.",
+ "descriptionJa": "ものが{燃|も}えるときに{何|なに}が{起|お}こるか、{火|ひ}に{何|なに}が{必要|ひつよう}か、そして{安全|あんぜん}な{消|け}し{方|かた}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T03",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska reaktioner"
+  "förbränning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.balansera-reaktioner"
+ ],
  "related": [],
  "recommendedOrder": 3410.5202,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Elden i stugan",
+  "titleSv": "Vad händer när något brinner?",
   "paragraphs": [
-   "Familjen Nilsson är i sin stuga i Värmland. Pappa Johan tänder en eld i kaminen. Veden är bränslet, och när den brinner reagerar den med syret i luften. Det är en förbränning: det bildas värme, ljus, koldioxid och vattenånga.",
-   "Dottern Maja tittar på lågorna. – Varför börjar inte veden brinna av sig själv? frågar hon. – Den måste först bli tillräckligt varm, säger Johan. Varje ämne har en antändningstemperatur. Papper börjar till exempel brinna vid ungefär 230 grader. Därför tänder jag papper och tunna pinnar först.",
-   "Johan ritar brandtriangeln på ett papper: bränsle, syre och värme. – Om något av de tre saknas slocknar elden, säger han. Om det börjar brinna i en kastrull kan man kväva elden med ett lock eller en brandfilt. Då kommer det inget syre till.",
-   "När elden har brunnit länge ligger det glöd och aska kvar i kaminen. – När elden får tillräckligt med luft blir det en fullständig förbränning, säger Johan. Men om man stänger spjället blir det för lite syre. Då blir det en ofullständig förbränning, med sot och rök.",
-   "– Det farligaste är kolmonoxid, fortsätter Johan. Den gasen bildas vid ofullständig förbränning, och man kan varken se den eller känna lukten av den. Därför stänger vi aldrig spjället förrän all glöd har slocknat."
+   "När något brinner reagerar ett bränsle med syret i luften. Det kallas förbränning. Bränslet kan vara trä, kol, olja eller gas. Vid förbränningen bildas värme och ljus, och den ljusa, heta delen av elden kallas låga. Det bildas också nya ämnen, oftast koldioxid och vattenånga.",
+   "Syret i luften är tvåatomigt, och därför skriver man O₂ i en reaktionsformel. När metan brinner kan reaktionen skrivas CH₄ + 2O₂ → CO₂ + 2H₂O. Förhållandet mellan metan och syre är alltså 1 till 2. Om det finns mer syre än som behövs, finns syret i överskott, och en del blir kvar efteråt.",
+   "Ett ämne börjar inte brinna av sig själv. Först måste det värmas till sin antändningstemperatur. Papper börjar till exempel brinna vid ungefär 230 grader. Därför tänder man papper och tunna pinnar först, innan man lägger på större bitar trä.",
+   "Brandtriangeln visar de tre saker som en eld behöver: bränsle, syre och värme. Tar man bort en av dem slocknar elden. Vatten tar bort värme. Om det brinner i en stekpanna kan man i stället kväva elden med ett lock, så att inget syre kommer till.",
+   "När lågorna har slocknat ligger det ofta glöd kvar, röda bitar som fortfarande är mycket heta. Glöden kan starta en ny eld, och därför ska man släcka den ordentligt när man har grillat eller eldat ute."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är bränslet i kaminen?",
+    "promptSv": "Vilka ämnen bildas oftast vid förbränning?",
     "options": [
-     "Syret",
-     "Veden",
-     "Askan",
-     "Lågorna"
+     "Syre och kväve",
+     "Koldioxid och vattenånga",
+     "Salt och vatten",
+     "Väte och syre"
     ],
     "correctIndex": 1,
-    "explanationSv": "Veden är bränslet …",
-    "explanationJa": "{燃料|ねんりょう}は{薪|まき}です。"
+    "explanationSv": "Det bildas också nya ämnen, oftast koldioxid och vattenånga.",
+    "explanationJa": "{燃焼|ねんしょう}では、たいてい{二酸化炭素|にさんかたんそ}と{水蒸気|すいじょうき}ができます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka tre saker finns i brandtriangeln?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att syret finns i överskott?",
     "options": [
-     "Ved, aska och glöd",
-     "Bränsle, syre och värme",
-     "Vatten, luft och rök",
-     "Sot, koldioxid och kol"
+     "Det fattas syre",
+     "Syret är tvåatomigt",
+     "Det finns mer syre än som behövs",
+     "Syret har tagit slut"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Johan ritar brandtriangeln på ett papper: bränsle, syre och värme.",
-    "explanationJa": "{燃料|ねんりょう}、{酸素|さんそ}、{熱|ねつ}の{三|みっ}つです。"
+    "correctIndex": 2,
+    "explanationSv": "Om det finns mer syre än som behövs, finns syret i överskott, och en del blir kvar efteråt.",
+    "explanationJa": "{必要|ひつよう}な{量|りょう}より{酸素|さんそ}が{多|おお}いと、{酸素|さんそ}は{過剰|かじょう}で、{一部|いちぶ}が{残|のこ}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför slocknar elden när man lägger ett lock på kastrullen?",
-    "options": [
-     "Locket är kallt",
-     "Det kommer inget syre till",
-     "Bränslet blir vått",
-     "Det bildas kolmonoxid"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Då kommer det inget syre till.",
-    "explanationJa": "{酸素|さんそ}が{入|はい}らなくなるからです。"
+    "focus": "detail",
+    "statementSv": "Papper börjar brinna vid ungefär 100 grader.",
+    "correct": false,
+    "explanationSv": "Papper börjar till exempel brinna vid ungefär 230 grader.",
+    "explanationJa": "{紙|かみ}が{燃|も}え{始|はじ}めるのは{約|やく}230{度|ど}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man kan känna lukten av kolmonoxid.",
-    "correct": false,
-    "explanationSv": "… man kan varken se den eller känna lukten av den.",
-    "explanationJa": "{一酸化炭素|いっさんかたんそ}にはにおいがありません。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Om man stänger spjället för tidigt kan det bildas kolmonoxid.",
+    "statementSv": "Ett lock på en brinnande stekpanna tar bort ett av hörnen i brandtriangeln.",
     "correct": true,
-    "explanationSv": "Därför stänger vi aldrig spjället förrän all glöd har slocknat.",
-    "explanationJa": "{早|はや}くダンパーを{閉|と}めると、{不完全燃焼|ふかんぜんねんしょう}で{一酸化炭素|いっさんかたんそ}ができることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid fullständig förbränning av ved och andra kolföreningar bildas koldioxid och vatten. Vid ofullständig förbränning, med för lite syre, bildas också sot och kolmonoxid.",
-    "source": "Nationalencyklopedin, uppslaget ”förbränning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Om det brinner i en stekpanna kan man i stället kväva elden med ett lock, så att inget syre kommer till.",
+    "explanationJa": "ふたをすると{酸素|さんそ}が{入|はい}らなくなり、{三要素|さんようそ}の{一|ひと}つがなくなります。"
    },
    {
-    "text": "Papper antänds vid ungefär 230 °C. Temperaturen varierar med papperssort, så siffran är ungefärlig.",
-    "source": "Nationalencyklopedin, uppslaget ”antändningstemperatur”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kolmonoxid är färglös och luktlös. Spjället ska inte stängas förrän all glöd har slocknat, eftersom kolmonoxid annars kan komma in i rummet.",
-    "source": "Myndigheten för samhällsskydd och beredskap (MSB); Brandskyddsföreningen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Brinnande olja i en stekpanna ska kvävas med lock eller brandfilt och aldrig släckas med vatten.",
-    "source": "Brandskyddsföreningen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Varför ska man släcka glöden ordentligt?",
+    "options": [
+     "Den luktar illa",
+     "Den blir till vatten",
+     "Den blir snabbt kall",
+     "Den kan starta en ny eld"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Glöden kan starta en ny eld, och därför ska man släcka den ordentligt när man har grillat eller eldat ute.",
+    "explanationJa": "{燠火|おきび}は{新|あたら}しい{火事|かじ}を{起|お}こすことがあるので、しっかり{消|け}す{必要|ひつよう}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om eld och om att elda säkert.",
+  "scenarioSv": "Ni pratar om eld, grillning och säkerhet hemma.",
   "discussionPoints": [
-   "Har du eldat i en kamin eller vid en lägereld?",
-   "Vad gör du om det börjar brinna i en stekpanna?",
-   "Har du en brandvarnare eller en kolmonoxidvarnare hemma?",
-   "Hur värmer man hus i Japan, och vilka bränslen använder man?"
+   "Hur tänder du en eld i en grill eller en kamin?",
+   "Vad skulle du göra om det började brinna i en stekpanna?",
+   "Har ni brandvarnare hemma? Hur ofta kontrollerar ni dem?",
+   "Vilka bränslen används för att värma hus i Sverige och i Japan?"
   ]
  },
  "standard": 2
