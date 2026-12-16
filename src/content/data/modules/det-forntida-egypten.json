@@ -1,19 +1,21 @@
 {
  "id": "m.det-forntida-egypten",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Det forntida Egypten",
  "titleJa": "{古代|こだい}エジプト",
  "descriptionSv": "Lär dig om det forntida Egypten: faraonernas makt, tron på ett liv efter döden och hur forskarna till slut kunde läsa hieroglyferna.",
- "descriptionJa": "{古代|こだい}エジプトについて{学|まな}びます。ファラオの{力|ちから}、{死後|しご}の{世界|せかい}への{信仰|しんこう}、そして{研究者|けんきゅうしゃ}がどのようにしてヒエログリフを{読|よ}めるようになったかを{知|し}ります。",
+ "descriptionJa": "{古代|こだい}エジプトについて、ファラオの{権力|けんりょく}、{死後|しご}の{世界|せかい}への{信仰|しんこう}、そして{研究者|けんきゅうしゃ}がついにヒエログリフを{読|よ}めるようになった{経緯|けいい}を{学|まな}びます。",
  "categoryId": "R04-A06-T04",
  "tags": [
   "historia",
   "antiken",
-  "Mellanöstern"
+  "Egypten"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.mesopotamiens-stadsstater"
+ ],
  "related": [],
  "recommendedOrder": 2400.6374,
  "words": [
@@ -61,16 +63,17 @@
  "reading": {
   "titleSv": "Faraonernas land",
   "paragraphs": [
-   "Historikern Herodotos från Grekland kallade Egypten för ”Nilens gåva”. Varje sommar steg floden och lämnade svart och bördig jord efter sig. Omkring 3100 före Kristus blev hela Egypten ett rike med en kung, faraon. Folket trodde att faraon var gudomlig. Mer än 30 dynastier styrde landet i nästan 3000 år. Präster, ämbetsmän och skrivare hjälpte faraon att styra.",
+   "Historikern Herodotos från Grekland kallade Egypten för ”Nilens gåva”. Varje sommar steg floden och lämnade svart och bördig jord efter sig. Omkring 3100 före Kristus blev hela Egypten ett rike med en kung, faraon. Folket trodde att faraon var gudomlig. Präster, ämbetsmän och skrivare hjälpte faraon att styra.",
    "Människorna i Egypten trodde på livet efter döden. Kroppen måste finnas kvar för att själen skulle kunna leva vidare. Därför balsamerade man de döda, och kroppen blev en mumie. I gravkammaren lade man gravgåvor som mat, möbler och smycken.",
-   "De tre stora pyramiderna i Giza byggdes för omkring 4500 år sedan. Cheops pyramid var nästan 150 meter hög. Bredvid dem ligger den stora sfinxen. Forskare tror i dag att pyramiderna byggdes av tusentals arbetare som fick lön, inte av slavar. Nästan alla gravar tömdes av gravplundrare, men år 1922 hittade man Tutankhamons grav med nästan allt kvar.",
-   "I Egypten skrev man med hieroglyfer på väggar och på papyrus. Efter romartiden glömde man bort hur man läste dem. År 1799 hittade franska soldater Rosettestenen, där samma text står på tre olika sätt, bland annat på grekiska. Med hjälp av den lyckades Champollion från Frankrike tyda hieroglyferna år 1822."
+   "De tre stora pyramiderna i Giza byggdes för omkring 4500 år sedan. Bredvid dem ligger den stora sfinxen. Forskare tror i dag att pyramiderna byggdes av tusentals arbetare som fick lön, inte av slavar. Nästan alla gravar tömdes av gravplundrare, men år 1922 hittade man Tutankhamons grav med nästan allt kvar.",
+   "I Egypten skrev man med hieroglyfer på väggar och på papyrus. Efter romartiden glömde man bort hur man läste dem. År 1799 hittade franska soldater Rosettestenen, där samma text står på tre olika sätt, bland annat på grekiska. Med hjälp av den lyckades Champollion från Frankrike tyda hieroglyferna år 1822.",
+   "Egypten var inte alltid självständigt. År 525 före Kristus erövrades landet av Persien. Då var det inte längre en farao som bestämde, utan storkonungen i Persien, som styrde över många länder och folk från Egypten till Indien."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kallades Egypten ”Nilens gåva”?",
     "options": [
      "Floden skyddade mot fiender",
@@ -80,12 +83,12 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Varje sommar steg floden och lämnade svart och bördig jord efter sig.",
-    "explanationJa": "ナイル{川|がわ}が{毎年|まいとし}{肥沃|ひよく}な{土|つち}を{残|のこ}したからです。"
+    "explanationJa": "{毎年|まいとし}{夏|なつ}になると{川|かわ}の{水|みず}が{増|ふ}え、{黒|くろ}くて{肥沃|ひよく}な{土|つち}を{残|のこ}したからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför balsamerade man de döda i Egypten?",
     "options": [
      "De ville visa kroppen på museer",
@@ -95,76 +98,50 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Kroppen måste finnas kvar för att själen skulle kunna leva vidare.",
-    "explanationJa": "{死後|しご}の{世界|せかい}のために、{体|からだ}を{残|のこ}す{必要|ひつよう}があったからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem byggde pyramiderna, enligt forskarna i dag?",
-    "options": [
-     "Arbetare som fick lön",
-     "Slavar från andra länder",
-     "Präster och skrivare",
-     "Franska soldater"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Forskare tror i dag att pyramiderna byggdes av tusentals arbetare som fick lön, inte av slavar.",
-    "explanationJa": "{給料|きゅうりょう}をもらった{何千人|なんぜんにん}もの{労働者|ろうどうしゃ}だと{考|かんが}えられています。"
+    "explanationJa": "{魂|たましい}が{生|い}き{続|つづ}けるためには、{体|からだ}が{残|のこ}っていなければなりませんでした。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Tutankhamons grav hade tömts av gravplundrare.",
+    "statementSv": "Forskare tror i dag att pyramiderna byggdes av slavar.",
     "correct": false,
-    "explanationSv": "… år 1922 hittade man Tutankhamons grav med nästan allt kvar.",
-    "explanationJa": "ツタンカーメンの{墓|はか}はほとんど{手|て}つかずで{見|み}つかりました。"
+    "explanationSv": "Forskare tror i dag att pyramiderna byggdes av tusentals arbetare som fick lön, inte av slavar.",
+    "explanationJa": "{今|いま}の{研究者|けんきゅうしゃ}は、ピラミッドは{奴隷|どれい}ではなく、{給料|きゅうりょう}をもらった{何千人|なんぜんにん}もの{労働者|ろうどうしゃ}が{建|た}てたと{考|かんが}えています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad hjälpte Champollion att tyda hieroglyferna?",
+    "options": [
+     "En gravplundrare",
+     "En mumie",
+     "En papyrus på franska",
+     "En sten där samma text stod på tre sätt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "År 1799 hittade franska soldater Rosettestenen, där samma text står på tre olika sätt, bland annat på grekiska.",
+    "explanationJa": "1799{年|ねん}にフランスの{兵士|へいし}がロゼッタ・ストーンを{見|み}つけました。そこには{同|おな}じ{文|ぶん}が{三|みっ}つの{書|か}き{方|かた}で{書|か}かれていました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Rosettestenen var viktig eftersom man redan kunde läsa grekiska.",
+    "statementSv": "Efter år 525 före Kristus bestämde en kung som bodde utanför Egypten över landet.",
     "correct": true,
-    "explanationSv": "… där samma text står på tre olika sätt, bland annat på grekiska.",
-    "explanationJa": "{同|おな}じ{文|ぶん}がギリシャ{語|ご}でも{書|か}かれていたので、ヒエログリフを{解読|かいどく}する{手|て}がかりになりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Herodotos kallade Egypten ”Nilens gåva”; Nilens årliga översvämning lämnade bördigt slam; Egypten enades omkring 3100 f.Kr. och styrdes av ett trettiotal dynastier fram till 332 f.Kr.",
-    "source": "Nationalencyklopedin, Egypten, historia, Nilen",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Egyptierna balsamerade de döda för att bevara kroppen för livet efter döden; gravkamrarna fylldes med gravgåvor.",
-    "source": "Nationalencyklopedin, mumie; Medelhavsmuseet",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De tre stora pyramiderna i Giza byggdes under 2500-talet f.Kr.; Cheopspyramiden var ursprungligen omkring 146 meter hög; arbetarbyar vid Giza visar att byggarna var avlönade arbetare snarare än slavar; Howard Carter hittade Tutankhamons nästan orörda grav år 1922.",
-    "source": "Nationalencyklopedin, pyramid, Tutankhamon",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rosettestenen hittades 1799 av franska soldater och har samma text med hieroglyfer, demotisk skrift och grekiska; Jean-François Champollion tydde hieroglyferna 1822; den sista kända hieroglyfinskriften är från 394 e.Kr.",
-    "source": "Nationalencyklopedin, Rosettestenen, hieroglyfer",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "explanationSv": "Då var det inte längre en farao som bestämde, utan storkonungen i Persien, som styrde över många länder och folk från Egypten till Indien.",
+    "explanationJa": "それからはファラオではなく、エジプトからインドまでの{多|おお}くの{国|くに}と{民族|みんぞく}を{支配|しはい}したペルシアの{大王|だいおう}が{決|き}めるようになりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om det gamla Egypten och om vad vi vet om det i dag.",
+  "scenarioSv": "Ni pratar om det forntida Egypten.",
   "discussionPoints": [
-   "Varför tror du att det gamla Egypten intresserar så många människor i dag?",
-   "Vad tror du att du skulle vilja ha med dig i en grav, om du levde i det gamla Egypten?",
-   "Är det rätt att visa mumier på museer? Varför eller varför inte?",
-   "Hur tror du att det kändes att tyda en skrift som ingen hade kunnat läsa på 1400 år?"
+   "Varför tror du att faraonerna ville ha så stora gravar?",
+   "Vad tycker du om att mumier visas på museer?",
+   "Hur skulle det vara att kunna läsa hieroglyfer?",
+   "Finns det stora gamla gravar i Japan? Vad vet du om dem?"
   ]
  },
  "standard": 2
