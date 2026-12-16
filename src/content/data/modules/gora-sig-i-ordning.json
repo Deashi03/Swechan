@@ -1,17 +1,21 @@
 {
  "id": "m.gora-sig-i-ordning",
  "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-16",
  "titleSv": "Göra sig i ordning",
- "titleJa": "{身支度|みじたく}",
- "descriptionSv": "Lär dig prata om vad du gör i badrummet på morgonen och hur man hinner bli klar när alla har bråttom.",
- "descriptionJa": "{朝|あさ}、{洗面所|せんめんじょ}で{何|なに}をするのか、そしてみんなが{急|いそ}いでいるときにどうやって{準備|じゅんび}を{間|ま}に{合|あ}わせるかを{話|はな}せるようになります。",
+ "titleJa": "{身支度|みじたく}をする",
+ "descriptionSv": "Lär dig berätta hur du gör dig i ordning på morgonen och säga till när du har bråttom.",
+ "descriptionJa": "{朝|あさ}の{身支度|みじたく}の{仕方|しかた}を{話|はな}し、{急|いそ}いでいるときにそれを{伝|つた}えられるようになります。",
  "categoryId": "R01-A04-T02",
  "tags": [
-  "vardag"
+  "vardag",
+  "hygien",
+  "morgon"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.hinna-i-tid-eller-bli-sen"
+ ],
  "related": [],
  "recommendedOrder": 400.6234,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Badrumskö",
+  "titleSv": "Badrumskö på morgonen",
   "paragraphs": [
-   "Varje morgon är det badrumskö hemma hos familjen. Alla ska göra sig i ordning samtidigt.",
-   "Aiko är först. Hon kommer ut nyduschad efter tio minuter. ”Vem står på tur?” frågar hon.",
-   "Mia vill fixa håret och sminka sig, men Leo måste bara tvätta ansiktet och borsta tänderna. Erik använder tandtråd och munskölj, för tandläkaren har sagt det.",
-   "Leo vill inte kamma sig. ”Det blir ändå tovigt”, säger han.",
-   "”Nu måste alla skynda sig, vi har bråttom!” säger Aiko. Klockan är kvart i åtta. ”Är alla redo?”",
-   "Erik kollar att alla har sina nycklar och ska låsa ytterdörren. Då säger Leo: ”Vänta, Mia vill bara fräscha upp sig!”"
+   "Per och Eva bor i ett radhus med sina två barn, Sofia och Olle. De har bara ett badrum. Varje vardagsmorgon klockan sju blir det badrumskö, eftersom alla vill in samtidigt.",
+   "Per går upp först. Han kommer ut nyduschad redan tio över sex och gör kaffe. Sedan går Eva in. Hon borstar tänderna, använder tandtråd och tar lite munskölj, för tandläkaren har sagt att hon ska göra det.",
+   "Sofia är femton och vill fixa håret i minst tjugo minuter. Olle bankar på dörren. – Jag måste bara borsta tänderna! ropar han. – Skynda dig, Sofia!",
+   "Olle vill aldrig kamma sig. Eva får jaga honom med en kam i hallen. – Du kan inte gå till skolan så där, säger hon. Men Olle springer ut till bussen med håret åt alla håll.",
+   "På kvällen ska Eva på ett möte i stan. Hon vill åka hem efter jobbet och fräscha upp sig först. – Men om tåget sinkar mig får du äta med barnen utan mig, säger hon till Per i telefonen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är det badrumskö?",
+    "focus": "detail",
+    "promptSv": "Varför blir det badrumskö hemma hos Per och Eva?",
     "options": [
      "Badrummet är trasigt.",
-     "Det finns bara en dusch.",
-     "Mia duschar länge.",
-     "Alla ska göra sig i ordning samtidigt."
+     "De går upp för sent.",
+     "Per duschar länge.",
+     "De har bara ett badrum."
     ],
     "correctIndex": 3,
-    "explanationSv": "Alla ska göra sig i ordning samtidigt.",
-    "explanationJa": "みんなが{同時|どうじ}に{身支度|みじたく}をするからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vem är först i badrummet?",
-    "options": [
-     "Erik",
-     "Mia",
-     "Leo",
-     "Aiko"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko är först.",
-    "explanationJa": "アイコです。"
+    "explanationSv": "De har bara ett badrum.",
+    "explanationJa": "ペールとエヴァの{家|いえ}には{浴室|よくしつ}が{一|ひと}つしかないので、{順番待|じゅんばんま}ちになります。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Per är nyduschad innan de andra går upp.",
+    "correct": true,
+    "explanationSv": "Han kommer ut nyduschad redan tio över sex och gör kaffe.",
+    "explanationJa": "ペールは6{時|じ}10{分|ぷん}にはもうシャワーを{浴|あ}びて{出|で}てきます。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik använder tandtråd.",
-    "correct": true,
-    "explanationSv": "Erik använder tandtråd och munskölj.",
-    "explanationJa": "デンタルフロスを{使|つか}います。"
+    "promptSv": "Vad gör Eva i badrummet?",
+    "options": [
+     "Fixar håret i tjugo minuter",
+     "Borstar tänderna och använder tandtråd och munskölj",
+     "Duschar och gör kaffe",
+     "Kammar Olle"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon borstar tänderna, använder tandtråd och tar lite munskölj, för tandläkaren har sagt att hon ska göra det.",
+    "explanationJa": "エヴァは{歯|は}をみがき、デンタルフロスとマウスウォッシュを{使|つか}います。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför vill Leo inte kamma sig?",
+    "focus": "inference",
+    "promptSv": "Hur ser Olles hår ut när han går till bussen?",
     "options": [
-     "Han har ingen kam.",
-     "Han har bråttom.",
-     "Han ska klippa sig.",
-     "Håret blir ändå tovigt."
+     "Det är kort.",
+     "Det är inte kammat.",
+     "Det är blött.",
+     "Det är fint och kammat."
     ],
-    "correctIndex": 3,
-    "explanationSv": "”Det blir ändå tovigt”, säger han.",
-    "explanationJa": "どうせもつれるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Men Olle springer ut till bussen med håret åt alla håll.",
+    "explanationJa": "オッレは{髪|かみ}をとかさずに、ぼさぼさの{髪|かみ}でバスに{走|はし}っていきます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Mia är den som tar längst tid.",
+    "focus": "usage",
+    "statementSv": "Eva tror att tåget kanske gör henne sen.",
     "correct": true,
-    "explanationSv": "”Vänta, Mia vill bara fräscha upp sig!”",
-    "explanationJa": "{最後|さいご}まで{時間|じかん}がかかっています。"
+    "explanationSv": "– Men om tåget sinkar mig får du äta med barnen utan mig, säger hon till Per i telefonen.",
+    "explanationJa": "エヴァは、{電車|でんしゃ}のせいで{遅|おく}れるかもしれないと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur ni gör er i ordning på morgonen och hur lång tid det tar.",
+  "scenarioSv": "Ni pratar om hur ni gör er i ordning på morgonen.",
   "discussionPoints": [
-   "Hur lång tid tar det för dig att göra dig i ordning?",
-   "Är det badrumskö där du bor?",
-   "Vad gör du först på morgonen?",
-   "Kollar du alltid att du har låst dörren?"
+   "Hur lång tid tar det för dig att göra dig i ordning på morgonen?",
+   "Har ni badrumskö hemma? Hur löser ni det?",
+   "Duschar du hellre på morgonen eller på kvällen?",
+   "Vad gör du för att fräscha upp dig innan du går ut på kvällen?"
   ]
  },
  "standard": 2
