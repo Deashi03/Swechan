@@ -1,20 +1,21 @@
 {
  "id": "m.saklighet-och-ton",
  "contentVersion": 9,
- "standard": 2,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Saklighet och ton",
  "titleJa": "{客観性|きゃっかんせい}と{口調|くちょう}",
- "descriptionSv": "Du lär dig att beskriva tonen i en diskussion och att skilja sakliga argument från personangrepp. Du får ord för både en civiliserad diskussion och en hätsk debatt med glåpord och pajkastning.",
- "descriptionJa": "{議論|ぎろん}の{口調|くちょう}を{説明|せつめい}し、{事実|じじつ}に{基|もと}づく{主張|しゅちょう}と{人格|じんかく}{攻撃|こうげき}を{区別|くべつ}する{方法|ほうほう}を{学|まな}びます。{礼儀正|れいぎただ}しい{議論|ぎろん}と、{罵声|ばせい}や{泥仕合|どろじあい}のあるとげとげしい{議論|ぎろん}の{両方|りょうほう}を{表|あらわ}す{言葉|ことば}がわかります。",
+ "descriptionSv": "Lär dig beskriva tonen i en diskussion och skilja sakliga argument från elaka ord om personer.",
+ "descriptionJa": "{議論|ぎろん}の{口調|くちょう}を{説明|せつめい}し、{事実|じじつ}に{基|もと}づく{主張|しゅちょう}と{人|ひと}への{悪口|わるくち}を{区別|くべつ}できるようになります。",
  "categoryId": "R03-A06-T05",
  "tags": [
   "debatt",
   "samtalston",
   "åsikter"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.opinionsundersokningar"
+ ],
  "related": [],
  "recommendedOrder": 1800.6029999999998,
  "words": [
@@ -63,10 +64,10 @@
   "titleSv": "Mötet om vägen",
   "paragraphs": [
    "Kommunen vill bygga en ny väg genom skogen vid byn, och debatten har blivit hätsk. På ett öppet möte i skolan är tonläget högt redan från början.",
-   "En man ropar glåpord till politikerna, och en kvinna säger att alla politiker är lata. Det är personangrepp och påhopp, inte argument. Lina, som leder mötet, ber alla att hålla sig till saken. – Vi kan tycka olika och ändå ha en civiliserad diskussion, säger hon.",
+   "En man ropar glåpord till politikerna, och en kvinna säger att alla politiker är lata. Det är elaka ord om personer, inte argument. Lina, som leder mötet, ber alla att hålla sig till saken. – Vi kan tycka olika och ändå ha en civiliserad diskussion, säger hon.",
    "En ung man har skrivit en polemisk text i lokaltidningen. Där står det att alla som är emot vägen bara tänker på sig själva. – Nu generaliserar du, säger en äldre kvinna. Hennes röst är lugn och sansad, och hon är inte nedlåtande mot honom.",
-   "Politikern Anders försöker vara saklig. Han visar siffror om trafiken och om vad vägen kostar. Men han skärper tonen när någon säger att han har fått pengar av företaget som ska bygga vägen: – Det där är osakligt och inte sant!",
-   "Efter mötet tycker Lina att det blev bättre mot slutet. – Vi behöver mer saklighet och mindre pajkastning, säger hon. En nyanserad diskussion är bra för alla, vad man än tycker."
+   "Politikern Anders försöker vara saklig. Han visar siffror om trafiken och om vad vägen kostar. Men han skärper tonen när någon säger att han har fått pengar av företaget som ska bygga vägen: – Det där är osakligt och inte sant! Den unge mannen ropar att Anders inte vågar ta debatten. Den äldre kvinnan ger svar på tal direkt: – Han står ju här och svarar på frågor hela kvällen!",
+   "Lina, som leder mötet, får sista ordet. Efter mötet tycker hon att det blev bättre mot slutet. – Vi behöver mer saklighet och mindre pajkastning, säger hon. En nyanserad diskussion är bra för alla, vad man än tycker."
   ],
   "questions": [
    {
@@ -81,7 +82,7 @@
      "En ny väg"
     ],
     "correctIndex": 3,
-    "explanationSv": "Kommunen vill bygga en ny väg genom skogen vid byn …",
+    "explanationSv": "Kommunen vill bygga en ny väg genom skogen vid byn, och debatten har blivit hätsk.",
     "explanationJa": "{森|もり}を{通|とお}る{新|あたら}しい{道路|どうろ}です。"
    },
    {
@@ -90,19 +91,19 @@
     "focus": "usage",
     "promptSv": "Varför ber Lina alla att hålla sig till saken?",
     "options": [
-     "Många angriper personer i stället för att ge argument",
+     "Många talar illa om personer i stället för att ge argument",
      "Mötet är för långt",
      "Ingen vill säga något",
      "Politikerna kommer för sent"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det är personangrepp och påhopp, inte argument.",
+    "explanationSv": "Det är elaka ord om personer, inte argument.",
     "explanationJa": "{人|ひと}を{攻撃|こうげき}していて、{論拠|ろんきょ}を{示|しめ}していないからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför skärper Anders tonen?",
     "options": [
      "Någon ropar att han är lat",
@@ -111,7 +112,7 @@
      "Ingen tror på hans siffror"
     ],
     "correctIndex": 1,
-    "explanationSv": "Men han skärper tonen när någon säger att han har fått pengar av företaget …",
+    "explanationSv": "Men han skärper tonen när någon säger att han har fått pengar av företaget som ska bygga vägen: – Det där är osakligt och inte sant!",
     "explanationJa": "{会社|かいしゃ}からお{金|かね}をもらったと{言|い}われたからです。"
    },
    {
@@ -120,25 +121,17 @@
     "focus": "detail",
     "statementSv": "Den äldre kvinnan är nedlåtande mot den unge mannen.",
     "correct": false,
-    "explanationSv": "… och hon är inte nedlåtande mot honom.",
+    "explanationSv": "Hennes röst är lugn och sansad, och hon är inte nedlåtande mot honom.",
     "explanationJa": "{彼女|かのじょ}は{見下|みくだ}すような{態度|たいど}をとっていません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lina tycker att diskussionen blev bättre mot slutet.",
+    "statementSv": "Den äldre kvinnan tycker att Anders vågar svara på svåra frågor.",
     "correct": true,
-    "explanationSv": "Efter mötet tycker Lina att det blev bättre mot slutet.",
-    "explanationJa": "そのとおりです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges Television och Sveriges Radio ska enligt sina sändningstillstånd vara opartiska och sakliga.",
-    "source": "Regeringens sändningstillstånd för SVT och SR; Mediemyndigheten, granskningsnämnden för radio och tv (mediemyndigheten.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "– Han står ju här och svarar på frågor hela kvällen!",
+    "explanationJa": "{年配|ねんぱい}の{女性|じょせい}は、アンデシュが{一晩中|ひとばんじゅう}そこで{質問|しつもん}に{答|こた}えていると{言|い}って、{彼|かれ}をかばっています。"
    }
   ]
  },
@@ -150,5 +143,6 @@
    "Tycker du att tonen i samhällsdebatten har blivit hårdare?",
    "Hur kan man säga emot någon utan att vara nedlåtande?"
   ]
- }
+ },
+ "standard": 2
 }
