@@ -1,0 +1,148 @@
+{
+ "id": "m.flyga-och-bo-pa-resan",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Flyga och bo på resan",
+ "titleJa": "{旅先|たびさき}での{飛行機|ひこうき}と{宿泊|しゅくはく}",
+ "descriptionSv": "Lär dig berätta om en flygresa med mellanlandning och om hur du bor på hotell eller vandrarhem.",
+ "descriptionJa": "{経由便|けいゆびん}での{旅|たび}や、ホテルやユースホステルでの{泊|と}まり{方|かた}について{話|はな}せるようになります。",
+ "categoryId": "R01-A06-T06",
+ "tags": [
+  "vardag",
+  "resa",
+  "hotell"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.tidtabeller-och-byten"
+ ],
+ "related": [],
+ "recommendedOrder": 600.6266,
+ "words": [
+  {
+   "senseId": "s.minibar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rumsservice.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stör-ej.1",
+   "active": true
+  },
+  {
+   "senseId": "s.havsutsikt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vandrarhem.1",
+   "active": true
+  },
+  {
+   "senseId": "s.taxfree.1",
+   "active": true
+  },
+  {
+   "senseId": "s.landa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mellanlanda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.direktflyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygtid.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Hem från Osaka",
+  "paragraphs": [
+   "Saki har hälsat på sin familj i Osaka och ska tillbaka till Stockholm. Det finns inget direktflyg, så planet mellanlandar i Helsingfors. Flygtiden till Helsingfors är lång, och hon försöker sova så mycket hon kan.",
+   "I Helsingfors har hon två timmar på sig. Hon går runt i taxfreen och köper choklad till sina kollegor. Sedan tar hon ett kort flyg vidare, och klockan sju på kvällen landar planet på Arlanda.",
+   "Hon ska inte hem direkt. Nästa dag har hon ett möte med jobbet i Visby, så hon tar ett sista flyg dit samma kväll. Firman har bokat ett hotell vid vattnet. När hon öppnar dörren till rummet ser hon att det har havsutsikt.",
+   "Saki är hungrig men alldeles för trött för att gå ut. Hon beställer en smörgås och te via rumsservice. I minibaren finns läsk och nötter, men allt är dyrt, så hon låter det vara.",
+   "Innan hon lägger sig hänger hon skylten ”Stör ej” på dörren. Hon tänker på när hon var student och bodde på vandrarhem, i ett rum med sex sängar. – Det här är bättre, tänker hon och somnar direkt."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var mellanlandar Sakis plan?",
+    "options": [
+     "I Stockholm",
+     "I Visby",
+     "I Tokyo",
+     "I Helsingfors"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det finns inget direktflyg, så planet mellanlandar i Helsingfors.",
+    "explanationJa": "{直行便|ちょっこうびん}がないので、ヘルシンキを{経由|けいゆ}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vad köper Saki i taxfreen?",
+    "options": [
+     "Choklad till sina kollegor",
+     "Parfym till sin mamma",
+     "Läsk och nötter",
+     "En bok"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon går runt i taxfreen och köper choklad till sina kollegor.",
+    "explanationJa": "サキは{免税店|めんぜいてん}で{同僚|どうりょう}へのチョコレートを{買|か}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Saki kan se havet från hotellrummet.",
+    "correct": true,
+    "explanationSv": "När hon öppnar dörren till rummet ser hon att det har havsutsikt.",
+    "explanationJa": "{部屋|へや}は{海|うみ}が{見|み}える{部屋|へや}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför tar Saki inget ur minibaren?",
+    "options": [
+     "Den är tom.",
+     "Hon är inte hungrig.",
+     "Den är låst.",
+     "Det är för dyrt."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I minibaren finns läsk och nötter, men allt är dyrt, så hon låter det vara.",
+    "explanationJa": "ミニバーのものは{高|たか}いので、サキは{手|て}をつけません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "usage",
+    "statementSv": "Saki hänger ”Stör ej” på dörren för att få städat i rummet.",
+    "correct": false,
+    "explanationSv": "Innan hon lägger sig hänger hon skylten ”Stör ej” på dörren.",
+    "explanationJa": "「Stör ej」は、{誰|だれ}にも{邪魔|じゃま}されたくないときにかける{札|ふだ}です。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att flyga och bo på resor.",
+  "discussionPoints": [
+   "Flyger du hellre direktflyg, även om det är dyrare?",
+   "Vad gör du när du mellanlandar?",
+   "Har du bott på vandrarhem? Hur var det?",
+   "Vad är viktigt för dig på ett hotell?"
+  ]
+ },
+ "standard": 2
+}
