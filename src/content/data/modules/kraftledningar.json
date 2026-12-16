@@ -1,19 +1,19 @@
 {
  "id": "m.kraftledningar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Kraftledningar",
- "titleJa": "{送電線|そうでんせん}",
- "descriptionSv": "Du lär dig att beskriva hur elnätet är byggt, från stamnätets stora ledningar till kablarna fram till ditt hus, och att förstå varför många ledningar grävs ner och vad en montör gör i skogen.",
- "descriptionJa": "{基幹送電網|きかんそうでんもう}の{大|おお}きな{送電線|そうでんせん}から{家|いえ}までのケーブルまで、{電力網|でんりょくもう}がどのようにできているかを{説明|せつめい}できるようになります。また、なぜ{多|おお}くの{電線|でんせん}が{地中|ちちゅう}に{埋|う}められるのか、{作業員|さぎょういん}が{森|もり}で{何|なに}をしているのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Ledningar i luften och i marken",
+ "titleJa": "{空中|くうちゅう}と{地中|ちちゅう}の{電線|でんせん}",
+ "descriptionSv": "Lär dig beskriva hur elledningar byggs och lagas, jämföra luftledningar med jordkabel och förklara vilka stationer elen passerar på vägen till husen.",
+ "descriptionJa": "{電線|でんせん}がどのように{作|つく}られ{修理|しゅうり}されるかを{説明|せつめい}し、{架空電線|かくうでんせん}と{地中|ちちゅう}ケーブルを{比|くら}べ、{電気|でんき}が{家|いえ}に{届|とど}くまでに{通|とお}る{施設|しせつ}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T04",
  "tags": [
-  "el",
-  "elnät",
-  "arbete"
+  "energi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hog-och-lagspanning"
+ ],
  "related": [],
  "recommendedOrder": 3910.6169999999997,
  "words": [
@@ -59,107 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ledningarna i skogen",
+  "titleSv": "Ledningar i luften och i marken",
   "paragraphs": [
-   "Johan är montör på ett nätföretag i Småland. Det svenska elnätet har flera nivåer. Johan arbetar med lokalnätet, de mindre ledningarna som går fram till husen. Stamnätet, med de stora kraftledningarna på 400 och 220 kilovolt, ägs av staten och förvaltas av Svenska kraftnät.",
-   "Förr hängde nästan alla ledningar i luften mellan elstolpar av trä. Men luftledningar är känsliga. När stormen Gudrun kom i januari 2005 föll miljontals träd över ledningarna, och hundratusentals människor blev utan el.",
-   "Efter stormen började nätägarna gräva ner ledningarna. I dag lägger Johans arbetslag mest jordkabel. En jordkabel klarar storm och snö mycket bättre än en luftledning.",
-   "Där det fortfarande finns luftledningar måste skogen hållas borta. Med jämna mellanrum röjer man ledningsgatan, den breda gatan utan träd under ledningen. Johan klättrar också upp i stolparna och byter trasiga isolatorer av glas eller porslin.",
-   "Ledningarna är gjorda av aluminium eller koppar. Vid överföring av el över långa avstånd förlorar man alltid lite energi. – Därför har stamnätet så hög spänning, förklarar Johan för en praktikant."
+   "Elnätet behövs för överföring av el från kraftverken till alla hus i landet. En stor del av ledningarna hänger i luften mellan stolpar. En sådan luftledning är billig att bygga och lätt att laga. På stolparna sitter isolatorer av glas eller plast, som håller fast ledningen utan att strömmen kommer ner i stolpen.",
+   "Där en kraftledning går genom skogen finns en ledningsgata, en bred gata utan träd. Den måste röjas med jämna mellanrum. Om träden får växa där kan de nå ledningen och orsaka strömavbrott.",
+   "Luftledningar har ändå ett stort problem: de tål dåligt hård vind och snö. I januari 2005 blåste det extremt hårt i södra Sverige. Miljontals träd föll, och flera hundra tusen kunder blev utan el, vissa i flera veckor. Efter det började nätägarna gräva ner ledningarna i lokalnäten. En jordkabel ligger i marken och klarar vind, snö och fallande träd mycket bättre. Den är däremot dyrare att lägga, och man måste gräva för att hitta ett fel.",
+   "Arbetet görs av montörer. De klättrar i stolpar, byter trasiga isolatorer och lägger kablar. Efter en natt med hård vind kan montörerna arbeta i många timmar för att få tillbaka strömmen.",
+   "På vägen till husen passerar elen flera stationer. I en transformatorstation, som ofta ligger utanför staden bakom ett högt stängsel, sänks spänningen från de stora ledningarna. Den sista stationen är en nätstation, ett litet hus eller skåp mellan husen, där spänningen sänks till 400 volt. Barn ska aldrig leka vid eller klättra på en nätstation."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken del av elnätet arbetar Johan med?",
+    "promptSv": "Vad gör isolatorerna på en stolpe?",
     "options": [
-     "Stamnätet",
-     "Telefonnätet",
-     "Vattennätet",
-     "Lokalnätet"
+     "De sänker spänningen till 400 volt",
+     "De håller fast ledningen utan att strömmen kommer ner i stolpen",
+     "De håller träden borta från ledningen",
+     "De skyddar ledningen mot snö"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Johan arbetar med lokalnätet, de mindre ledningarna som går fram till husen.",
-    "explanationJa": "ヨハンは{家|いえ}まで{電気|でんき}を{届|とど}ける{配電網|はいでんもう}で{働|はたら}いています。"
+    "correctIndex": 1,
+    "explanationSv": "På stolparna sitter isolatorer av glas eller plast, som håller fast ledningen utan att strömmen kommer ner i stolpen.",
+    "explanationJa": "{電柱|でんちゅう}には、{電気|でんき}が{柱|はしら}に{流|なが}れないように{電線|でんせん}を{支|ささ}える{碍子|がいし}がついています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blev så många utan el efter stormen Gudrun?",
-    "options": [
-     "Träd föll över luftledningarna",
-     "Kraftverken stängdes",
-     "Ledningarna grävdes ner",
-     "Det blev för kallt"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "När stormen Gudrun kom i januari 2005 föll miljontals träd över ledningarna, och hundratusentals människor blev utan el.",
-    "explanationJa": "{何百万本|なんびゃくまんぼん}もの{木|き}が{電線|でんせん}の{上|うえ}に{倒|たお}れたからです。"
+    "focus": "detail",
+    "statementSv": "En jordkabel är billigare att lägga än en luftledning.",
+    "correct": false,
+    "explanationSv": "Den är däremot dyrare att lägga, och man måste gräva för att hitta ett fel.",
+    "explanationJa": "{地中|ちちゅう}ケーブルは{設置|せっち}にお{金|かね}がかかり、{故障|こしょう}を{探|さが}すのに{掘|ほ}らなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör man med ledningsgatan?",
+    "focus": "usage",
+    "promptSv": "Vad måste man göra med en ledningsgata med jämna mellanrum?",
     "options": [
-     "Man asfalterar den",
-     "Man bygger hus där",
-     "Man planterar träd där",
-     "Man röjer den"
+     "Röja den",
+     "Gräva ner den",
+     "Sätta upp stängsel runt den",
+     "Byta isolatorer i den"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Med jämna mellanrum röjer man ledningsgatan, den breda gatan utan träd under ledningen.",
-    "explanationJa": "{定期的|ていきてき}に{木|き}を{切|き}って、{電線|でんせん}の{下|した}を{開|ひら}けた{状態|じょうたい}にします。"
+    "correctIndex": 0,
+    "explanationSv": "Den måste röjas med jämna mellanrum.",
+    "explanationJa": "{送電線|そうでんせん}の{下|した}の{伐採帯|ばっさいたい}は、{定期的|ていきてき}に{木|き}を{切|き}る{必要|ひつよう}があります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En jordkabel klarar storm bättre än en luftledning.",
-    "correct": true,
-    "explanationSv": "En jordkabel klarar storm och snö mycket bättre än en luftledning.",
-    "explanationJa": "{地中|ちちゅう}ケーブルのほうが{嵐|あらし}に{強|つよ}いです。"
+    "focus": "inference",
+    "promptSv": "Varför började nätägarna gräva ner ledningarna efter 2005?",
+    "options": [
+     "För att jordkabel är billigare",
+     "För att montörerna inte ville klättra i stolpar",
+     "För att luftledningarna hade gått sönder när träden föll",
+     "För att stamnätet skulle byggas om"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Miljontals träd föll, och flera hundra tusen kunder blev utan el, vissa i flera veckor.",
+    "explanationJa": "{何百万本|なんびゃくまんぼん}もの{木|き}が{倒|たお}れ、{何十万|なんじゅうまん}もの{利用者|りようしゃ}が{停電|ていでん}し、{何週間|なんしゅうかん}も{電気|でんき}が{来|こ}なかった{人|ひと}もいました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Stamnätet ägs av ett privat företag.",
-    "correct": false,
-    "explanationSv": "Stamnätet, med de stora kraftledningarna på 400 och 220 kilovolt, ägs av staten och förvaltas av Svenska kraftnät.",
-    "explanationJa": "{基幹送電網|きかんそうでんもう}は{国|くに}のもので、スウェーデン{国営送電会社|こくえいそうでんがいしゃ}が{管理|かんり}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Stamnätet har spänningen 400 eller 220 kilovolt och förvaltas av det statliga affärsverket Svenska kraftnät.",
-    "source": "Svenska kraftnät",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Stormen Gudrun i januari 2005 fällde stora mängder skog, och hundratusentals elkunder blev utan ström.",
-    "source": "SMHI; Energimarknadsinspektionen",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Efter stormen Gudrun har nätföretagen ersatt många luftledningar med jordkabel.",
-    "source": "Energimarknadsinspektionen",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "focus": "inference",
+    "statementSv": "Spänningen är lägre efter nätstationen än före transformatorstationen.",
+    "correct": true,
+    "explanationSv": "Den sista stationen är en nätstation, ett litet hus eller skåp mellan husen, där spänningen sänks till 400 volt.",
+    "explanationJa": "{最後|さいご}の{配電用|はいでんよう}{変電設備|へんでんせつび}で、{電圧|でんあつ}は400ボルトまで{下|さ}げられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om elledningar där ni bor.",
+  "scenarioSv": "Ni pratar om elledningar och strömavbrott.",
   "discussionPoints": [
-   "Finns det luftledningar eller elstolpar där du bor?",
-   "Hänger elledningarna i luften i Japan, eller ligger de i marken?",
-   "Skulle du vilja bo nära en stor kraftledning? Varför eller varför inte?",
-   "Vilket yrke tycker du verkar intressant: montör, elektriker eller ingenjör?"
+   "Ser man många elstolpar där du bor? Hur ser de ut?",
+   "Tycker du att alla ledningar ska grävas ner? Vad kostar det?",
+   "Vad gör du om strömmen går i flera dagar?",
+   "Skulle du vilja arbeta som montör? Varför eller varför inte?"
   ]
  },
  "standard": 2
