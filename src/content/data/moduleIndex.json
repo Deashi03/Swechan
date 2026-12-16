@@ -45627,11 +45627,11 @@
   {
    "id": "m.skattefinansierad-service",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Skattefinansierad service",
    "titleJa": "{税金|ぜいきん}で{賄|まかな}われるサービス",
-   "descriptionSv": "Du lär dig hur kommuner och regioner får in pengar genom skatt och statsbidrag och vilken service som betalas med skattepengar, från skolan till socialtjänsten.",
-   "descriptionJa": "{市町村|しちょうそん}やレギオンが{税金|ぜいきん}や{国|くに}の{補助金|ほじょきん}でどのようにお{金|かね}を{得|え}ているか、そして{学校|がっこう}から{社会福祉|しゃかいふくし}サービスまで、どんなサービスが{税金|ぜいきん}で{賄|まかな}われているかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur kommunerna och regionerna får sina pengar och vad skatten går till.",
+   "descriptionJa": "{市町村|しちょうそん}と{広域|こういき}{自治体|じちたい}がどのようにお{金|かね}を{得|え}て、{税金|ぜいきん}が{何|なに}に{使|つか}われるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
@@ -45639,7 +45639,9 @@
     "ekonomi"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.regioners-ansvar"
+   ],
    "related": [],
    "recommendedOrder": 1300.523,
    "words": [
@@ -45690,18 +45692,21 @@
   {
    "id": "m.lokala-beslut",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Lokala beslut",
-   "titleJa": "{地域|ちいき}の{決定|けってい}",
-   "descriptionSv": "Du lär dig hur kommunen fattar beslut om sådant som påverkar din närmiljö, som planer och bygglov, hur du kan säga din mening och hur ett beslut kan prövas i domstol.",
-   "descriptionJa": "{身近|みぢか}な{環境|かんきょう}に{影響|えいきょう}する{計画|けいかく}や{建築許可|けんちくきょか}などについて{市町村|しちょうそん}がどう{決定|けってい}するか、{自分|じぶん}の{意見|いけん}をどう{伝|つた}えられるか、そして{決定|けってい}が{裁判所|さいばんしょ}でどのように{審査|しんさ}されるかを{学|まな}びます。",
+   "titleJa": "{地方|ちほう}の{決定|けってい}",
+   "descriptionSv": "Lär dig följa ett beslut i kommunen från förslag till laga kraft och förklara hur invånarna kan påverka och överklaga.",
+   "descriptionJa": "{自治体|じちたい}の{決定|けってい}が{提案|ていあん}から{確定|かくてい}まで{進|すす}む{流|なが}れを{理解|りかい}し、{住民|じゅうみん}がどう{影響|えいきょう}を{与|あた}え、{不服|ふふく}を{申|もう}し{立|た}てられるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
-    "kommun"
+    "kommun",
+    "juridik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.skattefinansierad-service"
+   ],
    "related": [],
    "recommendedOrder": 1300.5235,
    "words": [
@@ -45752,18 +45757,20 @@
   {
    "id": "m.medborgarforslag",
    "contentVersion": 9,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-16",
    "titleSv": "Medborgarförslag",
-   "titleJa": "{住民|じゅうみん}{提案|ていあん}",
-   "descriptionSv": "Du lär dig hur du som invånare kan påverka kommunen mellan valen, genom att lämna ett förslag, motivera det och samla stöd, och vad som händer när politikerna svarar.",
-   "descriptionJa": "{住民|じゅうみん}として、{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に{提案|ていあん}を{出|だ}し、その{理由|りゆう}を{説明|せつめい}し、{支持|しじ}を{集|あつ}めることで{市町村|しちょうそん}にどう{働|はたら}きかけられるか、そして{政治家|せいじか}が{回答|かいとう}するとどうなるかを{学|まな}びます。",
+   "titleJa": "{住民提案|じゅうみんていあん}",
+   "descriptionSv": "Lär dig berätta hur ett medborgarförslag går till, från motivering och underskrifter till besked från kommunen.",
+   "descriptionJa": "{住民提案|じゅうみんていあん}が、{理由|りゆう}の{説明|せつめい}や{署名|しょめい}から{自治体|じちたい}の{返事|へんじ}まで、どのように{進|すす}むかを{話|はな}せるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
     "kommun"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.lokala-beslut"
+   ],
    "related": [],
    "recommendedOrder": 1300.5241,
    "words": [
@@ -45814,18 +45821,21 @@
   {
    "id": "m.diplomati-och-ambassader",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-16",
    "titleSv": "Diplomati och ambassader",
    "titleJa": "{外交|がいこう}と{大使館|たいしかん}",
-   "descriptionSv": "Lär dig hur länder håller kontakt med varandra genom ambassader och diplomater, och vad som händer när relationen blir sämre.",
-   "descriptionJa": "{国|くに}どうしが{大使館|たいしかん}や{外交官|がいこうかん}を{通|つう}じてどのように{関係|かんけい}を{保|たも}つか、また{関係|かんけい}が{悪|わる}くなったときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur kommunen, länsstyrelsen och staten delar på ansvaret, och vad ambassader och diplomater gör.",
+   "descriptionJa": "{市町村|しちょうそん}、{県行政府|けんぎょうせいふ}、{国|くに}がどのように{責任|せきにん}を{分|わ}けているか、そして{大使館|たいしかん}や{外交官|がいこうかん}が{何|なに}をするかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
+    "kommun",
     "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.medborgarforslag"
+   ],
    "related": [],
    "recommendedOrder": 1300.5246,
    "words": [
@@ -45876,18 +45886,21 @@
   {
    "id": "m.fordrag-och-avtal",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Fördrag och avtal",
    "titleJa": "{条約|じょうやく}と{協定|きょうてい}",
-   "descriptionSv": "Lär dig hur länder gör avtal med varandra, från förhandling och underskrift till hur ett avtal börjar gälla, följs eller bryts.",
-   "descriptionJa": "{国|くに}どうしがどのように{協定|きょうてい}を{結|むす}ぶか、{交渉|こうしょう}や{署名|しょめい}から、{協定|きょうてい}が{発効|はっこう}し、{守|まも}られ、または{破|やぶ}られるまでを{学|まな}びます。",
+   "descriptionSv": "Lär dig berätta om hur länder har kontakt med varandra genom fördrag, besök och diplomater, och vad som händer när de blir osams.",
+   "descriptionJa": "{国|くに}どうしが{条約|じょうやく}、{訪問|ほうもん}、{外交官|がいこうかん}を{通|つう}じてどのように{関係|かんけい}を{持|も}ち、{対立|たいりつ}したときに{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt"
+    "internationellt",
+    "japan"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.diplomati-och-ambassader"
+   ],
    "related": [],
    "recommendedOrder": 1300.5251,
    "words": [
@@ -45938,19 +45951,21 @@
   {
    "id": "m.eus-institutioner",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "EU:s institutioner",
    "titleJa": "EUの{機関|きかん}",
-   "descriptionSv": "Lär dig hur EU fungerar: vilka institutioner som föreslår, beslutar och dömer, och hur EU:s lagar påverkar livet i Sverige.",
-   "descriptionJa": "EUのしくみを{学|まな}びます。どの{機関|きかん}が{提案|ていあん}し、{決定|けってい}し、{判決|はんけつ}を{下|くだ}すのか、そしてEUの{法律|ほうりつ}がスウェーデンの{生活|せいかつ}にどう{影響|えいきょう}するかがわかるようになります。",
+   "descriptionSv": "Lär dig förklara hur EU och andra länder gör avtal med varandra, från undertecknande till ratificering, och vad länderna åtar sig.",
+   "descriptionJa": "EUとほかの{国|くに}がどのように{協定|きょうてい}を{結|むす}ぶか、{署名|しょめい}から{批准|ひじゅん}までの{流|なが}れと、{国|くに}が{何|なに}を{約束|やくそく}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt",
-    "EU"
+    "EU",
+    "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.fordrag-och-avtal"
+   ],
    "related": [],
    "recommendedOrder": 1300.5256,
    "words": [
@@ -45999,21 +46014,23 @@
    "bodyFile": "eus-institutioner.json"
   },
   {
-   "id": "m.fo-261",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Internationell politik, fortsättning 1 (utkast)",
-   "titleJa": "EUの{機関|きかん}",
-   "descriptionSv": "Lär dig hur EU fungerar: vilka institutioner som föreslår, beslutar och dömer, och hur EU:s lagar påverkar livet i Sverige.",
-   "descriptionJa": "EUのしくみを{学|まな}びます。どの{機関|きかん}が{提案|ていあん}し、{決定|けってい}し、{判決|はんけつ}を{下|くだ}すのか、そしてEUの{法律|ほうりつ}がスウェーデンの{生活|せいかつ}にどう{影響|えいきょう}するかがわかるようになります。",
+   "id": "m.sa-beslutar-eu",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Så beslutar EU",
+   "titleJa": "EUの{決定|けってい}のしくみ",
+   "descriptionSv": "Lär dig förklara vad EU:s institutioner gör och hur en ny lag i EU blir till, från förslag till direktiv.",
+   "descriptionJa": "EUの{各機関|かくきかん}が{何|なに}をしているか、そして{新|あたら}しい{法律|ほうりつ}が{提案|ていあん}から{指令|しれい}になるまでの{流|なが}れを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt",
-    "EU"
+    "EU",
+    "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.eus-institutioner"
+   ],
    "related": [],
    "recommendedOrder": 1300.5261,
    "words": [
@@ -46059,7 +46076,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-261.json"
+   "bodyFile": "sa-beslutar-eu.json"
   },
   {
    "id": "m.fn-och-internationella-organisationer",
