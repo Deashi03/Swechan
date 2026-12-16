@@ -22,4 +22,4 @@ conv = ('Ni förklarar för varandra hur man hittar till era hem: gata, nummer, 
 v3(31, 'hitta-en-adress', 'Hitta en adress', '{住所|じゅうしょ}を{探|さが}す',
    'Lär dig hitta fram till en adress i en svensk stad, med husnummer, portkod och våningar som räknas på svenskt sätt.',
    'スウェーデンの{町|まち}で{住所|じゅうしょ}を{見|み}つける{方法|ほうほう}を{学|まな}びます。{番地|ばんち}、{入|い}り{口|ぐち}のコード、スウェーデン{式|しき}の{階|かい}の{数|かぞ}え{方|かた}もわかります。',
-   'A2', reading, conv, tags=['resor', 'vägbeskrivning', 'adress'])
+   'B1', reading, conv, tags=['resor', 'vägbeskrivning', 'adress'])

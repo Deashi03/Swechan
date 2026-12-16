@@ -22,5 +22,5 @@ conv = ('Ni pratar om digital betalning: Swish, betalappar och mobilbetalning i 
 v3(14, 'swish-och-digital-betalning', 'Swish och digital betalning', 'スウィッシュとデジタル{決済|けっさい}',
    'Lär dig betala och skicka pengar med mobilen i Sverige, till exempel med Swish och en digital plånbok, och hur du visar vem du är när du betalar.',
    'スウィッシュやデジタルウォレットなど、スウェーデンでスマホを{使|つか}って{支払|しはら}いや{送金|そうきん}をする{方法|ほうほう}と、{支払|しはら}いのときに{本人確認|ほんにんかくにん}をする{方法|ほうほう}を{学|まな}びます。',
-   'A2', reading, conv, tags=['handel', 'pengar', 'digitalt'],
+   'B1', reading, conv, tags=['handel', 'pengar', 'digitalt'],
    factSources=[{'text': 'Swish kostar inget för privatpersoner hos till exempel Swedbank (årsavgift 0 kronor), och pengarna kommer fram direkt.', 'source': 'Swedbank, ”Swish” (prisinformation)', 'checked': '2026-12-02', 'recheck': 'årligen'}, {'text': 'Mobilbetalning är vanligt: 91 procent hade använt Swish under de senaste 30 dagarna.', 'source': 'Riksbanken, Betalningsrapport 2026', 'checked': '2026-12-02', 'recheck': 'årligen'}, {'text': 'Mobilnumret i texten är ett påhittat nummer ur den serie som PTS har reserverat för fiktion (070-174 06 05–070-174 06 99).', 'source': 'Post- och telestyrelsen (PTS), nummerplan för mobiltelefoni', 'checked': '2026-12-02', 'recheck': 'aldrig'}])
