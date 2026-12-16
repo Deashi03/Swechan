@@ -1,19 +1,20 @@
 {
  "id": "m.versionshantering-med-git",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Versionshantering med Git",
  "titleJa": "Gitによるバージョン{管理|かんり}",
- "descriptionSv": "Hur programmerare arbetar tillsammans i samma kod: hur varje ändring sparas och följs upp, hur man arbetar på egen hand utan att störa andra och hur man gör när två ändringar krockar.",
- "descriptionJa": "プログラマーが{同|おな}じコードでどう{協力|きょうりょく}するか：{変更|へんこう}を{一|ひと}つずつどう{保存|ほぞん}して{追跡|ついせき}するか、ほかの{人|ひと}のじゃまをせずにどう{一人|ひとり}で{作業|さぎょう}するか、そして{二|ふた}つの{変更|へんこう}がぶつかったときにどうするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur många personer kan skriva i samma kod samtidigt, hur ändringar sparas och hur nya ändringar granskas innan de blir en del av appen.",
+ "descriptionJa": "{大勢|おおぜい}が{同時|どうじ}に{同|おな}じコードを{書|か}く{方法|ほうほう}、{変更|へんこう}がどう{保存|ほぞん}されるか、{新|あたら}しい{変更|へんこう}がアプリに{入|はい}る{前|まえ}にどう{確認|かくにん}されるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T03",
  "tags": [
-  "programmering",
   "teknik",
-  "samarbete"
+  "programmering"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.autentisering-och-auktorisering"
+ ],
  "related": [],
  "recommendedOrder": 3810.5087,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Två ändringar på samma rad",
+  "titleSv": "Att skriva kod tillsammans",
   "paragraphs": [
-   "Saki och Johan arbetar på ett litet företag som gör en app där man kan lära sig japanska. Fem personer skriver i samma kod. – Utan versionshantering skulle det bli kaos, säger Saki. Hela koden ligger i ett gemensamt kodförråd på en server.",
-   "När Johan började på företaget klonade han kodförrådet till sin egen dator. Nu ska han bygga en ny del där man kan öva på japanska tecken. Han skapar en ny gren, så att han kan arbeta i lugn och ro utan att störa de andra.",
-   "Varje gång han har gjort en liten ändring sparar han den i en commit med ett kort meddelande, till exempel ”Lägg till övning med tecken”. I historiken kan alla se vem som har ändrat vad och när. När allt fungerar ska han ladda upp grenen och skicka ett ändringsförslag.",
-   "Innan ändringen får komma in gör Saki en kodgranskning. Hon läser koden och skriver några frågor. Sedan ska de slå ihop Johans gren med den gemensamma koden. Men då blir det en konflikt: Saki har arbetat parallellt och ändrat samma rad i samma fil.",
-   "De sätter sig tillsammans och bestämmer vilken version som ska vara kvar. – Det är så vi samarbetar, säger Saki. Och om något går fel kan vi alltid återställa koden till en tidigare version. Ingenting försvinner."
+   "När flera personer skriver i samma kod måste någon hålla ordning på alla ändringar. Annars skriver de över varandras arbete. Därför använder man versionshantering. Det vanligaste systemet används av nästan alla som skriver kod i dag.",
+   "All kod i ett projekt ligger i ett kodförråd, ofta på en server. Den som börjar arbeta i projektet klonar först kodförrådet, alltså gör en exakt kopia av det på sin egen dator. Då får hon både koden och alla tidigare versioner.",
+   "Varje gång man har gjort klart en liten del sparar man en commit. En commit är en ändring med ett kort meddelande om vad man har gjort, till exempel ”rättade fel i betalningen”. Alla commits tillsammans blir projektets historik. Där kan man se vem som ändrade vad och när, och man kan gå tillbaka till en äldre version om något blir fel.",
+   "För att många ska kunna arbeta parallellt gör var och en sina ändringar i en egen gren. Grenen är en kopia där man kan prova nya saker utan att påverka den kod som alla använder. När arbetet är klart brukar man ladda upp grenen till kodförrådet.",
+   "Sedan skickar man ett ändringsförslag till de andra. De läser koden, ställer frågor och kommer med förslag. När alla är nöjda slås grenen ihop med huvudgrenen, och den nya koden blir en del av appen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var ligger företagets kod?",
+    "promptSv": "Vad gör man först när man börjar arbeta i ett projekt?",
     "options": [
-     "Bara på Sakis dator",
-     "I ett gemensamt kodförråd på en server",
-     "I en mapp på ett papper",
-     "I appen för att lära sig japanska"
+     "Gör en commit",
+     "Klonar kodförrådet",
+     "Skickar ett ändringsförslag",
+     "Tar bort historiken"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hela koden ligger i ett gemensamt kodförråd på en server.",
-    "explanationJa": "サーバー{上|じょう}の{共有|きょうゆう}のリポジトリにあります。"
+    "explanationSv": "Den som börjar arbeta i projektet klonar först kodförrådet, alltså gör en exakt kopia av det på sin egen dator.",
+    "explanationJa": "プロジェクトで{働|はたら}き{始|はじ}める{人|ひと}は、まずリポジトリを{自分|じぶん}のパソコンにクローンします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför skapar Johan en ny gren?",
-    "options": [
-     "Han vill ta bort gammal kod",
-     "Han vill arbeta utan att störa de andra",
-     "Han har glömt sitt lösenord",
-     "Saki har bett honom sluta"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han skapar en ny gren, så att han kan arbeta i lugn och ro utan att störa de andra.",
-    "explanationJa": "ほかの{人|ひと}のじゃまをせずに{作業|さぎょう}するためです。"
+    "focus": "detail",
+    "statementSv": "I historiken kan man se vem som ändrade vad.",
+    "correct": true,
+    "explanationSv": "Där kan man se vem som ändrade vad och när, och man kan gå tillbaka till en äldre version om något blir fel.",
+    "explanationJa": "{履歴|りれき}を{見|み}れば、だれがいつ{何|なに}を{変|か}えたかがわかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad kan man se i historiken?",
+    "promptSv": "Vilket ord passar? ”Två grupper arbetar ___ med olika delar av appen.”",
     "options": [
-     "Vilka appar Johan har köpt",
-     "Vem som har ändrat vad och när",
-     "Hur mycket alla får i lön",
-     "Vilka tecken som är svårast"
+     "tillbaka",
+     "klonat",
+     "över",
+     "parallellt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I historiken kan alla se vem som har ändrat vad och när.",
-    "explanationJa": "だれが{何|なに}をいつ{変更|へんこう}したかがわかります。"
+    "correctIndex": 3,
+    "explanationSv": "För att många ska kunna arbeta parallellt gör var och en sina ändringar i en egen gren.",
+    "explanationJa": "{同時|どうじ}に、でも{別々|べつべつ}に{作業|さぎょう}することを「parallellt」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Konflikten uppstod eftersom Saki och Johan hade ändrat samma rad.",
-    "correct": true,
-    "explanationSv": "Saki har arbetat parallellt och ändrat samma rad i samma fil.",
-    "explanationJa": "{二人|ふたり}が{同|おな}じファイルの{同|おな}じ{行|ぎょう}を{変更|へんこう}したからです。"
+    "focus": "inference",
+    "statementSv": "Ändringar i en egen gren påverkar direkt den kod som alla använder.",
+    "correct": false,
+    "explanationSv": "Grenen är en kopia där man kan prova nya saker utan att påverka den kod som alla använder.",
+    "explanationJa": "ブランチはコピーなので、みんなが{使|つか}っているコードには{影響|えいきょう}しません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Om koden blir fel är den gamla versionen borta för alltid.",
-    "correct": false,
-    "explanationSv": "Och om något går fel kan vi alltid återställa koden till en tidigare version. Ingenting försvinner.",
-    "explanationJa": "いつでも{以前|いぜん}のバージョンに{戻|もど}せます。"
+    "focus": "detail",
+    "promptSv": "Vad gör de andra när de får ett ändringsförslag?",
+    "options": [
+     "De tar bort grenen",
+     "De klonar kodförrådet igen",
+     "De lanserar appen direkt",
+     "De läser koden, ställer frågor och kommer med förslag"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "De läser koden, ställer frågor och kommer med förslag.",
+    "explanationJa": "ほかの{人|ひと}たちはコードを{読|よ}み、{質問|しつもん}をし、{提案|ていあん}をします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att arbeta tillsammans med samma texter eller filer.",
+  "scenarioSv": "Ni pratar om att arbeta tillsammans i samma text eller kod.",
   "discussionPoints": [
    "Har du skrivit i samma dokument som andra samtidigt? Hur gick det?",
-   "Brukar du spara gamla versioner av viktiga filer?",
-   "Varför tror du att det är bra att någon annan läser ens arbete innan det blir klart?",
-   "Hur löser ni konflikter när två personer vill ändra samma sak?"
+   "Hur håller du ordning på olika versioner av dina egna texter?",
+   "Vad är svårt med att ge och få ändringsförslag?",
+   "Har du någon gång behövt gå tillbaka till en äldre version av något?"
   ]
  },
  "standard": 2
