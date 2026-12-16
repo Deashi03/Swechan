@@ -1,19 +1,21 @@
 {
  "id": "m.avfallshantering",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Avfallshantering",
  "titleJa": "{廃棄物処理|はいきぶつしょり}",
- "descriptionSv": "Du lär dig hur avfallet från ett hushåll tas om hand: olika sätt att samla in sopor i villor, hyreshus och nya stadsdelar, vad som händer med avfallet efteråt och varför det är bäst om saker kan användas igen.",
- "descriptionJa": "{家庭|かてい}から{出|で}たごみがどのように{処理|しょり}されるかを{学|まな}びます。{一戸建|いっこだ}て、{賃貸住宅|ちんたいじゅうたく}、{新|あたら}しい{地区|ちく}でのごみの{集|あつ}め{方|かた}の{違|ちが}い、そのあとごみがどうなるのか、そして{物|もの}をもう{一度|いちど}{使|つか}うことがなぜいちばんよいのかがわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur en stad samlar in sopor och tar hand om regnvatten, och varför städerna bygger om sina system.",
+ "descriptionJa": "{町|まち}がどのようにごみを{集|あつ}め、{雨水|あまみず}を{処理|しょり}しているか、そしてなぜ{町|まち}がそのしくみを{作|つく}り{直|なお}しているのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T06",
  "tags": [
   "avfall",
-  "miljö",
-  "stad"
+  "vatten",
+  "infrastruktur"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.fjarrvarmenat"
+ ],
  "related": [],
  "recommendedOrder": 4110.6414,
  "words": [
@@ -59,95 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vart tar soporna vägen?",
+  "titleSv": "Sopor och regnvatten i staden",
   "paragraphs": [
-   "Sofia studerar miljö och teknik och gör praktik på renhållningen i en kommun. Den första veckan lär hon sig hur avfallshanteringen fungerar, från soppåsen hemma till återvinningen.",
-   "I villaområdena har nästan alla hushåll två fyrfackskärl. I dem sorterar man matavfall, restavfall och olika förpackningar. Sedan 2024 ska alla kommuner erbjuda insamling av matavfall. Sophämtningen kommer varannan vecka, och sopbilen tömmer alla fack på en gång.",
-   "I de äldre hyreshusen finns fortfarande sopnedkast i trapphuset, men många har stängts eftersom de luktar och kan börja brinna. I stället står det underjordsbehållare på gårdarna. Det nya bostadsområdet vid stationen har sopsug: påsarna sugs genom rör under marken till en station en bit bort.",
-   "En dag följer Sofia med till kraftvärmeverket. Där sker avfallsförbränningen, och värmen går ut i fjärrvärmenätet. Det kallas energiåtervinning. Matavfallet blir biogas, och förpackningarna går till materialåtervinning. Bara en liten del hamnar på deponi.",
-   "På återvinningscentralen visar hennes handledare Lars en ny hall för återbruk. Där lämnar folk möbler, cyklar och leksaker som andra kan hämta gratis. Farligt avfall, som färg och batterier, lämnas i ett eget rum. – Tänk på avfallstrappan, säger Lars. Det bästa är när saker stannar kvar i kretsloppet så länge som möjligt."
+   "En stad måste ta hand om två saker som ingen vill ha kvar: sopor och regnvatten. Båda kräver system som de flesta aldrig tänker på.",
+   "Vad som är bäst att göra med avfall visas i avfallstrappan. Högst upp står att inte skapa avfall alls, till exempel genom att inte köpa mer än man behöver. Sedan kommer återbruk, återvinning och att förbränna avfallet för att få värme. Längst ner står att gräva ner det i marken, något som man ska undvika.",
+   "För insamlingen av sopor finns flera lösningar. I äldre flerbostadshus finns ibland ett sopnedkast, en lucka i trapphuset där påsen faller ner till ett rum i källaren. I många nya områden finns underjordsbehållare, stora behållare under marken där bara luckan syns. De rymmer mycket och luktar mindre. I vissa områden finns till och med sopsug: påsen sugs med luft genom rör under marken till en station långt bort, så att inga sopbilar behöver köra in mellan husen.",
+   "Regnvatten från tak och gator tas om hand av stadens dagvattensystem. Ingenjörerna måste dimensionera rören, alltså bestämma hur stora de ska vara för att klara de regn man räknar med. Men regnen har blivit kraftigare, och då räcker rören inte alltid.",
+   "Därför försöker man i dag låta vattnet stanna och sjunka ner där det faller. Längs vägar gör man svackdiken, breda och grunda gropar med gräs där vattnet rinner långsamt. Under parkeringar och parker bygger man fördröjningsmagasin, där vattnet samlas vid ett skyfall och sedan släpps ut lite i taget. Där vattnet ändå kan stiga byggs översvämningsskydd, till exempel murar och vallar längs en älv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många fyrfackskärl har de flesta hushåll i villaområdena?",
+    "promptSv": "Vad står högst upp i avfallstrappan?",
     "options": [
-     "Två",
-     "Ett",
-     "Tre",
-     "Fyra"
+     "Att förbränna avfallet",
+     "Att gräva ner det i marken",
+     "Att återvinna allt",
+     "Att inte skapa avfall alls"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I villaområdena har nästan alla hushåll två fyrfackskärl.",
-    "explanationJa": "ほとんどの{家庭|かてい}に4{分別|ぶんべつ}のごみ{容器|ようき}が2つあります。"
+    "correctIndex": 3,
+    "explanationSv": "Högst upp står att inte skapa avfall alls, till exempel genom att inte köpa mer än man behöver.",
+    "explanationJa": "いちばん{上|うえ}は、そもそもごみを{出|だ}さないことです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har många sopnedkast stängts?",
+    "focus": "inference",
+    "promptSv": "Vad är fördelen med sopsug?",
     "options": [
-     "De är för små",
-     "Ingen använder dem",
-     "De luktar och kan börja brinna",
-     "De är för dyra att tömma"
+     "Man behöver inte sortera",
+     "Inga sopbilar behöver köra in mellan husen",
+     "Soporna försvinner helt",
+     "Det blir billigare mat"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… många har stängts eftersom de luktar och kan börja brinna.",
-    "explanationJa": "においがして、{火事|かじ}になるおそれがあるからです。"
+    "correctIndex": 1,
+    "explanationSv": "I vissa områden finns till och med sopsug: påsen sugs med luft genom rör under marken till en station långt bort, så att inga sopbilar behöver köra in mellan husen.",
+    "explanationJa": "ごみ{真空|しんくう}{輸送|ゆそう}システムがあれば、{収集車|しゅうしゅうしゃ}が{建物|たてもの}の{間|あいだ}に{入|はい}ってくる{必要|ひつよう}がありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur kommer soppåsarna bort i det nya bostadsområdet?",
+    "focus": "usage",
+    "promptSv": "Vad gör en ingenjör som dimensionerar ett rör?",
     "options": [
-     "Sopbilen hämtar dem varje dag",
-     "De sugs genom rör under marken",
-     "De boende kör dem till återvinningscentralen",
-     "De läggs i fyrfackskärl"
+     "Lagar ett gammalt rör",
+     "Gräver ner röret",
+     "Målar röret",
+     "Bestämmer hur stort röret ska vara"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… påsarna sugs genom rör under marken till en station en bit bort.",
-    "explanationJa": "{地下|ちか}の{管|くだ}を{通|とお}って{吸|す}い{出|だ}されます。"
+    "correctIndex": 3,
+    "explanationSv": "Ingenjörerna måste dimensionera rören, alltså bestämma hur stora de ska vara för att klara de regn man räknar med.",
+    "explanationJa": "「dimensionera」とは、どれくらいの{大|おお}きさにするかを{決|き}めることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Värmen från avfallsförbränningen går ut i fjärrvärmenätet.",
-    "correct": true,
-    "explanationSv": "Där sker avfallsförbränningen, och värmen går ut i fjärrvärmenätet.",
-    "explanationJa": "ごみを{燃|も}やした{熱|ねつ}は{地域暖房|ちいきだんぼう}{網|もう}に{送|おく}られます。"
+    "statementSv": "Ett fördröjningsmagasin släpper ut allt vatten på en gång.",
+    "correct": false,
+    "explanationSv": "Under parkeringar och parker bygger man fördröjningsmagasin, där vattnet samlas vid ett skyfall och sedan släpps ut lite i taget.",
+    "explanationJa": "{雨水貯留施設|うすいちょりゅうしせつ}は、{水|みず}を{少|すこ}しずつ{流|なが}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man måste betala för sakerna i hallen för återbruk.",
-    "correct": false,
-    "explanationSv": "Där lämnar folk möbler, cyklar och leksaker som andra kan hämta gratis.",
-    "explanationJa": "{物|もの}は{無料|むりょう}で{持|も}ち{帰|かえ}れます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sedan den 1 januari 2024 ska alla kommuner erbjuda hushållen separat insamling av matavfall.",
-    "source": "Naturvårdsverket",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "statementSv": "Kraftigare regn gör det svårare för gamla rör att ta hand om vattnet.",
+    "correct": true,
+    "explanationSv": "Men regnen har blivit kraftigare, och då räcker rören inte alltid.",
+    "explanationJa": "{雨|あめ}が{強|つよ}くなったので、{古|ふる}い{管|くだ}では{足|た}りないことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om sopor och sortering där ni bor och om vad som händer med avfallet.",
+  "scenarioSv": "Ni pratar om sopor, sortering och regn i staden.",
   "discussionPoints": [
-   "Hur sorterar du soporna hemma? Är det lätt eller svårt?",
-   "Har du sopnedkast, underjordsbehållare eller sopsug där du bor?",
-   "Har du lämnat eller hittat något på ett återbruk?",
-   "Hur skiljer sig sophanteringen i Japan från den i Sverige?"
+   "Hur slänger du soporna där du bor?",
+   "Vilket steg i avfallstrappan tycker du är svårast att följa i vardagen?",
+   "Har du varit med om ett skyfall i en stad? Vad hände?",
+   "Hur tar man hand om sopor i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2
