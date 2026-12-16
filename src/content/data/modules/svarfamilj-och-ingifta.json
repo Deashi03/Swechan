@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.svarfamilj-och-ingifta",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Svärfamilj och ingifta",
- "titleJa": "{義理|ぎり}の{家族|かぞく}",
- "descriptionSv": "Lär dig prata om att träffa en partners föräldrar för första gången och om de nya släktingar som man får när man gifter sig.",
- "descriptionJa": "パートナーの{両親|りょうしん}に{初|はじ}めて{会|あ}うことや、{結婚|けっこん}して{新|あたら}しくできる{親戚|しんせき}について{話|はな}せるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Möta svärfamiljen",
+ "titleJa": "{義理|ぎり}の{家族|かぞく}に{会|あ}う",
+ "descriptionSv": "Lär dig berätta om din partners familj, vad familjemedlemmarna kallas och hur det är att träffa dem första gången.",
+ "descriptionJa": "パートナーの{家族|かぞく}について{話|はな}し、それぞれの{呼|よ}び{方|かた}や、{初|はじ}めて{会|あ}うときの{様子|ようす}を{説明|せつめい}できるようになります。",
  "categoryId": "R02-A04-T01",
  "tags": [
+  "vardag",
   "familj",
-  "svärfamilj",
   "äktenskap"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.karlek-och-att-gora-slut"
+ ],
  "related": [],
  "recommendedOrder": 1000.5082,
  "words": [
@@ -60,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Att träffa föräldrarna",
+  "titleSv": "Första mötet med svärfamiljen",
   "paragraphs": [
-   "När Aiko och Erik hade varit tillsammans ett halvår var det dags att träffa föräldrarna. Aiko var nervös. Erik presenterade henne för sin mamma och pappa en söndag.",
-   "Hans mamma skrattade och sa att Erik alltid hade varit en svärmorsdröm. Föräldrarna välkomnade Aiko med kaffe och kanelbullar, och hon kände att hon kunde bli en del av familjen.",
-   "Två år senare gifte de sig. Nu har Aiko en svärfamilj i Sverige. Hennes svärföräldrar bor i Uppsala. Hennes svärmor lagar svensk mat åt henne, och hennes svärfar vill lära sig japanska ord.",
-   "För Eriks föräldrar är Aiko deras svärdotter, och Erik är svärson till Aikos föräldrar i Osaka. Eriks bror är Aikos svåger, och hans fru är Aikos svägerska.",
-   "På bröllopet höll Eriks pappa ett tal: – Jag vill välkomna min sons maka, sa han. Erik skämtade och kallade sig själv Aikos äkta make. Aiko är ingift i familjen, men ingen tänker på det. Hon gifte in sig i en familj som tycker mycket om henne."
+   "Mia frågar en kväll hur mamma och pappa träffades. Aiko skrattar och berättar om den första gången hon skulle träffa föräldrarna till Erik. Det var för femton år sedan, i ett hus utanför Västerås.",
+   "– Jag var mycket nervös, säger Aiko. Jag visste inte om jag skulle ta av mig skorna eller ge dem en present. Men Eriks föräldrar välkomnade mig med en stor kram. Svärmor hade bakat en kaka, och svärfar visade mig sin trädgård.",
+   "Senare berättade Eriks mamma att hon först hade varit lite orolig. – Erik är ingen svärmorsdröm, sa hon och skrattade. Han är för stökig. Men du är perfekt för honom.",
+   "Två år senare gifte sig Aiko och Erik. Nu fick Aiko bli en del av Eriks familj. För Eriks föräldrar är Aiko deras svärdotter, och Erik är svärson till Aikos föräldrar i Osaka.",
+   "– Är det svårt att ha en svärfamilj i ett annat land? frågar Mia. – Lite, säger Aiko. Men mina svärföräldrar har alltid varit snälla mot mig. Och mina föräldrar tycker mycket om Erik, fast de bara kan prata engelska med honom."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge hade Aiko och Erik varit tillsammans när hon träffade föräldrarna?",
+    "promptSv": "Var bodde Eriks föräldrar?",
     "options": [
-     "Ett halvår",
-     "Två år",
-     "En vecka",
-     "Tio år"
+     "I Osaka",
+     "Utanför Västerås",
+     "I Stockholm",
+     "I Malmö"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… varit tillsammans ett halvår …",
-    "explanationJa": "{半年|はんとし}です。"
+    "correctIndex": 1,
+    "explanationSv": "Det var för femton år sedan, i ett hus utanför Västerås.",
+    "explanationJa": "エリックの{両親|りょうしん}はヴェステロースの{近|ちか}くの{家|いえ}に{住|す}んでいました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad bjöd föräldrarna på?",
+    "promptSv": "Hur tog Eriks föräldrar emot Aiko?",
     "options": [
-     "Te och smörgåsar",
-     "Middag och vin",
-     "Kaffe och kanelbullar",
-     "Glass"
+     "Med en stor kram",
+     "Med ett långt tal",
+     "Med en present",
+     "Med en middag på restaurang"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Föräldrarna välkomnade Aiko med kaffe och kanelbullar …",
-    "explanationJa": "コーヒーとシナモンロールです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Aikos svärföräldrar bor i Osaka.",
-    "correct": false,
-    "explanationSv": "Hennes svärföräldrar bor i Uppsala.",
-    "explanationJa": "ウプサラに{住|す}んでいます。"
+    "correctIndex": 0,
+    "explanationSv": "Men Eriks föräldrar välkomnade mig med en stor kram.",
+    "explanationJa": "エリックの{両親|りょうしん}は{大|おお}きなハグでアイコを{迎|むか}えました。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem är Aikos svåger?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad menar Eriks mamma med att Erik ”är ingen svärmorsdröm”?",
     "options": [
-     "Eriks bror",
-     "Eriks pappa",
-     "Aikos pappa",
-     "Eriks kusin"
+     "Han är inte en perfekt person att gifta sig med.",
+     "Han tycker inte om sin mamma.",
+     "Han drömmer mycket på natten.",
+     "Han vill inte gifta sig."
     ],
     "correctIndex": 0,
-    "explanationSv": "Eriks bror är Aikos svåger …",
-    "explanationJa": "エリックのお{兄|にい}さんです。"
+    "explanationSv": "– Erik är ingen svärmorsdröm, sa hon och skrattade.",
+    "explanationJa": "エリックのお{母|かあ}さんは{冗談|じょうだん}で、エリックは{親|おや}が{喜|よろこ}ぶ{理想|りそう}の{結婚相手|けっこんあいて}ではないと{言|い}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Erik är svärson till Aikos föräldrar.",
+    "correct": true,
+    "explanationSv": "För Eriks föräldrar är Aiko deras svärdotter, och Erik är svärson till Aikos föräldrar i Osaka.",
+    "explanationJa": "エリックは、{大阪|おおさか}にいるアイコの{両親|りょうしん}の{義理|ぎり}の{息子|むすこ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Eriks familj tycker om Aiko.",
-    "correct": true,
-    "explanationSv": "Hon gifte in sig i en familj som tycker mycket om henne.",
-    "explanationJa": "{家族|かぞく}はアイコのことが{大好|だいす}きです。"
+    "statementSv": "Aikos föräldrar och Erik pratar japanska med varandra.",
+    "correct": false,
+    "explanationSv": "Och mina föräldrar tycker mycket om Erik, fast de bara kan prata engelska med honom.",
+    "explanationJa": "アイコの{両親|りょうしん}とエリックは{英語|えいご}でしか{話|はな}せません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om svärfamiljer.",
+  "scenarioSv": "Ni pratar om att träffa en partners familj.",
   "discussionPoints": [
-   "Hur var det när du träffade din partners föräldrar för första gången?",
-   "Vad betyder svärmorsdröm, tycker du?",
-   "Hur är relationen mellan svärföräldrar och barn i ditt land?",
-   "Vad är viktigt för att trivas i en ny familj?"
+   "Hur kändes det första gången du träffade en partners föräldrar, eller hur tror du att det skulle kännas?",
+   "Vad tar man med sig när man hälsar på en svärfamilj i Japan och i Sverige?",
+   "Vad gör en person till en svärmorsdröm, tycker du?",
+   "Hur kan man göra det lättare för en ny person att bli en del av familjen?"
   ]
- }
+ },
+ "standard": 2
 }
