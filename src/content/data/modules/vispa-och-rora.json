@@ -1,17 +1,21 @@
 {
  "id": "m.vispa-och-rora",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Vispa och röra",
- "titleJa": "{泡立|あわだ}てる・{混|ま}ぜる",
- "descriptionSv": "Hur man säger att man blandar mat för hand eller med maskin, och hur smeten och grädden ska bli.",
- "descriptionJa": "{手|て}や{機械|きかい}で{材料|ざいりょう}を{混|ま}ぜるときの{言|い}い{方|かた}と、{生地|きじ}やクリームの{仕上|しあ}がりを{表|あらわ}す{言葉|ことば}を{学|まな}びます。",
+ "titleJa": "{泡立|あわだ}てる・かき{混|ま}ぜる",
+ "descriptionSv": "Lär dig förklara hur man gör när man bakar: vispa, röra och kavla, och vilka saker man använder i köket.",
+ "descriptionJa": "お{菓子|かし}を{作|つく}るときに、{泡立|あわだ}てる、かき{混|ま}ぜる、めん{棒|ぼう}でのばすといった{作業|さぎょう}や、{台所|だいどころ}で{使|つか}う{道具|どうぐ}について{説明|せつめい}できるようになります。",
  "categoryId": "R01-A02-T03",
  "tags": [
-  "mat"
+  "mat",
+  "bakning",
+  "köket"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.naringsamnen-och-kost"
+ ],
  "related": [],
  "recommendedOrder": 5.5077,
  "words": [
@@ -57,96 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Våffeldagen",
+  "titleSv": "En tårta till Kenji",
   "paragraphs": [
-   "Den 25 mars är det våffeldagen i Sverige. Aiko och Erik bjuder sina vänner på våfflor.",
-   "Erik gör smeten. Han rör ihop mjöl, mjölk och ägg i en stor skål. ”Det blir klumpar!” säger Aiko. ”Ingen fara”, säger Erik. Han vispar med en visp tills smeten är helt jämn.",
-   "Aiko vispar vispgrädde. Med en vanlig visp tar det lång tid. Med elvispen går det fort, och grädden blir fluffig.",
-   "Av äggvitorna som blev över gör Aiko maränger. ”Vispa tills det blir ett fast skum”, står det i receptet. Sedan torkar de i ugnen.",
-   "Hennes vän Yuki dricker inte kaffe. Aiko gör en smoothie i mixern i stället. Hon mixar banan, blåbär och mjölk.",
-   "Erik tar upp smeten med en slev och häller den i våffeljärnet. Snart sitter alla vid bordet och äter våfflor med sylt och grädde."
+   "Kenji fyller trettio år på lördag, och Sara vill baka en tårta med jordgubbar. Hon vill också göra små kakor till kaffet.",
+   "Först gör hon själva kakan. Hon vispar ägg och socker. Med en vanlig visp tar det lång tid, så hon tar fram elvispen. Efter några minuter är smeten ljus och fluffig.",
+   "Sedan gör hon en kräm i en kastrull. Hon rör hela tiden med en slev, så att krämen inte bränns och blir jämn.",
+   "När kakan har blivit kall vispar hon vispgrädde. Hon lägger krämen, vispgrädden och jordgubbarna på kakan.",
+   "Sedan gör hon en deg till de små kakorna. Hon lägger den på bordet och kavlar ut den med kaveln, tills den är tunn. Det är svårare än hon trodde.",
+   "När Kenji kommer hem på kvällen står tårtan på bordet. – Har du gjort den själv? frågar han. – Ja, svarar Sara. Men nästa år köper vi den nog."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När är våffeldagen?",
+    "promptSv": "Vad vill Sara göra till kaffet?",
     "options": [
-     "Den fjärde oktober",
-     "På midsommar",
-     "Den 25 mars",
-     "På jul"
+     "En tårta med choklad",
+     "Bröd",
+     "Små kakor",
+     "Ingenting"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den 25 mars är det våffeldagen i Sverige.",
-    "explanationJa": "3{月|がつ}25{日|にち}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför vispar Erik smeten?",
-    "options": [
-     "Det är klumpar i den, och den ska bli jämn.",
-     "Den är för tunn.",
-     "Den ska bli kall.",
-     "Den ska bli varm."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko ser klumpar, och Erik vispar tills smeten är jämn.",
-    "explanationJa": "だまがあったので、なめらかになるまで{混|ま}ぜます。"
+    "explanationSv": "Hon vill också göra små kakor till kaffet.",
+    "explanationJa": "サラはコーヒーに{合|あ}う{小|ちい}さなクッキーも{作|つく}りたいと{思|おも}っています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Det går snabbare att vispa grädde med elvisp.",
-    "correct": true,
-    "explanationSv": "Med en vanlig visp tar det lång tid, med elvispen går det fort.",
-    "explanationJa": "ハンドミキサーのほうが{速|はや}いです。"
+    "statementSv": "Sara vispar ägg och socker med en vanlig visp hela tiden.",
+    "correct": false,
+    "explanationSv": "Med en vanlig visp tar det lång tid, så hon tar fram elvispen.",
+    "explanationJa": "ふつうの{泡立|あわだ}て{器|き}では{時間|じかん}がかかるので、ハンドミキサーを{使|つか}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför rör Sara hela tiden i krämen?",
+    "options": [
+     "Så att den blir kall",
+     "Så att den inte bränns och blir jämn",
+     "Så att den blir fluffig",
+     "Så att den blir grön"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon rör hela tiden med en slev, så att krämen inte bränns och blir jämn.",
+    "explanationJa": "{焦|こ}げないように、そしてなめらかになるように、ずっとかき{混|ま}ぜます。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Aiko av äggvitorna som blev över?",
+    "promptSv": "Vad använder Sara för att göra degen tunn?",
     "options": [
-     "En smoothie",
-     "Maränger",
-     "Våfflor",
-     "Grädde"
+     "En slev",
+     "En visp",
+     "En kavel",
+     "En elvisp"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Av äggvitorna gör hon maränger.",
-    "explanationJa": "{残|のこ}った{卵白|らんぱく}でメレンゲを{作|つく}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Hon lägger den på bordet och kavlar ut den med kaveln, tills den är tunn.",
+    "explanationJa": "サラはめん{棒|ぼう}で{生地|きじ}を{薄|うす}くのばします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yuki får något annat att dricka än de andra.",
+    "statementSv": "Det var mycket arbete att göra tårtan.",
     "correct": true,
-    "explanationSv": "Yuki dricker inte kaffe, så Aiko gör en smoothie till henne.",
-    "explanationJa": "ユキはコーヒーを{飲|の}まないので、スムージーをもらいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Våffeldagen firas den 25 mars. Namnet kommer av Vårfrudagen (Jungfru Marie bebådelsedag), som i talspråk blev ”våffeldagen”.",
-    "source": "Svenska kyrkan, ”Vårfru – Waffel – Vaffer – Våfflor”",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
+    "explanationSv": "Men nästa år köper vi den nog.",
+    "explanationJa": "{手間|てま}がかかったので、サラは「{来年|らいねん}はたぶん{買|か}おう」と{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att vispa, röra och mixa i köket: vilka redskap du har, vad du gör av ägg och grädde, och våfflor och andra söta saker.",
+  "scenarioSv": "Ni pratar om att baka och om tårtor till fest.",
   "discussionPoints": [
-   "Vilka redskap har du i ditt kök: visp, elvisp eller mixer?",
-   "Har du ätit svenska våfflor?",
-   "Vad brukar du göra i mixern?",
-   "Vilka söta saker gör man med vispad grädde i Japan?"
+   "Vilken tårta tycker du bäst om?",
+   "Har du bakat en tårta själv? Hur gick det?",
+   "Vilka saker har du i köket för att baka?",
+   "Vad äter man på en födelsedag i Japan?"
   ]
  },
  "standard": 2
