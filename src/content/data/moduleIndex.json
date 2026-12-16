@@ -47835,18 +47835,20 @@
   {
    "id": "m.polisens-arbetsuppgifter",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Polisens arbetsuppgifter",
-   "titleJa": "{警察|けいさつ}の{仕事|しごと}",
-   "descriptionSv": "Här lär du dig hur man pratar om polisens vardag: vad polisen gör för att förebygga brott och hålla ordning, hur en nykterhetskontroll går till och vad det betyder när polisen omhändertar någon.",
-   "descriptionJa": "ここでは{警察|けいさつ}の{日常|にちじょう}の{仕事|しごと}について{話|はな}す{言葉|ことば}を{学|まな}びます。{犯罪|はんざい}を{防|ふせ}ぎ{秩序|ちつじょ}を{守|まも}るために{警察|けいさつ}が{何|なに}をするか、{飲酒検問|いんしゅけんもん}がどのように{行|おこな}われるか、{警察|けいさつ}が{人|ひと}を{保護|ほご}するとはどういうことかがわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Våld, hot och andra brott",
+   "titleJa": "{暴力|ぼうりょく}・{脅迫|きょうはく}などの{犯罪|はんざい}",
+   "descriptionSv": "Lär dig skilja mellan vanliga brott och förklara vad som gör ett brott grovt.",
+   "descriptionJa": "よくある{犯罪|はんざい}を{区別|くべつ}し、どんなときに{犯罪|はんざい}が{重大|じゅうだい}とされるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
-    "polis"
+    "brott"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vanliga-brottsrubriceringar"
+   ],
    "related": [],
    "recommendedOrder": 1400.5189,
    "words": [
@@ -47895,20 +47897,22 @@
    "bodyFile": "polisens-arbetsuppgifter.json"
   },
   {
-   "id": "m.fo-194",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Polis & brottsutredning, fortsättning 1 (utkast)",
-   "titleJa": "{警察|けいさつ}の{仕事|しごと}",
-   "descriptionSv": "Här lär du dig hur man pratar om polisens vardag: vad polisen gör för att förebygga brott och hålla ordning, hur en nykterhetskontroll går till och vad det betyder när polisen omhändertar någon.",
-   "descriptionJa": "ここでは{警察|けいさつ}の{日常|にちじょう}の{仕事|しごと}について{話|はな}す{言葉|ことば}を{学|まな}びます。{犯罪|はんざい}を{防|ふせ}ぎ{秩序|ちつじょ}を{守|まも}るために{警察|けいさつ}が{何|なに}をするか、{飲酒検問|いんしゅけんもん}がどのように{行|おこな}われるか、{警察|けいさつ}が{人|ひと}を{保護|ほご}するとはどういうことかがわかります。",
+   "id": "m.polisens-arbete-pa-gatan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Polisens arbete på gatan",
+   "titleJa": "{街|まち}での{警察|けいさつ}の{仕事|しごと}",
+   "descriptionSv": "Lär dig beskriva vad polisen gör ute på gatan och hur polisen skyddar människor.",
+   "descriptionJa": "{街|まち}で{警察|けいさつ}が{何|なに}をしているか、また{警察|けいさつ}がどのように{人|ひと}を{守|まも}っているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.polisens-arbetsuppgifter"
+   ],
    "related": [],
    "recommendedOrder": 1400.5194,
    "words": [
@@ -47954,7 +47958,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-194.json"
+   "bodyFile": "polisens-arbete-pa-gatan.json"
   },
   {
    "id": "m.anmalan-och-misstanke",
