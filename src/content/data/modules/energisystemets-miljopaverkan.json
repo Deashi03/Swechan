@@ -1,19 +1,20 @@
 {
  "id": "m.energisystemets-miljopaverkan",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Energisystemets miljöpåverkan",
  "titleJa": "エネルギーシステムの{環境|かんきょう}への{影響|えいきょう}",
- "descriptionSv": "Hur olika sätt att göra el påverkar klimatet och naturen, hur man jämför energikällor under hela livscykeln och hur man kan diskutera vilka avvägningar ett energisystem kräver.",
- "descriptionJa": "{電気|でんき}のさまざまなつくり{方|かた}が{気候|きこう}や{自然|しぜん}にどう{影響|えいきょう}するか、ライフサイクル{全体|ぜんたい}でエネルギー{源|げん}をどう{比|くら}べるか、そしてエネルギーシステムにどんな{兼|か}ね{合|あ}いが{必要|ひつよう}かをどう{話|はな}し{合|あ}うかを{学|まな}びます。",
+ "descriptionSv": "Lär dig jämföra hur olika sätt att göra el och värme påverkar miljön, och förklara varför man behöver se på hela livscykeln.",
+ "descriptionJa": "{電気|でんき}や{熱|ねつ}のさまざまなつくり{方|かた}が{環境|かんきょう}にどう{影響|えいきょう}するかを{比|くら}べ、なぜライフサイクル{全体|ぜんたい}を{見|み}る{必要|ひつよう}があるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T03",
  "tags": [
   "energi",
-  "miljö",
-  "elproduktion"
+  "miljö"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.gasturbiner"
+ ],
  "related": [],
  "recommendedOrder": 3910.6114,
  "words": [
@@ -59,113 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Debatt om elens miljöpåverkan",
+  "titleSv": "Energi och miljö",
   "paragraphs": [
-   "Erik är lärare på ett gymnasium. I dag ska hans klass diskutera hur vårt energisystem påverkar miljön. Han visar ett diagram över Sveriges elmix. Den största delen kommer från vattenkraft, kärnkraft och vindkraft.",
-   "– Svensk el är nästan helt fossilfri, säger Maja. Den ger nästan inga utsläpp av koldioxid. – Men all elproduktion har en miljöpåverkan, svarar Erik. Man måste tänka på hela livscykeln, från gruvan där man tar upp metaller till dess att man ska återvinna allt.",
-   "Oskar tycker att vindkraft är bäst, men Ida håller inte med. – En vindpark är ett stort ingrepp i naturen, säger hon. Man bygger vägar i skogen, och det kan vara dåligt för den biologiska mångfalden. Erik påminner om att vattenkraften också har gjort det svårare för fisken i älvarna.",
-   "Emma berättar att hennes familj har ett elavtal med ursprungsgaranti. – Då vet vi vilken energikälla vår el kommer ifrån, säger hon. Erik förklarar att all el blandas i elnätet, men att garantin visar att lika mycket el har gjorts med till exempel vind. Miljömärkt el har ännu fler krav.",
-   "Till sist säger Erik att ingen energikälla är helt utan problem. Det handlar alltid om en avvägning mellan klimatet, naturen och priset. Sverige vill vara klimatneutralt år 2045, och då behövs mycket mer el."
+   "Ett lands energisystem består av allt som ger energi till människor, hem och företag: kraftverk, ledningar, bränslen och de som använder energin. All energi har någon form av miljöpåverkan. Frågan är hur stor den är och var den syns.",
+   "Elmixen visar hur stor del av elen som kommer från olika energikällor. I Sverige består elmixen mest av vattenkraft, kärnkraft och vindkraft, och nästan all el är fossilfri. I många andra länder kommer en stor del av elen från kol och gas, som ger stora utsläpp av koldioxid.",
+   "Fossilfri el kan ändå påverka naturen. En damm i en älv eller en vindpark med nya vägar i skogen är ingrepp i naturen, och de kan göra att djur och växter försvinner. När man ska bygga ett nytt kraftverk måste man därför jämföra fördelarna med det som går förlorat.",
+   "För att förstå hela miljöpåverkan tittar man på ett kraftverks eller en varas livscykel, alltså alla steg från råvaran till dess att den inte används längre. Ett vindkraftverk ger inga utsläpp när det snurrar, men det har gett utsläpp när stålet och betongen tillverkades. Det är också viktigt om man kan återvinna delarna när verket är för gammalt.",
+   "Ett annat sätt att minska miljöpåverkan är att utnyttja energin bättre. I ett vanligt kraftverk blir mycket av energin värme som går förlorad. I ett kraftvärmeverk tar man vara på den värmen och skickar varmt vatten i rör till husen i staden. Det är vanligt i svenska städer."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar Erik för klassen?",
+    "promptSv": "Vad visar elmixen?",
     "options": [
-     "En film om kol",
-     "En karta över elområden",
-     "Ett diagram över Sveriges elmix",
-     "En elräkning"
+     "Hur mycket el ett hus använder",
+     "Hur stor del av elen som kommer från olika energikällor",
+     "Vad elen kostar",
+     "Var kraftverken ligger"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han visar ett diagram över Sveriges elmix.",
-    "explanationJa": "スウェーデンの{電源構成|でんげんこうせい}のグラフを{見|み}せます。"
+    "correctIndex": 1,
+    "explanationSv": "Elmixen visar hur stor del av elen som kommer från olika energikällor.",
+    "explanationJa": "{電源構成|でんげんこうせい}は、{電気|でんき}のどれだけがどのエネルギー{源|げん}から{来|き}ているかを{示|しめ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad menar Erik med att man måste tänka på hela livscykeln?",
-    "options": [
-     "Man måste tänka på allt från gruvan till återvinningen",
-     "Man ska bara tänka på utsläppen när elen görs",
-     "Man ska byta elavtal varje år",
-     "Man ska bara använda el från vind"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Man måste tänka på hela livscykeln, från gruvan där man tar upp metaller till dess att man ska återvinna allt.",
-    "explanationJa": "{鉱山|こうざん}からリサイクルまで、{全体|ぜんたい}を{考|かんが}えるという{意味|いみ}です。"
+    "focus": "detail",
+    "statementSv": "Nästan all el i Sverige är fossilfri.",
+    "correct": true,
+    "explanationSv": "I Sverige består elmixen mest av vattenkraft, kärnkraft och vindkraft, och nästan all el är fossilfri.",
+    "explanationJa": "スウェーデンの{電気|でんき}は、ほとんどすべて{化石燃料|かせきねんりょう}を{使|つか}わずに{作|つく}られています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför tycker Ida att en vindpark kan vara dålig?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? En ny väg genom skogen är ett stort … i naturen.",
     "options": [
-     "Den ger mycket koldioxid",
-     "Den gör el av kol",
-     "Den är ett stort ingrepp i naturen",
-     "Den är för liten"
+     "ingrepp",
+     "energisystem",
+     "kraftvärmeverk",
+     "elmix"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– En vindpark är ett stort ingrepp i naturen, säger hon.",
-    "explanationJa": "{自然|しぜん}を{大|おお}きく{変|か}えてしまうからです。"
+    "correctIndex": 0,
+    "explanationSv": "En damm i en älv eller en vindpark med nya vägar i skogen är ingrepp i naturen, och de kan göra att djur och växter försvinner.",
+    "explanationJa": "「ingrepp i naturen」は、{人|ひと}が{自然|しぜん}に{手|て}を{加|くわ}えて{変|か}えることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Med ursprungsgaranti kommer exakt samma el från vindkraftverket hem till Emma.",
+    "focus": "inference",
+    "statementSv": "Ett vindkraftverk har ingen miljöpåverkan alls.",
     "correct": false,
-    "explanationSv": "Erik förklarar att all el blandas i elnätet, men att garantin visar att lika mycket el har gjorts med till exempel vind.",
-    "explanationJa": "{電気|でんき}は{送電網|そうでんもう}で{混|ま}ざります。{証明|しょうめい}は{同|おな}じ{量|りょう}がつくられたことを{示|しめ}すだけです。"
+    "explanationSv": "Ett vindkraftverk ger inga utsläpp när det snurrar, men det har gett utsläpp när stålet och betongen tillverkades.",
+    "explanationJa": "{風力発電機|ふうりょくはつでんき}は{回|まわ}っているときは{排出|はいしゅつ}しませんが、{鋼鉄|こうてつ}やコンクリートを{作|つく}るときに{排出|はいしゅつ}があります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tycker att det finns en energikälla som är helt utan problem.",
-    "correct": false,
-    "explanationSv": "Till sist säger Erik att ingen energikälla är helt utan problem.",
-    "explanationJa": "{問題|もんだい}のまったくないエネルギー{源|げん}はない、と{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges elproduktion är nästan helt fossilfri och kommer främst från vattenkraft, kärnkraft och vindkraft.",
-    "source": "Energimyndigheten, Energiläget (elproduktion per kraftslag)",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Energimyndigheten utfärdar ursprungsgarantier för el, en garanti per megawattimme, och elbolag använder dem för att visa varifrån den sålda elen kommer.",
-    "source": "Energimyndigheten, ”Ursprungsgarantier”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Miljömärkningen Bra Miljöval för el ställer fler krav än en ursprungsgaranti, till exempel på hänsyn till naturen.",
-    "source": "Naturskyddsföreningen, ”Bra Miljöval El”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sveriges klimatmål är att senast år 2045 inte ha några nettoutsläpp av växthusgaser.",
-    "source": "Naturvårdsverket, ”Sveriges klimatmål och klimatpolitiska ramverk”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "promptSv": "Varför utnyttjar ett kraftvärmeverk energin bättre än ett vanligt kraftverk?",
+    "options": [
+     "Det använder bara vind",
+     "Det har ingen livscykel",
+     "Det släpper ut mer värme i luften",
+     "Det tar vara på värmen och värmer husen med den"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I ett kraftvärmeverk tar man vara på den värmen och skickar varmt vatten i rör till husen i staden.",
+    "explanationJa": "{熱電併給|ねつでんへいきゅう}プラントでは{廃熱|はいねつ}を{利用|りよう}し、お{湯|ゆ}を{町|まち}の{家|いえ}に{送|おく}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni diskuterar hur elproduktion påverkar klimatet och naturen.",
+  "scenarioSv": "Ni pratar om energi och miljö i Sverige och i Japan.",
   "discussionPoints": [
-   "Vilken energikälla tycker du är bäst för miljön? Varför?",
-   "Vet du vilken elmix ditt elbolag har?",
-   "Vilka ingrepp i naturen tycker du är okej för att få mer el?",
-   "Skulle du betala mer för miljömärkt el?"
+   "Vet du hur elmixen ser ut i Japan?",
+   "Vilken energikälla tycker du att man borde bygga mer av? Varför?",
+   "Vad gör du själv för att minska din miljöpåverkan?",
+   "Är det viktigare att skydda naturen eller att få billig el?"
   ]
  },
  "standard": 2
