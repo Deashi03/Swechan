@@ -1,18 +1,20 @@
 {
  "id": "m.bevisvardering",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Bevisvärdering",
  "titleJa": "{証拠評価|しょうこひょうか}",
- "descriptionSv": "Här lär du dig hur en domstol bedömer bevis i ett brottmål. Du får veta vem som måste bevisa något, hur säker domstolen måste vara för att döma och hur man väger vittnesmål mot teknisk bevisning.",
- "descriptionJa": "ここでは、{刑事事件|けいじじけん}で{裁判所|さいばんしょ}が{証拠|しょうこ}をどのように{評価|ひょうか}するかを{学|まな}びます。{誰|だれ}が{証明|しょうめい}しなければならないのか、{有罪|ゆうざい}にするには{裁判所|さいばんしょ}がどれほど{確信|かくしん}していなければならないのか、そして{証言|しょうげん}と{科学的証拠|かがくてきしょうこ}をどう{比|くら}べるかがわかります。",
+ "descriptionSv": "Lär dig förstå hur en svensk domstol bedömer bevis, vem som måste visa vad och vad man kan göra om man inte är nöjd med domen.",
+ "descriptionJa": "スウェーデンの{裁判所|さいばんしょ}が{証拠|しょうこ}をどう{評価|ひょうか}するか、{誰|だれ}が{何|なに}を{証明|しょうめい}しなければならないか、{判決|はんけつ}に{不満|ふまん}があるときに{何|なに}ができるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T04",
  "tags": [
-  "juridik",
-  "domstol"
+  "samhälle",
+  "rättsväsende"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.dom-och-overklagande"
+ ],
  "related": [],
  "recommendedOrder": 1400.6154999999999,
  "words": [
@@ -58,13 +60,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Ord mot ord",
+  "titleSv": "Hur domstolen väger bevisen",
   "paragraphs": [
-   "Domaren Karin håller en kurs för nya nämndemän. – I Sverige har vi fri bevisprövning, säger hon. Det betyder att ni själva får bedöma hur mycket varje bevis är värt. Men ni måste kunna förklara varför ni tror på det ena och inte på det andra.",
-   "– Kom ihåg att åklagaren har bevisbördan. Den tilltalade behöver inte bevisa något. För att döma måste det vara ställt utom rimligt tvivel att personen är skyldig. Finns det ett rimligt tvivel, ska ni fria.",
-   "Sedan tar Karin ett exempel. En kvinna säger att hennes före detta pojkvän slog henne. Han förnekar det. Det står ord mot ord, och ingen annan såg vad som hände. – Hur gör vi då? frågar en nämndeman.",
-   "– Vi tittar på stödbevisning, svarar Karin. Finns det ett rättsintyg om skadorna? Skickade hon ett sms till en vän samma kväll? En sakkunnig kan också berätta om skadorna passar ihop med hennes berättelse. Teknisk bevisning, som dna-spår eller bilder i mobilen, kan också ha stort bevisvärde.",
-   "– Vi frågar oss också om personerna är trovärdiga och om berättelserna är tillförlitliga. Är de motstridiga, eller passar de ihop? Till sist gör vi en samlad bedömning av all bevisning. Det är det som är bevisvärdering."
+   "I ett brottmål har åklagaren bevisbördan. Det betyder att det är åklagaren som måste visa att den tilltalade är skyldig. Den tilltalade behöver inte visa att hon eller han är oskyldig. Kravet är högt: det ska vara ställt utom rimligt tvivel att personen har gjort brottet. Det räcker inte att det verkar sannolikt.",
+   "I Sverige gäller fri bevisprövning. Parterna får lägga fram nästan vilka bevis som helst, till exempel vittnen, filmer, sms och fotografier. Det finns inga fasta regler om vad varje bevis är värt, och man behöver till exempel inte två vittnen. Domstolen bestämmer själv.",
+   "Den här delen av arbetet kallas bevisvärdering. Domstolen går igenom bevisen ett och ett och sedan tillsammans. Olika bevis har olika bevisvärde. En tydlig film från platsen kan ha högt bevisvärde. Något som ett vittne bara har hört från någon annan har oftast lågt bevisvärde. Domstolen frågar sig också om ett vittne kunde se bra och om berättelsen passar ihop med andra bevis.",
+   "Om bevisen räcker blir det en fällande dom. Om de inte räcker blir det en friande dom. I domskälen förklarar domstolen hur den har tänkt, så att parterna kan förstå varför det blev som det blev.",
+   "Den som inte vill nöja sig med domen kan skicka in ett överklagande inom tre veckor. Både den tilltalade och åklagaren kan överklaga. I vissa mål prövar hovrätten bara målet om den ger prövningstillstånd, till exempel när någon bara har dömts till böter. Högsta domstolen ger prövningstillstånd i mycket få mål."
   ],
   "questions": [
    {
@@ -74,97 +76,71 @@
     "promptSv": "Vem har bevisbördan i ett brottmål?",
     "options": [
      "Den tilltalade",
-     "Nämndemännen",
+     "Domstolen",
      "Åklagaren",
-     "Vittnet"
+     "Vittnena"
     ],
     "correctIndex": 2,
-    "explanationSv": "– Kom ihåg att åklagaren har bevisbördan.",
-    "explanationJa": "{立証責任|りっしょうせきにん}は{検察官|けんさつかん}にあります。"
+    "explanationSv": "I ett brottmål har åklagaren bevisbördan.",
+    "explanationJa": "{刑事事件|けいじじけん}では{検察官|けんさつかん}に{立証責任|りっしょうせきにん}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att det står ord mot ord?",
-    "options": [
-     "Båda säger samma sak",
-     "Den tilltalade erkänner",
-     "Det finns många vittnen",
-     "Två personer berättar olika och ingen annan såg något"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det står ord mot ord, och ingen annan såg vad som hände.",
-    "explanationJa": "{二人|ふたり}の{話|はなし}が{違|ちが}い、ほかに{見|み}た{人|ひと}がいないことです。"
+    "focus": "detail",
+    "statementSv": "Det måste finnas två vittnen för att någon ska kunna dömas.",
+    "correct": false,
+    "explanationSv": "Det finns inga fasta regler om vad varje bevis är värt, och man behöver till exempel inte två vittnen.",
+    "explanationJa": "{証拠|しょうこ}の{価値|かち}についての{決|き}まった{規則|きそく}はなく、{例|たと}えば{証人|しょうにん}が{二人|ふたり}{必要|ひつよう}ということもありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför letar domstolen efter stödbevisning?",
+    "focus": "usage",
+    "promptSv": "Ett vittne har bara hört talas om brottet från en granne. Vad har vittnets berättelse troligen?",
     "options": [
-     "För att stärka eller försvaga en berättelse när det står ord mot ord",
-     "För att slippa höra vittnen",
-     "För att åklagaren inte har bevisbördan",
-     "För att nämndemännen ska få gå hem"
+     "Lågt bevisvärde",
+     "Högt bevisvärde",
+     "Bevisbörda",
+     "Prövningstillstånd"
     ],
     "correctIndex": 0,
-    "explanationSv": "– Vi tittar på stödbevisning, svarar Karin.",
-    "explanationJa": "{言|い}い{分|ぶん}が{食|く}い{違|ちが}うとき、{話|はなし}を{裏付|うらづ}けるものを{探|さが}すからです。"
+    "explanationSv": "Något som ett vittne bara har hört från någon annan har oftast lågt bevisvärde.",
+    "explanationJa": "{証人|しょうにん}がほかの{人|ひと}から{聞|き}いただけのことは、ふつう{証明力|しょうめいりょく}が{低|ひく}いです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den tilltalade måste bevisa att han är oskyldig.",
-    "correct": false,
-    "explanationSv": "Den tilltalade behöver inte bevisa något.",
-    "explanationJa": "{被告人|ひこくにん}が{無実|むじつ}を{証明|しょうめい}する{必要|ひつよう}はありません。"
+    "focus": "inference",
+    "statementSv": "Även om det är sannolikt att den tilltalade är skyldig, kan domen bli friande.",
+    "correct": true,
+    "explanationSv": "Det räcker inte att det verkar sannolikt.",
+    "explanationJa": "ありそうだというだけでは{足|た}りません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Om nämndemännen har ett rimligt tvivel om att mannen är skyldig, ska han inte dömas.",
-    "correct": true,
-    "explanationSv": "Finns det ett rimligt tvivel, ska ni fria.",
-    "explanationJa": "{合理的|ごうりてき}な{疑|うたが}いがあれば、{無罪|むざい}にしなければなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Rätten ska efter samvetsgrann prövning av allt som har förekommit avgöra vad som är bevisat (fri bevisprövning).",
-    "source": "Rättegångsbalken 35 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I brottmål har åklagaren bevisbördan, och för en fällande dom krävs enligt Högsta domstolens praxis att det är ställt utom rimligt tvivel att den tilltalade har begått gärningen.",
-    "source": "domstol.se; Europakonventionen artikel 6.2",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Domstolen kan anlita sakkunniga när det behövs särskild fackkunskap.",
-    "source": "Rättegångsbalken 40 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rättsintyg utfärdas av läkare på begäran av undersökningsledare, åklagare eller domstol och beskriver skador hos en målsägande eller misstänkt.",
-    "source": "Lag (2005:225) om rättsintyg i anledning av brott",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför skriver domstolen domskäl?",
+    "options": [
+     "Så att parterna förstår hur den har tänkt",
+     "Så att domen blir längre",
+     "För att åklagaren har bevisbördan",
+     "För att alla mål ska överklagas"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I domskälen förklarar domstolen hur den har tänkt, så att parterna kan förstå varför det blev som det blev.",
+    "explanationJa": "{判決理由|はんけつりゆう}で{考|かんが}え{方|かた}を{説明|せつめい}するので、{当事者|とうじしゃ}は{結果|けっか}の{理由|りゆう}を{理解|りかい}できます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur en domstol värderar bevis.",
+  "scenarioSv": "Ni pratar om bevis och om hur säker en domstol måste vara.",
   "discussionPoints": [
-   "Vilka bevis tror du är mest tillförlitliga: vittnen eller teknisk bevisning?",
-   "Vad gör det svårt att döma när det står ord mot ord?",
-   "Är kravet ”utom rimligt tvivel” för högt, för lågt eller lagom?",
-   "Kan man vara trovärdig och ändå minnas fel? Ge ett exempel."
+   "Vilka bevis tycker du har högst bevisvärde? Varför?",
+   "Är det rätt att en person ska frias om det inte är ställt utom rimligt tvivel att hon är skyldig?",
+   "Vad kan få ett vittne att minnas fel?",
+   "Skulle du nöja dig med en dom som du tyckte var fel, eller överklaga?"
   ]
  },
  "standard": 2
