@@ -1,18 +1,20 @@
 {
  "id": "m.mikroskopiska-svampar",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Mikroskopiska svampar",
- "titleJa": "{微小|びしょう}な{菌類|きんるい}",
- "descriptionSv": "Lär dig om svampar som bara syns i mikroskop, till exempel jästsvampar som får degen att jäsa, mögel på mat och i ost, och svampar som ger fotsvamp och nagelsvamp.",
- "descriptionJa": "{顕微鏡|けんびきょう}でしか{見|み}えない{菌類|きんるい}について{学|まな}びます。たとえば、パンの{生地|きじ}を{発酵|はっこう}させる{酵母菌|こうぼきん}、{食|た}べ{物|もの}やチーズのカビ、そして{水虫|みずむし}や{爪水虫|つめみずむし}を{起|お}こす{菌|きん}です。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Mikroliv från djuphav till surdeg",
+ "titleJa": "{深海|しんかい}からサワー{種|だね}までの{微生物|びせいぶつ}",
+ "descriptionSv": "Lär dig beskriva miljöer där små organismer kan leva, från salta sjöar till magen hos en ko, och förklara hur svampar används när man bakar.",
+ "descriptionJa": "{塩|しお}の{多|おお}い{湖|みずうみ}から{牛|うし}の{胃|い}まで、{小|ちい}さな{生物|せいぶつ}がすめる{環境|かんきょう}を{説明|せつめい}し、パンを{焼|や}くときに{菌類|きんるい}がどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
-  "mikrobiologi"
+  "mikroorganismer"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.arkeer"
+ ],
  "related": [],
  "recommendedOrder": 3510.6249,
  "words": [
@@ -58,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Svampar i köket",
+  "titleSv": "Liv där ingen tror att det går",
   "paragraphs": [
-   "Sofia bakar bröd med sin surdeg. Hennes japanska kollega Kenji är på besök. – Vad är det som gör att degen jäser? frågar Kenji. – Det är svampar, svarar Sofia. Kenji skrattar: – Svampar? Som i skogen?",
-   "Sofia förklarar att svamparna är en egen grupp av liv. De är varken växter eller djur, och många av dem är mikroskopiska. Jästen man bakar med består av jästsvampar. De är encelliga och äter socker. Vid jäsningen gör de koldioxid, som får degen att bli stor.",
-   "Sedan tar Sofia fram ett gammalt bröd ur skåpet. Det har möglat. – Mögel är också svampar, säger hon. Möglet växer med långa svamptrådar inne i brödet. De gröna prickarna består av miljontals sporer. Man ska inte äta mat som är möglig.",
-   "Men vissa mögel kan man äta. Till det nybakade brödet bjuder Sofia på blåmögelost. Kenji tycker att den luktar konstigt men smakar gott.",
-   "Svampar kan också växa på kroppen. Kenji berättar att han fick fotsvamp efter ett besök på simhallen förra året. Det kliade mellan tårna. Hans pappa har nagelsvamp. – Och i trädgården har mina rosor mjöldagg, säger Sofia. Svampar finns överallt!"
+   "Mikroorganismer finns nästan överallt på jorden, också på ställen där andra organismer inte kan leva. Ett exempel är en saltsjö i öknen. Där är salthalten ibland tio gånger högre än i havet, men vissa arkéer trivs ändå. De kan till och med färga vattnet rosa.",
+   "Ett annat exempel är djuphavet. Flera tusen meter under ytan är det helt mörkt och mycket kallt. Ändå lever där bakterier och arkéer, särskilt runt heta källor på botten. De får sin energi från ämnen i vattnet och inte från solen.",
+   "Man behöver inte resa långt för att hitta sådana miljöer. På botten av en myr är leran syrefri, eftersom vattnet stänger ute luften. Där lever arkéer som gör metan. Samma sak händer i magen hos idisslare, som kor och får. Den första och största delen av deras mage heter våm. I våmmen bryter bakterier, svampar och arkéer ner gräset, och kon rapar ut metan.",
+   "I biologin är en svamp inte bara det man plockar i skogen. Svamparna är en egen stor grupp av liv, och många av dem är så små att man bara kan se dem i mikroskop. En jästsvamp består till exempel av en enda cell. Den äter socker och gör koldioxid och alkohol.",
+   "Det har människor utnyttjat i tusentals år. I en surdeg lever vilda jästsvampar tillsammans med mjölksyrabakterier. Jästsvamparna gör koldioxid, som får degen att växa, och bakterierna ger brödet den lite sura smaken. Den som bakar med surdeg måste mata den med nytt mjöl och vatten, så att organismerna i den hålls vid liv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför blir degen stor?",
-    "options": [
-     "Sofia lägger i mer mjöl",
-     "Degen blir varm i ugnen",
-     "Jästsvamparna gör koldioxid",
-     "Möglet växer i den"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Vid jäsningen gör de koldioxid, som får degen att bli stor.",
-    "explanationJa": "{酵母菌|こうぼきん}が{二酸化炭素|にさんかたんそ}を{作|つく}るからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är de gröna prickarna på det gamla brödet?",
+    "promptSv": "Hur hög kan salthalten vara i en saltsjö i öknen?",
     "options": [
-     "Sporer",
-     "Jästsvampar",
-     "Socker",
-     "Bakteriekolonier"
+     "Tio gånger högre än i havet",
+     "Lika hög som i havet",
+     "Lägre än i havet",
+     "Hälften så hög som i havet"
     ],
     "correctIndex": 0,
-    "explanationSv": "De gröna prickarna består av miljontals sporer.",
-    "explanationJa": "{緑色|みどりいろ}の{点|てん}は、{何百万|なんびゃくまん}もの{胞子|ほうし}でできています。"
+    "explanationSv": "Där är salthalten ibland tio gånger högre än i havet, men vissa arkéer trivs ändå.",
+    "explanationJa": "{塩湖|えんこ}の{塩分濃度|えんぶんのうど}は、{海|うみ}の10{倍|ばい}になることがあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Organismerna i djuphavet får sin energi från solljus.",
+    "correct": false,
+    "explanationSv": "De får sin energi från ämnen i vattnet och inte från solen.",
+    "explanationJa": "{深海|しんかい}の{生物|せいぶつ}は、{太陽|たいよう}ではなく{水|みず}の{中|なか}の{物質|ぶっしつ}からエネルギーを{得|え}ています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att brödet har möglat?",
+    "promptSv": "Varför är leran på botten av en myr syrefri?",
     "options": [
-     "Det har blivit hårt",
-     "Det har jäst",
-     "Det har bränts",
-     "Det har fått mögel"
+     "Arkéerna äter syret",
+     "Vattnet stänger ute luften",
+     "Det är för kallt",
+     "Det finns för mycket salt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det har möglat. – Mögel är också svampar …",
-    "explanationJa": "カビが{生|は}えたという{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "På botten av en myr är leran syrefri, eftersom vattnet stänger ute luften.",
+    "explanationJa": "{水|みず}が{空気|くうき}を{遮|さえぎ}るので、{湿原|しつげん}の{底|そこ}の{泥|どろ}には{酸素|さんそ}がありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Svampar är ett slags växter.",
-    "correct": false,
-    "explanationSv": "De är varken växter eller djur …",
-    "explanationJa": "{菌類|きんるい}は{植物|しょくぶつ}でも{動物|どうぶつ}でもありません。"
+    "promptSv": "Vad heter den första och största delen av magen hos idisslare?",
+    "options": [
+     "Myr",
+     "Surdeg",
+     "Våm",
+     "Tarm"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den första och största delen av deras mage heter våm.",
+    "explanationJa": "{反芻動物|はんすうどうぶつ}の{胃|い}の{最初|さいしょ}のいちばん{大|おお}きな{部分|ぶぶん}は「våm（{第一胃|だいいちい}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Kenji har själv haft en svamp på kroppen.",
+    "focus": "detail",
+    "statementSv": "Det är jästsvamparna som får en surdeg att växa.",
     "correct": true,
-    "explanationSv": "Kenji berättar att han fick fotsvamp efter ett besök på simhallen förra året.",
-    "explanationJa": "ケンジは{去年|きょねん}{水虫|みずむし}になりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Svampar är ett eget organismrike vid sidan av växter och djur; hit hör både storsvampar, mögelsvampar och jästsvampar.",
-    "source": "Nationalencyklopedin, uppslagsordet ”svampar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bagerijäst (Saccharomyces cerevisiae) är en encellig jästsvamp som förökar sig genom knoppning och vid jäsning bildar koldioxid och etanol. Surdeg innehåller vilda jästsvampar och mjölksyrabakterier.",
-    "source": "Nationalencyklopedin, uppslagsorden ”jäst” och ”surdeg”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mögel växer med svamptrådar (hyfer) och sprider sig med sporer. Blåmögelost görs med ätligt mögel (Penicillium roqueforti).",
-    "source": "Nationalencyklopedin, uppslagsorden ”mögelsvampar” och ”ädelost”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Livsmedelsverket avråder från att äta mat som har möglat.",
-    "source": "Livsmedelsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fotsvamp och nagelsvamp orsakas av hudsvampar och smittar till exempel i duschar och omklädningsrum.",
-    "source": "1177 Vårdguiden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mjöldagg är en svampsjukdom på växter som är vanlig på rosor.",
-    "source": "Nationalencyklopedin, uppslagsordet ”mjöldagg”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Jästsvamparna gör koldioxid, som får degen att växa, och bakterierna ger brödet den lite sura smaken.",
+    "explanationJa": "{酵母菌|こうぼきん}が{二酸化炭素|にさんかたんそ}を{作|つく}り、それで{生地|きじ}がふくらみます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om svampar i mat, i hemmet och på kroppen.",
+  "scenarioSv": "Ni pratar om små organismer i naturen och i köket.",
   "discussionPoints": [
-   "Bakar du bröd? Med jäst eller surdeg?",
-   "Vad gör du med mat som har möglat?",
-   "Tycker du om blåmögelost?",
-   "Var i ett hem tror du att det lättast blir mögel?"
+   "Har du bakat bröd med surdeg eller med jäst? Hur gick det?",
+   "Vilken japansk mat görs med hjälp av svampar, till exempel koji?",
+   "Vilket ställe på jorden tycker du verkar svårast att leva på?",
+   "Har du varit på en myr eller vid en saltsjö? Hur såg det ut där?"
   ]
  },
  "standard": 2
