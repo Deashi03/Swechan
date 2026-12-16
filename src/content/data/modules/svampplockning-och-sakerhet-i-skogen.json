@@ -1,18 +1,21 @@
 {
- "id": "m.v2-050",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Svampplockning och säkerhet (utkast)",
+ "id": "m.svampplockning-och-sakerhet-i-skogen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Svampplockning och säkerhet",
  "titleJa": "きのこ{採|と}りと{安全|あんぜん}",
- "descriptionSv": "Lär dig vad du behöver på en svamptur, hur du plockar svamp på ett säkert sätt och vad du gör för att inte gå vilse i skogen.",
- "descriptionJa": "きのこ{採|と}りに{必要|ひつよう}なもの、{安全|あんぜん}なきのこの{採|と}り{方|かた}、そして{森|もり}で{道|みち}に{迷|まよ}わないためにどうすればよいかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå och ge råd om hur man plockar svamp säkert i en svensk skog, och vad man gör om man är osäker.",
+ "descriptionJa": "スウェーデンの{森|もり}で{安全|あんぜん}にきのこを{採|と}る{方法|ほうほう}や、{自信|じしん}がないときにどうするかについてのアドバイスを{理解|りかい}し、{伝|つた}えられるようになります。",
  "categoryId": "R05-A04-T04",
  "tags": [
+  "fritid",
   "natur",
-  "svampar"
+  "svamp"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.prydnadsbuskar-i-tradgarden"
+ ],
  "related": [],
  "recommendedOrder": 2800.505,
  "words": [
@@ -80,12 +83,12 @@
     ],
     "correctIndex": 1,
     "explanationSv": "I en plastpåse blir svampen varm och fuktig och kan bli dålig.",
-    "explanationJa": "ビニール{袋|ぶくろ}ではきのこが{蒸|む}れて{傷|いた}みます。"
+    "explanationJa": "ビニール{袋|ぶくろ}に{入|い}れると、きのこが{温|あたた}かく{湿|しめ}って{傷|いた}むことがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
+    "focus": "usage",
     "promptSv": "Vad är den viktigaste tumregeln?",
     "options": [
      "Plocka så många svampar som möjligt",
@@ -95,7 +98,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Den viktigaste tumregeln är enkel: plocka bara svampar som du känner igen säkert.",
-    "explanationJa": "よく{知|し}っているきのこだけを{採|と}ることです。"
+    "explanationJa": "いちばん{大切|たいせつ}な{目安|めやす}は、{確実|かくじつ}にわかるきのこだけを{採|と}ることです。"
    },
    {
     "kind": "truefalse",
@@ -104,7 +107,7 @@
     "statementSv": "I Sverige får man bara plocka svamp på sin egen mark.",
     "correct": false,
     "explanationSv": "I Sverige får man plocka svamp nästan överallt, även på någon annans mark.",
-    "explanationJa": "{他人|たにん}の{土地|とち}でもきのこを{採|と}ることができます。"
+    "explanationJa": "スウェーデンでは、{他人|たにん}の{土地|とち}でもほとんどどこでもきのこを{採|と}ることができます。"
    },
    {
     "kind": "choice",
@@ -119,46 +122,26 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Ta det säkra före det osäkra och släng svampar som du inte är helt säker på.",
-    "explanationJa": "{確信|かくしん}がないきのこは{捨|す}てます。"
+    "explanationJa": "{完全|かんぜん}に{自信|じしん}がないきのこは{捨|す}てましょう。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
+    "focus": "inference",
     "statementSv": "Man ska ha kläder med stark färg för att jägarna ska se en.",
     "correct": true,
     "explanationSv": "Ha gärna kläder med stark färg, så att jägarna ser dig.",
-    "explanationJa": "{狩猟|しゅりょう}をする{人|ひと}に{見|み}えるようにするためです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Enligt allemansrätten får man plocka svamp och bär på annans mark, utom fridlysta arter och i vissa skyddade områden.",
-    "source": "Naturvårdsverket, ”Allemansrätten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svampkonsulenter utbildas och examineras av Riksförbundet Svampkonsulenterna och håller kurser och svampkontroller på många orter.",
-    "source": "Riksförbundet Svampkonsulenterna",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Älgjakten börjar i större delen av Sverige i september eller oktober; kläder i klara färger rekommenderas i skogen under jakttid.",
-    "source": "Svenska Jägareförbundet, ”Jakttider”; Naturvårdsverket, ”Jakttider”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationJa": "{狩猟|しゅりょう}の{季節|きせつ}なので、ハンターに{見|み}えるように{目立|めだ}つ{色|いろ}の{服|ふく}を{着|き}ましょう。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man plockar svamp på ett säkert sätt.",
+  "scenarioSv": "Ni pratar om att plocka svamp och bär i skogen.",
   "discussionPoints": [
-   "Vad tar du med dig när du går ut i skogen?",
-   "Har du någon gång gått vilse? Vad hände?",
-   "Vilken tumregel tycker du är viktigast?",
-   "Finns det en allemansrätt i Japan? Vad får man göra i skogen där?"
+   "Har du plockat svamp eller bär? Var och med vem?",
+   "Plockar man svamp i Japan? Vilka svampar äter man där?",
+   "Vad gör du för att inte gå vilse i skogen?",
+   "Vilket råd i texten tycker du är viktigast?"
   ]
  },
  "standard": 2
