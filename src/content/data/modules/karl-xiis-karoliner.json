@@ -1,18 +1,21 @@
 {
  "id": "m.karl-xiis-karoliner",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Karl XII:s karoliner",
  "titleJa": "カール12{世|せい}のカロリン{兵|へい}",
- "descriptionSv": "Lär dig vilka karolinerna var, hur Sverige fick sina soldater och hur det gick för Karl XII:s armé i det stora nordiska kriget.",
- "descriptionJa": "カロリン{兵|へい}とはどんな{人々|ひとびと}だったか、スウェーデンがどのように{兵士|へいし}を{集|あつ}めたか、そして{大北方戦争|だいほっぽうせんそう}でカール12{世|せい}の{軍|ぐん}がどうなったかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur Sverige fick soldater genom indelningsverket och hur en soldat levde i fred och krig. Du kan också berätta hur det gick för karolinerna i det stora nordiska kriget.",
+ "descriptionJa": "スウェーデンが{割当制度|わりあてせいど}でどのように{兵士|へいし}を{集|あつ}め、{兵士|へいし}が{平時|へいじ}と{戦時|せんじ}にどう{暮|く}らしたかを{説明|せつめい}できるようになります。また、{大北方戦争|だいほっぽうせんそう}でカロリン{兵|へい}がどうなったかも{話|はな}せるようになります。",
  "categoryId": "R04-A02-T04",
  "tags": [
   "historia",
-  "krig"
+  "krig",
+  "stormaktstiden"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.1600-talets-faltslag"
+ ],
  "related": [],
  "recommendedOrder": 2000.644,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Karolinerna",
+  "titleSv": "Karolinerna och indelningsverket",
   "paragraphs": [
-   "Karl XII blev kung år 1697, när han bara var fjorton år gammal. Han var enväldig och bestämde själv över armén. Hans soldater kallas i dag karoliner. Många av dem kom från indelningsverket: varje rote, några gårdar på landet, gav armén en soldat och lät honom bo i ett soldattorp.",
-   "Armén bestod av infanteri med musketörer och grenadjärer, och av kavalleri med ryttare och dragoner. Karolinerna var kända för att de var tappra och hade sträng disciplin. De anföll ofta mycket snabbt med värja och bajonett, i stället för att stå still och skjuta länge. Varje regemente hade en fältpräst, och soldaterna bad två gånger om dagen.",
-   "År 1700 började ett stort krig mot Danmark, Polen och Ryssland. Samma år vann karolinerna en stor seger över en mycket större armé från Ryssland. Men tsaren gav inte upp. Han byggde en ny armé, medan Karl XII förde sina knektar på långa fälttåg i Polen.",
-   "År 1708 marscherade armén in i Ryssland. Vintern blev en av de kallaste på flera hundra år. I vinterkvarteret var det svårt att hålla sig varm, och tusentals soldater blev förfrusna. På sommaren 1709 förlorade svenskarna ett stort slag, och efter ett svårt återtåg måste de flesta ge upp.",
-   "Tusentals karoliner hamnade i fångenskap i Ryssland. Vissa kom hem först efter tretton år, när kriget tog slut år 1721. Karl XII själv stupade redan år 1718 i Norge."
+   "Soldaterna under kungarna Karl XI och Karl XII kallas karoliner. De levde i slutet av 1600-talet och början av 1700-talet, när Sverige var en stormakt runt Östersjön. För att alltid ha en armé redo byggde Karl XI upp ett nytt system, som kallas indelningsverket.",
+   "I indelningsverket skulle bönderna själva hålla soldater. Några gårdar bildade tillsammans en rote, och varje rote skulle ge armén en soldat. Bönderna gav honom ett soldattorp, ett litet hus med lite mark, där han bodde med sin familj. I fredstid arbetade han på sin mark, och några veckor om året övade han med sitt regemente. En vanlig soldat kallades ofta knekt.",
+   "Armén hade både infanteri och kavalleri. Dragonerna red till striden men kunde också slåss till fots. Med varje regemente följde en fältskär, som tog hand om de skadade. Han kunde inte mycket om sjukdomar, och många soldater dog av sina sår eller av sjukdomar i lägret.",
+   "Under de första åren av det stora nordiska kriget var Karl XII mycket segerrik. År 1700 vann karolinerna i Estland över en armé från Ryssland som var mycket större. Men krigslyckan vände. Efter en mycket kall vinter förlorade armén slaget vid Poltava 1709. De soldater som hade klarat sig försökte omgruppera vid en flod några dagar senare, men de var för trötta och för få, och de gav upp.",
+   "Tusentals karoliner blev krigsfångar i Ryssland, en del långt bort i Sibirien. Många dog där, och vissa kom hem först efter tretton år, när kriget tog slut 1721. Karl XII själv dog redan 1718 i Norge."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur gammal var Karl XII när han blev kung?",
+    "promptSv": "Vad skulle en rote ge armén?",
     "options": [
-     "Tjugo år",
-     "Fjorton år",
-     "Tio år",
-     "Trettio år"
+     "En häst",
+     "Ett regemente",
+     "En fältskär",
+     "En soldat"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Karl XII blev kung år 1697, när han bara var fjorton år gammal.",
-    "explanationJa": "14{歳|さい}でした。"
+    "correctIndex": 3,
+    "explanationSv": "Några gårdar bildade tillsammans en rote, och varje rote skulle ge armén en soldat.",
+    "explanationJa": "いくつかの{農家|のうか}がまとまって{一|ひと}つの{組|くみ}（rote）を{作|つく}り、それぞれの{組|くみ}が{軍|ぐん}に{兵士|へいし}を{一人|ひとり}{出|だ}しました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gjorde en rote i indelningsverket?",
-    "options": [
-     "Gav armén en soldat och lät honom bo i ett soldattorp",
-     "Byggde kanoner",
-     "Tog hand om kungens hästar",
-     "Skrev brev till soldaterna"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… varje rote, några gårdar på landet, gav armén en soldat och lät honom bo i ett soldattorp.",
-    "explanationJa": "{兵士|へいし}を{一人|ひとり}{出|だ}し、{兵士小屋|へいしごや}に{住|す}まわせました。"
+    "statementSv": "Soldaten i indelningsverket var med i armén hela året även i fredstid.",
+    "correct": false,
+    "explanationSv": "I fredstid arbetade han på sin mark, och några veckor om året övade han med sitt regemente.",
+    "explanationJa": "{平時|へいじ}には{兵士|へいし}は{自分|じぶん}の{土地|とち}で{働|はたら}き、{年|ねん}に{数週間|すうしゅうかん}だけ{連隊|れんたい}で{訓練|くんれん}しました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blev tusentals soldater förfrusna?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att krigslyckan vände?",
     "options": [
-     "De hade inga uniformer",
-     "De var i fångenskap",
-     "Vintern var en av de kallaste på flera hundra år",
-     "De gick i Norge"
+     "Kungen blev sjuk",
+     "Armén fick fler soldater",
+     "Kriget tog slut",
+     "Det började gå dåligt i kriget"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Vintern blev en av de kallaste på flera hundra år.",
-    "explanationJa": "{何百年|なんびゃくねん}かでもっとも{寒|さむ}い{冬|ふゆ}の{一|ひと}つだったからです。"
+    "correctIndex": 3,
+    "explanationSv": "Men krigslyckan vände.",
+    "explanationJa": "「{武運|ぶうん}が{変|か}わった」とは、{戦争|せんそう}がうまくいかなくなり{始|はじ}めたということです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Karolinerna anföll ofta snabbt med värja och bajonett.",
-    "correct": true,
-    "explanationSv": "De anföll ofta mycket snabbt med värja och bajonett …",
-    "explanationJa": "{剣|けん}と{銃剣|じゅうけん}ですばやく{突撃|とつげき}しました。"
+    "focus": "inference",
+    "promptSv": "Varför gick det inte att omgruppera efter Poltava?",
+    "options": [
+     "Kungen förbjöd det",
+     "Floden var för bred",
+     "Soldaterna var för trötta och för få",
+     "Fienden hade gett upp"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "De soldater som hade klarat sig försökte omgruppera vid en flod några dagar senare, men de var för trötta och för få, och de gav upp.",
+    "explanationJa": "{逃|に}げのびた{兵士|へいし}たちは{数日後|すうじつご}に{川|かわ}のほとりで{態勢|たいせい}を{立|た}て{直|なお}そうとしましたが、{疲|つか}れすぎていて{人数|にんずう}も{少|すく}なく、{降伏|こうふく}しました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Alla karoliner kom hem kort efter slaget 1709.",
-    "correct": false,
-    "explanationSv": "Vissa kom hem först efter tretton år …",
-    "explanationJa": "13{年|ねん}{後|ご}にやっと{帰|かえ}った{人|ひと}もいました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Karl XII blev kung 1697 vid 14 års ålder, förklarades myndig samma år och stupade vid Fredriksten i Norge 1718.",
-    "source": "Nationalencyklopedin, Karl XII",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Det yngre indelningsverket genomfördes under Karl XI; rotar av bönder höll och avlönade en soldat med soldattorp.",
-    "source": "Nationalencyklopedin, indelningsverket, rote",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stora nordiska kriget 1700–1721: segern vid Narva 1700, den stränga vintern 1708–1709, nederlaget vid Poltava och kapitulationen vid Perevolotjna 1709; många karoliner satt i rysk fångenskap till freden i Nystad 1721.",
-    "source": "Nationalencyklopedin, stora nordiska kriget",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den karolinska armén var känd för gå-på-taktik med blanka vapen och för daglig bön under fältpräster.",
-    "source": "Nationalencyklopedin, karoliner; Armémuseum",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "En del krigsfångar var borta från Sverige i mer än tio år.",
+    "correct": true,
+    "explanationSv": "Många dog där, och vissa kom hem först efter tretton år, när kriget tog slut 1721.",
+    "explanationJa": "{一部|いちぶ}の{捕虜|ほりょ}は、1721{年|ねん}に{戦争|せんそう}が{終|お}わって13{年|ねん}{後|ご}にやっと{帰国|きこく}しました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om Karl XII och karolinerna.",
+  "scenarioSv": "Ni pratar om karolinerna och livet som soldat på 1700-talet.",
   "discussionPoints": [
-   "Vad tycker du om indelningsverket som sätt att ordna en armé?",
-   "Hur tror du att det var att vara familj till en karolin?",
-   "Varför tror du att karolinerna blev så kända i Sverige?",
-   "Vad vet du om Karl XII från skolan eller från andra länder?"
+   "Vad tycker du om indelningsverket? Var det ett bra system för bönderna?",
+   "Hur tror du att det var att vara krigsfånge långt borta i Sibirien?",
+   "Varför tror du att många soldater dog av sjukdomar och inte i strid?",
+   "Hur skaffade man soldater i Japan under Edoperioden?"
   ]
  },
  "standard": 2
