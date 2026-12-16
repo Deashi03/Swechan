@@ -1,18 +1,21 @@
 {
  "id": "m.skjuta-upp-och-flytta-fram",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Skjuta upp och flytta fram",
- "titleJa": "{延期|えんき}と{日時変更|にちじへんこう}",
- "descriptionSv": "Lär dig förstå och berätta när något blir senare, blir tidigare eller inte blir av alls, och säga varför det har ändrats.",
- "descriptionJa": "{何|なに}かが{遅|おそ}くなったり、{早|はや}くなったり、{中止|ちゅうし}になったりしたとき、それを{理解|りかい}して{伝|つた}え、{変更|へんこう}の{理由|りゆう}を{言|い}えるようになります。",
+ "titleJa": "{延期|えんき}と{日時|にちじ}の{変更|へんこう}",
+ "descriptionSv": "Lär dig förstå meddelanden om ändrade tider och be om att få flytta en tid, och berätta när du har glömt något.",
+ "descriptionJa": "{時間|じかん}の{変更|へんこう}についてのお{知|し}らせを{理解|りかい}し、{予定|よてい}の{変更|へんこう}を{頼|たの}んだり、{何|なに}かを{忘|わす}れたことを{伝|つた}えたりできるようになります。",
  "categoryId": "R01-A04-T03",
  "tags": [
   "vardag",
-  "planering"
+  "tid",
+  "planer"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.gora-sig-i-ordning"
+ ],
  "related": [],
  "recommendedOrder": 400.6263,
  "words": [
@@ -58,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Allt blir ändrat",
+  "titleSv": "Ändringar i veckan",
   "paragraphs": [
-   "Det har snöat mycket. På grund av snön är Leos match i fotboll inställd. ”Den är inte inställd, bara uppskjuten”, säger tränaren. ”Ni får besked i morgon.”",
-   "Mias skolresa kommer inte att bli av heller. Skolan ställde in den på grund av ett oväntat problem med bussen.",
-   "Erik skulle ha haft ett möte klockan nio, men en kollega vill flytta fram det till två. Sedan kommer ett nytt mejl: kollegan vill senarelägga det igen, till tre. Det framflyttade mötet blir kort.",
-   "Badrummet hemma ska renoveras, men det drar ut på tiden. Hantverkarna har skjutit upp jobbet två gånger. Nu är det stängt tills vidare.",
-   "Farmor vill i stället tidigarelägga sitt besök, och komma redan på fredag.",
-   "Aiko skjuter på att städa. ”Det kan också vänta”, säger hon och skrattar."
+   "Anders öppnar mejlen på måndag morgon. Det första är från skolan där hans dotter går: ”Vi senarelägger föräldramötet på tisdag till klockan nitton på grund av en personalfest.” Anders skriver in den nya tiden i kalendern.",
+   "Nästa mejl kommer från simhallen: ”Simskolan är inställd i veckan. Bassängen är stängd tills vidare på grund av ett fel på pumpen.” Ingen vet när den öppnar igen.",
+   "Sedan ringer hans chef. Kundmötet på fredag har blivit uppskjutet, men nu finns det en ny tid. – Det framflyttade mötet blir nästa onsdag, säger hon. Men lunchen på torsdag tidigarelägger vi till halv tolv, så att alla hinner till tåget.",
+   "På eftermiddagen sitter Anders vid datorn när han plötsligt kommer på att han har glömt något. Han hade lovat att ringa sin mamma i helgen. Han påminde sig flera gånger i söndags, men ändå glömde han det. Han ringer henne direkt.",
+   "Mamma vill fråga om en gammal granne. Anders kan först inte dra sig till minnes vad han hette. Efter en stund kommer han ihåg: Olle! – Kan vi flytta fram vårt samtal till i kväll? frågar han. Jag har ett möte nu."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är Leos match inställd?",
-    "options": [
-     "På grund av regnet",
-     "På grund av snön",
-     "För att tränaren är sjuk",
-     "För att bussen är trasig"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "På grund av snön är Leos match i fotboll inställd.",
-    "explanationJa": "{雪|ゆき}のためです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
     "focus": "detail",
-    "statementSv": "Mias skolresa blir av som planerat.",
-    "correct": false,
-    "explanationSv": "Mias skolresa kommer inte att bli av heller.",
-    "explanationJa": "{行|い}けなくなりました。"
+    "promptSv": "Vad händer med föräldramötet?",
+    "options": [
+     "Det blir senare samma dag.",
+     "Det blir inställt.",
+     "Det blir tidigare.",
+     "Det flyttas till nästa vecka."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "”Vi senarelägger föräldramötet på tisdag till klockan nitton på grund av en personalfest.”",
+    "explanationJa": "{保護者会|ほごしゃかい}は{同|おな}じ{日|ひ}の19{時|じ}に{遅|おく}らされます。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Till när flyttas Eriks möte till slut?",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bassängen är stängd tills vidare?",
     "options": [
-     "Till två",
-     "Till nio",
-     "Till i morgon",
-     "Till tre"
+     "Den öppnar i morgon.",
+     "Den är stängd för alltid.",
+     "Den är bara stängd på kvällen.",
+     "Ingen vet när den öppnar igen."
     ],
     "correctIndex": 3,
-    "explanationSv": "Kollegan vill senarelägga det igen, till tre.",
-    "explanationJa": "3{時|じ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad vill farmor göra?",
-    "options": [
-     "Skjuta upp besöket",
-     "Komma redan på fredag",
-     "Ställa in besöket",
-     "Renovera badrummet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Farmor vill tidigarelägga sitt besök, och komma redan på fredag.",
-    "explanationJa": "{金曜日|きんようび}に{来|き}たいです。"
+    "explanationSv": "Ingen vet när den öppnar igen.",
+    "explanationJa": "「tills vidare」は、いつまた{開|あ}くかわからないという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko vill inte städa just nu.",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Kundmötet har fått en ny tid.",
     "correct": true,
-    "explanationSv": "Aiko skjuter på att städa.",
-    "explanationJa": "{掃除|そうじ}を{先|さき}{延|の}ばしにしています。"
+    "explanationSv": "– Det framflyttade mötet blir nästa onsdag, säger hon.",
+    "explanationJa": "{延期|えんき}された{会議|かいぎ}は{来週|らいしゅう}の{水曜日|すいようび}になりました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Lunchen på torsdag blir senare än planerat.",
+    "correct": false,
+    "explanationSv": "Men lunchen på torsdag tidigarelägger vi till halv tolv, så att alla hinner till tåget.",
+    "explanationJa": "{木曜日|もくようび}の{昼食|ちゅうしょく}は11{時|じ}{半|はん}に{早|はや}められます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad har Anders glömt?",
+    "options": [
+     "Att ringa sin mamma",
+     "Föräldramötet",
+     "Simskolan",
+     "Kundmötet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Han hade lovat att ringa sin mamma i helgen.",
+    "explanationJa": "アンデシュは{週末|しゅうまつ}にお{母|かあ}さんに{電話|でんわ}すると{約束|やくそく}していました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om när planer ändras: att skjuta upp, flytta fram och ställa in saker.",
+  "scenarioSv": "Ni pratar om planer som ändras.",
   "discussionPoints": [
-   "Har något du planerat blivit inställt nyligen?",
-   "Vad brukar du skjuta på?",
-   "Hur känns det när planer ändras i sista stund?",
-   "Säger man ”flytta fram” om tidigare eller senare där du bor?"
+   "Vad gör du när ett möte eller en aktivitet blir inställd?",
+   "Hur påminner du dig om saker som du inte får glömma?",
+   "Har du skjutit upp något som du borde ha gjort?",
+   "Hur säger man artigt i Japan att man vill ändra en tid?"
   ]
  },
  "standard": 2
