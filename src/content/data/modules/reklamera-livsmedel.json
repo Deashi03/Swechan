@@ -1,19 +1,21 @@
 {
  "id": "m.reklamera-livsmedel",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-16",
  "titleSv": "Reklamera livsmedel",
- "titleJa": "{食品|しょくひん}のクレーム",
- "descriptionSv": "Lär dig beskriva vad som är fel på en matvara och lämna tillbaka den i butiken, så att du får nya varor eller pengarna tillbaka.",
- "descriptionJa": "{食品|しょくひん}のどこがおかしいかを{説明|せつめい}し、{店|みせ}に{返|かえ}して、{新|あたら}しい{商品|しょうひん}か{返金|へんきん}をしてもらえるようになります。",
+ "titleJa": "{食品|しょくひん}のクレームを{言|い}う",
+ "descriptionSv": "Lär dig beskriva vad som är fel på maten du har köpt och be butiken om pengarna tillbaka.",
+ "descriptionJa": "{買|か}った{食品|しょくひん}の{問題|もんだい}を{説明|せつめい}して、{店|みせ}に{返金|へんきん}を{頼|たの}めるようになります。",
  "categoryId": "R01-A05-T01",
  "tags": [
-  "handel",
-  "butik",
-  "mat"
+  "mat",
+  "handla",
+  "konsument"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.provrum-och-koer"
+ ],
  "related": [],
  "recommendedOrder": 500.5167,
  "words": [
@@ -59,14 +61,14 @@
   }
  ],
  "reading": {
-  "titleSv": "Sur mjölk och en glasbit",
+  "titleSv": "En dålig dag i kylskåpet",
   "paragraphs": [
-   "Aiko öppnar en ny mjölk. Den luktar illa och smakar konstigt. Mjölken har surnat, fast det är fem dagar kvar till datumet.",
-   "Brödet som hon köpte i går är redan mögligt. Och i sylten ligger det en glasbit! Det är ett främmande föremål som inte får finnas i mat.",
-   "Aiko tar med varorna till butiken. Hon vill reklamera dem. ”Felaktiga varor har man rätt att reklamera”, säger Erik.",
-   "Kassören ber Aiko visa upp förpackningarna. Sylten var obruten när hon köpte den. ”Vi tar tillbaka alla tre”, säger hon. ”Vill du ha pengarna tillbaka eller nya varor?”",
-   "Aiko tar nya varor. Butikschefen kommer och pratar med henne om glasbiten. ”Det är en allvarlig reklamation. Vi kontaktar företaget som gör sylten.”",
-   "Nästa vecka får Aiko ett brev från företaget och ett presentkort."
+   "Maria handlade mat i går. I dag vill hon göra frukost, men det går inte så bra. Mjölken luktar illa, fast den inte är gammal. Den har surnat redan.",
+   "Sedan tar hon fram en burk sylt. Burken är obruten, ingen har öppnat den förut. Men när hon tar en sked sylt hittar hon en liten glasbit. Hon blir rädd. Tänk om hon hade ätit den!",
+   "Brödet är också mögligt i ena hörnet, och yoghurten smakar konstigt. – Nu räcker det, säger Maria. Hon lägger allt i en påse och tar kvittot.",
+   "I affären går hon till kassan och säger att hon vill göra en reklamation. Hon visar upp kvittot och varorna.",
+   "– Det här är felaktiga varor, så du får pengarna tillbaka, säger kassören. – Men glasbiten är allvarlig. När det finns ett främmande föremål i maten måste vi berätta det för företaget som gör sylten.",
+   "Maria får pengarna och en ny burk sylt. På vägen hem tänker hon att det var bra att hon sparade kvittot."
   ],
   "questions": [
    {
@@ -75,80 +77,72 @@
     "focus": "detail",
     "promptSv": "Vad är det för fel på mjölken?",
     "options": [
-     "Den är möglig",
-     "Den har surnat",
-     "Den har en glasbit",
-     "Den är för gammal"
+     "Den är för kall.",
+     "Den har surnat.",
+     "Det finns glas i den.",
+     "Den är slut."
     ],
     "correctIndex": 1,
-    "explanationSv": "Mjölken har surnat, fast det är fem dagar kvar till datumet.",
-    "explanationJa": "{酸|す}っぱくなっています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad hittar Aiko i sylten?",
-    "options": [
-     "Mögel",
-     "Ett hår",
-     "Plast",
-     "En glasbit"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I sylten ligger det en glasbit!",
-    "explanationJa": "ガラスのかけらです。"
+    "explanationSv": "Den har surnat redan.",
+    "explanationJa": "{牛乳|ぎゅうにゅう}はもう{酸|す}っぱくなっていました。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Butiken tar tillbaka varorna.",
-    "correct": true,
-    "explanationSv": "”Vi tar tillbaka alla tre”, säger hon.",
-    "explanationJa": "{三|みっ}つとも{引|ひ}き{取|と}ります。"
+    "statementSv": "Någon hade öppnat syltburken innan Maria tog den.",
+    "correct": false,
+    "explanationSv": "Burken är obruten, ingen har öppnat den förut.",
+    "explanationJa": "ジャムの{瓶|びん}は{未開封|みかいふう}で、{誰|だれ}も{開|あ}けていませんでした。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad gör Maria i kassan?",
+    "options": [
+     "Hon visar kvittot och varorna.",
+     "Hon köper ny mjölk.",
+     "Hon ringer företaget.",
+     "Hon betalar för sylten."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon visar upp kvittot och varorna.",
+    "explanationJa": "マリアはレシートと{商品|しょうひん}を{見|み}せます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad väljer Aiko?",
+    "focus": "inference",
+    "promptSv": "Varför tycker kassören att glasbiten är allvarlig?",
     "options": [
-     "Nya varor",
-     "Pengarna tillbaka",
-     "Ett presentkort",
-     "Ingenting"
+     "Sylten är dyr.",
+     "Glaset är smutsigt.",
+     "Man kan skada sig om man äter glas.",
+     "Maria är arg."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko tar nya varor.",
-    "explanationJa": "{新|あたら}しい{商品|しょうひん}をもらいます。"
+    "correctIndex": 2,
+    "explanationSv": "När det finns ett främmande föremål i maten måste vi berätta det för företaget som gör sylten.",
+    "explanationJa": "{食|た}べ{物|もの}の{中|なか}の{異物|いぶつ}は{危|あぶ}ないので、ジャムを{作|つく}る{会社|かいしゃ}に{伝|つた}えなければなりません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Butikschefen tycker att glasbiten är ett litet problem.",
-    "correct": false,
-    "explanationSv": "”Det är en allvarlig reklamation.”",
-    "explanationJa": "{深刻|しんこく}なクレームだと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En konsument har rätt att reklamera en felaktig vara som har köpts av ett företag.",
-    "source": "Konsumentköplag (2022:260), 5 kap. (reklamation)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Kvittot hjälpte Maria att få pengarna tillbaka.",
+    "correct": true,
+    "explanationSv": "På vägen hem tänker hon att det var bra att hon sparade kvittot.",
+    "explanationJa": "レシートを{取|と}っておいたので、{返金|へんきん}してもらえました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att reklamera mat: vad som kan vara fel på en vara, hur man gör och om man får pengarna tillbaka.",
+  "scenarioSv": "Du har köpt mat som inte är bra och vill lämna tillbaka den.",
   "discussionPoints": [
-   "Har du någon gång köpt mat som luktade illa eller var möglig?",
-   "Brukar du reklamera felaktiga varor, eller slänger du dem?",
-   "Vad ska man visa upp när man reklamerar?",
-   "Hur reklamerar man mat i Japan?"
+   "Har du köpt mat som var dålig? Vad gjorde du?",
+   "Sparar du kvittot när du handlar mat?",
+   "Vad säger du i kassan när du vill reklamera något?",
+   "Hur gör man om maten är dålig i Japan?"
   ]
  },
  "standard": 2
