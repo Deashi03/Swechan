@@ -1,19 +1,21 @@
 {
  "id": "m.moderna-livsaskadningar",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Moderna livsåskådningar",
- "titleJa": "{現代|げんだい}の{人生観|じんせいかん}",
- "descriptionSv": "Lär dig hur människor i dagens Sverige svarar på de stora livsfrågorna, med eller utan religion, och vad ord som ateism, agnostiker, sekulär humanism och andlighet betyder.",
- "descriptionJa": "{今|いま}のスウェーデンの{人々|ひとびと}が、{宗教|しゅうきょう}を{持|も}つ{人|ひと}も{持|も}たない{人|ひと}も、{人生|じんせい}の{大|おお}きな{問|と}いにどう{答|こた}えているか、そして{無神論|むしんろん}、{不可知論者|ふかちろんしゃ}、{世俗的|せぞくてき}ヒューマニズム、{精神性|せいしんせい}などの{言葉|ことば}の{意味|いみ}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Tro, tvivel och livsåskådningar",
+ "titleJa": "{信仰|しんこう}、{懐疑|かいぎ}、{人生観|じんせいかん}",
+ "descriptionSv": "Lär dig hur människor i dagens Sverige svarar på de stora livsfrågorna, med eller utan religion. Du kan också berätta om några viktiga tankar i religionerna i Asien och om regler för vardagen i judendomen.",
+ "descriptionJa": "{今|いま}のスウェーデンの{人々|ひとびと}が、{宗教|しゅうきょう}とともに、あるいは{宗教|しゅうきょう}なしで、{人生|じんせい}の{大|おお}きな{問|と}いにどう{答|こた}えているかを{学|まな}びます。また、アジアの{宗教|しゅうきょう}の{大切|たいせつ}な{考|かんが}え{方|かた}や、ユダヤ{教|きょう}の{日常|にちじょう}のきまりについても{話|はな}せるようになります。",
  "categoryId": "R04-A03-T06",
  "tags": [
-  "idéhistoria",
-  "livsåskådning",
-  "samhälle"
+  "historia",
+  "religion",
+  "livsåskådning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.sekularisering"
+ ],
  "related": [],
  "recommendedOrder": 2100.6365,
  "words": [
@@ -61,111 +63,85 @@
  "reading": {
   "titleSv": "Vad tror du på?",
   "paragraphs": [
-   "Sara är 24 år och läser religionsvetenskap. För en uppgift frågar hon sina vänner om deras livsåskådning. Hon börjar med en livsfråga: ”Vad är meningen med livet?”",
-   "Johan säger att han är ateist. ”Jag tror inte att det finns någon gud, men jag har ändå en livsåskådning. Den kallas sekulär humanism. Jag tror på förnuftet och på alla människors lika värde.” När hans dotter föddes hade de en namngivning utan religion. Hans syster är agnostiker: hon menar att man inte kan veta om Gud finns. Ateismen har blivit vanlig i Sverige.",
-   "Emma säger att hon inte är religiös, men att hon är andlig. ”Andlighet för mig är att vara i naturen och känna att jag hör ihop med något större.” Hon går på mindfulness varje vecka. Hennes mamma är intresserad av nyandlighet: hon läser om astrologi och följer sitt horoskop.",
-   "Ali är muslim och ber varje dag. ”Min tro ger mig svar på de existentiella frågorna”, säger han. ”Och i moskén känner jag tillhörighet.” Lisa går ibland i kyrkan på julafton, men säger att hon inte vet vad hon tror på.",
-   "Sara märker att alla svar är olika. Förr hade de flesta i Sverige samma tro. I dag väljer många själva, och självförverkligande är viktigt. Men alla har tänkt på samma frågor: Varför lever vi? Vad är viktigt? Och vad händer när vi dör?"
+   "Förr hade nästan alla i Sverige samma tro, och den som tänkte annorlunda kunde anklagas för kätteri och straffas hårt. I dag är Sverige ett sekulärt land. Staten och religionen är skilda åt, och var och en väljer själv sin livsåskådning.",
+   "En del är ateister. Ateism betyder att man inte tror att det finns någon gud, men det betyder inte att man saknar värderingar. Många ateister har en livsåskådning som kallas sekulär humanism. Den bygger på förnuftet, vetenskapen och alla människors lika värde. En agnostiker menar i stället att man inte kan veta om Gud finns.",
+   "Andra säger att de inte är religiösa, men att de är andliga. Andlighet kan vara att vara i naturen och känna att man hör ihop med något större. Inom nyandligheten blandar man idéer från olika religioner, ofta från Asien, och var och en väljer det som känns rätt.",
+   "Religionerna och traditionerna i Asien har också påverkat många. Buddhismen lär ut medelvägen: man ska varken leva i lyx eller vara för hård mot sig själv. Den lär också ut medkänsla med allt levande. I konfucianismen är lojalitet mot familjen och mot den som styr en viktig dygd, och samurajerna i Japan var kända för sin lojalitet mot sin herre.",
+   "Många religioner har också regler för vardagen. I judendomen ska maten vara kosher. Man äter till exempel inte fläsk, och man blandar inte kött och mjölk i samma måltid. Så olika svar finns det på frågan om vad man tror på, och alla finns i dagens Sverige."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken livsåskådning har Johan?",
+    "promptSv": "Vad kunde hända förr med den som tänkte annorlunda?",
     "options": [
-     "Nyandlighet",
-     "Islam",
-     "Sekulär humanism",
-     "Kristendom"
+     "Den fick bli präst",
+     "Den fick pengar av staten",
+     "Den kunde anklagas för kätteri",
+     "Ingenting särskilt"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den kallas sekulär humanism.",
-    "explanationJa": "{世俗的|せぞくてき}ヒューマニズムです。"
+    "explanationSv": "Förr hade nästan alla i Sverige samma tro, och den som tänkte annorlunda kunde anklagas för kätteri och straffas hårt.",
+    "explanationJa": "{昔|むかし}は、{違|ちが}う{考|かんが}えを{持|も}つ{人|ひと}は{異端|いたん}として{訴|うった}えられ、{厳|きび}しく{罰|ばっ}せられることがありました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad menar Johans syster, som är agnostiker?",
-    "options": [
-     "Att Gud finns",
-     "Att man inte kan veta om Gud finns",
-     "Att det inte finns någon gud",
-     "Att stjärnorna styr livet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… hon menar att man inte kan veta om Gud finns.",
-    "explanationJa": "{神|かみ}が{存在|そんざい}するかどうかは{知|し}りえない、という{考|かんが}えです。"
+    "statementSv": "En ateist saknar alltid värderingar.",
+    "correct": false,
+    "explanationSv": "Ateism betyder att man inte tror att det finns någon gud, men det betyder inte att man saknar värderingar.",
+    "explanationJa": "{無神論|むしんろん}は、{価値観|かちかん}を{持|も}たないという{意味|いみ}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är andlighet för Emma?",
+    "focus": "usage",
+    "promptSv": "Vad gör man inom nyandligheten?",
     "options": [
-     "Att gå i kyrkan varje söndag",
-     "Att läsa sitt horoskop",
-     "Att be varje dag",
-     "Att vara i naturen och känna sig som en del av något större"
+     "Blandar idéer från olika religioner",
+     "Följer en enda helig bok",
+     "Lyder en präst",
+     "Äter bara kosher mat"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Andlighet för mig är att vara i naturen och känna att jag hör ihop med något större.",
-    "explanationJa": "{自然|しぜん}の{中|なか}にいて、より{大|おお}きなものとつながっていると{感|かん}じることです。"
+    "correctIndex": 0,
+    "explanationSv": "Inom nyandligheten blandar man idéer från olika religioner, ofta från Asien, och var och en väljer det som känns rätt.",
+    "explanationJa": "{新|しん}スピリチュアリティでは、さまざまな{宗教|しゅうきょう}の{考|かんが}えを{混|ま}ぜ{合|あ}わせ、{一人一人|ひとりひとり}が{合|あ}うと{感|かん}じるものを{選|えら}びます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ali känner tillhörighet i moskén.",
-    "correct": true,
-    "explanationSv": "Och i moskén känner jag tillhörighet.",
-    "explanationJa": "モスクで{帰属意識|きぞくいしき}を{感|かん}じています。"
+    "focus": "inference",
+    "promptSv": "Vad betyder medelvägen i buddhismen?",
+    "options": [
+     "Man ska inte leva för hårt eller för lyxigt",
+     "Man ska alltid gå mitt på vägen",
+     "Man ska bo mitt i staden",
+     "Man ska äta mycket"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Buddhismen lär ut medelvägen: man ska varken leva i lyx eller vara för hård mot sig själv.",
+    "explanationJa": "{仏教|ぶっきょう}は{中道|ちゅうどう}を{説|と}きます。ぜいたくな{生活|せいかつ}も、{自分|じぶん}を{苦|くる}しめる{生活|せいかつ}もしない、ということです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Enligt Sara har alla vännerna samma livsåskådning.",
+    "focus": "detail",
+    "statementSv": "Mat som är kosher får innehålla både kött och mjölk.",
     "correct": false,
-    "explanationSv": "Sara märker att alla svar är olika.",
-    "explanationJa": "みんなの{答|こた}えはそれぞれ{違|ちが}っていました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Organisationen Humanisterna, en svensk förening för sekulär humanism, erbjuder humanistiska ceremonier vid namngivning, vigsel och begravning.",
-    "source": "Humanisterna",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Nyandligheten (new age) växte fram i västvärlden från 1960- och 1970-talen och blandar bland annat österländska och västerländska traditioner, astrologi och alternativmedicin.",
-    "source": "Nationalencyklopedin, ”new age”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Astrologin har rötter i Mesopotamien (Babylonien).",
-    "source": "Nationalencyklopedin, ”astrologi”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Japan är föreställningar om samband mellan blodgrupp och personlighet utbredda.",
-    "source": "Encyclopaedia Britannica, ”blood type personality theory”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Man äter till exempel inte fläsk, och man blandar inte kött och mjölk i samma måltid.",
+    "explanationJa": "たとえば{豚肉|ぶたにく}は{食|た}べず、{一度|いちど}の{食事|しょくじ}で{肉|にく}と{牛乳|ぎゅうにゅう}を{混|ま}ぜません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om livsåskådningar i Sverige och i Japan, och om de stora frågorna i livet.",
+  "scenarioSv": "Ni pratar om olika livsåskådningar och vad som är viktigt i livet.",
   "discussionPoints": [
-   "Många japaner säger att de inte är religiösa, men de besöker ändå tempel och helgedomar. Hur kommer det sig, tror du?",
-   "Vad tror du är meningen med livet?",
-   "Läser du ditt horoskop? Tror du på astrologi?",
-   "Var känner du mest tillhörighet: i familjen, bland vänner eller någon annanstans?"
+   "Vilken livsåskådning står dig närmast? Varför?",
+   "Vad betyder andlighet för dig?",
+   "Är lojalitet viktigare i Japan än i Sverige, tycker du?",
+   "Har du regler för vad du äter? Varför eller varför inte?"
   ]
  },
  "standard": 2
