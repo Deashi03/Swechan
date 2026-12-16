@@ -1,21 +1,21 @@
 {
  "id": "m.medeltida-borgar",
  "contentVersion": 4,
- "standard": 2,
- "updatedAt": "2026-12-09",
- "titleSv": "Medeltida slott och belägringar",
- "titleJa": "{中世|ちゅうせい}の{城|しろ}と{包囲戦|ほういせん}",
- "descriptionSv": "Hur medeltida borgar var byggda, hur de försvarades och hur angripare försökte erövra dem. Bygger på modulen Krig och försvar.",
- "descriptionJa": "{中世|ちゅうせい}の{城|しろ}のつくり、{守|まも}り{方|かた}、そして{攻|せ}める{側|がわ}がどのように{城|しろ}を{攻|せ}め{落|お}とそうとしたかを{学|まな}びます。「{戦争|せんそう}と{防衛|ぼうえい}」のあとに{学|まな}ぶモジュールです。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Vapen, stormning och svält",
+ "titleJa": "{武器|ぶき}、{突撃|とつげき}、そして{飢|う}え",
+ "descriptionSv": "Lär dig beskriva hur gamla vapen var byggda och användes, och förklara hur man försökte ta en borg med kraft eller genom att vänta ut försvararna.",
+ "descriptionJa": "{昔|むかし}の{武器|ぶき}がどのように{作|つく}られ、{使|つか}われたかを{説明|せつめい}し、{力|ちから}ずくで、あるいは{守|まも}る{側|がわ}が{弱|よわ}るのを{待|ま}って、どのように{城|しろ}を{奪|うば}おうとしたかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A02-T02",
  "tags": [
   "historia",
-  "medeltiden",
-  "militärhistoria",
-  "arkitektur"
+  "vapen",
+  "medeltiden"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.krig-forsvar"
+ ],
  "related": [],
  "recommendedOrder": 2000.6119999999999,
  "words": [
@@ -61,106 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "När borgen belägrades",
+  "titleSv": "Från bronssvärd till katapult",
   "paragraphs": [
-   "Under medeltiden byggde kungar och rika familjer borgar i hela Europa. En borg var både ett hem och en fästning. Den skulle skydda familjen, men den skulle också visa att ägaren hade makt.",
-   "En borg hade ofta en tjock ringmur med flera torn. Från tornen kunde man se fienden långt borta. Utanför muren fanns ofta en vallgrav med vatten. För att komma in måste man gå över en vindbrygga. Om fienden kom, kunde man dra upp vindbryggan.",
-   "Det var svårt att anfalla en sådan borg. Därför valde angriparna ofta att belägra den. Armén omringade borgen, så att ingen kunde komma in eller ut. Människorna i borgen fick leva på sitt förråd av mat och vatten. En belägring kunde hålla på i flera månader, och till slut kom svälten. Därför kapitulerade många borgar utan någon stor strid.",
-   "Ibland försökte angriparna storma borgen i stället. Riddare och soldater klättrade upp på murarna. Försvararna gjorde allt för att försvara borgen: de sköt pilar och kastade stenar på angriparna. Angriparna hade också katapulter, som kastade stora stenar mot murarna.",
-   "En borg kunde se ointaglig ut, men angriparna kunde ändå erövra den. I slutet av medeltiden kom kanoner, som kunde förstöra även tjocka murar. Då blev borgarna mindre viktiga i krig. Många byggdes om till fina slott. Kalmar slott i Sverige är ett exempel på en medeltida borg som blev ett slott."
+   "Människor har tillverkat vapen i många tusen år. På stenåldern gjorde man spjutspetsar av flinta eller ben. På bronsåldern, som i Norden började omkring 1700 före vår tideräkning, lärde man sig att gjuta vapen av metall. En spjutspets av brons hade ett hål i botten, så att man kunde sätta den på ett skaft av trä.",
+   "Av brons gjorde man också dolkar och svärd. Den långa, platta delen av ett svärd kallas klinga, och den vassa kanten kallas egg. Ett svärd kunde ha egg på en sida eller på båda. Med ett svärd kunde en krigare hugga på längre avstånd än med en kort dolk. Om man använde vapnet mycket blev eggen slö, och då måste den slipas igen.",
+   "Under medeltiden handlade många krig om borgar. Angriparna kunde storma en borg: många soldater sprang fram samtidigt och försökte klättra upp på murarna. Försvararna sköt pilar och kastade stenar på dem. Angriparna byggde också katapulter av trä, som kastade stora stenar mot murarna.",
+   "En borg med tjocka murar kunde se ointaglig ut. Men det fanns ett vapen som var svårare att stå emot än alla andra: svält. Om ingen mat kom in, måste försvararna till slut ge upp, hur starka murarna än var.",
+   "Vapnen har förändrats mycket sedan bronsåldern. Men frågan är densamma: hur skyddar man sig, och hur länge kan man hålla ut?"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gjorde man med vindbryggan när fienden kom?",
+    "promptSv": "Varför hade en spjutspets av brons ett hål i botten?",
     "options": [
-     "Man drog upp den.",
-     "Man förstörde den.",
-     "Man byggde en ny.",
-     "Man gick över den."
+     "För att den skulle bli lättare",
+     "För att man skulle kunna hänga den på väggen",
+     "För att den skulle bli vassare",
+     "För att man skulle kunna sätta den på ett skaft"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Om fienden kom, kunde man dra upp vindbryggan.",
-    "explanationJa": "{敵|てき}が{来|く}ると、はね{橋|ばし}を{上|あ}げることができました。"
+    "correctIndex": 3,
+    "explanationSv": "En spjutspets av brons hade ett hål i botten, så att man kunde sätta den på ett skaft av trä.",
+    "explanationJa": "{青銅|せいどう}の{穂先|ほさき}は{底|そこ}に{穴|あな}があり、{木|き}の{柄|え}に{取|と}り{付|つ}けることができました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kapitulerade många borgar utan någon stor strid?",
+    "focus": "usage",
+    "promptSv": "Vad kallas den vassa kanten på ett svärd?",
     "options": [
-     "Maten tog slut, och svälten kom.",
-     "Försvararna hade inga vapen.",
-     "Kungen ville inte ha krig.",
-     "Vallgraven hade inget vatten."
+     "Klinga",
+     "Dolk",
+     "Skaft",
+     "Egg"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Under en lång belägring tog förrådet slut, och till slut kom svälten.",
-    "explanationJa": "{長|なが}い{包囲戦|ほういせん}で{蓄|たくわ}えがなくなり、{飢|う}えが{来|き}たからです。"
+    "correctIndex": 3,
+    "explanationSv": "Den långa, platta delen av ett svärd kallas klinga, och den vassa kanten kallas egg.",
+    "explanationJa": "{剣|けん}の{長|なが}くて{平|たい}らな{部分|ぶぶん}は「klinga」、{鋭|するど}い{縁|ふち}は「egg」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Försvararna kastade stenar på angriparna.",
-    "correct": true,
-    "explanationSv": "Ja. De sköt pilar och kastade stenar på angriparna."
+    "statementSv": "Katapulterna var gjorda av sten.",
+    "correct": false,
+    "explanationSv": "Angriparna byggde också katapulter av trä, som kastade stora stenar mot murarna.",
+    "explanationJa": "{攻|せ}める{側|がわ}は{木|き}で{投石機|とうせきき}を{作|つく}り、{大|おお}きな{石|いし}を{城壁|じょうへき}に{向|む}けて{投|な}げました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad betyder ”storma borgen” i texten?",
+    "focus": "inference",
+    "promptSv": "Vad menar texten med att svält var ett vapen?",
     "options": [
-     "Anfalla borgen snabbt och hårt",
-     "Det blåser mycket runt borgen",
-     "Bygga om borgen till ett slott",
-     "Lämna borgen på natten"
+     "Soldaterna kastade mat på fienden",
+     "Utan mat måste försvararna till slut ge upp",
+     "Angriparna åt upp försvararnas mat",
+     "Svält gjorde murarna svagare"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Här betyder storma att anfalla snabbt och hårt. Betydelsen ”det blåser mycket” passar inte.",
-    "explanationJa": "ここでは「{突撃|とつげき}する」という{意味|いみ}です。「{嵐|あらし}が{吹|ふ}く」という{意味|いみ}ではありません。"
+    "correctIndex": 1,
+    "explanationSv": "Om ingen mat kom in, måste försvararna till slut ge upp, hur starka murarna än var.",
+    "explanationJa": "{食料|しょくりょう}が{入|はい}ってこなければ、{城壁|じょうへき}がどんなに{強|つよ}くても、{守|まも}る{側|がわ}は{最後|さいご}には{降参|こうさん}するしかありませんでした。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
-    "promptSv": "Varför blev borgarna mindre viktiga i krig?",
-    "options": [
-     "Kanoner kunde förstöra även tjocka murar.",
-     "Det fanns inga kungar längre.",
-     "Riddarna ville inte ha rustning.",
-     "Borgarna var för små."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I slutet av medeltiden kom kanoner, som kunde förstöra även tjocka murar.",
-    "explanationJa": "{中世|ちゅうせい}の{終|お}わりごろ、{厚|あつ}い{城壁|じょうへき}も{壊|こわ}せる{大砲|たいほう}が{登場|とうじょう}したからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kalmar slott började som ett försvarstorn omkring år 1180 och fick ringmur och fler torn på 1200-talet. Under Gustav Vasa och hans söner Erik XIV och Johan III byggdes den medeltida borgen om till ett renässansslott.",
-    "source": "Kalmar slott, ”Slottets historia” (kalmarslott.se)",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I slutet av medeltiden kunde kanoner skada och förstöra murar som tidigare ansetts ointagliga, och borgarnas militära betydelse minskade.",
-    "source": "Wikipedia (engelska), ”Medieval cannon”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Ett svärd var bättre än en dolk om man ville slåss på avstånd.",
+    "correct": true,
+    "explanationSv": "Med ett svärd kunde en krigare hugga på längre avstånd än med en kort dolk.",
+    "explanationJa": "{剣|けん}なら、{短|みじか}い{短剣|たんけん}よりも{離|はな}れたところから{斬|き}りつけることができました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om medeltida borgar och belägringar i Europa, och jämför gärna med japanska slott (till exempel Himeji) och hur de försvarades.",
+  "scenarioSv": "Ni pratar om vapen, borgar och krig i historien på ett lugnt och sakligt sätt.",
   "discussionPoints": [
-   "Hur var en medeltida borg byggd för att försvaras?",
-   "Varför var en belägring ofta ett bättre val än att storma?",
-   "Likheter och skillnader mellan europeiska borgar och japanska slott.",
-   "Skulle du vilja ha bott i en borg? Varför eller varför inte?"
+   "Har du sett gamla vapen på ett museum? Vad minns du av dem?",
+   "Varför tror du att metall var så viktigt för människor förr?",
+   "Vad vet du om japanska svärd och hur de tillverkades?",
+   "Vad tror du var svårast för försvararna i en borg?"
   ]
- }
+ },
+ "standard": 2
 }
