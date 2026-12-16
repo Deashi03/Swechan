@@ -1,18 +1,20 @@
 {
  "id": "m.gripande-och-anhallande",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Gripande och anhållande",
  "titleJa": "{逮捕|たいほ}と{身柄|みがら}{拘束|こうそく}",
- "descriptionSv": "Här lär du dig vad som händer från det att polisen griper någon tills en domstol beslutar om häktning. Du får veta vem som bestämmer i varje steg och vilka skäl som krävs för att en misstänkt ska få stanna kvar.",
- "descriptionJa": "ここでは、{警察|けいさつ}が{人|ひと}を{逮捕|たいほ}してから、{裁判所|さいばんしょ}が{勾留|こうりゅう}を{決|き}めるまでに{何|なに}が{起|お}きるかを{学|まな}びます。それぞれの{段階|だんかい}で{誰|だれ}が{決|き}めるのか、{容疑者|ようぎしゃ}を{拘束|こうそく}し{続|つづ}けるにはどんな{理由|りゆう}が{必要|ひつよう}かがわかります。",
+ "descriptionSv": "Lär dig förklara vad som händer från det att någon grips tills det blir ett anhållande, vem som bestämmer i varje steg och vilka rättigheter den gripna har.",
+ "descriptionJa": "{人|ひと}が{逮捕|たいほ}されてから{身柄|みがら}{拘束|こうそく}が{決|き}まるまでに{何|なに}が{起|お}きるか、それぞれの{段階|だんかい}で{誰|だれ}が{決|き}めるか、そして{逮捕|たいほ}された{人|ひと}にどんな{権利|けんり}があるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T03",
  "tags": [
   "juridik",
   "polis"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vittnen-och-forhor"
+ ],
  "related": [],
  "recommendedOrder": 1400.6028999999999,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Natten då Oskar greps",
+  "titleSv": "Från gripande till anhållande",
   "paragraphs": [
-   "Klockan två en natt ser två poliser en ung man som försöker öppna en bil med en kniv. De tar honom på bar gärning. Mannen heter Oskar. Han springer, men poliserna hinner fram och griper honom.",
-   "Oskar gör motstånd och försöker springa iväg. Till slut får poliserna på honom handfängsel. Nu är han frihetsberövad. Efter gripandet kör de honom till polisstationen.",
-   "På polisstationen förhör polisen honom. Efter förhöret beslutas att han ska anhållas, och han får sova i en cell. En polis underrättar hans närstående: hans mamma får veta att han är anhållen.",
-   "Nu finns det bara några dagar. Om Oskar ska stanna kvar längre, måste en domstol häkta honom. Då måste han vara misstänkt på sannolika skäl. Det måste också finnas till exempel flyktfara eller risk att han försvårar utredningen, till exempel genom att ringa ett vittne.",
-   "Domstolen tycker inte att det finns skäl att häkta honom. Oskar har ett hem och ett jobb, och det finns ingen flyktfara. Anhållandet tar slut, och Oskar är på fri fot igen. Han slipper sitta på häktet, men han är fortfarande misstänkt."
+   "Den som tas på bar gärning, alltså just när hen håller på att begå ett brott, kan gripas direkt. I sådana fall får även en vanlig människa gripa personen, men hen måste då lämna personen till polisen så snart som möjligt. Oftast är det ändå polisen som griper någon.",
+   "Ett gripande ska helst gå lugnt till, men ibland gör personen motstånd och försöker springa iväg eller slår. Då kan polisen sätta handfängsel på hen. Den som använder våld för att göra motstånd kan få straff för det, även om det senare visar sig att hen inte hade gjort det första brottet.",
+   "Att frihetsberöva en människa är något mycket allvarligt, och därför har lagen tydliga regler. Den som är frihetsberövad har rätt att få veta varför. Polisen måste också förhöra personen snabbt efter gripandet.",
+   "Efter förhöret beslutar en jurist som leder utredningen om man ska anhålla personen. Ett anhållande betyder att personen får stanna kvar i en cell medan utredningen fortsätter. Anhållandet gäller bara i några dagar. Om personen ska stanna kvar längre måste en domstol besluta om det.",
+   "Under tiden arbetar polisen med bevisen. Ett skoavtryck på brottsplatsen kan jämföras med skorna hos den misstänkta personen, och blodspår kan visa vem som har varit på platsen. Om bevisen inte räcker måste personen släppas, men hen kan fortfarande vara misstänkt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "usage",
-    "promptSv": "Vad betyder det att poliserna tar Oskar på bar gärning?",
+    "promptSv": "Vad betyder det att någon tas på bar gärning?",
     "options": [
-     "De hittar honom hemma dagen efter",
-     "De får ett tips om honom",
-     "De ser honom just när han försöker öppna bilen",
-     "De ser honom på en film"
+     "Hen ses just när hen begår brottet",
+     "Hen hittas hemma dagen efter",
+     "Polisen får ett tips om hen",
+     "Hen syns på en film efteråt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "... ser två poliser en ung man som försöker öppna en bil med en kniv. De tar honom på bar gärning.",
-    "explanationJa": "{車|くるま}を{開|あ}けようとしているところを{見|み}つけたという{意味|いみ}です。"
+    "correctIndex": 0,
+    "explanationSv": "Den som tas på bar gärning, alltså just när hen håller på att begå ett brott, kan gripas direkt.",
+    "explanationJa": "「på bar gärning」は、{犯罪|はんざい}をしているちょうどその{時|とき}に{見|み}つかる、という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Oskar gör som poliserna säger direkt.",
+    "statementSv": "Bara polisen får gripa någon som tas på bar gärning.",
     "correct": false,
-    "explanationSv": "Oskar gör motstånd och försöker springa iväg.",
-    "explanationJa": "オスカルは{抵抗|ていこう}しました。"
+    "explanationSv": "I sådana fall får även en vanlig människa gripa personen, men hen måste då lämna personen till polisen så snart som möjligt.",
+    "explanationJa": "{現行犯|げんこうはん}なら{一般|いっぱん}の{人|ひと}も{逮捕|たいほ}できますが、すぐに{警察|けいさつ}に{引|ひ}き{渡|わた}さなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vem underrättas om att Oskar är anhållen?",
+    "promptSv": "Hur länge gäller ett anhållande?",
     "options": [
-     "Hans chef",
-     "Bilens ägare",
-     "Hans mamma",
-     "Ett vittne"
+     "I ett helt år",
+     "Bara i några dagar",
+     "Tills personen själv vill gå",
+     "I en timme"
     ],
-    "correctIndex": 2,
-    "explanationSv": "... hans mamma får veta att han är anhållen.",
-    "explanationJa": "お{母|かあ}さんに{知|し}らされました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem kan häkta Oskar?",
-    "options": [
-     "En domstol",
-     "Poliserna på gatan",
-     "Hans mamma",
-     "Ett vittne"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Om Oskar ska stanna kvar längre, måste en domstol häkta honom.",
-    "explanationJa": "{勾留|こうりゅう}を{決|き}めるのは{裁判所|さいばんしょ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Anhållandet gäller bara i några dagar.",
+    "explanationJa": "{身柄|みがら}の{拘束|こうそく}は{数日間|すうじつかん}だけ{有効|ゆうこう}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Ett skoavtryck kan hjälpa polisen att visa vem som har varit på brottsplatsen.",
+    "correct": true,
+    "explanationSv": "Ett skoavtryck på brottsplatsen kan jämföras med skorna hos den misstänkta personen, och blodspår kan visa vem som har varit på platsen.",
+    "explanationJa": "{現場|げんば}の{靴|くつ}の{跡|あと}を{容疑者|ようぎしゃ}の{靴|くつ}と{比|くら}べることができます。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Oskar är inte längre misstänkt när han är på fri fot.",
-    "correct": false,
-    "explanationSv": "Han slipper sitta på häktet, men han är fortfarande misstänkt.",
-    "explanationJa": "{釈放|しゃくほう}されても、{容疑|ようぎ}はまだ{残|のこ}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Polisen får gripa den som kan anhållas. Var och en får gripa den som har begått ett brott som kan ge fängelse och som påträffas på bar gärning eller flyende fot, och ska genast lämna över personen till polisen.",
-    "source": "Rättegångsbalken 24 kap. 7 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Åklagaren beslutar om anhållande.",
-    "source": "Rättegångsbalken 24 kap. 6 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En närstående ska underrättas om anhållandet, om det kan ske utan men för utredningen.",
-    "source": "Rättegångsbalken 24 kap. 9 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Häktning beslutas av rätten och kräver sannolika skäl och till exempel flyktfara eller risk att den misstänkte försvårar utredningen. Häktningsframställan ska göras senast kl. 12 tredje dagen efter anhållningsbeslutet, och förhandlingen ska hållas senast fyra dagar efter gripandet.",
-    "source": "Rättegångsbalken 24 kap. 1, 12 och 13 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Våldsamt motstånd mot polis är straffbart.",
-    "source": "Brottsbalken 17 kap. 5 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför har lagen tydliga regler för när man får frihetsberöva någon?",
+    "options": [
+     "För att polisen har för lite tid",
+     "För att cellerna är för små",
+     "För att vittnen ska kunna vittna",
+     "För att det är något mycket allvarligt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Att frihetsberöva en människa är något mycket allvarligt, och därför har lagen tydliga regler.",
+    "explanationJa": "{人|ひと}の{自由|じゆう}を{奪|うば}うことはとても{重大|じゅうだい}なので、{法律|ほうりつ}にはっきりした{規則|きそく}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gripande, anhållande och häktning.",
+  "scenarioSv": "Ni pratar om vad som händer när polisen griper någon.",
   "discussionPoints": [
-   "Varför tror du att bara en domstol får häkta någon?",
    "Vad tycker du om att vanliga människor ibland får gripa någon på bar gärning?",
-   "Varför ska en närstående underrättas när någon är anhållen?",
-   "Hur skulle du känna dig om du var frihetsberövad men oskyldig?"
+   "Varför tror du att bara en domstol får besluta att någon ska stanna kvar länge?",
+   "Hur skulle du känna dig om du var frihetsberövad men oskyldig?",
+   "Vad vet du om hur gripanden går till i Japan?"
   ]
  },
  "standard": 2
