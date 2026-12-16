@@ -1,7 +1,7 @@
 {
  "id": "m.hitta-en-adress",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hitta en adress",
  "titleJa": "{住所|じゅうしょ}を{探|さが}す",
  "descriptionSv": "Lär dig hitta fram till en adress i en svensk stad, med husnummer, portkod och våningar som räknas på svenskt sätt.",
@@ -61,12 +61,12 @@
  "reading": {
   "titleSv": "Middag hos Jonas",
   "paragraphs": [
-   "Yui ska äta middag hos sin vän Jonas. Han har skickat ett sms: ”Jag bor på Storgatan 7. Det är tre kvarter från stationen.”",
-   "Yui hittar ingen gatuskylt, så hon frågar en kvinna. – Storgatan börjar vid det gula hörnhuset, säger kvinnan.",
-   "På Storgatan ser Yui att udda nummer ligger på vänster sida och jämna nummer på höger sida.",
+   "Yuki ska äta middag hos sin vän Jonas. Han har skickat ett sms: ”Jag bor på Storgatan 7. Det är tre kvarter från stationen.”",
+   "Yuki hittar ingen gatuskylt, så hon frågar en kvinna. – Storgatan börjar vid det gula hörnhuset, säger kvinnan och pekar.",
+   "På Storgatan ser Yuki att udda nummer ligger på vänster sida och jämna nummer på höger sida. Nummer 7 är ett stort, grått hus.",
    "Jonas skrev också: ”Jag bor i gårdshuset, på baksidan. Slå koden 4512 vid porten. Gå sedan in på gården. Mitt hus är det röda.”",
-   "Vid gårdshuset finns en porttelefon. Yui ringer på. – Kom upp! Jag bor en trappa upp, säger Jonas.",
-   "I hissen står det våningsplan 0, 1 och 2. Yui trycker på 1. Jonas öppnar dörren. – Bra att du hittade fram!"
+   "Yuki slår koden, och porten öppnas. På gården leker några barn. Vid dörren till gårdshuset finns en porttelefon. Yuki ringer på. – Kom upp! Jag bor en trappa upp, säger Jonas.",
+   "I hissen står det 0, 1 och 2. Yuki trycker på 1. Jonas öppnar dörren. – Bra att du hittade hit!"
   ],
   "questions": [
    {
@@ -76,13 +76,13 @@
     "promptSv": "Hur långt från stationen bor Jonas?",
     "options": [
      "Tre kilometer",
-     "Tre kvarter",
      "Ett kvarter",
+     "Tre kvarter",
      "Långt bort"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanationSv": "Det är tre kvarter från stationen.",
-    "explanationJa": "3ブロックです。"
+    "explanationJa": "ヨナスの{家|いえ}は{駅|えき}から3ブロックです。"
    },
    {
     "kind": "choice",
@@ -96,41 +96,41 @@
      "Vid det gula hörnhuset"
     ],
     "correctIndex": 3,
-    "explanationSv": "Storgatan börjar vid det gula hörnhuset.",
-    "explanationJa": "{角|かど}の{黄色|きいろ}い{建物|たてもの}です。"
+    "explanationSv": "– Storgatan börjar vid det gula hörnhuset, säger kvinnan och pekar.",
+    "explanationJa": "ストール{通|どお}りは、{角|かど}の{黄色|きいろ}い{建物|たてもの}から{始|はじ}まります。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Nummer 7 ligger på vänster sida.",
+    "focus": "inference",
+    "statementSv": "Jonas hus ligger på vänster sida av Storgatan.",
     "correct": true,
-    "explanationSv": "Udda nummer ligger på vänster sida.",
-    "explanationJa": "{奇数|きすう}なので{左|ひだり}です。"
+    "explanationSv": "På Storgatan ser Yuki att udda nummer ligger på vänster sida och jämna nummer på höger sida.",
+    "explanationJa": "7は{奇数|きすう}なので、{左側|ひだりがわ}にあります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad gör Yui vid porten?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Jonas bor i gårdshuset?",
     "options": [
-     "Ringer på",
-     "Väntar",
-     "Ringer Jonas",
-     "Slår koden"
+     "Han bor i ett hus på landet.",
+     "Han bor i det gula hörnhuset.",
+     "Han bor på bottenvåningen vid gatan.",
+     "Hans hus står inne på gården, bakom huset vid gatan."
     ],
     "correctIndex": 3,
-    "explanationSv": "Slå koden 4512 vid porten.",
-    "explanationJa": "コードを{押|お}します。"
+    "explanationSv": "”Jag bor i gårdshuset, på baksidan.",
+    "explanationJa": "「gårdshus」は、{通|とお}りに{面|めん}した{建物|たてもの}の{裏|うら}、{中庭|なかにわ}の{中|なか}にある{建物|たてもの}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Yui trycker på 2 i hissen.",
+    "focus": "detail",
+    "statementSv": "Yuki ringer på porttelefonen vid porten mot gatan.",
     "correct": false,
-    "explanationSv": "Yui trycker på 1.",
-    "explanationJa": "1を{押|お}します。"
+    "explanationSv": "Vid dörren till gårdshuset finns en porttelefon.",
+    "explanationJa": "インターホンは{通|とお}りの{門|もん}ではなく、{中庭|なかにわ}の{奥|おく}の{建物|たてもの}のドアにあります。{門|もん}ではコードを{押|お}しました。"
    }
   ]
  },
