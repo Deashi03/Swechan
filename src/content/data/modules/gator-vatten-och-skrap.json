@@ -1,0 +1,162 @@
+{
+ "id": "m.gator-vatten-och-skrap",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Gator, vatten och skräp",
+ "titleJa": "{道路|どうろ}、{水|みず}、ごみ",
+ "descriptionSv": "Lär dig förstå information från kommunen om vatten, avlopp och rena gator och berätta vad du själv kan göra.",
+ "descriptionJa": "{水|みず}や{排水|はいすい}、きれいな{道路|どうろ}についての{自治体|じちたい}のお{知|し}らせを{理解|りかい}し、{自分|じぶん}にできることを{話|はな}せるようになります。",
+ "categoryId": "R03-A05-T03",
+ "tags": [
+  "samhällsservice",
+  "gator",
+  "vatten"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.besok-i-en-offentlig-byggnad"
+ ],
+ "related": [],
+ "recommendedOrder": 1700.5273,
+ "words": [
+  {
+   "senseId": "s.samhällsinformation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sopmaskin.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lövblåsare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skräpa-ner.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nedskräpning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avlopp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dagvatten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vattenbrist.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bevattningsförbud.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återvinning.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Nytt från kommunen i sommar",
+  "paragraphs": [
+   "Här kommer samhällsinformation till alla som bor i kommunen. Du kan också läsa den på flera andra språk på vår webbplats.",
+   "Vattenbrist: Det har varit en varm och torr sommar, och det finns för lite vatten. Därför har kommunen infört bevattningsförbud från och med måndag. Du får inte vattna gräsmattan eller tvätta bilen med slang. Blommor får du vattna för hand.",
+   "Avlopp och dagvatten: Häll aldrig fett i avloppet i köket, eftersom fettet blir hårt i rören. Häll inte heller färg eller olja i brunnarna på gatan. Dagvattnet från gatorna går ofta direkt ut i sjön.",
+   "Rena gator: Varje morgon kör en sopmaskin genom centrum, och i parkerna tar vi bort löv med lövblåsare. Men efter helgerna ligger det mycket skräp på torget. Det är tråkigt när folk skräpar ner. Nedskräpning kostar kommunen mycket pengar varje år, och man kan få böter.",
+   "Återvinning: Sortera dina sopor hemma. Av gammalt glas, metall och papper kan man göra nya saker. På webbplatsen finns en karta som visar var du kan lämna dina sopor."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför har kommunen infört bevattningsförbud?",
+    "options": [
+     "Det finns för lite vatten efter en torr sommar.",
+     "Vattnet är smutsigt.",
+     "Det regnar för mycket.",
+     "Rören i staden är trasiga."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det har varit en varm och torr sommar, och det finns för lite vatten.",
+    "explanationJa": "{暑|あつ}くて{雨|あめ}の{少|すく}ない{夏|なつ}だったので、{水|みず}が{足|た}りません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad får man göra under bevattningsförbudet?",
+    "options": [
+     "Vattna gräsmattan med slang",
+     "Vattna blommor för hand",
+     "Tvätta bilen med slang",
+     "Vattna grönsakerna med slang"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Blommor får du vattna för hand.",
+    "explanationJa": "{花|はな}に{手|て}で{水|みず}をやるのはかまいません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Det är dåligt för sjön om man häller olja i en brunn på gatan.",
+    "correct": true,
+    "explanationSv": "Dagvattnet från gatorna går ofta direkt ut i sjön.",
+    "explanationJa": "{道路|どうろ}の{雨水|あまみず}はそのまま{湖|みずうみ}に{流|なが}れるので、{油|あぶら}を{流|なが}すと{湖|みずうみ}が{汚|よご}れます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad tar kommunen bort med lövblåsare?",
+    "options": [
+     "Snö på gatorna",
+     "Löv i parkerna",
+     "Skräp på torget",
+     "Vatten i brunnarna"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Varje morgon kör en sopmaskin genom centrum, och i parkerna tar vi bort löv med lövblåsare.",
+    "explanationJa": "{公園|こうえん}では、ブロワーで{落|お}ち{葉|ば}を{取|と}り{除|のぞ}きます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Nedskräpning är gratis för kommunen.",
+    "correct": false,
+    "explanationSv": "Nedskräpning kostar kommunen mycket pengar varje år, och man kan få böter.",
+    "explanationJa": "ポイ{捨|す}ては{毎年|まいとし}{市|し}に{多|おお}くのお{金|かね}をかけさせています。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Nedskräpning är förbjuden enligt miljöbalken, och polisen kan ge en ordningsbot för nedskräpning.",
+    "source": "Miljöbalken 15 kap. och 29 kap.; Polismyndigheten",
+    "checked": "2026-12-16",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Dagvatten leds ofta direkt till sjöar och vattendrag utan rening i reningsverk.",
+    "source": "Svenskt Vatten, ”Dagvatten”",
+    "checked": "2026-12-16",
+    "recheck": "aldrig"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om vad kommunen gör och om vad man själv kan göra för gatorna och vattnet.",
+  "discussionPoints": [
+   "Var hittar du samhällsinformation om din kommun?",
+   "Har du varit med om vattenbrist eller bevattningsförbud?",
+   "Är det mycket skräp på gatorna där du bor? Varför tror du det?",
+   "Hur sorterar man sopor för återvinning i Japan?"
+  ]
+ },
+ "standard": 2
+}
