@@ -45370,18 +45370,20 @@
   {
    "id": "m.valresultat-och-regeringsskifte",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-16",
    "titleSv": "Valresultat och regeringsskifte",
    "titleJa": "{選挙結果|せんきょけっか}と{政権交代|せいけんこうたい}",
-   "descriptionSv": "Du lär dig att tala om ett valresultat, om vinnare och förlorare på valnatten, och om vad som händer när makten byter händer och en ny regering tar över.",
-   "descriptionJa": "{選挙結果|せんきょけっか}について、{選挙|せんきょ}の{夜|よる}の{勝者|しょうしゃ}と{敗者|はいしゃ}について、そして{権力|けんりょく}が{移|うつ}り{新|あたら}しい{政府|せいふ}が{引|ひ}き{継|つ}ぐときに{何|なに}が{起|お}こるかについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig läsa och diskutera ett valresultat och förklara vad som händer när makten byter händer.",
+   "descriptionJa": "{選挙結果|せんきょけっか}を{読|よ}んで{話|はな}し{合|あ}い、{権力|けんりょく}が{交代|こうたい}するときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T03",
    "tags": [
     "politik",
     "val"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.for-och-emot-i-en-folkomrostning"
+   ],
    "related": [],
    "recommendedOrder": 1300.5076,
    "words": [
@@ -45432,18 +45434,20 @@
   {
    "id": "m.kommunfullmaktige",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Kommunfullmäktige",
    "titleJa": "{市町村議会|しちょうそんぎかい}",
-   "descriptionSv": "Du lär dig hur kommunens högsta beslutande församling arbetar, vem som sitter där och hur ett sammanträde går till, från dagordningen till yrkanden och omröstningar.",
-   "descriptionJa": "{市町村|しちょうそん}で{最|もっと}も{重要|じゅうよう}な{決定|けってい}をする{議会|ぎかい}がどのように{働|はたら}くか、そこに{誰|だれ}がいるか、そして{議事日程|ぎじにってい}から{動議|どうぎ}や{採決|さいけつ}まで、{会議|かいぎ}がどう{進|すす}むかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur en svensk kommun styrs och följa vad som händer på ett möte i kommunfullmäktige.",
+   "descriptionJa": "スウェーデンの{自治体|じちたい}がどう{運営|うんえい}されているかを{説明|せつめい}し、{市町村議会|しちょうそんぎかい}の{会議|かいぎ}の{流|なが}れを{理解|りかい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
     "kommun"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.valresultat-och-regeringsskifte"
+   ],
    "related": [],
    "recommendedOrder": 1300.5082,
    "words": [
@@ -45494,18 +45498,20 @@
   {
    "id": "m.kommunstyrelse-och-namnder",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Kommunstyrelse och nämnder",
-   "titleJa": "{執行|しっこう}{委員会|いいんかい}と{各|かく}{委員会|いいんかい}",
-   "descriptionSv": "Du lär dig hur arbetet i en kommun är organiserat, vad kommunstyrelsen och nämnderna gör och hur ansvaret delas mellan politiker och tjänstemän.",
-   "descriptionJa": "{市町村|しちょうそん}の{仕事|しごと}がどのように{組織|そしき}されているか、{執行委員会|しっこういいんかい}と{各委員会|かくいいんかい}が{何|なに}をするか、そして{政治家|せいじか}と{職員|しょくいん}の{間|あいだ}で{責任|せきにん}がどう{分|わ}けられているかを{学|まな}びます。",
+   "titleJa": "{執行委員会|しっこういいんかい}と{各種委員会|かくしゅいいんかい}",
+   "descriptionSv": "Lär dig förklara vem som fattar besluten i en kommun och vem som gör arbetet.",
+   "descriptionJa": "{自治体|じちたい}でだれが{決定|けってい}をし、だれが{仕事|しごと}をしているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
     "kommun"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kommunfullmaktige"
+   ],
    "related": [],
    "recommendedOrder": 1300.5173,
    "words": [
@@ -45556,7 +45562,7 @@
   {
    "id": "m.regioners-ansvar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Regioners ansvar",
    "titleJa": "{広域|こういき}{自治体|じちたい}の{責任|せきにん}",
    "descriptionSv": "Du lär dig vad en region är och vad den ansvarar för, framför allt sjukvården, och hur regionens politiker väljs och styr.",
@@ -45568,7 +45574,9 @@
     "vård"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.kommunstyrelse-och-namnder"
+   ],
    "related": [],
    "recommendedOrder": 1300.5204,
    "words": [
@@ -45619,11 +45627,11 @@
   {
    "id": "m.skattefinansierad-service",
    "contentVersion": 11,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Skattefinansierad service",
    "titleJa": "{税金|ぜいきん}で{賄|まかな}われるサービス",
-   "descriptionSv": "Du lär dig hur kommuner och regioner får in pengar genom skatt och statsbidrag och vilken service som betalas med skattepengar, från skolan till socialtjänsten.",
-   "descriptionJa": "{市町村|しちょうそん}やレギオンが{税金|ぜいきん}や{国|くに}の{補助金|ほじょきん}でどのようにお{金|かね}を{得|え}ているか、そして{学校|がっこう}から{社会福祉|しゃかいふくし}サービスまで、どんなサービスが{税金|ぜいきん}で{賄|まかな}われているかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur kommunerna och regionerna får sina pengar och vad skatten går till.",
+   "descriptionJa": "{市町村|しちょうそん}と{広域|こういき}{自治体|じちたい}がどのようにお{金|かね}を{得|え}て、{税金|ぜいきん}が{何|なに}に{使|つか}われるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
@@ -45631,7 +45639,9 @@
     "ekonomi"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.regioners-ansvar"
+   ],
    "related": [],
    "recommendedOrder": 1300.523,
    "words": [
@@ -45682,18 +45692,21 @@
   {
    "id": "m.lokala-beslut",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Lokala beslut",
-   "titleJa": "{地域|ちいき}の{決定|けってい}",
-   "descriptionSv": "Du lär dig hur kommunen fattar beslut om sådant som påverkar din närmiljö, som planer och bygglov, hur du kan säga din mening och hur ett beslut kan prövas i domstol.",
-   "descriptionJa": "{身近|みぢか}な{環境|かんきょう}に{影響|えいきょう}する{計画|けいかく}や{建築許可|けんちくきょか}などについて{市町村|しちょうそん}がどう{決定|けってい}するか、{自分|じぶん}の{意見|いけん}をどう{伝|つた}えられるか、そして{決定|けってい}が{裁判所|さいばんしょ}でどのように{審査|しんさ}されるかを{学|まな}びます。",
+   "titleJa": "{地方|ちほう}の{決定|けってい}",
+   "descriptionSv": "Lär dig följa ett beslut i kommunen från förslag till laga kraft och förklara hur invånarna kan påverka och överklaga.",
+   "descriptionJa": "{自治体|じちたい}の{決定|けってい}が{提案|ていあん}から{確定|かくてい}まで{進|すす}む{流|なが}れを{理解|りかい}し、{住民|じゅうみん}がどう{影響|えいきょう}を{与|あた}え、{不服|ふふく}を{申|もう}し{立|た}てられるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
-    "kommun"
+    "kommun",
+    "juridik"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.skattefinansierad-service"
+   ],
    "related": [],
    "recommendedOrder": 1300.5235,
    "words": [
@@ -45744,18 +45757,20 @@
   {
    "id": "m.medborgarforslag",
    "contentVersion": 9,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-16",
    "titleSv": "Medborgarförslag",
-   "titleJa": "{住民|じゅうみん}{提案|ていあん}",
-   "descriptionSv": "Du lär dig hur du som invånare kan påverka kommunen mellan valen, genom att lämna ett förslag, motivera det och samla stöd, och vad som händer när politikerna svarar.",
-   "descriptionJa": "{住民|じゅうみん}として、{選挙|せんきょ}と{選挙|せんきょ}の{間|あいだ}に{提案|ていあん}を{出|だ}し、その{理由|りゆう}を{説明|せつめい}し、{支持|しじ}を{集|あつ}めることで{市町村|しちょうそん}にどう{働|はたら}きかけられるか、そして{政治家|せいじか}が{回答|かいとう}するとどうなるかを{学|まな}びます。",
+   "titleJa": "{住民提案|じゅうみんていあん}",
+   "descriptionSv": "Lär dig berätta hur ett medborgarförslag går till, från motivering och underskrifter till besked från kommunen.",
+   "descriptionJa": "{住民提案|じゅうみんていあん}が、{理由|りゆう}の{説明|せつめい}や{署名|しょめい}から{自治体|じちたい}の{返事|へんじ}まで、どのように{進|すす}むかを{話|はな}せるようになります。",
    "categoryId": "R03-A01-T04",
    "tags": [
     "politik",
     "kommun"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.lokala-beslut"
+   ],
    "related": [],
    "recommendedOrder": 1300.5241,
    "words": [
@@ -45806,18 +45821,21 @@
   {
    "id": "m.diplomati-och-ambassader",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-16",
    "titleSv": "Diplomati och ambassader",
    "titleJa": "{外交|がいこう}と{大使館|たいしかん}",
-   "descriptionSv": "Lär dig hur länder håller kontakt med varandra genom ambassader och diplomater, och vad som händer när relationen blir sämre.",
-   "descriptionJa": "{国|くに}どうしが{大使館|たいしかん}や{外交官|がいこうかん}を{通|つう}じてどのように{関係|かんけい}を{保|たも}つか、また{関係|かんけい}が{悪|わる}くなったときに{何|なに}が{起|お}こるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur kommunen, länsstyrelsen och staten delar på ansvaret, och vad ambassader och diplomater gör.",
+   "descriptionJa": "{市町村|しちょうそん}、{県行政府|けんぎょうせいふ}、{国|くに}がどのように{責任|せきにん}を{分|わ}けているか、そして{大使館|たいしかん}や{外交官|がいこうかん}が{何|なに}をするかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
+    "kommun",
     "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.medborgarforslag"
+   ],
    "related": [],
    "recommendedOrder": 1300.5246,
    "words": [
@@ -45868,18 +45886,21 @@
   {
    "id": "m.fordrag-och-avtal",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Fördrag och avtal",
    "titleJa": "{条約|じょうやく}と{協定|きょうてい}",
-   "descriptionSv": "Lär dig hur länder gör avtal med varandra, från förhandling och underskrift till hur ett avtal börjar gälla, följs eller bryts.",
-   "descriptionJa": "{国|くに}どうしがどのように{協定|きょうてい}を{結|むす}ぶか、{交渉|こうしょう}や{署名|しょめい}から、{協定|きょうてい}が{発効|はっこう}し、{守|まも}られ、または{破|やぶ}られるまでを{学|まな}びます。",
+   "descriptionSv": "Lär dig berätta om hur länder har kontakt med varandra genom fördrag, besök och diplomater, och vad som händer när de blir osams.",
+   "descriptionJa": "{国|くに}どうしが{条約|じょうやく}、{訪問|ほうもん}、{外交官|がいこうかん}を{通|つう}じてどのように{関係|かんけい}を{持|も}ち、{対立|たいりつ}したときに{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt"
+    "internationellt",
+    "japan"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.diplomati-och-ambassader"
+   ],
    "related": [],
    "recommendedOrder": 1300.5251,
    "words": [
@@ -45930,19 +45951,21 @@
   {
    "id": "m.eus-institutioner",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "EU:s institutioner",
    "titleJa": "EUの{機関|きかん}",
-   "descriptionSv": "Lär dig hur EU fungerar: vilka institutioner som föreslår, beslutar och dömer, och hur EU:s lagar påverkar livet i Sverige.",
-   "descriptionJa": "EUのしくみを{学|まな}びます。どの{機関|きかん}が{提案|ていあん}し、{決定|けってい}し、{判決|はんけつ}を{下|くだ}すのか、そしてEUの{法律|ほうりつ}がスウェーデンの{生活|せいかつ}にどう{影響|えいきょう}するかがわかるようになります。",
+   "descriptionSv": "Lär dig förklara hur EU och andra länder gör avtal med varandra, från undertecknande till ratificering, och vad länderna åtar sig.",
+   "descriptionJa": "EUとほかの{国|くに}がどのように{協定|きょうてい}を{結|むす}ぶか、{署名|しょめい}から{批准|ひじゅん}までの{流|なが}れと、{国|くに}が{何|なに}を{約束|やくそく}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt",
-    "EU"
+    "EU",
+    "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.fordrag-och-avtal"
+   ],
    "related": [],
    "recommendedOrder": 1300.5256,
    "words": [
@@ -45991,21 +46014,23 @@
    "bodyFile": "eus-institutioner.json"
   },
   {
-   "id": "m.fo-261",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Internationell politik, fortsättning 1 (utkast)",
-   "titleJa": "EUの{機関|きかん}",
-   "descriptionSv": "Lär dig hur EU fungerar: vilka institutioner som föreslår, beslutar och dömer, och hur EU:s lagar påverkar livet i Sverige.",
-   "descriptionJa": "EUのしくみを{学|まな}びます。どの{機関|きかん}が{提案|ていあん}し、{決定|けってい}し、{判決|はんけつ}を{下|くだ}すのか、そしてEUの{法律|ほうりつ}がスウェーデンの{生活|せいかつ}にどう{影響|えいきょう}するかがわかるようになります。",
+   "id": "m.sa-beslutar-eu",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Så beslutar EU",
+   "titleJa": "EUの{決定|けってい}のしくみ",
+   "descriptionSv": "Lär dig förklara vad EU:s institutioner gör och hur en ny lag i EU blir till, från förslag till direktiv.",
+   "descriptionJa": "EUの{各機関|かくきかん}が{何|なに}をしているか、そして{新|あたら}しい{法律|ほうりつ}が{提案|ていあん}から{指令|しれい}になるまでの{流|なが}れを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "internationellt",
-    "EU"
+    "EU",
+    "internationellt"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.eus-institutioner"
+   ],
    "related": [],
    "recommendedOrder": 1300.5261,
    "words": [
@@ -46051,24 +46076,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-261.json"
+   "bodyFile": "sa-beslutar-eu.json"
   },
   {
    "id": "m.fn-och-internationella-organisationer",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "FN och internationella organisationer",
-   "titleJa": "{国連|こくれん}と{国際機関|こくさいきかん}",
-   "descriptionSv": "Lär dig hur FN och andra internationella organisationer arbetar för fred, mänskliga rättigheter och hjälp till människor i nöd.",
-   "descriptionJa": "{国連|こくれん}やほかの{国際機関|こくさいきかん}が、{平和|へいわ}、{人権|じんけん}、{困|こま}っている{人|ひと}たちへの{援助|えんじょ}のためにどのように{活動|かつどう}しているかを{学|まな}びます。",
+   "titleJa": "{国連|こくれん}と{国際機関|こっさいきかん}",
+   "descriptionSv": "Lär dig förklara hur FN är uppbyggt, vad generalförsamlingen och säkerhetsrådet gör och hur FN arbetar för fred och hjälp.",
+   "descriptionJa": "{国連|こくれん}のしくみ、{総会|そうかい}と{安全保障理事会|あんぜんほしょうりじかい}の{役割|やくわり}、そして{平和|へいわ}と{援助|えんじょ}のための{活動|かつどう}を{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
     "internationellt",
     "FN"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.sa-beslutar-eu"
+   ],
    "related": [],
    "recommendedOrder": 1300.5267,
    "words": [
@@ -47251,20 +47278,22 @@
    "bodyFile": "brottets-rekvisit.json"
   },
   {
-   "id": "m.fo-101",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Brott & straff, fortsättning 1 (utkast)",
-   "titleJa": "{犯罪|はんざい}の{構成要件|こうせいようけん}",
-   "descriptionSv": "Du lär dig vad som krävs för att en handling ska vara ett brott i Sverige: att den står i lag, att gärningspersonen är straffmyndig, och när nödvärn eller samtycke gör att man inte döms.",
-   "descriptionJa": "スウェーデンで{行為|こうい}が{犯罪|はんざい}になるために{何|なに}が{必要|ひつよう}かを{学|まな}びます。{法律|ほうりつ}に{書|か}かれていること、{犯人|はんにん}が{刑事責任年齢|けいじせきにんねんれい}に{達|たっ}していること、そして{正当防衛|せいとうぼうえい}や{同意|どうい}があると{罰|ばっ}せられない{場合|ばあい}があることです。",
+   "id": "m.brott-garning-och-rekvisit",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Brott, gärning och rekvisit",
+   "titleJa": "{犯罪|はんざい}・{行為|こうい}・{構成要件|こうせいようけん}",
+   "descriptionSv": "Lär dig förklara när en handling blir ett brott enligt svensk lag och när man inte kan få straff.",
+   "descriptionJa": "スウェーデンの{法律|ほうりつ}で、ある{行為|こうい}がいつ{犯罪|はんざい}になり、どんなときに{罰|ばつ}を{受|う}けないかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.brottets-rekvisit"
+   ],
    "related": [],
    "recommendedOrder": 1400.5101,
    "words": [
@@ -47310,23 +47339,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-101.json"
+   "bodyFile": "brott-garning-och-rekvisit.json"
   },
   {
    "id": "m.uppsat-och-oaktsamhet",
    "contentVersion": 5,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Uppsåt och oaktsamhet",
-   "titleJa": "{故意|こい}と{過失|かしつ}",
-   "descriptionSv": "Du lär dig skilja på om någon har gjort något med avsikt, av oaktsamhet eller genom en olyckshändelse, och varför skillnaden spelar roll när en domstol bestämmer om det är ett brott.",
-   "descriptionJa": "だれかが{何|なに}かをわざとしたのか、{不注意|ふちゅうい}でしたのか、それとも{不慮|ふりょ}の{事故|じこ}だったのかを{区別|くべつ}することを{学|まな}びます。また、{裁判所|さいばんしょ}が{犯罪|はんざい}かどうかを{決|き}めるときに、なぜその{違|ちが}いが{大切|たいせつ}なのかも{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Uppsåt, avsikt och ansvar",
+   "titleJa": "{故意|こい}・{意図|いと}・{責任|せきにん}",
+   "descriptionSv": "Lär dig förklara vad uppsåt betyder i juridiken och hur man skiljer en avsiktlig handling från ett misstag.",
+   "descriptionJa": "{法律|ほうりつ}での「{故意|こい}」の{意味|いみ}を{説明|せつめい}し、わざとした{行為|こうい}と{間違|まちが}いを{区別|くべつ}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.brott-garning-och-rekvisit"
+   ],
    "related": [],
    "recommendedOrder": 1400.5107,
    "words": [
@@ -47377,18 +47408,20 @@
   {
    "id": "m.forsok-och-medverkan",
    "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Försök och medverkan",
-   "titleJa": "{未遂|みすい}と{共犯|きょうはん}",
-   "descriptionSv": "Du lär dig tala om brott som inte blev fullbordade och om brott som flera har gjort tillsammans: förberedelse, försök, anstiftan och medhjälp, och vad som händer om man ångrar sig i tid.",
-   "descriptionJa": "{完成|かんせい}しなかった{犯罪|はんざい}や、{何人|なんにん}かでいっしょにした{犯罪|はんざい}について{話|はな}せるようになります。{予備|よび}、{未遂|みすい}、{教唆|きょうさ}、{幇助|ほうじょ}、そして{間|ま}に{合|あ}ううちに{思|おも}いとどまったらどうなるかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Oaktsamhet och försök till brott",
+   "titleJa": "{過失|かしつ}と{犯罪|はんざい}の{未遂|みすい}",
+   "descriptionSv": "Lär dig förklara när man kan få straff utan att ha velat något och vilka steg ett brott har innan det är klart.",
+   "descriptionJa": "{望|のぞ}んでいなくても{罰|ばつ}を{受|う}ける{場合|ばあい}と、{犯罪|はんざい}が{完成|かんせい}するまでの{段階|だんかい}を{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.uppsat-och-oaktsamhet"
+   ],
    "related": [],
    "recommendedOrder": 1400.5113,
    "words": [
@@ -47439,18 +47472,20 @@
   {
    "id": "m.boter-och-fangelse",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Böter och fängelse",
-   "titleJa": "{罰金|ばっきん}と{拘禁刑|こうきんけい}",
-   "descriptionSv": "Du lär dig hur straff fungerar i Sverige: hur böter räknas ut, vad som händer med den som döms till fängelse, och hur en fånge kan få permission och till sist bli frigiven.",
-   "descriptionJa": "スウェーデンの{刑罰|けいばつ}のしくみを{学|まな}びます。{罰金|ばっきん}がどのように{計算|けいさん}されるか、{拘禁刑|こうきんけい}を{受|う}けた{人|ひと}がどうなるか、そして{受刑者|じゅけいしゃ}がどのように{一時外出|いちじがいしゅつ}を{許|ゆる}され、{最後|さいご}に{釈放|しゃくほう}されるかです。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Medverkan till brott",
+   "titleJa": "{犯罪|はんざい}への{関与|かんよ}",
+   "descriptionSv": "Lär dig förklara hur flera personer kan dela ansvaret för ett brott och vad som skiljer olika sätt att medverka.",
+   "descriptionJa": "{何人|なんにん}かが{犯罪|はんざい}の{責任|せきにん}をどう{分|わ}け{合|あ}うか、また{関与|かんよ}のしかたの{違|ちが}いを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.forsok-och-medverkan"
+   ],
    "related": [],
    "recommendedOrder": 1400.5119,
    "words": [
@@ -47499,20 +47534,22 @@
    "bodyFile": "boter-och-fangelse.json"
   },
   {
-   "id": "m.fo-125",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Brott & straff, fortsättning 2 (utkast)",
-   "titleJa": "{罰金|ばっきん}と{拘禁刑|こうきんけい}",
-   "descriptionSv": "Du lär dig hur straff fungerar i Sverige: hur böter räknas ut, vad som händer med den som döms till fängelse, och hur en fånge kan få permission och till sist bli frigiven.",
-   "descriptionJa": "スウェーデンの{刑罰|けいばつ}のしくみを{学|まな}びます。{罰金|ばっきん}がどのように{計算|けいさん}されるか、{拘禁刑|こうきんけい}を{受|う}けた{人|ひと}がどうなるか、そして{受刑者|じゅけいしゃ}がどのように{一時外出|いちじがいしゅつ}を{許|ゆる}され、{最後|さいご}に{釈放|しゃくほう}されるかです。",
+   "id": "m.fran-boter-till-fangelse",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från böter till fängelse",
+   "titleJa": "{罰金|ばっきん}から{拘禁刑|こうきんけい}まで",
+   "descriptionSv": "Lär dig beskriva de vanligaste straffen i Sverige och förklara hur böter räknas ut.",
+   "descriptionJa": "スウェーデンの{主|おも}な{刑罰|けいばつ}を{説明|せつめい}し、{罰金|ばっきん}がどう{計算|けいさん}されるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.boter-och-fangelse"
+   ],
    "related": [],
    "recommendedOrder": 1400.5125,
    "words": [
@@ -47558,23 +47595,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-125.json"
+   "bodyFile": "fran-boter-till-fangelse.json"
   },
   {
    "id": "m.straffmatning-och-pafoljd",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Straffmätning och påföljd",
-   "titleJa": "{量刑|りょうけい}と{刑事制裁|けいじせいさい}",
-   "descriptionSv": "Du lär dig hur en domstol bestämmer straffet efter ett brott: hur allvarligt brottet är, vad som gör straffet hårdare eller mildare, och vilka påföljder det finns förutom fängelse.",
-   "descriptionJa": "{犯罪|はんざい}のあとで{裁判所|さいばんしょ}がどのように{刑|けい}を{決|き}めるかを{学|まな}びます。{犯罪|はんざい}がどれほど{重大|じゅうだい}か、{何|なに}が{刑|けい}を{重|おも}くしたり{軽|かる}くしたりするか、そして{拘禁刑|こうきんけい}のほかにどんな{刑事制裁|けいじせいさい}があるかです。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Straffmätning och frigivning",
+   "titleJa": "{量刑|りょうけい}と{釈放|しゃくほう}",
+   "descriptionSv": "Lär dig förklara hur domstolen bestämmer ett straff och vad som händer under och efter tiden i fängelse.",
+   "descriptionJa": "{裁判所|さいばんしょ}がどう{刑|けい}を{決|き}めるか、また{刑務所|けいむしょ}にいる{間|あいだ}と{出|で}た{後|あと}に{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.fran-boter-till-fangelse"
+   ],
    "related": [],
    "recommendedOrder": 1400.5144,
    "words": [
@@ -47625,18 +47664,20 @@
   {
    "id": "m.allmanprevention-och-individualprevention",
    "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Allmänprevention och individualprevention",
-   "titleJa": "{一般予防|いっぱんよぼう}と{特別予防|とくべつよぼう}",
-   "descriptionSv": "Du lär dig diskutera varför samhället straffar: för att avskräcka alla från brott, för att hindra en viss person från att återfalla, eller som vedergällning, och om hårdare straff verkligen ger färre brott.",
-   "descriptionJa": "{社会|しゃかい}がなぜ{罰|ばっ}するのかを{話|はな}し{合|あ}えるようになります。すべての{人|ひと}に{犯罪|はんざい}を{思|おも}いとどまらせるため、ある{人|ひと}が{再犯|さいはん}しないようにするため、それとも{応報|おうほう}のためか、そして{厳罰化|げんばつか}で{本当|ほんとう}に{犯罪|はんざい}が{減|へ}るのかを{考|かんが}えます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Andra påföljder än fängelse",
+   "titleJa": "{拘禁刑|こうきんけい}{以外|いがい}の{刑事制裁|けいじせいさい}",
+   "descriptionSv": "Lär dig beskriva de påföljder som domstolen kan välja i stället för fängelse och varför de finns.",
+   "descriptionJa": "{裁判所|さいばんしょ}が{拘禁刑|こうきんけい}の{代|か}わりに{選|えら}べる{刑事制裁|けいじせいさい}と、それがある{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.straffmatning-och-pafoljd"
+   ],
    "related": [],
    "recommendedOrder": 1400.515,
    "words": [
@@ -47685,20 +47726,22 @@
    "bodyFile": "allmanprevention-och-individualprevention.json"
   },
   {
-   "id": "m.fo-163",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Brott & straff, fortsättning 3 (utkast)",
-   "titleJa": "{一般予防|いっぱんよぼう}と{特別予防|とくべつよぼう}",
-   "descriptionSv": "Du lär dig diskutera varför samhället straffar: för att avskräcka alla från brott, för att hindra en viss person från att återfalla, eller som vedergällning, och om hårdare straff verkligen ger färre brott.",
-   "descriptionJa": "{社会|しゃかい}がなぜ{罰|ばっ}するのかを{話|はな}し{合|あ}えるようになります。すべての{人|ひと}に{犯罪|はんざい}を{思|おも}いとどまらせるため、ある{人|ひと}が{再犯|さいはん}しないようにするため、それとも{応報|おうほう}のためか、そして{厳罰化|げんばつか}で{本当|ほんとう}に{犯罪|はんざい}が{減|へ}るのかを{考|かんが}えます。",
+   "id": "m.varfor-samhallet-straffar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Varför samhället straffar",
+   "titleJa": "{社会|しゃかい}が{罰|ばっ}する{理由|りゆう}",
+   "descriptionSv": "Lär dig förklara vilka mål straffen har och diskutera hur samhället kan minska brotten.",
+   "descriptionJa": "{刑罰|けいばつ}の{目的|もくてき}を{説明|せつめい}し、{社会|しゃかい}がどうすれば{犯罪|はんざい}を{減|へ}らせるかを{話|はな}し{合|あ}えるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
-   "level": "B2",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.allmanprevention-och-individualprevention"
+   ],
    "related": [],
    "recommendedOrder": 1400.5163,
    "words": [
@@ -47744,23 +47787,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-163.json"
+   "bodyFile": "varfor-samhallet-straffar.json"
   },
   {
    "id": "m.vanliga-brottsrubriceringar",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Vanliga brottsrubriceringar",
-   "titleJa": "よくある{罪名|ざいめい}",
-   "descriptionSv": "Du lär dig namnen på de vanligaste brotten i Sverige, så att du förstår nyheter och polisens rapporter, och hur lagen skiljer mellan till exempel stöld och rån eller mord och dråp.",
-   "descriptionJa": "スウェーデンでよくある{犯罪|はんざい}の{名前|なまえ}を{学|まな}び、ニュースや{警察|けいさつ}の{発表|はっぴょう}がわかるようになります。また、{窃盗|せっとう}と{強盗|ごうとう}、{殺人|さつじん}と{故殺|こさつ}など、{法律|ほうりつ}がどう{区別|くべつ}しているかも{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Stöld, rån och rättskänsla",
+   "titleJa": "{窃盗|せっとう}・{強盗|ごうとう}・{正義感|せいぎかん}",
+   "descriptionSv": "Lär dig skilja mellan olika brott där någon stjäl och diskutera vad ett rättvist straff är.",
+   "descriptionJa": "{盗|ぬす}みに{関|かん}するさまざまな{犯罪|はんざい}を{区別|くべつ}し、{公正|こうせい}な{刑罰|けいばつ}とは{何|なに}かを{話|はな}し{合|あ}えるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
     "brott"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.varfor-samhallet-straffar"
+   ],
    "related": [],
    "recommendedOrder": 1400.5168,
    "words": [
@@ -47811,18 +47856,20 @@
   {
    "id": "m.polisens-arbetsuppgifter",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Polisens arbetsuppgifter",
-   "titleJa": "{警察|けいさつ}の{仕事|しごと}",
-   "descriptionSv": "Här lär du dig hur man pratar om polisens vardag: vad polisen gör för att förebygga brott och hålla ordning, hur en nykterhetskontroll går till och vad det betyder när polisen omhändertar någon.",
-   "descriptionJa": "ここでは{警察|けいさつ}の{日常|にちじょう}の{仕事|しごと}について{話|はな}す{言葉|ことば}を{学|まな}びます。{犯罪|はんざい}を{防|ふせ}ぎ{秩序|ちつじょ}を{守|まも}るために{警察|けいさつ}が{何|なに}をするか、{飲酒検問|いんしゅけんもん}がどのように{行|おこな}われるか、{警察|けいさつ}が{人|ひと}を{保護|ほご}するとはどういうことかがわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Våld, hot och andra brott",
+   "titleJa": "{暴力|ぼうりょく}・{脅迫|きょうはく}などの{犯罪|はんざい}",
+   "descriptionSv": "Lär dig skilja mellan vanliga brott och förklara vad som gör ett brott grovt.",
+   "descriptionJa": "よくある{犯罪|はんざい}を{区別|くべつ}し、どんなときに{犯罪|はんざい}が{重大|じゅうだい}とされるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T02",
    "tags": [
     "juridik",
-    "polis"
+    "brott"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vanliga-brottsrubriceringar"
+   ],
    "related": [],
    "recommendedOrder": 1400.5189,
    "words": [
@@ -47871,20 +47918,22 @@
    "bodyFile": "polisens-arbetsuppgifter.json"
   },
   {
-   "id": "m.fo-194",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Polis & brottsutredning, fortsättning 1 (utkast)",
-   "titleJa": "{警察|けいさつ}の{仕事|しごと}",
-   "descriptionSv": "Här lär du dig hur man pratar om polisens vardag: vad polisen gör för att förebygga brott och hålla ordning, hur en nykterhetskontroll går till och vad det betyder när polisen omhändertar någon.",
-   "descriptionJa": "ここでは{警察|けいさつ}の{日常|にちじょう}の{仕事|しごと}について{話|はな}す{言葉|ことば}を{学|まな}びます。{犯罪|はんざい}を{防|ふせ}ぎ{秩序|ちつじょ}を{守|まも}るために{警察|けいさつ}が{何|なに}をするか、{飲酒検問|いんしゅけんもん}がどのように{行|おこな}われるか、{警察|けいさつ}が{人|ひと}を{保護|ほご}するとはどういうことかがわかります。",
+   "id": "m.polisens-arbete-pa-gatan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Polisens arbete på gatan",
+   "titleJa": "{街|まち}での{警察|けいさつ}の{仕事|しごと}",
+   "descriptionSv": "Lär dig beskriva vad polisen gör ute på gatan och hur polisen skyddar människor.",
+   "descriptionJa": "{街|まち}で{警察|けいさつ}が{何|なに}をしているか、また{警察|けいさつ}がどのように{人|ひと}を{守|まも}っているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.polisens-arbetsuppgifter"
+   ],
    "related": [],
    "recommendedOrder": 1400.5194,
    "words": [
@@ -47930,7 +47979,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-194.json"
+   "bodyFile": "polisens-arbete-pa-gatan.json"
   },
   {
    "id": "m.anmalan-och-misstanke",
@@ -50823,18 +50872,19 @@
   {
    "id": "m.marknader-och-branscher",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Marknader och branscher",
-   "titleJa": "{市場|しじょう}と{業界|ぎょうかい}",
-   "descriptionSv": "Lär dig hur ekonomin delas in i sektorer och branscher, från gruvor och skog till handel och turism, och hur man talar om stora och små företag.",
-   "descriptionJa": "{鉱山|こうざん}や{林業|りんぎょう}から{商業|しょうぎょう}や{観光|かんこう}まで、{経済|けいざい}がどのように{部門|ぶもん}や{業界|ぎょうかい}に{分|わ}けられるか、そして{大|おお}きな{会社|かいしゃ}と{小|ちい}さな{会社|かいしゃ}についてどう{話|はな}すかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Konkurrens på marknaden",
+   "titleJa": "{市場|しじょう}での{競争|きょうそう}",
+   "descriptionSv": "Lär dig förklara hur konkurrens påverkar priserna och vad samhället gör när den inte fungerar.",
+   "descriptionJa": "{競争|きょうそう}が{値段|ねだん}にどう{影響|えいきょう}するか、また{競争|きょうそう}がうまくいかないとき{社会|しゃかい}が{何|なに}をするかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
-    "ekonomi",
-    "näringsliv"
+    "ekonomi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.priser-och-konkurrens"
+   ],
    "related": [],
    "recommendedOrder": 1500.5132,
    "words": [
@@ -50883,20 +50933,22 @@
    "bodyFile": "marknader-och-branscher.json"
   },
   {
-   "id": "m.fo-138",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Marknadsekonomi, fortsättning 1 (utkast)",
-   "titleJa": "{市場|しじょう}と{業界|ぎょうかい}",
-   "descriptionSv": "Lär dig hur ekonomin delas in i sektorer och branscher, från gruvor och skog till handel och turism, och hur man talar om stora och små företag.",
-   "descriptionJa": "{鉱山|こうざん}や{林業|りんぎょう}から{商業|しょうぎょう}や{観光|かんこう}まで、{経済|けいざい}がどのように{部門|ぶもん}や{業界|ぎょうかい}に{分|わ}けられるか、そして{大|おお}きな{会社|かいしゃ}と{小|ちい}さな{会社|かいしゃ}についてどう{話|はな}すかを{学|まな}びます。",
+   "id": "m.industri-handel-och-tjanster",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Industri, handel och tjänster",
+   "titleJa": "{工業|こうぎょう}・{商業|しょうぎょう}・サービス",
+   "descriptionSv": "Lär dig beskriva de stora delarna av den svenska ekonomin och var människor arbetar.",
+   "descriptionJa": "スウェーデン{経済|けいざい}の{主|おも}な{部分|ぶぶん}と、{人々|ひとびと}がどこで{働|はたら}いているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
     "ekonomi",
-    "näringsliv"
+    "arbete"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.marknader-och-branscher"
+   ],
    "related": [],
    "recommendedOrder": 1500.5138,
    "words": [
@@ -50942,23 +50994,24 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-138.json"
+   "bodyFile": "industri-handel-och-tjanster.json"
   },
   {
    "id": "m.produktivitet-och-tillvaxt",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Produktivitet och tillväxt",
    "titleJa": "{生産性|せいさんせい}と{経済成長|けいざいせいちょう}",
-   "descriptionSv": "Lär dig vad som får en ekonomi att växa: hur man mäter tillväxt, varför produktivitet och nya idéer är viktiga och hur det påverkar lönerna.",
-   "descriptionJa": "{経済|けいざい}を{成長|せいちょう}させるものは{何|なに}かを{学|まな}びます。{成長|せいちょう}をどう{測|はか}るか、なぜ{生産性|せいさんせい}や{新|あたら}しいアイデアが{大切|たいせつ}なのか、それが{給料|きゅうりょう}にどう{影響|えいきょう}するかを{知|し}ります。",
+   "descriptionSv": "Lär dig förklara hur man mäter ett lands ekonomi och vad som får den att växa.",
+   "descriptionJa": "{国|くに}の{経済|けいざい}をどう{測|はか}るか、また{何|なに}が{経済|けいざい}を{成長|せいちょう}させるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
-    "ekonomi",
-    "tillväxt"
+    "ekonomi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.industri-handel-och-tjanster"
+   ],
    "related": [],
    "recommendedOrder": 1500.5156,
    "words": [
@@ -51009,18 +51062,19 @@
   {
    "id": "m.konjunktur-och-arbetsloshet",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Konjunktur och arbetslöshet",
-   "titleJa": "{景気|けいき}と{失業|しつぎょう}",
-   "descriptionSv": "Lär dig hur ekonomin går upp och ner i perioder, vad det betyder för jobben och vilket stöd som finns för den som blir arbetslös.",
-   "descriptionJa": "{経済|けいざい}がどのように{良|よ}い{時期|じき}と{悪|わる}い{時期|じき}をくり{返|かえ}すのか、それが{仕事|しごと}にとって{何|なに}を{意味|いみ}するのか、そして{失業|しつぎょう}した{人|ひと}にはどんな{支援|しえん}があるのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Investeringar och konjunktur",
+   "titleJa": "{投資|とうし}と{景気|けいき}",
+   "descriptionSv": "Lär dig förklara vad som får ekonomin att växa och varför den går upp och ner.",
+   "descriptionJa": "{何|なに}が{経済|けいざい}を{成長|せいちょう}させるのか、また{景気|けいき}がなぜ{上下|じょうげ}するのかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
-    "ekonomi",
-    "arbetsmarknad"
+    "ekonomi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.produktivitet-och-tillvaxt"
+   ],
    "related": [],
    "recommendedOrder": 1500.5178,
    "words": [
@@ -51069,20 +51123,22 @@
    "bodyFile": "konjunktur-och-arbetsloshet.json"
   },
   {
-   "id": "m.fo-183",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Marknadsekonomi, fortsättning 2 (utkast)",
-   "titleJa": "{景気|けいき}と{失業|しつぎょう}",
-   "descriptionSv": "Lär dig hur ekonomin går upp och ner i perioder, vad det betyder för jobben och vilket stöd som finns för den som blir arbetslös.",
-   "descriptionJa": "{経済|けいざい}がどのように{良|よ}い{時期|じき}と{悪|わる}い{時期|じき}をくり{返|かえ}すのか、それが{仕事|しごと}にとって{何|なに}を{意味|いみ}するのか、そして{失業|しつぎょう}した{人|ひと}にはどんな{支援|しえん}があるのかを{学|まな}びます。",
+   "id": "m.lagkonjunktur-och-arbetsloshet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Lågkonjunktur och arbetslöshet",
+   "titleJa": "{不景気|ふけいき}と{失業|しつぎょう}",
+   "descriptionSv": "Lär dig förklara vad som händer på arbetsmarknaden när ekonomin går sämre och vem som drabbas mest.",
+   "descriptionJa": "{経済|けいざい}が{悪|わる}くなると{労働市場|ろうどうしじょう}で{何|なに}が{起|お}きるか、また{誰|だれ}がいちばん{影響|えいきょう}を{受|う}けるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
     "ekonomi",
-    "arbetsmarknad"
+    "arbete"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.konjunktur-och-arbetsloshet"
+   ],
    "related": [],
    "recommendedOrder": 1500.5183,
    "words": [
@@ -51128,7 +51184,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-183.json"
+   "bodyFile": "lagkonjunktur-och-arbetsloshet.json"
   },
   {
    "id": "m.v2-214",
@@ -51255,20 +51311,23 @@
    "bodyFile": "v2-228.json"
   },
   {
-   "id": "m.fo-272",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Handel och import (utkast)",
-   "titleJa": "{景気|けいき}と{失業|しつぎょう}",
-   "descriptionSv": "Lär dig hur ekonomin går upp och ner i perioder, vad det betyder för jobben och vilket stöd som finns för den som blir arbetslös.",
-   "descriptionJa": "{経済|けいざい}がどのように{良|よ}い{時期|じき}と{悪|わる}い{時期|じき}をくり{返|かえ}すのか、それが{仕事|しごと}にとって{何|なに}を{意味|いみ}するのか、そして{失業|しつぎょう}した{人|ひと}にはどんな{支援|しえん}があるのかを{学|まな}びます。",
+   "id": "m.export-och-jobb",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Export och jobb",
+   "titleJa": "{輸出|ゆしゅつ}と{雇用|こよう}",
+   "descriptionSv": "Lär dig förklara hur utrikeshandeln och växelkursen påverkar svenska företag, och vad som händer med de anställda när det går dåligt.",
+   "descriptionJa": "{外国貿易|がいこくぼうえき}や{為替|かわせ}レートがスウェーデンの{会社|かいしゃ}にどう{影響|えいきょう}するか、そして{景気|けいき}が{悪|わる}いときに{社員|しゃいん}に{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T05",
    "tags": [
     "ekonomi",
-    "arbetsmarknad"
+    "arbete",
+    "internationellt"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "C1",
+   "prerequisites": [
+    "m.lagkonjunktur-och-arbetsloshet"
+   ],
    "related": [],
    "recommendedOrder": 1500.5272,
    "words": [
@@ -51314,7 +51373,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-272.json"
+   "bodyFile": "export-och-jobb.json"
   },
   {
    "id": "m.ekonomisk-politik",
@@ -57327,16 +57386,15 @@
   {
    "id": "m.detaljplan-och-bygglov",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Detaljplan och bygglov",
-   "titleJa": "{地区詳細計画|ちくしょうさいけいかく}と{建築許可|けんちくきょか}",
-   "descriptionSv": "Lär dig hur det går till när man vill bygga till eller bygga nytt: vad detaljplanen säger, hur man söker bygglov och vilka beslut kommunen fattar på vägen.",
-   "descriptionJa": "{増築|ぞうちく}や{新築|しんちく}をしたいときの{流|なが}れを{学|まな}びます。{地区計画|ちくけいかく}に{何|なに}が{書|か}かれているか、{建築許可|けんちくきょか}をどう{申請|しんせい}するか、そして{途中|とちゅう}で{市|し}がどんな{決定|けってい}をするのかがわかるようになります。",
+   "titleJa": "{地区|ちく}{詳細|しょうさい}{計画|けいかく}と{建築|けんちく}{許可|きょか}",
+   "descriptionSv": "Lär dig förklara hur kommunen planerar marken och vad som krävs för att få bygga.",
+   "descriptionJa": "{自治体|じちたい}が{土地|とち}の{使|つか}い{方|かた}をどう{計画|けいかく}し、{建物|たてもの}を{建|た}てるには{何|なに}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering"
+    "kommun",
+    "boende"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -57390,19 +57448,20 @@
   {
    "id": "m.gator-och-kvarter",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Gator och kvarter",
-   "titleJa": "{通|とお}りと{街区|がいく}",
-   "descriptionSv": "Lär dig beskriva hur en stad är byggd, från gatornas mönster och kvarterens form till trottoarer, belysning och gångvägar.",
-   "descriptionJa": "{町|まち}がどのように{作|つく}られているかを、{通|とお}りの{形|かたち}や{街区|がいく}の{形|かたち}から、{歩道|ほどう}、{街灯|がいとう}、{歩行者|ほこうしゃ}の{道|みち}まで{説明|せつめい}できるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Byggregler och stadens gator",
+   "titleJa": "{建築|けんちく}の{決|き}まりと{町|まち}の{通|とお}り",
+   "descriptionSv": "Lär dig följa ett bygge från lov till inflyttning och beskriva hur gatorna i en stad är planerade.",
+   "descriptionJa": "{許可|きょか}から{入居|にゅうきょ}までの{建築|けんちく}の{流|なが}れを{理解|りかい}し、{町|まち}の{通|とお}りがどう{計画|けいかく}されているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering"
+    "kommun",
+    "stad"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.detaljplan-och-bygglov"
+   ],
    "related": [],
    "recommendedOrder": 1700.5094,
    "words": [
@@ -57516,20 +57575,20 @@
   {
    "id": "m.gronomraden",
    "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Grönområden",
-   "titleJa": "{緑地|りょくち}",
-   "descriptionSv": "Lär dig prata om parker, natur och odling i och nära staden, och om varför grönområden är viktiga för både människor, djur och växter.",
-   "descriptionJa": "{町|まち}の{中|なか}や{近|ちか}くにある{公園|こうえん}、{自然|しぜん}、{菜園|さいえん}について、そしてなぜ{緑地|りょくち}が{人|ひと}にも{動物|どうぶつ}にも{植物|しょくぶつ}にも{大切|たいせつ}なのかについて{話|はな}せるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Stadens kvarter och grönytor",
+   "titleJa": "{町|まち}の{街区|がいく}と{緑地|りょくち}",
+   "descriptionSv": "Lär dig beskriva hur en stadsdel planeras, från kvarteren och gatorna till grönytorna.",
+   "descriptionJa": "{街区|がいく}や{通|とお}りから{緑地|りょくち}まで、{町|まち}の{地区|ちく}がどう{計画|けいかく}されるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "natur"
+    "kommun",
+    "stad"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.gator-och-kvarter"
+   ],
    "related": [],
    "recommendedOrder": 1700.5199,
    "words": [
@@ -57578,22 +57637,23 @@
    "bodyFile": "gronomraden.json"
   },
   {
-   "id": "m.fo-209",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Bostads- & stadsplanering, fortsättning 1 (utkast)",
-   "titleJa": "{緑地|りょくち}",
-   "descriptionSv": "Lär dig prata om parker, natur och odling i och nära staden, och om varför grönområden är viktiga för både människor, djur och växter.",
-   "descriptionJa": "{町|まち}の{中|なか}や{近|ちか}くにある{公園|こうえん}、{自然|しぜん}、{菜園|さいえん}について、そしてなぜ{緑地|りょくち}が{人|ひと}にも{動物|どうぶつ}にも{植物|しょくぶつ}にも{大切|たいせつ}なのかについて{話|はな}せるようになります。",
+   "id": "m.natur-och-odling-i-staden",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Natur och odling i staden",
+   "titleJa": "{町|まち}の{自然|しぜん}と{菜園|さいえん}",
+   "descriptionSv": "Lär dig beskriva hur städer skyddar och skapar natur och diskutera hur man väger bostäder mot grönt.",
+   "descriptionJa": "{町|まち}がどのように{自然|しぜん}を{守|まも}り、{作|つく}っているかを{説明|せつめい}し、{住宅|じゅうたく}と{緑|みどり}のどちらを{優先|ゆうせん}するかを{話|はな}し{合|あ}えるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
+    "kommun",
     "stad",
-    "stadsplanering",
     "natur"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.gronomraden"
+   ],
    "related": [],
    "recommendedOrder": 1700.5209,
    "words": [
@@ -57639,25 +57699,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-209.json"
+   "bodyFile": "natur-och-odling-i-staden.json"
   },
   {
    "id": "m.trafikplanering",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Trafikplanering",
-   "titleJa": "{交通計画|こうつうけいかく}",
-   "descriptionSv": "Lär dig hur en kommun planerar trafiken så att människor kan ta sig fram säkert och smidigt, med bil, buss, cykel och till fots.",
-   "descriptionJa": "{車|くるま}、バス、{自転車|じてんしゃ}、{徒歩|とほ}で{人|ひと}が{安全|あんぜん}にスムーズに{移動|いどう}できるように、{市|し}がどのように{交通|こうつう}を{計画|けいかく}しているのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Trafikplanering och stadens natur",
+   "titleJa": "{交通計画|こうつうけいかく}と{町|まち}の{自然|しぜん}",
+   "descriptionSv": "Lär dig förklara hur en stad planerar trafiken och samtidigt försöker ge plats åt naturen.",
+   "descriptionJa": "{町|まち}がどのように{交通|こうつう}を{計画|けいかく}し、{同時|どうじ}に{自然|しぜん}の{場所|ばしょ}を{守|まも}ろうとしているかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
+    "kommun",
     "trafik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.natur-och-odling-i-staden"
+   ],
    "related": [],
    "recommendedOrder": 1700.5215,
    "words": [
@@ -57708,20 +57768,21 @@
   {
    "id": "m.nybyggnation",
    "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Nybyggnation",
-   "titleJa": "{新築|しんちく}",
-   "descriptionSv": "Lär dig följa ett nytt bostadsområde från idé till inflyttning: vem som bygger, hur ett bygge går till och hur man tittar på en ny bostad.",
-   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}ができるまでを、{計画|けいかく}から{入居|にゅうきょ}まで{追|お}えるようになります。だれが{建|た}てるのか、{工事|こうじ}がどのように{進|すす}むのか、{新|あたら}しい{住|す}まいをどう{見|み}に{行|い}くのかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Nya bostäder och trygg trafik",
+   "titleJa": "{新|あたら}しい{住宅|じゅうたく}と{安全|あんぜん}な{交通|こうつう}",
+   "descriptionSv": "Lär dig beskriva hur en ny stadsdel byggs och hur kommunen planerar trafiken där.",
+   "descriptionJa": "{新|あたら}しい{地区|ちく}がどのように{作|つく}られ、{自治体|じちたい}がそこの{交通|こうつう}をどう{計画|けいかく}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "boende"
+    "kommun",
+    "boende",
+    "trafik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.trafikplanering"
+   ],
    "related": [],
    "recommendedOrder": 1700.522,
    "words": [
@@ -57770,22 +57831,22 @@
    "bodyFile": "nybyggnation.json"
   },
   {
-   "id": "m.fo-225",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Renovering av stadsdelar (utkast)",
-   "titleJa": "{新築|しんちく}",
-   "descriptionSv": "Lär dig följa ett nytt bostadsområde från idé till inflyttning: vem som bygger, hur ett bygge går till och hur man tittar på en ny bostad.",
-   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}ができるまでを、{計画|けいかく}から{入居|にゅうきょ}まで{追|お}えるようになります。だれが{建|た}てるのか、{工事|こうじ}がどのように{進|すす}むのか、{新|あたら}しい{住|す}まいをどう{見|み}に{行|い}くのかを{学|まな}びます。",
+   "id": "m.fran-spadtag-till-inflyttning",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från spadtag till inflyttning",
+   "titleJa": "{起工|きこう}から{入居|にゅうきょ}まで",
+   "descriptionSv": "Lär dig beskriva hur ett nytt bostadsområde byggs och vad som händer när ett gammalt område rustas upp.",
+   "descriptionJa": "{新|あたら}しい{住宅地|じゅうたくち}がどう{建|た}てられるか、また{古|ふる}い{地区|ちく}を{改修|かいしゅう}するときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
-    "samhälle",
-    "stad",
-    "stadsplanering",
-    "boende"
+    "boende",
+    "stad"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.nybyggnation"
+   ],
    "related": [],
    "recommendedOrder": 1700.5225,
    "words": [
@@ -57831,7 +57892,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fo-225.json"
+   "bodyFile": "fran-spadtag-till-inflyttning.json"
   },
   {
    "id": "m.v2-273",

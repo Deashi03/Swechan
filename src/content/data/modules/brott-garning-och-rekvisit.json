@@ -1,0 +1,147 @@
+{
+ "id": "m.brott-garning-och-rekvisit",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Brott, gärning och rekvisit",
+ "titleJa": "{犯罪|はんざい}・{行為|こうい}・{構成要件|こうせいようけん}",
+ "descriptionSv": "Lär dig förklara när en handling blir ett brott enligt svensk lag och när man inte kan få straff.",
+ "descriptionJa": "スウェーデンの{法律|ほうりつ}で、ある{行為|こうい}がいつ{犯罪|はんざい}になり、どんなときに{罰|ばつ}を{受|う}けないかを{説明|せつめい}できるようになります。",
+ "categoryId": "R03-A02-T02",
+ "tags": [
+  "juridik",
+  "brott"
+ ],
+ "level": "C1",
+ "prerequisites": [
+  "m.brottets-rekvisit"
+ ],
+ "related": [],
+ "recommendedOrder": 1400.5101,
+ "words": [
+  {
+   "senseId": "s.bryta-mot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brottslig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.straffbar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kriminalisera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brottsbalken.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gärning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gärningsperson.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rekvisit.1",
+   "active": true
+  },
+  {
+   "senseId": "s.straffmyndig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nödvärn.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "När är en handling ett brott?",
+  "paragraphs": [
+   "Allt som är dåligt är inte brottsligt. Att ljuga för en vän är till exempel fel, men det är inte straffbart. En handling blir ett brott först när en lag säger att man kan få straff för den.",
+   "I Sverige står de flesta brott i brottsbalken. Där beskrivs varje brott med ett antal rekvisit, alltså villkor som måste vara uppfyllda. Om ett enda rekvisit saknas är gärningen inte det brottet. Domstolen går därför igenom rekvisiten ett i taget.",
+   "Vad som räknas som brott kan också ändras. När riksdagen kriminaliserar något stiftar den en lag som gör en handling straffbar. År 1999 kriminaliserades till exempel köp av sex i Sverige. Den som bryter mot en sådan lag kan få straff, även om handlingen var tillåten förut.",
+   "Det räcker inte heller att veta vad som hände. Domstolen måste också veta vem gärningspersonen är och om hon eller han kan få straff. Den som är under 15 år är inte straffmyndig. Om ett barn begår ett brott är det i stället socialtjänsten som ska hjälpa barnet och familjen.",
+   "Till sist finns det situationer då en gärning inte blir ett brott. Den som blir utsatt för våld får försvara sig i nödvärn. Men försvaret får inte gå mycket längre än vad som behövs för att stoppa våldet."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var står de flesta brotten i Sverige?",
+    "options": [
+     "I brottsbalken",
+     "I grundlagen",
+     "I folkrätten",
+     "I domstolens regler"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I Sverige står de flesta brott i brottsbalken.",
+    "explanationJa": "スウェーデンでは、ほとんどの{犯罪|はんざい}が{刑法典|けいほうてん}に{書|か}かれています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En gärning kan vara ett visst brott även om ett rekvisit saknas.",
+    "correct": false,
+    "explanationSv": "Om ett enda rekvisit saknas är gärningen inte det brottet.",
+    "explanationJa": "{構成要件|こうせいようけん}が{一|ひと}つでも{欠|か}けていれば、その{犯罪|はんざい}にはなりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad gör riksdagen när den kriminaliserar något?",
+    "options": [
+     "Gör en handling straffbar",
+     "Tar bort ett brott ur lagen",
+     "Dömer en gärningsperson",
+     "Hjälper ett barn som har begått brott"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När riksdagen kriminaliserar något stiftar den en lag som gör en handling straffbar.",
+    "explanationJa": "「kriminalisera」とは、{法律|ほうりつ}を{作|つく}ってある{行為|こうい}を{処罰|しょばつ}の{対象|たいしょう}にすることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Ett barn på 13 år som tar någon annans cykel kan inte dömas till straff.",
+    "correct": true,
+    "explanationSv": "Den som är under 15 år är inte straffmyndig.",
+    "explanationJa": "15{歳|さい}{未満|みまん}は{刑事責任年齢|けいじせきにんねんれい}に{達|たっ}していないので、{刑罰|けいばつ}は{受|う}けません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "När är det inte längre nödvärn?",
+    "options": [
+     "När man försvarar någon annan",
+     "När den som använder våld är straffmyndig",
+     "När försvaret går mycket längre än vad som behövs",
+     "När gärningen står i brottsbalken"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men försvaret får inte gå mycket längre än vad som behövs för att stoppa våldet.",
+    "explanationJa": "{暴力|ぼうりょく}を{止|と}めるのに{必要|ひつよう}な{範囲|はんい}を{大|おお}きく{超|こ}えると、{正当防衛|せいとうぼうえい}ではなくなります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni diskuterar ett fall från nyheterna och försöker avgöra om det var ett brott.",
+  "discussionPoints": [
+   "Finns det något som du tycker borde kriminaliseras? Varför?",
+   "Är 15 år en bra ålder för att bli straffmyndig?",
+   "Hur långt får man gå när man försvarar sig?",
+   "Kan något vara fel utan att vara brottsligt? Ge exempel."
+  ]
+ },
+ "standard": 2
+}

@@ -1,20 +1,20 @@
 {
  "id": "m.gronomraden",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
- "titleSv": "Grönområden",
- "titleJa": "{緑地|りょくち}",
- "descriptionSv": "Lär dig prata om parker, natur och odling i och nära staden, och om varför grönområden är viktiga för både människor, djur och växter.",
- "descriptionJa": "{町|まち}の{中|なか}や{近|ちか}くにある{公園|こうえん}、{自然|しぜん}、{菜園|さいえん}について、そしてなぜ{緑地|りょくち}が{人|ひと}にも{動物|どうぶつ}にも{植物|しょくぶつ}にも{大切|たいせつ}なのかについて{話|はな}せるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Stadens kvarter och grönytor",
+ "titleJa": "{町|まち}の{街区|がいく}と{緑地|りょくち}",
+ "descriptionSv": "Lär dig beskriva hur en stadsdel planeras, från kvarteren och gatorna till grönytorna.",
+ "descriptionJa": "{街区|がいく}や{通|とお}りから{緑地|りょくち}まで、{町|まち}の{地区|ちく}がどう{計画|けいかく}されるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
-  "samhälle",
-  "stad",
-  "stadsplanering",
-  "natur"
+  "kommun",
+  "stad"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.gator-och-kvarter"
+ ],
  "related": [],
  "recommendedOrder": 1700.5199,
  "words": [
@@ -60,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Skogen bakom husen",
+  "titleSv": "Hur en stadsdel planeras",
   "paragraphs": [
-   "Bakom bostadsområdet där Ida bor finns ett stort grönområde med skog och ängar. Där går ett motionsspår, och där springer många människor varje dag. Nu vill kommunen bygga 300 nya bostäder i en del av området.",
-   "Många grannar blir oroliga. Ida skriver till kommunen: – Naturområdet behövs för rekreation. Barnen leker där, och vi går dit för att vila. Vi måste bevara det! Kommunen svarar att den största delen av skogen ska bli ett naturreservat, och att det finns ett stort friluftsområde vid sjön.",
-   "På ett möte visar kommunen planen. Mellan de nya husen ska det finnas grönytor och en stadsodling, och flera hus ska få gröna tak. Ett lågt område med vatten ska bli en våtmark, där regnvattnet kan samlas. – Det är bra för den biologiska mångfalden, säger en tjänsteman.",
-   "Kommunen vill också hjälpa bin och fjärilar. Längs gångvägarna ska det växa blommor som är bra för pollinerare, och barnen på skolan ska bygga insektshotell och sätta upp fågelholkar.",
-   "Idas granne Olle har en kolonilott i ett koloniområde nära skogen. Han är glad att det får vara kvar. – Jag har odlat här i trettio år, säger han. Jag vill inte att det försvinner."
+   "När kommunen planerar en ny stadsdel måste den tänka på mycket mer än husen. Bebyggelsen ska passa ihop med gatorna, och människor ska kunna gå, cykla och vara ute på ett tryggt sätt.",
+   "Många som planerar städer vill i dag bygga en kvartersstad, som i en äldre innerstad. Gatorna går i ett nät, och husen står i slutna kvarter med en gård i mitten. Mot gatan finns butiker och portar, så att det blir liv på gatorna. Motsatsen är områden från 1960- och 1970-talen, där höga hus står fritt och bilar och fotgängare har olika vägar.",
+   "Detaljerna är också viktiga. Trottoaren ska vara bred, och vid övergångsställen gör man kantstenen lägre, så att det blir lättare för barnvagnar och rullstolar. Bra gatubelysning gör att människor känner sig tryggare när det är mörkt. Till och med gatunamnen planeras: i ett område kan alla gator ha namn efter blommor.",
+   "Ett gångstråk är en väg där många människor går, till exempel mellan stationen och centrum eller längs vattnet. Planerarna vill att gångstråken ska vara gröna och ha bra ljus, så att fler väljer att gå i stället för att ta bilen.",
+   "Till sist behövs grönt. Ett grönområde är ofta stort, som en park eller en skog. En grönyta kan vara liten, till exempel gräs mellan två hus. När staden växer är det lätt att grönytorna försvinner, och därför försöker många kommuner skydda dem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad vill kommunen bygga?",
+    "promptSv": "Vad finns i mitten av ett slutet kvarter?",
     "options": [
-     "En ny skola",
-     "Ett nytt motionsspår",
-     "En stor väg",
-     "300 nya bostäder"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Nu vill kommunen bygga 300 nya bostäder i en del av området.",
-    "explanationJa": "300{戸|こ}の{新|あたら}しい{住宅|じゅうたく}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ska hända med den största delen av skogen?",
-    "options": [
-     "Den ska bli ett naturreservat",
-     "Den ska bli ett koloniområde",
-     "Den ska försvinna",
-     "Den ska bli en våtmark"
+     "En gård",
+     "En parkering",
+     "En huvudgata",
+     "Ett höghus"
     ],
     "correctIndex": 0,
-    "explanationSv": "Kommunen svarar att den största delen av skogen ska bli ett naturreservat.",
-    "explanationJa": "{森|もり}の{大部分|だいぶぶん}は{自然保護区|しぜんほごく}になります。"
+    "explanationSv": "Gatorna går i ett nät, och husen står i slutna kvarter med en gård i mitten.",
+    "explanationJa": "{中庭|なかにわ}を{囲|かこ}む{街区|がいく}の{真|ま}ん{中|なか}には{中庭|なかにわ}があります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "I en kvartersstad finns det ofta butiker mot gatan.",
+    "correct": true,
+    "explanationSv": "Mot gatan finns butiker och portar, så att det blir liv på gatorna.",
+    "explanationJa": "{街区型|がいくがた}の{街|まち}では、{通|とお}りに{面|めん}して{店|みせ}があります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ska det byggas en våtmark?",
+    "focus": "detail",
+    "promptSv": "Varför gör man kantstenen lägre vid övergångsställen?",
     "options": [
-     "Så att barnen kan bada där",
-     "Så att man kan fiska där",
-     "Så att regnvattnet kan samlas där",
-     "Så att det blir plats för fler hus"
+     "Bilarna ska köra fortare",
+     "Regnvattnet ska stanna kvar",
+     "Det blir lättare för barnvagnar och rullstolar",
+     "Det blir billigare att bygga"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ett lågt område med vatten ska bli en våtmark, där regnvattnet kan samlas.",
-    "explanationJa": "{雨水|あまみず}をためるためです。"
+    "explanationSv": "Trottoaren ska vara bred, och vid övergångsställen gör man kantstenen lägre, så att det blir lättare för barnvagnar och rullstolar.",
+    "explanationJa": "ベビーカーや{車|くるま}いすが{通|とお}りやすくなるように{低|ひく}くします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Barnen på skolan ska bygga insektshotell.",
-    "correct": true,
-    "explanationSv": "… barnen på skolan ska bygga insektshotell och sätta upp fågelholkar.",
-    "explanationJa": "{子|こ}どもたちは{虫|むし}のホテルを{作|つく}ります。"
+    "focus": "usage",
+    "promptSv": "Vad kallas en liten yta med gräs mellan två hus?",
+    "options": [
+     "En grönyta",
+     "Ett gångstråk",
+     "En kvartersstad",
+     "En bebyggelse"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En grönyta kan vara liten, till exempel gräs mellan två hus.",
+    "explanationJa": "{建物|たてもの}の{間|あいだ}の{小|ちい}さな{芝生|しばふ}は「grönyta」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Olle har odlat på sin kolonilott i några år.",
+    "statementSv": "Planerarna vill att bra gångstråk ska få fler att ta bilen.",
     "correct": false,
-    "explanationSv": "Jag har odlat här i trettio år, säger han.",
-    "explanationJa": "30{年|ねん}も{育|そだ}てています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Det finns över 5 000 naturreservat i Sverige. De bildas av länsstyrelsen eller kommunen.",
-    "source": "Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Planerarna vill att gångstråken ska vara gröna och ha bra ljus, så att fler väljer att gå i stället för att ta bilen.",
+    "explanationJa": "{計画|けいかく}する{人|ひと}は、{車|くるま}ではなく{歩|ある}くことを{選|えら}ぶ{人|ひと}を{増|ふ}やしたいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om grönområden och natur i staden.",
+  "scenarioSv": "Ni är med i ett samråd om en ny stadsdel och diskuterar hur den borde se ut.",
   "discussionPoints": [
-   "Finns det ett grönområde nära där du bor? Vad gör du där?",
-   "Är det viktigare att bygga bostäder eller att bevara naturen?",
-   "Skulle du vilja ha en kolonilott eller odla på en gård?",
-   "Hur kan en stad bli bättre för bin och fåglar?"
+   "Vill du hellre bo i en kvartersstad eller bland höga hus med stora gräsmattor?",
+   "Vad gör att du känner dig trygg på en gata när det är mörkt?",
+   "Hur viktiga är grönområden för dig i vardagen?",
+   "Vad skulle du vilja att gatorna i en ny stadsdel hette?"
   ]
  },
  "standard": 2
