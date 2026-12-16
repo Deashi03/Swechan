@@ -1,19 +1,21 @@
 {
  "id": "m.fantasy",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Fantasy",
- "titleJa": "ファンタジー",
- "descriptionSv": "Du lär dig tala om fantasy: magiska väsen och krafter, hjältar och skurkar, och hur en fantasyberättelse ofta bygger på en kamp mellan gott och ont – med svenska och internationella exempel.",
- "descriptionJa": "ファンタジーについて{話|はな}せるようになります。{魔法|まほう}の{生|い}き{物|もの}や{力|ちから}、ヒーローと{悪役|あくやく}、そしてファンタジーの{物語|ものがたり}がよく{善悪|ぜんあく}の{戦|たたか}いの{上|うえ}に{成|な}り{立|た}っていることを、スウェーデンと{世界|せかい}の{例|れい}とともに{学|まな}びます。",
+ "updatedAt": "2026-12-13",
+ "titleSv": "Fantasy och science fiction",
+ "titleJa": "ファンタジーとSF",
+ "descriptionSv": "Du lär dig beskriva och jämföra två genrer som handlar om världar som inte finns, och förklara vad en berättelse om framtiden kan säga om vår egen tid.",
+ "descriptionJa": "{現実|げんじつ}にない{世界|せかい}を{描|えが}く{二|ふた}つのジャンルを{説明|せつめい}して{比|くら}べ、{未来|みらい}の{物語|ものがたり}が{私|わたし}たちの{時代|じだい}について{何|なに}を{語|かた}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R08-A01-T04",
  "tags": [
   "litteratur",
   "böcker",
   "fantasy"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.science-fiction"
+ ],
  "related": [],
  "recommendedOrder": 4310.5231,
  "words": [
@@ -59,101 +61,107 @@
   }
  ],
  "reading": {
-  "titleSv": "Drakar i Nangijala",
+  "titleSv": "Världar som inte finns",
   "paragraphs": [
-   "Aiko läser Bröderna Lejonhjärta av Astrid Lindgren för sin dotter Mia. Boken kom ut 1973 och är en mycket känd svensk fantasy. Aiko läste den på japanska när hon var liten.",
-   "I boken kommer två bröder till landet Nangijala. Där finns det ingen magi och inga trollkarlar eller häxor, men det finns en farlig drake som heter Katla. Hjältarna rider på hästar och kämpar med svärd.",
-   "Skurken heter Tengil. Han vill ta makten över hela riket, och folket i Törnrosdalen måste kämpa för sin frihet. – Det är kampen mellan gott och ont, säger Mia. – Ja, men bröderna är också rädda ibland, svarar Aiko.",
-   "Mias pappa Erik läser hellre Sagan om ringen, en trilogi av Tolkien med troll, trollkarlar och en klok alv. Där finns det en gammal profetia, och hjältarna kan inte fly från sitt öde.",
-   "På kvällen ritar Mia en egen fantasyvärld. Där bor en häxa som kan förtrolla elaka människor till grodor. – Och draken är snäll i min bok, säger hon bestämt."
+   "Fantasy och science fiction är två genrer som ofta står på samma hylla i bokhandeln. Båda handlar om världar som inte finns. Men det finns en viktig skillnad: fantasy bygger på magi, medan science fiction bygger på teknik och vetenskap, även om tekniken inte finns ännu.",
+   "I fantasy finns det trollkarlar och häxor som kan använda magi, och ofta också drakar. En känd svensk fantasy är Bröderna Lejonhjärta av Astrid Lindgren från 1973. Där kommer två bröder till landet Nangijala och måste slåss mot en farlig drake.",
+   "I science fiction kan en tidsmaskin ta människor bakåt eller framåt i tiden. En av de första romanerna om en tidsresa skrevs av H. G. Wells 1895. Andra berättelser handlar om en parallellvärld, en värld som liknar vår egen men där något har gått annorlunda.",
+   "Science fiction handlar också ofta om samhället. En utopi visar ett samhälle där allt är bra, och en dystopi visar ett samhälle där allt har gått fel. Kallocain av Karin Boye från 1940 är en känd svensk dystopi, där staten kontrollerar till och med människornas tankar.",
+   "En vanlig berättelse i genren är att någon från en annan planet kommer för att invadera jorden. Sådana berättelser säger ofta mer om rädslor i vår egen tid än om framtiden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När kom Bröderna Lejonhjärta ut?",
+    "promptSv": "Vad är den viktigaste skillnaden mellan fantasy och science fiction, enligt texten?",
     "options": [
-     "1945",
-     "1954",
-     "2011",
-     "1973"
+     "Fantasy är alltid för barn",
+     "Science fiction har alltid drakar",
+     "Fantasy bygger på magi, science fiction på teknik",
+     "Fantasy handlar bara om framtiden"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Boken kom ut 1973 och är en mycket känd svensk fantasy.",
-    "explanationJa": "この{本|ほん}は1973{年|ねん}に{出|で}ました。"
+    "correctIndex": 2,
+    "explanationSv": "Men det finns en viktig skillnad: fantasy bygger på magi, medan science fiction bygger på teknik och vetenskap, även om tekniken inte finns ännu.",
+    "explanationJa": "ファンタジーは{魔法|まほう}、SFは{技術|ぎじゅつ}と{科学|かがく}にもとづいています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad heter draken i boken?",
+    "focus": "usage",
+    "promptSv": "Vad är en dystopi?",
     "options": [
-     "Tengil",
-     "Nangijala",
-     "Lejonhjärta",
-     "Katla"
+     "En berättelse om ett samhälle där allt har gått fel",
+     "En berättelse om ett perfekt samhälle",
+     "En maskin för att resa i tiden",
+     "En värld med drakar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där finns det ingen magi och inga trollkarlar eller häxor, men det finns en farlig drake som heter Katla.",
-    "explanationJa": "{竜|りゅう}の{名前|なまえ}はカトラです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad vill skurken Tengil?",
-    "options": [
-     "Hitta en drake",
-     "Ta makten över hela riket",
-     "Bli trollkarl",
-     "Läsa en profetia"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han vill ta makten över hela riket, och folket i Törnrosdalen måste kämpa för sin frihet.",
-    "explanationJa": "テンギルは{王国|おうこく}{全体|ぜんたい}を{支配|しはい}したいと{思|おも}っています。"
+    "correctIndex": 0,
+    "explanationSv": "En utopi visar ett samhälle där allt är bra, och en dystopi visar ett samhälle där allt har gått fel.",
+    "explanationJa": "すべてが{悪|わる}くなった{社会|しゃかい}を{描|えが}く{物語|ものがたり}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Det finns mycket magi i Nangijala.",
+    "statementSv": "Bröderna Lejonhjärta är en roman om en tidsresa.",
     "correct": false,
-    "explanationSv": "Där finns det ingen magi och inga trollkarlar eller häxor, men det finns en farlig drake som heter Katla.",
-    "explanationJa": "ナンギヤラには{魔法|まほう}も{魔法使|まほうつか}いもいません。"
+    "explanationSv": "Där kommer två bröder till landet Nangijala och måste slåss mot en farlig drake.",
+    "explanationJa": "タイムトラベルではなく、{兄弟|きょうだい}がナンギヤラの{国|くに}で{竜|りゅう}と{戦|たたか}う{話|はなし}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad är en parallellvärld?",
+    "options": [
+     "En värld långt bort i rymden",
+     "En värld som liknar vår men där något har gått annorlunda",
+     "En värld i det gamla Grekland",
+     "En värld under havet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Andra berättelser handlar om en parallellvärld, en värld som liknar vår egen men där något har gått annorlunda.",
+    "explanationJa": "{私|わたし}たちの{世界|せかい}に{似|に}ているけれど、{何|なに}かが{違|ちが}う{世界|せかい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mia vill att draken i hennes egen berättelse ska vara snäll.",
-    "correct": true,
-    "explanationSv": "– Och draken är snäll i min bok, säger hon bestämt.",
-    "explanationJa": "ミアは「{私|わたし}の{本|ほん}では{竜|りゅう}はやさしい」と{言|い}っています。"
+    "statementSv": "Berättelser om att jorden invaderas handlar bara om framtiden.",
+    "correct": false,
+    "explanationSv": "Sådana berättelser säger ofta mer om rädslor i vår egen tid än om framtiden.",
+    "explanationJa": "こうした{物語|ものがたり}は、{未来|みらい}よりも{今|いま}の{時代|じだい}の{不安|ふあん}を{表|あらわ}していることが{多|おお}いです。"
    }
   ],
   "factSources": [
    {
     "text": "Astrid Lindgrens Bröderna Lejonhjärta kom ut 1973.",
-    "source": "Astrid Lindgren Company; Nationalencyklopedin",
-    "checked": "2026-11-26",
+    "source": "Nationalencyklopedin",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    },
    {
-    "text": "J. R. R. Tolkiens Sagan om ringen kom ut i tre delar 1954–1955.",
-    "source": "Nationalencyklopedin, Tolkien",
-    "checked": "2026-11-26",
+    "text": "H. G. Wells roman The Time Machine kom ut 1895.",
+    "source": "Nationalencyklopedin",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Karin Boyes roman Kallocain kom ut 1940.",
+    "source": "Nationalencyklopedin",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fantasy och om sagornas värld.",
+  "scenarioSv": "Ni pratar om fantasy och science fiction.",
   "discussionPoints": [
-   "Har du läst eller sett någon fantasy? Vilken?",
-   "Finns det drakar, troll eller häxor i sagor från ditt land?",
-   "Vem är den bästa skurken du vet?",
-   "Om du kunde använda magi, vad skulle du göra?"
+   "Har du läst eller sett någon fantasy eller science fiction? Vilken?",
+   "Om du hade en tidsmaskin, vart skulle du resa?",
+   "Hur skulle en utopi se ut för dig?",
+   "Finns det häxor eller trollkarlar i sagor från ditt land?"
   ]
  },
  "standard": 2
