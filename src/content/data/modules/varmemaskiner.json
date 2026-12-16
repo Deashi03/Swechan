@@ -1,18 +1,21 @@
 {
  "id": "m.varmemaskiner",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Värmemaskiner",
- "titleJa": "{熱機関|ねつきかん}",
- "descriptionSv": "Lär dig hur ångmaskiner, bilmotorer, kylskåp och värmepumpar använder värme, och varför en del av energin alltid blir spillvärme.",
- "descriptionJa": "{蒸気機関|じょうききかん}、{車|くるま}のエンジン、{冷蔵庫|れいぞうこ}、ヒートポンプが{熱|ねつ}をどう{使|つか}うか、そしてなぜエネルギーの{一部|いちぶ}がいつも{廃熱|はいねつ}になるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Värmemaskiner och atomens inre",
+ "titleJa": "{熱機関|ねつきかん}と{原子|げんし}の{中|なか}",
+ "descriptionSv": "Lär dig förklara hur värmemaskiner och värmepumpar använder värme, och hur atomen är byggd av ännu mindre partiklar med energi i bestämda steg.",
+ "descriptionJa": "{熱機関|ねつきかん}やヒートポンプが{熱|ねつ}をどう{使|つか}うか、そして{原子|げんし}がさらに{小|ちい}さな{粒子|りゅうし}からどうできていて、エネルギーが{決|き}まった{段階|だんかい}になっていることを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T06",
  "tags": [
   "fysik",
-  "värmelära"
+  "energi",
+  "atomer"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.termodynamikens-huvudsatser"
+ ],
  "related": [],
  "recommendedOrder": 3310.6286,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från ånglok till värmepump",
+  "titleSv": "Från värme till atomens inre",
   "paragraphs": [
-   "Yuki och hennes mormor besöker ett museum för teknik i Stockholm. Där står en gammal ångmaskin. – Det här är en värmemaskin, läser Yuki på skylten. Den gör om värme till rörelse.",
-   "En guide förklarar. I ångmaskinen brann bränsle, ofta kol eller ved. Förbränningen värmde vatten tills det blev ånga, och ångan tryckte en kolv fram och tillbaka. I en bil finns i stället en förbränningsmotor, där bensinen brinner inne i motorn. Avgaserna kommer ut bakom bilen.",
-   "I dag används ånga mest i kraftverk. Ångan får en turbin att snurra, och turbinen gör el. Men ingen värmemaskin har en verkningsgrad på 100 procent. En stor del av energin blir spillvärme. I många svenska städer tar man vara på den och skickar den ut som fjärrvärme.",
-   "– Finns det värmemaskiner hemma hos oss? frågar mormor. – Ja, kylskåpet! svarar guiden. Det är en värmemaskin som går baklänges. En kompressor flyttar värme från insidan till baksidan av kylskåpet. Känn efter nästa gång, det är varmt där bak.",
-   "På vägen hem pratar de om mormors hus. Hon har bergvärme, och i källaren står en värmepump. Den flyttar värme från berget under huset in i huset. – Så min värmepump är som ett kylskåp för hela berget, skrattar mormor."
+   "En värmemaskin gör om värme till arbete. Ångmaskinen var en av de första, och en bilmotor är en annan. Alla värmemaskiner behöver något varmt och något kallt. Värmen går från den varma sidan till den kalla, och en del av den blir rörelse på vägen. Resten går ut som värme som inte går att använda.",
+   "En värmepump gör tvärtom. Den använder el för att flytta värme från något kallt till något varmt, ungefär som ett kylskåp som går baklänges. Många svenska villor har bergvärme: man borrar ett djupt hål vid huset, och värmepumpen tar värme från berget. Även en vinterdag är det varmare där nere än i luften.",
+   "Men vad är värme egentligen? Varför smälter en isbit i ett glas saft? Svaret är att värme är rörelse hos mycket små partiklar. När de snabba partiklarna i saften stöter mot isen, börjar partiklarna i isen också röra sig snabbare, och isen smälter.",
+   "För att förstå partiklarna behöver man en atommodell, en bild av hur atomen är byggd. I mitten finns en kärna av protoner och neutroner, och runt den finns elektroner. Alla dessa delar är subatomära partiklar, alltså mindre än en atom. Protoner och neutroner är i sin tur byggda av ännu mindre partiklar, som kallas kvarkar. Varje proton består av tre kvarkar.",
+   "Elektronerna kan inte vara var som helst. Ett kvanttal säger vilket skal en elektron är i, och energin kommer i bestämda steg. När alla elektroner har så lite energi som möjligt är atomen i grundtillståndet. Om atomen får energi kan en elektron göra ett kvantsprång uppåt. Snart faller den tillbaka och sänder då ut ljus. Det är därför ett norrsken lyser."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör en värmemaskin enligt skylten?",
+    "promptSv": "Vad behöver alla värmemaskiner?",
     "options": [
-     "Den gör om el till ljus",
-     "Den gör om värme till rörelse",
-     "Den kyler ner mat",
-     "Den mäter temperatur"
+     "En värmepump",
+     "Ett djupt hål i berget",
+     "Något varmt och något kallt",
+     "En isbit"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den gör om värme till rörelse.",
-    "explanationJa": "{熱|ねつ}を{動|うご}きに{変|か}えます。"
+    "correctIndex": 2,
+    "explanationSv": "Alla värmemaskiner behöver något varmt och något kallt.",
+    "explanationJa": "すべての{熱機関|ねつきかん}には、{温|あたた}かいものと{冷|つめ}たいものが{必要|ひつよう}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad tryckte kolven fram och tillbaka i ångmaskinen?",
-    "options": [
-     "Bensinen",
-     "Ångan",
-     "Vinden",
-     "Avgaserna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… och ångan tryckte en kolv fram och tillbaka.",
-    "explanationJa": "{蒸気|じょうき}がピストンを{押|お}しました。"
+    "statementSv": "En värmepump använder el för att flytta värme.",
+    "correct": true,
+    "explanationSv": "Den använder el för att flytta värme från något kallt till något varmt, ungefär som ett kylskåp som går baklänges.",
+    "explanationJa": "ヒートポンプは{電気|でんき}を{使|つか}って、{冷|つめ}たいものから{温|あたた}かいものへ{熱|ねつ}を{運|はこ}びます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör man med spillvärmen i många svenska städer?",
+    "focus": "inference",
+    "promptSv": "Varför kan bergvärme värma ett hus även på vintern?",
     "options": [
-     "Man skickar ut den som fjärrvärme",
-     "Man släpper ut den i havet",
-     "Man gör bensin av den",
-     "Man lagrar den i kylskåp"
+     "Det är varmare nere i berget än i luften",
+     "Berget gör el till huset",
+     "Isen i berget smälter",
+     "Värmepumpen behöver ingen el"
     ],
     "correctIndex": 0,
-    "explanationSv": "I många svenska städer tar man vara på den och skickar den ut som fjärrvärme.",
-    "explanationJa": "{地域暖房|ちいきだんぼう}として{送|おく}り{出|だ}します。"
+    "explanationSv": "Även en vinterdag är det varmare där nere än i luften.",
+    "explanationJa": "{冬|ふゆ}の{日|ひ}でも、{地下|ちか}{深|ふか}くは{空気|くうき}より{暖|あたた}かいからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det är varmt på baksidan av ett kylskåp.",
-    "correct": true,
-    "explanationSv": "Känn efter nästa gång, det är varmt där bak.",
-    "explanationJa": "{冷蔵庫|れいぞうこ}の{後|うし}ろは{温|あたた}かいです。"
+    "focus": "usage",
+    "promptSv": "Vilka partiklar är byggda av kvarkar?",
+    "options": [
+     "Bara elektroner",
+     "Protoner och neutroner",
+     "Hela atomkärnor av is",
+     "Bara ljus"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Protoner och neutroner är i sin tur byggda av ännu mindre partiklar, som kallas kvarkar.",
+    "explanationJa": "{陽子|ようし}と{中性子|ちゅうせいし}は、さらに{小|ちい}さなクォークという{粒子|りゅうし}でできています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mormors värmepump tar värme från luften i köket.",
-    "correct": false,
-    "explanationSv": "Den flyttar värme från berget under huset in i huset.",
-    "explanationJa": "{家|いえ}の{下|した}の{岩盤|がんばん}から{熱|ねつ}を{取|と}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En bensinmotor i en bil gör om ungefär 25–35 % av bränslets energi till rörelse (ungefärligt värde).",
-    "source": "Nationalencyklopedin, uppslaget ”förbränningsmotor”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En värmepump kan ge ungefär 3–4 gånger så mycket värme som den el den använder. Värmefaktorn varierar med utetemperaturen.",
-    "source": "Energimyndigheten, ”Värmepumpar”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Spillvärme från industrier och datorhallar används i flera svenska fjärrvärmenät.",
-    "source": "Energiföretagen Sverige, ”Fjärrvärme”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ingen värmemaskin kan göra om all värme till arbete (termodynamikens andra huvudsats).",
-    "source": "Nationalencyklopedin, uppslaget ”värmemaskin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "En elektron sänder ut ljus när den faller tillbaka efter ett kvantsprång.",
+    "correct": true,
+    "explanationSv": "Snart faller den tillbaka och sänder då ut ljus.",
+    "explanationJa": "{電子|でんし}はすぐに{元|もと}の{準位|じゅんい}に{戻|もど}り、そのときに{光|ひかり}を{出|だ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om motorer, kraftverk och värmepumpar.",
+  "scenarioSv": "Ni pratar om hur man värmer hus och om hur små saker i naturen kan vara.",
   "discussionPoints": [
-   "Har du sett en ångmaskin eller ett ånglok? Var?",
-   "Hur värms husen upp där du kommer ifrån?",
-   "Vad tycker du om bilar med förbränningsmotor jämfört med elbilar?",
-   "Vilka maskiner hemma blir varma när de används?"
+   "Hur värms huset eller lägenheten där du bor?",
+   "Är värmepumpar vanliga i Japan? Hur används de där?",
+   "Varför tror du att forskarna har ändrat atommodellen många gånger?",
+   "Har du sett norrsken? Vill du se det?"
   ]
  },
  "standard": 2
