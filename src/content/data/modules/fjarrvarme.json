@@ -1,19 +1,20 @@
 {
  "id": "m.fjarrvarme",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Fjärrvärme",
- "titleJa": "{地域暖房|ちいきだんぼう}",
- "descriptionSv": "Hur fjärrvärme fungerar, från bränslet i verket till elementen i lägenheten, och hur man kan diskutera pris och miljö när det gäller fjärrvärme.",
- "descriptionJa": "{地域暖房|ちいきだんぼう}のしくみを、プラントの{燃料|ねんりょう}からアパートのラジエーターまで{学|まな}び、{地域暖房|ちいきだんぼう}の{料金|りょうきん}や{環境|かんきょう}について{話|はな}し{合|あ}えるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Fjärrvärme, fukt och värmeförlust",
+ "titleJa": "{地域暖房|ちいきだんぼう}、{湿気|しっけ}と{熱損失|ねつそんしつ}",
+ "descriptionSv": "Lär dig förklara hur fjärrvärme kommer till huset och hur man minskar värmeförlusten utan att få problem med fukt.",
+ "descriptionJa": "{地域暖房|ちいきだんぼう}が{家|いえ}にどう{届|とど}くか、そして{湿気|しっけ}の{問題|もんだい}を{起|お}こさずに{熱|ねつ}の{損失|そんしつ}を{減|へ}らす{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T05",
  "tags": [
-  "energi",
-  "boende",
-  "samhälle"
+  "teknik",
+  "uppvärmning"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.varmepumpar"
+ ],
  "related": [],
  "recommendedOrder": 3910.6194,
  "words": [
@@ -59,101 +60,95 @@
   }
  ],
  "reading": {
-  "titleSv": "Praktik på kraftvärmeverket",
+  "titleSv": "Värmen som kommer och värmen som försvinner",
   "paragraphs": [
-   "Naoko läser till energiingenjör i Linköping och gör praktik på det lokala energibolaget. Första dagen visar hennes handledare Anders henne runt på kraftvärmeverket. – Här gör vi både el och fjärrvärme, säger han.",
-   "Till en stor hall kommer lastbilar med flis. Flis och andra biobränslen från skogen är verkets viktigaste bränsle. Men här finns också avfallsförbränning: sopor som inte kan återvinnas bränns i en stor ugn, och värmen tas till vara. Även spillvärme från en fabrik i närheten används.",
-   "Det heta vattnet pumpas ut i ett långt nät av rörledningar under gatorna. Det cirkulerar till tusentals hus och kommer tillbaka lite kallare. I varje hus finns en värmeväxlare, så att fjärrvärmevattnet värmer husets element och varmvatten utan att blandas med det.",
-   "På sommaren gör bolaget också fjärrkyla till sjukhuset och några kontor. – Kan man ansluta alla hus till nätet? frågar Naoko. – Ja, om det finns rör i närheten, svarar Anders. Vi levererar värme till nästan alla lägenheter i stan.",
-   "Efter lunch läser Naoko en insändare i lokaltidningen. En villaägare är arg över en prishöjning på åtta procent. Fjärrvärmen är ett monopol, skriver han. Jag kan inte byta leverantör, som jag kan när det gäller el. Anders suckar. – Den diskussionen har vi varje höst."
+   "Fjärrvärme är det vanligaste sättet att värma bostäder i svenska städer. I ett stort värmeverk värms vatten, ofta med biobränsle som grenar och toppar från skogen. Det varma vattnet går sedan i en rörledning under gatorna till husen och tillbaka igen.",
+   "Fjärrvärmevattnet kommer aldrig in i husets egna rör. I källaren sitter en värmeväxlare, där rören ligger tätt intill varandra. Värmen går genom metallen från det heta vattnet till husets kallare vatten, utan att vattnet blandas. Samma idé kan också användas åt andra hållet. Med fjärrkyla leds kallt vatten, till exempel från en sjö, till kontor och sjukhus som behöver kylas på sommaren.",
+   "För kunderna är priset viktigt. Fjärrvärmen kommer bara från ett företag på varje ort, så det är inte lätt att byta om det kommer en stor prishöjning. Därför lönar det sig att inte släppa ut mer värme än nödvändigt.",
+   "Mycket värme går förlorad genom fönster och dörrar. En liten glipa under en dörr kan släppa in mycket kall luft. Det är enkelt och billigt att täta fönster och dörrar inför vintern. Men ett hus måste också få ny luft. Om varm och fuktig luft inte kommer ut, bildas kondens på kalla ytor. Kommer fukten in i väggar och tak kan det till slut bli en fuktskada, som kan vara mycket dyr att laga.",
+   "Den som säljer ett hus måste ha en energideklaration. Den görs av en expert och visar hur mycket energi huset använder och vad ägaren kan göra för att använda mindre. Den gäller i tio år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var gör Naoko praktik?",
+    "promptSv": "Vad händer i en värmeväxlare?",
     "options": [
-     "På ett sjukhus",
-     "På ett energibolag",
-     "På en tidning",
-     "På en fabrik"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Naoko läser till energiingenjör i Linköping och gör praktik på det lokala energibolaget.",
-    "explanationJa": "{地元|じもと}のエネルギー{会社|がいしゃ}で{実習|じっしゅう}をしています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är verkets viktigaste bränsle?",
-    "options": [
-     "Flis och andra biobränslen",
-     "Olja",
-     "Kol",
-     "Bara sopor"
+     "Värmen går genom metallen utan att vattnet blandas",
+     "Fjärrvärmevattnet går ut i husets kranar",
+     "Vattnet blir till kondens",
+     "Biobränslet eldas i källaren"
     ],
     "correctIndex": 0,
-    "explanationSv": "Flis och andra biobränslen från skogen är verkets viktigaste bränsle.",
-    "explanationJa": "{森|もり}の{木|き}くずなどのバイオ{燃料|ねんりょう}です。"
+    "explanationSv": "Värmen går genom metallen från det heta vattnet till husets kallare vatten, utan att vattnet blandas.",
+    "explanationJa": "{熱|ねつ}は{水|みず}を{混|ま}ぜることなく、{金属|きんぞく}を{通|とお}って{熱|あつ}い{水|みず}から{家|いえ}の{冷|つめ}たい{水|みず}に{移|うつ}ります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Fjärrkyla används mest i vanliga bostäder på vintern.",
+    "correct": false,
+    "explanationSv": "Med fjärrkyla leds kallt vatten, till exempel från en sjö, till kontor och sjukhus som behöver kylas på sommaren.",
+    "explanationJa": "{地域冷房|ちいきれいぼう}では、{湖|みずうみ}などの{冷|つめ}たい{水|みず}を、{夏|なつ}に{冷|ひ}やす{必要|ひつよう}のある{事務所|じむしょ}や{病院|びょういん}に{送|おく}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör värmeväxlaren i varje hus?",
+    "promptSv": "Vad kan man göra med en glipa under en dörr?",
     "options": [
-     "Den gör el till huset",
-     "Den bränner sopor",
-     "Den kyler sjukhuset",
-     "Den värmer husets vatten utan att vattnet blandas"
+     "Lufta den",
+     "Täta den",
+     "Värmeväxla den",
+     "Deklarera den"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I varje hus finns en värmeväxlare, så att fjärrvärmevattnet värmer husets element och varmvatten utan att blandas med det.",
-    "explanationJa": "{地域暖房|ちいきだんぼう}の{水|みず}と{混|ま}ぜずに、{家|いえ}の{水|みず}を{温|あたた}めます。"
+    "correctIndex": 1,
+    "explanationSv": "Det är enkelt och billigt att täta fönster och dörrar inför vintern.",
+    "explanationJa": "{冬|ふゆ}の{前|まえ}に{窓|まど}やドアのすきまをふさぐのは、{簡単|かんたん}で{安|やす}くできます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vattnet är varmare när det kommer tillbaka till verket.",
-    "correct": false,
-    "explanationSv": "Det cirkulerar till tusentals hus och kommer tillbaka lite kallare.",
-    "explanationJa": "{戻|もど}ってくる{水|みず}は{少|すこ}し{冷|つめ}たくなっています。"
+    "focus": "inference",
+    "promptSv": "Varför är det svårt för en kund att undvika en prishöjning på fjärrvärme?",
+    "options": [
+     "Rörledningen ligger under gatan",
+     "Det finns bara ett företag på varje ort",
+     "Energideklarationen gäller i tio år",
+     "Värmeverket eldar med biobränsle"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Fjärrvärmen kommer bara från ett företag på varje ort, så det är inte lätt att byta om det kommer en stor prishöjning.",
+    "explanationJa": "{地域暖房|ちいきだんぼう}はそれぞれの{町|まち}で{一|ひと}つの{会社|かいしゃ}からしか{来|こ}ないので、{大|おお}きな{値上|ねあ}げがあっても{簡単|かんたん}には{会社|かいしゃ}を{変|か}えられません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Villaägaren tycker att det är orättvist att han inte kan välja ett annat fjärrvärmebolag.",
+    "statementSv": "Ett hus som är helt tätt utan ny luft kan få problem med fukt.",
     "correct": true,
-    "explanationSv": "Fjärrvärmen är ett monopol, skriver han. Jag kan inte byta leverantör, som jag kan när det gäller el.",
-    "explanationJa": "{電気|でんき}と{違|ちが}って{会社|かいしゃ}を{変|か}えられないことに{怒|おこ}っています。"
+    "explanationSv": "Om varm och fuktig luft inte kommer ut, bildas kondens på kalla ytor.",
+    "explanationJa": "{暖|あたた}かく{湿|しめ}った{空気|くうき}が{外|そと}に{出|で}ないと、{冷|つめ}たい{面|めん}に{結露|けつろ}ができます。"
    }
   ],
   "factSources": [
    {
-    "text": "Biobränslen och avfall är de vanligaste bränslena i svensk fjärrvärme, och en stor del produceras i kraftvärmeverk som gör både el och värme.",
-    "source": "Energiföretagen Sverige, Fjärrvärmestatistik",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En fjärrvärmekund kan inte byta leverantör, eftersom det bara finns ett fjärrvärmenät på orten. Energimarknadsinspektionen har tillsyn över fjärrvärmeföretagen.",
-    "source": "Energimarknadsinspektionen, Fjärrvärme",
-    "checked": "2026-11-21",
+    "text": "En energideklaration behövs vid försäljning och gäller i tio år",
+    "source": "Boverket, lagen (2006:985) om energideklaration för byggnader",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fjärrvärme och om var värmen i era hem kommer ifrån.",
+  "scenarioSv": "Ni pratar om hur man håller värmen inne i ett hus utan att få problem med fukt.",
   "discussionPoints": [
-   "Vet du var värmen i ditt hem kommer ifrån?",
-   "Vad tycker du om att man bränner sopor för att få värme?",
-   "Är det ett problem att man inte kan byta fjärrvärmebolag? Varför?",
-   "Finns det något som liknar fjärrvärme i Japan?"
+   "Har du fjärrvärme där du bor? Hur vet du det?",
+   "Har du sett kondens på fönster hemma? När?",
+   "Vad gör du för att det inte ska bli kallt inne på vintern?",
+   "Skulle du titta på energideklarationen om du köpte ett hus? Varför?"
   ]
  },
  "standard": 2
