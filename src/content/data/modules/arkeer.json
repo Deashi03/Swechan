@@ -1,18 +1,20 @@
 {
  "id": "m.arkeer",
  "contentVersion": 15,
- "updatedAt": "2026-12-13",
- "titleSv": "Arkéer",
- "titleJa": "{古細菌|こさいきん}",
- "descriptionSv": "Lär dig vad arkéer är och var de lever, från heta källor och saltsjöar till myrar och kons mage, och hur de gör metan som man kan använda som biogas.",
- "descriptionJa": "{古細菌|こさいきん}とは{何|なに}か、そして{温泉|おんせん}や{塩湖|えんこ}から{湿原|しつげん}、{牛|うし}の{胃|い}まで、どこにすんでいるのかを{学|まな}び、{古細菌|こさいきん}がバイオガスとして{使|つか}えるメタンを{作|つく}るしくみを{理解|りかい}します。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Virussjukdomar och arkéer",
+ "titleJa": "ウイルスの{病気|びょうき}と{古細菌|こさいきん}",
+ "descriptionSv": "Lär dig prata om vanliga sjukdomar som orsakas av virus och om hur man blir skyddad, och förklara vad arkéer är och var de lever.",
+ "descriptionJa": "ウイルスによるよくある{病気|びょうき}と、どうすれば{守|まも}られるかについて{話|はな}し、{古細菌|こさいきん}とは{何|なに}か、どこにすんでいるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
-  "mikrobiologi"
+  "sjukdomar"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.virus-och-viruspartiklar"
+ ],
  "related": [],
  "recommendedOrder": 3510.6245,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Liv i det heta vattnet",
+  "titleSv": "Små och okända",
   "paragraphs": [
-   "Aiko är på semester på Island med sin man Erik. De badar i en varm källa och tittar på en gejser som sprutar hett vatten högt upp i luften. Bredvid gejsern finns en kokhet källa med gult och orange vatten.",
-   "En skylt förklarar att färgerna kommer från mikroorganismer. Många av dem är arkéer. Arkéer är encelliga prokaryoter, precis som bakterier, men de är en helt egen grupp av liv. – Hur kan något leva i så hett vatten? undrar Aiko. – De är värmeälskande, läser Erik. Många av dem växer bäst vid 80 grader eller mer.",
-   "Arkéer kan också överleva på andra ställen där nästan inget annat kan leva: i saltsjöar med mycket hög salthalt, i sura källor och på botten av djuphavet.",
-   "Men man behöver inte resa långt för att hitta arkéer. I den syrefria leran i en myr gör de metan. De lever också i kons våm, och därför rapar idisslare ut mycket metan.",
-   "Hemma i Sverige gör man biogas av matavfall. Även där är det arkéer som gör metan. – Så arkéerna hjälper bussen att köra! skrattar Erik."
+   "Många vanliga sjukdomar orsakas av virus. Det gäller både förkylning och magsjuka, som ger kräkningar och diarré och sprids lätt på vintern. Även munsår och vårtor kommer av virus. Munsår är små blåsor vid läppen, och vårtor är små och hårda delar av huden som sticker upp, ofta på händer eller fötter.",
+   "När ett virus har kommit in i kroppen, dröjer det en tid innan man känner sig sjuk. Den tiden kallas inkubationstid. För en förkylning är den ofta ungefär ett dygn, men för andra sjukdomar kan den vara flera veckor. Under inkubationstiden kan man ibland smitta andra utan att veta om det.",
+   "Efter vissa virusinfektioner blir man immun, alltså skyddad mot just det viruset. Ett vaccin ger samma skydd utan att man behöver bli sjuk först. Mässling är ett bra exempel. Sjukdomen är mycket smittsam och kan vara farlig, men alla barn i Sverige erbjuds vaccin mot den.",
+   "Det finns också små organismer som nästan ingen har hört talas om, nämligen arkéer. De är encelliga och saknar cellkärna, precis som bakterier. Länge trodde man att de var bakterier. Men på 1970-talet upptäckte forskare att deras gener är helt annorlunda. Arkéerna är alltså en egen grupp av liv.",
+   "Många arkéer är värmeälskande och trivs där andra organismer dör. De lever till exempel i varma källor, där vattnet kan vara nära 100 grader. Men arkéer finns också i jord, i hav och i magen hos kor. Ingen känd arké gör människor sjuka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var badade Aiko och Erik?",
+    "promptSv": "Vad är inkubationstid?",
     "options": [
-     "I en varm källa",
-     "I en saltsjö",
-     "I havet",
-     "I en simhall"
+     "Tiden som man är sjuk",
+     "Tiden innan man känner sig sjuk",
+     "Tiden som ett vaccin skyddar",
+     "Tiden som det tar att bli frisk"
     ],
-    "correctIndex": 0,
-    "explanationSv": "De badar i en varm källa …",
-    "explanationJa": "{温泉|おんせん}で{入浴|にゅうよく}しました。"
+    "correctIndex": 1,
+    "explanationSv": "När ett virus har kommit in i kroppen, dröjer det en tid innan man känner sig sjuk. Den tiden kallas inkubationstid.",
+    "explanationJa": "ウイルスが{体|からだ}に{入|はい}ってから{具合|ぐあい}が{悪|わる}くなるまでの{期間|きかん}を{潜伏期間|せんぷくきかん}と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är arkéer?",
-    "options": [
-     "Encelliga prokaryoter",
-     "Små växter",
-     "Små djur med många celler",
-     "Ett slags virus"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Arkéer är encelliga prokaryoter, precis som bakterier …",
-    "explanationJa": "{古細菌|こさいきん}は{単細胞|たんさいぼう}の{原核生物|げんかくせいぶつ}です。"
+    "focus": "inference",
+    "statementSv": "Man kan smitta andra innan man själv känner sig sjuk.",
+    "correct": true,
+    "explanationSv": "Under inkubationstiden kan man ibland smitta andra utan att veta om det.",
+    "explanationJa": "{潜伏期間|せんぷくきかん}の{間|あいだ}に、{知|し}らないうちにほかの{人|ひと}にうつすことがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att en arké är värmeälskande?",
+    "promptSv": "Vad betyder det att vara immun mot en sjukdom?",
     "options": [
-     "Den dör i varmt vatten",
-     "Den gör vattnet varmt",
-     "Den växer bäst där det är mycket varmt",
-     "Den lever bara i kylskåp"
+     "Att ha sjukdomen just nu",
+     "Att lätt smitta andra",
+     "Att aldrig ha hört om den",
+     "Att vara skyddad mot den"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– De är värmeälskande, läser Erik. Många av dem växer bäst vid 80 grader eller mer.",
-    "explanationJa": "とても{熱|あつ}いところでいちばんよく{育|そだ}つという{意味|いみ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Efter vissa virusinfektioner blir man immun, alltså skyddad mot just det viruset.",
+    "explanationJa": "「immun」とは、そのウイルスから{守|まも}られているという{意味|いみ}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Arkéer finns bara på Island.",
-    "correct": false,
-    "explanationSv": "Men man behöver inte resa långt för att hitta arkéer.",
-    "explanationJa": "{古細菌|こさいきん}は{湿原|しつげん}や{牛|うし}の{胃|い}など、どこにでもいます。"
+    "promptSv": "Vad upptäckte forskarna om arkéerna på 1970-talet?",
+    "options": [
+     "Att de har en cellkärna",
+     "Att de gör människor sjuka",
+     "Att deras gener är helt annorlunda än bakteriernas",
+     "Att de bara lever i varma källor"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men på 1970-talet upptäckte forskare att deras gener är helt annorlunda.",
+    "explanationJa": "1970{年代|ねんだい}に、{古細菌|こさいきん}の{遺伝子|いでんし}がまったく{違|ちが}うことがわかりました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Den metan som kor rapar ut har gjorts av arkéer.",
-    "correct": true,
-    "explanationSv": "De lever också i kons våm, och därför rapar idisslare ut mycket metan.",
-    "explanationJa": "{第一胃|だいいちい}の{古細菌|こさいきん}が{作|つく}ったメタンを、{牛|うし}はげっぷで{出|だ}します。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Arkéer är encelliga prokaryoter som utgör en egen domän vid sidan av bakterier och eukaryoter.",
-    "source": "Nationalencyklopedin, uppslagsordet ”arkéer”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Många arkéer är extremofiler: värmeälskande arter i varma källor (en del växer bäst vid 80–105 °C), saltälskande arter i saltsjöar och syratåliga arter i sura källor. Arkéer finns också vid heta källor på djuphavets botten.",
-    "source": "Nationalencyklopedin, uppslagsorden ”arkéer” och ”extremofiler”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Metanbildande arkéer lever i syrefria miljöer som myrar, idisslares våm och biogasanläggningar. Kor rapar ut största delen av den metan som bildas i våmmen.",
-    "source": "Nationalencyklopedin, uppslagsorden ”arkéer” och ”idisslare”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Färgerna i varma källor på Island kommer delvis från mikroorganismer, bland annat bakterier och arkéer.",
-    "source": "Nationalencyklopedin, uppslagsordet ”varma källor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige drivs många bussar med biogas, bland annat från matavfall.",
-    "source": "Energimyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Arkéer finns bara på mycket varma ställen.",
+    "correct": false,
+    "explanationSv": "Men arkéer finns också i jord, i hav och i magen hos kor.",
+    "explanationJa": "{古細菌|こさいきん}は{土|つち}や{海|うみ}、{牛|うし}の{胃|い}の{中|なか}にもいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om liv på ovanliga ställen.",
+  "scenarioSv": "Ni pratar om vanliga sjukdomar, vaccin och om liv på extrema ställen.",
   "discussionPoints": [
-   "Har du badat i en varm källa? Hur var det?",
-   "Var tror du att det är svårast att leva på jorden?",
-   "Vad gör man med matavfall där du bor?",
-   "Vilket ställe i texten skulle du vilja besöka?"
+   "Vilka vaccin fick du som barn i Japan?",
+   "Vad gör du för att inte få magsjuka på vintern?",
+   "Har du badat i en varm källa? Hur varmt var vattnet?",
+   "Varför tror du att arkéer var okända så länge?"
   ]
  },
  "standard": 2
