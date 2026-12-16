@@ -1,7 +1,7 @@
 {
  "id": "m.paketombud-och-utlamning",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Paketombud och utlämning",
  "titleJa": "{荷物|にもつ}の{受|う}け{取|と}り",
  "descriptionSv": "Lär dig hämta ut ett paket hos ett ombud eller i ett paketskåp, visa vem du är och låta någon annan hämta åt dig.",
@@ -10,8 +10,10 @@
  "tags": [
   "post"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.sedlar-och-mynt"
+ ],
  "related": [],
  "recommendedOrder": 500.606,
  "words": [
@@ -59,12 +61,11 @@
  "reading": {
   "titleSv": "Hämta ett paket",
   "paragraphs": [
-   "Mamma har skickat ett paket från Japan. Aiko får en avisering: paketet finns på hennes paketombud. Ombudet är en kiosk nära skolan.",
-   "Man kan välja utlämningsställe. Ibland kommer paket till ett paketskåp i stället. Då får man en hämtningskod, och luckan öppnar sig när man skriver koden.",
-   "Aiko går för att hämta ut paketet. Utlämningen sker i kassan. ”Kan jag få se din legitimation?” frågar personalen. Aiko visar sitt id-kort.",
-   "Nästa vecka kommer ett paket till, men Aiko är bortrest. Paketet måste hämtas av henne personligen, eller av någon med fullmakt.",
-   "Erik får en fullmakt från Aiko och hämtar paketet åt henne. Han får en kvittens i mejlen.",
-   "Det var tur, för liggetiden är kort. Om ingen hämtar paketet i tid skickas det tillbaka till avsändaren."
+   "Aikos mamma har skickat ett paket från Japan. Aiko får ett sms: paketet finns på hennes paketombud. Ombudet är mataffären nära stationen.",
+   "Man kan ofta välja utlämningsställe själv. Ibland kommer paket till ett paketskåp i stället. Då får man en hämtningskod, och luckan öppnar sig när man skriver koden.",
+   "Aiko går för att hämta ut paketet. Utlämningen sker i kassan. – Kan jag få se din legitimation? frågar personalen. Aiko visar sitt id-kort.",
+   "Nästa vecka kommer ett paket till, men Aiko är bortrest. Paketet måste hämtas av henne personligen eller av någon med fullmakt.",
+   "Aiko skriver en fullmakt till Erik, och han hämtar paketet åt henne. Det var tur, för man har bara några dagar på sig. Om ingen hämtar paketet i tid skickas det tillbaka till den som skickade det."
   ],
   "questions": [
    {
@@ -76,11 +77,11 @@
      "På ett postkontor",
      "I ett paketskåp",
      "Hemma hos grannen",
-     "I en kiosk nära skolan"
+     "I mataffären nära stationen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ombudet är en kiosk nära skolan.",
-    "explanationJa": "{学校|がっこう}の{近|ちか}くのキオスクです。"
+    "explanationSv": "Ombudet är mataffären nära stationen.",
+    "explanationJa": "アイコの{荷物|にもつ}の{受|う}け{取|と}り{窓口|まどぐち}は、{駅|えき}の{近|ちか}くのスーパーです。"
    },
    {
     "kind": "choice",
@@ -95,22 +96,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Då får man en hämtningskod, och luckan öppnar sig när man skriver koden.",
-    "explanationJa": "{受取|うけとり}コードです。"
+    "explanationJa": "{宅配|たくはい}ロッカーを{開|あ}けるには{受取|うけとり}コードが{必要|ひつよう}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad visar Aiko i kassan?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att paketet måste hämtas av Aiko personligen?",
     "options": [
-     "Sitt bankkort",
-     "Sitt id-kort",
-     "Ett kvitto",
-     "Sin mobil"
+     "Hon måste ringa ombudet.",
+     "Vem som helst får hämta det.",
+     "Hon måste själv komma och hämta det.",
+     "Paketet kommer hem till henne."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Aiko visar sitt id-kort.",
-    "explanationJa": "IDカードです。"
+    "correctIndex": 2,
+    "explanationSv": "Paketet måste hämtas av henne personligen eller av någon med fullmakt.",
+    "explanationJa": "「personligen」は、ほかの{人|ひと}ではなく{本人|ほんにん}が{自分|じぶん}で{取|と}りに{行|い}くという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -118,8 +119,8 @@
     "focus": "detail",
     "statementSv": "Erik kan hämta paketet utan fullmakt.",
     "correct": false,
-    "explanationSv": "Paketet måste hämtas av henne personligen, eller av någon med fullmakt.",
-    "explanationJa": "{委任状|いにんじょう}が{必要|ひつよう}です。"
+    "explanationSv": "Aiko skriver en fullmakt till Erik, och han hämtar paketet åt henne.",
+    "explanationJa": "エリックはアイコの{委任状|いにんじょう}を{持|も}って{荷物|にもつ}を{受|う}け{取|と}ります。{委任状|いにんじょう}が{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
@@ -127,8 +128,8 @@
     "focus": "inference",
     "statementSv": "Paketet hade skickats tillbaka om ingen hade hämtat det i tid.",
     "correct": true,
-    "explanationSv": "Om ingen hämtar paketet i tid skickas det tillbaka till avsändaren.",
-    "explanationJa": "{期限|きげん}までに{受|う}け{取|と}らないと、{差出人|さしだしにん}に{送|おく}り{返|かえ}されます。"
+    "explanationSv": "Om ingen hämtar paketet i tid skickas det tillbaka till den som skickade det.",
+    "explanationJa": "{期限|きげん}までに{受|う}け{取|と}らないと、{荷物|にもつ}は{差出人|さしだしにん}に{送|おく}り{返|かえ}されます。"
    }
   ],
   "factSources": [
