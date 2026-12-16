@@ -1,18 +1,20 @@
 {
  "id": "m.myrvegetation",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Myrvegetation",
- "titleJa": "{湿原|しつげん}の{植生|しょくせい}",
- "descriptionSv": "Lär dig skilja på olika slags myrar, känna igen växter och bär som växer där och förstå varför många myrar har dikats och nu görs blöta igen.",
- "descriptionJa": "いろいろな{湿原|しつげん}のちがい、そこに{生|は}える{植物|しょくぶつ}や{実|み}の{見分|みわ}け{方|かた}、そして{多|おお}くの{湿原|しつげん}がなぜ{水|みず}を{抜|ぬ}かれ、{今|いま}またぬらされているのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Lavar och myrar",
+ "titleJa": "{地衣類|ちいるい}と{湿原|しつげん}",
+ "descriptionSv": "Lär dig förklara vad lavar kan berätta om miljön och beskriva hur en myr ser ut och vad som växer där.",
+ "descriptionJa": "{地衣類|ちいるい}が{環境|かんきょう}について{何|なに}を{教|おし}えてくれるかを{説明|せつめい}し、{湿原|しつげん}の{様子|ようす}とそこに{生|は}えるものを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T03",
  "tags": [
-  "växter",
-  "natur"
+  "biologi",
+  "växter"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.lavar"
+ ],
  "related": [],
  "recommendedOrder": 2800.6453,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag på myren",
+  "titleSv": "Lavar som berättar och myrar som gungar",
   "paragraphs": [
-   "Maja och hennes pappa ska gå över en stor myr i Västerbotten. Myrar är en sorts våtmark, och i norra Sverige finns det väldigt många. Marken är mjuk och blöt och består av torv, alltså gamla växter som långsamt har blivit till jord. Torven växer bara ungefär en millimeter om året.",
-   "Först går de genom ett kärr. Där kommer vattnet från marken runt omkring, och det växer gräs och blommor. Längre in kommer de till en mosse. – Här får växterna bara vatten från regnet, säger pappa. Därför är mossen mycket näringsfattig.",
-   "De går på en spång av brädor. Bredvid spången finns höga tuvor och blöta höljor. Pappa varnar Maja för ett gungfly vid kanten av en liten sjö. – Där gungar marken, och man kan gå igenom. På tuvorna står tuvull med vita bollar, och det luktar starkt av skvattram. Maja hittar också pors, som luktar gott när hon gnider bladen.",
-   "Bäst av allt är bären. Hjortronen har blivit orange och är mogna. På mossan ligger små röda tranbär, men de blir inte riktigt goda förrän på hösten. Vid en hölja ser Maja en liten röd växt med klibbiga droppar. En fluga sitter fast på den. – Det är sileshår, säger pappa. Den är en köttätande växt.",
-   "På vägen hem går de förbi en myr där marken är torr och full av små träd. – Den här myren dikade man för länge sedan, säger pappa. Nu har myrväxterna försvunnit."
+   "Lavar kan berätta mycket om miljön. En art som visar hur det är i naturen på en plats kallas indikatorart, och många lavar är bra indikatorarter. Skägglaven hänger som ett grågrönt skägg från grenarna i gamla skogar. Den tar allt den behöver direkt från luft och regn och tål inte smutsig luft. När man ser mycket skägglav vet man därför att luften är ren.",
+   "Vägglaven gör tvärtom. Den är klart gul och trivs där det finns mycket kväve i luften, till exempel nära gårdar med djur och stora vägar. Den har blivit vanligare, medan många andra lavar har blivit ovanligare. På stenar och klippor på fjället växer kartlaven, som är gulgrön med svarta linjer och ser ut som en karta. Den växer så långsamt att en stor kartlav kan vara flera hundra år gammal.",
+   "Andra lavar har varit viktiga för människor. Förr, när säden inte räckte, malde man islandslav och blandade den i mjölet. På marken i skogen står bägarlavar, som ser ut som mycket små koppar. Och för renskötseln i norra Sverige är lavarna nödvändiga, eftersom renarna lever av lav under snön på vintern.",
+   "Där marken är blöt blir det myr. En myr är inte platt. Där finns höga, torrare tuvor och låga, blöta höljor mellan dem. I en hölja står vattnet högt, och om man kliver ner där kan man bli blöt upp till knäna. Vid kanten av en liten sjö kan det finnas ett gungfly, en matta av mossa och växter som ligger på vattnet. Marken gungar när man går på den, och man kan gå igenom.",
+   "På hösten är myren full av bär. På mossan ligger små röda tranbär på mycket tunna strån. De är sura men goda till kött, och många plockar dem i oktober."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur fort växer torven?",
+    "focus": "inference",
+    "promptSv": "Vad visar det när det finns mycket skägglav i en skog?",
     "options": [
-     "En meter om året",
-     "Ungefär en millimeter om året",
-     "Tio centimeter om året",
-     "Den växer inte alls"
+     "Att det finns mycket kväve",
+     "Att luften är ren",
+     "Att skogen är ung",
+     "Att det finns många renar"
     ],
     "correctIndex": 1,
-    "explanationSv": "Torven växer bara ungefär en millimeter om året.",
-    "explanationJa": "{泥炭|でいたん}は1{年|ねん}にわずか1ミリほどしか{増|ふ}えません。"
+    "explanationSv": "När man ser mycket skägglav vet man därför att luften är ren.",
+    "explanationJa": "サルオガセがたくさんあれば、{空気|くうき}がきれいだとわかります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är mossen så näringsfattig?",
+    "focus": "usage",
+    "promptSv": "Vad kallas en art som visar hur det är i naturen på en plats?",
     "options": [
-     "Växterna får bara vatten från regnet",
-     "Det bor många djur där",
-     "Det växer för många blommor där",
-     "Den ligger nära havet"
+     "En bägarlav",
+     "En hölja",
+     "Ett gungfly",
+     "En indikatorart"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Här får växterna bara vatten från regnet. Därför är mossen mycket näringsfattig.",
-    "explanationJa": "{植物|しょくぶつ}が{雨水|あまみず}しか{得|え}られないからです。"
+    "correctIndex": 3,
+    "explanationSv": "En art som visar hur det är i naturen på en plats kallas indikatorart, och många lavar är bra indikatorarter.",
+    "explanationJa": "{自然|しぜん}の{状態|じょうたい}を{示|しめ}す{種|しゅ}は「indikatorart（{指標種|しひょうしゅ}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Varför varnar pappa Maja för gungflyet?",
-    "options": [
-     "Man kan gå igenom",
-     "Det luktar illa",
-     "Det är giftigt",
-     "Det finns getingar där"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Där gungar marken, och man kan gå igenom.",
-    "explanationJa": "{踏|ふ}み{抜|ぬ}くことがあるからです。"
+    "statementSv": "Vägglaven har blivit ovanligare i Sverige.",
+    "correct": false,
+    "explanationSv": "Den har blivit vanligare, medan många andra lavar har blivit ovanligare.",
+    "explanationJa": "キサントリアはスウェーデンで{増|ふ}えています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Tranbären är som godast i juli.",
-    "correct": false,
-    "explanationSv": "På mossan ligger små röda tranbär, men de blir inte riktigt goda förrän på hösten.",
-    "explanationJa": "ツルコケモモがおいしくなるのは{秋|あき}です。"
+    "statementSv": "Förr blandade man islandslav i mjölet när säden inte räckte.",
+    "correct": true,
+    "explanationSv": "Förr, när säden inte räckte, malde man islandslav och blandade den i mjölet.",
+    "explanationJa": "{昔|むかし}、{穀物|こくもつ}が{足|た}りないときは、エイランタイをひいて{粉|こな}に{混|ま}ぜました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "På den dikade myren växer det nu små träd.",
-    "correct": true,
-    "explanationSv": "Marken är torr och full av små träd. – Den här myren dikade man för länge sedan.",
-    "explanationJa": "{水|みず}を{抜|ぬ}いた{湿原|しつげん}には、{今|いま}{小|ちい}さな{木|き}が{生|は}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En mosse får vatten och näring bara från nederbörden och är mycket näringsfattig, medan ett kärr också får vatten från omgivande mark och är rikare; torv bildas med i genomsnitt omkring 0,5–1 mm per år; myrar är särskilt vanliga i norra Sverige.",
-    "source": "SGU, ”Torv och torvmarker”; Naturvårdsverket, ”Myrar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sileshår (Drosera) och tätört (Pinguicula) är köttätande växter som får näring från insekter; skvattram (Rhododendron tomentosum) är giftig och starkt doftande; pors (Myrica gale) användes förr för att smaksätta öl; tuvull (Eriophorum vaginatum) har en vit tofs per strå; hjortron (Rubus chamaemorus) har ett bär per stängel.",
-    "source": "Den virtuella floran, Naturhistoriska riksmuseet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Under 1900-talet dikades många myrar för skogsbruk och jordbruk; dikade torvmarker släpper ut koldioxid, och på flera platser återvätas myrar i dag.",
-    "source": "Naturvårdsverket, ”Våtmarker och återvätning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför kan ett gungfly vara farligt?",
+    "options": [
+     "Där växer giftiga bär",
+     "Där finns mycket kväve",
+     "Marken är för hård",
+     "Man kan gå igenom mattan ner i vattnet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Marken gungar när man går på den, och man kan gå igenom.",
+    "explanationJa": "じゅうたんの{下|した}には{水|みず}があり、{踏|ふ}み{抜|ぬ}くことがあるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om myrar, bär och att vandra i blöt natur.",
+  "scenarioSv": "Ni pratar om lavar, myrar och bär.",
   "discussionPoints": [
-   "Har du gått på en spång över en myr, till exempel i Oze i Japan?",
-   "Har du smakat hjortron eller tranbär?",
-   "Vad tycker du om köttätande växter?",
-   "Varför tror du att man förr dikade myrar, och varför vill man nu göra dem blöta igen?"
+   "Har du gått på en myr? Hur kändes det?",
+   "Har du plockat bär i Sverige eller i Japan? Vilka?",
+   "Varför tror du att lavar är så känsliga för smutsig luft?",
+   "Vad vet du om samernas renskötsel?"
   ]
  },
  "standard": 2
