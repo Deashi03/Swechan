@@ -1,18 +1,20 @@
 {
  "id": "m.bevismetoder",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Bevismetoder",
  "titleJa": "{証明|しょうめい}の{方法|ほうほう}",
- "descriptionSv": "Lär dig hur matematiker visar att något alltid stämmer, med direkt bevis, motsägelsebevis och induktionsbevis, och varför ett enda motexempel räcker för att fälla ett påstående.",
- "descriptionJa": "{数学者|すうがくしゃ}が、あることがいつも{正|ただ}しいと{示|しめ}す{方法|ほうほう}（{直接証明|ちょくせつしょうめい}、{背理法|はいりほう}、{帰納法|きのうほう}による{証明|しょうめい}）と、{反例|はんれい}が{一|ひと}つあれば{主張|しゅちょう}をくつがえせる{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur man bevisar något i matematiken på några olika sätt, och beskriva grafer och träd med punkter och kanter.",
+ "descriptionJa": "{数学|すうがく}で{何|なに}かを{証明|しょうめい}するいくつかの{方法|ほうほう}を{説明|せつめい}し、{点|てん}と{辺|へん}を{使|つか}ってグラフや{木|き}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
-  "diskret matematik"
+  "logik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.logiska-operatorer"
+ ],
  "related": [],
  "recommendedOrder": 3210.513,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur vet man att något alltid stämmer?",
+  "titleSv": "Hur vet man att något är sant?",
   "paragraphs": [
-   "I matematik räcker det inte att något verkar stämma i några exempel. Man måste bevisa det. En sats är ett påstående som har bevisats, och varje bevis bygger till slut på några axiom, enkla regler som man accepterar utan bevis. Från dem drar man slutsatser genom deduktion: om det man börjar med är sant, måste slutsatsen också vara sann.",
-   "Ett direkt bevis går steg för steg från det man vet till det man vill visa. Ta satsen ”summan av två jämna tal är jämn”. Ett jämnt tal kan skrivas 2a och ett annat 2b. Summan blir 2a + 2b = 2(a + b), alltså också ett jämnt tal. Slutsatsen följer av de första stegen, och på sista raden kan man skriva ”vilket skulle bevisas”.",
-   "I ett motsägelsebevis börjar man med motsatsen till det man vill visa. Vill man visa att det inte finns något största heltal, gör man antagandet att N är det största heltalet. Men N + 1 är ännu större. Det är en motsägelse, så antagandet måste vara fel.",
-   "Ett induktionsbevis liknar en lång rad med brickor som står på kant. Först visar man att påståendet gäller för talet 1: den första brickan faller. Sedan visar man att om påståendet gäller för ett tal, så gäller det också för nästa: varje bricka fäller nästa. Då faller alla brickor, och påståendet gäller för alla positiva heltal.",
-   "Det räcker däremot med ett enda motexempel för att visa att ett påstående är fel. Påståendet ”summan av två udda tal är udda” faller redan med 1 + 3 = 4. Därför är matematiker försiktiga: tusen exempel bevisar ingenting, men ett enda motexempel räcker för att fälla ett påstående."
+   "I matematiken räcker det inte att något verkar stämma. Man måste bevisa det. Allt bygger på några få axiom, grundregler som man accepterar utan bevis. Från dem bevisar man satser, steg för steg.",
+   "Det vanligaste är ett direkt bevis. Man vill till exempel visa att summan av två jämna tal är jämn. Två jämna tal kan skrivas 2a och 2b. Summan är 2a + 2b = 2(a + b), som är jämn, vilket skulle bevisas.",
+   "I ett motsägelsebevis antar man i stället att det man vill visa är fel. Anta att det finns ett största heltal, N. Men N + 1 är ännu större. Det är en motsägelse, så det finns inget största heltal.",
+   "Ett induktionsbevis liknar en lång rad med brickor. Först visar man att påståendet gäller för talet 1: den första brickan faller. Sedan visar man att om det gäller för ett tal, gäller det också för nästa. Då faller alla brickorna.",
+   "Bevis används också om grafer, alltså punkter och kanter mellan dem. En karta över flygets förbindelser mellan städer är en graf. Om man bara kan resa åt ett håll längs varje kant, är det en riktad graf. I ett träd, en graf som delar sig i grenar, kallas punkterna längst ut för löv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en sats i matematik?",
+    "promptSv": "Vad är ett axiom?",
     "options": [
-     "En regel som man accepterar utan bevis",
-     "Ett exempel som visar att något är fel",
-     "Ett påstående som har bevisats",
-     "En gissning som ingen har testat"
+     "En grundregel som man accepterar utan bevis",
+     "En sats som har bevisats",
+     "Ett bevis i två steg",
+     "En punkt längst ut i ett träd"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En sats är ett påstående som har bevisats …",
-    "explanationJa": "{証明|しょうめい}された{命題|めいだい}です。"
+    "correctIndex": 0,
+    "explanationSv": "Allt bygger på några få axiom, grundregler som man accepterar utan bevis.",
+    "explanationJa": "{公理|こうり}は、{証明|しょうめい}なしに{認|みと}める{基本|きほん}の{決|き}まりです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Varför är 2a + 2b ett jämnt tal?",
-    "options": [
-     "a och b är udda",
-     "Det är större än 2",
-     "Det kan skrivas 2(a + b)",
-     "Det är ett axiom"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Summan blir 2a + 2b = 2(a + b), alltså också ett jämnt tal.",
-    "explanationJa": "2(a + b)と{書|か}けるからです。"
+    "statementSv": "Summan av två jämna tal kan skrivas 2(a + b).",
+    "correct": true,
+    "explanationSv": "Summan är 2a + 2b = 2(a + b), som är jämn, vilket skulle bevisas.",
+    "explanationJa": "2a + 2b ＝ 2(a + b) なので、{和|わ}は{偶数|ぐうすう}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Hur börjar ett motsägelsebevis?",
+    "promptSv": "Vad gör man först i ett motsägelsebevis?",
     "options": [
-     "Med motsatsen till det man vill visa",
-     "Med ett motexempel",
-     "Med talet 1",
-     "Med ”vilket skulle bevisas”"
+     "Visar att det gäller för talet 1",
+     "Antar att det man vill visa är fel",
+     "Ritar en graf",
+     "Skriver vilket skulle bevisas"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I ett motsägelsebevis börjar man med motsatsen till det man vill visa.",
-    "explanationJa": "{示|しめ}したいことの{反対|はんたい}を{仮定|かてい}して{始|はじ}めます。"
+    "correctIndex": 1,
+    "explanationSv": "I ett motsägelsebevis antar man i stället att det man vill visa är fel.",
+    "explanationJa": "{背理法|はいりほう}では、まず{示|しめ}したいことが{間違|まちが}っていると{仮定|かてい}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "För ett induktionsbevis räcker det att visa att påståendet gäller för talet 1.",
+    "statementSv": "I ett induktionsbevis räcker det att visa att påståendet gäller för talet 1.",
     "correct": false,
-    "explanationSv": "Sedan visar man att om påståendet gäller för ett tal, så gäller det också för nästa …",
-    "explanationJa": "{次|つぎ}の{数|かず}でも{成|な}り{立|た}つことを{示|しめ}す{必要|ひつよう}もあります。"
+    "explanationSv": "Sedan visar man att om det gäller för ett tal, gäller det också för nästa.",
+    "explanationJa": "1で{成|な}り{立|た}つことに{加|くわ}えて、{次|つぎ}の{数|かず}でも{成|な}り{立|た}つことを{示|しめ}す{必要|ひつよう}があります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Ett enda motexempel räcker för att visa att ett påstående är fel.",
-    "correct": true,
-    "explanationSv": "Det räcker däremot med ett enda motexempel för att visa att ett påstående är fel.",
-    "explanationJa": "{反例|はんれい}が{一|ひと}つあれば{十分|じゅうぶん}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Det finns inget största heltal: för varje heltal N är N + 1 större.",
-    "source": "Nationalencyklopedin, uppslaget ”bevis”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Summan av två jämna tal är jämn, och summan av två udda tal är också jämn, till exempel 1 + 3 = 4.",
-    "source": "Nationalencyklopedin, uppslaget ”jämnt tal”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett induktionsbevis visar att ett påstående gäller för 1 och att det gäller för n + 1 om det gäller för n. Då gäller det för alla positiva heltal.",
-    "source": "Nationalencyklopedin, uppslaget ”matematisk induktion”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Vad kallas punkterna längst ut i ett träd?",
+    "options": [
+     "Kanter",
+     "Löv",
+     "Axiom",
+     "Förbindelser"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I ett träd, en graf som delar sig i grenar, kallas punkterna längst ut för löv.",
+    "explanationJa": "{木|き}のいちばん{端|はし}の{点|てん}は「löv（{葉|は}）」と{呼|よ}ばれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man kan veta att något är sant, i matematik och i vardagen.",
+  "scenarioSv": "Ni pratar om bevis och om hur man kan veta att något är sant.",
   "discussionPoints": [
-   "Har du någon gång bevisat något i skolan? Hur kändes det?",
-   "Vilken bevismetod tycker du är lättast att förstå, och varför?",
-   "Kan du komma på ett motexempel till ett påstående som många tror på?",
-   "Räcker många exempel för att vara säker i vardagen, fast det inte räcker i matematik?"
+   "Vad betyder det att bevisa något i vardagen, jämfört med i matematiken?",
+   "Kan du förklara med egna ord varför det inte finns något största heltal?",
+   "Vilka förbindelser använder du när du reser hem till Japan eller till en annan stad?",
+   "Kan du rita ett träd över din familj? Vilka är löven?"
   ]
  },
  "standard": 2
