@@ -1,7 +1,7 @@
 {
  "id": "m.utgravningar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Utgrävningar",
  "titleJa": "{発掘|はっくつ}",
  "descriptionSv": "Följ en arkeologisk utgrävning från start till slut: varför den görs, vem som beslutar och betalar, och vilka redskap arkeologerna använder när de gräver ut, sållar och frilägger.",
@@ -64,14 +64,14 @@
    "Yuki läser arkeologi i Uppsala. I somras fick hon vara med på sitt första fältarbete. En kommun skulle bygga nya bostäder på en åker, och där fanns spår av en gård från järnåldern.",
    "Innan bygget fick börja måste länsstyrelsen ge tillstånd. Den arkeologiska undersökningen var uppdragsarkeologi: kommunen betalade, och arkeologerna hade bara åtta veckor på sig.",
    "Först tog en grävmaskin bort den översta jorden. Den grävde långa schakt, och en arkeolog gick bredvid och tittade noga. När hon såg mörka fläckar i jorden fick maskinen stanna.",
-   "Sedan började det riktiga arbetet. Yuki fick en murslev och en liten spade. Hon skrapade försiktigt bort jorden, lite i taget. Jorden bar hon bort i en hink, och sedan sållade hon den genom ett såll. I sållet hittade hon små bitar av bränt ben.",
+   "Sedan började det riktiga arbetet. Yuki fick en murslev och en liten spade. Hon skrapade försiktigt bort jorden, lite i taget. Jorden som hon skrapade bort sållade hon sedan genom ett såll. I sållet hittade hon små bitar av bränt ben.",
    "Efter tre veckor kunde de frilägga golvet i ett långhus. Med en pensel borstade Yuki bort den sista jorden runt en sten. – Nu har vi grävt ut hela huset, sa Karin, som var chef för utgrävningen. – Snart byggs det bostäder här, så vi måste dokumentera allt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför gjorde man utgrävningen?",
     "options": [
      "En bonde hade hittat guld på åkern",
@@ -95,7 +95,7 @@
      "Yuki"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den arkeologiska undersökningen var uppdragsarkeologi: kommunen betalade …",
+    "explanationSv": "Den arkeologiska undersökningen var uppdragsarkeologi: kommunen betalade, och arkeologerna hade bara åtta veckor på sig.",
     "explanationJa": "{費用|ひよう}を{払|はら}ったのは{市|し}です。"
    },
    {
@@ -110,7 +110,7 @@
      "För att grävmaskinen inte kunde ta den"
     ],
     "correctIndex": 0,
-    "explanationSv": "… sedan sållade hon den genom ett såll. I sållet hittade hon små bitar av bränt ben.",
+    "explanationSv": "I sållet hittade hon små bitar av bränt ben.",
     "explanationJa": "ふるいにかけるのは、{土|つち}の{中|なか}の{小|ちい}さな{物|もの}を{見|み}つけるためです。"
    },
    {
@@ -119,7 +119,7 @@
     "focus": "detail",
     "statementSv": "Grävmaskinen grävde ut hela långhuset.",
     "correct": false,
-    "explanationSv": "Först tog en grävmaskin bort den översta jorden. … Yuki fick en murslev och en liten spade.",
+    "explanationSv": "Först tog en grävmaskin bort den översta jorden.",
     "explanationJa": "ショベルカーは{上|うえ}の{土|つち}を{取|と}り{除|のぞ}いただけで、{家|いえ}は{手作業|てさぎょう}で{発掘|はっくつ}しました。"
    },
    {
@@ -130,26 +130,6 @@
     "correct": true,
     "explanationSv": "Snart byggs det bostäder här, så vi måste dokumentera allt.",
     "explanationJa": "そこにはもうすぐ{住宅|じゅうたく}が{建|た}つので、{遺跡|いせき}は{残|のこ}りません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige krävs länsstyrelsens tillstånd för att ändra eller ta bort en fornlämning.",
-    "source": "Kulturmiljölagen (1988:950) 2 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Länsstyrelsen beslutar om arkeologisk undersökning, och den som ska bygga (exploatören) betalar normalt kostnaden.",
-    "source": "Kulturmiljölagen (1988:950) 2 kap.; Riksantikvarieämbetet, ”Uppdragsarkeologi”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Långhus var den vanliga bostaden på gårdarna i Skandinavien under järnåldern.",
-    "source": "Nationalencyklopedin, ”långhus”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },
