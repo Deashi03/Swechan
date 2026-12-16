@@ -1,19 +1,20 @@
 {
  "id": "m.strombrytare-och-sensorer",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Strömbrytare och sensorer",
  "titleJa": "スイッチとセンサー",
- "descriptionSv": "Hur man pratar om knappar, strömbrytare och sensorer: hur man sätter på och stänger av saker hemma, vad olika knappar och lägen betyder och hur sensorer och skydd fungerar i en bostad och på en arbetsplats.",
- "descriptionJa": "ボタン、スイッチ、センサーの{話|はな}し{方|かた}：{家|いえ}で{電源|でんげん}を{入|い}れたり{切|き}ったりする{言|い}い{方|かた}、いろいろなボタンやモードの{意味|いみ}、そして{住|す}まいや{職場|しょくば}でセンサーや{安全装置|あんぜんそうち}がどう{働|はたら}くかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva olika sätt att sätta på, stänga av och styra apparater och lampor, både med handen och automatiskt.",
+ "descriptionJa": "{手|て}で、または{自動|じどう}で、{機器|きき}や{照明|しょうめい}をつけたり{切|き}ったり{操作|そうさ}したりするいろいろな{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T02",
  "tags": [
-  "elektronik",
   "teknik",
-  "vardag"
+  "el"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.batterier-och-laddare"
+ ],
  "related": [],
  "recommendedOrder": 3910.5224,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Knappar överallt",
+  "titleSv": "Knappar som tänker själva",
   "paragraphs": [
-   "Ali har flyttat till en ny lägenhet. I hallen finns en vanlig strömbrytare, men i vardagsrummet sitter en dimmer, så att han kan välja hur starkt lampan ska lysa. Han slår på lampan i köket och slår av den i hallen.",
-   "Spisen i köket har beröringskänsliga knappar och en timer. Vattenkokaren har ett överhettningsskydd: om den är tom stänger den av sig själv. I taket sitter en brandvarnare, och Ali testar den direkt.",
-   "Utanför porten tänds lampan automatiskt när det blir mörkt, för den har en fotocell. I trappan finns en rörelsesensor som tänder ljuset när någon kommer. När Alis kompis kommer på besök använder hon ringklockan vid dörren.",
-   "På måndagen börjar Ali sin praktik på en fabrik. Handledaren visar varje maskin. – Här är nödstoppet. Om något händer trycker du på det, så stannar maskinen direkt. Om någon öppnar luckan till maskinen går ett larm, för en sensor känner av att luckan inte är stängd.",
-   "På kvällen ser Ali att datorn inte är avstängd, bara i viloläge. Han håller in strömknappen och stänger av den helt. – I dag har jag lärt mig mer om knappar än på flera år, tänker han."
+   "Förr hade de flesta apparater bara en knapp: man satte på dem och stängde av dem. I dag finns det många andra sätt att styra el i ett hem, och en del av dem gör man inte ens själv.",
+   "De flesta apparater har en strömknapp. Men många datorer och tv stängs inte av helt när man trycker på den. De går i viloläge, där de använder mycket lite ström. För att stänga av datorn helt kan man behöva hålla in strömknappen i några sekunder.",
+   "I vardagsrummet kan en dimmer göra ljuset starkare eller svagare. På spisen finns ofta beröringskänsliga knappar, som reagerar när man bara rör vid dem med fingret. Många spisar har också en timer som säger till när maten är klar.",
+   "En del apparater styr sig själva. En rörelsesensor i trappan känner av när någon går där och tänder lampan. En lampa på gatan har ofta en fotocell, som tänder den när det blir mörkt. Automatiska dörrar fungerar på liknande sätt.",
+   "Nästan allt detta behöver el, och mycket av det har batterier. En powerbank kan ladda mobilen när man inte är hemma. När batterier är slut ska man inte slänga dem i soporna, utan lämna dem i en batteriholk."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kan Ali göra med dimmern?",
+    "promptSv": "Vad händer ofta med en dator när man trycker på strömknappen?",
     "options": [
-     "Välja hur starkt lampan ska lysa",
-     "Stänga av spisen",
-     "Testa brandvarnaren",
-     "Öppna porten"
+     "Den går i viloläge",
+     "Den går sönder",
+     "Den laddas",
+     "Ljuset blir svagare"
     ],
     "correctIndex": 0,
-    "explanationSv": "I vardagsrummet sitter en dimmer, så att han kan välja hur starkt lampan ska lysa.",
-    "explanationJa": "{調光器|ちょうこうき}で、ランプの{明|あか}るさを{選|えら}べます。"
+    "explanationSv": "De går i viloläge, där de använder mycket lite ström.",
+    "explanationJa": "パソコンは{完全|かんぜん}には{切|き}れず、スリープモードになることが{多|おお}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför tänds lampan utanför porten när det blir mörkt?",
-    "options": [
-     "Den har en fotocell",
-     "Ali slår på den",
-     "Den har en timer",
-     "Grannen trycker på en knapp"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Utanför porten tänds lampan automatiskt när det blir mörkt, för den har en fotocell.",
-    "explanationJa": "{光|ひかり}センサーがついているからです。"
+    "focus": "detail",
+    "statementSv": "En beröringskänslig knapp måste man trycka hårt på.",
+    "correct": false,
+    "explanationSv": "På spisen finns ofta beröringskänsliga knappar, som reagerar när man bara rör vid dem med fingret.",
+    "explanationJa": "タッチ{式|しき}のボタンは{指|ゆび}で{触|ふ}れるだけで{反応|はんのう}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "När ska man trycka på nödstoppet?",
+    "promptSv": "Vad tänder en lampa på gatan när det blir mörkt?",
     "options": [
-     "Varje morgon när man kommer",
-     "När man vill tända lampan",
-     "Om något händer vid maskinen",
-     "När maskinen behöver laddas"
+     "En dimmer",
+     "En fotocell",
+     "En timer",
+     "En strömknapp"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Om något händer trycker du på det, så stannar maskinen direkt.",
-    "explanationJa": "{何|なに}か{起|お}きたときに{押|お}すと、{機械|きかい}がすぐに{止|と}まります。"
+    "correctIndex": 1,
+    "explanationSv": "En lampa på gatan har ofta en fotocell, som tänder den när det blir mörkt.",
+    "explanationJa": "{街灯|がいとう}は{光電|こうでん}センサーで、{暗|くら}くなるとつきます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vattenkokaren stänger av sig själv om den är tom.",
+    "focus": "inference",
+    "statementSv": "Lampan i trappan kan tändas utan att någon trycker på en knapp.",
     "correct": true,
-    "explanationSv": "Vattenkokaren har ett överhettningsskydd: om den är tom stänger den av sig själv.",
-    "explanationJa": "{過熱防止装置|かねつぼうしそうち}があるので、{空|から}だと{自動的|じどうてき}に{切|き}れます。"
+    "explanationSv": "En rörelsesensor i trappan känner av när någon går där och tänder lampan.",
+    "explanationJa": "{人感|じんかん}センサーが{人|ひと}を{感知|かんち}して{電気|でんき}をつけるので、ボタンを{押|お}す{必要|ひつよう}はありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Datorn var helt avstängd när Ali kom hem.",
-    "correct": false,
-    "explanationSv": "På kvällen ser Ali att datorn inte är avstängd, bara i viloläge.",
-    "explanationJa": "パソコンは{切|き}れておらず、スリープモードでした。"
+    "promptSv": "Var ska man lämna batterier som är slut?",
+    "options": [
+     "I soporna",
+     "I en powerbank",
+     "På spisen",
+     "I en batteriholk"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När batterier är slut ska man inte slänga dem i soporna, utan lämna dem i en batteriholk.",
+    "explanationJa": "{使|つか}い{終|お}わった{電池|でんち}は{回収|かいしゅう}ボックスに{入|い}れます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om knappar, strömbrytare och sensorer hemma och på jobbet.",
+  "scenarioSv": "Ni pratar om knappar, lampor och apparater hemma.",
   "discussionPoints": [
-   "Vilka apparater hemma har en timer eller en sensor?",
-   "Tycker du om beröringskänsliga knappar, eller föredrar du vanliga knappar?",
-   "Har du sett ett nödstopp på en arbetsplats? Var?",
-   "Brukar du stänga av datorn helt eller låta den gå i viloläge?"
+   "Stänger du av datorn helt, eller låter du den gå i viloläge?",
+   "Har du en dimmer eller en rörelsesensor hemma?",
+   "Vilka apparater i ditt hem styr sig själva?",
+   "Är beröringskänsliga knappar bättre eller sämre än vanliga knappar, tycker du?"
   ]
  },
  "standard": 2
