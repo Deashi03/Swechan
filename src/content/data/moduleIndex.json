@@ -13633,19 +13633,21 @@
   {
    "id": "m.reklamera-livsmedel",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Reklamera livsmedel",
-   "titleJa": "{食品|しょくひん}のクレーム",
-   "descriptionSv": "Lär dig beskriva vad som är fel på en matvara och lämna tillbaka den i butiken, så att du får nya varor eller pengarna tillbaka.",
-   "descriptionJa": "{食品|しょくひん}のどこがおかしいかを{説明|せつめい}し、{店|みせ}に{返|かえ}して、{新|あたら}しい{商品|しょうひん}か{返金|へんきん}をしてもらえるようになります。",
+   "titleJa": "{食品|しょくひん}のクレームを{言|い}う",
+   "descriptionSv": "Lär dig beskriva vad som är fel på maten du har köpt och be butiken om pengarna tillbaka.",
+   "descriptionJa": "{買|か}った{食品|しょくひん}の{問題|もんだい}を{説明|せつめい}して、{店|みせ}に{返金|へんきん}を{頼|たの}めるようになります。",
    "categoryId": "R01-A05-T01",
    "tags": [
-    "handel",
-    "butik",
-    "mat"
+    "mat",
+    "handla",
+    "konsument"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.provrum-och-koer"
+   ],
    "related": [],
    "recommendedOrder": 500.5167,
    "words": [
@@ -17152,22 +17154,24 @@
    "bodyFile": "parkera-och-betala-i-stan.json"
   },
   {
-   "id": "m.v2-172",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Väglag och säkerhet (utkast)",
-   "titleJa": "{路面|ろめん}と{安全|あんぜん}",
-   "descriptionSv": "Lär dig prata om hur vägen kan vara farlig under årets olika delar och vad du kan göra för att inte halka eller skada dig.",
-   "descriptionJa": "{一年|いちねん}のいろいろな{時期|じき}に{道|みち}がどう{危|あぶ}なくなるか、{滑|すべ}ったりけがをしたりしないために{何|なに}ができるかについて{話|はな}せるようになります。",
+   "id": "m.halka-och-faror-pa-vagen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Halka och faror på vägen",
+   "titleJa": "{道|みち}の{滑|すべ}りやすさと{危険|きけん}",
+   "descriptionSv": "Lär dig berätta om farliga väglag under året, varna någon och förklara hur du tar dig fram utan att skada dig.",
+   "descriptionJa": "{一年|いちねん}を{通|とお}した{危|あぶ}ない{道|みち}の{状態|じょうたい}について{話|はな}し、{人|ひと}に{注意|ちゅうい}をうながし、けがをしないでどう{移動|いどう}するかを{説明|せつめい}できるようになります。",
    "categoryId": "R01-A06-T04",
    "tags": [
-    "resor",
+    "trafik",
+    "väder",
     "cykel",
-    "säkerhet",
     "vinter"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.parkera-och-betala-i-stan"
+   ],
    "related": [],
    "recommendedOrder": 600.5172,
    "words": [
@@ -17213,7 +17217,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-172.json"
+   "bodyFile": "halka-och-faror-pa-vagen.json"
   },
   {
    "id": "m.buss-och-hallplats",
