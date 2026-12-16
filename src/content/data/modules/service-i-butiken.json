@@ -1,0 +1,149 @@
+{
+ "id": "m.service-i-butiken",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Service i butiken",
+ "titleJa": "{店|みせ}のサービス",
+ "descriptionSv": "Lär dig be om hjälp i en butik, beställa en vara som inte finns, lämna tillbaka något och förstå vad du får i stället för pengar.",
+ "descriptionJa": "{店|みせ}で{助|たす}けを{求|もと}め、{在庫|ざいこ}のない{商品|しょうひん}を{取|と}り{寄|よ}せてもらい、{返品|へんぴん}をして、お{金|かね}の{代|か}わりに{何|なに}をもらえるかを{理解|りかい}できるようになります。",
+ "categoryId": "R01-A05-T03",
+ "tags": [
+  "handla",
+  "butik",
+  "service"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.boka-hantverkare"
+ ],
+ "related": [],
+ "recommendedOrder": 500.5084,
+ "words": [
+  {
+   "senseId": "s.tillgodokvitto.1",
+   "active": true
+  },
+  {
+   "senseId": "s.presentkort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.matkasse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppsägning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.beställa-hem.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hålla-undan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fråga-om-råd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rekommendera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.visa-vägen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vänta-på-sin-tur.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Nya skor till vintern",
+  "paragraphs": [
+   "Maria har fått ett presentkort till en skoaffär i födelsedagspresent. En lördag åker hon till stan för att använda det.",
+   "I affären är det mycket folk. Hon vill fråga om råd, men alla i personalen är upptagna. Hon får vänta på sin tur.",
+   "Till slut kommer en ung kille fram. – Jag vill ha varma skor till vintern, säger Maria. – Då kan jag rekommendera de här, säger han. De är varma och håller länge.",
+   "Skorna är fina, men de är för små. – Tyvärr har vi inte din storlek just nu, säger han. Men vi kan beställa hem dem till nästa vecka. När de kommer kan vi hålla undan dem i tre dagar.",
+   "Maria tycker att det låter bra. Hon lämnar också tillbaka ett par skor som hon köpte förra månaden. De var för hårda. Hon får inga pengar tillbaka, men hon får ett tillgodokvitto.",
+   "Killen visar vägen till kassan. På vägen hem läser Maria ett mejl: hennes uppsägning av matkassen har gått igenom. Nu får hon laga sin egen mat igen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad har Maria fått i födelsedagspresent?",
+    "options": [
+     "Ett par skor",
+     "En matkasse",
+     "Ett tillgodokvitto",
+     "Ett presentkort"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Maria har fått ett presentkort till en skoaffär i födelsedagspresent.",
+    "explanationJa": "マリアは{誕生日|たんじょうび}プレゼントに{靴屋|くつや}のギフトカードをもらいました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Någon i personalen hjälper Maria direkt.",
+    "correct": false,
+    "explanationSv": "Hon får vänta på sin tur.",
+    "explanationJa": "スタッフはみんな{忙|いそが}しく、マリアは{自分|じぶん}の{番|ばん}を{待|ま}たなければなりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att affären kan hålla undan skorna?",
+    "options": [
+     "De sparar skorna åt Maria en kort tid.",
+     "De säljer skorna billigare.",
+     "De skickar skorna hem till Maria.",
+     "De slänger skorna."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När de kommer kan vi hålla undan dem i tre dagar.",
+    "explanationJa": "「hålla undan」は、ほかの{人|ひと}に{売|う}らないように、{短|みじか}い{間|あいだ}{取|と}っておくことです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad får Maria när hon lämnar tillbaka de gamla skorna?",
+    "options": [
+     "Pengar",
+     "Ett presentkort",
+     "Ett tillgodokvitto",
+     "Ett par nya skor"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Hon får inga pengar tillbaka, men hon får ett tillgodokvitto.",
+    "explanationJa": "お{金|かね}は{返|かえ}ってきませんが、{店|みせ}で{使|つか}える{預|あず}かり{証|しょう}をもらいます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Maria kommer inte att få någon matkasse längre.",
+    "correct": true,
+    "explanationSv": "Nu får hon laga sin egen mat igen.",
+    "explanationJa": "ミールキットの{解約|かいやく}が{済|す}んだので、これからは{自分|じぶん}で{料理|りょうり}をします。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att handla och om att få hjälp i en butik.",
+  "discussionPoints": [
+   "Brukar du fråga personalen om råd när du handlar?",
+   "Har du lämnat tillbaka något? Fick du pengar eller ett tillgodokvitto?",
+   "Vad tycker du om presentkort som present?",
+   "Hur är servicen i butikerna i Japan jämfört med Sverige?"
+  ]
+ },
+ "standard": 2
+}

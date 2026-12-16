@@ -1,19 +1,21 @@
 {
  "id": "m.losa-vardagliga-konflikter",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Lösa vardagliga konflikter",
  "titleJa": "{日常|にちじょう}のもめごとを{解決|かいけつ}する",
- "descriptionSv": "Lär dig prata om bråk hemma och om hur man lugnar ner sig, hittar en kompromiss och blir sams igen.",
- "descriptionJa": "{家|いえ}でのけんかについて{話|はな}し、どうやって{落|お}ち{着|つ}き、{妥協|だきょう}{案|あん}を{見|み}つけて{仲直|なかなお}りするかを{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om bråk hemma och om hur man säger vad man tycker, möts på halva vägen och hittar en lösning tillsammans.",
+ "descriptionJa": "{家|いえ}でのけんかについて{話|はな}し、{自分|じぶん}の{考|かんが}えを{伝|つた}えたり、{歩|あゆ}み{寄|よ}ったりして、いっしょに{解決|かいけつ}{策|さく}を{見|み}つける{言|い}い{方|かた}を{学|まな}びます。",
  "categoryId": "R01-A04-T06",
  "tags": [
   "vardag",
-  "problem",
-  "relationer"
+  "familj",
+  "konflikter"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.planera-en-ledig-dag"
+ ],
  "related": [],
  "recommendedOrder": 400.5038,
  "words": [
@@ -59,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Vems tur är det?",
+  "titleSv": "Bråk om datorn",
   "paragraphs": [
-   "Hemma hos Aiko och Erik blir det ofta konflikter om disken. I kväll är Leo och Mia osams igen.",
-   "”Det är orättvist! Jag diskade i går”, säger Mia. ”Sluta tjata”, svarar Leo. Mia säger ifrån: ”Nej, nu är det din tur.”",
-   "Erik kommer in i köket. ”Nu får ni lugna ner er”, säger han. Barnen är arga, men de lugnar ner sig efter en stund.",
-   "Aiko får medla. ”Vi måste hitta en lösning som är rättvis för alla.” Leo vill inte diska, och Mia vill inte heller.",
-   "Till slut blir det en kompromiss: Leo diskar i dag, och i morgon diskar Mia och Leo tillsammans. ”Ibland måste man kompromissa”, säger Aiko. Leo ger med sig.",
-   "Efteråt vill Leo be om förlåtelse. ”Förlåt att jag var så sur.” – ”Jag förlåter dig”, säger Mia. Nu är de sams igen."
+   "Hemma hos Aiko och Erik blir det ofta konflikter om datorn. Både Mia och Leo vill använda den efter skolan, och nu är de osams igen.",
+   "– Du har suttit där i en timme! Det är min tur! säger Mia. Leo svarar inte. Mia fortsätter att tjata, och till slut blir Leo arg.",
+   "Aiko hör bråket från köket. Hon kommer in och försöker medla. – Nu sätter vi oss och pratar. Vi måste hitta en lösning som är bra för er båda.",
+   "Mia säger ifrån: hon behöver datorn för en uppgift till skolan. Leo vill spela med en kompis i Japan, och han kan bara göra det på eftermiddagen, eftersom Japan ligger i en annan tidszon. Där är det redan kväll.",
+   "Barnen får kompromissa. Leo spelar först, men han ger med sig och slutar klockan fem på slaget. Sedan får Mia datorn resten av kvällen.",
+   "Erik kommer hem och ser att allt är lugnt. – Vad har hänt här? frågar han. – Vi har gjort ett schema, säger Mia och ler."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad blir det ofta konflikter om?",
+    "promptSv": "Varför behöver Mia datorn?",
     "options": [
-     "Datorn",
-     "Tvätten",
-     "Maten",
-     "Disken"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det blir ofta konflikter om disken.",
-    "explanationJa": "{皿洗|さらあら}いです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför tycker Mia att det är orättvist?",
-    "options": [
-     "Hon är trött",
-     "Hon diskade i går",
-     "Hon har läxor",
-     "Hon vill titta på tv"
+     "För att spela med en kompis",
+     "För en uppgift till skolan",
+     "För att titta på film",
+     "För att prata med mormor"
     ],
     "correctIndex": 1,
-    "explanationSv": "”Det är orättvist! Jag diskade i går.”",
-    "explanationJa": "{昨日|きのう}{自分|じぶん}が{洗|あら}ったからです。"
+    "explanationSv": "Mia säger ifrån: hon behöver datorn för en uppgift till skolan.",
+    "explanationJa": "ミアは{学校|がっこう}の{課題|かだい}のためにパソコンが{必要|ひつよう}だとはっきり{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Erik försöker medla mellan barnen.",
+    "correct": false,
+    "explanationSv": "Hon kommer in och försöker medla.",
+    "explanationJa": "{仲裁|ちゅうさい}しようとするのはアイコです。エリックはあとで{帰|かえ}ってきます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem medlar mellan barnen?",
+    "focus": "inference",
+    "promptSv": "Varför kan Leo bara spela på eftermiddagen?",
     "options": [
-     "Erik",
-     "Leo",
-     "Aiko",
-     "Grannen"
+     "Det är redan kväll i Japan då.",
+     "Han har skola på kvällen.",
+     "Datorn fungerar inte på kvällen.",
+     "Mia vill spela på kvällen."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Aiko får medla.",
-    "explanationJa": "アイコです。"
+    "correctIndex": 0,
+    "explanationSv": "Där är det redan kväll.",
+    "explanationJa": "{日本|にほん}は{時間帯|じかんたい}が{違|ちが}い、{午後|ごご}にはもう{夜|よる}なので、{友|とも}だちと{遊|あそ}べるのはその{時間|じかん}だけです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Leo diskar i dag.",
-    "correct": true,
-    "explanationSv": "Leo diskar i dag, och i morgon diskar Mia och Leo tillsammans.",
-    "explanationJa": "{今日|きょう}はレオが{洗|あら}います。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Leo slutar klockan fem på slaget?",
+    "options": [
+     "Han slutar lite efter fem.",
+     "Han slutar precis klockan fem.",
+     "Han slutar ungefär klockan fem.",
+     "Han slutar när han vill."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Leo spelar först, men han ger med sig och slutar klockan fem på slaget.",
+    "explanationJa": "「på slaget」は、ちょうどその{時刻|じこく}に、という{意味|いみ}です。レオは5{時|じ}ちょうどにやめます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mia är fortfarande arg på Leo i slutet.",
-    "correct": false,
-    "explanationSv": "”Jag förlåter dig”, säger Mia. Nu är de sams igen.",
-    "explanationJa": "ミアはレオを{許|ゆる}しました。"
+    "statementSv": "Barnen hittar en lösning tillsammans.",
+    "correct": true,
+    "explanationSv": "– Vi har gjort ett schema, säger Mia och ler.",
+    "explanationJa": "{子|こ}どもたちはスケジュールを{作|つく}って、{二人|ふたり}にとってよい{解決|かいけつ}{策|さく}を{見|み}つけました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vardagliga konflikter: vad man blir osams om hemma, hur man säger ifrån och hur man hittar en kompromiss.",
+  "scenarioSv": "Ni pratar om bråk och konflikter hemma eller med vänner, och hur man kan lösa dem.",
   "discussionPoints": [
-   "Vad blir man ofta osams om hemma?",
+   "Vad bråkade du och dina syskon eller vänner om när du var barn?",
    "Är det lätt för dig att säga ifrån?",
-   "Hur brukar ni hitta en lösning när ni är osams?",
-   "Hur ber man om förlåtelse i Japan?"
+   "När är det bra att ge med sig, och när är det inte det?",
+   "Har du någon gång medlat mellan två som var osams?"
   ]
  },
  "standard": 2

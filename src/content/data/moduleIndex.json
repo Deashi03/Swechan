@@ -1775,17 +1775,21 @@
   {
    "id": "m.sota-och-syrliga-smaker",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Söta och syrliga smaker",
    "titleJa": "{甘|あま}い{味|あじ}と{甘酸|あまず}っぱい{味|あじ}",
-   "descriptionSv": "Hur man pratar om söta och syrliga smaker, om svenskt godis och om att äta mindre socker.",
-   "descriptionJa": "{甘|あま}い{味|あじ}と{甘酸|あまず}っぱい{味|あじ}、スウェーデンのお{菓子|かし}、そして{砂糖|さとう}を{減|へ}らすことについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig beskriva hur något smakar, från sött och syrligt till salt, och prata om godis och bakning i en svensk familj.",
+   "descriptionJa": "{甘|あま}い{味|あじ}や{甘酸|あまず}っぱい{味|あじ}、しょっぱい{味|あじ}など、{味|あじ}を{説明|せつめい}し、スウェーデンの{家庭|かてい}のお{菓子|かし}やお{菓子|かし}{作|づく}りについて{話|はな}せるようになります。",
    "categoryId": "R01-A02-T04",
    "tags": [
-    "mat"
+    "mat",
+    "smaker",
+    "godis"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.baka-brod-och-laga-sondagsmiddag"
+   ],
    "related": [],
    "recommendedOrder": 5.5047,
    "words": [
@@ -1834,19 +1838,22 @@
    "bodyFile": "sota-och-syrliga-smaker.json"
   },
   {
-   "id": "m.v2-051",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Starka och milda smaker (utkast)",
-   "titleJa": "{辛|から}い{味|あじ}とマイルドな{味|あじ}",
-   "descriptionSv": "Hur man beskriver hur stark maten är och vad som händer i kroppen när man äter något riktigt starkt.",
-   "descriptionJa": "{料理|りょうり}の{辛|から}さと、とても{辛|から}いものを{食|た}べたときに{体|からだ}に{起|お}こることを{説明|せつめい}できるようになります。",
+   "id": "m.stark-och-mild-mat",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Stark och mild mat",
+   "titleJa": "{辛|から}い{料理|りょうり}とマイルドな{料理|りょうり}",
+   "descriptionSv": "Lär dig säga hur stark eller mild maten är, vad som händer i munnen när den bränner och hur man beskriver en smak som stannar kvar.",
+   "descriptionJa": "{料理|りょうり}がどのくらい{辛|から}いかマイルドか、{辛|から}いときに{口|くち}の{中|なか}がどうなるか、{後|あと}に{残|のこ}る{味|あじ}をどう{表|あらわ}すかを{言|い}えるようになります。",
    "categoryId": "R01-A02-T04",
    "tags": [
-    "mat"
+    "mat",
+    "smaker"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.sota-och-syrliga-smaker"
+   ],
    "related": [],
    "recommendedOrder": 5.5051,
    "words": [
@@ -1892,22 +1899,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-051.json"
+   "bodyFile": "stark-och-mild-mat.json"
   },
   {
    "id": "m.matsvinn-och-rester",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Matsvinn och rester",
    "titleJa": "{食品|しょくひん}ロスと{残|のこ}り{物|もの}",
-   "descriptionSv": "Du lär dig prata om hur man slänger mindre mat: planera inköpen, använda det som blir över och sortera det som ändå måste slängas.",
-   "descriptionJa": "{食|た}べ{物|もの}を{捨|す}てる{量|りょう}を{減|へ}らす{方法|ほうほう}について{話|はな}せるようになります。{買|か}い{物|もの}の{計画|けいかく}、{残|のこ}り{物|もの}の{活用|かつよう}、どうしても{捨|す}てるものの{分別|ぶんべつ}です。",
+   "descriptionSv": "Lär dig prata om hur man kan slänga mindre mat: planera inköpen, använda rester och sortera det som inte går att äta.",
+   "descriptionJa": "{買|か}い{物|もの}を{計画|けいかく}したり、{残|のこ}り{物|もの}を{使|つか}ったり、{食|た}べられないものを{分別|ぶんべつ}したりして、{捨|す}てる{食|た}べ{物|もの}を{減|へ}らす{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "mat",
+    "miljö",
+    "hemmet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.stark-och-mild-mat"
+   ],
    "related": [],
    "recommendedOrder": 5.5061,
    "words": [
@@ -1956,19 +1967,22 @@
    "bodyFile": "matsvinn-och-rester.json"
   },
   {
-   "id": "m.v2-067",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Näringsämnen i maten (utkast)",
+   "id": "m.naringsamnen-och-kost",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Näringsämnen i maten",
    "titleJa": "{食|た}べ{物|もの}の{栄養素|えいようそ}",
-   "descriptionSv": "Du lär dig beskriva vad maten innehåller och varför kroppen behöver det, och hur tallriksmodellen visar en balanserad måltid.",
-   "descriptionJa": "{食|た}べ{物|もの}に{何|なに}が{含|ふく}まれ、なぜ{体|からだ}に{必要|ひつよう}なのかを{説明|せつめい}できるようになります。{皿|さら}モデルがバランスのとれた{食事|しょくじ}をどう{示|しめ}すかも{学|まな}びます。",
+   "descriptionSv": "Lär dig prata om vad maten innehåller och vad kroppen behöver, och förstå vad som står på förpackningar i affären.",
+   "descriptionJa": "{食|た}べ{物|もの}に{何|なに}が{含|ふく}まれ、{体|からだ}が{何|なに}を{必要|ひつよう}としているかを{話|はな}し、お{店|みせ}のパッケージに{書|か}かれていることを{理解|りかい}できるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "mat",
+    "hälsa"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.matsvinn-och-rester"
+   ],
    "related": [],
    "recommendedOrder": 5.5067,
    "words": [
@@ -2014,22 +2028,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-067.json"
+   "bodyFile": "naringsamnen-och-kost.json"
   },
   {
    "id": "m.vispa-och-rora",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Vispa och röra",
-   "titleJa": "{泡立|あわだ}てる・{混|ま}ぜる",
-   "descriptionSv": "Hur man säger att man blandar mat för hand eller med maskin, och hur smeten och grädden ska bli.",
-   "descriptionJa": "{手|て}や{機械|きかい}で{材料|ざいりょう}を{混|ま}ぜるときの{言|い}い{方|かた}と、{生地|きじ}やクリームの{仕上|しあ}がりを{表|あらわ}す{言葉|ことば}を{学|まな}びます。",
+   "titleJa": "{泡立|あわだ}てる・かき{混|ま}ぜる",
+   "descriptionSv": "Lär dig förklara hur man gör när man bakar: vispa, röra och kavla, och vilka saker man använder i köket.",
+   "descriptionJa": "お{菓子|かし}を{作|つく}るときに、{泡立|あわだ}てる、かき{混|ま}ぜる、めん{棒|ぼう}でのばすといった{作業|さぎょう}や、{台所|だいどころ}で{使|つか}う{道具|どうぐ}について{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T03",
    "tags": [
-    "mat"
+    "mat",
+    "bakning",
+    "köket"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.naringsamnen-och-kost"
+   ],
    "related": [],
    "recommendedOrder": 5.5077,
    "words": [
@@ -2080,17 +2098,21 @@
   {
    "id": "m.mat-fran-olika-varldsdelar",
    "contentVersion": 2,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-16",
    "titleSv": "Mat från olika världsdelar",
-   "titleJa": "{世界|せかい}の{料理|りょうり}",
-   "descriptionSv": "Du lär dig prata om mat från andra länder som har blivit vanlig i Sverige, och om ordet kök i betydelsen ett lands sätt att laga mat.",
-   "descriptionJa": "スウェーデンで{一般的|いっぱんてき}になった{外国|がいこく}の{料理|りょうり}について{話|はな}せるようになります。また、「その{国|くに}の{料理|りょうり}」という{意味|いみ}の kök も{学|まな}びます。",
+   "titleJa": "{世界|せかい}のいろいろな{地域|ちいき}の{料理|りょうり}",
+   "descriptionSv": "Lär dig prata om mat från olika länder, säga var en rätt kommer ifrån och jämföra matkulturen i olika delar av världen.",
+   "descriptionJa": "いろいろな{国|くに}の{料理|りょうり}について{話|はな}し、ある{料理|りょうり}がどこから{来|き}たかを{言|い}って、{世界|せかい}の{各地|かくち}の{食文化|しょくぶんか}を{比|くら}べられるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "mat",
+    "kultur",
+    "världen"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vispa-och-rora"
+   ],
    "related": [],
    "recommendedOrder": 5.5088,
    "words": [
@@ -2141,17 +2163,21 @@
   {
    "id": "m.styckningsdelar-och-kottsorter",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Styckningsdelar och köttsorter",
    "titleJa": "{肉|にく}の{部位|ぶい}と{種類|しゅるい}",
-   "descriptionSv": "Du lär dig tala om olika sorters kött och delar av djuret, så att du kan fråga efter rätt bit hos slaktaren eller i affären.",
-   "descriptionJa": "いろいろな{肉|にく}の{種類|しゅるい}と{部位|ぶい}について{話|はな}し、{肉屋|にくや}や{店|みせ}でほしい{部位|ぶい}を{注文|ちゅうもん}できるようになります。",
+   "descriptionSv": "Lär dig handla kött hos en slaktare, säga vilken sorts kött du vill ha och prata om vad du ska laga av det.",
+   "descriptionJa": "{肉屋|にくや}で{肉|にく}を{買|か}い、どんな{種類|しゅるい}の{肉|にく}がほしいかを{言|い}って、それで{何|なに}を{作|つく}るかを{話|はな}せるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "mat",
+    "kött",
+    "handla"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.mat-fran-olika-varldsdelar"
+   ],
    "related": [],
    "recommendedOrder": 5.5093,
    "words": [
@@ -2202,17 +2228,21 @@
   {
    "id": "m.notter-och-fron",
    "contentVersion": 5,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-16",
    "titleSv": "Nötter och frön",
    "titleJa": "ナッツと{種|たね}",
-   "descriptionSv": "Du lär dig tala om nötter och frön som man äter i Sverige och om hur man gör dem i ordning och använder dem i maten.",
-   "descriptionJa": "スウェーデンで{食|た}べるナッツと{種|たね}について、また、その{下|した}ごしらえや{料理|りょうり}での{使|つか}い{方|かた}について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig säga vad olika nötter och frön heter, berätta hur man tar hand om dem i köket och prata om att vissa blir sjuka av nötter.",
+   "descriptionJa": "いろいろなナッツや{種|たね}の{名前|なまえ}を{言|い}い、{台所|だいどころ}でどう{扱|あつか}うかを{説明|せつめい}して、ナッツが{食|た}べられないことについても{話|はな}せるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
-    "mat"
+    "mat",
+    "natur",
+    "hösten"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.styckningsdelar-och-kottsorter"
+   ],
    "related": [],
    "recommendedOrder": 5.5106,
    "words": [
@@ -2261,19 +2291,22 @@
    "bodyFile": "notter-och-fron.json"
   },
   {
-   "id": "m.v2-113",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Portioner och tillbehör (utkast)",
-   "titleJa": "{量|りょう}とつけ{合|あ}わせ",
-   "descriptionSv": "Portioner och tillbehör: stora och små portioner, potatis, såser och att ta om.",
-   "descriptionJa": "{料理|りょうり}の{量|りょう}とつけ{合|あ}わせ：{大盛|おおも}りと{少|すく}なめ、じゃがいも、ソース、おかわり。",
+   "id": "m.portioner-och-tillbehor-till-maten",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Portioner och tillbehör",
+   "titleJa": "{料理|りょうり}の{量|りょう}とつけ{合|あ}わせ",
+   "descriptionSv": "Lär dig beställa mat med rätt tillbehör, säga hur mycket du vill ha och fråga om du får ta mer.",
+   "descriptionJa": "つけ{合|あ}わせを{選|えら}んで{料理|りょうり}を{注文|ちゅうもん}し、どれくらいの{量|りょう}がほしいかを{言|い}って、おかわりしてもいいか{聞|き}けるようになります。",
    "categoryId": "R01-A02-T05",
    "tags": [
-    "mat"
+    "mat",
+    "restaurang"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.notter-och-fron"
+   ],
    "related": [],
    "recommendedOrder": 5.5113,
    "words": [
@@ -2319,22 +2352,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-113.json"
+   "bodyFile": "portioner-och-tillbehor-till-maten.json"
   },
   {
    "id": "m.mejeriprodukter-och-alternativ",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Mejeriprodukter och alternativ",
-   "titleJa": "{乳製品|にゅうせいひん}とその{代替品|だいたいひん}",
-   "descriptionSv": "Du lär dig hitta rätt i mjölkhyllan: vad de olika sorterna av mjölk heter, vad man gör av mjölk och vad den som inte tål laktos kan välja i stället.",
-   "descriptionJa": "{乳製品|にゅうせいひん}の{売|う}り{場|ば}で{迷|まよ}わなくなります。{牛乳|ぎゅうにゅう}の{種類|しゅるい}の{名前|なまえ}、{牛乳|ぎゅうにゅう}から{作|つく}るもの、そして{乳糖|にゅうとう}が{合|あ}わない{人|ひと}が{代|か}わりに{選|えら}べるものを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Mjölk, grädde och fil",
+   "titleJa": "{牛乳|ぎゅうにゅう}、{生|なま}クリーム、フィール",
+   "descriptionSv": "Lär dig vad olika sorter av mjölk, grädde och ost heter i Sverige och prata om var de kommer ifrån och när man äter dem.",
+   "descriptionJa": "スウェーデンでのいろいろな{牛乳|ぎゅうにゅう}、クリーム、チーズの{名前|なまえ}を{覚|おぼ}え、それがどこから{来|く}るのか、いつ{食|た}べるのかについて{話|はな}せるようになります。",
    "categoryId": "R01-A02-T02",
    "tags": [
-    "mat"
+    "mat",
+    "mejeri",
+    "handla"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.portioner-och-tillbehor-till-maten"
+   ],
    "related": [],
    "recommendedOrder": 5.5118,
    "words": [
@@ -2385,17 +2422,20 @@
   {
    "id": "m.bonor-och-linser",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Bönor och linser",
    "titleJa": "{豆|まめ}とレンズ{豆|まめ}",
-   "descriptionSv": "Bönor, linser och andra baljväxter: hur man förbereder dem och varför de är nyttiga.",
-   "descriptionJa": "{豆|まめ}、レンズ{豆|まめ}などの{豆類|まめるい}：{下|した}ごしらえの{仕方|しかた}と、{体|からだ}にいい{理由|りゆう}。",
+   "descriptionSv": "Lär dig prata om bönor och linser och förklara hur man gör när man lagar mat av dem, från torra bönor till färdig mat.",
+   "descriptionJa": "{豆|まめ}やレンズ{豆|まめ}について{話|はな}し、{乾燥|かんそう}した{豆|まめ}からできあがった{料理|りょうり}まで、どうやって{作|つく}るかを{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T01",
    "tags": [
-    "mat"
+    "mat",
+    "vegetariskt"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.mejeriprodukter-och-alternativ"
+   ],
    "related": [],
    "recommendedOrder": 5.5124,
    "words": [
@@ -2444,19 +2484,23 @@
    "bodyFile": "bonor-och-linser.json"
   },
   {
-   "id": "m.v2-138",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Frukostmat och frukostvanor (utkast)",
-   "titleJa": "{朝食|ちょうしょく}と{朝|あさ}の{習慣|しゅうかん}",
-   "descriptionSv": "Svensk frukost och morgonvanor: pålägg, macka, kaviar och att vara morgonpigg eller morgontrött.",
-   "descriptionJa": "スウェーデンの{朝食|ちょうしょく}と{朝|あさ}の{習慣|しゅうかん}：パンの{具|ぐ}、オープンサンド、たらこペースト、{朝型|あさがた}と{夜型|よるがた}。",
+   "id": "m.svensk-frukost-och-vanor",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Frukostmat och frukostvanor",
+   "titleJa": "{朝食|ちょうしょく}の{食|た}べ{物|もの}と{習慣|しゅうかん}",
+   "descriptionSv": "Lär dig prata om svensk frukost: vad man lägger på smörgåsen, hur man smakar av och kryddar maten och vad man dricker på morgonen.",
+   "descriptionJa": "スウェーデンの{朝食|ちょうしょく}について{話|はな}せるようになります。パンに{何|なに}をのせるか、どう{味見|あじみ}をして{味|あじ}をつけるか、{朝|あさ}{何|なに}を{飲|の}むかなどです。",
    "categoryId": "R01-A02-T05",
    "tags": [
-    "mat"
+    "mat",
+    "frukost",
+    "familj"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.bonor-och-linser"
+   ],
    "related": [],
    "recommendedOrder": 5.5138,
    "words": [
@@ -2502,7 +2546,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-138.json"
+   "bodyFile": "svensk-frukost-och-vanor.json"
   },
   {
    "id": "m.steka-och-bryna",
@@ -5193,19 +5237,23 @@
    "bodyFile": "duka-till-middag-pa-balkongen.json"
   },
   {
-   "id": "m.v2-058",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Möbler & inredning, fortsättning 1 (utkast)",
-   "titleJa": "{間取|まど}りと{居住面積|きょじゅうめんせき}",
-   "descriptionSv": "Lär dig läsa en bostadsannons och en ritning, och förstå hur stor en lägenhet är och hur rummen ligger.",
-   "descriptionJa": "{住宅広告|じゅうたくこうこく}や{図面|ずめん}を{読|よ}んで、アパートの{広|ひろ}さと{部屋|へや}の{配置|はいち}がわかるようになります。",
+   "id": "m.fran-vind-till-bottenvaning",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från vind till bottenvåning",
+   "titleJa": "{屋根裏|やねうら}から1{階|かい}まで",
+   "descriptionSv": "Lär dig prata om rummen och delarna i ett hus, om att ändra ett gammalt hus och om olika sätt att bo i Sverige.",
+   "descriptionJa": "{家|いえ}の{部屋|へや}や{各部分|かくぶぶん}について、{古|ふる}い{家|いえ}を{改装|かいそう}することについて、またスウェーデンでのいろいろな{住|す}み{方|かた}について{話|はな}せるようになります。",
    "categoryId": "R01-A01-T02",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "boende",
+    "hus"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.duka-till-middag-pa-balkongen"
+   ],
    "related": [],
    "recommendedOrder": 200.5058,
    "words": [
@@ -5251,22 +5299,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-058.json"
+   "bodyFile": "fran-vind-till-bottenvaning.json"
   },
   {
-   "id": "m.v2-063",
-   "contentVersion": 6,
-   "updatedAt": "2026-11-27",
-   "titleSv": "Flytta till ny bostad (utkast)",
-   "titleJa": "{新|あたら}しい{住|す}まいへの{引|ひ}っ{越|こ}し",
-   "descriptionSv": "Lär dig prata om en flytt från början till slut: att packa, att flytta ut och att fira i det nya hemmet.",
-   "descriptionJa": "{荷造|にづく}りから{退去|たいきょ}、{新|あたら}しい{家|いえ}でのお{祝|いわ}いまで、{引|ひ}っ{越|こ}しについて{最初|さいしょ}から{最後|さいご}まで{話|はな}せるようになります。",
+   "id": "m.flytta-till-en-ny-bostad",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Flytta till ny bostad",
+   "titleJa": "{新|あたら}しい{住|す}まいに{引|ひ}っ{越|こ}す",
+   "descriptionSv": "Lär dig prata om att flytta: packa och märka lådor, skydda saker som lätt går sönder och packa upp i det nya hemmet.",
+   "descriptionJa": "{引|ひ}っ{越|こ}しについて{話|はな}せるようになります。{箱|はこ}に{詰|つ}めて{印|しるし}をつけること、{壊|こわ}れやすいものを{守|まも}ること、{新|あたら}しい{家|いえ}で{荷解|にほど}きすることなどです。",
    "categoryId": "R01-A01-T01",
    "tags": [
-    "hemmet"
+    "hemmet",
+    "flytt",
+    "boende"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.fran-vind-till-bottenvaning"
+   ],
    "related": [],
    "recommendedOrder": 200.5063,
    "words": [
@@ -5312,7 +5364,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-063.json"
+   "bodyFile": "flytta-till-en-ny-bostad.json"
   },
   {
    "id": "m.v2-201",
@@ -7526,19 +7578,23 @@
    "bodyFile": "klader-for-varma-och-kalla-dagar.json"
   },
   {
-   "id": "m.v2-070",
-   "contentVersion": 9,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Smycken och klockor (utkast)",
+   "id": "m.smycken-och-armbandsur",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Smycken och armbandsur",
    "titleJa": "アクセサリーと{腕時計|うでどけい}",
-   "descriptionSv": "Lär dig vad smycken och klockor heter, och hur du pratar om ringar och gamla saker som betyder mycket för en familj.",
-   "descriptionJa": "アクセサリーや{時計|とけい}の{名前|なまえ}と、{指輪|ゆびわ}や{家族|かぞく}にとって{大切|たいせつ}な{古|ふる}い{物|もの}について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig säga vad olika smycken heter, berätta var man har dem och prata om smycken som har gått i arv i familjen.",
+   "descriptionJa": "いろいろなアクセサリーの{名前|なまえ}を{言|い}い、どこにつけるかを{説明|せつめい}し、{家族|かぞく}で{受|う}け{継|つ}いだアクセサリーについて{話|はな}せるようになります。",
    "categoryId": "R01-A03-T02",
    "tags": [
-    "kläder"
+    "kläder",
+    "smycken",
+    "familj"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.klader-for-varma-och-kalla-dagar"
+   ],
    "related": [],
    "recommendedOrder": 300.507,
    "words": [
@@ -7584,22 +7640,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-070.json"
+   "bodyFile": "smycken-och-armbandsur.json"
   },
   {
-   "id": "m.v2-100",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Klänningar och kostymer (utkast)",
-   "titleJa": "ワンピースとスーツ",
-   "descriptionSv": "Lär dig vad fina kläder heter och hur du pratar om att klä upp dig till fest och bröllop, från kostym och slips till klänning och folkdräkt.",
-   "descriptionJa": "パーティーや{結婚式|けっこんしき}のためのきちんとした{服|ふく}の{名前|なまえ}と、スーツやネクタイからワンピースや{民族衣装|みんぞくいしょう}まで、おしゃれをすることについての{話|はな}し{方|かた}を{学|まな}びます。",
+   "id": "m.klader-till-brollopet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Kläder till bröllopet",
+   "titleJa": "{結婚式|けっこんしき}に{着|き}ていく{服|ふく}",
+   "descriptionSv": "Lär dig prata om fina kläder och vad man har på sig på ett bröllop, och säga vad som är fel när något inte passar.",
+   "descriptionJa": "よそ{行|ゆ}きの{服|ふく}や{結婚式|けっこんしき}で{着|き}るものについて{話|はな}し、{服|ふく}が{合|あ}わないときに{何|なに}が{問題|もんだい}かを{言|い}えるようになります。",
    "categoryId": "R01-A03-T01",
    "tags": [
-    "kläder"
+    "kläder",
+    "fest",
+    "bröllop"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.smycken-och-armbandsur"
+   ],
    "related": [],
    "recommendedOrder": 300.51,
    "words": [
@@ -7645,7 +7705,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-100.json"
+   "bodyFile": "klader-till-brollopet.json"
   },
   {
    "id": "m.v2-183",
@@ -10730,19 +10790,21 @@
   {
    "id": "m.losa-vardagliga-konflikter",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Lösa vardagliga konflikter",
    "titleJa": "{日常|にちじょう}のもめごとを{解決|かいけつ}する",
-   "descriptionSv": "Lär dig prata om bråk hemma och om hur man lugnar ner sig, hittar en kompromiss och blir sams igen.",
-   "descriptionJa": "{家|いえ}でのけんかについて{話|はな}し、どうやって{落|お}ち{着|つ}き、{妥協|だきょう}{案|あん}を{見|み}つけて{仲直|なかなお}りするかを{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om bråk hemma och om hur man säger vad man tycker, möts på halva vägen och hittar en lösning tillsammans.",
+   "descriptionJa": "{家|いえ}でのけんかについて{話|はな}し、{自分|じぶん}の{考|かんが}えを{伝|つた}えたり、{歩|あゆ}み{寄|よ}ったりして、いっしょに{解決|かいけつ}{策|さく}を{見|み}つける{言|い}い{方|かた}を{学|まな}びます。",
    "categoryId": "R01-A04-T06",
    "tags": [
     "vardag",
-    "problem",
-    "relationer"
+    "familj",
+    "konflikter"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.planera-en-ledig-dag"
+   ],
    "related": [],
    "recommendedOrder": 400.5038,
    "words": [
@@ -10793,17 +10855,21 @@
   {
    "id": "m.tidsfrister-och-deadlines",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tidsfrister och deadlines",
    "titleJa": "{期限|きげん}と{締|し}め{切|き}り",
-   "descriptionSv": "Lär dig förstå och prata om tidsfrister: när något måste vara klart, vad som händer om man är sen och hur man ber om mer tid.",
-   "descriptionJa": "{期限|きげん}について{理解|りかい}し、{話|はな}せるようになります。いつまでに{終|お}わらせるのか、{遅|おく}れたらどうなるのか、どうやって{時間|じかん}の{延長|えんちょう}を{頼|たの}むのかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förstå och säga när något måste vara klart, vad som händer om man är för sen och hur man ber om mer tid.",
+   "descriptionJa": "いつまでに{何|なに}かを{済|す}ませなければならないか、{遅|おく}れるとどうなるか、どうやって{期限|きげん}の{延長|えんちょう}を{頼|たの}むかを{理解|りかい}し、{言|い}えるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "vardag",
+    "tid",
+    "papper"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.losa-vardagliga-konflikter"
+   ],
    "related": [],
    "recommendedOrder": 400.5044,
    "words": [
@@ -10852,20 +10918,23 @@
    "bodyFile": "tidsfrister-och-deadlines.json"
   },
   {
-   "id": "m.v2-055",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Problem i vardagen, fortsättning 1 (utkast)",
-   "titleJa": "{貸|か}し{借|か}り",
-   "descriptionSv": "Lär dig fråga om du får låna något, lova att vara rädd om det och prata om att lämna tillbaka det i tid.",
-   "descriptionJa": "{何|なに}かを{借|か}りてもいいか{聞|き}き、{大切|たいせつ}にすると{約束|やくそく}し、{期限|きげん}までに{返|かえ}すことについて{話|はな}せるようになります。",
+   "id": "m.lana-och-betala-tillbaka",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Låna och betala tillbaka",
+   "titleJa": "{借|か}りて{返|かえ}す",
+   "descriptionSv": "Lär dig prata om att låna och lämna tillbaka saker och pengar, säga till i förväg när du kommer och tacka den som har hjälpt dig.",
+   "descriptionJa": "{物|もの}やお{金|かね}を{借|か}りて{返|かえ}すこと、いつ{行|い}くかを{前|まえ}もって{伝|つた}えること、{助|たす}けてくれた{人|ひと}にお{礼|れい}を{言|い}うことについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T06",
    "tags": [
     "vardag",
-    "problem"
+    "vänner",
+    "pengar"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.tidsfrister-och-deadlines"
+   ],
    "related": [],
    "recommendedOrder": 400.5055,
    "words": [
@@ -10911,23 +10980,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-055.json"
+   "bodyFile": "lana-och-betala-tillbaka.json"
   },
   {
    "id": "m.paminnelser-och-kalender",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Påminnelser och kalender",
-   "titleJa": "リマインダーとカレンダー",
-   "descriptionSv": "Lär dig hålla ordning på tider med kalender och påminnelser, och säga ja eller nej till en inbjudan när två tider krockar.",
-   "descriptionJa": "カレンダーやリマインダーで{予定|よてい}を{管理|かんり}し、{予定|よてい}が{重|かさ}なったときに{招待|しょうたい}を{受|う}けたり{断|ことわ}ったりする{言|い}い{方|かた}を{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Planera veckan och hinna i tid",
+   "titleJa": "{一週間|いっしゅうかん}の{予定|よてい}を{立|た}てて{間|ま}に{合|あ}わせる",
+   "descriptionSv": "Lär dig prata om hur du planerar dina tider, vad du gör när två saker krockar och hur en morgon med bråttom ser ut.",
+   "descriptionJa": "{予定|よてい}の{立|た}て{方|かた}や、{二|ふた}つの{予定|よてい}が{重|かさ}なったときにどうするか、{急|いそ}いでいる{朝|あさ}の{様子|ようす}について{話|はな}せるようになります。",
    "categoryId": "R01-A04-T03",
    "tags": [
     "vardag",
-    "planering"
+    "tid",
+    "familj"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.lana-och-betala-tillbaka"
+   ],
    "related": [],
    "recommendedOrder": 400.508,
    "words": [
@@ -10976,20 +11048,23 @@
    "bodyFile": "paminnelser-och-kalender.json"
   },
   {
-   "id": "m.v2-090",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Vanliga vardagsverb, fortsättning 2 (utkast)",
-   "titleJa": "{迎|むか}えと{送|おく}り",
-   "descriptionSv": "Lär dig prata om att köra, hämta och lämna barn och saker, och om hur familjen delar på det som ska göras.",
-   "descriptionJa": "{子|こ}どもや{物|もの}を{車|くるま}で{送|おく}ったり、{迎|むか}えに{行|い}ったり、{届|とど}けたりすることや、{家族|かぞく}でするべきことをどう{分|わ}けるかについて{話|はな}せるようになります。",
+   "id": "m.sista-dagen-fore-sommarlovet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Sista dagen före sommarlovet",
+   "titleJa": "{夏休|なつやす}み{前|まえ}の{最後|さいご}の{日|ひ}",
+   "descriptionSv": "Lär dig berätta om något som tar slut, som ett skolår eller en kurs, och om allt som ska göras en morgon när familjen ska iväg.",
+   "descriptionJa": "{学年|がくねん}や{講座|こうざ}など{何|なに}かが{終|お}わることや、{家族|かぞく}で{出|で}かける{朝|あさ}にすることについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T04",
    "tags": [
-    "vardag",
-    "verb"
+    "familj",
+    "skola",
+    "sommar"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.paminnelser-och-kalender"
+   ],
    "related": [],
    "recommendedOrder": 400.509,
    "words": [
@@ -11035,22 +11110,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-090.json"
+   "bodyFile": "sista-dagen-fore-sommarlovet.json"
   },
   {
    "id": "m.veckodagar-och-manader",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Veckodagar och månader",
-   "titleJa": "{曜日|ようび}と{月|つき}",
-   "descriptionSv": "Lär dig prata om dagar, veckor och helger i Sverige, till exempel röda dagar och klämdagar, och säga om något hände förra veckan eller händer nästa vecka.",
-   "descriptionJa": "スウェーデンの{曜日|ようび}や{週|しゅう}、{祝日|しゅくじつ}や{飛|と}び{石|いし}の{平日|へいじつ}について{話|はな}し、{何|なに}かが{先週|せんしゅう}あったのか{来週|らいしゅう}あるのかを{言|い}えるようになります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Röda dagar och klämdagar",
+   "titleJa": "{祝日|しゅくじつ}と{飛|と}び{石|いし}の{平日|へいじつ}",
+   "descriptionSv": "Lär dig prata om helgdagar och lediga dagar i Sverige, och säga när något hände eller ska hända under veckan.",
+   "descriptionJa": "スウェーデンの{祝日|しゅくじつ}や{休|やす}みの{日|ひ}について{話|はな}し、{一週間|いっしゅうかん}のうちいつ{何|なに}があったか、{何|なに}があるかを{言|い}えるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "tid",
+    "helgdagar",
+    "vardag"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.sista-dagen-fore-sommarlovet"
+   ],
    "related": [],
    "recommendedOrder": 400.5103,
    "words": [
@@ -11101,17 +11180,20 @@
   {
    "id": "m.tidsspann-och-varaktighet",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tidsspann och varaktighet",
    "titleJa": "{期間|きかん}と{長|なが}さ",
-   "descriptionSv": "Lär dig säga hur länge något håller på, från en kort stund till ett helt liv, och om något är tillfälligt eller för alltid.",
-   "descriptionJa": "{何|なに}かがどのくらい{続|つづ}くのか、{短|みじか}い{時間|じかん}から{一生|いっしょう}まで{言|い}えるようになります。また、{一時的|いちじてき}なのか、ずっと{続|つづ}くのかも{言|い}えるようになります。",
+   "descriptionSv": "Lär dig säga hur länge något håller på, hur lång tid det tar innan något händer och prata om att vänta.",
+   "descriptionJa": "{何|なに}かがどれくらい{続|つづ}くか、{何|なに}かが{起|お}こるまでにどれくらいかかるかを{言|い}い、{待|ま}つことについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "tid",
+    "vardag"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.veckodagar-och-manader"
+   ],
    "related": [],
    "recommendedOrder": 400.5109,
    "words": [
@@ -11160,19 +11242,23 @@
    "bodyFile": "tidsspann-och-varaktighet.json"
   },
   {
-   "id": "m.v2-116",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Jämföra storlekar (utkast)",
-   "titleJa": "{大|おお}きさの{比較|ひかく}",
-   "descriptionSv": "Lär dig jämföra storlek och mängd, från pyttesmå saker till gigantiska, och säga hur stor skillnaden är.",
-   "descriptionJa": "ちっちゃなものから{巨大|きょだい}なものまで、{大|おお}きさや{量|りょう}を{比|くら}べ、{違|ちが}いがどのくらい{大|おお}きいかを{言|い}えるようになります。",
+   "id": "m.storlek-fart-och-kyla",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Storlek, fart och kyla",
+   "titleJa": "{大|おお}きさ、スピード、{冷|つめ}たさ",
+   "descriptionSv": "Lär dig beskriva hur stort eller litet något är, hur fort det går och hur kallt det är, med starka och vardagliga ord.",
+   "descriptionJa": "{強|つよ}い{言葉|ことば}やくだけた{言葉|ことば}を{使|つか}って、{物|もの}の{大|おお}きさや{小|ちい}ささ、スピード、{冷|つめ}たさを{表|あらわ}せるようになります。",
    "categoryId": "R01-A04-T05",
    "tags": [
-    "mått"
+    "beskriva",
+    "natur",
+    "familj"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.tidsspann-och-varaktighet"
+   ],
    "related": [],
    "recommendedOrder": 400.5116,
    "words": [
@@ -11218,23 +11304,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-116.json"
+   "bodyFile": "storlek-fart-och-kyla.json"
   },
   {
    "id": "m.hamta-och-lamna",
    "contentVersion": 3,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Hämta och lämna",
-   "titleJa": "{迎|むか}えと{送|おく}り",
-   "descriptionSv": "Lär dig prata om att köra, hämta och lämna barn och saker, och om hur familjen delar på det som ska göras.",
-   "descriptionJa": "{子|こ}どもや{物|もの}を{車|くるま}で{送|おく}ったり、{迎|むか}えに{行|い}ったり、{届|とど}けたりすることや、{家族|かぞく}でするべきことをどう{分|わ}けるかについて{話|はな}せるようになります。",
+   "titleJa": "{送|おく}り{迎|むか}え",
+   "descriptionSv": "Lär dig prata om att lämna och hämta barn, ge och be om skjuts och dela upp sysslorna i familjen.",
+   "descriptionJa": "{子|こ}どもの{送|おく}り{迎|むか}えや、{車|くるま}で{送|おく}ってもらうこと・{送|おく}ってあげること、{家族|かぞく}での{用事|ようじ}の{分担|ぶんたん}について{話|はな}せるようになります。",
    "categoryId": "R01-A04-T04",
    "tags": [
+    "familj",
     "vardag",
-    "verb"
+    "barn"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.storlek-fart-och-kyla"
+   ],
    "related": [],
    "recommendedOrder": 400.5121,
    "words": [
@@ -11283,19 +11372,23 @@
    "bodyFile": "hamta-och-lamna.json"
   },
   {
-   "id": "m.v2-142",
-   "contentVersion": 2,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Vakna och stiga upp (utkast)",
-   "titleJa": "{目覚|めざ}めと{起床|きしょう}",
-   "descriptionSv": "Lär dig berätta hur morgonen börjar: hur du vaknar och stiger upp, och om du är pigg eller trött.",
-   "descriptionJa": "{朝|あさ}がどう{始|はじ}まるか、どうやって{目|め}を{覚|さ}まして{起|お}きるのか、{元気|げんき}なのか{眠|ねむ}いのかを{話|はな}せるようになります。",
+   "id": "m.vakna-och-stiga-upp-pa-morgonen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Vakna och stiga upp",
+   "titleJa": "{目|め}を{覚|さ}まして{起|お}きる",
+   "descriptionSv": "Lär dig berätta hur en morgon går till, från att klockan ringer tills man sitter vid frukosten, och säga hur pigg eller trött du är.",
+   "descriptionJa": "{目覚|めざ}ましが{鳴|な}ってから{朝食|ちょうしょく}を{食|た}べるまでの{朝|あさ}の{様子|ようす}を{話|はな}し、どれくらい{元気|げんき}か{眠|ねむ}いかを{言|い}えるようになります。",
    "categoryId": "R01-A04-T02",
    "tags": [
-    "vardag"
+    "vardag",
+    "morgon",
+    "sömn"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.hamta-och-lamna"
+   ],
    "related": [],
    "recommendedOrder": 400.5142,
    "words": [
@@ -11341,22 +11434,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-142.json"
+   "bodyFile": "vakna-och-stiga-upp-pa-morgonen.json"
   },
   {
-   "id": "m.v2-147",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Lägga sig och somna (utkast)",
-   "titleJa": "{寝|ね}ることと{眠|ねむ}りにつくこと",
-   "descriptionSv": "Lär dig prata om läggdags och sömn, och om vad man säger och gör när barn ska somna.",
-   "descriptionJa": "{寝|ね}る{時間|じかん}や{睡眠|すいみん}について、また{子|こ}どもを{寝|ね}かせるときに{何|なに}を{言|い}い、{何|なに}をするかを{話|はな}せるようになります。",
+   "id": "m.lagga-sig-och-somna-pa-kvallen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Lägga sig och somna",
+   "titleJa": "{寝|ね}る{支度|したく}と{眠|ねむ}り",
+   "descriptionSv": "Lär dig prata om kvällen när barnen ska sova: säga att det är dags, hjälpa någon att somna och önska god natt.",
+   "descriptionJa": "{子|こ}どもが{寝|ね}る{夜|よる}の{時間|じかん}について{話|はな}し、{寝|ね}る{時間|じかん}だと{伝|つた}え、{寝|ね}かしつけて、おやすみを{言|い}えるようになります。",
    "categoryId": "R01-A04-T02",
    "tags": [
-    "vardag"
+    "familj",
+    "barn",
+    "sömn"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.vakna-och-stiga-upp-pa-morgonen"
+   ],
    "related": [],
    "recommendedOrder": 400.5147,
    "words": [
@@ -11402,22 +11499,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-147.json"
+   "bodyFile": "lagga-sig-och-somna-pa-kvallen.json"
   },
   {
    "id": "m.boka-och-andra-en-tid",
    "contentVersion": 6,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-16",
    "titleSv": "Boka och ändra en tid",
-   "titleJa": "{時間|じかん}の{予約|よやく}と{変更|へんこう}",
-   "descriptionSv": "Lär dig boka, ändra och bekräfta en tid i telefon, till exempel hos tandläkaren.",
-   "descriptionJa": "{歯医者|はいしゃ}などで、{電話|でんわ}で{予約|よやく}を{取|と}ったり、{変更|へんこう}したり、{確認|かくにん}したりできるようになります。",
+   "titleJa": "{予約|よやく}をする・{変更|へんこう}する",
+   "descriptionSv": "Lär dig boka om en tid i telefon: förklara varför, ge ditt bokningsnummer och komma överens om en ny tid.",
+   "descriptionJa": "{電話|でんわ}で{予約|よやく}を{変更|へんこう}できるようになります。{理由|りゆう}を{説明|せつめい}し、{予約番号|よやくばんごう}を{伝|つた}え、{新|あたら}しい{時間|じかん}を{決|き}めます。",
    "categoryId": "R01-A04-T01",
    "tags": [
-    "tid"
+    "vardag",
+    "tid",
+    "telefon"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.lagga-sig-och-somna-pa-kvallen"
+   ],
    "related": [],
    "recommendedOrder": 400.5151,
    "words": [
@@ -13199,19 +13300,23 @@
    "bodyFile": "handla-pa-torget-och-i-butiken.json"
   },
   {
-   "id": "m.v2-041",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Skicka utomlands (utkast)",
+   "id": "m.skicka-paket-utomlands",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Skicka paket utomlands",
    "titleJa": "{海外|かいがい}に{送|おく}る",
-   "descriptionSv": "Lär dig vad som gäller när du skickar post till ett annat land, till exempel tull och avgifter, vad du inte får skicka och hur du kan följa paketet.",
-   "descriptionJa": "{外国|がいこく}に{郵便|ゆうびん}を{送|おく}るときのきまり、たとえば{関税|かんぜい}や{手数料|てすうりょう}、{送|おく}ってはいけないもの、{荷物|にもつ}の{追跡|ついせき}の{仕方|しかた}を{学|まな}びます。",
+   "descriptionSv": "Lär dig skicka ett paket till ett annat land: fylla i papper för tullen, välja hur det ska skickas och förstå vilka avgifter som kan komma.",
+   "descriptionJa": "{海外|かいがい}に{荷物|にもつ}を{送|おく}る{方法|ほうほう}を{学|まな}びます。{税関|ぜいかん}の{書類|しょるい}に{記入|きにゅう}し、{送|おく}り{方|かた}を{選|えら}び、どんな{料金|りょうきん}がかかるかを{理解|りかい}できるようになります。",
    "categoryId": "R01-A05-T05",
    "tags": [
-    "post"
+    "vardag",
+    "post",
+    "utlandet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.handla-pa-torget-och-i-butiken"
+   ],
    "related": [],
    "recommendedOrder": 500.5041,
    "words": [
@@ -13257,23 +13362,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-041.json"
+   "bodyFile": "skicka-paket-utomlands.json"
   },
   {
    "id": "m.boka-hantverkare",
    "contentVersion": 9,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Boka hantverkare",
    "titleJa": "{職人|しょくにん}を{頼|たの}む",
-   "descriptionSv": "Lär dig anlita en hantverkare, be om ett kostnadsförslag och förstå vad arbetet kommer att kosta.",
-   "descriptionJa": "{職人|しょくにん}に{仕事|しごと}を{頼|たの}み、{見積|みつ}もりを{依頼|いらい}して、{工事|こうじ}にいくらかかるかを{理解|りかい}する{方法|ほうほう}を{学|まな}びます。",
+   "descriptionSv": "Lär dig boka en hantverkare, förstå ett kostnadsförslag och jämföra olika sätt att betala för ett arbete hemma.",
+   "descriptionJa": "{職人|しょくにん}を{予約|よやく}し、{見積|みつ}もりを{理解|りかい}して、{家|いえ}の{工事|こうじ}のいろいろな{支払|しはら}い{方|かた}を{比|くら}べられるようになります。",
    "categoryId": "R01-A05-T06",
    "tags": [
-    "tjänster",
-    "hem"
+    "hemmet",
+    "hantverkare",
+    "pengar"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.skicka-paket-utomlands"
+   ],
    "related": [],
    "recommendedOrder": 500.5074,
    "words": [
@@ -13322,21 +13430,23 @@
    "bodyFile": "boka-hantverkare.json"
   },
   {
-   "id": "m.v2-084",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Butiker & köpcentrum, fortsättning 1 (utkast)",
-   "titleJa": "{店員|てんいん}に{聞|き}く",
-   "descriptionSv": "Lär dig svara när personalen vill hjälpa dig, fråga om en vara finns i lager och be om råd i butiken.",
-   "descriptionJa": "{店員|てんいん}に{声|こえ}をかけられたときに{答|こた}え、{在庫|ざいこ}があるかを{聞|き}き、{店|みせ}でアドバイスを{求|もと}められるようになります。",
+   "id": "m.service-i-butiken",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Service i butiken",
+   "titleJa": "{店|みせ}のサービス",
+   "descriptionSv": "Lär dig be om hjälp i en butik, beställa en vara som inte finns, lämna tillbaka något och förstå vad du får i stället för pengar.",
+   "descriptionJa": "{店|みせ}で{助|たす}けを{求|もと}め、{在庫|ざいこ}のない{商品|しょうひん}を{取|と}り{寄|よ}せてもらい、{返品|へんぴん}をして、お{金|かね}の{代|か}わりに{何|なに}をもらえるかを{理解|りかい}できるようになります。",
    "categoryId": "R01-A05-T03",
    "tags": [
-    "handel",
+    "handla",
     "butik",
-    "artighet"
+    "service"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.boka-hantverkare"
+   ],
    "related": [],
    "recommendedOrder": 500.5084,
    "words": [
@@ -13382,24 +13492,25 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-084.json"
+   "bodyFile": "service-i-butiken.json"
   },
   {
-   "id": "m.v2-131",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Hitta rätt produkt (utkast)",
-   "titleJa": "{正|ただ}しい{商品|しょうひん}を{見|み}つける",
-   "descriptionSv": "Lär dig välja rätt vara bland många liknande: förstå vad som står på förpackningen, hitta det du tål och vill ha, och fråga personalen när något saknas.",
-   "descriptionJa": "よく{似|に}た{商品|しょうひん}の{中|なか}から{正|ただ}しいものを{選|えら}べるようになります。パッケージの{表示|ひょうじ}を{理解|りかい}し、{自分|じぶん}が{食|た}べられるもの・{欲|ほ}しいものを{見|み}つけ、{商品|しょうひん}がないときは{店員|てんいん}に{聞|き}けるようになります。",
+   "id": "m.lasa-pa-forpackningen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Läsa på förpackningen",
+   "titleJa": "パッケージの{表示|ひょうじ}を{読|よ}む",
+   "descriptionSv": "Lär dig välja mellan olika varor i affären och förstå vad som står på förpackningen, till exempel om socker och nötter.",
+   "descriptionJa": "お{店|みせ}でいろいろな{商品|しょうひん}から{選|えら}び、{砂糖|さとう}やナッツのことなど、パッケージに{書|か}いてあることを{理解|りかい}できるようになります。",
    "categoryId": "R01-A05-T01",
    "tags": [
-    "handel",
-    "butik",
+    "handla",
     "mat"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.service-i-butiken"
+   ],
    "related": [],
    "recommendedOrder": 500.5131,
    "words": [
@@ -13445,23 +13556,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-131.json"
+   "bodyFile": "lasa-pa-forpackningen.json"
   },
   {
    "id": "m.provrum-och-koer",
    "contentVersion": 5,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-16",
    "titleSv": "Provrum och köer",
    "titleJa": "{試着室|しちゃくしつ}と{行列|ぎょうれつ}",
-   "descriptionSv": "Lär dig prova kläder i provrummet, stå i kö på rätt sätt och säga ifrån om någon tränger sig före.",
-   "descriptionJa": "{試着室|しちゃくしつ}で{服|ふく}を{試着|しちゃく}し、{正|ただ}しく{列|れつ}に{並|なら}び、{割|わ}り{込|こ}む{人|ひと}に{注意|ちゅうい}できるようになります。",
+   "descriptionSv": "Lär dig prata om att stå i kö, säga till artigt när någon går före och låta någon annan gå före dig.",
+   "descriptionJa": "{列|れつ}に{並|なら}ぶことについて{話|はな}し、{割|わ}り{込|こ}まれたときに{丁寧|ていねい}に{注意|ちゅうい}したり、ほかの{人|ひと}に{順番|じゅんばん}を{譲|ゆず}ったりできるようになります。",
    "categoryId": "R01-A05-T03",
    "tags": [
-    "handel",
-    "butik"
+    "handla",
+    "kläder",
+    "artighet"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.lasa-pa-forpackningen"
+   ],
    "related": [],
    "recommendedOrder": 500.5145,
    "words": [
@@ -16706,20 +16820,23 @@
    "bodyFile": "vinterdack-och-hala-vagar.json"
   },
   {
-   "id": "m.v2-097",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Kollektivtrafik, fortsättning 1 (utkast)",
-   "titleJa": "{地下鉄|ちかてつ}と{通勤|つうきん}{電車|でんしゃ}",
-   "descriptionSv": "Lär dig resa med tunnelbana och pendeltåg i en stor stad, hitta rätt station på kartan och klara dig i trängseln när det är rusningstid.",
-   "descriptionJa": "{大|おお}きな{町|まち}で{地下鉄|ちかてつ}や{通勤電車|つうきんでんしゃ}に{乗|の}り、{路線図|ろせんず}で{正|ただ}しい{駅|えき}を{見|み}つけ、ラッシュアワーの{混雑|こんざつ}の{中|なか}でも{困|こま}らないようになります。",
+   "id": "m.tunnelbana-buss-och-farja",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Tunnelbana, buss och färja",
+   "titleJa": "{地下鉄|ちかてつ}、バス、フェリー",
+   "descriptionSv": "Lär dig åka kollektivt i en svensk stad: hitta rätt på kartan, förstå vad som sägs på tåget och vad du gör när du har åkt fel.",
+   "descriptionJa": "スウェーデンの{町|まち}で{公共交通|こうきょうこうつう}を{使|つか}えるようになります。{路線図|ろせんず}で{行|い}き{方|かた}を{調|しら}べ、{車内|しゃない}のアナウンスを{理解|りかい}し、{乗|の}り{間違|まちが}えたときにどうするかがわかります。",
    "categoryId": "R01-A06-T01",
    "tags": [
     "resor",
-    "kollektivtrafik"
+    "kollektivtrafik",
+    "stad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.vinterdack-och-hala-vagar"
+   ],
    "related": [],
    "recommendedOrder": 600.5097,
    "words": [
@@ -16765,23 +16882,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-097.json"
+   "bodyFile": "tunnelbana-buss-och-farja.json"
   },
   {
    "id": "m.tunnelbana-och-pendeltag",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Tunnelbana och pendeltåg",
    "titleJa": "{地下鉄|ちかてつ}と{通勤|つうきん}{電車|でんしゃ}",
-   "descriptionSv": "Lär dig resa med tunnelbana och pendeltåg i en stor stad, hitta rätt station på kartan och klara dig i trängseln när det är rusningstid.",
-   "descriptionJa": "{大|おお}きな{町|まち}で{地下鉄|ちかてつ}や{通勤電車|つうきんでんしゃ}に{乗|の}り、{路線図|ろせんず}で{正|ただ}しい{駅|えき}を{見|み}つけ、ラッシュアワーの{混雑|こんざつ}の{中|なか}でも{困|こま}らないようになります。",
+   "descriptionSv": "Lär dig prata om att pendla med tåg och tunnelbana, hitta rätt på stationen och förstå de oskrivna reglerna i rulltrappan.",
+   "descriptionJa": "{電車|でんしゃ}や{地下鉄|ちかてつ}での{通勤|つうきん}について{話|はな}し、{駅|えき}で{迷|まよ}わずに{移動|いどう}して、エスカレーターでの{暗黙|あんもく}のきまりを{理解|りかい}できるようになります。",
    "categoryId": "R01-A06-T01",
    "tags": [
     "resor",
-    "kollektivtrafik"
+    "kollektivtrafik",
+    "stad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.tunnelbana-buss-och-farja"
+   ],
    "related": [],
    "recommendedOrder": 600.5127,
    "words": [
@@ -16830,21 +16950,23 @@
    "bodyFile": "tunnelbana-och-pendeltag.json"
   },
   {
-   "id": "m.v2-134",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Fråga efter rätt linje (utkast)",
-   "titleJa": "{正|ただ}しい{路線|ろせん}を{聞|き}く",
-   "descriptionSv": "Lär dig fråga någon vilken buss eller vilket tåg du ska ta, förstå svaret och klara dig när du har åkt åt fel håll.",
-   "descriptionJa": "どのバスや{電車|でんしゃ}に{乗|の}ればいいか{人|ひと}に{聞|き}き、その{答|こた}えを{理解|りかい}し、{反対方向|はんたいほうこう}に{乗|の}ってしまったときにも{困|こま}らないようになります。",
+   "id": "m.fraga-efter-ratt-buss",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Fråga efter rätt buss",
+   "titleJa": "{正|ただ}しいバスを{尋|たず}ねる",
+   "descriptionSv": "Lär dig fråga var och åt vilket håll en buss går, förstå svaret och hitta rätt hållplats i en ny stad.",
+   "descriptionJa": "バスがどこからどちらへ{行|い}くかを{尋|たず}ね、{答|こた}えを{理解|りかい}して、{知|し}らない{町|まち}で{正|ただ}しい{停留所|ていりゅうじょ}を{見|み}つけられるようになります。",
    "categoryId": "R01-A06-T01",
    "tags": [
     "resor",
     "kollektivtrafik",
-    "fråga"
+    "stad"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.tunnelbana-och-pendeltag"
+   ],
    "related": [],
    "recommendedOrder": 600.5134,
    "words": [
@@ -16890,24 +17012,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-134.json"
+   "bodyFile": "fraga-efter-ratt-buss.json"
   },
   {
-   "id": "m.v2-154",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Vägbeskrivningar, fortsättning 2 (utkast)",
-   "titleJa": "{住所|じゅうしょ}を{探|さが}す",
-   "descriptionSv": "Lär dig hitta fram till en adress i en svensk stad, med husnummer, portkod och våningar som räknas på svenskt sätt.",
-   "descriptionJa": "スウェーデンの{町|まち}で{住所|じゅうしょ}を{見|み}つける{方法|ほうほう}を{学|まな}びます。{番地|ばんち}、{入|い}り{口|ぐち}のコード、スウェーデン{式|しき}の{階|かい}の{数|かぞ}え{方|かた}もわかります。",
+   "id": "m.hitta-fram-till-en-van",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Hitta fram till en vän",
+   "titleJa": "{友|とも}だちの{家|いえ}にたどり{着|つ}く",
+   "descriptionSv": "Lär dig förklara och förstå vägen hem till någon, köra försiktigt i trafiken och hitta rätt våning när du kommer fram.",
+   "descriptionJa": "{誰|だれ}かの{家|いえ}までの{道|みち}を{説明|せつめい}したり{理解|りかい}したりし、{交通|こうつう}の{中|なか}で{慎重|しんちょう}に{運転|うんてん}して、{着|つ}いたら{正|ただ}しい{階|かい}を{見|み}つけられるようになります。",
    "categoryId": "R01-A06-T02",
    "tags": [
     "resor",
     "vägbeskrivning",
-    "adress"
+    "bil"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.fraga-efter-ratt-buss"
+   ],
    "related": [],
    "recommendedOrder": 600.5154,
    "words": [
@@ -16953,7 +17077,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-154.json"
+   "bodyFile": "hitta-fram-till-en-van.json"
   },
   {
    "id": "m.v2-164",
