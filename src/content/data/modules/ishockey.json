@@ -1,19 +1,21 @@
 {
  "id": "m.ishockey",
  "contentVersion": 2,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Ishockey",
  "titleJa": "アイスホッケー",
- "descriptionSv": "Att tala om ishockey, Sveriges stora publiksport på vintern: utrustningen och rinken, spelarnas roller på isen, hur en match är upplagd i perioder och vad som händer när en spelare får utvisning och laget spelar powerplay.",
- "descriptionJa": "スウェーデンの{冬|ふゆ}の{人気|にんき}{観戦|かんせん}スポーツ、アイスホッケーについて{話|はな}せるようになります。{用具|ようぐ}とリンク、{氷|こおり}の{上|うえ}の{選手|せんしゅ}の{役割|やくわり}、ピリオドに{分|わ}かれた{試合|しあい}の{流|なが}れ、そして{選手|せんしゅ}が{退場|たいじょう}になってチームがパワープレーになるときのことを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta om en ishockeymatch och förklara hur spelet går till och vilka spelare som finns på isen.",
+ "descriptionJa": "アイスホッケーの{試合|しあい}について{話|はな}し、ゲームの{進|すす}め{方|かた}や{氷|こおり}の{上|うえ}にいる{選手|せんしゅ}について{説明|せつめい}できるようになります。",
  "categoryId": "R08-A04-T05",
  "tags": [
+  "fritid",
   "sport",
-  "vintersport",
-  "fritid"
+  "vintersport"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.handboll"
+ ],
  "related": [],
  "recommendedOrder": 4610.5128,
  "words": [
@@ -62,10 +64,10 @@
   "titleSv": "Kenji går på ishockey",
   "paragraphs": [
    "Kenji kommer från Kushiro på Hokkaido, där han spelade ishockey som barn. Hans kollega Johan har biljetter till en match i SHL, den högsta ligan i Sverige. De möts utanför ishallen en kall lördag i januari.",
-   "Inne i hallen är det fullt med folk. När spelarna åker ut på rinken jublar publiken. Alla har skridskor, hjälm och en klubba, och pucken studsar mot sargen när de värmer upp. Varje lag har fem spelare på isen och en målvakt. Johan förklarar att backarna mest spelar i försvaret och att forwardsen ska göra mål.",
-   "Matchen börjar med en tekning på mitten. En match har tre perioder på tjugo minuter, och klockan stannar varje gång domaren blåser. Lagen gör byten hela tiden, och spelarna tacklar varandra hårt längs sargen. – De orkar bara spela en minut i taget, säger Johan.",
-   "I den andra perioden fäller en back i bortalaget en forward med klubban. Han får utvisning i två minuter och sätter sig i utvisningsbåset. Hemmalaget spelar powerplay, och efter en minut skjuter en back ett hårt slagskott. Pucken går in, och spelaren i utvisningsbåset får komma tillbaka på isen.",
-   "Hemmalaget vinner med 3–2. På vägen hem berättar Johan att han spelade bandy när han var liten. – Bandy spelas utomhus, med boll i stället för puck, säger han. Kenji vill gärna se en bandymatch också."
+   "Inne i hallen är det fullt med folk. När spelarna åker ut på rinken jublar alla. Spelarna har skridskor, hjälm och en klubba, och pucken studsar mot sargen när de värmer upp. Varje lag har fem spelare på isen och en målvakt. Johan förklarar att backarna mest spelar i försvaret och att forwardsen ska göra mål.",
+   "En match har tre perioder på tjugo minuter, och klockan stannar varje gång domaren blåser. Lagen byter spelare hela tiden, och spelarna tacklar varandra hårt längs sargen. – De orkar bara spela en minut i taget, säger Johan.",
+   "I den andra perioden slår en back i bortalaget en forward med klubban. Han får utvisning i två minuter och måste sitta utanför isen. Hemmalaget har nu en spelare mer, och efter en minut skjuter en back ett hårt skott. Pucken går in, och spelaren som satt utanför får komma tillbaka.",
+   "Hemmalaget vinner med 3–2. På vägen hem berättar Johan att han åkte skridskor på sjön varje vinter när han var liten. – Det gjorde jag också, säger Kenji. Hokkaido och Sverige är ganska lika på vintern."
   ],
   "questions": [
    {
@@ -81,7 +83,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Varje lag har fem spelare på isen och en målvakt.",
-    "explanationJa": "{各|かく}チーム5{人|にん}の{選手|せんしゅ}とゴールキーパー1{人|ひとり}です。"
+    "explanationJa": "{各|かく}チームは{氷|こおり}の{上|うえ}に{選手|せんしゅ}5{人|にん}とゴールキーパー1{人|ひとり}を{出|だ}しています。"
    },
    {
     "kind": "choice",
@@ -95,89 +97,51 @@
      "En halvtimme"
     ],
     "correctIndex": 0,
-    "explanationSv": "En match har tre perioder på tjugo minuter …",
+    "explanationSv": "En match har tre perioder på tjugo minuter, och klockan stannar varje gång domaren blåser.",
     "explanationJa": "1ピリオドは20{分|ぷん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför får backen i bortalaget utvisning?",
     "options": [
      "Han skjuter för hårt",
      "Han kommer för sent",
-     "Han fäller en forward med klubban",
+     "Han slår en forward med klubban",
      "Han tappar sin klubba"
     ],
     "correctIndex": 2,
-    "explanationSv": "… fäller en back i bortalaget en forward med klubban. Han får utvisning i två minuter …",
-    "explanationJa": "スティックで{相手|あいて}のフォワードを{倒|たお}したからです。"
+    "explanationSv": "I den andra perioden slår en back i bortalaget en forward med klubban.",
+    "explanationJa": "ディフェンスの{選手|せんしゅ}がスティックでフォワードをたたいたので、{退場|たいじょう}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Spelaren i utvisningsbåset får komma tillbaka när hemmalaget gör mål.",
+    "focus": "inference",
+    "statementSv": "Spelaren som har utvisning får komma tillbaka när hemmalaget gör mål.",
     "correct": true,
-    "explanationSv": "Pucken går in, och spelaren i utvisningsbåset får komma tillbaka på isen.",
-    "explanationJa": "ゴールが{決|き}まったので、{選手|せんしゅ}は{氷|こおり}の{上|うえ}に{戻|もど}れます。"
+    "explanationSv": "Pucken går in, och spelaren som satt utanför får komma tillbaka.",
+    "explanationJa": "ゴールが{決|き}まると、{退場|たいじょう}していた{選手|せんしゅ}は{氷|こおり}の{上|うえ}に{戻|もど}れます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Bandy spelas med puck.",
+    "focus": "detail",
+    "statementSv": "Bortalaget vinner matchen.",
     "correct": false,
-    "explanationSv": "– Bandy spelas utomhus, med boll i stället för puck …",
-    "explanationJa": "バンディはパックではなくボールを{使|つか}います。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En ishockeymatch har tre perioder på 20 minuter effektiv speltid, och klockan stannar när spelet blåses av.",
-    "source": "Svenska Ishockeyförbundet, Ishockey för beginners / Spelregler för ishockey (IIHF)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Varje lag har fem utespelare och en målvakt på isen.",
-    "source": "Svenska Ishockeyförbundet, Ishockey för beginners / Spelregler för ishockey (IIHF)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid ett mindre straff utvisas spelaren i två minuter och får inte ersättas; gör det andra laget mål får spelaren komma tillbaka.",
-    "source": "Svenska Ishockeyförbundet, Spelregler för ishockey (IIHF), mindre straff",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En tackling där huvudet är den huvudsakliga kontaktytan är inte tillåten och ger utvisning.",
-    "source": "IIHF, Official Rule Book (Illegal Check to the Head or Neck), som Svenska Ishockeyförbundet följer",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "SHL är den högsta ishockeyligan för herrar i Sverige.",
-    "source": "Svenska Hockeyligan (shl.se)",
-    "checked": "2026-11-27",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Bandy spelas utomhus med boll och klubbor och är stort i Sverige, Finland och Ryssland.",
-    "source": "Wikipedia, Bandy och Bandy World Championship; Svenska Bandyförbundet",
-    "checked": "2026-11-27",
-    "recheck": "aldrig"
+    "explanationSv": "Hemmalaget vinner med 3–2.",
+    "explanationJa": "ホームチームが3{対|たい}2で{勝|か}ちます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ishockey och om att gå på en match.",
+  "scenarioSv": "Ni pratar om ishockey och andra vintersporter.",
   "discussionPoints": [
-   "Har du sett en ishockeymatch, på tv eller i en ishall?",
-   "Är ishockey populärt i Japan? Var spelar man mest?",
-   "Tycker du att tacklingar ska vara tillåtna? Varför eller varför inte?",
-   "Vilken sport skulle du helst se live: ishockey, bandy eller baseboll?"
+   "Har du sett en ishockeymatch? Var och hur var det?",
+   "Kan du åka skridskor?",
+   "Är ishockey populärt i Japan?",
+   "Vilken vintersport tycker du mest om?"
   ]
  },
  "standard": 2
