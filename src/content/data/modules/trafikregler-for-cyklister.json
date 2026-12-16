@@ -1,19 +1,21 @@
 {
  "id": "m.trafikregler-for-cyklister",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Trafikregler för cyklister",
  "titleJa": "{自転車|じてんしゃ}の{交通|こうつう}ルール",
- "descriptionSv": "Lär dig de viktigaste trafikreglerna för dig som cyklar i Sverige, till exempel hur du visar att du ska svänga och var du får cykla.",
- "descriptionJa": "スウェーデンで{自転車|じてんしゃ}に{乗|の}る{人|ひと}のための{大切|たいせつ}な{交通|こうつう}ルール、{例|たと}えば{曲|ま}がることの{合図|あいず}のしかたや、どこを{走|はし}ってよいかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå och förklara de viktigaste reglerna när du cyklar i en svensk stad: var du cyklar, hur du svänger och när du går av cykeln.",
+ "descriptionJa": "スウェーデンの{街|まち}で{自転車|じてんしゃ}に{乗|の}るときの{大切|たいせつ}なルール（どこを{走|はし}るか、どう{曲|ま}がるか、いつ{降|お}りるか）を{理解|りかい}し、{説明|せつめい}できるようになります。",
  "categoryId": "R01-A06-T04",
  "tags": [
-  "resor",
-  "cykel",
-  "trafik"
+  "vardag",
+  "trafik",
+  "cykel"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.incheckning-och-sakerhetskontroll"
+ ],
  "related": [],
  "recommendedOrder": 600.6188000000001,
  "words": [
@@ -59,121 +61,95 @@
   }
  ],
  "reading": {
-  "titleSv": "Yui lär sig reglerna",
+  "titleSv": "Yuki lär sig cykla i stan",
   "paragraphs": [
-   "Yui har börjat cykla i Sverige. Hennes vän Jonas förklarar trafikreglerna.",
-   "– Först: i Sverige ska man hålla till höger, inte till vänster som i Japan. Och vuxna får inte cykla på trottoaren.",
-   "– Innan du svänger ska du ge tecken. Inför en högersväng ska du sträcka ut armen åt höger. Inför en vänstersväng gör du samma sak åt vänster.",
-   "– I stora korsningar kan du göra en indirekt vänstersväng. Vid trafikljuset kan du stå i cykelboxen framför bilarna.",
-   "– Om det är mycket folk, ska du gå av cykeln och leda cykeln. Och du får inte cykla mot rött! Då kan du få böter.",
-   "– Det är lagkrav att ha lampa när det är mörkt. Och man får inte cykla när man är påverkad.",
-   "– Det var många regler! säger Yui. – Ja, men du lär dig snabbt, säger Jonas."
+   "Yuki har köpt en cykel och ska cykla till jobbet i Göteborg. Hennes vän Jonas följer med första dagen och förklarar trafikreglerna.",
+   "– Det viktigaste först: i Sverige ska man hålla till höger, inte till vänster som i Japan. Och innan du svänger ska du ge tecken.",
+   "– Hur då? frågar Yuki. – Inför en högersväng ska du sträcka ut armen åt höger. Inför en vänstersväng gör du samma sak åt vänster, säger Jonas.",
+   "Vid en stor korsning visar Jonas hur man gör en indirekt vänstersväng. De cyklar först rakt över korsningen, stannar på andra sidan och väntar på grönt. Vid nästa trafikljus ställer de sig i cykelboxen framför bilarna.",
+   "Sedan kommer de till en gågata med mycket folk. – Här ska du gå av cykeln och leda cykeln, säger Jonas. – Det var många regler, suckar Yuki. – Ja, men efter en vecka tänker du inte på dem längre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "På vilken sida ska man cykla i Sverige?",
+    "promptSv": "På vilken sida av vägen ska man cykla i Sverige?",
     "options": [
      "Vänster",
      "I mitten",
-     "Höger",
-     "Det spelar ingen roll"
+     "Det spelar ingen roll",
+     "Höger"
     ],
-    "correctIndex": 2,
-    "explanationSv": "I Sverige ska man hålla till höger.",
-    "explanationJa": "{右側|みぎがわ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Det viktigaste först: i Sverige ska man hålla till höger, inte till vänster som i Japan.",
+    "explanationJa": "スウェーデンでは{日本|にほん}と{違|ちが}って{右側|みぎがわ}を{通行|つうこう}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ska man göra innan man svänger?",
+    "focus": "usage",
+    "promptSv": "Hur ger man tecken inför en högersväng?",
     "options": [
-     "Stanna helt",
-     "Ge tecken",
-     "Gå av cykeln",
-     "Ringa på"
+     "Man ringer på klockan.",
+     "Man sträcker ut armen åt höger.",
+     "Man går av cykeln.",
+     "Man stannar i cykelboxen."
     ],
     "correctIndex": 1,
-    "explanationSv": "Innan du svänger ska du ge tecken.",
-    "explanationJa": "{合図|あいず}します。"
+    "explanationSv": "Inför en högersväng ska du sträcka ut armen åt höger.",
+    "explanationJa": "{右折|うせつ}の{前|まえ}には{右|みぎ}に{腕|うで}を{伸|の}ばして{合図|あいず}します。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Vuxna får cykla på trottoaren.",
-    "correct": false,
-    "explanationSv": "Vuxna får inte cykla på trottoaren.",
-    "explanationJa": "{大人|おとな}はだめです。"
+    "statementSv": "Vid en indirekt vänstersväng cyklar man först rakt över korsningen.",
+    "correct": true,
+    "explanationSv": "De cyklar först rakt över korsningen, stannar på andra sidan och väntar på grönt.",
+    "explanationJa": "{二段階|にだんかい}{左折|させつ}では、まず{交差点|こうさてん}をまっすぐ{渡|わた}り、{向|む}こう{側|がわ}で{青|あお}を{待|ま}ちます。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad kan hända om man cyklar mot rött?",
+    "promptSv": "Var står de vid nästa trafikljus?",
     "options": [
-     "Man får en lampa",
-     "Man kan få böter",
-     "Man måste leda cykeln",
-     "Ingenting"
+     "Bakom bilarna",
+     "I cykelboxen framför bilarna",
+     "På trottoaren",
+     "Mitt i korsningen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Då kan du få böter.",
-    "explanationJa": "{罰金|ばっきん}になることがあります。"
+    "explanationSv": "Vid nästa trafikljus ställer de sig i cykelboxen framför bilarna.",
+    "explanationJa": "{次|つぎ}の{信号|しんごう}では{車|くるま}の{前|まえ}の{自転車|じてんしゃ}{待機|たいき}{枠|わく}に{止|と}まります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yui tycker att det finns få regler.",
-    "correct": false,
-    "explanationSv": "Det var många regler! säger Yui.",
-    "explanationJa": "{多|おお}いと{思|おも}っています。"
+    "statementSv": "Jonas tror att reglerna snart blir lätta för Yuki.",
+    "correct": true,
+    "explanationSv": "– Ja, men efter en vecka tänker du inte på dem längre.",
+    "explanationJa": "ヨナスは、1{週間|しゅうかん}もすればルールを{意識|いしき}しなくなると{言|い}っています。"
    }
   ],
   "factSources": [
    {
-    "text": "Man cyklar på höger sida och ger tecken i god tid innan man svänger.",
+    "text": "Man cyklar på höger sida och ger tecken innan man svänger.",
     "source": "Transportstyrelsen: Trafikregler för dig som cyklar (transportstyrelsen.se/cykla)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Barn till och med åtta år får cykla på gångbanan (trottoaren); vuxna får inte.",
-    "source": "Transportstyrelsen: Trafikregler för dig som cyklar (transportstyrelsen.se/cykla)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Att cykla mot rött ger böter (1 500 kronor).",
-    "source": "Polisen: Trafikregler för cyklister och utrustning som måste finnas på en cykel (polisen.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I mörker måste cykeln ha lampa fram och bak och reflexer.",
-    "source": "Polisen: Trafikregler för cyklister och utrustning som måste finnas på en cykel (polisen.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Man får inte cykla om man är påverkad av alkohol så att man inte kan cykla säkert.",
-    "source": "Trafikförordningen (1998:1276) 3 kap. 1 § (cykel räknas som fordon)",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om trafikregler för cyklister i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om att cykla i Sverige och i Japan.",
   "discussionPoints": [
-   "Vilken regel tycker du är viktigast?",
-   "Cyklar folk på trottoaren i Japan?",
-   "Ger du tecken när du svänger på cykeln?",
-   "Har du fått böter någon gång?"
+   "Cyklar du ofta? Vart cyklar du?",
+   "Vilka trafikregler för cyklister är olika i Japan och i Sverige?",
+   "Tycker du att det är svårt att svänga vänster på cykel i en stor korsning?",
+   "När är det bäst att gå av cykeln och leda den?"
   ]
  },
  "standard": 2
