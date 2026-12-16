@@ -1,17 +1,21 @@
 {
  "id": "m.spontan-och-planerad",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Spontan och planerad",
- "titleJa": "{自発的|じはつてき}と{計画的|けいかくてき}",
- "descriptionSv": "Lär dig prata om att planera och att vara spontan: att följa ett schema eller ta dagen som den kommer, och att lösa problem när planerna ändras.",
- "descriptionJa": "{計画|けいかく}することと{思|おも}いつきで{行動|こうどう}することについて{話|はな}せるようになります。スケジュールどおりにするか、その{日|ひ}の{流|なが}れに{任|まか}せるか、そして{予定|よてい}が{変|か}わったときにどう{解決|かいけつ}するかを{学|まな}びます。",
+ "titleJa": "{思|おも}いつきと{計画|けいかく}",
+ "descriptionSv": "Lär dig beskriva om du hellre planerar eller gör saker när du får lust, och berätta vad du gör när en plan inte fungerar.",
+ "descriptionJa": "{計画|けいかく}するほうが{好|す}きか、{思|おも}いついたときに{行動|こうどう}するほうが{好|す}きかを{説明|せつめい}し、{予定|よてい}どおりにいかないときどうするかを{話|はな}せるようになります。",
  "categoryId": "R02-A03-T04",
  "tags": [
-  "personlighet"
+  "vardag",
+  "personlighet",
+  "resor"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.vanor-man-inte-marker"
+ ],
  "related": [],
  "recommendedOrder": 900.5101,
  "words": [
@@ -57,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Semester i Italien",
+  "titleSv": "Två sätt att resa",
   "paragraphs": [
-   "Max och Aiko ska åka på semester till Italien. Max vill att allt ska vara planerat. Han har ett schema för varje dag och bokar allt i förväg. Han är en riktig rutinmänniska.",
-   "Aiko tycker om spontanitet. Hon vill ta dagen som den kommer och följa strömmen. – Vi kan bestämma när vi är där, säger hon.",
-   "Max tycker att Aiko är lite impulsiv. Hon planerar på en höft och ändrar planer hela tiden. Hon kan vara ombytlig.",
-   "Aiko tycker att Max är oflexibel. – Du måste vara mer flexibel, säger hon. Om allt är förutsägbart blir det tråkigt.",
-   "Men i Rom går inga tåg en dag. Allt blir oförutsägbart. Max blir stressad, men Aiko kan improvisera. De hittar en buss och kommer fram. – Ibland är det bra med framförhållning, och ibland är det bra att vara spontan, säger de."
+   "Kenji och hans vän Oskar ska resa en vecka i Italien. Kenji är en rutinmänniska. Han vill ha en planerad resa, med tåg, hotell och museer bokade i förväg.",
+   "Oskar är tvärtom. Han tycker om spontanitet och vill helst ta dagen som den kommer. – Vi kan bara följa strömmen, säger han. Det blir roligare så.",
+   "Kenji tycker att Oskar är lite impulsiv. Oskar köper ofta saker på en höft och bokar resor samma dag. Oskar tycker i sin tur att Kenji är oflexibel. – Du kan inte planera allt, säger han.",
+   "De gör en kompromiss: Kenji bokar tåg och hotell, men på dagarna bestämmer de ingenting. Det fungerar bra de första dagarna.",
+   "Men en dag går inga tåg, och allt blir oförutsägbart. Kenji blir stressad, men Oskar kan improvisera. Han hittar en buss och ett litet hotell vid havet. – Ibland är det bra med en plan, och ibland är det bra att vara spontan, säger Kenji efteråt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart ska Max och Aiko åka?",
+    "promptSv": "Vad vill Kenji boka i förväg?",
     "options": [
-     "Till Japan",
-     "Till Italien",
-     "Till Norge",
-     "Till Spanien"
+     "Tåg, hotell och museer",
+     "Bara hotell",
+     "Ingenting",
+     "En bil"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Max och Aiko ska åka på semester till Italien.",
-    "explanationJa": "イタリアです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Max bokar allt i förväg.",
-    "correct": true,
-    "explanationSv": "… och bokar allt i förväg.",
-    "explanationJa": "すべて{前|まえ}もって{予約|よやく}します。"
+    "correctIndex": 0,
+    "explanationSv": "Han vill ha en planerad resa, med tåg, hotell och museer bokade i förväg.",
+    "explanationJa": "ケンジは{電車|でんしゃ}、ホテル、{美術館|びじゅつかん}を{前|まえ}もって{予約|よやく}したいと{思|おも}っています。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad menar Oskar med att de kan ”följa strömmen”?",
+    "options": [
+     "De kan bada i en flod.",
+     "De kan göra som Kenji vill.",
+     "De kan låta saker hända utan plan.",
+     "De kan åka båt."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Vi kan bara följa strömmen, säger han.",
+    "explanationJa": "オスカルは、{計画|けいかく}せず{成|な}り{行|ゆ}きに{任|まか}せようと{言|い}っています。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad vill Aiko göra?",
-    "options": [
-     "Ta dagen som den kommer",
-     "Följa ett schema",
-     "Stanna hemma",
-     "Boka allt i förväg"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Hon vill ta dagen som den kommer …",
-    "explanationJa": "その{日|ひ}その{日|ひ}を{気|き}ままに{過|す}ごしたいのです。"
+    "statementSv": "Oskar tycker att Kenji är för oflexibel.",
+    "correct": true,
+    "explanationSv": "Oskar tycker i sin tur att Kenji är oflexibel.",
+    "explanationJa": "オスカルは、ケンジは{融通|ゆうずう}がきかないと{思|おも}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad händer i Rom?",
+    "focus": "inference",
+    "promptSv": "Varför blir Kenji stressad?",
     "options": [
-     "Det regnar",
-     "Inga tåg går en dag",
-     "De blir sjuka",
-     "De tappar sina pass"
+     "Hotellet är för dyrt.",
+     "Oskar är sjuk.",
+     "Han har tappat sin telefon.",
+     "Inga tåg går, så planen fungerar inte."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Men i Rom går inga tåg en dag.",
-    "explanationJa": "ある{日|ひ}{電車|でんしゃ}が{動|うご}きません。"
+    "correctIndex": 3,
+    "explanationSv": "Men en dag går inga tåg, och allt blir oförutsägbart.",
+    "explanationJa": "{電車|でんしゃ}が{走|はし}らず、{予定|よてい}どおりにいかなくなったからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Både planering och spontanitet kan vara bra.",
-    "correct": true,
-    "explanationSv": "Ibland är det bra med framförhållning, och ibland är det bra att vara spontan …",
-    "explanationJa": "どちらにもよさがあります。"
+    "statementSv": "Efter resan tycker Kenji att det aldrig är bra att vara spontan.",
+    "correct": false,
+    "explanationSv": "– Ibland är det bra med en plan, och ibland är det bra att vara spontan, säger Kenji efteråt.",
+    "explanationJa": "ケンジは、{計画|けいかく}がいいときも、{思|おも}いつきで{動|うご}くのがいいときもあると{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att planera eller vara spontan.",
+  "scenarioSv": "Ni pratar om att planera eller göra saker spontant.",
   "discussionPoints": [
-   "Är du en rutinmänniska eller spontan?",
+   "Är du en rutinmänniska eller tycker du mer om spontanitet?",
    "Hur planerar du en resa?",
-   "Är du flexibel när planer ändras?",
-   "Har du gjort något impulsivt nyligen?"
+   "När var du senast impulsiv? Vad hände?",
+   "Berätta om en gång när du fick improvisera."
   ]
  },
  "standard": 2
