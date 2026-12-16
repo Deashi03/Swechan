@@ -1,0 +1,149 @@
+{
+ "id": "m.till-och-fran-flygplatsen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Till och från flygplatsen",
+ "titleJa": "{空港|くうこう}への{行|い}き{帰|かえ}り",
+ "descriptionSv": "Lär dig ta dig till flygplatsen, hitta rätt i terminalen och möta någon när planet har landat.",
+ "descriptionJa": "{空港|くうこう}まで{行|い}き、ターミナルで{迷|まよ}わずに{進|すす}み、{飛行機|ひこうき}が{着|つ}いたら{誰|だれ}かを{迎|むか}えられるようになります。",
+ "categoryId": "R01-A06-T06",
+ "tags": [
+  "resor",
+  "flyg",
+  "kollektivtrafik"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.resa-med-vaskor-pa-taget"
+ ],
+ "related": [],
+ "recommendedOrder": 600.521,
+ "words": [
+  {
+   "senseId": "s.flygplats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygplan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygbolag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.terminal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gate.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avgångshall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ankomsthall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygbuss.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygtåg.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Karin flyger till London",
+  "paragraphs": [
+   "Karin ska hälsa på sin syster i London. Hennes flyg går från Arlanda klockan tio på förmiddagen. Hon har köpt biljetten av ett flygbolag som flyger dit flera gånger om dagen.",
+   "På morgonen åker hon till Stockholms central och tar flygtåget. Det går snabbt, och efter ungefär tjugo minuter är hon på flygplatsen. Flygbussen är billigare, men den tar längre tid.",
+   "Utrikesflygen går från terminal 5. I avgångshallen lämnar Karin sin stora väska. Sedan går hon igenom säkerhetskontrollen och tittar på skärmen. Hennes flyg går från gate 14.",
+   "Vid gaten sitter många människor och väntar. Genom det stora fönstret ser Karin flygplanet. Efter en halvtimme får alla gå ombord.",
+   "En vecka senare kommer hon tillbaka. När hon kommer ut i ankomsthallen står hennes sambo Johan och väntar med en blomma. – Välkommen hem! säger han.",
+   "De åker hem med flygbussen. Det tar lite längre tid, men de har inte bråttom nu. Karin berättar om resan hela vägen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur tar sig Karin till flygplatsen?",
+    "options": [
+     "Med flygbussen",
+     "Med bil",
+     "Med flygtåget",
+     "Med taxi"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På morgonen åker hon till Stockholms central och tar flygtåget.",
+    "explanationJa": "{朝|あさ}、カリンはストックホルム{中央駅|ちゅうおうえき}に{行|い}って、{空港|くうこう}{連絡|れんらく}{列車|れっしゃ}に{乗|の}ります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Flygbussen är snabbare än flygtåget.",
+    "correct": false,
+    "explanationSv": "Flygbussen är billigare, men den tar längre tid.",
+    "explanationJa": "{空港|くうこう}バスは{安|やす}いですが、{時間|じかん}がもっとかかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Var lämnar Karin sin stora väska?",
+    "options": [
+     "Vid gaten",
+     "På flygtåget",
+     "I avgångshallen",
+     "I ankomsthallen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "I avgångshallen lämnar Karin sin stora väska.",
+    "explanationJa": "カリンは{出発|しゅっぱつ}ロビーで{大|おお}きなかばんを{預|あず}けます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vem väntar på Karin när hon kommer hem?",
+    "options": [
+     "Hennes syster",
+     "Hennes mamma",
+     "Ingen",
+     "Hennes sambo Johan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När hon kommer ut i ankomsthallen står hennes sambo Johan och väntar med en blomma.",
+    "explanationJa": "{到着|とうちゃく}ロビーで、パートナーのヨハンが{花|はな}を{持|も}って{待|ま}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Karin och Johan har bråttom hem.",
+    "correct": false,
+    "explanationSv": "Det tar lite längre tid, men de har inte bråttom nu.",
+    "explanationJa": "{二人|ふたり}は{急|いそ}いでいないので、{時間|じかん}がかかる{空港|くうこう}バスで{帰|かえ}ります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du ska flyga och måste ta dig till flygplatsen.",
+  "discussionPoints": [
+   "Hur brukar du ta dig till flygplatsen?",
+   "Vad gör du medan du väntar vid gaten?",
+   "Har någon mött dig i ankomsthallen?",
+   "Hur kommer man till flygplatsen från staden där du bor i Japan?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,0 +1,149 @@
+{
+ "id": "m.hitta-ratt-i-mataffaren",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Hitta rätt i mataffären",
+ "titleJa": "スーパーで{売|う}り{場|ば}を{見|み}つける",
+ "descriptionSv": "Lär dig fråga var varorna finns, förstå hur en svensk mataffär är ordnad och få ett lägre pris som medlem.",
+ "descriptionJa": "{商品|しょうひん}がどこにあるかを{尋|たず}ね、スウェーデンのスーパーの{作|つく}りを{理解|りかい}し、{会員|かいいん}として{安|やす}く{買|か}えるようになります。",
+ "categoryId": "R01-A05-T01",
+ "tags": [
+  "handla",
+  "mat",
+  "butik"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.koa-och-handla-presenter"
+ ],
+ "related": [],
+ "recommendedOrder": 500.519,
+ "words": [
+  {
+   "senseId": "s.mataffär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avdelning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ingång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utgång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.längst-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frukt-och-grönt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.chark.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kyldisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frysdisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.medlemspris.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En ny mataffär",
+  "paragraphs": [
+   "Hiroshi har flyttat till en ny stad. På lördagen går han till den stora mataffären nära hans lägenhet för första gången. Han har en lång lista i mobilen.",
+   "Ingången ligger vid parkeringen. Precis innanför dörrarna kommer man till frukt och grönt. Hiroshi tar tomater, lök och några äpplen.",
+   "Sedan letar han efter skinka. En kvinna som jobbar där visar honom vägen. – Charken ligger till höger, efter brödet, säger hon.",
+   "Mjölk och yoghurt finns i kyldisken längst in i butiken. – Så att man går förbi alla andra varor först, tänker Hiroshi. Det är likadant i Japan.",
+   "I frysdisken hittar han glass. På skylten står det två priser. Det lägre är ett medlemspris för dem som är med i butikens klubb. Hiroshi bestämmer sig för att bli medlem direkt i appen.",
+   "Han betalar i kassan och går mot utgången. Nästa vecka vet han var alla avdelningar ligger, och då går det snabbare."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad kommer man till först i affären?",
+    "options": [
+     "Charken",
+     "Kyldisken",
+     "Frysdisken",
+     "Frukt och grönt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Precis innanför dörrarna kommer man till frukt och grönt.",
+    "explanationJa": "{入|い}り{口|ぐち}を{入|はい}ってすぐのところに{青果|せいか}{売|う}り{場|ば}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Var ligger charken?",
+    "options": [
+     "Längst in",
+     "Till höger, efter brödet",
+     "Vid ingången",
+     "Bredvid frysdisken"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Charken ligger till höger, efter brödet, säger hon.",
+    "explanationJa": "ハム・ソーセージ{売|う}り{場|ば}は、パンのあと{右|みぎ}にあります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför står mjölken längst in i butiken, tror Hiroshi?",
+    "options": [
+     "För att det är kallt där",
+     "För att den är dyr",
+     "För att den är populär",
+     "Så att kunderna går förbi andra varor"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Så att man går förbi alla andra varor först, tänker Hiroshi.",
+    "explanationJa": "{客|きゃく}がまずほかの{商品|しょうひん}の{前|まえ}を{通|とお}るように、{牛乳|ぎゅうにゅう}を{奥|おく}に{置|お}いているとヒロシは{思|おも}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "usage",
+    "statementSv": "Alla kunder kan få medlemspriset.",
+    "correct": false,
+    "explanationSv": "Det lägre är ett medlemspris för dem som är med i butikens klubb.",
+    "explanationJa": "{会員|かいいん}{価格|かかく}は、{店|みせ}のクラブの{会員|かいいん}だけのものです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Hiroshi blir medlem i butikens klubb.",
+    "correct": true,
+    "explanationSv": "Hiroshi bestämmer sig för att bli medlem direkt i appen.",
+    "explanationJa": "ヒロシはすぐにアプリで{会員|かいいん}になることにします。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du handlar i en mataffär som du inte känner.",
+  "discussionPoints": [
+   "Hur hittar du det du ska köpa i en ny affär?",
+   "Vad köper du oftast på frukt och grönt?",
+   "Är du medlem i någon butiks klubb?",
+   "Hur ser en mataffär ut i Japan?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,18 +1,21 @@
 {
  "id": "m.prioritera-uppgifter",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Prioritera uppgifter",
- "titleJa": "{優先順位|ゆうせんじゅんい}をつける",
- "descriptionSv": "Lär dig säga vad som är viktigast, vad som kan vänta och vad du väljer bort när du har för mycket att göra.",
- "descriptionJa": "やることが{多|おお}すぎるとき、{何|なに}がいちばん{大切|たいせつ}か、{何|なに}が{後回|あとまわ}しでいいか、{何|なに}をやめるかを{言|い}えるようになります。",
+ "titleJa": "{仕事|しごと}の{優先順位|ゆうせんじゅんい}をつける",
+ "descriptionSv": "Lär dig bestämma vad som är viktigast att göra först, säga vad som kan vänta och berätta hur du vilar efteråt.",
+ "descriptionJa": "{何|なに}を{先|さき}にするのがいちばん{大切|たいせつ}かを{決|き}め、{何|なに}が{後回|あとまわ}しでよいかを{言|い}い、そのあとどう{休|やす}むかを{話|はな}せるようになります。",
  "categoryId": "R01-A04-T03",
  "tags": [
   "vardag",
+  "jobb",
   "planering"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tid-pa-dygnet-och-aret"
+ ],
  "related": [],
  "recommendedOrder": 400.5256,
  "words": [
@@ -58,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "För mycket att göra",
+  "titleSv": "För mycket på en gång",
   "paragraphs": [
-   "Det är fredag och Aiko har för mycket att göra. ”Jag måste prioritera”, säger hon och tar fram sin lista.",
-   "Hon börjar rangordna uppgifterna. Först och främst måste hon skicka in ett papper till banken, för det är angeläget. Det har högsta prio.",
-   "I första hand ska hon också hämta Leo. De kan vänta med städningen till söndag. ”Strunta i dammet”, säger Erik.",
-   "Mia har en stor uppgift i skolan, men i en vecka har hon velat lägga åt sidan allt som har med skolan att göra. ”Nu måste du ta tag i den”, säger Aiko. ”Det är avgörande för betyget.”",
-   "Kvällens middag är en bisak. De väljer bort att laga mat och köper pizza.",
-   "”Huvudsaken är att vi hinner det viktigaste”, säger Aiko. ”Resten är en fråga om prioritering.”"
+   "Det är torsdag, och Eva har för mycket att göra. Hon ska skriva en rapport till jobbet, städa inför helgen, handla och svara på mejl. Hon vet inte var hon ska börja.",
+   "Hennes kollega Simon ger henne ett råd. – Gör en prioritering. Skriv upp allt och rangordna det från ett till fem.",
+   "Eva gör som han säger. Rapporten ska vara klar i morgon, så den har högsta prio. Mejlen kan vänta till fredag. Städningen är en bisak. Huvudsaken är att rapporten blir klar.",
+   "– Bra, säger Simon. Nu ska du ta tag i rapporten direkt och vänta med resten.",
+   "Klockan sex är rapporten klar. Eva skickar den till sin chef och känner sig lätt. Hon handlar lite mat på vägen hem.",
+   "Hemma vill hon tända ljus i vardagsrummet och göra ett kvällste. Sedan sätter hon sig i soffan och tittar på tv. Städningen får vänta till lördag."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Aiko först?",
+    "promptSv": "Vad råder Simon Eva att göra?",
     "options": [
-     "Städar",
-     "Lagar middag",
-     "Skickar in ett papper till banken",
-     "Hämtar Mia"
+     "Rangordna uppgifterna",
+     "Gå hem tidigt",
+     "Fråga chefen",
+     "Städa först"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Först och främst måste hon skicka in ett papper till banken.",
-    "explanationJa": "{銀行|ぎんこう}に{書類|しょるい}を{送|おく}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Skriv upp allt och rangordna det från ett till fem.",
+    "explanationJa": "すべてを{書|か}き{出|だ}して、1から5まで{順位|じゅんい}をつけるように{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "När ska de städa?",
+    "focus": "usage",
+    "promptSv": "Vilken uppgift har högsta prio?",
     "options": [
-     "I dag",
-     "I morgon",
-     "Aldrig",
-     "På söndag"
+     "Städningen",
+     "Rapporten",
+     "Mejlen",
+     "Att handla"
     ],
-    "correctIndex": 3,
-    "explanationSv": "De kan vänta med städningen till söndag.",
-    "explanationJa": "{日曜日|にちようび}です。"
+    "correctIndex": 1,
+    "explanationSv": "Rapporten ska vara klar i morgon, så den har högsta prio.",
+    "explanationJa": "{報告書|ほうこくしょ}は{明日|あした}までなので、{最優先|さいゆうせん}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mia har jobbat med sin uppgift varje dag.",
+    "statementSv": "Eva tycker att städningen är det viktigaste.",
     "correct": false,
-    "explanationSv": "I en vecka har hon velat lägga åt sidan allt som har med skolan att göra.",
-    "explanationJa": "1{週間|しゅうかん}{放|ほう}っておきました。"
+    "explanationSv": "Städningen är en bisak.",
+    "explanationJa": "エヴァにとって{掃除|そうじ}はささいなことです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad äter familjen till middag?",
+    "focus": "inference",
+    "promptSv": "Hur känner sig Eva när rapporten är klar?",
     "options": [
-     "Fisk",
-     "Ingenting",
-     "Pizza",
-     "Gröt"
+     "Arg",
+     "Lätt och lugn",
+     "Trött och ledsen",
+     "Stressad"
     ],
-    "correctIndex": 2,
-    "explanationSv": "De väljer bort att laga mat och köper pizza.",
-    "explanationJa": "ピザです。"
+    "correctIndex": 1,
+    "explanationSv": "Eva skickar den till sin chef och känner sig lätt.",
+    "explanationJa": "{報告書|ほうこくしょ}を{送|おく}ったあと、エヴァは{気持|きも}ちが{軽|かる}くなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko tycker att man inte måste göra allt.",
-    "correct": true,
-    "explanationSv": "”Huvudsaken är att vi hinner det viktigaste.”",
-    "explanationJa": "{一番大事|いちばんだいじ}なことができればいいと{思|おも}っています。"
+    "focus": "detail",
+    "statementSv": "Eva städar på torsdag kväll.",
+    "correct": false,
+    "explanationSv": "Städningen får vänta till lördag.",
+    "explanationJa": "{掃除|そうじ}は{土曜日|どようび}まで{後回|あとまわ}しにします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att prioritera: vad som är viktigt, vad som kan vänta och vad man kan strunta i.",
+  "scenarioSv": "Du har för mycket att göra och måste välja vad du gör först.",
   "discussionPoints": [
-   "Hur prioriterar du när du har mycket att göra?",
+   "Hur bestämmer du vad som har högsta prio?",
    "Vad brukar du vänta med?",
-   "Vad kan man strunta i när man har bråttom?",
-   "Vad är huvudsaken för dig en vanlig dag?"
+   "Är det svårt för dig att ta tag i saker?",
+   "Vad gör du på kvällen när du har haft en lång dag?"
   ]
  },
  "standard": 2

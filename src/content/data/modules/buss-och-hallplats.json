@@ -1,18 +1,21 @@
 {
  "id": "m.buss-och-hallplats",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Buss och hållplats",
  "titleJa": "バスと{停留所|ていりゅうじょ}",
- "descriptionSv": "Lär dig hur en bussresa går till i Sverige, från väntan vid hållplatsen till stoppknappen när det är dags att gå av.",
- "descriptionJa": "スウェーデンでのバスの{乗|の}り{方|かた}を、{停留所|ていりゅうじょ}で{待|ま}つところから、{降|お}りるときに{降車|こうしゃ}ボタンを{押|お}すところまで{学|まな}びます。",
+ "descriptionSv": "Lär dig åka buss i Sverige: vänta på rätt ställe, gå på genom rätt dörr och säga till när du vill stiga av.",
+ "descriptionJa": "スウェーデンでバスに{乗|の}れるようになります。{正|ただ}しい{場所|ばしょ}で{待|ま}ち、{正|ただ}しいドアから{乗|の}り、{降|お}りたいときに{知|し}らせることができます。",
  "categoryId": "R01-A06-T01",
  "tags": [
-  "resor",
-  "kollektivtrafik"
+  "kollektivtrafik",
+  "buss",
+  "resor"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.halka-och-faror-pa-vagen"
+ ],
  "related": [],
  "recommendedOrder": 600.5198,
  "words": [
@@ -58,88 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Med buss till jobbet",
+  "titleSv": "Med bussen till jobbet",
   "paragraphs": [
-   "Aiko åker kollektivtrafik till jobbet. Hållplatsen ligger två minuter från huset. När det regnar väntar hon i busskuren.",
-   "Bussen avgår klockan 7.15. Aiko stiger på genom framdörren och blippar sitt kort. Busschauffören säger hej.",
-   "En pappa med barnvagn stiger på genom mittdörren. Där finns det plats för barnvagnen.",
-   "Bussen är full av resenärer, och det finns bara ståplatser. Aiko håller i sig när bussen kör.",
-   "Före sin hållplats trycker Aiko på stoppknappen. Hon stiger av vid jobbet. Bussen kör vidare till ändhållplatsen.",
-   "På kvällen missar hon bussen hem. Men nästa avgång är bara tio minuter senare."
+   "Naoko har inte bil. Hon åker kollektivtrafik varje dag, oftast buss. Hållplatsen ligger bara två minuter från hennes hus.",
+   "I dag regnar det mycket, så hon väntar i busskuren. Där står redan en man med en barnvagn och en flicka med en stor väska.",
+   "När bussen kommer får Naoko stiga på först. Hon går in genom framdörren och visar sitt busskort i mobilen. Busschauffören säger hej. Mannen med barnvagnen går på genom mittdörren, för där finns det plats för vagnar.",
+   "Det är mycket folk på bussen i dag. Alla stolar är upptagna, så Naoko får en ståplats vid fönstret. Hon håller sig fast, för bussen svänger mycket.",
+   "Efter tjugo minuter ser hon att hennes hållplats är nästa. Hon trycker på stoppknappen, och en röd lampa lyser längst fram.",
+   "Hon stiger av och går den sista biten till jobbet. Regnet har slutat, och solen kommer fram."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När avgår bussen?",
+    "promptSv": "Var väntar Naoko på bussen?",
     "options": [
-     "Klockan 7.15",
-     "Klockan 7.05",
-     "Klockan 8.15",
-     "Klockan 7.50"
+     "I en affär",
+     "Hemma",
+     "I busskuren",
+     "På jobbet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Bussen avgår klockan 7.15.",
-    "explanationJa": "7{時|じ}15{分|ふん}です。"
+    "correctIndex": 2,
+    "explanationSv": "I dag regnar det mycket, så hon väntar i busskuren.",
+    "explanationJa": "{雨|あめ}がたくさん{降|ふ}っているので、バス{停|てい}の{待合|まちあい}{小屋|ごや}で{待|ま}ちます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken dörr går pappan med barnvagnen på genom?",
+    "focus": "usage",
+    "promptSv": "Varför går mannen på genom mittdörren?",
     "options": [
-     "Framdörren",
-     "Mittdörren",
-     "Bakdörren",
-     "Ingen"
+     "Där finns det plats för barnvagnen.",
+     "Framdörren är trasig.",
+     "Han har ingen biljett.",
+     "Busschauffören säger det."
     ],
-    "correctIndex": 1,
-    "explanationSv": "En pappa med barnvagn stiger på genom mittdörren.",
-    "explanationJa": "{真|ま}ん{中|なか}のドアです。"
+    "correctIndex": 0,
+    "explanationSv": "Mannen med barnvagnen går på genom mittdörren, för där finns det plats för vagnar.",
+    "explanationJa": "{真|ま}ん{中|なか}のドアのところにベビーカーを{置|お}く{場所|ばしょ}があるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Det finns många lediga sittplatser.",
+    "statementSv": "Naoko får sitta på bussen.",
     "correct": false,
-    "explanationSv": "Bussen är full av resenärer, och det finns bara ståplatser.",
-    "explanationJa": "{立|た}つ{場所|ばしょ}しかありません。"
+    "explanationSv": "Alla stolar är upptagna, så Naoko får en ståplats vid fönstret.",
+    "explanationJa": "いすが{全部|ぜんぶ}{埋|う}まっているので、ナオコは{立|た}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Aiko före sin hållplats?",
+    "promptSv": "Vad gör Naoko innan hon ska stiga av?",
     "options": [
-     "Trycker på stoppknappen",
-     "Pratar i telefon",
-     "Byter buss",
-     "Sätter sig"
+     "Hon ringer jobbet.",
+     "Hon trycker på stoppknappen.",
+     "Hon pratar med busschauffören.",
+     "Hon sätter sig."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Före sin hållplats trycker Aiko på stoppknappen.",
-    "explanationJa": "{降車|こうしゃ}ボタンを{押|お}します。"
+    "correctIndex": 1,
+    "explanationSv": "Hon trycker på stoppknappen, och en röd lampa lyser längst fram.",
+    "explanationJa": "ナオコは{降車|こうしゃ}ボタンを{押|お}し、{前|まえ}に{赤|あか}いランプがつきます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko behöver inte vänta länge på nästa buss hem.",
+    "statementSv": "Vädret blir bättre när Naoko kommer fram.",
     "correct": true,
-    "explanationSv": "Nästa avgång är bara tio minuter senare.",
-    "explanationJa": "10{分後|ぷんご}に{次|つぎ}のバスがあります。"
+    "explanationSv": "Regnet har slutat, och solen kommer fram.",
+    "explanationJa": "{雨|あめ}がやんで{太陽|たいよう}が{出|で}てきたので、{天気|てんき}がよくなりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att åka buss: hur man stiger på och av, vad man gör på bussen och hur bussar fungerar i Sverige och Japan.",
+  "scenarioSv": "Ni pratar om att åka buss i staden där ni bor.",
   "discussionPoints": [
-   "Åker du buss ofta? Vart?",
-   "Går man på genom framdörren i japanska bussar också?",
-   "Vad gör du om det bara finns ståplatser?",
-   "Hur vet man vilken hållplats man ska stiga av vid?"
+   "Hur ofta åker du buss?",
+   "Var går man på bussen i din stad?",
+   "Vad gör du om bussen är full?",
+   "Hur skiljer sig bussar i Japan och i Sverige?"
   ]
  },
  "standard": 2

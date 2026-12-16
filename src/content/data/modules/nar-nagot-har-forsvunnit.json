@@ -1,0 +1,149 @@
+{
+ "id": "m.nar-nagot-har-forsvunnit",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "När något har försvunnit",
+ "titleJa": "{物|もの}がなくなったとき",
+ "descriptionSv": "Lär dig berätta att du har tappat bort något, fråga om det har hittats och göra det du behöver när kortet är borta.",
+ "descriptionJa": "{物|もの}をなくしたことを{伝|つた}え、{見|み}つかったかどうかを{問|と}い{合|あ}わせ、カードがなくなったときに{必要|ひつよう}なことができるようになります。",
+ "categoryId": "R01-A04-T06",
+ "tags": [
+  "vardag",
+  "problem",
+  "kollektivtrafik"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.boka-moten"
+ ],
+ "related": [],
+ "recommendedOrder": 400.5174,
+ "words": [
+  {
+   "senseId": "s.tappa-bort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.försvunnen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.leta-efter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.leta-igenom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vända-upp-och-ner-på.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hitta-igen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ligga-kvar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spärra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.upphittad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.efterlysa.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Var är väskan?",
+  "paragraphs": [
+   "Det är måndag morgon, och Simon ska gå till jobbet. Men hans lilla svarta väska är försvunnen. I den har han sina nycklar, sitt busskort och sitt bankkort.",
+   "Han letar efter den överallt. Han letar igenom alla jackor i hallen och tittar under sängen. Till slut har han vänt upp och ner på hela lägenheten, men väskan är inte där.",
+   "– Tänk efter, säger hans sambo Lena. Var hade du den senast? Simon minns att han hade den på bussen hem i går kväll.",
+   "Först ringer han banken och spärrar kortet, så att ingen annan kan använda det. Sedan ringer han till bussbolaget. – Vi har en del upphittade saker här. Vi tittar efter, säger en man.",
+   "Efter en stund ringer mannen tillbaka. Väskan låg kvar på bussen, och föraren har lämnat in den. Nycklarna är kvar, och busskortet också.",
+   "På vägen hem ser Simon en lapp på en stolpe. Någon efterlyser en grå katt som har sprungit bort. – Jag hoppas att de också hittar igen det de har tappat bort, tänker han."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad finns i Simons väska?",
+    "options": [
+     "Nycklar och två kort",
+     "Pengar och en mobil",
+     "Mat och vatten",
+     "En bok och en dator"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I den har han sina nycklar, sitt busskort och sitt bankkort.",
+    "explanationJa": "かばんの{中|なか}には{鍵|かぎ}とバスの{定期券|ていきけん}と{銀行|ぎんこう}のカードが{入|はい}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Simon hittar väskan under sängen.",
+    "correct": false,
+    "explanationSv": "Till slut har han vänt upp och ner på hela lägenheten, men väskan är inte där.",
+    "explanationJa": "アパートじゅうをひっくり{返|かえ}して{探|さが}しましたが、かばんはありませんでした。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför spärrar Simon kortet?",
+    "options": [
+     "För att det är gammalt",
+     "Så att ingen annan kan använda det",
+     "För att banken vill det",
+     "För att han har ett nytt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Först ringer han banken och spärrar kortet, så att ingen annan kan använda det.",
+    "explanationJa": "ほかの{人|ひと}が{使|つか}えないように、カードを{止|と}めます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Var hade Simon tappat bort väskan?",
+    "options": [
+     "På jobbet",
+     "I affären",
+     "På bussen",
+     "Hemma"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Väskan låg kvar på bussen, och föraren har lämnat in den.",
+    "explanationJa": "かばんはバスに{置|お}いたままで、{運転手|うんてんしゅ}が{届|とど}けてくれました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Någon har satt upp en lapp om en katt.",
+    "correct": true,
+    "explanationSv": "Någon efterlyser en grå katt som har sprungit bort.",
+    "explanationJa": "{誰|だれ}かが、いなくなった{灰色|はいいろ}の{猫|ねこ}を{探|さが}しています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du har tappat bort något viktigt.",
+  "discussionPoints": [
+   "Vad gör du först när du har tappat bort något?",
+   "Har du tappat bort något på bussen eller tåget?",
+   "Vad gör du om du hittar något som någon annan har tappat?",
+   "Vart går man med upphittade saker i Japan?"
+  ]
+ },
+ "standard": 2
+}
