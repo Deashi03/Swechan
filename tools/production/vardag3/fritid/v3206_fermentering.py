@@ -3,7 +3,7 @@ from v3 import *
 reading = ('Surkål hos grannen', [
  'Naoko har alltid ätit fermenterad mat. Miso, sojasås och nattō är vardagsmat i Japan. I Sverige har hon upptäckt surkål, och nu vill hon lära sig att fermentera själv. Hennes granne Lars visar hur man gör.',
  '– Fermentering är en gammal metod, säger Lars. Det finns mjölksyrabakterier på grönsakerna. De gör maten sur, och då håller den länge. Först strimlar vi vitkålen fint. Sedan saltar vi den och knådar tills det kommer vätska.',
- 'De trycker ner kålen i en ren glasburk. Kålen ska ligga helt under saltlaken, så Lars lägger en tyngd överst. Burken får stå i rumstemperatur. Efter ett par dagar syns små bubblor. Då har fermenteringen kommit i gång.',
+ 'De trycker ner kålen i en ren glasburk. Kålen ska ligga helt under saltlaken, så Lars lägger en tyngd överst. Efter ett par dagar syns små bubblor. Då har fermenteringen kommit i gång.',
  '– Det är inte samma sak som att lägga in gurka, förklarar Lars. Då häller man ättika och socker över grönsakerna. Mjölksyrade grönsaker blir sura av sig själva. Men man måste vara noga. Följ ett recept som du litar på, och ät inte maten om det växer mögel på den.',
  'Efter två veckor smakar de på surkålen. Den är syrlig och lite salt. – Nästa gång gör vi kimchi, säger Naoko. Det är koreansk fermenterad kål med chili och vitlök. – Och jag har börjat med kombucha, säger Lars. Det är fermenterat te med bubblor. På bordet står också en kaka med rosa glasyr. – Den är inte fermenterad, skrattar Lars.'],
  [ch('q1', 'detail', 'Vad vill Naoko lära sig?', ['Att fermentera själv', 'Att laga sojasås', 'Att baka bröd', 'Att odla vitkål'],
