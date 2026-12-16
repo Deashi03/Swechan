@@ -1,19 +1,20 @@
 {
  "id": "m.oversvamningar",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Översvämningar",
- "titleJa": "{洪水|こうずい}",
- "descriptionSv": "Lär dig förklara varför det blir översvämningar på våren, vid långvarigt regn och vid skyfall, och vad man kan göra för att skydda sitt hem.",
- "descriptionJa": "{春|はる}や、{長|なが}く{続|つづ}く{雨|あめ}、{集中豪雨|しゅうちゅうごうう}のときに、なぜ{洪水|こうずい}が{起|お}こるのかを{説明|せつめい}し、{自分|じぶん}の{家|いえ}を{守|まも}るために{何|なに}ができるかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Översvämningar och stormar",
+ "titleJa": "{洪水|こうずい}と{嵐|あらし}",
+ "descriptionSv": "Lär dig beskriva hur översvämningar och tromber uppstår och vad man ska göra för att vara säker.",
+ "descriptionJa": "{洪水|こうずい}や{竜巻|たつまき}がどのように{起|お}こるか、そして{安全|あんぜん}でいるために{何|なに}をすればよいかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T04",
  "tags": [
-  "natur",
-  "väder",
-  "extremväder"
+  "geografi",
+  "väder"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.tromber-och-tornador"
+ ],
  "related": [],
  "recommendedOrder": 2600.6447,
  "words": [
@@ -59,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "När vattnet kommer",
+  "titleSv": "När vatten och vind blir farliga",
   "paragraphs": [
-   "En översvämning betyder att vatten täcker mark, vägar eller hus där det brukar vara torrt. I Sverige finns det tre vanliga orsaker: vårfloden, ihållande regn och skyfall.",
-   "På våren smälter snön i fjällen och skogarna. Då stiger vattennivån i älvarna, särskilt i norra Sverige. Om det har kommit mycket snö, eller om det regnar samtidigt, blir det högvatten, och en älv kan svämma över och översvämma vägar och gårdar.",
-   "I städerna är skyfall ett stort problem. När det regnar väldigt mycket på kort tid, hinner dagvattnet inte rinna bort. Stora vattenmassor rinner då längs gatorna och in i hus. I augusti 2021 kom ett skyfall i Gävle. Många gator och källare stod under vatten, och många fick vattenskador i sina hem.",
-   "Även i Japan är översvämningar vanliga, särskilt under regnperioden i juni och juli och när tyfoner kommer. I juli 2018 gav ihållande regn stora översvämningar i västra Japan, och många människor fick evakuera sina hem.",
-   "Vad kan man göra själv? Man kan flytta viktiga saker från källaren och lägga sandsäckar framför dörrarna. Om räddningstjänsten säger att man ska evakuera, ska man göra det direkt. Efter en översvämning måste man ofta länsa källaren och låta huset torka länge."
+   "De flesta översvämningar i Sverige kommer på våren, när snön smälter, eller efter flera dagar med kraftigt regn. Då stiger vattennivån i sjöar och älvar. När vattnet står mycket högre än vanligt talar man om högvatten.",
+   "Om vattnet fortsätter att stiga kan en å eller en älv svämma över. Vattnet rinner ut över kanten och kan översvämma åkrar, vägar och hus. Stora vattenmassor har mycket kraft och kan ta med sig bilar och förstöra broar.",
+   "I städerna kan också ett kort men kraftigt skyfall ge problem. Asfalten släpper inte igenom vattnet, och efter en timme kan hela gator stå under vatten. Källare blir lätt översvämmade, och därför ska man inte förvara viktiga saker där.",
+   "Ett annat farligt väder är tromber. I mitten av USA finns människor som kallas stormjägare. De kör efter kraftiga oväder för att filma tromber eller hjälpa forskare. Det är farligt, eftersom en tromb plötsligt kan ändra riktning.",
+   "Vinden i en kraftig tromb kan slita loss tak och kasta bilar i luften. Om man hör en varning ska man ta skydd inne i ett hus, gärna i ett fönsterlöst rum mitt i huset eller i källaren. Där kan inget glas gå sönder. Man ska aldrig stanna i en bil, och man ska hålla sig borta från fönster tills ovädret har passerat."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka tre vanliga orsaker till översvämningar nämns i texten?",
+    "promptSv": "När kommer de flesta översvämningar i Sverige?",
     "options": [
-     "Vårflod, ihållande regn och skyfall",
-     "Storm, åska och hagel",
-     "Snö, is och kyla",
-     "Tromber, torka och hetta"
+     "Mitt i vintern",
+     "På våren när snön smälter eller efter mycket regn",
+     "Bara på sommaren",
+     "När det blåser mycket"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I Sverige finns det tre vanliga orsaker: vårfloden, ihållande regn och skyfall.",
-    "explanationJa": "{春|はる}の{雪解|ゆきど}け{増水|ぞうすい}、{長|なが}く{続|つづ}く{雨|あめ}、{集中豪雨|しゅうちゅうごうう}の3つです。"
+    "correctIndex": 1,
+    "explanationSv": "De flesta översvämningar i Sverige kommer på våren, när snön smälter, eller efter flera dagar med kraftigt regn.",
+    "explanationJa": "スウェーデンの{洪水|こうずい}の{多|おお}くは、{春|はる}の{雪解|ゆきど}けのときか、{何日|なんにち}も{大雨|おおあめ}が{続|つづ}いたあとに{起|お}こります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir det översvämningar i städerna vid skyfall?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en å svämmar över?",
     "options": [
-     "Dagvattnet hinner inte rinna bort",
-     "Älvarna fryser",
-     "Snön smälter",
-     "Havet blir varmare"
+     "Vattnet rinner ut över kanten",
+     "Vattnet blir kallare",
+     "Ån blir torr",
+     "Ån fryser till is"
     ],
     "correctIndex": 0,
-    "explanationSv": "När det regnar väldigt mycket på kort tid, hinner dagvattnet inte rinna bort.",
-    "explanationJa": "{短時間|たんじかん}にたくさんの{雨|あめ}が{降|ふ}ると、{雨水|あまみず}が{流|なが}れきれないからです。"
+    "explanationSv": "Vattnet rinner ut över kanten och kan översvämma åkrar, vägar och hus.",
+    "explanationJa": "「svämma över」は、{水|みず}が{縁|ふち}からあふれ{出|で}ることです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad hände i Gävle i augusti 2021?",
-    "options": [
-     "Det kom en stor storm",
-     "Det blev mycket torrt",
-     "Många gator och källare stod under vatten",
-     "Det kom en tromb"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Många gator och källare stod under vatten …",
-    "explanationJa": "{多|おお}くの{通|とお}りや{地下室|ちかしつ}が{水|みず}につかりました。"
+    "focus": "inference",
+    "statementSv": "Asfalt gör att regnvatten lätt försvinner ner i marken.",
+    "correct": false,
+    "explanationSv": "Asfalten släpper inte igenom vattnet, och efter en timme kan hela gator stå under vatten.",
+    "explanationJa": "アスファルトは{水|みず}を{通|とお}さないので、{通|とお}りがすぐ{冠水|かんすい}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "I Japan är översvämningar vanliga under regnperioden.",
+    "statementSv": "Stormjägare kör efter oväder för att filma tromber.",
     "correct": true,
-    "explanationSv": "Även i Japan är översvämningar vanliga, särskilt under regnperioden i juni och juli …",
-    "explanationJa": "{日本|にほん}では{梅雨|つゆ}の{時期|じき}に{洪水|こうずい}がよく{起|お}こります。"
+    "explanationSv": "De kör efter kraftiga oväder för att filma tromber eller hjälpa forskare.",
+    "explanationJa": "ストームチェイサーは{竜巻|たつまき}を{撮影|さつえい}したり{研究者|けんきゅうしゃ}を{助|たす}けたりするために{嵐|あらし}を{追|お}いかけます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sandsäckar framför dörren kan hjälpa till att hålla vattnet ute.",
-    "correct": true,
-    "explanationSv": "Man kan flytta viktiga saker från källaren och lägga sandsäckar framför dörrarna.",
-    "explanationJa": "{土嚢|どのう}を{置|お}くと、{水|みず}が{家|いえ}に{入|はい}るのを{防|ふせ}ぐのに{役|やく}{立|だ}ちます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vanliga orsaker till översvämningar i Sverige är snösmältning (vårflod), långvarigt regn och skyfall; vårfloden ger de högsta flödena i norra Sveriges älvar.",
-    "source": "SMHI Kunskapsbanken, ”Översvämningar”; Krisinformation.se, ”Översvämning”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid skyfall hinner dagvattensystemen inte leda bort vattnet, och det blir översvämningar i tätorter.",
-    "source": "SMHI Kunskapsbanken, ”Skyfall”; Boverket, ”Skyfall”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den 17–18 augusti 2021 gav ett skyfall i Gävle omfattande översvämningar av gator och källare.",
-    "source": "SMHI, ”Skyfallet i Gävle i augusti 2021”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I juli 2018 gav långvarigt kraftigt regn (平成30年7月豪雨) stora översvämningar i västra Japan, och många människor evakuerades.",
-    "source": "Japan Meteorological Agency, ”平成30年7月豪雨”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Råd vid risk för översvämning: flytta värdesaker från källaren, använd sandsäckar och följ räddningstjänstens uppmaning att evakuera.",
-    "source": "Krisinformation.se, ”Översvämning”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför är ett fönsterlöst rum bra vid en tromb?",
+    "options": [
+     "Det är varmare där",
+     "Man kan se tromben därifrån",
+     "Inget glas kan gå sönder där",
+     "Det finns vatten där"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där kan inget glas gå sönder.",
+    "explanationJa": "{窓|まど}がないので、ガラスが{割|わ}れることがありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om översvämningar och om hur man kan skydda sitt hem.",
+  "scenarioSv": "Ni pratar om översvämningar, stormar och säkerhet.",
   "discussionPoints": [
-   "Har du sett en översvämning? Vad hände?",
-   "Vad skulle du flytta först om källaren började stå under vatten?",
-   "Varför tror du att skyfall är ett större problem i städer än på landet?",
-   "Hur varnar man för översvämningar i ditt hemland?"
+   "Har du varit med om en översvämning eller ett kraftigt skyfall?",
+   "Vad skulle du ta med dig om du måste lämna ditt hem snabbt?",
+   "Vad tycker du om stormjägare? Skulle du vilja följa med en gång?",
+   "Hur varnar man människor för tyfoner och översvämningar i Japan?"
   ]
  },
  "standard": 2
