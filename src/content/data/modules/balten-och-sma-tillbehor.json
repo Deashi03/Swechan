@@ -1,17 +1,21 @@
 {
  "id": "m.balten-och-sma-tillbehor",
  "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Bälten och små tillbehör",
  "titleJa": "ベルトと{小物|こもの}",
- "descriptionSv": "Lär dig vad de små sakerna heter som man har med sig varje dag, och hur du pratar om paraplyer och saker som man glömmer.",
- "descriptionJa": "{毎日|まいにち}{持|も}ち{歩|ある}く{小物|こもの}の{名前|なまえ}と、{傘|かさ}や{置|お}き{忘|わす}れる{物|もの}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta om små saker som du har på dig eller i fickan, och vad de är till för.",
+ "descriptionJa": "{身|み}につけたりポケットに{入|い}れたりする{小物|こもの}と、その{使|つか}い{道|みち}について{話|はな}せるようになります。",
  "categoryId": "R01-A03-T02",
  "tags": [
-  "kläder"
+  "vardag",
+  "kläder",
+  "tillbehör"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.mossor-och-hattar"
+ ],
  "related": [],
  "recommendedOrder": 300.6218,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Var är mina saker?",
+  "titleSv": "Klar för bröllopet",
   "paragraphs": [
-   "Erik har många små saker som han alltid letar efter. I dag ska han på bröllop igen.",
-   "Han hittar inte sitt bälte. ”Ta hängslen som farfar”, skrattar Mia. Till slut hittar han bältet under sängen. Spännet är lite trasigt, men det får gå.",
-   "Till den fina skjortan behöver han manschettknappar och en slipsnål. De ligger i en liten låda i badrummet.",
-   "Aiko har solglasögon i ett fodral och mobilen i ett nytt mobilskal. Hon har bara en korthållare, ingen plånbok.",
-   "Leo vill ha en ny nyckelring med en liten bil. Hans nyckelknippa har bara två nycklar, men den är tung av alla saker på ringen.",
-   "När de går ut börjar det regna. Erik fäller upp sitt stora svarta paraply. ”Bra att jag hittade det, i alla fall!” säger han. ”Nu får du inte glömma kvar det på bröllopet”, säger Aiko. Vid kyrkan måste Erik fälla ihop paraplyet."
+   "På lördag ska Markus gå på sin systers bröllop. Han har köpt en ny mörk kostym, men på fredagskvällen märker han att det fattas en del småsaker.",
+   "Byxorna är lite stora. Han letar efter ett bälte, men det enda han har är brunt och har ett stort spänne som inte passar till kostymen. Hans pappa Lars lånar ut sina svarta hängslen i stället. – De syns inte under kavajen, säger han.",
+   "Den nya skjortan har inga knappar på ärmarna, bara hål. – Du behöver manschettknappar, säger Lars och ger honom ett par blanka knappar som han själv fick av sin pappa. Han ger honom också en slipsnål av silver.",
+   "Markus vill inte ha en stor plånbok i fickan. Han lägger bankkortet och busskortet i en tunn korthållare. Mobilen har ett tjockt, gult mobilskal, så han tar av det för en kväll. Solglasögonen lägger han i fodralet.",
+   "Sist tar han nyckelknippan. Den är tung och låter när han går. Han tar bara av nyckeln till lägenheten och sätter den på en liten nyckelring. – Nu är jag klar, säger han och ler."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var hittar Erik bältet?",
+    "promptSv": "Varför använder Markus inte sitt bälte?",
     "options": [
-     "I badrummet",
-     "I hallen",
-     "Under sängen",
-     "I bilen"
+     "Bältet är för litet.",
+     "Han har tappat det.",
+     "Spännet passar inte till kostymen.",
+     "Hans pappa vill ha det."
     ],
     "correctIndex": 2,
-    "explanationSv": "Till slut hittar han bältet under sängen.",
-    "explanationJa": "ベッドの{下|した}です。"
+    "explanationSv": "Han letar efter ett bälte, men det enda han har är brunt och har ett stort spänne som inte passar till kostymen.",
+    "explanationJa": "{持|も}っているベルトは{茶色|ちゃいろ}で、バックルが{大|おお}きく、スーツに{合|あ}いません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är fel på bältet?",
+    "focus": "usage",
+    "promptSv": "Vad håller uppe Markus byxor på bröllopet?",
     "options": [
-     "Det är för kort.",
-     "Det är smutsigt.",
-     "Det är för stort.",
-     "Spännet är lite trasigt."
+     "Hängslen",
+     "Ett bälte",
+     "En slipsnål",
+     "Ett spänne"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Spännet är lite trasigt, men det får gå.",
-    "explanationJa": "バックルが{少|すこ}し{壊|こわ}れています。"
+    "correctIndex": 0,
+    "explanationSv": "Hans pappa Lars lånar ut sina svarta hängslen i stället.",
+    "explanationJa": "お{父|とう}さんの{黒|くろ}いサスペンダーでズボンを{支|ささ}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Aiko har en plånbok.",
-    "correct": false,
-    "explanationSv": "Hon har bara en korthållare, ingen plånbok.",
-    "explanationJa": "カードケースだけです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför är Leos nyckelknippa tung?",
-    "options": [
-     "Den har många nycklar.",
-     "Det finns många saker på ringen.",
-     "Den är av guld.",
-     "Den är blöt."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den är tung av alla saker på ringen.",
-    "explanationJa": "キーホルダーに{物|もの}がたくさんついているからです。"
+    "focus": "inference",
+    "statementSv": "Skjortan behöver manschettknappar eftersom den inte har knappar på ärmarna.",
+    "correct": true,
+    "explanationSv": "Den nya skjortan har inga knappar på ärmarna, bara hål.",
+    "explanationJa": "シャツの{袖|そで}にはボタンがなく{穴|あな}だけなので、カフスボタンが{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Markus har mobilskalet på under bröllopet.",
+    "correct": false,
+    "explanationSv": "Mobilen har ett tjockt, gult mobilskal, så han tar av det för en kväll.",
+    "explanationJa": "マルクスはその{夜|よる}だけ、{厚|あつ}くて{黄色|きいろ}いスマホケースを{外|はず}します。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det var bra att Erik hade paraplyet med sig.",
-    "correct": true,
-    "explanationSv": "När de går ut börjar det regna. Erik fäller upp paraplyet.",
-    "explanationJa": "{雨|あめ}が{降|ふ}ってきたので{役|やく}に{立|た}ちました。"
+    "focus": "detail",
+    "promptSv": "Vad gör Markus med nyckelknippan?",
+    "options": [
+     "Han tar bara med en nyckel på en liten ring.",
+     "Han ger den till sin pappa.",
+     "Han lägger den i fodralet.",
+     "Han tar med hela."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Han tar bara av nyckeln till lägenheten och sätter den på en liten nyckelring.",
+    "explanationJa": "{部屋|へや}のカギだけを{外|はず}して、{小|ちい}さなキーホルダーにつけます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om små saker som man har med sig varje dag: bälte, solglasögon, paraply, nycklar och mobilskal.",
+  "scenarioSv": "Ni pratar om små saker som man har på sig och i fickorna.",
   "discussionPoints": [
-   "Vad har du alltid med dig när du går ut?",
-   "Har du bälte eller hängslen?",
-   "Vad har du på din nyckelring?",
-   "Har du ofta paraply med dig?"
+   "Vad har du alltid med dig när du går hemifrån?",
+   "Har du ett bälte eller hängslen? När använder du dem?",
+   "Hur många nycklar har du på din nyckelknippa?",
+   "Vad har man på sig på ett bröllop i Japan och i Sverige?"
   ]
  },
  "standard": 2
