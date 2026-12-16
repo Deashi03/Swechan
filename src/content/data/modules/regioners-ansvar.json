@@ -1,7 +1,7 @@
 {
  "id": "m.regioners-ansvar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Regioners ansvar",
  "titleJa": "{広域|こういき}{自治体|じちたい}の{責任|せきにん}",
  "descriptionSv": "Du lär dig vad en region är och vad den ansvarar för, framför allt sjukvården, och hur regionens politiker väljs och styr.",
@@ -13,7 +13,9 @@
   "vård"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kommunstyrelse-och-namnder"
+ ],
  "related": [],
  "recommendedOrder": 1300.5204,
  "words": [
@@ -65,7 +67,7 @@
    "Regionernas största ansvar är sjukvården. När du blir sjuk går du oftast först till en vårdcentral. Behöver du specialistvård, får du komma till ett sjukhus. Enligt vårdgarantin ska du inte behöva vänta för länge.",
    "När du träffar en läkare betalar du en patientavgift. Men tack vare högkostnadsskyddet behöver du inte betala mer än en viss summa per år. Resten betalas med skatt. Regionen ansvarar också för ambulanserna och för tandvård för barn och unga.",
    "Även kollektivtrafiken är en viktig uppgift för regionerna, ofta tillsammans med kommunerna. Bussar och regionala tåg gör det möjligt att bo i en ort och arbeta i en annan.",
-   "Dessutom arbetar regionerna med regional utveckling och kultur. De vill att det ska finnas jobb, utbildning och teater i hela regionen, inte bara i den största staden."
+   "Dessutom arbetar regionerna med utveckling och kultur. De vill att det ska finnas jobb, utbildning och teater i hela regionen, inte bara i den största staden."
   ],
   "questions": [
    {
@@ -96,7 +98,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Regionernas största ansvar är sjukvården.",
-    "explanationJa": "{医療|いりょう}です。"
+    "explanationJa": "{広域|こういき}{自治体|じちたい}のいちばん{大|おお}きな{責任|せきにん}は{医療|いりょう}です。"
    },
    {
     "kind": "choice",
@@ -110,7 +112,7 @@
      "Det gör att man får en egen läkare"
     ],
     "correctIndex": 0,
-    "explanationSv": "… tack vare högkostnadsskyddet behöver du inte betala mer än en viss summa per år.",
+    "explanationSv": "Men tack vare högkostnadsskyddet behöver du inte betala mer än en viss summa per år.",
     "explanationJa": "1{年|ねん}に{払|はら}う{額|がく}に{上限|じょうげん}をつける{制度|せいど}です。"
    },
    {
@@ -119,49 +121,17 @@
     "focus": "detail",
     "statementSv": "Regionerna ansvarar för ambulanserna.",
     "correct": true,
-    "explanationSv": "Regionen ansvarar också för ambulanserna …",
+    "explanationSv": "Regionen ansvarar också för ambulanserna och för tandvård för barn och unga.",
     "explanationJa": "{救急車|きゅうきゅうしゃ}は{広域|こういき}{自治体|じちたい}の{担当|たんとう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Regionerna vill bara satsa på den största staden.",
+    "statementSv": "Regionerna vill bara lägga pengar på den största staden.",
     "correct": false,
     "explanationSv": "De vill att det ska finnas jobb, utbildning och teater i hela regionen, inte bara i den största staden.",
-    "explanationJa": "{地域|ちいき}{全体|ぜんたい}のことを{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sverige har 21 län och 21 regioner. Gotland är en kommun som också har regionens uppgifter.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sedan den 1 januari 2019 kallas alla landsting regioner.",
-    "source": "skr.se (Sveriges Kommuner och Regioner); regeringen.se",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Regionfullmäktige väljs samma dag som riksdagen och kommunfullmäktige.",
-    "source": "val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Regionerna har huvudansvaret för hälso- och sjukvården och ansvarar också för bland annat tandvård för barn och unga, kollektivtrafik och regional utveckling.",
-    "source": "skr.se (Sveriges Kommuner och Regioner); Hälso- och sjukvårdslag (2017:30); Tandvårdslag (1985:125)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vårdgarantin och högkostnadsskyddet är nationella regler för väntetider och patientavgifter.",
-    "source": "1177.se; regeringen.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationJa": "{広域|こういき}{自治体|じちたい}は、いちばん{大|おお}きな{町|まち}だけでなく{地域|ちいき}{全体|ぜんたい}のことを{考|かんが}えています。"
    }
   ]
  },
