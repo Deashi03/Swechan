@@ -1,18 +1,20 @@
 {
  "id": "m.stjarnbilder",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Stjärnbilder",
- "titleJa": "{星座|せいざ}",
- "descriptionSv": "Lär dig prata om stjärnhimlen: hur man hittar stjärnbilder och Polstjärnan, varför stjärnor tindrar och varför man ser färre stjärnor i staden.",
- "descriptionJa": "{星空|ほしぞら}について{話|はな}せるようになります。{星座|せいざ}や{北極星|ほっきょくせい}の{見|み}つけ{方|かた}、{星|ほし}がまたたく{理由|りゆう}、{町|まち}では{星|ほし}が{少|すく}なく{見|み}える{理由|りゆう}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Natthimlen och förmörkelser",
+ "titleJa": "{夜空|よぞら}と{食|しょく}",
+ "descriptionSv": "Lär dig beskriva vad man kan se på natthimlen och förklara vad som händer vid en sol- och en månförmörkelse.",
+ "descriptionJa": "{夜空|よぞら}に{見|み}えるものを{説明|せつめい}し、{日食|にっしょく}と{月食|げっしょく}のときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "stjärnor"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.sol-och-manformorkelse"
+ ],
  "related": [],
  "recommendedOrder": 3610.6409,
  "words": [
@@ -58,13 +60,13 @@
   }
  ],
  "reading": {
-  "titleSv": "En kväll under stjärnorna",
+  "titleSv": "Att läsa himlen",
   "paragraphs": [
-   "Människor har alltid tittat upp mot himlavalvet och sett mönster bland stjärnorna. Ett sådant mönster kallas en stjärnbild. Många stjärnbilder har namn från grekisk mytologi, och i dag finns det 88 officiella stjärnbilder.",
-   "Stjärnorna i en stjärnbild ser ut att ligga nära varandra, men så är det oftast inte. Vissa är ljusstarka och ganska nära oss, andra är ljussvaga och mycket längre bort. Förr kallade man dem fixstjärnor, eftersom de verkar sitta fast på samma plats i förhållande till varandra, år efter år.",
-   "En stjärnklar kväll i februari kör Mika och hennes vän Sara ut på landet för en kväll med stjärnskådning. I staden är ljusföroreningen så stor att man bara ser de mest ljusstarka stjärnorna. Här ute är himlen svart, och stjärnorna tindrar.",
-   "Sara visar hur man hittar Karlavagnen. – I Japan har den ett eget namn: de sju stjärnorna i norr, säger Mika. Om man följer linjen genom de två stjärnorna längst bak i Karlavagnen kommer man till Polstjärnan. Den står nästan rakt i norr, och förr använde man den för att orientera sig.",
-   "Mika har med sig en kikare och en stjärnkarta i mobilen. Hon hittar en stjärnbild med tre stjärnor på rad. – Jag har bara sett den på ett planetarium förut, säger hon. Där kan man se stjärnorna mitt på dagen."
+   "Förr trodde många att himlen var ett fast tak över en platt jord. Det kallades himlavalvet, och stjärnorna satt fast på det. Därför kallade man vanliga stjärnor fixstjärnor. De höll sig på samma plats i förhållande till varandra, medan planeterna långsamt vandrade mellan dem.",
+   "Redan för tusentals år sedan delade människor in stjärnorna i grupper som de tyckte liknade djur eller personer. En sådan grupp kallas en stjärnbild. I dag finns det 88 officiella stjärnbilder. Stjärnorna i en stjärnbild ligger ofta mycket långt från varandra, men från jorden ser de ut att höra ihop.",
+   "En del stjärnor är ljusstarka och syns även inne i en stad. Andra är ljussvaga och syns bara när det är riktigt mörkt. En stjärnklar natt långt från staden kan man se flera tusen stjärnor med blotta ögat. I Sverige är Karlavagnen lätt att hitta. Det är sju ljusstarka stjärnor på den norra himlen, och de syns hela året.",
+   "Ibland händer det något ovanligt på himlen. Vid en solförmörkelse kommer månen mellan jorden och solen. Om månen täcker hela solen mörknar himlen mitt på dagen, och fåglarna slutar sjunga. Man får aldrig titta direkt på solen, inte ens när den är nästan helt täckt. Då behöver man förmörkelseglasögon.",
+   "Vid en månförmörkelse hamnar jorden mellan solen och månen, och jordens skugga faller på månen. Månen försvinner ändå inte. En del av solljuset böjs genom jordens luft och når månen, och då ser den mörkt röd ut. Det kallas en blodmåne, och en sådan månförmörkelse kan man titta på utan skydd."
   ],
   "questions": [
    {
@@ -76,95 +78,69 @@
      "7",
      "88",
      "12",
-     "Över tusen"
+     "Flera tusen"
     ],
     "correctIndex": 1,
     "explanationSv": "I dag finns det 88 officiella stjärnbilder.",
     "explanationJa": "{現在|げんざい}、{公式|こうしき}の{星座|せいざ}は88あります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kör Mika och Sara ut på landet?",
-    "options": [
-     "I staden är ljusföroreningen för stor",
-     "Det är molnigt i staden",
-     "Planetariet ligger på landet",
-     "Sara bor på landet"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I staden är ljusföroreningen så stor att man bara ser de mest ljusstarka stjärnorna.",
-    "explanationJa": "{町|まち}は{光害|こうがい}がひどく、いちばん{明|あか}るい{星|ほし}しか{見|み}えないからです。"
+    "focus": "inference",
+    "statementSv": "Stjärnorna i en stjärnbild ligger alltid nära varandra.",
+    "correct": false,
+    "explanationSv": "Stjärnorna i en stjärnbild ligger ofta mycket långt från varandra, men från jorden ser de ut att höra ihop.",
+    "explanationJa": "{星座|せいざ}の{星|ほし}はとても{離|はな}れていることが{多|おお}く、{地球|ちきゅう}からまとまって{見|み}えるだけです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur hittar man Polstjärnan enligt texten?",
+    "focus": "usage",
+    "promptSv": "Vilket ord beskriver en stjärna som är svår att se?",
     "options": [
-     "Man letar efter tre stjärnor på rad",
-     "Man tittar rakt upp",
-     "Man följer linjen genom de två stjärnorna längst bak i Karlavagnen",
-     "Man tittar efter den mest ljusstarka stjärnan"
+     "Ljussvag",
+     "Ljusstark",
+     "Stjärnklar",
+     "Mörk"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Om man följer linjen genom de två stjärnorna längst bak i Karlavagnen kommer man till Polstjärnan.",
-    "explanationJa": "{北斗七星|ほくとしちせい}の{後|うし}ろの{二|ふた}つの{星|ほし}を{結|むす}ぶ{線|せん}をたどると、{北極星|ほっきょくせい}に{着|つ}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Andra är ljussvaga och syns bara när det är riktigt mörkt.",
+    "explanationJa": "「ljussvag」な{星|ほし}は、{本当|ほんとう}に{暗|くら}いときにしか{見|み}えません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Stjärnorna i en stjärnbild ligger alltid nära varandra.",
-    "correct": false,
-    "explanationSv": "Stjärnorna i en stjärnbild ser ut att ligga nära varandra, men så är det oftast inte.",
-    "explanationJa": "{星座|せいざ}の{星|ほし}は{近|ちか}くに{見|み}えますが、たいていは{実際|じっさい}には{遠|とお}く{離|はな}れています。"
+    "promptSv": "Vad behöver man för att titta på en solförmörkelse?",
+    "options": [
+     "Ingenting",
+     "En vanlig lampa",
+     "En karta",
+     "Förmörkelseglasögon"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då behöver man förmörkelseglasögon.",
+    "explanationJa": "{日食|にっしょく}を{見|み}るには{日食|にっしょく}グラスが{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "På ett planetarium kan man se stjärnor även på dagen.",
+    "focus": "detail",
+    "statementSv": "En blodmåne kan man titta på utan skydd.",
     "correct": true,
-    "explanationSv": "Där kan man se stjärnorna mitt på dagen.",
-    "explanationJa": "プラネタリウムでは、{昼|ひる}でも{星|ほし}を{見|み}ることができます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den internationella astronomiska unionen (IAU) fastställde 88 officiella stjärnbilder 1922 och deras gränser 1928–1930.",
-    "source": "IAU, ”The Constellations”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Karlavagnen (på japanska hokuto shichisei) är sju stjärnor i stjärnbilden Stora björnen. Förlänger man linjen genom de två bakre stjärnorna ungefär fem gånger kommer man till Polstjärnan, som ligger mindre än en grad från norra himmelspolen. På Sveriges breddgrader går Karlavagnen aldrig ner under horisonten.",
-    "source": "Nationalencyklopedin, uppslagen ”Karlavagnen” och ”Polstjärnan”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stjärnor tindrar (scintillerar) på grund av rörelser i atmosfären. Planeter tindrar oftast mindre.",
-    "source": "Nationalencyklopedin, uppslaget ”scintillation”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stjärnorna i en stjärnbild ligger i regel på mycket olika avstånd från jorden.",
-    "source": "IAU, ”The Constellations”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Det kallas en blodmåne, och en sådan månförmörkelse kan man titta på utan skydd.",
+    "explanationJa": "{赤|あか}い{月|つき}（{皆既月食|かいきげっしょく}）は、{何|なに}も{使|つか}わずに{見|み}てもかまいません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stjärnhimlen och om att titta på stjärnor.",
+  "scenarioSv": "Ni pratar om stjärnhimlen och om förmörkelser.",
   "discussionPoints": [
-   "Vilka stjärnbilder känner du till? Vad heter de på ditt språk?",
-   "Var har du sett den mest stjärnklara himlen?",
-   "Har du varit på ett planetarium? Hur var det?",
-   "Tycker du att man borde minska ljusföroreningen i städerna? Hur?"
+   "Vilka stjärnbilder känner du till, och vad heter de på japanska?",
+   "Har du sett en solförmörkelse eller en blodmåne?",
+   "Var kan man se en riktigt stjärnklar himmel där du bor?",
+   "Finns det berättelser om stjärnor i Japan, till exempel Tanabata?"
   ]
  },
  "standard": 2
