@@ -1,18 +1,20 @@
 {
  "id": "m.losningar-och-koncentration",
  "contentVersion": 13,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Lösningar och koncentration",
  "titleJa": "{溶液|ようえき}と{濃度|のうど}",
- "descriptionSv": "Lär dig vad en lösning är, när den är mättad, hur man späder ut enligt ett blandningsförhållande och hur man anger koncentration i vardagen och i kemin.",
- "descriptionJa": "{溶液|ようえき}とは{何|なに}か、{飽和|ほうわ}とはどういう{状態|じょうたい}か、{混合比|こんごうひ}に{従|したが}って{薄|うす}める{方法|ほうほう}、そして{日常|にちじょう}と{化学|かがく}での{濃度|のうど}の{表|あらわ}し{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur stark en lösning är, förstå procent, promille och mol, och följa ett blandningsförhållande eller en dosering.",
+ "descriptionJa": "{溶液|ようえき}の{濃|こ}さを{説明|せつめい}し、パーセント、パーミル、モルを{理解|りかい}し、{混合比|こんごうひ}や{使用量|しようりょう}に{従|したが}えるようになります。",
  "categoryId": "R06-A04-T04",
  "tags": [
   "kemi",
   "lösningar"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.salter"
+ ],
  "related": [],
  "recommendedOrder": 3410.6173,
  "words": [
@@ -58,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Saft och socker",
+  "titleSv": "Hur stark är en lösning?",
   "paragraphs": [
-   "Anna gör saft av svarta vinbär. Hon häller socker i den varma saften och rör om. Sockret löser sig, och snart syns det inte längre. – Nu har vi en lösning, säger hennes son Simon, som läser kemi. Socker är lösligt i vatten.",
-   "Simon vill se hur mycket socker som kan lösa sig. Han tar ett glas kallt vatten och häller i en sked socker i taget. Till slut löser sig inte sockret längre, utan blir kvar på botten. – Nu är lösningen mättad, säger han. I varmt vatten löser sig mer socker.",
-   "Saften som Anna har gjort är koncentrerad. Koncentrationen av socker är mycket hög. Man dricker den utspädd med vatten. På flaskan skriver Anna blandningsförhållandet: 1 del saft och 4 delar vatten. Med 1 deciliter saft blir det alltså 5 deciliter dryck.",
-   "Koncentration finns överallt i vardagen. På tvättmedlet står doseringen, så att man inte tar för mycket. När man talar om alkohol i blodet använder man promille. I kemi på gymnasiet räknar Simon koncentration i mol per liter.",
-   "Till sist blandar Simon jord i vatten. Vattnet blir grumligt, och efter en stund sjunker jorden till botten. – Det här är ingen lösning, säger han. Jorden har inte löst sig. Men saltvatten är en lösning, för saltet har löst sig och syns inte."
+   "När ett ämne har löst sig i en vätska har man fått en lösning. Saltvatten är ett bra exempel: saltet syns inte längre, men det finns kvar i vattnet. För att beskriva en lösning behöver man veta hur mycket av ämnet som finns i den. Det kallas koncentration.",
+   "Koncentrationen kan anges på flera sätt. I vardagen använder man ofta procent, alltså hundradelar. För mindre mängder används promille, som betyder tusendelar. Havsvatten har ungefär 35 promille salt, och polisen mäter hur många promille alkohol en bilförare har i blodet. I kemi anger man oftast koncentrationen i mol per liter. En mol är ett bestämt antal partiklar, ungefär 6 · 10²³.",
+   "En koncentrerad lösning innehåller mycket av ämnet och lite vatten. Koncentrerad saft och koncentrerat tvättmedel är starka, så man behöver bara lite. Om man häller i vatten blir lösningen utspädd. Mängden ämne är densamma, men den fördelar sig i mer vätska, och koncentrationen blir lägre.",
+   "Därför står det ofta ett blandningsförhållande på flaskan, till exempel 1:4. Det betyder en del saft och fyra delar vatten. På ett tvättmedel står i stället en dosering, alltså hur mycket man ska ta till en tvätt. Tar man för mycket blir det inte renare, men det blir sämre för miljön.",
+   "Vissa lösningar har en särskild uppgift. En buffertlösning håller pH-värdet stabilt, även om man tillsätter lite syra eller bas. Blodet är en sådan lösning. Hos en frisk människa ligger pH-värdet nästan alltid mellan 7,35 och 7,45, och det är viktigt för att kroppen ska fungera."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör sockret när Anna rör om i saften?",
+    "promptSv": "Vad betyder promille?",
     "options": [
-     "Det löser sig",
-     "Det blir kvar på botten",
-     "Det blir grumligt",
-     "Det blir salt"
+     "Tusendelar",
+     "Hundradelar",
+     "Gram per liter",
+     "Mol per liter"
     ],
     "correctIndex": 0,
-    "explanationSv": "Sockret löser sig, och snart syns det inte längre.",
-    "explanationJa": "{砂糖|さとう}は{溶|と}けて{見|み}えなくなります。"
+    "explanationSv": "För mindre mängder används promille, som betyder tusendelar.",
+    "explanationJa": "パーミルは1000{分|ぶん}の1を{表|あらわ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "När säger Simon att lösningen är mättad?",
-    "options": [
-     "När vattnet blir varmt",
-     "När sockret inte löser sig längre",
-     "När han har hällt i en sked",
-     "När saften är röd"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Till slut löser sig inte sockret längre, utan blir kvar på botten. – Nu är lösningen mättad.",
-    "explanationJa": "{砂糖|さとう}がもう{溶|と}けずに{底|そこ}に{残|のこ}ったときです。"
+    "focus": "detail",
+    "statementSv": "När man späder ut en lösning blir det mindre av ämnet i den.",
+    "correct": false,
+    "explanationSv": "Mängden ämne är densamma, men den fördelar sig i mer vätska, och koncentrationen blir lägre.",
+    "explanationJa": "{薄|うす}めても{物質|ぶっしつ}の{量|りょう}は{同|おな}じです。{液体|えきたい}が{増|ふ}えるので{濃度|のうど}が{下|さ}がります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "inference",
-    "promptSv": "Hur mycket dryck blir det av 2 deciliter saft med Annas blandningsförhållande?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Läs … på förpackningen innan du tvättar.”",
     "options": [
-     "5 deciliter",
-     "8 deciliter",
-     "6 deciliter",
-     "10 deciliter"
+     "promillen",
+     "buffertlösningen",
+     "doseringen",
+     "molen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "1 del saft och 4 delar vatten.",
-    "explanationJa": "２デシリットルのシロップに８デシリットルの{水|みず}で、１０デシリットルになります。"
+    "correctIndex": 2,
+    "explanationSv": "På ett tvättmedel står i stället en dosering, alltså hur mycket man ska ta till en tvätt.",
+    "explanationJa": "{洗剤|せんざい}の{包装|ほうそう}には{使用量|しようりょう}が{書|か}いてあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "När man talar om alkohol i blodet använder man promille.",
-    "correct": true,
-    "explanationSv": "När man talar om alkohol i blodet använder man promille.",
-    "explanationJa": "{血中|けっちゅう}アルコールにはパーミルを{使|つか}います。"
+    "focus": "inference",
+    "promptSv": "Du har saft med blandningsförhållandet 1:4 och tar 1 dl saft. Hur mycket vatten behöver du?",
+    "options": [
+     "1 dl",
+     "5 dl",
+     "2 dl",
+     "4 dl"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det betyder en del saft och fyra delar vatten.",
+    "explanationJa": "1:4は、シロップ1に{対|たい}して{水|みず}4という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Vattnet med jord är en lösning, eftersom jorden har löst sig.",
+    "focus": "inference",
+    "statementSv": "Blodets pH-värde ändras mycket när vi äter sur mat.",
     "correct": false,
-    "explanationSv": "– Det här är ingen lösning, säger han. Jorden har inte löst sig.",
-    "explanationJa": "{土|つち}は{溶|と}けていないので、{溶液|ようえき}ではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En mättad lösning kan inte lösa mer av ämnet vid en viss temperatur. Socker och de flesta salter löser sig bättre i varmt än i kallt vatten.",
-    "source": "Nationalencyklopedin, uppslaget ”löslighet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige är gränsen för rattfylleri 0,2 promille alkohol i blodet. Havsvatten har i genomsnitt en salthalt på cirka 35 promille.",
-    "source": "Lag (1951:649) om straff för vissa trafikbrott, 4 §; Nationalencyklopedin, uppslaget ”havsvatten”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En mol är 6,022 140 76 · 10²³ partiklar (Avogadros konstant, exakt sedan 2019). I gymnasiekemin anges koncentration ofta i mol/dm³, alltså mol per liter.",
-    "source": "BIPM, SI-broschyren (9:e upplagan, 2019)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Hos en frisk människa ligger pH-värdet nästan alltid mellan 7,35 och 7,45, och det är viktigt för att kroppen ska fungera.",
+    "explanationJa": "{血液|けつえき}は{緩衝液|かんしょうえき}なので、pH{値|ち}はほとんど{変|か}わりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lösningar och koncentration i köket och i vardagen.",
+  "scenarioSv": "Ni pratar om lösningar och koncentration i vardagen.",
   "discussionPoints": [
-   "Vilka saker löser du i vatten när du lagar mat?",
-   "Hur späder du ut saft eller koncentrerat rengöringsmedel?",
-   "Läser du doseringen på tvättmedlet?",
-   "Hur mycket alkohol får man ha i blodet när man kör bil i Japan?"
+   "Hur starkt blandar du saft eller kaffe?",
+   "Läser du doseringen på tvättmedel och rengöringsmedel? Varför?",
+   "Vilka regler om alkohol och bilkörning finns i Japan?",
+   "Var i vardagen möter du procent och promille?"
   ]
  },
  "standard": 2
