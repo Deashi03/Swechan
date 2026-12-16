@@ -1,18 +1,21 @@
 {
  "id": "m.linser-och-speglar",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Linser och speglar",
- "titleJa": "レンズと{鏡|かがみ}",
- "descriptionSv": "Lär dig skillnaden mellan samlingslinser och spridningslinser och mellan konvexa och konkava speglar, och förstå varför närsynta och långsynta behöver olika glasögon.",
- "descriptionJa": "{凸|とつ}レンズと{凹|おう}レンズ、{凸面鏡|とつめんきょう}と{凹面鏡|おうめんきょう}の{違|ちが}いを{学|まな}び、{近視|きんし}の{人|ひと}と{遠視|えんし}の{人|ひと}がなぜ{違|ちが}う{眼鏡|めがね}を{必要|ひつよう}とするのかを{理解|りかい}します。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Linser och totalreflektion",
+ "titleJa": "レンズと{全反射|ぜんはんしゃ}",
+ "descriptionSv": "Lär dig förklara hur olika linser böjer ljuset och hur totalreflektion och luftspegling uppstår.",
+ "descriptionJa": "さまざまなレンズが{光|ひかり}をどう{曲|ま}げるか、そして{全反射|ぜんはんしゃ}や{蜃気楼|しんきろう}がどのように{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T03",
  "tags": [
+  "natur",
   "fysik",
   "optik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.brytning"
+ ],
  "related": [],
  "recommendedOrder": 3310.5223,
  "words": [
@@ -58,113 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hos optikern",
+  "titleSv": "Ljusets vägar genom glas och luft",
   "paragraphs": [
-   "Aiko har svårt att läsa skyltarna på bussen. Allt som är långt bort ser suddigt ut. Hon går till en optiker. Optikern testar hennes ögon och säger: – Du är närsynt. Ditt öga samlar ljuset lite för tidigt, framför den plats där bilden ska bli skarp.",
-   "Optikern visar två sorters linser. En samlingslins är konvex. Den är tjockast i mitten och samlar ljuset i en brännpunkt. En spridningslins är konkav. Den är tunnast i mitten och sprider ut ljuset. – Den som är närsynt behöver spridningslinser, säger optikern. Om man är långsynt behöver man i stället samlingslinser.",
-   "Aiko får välja mellan glasögon och kontaktlinser. Hon väljer glasögon. Sedan får hon prova en samlingslins som förstorar texten i en bok. När hon håller linsen långt från boken blir bilden plötsligt liten och upp och ner. Linsen kan alltså både förstora och förminska.",
-   "På väg hem tänker Aiko på speglar. En vanlig spegel gör bilden spegelvänd. I bilen tittar Erik, hennes man, i backspegeln. Vid ett hörn sitter en stor trafikspegel. Den är konvex, så man ser mycket av gatan, men bilarna ser mindre ut.",
-   "Hemma har Aiko en liten konkav spegel i badrummet. När hon står nära spegeln ser hon sitt ansikte större. Nästa vecka får hon sina nya glasögon, och då blir skyltarna på bussen skarpa igen."
+   "En lins är en bit glas eller plast som böjer ljuset. Det finns två huvudsorter. En samlingslins är konvex: den buktar utåt och är tjockast i mitten. Ljusstrålar som går igenom den samlas i en punkt, brännpunkten. Om man samlar solljus i brännpunkten kan ett papper bli så varmt att det börjar brinna.",
+   "En spridningslins är i stället konkav. Den buktar inåt, är tunnast i mitten och sprider ut ljuset. Saker som man ser genom den ser mindre ut. Den som är närsynt har spridningslinser i sina glasögon, och den som är långsynt har samlingslinser. Också linsen i ögat är en samlingslins.",
+   "När ljus går från glas eller vatten ut i luft, ändrar det riktning. Om ljuset kommer tillräckligt snett mot ytan, kommer inget ljus ut alls. Allt kastas tillbaka, och det kallas totalreflektion. Därför kan vattenytan se ut som en spegel om man tittar upp från under vattnet. Totalreflektion är också en del av förklaringen till att diamanter glittrar.",
+   "Totalreflektion används i optiska fibrer, tunna trådar av glas som är tunnare än ett hårstrå. Ljuset kan inte komma ut ur tråden, utan går långa sträckor inne i den. På så sätt skickas internet mellan städer och länder.",
+   "Luft kan också böja ljus. En varm sommardag är luften närmast vägen mycket varmare än luften ovanför. Ljuset från himlen böjs då upp mot ögat, och det ser ut som om det ligger vatten på vägen. Det kallas luftspegling."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför går Aiko till optikern?",
+    "promptSv": "Var samlas ljuset efter en samlingslins?",
     "options": [
-     "Hon har ont i huvudet",
-     "Allt som är långt bort ser suddigt ut",
-     "Hon vill köpa en ny spegel",
-     "Hon har tappat sina glasögon"
+     "I mitten av linsen",
+     "Vid kanterna av linsen",
+     "Framför linsen",
+     "I brännpunkten"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Allt som är långt bort ser suddigt ut. Hon går till en optiker.",
-    "explanationJa": "{遠|とお}くのものがぼやけて{見|み}えるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Ljusstrålar som går igenom den samlas i en punkt, brännpunkten.",
+    "explanationJa": "{凸|とつ}レンズを{通|とお}った{光|ひかり}は、{焦点|しょうてん}という{一点|いってん}に{集|あつ}まります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur ser en spridningslins ut?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en lins är konkav?",
     "options": [
-     "Den är tjockast i mitten",
+     "Den buktar inåt och är tunnast i mitten",
+     "Den buktar utåt och är tjockast i mitten",
      "Den är helt platt",
-     "Den är rund som en boll",
-     "Den är tunnast i mitten"
+     "Den samlar ljuset i en punkt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En spridningslins är konkav. Den är tunnast i mitten …",
-    "explanationJa": "{凹|おう}レンズは{真|ま}ん{中|なか}がいちばん{薄|うす}いです。"
+    "correctIndex": 0,
+    "explanationSv": "Den buktar inåt, är tunnast i mitten och sprider ut ljuset.",
+    "explanationJa": "{凹|おう}レンズは{内側|うちがわ}にへこんでいて、{真|ま}ん{中|なか}がいちばん{薄|うす}く、{光|ひかり}を{広|ひろ}げます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vilka linser behöver den som är långsynt?",
-    "options": [
-     "Spridningslinser",
-     "Inga linser alls",
-     "Samlingslinser",
-     "Linser med färg"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Om man är långsynt behöver man i stället samlingslinser.",
-    "explanationJa": "{遠視|えんし}の{人|ひと}には{凸|とつ}レンズが{必要|ひつよう}です。"
+    "focus": "detail",
+    "statementSv": "Den som är närsynt har samlingslinser i sina glasögon.",
+    "correct": false,
+    "explanationSv": "Den som är närsynt har spridningslinser i sina glasögon, och den som är långsynt har samlingslinser.",
+    "explanationJa": "{近視|きんし}の{人|ひと}の{眼鏡|めがね}には{凹|おう}レンズが{入|はい}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Trafikspegeln vid hörnet är konvex.",
-    "correct": true,
-    "explanationSv": "Vid ett hörn sitter en stor trafikspegel. Den är konvex …",
-    "explanationJa": "カーブミラーは{凸面鏡|とつめんきょう}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "En samlingslins kan bara göra saker större.",
-    "correct": false,
-    "explanationSv": "Linsen kan alltså både förstora och förminska.",
-    "explanationJa": "{凸|とつ}レンズは{拡大|かくだい}も{縮小|しゅくしょう}もできます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En samlingslins (konvex) samlar parallellt ljus i brännpunkten; en spridningslins (konkav) sprider ut ljuset.",
-    "source": "Nationalencyklopedin, uppslaget ”lins”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Utan totalreflektion skulle ljuset komma ut ur en optisk fiber.",
+    "correct": true,
+    "explanationSv": "Totalreflektion används i optiska fibrer, tunna trådar av glas som är tunnare än ett hårstrå.",
+    "explanationJa": "{光|ひかり}ファイバーでは{全反射|ぜんはんしゃ}のおかげで{光|ひかり}が{外|そと}に{出|で}ません。"
    },
    {
-    "text": "Närsynthet rättas med spridningslinser och långsynthet med samlingslinser.",
-    "source": "Nationalencyklopedin, uppslagen ”närsynthet” och ”översynthet”; 1177 Vårdguiden",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En samlingslins förstorar när föremålet är nära (innanför brännpunkten) och ger en liten, omvänd bild när föremålet är långt bort.",
-    "source": "Nationalencyklopedin, uppslaget ”lins”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En konvex spegel visar ett stort område men gör bilden mindre; en konkav spegel förstorar när man står nära.",
-    "source": "Nationalencyklopedin, uppslaget ”spegel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad ser man vid en luftspegling på en varm väg?",
+    "options": [
+     "En regnbåge över vägen",
+     "Snö på vägen",
+     "Det ser ut som om det ligger vatten på vägen",
+     "Två solar på himlen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ljuset från himlen böjs då upp mot ögat, och det ser ut som om det ligger vatten på vägen.",
+    "explanationJa": "{空|そら}からの{光|ひかり}が{曲|ま}がって{目|め}に{届|とど}き、{道路|どうろ}に{水|みず}があるように{見|み}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om linser, speglar och om att se bra.",
+  "scenarioSv": "Ni pratar om ljus, glasögon och optik i vardagen.",
   "discussionPoints": [
-   "Har du glasögon eller kontaktlinser, eller känner du någon som har det?",
-   "Är du närsynt, långsynt eller ser du bra?",
-   "Var har du sett en trafikspegel eller en konkav spegel?",
-   "Varför tror du att trafikspeglar är konvexa?"
+   "Använder du glasögon eller linser? Är du närsynt eller långsynt?",
+   "Har du sett en luftspegling någon gång? Var?",
+   "Har ni internet via optisk fiber där du bor?",
+   "Var i vardagen ser du saker som glittrar i ljuset?"
   ]
  },
  "standard": 2
