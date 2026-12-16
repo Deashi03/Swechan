@@ -1,19 +1,20 @@
 {
  "id": "m.fonster-och-dorrar",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Fönster och dörrar",
- "titleJa": "{窓|まど}とドア",
- "descriptionSv": "Hur fönster och dörrar är uppbyggda och vad delarna heter, hur man håller värmen inne och vad som gör en ytterdörr säker.",
- "descriptionJa": "{窓|まど}とドアのしくみと{各部分|かくぶぶん}の{名前|なまえ}、{熱|ねつ}を{逃|に}がさない{方法|ほうほう}、そして{安全|あんぜん}な{玄関|げんかん}ドアの{条件|じょうけん}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "En vägg som håller värmen",
+ "titleJa": "{熱|ねつ}を{逃|に}がさない{壁|かべ}",
+ "descriptionSv": "Lär dig förklara hur en vägg i ett svenskt hus är byggd i lager, vad varje lager gör och var värmen lättast går ut.",
+ "descriptionJa": "スウェーデンの{家|いえ}の{壁|かべ}がどのような{層|そう}でできているか、それぞれの{層|そう}の{役割|やくわり}、そして{熱|ねつ}がどこから{逃|に}げやすいかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T01",
  "tags": [
-  "bygg",
-  "hus",
-  "teknik"
+  "byggteknik",
+  "isolering"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.fasad-och-isolering"
+ ],
  "related": [],
  "recommendedOrder": 4110.602800000001,
  "words": [
@@ -59,87 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Nya fönster och en ny dörr",
+  "titleSv": "Väggens lager",
   "paragraphs": [
-   "Karin bor i ett radhus i Linköping. Fönstren är gamla, och det drar kallt från dem på vintern. Hon bestämmer sig för att byta alla fönster och ytterdörren.",
-   "En hantverkare, Markus, mäter fönstren. – Karmarna är dåliga längst ner, säger han. Vi byter hela fönstret, inte bara fönsterbågarna. De nya fönstren har tre rutor, alltså treglasfönster. De släpper inte ut lika mycket värme.",
-   "Markus tar bort de gamla fönstren och sätter in de nya. På utsidan sätter han nya fönsterbleck, så att regnvattnet inte rinner in i väggen. Inne sätter han tillbaka Karins gamla fönsterbrädor, och han kontrollerar att tätningslisten är hel.",
-   "Sedan är det dörrens tur. Karin har valt en säkerhetsdörr med två lås. Den nya dörren har starka gångjärn, ett titthål och ett brevinkast. Markus tar också bort den höga tröskeln, så att det blir lättare att komma in med barnvagn.",
-   "När allt är klart är det tyst och varmt i huset. – Nästa år vill jag glasa in uteplatsen, säger Karin. Då kan jag sitta där och läsa även i april."
+   "I ett land där vintern är lång och kall är det viktigt att husen håller värmen. Det gör man med isolering, alltså material som gör att värmen inte går igenom väggen så lätt. Bra isolering innehåller mycket luft, eftersom stilla luft leder värme dåligt.",
+   "Det vanligaste materialet i svenska hus är mineralull, som är gjord av sten eller glas. Den är mjuk och läggs mellan reglarna i väggen eller på vinden. Cellplast är en lätt plast med små bubblor av luft. Den säljs i hårda skivor och används ofta under golv och mot marken, där mineralull skulle bli blöt.",
+   "En vägg har flera lager, och varje lager har sin uppgift. Längst in, under gipsskivan, sitter en ångspärr av plast. Den stoppar den fuktiga luften inifrån huset, så att den inte kommer in i den kalla isoleringen. Utanför isoleringen sitter ett vindskydd, som stoppar kall vind men släpper ut fukt. Mellan vindskyddet och fasaden finns en luftspalt, där luft kan röra sig och väggen kan torka.",
+   "Även en bra vägg har svaga ställen. En köldbrygga är ett ställe där värmen lätt går ut, till exempel där en bit metall eller betong går genom väggen. Runt fönster och runt en dörr finns det ofta köldbryggor. Därför fyller man mellanrummet mellan karmen och väggen med isolering.",
+   "Många hus som byggdes på 1960- och 1970-talen har för lite isolering. Då kan man tilläggsisolera, alltså lägga på ett extra lager. Det är ofta klokt att göra det när fasaden ändå ska bytas. Huset behöver sedan mindre energi för att vara varmt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför vill Karin byta fönstren?",
+    "promptSv": "Var sitter ångspärren?",
     "options": [
-     "De är för små",
-     "Hon vill ha en annan färg",
-     "Ett fönster har gått sönder",
-     "De är gamla, och det drar kallt från dem"
+     "Utanför isoleringen",
+     "Längst in, under gipsskivan",
+     "I luftspalten",
+     "Mellan karmen och väggen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Fönstren är gamla, och det drar kallt från dem på vintern.",
-    "explanationJa": "{窓|まど}が{古|ふる}く、{冬|ふゆ}にすき{間|ま}{風|かぜ}が{入|はい}るからです。"
+    "correctIndex": 1,
+    "explanationSv": "Längst in, under gipsskivan, sitter en ångspärr av plast.",
+    "explanationJa": "{防湿|ぼうしつ}シートは、いちばん{内側|うちがわ}の{石膏|せっこう}ボードの{下|した}にあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför byter Markus hela fönstret och inte bara bågarna?",
-    "options": [
-     "Bågarna är för tunga",
-     "Glaset är för tjockt",
-     "Karmarna är dåliga längst ner",
-     "Karin vill ha större fönster"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "– Karmarna är dåliga längst ner, säger han.",
-    "explanationJa": "{窓枠|まどわく}の{下|した}の{部分|ぶぶん}が{傷|いた}んでいるからです。"
+    "focus": "detail",
+    "statementSv": "Cellplast används ofta mot marken, där mineralull skulle bli blöt.",
+    "correct": true,
+    "explanationSv": "Den säljs i hårda skivor och används ofta under golv och mot marken, där mineralull skulle bli blöt.",
+    "explanationJa": "{発泡|はっぽう}プラスチックは{硬|かた}い{板|いた}で、{鉱物繊維|こうぶつせんい}の{断熱材|だんねつざい}がぬれてしまう{床下|ゆかした}や{地面|じめん}に{接|せっ}する{部分|ぶぶん}によく{使|つか}われます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör fönsterblecken?",
+    "promptSv": "Vilket ord passar? Huset har för lite isolering, så vi ska … det.",
     "options": [
-     "De gör att regnvatten inte rinner in i väggen",
-     "De håller fönstret stängt",
-     "De gör rummet ljusare",
-     "De ger plats för blommor"
+     "måla om",
+     "stötta",
+     "tilläggsisolera",
+     "lackera"
     ],
-    "correctIndex": 0,
-    "explanationSv": "På utsidan sätter han nya fönsterbleck, så att regnvattnet inte rinner in i väggen.",
-    "explanationJa": "{水切|みずき}りは、{雨水|あまみず}が{壁|かべ}にしみ{込|こ}まないようにします。"
+    "correctIndex": 2,
+    "explanationSv": "Då kan man tilläggsisolera, alltså lägga på ett extra lager.",
+    "explanationJa": "「tilläggsisolera」は、{断熱材|だんねつざい}をもう{一層|いっそう}{足|た}すことです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den nya ytterdörren har ett titthål.",
-    "correct": true,
-    "explanationSv": "Den nya dörren har starka gångjärn, ett titthål och ett brevinkast.",
-    "explanationJa": "{新|あたら}しいドアにはのぞき{穴|あな}があります。"
+    "focus": "inference",
+    "statementSv": "Vindskyddet ska stoppa all fukt, så att den stannar i väggen.",
+    "correct": false,
+    "explanationSv": "Utanför isoleringen sitter ett vindskydd, som stoppar kall vind men släpper ut fukt.",
+    "explanationJa": "{防風|ぼうふう}シートは{冷|つめ}たい{風|かぜ}を{止|と}めますが、{湿気|しっけ}は{外|そと}に{出|だ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den höga tröskeln finns kvar när dörren är bytt.",
-    "correct": false,
-    "explanationSv": "Markus tar också bort den höga tröskeln, så att det blir lättare att komma in med barnvagn.",
-    "explanationJa": "{高|たか}い{敷居|しきい}は{取|と}り{除|のぞ}かれます。"
+    "promptSv": "Varför kan väggen kännas kall nära ett fönster?",
+    "options": [
+     "Där finns ingen ångspärr",
+     "Där finns för mycket luft",
+     "Där finns ofta köldbryggor",
+     "Där är karmen gjord av cellplast"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Runt fönster och runt en dörr finns det ofta köldbryggor.",
+    "explanationJa": "{窓|まど}やドアのまわりには{熱橋|ねっきょう}が{多|おお}く、{熱|ねつ}が{逃|に}げやすいからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fönster, dörrar och om att känna sig trygg hemma.",
+  "scenarioSv": "Ni pratar om hur man håller värmen inne i olika länder.",
   "discussionPoints": [
-   "Hur ser fönstren ut där du bor?",
-   "Vad tycker du är viktigast med en ytterdörr?",
-   "Har du ett titthål i din dörr? Använder du det?",
-   "Skulle du vilja glasa in en balkong? Varför?"
+   "Hur varma är husen på vintern där du kommer ifrån?",
+   "Har du märkt någon skillnad mellan hus i Sverige och i Japan?",
+   "Var i din bostad känns det kallt på vintern?",
+   "Tycker du att staten ska hjälpa människor att tilläggsisolera sina hus?"
   ]
  },
  "standard": 2
