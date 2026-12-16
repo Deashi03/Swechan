@@ -1,19 +1,21 @@
 {
  "id": "m.skogsbruk",
  "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Skogsbruk",
- "titleJa": "{林業|りんぎょう}",
- "descriptionSv": "Du lär dig prata om hur skogen sköts och används i Sverige, från plantering och gallring till avverkning, och om skillnaden mellan kalhyggen och hyggesfritt skogsbruk.",
- "descriptionJa": "スウェーデンの{森|もり}の{手入|てい}れと{利用|りよう}のしかたを、{植林|しょくりん}や{間伐|かんばつ}から{伐採|ばっさい}まで{話|はな}せるようになり、{皆伐|かいばつ}と{皆伐|かいばつ}をしない{林業|りんぎょう}の{違|ちが}いもわかるようになります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Skog och vatten som resurser",
+ "titleJa": "{資源|しげん}としての{森|もり}と{水|みず}",
+ "descriptionSv": "Lär dig beskriva hur skogen brukas och blir till olika varor och energi, och förklara varför vatten kan bli en bristvara och hur man kan spara det.",
+ "descriptionJa": "{森|もり}がどのように{利用|りよう}され、さまざまな{製品|せいひん}やエネルギーになるかを{説明|せつめい}し、{水|みず}が{不足|ふそく}する{理由|りゆう}と{節水|せっすい}の{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
-  "natur",
   "miljö",
-  "skog"
+  "skog",
+  "vatten"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.miljogifter"
+ ],
  "related": [],
  "recommendedOrder": 2900.651,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Lenas skog",
+  "titleSv": "Två viktiga resurser",
   "paragraphs": [
-   "Lena är skogsägare i Dalarna. Hon har ärvt skogen efter sin morfar. Skogsbruk är ett långsiktigt arbete: en tall som man planterar i dag kan man avverka först om 80–100 år.",
-   "Förr tog man ner träden med yxa och motorsåg. Nu gör en skördare jobbet. Den tar ner trädet, tar bort grenarna och delar stammen. Efteråt blir det ett kalhygge, där bara stubbar och några träd står kvar.",
-   "Träet sorteras. Tjocka stockar blir timmer och körs till sågverket, där de blir virke. Tunnare träd blir massaved och går till pappersbruket. Grenar och toppar kan bli biobränsle.",
-   "Enligt lagen måste Lena se till att ny skog växer upp när hon har avverkat skogen. Därför återplanterar hon med små plantor. När träden har vuxit en tid gör hon den första gallringen, så att de bästa träden får mer ljus.",
-   "I en del av skogen har Lena hyggesfritt skogsbruk. Där tar hon bara ut några träd i taget och sparar gamla lövträd. – Skogen ska ge pengar, men den ska också vara ett hem för djur och växter, säger hon."
+   "Skog och vatten är två av Sveriges viktigaste naturresurser. Skogen täcker ungefär två tredjedelar av landet. Vatten har vi också mycket av, men det finns inte alltid där och när vi behöver det.",
+   "Skogsbruk är arbetet med att plantera, ta hand om och hugga ner skog. Ungefär hälften av skogen ägs av privatpersoner. En skogsägare kan till exempel vara en familj som har haft samma skog i flera generationer. Förr tog man ner varje träd för hand med yxa och såg. Sedan kom motorsågen, och i dag är det oftast stora maskiner som avverkar skogen.",
+   "Träet säljs sedan till industrin, som förädlar det. Av stammen blir det plankor och hus, av tunnare träd blir det papper. Grenar, bark och sågspån kan bli bioenergi, som värmer upp hus genom fjärrvärme.",
+   "Vatten verkar finnas överallt i Sverige, men under torra somrar kan det bli knapphet. På flera platser, särskilt på Öland och Gotland, har grundvattennivån då blivit mycket låg. Brunnar har torkat ut, och kommunerna har bett invånarna att inte vattna sina trädgårdar.",
+   "Det finns enkla sätt att spara vatten. Många sätter en regntunna under stupröret och vattnar med regnvatten. Bönder och den som odlar grönsaker kan använda droppbevattning. Då rinner vattnet ut droppe för droppe nära varje växt, och mindre vatten försvinner i luften eller rinner bort."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur har Lena fått sin skog?",
+    "promptSv": "Vem äger ungefär hälften av skogen i Sverige?",
     "options": [
-     "Hon har köpt den av staten",
-     "Hon har ärvt den efter sin morfar",
-     "Hon arbetar på ett sågverk",
-     "Hon fick den av kommunen"
+     "Privatpersoner",
+     "Staten",
+     "Kommunerna",
+     "Pappersbruken"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hon har ärvt skogen efter sin morfar.",
-    "explanationJa": "{母方|ははかた}の{祖父|そふ}から{相続|そうぞく}したからです。"
+    "correctIndex": 0,
+    "explanationSv": "Ungefär hälften av skogen ägs av privatpersoner.",
+    "explanationJa": "スウェーデンの{森|もり}のおよそ{半分|はんぶん}は{個人|こじん}が{所有|しょゆう}しています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör en skördare?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att industrin förädlar träet?",
     "options": [
      "Den planterar nya träd",
-     "Den gör papper av trä",
-     "Den tar ner träd och delar stammen",
-     "Den kör timmer till sågverket"
+     "Den eldar upp allt trä",
+     "Den säljer träet till andra länder",
+     "Den gör om träet till något som är mer värt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den tar ner trädet, tar bort grenarna och delar stammen.",
-    "explanationJa": "{木|き}を{切|き}り{倒|たお}し、{枝|えだ}を{払|はら}って{幹|みき}を{切|き}り{分|わ}けます。"
+    "correctIndex": 3,
+    "explanationSv": "Av stammen blir det plankor och hus, av tunnare träd blir det papper.",
+    "explanationJa": "{幹|みき}は{板|いた}や{家|いえ}に、{細|ほそ}い{木|き}は{紙|かみ}になります。{原料|げんりょう}をより{価値|かち}のあるものにすることです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vart går massaveden?",
-    "options": [
-     "Till sågverket",
-     "Till pappersbruket",
-     "Till kalhygget",
-     "Till gruvan"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Tunnare träd blir massaved och går till pappersbruket.",
-    "explanationJa": "{製紙工場|せいしこうじょう}へ{行|い}きます。"
+    "focus": "detail",
+    "statementSv": "Grenar och bark från skogen kan användas för att värma upp hus.",
+    "correct": true,
+    "explanationSv": "Grenar, bark och sågspån kan bli bioenergi, som värmer upp hus genom fjärrvärme.",
+    "explanationJa": "{枝|えだ}や{樹皮|じゅひ}、おがくずはバイオエネルギーになり、{地域暖房|ちいきだんぼう}で{家|いえ}を{暖|あたた}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "cause",
-    "statementSv": "Lena gallrar skogen så att de bästa träden får mer ljus.",
-    "correct": true,
-    "explanationSv": "… gör hon den första gallringen, så att de bästa träden får mer ljus.",
-    "explanationJa": "いちばんよい{木|き}にもっと{光|ひかり}が{当|あ}たるようにするためです。"
+    "focus": "inference",
+    "statementSv": "I Sverige finns det alltid tillräckligt med vatten överallt.",
+    "correct": false,
+    "explanationSv": "Vatten verkar finnas överallt i Sverige, men under torra somrar kan det bli knapphet.",
+    "explanationJa": "{乾燥|かんそう}した{夏|なつ}には、スウェーデンでも{水|みず}が{不足|ふそく}することがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lena tycker att skogen bara är till för att ge pengar.",
-    "correct": false,
-    "explanationSv": "– Skogen ska ge pengar, men den ska också vara ett hem för djur och växter …",
-    "explanationJa": "お{金|かね}だけでなく、{動植物|どうしょくぶつ}のすみかでもあるべきだと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ungefär hälften av Sveriges produktiva skogsmark ägs av enskilda personer, drygt 300 000 skogsägare; resten ägs främst av skogsbolag och staten.",
-    "source": "Skogsstyrelsen, Fastighets- och ägarstruktur i skogsbruket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Enligt skogsvårdslagen måste skogsägaren se till att ny skog kommer upp efter avverkning, och avverkning av mer än en halv hektar ska anmälas till Skogsstyrelsen.",
-    "source": "Skogsvårdslagen (1979:429); Skogsstyrelsen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I Sverige är omloppstiden för gran och tall ofta 60–120 år, beroende på var i landet skogen växer.",
-    "source": "Skogsstyrelsen; Sveriges lantbruksuniversitet (SLU)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför sparar man vatten med droppbevattning?",
+    "options": [
+     "Vattnet kommer bara där växterna behöver det",
+     "Vattnet blir varmare",
+     "Man behöver ingen slang",
+     "Växterna får mer regnvatten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då rinner vattnet ut droppe för droppe nära varje växt, och mindre vatten försvinner i luften eller rinner bort.",
+    "explanationJa": "{水|みず}が{植物|しょくぶつ}のすぐそばに{一滴|いってき}ずつ{出|で}るので、{空気|くうき}に{消|き}えたり{流|なが}れたりする{水|みず}が{少|すく}なくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skogen och om hur den används.",
+  "scenarioSv": "Ni pratar om skog och vatten som resurser i Sverige och i Japan.",
   "discussionPoints": [
-   "Finns det mycket skog där du kommer ifrån? Hur används den?",
-   "Vad tycker du om kalhyggen?",
-   "Vilka saker hemma hos dig är gjorda av trä eller papper?",
-   "Är hyggesfritt skogsbruk en bra idé? Varför?"
+   "Finns det mycket skog där du kommer ifrån? Vem äger den?",
+   "Har du någon gång behövt spara vatten?",
+   "Vad tycker du är viktigast: att skogen ger pengar eller att den får stå kvar?",
+   "Skulle du vilja ha en regntunna? Vad skulle du använda vattnet till?"
   ]
  },
  "standard": 2
