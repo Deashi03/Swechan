@@ -1,19 +1,20 @@
 {
  "id": "m.databearbetning",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Databearbetning",
  "titleJa": "データ{処理|しょり}",
- "descriptionSv": "Hur man beskriver arbetet med data från insamling till resultat: att föra in, byta format, räkna ihop och skydda uppgifter, och hur man talar om data som delas öppet eller visas i samma stund som den skapas.",
- "descriptionJa": "{収集|しゅうしゅう}から{結果|けっか}まで、データを{扱|あつか}う{作業|さぎょう}を{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。データの{取|と}り{込|こ}み、{形式|けいしき}の{変換|へんかん}、{合計|ごうけい}、{情報|じょうほう}の{保護|ほご}、そして{公開|こうかい}されるデータや、{作|つく}られたその{瞬間|しゅんかん}に{表示|ひょうじ}されるデータについて{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva stegen när man bearbetar data, från att ta in den till att visa resultatet, och vad man måste tänka på när datan handlar om människor.",
+ "descriptionJa": "データを{取|と}り{込|こ}んでから{結果|けっか}を{示|しめ}すまでの{処理|しょり}の{手順|てじゅん}と、{人|ひと}についてのデータを{扱|あつか}うときに{気|き}をつけることを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T04",
  "tags": [
-  "programmering",
   "teknik",
-  "statistik"
+  "data"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.datakvalitet"
+ ],
  "related": [],
  "recommendedOrder": 3810.5182,
  "words": [
@@ -59,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Siffrorna om biblioteket",
+  "titleSv": "Från rådata till svar",
   "paragraphs": [
-   "Anders arbetar som analytiker på kommunen. Han ska ta reda på vad invånarna tycker om stadens bibliotek. Tre tusen personer har svarat på en enkät i en app. Nu har han all rådata i en stor fil.",
-   "Först importerar han filen till ett kalkylark. Vissa svar har kommit in som bilder, så han måste konvertera dem till text. Han filtrerar bort svar från personer som inte bor i kommunen. Sedan ska han slå ihop svaren från appen med svaren från papperslistorna på biblioteken.",
-   "Därefter grupperar han svaren efter ålder och stadsdel. Han summerar hur många som besöker biblioteket varje vecka och räknar ut ett medelvärde för hur nöjda de är. När han har bearbetat all data sammanställer han resultaten i en rapport.",
-   "Eftersom kommunen behandlar personuppgifter måste Anders vara noga. Han anonymiserar alla svar, så att ingen kan se vem som har svarat vad. Sedan exporterar han tabellerna och lägger dem på kommunens webbsida som öppna data. Det finns en lag om hur myndigheter ska dela sin data, och den gäller sedan 2022.",
-   "Nästa år ska antalet besökare räknas av en sensor i dörren och visas i realtid på webbsidan. – Då slipper jag sitta med kalkylarket hela hösten, säger Anders och skrattar."
+   "Data som man har samlat in går sällan att använda direkt. Först måste man bearbeta den, alltså räkna med den och ändra den så att den kan svara på en fråga. Det arbetet följer ofta samma steg.",
+   "Det första steget är att importera datan, till exempel svaren från en enkät, till ett kalkylark eller ett annat verktyg. Ibland kommer datan i fel format. Då måste man konvertera den, till exempel från bilder till text eller från datum skrivna på olika sätt till ett enda format.",
+   "Om datan handlar om människor, är det personuppgifter. Den som ska behandla personuppgifter måste följa dataskyddsförordningen. Ofta är det klokt att anonymisera datan tidigt. Man tar bort namn, adresser och personnummer, så att ingen kan se vem som har svarat vad.",
+   "Sedan kan man gruppera svaren, till exempel efter ålder eller efter var personerna bor. För varje grupp kan man summera eller räkna ut ett medelvärde. Då blir tusentals rader till en liten tabell som är lätt att läsa.",
+   "Till sist kan man exportera resultatet, till exempel som ett diagram till en rapport. En del data bearbetas inte i efterhand utan i realtid. Appen som visar var bussen är just nu är ett sådant exempel."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många personer har svarat på enkäten?",
+    "promptSv": "Vad gör man om datan kommer i fel format?",
     "options": [
-     "Tre tusen",
-     "Tre hundra",
-     "Trettio",
-     "Trettio tusen"
+     "Man konverterar den",
+     "Man exporterar den",
+     "Man summerar den",
+     "Man tar bort den"
     ],
     "correctIndex": 0,
-    "explanationSv": "Tre tusen personer har svarat på en enkät i en app.",
-    "explanationJa": "3000{人|にん}が{回答|かいとう}しました。"
+    "explanationSv": "Då måste man konvertera den, till exempel från bilder till text eller från datum skrivna på olika sätt till ett enda format.",
+    "explanationJa": "{形式|けいしき}が{違|ちが}うときは、データを{変換|へんかん}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför måste Anders konvertera några svar?",
-    "options": [
-     "De har kommit in som bilder",
-     "De är på engelska",
-     "De är för gamla",
-     "De saknar namn"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Vissa svar har kommit in som bilder, så han måste konvertera dem till text.",
-    "explanationJa": "{画像|がぞう}として{届|とど}いた{回答|かいとう}があったからです。"
+    "focus": "detail",
+    "statementSv": "När man anonymiserar data tar man bort namn och adresser.",
+    "correct": true,
+    "explanationSv": "Man tar bort namn, adresser och personnummer, så att ingen kan se vem som har svarat vad.",
+    "explanationJa": "{匿名化|とくめいか}では、{名前|なまえ}や{住所|じゅうしょ}、{個人番号|こじんばんごう}を{取|と}り{除|のぞ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Anders när han anonymiserar svaren?",
+    "promptSv": "Vad kallas det när man delar in svaren efter ålder?",
     "options": [
-     "Han gör så att ingen kan se vem som har svarat vad",
-     "Han räknar ut ett medelvärde",
-     "Han lägger svaren på webbsidan",
-     "Han tar bort alla svar från äldre personer"
+     "Att gruppera",
+     "Att importera",
+     "Att exportera",
+     "Att konvertera"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han anonymiserar alla svar, så att ingen kan se vem som har svarat vad.",
-    "explanationJa": "{誰|だれ}が{何|なに}と{答|こた}えたかわからないようにします。"
+    "explanationSv": "Sedan kan man gruppera svaren, till exempel efter ålder eller efter var personerna bor.",
+    "explanationJa": "{年齢|ねんれい}などによって{回答|かいとう}をまとめることを「gruppera（グループに{分|わ}ける）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Anders lägger tabellerna på kommunens webbsida som öppna data.",
-    "correct": true,
-    "explanationSv": "Sedan exporterar han tabellerna och lägger dem på kommunens webbsida som öppna data.",
-    "explanationJa": "{表|ひょう}を{自治体|じちたい}のウェブページにオープンデータとして{公開|こうかい}します。"
+    "focus": "inference",
+    "statementSv": "Dataskyddsförordningen gäller inte för svar från en enkät.",
+    "correct": false,
+    "explanationSv": "Om datan handlar om människor, är det personuppgifter. Den som ska behandla personuppgifter måste följa dataskyddsförordningen.",
+    "explanationJa": "アンケートの{回答|かいとう}も{人|ひと}についての{情報|じょうほう}なら、{一般|いっぱん}データ{保護規則|ほごきそく}が{適用|てきよう}されます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Anders tycker att det är roligt att arbeta med kalkylarket hela hösten.",
-    "correct": false,
-    "explanationSv": "– Då slipper jag sitta med kalkylarket hela hösten, säger Anders och skrattar.",
-    "explanationJa": "アンデシュは、{秋|あき}じゅう{表計算|ひょうけいさん}シートに{向|む}かわなくて{済|す}むことを{喜|よろこ}んでいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sedan 2022 finns en lag om hur myndigheter ska dela sin data som öppna data.",
-    "source": "Lag (2022:818) om den offentliga sektorns tillhandahållande av data, i kraft 1 augusti 2022",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "promptSv": "Varför visar bussappen data i realtid?",
+    "options": [
+     "Någon har anonymiserat datan",
+     "Man vill veta var bussen är just nu",
+     "Datan kommer från ett kalkylark",
+     "Den summerar alla resor"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Appen som visar var bussen är just nu är ett sådant exempel.",
+    "explanationJa": "バスが{今|いま}どこにいるかを{知|し}りたいので、リアルタイムで{表示|ひょうじ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur data samlas in, bearbetas och delas.",
+  "scenarioSv": "Ni pratar om hur ni själva arbetar med listor och siffror.",
   "discussionPoints": [
-   "Har du svarat på en enkät nyligen? Vad tror du händer med dina svar?",
+   "Använder du kalkylark? Till vad?",
    "Vilka appar använder du som visar något i realtid?",
-   "Tycker du att det är viktigt att uppgifter anonymiseras? Varför?",
-   "Vilka öppna data skulle du vilja att din kommun delade?"
+   "Vad tycker du att företag ska få göra med uppgifter om dig?",
+   "Har du svarat på en enkät nyligen? Tror du att svaren anonymiserades?"
   ]
  },
  "standard": 2
