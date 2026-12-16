@@ -1,19 +1,19 @@
 {
  "id": "m.transformatorer",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Transformatorer",
- "titleJa": "{変圧器|へんあつき}",
- "descriptionSv": "Du lär dig att berätta hur elen byter spänning på vägen från kraftverket till uttaget: vad som finns inne i en transformator, varför den brummar och blir varm, och vad nätadaptern till datorn gör.",
- "descriptionJa": "{発電所|はつでんしょ}からコンセントまでの{間|あいだ}に{電気|でんき}の{電圧|でんあつ}がどう{変|か}わるかを{説明|せつめい}できるようになります。{変圧器|へんあつき}の{中|なか}に{何|なに}があるのか、なぜブーンと{鳴|な}って{熱|あつ}くなるのか、パソコンのACアダプターが{何|なに}をしているのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Elens väg till hemmet",
+ "titleJa": "{電気|でんき}が{家|いえ}に{届|とど}くまで",
+ "descriptionSv": "Lär dig förklara hur elen transporteras från kraftverket till uttaget, varför spänningen ändras på vägen och hur man kan välja el som är bättre för miljön.",
+ "descriptionJa": "{電気|でんき}が{発電所|はつでんしょ}からコンセントまでどのように{運|はこ}ばれるか、なぜ{途中|とちゅう}で{電圧|でんあつ}を{変|か}えるか、{環境|かんきょう}によい{電気|でんき}をどう{選|えら}ぶかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T04",
  "tags": [
-  "el",
-  "energi",
-  "elnät"
+  "energi"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.energisystemets-miljopaverkan"
+ ],
  "related": [],
  "recommendedOrder": 3910.6154,
  "words": [
@@ -59,113 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Den gröna lådan på gatan",
+  "titleSv": "Från kraftverk till uttag",
   "paragraphs": [
-   "Kenji vill bli elektriker och går en utbildning i Västerås. En dag frågar läraren: – Varför brummar den gröna lådan på gatan utanför skolan? Ingen i klassen vet svaret. – Där inne står en transformator, säger läraren.",
-   "En transformator har en järnkärna och två spolar av koppartråd. När ström går fram och tillbaka i den första spolen bildas ett magnetfält i järnkärnan. Magnetfältet ger en spänning i den andra spolen. På det sättet kan transformatorn höja eller sänka spänningen.",
-   "Man transformerar elen flera gånger på vägen från kraftverket till hemmet. Spänningen höjs för att elen ska kunna skickas långt med liten energiförlust. Nära husen sänks den igen, så att man får 230 volt i uttagen.",
-   "Även hemma finns det små transformatorer. Kenji tittar på nätadaptern till sin bärbara dator. Den omvandlar strömmen från eluttaget så att datorn kan använda den. Adaptern ger datorn precis den effekt som den behöver. – Den blir varm när datorn laddas, säger han.",
-   "– Det är normalt, säger läraren. En transformator förlorar alltid lite energi, och den blir till värme. Stora transformatorer behöver därför kylning, ofta med olja. Om kylningen slutar fungera kan transformatorn bli överhettad. Och att transformatorn brummar beror på att järnkärnan vibrerar lite, hundra gånger per sekund."
+   "El som görs i ett kraftverk har ofta en lång väg, många mil, innan den kommer fram till ett hem. På vägen förlorar man alltid lite energi, som blir värme i ledningarna. Ju högre spänningen är, desto mindre energi försvinner. Därför använder man högspänning i de stora kraftledningarna.",
+   "Vid kraftverket finns en transformator som höjer spänningen. I stamnätet, de största ledningarna i Sverige, är spänningen 400 kilovolt. Närmare städerna transformerar man ner spänningen i flera steg, och till sist kommer lågspänning in i husen. I ett vanligt uttag hemma är spänningen 230 volt.",
+   "Transformatorer blir varma när de arbetar. Stora transformatorer behöver därför kylning, ofta med olja. Även hemma finns små apparater som ändrar strömmen. En nätadapter till datorn eller mobilen gör om strömmen från uttaget så att apparaten kan använda den, och därför känns den ibland varm.",
+   "När elen har kommit ut på nätet kan man inte se var den kommer ifrån. Därför finns ursprungsgarantier. De visar att en viss mängd el kommer från en viss källa, till exempel vind eller vatten. Ett elbolag som säljer el från vindkraft måste köpa lika många garantier som den el det säljer.",
+   "Den som vill göra ett bra val kan också välja miljömärkt el. Då har en organisation kontrollerat att elen kommer från förnybara källor och att den görs på ett sätt som är bättre för naturen. Sverige har som mål att vara klimatneutralt år 2045, och då behövs både ren el och ett elnät som räcker till."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står inne i den gröna lådan på gatan?",
+    "promptSv": "Hur hög är spänningen i stamnätet?",
     "options": [
-     "En transformator",
-     "Ett batteri",
-     "En generator",
-     "En dator"
+     "230 volt",
+     "400 kilovolt",
+     "1 000 volt",
+     "45 kilovolt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Där inne står en transformator, säger läraren.",
-    "explanationJa": "{中|なか}には{変圧器|へんあつき}があります。"
+    "correctIndex": 1,
+    "explanationSv": "I stamnätet, de största ledningarna i Sverige, är spänningen 400 kilovolt.",
+    "explanationJa": "スウェーデンでいちばん{大|おお}きな{送電網|そうでんもう}の{電圧|でんあつ}は400キロボルトです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad bildas i järnkärnan när ström går i den första spolen?",
-    "options": [
-     "Ett magnetfält",
-     "Vatten",
-     "Ljus",
-     "Olja"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "När ström går fram och tillbaka i den första spolen bildas ett magnetfält i järnkärnan.",
-    "explanationJa": "{鉄心|てっしん}の{中|なか}に{磁場|じば}ができます。"
+    "statementSv": "Stora transformatorer kyls ofta med olja.",
+    "correct": true,
+    "explanationSv": "Stora transformatorer behöver därför kylning, ofta med olja.",
+    "explanationJa": "{大|おお}きな{変圧器|へんあつき}は、よくオイルで{冷|ひ}やします。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför höjs spänningen innan elen skickas långt?",
+    "focus": "usage",
+    "promptSv": "Vad visar en ursprungsgaranti?",
     "options": [
-     "För att husen behöver hög spänning",
-     "För att energiförlusten ska bli liten",
-     "För att transformatorn ska brumma",
-     "För att ledningarna ska bli varma"
+     "Hur hög spänningen är",
+     "Att en nätadapter är säker",
+     "Hur mycket elen kostar",
+     "Att en viss mängd el kommer från en viss källa"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Spänningen höjs för att elen ska kunna skickas långt med liten energiförlust.",
-    "explanationJa": "{遠|とお}くまで{送|おく}るときのエネルギーの{損失|そんしつ}を{小|ちい}さくするためです。"
+    "correctIndex": 3,
+    "explanationSv": "De visar att en viss mängd el kommer från en viss källa, till exempel vind eller vatten.",
+    "explanationJa": "{電源証明|でんげんしょうめい}は、ある{量|りょう}の{電気|でんき}が{風|かぜ}や{水|みず}などどこから{来|き}たかを{示|しめ}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Nätadaptern blir varm när datorn laddas.",
-    "correct": true,
-    "explanationSv": "– Den blir varm när datorn laddas, säger han.",
-    "explanationJa": "パソコンを{充電|じゅうでん}するとき、ACアダプターは{温|あたた}かくなります。"
+    "focus": "inference",
+    "promptSv": "Varför använder man högspänning i de stora kraftledningarna?",
+    "options": [
+     "För att mindre energi försvinner på vägen",
+     "För att det är mindre farligt för människor",
+     "För att husen behöver 400 kilovolt",
+     "För att transformatorerna ska bli varma"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ju högre spänningen är, desto mindre energi försvinner.",
+    "explanationJa": "{電圧|でんあつ}が{高|たか}いほど、{失|うしな}われるエネルギーは{少|すく}なくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Stora transformatorer klarar sig utan kylning.",
+    "statementSv": "Man kan se på elen i uttaget om den kommer från vindkraft.",
     "correct": false,
-    "explanationSv": "Stora transformatorer behöver därför kylning, ofta med olja.",
-    "explanationJa": "{大|おお}きな{変圧器|へんあつき}には{冷却|れいきゃく}が{必要|ひつよう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hushållen i Sverige får el med spänningen 230 volt och frekvensen 50 hertz.",
-    "source": "Elsäkerhetsverket",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En transformator ändrar spänningen med två spolar på en gemensam järnkärna och fungerar bara med växelström.",
-    "source": "Nationalencyklopedin, transformator",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En transformator brummar med 100 hertz, eftersom järnkärnan ändrar form två gånger per period när frekvensen är 50 hertz.",
-    "source": "Nationalencyklopedin, magnetostriktion",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Spänningen höjs innan elen förs över långa avstånd, eftersom förlusterna i ledningarna då blir mindre.",
-    "source": "Svenska kraftnät, Så fungerar kraftsystemet",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "explanationSv": "När elen har kommit ut på nätet kan man inte se var den kommer ifrån.",
+    "explanationJa": "{送電網|そうでんもう}に{入|はい}った{電気|でんき}は、どこから{来|き}たのかわかりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om el och apparater hemma.",
+  "scenarioSv": "Ni pratar om el i hemmet och om att välja el.",
   "discussionPoints": [
-   "Hur många nätadaptrar och laddare har du hemma?",
-   "Har du hört en transformator brumma någon gång? Var?",
-   "Vad gör du om en apparat blir mycket varm?",
-   "Skulle du vilja arbeta som elektriker? Varför eller varför inte?"
+   "Vet du vilken sorts el du har hemma? Hur kan man ta reda på det?",
+   "Skulle du betala mer för miljömärkt el? Varför eller varför inte?",
+   "Hur hög är spänningen i uttagen i Japan? Har du behövt en adapter någon gång?",
+   "Vad tycker du om stora kraftledningar nära där människor bor?"
   ]
  },
  "standard": 2
