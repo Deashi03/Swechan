@@ -1,18 +1,20 @@
 {
  "id": "m.folkbokforing",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Folkbokföring",
  "titleJa": "{住民登録|じゅうみんとうろく}",
- "descriptionSv": "Här lär du dig hur folkbokföringen i Sverige fungerar: vad som händer när man blir folkbokförd, vilka uppgifter om en person som finns hos Skatteverket och hur man anmäler en flytt eller beställer ett personbevis.",
- "descriptionJa": "スウェーデンの{住民登録|じゅうみんとうろく}の{仕組|しく}みを{学|まな}びます。{登録|とうろく}すると{何|なに}が{起|お}こるか、{税務庁|ぜいむちょう}にどんな{個人|こじん}の{情報|じょうほう}があるか、{引|ひ}っ{越|こ}しの{届|とど}け{出|で}や{証明書|しょうめいしょ}の{注文|ちゅうもん}のしかたがわかります。",
+ "descriptionSv": "Lär dig förklara hur folkbokföringen i Sverige fungerar: vad som händer när man blir folkbokförd, vilka uppgifter som finns hos Skatteverket och hur man anmäler en flytt eller beställer ett personbevis.",
+ "descriptionJa": "スウェーデンの{住民登録|じゅうみんとうろく}の{仕組|しく}み、つまり{登録|とうろく}すると{何|なに}が{起|お}こるか、{税務庁|ぜいむちょう}にどんな{情報|じょうほう}があるか、{引|ひ}っ{越|こ}しの{届|とど}け{出|で}や{証明書|しょうめいしょ}の{注文|ちゅうもん}のしかたを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A05-T05",
  "tags": [
   "samhälle",
   "folkbokföring"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.hallbar-stadsutveckling"
+ ],
  "related": [],
  "recommendedOrder": 1700.6118999999999,
  "words": [
@@ -60,7 +62,7 @@
  "reading": {
   "titleSv": "Ny i Göteborg",
   "paragraphs": [
-   "Kenji har fått jobb i Göteborg och ska bo här i minst tre år. Därför måste han bli folkbokförd i Sverige. En morgon går han till Skatteverket med sitt pass och sitt anställningsavtal.",
+   "Kenji har fått jobb på kommunen i Göteborg, där han ska arbeta med klimatanpassning. Han ska bo här i minst tre år. Därför måste han bli folkbokförd i Sverige. En morgon går han till Skatteverket med sitt pass och sitt anställningsavtal.",
    "Handläggaren förklarar: – Den som ska bo i Sverige i minst ett år ska vara folkbokförd. Då får man ett personnummer. Om man bara stannar en kortare tid kan man i stället få ett samordningsnummer.",
    "Kenji fyller i en blankett. Han skriver sitt civilstånd: ogift. Han skriver också sin födelseort, Osaka. Eftersom han bor i ett stort hus med många lägenheter måste han också skriva sitt lägenhetsnummer.",
    "Två veckor senare kommer ett brev. Nu är Kenji registrerad och bosatt i Sverige. Han är skriven på sin nya adress och har ett eget personnummer. Med det kan han ansöka om ett id-kort.",
@@ -70,7 +72,7 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför måste Kenji bli folkbokförd?",
     "options": [
      "Han vill köpa en lägenhet",
@@ -79,8 +81,8 @@
      "Banken bad honom"
     ],
     "correctIndex": 2,
-    "explanationSv": "Kenji har fått jobb i Göteborg och ska bo här i minst tre år. Därför måste han bli folkbokförd i Sverige.",
-    "explanationJa": "{少|すく}なくとも{一年|いちねん}スウェーデンに{住|す}むからです。"
+    "explanationSv": "Den som ska bo i Sverige i minst ett år ska vara folkbokförd.",
+    "explanationJa": "ケンジは{少|すく}なくとも{一年|いちねん}スウェーデンに{住|す}むので、{住民登録|じゅうみんとうろく}しなければなりません。"
    },
    {
     "kind": "choice",
@@ -128,39 +130,7 @@
     "statementSv": "Sara vill byta efternamn.",
     "correct": true,
     "explanationSv": "Hon har ansökt om namnbyte, eftersom hon vill ha tillbaka sitt gamla efternamn.",
-    "explanationJa": "{前|まえ}の{名字|みょうじ}に{戻|もど}したいと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som ska bo i Sverige i minst ett år ska folkbokföras; folkbokförda får ett personnummer.",
-    "source": "Skatteverket, folkbokföringslagen (1991:481)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En flytt ska anmälas till Skatteverket inom en vecka.",
-    "source": "Skatteverket, folkbokföringslagen 25 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Samordningsnummer ges till personer som inte är eller har varit folkbokförda; födelsedagen räknas upp med 60.",
-    "source": "Skatteverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Personbevis är ett utdrag ur folkbokföringen och beställs från Skatteverket.",
-    "source": "Skatteverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ansökan om namnbyte görs hos Skatteverket.",
-    "source": "Skatteverket, lagen (2016:1013) om personnamn",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationJa": "サラは{前|まえ}の{名字|みょうじ}に{戻|もど}したいと{思|おも}っています。"
    }
   ]
  },
