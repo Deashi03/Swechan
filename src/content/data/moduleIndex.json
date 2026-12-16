@@ -48764,18 +48764,20 @@
   {
    "id": "m.tingsratt-och-hovratt",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Tingsrätt och hovrätt",
-   "titleJa": "{地方裁判所|ちほうさいばんしょ}と{高等裁判所|こうとうさいばんしょ}",
-   "descriptionSv": "Här lär du dig hur de svenska domstolarna är ordnade, från tingsrätten till Högsta domstolen. Du får också veta vilka som dömer i ett mål och varför en domare måste vara opartisk.",
-   "descriptionJa": "ここでは、{地方裁判所|ちほうさいばんしょ}から{最高裁判所|さいこうさいばんしょ}まで、スウェーデンの{裁判所|さいばんしょ}がどのような{仕組|しく}みになっているかを{学|まな}びます。また、{事件|じけん}を{誰|だれ}が{裁|さば}くのか、そしてなぜ{裁判官|さいばんかん}は{公正|こうせい}でなければならないのかがわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från utredning till rättegång",
+   "titleJa": "{捜査|そうさ}から{裁判|さいばん}まで",
+   "descriptionSv": "Lär dig förklara vilka rättigheter en misstänkt person har under utredningen, varför vissa brott aldrig klaras upp och hur en rättegång går till.",
+   "descriptionJa": "{捜査中|そうさちゅう}に{容疑者|ようぎしゃ}にどんな{権利|けんり}があるか、なぜ{解決|かいけつ}しない{事件|じけん}があるのか、そして{裁判|さいばん}がどのように{進|すす}むかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "domstol"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.forundersokningens-gang"
+   ],
    "related": [],
    "recommendedOrder": 1400.6082999999999,
    "words": [
@@ -48824,20 +48826,22 @@
    "bodyFile": "tingsratt-och-hovratt.json"
   },
   {
-   "id": "m.fd-087",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Domstolar & rättegång, fortsättning 1 (utkast)",
-   "titleJa": "{地方裁判所|ちほうさいばんしょ}と{高等裁判所|こうとうさいばんしょ}",
-   "descriptionSv": "Här lär du dig hur de svenska domstolarna är ordnade, från tingsrätten till Högsta domstolen. Du får också veta vilka som dömer i ett mål och varför en domare måste vara opartisk.",
-   "descriptionJa": "ここでは、{地方裁判所|ちほうさいばんしょ}から{最高裁判所|さいこうさいばんしょ}まで、スウェーデンの{裁判所|さいばんしょ}がどのような{仕組|しく}みになっているかを{学|まな}びます。また、{事件|じけん}を{誰|だれ}が{裁|さば}くのか、そしてなぜ{裁判官|さいばんかん}は{公正|こうせい}でなければならないのかがわかります。",
+   "id": "m.domstolarnas-tre-nivaer",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Domstolarnas tre nivåer",
+   "titleJa": "{裁判所|さいばんしょ}の{三|みっ}つの{段階|だんかい}",
+   "descriptionSv": "Lär dig förklara hur de svenska domstolarna är ordnade, vad som händer när någon överklagar en dom och varför Högsta domstolen är viktig för alla andra domstolar.",
+   "descriptionJa": "スウェーデンの{裁判所|さいばんしょ}がどのように{組織|そしき}されているか、{判決|はんけつ}に{不服|ふふく}を{申|もう}し{立|た}てると{何|なに}が{起|お}きるか、そしてなぜ{最高裁判所|さいこうさいばんしょ}がほかのすべての{裁判所|さいばんしょ}にとって{重要|じゅうよう}なのかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T04",
    "tags": [
     "juridik",
     "domstol"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.tingsratt-och-hovratt"
+   ],
    "related": [],
    "recommendedOrder": 1400.6087,
    "words": [
@@ -48883,7 +48887,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fd-087.json"
+   "bodyFile": "domstolarnas-tre-nivaer.json"
   },
   {
    "id": "m.aklagare-och-forsvarare",
@@ -52107,19 +52111,20 @@
   {
    "id": "m.rantor-och-obligationer",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-16",
    "titleSv": "Räntor och obligationer",
    "titleJa": "{金利|きんり}と{債券|さいけん}",
-   "descriptionSv": "Lär dig hur räntor och obligationer fungerar: vad det betyder att låna ut pengar till en stat eller ett företag, varför risken påverkar räntan och hur inflationen påverkar det man tjänar.",
-   "descriptionJa": "{金利|きんり}と{債券|さいけん}のしくみを{学|まな}びます。{国|くに}や{会社|かいしゃ}にお{金|かね}を{貸|か}すとはどういうことか、なぜリスクが{金利|きんり}に{影響|えいきょう}するのか、そしてインフレが{利益|りえき}にどう{影響|えいきょう}するのかを{知|し}ります。",
+   "descriptionSv": "Lär dig förklara hur en obligation fungerar, varför stater och företag lånar upp pengar och hur ränta och risk hänger ihop.",
+   "descriptionJa": "{債券|さいけん}のしくみ、{国|くに}や{会社|かいしゃ}がお{金|かね}を{借|か}り{入|い}れる{理由|りゆう}、そして{金利|きんり}とリスクの{関係|かんけい}を{説明|せつめい}できるようになります。",
    "categoryId": "R03-A03-T06",
    "tags": [
     "ekonomi",
-    "bank",
-    "sparande"
+    "bank"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.pengar-in-och-ut-pa-kontot"
+   ],
    "related": [],
    "recommendedOrder": 1500.6079,
    "words": [
