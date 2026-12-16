@@ -9,13 +9,13 @@ fix('s.personlighetsdrag.1', examples=[{'sv': 'Att vara noggrann är ett av hans
  'ja': 'personlighetsdrag は、たとえば{恥|は}ずかしがりであることのような、{一|ひと}つの{部分|ぶぶん}です。karaktär と personlighet は{全体|ぜんたい}を{表|あらわ}します。'})
 
 reading = ('Ett samtal om Johan', [
- 'Lars gamla kollega Johan söker ett nytt jobb. Det nya företaget ringer Lars och frågar om Johans karaktär och personlighet.',
+ 'Lars gamla kollega Johan söker ett nytt jobb. Det nya företaget ringer Lars och frågar om Johans karaktär och personlighet. Lars och Johan arbetade tillsammans i fem år.',
  '– Vilka personlighetsdrag har han? frågar de. Lars tänker efter. – Johan är flitig och hederlig. Han är aldrig lat, och man kan alltid lita på honom.',
  '– Vad är hans starka sidor? – Han är jordnära och godhjärtad. Han hjälper alltid nya kollegor. Han har också sinne för humor, så det är roligt att arbeta med honom.',
  '– Och hans svaga sidor? Lars skrattar. – Han blir lätt arg när något går fel. Men han blir snabbt lugn igen, och sedan säger han förlåt.',
- 'Efter samtalet tänker Lars på hur svårt det är att beskriva en människa. Alla har både starka och svaga sidor, och karaktär visar sig mest i svåra stunder.'],
+ 'Efter samtalet tänker Lars på hur svårt det är att beskriva en människa. Alla har både starka och svaga sidor, och karaktär visar sig mest i svåra stunder. Han hoppas att Johan får jobbet.'],
  [ch('q1', 'detail', 'Vem ringer Lars?', ['Ett nytt företag', 'Johans mamma', 'Polisen', 'En läkare'],
-     'Det nya företaget ringer Lars och frågar om Johans karaktär och personlighet.', 'ヨハンが{応募|おうぼ}した{新|あたら}しい{会社|かいしゃ}が{電話|でんわ}をかけてきます。'),
+     'Det nya företaget ringer Lars och frågar om Johans karaktär och personlighet. Lars och Johan arbetade tillsammans i fem år.', 'ヨハンが{応募|おうぼ}した{新|あたら}しい{会社|かいしゃ}が{電話|でんわ}をかけてきます。'),
   tf('q2', 'detail', 'Lars säger att Johan är lat.', False,
      'Han är aldrig lat, och man kan alltid lita på honom.', 'ヨハンは{決|けっ}して{怠|なま}けず、いつも{信頼|しんらい}できる{人|ひと}です。'),
   ch('q3', 'usage', 'Vad menar Lars när han säger att Johan är jordnära?', ['Han är enkel och tror inte att han är bättre än andra', 'Han tycker om att arbeta i trädgården', 'Han är mycket rik', 'Han pratar aldrig'],
