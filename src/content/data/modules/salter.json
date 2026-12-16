@@ -1,18 +1,20 @@
 {
  "id": "m.salter",
  "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Salter",
- "titleJa": "{塩|えん}",
- "descriptionSv": "Lär dig att salt i kemin är en hel grupp ämnen som består av joner, och känn igen vanliga salter i köket, på vägarna, i naturen och i kroppen.",
- "descriptionJa": "{化学|かがく}の「{塩|えん}」はイオンからできた{物質|ぶっしつ}のグループ{全体|ぜんたい}を{指|さ}すことを{学|まな}び、{台所|だいどころ}、{道路|どうろ}、{自然|しぜん}、{体|からだ}の{中|なか}にある{身近|みぢか}な{塩|えん}を{知|し}ります。",
+ "titleJa": "{塩|えん}（{化学|かがく}）",
+ "descriptionSv": "Lär dig förklara vad ett salt är, beskriva hur salter löser sig och kristalliserar och ge exempel på salter i köket, i naturen och i kroppen.",
+ "descriptionJa": "{化学|かがく}でいう{塩|えん}とは{何|なに}かを{説明|せつめい}し、{塩|えん}が{溶|と}けたり{結晶|けっしょう}になったりする{様子|ようす}を{描写|びょうしゃ}し、{台所|だいどころ}や{自然|しぜん}、{体|からだ}の{中|なか}の{塩|えん}の{例|れい}を{挙|あ}げられるようになります。",
  "categoryId": "R06-A04-T04",
  "tags": [
   "kemi",
-  "syror och baser"
+  "salter"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.neutralisation"
+ ],
  "related": [],
  "recommendedOrder": 3410.6169,
  "words": [
@@ -58,119 +60,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Salter överallt",
+  "titleSv": "Salter omkring oss",
   "paragraphs": [
-   "När man säger salt tänker de flesta på saltet i köket. Men i kemi är salt namnet på en stor grupp ämnen. Ett salt består av positiva och negativa joner. Salter bildas till exempel när en syra och en bas neutraliserar varandra.",
-   "Det salt vi äter heter koksalt eller natriumklorid. På vintern saltar man också vägarna i många svenska städer, eftersom salt gör att isen smälter. Det minskar halkan, men saltet är dåligt för bilar och för naturen.",
-   "Ett annat vanligt salt är kalciumkarbonat. Det finns i kalksten och marmor. I områden med hårt vatten finns det mycket kalcium i vattnet, och då bildas kalk i vattenkokaren. Kopparsulfat är ett salt med vackra blå kristaller.",
-   "Eva gör ett försök med sin son Olle. De löser salt i varmt vatten och ställer skålen i fönstret. Efter några dagar har vattnet avdunstat, och saltet har kristalliserat. – Titta, små kuber! säger Olle.",
-   "Salter finns också i kroppen och i naturen. Många mineraler är salter. Konstgödsel innehåller salter som växterna behöver. Njursten består ofta av salter. Vätskeersättning innehåller salt och socker. Och salmiak i godis är också ett salt, fast det smakar helt annorlunda än koksalt."
+   "Inom kemin är ett salt ett ämne som består av positiva och negativa joner. Det mest kända saltet är koksalt, som vi har i maten. Kemiskt heter det natriumklorid. Havsvatten innehåller ungefär 35 gram salt per liter, och det mesta är koksalt.",
+   "När man rör ner salt i vatten kan man inte längre se det. Det bildas en lösning. Men vatten kan inte ta emot hur mycket salt som helst. Till slut blir lösningen mättad, och saltet som man häller i ligger kvar på botten. Om vattnet sedan får avdunsta, kristalliserar saltet. Så får man fram salt ur havsvatten.",
+   "Alla salter löser sig inte lika lätt. Kopparsulfat löser sig bra och gör vattnet blått. I skolan odlar man ofta stora blå kristaller av det. Kalciumkarbonat löser sig däremot nästan inte alls i vatten. Det finns i kalksten och marmor, och det är också den vita kalken i vattenkokaren.",
+   "Många salter är mineral, alltså fasta ämnen som har bildats i naturen. Andra tillverkas i fabriker. Konstgödsel består till stor del av salter med kväve, som växterna behöver för att växa.",
+   "Salter kan också bildas i kroppen. Om urinen innehåller mycket av vissa ämnen kan de bilda en njursten. Det gör mycket ont, och läkare säger att man ska dricka mycket vatten för att minska risken.",
+   "Salter har oftast ingen lukt. Det som doftar när man går längs havet är alltså inte saltet själv, utan andra ämnen från alger och små djur i vattnet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad består ett salt av, enligt texten?",
+    "promptSv": "Vad heter koksalt kemiskt?",
     "options": [
-     "Bara vatten",
-     "Positiva och negativa joner",
-     "Syra och socker",
-     "Bara positiva joner"
+     "Kalciumkarbonat",
+     "Natriumklorid",
+     "Kopparsulfat",
+     "Kväve"
     ],
     "correctIndex": 1,
-    "explanationSv": "Ett salt består av positiva och negativa joner.",
-    "explanationJa": "{塩|えん}はプラスとマイナスのイオンからできています。"
+    "explanationSv": "Kemiskt heter det natriumklorid.",
+    "explanationJa": "{食塩|しょくえん}の{化学的|かがくてき}な{名前|なまえ}は{塩化|えんか}ナトリウムです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför saltar man vägarna på vintern?",
-    "options": [
-     "Salt är bra för bilar",
-     "Salt gör vägarna varmare på sommaren",
-     "Det är billigare än sand",
-     "Salt gör att isen smälter"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… eftersom salt gör att isen smälter.",
-    "explanationJa": "{塩|えん}が{氷|こおり}を{溶|と}かすからです。"
+    "focus": "detail",
+    "statementSv": "En mättad lösning kan ta emot mer salt.",
+    "correct": false,
+    "explanationSv": "Till slut blir lösningen mättad, och saltet som man häller i ligger kvar på botten.",
+    "explanationJa": "{飽和|ほうわ}した{溶液|ようえき}にはそれ{以上|いじょう}{塩|しお}が{溶|と}けず、{底|そこ}に{残|のこ}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var finns kalciumkarbonat?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”När vattnet avdunstar … saltet.”",
     "options": [
-     "I salmiak",
-     "I vätskeersättning",
-     "I koksalt",
-     "I kalksten och marmor"
+     "doftar",
+     "kristalliserar",
+     "löser",
+     "växer"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det finns i kalksten och marmor.",
-    "explanationJa": "{石灰岩|せっかいがん}や{大理石|だいりせき}に{含|ふく}まれています。"
+    "correctIndex": 1,
+    "explanationSv": "Om vattnet sedan får avdunsta, kristalliserar saltet.",
+    "explanationJa": "{水|みず}が{蒸発|じょうはつ}すると、{塩|しお}は{結晶|けっしょう}になります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Saltet kristalliserade när vattnet hade avdunstat.",
-    "correct": true,
-    "explanationSv": "Efter några dagar har vattnet avdunstat, och saltet har kristalliserat.",
-    "explanationJa": "{水|みず}が{蒸発|じょうはつ}して、{塩|しお}が{結晶|けっしょう}になりました。"
+    "focus": "inference",
+    "promptSv": "Varför ligger det kalk kvar i vattenkokaren?",
+    "options": [
+     "Kalciumkarbonat löser sig nästan inte i vatten",
+     "Kalk doftar starkt",
+     "Vattnet innehåller koksalt",
+     "Kalk är ett konstgödsel"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Kalciumkarbonat löser sig däremot nästan inte alls i vatten.",
+    "explanationJa": "{炭酸|たんさん}カルシウムは{水|みず}にほとんど{溶|と}けないので、ケトルに{残|のこ}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Salmiak smakar likadant som koksalt.",
-    "correct": false,
-    "explanationSv": "… fast det smakar helt annorlunda än koksalt.",
-    "explanationJa": "サルミアッキは{食塩|しょくえん}とまったく{違|ちが}う{味|あじ}がします。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett salt är en jonförening. Salter bildas bland annat när en syra neutraliseras med en bas.",
-    "source": "Nationalencyklopedin, uppslaget ”salter”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Koksalt är natriumklorid (NaCl). Havsvatten innehåller i genomsnitt cirka 35 gram salter per liter, mest natriumklorid. Natriumklorid kristalliserar i kuber.",
-    "source": "Nationalencyklopedin, uppslaget ”koksalt” och ”havsvatten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kalciumkarbonat (CaCO₃) finns i kalksten, marmor, äggskal och snäckskal. Kalkavlagringar från hårt vatten består till stor del av kalciumkarbonat.",
-    "source": "Nationalencyklopedin, uppslaget ”kalciumkarbonat”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kopparsulfat (CuSO₄·5H₂O) bildar blå kristaller och är giftigt för djur i vatten. Salmiak är ammoniumklorid (NH₄Cl). Vanliga njurstenar består av kalciumoxalat eller kalciumfosfat.",
-    "source": "Nationalencyklopedin, uppslaget ”kopparsulfat”, ”salmiak” och ”njursten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vägsalt (natriumklorid) sänker vattnets fryspunkt men gör att fordon rostar fortare och kan skada växter vid vägkanten och grundvattnet.",
-    "source": "Trafikverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "Lukten vid havet kommer inte från saltet.",
+    "correct": true,
+    "explanationSv": "Det som doftar när man går längs havet är alltså inte saltet själv, utan andra ämnen från alger och små djur i vattnet.",
+    "explanationJa": "{海辺|うみべ}のにおいは{塩|しお}ではなく、{藻|も}や{小|ちい}さな{生|い}き{物|もの}から{出|で}る{物質|ぶっしつ}のにおいです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om salter i vardagen.",
+  "scenarioSv": "Ni pratar om salter i köket, i naturen och i kroppen.",
   "discussionPoints": [
-   "Saltar man vägarna på vintern där du bor?",
-   "Har du hårt eller mjukt vatten hemma?",
-   "Har du smakat salmiak? Vad tyckte du?",
-   "Har du sett kristaller bildas, till exempel i honung eller saltvatten?"
+   "Hur mycket salt använder du när du lagar mat?",
+   "Har du sett salt kristallisera, till exempel på stranden eller i köket?",
+   "Hur tar man bort kalk i en vattenkokare där du bor?",
+   "Är det bra eller dåligt att bönder använder konstgödsel? Varför?"
   ]
  },
  "standard": 2
