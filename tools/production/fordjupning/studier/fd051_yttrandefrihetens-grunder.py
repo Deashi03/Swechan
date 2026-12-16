@@ -9,7 +9,7 @@ reading = ('Får man säga vad som helst?', [
  'Oskar räcker upp handen. – Betyder det att man får säga vad som helst? Sara skakar på huvudet. – Nej. Riksdagen kan inskränka yttrandefriheten, men bara i vissa fall. Det är till exempel förbjudet att sprida lögner som skadar en annan människa. Men en inskränkning får aldrig handla om att man inte gillar en åsikt.',
  'Sedan diskuterar klassen en kontroversiell konstnär som har gjort bilder som många tycker är stötande. – Jag gillar inte bilderna, säger Maja. Men jag tycker att han ska få visa dem. Det är ju det som är yttrandefrihet.',
  ], [
-  ch('q1', 'detail', 'Vad betyder yttrandefrihet enligt Sara?', ['Att alla får uttrycka sig fritt', 'Att alla måste ha samma åsikt', 'Att bara journalister får skriva i tidningar', 'Att skolan bestämmer vad eleverna får säga'],
+  ch('q1', 'usage', 'Vad betyder yttrandefrihet enligt Sara?', ['Att alla får uttrycka sig fritt', 'Att alla måste ha samma åsikt', 'Att bara journalister får skriva i tidningar', 'Att skolan bestämmer vad eleverna får säga'],
      '– Yttrandefrihet betyder att alla får uttrycka sig fritt, säger hon.', '{誰|だれ}もが{自由|じゆう}に{自分|じぶん}の{考|かんが}えを{表現|ひょうげん}できることです。'),
   ch('q2', 'detail', 'Vad gäller yttrandefrihetsgrundlagen?', ['Bland annat radio, tv och film', 'Bara böcker och tidningar', 'Skolans regler', 'Val till riksdagen'],
      'Sverige har fyra grundlagar, och två av dem handlar om medier: tryckfrihetsförordningen, som gäller tidningar och böcker, och yttrandefrihetsgrundlagen, som gäller bland annat radio, tv och film.', 'ラジオ、テレビ、{映画|えいが}などに{適用|てきよう}されます。'),
