@@ -125540,19 +125540,21 @@
   {
    "id": "m.komposition",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Komposition",
    "titleJa": "{構図|こうず}",
-   "descriptionSv": "Hur man talar om hur en bild är uppbyggd: var motivet är placerat, vad som är i förgrunden och bakgrunden, vad som fångar blicken och hur symmetri, balans och tomrum påverkar helheten.",
-   "descriptionJa": "{絵|え}がどのように{組|く}み{立|た}てられているかを{話|はな}すための{言葉|ことば}：{題材|だいざい}をどこに{置|お}くか、{手前|てまえ}と{奥|おく}に{何|なに}があるか、{何|なに}が{目|め}を{引|ひ}くか、そして{対称|たいしょう}、バランス、{余白|よはく}が{全体|ぜんたい}にどう{影響|えいきょう}するかを{学|まな}びます。",
+   "descriptionSv": "Lär dig prata om hur en bild är uppbyggd: vad som syns först, var saker står och hur bilden får balans.",
+   "descriptionJa": "{絵|え}がどのように{組|く}み{立|た}てられているか、{何|なに}が{最初|さいしょ}に{目|め}に{入|はい}るか、{物|もの}がどこにあり、どうやってバランスがとれるかを{話|はな}せるようになります。",
    "categoryId": "R08-A03-T01",
    "tags": [
     "konst",
     "kultur",
     "fritid"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.bildredigering"
+   ],
    "related": [],
    "recommendedOrder": 4510.5258,
    "words": [
@@ -125601,13 +125603,13 @@
    "bodyFile": "komposition.json"
   },
   {
-   "id": "m.v2-262",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Skulptera i lera (utkast)",
+   "id": "m.skulptera-i-lera-pa-kurs",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "Skulptera i lera",
    "titleJa": "{粘土|ねんど}で{彫刻|ちょうこく}を{作|つく}る",
-   "descriptionSv": "Att skulptera i lera på en kurs: hur man förbereder och formar leran, vad en skulptör arbetar med i ateljén och vilka sorters skulpturer det finns, från byst och staty till relief.",
-   "descriptionJa": "コースで{粘土|ねんど}の{彫刻|ちょうこく}を{作|つく}ること：{粘土|ねんど}の{準備|じゅんび}と{形|かたち}の{作|つく}り{方|かた}、{彫刻家|ちょうこくか}がアトリエで{使|つか}うもの、そして{胸像|きょうぞう}や{像|ぞう}からレリーフまで、どんな{彫刻|ちょうこく}があるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig berätta hur man formar en skulptur i lera på en kurs och beskriva olika sorters skulpturer.",
+   "descriptionJa": "コースで{粘土|ねんど}の{彫刻|ちょうこく}をどうやって{作|つく}るかを{話|はな}し、いろいろな{種類|しゅるい}の{彫刻|ちょうこく}を{説明|せつめい}できるようになります。",
    "categoryId": "R08-A03-T03",
    "tags": [
     "konst",
@@ -125615,7 +125617,9 @@
     "hantverk"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.komposition"
+   ],
    "related": [],
    "recommendedOrder": 4510.5262,
    "words": [
@@ -125661,7 +125665,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v2-262.json"
+   "bodyFile": "skulptera-i-lera-pa-kurs.json"
   },
   {
    "id": "m.akvarell",
