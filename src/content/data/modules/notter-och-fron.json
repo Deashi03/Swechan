@@ -1,17 +1,21 @@
 {
  "id": "m.notter-och-fron",
  "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Nötter och frön",
  "titleJa": "ナッツと{種|たね}",
- "descriptionSv": "Du lär dig tala om nötter och frön som man äter i Sverige och om hur man gör dem i ordning och använder dem i maten.",
- "descriptionJa": "スウェーデンで{食|た}べるナッツと{種|たね}について、また、その{下|した}ごしらえや{料理|りょうり}での{使|つか}い{方|かた}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig säga vad olika nötter och frön heter, berätta hur man tar hand om dem i köket och prata om att vissa blir sjuka av nötter.",
+ "descriptionJa": "いろいろなナッツや{種|たね}の{名前|なまえ}を{言|い}い、{台所|だいどころ}でどう{扱|あつか}うかを{説明|せつめい}して、ナッツが{食|た}べられないことについても{話|はな}せるようになります。",
  "categoryId": "R01-A02-T01",
  "tags": [
-  "mat"
+  "mat",
+  "natur",
+  "hösten"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.styckningsdelar-och-kottsorter"
+ ],
  "related": [],
  "recommendedOrder": 5.5106,
  "words": [
@@ -57,102 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Nötter och frön",
+  "titleSv": "Nötter i skogen",
   "paragraphs": [
-   "Aiko tycker om att äta nötter. Hon har alltid en påse jordnötter i väskan. ”När jag är hungrig tar jag en näve”, säger hon.",
-   "En dag i september går hon och Erik i skogen. Där växer det hasselnötter. Erik knäcker några med en sten. ”De är små, men goda”, säger Aiko.",
-   "Hemma gör Erik müsli. Han blandar havre med mandlar, valnötter och frön från en solros. Han rostar allt i ugnen. Det luktar gott i hela huset.",
-   "Aiko har köpt en pumpa. Hon tar ut fröna och rostar dem också. ”I Japan har vi mycket sesam”, säger hon och strör vita frön över riset.",
-   "Erik har linfrön i gröten varje morgon. ”De är bra för magen”, säger han.",
-   "På kvällen försöker de knäcka en kokosnöt. Det tar lång tid. ”Nästa gång köper vi en som redan är öppen”, skrattar Erik."
+   "En dag i september går Aiko, Mia och Leo till skogen bakom huset. Där växer det hasselnötter, och barnen fyller en hel påse.",
+   "Hemma sätter de sig vid köksbordet och knäcker nötterna. Leo slår för hårt, och nötterna går sönder. Mia är lugnare. – Man måste vara försiktig, säger hon.",
+   "Aiko rostar några av nötterna i ugnen. Då blir de bruna och får mer smak. Hon lägger dem i en kaka, tillsammans med valnötter och mandlar från affären.",
+   "Mia har en kompis i klassen som blir sjuk av jordnötter. – Därför får vi inte ta med jordnötter till skolan, berättar hon. Inte ens i godis.",
+   "I oktober köper familjen en stor pumpa. Erik tar ut alla frön, och Aiko rostar dem med lite salt. Fröna från solrosorna i trädgården ger de till fåglarna i vinter.",
+   "Leo vill prova en kokosnöt också. – Den kan vi köpa nästa vecka, säger Aiko. Men den är mycket svårare att knäcka än en hasselnöt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har Aiko alltid i väskan?",
+    "promptSv": "Vad växer i skogen bakom huset?",
     "options": [
-     "En påse jordnötter",
-     "En kokosnöt",
-     "Müsli",
-     "Sesam"
+     "Valnötter",
+     "Mandlar",
+     "Hasselnötter",
+     "Kokosnötter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon har alltid en påse jordnötter i väskan.",
-    "explanationJa": "いつもバッグにピーナッツを1{袋|ふくろ}{入|い}れています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur knäcker Erik hasselnötterna i skogen?",
-    "options": [
-     "Med händerna",
-     "Med en kniv",
-     "I ugnen",
-     "Med en sten"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Erik knäcker några med en sten.",
-    "explanationJa": "エリックは{石|いし}で{割|わ}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Där växer det hasselnötter, och barnen fyller en hel påse.",
+    "explanationJa": "{森|もり}にはヘーゼルナッツが{生|は}えています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Erik gör müsli av havre, nötter och frön.",
-    "correct": true,
-    "explanationSv": "Han blandar havre med mandlar, valnötter och frön från en solros.",
-    "explanationJa": "オート{麦|むぎ}にアーモンド、くるみ、ひまわりの{種|たね}を{混|ま}ぜます。"
+    "statementSv": "Leo knäcker nötterna försiktigt.",
+    "correct": false,
+    "explanationSv": "Leo slår för hårt, och nötterna går sönder.",
+    "explanationJa": "レオは{強|つよ}くたたきすぎて、ナッツが{割|わ}れてしまいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad händer med nötterna när Aiko rostar dem?",
+    "options": [
+     "De blir mjuka.",
+     "De blir bruna och får mer smak.",
+     "De blir vita.",
+     "De går sönder."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då blir de bruna och får mer smak.",
+    "explanationJa": "ナッツを{煎|い}ると、{茶色|ちゃいろ}になって{香|かお}りが{強|つよ}くなります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Aiko ”strör” sesam över riset. Vad gör hon?",
+    "focus": "inference",
+    "promptSv": "Varför får barnen inte ta med jordnötter till skolan?",
     "options": [
-     "Hon kokar sesam med riset.",
-     "Hon tar bort sesam från riset.",
-     "Hon rostar riset.",
-     "Hon låter små frön falla över riset."
+     "Jordnötter är för dyra.",
+     "En kompis blir sjuk av jordnötter.",
+     "Läraren tycker inte om dem.",
+     "Det är förbjudet i hela Sverige."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Att strö är att låta något i små bitar falla över något annat.",
-    "explanationJa": "strö は{小|ちい}さなものを{上|うえ}からふりかけることです。"
+    "correctIndex": 1,
+    "explanationSv": "Mia har en kompis i klassen som blir sjuk av jordnötter.",
+    "explanationJa": "ミアのクラスにピーナッツを{食|た}べられない{友|とも}だちがいるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det var lätt att knäcka kokosnöten.",
-    "correct": false,
-    "explanationSv": "Det tar lång tid, och Erik vill köpa en som redan är öppen nästa gång.",
-    "explanationJa": "{時間|じかん}がかかったので、{次|つぎ}は{開|あ}いているものを{買|か}いたいと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hassel växer vilt i Sverige, och jordnöten är egentligen en baljväxt.",
-    "source": "Nationalencyklopedin: hassel, jordnöt",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hela linfrön kan vuxna äta en till två matskedar av om dagen. Krossade linfrön bör man begränsa, eftersom de kan ge skadliga mängder cyanväte.",
-    "source": "Livsmedelsverket: Linfrö (cyanogena glykosider)",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Familjen ger solrosfrön till fåglarna.",
+    "correct": true,
+    "explanationSv": "Fröna från solrosorna i trädgården ger de till fåglarna i vinter.",
+    "explanationJa": "ひまわりの{種|たね}は、{冬|ふゆ}に{鳥|とり}にあげます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om nötter och frön: vilka du äter, hur man använder dem i Japan och i Sverige, och vad man kan göra med dem i köket.",
+  "scenarioSv": "Ni pratar om nötter och frön, och om mat från skogen.",
   "discussionPoints": [
    "Vilka nötter tycker du bäst om?",
-   "Hur använder man sesam i japansk mat?",
-   "Har du gjort egen müsli eller rostat nötter?",
-   "Känner du någon som inte tål nötter? Hur gör man då?"
+   "Har du plockat något i skogen, till exempel bär eller nötter?",
+   "Äter man pumpa ofta i Japan? Hur lagar man den?",
+   "Vet du någon som inte tål nötter?"
   ]
  },
  "standard": 2
