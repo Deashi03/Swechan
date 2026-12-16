@@ -1,18 +1,20 @@
 {
  "id": "m.kryptografisk-matematik",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Kryptografisk matematik",
- "titleJa": "{暗号|あんごう}の{数学|すうがく}",
- "descriptionSv": "Lär dig hur hemliga meddelanden skyddas med matematik, varför kryptering med öppen nyckel bygger på primtal och hur en kontrollsiffra hittar fel i ett nummer.",
- "descriptionJa": "{秘密|ひみつ}のメッセージが{数学|すうがく}でどう{守|まも}られているか、なぜ{公開鍵|こうかいかぎ}による{暗号化|あんごうか}が{素数|そすう}に{基|もと}づいているのか、そしてチェックディジットがどのように{番号|ばんごう}の{間違|まちが}いを{見|み}つけるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Kryptografi och optimering",
+ "titleJa": "{暗号|あんごう}と{最適化|さいてきか}",
+ "descriptionSv": "Lär dig förklara hur matematik gör meddelanden hemliga och hittar fel i nummer, och hur man med modeller och krav kan planera på bästa sätt.",
+ "descriptionJa": "{数学|すうがく}がどのようにメッセージを{秘密|ひみつ}にし、{番号|ばんごう}の{間違|まちが}いを{見|み}つけるのかを{説明|せつめい}し、モデルと{条件|じょうけん}を{使|つか}ってもっともよい{計画|けいかく}を{立|た}てる{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T06",
  "tags": [
   "matematik",
-  "kryptografi"
+  "tillämpad matematik"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.numeriska-metoder"
+ ],
  "related": [],
  "recommendedOrder": 3210.5161,
  "words": [
@@ -58,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hemliga meddelanden",
+  "titleSv": "Hemligheter och planer",
   "paragraphs": [
-   "Yuki skriver hemliga brev till sin kompis med ett chiffer: varje bokstav flyttas tre steg, så att A blir D. Hennes pappa Kenji knäcker koden på två minuter. – Det finns bara 28 sätt att flytta bokstäverna i vårt alfabet, säger han. Det är lätt att pröva alla.",
-   "Kenji arbetar med kryptografi på en bank. Han berättar att banken krypterar alla meddelanden mellan kunderna och banken. Annars skulle någon kunna avlyssna trafiken på nätet och se lösenord och pinkoder. Men hur kan banken och en kund ha en gemensam hemlighet, om de aldrig har träffats?",
-   "Svaret är en öppen nyckel. Banken visar sin öppna nyckel för alla, och vem som helst kan kryptera med den. Men bara banken har den hemliga nyckel som behövs för att läsa meddelandet. Metoden bygger på talteori. Det är lätt att ta två stora primtal gånger varandra, men en primtalsfaktorisering av svaret kan ta tusentals år. Det är en sorts envägsfunktion. Räkningarna görs dessutom med klockaritmetik.",
-   "De hemliga nycklarna måste vara helt omöjliga att gissa. Därför skapas de med en slumpgenerator. Med samma matematik kan banken också sätta en digital signatur på sina meddelanden. Då vet kunden att de verkligen kommer från banken.",
-   "Yuki frågar om hennes personnummer också är hemligt. – Nej, säger Kenji, men den sista siffran är en kontrollsiffra. Den räknas fram från de andra siffrorna. Om någon skriver fel på en siffra, märker datorn det direkt."
+   "Kryptografi är läran om hur man skriver meddelanden så att bara rätt person kan läsa dem. Ett av de äldsta chiffren flyttar varje bokstav tre steg i alfabetet, så att A blir D. Det är lätt att knäcka, eftersom det bara finns några få sätt att flytta bokstäverna.",
+   "Modern kryptografi bygger på talteori. Med en öppen nyckel kan vem som helst kryptera ett meddelande till en bank, men bara banken kan läsa det. Metoden använder en envägsfunktion: det är lätt att ta två stora primtal gånger varandra, men nästan omöjligt att göra primtalsfaktoriseringen av svaret.",
+   "Inte allt handlar om hemligheter. Den sista siffran i ett personnummer är en kontrollsiffra. Den räknas fram från de andra siffrorna, så att datorn märker direkt om någon har skrivit fel.",
+   "Matematik används också för att planera. Ett sjukhus behöver en schemaläggning där det alltid finns personal, men där ingen jobbar för mycket. Sådana krav kallas bivillkor. Om målfunktionen och alla bivillkor kan ritas som raka linjer, kan man hitta den bästa lösningen med linjärprogrammering.",
+   "För att planera behöver man ofta en matematisk modell av verkligheten. I modellen finns parametrar, tal som man kan ändra, till exempel hur många som kommer till sjukhuset varje timme. Om man ändrar en parameter kan man se hur planen påverkas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång tid tar det för Kenji att knäcka Yukis kod?",
+    "promptSv": "Vad blir bokstaven A i det gamla chiffret?",
     "options": [
-     "Två timmar",
-     "Två dagar",
-     "Tusentals år",
-     "Två minuter"
+     "B",
+     "D",
+     "C",
+     "Z"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hennes pappa Kenji knäcker koden på två minuter.",
-    "explanationJa": "2{分|ふん}で{解読|かいどく}しました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför krypterar banken meddelandena?",
-    "options": [
-     "För att meddelandena ska bli kortare",
-     "För att kunderna ska betala mer",
-     "För att datorerna ska gå snabbare",
-     "Annars kan någon avlyssna trafiken och se lösenord och pinkoder"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Annars skulle någon kunna avlyssna trafiken på nätet och se lösenord och pinkoder.",
-    "explanationJa": "そうしないと、{誰|だれ}かが{通信|つうしん}を{傍受|ぼうじゅ}してパスワードや{暗証番号|あんしょうばんごう}を{見|み}られるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Ett av de äldsta chiffren flyttar varje bokstav tre steg i alfabetet, så att A blir D.",
+    "explanationJa": "{文字|もじ}を3つずらすので、AはDになります。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Med en öppen nyckel kan vem som helst läsa bankens meddelanden.",
+    "correct": false,
+    "explanationSv": "Med en öppen nyckel kan vem som helst kryptera ett meddelande till en bank, men bara banken kan läsa det.",
+    "explanationJa": "{公開鍵|こうかいかぎ}で{暗号化|あんごうか}はだれでもできますが、{読|よ}めるのは{銀行|ぎんこう}だけです。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Alla får se bankens öppna nyckel.",
-    "correct": true,
-    "explanationSv": "Banken visar sin öppna nyckel för alla, och vem som helst kan kryptera med den.",
-    "explanationJa": "{公開鍵|こうかいかぎ}は{誰|だれ}でも{見|み}られます。"
+    "focus": "usage",
+    "promptSv": "Varför finns det en kontrollsiffra i personnumret?",
+    "options": [
+     "För att göra numret hemligt",
+     "För att kryptera meddelanden",
+     "För att planera personalens arbete",
+     "För att datorn ska märka om någon har skrivit fel"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den räknas fram från de andra siffrorna, så att datorn märker direkt om någon har skrivit fel.",
+    "explanationJa": "チェックディジットがあると、{書|か}き{間違|まちが}いにコンピューターがすぐ{気|き}づきます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad är svårt i metoden med öppen nyckel?",
+    "focus": "detail",
+    "promptSv": "Vad kallas krav som en lösning måste klara?",
     "options": [
-     "Att göra en primtalsfaktorisering av ett stort tal",
-     "Att ta två primtal gånger varandra",
-     "Att skicka ett meddelande",
-     "Att hitta bankens öppna nyckel"
+     "Parametrar",
+     "Chiffer",
+     "Kontrollsiffror",
+     "Bivillkor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det är lätt att ta två stora primtal gånger varandra, men en primtalsfaktorisering av svaret kan ta tusentals år.",
-    "explanationJa": "{大|おお}きな{数|かず}の{素因数分解|そいんすうぶんかい}が{難|むずか}しいのです。"
+    "correctIndex": 3,
+    "explanationSv": "Sådana krav kallas bivillkor.",
+    "explanationJa": "そのような{条件|じょうけん}を{制約条件|せいやくじょうけん}と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Kontrollsiffran gör personnumret hemligt.",
-    "correct": false,
-    "explanationSv": "– Nej, säger Kenji, men den sista siffran är en kontrollsiffra. … Om någon skriver fel på en siffra, märker datorn det direkt.",
-    "explanationJa": "チェックディジットは{番号|ばんごう}を{秘密|ひみつ}にするものではなく、{書|か}き{間違|まちが}いを{見|み}つけるためのものです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Caesarchiffret flyttar varje bokstav lika många steg i alfabetet. I ett alfabet med n bokstäver finns det bara n − 1 möjliga förskjutningar, i det svenska alfabetet med 29 bokstäver alltså 28.",
-    "source": "Nationalencyklopedin, uppslaget ”kryptografi”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kryptering med öppen nyckel (Diffie–Hellman 1976, RSA 1977) bygger på att faktorisering av stora tal och liknande problem är svåra. RSA räknar med klockaritmetik (modulär aritmetik).",
-    "source": "Encyclopaedia Britannica, ”cryptology” och ”RSA encryption”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Arne Beurling knäckte den tyska Geheimschreiber-koden på ungefär två veckor 1940.",
-    "source": "Försvarets radioanstalt (FRA), historik; Nationalencyklopedin, uppslaget ”Arne Beurling”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den sista siffran i ett svenskt personnummer är en kontrollsiffra som räknas fram med Luhn-algoritmen.",
-    "source": "Skatteverket, ”Personnummer” (SKV 704)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I Sverige skriver många under avtal och handlingar till myndigheter digitalt med e-legitimation.",
-    "source": "Myndigheten för digital förvaltning (Digg)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "I en matematisk modell kan man ändra en parameter för att se hur planen påverkas.",
+    "correct": true,
+    "explanationSv": "Om man ändrar en parameter kan man se hur planen påverkas.",
+    "explanationJa": "パラメーターを{変|か}えると、{計画|けいかく}がどう{変|か}わるかがわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hemligheter, koder och säkerhet på nätet.",
+  "scenarioSv": "Ni pratar om hur matematik skyddar information och hjälper till att planera.",
   "discussionPoints": [
-   "Skrev du hemliga meddelanden när du var barn? Hur gjorde du?",
-   "Hur skapar du ett bra lösenord?",
-   "Vilka tjänster på nätet använder du där säkerheten är viktig?",
-   "Tycker du att staten ska få avlyssna krypterade meddelanden? Varför eller varför inte?"
+   "Har du skrivit hemliga meddelanden som barn? Hur gjorde du?",
+   "Var i vardagen använder du kryptografi utan att tänka på det?",
+   "Vilka bivillkor har du när du planerar din vecka?",
+   "Vilka parametrar skulle du ändra i en modell av trafiken där du bor?"
   ]
  },
  "standard": 2
