@@ -1,18 +1,20 @@
 {
  "id": "m.mossor",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
- "titleSv": "Mossor",
- "titleJa": "コケ",
- "descriptionSv": "Lär dig hur mossor lever utan rötter och blommor, känna igen vanliga mossor i skogen och på myren och förstå varför mossor är viktiga i naturen.",
- "descriptionJa": "{根|ね}も{花|はな}もないコケがどのように{生|い}きているか、{森|もり}や{湿原|しつげん}でよく{見|み}かけるコケの{見分|みわ}け{方|かた}、そしてコケが{自然|しぜん}の{中|なか}でなぜ{大切|たいせつ}なのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Säd på åkern och mossa i skogen",
+ "titleJa": "{畑|はたけ}の{穀物|こくもつ}と{森|もり}のコケ",
+ "descriptionSv": "Lär dig berätta hur säd odlas och skördas och beskriva hur mossor växer och sprider sig utan frön.",
+ "descriptionJa": "{穀物|こくもつ}がどのように{栽培|さいばい}され、{収穫|しゅうかく}されるかを{話|はな}し、コケが{種|たね}なしでどのように{育|そだ}ち、{広|ひろ}がるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A04-T03",
  "tags": [
-  "växter",
-  "natur"
+  "biologi",
+  "växter"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.sadesvaxter"
+ ],
  "related": [],
  "recommendedOrder": 2800.64,
  "words": [
@@ -58,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Mossor med lupp",
+  "titleSv": "Från åkern till skogskanten",
   "paragraphs": [
-   "Klass 8B har lektion ute i skogen bakom skolan i Umeå. Läraren Ali delar ut en lupp till varje elev. – I dag ska vi titta på något som alla går på men ingen ser: mossor, säger han. I Sverige finns det omkring tusen olika arter.",
-   "Marken under träden är täckt av en tjock mossmatta. Den mesta mossan är väggmossa, med röda strån. Bredvid växer husmossa. – Räkna våningarna, säger Ali. Varje våning är ett år. Sara räknar till sju.",
-   "Under luppen ser eleverna att varje bladmossa är en liten växt med strå och blad. Mossor har inga rötter. De tar in vatten med hela kroppen och behöver mycket fukt. Därför trivs de där det är skuggigt och fuktigt. På vissa mossor sitter bruna sporkapslar på tunna strån. Vid ån växer levermossa som platta, gröna band på en sten.",
-   "Längre bort börjar myren. Där växer vitmossa och björnmossa. Ali tar upp lite vitmossa och trycker. Det rinner vatten mellan fingrarna. – Vitmossan kan suga upp tjugo gånger sin egen vikt i vatten, säger han.",
-   "På vägen tillbaka går klassen förbi en gammal stenmur som är helt mossig. Där växer kvastmossa i små tuvor. – Mossor är pionjärväxter, säger Ali. De kan växa direkt på sten, där inget annat kan växa. Sedan blir de till jord åt andra växter."
+   "Säd är gräs som människan har odlat i tusentals år för att få kornen. I Sverige skiljer man mellan säd som sås på hösten och vårsäd, som sås i april eller maj och skördas samma år. Korn och havre är oftast vårsäd. I norra Sverige, där vintern är lång, odlar man nästan bara vårsäd.",
+   "Förr var skörden ett hårt arbete. Man skar säden för hand och tröskade den sedan, alltså tog bort kornen från stråna. Efter det kastade man säden upp i luften. Vinden tog de lätta agnarna, och de tunga kornen föll ner. I dag gör skördetröskan allt detta på en gång, ute på åkern. Kvar blir en stubbåker med korta, gula strån, där gäss och tranor letar efter korn på hösten.",
+   "Vid skogskanten börjar en helt annan värld. Där är det skuggigt och fuktigt, och stenar och gamla träd är ofta mossiga. På marken kan en mjuk mossmatta täcka stora ytor. Mossor har inga rötter som tar upp vatten. I stället tar de in vatten genom hela ytan, nästan som en tvättsvamp.",
+   "De flesta mossor är bladmossor. Om man tittar i en lupp ser man att varje mossa har ett litet strå med många små blad runt om. Levermossor ser annorlunda ut. De liknar ofta platta gröna band som ligger tätt mot en blöt sten eller marken vid en å.",
+   "Mossor har varken blommor eller frön. På våren kommer det i stället upp tunna strån med en sporkapsel högst upp. Där inne finns tusentals mycket små korn, som vinden kan bära långt bort. Landar ett korn på en blöt plats, kan en ny mossa börja växa."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur gammal är husmossan som Sara tittar på?",
+    "promptSv": "När sår man vårsäd?",
     "options": [
-     "Ett år",
-     "Tusen år",
-     "Ungefär sju år",
-     "Tjugo år"
+     "I augusti",
+     "På hösten",
+     "I april eller maj",
+     "Mitt i vintern"
     ],
     "correctIndex": 2,
-    "explanationSv": "Varje våning är ett år. Sara räknar till sju.",
-    "explanationJa": "{段|だん}が{七|なな}つなので、だいたい7{年|ねん}です。"
+    "explanationSv": "I Sverige skiljer man mellan säd som sås på hösten och vårsäd, som sås i april eller maj och skördas samma år.",
+    "explanationJa": "{春|はる}まきの{穀物|こくもつ}は4{月|がつ}か5{月|がつ}に{種|たね}をまき、{同|おな}じ{年|とし}に{収穫|しゅうかく}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför trivs mossor där det är skuggigt och fuktigt?",
-    "options": [
-     "De har långa rötter",
-     "De behöver mycket sol",
-     "De tar in vatten med hela kroppen",
-     "De växer bara på vintern"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Mossor har inga rötter. De tar in vatten med hela kroppen och behöver mycket fukt. Därför trivs de där det är skuggigt och fuktigt.",
-    "explanationJa": "コケには{根|ね}がなく、{体|からだ}{全体|ぜんたい}で{水|みず}を{取|と}り{込|こ}むからです。"
+    "focus": "detail",
+    "statementSv": "Förr skilde man agnarna från kornen med hjälp av vinden.",
+    "correct": true,
+    "explanationSv": "Vinden tog de lätta agnarna, och de tunga kornen föll ner.",
+    "explanationJa": "{風|かぜ}が{軽|かる}いもみ{殻|がら}を{飛|と}ばし、{重|おも}い{粒|つぶ}が{下|した}に{落|お}ちました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer när Ali trycker på vitmossan?",
+    "focus": "usage",
+    "promptSv": "Vad kallas en åker där bara korta strån står kvar efter skörden?",
     "options": [
-     "Den går sönder",
-     "Det rinner vatten mellan fingrarna",
-     "Den blir röd",
-     "Det kommer sporkapslar"
+     "En mossmatta",
+     "En stubbåker",
+     "En skördetröska",
+     "En vårsäd"
     ],
     "correctIndex": 1,
-    "explanationSv": "Ali tar upp lite vitmossa och trycker. Det rinner vatten mellan fingrarna.",
-    "explanationJa": "{指|ゆび}の{間|あいだ}から{水|みず}が{流|なが}れ{出|で}ます。"
+    "explanationSv": "Kvar blir en stubbåker med korta, gula strån, där gäss och tranor letar efter korn på hösten.",
+    "explanationJa": "{収穫|しゅうかく}のあと、{短|みじか}い{黄色|きいろ}い{茎|くき}の{残|のこ}る{畑|はたけ}は「stubbåker」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Levermossan växer som platta, gröna band.",
-    "correct": true,
-    "explanationSv": "Vid ån växer levermossa som platta, gröna band på en sten.",
-    "explanationJa": "{苔類|たいるい}は{平|たい}らな{緑|みどり}の{帯|おび}のように{生|は}えています。"
+    "focus": "inference",
+    "statementSv": "Mossor behöver rötter för att få vatten.",
+    "correct": false,
+    "explanationSv": "I stället tar de in vatten genom hela ytan, nästan som en tvättsvamp.",
+    "explanationJa": "コケは{根|ね}で{水|みず}を{吸|す}うのではなく、{体|からだ}の{表面|ひょうめん}{全体|ぜんたい}から{水|みず}を{取|と}り{込|こ}みます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mossor kan bara växa där det redan finns mycket jord.",
-    "correct": false,
-    "explanationSv": "De kan växa direkt på sten, där inget annat kan växa.",
-    "explanationJa": "コケは{石|いし}の{上|うえ}に{直接|ちょくせつ}{生|は}えることができます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige finns drygt 1 000 mossarter; mossor saknar rötter och tar upp vatten över hela ytan; många tål att torka ut och lever upp igen när de blir blöta.",
-    "source": "SLU Artdatabanken, ”Rödlista 2020” (1 040 bedömningsbara mossarter); SLU Artdatabanken, ”Mossor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vitmossor (Sphagnum) kan hålla 20–25 gånger sin torrvikt i vatten och bildar torv; husmossa (Hylocomium splendens) bildar en ny ”våning” per år; väggmossa (Pleurozium schreberi) användes förr som tätning mellan timmerstockar; björnmossa (Polytrichum commune) kan bli omkring 40 cm hög.",
-    "source": "Hallingbäck & Holmåsen, ”Mossor – en fälthandbok”; Den virtuella floran, Naturhistoriska riksmuseet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Hur kan en ny mossa börja växa långt från den gamla?",
+    "options": [
+     "Fåglar bär frön dit",
+     "Rötterna växer långt",
+     "Människor sår den",
+     "Vinden bär små korn från sporkapseln"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Där inne finns tusentals mycket små korn, som vinden kan bära långt bort.",
+    "explanationJa": "{蒴|さく}の{中|なか}の{小|ちい}さな{胞子|ほうし}は、{風|かぜ}で{遠|とお}くまで{運|はこ}ばれます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om mossor i skogen, i trädgården och i Japan.",
+  "scenarioSv": "Ni pratar om odling och om naturen nära staden.",
   "discussionPoints": [
-   "Var har du sett mycket mossa?",
-   "I Japan finns det berömda mossträdgårdar. Har du besökt någon?",
-   "Tycker du att mossa på ett tak eller en gräsmatta är fint eller ett problem?",
-   "Varför tror du att mossor kan leva på sten?"
+   "Vilken säd odlar man mest i Japan, och när skördar man den?",
+   "Har du sett en skördetröska arbeta?",
+   "Var har du sett mossa, och hur såg den ut?",
+   "Varför tror du att mossa är så viktig i japanska trädgårdar?"
   ]
  },
  "standard": 2
