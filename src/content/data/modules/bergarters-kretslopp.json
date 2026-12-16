@@ -1,19 +1,20 @@
 {
  "id": "m.bergarters-kretslopp",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Bergarters kretslopp",
  "titleJa": "{岩石|がんせき}の{循環|じゅんかん}",
- "descriptionSv": "Lär dig hur en bergart steg för steg kan bli en annan i bergarternas kretslopp och hur en geolog arbetar i fält.",
- "descriptionJa": "{岩石|がんせき}の{循環|じゅんかん}の{中|なか}で、ある{岩石|がんせき}が{少|すこ}しずつ{別|べつ}の{岩石|がんせき}になるしくみと、{地質学者|ちしつがくしゃ}の{野外|やがい}での{仕事|しごと}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur geologer undersöker berget och hur bergarter långsamt bildas, bryts ner och blir nya bergarter i ett kretslopp.",
+ "descriptionJa": "{地質学者|ちしつがくしゃ}が{岩|いわ}をどう{調|しら}べるか、そして{岩石|がんせき}がゆっくりとでき、{壊|こわ}れ、また{新|あたら}しい{岩石|がんせき}になる{循環|じゅんかん}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A01-T02",
  "tags": [
-  "natur",
   "geologi",
   "bergarter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.stenbrott-och-gruvor"
+ ],
  "related": [],
  "recommendedOrder": 2500.6333999999997,
  "words": [
@@ -59,107 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Stenens långa resa",
+  "titleSv": "Ett kretslopp i sten",
   "paragraphs": [
-   "Hiro studerar geologi och är på fältarbete i Dalarna med geologen Anna. De ska kartlägga berggrunden, och Anna har med sig en gammal berggrundskarta. Med sin hammare tar hon ett stenprov, och Hiro tittar på det i en lupp.",
-   "– Stenar ser ut att aldrig förändras, säger Anna. Men de är en del av ett ständigt kretslopp. En bergart kan bli till en annan, bit för bit. Geologiska processer går bara mycket långsamt.",
-   "Hon ritar kretsloppet i Hiros bok. Först nöter vatten, is och vind ner berget. Floderna transporterar sand och lera ut i havet. Där sjunker de till botten, och lagren pressas ihop till sedimentära bergarter.",
-   "– Om de sedan hamnar djupt ner i jorden, omvandlar hetta och tryck dem till metamorfa bergarter, fortsätter Anna. Blir det ännu varmare smälter stenen. När den svalnar igen bildas en magmatisk bergart, och processen börjar om. Varje stadium kan ta många miljoner år.",
-   "– En geolog från Skottland, James Hutton, beskrev det här redan på 1700-talet. Han förstod att jorden måste vara mycket äldre än man trodde då. Hiro tittar på stenprovet. Det är gnejs. – Den har alltså varit något annat en gång, säger han. – Ja, och en dag blir den något nytt, svarar Anna."
+   "Geologi är vetenskapen om jorden, om berg och stenar och hur de förändras. Den som arbetar med geologi kallas geolog. En geolog går ofta ut i naturen och tar stenprov med en hammare. Proven undersöks sedan i ett laboratorium. Med hjälp av många prov kan man göra en berggrundskarta, som visar vilka bergarter som finns under marken i ett område.",
+   "Jordskorpan ser fast och stilla ut, men den är i ständig förändring. Det går bara så långsamt att vi inte märker det. Geologer talar därför om bergarternas kretslopp: samma material kan bli olika bergarter många gånger under jordens historia.",
+   "Kretsloppet har flera stadier. I det första stadiet kommer smält sten upp ur djupet och stelnar. Så bildas magmatiska bergarter, till exempel granit.",
+   "I nästa stadium bryts berget ner. Vatten, is och vind nöter på stenen, och små bitar lossnar. Floder och isar transporterar sedan bitarna, ibland mycket långt. Till slut lägger sig sand och lera i lager på botten av sjöar och hav. Under lång tid trycks lagren ihop till nya, sedimentära bergarter, som sandsten.",
+   "Om bergarterna sedan hamnar djupt ner i jordskorpan, kan värme och tryck förändra dem till metamorfa bergarter. Och om de smälter, börjar kretsloppet om igen. Ett varv kan ta hundratals miljoner år. Det låter som en mycket lång tid, men med geologiska mått är det inte särskilt långt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har Anna med sig för att kartlägga berggrunden?",
+    "promptSv": "Vad visar en berggrundskarta?",
     "options": [
-     "En kompass och en båt",
-     "En bit dynamit",
-     "En gammal berggrundskarta",
-     "En bok om Skottland"
+     "Vilka bergarter som finns under marken",
+     "Var vägarna går",
+     "Hur vädret blir",
+     "Var det bor människor"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… Anna har med sig en gammal berggrundskarta.",
-    "explanationJa": "{古|ふる}い{地質図|ちしつず}です。"
+    "correctIndex": 0,
+    "explanationSv": "Med hjälp av många prov kan man göra en berggrundskarta, som visar vilka bergarter som finns under marken i ett område.",
+    "explanationJa": "たくさんの{試料|しりょう}をもとに、ある{地域|ちいき}の{地下|ちか}にどんな{岩石|がんせき}があるかを{示|しめ}す{地質図|ちしつず}を{作|つく}ることができます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad transporterar floderna ut i havet?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att jordskorpan är i ständig förändring?",
     "options": [
-     "Sand och lera",
-     "Stora klippor av granit",
-     "Smält sten",
-     "Is och snö"
+     "Den förändras aldrig",
+     "Den förändras bara på vintern",
+     "Den förändras hela tiden",
+     "Den förändras mycket snabbt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Floderna transporterar sand och lera ut i havet.",
-    "explanationJa": "{砂|すな}と{泥|どろ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Vad omvandlar bergarterna djupt nere i jorden?",
-    "options": [
-     "Vind och regn",
-     "Floder och hav",
-     "Växter och djur",
-     "Hetta och tryck"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… omvandlar hetta och tryck dem till metamorfa bergarter …",
-    "explanationJa": "{熱|ねつ}と{圧力|あつりょく}です。"
+    "correctIndex": 2,
+    "explanationSv": "Jordskorpan ser fast och stilla ut, men den är i ständig förändring.",
+    "explanationJa": "{地殻|ちかく}は{固|かた}く{動|うご}かないように{見|み}えますが、{絶|た}えず{変化|へんか}しています。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Floder och isar kan transportera bitar av sten långt.",
+    "correct": true,
+    "explanationSv": "Floder och isar transporterar sedan bitarna, ibland mycket långt.",
+    "explanationJa": "{川|かわ}や{氷河|ひょうが}は、{石|いし}のかけらを{時|とき}にはとても{遠|とお}くまで{運|はこ}びます。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Enligt Anna går geologiska processer snabbt.",
-    "correct": false,
-    "explanationSv": "Geologiska processer går bara mycket långsamt.",
-    "explanationJa": "{地質学的|ちしつがくてき}な{過程|かてい}はとてもゆっくりです。"
+    "promptSv": "Hur bildas sandsten?",
+    "options": [
+     "Lager av sand trycks ihop under lång tid",
+     "Smält sten kommer upp och stelnar",
+     "Värme och tryck förändrar granit",
+     "Vinden nöter på berget"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Under lång tid trycks lagren ihop till nya, sedimentära bergarter, som sandsten.",
+    "explanationJa": "{長|なが}い{時間|じかん}をかけて{層|そう}が{押|お}し{固|かた}められ、{砂岩|さがん}のような{新|あたら}しい{堆積岩|たいせきがん}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "James Hutton förstod att jorden var mycket gammal.",
-    "correct": true,
-    "explanationSv": "Han förstod att jorden måste vara mycket äldre än man trodde då.",
-    "explanationJa": "{地球|ちきゅう}は{当時|とうじ}{考|かんが}えられていたよりずっと{古|ふる}いと{気|き}づきました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bergarternas kretslopp: berg nöts ner, materialet transporteras och avsätts som sediment som blir sedimentära bergarter; hetta och tryck ger metamorfa bergarter; när berget smälter och svalnar bildas nya magmatiska bergarter.",
-    "source": "SGU; Nationalencyklopedin, ”bergarternas kretslopp”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "James Hutton (1726–1797), en skotsk naturforskare, beskrev berggrundens ständiga kretslopp och drog slutsatsen att jorden är mycket gammal (Theory of the Earth, 1788).",
-    "source": "Nationalencyklopedin, ”James Hutton”; Encyclopaedia Britannica, ”James Hutton”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sveriges geologiska undersökning (SGU) tar fram berggrundskartor över Sverige.",
-    "source": "SGU, ”Berggrundskartor”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Ett varv i bergarternas kretslopp tar några tusen år.",
+    "correct": false,
+    "explanationSv": "Ett varv kan ta hundratals miljoner år.",
+    "explanationJa": "{岩石|がんせき}の{循環|じゅんかん}の{一周|いっしゅう}には、{何億年|なんおくねん}もかかることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur jorden och stenarna förändras.",
+  "scenarioSv": "Ni pratar om berg och stenar och om hur jorden förändras.",
   "discussionPoints": [
-   "Hur kan du förklara bergarternas kretslopp med egna ord?",
-   "Vilket stadium i kretsloppet tycker du är mest spännande?",
+   "Har du samlat stenar som barn eller som vuxen? Varför?",
+   "Vilka spår av jordens förändring kan man se i naturen?",
    "Skulle du vilja arbeta som geolog? Varför eller varför inte?",
-   "Vad tror du att platsen där du bor ser ut som om en miljon år?"
+   "Japan har många vulkaner. Vad vet du om bergarterna där?"
   ]
  },
  "standard": 2
