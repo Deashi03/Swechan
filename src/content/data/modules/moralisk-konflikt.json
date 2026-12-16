@@ -1,18 +1,20 @@
 {
  "id": "m.moralisk-konflikt",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Moralisk konflikt",
  "titleJa": "{道徳的|どうとくてき}な{葛藤|かっとう}",
- "descriptionSv": "Lär dig ord för att beskriva svåra val mellan två saker som båda är viktiga, och för att tala om samvete och dubbelmoral.",
- "descriptionJa": "どちらも{大切|たいせつ}な{二|ふた}つのことの{間|あいだ}での{難|むずか}しい{選択|せんたく}を{表|あらわ}す{言葉|ことば}や、{良心|りょうしん}と{二重基準|にじゅうきじゅん}について{話|はな}すための{言葉|ことば}を{学|まな}びます。",
+ "descriptionSv": "Lär dig tala om svåra val, där två viktiga saker står mot varandra.",
+ "descriptionJa": "{大切|たいせつ}な{二|ふた}つのことがぶつかり{合|あ}う、{難|むずか}しい{選択|せんたく}について{話|はな}せるようになります。",
  "categoryId": "R04-A04-T03",
  "tags": [
   "filosofi",
   "etik"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.dygder-och-karaktar"
+ ],
  "related": [],
  "recommendedOrder": 2200.5237,
  "words": [
@@ -61,10 +63,10 @@
   "titleSv": "Vännen eller sanningen?",
   "paragraphs": [
    "Johan arbetar på ett litet företag. En dag upptäcker han att hans bästa vän och kollega Erik har tagit pengar från kassan. Erik lovar att betala tillbaka och ber Johan att inte säga något till chefen.",
-   "Johan hamnar i en lojalitetskonflikt. Han vill inte svika sin vän, men han vill inte heller gå emot sina principer. Två saker som båda är viktiga för honom verkar vara oförenliga: lojalitet mot en vän och ärlighet mot arbetsplatsen. Det är en typisk värdekonflikt.",
-   "Johan känner sig kluven. Han får motstridiga råd från sina andra vänner, och på natten har han samvetskval och kan inte sova. Han funderar på en kompromiss: Erik får en vecka på sig att berätta själv. Är det försvarbart, eller är det bara ett sätt att slippa välja?",
-   "Det blir inte lättare när Johan tänker på chefen. Hon talar ofta om ärlighet, men själv tar hon hem saker från kontoret. Är det inte dubbelmoral? När hon dessutom anställde sin egen bror, såg alla att hon hade en intressekonflikt. Johan vill inte delta i något hyckleri, men han vet att också han har gjort fel ibland.",
-   "Till slut bestämmer sig Johan för att prioritera ärligheten. Han är principfast och vill inte ge vika, men han går till Erik först. – Jag förstår, säger Erik. Jag berättar själv i morgon. Moraliska konflikter har sällan en enkel lösning, men de visar vad vi verkligen tycker är viktigt."
+   "Johan hamnar i en lojalitetskonflikt. Han vill inte svika sin vän, men han vill inte heller ljuga för sin arbetsplats. Två saker som båda är viktiga för honom går inte att få på samma gång. Det är en typisk värdekonflikt. På natten har han samvetskval och kan inte sova.",
+   "Det blir inte lättare när Johan tänker på chefen. Hon talar ofta om ärlighet, men själv tar hon hem saker från kontoret. Är det inte dubbelmoral? Johan vill inte delta i något hyckleri, men han vet att också han har gjort fel ibland. Ändå känns det som en orättvisa om bara Erik ska straffas.",
+   "Johan tänker på det han har läst om Aristoteles. Feghet vore att inte säga något alls. Men att gå direkt till chefen, utan att prata med Erik först, känns för hårt. Kanske finns den gyllene medelvägen någonstans mittemellan?",
+   "Till slut bestämmer sig Johan. Han vill inte ge vika, men han går till Erik först. – Antingen berättar du själv, eller så gör jag det, säger han. – Jag förstår, säger Erik. Jag berättar i morgon. För Johan handlar rättvisa om att alla följer samma regler, även hans bästa vän."
   ],
   "questions": [
    {
@@ -79,63 +81,63 @@
      "Slutat på företaget"
     ],
     "correctIndex": 2,
-    "explanationSv": "… hans bästa vän och kollega Erik har tagit pengar från kassan.",
-    "explanationJa": "{店|みせ}のレジからお{金|かね}を{取|と}りました。"
+    "explanationSv": "En dag upptäcker han att hans bästa vän och kollega Erik har tagit pengar från kassan.",
+    "explanationJa": "エリックは{会社|かいしゃ}のレジからお{金|かね}を{取|と}りました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka två saker står mot varandra för Johan?",
-    "options": [
-     "Pengar och fritid",
-     "Familj och resor",
-     "Lojalitet mot en vän och ärlighet mot arbetsplatsen",
-     "Mat och hälsa"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… lojalitet mot en vän och ärlighet mot arbetsplatsen.",
-    "explanationJa": "{友|とも}だちへの{忠誠|ちゅうせい}と、{職場|しょくば}への{正直|しょうじき}さです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kan man säga att chefen visar dubbelmoral?",
     "options": [
      "Hon arbetar för mycket",
      "Hon ger alla högre lön",
-     "Hon talar om ärlighet men tar själv hem saker från kontoret",
-     "Hon är för sträng mot Erik"
+     "Hon är för sträng mot Erik",
+     "Hon talar om ärlighet men tar själv hem saker från kontoret"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanationSv": "Hon talar ofta om ärlighet, men själv tar hon hem saker från kontoret.",
-    "explanationJa": "{正直|しょうじき}さについて{話|はな}すのに、{自分|じぶん}は{会社|かいしゃ}の{物|もの}を{持|も}ち{帰|かえ}っているからです。"
+    "explanationJa": "{上司|じょうし}は{正直|しょうじき}さを{語|かた}りながら、{自分|じぶん}は{会社|かいしゃ}の{物|もの}を{持|も}ち{帰|かえ}っています。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
     "statementSv": "Johan sover gott på natten.",
     "correct": false,
-    "explanationSv": "… på natten har han samvetskval och kan inte sova.",
-    "explanationJa": "{良心|りょうしん}の{呵責|かしゃく}で{眠|ねむ}れません。"
+    "explanationSv": "På natten har han samvetskval och kan inte sova.",
+    "explanationJa": "ヨーハンは{良心|りょうしん}の{呵責|かしゃく}で{夜|よる}{眠|ねむ}れません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad skulle vara feghet för Johan enligt texten?",
+    "options": [
+     "Att prata med Erik",
+     "Att läsa om Aristoteles",
+     "Att gå hem från jobbet",
+     "Att inte säga något alls"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Feghet vore att inte säga något alls.",
+    "explanationJa": "{何|なに}も{言|い}わないことは{臆病|おくびょう}さだ、とヨーハンは{考|かんが}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
+    "focus": "detail",
     "statementSv": "Johan pratar med Erik innan han gör något annat.",
     "correct": true,
-    "explanationSv": "… men han går till Erik först.",
-    "explanationJa": "まずエリックのところへ{行|い}きます。"
+    "explanationSv": "Han vill inte ge vika, men han går till Erik först.",
+    "explanationJa": "ヨーハンは、まずエリックのところへ{行|い}きます。"
    }
   ],
   "factSources": [
    {
-    "text": "Texten är en påhittad vardagsscen utan faktapåståenden.",
-    "source": "påhittad scen",
-    "checked": "2026-12-03",
+    "text": "Texten är en påhittad vardagsscen. Aristoteles beskriver modet som en mitt mellan feghet och dumdristighet.",
+    "source": "påhittad scen; Nationalencyklopedin, uppslagsordet Aristoteles",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -145,7 +147,7 @@
   "discussionPoints": [
    "Har du någon gång hamnat i en lojalitetskonflikt?",
    "Vad skulle du göra i Johans situation?",
-   "När är det rätt att ge vika, och när ska man vara principfast?",
+   "När är det rätt att ge vika, och när ska man stå emot?",
    "Kan du ge ett exempel på dubbelmoral i samhället?"
   ]
  },
