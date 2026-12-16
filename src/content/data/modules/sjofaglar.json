@@ -1,19 +1,21 @@
 {
  "id": "m.sjofaglar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sjöfåglar",
  "titleJa": "{水鳥|みずどり}",
- "descriptionSv": "Lär dig känna igen änder, svanar, gäss, måsar och andra fåglar vid sjöar och hav, och hur deras kroppar är gjorda för ett liv i vatten.",
- "descriptionJa": "カモ、ハクチョウ、ガン、カモメなど、{湖|みずうみ}や{海|うみ}にいる{鳥|とり}の{見分|みわ}け{方|かた}と、その{体|からだ}が{水|みず}の{中|なか}の{生活|せいかつ}にどう{合|あ}っているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig känna igen och berätta om vanliga änder och svanar vid sjöar och hav i Sverige, och hur man ser skillnad på dem.",
+ "descriptionJa": "スウェーデンの{湖|みずうみ}や{海|うみ}でよく{見|み}かけるカモやハクチョウを{見分|みわ}け、その{違|ちが}いについて{話|はな}せるようになります。",
  "categoryId": "R05-A03-T02",
  "tags": [
+  "fritid",
   "natur",
-  "djur",
   "fåglar"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hur-en-fisk-fungerar"
+ ],
  "related": [],
  "recommendedOrder": 2700.5149,
  "words": [
@@ -59,102 +61,90 @@
   }
  ],
  "reading": {
-  "titleSv": "En dag vid havet",
+  "titleSv": "Fåglar vid havet i Halland",
   "paragraphs": [
-   "Det är maj, och Emma tar med sin japanska vän Yuki till en fågelplats vid havet i Halland. – Här kan man se nästan alla sjöfåglar vi har i Sverige, säger Emma.",
-   "Nära stranden simmar flera sorters änder, bland annat några gräsänder. Hanarna har grönt huvud och en vit ring runt halsen. Längre ut ligger en grupp ejdrar. – Förr samlade man ejderns dun till täcken, berättar Emma. En knipa dyker och kommer upp igen en bit bort, och en skrake med lång röd näbb fångar en fisk. Längre ut ligger en lom djupt i vattnet.",
-   "På en sten sitter tre skarvar och sträcker ut vingarna. – Varför gör de så? frågar Yuki. – De torkar vingarna efter att ha dykt efter fisk, svarar Emma.",
-   "Över vattnet flyger tärnor. De har svart hjässa och röd näbb, och ibland dyker de rakt ner i vattnet. – En sorts tärna flyger ända från Arktis till Antarktis och tillbaka varje år, säger Emma. Yuki tycker att det låter otroligt.",
-   "När de äter sina smörgåsar kommer en stor trut och vill ha mat. Den har en röd fläck på näbben och är mycket större än en vanlig mås. Yuki tittar på dess fötter. – Den har simhud mellan tårna, som änderna! På vägen hem ser de två knölsvanar, en sångsvan och många grågäss på en äng. Gässen äter gräs. – I Japan har vi också svanar på vintern, säger Yuki."
+   "Det är maj, och Emma tar med sin japanska vän Yuki till en plats vid havet i Halland. – Här kan man se många av de sjöfåglar vi har i Sverige, säger Emma.",
+   "Nära stranden simmar flera sorters änder, bland annat några gräsänder. – Gräsanden är den vanligaste anden i Sverige, berättar Emma. Hanarna har grönt huvud och en vit ring runt halsen.",
+   "Längre ut ligger en grupp ejdrar. En knipa dyker och kommer upp igen en bit bort. Sedan dyker en skrake och kommer upp med en fisk. – Den är snabbare än jag, skrattar Yuki.",
+   "På vägen hem går de förbi en liten sjö. Där simmar två knölsvanar med böjda halsar. Lite längre bort står en sångsvan med rak hals och ropar högt.",
+   "– Sångsvanen känner jag igen, säger Yuki. Många sångsvanar flyger till Japan på vintern. Hemma kallar vi den för ”den stora svanen”."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad samlade man förr från ejdern?",
+    "promptSv": "Vilken and är vanligast i Sverige?",
     "options": [
-     "Dun till täcken",
-     "Ägg till mat",
-     "Fisk",
-     "Gräs till bon"
+     "Ejdern",
+     "Gräsanden",
+     "Knipan",
+     "Skraken"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Förr samlade man ejderns dun till täcken …",
-    "explanationJa": "{昔|むかし}はホンケワタガモの{綿羽|めんう}を{集|あつ}めて{掛|か}け{布団|ぶとん}にしていました。"
+    "correctIndex": 1,
+    "explanationSv": "– Gräsanden är den vanligaste anden i Sverige, berättar Emma.",
+    "explanationJa": "スウェーデンでいちばん{多|おお}いカモはマガモです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sträcker skarvarna ut vingarna?",
-    "options": [
-     "De torkar vingarna",
-     "De ska flyga iväg",
-     "De är arga",
-     "De visar sig för honorna"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "De torkar vingarna efter att ha dykt efter fisk …",
-    "explanationJa": "{魚|さかな}を{捕|と}るために{潜|もぐ}ったあと、{翼|つばさ}を{乾|かわ}かしているのです。"
+    "focus": "detail",
+    "statementSv": "Skraken kommer upp ur vattnet med en fisk.",
+    "correct": true,
+    "explanationSv": "Sedan dyker en skrake och kommer upp med en fisk.",
+    "explanationJa": "アイサは{潜|もぐ}って、{魚|さかな}をくわえて{上|あ}がってきます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur kunde Emma och Yuki se att det var en trut?",
+    "focus": "usage",
+    "promptSv": "Hur kan man se skillnad på en knölsvan och en sångsvan?",
     "options": [
-     "Den hade en röd fläck på näbben",
-     "Den hade svart hjässa",
-     "Den var helt svart",
-     "Den hade en vit ring runt halsen"
+     "Knölsvanen har ofta böjd hals, sångsvanen rak.",
+     "Knölsvanen är svart, sångsvanen vit.",
+     "Sångsvanen kan inte simma.",
+     "Knölsvanen är mycket mindre."
     ],
     "correctIndex": 0,
-    "explanationSv": "Den har en röd fläck på näbben.",
-    "explanationJa": "くちばしに{赤|あか}い{斑点|はんてん}がありました。"
+    "explanationSv": "Där simmar två knölsvanar med böjda halsar.",
+    "explanationJa": "コブハクチョウは{首|くび}を{曲|ま}げていて、オオハクチョウは{首|くび}をまっすぐにしています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Tärnorna har svart hjässa och röd näbb.",
+    "focus": "inference",
+    "statementSv": "Yuki har sett sångsvanar förut.",
     "correct": true,
-    "explanationSv": "De har svart hjässa och röd näbb …",
-    "explanationJa": "アジサシは{頭|あたま}のてっぺんが{黒|くろ}く、くちばしが{赤|あか}いです。"
+    "explanationSv": "– Sångsvanen känner jag igen, säger Yuki.",
+    "explanationJa": "ユキは{日本|にほん}でオオハクチョウを{見|み}たことがあるので、{知|し}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Yuki har aldrig sett svanar förut.",
-    "correct": false,
-    "explanationSv": "– I Japan har vi också svanar på vintern, säger Yuki.",
-    "explanationJa": "{日本|にほん}でも{冬|ふゆ}にハクチョウが{見|み}られるので、{見|み}たことがあると{考|かんが}えられます。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en knipa dyker?",
+    "options": [
+     "Den flyger högt upp.",
+     "Den sover på en sten.",
+     "Den simmar ner under vattnet.",
+     "Den äter gräs."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En knipa dyker och kommer upp igen en bit bort.",
+    "explanationJa": "「dyka」は{水|みず}の{中|なか}に{潜|もぐ}ることです。"
    }
   ],
   "factSources": [
    {
-    "text": "Gräsanden är Sveriges vanligaste and. Ejderdun har länge samlats och använts i täcken och kuddar.",
-    "source": "Nationalencyklopedin, ”gräsand”, ”ejder”",
-    "checked": "2026-12-02",
+    "text": "Gräsanden är Sveriges vanligaste and.",
+    "source": "Nationalencyklopedin, ”gräsand”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Skarvar sitter ofta med utbredda vingar efter att de har dykt, bland annat för att torka dem.",
-    "source": "Nationalencyklopedin, ”skarvar”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Silvertärnan flyttar mellan Arktis och Antarktis och har den längsta kända flyttningen bland fåglar.",
-    "source": "Nationalencyklopedin, ”silvertärna”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Gråtruten har en röd fläck på näbben. Sångsvanar övervintrar bland annat i Japan.",
-    "source": "Nationalencyklopedin, ”gråtrut”, ”sångsvan”",
-    "checked": "2026-12-02",
+    "text": "Sångsvanar övervintrar bland annat i Japan.",
+    "source": "Nationalencyklopedin, ”sångsvan”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -164,8 +154,8 @@
   "discussionPoints": [
    "Vilka sjöfåglar har du sett i Sverige?",
    "Matar du änder eller svanar ibland?",
-   "Vad tycker du om måsar och trutar i staden?",
-   "Vilka sjöfåglar finns där du kommer ifrån?"
+   "Vilka fåglar finns vid sjöar och hav i Japan?",
+   "Vilken fågel tycker du är vackrast? Varför?"
   ]
  },
  "standard": 2

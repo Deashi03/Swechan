@@ -1,19 +1,21 @@
 {
  "id": "m.bin-och-humlor",
  "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Bin och humlor",
- "titleJa": "ミツバチとマルハナバチ",
- "descriptionSv": "Lär dig hur ett bisamhälle fungerar, varför bin och humlor är viktiga för blommor och frukt och hur man kan hjälpa vildbina.",
- "descriptionJa": "ミツバチの{群|む}れがどのように{成|な}り{立|た}っているか、ミツバチやマルハナバチがなぜ{花|はな}や{果物|くだもの}にとって{大切|たいせつ}なのか、{野生|やせい}のハチをどう{助|たす}けられるのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Bin och biodling",
+ "titleJa": "ミツバチと{養蜂|ようほう}",
+ "descriptionSv": "Lär dig berätta hur ett bisamhälle fungerar, vad en biodlare gör och hur man kan hjälpa vildbina.",
+ "descriptionJa": "ミツバチの{群|む}れのしくみ、{養蜂家|ようほうか}の{仕事|しごと}、そして{野生|やせい}のハチを{助|たす}ける{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R05-A03-T04",
  "tags": [
+  "fritid",
   "natur",
-  "djur",
   "insekter"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.sjofaglar"
+ ],
  "related": [],
  "recommendedOrder": 2700.5159,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Ett besök hos biodlaren",
   "paragraphs": [
-   "Sara hälsar på sin morbror Per, som är biodlare. Han har sex bikupor i trädgården. Saras första fråga är om bina sticker. – Bara om de blir rädda, säger Per. Ett bi har en gadd längst bak på kroppen. När ett bi sticker en människa dör biet ofta efteråt. En geting kan sticka flera gånger.",
+   "Sara hälsar på sin morbror Per, som är biodlare. Han har sex bikupor i trädgården. Saras första fråga är om bina sticker. – Bara om de blir rädda, säger Per. Ett bi har en gadd längst bak på kroppen. När ett bi sticker en människa dör biet ofta efteråt.",
    "Per öppnar en bikupa. Inne i den hänger vaxkakor med tusentals små rum. – Varje bikupa är ett bisamhälle, säger Per. På sommaren kan det bo tiotusentals bin i ett samhälle, men det finns bara en drottning. Hon lägger alla äggen. De andra honorna arbetar, och hanarna kallas drönare.",
-   "Bina flyger från blomma till blomma och samlar nektar och pollen. Av nektarn gör de honung. När de flyger runt pollinerar de blommorna, och då kan träden få frukt. – Utan bin och andra insekter skulle vi få mycket färre äpplen, säger Per.",
-   "Vid blommorna surrar några stora, håriga bin med svarta och gula ränder. – Det är humlor, säger Per. De klarar kyla bättre än honungsbin, så de flyger tidigt på våren.",
-   "Per berättar att det finns omkring 300 arter av vildbin i Sverige. De flesta bor inte i samhällen, utan lever ensamma. Men många arter blir allt ovanligare. Innan Sara åker hem bygger de ett bihotell av trä, så att vildbina får fler platser att lägga sina ägg på."
+   "Det surrar runt blommorna i trädgården. Bina flyger från blomma till blomma och samlar en söt saft, och av den gör de honung. Samtidigt hjälper de blommorna, så att träden kan få frukt. – Utan bin skulle vi få mycket färre äpplen, säger Per.",
+   "Per berättar att det finns omkring 300 sorters vildbin i Sverige. De flesta bor inte i samhällen, utan lever ensamma. Men många av dem blir allt ovanligare.",
+   "Innan Sara åker hem bygger de ett bihotell av trä, så att vildbina får fler platser att lägga sina ägg på."
   ],
   "questions": [
    {
@@ -74,14 +76,14 @@
     "focus": "detail",
     "promptSv": "Vad händer ofta med ett bi när det sticker en människa?",
     "options": [
-     "Det flyger hem till drottningen",
-     "Det gör honung",
-     "Det dör",
-     "Det blir en drönare"
+     "Det flyger hem till drottningen.",
+     "Det gör honung.",
+     "Det dör.",
+     "Det blir en drönare."
     ],
     "correctIndex": 2,
     "explanationSv": "När ett bi sticker en människa dör biet ofta efteråt.",
-    "explanationJa": "ハチはたいてい{死|し}んでしまいます。"
+    "explanationJa": "{人|ひと}を{刺|さ}したミツバチは、たいていそのあと{死|し}んでしまいます。"
    },
    {
     "kind": "choice",
@@ -92,35 +94,35 @@
      "Drottningen",
      "Drönarna",
      "Biodlaren",
-     "Humlorna"
+     "Vildbina"
     ],
     "correctIndex": 0,
-    "explanationSv": "… det finns bara en drottning. Hon lägger alla äggen.",
-    "explanationJa": "{女王|じょおう}バチです。"
+    "explanationSv": "Hon lägger alla äggen.",
+    "explanationJa": "{卵|たまご}を{全部|ぜんぶ}{産|う}むのは{女王|じょおう}バチです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att bina pollinerar blommorna?",
+    "promptSv": "Vad finns inne i en bikupa?",
     "options": [
-     "De äter upp blommorna",
-     "De bygger bo i blommorna",
-     "De sticker blommorna",
-     "De för pollen från blomma till blomma"
+     "Vaxkakor med många små rum",
+     "Ett bihotell av trä",
+     "Blommor och frukt",
+     "Små hål i marken"
     ],
-    "correctIndex": 3,
-    "explanationSv": "När de flyger runt pollinerar de blommorna, och då kan träden få frukt.",
-    "explanationJa": "{花粉|かふん}を{花|はな}から{花|はな}へ{運|はこ}ぶことです。"
+    "correctIndex": 0,
+    "explanationSv": "Inne i den hänger vaxkakor med tusentals små rum.",
+    "explanationJa": "{巣箱|すばこ}の{中|なか}には、{小|ちい}さな{部屋|へや}がたくさんある{巣板|すいた}が{下|さ}がっています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Humlor klarar kyla sämre än honungsbin.",
+    "statementSv": "De flesta vildbin lever tillsammans i stora samhällen.",
     "correct": false,
-    "explanationSv": "De klarar kyla bättre än honungsbin, så de flyger tidigt på våren.",
-    "explanationJa": "マルハナバチのほうが{寒|さむ}さに{強|つよ}いです。"
+    "explanationSv": "De flesta bor inte i samhällen, utan lever ensamma.",
+    "explanationJa": "ほとんどの{野生|やせい}のハチは{群|む}れをつくらず、{単独|たんどく}で{暮|く}らしています。"
    },
    {
     "kind": "truefalse",
@@ -128,45 +130,21 @@
     "focus": "inference",
     "statementSv": "Ett bihotell är till för vildbin, inte för honungsbin.",
     "correct": true,
-    "explanationSv": "… de bygger ett bihotell av trä, så att vildbina får fler platser att lägga sina ägg på.",
-    "explanationJa": "{野生|やせい}のハチのためのものです。"
+    "explanationSv": "Innan Sara åker hem bygger de ett bihotell av trä, så att vildbina får fler platser att lägga sina ägg på.",
+    "explanationJa": "ハチのホテルは、{野生|やせい}のハチが{卵|たまご}を{産|う}む{場所|ばしょ}を{増|ふ}やすためのものです。"
    }
   ],
   "factSources": [
    {
-    "text": "Ett bisamhälle av honungsbin har en drottning som lägger äggen; på sommaren kan samhället bestå av flera tiotusentals bin, mest arbetsbin (honor) och några hundra till några tusen drönare (hanar).",
+    "text": "Ett bisamhälle av honungsbin har en drottning som lägger äggen; på sommaren kan samhället bestå av flera tiotusentals bin.",
     "source": "Nationalencyklopedin, ”honungsbi”; Jordbruksverket, ”Biodling”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Drönarna saknar gadd och arbetar inte. Arbetsbiets gadd har hullingar och fastnar ofta i huden på däggdjur, så biet dör; getingar kan sticka flera gånger.",
-    "source": "Nationalencyklopedin, ”honungsbi”, ”getingar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bin bygger vaxkakor med sexkantiga celler där de lagrar honung och pollen och där drottningen lägger ägg; honung görs av nektar.",
-    "source": "Nationalencyklopedin, ”honung”, ”vaxkaka”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Insekter som bin och humlor pollinerar många odlade växter, till exempel äppelträd; utan pollinerande insekter minskar skörden av många frukter och bär kraftigt.",
-    "source": "Naturvårdsverket, ”Vilda pollinatörer och pollinering”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Humlor kan värma upp sina flygmuskler och flyger därför vid lägre temperaturer än honungsbin, tidigt på våren.",
-    "source": "Nationalencyklopedin, ”humlor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige finns cirka 300 arter av vildbin, varav cirka 40 är humlor; de flesta vildbin lever ensamma, och många arter har minskat.",
+    "text": "I Sverige finns cirka 300 arter av vildbin; de flesta lever ensamma, och många arter har minskat.",
     "source": "Naturvårdsverket, ”Vilda pollinatörer”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]

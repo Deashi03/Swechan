@@ -1,19 +1,21 @@
 {
  "id": "m.snowboard",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "Snowboard",
- "titleJa": "スノーボード",
- "descriptionSv": "Att tala om snowboard: utrustningen och hur man börjar, hur man tar sig upp och ner i backen, vad man gör i parken och i halfpipe, och vad man måste tänka på för att åka säkert, särskilt utanför pisten där det kan gå laviner.",
- "descriptionJa": "スノーボードについて{話|はな}せるようになります。{道具|どうぐ}と{始|はじ}め{方|かた}、ゲレンデの{上|のぼ}り{下|お}り、パークやハーフパイプでの{滑|すべ}り、そして{安全|あんぜん}に{滑|すべ}るために{気|き}をつけること、とくに{雪崩|なだれ}が{起|お}きるコース{外|がい}での{注意|ちゅうい}を{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Snowboard och boxning",
+ "titleJa": "スノーボードとボクシング",
+ "descriptionSv": "Lär dig berätta hur man börjar åka snowboard och åker säkert, och hur man förklarar några slag i boxning.",
+ "descriptionJa": "スノーボードの{始|はじ}め{方|かた}と{安全|あんぜん}な{滑|すべ}り{方|かた}、そしてボクシングのパンチの{打|う}ち{方|かた}を{説明|せつめい}できるようになります。",
  "categoryId": "R08-A04-T05",
  "tags": [
+  "fritid",
   "sport",
-  "vintersport",
-  "fritid"
+  "vintersport"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.en-helg-med-vintersport"
+ ],
  "related": [],
  "recommendedOrder": 4610.5188,
  "words": [
@@ -62,10 +64,10 @@
   "titleSv": "Yuki lär Sara åka snowboard",
   "paragraphs": [
    "Yuki kommer från Sapporo och har åkt snowboard sedan hon var tio år. Hennes kollega Sara har bara åkt skidor. En helg i februari åker de till Åre, och Yuki lovar att lära Sara åka snowboard.",
-   "Sara hyr en snowboard och snowboardkängor. Yuki visar hur man spänner bindningarna och hur man står på brädan. Först ska Sara bara hitta balansen. Sedan åker de släplift, och Sara faller två gånger innan hon kommer upp.",
-   "Hela förmiddagen ramlar Sara om och om igen i den gröna pisten. – Det är därför jag har ryggskydd, skrattar hon. Yuki har också hjälm och annan skyddsutrustning. Den svarta pisten är för brant för Sara. På eftermiddagen klarar hon att svänga flera gånger i rad. Yuki carvar förbi henne och gör ett litet hopp vid kanten av pisten. Hon landar mjukt och vinkar.",
-   "I parken ser de några ungdomar åka i en halfpipe. – I Japan är halfpipe stort, säger Yuki. Ayumu Hirano vann guld i halfpipe i OS 2022. Snowboard blev en gren i OS redan 1998, i Nagano.",
-   "Yuki berättar om pudersnön på Hokkaido. Där åker många offpist, men det kan gå laviner. – Om man åker utanför pisten måste man ha lavinsändare, spade och en lång stav att söka med, och man ska kolla lavinprognosen, säger Yuki. Sara bestämmer sig för att stanna i pisten ett tag till."
+   "Sara hyr en bräda och skor. Yuki visar hur man spänner bindningarna och hur man står på brädan. Sedan åker de släplift, och Sara faller två gånger innan hon kommer upp. Hela förmiddagen ramlar hon i den gröna pisten. – Det är därför jag har ryggskydd, skrattar hon.",
+   "På eftermiddagen klarar Sara att svänga flera gånger i rad. Yuki carvar förbi henne och vinkar. I parken ser de några ungdomar åka i en halfpipe. – I Japan är halfpipe stort, säger Yuki.",
+   "Yuki berättar om den lätta snön på Hokkaido. Där åker många offpist, men det kan gå laviner. – Då måste man ha lavinsändare och spade, säger hon. Sara bestämmer sig för att stanna i pisten ett tag till.",
+   "På kvällen går de till hotellets gym. Sara tränar boxning hemma i Stockholm, och nu är det hennes tur att vara lärare. Hon visar hur man slår en krok från sidan och en uppercut underifrån. – Det här är lättare än snowboard! säger Yuki."
   ],
   "questions": [
    {
@@ -75,13 +77,13 @@
     "promptSv": "Vad visar Yuki först?",
     "options": [
      "Hur man spänner bindningarna",
-     "Hur man gör ett hopp",
      "Hur man carvar",
-     "Hur man åker i halfpipe"
+     "Hur man åker i halfpipe",
+     "Hur man slår en krok"
     ],
     "correctIndex": 0,
     "explanationSv": "Yuki visar hur man spänner bindningarna och hur man står på brädan.",
-    "explanationJa": "ビンディングの{締|し}め{方|かた}を{見|み}せます。"
+    "explanationJa": "まずビンディングの{締|し}め{方|かた}と、{板|いた}の{上|うえ}での{立|た}ち{方|かた}を{見|み}せます。"
    },
    {
     "kind": "choice",
@@ -89,38 +91,38 @@
     "focus": "detail",
     "promptSv": "Varför har Sara ryggskydd?",
     "options": [
-     "Hon faller ofta",
-     "Det är kallt",
-     "Det är regel i liften",
-     "Yuki vill det"
+     "Hon ramlar ofta.",
+     "Det är kallt.",
+     "Det är en regel i liften.",
+     "Hon ska åka offpist."
     ],
     "correctIndex": 0,
-    "explanationSv": "Hela förmiddagen ramlar Sara om och om igen i den gröna pisten. – Det är därför jag har ryggskydd …",
-    "explanationJa": "{何度|なんど}も{転|ころ}ぶからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "När blev snowboard en gren i OS?",
-    "options": [
-     "2022",
-     "1998",
-     "1922",
-     "2007"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Snowboard blev en gren i OS redan 1998, i Nagano.",
-    "explanationJa": "1998{年|ねん}の{長野|ながの}オリンピックです。"
+    "explanationSv": "– Det är därför jag har ryggskydd, skrattar hon.",
+    "explanationJa": "{何度|なんど}も{転|ころ}ぶので、バックプロテクターをつけています。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Yuki säger att man ska ha lavinsändare om man åker offpist.",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Man behöver en lavinsändare när man åker offpist.",
     "correct": true,
-    "explanationSv": "– Om man åker utanför pisten måste man ha lavinsändare, spade och en lång stav att söka med …",
-    "explanationJa": "コース{外|がい}を{滑|すべ}るならビーコンが{必要|ひつよう}だと{言|い}っています。"
+    "explanationSv": "– Då måste man ha lavinsändare och spade, säger hon.",
+    "explanationJa": "コース{外|がい}を{滑|すべ}るなら、{雪崩|なだれ}ビーコンとスコップが{必要|ひつよう}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Hur går en uppercut?",
+    "options": [
+     "Underifrån och upp",
+     "Från sidan",
+     "Rakt fram",
+     "Uppifrån och ner"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon visar hur man slår en krok från sidan och en uppercut underifrån.",
+    "explanationJa": "アッパーカットは{下|した}から{上|うえ}に{打|う}つパンチです。"
    },
    {
     "kind": "truefalse",
@@ -134,32 +136,20 @@
   ],
   "factSources": [
    {
-    "text": "Snowboard blev olympisk gren vid vinter-OS i Nagano 1998 (bland annat halfpipe).",
-    "source": "Olympics.com; Wikipedia, Snowboarding at the 1998 Winter Olympics",
-    "checked": "2026-11-27",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ayumu Hirano vann OS-guld i halfpipe för herrar i Peking 2022, Japans första OS-guld i snowboard.",
-    "source": "Olympics.com, Ayumu Hirano (athlete profile); The Japan Times 2022-02-11",
-    "checked": "2026-11-27",
-    "recheck": "aldrig"
-   },
-   {
     "text": "Den som åker utanför pisten bör ha lavinsändare, spade och sond och kontrollera lavinprognosen.",
     "source": "Naturvårdsverket, lavinprognoser.se; Fjällsäkerhetsrådet",
-    "checked": "2026-11-27",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om snowboard, om säkerhet i backen och om snö i Sverige och Japan.",
+  "scenarioSv": "Ni pratar om snowboard, boxning och om att lära någon en ny sport.",
   "discussionPoints": [
    "Har du åkt snowboard? Var det svårt i början?",
    "Ska alla ha hjälm och ryggskydd i backen? Varför?",
    "Skulle du vilja åka offpist? Vad behöver man tänka på?",
-   "Har du hört att snön på Hokkaido är speciell? Vad vet du om den?"
+   "Har du lärt någon en sport? Hur gick det?"
   ]
  },
  "standard": 2
