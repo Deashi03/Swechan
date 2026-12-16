@@ -1,19 +1,20 @@
 {
  "id": "m.lackor-och-stopp",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-16",
  "titleSv": "Läckor och stopp",
  "titleJa": "{水|みず}もれと{詰|つ}まり",
- "descriptionSv": "Du lär dig att beskriva och anmäla vanliga problem med vatten och avlopp, både hemma och i staden, och att förstå vad kommunen gör när kranvattnet inte fungerar.",
- "descriptionJa": "{家|いえ}や{町|まち}で{起|お}こる{上下水道|じょうげすいどう}のよくある{問題|もんだい}を{説明|せつめい}して{届|とど}け{出|で}る{方法|ほうほう}と、{水道|すいどう}が{使|つか}えないときに{市|し}が{何|なに}をするのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad som orsakar läckor och stopp, hur man upptäcker dem och vad som händer när vattnet försvinner.",
+ "descriptionJa": "{水|みず}もれや{詰|つ}まりの{原因|げんいん}、それに{気|き}づく{方法|ほうほう}、そして{水|みず}が{止|と}まったときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "vatten",
-  "avlopp",
-  "boende"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.pumpstationer"
+ ],
  "related": [],
  "recommendedOrder": 4110.6288,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En vecka med vattenproblem",
+  "titleSv": "När vatten hamnar på fel ställe",
   "paragraphs": [
-   "Måndag: Sara ser en fuktfläck i taket i köket. Grannens diskmaskin har läckt i flera veckor, och nu har det blivit en vattenläcka. – Om jag hade haft en läckagevakt hade jag märkt det tidigare, säger grannen. Nu ska försäkringsbolaget titta på vattenskadan.",
-   "Onsdag: Vattnet i Saras diskho rinner inte ner. Det är stopp. Hon försöker rensa avloppet själv, men det hjälper inte. En rörmokare kommer och spolar röret med högt tryck. – Det var en fettpropp, säger han. Häll aldrig ut fett i diskhon.",
-   "Torsdag: En gammal ledning under gatan får ett rörbrott, och gatan står under vatten. Kommunen meddelar vattenavstängning i hela kvarteret. Vid skolan ställer kommunen ut en stor behållare med nödvatten, och Sara hämtar vatten i flaskor.",
-   "Fredag: Vattnet kommer tillbaka, men det är grumligt. Kommunen ger en kokningsrekommendation. Man ska koka vattnet innan man dricker det, tills nya prover visar att det går att dricka igen.",
-   "På kvällen luktar det avlopp från en brunn på gatan, och vatten kommer upp ur den. Sara felanmäler det på kommunens webbplats. På natten kommer en spolbil och rensar ledningen. – Först när vattnet inte fungerar förstår man hur viktigt det är, säger Sara."
+   "Vatten i ledningar gör stor nytta, men när det hamnar på fel ställe kan det bli dyrt. Vatten som läcker ut och avlopp som får stopp är bland de vanligaste skadorna i svenska hem.",
+   "I köket börjar många stopp med fett. När man häller ut fett från stekpannan i diskhon blir det hårt när det kommer ut i det kalla röret. Med tiden bildas en fettpropp som stoppar avloppet. Om man inte kan rensa det själv får man beställa en spolbil, som sprutar in vatten med mycket högt tryck och spolar röret rent. Det är bättre att torka ur pannan med papper.",
+   "En läcka märks inte alltid direkt. Ofta är det först när en fuktfläck syns i taket under badrummet som man förstår att något är fel. Därför lägger många en läckagevakt på golvet under diskmaskinen och tvättmaskinen. Om den blir blöt piper den, och en del modeller stänger själva av vattnet.",
+   "Ute i staden kan det bli ett rörbrott, när en gammal huvudledning spricker under gatan. Vattnet kan då komma upp genom vägbanan, och hela kvarteret kan bli utan vatten i flera timmar. Ibland skadas ledningar också vid ett vägbygge, när en grävmaskin träffar ett rör. Om vattnet är borta länge ställer kommunen ut behållare med nödvatten, där man kan hämta dricksvatten i egna flaskor.",
+   "Vid kraftiga regn kan avloppsledningarna bli så fulla att reningsverket inte kan ta emot allt. Då kan man bli tvungen att brädda, alltså släppa ut avloppsvatten direkt i en sjö. Det görs för att vattnet inte ska komma upp i källarna, men efteråt kan det bli förbjudet att bada."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför har Sara en fuktfläck i taket?",
+    "promptSv": "Vad gör en spolbil?",
     "options": [
-     "Grannens diskmaskin har läckt",
-     "Det har regnat in genom taket",
-     "Hennes eget rör har gått sönder",
-     "Det har varit ett rörbrott på gatan"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Grannens diskmaskin har läckt i flera veckor, och nu har det blivit en vattenläcka.",
-    "explanationJa": "{上|うえ}の{階|かい}の{隣人|りんじん}の{食器洗|しょっきあら}い{機|き}から{水|みず}がもれていたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad var det som stoppade avloppet i diskhon?",
-    "options": [
-     "Hår och tvål",
-     "Rötter från ett träd",
-     "Fett som hade blivit hårt",
-     "En våtservett"
+     "Delar ut nödvatten",
+     "Lagar vägbanan",
+     "Sprutar in vatten med högt tryck och spolar röret rent",
+     "Piper när golvet blir blött"
     ],
     "correctIndex": 2,
-    "explanationSv": "Det var en fettpropp, säger han.",
-    "explanationJa": "{固|かた}まった{油|あぶら}が{原因|げんいん}でした。"
+    "explanationSv": "Om man inte kan rensa det själv får man beställa en spolbil, som sprutar in vatten med mycket högt tryck och spolar röret rent.",
+    "explanationJa": "{自分|じぶん}で{掃除|そうじ}できないときは、{高圧洗浄車|こうあつせんじょうしゃ}を{呼|よ}びます。{高圧洗浄車|こうあつせんじょうしゃ}はとても{高|たか}い{圧力|あつりょく}で{水|みず}を{吹|ふ}きこみ、{管|かん}をきれいに{洗|あら}い{流|なが}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En läcka märks alltid direkt.",
+    "correct": false,
+    "explanationSv": "En läcka märks inte alltid direkt.",
+    "explanationJa": "{水|みず}もれは、いつもすぐに{気|き}づくとはかぎりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var kunde Sara hämta vatten under vattenavstängningen?",
+    "focus": "usage",
+    "promptSv": "Var lägger man ofta en läckagevakt?",
     "options": [
-     "Hos grannen",
-     "I affären",
-     "Vid reningsverket",
-     "Vid skolan"
+     "Under diskmaskinen och tvättmaskinen",
+     "I diskhon",
+     "På vägbanan",
+     "I huvudledningen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Vid skolan ställer kommunen ut en stor behållare med nödvatten.",
-    "explanationJa": "{学校|がっこう}で{応急給水|おうきゅうきゅうすい}を{受|う}けられました。"
+    "correctIndex": 0,
+    "explanationSv": "Därför lägger många en läckagevakt på golvet under diskmaskinen och tvättmaskinen.",
+    "explanationJa": "そのため、{多|おお}くの{人|ひと}が{食器洗|しょっきあら}い{機|き}や{洗濯機|せんたくき}の{下|した}の{床|ゆか}に{漏水|ろうすい}センサーを{置|お}いています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "På fredagen kunde man dricka vattnet direkt från kranen.",
-    "correct": false,
-    "explanationSv": "Man ska koka vattnet innan man dricker det.",
-    "explanationJa": "{煮沸|しゃふつ}してから{飲|の}む{必要|ひつよう}がありました。"
+    "focus": "inference",
+    "promptSv": "Hur kan man undvika en fettpropp?",
+    "options": [
+     "Hälla fettet i diskhon",
+     "Torka ur stekpannan med papper",
+     "Beställa nödvatten",
+     "Spola golvet i garaget"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det är bättre att torka ur pannan med papper.",
+    "explanationJa": "フライパンは{紙|かみ}でふき{取|と}るほうがいいです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sara löste inte stoppet i diskhon själv.",
+    "statementSv": "När man bräddar skyddar man källarna, men sjön blir smutsigare.",
     "correct": true,
-    "explanationSv": "Hon försöker rensa avloppet själv, men det hjälper inte. En rörmokare kommer och spolar röret.",
-    "explanationJa": "{自分|じぶん}ではできず、{配管工|はいかんこう}が{直|なお}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Fett som hälls ut i avloppet stelnar när det kallnar och är en vanlig orsak till stopp i ledningarna.",
-    "source": "Svenskt Vatten, ”Spola rätt”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kommunen kan ge kokningsrekommendation när dricksvattnet kan innehålla bakterier, och då ska vattnet kokas innan man dricker det.",
-    "source": "Livsmedelsverket, ”Kokningsrekommendation”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "explanationSv": "Det görs för att vattnet inte ska komma upp i källarna, men efteråt kan det bli förbjudet att bada.",
+    "explanationJa": "それは{水|みず}が{地下室|ちかしつ}に{上|あ}がってこないようにするためですが、そのあと{泳|およ}ぐことが{禁止|きんし}されることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om problem med vatten och avlopp hemma och i staden.",
+  "scenarioSv": "Ni pratar om vattenskador och vad man kan göra för att undvika dem.",
   "discussionPoints": [
-   "Har du haft stopp i avloppet hemma? Hur löste du det?",
-   "Vad gör du med fettet från stekpannan?",
-   "Har du varit med om att kranvattnet inte gick att dricka?",
-   "Vem ringer man när det läcker där du bor?"
+   "Har du haft en läcka eller ett stopp hemma? Vad gjorde du?",
+   "Vad gör du med fettet efter att du har stekt något?",
+   "Skulle du köpa en läckagevakt? Varför eller varför inte?",
+   "Hur skulle du klara dig om kranvattnet var borta i två dagar?"
   ]
  },
  "standard": 2
