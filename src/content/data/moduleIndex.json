@@ -46598,11 +46598,11 @@
   {
    "id": "m.sanktioner-och-forhandlingar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Sanktioner och förhandlingar",
    "titleJa": "{制裁|せいさい}と{交渉|こうしょう}",
-   "descriptionSv": "Lär dig hur länder pressar varandra med sanktioner och bojkotter, och hur förhandlingar kan leda från dödläge till en uppgörelse.",
-   "descriptionJa": "{国|くに}どうしが{制裁|せいさい}やボイコットでどのように{圧力|あつりょく}をかけ{合|あ}うか、そして{交渉|こうしょう}が{行|い}き{詰|づ}まりからどのように{合意|ごうい}にたどり{着|つ}くかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara hur länder pressar varandra utan våld, hur sanktioner kan påverka vanliga människor och hur en förhandling kan komma ur ett dödläge.",
+   "descriptionJa": "{国|くに}どうしが{武力|ぶりょく}を{使|つか}わずにどのように{圧力|あつりょく}をかけ{合|あ}うか、{制裁|せいさい}が{普通|ふつう}の{人|ひと}びとにどう{影響|えいきょう}するか、そして{交渉|こうしょう}がどうやって{行|い}き{詰|づ}まりから{抜|ぬ}け{出|だ}せるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
@@ -46660,11 +46660,11 @@
   {
    "id": "m.allianser-och-samarbete",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Allianser och samarbete",
    "titleJa": "{同盟|どうめい}と{協力|きょうりょく}",
-   "descriptionSv": "Lär dig prata om hur länder samarbetar för sin säkerhet, om försvarsallianser som Nato och om hur Sverige gick från alliansfrihet till medlemskap.",
-   "descriptionJa": "{国|くに}どうしが{安全|あんぜん}のためにどう{協力|きょうりょく}するか、NATOのような{防衛同盟|ぼうえいどうめい}、そしてスウェーデンが{非同盟|ひどうめい}から{加盟|かめい}へと{変|か}わったことについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig förklara hur länder samarbetar för sin säkerhet, vad en försvarsallians lovar och hur Sverige gick från alliansfrihet till medlemskap i Nato.",
+   "descriptionJa": "{国|くに}どうしが{安全|あんぜん}のためにどう{協力|きょうりょく}するか、{防衛同盟|ぼうえいどうめい}が{何|なに}を{約束|やくそく}するか、そしてスウェーデンが{非同盟|ひどうめい}からNATO{加盟|かめい}へとどう{変|か}わったかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
@@ -46672,7 +46672,9 @@
     "säkerhet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.sanktioner-och-forhandlingar"
+   ],
    "related": [],
    "recommendedOrder": 1300.6045,
    "words": [
@@ -46723,19 +46725,21 @@
   {
    "id": "m.internationella-konflikter",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Internationella konflikter",
    "titleJa": "{国際紛争|こくさいふんそう}",
-   "descriptionSv": "Lär dig ord för att förstå nyheter om krig och konflikter: hur de börjar och växer, hur civila drabbas och hur man når fred.",
-   "descriptionJa": "{戦争|せんそう}や{紛争|ふんそう}のニュースを{理解|りかい}するための{言葉|ことば}を{学|まな}びます。{紛争|ふんそう}がどう{始|はじ}まり{拡大|かくだい}するか、{市民|しみん}がどんな{被害|ひがい}を{受|う}けるか、そしてどのように{平和|へいわ}に{至|いた}るかがわかるようになります。",
+   "descriptionSv": "Lär dig förklara vad som händer när ett land angriper ett annat, hur krig kan förändra livet hemma och hur kriget i Ukraina har påverkat Sveriges säkerhet.",
+   "descriptionJa": "ある{国|くに}がほかの{国|くに}を{攻撃|こうげき}すると{何|なに}が{起|お}きるか、{戦争|せんそう}が{国内|こくない}の{生活|せいかつ}をどう{変|か}えるか、そしてウクライナでの{戦争|せんそう}がスウェーデンの{安全保障|あんぜんほしょう}にどう{影響|えいきょう}したかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
     "internationellt",
-    "krig"
+    "säkerhet"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.allianser-och-samarbete"
+   ],
    "related": [],
    "recommendedOrder": 1300.605,
    "words": [
@@ -46786,18 +46790,20 @@
   {
    "id": "m.liberalism",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Liberalism",
-   "titleJa": "{自由主義|じゆうしゅぎ}",
-   "descriptionSv": "Lär dig vad liberalismen står för och hur idéer om frihet för individen och för marknaden har format samhället i Sverige och i andra länder.",
-   "descriptionJa": "{自由主義|じゆうしゅぎ}が{何|なに}を{大切|たいせつ}にするか、そして{個人|こじん}の{自由|じゆう}や{市場|しじょう}の{自由|じゆう}という{考|かんが}えが、スウェーデンやほかの{国|くに}の{社会|しゃかい}をどう{形|かたち}づくってきたかを{学|まな}びます。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Krigets regler och vägen till fred",
+   "titleJa": "{戦争|せんそう}のルールと{平和|へいわ}への{道|みち}",
+   "descriptionSv": "Lär dig förklara vilka regler som gäller i krig, hur liberala idéer har påverkat dem och vilka steg som leder från vapenvila till fred.",
+   "descriptionJa": "{戦争|せんそう}にどんなルールがあるか、{自由主義|じゆうしゅぎ}の{考|かんが}えがそれにどう{影響|えいきょう}したか、そして{停戦|ていせん}から{平和|へいわ}までどんな{段階|だんかい}があるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T05",
    "tags": [
     "politik",
-    "ideologi"
+    "internationellt"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.internationella-konflikter"
+   ],
    "related": [],
    "recommendedOrder": 1300.6055,
    "words": [
@@ -46848,18 +46854,20 @@
   {
    "id": "m.konservatism",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Konservatism",
    "titleJa": "{保守主義|ほしゅしゅぎ}",
-   "descriptionSv": "Lär dig hur konservatismen ser på samhället: varför traditioner, gemenskap och stabilitet är viktiga och varför förändringar bör ske gradvis.",
-   "descriptionJa": "{保守主義|ほしゅしゅぎ}が{社会|しゃかい}をどう{見|み}るかを{学|まな}びます。なぜ{伝統|でんとう}、{共同体|きょうどうたい}、{安定|あんてい}が{大切|たいせつ}で、なぜ{変化|へんか}は{少|すこ}しずつ{進|すす}めるべきだと{考|かんが}えるのかがわかるようになります。",
+   "descriptionSv": "Lär dig förklara hur konservatismen ser på samhället, varför traditioner och stabilitet är viktiga och hur den skiljer sig från liberalismen.",
+   "descriptionJa": "{保守主義|ほしゅしゅぎ}が{社会|しゃかい}をどう{見|み}るか、なぜ{伝統|でんとう}と{安定|あんてい}が{大切|たいせつ}なのか、そして{自由主義|じゆうしゅぎ}とどう{違|ちが}うのかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T06",
    "tags": [
     "politik",
     "ideologi"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.liberalism"
+   ],
    "related": [],
    "recommendedOrder": 1300.606,
    "words": [
@@ -46910,18 +46918,20 @@
   {
    "id": "m.socialism",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-16",
    "titleSv": "Socialism",
    "titleJa": "{社会主義|しゃかいしゅぎ}",
-   "descriptionSv": "Lär dig socialismens viktigaste idéer, hur arbetarrörelsen växte fram och hur skatter och välfärd kan göra ett samhälle mer jämlikt.",
-   "descriptionJa": "{社会主義|しゃかいしゅぎ}の{大切|たいせつ}な{考|かんが}え{方|かた}、{労働運動|ろうどううんどう}がどう{生|う}まれたか、そして{税金|ぜいきん}と{福祉|ふくし}が{社会|しゃかい}をどのようにより{平等|びょうどう}にできるかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förklara socialismens viktigaste idéer, hur arbetarrörelsen växte fram i Sverige och hur tankarna om jämlikhet möttes med kärleken till landet.",
+   "descriptionJa": "{社会主義|しゃかいしゅぎ}の{大切|たいせつ}な{考|かんが}え{方|かた}、スウェーデンで{労働運動|ろうどううんどう}がどう{生|う}まれたか、そして{平等|びょうどう}の{考|かんが}えと{国|くに}を{愛|あい}する{気持|きも}ちがどう{結|むす}びついたかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A01-T06",
    "tags": [
     "politik",
     "ideologi"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.konservatism"
+   ],
    "related": [],
    "recommendedOrder": 1300.6064999999999,
    "words": [
@@ -48436,11 +48446,11 @@
   {
    "id": "m.anmalan-och-misstanke",
    "contentVersion": 9,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Anmälan och misstanke",
-   "titleJa": "{届|とど}け{出|で}と{嫌疑|けんぎ}",
-   "descriptionSv": "Här lär du dig hur man gör en polisanmälan och beskriver vad som har hänt, och hur polisen talar om misstankar. Du lär dig också skillnaden mellan skäligen misstänkt och misstänkt på sannolika skäl.",
-   "descriptionJa": "ここでは、{警察|けいさつ}に{被害|ひがい}を{届|とど}け{出|で}て{何|なに}が{起|お}きたかを{説明|せつめい}する{方法|ほうほう}と、{警察|けいさつ}が{容疑|ようぎ}についてどう{話|はな}すかを{学|まな}びます。また、「skäligen misstänkt」と「misstänkt på sannolika skäl」の{違|ちが}いもわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Efterlysning och misstanke",
+   "titleJa": "{捜索|そうさく}の{呼|よ}びかけと{嫌疑|けんぎ}",
+   "descriptionSv": "Lär dig förklara hur polisen får hjälp från allmänheten, hur lagen skiljer mellan olika grader av misstanke och vilka rättigheter ett brottsoffer har vid ett förhör.",
+   "descriptionJa": "{警察|けいさつ}が{一般|いっぱん}の{人|ひと}からどのように{協力|きょうりょく}を{得|え}るか、{法律|ほうりつ}が{嫌疑|けんぎ}の{強|つよ}さをどう{区別|くべつ}するか、そして{取|と}り{調|しら}べのときに{被害者|ひがいしゃ}にどんな{権利|けんり}があるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
@@ -48498,18 +48508,20 @@
   {
    "id": "m.vittnen-och-forhor",
    "contentVersion": 10,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Vittnen och förhör",
-   "titleJa": "{証人|しょうにん}と{取|と}り{調|しら}べ",
-   "descriptionSv": "Här lär du dig hur polisen förhör vittnen och misstänkta: hur ett förhör går till, varför ledande frågor ska undvikas och vad det betyder när uppgifter går isär eller när någon nekar.",
-   "descriptionJa": "ここでは、{警察|けいさつ}が{目撃者|もくげきしゃ}や{容疑者|ようぎしゃ}をどのように{取|と}り{調|しら}べるかを{学|まな}びます。{取|と}り{調|しら}べの{進|すす}め{方|かた}、{誘導尋問|ゆうどうじんもん}を{避|さ}けるべき{理由|りゆう}、{証言|しょうげん}が{食|く}い{違|ちが}ったり、{誰|だれ}かが{否認|ひにん}したりするとはどういうことかがわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Från brottsplatsen till förhöret",
+   "titleJa": "{犯行現場|はんこうげんば}から{取|と}り{調|しら}べまで",
+   "descriptionSv": "Lär dig förklara hur polisen tar hand om en brottsplats och säkrar spår, hur ett bra förhör går till och varför ledande frågor ska undvikas.",
+   "descriptionJa": "{警察|けいさつ}が{犯行現場|はんこうげんば}をどう{扱|あつか}い、{痕跡|こんせき}をどう{採取|さいしゅ}するか、よい{取|と}り{調|しら}べはどのように{進|すす}むか、そしてなぜ{誘導尋問|ゆうどうじんもん}を{避|さ}けるべきかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.anmalan-och-misstanke"
+   ],
    "related": [],
    "recommendedOrder": 1400.6024,
    "words": [
@@ -48560,18 +48572,20 @@
   {
    "id": "m.gripande-och-anhallande",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Gripande och anhållande",
    "titleJa": "{逮捕|たいほ}と{身柄|みがら}{拘束|こうそく}",
-   "descriptionSv": "Här lär du dig vad som händer från det att polisen griper någon tills en domstol beslutar om häktning. Du får veta vem som bestämmer i varje steg och vilka skäl som krävs för att en misstänkt ska få stanna kvar.",
-   "descriptionJa": "ここでは、{警察|けいさつ}が{人|ひと}を{逮捕|たいほ}してから、{裁判所|さいばんしょ}が{勾留|こうりゅう}を{決|き}めるまでに{何|なに}が{起|お}きるかを{学|まな}びます。それぞれの{段階|だんかい}で{誰|だれ}が{決|き}めるのか、{容疑者|ようぎしゃ}を{拘束|こうそく}し{続|つづ}けるにはどんな{理由|りゆう}が{必要|ひつよう}かがわかります。",
+   "descriptionSv": "Lär dig förklara vad som händer från det att någon grips tills det blir ett anhållande, vem som bestämmer i varje steg och vilka rättigheter den gripna har.",
+   "descriptionJa": "{人|ひと}が{逮捕|たいほ}されてから{身柄|みがら}{拘束|こうそく}が{決|き}まるまでに{何|なに}が{起|お}きるか、それぞれの{段階|だんかい}で{誰|だれ}が{決|き}めるか、そして{逮捕|たいほ}された{人|ひと}にどんな{権利|けんり}があるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.vittnen-och-forhor"
+   ],
    "related": [],
    "recommendedOrder": 1400.6028999999999,
    "words": [
@@ -48622,18 +48636,20 @@
   {
    "id": "m.husrannsakan-och-beslag",
    "contentVersion": 8,
-   "updatedAt": "2026-12-09",
-   "titleSv": "Husrannsakan och beslag",
-   "titleJa": "{家宅捜索|かたくそうさく}と{押収|おうしゅう}",
-   "descriptionSv": "Här lär du dig hur man pratar om de tvångsmedel som polisen kan använda för att leta efter bevis. Du får veta vad som skiljer en husrannsakan från en kroppsvisitation och vad som händer med saker som polisen tar i beslag.",
-   "descriptionJa": "ここでは、{警察|けいさつ}が{証拠|しょうこ}を{探|さが}すために{使|つか}える{強制処分|きょうせいしょぶん}について{話|はな}す{言葉|ことば}を{学|まな}びます。{家宅捜索|かたくそうさく}とボディチェックの{違|ちが}いや、{警察|けいさつ}が{押収|おうしゅう}した{物|もの}がどうなるかがわかります。",
+   "updatedAt": "2026-12-16",
+   "titleSv": "Häktning och husrannsakan",
+   "titleJa": "{勾留|こうりゅう}と{家宅捜索|かたくそうさく}",
+   "descriptionSv": "Lär dig förklara vilka tvångsmedel polisen får använda, när en domstol kan häkta någon och vilka skäl som krävs för det.",
+   "descriptionJa": "{警察|けいさつ}が{使|つか}える{強制処分|きょうせいしょぶん}、{裁判所|さいばんしょ}が{人|ひと}を{勾留|こうりゅう}できる{場合|ばあい}、そしてそれに{必要|ひつよう}な{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.gripande-och-anhallande"
+   ],
    "related": [],
    "recommendedOrder": 1400.6034,
    "words": [
@@ -48684,18 +48700,20 @@
   {
    "id": "m.forundersokningens-gang",
    "contentVersion": 10,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-16",
    "titleSv": "Förundersökningens gång",
-   "titleJa": "{捜査|そうさ}の{流|なが}れ",
-   "descriptionSv": "Här lär du dig hur en förundersökning går till från början till slut. Du får veta vem som leder den, vilka regler polisen måste följa och vad som händer när utredningen är klar eller läggs ner.",
-   "descriptionJa": "ここでは、{予備捜査|よびそうさ}が{始|はじ}めから{終|お}わりまでどのように{進|すす}むかを{学|まな}びます。{誰|だれ}が{指揮|しき}するのか、{警察|けいさつ}が{守|まも}らなければならない{決|き}まり、そして{捜査|そうさ}が{終|お}わったときや{打|う}ち{切|き}られたときに{何|なに}が{起|お}きるかがわかります。",
+   "titleJa": "{予備捜査|よびそうさ}の{流|なが}れ",
+   "descriptionSv": "Lär dig förklara hur en förundersökning inleds och leds, hur polisen samlar bevis och varför en förundersökning ibland läggs ner.",
+   "descriptionJa": "{予備捜査|よびそうさ}がどのように{始|はじ}まり{指揮|しき}されるか、{警察|けいさつ}がどうやって{証拠|しょうこ}を{集|あつ}めるか、そしてなぜ{捜査|そうさ}が{打|う}ち{切|き}られることがあるのかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A02-T03",
    "tags": [
     "juridik",
     "polis"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.husrannsakan-och-beslag"
+   ],
    "related": [],
    "recommendedOrder": 1400.6071,
    "words": [
@@ -58487,18 +58505,16 @@
    "bodyFile": "stadskarna-och-forort.json"
   },
   {
-   "id": "m.fd-075",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Bostads- & stadsplanering, fortsättning 2 (utkast)",
-   "titleJa": "{地区|ちく}の{改修|かいしゅう}",
-   "descriptionSv": "Lär dig prata om när ett äldre bostadsområde rustas upp: vad som görs med husen, vad det betyder för hyresgästerna och varför renoveringar ibland skapar oro.",
-   "descriptionJa": "{古|ふる}い{住宅地|じゅうたくち}が{改修|かいしゅう}されるときのことについて{話|はな}せるようになります。{建物|たてもの}に{何|なに}がされるのか、{借家人|しゃっかにん}にとってどんな{意味|いみ}があるのか、そしてなぜ{改修|かいしゅう}が{不安|ふあん}を{生|う}むことがあるのかを{学|まな}びます。",
+   "id": "m.nar-bostadsomraden-rustas-upp",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-16",
+   "titleSv": "När bostadsområden rustas upp",
+   "titleJa": "{住宅地|じゅうたくち}の{改修|かいしゅう}",
+   "descriptionSv": "Lär dig förklara vad som händer när gamla hyreshus renoveras, vilka rättigheter hyresgästerna har och hur en renovering kan förändra ett helt område.",
+   "descriptionJa": "{古|ふる}い{賃貸住宅|ちんたいじゅうたく}が{改修|かいしゅう}されるときに{何|なに}が{起|お}きるか、{借|か}り{主|ぬし}にどんな{権利|けんり}があるか、そして{改修|かいしゅう}が{地区|ちく}{全体|ぜんたい}をどう{変|か}えうるかを{説明|せつめい}できるようになります。",
    "categoryId": "R03-A05-T04",
    "tags": [
     "samhälle",
-    "stad",
-    "stadsplanering",
     "boende"
    ],
    "level": "B2",
@@ -58548,7 +58564,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "fd-075.json"
+   "bodyFile": "nar-bostadsomraden-rustas-upp.json"
   },
   {
    "id": "m.industriomraden",
