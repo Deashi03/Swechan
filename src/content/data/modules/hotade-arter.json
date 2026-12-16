@@ -1,19 +1,20 @@
 {
  "id": "m.hotade-arter",
  "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hotade arter",
- "titleJa": "{絶滅危惧種|ぜつめつきぐしゅ}",
- "descriptionSv": "Du lär dig hur rödlistan delar in arter efter hur hotade de är, vad som hotar ålen, torsken och fjällräven och hur artskydd kan hjälpa en art att återhämta sig.",
- "descriptionJa": "レッドリストが{絶滅|ぜつめつ}の{危険度|きけんど}によって{種|しゅ}をどう{分|わ}けるか、ウナギ、タラ、ホッキョクギツネを{何|なに}が{脅|おびや}かしているか、{種|しゅ}の{保護|ほご}がどのように{回復|かいふく}を{助|たす}けるかを{学|まな}びます。",
+ "titleJa": "{絶滅|ぜつめつ}のおそれのある{種|しゅ}",
+ "descriptionSv": "Lär dig förklara hur man bedömer om en art är hotad och varför den genetiska variationen är viktig för att arter ska klara sig.",
+ "descriptionJa": "ある{種|しゅ}に{絶滅|ぜつめつ}のおそれがあるかどうかをどう{判断|はんだん}するか、また{種|しゅ}が{生|い}き{残|のこ}るために{遺伝的|いでんてき}な{多様性|たようせい}がなぜ{大切|たいせつ}かを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T03",
  "tags": [
-  "natur",
-  "miljö",
-  "biologisk mångfald"
+  "ekologi",
+  "naturvård"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.artrikedom"
+ ],
  "related": [],
  "recommendedOrder": 2900.6477,
  "words": [
@@ -59,119 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Arterna på listan",
+  "titleSv": "Arter i fara",
   "paragraphs": [
-   "Sara är forskare och arbetar med den svenska rödlistan. Ungefär vart femte år går hon och hennes kollegor igenom tusentals arter. För varje art bedömer de hur stor risken är att den försvinner från Sverige.",
-   "Arterna delas in i olika grupper. En art som är livskraftig har ett stort bestånd och är inte hotad. Om en art minskar kan den bli nära hotad. Hotade arter delas sedan in i sårbara, starkt hotade och akut hotade. Till sist finns arter som redan är utdöda i Sverige.",
-   "Ålen är ett exempel på en art som är akut hotad. Förr fanns det mycket ål i svenska sjöar och åar. Men dammar stoppar ålarna, och fisket har varit för stort. Ett annat exempel på överfiske är torsken i Östersjön. Beståndet har blivit så litet att man nästan inte får fiska torsk där längre.",
-   "Fjällräven var nära att dö ut i Sverige. I början av 1900-talet ville många ha dess fina päls, och man jagade den hårt. Fjällräven har varit fridlyst sedan 1928, men det tog lång tid innan något hände. Med mycket artskydd, till exempel mat i fjällen, har den återhämtat sig lite. Men den är fortfarande utrotningshotad.",
-   "Förr försökte man utrota rovdjur som varg och lodjur. I dag är de skyddade, men tjuvjakt är fortfarande ett problem. – När en art väl har dött ut kommer den aldrig tillbaka, säger Sara. Därför är det bättre att hjälpa arter i tid, medan de bara är rödlistade som nära hotade."
+   "Varje art har en anpassning till den miljö där den lever. Fjällräven har tjock päls för kylan, och en del växter har långa rötter för torr mark. Men när miljön förändras snabbt, hinner arten inte följa med. Då kan den bli hotad.",
+   "För att veta hur det går för olika arter gör forskarna en rödlista. Där delar man in arterna efter hur stor risken är att de försvinner. En art som har många friska djur på många platser kallas livskraftig. En art som är nära hotad klarar sig ännu, men den kan snart bli hotad om inget görs. Värst är det för de arter som är akut utrotningshotade.",
+   "I Sverige är ungefär var femte art som forskarna har undersökt rödlistad. Många av dem lever i gamla skogar, i ängar och i sjöar, där människor har förändrat landskapet. En rödlistad art behöver inte vara sällsynt överallt i världen, men i Sverige kan den vara nästan borta.",
+   "Inom en art är också den genetiska variationen viktig. Om det finns många olika gener i en grupp, har gruppen bättre motståndskraft mot sjukdomar och ett nytt klimat. Om alla djur är nästan likadana, kan en enda sjukdom döda många.",
+   "Därför sparar man också gamla sorter. En lantras är en gammal sort av husdjur, till exempel kor eller höns, som har levt länge i ett område. I en genbank sparar man frön och celler från många olika sorter. Där finns generna kvar, även om sorterna försvinner ute på gårdarna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ofta görs en ny svensk rödlista?",
+    "promptSv": "Vad kallas en art som har många friska djur på många platser?",
     "options": [
-     "Varje år",
-     "Vart tionde år",
-     "Bara en gång",
-     "Ungefär vart femte år"
+     "Livskraftig",
+     "Nära hotad",
+     "Rödlistad",
+     "Utrotningshotad"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ungefär vart femte år går hon och hennes kollegor igenom tusentals arter.",
-    "explanationJa": "およそ5{年|ねん}ごとです。"
+    "correctIndex": 0,
+    "explanationSv": "En art som har många friska djur på många platser kallas livskraftig.",
+    "explanationJa": "{多|おお}くの{場所|ばしょ}に{健康|けんこう}な{個体|こたい}がたくさんいる{種|しゅ}は「livskraftig（{存続|そんぞく}できる）」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "En art som är livskraftig är inte hotad.",
-    "correct": true,
-    "explanationSv": "En art som är livskraftig har ett stort bestånd och är inte hotad.",
-    "explanationJa": "{低懸念|ていけねん}の{種|しゅ}は{数|かず}が{多|おお}く、{絶滅|ぜつめつ}のおそれはありません。"
+    "statementSv": "En art som är nära hotad har redan försvunnit.",
+    "correct": false,
+    "explanationSv": "En art som är nära hotad klarar sig ännu, men den kan snart bli hotad om inget görs.",
+    "explanationJa": "「nära hotad（{準絶滅危惧|じゅんぜつめつきぐ}）」の{種|しゅ}はまだ{大丈夫|だいじょうぶ}ですが、{何|なに}もしなければすぐに{絶滅|ぜつめつ}のおそれが{出|で}てきます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är ålen akut hotad?",
+    "focus": "inference",
+    "promptSv": "Varför är genetisk variation viktig?",
     "options": [
-     "Vattnet har blivit för kallt",
-     "Andra fiskar äter upp den",
-     "Den har blivit fridlyst",
-     "Dammar stoppar den och fisket har varit för stort"
+     "Den gör djuren större",
+     "Den ger bättre motståndskraft mot sjukdomar",
+     "Den gör att arten blir rödlistad",
+     "Den gör alla djur likadana"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Men dammar stoppar ålarna, och fisket har varit för stort.",
-    "explanationJa": "ダムが{移動|いどう}を{妨|さまた}げ、{漁獲|ぎょかく}が{多|おお}すぎたからです。"
+    "correctIndex": 1,
+    "explanationSv": "Om det finns många olika gener i en grupp, har gruppen bättre motståndskraft mot sjukdomar och ett nytt klimat.",
+    "explanationJa": "さまざまな{遺伝子|いでんし}があると、{病気|びょうき}や{新|あたら}しい{気候|きこう}に{対|たい}する{抵抗力|ていこうりょく}が{強|つよ}くなります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför jagade man fjällräven i början av 1900-talet?",
+    "focus": "usage",
+    "promptSv": "Vad sparar man i en genbank?",
     "options": [
-     "För dess fina päls",
-     "För att den tog får",
-     "För dess kött",
-     "För att den spred sjukdomar"
+     "Frön och celler",
+     "Gamla gårdar",
+     "Rödlistor",
+     "Husdjur"
     ],
     "correctIndex": 0,
-    "explanationSv": "I början av 1900-talet ville många ha dess fina päls, och man jagade den hårt.",
-    "explanationJa": "{美|うつく}しい{毛皮|けがわ}のためです。"
+    "explanationSv": "I en genbank sparar man frön och celler från många olika sorter.",
+    "explanationJa": "ジーンバンクには、たくさんの{品種|ひんしゅ}の{種|たね}や{細胞|さいぼう}が{保存|ほぞん}されています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Sara tycker att man ska vänta med att hjälpa en art tills den nästan har dött ut.",
-    "correct": false,
-    "explanationSv": "Därför är det bättre att hjälpa arter i tid, medan de bara är rödlistade som nära hotade.",
-    "explanationJa": "{早|はや}めに、まだ{準絶滅危惧|じゅんぜつめつきぐ}の{段階|だんかい}で{助|たす}けるほうがよいと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den svenska rödlistan tas fram av SLU Artdatabanken ungefär vart femte år (senast 2025) och använder IUCN:s kategorier: nationellt utdöd, akut hotad, starkt hotad, sårbar, nära hotad, kunskapsbrist och livskraftig. Akut hotad, starkt hotad och sårbar räknas som hotade. Texten skriver förenklat ”utdöda i Sverige” om kategorin nationellt utdöd.",
-    "source": "SLU Artdatabanken, ”Rödlistan”; Sveriges rödlista 2025",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ålen är bedömd som akut hotad i Sverige; vandringshinder som dammar och kraftverk och fiske är bland orsakerna.",
-    "source": "SLU Artdatabanken; Havs- och vattenmyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det östra beståndet av torsk i Östersjön är så svagt att riktat fiske har varit stoppat sedan 2019.",
-    "source": "Havs- och vattenmyndigheten; EU:s fiskeregler för Östersjön",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fjällräven jagades hårt för pälsen i början av 1900-talet och har varit fridlyst i Sverige sedan 1928. Tack vare bland annat stödutfodring har beståndet ökat något, men arten är fortfarande hotad.",
-    "source": "Naturvårdsverket, åtgärdsprogram för fjällräv 2025–2029; SLU Artdatabanken",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Illegal jakt är ett hot mot stora rovdjur som varg, järv och lodjur i Sverige.",
-    "source": "Naturvårdsverket; Polisen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Många rödlistade arter i Sverige lever i gamla skogar.",
+    "correct": true,
+    "explanationSv": "Många av dem lever i gamla skogar, i ängar och i sjöar, där människor har förändrat landskapet.",
+    "explanationJa": "その{多|おお}くは、{人|ひと}が{景観|けいかん}を{変|か}えてしまった{古|ふる}い{森|もり}や{草地|くさち}、{湖|みずうみ}にすんでいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hotade djur och växter och om vad man kan göra för dem.",
+  "scenarioSv": "Ni pratar om djur och växter som kan försvinna.",
   "discussionPoints": [
-   "Vilket hotat djur i ditt hemland känner du till?",
-   "Varför tror du att så många arter har blivit hotade?",
-   "Är det viktigt att rädda en art som nästan har dött ut? Varför?",
-   "Vad kan en vanlig person göra för hotade arter?"
+   "Vilka hotade arter finns det i Japan?",
+   "Varför tror du att det är viktigt att spara gamla lantraser?",
+   "Vad kan vanliga människor göra för att hjälpa hotade arter?",
+   "Tycker du att alla arter är lika viktiga att skydda?"
   ]
  },
  "standard": 2
