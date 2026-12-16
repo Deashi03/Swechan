@@ -1,18 +1,21 @@
 {
  "id": "m.linjetaktik-och-exercis",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Linjetaktik och exercis",
- "titleJa": "{横隊戦術|おうたいせんじゅつ}と{教練|きょうれん}",
- "descriptionSv": "Lär dig hur infanteriet stred i långa linjer på 1700-talet och varför soldaterna måste öva så mycket.",
- "descriptionJa": "18{世紀|せいき}に{歩兵|ほへい}が{長|なが}い{横列|おうれつ}でどのように{戦|たたか}ったか、そしてなぜ{兵士|へいし}がそれほど{訓練|くんれん}しなければならなかったかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Officerare, grader och kommandon",
+ "titleJa": "{将校|しょうこう}、{階級|かいきゅう}、{号令|ごうれい}",
+ "descriptionSv": "Lär dig vilka grader som fanns i en armé på 1600- och 1700-talet och hur man gav order i striden. Du kan också beskriva hur soldaterna bodde och vad de fick av armén.",
+ "descriptionJa": "1600{年代|ねんだい}と1700{年代|ねんだい}の{軍隊|ぐんたい}にどんな{階級|かいきゅう}があり、{戦|たたか}いの{中|なか}でどのように{命令|めいれい}を{出|だ}したかを{学|まな}びます。また、{兵士|へいし}たちがどこに{住|す}み、{軍|ぐん}から{何|なに}を{受|う}け{取|と}ったかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A02-T04",
  "tags": [
   "historia",
-  "krig"
+  "krig",
+  "1600-talet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.uniformer-och-regementen"
+ ],
  "related": [],
  "recommendedOrder": 2000.6418999999999,
  "words": [
@@ -58,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Tre rader och en trumma",
+  "titleSv": "Från rekryt till överste",
   "paragraphs": [
-   "Under 1700-talet slogs arméerna i Europa på ett nytt sätt, med linjetaktik. Infanteriet ställde upp sig i långa linjer med bara tre rader. Fronten kunde vara flera kilometer lång. På det sättet kunde nästan alla soldater skjuta samtidigt, och armén fick stor eldkraft.",
-   "För att linjetaktiken skulle fungera måste soldaterna vara mycket väl övade. Varje dag hade de exercis, och de exercerade i flera timmar. De marscherade i takt efter trumman, vände sig på kommando och laddade geväret i samma ordning varje gång. En väl övad soldat kunde skjuta två eller tre skott i minuten.",
-   "Disciplinen var mycket hård. När officeren ropade Giv akt! skulle alla stå helt stilla. Soldaterna skulle lystra till varje kommando, även när kanonkulor flög över dem. Den som inte lydde kunde få ett hårt straff.",
-   "I striden avancerade bataljonerna långsamt mot varandra. Officerarna väntade länge med att ge eld. Sedan sköt hela linjen en salva på en gång, eller en rad i taget. Efter eldgivningen kunde soldaterna anfalla med bajonetterna på gevären.",
-   "Många tycker i dag att linjetaktiken ser konstig ut: soldaterna stod öppet och sköt på varandra. Men med musköter som inte träffade exakt var det det bästa sättet att få många kulor att träffa fienden på samma gång."
+   "I en armé på 1600- och 1700-talet visste alla vem som fick ge order. Varje regemente leddes av en överste, som ofta var adelsman. Varje kompani hade en kapten, och närmast under honom stod en löjtnant, som tog över när kaptenen inte var där.",
+   "Den lägsta officeren var fänriken. Ordet kommer av fana, och förr var det fänrikens uppgift att bära kompaniets fana i striden. Det var en stor ära, och fänriken var ofta mycket ung. Om han skötte sig bra kunde översten efter några år befordra honom till löjtnant eller kapten.",
+   "Före 1700-talet fanns det inga fasta gradbeteckningar på kläderna. Officerarna visade sin grad på andra sätt, till exempel med ett fint band runt midjan. Varje ny soldat fick i stället en mundering av armén: rock, byxor, hatt, skor och en väska. Den skulle hålla i flera år.",
+   "I striden var det svårt att höra en röst. Därför hade varje kompani en trumslagare. Olika rytmer på trumman betydde olika order, till exempel att soldaterna skulle samlas eller gå framåt. Trumslagarna var ofta bara tolv eller tretton år gamla.",
+   "När soldaterna övade lärde de sig att lyda på kommando. När officeren ropade Giv akt! skulle alla stå helt raka och stilla. På 1600-talet bodde de flesta soldater hemma eller i tält, men under 1700- och 1800-talet blev det vanligt att de bodde i en kasern, där de också övade varje dag."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många rader hade linjerna ofta under 1700-talet?",
+    "promptSv": "Vem ledde ett regemente?",
     "options": [
-     "En",
-     "Tio",
-     "Tjugo",
-     "Tre"
+     "En fänrik",
+     "En löjtnant",
+     "En trumslagare",
+     "En överste"
     ],
     "correctIndex": 3,
-    "explanationSv": "Infanteriet ställde upp sig i långa linjer med bara tre rader.",
-    "explanationJa": "3{列|れつ}でした。"
+    "explanationSv": "Varje regemente leddes av en överste, som ofta var adelsman.",
+    "explanationJa": "それぞれの{連隊|れんたい}は、たいてい{貴族|きぞく}である{大佐|たいさ}が{率|ひき}いていました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ställde man upp infanteriet i långa linjer?",
-    "options": [
-     "Så att nästan alla soldater kunde skjuta samtidigt",
-     "Så att soldaterna kunde gömma sig",
-     "För att det behövdes färre soldater",
-     "För att kanonerna skulle stå bakom"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "På det sättet kunde nästan alla soldater skjuta samtidigt …",
-    "explanationJa": "ほとんどの{兵士|へいし}が{同時|どうじ}に{撃|う}てるようにするためです。"
+    "focus": "usage",
+    "statementSv": "Förr var det fänrikens uppgift att bära fanan.",
+    "correct": true,
+    "explanationSv": "Ordet kommer av fana, och förr var det fänrikens uppgift att bära kompaniets fana i striden.",
+    "explanationJa": "この{言葉|ことば}は「fana（{旗|はた}）」から{来|き}ていて、{昔|むかし}は{戦|たたか}いで{中隊|ちゅうたい}の{旗|はた}を{持|も}つのが{少尉|しょうい}の{役目|やくめ}でした。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gjorde soldaterna när de hörde Giv akt?",
+    "promptSv": "Hur visade officerarna sin grad före 1700-talet?",
     "options": [
-     "De stod helt stilla",
-     "De laddade geväret",
-     "De gick framåt",
-     "De sköt en salva"
+     "Med stjärnor på kragen",
+     "Till exempel med ett fint band runt midjan",
+     "Med en egen trumma",
+     "Med en röd hatt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "När officeren ropade Giv akt! skulle alla stå helt stilla.",
-    "explanationJa": "まったく{動|うご}かずに{立|た}ちました。"
+    "correctIndex": 1,
+    "explanationSv": "Officerarna visade sin grad på andra sätt, till exempel med ett fint band runt midjan.",
+    "explanationJa": "{将校|しょうこう}たちは、たとえば{腰|こし}に{立派|りっぱ}な{帯|おび}を{巻|ま}くなど、ほかの{方法|ほうほう}で{階級|かいきゅう}を{示|しめ}しました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En väl övad soldat kunde skjuta två eller tre skott i minuten.",
-    "correct": true,
-    "explanationSv": "En väl övad soldat kunde skjuta två eller tre skott i minuten.",
-    "explanationJa": "1{分|ぷん}に2、3{発|ぱつ}{撃|う}てました。"
+    "focus": "inference",
+    "promptSv": "Varför hade varje kompani en trumslagare?",
+    "options": [
+     "Soldaterna ville ha musik",
+     "Det var svårt att höra en röst i striden",
+     "Trumman skrämde hästarna",
+     "Trumslagaren bar fanan"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I striden var det svårt att höra en röst.",
+    "explanationJa": "{戦|たたか}いの{最中|さいちゅう}には、{人|ひと}の{声|こえ}を{聞|き}き{取|と}るのが{難|むずか}しかったのです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Officerarna ville helst ge eld när fienden var långt borta.",
+    "focus": "detail",
+    "statementSv": "På 1600-talet bodde de flesta soldater i en kasern.",
     "correct": false,
-    "explanationSv": "Officerarna väntade länge med att ge eld.",
-    "explanationJa": "{将校|しょうこう}は{発砲|はっぽう}をなるべく{遅|おく}らせました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Linjetaktiken dominerade i Europa från slutet av 1600-talet till början av 1800-talet; infanteriet uppställdes i regel på tre led för att alla skulle kunna skjuta.",
-    "source": "Nationalencyklopedin, linjetaktik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En vältränad infanterist kunde med flintlåsgevär avge två till tre skott i minuten.",
-    "source": "Nationalencyklopedin, gevär; Armémuseum",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bajonetten blev allmän i europeiska arméer omkring 1700; namnet härleds vanligen från Bayonne.",
-    "source": "Nationalencyklopedin, bajonett",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "På 1600-talet bodde de flesta soldater hemma eller i tält, men under 1700- och 1800-talet blev det vanligt att de bodde i en kasern, där de också övade varje dag.",
+    "explanationJa": "1600{年代|ねんだい}には、ほとんどの{兵士|へいし}は{自宅|じたく}かテントで{暮|く}らしていましたが、1700{年代|ねんだい}から1800{年代|ねんだい}には{兵舎|へいしゃ}に{住|す}むことが{一般的|いっぱんてき}になりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om exercis, disciplin och linjetaktik.",
+  "scenarioSv": "Ni pratar om hur livet var för soldater och officerare förr.",
   "discussionPoints": [
-   "Varför tror du att exercis var så viktig i linjetaktiken?",
-   "Finns det situationer i dag där människor måste göra saker i takt eller på kommando?",
-   "Vad tycker du om den hårda disciplinen i gamla arméer?",
-   "Varför tror du att linjetaktiken till slut försvann?"
+   "Varför tror du att fänrikarna ofta var så unga?",
+   "Vad tycker du om att barn arbetade som trumslagare?",
+   "Finns det ord i japanska för grader i armén som liknar de svenska?",
+   "Hur tror du att livet i en kasern var?"
   ]
  },
  "standard": 2

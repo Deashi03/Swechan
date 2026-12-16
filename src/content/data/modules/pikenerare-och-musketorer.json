@@ -1,18 +1,21 @@
 {
  "id": "m.pikenerare-och-musketorer",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Pikenerare och musketörer",
  "titleJa": "{長槍兵|ながやりへい}とマスケット{銃兵|じゅうへい}",
- "descriptionSv": "Lär dig hur fotsoldater med musköter och långa pikar samarbetade på 1500- och 1600-talet, och varför piken försvann.",
- "descriptionJa": "16～17{世紀|せいき}に、マスケット{銃|じゅう}を{持|も}つ{歩兵|ほへい}と{長|なが}い{槍|やり}を{持|も}つ{歩兵|ほへい}がどのように{協力|きょうりょく}したか、そしてなぜ{槍|やり}が{使|つか}われなくなったかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur fotsoldater med musköter och långa piker samarbetade på 1500- och 1600-talet, och varför piken försvann.",
+ "descriptionJa": "1500{年代|ねんだい}と1600{年代|ねんだい}に、マスケット{銃|じゅう}を{持|も}つ{歩兵|ほへい}と{長|なが}い{槍|やり}を{持|も}つ{歩兵|ほへい}がどのように{協力|きょうりょく}したか、そしてなぜ{長槍|ながやり}が{消|き}えていったかを{学|まな}びます。",
  "categoryId": "R04-A02-T04",
  "tags": [
   "historia",
-  "krig"
+  "krig",
+  "1600-talet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kapitulation-och-undsattning"
+ ],
  "related": [],
  "recommendedOrder": 2000.6395,
  "words": [
@@ -60,11 +63,11 @@
  "reading": {
   "titleSv": "Pik och musköt",
   "paragraphs": [
-   "På 1500-talet förändrades kriget i Europa. Krut och eldvapen hade funnits länge, men nu fick allt fler fotsoldater ett gevär. Det vanligaste geväret kallades musköt, och soldaterna som bar den kallades musketörer.",
+   "På 1500-talet förändrades kriget i Europa. Krut och eldvapen hade funnits länge, men nu fick allt fler fotsoldater ett gevär. Det vanligaste geväret kallades musköt, och soldaterna som bar den kallades musketörer. Samtidigt blev arméernas artilleri allt större, och kanonerna kunde skjuta sönder både murar och långa rader av soldater.",
    "En musköt var lång och tung. Det tog ungefär en minut att ladda den. Musketören hällde krut i mynningen från sitt kruthorn och lade sedan i en kula. Krutet tändes med en lunta, ett snöre som brann hela tiden. När det regnade slocknade luntan ofta.",
    "Musketörerna hade ingen rustning, och medan de laddade kunde de inte skydda sig. Om fiendens ryttare anföll var de i stor fara. Därför stod de tillsammans med pikenerare. Pikenerarna bar en pik som var omkring fem meter lång, och ofta ett harnesk av järn.",
-   "När ryttarna kom ställde sig musketörerna bakom pikerna. Hästarna kunde inte komma fram genom alla spjuten. När ryttarna vände om, kunde musketörerna sikta och avfyra sina musköter igen. En god skytt sköt ändå inte särskilt exakt, men många skott på en gång kunde stoppa en stor fiende.",
-   "Omkring år 1700 blev flintlåset vanligt. Med det behövdes ingen lunta, och geväret blev lättare att använda. Samtidigt fick musketörerna ett sätt att försvara sig själva mot ryttare. Pikenerarna försvann därför ur infanteriet."
+   "När ryttarna kom ställde sig musketörerna bakom pikerna. Hästarna kunde inte komma fram genom alla spjuten. När ryttarna vände om, kunde musketörerna sikta och skjuta igen. Även en god skytt träffade inte särskilt exakt, men många skott på en gång kunde stoppa en stor fiende.",
+   "Omkring år 1700 blev flintlåset vanligt. Med det behövdes ingen lunta, och geväret blev lättare att använda. Samtidigt fick musketörerna ett sätt att försvara sig själva mot ryttare: en kniv som man satte fast längst fram på geväret. Pikenerarna försvann därför ur infanteriet."
   ],
   "questions": [
    {
@@ -80,85 +83,65 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Det tog ungefär en minut att ladda den.",
-    "explanationJa": "{約|やく}1{分|ぷん}かかりました。"
+    "explanationJa": "{弾|たま}を{込|こ}めるのに{約|やく}1{分|ぷん}かかりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför stod musketörerna tillsammans med pikenerare?",
-    "options": [
-     "De hade för lite krut",
-     "Pikenerarna bar deras gevär",
-     "De kunde inte skydda sig mot ryttare medan de laddade",
-     "De behövde någon som tände luntan"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Musketörerna hade ingen rustning, och medan de laddade kunde de inte skydda sig.",
-    "explanationJa": "{弾|たま}を{込|こ}めている{間|あいだ}、{騎兵|きへい}から{身|み}を{守|まも}れなかったからです。"
+    "focus": "detail",
+    "statementSv": "Luntan fungerade bra även när det regnade.",
+    "correct": false,
+    "explanationSv": "När det regnade slocknade luntan ofta.",
+    "explanationJa": "{雨|あめ}が{降|ふ}ると、{火縄|ひなわ}はよく{消|き}えてしまいました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad var en lunta?",
+    "focus": "inference",
+    "promptSv": "Varför stod musketörerna tillsammans med pikenerare?",
     "options": [
-     "Ett horn för krut",
-     "En rustning av järn",
-     "Ett snöre som brann hela tiden",
-     "Ett mycket långt spjut"
+     "De hade för få kulor",
+     "De kunde inte skydda sig medan de laddade",
+     "Pikenerarna kunde skjuta längre",
+     "De ville bära harnesk"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Krutet tändes med en lunta, ett snöre som brann hela tiden.",
-    "explanationJa": "ずっと{燃|も}えているひもでした。"
+    "correctIndex": 1,
+    "explanationSv": "Musketörerna hade ingen rustning, och medan de laddade kunde de inte skydda sig.",
+    "explanationJa": "マスケット{銃兵|じゅうへい}は{鎧|よろい}をつけておらず、{弾|たま}を{込|こ}めている{間|あいだ}は{身|み}を{守|まも}れませんでした。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En pik kunde vara omkring fem meter lång.",
-    "correct": true,
-    "explanationSv": "Pikenerarna bar en pik som var omkring fem meter lång …",
-    "explanationJa": "{約|やく}5メートルありました。"
+    "focus": "usage",
+    "promptSv": "Vad är artilleri?",
+    "options": [
+     "Soldater med långa spjut",
+     "En armés kanoner och de som skjuter med dem",
+     "Ryttare med harnesk",
+     "Ett snöre som brinner"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Samtidigt blev arméernas artilleri allt större, och kanonerna kunde skjuta sönder både murar och långa rader av soldater.",
+    "explanationJa": "{同時|どうじ}に{軍|ぐん}の{砲兵|ほうへい}はますます{大|おお}きくなり、{大砲|たいほう}は{城壁|じょうへき}も{兵士|へいし}の{長|なが}い{列|れつ}も{撃|う}ち{壊|こわ}すことができました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Flintlåset gjorde att soldaterna behövde fler luntor.",
-    "correct": false,
-    "explanationSv": "Med det behövdes ingen lunta …",
-    "explanationJa": "フリントロックでは{火縄|ひなわ}がいらなくなりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Under 1500- och 1600-talen bestod infanteriet i Europa av pikenerare och musketörer; pikenerarna skyddade musketörerna mot kavalleri.",
-    "source": "Nationalencyklopedin, pikenerare, musketör",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Piken var ett stötvapen på omkring 5 meter.",
-    "source": "Nationalencyklopedin, pik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Luntlåsmusköten ersattes omkring 1700 av flintlåsgeväret med bajonett, varefter piken försvann.",
-    "source": "Nationalencyklopedin, musköt, flintlås",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Flintlåset gjorde att pikenerarna inte längre behövdes.",
+    "correct": true,
+    "explanationSv": "Pikenerarna försvann därför ur infanteriet.",
+    "explanationJa": "そのため、{長槍兵|ながやりへい}は{歩兵|ほへい}から{姿|すがた}を{消|け}しました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur fotsoldater slogs med pik och musköt.",
+  "scenarioSv": "Ni pratar om hur fotsoldaterna slogs på 1500- och 1600-talet.",
   "discussionPoints": [
-   "Varför tror du att musköten till slut blev viktigare än piken?",
-   "Vilka problem hade en musketör när det regnade?",
-   "Skulle du hellre vara pikenerare eller musketör? Varför?",
-   "Vilka andra uppfinningar har förändrat hur människor lever?"
+   "Vilket var farligast, tror du: att vara musketör eller pikenerare?",
+   "Hur tror du att det kändes att stå i en rad när ryttarna anföll?",
+   "Varför tror du att flintlåset förändrade så mycket?",
+   "Vad vet du om eldvapen i Japans historia, till exempel på 1500-talet?"
   ]
  },
  "standard": 2

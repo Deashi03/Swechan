@@ -1,19 +1,21 @@
 {
  "id": "m.skriftliga-kallor",
  "contentVersion": 13,
- "updatedAt": "2026-12-13",
- "titleSv": "Skriftliga källor",
- "titleJa": "{文字|もじ}{史料|しりょう}",
- "descriptionSv": "Lär dig om skriftliga källor från medeltiden: vad man skrev på och med, och hur forskare läser och tolkar gamla texter.",
- "descriptionJa": "{中世|ちゅうせい}の{文字|もじ}{史料|しりょう}について、{何|なに}に{何|なに}で{書|か}いたのか、そして{研究者|けんきゅうしゃ}が{古|ふる}い{文章|ぶんしょう}をどのように{読|よ}み{解|と}くのかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Skriftliga källor och föremål",
+ "titleJa": "{文字|もじ}{史料|しりょう}と{出土品|しゅつどひん}",
+ "descriptionSv": "Lär dig vad man skrev på och med under medeltiden och hur forskare läser gamla texter. Du kan också förklara hur föremål kan berätta om tider då ingen skrev.",
+ "descriptionJa": "{中世|ちゅうせい}に{何|なに}に{何|なに}で{書|か}いていたのか、{研究者|けんきゅうしゃ}が{古|ふる}い{文書|ぶんしょ}をどのように{読|よ}むのかを{学|まな}びます。また、{誰|だれ}も{文字|もじ}を{書|か}かなかった{時代|じだい}について、{物|もの}がどのように{語|かた}ってくれるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A05-T03",
  "tags": [
   "historia",
-  "arkeologi",
+  "medeltiden",
   "källor"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.textilier-och-lader"
+ ],
  "related": [],
  "recommendedOrder": 2300.6356,
  "words": [
@@ -59,13 +61,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Texter på skinn",
+  "titleSv": "Texter på skinn och spår i jorden",
   "paragraphs": [
-   "Under järnåldern var det få som kunde skriva, och de skrev mest korta texter på stenar. Skriftliga källor om Sverige blir vanligare först under medeltiden, när kyrkan kom till landet. Munkarna var läskunniga, och de skrev oftast på latin.",
-   "En handskrift skrev man på pergament, som är gjort av skinn från kalvar eller får. Man skrev med en fjäderpenna och bläck. För korta texter som inte skulle sparas använde man en vaxtavla.",
-   "På 1200- och 1300-talet började man nedteckna de gamla landskapslagarna. Lagen från ett landskap i västra Sverige räknas som den äldsta boken på svenska. Den äldsta hela handskriften är från omkring år 1280.",
-   "Den äldsta svenska krönikan är en lång text på vers om kungar och krig. En urkund är något annat: ett brev där till exempel en kung bestämmer vem som äger en gård. Längst ner hänger ofta ett sigill.",
-   "Många texter finns bara kvar som avskrifter, och ibland har den som skrev av gjort fel. Bläcket kan också ha bleknat. Då måste forskaren tyda texten bokstav för bokstav."
+   "Under järnåldern var det få som kunde skriva, och de skrev mest korta texter på stenar. Skriftliga källor om Sverige blir vanligare först under medeltiden, när kyrkan kom till landet. Munkarna kunde läsa och skriva, och de skrev oftast på latin.",
+   "En handskrift skrev man på pergament, som är gjort av skinn från kalvar eller får. Man skrev med en fjäderpenna och bläck. Pergament var dyrt, så för korta texter som inte skulle sparas använde man en vaxtavla.",
+   "På 1200- och 1300-talet började man nedteckna de gamla landskapslagarna, som tidigare bara fanns i människors minne. En urkund är något annat: ett officiellt brev där till exempel en kung bestämmer vem som äger en gård. Många byar nämns för första gången i en urkund.",
+   "Många texter finns bara kvar som avskrifter, och ibland har den som skrev av gjort fel. Bläcket kan också ha blivit så svagt att det är svårt att se. Då måste forskaren tyda texten bokstav för bokstav.",
+   "För de långa tider då ingen skrev måste forskarna i stället använda föremål. En syl visar att man gjorde hål i läder för att sy det. En bennål kan ha varit avsedd för att sy, eller för att hålla ihop kläderna. På hällristningar från bronsåldern finns bilder av fotsulor. Vad de betydde vet ingen säkert, eftersom det inte finns några skriftliga källor från den tiden."
   ],
   "questions": [
    {
@@ -76,102 +78,70 @@
     "options": [
      "Svenska",
      "Latin",
-     "Japanska",
+     "Grekiska",
      "Engelska"
     ],
     "correctIndex": 1,
-    "explanationSv": "Munkarna var läskunniga, och de skrev oftast på latin.",
-    "explanationJa": "{修道士|しゅうどうし}はたいていラテン{語|ご}で{書|か}きました。"
+    "explanationSv": "Munkarna kunde läsa och skriva, och de skrev oftast på latin.",
+    "explanationJa": "{修道士|しゅうどうし}たちはたいていラテン{語|ご}で{書|か}きました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är pergament gjort av?",
+    "focus": "inference",
+    "promptSv": "Varför använde man en vaxtavla för korta texter?",
     "options": [
-     "Skinn från kalvar eller får",
-     "Trä",
-     "Lera",
-     "Tyg av lin"
+     "Fjäderpennor fanns inte",
+     "Bläck var förbjudet",
+     "Pergament var dyrt",
+     "Vaxtavlor höll längre"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… pergament, som är gjort av skinn från kalvar eller får.",
-    "explanationJa": "{子牛|こうし}や{羊|ひつじ}の{皮|かわ}から{作|つく}られています。"
+    "correctIndex": 2,
+    "explanationSv": "Pergament var dyrt, så för korta texter som inte skulle sparas använde man en vaxtavla.",
+    "explanationJa": "{羊皮紙|ようひし}は{高価|こうか}だったので、{保存|ほぞん}しない{短|みじか}い{文|ぶん}には{蝋板|ろうばん}を{使|つか}いました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad hänger ofta längst ner på en urkund?",
+    "focus": "usage",
+    "promptSv": "Vad är en urkund?",
     "options": [
-     "En fjäderpenna",
-     "Ett sigill",
-     "En vaxtavla",
-     "En bild av kungen"
+     "En bok med sagor",
+     "En penna av fjäder",
+     "Ett officiellt brev",
+     "En nål av ben"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Längst ner hänger ofta ett sigill.",
-    "explanationJa": "{蝋|ろう}の{封印|ふういん}がよく{下|さ}がっています。"
+    "correctIndex": 2,
+    "explanationSv": "En urkund är något annat: ett officiellt brev där till exempel en kung bestämmer vem som äger en gård.",
+    "explanationJa": "{古文書|こもんじょ}とは、たとえば{王|おう}が{農場|のうじょう}の{持|も}ち{主|ぬし}を{決|き}める{公式|こうしき}な{手紙|てがみ}のことです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla gamla texter finns kvar i sin första form.",
-    "correct": false,
-    "explanationSv": "Många texter finns bara kvar som avskrifter …",
-    "explanationJa": "{多|おお}くの{文章|ぶんしょう}は{写|うつ}ししか{残|のこ}っていません。"
+    "focus": "inference",
+    "statementSv": "Två avskrifter av samma text kan se olika ut.",
+    "correct": true,
+    "explanationSv": "Många texter finns bara kvar som avskrifter, och ibland har den som skrev av gjort fel.",
+    "explanationJa": "{多|おお}くの{文書|ぶんしょ}は{写|うつ}しとしてしか{残|のこ}っておらず、{書|か}き{写|うつ}した{人|ひと}が{間違|まちが}えたこともありました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det kan ta lång tid att läsa en gammal text där bläcket har bleknat.",
-    "correct": true,
-    "explanationSv": "Då måste forskaren tyda texten bokstav för bokstav.",
-    "explanationJa": "{一文字|ひともじ}ずつ{読|よ}み{解|と}かなければならないので、{時間|じかん}がかかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Före medeltiden finns i Sverige nästan bara korta runinskrifter; latinsk skriftkultur kom med kyrkan och klostren.",
-    "source": "Nationalencyklopedin, runor, medeltiden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Pergament tillverkades av djurhud, ofta från kalv, får eller get; man skrev med fjäderpenna och bläck, och vaxtavlor användes för tillfälliga anteckningar.",
-    "source": "Nationalencyklopedin, pergament, vaxtavla",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Landskapslagarna skrevs ner under 1200- och 1300-talen; den äldsta bevarade fullständiga handskriften av Äldre Västgötalagen (Holm B 59) dateras till omkring 1280. Dateringen är ungefärlig.",
-    "source": "Nationalencyklopedin, Västgötalagen",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Erikskrönikan är en rimkrönika från 1320–30-talet.",
-    "source": "Nationalencyklopedin, Erikskrönikan",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Medeltida brev (diplom) beseglades ofta med hängande vaxsigill.",
-    "source": "Riksarkivet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Forskarna vet säkert vad bilderna av fotsulor betydde.",
+    "correct": false,
+    "explanationSv": "Vad de betydde vet ingen säkert, eftersom det inte finns några skriftliga källor från den tiden.",
+    "explanationJa": "その{時代|じだい}の{文字|もじ}{史料|しりょう}がないので、{意味|いみ}ははっきりわかっていません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gamla texter och om att skriva för hand.",
+  "scenarioSv": "Ni pratar om hur vi kan veta något om tiden förr.",
   "discussionPoints": [
-   "Skriver du fortfarande något för hand?",
-   "Vilken text från i dag tror du att forskare kommer att läsa om 700 år?",
-   "Varför tror du att så få kunde läsa och skriva förr?",
-   "Vad är bäst för att förstå historien: texter eller föremål?"
+   "Vad kan en gammal text berätta som ett föremål inte kan?",
+   "Vad kan ett föremål berätta som en text inte kan?",
+   "Har du sett en gammal handskrift eller en urkund på ett museum?",
+   "Vilka texter från vår tid tror du att forskare läser om tusen år?"
   ]
  },
  "standard": 2

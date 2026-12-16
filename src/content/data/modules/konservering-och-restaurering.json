@@ -1,19 +1,20 @@
 {
  "id": "m.konservering-och-restaurering",
  "contentVersion": 11,
- "updatedAt": "2026-12-09",
- "titleSv": "Konservering och restaurering",
- "titleJa": "{保存処理|ほぞんしょり}と{修復|しゅうふく}",
- "descriptionSv": "Lär dig vad som får gamla föremål att gå sönder och hur en konservator arbetar för att bevara dem.",
- "descriptionJa": "{古|ふる}い{品|しな}が{傷|いた}む{原因|げんいん}と、{保存修復師|ほぞんしゅうふくし}がそれを{守|まも}るためにどのように{働|はたら}くかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Bevara, digitalisera och förmedla",
+ "titleJa": "{保存|ほぞん}・デジタル{化|か}・{伝達|でんたつ}",
+ "descriptionSv": "Lär dig vad som får gamla föremål att gå sönder och hur museer bevarar dem, visar dem på nätet och lär ut historia. Du kan också diskutera frågan om vem som ska äga föremål från andra folk.",
+ "descriptionJa": "{古|ふる}い{品|しな}が{傷|いた}む{原因|げんいん}と、{博物館|はくぶつかん}がそれをどのように{保存|ほぞん}し、ネットで{公開|こうかい}し、{歴史|れきし}を{伝|つた}えているかを{学|まな}びます。また、ほかの{民族|みんぞく}から{来|き}た{品|しな}を{誰|だれ}が{持|も}つべきかという{問題|もんだい}について{話|はな}し{合|あ}えるようになります。",
  "categoryId": "R04-A05-T04",
  "tags": [
   "historia",
-  "museer",
-  "konservering"
+  "museum"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kuratorer-och-konservatorer"
+ ],
  "related": [],
  "recommendedOrder": 2300.6392,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett svärd och en stol",
+  "titleSv": "Ett museums många uppgifter",
   "paragraphs": [
-   "Ali är konservator. På hans bord ligger ett svärd från vikingatiden. Det är i dåligt skick. Det har legat i fuktig jord i tusen år och är fullt av rost. Om man inte gör något fortsätter nedbrytningen.",
-   "Ali börjar med att rengöra svärdet. Han tar bort jord och damm med en mjuk pensel. Metallen är skör, så han måste arbeta långsamt. Det tar flera veckor.",
-   "Efter konserveringen ska svärdet ligga i en monter med låg luftfuktighet. Fukt är farligt för metall, men också för trä och tyg, där det lätt kan komma mögel. Tyg och papper är dessutom ljuskänsliga. De får inte ligga i solen.",
-   "Nästa föremål är en stol från 1700-talet. Den har en spricka i ena benet, och skadedjur har ätit små hål i tyget. Ali limmar sprickan, men han vill inte byta tyget.",
-   "– Förr ville man restaurera allt, så att det såg nytt ut, säger Ali. I dag vill vi hellre bevara föremålet som det är. Även en skadad stol berättar något om sin historia."
+   "Alla material bryts ner med tiden. Ett svärd som har legat i fuktig jord i tusen år är fullt av rost, och om man inte gör något fortsätter nedbrytningen. Ljus, värme, fukt och skadedjur gör att det går snabbare. Konservering betyder att man gör allt för att föremålet inte ska bli sämre, men att man ändrar så lite som möjligt.",
+   "Olika material behöver olika skydd. Metall tål inte fukt, och tyg och papper är dessutom ljuskänsliga. Därför visar museer gamla kläder och brev i svagt ljus, och ibland bara under några månader.",
+   "Många museer digitaliserar i dag sina samlingar. De skannar brev och kartor och tar högupplösta bilder av föremålen, så att man kan se varje tråd i ett tyg. Då kan vem som helst se samlingen på nätet, och originalen behöver inte tas fram lika ofta.",
+   "Ett museum ska också förmedla historia till besökarna. Varje vecka kommer flera skolklasser, och då kan ett rollspel vara ett bra sätt att lära sig. Barnen får till exempel klä sig och arbeta som på 1700-talet.",
+   "Till sist måste ett museum fråga sig vem som egentligen ska äga föremålen. En del togs från andra folk under kolonialtiden. Därför arbetar flera svenska museer med repatriering. De lämnar tillbaka föremål till samer och till urfolk i andra länder, som är föremålens rättmätiga ägare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är svärdet fullt av rost?",
+    "focus": "detail",
+    "promptSv": "Vad gör att nedbrytningen går snabbare?",
     "options": [
-     "Det har stått i solen",
-     "Ali har tappat det",
-     "Det är gjort av trä",
-     "Det har legat i fuktig jord i tusen år"
+     "Kyla och mörker",
+     "Högupplösta bilder",
+     "Ljus, värme, fukt och skadedjur",
+     "Rollspel"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det har legat i fuktig jord i tusen år och är fullt av rost.",
-    "explanationJa": "{千年|せんねん}も{湿|しめ}った{土|つち}の{中|なか}にあったからです。"
+    "correctIndex": 2,
+    "explanationSv": "Ljus, värme, fukt och skadedjur gör att det går snabbare.",
+    "explanationJa": "{光|ひかり}、{熱|ねつ}、{湿気|しっけ}、{害虫|がいちゅう}が{劣化|れっか}を{早|はや}めます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad använder Ali för att ta bort jord och damm?",
-    "options": [
-     "Vatten och tvål",
-     "En mjuk pensel",
-     "En kniv",
-     "En dammsugare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han tar bort jord och damm med en mjuk pensel.",
-    "explanationJa": "やわらかい{筆|ふで}を{使|つか}います。"
+    "focus": "usage",
+    "statementSv": "Vid konservering försöker man ändra föremålet så mycket som möjligt.",
+    "correct": false,
+    "explanationSv": "Konservering betyder att man gör allt för att föremålet inte ska bli sämre, men att man ändrar så lite som möjligt.",
+    "explanationJa": "{保存処理|ほぞんしょり}とは、{品|しな}がそれ{以上|いじょう}{悪|わる}くならないようにしながら、できるだけ{手|て}を{加|くわ}えないことです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att tyg är ljuskänsligt?",
+    "focus": "inference",
+    "promptSv": "Varför visar museer gamla brev i svagt ljus?",
     "options": [
-     "Det lyser i mörkret",
-     "Det tar skada av ljus",
-     "Det blir varmt i solen",
-     "Det syns inte i mörker"
+     "Breven är svåra att läsa",
+     "Papper är ljuskänsligt",
+     "Det sparar el",
+     "Besökarna vill det"
     ],
     "correctIndex": 1,
-    "explanationSv": "Tyg och papper är dessutom ljuskänsliga. De får inte ligga i solen.",
-    "explanationJa": "{光|ひかり}に{当|あ}たると{傷|いた}むということです。"
+    "explanationSv": "Metall tål inte fukt, och tyg och papper är dessutom ljuskänsliga.",
+    "explanationJa": "{金属|きんぞく}は{湿気|しっけ}に{弱|よわ}く、{布|ぬの}や{紙|かみ}はさらに{光|ひかり}にも{弱|よわ}いのです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Ali byter tyget på stolen.",
-    "correct": false,
-    "explanationSv": "Ali limmar sprickan, men han vill inte byta tyget.",
-    "explanationJa": "{布|ぬの}は{取|と}り{替|か}えません。"
+    "promptSv": "Vad är en fördel med att digitalisera samlingen?",
+    "options": [
+     "Originalen behöver inte tas fram lika ofta",
+     "Föremålen blir nya igen",
+     "Museet behöver inga konservatorer",
+     "Föremålen blir lättare att sälja"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då kan vem som helst se samlingen på nätet, och originalen behöver inte tas fram lika ofta.",
+    "explanationJa": "そうすれば{誰|だれ}でもネットでコレクションを{見|み}ることができ、{実物|じつぶつ}をそれほど{頻繁|ひんぱん}に{出|だ}す{必要|ひつよう}がなくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ali tycker att det är viktigare att bevara än att restaurera.",
-    "correct": true,
-    "explanationSv": "I dag vill vi hellre bevara föremålet som det är.",
-    "explanationJa": "{今|いま}は、{修復|しゅうふく}するより、そのままの{姿|すがた}で{保存|ほぞん}するほうを{選|えら}びます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ljus, fukt, temperatur och skadedjur påskyndar nedbrytningen av museiföremål; museer håller ofta en jämn relativ luftfuktighet, för blandade samlingar ofta omkring 40–55 procent och för metall lägre, och visar textil och papper i svag belysning.",
-    "source": "Riksantikvarieämbetet, förebyggande konservering",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Modern konservering strävar efter minsta möjliga ingrepp och vill att föremålets historia ska synas, medan äldre restaureringar ofta ville återställa ett nyskick.",
-    "source": "Riksantikvarieämbetet; Nationalencyklopedin, konservering",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "statementSv": "Svenska museer behåller alltid alla föremål från andra folk.",
+    "correct": false,
+    "explanationSv": "De lämnar tillbaka föremål till samer och till urfolk i andra länder, som är föremålens rättmätiga ägare.",
+    "explanationJa": "スウェーデンの{博物館|はくぶつかん}は、{本来|ほんらい}の{持|も}ち{主|ぬし}であるサーミの{人々|ひとびと}やほかの{国|くに}の{先住民|せんじゅうみん}に{品々|しなじな}を{返|かえ}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att laga och ta vara på gamla saker.",
+  "scenarioSv": "Ni pratar om hur museer tar hand om och visar gamla föremål.",
   "discussionPoints": [
-   "Har du någon gammal sak hemma som är i dåligt skick? Vad har hänt med den?",
-   "Ska man restaurera gamla föremål så att de ser nya ut, eller bevara dem som de är?",
-   "Vad är farligast för gamla saker: ljus, fukt eller skadedjur?",
-   "Skulle du vilja lära dig att laga gamla möbler?"
+   "Vad är bäst: att se ett föremål på riktigt eller i en högupplöst bild på nätet?",
+   "Har du gjort ett rollspel i skolan? Lärde du dig något av det?",
+   "Vem tycker du är den rättmätiga ägaren till ett föremål som togs under kolonialtiden?",
+   "Hur tar man hand om gamla föremål i Japan, till exempel i tempel?"
   ]
  },
  "standard": 2

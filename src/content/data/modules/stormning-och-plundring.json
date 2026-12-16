@@ -1,19 +1,21 @@
 {
  "id": "m.stormning-och-plundring",
  "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Stormning och plundring",
  "titleJa": "{突撃|とつげき}と{略奪|りゃくだつ}",
  "descriptionSv": "Lär dig vad som hände när en stad togs med våld, och hur en stad kunde slippa bli bränd och plundrad.",
- "descriptionJa": "{町|まち}が{力|ちから}ずくで{落|お}とされたときに{何|なに}が{起|お}きたか、そして{町|まち}がどうすれば{焼|や}かれたり{略奪|りゃくだつ}されたりせずにすんだかを{学|まな}びます。",
+ "descriptionJa": "{町|まち}が{力|ちから}ずくで{奪|うば}われたときに{何|なに}が{起|お}きたのか、そして{町|まち}が{焼|や}かれたり{略奪|りゃくだつ}されたりするのをどう{避|さ}けられたのかを{学|まな}びます。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
-  "krig",
-  "medeltiden"
+  "medeltiden",
+  "krig"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.belagringsmaskiner"
+ ],
  "related": [],
  "recommendedOrder": 2000.638,
  "words": [
@@ -61,10 +63,10 @@
  "reading": {
   "titleSv": "När staden föll",
   "paragraphs": [
-   "Efter flera veckors belägring hade angriparna slagit ett stort hål i muren. En tidig morgon gav kungen order om stormning. Soldaterna sprang fram för att storma staden. Det första anfallet slogs tillbaka, men det andra lyckades, och soldaterna trängde in i staden.",
-   "Det blev kaos på gatorna. Många ur civilbefolkningen försökte fly genom de andra portarna. Andra tog sin tillflykt till kyrkan och hoppades att de skulle vara säkra där.",
-   "Under medeltiden var det vanligt att soldaterna fick plundra en stad som de hade stormat. Plundringen kunde pågå i flera dagar. Soldaterna tog pengar, mat, kläder och djur som krigsbyte, och de satte eld på många hus. Kriget härjade också på landsbygden, där arméer skövlade byar och åkrar.",
-   "Men alla segrare var inte lika hårda. En del kungar lovade att skona en stad om den gav upp utan strid. En stad kunde också köpa sig fri genom att betala en brandskatt. Då fick soldaterna inte bränna och plundra.",
+   "Efter flera veckors belägring hade stenarna från kastmaskinerna splittrat porten och slagit en bräsch i muren. En tidig morgon gav kungen order om stormning. Det första anfallet slogs tillbaka, men det andra lyckades, och soldaterna trängde in i staden.",
+   "Det blev kaos på gatorna. Många av invånarna försökte fly genom de andra portarna. Andra tog sin tillflykt till kyrkan och hoppades att de skulle vara säkra där.",
+   "Under medeltiden var det vanligt att soldaterna fick plundra en stad som de hade stormat. Plundringen kunde pågå i flera dagar. Soldaterna tog pengar, mat, kläder och djur, och de satte eld på många hus. Kriget drabbade också landet runt staden, där arméer skövlade byar och åkrar.",
+   "Men en stad kunde också försöka slippa en stormning. Försvararna kunde hissa en vit flagga och skicka ut en parlamentär för att förhandla. En del kungar lovade att skona en stad om den gav upp utan strid. En stad kunde också köpa sig fri genom att betala en brandskatt. Då fick soldaterna inte bränna och plundra.",
    "Ett känt exempel är Visby. År 1361 kom kung Valdemar av Danmark till Gotland med en stor armé. Han besegrade bönderna på Gotland i en strid utanför stadsmuren. Borgarna i Visby släppte då in kungen utan strid, och staden fick betala en stor brandskatt. Enligt en gammal sägen fick de fylla tre stora fat med silver och guld."
   ],
   "questions": [
@@ -80,86 +82,66 @@
      "Det skedde på natten"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det första anfallet slogs tillbaka, men det andra lyckades …",
-    "explanationJa": "{最初|さいしょ}の{攻撃|こうげき}は{撃退|げきたい}されましたが、{二度目|にどめ}は{成功|せいこう}しました。"
+    "explanationSv": "Det första anfallet slogs tillbaka, men det andra lyckades, och soldaterna trängde in i staden.",
+    "explanationJa": "{最初|さいしょ}の{攻撃|こうげき}は{撃退|げきたい}されましたが、{二度目|にどめ}は{成功|せいこう}し、{兵士|へいし}たちは{町|まち}に{突入|とつにゅう}しました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vart gick en del människor för att vara säkra?",
+    "focus": "usage",
+    "promptSv": "Vad gjorde en parlamentär?",
     "options": [
-     "Till kyrkan",
-     "Till fiendens läger",
-     "Till hamnen",
-     "Upp på muren"
+     "Han förhandlade med fienden",
+     "Han satte eld på husen",
+     "Han slog sönder porten",
+     "Han plundrade kyrkan"
     ],
     "correctIndex": 0,
-    "explanationSv": "Andra tog sin tillflykt till kyrkan och hoppades att de skulle vara säkra där.",
-    "explanationJa": "{安全|あんぜん}だと{思|おも}って、{教会|きょうかい}に{逃|に}げ{込|こ}んだ{人|ひと}たちがいました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är en brandskatt?",
-    "options": [
-     "En skatt på hus och mark",
-     "Ett straff för soldater som plundrar",
-     "Pengar som en stad betalar för att inte bli bränd och plundrad",
-     "En fest efter ett krig"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "En stad kunde också köpa sig fri genom att betala en brandskatt. Då fick soldaterna inte bränna och plundra.",
-    "explanationJa": "{町|まち}が{焼|や}かれたり{略奪|りゃくだつ}されたりしないように{払|はら}うお{金|かね}です。"
+    "explanationSv": "Försvararna kunde hissa en vit flagga och skicka ut en parlamentär för att förhandla.",
+    "explanationJa": "{守|まも}る{側|がわ}は{白旗|しろはた}を{揚|あ}げ、{交渉|こうしょう}のために{軍使|ぐんし}を{送|おく}り{出|だ}すことができました。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Plundringen efter en stormning tog alltid bara några timmar.",
+    "statementSv": "Plundringen av en stad tog bara några timmar.",
     "correct": false,
     "explanationSv": "Plundringen kunde pågå i flera dagar.",
     "explanationJa": "{略奪|りゃくだつ}は{何日|なんにち}も{続|つづ}くことがありました。"
    },
    {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför betalade en stad brandskatt?",
+    "options": [
+     "För att få en ny mur",
+     "För att kungen var sjuk",
+     "För att köpa vapen",
+     "För att slippa bli bränd och plundrad"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då fick soldaterna inte bränna och plundra.",
+    "explanationJa": "{上納金|じょうのうきん}を{払|はら}えば、{兵士|へいし}たちは{町|まち}を{焼|や}いたり{略奪|りゃくだつ}したりできませんでした。"
+   },
+   {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Visby stormades inte av kung Valdemars armé.",
-    "correct": true,
-    "explanationSv": "Borgarna i Visby släppte då in kungen utan strid …",
-    "explanationJa": "ヴィスビューの{市民|しみん}は{戦|たたか}わずに{王|おう}を{町|まち}に{入|い}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Under medeltiden fick soldater ofta plundra en stad som hade tagits genom stormning. En stad kunde i stället betala brandskatt för att slippa bli bränd.",
-    "source": "Nationalencyklopedin, artiklarna brandskatt och plundring",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Valdemar Atterdag besegrade gotländska bönder utanför Visby 1361. Visby öppnade sig utan stormning och fick betala brandskatt. Berättelsen om tre ölkar fyllda med silver och guld är en sägen.",
-    "source": "Nationalencyklopedin, artiklarna Valdemar Atterdag och Visby",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svenska arméer tog under 1600-talet mycket krigsbyte i Europa, bland annat böcker, konst och kyrkklockor. Mycket finns i dag i svenska museer och bibliotek.",
-    "source": "Nationalencyklopedin, artikeln krigsbyte",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Visby blev stormat av kung Valdemars armé.",
+    "correct": false,
+    "explanationSv": "Borgarna i Visby släppte då in kungen utan strid, och staden fick betala en stor brandskatt.",
+    "explanationJa": "ヴィスビューの{市民|しみん}は{戦|たたか}わずに{王|おう}を{町|まち}に{入|い}れ、{多額|たがく}の{上納金|じょうのうきん}を{払|はら}いました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som hände med människorna i en stad som hade stormats.",
+  "scenarioSv": "Ni pratar om vad som hände med en stad när den föll.",
   "discussionPoints": [
-   "Varför tror du att många städer hellre betalade en brandskatt än kämpade?",
-   "Vad tror du var viktigast för civilbefolkningen när staden föll?",
-   "Varför tror du att en segrare ibland skonade en stad?",
-   "Vet du något om ett krigsbyte som i dag finns på ett museum? Berätta."
+   "Varför tror du att det var vanligt att soldaterna fick plundra?",
+   "Vad skulle du ha gjort om du bodde i en stad som var belägrad?",
+   "Är det rätt att betala en fiende för att slippa bli anfallen? Varför?",
+   "Finns det städer i Japan med en liknande historia?"
   ]
  },
  "standard": 2

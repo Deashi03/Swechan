@@ -1,19 +1,21 @@
 {
  "id": "m.belagringens-mal",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Belägringens mål",
- "titleJa": "{包囲戦|ほういせん}の{目的|もくてき}",
- "descriptionSv": "Lär dig varför man belägrade borgar och städer under medeltiden och varför vissa platser var så viktiga i krig.",
- "descriptionJa": "{中世|ちゅうせい}に{城|しろ}や{町|まち}が{包囲|ほうい}された{理由|りゆう}と、{戦争|せんそう}で{特定|とくてい}の{場所|ばしょ}がなぜそれほど{重要|じゅうよう}だったかを{学|まな}びます。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Belägringens mål och medel",
+ "titleJa": "{包囲戦|ほういせん}の{目的|もくてき}と{方法|ほうほう}",
+ "descriptionSv": "Lär dig varför vissa borgar och städer var så viktiga i krig under medeltiden och hur en angripare kunde vinna utan att storma murarna. Du kan också beskriva hur livet blev inne i en borg som var instängd.",
+ "descriptionJa": "{中世|ちゅうせい}の{戦争|せんそう}で、ある{城|しろ}や{町|まち}がなぜそれほど{重要|じゅうよう}だったのか、{攻|せ}める{側|がわ}が{城壁|じょうへき}を{攻|せ}め{落|お}とさずにどのように{勝|か}てたのかを{学|まな}びます。また、{閉|と}じ{込|こ}められた{城|しろ}の{中|なか}の{生活|せいかつ}がどうなったかを{説明|せつめい}できるようになります。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
-  "krig",
-  "medeltiden"
+  "medeltiden",
+  "krig"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.livet-innanfor-murarna"
+ ],
  "related": [],
  "recommendedOrder": 2000.6337999999998,
  "words": [
@@ -59,13 +61,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Varför belägrade man en borg?",
+  "titleSv": "Varför och hur belägrade man en borg?",
   "paragraphs": [
    "Under medeltiden var det vanligare med belägringar än med stora strider på öppen mark. En angripare som ville erövra ett land måste först ta dess borgar och städer med murar. Så länge försvararna satt kvar bakom murarna kunde de göra motstånd.",
-   "Varför var en borg så viktig? Ofta låg den på en strategisk plats: vid ett vadställe, vid en hamn eller där flera handelsvägar möttes. Den som hade borgen kunde bestämma vem som fick resa förbi och ta betalt av alla köpmän.",
-   "En stad som var en knutpunkt för handeln var också rik. I borgen fanns ofta en skattkammare med silver och pengar från hela området. Därför kunde en enda belägring vara avgörande för hela kriget.",
-   "Kalmar slott har kallats för nyckeln till riket. Det låg nära gränsen mot Danmark, och den som hade Kalmar hade övertaget i hela området. Därför belägrades Kalmar många gånger.",
-   "Målet var inte alltid att förstöra fienden. Ofta ville angriparen att försvararna skulle underkasta sig och lova att lyda den nya herren. Då fick han herravälde över området utan att förlora för många soldater. Men att belägra en stad var inte lätt. Många belägringar blev utdragna och kunde pågå i månader."
+   "Varför var en borg så viktig? Ofta låg den på en strategisk plats: vid ett vadställe, vid en hamn eller där flera handelsvägar möttes. Den som hade borgen kunde bestämma vem som fick resa förbi. I borgen fanns dessutom ofta en skattkammare med silver och pengar från hela området.",
+   "Målet var inte alltid att förstöra fienden. Ofta ville angriparen att försvararna skulle underkasta sig och lova att lyda den nya herren. Då fick han herravälde över området utan att förlora för många soldater.",
+   "Att storma en mur var farligt. Därför försökte angriparen ofta avskära borgen från omvärlden. Soldaterna ställde sig runt murarna, och fartyg låg utanför hamnen. En sådan blockad stoppade all tillförsel av mat, vatten och vapen.",
+   "Inne i borgen började man genast ransonera maten. Varje person fick bara lite bröd om dagen, så att det skulle räcka länge. Angriparen å sin sida hoppades kunna svälta ut försvararna. Men det tog tid. Många belägringar blev utdragna och pågick i flera månader, och ibland tog maten slut för angriparen först."
   ],
   "questions": [
    {
@@ -76,8 +78,8 @@
     "options": [
      "Sjöstrider",
      "Belägringar",
-     "Ridturer",
-     "Marknader"
+     "Marknader",
+     "Ridturer"
     ],
     "correctIndex": 1,
     "explanationSv": "Under medeltiden var det vanligare med belägringar än med stora strider på öppen mark.",
@@ -86,74 +88,60 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var det viktigt att ha en borg vid ett vadställe eller en hamn?",
+    "focus": "inference",
+    "promptSv": "Varför var det viktigt att ha en borg vid ett vadställe?",
     "options": [
-     "Man kunde bestämma vem som fick resa förbi",
      "Där var vattnet varmast",
      "Där fanns inga soldater",
+     "Man kunde bestämma vem som fick resa förbi",
      "Där bodde kungen alltid"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Den som hade borgen kunde bestämma vem som fick resa förbi och ta betalt av alla köpmän.",
-    "explanationJa": "{城|しろ}を{持|も}つ{者|もの}は、{誰|だれ}が{通|とお}れるかを{決|き}め、{商人|しょうにん}からお{金|かね}を{取|と}ることができました。"
+    "correctIndex": 2,
+    "explanationSv": "Den som hade borgen kunde bestämma vem som fick resa förbi.",
+    "explanationJa": "{城|しろ}を{持|も}つ{者|もの}は、{誰|だれ}が{通|とお}れるかを{決|き}めることができました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad fanns ofta i borgen i en rik stad?",
-    "options": [
-     "En stor skola",
-     "Ett sjukhus",
-     "En hamn för fiskare",
-     "En skattkammare med silver och pengar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I borgen fanns ofta en skattkammare med silver och pengar från hela området.",
-    "explanationJa": "{城|しろ}には、{地域|ちいき}{全体|ぜんたい}から{集|あつ}めた{銀|ぎん}やお{金|かね}の{宝物庫|ほうもつこ}がよくありました。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kalmar låg långt från gränsen mot Danmark.",
-    "correct": false,
-    "explanationSv": "Det låg nära gränsen mot Danmark …",
-    "explanationJa": "カルマルはデンマークとの{国境|こっきょう}の{近|ちか}くにありました。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
     "statementSv": "En angripare ville ibland vinna utan att förlora många soldater.",
     "correct": true,
     "explanationSv": "Då fick han herravälde över området utan att förlora för många soldater.",
-    "explanationJa": "{兵士|へいし}をあまり{失|うしな}わずに{支配|しはい}できるので、{服従|ふくじゅう}させることを{望|のぞ}みました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Belägringar var under medeltiden vanligare än stora fältslag. Borgar byggdes ofta vid vadställen, hamnar och handelsvägar.",
-    "source": "Nationalencyklopedin, artiklarna belägring och borg",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationJa": "{相手|あいて}が{服従|ふくじゅう}すれば、{兵士|へいし}をあまり{失|うしな}わずにその{地域|ちいき}を{支配|しはい}できました。"
    },
    {
-    "text": "Kalmar slott låg nära gränsen mot danska Blekinge fram till 1658, har kallats rikets nyckel och belägrades många gånger.",
-    "source": "Kalmar slott (kalmarslott.se), slottets historia; Nationalencyklopedin, artikeln Kalmar slott",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad gjorde en blockad?",
+    "options": [
+     "Den byggde nya murar",
+     "Den gav försvararna mer mat",
+     "Den stoppade all tillförsel till borgen",
+     "Den öppnade hamnen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En sådan blockad stoppade all tillförsel av mat, vatten och vapen.",
+    "explanationJa": "そのような{封鎖|ふうさ}によって、{食料|しょくりょう}や{水|みず}、{武器|ぶき}の{補給|ほきゅう}がすべて{止|と}まりました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Det gick alltid snabbt att svälta ut en borg.",
+    "correct": false,
+    "explanationSv": "Många belägringar blev utdragna och pågick i flera månader, och ibland tog maten slut för angriparen först.",
+    "explanationJa": "{多|おお}くの{包囲戦|ほういせん}は{長引|ながび}いて{何|なん}か{月|げつ}も{続|つづ}き、{攻|せ}める{側|がわ}の{食料|しょくりょう}が{先|さき}になくなることもありました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om varför man belägrade borgar och städer förr.",
+  "scenarioSv": "Ni pratar om varför och hur man belägrade borgar och städer förr.",
   "discussionPoints": [
    "Varför tror du att borgar ofta byggdes vid floder och hamnar?",
-   "Vilka platser är strategiska i ditt hemland eller i din stad?",
+   "Hur skulle det vara att bo i en borg där maten ransonerades?",
    "Finns det en gammal borg eller ett gammalt slott nära där du bor? Varför byggdes det där?",
-   "Varför tror du att många belägringar blev utdragna?"
+   "Vilket är bättre för en angripare: att storma eller att vänta? Varför?"
   ]
  },
  "standard": 2
