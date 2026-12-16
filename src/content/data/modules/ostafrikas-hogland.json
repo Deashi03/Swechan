@@ -1,19 +1,20 @@
 {
  "id": "m.ostafrikas-hogland",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Östafrikas högland",
- "titleJa": "{東|ひがし}アフリカの{高地|こうち}",
- "descriptionSv": "Lär dig hur Östafrikas högland har bildats och hur de ser ut: gravsänkan, vulkanerna och Kilimanjaro, hur bönderna odlar på sluttningarna och varför forskare och turister reser dit.",
- "descriptionJa": "{東|ひがし}アフリカの{高地|こうち}がどのようにでき、どんな{姿|すがた}をしているかを{学|まな}びます。{地溝帯|ちこうたい}、{火山|かざん}、キリマンジャロ、{斜面|しゃめん}での{農業|のうぎょう}、そして{研究者|けんきゅうしゃ}や{観光客|かんこうきゃく}がなぜそこを{訪|おとず}れるのかがわかります。",
+ "updatedAt": "2026-12-16",
+ "titleSv": "Kongos skogar och Östafrikas högland",
+ "titleJa": "コンゴの{森|もり}と{東|ひがし}アフリカの{高地|こうち}",
+ "descriptionSv": "Lär dig beskriva livet i regnskogen mitt i Afrika och förklara hur dalar, vulkaner och sjöar har bildats i Östafrikas högland.",
+ "descriptionJa": "アフリカ{中部|ちゅうぶ}の{熱帯雨林|ねったいうりん}での{暮|く}らしを{説明|せつめい}し、{東|ひがし}アフリカの{高地|こうち}で{谷|たに}や{火山|かざん}、{湖|みずうみ}がどのようにできたかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A06-T04",
  "tags": [
-  "natur",
   "geografi",
   "afrika"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.kongobackenet"
+ ],
  "related": [],
  "recommendedOrder": 3000.6425,
  "words": [
@@ -59,125 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Högt över savannen",
+  "titleSv": "Från regnskogen till högländerna",
   "paragraphs": [
-   "Östafrika har stora högland. Etiopiska höglandet är en hög platå, och stora delar ligger högre än 1 500 meter. Därför är klimatet svalare än man kanske tror, trots att man är nära ekvatorn.",
-   "Genom området går Östafrikanska gravsänkan, en lång dal från Etiopien långt söderut. Den bildas när två plattor i jordskorpan långsamt rör sig bort från varandra. Längs gravsänkan finns många vulkaner och djupa sjöar, och här och där ligger en kratersjö.",
-   "Kilimanjaro i Tanzania är Afrikas högsta berg, nästan 5 900 meter. Bergstoppen är snötäckt, och det finns fortfarande glaciärer, men de blir mindre för varje år. Kenyaberget är en gammal, slocknad vulkan. Ngorongoro är en stor krater där många vilda djur lever.",
-   "På de bördiga sluttningarna odlar bönderna te och kaffe. Kaffebusken kom från början från Etiopien. Man ser både små gårdar med terrassodling och stora plantager.",
-   "Turister kommer för att åka på safari i nationalparkerna, till exempel Serengeti. I Östafrika har forskare också hittat några av de äldsta fossilen av människans förfäder, bland annat Lucy i Etiopien."
+   "Mitt i Afrika ligger Kongobäckenet med en av världens största regnskogar. Det finns få vägar där, så floderna är de viktigaste vägarna. En flodbåt kan vara full av människor, säckar och djur, och resan mellan två städer kan ta flera dagar. Längs floderna finns stora träsk, där marken är blöt och vattnet står mellan växterna.",
+   "Regnskogen minskar. Man hugger träd för att sälja timmer, och man bränner skog för att få mark att odla på. När skog försvinner på ett stort område och ingen ny skog planteras, kallas det avskogning. Det är ett problem för klimatet, eftersom träden lagrar kol som blir koldioxid när de bränns.",
+   "Längre österut stiger landet. Där börjar Östafrikas högland, ett stort område som ligger högt över havet, med berg och slätter. Genom höglandet går Östafrikanska gravsänkan, en lång och djup dal som har bildats när jordskorpan har spruckit och marken i mitten har sjunkit. Längs gravsänkan ligger flera djupa sjöar och många vulkaner.",
+   "Vissa vulkaner är aktiva, men många är slocknade. När en vulkan inte längre har utbrott kan regn och grundvatten fylla kratern. Då bildas en kratersjö, som ofta är rund och djup, med branta sidor runt omkring.",
+   "Klimatet på höglandet är svalare än nere vid kusten, och jorden från vulkanerna är bördig. Därför passar det bra för odling. På sluttningarna i till exempel Etiopien och Kenya växer långa rader med kaffebuskar. Kaffebusken kommer ursprungligen från Etiopien."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är klimatet ganska svalt på höglandet?",
+    "focus": "detail",
+    "promptSv": "Varför är floderna viktiga i Kongobäckenet?",
     "options": [
-     "Landet ligger högt",
-     "Det ligger långt från ekvatorn",
-     "Det blåser från Sydpolen",
-     "Det finns mycket skog"
+     "Floderna är mycket korta",
+     "Det regnar sällan där",
+     "Det finns få vägar där",
+     "Båtarna är billiga"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… stora delar ligger högre än 1 500 meter. Därför är klimatet svalare än man kanske tror …",
-    "explanationJa": "{土地|とち}が{高|たか}いところにあるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Det finns få vägar där, så floderna är de viktigaste vägarna.",
+    "explanationJa": "そこには{道路|どうろ}が{少|すく}ないので、{川|かわ}がいちばん{大切|たいせつ}な{道|みち}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur bildas gravsänkan?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när skog försvinner och ingen ny skog planteras?",
     "options": [
-     "Två plattor i jordskorpan rör sig bort från varandra",
-     "En flod gräver en dal",
-     "Is smälter",
-     "Människor gräver en kanal"
+     "Timmer",
+     "Avskogning",
+     "Gravsänka",
+     "Träsk"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Den bildas när två plattor i jordskorpan långsamt rör sig bort från varandra.",
-    "explanationJa": "{地殻|ちかく}の{二|ふた}つのプレートがゆっくり{離|はな}れていくことでできます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer med glaciärerna på Kilimanjaro?",
-    "options": [
-     "De blir större",
-     "De är redan borta",
-     "De flyttar till Kenya",
-     "De blir mindre"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det finns fortfarande glaciärer, men de blir mindre för varje år.",
-    "explanationJa": "{氷河|ひょうが}は{毎年|まいとし}{小|ちい}さくなっています。"
+    "correctIndex": 1,
+    "explanationSv": "När skog försvinner på ett stort område och ingen ny skog planteras, kallas det avskogning.",
+    "explanationJa": "{広|ひろ}い{範囲|はんい}で{森|もり}がなくなり、{新|あたら}しい{木|き}が{植|う}えられないことを「avskogning（{森林破壊|しんりんはかい}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Kenyaberget är en aktiv vulkan med många utbrott.",
-    "correct": false,
-    "explanationSv": "Kenyaberget är en gammal, slocknad vulkan.",
-    "explanationJa": "ケニア{山|さん}は{活動|かつどう}を{終|お}えた{古|ふる}い{火山|かざん}です。"
+    "statementSv": "Gravsänkan har bildats när marken har sjunkit mellan två delar av jordskorpan.",
+    "correct": true,
+    "explanationSv": "Genom höglandet går Östafrikanska gravsänkan, en lång och djup dal som har bildats när jordskorpan har spruckit och marken i mitten har sjunkit.",
+    "explanationJa": "{地溝帯|ちこうたい}は、{地殻|ちかく}が{裂|さ}けて{真|ま}ん{中|なか}の{土地|とち}が{沈|しず}んでできた{谷|たに}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Var kan en kratersjö bildas?",
+    "options": [
+     "I en vulkan som inte längre har utbrott",
+     "I en aktiv vulkan",
+     "I ett träsk",
+     "Mitt i en flod"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "När en vulkan inte längre har utbrott kan regn och grundvatten fylla kratern.",
+    "explanationJa": "もう{噴火|ふんか}しない{火山|かざん}の{火口|かこう}に{水|みず}がたまって、{火口湖|かこうこ}ができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan se vilda djur på en safari i Serengeti.",
-    "correct": true,
-    "explanationSv": "Turister kommer för att åka på safari i nationalparkerna, till exempel Serengeti.",
-    "explanationJa": "セレンゲティなどの{国立公園|こくりつこうえん}で、サファリをして{野生動物|やせいどうぶつ}を{見|み}ることができます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Etiopiska höglandet ligger till stor del mellan omkring 1 500 och 2 500 meter över havet.",
-    "source": "Encyclopaedia Britannica, ”Ethiopian Plateau”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Östafrikanska gravsänkan (East African Rift System) sträcker sig från Afar i Etiopien söderut till Moçambique och bildas där plattor i jordskorpan glider isär.",
-    "source": "Encyclopaedia Britannica, ”East African Rift System”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kilimanjaro, 5 895 m, är Afrikas högsta berg; glaciärerna har krympt kraftigt sedan början av 1900-talet.",
-    "source": "Encyclopaedia Britannica, ”Kilimanjaro”; NASA Earth Observatory",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kenyaberget är en utslocknad vulkan.",
-    "source": "Encyclopaedia Britannica, ”Mount Kenya”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kaffebusken (Coffea arabica) kommer ursprungligen från sydvästra Etiopien.",
-    "source": "Encyclopaedia Britannica, ”Coffee”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Fossilet ”Lucy” (Australopithecus afarensis) hittades i Etiopien 1974.",
-    "source": "Encyclopaedia Britannica, ”Lucy”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "statementSv": "Kaffebusken kommer ursprungligen från Sydamerika.",
+    "correct": false,
+    "explanationSv": "Kaffebusken kommer ursprungligen från Etiopien.",
+    "explanationJa": "コーヒーの{木|き}は、もともとエチオピアから{来|き}たものです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om berg, vulkaner och resor i Östafrika.",
+  "scenarioSv": "Ni pratar om natur och liv i Afrika.",
   "discussionPoints": [
-   "Skulle du vilja bestiga Kilimanjaro? Varför eller varför inte?",
-   "Vad tycker du om att åka på safari?",
-   "Dricker du kaffe eller te? Vet du var det kommer ifrån?",
-   "Varför tror du att glaciärerna blir mindre?"
+   "Skulle du vilja resa med en flodbåt i flera dagar? Varför eller varför inte?",
+   "Vad kan man göra för att stoppa avskogningen?",
+   "Finns det kratersjöar eller slocknade vulkaner i Japan som du har besökt?",
+   "Dricker du kaffe? Vet du var ditt kaffe kommer ifrån?"
   ]
  },
  "standard": 2
