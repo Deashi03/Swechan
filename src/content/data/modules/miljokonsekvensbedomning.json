@@ -1,19 +1,20 @@
 {
  "id": "m.miljokonsekvensbedomning",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Miljökonsekvensbedömning",
  "titleJa": "{環境影響評価|かんきょうえいきょうひょうか}",
- "descriptionSv": "Du lär dig prata om hur man utreder ett stort byggprojekts påverkan på natur och människor, hur berörda kan lämna synpunkter och hur nytta och skada vägs mot varandra.",
- "descriptionJa": "{大|おお}きな{建設事業|けんせつじぎょう}が{自然|しぜん}や{人|ひと}に{与|あた}える{影響|えいきょう}をどう{調|しら}べるか、{影響|えいきょう}を{受|う}ける{人|ひと}がどう{意見|いけん}を{出|だ}せるか、そして{利益|りえき}と{害|がい}をどう{比|くら}べるかについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara hur man utreder ett projekts påverkan på miljön innan man bygger, vem som får säga sitt, och hur kunskap om resvanor används när man planerar trafik.",
+ "descriptionJa": "{建設|けんせつ}の{前|まえ}に{計画|けいかく}が{環境|かんきょう}に{与|あた}える{影響|えいきょう}をどう{調|しら}べるか、だれが{意見|いけん}を{言|い}えるか、そして{交通|こうつう}の{計画|けいかく}に{移動|いどう}の{習慣|しゅうかん}の{知識|ちしき}がどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
-  "natur",
   "miljö",
-  "miljöpolitik"
+  "planering"
  ],
- "level": "B2",
- "prerequisites": [],
+ "level": "C1",
+ "prerequisites": [
+  "m.klimatavtal"
+ ],
  "related": [],
  "recommendedOrder": 2900.6526,
  "words": [
@@ -59,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vindkraft i skogen",
+  "titleSv": "Innan man bygger",
   "paragraphs": [
-   "Ett energibolag vill exploatera ett stort skogsområde norr om en liten by i Norrland. Exploatören planerar en vindkraftpark med trettio vindkraftverk. Vindkraft ger el utan utsläpp, men ett så stort projekt har också miljöpåverkan.",
-   "Därför krävs en miljökonsekvensbedömning. Bolaget anlitar konsulter som skriver en miljökonsekvensbeskrivning. De inventerar fåglar och fladdermöss, räknar ut hur mycket buller verken kommer att ge och visar bilder av hur landskapet kommer att se ut.",
-   "Tidigt i processen håller bolaget samråd med länsstyrelsen, kommunen och de som är berörda. Omar äger mark nära området och är sakägare. Han lämnar synpunkter: – Jag är inte emot vindkraft, men bullret får inte störa oss som bor här.",
-   "Konsulterna jämför flera alternativ, bland annat ett nollalternativ där ingen park byggs. De föreslår också skyddsåtgärder: verken ska stängas av under vissa nätter när fladdermössen flyger, och de närmaste verken flyttas längre från byn. Som kompensationsåtgärd ska bolaget skapa en ny våtmark.",
-   "Till slut är det myndigheterna som gör en avvägning mellan nyttan av förnybar el och skadan på natur och människor. Parken får tillstånd, men med färre verk än bolaget ville. Omar är nöjd med ändringarna, men en annan granne bestämmer sig för att överklaga beslutet."
+   "Ett företag vill bygga en vindkraftpark med tjugo vindkraftverk i en skog. Innan det får tillstånd måste det göras en miljökonsekvensbedömning. Det är en utredning av hur projektet kan påverka natur, djur och människor. Den görs innan man bestämmer sig, inte efteråt, så att man kan ändra planerna i tid.",
+   "Resultatet skrivs ner i en miljökonsekvensbeskrivning. Där står till exempel hur mycket vindkraftverken kommer att höras, hur de ser ut i landskapet och vilka fåglar som kan skadas. Dokumentet ska också beskriva ett nollalternativ, alltså vad som händer om parken inte blir av. Utan ett nollalternativ går det inte att jämföra.",
+   "Ofta föreslår man en skyddsåtgärd för att minska skadan. Vindkraftverken kan till exempel stängas av vissa nätter när fladdermössen är ute och jagar. Om en del natur ändå förstörs, kan man göra en kompensationsåtgärd: man skapar ny natur av samma sort på en annan plats, till exempel en ny våtmark.",
+   "Den som bor nära eller äger marken bredvid är sakägare. Sakägarna har rätt att läsa utredningen, säga vad de tycker och överklaga beslutet. Det kan göra att det tar lång tid innan man kan börja bygga, men det ger också bättre beslut.",
+   "Samma tänkande används för trafik. När en kommun planerar en ny väg, undersöker man först invånarnas resvanor: hur ofta de reser, vart och med vilket färdmedel. Kanske visar det sig att fler skulle ta bussen om den gick oftare. Då kan en ny busslinje med elbussar vara bättre för miljön än en bredare väg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många vindkraftverk planerar bolaget från början?",
+    "promptSv": "När görs en miljökonsekvensbedömning?",
     "options": [
-     "Trettio",
-     "Tio",
-     "Hundra",
-     "Fem"
+     "Innan man bestämmer sig om projektet",
+     "Efter att parken är byggd",
+     "När vindkraftverken är gamla",
+     "Först när någon har överklagat"
     ],
     "correctIndex": 0,
-    "explanationSv": "Exploatören planerar en vindkraftpark med trettio vindkraftverk.",
-    "explanationJa": "30{基|き}の{風車|ふうしゃ}を{計画|けいかく}しています。"
+    "explanationSv": "Den görs innan man bestämmer sig, inte efteråt, så att man kan ändra planerna i tid.",
+    "explanationJa": "{決定|けってい}の{後|あと}ではなく{前|まえ}に{行|おこな}われるので、{計画|けいかく}を{間|ま}に{合|あ}ううちに{変|か}えられます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gör konsulterna när de inventerar?",
+    "promptSv": "Vad beskriver nollalternativet?",
     "options": [
-     "De räknar och undersöker vilka fåglar och fladdermöss som finns",
-     "De köper mark av grannarna",
-     "De bygger de första vindkraftverken",
-     "De bestämmer om parken får tillstånd"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "De inventerar fåglar och fladdermöss …",
-    "explanationJa": "どんな{鳥|とり}やコウモリがいるかを{調|しら}べて{記録|きろく}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är Omar sakägare?",
-    "options": [
-     "Han arbetar på energibolaget",
-     "Han äger mark nära området",
-     "Han är politiker i kommunen",
-     "Han har skrivit miljökonsekvensbeskrivningen"
+     "Hur mycket projektet kostar",
+     "Vad som händer om projektet inte blir av",
+     "Hur många fåglar som dör",
+     "Var den nya våtmarken ska ligga"
     ],
     "correctIndex": 1,
-    "explanationSv": "Omar äger mark nära området och är sakägare.",
-    "explanationJa": "{計画地|けいかくち}の{近|ちか}くに{土地|とち}を{持|も}っているからです。"
+    "explanationSv": "Dokumentet ska också beskriva ett nollalternativ, alltså vad som händer om parken inte blir av.",
+    "explanationJa": "ゼロ{案|あん}とは、{計画|けいかく}が{実現|じつげん}しなかった{場合|ばあい}にどうなるかを{示|しめ}すものです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "En kompensationsåtgärd betyder att man skapar ny natur på en annan plats.",
+    "correct": true,
+    "explanationSv": "Om en del natur ändå förstörs, kan man göra en kompensationsåtgärd: man skapar ny natur av samma sort på en annan plats, till exempel en ny våtmark.",
+    "explanationJa": "{代償措置|だいしょうそち}では、{別|べつ}の{場所|ばしょ}に{同|おな}じ{種類|しゅるい}の{新|あたら}しい{自然|しぜん}をつくります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "En av skyddsåtgärderna är att vissa verk stängs av under nätter när fladdermössen flyger.",
-    "correct": true,
-    "explanationSv": "… verken ska stängas av under vissa nätter när fladdermössen flyger …",
-    "explanationJa": "{正|ただ}しいです。"
+    "statementSv": "Sakägare får inte överklaga beslutet.",
+    "correct": false,
+    "explanationSv": "Sakägarna har rätt att läsa utredningen, säga vad de tycker och överklaga beslutet.",
+    "explanationJa": "{利害関係者|りがいかんけいしゃ}は{調査|ちょうさ}を{読|よ}み、{意見|いけん}を{言|い}い、{決定|けってい}に{不服|ふふく}を{申|もう}し{立|た}てる{権利|けんり}があります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Alla i byn är nöjda med beslutet.",
-    "correct": false,
-    "explanationSv": "… men en annan granne bestämmer sig för att överklaga beslutet.",
-    "explanationJa": "{不服|ふふく}を{申|もう}し{立|た}てる{隣人|りんじん}もいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Enligt miljöbalken 6 kap. ska en verksamhet som kan antas medföra betydande miljöpåverkan genomgå en specifik miljöbedömning med samråd, bland annat med länsstyrelsen, kommunen och de enskilda som kan antas bli särskilt berörda, och en miljökonsekvensbeskrivning som bland annat redovisar alternativ, ett nollalternativ och åtgärder för att undvika, minska eller kompensera skador. I lagtexten används sedan 2018 orden miljöbedömning och miljökonsekvensbeskrivning; miljökonsekvensbedömning används allmänt om hela processen.",
-    "source": "Naturvårdsverket, Miljöbedömningar; miljöbalken 6 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tillstånd till större vindkraftsparker prövas i regel av länsstyrelsens miljöprövningsdelegation, och beslutet kan överklagas till mark- och miljödomstolen av bland andra sakägare. Villkor om driftstopp nattetid för att skydda fladdermöss förekommer i tillstånd för vindkraft.",
-    "source": "Naturvårdsverket, Vindval; miljöbalken 16 och 19 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför undersöker kommunen invånarnas resvanor?",
+    "options": [
+     "För att sälja fler bilar",
+     "För att stänga busslinjer",
+     "För att se vilket färdmedel som passar bäst",
+     "För att bygga en vindkraftpark"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "När en kommun planerar en ny väg, undersöker man först invånarnas resvanor: hur ofta de reser, vart och med vilket färdmedel.",
+    "explanationJa": "{住民|じゅうみん}がどのくらい、どこへ、どんな{交通手段|こうつうしゅだん}で{移動|いどう}するかを{調|しら}べれば、どの{方法|ほうほう}がよいかがわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stora byggprojekt och om hur man väger nytta mot skada.",
+  "scenarioSv": "Ni pratar om hur man fattar beslut om stora byggprojekt.",
   "discussionPoints": [
    "Skulle du vilja bo nära en vindkraftpark? Varför eller varför inte?",
-   "Vilka skyddsåtgärder tycker du är viktigast vid stora byggen?",
-   "Kan en kompensationsåtgärd verkligen ersätta natur som förstörs?",
-   "Vem ska få bestämma när nytta och skada måste vägas mot varandra?"
+   "Är det bra att grannar kan överklaga, även om det tar lång tid?",
+   "Vilket färdmedel använder du mest i vardagen?",
+   "Vad skulle få dig att ändra dina resvanor?"
   ]
  },
  "standard": 2
