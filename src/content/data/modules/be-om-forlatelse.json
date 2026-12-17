@@ -1,18 +1,21 @@
 {
  "id": "m.be-om-forlatelse",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Be om förlåtelse",
- "titleJa": "{許|ゆる}しを{請|こ}う",
- "descriptionSv": "Lär dig be om förlåtelse på riktigt: erkänna ditt fel, ta ansvar utan bortförklaringar och försöka gottgöra det som har hänt.",
- "descriptionJa": "{心|こころ}から{許|ゆる}しを{求|もと}める{方法|ほうほう}を{学|まな}びます。{自分|じぶん}の{間違|まちが}いを{認|みと}め、{言|い}い{訳|わけ}をせずに{責任|せきにん}を{取|と}り、{起|お}きたことを{償|つぐな}おうとする{言|い}い{方|かた}ができるようになります。",
+ "titleJa": "{許|ゆる}しを{求|もと}める",
+ "descriptionSv": "Lär dig ta ansvar för ett fel, be om förlåtelse på ett trovärdigt sätt och försöka göra det bra igen.",
+ "descriptionJa": "{自分|じぶん}の{間違|まちが}いの{責任|せきにん}をとり、{信頼|しんらい}できる{形|かたち}で{謝|あやま}って、{埋|う}め{合|あ}わせをしようとする{言|い}い{方|かた}を{学|まな}びます。",
  "categoryId": "R02-A05-T04",
  "tags": [
+  "vardag",
   "konflikt",
   "kommunikation"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.lyssna-och-bli-sams-igen"
+ ],
  "related": [],
  "recommendedOrder": 1100.6127999999999,
  "words": [
@@ -73,25 +76,25 @@
     "focus": "detail",
     "promptSv": "Vad hände med Majas bil?",
     "options": [
-     "Någon tog den",
-     "Den gick sönder av sig själv",
-     "Erik tappade nyckeln",
-     "Erik körde in i ett staket"
+     "Någon tog den.",
+     "Den gick sönder av sig själv.",
+     "Erik tappade nyckeln.",
+     "Erik körde in i ett staket."
     ],
     "correctIndex": 3,
     "explanationSv": "Erik lånade sin syster Majas bil och körde in i ett staket.",
-    "explanationJa": "エリックがフェンスにぶつけました。"
+    "explanationJa": "エリックがマヤの{車|くるま}をフェンスにぶつけました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför blev Maja mest arg?",
     "options": [
-     "Erik ville inte stå för det han hade gjort",
-     "Bilen var dyr",
-     "Erik kom för sent",
-     "Hon behövde bilen"
+     "Erik ville inte stå för det han hade gjort.",
+     "Bilen var dyr.",
+     "Erik kom för sent.",
+     "Hon behövde bilen."
     ],
     "correctIndex": 0,
     "explanationSv": "Det värsta är att du inte vill stå för det du har gjort.",
@@ -103,14 +106,14 @@
     "focus": "usage",
     "promptSv": "Vad betyder det att Erik ville ta tillbaka det han hade sagt?",
     "options": [
-     "Han lämnade tillbaka bilen",
-     "Han ville ha tillbaka pengar",
-     "Han sa att hans ord inte var rätt",
-     "Han sa samma sak igen"
+     "Han lämnade tillbaka bilen.",
+     "Han ville ha tillbaka pengar.",
+     "Han sa att hans ord inte var rätt.",
+     "Han sa samma sak igen."
     ],
     "correctIndex": 2,
     "explanationSv": "Han tog på sig skulden och ville ta tillbaka det han hade sagt.",
-    "explanationJa": "ここでの「ta tillbaka」は{発言|はつげん}を{取|と}り{消|け}すという{意味|いみ}です。"
+    "explanationJa": "ここでの「ta tillbaka」は、{自分|じぶん}の{発言|はつげん}を{取|と}り{消|け}すという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -119,7 +122,7 @@
     "statementSv": "Erik betalade för att laga bilen.",
     "correct": true,
     "explanationSv": "Han betalade för att laga bilen.",
-    "explanationJa": "{修理代|しゅうりだい}を{払|はら}いました。"
+    "explanationJa": "エリックは{車|くるま}の{修理代|しゅうりだい}を{払|はら}いました。"
    },
    {
     "kind": "truefalse",
@@ -127,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Maja och Erik är fortfarande osams i slutet.",
     "correct": false,
-    "explanationSv": "– Jag förlåter dig, sa hon.",
-    "explanationJa": "マヤはエリックを{許|ゆる}しました。"
+    "explanationSv": "Maja tyckte inte att det var oförlåtligt.",
+    "explanationJa": "マヤはそれを{許|ゆる}せないこととは{思|おも}わず、エリックを{許|ゆる}しました。"
    }
   ]
  },
