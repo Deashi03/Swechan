@@ -1,19 +1,21 @@
 {
  "id": "m.bedragerier-vid-natkop",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "Bedrägerier vid nätköp",
- "titleJa": "ネット{通販|つうはん}の{詐欺|さぎ}",
- "descriptionSv": "Lär dig känna igen varningstecken på bedrägerier när du handlar på nätet, och prata om hur du skyddar dig.",
- "descriptionJa": "ネットショッピングでの{詐欺|さぎ}の{危険|きけん}なサインに{気|き}づき、{身|み}を{守|まも}る{方法|ほうほう}について{話|はな}せるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Bluffsajter och riktiga butiker",
+ "titleJa": "{詐欺|さぎ}サイトと{本物|ほんもの}の{店|みせ}",
+ "descriptionSv": "Lär dig känna igen en bluffsajt och förklara varför det kan vara tryggare att handla i en vanlig butik.",
+ "descriptionJa": "{詐欺|さぎ}サイトを{見分|みわ}け、ふつうの{店|みせ}で{買|か}うほうが{安心|あんしん}な{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R01-A05-T04",
  "tags": [
-  "handel",
-  "internet",
+  "vardag",
+  "handla",
   "säkerhet"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.kemtvatt-och-skradderi"
+ ],
  "related": [],
  "recommendedOrder": 500.70799999999997,
  "words": [
@@ -59,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "För billigt",
+  "titleSv": "Billiga vinterjackor",
   "paragraphs": [
-   "Erik hittar en nätbutik som säljer dyra hörlurar för bara 299 kronor. Priset är för bra för att vara sant. Är det en bluff?",
-   "Aiko blir misstänksam. ”Det finns flera varningstecken”, säger hon. ”Butiken har inga kontaktuppgifter, och sidan har många fel i språket. Den verkar oseriös.”",
-   "Erik söker på butikens namn. Andra skriver att det är en bluffsajt. Bedragarna tar betalt men skickar aldrig några varor. Det är ett bedrägeri.",
-   "Samma vecka får Aiko ett sms: ”Ditt paket väntar. Betala 19 kronor på länken.” Hon väntar inte på något paket. Det är nätfiske – någon försöker lura henne.",
-   "Ge aldrig dina personuppgifter eller ditt kortnummer på en sida som du inte litar på. Var också försiktig om en säljare vill ha förskottsbetalning.",
-   "Erik köper hörlurarna i en seriös butik i stället. De kostar mer, men han vet att de kommer."
+   "Maria letar efter en vinterjacka till sin dotter. På nätet hittar hon en butik som säljer jackor från kända märken för en fjärdedel av det vanliga priset. Hon blir glad först, men sedan tänker hon: det är nog för bra för att vara sant.",
+   "Hon tittar närmare på sidan. Det finns ingen adress och inget telefonnummer, och svenskan är konstig. Man kan bara betala med förskottsbetalning till ett konto. – Det här ser ut som en bluffsajt, säger hennes man Anders. En seriös butik har alltid en adress och flera sätt att betala.",
+   "Maria läser om butiken på nätet. Många skriver att de har betalat men aldrig fått något. Det var alltså en bluff. – Vilken tur att jag inte köpte något från den oseriösa sidan, säger hon.",
+   "På lördagen åker de till en vanlig affär i stan i stället. De går till barnavdelningen. Där står flera klädställningar med jackor i alla färger. Dottern provar tre jackor och hänger tillbaka två av dem.",
+   "I kassan tar en försäljare bort larmbrickan från jackan. Den kostar mer än på bluffsajten, men nu vet de att de verkligen får en jacka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad kostar hörlurarna i nätbutiken?",
+    "promptSv": "Vad tycker Maria först om priset på nätet?",
     "options": [
-     "2 999 kronor",
-     "19 kronor",
-     "299 kronor",
-     "Ingenting"
+     "Att det är för högt",
+     "Att det är för bra för att vara sant",
+     "Att det är vanligt",
+     "Att det är rätt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "En nätbutik som säljer dyra hörlurar för bara 299 kronor.",
-    "explanationJa": "299クローナです。"
+    "correctIndex": 1,
+    "explanationSv": "Hon blir glad först, men sedan tänker hon: det är nog för bra för att vara sant.",
+    "explanationJa": "あまりにも{安|やす}いので、「うますぎる{話|はなし}」だと{思|おも}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket varningstecken nämner Aiko?",
+    "promptSv": "Hur kan man betala på sidan?",
     "options": [
-     "Butiken har inga kontaktuppgifter",
-     "Butiken har för få varor",
-     "Priset är för högt",
-     "Sidan är för snygg"
+     "Med kort i kassan",
+     "Efter att man har fått jackan",
+     "Bara i förskott till ett konto",
+     "Med mobilen i butiken"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Butiken har inga kontaktuppgifter.",
-    "explanationJa": "{連絡先|れんらくさき}がないことです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Bluffsajten skickar varorna sent.",
-    "correct": false,
-    "explanationSv": "Bedragarna tar betalt men skickar aldrig några varor.",
-    "explanationJa": "{商品|しょうひん}は{送|おく}られてきません。"
+    "correctIndex": 2,
+    "explanationSv": "Man kan bara betala med förskottsbetalning till ett konto.",
+    "explanationJa": "{口座|こうざ}への{前払|まえばら}いしかできません。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är meddelandet som Aiko får?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en butik är seriös?",
     "options": [
-     "Nätfiske",
-     "En avisering",
-     "En orderbekräftelse",
-     "En faktura"
+     "Man kan lita på den.",
+     "Den är billig.",
+     "Den är rolig.",
+     "Den finns bara på nätet."
     ],
     "correctIndex": 0,
-    "explanationSv": "Det är nätfiske – någon försöker lura henne.",
-    "explanationJa": "フィッシング{詐欺|さぎ}です。"
+    "explanationSv": "En seriös butik har alltid en adress och flera sätt att betala.",
+    "explanationJa": "「seriös」は{信頼|しんらい}できる、まともなという{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Andra personer har blivit lurade av samma sida.",
+    "correct": true,
+    "explanationSv": "Många skriver att de har betalat men aldrig fått något.",
+    "explanationJa": "お{金|かね}を{払|はら}ったのに{何|なに}も{届|とど}かなかったと{書|か}いている{人|ひと}がたくさんいるので、だまされた{人|ひと}がいます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik betalar mer men känner sig säker.",
-    "correct": true,
-    "explanationSv": "De kostar mer, men han vet att de kommer.",
-    "explanationJa": "{高|たか}いけれど{確実|かくじつ}に{届|とど}きます。"
+    "focus": "detail",
+    "statementSv": "Dottern köper alla tre jackorna.",
+    "correct": false,
+    "explanationSv": "Dottern provar tre jackor och hänger tillbaka två av dem.",
+    "explanationJa": "3{着|ちゃく}{試着|しちゃく}して、2{着|ちゃく}はハンガーラックに{戻|もど}しました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bedrägerier på nätet: hur man ser att en sida är en bluff, vad nätfiske är och hur man skyddar sig.",
+  "scenarioSv": "Ni pratar om att handla på nätet och i butik.",
   "discussionPoints": [
-   "Har du fått ett sms eller mejl som var nätfiske?",
-   "Vilka varningstecken tittar du efter när du handlar på nätet?",
-   "Vad gör du om du blir misstänksam?",
-   "Finns det liknande bedrägerier i Japan?"
+   "Handlar du kläder på nätet eller i butik? Varför?",
+   "Hur ser du att en nätbutik är seriös?",
+   "Har du eller någon du känner blivit lurad på nätet?",
+   "Vad gör du om ett pris är för bra för att vara sant?"
   ]
  },
  "standard": 2

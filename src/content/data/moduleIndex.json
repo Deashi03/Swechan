@@ -3773,14 +3773,16 @@
   {
    "id": "m.svenska-husmansratter",
    "contentVersion": 4,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Svenska husmansrätter",
-   "titleJa": "スウェーデンの{家庭料理|かていりょうり}",
-   "descriptionSv": "Du lär dig namnen på klassiska svenska vardagsrätter och kan berätta vad de innehåller och hur de lagas.",
-   "descriptionJa": "スウェーデンの{定番|ていばん}の{家庭料理|かていりょうり}の{名前|なまえ}を{学|まな}び、{何|なに}が{入|はい}っていて、どう{作|つく}るのかを{説明|せつめい}できるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Mäta sig och välja storlek",
+   "titleJa": "{体|からだ}を{測|はか}ってサイズを{選|えら}ぶ",
+   "descriptionSv": "Lär dig ta dina mått, läsa en storlekstabell och välja rätt storlek när du köper kläder.",
+   "descriptionJa": "{自分|じぶん}の{寸法|すんぽう}を{測|はか}り、サイズ{表|ひょう}を{読|よ}んで、{服|ふく}を{買|か}うときに{正|ただ}しいサイズを{選|えら}べるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "vardag",
+    "kläder",
+    "storlek"
    ],
    "level": "B1",
    "prerequisites": [],
@@ -3834,17 +3836,21 @@
   {
    "id": "m.specialkost-och-allergener",
    "contentVersion": 5,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Specialkost och allergener",
-   "titleJa": "{特別食|とくべつしょく}とアレルゲン",
-   "descriptionSv": "Specialkost och allergier: gluten, nötter, laktos, halal och att läsa etiketter noga.",
-   "descriptionJa": "{特別食|とくべつしょく}とアレルギー：グルテン、ナッツ、{乳糖|にゅうとう}、ハラール、ラベルをよく{読|よ}むこと。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Detaljer på jackor och byxor",
+   "titleJa": "ジャケットとズボンの{細部|さいぶ}",
+   "descriptionSv": "Lär dig beskriva hur en jacka eller ett par byxor ser ut och fungerar, från foder till knappar.",
+   "descriptionJa": "{裏地|うらじ}からボタンまで、ジャケットやズボンの{作|つく}りや{使|つか}い{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "mat"
+    "vardag",
+    "kläder",
+    "detaljer"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.svenska-husmansratter"
+   ],
    "related": [],
    "recommendedOrder": 5.7057,
    "words": [
@@ -3893,20 +3899,23 @@
    "bodyFile": "specialkost-och-allergener.json"
   },
   {
-   "id": "m.v4-073",
-   "contentVersion": 4,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Kost & matkultur, fortsättning 2 (utkast)",
-   "titleJa": "しみとしみ{抜|ぬ}き",
-   "descriptionSv": "Lär dig berätta om olika fläckar och hur man tar bort dem med vatten, tvål och enkla medel hemma.",
-   "descriptionJa": "いろいろなしみと、{水|みず}やせっけん、{家|いえ}にある{簡単|かんたん}なものでそれを{落|お}とす{方法|ほうほう}について{話|はな}せるようになります。",
+   "id": "m.flackar-efter-middagen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Fläckar efter middagen",
+   "titleJa": "{夕食|ゆうしょく}の{後|あと}のしみ",
+   "descriptionSv": "Lär dig berätta om vanliga fläckar och förklara hur man får bort dem, efter en middag med svensk husmanskost.",
+   "descriptionJa": "スウェーデンの{家庭料理|かていりょうり}の{夕食|ゆうしょく}を{例|れい}に、よくあるしみと、その{落|お}とし{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "kläder",
-    "hemmet"
+    "vardag",
+    "mat",
+    "tvätt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.specialkost-och-allergener"
+   ],
    "related": [],
    "recommendedOrder": 5.7073,
    "words": [
@@ -3952,23 +3961,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-073.json"
+   "bodyFile": "flackar-efter-middagen.json"
   },
   {
-   "id": "m.v4-097",
-   "contentVersion": 3,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Kost & matkultur, fortsättning 3 (utkast)",
-   "titleJa": "{干|ほ}すこととアイロンがけ",
-   "descriptionSv": "Lär dig prata om hur man torkar tvätt ute och inne, och hur man stryker och viker kläder utan att förstöra dem.",
-   "descriptionJa": "{洗濯物|せんたくもの}を{外|そと}や{室内|しつない}で{干|ほ}す{方法|ほうほう}と、{服|ふく}を{傷|いた}めずにアイロンをかけてたたむ{方法|ほうほう}について{話|はな}せるようになります。",
+   "id": "m.tvatt-och-husmanskost-pa-landet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Tvätt och husmanskost på landet",
+   "titleJa": "{田舎|いなか}での{洗濯|せんたく}と{家庭料理|かていりょうり}",
+   "descriptionSv": "Lär dig berätta om att tvätta och torka tvätt ute och om några klassiska svenska rätter.",
+   "descriptionJa": "{外|そと}で{洗濯物|せんたくもの}を{洗|あら}って{干|ほ}すことや、スウェーデンの{伝統的|でんとうてき}な{料理|りょうり}について{話|はな}せるようになります。",
    "categoryId": "R01-A02-T06",
    "tags": [
-    "kläder",
-    "hemmet"
+    "vardag",
+    "tvätt",
+    "mat"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.flackar-efter-middagen"
+   ],
    "related": [],
    "recommendedOrder": 5.7097,
    "words": [
@@ -4014,7 +4026,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-097.json"
+   "bodyFile": "tvatt-och-husmanskost-pa-landet.json"
   },
   {
    "id": "m.rummen-hemma-och-stadning",
@@ -7110,16 +7122,18 @@
   {
    "id": "m.toalett-och-handfat",
    "contentVersion": 7,
-   "updatedAt": "2026-11-26",
-   "titleSv": "Toalett och handfat",
-   "titleJa": "トイレと{洗面台|せんめんだい}",
-   "descriptionSv": "Hur man pratar om toaletten och handfatet hemma, vad man säger när toaletten är upptagen och varför hygienen är viktig.",
-   "descriptionJa": "{家|いえ}のトイレと{洗面台|せんめんだい}についての{話|はな}し{方|かた}、トイレが{使用中|しようちゅう}のときに{言|い}うこと、そして{衛生|えいせい}がなぜ{大切|たいせつ}かを{学|まな}びます。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Skor till fest och mjuk ull",
+   "titleJa": "パーティー{用|よう}の{靴|くつ}と{柔|やわ}らかいウール",
+   "descriptionSv": "Lär dig välja och jämföra skor till en fest och berätta vilket material du vill ha i varma kläder.",
+   "descriptionJa": "パーティー{用|よう}の{靴|くつ}を{比|くら}べて{選|えら}び、{暖|あたた}かい{服|ふく}の{素材|そざい}について{話|はな}せるようになります。",
    "categoryId": "R01-A01-T04",
    "tags": [
-    "hemmet"
+    "vardag",
+    "kläder",
+    "skor"
    ],
-   "level": "A2",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 200.70049999999998,
@@ -7169,20 +7183,23 @@
    "bodyFile": "toalett-och-handfat.json"
   },
   {
-   "id": "m.v4-018",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Bord och stolar (utkast)",
-   "titleJa": "{品質|ひんしつ}を{見分|みわ}ける",
-   "descriptionSv": "Att se om ett plagg är väl gjort, jämföra pris och kvalitet och tänka på miljön när man köper kläder.",
-   "descriptionJa": "{服|ふく}がしっかり{作|つく}られているかを{見分|みわ}け、{値段|ねだん}と{品質|ひんしつ}を{比|くら}べ、{服|ふく}を{買|か}うときに{環境|かんきょう}のことを{考|かんが}えられるようになります。",
+   "id": "m.silke-och-kvalitet-pa-klader",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Silke och kvalitet på kläder",
+   "titleJa": "シルクと{服|ふく}の{品質|ひんしつ}",
+   "descriptionSv": "Lär dig prata om kvalitet på kläder: vad som håller länge, vad som är ett fel och var silke kommer ifrån.",
+   "descriptionJa": "{服|ふく}の{品質|ひんしつ}について、{長持|ながも}ちするもの、{欠点|けってん}、シルクがどこから{来|く}るかなどを{話|はな}せるようになります。",
    "categoryId": "R01-A01-T02",
    "tags": [
+    "vardag",
     "kläder",
-    "ekonomi"
+    "kvalitet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.toalett-och-handfat"
+   ],
    "related": [],
    "recommendedOrder": 200.7018,
    "words": [
@@ -7228,22 +7245,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-018.json"
+   "bodyFile": "silke-och-kvalitet-pa-klader.json"
   },
   {
-   "id": "m.v4-024",
-   "contentVersion": 4,
-   "updatedAt": "2026-11-26",
-   "titleSv": "Badrum & hygienutrymmen, fortsättning 2 (utkast)",
-   "titleJa": "タオルとバスルームの{布製品|ぬのせいひん}",
-   "descriptionSv": "Vilka handdukar och andra textilier det finns i ett badrum, vad de används till och hur man torkar sig och tar hand om dem.",
-   "descriptionJa": "バスルームにあるタオルやほかの{布製品|ぬのせいひん}、その{使|つか}い{道|みち}、そして{体|からだ}のふき{方|かた}と{手入|てい}れの{仕方|しかた}を{学|まな}びます。",
+   "id": "m.handdukar-och-ett-torrt-badrum",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Handdukar och ett torrt badrum",
+   "titleJa": "タオルと{乾|かわ}いた{浴室|よくしつ}",
+   "descriptionSv": "Lär dig berätta hur du håller badrummet torrt och rent och vad du gör när vattnet inte rinner bort.",
+   "descriptionJa": "{浴室|よくしつ}を{乾|かわ}いた{清潔|せいけつ}な{状態|じょうたい}に{保|たも}つ{方法|ほうほう}や、{水|みず}が{流|なが}れないときにすることを{話|はな}せるようになります。",
    "categoryId": "R01-A01-T04",
    "tags": [
+    "vardag",
+    "badrum",
     "hemmet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.silke-och-kvalitet-pa-klader"
+   ],
    "related": [],
    "recommendedOrder": 200.70239999999998,
    "words": [
@@ -7289,22 +7310,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-024.json"
+   "bodyFile": "handdukar-och-ett-torrt-badrum.json"
   },
   {
    "id": "m.handdukar-och-badrumstextil",
    "contentVersion": 4,
-   "updatedAt": "2026-11-26",
+   "updatedAt": "2026-12-17",
    "titleSv": "Handdukar och badrumstextil",
-   "titleJa": "タオルとバスルームの{布製品|ぬのせいひん}",
-   "descriptionSv": "Vilka handdukar och andra textilier det finns i ett badrum, vad de används till och hur man torkar sig och tar hand om dem.",
-   "descriptionJa": "バスルームにあるタオルやほかの{布製品|ぬのせいひん}、その{使|つか}い{道|みち}、そして{体|からだ}のふき{方|かた}と{手入|てい}れの{仕方|しかた}を{学|まな}びます。",
+   "titleJa": "タオルと{浴室|よくしつ}のファブリック",
+   "descriptionSv": "Lär dig välja handdukar, mattor och rockar till badrummet och prata om att köpa saker secondhand.",
+   "descriptionJa": "{浴室|よくしつ}のタオルやマット、ローブを{選|えら}び、{中古品|ちゅうこひん}を{買|か}うことについて{話|はな}せるようになります。",
    "categoryId": "R01-A01-T04",
    "tags": [
-    "hemmet"
+    "vardag",
+    "badrum",
+    "textil"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.handdukar-och-ett-torrt-badrum"
+   ],
    "related": [],
    "recommendedOrder": 200.7028,
    "words": [
@@ -7353,20 +7378,23 @@
    "bodyFile": "handdukar-och-badrumstextil.json"
   },
   {
-   "id": "m.v4-038",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Bostadsannonser och visningar (utkast)",
-   "titleJa": "{住宅広告|じゅうたくこうこく}と{内覧|ないらん}",
-   "descriptionSv": "Du lär dig att läsa en bostadsannons, gå på visning och förstå hur budgivningen går till när man köper en bostad i Sverige.",
-   "descriptionJa": "{住宅|じゅうたく}の{広告|こうこく}を{読|よ}み、{内覧|ないらん}に{行|い}き、スウェーデンで{家|いえ}を{買|か}うときの{入札|にゅうさつ}の{流|なが}れを{理解|りかい}できるようになります。",
+   "id": "m.visning-och-budgivning",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Visning och budgivning",
+   "titleJa": "{内覧会|ないらんかい}と{入札|にゅうさつ}",
+   "descriptionSv": "Lär dig förstå hur det går till att köpa en bostad i Sverige, från annonsen och visningen till budgivningen.",
+   "descriptionJa": "スウェーデンで{住宅|じゅうたく}を{買|か}う{流|なが}れを、{広告|こうこく}や{内覧|ないらん}から{入札|にゅうさつ}まで{理解|りかい}できるようになります。",
    "categoryId": "R01-A01-T06",
    "tags": [
-    "hemmet",
-    "ekonomi"
+    "vardag",
+    "boende",
+    "bostadsköp"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.handdukar-och-badrumstextil"
+   ],
    "related": [],
    "recommendedOrder": 200.7038,
    "words": [
@@ -7412,7 +7440,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-038.json"
+   "bodyFile": "visning-och-budgivning.json"
   },
   {
    "id": "m.forvaringskarl-och-burkar",
@@ -8697,17 +8725,18 @@
   {
    "id": "m.lader-och-mocka",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Läder och mocka",
    "titleJa": "{革|かわ}とスエード",
-   "descriptionSv": "Att prata om läder, mocka och päls, om skillnaden mellan äkta och konstgjort material och om hur man sköter skor och jackor.",
-   "descriptionJa": "{革|かわ}、スエード、{毛皮|けがわ}について、{本物|ほんもの}と{人工|じんこう}の{素材|そざい}の{違|ちが}いや、{靴|くつ}やジャケットの{手入|てい}れの{仕方|しかた}を{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om kläder och skor av läder, päls och konstgjort material och om hur man sköter dem.",
+   "descriptionJa": "{革|かわ}や{毛皮|けがわ}、{人工|じんこう}の{素材|そざい}の{服|ふく}や{靴|くつ}と、その{手入|てい}れについて{話|はな}せるようになります。",
    "categoryId": "R01-A03-T03",
    "tags": [
+    "vardag",
     "kläder",
     "material"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 300.7015,
@@ -8757,20 +8786,23 @@
    "bodyFile": "lader-och-mocka.json"
   },
   {
-   "id": "m.v4-021",
-   "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Tvätt & klädvård, fortsättning 1 (utkast)",
-   "titleJa": "{洗濯表示|せんたくひょうじ}とお{手入|てい}れ{方法|ほうほう}",
-   "descriptionSv": "Lär dig läsa tvättsymbolerna på lappen i kläderna och förstå vad de säger om tvätt, torkning, strykning och kemtvätt.",
-   "descriptionJa": "{服|ふく}のタグにある{洗濯表示|せんたくひょうじ}を{読|よ}んで、{洗濯|せんたく}・{乾燥|かんそう}・アイロン・ドライクリーニングについて{何|なに}を{示|しめ}しているかを{学|まな}びます。",
+   "id": "m.tvatta-torka-och-laga-klader",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Tvätta, torka och laga kläder",
+   "titleJa": "{服|ふく}を{洗|あら}い、{干|ほ}し、{直|なお}す",
+   "descriptionSv": "Lär dig förstå tvättråd, välja rätt sätt att torka ett plagg och berätta hur du lagar en lös knapp.",
+   "descriptionJa": "{洗濯表示|せんたくひょうじ}を{理解|りかい}し、{服|ふく}に{合|あ}った{干|ほ}し{方|かた}を{選|えら}び、とれかけたボタンの{直|なお}し{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A03-T05",
    "tags": [
-    "kläder",
-    "hemmet"
+    "vardag",
+    "tvätt",
+    "kläder"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.lader-och-mocka"
+   ],
    "related": [],
    "recommendedOrder": 300.7021,
    "words": [
@@ -8816,22 +8848,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-021.json"
+   "bodyFile": "tvatta-torka-och-laga-klader.json"
   },
   {
    "id": "m.frisyrer-och-hartyper",
    "contentVersion": 3,
-   "updatedAt": "2026-11-28",
+   "updatedAt": "2026-12-17",
    "titleSv": "Frisyrer och hårtyper",
-   "titleJa": "ヘアスタイルと{髪質|かみしつ}",
-   "descriptionSv": "Lär dig beskriva olika frisyrer och hårtyper, till exempel hur håret ser ut och hur långt det är.",
-   "descriptionJa": "{髪|かみ}の{見|み}た{目|め}や{長|なが}さなど、いろいろなヘアスタイルと{髪質|かみしつ}を{説明|せつめい}できるようになります。",
+   "titleJa": "{髪型|かみがた}と{髪質|かみしつ}",
+   "descriptionSv": "Lär dig beskriva ditt hår och säga hos frisören hur du vill ha det.",
+   "descriptionJa": "{自分|じぶん}の{髪|かみ}を{説明|せつめい}し、{美容院|びよういん}でどんな{髪型|かみがた}にしたいか{伝|つた}えられるようになります。",
    "categoryId": "R01-A03-T06",
    "tags": [
-    "skönhet"
+    "vardag",
+    "utseende",
+    "frisör"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.tvatta-torka-och-laga-klader"
+   ],
    "related": [],
    "recommendedOrder": 300.7032,
    "words": [
@@ -8880,19 +8916,23 @@
    "bodyFile": "frisyrer-och-hartyper.json"
   },
   {
-   "id": "m.v4-068",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Skor & accessoarer, fortsättning 1 (utkast)",
-   "titleJa": "ジャケットとアウター",
-   "descriptionSv": "Lär dig välja rätt jacka för regn, kyla och vår, och prata om huvor och dragkedjor som man drar upp och ner.",
-   "descriptionJa": "{雨|あめ}や{寒|さむ}さ、{春|はる}に{合|あ}ったジャケットの{選|えら}び{方|かた}と、フードや{上|あ}げ{下|さ}げするファスナーについて{話|はな}せるようになります。",
+   "id": "m.kla-upp-sig-och-hitta-sin-stil",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Klä upp sig och hitta sin stil",
+   "titleJa": "おしゃれをして{自分|じぶん}のスタイルを{見|み}つける",
+   "descriptionSv": "Lär dig prata om din stil, dina favoritkläder och saker du har med dig när du klär upp dig.",
+   "descriptionJa": "{自分|じぶん}のスタイルやお{気|き}に{入|い}りの{服|ふく}、おしゃれをするときに{持|も}っていくものについて{話|はな}せるようになります。",
    "categoryId": "R01-A03-T02",
    "tags": [
-    "kläder"
+    "vardag",
+    "kläder",
+    "stil"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.frisyrer-och-hartyper"
+   ],
    "related": [],
    "recommendedOrder": 300.7068,
    "words": [
@@ -8938,22 +8978,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-068.json"
+   "bodyFile": "kla-upp-sig-och-hitta-sin-stil.json"
   },
   {
    "id": "m.sportiga-vardagsklader",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Sportiga vardagskläder",
-   "titleJa": "スポーティーな{普段着|ふだんぎ}",
-   "descriptionSv": "Lär dig prata om sköna kläder för träning och vila hemma, om att synas i mörkret och om att byta om på gymmet.",
-   "descriptionJa": "トレーニングや{家|いえ}でくつろぐための{楽|らく}な{服|ふく}、{暗|くら}い{中|なか}で{目立|めだ}つこと、ジムで{着替|きが}えることについて{話|はな}せるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Träningskläder och att stryka rätt",
+   "titleJa": "スポーツウェアと{正|ただ}しいアイロンがけ",
+   "descriptionSv": "Lär dig prata om träningskläder och förklara hur man tvättar ull och stryker utan att förstöra tyget.",
+   "descriptionJa": "スポーツウェアについて{話|はな}し、ウールの{洗|あら}い{方|かた}や、{布|ぬの}を{傷|いた}めないアイロンのかけ{方|かた}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A03-T01",
    "tags": [
-    "kläder"
+    "vardag",
+    "kläder",
+    "tvätt"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.kla-upp-sig-och-hitta-sin-stil"
+   ],
    "related": [],
    "recommendedOrder": 300.71,
    "words": [
@@ -12794,15 +12838,17 @@
    "bodyFile": "skjuta-upp-och-flytta-fram.json"
   },
   {
-   "id": "m.v4-002",
-   "contentVersion": 3,
-   "updatedAt": "2026-11-28",
-   "titleSv": "Tid & kalender, fortsättning 1 (utkast)",
-   "titleJa": "ドレスシューズとヒール",
-   "descriptionSv": "Lär dig prata om fina skor och klackar, om hur det känns att gå i dem och om att lämna in skor hos skomakaren.",
-   "descriptionJa": "ドレスシューズやヒール、その{履|は}き{心地|ごこち}、そして{靴|くつ}を{修理屋|しゅうりや}に{出|だ}すことについて{話|はな}せるようになります。",
+   "id": "m.hyra-i-andra-hand-och-fina-skor",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Hyra i andra hand och fina skor",
+   "titleJa": "また{貸|が}しの{部屋|へや}とおしゃれな{靴|くつ}",
+   "descriptionSv": "Lär dig berätta om att hyra en bostad i andra hand, om regler för sopor och om skor till fest.",
+   "descriptionJa": "また{貸|が}しで{部屋|へや}を{借|か}りること、ごみのルール、パーティー{用|よう}の{靴|くつ}について{話|はな}せるようになります。",
    "categoryId": "R01-A04-T01",
    "tags": [
+    "vardag",
+    "boende",
     "kläder"
    ],
    "level": "B1",
@@ -12852,23 +12898,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-002.json"
+   "bodyFile": "hyra-i-andra-hand-och-fina-skor.json"
   },
   {
    "id": "m.komma-ihag-och-glomma",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Komma ihåg och glömma",
-   "titleJa": "{覚|おぼ}えていることと{忘|わす}れること",
-   "descriptionSv": "Lär dig prata om att minnas och glömma, om vad som hjälper dig att inte glömma och om hur det känns när ett ord inte vill komma.",
-   "descriptionJa": "{覚|おぼ}えることと{忘|わす}れること、{忘|わす}れないための{工夫|くふう}、そして{言葉|ことば}がなかなか{出|で}てこないときの{感|かん}じについて{話|はな}せるようになります。",
+   "titleJa": "{覚|おぼ}えることと{忘|わす}れること",
+   "descriptionSv": "Lär dig säga att du inte är säker på något, att du har glömt och hur du gör för att komma ihåg.",
+   "descriptionJa": "{何|なに}かに{自信|じしん}がないこと、{忘|わす}れたこと、{覚|おぼ}えておくための{工夫|くふう}を{言|い}えるようになります。",
    "categoryId": "R01-A04-T04",
    "tags": [
     "vardag",
-    "verb"
+    "minne",
+    "kläder"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.hyra-i-andra-hand-och-fina-skor"
+   ],
    "related": [],
    "recommendedOrder": 400.7051,
    "words": [
@@ -12919,17 +12968,21 @@
   {
    "id": "m.pendla-hemifran",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Pendla hemifrån",
-   "titleJa": "{家|いえ}からの{通勤|つうきん}",
-   "descriptionSv": "Lär dig prata om resan till jobbet eller skolan, om restid och trängsel, och om att jobba hemifrån.",
-   "descriptionJa": "{職場|しょくば}や{学校|がっこう}への{移動|いどう}、{移動時間|いどうじかん}や{混雑|こんざつ}、そして{在宅勤務|ざいたくきんむ}について{話|はな}せるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Ett gott intryck",
+   "titleJa": "よい{印象|いんしょう}",
+   "descriptionSv": "Lär dig berätta hur du förbereder kläder och skor för ett viktigt möte och vad som passar och inte passar.",
+   "descriptionJa": "{大事|だいじ}な{面接|めんせつ}などのために{服|ふく}や{靴|くつ}を{準備|じゅんび}する{方法|ほうほう}と、ふさわしいもの、ふさわしくないものについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T02",
    "tags": [
-    "vardag"
+    "vardag",
+    "kläder",
+    "skor"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.komma-ihag-och-glomma"
+   ],
    "related": [],
    "recommendedOrder": 400.7064,
    "words": [
@@ -15356,18 +15409,18 @@
   {
    "id": "m.oppettider-och-kundservice",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-17",
    "titleSv": "Öppettider och kundservice",
-   "titleJa": "{営業|えいぎょう}{時間|じかん}とサービスカウンター",
-   "descriptionSv": "Lär dig förstå när en butik har öppet, också runt helger, och fråga om hjälp i kundservice eller i informationsdisken.",
-   "descriptionJa": "{祝日|しゅくじつ}の{前後|ぜんご}も{含|ふく}めて{店|みせ}の{営業|えいぎょう}{時間|じかん}がわかり、サービスカウンターやインフォメーションで{助|たす}けを{求|もと}められるようになります。",
+   "titleJa": "{営業|えいぎょう}{時間|じかん}とカスタマーサービス",
+   "descriptionSv": "Lär dig läsa och fråga om öppettider och förstå skyltar om när en butik eller ett kontor är stängt.",
+   "descriptionJa": "{営業|えいぎょう}{時間|じかん}を{読|よ}んだり{尋|たず}ねたりし、{店|みせ}や{事務所|じむしょ}が{閉|し}まっている{時|とき}の{表示|ひょうじ}が{分|わ}かるようになります。",
    "categoryId": "R01-A05-T03",
    "tags": [
-    "handel",
+    "vardag",
     "butik",
     "tid"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 500.7008,
@@ -15419,18 +15472,21 @@
   {
    "id": "m.kemtvatt-och-skradderi",
    "contentVersion": 4,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-17",
    "titleSv": "Kemtvätt och skrädderi",
-   "titleJa": "クリーニングと{洋服|ようふく}{直|なお}し",
-   "descriptionSv": "Lär dig lämna kläder på kemtvätt och be en skräddare ändra eller laga dem.",
-   "descriptionJa": "{服|ふく}をクリーニングに{出|だ}したり、{仕立|した}て{屋|や}に{直|なお}しや{修理|しゅうり}を{頼|たの}んだりする{方法|ほうほう}を{学|まな}びます。",
+   "titleJa": "クリーニング{店|てん}と{洋服|ようふく}{直|なお}し",
+   "descriptionSv": "Lär dig lämna in kläder på ett tvätteri och förklara för en skräddare hur ett plagg ska ändras.",
+   "descriptionJa": "クリーニング{店|てん}に{服|ふく}を{預|あず}けたり、{仕立|した}て{屋|や}にどう{直|なお}してほしいか{説明|せつめい}したりできるようになります。",
    "categoryId": "R01-A05-T06",
    "tags": [
-    "tjänster",
-    "kläder"
+    "vardag",
+    "kläder",
+    "service"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.oppettider-och-kundservice"
+   ],
    "related": [],
    "recommendedOrder": 500.70349999999996,
    "words": [
@@ -15481,19 +15537,21 @@
   {
    "id": "m.bedragerier-vid-natkop",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Bedrägerier vid nätköp",
-   "titleJa": "ネット{通販|つうはん}の{詐欺|さぎ}",
-   "descriptionSv": "Lär dig känna igen varningstecken på bedrägerier när du handlar på nätet, och prata om hur du skyddar dig.",
-   "descriptionJa": "ネットショッピングでの{詐欺|さぎ}の{危険|きけん}なサインに{気|き}づき、{身|み}を{守|まも}る{方法|ほうほう}について{話|はな}せるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Bluffsajter och riktiga butiker",
+   "titleJa": "{詐欺|さぎ}サイトと{本物|ほんもの}の{店|みせ}",
+   "descriptionSv": "Lär dig känna igen en bluffsajt och förklara varför det kan vara tryggare att handla i en vanlig butik.",
+   "descriptionJa": "{詐欺|さぎ}サイトを{見分|みわ}け、ふつうの{店|みせ}で{買|か}うほうが{安心|あんしん}な{理由|りゆう}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A05-T04",
    "tags": [
-    "handel",
-    "internet",
+    "vardag",
+    "handla",
     "säkerhet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.kemtvatt-och-skradderi"
+   ],
    "related": [],
    "recommendedOrder": 500.70799999999997,
    "words": [
@@ -15544,18 +15602,21 @@
   {
    "id": "m.kvitton-och-fakturor",
    "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Kvitton och fakturor",
-   "titleJa": "レシートと{請求書|せいきゅうしょ}",
-   "descriptionSv": "Lär dig läsa kvitton och fakturor, betala en räkning i rätt tid och förstå vad som händer om du glömmer att betala.",
-   "descriptionJa": "レシートや{請求書|せいきゅうしょ}を{読|よ}み、{期日|きじつ}までに{支払|しはら}いをして、{払|はら}い{忘|わす}れたらどうなるかがわかるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Tvättmedel och en felaktig faktura",
+   "titleJa": "{洗剤|せんざい}と{間違|まちが}った{請求書|せいきゅうしょ}",
+   "descriptionSv": "Lär dig välja och dosera tvättmedel och förklara för ett företag att en faktura är fel.",
+   "descriptionJa": "{洗剤|せんざい}を{選|えら}んで{量|りょう}を{計|はか}り、{請求書|せいきゅうしょ}が{間違|まちが}っていることを{会社|かいしゃ}に{説明|せつめい}できるようになります。",
    "categoryId": "R01-A05-T02",
    "tags": [
-    "handel",
-    "pengar"
+    "vardag",
+    "tvätt",
+    "ekonomi"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.bedragerier-vid-natkop"
+   ],
    "related": [],
    "recommendedOrder": 500.7084,
    "words": [
@@ -15604,21 +15665,23 @@
    "bodyFile": "kvitton-och-fakturor.json"
   },
   {
-   "id": "m.v4-090",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Post & paket, fortsättning 1 (utkast)",
-   "titleJa": "{荷物|にもつ}と{追跡|ついせき}",
-   "descriptionSv": "Lär dig följa ett paket på vägen hem och förstå meddelandena från företaget som kör ut det.",
-   "descriptionJa": "{荷物|にもつ}が{届|とど}くまでの{様子|ようす}を{追|お}いかけ、{配送|はいそう}{会社|がいしゃ}からのお{知|し}らせを{理解|りかい}できるようになります。",
+   "id": "m.paket-och-retur",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Paket och retur",
+   "titleJa": "{荷物|にもつ}と{返品|へんぴん}",
+   "descriptionSv": "Lär dig följa ett paket, förstå meddelanden om leveransen och skicka tillbaka en vara.",
+   "descriptionJa": "{荷物|にもつ}の{配送|はいそう}{状況|じょうきょう}を{確認|かくにん}し、{配達|はいたつ}のお{知|し}らせを{理解|りかい}して、{商品|しょうひん}を{返品|へんぴん}できるようになります。",
    "categoryId": "R01-A05-T05",
    "tags": [
-    "handel",
-    "internet",
-    "post"
+    "vardag",
+    "post",
+    "handla"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.kvitton-och-fakturor"
+   ],
    "related": [],
    "recommendedOrder": 500.709,
    "words": [
@@ -15664,24 +15727,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-090.json"
+   "bodyFile": "paket-och-retur.json"
   },
   {
    "id": "m.elektronikbutiker",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Elektronikbutiker",
-   "titleJa": "{家電|かでん}{量販店|りょうはんてん}",
-   "descriptionSv": "Lär dig fråga om och jämföra hörlurar, surfplattor och annan hemelektronik, och förstå vad säljaren säger om batteri och garanti.",
-   "descriptionJa": "ヘッドホンやタブレットなどの{家電|かでん}について{質問|しつもん}したり{比|くら}べたりでき、バッテリーや{保証|ほしょう}についての{店員|てんいん}の{説明|せつめい}がわかるようになります。",
+   "titleJa": "{家電量販店|かでんりょうはんてん}",
+   "descriptionSv": "Lär dig fråga om pris, garanti och vad som ingår när du köper hemelektronik.",
+   "descriptionJa": "{家電|かでん}を{買|か}うときに、{値段|ねだん}や{保証|ほしょう}、{付属品|ふぞくひん}について{質問|しつもん}できるようになります。",
    "categoryId": "R01-A05-T03",
    "tags": [
-    "handel",
-    "butik",
+    "vardag",
+    "handla",
     "elektronik"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.paket-och-retur"
+   ],
    "related": [],
    "recommendedOrder": 500.7107,
    "words": [
@@ -18873,19 +18938,20 @@
    "bodyFile": "flyga-och-bo-pa-resan.json"
   },
   {
-   "id": "m.v4-012",
-   "contentVersion": 2,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Flyg & hotell, fortsättning 2 (utkast)",
-   "titleJa": "チェックインとチェックアウト",
-   "descriptionSv": "Lär dig checka in och ut på ett hotell, fråga om tider och förstå vad du betalar för och när.",
-   "descriptionJa": "ホテルでチェックインとチェックアウトをし、{時間|じかん}について{尋|たず}ね、{何|なに}にいつお{金|かね}を{払|はら}うのかが{分|わ}かるようになります。",
+   "id": "m.lamna-hotellet-och-flyga-hem",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Lämna hotellet och flyga hem",
+   "titleJa": "ホテルを{出|で}て{飛行機|ひこうき}で{帰|かえ}る",
+   "descriptionSv": "Lär dig klara den sista dagen av en resa: betala och lämna hotellet och gå igenom säkerhetskontrollen på flygplatsen.",
+   "descriptionJa": "ホテルで{支払|しはら}いをして{部屋|へや}を{出|で}たり、{空港|くうこう}の{保安検査|ほあんけんさ}を{通|とお}ったりする、{旅|たび}の{最終日|さいしゅうび}に{必要|ひつよう}なことができるようになります。",
    "categoryId": "R01-A06-T06",
    "tags": [
-    "resor",
+    "vardag",
+    "resa",
     "hotell"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 600.7012000000001,
@@ -18932,23 +18998,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-012.json"
+   "bodyFile": "lamna-hotellet-och-flyga-hem.json"
   },
   {
    "id": "m.in-och-utcheckning",
    "contentVersion": 2,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "In- och utcheckning",
    "titleJa": "チェックインとチェックアウト",
-   "descriptionSv": "Lär dig checka in och ut på ett hotell, fråga om tider och förstå vad du betalar för och när.",
-   "descriptionJa": "ホテルでチェックインとチェックアウトをし、{時間|じかん}について{尋|たず}ね、{何|なに}にいつお{金|かね}を{払|はら}うのかが{分|わ}かるようになります。",
+   "descriptionSv": "Lär dig fråga ett hotell om tider, pris och frukost och förstå svaret.",
+   "descriptionJa": "ホテルに{時間|じかん}や{料金|りょうきん}、{朝食|ちょうしょく}について{質問|しつもん}し、その{返事|へんじ}が{分|わ}かるようになります。",
    "categoryId": "R01-A06-T06",
    "tags": [
-    "resor",
+    "vardag",
+    "resa",
     "hotell"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.lamna-hotellet-och-flyga-hem"
+   ],
    "related": [],
    "recommendedOrder": 600.7044000000001,
    "words": [
@@ -18999,18 +19068,21 @@
   {
    "id": "m.tagstationer-och-perronger",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Tågstationer och perronger",
    "titleJa": "{駅|えき}とホーム",
-   "descriptionSv": "Lär dig hitta rätt på en tågstation: var man väntar, var tåget går från, vad tavlorna och utropen säger och hur man gör när spåret ändras.",
-   "descriptionJa": "{駅|えき}で{迷|まよ}わないための{言葉|ことば}を{学|まな}びます。どこで{待|ま}つか、{列車|れっしゃ}がどこから{出|で}るか、{掲示板|けいじばん}やアナウンスが{何|なに}を{伝|つた}えているか、{番線|ばんせん}が{変|か}わったときにどうするかが{分|わ}かるようになります。",
+   "descriptionSv": "Lär dig hitta rätt på en järnvägsstation och förstå meddelanden om spår och förseningar.",
+   "descriptionJa": "{駅|えき}で{迷|まよ}わずに{移動|いどう}し、{番線|ばんせん}や{遅|おく}れについての{案内|あんない}が{分|わ}かるようになります。",
    "categoryId": "R01-A06-T05",
    "tags": [
-    "resor",
+    "vardag",
+    "resa",
     "tåg"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.in-och-utcheckning"
+   ],
    "related": [],
    "recommendedOrder": 600.7048000000001,
    "words": [
@@ -19061,19 +19133,21 @@
   {
    "id": "m.biljettyper-och-platser",
    "contentVersion": 3,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Biljettyper och platser",
    "titleJa": "{切符|きっぷ}の{種類|しゅるい}と{座席|ざせき}",
-   "descriptionSv": "Lär dig köpa rätt tågbiljett och välja en plats som passar dig, och förstå vad som står på biljetten.",
-   "descriptionJa": "{自分|じぶん}に{合|あ}った{列車|れっしゃ}の{切符|きっぷ}を{買|か}い、{座|すわ}りたい{席|せき}を{選|えら}べるようになります。{切符|きっぷ}に{書|か}いてあることも{分|わ}かるようになります。",
+   "descriptionSv": "Lär dig köpa en tågbiljett, välja plats och hitta rätt vagn och plats på tåget.",
+   "descriptionJa": "{列車|れっしゃ}の{切符|きっぷ}を{買|か}い、{座席|ざせき}を{選|えら}んで、{正|ただ}しい{車両|しゃりょう}と{席|せき}を{見|み}つけられるようになります。",
    "categoryId": "R01-A06-T05",
    "tags": [
-    "resor",
-    "tåg",
-    "biljett"
+    "vardag",
+    "resa",
+    "tåg"
    ],
    "level": "A2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.tagstationer-och-perronger"
+   ],
    "related": [],
    "recommendedOrder": 600.7054,
    "words": [
@@ -19124,19 +19198,21 @@
   {
    "id": "m.bagage-och-handbagage",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Bagage och handbagage",
-   "titleJa": "{手荷物|てにもつ}と{機内|きない}{持|も}ち{込|こ}み",
-   "descriptionSv": "Lär dig packa för en flygresa, veta vad du får ha i handbagaget och vad du gör om väskan inte kommer fram.",
-   "descriptionJa": "{飛行機|ひこうき}の{旅|たび}のために{荷造|にづく}りをし、{機内|きない}に{何|なに}を{持|も}ち{込|こ}めるかが{分|わ}かるようになります。かばんが{届|とど}かなかったときにどうするかも{分|わ}かるようになります。",
+   "titleJa": "{手荷物|てにもつ}と{機内|きない}{持|も}ち{込|こ}み{手荷物|てにもつ}",
+   "descriptionSv": "Lär dig packa inför en flygresa och klara dig på flygplatsen om bagaget inte kommer fram.",
+   "descriptionJa": "{飛行機|ひこうき}の{旅|たび}の{準備|じゅんび}をし、{荷物|にもつ}が{届|とど}かないときに{空港|くうこう}で{対応|たいおう}できるようになります。",
    "categoryId": "R01-A06-T06",
    "tags": [
-    "resor",
-    "flyg",
-    "bagage"
+    "vardag",
+    "resa",
+    "flyg"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.biljettyper-och-platser"
+   ],
    "related": [],
    "recommendedOrder": 600.7061,
    "words": [
@@ -19185,20 +19261,23 @@
    "bodyFile": "bagage-och-handbagage.json"
   },
   {
-   "id": "m.v4-071",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Flyg & hotell, fortsättning 3 (utkast)",
-   "titleJa": "{色|いろ}と{素材|そざい}で{分|わ}ける",
-   "descriptionSv": "Lär dig sortera tvätten efter färg och material, så att inga kläder färgar av sig eller blir förstörda.",
-   "descriptionJa": "{色|いろ}や{素材|そざい}で{洗濯物|せんたくもの}を{仕分|しわ}けて、{色移|いろうつ}りや{傷|いた}みを{防|ふせ}ぐ{方法|ほうほう}を{学|まな}びます。",
+   "id": "m.jetlag-och-tvatt-efter-resan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Jetlag och tvätt efter resan",
+   "titleJa": "{時差|じさ}ぼけと{旅|たび}の{後|あと}の{洗濯|せんたく}",
+   "descriptionSv": "Lär dig berätta om en lång flygresa och om hur du sorterar tvätten så att färgerna inte förstörs.",
+   "descriptionJa": "{長|なが}い{飛行機|ひこうき}の{旅|たび}について{話|はな}し、{色|いろ}が{移|うつ}らないように{洗濯物|せんたくもの}を{分|わ}ける{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R01-A06-T06",
    "tags": [
-    "kläder",
-    "hemmet"
+    "vardag",
+    "tvätt",
+    "resa"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.bagage-och-handbagage"
+   ],
    "related": [],
    "recommendedOrder": 600.7071000000001,
    "words": [
@@ -19244,24 +19323,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-071.json"
+   "bodyFile": "jetlag-och-tvatt-efter-resan.json"
   },
   {
-   "id": "m.v4-077",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Hjälmar och reflexer (utkast)",
-   "titleJa": "ヘルメットと{反射材|はんしゃざい}",
-   "descriptionSv": "Lär dig prata om hur du skyddar huvudet och hur du syns i mörkret när du cyklar eller går ute på vintern.",
-   "descriptionJa": "{冬|ふゆ}に{自転車|じてんしゃ}に{乗|の}ったり{外|そと}を{歩|ある}いたりするとき、どうやって{頭|あたま}を{守|まも}り、{暗|くら}い{中|なか}で{目立|めだ}つようにするかについて{話|はな}せるようになります。",
+   "id": "m.hjalm-och-reflex-i-morkret",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Hjälm och reflex i mörkret",
+   "titleJa": "{暗闇|くらやみ}でのヘルメットと{反射材|はんしゃざい}",
+   "descriptionSv": "Lär dig prata om hur man skyddar huvudet och syns i trafiken under de mörka månaderna.",
+   "descriptionJa": "{暗|くら}い{季節|きせつ}に{頭|あたま}を{守|まも}り、{交通|こうつう}の{中|なか}で{目立|めだ}つ{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R01-A06-T04",
    "tags": [
-    "resor",
-    "cykel",
+    "vardag",
+    "trafik",
     "säkerhet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.jetlag-och-tvatt-efter-resan"
+   ],
    "related": [],
    "recommendedOrder": 600.7077,
    "words": [
@@ -19307,23 +19388,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-077.json"
+   "bodyFile": "hjalm-och-reflex-i-morkret.json"
   },
   {
-   "id": "m.v4-087",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Tåg & långresor, fortsättning 2 (utkast)",
-   "titleJa": "{乗|の}り{換|か}えと{接続|せつぞく}",
-   "descriptionSv": "Lär dig planera en tågresa med byten, förstå olika sorters tåg och klara dig när du missar en anslutning.",
-   "descriptionJa": "{乗|の}り{換|か}えのある{列車|れっしゃ}の{旅|たび}を{計画|けいかく}し、いろいろな{種類|しゅるい}の{列車|れっしゃ}の{違|ちが}いが{分|わ}かるようになります。{接続|せつぞく}に{乗|の}り{遅|おく}れたときにも{困|こま}らないようになります。",
+   "id": "m.med-tag-genom-natten",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Med tåg genom natten",
+   "titleJa": "{夜|よる}を{走|はし}る{列車|れっしゃ}で",
+   "descriptionSv": "Lär dig planera en lång tågresa och förstå vad som händer på stationen och ombord på ett tåg som går på natten.",
+   "descriptionJa": "{長|なが}い{列車|れっしゃ}の{旅|たび}を{計画|けいかく}し、{駅|えき}や{夜行列車|やこうれっしゃ}の{中|なか}で{起|お}こることが{分|わ}かるようになります。",
    "categoryId": "R01-A06-T05",
    "tags": [
-    "resor",
+    "vardag",
+    "resa",
     "tåg"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.hjalm-och-reflex-i-morkret"
+   ],
    "related": [],
    "recommendedOrder": 600.7087,
    "words": [
@@ -19369,23 +19453,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-087.json"
+   "bodyFile": "med-tag-genom-natten.json"
   },
   {
    "id": "m.resa-med-nattag",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Resa med nattåg",
-   "titleJa": "{夜行|やこう}{列車|れっしゃ}の{旅|たび}",
-   "descriptionSv": "Lär dig välja plats på ett nattåg, prata om hur man sover och äter ombord och förstå personalen på tåget.",
-   "descriptionJa": "{夜行|やこう}{列車|れっしゃ}で{席|せき}や{寝台|しんだい}を{選|えら}び、{車内|しゃない}で{寝|ね}ることや{食|た}べることについて{話|はな}し、{乗務員|じょうむいん}の{言|い}うことが{分|わ}かるようになります。",
+   "titleJa": "{夜行列車|やこうれっしゃ}の{旅|たび}",
+   "descriptionSv": "Lär dig boka och berätta om en resa med nattåg och välja rätt sorts plats att sova på.",
+   "descriptionJa": "{夜行列車|やこうれっしゃ}の{旅|たび}を{予約|よやく}し、{寝|ね}る{場所|ばしょ}の{種類|しゅるい}を{選|えら}んで、その{旅|たび}について{話|はな}せるようになります。",
    "categoryId": "R01-A06-T05",
    "tags": [
-    "resor",
+    "vardag",
+    "resa",
     "tåg"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.med-tag-genom-natten"
+   ],
    "related": [],
    "recommendedOrder": 600.7094000000001,
    "words": [
@@ -19434,20 +19521,23 @@
    "bodyFile": "resa-med-nattag.json"
   },
   {
-   "id": "m.v4-103",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-02",
-   "titleSv": "Cykelvägar och cykelbanor (utkast)",
-   "titleJa": "{自転車|じてんしゃ}{道|どう}",
-   "descriptionSv": "Lär dig prata om var man cyklar i staden, hur man tar sig över en gata på cykel och vilka sorters cyklar folk använder.",
-   "descriptionJa": "{街|まち}のどこを{自転車|じてんしゃ}で{走|はし}るか、{自転車|じてんしゃ}でどうやって{道|みち}を{渡|わた}るか、どんな{自転車|じてんしゃ}が{使|つか}われているかについて{話|はな}せるようになります。",
+   "id": "m.cykla-till-jobbet-i-stan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Cykla till jobbet i stan",
+   "titleJa": "{町|まち}で{自転車|じてんしゃ}{通勤|つうきん}",
+   "descriptionSv": "Lär dig prata om att cykla i en svensk stad och förstå var cyklar och bilar ska köra och vänta.",
+   "descriptionJa": "スウェーデンの{町|まち}で{自転車|じてんしゃ}に{乗|の}ることについて{話|はな}し、{自転車|じてんしゃ}と{車|くるま}がどこを{走|はし}り、どこで{待|ま}つかが{分|わ}かるようになります。",
    "categoryId": "R01-A06-T04",
    "tags": [
-    "resor",
+    "vardag",
+    "trafik",
     "cykel"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.resa-med-nattag"
+   ],
    "related": [],
    "recommendedOrder": 600.7103000000001,
    "words": [
@@ -19493,7 +19583,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-103.json"
+   "bodyFile": "cykla-till-jobbet-i-stan.json"
   },
   {
    "id": "m.pass-och-resehandlingar",

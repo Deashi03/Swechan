@@ -1,19 +1,21 @@
 {
  "id": "m.bagage-och-handbagage",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Bagage och handbagage",
- "titleJa": "{手荷物|てにもつ}と{機内|きない}{持|も}ち{込|こ}み",
- "descriptionSv": "Lär dig packa för en flygresa, veta vad du får ha i handbagaget och vad du gör om väskan inte kommer fram.",
- "descriptionJa": "{飛行機|ひこうき}の{旅|たび}のために{荷造|にづく}りをし、{機内|きない}に{何|なに}を{持|も}ち{込|こ}めるかが{分|わ}かるようになります。かばんが{届|とど}かなかったときにどうするかも{分|わ}かるようになります。",
+ "titleJa": "{手荷物|てにもつ}と{機内|きない}{持|も}ち{込|こ}み{手荷物|てにもつ}",
+ "descriptionSv": "Lär dig packa inför en flygresa och klara dig på flygplatsen om bagaget inte kommer fram.",
+ "descriptionJa": "{飛行機|ひこうき}の{旅|たび}の{準備|じゅんび}をし、{荷物|にもつ}が{届|とど}かないときに{空港|くうこう}で{対応|たいおう}できるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
-  "resor",
-  "flyg",
-  "bagage"
+  "vardag",
+  "resa",
+  "flyg"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.biljettyper-och-platser"
+ ],
  "related": [],
  "recommendedOrder": 600.7061,
  "words": [
@@ -61,94 +63,85 @@
  "reading": {
   "titleSv": "Var är väskan?",
   "paragraphs": [
-   "Erik ska flyga till Rom. Han skriver en packlista. Han vill helst resa lätt, med bara en kabinväska som handbagage. Men han ska vara borta i två veckor, så han tar också med incheckat bagage.",
-   "Viktgränsen för hans biljett är 23 kilo. Hans väska väger 22. Vid incheckningen får han ett bagagekvitto.",
-   "I handbagaget har han en vätskepåse med tandkräm och en powerbank. Powerbanken får inte vara i den stora väskan.",
-   "I kabinen sover Erik nästan hela vägen.",
-   "I Rom går han till bagageutlämningen och tar en bagagevagn. Han väntar vid bagageband 5 i en halvtimme, men hans väska kommer inte.",
-   "Han går till disken för försvunnet bagage och visar sitt bagagekvitto. Två dagar senare kommer väskan till hotellet, men den är trasig. Erik gör en skadeanmälan."
+   "Takeshi ska flyga från Göteborg till Tokyo via Helsingfors för att hälsa på sina föräldrar. Kvällen innan skriver han en packlista. Han packar en stor resväska och en liten kabinväska som han ska ha med sig i kabinen.",
+   "Tandkrämen och schampot lägger han i en vätskepåse, så att det går snabbt i säkerhetskontrollen. På flygplatsen lämnar han in den stora väskan och får ett bagagekvitto. – Spara det tills du har fått din väska, säger kvinnan vid disken.",
+   "Flyget till Helsingfors är försenat i tre timmar. Alla passagerare får en matkupong, och Takeshi köper en smörgås och en kaffe. Till sist hinner han med det andra planet.",
+   "I Tokyo går han till bagageutlämningen och tar en bagagevagn. Han står länge vid bagagebandet. Väska efter väska kommer, men inte hans. Till sist är bandet tomt.",
+   "Takeshi går till disken för försvunnet bagage. Han visar sitt bagagekvitto, och personalen hittar väskan i datorn. Den ligger kvar i Helsingfors. – Den kommer med nästa flyg, och vi kör den hem till dig i morgon, säger mannen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart ska Erik flyga?",
+    "promptSv": "Vad gör Takeshi kvällen innan resan?",
     "options": [
-     "Till London",
-     "Till Tokyo",
-     "Till Helsingfors",
-     "Till Rom"
+     "Han köper en ny väska.",
+     "Han lämnar in väskan.",
+     "Han ringer flygbolaget.",
+     "Han skriver en packlista."
     ],
     "correctIndex": 3,
-    "explanationSv": "Erik ska flyga till Rom.",
-    "explanationJa": "ローマです。"
+    "explanationSv": "Kvällen innan skriver han en packlista.",
+    "explanationJa": "{出発|しゅっぱつ}の{前|まえ}の{晩|ばん}に、{持|も}ち{物|もの}リストを{書|か}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur mycket väger hans väska?",
+    "focus": "usage",
+    "promptSv": "Varför lägger Takeshi tandkrämen i en vätskepåse?",
     "options": [
-     "23 kilo",
-     "8 kilo",
-     "22 kilo",
-     "15 kilo"
+     "Så att den inte blir kall",
+     "Så att den får plats i den stora väskan",
+     "Så att han kan köpa mer",
+     "Så att det går snabbt i säkerhetskontrollen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hans väska väger 22.",
-    "explanationJa": "22キロです。"
+    "correctIndex": 3,
+    "explanationSv": "Tandkrämen och schampot lägger han i en vätskepåse, så att det går snabbt i säkerhetskontrollen.",
+    "explanationJa": "{液体|えきたい}を{透明|とうめい}な{袋|ふくろ}に{入|い}れておくと、{保安検査|ほあんけんさ}が{早|はや}く{済|す}みます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Powerbanken ligger i den stora väskan.",
-    "correct": false,
-    "explanationSv": "Powerbanken får inte vara i den stora väskan.",
-    "explanationJa": "{機内|きない}{持|も}ち{込|こ}み{手荷物|てにもつ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad visar Erik vid disken?",
-    "options": [
-     "Sitt pass",
-     "Sin packlista",
-     "Sitt bagagekvitto",
-     "Sin biljett"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… visar sitt bagagekvitto.",
-    "explanationJa": "{手荷物|てにもつ}{引換証|ひきかえしょう}です。"
+    "focus": "inference",
+    "statementSv": "Passagerarna får matkuponger eftersom flyget är försenat.",
+    "correct": true,
+    "explanationSv": "Flyget till Helsingfors är försenat i tre timmar.",
+    "explanationJa": "{飛行機|ひこうき}が3{時間|じかん}{遅|おく}れたので、{食事|しょくじ}{券|けん}がもらえました。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik får tillbaka sin väska, men inte hel.",
-    "correct": true,
-    "explanationSv": "… kommer väskan till hotellet, men den är trasig.",
-    "explanationJa": "{壊|こわ}れて{戻|もど}ってきました。"
-   }
-  ],
-  "factSources": [
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Takeshis väska kommer på bagagebandet i Tokyo.",
+    "correct": false,
+    "explanationSv": "Väska efter väska kommer, men inte hans.",
+    "explanationJa": "スーツケースはターンテーブルに{出|で}てきませんでした。"
+   },
    {
-    "text": "Powerbanks får inte checkas in utan måste tas med i handbagaget.",
-    "source": "Transportstyrelsen, ”Batteridrivna produkter och reservbatterier”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Var är Takeshis väska?",
+    "options": [
+     "I Göteborg",
+     "I Helsingfors",
+     "I kabinen",
+     "Hemma hos hans föräldrar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den ligger kvar i Helsingfors.",
+    "explanationJa": "スーツケースはヘルシンキに{残|のこ}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bagage när man flyger.",
+  "scenarioSv": "Ni pratar om att packa och om bagage på resor.",
   "discussionPoints": [
-   "Reser du lätt eller med mycket bagage?",
-   "Skriver du en packlista?",
-   "Har ditt bagage försvunnit någon gång?",
-   "Vad har du alltid i handbagaget?"
+   "Skriver du en packlista innan du reser?",
+   "Reser du helst med bara en kabinväska eller med stor väska?",
+   "Har ditt bagage någon gång försvunnit? Vad hände?",
+   "Vad har du alltid med dig i handbagaget?"
   ]
  },
  "standard": 2

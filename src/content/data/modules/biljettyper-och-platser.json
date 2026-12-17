@@ -1,19 +1,21 @@
 {
  "id": "m.biljettyper-och-platser",
  "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Biljettyper och platser",
  "titleJa": "{切符|きっぷ}の{種類|しゅるい}と{座席|ざせき}",
- "descriptionSv": "Lär dig köpa rätt tågbiljett och välja en plats som passar dig, och förstå vad som står på biljetten.",
- "descriptionJa": "{自分|じぶん}に{合|あ}った{列車|れっしゃ}の{切符|きっぷ}を{買|か}い、{座|すわ}りたい{席|せき}を{選|えら}べるようになります。{切符|きっぷ}に{書|か}いてあることも{分|わ}かるようになります。",
+ "descriptionSv": "Lär dig köpa en tågbiljett, välja plats och hitta rätt vagn och plats på tåget.",
+ "descriptionJa": "{列車|れっしゃ}の{切符|きっぷ}を{買|か}い、{座席|ざせき}を{選|えら}んで、{正|ただ}しい{車両|しゃりょう}と{席|せき}を{見|み}つけられるようになります。",
  "categoryId": "R01-A06-T05",
  "tags": [
-  "resor",
-  "tåg",
-  "biljett"
+  "vardag",
+  "resa",
+  "tåg"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tagstationer-och-perronger"
+ ],
  "related": [],
  "recommendedOrder": 600.7054,
  "words": [
@@ -59,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Erik bokar tåg",
+  "titleSv": "Två biljetter till Malmö",
   "paragraphs": [
-   "Erik ska åka till sin mormor i Umeå. Han bokar en tågbiljett tur och retur i appen.",
-   "Han väljer andra klass, för första klass är för dyrt. Det är en lång resa, så han vill ha en platsbiljett.",
-   "Appen frågar: fönsterplats eller gångplats? Erik väljer fönsterplats. Han vill också sitta i färdriktningen, för han mår illa när han åker baklänges.",
-   "Han vill sova och läsa, så han bokar plats i tyst avdelning, inte i familjeavdelningen.",
-   "Den billigaste biljetten är inte återbetalningsbar. Erik tar den ändå, för han vet att han ska resa.",
-   "På biljetten står vagnsnummer 5 och platsnummer 34. Bistrovagnen är vagn 4, alldeles bredvid. – Perfekt, säger Erik."
+   "Naoko ska åka tåg från Stockholm till Malmö för att träffa sin syster Saki, som har en liten son. Hon köper sin tågbiljett i en app i mobilen. Resan tar flera timmar, så hon vill ha en bra plats.",
+   "Först tittar hon på första klass. Där är stolarna större och man får kaffe, men biljetten är mycket dyrare. Hon väljer andra klass i stället. I appen kan hon också välja mellan fönsterplats och gångplats. Hon tar en fönsterplats, för hon vill se ut.",
+   "Naoko ska läsa och arbeta under resan, så hon väljer en plats i en vagn som är tyst avdelning. Där får man inte prata i telefon, och alla försöker vara tysta.",
+   "På hemvägen åker Saki och hennes son med henne till Stockholm. Då köper Naoko platsbiljetter i familjeavdelningen. Där är det okej om barnen pratar och leker lite.",
+   "På perrongen tittar Naoko på biljetten i mobilen. Där står vagnsnummer 5 och platsnummer 34. Hon går längs tåget tills hon ser en stor femma på vagnen, och sätter sig på sin plats vid fönstret."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken klass väljer Erik?",
+    "promptSv": "Varför väljer Naoko inte första klass?",
     "options": [
-     "Andra klass",
-     "Första klass",
-     "Ingen klass",
-     "Bistrovagnen"
+     "Det finns inget kaffe där.",
+     "Biljetten är mycket dyrare.",
+     "Stolarna är små.",
+     "Det är för mycket ljud där."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han väljer andra klass.",
-    "explanationJa": "2{等|とう}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var vill Erik sitta?",
-    "options": [
-     "Vid gången",
-     "I familjeavdelningen",
-     "Vid fönstret i färdriktningen",
-     "I bistrovagnen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Erik väljer fönsterplats. Han vill också sitta i färdriktningen.",
-    "explanationJa": "{窓側|まどがわ}で{進行方向|しんこうほうこう}{向|む}きです。"
+    "correctIndex": 1,
+    "explanationSv": "Där är stolarna större och man får kaffe, men biljetten är mycket dyrare.",
+    "explanationJa": "ファーストクラスはずっと{高|たか}いので、{普通車|ふつうしゃ}を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Erik kan få pengarna tillbaka om han inte reser.",
+    "statementSv": "Naoko sitter vid gången.",
     "correct": false,
-    "explanationSv": "Den billigaste biljetten är inte återbetalningsbar.",
-    "explanationJa": "{払|はら}い{戻|もど}しできません。"
+    "explanationSv": "Hon tar en fönsterplats, för hon vill se ut.",
+    "explanationJa": "{外|そと}を{見|み}たいので、{窓側|まどがわ}の{席|せき}を{選|えら}びます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad får man inte göra i tyst avdelning?",
+    "options": [
+     "Prata i telefon",
+     "Läsa en bok",
+     "Arbeta med datorn",
+     "Dricka kaffe"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Där får man inte prata i telefon, och alla försöker vara tysta.",
+    "explanationJa": "{静粛|せいしゅく}{車両|しゃりょう}では、{電話|でんわ}で{話|はな}してはいけません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vilket platsnummer har Erik?",
+    "focus": "inference",
+    "promptSv": "Varför åker de i familjeavdelningen på hemvägen?",
     "options": [
-     "34",
-     "5",
-     "4",
-     "42"
+     "Sakis son är med.",
+     "Det är billigare.",
+     "Det finns fler fönsterplatser där.",
+     "Naoko ska sova."
     ],
     "correctIndex": 0,
-    "explanationSv": "… platsnummer 34.",
-    "explanationJa": "34{番|ばん}です。"
+    "explanationSv": "Där är det okej om barnen pratar och leker lite.",
+    "explanationJa": "サキの{息子|むすこ}が{一緒|いっしょ}なので、{子|こ}どもが{少|すこ}し{騒|さわ}いでもいいファミリー{車両|しゃりょう}にします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik kan lätt köpa mat på tåget.",
+    "focus": "detail",
+    "statementSv": "Naoko hittar sin vagn med hjälp av vagnsnumret.",
     "correct": true,
-    "explanationSv": "Bistrovagnen är vagn 4, alldeles bredvid.",
-    "explanationJa": "すぐ{隣|となり}にビュッフェ{車|しゃ}があります。"
+    "explanationSv": "Hon går längs tåget tills hon ser en stor femma på vagnen, och sätter sig på sin plats vid fönstret.",
+    "explanationJa": "{車両|しゃりょう}{番号|ばんごう}の5を{見|み}つけて、{自分|じぶん}の{席|せき}に{座|すわ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur ni vill resa med tåg: platser, klasser och biljetter.",
+  "scenarioSv": "Ni pratar om att köpa tågbiljetter och välja plats.",
   "discussionPoints": [
-   "Sitter du helst vid fönstret eller vid gången?",
-   "Har du rest i första klass någon gång?",
-   "Finns det tysta avdelningar på tåg i Japan?",
-   "Mår du illa om du åker baklänges?"
+   "Sitter du helst vid fönstret eller vid gången? Varför?",
+   "Har du åkt första klass någon gång?",
+   "Vad tycker du om tyst avdelning på tåget?",
+   "Hur köper man tågbiljetter i Japan?"
   ]
  },
  "standard": 2

@@ -1,18 +1,21 @@
 {
  "id": "m.in-och-utcheckning",
  "contentVersion": 2,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "In- och utcheckning",
  "titleJa": "チェックインとチェックアウト",
- "descriptionSv": "Lär dig checka in och ut på ett hotell, fråga om tider och förstå vad du betalar för och när.",
- "descriptionJa": "ホテルでチェックインとチェックアウトをし、{時間|じかん}について{尋|たず}ね、{何|なに}にいつお{金|かね}を{払|はら}うのかが{分|わ}かるようになります。",
+ "descriptionSv": "Lär dig fråga ett hotell om tider, pris och frukost och förstå svaret.",
+ "descriptionJa": "ホテルに{時間|じかん}や{料金|りょうきん}、{朝食|ちょうしょく}について{質問|しつもん}し、その{返事|へんじ}が{分|わ}かるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
-  "resor",
+  "vardag",
+  "resa",
   "hotell"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.lamna-hotellet-och-flyga-hem"
+ ],
  "related": [],
  "recommendedOrder": 600.7044000000001,
  "words": [
@@ -58,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från incheckning till utcheckning",
+  "titleSv": "Ett mejl till hotellet",
   "paragraphs": [
-   "Aiko och hennes mamma kommer till hotellet i Göteborg klockan elva. Det är deras ankomstdag, men man kan inte checka in förrän klockan tre.",
-   "– Kan vi få tidig incheckning? frågar mamma. – Ja, rummet är klart, säger receptionisten. Hotellet vill reservera ett belopp på kortet för minibaren. Rummet kostar 1 300 kronor per natt, och de har inte behövt betala i förväg.",
-   "– Frukost ingår i priset, säger receptionisten. Frukostbuffén är öppen från sju.",
-   "Nästa morgon äter de mycket. Där äter också många andra hotellgäster.",
-   "Det är avresedag, och de vill inte lämna rummet så tidigt. De ber om sen utcheckning och får stanna till klockan ett.",
-   "Vid utcheckningen tittar mamma på hotellnotan. Allt stämmer. De måste checka ut och lämna nyckeln i receptionen. Sedan går de till stationen."
+   "Hej! Jag heter Hiroshi och har bokat ett dubbelrum hos er i Malmö. Min ankomstdag är den 12 maj och min avresedag är den 14 maj. Jag har några frågor innan jag kommer.",
+   "Vårt tåg kommer fram redan klockan tio på förmiddagen. Går det att få tidig incheckning? Vi har barn med oss och vill gärna lämna väskorna och vila en stund.",
+   "Jag undrar också om frukosten. På er sida står det vad rummet kostar per natt. Ingår frukostbuffén i priset, eller ska vi betala för den på plats?",
+   "Svar från hotellet: Hej Hiroshi! Tack för ditt mejl. Frukosten ingår i priset för alla hotellgäster, och buffén är öppen från sju till tio. Vi kan inte lova tidig incheckning, men ni kan alltid lämna väskorna i receptionen.",
+   "Utcheckningen är klockan elva. Om ni vill checka ut senare kan ni boka sen utcheckning till klockan två. Det kostar lite extra. Välkomna till oss! Hälsningar Maria, receptionen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När kommer de till hotellet?",
+    "promptSv": "När ska Hiroshi åka från hotellet?",
     "options": [
-     "Klockan tre",
-     "Klockan sju",
-     "Klockan ett",
-     "Klockan elva"
+     "Den 12 maj",
+     "Den 14 maj",
+     "Den 13 maj",
+     "Den 15 maj"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko och hennes mamma kommer till hotellet i Göteborg klockan elva.",
-    "explanationJa": "11{時|じ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Min ankomstdag är den 12 maj och min avresedag är den 14 maj.",
+    "explanationJa": "{出発日|しゅっぱつび}は5{月|がつ}14{日|か}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad kostar rummet?",
+    "focus": "inference",
+    "promptSv": "Varför vill Hiroshi ha tidig incheckning?",
     "options": [
-     "1 300 kronor per natt",
-     "1 000 kronor",
-     "Det är gratis",
-     "300 kronor"
+     "Han vill äta frukost på hotellet.",
+     "Han ska resa vidare samma dag.",
+     "Rummet är billigare på förmiddagen.",
+     "Tåget kommer tidigt och barnen vill vila."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Rummet kostar 1 300 kronor per natt.",
-    "explanationJa": "1{泊|ぱく}1300クローナです。"
+    "correctIndex": 3,
+    "explanationSv": "Vi har barn med oss och vill gärna lämna väskorna och vila en stund.",
+    "explanationJa": "{電車|でんしゃ}が{早|はや}く{着|つ}き、{子|こ}どもと{休|やす}みたいからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "De måste betala extra för frukosten.",
-    "correct": false,
-    "explanationSv": "Frukost ingår i priset.",
-    "explanationJa": "{料金|りょうきん}に{含|ふく}まれています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur länge får de stanna på avresedagen?",
-    "options": [
-     "Till klockan elva",
-     "Till klockan tre",
-     "Hela dagen",
-     "Till klockan ett"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… får stanna till klockan ett.",
-    "explanationJa": "1{時|じ}までです。"
+    "focus": "usage",
+    "statementSv": "Hotellgästerna behöver inte betala extra för frukosten.",
+    "correct": true,
+    "explanationSv": "Frukosten ingår i priset för alla hotellgäster, och buffén är öppen från sju till tio.",
+    "explanationJa": "「ingår i priset」は{料金|りょうきん}に{含|ふく}まれているという{意味|いみ}なので、{追加|ついか}で{払|はら}う{必要|ひつよう}はありません。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Mamma hittar ett fel på hotellnotan.",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Hotellet lovar att Hiroshi får checka in klockan tio.",
     "correct": false,
-    "explanationSv": "Allt stämmer.",
-    "explanationJa": "{間違|まちが}いはありません。"
+    "explanationSv": "Vi kan inte lova tidig incheckning, men ni kan alltid lämna väskorna i receptionen.",
+    "explanationJa": "アーリーチェックインは{約束|やくそく}できませんが、{荷物|にもつ}を{預|あず}けることはできます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad är sen utcheckning?",
+    "options": [
+     "Att man kommer sent till hotellet",
+     "Att man äter frukost sent",
+     "Att man får lämna rummet senare än vanligt",
+     "Att man betalar efter resan"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om ni vill checka ut senare kan ni boka sen utcheckning till klockan två.",
+    "explanationJa": "「sen utcheckning」は、いつもより{遅|おそ}くチェックアウトできることです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om incheckning och utcheckning på hotell.",
+  "scenarioSv": "Ni pratar om att bo på hotell.",
   "discussionPoints": [
-   "Vad är viktigast för dig: frukost eller sen utcheckning?",
-   "Har du fått tidig incheckning någon gång?",
-   "Kollar du alltid hotellnotan?",
-   "Vad kostar ett hotellrum per natt i Japan?"
+   "Vad är viktigt för dig när du väljer ett hotell?",
+   "Brukar frukosten ingå i priset när du bor på hotell?",
+   "Har du någon gång bett om tidig incheckning eller sen utcheckning?",
+   "Hur skiljer sig hotell i Japan och i Sverige?"
   ]
  },
  "standard": 2
