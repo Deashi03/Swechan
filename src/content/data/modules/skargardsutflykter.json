@@ -1,7 +1,7 @@
 {
  "id": "m.skargardsutflykter",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Skärgårdsutflykter",
  "titleJa": "{群島|ぐんとう}への{小旅行|しょうりょこう}",
  "descriptionSv": "Hur man gör och berättar om en dagsutflykt i skärgården: att resa med skärgårdsbåten och gå i land på en ö, skillnaden mellan den inre och den yttre skärgården, var båtar kan lägga till och vad man kan äta och se på en ö.",
@@ -13,7 +13,9 @@
   "skärgård"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.baturer"
+ ],
  "related": [],
  "recommendedOrder": 4810.7155999999995,
  "words": [
@@ -63,8 +65,8 @@
   "paragraphs": [
    "Sara och Omar har semester och vill göra en utflykt i skärgården. Tidigt på morgonen ska de gå ombord på en skärgårdsbåt i stan. De går över landgången och sätter sig på däck i solen.",
    "Först åker båten genom innerskärgården. Där är öarna stora och gröna, och många har hus och bryggor. Ju längre ut de kommer, desto mindre blir öarna. Till slut är de i ytterskärgården, där det bara finns berg, himmel och hav.",
-   "Båten stannar vid en ångbåtsbrygga på en liten ö, och Sara och Omar går i land. Längs vattnet står gamla röda sjöbodar. I ett rökeri köper de rökt fisk till lunch. De har också med sig matsäck: smörgåsar, frukt och kaffe.",
-   "De hittar en vindskyddad vik på andra sidan ön. Där sätter de sig på en häll som är solvarm efter förmiddagen. Ute i havet ser de små kobbar där fåglarna sitter. I en naturhamn ligger tre båtar som har ankrat där i natt.",
+   "Båten stannar vid en ångbåtsbrygga på en liten ö, och Sara och Omar går i land. Längs vattnet står gamla röda sjöbodar. I ett rökeri köper de rökt fisk till lunch.",
+   "På ön har de en enkel karta. Omar orienterar kartan med kompassen i mobilen, och då ser de att stigen går åt öster. Den leder till en vindskyddad vik på andra sidan ön. Där sätter de sig på en häll som är solvarm efter förmiddagen. Ute i havet ser de små kobbar där fåglarna sitter. I en naturhamn ligger tre båtar som har ankrat där i natt.",
    "På eftermiddagen går de till gästhamnen. Där finns båtar från hela Östersjön och en hamnkrog som serverar räkor. – Vi måste hinna med sista båten hem, säger Omar och tittar på klockan. Båten går halv sex, och de springer de sista metrarna ner till bryggan."
   ],
   "questions": [
@@ -101,17 +103,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är det skönt att sitta i viken?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att viken är vindskyddad?",
     "options": [
-     "Där finns en hamnkrog",
-     "Där ligger båten",
-     "Där är det skugga",
-     "Den är vindskyddad och hällen är varm"
+     "Vinden når inte fram dit",
+     "Det blåser mycket där",
+     "Den är full av båtar",
+     "Den ligger långt ute i havet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "De hittar en vindskyddad vik på andra sidan ön. Där sätter de sig på en häll som är solvarm efter förmiddagen.",
-    "explanationJa": "{風|かぜ}が{当|あ}たらず、{岩|いわ}が{日|ひ}に{温|あたた}められているからです。"
+    "correctIndex": 0,
+    "explanationSv": "Den leder till en vindskyddad vik på andra sidan ön.",
+    "explanationJa": "{風|かぜ}が{届|とど}かない{場所|ばしょ}にある、という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -128,7 +130,7 @@
     "focus": "inference",
     "statementSv": "Sara och Omar har bråttom på slutet av dagen.",
     "correct": true,
-    "explanationSv": "… de springer de sista metrarna ner till bryggan.",
+    "explanationSv": "Båten går halv sex, och de springer de sista metrarna ner till bryggan.",
     "explanationJa": "{最終便|さいしゅうびん}に{間|ま}に{合|あ}うように{走|はし}ります。"
    }
   ]
