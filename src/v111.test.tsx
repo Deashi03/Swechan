@@ -2,33 +2,27 @@
  * Swechan 1.11 – etapp 8 (docs/TRACKS_PLAN.md): courses, the inriktning, chapters with chests, trophies and the
  * optional chapter conversation.
  */
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import configJson from './content/data/tracks/systems.json';
 import orderJson from './content/data/tracks/order.json';
 import { getContent } from './content/repository';
-import { loadTrackPath } from './content/trackPathRuntime';
-import { focusOrder, TrackConfig, TrackOrderFile, TrackPath } from './content/tracks';
+import { TrackConfig, TrackOrderFile, TrackPath } from './content/tracks';
 import { buildChapterPrompt, CHAPTER_FOCUS_PER_MODULE } from './conversation/promptBuilder';
-import { recommendedModule } from './modules/moduleService';
 import { chapterState, CHEST_MOMENTS, nextChestMoment, pendingRewards, seedChapters, staleChapters } from './rewards/chapters';
 import { getPendingRewards, markChapterTalk, openReward, unlockedMoments } from './rewards/rewards';
 import { exportBackup, importBackup, migrateBackup } from './storage/backup';
 import { DATA_VERSION, getDb, setMeta } from './storage/db';
-import { getSettings, updateSettings } from './storage/settings';
 import type { ModuleProgressRecord } from './storage/types';
 import { setupTestEnv } from './test/helpers';
 import { parseHash, href } from './ui/app/router';
 import { homeMoment, type HomeMemory } from './ui/avatar/moments';
-import { SystemScreen } from './ui/screens/Courses';
 import { RewardScreen } from './ui/screens/Rewards';
 
 const repo = getContent();
 const config = TrackConfig.parse(configJson);
 const order = TrackOrderFile.parse(orderJson);
-const isLead = (id: string) => (repo.getModule(id)?.categoryId ?? '').startsWith('R08-A07');
 const path = new TrackPath(config, order);
-const UNI_TRACKS = config.systems.find((s) => s.id === 'universitet')!.tracks.map((t) => t.id);
 
 const done = (ids: string[], start = 1_000): ModuleProgressRecord[] => ids.map((moduleId, i) => ({
   moduleId, contentVersion: 1, status: 'completed', startedAt: start + i, completedAt: start + i, completedDate: `2026-03-${String(1 + Math.floor(i / 2)).padStart(2, '0')}`,
@@ -58,60 +52,7 @@ describe('etapp 8: courses', () => {
   });
 });
 
-describe('etapp 8: the inriktning', () => {
-  const U = order.systems.universitet;
-
-  it.each(UNI_TRACKS)('%s: nothing is lost or doubled, lead days stay, ladders keep their order', (focus) => {
-    const out = focusOrder(U, focus, isLead);
-    expect(out).toHaveLength(U.length);
-    expect(new Set(out.map((r) => r[0])).size).toBe(U.length);
-    U.forEach((r, i) => { if (isLead(r[0])) expect(out[i]).toBe(r); });
-    // within each track (Studiesvenska apart, it keeps its days) the modules come in the same order
-    const seq = (rows: readonly (readonly [string, string])[], t: string) => rows.filter((r) => r[1] === t && !isLead(r[0])).map((r) => r[0]);
-    for (const t of UNI_TRACKS) expect(seq(out, t)).toEqual(seq(U, t));
-  });
-
-  it.each(UNI_TRACKS.filter((t) => t !== 'matematik'))('%s gets half of the days that are not Studiesvenska in the Grundkurs', (focus) => {
-    const first = focusOrder(U, focus, isLead).slice(0, 274).filter((r) => !isLead(r[0]));
-    const mine = first.filter((r) => r[1] === focus).length;
-    expect(Math.abs(mine - first.length / 2)).toBeLessThanOrEqual(1);
-    // without an inriktning the same track has about a sixth
-    expect(U.slice(0, 274).filter((r) => !isLead(r[0]) && r[1] === focus).length).toBeLessThan(mine / 2);
-  });
-
-  it('a track that runs out (Matematik) leaves its days to the others', () => {
-    const out = focusOrder(U, 'matematik', isLead);
-    const lastMath = out.map((r) => r[1]).lastIndexOf('matematik');
-    expect(lastMath).toBeLessThan(250);
-    expect(out.slice(lastMath + 1).some((r) => r[1] !== 'matematik')).toBe(true);
-  });
-
-  it('the path follows the setting; an unknown track means no inriktning', async () => {
-    await setupTestEnv();
-    expect((await loadTrackPath()).focus).toBeNull();
-    await updateSettings({ focusTrack: 'natur' });
-    const p = await loadTrackPath();
-    expect(p.focus).toBe('natur');
-    expect(p.modulesOf('universitet').slice(0, 20).filter((id) => p.placeOf(id)?.trackId === 'natur').length).toBeGreaterThan(5);
-    expect((await loadTrackPath('nonsense')).focus).toBeNull();
-    // the vardag order is untouched
-    expect(p.modulesOf('vardag')).toEqual(path.modulesOf('vardag'));
-  });
-
-  it('the recommended university module comes from the inriktning on its days', async () => {
-    await setupTestEnv();
-    await updateSettings({ focusTrack: 'teknik' });
-    const p = await loadTrackPath();
-    const V = p.modulesOf('vardag');
-    const firstNonLead = p.modulesOf('universitet').find((id) => !isLead(id))!;
-    expect(p.placeOf(firstNonLead)?.trackId).toBe('teknik');
-    // Vardagssvenska first, then Universitetsord: a lead day (Studiesvenska) comes first, then the inriktning
-    await getDb().moduleProgress.bulkPut(done([V[0]!]));
-    const rec = await recommendedModule();
-    expect(p.placeOf(rec!.id)?.systemId).toBe('universitet');
-  });
-});
-
+// Etapp 8's inriktning (one of six tracks) is replaced by etapp 11's focus on a path: see v114.test.tsx.
 describe('etapp 8: chapters, chests and trophies (pure)', () => {
   const V = path.modulesOf('vardag');
 
@@ -199,18 +140,12 @@ describe('etapp 8: opening rewards (storage)', () => {
     old.backupVersion = 4;
     delete old.data.rewards;
     const m = migrateBackup(old) as typeof b;
-    expect(m.backupVersion).toBe(5);
+    expect(m.backupVersion).toBe(6); // migrated all the way (etapp 11: v6)
     expect(m.data.rewards.map((r) => [r.id, r.seeded])).toEqual([['chapter:1', true]]);
     expect((await importBackup(JSON.stringify(old))).ok).toBe(true);
     expect(await getPendingRewards(null)).toEqual([]);
   });
 
-  it('the inriktning is a setting (in the backup with the other settings), none by default', async () => {
-    expect((await getSettings()).focusTrack).toBeNull();
-    await updateSettings({ focusTrack: 'historia' });
-    const b = await exportBackup();
-    expect((b.data.meta.find((x) => x.key === 'settings')!.value as { focusTrack: string }).focusTrack).toBe('historia');
-  });
 });
 
 describe('etapp 8: Urara moments from the chests', () => {
@@ -250,18 +185,6 @@ describe('etapp 8: routes and screens', () => {
     expect(parseHash('#/courses/nope')).toEqual({ name: 'explore' });
   });
 
-  it('Universitetsord shows the courses, the inriktning and the six tracks; choosing one is saved', async () => {
-    await setupTestEnv();
-    render(<SystemScreen id="universitet" />);
-    await screen.findByText(/inte vald/);
-    expect(screen.getByRole('list', { name: 'Spår' }).querySelectorAll('li')).toHaveLength(6);
-    expect(screen.getByRole('list', { name: 'Kurser' }).textContent).toContain('Grundkurs');
-    fireEvent.click(screen.getByText(/inte vald/));
-    fireEvent.click(await screen.findByRole('radio', { name: /Naturvetenskap/ }));
-    await waitFor(() => expect(screen.getAllByText(/moduler i ämnet i stället för/).length).toBeGreaterThan(0));
-    fireEvent.click(screen.getByRole('button', { name: 'Spara' }));
-    await waitFor(async () => expect((await getSettings()).focusTrack).toBe('natur'));
-  });
 
   it('the chest after ten modules: Urara, three figures, the moment and the conversation link', async () => {
     await setupTestEnv();

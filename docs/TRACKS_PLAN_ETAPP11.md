@@ -113,6 +113,16 @@ Två åtgärder, som produktägaren beslutade:
 - `migrateBackup` och `DATA_MODEL.md` uppdateras; en säkerhetskopia från före etapp 11 läses in utan förlust.
 - Tester: valet av modul (varannan, Studiesvenska var tredje universitetsdag, *fokus, fokus, naturlig*, utan fokus identiskt med etapp 10), fri studie som inte flyttar turen, byte av fokus, kurser per stig och pokaler, uppgraderingen och säkerhetskopian. E2e: universitetsvyn, välja fokus, en modul utanför ordningen med "Rekommenderad före denna".
 
+## Läget 17 december 2026
+
+11a och 11b är inlagda i 1.14 (`changelog/2026-12-17-1.14-universitetsstigar.md`). Tre beslut som togs under bygget, och som produktägaren kan ändra:
+
+- **Min kö räknas som fri studie.** En modul ur kön flyttar inte turen eller fokusmönstret, eftersom den inte är vägens egen modul för dagen. Kön fungerar i övrigt som förut.
+- **Den naturliga modulen tas utanför Studiesvenska**, så att Studiesvenska bara kommer på sina egna dagar.
+- **Startsidan** är kvar som stigen med två sidor. Den raka Vardagssvenska-stigen görs i 11c, eller tidigare om produktägaren vill.
+
+Siffrorna i avsnitt 4 är nu räknade med appens regel (*fokus, fokus, naturlig*) på ordningen efter etapp 10: STEM 321, Humaniora 1 142 och Samhälle 522 okända ordformer i de första 274 universitetsmodulerna, och 140 texter över gränsen.
+
 ## 9. Arbetsordning
 
 Etappen är stor och delas i tre sessioner, en åt gången enligt projektets regler:

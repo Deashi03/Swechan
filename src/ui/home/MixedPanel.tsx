@@ -7,15 +7,16 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { loadTrackPath } from '../../content/trackPathRuntime';
-import type { TrackPath, UnmetRequirement } from '../../content/tracks';
+import type { PathCounters, TrackPath, UnmetRequirement } from '../../content/tracks';
 import { isUnlockAll } from '../../dev/devTools';
 import { moduleLock } from '../../modules/moduleService';
 import { getDb } from '../../storage/db';
+import { getSettings } from '../../storage/settings';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { ProgressBar } from '../components/Progress';
 
-export type MixedState = { path: TrackPath; done: Set<string>; last: string | undefined; locked: boolean; unmet: UnmetRequirement[] };
+export type MixedState = { path: TrackPath; done: Set<string>; last: string | undefined; counters: PathCounters; locked: boolean; unmet: UnmetRequirement[] };
 
 /** The path, the completed modules and whether the module is a locked blandmodul. Null while loading or for other modules. */
 export function useMixedState(moduleId: string): MixedState | null {
@@ -24,18 +25,21 @@ export function useMixedState(moduleId: string): MixedState | null {
   const state = useLiveQuery(async () => {
     const completed = await getDb().moduleProgress.where('status').equals('completed').toArray();
     const lock = await moduleLock(moduleId);
-    return { completed, lock };
+    const focusSince = (await getSettings()).focusPathSince;
+    return { completed, lock, focusSince };
   }, [moduleId]);
   if (!path || !state || !path.isMixed(moduleId)) return null;
   const done = new Set(state.completed.map((p) => p.moduleId));
-  const last = state.completed.filter((p) => path.placeOf(p.moduleId)).sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0))[0]?.moduleId;
-  return { path, done, last, locked: state.lock.locked, unmet: state.lock.unmet };
+  // Etapp 11: the turn and the focus pattern follow the modules completed as recommended.
+  const last = path.lastRecommended(state.completed);
+  const counters = path.countersFrom(state.completed, state.focusSince);
+  return { path, done, last, counters, locked: state.lock.locked, unmet: state.lock.unmet };
 }
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 
 export function MixedPanel({ moduleId, state }: { moduleId: string; state: MixedState }) {
-  const { path, done, last, locked } = state;
+  const { path, done, last, counters, locked } = state;
   const repo = getContent();
   const title = (id: string) => path.systems.find((s) => s.id === 'universitet')?.tracks.find((t) => t.id === id)?.titleSv ?? id;
   const reqs = path.requirementsOf(moduleId);
@@ -43,7 +47,7 @@ export function MixedPanel({ moduleId, state }: { moduleId: string; state: Mixed
   useEffect(() => {
     if (!locked) return;
     // A walk along the path; run it after the first paint.
-    const t = setTimeout(() => setUntil(path.modulesUntilOpen(moduleId, done, last, (id) => !!repo.getModule(id))), 0);
+    const t = setTimeout(() => setUntil(path.modulesUntilOpen(moduleId, done, last, (id) => !!repo.getModule(id), 1500, counters)), 0);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moduleId, locked, done.size, last]);

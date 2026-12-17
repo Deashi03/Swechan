@@ -28,6 +28,7 @@ import { PageHeader } from '../components/PageHeader';
 import { toast } from '../components/Toast';
 import { addToModuleQueue, getModuleQueue, removeFromModuleQueue } from '../../modules/moduleQueue';
 import { MixedPanel, useMixedState } from '../home/MixedPanel';
+import { OrderPanel, useOrderInfo } from '../home/OrderPanel';
 
 /** 1.6 (etapp 2): two steps; the conversation is an optional link under them. */
 const STEPS: { id: StepId; sv: string; ja: string; tint: string; desc: string }[] = [
@@ -79,6 +80,7 @@ export function ModuleOverview({ id }: { id: string }) {
   const today = useToday();
   const dict = useDictionarySheet();
   const mixed = useMixedState(id);
+  const order = useOrderInfo(id);
   const locked = !!mixed?.locked;
   const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
   useEffect(() => { loadCatalog().then(setCatalog).catch(() => setCatalog(null)); }, []);
@@ -105,6 +107,7 @@ export function ModuleOverview({ id }: { id: string }) {
         {progress?.status !== 'completed' && !locked && <QueueButton id={m.id} />}
       </header>
       {mixed && <MixedPanel moduleId={m.id} state={mixed} />}
+      {order && progress?.status !== 'completed' && <OrderPanel info={order} showWords />}
       {missingPrereq.length > 0 && (
         <div className="xsmall muted">Texterna använder också ord från {missingPrereq.map((p, i) => <span key={p}>{i > 0 && ', '}<a href={href({ name: 'module', id: p })}>{repo.getModule(p)?.titleSv}</a></span>)}. Slå upp ett ord genom att trycka på det.</div>
       )}

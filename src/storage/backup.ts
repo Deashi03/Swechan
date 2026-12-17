@@ -10,7 +10,7 @@
  */
 import { z } from 'zod';
 import { APP_VERSION } from '../config/appConfig';
-import { DATA_VERSION, getDb, USER_TABLES } from './db';
+import { DATA_VERSION, getDb, migrateFocusSettings, USER_TABLES } from './db';
 import { mergeCards, migrateDailyV3 } from './migrateV3';
 import { seedChapters } from '../rewards/chapters';
 import { reloadPronunciations } from '../audio/pronunciation';
@@ -43,6 +43,7 @@ const Progress = z.object({
   steps: z.object({ learn: StepStatus, read: StepStatus, converse: StepStatus }),
   learn: z.any().optional(), read: z.any().optional(),
   learnParts: z.object({ parts: z.array(z.array(z.string())), index: z.number(), doneDates: z.array(z.string()) }).optional(),
+  recommended: z.boolean().optional(),
 });
 const Daily = z.object({
   date: z.string(), reviewTarget: z.number(), reviewPlan: z.array(z.string()), reviewIndex: z.number(),
@@ -132,6 +133,12 @@ export function migrateBackup(raw: unknown): unknown {
     const data = (raw as { data?: { rewards?: unknown[]; moduleProgress?: never[] } }).data;
     if (data) data.rewards ??= seedChapters(data.moduleProgress ?? [], Date.now());
     b.backupVersion = 5;
+  }
+  // v5 → v6 (etapp 11): the inriktning becomes a path of Universitetssvenska.
+  if (b?.backupVersion === 5) {
+    const meta = (raw as { data?: { meta?: { key: string; value: unknown }[] } }).data?.meta;
+    for (const m of meta ?? []) if (m.key === 'settings' && m.value && typeof m.value === 'object') m.value = migrateFocusSettings(m.value as Record<string, unknown>);
+    b.backupVersion = 6;
   }
   return raw;
 }

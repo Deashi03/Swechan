@@ -28,7 +28,7 @@ import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
-import { useStreak, useToday, useTrackPath } from '../app/hooks';
+import { useSettings, useStreak, useToday, useTrackPath } from '../app/hooks';
 import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -60,6 +60,7 @@ export function Home() {
   const streak = useStreak();
   const installDate = useLiveQuery(() => getMeta<string>('installDate'), []);
   const path = useTrackPath();
+  const settings = useSettings();
   const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length, path]);
   const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
   // 1.6 (etapp 1): which system and track the recommended module belongs to.
@@ -144,7 +145,8 @@ export function Home() {
     : recProgress?.steps.learn === 'completed' ? 1 : daysOf(rec.id);
   const steps = useMemo(
     () => (path && progressList && queue ? pathWindow(path, {
-      completed: progressList.filter((p) => p.status === 'completed').map((p) => ({ moduleId: p.moduleId, completedAt: p.completedAt })),
+      completed: progressList.filter((p) => p.status === 'completed').map((p) => ({ moduleId: p.moduleId, completedAt: p.completedAt, recommended: p.recommended })),
+      focusSince: settings.focusPathSince,
       current: rec?.id,
       currentDays,
       queue,
@@ -152,7 +154,7 @@ export function Home() {
       daysOf,
     }) : []),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [path, progressList, queue, rec?.id, currentDays, learnedSenses],
+    [path, progressList, queue, rec?.id, currentDays, learnedSenses, settings.focusPathSince],
   );
   const firstAhead = steps.find((st) => st.state === 'upcoming');
   const tomorrowModule = currentDays > 1 ? rec : firstAhead ? getContent().getModule(firstAhead.moduleId) : undefined;

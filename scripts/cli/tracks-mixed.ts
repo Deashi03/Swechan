@@ -58,11 +58,11 @@ fs.writeFileSync(BACKLOG, JSON.stringify({ _comment: 'GENERERAD av `npm run trac
 const byCourse = new Map<string, number>();
 for (const r of rows) byCourse.set(r.course, (byCourse.get(r.course) ?? 0) + 1);
 // With an inriktning the subject comes faster than the other tracks: how many blandmoduler have to wait.
-const lead = new Set(config.systems.flatMap((s) => s.tracks.flatMap((t) => t.areas.filter((x) => x.lead).map((x) => x.area))));
-const isLead = (id: string) => lead.has(repo.getModule(id)?.categoryId.slice(0, 7) ?? '');
+// Etapp 11: the focus is a path of Universitetssvenska.
+const areaOf = (id: string) => repo.getModule(id)?.categoryId.slice(0, 7);
 const waits: string[] = [];
-for (const t of uni.tracks) {
-  const raw = new TrackPath(config, order, { trackId: t.id, isLead });
+for (const t of new TrackPath(config, order, null, null, areaOf).focusablePaths()) {
+  const raw = new TrackPath(config, order, t.id, null, areaOf);
   const seen = new Set<string>();
   let n = 0;
   const gate = new TrackPath(config, order, null, mixed);

@@ -17,6 +17,7 @@ import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { toast } from '../components/Toast';
 import { MixedPanel, mixedClasses, useMixedState } from './MixedPanel';
+import { OrderPanel, useOrderInfo } from './OrderPanel';
 import { inDaysSv } from './PathView';
 
 const NUM_SV = ['inga', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'];
@@ -34,6 +35,7 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
   const queued = useLiveQuery(async () => (await getModuleQueue()).includes(step.moduleId), [step.moduleId]);
   const mixed = useMixedState(step.moduleId);
   const locked = !!mixed?.locked;
+  const order = useOrderInfo(step.moduleId, Array.isArray(words) ? words : null);
   if (!m) return null;
   const count = Array.isArray(words) ? words.length : 0;
 
@@ -71,6 +73,7 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
             </>
           )}
         </div>
+        {order && <OrderPanel info={order} onGo={onClose} />}
         <button className="btn block" disabled={locked} onClick={() => { onClose(); navigate({ name: 'learn', id: m.id }); }}>{locked ? <><Icon name="lock" size={16} /> Låst tills kraven är nådda</> : 'Gör den här nu'}</button>
         <button
           className="btn secondary block"

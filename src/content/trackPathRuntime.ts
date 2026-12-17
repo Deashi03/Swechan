@@ -3,6 +3,8 @@
  * first use (a separate chunk, so the start bundle does not grow) and kept for the session.
  * 1.11 (etapp 8): the path follows the learner's inriktning (`settings.focusTrack`): one path per inriktning,
  * built when it is first asked for.
+ * Etapp 11: the focus is a path of Universitetssvenska (`settings.focusPath`), and the path knows which module
+ * belongs to which path.
  * 1.12 (etapp 9): the path knows the blandmoduler (`data/tracks/mixed.json`) and their requirements.
  */
 import { getSettings } from '../storage/settings';
@@ -22,21 +24,17 @@ function loadData(): Promise<Loaded> {
   return loading;
 }
 
-/** The subjects that keep their own days whatever the inriktning (Studiesvenska). */
-function leadAreas(config: TrackConfig): Set<string> {
-  return new Set(config.systems.flatMap((s) => s.tracks.flatMap((t) => t.areas.filter((a) => a.lead).map((a) => a.area))));
-}
+/** A module's subject ("R08-A07"), for the paths that group subjects (etapp 11). */
+const areaOf = (id: string) => getContent().getModule(id)?.categoryId.slice(0, 7);
 
-/** The path for an inriktning (`undefined`: the learner's own, from the settings). */
+/** The path for a focus (etapp 11: a path id; `undefined`: the learner's own, from the settings). */
 export async function loadTrackPath(focus?: string | null): Promise<TrackPath> {
-  const f = focus === undefined ? (await getSettings()).focusTrack : focus;
+  const f = focus === undefined ? (await getSettings()).focusPath : focus;
   const { t, config, order, mixed } = await loadData();
   const key = f ?? '';
   let path = paths.get(key);
   if (!path) {
-    const lead = leadAreas(config);
-    const isLead = (id: string) => lead.has(getContent().getModule(id)?.categoryId.slice(0, 7) ?? '');
-    path = new t.TrackPath(config, order, f ? { trackId: f, isLead } : null, mixed);
+    path = new t.TrackPath(config, order, f, mixed, areaOf);
     paths.set(key, path);
   }
   if (focus === undefined) last = path;

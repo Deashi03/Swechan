@@ -68,7 +68,9 @@ export function pendingRewards(progress: readonly Done[], opened: ReadonlySet<st
   }
   if (path) {
     const doneIds = new Set(done.map((d) => d.moduleId));
-    for (const sys of path.systems) for (const c of path.coursesOf(sys.id)) {
+    // Etapp 11: Universitetssvenska's courses count per path (Grundkurs i STEM …). Trophies already won stay.
+    const courses = path.systems.flatMap((sys) => sys.id === 'universitet' && path.studyPaths.length ? path.studyPaths.flatMap((p) => path.pathCourses(p.id)) : path.coursesOf(sys.id));
+    for (const c of courses) {
       const id = courseRewardId(c.id);
       if (!opened.has(id) && path.modulesOfCourse(c).every((m) => doneIds.has(m))) out.push({ kind: 'course', id, course: c });
     }

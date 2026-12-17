@@ -15,7 +15,8 @@ export const DEFAULT_SETTINGS: Settings = {
   avatarJonathan: true,
   avatarUrara: true,
   theme: 'system',
-  focusTrack: null,
+  focusPath: null,
+  focusPathSince: null,
 };
 
 export async function getSettings(): Promise<Settings> {

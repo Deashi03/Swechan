@@ -55,12 +55,39 @@ export const Course = z.object({
 });
 export type Course = z.infer<typeof Course>;
 
+/**
+ * Etapp 11: a path (stig) of Universitetssvenska – STEM, Humaniora, Samhälle and the short Studiesvenska. A path
+ * groups tracks, subjects (`area`) or single modules; a module belongs to the most specific member (module, then
+ * subject, then track). Every university module belongs to exactly one path (tested). A path with `lead` keeps its
+ * own days with or without focus (Studiesvenska: university day 1 and every third); it cannot be the focus.
+ */
+export const PathMember = z.union([
+  z.object({ track: z.string().regex(/^[a-z]+$/) }),
+  z.object({ area: z.string().regex(/^R\d\d-A\d\d$/) }),
+  z.object({ module: z.string().startsWith('m.') }),
+]);
+export type PathMember = z.infer<typeof PathMember>;
+
+export const StudyPath = z.object({
+  id: z.string().regex(/^[a-z]+$/),
+  titleSv: z.string(),
+  titleJa: z.string(),
+  descriptionSv: z.string(),
+  members: z.array(PathMember).min(1),
+  lead: z.object({ first: z.number().int().positive(), every: z.number().int().positive() }).optional(),
+  /** false: the path is one course of its own (Studiesvenska) instead of Grundkurs, Fortsättning and Fördjupning. */
+  courses: z.boolean().optional(),
+});
+export type StudyPath = z.infer<typeof StudyPath>;
+
 export const TrackSystem = z.object({
   id: z.enum(SYSTEM_IDS),
   titleSv: z.string(),
   descriptionSv: z.string(),
   courses: z.array(Course).min(1),
   tracks: z.array(Track).min(1).max(8),
+  /** Etapp 11: Universitetssvenska's paths. */
+  paths: z.array(StudyPath).max(8).optional(),
 });
 export type TrackSystem = z.infer<typeof TrackSystem>;
 
@@ -89,6 +116,13 @@ export const TrackConfig = z.object({
     universitet: z.object({
       _comment: z.string().optional(),
       unmetWeight: z.number().nonnegative(),
+      /** Etapp 11: the university days with a path in focus, repeated (default focus, focus, natural). */
+      focusPattern: z.array(z.enum(['focus', 'natural'])).min(1).optional(),
+      /**
+       * Etapp 11: a text is rewritten (care pass) when, with a path in focus, it needs more not-done modules before
+       * it than this, per course id. A course that is missing has no limit (Fördjupning).
+       */
+      rewriteLimits: z.record(z.number().int().nonnegative()).optional(),
     }),
   }),
 });
@@ -154,27 +188,23 @@ export function configProblems(config: TrackConfig, topicIds: string[]): string[
   return out;
 }
 
-/**
- * Etapp 8 (1.11): the inriktning. The chosen track of Universitetsord gets every other university day that is
- * not a lead day (Studiesvenska keeps its days), so it comes back every fourth day instead of every fourteenth.
- * Within each track the ladder order is kept; when one side runs out the other fills the days. Pure.
- */
-export function focusOrder<T extends readonly [string, string]>(rows: readonly T[], focus: string, isLead: (moduleId: string) => boolean): T[] {
-  const mine = rows.filter((r) => !isLead(r[0]) && r[1] === focus);
-  const others = rows.filter((r) => !isLead(r[0]) && r[1] !== focus);
-  const out: T[] = [];
-  let focusTurn = true;
-  for (const r of rows) {
-    if (isLead(r[0])) { out.push(r); continue; }
-    const pick = (focusTurn && mine.length) || !others.length ? mine.shift()! : others.shift()!;
-    out.push(pick);
-    focusTurn = !focusTurn;
-  }
-  return out;
-}
-
 /** A course with its place in the system's order: modules `from` (inclusive) to `to` (exclusive), 0-based. */
-export type CourseSpan = Course & { systemId: SystemId; number: number; from: number; to: number };
+export type CourseSpan = Course & { systemId: SystemId; number: number; from: number; to: number; /** Etapp 11: the course of one path. */ pathId?: string };
+
+/**
+ * Etapp 11: counters for the choice of a university module, taken from the learner's history
+ * (`pathCounters`). Only modules completed as the day's recommended module count.
+ */
+export type PathCounters = {
+  /** University modules completed as recommended (all time): decides the Studiesvenska days. */
+  uniDays: number;
+  /** University modules outside the lead path completed as recommended since the focus was chosen. */
+  patternDays: number;
+};
+export const NO_COUNTERS: PathCounters = { uniDays: 0, patternDays: 0 };
+
+/** A completed module as the path needs it. `recommended` missing = recommended (records before etapp 11). */
+export type CompletedModule = { moduleId: string; completedAt?: number; recommended?: boolean };
 
 export function courseSpans(system: TrackSystem, moduleCount: number): CourseSpan[] {
   let from = 0;
@@ -204,7 +234,7 @@ export class TrackPath {
   private readonly lists: Record<SystemId, string[]>;
   private readonly places = new Map<string, ModulePlace>();
 
-  /** Etapp 8: the chosen track of Universitetsord (inriktning), or null. */
+  /** Etapp 11: the path of Universitetssvenska in focus, or null. A lead path (Studiesvenska) is never the focus. */
   readonly focus: string | null;
   private readonly spans: Record<SystemId, CourseSpan[]>;
 
@@ -212,14 +242,30 @@ export class TrackPath {
   private readonly mixed = new Map<string, MixedRequirement[]>();
   private readonly trackLists = new Map<string, string[]>();
 
-  constructor(config: TrackConfig, order: TrackOrderFile, focus?: { trackId: string; isLead: (moduleId: string) => boolean } | null, mixed?: MixedFile | null) {
+  /** Etapp 11: the paths, which module belongs to which, and each path's modules in the order of the system. */
+  readonly studyPaths: StudyPath[];
+  private readonly pathOfModule = new Map<string, string>();
+  private readonly pathLists = new Map<string, string[]>();
+  private readonly pathSpans = new Map<string, CourseSpan[]>();
+  private readonly leadPath: StudyPath | undefined;
+  private readonly nonLead: string[];
+  private readonly pattern: ('focus' | 'natural')[];
+
+  /**
+   * `focus`: the id of a path of Universitetssvenska (etapp 11). `areaOf` gives a module's subject ("R08-A07"),
+   * needed for paths that group subjects; without it only track and module members are matched.
+   */
+  constructor(config: TrackConfig, order: TrackOrderFile, focus?: string | null, mixed?: MixedFile | null, areaOf?: (moduleId: string) => string | undefined) {
     this.systems = config.systems;
     for (const m of mixed?.modules ?? []) this.mixed.set(m.moduleId, m.requires);
     this.lists = { vardag: [], universitet: [] };
     const uni = config.systems.find((s) => s.id === 'universitet');
-    this.focus = focus && uni?.tracks.some((t) => t.id === focus.trackId) ? focus.trackId : null;
+    this.studyPaths = uni?.paths ?? [];
+    this.leadPath = this.studyPaths.find((p) => p.lead);
+    this.focus = focus && this.studyPaths.some((p) => p.id === focus && !p.lead) ? focus : null;
+    this.pattern = config.order.universitet.focusPattern ?? ['focus', 'focus', 'natural'];
     for (const system of config.systems) {
-      const rows = system.id === 'universitet' && this.focus && focus ? focusOrder(order.systems[system.id], this.focus, focus.isLead) : order.systems[system.id];
+      const rows = order.systems[system.id];
       const titles = new Map(system.tracks.map((t) => [t.id, t.titleSv]));
       rows.forEach(([moduleId, trackId], i) => {
         this.lists[system.id].push(moduleId);
@@ -229,6 +275,39 @@ export class TrackPath {
     this.spans = { vardag: [], universitet: [] };
     for (const system of config.systems) this.spans[system.id] = courseSpans(system, this.lists[system.id].length);
     for (const system of config.systems) for (const t of system.tracks) this.trackLists.set(`${system.id}/${t.id}`, this.lists[system.id].filter((id) => this.places.get(id)?.trackId === t.id));
+    // Etapp 11: the paths. The most specific member wins: a module, then a subject, then a track.
+    const byModule = new Map<string, string>();
+    const byArea = new Map<string, string>();
+    const byTrack = new Map<string, string>();
+    for (const sp of this.studyPaths) for (const m of sp.members) {
+      if ('module' in m) byModule.set(m.module, sp.id);
+      else if ('area' in m) byArea.set(m.area, sp.id);
+      else byTrack.set(m.track, sp.id);
+    }
+    for (const sp of this.studyPaths) this.pathLists.set(sp.id, []);
+    for (const id of this.lists.universitet) {
+      const area = areaOf?.(id);
+      const pid = byModule.get(id) ?? (area ? byArea.get(area) : undefined) ?? byTrack.get(this.places.get(id)!.trackId);
+      if (!pid) continue;
+      this.pathOfModule.set(id, pid);
+      this.pathLists.get(pid)!.push(id);
+    }
+    this.nonLead = this.lists.universitet.filter((id) => !this.leadPath || this.pathOfModule.get(id) !== this.leadPath.id);
+    for (const sp of this.studyPaths) {
+      const list = this.pathLists.get(sp.id)!;
+      if (sp.courses === false) {
+        this.pathSpans.set(sp.id, list.length ? [{ id: sp.id, titleSv: sp.titleSv, titleJa: sp.titleJa, systemId: 'universitet', number: 1, from: 0, to: this.lists.universitet.length, pathId: sp.id }] : []);
+        continue;
+      }
+      this.pathSpans.set(sp.id, this.spans.universitet
+        .map((c) => ({ ...c, id: `${sp.id}-${c.id}`, titleSv: `${c.titleSv} i ${sp.titleSv}`, titleJa: `${sp.titleJa}の${c.titleJa}`, pathId: sp.id }))
+        .filter((c) => list.some((id) => this.inSpan(id, c))));
+    }
+  }
+
+  private inSpan(moduleId: string, c: CourseSpan): boolean {
+    const p = this.places.get(moduleId);
+    return !!p && p.systemId === c.systemId && p.position - 1 >= c.from && p.position - 1 < c.to;
   }
 
   /** Etapp 9: the requirements of a blandmodul (empty for other modules). */
@@ -260,15 +339,17 @@ export class TrackPath {
    * About how many modules on the recommended path until a locked blandmodul opens (0 when it is open), if every
    * recommendation is followed; undefined when it does not open within `limit` modules.
    */
-  modulesUntilOpen(moduleId: string, done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, limit = 1500): number | undefined {
+  modulesUntilOpen(moduleId: string, done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, limit = 1500, counters: PathCounters = NO_COUNTERS): number | undefined {
     const seen = new Set(done);
     let last = lastCompleted;
+    let c = counters;
     for (let n = 0; n <= limit; n++) {
       if (!this.isLocked(moduleId, seen)) return n;
-      const next = this.recommend(seen, last, exists);
+      const next = this.step(seen, last, exists, c);
       if (!next) return undefined;
-      seen.add(next);
-      last = next;
+      seen.add(next.pick);
+      last = next.pick;
+      c = next.counters;
     }
     return undefined;
   }
@@ -276,7 +357,7 @@ export class TrackPath {
   /** Etapp 8: the courses of a system with their places in the order. */
   coursesOf(systemId: SystemId): readonly CourseSpan[] { return this.spans[systemId]; }
 
-  /** The course a module belongs to. */
+  /** The course a module belongs to (in its system, by its place in the order without focus). */
   courseOf(moduleId: string): CourseSpan | undefined {
     const p = this.places.get(moduleId);
     return p ? this.spans[p.systemId].find((c) => p.position - 1 >= c.from && p.position - 1 < c.to) : undefined;
@@ -289,8 +370,11 @@ export class TrackPath {
     return spans.find((c) => list.slice(c.from, c.to).some((id) => !done.has(id))) ?? spans.at(-1);
   }
 
-  /** The modules of a course, in order. */
-  modulesOfCourse(course: CourseSpan): readonly string[] { return this.lists[course.systemId].slice(course.from, course.to); }
+  /** The modules of a course, in order. A course of a path has only that path's modules. */
+  modulesOfCourse(course: CourseSpan): readonly string[] {
+    if (course.pathId) return (this.pathLists.get(course.pathId) ?? []).filter((id) => this.inSpan(id, course));
+    return this.lists[course.systemId].slice(course.from, course.to);
+  }
 
   /** The modules of a track, in the order they come in the system. */
   modulesOfTrack(systemId: SystemId, trackId: string): string[] {
@@ -302,10 +386,118 @@ export class TrackPath {
 
   placeOf(moduleId: string): ModulePlace | undefined { return this.places.get(moduleId); }
 
+  // ── Etapp 11: paths ────────────────────────────────────────────────────────────────────────────────────
+
+  /** The path a university module belongs to. */
+  pathOf(moduleId: string): StudyPath | undefined {
+    const id = this.pathOfModule.get(moduleId);
+    return id ? this.studyPaths.find((p) => p.id === id) : undefined;
+  }
+
+  /** The modules of a path in the path's own order (the order of the system). */
+  modulesOfPath(pathId: string): readonly string[] { return this.pathLists.get(pathId) ?? []; }
+
+  /** The paths that can be the focus (all but the lead path). */
+  focusablePaths(): StudyPath[] { return this.studyPaths.filter((p) => !p.lead); }
+
+  isLeadModule(moduleId: string): boolean { return !!this.leadPath && this.pathOfModule.get(moduleId) === this.leadPath.id; }
+
+  /** The courses of a path (Grundkurs i STEM …; a path with `courses: false` is one course). */
+  pathCourses(pathId: string): readonly CourseSpan[] { return this.pathSpans.get(pathId) ?? []; }
+
+  /** The course of a path that a university module belongs to. */
+  pathCourseOf(moduleId: string): CourseSpan | undefined {
+    const pid = this.pathOfModule.get(moduleId);
+    return pid ? this.pathCourses(pid).find((c) => this.modulesOfCourse(c).includes(moduleId)) : undefined;
+  }
+
+  /** The course of a path the learner is in (the last one when all are done). */
+  currentPathCourse(pathId: string, done: ReadonlySet<string>): CourseSpan | undefined {
+    const spans = this.pathCourses(pathId);
+    return spans.find((c) => this.modulesOfCourse(c).some((id) => !done.has(id))) ?? spans.at(-1);
+  }
+
+  /** The courses that a course is one of: its path's or its system's. */
+  siblingCourses(course: CourseSpan): readonly CourseSpan[] {
+    return course.pathId ? this.pathCourses(course.pathId) : this.coursesOf(course.systemId);
+  }
+
+  /** The next open module of a path. */
+  nextInPath(pathId: string, done: ReadonlySet<string>, exists: (id: string) => boolean = () => true): string | undefined {
+    return this.firstOpen(this.modulesOfPath(pathId), done, exists);
+  }
+
+  private firstOpen(list: readonly string[], done: ReadonlySet<string>, exists: (id: string) => boolean): string | undefined {
+    return list.find((id) => !done.has(id) && exists(id) && !(this.mixed.has(id) && this.isLocked(id, done)));
+  }
+
   /** The first module of a system that is not done, that `exists` and that is not a locked blandmodul. */
   nextIn(systemId: SystemId, done: ReadonlySet<string>, exists: (id: string) => boolean = () => true): string | undefined {
     // Etapp 9: a locked blandmodul waits (only with an inriktning; on the path without one it is always open).
-    return this.lists[systemId].find((id) => !done.has(id) && exists(id) && !(this.mixed.has(id) && this.isLocked(id, done)));
+    return this.firstOpen(this.lists[systemId], done, exists);
+  }
+
+  /**
+   * Etapp 11: the module of a system for the day. Vardagssvenska, and Universitetssvenska without focus: the
+   * next module in the order (exactly as in etapp 10). With a path in focus: Studiesvenska on its days (lead),
+   * otherwise the focus pattern – *focus* is the next module of the focus path, *natural* the next module in the
+   * order without focus (outside Studiesvenska, in any path). When one runs out, the other fills the day.
+   */
+  pickIn(systemId: SystemId, done: ReadonlySet<string>, exists: (id: string) => boolean, counters: PathCounters): string | undefined {
+    if (systemId === 'vardag' || !this.focus) return this.nextIn(systemId, done, exists);
+    const leadList = this.leadPath ? this.modulesOfPath(this.leadPath.id) : [];
+    const lead = this.leadPath?.lead;
+    if (lead) {
+      const p = counters.uniDays + 1;
+      if (p === lead.first || (p > lead.first && (p - lead.first) % lead.every === 0)) {
+        const sv = this.firstOpen(leadList, done, exists);
+        if (sv) return sv;
+      }
+    }
+    const kind = this.pattern[counters.patternDays % this.pattern.length];
+    const f = this.firstOpen(this.modulesOfPath(this.focus), done, exists);
+    const nat = this.firstOpen(this.nonLead, done, exists);
+    return (kind === 'focus' ? f ?? nat : nat ?? f) ?? this.firstOpen(leadList, done, exists);
+  }
+
+  /** One step on the path: the module for the day and the counters after it. */
+  step(done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, counters: PathCounters = NO_COUNTERS): { pick: string; counters: PathCounters } | undefined {
+    const system = this.turn(lastCompleted);
+    const other: SystemId = system === 'vardag' ? 'universitet' : 'vardag';
+    const pick = this.pickIn(system, done, exists, counters) ?? this.pickIn(other, done, exists, counters);
+    if (!pick) return undefined;
+    return { pick, counters: this.advance(counters, pick) };
+  }
+
+  /** The counters after a module completed as recommended. */
+  advance(counters: PathCounters, moduleId: string): PathCounters {
+    if (this.places.get(moduleId)?.systemId !== 'universitet') return counters;
+    return { uniDays: counters.uniDays + 1, patternDays: counters.patternDays + (this.isLeadModule(moduleId) ? 0 : 1) };
+  }
+
+  /**
+   * Etapp 11: the counters from the learner's history. Only modules completed as recommended count; `focusSince`
+   * (when the focus was chosen) restarts the focus pattern.
+   */
+  countersFrom(completed: readonly CompletedModule[], focusSince?: number | null): PathCounters {
+    let uniDays = 0;
+    let patternDays = 0;
+    for (const c of completed) {
+      if (c.recommended === false || this.places.get(c.moduleId)?.systemId !== 'universitet') continue;
+      uniDays++;
+      if (!this.isLeadModule(c.moduleId) && (c.completedAt ?? 0) >= (focusSince ?? 0)) patternDays++;
+    }
+    return { uniDays, patternDays };
+  }
+
+  /** Etapp 11: the module completed most recently as recommended (it decides the turn). Free study does not count. */
+  lastRecommended(completed: readonly CompletedModule[]): string | undefined {
+    let best: CompletedModule | undefined;
+    for (const c of completed) {
+      if (c.recommended === false || !this.places.get(c.moduleId)) continue;
+      if (!best || (c.completedAt ?? 0) >= (best.completedAt ?? 0)) best = c;
+    }
+    return best?.moduleId;
   }
 
   /**
@@ -321,18 +513,28 @@ export class TrackPath {
    * The recommended module: the next one in the system whose turn it is, or in the other system when that
    * one is finished. `steps` ahead (0 = now, 1 = the module after it, …) assumes each recommendation is followed.
    */
-  recommend(done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, steps = 0): string | undefined {
+  recommend(done: ReadonlySet<string>, lastCompleted: string | undefined, exists: (id: string) => boolean = () => true, steps = 0, counters: PathCounters = NO_COUNTERS): string | undefined {
     const seen = new Set(done);
-    let system = this.turn(lastCompleted);
+    let last = lastCompleted;
+    let c = counters;
     let pick: string | undefined;
     for (let i = 0; i <= steps; i++) {
-      const other: SystemId = system === 'vardag' ? 'universitet' : 'vardag';
-      pick = this.nextIn(system, seen, exists) ?? this.nextIn(other, seen, exists);
-      if (!pick) return undefined;
+      const next = this.step(seen, last, exists, c);
+      if (!next) return undefined;
+      pick = next.pick;
       seen.add(pick);
-      system = this.places.get(pick)!.systemId === 'vardag' ? 'universitet' : 'vardag';
+      last = pick;
+      c = next.counters;
     }
     return pick;
+  }
+
+  private seqIndex: Map<string, number> | null = null;
+
+  /** A module's place in `sequence()` (computed once). Modules outside the path come last. */
+  sequenceIndex(moduleId: string): number {
+    this.seqIndex ??= new Map(this.sequence().map((id, i) => [id, i]));
+    return this.seqIndex.get(moduleId) ?? Number.MAX_SAFE_INTEGER;
   }
 
   /** The whole path as one sequence: the systems alternate, Vardagssvenska first, until both are finished. */
@@ -340,10 +542,11 @@ export class TrackPath {
     const out: string[] = [];
     const done = new Set<string>();
     let last: string | undefined;
+    let c = NO_COUNTERS;
     for (;;) {
-      const next = this.recommend(done, last);
+      const next = this.step(done, last, undefined, c);
       if (!next) return out;
-      out.push(next); done.add(next); last = next;
+      out.push(next.pick); done.add(next.pick); last = next.pick; c = next.counters;
     }
   }
 }

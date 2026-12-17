@@ -24,6 +24,7 @@ const order = TrackOrderFile.parse(orderJson);
 const mixed = MixedFile.parse(mixedJson);
 const lead = new Set(config.systems.flatMap((s) => s.tracks.flatMap((t) => t.areas.filter((a) => a.lead).map((a) => a.area))));
 const isLead = (id: string) => lead.has(repo.getModule(id)?.categoryId.slice(0, 7) ?? '');
+const areaOf = (id: string) => repo.getModule(id)?.categoryId.slice(0, 7);
 const plain = new TrackPath(config, order);
 const path = new TrackPath(config, order, null, mixed);
 const UNI_TRACKS = config.systems.find((s) => s.id === 'universitet')!.tracks.map((t) => t.id);
@@ -84,8 +85,9 @@ describe('etapp 9: requirements and the lock (pure)', () => {
   });
 
   it('with an inriktning a blandmodul waits until it is open, and every module still comes once', () => {
-    for (const t of ['historia', 'teknik']) {
-      const focused = new TrackPath(config, order, { trackId: t, isLead }, mixed);
+    // Etapp 11: the focus is a path of Universitetssvenska.
+    for (const t of ['humaniora', 'stem', 'samhalle']) {
+      const focused = new TrackPath(config, order, t, mixed, areaOf);
       const seq = focused.sequence();
       expect(new Set(seq).size).toBe(seq.length);
       expect(seq.length).toBe(plain.sequence().length);

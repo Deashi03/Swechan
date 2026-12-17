@@ -139,15 +139,16 @@ export function RewardScreen() {
   }
   const c = current.course;
   const sys = path?.systems.find((s) => s.id === c.systemId);
-  const after = path?.coursesOf(c.systemId).find((x) => x.number === c.number + 1);
+  const after = path?.siblingCourses(c).find((x) => x.number === c.number + 1);
+  const count = path ? path.modulesOfCourse(c).length : c.to - c.from;
   return (
     <div className="celebrate stack reward-screen">
       <Avatar name="urara-jubel" size={150} label="Urara jublar" />
       <Trophy />
       <h1>{c.titleSv} är klar!</h1>
       <Ja as="p" className="small muted" text={`${c.titleJa}{修了|しゅうりょう}！`} />
-      <p className="muted" style={{ margin: 0 }}>Du har gjort alla {fmt(c.to - c.from)} moduler i {c.titleSv} i {sys?.titleSv ?? 'systemet'}. Pokalen står under Kapitel och pokaler.</p>
-      {shown && <Figures items={[{ n: c.to - c.from, label: 'moduler' }, { n: shown.words, label: 'nya ord' }, { n: shown.streak, label: shown.streak === 1 ? 'dag i rad' : 'dagar i rad' }]} />}
+      <p className="muted" style={{ margin: 0 }}>Du har gjort alla {fmt(count)} moduler i {c.titleSv} i {sys?.titleSv ?? 'systemet'}. Pokalen står under Kapitel och pokaler.</p>
+      {shown && <Figures items={[{ n: count, label: 'moduler' }, { n: shown.words, label: 'nya ord' }, { n: shown.streak, label: shown.streak === 1 ? 'dag i rad' : 'dagar i rad' }]} />}
       <button className="btn block today-go" onClick={goOn}>
         <span className="today-go-main">{more ? 'Vidare' : after ? `Vidare till ${after.titleSv}` : 'Till startsidan'}</span>
       </button>

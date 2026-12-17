@@ -142,7 +142,10 @@ export async function completeStep(moduleId: string, step: StepId, at: Date = cl
   }
   const done = updated.steps.learn === 'completed' && updated.steps.read === 'completed';
   if (!done || updated.status === 'completed') return updated;
-  const completed: ModuleProgressRecord = { ...updated, status: 'completed', completedAt: at.getTime(), completedDate: today };
+  // Etapp 11: was it the day's recommended module? Free study (and the learner's own queue) moves neither the
+  // turn between the systems nor the focus pattern.
+  const recommended = (await pathState(moduleId)).pick === moduleId;
+  const completed: ModuleProgressRecord = { ...updated, status: 'completed', completedAt: at.getTime(), completedDate: today, recommended };
   await db.moduleProgress.put(completed);
   emit({ type: 'module_completed', moduleId });
   await registerModuleCompletion(moduleId, at);
@@ -168,14 +171,42 @@ export async function recommendedModule(): Promise<Module | undefined> {
   // 1.12 (etapp 9): a blandmodul in the queue waits until it is open.
   const queued = (await openModuleQueue((id) => !!repo.getModule(id))).filter((id) => isUnlockAll() || !path.isLocked(id, done));
   if (queued.length) return repo.getModule(queued[0]!);
-  const last = completed.filter((p) => path.placeOf(p.moduleId)).sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0))[0]?.moduleId;
-  const next = path.recommend(done, last, (id) => !!repo.getModule(id));
+  const next = (await pathState()).pick;
   if (next) return repo.getModule(next);
   const open = repo.modules.filter((m) => !done.has(m.id));
   const placement = await getMeta<PlacementResult>('placement');
   const lvl = levelIndex(placement?.estimatedLevel);
   if (lvl < 0) return open[0];
   return [...open].sort((a, b) => Math.abs(levelIndex(a.level) - lvl) - Math.abs(levelIndex(b.level) - lvl) || a.recommendedOrder - b.recommendedOrder)[0];
+}
+
+/**
+ * Etapp 11: where the learner stands on the recommended path – the completed modules, the module completed most
+ * recently as recommended (it decides the turn), the counters of the focus pattern and the path's module for the
+ * day (`pick`, the queue left out). `without`: as if that module were not completed (used when it is completed).
+ */
+export async function pathState(without?: string): Promise<{ path: import('../content/tracks').TrackPath; done: Set<string>; last: string | undefined; counters: import('../content/tracks').PathCounters; pick: string | undefined }> {
+  const repo = getContent();
+  const path = await loadTrackPath();
+  const settings = await getSettings();
+  const completed = (await getDb().moduleProgress.where('status').equals('completed').toArray()).filter((p) => p.moduleId !== without);
+  const done = new Set(completed.map((p) => p.moduleId));
+  const last = path.lastRecommended(completed);
+  const counters = path.countersFrom(completed, settings.focusPathSince);
+  const pick = path.recommend(done, last, (id) => !!repo.getModule(id), 0, counters);
+  return { path, done, last, counters, pick };
+}
+
+/**
+ * Etapp 11: is the module outside the order – not the module the path recommends today? A module in progress or
+ * done is never outside (it is shown as it is).
+ */
+export async function outsideOrder(moduleId: string): Promise<boolean> {
+  const p = await getDb().moduleProgress.get(moduleId);
+  if (p?.status === 'completed') return false;
+  const state = await pathState();
+  if (!state.path.placeOf(moduleId)) return false;
+  return state.pick !== moduleId;
 }
 
 /**

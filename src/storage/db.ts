@@ -14,7 +14,7 @@ import type {
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 5;
+export const DATA_VERSION = 6;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -66,7 +66,26 @@ export class SwechanDB extends Dexie {
       const progress = await tx.table('moduleProgress').toArray();
       await tx.table('rewards').bulkPut(seedChapters(progress, Date.now()));
     });
+    // Etapp 11: the inriktning (one of six tracks) becomes a path of Universitetssvenska. Completed modules keep
+    // no flag: a missing `recommended` counts as recommended. Indexes are unchanged.
+    this.version(6).stores({}).upgrade(async (tx) => {
+      const row = await tx.table('meta').get('settings');
+      if (row?.value && typeof row.value === 'object') await tx.table('meta').put({ key: 'settings', value: migrateFocusSettings(row.value as Record<string, unknown>) });
+    });
   }
+}
+
+/** Etapp 11: the track of the old inriktning (etapp 8) → the path it belongs to. */
+export const FOCUS_TRACK_TO_PATH: Record<string, string> = {
+  natur: 'stem', matematik: 'stem', teknik: 'stem', historia: 'humaniora', samhallsvetenskap: 'samhalle', studier: 'samhalle',
+};
+
+/** Etapp 11: settings with `focusTrack` get `focusPath` instead (db v6 and backups before v6). */
+export function migrateFocusSettings(v: Record<string, unknown>): Record<string, unknown> {
+  if (!('focusTrack' in v)) return v;
+  const { focusTrack, ...rest } = v;
+  const pathId = typeof focusTrack === 'string' ? FOCUS_TRACK_TO_PATH[focusTrack] ?? null : null;
+  return { ...rest, focusPath: rest.focusPath ?? pathId, focusPathSince: rest.focusPathSince ?? (pathId ? Date.now() : null) };
 }
 
 let db: SwechanDB | null = null;
