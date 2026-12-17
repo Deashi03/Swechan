@@ -1,10 +1,10 @@
 {
- "id": "m.v4-167",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Mönster och texturer (utkast)",
+ "id": "m.monster-och-texturer-pa-tyg",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Mönster och texturer",
  "titleJa": "{模様|もよう}と{質感|しつかん}",
- "descriptionSv": "Att beskriva hur ett plagg ser ut och känns, både mönstret på tyget och hur ytan känns när man tar på den.",
+ "descriptionSv": "Lär dig beskriva hur ett plagg ser ut och känns, både mönstret på tyget och hur ytan känns när man tar på den.",
  "descriptionJa": "{服|ふく}の{見|み}た{目|め}と{手触|てざわ}り、つまり{布|ぬの}の{模様|もよう}と、{触|さわ}ったときの{表面|ひょうめん}の{感|かん}じを{説明|せつめい}できるようになります。",
  "categoryId": "R01-A03-T03",
  "tags": [
@@ -12,7 +12,9 @@
   "material"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.nar-kladerna-inte-passar"
+ ],
  "related": [],
  "recommendedOrder": 300.7167,
  "words": [
@@ -61,7 +63,7 @@
   "titleSv": "Mönster i garderoben",
   "paragraphs": [
    "Mia ska rensa sin garderob. Hon lägger alla kläder på sängen och delar upp dem efter mönster.",
-   "Det finns randiga tröjor, en blommig klänning, en prickig blus, en skjorta med små blå rutor och en kjol med rött rutmönster. Hon har också en väska med leopardmönster som hon fick av farmor.",
+   "Det finns tröjor med ränder, en blommig klänning, en prickig blus, en skjorta med små blå rutor och en kjol med rött rutmönster. Hon har också en väska med leopardmönster som hon fick av farmor.",
    "Leo har mest t-shirts med tryck: bilar, djur och fotboll. ”Jag gillar inte enfärgade kläder”, säger han.",
    "Mia tycker om att känna på tygerna. Den gamla handduken är sträv, mössan är ribbad och den nya tröjan är luddig. Hennes favoritklänning är av sammet, och den har en krage av spets.",
    "Till nyårsfesten vill hon ha något som glittrar. Hon hittar en topp med paljetter. ”Glansigt eller matt?” frågar Aiko. ”Glansigt!” säger Mia.",
@@ -80,8 +82,8 @@
      "Efter pris"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hon delar upp dem efter mönster.",
-    "explanationJa": "{模様|もよう}で{分|わ}けます。"
+    "explanationSv": "Hon lägger alla kläder på sängen och delar upp dem efter mönster.",
+    "explanationJa": "ミアは{服|ふく}を{全部|ぜんぶ}ベッドに{置|お}いて、{模様|もよう}ごとに{分|わ}けます。"
    },
    {
     "kind": "choice",
@@ -91,21 +93,27 @@
     "options": [
      "Enfärgade tröjor",
      "Blommiga skjortor",
-     "Randiga tröjor",
+     "Tröjor med ränder",
      "T-shirts med tryck"
     ],
     "correctIndex": 3,
-    "explanationSv": "Leo har mest t-shirts med tryck.",
-    "explanationJa": "プリントのTシャツです。"
+    "explanationSv": "Leo har mest t-shirts med tryck: bilar, djur och fotboll.",
+    "explanationJa": "レオが{持|も}っているのは、{車|くるま}や{動物|どうぶつ}、サッカーのプリントのTシャツがほとんどです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Den gamla handduken är len och mjuk.",
-    "correct": false,
-    "explanationSv": "Den gamla handduken är sträv.",
-    "explanationJa": "ごわごわしています。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att handduken är sträv?",
+    "options": [
+     "Den känns lite hård och inte slät.",
+     "Den är mjuk och luddig.",
+     "Den är blank.",
+     "Den har ett mönster."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Den gamla handduken är sträv, mössan är ribbad och den nya tröjan är luddig.",
+    "explanationJa": "「sträv」は、{少|すこ}し{硬|かた}くてなめらかでない、ごわごわした{感|かん}じのことです。"
    },
    {
     "kind": "choice",
@@ -120,7 +128,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Hon hittar en topp med paljetter.",
-    "explanationJa": "スパンコールのトップスです。"
+    "explanationJa": "ミアは{大晦日|おおみそか}のパーティーのために、スパンコールのついたトップスを{見|み}つけます。"
    },
    {
     "kind": "truefalse",
@@ -129,7 +137,7 @@
     "statementSv": "Aiko tycker att det är viktigt hur ett tyg känns.",
     "correct": true,
     "explanationSv": "”Texturen är också viktig.”",
-    "explanationJa": "{質感|しつかん}も{大切|たいせつ}だと{言|い}っています。"
+    "explanationJa": "アイコは、{服|ふく}は{色|いろ}や{模様|もよう}だけでなく、{質感|しつかん}も{大切|たいせつ}だと{言|い}っています。"
    }
   ]
  },

@@ -1,7 +1,7 @@
 {
  "id": "m.att-jamfora-priser",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-17",
  "titleSv": "Att jämföra priser",
  "titleJa": "{値段|ねだん}を{比|くら}べる",
  "descriptionSv": "Lär dig jämföra priser innan du köper något, tänka på vad en sak kostar över tid och säga vad du tycker om ett pris.",
@@ -11,8 +11,10 @@
   "handel",
   "pengar"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.elektronikbutiker"
+ ],
  "related": [],
  "recommendedOrder": 500.712,
  "words": [
@@ -64,7 +66,7 @@
    "Den billigaste dammsugaren är dyr i drift, eftersom påsarna kostar mycket. Den dyrare har inga påsar och håller längre. ”Det blir billigare i längden”, säger hon.",
    "”Det lönar sig alltid att jämföra”, säger Aiko. ”Den dyra dammsugaren är värd pengarna.”",
    "Erik är inte lika noga. Förra veckan köpte han en ny mobil som kostade skjortan. Det var ett impulsköp.",
-   "På flygplatsen kostar en kaffe sextio kronor. ”Det är ju ocker!” säger Erik. ”De säljer allt till överpris.” Prisnivån på flygplatsen är mycket högre än i stan.",
+   "På flygplatsen kostar en kaffe sextio kronor. ”Det är ju ocker!” säger Erik. ”De säljer allt till överpris.” Prisnivån på flygplatsen är mycket högre än i stan. Kaféet är dessutom kontantfritt, så Erik måste betala med kort.",
    "Nu vill familjen spara in på kaffe och ta med sig hemifrån. På lördag ska de fynda på loppis."
   ],
   "questions": [
@@ -80,13 +82,13 @@
      "800 kronor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Prisskillnaden mellan två butiker är 800 kronor.",
-    "explanationJa": "800クローナです。"
+    "explanationSv": "På en jämförelsesajt ser hon att prisskillnaden mellan två butiker är 800 kronor.",
+    "explanationJa": "{価格比較|かかくひかく}サイトで、{二|ふた}つの{店|みせ}の{値段|ねだん}の{差|さ}が800クローナだとわかりました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför är den billigaste dammsugaren dyr i drift?",
     "options": [
      "Den drar mycket el",
@@ -96,7 +98,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Den billigaste dammsugaren är dyr i drift, eftersom påsarna kostar mycket.",
-    "explanationJa": "{袋|ふくろ}が{高|たか}いからです。"
+    "explanationJa": "いちばん{安|やす}い{掃除機|そうじき}は、{紙|かみ}パックが{高|たか}いので{維持費|いじひ}が{高|たか}くなります。"
    },
    {
     "kind": "truefalse",
@@ -105,22 +107,22 @@
     "statementSv": "Aiko tycker att den dyra dammsugaren är värd pengarna.",
     "correct": true,
     "explanationSv": "”Den dyra dammsugaren är värd pengarna.”",
-    "explanationJa": "それだけの{価値|かち}があると{思|おも}っています。"
+    "explanationJa": "アイコは、{高|たか}い{掃除機|そうじき}には{払|はら}うだけの{価値|かち}があると{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad var den nya mobilen?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Eriks mobil kostade skjortan?",
     "options": [
-     "Ett impulsköp",
-     "Ett fynd",
-     "En present",
-     "Ett lockerbjudande"
+     "Den var gratis.",
+     "Den var mycket dyr.",
+     "Den var billig.",
+     "Den kom med en skjorta."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det var ett impulsköp.",
-    "explanationJa": "{衝動買|しょうどうが}いでした。"
+    "correctIndex": 1,
+    "explanationSv": "Förra veckan köpte han en ny mobil som kostade skjortan.",
+    "explanationJa": "「kosta skjortan」はくだけた{言|い}い{方|かた}で、ものすごく{高|たか}いという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -129,7 +131,7 @@
     "statementSv": "Erik tycker att kaffet på flygplatsen är billigt.",
     "correct": false,
     "explanationSv": "”Det är ju ocker!” säger Erik.",
-    "explanationJa": "{高|たか}すぎると{思|おも}っています。"
+    "explanationJa": "「ocker」と{言|い}っているので、エリックは{空港|くうこう}のコーヒーが{高|たか}すぎると{思|おも}っています。"
    }
   ]
  },

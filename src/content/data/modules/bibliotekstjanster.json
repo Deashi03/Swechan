@@ -1,7 +1,7 @@
 {
  "id": "m.bibliotekstjanster",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Bibliotekstjänster",
  "titleJa": "{図書館|としょかん}のサービス",
  "descriptionSv": "Lär dig hur du lånar och lämnar tillbaka böcker, och upptäck vad mer biblioteket kan erbjuda dig.",
@@ -11,8 +11,10 @@
   "tjänster",
   "bibliotek"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.att-jamfora-priser"
+ ],
  "related": [],
  "recommendedOrder": 500.7127,
  "words": [
@@ -60,12 +62,12 @@
  "reading": {
   "titleSv": "En dag på biblioteket",
   "paragraphs": [
-   "Aiko går till biblioteket. Hon har ett bibliotekskort och lånar ofta böcker på svenska. Lånetiden är fyra veckor.",
+   "Aiko har sovit dåligt, så hon har lite concealer under ögonen när hon går till biblioteket. Hon har ett bibliotekskort och lånar ofta böcker på svenska. Lånetiden är fyra veckor.",
    "En bok har hon inte läst klart. Hon kan låna om den i appen. Om man lämnar tillbaka en bok för sent kan man få en förseningsavgift.",
    "Aiko frågar bibliotekarien efter en japansk bok. ”Den finns inte här, men du kan beställa ett fjärrlån.” En annan bok är utlånad, så hon reserverar den.",
    "Biblioteket har också ljudböcker och e-böcker. Aiko lånar en ljudbok som hon lyssnar på när hon går till jobbet. Hon lånar böckerna i låneautomaten vid dörren.",
    "Leo pluggar på en studieplats, och Erik läser tidningen i läsesalen, där man måste vara tyst. De gamla böckerna lämnar Aiko i återlämningsautomaten.",
-   "På kvällen går hon på språkcaféet. Där övar hon svenska med andra som lär sig språket."
+   "På kvällen går hon på språkcaféet. Där övar hon svenska med andra som lär sig språket. I kväll pratar de om arbete, och en man förklarar varför svartjobb är förbjudet i Sverige."
   ],
   "questions": [
    {
@@ -81,7 +83,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Lånetiden är fyra veckor.",
-    "explanationJa": "4{週間|しゅうかん}です。"
+    "explanationJa": "{貸出期間|かしだしきかん}は4{週間|しゅうかん}です。"
    },
    {
     "kind": "choice",
@@ -96,7 +98,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "”Den finns inte här, men du kan beställa ett fjärrlån.”",
-    "explanationJa": "{取|と}り{寄|よ}せができます。"
+    "explanationJa": "{司書|ししょ}は、その{本|ほん}はここにはないけれど、ほかの{図書館|としょかん}から{取|と}り{寄|よ}せられると{言|い}っています。"
    },
    {
     "kind": "truefalse",
@@ -105,22 +107,22 @@
     "statementSv": "Aiko reserverar en bok som är utlånad.",
     "correct": true,
     "explanationSv": "En annan bok är utlånad, så hon reserverar den.",
-    "explanationJa": "{予約|よやく}します。"
+    "explanationJa": "ほかの{本|ほん}は{貸出中|かしだしちゅう}なので、アイコは{予約|よやく}します。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Var läser Erik tidningen?",
+    "focus": "usage",
+    "promptSv": "Vad gör man med en återlämningsautomat?",
     "options": [
-     "På en studieplats",
-     "I läsesalen",
-     "Hemma",
-     "På språkcaféet"
+     "Man lånar böcker.",
+     "Man reserverar böcker.",
+     "Man läser e-böcker.",
+     "Man lämnar tillbaka böcker."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Erik läser tidningen i läsesalen.",
-    "explanationJa": "{閲覧室|えつらんしつ}です。"
+    "correctIndex": 3,
+    "explanationSv": "De gamla böckerna lämnar Aiko i återlämningsautomaten.",
+    "explanationJa": "「återlämningsautomat」は、{自分|じぶん}で{本|ほん}を{返|かえ}す{機械|きかい}です。{借|か}りるときは「låneautomat」を{使|つか}います。"
    },
    {
     "kind": "truefalse",
@@ -129,7 +131,7 @@
     "statementSv": "Aiko går på språkcaféet för att öva svenska.",
     "correct": true,
     "explanationSv": "Där övar hon svenska med andra som lär sig språket.",
-    "explanationJa": "スウェーデン{語|ご}を{練習|れんしゅう}するためです。"
+    "explanationJa": "アイコは、スウェーデン{語|ご}を{学|まな}んでいるほかの{人|ひと}たちと{一緒|いっしょ}に{練習|れんしゅう}するために{行|い}きます。"
    }
   ],
   "factSources": [
