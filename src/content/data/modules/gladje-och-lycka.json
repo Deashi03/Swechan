@@ -1,19 +1,21 @@
 {
- "standard": 2,
  "id": "m.gladje-och-lycka",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Glädje och lycka",
- "titleJa": "{喜|よろこ}びと{幸|しあわ}せ",
- "descriptionSv": "Lär dig beskriva glädje i olika styrkor, från ett lugnt och belåtet humör till att hoppa av glädje, och berätta om ett glatt besked.",
- "descriptionJa": "{穏|おだ}やかな{満足|まんぞく}から{跳|と}び{上|あ}がるほどの{喜|よろこ}びまで、いろいろな{強|つよ}さの{喜|よろこ}びを{表|あらわ}し、うれしい{知|し}らせについて{話|はな}せるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "När kraven blir för höga",
+ "titleJa": "{要求|ようきゅう}が{高|たか}すぎるとき",
+ "descriptionSv": "Lär dig prata om press och höga krav i skolan och på jobbet, och om varför man ibland behöver tid utan krav.",
+ "descriptionJa": "{学校|がっこう}や{職場|しょくば}でのプレッシャーや{高|たか}い{要求|ようきゅう}について、またときには{何|なに}も{求|もと}められない{時間|じかん}が{必要|ひつよう}な{理由|りゆう}について{話|はな}せるようになります。",
  "categoryId": "R02-A03-T01",
  "tags": [
   "känslor",
-  "glädje"
+  "stress",
+  "skola"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.vemod-och-framgang"
+ ],
  "related": [],
  "recommendedOrder": 900.6082,
  "words": [
@@ -59,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Goda nyheter",
+  "titleSv": "Marias sista år",
   "paragraphs": [
-   "Aiko har sökt ett nytt jobb och väntar på besked. Hon är förväntansfull men också lite nervös. Varje gång telefonen ringer hoppas hon att det är företaget.",
-   "På fredagen ringer de. – Vi vill gärna att du börjar hos oss, säger chefen. Aiko blir överlycklig. Hon ler från öra till öra och får glädjetårar i ögonen. Efter samtalet börjar hon hoppa av glädje i köket.",
-   "Hon är också lättad, för det har varit en jobbig tid. – Jag är så förtjust i det här företaget, säger hon till Erik. – Det gläder mig verkligen, säger Erik.",
-   "På kvällen äter de middag på en restaurang. Aiko är på gott humör hela kvällen. Erik är uppspelt och berättar roliga saker. Det blir en munter kväll.",
-   "Efter middagen sitter Aiko på balkongen och vill njuta av den varma kvällen. Hon känner en stor lyckokänsla och är belåten med sig själv. Lycka, tänker hon, är att få börja något nytt."
+   "Maria går sista året på gymnasiet. Hon vill bli läkare, och då behöver hon mycket höga betyg. Hennes lärare ställer krav, men det är Maria själv som sätter ribban högt.",
+   "Hela hösten är det samma sak: Maria pressar sig själv. Hon pluggar varje kväll och på helgerna. Hon vill hela tiden mäta sig med de andra i klassen och blir ledsen om någon får ett bättre resultat.",
+   "Till slut känner hon en stark press, och hon sover dåligt. Hennes mamma blir orolig. – Prestationskraven i skolan är höga i dag, säger hon. Men all den här duktigheten är inte bra för dig.",
+   "Marias storebror Johan är något av en ensamvarg. Han bor ensam i en liten stuga och arbetar med datorer hemifrån. – Kom till mig en helg, säger han. Här är det ingen som ställer några krav.",
+   "Maria åker dit. De går långa promenader, lagar mat och spelar kort. Det blir en kravlös helg, och på söndagen känner hon sig lugn för första gången på länge. Livet i skolan är fortfarande kravfyllt, men nu vet hon att hon behöver vila också."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad väntar Aiko på?",
+    "promptSv": "Varför behöver Maria höga betyg?",
     "options": [
-     "Ett paket",
-     "Ett brev från Japan",
-     "Besked om ett nytt jobb",
-     "Ett provsvar"
+     "Hennes mamma vill det",
+     "Hon vill flytta utomlands",
+     "Hon vill vinna ett pris",
+     "Hon vill bli läkare"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Aiko har sökt ett nytt jobb och väntar på besked.",
-    "explanationJa": "{新|あたら}しい{仕事|しごと}の{知|し}らせです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Aiko blir ledsen när chefen ringer.",
-    "correct": false,
-    "explanationSv": "Aiko blir överlycklig.",
-    "explanationJa": "{大喜|おおよろこ}びします。"
+    "correctIndex": 3,
+    "explanationSv": "Hon vill bli läkare, och då behöver hon mycket höga betyg.",
+    "explanationJa": "マリアは{医者|いしゃ}になりたいので、とても{高|たか}い{成績|せいせき}が{必要|ひつよう}です。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Maria mäter sig med de andra i klassen?",
+    "options": [
+     "Hon hjälper dem med läxorna",
+     "Hon jämför sig med dem för att se vem som är bäst",
+     "Hon mäter hur långa de är",
+     "Hon pratar inte med dem"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon vill hela tiden mäta sig med de andra i klassen och blir ledsen om någon får ett bättre resultat.",
+    "explanationJa": "「mäta sig med」は、だれが{一番|いちばん}かを{見|み}るために{人|ひと}と{比|くら}べる、{張|は}り{合|あ}うという{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Varför är Aiko lättad?",
-    "options": [
-     "Hon har fått pengar",
-     "Hon är frisk igen",
-     "Erik har kommit hem",
-     "Det har varit en jobbig tid"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Hon är också lättad, för det har varit en jobbig tid.",
-    "explanationJa": "つらい{時期|じき}が{続|つづ}いていたからです。"
+    "statementSv": "Maria sover bra under hösten.",
+    "correct": false,
+    "explanationSv": "Till slut känner hon en stark press, och hon sover dåligt.",
+    "explanationJa": "マリアは{強|つよ}いプレッシャーを{感|かん}じて、よく{眠|ねむ}れません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur är Erik på kvällen?",
+    "focus": "inference",
+    "promptSv": "Varför kan man kalla Johan en ensamvarg?",
     "options": [
-     "Trött",
-     "Arg",
-     "Uppspelt",
-     "Tyst"
+     "Han bor ensam och träffar inte så många",
+     "Han har många vänner",
+     "Han jobbar på ett stort kontor",
+     "Han reser jämt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Erik är uppspelt och berättar roliga saker.",
-    "explanationJa": "はしゃいでいます。"
+    "correctIndex": 0,
+    "explanationSv": "Han bor ensam i en liten stuga och arbetar med datorer hemifrån.",
+    "explanationJa": "ヨハンは{小|ちい}さな{小屋|こや}に{一人|ひとり}で{住|す}み、{家|いえ}で{仕事|しごと}をしているので、{一匹狼|いっぴきおおかみ}のような{人|ひと}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko är nöjd med sig själv.",
+    "statementSv": "Helgen hos Johan gör Maria gott.",
     "correct": true,
-    "explanationSv": "… och är belåten med sig själv.",
-    "explanationJa": "{自分|じぶん}に{満足|まんぞく}しています。"
+    "explanationSv": "Det blir en kravlös helg, och på söndagen känner hon sig lugn för första gången på länge.",
+    "explanationJa": "プレッシャーのない{週末|しゅうまつ}を{過|す}ごして、マリアは{久|ひさ}しぶりに{落|お}ち{着|つ}いた{気持|きも}ちになりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om glädje och lycka.",
+  "scenarioSv": "Ni pratar om press och krav i skolan och på jobbet.",
   "discussionPoints": [
-   "När blev du senast överlycklig?",
-   "Vad gör dig på gott humör?",
-   "Vad njuter du av en ledig dag?",
-   "Vad betyder lycka för dig?"
+   "Sätter du ribban högt för dig själv?",
+   "Var känner du mest press: i skolan, på jobbet eller hemma?",
+   "Brukar du mäta dig med andra?",
+   "Vad gör du när du behöver en kravlös dag?"
   ]
- }
+ },
+ "standard": 2
 }
