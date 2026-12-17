@@ -1,19 +1,21 @@
 {
  "id": "m.antikviteter",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
- "titleSv": "Antikviteter",
- "titleJa": "{骨董品|こっとうひん}",
- "descriptionSv": "Du lär dig att tala om antikviteter: att beskriva gamla möbler, klockor och silver, att fråga en antikhandlare om ålder och ursprung och att berätta om saker som har gått i arv i familjen.",
- "descriptionJa": "{骨董品|こっとうひん}について{話|はな}せるようになります。{古|ふる}い{家具|かぐ}や{時計|とけい}、{銀製品|ぎんせいひん}を{説明|せつめい}すること、{骨董商|こっとうしょう}に{年代|ねんだい}や{由来|ゆらい}をたずねること、{家族|かぞく}に{受|う}け{継|つ}がれてきた{品|しな}について{話|はな}すことを{学|まな}びます。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Fåglar i trädgården och djur i havet",
+ "titleJa": "{庭|にわ}の{鳥|とり}と{海|うみ}の{動物|どうぶつ}",
+ "descriptionSv": "Lär dig berätta om vanliga fåglar och vad de gör, och förstå enkla texter om djur i havet och hur de skyddas.",
+ "descriptionJa": "よく{見|み}る{鳥|とり}とそのようすについて{話|はな}し、{海|うみ}の{動物|どうぶつ}とその{保護|ほご}についての{簡単|かんたん}な{文章|ぶんしょう}がわかるようになります。",
  "categoryId": "R08-A05-T04",
  "tags": [
-  "hobby",
-  "samlande",
-  "antikviteter"
+  "vardag",
+  "fritid",
+  "natur"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.byteshandel"
+ ],
  "related": [],
  "recommendedOrder": 4710.7022,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "I antikaffären",
+  "titleSv": "En lördag med djur",
   "paragraphs": [
-   "Naoko älskar gamla saker. I Japan gick hon ofta på marknader vid templen och letade efter gammalt porslin. Nu bor hon i Uppsala, och på lördagarna besöker hon en liten antikaffär nära ån.",
-   "Affären är full av antikviteter. Längs väggen står antika möbler: en byrå, ett skåp och ett högt golvur. I taket hänger en kristallkrona, och på bordet står ljusstakar av mässing. I en låda med lock av glas ligger ett fickur av silver.",
-   "Antikhandlaren heter Per. Han berättar att en antikvitet brukar vara minst hundra år gammal. Många av sakerna har han köpt från dödsbon och på auktioner. – Titta här, säger han och vänder på en sked. På baksidan finns en liten silverstämpel. Den visar att skeden verkligen är av silver.",
-   "Naoko fastnar för byrån. Träet har en vacker patina, men en av lådorna går inte att öppna. – Den kan jag restaurera, säger Per. Byrån är arvegods från en gård i Dalarna.",
-   "Naoko tänker på sin mormors skåp i Kyoto. Det är också arvegods och har funnits i familjen i fyra generationer. Hon köper byrån, och Per ger henne ett bra pris. – Ett riktigt fynd, säger hon glad."
+   "Jonas bor i ett gammalt hus på landet. Grannen har höns, och varje morgon gal tuppen tidigt. – Jag behöver ingen väckarklocka, brukar Jonas säga.",
+   "Efter frukosten sitter han på trappan med en kopp kaffe och tittar på fåglarna. En koltrast letar mat i gräset, och en skata hackar i en gammal brödbit. Uppe på taket sitter två kråkor och tittar ner på dem.",
+   "Plötsligt kommer grannens katt. Koltrasten gör ett högt varningsläte, och alla fåglar flaxar upp i träden. Bara kråkorna sitter kvar. De är inte rädda för en katt.",
+   "På eftermiddagen tar Jonas sin dotter Elsa till ett museum i stan. Där finns en utställning om djur i havet. Elsa står länge framför en stor isbjörn. På en skylt står det att isbjörnar och valar har ett tjockt lager späck som håller dem varma i det kalla vattnet.",
+   "I nästa rum handlar det om tumlare i Östersjön. Många av dem dör som bifångst, eftersom de fastnar i fiskarnas nät. – Det är synd om dem, säger Elsa. Kan man inte göra andra nät?"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad letade Naoko efter på marknaderna i Japan?",
+    "promptSv": "Varför behöver Jonas ingen väckarklocka?",
     "options": [
-     "Fickur av silver",
-     "Gammalt porslin",
-     "Kristallkronor",
-     "Antika byråer"
+     "Han vaknar av kråkorna.",
+     "Elsa väcker honom.",
+     "Han sover aldrig länge.",
+     "Tuppen gal tidigt varje morgon."
     ],
-    "correctIndex": 1,
-    "explanationSv": "I Japan gick hon ofta på marknader vid templen och letade efter gammalt porslin.",
-    "explanationJa": "{日本|にほん}では、お{寺|てら}の{市|いち}で{古|ふる}い{磁器|じき}を{探|さが}していました。"
+    "correctIndex": 3,
+    "explanationSv": "Grannen har höns, och varje morgon gal tuppen tidigt.",
+    "explanationJa": "となりの{家|いえ}のおんどりが{毎朝|まいあさ}{早|はや}く{鳴|な}くので、{目覚|めざ}まし{時計|どけい}はいりません。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur gammal brukar en antikvitet vara, enligt Per?",
+    "promptSv": "Vad gör skatan?",
     "options": [
-     "Minst tio år",
-     "Högst femtio år",
-     "Över tusen år",
-     "Minst hundra år"
+     "Den letar mat i gräset.",
+     "Den hackar i en brödbit.",
+     "Den sitter på taket.",
+     "Den gör ett varningsläte."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Han berättar att en antikvitet brukar vara minst hundra år gammal.",
-    "explanationJa": "{骨董品|こっとうひん}はふつう{百年|ひゃくねん}{以上|いじょう}{前|まえ}のものだと、ペールは{話|はな}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad visar silverstämpeln på skeden?",
-    "options": [
-     "Att skeden verkligen är av silver",
-     "Vad skeden kostar",
-     "Att skeden är ny",
-     "Vem som äger skeden nu"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den visar att skeden verkligen är av silver.",
-    "explanationJa": "{刻印|こくいん}は、スプーンが{本当|ほんとう}に{銀|ぎん}でできていることを{示|しめ}します。"
+    "correctIndex": 1,
+    "explanationSv": "En koltrast letar mat i gräset, och en skata hackar i en gammal brödbit.",
+    "explanationJa": "カササギは{古|ふる}いパンのかけらをつついています。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Kråkorna är inte rädda för katten.",
+    "correct": true,
+    "explanationSv": "De är inte rädda för en katt.",
+    "explanationJa": "カラスはネコを{怖|こわ}がらず、{屋根|やね}にとまったままです。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Alla lådor i byrån går lätt att öppna.",
-    "correct": false,
-    "explanationSv": "Träet har en vacker patina, men en av lådorna går inte att öppna.",
-    "explanationJa": "{引|ひ}き{出|だ}しの{一|ひと}つが{開|あ}きません。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att fåglarna flaxar upp i träden?",
+    "options": [
+     "De sjunger i träden.",
+     "De flyger snabbt upp med vingarna.",
+     "De hoppar långsamt upp.",
+     "De bygger bo i träden."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Koltrasten gör ett högt varningsläte, och alla fåglar flaxar upp i träden.",
+    "explanationJa": "「flaxa」は{翼|つばさ}をばたばたさせることです。{鳥|とり}たちは{急|いそ}いで{羽|は}ばたいて{木|き}に{飛|と}び{上|あ}がります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Naoko är nöjd med sitt köp.",
-    "correct": true,
-    "explanationSv": "– Ett riktigt fynd, säger hon glad.",
-    "explanationJa": "ナオコは「{本当|ほんとう}の{掘|ほ}り{出|だ}し{物|もの}」と{喜|よろこ}んでいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En antikvitet brukar vara minst hundra år gammal.",
-    "source": "Encyclopaedia Britannica (antique: ofta definierad som minst 100 år gammal)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kontrollstämpeln för silver i Sverige är tre kronor i en sköld som liknar ett treklöver.",
-    "source": "Förordning (1999:780) om handel med ädelmetallarbeten",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Tumlarna i Östersjön dör för att de inte har späck.",
+    "correct": false,
+    "explanationSv": "Många av dem dör som bifångst, eftersom de fastnar i fiskarnas nät.",
+    "explanationJa": "ネズミイルカが{死|し}ぬのは、{漁師|りょうし}の{網|あみ}にかかってしまうからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om antikviteter och gamla saker i hemmet.",
+  "scenarioSv": "Ni pratar om fåglar där ni bor och om djur i havet.",
   "discussionPoints": [
-   "Har du något arvegods hemma, i Sverige eller i Japan?",
-   "Tycker du om antika möbler, eller vill du hellre ha nya?",
-   "Vad skulle du leta efter i en antikaffär?",
-   "I Japan finns marknader med gamla saker vid tempel. Var hittar man antikviteter i Sverige?"
+   "Vilka fåglar ser du ofta där du bor?",
+   "Vaknar du av fåglar eller andra ljud på morgonen?",
+   "Har du sett en val, en isbjörn eller en tumlare?",
+   "Vad kan man göra för att skydda djuren i havet?"
   ]
  },
  "standard": 2
