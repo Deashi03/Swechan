@@ -1,17 +1,20 @@
 {
  "id": "m.ben-och-fotter",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Ben och fötter",
  "titleJa": "{脚|あし}と{足|あし}",
- "descriptionSv": "Lär dig vad benens och fötternas delar heter, så att du kan förklara för en läkare var det gör ont och hur du går.",
- "descriptionJa": "{脚|あし}と{足|あし}の{各部|かくぶ}の{名前|なまえ}を{学|まな}び、どこが{痛|いた}いか、どう{歩|ある}くかを{医者|いしゃ}に{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig namnen på delar av benet och foten, beskriva hur någon är byggd och berätta var det gör ont efter träning.",
+ "descriptionJa": "{脚|あし}や{足|あし}の{部分|ぶぶん}の{名前|なまえ}を{覚|おぼ}え、{人|ひと}の{体格|たいかく}を{説明|せつめい}し、{運動|うんどう}のあとどこが{痛|いた}いかを{話|はな}せるようになります。",
  "categoryId": "R02-A01-T01",
  "tags": [
-  "kropp"
+  "kroppen",
+  "träning"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.matsmaltning"
+ ],
  "related": [],
  "recommendedOrder": 700.6097,
  "words": [
@@ -57,88 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Leo springer barfota",
+  "titleSv": "Två löpare",
   "paragraphs": [
-   "Leo har börjat springa barfota på stranden. Han tycker att det känns skönt under fotsulorna.",
-   "Men efter en vecka har han ont. Han går till en läkare.",
-   "– Du har lite plattfot, säger hon. Ditt fotvalv är lågt. Därför tar hälen emot allt när du springer.",
-   "Hon känner på hans fotled och vrist. – Och du har ont i vaderna och på smalbenet, eller hur? Leo nickar. – Det kliar också i knävecket, säger han.",
-   "– Börja långsamt, säger hon. Gå på tå tio gånger om dagen. Det är bra för vaderna. Och titta på din stortå: den är röd. Lilltån också.",
-   "Leo lovar att ta det lugnt. Han slår knäskålen i bordet när han reser sig. – Nej! Idag är inte min dag, säger han."
+   "Per och Kenji har börjat springa tillsammans. De har olika kroppsbyggnad. Per är långväxt och mager, med långa ben. Kenji är kortväxt och stark, och han springer med korta, snabba steg.",
+   "Efter två veckor har Per ont. Det gör ont i hälen och på smalbenet. Han går till en läkare på vårdcentralen.",
+   "– Du har lite plattfot, säger hon. Ditt fotvalv är lågt, så hela foten slår i marken när du springer. Hon känner på hans fotled och vrist. – Det är inget allvarligt, men du måste ta det lugnt en tid.",
+   "– Köp skor som är gjorda för löpning, säger hon. Och börja långsamt. Kenji har kanske lättare att springa långt, men det betyder inte att du gör fel.",
+   "Per blir lite ledsen, för han ville springa ett lopp i maj. Kenji tröstar honom: – Vi går långa promenader i stället. Det är också träning. Och i maj springer vi tillsammans, långsamt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var springer Leo barfota?",
+    "promptSv": "Hur ser Per ut?",
     "options": [
-     "På stranden",
-     "I skogen",
-     "På gatan",
-     "I parken"
+     "Han är kort och stark",
+     "Han är kort och smal",
+     "Han är lång och smal",
+     "Han är lång och tjock"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Leo har börjat springa barfota på stranden.",
-    "explanationJa": "{浜辺|はまべ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Per är långväxt och mager, med långa ben.",
+    "explanationJa": "ペールは{背|せ}が{高|たか}くてやせていて、{脚|あし}が{長|なが}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad säger läkaren om Leos fötter?",
-    "options": [
-     "Han har för högt fotvalv",
-     "Han har brutit tån",
-     "Allt är bra",
-     "Han har lite plattfot"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Du har lite plattfot.",
-    "explanationJa": "{軽|かる}い{扁平足|へんぺいそく}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Leo har ont i vaderna.",
+    "statementSv": "Per har ont i hälen.",
     "correct": true,
-    "explanationSv": "Och du har ont i vaderna … Leo nickar.",
-    "explanationJa": "そうです。"
+    "explanationSv": "Det gör ont i hälen och på smalbenet.",
+    "explanationJa": "ペールはかかととすねが{痛|いた}いです。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad ska Leo göra tio gånger om dagen?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Per har plattfot?",
     "options": [
-     "Springa barfota",
-     "Gå på tå",
-     "Böja knäna",
-     "Vila"
+     "Han har stora fötter",
+     "Han har brutit foten",
+     "Hans fotvalv är lågt",
+     "Han har ont i knät"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Gå på tå tio gånger om dagen.",
-    "explanationJa": "つま{先立|さきだ}ちで{歩|ある}きます。"
+    "correctIndex": 2,
+    "explanationSv": "Ditt fotvalv är lågt, så hela foten slår i marken när du springer.",
+    "explanationJa": "「plattfot（{扁平足|へんぺいそく}）」は、{土|つち}ふまずが{低|ひく}く、{足|あし}の{裏|うら}{全体|ぜんたい}が{地面|じめん}につく{足|あし}のことです。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Läkaren tycker att Per måste sluta springa för alltid.",
+    "correct": false,
+    "explanationSv": "– Det är inget allvarligt, men du måste ta det lugnt en tid.",
+    "explanationJa": "{医者|いしゃ}は「{深刻|しんこく}ではないが、しばらく{無理|むり}をしないように」と{言|い}っているだけです。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo har en bra dag.",
-    "correct": false,
-    "explanationSv": "Idag är inte min dag.",
-    "explanationJa": "ついていない{日|ひ}です。"
+    "promptSv": "Hur hjälper Kenji Per?",
+    "options": [
+     "Han köper nya skor åt honom",
+     "Han föreslår promenader i stället",
+     "Han springer ensam i stället",
+     "Han ringer till läkaren"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "– Vi går långa promenader i stället.",
+    "explanationJa": "ケンジは、{代|か}わりに{長|なが}い{散歩|さんぽ}をしようと{提案|ていあん}して、ペールを{励|はげ}まします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ben och fötter.",
+  "scenarioSv": "Ni pratar om kroppen och om att börja träna.",
   "discussionPoints": [
-   "Tycker du om att gå barfota?",
-   "Har du vrickat fotleden någon gång?",
-   "Vilka skor är bäst för dina fötter?",
-   "Har du ont i benen efter en lång promenad?"
+   "Hur skulle du beskriva din kroppsbyggnad?",
+   "Har du haft ont i fötterna eller benen efter träning?",
+   "Vad är viktigt när man köper skor för att springa?",
+   "Tränar du hellre ensam eller med en vän?"
   ]
  },
  "standard": 2
