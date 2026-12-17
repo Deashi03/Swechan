@@ -1,19 +1,21 @@
 {
- "standard": 2,
  "id": "m.biverkningar-och-varningar",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Biverkningar och varningar",
- "titleJa": "{副作用|ふくさよう}と{警告|けいこく}",
- "descriptionSv": "Lär dig förstå varningarna i bipacksedeln, prata om biverkningar och veta när ett läkemedel kan påverka bilkörning, amning eller andra mediciner.",
- "descriptionJa": "{添付文書|てんぷぶんしょ}の{注意書|ちゅういが}きを{理解|りかい}し、{副作用|ふくさよう}について{話|はな}し、{薬|くすり}が{運転|うんてん}や{授乳|じゅにゅう}、ほかの{薬|くすり}に{影響|えいきょう}するのはどんなときかがわかるようになります。",
+ "titleJa": "{副作用|ふくさよう}と{注意書|ちゅういが}き",
+ "descriptionSv": "Lär dig förstå varningar och information om biverkningar när du får ett nytt läkemedel.",
+ "descriptionJa": "{新|あたら}しい{薬|くすり}をもらったとき、{注意書|ちゅういが}きや{副作用|ふくさよう}の{説明|せつめい}が{分|わ}かるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
+  "vardag",
   "hälsa",
   "läkemedel"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.brannskador"
+ ],
  "related": [],
  "recommendedOrder": 800.7104,
  "words": [
@@ -59,114 +61,96 @@
   }
  ],
  "reading": {
-  "titleSv": "Läs bipacksedeln",
+  "titleSv": "Kenji läser bipacksedeln",
   "paragraphs": [
-   "Meis mamma har fått en ny medicin mot allergi. Hon läser bipacksedeln noga. Där står det vilka biverkningar medicinen kan ge.",
-   "Vanliga biverkningar är huvudvärk och dåsighet. Allvarliga biverkningar är sällsynta. Det står också att medicinen kan vara trafikfarlig. – Förr fanns det en röd varningstriangel på sådana förpackningar, säger mamma. Nu måste man läsa själv. Jag kör inte bil i dag.",
-   "Det står också: Observera att medicinen inte ska tas med alkohol. Mamma frågar apotekaren om det finns någon interaktion med hennes andra tabletter. Det gör det inte.",
-   "Mormor tar sömnmedel ibland. Läkaren har sagt att det är beroendeframkallande, och att hon riskerar att få ett beroende om hon tar det varje kväll. Om man slutar för snabbt kan man få abstinens.",
-   "Meis moster har nyss fått barn och ammar. Hon måste använda vissa läkemedel med försiktighet, eftersom medicinen kan gå över i mjölken.",
-   "Om man får en konstig biverkning kan man rapportera den till Läkemedelsverket. Myndigheten samlar in information om alla läkemedel i Sverige."
+   "Kenji har fått en ny medicin mot oro av sin läkare. Hemma läser han bipacksedeln noga. Det första han ser är en röd varningstriangel på förpackningen. Den betyder att medicinen kan vara trafikfarlig.",
+   "Bland biverkningarna står dåsighet. ”Kör inte bil om du känner dig trött”, står det. Kenji har bil och kör till jobbet varje dag. Han bestämmer sig för att ta bussen de första veckorna, så att han inte riskerar en olycka.",
+   "Det står också om interaktion med andra läkemedel. Kenji tar redan en medicin för sin överfunktion i körteln i halsen. Han ringer vårdcentralen och frågar om det går bra att ta båda. – Ja, säger sjuksköterskan, men visa alltid din lista över mediciner när du får något nytt.",
+   "Längre ner läser han att medicinen kan ge beroende om man tar den länge. Om man slutar för snabbt kan man få abstinens, till exempel oro och dålig sömn. Därför ska man alltid prata med läkaren innan man slutar.",
+   "Till sist står det att Läkemedelsverket har godkänt medicinen. Kenji känner sig lugnare. Medicinen är säker, tänker han, men det krävs försiktighet. Han lägger bipacksedeln i lådan, så att han kan läsa den igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad läser mamma noga?",
+    "promptSv": "Vad betyder den röda varningstriangeln på förpackningen?",
     "options": [
-     "Bipacksedeln",
-     "Receptet",
-     "En bok",
-     "Fass på datorn"
+     "Att medicinen är gammal",
+     "Att medicinen är dyr",
+     "Att man ska ta den på morgonen",
+     "Att medicinen kan vara trafikfarlig"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon läser bipacksedeln noga.",
-    "explanationJa": "{添付文書|てんぷぶんしょ}を{読|よ}みます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad betydde den röda varningstriangeln förr?",
-    "options": [
-     "Att medicinen var billig",
-     "Att medicinen kunde vara trafikfarlig",
-     "Att medicinen var för barn",
-     "Att medicinen var gammal"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Förr fanns det en röd varningstriangel på sådana förpackningar …",
-    "explanationJa": "{運転|うんてん}に{危険|きけん}かもしれないという{意味|いみ}でした。"
+    "correctIndex": 3,
+    "explanationSv": "Den betyder att medicinen kan vara trafikfarlig.",
+    "explanationJa": "{運転|うんてん}に{影響|えいきょう}が{出|で}るかもしれない{薬|くすり}だという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Mammas nya medicin passar dåligt med hennes andra tabletter.",
+    "statementSv": "Kenji fortsätter att köra bil till jobbet de första veckorna.",
     "correct": false,
-    "explanationSv": "… om det finns någon interaktion med hennes andra tabletter. Det gör det inte.",
-    "explanationJa": "{飲|の}み{合|あ}わせに{問題|もんだい}はありません。"
+    "explanationSv": "Han bestämmer sig för att ta bussen de första veckorna, så att han inte riskerar en olycka.",
+    "explanationJa": "{最初|さいしょ}の{数週間|すうしゅうかん}はバスで{通勤|つうきん}することにしました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad är en interaktion mellan läkemedel?",
+    "options": [
+     "När två läkemedel påverkar varandra",
+     "När man glömmer att ta medicinen",
+     "När medicinen är för gammal",
+     "När man tar medicinen med mat"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det står också om interaktion med andra läkemedel.",
+    "explanationJa": "{二|ふた}つの{薬|くすり}がお{互|たが}いに{影響|えいきょう}し{合|あ}うことです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad kan hända om man slutar med sömnmedel för snabbt?",
+    "promptSv": "Vad kan hända om man slutar för snabbt med medicinen?",
     "options": [
-     "Man blir trafikfarlig",
-     "Man kan få abstinens",
-     "Man får allergi",
-     "Ingenting"
+     "Man kan få dåsighet.",
+     "Man kan få abstinens.",
+     "Man blir starkare.",
+     "Ingenting händer."
     ],
     "correctIndex": 1,
-    "explanationSv": "Om man slutar för snabbt kan man få abstinens.",
-    "explanationJa": "{禁断症状|きんだんしょうじょう}が{出|で}ることがあります。"
+    "explanationSv": "Om man slutar för snabbt kan man få abstinens, till exempel oro och dålig sömn.",
+    "explanationJa": "{急|きゅう}にやめると{離脱症状|りだつしょうじょう}が{出|で}ることがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Medicin kan påverka bröstmjölk.",
+    "statementSv": "Kenji tänker läsa bipacksedeln igen senare.",
     "correct": true,
-    "explanationSv": "… eftersom medicinen kan gå över i mjölken.",
-    "explanationJa": "{薬|くすり}が{母乳|ぼにゅう}に{移|うつ}ることがあります。"
+    "explanationSv": "Han lägger bipacksedeln i lådan, så att han kan läsa den igen.",
+    "explanationJa": "また{読|よ}めるように、{添付文書|てんぷぶんしょ}を{引|ひ}き{出|だ}しにしまいます。"
    }
   ],
   "factSources": [
    {
-    "text": "Den röda varningstriangeln finns inte längre på svenska läkemedelsförpackningar; i stället står det i bipacksedeln om läkemedlet kan påverka förmågan att köra bil.",
-    "source": "Läkemedelsverket",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Både vårdpersonal och allmänhet kan rapportera misstänkta biverkningar till Läkemedelsverket.",
-    "source": "Läkemedelsverket: rapportera biverkningar",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vissa sömnmedel kan vara beroendeframkallande.",
-    "source": "1177: Sömnmedel",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vissa läkemedel går över i bröstmjölken, så den som ammar ska fråga vården eller apoteket innan hon tar ett nytt läkemedel.",
-    "source": "1177: Läkemedel och amning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "text": "En röd varningstriangel på ett läkemedel betyder att det kan påverka förmågan att köra bil.",
+    "source": "Läkemedelsverket: Varningstriangel",
+    "checked": "2026-12-17",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om biverkningar och varningar.",
+  "scenarioSv": "Ni pratar om mediciner, biverkningar och varningar.",
   "discussionPoints": [
-   "Har du fått biverkningar av en medicin?",
-   "Finns det varningar på medicinförpackningar i Japan?",
-   "Varför får man inte köra bil med vissa mediciner?",
-   "Vem skulle du fråga om interaktioner?"
+   "Brukar du läsa bipacksedeln när du får en ny medicin?",
+   "Vad gör du om du får en biverkning?",
+   "Varför tror du att vissa mediciner är trafikfarliga?",
+   "Hur ser varningar på mediciner ut i Japan?"
   ]
- }
+ },
+ "standard": 2
 }
