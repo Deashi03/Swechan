@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Orsak och följd",
  "titleJa": "{原因|げんいん}と{結果|けっか}",
- "descriptionSv": "Du lär dig att säga varför något händer och vad det leder till, så att du kan skriva om orsaker och följder i en uppsats eller säga dem på ett seminarium.",
- "descriptionJa": "なぜ{何|なに}かが{起|お}こるのか、そしてそれが{何|なに}につながるのかを{言|い}い{表|あらわ}す{言葉|ことば}を{学|まな}びます。レポートで{原因|げんいん}と{結果|けっか}について{書|か}いたり、ゼミで{話|はな}したりできるようになります。",
+ "descriptionSv": "Hur man talar om varför något händer och vad det leder till: att ange en orsak eller ett skäl, att fråga efter anledningen och att beskriva följder och konsekvenser.",
+ "descriptionJa": "なぜ{何|なに}かが{起|お}こるのか、そしてそれが{何|なに}につながるのかを{話|はな}す{方法|ほうほう}を{学|まな}びます。{原因|げんいん}や{理由|りゆう}を{述|の}べること、きっかけを{尋|たず}ねること、そして{結果|けっか}や{影響|えいきょう}を{説明|せつめい}することがわかります。",
  "categoryId": "R08-A07-T02",
  "tags": [
   "studiesvenska",
@@ -13,10 +13,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.teorier-och-modeller"
+  "m.hypotes-och-forutsattning"
  ],
  "related": [],
  "recommendedOrder": 4875,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.orsak.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.konsekvens.1",
    "active": true
-  },
-  {
-   "senseId": "s.leda-till.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medföra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bero-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppstå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.därmed.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Varför är studenterna så trötta?",
+  "titleSv": "Varför är Ali så trött?",
   "paragraphs": [
-   "Kenji läser sitt första år vid universitetet i Uppsala. I kursen ska alla skriva en kort text om ett problem och om dess orsaker. Kenji väljer en fråga som han själv känner till: varför sover så många studenter för lite?",
-   "Först frågar han sina kursare. Sara säger att anledningen ofta är pengar: många arbetar på kvällarna och studerar på dagarna. Ali har ett annat skäl. Han spelar på datorn till sent på natten. Kenji förstår att tröttheten kan bero på flera saker samtidigt.",
-   "Sedan skriver han om följderna. Att sova för lite kan leda till att man inte orkar lyssna på lektionerna. Det medför också att man lättare blir sjuk. En annan konsekvens är att problem uppstår i grupparbeten, när någon inte gör sin del.",
-   "Läraren Karin läser texten och ger honom ett råd: – Håll isär orsak och följd. Skriv först varför något händer och sedan vad som händer efter. Därmed blir texten lättare att följa.",
-   "Kenji skriver om texten. På slutet lägger han till ett eget exempel. När han själv började sova åtta timmar varje natt blev han mindre trött och fick därmed mer gjort."
+   "Ali somnar nästan på lektionen. Karin frågar vad anledningen är. – Jag har jobbat sent tre kvällar i rad, säger Ali. Det är orsaken.",
+   "Ali har ett bra skäl att jobba. Han behöver pengar till hyran. Men det har också följder. Han hinner inte läsa, och han är trött på morgonen.",
+   "– Tänk på konsekvenserna, säger Karin. Om du inte sover, lär du dig mindre. Ali lovar att prata med sin chef. Han vill jobba färre kvällar under kursen. Då får han tid att läsa och sova."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska alla i kursen skriva?",
+    "promptSv": "Vad är orsaken till att Ali är trött?",
     "options": [
-     "En kort text om ett problem och dess orsaker",
-     "Ett mejl till läraren",
-     "En lista med böcker som de har läst",
-     "En text om staden Uppsala"
+     "Han har jobbat sent tre kvällar i rad",
+     "Han har varit sjuk",
+     "Han har läst hela natten",
+     "Han har varit på fest"
     ],
     "correctIndex": 0,
-    "explanationSv": "I kursen ska alla skriva en kort text om ett problem och om dess orsaker.",
-    "explanationJa": "{授業|じゅぎょう}では、{全員|ぜんいん}がある{問題|もんだい}とその{原因|げんいん}について{短|みじか}い{文章|ぶんしょう}を{書|か}きます。"
+    "explanationSv": "– Jag har jobbat sent tre kvällar i rad, säger Ali.",
+    "explanationJa": "アリは3{晩|ばん}{続|つづ}けて{遅|おそ}くまで{働|はたら}きました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sover Ali för lite?",
+    "focus": "detail",
+    "promptSv": "Varför jobbar Ali?",
     "options": [
-     "Han spelar på datorn till sent på natten",
-     "Han arbetar på kvällarna",
-     "Han är ofta sjuk",
-     "Han har för mycket att läsa"
+     "Han behöver pengar till hyran",
+     "Han tycker om sin chef",
+     "Han vill träffa vänner",
+     "Han vill lära sig svenska"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han spelar på datorn till sent på natten.",
-    "explanationJa": "{夜遅|よるおそ}くまでパソコンでゲームをしているからです。"
+    "explanationSv": "Han behöver pengar till hyran.",
+    "explanationJa": "{家賃|やちん}のためにお{金|かね}が{必要|ひつよう}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att tröttheten kan bero på flera saker?",
-    "options": [
-     "Att den kan ha flera orsaker",
-     "Att den kan leda till flera problem",
-     "Att bara några studenter är trötta",
-     "Att den går över snabbt"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Att något beror på något betyder att det är orsaken. Tröttheten kan alltså ha flera orsaker.",
-    "explanationJa": "「bero på」は「〜が{原因|げんいん}である」という{意味|いみ}です。つまり、{疲|つか}れには{原因|げんいん}がいくつもあり{得|え}ます。"
+    "focus": "detail",
+    "statementSv": "Jobbet har inga följder för Ali.",
+    "correct": false,
+    "explanationSv": "Men det har också följder.",
+    "explanationJa": "でも、それには{結果|けっか}もあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Karin tycker att Kenji ska skriva om följderna före orsakerna.",
-    "correct": false,
-    "explanationSv": "Karin säger: ”Skriv först varför något händer och sedan vad som händer efter.”",
-    "explanationJa": "カリンは、まず{原因|げんいん}を、それから{結果|けっか}を{書|か}くように{言|い}っています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji fick mer gjort när han sov mer.",
+    "statementSv": "Ali vill jobba mindre under kursen.",
     "correct": true,
-    "explanationSv": "När han själv började sova åtta timmar varje natt blev han mindre trött och fick därmed mer gjort.",
-    "explanationJa": "{毎晩|まいばん}8{時間|じかん}{眠|ねむ}るようになって、{疲|つか}れが{減|へ}り、それによってより{多|おお}くのことができるようになりました。"
+    "explanationSv": "Han vill jobba färre kvällar under kursen.",
+    "explanationJa": "アリは{講座|こうざ}の{間|あいだ}、{働|はたら}く{夜|よる}を{減|へ}らしたいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om orsaker och följder i studielivet.",
+  "scenarioSv": "Ni pratar om varför man blir trött.",
   "discussionPoints": [
-   "Vad är den vanligaste anledningen till att du blir trött?",
-   "Vilka följder får det när du sover för lite?",
-   "Kan ett litet problem leda till ett stort? Ge ett exempel.",
-   "Vad beror det på att vissa studenter klarar stressen bättre än andra?"
+   "Vilken är den vanligaste orsaken till att du är trött?",
+   "Vad är ett bra skäl att jobba under studierna?",
+   "Vilka konsekvenser får det om man sover för lite?"
   ]
  },
  "standard": 2

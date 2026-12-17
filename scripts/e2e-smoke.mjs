@@ -371,7 +371,7 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.backupVersion === 6 && Array.isArray(backup.data.rewards) && backup.data.cards.length >= 20 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: two ten-word modules; 1.11: rewards)`);
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 6 && Array.isArray(backup.data.rewards) && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
 
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);

@@ -77,6 +77,8 @@ export const StudyPath = z.object({
   lead: z.object({ first: z.number().int().positive(), every: z.number().int().positive() }).optional(),
   /** false: the path is one course of its own (Studiesvenska) instead of Grundkurs, Fortsättning and Fördjupning. */
   courses: z.boolean().optional(),
+  /** Etapp 11c: the number of words in the path's own modules when it is not the usual 10 or 15–20 (Studiesvenska: 5). */
+  moduleWords: z.number().int().positive().optional(),
 });
 export type StudyPath = z.infer<typeof StudyPath>;
 
@@ -127,6 +129,17 @@ export const TrackConfig = z.object({
   }),
 });
 export type TrackConfig = z.infer<typeof TrackConfig>;
+
+/** Etapp 11c: the subjects (R08-A07) whose own modules have another word count than 10 or 15–20, from the paths'
+ *  `moduleWords` (Studiesvenska: 5). The module named as a member of such a path keeps its own count. */
+export function moduleWordsByArea(config: TrackConfig): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const s of config.systems) for (const p of s.paths ?? []) {
+    if (!p.moduleWords) continue;
+    for (const m of p.members) if ('area' in m) out.set(m.area, p.moduleWords);
+  }
+  return out;
+}
 
 /** Generated: the modules of each system in recommended order, each with its track. */
 export const TrackOrderFile = z.object({

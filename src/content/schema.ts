@@ -282,8 +282,13 @@ export const Module = z.object({
   /** Order hint for "Dagens modul" recommendations (lower first). */
   recommendedOrder: z.number(),
   /** 15–20 words per module (shorter modules are less demoralising; decided in 0.3.1). Ten-word modules (two systems,
-   *  docs/TRACKS_PLAN.md) have exactly 10: the new subjects from catalogue v2 are written that way from the start. */
-  words: z.array(ModuleWord).min(10).max(20).refine((w) => w.length === 10 || w.length >= 15, 'En modul har exakt 10 ord (tiomodul) eller 15–20 ord'),
+   *  docs/TRACKS_PLAN.md) have exactly 10: the new subjects from catalogue v2 are written that way from the start.
+   *  Five-word modules (etapp 11c): only in a path with `moduleWords: 5` in tracks/systems.json (Studiesvenska), checked
+   *  in contentValidation.test.ts and `module:validate`. */
+  words: z.array(ModuleWord).min(5).max(20).refine((w) => w.length === 5 || w.length === 10 || w.length >= 15, 'En modul har exakt 5 ord (femordsmodul i Studiesvenska), exakt 10 ord (tiomodul) eller 15–20 ord'),
+  /** Etapp 11c: how many times each word's practice rounds come in step 1 (default 1). The five-word modules of
+   *  Studiesvenska have 2, so that every word comes twice in the module's exercises. */
+  practiceRounds: z.number().int().min(1).max(3).optional(),
   reading: ReadingText,
   conversation: ConversationConfig,
   /**

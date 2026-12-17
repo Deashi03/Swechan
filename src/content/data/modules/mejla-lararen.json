@@ -4,19 +4,20 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Mejla läraren",
  "titleJa": "{先生|せんせい}にメールを{書|か}く",
- "descriptionSv": "Hur man skriver ett kort och artigt mejl till en lärare: hur man säger vad mejlet handlar om, ber om mer tid, förklarar att man inte kunde vara med, skickar med något, svarar på ett besked och avslutar mejlet.",
- "descriptionJa": "{先生|せんせい}に{短|みじか}く{丁寧|ていねい}なメールを{書|か}く{方法|ほうほう}を{学|まな}びます。{用件|ようけん}の{示|しめ}し{方|かた}、{期限|きげん}の{延長|えんちょう}の{頼|たの}み{方|かた}、{欠席|けっせき}の{説明|せつめい}、{添付|てんぷ}、{返事|へんじ}への{答|こた}え{方|かた}、そしてメールの{結|むす}び{方|かた}がわかります。",
- "categoryId": "R08-A07-T04",
+ "descriptionSv": "Hur man skriver till en lärare om det praktiska: om en inlämning, om att bifoga en fil, om en bekräftelse, om frånvaro och om att be om en förlängning.",
+ "descriptionJa": "{実務的|じつむてき}なことについて{先生|せんせい}に{書|か}く{方法|ほうほう}を{学|まな}びます。{提出|ていしゅつ}、ファイルの{添付|てんぷ}、{確認|かくにん}の{連絡|れんらく}、{欠席|けっせき}、そして{期限|きげん}の{延長|えんちょう}を{頼|たの}むことについて{書|か}けるようになります。",
+ "categoryId": "R08-A07-T08",
  "tags": [
   "universitet",
   "undervisning"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.kunskap-och-formaga"
+  "m.insikt-och-forstaelse"
  ],
  "related": [],
  "recommendedOrder": 4895,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.inlämning.1",
@@ -37,109 +38,72 @@
   {
    "senseId": "s.förlängning.1",
    "active": true
-  },
-  {
-   "senseId": "s.komplettering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återkoppling.1",
-   "active": true
-  },
-  {
-   "senseId": "s.angående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.beträffande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vänliga-hälsningar.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett mejl till Karin",
   "paragraphs": [
-   "Kenji har varit sjuk i en vecka och har inte kunnat göra sin uppgift. Han vet att sista dag för inlämning är på fredag. Sara säger att han ska mejla Karin. Så här skriver han:",
-   "”Hej Karin! Jag skriver angående uppgiften om språk och samhälle. Jag har varit sjuk sedan i måndags och har inte kunnat arbeta. Jag bifogar ett papper från läkaren. Kan jag få en veckas förlängning? Beträffande min frånvaro på seminariet i tisdags undrar jag om jag kan göra en komplettering, till exempel en kort text. Vänliga hälsningar, Kenji”",
-   "Samma dag får Kenji svar. Karin ger honom förlängning till nästa fredag. Som komplettering ska han skriva en sida om artikeln från seminariet. Kenji skickar en kort bekräftelse: ”Tack, det gör jag!”",
-   "Två veckor senare får han återkoppling på uppgiften. Karin tycker att texten är bra, men hon vill att han ska ge fler exempel."
+   "Ali har varit sjuk i en vecka. Han har inte hunnit skriva klart sin text, och inlämningen är på fredag. Han bestämmer sig för att mejla Karin.",
+   "Han skriver: Hej Karin! Jag har varit sjuk sedan i måndags. Min frånvaro gör att jag inte hinner skriva klart. Kan jag få en förlängning på tre dagar? Jag bifogar det jag har skrivit hittills.",
+   "Efter en timme får Ali svar. Karin har fått texten och ger honom tre dagar till. Ali är glad för den snabba bekräftelsen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför skriver Kenji till Karin?",
+    "focus": "detail",
+    "promptSv": "Varför har Ali inte skrivit klart?",
     "options": [
-     "Han vill byta grupp",
-     "Han har inte förstått uppgiften",
-     "Han vill ha en ny bok",
-     "Han har varit sjuk och inte kunnat göra uppgiften"
+     "Han har varit sjuk i en vecka",
+     "Han har jobbat mycket",
+     "Han har varit på resa",
+     "Han har glömt uppgiften"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Kenji har varit sjuk i en vecka och har inte kunnat göra sin uppgift.",
-    "explanationJa": "{病気|びょうき}で{課題|かだい}ができなかったからです。"
+    "correctIndex": 0,
+    "explanationSv": "Ali har varit sjuk i en vecka.",
+    "explanationJa": "アリは1{週間|しゅうかん}{病気|びょうき}でした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad bifogar Kenji i mejlet?",
+    "focus": "usage",
+    "promptSv": "Vad ber Ali om?",
     "options": [
-     "Sin uppgift",
-     "Ett papper från läkaren",
-     "En artikel",
-     "En bild"
+     "En förlängning på tre dagar",
+     "En ny uppgift",
+     "En ny lärare",
+     "En ny bok"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Jag bifogar ett papper från läkaren.",
-    "explanationJa": "{医者|いしゃ}の{書類|しょるい}を{添付|てんぷ}しています。"
+    "correctIndex": 0,
+    "explanationSv": "Kan jag få en förlängning på tre dagar?",
+    "explanationJa": "3{日間|みっかかん}の{延長|えんちょう}を{頼|たの}んでいます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder ”beträffande min frånvaro” i mejlet?",
-    "options": [
-     "Efter min frånvaro",
-     "När det gäller min frånvaro",
-     "Utan min frånvaro",
-     "Före min frånvaro"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Beträffande min frånvaro på seminariet i tisdags undrar jag om jag kan göra en komplettering …",
-    "explanationJa": "「{欠席|けっせき}に{関|かん}しては」という{意味|いみ}です。"
+    "focus": "detail",
+    "statementSv": "Ali bifogar det han har skrivit hittills.",
+    "correct": true,
+    "explanationSv": "Jag bifogar det jag har skrivit hittills.",
+    "explanationJa": "{今|いま}までに{書|か}いたものを{添付|てんぷ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji måste lämna in uppgiften på fredag samma vecka.",
-    "correct": false,
-    "explanationSv": "Karin ger honom förlängning till nästa fredag.",
-    "explanationJa": "カリンは{次|つぎ}の{金曜日|きんようび}まで{期限|きげん}を{延|の}ばしてくれます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Karin tycker att Kenjis text kan bli ännu bättre.",
-    "correct": true,
-    "explanationSv": "Karin tycker att texten är bra, men hon vill att han ska ge fler exempel.",
-    "explanationJa": "よい{文章|ぶんしょう}ですが、もっと{例|れい}を{挙|あ}げてほしいと{思|おも}っています。"
+    "statementSv": "Karin svarar efter en vecka.",
+    "correct": false,
+    "explanationSv": "Efter en timme får Ali svar.",
+    "explanationJa": "1{時間|じかん}{後|ご}に{返事|へんじ}が{来|き}ます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man skriver ett mejl till en lärare.",
+  "scenarioSv": "Du ska skriva ett mejl till en lärare.",
   "discussionPoints": [
-   "Hur börjar och slutar du ett mejl till en lärare?",
-   "När är det rätt att be om förlängning?",
-   "Vad skriver du om du inte kan komma till ett seminarium?",
-   "Hur vill du helst få återkoppling på det du har skrivit?"
+   "Hur börjar och slutar man ett mejl till en lärare?",
+   "Hur ber man om en förlängning på ett artigt sätt?",
+   "Vad bifogar du när du lämnar in en uppgift?"
   ]
  },
  "standard": 2

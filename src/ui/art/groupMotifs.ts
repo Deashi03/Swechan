@@ -320,6 +320,11 @@ export const GROUP_MOTIFS: Record<string, Motif> = {
   tg_venn: { parts: [c(23, 32, 16, 'main'), c(41, 32, 16, 'accent'), p('M32 18.8 A16 16 0 0 1 32 45.2 A16 16 0 0 1 32 18.8 Z', 'accent2'), c(23, 32, 16, 'line'), c(41, 32, 16, 'line')] },
   tg_debate: { parts: [p('M10 8 H34 Q38 8 38 12 V26 Q38 30 34 30 H20 L12 38 V30 H10 Q6 30 6 26 V12 Q6 8 10 8 Z', 'main'), p('M16 19 H28 M22 13 V25', 'line'), p('M30 30 H54 Q58 30 58 34 V48 Q58 52 54 52 H52 V60 L44 52 H30 Q26 52 26 48 V34 Q26 30 30 30 Z', 'accent'), p('M36 41 H48', 'line')] },
   tg_classroomboard: { parts: [q(10, 8, 44, 24, 'accent2', 2), p('M16 15 H34 M16 21 H28', 'line'), c(44, 20, 5, 'light'), q(10, 40, 44, 5, 'main', 2), p('M15 45 V56 M49 45 V56', 'line'), p('M20 40 C24 35 29 35 32 37 C35 35 40 35 44 40 Z', 'light'), p('M32 37 V40', 'line')] },
+  // etapp 11c: Studiesvenska i femordsmoduler – varje ämnesgrupp delas i två (högst åtta val per menyskärm)
+  tg_numberedlist: { parts: [q(10, 6, 44, 52, 'light', 3), c(18, 18, 4, 'main'), c(18, 32, 4, 'accent'), c(18, 46, 4, 'accent2'), p('M27 18 H46 M27 32 H42 M27 46 H46', 'line'), p('M44 24 C50 26 50 30 44 32', 'line')] },
+  tg_nestedframe: { parts: [q(6, 6, 52, 52, 'light', 6), q(14, 14, 36, 36, 'main', 4), c(32, 32, 9, 'accent'), p('M32 6 V14 M32 50 V58 M6 32 H14 M50 32 H58', 'line'), c(32, 32, 3, 'accent2')] },
+  tg_chartcheck: { parts: [p('M8 54 H56 M8 54 V8', 'line'), q(14, 36, 8, 18, 'main', 1), q(26, 26, 8, 28, 'accent', 1), q(38, 16, 8, 38, 'accent2', 1), c(48, 14, 8, 'light'), p('M44 14 L47 17 L53 10', 'line')] },
+  tg_bookbulb: { parts: [p('M6 30 C16 26 26 28 32 32 C38 28 48 26 58 30 V56 C48 52 38 54 32 58 C26 54 16 52 6 56 Z', 'main'), p('M32 32 V58', 'line'), c(32, 14, 8, 'accent2'), q(29, 22, 6, 4, 'accent', 1), p('M20 8 L23 11 M44 8 L41 11 M18 18 H22 M42 18 H46', 'line')] },
   // ── etapp 6: ämnesgrupper för Grundkursens tiomoduler där de ordinarie grupperna var fulla ──
   tg_courthouse: { parts: [p('M8 22 L32 8 L56 22 Z', 'accent'), c(32, 16, 3, 'light'), q(10, 22, 44, 4, 'main', 1), q(14, 28, 5, 20, 'light', 1), q(24, 28, 5, 20, 'light', 1), q(35, 28, 5, 20, 'light', 1), q(45, 28, 5, 20, 'light', 1), q(8, 48, 48, 6, 'main', 1)] },
   tg_satchel: { parts: [p('M24 20 C24 10 40 10 40 20', 'line'), q(10, 20, 44, 34, 'main', 6), p('M10 28 C10 18 54 18 54 28 V36 H10 Z', 'accent'), q(28, 32, 8, 7, 'accent2', 1), p('M16 44 H48', 'line')] },
@@ -429,7 +434,7 @@ export const GROUP_MOTIF: Record<string, string> = {
   'R08-A04-T01': 'tg_dumbbell', 'R08-A04-T02': 'tg_stopwatch', 'R08-A04-T03': 'tg_hoop', 'R08-A04-T04': 'tg_boxingglove', 'R08-A04-T05': 'tg_skis', 'R08-A04-T06': 'tg_whistle',
   'R08-A05-T01': 'tg_boardgame', 'R08-A05-T02': 'tg_gamepad', 'R08-A05-T03': 'tg_scissorscraft', 'R08-A05-T04': 'tg_stamp2', 'R08-A05-T05': 'tg_chefhat', 'R08-A05-T06': 'tg_bunting',
   'R08-A06-T01': 'tg_campfire', 'R08-A06-T02': 'tg_landscapemix', 'R08-A06-T03': 'tg_landmark', 'R08-A06-T04': 'tg_routemap', 'R08-A06-T05': 'tg_balloon', 'R08-A06-T06': 'tg_passport',
-  'R08-A07-T01': 'tg_describebubble', 'R08-A07-T02': 'tg_venn', 'R08-A07-T03': 'tg_debate', 'R08-A07-T04': 'tg_classroomboard',
+  'R08-A07-T01': 'tg_describebubble', 'R08-A07-T02': 'tg_venn', 'R08-A07-T03': 'tg_debate', 'R08-A07-T04': 'tg_classroomboard', 'R08-A07-T05': 'tg_numberedlist', 'R08-A07-T06': 'tg_nestedframe', 'R08-A07-T07': 'tg_chartcheck', 'R08-A07-T08': 'tg_bookbulb',
   // etapp 7
   'R02-A07-T01': 'tg_hanghello', 'R02-A07-T02': 'tg_smallwords', 'R02-A07-T03': 'tg_reactface', 'R02-A07-T04': 'tg_amplify', 'R02-A07-T05': 'tg_slangchat', 'R02-A07-T06': 'tg_studentcap', 'R02-A07-T07': 'tg_fikaparty',
   'R02-A08-T01': 'tg_bridgeblocks', 'R02-A08-T02': 'tg_nuanceslider', 'R02-A08-T03': 'tg_clockdoc',

@@ -1,6 +1,6 @@
 {
  "id": "m.metamorfos-och-livscykler",
- "contentVersion": 11,
+ "contentVersion": 12,
  "updatedAt": "2026-12-17",
  "titleSv": "Metamorfos och livscykler",
  "titleJa": "{変態|へんたい}とライフサイクル",
@@ -63,11 +63,11 @@
  "reading": {
   "titleSv": "Från ägg till fjäril",
   "paragraphs": [
-   "Klass 9B har ett projekt om insekternas livscykel. Läraren Johan har några larver i en låda med nät. Johan förklarar att många insekter går igenom fyra stadier: ägg, larv, puppa och fullbildad insekt. Det kallas fullständig förvandling.",
-   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten larv ut. Larverna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig.",
-   "I puppan byggs larvens kropp om till en fjäril. Den här stora förändringen kallas metamorfos. Efter ett par veckor kommer en fullbildad fjäril ut.",
-   "Men alla insekter blir inte puppor. Gräshoppor och trollsländor har ofullständig förvandling. Ur ägget kommer en nymf som liknar en liten vuxen insekt utan vingar. Nymfen ömsar skinn flera gånger innan den blir fullbildad. Trollsländans nymfer lever i vatten, ofta i ett år eller längre.",
-   "Skalbaggar har också fullständig förvandling. Hos ollonborren lever larverna tre eller fyra år i jorden innan de förpuppar sig. Ekoxen, Sveriges största skalbagge, är larv ännu längre, i gamla döda ekar. Hos lysmasken äter larverna sniglar, och de vuxna honorna lyser i gräset på natten under sommaren.",
+   "Klass 9B har ett projekt om insekternas livscykel. Läraren Johan har några fjärilsungar i en låda med nät. Johan förklarar att många insekter går igenom fyra stadier: ägg, unge, ett stilla stadium i ett hårt skal och fullbildad insekt. Det kallas fullständig förvandling.",
+   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten unge ut. Ungarna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig.",
+   "I skalet byggs ungens kropp om till en fjäril. Det är en mycket stor förändring. Efter ett par veckor kommer en fullbildad fjäril ut.",
+   "Men alla insekter förpuppar sig inte. Gräshoppor och trollsländor har ofullständig förvandling. Ur ägget kommer en nymf som liknar en liten vuxen insekt utan vingar. Nymfen ömsar skinn flera gånger innan den blir fullbildad. Trollsländans nymfer lever i vatten, ofta i ett år eller längre.",
+   "Skalbaggar har också fullständig förvandling. Hos ollonborren lever ungarna tre eller fyra år i jorden innan de förpuppar sig. Ekoxen, Sveriges största skalbagge, lever som unge ännu längre, i gamla döda ekar. Hos lysmasken äter ungarna sniglar, och de vuxna honorna lyser i gräset på natten under sommaren.",
    "Flugor har samma slags förvandling. Dagsländan lever däremot länge i vattnet som nymf, men den vuxna dagsländan lever bara några timmar eller dagar. – Varje art har sin egen livscykel, säger Johan."
   ],
   "questions": [
@@ -77,20 +77,20 @@
     "focus": "detail",
     "promptSv": "Vilka är de fyra stadierna i en fullständig förvandling?",
     "options": [
-     "Ägg, nymf, puppa och larv",
-     "Larv, nymf, kokong och ägg",
-     "Ägg, larv, nymf och fjäril",
-     "Ägg, larv, puppa och fullbildad insekt"
+     "Ägg, nymf, stilla stadium och unge",
+     "Unge, nymf, kokong och ägg",
+     "Ägg, unge, nymf och fjäril",
+     "Ägg, unge, stilla stadium i ett skal och fullbildad insekt"
     ],
     "correctIndex": 3,
-    "explanationSv": "… ägg, larv, puppa och fullbildad insekt. Det kallas fullständig förvandling.",
-    "explanationJa": "{卵|たまご}、{幼虫|ようちゅう}、さなぎ、{成虫|せいちゅう}です。"
+    "explanationSv": "… ägg, unge, ett stilla stadium i ett hårt skal och fullbildad insekt. Det kallas fullständig förvandling.",
+    "explanationJa": "{卵|たまご}、{幼虫|ようちゅう}、{硬|かた}い{殻|から}の{中|なか}でじっとしている{段階|だんかい}、{成虫|せいちゅう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gör larverna innan de förpuppar sig?",
+    "promptSv": "Vad gör ungarna innan de förpuppar sig?",
     "options": [
      "De lägger ägg",
      "De får vingar",
@@ -120,9 +120,9 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Gräshoppor blir puppor.",
+    "statementSv": "Gräshoppor förpuppar sig.",
     "correct": false,
-    "explanationSv": "Men alla insekter blir inte puppor. Gräshoppor och trollsländor har ofullständig förvandling.",
+    "explanationSv": "Men alla insekter förpuppar sig inte. Gräshoppor och trollsländor har ofullständig förvandling.",
     "explanationJa": "バッタはさなぎになりません。"
    },
    {
@@ -131,7 +131,7 @@
     "focus": "inference",
     "statementSv": "Ekoxen behöver gamla döda ekar för att kunna leva.",
     "correct": true,
-    "explanationSv": "Ekoxen, Sveriges största skalbagge, är larv ännu längre, i gamla döda ekar.",
+    "explanationSv": "Ekoxen, Sveriges största skalbagge, lever som unge ännu längre, i gamla döda ekar.",
     "explanationJa": "ヨーロッパミヤマクワガタの{幼虫|ようちゅう}は{古|ふる}い{枯|か}れたオークの{木|き}の{中|なか}で{育|そだ}つので、そうした{木|き}がないと{生|い}きられません。"
    }
   ],

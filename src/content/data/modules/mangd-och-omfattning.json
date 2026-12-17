@@ -3,9 +3,9 @@
  "contentVersion": 1,
  "updatedAt": "2026-12-12",
  "titleSv": "Mängd och omfattning",
- "titleJa": "{量|りょう}と{範囲|はんい}",
- "descriptionSv": "Hur man i en akademisk text säger hur mycket, hur stor del och hur långt något gäller: med procent, med uttryck för grad och med ord som begränsar.",
- "descriptionJa": "{学術的|がくじゅつてき}な{文章|ぶんしょう}で、どのくらいの{量|りょう}か、どのくらいの{割合|わりあい}か、どの{程度|ていど}{当|あ}てはまるかを{言|い}う{方法|ほうほう}を{学|まな}びます：パーセント、{程度|ていど}を{表|あらわ}す{表現|ひょうげん}、{範囲|はんい}を{限|かぎ}る{言葉|ことば}。",
+ "titleJa": "{量|りょう}と{規模|きぼ}",
+ "descriptionSv": "Hur man talar om hur mycket och hur stort något är: att ange en andel, att säga i vilken grad något gäller och att beskriva något som ökar eller är begränsat.",
+ "descriptionJa": "どのくらいの{量|りょう}か、どのくらいの{大|おお}きさかを{話|はな}す{方法|ほうほう}を{学|まな}びます。{割合|わりあい}を{言|い}うこと、どの{程度|ていど}{当|あ}てはまるかを{言|い}うこと、そして{増|ふ}えたものや{限|かぎ}られたものを{説明|せつめい}することがわかります。",
  "categoryId": "R08-A07-T01",
  "tags": [
   "studier",
@@ -13,10 +13,11 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.exempel-och-precisering"
+  "m.konkret-och-allmant"
  ],
  "related": [],
  "recommendedOrder": 4871,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.andel.2",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.omfattande.1",
    "active": true
-  },
-  {
-   "senseId": "s.utsträckning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ytterligare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.relativt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.endast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.enbart.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Studenter som arbetar",
   "paragraphs": [
-   "Karin har gett gruppen en artikel om studenter som arbetar. Artikeln bygger på svar från 3 000 studenter, så den är relativt omfattande.",
-   "Enligt artikeln har en stor andel av studenterna ett jobb, nästan 60 procent. Andelen har blivit större de senaste tio åren. Den ökade andelen kan bero på att det har blivit dyrt att bo i en stor stad.",
-   "Men i vilken utsträckning påverkar jobbet studenternas resultat? Det beror på hur mycket man arbetar. Den som arbetar endast några timmar i veckan klarar sig lika bra som andra. Den som arbetar mer än 20 timmar får i hög grad sämre resultat.",
-   "Kenji har själv ett jobb i en affär, men hans tid är begränsad. – Jag arbetar enbart på lördagar, säger han. Sara arbetar mer, 15 timmar i veckan, och hon tycker att det är svårt att hinna läsa.",
-   "– Vi behöver ytterligare siffror, säger Ali. Hur många studenter har ett jobb som har med deras ämne att göra? Gruppen bestämmer sig för att fråga Karin."
+   "Sara läser en lång text i tidningen om studenter i Sverige. Andelen studenter som också arbetar är nästan 60 procent. Många har ett jobb på kvällen eller på helgen.",
+   "Texten är omfattande. Den visar att arbetet i hög grad påverkar hur mycket studenterna lär sig. Den som arbetar mycket har begränsad tid för att läsa och sova.",
+   "Samtidigt finns det en ökad oro för pengar bland unga. – Jag förstår det, säger Sara. Det är dyrt att bo i en stor stad. Men hon vill inte arbeta för mycket under terminen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många studenter svarade på frågorna i artikeln?",
+    "promptSv": "Hur stor är andelen studenter som arbetar?",
     "options": [
-     "60",
-     "300",
-     "3 000",
-     "20"
+     "Nästan 60 procent",
+     "Nästan 10 procent",
+     "Nästan 90 procent",
+     "Hälften"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Artikeln bygger på svar från 3 000 studenter.",
-    "explanationJa": "3000{人|にん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Andelen studenter som också arbetar är nästan 60 procent.",
+    "explanationJa": "{勉強|べんきょう}しながら{働|はたら}く{学生|がくせい}の{割合|わりあい}は60パーセント{近|ちか}くです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kan andelen studenter som arbetar ha ökat?",
+    "focus": "usage",
+    "promptSv": "Vad har den som arbetar mycket?",
     "options": [
-     "Kurserna har blivit lättare",
-     "Fler studenter vill ha en bil",
-     "Det finns fler jobb i affärer",
-     "Det har blivit dyrt att bo i en stor stad"
+     "Begränsad tid för att läsa och sova",
+     "Mer tid för att läsa",
+     "Ett nytt rum",
+     "Fler kurser"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Den ökade andelen kan bero på att det har blivit dyrt att bo i en stor stad.",
-    "explanationJa": "{大|おお}きな{町|まち}に{住|す}むのが{高|たか}くなったからかもしれません。"
+    "correctIndex": 0,
+    "explanationSv": "Den som arbetar mycket har begränsad tid för att läsa och sova.",
+    "explanationJa": "たくさん{働|はたら}く{人|ひと}は、{読|よ}んだり{寝|ね}たりする{時間|じかん}が{限|かぎ}られています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vilka studenter får i hög grad sämre resultat?",
-    "options": [
-     "De som arbetar några timmar i veckan",
-     "De som inte arbetar alls",
-     "De som arbetar på lördagar",
-     "De som arbetar mer än 20 timmar i veckan"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Den som arbetar mer än 20 timmar får i hög grad sämre resultat.",
-    "explanationJa": "{週|しゅう}に20{時間|じかん}{以上|いじょう}{働|はたら}く{学生|がくせい}です。"
+    "focus": "detail",
+    "statementSv": "Texten i tidningen är kort.",
+    "correct": false,
+    "explanationSv": "Texten är omfattande.",
+    "explanationJa": "その{記事|きじ}は{大|おお}がかりなものです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji arbetar på lördagar och söndagar.",
-    "correct": false,
-    "explanationSv": "Jag arbetar enbart på lördagar, säger han.",
-    "explanationJa": "ケンジは{土曜日|どようび}だけ{働|はたら}いています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Gruppen tycker att artikeln inte säger allt de vill veta.",
+    "statementSv": "Unga oroar sig mer för pengar än förut.",
     "correct": true,
-    "explanationSv": "Vi behöver ytterligare siffror, säger Ali.",
-    "explanationJa": "もっと{数字|すうじ}が{必要|ひつよう}だと{言|い}っています。"
+    "explanationSv": "Samtidigt finns det en ökad oro för pengar bland unga.",
+    "explanationJa": "{若|わか}い{人|ひと}たちの{間|あいだ}で、お{金|かね}への{心配|しんぱい}が{増|ふ}えています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om studier, arbete och tid.",
+  "scenarioSv": "Ni pratar om studier och arbete.",
   "discussionPoints": [
-   "Hur stor andel av din tid går till studier, arbete och fritid?",
-   "Är det bra att arbeta vid sidan av studierna? I vilken utsträckning?",
-   "Vad är relativt billigt och vad är dyrt i din stad?",
-   "Vad skulle du göra om du hade ytterligare två timmar varje dag?"
+   "Hur stor andel av dina vänner arbetar vid sidan av studierna?",
+   "Har du begränsad tid för något du vill göra?",
+   "Påverkar ett jobb studierna i hög grad, tycker du?"
   ]
  },
  "standard": 2

@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Grupparbetet",
  "titleJa": "グループワーク",
- "descriptionSv": "Hur man planerar och genomför ett grupparbete: hur man delar upp arbetet, bestämmer vem som gör vad och när, kommer överens om regler, löser problem som dyker upp och sätter ihop allt till slut.",
- "descriptionJa": "グループワークを{計画|けいかく}し{実行|じっこう}する{方法|ほうほう}を{学|まな}びます。{作業|さぎょう}の{分|わ}け{方|かた}、だれがいつ{何|なに}をするかの{決|き}め{方|かた}、ルールの{取|と}り{決|き}め、{途中|とちゅう}で{起|お}きた{問題|もんだい}への{対処|たいしょ}、そして{最後|さいご}にすべてをまとめる{言|い}い{方|かた}がわかります。",
+ "descriptionSv": "Hur man planerar ett grupparbete: att börja ett samarbete, att göra en tidsplan, att dela upp arbetet i delmoment och att säga vem som ansvarar för vad.",
+ "descriptionJa": "グループワークを{計画|けいかく}する{方法|ほうほう}を{学|まな}びます。{協力|きょうりょく}を{始|はじ}めること、スケジュールを{作|つく}ること、{作業|さぎょう}を{段階|だんかい}に{分|わ}けること、そしてだれが{何|なに}を{担当|たんとう}するかを{言|い}うことがわかります。",
  "categoryId": "R08-A07-T04",
  "tags": [
   "universitet",
@@ -13,10 +13,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.seminariet"
+  "m.invanda-och-reflektera"
  ],
  "related": [],
  "recommendedOrder": 4892,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.grupparbete.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.ansvara.1",
    "active": true
-  },
-  {
-   "senseId": "s.samordna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överenskommelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.organisation.2",
-   "active": true
-  },
-  {
-   "senseId": "s.hantera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sammanställa.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Fyra personer och en uppgift",
   "paragraphs": [
-   "Kenji, Sara, Ali och Maja har fått ett grupparbete. De ska göra en liten undersökning om hur studenter i Uppsala tar sig till universitetet. Arbetet ska vara klart om tre veckor.",
-   "På det första mötet gör de en tidsplan. De delar upp arbetet i fyra delmoment: frågor, svar, analys och text. Varje person ansvarar för ett delmoment. Sara samordnar arbetet och ser till att alla vet vad de ska göra.",
-   "De gör också en överenskommelse: alla ska svara på mejl inom en dag, och man säger till direkt om man inte hinner. – Bra organisation gör ett samarbete lättare, säger Ali.",
-   "Efter en vecka blir Maja sjuk. Hur ska de hantera det? De bestämmer att Kenji och Ali tar hennes del tillsammans.",
-   "Till slut sammanställer Kenji alla svar i ett diagram, och Sara skriver texten. Gruppen är klar en dag innan arbetet ska lämnas in."
+   "Kenji, Sara, Ali och Johan ska göra ett grupparbete om bussarna i Uppsala. De har fyra veckor på sig och träffas första gången i ett tyst rum på universitetet.",
+   "Först gör de en tidsplan. De delar arbetet i fyra delmoment: läsa, fråga folk, skriva och visa. Varje person ansvarar för ett delmoment. Kenji tar frågorna, eftersom han tycker om att prata med folk.",
+   "– Ett bra samarbete börjar med en tydlig plan, säger Sara. Alla skriver in tiderna i sina telefoner. Johan lovar att skicka ett mejl med planen till alla. Nu kan arbetet börja."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör gruppen på det första mötet?",
+    "promptSv": "Vad handlar grupparbetet om?",
     "options": [
-     "Ett diagram",
-     "En undersökning i stan",
-     "En lista med böcker",
-     "En tidsplan"
+     "Bussarna i Uppsala",
+     "Maten i Uppsala",
+     "Universitetets historia",
+     "Svenska fester"
     ],
-    "correctIndex": 3,
-    "explanationSv": "På det första mötet gör de en tidsplan.",
-    "explanationJa": "{最初|さいしょ}の{会議|かいぎ}でスケジュールを{作|つく}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Kenji, Sara, Ali och Johan ska göra ett grupparbete om bussarna i Uppsala.",
+    "explanationJa": "ウプサラのバスについてのグループワークです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad gör Sara när hon samordnar arbetet?",
+    "focus": "detail",
+    "promptSv": "Hur många delmoment har arbetet?",
     "options": [
-     "Hon gör hela arbetet själv",
-     "Hon ser till att alla vet vad de ska göra",
-     "Hon skriver alla frågor",
-     "Hon pratar med läraren"
+     "Fyra",
+     "Två",
+     "Tre",
+     "Sex"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Sara samordnar arbetet och ser till att alla vet vad de ska göra.",
-    "explanationJa": "サラは、{全員|ぜんいん}が{自分|じぶん}のすることをわかっているように{調整|ちょうせい}します。"
+    "correctIndex": 0,
+    "explanationSv": "De delar arbetet i fyra delmoment: läsa, fråga folk, skriva och visa.",
+    "explanationJa": "{作業|さぎょう}を{四|よっ}つの{段階|だんかい}に{分|わ}けます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad är gruppens överenskommelse?",
-    "options": [
-     "Alla ska träffas varje dag",
-     "Alla ska svara på mejl inom en dag",
-     "Kenji ska skriva hela texten",
-     "Alla ska arbeta hemma"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… alla ska svara på mejl inom en dag, och man säger till direkt om man inte hinner.",
-    "explanationJa": "{全員|ぜんいん}が1{日|にち}{以内|いない}にメールに{返事|へんじ}をすると{決|き}めました。"
+    "statementSv": "Kenji ansvarar för frågorna.",
+    "correct": true,
+    "explanationSv": "Kenji tar frågorna, eftersom han tycker om att prata med folk.",
+    "explanationJa": "ケンジは{質問|しつもん}を{担当|たんとう}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "När Maja blir sjuk tar Kenji och Ali hennes del.",
-    "correct": true,
-    "explanationSv": "De bestämmer att Kenji och Ali tar hennes del tillsammans.",
-    "explanationJa": "ケンジとアリがいっしょにマヤの{分|ぶん}を{引|ひ}き{受|う}けます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Gruppen blir klar för sent.",
+    "statementSv": "Sara tycker att planen inte är viktig.",
     "correct": false,
-    "explanationSv": "Gruppen är klar en dag innan arbetet ska lämnas in.",
-    "explanationJa": "{提出|ていしゅつ}の1{日|にち}{前|まえ}に{終|お}わっています。"
+    "explanationSv": "– Ett bra samarbete börjar med en tydlig plan, säger Sara.",
+    "explanationJa": "よい{協力|きょうりょく}ははっきりした{計画|けいかく}から{始|はじ}まります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur det är att arbeta i grupp.",
+  "scenarioSv": "Ni planerar ett grupparbete tillsammans.",
   "discussionPoints": [
-   "Vad är svårt med ett grupparbete?",
-   "Vill du hellre samordna arbetet eller ansvara för ett delmoment?",
-   "Vilken överenskommelse är bra att göra i en grupp?",
-   "Hur kan en grupp hantera det om någon inte gör sin del?"
+   "Hur gör man en bra tidsplan?",
+   "Vilket delmoment vill du helst ansvara för?",
+   "Vad är viktigt för ett bra samarbete?"
   ]
  },
  "standard": 2

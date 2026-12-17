@@ -1,22 +1,23 @@
 {
  "id": "m.ordning-i-en-text",
- "contentVersion": 1,
- "updatedAt": "2026-12-12",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ordning i en text",
  "titleJa": "{文章|ぶんしょう}の{順序|じゅんじょ}",
- "descriptionSv": "Hur man visar ordningen i en text: hur man börjar, går vidare och slutar, sammanfattar och visar till andra delar av samma text.",
- "descriptionJa": "{文章|ぶんしょう}の{順序|じゅんじょ}を{示|しめ}す{方法|ほうほう}を{学|まな}びます：どう{始|はじ}め、どう{進|すす}め、どう{終|お}えるか、どうまとめるか、{同|おな}じ{文章|ぶんしょう}のほかの{部分|ぶぶん}をどう{指|さ}すか。",
- "categoryId": "R08-A07-T01",
+ "descriptionSv": "Hur man visar ordningen i en text eller ett tal: vad som kommer i början, vad som följer efter och hur man avslutar och sammanfattar.",
+ "descriptionJa": "{文章|ぶんしょう}やスピーチの{順序|じゅんじょ}を{示|しめ}す{方法|ほうほう}を{学|まな}びます。{最初|さいしょ}に{何|なに}が{来|く}るか、そのあとに{何|なに}が{続|つづ}くか、そしてどのように{締|し}めくくり、まとめるかがわかります。",
+ "categoryId": "R08-A07-T05",
  "tags": [
   "studier",
   "språk"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.mangd-och-omfattning"
+  "m.i-viss-utstrackning"
  ],
  "related": [],
  "recommendedOrder": 4872,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.därefter.1",
@@ -24,18 +25,6 @@
   },
   {
    "senseId": "s.slutligen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.följande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.föregående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nuvarande.1",
    "active": true
   },
   {
@@ -49,98 +38,72 @@
   {
    "senseId": "s.sammanfattningsvis.1",
    "active": true
-  },
-  {
-   "senseId": "s.ovan-adverb.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nedan.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En text med tydlig ordning",
+  "titleSv": "Ett tal på fem minuter",
   "paragraphs": [
-   "Kenji ska skriva en kort text om sin nuvarande stad, Uppsala. Karin har skickat ett mejl till honom. ”Läs mina råd nedan innan du börjar”, skriver hon.",
-   "”Inledningsvis skriver du vilken fråga texten ska svara på. Därefter kommer de olika delarna. Varje del ska bygga på den föregående, så att man kan följa med hela vägen.”",
-   "”Slutligen kommer den sista delen. Avslutningsvis kan du ge en egen tanke om framtiden. Men om du skriver sammanfattningsvis, ska det som kommer efter vara kort och bara säga det viktigaste.”",
-   "Kenji börjar skriva: ”Min nuvarande stad är Uppsala. I texten svarar jag på följande fråga: varför trivs så många studenter här?” Sedan skriver han om parker, cyklar och billig mat. Han skriver också om vintern, när det är kallt och mörkt.",
-   "Till sist skriver han: ”Sammanfattningsvis är Uppsala en bra stad för studenter, av de orsaker som jag har gett ovan.” Karin svarar samma dag: – Bra! Nu har texten en tydlig ordning."
+   "Kenji ska hålla ett kort tal om Japan inför klassen. Han planerar talet noga. Inledningsvis vill han berätta var han kommer ifrån. Därefter ska han visa några bilder från sin stad.",
+   "Slutligen vill han säga något om skolan i Japan. Men Karin säger att det saknas ett slut. – Avslutningsvis måste du säga det viktigaste en gång till, säger hon.",
+   "Kenji skriver en sista mening: Sammanfattningsvis är Japan och Sverige olika, men människorna är lika snälla. Nu är talet klart, och han känner sig lugn."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska Kenji skriva om?",
+    "promptSv": "Vad vill Kenji göra inledningsvis?",
     "options": [
-     "Sin familj i Japan",
-     "En bok han har läst",
-     "Sitt första jobb",
-     "Sin nuvarande stad"
+     "Berätta var han kommer ifrån",
+     "Visa bilder",
+     "Tala om skolan",
+     "Ställa frågor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Kenji ska skriva en kort text om sin nuvarande stad, Uppsala.",
-    "explanationJa": "{今|いま}{住|す}んでいる{町|まち}、ウプサラについて{書|か}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Inledningsvis vill han berätta var han kommer ifrån.",
+    "explanationJa": "はじめに、どこから{来|き}たかを{話|はな}したいと{思|おも}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad ska komma inledningsvis i texten?",
+    "focus": "detail",
+    "promptSv": "Vad ska han göra därefter?",
     "options": [
-     "En egen tanke om framtiden",
-     "Det viktigaste av hela texten, kort",
-     "Orsakerna till att studenter trivs",
-     "Vilken fråga texten ska svara på"
+     "Visa några bilder från sin stad",
+     "Läsa en bok",
+     "Sjunga en sång",
+     "Avsluta talet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Inledningsvis skriver du vilken fråga texten ska svara på.",
-    "explanationJa": "{文章|ぶんしょう}が{答|こた}える{問|と}いを{最初|さいしょ}に{書|か}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Därefter ska han visa några bilder från sin stad.",
+    "explanationJa": "そのあとで、{自分|じぶん}の{町|まち}の{写真|しゃしん}を{見|み}せます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad ska komma efter ordet sammanfattningsvis?",
-    "options": [
-     "En ny fråga",
-     "Många nya exempel",
-     "Det viktigaste, kort",
-     "En lista med alla delar"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… ska det som kommer efter vara kort och bara säga det viktigaste.",
-    "explanationJa": "{短|みじか}く、いちばん{大切|たいせつ}なことだけを{書|か}きます。"
+    "statementSv": "Karin tycker att talet behöver ett slut.",
+    "correct": true,
+    "explanationSv": "Men Karin säger att det saknas ett slut.",
+    "explanationJa": "カリンは、{終|お}わりの{部分|ぶぶん}がないと{言|い}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji skriver bland annat om parker och cyklar.",
-    "correct": true,
-    "explanationSv": "Sedan skriver han om parker, cyklar och billig mat.",
-    "explanationJa": "{公園|こうえん}や{自転車|じてんしゃ}について{書|か}いています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Karin är inte nöjd med Kenjis text.",
+    "statementSv": "I den sista meningen säger Kenji att människorna i länderna är olika.",
     "correct": false,
-    "explanationSv": "Bra! Nu har texten en tydlig ordning.",
-    "explanationJa": "カリンは「よくできた」と{言|い}っています。"
+    "explanationSv": "Sammanfattningsvis är Japan och Sverige olika, men människorna är lika snälla.",
+    "explanationJa": "{国|くに}は{違|ちが}っても、{人|ひと}は{同|おな}じように{親切|しんせつ}だと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni berättar för varandra om en dag eller en resa i rätt ordning.",
+  "scenarioSv": "Du ska planera ett kort tal om ditt hemland.",
   "discussionPoints": [
-   "Berätta om din morgon. Vad gör du först, därefter och slutligen?",
-   "Vad tycker du om din nuvarande stad?",
-   "Hur börjar du en text eller ett tal på ditt eget språk?",
-   "Sammanfattningsvis: vad är det viktigaste du har lärt dig den här veckan?"
+   "Vad vill du säga inledningsvis?",
+   "Vad kommer därefter, och vad säger du slutligen?",
+   "Hur skulle du avsluta talet med en mening som börjar med ”sammanfattningsvis”?"
   ]
  },
  "standard": 2
