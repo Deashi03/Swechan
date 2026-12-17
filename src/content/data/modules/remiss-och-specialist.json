@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.remiss-och-specialist",
  "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-17",
  "titleSv": "Remiss och specialist",
  "titleJa": "{紹介状|しょうかいじょう}と{専門医|せんもんい}",
  "descriptionSv": "Lär dig hur man kommer vidare till rätt specialist i vården, vem som gör vad och hur länge man kan behöva vänta.",
@@ -14,7 +13,9 @@
   "vårdbesök"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hlr-och-livraddning"
+ ],
  "related": [],
  "recommendedOrder": 800.6112,
  "words": [
@@ -62,12 +63,12 @@
  "reading": {
   "titleSv": "Vidare till en specialist",
   "paragraphs": [
-   "Läkaren på vårdcentralen kan inte hjälpa Sara med hennes eksem. – Du behöver träffa en specialist, säger han. Jag skriver en remiss till en hudläkare.",
+   "Läkaren på vårdcentralen kan inte hjälpa Sara med hennes torra, röda hud som kliar. – Du behöver träffa en specialist, säger han. Jag skriver en remiss till en hudläkare.",
    "Saras pappa har ont i knät efter en skada. Han blir remitterad till en fysioterapeut som ger honom övningar att göra hemma.",
    "Saras lillebror hör dåligt och ska till en öronläkare. Han har också svårt att säga vissa ljud, så han träffar en logoped varje vecka.",
    "Saras moster är gravid. Hon träffar en barnmorska på en mottagning för gravida, och en gynekolog på sjukhuset. När bebisen kommer får den träffa en barnläkare.",
-   "Sara själv har mått dåligt i skolan och har pratat med skolans kurator. Kuratorn tyckte att hon skulle träffa en psykolog också.",
-   "Det är lång vårdkö till hudläkaren. – Men enligt vårdgarantin ska du få en tid inom 90 dagar, säger mamma. Specialistläkaren ringer redan efter fem veckor."
+   "Sara själv har mått dåligt i skolan och har pratat med skolans kurator. Kuratorn tyckte att hon skulle träffa en terapeut också.",
+   "Det är lång väntetid till hudläkaren. – Men enligt vårdgarantin ska du få en tid inom 90 dagar, säger mamma. Specialistläkaren ringer redan efter fem veckor."
   ],
   "questions": [
    {
@@ -83,22 +84,22 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Jag skriver en remiss till en hudläkare.",
-    "explanationJa": "{皮膚科医|ひふかい}です。"
+    "explanationJa": "{医者|いしゃ}は{皮膚科医|ひふかい}への{紹介状|しょうかいじょう}を{書|か}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vem hjälper pappa med knät?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att pappa blir remitterad till en fysioterapeut?",
     "options": [
-     "En gynekolog",
-     "En fysioterapeut",
-     "En kurator",
-     "En barnmorska"
+     "Han får välja själv",
+     "Han måste betala mer",
+     "Läkaren skickar honom vidare dit",
+     "Han får vänta ett år"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Han blir remitterad till en fysioterapeut …",
-    "explanationJa": "{理学療法士|りがくりょうほうし}です。"
+    "correctIndex": 2,
+    "explanationSv": "Han blir remitterad till en fysioterapeut som ger honom övningar att göra hemma.",
+    "explanationJa": "「remittera」は、{医者|いしゃ}が{患者|かんじゃ}をほかの{専門家|せんもんか}に{紹介|しょうかい}することです。"
    },
    {
     "kind": "truefalse",
@@ -106,8 +107,8 @@
     "focus": "detail",
     "statementSv": "Lillebror träffar en logoped för att han hör dåligt.",
     "correct": false,
-    "explanationSv": "Han har också svårt att säga vissa ljud, så han träffar en logoped …",
-    "explanationJa": "{発音|はつおん}が{苦手|にがて}だからです。"
+    "explanationSv": "Han har också svårt att säga vissa ljud, så han träffar en logoped varje vecka.",
+    "explanationJa": "{言語聴覚士|げんごちょうかくし}に{会|あ}うのは、{耳|みみ}のためではなく、{発音|はつおん}が{苦手|にがて}だからです。"
    },
    {
     "kind": "choice",
@@ -121,8 +122,8 @@
      "Tre dagar"
     ],
     "correctIndex": 1,
-    "explanationSv": "… ska du få en tid inom 90 dagar …",
-    "explanationJa": "90{日|にち}{以内|いない}です。"
+    "explanationSv": "– Men enligt vårdgarantin ska du få en tid inom 90 dagar, säger mamma.",
+    "explanationJa": "{医療保証制度|いりょうほしょうせいど}では、90{日|にち}{以内|いない}に{予約|よやく}がもらえることになっています。"
    },
    {
     "kind": "truefalse",
@@ -131,21 +132,15 @@
     "statementSv": "Sara får vänta kortare än vårdgarantin säger.",
     "correct": true,
     "explanationSv": "Specialistläkaren ringer redan efter fem veckor.",
-    "explanationJa": "5{週間|しゅうかん}で{連絡|れんらく}が{来|き}ました。"
+    "explanationJa": "90{日|にち}より{早|はや}く、5{週間|しゅうかん}で{連絡|れんらく}が{来|き}ました。"
    }
   ],
   "factSources": [
    {
-    "text": "Enligt vårdgarantin ska man få ett första besök i den specialiserade vården inom 90 dagar från att remissen har skrivits.",
-    "source": "Hälso- och sjukvårdsförordningen (2017:80) 6 kap. 1 §; 1177.se: Vårdgarantin",
-    "checked": "2026-12-02",
+    "text": "Vårdgarantin: besök hos specialist inom 90 dagar efter remiss",
+    "source": "1177, 1177.se/vårdgaranti",
+    "checked": "2026-12-17",
     "recheck": "årligen"
-   },
-   {
-    "text": "Fysioterapeut är sedan 2014 den skyddade yrkestiteln för det som tidigare hette sjukgymnast.",
-    "source": "Socialstyrelsen: legitimation för fysioterapeut",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },
@@ -157,5 +152,6 @@
    "Finns det kuratorer i japanska skolor?",
    "Hur lång är vårdkön där du bor?"
   ]
- }
+ },
+ "standard": 2
 }

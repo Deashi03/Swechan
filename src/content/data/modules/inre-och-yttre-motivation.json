@@ -1,18 +1,20 @@
 {
- "standard": 2,
  "id": "m.inre-och-yttre-motivation",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Inre och yttre motivation",
  "titleJa": "{内発的|ないはつてき}・{外発的動機|がいはつてきどうき}づけ",
- "descriptionSv": "Lär dig prata om vad som får dig att vilja göra saker, och om skillnaden mellan att göra något för sin egen skull och för en belöning.",
- "descriptionJa": "{何|なに}が{自分|じぶん}をやる{気|き}にさせるのか、また{自分|じぶん}のためにすることとごほうびのためにすることの{違|ちが}いについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om vad som får dig att vilja göra saker, om skillnaden mellan att göra något för sin egen skull och för en belöning, och om hur trötthet påverkar humöret.",
+ "descriptionJa": "{何|なに}が{自分|じぶん}をやる{気|き}にさせるのか、{自分|じぶん}のためにすることとごほうびのためにすることの{違|ちが}い、そして{疲|つか}れが{気分|きぶん}にどう{影響|えいきょう}するかについて{話|はな}せるようになります。",
  "categoryId": "R02-A03-T06",
  "tags": [
-  "motivation"
+  "motivation",
+  "stress"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.soka-stod"
+ ],
  "related": [],
  "recommendedOrder": 900.6122,
  "words": [
@@ -63,8 +65,9 @@
    "Varför lär sig Aiko svenska? När hon kom till Sverige var hennes motivation mest yttre motivation: hon behövde språket för att få jobb.",
    "Men nu är det annorlunda. Hon har inre motivation. Hon är nyfiken på kulturen, och hennes nyfikenhet gör att hon vill lära sig mer. Att läsa svenska böcker har blivit lustfyllt.",
    "Hennes lärare säger att inre motivation är den starkaste drivkraften. – Den som drivs av glädje och intresse orkar längre än den som bara vill ha betyg eller pengar.",
-   "Ibland är Aiko omotiverad, till exempel när det är mycket att plugga. Då brukar Max motivera henne. Han påminner henne om hur långt hon har kommit, och det kan sporra henne att fortsätta.",
-   "Nu är Aiko mycket motiverad. Hon är engagerad i en grupp där man pratar svenska, och hennes engagemang gör andra glada. – Jag brinner för språk, säger hon."
+   "Ibland är Aiko omotiverad, till exempel när det är mycket att plugga. Då brukar Erik påminna henne om hur långt hon har kommit, och det kan sporra henne att fortsätta.",
+   "Inför det stora provet i maj pluggar hon för mycket. På kvällarna är hon så uppvarvad att hon inte kan somna. Hon är lättirriterad och blir arg på barnen för små saker. – Du är irritabel för att du är trött, säger Erik. Ta en paus i kväll.",
+   "Aiko lyssnar på honom. Hon går en lång promenad och sover gott. Dagen efter är hon glad igen. – Jag brinner för språk, säger hon. Men jag behöver vila också."
   ],
   "questions": [
    {
@@ -75,12 +78,12 @@
     "options": [
      "Hon ville läsa böcker",
      "Hon behövde språket för att få jobb",
-     "Hon älskade svensk musik",
+     "Hon tyckte om svensk musik",
      "Hennes mamma ville det"
     ],
     "correctIndex": 1,
-    "explanationSv": "… hon behövde språket för att få jobb.",
-    "explanationJa": "{仕事|しごと}を{得|え}るために{言葉|ことば}が{必要|ひつよう}でした。"
+    "explanationSv": "När hon kom till Sverige var hennes motivation mest yttre motivation: hon behövde språket för att få jobb.",
+    "explanationJa": "スウェーデンに{来|き}たときは、{仕事|しごと}を{得|え}るために{言葉|ことば}が{必要|ひつよう}だったので、{外発的|がいはつてき}な{動機|どうき}でした。"
    },
    {
     "kind": "truefalse",
@@ -89,7 +92,7 @@
     "statementSv": "Aiko har bara yttre motivation nu.",
     "correct": false,
     "explanationSv": "Hon har inre motivation.",
-    "explanationJa": "{今|いま}は{内発的動機|ないはつてきどうき}づけがあります。"
+    "explanationJa": "{今|いま}のアイコには{内発的|ないはつてき}な{動機|どうき}があります。"
    },
    {
     "kind": "choice",
@@ -103,42 +106,43 @@
      "Rädsla"
     ],
     "correctIndex": 0,
-    "explanationSv": "… inre motivation är den starkaste drivkraften.",
-    "explanationJa": "{内発的動機|ないはつてきどうき}づけです。"
+    "explanationSv": "Hennes lärare säger att inre motivation är den starkaste drivkraften.",
+    "explanationJa": "{先生|せんせい}は、{内発的|ないはつてき}な{動機|どうき}が{一番|いちばん}{強|つよ}い{原動力|げんどうりょく}だと{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem brukar motivera Aiko?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Aiko är uppvarvad på kvällarna?",
     "options": [
-     "Hennes lärare",
-     "Max",
-     "Hennes mamma",
-     "Sara"
+     "Hon är mycket trött",
+     "Hon fryser",
+     "Hon är hungrig",
+     "Hon har för mycket energi och kan inte bli lugn"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Då brukar Max motivera henne.",
-    "explanationJa": "マックスです。"
+    "correctIndex": 3,
+    "explanationSv": "På kvällarna är hon så uppvarvad att hon inte kan somna.",
+    "explanationJa": "「uppvarvad」は、{興奮|こうふん}してエネルギーがありすぎ、{落|お}ち{着|つ}けない{状態|じょうたい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker mycket om språk.",
+    "statementSv": "Aiko blir irritabel för att hon pluggar för mycket.",
     "correct": true,
-    "explanationSv": "– Jag brinner för språk, säger hon.",
-    "explanationJa": "{言語|げんご}に{情熱|じょうねつ}を{持|も}っています。"
+    "explanationSv": "– Du är irritabel för att du är trött, säger Erik.",
+    "explanationJa": "{勉強|べんきょう}しすぎて{疲|つか}れているので、アイコはいらいらしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om motivation.",
+  "scenarioSv": "Ni pratar om motivation och om att orka.",
   "discussionPoints": [
    "Varför lär du dig svenska?",
    "Vad är din största drivkraft?",
    "Vad gör du när du känner dig omotiverad?",
-   "Vad brinner du för?"
+   "Blir du lättirriterad när du är trött eller stressad?"
   ]
- }
+ },
+ "standard": 2
 }

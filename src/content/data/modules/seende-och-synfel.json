@@ -1,18 +1,21 @@
 {
  "id": "m.seende-och-synfel",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
- "titleSv": "Seende och synfel",
- "titleJa": "{視力|しりょく}と{視力|しりょく}の{問題|もんだい}",
- "descriptionSv": "Lär dig prata om hur bra du ser, om glasögon och linser, och om vad som händer hos optikern och ögonläkaren.",
- "descriptionJa": "{自分|じぶん}の{見|み}え{方|かた}、{眼鏡|めがね}やコンタクトレンズ、そして{眼鏡店|めがねてん}や{眼科|がんか}で{何|なに}をするかについて{話|はな}せるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Syn och sjukdomar hos äldre",
+ "titleJa": "{高齢者|こうれいしゃ}の{目|め}と{病気|びょうき}",
+ "descriptionSv": "Lär dig prata om synfel, glasögon och ett besök hos ögonläkaren, och om vanliga sjukdomar när en äldre släkting behöver vård.",
+ "descriptionJa": "{視力|しりょく}の{問題|もんだい}や{眼鏡|めがね}、{眼科|がんか}での{診察|しんさつ}、そして{年|とし}をとった{家族|かぞく}が{医療|いりょう}を{必要|ひつよう}とするときのよくある{病気|びょうき}について{話|はな}せるようになります。",
  "categoryId": "R02-A01-T04",
  "tags": [
   "kropp",
-  "syn"
+  "syn",
+  "äldre"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.ansiktsdrag-och-rorelser"
+ ],
  "related": [],
  "recommendedOrder": 700.6026,
  "words": [
@@ -58,102 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Nya glasögon",
+  "titleSv": "Farfars ögon",
   "paragraphs": [
-   "Leo har börjat se suddigt när han tittar på tavlan i skolan. Han går till en optiker för en synundersökning.",
-   "– Du är närsynt, säger optikern. Du ser bra på nära håll, men inte långt bort. Det är ett vanligt synfel.",
-   "Leo provar många glasögonbågar. Till slut väljer han en blå. Han kan också få kontaktlinser när han spelar fotboll.",
-   "Hans mormor är långsynt och har läsglasögon. Morfar har grå starr och ska gå till en ögonläkare för att operera.",
-   "Optikern frågar också om färger. – Kan du se siffran i den här bilden? Leo ser den. – Bra, du är inte färgblind.",
-   "På vägen hem ser Leo en kvinna med en vit käpp. – Hon är synskadad, kanske helt blind, säger mamma. Leo tänker att han är glad över sina nya glasögon."
+   "Eriks pappa är åttiofem år och bor på ett äldreboende. Han har demens och glömmer ofta vad som har hänt samma dag. Men han känner alltid igen Erik och Leo när de kommer på besök.",
+   "Den senaste tiden har farfar börjat se sämre. Han hittar inte sina läsglasögon, och när han har dem på sig hjälper de inte. Personalen bokar en synundersökning hos en ögonläkare.",
+   "Ögonläkaren tittar noga i farfars ögon. – Det är inte bara ett vanligt synfel, säger hon. Han har grå starr i båda ögonen. Det går att operera, och efteråt ser de flesta mycket bättre.",
+   "– Kan man bli blind av grå starr? frågar Erik. – Om man inte gör något kan man till slut bli synskadad, säger läkaren. Men operationen är vanlig och går snabbt.",
+   "Innan operationen blir farfar sjuk i magen och har diarré i några dagar, så den måste flyttas en vecka. Sedan går allt bra. Efteråt väljer Leo en ny glasögonbåge åt honom, en röd. – Nu ser jag ju allt! säger farfar och skrattar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför går Leo till optikern?",
+    "promptSv": "Vilken sjukdom gör att farfar glömmer?",
     "options": [
-     "Han ser suddigt långt bort",
-     "Han har ont i ögonen",
-     "Han vill ha solglasögon",
-     "Hans glasögon är trasiga"
+     "Grå starr",
+     "Demens",
+     "Diarré",
+     "Ett synfel"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Leo har börjat se suddigt när han tittar på tavlan.",
-    "explanationJa": "{遠|とお}くがぼやけて{見|み}えるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Han har demens och glömmer ofta vad som har hänt samma dag.",
+    "explanationJa": "おじいさんは{認知症|にんちしょう}で、その{日|ひ}にあったことをよく{忘|わす}れます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket synfel har Leo?",
-    "options": [
-     "Han är närsynt",
-     "Han är långsynt",
-     "Han är färgblind",
-     "Han har grå starr"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Du är närsynt.",
-    "explanationJa": "{近視|きんし}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Leo väljer en svart glasögonbåge.",
-    "correct": false,
-    "explanationSv": "Till slut väljer han en blå.",
-    "explanationJa": "{青|あお}いフレームです。"
+    "statementSv": "Läsglasögonen hjälper inte farfar längre.",
+    "correct": true,
+    "explanationSv": "Han hittar inte sina läsglasögon, och när han har dem på sig hjälper de inte.",
+    "explanationJa": "{老眼鏡|ろうがんきょう}をかけても、もう{見|み}えるようになりません。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad har morfar?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bli synskadad?",
     "options": [
-     "Läsglasögon",
-     "Kontaktlinser",
-     "Han är blind",
-     "Grå starr"
+     "Att bli trött i ögonen",
+     "Att behöva nya glasögon",
+     "Att få ont i magen",
+     "Att se mycket dåligt"
     ],
     "correctIndex": 3,
-    "explanationSv": "Morfar har grå starr.",
-    "explanationJa": "{白内障|はくないしょう}です。"
+    "explanationSv": "– Om man inte gör något kan man till slut bli synskadad, säger läkaren.",
+    "explanationJa": "「synskadad」は、{目|め}がとても{見|み}えにくくなった{状態|じょうたい}、つまり{視覚障害|しかくしょうがい}があることです。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Leo är nöjd med sina glasögon.",
-    "correct": true,
-    "explanationSv": "… han är glad över sina nya glasögon.",
-    "explanationJa": "{満足|まんぞく}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Närsynthet innebär att man ser bättre på nära håll men otydligt på långt håll, och översynthet (långsynthet) att man ofta ser bättre på långt håll än på nära håll.",
-    "source": "1177: Synfel",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Farfar opereras på den dag som de först bestämde.",
+    "correct": false,
+    "explanationSv": "Innan operationen blir farfar sjuk i magen och har diarré i några dagar, så den måste flyttas en vecka.",
+    "explanationJa": "おじいさんが{下痢|げり}になったので、{手術|しゅじゅつ}は1{週間|しゅうかん}{延|の}びました。"
    },
    {
-    "text": "Grå starr gör att ögats lins blir grumlig, och vid en operation byts den mot en konstgjord lins av plast.",
-    "source": "1177: Operation vid grå starr",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Hur går det för farfar efter operationen?",
+    "options": [
+     "Han ser mycket bättre",
+     "Han är fortfarande blind",
+     "Han måste opereras igen",
+     "Han vill inte ha glasögon"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Nu ser jag ju allt! säger farfar och skrattar.",
+    "explanationJa": "おじいさんは「もう{全部|ぜんぶ}{見|み}える！」と{笑|わら}っているので、よく{見|み}えるようになりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om syn, glasögon och linser.",
+  "scenarioSv": "Ni pratar om syn och om sjukdomar som är vanliga hos äldre.",
   "discussionPoints": [
-   "Har du glasögon eller linser?",
-   "Är du närsynt eller långsynt?",
+   "Har du glasögon? Hur valde du glasögonbåge?",
    "När gjorde du en synundersökning senast?",
-   "Hur hjälper man synskadade i Japan?"
+   "Hur tar man hand om äldre med demens i Japan?",
+   "Hur kan man hjälpa någon som är blind eller synskadad på gatan?"
   ]
  },
  "standard": 2

@@ -1,7 +1,7 @@
 {
  "id": "m.matsmaltning",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Matsmältning",
  "titleJa": "{消化|しょうか}",
  "descriptionSv": "Lär dig följa maten från munnen genom magen och tarmen och förklara vad kroppen gör med den. Du lär dig också prata om vanliga magbesvär, både vardagligt och hos läkaren.",
@@ -12,8 +12,10 @@
   "funktion",
   "mage"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.rygg-hud-och-har"
+ ],
  "related": [],
  "recommendedOrder": 700.6093000000001,
  "words": [
@@ -81,8 +83,8 @@
      "Gör maten blöt och börjar bryta ner den"
     ],
     "correctIndex": 3,
-    "explanationSv": "… saliven gör maten blöt. I saliven finns enzymer som börjar bryta ner maten.",
-    "explanationJa": "{食|た}べ{物|もの}を{湿|しめ}らせて{分解|ぶんかい}し{始|はじ}めます。"
+    "explanationSv": "I saliven finns enzymer som börjar bryta ner maten.",
+    "explanationJa": "{唾液|だえき}は{食|た}べ{物|もの}を{湿|しめ}らせ、{中|なか}の{酵素|こうそ}が{食|た}べ{物|もの}を{分解|ぶんかい}し{始|はじ}めます。"
    },
    {
     "kind": "choice",
@@ -96,8 +98,8 @@
      "I tarmen"
     ],
     "correctIndex": 3,
-    "explanationSv": "… tarmen, som tar upp näringen.",
-    "explanationJa": "{腸|ちょう}です。"
+    "explanationSv": "Sedan går den till tarmen, som tar upp näringen.",
+    "explanationJa": "{栄養|えいよう}を{吸収|きゅうしゅう}するのは{腸|ちょう}です。"
    },
    {
     "kind": "truefalse",
@@ -105,23 +107,23 @@
     "focus": "detail",
     "statementSv": "Läraren blir arg när pojken rapar.",
     "correct": false,
-    "explanationSv": "Det är också en del av matsmältningen, säger läraren och ler.",
-    "explanationJa": "{笑|わら}っています。"
+    "explanationSv": "– Det är också en del av matsmältningen, säger läraren och ler.",
+    "explanationJa": "{先生|せんせい}は{怒|おこ}らずに、{笑|わら}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad ska man äta när man är sjuk?",
+    "focus": "usage",
+    "promptSv": "Vilken mat är lättsmält?",
     "options": [
-     "Lättsmält mat",
-     "Bönor",
-     "Kaffe",
-     "Fet mat"
+     "Mat som magen lätt kan bryta ner",
+     "Mat som smälter i solen",
+     "Mat med mycket bönor",
+     "Mat som man äter kall"
     ],
     "correctIndex": 0,
     "explanationSv": "När man är sjuk ska man äta lättsmält mat.",
-    "explanationJa": "{消化|しょうか}のよいものです。"
+    "explanationJa": "「lättsmält」は「{消化|しょうか}のよい」という{意味|いみ}で、お{腹|なか}が{楽|らく}に{分解|ぶんかい}できる{食|た}べ{物|もの}のことです。"
    },
    {
     "kind": "truefalse",
@@ -129,16 +131,8 @@
     "focus": "inference",
     "statementSv": "Det är bra att äta snabbt.",
     "correct": false,
-    "explanationSv": "Ät långsamt, så att mättnadskänslan hinner komma.",
-    "explanationJa": "ゆっくり{食|た}べるのがよいです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Saliven innehåller enzymer som börjar bryta ner maten, magsäcken innehåller sur magsaft och brukar vara tom ungefär fyra timmar efter en måltid, och näringen tas upp i tarmen.",
-    "source": "1177: Matsmältningsorganen (Så fungerar kroppen)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "– Ät långsamt, så att mättnadskänslan hinner komma.",
+    "explanationJa": "{満腹感|まんぷくかん}が{来|く}るまで{時間|じかん}がかかるので、ゆっくり{食|た}べるのがよいです。"
    }
   ]
  },

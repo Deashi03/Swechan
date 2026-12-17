@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.hlr-och-livraddning",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "HLR och livräddning",
  "titleJa": "{心肺蘇生|しんぱいそせい}と{救命|きゅうめい}",
  "descriptionSv": "Lär dig vad du gör när någon har fått hjärtstopp, håller på att drunkna eller har satt något i halsen, och hur hjärt-lungräddning och en hjärtstartare kan rädda liv.",
@@ -14,7 +13,9 @@
   "livräddning"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tabletter-och-kapslar"
+ ],
  "related": [],
  "recommendedOrder": 800.607,
  "words": [
@@ -64,8 +65,8 @@
   "paragraphs": [
    "Meis klass går en kurs i HLR, alltså hjärt-lungräddning. Läraren förklarar att man gör det när någon har fått hjärtstopp.",
    "– Ring 112 först, säger hon. Sedan gör ni 30 bröstkompressioner mitt på bröstet och två inblåsningar. Om det finns en hjärtstartare ska någon hämta den. Den talar om vad man ska göra.",
-   "Varje elev får öva på en docka. Leo trycker så hårt att han blir svettig. – Bra, säger läraren. Med snabb hjälp kan man återuppliva en person.",
-   "Sedan pratar de om livräddning vid vatten. Varje år drunknar människor i Sverige, ofta på sommaren. På stranden finns det en livräddare och en livboj som man kan kasta till den som är i vattnet.",
+   "Varje elev får öva på en docka. Hennes klasskamrat Jonas trycker så hårt att han blir alldeles röd i ansiktet. – Bra, säger läraren. Med snabb hjälp kan man återuppliva en person.",
+   "Sedan pratar de om livräddning vid vatten. Varje år dör människor i vatten i Sverige, ofta på sommaren. På många stränder finns det en livräddare som kan hjälpa den som har problem i vattnet.",
    "Till sist övar de på vad man gör om någon sätter i halsen. Först ger man fem ryggslag mellan skulderbladen. Om det inte hjälper gör man fem buktryck.",
    "Läraren berättar om en elev som förra året räddade livet på sin morfar med HLR. – Det kan vara ni nästa gång, säger hon."
   ],
@@ -82,23 +83,23 @@
      "När någon har fått hjärtstopp"
     ],
     "correctIndex": 3,
-    "explanationSv": "… man gör det när någon har fått hjärtstopp.",
-    "explanationJa": "{心停止|しんていし}のときです。"
+    "explanationSv": "Läraren förklarar att man gör det när någon har fått hjärtstopp.",
+    "explanationJa": "{先生|せんせい}は、{心停止|しんていし}になった{人|ひと}に{心肺蘇生|しんぱいそせい}をすると{説明|せつめい}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur många bröstkompressioner ska man göra?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att återuppliva en person?",
     "options": [
-     "30",
-     "5",
-     "100",
-     "2"
+     "Få personen att börja andas och leva igen",
+     "Ringa 112 åt personen",
+     "Köra personen till sjukhuset",
+     "Ge personen medicin"
     ],
     "correctIndex": 0,
-    "explanationSv": "Sedan gör ni 30 bröstkompressioner …",
-    "explanationJa": "30{回|かい}です。"
+    "explanationSv": "Med snabb hjälp kan man återuppliva en person.",
+    "explanationJa": "「återuppliva」は「{蘇生|そせい}させる」、つまり{止|と}まった{心臓|しんぞう}や{呼吸|こきゅう}をもう{一度|いちど}{動|うご}かすことです。"
    },
    {
     "kind": "truefalse",
@@ -107,7 +108,7 @@
     "statementSv": "Hjärtstartaren talar om vad man ska göra.",
     "correct": true,
     "explanationSv": "Den talar om vad man ska göra.",
-    "explanationJa": "{声|こえ}で{教|おし}えてくれます。"
+    "explanationJa": "AEDは、{何|なに}をすればいいかを{声|こえ}で{教|おし}えてくれます。"
    },
    {
     "kind": "choice",
@@ -122,7 +123,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Först ger man fem ryggslag mellan skulderbladen.",
-    "explanationJa": "{背中|せなか}を5{回|かい}たたきます。"
+    "explanationJa": "まず{肩甲骨|けんこうこつ}の{間|あいだ}を5{回|かい}たたきます。"
    },
    {
     "kind": "truefalse",
@@ -130,28 +131,8 @@
     "focus": "inference",
     "statementSv": "HLR kan rädda liv.",
     "correct": true,
-    "explanationSv": "… en elev som förra året räddade livet på sin morfar med HLR.",
-    "explanationJa": "{命|いのち}を{救|すく}えます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid hjärtstopp hos en vuxen larmar man 112, ger 30 bröstkompressioner och 2 inblåsningar om och om igen och använder en hjärtstartare så snart som möjligt.",
-    "source": "Svenska rådet för hjärt-lungräddning",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Om någon har satt något i halsen och inte kan hosta ger man upp till fem ryggslag och sedan upp till fem buktryck, om och om igen.",
-    "source": "Svenska rådet för hjärt-lungräddning",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Omkring hundra personer drunknar varje år i Sverige, flest under sommaren.",
-    "source": "Svenska Livräddningssällskapet",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Läraren berättar om en elev som förra året räddade livet på sin morfar med HLR.",
+    "explanationJa": "{去年|きょねん}、ある{生徒|せいと}が{心肺蘇生|しんぱいそせい}でおじいさんの{命|いのち}を{救|すく}いました。"
    }
   ]
  },
@@ -163,5 +144,6 @@
    "Vad gör man om någon sätter något i halsen?",
    "Hur kan man undvika att drunkna?"
   ]
- }
+ },
+ "standard": 2
 }
