@@ -30,8 +30,8 @@ describe('Kurser (catalog navigation)', () => {
     expect(screen.queryByText('Medeltida slott och belägringar')).toBeNull();
     cleanup();
     wrap(<Explore categoryId="R04-A02-T02" />);
-    expect((await choices()).length).toBe(8);
-    expect(screen.getByText('Medeltida slott och belägringar')).toBeInTheDocument();
+    expect((await choices()).length).toBe(7); // 1.13: the original module (now a ten-word module of Fördjupning) + six more
+    expect(screen.getByText('Vapen, stormning och svält')).toBeInTheDocument();
   });
 
   it('a topic group lists its seven planned modules, clearly marked and not startable', async () => {
